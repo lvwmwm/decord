@@ -1,15 +1,15 @@
-// Module ID: 6252
-// Function ID: 6253
+// Module ID: 6267
+// Function ID: 6268
 // Name: CheckpointMessageComponentUtils
-// Dependencies: [11, 1114, 6253, 1362, 5256, 2]
+// Dependencies: [11, 1114, 6268, 1362, 5261, 2]
 // Exports: transformCheckpoint2025CardComponent, transformCheckpoint2025CardToRowGeneratedComponent
 
-// Module 6252 (CheckpointMessageComponentUtils)
+// Module 6267 (CheckpointMessageComponentUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import intl from "intl" /* 1114 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1362 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5256 */;
-import CheckpointUtils from "CheckpointUtils" /* 6253 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5261 */;
+import CheckpointUtils from "CheckpointUtils" /* 6268 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/checkpoint/2025/CheckpointMessageComponentUtils.tsx");

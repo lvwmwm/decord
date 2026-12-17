@@ -1,10 +1,10 @@
-// Module ID: 7786
-// Function ID: 7787
+// Module ID: 7801
+// Function ID: 7802
 // Name: getHigherContrastColor
 // Dependencies: [32, 1089, 2]
 // Exports: getHigherContrastColor
 
-// Module 7786 (getHigherContrastColor)
+// Module 7801 (getHigherContrastColor)
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;

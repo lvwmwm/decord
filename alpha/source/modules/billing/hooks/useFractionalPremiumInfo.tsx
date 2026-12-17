@@ -1,24 +1,24 @@
-// Module ID: 8472
-// Function ID: 8473
+// Module ID: 8482
+// Function ID: 8483
 // Name: useFractionalPremiumInfo
-// Dependencies: [32, 19, 1390, 2186, 8473, 1071, 1392, 2176, 38, 5126, 8475, 2181, 504, 5840, 8476, 2180, 12, 2]
+// Dependencies: [32, 19, 1391, 2187, 8483, 1071, 1393, 2177, 38, 5131, 8485, 2182, 504, 5855, 8486, 2181, 12, 2]
 // Exports: default
 
-// Module 8472 (useFractionalPremiumInfo)
+// Module 8482 (useFractionalPremiumInfo)
 import _modDef38 from "module_38" /* 38 */;
 import Constants from "Constants" /* 1071 */;
-import _modDef2176 from "module_2176" /* 2176 */;
-import EntitlementTypes from "EntitlementTypes" /* 2180 */;
-import PremiumUtils from "PremiumUtils" /* 2181 */;
-import BillingUtils from "BillingUtils" /* 5126 */;
-import EntitlementSourceTypes from "EntitlementSourceTypes" /* 8475 */;
-import EntitlementActionCreators from "EntitlementActionCreators" /* 8476 */;
+import _modDef2177 from "module_2177" /* 2177 */;
+import EntitlementTypes from "EntitlementTypes" /* 2181 */;
+import PremiumUtils from "PremiumUtils" /* 2182 */;
+import BillingUtils from "BillingUtils" /* 5131 */;
+import EntitlementSourceTypes from "EntitlementSourceTypes" /* 8485 */;
+import EntitlementActionCreators from "EntitlementActionCreators" /* 8486 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1390 */;
-import SubscriptionStore from "SubscriptionStore" /* 2186 */;
-import EntitlementStore from "EntitlementStore" /* 8473 */;
-import PremiumConstants from "PremiumConstants" /* 1392 */;
+import UserStore from "UserStore" /* 1391 */;
+import SubscriptionStore from "SubscriptionStore" /* 2187 */;
+import EntitlementStore from "EntitlementStore" /* 8483 */;
+import PremiumConstants from "PremiumConstants" /* 1393 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -41,7 +41,7 @@ function calculateFractionalPremiumInfo(isFetching) {
     flag = false;
   }
   ({ entitlements, unactivatedFractionalPremiumUnits, premiumSubscription, fetchedAllEntitlements, excludeReverseTrialFromCountdown } = isFetching);
-  const obj = { isFractionalPremiumActive: false, fractionalState: constants.NONE, startsAt: _modDef2176(0), endsAt: _modDef2176(0), currentEntitlementId: "", currentEntitlementEndsAt: _modDef2176(0), unactivatedUnits: [], fetched: fetchedAllEntitlements };
+  const obj = { isFractionalPremiumActive: false, fractionalState: constants.NONE, startsAt: _modDef2177(0), endsAt: _modDef2177(0), currentEntitlementId: "", currentEntitlementEndsAt: _modDef2177(0), unactivatedUnits: [], fetched: fetchedAllEntitlements };
   let tmp = constants;
   let tmp2 = importDefault;
   const currentUser = isFetching.currentUser;
@@ -108,25 +108,25 @@ function calculateFractionalPremiumInfo(isFetching) {
       }
       const obj7 = { isFractionalPremiumActive: null != first, fractionalState: NONE, startsAt: tmp10, endsAt: tmp2ResultResult, currentEntitlementId: str, currentEntitlementEndsAt: tmp17, unactivatedUnits: unactivatedFractionalPremiumUnits, fetched: fetchedAllEntitlements };
       if (null != first) {
-        tmp10 = _modDef2176(first.startsAt);
+        tmp10 = _modDef2177(first.startsAt);
       } else {
-        tmp10 = _modDef2176(0);
+        tmp10 = _modDef2177(0);
       }
       if (null != first) {
-        const tmp2Result = _modDef2176;
+        const tmp2Result = _modDef2177;
         const obj4 = PremiumUtils;
         tmp2ResultResult = tmp2Result(obj4.extendDateWithUnconsumedFractionalPremium(first.endsAt, unactivatedFractionalPremiumUnits, undefined, excludeReverseTrialFromCountdown));
       } else {
-        tmp2ResultResult = _modDef2176(0);
+        tmp2ResultResult = _modDef2177(0);
       }
       str = "";
       if (null != first) {
         str = first.id;
       }
       if (null != first) {
-        tmp17 = _modDef2176(first.endsAt);
+        tmp17 = _modDef2177(first.endsAt);
       } else {
-        tmp17 = _modDef2176(0);
+        tmp17 = _modDef2177(0);
       }
       return obj7;
     }

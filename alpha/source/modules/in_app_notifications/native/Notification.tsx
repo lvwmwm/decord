@@ -1,21 +1,21 @@
-// Module ID: 11077
-// Function ID: 11078
+// Module ID: 11087
+// Function ID: 11088
 // Name: Notification
-// Dependencies: [19, 11022, 1071, 21, 5310, 575, 11021, 11067, 1660, 5842, 5857, 1713, 5690, 6936, 11078, 11080, 2]
+// Dependencies: [19, 11032, 1071, 21, 5315, 575, 11031, 11077, 1661, 5857, 5872, 1714, 5706, 6951, 11088, 11090, 2]
 // Exports: NotificationPressable
 
-// Module 11077 (Notification)
+// Module 11087 (Notification)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import _mod1660 from "module_1660" /* 1660 */;
-import _mod1713 from "module_1713" /* 1713 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5690 */;
-import timing_timing from "timing/timing" /* 5857 */;
-import InAppNotificationUtils from "InAppNotificationUtils" /* 11021 */;
+import _mod1661 from "module_1661" /* 1661 */;
+import _mod1714 from "module_1714" /* 1714 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5706 */;
+import timing_timing from "timing/timing" /* 5872 */;
+import InAppNotificationUtils from "InAppNotificationUtils" /* 11031 */;
 import react from "react" /* 19 */;
-import InAppNotificationConstants from "InAppNotificationConstants" /* 11022 */;
+import InAppNotificationConstants from "InAppNotificationConstants" /* 11032 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -138,9 +138,9 @@ export function NotificationPressable(notification) {
           const value = sharedValue1.get();
           set = sharedValue1.set;
           const tmp9 = timing_timing;
-          let obj = { duration: value / 100 * tmp, easing: _mod1660.Easing.linear };
+          let obj = { duration: value / 100 * tmp, easing: _mod1661.Easing.linear };
           const withTiming = tmp9.withTiming;
-          const items = [closure_12, _mod1713.scheduleOnRN, handleDismissNotification];
+          const items = [closure_12, _mod1714.scheduleOnRN, handleDismissNotification];
           let c0;
           let c1;
           [tmp13, tmp14, tmp15] = items;

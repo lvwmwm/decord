@@ -1,25 +1,25 @@
-// Module ID: 5856
-// Function ID: 5857
+// Module ID: 5871
+// Function ID: 5872
 // Name: ButtonShine
-// Dependencies: [32, 19, 21, 5851, 671, 5317, 1660, 5857, 5310, 2]
+// Dependencies: [32, 19, 21, 5866, 671, 5322, 1661, 5872, 5315, 2]
 // Exports: ButtonShine
 
-// Module 5856 (ButtonShine)
+// Module 5871 (ButtonShine)
 import Fragment from "Fragment" /* 21 */;
 import _modDef671 from "module_671" /* 671 */;
-import _mod1660 from "module_1660" /* 1660 */;
-import shared from "shared" /* 5317 */;
-import ButtonHooks from "ButtonHooks" /* 5851 */;
-import timing_timing from "timing/timing" /* 5857 */;
+import _mod1661 from "module_1661" /* 1661 */;
+import shared from "shared" /* 5322 */;
+import ButtonHooks from "ButtonHooks" /* 5866 */;
+import timing_timing from "timing/timing" /* 5872 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
-const _modDef1660 = _mod1660;
+const _modDef1661 = _mod1661;
 let num, num2, obj1, obj6, obj7, obj8, str, tmp3, tmp4, tmp5;
 
 let tmp;
-const createStyles = tmp(5310);
+const createStyles = tmp(5315);
 function useShineEffectStyles(arg0, variant) {
   let animatedStyle;
   let items2;
@@ -43,11 +43,11 @@ function useShineEffectStyles(arg0, variant) {
   const hexResult = alphaResult.hex();
   const enabled = react.useContext(shared.AccessibilityPreferencesContext).reducedMotion.enabled;
   let items = [closure_6, arg0, 120, enabled, 56, , , , , , ];
-  const useAnimatedStyle = _mod1660.useAnimatedStyle;
-  items[5] = _mod1660.withRepeat;
-  items[6] = _mod1660.withSequence;
+  const useAnimatedStyle = _mod1661.useAnimatedStyle;
+  items[5] = _mod1661.withRepeat;
+  items[6] = _mod1661.withSequence;
   items[7] = timing_timing.withTiming;
-  items[8] = _mod1660.withDelay;
+  items[8] = _mod1661.withDelay;
   items[9] = 750;
   items[10] = 2000;
   let c0;
@@ -133,8 +133,8 @@ export function ButtonShine(variant) {
   const tmp2 = useShineEffectStyles(tmp[0], variant);
   const shineStyles = tmp2.shineStyles;
   const items = [shineStyles.shineContainer, tmp2.shineAnimatedStyle];
-  const View = _modDef1660.View;
-  const View2 = _modDef1660.View;
+  const View = _modDef1661.View;
+  const View2 = _modDef1661.View;
   return <View onLayout={function onLayout(nativeEvent) {
     return closure_0(nativeEvent.nativeEvent.layout.width);
   }} style={items}>{null}</View>;

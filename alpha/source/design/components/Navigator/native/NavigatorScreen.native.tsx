@@ -1,10 +1,10 @@
-// Module ID: 7475
-// Function ID: 7476
+// Module ID: 7490
+// Function ID: 7491
 // Name: NavigatorScreen
-// Dependencies: [19, 21, 7476, 7477, 7481, 2]
+// Dependencies: [19, 21, 7491, 7492, 7496, 2]
 
-// Module 7475 (NavigatorScreen)
-import config from "config" /* 7476 */;
+// Module 7490 (NavigatorScreen)
+import config from "config" /* 7491 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -29,13 +29,13 @@ const memoResult = react.memo(function NavigatorScreen(arg0) {
   }
   const obj = { postpone: screen.postponeRender, ignoreKeyboard: screen.ignoreKeyboard, viewStyle, children: items };
   items = [customNavbarResult, ];
-  const PostponeRender = tmp(7477).PostponeRender;
+  const PostponeRender = tmp(7492).PostponeRender;
   items[1] = screen.render(route.params, navigation);
   const tmp5 = React2(PostponeRender, obj);
   let tmp6 = tmp5;
   if (null != gradientColor) {
     const obj2 = { color: gradientColor, children: tmp5 };
-    tmp6 = _false(tmp(7481).NavigatorGradientProvider, obj2);
+    tmp6 = _false(tmp(7496).NavigatorGradientProvider, obj2);
   }
   return tmp6;
 });

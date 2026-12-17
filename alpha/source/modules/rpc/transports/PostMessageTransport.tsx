@@ -1,25 +1,27 @@
-// Module ID: 14442
-// Function ID: 14443
+// Module ID: 14477
+// Function ID: 14478
 // Name: PostMessageTransport
-// Dependencies: [5, 32, 5161, 5500, 5989, 1071, 5501, 1088, 14443, 568, 1109, 1259, 5232, 7861, 7914, 7912, 5507, 14444, 7915, 5508, 7857, 2126, 14446, 14447, 2]
+// Dependencies: [32, 5, 5166, 5506, 6004, 1071, 5507, 1088, 14478, 568, 1109, 1259, 5237, 7876, 5508, 572, 7929, 7927, 5513, 14479, 7930, 5514, 7872, 2127, 14481, 14482, 2]
 
-// Module 14442 (PostMessageTransport)
+// Module 14477 (PostMessageTransport)
 import _mod568 from "module_568" /* 568 */;
+import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import FramesConstants from "FramesConstants" /* 5501 */;
-import RPCErrorDefault from "RPCError" /* 7861 */;
-import FrameLaunchTimingManager from "FrameLaunchTimingManager" /* 7914 */;
-import RPCOpcodesDefault from "RPCOpcodes" /* 14443 */;
-import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
+import FramesConstants from "FramesConstants" /* 5507 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5508 */;
+import RPCErrorDefault from "RPCError" /* 7876 */;
+import FrameLaunchTimingManager from "FrameLaunchTimingManager" /* 7929 */;
+import RPCOpcodesDefault from "RPCOpcodes" /* 14478 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5161 */;
-import FramesStore from "FramesStore" /* 5500 */;
-import Constants_mod from "Constants" /* 5989 */;
+import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5166 */;
+import FramesStore from "FramesStore" /* 5506 */;
+import Constants_mod from "Constants" /* 6004 */;
 import Constants_mod2 from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, c6, closure_0, closure_5, importDefault, json_str, selfEmbeddedActivities, user;
+let _require, c4, c6, closure_6, importDefault, json_str, message2, selfEmbeddedActivities, user;
 
 let c10;
 let c9;
@@ -35,7 +37,7 @@ Constants = Constants_mod2;
 ({ AnalyticEvents: c9, ComponentActions: c10, RPCCloseCodes: unpackModuleId, RPCErrors: closure_12, RPCCommands: map1 } = Constants);
 const asLaunched = FramesConstants.asLaunched;
 let closure_15 = 10 * DurationsDefault.Millis.SECOND;
-const map = new Map();
+let map = new Map();
 map1 = new Map();
 const map2 = new Map();
 function postClose(source, arg1, postMessageToRPCClient) {
@@ -45,9 +47,13 @@ function postClose(source, arg1, postMessageToRPCClient) {
 const EventEmitter = _mod568.EventEmitter;
 class PostMessageTransport extends EventEmitter {
   constructor(validateSocketClient, logger, createPostMessageProxySocket, onFrameHandled) {
+    let tmp;
     let tmp2;
     const tmp4 = new PostMessageTransport(tmp3, tmp2, tmp);
     tmp4.pendingTicketRefreshes = new Set();
+    new Set();
+    map = new Map();
+    tmp4.pendingHandshakes = map;
     tmp4.disconnectSocket = function disconnectSocket(value, message, arg2) {
       let flag = arg2;
       if (arg2 === undefined) {
@@ -101,31 +107,25 @@ class PostMessageTransport extends EventEmitter {
       id = id.id;
       map1.delete(id);
       map2.delete(id);
+      const pendingHandshakes = closure_0.pendingHandshakes;
+      pendingHandshakes.delete(id);
       const value = map.get(id);
+      const obj = closure_0;
       if (null != value) {
-        const obj = { code: unpackModuleId.CLOSE_NORMAL, message: "iFrame gone" };
-        closure_0.disconnectSocket(value, obj, true);
+        const obj2 = { code: unpackModuleId.CLOSE_NORMAL, message: "iFrame gone" };
+        obj.disconnectSocket(value, obj2, true);
       }
     };
-    tmp4.handleMessage = function handleMessage(arg0, iframeId, postMessageToRPCClient) {
+    tmp4.handleMessage = function handleMessage(type, iframeId, fn) {
       const value = map.get(iframeId.iframeId);
+      const isArray = Array.isArray(type) && type[0] === RPCOpcodesDefault.HANDSHAKE;
       try {
-        closure_0.routeEvent(value, iframeId, arg0, postMessageToRPCClient);
-      } catch (tmp9) {
-        if (tmp9 instanceof RPCErrorDefault) {
-          if (tmp9.errorCode === constants.INVALID_PAYLOAD) {
-            throw tmp9;
-          }
+        const routeEventResult = closure_0.routeEvent(value, iframeId, type, fn);
+        if (routeEventResult instanceof Promise) {
+          closure_0.awaitRouteEvent(tmp12, iframeId, fn, isArray);
         }
-        if (null != value) {
-          const obj3 = { code: null, message: null };
-          ({ code: obj2.code, message: obj2.message } = tmp9);
-          closure_0.disconnectSocket(value, obj3, true);
-        } else {
-          const obj = { code: null, message: null };
-          ({ code: obj.code, message: obj.message } = tmp9);
-          postClose(iframeId, obj, postMessageToRPCClient);
-        }
+      } catch (tmp20) {
+        closure_0.handleRouteError(tmp20, iframeId, fn, false);
       }
     };
     tmp4.rejectOversizedMessage = function rejectOversizedMessage(iframeId, postMessageToWebView) {
@@ -133,6 +133,8 @@ class PostMessageTransport extends EventEmitter {
       logger.warn("Closing iframe " + iframeId.iframeId + ": message over " + metroImportDefault + " characters");
       const obj2 = { code: unpackModuleId.CLOSE_UNSUPPORTED, message: "Payload too large" };
       map1.delete(iframeId.iframeId);
+      const pendingHandshakes = closure_0.pendingHandshakes;
+      pendingHandshakes.delete(iframeId.iframeId);
       const value = map.get(iframeId.iframeId);
       const obj = closure_0;
       if (null != value) {
@@ -172,8 +174,8 @@ class PostMessageTransport extends EventEmitter {
         }
       }
     };
-    new Set();
-    _asyncToGenerator(async (source, arg1, postMessageToRPCClient) => {
+    _asyncToGenerator(async (source, arg1, send) => {
+      let closure_5;
       closure_1 = arg1;
       let c8 = 0;
       let c9 = 0;
@@ -184,8 +186,8 @@ class PostMessageTransport extends EventEmitter {
         let stringResult1;
         let stringResult2;
         let stringResult3;
-        if (c9 === 2) {
-          c9 = 3;
+        if (user === 2) {
+          user = 3;
           throw new TypeError("Generator functions may not be called on executing generators");
         } else if (tmp3 === 3) {
           if (arg0 === 1) {
@@ -193,182 +195,262 @@ class PostMessageTransport extends EventEmitter {
           } else if (arg0 === 2) {
             return { value, done: true };
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } else {
-          let c7;
           try {
+            let tmp;
             let frame_id;
-            c9 = 2;
+            let closure_7;
+            let obj12;
+            let closure_11;
+            let closure_12;
+            user = 2;
             if (0 === c8) {
               if (arg0 === 1) {
-                c9 = 3;
+                user = 3;
                 throw value;
               } else if (arg0 === 2) {
-                c9 = 3;
+                user = 3;
                 return { value, done: true };
               } else {
-                closure_5 = tmp;
                 json_str = undefined;
-                closure_4 = undefined;
+                id = undefined;
+                tmp = undefined;
                 frame_id = undefined;
-                contextSource = undefined;
-                user = undefined;
+                closure_7 = undefined;
                 context = undefined;
+                user = undefined;
+                obj12 = undefined;
+                closure_11 = undefined;
+                closure_12 = undefined;
                 if (null != closure_1.handshakeFailureTimeoutId) {
                   const _clearTimeout = clearTimeout;
                   clearTimeout(closure_1.handshakeFailureTimeoutId);
                 }
-                c8 = 1;
-                c9 = 1;
-                const obj5 = { value: source(postMessageToRPCClient[21])(postMessageToRPCClient[20], postMessageToRPCClient.paths), done: false };
-                return obj5;
+                value = closure_1_17.get(tmp247.iframeId);
+                json_str = value;
+                if (null == value) {
+                  const logger5 = closure_1.logger;
+                  const _HermesInternal9 = HermesInternal;
+                  logger5.error("Unrecognized iframe ID: " + source.iframeId);
+                  id = closure_1(send[13]);
+                  const _HermesInternal10 = HermesInternal;
+                  const self7 = this;
+                  const self8 = this;
+                  const obj5 = { closeCode: constants.CLOSE_UNSUPPORTED };
+                  const id1 = new id(obj5, "Unrecognized iframe ID " + tmp247.iframeId);
+                  throw id1;
+                } else {
+                  id = source(send[23])(send[22], send.paths);
+                  c8 = 1;
+                  user = 1;
+                  return { value: id, done: false };
+                }
               }
-            } else if (1 === c8) {
-              if (arg0 === 1) {
-                c9 = 3;
-                throw value;
-              } else if (arg0 === 2) {
-                c9 = 3;
-                return { value, done: true };
-              } else {
-                json_str = value.default;
-                const assert = json_str.assert;
-                const obj16 = closure_1(postMessageToRPCClient[22])(json_str);
-                const obj8 = { v: maxResult.required(), encoding: equalResult.optional(), client_id: stringResult1.required(), frame_id: stringResult2.required(), sdk_version: stringResult3.optional() };
-                const keys = obj16.required().keys;
-                obj16.required();
-                const numberResult = json_str.number();
-                const minResult = numberResult.min(1);
-                maxResult = minResult.max(1);
-                const stringResult = json_str.string();
-                equalResult = stringResult.equal("json");
-                stringResult1 = json_str.string();
-                stringResult2 = json_str.string();
-                stringResult3 = json_str.string();
-                assert(closure_1, keys(obj8));
-                c7 = 0;
-                closure_4 = closure_1;
-                frame_id = closure_4.frame_id;
-                contextSource = map.get(source.iframeId);
-                if (frame_id === source.iframeId) {
-                  if (null != contextSource) {
-                    context = closure_1(postMessageToRPCClient[17])(contextSource.contextSource);
-                    if (null == context) {
-                      const logger6 = closure_133_1.logger;
+            } else {
+              if (1 === c8) {
+                if (arg0 === 1) {
+                  user = 3;
+                  throw value;
+                } else if (arg0 === 2) {
+                  user = 3;
+                  return { value, done: true };
+                } else {
+                  id = closure_1_17;
+                  if (closure_1_17.get(source.iframeId) === json_str) {
+                    const assert = id.assert;
+                    const obj17 = closure_1(send[24])(id);
+                    const obj8 = { v: maxResult.required(), encoding: equalResult.optional(), client_id: stringResult1.required(), frame_id: stringResult2.required(), sdk_version: stringResult3.optional() };
+                    const keys = obj17.required().keys;
+                    obj17.required();
+                    const numberResult = id.number();
+                    const minResult = numberResult.min(1);
+                    maxResult = minResult.max(1);
+                    const stringResult = id.string();
+                    equalResult = stringResult.equal("json");
+                    stringResult1 = id.string();
+                    stringResult2 = id.string();
+                    stringResult3 = id.string();
+                    assert(closure_1, keys(obj8));
+                    c7 = 0;
+                    tmp = closure_1;
+                    frame_id = tmp.frame_id;
+                    if (frame_id !== source.iframeId) {
+                      const logger4 = closure_133_1.logger;
                       const _HermesInternal7 = HermesInternal;
-                      logger6.error("Could not resolve embedded context for iframe ID " + source.iframeId);
+                      logger4.error("Unrecognized iframe ID: reported " + frame_id + ", expected " + source.iframeId);
+                      id = closure_1(send[13]);
                       const _HermesInternal8 = HermesInternal;
                       const self5 = this;
                       const self6 = this;
-                      const obj9 = { closeCode: closure_1_11.CLOSE_UNSUPPORTED };
-                      const tmp112 = closure_1(postMessageToRPCClient[13]);
-                      const tmp1122 = new tmp112(obj9, "Failed to build embedded context for iframe ID " + frame_id);
-                      throw tmp1122;
+                      const obj9 = { closeCode: constants.CLOSE_UNSUPPORTED };
+                      const id2 = new id(obj9, "Unrecognized iframe ID " + frame_id);
+                      throw id2;
                     } else {
-                      if (null != closure_4.sdk_version) {
-                        const obj10 = { application_id: closure_4.client_id, sdk_version: closure_4.sdk_version };
-                        const obj6 = closure_1(postMessageToRPCClient[11]);
-                        obj6.track(c9.ACTIVITY_HANDSHAKE, obj10);
+                      id = closure_133_1.pendingHandshakes;
+                      closure_7 = id.get(source.iframeId);
+                      if (null != closure_7) {
+                        if (closure_7.origin === source.origin) {
+                          if (closure_7.clientId === tmp.client_id) {
+                            closure_7.send = send;
+                          }
+                        }
                       }
-                      c7 = 2;
-                      const _Number = Number;
-                      const createPostMessageProxySocket = closure_133_1.createPostMessageProxySocket;
-                      const encoding = closure_4.encoding;
-                      const obj11 = { source, context, postMessageToRPCClient, version: Number(closure_4.v), logger: closure_133_1.logger, postClose, encoding: json_str };
-                      json_str = encoding;
-                      if (encoding == null) {
-                        json_str = "json";
+                      context = closure_1(send[19])(json_str.contextSource);
+                      if (null == context) {
+                        const logger3 = closure_133_1.logger;
+                        const _HermesInternal5 = HermesInternal;
+                        logger3.error("Could not resolve embedded context for iframe ID " + source.iframeId);
+                        id = closure_1(send[13]);
+                        const _HermesInternal6 = HermesInternal;
+                        const self3 = this;
+                        const self4 = this;
+                        const obj10 = { closeCode: constants.CLOSE_UNSUPPORTED };
+                        const id3 = new id(obj10, "Failed to build embedded context for iframe ID " + frame_id);
+                        throw id3;
+                      } else {
+                        if (null != tmp.sdk_version) {
+                          id = closure_1(send[11]);
+                          const obj11 = { application_id: tmp.client_id, sdk_version: tmp.sdk_version };
+                          id.track(user.ACTIVITY_HANDSHAKE, obj11);
+                        }
+                        obj12 = { origin: source.origin, clientId: tmp.client_id, send };
+                        const pendingHandshakes4 = closure_133_1.pendingHandshakes;
+                        const result = pendingHandshakes4.set(source.iframeId, obj12);
+                        c7 = 2;
+                        id = closure_133_1;
+                        const _Number = Number;
+                        const createPostMessageProxySocket = closure_133_1.createPostMessageProxySocket;
+                        const encoding = tmp.encoding;
+                        const obj13 = {
+                          source,
+                          context,
+                          postMessageToRPCClient(items, origin) {
+                                            return closure_1_10.send(items, origin);
+                                          },
+                          version: Number(tmp.v),
+                          logger: closure_133_1.logger,
+                          postClose,
+                          encoding: json_str
+                        };
+                        json_str = encoding;
+                        if (encoding == null) {
+                          json_str = "json";
+                        }
+                        user = createPostMessageProxySocket(obj13);
+                        const logger2 = closure_133_1.logger;
+                        const _HermesInternal4 = HermesInternal;
+                        logger2.info("Socket Opened: " + user.id);
+                        c7 = 3;
+                        id = closure_133_1.validateSocketClient;
+                        c8 = 5;
+                        user = 1;
+                        const obj14 = { value: id(user, source.origin, tmp.client_id), done: false };
+                        return obj14;
                       }
-                      user = createPostMessageProxySocket(obj11);
-                      const logger5 = closure_133_1.logger;
-                      const _HermesInternal6 = HermesInternal;
-                      logger5.info("Socket Opened: " + user.id);
-                      c7 = 3;
-                      c8 = 5;
-                      c9 = 1;
-                      const obj12 = { value: closure_133_1.validateSocketClient(user, source.origin, closure_4.client_id), done: false };
-                      return obj12;
                     }
                   }
                 }
-                const logger7 = closure_133_1.logger;
-                const _HermesInternal9 = HermesInternal;
-                logger7.error("Unrecognized iframe ID: reported " + frame_id + ", expected " + source.iframeId);
-                const _HermesInternal10 = HermesInternal;
-                const self7 = this;
-                const self8 = this;
-                const obj13 = { closeCode: closure_1_11.CLOSE_UNSUPPORTED };
-                const tmp126 = closure_1(postMessageToRPCClient[13]);
-                const tmp1262 = new tmp126(obj13, "Unrecognized iframe ID " + frame_id);
-                throw tmp1262;
+              } else if (2 === c8) {
+                c7 = 0;
+                message = closure_6;
+                id = closure_1(send[13]);
+                const self = this;
+                const self2 = this;
+                const obj15 = { closeCode: constants.CLOSE_UNSUPPORTED };
+                const id4 = new id(obj15, message.message);
+                throw id4;
+              } else if (3 === c8) {
+                c7 = 0;
+                let closure_14 = closure_6;
+                id = closure_133_1.pendingHandshakes;
+                if (id.get(source.iframeId) === obj12) {
+                  const pendingHandshakes3 = closure_133_1.pendingHandshakes;
+                  pendingHandshakes3.delete(source.iframeId);
+                }
+                id = closure_133_1.logger;
+                const _HermesInternal3 = HermesInternal;
+                id.error("Error opening window socket " + closure_14);
+                throw closure_14;
+              } else if (4 === c8) {
+                c7 = 0;
+                message2 = closure_6;
+                id = closure_133_1.pendingHandshakes;
+                closure_12 = id.get(source.iframeId) === obj12;
+                const tmp56 = closure_12;
+                if (tmp56) {
+                  const pendingHandshakes2 = closure_133_1.pendingHandshakes;
+                  pendingHandshakes2.delete(source.iframeId);
+                }
+                const tmp63 = closure_12;
+                if (tmp63) {
+                  id = closure_1_17;
+                  if (closure_1_17.get(source.iframeId) === json_str) {
+                    id = closure_133_1.logger;
+                    const _HermesInternal2 = HermesInternal;
+                    id.info("Socket Closed: " + user.id + ", " + message2.message);
+                    throw message2;
+                  }
+                }
+                user = 3;
+                return { value: "JSON", done: null };
+              } else if (arg0 === 1) {
+                user = 3;
+                throw value;
+              } else if (arg0 === 2) {
+                c7 = 0;
+                user = 3;
+                return { value, done: true };
+              } else {
+                id = closure_1_17;
+                if (closure_1_17.get(source.iframeId) === json_str) {
+                  id = closure_133_1.pendingHandshakes;
+                  if (id.get(source.iframeId) === obj12) {
+                    id = closure_1_16;
+                    closure_11 = closure_1_16.get(source.iframeId);
+                    if (null != closure_11) {
+                      id = closure_133_1;
+                      const obj = { code: constants.CLOSE_NORMAL, message: "Reconnected" };
+                      closure_133_1.disconnectSocket(closure_11, obj, true);
+                    }
+                    id = source.iframeId;
+                    const result1 = closure_1_16.set(id, user);
+                    if (context.surface.type !== source(send[14]).EmbeddedSurfaceType.DEMO) {
+                      const scopes = user.authorization.scopes;
+                      scopes.add(c8);
+                      closure_1(send[25])(user);
+                    }
+                    closure_133_1.emit("connect", user);
+                    const pendingHandshakes = closure_133_1.pendingHandshakes;
+                    id = pendingHandshakes.delete;
+                    id(source.iframeId);
+                    const obj2 = source(send[16]);
+                    const frameLaunchTimingForIframe = obj2.getFrameLaunchTimingForIframe(source.iframeId);
+                    if (frameLaunchTimingForIframe != null) {
+                      const event = frameLaunchTimingForIframe.event;
+                      const obj18 = { step: source(send[17]).LaunchStep.SDK_READY };
+                      event(obj18);
+                    }
+                    logger = closure_133_1.logger;
+                    id = user.id;
+                    const _HermesInternal = HermesInternal;
+                    logger.info("Socket Validated: " + id);
+                    c7 = 0;
+                  }
+                }
+                c7 = 0;
+                user = 3;
+                return { value: "JSON", done: null };
               }
-            } else if (2 === c8) {
-              c7 = 0;
-              let closure_9 = contextSource;
-              const self3 = this;
-              const self4 = this;
-              const obj14 = { closeCode: closure_1_11.CLOSE_UNSUPPORTED };
-              const tmp72 = new closure_1(postMessageToRPCClient[13])(obj14, closure_9.message);
-              throw tmp72;
-            } else if (3 === c8) {
-              c7 = 0;
-              let closure_10 = contextSource;
-              const logger4 = closure_133_1.logger;
-              const _HermesInternal5 = HermesInternal;
-              logger4.error("Error opening window socket " + closure_10);
-              throw closure_10;
-            } else if (4 === c8) {
-              c7 = 0;
-              let closure_11 = contextSource;
-              const logger3 = closure_133_1.logger;
-              const _HermesInternal4 = HermesInternal;
-              logger3.info("Socket Closed: " + user.id + ", " + closure_11.message);
-              throw closure_11;
-            } else if (arg0 === 1) {
-              c9 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c7 = 0;
-              c9 = 3;
-              return { value, done: true };
-            } else if (map.has(source.iframeId)) {
-              const result = closure_1_16.set(source.iframeId, user);
-              map.delete(source.iframeId);
-              const scopes = user.authorization.scopes;
-              scopes.add(c8);
-              closure_1(postMessageToRPCClient[23])(user);
-              closure_133_1.emit("connect", user);
-              const obj2 = source(postMessageToRPCClient[14]);
-              const frameLaunchTimingForIframe = obj2.getFrameLaunchTimingForIframe(source.iframeId);
-              if (frameLaunchTimingForIframe != null) {
-                const event = frameLaunchTimingForIframe.event;
-                const obj17 = { step: source(postMessageToRPCClient[15]).LaunchStep.SDK_READY };
-                event(obj17);
-              }
-              const logger2 = closure_133_1.logger;
-              const _HermesInternal3 = HermesInternal;
-              logger2.info("Socket Validated: " + user.id);
-              c7 = 0;
-              c9 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
-            } else {
-              logger = closure_133_1.logger;
-              const _HermesInternal = HermesInternal;
-              logger.error("Iframe ID " + source.iframeId + " no longer exists");
-              const _HermesInternal2 = HermesInternal;
-              const self = this;
-              const self2 = this;
-              const obj = { closeCode: closure_1_11.CLOSE_UNSUPPORTED };
-              const tmp10 = closure_1(postMessageToRPCClient[13]);
-              const tmp109 = new tmp10(obj, "Unrecognized iframe ID " + source.iframeId);
-              throw tmp109;
+              user = 3;
+              return { value: "JSON", done: null };
             }
-          } catch (tmp138) {
-            contextSource = tmp138;
+          } catch (tmp197) {
+            closure_6 = tmp197;
             if (0 === c7) {
-              c9 = 3;
-              throw tmp138;
+              user = 3;
+              throw tmp197;
             } else if (1 === c7) {
               c8 = 2;
             } else if (2 === c7) {
@@ -399,7 +481,7 @@ class PostMessageTransport extends EventEmitter {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c5;
@@ -420,7 +502,7 @@ class PostMessageTransport extends EventEmitter {
               closure_2 = undefined;
               c6 = 1;
               c7 = 1;
-              const obj4 = { value: closure_0(closure_2[21])(closure_2[20], closure_2.paths), done: false };
+              const obj4 = { value: closure_0(closure_2[23])(closure_2[22], closure_2.paths), done: false };
               return obj4;
             }
           } else if (1 === c6) {
@@ -434,7 +516,7 @@ class PostMessageTransport extends EventEmitter {
             } else {
               closure_2 = value.default;
               const assert = closure_2.assert;
-              const obj6 = closure_1(closure_2[22])(closure_2);
+              const obj6 = closure_1(closure_2[24])(closure_2);
               const obj7 = { code: validResult.required(), message: stringResult.optional() };
               const keys = obj6.required().keys;
               const requiredResult = obj6.required();
@@ -444,9 +526,11 @@ class PostMessageTransport extends EventEmitter {
               stringResult = closure_2.string();
               assert(closure_1, keys(obj7));
               c5 = 0;
-              closure_131_1.disconnectSocket(closure_0, closure_1);
+              if (closure_1_16.get(closure_0.source.iframeId) === closure_0) {
+                closure_131_1.disconnectSocket(closure_0, closure_1);
+              }
               c7 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             }
           } else {
             c5 = 0;
@@ -457,11 +541,11 @@ class PostMessageTransport extends EventEmitter {
             const tmp14 = new closure_1(closure_2[13])(obj, message.message);
             throw tmp14;
           }
-        } catch (tmp22) {
-          closure_4 = tmp22;
+        } catch (tmp28) {
+          closure_4 = tmp28;
           if (0 === c5) {
             c7 = 3;
-            throw tmp22;
+            throw tmp28;
           } else {
             c6 = 2;
           }
@@ -481,19 +565,166 @@ class PostMessageTransport extends EventEmitter {
     tmp4.onFrameHandled = onFrameHandled;
     return tmp4;
   }
-  routeEvent(value, iframeId, arg2, postMessageToWebView) {
-    let arr;
-    let tmp6;
+  handleRouteError(errorCode, iframeId, fn, arg3, arg4) {
+    let str;
+    let flag = arg4;
+    if (arg4 === undefined) {
+      flag = false;
+    }
+    if (errorCode instanceof RPCErrorDefault) {
+      if (errorCode.errorCode === constants3.INVALID_PAYLOAD) {
+        const tmp11 = arg3;
+        if (!tmp11) {
+          throw errorCode;
+        }
+      }
+    }
+    let CLOSE_ABNORMAL = errorCode.code;
+    if (CLOSE_ABNORMAL == null) {
+      CLOSE_ABNORMAL = unpackModuleId.CLOSE_ABNORMAL;
+    }
+    const obj = { code: CLOSE_ABNORMAL, message: str };
+    str = errorCode.message;
+    if (str == null) {
+      str = "Unknown";
+    }
+    const value = map.get(iframeId.iframeId);
+    if (null != value) {
+      const self = this;
+      this.disconnectSocket(value, obj, true);
+      if (flag) {
+        if (typeof postClose === "function") {
+          const items = [RPCOpcodesDefault.CLOSE, obj];
+          fn(items, iframeId.origin);
+        } else {
+          throw new TypeError("Trying to call a non-function");
+        }
+      }
+    } else if (typeof postClose === "function") {
+      const items1 = [RPCOpcodesDefault.CLOSE, obj];
+      fn(items1, iframeId.origin);
+    } else {
+      throw new TypeError("Trying to call a non-function");
+    }
+  }
+  awaitRouteEvent(arg0, iframeId, fn, isArray) {
+    let closure_0 = arg0;
+    let closure_1 = iframeId;
+    let closure_2 = fn;
+    let closure_3 = isArray;
     const self = this;
-    if (Array.isArray(arg2)) {
-      [tmp6, arr] = arg2;
-      _slicedToArray(arg2, 2);
+    return (async (arg0, value) => {
+      if (c5 === 2) {
+        c5 = 3;
+        throw new TypeError("Generator functions may not be called on executing generators");
+      } else if (tmp3 === 3) {
+        if (arg0 === 1) {
+          throw value;
+        } else if (arg0 === 2) {
+          const obj2 = { value, done: true };
+          return obj2;
+        } else {
+          return { value: "JSON", done: null };
+        }
+      } else {
+        let c3;
+        try {
+          c5 = 2;
+          if (0 === c4) {
+            if (arg0 === 1) {
+              c5 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c5 = 3;
+              const obj3 = { value, done: true };
+              return obj3;
+            } else {
+              closure_1 = tmp;
+              value = tmp4;
+              c3 = 1;
+              c4 = 2;
+              c5 = 1;
+              const obj4 = { value, done: false };
+              return obj4;
+            }
+          } else {
+            if (1 === c4) {
+              c3 = 0;
+              value = closure_2;
+              closure_129_4.handleRouteError(value, closure_129_1, closure_129_2, true, closure_129_3);
+            } else if (arg0 === 1) {
+              c5 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c3 = 0;
+              c5 = 3;
+              const obj = { value, done: true };
+              return obj;
+            } else {
+              c3 = 0;
+            }
+            c5 = 3;
+            return { value: "JSON", done: null };
+          }
+        } catch (tmp16) {
+          closure_2 = tmp16;
+          if (0 === c3) {
+            c5 = 3;
+            throw tmp16;
+          } else {
+            c4 = 1;
+          }
+        }
+      }
+    })();
+  }
+  routeEvent(value, iframeId, type, postMessageToWebView) {
+    let arr;
+    let str3;
+    let timestamp;
+    let tmp15;
+    if (typeof type === "object") {
+      if (null != type) {
+        if ("type" in type) {
+          const frameByIframeId = FramesStore.getFrameByIframeId(iframeId.iframeId);
+          type = undefined;
+          if (frameByIframeId != null) {
+            type = frameByIframeId.surface.type;
+          }
+          if (type === EmbeddedSurfaceType.EmbeddedSurfaceType.DEMO) {
+            let num = 0;
+            if ("retryAfterMs" in type) {
+              num = 0;
+              if (typeof type.retryAfterMs === "number") {
+                num = type.retryAfterMs;
+              }
+            }
+            const obj = { type: "FRAME_PAGE_LOADED", frameId: frameByIframeId.id, iframeId: iframeId.iframeId, demoStatus: str3 };
+            str3 = "ready";
+            const dispatch = DispatcherDefault.dispatch;
+            DispatcherDefault;
+            if ("conjure_demo_ready" !== type.type) {
+              const _Date = Date;
+              const _Math = Math;
+              const obj2 = { retryAt: timestamp + Math.min(num, 180000) };
+              timestamp = Date.now();
+              str3 = obj2;
+            }
+            dispatch(obj);
+          }
+        }
+      }
+    }
+    const self = this;
+    if (Array.isArray(type)) {
+      [tmp15, arr] = type;
+      _slicedToArray(type, 2);
       if (typeof arr === "string") {
         if (arr.length > metroImportDefault) {
           return self.rejectOversizedMessage(iframeId, postMessageToWebView);
         }
       }
-      if (RPCOpcodesDefault.HANDSHAKE === tmp6) {
+      if (RPCOpcodesDefault.HANDSHAKE === tmp15) {
         let sdk_version;
         if (arr != null) {
           sdk_version = arr.sdk_version;
@@ -501,51 +732,49 @@ class PostMessageTransport extends EventEmitter {
         if (sdk_version == null) {
           sdk_version = null;
         }
-        const obj4 = FrameLaunchTimingManager;
-        const frameLaunchTimingForIframe = obj4.getFrameLaunchTimingForIframe(iframeId.iframeId);
-        const tmp31 = require;
+        const obj6 = FrameLaunchTimingManager;
+        const frameLaunchTimingForIframe = obj6.getFrameLaunchTimingForIframe(iframeId.iframeId);
+        const tmp41 = require;
         if (frameLaunchTimingForIframe != null) {
           const event = frameLaunchTimingForIframe.event;
-          const obj2 = { step: tmp31(7912).LaunchStep.HANDSHAKE, sdkVersion: sdk_version };
-          event(obj2);
+          const obj3 = { step: tmp41(7927).LaunchStep.HANDSHAKE, sdkVersion: sdk_version };
+          event(obj3);
         }
-        if (null != value) {
-          const self8 = this;
-          const self9 = this;
-          const obj3 = { closeCode: unpackModuleId.CLOSE_UNSUPPORTED };
-          const tmp36 = new RPCErrorDefault(obj3, "Already connected");
-          throw tmp36;
-        } else {
-          return self.handleHandshake(iframeId, arr, postMessageToWebView);
+        return self.handleHandshake(iframeId, arr, postMessageToWebView);
+      } else if (RPCOpcodesDefault.FRAME === tmp15) {
+        let type1;
+        if (value != null) {
+          type1 = value.context.surface.type;
         }
-      } else if (RPCOpcodesDefault.FRAME === tmp6) {
-        if (!self.handleFrameTicketRefresh(value, iframeId, arr, postMessageToWebView)) {
-          if (null == value) {
-            const self6 = this;
-            const self7 = this;
-            const obj5 = { closeCode: unpackModuleId.CLOSE_UNSUPPORTED };
-            const tmp27 = new RPCErrorDefault(obj5, "Not connected");
-            throw tmp27;
-          } else {
-            return self.handleFrame(iframeId, value, arr);
+        if (type1 !== EmbeddedSurfaceType.EmbeddedSurfaceType.DEMO) {
+          if (!self.handleFrameTicketRefresh(value, iframeId, arr, postMessageToWebView)) {
+            if (null == value) {
+              const self6 = this;
+              const self7 = this;
+              const obj4 = { closeCode: unpackModuleId.CLOSE_UNSUPPORTED };
+              const tmp37 = new RPCErrorDefault(obj4, "Not connected");
+              throw tmp37;
+            } else {
+              return self.handleFrame(iframeId, value, arr);
+            }
           }
         }
-      } else if (RPCOpcodesDefault.CLOSE === tmp6) {
+      } else if (RPCOpcodesDefault.CLOSE === tmp15) {
         if (null == value) {
           const self4 = this;
           const self5 = this;
-          const obj6 = { closeCode: unpackModuleId.CLOSE_UNSUPPORTED };
-          const tmp17 = new RPCErrorDefault(obj6, "Not connected");
-          throw tmp17;
+          const obj5 = { closeCode: unpackModuleId.CLOSE_UNSUPPORTED };
+          const tmp25 = new RPCErrorDefault(obj5, "Not connected");
+          throw tmp25;
         } else {
           return self.handleClose(value, arr);
         }
       } else {
         const self2 = this;
         const self3 = this;
-        const obj = { closeCode: unpackModuleId.CLOSE_UNSUPPORTED };
-        const tmp12 = new RPCErrorDefault(obj, "Invalid opcode");
-        throw tmp12;
+        const obj7 = { closeCode: unpackModuleId.CLOSE_UNSUPPORTED };
+        const tmp20 = new RPCErrorDefault(obj7, "Invalid opcode");
+        throw tmp20;
       }
     } else {
       logger = self.logger;
@@ -553,7 +782,7 @@ class PostMessageTransport extends EventEmitter {
     }
   }
   handleFrameTicketRefresh(context, iframeId, arr, postMessageToWebView) {
-    let closure_3;
+    let closure_4;
     let closure_7;
     let closure_8;
     let closure_9;
@@ -591,7 +820,7 @@ class PostMessageTransport extends EventEmitter {
             if (source != null) {
               type = source.type;
             }
-            const tmp8 = self;
+            const tmp7 = _require;
             if (type !== require("EmbeddedAppTypes").EmbeddedContextSourceType.FRAME) {
               return false;
             } else {
@@ -600,147 +829,148 @@ class PostMessageTransport extends EventEmitter {
                   if (arr.nonce.length <= 128) {
                     if (0 !== arr.nonce.length) {
                       const tmp16 = asLaunched(nonce.getFrame(source.frameId));
-                      _asyncToGenerator = tmp16;
+                      let closure_3 = tmp16;
                       const tmp18 = require("buildEmbeddedContext")(source);
-                      let closure_4 = tmp18;
+                      _asyncToGenerator = tmp18;
                       const value2 = map2.get(iframeId.iframeId);
                       if (null != tmp16) {
                         if (null != tmp18) {
                           if (null != value2) {
-                            let pendingTicketRefreshes = self.pendingTicketRefreshes;
-                            if (pendingTicketRefreshes.has(iframeId.iframeId)) {
-                              return true;
-                            } else {
-                              nonce = arr.nonce;
-                              ({ id: closure_7, applicationId: closure_8, launchRequestId: closure_9 } = tmp16);
-                              const connectedSince = tmp16.data.connectedSince;
+                            if (tmp16.surface.type !== tmp7(self[14]).EmbeddedSurfaceType.DEMO) {
                               let pendingTicketRefreshes2 = self.pendingTicketRefreshes;
-                              pendingTicketRefreshes2.add(iframeId.iframeId);
-                              _require = _asyncToGenerator(async (arg0, value) => {
-                                let closure_2;
-                                let obj12;
-                                let obj4;
-                                let obj8;
-                                if (c5 === 2) {
-                                  c5 = 3;
-                                  throw new TypeError("Generator functions may not be called on executing generators");
-                                } else if (tmp3 === 3) {
-                                  if (arg0 === 1) {
-                                    throw value;
-                                  } else if (arg0 === 2) {
-                                    const obj2 = { value, done: true };
-                                    return obj2;
-                                  } else {
-                                    return { value: "IconComponent", done: "IconComponent" };
-                                  }
-                                } else {
-                                  let c3;
-                                  try {
-                                    let postMessageToRPCClient;
-                                    let ticket;
-                                    c5 = 2;
-                                    if (0 === context) {
-                                      if (arg0 === 1) {
-                                        c5 = 3;
-                                        throw value;
-                                      } else if (arg0 === 2) {
-                                        c5 = 3;
-                                        const obj3 = { value, done: true };
-                                        return obj3;
-                                      } else {
-                                        postMessageToRPCClient = tmp;
-                                        ticket = undefined;
-                                        c3 = 2;
-                                        const obj5 = { source: ticket, context, postMessageToRPCClient, version: 1, encoding: "json", logger: tmp56.logger, postClose };
-                                        context = 3;
-                                        c5 = 1;
-                                        const obj6 = { value: tmp56.validateSocketClient(tmp56.createPostMessageProxySocket(obj5), ticket.origin, c3.applicationId), done: false };
-                                        return obj6;
-                                      }
-                                    } else if (1 === context) {
-                                      c3 = 0;
-                                      const pendingTicketRefreshes5 = tmp56.pendingTicketRefreshes;
-                                      pendingTicketRefreshes5.delete(ticket.iframeId);
-                                      throw tmp56;
+                              if (!pendingTicketRefreshes2.has(iframeId.iframeId)) {
+                                nonce = arr.nonce;
+                                ({ id: closure_7, applicationId: closure_8, launchRequestId: closure_9 } = tmp16);
+                                const connectedSince = tmp16.data.connectedSince;
+                                let pendingTicketRefreshes = self.pendingTicketRefreshes;
+                                pendingTicketRefreshes.add(iframeId.iframeId);
+                                _require = _asyncToGenerator(async (arg0, value) => {
+                                  let closure_2;
+                                  let obj12;
+                                  let obj4;
+                                  let obj8;
+                                  if (c5 === 2) {
+                                    c5 = 3;
+                                    throw new TypeError("Generator functions may not be called on executing generators");
+                                  } else if (tmp3 === 3) {
+                                    if (arg0 === 1) {
+                                      throw value;
+                                    } else if (arg0 === 2) {
+                                      const obj2 = { value, done: true };
+                                      return obj2;
                                     } else {
-                                      if (2 === context) {
-                                        c3 = 1;
-                                        if (stillMounted()) {
-                                          const items = [postMessageToWebView(self[8]).FRAME, ];
-                                          const obj7 = { cmd: constants2.REQUEST_PROXY_TICKET_REFRESH, nonce, evt: "ERROR", data: obj8 };
-                                          obj8 = { code: constants.UNKNOWN_ERROR, message: "Could not renew the app session" };
-                                          items[1] = obj7;
-                                          postMessageToRPCClient(items, ticket.origin);
-                                        }
-                                      } else if (3 === context) {
+                                      return { value: "JSON", done: null };
+                                    }
+                                  } else {
+                                    let c3;
+                                    try {
+                                      let postMessageToRPCClient;
+                                      let ticket;
+                                      c5 = 2;
+                                      if (0 === context) {
                                         if (arg0 === 1) {
                                           c5 = 3;
                                           throw value;
                                         } else if (arg0 === 2) {
-                                          c3 = 0;
-                                          const pendingTicketRefreshes3 = tmp56.pendingTicketRefreshes;
-                                          pendingTicketRefreshes3.delete(ticket.iframeId);
                                           c5 = 3;
-                                          const obj9 = { value, done: true };
-                                          return obj9;
-                                        } else if (stillMounted()) {
-                                          const createProxyTicket = ticket(self[18]).createProxyTicket;
-                                          const applicationId = c3.applicationId;
-                                          const tmp26 = ticket(self[18]);
-                                          context = 4;
-                                          c5 = 1;
-                                          const obj10 = { value: createProxyTicket(applicationId, obj4.getProxyTicketChannelId(context.surface), context.surface.type), done: false };
-                                          obj4 = ticket(self[19]);
-                                          return obj10;
+                                          const obj3 = { value, done: true };
+                                          return obj3;
                                         } else {
-                                          c3 = 0;
-                                          const pendingTicketRefreshes2 = tmp56.pendingTicketRefreshes;
-                                          pendingTicketRefreshes2.delete(ticket.iframeId);
-                                          c5 = 3;
-                                          return { value: "IconComponent", done: "IconComponent" };
+                                          postMessageToRPCClient = tmp;
+                                          ticket = undefined;
+                                          c3 = 2;
+                                          const obj5 = { source: ticket, context, postMessageToRPCClient, version: 1, encoding: "json", logger: tmp56.logger, postClose };
+                                          context = 3;
+                                          c5 = 1;
+                                          const obj6 = { value: tmp56.validateSocketClient(tmp56.createPostMessageProxySocket(obj5), ticket.origin, c3.applicationId), done: false };
+                                          return obj6;
                                         }
-                                      } else if (arg0 === 1) {
-                                        c5 = 3;
-                                        throw value;
-                                      } else if (arg0 === 2) {
+                                      } else if (1 === context) {
                                         c3 = 0;
-                                        const pendingTicketRefreshes = tmp56.pendingTicketRefreshes;
-                                        pendingTicketRefreshes.delete(ticket.iframeId);
-                                        c5 = 3;
-                                        const obj11 = { value, done: true };
-                                        return obj11;
+                                        const pendingTicketRefreshes5 = tmp56.pendingTicketRefreshes;
+                                        pendingTicketRefreshes5.delete(ticket.iframeId);
+                                        throw tmp56;
                                       } else {
-                                        ticket = value;
-                                        if (stillMounted()) {
-                                          const items1 = [postMessageToWebView(self[8]).FRAME, ];
-                                          const obj = { cmd: constants2.REQUEST_PROXY_TICKET_REFRESH, nonce, evt: null, data: obj12 };
-                                          obj12 = { ticket };
-                                          items1[1] = obj;
-                                          postMessageToRPCClient(items1, ticket.origin);
+                                        if (2 === context) {
+                                          c3 = 1;
+                                          if (stillMounted()) {
+                                            const items = [postMessageToWebView(self[8]).FRAME, ];
+                                            const obj7 = { cmd: constants2.REQUEST_PROXY_TICKET_REFRESH, nonce, evt: "ERROR", data: obj8 };
+                                            obj8 = { code: constants.UNKNOWN_ERROR, message: "Could not renew the app session" };
+                                            items[1] = obj7;
+                                            postMessageToRPCClient(items, ticket.origin);
+                                          }
+                                        } else if (3 === context) {
+                                          if (arg0 === 1) {
+                                            c5 = 3;
+                                            throw value;
+                                          } else if (arg0 === 2) {
+                                            c3 = 0;
+                                            const pendingTicketRefreshes3 = tmp56.pendingTicketRefreshes;
+                                            pendingTicketRefreshes3.delete(ticket.iframeId);
+                                            c5 = 3;
+                                            const obj9 = { value, done: true };
+                                            return obj9;
+                                          } else if (stillMounted()) {
+                                            const createProxyTicket = ticket(self[20]).createProxyTicket;
+                                            const applicationId = c3.applicationId;
+                                            const tmp26 = ticket(self[20]);
+                                            context = 4;
+                                            c5 = 1;
+                                            const obj10 = { value: createProxyTicket(applicationId, obj4.getProxyTicketChannelId(context.surface), context.surface.type), done: false };
+                                            obj4 = ticket(self[21]);
+                                            return obj10;
+                                          } else {
+                                            c3 = 0;
+                                            const pendingTicketRefreshes2 = tmp56.pendingTicketRefreshes;
+                                            pendingTicketRefreshes2.delete(ticket.iframeId);
+                                            c5 = 3;
+                                            return { value: "JSON", done: null };
+                                          }
+                                        } else if (arg0 === 1) {
+                                          c5 = 3;
+                                          throw value;
+                                        } else if (arg0 === 2) {
+                                          c3 = 0;
+                                          const pendingTicketRefreshes = tmp56.pendingTicketRefreshes;
+                                          pendingTicketRefreshes.delete(ticket.iframeId);
+                                          c5 = 3;
+                                          const obj11 = { value, done: true };
+                                          return obj11;
+                                        } else {
+                                          ticket = value;
+                                          if (stillMounted()) {
+                                            const items1 = [postMessageToWebView(self[8]).FRAME, ];
+                                            const obj = { cmd: constants2.REQUEST_PROXY_TICKET_REFRESH, nonce, evt: null, data: obj12 };
+                                            obj12 = { ticket };
+                                            items1[1] = obj;
+                                            postMessageToRPCClient(items1, ticket.origin);
+                                          }
+                                          c3 = 1;
                                         }
-                                        c3 = 1;
+                                        c3 = 0;
+                                        const pendingTicketRefreshes4 = tmp56.pendingTicketRefreshes;
+                                        pendingTicketRefreshes4.delete(ticket.iframeId);
+                                        c5 = 3;
+                                        return { value: "JSON", done: null };
                                       }
-                                      c3 = 0;
-                                      const pendingTicketRefreshes4 = tmp56.pendingTicketRefreshes;
-                                      pendingTicketRefreshes4.delete(ticket.iframeId);
-                                      c5 = 3;
-                                      return { value: "IconComponent", done: "IconComponent" };
-                                    }
-                                  } catch (tmp56) {
-                                    if (0 === c3) {
-                                      c5 = 3;
-                                      throw tmp56;
-                                    } else if (1 === tmp58) {
-                                      context = 1;
-                                    } else {
-                                      context = 2;
+                                    } catch (tmp56) {
+                                      if (0 === c3) {
+                                        c5 = 3;
+                                        throw tmp56;
+                                      } else if (1 === tmp58) {
+                                        context = 1;
+                                      } else {
+                                        context = 2;
+                                      }
                                     }
                                   }
-                                }
-                              });
-                              refresh();
-                              return true;
+                                });
+                                refresh();
+                                return true;
+                              }
                             }
+                            return true;
                           }
                         }
                       }

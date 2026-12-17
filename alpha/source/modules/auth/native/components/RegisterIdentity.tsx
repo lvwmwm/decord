@@ -1,20 +1,20 @@
-// Module ID: 18346
-// Function ID: 18347
+// Module ID: 18385
+// Function ID: 18386
 // Name: RegisterIdentity
-// Dependencies: [5, 32, 19, 17, 18338, 18339, 21, 5310, 5852, 7395, 1507, 18347, 1091, 18335, 18353, 18354, 18337, 5840, 7414, 7417, 18355, 5845, 1114, 7392, 6773, 18356, 18357, 9365, 9366, 2]
+// Dependencies: [5, 32, 19, 17, 18377, 18378, 21, 5315, 5867, 7410, 1508, 18386, 1091, 18374, 18392, 18393, 18376, 5855, 7429, 7432, 18394, 5860, 1114, 7407, 6788, 18395, 18396, 9375, 9376, 2]
 // Exports: RegisterIdentity
 
-// Module 18346 (RegisterIdentity)
+// Module 18385 (RegisterIdentity)
 import intl3 from "intl" /* 1114 */;
-import PhoneOrEmailUtils from "PhoneOrEmailUtils" /* 7414 */;
+import PhoneOrEmailUtils from "PhoneOrEmailUtils" /* 7429 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import RegistrationUIStore from "RegistrationUIStore" /* 18338 */;
-import RegistrationConstants from "RegistrationConstants" /* 18339 */;
+import RegistrationUIStore from "RegistrationUIStore" /* 18377 */;
+import RegistrationConstants from "RegistrationConstants" /* 18378 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let c1, c4, dependencyMap, descriptor;
@@ -75,7 +75,7 @@ function RegisterIdentityBase(inputMode) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -143,7 +143,7 @@ function RegisterIdentityBase(inputMode) {
             c3 = 0;
             closure_128_8(false);
             c4 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp29) {
           closure_2 = tmp29;
@@ -160,15 +160,15 @@ function RegisterIdentityBase(inputMode) {
   };
   const tmp = dependencyMap;
   ({ headerText, controlComponent, subheader } = inputMode);
-  obj = inputMode(5852);
+  obj = inputMode(5867);
   const tmp2 = closure_16(45 * min(2, obj.useFontScale()));
   const tmp3 = setInputMode;
-  const tmp4 = setInputMode(7395)();
-  let obj2 = inputMode(1507);
+  const tmp4 = setInputMode(7410)();
+  let obj2 = inputMode(1508);
   dependencyMap = obj2.useNavigation();
   const tmp5 = closure_11((errors) => errors.errors);
   let message = tmp5;
-  let obj3 = inputMode(18347);
+  let obj3 = inputMode(18386);
   const identityRegistrationStep = obj3.useIdentityRegistrationStep(inputMode(1091).AuthStates.REGISTER_IDENTITY, inputMode);
   const loginEmail = identityRegistrationStep.loginEmail;
   const identityErrorMessage = identityRegistrationStep.identityErrorMessage;
@@ -176,7 +176,7 @@ function RegisterIdentityBase(inputMode) {
   ({ setLoginEmail, loginPhone, updateLoginPhone, preventSubmitIdentity, identityError } = identityRegistrationStep);
   [tmp8, c8] = loginEmail(identityErrorMessage.useState(false), 2);
   const tmp7 = loginEmail(identityErrorMessage.useState(false), 2);
-  let closure_9 = identityErrorMessage.useContext(inputMode(18335).TrackRegistrationContext);
+  let closure_9 = identityErrorMessage.useContext(inputMode(18374).TrackRegistrationContext);
   const items = [tmp5.message, identityErrorMessage];
   const memo = identityErrorMessage.useMemo(() => {
     message = identityErrorMessage;
@@ -185,23 +185,23 @@ function RegisterIdentityBase(inputMode) {
     }
     return message;
   }, items);
-  const tmp10 = setInputMode(18353);
+  const tmp10 = setInputMode(18392);
   tmp10(inputMode(1091).AuthStates.REGISTER_IDENTITY);
-  const tmp12 = setInputMode(18354);
-  let obj4 = inputMode(18337);
+  const tmp12 = setInputMode(18393);
+  let obj4 = inputMode(18376);
   tmp12(obj4.getPreviousRegistrationTransitionStep(inputMode(1091).AuthStates.REGISTER_IDENTITY));
-  setInputMode(5840)(() => {
+  setInputMode(5855)(() => {
     obj = { step: constants.ACCOUNT_IDENTITY, actionType: map1.VIEWED };
     closure_9(obj);
   });
   let obj5 = { headerText, subHeader: subheader, children: tmp17(tmp18, obj6) };
   obj6 = { style: tmp2.container, contentContainerStyle: tmp2.scrollContent, keyboardShouldPersistTaps: "handled", children: items1 };
   items1 = [controlComponent, , , ];
-  const tmp16 = setInputMode(7417);
-  items1[1] = closure_14(inputMode(18355).RegisterPhoneOrEmailInput, { loginPhone, loginEmail, setLoginPhone: updateLoginPhone, setLoginEmail, inputMode, onSubmit: handleSubmit, inputError: identityError, autoFocus: true });
+  const tmp16 = setInputMode(7432);
+  items1[1] = closure_14(inputMode(18394).RegisterPhoneOrEmailInput, { loginPhone, loginEmail, setLoginPhone: updateLoginPhone, setLoginEmail, inputMode, onSubmit: handleSubmit, inputError: identityError, autoFocus: true });
   let obj7 = { style: tmp2.button, children: closure_14(Button, obj8) };
   obj8 = { loading: tmp8, size: "lg", text: intl.string(inputMode(1114).t.PDTjLN), onPress: handleSubmit, disabled: preventSubmitIdentity };
-  Button = inputMode(5845).Button;
+  Button = inputMode(5860).Button;
   intl = inputMode(1114).intl;
   items1[2] = closure_14(c6, obj7);
   let tmp15Result = null;
@@ -211,7 +211,7 @@ function RegisterIdentityBase(inputMode) {
     tmp15Result = null;
     if ("" !== memo) {
       let obj9 = { style: tmp2.errors, children: memo };
-      tmp15Result = tmp15(tmp3(7392), obj9);
+      tmp15Result = tmp15(tmp3(7407), obj9);
     }
   }
   items1[3] = tmp15Result;
@@ -219,7 +219,7 @@ function RegisterIdentityBase(inputMode) {
   let tmp15Result4 = tmp15Result3;
   if (!tmp4) {
     const obj10 = { style: tmp2.page, children: tmp15Result3 };
-    tmp15Result4 = tmp15(tmp3(6773), obj10);
+    tmp15Result4 = tmp15(tmp3(6788), obj10);
   }
   return tmp15Result4;
 }
@@ -240,13 +240,13 @@ export function RegisterIdentity() {
   let intl;
   let obj5;
   let tmp8;
-  let obj = hasItem(5852);
+  let obj = hasItem(5867);
   const tmp3 = closure_16(45 * min(2, obj.useFontScale()));
-  let obj2 = hasItem(18356);
+  let obj2 = hasItem(18395);
   const deviceCountry = obj2.getDeviceCountry();
   hasItem = null != deviceCountry;
   if (hasItem) {
-    const EMAIL_FIRST_COUNTRIES = tmp(18357).EMAIL_FIRST_COUNTRIES;
+    const EMAIL_FIRST_COUNTRIES = tmp(18396).EMAIL_FIRST_COUNTRIES;
     hasItem = EMAIL_FIRST_COUNTRIES.has(deviceCountry);
   }
   let items = [hasItem];
@@ -277,7 +277,7 @@ export function RegisterIdentity() {
     metroImportAll();
     closure_2(memo[arg0].mode);
   }, items1);
-  const tmpResult = hasItem(9365);
+  const tmpResult = hasItem(9375);
   let obj3 = {
     pageWidth: 0,
     defaultIndex: 0,
@@ -306,7 +306,7 @@ export function RegisterIdentity() {
     controlComponent: closure_14(closure_6, obj5),
     headerText: intl.string(hasItem(1114).t.WEdDgv)
   };
-  obj5 = { style: tmp3.segmentedControl, children: closure_14(hasItem(9366).SegmentedControl, { state: segmentedControlState, keyboardShouldPersistTaps: "handled" }) };
+  obj5 = { style: tmp3.segmentedControl, children: closure_14(hasItem(9376).SegmentedControl, { state: segmentedControlState, keyboardShouldPersistTaps: "handled" }) };
   intl = tmp(1114).intl;
   return closure_14(RegisterIdentityBase, obj4);
 }

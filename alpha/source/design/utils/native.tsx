@@ -1,13 +1,13 @@
-// Module ID: 5470
-// Function ID: 5471
+// Module ID: 5476
+// Function ID: 5477
 // Name: native
-// Dependencies: [2, 5471, 5472, 5473, 5332]
+// Dependencies: [2, 5477, 5478, 5479, 5337]
 
-// Module 5470 (native)
-import themes from "themes" /* 5332 */;
-import getNodeText from "getNodeText" /* 5471 */;
-import mergeProps from "mergeProps" /* 5472 */;
-import useFocus from "useFocus" /* 5473 */;
+// Module 5476 (native)
+import themes from "themes" /* 5337 */;
+import getNodeText from "getNodeText" /* 5477 */;
+import mergeProps from "mergeProps" /* 5478 */;
+import useFocus from "useFocus" /* 5479 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("design/utils/native.tsx");

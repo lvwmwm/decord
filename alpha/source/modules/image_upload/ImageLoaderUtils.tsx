@@ -1,21 +1,21 @@
-// Module ID: 1451
-// Function ID: 1452
+// Module ID: 1452
+// Function ID: 1453
 // Name: ImageLoaderUtils
-// Dependencies: [32, 5, 1071, 1452, 1458, 1482, 1483, 1494, 1383, 1497, 1498, 1453, 2029, 12, 2]
+// Dependencies: [32, 5, 1071, 1453, 1459, 1483, 1484, 1495, 1383, 1498, 1499, 1454, 2030, 12, 2]
 // Exports: getBestMediaProxySize, getImageSrc, invalidateLoadedImage, isImageLoaded, loadImage
 
-// Module 1451 (ImageLoaderUtils)
+// Module 1452 (ImageLoaderUtils)
 import _modDef12 from "module_12" /* 12 */;
 import URLUtilsDefault from "URLUtils" /* 1383 */;
-import AttachmentImageLadderExperiment from "AttachmentImageLadderExperiment" /* 1452 */;
-import AttachmentImageLadder from "AttachmentImageLadder" /* 1453 */;
-import LRUCacheDefault from "LRUCache" /* 1458 */;
-import networkAwareRetryDefault from "networkAwareRetry" /* 1482 */;
-import NetworkUtilsDefault from "NetworkUtils" /* 1483 */;
-import _modDef1494 from "module_1494" /* 1494 */;
-import MediaAnimationUtils from "MediaAnimationUtils" /* 1497 */;
-import ImageUtils from "ImageUtils" /* 1498 */;
-import react_nativeDefault from "react-native" /* 2029 */;
+import AttachmentImageLadderExperiment from "AttachmentImageLadderExperiment" /* 1453 */;
+import AttachmentImageLadder from "AttachmentImageLadder" /* 1454 */;
+import LRUCacheDefault from "LRUCache" /* 1459 */;
+import networkAwareRetryDefault from "networkAwareRetry" /* 1483 */;
+import NetworkUtilsDefault from "NetworkUtils" /* 1484 */;
+import _modDef1495 from "module_1495" /* 1495 */;
+import MediaAnimationUtils from "MediaAnimationUtils" /* 1498 */;
+import ImageUtils from "ImageUtils" /* 1499 */;
+import react_nativeDefault from "react-native" /* 2030 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
@@ -55,7 +55,7 @@ let obj = function _loadImageAsset() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -120,7 +120,7 @@ let obj = function _loadImageAsset() {
             c3 = 0;
             if (signal.aborted) {
               c4 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             } else {
               closure_1 = null;
             }
@@ -138,7 +138,7 @@ let obj = function _loadImageAsset() {
           }
           handleImageLoad(closure_0, closure_1);
           c4 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp12) {
         if (0 === c3) {
@@ -171,7 +171,7 @@ obj = function _callbackWhenOnline() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -195,7 +195,7 @@ obj = function _callbackWhenOnline() {
           } else if (1 === c4) {
             c5 = 0;
             c6 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           } else if (arg0 === 1) {
             c6 = 3;
             throw value;
@@ -209,7 +209,7 @@ obj = function _callbackWhenOnline() {
               closure_0(false, closure_1);
             }
             c6 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp15) {
           if (0 === c5) {
@@ -273,7 +273,7 @@ function getSrcWithWidthAndHeight(quality) {
     if (!obj.isDiscordCdnUrl(src)) {
       let tmp5 = _slicedToArray(src.split("?"), 2);
       [tmp6, tmp7] = tmp5;
-      const tmp2Result = _modDef1494;
+      const tmp2Result = _modDef1495;
       const parsed = tmp2Result.parse(tmp7);
       delete tmp8[""];
       const items = [tmp6, parsed];
@@ -323,7 +323,7 @@ function getSrcWithWidthAndHeight(quality) {
       let text = tmp10;
       const tmp2Result3 = _modDef12;
       if (!tmp2Result3.isEmpty(tmp11)) {
-        _modDef1494;
+        _modDef1495;
         text = `${tmp10}?${obj10.stringify(tmp11)}`;
       }
       return text;

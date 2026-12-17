@@ -1,18 +1,18 @@
-// Module ID: 13078
-// Function ID: 13079
+// Module ID: 13143
+// Function ID: 13144
 // Name: TraitOptionDetails
-// Dependencies: [19, 17, 21, 5310, 575, 6290, 1114, 3669, 5831, 10331, 7764, 6611, 13079, 2]
+// Dependencies: [19, 17, 21, 5315, 575, 6305, 1114, 3672, 5846, 10341, 7779, 6626, 13144, 2]
 // Exports: default
 
-// Module 13078 (TraitOptionDetails)
+// Module 13143 (TraitOptionDetails)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef3669 from "module_3669" /* 3669 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import RarityBadgeDefault from "RarityBadge" /* 13079 */;
+import _modDef3672 from "module_3672" /* 3672 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import RarityBadgeDefault from "RarityBadge" /* 13144 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -52,7 +52,7 @@ function OptionDescription(option) {
           return React3(Text_Text.Text, obj, arg1);
         }
     };
-    formatResult = intl.format(_modDef3669.E6AfCb, obj);
+    formatResult = intl.format(_modDef3672.E6AfCb, obj);
   } else {
     const tmp2Result = require("CheckpointCustomizationUtils");
     formatResult = tmp2Result.getPlaintextAssetDescription(option);

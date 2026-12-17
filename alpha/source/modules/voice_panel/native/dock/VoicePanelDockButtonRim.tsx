@@ -1,14 +1,14 @@
-// Module ID: 18991
-// Function ID: 18992
+// Module ID: 19029
+// Function ID: 19030
 // Name: VoicePanelDockButtonRim
-// Dependencies: [32, 19, 17, 11793, 21, 5822, 575, 8181, 1660, 5857, 13536, 2]
+// Dependencies: [32, 19, 17, 11803, 21, 5837, 575, 8189, 1661, 5872, 13602, 2]
 
-// Module 18991 (VoicePanelDockButtonRim)
+// Module 19029 (VoicePanelDockButtonRim)
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5822 */;
-import timing_timing from "timing/timing" /* 5857 */;
-import inlineStyles from "inlineStyles" /* 8181 */;
-import VoicePanelDockConstants from "VoicePanelDockConstants" /* 11793 */;
+import useToken from "useToken" /* 5837 */;
+import timing_timing from "timing/timing" /* 5872 */;
+import inlineStyles from "inlineStyles" /* 8189 */;
+import VoicePanelDockConstants from "VoicePanelDockConstants" /* 11803 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

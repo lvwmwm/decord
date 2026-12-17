@@ -1,20 +1,20 @@
-// Module ID: 15451
-// Function ID: 15452
+// Module ID: 15488
+// Function ID: 15489
 // Name: ActivateDeviceError
-// Dependencies: [19, 17, 21, 5310, 6027, 8021, 15449, 5831, 1114, 5845, 2]
+// Dependencies: [19, 17, 21, 5315, 6042, 8037, 15486, 5846, 1114, 5860, 2]
 // Exports: ActivateDeviceError
 
-// Module 15451 (ActivateDeviceError)
+// Module 15488 (ActivateDeviceError)
 import react_native from "react-native" /* 17 */;
 import intl4 from "intl" /* 1114 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import components_Button_Button from "components/Button/Button" /* 5845 */;
-import FastImageDefault from "FastImage" /* 6027 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8021 */;
-import ActivateDeviceSharedStylesDefault from "ActivateDeviceSharedStyles" /* 15449 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import components_Button_Button from "components/Button/Button" /* 5860 */;
+import FastImageDefault from "FastImage" /* 6042 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8037 */;
+import ActivateDeviceSharedStylesDefault from "ActivateDeviceSharedStyles" /* 15486 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

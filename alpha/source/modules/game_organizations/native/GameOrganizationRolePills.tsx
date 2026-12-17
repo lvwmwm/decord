@@ -1,14 +1,14 @@
-// Module ID: 20969
-// Function ID: 20970
+// Module ID: 21007
+// Function ID: 21008
 // Name: GameOrganizationRolePills
-// Dependencies: [19, 17, 21, 5310, 2]
+// Dependencies: [19, 17, 21, 5315, 2]
 // Exports: default
 
-// Module 20969 (GameOrganizationRolePills)
+// Module 21007 (GameOrganizationRolePills)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;

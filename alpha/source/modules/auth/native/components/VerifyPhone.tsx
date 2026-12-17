@@ -1,18 +1,18 @@
-// Module ID: 18365
-// Function ID: 18366
+// Module ID: 18404
+// Function ID: 18405
 // Name: VerifyPhone
-// Dependencies: [5, 32, 19, 18338, 18339, 1071, 21, 18335, 18354, 5840, 7486, 1114, 7519, 18366, 7520, 2]
+// Dependencies: [5, 32, 19, 18377, 18378, 1071, 21, 18374, 18393, 5855, 7501, 1114, 7534, 18405, 7535, 2]
 // Exports: default
 
-// Module 18365 (VerifyPhone)
+// Module 18404 (VerifyPhone)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import RegistrationUIStore from "RegistrationUIStore" /* 18338 */;
-import RegistrationBailoutButtonDefault from "RegistrationBailoutButton" /* 18366 */;
+import RegistrationUIStore from "RegistrationUIStore" /* 18377 */;
+import RegistrationBailoutButtonDefault from "RegistrationBailoutButton" /* 18405 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import RegistrationConstants from "RegistrationConstants" /* 18339 */;
+import RegistrationConstants from "RegistrationConstants" /* 18378 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3, c4, closure_3;
@@ -53,8 +53,8 @@ export default function VerifyPhone(phone) {
   [tmp6, c6] = _slicedToArray(react.useState(false), 2);
   const tmp5 = _slicedToArray(react.useState(false), 2);
   let closure_7 = react.useRef(false);
-  const context = react.useContext(phone(18335).TrackRegistrationContext);
-  const tmp8 = onPhoneTokenReceived(18354);
+  const context = react.useContext(phone(18374).TrackRegistrationContext);
+  const tmp8 = onPhoneTokenReceived(18393);
   tmp8(closure_7(sourceState));
   const items = [context];
   const effect = react.useEffect(() => {
@@ -63,7 +63,7 @@ export default function VerifyPhone(phone) {
       context(obj);
     }
   }, items);
-  const tmp11 = onPhoneTokenReceived(5840)(() => {
+  const tmp11 = onPhoneTokenReceived(5855)(() => {
     let ref;
     return () => {
       let tmpResult;
@@ -88,7 +88,7 @@ export default function VerifyPhone(phone) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -156,7 +156,7 @@ export default function VerifyPhone(phone) {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp41) {
         closure_3 = tmp41;
@@ -186,7 +186,7 @@ export default function VerifyPhone(phone) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -217,7 +217,7 @@ export default function VerifyPhone(phone) {
         } else {
           _undefined(false);
           c3 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp11) {
         c3 = 3;
@@ -229,7 +229,7 @@ export default function VerifyPhone(phone) {
   const callback2 = useCallback2(function() {
     return closure_0(...arguments);
   }, items2);
-  onPhoneTokenReceived(7519)(callback2);
+  onPhoneTokenReceived(7534)(callback2);
   const items3 = [onBail];
   const memo = react.useMemo(() => {
     let tmp2 = null;
@@ -238,6 +238,6 @@ export default function VerifyPhone(phone) {
     }
     return tmp2;
   }, items3);
-  onPhoneTokenReceived(7520);
-  return <tmp16 title={title} description={description} error={tmp4} onCodeEntered={onCodeEntered} codeType={phone(7520).CodeType.NUMERIC} footer={memo} disabled={tmp6} loading={first} disableKeyboardAvoidingView />;
+  onPhoneTokenReceived(7535);
+  return <tmp16 title={title} description={description} error={tmp4} onCodeEntered={onCodeEntered} codeType={phone(7535).CodeType.NUMERIC} footer={memo} disabled={tmp6} loading={first} disableKeyboardAvoidingView />;
 };

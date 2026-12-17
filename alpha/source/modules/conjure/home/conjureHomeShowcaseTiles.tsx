@@ -1,24 +1,24 @@
-// Module ID: 19648
-// Function ID: 19649
+// Module ID: 19679
+// Function ID: 19680
 // Name: conjureHomeShowcaseTiles
-// Dependencies: [4451, 2]
+// Dependencies: [4454, 2]
 
-// Module 19648 (conjureHomeShowcaseTiles)
-import _modDef4451 from "module_4451" /* 4451 */;
+// Module 19679 (conjureHomeShowcaseTiles)
+import _modDef4454 from "module_4454" /* 4454 */;
 import size from "module_2" /* 2 */;
 
-const items = [{ id: "apps", title: _modDef4451["bvcT/Q"], description: _modDef4451.ArcJqa }, , , , , ];
-({ id: "apps", title: _modDef4451["bvcT/Q"], description: _modDef4451.ArcJqa });
-items[1] = { id: "bots", title: _modDef4451.KBHZfO, description: _modDef4451.qNmKhG };
-({ id: "bots", title: _modDef4451.KBHZfO, description: _modDef4451.qNmKhG });
-items[2] = { id: "games", title: _modDef4451["JU01/4"], description: _modDef4451.FXwLsv };
-({ id: "games", title: _modDef4451["JU01/4"], description: _modDef4451.FXwLsv });
-items[3] = { id: "automod", title: _modDef4451["+EKk4D"], description: _modDef4451.fpXK3z };
-({ id: "automod", title: _modDef4451["+EKk4D"], description: _modDef4451.fpXK3z });
-items[4] = { id: "overlay-widgets", title: _modDef4451.uVOH1p, description: _modDef4451.zm7y9u };
-({ id: "overlay-widgets", title: _modDef4451.uVOH1p, description: _modDef4451.zm7y9u });
-items[5] = { id: "profile-widgets", title: _modDef4451.GUb2zA, description: _modDef4451["v+F6qW"] };
-({ id: "profile-widgets", title: _modDef4451.GUb2zA, description: _modDef4451["v+F6qW"] });
+const items = [{ id: "apps", title: _modDef4454["bvcT/Q"], description: _modDef4454.ArcJqa }, , , , , ];
+({ id: "apps", title: _modDef4454["bvcT/Q"], description: _modDef4454.ArcJqa });
+items[1] = { id: "bots", title: _modDef4454.KBHZfO, description: _modDef4454.qNmKhG };
+({ id: "bots", title: _modDef4454.KBHZfO, description: _modDef4454.qNmKhG });
+items[2] = { id: "games", title: _modDef4454["JU01/4"], description: _modDef4454.FXwLsv };
+({ id: "games", title: _modDef4454["JU01/4"], description: _modDef4454.FXwLsv });
+items[3] = { id: "automod", title: _modDef4454["+EKk4D"], description: _modDef4454.fpXK3z };
+({ id: "automod", title: _modDef4454["+EKk4D"], description: _modDef4454.fpXK3z });
+items[4] = { id: "overlay-widgets", title: _modDef4454.uVOH1p, description: _modDef4454.zm7y9u };
+({ id: "overlay-widgets", title: _modDef4454.uVOH1p, description: _modDef4454.zm7y9u });
+items[5] = { id: "profile-widgets", title: _modDef4454.GUb2zA, description: _modDef4454["v+F6qW"] };
+({ id: "profile-widgets", title: _modDef4454.GUb2zA, description: _modDef4454["v+F6qW"] });
 const result = size.fileFinishedImporting("modules/conjure/home/conjureHomeShowcaseTiles.tsx");
 
 export const CONJURE_HOME_SHOWCASE_TILES = items;

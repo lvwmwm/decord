@@ -1,32 +1,32 @@
-// Module ID: 9208
-// Function ID: 9209
+// Module ID: 9218
+// Function ID: 9219
 // Name: PrivateChannelCallUtils
-// Dependencies: [5, 19, 5741, 8077, 5162, 5252, 5214, 1390, 1071, 1096, 6652, 21, 5973, 5874, 8076, 1109, 7478, 5978, 5740, 9209, 2126, 5878, 6144, 5739, 1114, 1259, 7764, 6659, 5896, 14804, 5753, 8091, 2]
+// Dependencies: [5, 19, 5756, 8093, 5167, 5257, 5219, 1391, 1071, 1096, 6667, 21, 5989, 5890, 8092, 1109, 7493, 5994, 5755, 9219, 2127, 5894, 6159, 5754, 1114, 1259, 7779, 6674, 5912, 14843, 5768, 8107, 2]
 // Exports: dismissVoiceChannelScreens, getVoiceChannelKey, getVoiceChannelKeyByChannelId, handleJoinCall, handleRedesignGroupDMCall, handleRedesignJoinCall, handleStartCall, hideVoiceChannelActionSheet, isVoiceChannelModalKey, maybeShowAgeGateModal, navigateToVoiceChannel, openChannelCallModal, openGuildVoiceModal, openVoiceChannelActionSheet, showGuardCallAlert
 
-// Module 9208 (PrivateChannelCallUtils)
+// Module 9218 (PrivateChannelCallUtils)
 import Fragment from "Fragment" /* 21 */;
 import AgeGateConstants from "AgeGateConstants" /* 1096 */;
 import intl4 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import asyncRequire from "asyncRequire" /* 2126 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5739 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5874 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
-import AgeGateUtils from "AgeGateUtils" /* 5973 */;
-import AgeGateModalActionCreators from "AgeGateModalActionCreators" /* 5978 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6144 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 6652 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7764 */;
-import StageChannelActionCreatorExtras from "StageChannelActionCreatorExtras" /* 8076 */;
+import asyncRequire from "asyncRequire" /* 2127 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5754 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5890 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5894 */;
+import AgeGateUtils from "AgeGateUtils" /* 5989 */;
+import AgeGateModalActionCreators from "AgeGateModalActionCreators" /* 5994 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6159 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 6667 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7779 */;
+import StageChannelActionCreatorExtras from "StageChannelActionCreatorExtras" /* 8092 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ActionSheetStore from "ActionSheetStore" /* 5741 */;
-import VoicePanelStore from "VoicePanelStore" /* 8077 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import RelationshipStore from "RelationshipStore" /* 5252 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
-import UserStore from "UserStore" /* 1390 */;
+import ActionSheetStore from "ActionSheetStore" /* 5756 */;
+import VoicePanelStore from "VoicePanelStore" /* 8093 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import RelationshipStore from "RelationshipStore" /* 5257 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
+import UserStore from "UserStore" /* 1391 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -38,7 +38,7 @@ let closure_14;
 let map1;
 let tmp2;
 let unpackModuleId;
-const ActionSheetActionCreatorsDefault = tmp2(5740);
+const ActionSheetActionCreatorsDefault = tmp2(5755);
 function openChannelCallModal(channel) {
   const obj = AgeGateUtils;
   if (!obj.maybeOpenAgeGateForVoiceChannel(channel.id)) {
@@ -103,7 +103,7 @@ function guardPrivateCallForChannel(id, fn) {
                 const obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "IconComponent", done: "IconComponent" };
+                return { value: "JSON", done: null };
               }
             } else {
               try {
@@ -133,7 +133,7 @@ function guardPrivateCallForChannel(id, fn) {
                 } else {
                   closure_128_0();
                   c2 = 3;
-                  return { value: "IconComponent", done: "IconComponent" };
+                  return { value: "JSON", done: null };
                 }
               } catch (tmp8) {
                 c2 = 3;
@@ -191,7 +191,7 @@ export function maybeShowAgeGateModal(channelId) {
   let obj = require("AgeGateUtils");
   const tmp = _require;
   if (obj.shouldShowAgeGateForChannelId(channelId)) {
-    const tmpResult = tmp(7478);
+    const tmpResult = tmp(7493);
     tmpResult.runAfterInteractions(() => {
       const obj = AgeGateModalActionCreators;
       obj.openAgeGateModal(AgeGateSource.NSFW_VOICE_CHANNEL, channelId);
@@ -202,7 +202,7 @@ export function openVoiceChannelActionSheet(channel) {
   const openLazy = ActionSheetActionCreatorsDefault.openLazy;
   ActionSheetActionCreatorsDefault;
   const obj = { channel };
-  const tmp2 = asyncRequire(9209, dependencyMap.paths);
+  const tmp2 = asyncRequire(9219, dependencyMap.paths);
   openLazy(tmp2, "" + c18 + "-" + channel.id, obj);
 }
 export function hideVoiceChannelActionSheet(id) {
@@ -261,7 +261,7 @@ export function handleJoinCall(channel, flag) {
           const obj5 = { value, done: true };
           return obj5;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -294,7 +294,7 @@ export function handleJoinCall(channel, flag) {
             return obj;
           } else if (!value) {
             c2 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
           const tmp6 = closure_1_22;
           if (closure_128_1) {
@@ -308,7 +308,7 @@ export function handleJoinCall(channel, flag) {
           const obj3 = c1(c2[22]);
           const voiceChannel = obj3.selectVoiceChannel(closure_128_0.id, closure_128_1);
           c2 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         } catch (tmp22) {
           c2 = 3;
           throw tmp22;
@@ -340,7 +340,7 @@ export function handleStartCall(channel, flag) {
           const obj4 = { value, done: true };
           return obj4;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -377,7 +377,7 @@ export function handleStartCall(channel, flag) {
             return obj;
           } else if (!value) {
             c3 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
           const tmp7 = closure_1_22;
           if (closure_129_1) {
@@ -403,7 +403,7 @@ export function handleStartCall(channel, flag) {
           }
           call(id, closure_129_1, tmp34, recipientId);
           c3 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         } catch (tmp42) {
           c3 = 3;
           throw tmp42;
@@ -456,7 +456,7 @@ export function handleRedesignGroupDMCall(id) {
           const obj5 = { value, done: true };
           return obj5;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -488,14 +488,14 @@ export function handleRedesignGroupDMCall(id) {
             return obj;
           } else if (!value) {
             c2 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
           const obj2 = tmp3(c2[28]);
           obj2.dismissKeyboard();
           const obj3 = c1(c2[31]);
           obj3.call(closure_128_0.id, closure_128_1, true);
           c2 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         } catch (tmp14) {
           c2 = 3;
           throw tmp14;
@@ -528,7 +528,7 @@ export function handleRedesignJoinCall(id) {
           const obj5 = { value, done: true };
           return obj5;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -560,14 +560,14 @@ export function handleRedesignJoinCall(id) {
             return obj;
           } else if (!value) {
             c2 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
           const obj2 = tmp3(c2[28]);
           obj2.dismissKeyboard();
           const obj3 = c1(c2[22]);
           const voiceChannel = obj3.selectVoiceChannel(closure_128_0.id, closure_128_1);
           c2 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         } catch (tmp16) {
           c2 = 3;
           throw tmp16;

@@ -1,24 +1,24 @@
-// Module ID: 18153
-// Function ID: 18154
+// Module ID: 18189
+// Function ID: 18190
 // Name: UserSettingsDesignSystemDragHandle
-// Dependencies: [19, 17, 1071, 21, 5310, 575, 5831, 6931, 5830, 5858, 7018, 6927, 10829, 6929, 2]
+// Dependencies: [19, 17, 1071, 21, 5315, 575, 5846, 6946, 5845, 5873, 7033, 6942, 10839, 6944, 2]
 // Exports: default
 
-// Module 18153 (UserSettingsDesignSystemDragHandle)
+// Module 18189 (UserSettingsDesignSystemDragHandle)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import Stack_Stack from "Stack/Stack" /* 5830 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import LinearGradientDefault from "LinearGradient" /* 5858 */;
-import TableRow3 from "TableRow" /* 6927 */;
-import Card_Card from "Card/Card" /* 6929 */;
-import DragHandle from "DragHandle" /* 6931 */;
-import TableRowGroup2 from "TableRowGroup" /* 7018 */;
-import SettingsIcon from "SettingsIcon" /* 10829 */;
+import Stack_Stack from "Stack/Stack" /* 5845 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import LinearGradientDefault from "LinearGradient" /* 5873 */;
+import TableRow3 from "TableRow" /* 6942 */;
+import Card_Card from "Card/Card" /* 6944 */;
+import DragHandle from "DragHandle" /* 6946 */;
+import TableRowGroup2 from "TableRowGroup" /* 7033 */;
+import SettingsIcon from "SettingsIcon" /* 10839 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let c3;

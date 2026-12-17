@@ -1,11 +1,11 @@
-// Module ID: 11997
-// Function ID: 11998
+// Module ID: 12007
+// Function ID: 12008
 // Name: SocialLayerStorefrontMobileEmbedExperiment
-// Dependencies: [1454, 2]
+// Dependencies: [1455, 2]
 // Exports: getIsEligibleForSocialLayerStorefrontMobileEmbed
 
-// Module 11997 (SocialLayerStorefrontMobileEmbedExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 12007 (SocialLayerStorefrontMobileEmbedExperiment)
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-08-social-layer-storefront-mobile-embed", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } };

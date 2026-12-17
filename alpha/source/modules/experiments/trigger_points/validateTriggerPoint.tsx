@@ -1,11 +1,11 @@
-// Module ID: 5734
-// Function ID: 5735
+// Module ID: 5749
+// Function ID: 5750
 // Name: validateTriggerPoint
-// Dependencies: [5729, 2]
+// Dependencies: [5744, 2]
 // Exports: validateAllExperiments, validateOneExperiment
 
-// Module 5734 (validateTriggerPoint)
-import ExperimentStore from "ExperimentStore" /* 5729 */;
+// Module 5749 (validateTriggerPoint)
+import ExperimentStore from "ExperimentStore" /* 5744 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/experiments/trigger_points/validateTriggerPoint.tsx");

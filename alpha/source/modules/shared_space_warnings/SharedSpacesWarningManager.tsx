@@ -1,18 +1,18 @@
-// Module ID: 20681
-// Function ID: 20682
+// Module ID: 20710
+// Function ID: 20711
 // Name: SharedSpacesWarningManager
-// Dependencies: [5162, 5515, 5252, 15813, 15811, 20682, 1091, 15814, 7690, 2]
+// Dependencies: [5167, 5521, 5257, 15851, 15849, 20711, 1091, 15852, 7705, 2]
 
-// Module 20681 (SharedSpacesWarningManager)
+// Module 20710 (SharedSpacesWarningManager)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import showVoiceChannelBlockedUserWarning2 from "showVoiceChannelBlockedUserWarning" /* 15814 */;
-import showGdmBlockedUserModal from "showGdmBlockedUserModal" /* 20682 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5515 */;
-import RelationshipStore from "RelationshipStore" /* 5252 */;
-import SharedSpacesWarningStore from "SharedSpacesWarningStore" /* 15813 */;
-import VoiceChannelBlockedUserStore from "VoiceChannelBlockedUserStore" /* 15811 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
+import showVoiceChannelBlockedUserWarning2 from "showVoiceChannelBlockedUserWarning" /* 15852 */;
+import showGdmBlockedUserModal from "showGdmBlockedUserModal" /* 20711 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5521 */;
+import RelationshipStore from "RelationshipStore" /* 5257 */;
+import SharedSpacesWarningStore from "SharedSpacesWarningStore" /* 15851 */;
+import VoiceChannelBlockedUserStore from "VoiceChannelBlockedUserStore" /* 15849 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7705 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -60,7 +60,7 @@ function handleAppStateChanged(state) {
           set = new Set(items);
           if (!metroImportAll(set)) {
             const items1 = [];
-            const showVoiceChannelBlockedUserWarning = tmp2(15814).showVoiceChannelBlockedUserWarning;
+            const showVoiceChannelBlockedUserWarning = tmp2(15852).showVoiceChannelBlockedUserWarning;
             showVoiceChannelBlockedUserWarning2;
             HermesBuiltin.arraySpread(items1, ignoredUsersForVoiceChannel, HermesBuiltin.arraySpread(items1, blockedUsersForVoiceChannel, 0));
             const result = showVoiceChannelBlockedUserWarning(channelId, items1[0]);

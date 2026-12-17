@@ -1,22 +1,25 @@
-// Module ID: 8363
-// Function ID: 8364
+// Module ID: 8371
+// Function ID: 8372
 // Name: ForumChannelAnalyticsManager
-// Dependencies: [5162, 2]
+// Dependencies: [5167, 8372, 2]
 
-// Module 8363 (ForumChannelAnalyticsManager)
-import ChannelStore from "ChannelStore" /* 5162 */;
+// Module 8371 (ForumChannelAnalyticsManager)
+import getForumChannelLayoutDefault from "getForumChannelLayout" /* 8372 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
 import size from "module_2" /* 2 */;
 
 let obj = Object.create((function ForumChannelAnalyticsManager() {
   const obj = Object.create(new.target.prototype);
+  obj.layouts = new Map();
   obj.setFilterTagIds = function setFilterTagIds(filterTagIds) {
     obj.filterTagIds = filterTagIds;
   };
   obj.setSortOrder = function setSortOrder(sortOrder) {
     obj.sortOrder = sortOrder;
   };
-  obj.setLayout = function setLayout(layout) {
-    obj.layout = layout;
+  obj.setLayout = function setLayout(arg0, arg1) {
+    const layouts = obj.layouts;
+    const result = layouts.set(arg0, arg1);
   };
   obj.setTagSetting = function setTagSetting(tagSetting) {
     obj.tagSetting = tagSetting;
@@ -44,16 +47,14 @@ let obj = Object.create((function ForumChannelAnalyticsManager() {
     return sortOrder;
   };
   obj.getLayoutAnalytics = function getLayoutAnalytics(id) {
-    let layout = obj.layout;
-    if (layout == null) {
-      const channel = ChannelStore.getChannel(id);
-      let defaultLayout;
-      if (channel != null) {
-        defaultLayout = channel.getDefaultLayout();
-      }
-      layout = defaultLayout;
+    const channel = ChannelStore.getChannel(id);
+    let tmp5Result;
+    if (null != channel) {
+      const layouts = obj.layouts;
+      const tmp5 = getForumChannelLayoutDefault;
+      tmp5Result = tmp5(channel, layouts.get(id));
     }
-    return layout;
+    return tmp5Result;
   };
   obj.getTagSettingAnalytics = function getTagSettingAnalytics(id) {
     let tagSetting = obj.tagSetting;
@@ -67,16 +68,20 @@ let obj = Object.create((function ForumChannelAnalyticsManager() {
     }
     return tagSetting;
   };
+  new Map();
   return obj;
 }).prototype);
+const map = new Map();
+obj.layouts = map;
 obj.setFilterTagIds = function setFilterTagIds(filterTagIds) {
   obj.filterTagIds = filterTagIds;
 };
 obj.setSortOrder = function setSortOrder(sortOrder) {
   obj.sortOrder = sortOrder;
 };
-obj.setLayout = function setLayout(layout) {
-  obj.layout = layout;
+obj.setLayout = function setLayout(arg0, arg1) {
+  const layouts = obj.layouts;
+  const result = layouts.set(arg0, arg1);
 };
 obj.setTagSetting = function setTagSetting(tagSetting) {
   obj.tagSetting = tagSetting;
@@ -104,16 +109,14 @@ obj.getSortOrderAnalytics = function getSortOrderAnalytics(id) {
   return sortOrder;
 };
 obj.getLayoutAnalytics = function getLayoutAnalytics(id) {
-  let layout = obj.layout;
-  if (layout == null) {
-    const channel = ChannelStore.getChannel(id);
-    let defaultLayout;
-    if (channel != null) {
-      defaultLayout = channel.getDefaultLayout();
-    }
-    layout = defaultLayout;
+  const channel = ChannelStore.getChannel(id);
+  let tmp5Result;
+  if (null != channel) {
+    const layouts = obj.layouts;
+    const tmp5 = getForumChannelLayoutDefault;
+    tmp5Result = tmp5(channel, layouts.get(id));
   }
-  return layout;
+  return tmp5Result;
 };
 obj.getTagSettingAnalytics = function getTagSettingAnalytics(id) {
   let tagSetting = obj.tagSetting;
@@ -127,6 +130,6 @@ obj.getTagSettingAnalytics = function getTagSettingAnalytics(id) {
   }
   return tagSetting;
 };
-const result = size.fileFinishedImporting("modules/forums/tracking/ForumChannelAnalyticsManager.tsx");
+let result = size.fileFinishedImporting("modules/forums/tracking/ForumChannelAnalyticsManager.tsx");
 
 export default obj;

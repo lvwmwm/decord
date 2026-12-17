@@ -1,12 +1,12 @@
-// Module ID: 10741
-// Function ID: 10742
+// Module ID: 10751
+// Function ID: 10752
 // Name: GuildSpaceExperiment
-// Dependencies: [1071, 1454, 2]
+// Dependencies: [1071, 1455, 2]
 // Exports: getGuildSpaceExperimentEnabled, useGuildSpaceExperimentEnabled
 
-// Module 10741 (GuildSpaceExperiment)
+// Module 10751 (GuildSpaceExperiment)
 import Constants from "Constants" /* 1071 */;
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 const EMPTY_STRING_SNOWFLAKE_ID = Constants.EMPTY_STRING_SNOWFLAKE_ID;

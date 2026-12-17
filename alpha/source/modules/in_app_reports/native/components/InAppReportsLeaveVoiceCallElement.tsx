@@ -1,17 +1,17 @@
-// Module ID: 15221
-// Function ID: 15222
+// Module ID: 15262
+// Function ID: 15263
 // Name: InAppReportsLeaveVoiceCallElement
-// Dependencies: [32, 19, 5214, 1071, 21, 5927, 504, 6927, 1114, 5831, 9196, 6144, 5690, 2]
+// Dependencies: [32, 19, 5219, 1071, 21, 5943, 504, 6942, 1114, 5846, 9206, 6159, 5706, 2]
 // Exports: default
 
-// Module 15221 (InAppReportsLeaveVoiceCallElement)
+// Module 15262 (InAppReportsLeaveVoiceCallElement)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5690 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6144 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5706 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6159 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -32,7 +32,7 @@ export default function LeaveVoiceCallElement(channel) {
   dependencyMap = undefined;
   _slicedToArray = undefined;
   let tmp = dependencyMap;
-  const tmp2 = reportId(5927)(channel);
+  const tmp2 = reportId(5943)(channel);
   [tmp4, c2] = _slicedToArray(react.useState(false), 2);
   const tmp3 = _slicedToArray(react.useState(false), 2);
   let obj = channel(504);
@@ -41,10 +41,10 @@ export default function LeaveVoiceCallElement(channel) {
     tmp4 = !obj.useStateFromStores(items, () => SelectedChannelStore.getVoiceChannelId() === channel.id);
   }
   _slicedToArray = tmp4;
-  const TableRow = tmp5(6927).TableRow;
+  const TableRow = tmp5(6942).TableRow;
   const intl = tmp5(1114).intl;
   const obj3 = { variant: "body-xs/medium", color: "text-subtle", children: intl2.formatToPlainString(tmp5(1114).t["TUtm8/"], { channelName: tmp2 }) };
-  const Text = tmp5(5831).Text;
+  const Text = tmp5(5846).Text;
   intl2 = tmp5(1114).intl;
   return <TableRow label={intl.string(channel(1114).t["UHz/AS"])} subLabel={null} icon={null} variant="danger" disabled={tmp4} onPress={function leaveCall() {
     const tmp = closure_3 || SelectedChannelStore.getVoiceChannelId() !== channel.id;

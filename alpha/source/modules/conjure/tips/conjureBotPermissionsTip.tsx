@@ -1,10 +1,10 @@
-// Module ID: 19441
-// Function ID: 19442
+// Module ID: 19472
+// Function ID: 19473
 // Name: conjureBotPermissionsTip
 // Dependencies: [1083, 2]
 // Exports: allowableTipBotPermissions, botPermissionsHintCopy, isBotPermissionsReviewPending, resolveBotPermissionsTip
 
-// Module 19441 (conjureBotPermissionsTip)
+// Module 19472 (conjureBotPermissionsTip)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import size from "module_2" /* 2 */;
 

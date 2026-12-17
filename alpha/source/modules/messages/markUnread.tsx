@@ -1,21 +1,21 @@
-// Module ID: 10990
-// Function ID: 10991
+// Module ID: 11000
+// Function ID: 11001
 // Name: markUnread
-// Dependencies: [5, 5244, 5162, 6238, 5498, 1390, 1071, 3, 11, 8351, 1288, 2]
+// Dependencies: [5, 5249, 5167, 6253, 5504, 1391, 1071, 3, 11, 8359, 1288, 2]
 // Exports: default
 
-// Module 10990 (markUnread)
+// Module 11000 (markUnread)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import ReadStateStore from "ReadStateStore" /* 5498 */;
-import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8351 */;
+import ReadStateStore from "ReadStateStore" /* 5504 */;
+import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8359 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5244 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import MessageStore from "MessageStore" /* 6238 */;
-import UserStore from "UserStore" /* 1390 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5249 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import MessageStore from "MessageStore" /* 6253 */;
+import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
 
 let channel, closure_2, closure_3, closure_4, currentUser, messages;
@@ -37,7 +37,7 @@ let body = function _markUnread() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -100,7 +100,7 @@ let body = function _markUnread() {
                 closure_131_12(channelId, id, c4);
               }
               c5 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             }
           } else if (1 === c4) {
             if (arg0 === 1) {

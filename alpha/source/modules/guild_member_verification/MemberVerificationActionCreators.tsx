@@ -1,19 +1,19 @@
-// Module ID: 6730
-// Function ID: 6731
+// Module ID: 6745
+// Function ID: 6746
 // Name: MemberVerificationActionCreators
-// Dependencies: [5, 5216, 5223, 5929, 1390, 1071, 1288, 5930, 572, 6731, 6735, 5345, 6736, 5738, 1114, 5984, 6753, 5059, 1259, 2]
+// Dependencies: [5, 5221, 5228, 5945, 1391, 1071, 1288, 5946, 572, 6746, 6750, 5350, 6751, 5753, 1114, 5999, 6768, 5062, 1259, 2]
 // Exports: showCoachmark
 
-// Module 6730 (MemberVerificationActionCreators)
+// Module 6745 (MemberVerificationActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import InviteCodeUtils from "InviteCodeUtils" /* 5930 */;
+import InviteCodeUtils from "InviteCodeUtils" /* 5946 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ImpersonateStore from "ImpersonateStore" /* 5216 */;
-import GuildMemberStore from "GuildMemberStore" /* 5223 */;
-import InviteStore from "InviteStore" /* 5929 */;
-import UserStore from "UserStore" /* 1390 */;
+import ImpersonateStore from "ImpersonateStore" /* 5221 */;
+import GuildMemberStore from "GuildMemberStore" /* 5228 */;
+import InviteStore from "InviteStore" /* 5945 */;
+import UserStore from "UserStore" /* 1391 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -63,7 +63,7 @@ let obj = function _fetchVerificationForm() {
       const obj7 = { type: "MEMBER_VERIFICATION_FORM_FETCH_FAIL", guildId };
       const obj5 = closure_132_1(closure_132_2[8]);
       obj5.dispatch(obj7);
-      closure_1 = await "IconComponent";
+      closure_1 = await "JSON";
       if (null == closure_1.body) {
         throw closure_1;
       }
@@ -101,7 +101,7 @@ obj = function _updateVerificationForm() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -141,7 +141,7 @@ obj = function _updateVerificationForm() {
             const obj5 = closure_133_1(closure_133_2[8]);
             obj5.dispatch(obj7);
             c7 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp5) {
           c7 = 3;
@@ -169,7 +169,7 @@ obj = function _updateVerificationFormDescription() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -209,7 +209,7 @@ obj = function _updateVerificationFormDescription() {
             const obj5 = closure_131_1(closure_131_2[8]);
             obj5.dispatch(obj7);
             c5 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp5) {
           c5 = 3;
@@ -237,7 +237,7 @@ obj = function _enableVerificationForm() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -268,7 +268,7 @@ obj = function _enableVerificationForm() {
             return { value, done: true };
           } else {
             c2 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp4) {
           c2 = 3;
@@ -304,7 +304,7 @@ obj = function _submitVerificationForm() {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -328,7 +328,7 @@ obj = function _submitVerificationForm() {
               body = undefined;
               c8 = 1;
               c9 = 1;
-              return { value: "format", done: 1 };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === c8) {
             if (arg0 === 1) {
@@ -342,7 +342,7 @@ obj = function _submitVerificationForm() {
               const obj11 = closure_133_0(closure_133_2[10]);
               const result = obj11.updateImpersonatedData(guildId, obj6);
               c9 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             } else {
               c7 = 1;
               const HTTP = closure_133_0(closure_133_2[6]).HTTP;

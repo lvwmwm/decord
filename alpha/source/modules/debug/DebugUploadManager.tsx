@@ -1,15 +1,15 @@
-// Module ID: 11093
-// Function ID: 11094
+// Module ID: 11103
+// Function ID: 11104
 // Name: DebugUploadManager
-// Dependencies: [5, 5162, 3, 17, 5984, 5717, 11094, 7, 11095, 11097, 1368, 9911, 11098, 11099, 11100, 11101, 2]
+// Dependencies: [5, 5167, 3, 17, 5999, 5732, 11104, 7, 11105, 11107, 1368, 9921, 11108, 11109, 11110, 11111, 2]
 // Exports: uploadDebugLogFiles
 
-// Module 11093 (DebugUploadManager)
+// Module 11103 (DebugUploadManager)
 import LoggerDefault from "Logger" /* 3 */;
 import LogAggregatorAll from "LogAggregator" /* 7 */;
 import react_native from "react-native" /* 17 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
 import size from "module_2" /* 2 */;
 
 let appFirstVisibleTimestamp, body, message;
@@ -45,7 +45,7 @@ let obj = function _uploadDebugLogFiles() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -104,7 +104,7 @@ let obj = function _uploadDebugLogFiles() {
           } else {
             c5 = 0;
             c7 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp33) {
           closure_4 = tmp33;
@@ -149,7 +149,7 @@ obj = function _uploadAppLogFiles() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         let tmp80;
@@ -308,7 +308,7 @@ obj = function _uploadAppLogFiles() {
               return obj13;
             }
             c7 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
           c5 = 3;
           appFirstVisibleTimestamp = closure_131_8;

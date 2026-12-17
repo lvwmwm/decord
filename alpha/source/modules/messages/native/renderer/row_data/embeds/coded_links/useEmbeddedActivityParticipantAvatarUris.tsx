@@ -1,14 +1,14 @@
-// Module ID: 15030
-// Function ID: 15031
+// Module ID: 15071
+// Function ID: 15072
 // Name: useEmbeddedActivityParticipantAvatarUris
-// Dependencies: [19, 5161, 1390, 1258, 563, 2]
+// Dependencies: [19, 5166, 1391, 1258, 563, 2]
 // Exports: default, getEmbeddedActivityParticipantAvatarUris
 
-// Module 15030 (useEmbeddedActivityParticipantAvatarUris)
+// Module 15071 (useEmbeddedActivityParticipantAvatarUris)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import react from "react" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5161 */;
-import UserStore from "UserStore" /* 1390 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5166 */;
+import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/native/renderer/row_data/embeds/coded_links/useEmbeddedActivityParticipantAvatarUris.tsx");

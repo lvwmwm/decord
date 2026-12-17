@@ -1,14 +1,14 @@
-// Module ID: 16117
-// Function ID: 16118
+// Module ID: 16156
+// Function ID: 16157
 // Name: clipPOVOverlap
-// Dependencies: [6644, 1071, 1408, 16118, 2]
+// Dependencies: [6659, 1071, 1409, 16157, 2]
 // Exports: getClipAttachmentPOVWindow, getClipPOVOverlapMilliseconds, getClipPOVWindow
 
-// Module 16117 (clipPOVOverlap)
+// Module 16156 (clipPOVOverlap)
 import Constants from "Constants" /* 1071 */;
-import FlagUtils from "FlagUtils" /* 1408 */;
-import ClipsConstants from "ClipsConstants" /* 6644 */;
-import getPOVExportTargetDefault from "getPOVExportTarget" /* 16118 */;
+import FlagUtils from "FlagUtils" /* 1409 */;
+import ClipsConstants from "ClipsConstants" /* 6659 */;
+import getPOVExportTargetDefault from "getPOVExportTarget" /* 16157 */;
 import size from "module_2" /* 2 */;
 
 const ClipType = ClipsConstants.ClipType;

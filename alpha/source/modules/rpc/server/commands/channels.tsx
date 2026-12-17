@@ -1,30 +1,30 @@
-// Module ID: 16516
-// Function ID: 16517
+// Module ID: 16555
+// Function ID: 16556
 // Name: channels
-// Dependencies: [32, 5, 5165, 5162, 5174, 5242, 5515, 5214, 6151, 5511, 5989, 1071, 16495, 5502, 7861, 10919, 16498, 14449, 16502, 5947, 7864, 12, 7855, 5508, 6144, 5918, 1100, 8060, 2]
+// Dependencies: [32, 5, 5170, 5167, 5179, 5247, 5521, 5219, 6166, 5517, 6004, 1071, 16534, 5508, 7876, 10929, 16537, 14484, 16541, 5963, 7879, 12, 7870, 5514, 6159, 5934, 1100, 8076, 2]
 
-// Module 16516 (channels)
-import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5508 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 5947 */;
-import isPostMessageSocketDefault from "isPostMessageSocket" /* 7855 */;
-import RPCErrorDefault from "RPCError" /* 7861 */;
-import botScopedAccess from "botScopedAccess" /* 7864 */;
-import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 8060 */;
-import RPCHelpers from "RPCHelpers" /* 14449 */;
-import guildVoice from "guildVoice" /* 16498 */;
+// Module 16555 (channels)
+import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5514 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 5963 */;
+import isPostMessageSocketDefault from "isPostMessageSocket" /* 7870 */;
+import RPCErrorDefault from "RPCError" /* 7876 */;
+import botScopedAccess from "botScopedAccess" /* 7879 */;
+import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 8076 */;
+import RPCHelpers from "RPCHelpers" /* 14484 */;
+import guildVoice from "guildVoice" /* 16537 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelRecord from "ChannelRecord" /* 5165 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import GuildStore from "GuildStore" /* 5174 */;
-import PermissionStore from "PermissionStore" /* 5242 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5515 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
-import SpeakingStore from "SpeakingStore" /* 6151 */;
-import VoiceStateStore from "VoiceStateStore" /* 5511 */;
-import Constants_mod from "Constants" /* 5989 */;
+import ChannelRecord from "ChannelRecord" /* 5170 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import GuildStore from "GuildStore" /* 5179 */;
+import PermissionStore from "PermissionStore" /* 5247 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5521 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
+import SpeakingStore from "SpeakingStore" /* 6166 */;
+import VoiceStateStore from "VoiceStateStore" /* 5517 */;
+import Constants_mod from "Constants" /* 6004 */;
 import Constants_mod2 from "Constants" /* 1071 */;
-import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16502 */;
+import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16541 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6, speaking_available, state;
@@ -65,10 +65,10 @@ let obj = function _validateUserAllowsJoiningVoice() {
         const tmp11 = new closure_130_1(closure_130_2[14])(obj, "The user has not allowed this app to join voice channels");
         throw tmp11;
       }
-      await "IconComponent";
+      await "JSON";
       closure_2 = tmp4;
       ({ frame: c0, iframeId: c1 } = closure_0);
-      return "format";
+      return "formatToPlainString";
     })();
     iter.next();
     return iter;
@@ -90,7 +90,7 @@ obj = function _getGuildVoiceSnapshot() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -271,12 +271,12 @@ let obj4 = {
     const socket = args.socket;
     let guild;
     const botScopeOnly = args.botScopeOnly;
-    obj = socket(16498);
+    obj = socket(16537);
     if (obj.isGuildVoiceSocket(socket)) {
       const self3 = this;
       const self4 = this;
       const obj3 = { errorCode: constants3.INVALID_GUILD };
-      const tmp15 = new guild(7861)(obj3, "Invalid guild");
+      const tmp15 = new guild(7876)(obj3, "Invalid guild");
       throw tmp15;
     }
     const obj2 = guild(12);
@@ -292,7 +292,7 @@ let obj4 = {
           const self = this;
           const self2 = this;
           const obj4 = { errorCode: constants3.INVALID_GUILD };
-          const tmp3Result = tmp3(7861);
+          const tmp3Result = tmp3(7876);
           const tmp3Result1 = new tmp3Result(obj4, "Invalid guild id: " + guild_id);
           throw tmp3Result1;
         } else {
@@ -363,7 +363,7 @@ let obj6 = {
     socket = socket.socket;
     let tmp3;
     if (isPostMessageSocketDefault(socket)) {
-      tmp3 = tmp(5508)(socket.context.surface);
+      tmp3 = tmp(5514)(socket.context.surface);
     }
     const channel = ChannelStore.getChannel(tmp3);
     if (null == channel) {
@@ -393,7 +393,7 @@ let obj8 = {
   handler(args) {
     let server;
     let socket;
-    const f112783 = function(type) {
+    const f113047 = function(type) {
       if (null == type) {
         const _HermesInternal = HermesInternal;
         const self5 = this;
@@ -611,8 +611,8 @@ let obj8 = {
           const tmp = new channel_id(flag2[14])(obj, "Request to select voice channel timed out.");
           throw tmp;
         });
-        const then = catchPromise.then(f112783).then;
-        catchPromise.then(f112783);
+        const then = catchPromise.then(f113047).then;
+        catchPromise.then(f113047);
         let closure_0 = obj9(function*(arg0, value) {
           function validateUserAllowsJoiningVoice() {
             return closure_1_18(...arguments);
@@ -628,7 +628,7 @@ let obj8 = {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             }
           } else {
             try {
@@ -671,7 +671,7 @@ let obj8 = {
                   }
                   c5 = 1;
                   c6 = 1;
-                  return { value: "format", done: 1 };
+                  return { value: "formatToPlainString", done: true };
                 }
               } else {
                 if (1 === c5) {

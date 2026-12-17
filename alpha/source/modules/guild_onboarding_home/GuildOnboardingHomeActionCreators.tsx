@@ -1,20 +1,20 @@
-// Module ID: 13405
-// Function ID: 13406
+// Module ID: 13471
+// Function ID: 13472
 // Name: GuildOnboardingHomeActionCreators
-// Dependencies: [5, 5216, 5162, 7835, 8371, 1071, 572, 1288, 7836, 1259, 5871, 11, 2]
+// Dependencies: [5, 5221, 5167, 7850, 8381, 1071, 572, 1288, 7851, 1259, 5886, 11, 2]
 // Exports: clearNewMemberActions, completeNewMemberAction, fetchGuildHomeSettings, fetchNewMemberActions, selectHomeResourceChannel, selectNewMemberActionChannel
 
-// Module 13405 (GuildOnboardingHomeActionCreators)
+// Module 13471 (GuildOnboardingHomeActionCreators)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import transitionToChannel from "transitionToChannel" /* 5871 */;
+import transitionToChannel from "transitionToChannel" /* 5886 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ImpersonateStore from "ImpersonateStore" /* 5216 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7835 */;
-import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8371 */;
+import ImpersonateStore from "ImpersonateStore" /* 5221 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7850 */;
+import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8381 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -40,7 +40,7 @@ let obj = function _fetchGuildHomeSettings() {
       const obj10 = { type: "GUILD_HOME_SETTINGS_FETCH_FAIL", guildId };
       const obj3 = closure_130_1(closure_130_2[6]);
       obj3.dispatch(obj10);
-      body = await "IconComponent";
+      body = await "JSON";
       const obj8 = closure_130_0(closure_130_2[8]);
       const tmp = obj8.settingsFromServer(body.body);
       const obj13 = { type: "GUILD_HOME_SETTINGS_FETCH_SUCCESS", guildId, homeSettings: tmp };
@@ -68,7 +68,7 @@ obj = function _fetchNewMemberActions() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -122,7 +122,7 @@ obj = function _fetchNewMemberActions() {
             return { value: tmp, done: true };
           }
           c6 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         } catch (tmp18) {
           closure_3 = tmp18;
           if (0 === c4) {
@@ -152,7 +152,7 @@ obj = function _clearNewMemberActions() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -199,7 +199,7 @@ obj = function _clearNewMemberActions() {
               c4 = 0;
             }
             c6 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp18) {
           closure_3 = tmp18;

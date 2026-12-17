@@ -1,24 +1,24 @@
-// Module ID: 19291
-// Function ID: 19292
+// Module ID: 19326
+// Function ID: 19327
 // Name: ConjureAppIdentity
-// Dependencies: [32, 5, 19, 17, 21, 575, 5310, 6641, 6653, 19244, 1114, 4451, 1498, 19282, 10219, 10971, 10131, 16680, 6929, 19292, 6027, 5830, 7040, 5490, 5831, 7525, 2]
+// Dependencies: [32, 5, 19, 17, 21, 575, 5315, 6656, 6668, 19278, 1114, 4454, 1499, 19317, 10229, 10981, 10141, 16716, 6944, 19327, 6042, 5845, 7055, 5496, 5846, 7540, 2]
 // Exports: ConjureAppIdentitySection
 
-// Module 19291 (ConjureAppIdentity)
+// Module 19326 (ConjureAppIdentity)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
-import _modDef4451 from "module_4451" /* 4451 */;
-import FastImageDefault from "FastImage" /* 6027 */;
-import ImagePickerDefault from "ImagePicker" /* 6653 */;
-import Card_Card from "Card/Card" /* 6929 */;
-import UploadIcon from "UploadIcon" /* 10219 */;
-import MagicWandIcon from "MagicWandIcon" /* 10971 */;
+import _modDef4454 from "module_4454" /* 4454 */;
+import FastImageDefault from "FastImage" /* 6042 */;
+import ImagePickerDefault from "ImagePicker" /* 6668 */;
+import Card_Card from "Card/Card" /* 6944 */;
+import UploadIcon from "UploadIcon" /* 10229 */;
+import MagicWandIcon from "MagicWandIcon" /* 10981 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size_mod from "module_2" /* 2 */;
 
 let c3, c4, importDefault;
@@ -72,7 +72,7 @@ let value = function _pickConjureAppIcon() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -204,7 +204,7 @@ class ConjureAppIconTile {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c2;
@@ -230,7 +230,7 @@ class ConjureAppIconTile {
           } else if (1 === c3) {
             c2 = 0;
             c4 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           } else if (arg0 === 1) {
             c4 = 3;
             throw value;
@@ -251,7 +251,7 @@ class ConjureAppIconTile {
               }
             }
             c4 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp18) {
           if (0 === c2) {
@@ -272,7 +272,7 @@ class ConjureAppIconTile {
         const obj = { label: intl.string(intl4.t["MsUY/S"]), IconComponent: UploadIcon.UploadIcon, action };
         intl = intl4.intl;
         const items = [obj, ];
-        const obj2 = { label: intl2.string(_modDef4451.vrKnie), IconComponent: MagicWandIcon.MagicWandIcon, action: tmp };
+        const obj2 = { label: intl2.string(_modDef4454.vrKnie), IconComponent: MagicWandIcon.MagicWandIcon, action: tmp };
         intl2 = intl4.intl;
         items[1] = obj2;
         tmp2 = items;
@@ -338,7 +338,7 @@ function IconTileCard(arg0) {
   t = tmp4(1114).t;
   if (null == iconURL) {
     const obj2 = { size: "md", color: nativeDefault.colors.ICON_MUTED };
-    const ImagePlusIcon = tmp4(19292).ImagePlusIcon;
+    const ImagePlusIcon = tmp4(19327).ImagePlusIcon;
     tmp3Result = tmp3(ImagePlusIcon, obj2);
   } else {
     const obj3 = { source: obj4, style: tmp.tileImage, resizeMode: "cover" };
@@ -398,27 +398,27 @@ export function ConjureAppIdentitySection(nameError) {
     }
   }, items);
   const obj = { spacing: nativeDefault.space.PX_8, children: items2 };
-  const Stack = nameError(5830).Stack;
+  const Stack = nameError(5845).Stack;
   const obj2 = { style: tmp.nameRow, children: items1 };
   items1 = [closure_7(ConjureAppIconTile, { iconURL, size: first1, disabled: flag, onChange: onIconChange, onError: tmp4 }), ];
   const obj3 = { style: tmp.nameField, onLayout: callback, children: closure_7(TextInput, obj4) };
-  obj4 = { label: intl.string(_modDef4451.GWBCF9), value: name, onChange: onNameChange, maxLength: nameError(5490).MAX_PROJECT_NAME_LENGTH, disabled: flag, errorMessage: nameError };
-  TextInput = nameError(7040).TextInput;
+  obj4 = { label: intl.string(_modDef4454.GWBCF9), value: name, onChange: onNameChange, maxLength: nameError(5496).MAX_PROJECT_NAME_LENGTH, disabled: flag, errorMessage: nameError };
+  TextInput = nameError(7055).TextInput;
   intl = nameError(1114).intl;
   items1[1] = closure_7(View, obj3);
   items2 = [closure_8(View, obj2), ];
   let tmp14Result = null;
   const tmp9 = closure_9;
   if (null != first) {
-    const obj5 = { accessibilityLiveRegion: "polite", children: closure_7(nameError(5831).Text, obj6) };
+    const obj5 = { accessibilityLiveRegion: "polite", children: closure_7(nameError(5846).Text, obj6) };
     obj6 = { variant: "body-xs/normal", color: "text-feedback-critical", children: first };
     tmp14Result = tmp14(tmp13, obj5);
   }
   const obj7 = { children: items3 };
   items2[1] = tmp14Result;
   items3 = [closure_8(Stack, obj), ];
-  const obj8 = { label: intl2.string(_modDef4451.ynaGa1), placeholder: intl3.string(_modDef4451["I+3UTL"]), value: description, onChange: onDescriptionChange, maxLength: nameError(5490).MAX_APP_DESCRIPTION_LENGTH, disabled: flag };
-  const TextArea = tmp10(7525).TextArea;
+  const obj8 = { label: intl2.string(_modDef4454.ynaGa1), placeholder: intl3.string(_modDef4454["I+3UTL"]), value: description, onChange: onDescriptionChange, maxLength: nameError(5496).MAX_APP_DESCRIPTION_LENGTH, disabled: flag };
+  const TextArea = tmp10(7540).TextArea;
   intl2 = tmp10(1114).intl;
   intl3 = tmp10(1114).intl;
   items3[1] = closure_7(TextArea, obj8);

@@ -1,13 +1,13 @@
-// Module ID: 7921
-// Function ID: 7922
+// Module ID: 7937
+// Function ID: 7938
 // Name: leaveFrame
-// Dependencies: [5500, 1258, 572, 2]
+// Dependencies: [5506, 1258, 572, 2]
 // Exports: leaveFrame
 
-// Module 7921 (leaveFrame)
+// Module 7937 (leaveFrame)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import FramesStore from "FramesStore" /* 5500 */;
+import FramesStore from "FramesStore" /* 5506 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/frames/leaveFrame.tsx");
@@ -21,8 +21,8 @@ export function leaveFrame(id) {
   }
   const frame = FramesStore.getFrame(id);
   if (null != frame) {
-    const obj7 = { type: "FRAME_STOP", applicationId: null, frameId: null };
-    ({ applicationId: obj5.applicationId, id: obj5.frameId } = frame);
+    const obj7 = { type: "FRAME_STOP", surface: null, applicationId: null, frameId: null };
+    ({ surface: obj5.surface, applicationId: obj5.applicationId, id: obj5.frameId } = frame);
     const obj4 = DispatcherDefault;
     obj4.dispatch(obj7);
   }

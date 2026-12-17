@@ -1,8 +1,8 @@
-// Module ID: 5461
-// Function ID: 5462
+// Module ID: 5466
+// Function ID: 5467
 // Dependencies: [2]
 
-// Module 5461
+// Module 5466
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/rive/native/NitroQuestOrbsMultiplier.riv.js");

@@ -1,10 +1,10 @@
-// Module ID: 5214
-// Function ID: 5215
+// Module ID: 5219
+// Function ID: 5220
 // Name: SelectedChannelStore
-// Dependencies: [5215, 5165, 502, 5162, 5241, 5174, 2138, 5242, 5342, 1071, 5168, 510, 12, 1258, 1083, 5481, 1100, 15312, 504, 572, 2]
+// Dependencies: [5220, 5170, 502, 5167, 5246, 5179, 2139, 5247, 5347, 1071, 5173, 510, 12, 1258, 1083, 5487, 1100, 15349, 504, 572, 2]
 // Exports: findFirstVoiceChannelId, handleConnectionOpen
 
-// Module 5214 (SelectedChannelStore)
+// Module 5219 (SelectedChannelStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage3 from "Storage" /* 510 */;
@@ -12,18 +12,18 @@ import DispatcherDefault from "Dispatcher" /* 572 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import router_utils from "router_utils" /* 1100 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import ChannelConstants from "ChannelConstants" /* 5168 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5481 */;
-import isAccessibleNonStaticChannelPathDefault from "isAccessibleNonStaticChannelPath" /* 15312 */;
-import GatedChannelStore from "GatedChannelStore" /* 5215 */;
-import ChannelRecord from "ChannelRecord" /* 5165 */;
+import ChannelConstants from "ChannelConstants" /* 5173 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5487 */;
+import isAccessibleNonStaticChannelPathDefault from "isAccessibleNonStaticChannelPath" /* 15349 */;
+import GatedChannelStore from "GatedChannelStore" /* 5220 */;
+import ChannelRecord from "ChannelRecord" /* 5170 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import GuildChannelStore from "GuildChannelStore" /* 5241 */;
-import GuildStore from "GuildStore" /* 5174 */;
-import MediaEngineStore from "MediaEngineStore" /* 2138 */;
-import PermissionStore from "PermissionStore" /* 5242 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5342 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import GuildChannelStore from "GuildChannelStore" /* 5246 */;
+import GuildStore from "GuildStore" /* 5179 */;
+import MediaEngineStore from "MediaEngineStore" /* 2139 */;
+import PermissionStore from "PermissionStore" /* 5247 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5347 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

@@ -1,9 +1,9 @@
-// Module ID: 5159
-// Function ID: 5160
+// Module ID: 5164
+// Function ID: 5165
 // Name: DismissibleContentConstants
 // Dependencies: [2]
 
-// Module 5159 (DismissibleContentConstants)
+// Module 5164 (DismissibleContentConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/dismissible_content/DismissibleContentConstants.tsx");

@@ -1,12 +1,12 @@
-// Module ID: 6646
-// Function ID: 6647
+// Module ID: 6661
+// Function ID: 6662
 // Name: ClipsEventTracker
-// Dependencies: [6644, 5520, 2]
+// Dependencies: [6659, 5526, 2]
 // Exports: getSoundboardActivity
 
-// Module 6646 (ClipsEventTracker)
-import Constants from "Constants" /* 5520 */;
-import ClipsConstants from "ClipsConstants" /* 6644 */;
+// Module 6661 (ClipsEventTracker)
+import Constants from "Constants" /* 5526 */;
+import ClipsConstants from "ClipsConstants" /* 6659 */;
 import size from "module_2" /* 2 */;
 
 let eventsAtTimestamp, set;

@@ -1,13 +1,21 @@
 // Module ID: 16175
 // Function ID: 16176
-// Dependencies: [16164]
+// Dependencies: []
 
 // Module 16175
-import _mod16164 from "module_16164" /* 16164 */;
+let closure_0 = Object.freeze({ loose: true });
+let closure_1 = Object.freeze({});
 
-
-export default (arg0, arg1, arg2) => {
-  const obj = new _mod16164(arg0, arg2);
-  const tmp = new _mod16164(arg1, arg2);
-  return obj.intersects(tmp, arg2);
+export default (arg0) => {
+  let tmp2;
+  let tmp = arg0;
+  if (tmp) {
+    if (typeof tmp !== "object") {
+      tmp = closure_0;
+    }
+    tmp2 = tmp;
+  } else {
+    tmp2 = closure_1;
+  }
+  return tmp2;
 };

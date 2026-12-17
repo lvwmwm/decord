@@ -1,9 +1,9 @@
-// Module ID: 18398
-// Function ID: 18399
+// Module ID: 18437
+// Function ID: 18438
 // Name: MobileOnboardingFrictionShared
 // Dependencies: [2]
 
-// Module 18398 (MobileOnboardingFrictionShared)
+// Module 18437 (MobileOnboardingFrictionShared)
 import size from "module_2" /* 2 */;
 
 const obj = { EXPLAINER: "explainer", OS_ONLY: "os_only", NONE: "none" };

@@ -1,10 +1,10 @@
-// Module ID: 1636
-// Function ID: 1637
+// Module ID: 1637
+// Function ID: 1638
 // Name: SafeAreaStore
-// Dependencies: [1637, 560, 2]
+// Dependencies: [1638, 560, 2]
 
-// Module 1636 (SafeAreaStore)
-import SafeAreaConstants from "SafeAreaConstants" /* 1637 */;
+// Module 1637 (SafeAreaStore)
+import SafeAreaConstants from "SafeAreaConstants" /* 1638 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

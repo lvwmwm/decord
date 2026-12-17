@@ -1,16 +1,16 @@
-// Module ID: 15085
-// Function ID: 15086
+// Module ID: 15126
+// Function ID: 15127
 // Name: WidgetStore
-// Dependencies: [32, 1390, 7923, 504, 1258, 12, 572, 2]
+// Dependencies: [32, 1391, 7939, 504, 1258, 12, 572, 2]
 
-// Module 15085 (WidgetStore)
+// Module 15126 (WidgetStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import UserStore from "UserStore" /* 1390 */;
-import UserProfileStore from "UserProfileStore" /* 7923 */;
+import UserStore from "UserStore" /* 1391 */;
+import UserProfileStore from "UserProfileStore" /* 7939 */;
 import size from "module_2" /* 2 */;
 
 let map, map1, uniqueKey;

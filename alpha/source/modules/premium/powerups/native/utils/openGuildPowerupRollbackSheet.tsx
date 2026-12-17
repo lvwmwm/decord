@@ -1,12 +1,12 @@
-// Module ID: 13623
-// Function ID: 13624
+// Module ID: 13689
+// Function ID: 13690
 // Name: openGuildPowerupRollbackSheet
-// Dependencies: [5740, 13624, 2126, 2]
+// Dependencies: [5755, 13690, 2127, 2]
 // Exports: default
 
-// Module 13623 (openGuildPowerupRollbackSheet)
-import asyncRequire from "asyncRequire" /* 2126 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+// Module 13689 (openGuildPowerupRollbackSheet)
+import asyncRequire from "asyncRequire" /* 2127 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
 import size from "module_2" /* 2 */;
 
 const GUILD_POWERUP_ROLLBACK_SHEET_KEY = "GUILD_POWERUP_ROLLBACK_SHEET_KEY";
@@ -15,6 +15,6 @@ const GUILD_POWERUP_ROLLBACK_SHEET_KEY_export = "GUILD_POWERUP_ROLLBACK_SHEET_KE
 
 export default function openGuildPowerupRollbackSheet(arg0) {
   const obj = ActionSheetActionCreatorsDefault;
-  obj.openLazy(asyncRequire(13624, dependencyMap.paths), GUILD_POWERUP_ROLLBACK_SHEET_KEY, arg0);
+  obj.openLazy(asyncRequire(13690, dependencyMap.paths), GUILD_POWERUP_ROLLBACK_SHEET_KEY, arg0);
 };
 export { GUILD_POWERUP_ROLLBACK_SHEET_KEY_export as GUILD_POWERUP_ROLLBACK_SHEET_KEY };

@@ -1,11 +1,11 @@
-// Module ID: 13612
-// Function ID: 13613
+// Module ID: 13678
+// Function ID: 13679
 // Name: getGuildPowerupFormattedDateString
-// Dependencies: [2197, 2]
+// Dependencies: [2198, 2]
 // Exports: default
 
-// Module 13612 (getGuildPowerupFormattedDateString)
-import LocaleStore from "LocaleStore" /* 2197 */;
+// Module 13678 (getGuildPowerupFormattedDateString)
+import LocaleStore from "LocaleStore" /* 2198 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/powerups/utils/getGuildPowerupFormattedDateString.tsx");

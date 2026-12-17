@@ -1,17 +1,22 @@
 // Module ID: 7209
 // Function ID: 7210
-// Dependencies: [7210, 7156]
-// Exports: useCompetingGestures
+// Dependencies: [7180, 7197, 7171]
+// Exports: useNativeGesture
 
 // Module 7209
-import ComposedGestureName from "ComposedGestureName" /* 7156 */;
-import _mod7210 from "module_7210" /* 7210 */;
+import ComposedGestureName from "ComposedGestureName" /* 7171 */;
+import _mod7180 from "module_7180" /* 7180 */;
+import _mod7197 from "module_7197" /* 7197 */;
 
+let closure_2 = {};
 
-export function useCompetingGestures() {
-  const items = [...arguments];
-  const useComposedGesture = _mod7210.useComposedGesture;
-  _mod7210;
-  const items1 = [ComposedGestureName.ComposedGestureName.Race, ...items];
-  return useComposedGesture.apply(items1);
+export function useNativeGesture(gestureHandlerProps) {
+  let tmp = gestureHandlerProps;
+  if (gestureHandlerProps === undefined) {
+    tmp = closure_2;
+  }
+  const obj = _mod7180;
+  const clonedAndRemappedConfig = obj.useClonedAndRemappedConfig(tmp);
+  const obj2 = _mod7197;
+  return obj2.useGesture(ComposedGestureName.SingleGestureName.Native, clonedAndRemappedConfig);
 }

@@ -1,22 +1,22 @@
-// Module ID: 12263
-// Function ID: 12264
+// Module ID: 12274
+// Function ID: 12275
 // Name: DoubleTapEmojiEditNudge
-// Dependencies: [5, 19, 17, 5311, 1502, 1071, 1393, 21, 5310, 575, 5138, 8555, 1504, 504, 1417, 11631, 1259, 11634, 5831, 1114, 7703, 6936, 2]
+// Dependencies: [5, 19, 17, 5316, 1503, 1071, 1394, 21, 5315, 575, 5143, 8565, 1505, 504, 1418, 11641, 1259, 11644, 5846, 1114, 7718, 6951, 2]
 // Exports: DoubleTapEmojiEditNudge
 
-// Module 12263 (DoubleTapEmojiEditNudge)
+// Module 12274 (DoubleTapEmojiEditNudge)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
-import DoubleTapToReactUtils from "DoubleTapToReactUtils" /* 8555 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
+import DoubleTapToReactUtils from "DoubleTapToReactUtils" /* 8565 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5311 */;
-import DimensionsStore from "DimensionsStore" /* 1502 */;
-import EmojiConstants from "EmojiConstants" /* 1393 */;
+import AccessibilityStore from "AccessibilityStore" /* 5316 */;
+import DimensionsStore from "DimensionsStore" /* 1503 */;
+import EmojiConstants from "EmojiConstants" /* 1394 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size_mod from "module_2" /* 2 */;
 
 let c3, c4, closure_2, dependencyMap;
@@ -37,7 +37,7 @@ function DoubleTapEmojiEditNudgeInner(location) {
   const _location = location.location;
   const emoji = location.emoji;
   let tmp = _location;
-  let obj = _location(1504);
+  let obj = _location(1505);
   dependencyMap = obj.useAppEntryKey();
   const tmp3 = DimensionsStore((arg0) => arg0.byAppEntry[closure_2].fontScale);
   let obj2 = _location(504);
@@ -85,7 +85,7 @@ function DoubleTapEmojiEditNudgeInner(location) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -125,7 +125,7 @@ function DoubleTapEmojiEditNudgeInner(location) {
             const obj = emoji(closure_2_2[17]);
             const result = obj.showDoubleTapEmojiUpdatedToast(obj17);
             c4 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp11) {
           c4 = 3;
@@ -136,12 +136,12 @@ function DoubleTapEmojiEditNudgeInner(location) {
     let result = openEmojiPickerActionSheet(obj, "stack");
   }, items2);
   let obj4 = { color: "text-subtle", variant: "body-sm/normal", children: intl.string(_location(1114).t["1EUr/W"]) };
-  const Text = _location(5831).Text;
+  const Text = _location(5846).Text;
   intl = _location(1114).intl;
   items3 = [closure_11(Text, obj4), , ];
   let obj5 = { style: tmp5.doubleTapEmojiContainer, fastImageStyle: tmp5.doubleTapCustomEmoji, textEmojiStyle: tmp5.doubleTapTextEmoji, src: memo, name: str };
   str = "";
-  const tmp11 = emoji(7703);
+  const tmp11 = emoji(7718);
   const tmp8 = closure_12;
   const tmp9 = View;
   if (null == emoji.id) {
@@ -149,9 +149,9 @@ function DoubleTapEmojiEditNudgeInner(location) {
   }
   items3[1] = closure_11(tmp11, obj5);
   let obj6 = { accessibilityRole: "button", onPress: callback, hitSlop, style: tmp5.editButton, children: closure_11(Text2, obj7) };
-  const PressableOpacity = tmp(6936).PressableOpacity;
+  const PressableOpacity = tmp(6951).PressableOpacity;
   obj7 = { color: "text-brand", variant: "body-sm/normal", children: intl2.string(tmp(1114).t.bt75uw) };
-  Text2 = tmp(5831).Text;
+  Text2 = tmp(5846).Text;
   intl2 = tmp(1114).intl;
   items3[2] = closure_11(PressableOpacity, obj6);
   return tmp8(tmp9, obj3);
@@ -176,7 +176,7 @@ let result = size.fileFinishedImporting("modules/double_tap_to_react/native/Doub
 export function DoubleTapEmojiEditNudge(location) {
   const _location = location.location;
   let setting;
-  const DoubleTapReactionEmoji = setting(5138).DoubleTapReactionEmoji;
+  const DoubleTapReactionEmoji = setting(5143).DoubleTapReactionEmoji;
   setting = DoubleTapReactionEmoji.useSetting();
   const items = [setting];
   const memo = react.useMemo(() => {

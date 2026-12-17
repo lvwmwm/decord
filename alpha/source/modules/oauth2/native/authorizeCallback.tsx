@@ -1,17 +1,17 @@
-// Module ID: 12548
-// Function ID: 12549
+// Module ID: 12612
+// Function ID: 12613
 // Name: authorizeCallback
-// Dependencies: [12547, 5878, 7982, 2126, 1383, 12549, 6051, 1091, 6019, 2]
+// Dependencies: [12561, 5894, 7998, 2127, 1383, 12613, 6066, 1091, 6034, 2]
 // Exports: default
 
-// Module 12548 (authorizeCallback)
+// Module 12612 (authorizeCallback)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import URLUtilsDefault from "URLUtils" /* 1383 */;
-import asyncRequire from "asyncRequire" /* 2126 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
-import LinkingDefault from "Linking" /* 6019 */;
-import BrowserManager from "BrowserManager" /* 6051 */;
-import Constants from "Constants" /* 12547 */;
+import asyncRequire from "asyncRequire" /* 2127 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5894 */;
+import LinkingDefault from "Linking" /* 6034 */;
+import BrowserManager from "BrowserManager" /* 6066 */;
+import Constants from "Constants" /* 12561 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -43,13 +43,13 @@ export default function authorizeCallback(arg0) {
           if (null != pathname.match(re5)) {
             const obj3 = { application: tmp, guild: tmp2 };
             const tmp8Result4 = ModalActionCreatorsDefault;
-            tmp8Result4.pushLazy(asyncRequire(12549, dependencyMap.paths), obj3, _false);
+            tmp8Result4.pushLazy(asyncRequire(12613, dependencyMap.paths), obj3, _false);
           } else if (null != pathname.match(re6)) {
             if (!canceled) {
               const pushLazy = ModalActionCreatorsDefault.pushLazy;
               let str1;
               ModalActionCreatorsDefault;
-              const tmp19 = asyncRequire(7982, dependencyMap.paths);
+              const tmp19 = asyncRequire(7998, dependencyMap.paths);
               if (searchParams != null) {
                 const str2 = searchParams.get("error_description");
                 if (str2 != null) {
@@ -87,6 +87,6 @@ export default function authorizeCallback(arg0) {
     openURL(_location, EXTERNAL);
   } else if (!canceled) {
     const obj = ModalActionCreatorsDefault;
-    obj.pushLazy(asyncRequire(7982, dependencyMap.paths), undefined, React3);
+    obj.pushLazy(asyncRequire(7998, dependencyMap.paths), undefined, React3);
   }
 };

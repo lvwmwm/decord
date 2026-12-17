@@ -1,19 +1,19 @@
-// Module ID: 12639
-// Function ID: 12640
+// Module ID: 12705
+// Function ID: 12706
 // Name: ColorPickerActionComponent
-// Dependencies: [19, 17, 21, 575, 1660, 5310, 8759, 38, 2124, 1089, 1114, 5857, 2025, 12640, 5831, 8178, 7011, 6940, 2]
+// Dependencies: [19, 17, 21, 575, 1661, 5315, 8769, 38, 2125, 1089, 1114, 5872, 2026, 12706, 5846, 8186, 7026, 6955, 2]
 
-// Module 12639 (ColorPickerActionComponent)
+// Module 12705 (ColorPickerActionComponent)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1660 from "module_1660" /* 1660 */;
-import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2025 */;
-import timing_timing from "timing/timing" /* 5857 */;
-import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 12640 */;
+import _mod1661 from "module_1661" /* 1661 */;
+import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2026 */;
+import timing_timing from "timing/timing" /* 5872 */;
+import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 12706 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap, set;
@@ -32,14 +32,14 @@ let obj7;
 let size;
 let size1;
 let tmp3;
-const _modDef1660 = tmp3(1660);
+const _modDef1661 = tmp3(1661);
 ({ Pressable: c3, View: closure_4 } = react_native);
 ({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);
 const PX_24 = nativeDefault.space.PX_24;
-let obj = { duration: 150, easing: Easing.inOut(_mod1660.Easing.ease) };
-Easing = _mod1660.Easing;
-let obj2 = { duration: 250, easing: Easing2.inOut(_mod1660.Easing.ease) };
-Easing2 = _mod1660.Easing;
+let obj = { duration: 150, easing: Easing.inOut(_mod1661.Easing.ease) };
+Easing = _mod1661.Easing;
+let obj2 = { duration: 250, easing: Easing2.inOut(_mod1661.Easing.ease) };
+Easing2 = _mod1661.Easing;
 let createStyles = createStyles_mod;
 let obj3 = { field: obj4, fieldError: obj5, swatch: size, emptySwatch: obj6, emptySwatchSlash: size1, trigger: obj7, value: { flex: 1 } };
 obj4 = { flexDirection: "row", alignItems: "center", minHeight: nativeDefault.space.PX_40, paddingEnd: nativeDefault.space.PX_8, borderRadius: nativeDefault.radii.sm, borderWidth: 1, borderColor: nativeDefault.colors.INPUT_BORDER_DEFAULT, backgroundColor: nativeDefault.colors.INPUT_BACKGROUND_DEFAULT };
@@ -65,7 +65,7 @@ const memoResult = react.memo(function ColorPickerActionComponent(type) {
   const required = type.required;
   const iter = closure_9();
   let tmp2 = dependencyMap;
-  obj = type(8759);
+  obj = type(8769);
   const componentStateContext = obj.useComponentStateContext();
   _modDef38(null != componentStateContext, "ColorPickerActionComponent must be rendered inside a ComponentStateContext");
   let tmp5;
@@ -76,7 +76,7 @@ const memoResult = react.memo(function ColorPickerActionComponent(type) {
   }
   const componentState = useComponentState(type, tmp5);
   ({ state, executeStateUpdate: importDefault } = componentState);
-  const tmpResult = type(8759);
+  const tmpResult = type(8769);
   const tmp7 = null != tmpResult.useComponentError(type);
   const parents = componentStateContext.getParents(type);
   let first;
@@ -88,7 +88,7 @@ const memoResult = react.memo(function ColorPickerActionComponent(type) {
     type1 = first.type;
   }
   let tmp11;
-  if (type1 === type(2124).ComponentType.LABEL) {
+  if (type1 === type(2125).ComponentType.LABEL) {
     tmp11 = first;
   }
   let type2;
@@ -111,12 +111,12 @@ const memoResult = react.memo(function ColorPickerActionComponent(type) {
     const intl = tmp(1114).intl;
     stringResult = intl.string(tmp(1114).t["c+eVbX"]);
   }
-  const tmpResult5 = type(1660);
+  const tmpResult5 = type(1661);
   const sharedValue = tmpResult5.useSharedValue(1);
   const items = [closure_10, sharedValue];
   let c0;
   [tmp17, tmp18] = items;
-  const tmpResult6 = type(1660);
+  const tmpResult6 = type(1661);
   class ColorPickerActionComponentTsx1 {
     constructor() {
       obj = { opacity: _undefined.get() };
@@ -130,7 +130,7 @@ const memoResult = react.memo(function ColorPickerActionComponent(type) {
   const animatedStyle = tmpResult6.useAnimatedStyle(ColorPickerActionComponentTsx1);
   const items2 = [iter.field, , ];
   let fieldError = null;
-  const View = _modDef1660.View;
+  const View = _modDef1661.View;
   if (tmp7) {
     fieldError = iter.fieldError;
   }
@@ -191,7 +191,7 @@ const memoResult = react.memo(function ColorPickerActionComponent(type) {
   }
   items4 = [closure_5(closure_4, obj7), ];
   let str2 = "text-subtle";
-  const Text = tmp(5831).Text;
+  const Text = tmp(5846).Text;
   if (null != formatted) {
     str2 = "text-default";
   }
@@ -205,14 +205,14 @@ const memoResult = react.memo(function ColorPickerActionComponent(type) {
       const obj10 = {
         size: "sm",
         variant: "tertiary",
-        icon: closure_5(type(7011).XSmallIcon, { size: "sm" }),
+        icon: closure_5(type(7026).XSmallIcon, { size: "sm" }),
         accessibilityLabel: formatToPlainStringResult1,
         onPress() {
               obj = { type, value: null };
               return importDefault(obj);
             }
       };
-      const IconButton = tmp(8178).IconButton;
+      const IconButton = tmp(8186).IconButton;
       if (null != tmp11) {
         const intl4 = tmp(1114).intl;
         const obj11 = { label: tmp11.label };
@@ -225,7 +225,7 @@ const memoResult = react.memo(function ColorPickerActionComponent(type) {
     }
   }
   items5[1] = tmp24Result2;
-  const obj12 = { accessible: false, importantForAccessibility: "no-hide-descendants", accessibilityElementsHidden: true, onPress: handlePress, onPressIn: handlePressIn, onPressOut: handlePressOut, children: closure_5(type(6940).TableRowArrow, {}) };
+  const obj12 = { accessible: false, importantForAccessibility: "no-hide-descendants", accessibilityElementsHidden: true, onPress: handlePress, onPressIn: handlePressIn, onPressOut: handlePressOut, children: closure_5(type(6955).TableRowArrow, {}) };
   items5[2] = closure_5(sharedValue, obj12);
   return closure_6(View, obj3);
 });

@@ -1,17 +1,17 @@
-// Module ID: 13549
-// Function ID: 13550
+// Module ID: 13615
+// Function ID: 13616
 // Name: useChangelogRenderedAnalytics
-// Dependencies: [19, 2197, 5498, 8090, 1071, 13550, 504, 8056, 8656, 1259, 2]
+// Dependencies: [19, 2198, 5504, 8106, 1071, 13616, 504, 8072, 8666, 1259, 2]
 // Exports: default
 
-// Module 13549 (useChangelogRenderedAnalytics)
+// Module 13615 (useChangelogRenderedAnalytics)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import ChangeLogActionCreatorsDefault from "ChangeLogActionCreators" /* 8656 */;
+import ChangeLogActionCreatorsDefault from "ChangeLogActionCreators" /* 8666 */;
 import react from "react" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2197 */;
-import ReadStateStore from "ReadStateStore" /* 5498 */;
-import ChangelogStore from "ChangelogStore" /* 8090 */;
+import LocaleStore from "LocaleStore" /* 2198 */;
+import ReadStateStore from "ReadStateStore" /* 5504 */;
+import ChangelogStore from "ChangelogStore" /* 8106 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

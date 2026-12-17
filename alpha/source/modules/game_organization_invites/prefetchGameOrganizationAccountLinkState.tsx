@@ -1,16 +1,16 @@
-// Module ID: 12528
-// Function ID: 12529
+// Module ID: 12539
+// Function ID: 12540
 // Name: prefetchGameOrganizationAccountLinkState
-// Dependencies: [5, 2172, 7679, 11666, 11667, 7738, 7742, 7745, 2]
+// Dependencies: [5, 2173, 7694, 11676, 11677, 7753, 7757, 7760, 2]
 // Exports: default
 
-// Module 12528 (prefetchGameOrganizationAccountLinkState)
-import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 7679 */;
-import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7738 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11667 */;
+// Module 12539 (prefetchGameOrganizationAccountLinkState)
+import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 7694 */;
+import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7753 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11677 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2172 */;
-import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11666 */;
+import ApplicationStore from "ApplicationStore" /* 2173 */;
+import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11676 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6, invite;
@@ -30,7 +30,7 @@ let obj = function _prefetchGameOrganizationAccountLinkState() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -71,7 +71,7 @@ let obj = function _prefetchGameOrganizationAccountLinkState() {
         } else if (1 === c5) {
           c4 = 0;
           c6 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         } else if (arg0 === 1) {
           c6 = 3;
           throw value;
@@ -99,7 +99,7 @@ let obj = function _prefetchGameOrganizationAccountLinkState() {
           }
         }
         c6 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       } catch (tmp17) {
         if (0 === c4) {
           c6 = 3;

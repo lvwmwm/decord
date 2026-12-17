@@ -1,23 +1,23 @@
-// Module ID: 15348
-// Function ID: 15349
+// Module ID: 15385
+// Function ID: 15386
 // Name: GuildBoostingMarketingTopPerksCards
-// Dependencies: [19, 17, 5311, 21, 5310, 575, 1114, 6027, 15349, 6713, 15350, 15351, 5831, 13678, 2]
+// Dependencies: [19, 17, 5316, 21, 5315, 575, 1114, 6042, 15386, 6728, 15387, 15388, 5846, 13744, 2]
 // Exports: default
 
-// Module 15348 (GuildBoostingMarketingTopPerksCards)
+// Module 15385 (GuildBoostingMarketingTopPerksCards)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import FastImageDefault from "FastImage" /* 6027 */;
-import LottieAnimationViewDefault from "LottieAnimationView" /* 6713 */;
-import AssetRegistryDefault from "AssetRegistry" /* 15349 */;
-import AssetRegistry from "AssetRegistry" /* 15350 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 15351 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import FastImageDefault from "FastImage" /* 6042 */;
+import LottieAnimationViewDefault from "LottieAnimationView" /* 6728 */;
+import AssetRegistryDefault from "AssetRegistry" /* 15386 */;
+import AssetRegistry from "AssetRegistry" /* 15387 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 15388 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5311 */;
+import AccessibilityStore from "AccessibilityStore" /* 5316 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

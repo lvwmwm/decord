@@ -1,13 +1,13 @@
-// Module ID: 7037
-// Function ID: 7038
+// Module ID: 7052
+// Function ID: 7053
 // Name: ConfirmEmailChangeCode
-// Dependencies: [5, 19, 6954, 21, 1507, 1091, 7038, 7035, 1114, 2]
+// Dependencies: [5, 19, 6969, 21, 1508, 1091, 7053, 7050, 1114, 2]
 // Exports: default
 
-// Module 7037 (ConfirmEmailChangeCode)
+// Module 7052 (ConfirmEmailChangeCode)
 import Fragment from "Fragment" /* 21 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import ChangeEmailStore from "ChangeEmailStore" /* 6954 */;
+import ChangeEmailStore from "ChangeEmailStore" /* 6969 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -20,7 +20,7 @@ const result = size.fileFinishedImporting("modules/verification/native/component
 
 export default function ConfirmEmailChangeCode(isChangeEmail) {
   isChangeEmail = isChangeEmail.isChangeEmail;
-  let obj = isChangeEmail(1507);
+  let obj = isChangeEmail(1508);
   navigation = obj.useNavigation();
   const items = [isChangeEmail, navigation];
   const callback = react.useCallback((arg0) => {
@@ -38,7 +38,7 @@ export default function ConfirmEmailChangeCode(isChangeEmail) {
       push(VerificationModalScenes.ENTER_EMAIL);
     }
   }, items);
-  navigation(7038);
+  navigation(7053);
   isChangeEmail = _asyncToGenerator(async (arg0) => {
     let c1;
     closure_0 = arg0;
@@ -62,7 +62,7 @@ export default function ConfirmEmailChangeCode(isChangeEmail) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -91,7 +91,7 @@ export default function ConfirmEmailChangeCode(isChangeEmail) {
           return obj;
         } else {
           isChangeEmail = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp6) {
         isChangeEmail = 3;

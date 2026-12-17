@@ -1,15 +1,15 @@
-// Module ID: 19268
-// Function ID: 19269
+// Module ID: 19303
+// Function ID: 19304
 // Name: openConjureUnpublishUserAppAlert
-// Dependencies: [5, 32, 19, 2172, 21, 504, 10928, 1114, 4451, 6022, 5757, 12677, 5831, 5753, 2]
+// Dependencies: [5, 32, 19, 2173, 21, 504, 10938, 1114, 4454, 6037, 5772, 12743, 5846, 5768, 2]
 // Exports: default
 
-// Module 19268 (openConjureUnpublishUserAppAlert)
-import useAlertStore from "useAlertStore" /* 5753 */;
+// Module 19303 (openConjureUnpublishUserAppAlert)
+import useAlertStore from "useAlertStore" /* 5768 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2172 */;
+import ApplicationStore from "ApplicationStore" /* 2173 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -49,7 +49,7 @@ function ConjureUnpublishUserAppAlert(project) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -87,7 +87,7 @@ function ConjureUnpublishUserAppAlert(project) {
             obj7 = { app: closure_129_2 };
             open("CONJURE_USER_APP_UNPUBLISHED", obj);
             c3 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           } else {
             const intl = tmp(c2[7]).intl;
             tmp = intl.string(tmp4(c2[8])["rE/0SD"]);
@@ -126,7 +126,7 @@ function ConjureUnpublishUserAppAlert(project) {
     }
     return name;
   }, items1);
-  let obj2 = { title: intl.formatToPlainString(require("module_4451").m8KWic, { app: stateFromStores }), content: obj3.conjureUnpublishAppBody(project), extraContent: tmp6Result, actions: closure_9(closure_8, obj5) };
+  let obj2 = { title: intl.formatToPlainString(require("module_4454").m8KWic, { app: stateFromStores }), content: obj3.conjureUnpublishAppBody(project), extraContent: tmp6Result, actions: closure_9(closure_8, obj5) };
   const AlertModal = project(stateFromStores[10]).AlertModal;
   intl = project(stateFromStores[7]).intl;
   obj3 = project(stateFromStores[11]);

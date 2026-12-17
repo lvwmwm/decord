@@ -1,22 +1,22 @@
-// Module ID: 13597
-// Function ID: 13598
+// Module ID: 13663
+// Function ID: 13664
 // Name: GameServerActionCreators
-// Dependencies: [2197, 1390, 13598, 8602, 1071, 572, 13599, 6061, 1288, 13601, 8599, 1259, 13602, 13600, 2]
+// Dependencies: [2198, 1391, 13664, 8612, 1071, 572, 13665, 6076, 1288, 13667, 8609, 1259, 13668, 13666, 2]
 // Exports: acceptGameServerToS, disableGameServerForGuild, enableGameServerForGuild, fetchGameServerCatalog, fetchGameServerGlobalCatalog, fetchGameServerInstances, fetchGameServerInstructions, fetchGameServerRegions, fetchMyGameServerRegions, fetchMyGameServers, optimisticallyMarkGameServerResizing, resetGameServerRegionState, updateGameServerForGuild, updateGameServerRegionPingState, updateMyGameServerName, wakeGameServer, wakeMyGameServer
 
-// Module 13597 (GameServerActionCreators)
+// Module 13663 (GameServerActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import StoreUtils from "StoreUtils" /* 6061 */;
-import gameServerResponseToInstanceDefault from "gameServerResponseToInstance" /* 8599 */;
-import GameServerConstants from "GameServerConstants" /* 8602 */;
-import GameServerMocks from "GameServerMocks" /* 13599 */;
-import GameServerStatus from "GameServerStatus" /* 13600 */;
-import regionResponseToRegionDefault from "regionResponseToRegion" /* 13602 */;
-import LocaleStore from "LocaleStore" /* 2197 */;
-import UserStore from "UserStore" /* 1390 */;
-import OwnedGameServersStore from "OwnedGameServersStore" /* 13598 */;
+import StoreUtils from "StoreUtils" /* 6076 */;
+import gameServerResponseToInstanceDefault from "gameServerResponseToInstance" /* 8609 */;
+import GameServerConstants from "GameServerConstants" /* 8612 */;
+import GameServerMocks from "GameServerMocks" /* 13665 */;
+import GameServerStatus from "GameServerStatus" /* 13666 */;
+import regionResponseToRegionDefault from "regionResponseToRegion" /* 13668 */;
+import LocaleStore from "LocaleStore" /* 2198 */;
+import UserStore from "UserStore" /* 1391 */;
+import OwnedGameServersStore from "OwnedGameServersStore" /* 13664 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -25,7 +25,7 @@ let _require;
 
 let metroImportAll;
 let metroImportDefault;
-const f106922 = (body) => {
+const f107210 = (body) => {
   body = body.body;
   let game_servers = body.game_servers;
   const dispatch = closure_1_1(closure_1_2[5]).dispatch;
@@ -288,7 +288,7 @@ export function fetchMyGameServers() {
   const HTTP = HTTPUtils.HTTP;
   const obj = { url: metroImportAll.GAME_SERVERS_ME, rejectWithError: true, oldFormErrors: true, retries: 3 };
   const value = HTTP.get(obj);
-  return value.then(f106922);
+  return value.then(f107210);
 }
 export function optimisticallyMarkGameServerResizing(arg0) {
   let obj2;
@@ -330,7 +330,7 @@ export function updateMyGameServerName(arg0, name) {
       const HTTP = closure_0(dependencyMap[8]).HTTP;
       const obj = { url: constants.GAME_SERVERS_ME, rejectWithError: true, oldFormErrors: true, retries: 3 };
       const value = HTTP.get(obj);
-      const nextPromise = value.then(f106922);
+      const nextPromise = value.then(f107210);
       nextPromise.catch(() => {
 
       });
@@ -339,7 +339,7 @@ export function updateMyGameServerName(arg0, name) {
       const HTTP = closure_0(dependencyMap[8]).HTTP;
       const obj = { url: constants.GAME_SERVERS_ME, rejectWithError: true, oldFormErrors: true, retries: 3 };
       const value = HTTP.get(obj);
-      const nextPromise = value.then(f106922);
+      const nextPromise = value.then(f107210);
       nextPromise.catch(() => {
 
       });
@@ -385,7 +385,7 @@ export function wakeMyGameServer(arg0) {
     const HTTP = closure_0(dependencyMap[8]).HTTP;
     let obj = { url: constants.GAME_SERVERS_ME, rejectWithError: true, oldFormErrors: true, retries: 3 };
     const value = HTTP.get(obj);
-    const nextPromise = value.then(f106922);
+    const nextPromise = value.then(f107210);
     nextPromise.catch(() => {
 
     });

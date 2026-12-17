@@ -1,8 +1,8 @@
-// Module ID: 13843
-// Function ID: 13844
+// Module ID: 13909
+// Function ID: 13910
 // Dependencies: [2]
 
-// Module 13843
+// Module 13909
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/HeartIllocon-3x.png.js");

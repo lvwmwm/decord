@@ -1,27 +1,27 @@
-// Module ID: 10058
-// Function ID: 10059
+// Module ID: 10068
+// Function ID: 10069
 // Name: ApplicationCommandBuiltIns
-// Dependencies: [5, 5162, 5242, 1390, 6800, 1071, 10059, 5225, 5315, 8388, 1114, 10060, 2124, 5138, 10062, 10063, 7845, 10064, 1092, 10066, 6133, 8725, 6705, 5365, 1088, 12656, 2176, 8089, 38, 7805, 14360, 2]
+// Dependencies: [5, 5167, 5247, 1391, 6815, 1071, 10069, 5230, 5320, 8398, 1114, 10070, 2125, 5143, 10072, 10073, 7860, 10074, 1092, 10076, 6148, 8735, 6720, 5370, 1088, 12722, 2177, 8105, 38, 7820, 14395, 2]
 // Exports: getBuiltInCommands
 
-// Module 10058 (ApplicationCommandBuiltIns)
-import Server from "Server" /* 2124 */;
-import UserSettings from "UserSettings" /* 5138 */;
-import GuildDisableCommunicationConstants from "GuildDisableCommunicationConstants" /* 5225 */;
-import MessageConstants from "MessageConstants" /* 5315 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6133 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6800 */;
-import DiceRollActionCreators from "DiceRollActionCreators" /* 7805 */;
-import ThreadHooks from "ThreadHooks" /* 7845 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8388 */;
-import application_commands_ApplicationCommandBuiltIns from "application_commands/ApplicationCommandBuiltIns" /* 10060 */;
-import ChangeNicknameActionCreatorsDefault from "ChangeNicknameActionCreators" /* 10062 */;
+// Module 10068 (ApplicationCommandBuiltIns)
+import Server from "Server" /* 2125 */;
+import UserSettings from "UserSettings" /* 5143 */;
+import GuildDisableCommunicationConstants from "GuildDisableCommunicationConstants" /* 5230 */;
+import MessageConstants from "MessageConstants" /* 5320 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6148 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6815 */;
+import DiceRollActionCreators from "DiceRollActionCreators" /* 7820 */;
+import ThreadHooks from "ThreadHooks" /* 7860 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8398 */;
+import application_commands_ApplicationCommandBuiltIns from "application_commands/ApplicationCommandBuiltIns" /* 10070 */;
+import ChangeNicknameActionCreatorsDefault from "ChangeNicknameActionCreators" /* 10072 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import PermissionStore from "PermissionStore" /* 5242 */;
-import UserStore from "UserStore" /* 1390 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import PermissionStore from "PermissionStore" /* 5247 */;
+import UserStore from "UserStore" /* 1391 */;
 import Constants from "Constants" /* 1071 */;
-import DiceRollConstants from "DiceRollConstants" /* 10059 */;
+import DiceRollConstants from "DiceRollConstants" /* 10069 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -592,7 +592,7 @@ let closure_14 = _asyncToGenerator(async (arg0, arg1) => {
       } else if (arg0 === 2) {
         return { value, done: true };
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -615,7 +615,7 @@ let closure_14 = _asyncToGenerator(async (arg0, arg1) => {
             id = undefined;
             c6 = 1;
             c7 = 1;
-            return { value: "format", done: 1 };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === c6) {
           if (arg0 === 1) {
@@ -661,7 +661,7 @@ let closure_14 = _asyncToGenerator(async (arg0, arg1) => {
           const obj7 = closure_133_1(closure_133_2[21]);
           sendMessage(id, obj7.parse(id, closure_3), true, obj8);
           c7 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp27) {
         c7 = 3;
@@ -707,7 +707,7 @@ const obj21 = {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -772,7 +772,7 @@ const obj21 = {
               sendBotMessage(id2, formatToPlainString(v9wzHDV, obj5));
             }
             c4 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           } catch (tmp20) {
             c4 = 3;
             throw tmp20;
@@ -894,7 +894,7 @@ const obj24 = {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -971,7 +971,7 @@ const obj24 = {
               sendBotMessage(id, formatToPlainString(YflWdM, obj7));
             }
             c5 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           } catch (tmp29) {
             c5 = 3;
             throw tmp29;
@@ -1159,7 +1159,7 @@ const obj28 = {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -1237,7 +1237,7 @@ const obj28 = {
               sendBotMessage(id, formatToPlainString(BbRV6o, obj7));
             }
             c5 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           } catch (tmp19) {
             c5 = 3;
             throw tmp19;
@@ -1383,7 +1383,7 @@ const obj32 = {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -1426,7 +1426,7 @@ const obj32 = {
               const obj7 = tmp(c2[21]);
               sendMessage(id, obj7.parse(tmp, closure_129_2), true, obj8);
               c3 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp8) {
             c3 = 3;

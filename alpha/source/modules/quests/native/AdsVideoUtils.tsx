@@ -1,10 +1,10 @@
-// Module ID: 17220
-// Function ID: 17221
+// Module ID: 17256
+// Function ID: 17257
 // Name: AdsVideoUtils
 // Dependencies: [1382, 2]
 // Exports: isSourceError
 
-// Module 17220 (AdsVideoUtils)
+// Module 17256 (AdsVideoUtils)
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import size from "module_2" /* 2 */;
 

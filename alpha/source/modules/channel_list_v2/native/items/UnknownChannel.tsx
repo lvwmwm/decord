@@ -1,21 +1,21 @@
-// Module ID: 18647
-// Function ID: 18648
+// Module ID: 18686
+// Function ID: 18687
 // Name: UnknownChannel
-// Dependencies: [19, 5868, 6171, 21, 5310, 575, 6022, 1114, 6044, 5927, 10761, 18523, 2]
+// Dependencies: [19, 5883, 6186, 21, 5315, 575, 6037, 1114, 6059, 5943, 10771, 18562, 2]
 
-// Module 18647 (UnknownChannel)
+// Module 18686 (UnknownChannel)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
-import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5868 */;
-import useChannelNameDefault from "useChannelName" /* 5927 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6022 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 6044 */;
-import ReadStateConstants from "ReadStateConstants" /* 6171 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10761 */;
-import ChannelItemDefault from "ChannelItem" /* 18523 */;
+import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5883 */;
+import useChannelNameDefault from "useChannelName" /* 5943 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6037 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 6059 */;
+import ReadStateConstants from "ReadStateConstants" /* 6186 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10771 */;
+import ChannelItemDefault from "ChannelItem" /* 18562 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 function handlePress() {

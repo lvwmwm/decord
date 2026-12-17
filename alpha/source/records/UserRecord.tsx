@@ -1,17 +1,17 @@
-// Module ID: 1409
-// Function ID: 1410
+// Module ID: 1410
+// Function ID: 1411
 // Name: UserRecord
-// Dependencies: [1410, 1071, 1392, 1411, 1398, 1412, 1414, 1396, 1415, 1416, 1083, 11, 1417, 1408, 2115, 1403, 2111, 2116, 2]
+// Dependencies: [1411, 1071, 1393, 1412, 1399, 1413, 1415, 1397, 1416, 1417, 1083, 11, 1418, 1409, 2116, 1404, 2112, 2117, 2]
 
-// Module 1409 (UserRecord)
+// Module 1410 (UserRecord)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import FlagUtils from "FlagUtils" /* 1408 */;
-import AvatarUtils from "AvatarUtils" /* 1417 */;
-import AvatarDecorationUtils from "AvatarDecorationUtils" /* 2111 */;
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2115 */;
-import Record from "Record" /* 1410 */;
+import FlagUtils from "FlagUtils" /* 1409 */;
+import AvatarUtils from "AvatarUtils" /* 1418 */;
+import AvatarDecorationUtils from "AvatarDecorationUtils" /* 2112 */;
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2116 */;
+import Record from "Record" /* 1411 */;
 import Constants from "Constants" /* 1071 */;
-import PremiumConstants from "PremiumConstants" /* 1392 */;
+import PremiumConstants from "PremiumConstants" /* 1393 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -466,7 +466,7 @@ class UserRecord extends Record {
       if (premiumState != null) {
         premiumSource = premiumState.premiumSource;
       }
-      isPremiumResult = premiumSource === tmp(1403).PremiumSource.REVERSE_TRIAL;
+      isPremiumResult = premiumSource === tmp(1404).PremiumSource.REVERSE_TRIAL;
     }
     return isPremiumResult;
   }
@@ -480,7 +480,7 @@ class UserRecord extends Record {
       if (premiumState != null) {
         premiumSource = premiumState.premiumSource;
       }
-      isPremiumResult = premiumSource === tmp(1403).PremiumSource.SUBSCRIPTION_GROUP;
+      isPremiumResult = premiumSource === tmp(1404).PremiumSource.SUBSCRIPTION_GROUP;
     }
     return isPremiumResult;
   }
@@ -494,7 +494,7 @@ class UserRecord extends Record {
       if (premiumState != null) {
         prop = premiumState.premiumSubscriptionType;
       }
-      isPremiumResult = prop === tmp(1403).PremiumSubscriptionType.TIER_2;
+      isPremiumResult = prop === tmp(1404).PremiumSubscriptionType.TIER_2;
     }
     return isPremiumResult;
   }
@@ -508,14 +508,14 @@ class UserRecord extends Record {
       if (premiumState != null) {
         prop = premiumState.premiumSubscriptionType;
       }
-      let tmp6 = prop === tmp(1403).PremiumSubscriptionType.NONE_UNSPECIFIED;
+      let tmp6 = prop === tmp(1404).PremiumSubscriptionType.NONE_UNSPECIFIED;
       if (!tmp6) {
         const premiumState2 = self.premiumState;
         let prop1;
         if (premiumState2 != null) {
           prop1 = premiumState2.premiumSubscriptionType;
         }
-        tmp6 = prop1 === tmp(1403).PremiumSubscriptionType.BOOST_ONLY;
+        tmp6 = prop1 === tmp(1404).PremiumSubscriptionType.BOOST_ONLY;
       }
       isPremiumResult = tmp6;
     }
@@ -525,7 +525,7 @@ class UserRecord extends Record {
       if (premiumState3 != null) {
         premiumSource = premiumState3.premiumSource;
       }
-      isPremiumResult = premiumSource === tmp(1403).PremiumSource.FRACTIONAL_NITRO;
+      isPremiumResult = premiumSource === tmp(1404).PremiumSource.FRACTIONAL_NITRO;
     }
     return isPremiumResult;
   }
@@ -539,10 +539,10 @@ class UserRecord extends Record {
       if (premiumState != null) {
         premiumSource = premiumState.premiumSource;
       }
-      isPremiumResult = premiumSource === tmp(1403).PremiumSource.FRACTIONAL_NITRO;
+      isPremiumResult = premiumSource === tmp(1404).PremiumSource.FRACTIONAL_NITRO;
     }
     if (isPremiumResult) {
-      isPremiumResult = self.premiumState.premiumSubscriptionType !== tmp(1403).PremiumSubscriptionType.TIER_2;
+      isPremiumResult = self.premiumState.premiumSubscriptionType !== tmp(1404).PremiumSubscriptionType.TIER_2;
     }
     return isPremiumResult;
   }
@@ -556,7 +556,7 @@ class UserRecord extends Record {
       if (premiumState != null) {
         premiumSource = premiumState.premiumSource;
       }
-      isPremiumResult = premiumSource === tmp(1403).PremiumSource.FRACTIONAL_NITRO;
+      isPremiumResult = premiumSource === tmp(1404).PremiumSource.FRACTIONAL_NITRO;
     }
     return isPremiumResult;
   }

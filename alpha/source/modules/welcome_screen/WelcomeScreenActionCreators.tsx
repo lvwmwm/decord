@@ -1,10 +1,10 @@
-// Module ID: 13782
-// Function ID: 13783
+// Module ID: 13848
+// Function ID: 13849
 // Name: WelcomeScreenActionCreators
 // Dependencies: [5, 1071, 572, 1288, 2]
 // Exports: clearWelcomeScreenSettings, fetchWelcomeScreen, resetWelcomeScreen, saveWelcomeScreen, updateSettings, welcomeScreenViewed
 
-// Module 13782 (WelcomeScreenActionCreators)
+// Module 13848 (WelcomeScreenActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
@@ -29,7 +29,7 @@ let obj = function _fetchWelcomeScreen() {
       await get(obj4);
       const obj5 = closure_130_1(closure_130_2[2]);
       obj5.dispatch({ type: "WELCOME_SCREEN_FETCH_FAIL" });
-      closure_1 = await "IconComponent";
+      closure_1 = await "JSON";
       const obj8 = { type: "WELCOME_SCREEN_FETCH_SUCCESS", guildId, welcomeScreen: closure_1.body };
       obj = closure_130_1(closure_130_2[2]);
       obj.dispatch(obj8);
@@ -55,7 +55,7 @@ obj = function _saveWelcomeScreen() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -104,7 +104,7 @@ obj = function _saveWelcomeScreen() {
               c5 = 0;
             }
             c7 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp17) {
           closure_4 = tmp17;

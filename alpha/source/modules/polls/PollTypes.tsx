@@ -1,9 +1,9 @@
-// Module ID: 13344
-// Function ID: 13345
+// Module ID: 13410
+// Function ID: 13411
 // Name: PollTypes
 // Dependencies: [2]
 
-// Module 13344 (PollTypes)
+// Module 13410 (PollTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/polls/PollTypes.tsx");

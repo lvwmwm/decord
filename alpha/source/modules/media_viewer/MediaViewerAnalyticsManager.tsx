@@ -1,11 +1,11 @@
-// Module ID: 8992
-// Function ID: 8993
+// Module ID: 9002
+// Function ID: 9003
 // Name: MediaViewerAnalyticsManager
-// Dependencies: [5162, 1071, 560, 1259, 2]
+// Dependencies: [5167, 1071, 560, 1259, 2]
 
-// Module 8992 (MediaViewerAnalyticsManager)
+// Module 9002 (MediaViewerAnalyticsManager)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
 import Constants from "Constants" /* 1071 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
@@ -17,12 +17,12 @@ let values;
 ({ AnalyticEvents: c3, AnalyticsSections: closure_4 } = Constants);
 let obj = { VIEWER_SWIPE: "number_viewer_swipes", THUMBNAIL_SWIPE: "number_thumbnail_swipes", SELECTED_ITEM_CHANGE: "number_selected_item_changes", ZOOM_IN_BUTTON_PRESSED: "number_zoom_in_button_pressed", ZOOM_IN_IMAGE_PRESSED: "number_zoom_in_image_pressed", ZOOM_OUT_BUTTON_PRESSED: "number_zoom_out_button_pressed", ZOOM_OUT_IMAGE_PRESSED: "number_zoom_out_image_pressed", FORWARD_PRESSED: "number_forward_button_pressed", SAVE_MEDIA_PRESSED: "number_save_media_button_pressed", OPEN_LINK_PRESSED: "number_open_link_button_pressed", MORE_BUTTON_PRESSED: "number_more_button_pressed", COPY_IMAGE_PRESSED: "number_copy_image_more_menu_pressed", COPY_LINK_PRESSED: "number_copy_link_more_menu_pressed", CONTEXT_MENU_OPENED: "number_context_menu_opened" };
 let obj2 = {
-  guildId: "exports",
+  guildId: "fileBytes",
   channelId: "AnalyticEvents",
   channelType: "AnalyticEvents",
   numMediaItems: "t",
-  hasMediaOptions: "unicodeVersion",
-  source: null,
+  hasMediaOptions: "clearTimeout",
+  source: "ACTIVITY_JOIN_REQUEST",
   incrementableActions: fromEntries(values.map((item) => {
     const items = [item, 0];
     return items;

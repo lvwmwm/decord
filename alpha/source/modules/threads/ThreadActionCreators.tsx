@@ -1,25 +1,25 @@
-// Module ID: 8351
-// Function ID: 8352
+// Module ID: 8359
+// Function ID: 8360
 // Name: ThreadActionCreators
-// Dependencies: [5, 5165, 502, 5162, 5242, 8352, 5244, 8376, 1071, 5168, 1288, 572, 5738, 1114, 5690, 8377, 8378, 8389, 8391, 8392, 1258, 5172, 2]
+// Dependencies: [5, 5170, 502, 5167, 5247, 8360, 5249, 8386, 1071, 5173, 1288, 572, 5753, 1114, 5706, 8387, 8388, 8399, 8401, 8402, 1258, 5177, 2]
 
-// Module 8351 (ThreadActionCreators)
+// Module 8359 (ThreadActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl11 from "intl" /* 1114 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import ChannelRecord from "ChannelRecord" /* 5165 */;
-import ChannelConstants from "ChannelConstants" /* 5168 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5690 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5738 */;
-import ArchivedThreadsStore2 from "ArchivedThreadsStore" /* 8352 */;
-import DraftActionCreatorsDefault from "DraftActionCreators" /* 8377 */;
+import ChannelRecord from "ChannelRecord" /* 5170 */;
+import ChannelConstants from "ChannelConstants" /* 5173 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5706 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5753 */;
+import ArchivedThreadsStore2 from "ArchivedThreadsStore" /* 8360 */;
+import DraftActionCreatorsDefault from "DraftActionCreators" /* 8387 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import PermissionStore from "PermissionStore" /* 5242 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5244 */;
-import ThreadSummaryStore from "ThreadSummaryStore" /* 8376 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import PermissionStore from "PermissionStore" /* 5247 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5249 */;
+import ThreadSummaryStore from "ThreadSummaryStore" /* 8386 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -32,8 +32,8 @@ let closure_14;
 let closure_15;
 let map1;
 let tmp;
-const ApplicationCommandActionCreators = tmp(8378);
-const f95810 = (body) => {
+const ApplicationCommandActionCreators = tmp(8388);
+const f95999 = (body) => {
   const obj = DispatcherDefault;
   const obj2 = { type: "THREAD_UPDATE", channel: closure_4(body.body) };
   obj.dispatch(obj2);
@@ -56,7 +56,7 @@ function patchThread(id, body) {
   const patch = HTTP.patch;
   obj2 = require("HTTPUtils");
   const patchResult = patch(request);
-  return patchResult.then(f95810);
+  return patchResult.then(f95999);
 }
 function dispatchThreadMemberLocalUpdate(id, isJoining) {
   const obj = DispatcherDefault;
@@ -82,7 +82,7 @@ let obj = {
     const patch = HTTP.patch;
     obj3 = require("HTTPUtils");
     const patchResult = patch(request);
-    return patchResult.then(f95810);
+    return patchResult.then(f95999);
   },
   lockThread(channel) {
     let closure_0 = channel;
@@ -98,7 +98,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -157,7 +157,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -219,7 +219,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -383,7 +383,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -427,7 +427,7 @@ let obj = {
             return obj;
           }
           c0 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         } catch (tmp8) {
           c0 = 3;
           throw tmp8;
@@ -445,7 +445,7 @@ let obj = {
     const patch = HTTP.patch;
     obj3 = require("HTTPUtils");
     const patchResult = patch(request);
-    return patchResult.then(f95810);
+    return patchResult.then(f95999);
   },
   joinThread(channel, arg1) {
     let closure_0 = channel;
@@ -510,7 +510,7 @@ let obj = {
       if (closure_129_0.isForumPost()) {
         dispatchThreadMemberLocalUpdate(closure_129_0, false);
       }
-      await "IconComponent";
+      await "JSON";
       return arg1;
     })();
   },
@@ -570,7 +570,7 @@ let obj = {
         intl4 = closure_0(_location[13]).intl;
         show2(obj7);
       }
-      await "IconComponent";
+      await "JSON";
       return arg1;
     })();
   },
@@ -634,7 +634,7 @@ let obj = {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -684,7 +684,7 @@ let obj = {
               c2 = 0;
             }
             c3 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp14) {
           if (0 === c2) {
@@ -758,7 +758,7 @@ let obj = {
       } else {
         c2 = 0;
       }
-      await "IconComponent";
+      await "JSON";
       const obj17 = { type: "THREAD_UPDATE", channel: closure_128_0 };
       const obj6 = c1(c2[11]);
       obj6.dispatch(obj17);
@@ -797,7 +797,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;

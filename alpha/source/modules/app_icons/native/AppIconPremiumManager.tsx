@@ -1,20 +1,20 @@
-// Module ID: 20469
-// Function ID: 20470
+// Module ID: 20498
+// Function ID: 20499
 // Name: AppIconPremiumManager
-// Dependencies: [5, 16459, 1390, 10179, 1071, 5335, 3, 5336, 7690, 1382, 14189, 5338, 5339, 5341, 5146, 2181, 1259, 2]
+// Dependencies: [5, 16498, 1391, 10189, 1071, 5340, 3, 5341, 7705, 1382, 14223, 5343, 5344, 5346, 5151, 2182, 1259, 2]
 
-// Module 20469 (AppIconPremiumManager)
+// Module 20498 (AppIconPremiumManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5335 */;
-import AppIconTypes from "AppIconTypes" /* 5336 */;
-import AppIconConstants from "AppIconConstants" /* 10179 */;
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5340 */;
+import AppIconTypes from "AppIconTypes" /* 5341 */;
+import AppIconConstants from "AppIconConstants" /* 10189 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import HexagonCampaignPersistedStore from "HexagonCampaignPersistedStore" /* 16459 */;
-import UserStore from "UserStore" /* 1390 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
+import HexagonCampaignPersistedStore from "HexagonCampaignPersistedStore" /* 16498 */;
+import UserStore from "UserStore" /* 1391 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7705 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -69,7 +69,7 @@ class AppIconPremiumManager extends AutomaticLifecycleManager {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -147,7 +147,7 @@ class AppIconPremiumManager extends AutomaticLifecycleManager {
                     id = _undefined2.id;
                   } else {
                     c7 = 3;
-                    return { value: "IconComponent", done: "IconComponent" };
+                    return { value: "JSON", done: null };
                   }
                 }
               }
@@ -191,7 +191,7 @@ class AppIconPremiumManager extends AutomaticLifecycleManager {
               }
             }
             c7 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp88) {
           c7 = 3;

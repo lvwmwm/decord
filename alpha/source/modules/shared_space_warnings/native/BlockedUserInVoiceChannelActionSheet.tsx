@@ -1,24 +1,24 @@
-// Module ID: 15816
-// Function ID: 15817
+// Module ID: 15854
+// Function ID: 15855
 // Name: BlockedUserInVoiceChannelActionSheet
-// Dependencies: [19, 17, 5162, 5252, 1390, 15813, 15815, 1071, 21, 5310, 575, 504, 1114, 7779, 6027, 11829, 5831, 7018, 6927, 1189, 12568, 12797, 5845, 5740, 6144, 1259, 2]
+// Dependencies: [19, 17, 5167, 5257, 1391, 15851, 15853, 1071, 21, 5315, 575, 504, 1114, 7794, 6042, 11839, 5846, 7033, 6942, 1189, 12632, 12863, 5860, 5755, 6159, 1259, 2]
 // Exports: default
 
-// Module 15816 (BlockedUserInVoiceChannelActionSheet)
+// Module 15854 (BlockedUserInVoiceChannelActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6144 */;
-import SharedSpacesWarningStore from "SharedSpacesWarningStore" /* 15813 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6159 */;
+import SharedSpacesWarningStore from "SharedSpacesWarningStore" /* 15851 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import RelationshipStore from "RelationshipStore" /* 5252 */;
-import UserStore from "UserStore" /* 1390 */;
-import SharedSpaceWarningConstants from "SharedSpaceWarningConstants" /* 15815 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import RelationshipStore from "RelationshipStore" /* 5257 */;
+import UserStore from "UserStore" /* 1391 */;
+import SharedSpaceWarningConstants from "SharedSpaceWarningConstants" /* 15853 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

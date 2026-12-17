@@ -1,25 +1,25 @@
-// Module ID: 15738
-// Function ID: 15739
+// Module ID: 15776
+// Function ID: 15777
 // Name: ConjureOverlayWidgetsStore
-// Dependencies: [15739, 5489, 1071, 15742, 15745, 504, 572, 2]
+// Dependencies: [15777, 5495, 1071, 15780, 15783, 504, 572, 2]
 
-// Module 15738 (ConjureOverlayWidgetsStore)
+// Module 15776 (ConjureOverlayWidgetsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import OverlayLayoutConstants from "OverlayLayoutConstants" /* 15742 */;
-import conjureOverlayApps from "conjureOverlayApps" /* 15745 */;
-import LayoutStore from "LayoutStore" /* 15739 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5489 */;
+import OverlayLayoutConstants from "OverlayLayoutConstants" /* 15780 */;
+import conjureOverlayApps from "conjureOverlayApps" /* 15783 */;
+import LayoutStore from "LayoutStore" /* 15777 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5495 */;
 import size from "module_2" /* 2 */;
 
 let closure_7, closure_9, dependencyMap, set, widgetsByTypeAndLayout;
 
-const f111416 = (application_id) => application_id.application_id;
+const f111665 = (application_id) => application_id.application_id;
 function syncProjects() {
   let constants;
   let tmp3;
-  const f111418 = (item, index) => item === closure_0[index];
+  const f111667 = (item, index) => item === closure_0[index];
   function getLayoutApplicationIds() {
     set = new Set();
     widgetsByTypeAndLayout = widgetsByTypeAndLayout.getWidgetsByTypeAndLayout(constants.CONJURE, OVERLAY_V3_LAYOUT_ID);
@@ -33,10 +33,10 @@ function syncProjects() {
     return set;
   }
   const ownedProjects = ConjureProjectStore.getOwnedProjects();
-  let found = ownedProjects.filter(set(15745).isConjureOverlayApp);
+  let found = ownedProjects.filter(set(15783).isConjureOverlayApp);
   let closure_0 = found;
   const obj = ConjureProjectStore;
-  const tmp = found.length === found.length && found.every(f111418);
+  const tmp = found.length === found.length && found.every(f111667);
   if (!tmp) {
     if (0 === found.length) {
       found = items;
@@ -47,7 +47,7 @@ function syncProjects() {
   items = [...found];
   const items1 = [];
   const arraySpreadResult = HermesBuiltin.arraySpread(items1, closure_9, 0);
-  new Set(closure_9.map(f111416));
+  new Set(closure_9.map(f111665));
   const ownedProjects1 = obj.getOwnedProjects();
   HermesBuiltin.arraySpread(items1, ownedProjects1.filter((application_id) => {
     const obj = conjureOverlayApps;
@@ -60,7 +60,7 @@ function syncProjects() {
     return hasItem1;
   }), tmp3);
   closure_0 = items;
-  items.length === items.length && items.every(f111418);
+  items.length === items.length && items.every(f111667);
 }
 function handleLayoutChange() {
   syncProjects();
@@ -70,7 +70,7 @@ function markServerListStale(guildId) {
   guildId = guildId.guildId;
   items = [];
   const arraySpreadResult = HermesBuiltin.arraySpread(items, closure_9, 0);
-  set = new Set(closure_9.map(f111416));
+  set = new Set(closure_9.map(f111665));
   const ownedProjects = ConjureProjectStore.getOwnedProjects();
   HermesBuiltin.arraySpread(items, ownedProjects.filter((application_id) => {
     const obj = conjureOverlayApps;

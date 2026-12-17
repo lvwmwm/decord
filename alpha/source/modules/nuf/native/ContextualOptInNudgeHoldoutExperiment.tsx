@@ -1,10 +1,10 @@
-// Module ID: 17768
-// Function ID: 17769
+// Module ID: 17804
+// Function ID: 17805
 // Name: ContextualOptInNudgeHoldoutExperiment
-// Dependencies: [1454, 2]
+// Dependencies: [1455, 2]
 
-// Module 17768 (ContextualOptInNudgeHoldoutExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 17804 (ContextualOptInNudgeHoldoutExperiment)
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-06-contextual-opt-in-nudge-holdout", kind: "user", defaultConfig: { inHoldout: false }, variations: { 0: { inHoldout: false }, 1: { inHoldout: true } } };

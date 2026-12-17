@@ -1,15 +1,15 @@
-// Module ID: 13634
-// Function ID: 13635
+// Module ID: 13700
+// Function ID: 13701
 // Name: GuildPowerupsImage
-// Dependencies: [5311, 21, 5310, 504, 6027, 2]
+// Dependencies: [5316, 21, 5315, 504, 6042, 2]
 // Exports: default
 
-// Module 13634 (GuildPowerupsImage)
+// Module 13700 (GuildPowerupsImage)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
-import FastImageDefault from "FastImage" /* 6027 */;
-import AccessibilityStore from "AccessibilityStore" /* 5311 */;
-import createStyles from "createStyles" /* 5310 */;
+import FastImageDefault from "FastImage" /* 6042 */;
+import AccessibilityStore from "AccessibilityStore" /* 5316 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;

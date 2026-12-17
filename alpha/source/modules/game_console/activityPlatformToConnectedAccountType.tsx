@@ -1,12 +1,12 @@
-// Module ID: 20289
-// Function ID: 20290
+// Module ID: 20318
+// Function ID: 20319
 // Name: activityPlatformToConnectedAccountType
-// Dependencies: [1071, 8008, 2]
+// Dependencies: [1071, 8024, 2]
 // Exports: default
 
-// Module 20289 (activityPlatformToConnectedAccountType)
+// Module 20318 (activityPlatformToConnectedAccountType)
 import Constants from "Constants" /* 1071 */;
-import ActivityGamePlatforms from "ActivityGamePlatforms" /* 8008 */;
+import ActivityGamePlatforms from "ActivityGamePlatforms" /* 8024 */;
 import size from "module_2" /* 2 */;
 
 const PlatformTypes = Constants.PlatformTypes;

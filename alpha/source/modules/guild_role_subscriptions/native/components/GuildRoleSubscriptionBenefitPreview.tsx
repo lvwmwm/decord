@@ -1,21 +1,21 @@
-// Module ID: 21145
-// Function ID: 21146
+// Module ID: 21189
+// Function ID: 21190
 // Name: GuildRoleSubscriptionBenefitPreview
-// Dependencies: [19, 17, 17478, 21, 5310, 17514, 7790, 5831, 17517, 17505, 5927, 1114, 2]
+// Dependencies: [19, 17, 17514, 21, 5315, 17550, 7805, 5846, 17553, 17541, 5943, 1114, 2]
 // Exports: GuildRoleSubscriptionBenefitPreview
 
-// Module 21145 (GuildRoleSubscriptionBenefitPreview)
+// Module 21189 (GuildRoleSubscriptionBenefitPreview)
 import react_native from "react-native" /* 17 */;
 import intl2 from "intl" /* 1114 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import ChevronSmallRightIcon from "ChevronSmallRightIcon" /* 7790 */;
-import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17478 */;
-import GuildRoleSubscriptionTierTemplatesUtils from "GuildRoleSubscriptionTierTemplatesUtils" /* 17505 */;
-import EmojiIconDefault from "EmojiIcon" /* 17514 */;
-import GuildRoleSubscriptionBenefitUtils from "GuildRoleSubscriptionBenefitUtils" /* 17517 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import ChevronSmallRightIcon from "ChevronSmallRightIcon" /* 7805 */;
+import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17514 */;
+import GuildRoleSubscriptionTierTemplatesUtils from "GuildRoleSubscriptionTierTemplatesUtils" /* 17541 */;
+import EmojiIconDefault from "EmojiIcon" /* 17550 */;
+import GuildRoleSubscriptionBenefitUtils from "GuildRoleSubscriptionBenefitUtils" /* 17553 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -82,7 +82,7 @@ function ChannelBenefitRow(benefit) {
   const channelWithTemplateFallback = obj.useChannelWithTemplateFallback(benefit.ref_id);
   if (null == channelWithTemplateFallback) {
     const obj2 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: "[" + intl.string(intl2.t.bz1PZX) + "]" };
-    const Text = tmp2(5831).Text;
+    const Text = tmp2(5846).Text;
     intl = tmp2(1114).intl;
     const _HermesInternal = HermesInternal;
     tmp8 = hasOwnProperty(Text, obj2);

@@ -1,16 +1,17 @@
-// Module ID: 10075
-// Function ID: 10076
+// Module ID: 10085
+// Function ID: 10086
 // Name: PremiumFeatureUtils
-// Dependencies: [1391, 1071, 1392, 2115, 6642, 10076, 2]
-// Exports: getUserMaxFileSize, hasEclairUploadLimit
+// Dependencies: [1392, 1071, 1393, 2116, 6657, 10086, 6691, 2]
+// Exports: getUserMaxFileSize, hasEclairUploadLimit, trackEclairUploadExposure
 
-// Module 10075 (PremiumFeatureUtils)
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2115 */;
-import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6642 */;
-import EclairExperiment2 from "EclairExperiment" /* 10076 */;
-import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1391 */;
+// Module 10085 (PremiumFeatureUtils)
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2116 */;
+import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6657 */;
+import UploadLimits from "UploadLimits" /* 6691 */;
+import EclairExperiment2 from "EclairExperiment" /* 10086 */;
+import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
-import PremiumConstants from "PremiumConstants" /* 1392 */;
+import PremiumConstants from "PremiumConstants" /* 1393 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -72,4 +73,10 @@ export function hasEclairUploadLimit(currentUser, PremiumUpsellActionSheet) {
     enabled = EclairExperiment.getConfig(obj2, { autoTrackExposure: false }).enabled;
   }
   return enabled;
+}
+export function trackEclairUploadExposure(items) {
+  if (items.some((item) => item > UploadLimits.FREE_UPLOAD_LIMIT_BYTES)) {
+    const EclairExperiment = EclairExperiment2.EclairExperiment;
+    const config = EclairExperiment.getConfig({ location: "uploadFileOver20MB" });
+  }
 }

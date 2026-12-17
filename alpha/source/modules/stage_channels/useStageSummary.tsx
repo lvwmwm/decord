@@ -1,13 +1,13 @@
-// Module ID: 14526
-// Function ID: 14527
+// Module ID: 14561
+// Function ID: 14562
 // Name: useStageSummary
-// Dependencies: [6160, 6154, 1114, 2]
+// Dependencies: [6175, 6169, 1114, 2]
 // Exports: default
 
-// Module 14526 (useStageSummary)
+// Module 14561 (useStageSummary)
 import intl3 from "intl" /* 1114 */;
-import StageChannelParticipants from "StageChannelParticipants" /* 6154 */;
-import StageChannelParticipantStoreHooks from "StageChannelParticipantStoreHooks" /* 6160 */;
+import StageChannelParticipants from "StageChannelParticipants" /* 6169 */;
+import StageChannelParticipantStoreHooks from "StageChannelParticipantStoreHooks" /* 6175 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/stage_channels/useStageSummary.tsx");

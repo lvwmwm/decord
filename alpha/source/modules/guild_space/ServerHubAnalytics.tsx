@@ -1,16 +1,16 @@
-// Module ID: 20731
-// Function ID: 20732
+// Module ID: 20760
+// Function ID: 20761
 // Name: ServerHubAnalytics
-// Dependencies: [1071, 1345, 20732, 1259, 5838, 1267, 2]
+// Dependencies: [1071, 1345, 20761, 1259, 5853, 1267, 2]
 // Exports: trackServerHubEditCanceled, trackServerHubEditSaved, trackServerHubEditStarted, trackServerHubEditWidgetAdded, trackServerHubEditWidgetDeleted, trackServerHubEditWidgetMoved, trackServerHubToggleSetting, trackServerHubVisit, trackServerHubWidgetEditClicked, trackServerHubWidgetEmptyViewed, trackServerHubWidgetImpression
 
-// Module 20731 (ServerHubAnalytics)
+// Module 20760 (ServerHubAnalytics)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import StandardAnalyticsConstants from "StandardAnalyticsConstants" /* 1345 */;
-import useTrackImpression from "useTrackImpression" /* 5838 */;
-import editorUtils from "editorUtils" /* 20732 */;
+import useTrackImpression from "useTrackImpression" /* 5853 */;
+import editorUtils from "editorUtils" /* 20761 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

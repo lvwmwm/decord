@@ -1,13 +1,13 @@
-// Module ID: 10063
-// Function ID: 10064
+// Module ID: 10073
+// Function ID: 10074
 // Name: useMessageMaxLength
-// Dependencies: [1390, 1071, 2181, 504, 2]
+// Dependencies: [1391, 1071, 2182, 504, 2]
 // Exports: default, getMaxMessageLength
 
-// Module 10063 (useMessageMaxLength)
+// Module 10073 (useMessageMaxLength)
 import get_initialized from "get initialized" /* 504 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2181 */;
-import UserStore from "UserStore" /* 1390 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2182 */;
+import UserStore from "UserStore" /* 1391 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

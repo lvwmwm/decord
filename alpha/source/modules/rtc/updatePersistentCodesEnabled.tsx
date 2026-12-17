@@ -1,20 +1,20 @@
-// Module ID: 18234
-// Function ID: 18235
+// Module ID: 18273
+// Function ID: 18274
 // Name: updatePersistentCodesEnabled
-// Dependencies: [5, 502, 5162, 5511, 9429, 1071, 572, 9428, 5984, 5738, 1114, 9432, 6144, 2]
+// Dependencies: [5, 502, 5167, 5517, 9439, 1071, 572, 9438, 5999, 5753, 1114, 9442, 6159, 2]
 // Exports: updatePersistentCodesEnabled
 
-// Module 18234 (updatePersistentCodesEnabled)
+// Module 18273 (updatePersistentCodesEnabled)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1114 */;
-import SecureFramesUtils from "SecureFramesUtils" /* 9428 */;
-import SecureFramesConstants from "SecureFramesConstants" /* 9429 */;
-import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 9432 */;
+import SecureFramesUtils from "SecureFramesUtils" /* 9438 */;
+import SecureFramesConstants from "SecureFramesConstants" /* 9439 */;
+import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 9442 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import VoiceStateStore from "VoiceStateStore" /* 5511 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import VoiceStateStore from "VoiceStateStore" /* 5517 */;
 import size from "module_2" /* 2 */;
 
 let body, c0, c1, c2, closure_4, closure_5, dispatchResult, getChannel, id, persistentCodesEnabled, voiceStateForUser;
@@ -39,7 +39,7 @@ let obj = function _savePersistentCodesEnabled() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -103,7 +103,7 @@ let obj = function _savePersistentCodesEnabled() {
             c6 = 0;
           }
           c8 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         } catch (tmp38) {
           closure_5 = tmp38;
           if (0 === c6) {
@@ -160,7 +160,7 @@ obj = function _updatePersistentCodesEnabled() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -221,7 +221,7 @@ obj = function _updatePersistentCodesEnabled() {
                     let obj2 = { value, done: true };
                     return obj2;
                   } else {
-                    return { value: "IconComponent", done: "IconComponent" };
+                    return { value: "JSON", done: null };
                   }
                 } else {
                   try {
@@ -257,7 +257,7 @@ obj = function _updatePersistentCodesEnabled() {
                       return obj;
                     } else {
                       c0 = 3;
-                      return { value: "IconComponent", done: "IconComponent" };
+                      return { value: "JSON", done: null };
                     }
                   } catch (tmp6) {
                     c0 = 3;
@@ -282,7 +282,7 @@ obj = function _updatePersistentCodesEnabled() {
           return obj;
         }
         c1 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       } catch (tmp14) {
         c1 = 3;
         throw tmp14;

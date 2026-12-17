@@ -1,17 +1,17 @@
-// Module ID: 14504
-// Function ID: 14505
+// Module ID: 14539
+// Function ID: 14540
 // Name: GuildScheduledEventPrompts
-// Dependencies: [19, 21, 5310, 575, 9230, 8325, 9232, 9358, 1114, 9355, 5135, 2176, 2]
+// Dependencies: [19, 21, 5315, 575, 9240, 8333, 9242, 9368, 1114, 9365, 5140, 2177, 2]
 // Exports: ScheduleEventPrompt, StartEventPrompt
 
-// Module 14504 (GuildScheduledEventPrompts)
+// Module 14539 (GuildScheduledEventPrompts)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
-import useManageResourcePermissions from "useManageResourcePermissions" /* 9230 */;
-import GuildScheduledEventModalActionCreators from "GuildScheduledEventModalActionCreators" /* 9232 */;
+import useManageResourcePermissions from "useManageResourcePermissions" /* 9240 */;
+import GuildScheduledEventModalActionCreators from "GuildScheduledEventModalActionCreators" /* 9242 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size_mod from "module_2" /* 2 */;
 
 let obj2;
@@ -38,14 +38,14 @@ export function ScheduleEventPrompt(isLive) {
   let obj = useManageResourcePermissions;
   let tmp4 = null;
   if (obj.useManageResourcePermissions(channel).canCreateGuildEvent) {
-    const FormCTA = tmp2(8325).FormCTA;
+    const FormCTA = tmp2(8333).FormCTA;
     const intl = tmp2(1114).intl;
     const intl2 = tmp2(1114).intl;
     tmp4 = <FormCTA style={tmp.actionBarCTAContainer} onPress={function handleScheduleEvent() {
       const obj = GuildScheduledEventModalActionCreators;
       const obj2 = { channel };
       const result = obj.openCreateOrEditGuildEventModal(require, obj2);
-    }} iconSource={channel(9358)} iconStyle={tmp.promptIconStyle} completed={isLive} title={intl.string(intl3.t["60lJ0C"])} subtitle={intl2.string(intl3.t["EYn7/y"])} />;
+    }} iconSource={channel(9368)} iconStyle={tmp.promptIconStyle} completed={isLive} title={intl.string(intl3.t["60lJ0C"])} subtitle={intl2.string(intl3.t["EYn7/y"])} />;
   }
   return tmp4;
 }
@@ -60,23 +60,23 @@ export function StartEventPrompt(event) {
   ({ channel, isLive } = event);
   const tmp = closure_4();
   ({ name, scheduled_start_time } = event);
-  let obj = event(9230);
+  let obj = event(9240);
   let tmp4 = null;
   if (obj.useManageResourcePermissions(channel).canManageGuildEvent(event)) {
-    const FormCTA = tmp2(8325).FormCTA;
+    const FormCTA = tmp2(8333).FormCTA;
     const items = [, ];
     ({ iconContainerStyle: arr[0], greenIcon: arr[1] } = tmp);
     const intl = tmp2(1114).intl;
     const obj3 = { eventName: name };
     const intl2 = tmp2(1114).intl;
     const formatToPlainString = intl2.formatToPlainString;
-    const obj4 = { startTime: tmp2Result.calendarFormat(recurrenceId(2176)(scheduled_start_time)) };
+    const obj4 = { startTime: tmp2Result.calendarFormat(recurrenceId(2177)(scheduled_start_time)) };
     const PTebCR = tmp2(1114).t.PTebCR;
     tmp4 = <FormCTA style={tmp.actionBarCTAContainer} onPress={function handleStartEvent() {
       const obj = GuildScheduledEventModalActionCreators;
       const result = obj.openStartGuildEventModal(event, recurrenceId);
-    }} iconSource={recurrenceId(9355)} iconStyle={tmp.iconStyle} iconContainerStyle={items} completed={isLive} title={intl.formatToPlainString(event(1114).t["1vGXqM"], obj3)} subtitle={formatToPlainString(PTebCR, obj4)} />;
-    tmp2Result = event(5135);
+    }} iconSource={recurrenceId(9365)} iconStyle={tmp.iconStyle} iconContainerStyle={items} completed={isLive} title={intl.formatToPlainString(event(1114).t["1vGXqM"], obj3)} subtitle={formatToPlainString(PTebCR, obj4)} />;
+    tmp2Result = event(5140);
   }
   return tmp4;
 }

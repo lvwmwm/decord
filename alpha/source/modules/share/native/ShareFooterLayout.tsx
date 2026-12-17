@@ -1,19 +1,19 @@
-// Module ID: 14854
-// Function ID: 14855
+// Module ID: 14893
+// Function ID: 14894
 // Name: ShareFooterLayout
-// Dependencies: [19, 17, 21, 5310, 575, 7423, 1660, 5842, 5848, 5831, 2]
+// Dependencies: [19, 17, 21, 5315, 575, 7438, 1661, 5857, 5863, 5846, 2]
 // Exports: default
 
-// Module 14854 (ShareFooterLayout)
+// Module 14893 (ShareFooterLayout)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1660 from "module_1660" /* 1660 */;
-import spring_spring from "spring/spring" /* 5842 */;
-import springPresets from "springPresets" /* 5848 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7423 */;
+import _mod1661 from "module_1661" /* 1661 */;
+import spring_spring from "spring/spring" /* 5857 */;
+import springPresets from "springPresets" /* 5863 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7438 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -24,8 +24,8 @@ let obj3;
 let obj4;
 let tmp2;
 let tmp5;
-const _modDef1660 = tmp2(1660);
-const Text_Text = tmp5(5831);
+const _modDef1661 = tmp2(1661);
+const Text_Text = tmp5(5846);
 let View = react_native.View;
 ({ jsx: closure_4, Fragment: hasOwnProperty, jsxs: metroRequire } = Fragment);
 let createStyles = createStyles_mod;
@@ -58,8 +58,8 @@ export default function ShareFooterLayout(arg0) {
   const tmp = closure_7();
   const sum = tmp.footer.paddingVertical + useSafeAreaInsetsKeyboardAwareDefault({ includeKeyboardHeight: avoidKeyboard, includeCustomKeyboardHeight: false }).insets.bottom;
   const items = [closure_8, , , ];
-  const useAnimatedStyle = _mod1660.useAnimatedStyle;
-  _mod1660;
+  const useAnimatedStyle = _mod1661.useAnimatedStyle;
+  _mod1661;
   items[1] = spring_spring.withSpring;
   items[2] = sum;
   items[3] = springPresets.ON_PRESS_SPRING;
@@ -81,7 +81,7 @@ export default function ShareFooterLayout(arg0) {
   let obj = { style: items2, children: items4 };
   items2 = [tmp.footer, animatedStyle];
   let tmp12Result = null;
-  View = _modDef1660.View;
+  View = _modDef1661.View;
   if (null != preview) {
     const obj2 = { children: items3 };
     items3 = [preview, ];

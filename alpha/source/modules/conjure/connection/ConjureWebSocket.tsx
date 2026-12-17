@@ -1,10 +1,10 @@
-// Module ID: 10940
-// Function ID: 10941
+// Module ID: 10950
+// Function ID: 10951
 // Name: ConjureWebSocket
-// Dependencies: [1194, 5317, 2]
+// Dependencies: [1194, 5322, 2]
 
-// Module 10940 (ConjureWebSocket)
-import shared from "shared" /* 5317 */;
+// Module 10950 (ConjureWebSocket)
+import shared from "shared" /* 5322 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 import size from "module_2" /* 2 */;
 
@@ -106,7 +106,7 @@ class ConjureWebSocket {
         const socket = self.socket;
         const send = socket.send;
         const _JSON = JSON;
-        const obj2 = { type: "user_message", content, nonce, attachment_ids, remix: tmp, copy: tmp2, clarification_answers: tmp3, link_embeds: tmp4, theme: str };
+        const obj2 = { type: "user_message", content, nonce, attachment_ids, remix: tmp, copy: tmp2, queue_behind_turn: tmp3, clarification_answers: tmp4, link_embeds: tmp5, theme: str };
         str = "light";
         const obj3 = shared;
         if (obj3.isThemeDark(ThemeStore.theme)) {

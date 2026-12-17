@@ -1,14 +1,14 @@
-// Module ID: 8724
-// Function ID: 8725
+// Module ID: 8734
+// Function ID: 8735
 // Name: PremiumGiftingUtils
-// Dependencies: [5, 5162, 5315, 8089, 38, 6059, 6133, 8725, 2]
+// Dependencies: [5, 5167, 5320, 8105, 38, 6074, 6148, 8735, 2]
 // Exports: sendGiftMessage, unhandledGiftIntent
 
-// Module 8724 (PremiumGiftingUtils)
-import MessageConstants from "MessageConstants" /* 5315 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8089 */;
+// Module 8734 (PremiumGiftingUtils)
+import MessageConstants from "MessageConstants" /* 5320 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8105 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
 import size from "module_2" /* 2 */;
 
 let channel, closure_3;
@@ -31,7 +31,7 @@ let obj = function _sendGiftMessage() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

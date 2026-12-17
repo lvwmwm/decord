@@ -1,19 +1,19 @@
-// Module ID: 15629
-// Function ID: 15630
+// Module ID: 15666
+// Function ID: 15667
 // Name: ContextMenuItem
-// Dependencies: [19, 17, 21, 1660, 5310, 10132, 575, 10133, 5842, 5848, 5847, 1713, 5831, 2]
+// Dependencies: [19, 17, 21, 1661, 5315, 10142, 575, 10143, 5857, 5863, 5862, 1714, 5846, 2]
 // Exports: ContextMenuItem
 
-// Module 15629 (ContextMenuItem)
+// Module 15666 (ContextMenuItem)
 import nativeDefault from "native" /* 575 */;
-import _mod1713 from "module_1713" /* 1713 */;
-import ContextMenuConstants from "ContextMenuConstants" /* 10132 */;
-import ContextMenuState from "ContextMenuState" /* 10133 */;
+import _mod1714 from "module_1714" /* 1714 */;
+import ContextMenuConstants from "ContextMenuConstants" /* 10142 */;
+import ContextMenuState from "ContextMenuState" /* 10143 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import module_1660 from "module_1660" /* 1660 */;
-import createStyles from "createStyles" /* 5310 */;
+import module_1661 from "module_1661" /* 1661 */;
+import createStyles from "createStyles" /* 5315 */;
 import size_mod from "module_2" /* 2 */;
 
 let Pressable;
@@ -22,7 +22,7 @@ let hasOwnProperty;
 let metroRequire;
 ({ View: closure_4, Pressable } = react_native);
 ({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);
-let closure_7 = module_1660.createAnimatedComponent(Pressable);
+let closure_7 = module_1661.createAnimatedComponent(Pressable);
 let closure_8 = createStyles.createStyles((arg0) => {
   let TEXT_STRONG;
   const obj = { container: { padding: ContextMenuConstants.CONTEXT_MENU_ITEM_PADDING, minHeight: ContextMenuConstants.CONTEXT_MENU_ITEM_BASE_HEIGHT, flexDirection: "row", justifyContent: "space-between", alignItems: "center", gap: ContextMenuConstants.CONTEXT_MENU_ITEM_GAP }, containerRefresh: { justifyContent: "flex-start" }, roundedTop: { borderTopLeftRadius: nativeDefault.radii.lg, borderTopRightRadius: nativeDefault.radii.lg }, roundedBottom: { borderBottomLeftRadius: nativeDefault.radii.lg, borderBottomRightRadius: nativeDefault.radii.lg }, border: { borderBottomWidth: 1, borderBottomColor: nativeDefault.colors.BORDER_SUBTLE }, pressed: { backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE }, disabled: { opacity: 0.5 }, icon: size, label: { flexShrink: 1 }, trailingIndicator: { marginLeft: "auto" } };
@@ -271,7 +271,7 @@ export function ContextMenuItem(label) {
     let c0;
     let c1;
     [tmp, tmp2, tmp3] = items;
-    const obj = _mod1713;
+    const obj = _mod1714;
     class ContextMenuItemNativeTsx5 {
       constructor() {
         result = closure_0.set(closure_1);

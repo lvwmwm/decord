@@ -1,36 +1,36 @@
-// Module ID: 18895
-// Function ID: 18896
+// Module ID: 18936
+// Function ID: 18937
 // Name: SurveyInvite
-// Dependencies: [32, 5, 19, 17, 5741, 11037, 502, 5515, 8099, 12025, 2125, 18852, 1071, 21, 5310, 575, 5481, 11012, 5484, 17326, 7064, 17339, 504, 11991, 17334, 17338, 7415, 5319, 6927, 17955, 1114, 2200, 8178, 7011, 18021, 1245, 1272, 1259, 5878, 18896, 2126, 5880, 18899, 2364, 18901, 18902, 2]
+// Dependencies: [32, 5, 19, 17, 5756, 11047, 502, 5521, 5690, 12036, 2126, 18893, 1071, 21, 5315, 575, 5487, 11022, 5490, 17362, 7079, 17375, 504, 12001, 17370, 17374, 7430, 5324, 6942, 17991, 1114, 2201, 8186, 7026, 18057, 1245, 1272, 1259, 5894, 18937, 2127, 5896, 18940, 2365, 18942, 18943, 2]
 // Exports: default
 
-// Module 18895 (SurveyInvite)
+// Module 18936 (SurveyInvite)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import asyncRequire from "asyncRequire" /* 2126 */;
-import _modDef2200 from "module_2200" /* 2200 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5319 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5481 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
-import Types from "Types" /* 5880 */;
-import SurveyActionCreators from "SurveyActionCreators" /* 18021 */;
-import SurveyInviteStore from "SurveyInviteStore" /* 18852 */;
-import CUJSurveyCardExperimentDefault from "CUJSurveyCardExperiment" /* 18902 */;
+import asyncRequire from "asyncRequire" /* 2127 */;
+import _modDef2201 from "module_2201" /* 2201 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5324 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5487 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5894 */;
+import Types from "Types" /* 5896 */;
+import SurveyActionCreators from "SurveyActionCreators" /* 18057 */;
+import SurveyInviteStore from "SurveyInviteStore" /* 18893 */;
+import CUJSurveyCardExperimentDefault from "CUJSurveyCardExperiment" /* 18943 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
-import ActionSheetStore from "ActionSheetStore" /* 5741 */;
-import NativeMenuStore from "NativeMenuStore" /* 11037 */;
+import ActionSheetStore from "ActionSheetStore" /* 5756 */;
+import NativeMenuStore from "NativeMenuStore" /* 11047 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5515 */;
-import SurveyStore from "SurveyStore" /* 8099 */;
-import AlertStore from "AlertStore" /* 12025 */;
-import AppStateStore from "AppStateStore" /* 2125 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5521 */;
+import SurveyStore from "SurveyStore" /* 5690 */;
+import AlertStore from "AlertStore" /* 12036 */;
+import AppStateStore from "AppStateStore" /* 2126 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -139,8 +139,8 @@ function Invite(announcement) {
       start: true,
       end: true,
       icon: null,
-      label: intl.string(require("module_2200")["8I9sPr"]),
-      subLabel: intl2.string(require("module_2200").MDdo61),
+      label: intl.string(require("module_2201")["8I9sPr"]),
+      subLabel: intl2.string(require("module_2201").MDdo61),
       trailing: null,
       onPress() {
           obj = NavigationRouteUtils;
@@ -184,7 +184,7 @@ let obj = function _markSeen() {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -226,7 +226,7 @@ let obj = function _markSeen() {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp16) {
         closure_3 = tmp16;
@@ -249,7 +249,7 @@ function NPSInvite(survey) {
     return obj.v4();
   }), 1)[0];
   const intl = survey(1114).intl;
-  return <Invite announcement={intl.string(_modDef2200["8I9sPr"])} onShow={function onShow() {
+  return <Invite announcement={intl.string(_modDef2201["8I9sPr"])} onShow={function onShow() {
     function markSeen() {
       return closure_1_20(...arguments);
     }
@@ -267,7 +267,7 @@ function NPSInvite(survey) {
     const pushLazy = ModalActionCreatorsDefault.pushLazy;
     ModalActionCreatorsDefault;
     obj = { surveyId: survey.id, surveyKey: survey.key, responseId };
-    const tmp2 = asyncRequire(18896, dependencyMap.paths);
+    const tmp2 = asyncRequire(18937, dependencyMap.paths);
     const obj2 = { trigger: Types.ModalOpenTrigger.USER_INTERACTION };
     return pushLazy(tmp2, obj, responseId, obj2);
   }} />;
@@ -280,7 +280,7 @@ function CUJInvite(survey) {
   dependencyMap = undefined;
   let tmp2 = dependencyMap;
   const tmp = survey;
-  obj = survey(18899);
+  obj = survey(18940);
   const cUJSurveyCardDelivery = obj.useCUJSurveyCardDelivery(survey);
   const template = cUJSurveyCardDelivery.template;
   ({ markSeen, close } = cUJSurveyCardDelivery);
@@ -291,11 +291,11 @@ function CUJInvite(survey) {
   let tmp4 = null;
   if (null != template) {
     const intl = tmp(1114).intl;
-    tmp4 = <Invite announcement={intl.string(template(2364).GidZkq)} onShow={markSeen} onDismiss={close} onOpen={function onOpen() {
+    tmp4 = <Invite announcement={intl.string(template(2365).GidZkq)} onShow={markSeen} onDismiss={close} onOpen={function onOpen() {
       const pushLazy = ModalActionCreatorsDefault.pushLazy;
       ModalActionCreatorsDefault;
       obj = { surveyId: survey.id, surveyKey: survey.key, template, modalKey };
-      const tmp2 = asyncRequire(18901, dependencyMap.paths);
+      const tmp2 = asyncRequire(18942, dependencyMap.paths);
       const obj2 = { trigger: Types.ModalOpenTrigger.USER_INTERACTION };
       return pushLazy(tmp2, obj, modalKey, obj2);
     }} />;

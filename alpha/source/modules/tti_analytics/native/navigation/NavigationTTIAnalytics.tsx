@@ -1,10 +1,10 @@
-// Module ID: 12362
-// Function ID: 12363
+// Module ID: 12373
+// Function ID: 12374
 // Name: NavigationTTIAnalytics
 // Dependencies: [1364, 3, 572, 2]
 // Exports: trackNavigationTTISpan
 
-// Module 12362 (NavigationTTIAnalytics)
+// Module 12373 (NavigationTTIAnalytics)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1364 */;

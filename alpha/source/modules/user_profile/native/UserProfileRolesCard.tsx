@@ -1,26 +1,26 @@
-// Module ID: 7767
-// Function ID: 7768
+// Module ID: 7782
+// Function ID: 7783
 // Name: UserProfileRolesCard
-// Dependencies: [19, 17, 5223, 5217, 1071, 21, 5310, 575, 7768, 1258, 5858, 7769, 5138, 7771, 6021, 1114, 7770, 7776, 7785, 5831, 7787, 6936, 504, 5221, 7788, 2]
+// Dependencies: [19, 17, 5228, 5222, 1071, 21, 5315, 575, 7783, 1258, 5873, 7784, 5143, 7786, 6036, 1114, 7785, 7791, 7800, 5846, 7802, 6951, 504, 5226, 7803, 2]
 // Exports: default
 
-// Module 7767 (UserProfileRolesCard)
+// Module 7782 (UserProfileRolesCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import GuildRoleUtils from "GuildRoleUtils" /* 5221 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import LinearGradientDefault from "LinearGradient" /* 5858 */;
-import ToastUtils from "ToastUtils" /* 6021 */;
-import useRoleGradient from "useRoleGradient" /* 7768 */;
-import ClipboardUtils from "ClipboardUtils" /* 7771 */;
-import VerifiedRoleIconDefault from "VerifiedRoleIcon" /* 7785 */;
-import RoleIconDefault from "RoleIcon" /* 7787 */;
+import GuildRoleUtils from "GuildRoleUtils" /* 5226 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import LinearGradientDefault from "LinearGradient" /* 5873 */;
+import ToastUtils from "ToastUtils" /* 6036 */;
+import useRoleGradient from "useRoleGradient" /* 7783 */;
+import ClipboardUtils from "ClipboardUtils" /* 7786 */;
+import VerifiedRoleIconDefault from "VerifiedRoleIcon" /* 7800 */;
+import RoleIconDefault from "RoleIcon" /* 7802 */;
 import react from "react" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5223 */;
-import GuildRoleStore from "GuildRoleStore" /* 5217 */;
+import GuildMemberStore from "GuildMemberStore" /* 5228 */;
+import GuildRoleStore from "GuildRoleStore" /* 5222 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size_mod from "module_2" /* 2 */;
 
 let c10;
@@ -28,6 +28,8 @@ let c9;
 let metroImportAll;
 let metroImportDefault;
 let obj2;
+let obj3;
+let obj4;
 let size;
 let tmp2;
 let unpackModuleId;
@@ -37,7 +39,7 @@ function RoleDot(guildId) {
   let role;
   ({ role, color } = guildId);
   guildId = guildId.guildId;
-  const tmp = closure_12();
+  const tmp = closure_13();
   const obj = useRoleGradient;
   const featureCheckedRoleColorStringsForRole = obj.useFeatureCheckedRoleColorStringsForRole(guildId, role, role.colorStrings);
   if (null != featureCheckedRoleColorStringsForRole) {
@@ -63,29 +65,34 @@ function RoleDot(guildId) {
 }
 class RoleItem {
   constructor(role) {
+    let color;
     let intl;
-    let tmp10;
-    let tmp11Result;
-    let tmp2;
+    let tmp12Result;
+    let variant;
     role = role.role;
     const guildId = role.guildId;
+    ({ color, variant } = role);
+    if (variant === undefined) {
+      let tmp = constants;
+      variant = constants.FILLED;
+    }
     let name;
-    let colorString;
+    color = undefined;
     let roleIconProps;
     let closure_5;
-    let tmp = closure_12();
+    let tmp2 = closure_13();
+    let items = [tmp2.role, variant === constants.OUTLINED ? tmp2.roleOutlined : tmp2.roleFilled];
     if (role.name.length <= closure_8) {
       name = role.name;
     } else {
       const name1 = role.name;
-      const tmp3 = globalThis;
+      let tmp4 = globalThis;
       const _HermesInternal = HermesInternal;
-      name = "" + name1.slice(0, tmp2) + "...";
+      name = "" + name1.slice(0, tmp3) + "...";
     }
-    if (colorString == null) {
-      colorString = role.colorString;
+    if (color == null) {
+      color = role.colorString;
     }
-    let tmp4 = role;
     let obj = role(name[11]);
     let obj2 = { guildId, roleId: role.id, size: 12 };
     roleIconProps = obj.useRoleIconProps(obj2);
@@ -95,6 +102,7 @@ class RoleItem {
       guild_connections = tags.guild_connections;
     }
     function renderContent() {
+      let colorString;
       let tmp10;
       let tmp3Result;
       let tmp7;
@@ -113,7 +121,7 @@ class RoleItem {
         const obj = { role, guildId, color: tmp7 };
         tmp3Result = tmp3(RoleDot, obj);
         tmp10 = tmp3;
-        tmp7 = colorString;
+        tmp7 = color;
       }
       const children = [tmp3Result, , ];
       const obj3 = { variant: "body-xs/medium", children: name };
@@ -129,34 +137,36 @@ class RoleItem {
       return tmp(tmp2, { children });
     }
     closure_5 = undefined !== guild_connections;
-    const DeveloperMode = tmp4(tmp5[12]).DeveloperMode;
-    let items = [role.id, name];
+    const DeveloperMode = tmp5(tmp6[12]).DeveloperMode;
+    const items1 = [role.id, name];
     const setting = DeveloperMode.useSetting();
-    const items1 = [role, name, roleIconProps];
-    const callback = colorString.useCallback(() => {
+    const items2 = [role, name, roleIconProps];
+    const callback = color.useCallback(() => {
       const obj = ClipboardUtils;
       obj.copy(role.id);
       const obj2 = ToastUtils;
       obj2.roleIdCopied(name);
-    }, items);
+    }, items1);
     if (setting) {
-      let obj3 = { onPress: callback, onLongPress: tmp10, accessibilityRole: "button", accessibilityLabel: name, accessibilityHint: intl.string(tmp4(tmp5[15]).t.sMsaLg), style: tmp.role, children: renderContent() };
-      const PressableHighlight = tmp4(tmp5[21]).PressableHighlight;
-      intl = tmp4(tmp5[15]).intl;
-      tmp11Result = tmp11(PressableHighlight, obj3);
+      let obj3 = { onPress: callback, onLongPress: tmp11, accessibilityRole: "button", accessibilityLabel: name, accessibilityHint: intl.string(tmp5(tmp6[15]).t.sMsaLg), style: items, children: renderContent() };
+      const PressableHighlight = tmp5(tmp6[21]).PressableHighlight;
+      intl = tmp5(tmp6[15]).intl;
+      tmp12Result = tmp12(PressableHighlight, obj3);
     } else {
-      let obj4 = { style: tmp.role, children: renderContent() };
-      tmp11Result = tmp11(roleIconProps, obj4);
+      let tmp13 = roleIconProps;
+      let obj4 = { style: items, children: renderContent() };
+      tmp12Result = tmp12(roleIconProps, obj4);
     }
-    return tmp11Result;
+    return tmp12Result;
   }
 }
 class RolesList {
   constructor(guildMemberRoleIds) {
     guildMemberRoleIds = guildMemberRoleIds.guildMemberRoleIds;
     const guildId = guildMemberRoleIds.guildId;
-    const tmp = closure_12();
-    let obj = guildMemberRoleIds(504);
+    const variant = guildMemberRoleIds.variant;
+    const tmp = closure_13();
+    let obj = guildMemberRoleIds(variant[22]);
     const items = [GuildRoleStore];
     const items1 = [guildMemberRoleIds, guildId];
     const stateFromStoresArray = obj.useStateFromStoresArray(items, () => {
@@ -168,7 +178,7 @@ class RolesList {
       const obj2 = {
         style: tmp.roleContainer,
         children: stateFromStoresArray.map((role) => {
-            const obj = { role, guildId };
+            const obj = { role, guildId, variant };
             return React4(RoleItem, obj, role.id);
           })
       };
@@ -180,12 +190,15 @@ class RolesList {
 const View = react_native.View;
 ({ DEFAULT_ROLE_COLOR_HEX: metroImportDefault, MAX_VISUAL_ROLE_LENGTH: metroImportAll } = Constants);
 ({ jsx: c9, Fragment: c10, jsxs: unpackModuleId } = Fragment);
+const authStore2 = { FILLED: "filled", OUTLINED: "outlined" };
 let createStyles = createStyles_mod;
-let obj = { roleContainer: { flexDirection: "row", gap: 8, flexWrap: "wrap" }, role: obj2, roleDot: size };
-obj2 = { flexDirection: "row", alignItems: "center", columnGap: 4, padding: 6, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED, borderRadius: nativeDefault.radii.sm };
+let obj = { roleContainer: { flexDirection: "row", gap: 8, flexWrap: "wrap" }, role: obj2, roleFilled: obj3, roleOutlined: obj4, roleDot: size };
+obj2 = { flexDirection: "row", alignItems: "center", columnGap: 4, borderRadius: nativeDefault.radii.sm };
 createStyles = createStyles.createStyles;
+obj3 = { padding: 6, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED };
+obj4 = { padding: 5, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_NORMAL };
 size = { borderRadius: nativeDefault.radii.round, height: 12, width: 12 };
-const authStore2 = createStyles(obj);
+createStyles(obj);
 size = size_mod;
 let result = size.fileFinishedImporting("modules/user_profile/native/UserProfileRolesCard.tsx");
 
@@ -209,9 +222,9 @@ export default function UserProfileRolesCard(userId) {
   let tmp4 = null;
   if (0 !== roles.length) {
     const obj2 = { title: intl.string(userId(1114).t["LPJmL/"]), style, children: closure_9(RolesList, obj3) };
-    const tmp7 = guildId(7788);
+    const tmp7 = guildId(7803);
     intl = tmp(1114).intl;
-    obj3 = { guildId, guildMemberRoleIds: roles };
+    obj3 = { guildId, guildMemberRoleIds: roles, variant: constants.OUTLINED };
     tmp4 = closure_9(tmp7, obj2);
   }
   return tmp4;

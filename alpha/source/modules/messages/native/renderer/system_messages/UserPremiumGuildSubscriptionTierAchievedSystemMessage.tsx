@@ -1,17 +1,17 @@
-// Module ID: 8589
-// Function ID: 8590
+// Module ID: 8599
+// Function ID: 8600
 // Name: UserPremiumGuildSubscriptionTierAchievedSystemMessage
-// Dependencies: [5162, 5174, 8587, 8588, 8547, 8549, 1114, 8590, 8551, 2]
+// Dependencies: [5167, 5179, 8597, 8598, 8557, 8559, 1114, 8600, 8561, 2]
 // Exports: createUserPremiumGuildSubscriptionTierAchievedSystemMessage
 
-// Module 8589 (UserPremiumGuildSubscriptionTierAchievedSystemMessage)
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8547 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8549 */;
-import UserPremiumGuildSubscriptionSystemMessage from "UserPremiumGuildSubscriptionSystemMessage" /* 8587 */;
-import getNumSubscriptionsPurchasedFromSystemMessageDefault from "getNumSubscriptionsPurchasedFromSystemMessage" /* 8588 */;
-import GuildBoostingUtils from "GuildBoostingUtils" /* 8590 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import GuildStore from "GuildStore" /* 5174 */;
+// Module 8599 (UserPremiumGuildSubscriptionTierAchievedSystemMessage)
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8557 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8559 */;
+import UserPremiumGuildSubscriptionSystemMessage from "UserPremiumGuildSubscriptionSystemMessage" /* 8597 */;
+import getNumSubscriptionsPurchasedFromSystemMessageDefault from "getNumSubscriptionsPurchasedFromSystemMessage" /* 8598 */;
+import GuildBoostingUtils from "GuildBoostingUtils" /* 8600 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import GuildStore from "GuildStore" /* 5179 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/UserPremiumGuildSubscriptionTierAchievedSystemMessage.tsx");
@@ -54,7 +54,7 @@ export function createUserPremiumGuildSubscriptionTierAchievedSystemMessage(mess
         formatToParts2Result = formatToParts(oAYAP7, obj3);
       }
       const obj4 = { content: formatToParts2Result };
-      const merged = Object.assign(tmp11(8551)(message));
+      const merged = Object.assign(tmp11(8561)(message));
       return obj4;
     }
   }

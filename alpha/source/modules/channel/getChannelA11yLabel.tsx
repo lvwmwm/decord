@@ -1,17 +1,17 @@
-// Module ID: 9341
-// Function ID: 9342
+// Module ID: 9351
+// Function ID: 9352
 // Name: getChannelA11yLabel
-// Dependencies: [5252, 1390, 1071, 1114, 5927, 6857, 5365, 8781, 2]
+// Dependencies: [5257, 1391, 1071, 1114, 5943, 6872, 5370, 8791, 2]
 // Exports: default, getChannelA11yHint, getStatusLabel
 
-// Module 9341 (getChannelA11yLabel)
+// Module 9351 (getChannelA11yLabel)
 import intl20 from "intl" /* 1114 */;
-import UserUtils from "UserUtils" /* 5365 */;
-import useChannelName from "useChannelName" /* 5927 */;
-import isRoleRequiredDefault from "isRoleRequired" /* 6857 */;
-import utils from "utils" /* 8781 */;
-import RelationshipStore from "RelationshipStore" /* 5252 */;
-import UserStore from "UserStore" /* 1390 */;
+import UserUtils from "UserUtils" /* 5370 */;
+import useChannelName from "useChannelName" /* 5943 */;
+import isRoleRequiredDefault from "isRoleRequired" /* 6872 */;
+import utils from "utils" /* 8791 */;
+import RelationshipStore from "RelationshipStore" /* 5257 */;
+import UserStore from "UserStore" /* 1391 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

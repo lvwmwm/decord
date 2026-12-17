@@ -1,19 +1,19 @@
-// Module ID: 9237
-// Function ID: 9238
+// Module ID: 9247
+// Function ID: 9248
 // Name: GuildScheduledEventsActionCreators
-// Dependencies: [5, 502, 5941, 5167, 1071, 1288, 6144, 1100, 9238, 6061, 572, 9240, 9241, 9242, 11, 2]
+// Dependencies: [5, 502, 5957, 5172, 1071, 1288, 6159, 1100, 9248, 6076, 572, 9250, 9251, 9252, 11, 2]
 
-// Module 9237 (GuildScheduledEventsActionCreators)
+// Module 9247 (GuildScheduledEventsActionCreators)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import router_utils from "router_utils" /* 1100 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6144 */;
-import EditGuildEventUtils from "EditGuildEventUtils" /* 9238 */;
-import guildEventEmbedFetchQueue from "guildEventEmbedFetchQueue" /* 9241 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6159 */;
+import EditGuildEventUtils from "EditGuildEventUtils" /* 9248 */;
+import guildEventEmbedFetchQueue from "guildEventEmbedFetchQueue" /* 9251 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5941 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5167 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5957 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5172 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -213,7 +213,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -253,7 +253,7 @@ let obj = {
             const obj = tmp(c2[10]);
             obj.dispatch(obj7);
             c3 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp12) {
           c3 = 3;
@@ -283,7 +283,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -368,7 +368,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -405,7 +405,7 @@ let obj = {
                 return obj9;
               } else {
                 rsvp = 3;
-                return { value: "IconComponent", done: "IconComponent" };
+                return { value: "JSON", done: null };
               }
             }
           } else if (1 === userId) {
@@ -459,7 +459,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -534,7 +534,7 @@ let obj = {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp33) {
           closure_2 = tmp33;
@@ -574,7 +574,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

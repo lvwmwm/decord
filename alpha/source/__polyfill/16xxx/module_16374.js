@@ -1,44 +1,74 @@
 // Module ID: 16374
 // Function ID: 16375
-// Dependencies: [16375, 16386, 16388, 16391, 16394, 16395]
+// Dependencies: [16375, 16376, 1161, 16377, 16378]
+// Exports: getCalendarPreferenceDataForRegion, getHourCyclesPreferenceDataForLocaleOrRegion, getTimeZonePreferenceForRegion, getWeekDataForRegion
 
 // Module 16374
-import _mod16375 from "module_16375" /* 16375 */;
-import _mod16386 from "module_16386" /* 16386 */;
-import _mod16388 from "module_16388" /* 16388 */;
-import _mod16391 from "module_16391" /* 16391 */;
-import _mod16394 from "module_16394" /* 16394 */;
-import _mod16395 from "module_16395" /* 16395 */;
+import _mod1161 from "module_1161" /* 1161 */;
+import calendars2 from "calendars" /* 16375 */;
+import hourCycles from "hourCycles" /* 16376 */;
+import timezones from "timezones" /* 16377 */;
+import weekData2 from "weekData" /* 16378 */;
 
-let closure_3 = _mod16375("toPrimitive");
 
-export default function(arg0, arg1) {
-  if (_mod16386(arg0)) {
-    if (!_mod16388(arg0)) {
-      let str = arg1;
-      const tmp4 = _mod16391(arg0, closure_3);
-      if (tmp4) {
-        if (undefined === str) {
-          str = "default";
-        }
-        const tmp5 = _mod16394(tmp4, arg0, str);
-        if (_mod16386(tmp5)) {
-          if (!_mod16388(tmp5)) {
-            const self = this;
-            const self2 = this;
-            const tmp7 = new TypeError("Can't convert object to primitive value");
-            throw tmp7;
-          }
-        }
-        return tmp5;
-      } else {
-        let str2 = str;
-        if (undefined === str) {
-          str2 = "number";
-        }
-        return _mod16395(arg0, str2);
-      }
-    }
+export function getCalendarPreferenceDataForRegion(region) {
+  let str = null;
+  if (region) {
+    str = region.toUpperCase();
   }
-  return arg0;
-};
+  const calendars = calendars2.calendars;
+  if (!str) {
+    str = "";
+  }
+  const arr = calendars[str] || calendars2.calendars["001"];
+  return arr.map((item) => {
+    let str = "gregory";
+    if ("gregorian" !== item) {
+      let str2 = "islamicc";
+      if ("islamic-civil" !== item) {
+        str2 = item;
+      }
+      str = str2;
+    }
+    return str;
+  });
+}
+export function getHourCyclesPreferenceDataForLocaleOrRegion(locale, region) {
+  const formatted = locale.toLowerCase();
+  let str = "";
+  if (region) {
+    str = region.toUpperCase();
+  }
+  let v001 = hourCycles.hourCycles[formatted] || tmp2(16376).hourCycles[str];
+  if (!v001) {
+    const concat = "".concat;
+    v001 = tmp2(16376).hourCycles["".concat("", formatted, "-001")];
+  }
+  if (!v001) {
+    v001 = tmp2(16376).hourCycles["001"];
+  }
+  const tmp2Result = _mod1161;
+  return tmp2Result.__spreadArray([], v001, true);
+}
+export function getTimeZonePreferenceForRegion(region) {
+  const formatted = region.toLowerCase();
+  const items = [];
+  if (timezones.timezones[formatted]) {
+    const tmp2Result = _mod1161;
+    return tmp2Result.__spreadArray(items, timezones.timezones[formatted], true);
+  } else {
+    return items;
+  }
+}
+export function getWeekDataForRegion(region) {
+  let str = "";
+  if (region) {
+    str = region.toUpperCase();
+  }
+  const weekData = weekData2.weekData;
+  if (!str) {
+    str = "001";
+  }
+  const tmp3 = weekData[str] || weekData2.weekData["001"];
+  return tmp3;
+}

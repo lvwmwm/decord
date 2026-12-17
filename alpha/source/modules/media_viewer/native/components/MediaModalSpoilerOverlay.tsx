@@ -1,20 +1,20 @@
-// Module ID: 14897
-// Function ID: 14898
+// Module ID: 14936
+// Function ID: 14937
 // Name: MediaModalSpoilerOverlay
-// Dependencies: [32, 19, 17, 21, 5310, 575, 1382, 5822, 14874, 1660, 5817, 6876, 5831, 1114, 2]
+// Dependencies: [32, 19, 17, 21, 5315, 575, 1382, 5837, 14913, 1661, 5832, 6891, 5846, 1114, 2]
 
-// Module 14897 (MediaModalSpoilerOverlay)
+// Module 14936 (MediaModalSpoilerOverlay)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
-import VisualEffectViewDefault from "VisualEffectView" /* 5817 */;
-import useToken from "useToken" /* 5822 */;
-import ImageWarningIcon from "ImageWarningIcon" /* 6876 */;
-import useMediaItemSpoilerState from "useMediaItemSpoilerState" /* 14874 */;
+import VisualEffectViewDefault from "VisualEffectView" /* 5832 */;
+import useToken from "useToken" /* 5837 */;
+import ImageWarningIcon from "ImageWarningIcon" /* 6891 */;
+import useMediaItemSpoilerState from "useMediaItemSpoilerState" /* 14913 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import PlatformUtils_mod from "PlatformUtils" /* 1382 */;
 import size from "module_2" /* 2 */;
 
@@ -57,7 +57,7 @@ const memoResult = react.memo(function MediaModalSpoilerOverlay(source) {
     let str;
     const obj3 = { style: items, children: items1 };
     items = [style, absoluteFill.absoluteFill, tmp7];
-    const View = tmp4(1660).View;
+    const View = tmp4(1661).View;
     const tmp10 = absoluteFill;
     const tmp4Result = VisualEffectViewDefault;
     if (source.obscure) {
@@ -74,7 +74,7 @@ const memoResult = react.memo(function MediaModalSpoilerOverlay(source) {
       obj6.style = tmp.obscureContentContainer;
       const items2 = [metroRequire(ImageWarningIcon.ImageWarningIcon, { size: "lg", color: "white" }), ];
       const obj7 = { accessibilityRole: "text", variant: "heading-sm/medium", color: "text-overlay-light", children: intl2.string(intl3.t.SpxcUR) };
-      const Text2 = tmp2(5831).Text;
+      const Text2 = tmp2(5846).Text;
       intl2 = tmp2(1114).intl;
       items2[1] = metroRequire(Text2, obj7);
       obj6.children = items2;
@@ -82,7 +82,7 @@ const memoResult = react.memo(function MediaModalSpoilerOverlay(source) {
     } else {
       obj6.style = tmp.spoilerOverlayBackground;
       const obj8 = { accessibilityRole: "text", variant: "heading-sm/medium", color: "text-overlay-light", children: str2.toUpperCase() };
-      const Text = tmp2(5831).Text;
+      const Text = tmp2(5846).Text;
       const intl = tmp2(1114).intl;
       str2 = intl.string(intl3.t["F+x38C"]);
       obj6.children = metroRequire(Text, obj8);

@@ -1,19 +1,19 @@
-// Module ID: 16494
-// Function ID: 16495
+// Module ID: 16533
+// Function ID: 16534
 // Name: validateEmbeddedAppFrame
-// Dependencies: [15284, 1071, 7854, 5502, 7900, 14449, 2158, 7861, 7855, 2]
+// Dependencies: [15321, 1071, 7869, 5508, 7915, 14484, 2159, 7876, 7870, 2]
 // Exports: tryValidateEmbeddedAppFrame, validateEmbeddedAppFrameOnAnySurface
 
-// Module 16494 (validateEmbeddedAppFrame)
+// Module 16533 (validateEmbeddedAppFrame)
 import Constants from "Constants" /* 1071 */;
-import EmbeddedSurfaceUtils from "EmbeddedSurfaceUtils" /* 2158 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5502 */;
-import getSocketFrameDefault from "getSocketFrame" /* 7854 */;
-import isPostMessageSocketDefault from "isPostMessageSocket" /* 7855 */;
-import RPCErrorDefault from "RPCError" /* 7861 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7900 */;
-import RPCHelpers from "RPCHelpers" /* 14449 */;
-import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 15284 */;
+import EmbeddedSurfaceUtils from "EmbeddedSurfaceUtils" /* 2159 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5508 */;
+import getSocketFrameDefault from "getSocketFrame" /* 7869 */;
+import isPostMessageSocketDefault from "isPostMessageSocket" /* 7870 */;
+import RPCErrorDefault from "RPCError" /* 7876 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7915 */;
+import RPCHelpers from "RPCHelpers" /* 14484 */;
+import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 15321 */;
 import size from "module_2" /* 2 */;
 
 function validateEmbeddedAppFrame(socket) {
@@ -57,9 +57,12 @@ function validateFrame(transport, arg1) {
                     tmp17 = tmp19;
                   } else {
                     tmp17 = null;
-                    if (EmbeddedSurfaceType.EmbeddedSurfaceType.INTERACTION_MODAL !== type) {
-                      const surface = tmp15.surface;
+                    if (EmbeddedSurfaceType.EmbeddedSurfaceType.DEMO !== type) {
                       tmp17 = null;
+                      if (EmbeddedSurfaceType.EmbeddedSurfaceType.INTERACTION_MODAL !== type) {
+                        const surface = tmp15.surface;
+                        tmp17 = null;
+                      }
                     }
                   }
                 }

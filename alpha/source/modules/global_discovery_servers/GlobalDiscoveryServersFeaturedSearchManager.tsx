@@ -1,14 +1,14 @@
-// Module ID: 21205
-// Function ID: 21206
+// Module ID: 21249
+// Function ID: 21250
 // Name: GlobalDiscoveryServersFeaturedSearchManager
-// Dependencies: [5, 15771, 9332, 1071, 7690, 21206, 572, 1288, 1494, 21207, 9089, 2]
+// Dependencies: [5, 15809, 9342, 1071, 7705, 21250, 572, 1288, 1495, 21251, 9099, 2]
 
-// Module 21205 (GlobalDiscoveryServersFeaturedSearchManager)
+// Module 21249 (GlobalDiscoveryServersFeaturedSearchManager)
 import Constants from "Constants" /* 1071 */;
-import GlobalDiscoveryServersConstants from "GlobalDiscoveryServersConstants" /* 9332 */;
-import GlobalDiscoveryServersSearchResultsStoreDefault from "GlobalDiscoveryServersSearchResultsStore" /* 15771 */;
+import GlobalDiscoveryServersConstants from "GlobalDiscoveryServersConstants" /* 9342 */;
+import GlobalDiscoveryServersSearchResultsStoreDefault from "GlobalDiscoveryServersSearchResultsStore" /* 15809 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7705 */;
 import size from "module_2" /* 2 */;
 
 let categoryId, closure_1, closure_4;
@@ -55,7 +55,7 @@ class GlobalDiscoveryServersFeaturedSearchManager extends AutomaticLifecycleMana
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c5;
@@ -139,7 +139,7 @@ class GlobalDiscoveryServersFeaturedSearchManager extends AutomaticLifecycleMana
             c5 = 0;
           }
           constants = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         } catch (tmp41) {
           closure_4 = tmp41;
           if (0 === c5) {
@@ -227,13 +227,13 @@ class GlobalDiscoveryServersFeaturedSearchManager extends AutomaticLifecycleMana
           obj18.dispatch(obj17);
           c4 = 0;
         }
-        await "IconComponent";
+        await "JSON";
         closure_1 = tmp4;
         ({ categoryId: c0, forceRefresh } = categoryId);
         if (forceRefresh === undefined) {
           forceRefresh = false;
         }
-        return "format";
+        return "formatToPlainString";
       })();
       iter.next();
       return iter;

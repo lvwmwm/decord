@@ -1,23 +1,23 @@
-// Module ID: 14948
-// Function ID: 14949
+// Module ID: 14989
+// Function ID: 14990
 // Name: ExpressiveNitroUpsell
-// Dependencies: [19, 17, 1073, 21, 5310, 575, 671, 5822, 5740, 14949, 2126, 7764, 1114, 5831, 5858, 1382, 8840, 7790, 2]
+// Dependencies: [19, 17, 1073, 21, 5315, 575, 671, 5837, 5755, 14990, 2127, 7779, 1114, 5846, 5873, 1382, 8850, 7805, 2]
 // Exports: default
 
-// Module 14948 (ExpressiveNitroUpsell)
+// Module 14989 (ExpressiveNitroUpsell)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import intl3 from "intl" /* 1114 */;
-import asyncRequire from "asyncRequire" /* 2126 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import LinearGradientDefault from "LinearGradient" /* 5858 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7764 */;
+import asyncRequire from "asyncRequire" /* 2127 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import LinearGradientDefault from "LinearGradient" /* 5873 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7779 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
@@ -60,12 +60,12 @@ export default function _default(onTrackPress) {
   importDefault = tmp;
   let tmp5 = onTrackPress;
   const tmp4 = _modDef671;
-  let obj = onTrackPress(5822);
+  let obj = onTrackPress(5837);
   const tmp4Result = tmp4(obj.useToken(nativeDefault.colors.EXPRESSIVE_GRADIENT_NITRO_PINK_START));
   const alphaResult = tmp4Result.alpha(0.4);
   const hexResult = alphaResult.hex();
   const tmp7 = _modDef671;
-  const obj4 = onTrackPress(5822);
+  const obj4 = onTrackPress(5837);
   let items = [onTrackPress];
   const tmp7Result = tmp7(obj4.useToken(nativeDefault.colors.EXPRESSIVE_GRADIENT_NITRO_PINK_END));
   const items1 = [tmp.strikedPrice];
@@ -82,7 +82,7 @@ export default function _default(onTrackPress) {
     ActionSheetActionCreatorsDefault;
     const obj = { analyticsLocations: items, title: intl.string(intl3.t.XcOMLu), description: intl2.string(intl3.t.JhE8nA) };
     items = [];
-    const tmp5 = asyncRequire(14949, dependencyMap.paths);
+    const tmp5 = asyncRequire(14990, dependencyMap.paths);
     items[0] = AnalyticsLocationDefault.COLLECTIBLES_SHOP_DETAILS_MODAL;
     intl = intl3.intl;
     intl2 = intl3.intl;
@@ -101,7 +101,7 @@ export default function _default(onTrackPress) {
   items2 = [hexResult, hexResult1];
   items3 = [closure_7(LinearGradientDefault, obj3), , ];
   const items4 = [tmp.nitroUpsellSavings, ];
-  const Text = onTrackPress(5831).Text;
+  const Text = onTrackPress(5846).Text;
   let androidTextPadding;
   const obj9 = onTrackPress(1382);
   const tmp13 = closure_4;
@@ -114,9 +114,9 @@ export default function _default(onTrackPress) {
   items3[1] = closure_7(Text, obj5);
   const obj6 = { style: tmp.nitroUpsellCta, children: items5 };
   const obj7 = { color: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE, size: "sm", style: tmp.nitroUpsellIcon };
-  const NitroWheelIcon = tmp5(8840).NitroWheelIcon;
+  const NitroWheelIcon = tmp5(8850).NitroWheelIcon;
   items5 = [closure_7(NitroWheelIcon, obj7), , ];
-  const Text2 = tmp5(5831).Text;
+  const Text2 = tmp5(5846).Text;
   let androidTextPadding1;
   const tmp16 = closure_5;
   const tmp5Result = tmp5(1382);
@@ -127,7 +127,7 @@ export default function _default(onTrackPress) {
   intl2 = tmp5(1114).intl;
   items5[1] = closure_7(Text2, obj8);
   const obj10 = { color: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE, size: "xs", style: tmp.nitroUpsellChevron };
-  const ChevronSmallRightIcon = tmp5(7790).ChevronSmallRightIcon;
+  const ChevronSmallRightIcon = tmp5(7805).ChevronSmallRightIcon;
   items5[2] = closure_7(ChevronSmallRightIcon, obj10);
   items3[2] = closure_8(tmp16, obj6);
   return closure_8(tmp13, obj2);

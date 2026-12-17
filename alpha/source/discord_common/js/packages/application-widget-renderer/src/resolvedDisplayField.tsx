@@ -1,12 +1,12 @@
-// Module ID: 15147
-// Function ID: 15148
+// Module ID: 15188
+// Function ID: 15189
 // Name: resolvedDisplayField
-// Dependencies: [15148, 15149, 2]
+// Dependencies: [15189, 15190, 2]
 // Exports: decimalToClampedPercentage, resolveProgressPercentage, resolveSingleStringOrSkeleton, resolveStatComponentValues, resolveTextComponentValues
 
-// Module 15147 (resolvedDisplayField)
-import resolvedValues from "resolvedValues" /* 15148 */;
-import ApplicationWidgetFieldPresentationType from "ApplicationWidgetFieldPresentationType" /* 15149 */;
+// Module 15188 (resolvedDisplayField)
+import resolvedValues from "resolvedValues" /* 15189 */;
+import ApplicationWidgetFieldPresentationType from "ApplicationWidgetFieldPresentationType" /* 15190 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("../discord_common/js/packages/application-widget-renderer/src/resolvedDisplayField.tsx");
@@ -136,20 +136,28 @@ export function resolveStatComponentValues(fields, fn, format, formatDurationNar
     return obj3;
   }
 }
-export function resolveSingleStringOrSkeleton(componentConfig, description, resolveFieldValue) {
-  let obj;
+export function resolveSingleStringOrSkeleton(componentConfig, description, resolveFieldValue, arg3) {
+  let flag = arg3;
+  if (arg3 === undefined) {
+    flag = true;
+  }
   let tmp;
   if (componentConfig != null) {
     tmp = componentConfig.fields[description];
   }
-  const items = [resolvedValues.ResolvedValueType.STRING];
-  const iter = resolveFieldValue(tmp, items);
-  if (null == iter) {
-    obj = { status: "skeleton" };
+  if (null == tmp) {
+    return flag ? { status: "skeleton" } : { status: "hidden" };
   } else {
-    obj = { status: "value", text: iter.value };
+    let obj;
+    const items = [resolvedValues.ResolvedValueType.STRING];
+    const iter = resolveFieldValue(tmp, items);
+    if (null == iter) {
+      obj = { status: "skeleton" };
+    } else {
+      obj = { status: "value", text: iter.value };
+    }
+    return obj;
   }
-  return obj;
 }
 export function decimalToClampedPercentage(value) {
   let num = 0;

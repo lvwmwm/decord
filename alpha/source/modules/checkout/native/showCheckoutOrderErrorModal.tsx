@@ -1,13 +1,13 @@
-// Module ID: 6109
-// Function ID: 6110
+// Module ID: 6124
+// Function ID: 6125
 // Name: showCheckoutOrderErrorModal
-// Dependencies: [5, 32, 19, 21, 5757, 1114, 5753, 2]
+// Dependencies: [5, 32, 19, 21, 5772, 1114, 5768, 2]
 // Exports: showCheckoutOrderErrorModal, showRetryConfirmModal
 
-// Module 6109 (showCheckoutOrderErrorModal)
+// Module 6124 (showCheckoutOrderErrorModal)
 import intl4 from "intl" /* 1114 */;
-import useAlertStore from "useAlertStore" /* 5753 */;
-import AlertModal2 from "AlertModal" /* 5757 */;
+import useAlertStore from "useAlertStore" /* 5768 */;
+import AlertModal2 from "AlertModal" /* 5772 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -52,7 +52,7 @@ function SyncedLoadingAlertModal(onConfirm) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -92,7 +92,7 @@ function SyncedLoadingAlertModal(onConfirm) {
             c3 = 0;
             closure_128_1(false);
             c4 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp19) {
           closure_2 = tmp19;
@@ -171,7 +171,7 @@ export function showCheckoutOrderErrorModal(arg0, c6) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -204,7 +204,7 @@ export function showCheckoutOrderErrorModal(arg0, c6) {
             tmp = value;
             closure_129_0(tmp);
             c3 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp11) {
           c3 = 3;

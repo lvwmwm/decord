@@ -1,18 +1,18 @@
-// Module ID: 20367
-// Function ID: 20368
+// Module ID: 20396
+// Function ID: 20397
 // Name: useControlsHiddenPresentation
-// Dependencies: [11769, 5370, 1660, 5842, 1713, 2]
+// Dependencies: [11779, 5375, 1661, 5857, 1714, 2]
 // Exports: default
 
-// Module 20367 (useControlsHiddenPresentation)
-import _mod1660 from "module_1660" /* 1660 */;
-import native from "native" /* 5370 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11769 */;
+// Module 20396 (useControlsHiddenPresentation)
+import _mod1661 from "module_1661" /* 1661 */;
+import native from "native" /* 5375 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11779 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const _mod1713 = tmp(1713);
-const spring_spring = tmp(5842);
+const _mod1714 = tmp(1714);
+const spring_spring = tmp(5857);
 const VoicePanelModes = VoicePanelConstants.VoicePanelModes;
 let obj = { overshootClamping: true };
 const merged = Object.assign(VoicePanelConstants.MODE_CHANGE_PHYSICS);
@@ -60,17 +60,17 @@ export default function useControlsHiddenPresentation(arg0, arg1) {
   useControlsHiddenPresentationTsx1.__closure = items1;
   useControlsHiddenPresentationTsx1.__workletHash = 4942752942914;
   useControlsHiddenPresentationTsx1.__initData = tmp4;
-  const obj2 = _mod1660;
+  const obj2 = _mod1661;
   const animatedProps = obj2.useAnimatedProps(useControlsHiddenPresentationTsx1);
   const items2 = [closure_5, , , , , , ];
-  const useAnimatedStyle = _mod1660.useAnimatedStyle;
-  _mod1660;
+  const useAnimatedStyle = _mod1661.useAnimatedStyle;
+  _mod1661;
   items2[1] = spring_spring.withSpring;
   items2[2] = tmp3;
   items2[3] = arg1;
   items2[4] = obj;
   items2[5] = cleanUp;
-  items2[6] = _mod1713.scheduleOnRN;
+  items2[6] = _mod1714.scheduleOnRN;
   let c0;
   let c1;
   let c2;

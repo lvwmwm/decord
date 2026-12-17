@@ -1,11 +1,11 @@
-// Module ID: 16664
-// Function ID: 16665
+// Module ID: 16700
+// Function ID: 16701
 // Name: ProfileEditSheetNitroUpdatesExperiment
-// Dependencies: [1454, 2]
+// Dependencies: [1455, 2]
 // Exports: useProfileEditSheetNitroUpdatesConfig
 
-// Module 16664 (ProfileEditSheetNitroUpdatesExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 16700 (ProfileEditSheetNitroUpdatesExperiment)
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 let obj = { name: "2026-11-profile-edit-sheet-nitro-updates", kind: "user", defaultConfig: { enabled: false, skipRoadblock: false }, variations: { 0: { enabled: false, skipRoadblock: false }, 1: { enabled: true, skipRoadblock: false }, 2: { enabled: true, skipRoadblock: true } } };

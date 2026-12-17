@@ -1,20 +1,20 @@
-// Module ID: 10429
-// Function ID: 10430
+// Module ID: 10439
+// Function ID: 10440
 // Name: UndoPendingPlanChangeButton
-// Dependencies: [32, 5, 19, 17, 1071, 21, 5310, 575, 10339, 1272, 10337, 5739, 1114, 6062, 5126, 10424, 5845, 2]
+// Dependencies: [32, 5, 19, 17, 1071, 21, 5315, 575, 10349, 1272, 10347, 5754, 1114, 6077, 5131, 10434, 5860, 2]
 // Exports: default
 
-// Module 10429 (UndoPendingPlanChangeButton)
+// Module 10439 (UndoPendingPlanChangeButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import v1 from "v1" /* 1272 */;
-import BillingActionCreators from "BillingActionCreators" /* 10339 */;
+import BillingActionCreators from "BillingActionCreators" /* 10349 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6, closure_3;
@@ -38,7 +38,7 @@ let obj = function _undoPendingPlanChange() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -112,7 +112,7 @@ let obj = function _undoPendingPlanChange() {
               c4 = 0;
             }
             c6 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
           c4 = 2;
           c5 = 4;
@@ -166,7 +166,7 @@ export default function UndoPendingPlanChangeButton(subscription) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -206,7 +206,7 @@ export default function UndoPendingPlanChangeButton(subscription) {
             c3 = 0;
             closure_128_1(false);
             c4 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp19) {
           closure_2 = tmp19;

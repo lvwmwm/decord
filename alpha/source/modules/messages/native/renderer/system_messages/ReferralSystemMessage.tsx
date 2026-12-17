@@ -1,18 +1,18 @@
-// Module ID: 8694
-// Function ID: 8695
+// Module ID: 8704
+// Function ID: 8705
 // Name: ReferralSystemMessage
-// Dependencies: [6129, 502, 5310, 575, 8695, 8551, 8523, 8693, 8708, 2]
+// Dependencies: [6144, 502, 5315, 575, 8705, 8561, 8533, 8703, 8718, 2]
 // Exports: createReferralSystemMessage
 
-// Module 8694 (ReferralSystemMessage)
+// Module 8704 (ReferralSystemMessage)
 import nativeDefault from "native" /* 575 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8551 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8693 */;
-import ReferralTrialEmbedRedesign from "ReferralTrialEmbedRedesign" /* 8695 */;
-import ReferralTrialEmbed from "ReferralTrialEmbed" /* 8708 */;
-import ReferralTrialStore from "ReferralTrialStore" /* 6129 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8561 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8703 */;
+import ReferralTrialEmbedRedesign from "ReferralTrialEmbedRedesign" /* 8705 */;
+import ReferralTrialEmbed from "ReferralTrialEmbed" /* 8718 */;
+import ReferralTrialStore from "ReferralTrialStore" /* 6144 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let obj = { iconTintColor: nativeDefault.colors.ICON_STRONG, iconDividerColor: nativeDefault.colors.ICON_STRONG };
@@ -45,7 +45,7 @@ export function createReferralSystemMessage(message) {
         const tmp17 = closure_5(theme);
         const merged = Object.assign(createCommonMessageDefault(message));
         ({ iconTintColor: obj4.iconTintColor, iconDividerColor: obj4.iconDividerColor } = tmp17);
-        tmp8Result = tmp8(8523);
+        tmp8Result = tmp8(8533);
         return obj2;
       }
     } else {
@@ -59,7 +59,7 @@ export function createReferralSystemMessage(message) {
         const tmp4 = closure_5(theme);
         const merged1 = Object.assign(createCommonMessageDefault(message));
         ({ iconTintColor: obj.iconTintColor, iconDividerColor: obj.iconDividerColor } = tmp4);
-        tmp23Result = tmp23(8523);
+        tmp23Result = tmp23(8533);
         return obj;
       }
     }

@@ -1,31 +1,31 @@
-// Module ID: 8092
-// Function ID: 8093
+// Module ID: 8108
+// Function ID: 8109
 // Name: RelationshipActionCreators
-// Dependencies: [32, 5, 5252, 1390, 1071, 8093, 8082, 6736, 5738, 6707, 1114, 8094, 8095, 8096, 8097, 8098, 8105, 1288, 5365, 5317, 8088, 572, 8087, 2]
+// Dependencies: [32, 5, 5257, 1391, 1071, 8109, 8098, 6751, 5753, 6722, 1114, 8110, 8111, 8112, 8113, 5689, 5698, 1288, 5370, 5322, 8104, 572, 8103, 2]
 
-// Module 8092 (RelationshipActionCreators)
+// Module 8108 (RelationshipActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl14 from "intl" /* 1114 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import shared from "shared" /* 5317 */;
-import UserUtilsDefault from "UserUtils" /* 5365 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5738 */;
-import openQuarantineModeInfoModalDefault from "openQuarantineModeInfoModal" /* 6707 */;
-import ContextMenuActionCreators from "ContextMenuActionCreators" /* 6736 */;
-import Constants2 from "Constants" /* 8082 */;
-import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8087 */;
-import SafetyToastsUtils from "SafetyToastsUtils" /* 8088 */;
-import RelationshipConstants from "RelationshipConstants" /* 8093 */;
-import ClaimAccountModalActionCreatorsAll from "ClaimAccountModalActionCreators" /* 8094 */;
-import UserLimitedAccessUtils from "UserLimitedAccessUtils" /* 8095 */;
-import FriendsUtils from "FriendsUtils" /* 8096 */;
-import getRequestFailureMessageDefault from "getRequestFailureMessage" /* 8097 */;
-import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 8098 */;
-import SurveyActionTypes from "SurveyActionTypes" /* 8105 */;
+import shared from "shared" /* 5322 */;
+import UserUtilsDefault from "UserUtils" /* 5370 */;
+import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 5689 */;
+import SurveyActionTypes from "SurveyActionTypes" /* 5698 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5753 */;
+import openQuarantineModeInfoModalDefault from "openQuarantineModeInfoModal" /* 6722 */;
+import ContextMenuActionCreators from "ContextMenuActionCreators" /* 6751 */;
+import Constants2 from "Constants" /* 8098 */;
+import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8103 */;
+import SafetyToastsUtils from "SafetyToastsUtils" /* 8104 */;
+import RelationshipConstants from "RelationshipConstants" /* 8109 */;
+import ClaimAccountModalActionCreatorsAll from "ClaimAccountModalActionCreators" /* 8110 */;
+import UserLimitedAccessUtils from "UserLimitedAccessUtils" /* 8111 */;
+import FriendsUtils from "FriendsUtils" /* 8112 */;
+import getRequestFailureMessageDefault from "getRequestFailureMessage" /* 8113 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import RelationshipStore from "RelationshipStore" /* 5252 */;
-import UserStore from "UserStore" /* 1390 */;
+import RelationshipStore from "RelationshipStore" /* 5257 */;
+import UserStore from "UserStore" /* 1391 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -68,7 +68,7 @@ function handleRelationshipAddError(error, SHOW_ALWAYS, userTag, type) {
         tmp25 = tmp35;
         tmp26 = obj2;
       }
-      const tmp25Result = tmp25(6736);
+      const tmp25Result = tmp25(6751);
       tmp25Result.closeContextMenu();
       const obj9 = AlertActionCreatorsDefault;
       obj9.show(tmp26);
@@ -145,7 +145,7 @@ function handleRelationshipAddError(error, SHOW_ALWAYS, userTag, type) {
             intl5 = tmp30(1114).intl;
             const tmp30Result2 = ContextMenuActionCreators;
             tmp30Result2.closeContextMenu();
-            const tmp8Result = tmp8(5738);
+            const tmp8Result = tmp8(5753);
             tmp8Result.show(obj);
           }
         }
@@ -198,7 +198,7 @@ let obj2 = {
           obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

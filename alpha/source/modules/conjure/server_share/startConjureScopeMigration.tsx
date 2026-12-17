@@ -1,21 +1,21 @@
-// Module ID: 10937
-// Function ID: 10938
+// Module ID: 10947
+// Function ID: 10948
 // Name: startConjureScopeMigration
-// Dependencies: [5, 7897, 4, 4451, 1114, 10938, 10906, 1493, 10939, 7894, 10931, 10941, 10942, 2]
+// Dependencies: [5, 7912, 4, 4454, 1114, 10948, 10916, 1494, 10949, 7909, 10941, 10951, 10952, 2]
 // Exports: conjureScopeMigrationMessage, conjureScopeMigrationRequestMaxLength, default
 
-// Module 10937 (startConjureScopeMigration)
+// Module 10947 (startConjureScopeMigration)
 import logger_Logger from "logger/Logger" /* 4 */;
 import intl2 from "intl" /* 1114 */;
-import retryAsyncDefault from "retryAsync" /* 1493 */;
-import _modDef4451 from "module_4451" /* 4451 */;
-import createNonce from "createNonce" /* 10906 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 10931 */;
-import conjureUserMessageLimit from "conjureUserMessageLimit" /* 10938 */;
-import conjureMoveSettling from "conjureMoveSettling" /* 10941 */;
-import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 10942 */;
+import retryAsyncDefault from "retryAsync" /* 1494 */;
+import _modDef4454 from "module_4454" /* 4454 */;
+import createNonce from "createNonce" /* 10916 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 10941 */;
+import conjureUserMessageLimit from "conjureUserMessageLimit" /* 10948 */;
+import conjureMoveSettling from "conjureMoveSettling" /* 10951 */;
+import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 10952 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7897 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7912 */;
 import size from "module_2" /* 2 */;
 
 let closure_2, closure_4, err;
@@ -39,7 +39,7 @@ let obj = function _sendConjureScopeMigrationMessage() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -140,8 +140,8 @@ function sendConjureScopeMigration(id, removed) {
   tmpResult.watchConjureMoveTurn(id.id, sendConjureScopeMigrationMessage(id.id, stringResult1));
 }
 const logger = new logger_Logger.Logger("startConjureScopeMigration");
-obj = { added: _modDef4451.YXmrDJ, removed: _modDef4451.OYaecm, moved: _modDef4451.EmQX8f };
-const obj2 = { added: _modDef4451.QxOTur, removed: _modDef4451.vmlwZE, moved: _modDef4451.Ot15Gc };
+obj = { added: _modDef4454.YXmrDJ, removed: _modDef4454.OYaecm, moved: _modDef4454.EmQX8f };
+const obj2 = { added: _modDef4454.QxOTur, removed: _modDef4454.vmlwZE, moved: _modDef4454.Ot15Gc };
 let result = size.fileFinishedImporting("modules/conjure/server_share/startConjureScopeMigration.tsx");
 
 export default function startConjureScopeMigration(id, removed) {

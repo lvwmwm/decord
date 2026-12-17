@@ -1,15 +1,15 @@
-// Module ID: 19343
-// Function ID: 19344
+// Module ID: 19378
+// Function ID: 19379
 // Name: conjurePendingViewPlacement
 // Dependencies: [2]
 // Exports: conjurePendingViewPlacementDiffers
 
-// Module 19343 (conjurePendingViewPlacement)
+// Module 19378 (conjurePendingViewPlacement)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/views/conjurePendingViewPlacement.tsx");
 
-export function conjurePendingViewPlacementDiffers(views, pending, arg2) {
+export function conjurePendingViewPlacementDiffers(views1, pending, arg2) {
   let obj = arg2;
   if (arg2 === undefined) {
     obj = {};
@@ -18,11 +18,11 @@ export function conjurePendingViewPlacementDiffers(views, pending, arg2) {
   if (flag === undefined) {
     flag = false;
   }
-  let tmp = null != views && null != pending;
+  let tmp = null != views1 && null != pending;
   if (tmp) {
-    let tmp2 = pending.activity !== views.mounts.activity;
+    let tmp2 = pending.activity !== views1.mounts.activity;
     if (!tmp2) {
-      tmp2 = !flag && pending.voiceChannel !== views.mounts.voiceChannel;
+      tmp2 = !flag && pending.voiceChannel !== views1.mounts.voiceChannel;
     }
     tmp = tmp2;
   }

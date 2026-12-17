@@ -1,10 +1,10 @@
-// Module ID: 7980
-// Function ID: 7981
+// Module ID: 7996
+// Function ID: 7997
 // Name: convertor
 // Dependencies: [1083, 2]
 // Exports: convertOAuth2Authorization
 
-// Module 7980 (convertor)
+// Module 7996 (convertor)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import size from "module_2" /* 2 */;
 

@@ -1,20 +1,20 @@
-// Module ID: 20956
-// Function ID: 20957
+// Module ID: 20987
+// Function ID: 20988
 // Name: LinkableGameOrganizationList
-// Dependencies: [19, 17, 21, 5310, 575, 1114, 2693, 20957, 5371, 6929, 5830, 12343, 5831, 6884, 20958, 2]
+// Dependencies: [19, 17, 21, 5315, 575, 1114, 2696, 20988, 5376, 6944, 5845, 12354, 5846, 6899, 20989, 2]
 // Exports: default
 
-// Module 20956 (LinkableGameOrganizationList)
+// Module 20987 (LinkableGameOrganizationList)
 import nativeDefault from "native" /* 575 */;
-import react_native from "react-native" /* 5371 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12343 */;
-import getGameOrganizationNotLinkableReasonDefault from "getGameOrganizationNotLinkableReason" /* 20957 */;
-import sortGameOrganizationsByLinkabilityDefault from "sortGameOrganizationsByLinkability" /* 20958 */;
+import react_native from "react-native" /* 5376 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12354 */;
+import getGameOrganizationNotLinkableReasonDefault from "getGameOrganizationNotLinkableReason" /* 20988 */;
+import sortGameOrganizationsByLinkabilityDefault from "sortGameOrganizationsByLinkability" /* 20989 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -75,7 +75,7 @@ let closure_8 = react.memo(function LinkableGameOrganizationCard(gameOrganizatio
     } else {
       const intl = tmp6(1114).intl;
       const obj2 = { count: memberCount, max: maxMembers };
-      StringResult = intl.formatToPlainString(tmp2(2693).VuENGl, obj2);
+      StringResult = intl.formatToPlainString(tmp2(2696).VuENGl, obj2);
     }
     tmp8 = StringResult;
   }
@@ -90,14 +90,14 @@ let closure_8 = react.memo(function LinkableGameOrganizationCard(gameOrganizatio
   const found = items.filter((item) => null != item);
   const joined = found.join(" \u2022 ");
   let fn;
-  const Card = tmp6(6929).Card;
+  const Card = tmp6(6944).Card;
   if (null == tmp4) {
     fn = () => closure_1_1(gameOrganization);
   }
   const obj4 = { onPress: fn, disabled: null != tmp4, border: "none", style: items1, accessible: true, accessibilityRole, accessibilityState, children: metroRequire(Stack, obj5) };
   items1 = [tmp.card, null != tmp4 && tmp.disabledCard];
   obj5 = { direction: "horizontal", spacing: nativeDefault.space.PX_16, align: "center", style: items2, children: items3 };
-  Stack = tmp6(5830).Stack;
+  Stack = tmp6(5845).Stack;
   items2 = [tmp.cardContent, selected && tmp.selectedCardContent];
   let tmp13Result = selected;
   if (tmp13Result) {
@@ -109,18 +109,18 @@ let closure_8 = react.memo(function LinkableGameOrganizationCard(gameOrganizatio
   const tmp2Result = GameOrganizationIconDefault;
   items3[1] = hasOwnProperty(tmp2Result, obj7);
   const obj8 = { spacing: nativeDefault.space.PX_4, style: tmp.labels, children: items4 };
-  const Stack2 = tmp6(5830).Stack;
+  const Stack2 = tmp6(5845).Stack;
   items4 = [, ];
   const obj9 = { variant: "body-md/semibold", color: "text-strong", children: gameOrganization.name };
   items4[0] = hasOwnProperty(Text_Text.Text, obj9);
   let tmp14Result = "" !== joined;
   if (tmp14Result) {
     const obj10 = { direction: "horizontal", spacing: nativeDefault.space.PX_4, align: "center", children: items5 };
-    const Stack3 = tmp6(5830).Stack;
+    const Stack3 = tmp6(5845).Stack;
     let tmp13Result3 = null != tmp8;
     if (tmp13Result3) {
       const obj11 = { size: "xs", color: nativeDefault.colors.ICON_SUBTLE, accessible: false };
-      const GroupIcon = tmp6(6884).GroupIcon;
+      const GroupIcon = tmp6(6899).GroupIcon;
       tmp13Result3 = tmp13(GroupIcon, obj11);
     }
     items5 = [tmp13Result3, ];

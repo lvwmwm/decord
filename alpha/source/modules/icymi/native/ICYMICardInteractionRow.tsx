@@ -1,38 +1,38 @@
-// Module ID: 19092
-// Function ID: 19093
+// Module ID: 19130
+// Function ID: 19131
 // Name: ICYMICardInteractionRow
-// Dependencies: [32, 19, 17, 8360, 5162, 6146, 5242, 1071, 1393, 21, 5254, 8532, 5310, 575, 1382, 5307, 504, 8089, 6133, 11631, 6936, 1114, 9607, 5831, 11643, 1089, 5138, 1417, 11618, 6027, 10730, 11683, 9164, 12264, 19084, 6866, 8533, 8558, 12223, 9074, 9101, 12230, 5822, 5858, 671, 7790, 2]
+// Dependencies: [32, 19, 17, 8368, 5167, 6161, 5247, 1071, 1394, 21, 5259, 8542, 5315, 575, 1382, 5312, 504, 8105, 6148, 11641, 6951, 1114, 9617, 5846, 11653, 1089, 5143, 1418, 11628, 6042, 10740, 11693, 9174, 12275, 19122, 6881, 8543, 8568, 12234, 9084, 9111, 12241, 5837, 5873, 671, 7805, 2]
 // Exports: default, onAddReaction, useThread
 
-// Module 19092 (ICYMICardInteractionRow)
+// Module 19130 (ICYMICardInteractionRow)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import EmojiConstants from "EmojiConstants" /* 1393 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
-import ReactionUtils from "ReactionUtils" /* 5254 */;
-import Pressables from "Pressables" /* 6936 */;
-import ReactionActionCreators from "ReactionActionCreators" /* 8532 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 8533 */;
-import canAddNewReactionsDefault from "canAddNewReactions" /* 8558 */;
-import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9074 */;
-import ForwardModalUtils from "ForwardModalUtils" /* 9101 */;
-import ForwardingIconDefault from "ForwardingIcon" /* 9164 */;
-import messages_MessagesUtils from "messages/MessagesUtils" /* 11618 */;
-import openEmojiPickerActionSheet2 from "openEmojiPickerActionSheet" /* 11631 */;
-import PendingReplyActionCreators from "PendingReplyActionCreators" /* 12230 */;
-import ArrowAngleLeftUpIcon from "ArrowAngleLeftUpIcon" /* 12264 */;
-import ICYMIShared from "ICYMIShared" /* 19084 */;
+import EmojiConstants from "EmojiConstants" /* 1394 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
+import ReactionUtils from "ReactionUtils" /* 5259 */;
+import Pressables from "Pressables" /* 6951 */;
+import ReactionActionCreators from "ReactionActionCreators" /* 8542 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 8543 */;
+import canAddNewReactionsDefault from "canAddNewReactions" /* 8568 */;
+import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9084 */;
+import ForwardModalUtils from "ForwardModalUtils" /* 9111 */;
+import ForwardingIconDefault from "ForwardingIcon" /* 9174 */;
+import messages_MessagesUtils from "messages/MessagesUtils" /* 11628 */;
+import openEmojiPickerActionSheet2 from "openEmojiPickerActionSheet" /* 11641 */;
+import PendingReplyActionCreators from "PendingReplyActionCreators" /* 12241 */;
+import ArrowAngleLeftUpIcon from "ArrowAngleLeftUpIcon" /* 12275 */;
+import ICYMIShared from "ICYMIShared" /* 19122 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ThreadMessageStore from "ThreadMessageStore" /* 8360 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import GuildVerificationStore from "GuildVerificationStore" /* 6146 */;
-import PermissionStore from "PermissionStore" /* 5242 */;
+import ThreadMessageStore from "ThreadMessageStore" /* 8368 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import GuildVerificationStore from "GuildVerificationStore" /* 6161 */;
+import PermissionStore from "PermissionStore" /* 5247 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -47,7 +47,7 @@ let map1;
 let metroRequire;
 let tmp4;
 let unpackModuleId;
-const ColorUtils = tmp4(5307);
+const ColorUtils = tmp4(5312);
 function AddEmojiButton(channel) {
   let disabled;
   let handleItemInteracted;

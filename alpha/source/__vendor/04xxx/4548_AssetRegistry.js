@@ -7,4 +7,4 @@
 import AssetRegistry from "AssetRegistry" /* 1120 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/friends", scales: [1], hash: "5f21e108a3d9801673c368eded39e38f", name: "Friends.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9mcmllbmRz", scales: [1], hash: "28df275c772c1347937ed55e4f077938", name: "vi.messages.28df275c772c1347937ed55e4f077938.compiled.messages", type: "jsona" });

@@ -1,16 +1,16 @@
-// Module ID: 14776
-// Function ID: 14777
+// Module ID: 14815
+// Function ID: 14816
 // Name: StartEventUtils
-// Dependencies: [5, 5165, 5162, 5174, 5167, 1071, 9283, 38, 8110, 9237, 2]
+// Dependencies: [5, 5170, 5167, 5179, 5172, 1071, 9293, 38, 8118, 9247, 2]
 // Exports: preStartEventActions, setEventAsActive
 
-// Module 14776 (StartEventUtils)
+// Module 14815 (StartEventUtils)
 import Constants from "Constants" /* 1071 */;
-import ChannelRecord from "ChannelRecord" /* 5165 */;
+import ChannelRecord from "ChannelRecord" /* 5170 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import GuildStore from "GuildStore" /* 5174 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5167 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import GuildStore from "GuildStore" /* 5179 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5172 */;
 import size from "module_2" /* 2 */;
 
 let permissionOverwrites;
@@ -37,7 +37,7 @@ let obj = function _createStageChannelForEvent() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -61,7 +61,7 @@ let obj = function _createStageChannelForEvent() {
               closure_4 = undefined;
               c5 = 1;
               c6 = 1;
-              return { value: "format", done: 1 };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === c5) {
             if (arg0 === 1) {
@@ -149,7 +149,7 @@ obj = function _preStartEventActions() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -183,7 +183,7 @@ obj = function _preStartEventActions() {
             closure_131_1(closure_131_2[7])(null != entity_type, "could not find or create channel");
           }
           c5 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         } catch (tmp16) {
           c5 = 3;
           throw tmp16;
@@ -263,12 +263,12 @@ obj = function _setEventAsActive() {
         c5 = 3;
         return { value, done: true };
       }
-      await "IconComponent";
+      await "JSON";
       flag = closure_1;
       if (closure_1 === undefined) {
         flag = false;
       }
-      return "format";
+      return "formatToPlainString";
     })();
     iter.next();
     return iter;

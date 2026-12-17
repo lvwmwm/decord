@@ -1,13 +1,13 @@
-// Module ID: 14133
-// Function ID: 14134
+// Module ID: 14169
+// Function ID: 14170
 // Name: useTieredTenureBadgeForUser
-// Dependencies: [7923, 1390, 504, 7929, 12313, 2]
+// Dependencies: [7939, 1391, 504, 7945, 12324, 2]
 // Exports: useTieredTenureBadgeForUser
 
-// Module 14133 (useTieredTenureBadgeForUser)
-import PremiumPerkGates from "PremiumPerkGates" /* 12313 */;
-import UserProfileStore from "UserProfileStore" /* 7923 */;
-import UserStore from "UserStore" /* 1390 */;
+// Module 14169 (useTieredTenureBadgeForUser)
+import PremiumPerkGates from "PremiumPerkGates" /* 12324 */;
+import UserProfileStore from "UserProfileStore" /* 7939 */;
+import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -54,7 +54,7 @@ export function useTieredTenureBadgeForUser(id) {
             earnedTenureBadge = null;
             const tmp10 = require;
             if (obj.canUseTenureBadge(currentUser)) {
-              const tmp10Result = tmp10(7929);
+              const tmp10Result = tmp10(7945);
               earnedTenureBadge = tmp10Result.getEarnedTenureBadge(premiumSince);
             }
           }

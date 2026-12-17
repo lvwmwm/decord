@@ -1,58 +1,58 @@
-// Module ID: 6133
-// Function ID: 6134
+// Module ID: 6148
+// Function ID: 6149
 // Name: MessageActionCreators
-// Dependencies: [32, 5, 6134, 5885, 6135, 6136, 6139, 15387, 11925, 8514, 6229, 5891, 502, 5162, 11926, 5174, 5929, 6238, 5242, 5692, 5498, 10065, 1390, 1071, 11671, 6137, 5315, 17, 3, 5928, 15012, 5932, 15389, 15390, 5690, 9825, 6181, 9820, 1259, 5930, 5940, 9452, 6059, 572, 15395, 1114, 2196, 6641, 11354, 6084, 10906, 8748, 1288, 6240, 8535, 9, 9851, 6627, 11, 5189, 5209, 9840, 15396, 11155, 10806, 15397, 2181, 8727, 1408, 7843, 8530, 15398, 6635, 12392, 15402, 10071, 10127, 10160, 6726, 1088, 8498, 2124, 8351, 5317, 10580, 5738, 2]
+// Dependencies: [32, 5, 6149, 5901, 6150, 6151, 6154, 15424, 11935, 8524, 6244, 5907, 502, 5167, 11936, 5179, 5945, 6253, 5247, 5707, 5504, 10075, 1391, 1071, 11681, 6152, 5320, 17, 3, 5944, 15053, 5948, 15426, 15427, 5706, 9835, 6196, 9830, 1259, 5946, 5956, 9462, 6074, 572, 15432, 1114, 2197, 6656, 11364, 6099, 10916, 8758, 1288, 6255, 8545, 9, 9861, 6642, 11, 5194, 5214, 9850, 15433, 11165, 10816, 15434, 2182, 8737, 1409, 7858, 8540, 15435, 6650, 12403, 15439, 10081, 10137, 10170, 6741, 1088, 8508, 2125, 8359, 5322, 10590, 5753, 2]
 
-// Module 6133 (MessageActionCreators)
+// Module 6148 (MessageActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl5 from "intl" /* 1114 */;
-import FlagUtils from "FlagUtils" /* 1408 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2181 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2196 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5690 */;
-import InviteCodeUtils from "InviteCodeUtils" /* 5930 */;
-import InviteTypeUtils from "InviteTypeUtils" /* 5940 */;
-import merged5 from "merged5" /* 6084 */;
-import useClipMessageNoticeStore from "useClipMessageNoticeStore" /* 6134 */;
-import GuildTemplatesConstants from "GuildTemplatesConstants" /* 6137 */;
-import UploadUtils from "UploadUtils" /* 6641 */;
-import ReferencedMessageStore2 from "ReferencedMessageStore" /* 8514 */;
-import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8748 */;
-import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 9452 */;
-import MessageCacheStatsDefault from "MessageCacheStats" /* 9851 */;
-import SlowmodeStore from "SlowmodeStore" /* 10065 */;
-import PremiumGiftingIntentActionCreators from "PremiumGiftingIntentActionCreators" /* 10580 */;
-import getInviteURLDefault from "getInviteURL" /* 10806 */;
-import createNonce from "createNonce" /* 10906 */;
-import createMessage from "createMessage" /* 11354 */;
-import MessageEmbedConstants from "MessageEmbedConstants" /* 11671 */;
-import appMessageEmbedTracking from "appMessageEmbedTracking" /* 15390 */;
-import SentMessageIntentsHandlerDefault from "SentMessageIntentsHandler" /* 15397 */;
+import FlagUtils from "FlagUtils" /* 1409 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2182 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2197 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5706 */;
+import InviteCodeUtils from "InviteCodeUtils" /* 5946 */;
+import InviteTypeUtils from "InviteTypeUtils" /* 5956 */;
+import merged5 from "merged5" /* 6099 */;
+import useClipMessageNoticeStore from "useClipMessageNoticeStore" /* 6149 */;
+import GuildTemplatesConstants from "GuildTemplatesConstants" /* 6152 */;
+import UploadUtils from "UploadUtils" /* 6656 */;
+import ReferencedMessageStore2 from "ReferencedMessageStore" /* 8524 */;
+import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8758 */;
+import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 9462 */;
+import MessageCacheStatsDefault from "MessageCacheStats" /* 9861 */;
+import SlowmodeStore from "SlowmodeStore" /* 10075 */;
+import PremiumGiftingIntentActionCreators from "PremiumGiftingIntentActionCreators" /* 10590 */;
+import getInviteURLDefault from "getInviteURL" /* 10816 */;
+import createNonce from "createNonce" /* 10916 */;
+import createMessage from "createMessage" /* 11364 */;
+import MessageEmbedConstants from "MessageEmbedConstants" /* 11681 */;
+import appMessageEmbedTracking from "appMessageEmbedTracking" /* 15427 */;
+import SentMessageIntentsHandlerDefault from "SentMessageIntentsHandler" /* 15434 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5885 */;
-import GuildJoinRequestStore from "GuildJoinRequestStore" /* 6135 */;
-import GuildTemplateStore from "GuildTemplateStore" /* 6136 */;
-import MessageRoundtripTrackerStore from "MessageRoundtripTrackerStore" /* 6139 */;
-import PoggermodeSettingsStore from "PoggermodeSettingsStore" /* 15387 */;
-import PendingReplyStore from "PendingReplyStore" /* 11925 */;
-import StickersStore from "StickersStore" /* 6229 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5891 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5901 */;
+import GuildJoinRequestStore from "GuildJoinRequestStore" /* 6150 */;
+import GuildTemplateStore from "GuildTemplateStore" /* 6151 */;
+import MessageRoundtripTrackerStore from "MessageRoundtripTrackerStore" /* 6154 */;
+import PoggermodeSettingsStore from "PoggermodeSettingsStore" /* 15424 */;
+import PendingReplyStore from "PendingReplyStore" /* 11935 */;
+import StickersStore from "StickersStore" /* 6244 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5907 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import EditMessageStore from "EditMessageStore" /* 11926 */;
-import GuildStore from "GuildStore" /* 5174 */;
-import InviteStore from "InviteStore" /* 5929 */;
-import MessageStore from "MessageStore" /* 6238 */;
-import PermissionStore from "PermissionStore" /* 5242 */;
-import PresenceStore from "PresenceStore" /* 5692 */;
-import ReadStateStore from "ReadStateStore" /* 5498 */;
-import UserStore from "UserStore" /* 1390 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import EditMessageStore from "EditMessageStore" /* 11936 */;
+import GuildStore from "GuildStore" /* 5179 */;
+import InviteStore from "InviteStore" /* 5945 */;
+import MessageStore from "MessageStore" /* 6253 */;
+import PermissionStore from "PermissionStore" /* 5247 */;
+import PresenceStore from "PresenceStore" /* 5707 */;
+import ReadStateStore from "ReadStateStore" /* 5504 */;
+import UserStore from "UserStore" /* 1391 */;
 import Constants from "Constants" /* 1071 */;
-import MessageConstants from "MessageConstants" /* 5315 */;
+import MessageConstants from "MessageConstants" /* 5320 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -447,7 +447,7 @@ let obj17 = {
   sendExplicitMediaClydeError(c0, attachments, EXPLICIT_MEDIA_ADD_MEDIA_TO_FORUM_POST_BLOCKED) {
     let message;
     let messageName;
-    const f92269 = () => {
+    const f92471 = () => {
       let intl;
       const obj = { message: intl.string(require("intl").t.i4AbAS), messageName: "BOT_GUILD_EXPLICIT_CONTENT" };
       intl = require("intl").intl;
@@ -471,8 +471,8 @@ let obj17 = {
         intl = require("intl").intl;
         return obj;
       });
-      ({ message, messageName } = withResult1.otherwise(f92269));
-      withResult1.otherwise(f92269);
+      ({ message, messageName } = withResult1.otherwise(f92471));
+      withResult1.otherwise(f92471);
       const obj8 = createNonce;
       const nonce = obj8.createNonce();
       obj17.sendBotMessage(c0, message, messageName, nonce);
@@ -576,7 +576,7 @@ let obj17 = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -619,7 +619,7 @@ let obj17 = {
               return obj7;
             } else {
               c3 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             }
           }
         } catch (tmp10) {
@@ -834,7 +834,7 @@ let obj17 = {
           const obj5 = { value, done: true };
           return obj5;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -919,7 +919,7 @@ let obj17 = {
             }
           }
           after = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         } catch (tmp63) {
           after = 3;
           throw tmp63;
@@ -941,7 +941,7 @@ let obj17 = {
           const obj4 = { value, done: true };
           return obj4;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -1025,7 +1025,7 @@ let obj17 = {
             }
           }
           c3 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         } catch (tmp26) {
           c3 = 3;
           throw tmp26;
@@ -1429,7 +1429,7 @@ let obj17 = {
             let obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } else {
           let c7;
@@ -1796,7 +1796,7 @@ let obj17 = {
                 if (null == channel) {
                   c7 = 0;
                   c9 = 3;
-                  return { value: "IconComponent", done: "IconComponent" };
+                  return { value: "JSON", done: null };
                 } else {
                   attachments2 = channel.attachments;
                   uploader = channel.uploader;
@@ -1804,7 +1804,7 @@ let obj17 = {
                   if (tmp205) {
                     c7 = 0;
                     c9 = 3;
-                    return { value: "IconComponent", done: "IconComponent" };
+                    return { value: "JSON", done: null };
                   }
                   let tmp45 = attachments2;
                   if (null != attachments2) {
@@ -2448,7 +2448,7 @@ let obj17 = {
             let obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -2526,7 +2526,7 @@ let obj17 = {
                 obj5.focusMessage(obj6);
               });
               c3 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp12) {
             c3 = 3;
@@ -2555,7 +2555,7 @@ let obj17 = {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -2596,7 +2596,7 @@ let obj17 = {
               patch(request);
             }
             c3 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp8) {
           c3 = 3;
@@ -2625,7 +2625,7 @@ let obj17 = {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -2666,7 +2666,7 @@ let obj17 = {
               patch(request);
             }
             c3 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp8) {
           c3 = 3;
@@ -2707,9 +2707,9 @@ let obj17 = {
         const obj = id(c3[43]);
         const obj2 = { type: "MESSAGE_DELETE", id, channelId, local };
         const dispatchResult = obj.dispatch(obj2);
-        dispatchResult.then(f146487);
+        dispatchResult.then(f146848);
       }
-      const f146487 = () => {
+      const f146848 = () => {
         const AccessibilityAnnouncer = channelId(closure_1_3[83]).AccessibilityAnnouncer;
         const announce = AccessibilityAnnouncer.announce;
         const intl = channelId(closure_1_3[45]).intl;
@@ -2725,7 +2725,7 @@ let obj17 = {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -2770,11 +2770,11 @@ let obj17 = {
               const obj = id(c3[43]);
               const obj2 = { type: "MESSAGE_DELETE", id, channelId, local };
               const dispatchResult = obj.dispatch(obj2);
-              dispatchResult.then(f146487);
+              dispatchResult.then(f146848);
             });
           }
           c3 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         } catch (tmp9) {
           c3 = 3;
           throw tmp9;
@@ -2834,7 +2834,7 @@ let obj17 = {
       intl3 = body(c3[45]).intl;
       intl4 = body(c3[45]).intl;
       show(obj7);
-      await "IconComponent";
+      await "JSON";
       return arg1;
     })();
   },

@@ -1,14 +1,14 @@
-// Module ID: 15773
-// Function ID: 15774
+// Module ID: 15811
+// Function ID: 15812
 // Name: GuildProductsStore
-// Dependencies: [1088, 11, 5238, 504, 572, 2]
+// Dependencies: [1088, 11, 5243, 504, 572, 2]
 
-// Module 15773 (GuildProductsStore)
+// Module 15811 (GuildProductsStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import SecondaryIndexMap from "SecondaryIndexMap" /* 5238 */;
+import SecondaryIndexMap from "SecondaryIndexMap" /* 5243 */;
 import size from "module_2" /* 2 */;
 
 let closure_3, closure_4, closure_5, closure_6, closure_8;

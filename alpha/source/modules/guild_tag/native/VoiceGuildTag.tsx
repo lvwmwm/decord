@@ -1,18 +1,18 @@
-// Module ID: 18532
-// Function ID: 18533
+// Module ID: 18571
+// Function ID: 18572
 // Name: VoiceGuildTag
-// Dependencies: [19, 17, 1390, 8519, 21, 1382, 5310, 575, 504, 8797, 9461, 5831, 2]
+// Dependencies: [19, 17, 1391, 8529, 21, 1382, 5315, 575, 504, 8807, 9471, 5846, 2]
 // Exports: default
 
-// Module 18532 (VoiceGuildTag)
+// Module 18571 (VoiceGuildTag)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import GuildTagConstants from "GuildTagConstants" /* 8519 */;
+import GuildTagConstants from "GuildTagConstants" /* 8529 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1390 */;
+import UserStore from "UserStore" /* 1391 */;
 import Fragment from "Fragment" /* 21 */;
 import PlatformUtils_mod from "PlatformUtils" /* 1382 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -52,8 +52,8 @@ export default function VoiceGuildTagChiplet(userId) {
   const obj = userId(504);
   const stateFromStores = obj.useStateFromStores(items, () => UserStore.getUser(userId), items1);
   let primaryGuild;
-  const getUserPrimaryGuild = userId(8797).getUserPrimaryGuild;
-  userId(8797);
+  const getUserPrimaryGuild = userId(8807).getUserPrimaryGuild;
+  userId(8807);
   if (stateFromStores != null) {
     primaryGuild = stateFromStores.primaryGuild;
   }
@@ -63,13 +63,13 @@ export default function VoiceGuildTagChiplet(userId) {
     if (null != tag) {
       const obj2 = { style: tmp.gapContainer, children: closure_6(View, obj3) };
       obj3 = { style: tmp.tagContainer, children: items2 };
-      const tmp2Result = userId(8797);
+      const tmp2Result = userId(8807);
       const guildTagBadgeUrl = tmp2Result.getGuildTagBadgeUrl(guildId, tmp8, GuildTagBadgeSize.SIZE_12);
       const obj4 = { source: obj5, size: GuildTagBadgeSize.SIZE_12 };
       obj5 = { uri: guildTagBadgeUrl };
-      items2 = [closure_5(userId(9461).GuildTagBadge, obj4), ];
+      items2 = [closure_5(userId(9471).GuildTagBadge, obj4), ];
       const obj6 = { variant: "body-xs/semibold", color: "text-default", style: tmp.tag, children: tag };
-      items2[1] = closure_5(userId(5831).Text, obj6);
+      items2[1] = closure_5(userId(5846).Text, obj6);
       return closure_5(View, obj2);
     }
   }

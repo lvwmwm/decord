@@ -1,16 +1,16 @@
-// Module ID: 11800
-// Function ID: 11801
+// Module ID: 11810
+// Function ID: 11811
 // Name: useSafeAreaInsetsSharedValue
-// Dependencies: [1660, 1635, 11801, 11773, 1648, 1504, 2]
+// Dependencies: [1661, 1636, 11811, 11783, 1649, 1505, 2]
 // Exports: default
 
-// Module 11800 (useSafeAreaInsetsSharedValue)
-import AppEntryKeyContext from "AppEntryKeyContext" /* 1504 */;
-import AppEntryKey from "AppEntryKey" /* 1648 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11773 */;
-import subscribeToSafeAreaInsetsDefault from "subscribeToSafeAreaInsets" /* 11801 */;
-import module_1660_mod from "module_1660" /* 1660 */;
-import useSafeAreaInsets_mod from "useSafeAreaInsets" /* 1635 */;
+// Module 11810 (useSafeAreaInsetsSharedValue)
+import AppEntryKeyContext from "AppEntryKeyContext" /* 1505 */;
+import AppEntryKey from "AppEntryKey" /* 1649 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11783 */;
+import subscribeToSafeAreaInsetsDefault from "subscribeToSafeAreaInsets" /* 11811 */;
+import module_1661_mod from "module_1661" /* 1661 */;
+import useSafeAreaInsets_mod from "useSafeAreaInsets" /* 1636 */;
 import size from "module_2" /* 2 */;
 
 let makeMutable;
@@ -36,13 +36,13 @@ function getSafeAreaInsetsWorklet_useSafeAreaInsetsSharedValueNativeTsx1Factory(
   return getSafeAreaInsetsWorklet;
 }
 let obj = { main: makeMutable(obj2), share: makeMutable2(obj3) };
-let module_1660 = module_1660_mod;
-makeMutable = module_1660.makeMutable;
+let module_1661 = module_1661_mod;
+makeMutable = module_1661.makeMutable;
 obj2 = {};
 let useSafeAreaInsets = useSafeAreaInsets_mod;
 const merged = Object.assign(useSafeAreaInsets.getSafeAreaInsets("main"));
-module_1660 = module_1660_mod;
-makeMutable2 = module_1660.makeMutable;
+module_1661 = module_1661_mod;
+makeMutable2 = module_1661.makeMutable;
 obj3 = {};
 useSafeAreaInsets = useSafeAreaInsets_mod;
 const merged1 = Object.assign(useSafeAreaInsets.getSafeAreaInsets("share"));

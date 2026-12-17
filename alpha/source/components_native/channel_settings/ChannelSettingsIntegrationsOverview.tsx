@@ -1,23 +1,23 @@
-// Module ID: 19966
-// Function ID: 19967
+// Module ID: 19997
+// Function ID: 19998
 // Name: ChannelSettingsIntegrationsOverview
-// Dependencies: [19, 5165, 5162, 1071, 21, 1507, 7743, 7018, 1114, 6927, 9295, 5310, 575, 504, 8325, 5830, 19843, 19967, 2]
+// Dependencies: [19, 5170, 5167, 1071, 21, 1508, 7758, 7033, 1114, 6942, 9305, 5315, 575, 504, 8333, 5845, 19874, 19998, 2]
 // Exports: default
 
-// Module 19966 (ChannelSettingsIntegrationsOverview)
+// Module 19997 (ChannelSettingsIntegrationsOverview)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1114 */;
-import useNavigation from "useNavigation" /* 1507 */;
-import ChannelRecord from "ChannelRecord" /* 5165 */;
-import TableRowApplicationIconDefault from "TableRowApplicationIcon" /* 9295 */;
-import WebhookIcon from "WebhookIcon" /* 19843 */;
-import ChannelsFollowedIcon from "ChannelsFollowedIcon" /* 19967 */;
+import useNavigation from "useNavigation" /* 1508 */;
+import ChannelRecord from "ChannelRecord" /* 5170 */;
+import TableRowApplicationIconDefault from "TableRowApplicationIcon" /* 9305 */;
+import WebhookIcon from "WebhookIcon" /* 19874 */;
+import ChannelsFollowedIcon from "ChannelsFollowedIcon" /* 19998 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
@@ -32,12 +32,12 @@ function LinkedLobbyFormSection(channel) {
   let obj3;
   let obj4;
   channel = channel.channel;
-  let obj = channel(1507);
+  let obj = channel(1508);
   importDefault = obj.useNavigation();
   const linkedLobby = channel.linkedLobby;
   let application_id;
-  const useGetOrFetchApplication = channel(7743).useGetOrFetchApplication;
-  channel(7743);
+  const useGetOrFetchApplication = channel(7758).useGetOrFetchApplication;
+  channel(7758);
   if (linkedLobby != null) {
     application_id = linkedLobby.application_id;
   }
@@ -45,7 +45,7 @@ function LinkedLobbyFormSection(channel) {
   let tmp6 = null;
   if (null != getOrFetchApplication) {
     const obj2 = { title: intl.string(channel(1114).t.oAvIAg), hasIcons: true, children: closure_6(TableRow, obj3) };
-    const TableRowGroup = tmp(7018).TableRowGroup;
+    const TableRowGroup = tmp(7033).TableRowGroup;
     intl = tmp(1114).intl;
     obj3 = {
       label: getOrFetchApplication.name,
@@ -56,7 +56,7 @@ function LinkedLobbyFormSection(channel) {
           closure_1.push(ChannelSettingsSections.EDIT_LINKED_LOBBY, obj);
         }
     };
-    TableRow = tmp(6927).TableRow;
+    TableRow = tmp(6942).TableRow;
     obj4 = { application: getOrFetchApplication };
     tmp6 = closure_6(TableRowGroup, obj2);
   }
@@ -91,12 +91,12 @@ export default function ConnectedChannelSettingsIntegrationsOverview(arg0) {
   let tmp6Result = null;
   if (null != stateFromStores) {
     const obj3 = { style: tmp4.screenContainer, children: closure_7(Stack, obj4) };
-    const Form = tmp(8325).Form;
+    const Form = tmp(8333).Form;
     obj4 = { style: obj5, spacing: nativeDefault.space.PX_24, children: items2 };
     obj5 = { paddingHorizontal: nativeDefault.space.PX_12 };
-    Stack = tmp(5830).Stack;
+    Stack = tmp(5845).Stack;
     if (canManageWebhooks) {
-      const TableRowGroup = tmp(7018).TableRowGroup;
+      const TableRowGroup = tmp(7033).TableRowGroup;
       const obj6 = {
         label: intl.string(intl5.t.jp25Id),
         subLabel: intl2.string(intl5.t.mKIOkI),
@@ -106,7 +106,7 @@ export default function ConnectedChannelSettingsIntegrationsOverview(arg0) {
               return closure_1.push(ChannelSettingsSections.WEBHOOKS);
             }
       };
-      const TableRow = tmp(6927).TableRow;
+      const TableRow = tmp(6942).TableRow;
       intl = tmp(1114).intl;
       intl2 = tmp(1114).intl;
       const items1 = [closure_6(TableRow, obj6), ];
@@ -121,7 +121,7 @@ export default function ConnectedChannelSettingsIntegrationsOverview(arg0) {
                   return closure_1.push(ChannelSettingsSections.CHANNELS_FOLLOWED);
                 }
         };
-        const TableRow2 = tmp(6927).TableRow;
+        const TableRow2 = tmp(6942).TableRow;
         intl3 = tmp(1114).intl;
         intl4 = tmp(1114).intl;
         hasItem = tmp6(TableRow2, obj7);

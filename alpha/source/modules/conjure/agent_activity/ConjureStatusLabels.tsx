@@ -1,13 +1,13 @@
-// Module ID: 19401
-// Function ID: 19402
+// Module ID: 19432
+// Function ID: 19433
 // Name: ConjureStatusLabels
-// Dependencies: [4451, 1114, 7937, 2]
+// Dependencies: [4454, 1114, 7953, 2]
 // Exports: connectionLabel, isPublishLineSwitch, isRecallingLine, recallingLine, retrySecondsLeft, retrySpokenLine, runesUsedLabels, thinkingLine
 
-// Module 19401 (ConjureStatusLabels)
+// Module 19432 (ConjureStatusLabels)
 import intl9 from "intl" /* 1114 */;
-import _modDef4451 from "module_4451" /* 4451 */;
-import ConjureUsageTypes from "ConjureUsageTypes" /* 7937 */;
+import _modDef4454 from "module_4454" /* 4454 */;
+import ConjureUsageTypes from "ConjureUsageTypes" /* 7953 */;
 import size from "module_2" /* 2 */;
 
 function thinkingLabel(retry) {
@@ -56,25 +56,25 @@ function thinkingLabel(retry) {
   }
   const tmp2 = null != activity && "end" !== activity.phase;
   if (flag5) {
-    xnCAaP = _modDef4451["1jqaAc"];
+    xnCAaP = _modDef4454["1jqaAc"];
   } else if (flag6) {
-    const tmp20 = _modDef4451;
+    const tmp20 = _modDef4454;
     xnCAaP = flag8 ? tmp20["igiq+L"] : tmp20.xCdlEF;
   } else if (flag7) {
-    const tmp17 = _modDef4451;
+    const tmp17 = _modDef4454;
     xnCAaP = flag8 ? tmp17.ygxMYI : tmp17.Rhx0rn;
   } else if (flag2) {
-    xnCAaP = _modDef4451.M4KI5F;
+    xnCAaP = _modDef4454.M4KI5F;
   } else if (flag3) {
-    xnCAaP = _modDef4451.j8tmjK;
+    xnCAaP = _modDef4454.j8tmjK;
   } else if (flag4) {
     xnCAaP = items[0];
   } else if (flag) {
-    xnCAaP = _modDef4451.mKK6wB;
+    xnCAaP = _modDef4454.mKK6wB;
   } else if (null != retry) {
-    xnCAaP = _modDef4451.rOmyii;
+    xnCAaP = _modDef4454.rOmyii;
   } else {
-    const tmp5 = _modDef4451;
+    const tmp5 = _modDef4454;
     if (compacting) {
       xnCAaP = tmp5.xnCAaP;
     } else {
@@ -89,7 +89,7 @@ function thinkingLabelText(rOmyii, retry, arg2) {
     const _performance = performance;
     nowResult = performance.now();
   }
-  if (rOmyii === _modDef4451.rOmyii) {
+  if (rOmyii === _modDef4454.rOmyii) {
     let formatToPlainStringResult;
     let num;
     if (retry != null) {
@@ -116,7 +116,7 @@ function thinkingLabelText(rOmyii, retry, arg2) {
     } else {
       const intl2 = intl9.intl;
       const obj = { attempt: num };
-      formatToPlainStringResult = intl2.formatToPlainString(_modDef4451.QCyJyp, obj);
+      formatToPlainStringResult = intl2.formatToPlainString(_modDef4454.QCyJyp, obj);
     }
     return formatToPlainStringResult;
   } else {
@@ -124,7 +124,7 @@ function thinkingLabelText(rOmyii, retry, arg2) {
     return intl.string(rOmyii);
   }
 }
-const items = [_modDef4451["AX+5lk"], _modDef4451.VAU6A7, _modDef4451["1emysd"], _modDef4451.EXHX3L, _modDef4451.ChslmX];
+const items = [_modDef4454["AX+5lk"], _modDef4454.VAU6A7, _modDef4454["1emysd"], _modDef4454.EXHX3L, _modDef4454.ChslmX];
 const result = size.fileFinishedImporting("modules/conjure/agent_activity/ConjureStatusLabels.tsx");
 
 export const INDICATOR_PASS_MS = 1000;
@@ -132,32 +132,32 @@ export const INDICATOR_PASS_STAGGER_MS = 1800;
 export const RECALLING_LINES = items;
 export function isPublishLineSwitch(line, arg1) {
   const intl = intl9.intl;
-  let tmp4 = line === intl.string(_modDef4451.xCdlEF);
+  let tmp4 = line === intl.string(_modDef4454.xCdlEF);
   if (!tmp4) {
     const intl2 = tmp(1114).intl;
-    tmp4 = line === intl2.string(tmp3(4451)["igiq+L"]);
+    tmp4 = line === intl2.string(tmp3(4454)["igiq+L"]);
   }
   if (!tmp4) {
     const intl3 = tmp(1114).intl;
-    tmp4 = line === intl3.string(tmp3(4451).Rhx0rn);
+    tmp4 = line === intl3.string(tmp3(4454).Rhx0rn);
   }
   if (!tmp4) {
     const intl4 = tmp(1114).intl;
-    tmp4 = line === intl4.string(tmp3(4451).ygxMYI);
+    tmp4 = line === intl4.string(tmp3(4454).ygxMYI);
   }
   const intl5 = tmp(1114).intl;
-  let tmp5 = arg1 === intl5.string(tmp3(4451).xCdlEF);
+  let tmp5 = arg1 === intl5.string(tmp3(4454).xCdlEF);
   if (!tmp5) {
     const intl6 = tmp(1114).intl;
-    tmp5 = arg1 === intl6.string(tmp3(4451)["igiq+L"]);
+    tmp5 = arg1 === intl6.string(tmp3(4454)["igiq+L"]);
   }
   if (!tmp5) {
     const intl7 = tmp(1114).intl;
-    tmp5 = arg1 === intl7.string(tmp3(4451).Rhx0rn);
+    tmp5 = arg1 === intl7.string(tmp3(4454).Rhx0rn);
   }
   if (!tmp5) {
     const intl8 = tmp(1114).intl;
-    tmp5 = arg1 === intl8.string(tmp3(4451).ygxMYI);
+    tmp5 = arg1 === intl8.string(tmp3(4454).ygxMYI);
   }
   return tmp4 !== tmp5;
 }
@@ -175,13 +175,13 @@ export function isRecallingLine(current) {
 export function connectionLabel(stateFromStores9) {
   if ("connecting" === stateFromStores9) {
     const intl3 = intl9.intl;
-    return intl3.string(_modDef4451["ECl+Dx"]);
+    return intl3.string(_modDef4454["ECl+Dx"]);
   } else if ("closed" === stateFromStores9) {
     const intl2 = intl9.intl;
-    return intl2.string(_modDef4451.mQZSp1);
+    return intl2.string(_modDef4454.mQZSp1);
   } else if ("failed" === stateFromStores9) {
     const intl = intl9.intl;
-    return intl.string(_modDef4451.xzJSZ6);
+    return intl.string(_modDef4454.xzJSZ6);
   }
 }
 export { thinkingLabel };
@@ -198,7 +198,7 @@ export { thinkingLabelText };
 export function retrySpokenLine(retry) {
   const intl = intl9.intl;
   const obj = { attempt: retry.attempt };
-  return intl.formatToPlainString(_modDef4451.KlMGai, obj);
+  return intl.formatToPlainString(_modDef4454.KlMGai, obj);
 }
 export function thinkingLine(retry, arg1) {
   return thinkingLabelText(thinkingLabel(retry), retry.retry, arg1);
@@ -210,11 +210,11 @@ export function runesUsedLabels(projectUsage) {
   let obj3;
   const obj = ConjureUsageTypes;
   const runesFromUsdResult = obj.runesFromUsd(projectUsage.cost_usd);
-  const obj2 = { text: formatToPlainString(gMuw5d, obj3), aria: intl2.formatToPlainString(_modDef4451.Z4LvGa, obj4) };
+  const obj2 = { text: formatToPlainString(gMuw5d, obj3), aria: intl2.formatToPlainString(_modDef4454.Z4LvGa, obj4) };
   const intl = intl9.intl;
   formatToPlainString = intl.formatToPlainString;
   obj3 = { mp: runesFromUsdResult.toLocaleString() };
-  gMuw5d = _modDef4451.gMuw5d;
+  gMuw5d = _modDef4454.gMuw5d;
   intl2 = intl9.intl;
   return obj2;
 }

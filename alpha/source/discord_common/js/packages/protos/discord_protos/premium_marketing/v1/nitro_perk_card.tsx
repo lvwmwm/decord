@@ -1,44 +1,43 @@
-// Module ID: 9754
-// Function ID: 9755
+// Module ID: 9764
+// Function ID: 9765
 // Name: nitro_perk_card
-// Dependencies: [32, 1199, 9720, 9722, 9724, 2]
+// Dependencies: [32, 1199, 9730, 9732, 9734, 2]
 
-// Module 9754 (nitro_perk_card)
+// Module 9764 (nitro_perk_card)
 import _mod1199 from "module_1199" /* 1199 */;
-import localized_string from "localized_string" /* 9720 */;
-import cta_button from "cta_button" /* 9722 */;
-import theme_aware_asset from "theme_aware_asset" /* 9724 */;
+import localized_string from "localized_string" /* 9730 */;
+import cta_button from "cta_button" /* 9732 */;
+import theme_aware_asset from "theme_aware_asset" /* 9734 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
-const require = globalThis.__r;
 let internalBinaryWrite, internalBinaryWrite2, internalBinaryWrite3, internalBinaryWrite4, internalBinaryWrite5, internalBinaryWrite6;
 
 let tmp;
 const T2 = function T() {
-  return require("localized_string").LocalizedString;
+  return localized_string.LocalizedString;
 };
 const T3 = function T() {
-  return require("localized_string").LocalizedString;
+  return localized_string.LocalizedString;
 };
 const T4 = function T() {
-  return require("cta_button").CTAButton;
+  return cta_button.CTAButton;
 };
 const T5 = function T() {
-  return require("theme_aware_asset").ThemeAwareAsset;
+  return theme_aware_asset.ThemeAwareAsset;
 };
 const T6 = function T() {
-  return require("theme_aware_asset").ThemeAwareAsset;
+  return theme_aware_asset.ThemeAwareAsset;
 };
 const T7 = function T() {
-  const items = ["discord_protos.premium_marketing.v1.NitroPerkCardPlacement", NitroPerkCardPlacement, "NITRO_PERK_CARD_PLACEMENT_"];
-  return items;
+  return theme_aware_asset.ThemeAwareAsset;
 };
 const NitroPerkCardPlacement = { UNSPECIFIED: 0, [0]: "UNSPECIFIED", MARKETING_PAGE: 1, [1]: "MARKETING_PAGE", NITRO_HOME: 2, [2]: "NITRO_HOME" };
+let obj2 = { UNSPECIFIED: 0, [0]: "UNSPECIFIED", REWARDS: 1, [1]: "REWARDS", BANNER: 2, [2]: "BANNER", WHATS_NEW: 3, [3]: "WHATS_NEW" };
 const MessageType = _mod1199.MessageType;
 class NitroPerkCard$Type extends MessageType {
   constructor() {
-    let items = [, , , , , , , , , ];
+    let items = [, , , , , , , , , , ];
     const obj = { no: 1, name: "header_localized", kind: "message", T: T2 };
     items[0] = obj;
     items[1] = { no: 2, name: "header", kind: "scalar", T: 9 };
@@ -47,22 +46,32 @@ class NitroPerkCard$Type extends MessageType {
     items[4] = { no: 5, name: "button", kind: "message", T: T4 };
     items[5] = { no: 6, name: "background", kind: "message", T: T5 };
     items[6] = { no: 7, name: "foreground", kind: "message", T: T6 };
-    const obj2 = { no: 8, name: "third_party_logo", kind: "message", T };
+    items[7] = { no: 8, name: "third_party_logo", kind: "message", T: T7 };
+    obj2 = { no: 9, name: "placements", kind: "enum", repeat: 1, T };
     class T {
       constructor() {
-        return closure_1_0(closure_1_1[4]).ThemeAwareAsset;
+        const items = ["discord_protos.premium_marketing.v1.NitroPerkCardPlacement", NitroPerkCardPlacement, "NITRO_PERK_CARD_PLACEMENT_"];
+        return items;
       }
     }
-    items[7] = obj2;
-    items[8] = { no: 9, name: "placements", kind: "enum", repeat: 1, T: T7 };
+    items[8] = obj2;
     items[9] = { no: 10, name: "position", kind: "scalar", T: 13 };
+    items[10] = {
+      no: 11,
+      name: "nitro_home_section",
+      kind: "enum",
+      T() {
+        const items = ["discord_protos.premium_marketing.v1.NitroPerkCardNitroHomeSection", obj2, "NITRO_PERK_CARD_NITRO_HOME_SECTION_"];
+        return items;
+      }
+    };
     const tmp2 = new tmp("discord_protos.premium_marketing.v1.NitroPerkCard", items, T);
     return tmp2;
   }
   create(partialSettings) {
-    const obj = { header: "", description: "", placements: [], position: 0 };
+    const obj = { header: "", description: "", placements: [], position: 0, nitroHomeSection: 0 };
     const _Object = Object;
-    const obj2 = { enumerable: false, value: this };
+    obj2 = { enumerable: false, value: this };
     _Object.defineProperty(obj, _mod1199.MESSAGE_TYPE, obj2);
     if (undefined !== partialSettings) {
       const tmpResult = _mod1199;
@@ -157,6 +166,10 @@ class NitroPerkCard$Type extends MessageType {
       const tagResult9 = tag.tag(10, _mod1199.WireType.Varint);
       tagResult9.uint32(headerLocalized.position);
     }
+    if (0 !== headerLocalized.nitroHomeSection) {
+      const tagResult10 = tag.tag(11, _mod1199.WireType.Varint);
+      tagResult10.int32(headerLocalized.nitroHomeSection);
+    }
     let onWrite = writeUnknownFields.writeUnknownFields;
     if (false !== onWrite) {
       if (1 == onWrite) {
@@ -169,19 +182,37 @@ class NitroPerkCard$Type extends MessageType {
   }
 }
 const prototype = NitroPerkCard$Type.prototype;
-let obj2 = { no: 1, name: "header_localized", kind: "message", T: T2 };
-let items = [obj2, { no: 2, name: "header", kind: "scalar", T: 9 }, { no: 3, name: "description_localized", kind: "message", T: T3 }, { no: 4, name: "description", kind: "scalar", T: 9 }, { no: 5, name: "button", kind: "message", T: T4 }, { no: 6, name: "background", kind: "message", T: T5 }, { no: 7, name: "foreground", kind: "message", T: T6 }, , , ];
-const obj3 = { no: 8, name: "third_party_logo", kind: "message", T };
+let items = [, , , , , , , , , , ];
+const obj3 = { no: 1, name: "header_localized", kind: "message", T: T2 };
+items[0] = obj3;
+items[1] = { no: 2, name: "header", kind: "scalar", T: 9 };
+items[2] = { no: 3, name: "description_localized", kind: "message", T: T3 };
+items[3] = { no: 4, name: "description", kind: "scalar", T: 9 };
+items[4] = { no: 5, name: "button", kind: "message", T: T4 };
+items[5] = { no: 6, name: "background", kind: "message", T: T5 };
+items[6] = { no: 7, name: "foreground", kind: "message", T: T6 };
+items[7] = { no: 8, name: "third_party_logo", kind: "message", T: T7 };
+const obj4 = { no: 9, name: "placements", kind: "enum", repeat: 1, T };
 class T {
   constructor() {
-    return require("theme_aware_asset").ThemeAwareAsset;
+    const items = ["discord_protos.premium_marketing.v1.NitroPerkCardPlacement", NitroPerkCardPlacement, "NITRO_PERK_CARD_PLACEMENT_"];
+    return items;
   }
 }
-items[7] = obj3;
-items[8] = { no: 9, name: "placements", kind: "enum", repeat: 1, T: T7 };
+items[8] = obj4;
 items[9] = { no: 10, name: "position", kind: "scalar", T: 13 };
-const prototype1 = new prototype("discord_protos.premium_marketing.v1.NitroPerkCard", items, tmp, T, NitroPerkCard$Type, prototype, items, require, dependencyMap);
+items[10] = {
+  no: 11,
+  name: "nitro_home_section",
+  kind: "enum",
+  T() {
+    const items = ["discord_protos.premium_marketing.v1.NitroPerkCardNitroHomeSection", obj2, "NITRO_PERK_CARD_NITRO_HOME_SECTION_"];
+    return items;
+  }
+};
+const prototype1 = new prototype("discord_protos.premium_marketing.v1.NitroPerkCard", items, tmp, T, NitroPerkCard$Type, prototype, items, require, dependencyMap, NitroPerkCardPlacement, obj2, this);
 let result = size.fileFinishedImporting("../discord_common/js/packages/protos/discord_protos/premium_marketing/v1/nitro_perk_card.tsx");
 
 export { NitroPerkCardPlacement };
+export const NitroPerkCardNitroHomeSection = obj2;
 export const NitroPerkCard = prototype1;

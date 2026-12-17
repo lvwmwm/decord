@@ -1,26 +1,26 @@
-// Module ID: 6807
-// Function ID: 6808
+// Module ID: 6822
+// Function ID: 6823
 // Name: MarkupChannelMentionRule
-// Dependencies: [5215, 5162, 5174, 5242, 5252, 1390, 1071, 2160, 1417, 1114, 6808, 5918, 5927, 6809, 5875, 6806, 2075, 2]
+// Dependencies: [5220, 5167, 5179, 5247, 5257, 1391, 1071, 2161, 1418, 1114, 6823, 5934, 5943, 6824, 5891, 6821, 2076, 2]
 // Exports: getGuildIdFromChannelId
 
-// Module 6807 (MarkupChannelMentionRule)
+// Module 6822 (MarkupChannelMentionRule)
 import intl3 from "intl" /* 1114 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
-import _modDef2075 from "module_2075" /* 2075 */;
-import StringUtils from "StringUtils" /* 2160 */;
-import LinkUtils from "LinkUtils" /* 5875 */;
-import ChannelUtils from "ChannelUtils" /* 5918 */;
-import useChannelName from "useChannelName" /* 5927 */;
-import MarkupTextRuleDefault from "MarkupTextRule" /* 6806 */;
-import useChannelRoleSubscriptionStatus from "useChannelRoleSubscriptionStatus" /* 6808 */;
-import markup_ChannelUtils from "markup/ChannelUtils" /* 6809 */;
-import GatedChannelStore from "GatedChannelStore" /* 5215 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import GuildStore from "GuildStore" /* 5174 */;
-import PermissionStore from "PermissionStore" /* 5242 */;
-import RelationshipStore from "RelationshipStore" /* 5252 */;
-import UserStore from "UserStore" /* 1390 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
+import _modDef2076 from "module_2076" /* 2076 */;
+import StringUtils from "StringUtils" /* 2161 */;
+import LinkUtils from "LinkUtils" /* 5891 */;
+import ChannelUtils from "ChannelUtils" /* 5934 */;
+import useChannelName from "useChannelName" /* 5943 */;
+import MarkupTextRuleDefault from "MarkupTextRule" /* 6821 */;
+import useChannelRoleSubscriptionStatus from "useChannelRoleSubscriptionStatus" /* 6823 */;
+import markup_ChannelUtils from "markup/ChannelUtils" /* 6824 */;
+import GatedChannelStore from "GatedChannelStore" /* 5220 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import GuildStore from "GuildStore" /* 5179 */;
+import PermissionStore from "PermissionStore" /* 5247 */;
+import RelationshipStore from "RelationshipStore" /* 5257 */;
+import UserStore from "UserStore" /* 1391 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -157,7 +157,7 @@ function parseChannel(channel, messageId, guildIdFromChannelId, url) {
           obj11 = obj4;
           obj20 = StringUtils;
         } else if (null != url) {
-          const obj9 = { type: "link", content: items4, target: url, title: "unicodeVersion" };
+          const obj9 = { type: "link", content: items4, target: url, title: "clearTimeout" };
           items4 = [{ type: "text", content: url }];
           obj11 = obj9;
           const obj10 = { type: "text", content: url };
@@ -313,7 +313,7 @@ obj2 = {
   }
 };
 obj3 = {
-  order: _modDef2075.defaultRules.url.order - 0.5,
+  order: _modDef2076.defaultRules.url.order - 0.5,
   requiredFirstCharacters: ["h"],
   match(arg0) {
     const CHANNEL_OR_MESSAGES_URL_WITH_QUERY_RE = LinkUtils.CHANNEL_OR_MESSAGES_URL_WITH_QUERY_RE;
@@ -343,7 +343,7 @@ obj3 = {
     [tmp, tmp2, tmp3, tmp4] = arg0;
     LinkUtils;
     if (null == tmp3) {
-      const obj = { type: "link", content: items, target: tmp, title: "unicodeVersion" };
+      const obj = { type: "link", content: items, target: tmp, title: "clearTimeout" };
       items = [{ type: "text", content: tmp }];
       return obj;
     } else {
@@ -377,7 +377,7 @@ obj3 = {
   }
 };
 obj4 = {
-  order: _modDef2075.defaultRules.url.order - 0.5,
+  order: _modDef2076.defaultRules.url.order - 0.5,
   requiredFirstCharacters: ["h"],
   match(arg0) {
     const MEDIA_POST_URL_RE = LinkUtils.MEDIA_POST_URL_RE;
@@ -427,7 +427,7 @@ obj4 = {
         }
       }
     }
-    const obj = { type: "link", content: items, target: tmp, title: "unicodeVersion" };
+    const obj = { type: "link", content: items, target: tmp, title: "clearTimeout" };
     items = [{ type: "text", content: tmp }];
     return obj;
   }

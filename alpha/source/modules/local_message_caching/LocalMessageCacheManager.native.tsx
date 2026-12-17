@@ -1,28 +1,28 @@
-// Module ID: 16629
-// Function ID: 16630
+// Module ID: 16665
+// Function ID: 16666
 // Name: LocalMessageCacheManager
-// Dependencies: [5, 32, 5253, 502, 5162, 6238, 11345, 1071, 16630, 3, 1088, 510, 2176, 5135, 11354, 6133, 12386, 12237, 2126, 2128, 572, 6627, 9129, 2]
+// Dependencies: [5, 32, 5258, 502, 5167, 6253, 11355, 1071, 16666, 3, 1088, 510, 2177, 5140, 11364, 6148, 12397, 12248, 2127, 2129, 572, 6642, 9139, 2]
 
-// Module 16629 (LocalMessageCacheManager)
+// Module 16665 (LocalMessageCacheManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Storage3 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import _modDef2176 from "module_2176" /* 2176 */;
-import DateUtils from "DateUtils" /* 5135 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6133 */;
-import createMessageDefault from "createMessage" /* 11354 */;
-import UploadActionCreatorsDefault from "UploadActionCreators" /* 12386 */;
+import _modDef2177 from "module_2177" /* 2177 */;
+import DateUtils from "DateUtils" /* 5140 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6148 */;
+import createMessageDefault from "createMessage" /* 11364 */;
+import UploadActionCreatorsDefault from "UploadActionCreators" /* 12397 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import MessageRecord from "MessageRecord" /* 5253 */;
+import MessageRecord from "MessageRecord" /* 5258 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import MessageStore from "MessageStore" /* 6238 */;
-import SendMessageOptionsStore from "SendMessageOptionsStore" /* 11345 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import MessageStore from "MessageStore" /* 6253 */;
+import SendMessageOptionsStore from "SendMessageOptionsStore" /* 11355 */;
 import Constants from "Constants" /* 1071 */;
-import MutexUtils from "MutexUtils" /* 16630 */;
-import LifecycleManager from "LifecycleManager" /* 2128 */;
+import MutexUtils from "MutexUtils" /* 16666 */;
+import LifecycleManager from "LifecycleManager" /* 2129 */;
 import size from "module_2" /* 2 */;
 
 let _self, channel, closure_8, set;
@@ -55,8 +55,8 @@ function getAllCachedMessages() {
 }
 function messageTimestampIsInInterval(arg0, arg1) {
   if (null != arg0) {
-    const tmp4 = _modDef2176();
-    const tmp5 = _modDef2176(arg0);
+    const tmp4 = _modDef2177();
+    const tmp5 = _modDef2177(arg0);
     obj = DateUtils;
     return obj.isWithinInterval(tmp4, tmp5, arg1);
   } else {
@@ -152,7 +152,7 @@ obj = function _rehydrateFailedMessages() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -212,7 +212,7 @@ obj = function _rehydrateFailedMessages() {
                 closure_1 = keys;
               }
               c9 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             }
           } else if (arg0 === 1) {
             c9 = 3;
@@ -369,7 +369,7 @@ class LocalMessageCacheManager extends LifecycleManager {
             let obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } else {
           let c7;
@@ -425,7 +425,7 @@ class LocalMessageCacheManager extends LifecycleManager {
                         let obj2 = { value, done: true };
                         return obj2;
                       } else {
-                        return { value: "IconComponent", done: "IconComponent" };
+                        return { value: "JSON", done: null };
                       }
                     } else {
                       try {
@@ -447,7 +447,7 @@ class LocalMessageCacheManager extends LifecycleManager {
                             }, 0);
                           }
                           c1 = 3;
-                          return { value: "IconComponent", done: "IconComponent" };
+                          return { value: "JSON", done: null };
                         }
                       } catch (tmp8) {
                         c1 = 3;
@@ -460,7 +460,7 @@ class LocalMessageCacheManager extends LifecycleManager {
                   applyArgumentsResult = values[Symbol.iterator]();
                   if (applyArgumentsResult === undefined) {
                     c10 = 3;
-                    return { value: "IconComponent", done: "IconComponent" };
+                    return { value: "JSON", done: null };
                   } else {
                     c7 = 1;
                     _undefined = tmp29;
@@ -720,7 +720,7 @@ class LocalMessageCacheManager extends LifecycleManager {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -749,7 +749,7 @@ class LocalMessageCacheManager extends LifecycleManager {
               return obj;
             }
             c1 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           } catch (tmp8) {
             c1 = 3;
             throw tmp8;
@@ -1001,7 +1001,7 @@ class LocalMessageCacheManager extends LifecycleManager {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         while (true) {
@@ -1056,7 +1056,7 @@ class LocalMessageCacheManager extends LifecycleManager {
                   let obj4 = values(closure_2[20]);
                   let subscription1 = obj4.subscribe("CACHE_LOADED", closure_132_0.handleCacheLoaded);
                   c8 = 3;
-                  return { value: "IconComponent", done: "IconComponent" };
+                  return { value: "JSON", done: null };
                 } else {
                   let c6 = 1;
                   values = tmp10;

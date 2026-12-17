@@ -1,18 +1,18 @@
-// Module ID: 14434
-// Function ID: 14435
+// Module ID: 14469
+// Function ID: 14470
 // Name: createWebViewController
-// Dependencies: [5, 14435, 1071, 5989, 8128, 14436, 1245, 14437, 14440, 14439, 1109, 2]
+// Dependencies: [5, 14470, 1071, 6004, 8136, 14471, 1245, 14472, 14475, 14474, 1109, 2]
 // Exports: default
 
-// Module 14434 (createWebViewController)
+// Module 14469 (createWebViewController)
 import Constants2 from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
-import bridgeProtocol from "bridgeProtocol" /* 14439 */;
-import WebViewPostMessageTransportDefault from "WebViewPostMessageTransport" /* 14440 */;
+import bridgeProtocol from "bridgeProtocol" /* 14474 */;
+import WebViewPostMessageTransportDefault from "WebViewPostMessageTransport" /* 14475 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import EmbeddedAppConstants from "EmbeddedAppConstants" /* 14435 */;
-import Constants from "Constants" /* 5989 */;
+import EmbeddedAppConstants from "EmbeddedAppConstants" /* 14470 */;
+import Constants from "Constants" /* 6004 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -48,7 +48,7 @@ export default function createWebViewController(id, contextSource) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c5;
@@ -90,7 +90,7 @@ export default function createWebViewController(id, contextSource) {
               c5 = 0;
             }
             c7 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp18) {
           closure_4 = tmp18;
@@ -122,7 +122,7 @@ export default function createWebViewController(id, contextSource) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -163,7 +163,7 @@ export default function createWebViewController(id, contextSource) {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp15) {
         closure_3 = tmp15;

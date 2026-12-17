@@ -1,24 +1,24 @@
-// Module ID: 15837
-// Function ID: 15838
+// Module ID: 15875
+// Function ID: 15876
 // Name: PrivateChannelRecipientsInviteStore
-// Dependencies: [5729, 8713, 5165, 5162, 5981, 6237, 5223, 5174, 5252, 1390, 1071, 2160, 5365, 9112, 504, 572, 2]
+// Dependencies: [5744, 8723, 5170, 5167, 5997, 6252, 5228, 5179, 5257, 1391, 1071, 2161, 5370, 9122, 504, 572, 2]
 
-// Module 15837 (PrivateChannelRecipientsInviteStore)
+// Module 15875 (PrivateChannelRecipientsInviteStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import StringUtils from "StringUtils" /* 2160 */;
-import ChannelRecord from "ChannelRecord" /* 5165 */;
-import UserUtilsDefault from "UserUtils" /* 5365 */;
-import UserSearchManagerDefault from "UserSearchManager" /* 9112 */;
-import ExperimentStore from "ExperimentStore" /* 5729 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8713 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import ConsentStore from "ConsentStore" /* 5981 */;
-import FrecencyStore from "FrecencyStore" /* 6237 */;
-import GuildMemberStore from "GuildMemberStore" /* 5223 */;
-import GuildStore from "GuildStore" /* 5174 */;
-import RelationshipStore from "RelationshipStore" /* 5252 */;
-import UserStore from "UserStore" /* 1390 */;
+import StringUtils from "StringUtils" /* 2161 */;
+import ChannelRecord from "ChannelRecord" /* 5170 */;
+import UserUtilsDefault from "UserUtils" /* 5370 */;
+import UserSearchManagerDefault from "UserSearchManager" /* 9122 */;
+import ExperimentStore from "ExperimentStore" /* 5744 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8723 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import ConsentStore from "ConsentStore" /* 5997 */;
+import FrecencyStore from "FrecencyStore" /* 6252 */;
+import GuildMemberStore from "GuildMemberStore" /* 5228 */;
+import GuildStore from "GuildStore" /* 5179 */;
+import RelationshipStore from "RelationshipStore" /* 5257 */;
+import UserStore from "UserStore" /* 1391 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

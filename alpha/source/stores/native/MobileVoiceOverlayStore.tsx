@@ -1,10 +1,10 @@
-// Module ID: 14556
-// Function ID: 14557
+// Module ID: 14591
+// Function ID: 14592
 // Name: MobileVoiceOverlayStore
-// Dependencies: [1071, 1259, 1382, 1632, 504, 572, 2]
+// Dependencies: [1071, 1259, 1382, 1633, 504, 572, 2]
 // Exports: isMobileOverlaySupported
 
-// Module 14556 (MobileVoiceOverlayStore)
+// Module 14591 (MobileVoiceOverlayStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
@@ -13,7 +13,7 @@ import PlatformUtils from "PlatformUtils" /* 1382 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const MetaQuestUtils = tmp(1632);
+const MetaQuestUtils = tmp(1633);
 const AnalyticEvents = Constants.AnalyticEvents;
 let flag = false;
 const DeviceSettingsStore = get_initializedDefault.DeviceSettingsStore;

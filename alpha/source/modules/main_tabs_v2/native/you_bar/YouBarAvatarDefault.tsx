@@ -1,20 +1,20 @@
-// Module ID: 18880
-// Function ID: 18881
+// Module ID: 18921
+// Function ID: 18922
 // Name: YouBarAvatarDefault
-// Dependencies: [19, 17, 17335, 1071, 21, 5310, 575, 5822, 1189, 8918, 9607, 2]
+// Dependencies: [19, 17, 17371, 1071, 21, 5315, 575, 5837, 1189, 8928, 9617, 2]
 
-// Module 18880 (YouBarAvatarDefault)
+// Module 18921 (YouBarAvatarDefault)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 1189 */;
-import useToken from "useToken" /* 5822 */;
-import ClipView from "ClipView" /* 8918 */;
-import ReactionIcon2 from "ReactionIcon" /* 9607 */;
+import useToken from "useToken" /* 5837 */;
+import ClipView from "ClipView" /* 8928 */;
+import ReactionIcon2 from "ReactionIcon" /* 9617 */;
 import react from "react" /* 19 */;
-import YouBarConstants from "YouBarConstants" /* 17335 */;
+import YouBarConstants from "YouBarConstants" /* 17371 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size_mod from "module_2" /* 2 */;
 
 let c10;
@@ -30,7 +30,7 @@ let obj2;
 let obj3;
 let rect;
 let tmp4;
-const ClipViewDefault = tmp4(8918);
+const ClipViewDefault = tmp4(8928);
 function AvatarDefault() {
   let items;
   let items1;
@@ -50,7 +50,7 @@ function AvatarDefault() {
   const result = num / 2;
   const sum = result + tmp2(1189).STATUS_PADDING;
   const diff = tmp7 - sum - num / 4 * 2;
-  const point = { shape: tmp2(8918).CutoutShape.Circle, x: diff, y: diff, size: 2 * sum };
+  const point = { shape: tmp2(8928).CutoutShape.Circle, x: diff, y: diff, size: 2 * sum };
   const obj3 = { style: size, children: items3 };
   size = { height: tmp2(1189).AVATAR_SIZE_MAP[tmp6], width: tmp2(1189).AVATAR_SIZE_MAP[tmp6], position: "relative" };
   const obj4 = { cutouts: items, children: map1(View, obj5) };

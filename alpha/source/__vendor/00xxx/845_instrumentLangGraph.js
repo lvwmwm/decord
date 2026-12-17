@@ -58,7 +58,7 @@ function apply(arg0, arg1, arg2) {
                 const obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "IconComponent", done: "IconComponent" };
+                return { value: "JSON", done: null };
               }
             } else {
               let c6;

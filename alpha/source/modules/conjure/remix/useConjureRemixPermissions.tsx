@@ -1,17 +1,17 @@
-// Module ID: 10908
-// Function ID: 10909
+// Module ID: 10918
+// Function ID: 10919
 // Name: useConjureRemixPermissions
-// Dependencies: [5, 32, 19, 2172, 5489, 504, 10909, 7738, 7884, 7887, 2]
+// Dependencies: [5, 32, 19, 2173, 5495, 504, 10919, 7753, 7899, 7902, 2]
 // Exports: default
 
-// Module 10908 (useConjureRemixPermissions)
-import conjureBotPermissions from "conjureBotPermissions" /* 7887 */;
-import conjureRemixApprovablePermissions from "conjureRemixApprovablePermissions" /* 10909 */;
+// Module 10918 (useConjureRemixPermissions)
+import conjureBotPermissions from "conjureBotPermissions" /* 7902 */;
+import conjureRemixApprovablePermissions from "conjureRemixApprovablePermissions" /* 10919 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2172 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5489 */;
+import ApplicationStore from "ApplicationStore" /* 2173 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5495 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -58,7 +58,7 @@ export default function useConjureRemixPermissions(arg0) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } else {
           let c3;
@@ -102,7 +102,7 @@ export default function useConjureRemixPermissions(arg0) {
                 c3 = 0;
               }
               c5 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp14) {
             if (0 === c3) {
@@ -160,7 +160,7 @@ export default function useConjureRemixPermissions(arg0) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } else {
           let c2;
@@ -202,7 +202,7 @@ export default function useConjureRemixPermissions(arg0) {
                 c2 = 0;
               }
               c3 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp13) {
             if (0 === c2) {

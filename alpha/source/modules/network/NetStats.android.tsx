@@ -1,22 +1,22 @@
-// Module ID: 6140
-// Function ID: 6141
+// Module ID: 6155
+// Function ID: 6156
 // Name: NetStats
-// Dependencies: [5, 17, 5885, 6141, 5174, 1071, 3, 1485, 1484, 5718, 1088, 510, 572, 9911, 6142, 9838, 9, 2]
+// Dependencies: [5, 17, 5901, 6156, 5179, 1071, 3, 1486, 1485, 5733, 1088, 510, 572, 9921, 6157, 9848, 9, 2]
 // Exports: getSignalStrength, isSlowNetwork
 
-// Module 6140 (NetStats)
+// Module 6155 (NetStats)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import configure from "configure" /* 1485 */;
-import RTCBandwidthMonitor from "RTCBandwidthMonitor" /* 5718 */;
-import react_nativeDefault from "react-native" /* 9911 */;
+import configure from "configure" /* 1486 */;
+import RTCBandwidthMonitor from "RTCBandwidthMonitor" /* 5733 */;
+import react_nativeDefault from "react-native" /* 9921 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_native from "react-native" /* 17 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5885 */;
-import AnalyticsTrackingStore from "stores/AnalyticsTrackingStore" /* 6141 */;
-import GuildStore from "GuildStore" /* 5174 */;
-import NetworkUtils_mod from "utils/NetworkUtils" /* 1484 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5901 */;
+import AnalyticsTrackingStore from "stores/AnalyticsTrackingStore" /* 6156 */;
+import GuildStore from "GuildStore" /* 5179 */;
+import NetworkUtils_mod from "utils/NetworkUtils" /* 1485 */;
 import Dispatcher_mod from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 
@@ -24,7 +24,7 @@ let c14, c2, c3, c6, c7, closure_1_11, fileOnly, nativeStats, sendMessageOptions
 
 let AppState;
 let closure_4;
-const f92297 = (arg0) => {
+const f92499 = (arg0) => {
   let obj2;
   nativeStats = arg0;
   if (null == closure_1_11) {
@@ -42,7 +42,7 @@ function receiveNetworkInfoformation(result) {
   const SystemResourceManager = React3.SystemResourceManager;
   const getNetworkUsage = SystemResourceManager.getNetworkUsage;
   if (getNetworkUsage != null) {
-    const networkUsage = getNetworkUsage(f92297);
+    const networkUsage = getNetworkUsage(f92499);
   }
 }
 function updateNetworkUsage() {
@@ -50,7 +50,7 @@ function updateNetworkUsage() {
   const SystemResourceManager = React3.SystemResourceManager;
   const getNetworkUsage = SystemResourceManager.getNetworkUsage;
   if (getNetworkUsage != null) {
-    const networkUsage = getNetworkUsage(f92297);
+    const networkUsage = getNetworkUsage(f92499);
   }
 }
 ({ NativeModules: closure_4, AppState } = react_native);
@@ -149,7 +149,7 @@ class EventTracker {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -198,7 +198,7 @@ class EventTracker {
             const result = Storage.set("previousNetStatsEvents", length);
           }
           c3 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         } catch (tmp23) {
           c3 = 3;
           throw tmp23;
@@ -221,7 +221,7 @@ class EventTracker {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -276,7 +276,7 @@ class EventTracker {
             });
           }
           c3 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         } catch (tmp13) {
           c3 = 3;
           throw tmp13;
@@ -308,7 +308,7 @@ class EventTracker {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

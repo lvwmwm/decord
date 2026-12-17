@@ -1,23 +1,23 @@
-// Module ID: 19396
-// Function ID: 19397
+// Module ID: 19427
+// Function ID: 19428
 // Name: ConjureEditorFooter
-// Dependencies: [109, 19, 17, 7934, 21, 1660, 5310, 575, 19397, 5850, 19398, 7890, 1114, 4451, 5851, 7985, 5858, 10971, 15584, 5831, 8901, 19402, 2]
+// Dependencies: [109, 19, 17, 7950, 21, 1661, 5315, 575, 19428, 5865, 19429, 7905, 1114, 4454, 5866, 8001, 5873, 10981, 15621, 5846, 8911, 19433, 2]
 // Exports: default
 
-// Module 19396 (ConjureEditorFooter)
+// Module 19427 (ConjureEditorFooter)
 import nativeDefault from "native" /* 575 */;
-import _modDef4451 from "module_4451" /* 4451 */;
-import ButtonConstants from "ButtonConstants" /* 5850 */;
-import LinearGradientDefault from "LinearGradient" /* 5858 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7934 */;
-import ConjureEditorIconButton from "ConjureEditorIconButton" /* 19397 */;
-import useConjureActivityLineDefault from "useConjureActivityLine" /* 19398 */;
+import _modDef4454 from "module_4454" /* 4454 */;
+import ButtonConstants from "ButtonConstants" /* 5865 */;
+import LinearGradientDefault from "LinearGradient" /* 5873 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7950 */;
+import ConjureEditorIconButton from "ConjureEditorIconButton" /* 19428 */;
+import useConjureActivityLineDefault from "useConjureActivityLine" /* 19429 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import module_1660 from "module_1660" /* 1660 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import module_1661 from "module_1661" /* 1661 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 const ConjureEditorIconButtonDefault = ConjureEditorIconButton;
@@ -35,7 +35,7 @@ let closure_3 = ["style"];
 ({ View: metroRequire, Pressable } = react_native);
 const interruptTurn = ConjureConnectionStore.interruptTurn;
 ({ jsx: metroImportAll, jsxs: c9 } = Fragment);
-let closure_10 = module_1660.createAnimatedComponent(Pressable);
+let closure_10 = module_1661.createAnimatedComponent(Pressable);
 let createStyles = createStyles_mod;
 let obj = { footer: obj2, prompt: obj3, workingTint: rect, promptPress: obj4, promptText: { flex: 1 }, statusLine: { flex: 1, overflow: "hidden" }, dotSlot: obj5 };
 obj2 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_12, paddingVertical: nativeDefault.space.PX_4 };
@@ -64,29 +64,29 @@ export default function ConjureEditorFooter(projectId) {
   ({ onOpenMenu, onOpenChat } = projectId);
   const tmp = closure_11();
   const tmp4 = useConjureActivityLineDefault(projectId);
-  const obj = projectId(7890);
+  const obj = projectId(7905);
   const tmp7 = null != obj.useConjureProjectBadge(projectId) && null == tmp4;
   const items = [projectId];
   const callback = react.useCallback(() => interruptTurn(projectId), items);
   const intl = tmp6(1114).intl;
-  const stringResult = intl.string(_modDef4451.vq1Qlq);
-  const tmp6Result = projectId(1660);
+  const stringResult = intl.string(_modDef4454.vq1Qlq);
+  const tmp6Result = projectId(1661);
   const sharedValue = tmp6Result.useSharedValue(0);
-  const tmp6Result3 = projectId(5851);
+  const tmp6Result3 = projectId(5866);
   const buttonPressAnimationProps = tmp6Result3.useButtonPressAnimationProps(sharedValue);
   const style = buttonPressAnimationProps.style;
   const obj2 = { style: tmp.footer, children: items1 };
   const tmp12 = _objectWithoutProperties(buttonPressAnimationProps, closure_3);
-  const tmp6Result4 = projectId(5851);
+  const tmp6Result4 = projectId(5866);
   const buttonPillStyles = tmp6Result4.useButtonPillStyles("secondary", sharedValue);
-  const obj3 = { IconComponent: projectId(7985).MoreHorizontalIcon, size: "lg", onPress: onOpenMenu, accessibilityLabel: intl2.string(projectId(1114).t["UKOtz+"]) };
+  const obj3 = { IconComponent: projectId(8001).MoreHorizontalIcon, size: "lg", onPress: onOpenMenu, accessibilityLabel: intl2.string(projectId(1114).t["UKOtz+"]) };
   const tmp2Result = ConjureEditorIconButtonDefault;
   intl2 = tmp6(1114).intl;
   items1 = [closure_8(tmp2Result, obj3), ];
   const obj4 = { style: items2, children: items4 };
   items2 = [tmp.prompt, buttonPillStyles, style];
   let tmp16Result = null;
-  const View = tmp2(1660).View;
+  const View = tmp2(1661).View;
   if (null != tmp4) {
     const obj5 = { colors: items3, start: { x: 0, y: 0.5 }, end: { x: 1, y: 0.5 }, style: tmp.workingTint };
     items3 = [, ];
@@ -105,32 +105,32 @@ export default function ConjureEditorFooter(projectId) {
     if (tmp7) {
       const intl3 = tmp6(1114).intl;
       const _HermesInternal = HermesInternal;
-      combined = "" + stringResult + ", " + intl3.string(tmp2(4451)["N+3Pzk"]);
+      combined = "" + stringResult + ", " + intl3.string(tmp2(4454)["N+3Pzk"]);
     }
     tmp22 = combined;
   }
   const obj7 = { size: "refresh_sm", color: nativeDefault.colors.ICON_MUTED };
-  const MagicWandIcon = tmp6(10971).MagicWandIcon;
+  const MagicWandIcon = tmp6(10981).MagicWandIcon;
   items5 = [closure_8(MagicWandIcon, obj7), , ];
   if (null != tmp4) {
-    const obj8 = { style: tmp.statusLine, children: closure_8(projectId(15584).AIShimmer, obj9) };
+    const obj8 = { style: tmp.statusLine, children: closure_8(projectId(15621).AIShimmer, obj9) };
     obj9 = { text: tmp4, variant: "body-md/normal", color: "text-muted" };
     tmp16Result4 = tmp16(tmp15, obj8);
   } else {
     const obj10 = { variant: "body-md/normal", color: "text-muted", lineClamp: 1, style: tmp.promptText, children: stringResult };
-    tmp16Result4 = tmp16(tmp6(5831).Text, obj10);
+    tmp16Result4 = tmp16(tmp6(5846).Text, obj10);
   }
   items5[1] = tmp16Result4;
   let tmp16Result5 = null;
   if (tmp7) {
-    const obj11 = { style: tmp.dotSlot, children: closure_8(projectId(8901).IndicatorDot, { variant: "primary", size: "lg" }) };
+    const obj11 = { style: tmp.dotSlot, children: closure_8(projectId(8911).IndicatorDot, { variant: "primary", size: "lg" }) };
     tmp16Result5 = tmp16(tmp15, obj11);
   }
   items5[2] = tmp16Result5;
   items4[1] = closure_9(tmp20, obj6);
   let tmp16Result6 = null;
   if (null != tmp4) {
-    const obj12 = { IconComponent: projectId(19402).StopIcon, size: "sm", muted: true, onPress: callback, accessibilityLabel: intl4.string(_modDef4451.wiguT0) };
+    const obj12 = { IconComponent: projectId(19433).StopIcon, size: "sm", muted: true, onPress: callback, accessibilityLabel: intl4.string(_modDef4454.wiguT0) };
     const tmp2Result4 = ConjureEditorIconButtonDefault;
     intl4 = tmp6(1114).intl;
     tmp16Result6 = tmp16(tmp2Result4, obj12);

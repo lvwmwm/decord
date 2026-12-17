@@ -1,15 +1,15 @@
-// Module ID: 15569
-// Function ID: 15570
+// Module ID: 15606
+// Function ID: 15607
 // Name: subscriptionSettingsDeepLink
-// Dependencies: [5, 2186, 1071, 8346, 15570, 5740, 1114, 1259, 6062, 2]
+// Dependencies: [5, 2187, 1071, 8354, 15607, 5755, 1114, 1259, 6077, 2]
 // Exports: openSubscriptionSettingsFromDeepLink
 
-// Module 15569 (subscriptionSettingsDeepLink)
+// Module 15606 (subscriptionSettingsDeepLink)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import actions_BillingActionCreators from "actions/BillingActionCreators" /* 6062 */;
-import openUserSettings from "openUserSettings" /* 8346 */;
+import actions_BillingActionCreators from "actions/BillingActionCreators" /* 6077 */;
+import openUserSettings from "openUserSettings" /* 8354 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SubscriptionStore from "SubscriptionStore" /* 2186 */;
+import SubscriptionStore from "SubscriptionStore" /* 2187 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -80,7 +80,7 @@ let obj = function _openSubscriptionSettingsFromDeepLink() {
         let obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -114,7 +114,7 @@ let obj = function _openSubscriptionSettingsFromDeepLink() {
           closure_130_11();
           closure_130_8();
           c5 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         } else if (arg0 === 1) {
           c5 = 3;
           throw value;
@@ -142,7 +142,7 @@ let obj = function _openSubscriptionSettingsFromDeepLink() {
             showSubscriptionPicker();
           }
           c5 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
         const tmp28 = hasGuild;
         if (tmp28) {

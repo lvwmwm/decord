@@ -1,18 +1,18 @@
-// Module ID: 12506
-// Function ID: 12507
+// Module ID: 12517
+// Function ID: 12518
 // Name: GameOrganizationJoinOutcomeChecklist
-// Dependencies: [19, 17, 21, 5310, 575, 12501, 7753, 6049, 7044, 5830, 5831, 2]
+// Dependencies: [19, 17, 21, 5315, 575, 12512, 7768, 6064, 7059, 5845, 5846, 2]
 // Exports: default
 
-// Module 12506 (GameOrganizationJoinOutcomeChecklist)
+// Module 12517 (GameOrganizationJoinOutcomeChecklist)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Stack_Stack from "Stack/Stack" /* 5830 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import useGameOrganizationJoinOutcome from "useGameOrganizationJoinOutcome" /* 12501 */;
+import Stack_Stack from "Stack/Stack" /* 5845 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import useGameOrganizationJoinOutcome from "useGameOrganizationJoinOutcome" /* 12512 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let importDefault, subtitle;
@@ -25,15 +25,15 @@ function RowIcon(status) {
   status = status.status;
   if (useGameOrganizationJoinOutcome.GameOrganizationJoinOutcomeRowStatus.SUCCESS === status) {
     const obj2 = { size: "refresh_sm", color: nativeDefault.colors.ICON_FEEDBACK_POSITIVE };
-    const CircleCheckIcon = tmp(7753).CircleCheckIcon;
+    const CircleCheckIcon = tmp(7768).CircleCheckIcon;
     return React3(CircleCheckIcon, obj2);
   } else if (useGameOrganizationJoinOutcome.GameOrganizationJoinOutcomeRowStatus.PENDING === status) {
     const obj3 = { size: "refresh_sm", color: nativeDefault.colors.ICON_FEEDBACK_WARNING };
-    const ClockIcon = tmp(6049).ClockIcon;
+    const ClockIcon = tmp(6064).ClockIcon;
     return React3(ClockIcon, obj3);
   } else if (useGameOrganizationJoinOutcome.GameOrganizationJoinOutcomeRowStatus.ERROR === status) {
     const obj = { size: "refresh_sm", color: nativeDefault.colors.ICON_FEEDBACK_CRITICAL };
-    const CircleErrorIcon = tmp(7044).CircleErrorIcon;
+    const CircleErrorIcon = tmp(7059).CircleErrorIcon;
     return React3(CircleErrorIcon, obj);
   }
 }
@@ -90,6 +90,6 @@ export default function GameOrganizationJoinOutcomeChecklist(rows) {
       return hasOwnProperty(Stack, obj, key);
     })
   };
-  let Stack = rows(5830).Stack;
+  let Stack = rows(5845).Stack;
   return closure_4(Stack, obj);
 };

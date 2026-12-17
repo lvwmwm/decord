@@ -1,16 +1,16 @@
-// Module ID: 11791
-// Function ID: 11792
+// Module ID: 11801
+// Function ID: 11802
 // Name: useChannelSafeAreaHeightSharedValue
-// Dependencies: [19, 1635, 5822, 575, 11792, 11800, 11802, 5898, 11803, 1660, 11804, 11799, 5842, 11805, 1633, 2]
+// Dependencies: [19, 1636, 5837, 575, 11802, 11810, 11812, 5914, 11813, 1661, 11814, 11809, 5857, 11815, 1634, 2]
 // Exports: default, useChannelSafeAreaRestingHeight
 
-// Module 11791 (useChannelSafeAreaHeightSharedValue)
+// Module 11801 (useChannelSafeAreaHeightSharedValue)
 import nativeDefault from "native" /* 575 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;
-import useToken from "useToken" /* 5822 */;
-import spring_spring from "spring/spring" /* 5842 */;
-import VoicePanelDockLayout from "VoicePanelDockLayout" /* 11792 */;
-import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 11805 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
+import useToken from "useToken" /* 5837 */;
+import spring_spring from "spring/spring" /* 5857 */;
+import VoicePanelDockLayout from "VoicePanelDockLayout" /* 11802 */;
+import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 11815 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

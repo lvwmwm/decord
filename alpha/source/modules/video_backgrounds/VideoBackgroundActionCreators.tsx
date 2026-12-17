@@ -1,18 +1,18 @@
-// Module ID: 5686
-// Function ID: 5687
+// Module ID: 5702
+// Function ID: 5703
 // Name: VideoBackgroundActionCreators
-// Dependencies: [5, 2138, 1390, 1071, 1288, 572, 5687, 5688, 5689, 5699, 2]
+// Dependencies: [5, 2139, 1391, 1071, 1288, 572, 5703, 5704, 5705, 5714, 2]
 // Exports: applyMediaFilterSettings, deleteVideoFilterAsset, errorApplyingMediaFilterSettings, fetchVideoFilterAssets, startApplyMediaFilterSettings, uploadVideoFilterAsset
 
-// Module 5686 (VideoBackgroundActionCreators)
+// Module 5702 (VideoBackgroundActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import VideoBackgroundUtils from "VideoBackgroundUtils" /* 5689 */;
-import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 5699 */;
+import VideoBackgroundUtils from "VideoBackgroundUtils" /* 5705 */;
+import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 5714 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import MediaEngineStore from "MediaEngineStore" /* 2138 */;
-import UserStore from "UserStore" /* 1390 */;
+import MediaEngineStore from "MediaEngineStore" /* 2139 */;
+import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
 
 let asset, c5, closure_1, closure_3, closure_4, closure_5, id, videoBackground;
@@ -30,7 +30,7 @@ let obj = function _fetchVideoFilterAssets() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -112,7 +112,7 @@ obj = function _uploadVideoFilterAsset() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -194,7 +194,7 @@ obj = function _deleteVideoFilterAsset() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -235,7 +235,7 @@ obj = function _deleteVideoFilterAsset() {
             obj = closure_130_1(closure_130_2[5]);
             obj.dispatch(obj9);
             c4 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp19) {
           c4 = 3;
@@ -263,7 +263,7 @@ obj = function _saveLastUsedBackgroundOption() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -311,7 +311,7 @@ obj = function _saveLastUsedBackgroundOption() {
             obj.dispatch(obj11);
           }
           c4 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         } catch (tmp16) {
           c4 = 3;
           throw tmp16;

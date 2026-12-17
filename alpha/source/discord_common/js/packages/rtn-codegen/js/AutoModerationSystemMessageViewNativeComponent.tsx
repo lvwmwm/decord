@@ -1,9 +1,9 @@
-// Module ID: 10140
-// Function ID: 10141
+// Module ID: 10150
+// Function ID: 10151
 // Name: AutoModerationSystemMessageViewNativeComponent
 // Dependencies: [17, 65, 2]
 
-// Module 10140 (AutoModerationSystemMessageViewNativeComponent)
+// Module 10150 (AutoModerationSystemMessageViewNativeComponent)
 import react_native from "react-native" /* 17 */;
 import module_65 from "module_65" /* 65 */;
 import size from "module_2" /* 2 */;

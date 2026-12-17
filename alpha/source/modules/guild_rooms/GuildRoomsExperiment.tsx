@@ -1,12 +1,12 @@
-// Module ID: 12184
-// Function ID: 12185
+// Module ID: 12195
+// Function ID: 12196
 // Name: GuildRoomsExperiment
-// Dependencies: [5223, 5727, 504, 2]
+// Dependencies: [5228, 5742, 504, 2]
 // Exports: getGuildRoomsConfig, useGuildRoomsExperiment
 
-// Module 12184 (GuildRoomsExperiment)
-import GuildMemberStore from "GuildMemberStore" /* 5223 */;
-import createExperiment from "module_5727" /* 5727 */;
+// Module 12195 (GuildRoomsExperiment)
+import GuildMemberStore from "GuildMemberStore" /* 5228 */;
+import createExperiment from "module_5742" /* 5742 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

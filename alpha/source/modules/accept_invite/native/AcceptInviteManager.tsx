@@ -1,25 +1,25 @@
-// Module ID: 20455
-// Function ID: 20456
+// Module ID: 20484
+// Function ID: 20485
 // Name: AcceptInviteManager
-// Dependencies: [502, 5162, 5223, 5174, 5929, 5242, 9910, 1071, 5940, 1100, 5740, 5878, 20456, 2126, 7690, 20457, 9597, 2]
+// Dependencies: [502, 5167, 5228, 5179, 5945, 5247, 9920, 1071, 5956, 1100, 5755, 5894, 20485, 2127, 7705, 20486, 9607, 2]
 
-// Module 20455 (AcceptInviteManager)
+// Module 20484 (AcceptInviteManager)
 import router_utils from "router_utils" /* 1100 */;
-import asyncRequire from "asyncRequire" /* 2126 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
-import InviteTypeUtils from "InviteTypeUtils" /* 5940 */;
-import DisplayedInviteActionCreators from "DisplayedInviteActionCreators" /* 9597 */;
-import AcceptInviteConstants from "AcceptInviteConstants" /* 9910 */;
-import FriendInviteUtils from "FriendInviteUtils" /* 20457 */;
+import asyncRequire from "asyncRequire" /* 2127 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5894 */;
+import InviteTypeUtils from "InviteTypeUtils" /* 5956 */;
+import DisplayedInviteActionCreators from "DisplayedInviteActionCreators" /* 9607 */;
+import AcceptInviteConstants from "AcceptInviteConstants" /* 9920 */;
+import FriendInviteUtils from "FriendInviteUtils" /* 20486 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import GuildMemberStore from "GuildMemberStore" /* 5223 */;
-import GuildStore from "GuildStore" /* 5174 */;
-import InviteStore from "InviteStore" /* 5929 */;
-import PermissionStore from "PermissionStore" /* 5242 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import GuildMemberStore from "GuildMemberStore" /* 5228 */;
+import GuildStore from "GuildStore" /* 5179 */;
+import InviteStore from "InviteStore" /* 5945 */;
+import PermissionStore from "PermissionStore" /* 5247 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7705 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -92,7 +92,7 @@ class AcceptInviteManager extends AutomaticLifecycleManager {
                 }
                 const obj3 = { location: str };
                 acceptFriendInvite(invite, obj3);
-                const tmp32Result = tmp32(9597);
+                const tmp32Result = tmp32(9607);
                 tmp32Result.clearDisplayedInvite();
                 flag = false;
               }
@@ -158,7 +158,7 @@ class AcceptInviteManager extends AutomaticLifecycleManager {
             obj.hideActionSheet();
             const obj5 = { code: tmp, isRegistration: _isRegistration, deeplinkAttemptId, inviteInstanceId };
             const obj2 = ModalActionCreatorsDefault;
-            obj2.pushLazy(asyncRequire(20456, dependencyMap.paths), obj5, ACCEPT_INVITE_MODAL_KEY);
+            obj2.pushLazy(asyncRequire(20485, dependencyMap.paths), obj5, ACCEPT_INVITE_MODAL_KEY);
             flag = false;
           }
         }

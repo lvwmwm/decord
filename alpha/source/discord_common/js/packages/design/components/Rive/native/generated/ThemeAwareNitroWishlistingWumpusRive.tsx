@@ -1,13 +1,13 @@
-// Module ID: 5466
-// Function ID: 5467
+// Module ID: 5471
+// Function ID: 5472
 // Name: ThemeAwareNitroWishlistingWumpusRive
-// Dependencies: [109, 19, 21, 5378, 5467, 5431, 2]
+// Dependencies: [109, 19, 21, 5383, 5472, 5436, 2]
 // Exports: ThemeAwareNitroWishlistingWumpusRive
 
-// Module 5466 (ThemeAwareNitroWishlistingWumpusRive)
+// Module 5471 (ThemeAwareNitroWishlistingWumpusRive)
 import Fragment from "Fragment" /* 21 */;
-import BaseRive2 from "BaseRive" /* 5378 */;
-import RiveErrorBoundary2 from "RiveErrorBoundary" /* 5431 */;
+import BaseRive2 from "BaseRive" /* 5383 */;
+import RiveErrorBoundary2 from "RiveErrorBoundary" /* 5436 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

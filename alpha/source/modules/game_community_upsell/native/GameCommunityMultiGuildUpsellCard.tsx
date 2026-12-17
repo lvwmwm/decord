@@ -1,27 +1,27 @@
-// Module ID: 18689
-// Function ID: 18690
+// Module ID: 18729
+// Function ID: 18730
 // Name: GameCommunityMultiGuildUpsellCard
-// Dependencies: [5, 32, 19, 17, 5311, 5243, 5174, 1071, 21, 5310, 575, 504, 1417, 1451, 1501, 9090, 9089, 6705, 6709, 1114, 8918, 6027, 9473, 1189, 5831, 5845, 10131, 8178, 7985, 2]
+// Dependencies: [5, 32, 19, 17, 5316, 5248, 5179, 1071, 21, 5315, 575, 504, 1418, 1452, 1502, 9100, 9099, 6720, 6724, 1114, 8928, 6042, 9483, 1189, 5846, 5860, 10141, 8186, 8001, 2]
 // Exports: default
 
-// Module 18689 (GameCommunityMultiGuildUpsellCard)
+// Module 18729 (GameCommunityMultiGuildUpsellCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1114 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
-import ImageLoaderUtils from "ImageLoaderUtils" /* 1451 */;
-import MoreHorizontalIcon from "MoreHorizontalIcon" /* 7985 */;
-import IconButton2 from "IconButton" /* 8178 */;
-import transitionToGuild from "transitionToGuild" /* 9090 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
+import ImageLoaderUtils from "ImageLoaderUtils" /* 1452 */;
+import MoreHorizontalIcon from "MoreHorizontalIcon" /* 8001 */;
+import IconButton2 from "IconButton" /* 8186 */;
+import transitionToGuild from "transitionToGuild" /* 9100 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5311 */;
-import LurkingStore from "LurkingStore" /* 5243 */;
-import GuildStore from "GuildStore" /* 5174 */;
+import AccessibilityStore from "AccessibilityStore" /* 5316 */;
+import LurkingStore from "LurkingStore" /* 5248 */;
+import GuildStore from "GuildStore" /* 5179 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size_mod from "module_2" /* 2 */;
 
 let c4, c5;
@@ -191,7 +191,7 @@ export default function GameCommunityMultiGuildUpsellCard(guild) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -262,7 +262,7 @@ export default function GameCommunityMultiGuildUpsellCard(guild) {
           closure_129_4(false);
         }
         c5 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       } catch (tmp37) {
         onDismiss = tmp37;
         if (0 === c3) {

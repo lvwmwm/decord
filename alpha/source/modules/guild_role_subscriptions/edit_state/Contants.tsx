@@ -1,11 +1,11 @@
-// Module ID: 17502
-// Function ID: 17503
+// Module ID: 17538
+// Function ID: 17539
 // Name: Contants
-// Dependencies: [1071, 5219, 2]
+// Dependencies: [1071, 5224, 2]
 
-// Module 17502 (Contants)
+// Module 17538 (Contants)
 import Constants from "Constants" /* 1071 */;
-import GuildRoleRecordUtils from "GuildRoleRecordUtils" /* 5219 */;
+import GuildRoleRecordUtils from "GuildRoleRecordUtils" /* 5224 */;
 import size from "module_2" /* 2 */;
 
 const Permissions = Constants.Permissions;

@@ -1,15 +1,15 @@
-// Module ID: 20555
-// Function ID: 20556
+// Module ID: 20584
+// Function ID: 20585
 // Name: GuildVerificationManager
-// Dependencies: [1071, 15244, 1408, 8074, 15245, 7690, 2]
+// Dependencies: [1071, 15285, 1409, 8090, 15286, 7705, 2]
 
-// Module 20555 (GuildVerificationManager)
+// Module 20584 (GuildVerificationManager)
 import Constants from "Constants" /* 1071 */;
-import FlagUtils from "FlagUtils" /* 1408 */;
-import GuildInviteFlags from "GuildInviteFlags" /* 8074 */;
-import HubUtilsDefault from "HubUtils" /* 15244 */;
-import GuildVerificationUtils from "GuildVerificationUtils" /* 15245 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
+import FlagUtils from "FlagUtils" /* 1409 */;
+import GuildInviteFlags from "GuildInviteFlags" /* 8090 */;
+import HubUtilsDefault from "HubUtils" /* 15285 */;
+import GuildVerificationUtils from "GuildVerificationUtils" /* 15286 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7705 */;
 import size from "module_2" /* 2 */;
 
 function handleInviteData(invite) {
@@ -37,7 +37,7 @@ function handleInviteData(invite) {
     let hasFlagResult = obj.hasFlag(num, GuildInviteFlags.GuildInviteFlags.IS_GUEST_INVITE);
     if (!hasFlagResult) {
       const tmp3Result = FlagUtils;
-      hasFlagResult = tmp3Result.hasFlag(num, tmp3(8074).GuildInviteFlags.IS_APPLICATION_BYPASS);
+      hasFlagResult = tmp3Result.hasFlag(num, tmp3(8090).GuildInviteFlags.IS_APPLICATION_BYPASS);
     }
     new_member = !hasFlagResult;
   }

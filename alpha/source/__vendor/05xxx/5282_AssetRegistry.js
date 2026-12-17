@@ -7,4 +7,4 @@
 import AssetRegistry from "AssetRegistry" /* 1120 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/burst_reactions", scales: [1], hash: "18765fb42582cd311c735ca3fd0b33f6", name: "BurstReaction_Anime_v01_Lottie", type: "lottiejson" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/burst_reactions", scales: [1], hash: "9563585026c6a85ddaa1d8f0a90df83c", name: "BurstReaction_PowerUp_v05", type: "lottiejson" });

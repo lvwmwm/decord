@@ -1,19 +1,19 @@
-// Module ID: 7038
-// Function ID: 7039
+// Module ID: 7053
+// Function ID: 7054
 // Name: ConfirmEmailCode
-// Dependencies: [5, 32, 19, 17, 1390, 6954, 21, 5310, 575, 504, 5985, 5831, 1114, 7039, 7393, 6022, 5845, 2]
+// Dependencies: [5, 32, 19, 17, 1391, 6969, 21, 5315, 575, 504, 6000, 5846, 1114, 7054, 7408, 6037, 5860, 2]
 // Exports: default
 
-// Module 7038 (ConfirmEmailCode)
+// Module 7053 (ConfirmEmailCode)
 import nativeDefault from "native" /* 575 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UserStore from "UserStore" /* 1390 */;
-import ChangeEmailStore from "ChangeEmailStore" /* 6954 */;
+import UserStore from "UserStore" /* 1391 */;
+import ChangeEmailStore from "ChangeEmailStore" /* 6969 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let _undefined, c4;
@@ -87,7 +87,7 @@ export default function ConfirmEmailCode(onFormSubmit) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -148,7 +148,7 @@ export default function ConfirmEmailCode(onFormSubmit) {
           c3 = 0;
           closure_129_5(false);
           _undefined = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp39) {
         onResend = tmp39;
@@ -197,7 +197,7 @@ export default function ConfirmEmailCode(onFormSubmit) {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             }
           } else {
             let c3;
@@ -251,7 +251,7 @@ export default function ConfirmEmailCode(onFormSubmit) {
                   c3 = 0;
                 }
                 c5 = 3;
-                return { value: "IconComponent", done: "IconComponent" };
+                return { value: "JSON", done: null };
               }
             } catch (tmp29) {
               onResend = tmp29;

@@ -1,15 +1,15 @@
-// Module ID: 15807
-// Function ID: 15808
+// Module ID: 15845
+// Function ID: 15846
 // Name: useHasXboxMonthlyOrbsPerk
-// Dependencies: [1390, 1392, 2181, 1396, 1403, 504, 2]
+// Dependencies: [1391, 1393, 2182, 1397, 1404, 504, 2]
 // Exports: hasCrepeMonthlyOrbsPerk, useHasXboxMonthlyOrbsPerk
 
-// Module 15807 (useHasXboxMonthlyOrbsPerk)
+// Module 15845 (useHasXboxMonthlyOrbsPerk)
 import get_initialized from "get initialized" /* 504 */;
-import PremiumConstants from "PremiumConstants" /* 1392 */;
-import PerksStateUtils from "PerksStateUtils" /* 1396 */;
-import PremiumUtils from "PremiumUtils" /* 2181 */;
-import UserStore from "UserStore" /* 1390 */;
+import PremiumConstants from "PremiumConstants" /* 1393 */;
+import PerksStateUtils from "PerksStateUtils" /* 1397 */;
+import PremiumUtils from "PremiumUtils" /* 2182 */;
+import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
 
 const PremiumUtilsDefault = PremiumUtils;
@@ -33,8 +33,8 @@ export function hasCrepeMonthlyOrbsPerk(currentUser) {
     if (currentUser != null) {
       perks = currentUser.perks;
     }
-    const perkSource = getPerkSource(perks, tmp4(1403).Perk.MONTHLY_ORBS);
-    const hasItem = null != perkSource && perkSource.includes(tmp4(1403).PerkSource.SOURCE_THIRDPARTY_CROISSANT);
+    const perkSource = getPerkSource(perks, tmp4(1404).Perk.MONTHLY_ORBS);
+    const hasItem = null != perkSource && perkSource.includes(tmp4(1404).PerkSource.SOURCE_THIRDPARTY_CROISSANT);
     return hasItem;
   }
   return false;
@@ -61,8 +61,8 @@ export function useHasXboxMonthlyOrbsPerk() {
       if (stateFromStores != null) {
         perks = stateFromStores.perks;
       }
-      const perkSource = getPerkSource(perks, tmp(1403).Perk.MONTHLY_ORBS);
-      const hasItem = null != perkSource && perkSource.includes(tmp(1403).PerkSource.SOURCE_THIRDPARTY_CROISSANT);
+      const perkSource = getPerkSource(perks, tmp(1404).Perk.MONTHLY_ORBS);
+      const hasItem = null != perkSource && perkSource.includes(tmp(1404).PerkSource.SOURCE_THIRDPARTY_CROISSANT);
       flag2 = hasItem;
     } else {
       flag2 = false;

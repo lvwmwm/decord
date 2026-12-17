@@ -1,25 +1,25 @@
-// Module ID: 18981
-// Function ID: 18982
+// Module ID: 19019
+// Function ID: 19020
 // Name: SoundboardSoundPickerCategories
-// Dependencies: [19, 17, 1390, 1071, 21, 8918, 5310, 575, 6817, 6778, 1114, 11309, 6049, 18979, 9530, 6936, 1189, 6890, 8901, 7094, 504, 2181, 10174, 1635, 5903, 10855, 7697, 2]
+// Dependencies: [19, 17, 1391, 1071, 21, 8928, 5315, 575, 6832, 6793, 1114, 11319, 6064, 19017, 9540, 6951, 1189, 6905, 8911, 7109, 504, 2182, 10184, 1636, 5919, 10866, 7712, 2]
 
-// Module 18981 (SoundboardSoundPickerCategories)
+// Module 19019 (SoundboardSoundPickerCategories)
 import nativeDefault from "native" /* 575 */;
-import GuildIconDefault from "GuildIcon" /* 6778 */;
-import SoundboardTypes from "SoundboardTypes" /* 6817 */;
-import LockIcon from "LockIcon" /* 6890 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7094 */;
-import IndicatorDot from "IndicatorDot" /* 8901 */;
-import ClipView from "ClipView" /* 8918 */;
-import PremiumFeatureUpsellUtils from "PremiumFeatureUpsellUtils" /* 10174 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11309 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 18979 */;
+import GuildIconDefault from "GuildIcon" /* 6793 */;
+import SoundboardTypes from "SoundboardTypes" /* 6832 */;
+import LockIcon from "LockIcon" /* 6905 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7109 */;
+import IndicatorDot from "IndicatorDot" /* 8911 */;
+import ClipView from "ClipView" /* 8928 */;
+import PremiumFeatureUpsellUtils from "PremiumFeatureUpsellUtils" /* 10184 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11319 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 19017 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UserStore from "UserStore" /* 1390 */;
+import UserStore from "UserStore" /* 1391 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size_mod from "module_2" /* 2 */;
 
 let nativeEvent;
@@ -74,7 +74,7 @@ function SoundCategoryItem(style) {
     const tmp15 = importDefault;
     if (flag) {
       const obj3 = { style: tmp.guildItem, cutouts: items, children: tmp16 };
-      tmp18Result = tmp14(tmp15(8918), obj3);
+      tmp18Result = tmp14(tmp15(8928), obj3);
       tmp5 = null;
       tmp6 = null;
       stringResult = name;
@@ -89,7 +89,7 @@ function SoundCategoryItem(style) {
     const intl4 = tmp2(1114).intl;
     stringResult = intl4.string(tmp2(1114).t["+cGVV6"]);
     const obj4 = { style: tmp.keyboardItem };
-    tmp6 = React4(tmp2(6049).ClockIcon, obj4);
+    tmp6 = React4(tmp2(6064).ClockIcon, obj4);
     tmp5 = null;
     tmp18Result = null;
   } else if (SoundboardTypes.SoundboardSoundGridSectionType.DEFAULTS === type) {
@@ -109,7 +109,7 @@ function SoundCategoryItem(style) {
     const obj = { guildName: category.categoryInfo.guild.name };
     stringResult = intl.formatToPlainString(tmp2(1114).t.GXs41w, obj);
     const obj5 = { style: tmp.keyboardItem };
-    tmp6 = React4(tmp2(9530).TrophyIcon, obj5);
+    tmp6 = React4(tmp2(9540).TrophyIcon, obj5);
     tmp5 = null;
     tmp18Result = null;
   } else {
@@ -130,7 +130,7 @@ function SoundCategoryItem(style) {
     children: tmp21(View, obj7)
   };
   combined = stringResult;
-  const PressableOpacity = tmp2(6936).PressableOpacity;
+  const PressableOpacity = tmp2(6951).PressableOpacity;
   if (flag) {
     const intl6 = tmp2(1114).intl;
     const _HermesInternal = HermesInternal;

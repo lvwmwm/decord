@@ -1,22 +1,22 @@
-// Module ID: 19313
-// Function ID: 19314
+// Module ID: 19348
+// Function ID: 19349
 // Name: ConjureSecretKeyRow
-// Dependencies: [19, 17, 21, 5310, 575, 19312, 7753, 5831, 1114, 4451, 5845, 7040, 9304, 2]
+// Dependencies: [19, 17, 21, 5315, 575, 19347, 7768, 5846, 1114, 4454, 5860, 7055, 9314, 2]
 // Exports: default
 
-// Module 19313 (ConjureSecretKeyRow)
+// Module 19348 (ConjureSecretKeyRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
-import _modDef4451 from "module_4451" /* 4451 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import components_Button_Button from "components/Button/Button" /* 5845 */;
-import TextInput_TextInput from "TextInput/TextInput" /* 7040 */;
-import CircleCheckIcon2 from "CircleCheckIcon" /* 7753 */;
-import ConjureNativeFieldHeadingDefault from "ConjureNativeFieldHeading" /* 19312 */;
+import _modDef4454 from "module_4454" /* 4454 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import components_Button_Button from "components/Button/Button" /* 5860 */;
+import TextInput_TextInput from "TextInput/TextInput" /* 7055 */;
+import CircleCheckIcon2 from "CircleCheckIcon" /* 7768 */;
+import ConjureNativeFieldHeadingDefault from "ConjureNativeFieldHeading" /* 19347 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -27,7 +27,7 @@ let obj4;
 let obj5;
 let rect;
 let tmp11;
-const GlobeEarthIcon2 = tmp11(9304);
+const GlobeEarthIcon2 = tmp11(9314);
 const View = react_native.View;
 ({ jsx: closure_4, jsxs: hasOwnProperty } = Fragment);
 let createStyles = createStyles_mod;
@@ -84,7 +84,7 @@ export default function ConjureSecretKeyRow(onReplace) {
     const obj4 = { size: "xs", color: nativeDefault.colors.ICON_FEEDBACK_POSITIVE };
     const CircleCheckIcon = CircleCheckIcon2.CircleCheckIcon;
     items = [React3(CircleCheckIcon, obj4), ];
-    const obj5 = { variant: "body-xs/semibold", color: "text-feedback-positive", children: intl.string(_modDef4451["6KzZZY"]) };
+    const obj5 = { variant: "body-xs/semibold", color: "text-feedback-positive", children: intl.string(_modDef4454["6KzZZY"]) };
     const Text = Text_Text.Text;
     intl = intl5.intl;
     items[1] = React3(Text, obj5);
@@ -97,7 +97,7 @@ export default function ConjureSecretKeyRow(onReplace) {
       if ("" === value) {
         obj6 = { style: tmp.stored, children: items2 };
         items2 = [React3(Text_Text.Text, { variant: "body-sm/normal", color: "text-muted", accessible: false, importantForAccessibility: "no", children: "\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022" }), ];
-        const obj7 = { variant: "secondary", size: "sm", text: intl3.string(_modDef4451.du47JY), accessibilityLabel: intl4.formatToPlainString(_modDef4451.hqR5SF, obj8), disabled, onPress: onReplace };
+        const obj7 = { variant: "secondary", size: "sm", text: intl3.string(_modDef4454.du47JY), accessibilityLabel: intl4.formatToPlainString(_modDef4454.hqR5SF, obj8), disabled, onPress: onReplace };
         const Button = components_Button_Button.Button;
         intl3 = intl5.intl;
         intl4 = intl5.intl;
@@ -118,7 +118,7 @@ export default function ConjureSecretKeyRow(onReplace) {
           const intl2 = intl5.intl;
           formatToPlainString = intl2.formatToPlainString;
           obj12 = { hosts: hosts.join(", ") };
-          Ww9HFO = tmp5(4451).Ww9HFO;
+          Ww9HFO = tmp5(4454).Ww9HFO;
           items3[1] = React3(Text2, obj11);
           tmp2Result2 = tmp2(tmp3, obj9);
         }

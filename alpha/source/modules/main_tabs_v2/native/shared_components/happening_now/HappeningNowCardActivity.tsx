@@ -1,33 +1,34 @@
-// Module ID: 18482
-// Function ID: 18483
+// Module ID: 18521
+// Function ID: 18522
 // Name: HappeningNowCardActivity
-// Dependencies: [19, 17, 5166, 1390, 17576, 1071, 1082, 21, 18483, 18484, 5310, 575, 7737, 504, 7743, 5693, 1259, 12435, 2126, 5882, 18478, 5926, 18485, 17577, 18479, 1189, 18488, 10726, 18489, 10722, 15834, 9514, 6892, 7996, 1114, 5307, 1382, 14660, 6027, 18480, 18491, 14663, 7869, 18493, 8969, 2]
+// Dependencies: [19, 17, 5171, 1391, 17612, 1071, 1082, 21, 18522, 18523, 5315, 575, 7752, 504, 7758, 5708, 1259, 12446, 2127, 5898, 18517, 5942, 18524, 17613, 18518, 1189, 18527, 10736, 18528, 10732, 15872, 9524, 6907, 8012, 1114, 5312, 1382, 14699, 6042, 14695, 18519, 18530, 14702, 7884, 18532, 8979, 2]
 
-// Module 18482 (HappeningNowCardActivity)
+// Module 18521 (HappeningNowCardActivity)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
 import native from "native" /* 1189 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import asyncRequire from "asyncRequire" /* 2126 */;
-import ActivityTypes from "ActivityTypes" /* 5693 */;
-import FastImageDefault from "FastImage" /* 6027 */;
-import isListeningOnSpotifyDefault from "isListeningOnSpotify" /* 10726 */;
-import StreamPreviewDefault from "StreamPreview" /* 14660 */;
-import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 14663 */;
-import isOnXboxDefault from "isOnXbox" /* 15834 */;
-import useLiveStageData from "useLiveStageData" /* 18480 */;
-import AssetRegistryDefault from "AssetRegistry" /* 18483 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 18484 */;
-import HappeningNowAvatarStack2 from "HappeningNowAvatarStack" /* 18491 */;
+import asyncRequire from "asyncRequire" /* 2127 */;
+import ActivityTypes from "ActivityTypes" /* 5708 */;
+import FastImageDefault from "FastImage" /* 6042 */;
+import isListeningOnSpotifyDefault from "isListeningOnSpotify" /* 10736 */;
+import ExperimentalJoinStreamAbstractUI from "ExperimentalJoinStreamAbstractUI" /* 14695 */;
+import StreamPreviewDefault from "StreamPreview" /* 14699 */;
+import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 14702 */;
+import isOnXboxDefault from "isOnXbox" /* 15872 */;
+import useLiveStageData from "useLiveStageData" /* 18519 */;
+import AssetRegistryDefault from "AssetRegistry" /* 18522 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 18523 */;
+import HappeningNowAvatarStack2 from "HappeningNowAvatarStack" /* 18530 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import StageInstanceStore from "StageInstanceStore" /* 5166 */;
-import UserStore from "UserStore" /* 1390 */;
-import HappeningNowConstants from "HappeningNowConstants" /* 17576 */;
+import StageInstanceStore from "StageInstanceStore" /* 5171 */;
+import UserStore from "UserStore" /* 1391 */;
+import HappeningNowConstants from "HappeningNowConstants" /* 17612 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -36,11 +37,12 @@ let _require, dependencyMap, importDefault;
 let HAPPENING_NOW_CONTENT_HEIGHT;
 let HAPPENING_NOW_STAGE_PREVIEW_HEIGHT;
 let PixelRatio;
-let c10;
+let c9;
 let closure_12;
 let closure_4;
+let hasOwnProperty;
+let map1;
 let metroImportAll;
-let metroImportDefault;
 let obj2;
 let obj3;
 let obj4;
@@ -48,7 +50,7 @@ let obj5;
 let size;
 let tmp;
 let unpackModuleId;
-const ColorUtils = tmp(5307);
+const ColorUtils = tmp(5312);
 function IconOrPreview(arg0) {
   let activity;
   let b;
@@ -70,7 +72,7 @@ function IconOrPreview(arg0) {
   ({ userId, activity, stream, game } = arg0);
   importDefault = undefined;
   dependencyMap = undefined;
-  let tmp = closure_15();
+  let tmp = closure_16();
   _require = tmp;
   let guildId;
   const tmp4 = useFetchStreamPreviewDefault;
@@ -112,13 +114,13 @@ function IconOrPreview(arg0) {
     if (activity != null) {
       large_image1 = activity.assets.large_image;
     }
-    items = [closure_13, closure_13];
+    items = [closure_14, closure_14];
     assetImage = getAssetImage(application_id, large_image1, items);
   }
   if (null == assetImage) {
     let iconURL;
     if (game != null) {
-      iconURL = game.getIconURL(closure_13);
+      iconURL = game.getIconURL(closure_14);
     }
     assetImage = iconURL;
   }
@@ -144,7 +146,7 @@ function IconOrPreview(arg0) {
     if (activity != null) {
       small_image1 = activity.assets.small_image;
     }
-    let items1 = [closure_13, closure_13];
+    let items1 = [closure_14, closure_14];
     assetImage = getAssetImage2(application_id1, small_image1, items1);
   }
   if (null == assetImage) {
@@ -157,7 +159,7 @@ function IconOrPreview(arg0) {
       const substr = userId.slice(-1);
       tmp2Result = items[substr.charCodeAt(substr, 0) % items.length];
     } else {
-      tmp2Result = tmp2(18493);
+      tmp2Result = tmp2(18532);
     }
     assetImage = tmp2Result;
   }
@@ -193,13 +195,13 @@ function IconOrPreview(arg0) {
   }, items2);
   const items3 = [hexWithOpacityResult, tmp.cardImageAssetBackground];
   if (null != stream) {
-    let obj = { style: memo, children: closure_10(tmp2Result3, obj6) };
-    obj6 = { stream, children: closure_10(require("native").LiveTag, obj7), style: tmp.cardImageStreamPreview, ctaText: intl5.string(require("intl").t["7Xq/nV"]), disabled: true };
+    let obj = { style: memo, children: closure_11(tmp2Result3, obj6) };
+    obj6 = { stream, children: closure_11(require("native").LiveTag, obj7), style: tmp.cardImageStreamPreview, renderFallback: renderStreamPreviewFallback, ctaText: intl5.string(require("intl").t["7Xq/nV"]), disabled: true };
     obj7 = { style: null, textStyle: null, allowFontScaling: false };
     ({ cardImageStreamLive: obj11.style, stageStreamLiveText: obj11.textStyle } = tmp);
     tmp2Result3 = StreamPreviewDefault;
     intl5 = tmp29(1114).intl;
-    return closure_10(closure_4, obj);
+    return closure_11(closure_5, obj);
   } else {
     let stringResult;
     if (isListeningOnSpotifyDefault(activity)) {
@@ -227,12 +229,23 @@ function IconOrPreview(arg0) {
         }
       }
     }
-    const obj8 = { style: memo, accessibilityLabel: stringResult, children: closure_10(closure_4, obj9) };
-    obj9 = { style: tmp35, children: closure_10(tmp2Result4, obj10) };
+    const obj8 = { style: memo, accessibilityLabel: stringResult, children: closure_11(closure_5, obj9) };
+    obj9 = { style: tmp35, children: closure_11(tmp2Result4, obj10) };
     obj10 = { style: tmp.cardImageAsset, source: memoizedImageSourceResult };
     tmp2Result4 = FastImageDefault;
-    return closure_10(closure_4, obj8);
+    return closure_11(closure_5, obj8);
   }
+}
+function JoinStreamIllustration() {
+  const obj = { style: absoluteFill.absoluteFill, children: unpackModuleId(ExperimentalJoinStreamAbstractUI.ExperimentalJoinStreamAbstractUI, { width: "100%", height: "100%", resizeMode: "cover" }) };
+  return unpackModuleId(hasOwnProperty, obj);
+}
+function renderStreamPreviewFallback(arg0) {
+  let tmp = null;
+  if (!arg0) {
+    tmp = unpackModuleId(JoinStreamIllustration, {});
+  }
+  return tmp;
 }
 function StageStreamAvatars(stage) {
   let HappeningNowAvatarStack;
@@ -241,22 +254,22 @@ function StageStreamAvatars(stage) {
   let obj3;
   stage = stage.stage;
   const user = stage.user;
-  const tmp2 = closure_15();
+  const tmp2 = closure_16();
   const obj = useLiveStageData;
   const liveStageData = obj.useLiveStageData(stage);
   ({ audienceCount, audienceFriends } = liveStageData);
-  const obj2 = { style: tmp2.avatarStackContainer, children: authStore(HappeningNowAvatarStack, obj3) };
+  const obj2 = { style: tmp2.avatarStackContainer, children: unpackModuleId(HappeningNowAvatarStack, obj3) };
   obj3 = { users: items, guildId: stage.guild_id, userCount: audienceCount + 1, isStage: true, avatarSize: native.AvatarSizes.SIZE_16 };
   items = [user];
   HappeningNowAvatarStack = HappeningNowAvatarStack2.HappeningNowAvatarStack;
   HermesBuiltin.arraySpread(items, audienceFriends, 1);
-  return authStore(React3, obj2);
+  return unpackModuleId(hasOwnProperty, obj2);
 }
-({ PixelRatio, View: closure_4 } = react_native);
-({ HAPPENING_NOW_CONTENT_HEIGHT, HappeningNowCardTrackingType: metroImportDefault, STATUS_CUTOUT_SMALL: metroImportAll, HAPPENING_NOW_STAGE_PREVIEW_HEIGHT } = HappeningNowConstants);
+({ PixelRatio, StyleSheet: closure_4, View: hasOwnProperty } = react_native);
+({ HAPPENING_NOW_CONTENT_HEIGHT, HappeningNowCardTrackingType: metroImportAll, STATUS_CUTOUT_SMALL: c9, HAPPENING_NOW_STAGE_PREVIEW_HEIGHT } = HappeningNowConstants);
 const AnalyticEvents = Constants.AnalyticEvents;
 const Fonts = Constants2.Fonts;
-({ jsx: c10, jsxs: unpackModuleId, Fragment: closure_12 } = Fragment);
+({ jsx: unpackModuleId, jsxs: closure_12, Fragment: map1 } = Fragment);
 const pixelSizeForLayoutSize = PixelRatio.getPixelSizeForLayoutSize(HAPPENING_NOW_CONTENT_HEIGHT);
 let items = [AssetRegistryDefault, AssetRegistryDefault2];
 let createStyles = createStyles_mod;
@@ -267,7 +280,7 @@ obj3 = { flex: 1, width: "100%", borderRadius: nativeDefault.radii.sm - 1 };
 obj4 = { height: "100%", backgroundColor: nativeDefault.colors.CARD_SECONDARY_BG, borderRadius: nativeDefault.radii.sm, shadowOffset: { width: 0, height: 0 }, shadowRadius: 5, shadowOpacity: 0.32 };
 size = { width: HAPPENING_NOW_CONTENT_HEIGHT, height: HAPPENING_NOW_CONTENT_HEIGHT, borderRadius: nativeDefault.radii.sm, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE };
 obj5 = { borderRadius: nativeDefault.radii.sm, overflow: "hidden" };
-let closure_15 = createStyles(obj);
+let closure_16 = createStyles(obj);
 const memoResult = react.memo(function ActivityCard(userId) {
   let GameControllerIcon;
   let fullwidth;
@@ -292,12 +305,11 @@ const memoResult = react.memo(function ActivityCard(userId) {
   if (panelVariant === undefined) {
     panelVariant = false;
   }
-  let stateFromStores;
-  const tmp = closure_15();
+  const tmp = closure_16();
   const analyticsLocations = guildId(index[12])().analyticsLocations;
   let obj = userId(index[13]);
-  items = [stateFromStores];
-  stateFromStores = obj.useStateFromStores(items, () => UserStore.getUser(userId));
+  items = [UserStore];
+  const stateFromStores = obj.useStateFromStores(items, () => UserStore.getUser(userId));
   let application_id;
   const useGetOrFetchApplication = userId(index[14]).useGetOrFetchApplication;
   const tmp6 = userId(index[14]);
@@ -305,7 +317,7 @@ const memoResult = react.memo(function ActivityCard(userId) {
     application_id = activity.application_id;
   }
   const getOrFetchApplication = useGetOrFetchApplication(application_id);
-  const items1 = [analyticsLocations];
+  const items1 = [stateFromStores];
   const tmp4Result = userId(index[13]);
   const stateFromStores1 = tmp4Result.useStateFromStores(items1, () => {
     let channelId;
@@ -347,14 +359,14 @@ const memoResult = react.memo(function ActivityCard(userId) {
     let localUser;
     let sourceAnalyticsLocations;
     if (null != stream) {
-      STATUS_CARD = metroImportDefault.STREAM_CARD;
+      STATUS_CARD = metroImportAll.STREAM_CARD;
     } else {
       if (null != activity) {
         if (activity.type !== ActivityTypes.ActivityTypes.CUSTOM_STATUS) {
-          STATUS_CARD = metroImportDefault.ACTIVITY_CARD;
+          STATUS_CARD = metroImportAll.ACTIVITY_CARD;
         }
       }
-      STATUS_CARD = metroImportDefault.STATUS_CARD;
+      STATUS_CARD = metroImportAll.STATUS_CARD;
     }
     let obj = { type: STATUS_CARD, order: index, guild_id: guildId, highlighted_user_ids: items, destination_channel_id: channelId };
     items = [userId];
@@ -367,10 +379,10 @@ const memoResult = react.memo(function ActivityCard(userId) {
     }
     track(ACTIVITY_CARD_CLICKED, obj);
     if (null != stream) {
-      const promise2 = asyncRequire(12435, dependencyMap.paths);
+      const promise2 = asyncRequire(12446, dependencyMap.paths);
       promise2.then((result) => result.default(channelId.channelId, true));
     } else {
-      const promise = asyncRequire(5882, dependencyMap.paths);
+      const promise = asyncRequire(5898, dependencyMap.paths);
       promise.then((result) => {
         const obj = { userId, localUser, sourceAnalyticsLocations };
         return result.default(obj);
@@ -379,7 +391,7 @@ const memoResult = react.memo(function ActivityCard(userId) {
   }, items2);
   if (null == stateFromStores) {
     const obj2 = { panelVariant };
-    return closure_10(userId(index[20]).HappeningNowCardPlaceholder, obj2);
+    return closure_11(userId(index[20]).HappeningNowCardPlaceholder, obj2);
   } else {
     let tmp22Result2;
     let str2 = "full";
@@ -398,42 +410,42 @@ const memoResult = react.memo(function ActivityCard(userId) {
     }
     if (type2 === userId(index[15]).ActivityTypes.CUSTOM_STATUS) {
       const obj3 = { fullwidth, user: stateFromStores, guildId, activity, userTitle: name, onPress: callback, panelVariant };
-      tmp22Result2 = closure_10(tmp4(tmp3[22]).CustomStatusActivityCard, obj3);
+      tmp22Result2 = closure_11(tmp4(tmp3[22]).CustomStatusActivityCard, obj3);
     } else {
-      const obj4 = { onPress: callback, width: str2, IconComponent: GameControllerIcon, panelVariant, children: closure_11(tmp25, obj11) };
-      tmp25 = closure_12;
+      const obj4 = { onPress: callback, width: str2, IconComponent: GameControllerIcon, panelVariant, children: closure_12(tmp25, obj11) };
+      tmp25 = closure_13;
       const tmp2Result2 = guildId(index[23]);
       if (null != stateFromStores1) {
         const obj5 = { style: tmp.stagePreviewWrapper, children: items3 };
-        const obj6 = { style: tmp.cardImageStream, children: closure_10(IconOrPreview, obj7) };
+        const obj6 = { style: tmp.cardImageStream, children: closure_11(IconOrPreview, obj7) };
         obj7 = { userId: stateFromStores.id, activity, game: getOrFetchApplication, stream };
-        items3 = [closure_10(stream, obj6), ];
+        items3 = [closure_11(analyticsLocations, obj6), ];
         let tmp22Result = null;
-        const tmp15 = stream;
+        const tmp15 = analyticsLocations;
         if (null != stateFromStores1) {
           const obj8 = { user: stateFromStores, stage: stateFromStores1 };
           tmp22Result = tmp22(StageStreamAvatars, obj8);
         }
         const obj9 = { children: items4 };
         items3[1] = tmp22Result;
-        items4 = [closure_11(tmp15, obj5), ];
+        items4 = [closure_12(tmp15, obj5), ];
         const obj10 = { stage: stateFromStores1, renderingContext, guildId, streamingUser: stateFromStores };
-        items4[1] = closure_10(userId(index[24]).HappeningNowLiveStageContent, obj10);
+        items4[1] = closure_11(userId(index[24]).HappeningNowLiveStageContent, obj10);
         obj11 = obj9;
       } else {
         obj11 = { children: items5 };
-        const obj12 = { style: tmp.cardImage, children: closure_10(IconOrPreview, obj13) };
+        const obj12 = { style: tmp.cardImage, children: closure_11(IconOrPreview, obj13) };
         obj13 = { userId: stateFromStores.id, activity, game: getOrFetchApplication, stream };
-        items5 = [closure_10(stream, obj12), ];
+        items5 = [closure_11(analyticsLocations, obj12), ];
         const obj14 = { style: tmp.content, children: items6 };
         const obj15 = { user: stateFromStores, avatarDecoration: stateFromStores.avatarDecoration, size: userId(index[25]).AvatarSizes.XSMALL, guildId, status, style: tmp.cardAvatar, autoStatusCutout };
         const Avatar = tmp4(tmp3[25]).Avatar;
-        items6 = [closure_10(Avatar, obj15), , ];
+        items6 = [closure_11(Avatar, obj15), , ];
         const obj16 = { noMargin: true, children: name };
-        items6[1] = closure_10(userId(index[23]).HappeningNowCardHeader, obj16);
+        items6[1] = closure_11(userId(index[23]).HappeningNowCardHeader, obj16);
         const obj17 = { activity, stream };
-        items6[2] = closure_10(userId(index[26]).HappeningNowActivityCardSubtitle, obj17);
-        items5[1] = closure_11(stream, obj14);
+        items6[2] = closure_11(userId(index[26]).HappeningNowActivityCardSubtitle, obj17);
+        items5[1] = closure_12(analyticsLocations, obj14);
       }
       tmp22Result2 = tmp22(tmp2Result2, obj4);
     }

@@ -1,10 +1,10 @@
-// Module ID: 1493
-// Function ID: 1494
+// Module ID: 1494
+// Function ID: 1495
 // Name: retryAsync
 // Dependencies: [5, 559, 2]
 // Exports: default
 
-// Module 1493 (retryAsync)
+// Module 1494 (retryAsync)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -142,7 +142,7 @@ let obj = function _retryAsync() {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         let v;
@@ -235,7 +235,7 @@ let obj = function _retryAsync() {
                       const obj2 = { value, done: true };
                       return obj2;
                     } else {
-                      return { value: "IconComponent", done: "IconComponent" };
+                      return { value: "JSON", done: null };
                     }
                   } else {
                     try {
@@ -346,7 +346,7 @@ let obj = function _retryAsync() {
                           return obj;
                         }
                         c7 = 3;
-                        return { value: "IconComponent", done: "IconComponent" };
+                        return { value: "JSON", done: null };
                       }
                     } catch (tmp50) {
                       if (0 === _undefined) {

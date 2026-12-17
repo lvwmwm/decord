@@ -1,12 +1,12 @@
-// Module ID: 6002
-// Function ID: 6003
+// Module ID: 6017
+// Function ID: 6018
 // Name: SpoilerChannelUtils
-// Dependencies: [5162, 6003, 504, 2]
+// Dependencies: [5167, 6018, 504, 2]
 // Exports: shouldShowSpoilerGateForChannelId, useGetSpoilerGatingChannelId, useIsChannelSpoilerGated, useShouldShowSpoilerGateForChannelId
 
-// Module 6002 (SpoilerChannelUtils)
-import ChannelStore from "ChannelStore" /* 5162 */;
-import ChannelSpoilerAgreeStore from "ChannelSpoilerAgreeStore" /* 6003 */;
+// Module 6017 (SpoilerChannelUtils)
+import ChannelStore from "ChannelStore" /* 5167 */;
+import ChannelSpoilerAgreeStore from "ChannelSpoilerAgreeStore" /* 6018 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

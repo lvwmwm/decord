@@ -1,16 +1,16 @@
-// Module ID: 10441
-// Function ID: 10442
+// Module ID: 10451
+// Function ID: 10452
 // Name: PremiumReferralTrialPill
-// Dependencies: [17, 21, 5310, 575, 5831, 1114, 2]
+// Dependencies: [17, 21, 5315, 575, 5846, 1114, 2]
 // Exports: PremiumReferralTrialPill
 
-// Module 10441 (PremiumReferralTrialPill)
+// Module 10451 (PremiumReferralTrialPill)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import createStyles from "createStyles" /* 5310 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

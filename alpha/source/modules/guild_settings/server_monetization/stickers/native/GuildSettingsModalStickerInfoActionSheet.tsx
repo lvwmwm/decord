@@ -1,15 +1,15 @@
-// Module ID: 20837
-// Function ID: 20838
+// Module ID: 20866
+// Function ID: 20867
 // Name: GuildSettingsModalStickerInfoActionSheet
-// Dependencies: [5, 32, 19, 17, 6229, 21, 504, 11304, 6022, 1114, 7723, 7722, 575, 7018, 6927, 10130, 20829, 6047, 2]
+// Dependencies: [5, 32, 19, 17, 6244, 21, 504, 11314, 6037, 1114, 7738, 7737, 575, 7033, 6942, 10140, 20858, 6062, 2]
 
-// Module 20837 (GuildSettingsModalStickerInfoActionSheet)
-import showGuildSettingsStickerCreateModalDefault from "showGuildSettingsStickerCreateModal" /* 20829 */;
+// Module 20866 (GuildSettingsModalStickerInfoActionSheet)
+import showGuildSettingsStickerCreateModalDefault from "showGuildSettingsStickerCreateModal" /* 20858 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import StickersStore from "StickersStore" /* 6229 */;
+import StickersStore from "StickersStore" /* 6244 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -58,7 +58,7 @@ const memoResult = react.memo(function GuildSettingsModalStickerInfoActionSheet(
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -110,7 +110,7 @@ const memoResult = react.memo(function GuildSettingsModalStickerInfoActionSheet(
             closure_128_4(false);
           }
           c4 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         } catch (tmp34) {
           closure_2 = tmp34;
           if (0 === c3) {

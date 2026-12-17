@@ -1,23 +1,23 @@
-// Module ID: 16706
-// Function ID: 16707
+// Module ID: 16742
+// Function ID: 16743
 // Name: EditNameplateActionSheet
-// Dependencies: [32, 19, 17, 8441, 2117, 5223, 1071, 21, 5310, 575, 8802, 7737, 7764, 1259, 8796, 8803, 7723, 7722, 1114, 8804, 10577, 504, 16707, 14980, 8798, 16708, 14986, 14987, 8805, 8922, 5858, 10548, 2]
+// Dependencies: [32, 19, 17, 8451, 2118, 5228, 1071, 21, 5315, 575, 8812, 7752, 7779, 1259, 8806, 8813, 7738, 7737, 1114, 8814, 10587, 504, 16743, 15021, 8808, 16744, 15027, 15028, 8815, 8932, 5873, 10558, 2]
 // Exports: default
 
-// Module 16706 (EditNameplateActionSheet)
+// Module 16742 (EditNameplateActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import NameplateRecord from "NameplateRecord" /* 2117 */;
-import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8796 */;
-import useShopProductItems from "useShopProductItems" /* 8803 */;
-import EditNameplateSection from "EditNameplateSection" /* 16708 */;
+import NameplateRecord from "NameplateRecord" /* 2118 */;
+import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8806 */;
+import useShopProductItems from "useShopProductItems" /* 8813 */;
+import EditNameplateSection from "EditNameplateSection" /* 16744 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8441 */;
-import GuildMemberStore from "GuildMemberStore" /* 5223 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8451 */;
+import GuildMemberStore from "GuildMemberStore" /* 5228 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -138,7 +138,7 @@ function NameplateActionSheetPreview(arg0) {
   ({ previewSkuId, user, guildId } = arg0);
   const tmp = closure_13();
   let tmp3 = dependencyMap;
-  const tmp4 = purchase(8805)(previewSkuId);
+  const tmp4 = purchase(8815)(previewSkuId);
   const product = tmp4.product;
   _require = product;
   purchase = tmp4.purchase;
@@ -173,18 +173,18 @@ function NameplateActionSheetPreview(arg0) {
     tmp10 = _require;
   }
   const obj3 = { style: tmp.nameplateGradientContainer, children: items1 };
-  items1 = [closure_10(tmp10(8922).NameplateDummyUserPreview, { width: 100 }), closure_10(tmp10(8922).NameplateDummyUserPreview, { width: 140 }), ];
+  items1 = [closure_10(tmp10(8932).NameplateDummyUserPreview, { width: 100 }), closure_10(tmp10(8932).NameplateDummyUserPreview, { width: 140 }), ];
   const obj4 = { style: tmp.nameplatePreviewGradient, start: { x: 0, y: 0.1 }, end: { x: 0, y: 0.8 }, colors: items2 };
   items2 = [tmp.nameplatePreviewGradient.color, ];
-  const tmp2Result = purchase(5858);
+  const tmp2Result = purchase(5873);
   items2[1] = "" + tmp.nameplatePreviewGradient.color + "00";
   items1[2] = closure_10(tmp2Result, obj4);
-  items3 = [closure_11(View, obj3), closure_10(tmp10(10548).NameplatePreview, { nameplate: memo, user, guildId, animate: true, "aria-hidden": true }), ];
+  items3 = [closure_11(View, obj3), closure_10(tmp10(10558).NameplatePreview, { nameplate: memo, user, guildId, animate: true, "aria-hidden": true }), ];
   const obj5 = { style: tmp.nameplateGradientContainer, children: items4 };
-  items4 = [closure_10(tmp10(8922).NameplateDummyUserPreview, { width: 140 }), closure_10(tmp10(8922).NameplateDummyUserPreview, { width: 100 }), ];
+  items4 = [closure_10(tmp10(8932).NameplateDummyUserPreview, { width: 140 }), closure_10(tmp10(8932).NameplateDummyUserPreview, { width: 100 }), ];
   const obj6 = { style: tmp.nameplatePreviewGradient, start: { x: 0, y: 0.2 }, end: { x: 0, y: 0.9 }, colors: items5 };
   items5 = [, ];
-  const tmp2Result2 = purchase(5858);
+  const tmp2Result2 = purchase(5873);
   items5[0] = "" + tmp.nameplatePreviewGradient.color + "00";
   items5[1] = tmp.nameplatePreviewGradient.color;
   items4[2] = closure_10(tmp2Result2, obj6);
@@ -221,7 +221,7 @@ export default function EditNameplateActionSheet(arg0) {
   ({ user, currentNameplate, guildId } = arg0);
   first = undefined;
   const tmp = closure_13();
-  let obj = guildId(8802);
+  let obj = guildId(8812);
   let obj2 = react;
   const bottomSheetRef = obj.useBottomSheetRef().bottomSheetRef;
   [first, tmp6] = react.useState(undefined);
@@ -229,8 +229,8 @@ export default function EditNameplateActionSheet(arg0) {
   if (undefined !== first) {
     tmp7 = first;
   }
-  const tmp9 = first(7737);
-  const analyticsLocations = tmp9(first(7764).EDIT_NAMEPLATE_SHEET).analyticsLocations;
+  const tmp9 = first(7752);
+  const analyticsLocations = tmp9(first(7779).EDIT_NAMEPLATE_SHEET).analyticsLocations;
   const items = [first, guildId];
   const callback = obj2.useCallback(() => {
     const obj = first(dependencyMap[13]);
@@ -253,19 +253,19 @@ export default function EditNameplateActionSheet(arg0) {
     setPendingChanges(obj);
   }, items);
   const obj3 = { value: analyticsLocations, children: tmp13(BottomSheet, obj4) };
-  const AnalyticsLocationProvider = tmp2(7737).AnalyticsLocationProvider;
+  const AnalyticsLocationProvider = tmp2(7752).AnalyticsLocationProvider;
   obj4 = { scrollable: true, ref: bottomSheetRef, onExpand: callback, startExpanded: true, header: closure_10(BottomSheetTitleHeader, obj5), children: items1 };
-  BottomSheet = tmp2(7723).BottomSheet;
+  BottomSheet = tmp2(7738).BottomSheet;
   obj5 = { title: intl.string(guildId(1114).t.BwdeM1) };
-  BottomSheetTitleHeader = tmp2(7722).BottomSheetTitleHeader;
+  BottomSheetTitleHeader = tmp2(7737).BottomSheetTitleHeader;
   intl = tmp2(1114).intl;
   items1 = [, ];
   const obj6 = { style: tmp.container, children: closure_10(EditNameplateInner, { user, selectedNameplate: tmp7, setSelectedNameplate: tmp6, guildId }) };
   items1[0] = closure_10(View, obj6);
-  const obj7 = { user, currentSkuId: skuId, selectedSkuId: skuId1, onApply: callback1, analyticsLocations, analyticsSource: tmp8(7764).EDIT_NAMEPLATE_SHEET };
+  const obj7 = { user, currentSkuId: skuId, selectedSkuId: skuId1, onApply: callback1, analyticsLocations, analyticsSource: tmp8(7779).EDIT_NAMEPLATE_SHEET };
   skuId = undefined;
   tmp13 = closure_11;
-  const tmp14 = first(8804);
+  const tmp14 = first(8814);
   tmp8 = first;
   if (currentNameplate != null) {
     skuId = currentNameplate.skuId;

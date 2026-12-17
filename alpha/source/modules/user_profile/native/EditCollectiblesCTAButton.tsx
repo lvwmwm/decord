@@ -1,22 +1,22 @@
-// Module ID: 8804
-// Function ID: 8805
+// Module ID: 8814
+// Function ID: 8815
 // Name: EditCollectiblesCTAButton
-// Dependencies: [19, 5311, 1073, 1631, 21, 5310, 1635, 504, 8805, 1660, 5842, 2181, 8437, 8806, 1114, 5742, 8807, 8808, 8424, 5740, 5845, 2]
+// Dependencies: [19, 5316, 1073, 1632, 21, 5315, 1636, 504, 8815, 1661, 5857, 2182, 8447, 8816, 1114, 5757, 8817, 8818, 8434, 5755, 5860, 2]
 
-// Module 8804 (EditCollectiblesCTAButton)
+// Module 8814 (EditCollectiblesCTAButton)
 import Fragment from "Fragment" /* 21 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import intl4 from "intl" /* 1114 */;
-import MediaKeyboardConstants from "MediaKeyboardConstants" /* 1631 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2181 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
-import HapticUtils from "HapticUtils" /* 5742 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8424 */;
-import EditCollectiblesActionCreators from "EditCollectiblesActionCreators" /* 8807 */;
-import openProductDetailsActionSheet from "openProductDetailsActionSheet" /* 8808 */;
+import MediaKeyboardConstants from "MediaKeyboardConstants" /* 1632 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2182 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
+import HapticUtils from "HapticUtils" /* 5757 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8434 */;
+import EditCollectiblesActionCreators from "EditCollectiblesActionCreators" /* 8817 */;
+import openProductDetailsActionSheet from "openProductDetailsActionSheet" /* 8818 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5311 */;
-import createStyles from "createStyles" /* 5310 */;
+import AccessibilityStore from "AccessibilityStore" /* 5316 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let closure_5 = CollectiblesShopConstants.CollectiblesMobileShopScreen;

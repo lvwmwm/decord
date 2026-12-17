@@ -1,27 +1,27 @@
-// Module ID: 19841
-// Function ID: 19842
+// Module ID: 19872
+// Function ID: 19873
 // Name: SearchAutocompleteStore
-// Dependencies: [5162, 5223, 5174, 5214, 5366, 1390, 12041, 1071, 6700, 12038, 9112, 5365, 1413, 6704, 6174, 12042, 12039, 504, 572, 2]
+// Dependencies: [5167, 5228, 5179, 5219, 5371, 1391, 12052, 1071, 6715, 12049, 9122, 5370, 1414, 6719, 6189, 12053, 12050, 504, 572, 2]
 
-// Module 19841 (SearchAutocompleteStore)
+// Module 19872 (SearchAutocompleteStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import isEqualDefault from "isEqual" /* 1413 */;
-import UserUtilsDefault from "UserUtils" /* 5365 */;
-import AutocompleteUtils from "AutocompleteUtils" /* 6174 */;
-import autocompleter_AutocompleterConstants from "autocompleter/AutocompleterConstants" /* 6700 */;
-import GuildUtilsDefault from "GuildUtils" /* 6704 */;
-import UserSearchManagerDefault from "UserSearchManager" /* 9112 */;
-import SearchUtils from "SearchUtils" /* 12038 */;
-import SearchTokens from "SearchTokens" /* 12039 */;
-import isGuildLikeSearchContext from "isGuildLikeSearchContext" /* 12042 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import GuildMemberStore from "GuildMemberStore" /* 5223 */;
-import GuildStore from "GuildStore" /* 5174 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
-import StreamerModeStore from "StreamerModeStore" /* 5366 */;
-import UserStore from "UserStore" /* 1390 */;
-import SelectedSearchContextStore from "SelectedSearchContextStore" /* 12041 */;
+import isEqualDefault from "isEqual" /* 1414 */;
+import UserUtilsDefault from "UserUtils" /* 5370 */;
+import AutocompleteUtils from "AutocompleteUtils" /* 6189 */;
+import autocompleter_AutocompleterConstants from "autocompleter/AutocompleterConstants" /* 6715 */;
+import GuildUtilsDefault from "GuildUtils" /* 6719 */;
+import UserSearchManagerDefault from "UserSearchManager" /* 9122 */;
+import SearchUtils from "SearchUtils" /* 12049 */;
+import SearchTokens from "SearchTokens" /* 12050 */;
+import isGuildLikeSearchContext from "isGuildLikeSearchContext" /* 12053 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import GuildMemberStore from "GuildMemberStore" /* 5228 */;
+import GuildStore from "GuildStore" /* 5179 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
+import StreamerModeStore from "StreamerModeStore" /* 5371 */;
+import UserStore from "UserStore" /* 1391 */;
+import SelectedSearchContextStore from "SelectedSearchContextStore" /* 12052 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

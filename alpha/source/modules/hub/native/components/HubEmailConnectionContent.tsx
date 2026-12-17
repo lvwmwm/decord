@@ -1,25 +1,25 @@
-// Module ID: 13894
-// Function ID: 13895
+// Module ID: 13960
+// Function ID: 13961
 // Name: HubEmailConnectionContent
-// Dependencies: [5, 32, 19, 17, 5162, 13880, 1071, 21, 5310, 575, 5324, 1507, 7423, 5740, 13895, 2126, 5824, 13896, 5984, 1114, 5831, 13890, 13897, 7040, 5845, 2]
+// Dependencies: [5, 32, 19, 17, 5167, 13946, 1071, 21, 5315, 575, 5329, 1508, 7438, 5755, 13961, 2127, 5839, 13962, 5999, 1114, 5846, 13956, 13963, 7055, 5860, 2]
 // Exports: default
 
-// Module 13894 (HubEmailConnectionContent)
+// Module 13960 (HubEmailConnectionContent)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl9 from "intl" /* 1114 */;
-import useNavigation from "useNavigation" /* 1507 */;
-import asyncRequire from "asyncRequire" /* 2126 */;
-import react2 from "react" /* 5324 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import useNavigation from "useNavigation" /* 1508 */;
+import asyncRequire from "asyncRequire" /* 2127 */;
+import react2 from "react" /* 5329 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import HubConstants from "HubConstants" /* 13880 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import HubConstants from "HubConstants" /* 13946 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -32,11 +32,11 @@ let map1;
 let metroImportDefault;
 let metroRequire;
 let tmp;
-const Text_Text = tmp(5831);
-const components_Button_Button = tmp(5845);
-const TextInput_TextInput = tmp(7040);
-const HubEmailConnectionModal = tmp(13890);
-const InkQuillSpotIllustration = tmp(13897);
+const Text_Text = tmp(5846);
+const components_Button_Button = tmp(5860);
+const TextInput_TextInput = tmp(7055);
+const HubEmailConnectionModal = tmp(13956);
+const InkQuillSpotIllustration = tmp(13963);
 let react = react_mod;
 ({ View: metroRequire, ScrollView: metroImportDefault } = react_native);
 ({ HubEmailConnectionSteps: c9, INVITE_ROUTING_HUB_GUILD_ID: c10 } = HubConstants);
@@ -89,7 +89,7 @@ export default function HubEmailConnectionContent(arg0) {
         return obj.setAccessibilityFocus(obj2);
       }
     };
-    obj.openLazy(asyncRequire(13895, dependencyMap.paths), "HubEmailConnectionDescriptionActionsheet", obj2);
+    obj.openLazy(asyncRequire(13961, dependencyMap.paths), "HubEmailConnectionDescriptionActionsheet", obj2);
   }
   let obj = function _signup() {
     obj = _asyncToGenerator(async function(arg0, value) {
@@ -104,7 +104,7 @@ export default function HubEmailConnectionContent(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c5;
@@ -232,7 +232,7 @@ export default function HubEmailConnectionContent(arg0) {
             c5 = 0;
             closure_131_5(false);
             c7 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp78) {
           closure_4 = tmp78;
@@ -262,7 +262,7 @@ export default function HubEmailConnectionContent(arg0) {
   const first1 = tmp7[0];
   [obj2, c6] = value(react.useState(null), 2);
   const tmp9 = value(react.useState(null), 2);
-  const insets = invite(7423)().insets;
+  const insets = invite(7438)().insets;
   react.useRef(null);
   const ref = react.useRef(null);
   let intl = intl9.intl;

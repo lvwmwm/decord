@@ -1,10 +1,10 @@
-// Module ID: 6801
-// Function ID: 6802
+// Module ID: 6816
+// Function ID: 6817
 // Name: ChannelAutocompleteConstants
 // Dependencies: [2]
 // Exports: extractGameMentionIds, formatGameMentionRaw, formatGameMentionToken
 
-// Module 6801 (ChannelAutocompleteConstants)
+// Module 6816 (ChannelAutocompleteConstants)
 import size from "module_2" /* 2 */;
 
 let closure_0 = [];

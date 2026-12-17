@@ -1,25 +1,25 @@
-// Module ID: 18566
-// Function ID: 18567
+// Module ID: 18605
+// Function ID: 18606
 // Name: GuildThemePreviewArt
-// Dependencies: [19, 17, 21, 5310, 575, 5478, 18567, 6120, 5858, 2]
+// Dependencies: [19, 17, 21, 5315, 575, 5484, 18606, 6135, 5873, 2]
 // Exports: default
 
-// Module 18566 (GuildThemePreviewArt)
+// Module 18605 (GuildThemePreviewArt)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import GuildThemePresets from "GuildThemePresets" /* 5478 */;
-import useThemeDefault from "useTheme" /* 6120 */;
-import GuildThemePreviewOverlayDefault from "GuildThemePreviewOverlay" /* 18567 */;
+import GuildThemePresets from "GuildThemePresets" /* 5484 */;
+import useThemeDefault from "useTheme" /* 6135 */;
+import GuildThemePreviewOverlayDefault from "GuildThemePreviewOverlay" /* 18606 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
 
 let obj2;
 let tmp2;
-const LinearGradientDefault = tmp2(5858);
+const LinearGradientDefault = tmp2(5873);
 function PreviewOverlay() {
   return <View pointerEvents="none" style={closure_6().previewOverlay}>{jsx(GuildThemePreviewOverlayDefault, {})}</View>;
 }

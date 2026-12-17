@@ -1,10 +1,10 @@
-// Module ID: 17404
-// Function ID: 17405
+// Module ID: 17440
+// Function ID: 17441
 // Name: QuestJoinServerBannerExperiment
-// Dependencies: [1454, 2]
+// Dependencies: [1455, 2]
 
-// Module 17404 (QuestJoinServerBannerExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 17440 (QuestJoinServerBannerExperiment)
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-12-quest-join-server-banner", kind: "user", defaultConfig: { showBanner: false }, variations: { 0: { showBanner: false }, 1: { showBanner: true } } };

@@ -1,26 +1,26 @@
-// Module ID: 11841
-// Function ID: 11842
+// Module ID: 11851
+// Function ID: 11852
 // Name: StrangerDangerWarningBanner
-// Dependencies: [19, 5252, 10763, 11812, 1071, 11842, 21, 5310, 575, 504, 11825, 11826, 5878, 5740, 11843, 2126, 1267, 11827, 1114, 11830, 5831, 11847, 2]
+// Dependencies: [19, 5257, 10773, 11822, 1071, 11852, 21, 5315, 575, 504, 11835, 11836, 5894, 5755, 11853, 2127, 1267, 11837, 1114, 11840, 5846, 11857, 2]
 
-// Module 11841 (StrangerDangerWarningBanner)
+// Module 11851 (StrangerDangerWarningBanner)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants2 from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1114 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
-import asyncRequire from "asyncRequire" /* 2126 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
-import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10763 */;
-import SafetyWarningUtils from "SafetyWarningUtils" /* 11825 */;
-import ChannelSafetyWarningsActionCreators from "ChannelSafetyWarningsActionCreators" /* 11826 */;
-import RestrictionConfirmationConstants from "RestrictionConfirmationConstants" /* 11842 */;
-import StrangerDangerMoreTipsModalActionItemsDefault from "StrangerDangerMoreTipsModalActionItems" /* 11847 */;
+import asyncRequire from "asyncRequire" /* 2127 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5894 */;
+import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10773 */;
+import SafetyWarningUtils from "SafetyWarningUtils" /* 11835 */;
+import ChannelSafetyWarningsActionCreators from "ChannelSafetyWarningsActionCreators" /* 11836 */;
+import RestrictionConfirmationConstants from "RestrictionConfirmationConstants" /* 11852 */;
+import StrangerDangerMoreTipsModalActionItemsDefault from "StrangerDangerMoreTipsModalActionItems" /* 11857 */;
 import react_mod from "react" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5252 */;
-import Constants from "Constants" /* 11812 */;
-import createStyles from "createStyles" /* 5310 */;
+import RelationshipStore from "RelationshipStore" /* 5257 */;
+import Constants from "Constants" /* 11822 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -89,7 +89,7 @@ class StrangerDangerWarningBanner {
           },
           impressionName: discord_common_AnalyticsUtils.ImpressionNames.BLOCK_USER_CONFIRMATION
         };
-        const tmp2 = asyncRequire(11843, dependencyMap.paths);
+        const tmp2 = asyncRequire(11853, dependencyMap.paths);
         openLazy(tmp2, closure_9, obj);
       };
     }, items5);
@@ -118,7 +118,7 @@ class StrangerDangerWarningBanner {
           actionItems: null
         };
         ModalActionCreatorsDefault;
-        const tmp2 = asyncRequire(11830, dependencyMap.paths);
+        const tmp2 = asyncRequire(11840, dependencyMap.paths);
         intl = intl5.intl;
         arr = metroImportDefault();
         ({ channelId, warningId, senderId, onBlockPressed: callback2(SafetyWarningUtils.CtaEventTypes.USER_MODAL_BLOCK_CONFIRM) });

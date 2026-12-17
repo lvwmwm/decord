@@ -1,23 +1,23 @@
-// Module ID: 10800
-// Function ID: 10801
+// Module ID: 10810
+// Function ID: 10811
 // Name: InstantInviteCode
-// Dependencies: [19, 17, 5165, 5252, 1390, 21, 5310, 575, 6825, 6875, 5830, 5831, 5927, 6049, 1114, 10788, 2]
+// Dependencies: [19, 17, 5170, 5257, 1391, 21, 5315, 575, 6840, 6890, 5845, 5846, 5943, 6064, 1114, 10798, 2]
 // Exports: default
 
-// Module 10800 (InstantInviteCode)
+// Module 10810 (InstantInviteCode)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
-import ChannelRecord from "ChannelRecord" /* 5165 */;
-import useChannelName from "useChannelName" /* 5927 */;
-import ClockIcon from "ClockIcon" /* 6049 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6825 */;
-import CountDownDefault from "CountDown" /* 10788 */;
+import ChannelRecord from "ChannelRecord" /* 5170 */;
+import useChannelName from "useChannelName" /* 5943 */;
+import ClockIcon from "ClockIcon" /* 6064 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6840 */;
+import CountDownDefault from "CountDown" /* 10798 */;
 import react from "react" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5252 */;
-import UserStore from "UserStore" /* 1390 */;
+import RelationshipStore from "RelationshipStore" /* 5257 */;
+import UserStore from "UserStore" /* 1391 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let c9;
@@ -36,24 +36,24 @@ class InstantInviteDetails {
     const obj = utils_ChannelUtils;
     let TextIcon = obj.getSimpleChannelIconComponent(channel);
     if (TextIcon == null) {
-      TextIcon = tmp2(6875).TextIcon;
+      TextIcon = tmp2(6890).TextIcon;
     }
-    const Stack = tmp2(5830).Stack;
+    const Stack = tmp2(5845).Stack;
     const obj2 = { direction: "horizontal", align: "center", children: items };
-    const Stack2 = tmp2(5830).Stack;
+    const Stack2 = tmp2(5845).Stack;
     items = [metroImportAll(TextIcon, { color: "icon-subtle", size: "xs" }), ];
     const obj3 = { variant: "body-md/semibold", color: "text-subtle", style: tmp.channel, lineClamp: 1, children: tmp2Result.computeChannelName(channel, UserStore, RelationshipStore, false) };
-    const Text = tmp2(5831).Text;
+    const Text = tmp2(5846).Text;
     tmp2Result = useChannelName;
     items[1] = metroImportAll(Text, obj3);
     const children = [React4(Stack2, obj2), ];
     let tmp4Result = null != expiresAt;
     if (tmp4Result) {
       const obj4 = { direction: "horizontal", align: "center", children: items2 };
-      const Stack3 = tmp2(5830).Stack;
+      const Stack3 = tmp2(5845).Stack;
       items2 = [metroImportAll(ClockIcon.ClockIcon, { size: "xs", color: "icon-subtle" }), , ];
       const obj5 = { variant: "body-md/semibold", color: "text-subtle", children: intl.string(intl2.t.aTABYx) };
-      const Text2 = tmp2(5831).Text;
+      const Text2 = tmp2(5846).Text;
       intl = tmp2(1114).intl;
       items2[1] = metroImportAll(Text2, obj5);
       const obj6 = { style: tmp.time, deadline: expiresAt };
@@ -81,10 +81,10 @@ export default function InstantInviteCode(invite) {
   const obj = { style: closure_10().flex, children: closure_9(Stack, obj2) };
   const memo = react.useMemo(() => closure_5(invite.channel), items);
   obj2 = { children: items1 };
-  Stack = invite(5830).Stack;
+  Stack = invite(5845).Stack;
   items1 = [, ];
   const obj3 = { variant: "body-lg/semibold", tabularNumbers: true, children: invite.code };
-  items1[0] = closure_8(invite(5831).Text, obj3);
+  items1[0] = closure_8(invite(5846).Text, obj3);
   const obj4 = { channel: memo, expiresAt: invite.getExpiresAt() };
   items1[1] = closure_8(InstantInviteDetails, obj4);
   return closure_8(View, obj);

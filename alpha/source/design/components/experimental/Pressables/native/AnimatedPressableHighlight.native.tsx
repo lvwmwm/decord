@@ -1,23 +1,23 @@
-// Module ID: 6935
-// Function ID: 6936
+// Module ID: 6950
+// Function ID: 6951
 // Name: AnimatedPressableHighlight
-// Dependencies: [19, 17, 21, 1660, 6936, 6938, 5822, 575, 1382, 2]
+// Dependencies: [19, 17, 21, 1661, 6951, 6953, 5837, 575, 1382, 2]
 
-// Module 6935 (AnimatedPressableHighlight)
+// Module 6950 (AnimatedPressableHighlight)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5822 */;
-import Pressables from "Pressables" /* 6936 */;
-import useIOSPressEffects from "useIOSPressEffects" /* 6938 */;
+import useToken from "useToken" /* 5837 */;
+import Pressables from "Pressables" /* 6951 */;
+import useIOSPressEffects from "useIOSPressEffects" /* 6953 */;
 import react from "react" /* 19 */;
-import module_1660 from "module_1660" /* 1660 */;
+import module_1661 from "module_1661" /* 1661 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import size from "module_2" /* 2 */;
 
 const Pressable = react_native.Pressable;
 const jsx = Fragment.jsx;
-let closure_6 = module_1660.createAnimatedComponent(Pressables.PressableHighlight);
+let closure_6 = module_1661.createAnimatedComponent(Pressables.PressableHighlight);
 const tmp2 = PlatformUtils.isAndroid() ? (function AnimatedPressableHighlightAndroid(children) {
   children = children.children;
   const merged = Object.assign(children, Object.assign({ children: 0 }));

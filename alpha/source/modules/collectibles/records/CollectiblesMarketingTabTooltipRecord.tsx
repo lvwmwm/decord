@@ -1,10 +1,10 @@
-// Module ID: 8451
-// Function ID: 8452
+// Module ID: 8461
+// Function ID: 8462
 // Name: CollectiblesMarketingTabTooltipRecord
-// Dependencies: [8448, 2]
+// Dependencies: [8458, 2]
 
-// Module 8451 (CollectiblesMarketingTabTooltipRecord)
-import CollectiblesMarketingType from "CollectiblesMarketingType" /* 8448 */;
+// Module 8461 (CollectiblesMarketingTabTooltipRecord)
+import CollectiblesMarketingType from "CollectiblesMarketingType" /* 8458 */;
 import size from "module_2" /* 2 */;
 
 class CollectiblesMarketingTabTooltipRecord {

@@ -1,13 +1,13 @@
-// Module ID: 10950
-// Function ID: 10951
+// Module ID: 10960
+// Function ID: 10961
 // Name: conjurePublishFailureMessage
-// Dependencies: [1114, 4451, 1341, 2]
+// Dependencies: [1114, 4454, 1341, 2]
 // Exports: conjurePublishSaveErrorMessage, default
 
-// Module 10950 (conjurePublishFailureMessage)
+// Module 10960 (conjurePublishFailureMessage)
 import intl4 from "intl" /* 1114 */;
 import V8APIError from "V8APIError" /* 1341 */;
-import _modDef4451 from "module_4451" /* 4451 */;
+import _modDef4454 from "module_4454" /* 4454 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/publish/conjurePublishFailureMessage.tsx");
@@ -21,10 +21,10 @@ export default function conjurePublishFailureMessage(detail) {
     let stringResult;
     if (20088 === detail.code) {
       const intl2 = intl4.intl;
-      stringResult = intl2.string(_modDef4451.UXEDPw);
+      stringResult = intl2.string(_modDef4454.UXEDPw);
     } else {
       const intl = intl4.intl;
-      stringResult = intl.string(_modDef4451.gMWZeG);
+      stringResult = intl.string(_modDef4454.gMWZeG);
     }
     trimmed = stringResult;
   }
@@ -40,7 +40,7 @@ export function conjurePublishSaveErrorMessage(status) {
   if (typeof status === "number") {
     if (status >= 500) {
       const intl3 = intl4.intl;
-      return intl3.string(_modDef4451.Fi7boI);
+      return intl3.string(_modDef4454.Fi7boI);
     }
   }
   if (status instanceof V8APIError.APIError) {
@@ -67,7 +67,7 @@ export function conjurePublishSaveErrorMessage(status) {
         return trimmed1;
       }
       const intl2 = tmp2(1114).intl;
-      trimmed1 = intl2.string(_modDef4451.Fi7boI);
+      trimmed1 = intl2.string(_modDef4454.Fi7boI);
     } catch (err) {
     }
   } else {
@@ -109,6 +109,6 @@ export function conjurePublishSaveErrorMessage(status) {
       }
     }
     const intl = tmp2(1114).intl;
-    return intl.string(_modDef4451.Fi7boI);
+    return intl.string(_modDef4454.Fi7boI);
   }
 }

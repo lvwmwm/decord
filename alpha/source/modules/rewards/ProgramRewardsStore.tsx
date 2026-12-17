@@ -1,17 +1,17 @@
-// Module ID: 15805
-// Function ID: 15806
+// Module ID: 15843
+// Function ID: 15844
 // Name: ProgramRewardsStore
-// Dependencies: [32, 1390, 15803, 1088, 504, 15806, 15808, 572, 2]
+// Dependencies: [32, 1391, 15841, 1088, 504, 15844, 15846, 572, 2]
 
-// Module 15805 (ProgramRewardsStore)
+// Module 15843 (ProgramRewardsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import NetworkTtlCache from "NetworkTtlCache" /* 15803 */;
-import ProgramRewardsUtils from "ProgramRewardsUtils" /* 15806 */;
-import ProgramRewardsTypes from "ProgramRewardsTypes" /* 15808 */;
+import NetworkTtlCache from "NetworkTtlCache" /* 15841 */;
+import ProgramRewardsUtils from "ProgramRewardsUtils" /* 15844 */;
+import ProgramRewardsTypes from "ProgramRewardsTypes" /* 15846 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import UserStore from "UserStore" /* 1390 */;
+import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
 
 let map;

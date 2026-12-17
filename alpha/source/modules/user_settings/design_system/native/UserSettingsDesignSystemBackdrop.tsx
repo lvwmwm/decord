@@ -1,23 +1,23 @@
-// Module ID: 18119
-// Function ID: 18120
+// Module ID: 18155
+// Function ID: 18156
 // Name: UserSettingsDesignSystemBackdrop
-// Dependencies: [32, 19, 17, 21, 5310, 6929, 5830, 5831, 5845, 1660, 5842, 5848, 5810, 5815, 2]
+// Dependencies: [32, 19, 17, 21, 5315, 6944, 5845, 5846, 5860, 1661, 5857, 5863, 5825, 5830, 2]
 // Exports: default
 
-// Module 18119 (UserSettingsDesignSystemBackdrop)
-import _mod1660 from "module_1660" /* 1660 */;
-import Backdrop from "Backdrop" /* 5815 */;
-import Stack_Stack from "Stack/Stack" /* 5830 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import spring_spring from "spring/spring" /* 5842 */;
-import components_Button_Button from "components/Button/Button" /* 5845 */;
-import springPresets from "springPresets" /* 5848 */;
-import Card_Card from "Card/Card" /* 6929 */;
+// Module 18155 (UserSettingsDesignSystemBackdrop)
+import _mod1661 from "module_1661" /* 1661 */;
+import Backdrop from "Backdrop" /* 5830 */;
+import Stack_Stack from "Stack/Stack" /* 5845 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import spring_spring from "spring/spring" /* 5857 */;
+import components_Button_Button from "components/Button/Button" /* 5860 */;
+import springPresets from "springPresets" /* 5863 */;
+import Card_Card from "Card/Card" /* 6944 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -88,8 +88,8 @@ export default function UserSettingsDesignSystemBackdrop() {
   [tmp6, tmp7] = react.useState("none");
   _slicedToArray(react.useState("none"), 2);
   const items = [closure_10, , , ];
-  const useAnimatedStyle = _mod1660.useAnimatedStyle;
-  _mod1660;
+  const useAnimatedStyle = _mod1661.useAnimatedStyle;
+  _mod1661;
   items[1] = spring_spring.withSpring;
   items[2] = tmp16Result;
   items[3] = springPresets.SUBTLE_SPRING;
@@ -115,7 +115,7 @@ export default function UserSettingsDesignSystemBackdrop() {
   let obj = { contentContainerStyle: tmp.container, children: items3 };
   const animatedStyle = useAnimatedStyle(UserSettingsDesignSystemBackdropTsx1);
   const obj2 = { spacing: 24, children: items2 };
-  const Stack = tmp8(5830).Stack;
+  const Stack = tmp8(5845).Stack;
   items2 = [metroRequire(BackdropCard, { title: "Backdrop", description: "A backdrop is an overlay that appears behind a component to provide separation between the component and the rest of the interface. By default it is a semi-transparent overlay.", buttonLabel: "Show Backdrop", blur: "none", setShowBackdrop: tmp4, setBlurAmount: tmp7 }), metroRequire(BackdropCard, { title: "Subtle Blur", description: "Backdrop also supports blur. You can use a subtle blur for a lite-touch obfuscation, like for Context Menus that help create seperation but don't completly lift you out of the context", buttonLabel: "Show Subtle Blur Backdrop", blur: "subtle", setShowBackdrop: tmp4, setBlurAmount: tmp7 }), metroRequire(BackdropCard, { title: "Strong Blur", description: "You can use a strong blur for places where you want to completly lift the user out of the context, like for modals", buttonLabel: "Show Strong Blur Backdrop", blur: "strong", setShowBackdrop: tmp4, setBlurAmount: tmp7 })];
   items3 = [metroImportDefault(Stack, obj2), ];
   const tmp17 = React3;
@@ -124,12 +124,12 @@ export default function UserSettingsDesignSystemBackdrop() {
       tmp4(false);
     }
     const obj3 = { onDismiss: handleClose, children: items4 };
-    const Dialog = tmp8(5810).Dialog;
+    const Dialog = tmp8(5825).Dialog;
     const obj4 = { style: animatedStyle, blur: tmp6, onDismiss: handleClose };
     items4 = [metroRequire(Backdrop.Backdrop, obj4), ];
     const obj5 = { style: tmp.backdropContent, pointerEvents: "box-none", children: metroRequire(Card, obj6) };
     obj6 = { children: metroImportDefault(Text_Text.Text, obj7) };
-    Card = tmp8(6929).Card;
+    Card = tmp8(6944).Card;
     obj7 = { variant: "body-md/normal", children: items5 };
     items5 = ["blur style: ", tmp6];
     items4[1] = metroRequire(hasOwnProperty, obj5);

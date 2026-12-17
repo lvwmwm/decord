@@ -1,11 +1,11 @@
-// Module ID: 8671
-// Function ID: 8672
+// Module ID: 8681
+// Function ID: 8682
 // Name: LinkedGameOrgInvitesExperiment
-// Dependencies: [1454, 2]
+// Dependencies: [1455, 2]
 // Exports: getLinkedGameOrgInvitesEnabled, useLinkedGameOrgInvitesEnabled
 
-// Module 8671 (LinkedGameOrgInvitesExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 8681 (LinkedGameOrgInvitesExperiment)
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

@@ -1,11 +1,11 @@
-// Module ID: 12489
-// Function ID: 12490
+// Module ID: 12500
+// Function ID: 12501
 // Name: useGameOrganizationApplicationConfig
-// Dependencies: [11670, 504, 2]
+// Dependencies: [11680, 504, 2]
 // Exports: default
 
-// Module 12489 (useGameOrganizationApplicationConfig)
-import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 11670 */;
+// Module 12500 (useGameOrganizationApplicationConfig)
+import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 11680 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

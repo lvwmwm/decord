@@ -1,19 +1,19 @@
-// Module ID: 20328
-// Function ID: 20329
+// Module ID: 20357
+// Function ID: 20358
 // Name: GameTagChiplet
-// Dependencies: [19, 21, 5310, 9483, 9492, 9461, 6027, 2]
+// Dependencies: [19, 21, 5315, 9493, 9502, 9471, 6042, 2]
 
-// Module 20328 (GameTagChiplet)
+// Module 20357 (GameTagChiplet)
 import Fragment from "Fragment" /* 21 */;
-import GuildTag from "GuildTag" /* 9461 */;
-import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9483 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9492 */;
+import GuildTag from "GuildTag" /* 9471 */;
+import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9493 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9502 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let tmp3;
-const FastImageDefault = tmp3(6027);
+const FastImageDefault = tmp3(6042);
 const jsx = Fragment.jsx;
 let closure_4 = createStyles.createStyles({ container: { flexShrink: 1, minWidth: 0, overflow: "hidden" }, text: { flexShrink: 1, minWidth: 0 }, image: { width: 12, height: 12 } });
 const memoResult = react.memo(function GameTagChiplet(game) {

@@ -1,17 +1,17 @@
-// Module ID: 5174
-// Function ID: 5175
+// Module ID: 5179
+// Function ID: 5180
 // Name: GuildStore
-// Dependencies: [5175, 5178, 5180, 502, 5177, 5182, 11, 5183, 5186, 2]
+// Dependencies: [5180, 5183, 5185, 502, 5182, 5187, 11, 5188, 5191, 2]
 
-// Module 5174 (GuildStore)
+// Module 5179 (GuildStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import SetUtils from "SetUtils" /* 5177 */;
-import LibdiscoreStore2 from "LibdiscoreStore" /* 5178 */;
-import PseudoGuildLookup from "PseudoGuildLookup" /* 5182 */;
-import GuildRecordUtilsAll from "GuildRecordUtils" /* 5183 */;
-import libdiscoreExperiments from "libdiscoreExperiments" /* 5186 */;
-import PlainRecord from "PlainRecord" /* 5175 */;
-import GuildRecord from "GuildRecord" /* 5180 */;
+import SetUtils from "SetUtils" /* 5182 */;
+import LibdiscoreStore2 from "LibdiscoreStore" /* 5183 */;
+import PseudoGuildLookup from "PseudoGuildLookup" /* 5187 */;
+import GuildRecordUtilsAll from "GuildRecordUtils" /* 5188 */;
+import libdiscoreExperiments from "libdiscoreExperiments" /* 5191 */;
+import PlainRecord from "PlainRecord" /* 5180 */;
+import GuildRecord from "GuildRecord" /* 5185 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 
@@ -57,17 +57,23 @@ class GuildStore extends LibdiscoreStore {
     applyArgumentsResult.database = applyArgumentsResult.addKVDatabase("guilds", createGuildRecordFromRust);
     applyArgumentsResult.getGuild = function getGuild(guildId) {
       if (null != guildId) {
-        let guildRecord;
+        let value;
         const obj = PseudoGuildLookup;
-        const pseudoGuild = obj.getPseudoGuild(guildId);
-        if (null != pseudoGuild) {
-          const identity = pseudoGuild.identity;
-          guildRecord = identity.getGuildRecord();
+        const tmp = require;
+        if (obj.isPseudoGuildViewId(guildId)) {
+          const tmpResult = tmp(5187);
+          const pseudoGuild = tmpResult.getPseudoGuild(guildId);
+          let guildRecord;
+          if (pseudoGuild != null) {
+            const identity = pseudoGuild.identity;
+            guildRecord = identity.getGuildRecord();
+          }
+          value = guildRecord;
         } else {
           const database = require.database;
-          guildRecord = database.get(guildId);
+          value = database.get(guildId);
         }
-        return guildRecord;
+        return value;
       }
     };
     let database = applyArgumentsResult.database;
@@ -84,6 +90,11 @@ class GuildStore extends LibdiscoreStore {
       return obj.keys(arg0);
     });
     return applyArgumentsResult;
+  }
+  initialize() {
+    const syncWith = this.syncWith;
+    const obj = PseudoGuildLookup;
+    syncWith(obj.getPseudoGuildAvailabilityStores(), () => true);
   }
   stateWrapper() {
     return this.database;

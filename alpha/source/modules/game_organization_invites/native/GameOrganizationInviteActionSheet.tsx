@@ -1,23 +1,23 @@
-// Module ID: 15539
-// Function ID: 15540
+// Module ID: 15576
+// Function ID: 15577
 // Name: GameOrganizationInviteActionSheet
-// Dependencies: [19, 17, 5174, 11667, 21, 5310, 575, 10816, 15540, 15541, 504, 5838, 1267, 15535, 15538, 1114, 2693, 7779, 5830, 5831, 7491, 15542, 15543, 2]
+// Dependencies: [19, 17, 5179, 11677, 21, 5315, 575, 10826, 15577, 15578, 504, 5853, 1267, 15572, 15575, 1114, 2696, 7794, 5845, 5846, 7506, 15579, 15580, 2]
 // Exports: default
 
-// Module 15539 (GameOrganizationInviteActionSheet)
+// Module 15576 (GameOrganizationInviteActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef2693 from "module_2693" /* 2693 */;
-import useTrackImpressionDefault from "useTrackImpression" /* 5838 */;
-import UserPlaceholderRowDefault from "UserPlaceholderRow" /* 10816 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11667 */;
-import useLinkedGameOrganizationDisplayNounDefault from "useLinkedGameOrganizationDisplayNoun" /* 15538 */;
-import useGameOrganizationInviteSuggestionsDefault from "useGameOrganizationInviteSuggestions" /* 15540 */;
-import useLinkedGameOrganizationInviteSenderDefault from "useLinkedGameOrganizationInviteSender" /* 15541 */;
+import _modDef2696 from "module_2696" /* 2696 */;
+import useTrackImpressionDefault from "useTrackImpression" /* 5853 */;
+import UserPlaceholderRowDefault from "UserPlaceholderRow" /* 10826 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11677 */;
+import useLinkedGameOrganizationDisplayNounDefault from "useLinkedGameOrganizationDisplayNoun" /* 15575 */;
+import useGameOrganizationInviteSuggestionsDefault from "useGameOrganizationInviteSuggestions" /* 15577 */;
+import useLinkedGameOrganizationInviteSenderDefault from "useLinkedGameOrganizationInviteSender" /* 15578 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5174 */;
+import GuildStore from "GuildStore" /* 5179 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -97,44 +97,44 @@ export default function GameOrganizationInviteActionSheet(guildId) {
     gameOrganizationId = stateFromStores.gameOrganizationId;
   }
   tmp8(obj2);
-  const tmp6Result = guildId(15535);
+  const tmp6Result = guildId(15572);
   const data = tmp6Result.useLinkedGameOrganization(guildId).data;
   const tmp12 = useLinkedGameOrganizationDisplayNounDefault(guildId);
   if (null != data) {
     const intl2 = tmp6(1114).intl;
     const obj4 = { orgName: data.name, displayNoun: tmp12 };
-    formatToPlainStringResult = intl2.formatToPlainString(tmp2(2693).VGOQ4v, obj4);
+    formatToPlainStringResult = intl2.formatToPlainString(tmp2(2696).VGOQ4v, obj4);
   } else {
     const intl = tmp6(1114).intl;
     const obj5 = { displayNoun: tmp12 };
-    formatToPlainStringResult = intl.formatToPlainString(tmp2(2693).BBk7Qw, obj5);
+    formatToPlainStringResult = intl.formatToPlainString(tmp2(2696).BBk7Qw, obj5);
   }
   const obj6 = { scrollable: true, startExpanded: true, dismissAccessibilityLabel: intl3.string(guildId(1114).t.cpT0Cq), header: closure_7(Stack, obj7), children: tmp14Result2 };
-  const ActionSheet = tmp6(7779).ActionSheet;
+  const ActionSheet = tmp6(7794).ActionSheet;
   intl3 = tmp6(1114).intl;
   obj7 = { spacing: nativeDefault.space.PX_16, style: tmp.header, children: items2 };
-  Stack = tmp6(5830).Stack;
+  Stack = tmp6(5845).Stack;
   const obj8 = { spacing: nativeDefault.space.PX_4, children: items1 };
-  const Stack2 = tmp6(5830).Stack;
-  const obj9 = { variant: "heading-md/semibold", color: "text-strong", style: tmp.centeredText, children: intl4.formatToPlainString(_modDef2693.EnTIIr, { displayNoun: tmp12 }) };
-  const Heading = tmp6(5831).Heading;
+  const Stack2 = tmp6(5845).Stack;
+  const obj9 = { variant: "heading-md/semibold", color: "text-strong", style: tmp.centeredText, children: intl4.formatToPlainString(_modDef2696.EnTIIr, { displayNoun: tmp12 }) };
+  const Heading = tmp6(5846).Heading;
   intl4 = tmp6(1114).intl;
   items1 = [closure_6(Heading, obj9), ];
   const obj10 = { variant: "body-sm/normal", color: "text-subtle", style: tmp.centeredText, children: formatToPlainStringResult };
-  items1[1] = closure_6(guildId(5831).Text, obj10);
+  items1[1] = closure_6(guildId(5846).Text, obj10);
   items2 = [closure_7(Stack2, obj8), ];
   const obj11 = { spacing: nativeDefault.space.PX_8, children: items3 };
-  const Stack3 = tmp6(5830).Stack;
-  const obj12 = { size: "md", round: true, onChange: search, placeholder: intl5.formatToPlainString(_modDef2693.cRK6SQ, { displayNoun: tmp12 }) };
-  const SearchBar = tmp6(7491).SearchBar;
+  const Stack3 = tmp6(5845).Stack;
+  const obj12 = { size: "md", round: true, onChange: search, placeholder: intl5.formatToPlainString(_modDef2696.cRK6SQ, { displayNoun: tmp12 }) };
+  const SearchBar = tmp6(7506).SearchBar;
   intl5 = tmp6(1114).intl;
   items3 = [closure_6(SearchBar, obj12), ];
   let tmp14Result = null;
   if (!isLoading) {
     tmp14Result = null;
     if (!hasNoFriends) {
-      const obj13 = { variant: "body-sm/normal", color: "text-subtle", children: intl6.formatToPlainString(_modDef2693.yKyx41, obj14) };
-      const Text = tmp6(5831).Text;
+      const obj13 = { variant: "body-sm/normal", color: "text-subtle", children: intl6.formatToPlainString(_modDef2696.yKyx41, obj14) };
+      const Text = tmp6(5846).Text;
       intl6 = tmp6(1114).intl;
       obj14 = { days };
       tmp14Result = tmp14(Text, obj13);
@@ -146,10 +146,10 @@ export default function GameOrganizationInviteActionSheet(guildId) {
     tmp14Result2 = tmp14(Loading, {});
   } else if (hasNoFriends) {
     const obj15 = { displayNoun: tmp12 };
-    tmp14Result2 = tmp14(tmp2(15542), obj15);
+    tmp14Result2 = tmp14(tmp2(15579), obj15);
   } else {
     const obj16 = { users, getSendState, onInvite: handleInvite };
-    tmp14Result2 = tmp14(tmp2(15543), obj16);
+    tmp14Result2 = tmp14(tmp2(15580), obj16);
   }
   return closure_6(ActionSheet, obj6);
 };

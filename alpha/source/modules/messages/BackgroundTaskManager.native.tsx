@@ -1,13 +1,13 @@
-// Module ID: 11155
-// Function ID: 11156
+// Module ID: 11165
+// Function ID: 11166
 // Name: BackgroundTaskManager
-// Dependencies: [5, 17, 1382, 11156, 11159, 2]
+// Dependencies: [5, 17, 1382, 11166, 11169, 2]
 // Exports: backgroundify, endBackgroundTask
 
-// Module 11155 (BackgroundTaskManager)
+// Module 11165 (BackgroundTaskManager)
 import react_native from "react-native" /* 17 */;
-import ForegroundServiceManagerDefault from "ForegroundServiceManager" /* 11156 */;
-import ForegroundServiceManagerTypes from "ForegroundServiceManagerTypes" /* 11159 */;
+import ForegroundServiceManagerDefault from "ForegroundServiceManager" /* 11166 */;
+import ForegroundServiceManagerTypes from "ForegroundServiceManagerTypes" /* 11169 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import size from "module_2" /* 2 */;
@@ -67,7 +67,7 @@ function backgroundify(arg0, arg1) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;

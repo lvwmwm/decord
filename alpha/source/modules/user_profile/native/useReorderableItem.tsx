@@ -1,17 +1,17 @@
-// Module ID: 15122
-// Function ID: 15123
+// Module ID: 15163
+// Function ID: 15164
 // Name: useReorderableItem
-// Dependencies: [19, 1660, 15119, 1713, 5742, 5857, 6766, 15123, 7094, 1114, 5319, 2]
+// Dependencies: [19, 1661, 15160, 1714, 5757, 5872, 6781, 15164, 7109, 1114, 5324, 2]
 // Exports: default
 
-// Module 15122 (useReorderableItem)
-import _mod1660 from "module_1660" /* 1660 */;
-import _mod1713 from "module_1713" /* 1713 */;
-import HapticUtils from "HapticUtils" /* 5742 */;
-import timing_timing from "timing/timing" /* 5857 */;
-import timingPresets from "timingPresets" /* 6766 */;
-import ReorderUtils from "ReorderUtils" /* 15119 */;
-import useReorderAutoScroll from "useReorderAutoScroll" /* 15123 */;
+// Module 15163 (useReorderableItem)
+import _mod1661 from "module_1661" /* 1661 */;
+import _mod1714 from "module_1714" /* 1714 */;
+import HapticUtils from "HapticUtils" /* 5757 */;
+import timing_timing from "timing/timing" /* 5872 */;
+import timingPresets from "timingPresets" /* 6781 */;
+import ReorderUtils from "ReorderUtils" /* 15160 */;
+import useReorderAutoScroll from "useReorderAutoScroll" /* 15164 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -25,7 +25,7 @@ let closure_7 = { code: "(function useReorderableItemTsx4(){let[isDropping,isDra
 let closure_8 = { code: "(function useReorderableItemTsx5(hasSettled){let[isDropping]=this.__closure;if(hasSettled){isDropping.set(false);}})" };
 let closure_9 = { code: "(function handleStart_useReorderableItemTsx6(source){let[isAnyDragActive,isDragging,activeGesture,dragStartIndex,orderShared,id,dragOrigin,positionX,positionY,measure,scrollRef,dragViewport,liftScale,scale,withTiming,timingStandard,scheduleOnRN,triggerHapticFeedback,HapticFeedbackTypes]=this.__closure;if(isAnyDragActive.get()){return;}isAnyDragActive.set(true);isDragging.set(true);activeGesture.set(source);dragStartIndex.set(orderShared.get().indexOf(id));dragOrigin.set({x:positionX.get(),y:positionY.get()});const viewport=measure(scrollRef);dragViewport.set(viewport==null?null:{pageY:viewport.pageY,height:viewport.height});if(liftScale!=null){scale.set(withTiming(liftScale,timingStandard));}scheduleOnRN(triggerHapticFeedback,HapticFeedbackTypes.DRAG_AND_DROP_START);})" };
 let closure_10 = { code: "(function handleChange_useReorderableItemTsx7(source,event){let[activeGesture,axes,positionX,positionY,reslot,autoScrollSpeed,getAutoScrollSpeed,dragViewport]=this.__closure;if(activeGesture.get()!==source){return;}if(axes==='xy'){positionX.set(positionX.get()+event.changeX);}positionY.set(positionY.get()+event.changeY);reslot();autoScrollSpeed.set(getAutoScrollSpeed(event.absoluteY,dragViewport.get()));})" };
-let closure_11 = { code: "(function handleFinalize_useReorderableItemTsx8(source,success){let[activeGesture,autoScrollSpeed,dragViewport,dragStartIndex,orderShared,id,moveItem,getOffsetForSlot,isDropping,axes,positionX,withTiming,timingStandard,positionY,liftScale,scale,isDragging,isAnyDragActive,scheduleOnRN,triggerHapticFeedback,HapticFeedbackTypes,onCommitOrder,onMove]=this.__closure;if(activeGesture.get()!==source){return;}activeGesture.set(null);autoScrollSpeed.set(0);dragViewport.set(null);const from=dragStartIndex.get();let order=orderShared.get();let slot=order.indexOf(id);if(!success&&slot>=0&&from>=0&&slot!==from){order=moveItem(order,slot,from);orderShared.set(order);slot=from;}if(slot>=0){const target=getOffsetForSlot(slot,order);isDropping.set(true);if(axes==='xy'){positionX.set(withTiming(target.x,timingStandard));}positionY.set(withTiming(target.y,timingStandard));}if(liftScale!=null){scale.set(withTiming(1,timingStandard));}isDragging.set(false);isAnyDragActive.set(false);scheduleOnRN(triggerHapticFeedback,HapticFeedbackTypes.DRAG_AND_DROP_END);if(!success||slot<0||slot===from){return;}if(onCommitOrder!=null){scheduleOnRN(onCommitOrder,order);}else if(onMove!=null&&from>=0){scheduleOnRN(onMove,from,slot);}})" };
+let closure_11 = { code: "(function handleFinalize_useReorderableItemTsx8(source,success){let[activeGesture,autoScrollSpeed,dragViewport,dragStartIndex,orderShared,id,moveItem,getOffsetForSlot,isDropping,axes,positionX,withTiming,timingStandard,positionY,liftScale,scale,isDragging,isAnyDragActive,scheduleOnRN,triggerHapticFeedback,HapticFeedbackTypes,onCommitOrder,onMove]=this.__closure;if(activeGesture.get()!==source){return;}activeGesture.set(null);autoScrollSpeed.set(0);dragViewport.set(null);const from=dragStartIndex.get();let order=orderShared.get();let slot=order.indexOf(id);if(!success&&slot>=0&&from>=0&&slot!==from){order=moveItem(order,slot,from);orderShared.set(order);slot=from;}if(slot>=0){const target=getOffsetForSlot(slot,order);isDropping.set(true);if(axes==='xy'){positionX.set(withTiming(target.x,timingStandard));}positionY.set(withTiming(target.y,timingStandard));}if(liftScale!=null){scale.set(withTiming(1,timingStandard));}isDragging.set(false);isAnyDragActive.set(false);scheduleOnRN(triggerHapticFeedback,HapticFeedbackTypes.DRAG_AND_DROP_END);if(!success||slot<0||slot===from){return;}if(onCommitOrder!=null){scheduleOnRN(onCommitOrder,order,{id:id,fromIndex:from,toIndex:slot});}else if(onMove!=null&&from>=0){scheduleOnRN(onMove,from,slot);}})" };
 let closure_12 = { code: "(function useReorderableItemTsx9(_event,manager){manager.activate();})" };
 let closure_13 = { code: "(function useReorderableItemTsx10(){let[handleStart]=this.__closure;handleStart('handle');})" };
 let closure_14 = { code: "(function useReorderableItemTsx11(event){let[handleChange]=this.__closure;handleChange('handle',event);})" };
@@ -94,7 +94,7 @@ export default function useReorderableItem(id) {
   const sharedValue = obj.useSharedValue(false);
   let obj2 = id(axes[1]);
   const sharedValue1 = obj2.useSharedValue(false);
-  const obj3 = id(axes[1]);
+  let obj3 = id(axes[1]);
   const sharedValue2 = obj3.useSharedValue(null);
   closure_14 = liftScale.useRef(undefined);
   const obj5 = id(axes[1]);
@@ -287,14 +287,14 @@ export default function useReorderableItem(id) {
     let tmp = isAnyDragActive;
     let tmp2 = sharedValue;
     let tmp5 = orderShared;
-    items[10] = _mod1660.measure;
+    items[10] = _mod1661.measure;
     items[11] = scrollRef;
     items[12] = sharedValue3;
     items[13] = liftScale;
     items[14] = sharedValue8;
     items[15] = timing_timing.withTiming;
     items[16] = timingPresets.timingStandard;
-    items[17] = _mod1713.scheduleOnRN;
+    items[17] = _mod1714.scheduleOnRN;
     items[18] = HapticUtils.triggerHapticFeedback;
     items[19] = HapticUtils.HapticFeedbackTypes;
     [tmp14, tmp15, tmp16, tmp17, tmp18, tmp19, tmp20, tmp21, tmp22, tmp23, tmp24, tmp25, tmp26, tmp27, tmp28, tmp29, tmp30, tmp31, tmp32, tmp33] = items;
@@ -331,6 +331,7 @@ export default function useReorderableItem(id) {
     handleStart.__initData = tmp14;
     const items2 = [closure_10, tmp3, axes, tmp7, tmp8, callback, autoScrollSpeed, , ];
     let tmp34 = axes;
+    let tmp35 = autoScrollSpeed;
     items2[7] = useReorderAutoScroll.getAutoScrollSpeed;
     items2[8] = sharedValue3;
     [tmp36, tmp37, tmp38, tmp39, tmp40, tmp41, tmp42, tmp43, tmp44] = items2;
@@ -348,7 +349,7 @@ export default function useReorderableItem(id) {
     handleChange.__closure = items3;
     handleChange.__workletHash = 13368674456596;
     handleChange.__initData = tmp36;
-    const items4 = [closure_11, tmp3, autoScrollSpeed, tmp11, sharedValue4, tmp5, id, tmp9(15119).moveItem, getOffsetForSlot, sharedValue1, tmp34, tmp7, tmp9(5857).withTiming, tmp9(6766).timingStandard, tmp8, liftScale, sharedValue8, tmp2, tmp, tmp9(1713).scheduleOnRN, tmp9(5742).triggerHapticFeedback, tmp9(5742).HapticFeedbackTypes, onCommitOrder, onMove];
+    const items4 = [closure_11, tmp3, tmp35, tmp11, sharedValue4, tmp5, id, tmp9(15160).moveItem, getOffsetForSlot, sharedValue1, tmp34, tmp7, tmp9(5872).withTiming, tmp9(6781).timingStandard, tmp8, liftScale, sharedValue8, tmp2, tmp, tmp9(1714).scheduleOnRN, tmp9(5757).triggerHapticFeedback, tmp9(5757).HapticFeedbackTypes, onCommitOrder, onMove];
     let c1;
     let c2;
     let c3;
@@ -383,11 +384,12 @@ export default function useReorderableItem(id) {
         const index = value2.indexOf(c5);
         let tmp2 = index;
         let tmp3 = value2;
-        const obj2 = _undefined5;
+        const obj3 = _undefined5;
         const tmp = !arg1 && index >= 0 && value >= 0 && index !== value;
+        const tmp47 = c5;
         if (tmp) {
           const tmp5 = _undefined6(value2, index, value);
-          const result3 = obj2.set(tmp5);
+          const result3 = obj3.set(tmp5);
           tmp2 = value;
           tmp3 = tmp5;
         }
@@ -414,15 +416,16 @@ export default function useReorderableItem(id) {
         }
         if (!tmp32) {
           if (null != c21) {
-            _undefined15(c21, tmp3);
+            const obj2 = { id: tmp47, fromIndex: value, toIndex: tmp2 };
+            _undefined15(tmp33, tmp3, obj2);
           } else {
-            let tmp34 = null != c22;
-            const tmp33 = c22;
-            if (tmp34) {
-              tmp34 = value >= 0;
+            let tmp35 = null != c22;
+            const tmp34 = c22;
+            if (tmp35) {
+              tmp35 = value >= 0;
             }
-            if (tmp34) {
-              _undefined15(tmp33, value, tmp2);
+            if (tmp35) {
+              _undefined15(tmp34, value, tmp2);
             }
           }
         }
@@ -430,9 +433,9 @@ export default function useReorderableItem(id) {
     }
     const items5 = [tmp46, tmp47, tmp48, tmp49, tmp50, tmp51, tmp52, tmp53, tmp54, tmp55, tmp56, tmp57, tmp58, tmp59, tmp60, tmp61, tmp62, tmp63, tmp64, tmp65, tmp66, tmp67, tmp68];
     handleFinalize.__closure = items5;
-    handleFinalize.__workletHash = 368677070125;
+    handleFinalize.__workletHash = 12769904275426;
     handleFinalize.__initData = tmp45;
-    const Gesture = tmp9(7094).Gesture;
+    const Gesture = tmp9(7109).Gesture;
     const PanResult = Gesture.Pan();
     const items6 = [closure_12];
     [tmp70] = items6;
@@ -474,7 +477,7 @@ export default function useReorderableItem(id) {
     const onStartResult = onTouchesDownResult.onStart(useReorderableItemTsx10);
     const onChangeResult = onStartResult.onChange(useReorderableItemTsx11);
     const onFinalizeResult = onChangeResult.onFinalize(useReorderableItemTsx12);
-    const Gesture2 = tmp9(7094).Gesture;
+    const Gesture2 = tmp9(7109).Gesture;
     const PanResult1 = Gesture2.Pan();
     let result = PanResult1.activateAfterLongPress(100);
     let result1 = result.requireExternalGestureToFail(closure_14);
@@ -541,8 +544,8 @@ export default function useReorderableItem(id) {
         const value = orderShared.get();
         const index = value.indexOf(id);
         let num2 = 1;
-        const clamp = _mod1660.clamp;
-        _mod1660;
+        const clamp = _mod1661.clamp;
+        _mod1661;
         const obj = orderShared;
         if ("moveup" === actionName) {
           num2 = -1;
@@ -553,12 +556,12 @@ export default function useReorderableItem(id) {
             const tmp4Result = ReorderUtils;
             const moveItemResult = tmp4Result.moveItem(value, index, clampResult);
             const result = obj.set(moveItemResult);
-            if (null != onCommitOrder) {
-              onCommitOrder(moveItemResult);
-            } else if (onMove != null) {
-              onMove(index, clampResult);
+            if (null == onCommitOrder) {
+              if (onMove != null) {
+                onMove(index, clampResult);
+              }
             }
-            const AccessibilityAnnouncer = tmp4(5319).AccessibilityAnnouncer;
+            const AccessibilityAnnouncer = tmp4(5324).AccessibilityAnnouncer;
             AccessibilityAnnouncer.announce(closure_8(index + 1, clampResult + 1));
           }
         }

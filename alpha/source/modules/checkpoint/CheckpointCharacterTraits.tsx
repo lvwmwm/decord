@@ -1,28 +1,28 @@
-// Module ID: 6288
-// Function ID: 6289
+// Module ID: 6303
+// Function ID: 6304
 // Name: CheckpointCharacterTraits
-// Dependencies: [6289, 6287, 6244, 6290, 6492, 6351, 6523, 6322, 6552, 6581, 6291, 2]
+// Dependencies: [6304, 6302, 6259, 6305, 6507, 6366, 6538, 6337, 6567, 6596, 6306, 2]
 // Exports: getCharacterFromTraits, getCharacterLayerOrdering, getOutfitColorOptionIds, getOutfitDefaultOptionId, getTraitOptionRarity, isTraitNoneOptionId, isTraitSelectionLocked
 
-// Module 6288 (CheckpointCharacterTraits)
-import CheckpointTraitRarity from "CheckpointTraitRarity" /* 6244 */;
-import CheckpointTraitConfig from "CheckpointTraitConfig" /* 6287 */;
-import CheckpointTrait from "CheckpointTrait" /* 6289 */;
-import CheckpointCharacterAssets from "CheckpointCharacterAssets" /* 6290 */;
-import CheckpointCharacterBase from "CheckpointCharacterBase" /* 6291 */;
-import CheckpointCharacterShoes from "CheckpointCharacterShoes" /* 6322 */;
-import CheckpointCharacterOutfit from "CheckpointCharacterOutfit" /* 6351 */;
-import CheckpointCharacterFace from "CheckpointCharacterFace" /* 6492 */;
-import CheckpointCharacterHat from "CheckpointCharacterHat" /* 6523 */;
-import CheckpointCharacterWearable from "CheckpointCharacterWearable" /* 6552 */;
-import CheckpointCharacterAura from "CheckpointCharacterAura" /* 6581 */;
+// Module 6303 (CheckpointCharacterTraits)
+import CheckpointTraitRarity from "CheckpointTraitRarity" /* 6259 */;
+import CheckpointTraitConfig from "CheckpointTraitConfig" /* 6302 */;
+import CheckpointTrait from "CheckpointTrait" /* 6304 */;
+import CheckpointCharacterAssets from "CheckpointCharacterAssets" /* 6305 */;
+import CheckpointCharacterBase from "CheckpointCharacterBase" /* 6306 */;
+import CheckpointCharacterShoes from "CheckpointCharacterShoes" /* 6337 */;
+import CheckpointCharacterOutfit from "CheckpointCharacterOutfit" /* 6366 */;
+import CheckpointCharacterFace from "CheckpointCharacterFace" /* 6507 */;
+import CheckpointCharacterHat from "CheckpointCharacterHat" /* 6538 */;
+import CheckpointCharacterWearable from "CheckpointCharacterWearable" /* 6567 */;
+import CheckpointCharacterAura from "CheckpointCharacterAura" /* 6596 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require;
 
-const f92589 = (item) => typeof item === "number";
-const f925902 = (arg0) => set1.has(arg0);
+const f92791 = (item) => typeof item === "number";
+const f927922 = (arg0) => set1.has(arg0);
 function getVisibleTraitRarities(item, stats) {
   let c0;
   let tmp = null;
@@ -38,7 +38,7 @@ function getVisibleTraitRarities(item, stats) {
         prop = null;
       }
       tmp = prop;
-    } else if (tmp3(6289).CheckpointTrait.OUTFIT === item) {
+    } else if (tmp3(6304).CheckpointTrait.OUTFIT === item) {
       const messages = stats.messages;
       let prop1;
       if (messages != null) {
@@ -48,7 +48,7 @@ function getVisibleTraitRarities(item, stats) {
         prop1 = null;
       }
       tmp = prop1;
-    } else if (tmp3(6289).CheckpointTrait.HAT === item) {
+    } else if (tmp3(6304).CheckpointTrait.HAT === item) {
       const guilds = stats.guilds;
       let prop2;
       if (guilds != null) {
@@ -61,7 +61,7 @@ function getVisibleTraitRarities(item, stats) {
         prop2 = null;
       }
       tmp = prop2;
-    } else if (tmp3(6289).CheckpointTrait.SHOES === item) {
+    } else if (tmp3(6304).CheckpointTrait.SHOES === item) {
       const emojis = stats.emojis;
       let prop3;
       if (emojis != null) {
@@ -71,7 +71,7 @@ function getVisibleTraitRarities(item, stats) {
         prop3 = null;
       }
       tmp = prop3;
-    } else if (tmp3(6289).CheckpointTrait.WEARABLE === item) {
+    } else if (tmp3(6304).CheckpointTrait.WEARABLE === item) {
       const games2 = stats.games;
       let prop4;
       if (games2 != null) {
@@ -81,7 +81,7 @@ function getVisibleTraitRarities(item, stats) {
         prop4 = null;
       }
       tmp = prop4;
-    } else if (tmp3(6289).CheckpointTrait.AURA === item) {
+    } else if (tmp3(6304).CheckpointTrait.AURA === item) {
       const games = stats.games;
       let prop5;
       if (games != null) {
@@ -91,7 +91,7 @@ function getVisibleTraitRarities(item, stats) {
         prop5 = null;
       }
       tmp = prop5;
-    } else if (tmp3(6289).CheckpointTrait.BASE === item) {
+    } else if (tmp3(6304).CheckpointTrait.BASE === item) {
       tmp = null;
     }
   }
@@ -110,7 +110,7 @@ function getVisibleTraitRarities(item, stats) {
 }
 let set = new Set(Object.values(CheckpointTraitRarity.CheckpointTraitRarity));
 const set1 = new Set(Object.values(CheckpointTrait.CheckpointTrait));
-const f92590 = f925902;
+const f92792 = f927922;
 let obj = {};
 obj[CheckpointTrait.CheckpointTrait.FACE] = CheckpointTraitConfig.CHECKPOINT_FACE_OPTION_TO_RARITY;
 obj[CheckpointTrait.CheckpointTrait.OUTFIT] = CheckpointTraitConfig.CHECKPOINT_OUTFIT_OPTION_TO_RARITY;
@@ -130,25 +130,25 @@ obj2[CheckpointTrait.CheckpointTrait.BASE] = CheckpointCharacterAssets.CHARACTER
 const obj3 = {};
 const FACE = CheckpointTrait.CheckpointTrait.FACE;
 let values = Object.values(CheckpointCharacterFace.CheckpointCharacterFace);
-obj3[FACE] = values.filter(f92589);
+obj3[FACE] = values.filter(f92791);
 const OUTFIT = CheckpointTrait.CheckpointTrait.OUTFIT;
 const values8 = Object.values(CheckpointCharacterOutfit.CheckpointCharacterOutfit);
-obj3[OUTFIT] = values8.filter(f92589);
+obj3[OUTFIT] = values8.filter(f92791);
 const HAT = CheckpointTrait.CheckpointTrait.HAT;
 const values9 = Object.values(CheckpointCharacterHat.CheckpointCharacterHat);
-obj3[HAT] = values9.filter(f92589);
+obj3[HAT] = values9.filter(f92791);
 const SHOES = CheckpointTrait.CheckpointTrait.SHOES;
 const values10 = Object.values(CheckpointCharacterShoes.CheckpointCharacterShoes);
-obj3[SHOES] = values10.filter(f92589);
+obj3[SHOES] = values10.filter(f92791);
 const WEARABLE = CheckpointTrait.CheckpointTrait.WEARABLE;
 const values11 = Object.values(CheckpointCharacterWearable.CheckpointCharacterWearable);
-obj3[WEARABLE] = values11.filter(f92589);
+obj3[WEARABLE] = values11.filter(f92791);
 const AURA = CheckpointTrait.CheckpointTrait.AURA;
 const values12 = Object.values(CheckpointCharacterAura.CheckpointCharacterAura);
-obj3[AURA] = values12.filter(f92589);
+obj3[AURA] = values12.filter(f92791);
 const BASE = CheckpointTrait.CheckpointTrait.BASE;
 const values13 = Object.values(CheckpointCharacterBase.CheckpointCharacterBase);
-obj3[BASE] = values13.filter(f92589);
+obj3[BASE] = values13.filter(f92791);
 const obj4 = {};
 obj4[CheckpointTrait.CheckpointTrait.OUTFIT] = CheckpointCharacterOutfit.CheckpointCharacterOutfit.NONE;
 obj4[CheckpointTrait.CheckpointTrait.HAT] = CheckpointCharacterHat.CheckpointCharacterHat.NONE;
@@ -230,7 +230,7 @@ obj5[CheckpointCharacterOutfit.CheckpointCharacterOutfit.MAGICAL_FROST] = Checkp
 obj5[CheckpointCharacterOutfit.CheckpointCharacterOutfit.MAGICAL_CITRINE] = CheckpointCharacterOutfit.CheckpointCharacterOutfit.MAGICAL_DEFAULT;
 let closure_8 = {};
 const values14 = Object.values(CheckpointCharacterOutfit.CheckpointCharacterOutfit);
-const found = values14.filter(f92589);
+const found = values14.filter(f92791);
 const item = found.forEach((item) => {
   if (null != obj5[item]) {
     let items = closure_8[tmp];
@@ -250,7 +250,7 @@ export function getCharacterLayerOrdering(wearable) {
   const hasItem = CHECKPOINT_WEARABLE_LAYER_BACKGROUND.has(wearable);
   const tmp2 = CheckpointTraitConfig;
   const arr = hasItem ? tmp2.CHECKPOINT_LAYER_BACKGROUND_WEARABLE_ORDERING : tmp2.CHECKPOINT_LAYER_DEFAULT_ORDERING;
-  return arr.filter(f92590);
+  return arr.filter(f92792);
 }
 export const CHECKPOINT_TRAIT_TO_OPTION_ASSETS = obj2;
 export const CHECKPOINT_TRAIT_TO_OPTION_IDS = obj3;
@@ -266,7 +266,7 @@ export function getOutfitDefaultOptionId(character) {
 export function getTraitOptionRarity(item10034, item100342) {
   let tmp2;
   if (null != obj[item10034][item10034]) {
-    if (typeof f92590 === "function") {
+    if (typeof f92792 === "function") {
       if (closure_131_0.has(obj[item10034][item10034])) {
         tmp2 = tmp;
       }
@@ -291,7 +291,7 @@ export function isTraitSelectionLocked(item, arg1, savedCharacter) {
     let tmp8;
     let tmp4;
     if (null != obj[item][arg1]) {
-      if (typeof f92590 === "function") {
+      if (typeof f92792 === "function") {
         if (closure_131_0.has(obj[item][arg1])) {
           tmp4 = tmp11;
         }
@@ -332,32 +332,32 @@ export function getCharacterFromTraits(selectedCharacterTraits) {
   let NONE5;
   let ICY = selectedCharacterTraits[CheckpointTrait.CheckpointTrait.BASE];
   if (ICY == null) {
-    ICY = tmp(6291).CheckpointCharacterBase.ICY;
+    ICY = tmp(6306).CheckpointCharacterBase.ICY;
   }
   obj = { base: ICY, shoes: NONE, outfit: NONE2, face: CHILL, hat: NONE3, wearable: NONE4, aura: NONE5 };
-  NONE = selectedCharacterTraits[tmp(undefined, 6289).CheckpointTrait.SHOES];
+  NONE = selectedCharacterTraits[tmp(undefined, 6304).CheckpointTrait.SHOES];
   if (NONE == null) {
-    NONE = tmp(6322).CheckpointCharacterShoes.NONE;
+    NONE = tmp(6337).CheckpointCharacterShoes.NONE;
   }
-  NONE2 = selectedCharacterTraits[tmp(undefined, 6289).CheckpointTrait.OUTFIT];
+  NONE2 = selectedCharacterTraits[tmp(undefined, 6304).CheckpointTrait.OUTFIT];
   if (NONE2 == null) {
-    NONE2 = tmp(6351).CheckpointCharacterOutfit.NONE;
+    NONE2 = tmp(6366).CheckpointCharacterOutfit.NONE;
   }
-  CHILL = selectedCharacterTraits[tmp(undefined, 6289).CheckpointTrait.FACE];
+  CHILL = selectedCharacterTraits[tmp(undefined, 6304).CheckpointTrait.FACE];
   if (CHILL == null) {
-    CHILL = tmp(6492).CheckpointCharacterFace.CHILL;
+    CHILL = tmp(6507).CheckpointCharacterFace.CHILL;
   }
-  NONE3 = selectedCharacterTraits[tmp(undefined, 6289).CheckpointTrait.HAT];
+  NONE3 = selectedCharacterTraits[tmp(undefined, 6304).CheckpointTrait.HAT];
   if (NONE3 == null) {
-    NONE3 = tmp(6523).CheckpointCharacterHat.NONE;
+    NONE3 = tmp(6538).CheckpointCharacterHat.NONE;
   }
-  NONE4 = selectedCharacterTraits[tmp(undefined, 6289).CheckpointTrait.WEARABLE];
+  NONE4 = selectedCharacterTraits[tmp(undefined, 6304).CheckpointTrait.WEARABLE];
   if (NONE4 == null) {
-    NONE4 = tmp(6552).CheckpointCharacterWearable.NONE;
+    NONE4 = tmp(6567).CheckpointCharacterWearable.NONE;
   }
-  NONE5 = selectedCharacterTraits[tmp(undefined, 6289).CheckpointTrait.AURA];
+  NONE5 = selectedCharacterTraits[tmp(undefined, 6304).CheckpointTrait.AURA];
   if (NONE5 == null) {
-    NONE5 = tmp(6581).CheckpointCharacterAura.NONE;
+    NONE5 = tmp(6596).CheckpointCharacterAura.NONE;
   }
   return obj;
 }

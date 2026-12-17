@@ -1,10 +1,10 @@
-// Module ID: 8022
-// Function ID: 8023
+// Module ID: 8038
+// Function ID: 8039
 // Name: useAccountLinkStepTracking
 // Dependencies: [19, 1071, 1259, 2]
 // Exports: useAccountLinkStepTracking
 
-// Module 8022 (useAccountLinkStepTracking)
+// Module 8038 (useAccountLinkStepTracking)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import react from "react" /* 19 */;

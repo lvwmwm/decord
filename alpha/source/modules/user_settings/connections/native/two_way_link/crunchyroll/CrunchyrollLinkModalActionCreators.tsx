@@ -1,11 +1,11 @@
-// Module ID: 8034
-// Function ID: 8035
+// Module ID: 8050
+// Function ID: 8051
 // Name: CrunchyrollLinkModalActionCreators
-// Dependencies: [5878, 8035, 2126, 2]
+// Dependencies: [5894, 8051, 2127, 2]
 
-// Module 8034 (CrunchyrollLinkModalActionCreators)
-import asyncRequire from "asyncRequire" /* 2126 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
+// Module 8050 (CrunchyrollLinkModalActionCreators)
+import asyncRequire from "asyncRequire" /* 2127 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5894 */;
 import size from "module_2" /* 2 */;
 
 const USER_SETTINGS_CONNECTIONS_CRUNCHYROLL_LINK_MODAL_KEY = "USER_SETTINGS_CONNECTIONS_CRUNCHYROLL_LINK_MODAL_KEY";
@@ -13,7 +13,7 @@ let obj = {
   showModal(locationStack) {
     const obj = ModalActionCreatorsDefault;
     const obj2 = { locationStack };
-    obj.pushLazy(asyncRequire(8035, dependencyMap.paths), obj2, USER_SETTINGS_CONNECTIONS_CRUNCHYROLL_LINK_MODAL_KEY);
+    obj.pushLazy(asyncRequire(8051, dependencyMap.paths), obj2, USER_SETTINGS_CONNECTIONS_CRUNCHYROLL_LINK_MODAL_KEY);
   },
   hideModal() {
     const obj = ModalActionCreatorsDefault;

@@ -1,9 +1,9 @@
-// Module ID: 14506
-// Function ID: 14507
+// Module ID: 14541
+// Function ID: 14542
 // Name: StageMusicStore
 // Dependencies: [504, 572, 2]
 
-// Module 14506 (StageMusicStore)
+// Module 14541 (StageMusicStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

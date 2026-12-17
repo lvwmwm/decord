@@ -1,9 +1,9 @@
-// Module ID: 6523
-// Function ID: 6524
+// Module ID: 6538
+// Function ID: 6539
 // Name: CheckpointCharacterHat
 // Dependencies: [2]
 
-// Module 6523 (CheckpointCharacterHat)
+// Module 6538 (CheckpointCharacterHat)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/CheckpointCharacterHat.tsx");

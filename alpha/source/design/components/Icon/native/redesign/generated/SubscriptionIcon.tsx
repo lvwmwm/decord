@@ -1,14 +1,14 @@
-// Module ID: 17161
-// Function ID: 17162
+// Module ID: 17197
+// Function ID: 17198
 // Name: SubscriptionIcon
-// Dependencies: [19, 21, 575, 6026, 17162, 2]
+// Dependencies: [19, 21, 575, 6041, 17198, 2]
 // Exports: SubscriptionIcon
 
-// Module 17161 (SubscriptionIcon)
+// Module 17197 (SubscriptionIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6026 */;
-import AssetRegistry from "AssetRegistry" /* 17162 */;
+import BaseIconImage2 from "BaseIconImage" /* 6041 */;
+import AssetRegistry from "AssetRegistry" /* 17198 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

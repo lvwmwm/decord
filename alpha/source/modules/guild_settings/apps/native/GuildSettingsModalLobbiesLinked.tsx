@@ -1,14 +1,14 @@
-// Module ID: 20901
-// Function ID: 20902
+// Module ID: 20930
+// Function ID: 20931
 // Name: GuildSettingsModalLobbiesLinked
-// Dependencies: [19, 5252, 1390, 1071, 21, 1507, 7743, 7018, 6927, 5927, 6825, 5822, 575, 20726, 12, 8325, 5830, 7480, 2]
+// Dependencies: [19, 5257, 1391, 1071, 21, 1508, 7758, 7033, 6942, 5943, 6840, 5837, 575, 20755, 12, 8333, 5845, 7495, 2]
 // Exports: default
 
-// Module 20901 (GuildSettingsModalLobbiesLinked)
+// Module 20930 (GuildSettingsModalLobbiesLinked)
 import Constants from "Constants" /* 1071 */;
 import react from "react" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5252 */;
-import UserStore from "UserStore" /* 1390 */;
+import RelationshipStore from "RelationshipStore" /* 5257 */;
+import UserStore from "UserStore" /* 1391 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -23,15 +23,15 @@ function SyncingToGamesItem(channels) {
   channels = channels.channels;
   const isOnlySection = channels.isOnlySection;
   const applicationId = channels.applicationId;
-  let obj = channels(1507);
+  let obj = channels(1508);
   dependencyMap = obj.useNavigation();
-  let obj2 = channels(7743);
+  let obj2 = channels(7758);
   const getOrFetchApplication = obj2.useGetOrFetchApplication(applicationId);
   let tmp5Result = null;
   const tmp = channels;
   if (0 !== channels.length) {
     let name;
-    const TableRowGroup = tmp(7018).TableRowGroup;
+    const TableRowGroup = tmp(7033).TableRowGroup;
     const tmp5 = closure_6;
     if (getOrFetchApplication != null) {
       name = getOrFetchApplication.name;
@@ -109,7 +109,7 @@ export default function GuildSettingsModalLobbiesLinked(arg0) {
   const obj4 = { children: items1 };
   const obj5 = { contentContainerStyle: items, children: closure_6(Stack, obj7) };
   const obj6 = { paddingTop: keys(575).space.PX_16 };
-  const Form = require("module_8325").Form;
+  const Form = require("module_8333").Form;
   items = [obj6, contentContainerStyle];
   obj7 = {
     style: { paddingHorizontal: token },

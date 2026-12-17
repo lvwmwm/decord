@@ -1,19 +1,19 @@
-// Module ID: 10136
-// Function ID: 10137
+// Module ID: 10146
+// Function ID: 10147
 // Name: ForLaterCardHeader
-// Dependencies: [17, 5174, 21, 5310, 575, 7790, 504, 6778, 10137, 1189, 6866, 5927, 6825, 1114, 5831, 2]
+// Dependencies: [17, 5179, 21, 5315, 575, 7805, 504, 6793, 10147, 1189, 6881, 5943, 6840, 1114, 5846, 2]
 // Exports: ForLaterCardHeader
 
-// Module 10136 (ForLaterCardHeader)
+// Module 10146 (ForLaterCardHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import useChannelNameDefault from "useChannelName" /* 5927 */;
-import GuildIconDefault from "GuildIcon" /* 6778 */;
-import ChevronSmallRightIcon from "ChevronSmallRightIcon" /* 7790 */;
-import GroupDMAvatarDefault from "GroupDMAvatar" /* 10137 */;
-import GuildStore from "GuildStore" /* 5174 */;
+import useChannelNameDefault from "useChannelName" /* 5943 */;
+import GuildIconDefault from "GuildIcon" /* 6793 */;
+import ChevronSmallRightIcon from "ChevronSmallRightIcon" /* 7805 */;
+import GroupDMAvatarDefault from "GroupDMAvatar" /* 10147 */;
+import GuildStore from "GuildStore" /* 5179 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -27,7 +27,7 @@ function HeaderIcon(channel) {
   const obj = channel(504);
   const stateFromStores = obj.useStateFromStores(items, () => GuildStore.getGuild(channel.guild_id));
   if (null != stateFromStores) {
-    const obj2 = { guild: stateFromStores, size: channel(6778).GuildIconSizes.XSMALL };
+    const obj2 = { guild: stateFromStores, size: channel(6793).GuildIconSizes.XSMALL };
     const tmp13 = GuildIconDefault;
     tmp6Result = closure_5(tmp13, obj2);
   } else {
@@ -40,7 +40,7 @@ function HeaderIcon(channel) {
       const tmp10 = GroupDMAvatarDefault;
       tmp6Result = tmp6(tmp10, obj3);
     } else {
-      const obj4 = { style: tmp.dmIcon, children: closure_5(channel(6866).ChatIcon, { size: "xxs" }) };
+      const obj4 = { style: tmp.dmIcon, children: closure_5(channel(6881).ChatIcon, { size: "xxs" }) };
       tmp6Result = tmp6(View, obj4);
     }
   }
@@ -54,7 +54,7 @@ function ChannelName(channel) {
   const obj = channel(504);
   const stateFromStores = obj.useStateFromStores(items, () => GuildStore.getGuild(channel.guild_id));
   const tmp5 = useChannelNameDefault(channel, false);
-  const obj2 = channel(6825);
+  const obj2 = channel(6840);
   const channelIconComponentWithGuild = obj2.getChannelIconComponentWithGuild(channel, stateFromStores);
   let formatToPlainStringResult = tmp5;
   const isPrivateResult = channel.isPrivate() || null == channelIconComponentWithGuild;
@@ -73,7 +73,7 @@ function ChannelName(channel) {
   }
   items1 = [tmp12, ];
   const obj6 = { style: tmp.channelName, variant: "body-md/semibold", color: "mobile-text-heading-primary", lineClamp: 1, children: formatToPlainStringResult };
-  items1[1] = closure_5(channel(5831).Text, obj6);
+  items1[1] = closure_5(channel(5846).Text, obj6);
   return tmp10(tmp11, obj4);
 }
 const View = react_native.View;

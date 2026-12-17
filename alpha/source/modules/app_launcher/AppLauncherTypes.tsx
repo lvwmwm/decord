@@ -1,9 +1,9 @@
-// Module ID: 12373
-// Function ID: 12374
+// Module ID: 12384
+// Function ID: 12385
 // Name: AppLauncherTypes
 // Dependencies: [2]
 
-// Module 12373 (AppLauncherTypes)
+// Module 12384 (AppLauncherTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/app_launcher/AppLauncherTypes.tsx");

@@ -1,18 +1,18 @@
-// Module ID: 19679
-// Function ID: 19680
+// Module ID: 19710
+// Function ID: 19711
 // Name: ConjureHistoryState
-// Dependencies: [19, 17, 21, 5310, 575, 5831, 1114, 4451, 2]
+// Dependencies: [19, 17, 21, 5315, 575, 5846, 1114, 4454, 2]
 // Exports: ConjureHistoryNotice, ConjureHistoryPlaceholder
 
-// Module 19679 (ConjureHistoryState)
+// Module 19710 (ConjureHistoryState)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
-import _modDef4451 from "module_4451" /* 4451 */;
-import Text_Text from "Text/Text" /* 5831 */;
+import _modDef4454 from "module_4454" /* 4454 */;
+import Text_Text from "Text/Text" /* 5846 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -41,13 +41,13 @@ export function ConjureHistoryPlaceholder(state) {
   const Text = Text_Text.Text;
   if ("failed" === state.state.status) {
     const intl = tmp5(1114).intl;
-    emptyTitle = intl.string(_modDef4451.h1SE6R);
+    emptyTitle = intl.string(_modDef4454.h1SE6R);
   }
   items = [React3(Text, { variant: "body-sm/medium", color: "text-default", children: emptyTitle }), ];
-  const Text2 = tmp5(5831).Text;
+  const Text2 = tmp5(5846).Text;
   if ("failed" === state.state.status) {
     const intl2 = tmp5(1114).intl;
-    emptyBody = intl2.string(_modDef4451["8SErdg"]);
+    emptyBody = intl2.string(_modDef4454["8SErdg"]);
   }
   items[1] = React3(Text2, { variant: "body-xs/normal", color: "text-muted", children: emptyBody });
   return tmp2(tmp3, obj);
@@ -60,14 +60,14 @@ export function ConjureHistoryNotice(state) {
   if (state.hasRows) {
     let tmp2;
     if ("failed" === state.status) {
-      const obj2 = { variant: "body-xs/normal", color: "text-feedback-critical", children: intl2.string(_modDef4451.h1SE6R) };
+      const obj2 = { variant: "body-xs/normal", color: "text-feedback-critical", children: intl2.string(_modDef4454.h1SE6R) };
       const Text2 = Text_Text.Text;
       intl2 = intl3.intl;
       tmp2 = React3(Text2, obj2);
     } else {
       tmp2 = null;
       if (state.truncated) {
-        const obj = { variant: "body-xs/normal", color: "text-muted", children: intl.string(_modDef4451.V7Ri8H) };
+        const obj = { variant: "body-xs/normal", color: "text-muted", children: intl.string(_modDef4454.V7Ri8H) };
         const Text = Text_Text.Text;
         intl = intl3.intl;
         tmp2 = React3(Text, obj);

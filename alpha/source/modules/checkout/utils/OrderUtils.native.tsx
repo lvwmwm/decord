@@ -1,11 +1,11 @@
-// Module ID: 10643
-// Function ID: 10644
+// Module ID: 10653
+// Function ID: 10654
 // Name: OrderUtils
-// Dependencies: [5, 6057, 6106, 2]
+// Dependencies: [5, 6072, 6121, 2]
 // Exports: discardDraftOrder
 
-// Module 10643 (OrderUtils)
-import PaymentConstants from "PaymentConstants" /* 6057 */;
+// Module 10653 (OrderUtils)
+import PaymentConstants from "PaymentConstants" /* 6072 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -60,9 +60,9 @@ let obj = function _discardDraftOrder() {
     } else {
       c4 = 0;
     }
-    await "IconComponent";
+    await "JSON";
     ({ checkoutSucceeded: c0, order: c1 } = closure_0);
-    return "format";
+    return "formatToPlainString";
   });
   return obj(...arguments);
 };

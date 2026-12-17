@@ -1,17 +1,17 @@
-// Module ID: 17134
-// Function ID: 17135
+// Module ID: 17170
+// Function ID: 17171
 // Name: UserSettingsAuthedAppPermissions
-// Dependencies: [19, 17, 21, 5310, 5946, 5947, 1114, 5831, 7753, 575, 7974, 17128, 2]
+// Dependencies: [19, 17, 21, 5315, 5962, 5963, 1114, 5846, 7768, 575, 7990, 17164, 2]
 // Exports: default
 
-// Module 17134 (UserSettingsAuthedAppPermissions)
-import Text_Text from "Text/Text" /* 5831 */;
-import disclosures from "disclosures" /* 7974 */;
-import UserSettingsAuthedApps from "UserSettingsAuthedApps" /* 17128 */;
+// Module 17170 (UserSettingsAuthedAppPermissions)
+import Text_Text from "Text/Text" /* 5846 */;
+import disclosures from "disclosures" /* 7990 */;
+import UserSettingsAuthedApps from "UserSettingsAuthedApps" /* 17164 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let c3;

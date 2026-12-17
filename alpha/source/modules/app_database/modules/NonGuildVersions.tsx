@@ -1,47 +1,51 @@
-// Module ID: 9899
-// Function ID: 9900
+// Module ID: 9909
+// Function ID: 9910
 // Name: NonGuildVersions
-// Dependencies: [5, 5342, 3, 9892, 12, 5189, 1088, 2]
+// Dependencies: [5, 5347, 3, 9902, 12, 5194, 5365, 1088, 2]
 
-// Module 9899 (NonGuildVersions)
+// Module 9909 (NonGuildVersions)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef12 from "module_12" /* 12 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 5189 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5194 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5342 */;
-import isCacheEnabled from "isCacheEnabled" /* 9892 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5347 */;
+import isCacheEnabled from "isCacheEnabled" /* 9902 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6, closure_3, guildId;
 
-const f99495 = () => {
+const f99691 = () => {
   let obj = DatabaseDaosDefault;
   const databaseResult = obj.database();
   if (databaseResult != null) {
     databaseResult.transaction((database) => {
       guildId = guildId.getGuildId();
       if (null != guildId) {
-        const _isNaN = isNaN;
-        const _Number = Number;
-        if (!isNaN(Number(guildId))) {
-          const obj = closure_1_1(closure_1_2[5]);
-          const result = obj.nonGuildVersionsTransaction(database);
-          const obj2 = { id: "initial_guild_id", versionString: guildId };
-          result.put(obj2);
+        const obj = closure_1_0(closure_1_2[6]);
+        const tmp3 = closure_1_2;
+        if (!obj.isPseudoGuildId(guildId)) {
+          const _isNaN = isNaN;
+          const _Number = Number;
+          if (!isNaN(Number(guildId))) {
+            const obj2 = closure_1_1(tmp3[5]);
+            const result = obj2.nonGuildVersionsTransaction(database);
+            const obj3 = { id: "initial_guild_id", versionString: guildId };
+            result.put(obj3);
+          }
         }
       }
-      const obj4 = closure_1_1(closure_1_2[5]);
-      const result1 = obj4.nonGuildVersionsTransaction(database);
+      const obj5 = closure_1_1(closure_1_2[5]);
+      const result1 = obj5.nonGuildVersionsTransaction(database);
       result1.delete("initial_guild_id");
     });
   }
 };
-const tmp3 = new LoggerDefault("NonGuildVersions");
+let tmp3 = new LoggerDefault("NonGuildVersions");
 let closure_5 = tmp3;
 class NonGuildVersions {
   constructor() {
-    const obj3 = Object.create(new.target.prototype);
+    let obj3 = Object.create(new.target.prototype);
     obj3.actions = {
       CONNECTION_OPEN(arg0, arg1) {
         return obj3.handleConnectionOpen(arg0, arg1);
@@ -52,9 +56,10 @@ class NonGuildVersions {
     };
     let obj = isCacheEnabled;
     if (obj.isCacheEnabled()) {
+      let tmp3 = SelectedGuildStore;
       const addChangeListener = SelectedGuildStore.addChangeListener;
       let obj2 = _modDef12;
-      addChangeListener(obj2.throttle(f99495, 10 * DurationsDefault.Millis.SECOND));
+      addChangeListener(obj2.throttle(f99691, 10 * DurationsDefault.Millis.SECOND));
     }
     return obj3;
   }
@@ -70,7 +75,7 @@ class NonGuildVersions {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c4;
@@ -171,7 +176,7 @@ obj.actions = {
 if (isCacheEnabled.isCacheEnabled()) {
   let addChangeListener = SelectedGuildStore.addChangeListener;
   const importDefaultResult1 = _modDef12;
-  addChangeListener(importDefaultResult1.throttle(f99495, 10 * DurationsDefault.Millis.SECOND));
+  addChangeListener(importDefaultResult1.throttle(f99691, 10 * DurationsDefault.Millis.SECOND));
 }
 let result = size.fileFinishedImporting("modules/app_database/modules/NonGuildVersions.tsx");
 

@@ -1,25 +1,25 @@
-// Module ID: 18959
-// Function ID: 18960
+// Module ID: 18997
+// Function ID: 18998
 // Name: CallTransferRemoteControls
-// Dependencies: [19, 17, 502, 5162, 5511, 15735, 1071, 21, 5310, 575, 11797, 504, 18908, 14542, 18909, 1114, 6030, 9401, 13641, 5742, 18951, 6866, 1109, 18913, 14576, 13639, 18960, 18982, 9196, 18933, 18945, 9384, 10131, 8178, 3605, 9403, 9405, 12798, 10132, 2]
+// Dependencies: [19, 17, 502, 5167, 5517, 15773, 1071, 21, 5315, 575, 11807, 504, 18949, 14577, 18950, 1114, 6045, 9411, 13707, 5757, 18989, 6881, 1109, 18954, 14611, 13705, 18998, 19020, 9206, 15981, 18983, 9394, 10141, 8186, 3608, 9413, 9415, 12864, 10142, 2]
 // Exports: CallTransferRemoteControls
 
-// Module 18959 (CallTransferRemoteControls)
+// Module 18997 (CallTransferRemoteControls)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import HapticUtils from "HapticUtils" /* 5742 */;
-import CallsUtils from "CallsUtils" /* 9384 */;
-import ContextMenuConstants from "ContextMenuConstants" /* 10132 */;
-import useDockBoxShadowDefault from "useDockBoxShadow" /* 18933 */;
-import CallTransferActionCreators from "CallTransferActionCreators" /* 18951 */;
+import HapticUtils from "HapticUtils" /* 5757 */;
+import CallsUtils from "CallsUtils" /* 9394 */;
+import ContextMenuConstants from "ContextMenuConstants" /* 10142 */;
+import useDockBoxShadowDefault from "useDockBoxShadow" /* 15981 */;
+import CallTransferActionCreators from "CallTransferActionCreators" /* 18989 */;
 import react_mod from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import VoiceStateStore from "VoiceStateStore" /* 5511 */;
-import CallTransferStore from "CallTransferStore" /* 15735 */;
-import createStyles from "createStyles" /* 5310 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import VoiceStateStore from "VoiceStateStore" /* 5517 */;
+import CallTransferStore from "CallTransferStore" /* 15773 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -27,7 +27,7 @@ let dependencyMap;
 
 let obj2;
 let tmp;
-const useIsVoiceChannelFullDefault = tmp(14542);
+const useIsVoiceChannelFullDefault = tmp(14577);
 function CallTransferRemoteMuteButton(arg0) {
   let boxShadow;
   let button;
@@ -95,14 +95,14 @@ function CallTransferRemoteMuteButton(arg0) {
   const selfMute = stateFromStoresObject.selfMute;
   ({ selfDeaf, serverMute } = stateFromStoresObject);
   let checked = selfMute || serverMute;
-  const tmp4Result = tmp4(18945);
+  const tmp4Result = tmp4(18983);
   name = tmp4Result.useTransferDevice(sessionId).name;
   const id = channel.id;
-  const tmp4Result3 = tmp4(18908);
+  const tmp4Result3 = tmp4(18949);
   const canInviteMembers = tmp4Result3.useCanInviteMembers(id);
   let tmp7 = useIsVoiceChannelFullDefault(channel);
   checked = tmp7;
-  const tmp4Result4 = tmp4(18909);
+  const tmp4Result4 = tmp4(18950);
   const inviteMembersCallback = tmp4Result4.useInviteMembersCallback(id);
   let items2 = [canInviteMembers, channel, onExpand, tmp7, inviteMembersCallback, selfDeaf, selfMute, sessionId];
   const memo = react.useMemo(() => {
@@ -209,7 +209,7 @@ function CallTransferRemoteMuteButton(arg0) {
     items2[2] = items3;
     return items2.filter((item) => item.length > 0);
   }, items2);
-  return jsx(tmp4(10131).ContextMenu, {
+  return jsx(tmp4(10141).ContextMenu, {
     items: memo,
     triggerOnLongPress: true,
     disableGesture: true,
@@ -238,7 +238,7 @@ function CallTransferRemoteMuteButton(arg0) {
       }
       ({
         accessibilityLabel: stringResult,
-        accessibilityHint: intl2.formatToPlainString(require("module_3605").KFXuiR, obj4),
+        accessibilityHint: intl2.formatToPlainString(require("module_3608").KFXuiR, obj4),
         accessibilityRole: "togglebutton",
         accessibilityState: { checked },
         accessibilityActions,
@@ -292,8 +292,8 @@ export function CallTransferRemoteControls(channelId) {
   channelId = channelId.channelId;
   const sessionId = channelId.sessionId;
   ({ onExpand, onContextMenuOpen } = channelId);
-  const CallTransferExperiment = channelId(11797).CallTransferExperiment;
-  let remoteControls = CallTransferExperiment.useConfig({ location: "CallTransferRemoteControls" }, channelId(11797).NO_EXPOSURE).remoteControls;
+  const CallTransferExperiment = channelId(11807).CallTransferExperiment;
+  let remoteControls = CallTransferExperiment.useConfig({ location: "CallTransferRemoteControls" }, channelId(11807).NO_EXPOSURE).remoteControls;
   const items = [CallTransferStore];
   const items1 = [sessionId];
   const obj = channelId(504);

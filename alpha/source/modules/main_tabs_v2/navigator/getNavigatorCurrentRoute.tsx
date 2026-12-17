@@ -1,11 +1,11 @@
-// Module ID: 12376
-// Function ID: 12377
+// Module ID: 12387
+// Function ID: 12388
 // Name: getNavigatorCurrentRoute
-// Dependencies: [5482, 2]
+// Dependencies: [5488, 2]
 // Exports: default
 
-// Module 12376 (getNavigatorCurrentRoute)
-import RootNavigationRef from "RootNavigationRef" /* 5482 */;
+// Module 12387 (getNavigatorCurrentRoute)
+import RootNavigationRef from "RootNavigationRef" /* 5488 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/main_tabs_v2/navigator/getNavigatorCurrentRoute.tsx");

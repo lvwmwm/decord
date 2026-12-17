@@ -1,13 +1,13 @@
-// Module ID: 13687
-// Function ID: 13688
+// Module ID: 13753
+// Function ID: 13754
 // Name: useMultiPerkStatusValues
-// Dependencies: [8601, 13628, 1114, 2921, 2]
+// Dependencies: [8611, 13694, 1114, 2924, 2]
 // Exports: default
 
-// Module 13687 (useMultiPerkStatusValues)
-import _modDef2921 from "module_2921" /* 2921 */;
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8601 */;
-import usePowerupActiveStatus from "usePowerupActiveStatus" /* 13628 */;
+// Module 13753 (useMultiPerkStatusValues)
+import _modDef2924 from "module_2924" /* 2924 */;
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8611 */;
+import usePowerupActiveStatus from "usePowerupActiveStatus" /* 13694 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
@@ -52,7 +52,7 @@ export default function useMultiPerkStatusValues(powerups) {
       tmp4 = { type: "expiring", expiringAt: reduced };
       const obj2 = { type: "expiring", expiringAt: reduced };
     } else if (someResult) {
-      const obj3 = { type: "active", statusText: intl.string(_modDef2921.FFLkmx) };
+      const obj3 = { type: "active", statusText: intl.string(_modDef2924.FFLkmx) };
       intl = intl2.intl;
       tmp4 = obj3;
     }

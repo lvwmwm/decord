@@ -1,10 +1,10 @@
-// Module ID: 20277
-// Function ID: 20278
+// Module ID: 20306
+// Function ID: 20307
 // Name: MobileGoLiveEntrypointExperiment
-// Dependencies: [1454, 2]
+// Dependencies: [1455, 2]
 
-// Module 20277 (MobileGoLiveEntrypointExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 20306 (MobileGoLiveEntrypointExperiment)
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 let obj3;

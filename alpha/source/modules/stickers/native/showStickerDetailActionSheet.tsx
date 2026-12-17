@@ -1,12 +1,12 @@
-// Module ID: 11321
-// Function ID: 11322
+// Module ID: 11331
+// Function ID: 11332
 // Name: showStickerDetailActionSheet
-// Dependencies: [5740, 11322, 2126, 2]
+// Dependencies: [5755, 11332, 2127, 2]
 // Exports: hideStickerDetailActionSheet, showStickerDetailActionSheet
 
-// Module 11321 (showStickerDetailActionSheet)
-import asyncRequire from "asyncRequire" /* 2126 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+// Module 11331 (showStickerDetailActionSheet)
+import asyncRequire from "asyncRequire" /* 2127 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
 import size from "module_2" /* 2 */;
 
 const sticker_detail_action_sheet = "sticker_detail_action_sheet";
@@ -18,5 +18,5 @@ export function hideStickerDetailActionSheet() {
 }
 export function showStickerDetailActionSheet(arg0) {
   const obj = ActionSheetActionCreatorsDefault;
-  obj.openLazy(asyncRequire(11322, dependencyMap.paths), sticker_detail_action_sheet, arg0);
+  obj.openLazy(asyncRequire(11332, dependencyMap.paths), sticker_detail_action_sheet, arg0);
 }

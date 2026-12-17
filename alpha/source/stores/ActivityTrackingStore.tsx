@@ -1,23 +1,23 @@
-// Module ID: 15825
-// Function ID: 15826
+// Module ID: 15863
+// Function ID: 15864
 // Name: ActivityTrackingStore
-// Dependencies: [2146, 1234, 502, 2166, 2170, 5515, 5214, 1071, 1088, 510, 8474, 11966, 5157, 6009, 504, 572, 2]
+// Dependencies: [2147, 1234, 502, 2167, 2171, 5521, 5219, 1071, 1088, 510, 8484, 11976, 5162, 6024, 504, 572, 2]
 
-// Module 15825 (ActivityTrackingStore)
+// Module 15863 (ActivityTrackingStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import GameAnalyticsUtils from "GameAnalyticsUtils" /* 6009 */;
-import ActivitiesActionCreatorsDefault from "ActivitiesActionCreators" /* 11966 */;
-import RunningGameStore from "RunningGameStore" /* 2146 */;
+import GameAnalyticsUtils from "GameAnalyticsUtils" /* 6024 */;
+import ActivitiesActionCreatorsDefault from "ActivitiesActionCreators" /* 11976 */;
+import RunningGameStore from "RunningGameStore" /* 2147 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import DetectableGameStore from "DetectableGameStore" /* 2166 */;
-import LibraryApplicationStore from "LibraryApplicationStore" /* 2170 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5515 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
+import DetectableGameStore from "DetectableGameStore" /* 2167 */;
+import LibraryApplicationStore from "LibraryApplicationStore" /* 2171 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5521 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -73,7 +73,7 @@ function updateActivity(applicationId) {
     applicationId = applicationId.applicationId;
     const self = this;
     const self2 = this;
-    const interval = new tmp3(5157).Interval();
+    const interval = new tmp3(5162).Interval();
     tmp12[applicationId] = interval;
     interval.start(tmp2, () => {
       updateActivity(applicationId);

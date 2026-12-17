@@ -1,15 +1,15 @@
-// Module ID: 9350
-// Function ID: 9351
+// Module ID: 9360
+// Function ID: 9361
 // Name: useSelectStage
-// Dependencies: [5, 32, 19, 5162, 5214, 504, 8075, 2]
+// Dependencies: [5, 32, 19, 5167, 5219, 504, 8091, 2]
 // Exports: default
 
-// Module 9350 (useSelectStage)
+// Module 9360 (useSelectStage)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
 import size from "module_2" /* 2 */;
 
 let c3, c6, channel;
@@ -50,7 +50,7 @@ export default function useSelectStage() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c5;
@@ -101,7 +101,7 @@ export default function useSelectStage() {
             c5 = 0;
           }
           c6 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp18) {
         let closure_4 = tmp18;

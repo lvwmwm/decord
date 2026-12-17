@@ -1,20 +1,20 @@
-// Module ID: 15265
-// Function ID: 15266
+// Module ID: 15302
+// Function ID: 15303
 // Name: IntegrationTypeSelector
-// Dependencies: [19, 17, 21, 5310, 575, 1417, 7968, 6030, 1114, 10878, 6027, 5831, 13280, 7018, 6927, 1189, 2]
+// Dependencies: [19, 17, 21, 5315, 575, 1418, 7984, 6045, 1114, 10889, 6042, 5846, 13346, 7033, 6942, 1189, 2]
 // Exports: default
 
-// Module 15265 (IntegrationTypeSelector)
+// Module 15302 (IntegrationTypeSelector)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
-import UserPlusIcon from "UserPlusIcon" /* 6030 */;
-import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7968 */;
-import ServerIcon from "ServerIcon" /* 10878 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
+import UserPlusIcon from "UserPlusIcon" /* 6045 */;
+import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7984 */;
+import ServerIcon from "ServerIcon" /* 10889 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size_mod from "module_2" /* 2 */;
 
 let StyleSheet;

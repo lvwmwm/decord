@@ -1,10 +1,10 @@
-// Module ID: 2158
-// Function ID: 2159
+// Module ID: 2159
+// Function ID: 2160
 // Name: EmbeddedSurfaceUtils
 // Dependencies: [2]
 // Exports: isEmbeddedApplication, supportsEmbeddedSurface
 
-// Module 2158 (EmbeddedSurfaceUtils)
+// Module 2159 (EmbeddedSurfaceUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/applications/utils/EmbeddedSurfaceUtils.tsx");

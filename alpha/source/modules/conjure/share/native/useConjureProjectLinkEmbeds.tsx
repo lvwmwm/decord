@@ -1,22 +1,22 @@
-// Module ID: 12000
-// Function ID: 12001
+// Module ID: 12010
+// Function ID: 12011
 // Name: useConjureProjectLinkEmbeds
-// Dependencies: [32, 19, 2172, 5162, 5223, 5174, 5242, 1390, 5489, 12001, 5932, 5953, 504, 5696, 1454, 12002, 12004, 12006, 12007, 2]
+// Dependencies: [32, 19, 2173, 5167, 5228, 5179, 5247, 1391, 5495, 12011, 5948, 5969, 504, 5711, 1455, 12012, 12015, 12017, 12018, 2]
 // Exports: default
 
-// Module 12000 (useConjureProjectLinkEmbeds)
-import conjureProjectLinkCard2 from "conjureProjectLinkCard" /* 12002 */;
-import loadConjureSharedProjectDefault from "loadConjureSharedProject" /* 12004 */;
+// Module 12010 (useConjureProjectLinkEmbeds)
+import conjureProjectLinkCard2 from "conjureProjectLinkCard" /* 12012 */;
+import loadConjureSharedProjectDefault from "loadConjureSharedProject" /* 12015 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2172 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import GuildMemberStore from "GuildMemberStore" /* 5223 */;
-import GuildStore from "GuildStore" /* 5174 */;
-import PermissionStore from "PermissionStore" /* 5242 */;
-import UserStore from "UserStore" /* 1390 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5489 */;
-import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12001 */;
+import ApplicationStore from "ApplicationStore" /* 2173 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import GuildMemberStore from "GuildMemberStore" /* 5228 */;
+import GuildStore from "GuildStore" /* 5179 */;
+import PermissionStore from "PermissionStore" /* 5247 */;
+import UserStore from "UserStore" /* 1391 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5495 */;
+import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12011 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -157,7 +157,7 @@ export default function useConjureProjectLinkEmbeds(channelId) {
             tmp14 = null == tmp12.creatorName;
           }
           if (tmp14) {
-            let tmp9Result = tmp9(12006);
+            let tmp9Result = tmp9(12017);
             let messageAuthor = tmp9Result.requestMessageAuthor(tmp12.ownerId);
           }
           continue;

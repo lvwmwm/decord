@@ -1,26 +1,26 @@
-// Module ID: 15989
-// Function ID: 15990
+// Module ID: 16028
+// Function ID: 16029
 // Name: ConjureServerWidgetUpsell
-// Dependencies: [19, 17, 1390, 21, 5310, 575, 5830, 5845, 1114, 4451, 15990, 6023, 5831, 15142, 6778, 16000, 16002, 504, 2]
+// Dependencies: [19, 17, 1391, 21, 5315, 575, 5845, 5860, 1114, 4454, 16029, 6038, 5846, 15183, 6793, 16039, 16041, 504, 2]
 // Exports: default
 
-// Module 15989 (ConjureServerWidgetUpsell)
+// Module 16028 (ConjureServerWidgetUpsell)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
-import _modDef4451 from "module_4451" /* 4451 */;
-import Stack_Stack from "Stack/Stack" /* 5830 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import components_Button_Button from "components/Button/Button" /* 5845 */;
-import toastUtils from "toastUtils" /* 6023 */;
-import UserProfileApplicationWidgetCardDefault from "UserProfileApplicationWidgetCard" /* 15142 */;
-import useConjureServerWidgetUpsell from "useConjureServerWidgetUpsell" /* 15990 */;
-import turnOnConjureServerWidgetDefault from "turnOnConjureServerWidget" /* 16002 */;
+import _modDef4454 from "module_4454" /* 4454 */;
+import Stack_Stack from "Stack/Stack" /* 5845 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import components_Button_Button from "components/Button/Button" /* 5860 */;
+import toastUtils from "toastUtils" /* 6038 */;
+import UserProfileApplicationWidgetCardDefault from "UserProfileApplicationWidgetCard" /* 15183 */;
+import useConjureServerWidgetUpsell from "useConjureServerWidgetUpsell" /* 16029 */;
+import turnOnConjureServerWidgetDefault from "turnOnConjureServerWidget" /* 16041 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1390 */;
+import UserStore from "UserStore" /* 1391 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let currentUser;
@@ -46,7 +46,7 @@ function UpsellButtons(arg0) {
   const Button = components_Button_Button.Button;
   intl = intl3.intl;
   items = [hasOwnProperty(Button, obj2), ];
-  const obj3 = { variant: "primary", size: "sm", text: intl2.string(_modDef4451.j6ztO0), loading: adding, disabled, onPress: onAdd };
+  const obj3 = { variant: "primary", size: "sm", text: intl2.string(_modDef4454.j6ztO0), loading: adding, disabled, onPress: onAdd };
   const Button2 = components_Button_Button.Button;
   intl2 = intl3.intl;
   items[1] = hasOwnProperty(Button2, obj3);
@@ -69,9 +69,9 @@ function CopyWidgetUpsellCard(cardStyle) {
   } else {
     const obj2 = { style: tmp.cta, children: items1 };
     const obj3 = { spacing: nativeDefault.space.PX_4, children: items };
-    const Stack = tmp2(5830).Stack;
-    const obj4 = { variant: "body-md/semibold", color: "text-strong", children: intl.string(_modDef4451["7VC+3O"]) };
-    const Text = tmp2(5831).Text;
+    const Stack = tmp2(5845).Stack;
+    const obj4 = { variant: "body-md/semibold", color: "text-strong", children: intl.string(_modDef4454["7VC+3O"]) };
+    const Text = tmp2(5846).Text;
     intl = tmp2(1114).intl;
     items = [hasOwnProperty(Text, obj4), ];
     const obj5 = { variant: "body-sm/normal", color: "text-default", children: conjureCopyWidgetUpsellCard.description };
@@ -106,7 +106,7 @@ function ServerWidgetUpsellCard(guildId) {
   let onDismiss;
   const cardStyle = guildId.cardStyle;
   const tmp = closure_8();
-  let obj = widget(15990);
+  let obj = widget(16029);
   const conjureServerWidgetUpsellDetails = obj.useConjureServerWidgetUpsellDetails(userId, widget, guildId);
   if (null == conjureServerWidgetUpsellDetails) {
     return null;
@@ -119,26 +119,26 @@ function ServerWidgetUpsellCard(guildId) {
     const obj2 = { style: tmp.cta, children: items2 };
     ({ application, rendererProps } = conjureServerWidgetUpsellDetails);
     const obj3 = { direction: "horizontal", spacing: onDismiss(575).space.PX_12, align: "flex-start", children: items };
-    const Stack = tmp2(5830).Stack;
-    const obj4 = { guild, size: widget(6778).GuildIconSizes.SMALL_36 };
-    const tmp12 = onDismiss(6778);
+    const Stack = tmp2(5845).Stack;
+    const obj4 = { guild, size: widget(6793).GuildIconSizes.SMALL_36 };
+    const tmp12 = onDismiss(6793);
     items = [closure_5(tmp12, obj4), ];
     const obj5 = { spacing: onDismiss(575).space.PX_4, style: tmp.copy, children: items1 };
-    const Stack2 = tmp2(5830).Stack;
-    const obj6 = { variant: "body-md/semibold", color: "text-strong", children: intl.formatToPlainString(onDismiss(4451)["uIb8U+"], obj7) };
-    const Text = tmp2(5831).Text;
+    const Stack2 = tmp2(5845).Stack;
+    const obj6 = { variant: "body-md/semibold", color: "text-strong", children: intl.formatToPlainString(onDismiss(4454)["uIb8U+"], obj7) };
+    const Text = tmp2(5846).Text;
     intl = tmp2(1114).intl;
     obj7 = { guildName: guild.name };
     items1 = [closure_5(Text, obj6), , ];
-    const obj8 = { variant: "body-sm/normal", color: "text-default", children: intl2.formatToPlainString(onDismiss(4451).ZZywee, obj9) };
-    const Text2 = tmp2(5831).Text;
+    const obj8 = { variant: "body-sm/normal", color: "text-default", children: intl2.formatToPlainString(onDismiss(4454).ZZywee, obj9) };
+    const Text2 = tmp2(5846).Text;
     intl2 = tmp2(1114).intl;
     obj9 = { applicationName: application.name };
     items1[1] = closure_5(Text2, obj8);
     let tmp11Result = null;
     if (null != creator) {
       const obj10 = { creator, guildId };
-      tmp11Result = tmp11(tmp10(16000), obj10);
+      tmp11Result = tmp11(tmp10(16039), obj10);
     }
     items1[2] = tmp11Result;
     items[1] = closure_6(Stack2, obj5);
@@ -150,7 +150,7 @@ function ServerWidgetUpsellCard(guildId) {
         }
     };
     items2[1] = closure_5(UpsellButtons, obj11);
-    const obj12 = { style: tmp.container, children: closure_5(onDismiss(15142), obj13) };
+    const obj12 = { style: tmp.container, children: closure_5(onDismiss(15183), obj13) };
     obj13 = { userId, widget, cardStyle, rendererProps, footer: closure_6(View, obj2) };
     closure_6(View, obj2);
     return closure_5(View, obj12);

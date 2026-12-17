@@ -1,13 +1,13 @@
-// Module ID: 16839
-// Function ID: 16840
+// Module ID: 16875
+// Function ID: 16876
 // Name: SettingsAccountUtils
-// Dependencies: [502, 1390, 563, 2]
+// Dependencies: [502, 1391, 563, 2]
 // Exports: useIs2FAEnabled, useIsTOTPEnabled, useIsUserVerified
 
-// Module 16839 (SettingsAccountUtils)
+// Module 16875 (SettingsAccountUtils)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import UserStore from "UserStore" /* 1390 */;
+import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
 
 let currentUser;

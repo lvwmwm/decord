@@ -1,12 +1,12 @@
-// Module ID: 15528
-// Function ID: 15529
+// Module ID: 15565
+// Function ID: 15566
 // Name: GuildBadgeSnail
-// Dependencies: [19, 21, 15490, 8181, 2]
+// Dependencies: [19, 21, 15527, 8189, 2]
 // Exports: GuildBadgeSnail
 
-// Module 15528 (GuildBadgeSnail)
-import inlineStyles from "inlineStyles" /* 8181 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 15490 */;
+// Module 15565 (GuildBadgeSnail)
+import inlineStyles from "inlineStyles" /* 8189 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 15527 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -64,7 +64,7 @@ export function GuildBadgeSnail(width) {
   }
   items[5] = React2(Path, { d: "M5 15h-1v-1h1v1ZM4 14h-1v-1h1v1ZM3 13H2v-1h1v1ZM3 5h2v1h1v2H2v4H1V6h1V2h1v3Z", fill: tmp9 });
   let first;
-  const Path2 = tmp2(8181).Path;
+  const Path2 = tmp2(8189).Path;
   if (secondaryColorsTransformed != null) {
     first = secondaryColorsTransformed[0];
   }

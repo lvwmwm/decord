@@ -1,8 +1,8 @@
-// Module ID: 12908
-// Function ID: 12909
+// Module ID: 12974
+// Function ID: 12975
 // Dependencies: [2]
 
-// Module 12908
+// Module 12974
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_outfit_04_camper_amber.webp.js");

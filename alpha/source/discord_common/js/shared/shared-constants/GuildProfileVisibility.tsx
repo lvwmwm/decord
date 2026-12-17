@@ -1,9 +1,9 @@
-// Module ID: 6734
-// Function ID: 6735
+// Module ID: 6749
+// Function ID: 6750
 // Name: GuildProfileVisibility
 // Dependencies: [2]
 
-// Module 6734 (GuildProfileVisibility)
+// Module 6749 (GuildProfileVisibility)
 import size from "module_2" /* 2 */;
 
 const obj = { VISIBLE: new Set([1, 3]) };

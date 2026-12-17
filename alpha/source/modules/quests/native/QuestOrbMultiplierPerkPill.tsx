@@ -1,24 +1,24 @@
-// Module ID: 17412
-// Function ID: 17413
+// Module ID: 17448
+// Function ID: 17449
 // Name: QuestOrbMultiplierPerkPill
-// Dependencies: [19, 17, 1071, 21, 5310, 575, 6120, 5332, 5822, 5307, 9814, 9938, 1114, 8840, 5831, 6936, 17413, 5858, 2]
+// Dependencies: [19, 17, 1071, 21, 5315, 575, 6135, 5337, 5837, 5312, 9824, 9948, 1114, 8850, 5846, 6951, 17449, 5873, 2]
 // Exports: QuestOrbMultiplierPerkPill
 
-// Module 17412 (QuestOrbMultiplierPerkPill)
+// Module 17448 (QuestOrbMultiplierPerkPill)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import ColorUtils from "ColorUtils" /* 5307 */;
-import themes from "themes" /* 5332 */;
-import useToken from "useToken" /* 5822 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import useTheme from "useTheme" /* 6120 */;
-import hooks_QuestHooks from "hooks/QuestHooks" /* 9814 */;
-import QuestOrbMultiplierUtils from "QuestOrbMultiplierUtils" /* 9938 */;
-import openQuestOrbMultiplierPerkInfoActionSheetDefault from "openQuestOrbMultiplierPerkInfoActionSheet" /* 17413 */;
+import ColorUtils from "ColorUtils" /* 5312 */;
+import themes from "themes" /* 5337 */;
+import useToken from "useToken" /* 5837 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import useTheme from "useTheme" /* 6135 */;
+import hooks_QuestHooks from "hooks/QuestHooks" /* 9824 */;
+import QuestOrbMultiplierUtils from "QuestOrbMultiplierUtils" /* 9948 */;
+import openQuestOrbMultiplierPerkInfoActionSheetDefault from "openQuestOrbMultiplierPerkInfoActionSheet" /* 17449 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -102,7 +102,7 @@ export function QuestOrbMultiplierPerkPill(questId) {
     let tmp19 = tmp21Result;
     const tmp17 = closure_7;
     if (!tmp13) {
-      tmp19 = closure_6(tmp2(8840).NitroWheelIcon, { size: "xs", color: "white" });
+      tmp19 = closure_6(tmp2(8850).NitroWheelIcon, { size: "xs", color: "white" });
     }
     const obj13 = { children: items2 };
     items2 = [tmp19, ];
@@ -127,10 +127,10 @@ export function QuestOrbMultiplierPerkPill(questId) {
     const obj17 = { backgroundColor: tmp14 };
     items3[1] = obj17;
     const tmp16Result = closure_8(tmp17, obj13);
-    const PressableOpacity = tmp2(6936).PressableOpacity;
+    const PressableOpacity = tmp2(6951).PressableOpacity;
     if (!tmp13) {
       const obj18 = { style: tmp.fullGradient, colors: items, start, end };
-      tmp21Result = tmp21(tmp6(5858), obj18);
+      tmp21Result = tmp21(tmp6(5873), obj18);
     }
     items4 = [tmp21Result, ];
     const obj19 = { style: tmp.fullGradientContent, children: tmp16Result };

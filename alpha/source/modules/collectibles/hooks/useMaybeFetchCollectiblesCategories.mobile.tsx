@@ -1,13 +1,13 @@
-// Module ID: 10516
-// Function ID: 10517
+// Module ID: 10526
+// Function ID: 10527
 // Name: useMaybeFetchCollectiblesCategories
-// Dependencies: [5834, 504, 10517, 2]
+// Dependencies: [5849, 504, 10527, 2]
 // Exports: default
 
-// Module 10516 (useMaybeFetchCollectiblesCategories)
+// Module 10526 (useMaybeFetchCollectiblesCategories)
 import get_initialized from "get initialized" /* 504 */;
-import useMaybeFetchCollectiblesCategoriesShared2 from "useMaybeFetchCollectiblesCategoriesShared" /* 10517 */;
-import DevSettingsStore from "DevSettingsStore" /* 5834 */;
+import useMaybeFetchCollectiblesCategoriesShared2 from "useMaybeFetchCollectiblesCategoriesShared" /* 10527 */;
+import DevSettingsStore from "DevSettingsStore" /* 5849 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/collectibles/hooks/useMaybeFetchCollectiblesCategories.mobile.tsx");

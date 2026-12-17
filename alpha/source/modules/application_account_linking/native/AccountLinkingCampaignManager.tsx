@@ -1,17 +1,17 @@
-// Module ID: 21272
-// Function ID: 21273
+// Module ID: 21316
+// Function ID: 21317
 // Name: AccountLinkingCampaignManager
-// Dependencies: [5, 15788, 5981, 1390, 20113, 1071, 7690, 559, 1382, 20118, 15790, 2]
+// Dependencies: [5, 15826, 5997, 1391, 20144, 1071, 7705, 559, 1382, 20149, 15828, 2]
 
-// Module 21272 (AccountLinkingCampaignManager)
+// Module 21316 (AccountLinkingCampaignManager)
 import BackoffDefault from "Backoff" /* 559 */;
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import LocalAppDetectionStore from "LocalAppDetectionStore" /* 15788 */;
-import ConsentStore from "ConsentStore" /* 5981 */;
-import UserStore from "UserStore" /* 1390 */;
-import AccountLinkingCampaignStore from "AccountLinkingCampaignStore" /* 20113 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
+import LocalAppDetectionStore from "LocalAppDetectionStore" /* 15826 */;
+import ConsentStore from "ConsentStore" /* 5997 */;
+import UserStore from "UserStore" /* 1391 */;
+import AccountLinkingCampaignStore from "AccountLinkingCampaignStore" /* 20144 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7705 */;
 import size from "module_2" /* 2 */;
 
 let _self, closure_4, currentUser, sessionGeneration;
@@ -60,7 +60,7 @@ class AccountLinkingCampaignManager extends AutomaticLifecycleManager {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c5;
@@ -190,7 +190,7 @@ class AccountLinkingCampaignManager extends AutomaticLifecycleManager {
                           closure_131_0.pendingSession = null;
                         }
                         sessionGeneration = 3;
-                        return { value: "IconComponent", done: "IconComponent" };
+                        return { value: "JSON", done: null };
                       }
                     }
                   }
@@ -232,7 +232,7 @@ class AccountLinkingCampaignManager extends AutomaticLifecycleManager {
                       closure_131_0.pendingSession = null;
                     }
                     sessionGeneration = 3;
-                    return { value: "IconComponent", done: "IconComponent" };
+                    return { value: "JSON", done: null };
                   } else {
                     c5 = 3;
                     const obj3 = _self(pendingSession[10]);
@@ -248,7 +248,7 @@ class AccountLinkingCampaignManager extends AutomaticLifecycleManager {
                     closure_131_0.pendingSession = null;
                   }
                   sessionGeneration = 3;
-                  return { value: "IconComponent", done: "IconComponent" };
+                  return { value: "JSON", done: null };
                 }
               }
             } else if (4 === tmp4) {
@@ -282,7 +282,7 @@ class AccountLinkingCampaignManager extends AutomaticLifecycleManager {
                   closure_131_0.pendingSession = null;
                 }
                 sessionGeneration = 3;
-                return { value: "IconComponent", done: "IconComponent" };
+                return { value: "JSON", done: null };
               }
             } else if (6 === tmp4) {
               c5 = 3;
@@ -316,7 +316,7 @@ class AccountLinkingCampaignManager extends AutomaticLifecycleManager {
                   closure_131_0.pendingSession = null;
                 }
                 sessionGeneration = 3;
-                return { value: "IconComponent", done: "IconComponent" };
+                return { value: "JSON", done: null };
               }
             }
             c5 = 0;
@@ -326,7 +326,7 @@ class AccountLinkingCampaignManager extends AutomaticLifecycleManager {
             }
           }
           sessionGeneration = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         } catch (tmp114) {
           appInstalled = tmp114;
           if (0 === c5) {

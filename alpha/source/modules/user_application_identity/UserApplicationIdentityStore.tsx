@@ -1,14 +1,14 @@
-// Module ID: 7918
-// Function ID: 7919
+// Module ID: 7933
+// Function ID: 7934
 // Name: UserApplicationIdentityStore
 // Dependencies: [504, 572, 2]
 
-// Module 7918 (UserApplicationIdentityStore)
+// Module 7933 (UserApplicationIdentityStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 
-const f94878 = (application_id) => {
+const f95080 = (application_id) => {
   const items = [application_id.application_id, application_id];
   return items;
 };
@@ -60,7 +60,7 @@ let obj2 = {
     let identities;
     const result = map1.set(userId.userId, obj.FETCHED);
     ({ userId, identities } = userId);
-    map = new Map(identities.map(f94878));
+    map = new Map(identities.map(f95080));
     const result1 = map.set(userId, { identities, byApplication: map });
     const result2 = map1.set(userId, obj.FETCHED);
   },
@@ -79,7 +79,7 @@ let obj2 = {
       const _Map = Map;
       const self = this;
       const self2 = this;
-      map = new Map(found.map(f94878));
+      map = new Map(found.map(f95080));
       const obj2 = { identities: found, byApplication: map };
       const result = obj.set(user_id, obj2);
       const result1 = map1.set(user_id, obj.FETCHED);

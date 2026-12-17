@@ -1,18 +1,18 @@
-// Module ID: 14812
-// Function ID: 14813
+// Module ID: 14851
+// Function ID: 14852
 // Name: IconActionButton
-// Dependencies: [19, 21, 5310, 575, 1382, 1189, 5852, 6936, 5831, 9181, 2]
+// Dependencies: [19, 21, 5315, 575, 1382, 1189, 5867, 6951, 5846, 9191, 2]
 // Exports: default
 
-// Module 14812 (IconActionButton)
+// Module 14851 (IconActionButton)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import useFontScale from "useFontScale" /* 5852 */;
-import shared_components_Badge from "shared_components/Badge" /* 9181 */;
+import useFontScale from "useFontScale" /* 5867 */;
+import shared_components_Badge from "shared_components/Badge" /* 9191 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 const shared_components_BadgeDefault = shared_components_Badge;
@@ -109,7 +109,7 @@ export default function IconActionButton(variant) {
   const obj = { ref, hitSlop, onPress, onLongPress, disabled, accessibilityRole: "button", accessibilityLabel, accessibilityActions, onAccessibilityAction, style: items, children: items1 };
   items = [tmp.actionIconButtonPressable, "outlined" === str ? tmp.outlined : tmp.filled, , , ];
   let roundButton;
-  const PressableOpacity = tmp2(6936).PressableOpacity;
+  const PressableOpacity = tmp2(6951).PressableOpacity;
   const tmp7 = hasOwnProperty;
   if (!tmp10Result) {
     roundButton = tmp.roundButton;
@@ -124,7 +124,7 @@ export default function IconActionButton(variant) {
   items1 = [React3(closure_7, { IconComponent, color, source }), , , ];
   if (tmp10Result) {
     const obj2 = { variant: "body-sm/semibold", color: buttonTextColor, style: tmp.actionText, children: buttonText };
-    tmp10Result = tmp10(tmp2(5831).Text, obj2);
+    tmp10Result = tmp10(tmp2(5846).Text, obj2);
   }
   items1[1] = tmp10Result;
   let tmp10Result2 = null;

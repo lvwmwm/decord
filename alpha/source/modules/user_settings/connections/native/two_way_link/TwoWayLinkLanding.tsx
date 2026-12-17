@@ -1,20 +1,20 @@
-// Module ID: 7999
-// Function ID: 8000
+// Module ID: 8015
+// Function ID: 8016
 // Name: TwoWayLinkLanding
-// Dependencies: [19, 17, 7546, 21, 5310, 8000, 504, 6027, 5831, 6927, 1114, 7695, 5830, 5845, 2]
+// Dependencies: [19, 17, 7561, 21, 5315, 8016, 504, 6042, 5846, 6942, 1114, 7710, 5845, 5860, 2]
 // Exports: TwoWayLinkLanding
 
-// Module 7999 (TwoWayLinkLanding)
+// Module 8015 (TwoWayLinkLanding)
 import get_initialized from "get initialized" /* 504 */;
 import intl3 from "intl" /* 1114 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import TableRow2 from "TableRow" /* 6927 */;
-import TwoWayLinkStyles from "TwoWayLinkStyles" /* 8000 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import TableRow2 from "TableRow" /* 6942 */;
+import TwoWayLinkStyles from "TwoWayLinkStyles" /* 8016 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7546 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7561 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let label;
@@ -67,7 +67,7 @@ export function TwoWayLinkLanding(learnMoreLink) {
   });
   const obj5 = { source: img, style: items1 };
   items1 = [tmp.image, ];
-  const tmp10 = valueProps(6027);
+  const tmp10 = valueProps(6042);
   const tmp8 = closure_4;
   if (imgStyle == null) {
     imgStyle = false;
@@ -76,7 +76,7 @@ export function TwoWayLinkLanding(learnMoreLink) {
   items2 = [closure_6(tmp10, obj5), , , ];
   const obj6 = { variant: "heading-xl/semibold", color: "mobile-text-heading-primary", style: twoWayLinkStyles.title, accessibilityRole: "header", children: tmp11 };
   tmp11 = headerConnect;
-  const Text = tmp2(5831).Text;
+  const Text = tmp2(5846).Text;
   if (stateFromStores) {
     tmp11 = headerConnect;
     if (null != headerReconnect) {
@@ -103,7 +103,7 @@ export function TwoWayLinkLanding(learnMoreLink) {
   let tmp9Result = null;
   if (null != learnMoreLink) {
     const obj9 = { variant: "body-md/normal", color: "text-default", style: twoWayLinkStyles.body, children: intl.format(intl3.t["/l3n+1"], obj10) };
-    const Text2 = tmp2(5831).Text;
+    const Text2 = tmp2(5846).Text;
     intl = tmp2(1114).intl;
     obj10 = { helpCenterLink: learnMoreLink };
     tmp9Result = tmp9(Text2, obj9);
@@ -111,11 +111,11 @@ export function TwoWayLinkLanding(learnMoreLink) {
   items3[1] = tmp9Result;
   items4 = [closure_7(tmp8, { alwaysBounceVertical: false, children: items3 }), ];
   const obj11 = { bottom: true, style: twoWayLinkStyles.footerContainer, children: closure_6(Stack, obj12) };
-  const SafeAreaPaddingView = tmp2(7695).SafeAreaPaddingView;
+  const SafeAreaPaddingView = tmp2(7710).SafeAreaPaddingView;
   obj12 = { spacing: 8, direction: "vertical", style: twoWayLinkStyles.footerButton, children: closure_6(Button, obj13) };
-  Stack = tmp2(5830).Stack;
+  Stack = tmp2(5845).Stack;
   obj13 = { variant: "primary", size: "lg", text: intl2.string(intl3.t.LhlgY9), onPress: onNext };
-  Button = tmp2(5845).Button;
+  Button = tmp2(5860).Button;
   intl2 = tmp2(1114).intl;
   items4[1] = closure_6(SafeAreaPaddingView, obj11);
   return closure_7(closure_3, obj3);

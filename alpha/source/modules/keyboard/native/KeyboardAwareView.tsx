@@ -1,14 +1,14 @@
-// Module ID: 6773
-// Function ID: 6774
+// Module ID: 6788
+// Function ID: 6789
 // Name: KeyboardAwareView
-// Dependencies: [32, 19, 17, 1503, 21, 2028, 5898, 1633, 6774, 6775, 1660, 2]
+// Dependencies: [32, 19, 17, 1504, 21, 2029, 5914, 1634, 6789, 6790, 1661, 2]
 
-// Module 6773 (KeyboardAwareView)
+// Module 6788 (KeyboardAwareView)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import subscribeToKeyboardUIStore from "subscribeToKeyboardUIStore" /* 1503 */;
+import subscribeToKeyboardUIStore from "subscribeToKeyboardUIStore" /* 1504 */;
 import size from "module_2" /* 2 */;
 
 const StyleSheet = react_native.StyleSheet;
@@ -37,14 +37,14 @@ const memoResult = react.memo(function KeyboardAwareView(keyboardHeightOffset) {
   let tmp = num;
   const useRef = react.useRef;
   let _Math = Math;
-  const obj2 = num(2028);
+  const obj2 = num(2029);
   let systemKeyboardHeight = obj2.getSystemKeyboardHeight();
   if (0 === systemKeyboardHeight) {
-    const tmpResult = tmp(5898);
+    const tmpResult = tmp(5914);
     let keyboardType = tmpResult.getKeyboardType();
     let num2 = 0;
-    if (keyboardType !== tmp(1633).KeyboardTypes.SYSTEM) {
-      const tmpResult3 = tmp(6774);
+    if (keyboardType !== tmp(1634).KeyboardTypes.SYSTEM) {
+      const tmpResult3 = tmp(6789);
       num2 = tmpResult3.getCustomKeyboardHeight();
     }
     systemKeyboardHeight = num2;
@@ -73,7 +73,7 @@ const memoResult = react.memo(function KeyboardAwareView(keyboardHeightOffset) {
       closure_1_2(maxResult);
     }
   }), items);
-  const tmp10 = ref(6775)(first, animated);
+  const tmp10 = ref(6790)(first, animated);
   const flattenResult = StyleSheet.flatten(style);
   let marginBottom;
   const tmp9 = ref;
@@ -88,7 +88,7 @@ const memoResult = react.memo(function KeyboardAwareView(keyboardHeightOffset) {
   let c0;
   let c1;
   [tmp13, tmp14, tmp15] = items1;
-  const tmpResult4 = tmp(1660);
+  const tmpResult4 = tmp(1661);
   class KeyboardAwareViewTsx1 {
     constructor() {
       const obj = { marginBottom: c0 + _undefined.get() };
@@ -101,7 +101,7 @@ const memoResult = react.memo(function KeyboardAwareView(keyboardHeightOffset) {
   KeyboardAwareViewTsx1.__initData = tmp13;
   const animatedStyle = tmpResult4.useAnimatedStyle(KeyboardAwareViewTsx1);
   const items3 = [style, animatedStyle];
-  return jsx(tmp9(1660).View, { style: items3, pointerEvents, children });
+  return jsx(tmp9(1661).View, { style: items3, pointerEvents, children });
 });
 const result = size.fileFinishedImporting("modules/keyboard/native/KeyboardAwareView.tsx");
 

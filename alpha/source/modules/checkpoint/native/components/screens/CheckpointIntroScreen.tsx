@@ -1,18 +1,18 @@
-// Module ID: 13003
-// Function ID: 13004
+// Module ID: 13069
+// Function ID: 13070
 // Name: CheckpointIntroScreen
-// Dependencies: [32, 19, 17, 5311, 6243, 21, 575, 5310, 1635, 13004, 504, 1660, 5857, 13005, 1501, 13006, 13008, 13007, 1114, 3669, 2]
+// Dependencies: [32, 19, 17, 5316, 6258, 21, 575, 5315, 1636, 13070, 504, 1661, 5872, 13071, 1502, 13072, 13074, 13073, 1114, 3672, 2]
 // Exports: default
 
-// Module 13003 (CheckpointIntroScreen)
+// Module 13069 (CheckpointIntroScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5311 */;
-import CheckpointConstants from "CheckpointConstants" /* 6243 */;
+import AccessibilityStore from "AccessibilityStore" /* 5316 */;
+import CheckpointConstants from "CheckpointConstants" /* 6258 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -62,7 +62,7 @@ export default function CheckpointIntroScreen(onCharacterBottomInsetChange) {
   let tmp18;
   let tmp19;
   let useReducedMotion;
-  const f105430 = () => useReducedMotion.useReducedMotion;
+  const f105714 = () => useReducedMotion.useReducedMotion;
   const _require = onCharacterBottomInsetChange.onCharacterBottomInsetChange;
   let landscapeContainer;
   let ref;
@@ -78,16 +78,16 @@ export default function CheckpointIntroScreen(onCharacterBottomInsetChange) {
   const tmp8 = landscapeContainer(ref[9])();
   let obj = require("get initialized");
   let items = [AccessibilityStore];
-  [tmp11, c3] = react.useState(obj.useStateFromStores(items, f105430));
-  _slicedToArray(react.useState(obj.useStateFromStores(items, f105430)), 2);
+  [tmp11, c3] = react.useState(obj.useStateFromStores(items, f105714));
+  _slicedToArray(react.useState(obj.useStateFromStores(items, f105714)), 2);
   const effect = react.useEffect(() => {
     const timeout = setTimeout(() => closure_1_3(true), closure_1_9);
     return () => clearTimeout(closure_0);
   }, []);
   const items1 = [closure_15, closure_8, , , , ];
-  const useAnimatedStyle = require("module_1660").useAnimatedStyle;
-  require("module_1660");
-  items1[2] = require("module_1660").Easing;
+  const useAnimatedStyle = require("module_1661").useAnimatedStyle;
+  require("module_1661");
+  items1[2] = require("module_1661").Easing;
   items1[3] = require("timing/timing").withTiming;
   items1[4] = tmp11;
   items1[5] = PX_12;

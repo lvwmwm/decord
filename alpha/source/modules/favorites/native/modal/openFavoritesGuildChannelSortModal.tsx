@@ -1,12 +1,12 @@
-// Module ID: 18546
-// Function ID: 18547
+// Module ID: 18585
+// Function ID: 18586
 // Name: openFavoritesGuildChannelSortModal
-// Dependencies: [5878, 18547, 2126, 2]
+// Dependencies: [5894, 18586, 2127, 2]
 // Exports: closeFavoritesGuildChannelSortModal, default
 
-// Module 18546 (openFavoritesGuildChannelSortModal)
-import asyncRequire from "asyncRequire" /* 2126 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
+// Module 18585 (openFavoritesGuildChannelSortModal)
+import asyncRequire from "asyncRequire" /* 2127 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5894 */;
 import size from "module_2" /* 2 */;
 
 const FavoritesGuildChannelSortModal = "FavoritesGuildChannelSortModal";
@@ -14,7 +14,7 @@ const result = size.fileFinishedImporting("modules/favorites/native/modal/openFa
 
 export default function openFavoritesGuildChannelSortModal() {
   const obj = ModalActionCreatorsDefault;
-  obj.pushLazy(asyncRequire(18547, dependencyMap.paths), undefined, FavoritesGuildChannelSortModal);
+  obj.pushLazy(asyncRequire(18586, dependencyMap.paths), undefined, FavoritesGuildChannelSortModal);
 };
 export function closeFavoritesGuildChannelSortModal() {
   const obj = ModalActionCreatorsDefault;

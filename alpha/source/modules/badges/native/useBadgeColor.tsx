@@ -1,13 +1,13 @@
-// Module ID: 14120
-// Function ID: 14121
+// Module ID: 14157
+// Function ID: 14158
 // Name: useBadgeColor
-// Dependencies: [5, 32, 19, 575, 1458, 5429, 14121, 2030, 2]
+// Dependencies: [5, 32, 19, 575, 1459, 5434, 14158, 2031, 2]
 // Exports: useBadgeColor
 
-// Module 14120 (useBadgeColor)
+// Module 14157 (useBadgeColor)
 import nativeDefault from "native" /* 575 */;
-import LRUCacheDefault from "LRUCache" /* 1458 */;
-import utils_FunctionUtils from "utils/FunctionUtils" /* 5429 */;
+import LRUCacheDefault from "LRUCache" /* 1459 */;
+import utils_FunctionUtils from "utils/FunctionUtils" /* 5434 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -47,7 +47,7 @@ export function useBadgeColor(rasterUrl) {
             let obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } else {
           let c3;
@@ -81,7 +81,7 @@ export function useBadgeColor(rasterUrl) {
                                 const obj2 = { value, done: true };
                                 return obj2;
                               } else {
-                                return { value: "IconComponent", done: "IconComponent" };
+                                return { value: "JSON", done: null };
                               }
                             } else {
                               try {
@@ -157,7 +157,7 @@ export function useBadgeColor(rasterUrl) {
                 const tmp16 = closure_1(closure_0);
               }
               c5 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp20) {
             if (0 === c3) {

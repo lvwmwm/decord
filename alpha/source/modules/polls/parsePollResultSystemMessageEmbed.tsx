@@ -1,10 +1,10 @@
-// Module ID: 8684
-// Function ID: 8685
+// Module ID: 8694
+// Function ID: 8695
 // Name: parsePollResultSystemMessageEmbed
 // Dependencies: [2]
 // Exports: default
 
-// Module 8684 (parsePollResultSystemMessageEmbed)
+// Module 8694 (parsePollResultSystemMessageEmbed)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/polls/parsePollResultSystemMessageEmbed.tsx");

@@ -1,19 +1,19 @@
-// Module ID: 12531
-// Function ID: 12532
+// Module ID: 12543
+// Function ID: 12544
 // Name: useGuildProfileCTA
-// Dependencies: [19, 502, 5223, 5174, 5929, 1390, 1071, 504, 1408, 8074, 12532, 8797, 6733, 2]
+// Dependencies: [19, 502, 5228, 5179, 5945, 1391, 1071, 504, 1409, 8090, 12544, 8807, 6748, 2]
 // Exports: default, getGuildProfileCTAType
 
-// Module 12531 (useGuildProfileCTA)
-import FlagUtils from "FlagUtils" /* 1408 */;
-import GuildTagUtils from "GuildTagUtils" /* 8797 */;
-import usePendingFolderGuildIds from "usePendingFolderGuildIds" /* 12532 */;
+// Module 12543 (useGuildProfileCTA)
+import FlagUtils from "FlagUtils" /* 1409 */;
+import GuildTagUtils from "GuildTagUtils" /* 8807 */;
+import usePendingFolderGuildIds from "usePendingFolderGuildIds" /* 12544 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 5223 */;
-import GuildStore from "GuildStore" /* 5174 */;
-import InviteStore from "InviteStore" /* 5929 */;
-import UserStore from "UserStore" /* 1390 */;
+import GuildMemberStore from "GuildMemberStore" /* 5228 */;
+import GuildStore from "GuildStore" /* 5179 */;
+import InviteStore from "InviteStore" /* 5945 */;
+import UserStore from "UserStore" /* 1391 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -81,7 +81,7 @@ export default function useGuildProfileCTA(id, arg1, arg2) {
       if (invite.state !== validInviteKey.BANNED) {
         let obj;
         if (invite.state !== tmp9.EXPIRED) {
-          obj = { validInviteKey: inviteKeyForGuildId, isBypassInvite: hasFlag(num, tmp6(8074).GuildInviteFlags.IS_APPLICATION_BYPASS), inviteRoles: invite.roles };
+          obj = { validInviteKey: inviteKeyForGuildId, isBypassInvite: hasFlag(num, tmp6(8090).GuildInviteFlags.IS_APPLICATION_BYPASS), inviteRoles: invite.roles };
           num = invite.flags;
           hasFlag = FlagUtils.hasFlag;
           FlagUtils;
@@ -254,7 +254,7 @@ export function getGuildProfileCTAType(guildProfileFromInvite, code) {
         if (num == null) {
           num = 0;
         }
-        flag = hasFlag(num, tmp13(8074).GuildInviteFlags.IS_APPLICATION_BYPASS);
+        flag = hasFlag(num, tmp13(8090).GuildInviteFlags.IS_APPLICATION_BYPASS);
         tmp11 = inviteKeyForGuildId;
       }
     }

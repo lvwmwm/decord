@@ -1,9 +1,9 @@
-// Module ID: 9844
-// Function ID: 9845
+// Module ID: 9854
+// Function ID: 9855
 // Name: Lru
 // Dependencies: [2]
 
-// Module 9844 (Lru)
+// Module 9854 (Lru)
 import size from "module_2" /* 2 */;
 
 class Lru {

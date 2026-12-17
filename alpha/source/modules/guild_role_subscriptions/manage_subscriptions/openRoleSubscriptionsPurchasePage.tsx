@@ -1,13 +1,13 @@
-// Module ID: 17493
-// Function ID: 17494
+// Module ID: 17529
+// Function ID: 17530
 // Name: openRoleSubscriptionsPurchasePage
-// Dependencies: [1071, 5168, 1100, 2]
+// Dependencies: [1071, 5173, 1100, 2]
 // Exports: default
 
-// Module 17493 (openRoleSubscriptionsPurchasePage)
+// Module 17529 (openRoleSubscriptionsPurchasePage)
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1100 */;
-import ChannelConstants from "ChannelConstants" /* 5168 */;
+import ChannelConstants from "ChannelConstants" /* 5173 */;
 import size from "module_2" /* 2 */;
 
 const Routes = Constants.Routes;

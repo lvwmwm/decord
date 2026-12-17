@@ -1,16 +1,16 @@
-// Module ID: 12424
-// Function ID: 12425
+// Module ID: 12435
+// Function ID: 12436
 // Name: confirmActivityChangeAlert
-// Dependencies: [5252, 1390, 5927, 5738, 1114, 2160, 2]
+// Dependencies: [5257, 1391, 5943, 5753, 1114, 2161, 2]
 // Exports: default
 
-// Module 12424 (confirmActivityChangeAlert)
+// Module 12435 (confirmActivityChangeAlert)
 import intl7 from "intl" /* 1114 */;
-import StringUtils from "StringUtils" /* 2160 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5738 */;
-import useChannelName from "useChannelName" /* 5927 */;
-import RelationshipStore from "RelationshipStore" /* 5252 */;
-import UserStore from "UserStore" /* 1390 */;
+import StringUtils from "StringUtils" /* 2161 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5753 */;
+import useChannelName from "useChannelName" /* 5943 */;
+import RelationshipStore from "RelationshipStore" /* 5257 */;
+import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activities/confirmActivityChangeAlert.tsx");

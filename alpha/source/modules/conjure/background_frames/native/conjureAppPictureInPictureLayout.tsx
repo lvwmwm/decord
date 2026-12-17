@@ -1,12 +1,12 @@
-// Module ID: 20204
-// Function ID: 20205
+// Module ID: 20233
+// Function ID: 20234
 // Name: conjureAppPictureInPictureLayout
-// Dependencies: [11770, 2152, 2]
+// Dependencies: [11780, 2153, 2]
 // Exports: clampToBounds, getCloseTargetCenter, getPictureInPictureBounds, getPictureInPictureSize, getPictureInPictureWindowSize, getSnappedPosition, getStackOffsets, getStackedPosition, isOverCloseTarget
 
-// Module 20204 (conjureAppPictureInPictureLayout)
-import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2152 */;
-import MorphablePanelConstants from "MorphablePanelConstants" /* 11770 */;
+// Module 20233 (conjureAppPictureInPictureLayout)
+import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2153 */;
+import MorphablePanelConstants from "MorphablePanelConstants" /* 11780 */;
 import size_mod from "module_2" /* 2 */;
 
 let tmp10;

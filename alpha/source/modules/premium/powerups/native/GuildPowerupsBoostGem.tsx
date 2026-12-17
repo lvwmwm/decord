@@ -1,14 +1,14 @@
-// Module ID: 13632
-// Function ID: 13633
+// Module ID: 13698
+// Function ID: 13699
 // Name: GuildPowerupsBoostGem
-// Dependencies: [17, 21, 5310, 575, 13633, 2]
+// Dependencies: [17, 21, 5315, 575, 13699, 2]
 // Exports: default
 
-// Module 13632 (GuildPowerupsBoostGem)
+// Module 13698 (GuildPowerupsBoostGem)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size_mod from "module_2" /* 2 */;
 
 let size;

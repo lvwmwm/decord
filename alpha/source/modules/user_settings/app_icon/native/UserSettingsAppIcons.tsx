@@ -1,23 +1,23 @@
-// Module ID: 17819
-// Function ID: 17820
+// Module ID: 17855
+// Function ID: 17856
 // Name: UserSettingsAppIcons
-// Dependencies: [5, 32, 19, 17, 1390, 1071, 10179, 5335, 21, 5310, 504, 14189, 2115, 7737, 16688, 6022, 1114, 16689, 6179, 5336, 5338, 5339, 10331, 10208, 10074, 8325, 17820, 10158, 2]
+// Dependencies: [5, 32, 19, 17, 1391, 1071, 10189, 5340, 21, 5315, 504, 14223, 2116, 7752, 16724, 6037, 1114, 16725, 6194, 5341, 5343, 5344, 10341, 10218, 10084, 8333, 17856, 10168, 2]
 
-// Module 17819 (UserSettingsAppIcons)
+// Module 17855 (UserSettingsAppIcons)
 import react_native from "react-native" /* 17 */;
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5335 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7737 */;
-import AppIconConstants from "AppIconConstants" /* 10179 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10208 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10331 */;
-import AppIconRowsDefault from "AppIconRows" /* 17820 */;
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5340 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7752 */;
+import AppIconConstants from "AppIconConstants" /* 10189 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10218 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10341 */;
+import AppIconRowsDefault from "AppIconRows" /* 17856 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1390 */;
+import UserStore from "UserStore" /* 1391 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2, c7, c8, closure_1, closure_2, dependencyMap, importDefault;
@@ -28,7 +28,7 @@ let closure_14;
 let map1;
 let metroImportAll;
 let tmp6;
-const NitroUpsellButtonDefault = tmp6(10158);
+const NitroUpsellButtonDefault = tmp6(10168);
 const View = react_native.View;
 ({ UpsellTypes: metroImportAll, AnalyticsPages: c9 } = Constants);
 const getIconById = AppIconConstants.getIconById;
@@ -64,7 +64,7 @@ const memoResult = react.memo(function UserSettingsAppIcons() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c5;
@@ -170,7 +170,7 @@ const memoResult = react.memo(function UserSettingsAppIcons() {
             c5 = 0;
             closure_132_7(null);
             c8 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp68) {
           closure_6 = tmp68;
@@ -204,7 +204,7 @@ const memoResult = react.memo(function UserSettingsAppIcons() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -305,7 +305,7 @@ const memoResult = react.memo(function UserSettingsAppIcons() {
             return obj;
           }
           c1 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         } catch (tmp23) {
           c1 = 3;
           throw tmp23;
@@ -320,9 +320,9 @@ const memoResult = react.memo(function UserSettingsAppIcons() {
   obj = stateFromStores(504);
   let items = [setPending];
   stateFromStores = obj.useStateFromStores(items, () => setPending.getCurrentUser());
-  let obj2 = stateFromStores(14189);
+  let obj2 = stateFromStores(14223);
   importDefault = obj2.useCurrentAppIcon();
-  let obj3 = stateFromStores(2115);
+  let obj3 = stateFromStores(2116);
   const isPremiumResult = obj3.isPremium(stateFromStores);
   dependencyMap = isPremiumResult;
   let tmp6 = importDefault;
@@ -333,7 +333,7 @@ const memoResult = react.memo(function UserSettingsAppIcons() {
   let closure_6 = react.useRef(null);
   let obj5 = { children: closure_12(closure_6, obj6) };
   obj6 = { accessibilityRole: "radiogroup", children: closure_12(AppIconRowsDefault, obj7) };
-  const Form = stateFromStores(8325).Form;
+  const Form = stateFromStores(8333).Form;
   let tmp12 = closure_6;
   obj7 = {
     onSelect(arg0) {

@@ -1,17 +1,17 @@
-// Module ID: 20118
-// Function ID: 20119
+// Module ID: 20149
+// Function ID: 20150
 // Name: AccountLinkingCampaignActionCreators
-// Dependencies: [5, 1390, 20113, 7741, 15789, 1288, 572, 2]
+// Dependencies: [5, 1391, 20144, 7756, 15827, 1288, 572, 2]
 // Exports: dismissAccountLinkingCampaign, fetchAccountLinkingCampaignDetectableApps, fetchAccountLinkingCampaigns
 
-// Module 20118 (AccountLinkingCampaignActionCreators)
+// Module 20149 (AccountLinkingCampaignActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import ApplicationAccountLinkingConstants from "ApplicationAccountLinkingConstants" /* 7741 */;
-import LocalAppDetectionTypes from "LocalAppDetectionTypes" /* 15789 */;
+import ApplicationAccountLinkingConstants from "ApplicationAccountLinkingConstants" /* 7756 */;
+import LocalAppDetectionTypes from "LocalAppDetectionTypes" /* 15827 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserStore from "UserStore" /* 1390 */;
-import AccountLinkingCampaignStore from "AccountLinkingCampaignStore" /* 20113 */;
+import UserStore from "UserStore" /* 1391 */;
+import AccountLinkingCampaignStore from "AccountLinkingCampaignStore" /* 20144 */;
 import size from "module_2" /* 2 */;
 
 let c7, c8, closure_4;
@@ -77,7 +77,7 @@ let obj = function _fetchAccountLinkingCampaignDetectableApps() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c5;
@@ -169,7 +169,7 @@ obj = function _fetchAccountLinkingCampaigns() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       let tmp33;
@@ -202,7 +202,7 @@ obj = function _fetchAccountLinkingCampaigns() {
             tmp33 = undefined;
             c7 = 1;
             c8 = 1;
-            return { value: "format", done: 1 };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === c7) {
           if (arg0 === 1) {

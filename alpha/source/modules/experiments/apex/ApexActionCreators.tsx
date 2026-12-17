@@ -1,14 +1,14 @@
-// Module ID: 11983
-// Function ID: 11984
+// Module ID: 11993
+// Function ID: 11994
 // Name: ApexActionCreators
-// Dependencies: [109, 5, 502, 1249, 1071, 1288, 572, 1457, 5937, 504, 2]
+// Dependencies: [109, 5, 502, 1249, 1071, 1288, 572, 1458, 5953, 504, 2]
 // Exports: fetchApexExperimentsMetadata, fetchInstallationExperiments, fetchUserExperimentAssignments
 
-// Module 11983 (ApexActionCreators)
+// Module 11993 (ApexActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import experiment from "experiment" /* 5937 */;
+import experiment from "experiment" /* 5953 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -32,7 +32,7 @@ let obj = function _fetchApexExperimentsMetadata() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -87,7 +87,7 @@ let obj = function _fetchApexExperimentsMetadata() {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp16) {
         closure_3 = tmp16;
@@ -116,7 +116,7 @@ obj = function _fetchUserExperimentAssignments() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -151,7 +151,7 @@ obj = function _fetchUserExperimentAssignments() {
           return obj;
         }
         c1 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       } catch (tmp7) {
         c1 = 3;
         throw tmp7;
@@ -199,13 +199,13 @@ obj = function _fetchInstallationExperiments() {
       obj = { value, done: true };
       return obj;
     }
-    await "IconComponent";
+    await "JSON";
     let obj4 = closure_1;
     if (closure_1 === undefined) {
       obj4 = {};
     }
     flag = obj4.refresh ?? false;
-    return "format";
+    return "formatToPlainString";
   });
   return obj(...arguments);
 };
@@ -233,7 +233,7 @@ obj = function _fetchAppExperimentAssignments() {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         let tmp39;
@@ -333,7 +333,7 @@ obj = function _fetchAppExperimentAssignments() {
                 } else {
                   c4 = 0;
                   c6 = 3;
-                  return { value: "IconComponent", done: "IconComponent" };
+                  return { value: "JSON", done: null };
                 }
               } else {
                 const tmp6 = request;
@@ -344,7 +344,7 @@ obj = function _fetchAppExperimentAssignments() {
               c4 = 0;
             }
             c6 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp39) {
           if (0 === c4) {

@@ -1,25 +1,25 @@
-// Module ID: 18930
-// Function ID: 18931
+// Module ID: 18969
+// Function ID: 18970
 // Name: VoicePanelDockStatusDisplay
-// Dependencies: [32, 19, 17, 8107, 5162, 5511, 18931, 11793, 21, 5831, 5310, 575, 1660, 1114, 3573, 18932, 5857, 5842, 5370, 1713, 18936, 18957, 11768, 504, 2]
+// Dependencies: [32, 19, 17, 8115, 5167, 5517, 18970, 11803, 21, 5846, 5315, 575, 1661, 1114, 3576, 18971, 5872, 5857, 5375, 1714, 18974, 18995, 11778, 504, 2]
 
-// Module 18930 (VoicePanelDockStatusDisplay)
+// Module 18969 (VoicePanelDockStatusDisplay)
 import nativeDefault from "native" /* 575 */;
-import _mod1660 from "module_1660" /* 1660 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import spring_spring from "spring/spring" /* 5842 */;
-import timing_timing from "timing/timing" /* 5857 */;
-import VoicePanelDockStatusViews from "VoicePanelDockStatusViews" /* 18932 */;
+import _mod1661 from "module_1661" /* 1661 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import spring_spring from "spring/spring" /* 5857 */;
+import timing_timing from "timing/timing" /* 5872 */;
+import VoicePanelDockStatusViews from "VoicePanelDockStatusViews" /* 18971 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import CallStore from "CallStore" /* 8107 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import VoiceStateStore from "VoiceStateStore" /* 5511 */;
-import VoicePanelDockStatusStore from "VoicePanelDockStatusStore" /* 18931 */;
-import VoicePanelDockConstants from "VoicePanelDockConstants" /* 11793 */;
+import CallStore from "CallStore" /* 8115 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import VoiceStateStore from "VoiceStateStore" /* 5517 */;
+import VoicePanelDockStatusStore from "VoicePanelDockStatusStore" /* 18970 */;
+import VoicePanelDockConstants from "VoicePanelDockConstants" /* 11803 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -65,7 +65,7 @@ function TransferStatusText(status) {
     tmp12 = tmp5;
   }
   items = [tmp5Result, ];
-  const obj2 = { style: tmp.transferSubtext, children: tmp12(tmp11(5831).Text, obj3) };
+  const obj2 = { style: tmp.transferSubtext, children: tmp12(tmp11(5846).Text, obj3) };
   obj3 = { variant: "body-xs/medium", color: "text-voice-connected", lineClamp: 1, children: status.text };
   items[1] = tmp12(hasOwnProperty, obj2);
   return tmp2(hasOwnProperty, obj);
@@ -160,8 +160,8 @@ function StatusText(status) {
     }
   }
   let num = 0;
-  const useSharedValue = require("module_1660").useSharedValue;
-  require("module_1660");
+  const useSharedValue = require("module_1661").useSharedValue;
+  require("module_1661");
   if (null != stringResult) {
     num = 1;
   }
@@ -171,8 +171,8 @@ function StatusText(status) {
     let withDelayResult;
     set = sharedValue.set;
     if (closure_0) {
-      const withDelay = _mod1660.withDelay;
-      _mod1660;
+      const withDelay = _mod1661.withDelay;
+      _mod1661;
       const obj2 = timing_timing;
       withDelayResult = withDelay(70, obj2.withTiming(1, { duration: 175 }));
     } else {
@@ -181,9 +181,9 @@ function StatusText(status) {
     }
     const result = set(withDelayResult);
   }, items);
-  const tmp33Result = require("module_1660");
+  const tmp33Result = require("module_1661");
   sharedValue1 = tmp33Result.useSharedValue(lineHeight);
-  const tmp33Result4 = require("module_1660");
+  const tmp33Result4 = require("module_1661");
   sharedValue2 = tmp33Result4.useSharedValue(lineHeight);
   const items1 = [sharedValue1];
   const items2 = [sharedValue2];
@@ -196,7 +196,7 @@ function StatusText(status) {
   let c3;
   let c4;
   [tmp43, tmp44, tmp45, tmp46, tmp47, tmp48] = items3;
-  const tmp33Result5 = require("module_1660");
+  const tmp33Result5 = require("module_1661");
   const tmp38 = lineHeight;
   class VoicePanelDockStatusDisplayTsx1 {
     constructor() {
@@ -217,12 +217,12 @@ function StatusText(status) {
   VoicePanelDockStatusDisplayTsx1.__initData = tmp43;
   const animatedStyle = tmp33Result5.useAnimatedStyle(VoicePanelDockStatusDisplayTsx1);
   const items5 = [closure_21, sharedValue1, 1, tmp38, , , , ];
-  const useAnimatedStyle = require("module_1660").useAnimatedStyle;
-  require("module_1660");
-  items5[4] = require("module_1660").interpolate;
+  const useAnimatedStyle = require("module_1661").useAnimatedStyle;
+  require("module_1661");
+  items5[4] = require("module_1661").interpolate;
   items5[5] = sharedValue;
   items5[6] = 0.5;
-  items5[7] = require("module_1660").Extrapolation;
+  items5[7] = require("module_1661").Extrapolation;
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -473,18 +473,18 @@ function StatusLayer(exit) {
         num2 = num + closure_0.fadeDelayMs;
       }
       set = sharedValue.set;
-      const withDelay = _mod1660.withDelay;
-      _mod1660;
+      const withDelay = _mod1661.withDelay;
+      _mod1661;
       const obj = spring_spring;
       const result = set(withDelay(num, obj.withSpring(point2.x, closure_0.spring)));
       set2 = sharedValue3.set;
-      const withDelay2 = _mod1660.withDelay;
-      _mod1660;
+      const withDelay2 = _mod1661.withDelay;
+      _mod1661;
       const obj2 = spring_spring;
       set2(withDelay2(num, obj2.withSpring(point2.y, closure_0.spring)));
       set3 = sharedValue5.set;
-      const withDelay3 = _mod1660.withDelay;
-      _mod1660;
+      const withDelay3 = _mod1661.withDelay;
+      _mod1661;
       const obj3 = timing_timing;
       set3(withDelay3(num2, obj3.withTiming(point2.fade, closure_3, "respect-motion-settings", VoicePanelDockStatusDisplayTsx3)));
     }
@@ -709,8 +709,8 @@ obj3 = { borderRadius: DOCK_TILE_RADIUS, backgroundColor: nativeDefault.colors.B
 obj4 = { borderRadius: DOCK_TILE_RADIUS, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_MUTED };
 let merged1 = Object.assign(StyleSheet.absoluteFillObject);
 let closure_17 = createStyles(obj);
-let point = { x: 0, y: 0, delayMs: 0, faceLagMs: 0, textLagMs: 0, fadeStartProgress: 0.5, fadeMs: 120, fadeDelayMs: 0, fadeEasing: Easing.inOut(_mod1660.Easing.quad), spring: { mass: 0.5, stiffness: 300, damping: 15 } };
-Easing = _mod1660.Easing;
+let point = { x: 0, y: 0, delayMs: 0, faceLagMs: 0, textLagMs: 0, fadeStartProgress: 0.5, fadeMs: 120, fadeDelayMs: 0, fadeEasing: Easing.inOut(_mod1661.Easing.quad), spring: { mass: 0.5, stiffness: 300, damping: 15 } };
+Easing = _mod1661.Easing;
 let closure_20 = { code: "(function VoicePanelDockStatusDisplayTsx1(){let[SUBTEXT_GAP,nameHeight,NAME_LINE_HEIGHT,progress,subtextHeight]=this.__closure;const gap=SUBTEXT_GAP*nameHeight.get()/NAME_LINE_HEIGHT;return{transform:[{translateY:-progress.get()*(subtextHeight.get()+gap)/2}]};})" };
 let closure_21 = { code: "(function VoicePanelDockStatusDisplayTsx2(){let[nameHeight,SUBTEXT_GAP,NAME_LINE_HEIGHT,interpolate,progress,SUBTEXT_FADE_START,Extrapolation]=this.__closure;return{top:nameHeight.get()*(1+SUBTEXT_GAP/NAME_LINE_HEIGHT),opacity:interpolate(progress.get(),[SUBTEXT_FADE_START,1],[0,1],Extrapolation.CLAMP)};})" };
 let closure_23 = { code: "(function VoicePanelDockStatusDisplayTsx3(finished){let[scheduleOnRN,finishExit]=this.__closure;if(finished===true){scheduleOnRN(finishExit);}})" };
@@ -738,7 +738,7 @@ const memoResult = react.memo(function VoicePanelDockStatusDisplay() {
   let tmp13;
   let tmp14;
   let tmp19;
-  const f118261 = () => {
+  const f118542 = () => {
     let items;
     if ("channel" === obj6.kind) {
       items = [];
@@ -837,8 +837,8 @@ const memoResult = react.memo(function VoicePanelDockStatusDisplay() {
   }
   const tmp15 = first(obj.useState(() => ({ status: obj6, enter: null })), 2);
   first = tmp15[0];
-  [arr7, tmp19] = first(obj.useState(f118261), 2);
-  first(obj.useState(f118261), 2);
+  [arr7, tmp19] = first(obj.useState(f118542), 2);
+  first(obj.useState(f118542), 2);
   const tmp20 = first(obj.useState(() => {
     map = new Map();
     return map;

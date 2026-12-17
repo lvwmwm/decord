@@ -1,19 +1,19 @@
-// Module ID: 9221
-// Function ID: 9222
+// Module ID: 9231
+// Function ID: 9232
 // Name: GuildEventVoiceBanner
-// Dependencies: [19, 17, 5214, 5941, 21, 5310, 575, 9222, 504, 9230, 9225, 5740, 9232, 9208, 9362, 6936, 9343, 5845, 1114, 2]
+// Dependencies: [19, 17, 5219, 5957, 21, 5315, 575, 9232, 504, 9240, 9235, 5755, 9242, 9218, 9372, 6951, 9353, 5860, 1114, 2]
 
-// Module 9221 (GuildEventVoiceBanner)
+// Module 9231 (GuildEventVoiceBanner)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5941 */;
-import GuildScheduledEventModalActionCreators from "GuildScheduledEventModalActionCreators" /* 9232 */;
-import guild_scheduled_events_GuildScheduledEventModalActionCreators from "guild_scheduled_events/GuildScheduledEventModalActionCreators" /* 9362 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5957 */;
+import GuildScheduledEventModalActionCreators from "GuildScheduledEventModalActionCreators" /* 9242 */;
+import guild_scheduled_events_GuildScheduledEventModalActionCreators from "guild_scheduled_events/GuildScheduledEventModalActionCreators" /* 9372 */;
 import react from "react" /* 19 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;

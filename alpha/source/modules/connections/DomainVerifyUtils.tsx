@@ -1,10 +1,10 @@
-// Module ID: 8049
-// Function ID: 8050
+// Module ID: 8065
+// Function ID: 8066
 // Name: DomainVerifyUtils
 // Dependencies: [2]
 // Exports: getDnsName, getHttpName
 
-// Module 8049 (DomainVerifyUtils)
+// Module 8065 (DomainVerifyUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/connections/DomainVerifyUtils.tsx");

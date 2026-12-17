@@ -1,17 +1,17 @@
-// Module ID: 10506
-// Function ID: 10507
+// Module ID: 10516
+// Function ID: 10517
 // Name: SocialLayerStorefrontActionCreators
-// Dependencies: [5, 8815, 7823, 1071, 1088, 572, 7821, 10389, 10507, 1288, 2160, 559, 2]
+// Dependencies: [5, 8825, 7838, 1071, 1088, 572, 7836, 10399, 10517, 1288, 2161, 559, 2]
 // Exports: fetchSocialLayerSKUPurchaseEligibility, fetchSocialLayerStorefront, fetchSocialLayerStorefrontAnnouncement, fetchSocialLayerStorefrontById, fetchSocialLayerStorefrontConfig, fetchSocialLayerStorefrontEntries, fetchSocialLayerStorefrontForApplication, fetchSocialLayerStorefrontLaunchAnnouncement, fetchSocialLayerStorefrontSku, fetchSocialLayerStorefrontSkuForApplication, setSocialLayerStorefrontState
 
-// Module 10506 (SocialLayerStorefrontActionCreators)
+// Module 10516 (SocialLayerStorefrontActionCreators)
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import StorefrontPromotionOverrideStore from "StorefrontPromotionOverrideStore" /* 8815 */;
-import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7823 */;
+import StorefrontPromotionOverrideStore from "StorefrontPromotionOverrideStore" /* 8825 */;
+import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7838 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -178,13 +178,13 @@ let obj = function _fetchSocialLayerStorefront2() {
         }
         c7 = 0;
       }
-      await "IconComponent";
+      await "JSON";
       eager = tmp4;
       obj6 = closure_2;
       if (closure_2 === undefined) {
         obj6 = {};
       }
-      return "format";
+      return "formatToPlainString";
     })();
     iter.next();
     return iter;
@@ -281,13 +281,13 @@ obj = function _fetchSocialLayerStorefrontSkuWithUrl2() {
           c6 = 0;
         }
       }
-      await "IconComponent";
+      await "JSON";
       withGoogleSkuIds = tmp;
       obj7 = closure_2;
       if (closure_2 === undefined) {
         obj7 = {};
       }
-      return "format";
+      return "formatToPlainString";
     })();
     iter.next();
     return iter;
@@ -320,7 +320,7 @@ obj = function _fetchSocialLayerStorefrontEntries() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -398,7 +398,7 @@ obj = function _fetchSocialLayerStorefrontEntries() {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         } catch (tmp24) {
           closure_3 = tmp24;
           if (0 === c4) {
@@ -431,7 +431,7 @@ obj = function _fetchSocialLayerStorefrontById() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -550,7 +550,7 @@ obj = function _fetchSocialLayerStorefrontById() {
             c6 = 0;
           }
           c8 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         } catch (tmp62) {
           storefront = tmp62;
           if (0 === c6) {
@@ -585,7 +585,7 @@ obj = function _fetchSocialLayerStorefrontAnnouncement() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -642,7 +642,7 @@ obj = function _fetchSocialLayerStorefrontAnnouncement() {
               c4 = 0;
             }
             c6 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp34) {
           closure_3 = tmp34;
@@ -661,7 +661,7 @@ obj = function _fetchSocialLayerStorefrontAnnouncement() {
 obj = function _fetchSocialLayerStorefrontConfig() {
   obj = _asyncToGenerator(async (arg0, value) => {
     let obj10;
-    let obj13;
+    let tmp19;
     if (c5 === 2) {
       c5 = 3;
       throw new TypeError("Generator functions may not be called on executing generators");
@@ -669,10 +669,10 @@ obj = function _fetchSocialLayerStorefrontConfig() {
       if (arg0 === 1) {
         throw value;
       } else if (arg0 === 2) {
-        const obj3 = { value, done: true };
-        return obj3;
+        const obj2 = { value, done: true };
+        return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -686,8 +686,8 @@ obj = function _fetchSocialLayerStorefrontConfig() {
             throw value;
           } else if (arg0 === 2) {
             c5 = 3;
-            const obj4 = { value, done: true };
-            return obj4;
+            const obj3 = { value, done: true };
+            return obj3;
           } else {
             let closure_2 = tmp;
             body = undefined;
@@ -702,9 +702,9 @@ obj = function _fetchSocialLayerStorefrontConfig() {
                 c3 = 1;
                 c4 = 2;
                 c5 = 1;
-                const obj5 = { value: obj10.dispatch({ type: "SOCIAL_LAYER_STOREFRONT_CONFIG_FETCH_START" }), done: false };
+                const obj4 = { value: obj10.dispatch({ type: "SOCIAL_LAYER_STOREFRONT_CONFIG_FETCH_START" }), done: false };
                 obj10 = DispatcherDefault;
-                return obj5;
+                return obj4;
               } else {
                 const _Date = Date;
               }
@@ -721,15 +721,15 @@ obj = function _fetchSocialLayerStorefrontConfig() {
           } else if (arg0 === 2) {
             c3 = 0;
             c5 = 3;
-            const obj6 = { value, done: true };
-            return obj6;
+            const obj5 = { value, done: true };
+            return obj5;
           } else {
             const HTTP = closure_130_0(closure_130_2[9]).HTTP;
-            const obj7 = { url: closure_130_6.SOCIAL_LAYER_STOREFRONT_CONFIG, rejectWithError: true, retries: 3 };
+            const obj6 = { url: closure_130_6.SOCIAL_LAYER_STOREFRONT_CONFIG, rejectWithError: true, retries: 3 };
             c4 = 3;
             c5 = 1;
-            const obj8 = { value: HTTP.get(obj7), done: false };
-            return obj8;
+            const obj7 = { value: HTTP.get(obj6), done: false };
+            return obj7;
           }
         } else if (arg0 === 1) {
           c5 = 3;
@@ -737,8 +737,8 @@ obj = function _fetchSocialLayerStorefrontConfig() {
         } else if (arg0 === 2) {
           c3 = 0;
           c5 = 3;
-          const obj11 = { value, done: true };
-          return obj11;
+          const obj8 = { value, done: true };
+          return obj8;
         } else {
           body = value.body;
           storefronts = body.storefronts;
@@ -763,18 +763,24 @@ obj = function _fetchSocialLayerStorefrontConfig() {
           if (null != body.announcement_modal_config) {
             obj = { version: body.announcement_modal_config.version, applicationId: body.announcement_modal_config.application_id };
           }
-          const obj12 = { type: "SOCIAL_LAYER_STOREFRONT_CONFIG_FETCH_SUCCESS", config: obj13 };
-          obj13 = { promotionalSkuIds: body.promotional_sku_ids, storefronts, announcementModalConfig: obj };
-          const obj2 = closure_130_1(closure_130_2[5]);
-          obj2.dispatch(obj12);
+          const obj11 = { promotionalSkuIds: body.promotional_sku_ids, gameShopTemplate: tmp19, storefronts, announcementModalConfig: obj };
+          tmp19 = null;
+          const dispatch = closure_130_1(closure_130_2[5]).dispatch;
+          const tmp16 = closure_130_1(closure_130_2[5]);
+          if (null != body.game_shop_template) {
+            const obj12 = { tenantId: body.game_shop_template.tenant_id, templateId: body.game_shop_template.template_id };
+            tmp19 = obj12;
+          }
+          const obj13 = { type: "SOCIAL_LAYER_STOREFRONT_CONFIG_FETCH_SUCCESS", config: obj11 };
+          dispatch(obj13);
           c3 = 0;
         }
         c5 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
-      } catch (tmp32) {
+        return { value: "JSON", done: null };
+      } catch (tmp39) {
         if (0 === c3) {
           c5 = 3;
-          throw tmp32;
+          throw tmp39;
         } else {
           c4 = 1;
         }
@@ -803,7 +809,7 @@ obj = function _fetchSocialLayerStorefrontLaunchAnnouncement() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c11;
@@ -893,7 +899,7 @@ obj = function _fetchSocialLayerStorefrontLaunchAnnouncement() {
             c11 = 0;
           }
           c13 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp43) {
         closure_10 = tmp43;

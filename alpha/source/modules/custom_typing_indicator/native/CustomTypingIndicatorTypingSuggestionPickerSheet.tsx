@@ -1,22 +1,22 @@
-// Module ID: 17644
-// Function ID: 17645
+// Module ID: 17680
+// Function ID: 17681
 // Name: CustomTypingIndicatorTypingSuggestionPickerSheet
-// Dependencies: [32, 19, 21, 5310, 575, 7779, 7722, 1114, 4453, 7016, 7019, 13122, 2]
+// Dependencies: [32, 19, 21, 5315, 575, 7794, 7737, 1114, 4456, 7031, 7034, 13187, 2]
 // Exports: default
 
-// Module 17644 (CustomTypingIndicatorTypingSuggestionPickerSheet)
+// Module 17680 (CustomTypingIndicatorTypingSuggestionPickerSheet)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
-import _modDef4453 from "module_4453" /* 4453 */;
-import TableRadioGroup2 from "TableRadioGroup" /* 7016 */;
-import TableRadioRow2 from "TableRadioRow" /* 7019 */;
-import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7722 */;
-import ActionSheet2 from "ActionSheet" /* 7779 */;
-import CustomTypingIndicatorUtils from "CustomTypingIndicatorUtils" /* 13122 */;
+import _modDef4456 from "module_4456" /* 4456 */;
+import TableRadioGroup2 from "TableRadioGroup" /* 7031 */;
+import TableRadioRow2 from "TableRadioRow" /* 7034 */;
+import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7737 */;
+import ActionSheet2 from "ActionSheet" /* 7794 */;
+import CustomTypingIndicatorUtils from "CustomTypingIndicatorUtils" /* 13187 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -41,7 +41,7 @@ export default function CustomTypingIndicatorTypingSuggestionPickerSheet(arg0) {
   const tmp = closure_6();
   [first, dependencyMap] = react.useState(initialValue);
   const ActionSheet = ActionSheet2.ActionSheet;
-  let obj2 = { title: intl.string(_modDef4453["X+ijyw"]) };
+  let obj2 = { title: intl.string(_modDef4456["X+ijyw"]) };
   const BottomSheetTitleHeader = BottomSheetTitleHeader2.BottomSheetTitleHeader;
   intl = intl3.intl;
   const intl2 = intl3.intl;
@@ -75,5 +75,5 @@ export default function CustomTypingIndicatorTypingSuggestionPickerSheet(arg0) {
     })
   };
   const TableRadioGroup = TableRadioGroup2.TableRadioGroup;
-  return <ActionSheet contentStyles={tmp.content} onDismiss={onDismiss} header={null} dismissAccessibilityLabel={intl2.string(_modDef4453.hrl2cG)}>{null}</ActionSheet>;
+  return <ActionSheet contentStyles={tmp.content} onDismiss={onDismiss} header={null} dismissAccessibilityLabel={intl2.string(_modDef4456.hrl2cG)}>{null}</ActionSheet>;
 };

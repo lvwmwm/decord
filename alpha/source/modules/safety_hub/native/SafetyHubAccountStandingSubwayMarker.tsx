@@ -1,17 +1,17 @@
-// Module ID: 16904
-// Function ID: 16905
+// Module ID: 16940
+// Function ID: 16941
 // Name: SafetyHubAccountStandingSubwayMarker
-// Dependencies: [19, 17, 21, 5310, 575, 1114, 5831, 2]
+// Dependencies: [19, 17, 21, 5315, 575, 1114, 5846, 2]
 // Exports: default
 
-// Module 16904 (SafetyHubAccountStandingSubwayMarker)
+// Module 16940 (SafetyHubAccountStandingSubwayMarker)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
-import Text_Text from "Text/Text" /* 5831 */;
+import Text_Text from "Text/Text" /* 5846 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap;

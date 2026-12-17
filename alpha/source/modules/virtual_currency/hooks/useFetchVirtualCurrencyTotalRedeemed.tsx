@@ -1,13 +1,13 @@
-// Module ID: 9639
-// Function ID: 9640
+// Module ID: 9649
+// Function ID: 9650
 // Name: useFetchVirtualCurrencyTotalRedeemed
-// Dependencies: [19, 9637, 504, 9638, 2]
+// Dependencies: [19, 9647, 504, 9648, 2]
 // Exports: useFetchVirtualCurrencyTotalRedeemed
 
-// Module 9639 (useFetchVirtualCurrencyTotalRedeemed)
+// Module 9649 (useFetchVirtualCurrencyTotalRedeemed)
 import react from "react" /* 19 */;
-import VirtualCurrencyActionCreators from "VirtualCurrencyActionCreators" /* 9638 */;
-import VirtualCurrencyStore from "VirtualCurrencyStore" /* 9637 */;
+import VirtualCurrencyActionCreators from "VirtualCurrencyActionCreators" /* 9648 */;
+import VirtualCurrencyStore from "VirtualCurrencyStore" /* 9647 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

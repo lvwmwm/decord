@@ -1,14 +1,14 @@
-// Module ID: 8917
-// Function ID: 8918
+// Module ID: 8927
+// Function ID: 8928
 // Name: CutoutableAvatarDecoration
-// Dependencies: [19, 5311, 21, 563, 1417, 8918, 6027, 2]
+// Dependencies: [19, 5316, 21, 563, 1418, 8928, 6042, 2]
 // Exports: default
 
-// Module 8917 (CutoutableAvatarDecoration)
+// Module 8927 (CutoutableAvatarDecoration)
 import Fragment from "Fragment" /* 21 */;
-import AvatarUtils from "AvatarUtils" /* 1417 */;
+import AvatarUtils from "AvatarUtils" /* 1418 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5311 */;
+import AccessibilityStore from "AccessibilityStore" /* 5316 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;

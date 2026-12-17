@@ -1,11 +1,11 @@
-// Module ID: 11217
-// Function ID: 11218
+// Module ID: 11227
+// Function ID: 11228
 // Name: getEmojiItemUrl
-// Dependencies: [1417, 2]
+// Dependencies: [1418, 2]
 // Exports: default
 
-// Module 11217 (getEmojiItemUrl)
-import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
+// Module 11227 (getEmojiItemUrl)
+import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/emojis/utils/getEmojiItemUrl.tsx");

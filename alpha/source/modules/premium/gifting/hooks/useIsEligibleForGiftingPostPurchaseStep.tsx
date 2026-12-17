@@ -1,11 +1,11 @@
-// Module ID: 14073
-// Function ID: 14074
+// Module ID: 14110
+// Function ID: 14111
 // Name: useIsEligibleForGiftingPostPurchaseStep
-// Dependencies: [14074, 2]
+// Dependencies: [14111, 2]
 // Exports: useIsEligibleForGiftingPostPurchaseStep
 
-// Module 14073 (useIsEligibleForGiftingPostPurchaseStep)
-import GiftingPostPurchaseModalExperiment2 from "GiftingPostPurchaseModalExperiment" /* 14074 */;
+// Module 14110 (useIsEligibleForGiftingPostPurchaseStep)
+import GiftingPostPurchaseModalExperiment2 from "GiftingPostPurchaseModalExperiment" /* 14111 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/gifting/hooks/useIsEligibleForGiftingPostPurchaseStep.tsx");

@@ -1,18 +1,18 @@
-// Module ID: 18315
-// Function ID: 18316
+// Module ID: 18354
+// Function ID: 18355
 // Name: EffectiveNotifSettingsActionCreators
-// Dependencies: [5, 502, 15718, 1071, 559, 15732, 572, 1288, 15721, 2]
+// Dependencies: [5, 502, 15756, 1071, 559, 15770, 572, 1288, 15759, 2]
 // Exports: cancelEffectiveNotifSettingsRetry, retryEffectiveNotifSettings
 
-// Module 18315 (EffectiveNotifSettingsActionCreators)
+// Module 18354 (EffectiveNotifSettingsActionCreators)
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import DeclarativeNotificationSettingsRedesignExperiment from "DeclarativeNotificationSettingsRedesignExperiment" /* 15732 */;
+import DeclarativeNotificationSettingsRedesignExperiment from "DeclarativeNotificationSettingsRedesignExperiment" /* 15770 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import NotifSettingsProtoStore from "NotifSettingsProtoStore" /* 15718 */;
+import NotifSettingsProtoStore from "NotifSettingsProtoStore" /* 15756 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5, closure_2, id, sum;
@@ -42,7 +42,7 @@ let obj = function _fetchEffectiveNotifSettings() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -114,7 +114,7 @@ let obj = function _fetchEffectiveNotifSettings() {
                 c3 = undefined;
               }
               c5 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             }
           } else if (arg0 === 1) {
             c5 = 3;
@@ -160,14 +160,14 @@ let obj = function _fetchEffectiveNotifSettings() {
                 c3 = undefined;
               }
               c5 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             } else {
               c3 = 0;
               if (c3 === requestId) {
                 c3 = undefined;
               }
               c5 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             }
           }
           c3 = 0;
@@ -176,7 +176,7 @@ let obj = function _fetchEffectiveNotifSettings() {
           }
         }
         c5 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       } catch (tmp82) {
         closure_2 = tmp82;
         if (0 === c3) {

@@ -1,17 +1,17 @@
-// Module ID: 19738
-// Function ID: 19739
+// Module ID: 19769
+// Function ID: 19770
 // Name: usePlaceholderStyles
-// Dependencies: [5311, 9190, 1501, 504, 1660, 5857, 1189, 2]
+// Dependencies: [5316, 9200, 1502, 504, 1661, 5872, 1189, 2]
 // Exports: useFullscreenPlaceholderCount, usePlaceholderAnimatedStyle
 
-// Module 19738 (usePlaceholderStyles)
+// Module 19769 (usePlaceholderStyles)
 import get_initialized from "get initialized" /* 504 */;
 import native from "native" /* 1189 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1501 */;
-import _mod1660 from "module_1660" /* 1660 */;
-import timing_timing from "timing/timing" /* 5857 */;
-import SearchConstants from "SearchConstants" /* 9190 */;
-import AccessibilityStore from "AccessibilityStore" /* 5311 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
+import _mod1661 from "module_1661" /* 1661 */;
+import timing_timing from "timing/timing" /* 5872 */;
+import SearchConstants from "SearchConstants" /* 9200 */;
+import AccessibilityStore from "AccessibilityStore" /* 5316 */;
 import size from "module_2" /* 2 */;
 
 let closure_4 = SearchConstants.FADE_LAYOUT_ANIMATION_DURATION;
@@ -38,9 +38,9 @@ export function usePlaceholderAnimatedStyle(visible) {
   const items = [AccessibilityStore];
   const stateFromStores = obj.useStateFromStores(items, () => useReducedMotion.useReducedMotion);
   const items1 = [closure_5, stateFromStores, visible, , , , , ];
-  const useAnimatedStyle = _mod1660.useAnimatedStyle;
-  items1[3] = _mod1660.withRepeat;
-  items1[4] = _mod1660.withSequence;
+  const useAnimatedStyle = _mod1661.useAnimatedStyle;
+  items1[3] = _mod1661.withRepeat;
+  items1[4] = _mod1661.withSequence;
   items1[5] = timing_timing.withTiming;
   items1[6] = native.STANDARD_EASING;
   items1[7] = closure_4;

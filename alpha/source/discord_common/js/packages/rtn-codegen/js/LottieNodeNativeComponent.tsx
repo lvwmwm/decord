@@ -1,9 +1,9 @@
-// Module ID: 8584
-// Function ID: 8585
+// Module ID: 8594
+// Function ID: 8595
 // Name: LottieNodeNativeComponent
 // Dependencies: [17, 65, 114, 2]
 
-// Module 8584 (LottieNodeNativeComponent)
+// Module 8594 (LottieNodeNativeComponent)
 import renderElement from "renderElement" /* 114 */;
 import react_native from "react-native" /* 17 */;
 import module_65 from "module_65" /* 65 */;

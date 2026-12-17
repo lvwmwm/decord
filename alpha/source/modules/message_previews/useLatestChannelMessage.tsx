@@ -1,14 +1,14 @@
-// Module ID: 17599
-// Function ID: 17600
+// Module ID: 17635
+// Function ID: 17636
 // Name: useLatestChannelMessage
-// Dependencies: [32, 19, 15797, 504, 17600, 2]
+// Dependencies: [32, 19, 15835, 504, 17636, 2]
 // Exports: default
 
-// Module 17599 (useLatestChannelMessage)
+// Module 17635 (useLatestChannelMessage)
 import react from "react" /* 19 */;
-import MessagePreviewManagerDefault from "MessagePreviewManager" /* 17600 */;
+import MessagePreviewManagerDefault from "MessagePreviewManager" /* 17636 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
-import MessagePreviewStore from "message_previews/MessagePreviewStore" /* 15797 */;
+import MessagePreviewStore from "message_previews/MessagePreviewStore" /* 15835 */;
 import size from "module_2" /* 2 */;
 
 let _slicedToArray = _slicedToArray_mod;

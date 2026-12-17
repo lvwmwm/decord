@@ -1,13 +1,13 @@
-// Module ID: 10706
-// Function ID: 10707
+// Module ID: 10716
+// Function ID: 10717
 // Name: GameRelationshipActionCreators
-// Dependencies: [5, 1071, 5984, 5738, 1114, 1288, 5317, 2]
+// Dependencies: [5, 1071, 5999, 5753, 1114, 1288, 5322, 2]
 
-// Module 10706 (GameRelationshipActionCreators)
+// Module 10716 (GameRelationshipActionCreators)
 import intl3 from "intl" /* 1114 */;
-import shared from "shared" /* 5317 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5738 */;
-import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5984 */;
+import shared from "shared" /* 5322 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5753 */;
+import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5999 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -58,10 +58,10 @@ let obj = function _deleteGameRelationship() {
       tmp();
       c4 = 0;
     }
-    await "IconComponent";
+    await "JSON";
     let closure_2 = tmp;
     ({ userId: c0, applicationId: c1, onSuccess: c2 } = closure_0);
-    return "format";
+    return "formatToPlainString";
   });
   return obj(...arguments);
 };
@@ -85,9 +85,9 @@ obj = function _removeGameFriend() {
         }
       };
       await closure_130_7(obj5);
-      await "IconComponent";
+      await "JSON";
       ({ userId: c0, applicationId: c1 } = closure_0);
-      return "format";
+      return "formatToPlainString";
     })();
     iter.next();
     return iter;
@@ -114,9 +114,9 @@ obj = function _cancelGameFriendRequest() {
         }
       };
       await closure_130_7(obj5);
-      await "IconComponent";
+      await "JSON";
       ({ userId: c0, applicationId: c1 } = closure_0);
-      return "format";
+      return "formatToPlainString";
     })();
     iter.next();
     return iter;

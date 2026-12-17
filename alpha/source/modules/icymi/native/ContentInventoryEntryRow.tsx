@@ -1,15 +1,15 @@
-// Module ID: 19093
-// Function ID: 19094
+// Module ID: 19131
+// Function ID: 19132
 // Name: ContentInventoryEntryRow
-// Dependencies: [19, 5252, 21, 504, 8777, 19094, 19101, 2]
+// Dependencies: [19, 5257, 21, 504, 8787, 19132, 19139, 2]
 // Exports: default
 
-// Module 19093 (ContentInventoryEntryRow)
+// Module 19131 (ContentInventoryEntryRow)
 import Fragment from "Fragment" /* 21 */;
-import GamingLikeEntryRowDefault from "GamingLikeEntryRow" /* 19094 */;
-import CustomStatusEntryRowDefault from "CustomStatusEntryRow" /* 19101 */;
+import GamingLikeEntryRowDefault from "GamingLikeEntryRow" /* 19132 */;
+import CustomStatusEntryRowDefault from "CustomStatusEntryRow" /* 19139 */;
 import react from "react" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5252 */;
+import RelationshipStore from "RelationshipStore" /* 5257 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -28,9 +28,9 @@ export default function ContentInventoryEntryRow(content) {
     return null;
   } else {
     const content_type = content.content_type;
-    if (content(8777).ContentInventoryEntryType.TOP_GAME !== content_type) {
-      if (content(8777).ContentInventoryEntryType.PLAYED_GAME !== content_type) {
-        if (content(8777).ContentInventoryEntryType.CUSTOM_STATUS === content_type) {
+    if (content(8787).ContentInventoryEntryType.TOP_GAME !== content_type) {
+      if (content(8787).ContentInventoryEntryType.PLAYED_GAME !== content_type) {
+        if (content(8787).ContentInventoryEntryType.CUSTOM_STATUS === content_type) {
           const obj2 = { content, renderForScreenshot: flag, visible: flag2 };
           const tmp4 = jsx;
           const tmp6 = CustomStatusEntryRowDefault;

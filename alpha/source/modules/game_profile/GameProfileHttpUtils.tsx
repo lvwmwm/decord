@@ -1,21 +1,21 @@
-// Module ID: 9610
-// Function ID: 9611
+// Module ID: 9620
+// Function ID: 9621
 // Name: GameProfileHttpUtils
-// Dependencies: [5, 8445, 2197, 9489, 1071, 9611, 572, 6061, 1288, 504, 559, 1088, 9601, 2]
+// Dependencies: [5, 8455, 2198, 9499, 1071, 9621, 572, 6076, 1288, 504, 559, 1088, 9611, 2]
 // Exports: getGameAnnouncements, getShopCollection
 
-// Module 9610 (GameProfileHttpUtils)
+// Module 9620 (GameProfileHttpUtils)
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import StoreUtils from "StoreUtils" /* 6061 */;
-import SimilarGamesConstants from "SimilarGamesConstants" /* 9611 */;
+import StoreUtils from "StoreUtils" /* 6076 */;
+import SimilarGamesConstants from "SimilarGamesConstants" /* 9621 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import StorefrontProductRecord from "StorefrontProductRecord" /* 8445 */;
-import LocaleStore from "LocaleStore" /* 2197 */;
-import GameProfileStore from "GameProfileStore" /* 9489 */;
+import StorefrontProductRecord from "StorefrontProductRecord" /* 8455 */;
+import LocaleStore from "LocaleStore" /* 2198 */;
+import GameProfileStore from "GameProfileStore" /* 9499 */;
 import get_initialized from "get initialized" /* 504 */;
 import size from "module_2" /* 2 */;
 
@@ -38,7 +38,7 @@ let obj = function _getShopCollection() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -92,7 +92,7 @@ let obj = function _getShopCollection() {
               c4 = 0;
             }
             c6 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp12) {
           closure_3 = tmp12;
@@ -123,7 +123,7 @@ obj = function _fetchSimilarGames() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -167,7 +167,7 @@ obj = function _fetchSimilarGames() {
             obj = closure_131_1(closure_131_2[6]);
             obj.dispatch(obj7);
             c5 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp17) {
           c5 = 3;
@@ -195,7 +195,7 @@ obj = function _getGameAnnouncements() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -265,7 +265,7 @@ obj = function _getGameAnnouncements() {
               c7 = 0;
             }
             c9 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp21) {
           closure_6 = tmp21;
@@ -335,7 +335,7 @@ let closure_11 = _asyncToGenerator(async (arg0, value) => {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -363,7 +363,7 @@ let closure_11 = _asyncToGenerator(async (arg0, value) => {
         return obj;
       }
       c1 = 3;
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     } catch (tmp6) {
       c1 = 3;
       throw tmp6;

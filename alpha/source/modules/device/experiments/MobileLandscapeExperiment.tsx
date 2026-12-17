@@ -1,11 +1,11 @@
-// Module ID: 21286
-// Function ID: 21287
+// Module ID: 21330
+// Function ID: 21331
 // Name: MobileLandscapeExperiment
-// Dependencies: [1454, 2]
+// Dependencies: [1455, 2]
 // Exports: getIsMobileLandscapeEnabled
 
-// Module 21286 (MobileLandscapeExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 21330 (MobileLandscapeExperiment)
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 let obj = { name: "2026-12-mobile-landscape", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } };

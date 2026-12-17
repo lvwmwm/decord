@@ -1,10 +1,10 @@
-// Module ID: 7866
-// Function ID: 7867
+// Module ID: 7881
+// Function ID: 7882
 // Name: RpcCommandInterception
 // Dependencies: [2]
 // Exports: interceptRpcCommand, setRpcCommandInterceptor
 
-// Module 7866 (RpcCommandInterception)
+// Module 7881 (RpcCommandInterception)
 import size from "module_2" /* 2 */;
 
 let c0 = null;

@@ -1,20 +1,20 @@
-// Module ID: 15450
-// Function ID: 15451
+// Module ID: 15487
+// Function ID: 15488
 // Name: ActivateDeviceSuccess
-// Dependencies: [19, 17, 21, 5310, 1114, 5946, 6027, 1417, 15449, 5831, 5845, 2]
+// Dependencies: [19, 17, 21, 5315, 1114, 5962, 6042, 1418, 15486, 5846, 5860, 2]
 // Exports: ActivateDeviceSuccess
 
-// Module 15450 (ActivateDeviceSuccess)
+// Module 15487 (ActivateDeviceSuccess)
 import react_native from "react-native" /* 17 */;
 import intl5 from "intl" /* 1114 */;
-import AvatarUtils from "AvatarUtils" /* 1417 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import scopes2 from "scopes" /* 5946 */;
-import FastImageDefault from "FastImage" /* 6027 */;
-import ActivateDeviceSharedStylesDefault from "ActivateDeviceSharedStyles" /* 15449 */;
+import AvatarUtils from "AvatarUtils" /* 1418 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import scopes2 from "scopes" /* 5962 */;
+import FastImageDefault from "FastImage" /* 6042 */;
+import ActivateDeviceSharedStylesDefault from "ActivateDeviceSharedStyles" /* 15486 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -68,14 +68,14 @@ export function ActivateDeviceSuccess(onComplete) {
   const tmp15 = View;
   if (null != stringResult) {
     const obj5 = { variant: "body-md/medium", color: "text-default", style: ActivateDeviceSharedStylesDefault.centerText, children: stringResult };
-    const Text2 = tmp19(5831).Text;
+    const Text2 = tmp19(5846).Text;
     tmp18Result = tmp18(Text2, obj5);
   }
   const obj6 = { children: items };
   items1[1] = tmp18Result;
   items[1] = hasOwnProperty(tmp15, obj3);
   const obj7 = { size: "lg", text: intl4.string(intl5.t.cpT0Cq), onPress: onComplete, grow: true };
-  const Button = tmp19(5845).Button;
+  const Button = tmp19(5860).Button;
   intl4 = tmp19(1114).intl;
   items[2] = React3(Button, obj7);
   return hasOwnProperty(tmp8, obj6);

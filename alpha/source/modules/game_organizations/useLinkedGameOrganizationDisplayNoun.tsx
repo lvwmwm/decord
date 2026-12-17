@@ -1,13 +1,13 @@
-// Module ID: 15538
-// Function ID: 15539
+// Module ID: 15575
+// Function ID: 15576
 // Name: useLinkedGameOrganizationDisplayNoun
-// Dependencies: [5174, 11670, 15536, 504, 2]
+// Dependencies: [5179, 11680, 15573, 504, 2]
 // Exports: default
 
-// Module 15538 (useLinkedGameOrganizationDisplayNoun)
-import GuildStore from "GuildStore" /* 5174 */;
-import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 11670 */;
-import GameOrganizationStore from "GameOrganizationStore" /* 15536 */;
+// Module 15575 (useLinkedGameOrganizationDisplayNoun)
+import GuildStore from "GuildStore" /* 5179 */;
+import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 11680 */;
+import GameOrganizationStore from "GameOrganizationStore" /* 15573 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

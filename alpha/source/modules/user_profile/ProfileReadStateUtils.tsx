@@ -1,12 +1,12 @@
-// Module ID: 7931
-// Function ID: 7932
+// Module ID: 7947
+// Function ID: 7948
 // Name: ProfileReadStateUtils
-// Dependencies: [7932, 11, 2]
+// Dependencies: [7948, 11, 2]
 // Exports: getNewWidgets, getWishlistUpdatedAtTimestamp, hasWishlistBeenUpdatedSinceAcked, isWishlistItemNew, mergeProfileReadState, parseProfileReadState, parseWidgetUpdatedAt, shouldAckWidgets, shouldAckWishlist
 
-// Module 7931 (ProfileReadStateUtils)
+// Module 7947 (ProfileReadStateUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import ProfileReadStateSection from "ProfileReadStateSection" /* 7932 */;
+import ProfileReadStateSection from "ProfileReadStateSection" /* 7948 */;
 import size from "module_2" /* 2 */;
 
 let id;
@@ -182,16 +182,16 @@ export function parseWidgetUpdatedAt(widgets) {
     return obj;
   }
 }
-export function getNewWidgets(arr, arg1) {
-  let closure_0 = arg1;
-  if (null != arr) {
-    if (null != arg1) {
-      const found = arr.filter((id) => {
+export function getNewWidgets(widgets, profileReadStateSectionAckedAt) {
+  let closure_0 = profileReadStateSectionAckedAt;
+  if (null != widgets) {
+    if (null != profileReadStateSectionAckedAt) {
+      const found = widgets.filter((id) => {
         id = id.id;
         let tmp = null != id;
         if (tmp) {
           const obj = SnowflakeUtilsDefault;
-          tmp = obj.extractTimestamp(id) > closure_0;
+          tmp = obj.extractTimestamp(id) > profileReadStateSectionAckedAt;
         }
         return tmp;
       });

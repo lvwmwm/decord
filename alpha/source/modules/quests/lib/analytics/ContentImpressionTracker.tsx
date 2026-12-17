@@ -1,27 +1,27 @@
-// Module ID: 14704
-// Function ID: 14705
+// Module ID: 14743
+// Function ID: 14744
 // Name: ContentImpressionTracker
-// Dependencies: [5, 19, 9781, 14703, 1071, 21, 1272, 6183, 9825, 9978, 9979, 9983, 9981, 9832, 9831, 9788, 9817, 9921, 9819, 9789, 9820, 6067, 6072, 9955, 504, 5840, 9956, 2]
+// Dependencies: [5, 19, 9791, 14742, 1071, 21, 1272, 6198, 9835, 9988, 9989, 9993, 9991, 9842, 9841, 9798, 9827, 9931, 9829, 9799, 9830, 6082, 6087, 9965, 504, 5855, 9966, 2]
 // Exports: QuestContentImpressionTracker
 
-// Module 14704 (ContentImpressionTracker)
+// Module 14743 (ContentImpressionTracker)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 6067 */;
-import MetricEvents from "MetricEvents" /* 6072 */;
-import AdCreativeType from "AdCreativeType" /* 6183 */;
-import getQuestLogger from "getQuestLogger" /* 9789 */;
-import AnalyticsActions from "AnalyticsActions" /* 9820 */;
-import QuestDataUtils from "QuestDataUtils" /* 9825 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9831 */;
-import IosAttributionEligibility from "IosAttributionEligibility" /* 9978 */;
-import IosAttributionNativeModule from "IosAttributionNativeModule" /* 9979 */;
-import IosAttributionImpressionRegistry from "IosAttributionImpressionRegistry" /* 9981 */;
-import IosAttributionMetrics from "IosAttributionMetrics" /* 9983 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 6082 */;
+import MetricEvents from "MetricEvents" /* 6087 */;
+import AdCreativeType from "AdCreativeType" /* 6198 */;
+import getQuestLogger from "getQuestLogger" /* 9799 */;
+import AnalyticsActions from "AnalyticsActions" /* 9830 */;
+import QuestDataUtils from "QuestDataUtils" /* 9835 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9841 */;
+import IosAttributionEligibility from "IosAttributionEligibility" /* 9988 */;
+import IosAttributionNativeModule from "IosAttributionNativeModule" /* 9989 */;
+import IosAttributionImpressionRegistry from "IosAttributionImpressionRegistry" /* 9991 */;
+import IosAttributionMetrics from "IosAttributionMetrics" /* 9993 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import QuestStore from "QuestStore" /* 9781 */;
-import ContentImpressionTrackerConstants from "ContentImpressionTrackerConstants" /* 14703 */;
+import QuestStore from "QuestStore" /* 9791 */;
+import ContentImpressionTrackerConstants from "ContentImpressionTrackerConstants" /* 14742 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -94,15 +94,15 @@ class QuestContentImpression {
                 const result = tmp2Result7.registerViewThroughImpression(obj2);
               } else {
                 const tmp2Result8 = IosAttributionMetrics;
-                const result1 = tmp2Result8.trackIosAttributionImpression(tmp2(9983).IosAttributionImpressionResult.NOT_SKAN_ENABLED, activeIosAttributionFramework, tmp.id);
+                const result1 = tmp2Result8.trackIosAttributionImpression(tmp2(9993).IosAttributionImpressionResult.NOT_SKAN_ENABLED, activeIosAttributionFramework, tmp.id);
               }
             } else {
               const tmp2Result9 = IosAttributionMetrics;
-              const result2 = tmp2Result9.trackIosAttributionImpression(tmp2(9983).IosAttributionImpressionResult.NO_METADATA, activeIosAttributionFramework, tmp.id);
+              const result2 = tmp2Result9.trackIosAttributionImpression(tmp2(9993).IosAttributionImpressionResult.NO_METADATA, activeIosAttributionFramework, tmp.id);
             }
           } else {
             const tmp2Result10 = IosAttributionMetrics;
-            const result3 = tmp2Result10.trackIosAttributionImpression(tmp2(9983).IosAttributionImpressionResult.NO_FRAMEWORK, activeIosAttributionFramework, tmp.id);
+            const result3 = tmp2Result10.trackIosAttributionImpression(tmp2(9993).IosAttributionImpressionResult.NO_FRAMEWORK, activeIosAttributionFramework, tmp.id);
           }
         }
       }
@@ -119,7 +119,7 @@ class QuestContentImpression {
           let obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -228,7 +228,7 @@ class QuestContentImpression {
               closure_129_0.onImpressionCallback();
             }
             c3 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp15) {
           c3 = 3;
@@ -388,7 +388,7 @@ class QuestContentImpression {
     obj2.isQuestEnrollmentBlocked = isQuestEnrollmentBlocked;
     obj2.onImpressionCallback = onImpression;
     obj2.sourceQuestContent = sourceQuestContent;
-    if (adCreativeType === obj2(6183).AdCreativeType.QUEST) {
+    if (adCreativeType === obj2(6198).AdCreativeType.QUEST) {
       let obj3 = { adContentIds, adCreativeType };
       obj2.entity = obj3;
     } else {

@@ -1,17 +1,17 @@
-// Module ID: 6077
-// Function ID: 6078
+// Module ID: 6092
+// Function ID: 6093
 // Name: StripeUtils
-// Dependencies: [5, 32, 2197, 1071, 3, 6078, 1245, 6079, 1288, 504, 2]
+// Dependencies: [5, 32, 2198, 1071, 3, 6093, 1245, 6094, 1288, 504, 2]
 // Exports: authenticatePaymentIntentForPaymentId, getStripeClientMode, getStripeElementLocale, parseBillingAddressInfoToStripeBillingDetails, parseStripePaymentMethod, useStripeLocale, validateExpiry
 
-// Module 6077 (StripeUtils)
+// Module 6092 (StripeUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import get_initialized from "get initialized" /* 504 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
-import StripePaymentSettings from "StripePaymentSettings" /* 6078 */;
+import StripePaymentSettings from "StripePaymentSettings" /* 6093 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import LocaleStore from "LocaleStore" /* 2197 */;
+import LocaleStore from "LocaleStore" /* 2198 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -68,7 +68,7 @@ function getStripe(payment_gateway_merchant_account_id) {
   } else {
     const tmp3 = _require;
     const tmp4 = dependencyMap;
-    let obj2 = require("module_6079");
+    let obj2 = require("module_6094");
     let closure_1 = obj2.loadStripe(tmp);
     const tmp6 = (async (arg0, value) => {
       if (c5 === 2) {
@@ -81,7 +81,7 @@ function getStripe(payment_gateway_merchant_account_id) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -185,7 +185,7 @@ obj = function _authenticatePaymentIntentForPaymentId() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

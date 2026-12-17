@@ -1,14 +1,14 @@
-// Module ID: 11018
-// Function ID: 11019
+// Module ID: 11028
+// Function ID: 11029
 // Name: setUserStatus
-// Dependencies: [5, 7687, 7872, 1071, 5365, 1114, 11019, 5143, 1229, 5318, 1259, 2]
+// Dependencies: [5, 7702, 7887, 1071, 5370, 1114, 11029, 5148, 1229, 5323, 1259, 2]
 // Exports: default
 
-// Module 11018 (setUserStatus)
+// Module 11028 (setUserStatus)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import LastMentionTimestampStore from "LastMentionTimestampStore" /* 7687 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7872 */;
+import LastMentionTimestampStore from "LastMentionTimestampStore" /* 7702 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7887 */;
 import size from "module_2" /* 2 */;
 
 let closure_2, prev_status, statusCreatedAtMs;
@@ -102,14 +102,14 @@ let obj = function _setUserStatus() {
         let obj4 = closure_130_1(closure_130_2[10]);
         obj4.track(closure_130_6.USER_STATUS_UPDATED, obj9);
       }
-      await "IconComponent";
+      await "JSON";
       closure_2 = tmp4;
       prev_status = tmp;
       ({ nextStatus: c0, prevStatus: closure_1, analyticsContext: c2, durationMillis: c3, disableTracking } = value);
       if (disableTracking === undefined) {
         disableTracking = false;
       }
-      return "format";
+      return "formatToPlainString";
     })();
     iter.next();
     return iter;

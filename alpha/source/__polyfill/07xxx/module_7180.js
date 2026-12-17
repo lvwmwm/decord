@@ -1,25 +1,42 @@
 // Module ID: 7180
 // Function ID: 7181
-// Dependencies: [7181, 7188, 7189, 7190, 7191, 7192, 7193, 7194, 7195]
+// Dependencies: [7181, 7183, 7182, 7170, 7169, 7179]
 
 // Module 7180
-import _mod7181 from "module_7181" /* 7181 */;
-import _mod7188 from "module_7188" /* 7188 */;
-import _mod7189 from "module_7189" /* 7189 */;
-import _mod7190 from "module_7190" /* 7190 */;
-import _mod7191 from "module_7191" /* 7191 */;
-import _mod7192 from "module_7192" /* 7192 */;
-import _mod7193 from "module_7193" /* 7193 */;
-import _mod7194 from "module_7194" /* 7194 */;
-import _mod7195 from "module_7195" /* 7195 */;
+import reanimatedUtils from "reanimatedUtils" /* 7169 */;
+import allowedNativeProps from "allowedNativeProps" /* 7170 */;
+import _mod7179 from "module_7179" /* 7179 */;
+import prepareConfigForNativeSide from "prepareConfigForNativeSide" /* 7181 */;
+import eventUtils from "eventUtils" /* 7182 */;
+import _mod7183 from "module_7183" /* 7183 */;
 
+const prepareConfigForNativeSide_export = prepareConfigForNativeSide.prepareConfigForNativeSide;
+const allowedNativeProps_export = allowedNativeProps.allowedNativeProps;
 
-export const useTapGesture = _mod7181.useTapGesture;
-export const useFlingGesture = _mod7188.useFlingGesture;
-export const useLongPressGesture = _mod7189.useLongPressGesture;
-export const usePinchGesture = _mod7190.usePinchGesture;
-export const useRotationGesture = _mod7191.useRotationGesture;
-export const useHoverGesture = _mod7192.useHoverGesture;
-export const useManualGesture = _mod7193.useManualGesture;
-export const useNativeGesture = _mod7194.useNativeGesture;
-export const usePanGesture = _mod7195.usePanGesture;
+export const isGestureEnabled = prepareConfigForNativeSide.isGestureEnabled;
+export { prepareConfigForNativeSide_export as prepareConfigForNativeSide };
+export const useClonedAndRemappedConfig = prepareConfigForNativeSide.useClonedAndRemappedConfig;
+export const runCallback = _mod7183.runCallback;
+export const touchEventTypeToCallbackType = _mod7183.touchEventTypeToCallbackType;
+export const useMemoizedGestureCallbacks = _mod7183.useMemoizedGestureCallbacks;
+export const checkMappingForChangeProperties = eventUtils.checkMappingForChangeProperties;
+export const flattenAndFilterEvent = eventUtils.flattenAndFilterEvent;
+export const getChangeEventCalculator = eventUtils.getChangeEventCalculator;
+export const isEventForHandlerWithTag = eventUtils.isEventForHandlerWithTag;
+export const isNativeAnimatedEvent = eventUtils.isNativeAnimatedEvent;
+export const maybeExtractNativeEvent = eventUtils.maybeExtractNativeEvent;
+export const shouldHandleTouchEvents = eventUtils.shouldHandleTouchEvents;
+export { allowedNativeProps_export as allowedNativeProps };
+export const EMPTY_WHITE_LIST = allowedNativeProps.EMPTY_WHITE_LIST;
+export const HandlerCallbacks = allowedNativeProps.HandlerCallbacks;
+export const NativeWrapperProps = allowedNativeProps.NativeWrapperProps;
+export const PropsToFilter = allowedNativeProps.PropsToFilter;
+export const PropsWhiteLists = allowedNativeProps.PropsWhiteLists;
+export const bindSharedValues = reanimatedUtils.bindSharedValues;
+export const hasWorkletEventHandlers = reanimatedUtils.hasWorkletEventHandlers;
+export const maybeUnpackValue = reanimatedUtils.maybeUnpackValue;
+export const splitSingleOffset = reanimatedUtils.splitSingleOffset;
+export const unbindSharedValues = reanimatedUtils.unbindSharedValues;
+export const containsDuplicates = _mod7179.containsDuplicates;
+export const isComposedGesture = _mod7179.isComposedGesture;
+export const prepareRelations = _mod7179.prepareRelations;

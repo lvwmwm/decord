@@ -1,19 +1,19 @@
-// Module ID: 15637
-// Function ID: 15638
+// Module ID: 15674
+// Function ID: 15675
 // Name: ToastContainer
-// Dependencies: [32, 19, 17, 21, 575, 1660, 5310, 5375, 5857, 1713, 15633, 15638, 5758, 2]
+// Dependencies: [32, 19, 17, 21, 575, 1661, 5315, 5380, 5872, 1714, 15670, 15675, 5773, 2]
 // Exports: ToastContainer
 
-// Module 15637 (ToastContainer)
+// Module 15674 (ToastContainer)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1660 from "module_1660" /* 1660 */;
-import TransitionGroup_TransitionGroup from "TransitionGroup/TransitionGroup" /* 5375 */;
-import OverlayViewDefault from "OverlayView" /* 5758 */;
+import _mod1661 from "module_1661" /* 1661 */;
+import TransitionGroup_TransitionGroup from "TransitionGroup/TransitionGroup" /* 5380 */;
+import OverlayViewDefault from "OverlayView" /* 5773 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let _undefined, _undefined2, _undefined3, tmp4, tmp5, tmp6;
@@ -202,7 +202,7 @@ let obj = { HIDDEN: 0, [0]: "HIDDEN", VISIBLE: 1, [1]: "VISIBLE" };
 const VISIBLE = obj.VISIBLE;
 let items = [, ];
 ({ HIDDEN: arr[0], VISIBLE: arr[1] } = obj);
-let obj2 = { duration: ANIMATION_DURATION_MS.resolve({}), easing: _mod1660.Easing.linear };
+let obj2 = { duration: ANIMATION_DURATION_MS.resolve({}), easing: _mod1661.Easing.linear };
 ANIMATION_DURATION_MS = nativeDefault.modules.toast.ANIMATION_DURATION_MS;
 const QUEUE_ENTER_DELAY_MS = nativeDefault.modules.toast.QUEUE_ENTER_DELAY_MS;
 let closure_12 = QUEUE_ENTER_DELAY_MS.resolve({});

@@ -1,17 +1,17 @@
-// Module ID: 16941
-// Function ID: 16942
+// Module ID: 16977
+// Function ID: 16978
 // Name: WebAuthnDeleteActionSheet
-// Dependencies: [19, 17, 21, 5310, 575, 5740, 7723, 7722, 1114, 7780, 5831, 5845, 16940, 2]
+// Dependencies: [19, 17, 21, 5315, 575, 5755, 7738, 7737, 1114, 7795, 5846, 5860, 16976, 2]
 // Exports: default
 
-// Module 16941 (WebAuthnDeleteActionSheet)
+// Module 16977 (WebAuthnDeleteActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
-import deleteWebAuthnCredentialWithToast from "deleteWebAuthnCredentialWithToast" /* 16940 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
+import deleteWebAuthnCredentialWithToast from "deleteWebAuthnCredentialWithToast" /* 16976 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -52,20 +52,20 @@ export default function WebAuthnDeleteActionSheet(credential) {
   }
   const tmp = closure_6();
   let obj = { contentStyles: tmp.sheetContent, bodyStyles: tmp.sheetBody, children: items };
-  const BottomSheet = credential(7723).BottomSheet;
-  let obj2 = { title: intl.formatToPlainString(credential(1114).t.mI3CoL, obj3), trailing: closure_4(credential(7780).ActionSheetCloseButton, { onPress: handleClose }) };
-  const BottomSheetTitleHeader = credential(7722).BottomSheetTitleHeader;
+  const BottomSheet = credential(7738).BottomSheet;
+  let obj2 = { title: intl.formatToPlainString(credential(1114).t.mI3CoL, obj3), trailing: closure_4(credential(7795).ActionSheetCloseButton, { onPress: handleClose }) };
+  const BottomSheetTitleHeader = credential(7737).BottomSheetTitleHeader;
   intl = credential(1114).intl;
   obj3 = { keyName: credential.name };
   items = [closure_4(BottomSheetTitleHeader, obj2), , , ];
   const obj4 = { style: tmp.content, children: closure_4(Text, obj5) };
   obj5 = { variant: "heading-sm/medium", style: tmp.subtitle, children: intl2.string(credential(1114).t.IfTbc1) };
-  Text = credential(5831).Text;
+  Text = credential(5846).Text;
   intl2 = credential(1114).intl;
   items[1] = closure_4(View, obj4);
   const obj6 = { children: closure_4(Button, obj7) };
   obj7 = { text: intl3.string(credential(1114).t["lqK//z"]), onPress: handleClose, variant: "primary", grow: true };
-  Button = credential(5845).Button;
+  Button = credential(5860).Button;
   intl3 = credential(1114).intl;
   items[2] = closure_4(View, obj6);
   const obj8 = { children: closure_4(Button2, obj9) };
@@ -86,7 +86,7 @@ export default function WebAuthnDeleteActionSheet(credential) {
     loading: deleting,
     grow: true
   };
-  Button2 = credential(5845).Button;
+  Button2 = credential(5860).Button;
   intl4 = credential(1114).intl;
   items[3] = closure_4(View, obj8);
   return closure_5(BottomSheet, obj);

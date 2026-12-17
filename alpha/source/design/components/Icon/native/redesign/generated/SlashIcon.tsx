@@ -1,14 +1,14 @@
-// Module ID: 19963
-// Function ID: 19964
+// Module ID: 19994
+// Function ID: 19995
 // Name: SlashIcon
-// Dependencies: [19, 21, 575, 6026, 19964, 2]
+// Dependencies: [19, 21, 575, 6041, 19995, 2]
 // Exports: SlashIcon
 
-// Module 19963 (SlashIcon)
+// Module 19994 (SlashIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6026 */;
-import AssetRegistry from "AssetRegistry" /* 19964 */;
+import BaseIconImage2 from "BaseIconImage" /* 6041 */;
+import AssetRegistry from "AssetRegistry" /* 19995 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

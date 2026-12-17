@@ -1,20 +1,20 @@
-// Module ID: 20030
-// Function ID: 20031
+// Module ID: 20061
+// Function ID: 20062
 // Name: RestrictedMessageRequestPreview
-// Dependencies: [32, 19, 17, 5162, 6238, 1390, 21, 5310, 575, 1635, 504, 13721, 20031, 20033, 13754, 13551, 2]
+// Dependencies: [32, 19, 17, 5167, 6253, 1391, 21, 5315, 575, 1636, 504, 13787, 20062, 20064, 13820, 13617, 2]
 // Exports: default
 
-// Module 20030 (RestrictedMessageRequestPreview)
+// Module 20061 (RestrictedMessageRequestPreview)
 import nativeDefault from "native" /* 575 */;
-import useIsEmptyMessageRequestChat from "useIsEmptyMessageRequestChat" /* 13721 */;
+import useIsEmptyMessageRequestChat from "useIsEmptyMessageRequestChat" /* 13787 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import MessageStore from "MessageStore" /* 6238 */;
-import UserStore from "UserStore" /* 1390 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import MessageStore from "MessageStore" /* 6253 */;
+import UserStore from "UserStore" /* 1391 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -57,7 +57,7 @@ export default function RestrictedMessageRequestPreview(channelId) {
   let first1;
   const tmp = closure_12();
   let obj = react;
-  const bottom = ref(1635)().bottom;
+  const bottom = ref(1636)().bottom;
   ref = react.useRef(null);
   dependencyMap = react.useRef(false);
   const tmp5 = first(react.useState(false), 2);
@@ -153,17 +153,17 @@ export default function RestrictedMessageRequestPreview(channelId) {
       }
       items8[1] = scrollContentEmpty;
       const obj6 = { channel: stateFromStores, user: stateFromStores1 };
-      items9 = [closure_10(tmp2(20031), obj6), , ];
+      items9 = [closure_10(tmp2(20062), obj6), , ];
       const obj7 = { channelId };
-      items9[1] = closure_10(ref(20033), obj7);
+      items9[1] = closure_10(ref(20064), obj7);
       let tmp19Result = null;
       if (isEmpty) {
         const obj8 = { style: tmp.emptyChat };
-        tmp19Result = tmp19(tmp2(13754), obj8);
+        tmp19Result = tmp19(tmp2(13820), obj8);
       }
       items9[2] = tmp19Result;
       items10 = [closure_11(tmp16, obj5), ];
-      const obj9 = { style: items11, children: closure_10(ref(13551), obj11) };
+      const obj9 = { style: items11, children: closure_10(ref(13617), obj11) };
       items11 = [tmp.footer, ];
       items11[1] = { paddingBottom: ref(575).space.PX_8 + bottom };
       const obj10 = { paddingBottom: ref(575).space.PX_8 + bottom };

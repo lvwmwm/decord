@@ -3,48 +3,11 @@
 // Dependencies: [5766]
 
 // Module 5765
-import get_synchronousScreenUpdatesEnabled from "get synchronousScreenUpdatesEnabled" /* 5766 */;
+import "PATTERN_CHARS";
+import PATTERN_CHARS_mod from "PATTERN_CHARS" /* 5766 */;
 
+let PATTERN_CHARS;
+const obj = { success: PATTERN_CHARS.pattern("oO.O"), error: PATTERN_CHARS.pattern("OO.OO"), warning: PATTERN_CHARS.pattern("O.O"), heartbeat: PATTERN_CHARS.pattern("oO--oO"), tripleClick: PATTERN_CHARS.pattern("o.o.o"), notification: PATTERN_CHARS.pattern("o-O=o") };
+PATTERN_CHARS = PATTERN_CHARS_mod;
 
-export const RNSLog = {
-  log(arg0) {
-    const substr = [...arguments].slice();
-    if (get_synchronousScreenUpdatesEnabled.featureFlags.stable.debugLogging) {
-      const _console = console;
-      const items = [arg0];
-      HermesBuiltin.arraySpread(items, substr, 1);
-      const _console2 = console;
-      HermesBuiltin.apply(log, items, console);
-    }
-  },
-  warn(arg0) {
-    const substr = [...arguments].slice();
-    if (get_synchronousScreenUpdatesEnabled.featureFlags.stable.debugLogging) {
-      const _console = console;
-      const items = [arg0];
-      HermesBuiltin.arraySpread(items, substr, 1);
-      const _console2 = console;
-      HermesBuiltin.apply(warn, items, console);
-    }
-  },
-  error(arg0) {
-    const substr = [...arguments].slice();
-    if (get_synchronousScreenUpdatesEnabled.featureFlags.stable.debugLogging) {
-      const _console = console;
-      const items = [arg0];
-      HermesBuiltin.arraySpread(items, substr, 1);
-      const _console2 = console;
-      HermesBuiltin.apply(error, items, console);
-    }
-  },
-  info(arg0) {
-    const substr = [...arguments].slice();
-    if (get_synchronousScreenUpdatesEnabled.featureFlags.stable.debugLogging) {
-      const _console = console;
-      const items = [arg0];
-      HermesBuiltin.arraySpread(items, substr, 1);
-      const _console2 = console;
-      HermesBuiltin.apply(info, items, console);
-    }
-  }
-};
+export const Patterns = obj;

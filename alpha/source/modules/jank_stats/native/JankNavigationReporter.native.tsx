@@ -1,20 +1,20 @@
-// Module ID: 20578
-// Function ID: 20579
+// Module ID: 20607
+// Function ID: 20608
 // Name: JankNavigationReporter
-// Dependencies: [5482, 18411, 18415, 18416, 5484, 2]
+// Dependencies: [5488, 18450, 18454, 18455, 5490, 2]
 
-// Module 20578 (JankNavigationReporter)
-import RootNavigationRef from "RootNavigationRef" /* 5482 */;
-import getJankScreenName from "getJankScreenName" /* 18411 */;
-import react_nativeDefault from "react-native" /* 18415 */;
-import getJankSurfaceName from "getJankSurfaceName" /* 18416 */;
+// Module 20607 (JankNavigationReporter)
+import RootNavigationRef from "RootNavigationRef" /* 5488 */;
+import getJankScreenName from "getJankScreenName" /* 18450 */;
+import react_nativeDefault from "react-native" /* 18454 */;
+import getJankSurfaceName from "getJankSurfaceName" /* 18455 */;
 import size from "module_2" /* 2 */;
 
 const getJankScreenNameDefault = getJankScreenName;
 
 class JankNavigationReporter {
   constructor() {
-    return Object.assign({ _isAttached: false, _routeKeyAtDispatch: "exports", _screensBeforeDispatch: "AnalyticEvents" });
+    return Object.assign({ _isAttached: false, _routeKeyAtDispatch: "fileBytes", _screensBeforeDispatch: "AnalyticEvents" });
   }
   attach() {
     const self = this;
@@ -102,7 +102,7 @@ class JankNavigationReporter {
         }
         let isChatLockedOpen = null != chatScreens && _screensBeforeDispatch.chatScreens === chatScreens2.chatScreens && _screensBeforeDispatch.expectedScreenIds === chatScreens2.expectedScreenIds;
         if (!isChatLockedOpen) {
-          const tmp4Result = tmp4(5484);
+          const tmp4Result = tmp4(5490);
           isChatLockedOpen = tmp4Result.getChatLayout().isChatLockedOpen;
         }
         tmp6 = isChatLockedOpen;
@@ -116,4 +116,4 @@ const prototype = JankNavigationReporter.prototype;
 const prototype2 = JankNavigationReporter.prototype;
 let result = size.fileFinishedImporting("modules/jank_stats/native/JankNavigationReporter.native.tsx");
 
-export default Object.assign({ _isAttached: false, _routeKeyAtDispatch: "exports", _screensBeforeDispatch: "AnalyticEvents" });
+export default Object.assign({ _isAttached: false, _routeKeyAtDispatch: "fileBytes", _screensBeforeDispatch: "AnalyticEvents" });

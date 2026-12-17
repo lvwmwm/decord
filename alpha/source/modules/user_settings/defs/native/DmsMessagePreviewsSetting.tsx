@@ -1,16 +1,16 @@
-// Module ID: 17597
-// Function ID: 17598
+// Module ID: 17633
+// Function ID: 17634
 // Name: DmsMessagePreviewsSetting
-// Dependencies: [19, 8561, 17598, 5138, 1114, 9191, 11962, 2]
+// Dependencies: [19, 8571, 17634, 5143, 1114, 9201, 11972, 2]
 
-// Module 17597 (DmsMessagePreviewsSetting)
+// Module 17633 (DmsMessagePreviewsSetting)
 import intl4 from "intl" /* 1114 */;
-import UserSettings from "UserSettings" /* 5138 */;
-import SettingsConstants from "SettingsConstants" /* 8561 */;
-import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9191 */;
-import useMessagePreviews from "useMessagePreviews" /* 17598 */;
+import UserSettings from "UserSettings" /* 5143 */;
+import SettingsConstants from "SettingsConstants" /* 8571 */;
+import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9201 */;
+import useMessagePreviews from "useMessagePreviews" /* 17634 */;
 import react from "react" /* 19 */;
-import SettingBuilders from "SettingBuilders" /* 11962 */;
+import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

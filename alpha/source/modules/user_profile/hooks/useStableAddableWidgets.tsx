@@ -1,10 +1,10 @@
-// Module ID: 16018
-// Function ID: 16019
+// Module ID: 16057
+// Function ID: 16058
 // Name: useStableAddableWidgets
-// Dependencies: [32, 19, 15993, 7927, 2]
+// Dependencies: [32, 19, 16032, 7943, 2]
 // Exports: default
 
-// Module 16018 (useStableAddableWidgets)
+// Module 16057 (useStableAddableWidgets)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

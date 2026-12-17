@@ -1,17 +1,17 @@
-// Module ID: 19286
-// Function ID: 19287
+// Module ID: 19321
+// Function ID: 19322
 // Name: useConjureManagedCopy
-// Dependencies: [7943, 504, 2]
+// Dependencies: [7959, 504, 2]
 // Exports: default, useConjureCopyLastSync, useConjureDownstreamUpdates, useIsConjureManagedCopy
 
-// Module 19286 (useConjureManagedCopy)
-import ConjureManagedCopyStore from "ConjureManagedCopyStore" /* 7943 */;
+// Module 19321 (useConjureManagedCopy)
+import ConjureManagedCopyStore from "ConjureManagedCopyStore" /* 7959 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require;
 
-const f119374 = () => {
+const f119645 = () => {
   let copy = null;
   if (null != id) {
     copy = ConjureManagedCopyStore.getCopy(tmp);
@@ -26,14 +26,14 @@ export default function useConjureManagedCopy(arg0) {
   const items = [ConjureManagedCopyStore];
   const items1 = [arg0];
   const obj = require("get initialized");
-  return obj.useStateFromStores(items, f119374, items1);
+  return obj.useStateFromStores(items, f119645, items1);
 };
 export function useIsConjureManagedCopy(id) {
   _require = id;
   const items = [ConjureManagedCopyStore];
   const items1 = [id];
   const obj = require("get initialized");
-  return null != obj.useStateFromStores(items, f119374, items1);
+  return null != obj.useStateFromStores(items, f119645, items1);
 }
 export function useConjureCopyLastSync(projectId) {
   _require = projectId;

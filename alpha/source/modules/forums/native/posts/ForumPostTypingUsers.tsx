@@ -1,17 +1,17 @@
-// Module ID: 12618
-// Function ID: 12619
+// Module ID: 12684
+// Function ID: 12685
 // Name: ForumPostTypingUsers
-// Dependencies: [19, 17, 21, 5310, 575, 9199, 12619, 12620, 1660, 1189, 5831, 2]
+// Dependencies: [19, 17, 21, 5315, 575, 9209, 12685, 12686, 1661, 1189, 5846, 2]
 // Exports: default
 
-// Module 12618 (ForumPostTypingUsers)
+// Module 12684 (ForumPostTypingUsers)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import _modDef1660 from "module_1660" /* 1660 */;
+import _modDef1661 from "module_1661" /* 1661 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -65,7 +65,7 @@ export default function ForumPostTypingUsers(hasUnreads) {
   let c1;
   let c2;
   [tmp8, tmp9, tmp10, tmp11] = items;
-  const obj4 = require("module_1660");
+  const obj4 = require("module_1661");
   const tmp4 = facepileUsers;
   class ForumPostTypingUsersTsx1 {
     constructor() {
@@ -93,7 +93,7 @@ export default function ForumPostTypingUsers(hasUnreads) {
               let obj2;
               const items = [closure_0.typingUser, animatedStyle, ];
               let lastTypingUser = index === facepileUsers.length - 1;
-              View = _modDef1660.View;
+              View = _modDef1661.View;
               if (lastTypingUser) {
                 lastTypingUser = closure_0.lastTypingUser;
               }

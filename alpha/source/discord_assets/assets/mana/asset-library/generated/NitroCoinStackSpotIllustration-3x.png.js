@@ -1,8 +1,8 @@
-// Module ID: 9629
-// Function ID: 9630
+// Module ID: 9639
+// Function ID: 9640
 // Dependencies: [2]
 
-// Module 9629
+// Module 9639
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/NitroCoinStackSpotIllustration-3x.png.js");

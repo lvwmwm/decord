@@ -1,13 +1,13 @@
-// Module ID: 1498
-// Function ID: 1499
+// Module ID: 1499
+// Function ID: 1500
 // Name: ImageUtils
-// Dependencies: [5, 1499, 1500, 12, 38, 2]
+// Dependencies: [5, 1500, 1501, 12, 38, 2]
 // Exports: dataUriFileSize, dataUrlToFile, getCoverRatio, getPaletteForAvatar, getRatio, hasDimensions, isPNGAnimated, makeCssUrlString, preloadImage, readFileAsBase64, zoomFit, zoomScale
 
-// Module 1498 (ImageUtils)
+// Module 1499 (ImageUtils)
 import _modDef38 from "module_38" /* 38 */;
-import quantizeDefault from "quantize" /* 1499 */;
-import utils_ImageUtils from "utils/ImageUtils" /* 1500 */;
+import quantizeDefault from "quantize" /* 1500 */;
+import utils_ImageUtils from "utils/ImageUtils" /* 1501 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import module_12 from "module_12" /* 12 */;
 import size_mod from "module_2" /* 2 */;
@@ -126,7 +126,7 @@ let obj = function _dataUrlToFile() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

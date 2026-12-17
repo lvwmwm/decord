@@ -1,18 +1,18 @@
-// Module ID: 11083
-// Function ID: 11084
+// Module ID: 11093
+// Function ID: 11094
 // Name: Sticker
-// Dependencies: [19, 17, 1194, 21, 6231, 6625, 1114, 8583, 6027, 5317, 7704, 7705, 2]
+// Dependencies: [19, 17, 1194, 21, 6246, 6640, 1114, 8593, 6042, 5322, 7719, 7720, 2]
 // Exports: default, getStickerAssetUrl
 
-// Module 11083 (Sticker)
+// Module 11093 (Sticker)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
-import shared from "shared" /* 5317 */;
-import FastImageDefault from "FastImage" /* 6027 */;
-import StickersTypes from "StickersTypes" /* 6231 */;
-import StickersUtils from "StickersUtils" /* 6625 */;
-import NativeLottieViewDefault from "NativeLottieView" /* 8583 */;
+import shared from "shared" /* 5322 */;
+import FastImageDefault from "FastImage" /* 6042 */;
+import StickersTypes from "StickersTypes" /* 6246 */;
+import StickersUtils from "StickersUtils" /* 6640 */;
+import NativeLottieViewDefault from "NativeLottieView" /* 8593 */;
 import react from "react" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 import size from "module_2" /* 2 */;
@@ -70,7 +70,7 @@ export default function Sticker(opaque) {
     if (str2 == null) {
       str2 = "";
     }
-    NativeLottieRenderMode = tmp(8583).NativeLottieRenderMode;
+    NativeLottieRenderMode = tmp(8593).NativeLottieRenderMode;
     tmp11Result = tmp8(tmp10, size1);
   } else {
     const obj4 = { enableAnimation: animated, resizeMode: "contain", style: size2, placeholder: tmp12Result, source: obj5, accessible: true, accessibilityLabel: formatToPlainStringResult };
@@ -79,9 +79,9 @@ export default function Sticker(opaque) {
     const tmp11 = jsx;
     const tmpResult6 = shared;
     if (tmpResult6.isThemeDark(ThemeStore.theme)) {
-      tmp12Result = tmp12(7704);
+      tmp12Result = tmp12(7719);
     } else {
-      tmp12Result = tmp12(7705);
+      tmp12Result = tmp12(7720);
     }
     obj5 = { uri: str };
     tmp11Result = tmp11(tmp13, obj4);

@@ -1,11 +1,11 @@
-// Module ID: 8988
-// Function ID: 8989
+// Module ID: 8998
+// Function ID: 8999
 // Name: UserProfilePerformanceAnalyticsExperiment
-// Dependencies: [1454, 2]
+// Dependencies: [1455, 2]
 // Exports: isUserProfilePerformanceAnalyticsEnabled
 
-// Module 8988 (UserProfilePerformanceAnalyticsExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 8998 (UserProfilePerformanceAnalyticsExperiment)
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 let obj = { kind: "user", name: "2026-04-user-profile-performance-analytics", defaultConfig: { performanceAnalyticsEnabled: false }, variations: { 0: { performanceAnalyticsEnabled: false }, 1: { performanceAnalyticsEnabled: true } } };

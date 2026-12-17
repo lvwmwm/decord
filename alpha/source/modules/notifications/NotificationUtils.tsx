@@ -1,17 +1,17 @@
-// Module ID: 11076
-// Function ID: 11077
+// Module ID: 11086
+// Function ID: 11087
 // Name: notifications/NotificationUtils
-// Dependencies: [6170, 1071, 1081, 1114, 11, 1408, 5245, 504, 2]
+// Dependencies: [6185, 1071, 1081, 1114, 11, 1409, 5250, 504, 2]
 // Exports: filterOverrides, getMuteTimeOptions, useShouldUseNewNotificationSystem
 
-// Module 11076 (notifications/NotificationUtils)
+// Module 11086 (notifications/NotificationUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import intl7 from "intl" /* 1114 */;
-import FlagUtilsAll from "FlagUtils" /* 1408 */;
-import MuteTimers from "MuteTimers" /* 5245 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6170 */;
+import FlagUtilsAll from "FlagUtils" /* 1409 */;
+import MuteTimers from "MuteTimers" /* 5250 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6185 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import size from "module_2" /* 2 */;
 
@@ -73,7 +73,7 @@ export function filterOverrides(channelOverrides, arg1) {
     const tmp5 = metroImportDefault;
     if (!hasFlagResult) {
       let num2 = tmp[item].flags;
-      const hasFlag2 = tmp2(1408).hasFlag;
+      const hasFlag2 = tmp2(1409).hasFlag;
       FlagUtilsAll;
       if (num2 == null) {
         num2 = 0;

@@ -1,32 +1,32 @@
-// Module ID: 17911
-// Function ID: 17912
+// Module ID: 17947
+// Function ID: 17948
 // Name: DevToolsDismissableContentsScreen
-// Dependencies: [32, 19, 17, 5149, 21, 5310, 575, 5146, 17912, 7782, 7018, 10898, 6927, 5143, 6047, 6940, 17913, 7491, 5831, 11224, 6702, 1635, 14536, 504, 7697, 2]
+// Dependencies: [32, 19, 17, 5154, 21, 5315, 575, 5151, 17948, 7797, 7033, 10908, 6942, 5148, 6062, 6955, 17949, 7506, 5846, 11234, 6717, 1636, 14571, 504, 7712, 2]
 // Exports: default
 
-// Module 17911 (DevToolsDismissableContentsScreen)
+// Module 17947 (DevToolsDismissableContentsScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;
-import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5143 */;
-import dismissible_content from "dismissible_content" /* 5146 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import TrashIcon from "TrashIcon" /* 6047 */;
-import fuzzysearchDefault from "fuzzysearch" /* 6702 */;
-import TableRow4 from "TableRow" /* 6927 */;
-import TableRowArrow from "TableRowArrow" /* 6940 */;
-import TableRowGroup3 from "TableRowGroup" /* 7018 */;
-import SearchBar from "SearchBar" /* 7491 */;
-import TableSwitchRow3 from "TableSwitchRow" /* 7782 */;
-import DismissibleContentFrameworkActionCreators from "DismissibleContentFrameworkActionCreators" /* 10898 */;
-import SearchEmpty from "SearchEmpty" /* 11224 */;
-import toggleDismissibleContentDismissStateDefault from "toggleDismissibleContentDismissState" /* 17912 */;
-import DoubleCheckmarkIcon from "DoubleCheckmarkIcon" /* 17913 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
+import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5148 */;
+import dismissible_content from "dismissible_content" /* 5151 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import TrashIcon from "TrashIcon" /* 6062 */;
+import fuzzysearchDefault from "fuzzysearch" /* 6717 */;
+import TableRow4 from "TableRow" /* 6942 */;
+import TableRowArrow from "TableRowArrow" /* 6955 */;
+import TableRowGroup3 from "TableRowGroup" /* 7033 */;
+import SearchBar from "SearchBar" /* 7506 */;
+import TableSwitchRow3 from "TableSwitchRow" /* 7797 */;
+import DismissibleContentFrameworkActionCreators from "DismissibleContentFrameworkActionCreators" /* 10908 */;
+import SearchEmpty from "SearchEmpty" /* 11234 */;
+import toggleDismissibleContentDismissStateDefault from "toggleDismissibleContentDismissState" /* 17948 */;
+import DoubleCheckmarkIcon from "DoubleCheckmarkIcon" /* 17949 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import DismissibleContentFrameworkStore from "DismissibleContentFrameworkStore" /* 5149 */;
+import DismissibleContentFrameworkStore from "DismissibleContentFrameworkStore" /* 5154 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
@@ -130,12 +130,12 @@ export default function DevToolsDismissableContentsScreen() {
   let items4;
   let obj4;
   let tmp5;
-  const f115576 = (localeCompare, arg1) => localeCompare.localeCompare(arg1);
+  const f115839 = (localeCompare, arg1) => localeCompare.localeCompare(arg1);
   let tmp = callback1();
   let tmp2 = useSafeAreaInsetsDefault();
   const ref = initialSearchQuery.useRef(null);
   importDefault = initialSearchQuery.useRef(0);
-  let obj = ref(14536);
+  let obj = ref(14571);
   let tmp4 = _slicedToArray(obj.useLocalStorageState("devtools-dc-search", ""), 2);
   [dependencyMap, tmp5] = tmp4;
   _slicedToArray = tmp5;
@@ -173,7 +173,7 @@ export default function DevToolsDismissableContentsScreen() {
       }
       continue;
     }
-    const sorted = items.sort(f115576);
+    const sorted = items.sort(f115839);
     return items;
   });
   let items = [closure_6];
@@ -219,7 +219,7 @@ export default function DevToolsDismissableContentsScreen() {
       }
       continue;
     }
-    const sorted = items.sort(f115576);
+    const sorted = items.sort(f115839);
     tmp2(items);
     callback();
   }, items1);
@@ -256,7 +256,7 @@ export default function DevToolsDismissableContentsScreen() {
   };
   items4 = [tmp.contentContainer, ];
   const obj5 = { paddingBottom: tmp2.bottom + nativeDefault.space.PX_16 };
-  FlashList = ref(7697).FlashList;
+  FlashList = ref(7712).FlashList;
   items4[1] = obj5;
   return dailyCapOverridden(first1, obj3);
 };

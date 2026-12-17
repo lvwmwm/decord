@@ -1,23 +1,24 @@
-// Module ID: 15253
-// Function ID: 15254
+// Module ID: 12547
+// Function ID: 12548
 // Name: ConjureAppProfileSheet
-// Dependencies: [19, 17, 21, 5310, 575, 5740, 15252, 15254, 12003, 13993, 6772, 5830, 6890, 5831, 1114, 4451, 13995, 14000, 7779, 15255, 14020, 2]
+// Dependencies: [19, 17, 5219, 21, 5315, 575, 5755, 12546, 12548, 12014, 12549, 6787, 5845, 6905, 5846, 1114, 4454, 12550, 12555, 12575, 7794, 12601, 12602, 2]
 // Exports: default
 
-// Module 15253 (ConjureAppProfileSheet)
+// Module 12547 (ConjureAppProfileSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
-import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 12003 */;
-import ConjureAppProfileCreatorDefault from "ConjureAppProfileCreator" /* 14020 */;
-import openConjureAppProfileSheet from "openConjureAppProfileSheet" /* 15252 */;
-import useConjureProjectPeople from "useConjureProjectPeople" /* 15255 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
+import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 12014 */;
+import openConjureAppProfileSheet from "openConjureAppProfileSheet" /* 12546 */;
+import useConjureProjectPeople from "useConjureProjectPeople" /* 12601 */;
+import ConjureAppProfileCreatorDefault from "ConjureAppProfileCreator" /* 12602 */;
 import react from "react" /* 19 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
-let hasOwnProperty;
+let metroImportDefault;
 let metroRequire;
 let obj2;
 function hideSheet() {
@@ -33,38 +34,42 @@ function Creator(arg0) {
   let tmp2 = null;
   if (null != creator) {
     const obj2 = { creator, guildId, onClose: hideSheet };
-    tmp2 = hasOwnProperty(ConjureAppProfileCreatorDefault, obj2);
+    tmp2 = metroRequire(ConjureAppProfileCreatorDefault, obj2);
   }
   return tmp2;
 }
 const View = react_native.View;
-({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);
+({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
 let obj = { state: obj2, notice: { flexShrink: 1 } };
 obj2 = { alignItems: "center", paddingVertical: nativeDefault.space.PX_24 };
-let closure_7 = createStyles.createStyles(obj);
+let closure_8 = createStyles.createStyles(obj);
 const result = size.fileFinishedImporting("modules/conjure/app_hover_card/native/ConjureAppProfileSheet.tsx");
 
 export default function ConjureAppProfileSheet(applicationId) {
+  let Stack;
   let Text;
   let application;
+  let channelId;
   let coverURL;
   let guildId;
   let intl;
   let items2;
+  let items3;
+  let items4;
   let mQma36;
   let obj4;
-  let obj6;
+  let obj7;
   let onCoverError;
   let string;
   let ticket;
-  let tmp24Result;
-  let tmp24Result2;
-  ({ guildId, ticket } = applicationId);
+  let tmp21Result;
+  let tmp32Result;
+  ({ guildId, channelId, ticket } = applicationId);
   let project;
   let project1;
   applicationId = applicationId.applicationId;
-  const tmp = closure_7();
-  const tmp4 = project(project1[7])(applicationId, ticket);
+  const tmp = closure_8();
+  const tmp4 = project(project1[8])(applicationId, ticket);
   project = null;
   if ("ready" === tmp4.type) {
     project = tmp4.project;
@@ -96,56 +101,78 @@ export default function ConjureAppProfileSheet(applicationId) {
   } else {
     application = null;
   }
-  ({ coverURL, onCoverError } = project(project1[9])(application));
+  ({ coverURL, onCoverError } = project(project1[10])(application));
   const type = tmp4.type;
-  project(project1[9])(application);
+  project(project1[10])(application);
   if ("loading" === type) {
-    const obj2 = { style: tmp.state, children: closure_5(ticket(project1[10]).ActivityIndicator, {}) };
-    tmp24Result2 = closure_5(View, obj2);
+    const obj2 = { style: tmp.state, children: closure_6(ticket(project1[11]).ActivityIndicator, {}) };
+    tmp21Result = closure_6(View, obj2);
   } else {
     if ("unavailable" !== type) {
       if ("no_access" !== type) {
         if ("expired" !== type) {
           if ("info_only" === type) {
-            const obj3 = { application: tmp4.application, coverURL, onCoverError, onClose: hideSheet, types: memo1, hasFullDescription: true, actions: closure_5(Text, obj4) };
-            obj4 = { variant: "body-sm/normal", color: "text-muted", children: intl.string(project(project1[15])["2DSRxV"]) };
-            const tmp2Result = project(project1[16]);
-            Text = ticket(tmp3[13]).Text;
-            intl = ticket(tmp3[14]).intl;
-            tmp24Result2 = closure_5(tmp2Result, obj3);
+            const obj3 = { application: tmp4.application, coverURL, onCoverError, onClose: hideSheet, types: memo1, hasFullDescription: true, actions: closure_6(Text, obj4) };
+            obj4 = { variant: "body-sm/normal", color: "text-muted", children: intl.string(project(project1[16])["2DSRxV"]) };
+            const tmp2Result = project(project1[17]);
+            Text = ticket(tmp3[14]).Text;
+            intl = ticket(tmp3[15]).intl;
+            tmp21Result = closure_6(tmp2Result, obj3);
           } else if ("ready" === type) {
-            const obj5 = { application: tmp4.application, coverURL, onCoverError, onClose: hideSheet, types: memo1, hasFullDescription: true, actions: closure_5(project(project1[17]), obj6), footer: tmp24Result };
-            obj6 = { remixProject: null, editProject: null, guildId, linkRemix: memo, onClose: hideSheet };
-            tmp24Result = null;
-            const tmp2Result2 = project(project1[16]);
-            if (null != project) {
-              const obj = { project, guildId };
-              tmp24Result = tmp24(Creator, obj);
+            const obj5 = { accessibilityViewIsModal: true, onAccessibilityEscape: hideSheet, children: items2 };
+            const obj6 = { shared: tmp4, guildId, channelId, ticket };
+            const tmp2Result3 = project(project1[18]);
+            const tmp30 = View;
+            if (channelId == null) {
+              channelId = SelectedChannelStore.getChannelId();
             }
-            tmp24Result2 = tmp24(tmp2Result2, obj5);
+            if (channelId == null) {
+              channelId = null;
+            }
+            items2 = [closure_6(tmp2Result3, obj6), ];
+            const obj = { application: tmp4.application, coverURL: null, onCoverError, onClose: hideSheet, types: [], hasFullDescription: true, actions: closure_7(Stack, obj7), footer: tmp32Result };
+            obj7 = { spacing: project(project1[5]).space.PX_16, children: items3 };
+            const tmp2Result4 = project(project1[17]);
+            Stack = ticket(tmp3[12]).Stack;
+            const obj8 = { shared: tmp4 };
+            items3 = [closure_6(ticket(project1[18]).ConjureShareIncludes, obj8), ];
+            const obj9 = { remixProject: null, editProject: null, guildId, linkRemix: memo, onClose: hideSheet };
+            items3[1] = closure_6(project(project1[19]), obj9);
+            tmp32Result = null;
+            if (null != project) {
+              const obj10 = { project, guildId };
+              tmp32Result = tmp32(Creator, obj10);
+            }
+            items2[1] = closure_6(tmp2Result4, obj);
+            tmp21Result = tmp29(tmp30, obj5);
           }
         }
       }
     }
-    const obj7 = { direction: "horizontal", spacing: project(project1[4]).space.PX_8, align: "center", justify: "center", style: tmp.state, children: items2 };
-    const Stack = ticket(tmp3[11]).Stack;
-    const obj8 = { size: "sm", color: project(project1[4]).colors.TEXT_MUTED };
-    const LockIcon = ticket(tmp3[12]).LockIcon;
-    items2 = [closure_5(LockIcon, obj8), ];
-    const obj9 = { variant: "body-sm/medium", color: "text-muted", style: tmp.notice, children: string(mQma36) };
-    const Text2 = ticket(tmp3[13]).Text;
-    const intl2 = ticket(tmp3[14]).intl;
+    const obj11 = { direction: "horizontal", spacing: project(project1[5]).space.PX_8, align: "center", justify: "center", style: tmp.state, children: items4 };
+    const Stack2 = ticket(tmp3[12]).Stack;
+    const obj12 = { size: "sm", color: project(project1[5]).colors.TEXT_MUTED };
+    const LockIcon = ticket(tmp3[13]).LockIcon;
+    items4 = [closure_6(LockIcon, obj12), ];
+    const obj13 = { variant: "body-sm/medium", color: "text-muted", style: tmp.notice, children: string(mQma36) };
+    const Text2 = ticket(tmp3[14]).Text;
+    const intl2 = ticket(tmp3[15]).intl;
     string = intl2.string;
-    const tmp18 = closure_6;
-    const tmp20 = closure_5;
+    const tmp21 = closure_7;
+    const tmp23 = closure_6;
     if ("expired" === tmp4.type) {
-      mQma36 = tmp2(tmp3[15]).wahvH2;
+      mQma36 = tmp2(tmp3[16]).wahvH2;
     } else {
-      mQma36 = tmp2(tmp3[15]).mQma36;
+      mQma36 = tmp2(tmp3[16]).mQma36;
     }
-    items2[1] = tmp20(Text2, obj9);
-    tmp24Result2 = tmp18(Stack, obj7);
+    items4[1] = tmp23(Text2, obj13);
+    tmp21Result = tmp21(Stack2, obj11);
   }
-  const obj10 = { startExpanded: true, handleDisabled: null != coverURL, children: tmp24Result2 };
-  return closure_5(ticket(project1[18]).ActionSheet, obj10);
+  let handleDisabled = "info_only" === tmp4.type;
+  const ActionSheet = ticket(tmp3[20]).ActionSheet;
+  const tmp27 = closure_6;
+  if (handleDisabled) {
+    handleDisabled = null != coverURL;
+  }
+  return tmp27(ActionSheet, { startExpanded: true, handleDisabled, children: tmp21Result });
 };

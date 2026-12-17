@@ -1,18 +1,18 @@
-// Module ID: 12124
-// Function ID: 12125
+// Module ID: 12135
+// Function ID: 12136
 // Name: ChannelConversationsStore
-// Dependencies: [32, 5162, 5214, 11987, 8515, 11986, 5876, 1458, 11, 1258, 572, 2]
+// Dependencies: [32, 5167, 5219, 11997, 8525, 11996, 5892, 1459, 11, 1258, 572, 2]
 
-// Module 12124 (ChannelConversationsStore)
+// Module 12135 (ChannelConversationsStore)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import LRUCacheDefault from "LRUCache" /* 1458 */;
+import LRUCacheDefault from "LRUCache" /* 1459 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
-import ConversationConsumerStore from "ConversationConsumerStore" /* 11987 */;
-import ConversationStore from "ConversationStore" /* 8515 */;
-import SelectedConversationStore from "SelectedConversationStore" /* 11986 */;
-import ConversationConstants from "ConversationConstants" /* 5876 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
+import ConversationConsumerStore from "ConversationConsumerStore" /* 11997 */;
+import ConversationStore from "ConversationStore" /* 8525 */;
+import SelectedConversationStore from "SelectedConversationStore" /* 11996 */;
+import ConversationConstants from "ConversationConstants" /* 5892 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -343,7 +343,7 @@ let obj2 = {
         const self3 = this;
         const self4 = this;
         const obj4 = { max };
-        prop = new set(1458)(obj4);
+        prop = new set(1459)(obj4);
       }
       if (null != peekResult) {
         const _Object = Object;

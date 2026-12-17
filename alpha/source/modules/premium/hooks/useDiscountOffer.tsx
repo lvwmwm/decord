@@ -1,15 +1,15 @@
-// Module ID: 8704
-// Function ID: 8705
+// Module ID: 8714
+// Function ID: 8715
 // Name: useDiscountOffer
-// Dependencies: [32, 19, 1390, 6127, 1392, 504, 2181, 5157, 2]
+// Dependencies: [32, 19, 1391, 6142, 1393, 504, 2182, 5162, 2]
 // Exports: default
 
-// Module 8704 (useDiscountOffer)
-import PremiumConstants from "PremiumConstants" /* 1392 */;
+// Module 8714 (useDiscountOffer)
+import PremiumConstants from "PremiumConstants" /* 1393 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import UserStore from "UserStore" /* 1390 */;
-import UserOfferStore from "UserOfferStore" /* 6127 */;
+import UserStore from "UserStore" /* 1391 */;
+import UserOfferStore from "UserOfferStore" /* 6142 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -57,7 +57,7 @@ export default function useDiscountOffer(arg0, arg1) {
   }
   const items2 = [null != arg0 && tmp5[0] === arg0, stateFromStores];
   const effect = obj3.useEffect(function() {
-    const f142716 = () => {
+    const f143070 = () => {
       const tmp = closure_3;
       if (!tmp) {
         const tmp2 = stateFromStores;
@@ -79,7 +79,7 @@ export default function useDiscountOffer(arg0, arg1) {
         }
         const obj2 = timeout;
         if (timeout != null) {
-          obj2.start(num, f142716);
+          obj2.start(num, f143070);
         }
       }
     };
@@ -105,7 +105,7 @@ export default function useDiscountOffer(arg0, arg1) {
           let time = expiresAt.getTime();
           num = time - Date.now();
         }
-        timeout.start(num, f142716);
+        timeout.start(num, f143070);
       }
       return () => timeout.stop();
     }

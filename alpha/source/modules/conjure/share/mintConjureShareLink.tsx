@@ -1,10 +1,10 @@
-// Module ID: 14012
-// Function ID: 14013
+// Module ID: 12588
+// Function ID: 12589
 // Name: mintConjureShareLink
-// Dependencies: [5, 1071, 1288, 2]
+// Dependencies: [5, 1071, 1288, 7934, 2]
 // Exports: mintConjureShareLink
 
-// Module 14012 (mintConjureShareLink)
+// Module 12588 (mintConjureShareLink)
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -12,9 +12,11 @@ import size from "module_2" /* 2 */;
 
 let obj = function _mintConjureShareLink() {
   obj = _asyncToGenerator(async (arg0, share_max_age) => {
+    let closure_2;
+    let closure_3;
     let closure_0 = arg0;
-    let c3 = 0;
-    let c2 = 0;
+    let c4 = 0;
+    let c5 = 0;
     return (async (arg0, value) => {
       let obj4;
       const HTTP = HTTPUtils.HTTP;
@@ -22,7 +24,10 @@ let obj = function _mintConjureShareLink() {
       const post = HTTP.post;
       obj4 = { share_max_age };
       await post(request);
-      return value.body.ticket;
+      const body = value.body;
+      obj = closure_131_0(closure_131_1[3]);
+      obj.prepareShareDemo(closure_0);
+      return body.ticket;
     })();
   });
   return obj(...arguments);

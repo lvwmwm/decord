@@ -1,23 +1,23 @@
-// Module ID: 18212
-// Function ID: 18213
+// Module ID: 18251
+// Function ID: 18252
 // Name: CollectiblesShopSearchResults
-// Dependencies: [32, 19, 17, 21, 575, 12, 18208, 5310, 1635, 6027, 5831, 18213, 9655, 18210, 18214, 18215, 7697, 1114, 2]
+// Dependencies: [32, 19, 17, 21, 575, 12, 18249, 5315, 1636, 6042, 5846, 18252, 9665, 18245, 18253, 18254, 7712, 1114, 2]
 // Exports: default
 
-// Module 18212 (CollectiblesShopSearchResults)
+// Module 18251 (CollectiblesShopSearchResults)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import FastImageDefault from "FastImage" /* 6027 */;
-import SkeletonCardDefault from "SkeletonCard" /* 9655 */;
-import useCollectiblesShopSearchRequests from "useCollectiblesShopSearchRequests" /* 18208 */;
-import CollectiblesShopSearchResultTileDefault from "CollectiblesShopSearchResultTile" /* 18213 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import FastImageDefault from "FastImage" /* 6042 */;
+import SkeletonCardDefault from "SkeletonCard" /* 9665 */;
+import useCollectiblesShopSearchRequests from "useCollectiblesShopSearchRequests" /* 18249 */;
+import CollectiblesShopSearchResultTileDefault from "CollectiblesShopSearchResultTile" /* 18252 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import module_12_mod from "module_12" /* 12 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -120,7 +120,7 @@ export default function _default() {
   const obj3 = require("usePageState");
   const pageState2 = obj3.usePageState((isFetchingResults) => isFetchingResults.isFetchingResults);
   const obj4 = require("usePageState");
-  const pageState3 = obj4.usePageState((searchError) => null != searchError.searchError);
+  const pageState3 = obj4.usePageState((searchErrorReason) => null != searchErrorReason.searchErrorReason);
   const obj5 = require("useCollectiblesShopSearchProducts");
   const collectiblesShopSearchProducts = obj5.useCollectiblesShopSearchProducts(pageState);
   products = collectiblesShopSearchProducts.products;

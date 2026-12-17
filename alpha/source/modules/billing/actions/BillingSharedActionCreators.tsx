@@ -1,18 +1,18 @@
-// Module ID: 6063
-// Function ID: 6064
+// Module ID: 6078
+// Function ID: 6079
 // Name: BillingSharedActionCreators
-// Dependencies: [5, 2184, 1071, 1288, 5986, 572, 1114, 5126, 1259, 5984, 6064, 6065, 2]
+// Dependencies: [5, 2185, 1071, 1288, 6001, 572, 1114, 5131, 1259, 5999, 6079, 6080, 2]
 // Exports: createPaymentSource, failBillingConfirmation, popupBridgeState, validatePaymentSourceBillingAddress
 
-// Module 6063 (BillingSharedActionCreators)
+// Module 6078 (BillingSharedActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl2 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import BillingUtils from "BillingUtils" /* 5126 */;
-import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5984 */;
+import BillingUtils from "BillingUtils" /* 5131 */;
+import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5999 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import PaymentSourceRecord from "PaymentSourceRecord" /* 2184 */;
+import PaymentSourceRecord from "PaymentSourceRecord" /* 2185 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -37,7 +37,7 @@ let obj = function _validatePaymentSourceBillingAddress() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -162,7 +162,7 @@ obj = function _createPaymentSource() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c8;
@@ -189,7 +189,7 @@ obj = function _createPaymentSource() {
               billingError = undefined;
               c9 = 1;
               c10 = 1;
-              return { value: "format", done: 1 };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === c9) {
             if (arg0 === 1) {
@@ -335,12 +335,12 @@ export function failBillingConfirmation(payment_confirmation, error, arg2) {
     }
     const self5 = this;
     const self6 = this;
-    billingError = new tmp5(5984).BillingError(combined);
+    billingError = new tmp5(5999).BillingError(combined);
   } else {
     billingError = error;
     if (!(error instanceof V6OrEarlierAPIError.BillingError)) {
       let tmp8 = error;
-      const BillingError = tmp5(5984).BillingError;
+      const BillingError = tmp5(5999).BillingError;
       if (typeof error === "string") {
         tmp8 = defaultErrorMessage;
       }
@@ -352,7 +352,7 @@ export function failBillingConfirmation(payment_confirmation, error, arg2) {
   const obj4 = DispatcherDefault;
   obj4.dispatch({ type: "BILLING_PAYMENT_SOURCE_CREATE_FAIL", error: billingError });
   const obj6 = { site: payment_confirmation, selectedElementType: tmp4, tags, extra };
-  const ClientBillingError = tmp5(6064).ClientBillingError;
+  const ClientBillingError = tmp5(6079).ClientBillingError;
   if (tmp3) {
     const obj9 = { failure_message: billingError.message };
     reportResult = ClientBillingError.report(obj6, error, obj9);

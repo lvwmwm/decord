@@ -1,12 +1,12 @@
-// Module ID: 8169
-// Function ID: 8170
+// Module ID: 8177
+// Function ID: 8178
 // Name: AgeVerificationRateLimitExperiment
-// Dependencies: [1454, 8117, 2]
+// Dependencies: [1455, 8125, 2]
 // Exports: isAgeVerificationRateLimitUxEnabled
 
-// Module 8169 (AgeVerificationRateLimitExperiment)
-import SafetyHubUtils from "SafetyHubUtils" /* 8117 */;
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 8177 (AgeVerificationRateLimitExperiment)
+import SafetyHubUtils from "SafetyHubUtils" /* 8125 */;
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

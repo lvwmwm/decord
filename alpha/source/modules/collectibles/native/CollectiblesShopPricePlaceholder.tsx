@@ -1,19 +1,19 @@
-// Module ID: 9645
-// Function ID: 9646
+// Module ID: 9655
+// Function ID: 9656
 // Name: CollectiblesShopPricePlaceholder
-// Dependencies: [19, 21, 5310, 575, 1660, 5857, 2]
+// Dependencies: [19, 21, 5315, 575, 1661, 5872, 2]
 // Exports: CollectiblesShopPricePlaceholder
 
-// Module 9645 (CollectiblesShopPricePlaceholder)
+// Module 9655 (CollectiblesShopPricePlaceholder)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1660 from "module_1660" /* 1660 */;
-import timing_timing from "timing/timing" /* 5857 */;
+import _mod1661 from "module_1661" /* 1661 */;
+import timing_timing from "timing/timing" /* 5872 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
-const _modDef1660 = _mod1660;
+const _modDef1661 = _mod1661;
 let set;
 
 let obj2;
@@ -30,20 +30,20 @@ export function CollectiblesShopPricePlaceholder(style) {
   let sharedValue;
   style = style.style;
   const tmp = closure_5();
-  let obj = sharedValue(1660);
+  let obj = sharedValue(1661);
   sharedValue = obj.useSharedValue(0.3);
   const items = [sharedValue];
   const effect = react.useEffect(() => {
     set = sharedValue.set;
-    const withRepeat = _mod1660.withRepeat;
-    _mod1660;
+    const withRepeat = _mod1661.withRepeat;
+    _mod1661;
     const obj = timing_timing;
     const result = set(withRepeat(obj.withTiming(1, { duration: 650 }), -1, true));
   }, items);
   const items1 = [closure_6, sharedValue];
   let c0;
   [tmp5, tmp6] = items1;
-  const obj2 = sharedValue(1660);
+  const obj2 = sharedValue(1661);
   class CollectiblesShopPricePlaceholderTsx1 {
     constructor() {
       const obj = { opacity: _undefined.get() };
@@ -56,5 +56,5 @@ export function CollectiblesShopPricePlaceholder(style) {
   CollectiblesShopPricePlaceholderTsx1.__initData = tmp5;
   const animatedStyle = obj2.useAnimatedStyle(CollectiblesShopPricePlaceholderTsx1);
   const items3 = [tmp.skeletonContainer, style, animatedStyle];
-  return jsx(_modDef1660.View, { style: items3 });
+  return jsx(_modDef1661.View, { style: items3 });
 }

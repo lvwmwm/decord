@@ -1,14 +1,14 @@
-// Module ID: 12741
-// Function ID: 12742
+// Module ID: 12807
+// Function ID: 12808
 // Name: FamilyCenterModalRequestRouting
-// Dependencies: [5, 8420, 8486, 8422, 5984, 2]
+// Dependencies: [5, 8430, 8496, 8432, 5999, 2]
 // Exports: resolveConnectionPrereqTarget
 
-// Module 12741 (FamilyCenterModalRequestRouting)
-import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8422 */;
-import FamilyCenterUtils from "FamilyCenterUtils" /* 8486 */;
+// Module 12807 (FamilyCenterModalRequestRouting)
+import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8432 */;
+import FamilyCenterUtils from "FamilyCenterUtils" /* 8496 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8420 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8430 */;
 import size from "module_2" /* 2 */;
 
 let c7, c8, closure_6;
@@ -71,7 +71,7 @@ let obj = function _resolveConnectionPrereqTarget() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c5;

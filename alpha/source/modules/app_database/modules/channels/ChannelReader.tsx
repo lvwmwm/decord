@@ -1,11 +1,11 @@
-// Module ID: 5210
-// Function ID: 5211
+// Module ID: 5215
+// Function ID: 5216
 // Name: ChannelReader
-// Dependencies: [5, 3, 5189, 2]
+// Dependencies: [5, 3, 5194, 2]
 
-// Module 5210 (ChannelReader)
+// Module 5215 (ChannelReader)
 import LoggerDefault from "Logger" /* 3 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 5189 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5194 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -40,7 +40,7 @@ class ChannelReader {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -102,7 +102,7 @@ class ChannelReader {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c4;

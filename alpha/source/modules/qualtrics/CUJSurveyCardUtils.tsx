@@ -1,12 +1,12 @@
-// Module ID: 18900
-// Function ID: 18901
+// Module ID: 18941
+// Function ID: 18942
 // Name: CUJSurveyCardUtils
-// Dependencies: [32, 8103, 2]
+// Dependencies: [32, 5696, 2]
 // Exports: getCUJSurveyCardTemplate
 
-// Module 18900 (CUJSurveyCardUtils)
+// Module 18941 (CUJSurveyCardUtils)
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import QualtricsConstants from "QualtricsConstants" /* 8103 */;
+import QualtricsConstants from "QualtricsConstants" /* 5696 */;
 import size from "module_2" /* 2 */;
 
 let set;

@@ -1,10 +1,10 @@
-// Module ID: 5059
-// Function ID: 5060
-// Dependencies: [1118, 5060, 1154, 2]
+// Module ID: 5062
+// Function ID: 5063
+// Dependencies: [1118, 5063, 1154, 2]
 
-// Module 5059
+// Module 5062
 import AssetJsonUtils from "AssetJsonUtils" /* 1118 */;
-import AssetRegistry from "AssetRegistry" /* 5060 */;
+import AssetRegistry from "AssetRegistry" /* 5063 */;
 import module_1154_mod from "module_1154" /* 1154 */;
 import size from "module_2" /* 2 */;
 

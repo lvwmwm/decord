@@ -1,16 +1,16 @@
-// Module ID: 15997
-// Function ID: 15998
+// Module ID: 16036
+// Function ID: 16037
 // Name: useConjureAddWidgetToProfile
-// Dependencies: [5, 32, 19, 7923, 1390, 504, 15998, 5429, 10935, 2]
+// Dependencies: [5, 32, 19, 7939, 1391, 504, 16037, 5434, 10945, 2]
 // Exports: default
 
-// Module 15997 (useConjureAddWidgetToProfile)
-import utils_FunctionUtils from "utils/FunctionUtils" /* 5429 */;
+// Module 16036 (useConjureAddWidgetToProfile)
+import utils_FunctionUtils from "utils/FunctionUtils" /* 5434 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 7923 */;
-import UserStore from "UserStore" /* 1390 */;
+import UserProfileStore from "UserProfileStore" /* 7939 */;
+import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -34,7 +34,7 @@ function useConjureWidgetAdd(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -84,7 +84,7 @@ function useConjureWidgetAdd(arg0) {
             closure_128_3(false);
           }
           c4 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         } catch (tmp25) {
           closure_2 = tmp25;
           if (0 === c3) {
@@ -156,7 +156,7 @@ export default function useConjureAddWidgetToProfile(arg0, arg1, arg2) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -215,7 +215,7 @@ export default function useConjureAddWidgetToProfile(arg0, arg1, arg2) {
           closure_129_1();
         }
         c3 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       } catch (tmp19) {
         c3 = 3;
         throw tmp19;

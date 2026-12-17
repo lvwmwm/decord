@@ -1,19 +1,21 @@
-// Module ID: 20952
-// Function ID: 20953
+// Module ID: 20981
+// Function ID: 20982
 // Name: LinkGameOrganizationModalConstants
-// Dependencies: [20949, 5878, 2]
+// Dependencies: [20978, 5894, 2]
 // Exports: closeLinkGameOrganizationModal
 
-// Module 20952 (LinkGameOrganizationModalConstants)
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
-import GameOrganizationsConstants from "GameOrganizationsConstants" /* 20949 */;
+// Module 20981 (LinkGameOrganizationModalConstants)
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5894 */;
+import GameOrganizationsConstants from "GameOrganizationsConstants" /* 20978 */;
 import size from "module_2" /* 2 */;
 
-let closure_2 = GameOrganizationsConstants.LINK_GAME_ORGANIZATION_MODAL_KEY;
+let LinkGameOrganizationStep;
+let c2;
+({ LINK_GAME_ORGANIZATION_MODAL_KEY: c2, LinkGameOrganizationStep } = GameOrganizationsConstants);
 const result = size.fileFinishedImporting("modules/game_organizations/native/LinkGameOrganizationModal/LinkGameOrganizationModalConstants.tsx");
 
-export const LinkGameOrganizationScenes = { SELECT_ORGANIZATION: "SELECT_ORGANIZATION", SELECT_CHANNELS: "SELECT_CHANNELS", REVIEW: "REVIEW", NO_ORGANIZATIONS: "NO_ORGANIZATIONS" };
+export const LinkGameOrganizationScenes = { NO_ORGANIZATIONS: "NO_ORGANIZATIONS" };
 export function closeLinkGameOrganizationModal() {
   const obj = ModalActionCreatorsDefault;
-  obj.popWithKey(closure_2);
+  obj.popWithKey(React2);
 }

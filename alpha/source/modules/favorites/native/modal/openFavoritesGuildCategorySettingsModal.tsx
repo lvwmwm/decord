@@ -1,12 +1,12 @@
-// Module ID: 18518
-// Function ID: 18519
+// Module ID: 18557
+// Function ID: 18558
 // Name: openFavoritesGuildCategorySettingsModal
-// Dependencies: [5878, 18519, 2126, 2]
+// Dependencies: [5894, 18558, 2127, 2]
 // Exports: default
 
-// Module 18518 (openFavoritesGuildCategorySettingsModal)
-import asyncRequire from "asyncRequire" /* 2126 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
+// Module 18557 (openFavoritesGuildCategorySettingsModal)
+import asyncRequire from "asyncRequire" /* 2127 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5894 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/favorites/native/modal/openFavoritesGuildCategorySettingsModal.tsx");
@@ -14,5 +14,5 @@ const result = size.fileFinishedImporting("modules/favorites/native/modal/openFa
 export default function openFavoritesGuildCategorySettingsModal(categoryId) {
   const obj = ModalActionCreatorsDefault;
   const obj2 = { categoryId };
-  obj.pushLazy(asyncRequire(18519, dependencyMap.paths), obj2);
+  obj.pushLazy(asyncRequire(18558, dependencyMap.paths), obj2);
 };

@@ -1,15 +1,15 @@
-// Module ID: 18269
-// Function ID: 18270
+// Module ID: 18308
+// Function ID: 18309
 // Name: ContentAndSocialDiscordRouteSetting
-// Dependencies: [8561, 1071, 11962, 1114, 6025, 18251, 2]
+// Dependencies: [8571, 1071, 11972, 1114, 6040, 18290, 2]
 
-// Module 18269 (ContentAndSocialDiscordRouteSetting)
+// Module 18308 (ContentAndSocialDiscordRouteSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
-import FriendsIcon from "FriendsIcon" /* 6025 */;
-import SettingsConstants from "SettingsConstants" /* 8561 */;
-import ContentAndSocialScreen from "ContentAndSocialScreen" /* 18251 */;
-import SettingBuilders from "SettingBuilders" /* 11962 */;
+import FriendsIcon from "FriendsIcon" /* 6040 */;
+import SettingsConstants from "SettingsConstants" /* 8571 */;
+import ContentAndSocialScreen from "ContentAndSocialScreen" /* 18290 */;
+import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

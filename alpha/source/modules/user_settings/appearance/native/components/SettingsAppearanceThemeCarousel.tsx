@@ -1,25 +1,25 @@
-// Module ID: 17549
-// Function ID: 17550
+// Module ID: 17585
+// Function ID: 17586
 // Name: SettingsAppearanceThemeCarousel
-// Dependencies: [32, 19, 17, 17550, 1071, 5335, 21, 1660, 1189, 5310, 575, 5814, 16100, 16689, 6179, 1632, 5339, 5857, 6766, 12, 17551, 10207, 5831, 10594, 5742, 1114, 17554, 5370, 16810, 17558, 2]
+// Dependencies: [32, 19, 17, 17586, 1071, 5340, 21, 1661, 1189, 5315, 575, 5829, 16139, 16725, 6194, 1633, 5344, 5872, 6781, 12, 17587, 10217, 5846, 10604, 5757, 1114, 17590, 5375, 16846, 17594, 2]
 // Exports: default
 
-// Module 17549 (SettingsAppearanceThemeCarousel)
+// Module 17585 (SettingsAppearanceThemeCarousel)
 import _modDef12 from "module_12" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 1189 */;
-import HapticUtils from "HapticUtils" /* 5742 */;
-import timing_timing from "timing/timing" /* 5857 */;
-import MobileThemesUtils from "MobileThemesUtils" /* 16100 */;
+import HapticUtils from "HapticUtils" /* 5757 */;
+import timing_timing from "timing/timing" /* 5872 */;
+import MobileThemesUtils from "MobileThemesUtils" /* 16139 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import SettingsAppearanceConstants from "SettingsAppearanceConstants" /* 17550 */;
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5335 */;
+import SettingsAppearanceConstants from "SettingsAppearanceConstants" /* 17586 */;
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5340 */;
 import Fragment from "Fragment" /* 21 */;
-import module_1660 from "module_1660" /* 1660 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import module_1661 from "module_1661" /* 1661 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size_mod from "module_2" /* 2 */;
 
 let constants, set, set2;
@@ -42,12 +42,12 @@ let obj9;
 let size;
 let tmp2;
 let unpackModuleId;
-const timingPresets = tmp2(6766);
+const timingPresets = tmp2(6781);
 ({ View: hasOwnProperty, ScrollView: metroRequire } = react_native);
 let ThemeTypes = Constants.ThemeTypes;
 ({ HexagonCampaignPerk: c9, HexagonCampaignPerkAvailability: c10 } = HexagonCampaignConstants);
 ({ jsx: unpackModuleId, jsxs: closure_12, Fragment: map1 } = Fragment);
-let closure_14 = module_1660.createAnimatedComponent(native.Icon);
+let closure_14 = module_1661.createAnimatedComponent(native.Icon);
 let createStyles = createStyles_mod;
 let obj = { container: obj2, textCentered: { textAlign: "center" }, hintContainer: { alignSelf: "stretch" }, hintOverlay: { position: "absolute", top: 0, left: 0, right: 0 }, hidden: { opacity: 0 }, labelGroup: obj3, swatchesGroup: obj4, badgeSlot: obj5, titleContainer: obj6, floatingNuxContainer: obj7, floatingNux: obj8, arrowLeft: obj9, uppercase: { textTransform: "uppercase" }, selectionBorder: size, a11yThemeList: { flexDirection: "row" }, a11yThemeListScroll: { flexGrow: 0 } };
 obj2 = { gap: nativeDefault.space.PX_24, alignItems: "center" };

@@ -1,22 +1,22 @@
-// Module ID: 5624
-// Function ID: 5625
+// Module ID: 5630
+// Function ID: 5631
 // Name: RTCMediaSinkWantsManager
-// Dependencies: [32, 502, 1071, 5520, 1088, 5625, 1382, 5544, 5556, 5157, 5627, 11, 12, 558, 5541, 2]
+// Dependencies: [32, 502, 1071, 5526, 1088, 5631, 1382, 5550, 5562, 5162, 5633, 11, 12, 558, 5547, 2]
 
-// Module 5624 (RTCMediaSinkWantsManager)
+// Module 5630 (RTCMediaSinkWantsManager)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import shallowEqualDefault from "shallowEqual" /* 558 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import Constants2 from "Constants" /* 5520 */;
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5541 */;
-import WindowVisibilityVideoManager2 from "WindowVisibilityVideoManager" /* 5627 */;
+import Constants2 from "Constants" /* 5526 */;
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5547 */;
+import WindowVisibilityVideoManager2 from "WindowVisibilityVideoManager" /* 5633 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import BrowserUtils from "BrowserUtils" /* 5625 */;
-import TypedEventEmitter from "TypedEventEmitter" /* 5544 */;
+import BrowserUtils from "BrowserUtils" /* 5631 */;
+import TypedEventEmitter from "TypedEventEmitter" /* 5550 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -367,12 +367,12 @@ class RTCMediaSinkWantsManager extends TypedEventEmitter {
     tmp9.supportsSeamless = supportsSeamless;
     tmp9.ladder = mediaSinkWantsLadder;
     new Set();
-    let delayedCall = new tmp11(5157).DelayedCall(100, tmp9.update);
+    let delayedCall = new tmp11(5162).DelayedCall(100, tmp9.update);
     tmp9.delayedCall = delayedCall;
-    const timeout = new tmp11(5157).Timeout();
+    const timeout = new tmp11(5162).Timeout();
     tmp9.offscreenTimeout = timeout;
-    const WindowVisibilityVideoManager = tmp11(5627).WindowVisibilityVideoManager;
-    WindowVisibilityVideoManager.on(tmp11(5627).WindowVisibilityEvent.IncomingVideoEnabledChanged, tmp9.incomingVideoEnabledChanged);
+    const WindowVisibilityVideoManager = tmp11(5633).WindowVisibilityVideoManager;
+    WindowVisibilityVideoManager.on(tmp11(5633).WindowVisibilityEvent.IncomingVideoEnabledChanged, tmp9.incomingVideoEnabledChanged);
     return tmp9;
   }
   getWantsLevel(arg0) {
@@ -590,7 +590,7 @@ class RTCMediaSinkWantsManager extends TypedEventEmitter {
       obj3 = { any: tmp2 };
     }
     self.latestWants = obj3;
-    const WindowVisibilityVideoManager = tmp3(5627).WindowVisibilityVideoManager;
+    const WindowVisibilityVideoManager = tmp3(5633).WindowVisibilityVideoManager;
     WindowVisibilityVideoManager.off(WindowVisibilityVideoManager2.WindowVisibilityEvent.IncomingVideoEnabledChanged, self.incomingVideoEnabledChanged);
   }
   setSelectedParticipant(selectedParticipantId) {

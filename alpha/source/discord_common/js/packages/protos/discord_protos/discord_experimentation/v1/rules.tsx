@@ -1,9 +1,9 @@
-// Module ID: 5938
-// Function ID: 5939
+// Module ID: 5954
+// Function ID: 5955
 // Name: rules
 // Dependencies: [32, 1199, 1229, 2]
 
-// Module 5938 (rules)
+// Module 5954 (rules)
 import _mod1199 from "module_1199" /* 1199 */;
 import wrappers from "wrappers" /* 1229 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
@@ -659,7 +659,7 @@ class Filter$Type extends MessageType3 {
     return tmp2;
   }
   create(partialSettings) {
-    obj = { filter: { oneofKind: "fileBytes" }, negate: false };
+    obj = { filter: { oneofKind: "isArray" }, negate: false };
     const _Object = Object;
     obj2 = { enumerable: false, value: this };
     _Object.defineProperty(obj, _mod1199.MESSAGE_TYPE, obj2);
@@ -1736,7 +1736,7 @@ class ClientLocation_Location$Type extends MessageType13 {
     return tmp2;
   }
   create(partialSettings) {
-    obj = { location: { oneofKind: "fileBytes" } };
+    obj = { location: { oneofKind: "isArray" } };
     const _Object = Object;
     obj2 = { enumerable: false, value: this };
     _Object.defineProperty(obj, _mod1199.MESSAGE_TYPE, obj2);

@@ -1,23 +1,23 @@
-// Module ID: 20165
-// Function ID: 20166
+// Module ID: 20194
+// Function ID: 20195
 // Name: UnreadBadge
-// Dependencies: [19, 17, 5868, 6171, 21, 5310, 19755, 5852, 9181, 2]
+// Dependencies: [19, 17, 5883, 6186, 21, 5315, 19786, 5867, 9191, 2]
 
-// Module 20165 (UnreadBadge)
+// Module 20194 (UnreadBadge)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import useFontScale from "useFontScale" /* 5852 */;
-import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5868 */;
-import ReadStateConstants from "ReadStateConstants" /* 6171 */;
-import getLayoutStylesDefault from "getLayoutStyles" /* 19755 */;
+import useFontScale from "useFontScale" /* 5867 */;
+import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5883 */;
+import ReadStateConstants from "ReadStateConstants" /* 6186 */;
+import getLayoutStylesDefault from "getLayoutStyles" /* 19786 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size_mod from "module_2" /* 2 */;
 
 let tmp2;
 let tmp5;
-const shared_components_Badge = tmp5(9181);
-const shared_components_BadgeDefault = tmp2(9181);
+const shared_components_Badge = tmp5(9191);
+const shared_components_BadgeDefault = tmp2(9191);
 const View = react_native.View;
 const MUTED_OPACITY_CONTENT = RedesignChannelListConstants.MUTED_OPACITY_CONTENT;
 const UnreadSetting = ReadStateConstants.UnreadSetting;

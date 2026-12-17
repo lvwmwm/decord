@@ -1,19 +1,19 @@
-// Module ID: 13164
-// Function ID: 13165
+// Module ID: 13230
+// Function ID: 13231
 // Name: useCanShowAppLauncherOnboarding
-// Dependencies: [32, 5162, 5691, 1390, 13165, 13166, 6800, 1088, 504, 11, 5146, 9799, 5341, 2]
+// Dependencies: [32, 5167, 5691, 1391, 13231, 13232, 6815, 1088, 504, 11, 5151, 9809, 5346, 2]
 // Exports: default
 
-// Module 13164 (useCanShowAppLauncherOnboarding)
+// Module 13230 (useCanShowAppLauncherOnboarding)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6800 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6815 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
 import GuildMemberCountStore from "GuildMemberCountStore" /* 5691 */;
-import UserStore from "UserStore" /* 1390 */;
-import AppLauncherOnboardingPersistedStore from "AppLauncherOnboardingPersistedStore" /* 13165 */;
-import AppLauncherOnboardingStore from "AppLauncherOnboardingStore" /* 13166 */;
+import UserStore from "UserStore" /* 1391 */;
+import AppLauncherOnboardingPersistedStore from "AppLauncherOnboardingPersistedStore" /* 13231 */;
+import AppLauncherOnboardingStore from "AppLauncherOnboardingStore" /* 13232 */;
 import size from "module_2" /* 2 */;
 
 const BuiltInSectionId = ApplicationCommandConstants.BuiltInSectionId;
@@ -68,11 +68,11 @@ export default function useCanShowAppLauncherOnboarding(channelId) {
   }
   const items4 = [];
   if (!tmp16) {
-    items4.push(channelId(5146).DismissibleContent.APP_LAUNCHER_GLOBAL_SEARCH_ONBOARDING);
+    items4.push(channelId(5151).DismissibleContent.APP_LAUNCHER_GLOBAL_SEARCH_ONBOARDING);
   }
-  const tmp2Result11 = channelId(9799);
+  const tmp2Result11 = channelId(9809);
   const first = _slicedToArray(tmp2Result11.useSelectedDismissibleContent(items4), 1)[0];
-  const APP_LAUNCHER_GLOBAL_SEARCH_ONBOARDING = tmp2(5146).DismissibleContent.APP_LAUNCHER_GLOBAL_SEARCH_ONBOARDING;
+  const APP_LAUNCHER_GLOBAL_SEARCH_ONBOARDING = tmp2(5151).DismissibleContent.APP_LAUNCHER_GLOBAL_SEARCH_ONBOARDING;
   const items5 = [AppLauncherOnboardingStore];
   const tmp2Result12 = channelId(504);
   const stateFromStoresObject = tmp2Result12.useStateFromStoresObject(items5, () => {
@@ -103,13 +103,13 @@ export default function useCanShowAppLauncherOnboarding(channelId) {
     applicationId = recentApplicationCommandMetadata.applicationId;
   }
   const BUILT_IN = BuiltInSectionId.BUILT_IN;
-  const tmp2Result14 = channelId(5341);
-  result = tmp2Result14.useIsDismissibleContentDismissed_UNSAFE(tmp2(5146).DismissibleContent.APP_LAUNCHER_ONBOARDING_BOTS_BANNER);
-  const tmp2Result15 = channelId(5341);
-  let result1 = tmp2Result15.useIsDismissibleContentDismissed_UNSAFE(tmp2(5146).DismissibleContent.APP_LAUNCHER_ONBOARDING_APPS_BANNER);
+  const tmp2Result14 = channelId(5346);
+  result = tmp2Result14.useIsDismissibleContentDismissed_UNSAFE(tmp2(5151).DismissibleContent.APP_LAUNCHER_ONBOARDING_BOTS_BANNER);
+  const tmp2Result15 = channelId(5346);
+  let result1 = tmp2Result15.useIsDismissibleContentDismissed_UNSAFE(tmp2(5151).DismissibleContent.APP_LAUNCHER_ONBOARDING_APPS_BANNER);
   let tmp31 = null != stateFromStores4;
-  const tmp2Result16 = channelId(5341);
-  const result2 = tmp2Result16.useIsDismissibleContentDismissed_UNSAFE(tmp2(5146).DismissibleContent.APP_LAUNCHER_ONBOARDING_ACTIVITIES_BANNER);
+  const tmp2Result16 = channelId(5346);
+  const result2 = tmp2Result16.useIsDismissibleContentDismissed_UNSAFE(tmp2(5151).DismissibleContent.APP_LAUNCHER_ONBOARDING_ACTIVITIES_BANNER);
   if (tmp31) {
     tmp31 = stateFromStores4.channelId === channelId;
   }

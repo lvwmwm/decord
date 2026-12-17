@@ -1,21 +1,21 @@
-// Module ID: 6061
-// Function ID: 6062
+// Module ID: 6076
+// Function ID: 6077
 // Name: StoreUtils
-// Dependencies: [5, 502, 2182, 2183, 2186, 1071, 5722, 5625, 1451, 6062, 5524, 1288, 1382, 1114, 2]
+// Dependencies: [5, 502, 2183, 2184, 2187, 1071, 5737, 5631, 1452, 6077, 5530, 1288, 1382, 1114, 2]
 // Exports: getAssetURL, getPrimarySKUForApplication, httpGetWithCountryCodeQuery, nativePlatformTypeToSKUOperatingSystem, skuOperatingSystemToText
 
-// Module 6061 (StoreUtils)
+// Module 6076 (StoreUtils)
 import intl4 from "intl" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import ImageLoaderUtils from "ImageLoaderUtils" /* 1451 */;
-import BrowserUtils from "BrowserUtils" /* 5625 */;
-import shared_PlatformUtils from "shared/PlatformUtils" /* 5722 */;
-import actions_BillingActionCreators from "actions/BillingActionCreators" /* 6062 */;
+import ImageLoaderUtils from "ImageLoaderUtils" /* 1452 */;
+import BrowserUtils from "BrowserUtils" /* 5631 */;
+import shared_PlatformUtils from "shared/PlatformUtils" /* 5737 */;
+import actions_BillingActionCreators from "actions/BillingActionCreators" /* 6077 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import BillingInfoStore from "BillingInfoStore" /* 2182 */;
-import PaymentSourceStore from "PaymentSourceStore" /* 2183 */;
-import SubscriptionStore from "SubscriptionStore" /* 2186 */;
+import BillingInfoStore from "BillingInfoStore" /* 2183 */;
+import PaymentSourceStore from "PaymentSourceStore" /* 2184 */;
+import SubscriptionStore from "SubscriptionStore" /* 2187 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -37,7 +37,7 @@ let obj = function _waitForSubscriptionsToBeFetched() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -88,7 +88,7 @@ let obj = function _waitForSubscriptionsToBeFetched() {
           return obj;
         }
         c2 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       } catch (tmp13) {
         c2 = 3;
         throw tmp13;
@@ -134,7 +134,7 @@ obj = function _httpGetWithCountryCodeQuery() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -166,7 +166,7 @@ obj = function _httpGetWithCountryCodeQuery() {
             closure_5 = undefined;
             c6 = 1;
             c7 = 1;
-            return { value: "format", done: 1 };
+            return { value: "formatToPlainString", done: true };
           }
         } else {
           if (1 === c6) {

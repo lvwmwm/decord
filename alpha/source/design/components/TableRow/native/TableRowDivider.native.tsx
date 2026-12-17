@@ -1,18 +1,18 @@
-// Module ID: 6924
-// Function ID: 6925
+// Module ID: 6939
+// Function ID: 6940
 // Name: TableRowDivider
-// Dependencies: [19, 17, 6925, 21, 5310, 5850, 575, 5822, 2]
+// Dependencies: [19, 17, 6940, 21, 5315, 5865, 575, 5837, 2]
 // Exports: TableRowDivider
 
-// Module 6924 (TableRowDivider)
+// Module 6939 (TableRowDivider)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5822 */;
-import ButtonConstants from "ButtonConstants" /* 5850 */;
-import TableRowConstants from "TableRowConstants" /* 6925 */;
+import useToken from "useToken" /* 5837 */;
+import ButtonConstants from "ButtonConstants" /* 5865 */;
+import TableRowConstants from "TableRowConstants" /* 6940 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;

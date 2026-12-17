@@ -1,11 +1,11 @@
-// Module ID: 5532
-// Function ID: 5533
+// Module ID: 5538
+// Function ID: 5539
 // Name: Frecency
-// Dependencies: [12, 2176, 2]
+// Dependencies: [12, 2177, 2]
 
-// Module 5532 (Frecency)
+// Module 5538 (Frecency)
 import _modDef12 from "module_12" /* 12 */;
-import _modDef2176 from "module_2176" /* 2176 */;
+import _modDef2177 from "module_2177" /* 2177 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -203,7 +203,7 @@ class Frecency {
     const self = this;
     const tmp = importDefault;
     let tmp2 = dependencyMap;
-    dependencyMap = _modDef2176();
+    dependencyMap = _modDef2177();
     let maxByResult = null;
     if (this.calculateMaxTotalUse) {
       let tmp4 = globalThis;
@@ -226,7 +226,7 @@ class Frecency {
           if (arg1 >= self.maxSamples) {
             return false;
           } else {
-            recentUses.score = recentUses.score + closure_1 * obj.computeWeight(closure_1.diff(_modDef2176(arg0), "days"));
+            recentUses.score = recentUses.score + closure_1 * obj.computeWeight(closure_1.diff(_modDef2177(arg0), "days"));
           }
         });
         const tmp4 = arg1;

@@ -1,10 +1,10 @@
-// Module ID: 9824
-// Function ID: 9825
+// Module ID: 9834
+// Function ID: 9835
 // Name: SessionUtils
 // Dependencies: [1088, 2]
 // Exports: isSessionExpired, timestampOrZero
 
-// Module 9824 (SessionUtils)
+// Module 9834 (SessionUtils)
 import DurationsDefault from "Durations" /* 1088 */;
 import size from "module_2" /* 2 */;
 

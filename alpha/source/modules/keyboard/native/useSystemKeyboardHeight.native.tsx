@@ -1,12 +1,12 @@
-// Module ID: 2028
-// Function ID: 2029
+// Module ID: 2029
+// Function ID: 2030
 // Name: useSystemKeyboardHeight
-// Dependencies: [1504, 1505, 2]
+// Dependencies: [1505, 1506, 2]
 // Exports: default, getSystemKeyboardHeight
 
-// Module 2028 (useSystemKeyboardHeight)
-import AppEntryKeyContext from "AppEntryKeyContext" /* 1504 */;
-import KeyboardUIStoreDefault from "KeyboardUIStore" /* 1505 */;
+// Module 2029 (useSystemKeyboardHeight)
+import AppEntryKeyContext from "AppEntryKeyContext" /* 1505 */;
+import KeyboardUIStoreDefault from "KeyboardUIStore" /* 1506 */;
 import size from "module_2" /* 2 */;
 
 let closure_3 = { excludeSafeAreaInsets: false };

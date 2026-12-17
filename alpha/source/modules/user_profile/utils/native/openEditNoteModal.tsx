@@ -1,17 +1,17 @@
-// Module ID: 15959
-// Function ID: 15960
+// Module ID: 15998
+// Function ID: 15999
 // Name: openEditNoteModal
-// Dependencies: [5878, 15960, 2126, 2]
+// Dependencies: [5894, 15999, 2127, 2]
 // Exports: default
 
-// Module 15959 (openEditNoteModal)
-import asyncRequire from "asyncRequire" /* 2126 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
+// Module 15998 (openEditNoteModal)
+import asyncRequire from "asyncRequire" /* 2127 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5894 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_profile/utils/native/openEditNoteModal.tsx");
 
 export default function openEditNoteModal(merged) {
   const obj = ModalActionCreatorsDefault;
-  obj.pushLazy(asyncRequire(15960, dependencyMap.paths), merged, undefined, { presentation: "modal" });
+  obj.pushLazy(asyncRequire(15999, dependencyMap.paths), merged, undefined, { presentation: "modal" });
 };

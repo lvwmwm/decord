@@ -1,9 +1,9 @@
-// Module ID: 1633
-// Function ID: 1634
+// Module ID: 1634
+// Function ID: 1635
 // Name: KeyboardTypes
 // Dependencies: [2]
 
-// Module 1633 (KeyboardTypes)
+// Module 1634 (KeyboardTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/keyboard/native/KeyboardTypes.tsx");

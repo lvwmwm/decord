@@ -1,8 +1,8 @@
-// Module ID: 13130
-// Function ID: 13131
+// Module ID: 13195
+// Function ID: 13196
 // Dependencies: [2]
 
-// Module 13130
+// Module 13195
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/EmojiDuckSweatExample-1x.png.js");

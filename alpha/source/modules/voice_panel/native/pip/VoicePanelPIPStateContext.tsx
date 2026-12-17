@@ -1,16 +1,16 @@
-// Module ID: 11779
-// Function ID: 11780
+// Module ID: 11789
+// Function ID: 11790
 // Name: VoicePanelPIPStateContext
-// Dependencies: [19, 7514, 2]
+// Dependencies: [19, 7529, 2]
 // Exports: usePIPState
 
-// Module 11779 (VoicePanelPIPStateContext)
+// Module 11789 (VoicePanelPIPStateContext)
 import react from "react" /* 19 */;
-import ReanimatedHelperTypes_mod from "ReanimatedHelperTypes" /* 7514 */;
+import ReanimatedHelperTypes_mod from "ReanimatedHelperTypes" /* 7529 */;
 import size_mod from "module_2" /* 2 */;
 
 let ReanimatedHelperTypes;
-let size = { id: "fileFinishedImporting", mode: "AnalyticEvents", width: false, height: null, containerHeight: "sku", showSecondaryPIP: null, scale: ReanimatedHelperTypes.createFakeSharedValue(1) };
+let size = { id: "fill", mode: "AnalyticEvents", width: false, height: null, containerHeight: "body-xs/medium", showSecondaryPIP: "text-default", scale: ReanimatedHelperTypes.createFakeSharedValue(1) };
 const createContext = react.createContext;
 ReanimatedHelperTypes = ReanimatedHelperTypes_mod;
 const context = createContext(size);

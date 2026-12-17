@@ -1,18 +1,18 @@
-// Module ID: 8880
-// Function ID: 8881
+// Module ID: 8890
+// Function ID: 8891
 // Name: WishlistActionCreators
-// Dependencies: [5, 7923, 1390, 2182, 7822, 8874, 1071, 1362, 1258, 572, 7826, 1288, 8879, 1245, 5984, 1259, 7933, 2]
+// Dependencies: [5, 7939, 1391, 2183, 7837, 8884, 1071, 1362, 1258, 572, 7841, 1288, 8889, 1245, 5999, 1259, 7949, 2]
 
-// Module 8880 (WishlistActionCreators)
+// Module 8890 (WishlistActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1362 */;
-import WishlistRecord2 from "WishlistRecord" /* 8874 */;
+import WishlistRecord2 from "WishlistRecord" /* 8884 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
-import UserProfileStore from "UserProfileStore" /* 7923 */;
-import UserStore from "UserStore" /* 1390 */;
-import BillingInfoStore from "BillingInfoStore" /* 2182 */;
-import WishlistRecommendationRecord from "WishlistRecommendationRecord" /* 7822 */;
+import UserProfileStore from "UserProfileStore" /* 7939 */;
+import UserStore from "UserStore" /* 1391 */;
+import BillingInfoStore from "BillingInfoStore" /* 2183 */;
+import WishlistRecommendationRecord from "WishlistRecommendationRecord" /* 7837 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -23,8 +23,8 @@ let c10;
 let closure_12;
 let tmp;
 let unpackModuleId;
-const StorefrontUtils = tmp(7826);
-const f96683 = (id) => id.id;
+const StorefrontUtils = tmp(7841);
+const f96878 = (id) => id.id;
 function extraWishlistParams() {
   const obj = {};
   if (null != BillingInfoStore.ipCountryCode) {
@@ -52,7 +52,7 @@ function maybeDispatchAdditionalActions(wishlist_items) {
   const storefront_pricing = wishlist_items.storefront_pricing;
   if (null != storefront_pricing) {
     const obj2 = { type: "SKUS_PRICING_FETCH_SUCCESS", priceId: obj3, data: tmpResult.transformStorefrontPricesServer(storefront_pricing) };
-    obj3 = { type: "skus", skuIds: found.map(f96683) };
+    obj3 = { type: "skus", skuIds: found.map(f96878) };
     const dispatch = tmp3(572).dispatch;
     DispatcherDefault;
     tmpResult = StorefrontUtils;
@@ -80,7 +80,7 @@ let obj = {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c4;
@@ -159,7 +159,7 @@ let obj = {
               c4 = 0;
             }
             c6 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp48) {
           closure_3 = tmp48;
@@ -191,7 +191,7 @@ let obj = {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -279,7 +279,7 @@ let obj = {
                 c3 = 0;
               }
               currentUser = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             }
             c3 = 0;
             if (null != sku_id) {
@@ -330,7 +330,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -408,7 +408,7 @@ let obj = {
             }
             c3 = 0;
             c5 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp22) {
           sku_ids = tmp22;
@@ -442,7 +442,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -526,7 +526,7 @@ let obj = {
             c3 = 0;
           }
           c6 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         } catch (tmp29) {
           closure_4 = tmp29;
           if (0 === c3) {
@@ -541,13 +541,14 @@ let obj = {
       }
     })();
   },
-  reorderWishlistItem(arg0, arg1, arg2) {
+  reorderWishlistItem(wishlistId, id, arg2) {
     let newWishlistData;
-    let closure_0 = arg0;
-    let closure_1 = arg1;
+    let closure_0 = wishlistId;
+    let closure_1 = id;
     ({ previousSkuId: dependencyMap, nextSkuId: _asyncToGenerator, newWishlistData: UserProfileStore, analyticsLocations: UserStore } = arg2);
     return (async function(arg0, value) {
       let aPIError;
+      let closure_1;
       let obj6;
       if (c5 === 2) {
         c5 = 3;
@@ -559,13 +560,12 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
         let sku_ids;
         try {
-          let wishlistId;
           let body;
           let tmp;
           c5 = 2;
@@ -640,7 +640,7 @@ let obj = {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp37) {
           sku_ids = tmp37;
@@ -679,7 +679,7 @@ let obj = {
         ({ storefront_pricing, skus: skus2 } = body);
         if (null != storefront_pricing) {
           const obj2 = { type: "SKUS_PRICING_FETCH_SUCCESS", priceId: obj3, data: obj4.transformStorefrontPricesServer(storefront_pricing) };
-          obj3 = { type: "skus", skuIds: skus2.map(f96683) };
+          obj3 = { type: "skus", skuIds: skus2.map(f96878) };
           const dispatch = tmp(closure_1_2[9]).dispatch;
           closure_1_1(closure_1_2[9]);
           obj4 = closure_1_0(closure_1_2[10]);
@@ -696,7 +696,7 @@ let obj = {
           let obj4 = { value, done: true };
           return obj4;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -756,7 +756,7 @@ let obj = {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp18) {
           closure_2 = tmp18;

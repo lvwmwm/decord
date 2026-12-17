@@ -1,27 +1,27 @@
-// Module ID: 17248
-// Function ID: 17249
+// Module ID: 17284
+// Function ID: 17285
 // Name: BountiesScrollRecapPage
-// Dependencies: [19, 17, 5311, 21, 575, 5310, 1382, 6027, 17249, 9029, 17250, 1635, 504, 17251, 5831, 1114, 8844, 5845, 2]
+// Dependencies: [19, 17, 5316, 21, 575, 5315, 1382, 6042, 17285, 9039, 17286, 1636, 504, 17287, 5846, 1114, 8854, 5860, 2]
 // Exports: BountiesScrollRecapPage
 
-// Module 17248 (BountiesScrollRecapPage)
+// Module 17284 (BountiesScrollRecapPage)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import components_Button_Button from "components/Button/Button" /* 5845 */;
-import FastImageDefault from "FastImage" /* 6027 */;
-import OrbsIcon from "OrbsIcon" /* 8844 */;
-import _modDef17249 from "module_17249" /* 17249 */;
-import _modDef17250 from "module_17250" /* 17250 */;
-import _modDef17251 from "module_17251" /* 17251 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import components_Button_Button from "components/Button/Button" /* 5860 */;
+import FastImageDefault from "FastImage" /* 6042 */;
+import OrbsIcon from "OrbsIcon" /* 8854 */;
+import _modDef17285 from "module_17285" /* 17285 */;
+import _modDef17286 from "module_17286" /* 17286 */;
+import _modDef17287 from "module_17287" /* 17287 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5311 */;
+import AccessibilityStore from "AccessibilityStore" /* 5316 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -29,7 +29,7 @@ let closure_4;
 let metroImportDefault;
 let metroRequire;
 let tmp;
-const common_Video = tmp(9029);
+const common_Video = tmp(9039);
 function BountiesRecapOrbsBackground(arg0) {
   let obj3;
   let obj4;
@@ -43,12 +43,12 @@ function BountiesRecapOrbsBackground(arg0) {
   if (obj.isAndroid()) {
     const obj2 = { style, needsOffscreenAlphaCompositing: true, renderToHardwareTextureAndroid: true, pointerEvents: "none", children: metroRequire(tmp8, obj3) };
     obj3 = { source: obj4, style: _false.absoluteFillObject, resizeMode: "contain", enableAnimation: !reducedMotion };
-    obj4 = { uri: _modDef17249 };
+    obj4 = { uri: _modDef17285 };
     tmp8 = FastImageDefault;
     tmp3Result = tmp3(React3, obj2);
   } else {
     const obj5 = { source: obj6, style, resizeMode: "contain", paused: reducedMotion, disableFocus: true, preventsDisplaySleepDuringVideoPlayback: false, importantForAccessibility: "no-hide-descendants" };
-    obj6 = { uri: _modDef17250 };
+    obj6 = { uri: _modDef17286 };
     const VideoComponent = common_Video.VideoComponent;
     tmp3Result = tmp3(VideoComponent, obj5);
   }
@@ -104,7 +104,7 @@ export function BountiesScrollRecapPage(orbAmount) {
   items1 = [tmp.root, style];
   const obj3 = { style: _false.absoluteFillObject, pointerEvents: "none", children: items2 };
   const obj4 = { source: obj5, style: _false.absoluteFillObject, resizeMode: "cover", paused: stateFromStores, disableFocus: true, preventsDisplaySleepDuringVideoPlayback: false, importantForAccessibility: "no-hide-descendants" };
-  obj5 = { uri: _modDef17251 };
+  obj5 = { uri: _modDef17287 };
   const VideoComponent = common_Video.VideoComponent;
   items2 = [metroRequire(VideoComponent, obj4), ];
   const obj6 = { style: tmp.orbsBackground, reducedMotion: stateFromStores };

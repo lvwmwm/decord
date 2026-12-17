@@ -1,27 +1,27 @@
-// Module ID: 8081
-// Function ID: 8082
+// Module ID: 8097
+// Function ID: 8098
 // Name: StageChannelActionCreators
-// Dependencies: [5, 5214, 5511, 1071, 8082, 38, 5690, 8083, 1288, 8087, 5920, 6153, 6705, 2124, 5247, 1083, 8089, 8075, 8110, 2]
+// Dependencies: [5, 5219, 5517, 1071, 8098, 38, 5706, 8099, 1288, 8103, 5936, 6168, 6720, 2125, 5252, 1083, 8105, 8091, 8118, 2]
 // Exports: editStage, endStage, inviteUserToStage, moveSelfToAudience, moveUserToAudience, removeUserFromChannel, setEveryoneRolePermissionAllowed, setUserSuppress, startStage, toggleRequestToSpeak
 
-// Module 8081 (StageChannelActionCreators)
+// Module 8097 (StageChannelActionCreators)
 import _modDef38 from "module_38" /* 38 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import Server from "Server" /* 2124 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5247 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5690 */;
-import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5920 */;
-import useStageSpeakingForCurrentUser from "useStageSpeakingForCurrentUser" /* 6153 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6705 */;
-import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 8075 */;
-import Constants2 from "Constants" /* 8082 */;
-import StageChannelUtils from "StageChannelUtils" /* 8083 */;
-import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8087 */;
-import StageInstanceActionCreators from "StageInstanceActionCreators" /* 8110 */;
+import Server from "Server" /* 2125 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5252 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5706 */;
+import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5936 */;
+import useStageSpeakingForCurrentUser from "useStageSpeakingForCurrentUser" /* 6168 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6720 */;
+import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 8091 */;
+import Constants2 from "Constants" /* 8098 */;
+import StageChannelUtils from "StageChannelUtils" /* 8099 */;
+import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8103 */;
+import StageInstanceActionCreators from "StageInstanceActionCreators" /* 8118 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
-import VoiceStateStore from "VoiceStateStore" /* 5511 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
+import VoiceStateStore from "VoiceStateStore" /* 5517 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -31,8 +31,8 @@ let c9;
 let metroImportAll;
 let metroImportDefault;
 let tmp2;
-const ChannelActionCreatorsDefault = tmp2(8089);
-const f95195 = (error) => {
+const ChannelActionCreatorsDefault = tmp2(8105);
+const f95399 = (error) => {
   if (error.code === constants.STAGE_CHANNEL_USER_NOT_ALLOWED_TO_SPEAK) {
     obj = SafetyToastsActionCreatorsDefault;
     obj.showFailedToast(constants2.GENERIC_ERROR);
@@ -105,7 +105,7 @@ let obj = function _startStage() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -133,7 +133,7 @@ let obj = function _startStage() {
                 return obj6;
               } else {
                 c7 = 3;
-                return { value: "IconComponent", done: "IconComponent" };
+                return { value: "JSON", done: null };
               }
             }
           } else if (arg0 === 1) {
@@ -172,7 +172,7 @@ obj = function _editStage() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -193,7 +193,7 @@ obj = function _editStage() {
             return obj5;
           } else {
             c3 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } else if (arg0 === 1) {
           c3 = 3;
@@ -231,7 +231,7 @@ obj = function _endStage() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -258,7 +258,7 @@ obj = function _endStage() {
             return { value, done: true };
           } else {
             c1 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp7) {
           c1 = 3;
@@ -346,7 +346,7 @@ export function setUserSuppress(channel, id, suppress) {
   obj = { suppress, channel_id: channel.id };
   obj3 = HTTPUtils;
   const patchResult = patch(request);
-  return patchResult.catch(f95195);
+  return patchResult.catch(f95399);
 }
 export function moveUserToAudience(user, voiceChannel) {
   let constants2;
@@ -366,7 +366,7 @@ export function moveUserToAudience(user, voiceChannel) {
       obj = { suppress: true, channel_id: voiceChannel.id };
       obj3 = HTTPUtils;
       const patchResult = patch(request);
-      patchResult.catch(f95195);
+      patchResult.catch(f95399);
       const HTTP2 = HTTPUtils.HTTP;
       const request1 = { url: React4.UPDATE_VOICE_STATE(guildId, user.id), body: obj2, rejectWithError: obj6.rejectWithMigratedError() };
       const patch2 = HTTP2.patch;

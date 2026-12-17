@@ -1,11 +1,11 @@
-// Module ID: 6796
-// Function ID: 6797
+// Module ID: 6811
+// Function ID: 6812
 // Name: MarkupParser
-// Dependencies: [6797, 2075, 2]
+// Dependencies: [6812, 2076, 2]
 
-// Module 6796 (MarkupParser)
-import _modDef2075 from "module_2075" /* 2075 */;
-import MarkupASTUtils from "MarkupASTUtils" /* 6797 */;
+// Module 6811 (MarkupParser)
+import _modDef2076 from "module_2076" /* 2076 */;
+import MarkupASTUtils from "MarkupASTUtils" /* 6812 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
@@ -45,7 +45,7 @@ function saferParse(fn, arg1, inline, arg3, arg4) {
 }
 let obj = {
   astParserFor(importDefaultResultResult) {
-    let obj = _modDef2075;
+    let obj = _modDef2076;
     let closure_0 = obj.parserFor(importDefaultResultResult);
     return (arg0, inline) => {
       let str = arg0;
@@ -77,11 +77,11 @@ let obj = {
   },
   reactParserFor(rules2) {
     let closure_1;
-    let obj = _modDef2075;
+    let obj = _modDef2076;
     let closure_0 = obj.parserFor(rules2);
-    let tmp = _modDef2075;
+    let tmp = _modDef2076;
     const reactFor = tmp.reactFor;
-    let obj2 = _modDef2075;
+    let obj2 = _modDef2076;
     importDefault = reactFor(obj2.ruleOutput(rules2, "react"));
     return () => {
       let str = arg0;

@@ -1,12 +1,12 @@
-// Module ID: 15202
-// Function ID: 15203
+// Module ID: 15243
+// Function ID: 15244
 // Name: refreshApplicationWidget
-// Dependencies: [5, 1071, 5429, 1288, 2]
+// Dependencies: [5, 1071, 5434, 1288, 2]
 // Exports: refreshApplicationWidget
 
-// Module 15202 (refreshApplicationWidget)
+// Module 15243 (refreshApplicationWidget)
 import Constants from "Constants" /* 1071 */;
-import utils_FunctionUtils from "utils/FunctionUtils" /* 5429 */;
+import utils_FunctionUtils from "utils/FunctionUtils" /* 5434 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -60,7 +60,7 @@ export function refreshApplicationWidget(play) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;

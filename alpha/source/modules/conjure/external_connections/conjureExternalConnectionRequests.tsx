@@ -1,140 +1,18 @@
-// Module ID: 19213
-// Function ID: 19214
+// Module ID: 19290
+// Function ID: 19291
 // Name: conjureExternalConnectionRequests
-// Dependencies: [5, 15290, 19214, 2]
-// Exports: fetchProjectMcpConnection, formatMcpConnectionExpiry, requestExternalAuthorizeUrl
+// Dependencies: [5, 15327, 19289, 2]
+// Exports: requestExternalAuthorizeUrl
 
-// Module 19213 (conjureExternalConnectionRequests)
-import conjureWorkerFetch from "conjureWorkerFetch" /* 15290 */;
+// Module 19290 (conjureExternalConnectionRequests)
+import conjureWorkerFetch from "conjureWorkerFetch" /* 15327 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
-let c5, closure_4, closure_5, expiresAtMs, externalAuthErrorCode;
+let closure_3, closure_4, closure_5, externalAuthErrorCode;
 
-let obj = function _fetchProjectMcpConnection() {
-  obj = _asyncToGenerator(async function(arg0, value) {
-    let closure_2;
-    let closure_0 = arg0;
-    let closure_1 = value;
-    if (c5 === 2) {
-      c5 = 3;
-      throw new TypeError("Generator functions may not be called on executing generators");
-    } else if (tmp3 === 3) {
-      if (arg0 === 1) {
-        throw value;
-      } else if (arg0 === 2) {
-        const obj2 = { value, done: true };
-        return obj2;
-      } else {
-        return { value: "IconComponent", done: "IconComponent" };
-      }
-    } else {
-      try {
-        let closure_3;
-        let flag;
-        let tmp;
-        c5 = 2;
-        if (0 === expiresAtMs) {
-          if (arg0 === 1) {
-            c5 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c5 = 3;
-            const obj3 = { value, done: true };
-            return obj3;
-          } else {
-            closure_3 = tmp4;
-            flag = undefined;
-            let obj4 = closure_1;
-            if (closure_1 === undefined) {
-              obj4 = {};
-            }
-            flag = obj4.regenerate ?? false;
-            tmp = undefined;
-            closure_3 = undefined;
-            expiresAtMs = 1;
-            c5 = 1;
-            return { value: "format", done: 1 };
-          }
-        } else if (1 === expiresAtMs) {
-          if (arg0 === 1) {
-            c5 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c5 = 3;
-            const obj5 = { value, done: true };
-            return obj5;
-          } else {
-            let obj6;
-            const fetchConjureWorker = closure_131_0(closure_131_1[1]).fetchConjureWorker;
-            const tmp21 = closure_131_0(closure_131_1[1]);
-            const tmp22 = closure_0;
-            if (flag) {
-              obj6 = { regenerate: "1" };
-            }
-            const obj7 = { method: "POST", query: obj6 };
-            expiresAtMs = 2;
-            c5 = 1;
-            const obj8 = { value: fetchConjureWorker(tmp22, "/agent/mcp-token", obj7), done: false };
-            return obj8;
-          }
-        } else if (2 === expiresAtMs) {
-          if (arg0 === 1) {
-            c5 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c5 = 3;
-            const obj9 = { value, done: true };
-            return obj9;
-          } else {
-            tmp = value;
-            if (tmp.ok) {
-              expiresAtMs = 3;
-              c5 = 1;
-              const obj10 = { value: tmp.json(), done: false };
-              return obj10;
-            } else {
-              const _Error = Error;
-              const _HermesInternal = HermesInternal;
-              const self = this;
-              const self2 = this;
-              const error = new Error("mcp token failed (" + tmp.status + ")");
-              throw error;
-            }
-          }
-        } else if (arg0 === 1) {
-          c5 = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          c5 = 3;
-          const obj11 = { value, done: true };
-          return obj11;
-        } else {
-          let sum;
-          closure_3 = value;
-          if (typeof closure_3.expires_in === "number") {
-            const _Date = Date;
-            sum = Date.now() + 1000 * closure_3.expires_in;
-          } else {
-            const _Date2 = Date;
-            sum = Date.parse(closure_3.expires_at);
-          }
-          expiresAtMs = sum;
-          obj = { url: closure_3.url, expiresAtMs };
-          c5 = 3;
-          const obj12 = { value: obj, done: true };
-          return obj12;
-        }
-      } catch (tmp25) {
-        c5 = 3;
-        throw tmp25;
-      }
-    }
-  });
-  return obj(...arguments);
-};
-obj = function _requestExternalAuthorizeUrl() {
-  obj = _asyncToGenerator(async (arg0, connection_type) => {
+let value = function _requestExternalAuthorizeUrl() {
+  const obj = _asyncToGenerator(async (arg0, connection_type) => {
     let closure_0 = arg0;
     let c7 = 0;
     let c8 = 0;
@@ -152,7 +30,7 @@ obj = function _requestExternalAuthorizeUrl() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -252,13 +130,13 @@ obj = function _requestExternalAuthorizeUrl() {
               c6 = 0;
               if (typeof url === "string") {
                 if (url.startsWith("https://")) {
-                  obj = { type: "url", url };
+                  value = { type: "url", url };
                   const obj16 = { type: "url", url };
                 }
                 c8 = 3;
-                return { value: obj, done: true };
+                return { value, done: true };
               }
-              obj = { type: "error", error: "unavailable" };
+              value = { type: "error", error: "unavailable" };
             }
             const obj18 = { type: "error", error: obj8.externalAuthErrorFor(closure_0.status, closure_2) };
             c8 = 3;
@@ -284,13 +162,6 @@ obj = function _requestExternalAuthorizeUrl() {
 };
 const result = size.fileFinishedImporting("modules/conjure/external_connections/conjureExternalConnectionRequests.tsx");
 
-export function formatMcpConnectionExpiry(connection) {
-  const date = new Date(connection.expiresAtMs);
-  return date.toLocaleTimeString(undefined, { hour: "numeric", minute: "2-digit" });
-}
-export function fetchProjectMcpConnection() {
-  return obj(...arguments);
-}
 export function requestExternalAuthorizeUrl() {
   return obj(...arguments);
 }

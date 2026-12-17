@@ -1,13 +1,13 @@
-// Module ID: 9364
-// Function ID: 9365
+// Module ID: 9374
+// Function ID: 9375
 // Name: useInterestedEventUsers
-// Dependencies: [19, 5941, 5167, 504, 2]
+// Dependencies: [19, 5957, 5172, 504, 2]
 // Exports: default
 
-// Module 9364 (useInterestedEventUsers)
+// Module 9374 (useInterestedEventUsers)
 import react from "react" /* 19 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5167 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5941 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5172 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5957 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,13 +1,13 @@
-// Module ID: 9886
-// Function ID: 9887
+// Module ID: 9896
+// Function ID: 9897
 // Name: NUFStore
-// Dependencies: [5174, 5252, 504, 572, 2]
+// Dependencies: [5179, 5257, 504, 572, 2]
 
-// Module 9886 (NUFStore)
+// Module 9896 (NUFStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildStore from "GuildStore" /* 5174 */;
-import RelationshipStore from "RelationshipStore" /* 5252 */;
+import GuildStore from "GuildStore" /* 5179 */;
+import RelationshipStore from "RelationshipStore" /* 5257 */;
 import size from "module_2" /* 2 */;
 
 function handleCacheOrSocketLoaded() {

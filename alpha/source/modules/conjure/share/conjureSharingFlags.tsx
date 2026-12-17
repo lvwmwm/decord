@@ -1,11 +1,11 @@
-// Module ID: 14006
-// Function ID: 14007
+// Module ID: 12582
+// Function ID: 12583
 // Name: conjureSharingFlags
-// Dependencies: [5490, 2]
+// Dependencies: [5496, 2]
 // Exports: conjureSharingFlags
 
-// Module 14006 (conjureSharingFlags)
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5490 */;
+// Module 12582 (conjureSharingFlags)
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5496 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/share/conjureSharingFlags.tsx");

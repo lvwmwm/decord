@@ -1,20 +1,20 @@
-// Module ID: 13960
-// Function ID: 13961
+// Module ID: 14027
+// Function ID: 14028
 // Name: FavoritesGuildAddChannelModal
-// Dependencies: [5, 32, 19, 17, 5518, 9106, 21, 5310, 575, 13961, 13962, 9107, 1258, 6021, 1114, 10881, 13959, 1501, 1382, 9167, 4031, 10700, 13963, 13973, 13975, 2]
+// Dependencies: [5, 32, 19, 17, 5524, 9116, 21, 5315, 575, 14028, 14029, 9117, 1258, 6036, 1114, 10892, 14026, 1502, 1382, 9177, 4034, 10710, 14030, 14040, 14042, 2]
 // Exports: default
 
-// Module 13960 (FavoritesGuildAddChannelModal)
+// Module 14027 (FavoritesGuildAddChannelModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import FavoritesConstants from "FavoritesConstants" /* 5518 */;
-import UserRowConstants from "UserRowConstants" /* 9106 */;
+import FavoritesConstants from "FavoritesConstants" /* 5524 */;
+import UserRowConstants from "UserRowConstants" /* 9116 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let c3, c4, dependencyMap;
@@ -46,8 +46,8 @@ export default function FavoritesGuildAddChannelModal(parentId) {
   const source = parentId.source;
   const tmp = closure_11();
   const tmp3 = dependencyMap;
-  const tmp4 = first(13961)();
-  first(13962)(source);
+  const tmp4 = first(14028)();
+  first(14029)(source);
   const tmp2 = first;
   [first, dependencyMap] = react.useState([]);
   const callback = react.useCallback((arg0) => {
@@ -65,7 +65,7 @@ export default function FavoritesGuildAddChannelModal(parentId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -116,7 +116,7 @@ export default function FavoritesGuildAddChannelModal(parentId) {
             presentError(intl.string(_null(c2[14]).t.R0RpRX));
           }
           c4 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp32) {
         c4 = 3;
@@ -124,7 +124,7 @@ export default function FavoritesGuildAddChannelModal(parentId) {
       }
     }
   }), items);
-  height = first(1501)({ ignoreKeyboard: true }).height;
+  height = first(1502)({ ignoreKeyboard: true }).height;
   const items1 = [height];
   let obj = {
     style: react.useMemo(() => {
@@ -134,22 +134,22 @@ export default function FavoritesGuildAddChannelModal(parentId) {
     }, items1),
     children: items2
   };
-  let obj2 = { title: intl.string(first(4031).Rp35U1), onClose: parentId(13959).closeFavoritesGuildAddChannelModal };
-  const tmp12 = first(9167);
+  let obj2 = { title: intl.string(first(4034).Rp35U1), onClose: parentId(14026).closeFavoritesGuildAddChannelModal };
+  const tmp12 = first(9177);
   intl = parentId(1114).intl;
   items2 = [closure_9(tmp12, obj2), ];
   let obj3 = { style: tmp.container, children: items3 };
-  items3 = [closure_9(first(10700), { absolute: true }), , ];
+  items3 = [closure_9(first(10710), { absolute: true }), , ];
   let obj4 = { rowMode: UserRowModes.TOGGLE, initialSelectedDestinations: [], onSelectedDestinationChange: callback, channelFilter: tmp4, insetEnd: num, disableGradient: true, disableStickySections: true, disableSelection: first.length >= closure_7 };
   num = 0;
-  const tmp14 = first(13963);
+  const tmp14 = first(14030);
   if (first.length > 0) {
     num = tmp2(575).space.PX_80;
   }
   items3[1] = closure_9(tmp14, obj4);
   let obj5 = { isVisible: length > 0, floatingBackgroundColor: tmp.container.backgroundColor, text: tmp13Result.getFavoritesAddButtonLabel(first.length), onPress: callback1 };
-  const ModalFloatingAction = tmp13(13973).ModalFloatingAction;
-  tmp13Result = parentId(13975);
+  const ModalFloatingAction = tmp13(14040).ModalFloatingAction;
+  tmp13Result = parentId(14042);
   items3[2] = closure_9(ModalFloatingAction, obj5);
   items2[1] = closure_10(View, obj3);
   return closure_10(View, obj);

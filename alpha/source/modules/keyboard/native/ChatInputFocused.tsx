@@ -1,10 +1,10 @@
-// Module ID: 1634
-// Function ID: 1635
+// Module ID: 1635
+// Function ID: 1636
 // Name: ChatInputFocused
 // Dependencies: [2]
 // Exports: getIsAnyChatInputFocused, setIsAnyChatInputFocused
 
-// Module 1634 (ChatInputFocused)
+// Module 1635 (ChatInputFocused)
 import size from "module_2" /* 2 */;
 
 let c0 = false;

@@ -1,16 +1,16 @@
-// Module ID: 18556
-// Function ID: 18557
+// Module ID: 18595
+// Function ID: 18596
 // Name: FavoritesGuildHeaderActions
-// Dependencies: [19, 21, 8178, 13337, 18557, 1114, 4031, 2]
+// Dependencies: [19, 21, 8186, 13403, 18596, 1114, 4034, 2]
 // Exports: FavoritesGuildHeaderActionButton
 
-// Module 18556 (FavoritesGuildHeaderActions)
+// Module 18595 (FavoritesGuildHeaderActions)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
-import _modDef4031 from "module_4031" /* 4031 */;
-import IconButton2 from "IconButton" /* 8178 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13337 */;
-import FavoritesGuildAddActionSheet from "FavoritesGuildAddActionSheet" /* 18557 */;
+import _modDef4034 from "module_4034" /* 4034 */;
+import IconButton2 from "IconButton" /* 8186 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13403 */;
+import FavoritesGuildAddActionSheet from "FavoritesGuildAddActionSheet" /* 18596 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -20,5 +20,5 @@ const result = size.fileFinishedImporting("modules/favorites/native/FavoritesGui
 export function FavoritesGuildHeaderActionButton() {
   const IconButton = IconButton2.IconButton;
   const intl = intl2.intl;
-  return <IconButton variant="secondary" size="sm" icon={AssetRegistryDefault} onPress={FavoritesGuildAddActionSheet.openFavoritesGuildAddActionSheet} accessibilityLabel={intl.string(_modDef4031.G9fGlP)} maxFontSizeMultiplier={1} />;
+  return <IconButton variant="secondary" size="sm" icon={AssetRegistryDefault} onPress={FavoritesGuildAddActionSheet.openFavoritesGuildAddActionSheet} accessibilityLabel={intl.string(_modDef4034.G9fGlP)} maxFontSizeMultiplier={1} />;
 }

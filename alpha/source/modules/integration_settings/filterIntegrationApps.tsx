@@ -1,11 +1,11 @@
-// Module ID: 20800
-// Function ID: 20801
+// Module ID: 20829
+// Function ID: 20830
 // Name: fuzzysearch
-// Dependencies: [6702, 2]
+// Dependencies: [6717, 2]
 // Exports: default
 
-// Module 20800 (fuzzysearch)
-import fuzzysearchDefault from "fuzzysearch" /* 6702 */;
+// Module 20829 (fuzzysearch)
+import fuzzysearchDefault from "fuzzysearch" /* 6717 */;
 import size from "module_2" /* 2 */;
 
 let application;

@@ -1,15 +1,15 @@
-// Module ID: 16564
-// Function ID: 16565
+// Module ID: 16603
+// Function ID: 16604
 // Name: activities
-// Dependencies: [5, 5989, 1071, 16502, 16501, 14449, 2158, 7861, 7855, 5508, 5507, 7915, 2]
+// Dependencies: [5, 6004, 1071, 16541, 16540, 14484, 2159, 7876, 7870, 5514, 5513, 7930, 2]
 
-// Module 16564 (activities)
-import Constants2 from "Constants" /* 5989 */;
-import RPCHelpers from "RPCHelpers" /* 14449 */;
-import activityInstanceConnectedParticipants from "activityInstanceConnectedParticipants" /* 16501 */;
+// Module 16603 (activities)
+import Constants2 from "Constants" /* 6004 */;
+import RPCHelpers from "RPCHelpers" /* 14484 */;
+import activityInstanceConnectedParticipants from "activityInstanceConnectedParticipants" /* 16540 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
-import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16502 */;
+import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16541 */;
 import size from "module_2" /* 2 */;
 
 let c5, closure_2, constants;
@@ -52,7 +52,7 @@ let obj3 = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;

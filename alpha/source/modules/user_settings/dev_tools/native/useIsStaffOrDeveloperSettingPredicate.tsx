@@ -1,12 +1,12 @@
-// Module ID: 17008
-// Function ID: 17009
+// Module ID: 17044
+// Function ID: 17045
 // Name: useIsStaffOrDeveloperSettingPredicate
-// Dependencies: [9822, 504, 2]
+// Dependencies: [9832, 504, 2]
 // Exports: useStaffOrDeveloperSettingPredicate
 
-// Module 17008 (useIsStaffOrDeveloperSettingPredicate)
+// Module 17044 (useIsStaffOrDeveloperSettingPredicate)
 import get_initialized from "get initialized" /* 504 */;
-import DeveloperExperimentStore from "DeveloperExperimentStore" /* 9822 */;
+import DeveloperExperimentStore from "DeveloperExperimentStore" /* 9832 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_settings/dev_tools/native/useIsStaffOrDeveloperSettingPredicate.tsx");

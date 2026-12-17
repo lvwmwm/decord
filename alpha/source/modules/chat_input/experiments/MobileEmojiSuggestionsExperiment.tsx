@@ -1,11 +1,11 @@
-// Module ID: 13120
-// Function ID: 13121
+// Module ID: 13185
+// Function ID: 13186
 // Name: MobileEmojiSuggestionsExperiment
-// Dependencies: [1454, 2]
+// Dependencies: [1455, 2]
 // Exports: trackMobileEmojiSuggestionsExposure, useMobileEmojiSuggestionsConfig
 
-// Module 13120 (MobileEmojiSuggestionsExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 13185 (MobileEmojiSuggestionsExperiment)
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 let obj = { name: "2026-07-mobile-emoji-suggestions", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true, style: "large", searchDebounceMs: 500 }, 2: { enabled: true, style: "small" }, 3: { enabled: true, style: "button" } } };

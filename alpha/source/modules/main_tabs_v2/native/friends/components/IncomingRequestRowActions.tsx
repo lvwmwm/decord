@@ -1,15 +1,15 @@
-// Module ID: 19879
-// Function ID: 19880
+// Module ID: 19910
+// Function ID: 19911
 // Name: IncomingRequestRowActions
-// Dependencies: [19, 17, 21, 5310, 1660, 5857, 18450, 5830, 8178, 17101, 15027, 5845, 1114, 1382, 5831, 2]
+// Dependencies: [19, 17, 21, 5315, 1661, 5872, 18489, 5845, 8186, 17137, 15068, 5860, 1114, 2]
 // Exports: IncomingRequestRowActions
 
-// Module 19879 (IncomingRequestRowActions)
+// Module 19910 (IncomingRequestRowActions)
 import react_native from "react-native" /* 17 */;
-import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18450 */;
+import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18489 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -60,7 +60,6 @@ export function IncomingRequestRowActions(user) {
   let tmp34;
   let tmp36;
   let tmp37;
-  let tmp44Result;
   let tmp9;
   user = user.user;
   const applicationId = user.applicationId;
@@ -188,7 +187,7 @@ export function IncomingRequestRowActions(user) {
   c0 = undefined;
   c1 = undefined;
   [tmp22, tmp23, tmp24] = items4;
-  const tmp2Result5 = tmp2(tmp3[4]);
+  const tmp2Result4 = tmp2(tmp3[4]);
   class IncomingRequestRowActionsTsx3 {
     constructor() {
       let items;
@@ -204,7 +203,7 @@ export function IncomingRequestRowActions(user) {
   IncomingRequestRowActionsTsx3.__closure = items5;
   IncomingRequestRowActionsTsx3.__workletHash = 11012038099485;
   IncomingRequestRowActionsTsx3.__initData = tmp22;
-  const animatedStyle1 = tmp2Result5.useAnimatedStyle(IncomingRequestRowActionsTsx3);
+  const animatedStyle1 = tmp2Result4.useAnimatedStyle(IncomingRequestRowActionsTsx3);
   const items6 = [closure_11, , , , , , , ];
   const useAnimatedStyle3 = tmp2(tmp3[4]).useAnimatedStyle;
   tmp2(tmp3[4]);
@@ -252,7 +251,7 @@ export function IncomingRequestRowActions(user) {
   const items8 = [closure_12, pressed];
   c0 = undefined;
   [tmp36, tmp37] = items8;
-  const tmp2Result7 = tmp2(tmp3[4]);
+  const tmp2Result6 = tmp2(tmp3[4]);
   class IncomingRequestRowActionsTsx5 {
     constructor() {
       const value = _undefined.get();
@@ -263,7 +262,7 @@ export function IncomingRequestRowActions(user) {
   IncomingRequestRowActionsTsx5.__closure = items9;
   IncomingRequestRowActionsTsx5.__workletHash = 13146349595849;
   IncomingRequestRowActionsTsx5.__initData = tmp36;
-  const animatedProps = tmp2Result7.useAnimatedProps(IncomingRequestRowActionsTsx5);
+  const animatedProps = tmp2Result6.useAnimatedProps(IncomingRequestRowActionsTsx5);
   const items10 = [applicationId, onAcceptIncomingRequest, pressed, user];
   const items11 = [applicationId, onDeclineIncomingRequest, user];
   const callback = onAcceptIncomingRequest.useCallback(() => {
@@ -334,14 +333,8 @@ export function IncomingRequestRowActions(user) {
       const result = sharedValue2.set(nativeEvent.nativeEvent.layout.width);
       const result1 = sharedValue3.set(nativeEvent.nativeEvent.layout.height);
     },
-    children: tmp44Result
+    children: sharedValue(tmp2(tmp3[11]).Button.TextIcon, { glyph: "\u{1F44B}" })
   };
-  const tmp2Result8 = tmp2(tmp3[13]);
-  if (tmp2Result8.isIOS()) {
-    tmp44Result = tmp44(tmp2(tmp3[11]).Button.TextIcon, { glyph: "\u{1F44B}" });
-  } else {
-    tmp44Result = tmp44(tmp2(tmp3[14]).Text, { maxFontSizeMultiplier: 2, variant: "body-sm/normal", children: "\u{1F44B}" });
-  }
   items14[1] = sharedValue(View2, obj10);
   return tmp42(tmp43, obj5);
 }

@@ -1,16 +1,16 @@
-// Module ID: 18807
-// Function ID: 18808
+// Module ID: 18847
+// Function ID: 18848
 // Name: useHomeDrawerGuildTyping
-// Dependencies: [5244, 5165, 5162, 12616, 558, 18804, 18805, 504, 11, 2]
+// Dependencies: [5249, 5170, 5167, 12682, 558, 18844, 18845, 504, 11, 2]
 // Exports: useHomeDrawerGuildTyping
 
-// Module 18807 (useHomeDrawerGuildTyping)
+// Module 18847 (useHomeDrawerGuildTyping)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import shallowEqual from "shallowEqual" /* 558 */;
-import ChannelRecord from "ChannelRecord" /* 5165 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5244 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import TypingStore from "TypingStore" /* 12616 */;
+import ChannelRecord from "ChannelRecord" /* 5170 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5249 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import TypingStore from "TypingStore" /* 12682 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -25,7 +25,7 @@ function areHomeDrawerGuildTypingStatesEqual(typingChannelId, typingChannelId2) 
   return result;
 }
 const isThread = ChannelRecord.isThread;
-let closure_7 = { typingChannelId: "t", typingChannelName: "format", typingUserIds: [] };
+let closure_7 = { typingChannelId: "t", typingChannelName: "formatToPlainString", typingUserIds: [] };
 let result = size.fileFinishedImporting("modules/home_drawer/native/useHomeDrawerGuildTyping.tsx");
 
 export function useHomeDrawerGuildTyping(id) {

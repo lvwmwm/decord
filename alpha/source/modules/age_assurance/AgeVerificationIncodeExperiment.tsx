@@ -1,11 +1,11 @@
-// Module ID: 8140
-// Function ID: 8141
+// Module ID: 8148
+// Function ID: 8149
 // Name: AgeVerificationIncodeExperiment
-// Dependencies: [1454, 2]
+// Dependencies: [1455, 2]
 // Exports: isAgeVerificationIncodeEnabled, useIsAgeVerificationIncodeEnabled
 
-// Module 8140 (AgeVerificationIncodeExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 8148 (AgeVerificationIncodeExperiment)
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

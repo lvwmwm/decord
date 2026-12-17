@@ -1,10 +1,10 @@
-// Module ID: 6780
-// Function ID: 6781
+// Module ID: 6795
+// Function ID: 6796
 // Name: useRefValue
 // Dependencies: [2]
 // Exports: default
 
-// Module 6780 (useRefValue)
+// Module 6795 (useRefValue)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("hooks/useRefValue.tsx");

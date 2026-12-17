@@ -1,14 +1,14 @@
-// Module ID: 11297
-// Function ID: 11298
+// Module ID: 11307
+// Function ID: 11308
 // Name: GifIcon
-// Dependencies: [19, 21, 575, 6026, 8731, 2]
+// Dependencies: [19, 21, 575, 6041, 8741, 2]
 // Exports: GifIcon
 
-// Module 11297 (GifIcon)
+// Module 11307 (GifIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6026 */;
-import AssetRegistry from "AssetRegistry" /* 8731 */;
+import BaseIconImage2 from "BaseIconImage" /* 6041 */;
+import AssetRegistry from "AssetRegistry" /* 8741 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,12 +1,12 @@
-// Module ID: 9454
-// Function ID: 9455
+// Module ID: 9464
+// Function ID: 9465
 // Name: hasFlag
-// Dependencies: [1071, 1408, 2]
+// Dependencies: [1071, 1409, 2]
 // Exports: default
 
-// Module 9454 (hasFlag)
+// Module 9464 (hasFlag)
 import Constants from "Constants" /* 1071 */;
-import FlagUtils from "FlagUtils" /* 1408 */;
+import FlagUtils from "FlagUtils" /* 1409 */;
 import size from "module_2" /* 2 */;
 
 const ActivityFlags = Constants.ActivityFlags;

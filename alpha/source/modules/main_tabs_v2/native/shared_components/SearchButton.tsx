@@ -1,18 +1,18 @@
-// Module ID: 13458
-// Function ID: 13459
+// Module ID: 13524
+// Function ID: 13525
 // Name: SearchButton
-// Dependencies: [19, 17, 21, 5310, 575, 7492, 5831, 1114, 2]
+// Dependencies: [19, 17, 21, 5315, 575, 7507, 5846, 1114, 2]
 // Exports: SearchButtonContent
 
-// Module 13458 (SearchButton)
+// Module 13524 (SearchButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import MagnifyingGlassIcon from "MagnifyingGlassIcon" /* 7492 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import MagnifyingGlassIcon from "MagnifyingGlassIcon" /* 7507 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let c3;

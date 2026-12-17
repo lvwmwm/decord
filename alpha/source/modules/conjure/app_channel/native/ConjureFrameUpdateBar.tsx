@@ -1,23 +1,23 @@
-// Module ID: 19703
-// Function ID: 19704
+// Module ID: 19734
+// Function ID: 19735
 // Name: ConjureFrameUpdateBar
-// Dependencies: [19, 17, 5500, 19699, 21, 5310, 575, 6936, 5831, 1114, 4451, 14015, 14816, 2]
+// Dependencies: [19, 17, 5506, 19730, 21, 5315, 575, 6951, 5846, 1114, 4454, 12591, 14855, 2]
 // Exports: default
 
-// Module 19703 (ConjureFrameUpdateBar)
+// Module 19734 (ConjureFrameUpdateBar)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
-import _modDef4451 from "module_4451" /* 4451 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import Pressables from "Pressables" /* 6936 */;
-import RefreshIcon2 from "RefreshIcon" /* 14015 */;
-import restartFrames from "restartFrames" /* 14816 */;
-import ConjureFrameUpdateStore from "ConjureFrameUpdateStore" /* 19699 */;
+import _modDef4454 from "module_4454" /* 4454 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import Pressables from "Pressables" /* 6951 */;
+import RefreshIcon2 from "RefreshIcon" /* 12591 */;
+import restartFrames from "restartFrames" /* 14855 */;
+import ConjureFrameUpdateStore from "ConjureFrameUpdateStore" /* 19730 */;
 import react from "react" /* 19 */;
-import FramesStore from "FramesStore" /* 5500 */;
+import FramesStore from "FramesStore" /* 5506 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -32,11 +32,11 @@ class ConjureFrameUpdateBarContent {
     const tmp = closure_9();
     const obj = { accessibilityRole: "button", style: tmp.bar, onPress: onReload, children: items };
     const PressableOpacity = Pressables.PressableOpacity;
-    const obj2 = { variant: "body-sm/semibold", color: "text-overlay-light", style: tmp.text, children: intl.string(_modDef4451["93nLLM"]) };
+    const obj2 = { variant: "body-sm/semibold", color: "text-overlay-light", style: tmp.text, children: intl.string(_modDef4454["93nLLM"]) };
     const Text = Text_Text.Text;
     intl = intl3.intl;
     items = [metroImportDefault(Text, obj2), , ];
-    const obj3 = { variant: "body-sm/semibold", color: "text-overlay-light", children: intl2.string(_modDef4451["9091U0"]) };
+    const obj3 = { variant: "body-sm/semibold", color: "text-overlay-light", children: intl2.string(_modDef4454["9091U0"]) };
     const Text2 = Text_Text.Text;
     intl2 = intl3.intl;
     items[1] = metroImportDefault(Text2, obj3);

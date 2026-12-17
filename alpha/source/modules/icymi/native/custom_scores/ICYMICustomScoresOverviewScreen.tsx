@@ -1,18 +1,18 @@
-// Module ID: 19049
-// Function ID: 19050
+// Module ID: 19087
+// Function ID: 19088
 // Name: ICYMICustomScoresOverviewScreen
-// Dependencies: [19, 17, 5174, 6167, 9062, 21, 5310, 575, 504, 1635, 7018, 6927, 6778, 9073, 1114, 2]
+// Dependencies: [19, 17, 5179, 6182, 9072, 21, 5315, 575, 504, 1636, 7033, 6942, 6793, 9083, 1114, 2]
 // Exports: default
 
-// Module 19049 (ICYMICustomScoresOverviewScreen)
+// Module 19087 (ICYMICustomScoresOverviewScreen)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import react_mod from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5174 */;
-import SortedGuildStore from "SortedGuildStore" /* 6167 */;
-import ICYMIStore from "ICYMIStore" /* 9062 */;
-import createStyles from "createStyles" /* 5310 */;
+import GuildStore from "GuildStore" /* 5179 */;
+import SortedGuildStore from "SortedGuildStore" /* 6182 */;
+import ICYMIStore from "ICYMIStore" /* 9072 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

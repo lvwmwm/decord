@@ -1,13 +1,13 @@
-// Module ID: 10734
-// Function ID: 10735
+// Module ID: 10744
+// Function ID: 10745
 // Name: useNameplate
-// Dependencies: [19, 5223, 504, 2116, 2]
+// Dependencies: [19, 5228, 504, 2117, 2]
 // Exports: useNameplate
 
-// Module 10734 (useNameplate)
-import utils from "utils" /* 2116 */;
+// Module 10744 (useNameplate)
+import utils from "utils" /* 2117 */;
 import react from "react" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5223 */;
+import GuildMemberStore from "GuildMemberStore" /* 5228 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/collectibles/nameplates/hooks/useNameplate.tsx");

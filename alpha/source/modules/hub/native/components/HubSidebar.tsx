@@ -1,23 +1,23 @@
-// Module ID: 18613
-// Function ID: 18614
+// Module ID: 18652
+// Function ID: 18653
 // Name: HubSidebar
-// Dependencies: [19, 17, 5241, 5214, 1071, 5868, 21, 5310, 575, 13467, 1189, 504, 18614, 18615, 17889, 1114, 5871, 13920, 13427, 6030, 10807, 2]
+// Dependencies: [19, 17, 5246, 5219, 1071, 5883, 21, 5315, 575, 13533, 1189, 504, 18653, 18654, 17925, 1114, 5886, 13986, 13493, 6045, 10817, 2]
 // Exports: default
 
-// Module 18613 (HubSidebar)
+// Module 18652 (HubSidebar)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5868 */;
-import transitionToChannel from "transitionToChannel" /* 5871 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10807 */;
-import GuildDirectoryAddModalActionCreatorsDefault from "GuildDirectoryAddModalActionCreators" /* 13427 */;
-import BaseChannelItem from "BaseChannelItem" /* 13467 */;
+import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5883 */;
+import transitionToChannel from "transitionToChannel" /* 5886 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10817 */;
+import GuildDirectoryAddModalActionCreatorsDefault from "GuildDirectoryAddModalActionCreators" /* 13493 */;
+import BaseChannelItem from "BaseChannelItem" /* 13533 */;
 import react from "react" /* 19 */;
-import GuildChannelStore from "GuildChannelStore" /* 5241 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
+import GuildChannelStore from "GuildChannelStore" /* 5246 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 const BaseChannelItemDefault = BaseChannelItem;
@@ -46,7 +46,7 @@ function HubItem(arg0) {
     DEFAULT = ChannelModes.DEFAULT;
     tmp5 = tmp2;
   }
-  const obj = { style: tmp.container, accessibilityLabel: label, accessibilityRole: "menuitem", onPress: handleItemClick, disableHighlightOnPress: true, mode: DEFAULT, name: metroImportDefault(tmp5(13467).BaseChannelName, { name: label, mode: DEFAULT }), icon: metroImportDefault(tmp5(13467).BaseChannelIcon, { mode: DEFAULT, IconComponent }), channelInfo: tmp6Result };
+  const obj = { style: tmp.container, accessibilityLabel: label, accessibilityRole: "menuitem", onPress: handleItemClick, disableHighlightOnPress: true, mode: DEFAULT, name: metroImportDefault(tmp5(13533).BaseChannelName, { name: label, mode: DEFAULT }), icon: metroImportDefault(tmp5(13533).BaseChannelIcon, { mode: DEFAULT, IconComponent }), channelInfo: tmp6Result };
   tmp6Result = null;
   const tmp7 = BaseChannelItemDefault;
   if (null != unreadCount) {
@@ -89,7 +89,7 @@ export default function HubSidebar(guild) {
     const tmp2 = null != stateFromStores && SelectedChannelStore.getChannelId() === tmp.id;
     return tmp2;
   });
-  guild(18614);
+  guild(18653);
   let tmp9Result = null;
   if (null != stateFromStores) {
     let row = null;
@@ -100,10 +100,10 @@ export default function HubSidebar(guild) {
     }
     const obj4 = { style: row, children: items4 };
     const obj5 = { guild };
-    items4 = [closure_7(stateFromStores(18615), obj5), , , ];
+    items4 = [closure_7(stateFromStores(18654), obj5), , , ];
     const obj6 = {
       active: stateFromStores1,
-      IconComponent: tmp(17889).CompassIcon,
+      IconComponent: tmp(17925).CompassIcon,
       label: intl.string(tmp(1114).t.K50GHd),
       handleItemClick() {
           const obj = transitionToChannel;
@@ -114,7 +114,7 @@ export default function HubSidebar(guild) {
     intl = tmp(1114).intl;
     items4[1] = closure_7(HubItem, obj6);
     const obj7 = {
-      IconComponent: tmp(13920).PlusMediumIcon,
+      IconComponent: tmp(13986).PlusMediumIcon,
       label: intl2.string(tmp(1114).t.emRpdS),
       handleItemClick() {
           const obj = GuildDirectoryAddModalActionCreatorsDefault;
@@ -125,7 +125,7 @@ export default function HubSidebar(guild) {
     intl2 = tmp(1114).intl;
     items4[2] = closure_7(HubItem, obj7);
     const obj8 = {
-      IconComponent: tmp(6030).UserPlusIcon,
+      IconComponent: tmp(6045).UserPlusIcon,
       label: intl3.string(tmp(1114).t.MJQOuJ),
       handleItemClick() {
           const obj = instant_invite_InstantInviteUtils;

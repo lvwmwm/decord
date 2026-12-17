@@ -1,20 +1,20 @@
-// Module ID: 14373
-// Function ID: 14374
+// Module ID: 14408
+// Function ID: 14409
 // Name: VideoEmptyState
-// Dependencies: [19, 17, 5162, 1071, 21, 5310, 575, 14374, 1189, 1114, 5717, 504, 5840, 12156, 5892, 5831, 5845, 2]
+// Dependencies: [19, 17, 5167, 1071, 21, 5315, 575, 14409, 1189, 1114, 5732, 504, 5855, 12167, 5908, 5846, 5860, 2]
 // Exports: default
 
-// Module 14373 (VideoEmptyState)
+// Module 14408 (VideoEmptyState)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import useMountEffectDefault from "useMountEffect" /* 5840 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5892 */;
-import StreamActionCreators from "StreamActionCreators" /* 12156 */;
+import useMountEffectDefault from "useMountEffect" /* 5855 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5908 */;
+import StreamActionCreators from "StreamActionCreators" /* 12167 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
@@ -68,7 +68,7 @@ export default function VideoEmptyState(style) {
     const tmp8 = closure_7;
     const tmp9 = closure_6;
     if (!removeSplashImage) {
-      let obj2 = { style: tmp2.placeholderImage, children: closure_5(stream(14374).CouchSpotIllustration, { accessible: false, width: "100%", height: "100%" }) };
+      let obj2 = { style: tmp2.placeholderImage, children: closure_5(stream(14409).CouchSpotIllustration, { accessible: false, width: "100%", height: "100%" }) };
       tmp10 = closure_5(View, obj2);
     }
     const obj3 = { children: items };
@@ -87,13 +87,13 @@ export default function VideoEmptyState(style) {
     tmp8Result = null;
   }
   if (null != avError) {
-    const obj6 = stream(5717);
+    const obj6 = stream(5732);
     errorCode = obj6.getErrorInfo(avError).errorCode;
   } else {
     errorCode = null;
     if (type === obj.STREAM_FAILED) {
-      const obj5 = stream(5717);
-      errorCode = obj5.getErrorInfo(stream(5717).AVError.STREAM_FAILED_TO_START).errorCode;
+      const obj5 = stream(5732);
+      errorCode = obj5.getErrorInfo(stream(5732).AVError.STREAM_FAILED_TO_START).errorCode;
     }
   }
   const items1 = [ChannelStore];
@@ -121,7 +121,7 @@ export default function VideoEmptyState(style) {
   const tmp26 = closure_7;
   if (tmp29) {
     const obj9 = { variant: "body-sm/semibold", color: "text-muted", selectable: true, children: intl3.formatToPlainString(stream(1114).t.ejOT95, obj10) };
-    const Text = tmp23(5831).Text;
+    const Text = tmp23(5846).Text;
     intl3 = tmp23(1114).intl;
     obj10 = { errorCode };
     tmp29 = closure_5(Text, obj9);
@@ -143,7 +143,7 @@ export default function VideoEmptyState(style) {
           stopStream(obj.encodeStreamKey(stream));
         }
     };
-    Button = tmp23(5845).Button;
+    Button = tmp23(5860).Button;
     intl4 = tmp23(1114).intl;
     tmp31 = closure_5(tmp27, obj11);
   }

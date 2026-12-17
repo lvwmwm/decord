@@ -1,17 +1,17 @@
-// Module ID: 14656
-// Function ID: 14657
+// Module ID: 14691
+// Function ID: 14692
 // Name: StageGridRow
-// Dependencies: [19, 17, 21, 5310, 14649, 6154, 10045, 14657, 14648, 2]
+// Dependencies: [19, 17, 21, 5315, 14684, 6169, 10055, 14692, 14683, 2]
 
-// Module 14656 (StageGridRow)
+// Module 14691 (StageGridRow)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import StageChannelParticipants from "StageChannelParticipants" /* 6154 */;
-import useIsScreenLandscape from "useIsScreenLandscape" /* 10045 */;
-import SpeakerTileDefault from "SpeakerTile" /* 14648 */;
-import MediaTileDefault from "MediaTile" /* 14657 */;
+import StageChannelParticipants from "StageChannelParticipants" /* 6169 */;
+import useIsScreenLandscape from "useIsScreenLandscape" /* 10055 */;
+import SpeakerTileDefault from "SpeakerTile" /* 14683 */;
+import MediaTileDefault from "MediaTile" /* 14692 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let type;
@@ -33,11 +33,11 @@ const memoResult = react.memo(function StageGridRow(row) {
     num = participants.length;
   }
   if (1 === num) {
-    THIRD = tmp2(14649).StageTileSize.FULL;
+    THIRD = tmp2(14684).StageTileSize.FULL;
   } else if (2 === num) {
-    THIRD = tmp2(14649).StageTileSize.HALF;
+    THIRD = tmp2(14684).StageTileSize.HALF;
   } else {
-    THIRD = tmp2(14649).StageTileSize.THIRD;
+    THIRD = tmp2(14684).StageTileSize.THIRD;
   }
   const items = [tmp.container, ];
   const tmp5 = View;

@@ -1,16 +1,16 @@
-// Module ID: 15309
-// Function ID: 15310
+// Module ID: 15346
+// Function ID: 15347
 // Name: GuildSubscriptions
-// Dependencies: [1071, 5182, 15310, 12298, 15311, 5157, 12, 2]
+// Dependencies: [1071, 5187, 15347, 12309, 15348, 5162, 12, 2]
 
-// Module 15309 (GuildSubscriptions)
+// Module 15346 (GuildSubscriptions)
 import _modDef12 from "module_12" /* 12 */;
 import Constants from "Constants" /* 1071 */;
-import Timers from "Timers" /* 5157 */;
-import PseudoGuildLookup from "PseudoGuildLookup" /* 5182 */;
-import GuildChannelSubscriptions from "GuildChannelSubscriptions" /* 12298 */;
-import GuildMemberSubscriptionsDefault from "GuildMemberSubscriptions" /* 15310 */;
-import GuildThreadSubscriptionsDefault from "GuildThreadSubscriptions" /* 15311 */;
+import Timers from "Timers" /* 5162 */;
+import PseudoGuildLookup from "PseudoGuildLookup" /* 5187 */;
+import GuildChannelSubscriptions from "GuildChannelSubscriptions" /* 12309 */;
+import GuildMemberSubscriptionsDefault from "GuildMemberSubscriptions" /* 15347 */;
+import GuildThreadSubscriptionsDefault from "GuildThreadSubscriptions" /* 15348 */;
 import size from "module_2" /* 2 */;
 
 const GuildChannelSubscriptionsDefault = GuildChannelSubscriptions;
@@ -19,25 +19,25 @@ const ME = Constants.ME;
 const result = size.fileFinishedImporting("lib/guild/GuildSubscriptions.tsx");
 class GuildSubscriptions {
   constructor(_onChange) {
-    const f110540 = (guildId1, members) => {
+    const f110788 = (guildId, members) => {
       obj = { members };
-      return obj._enqueue(guildId1, obj);
+      return obj._enqueue(guildId, obj);
     };
-    const f110541 = (guildId1, channels) => {
+    const f110789 = (guildId, channels) => {
       obj = { channels };
-      return obj._enqueue(guildId1, obj);
+      return obj._enqueue(guildId, obj);
     };
-    const f110542 = (guildId1, thread_member_lists) => {
+    const f110790 = (guildId, thread_member_lists) => {
       obj = { thread_member_lists };
-      return obj._enqueue(guildId1, obj);
+      return obj._enqueue(guildId, obj);
     };
     let obj = Object.create(new.target.prototype);
-    obj._members = new GuildMemberSubscriptionsDefault(f110540);
-    new GuildMemberSubscriptionsDefault(f110540);
-    obj._channels = new GuildChannelSubscriptionsDefault(f110541);
-    new GuildChannelSubscriptionsDefault(f110541);
-    obj._threadMemberLists = new GuildThreadSubscriptionsDefault(f110542);
-    new GuildThreadSubscriptionsDefault(f110542);
+    obj._members = new GuildMemberSubscriptionsDefault(f110788);
+    new GuildMemberSubscriptionsDefault(f110788);
+    obj._channels = new GuildChannelSubscriptionsDefault(f110789);
+    new GuildChannelSubscriptionsDefault(f110789);
+    obj._threadMemberLists = new GuildThreadSubscriptionsDefault(f110790);
+    new GuildThreadSubscriptionsDefault(f110790);
     obj._typing = new Set();
     new Set();
     obj._threads = new Set();
@@ -54,12 +54,12 @@ class GuildSubscriptions {
     obj._onChange = _onChange;
     return obj;
   }
-  _enqueue(guildId1, arg1) {
+  _enqueue(guildId, arg1) {
     const _pending = this._pending;
     const obj = {};
-    const merged = Object.assign(this._pending[guildId1]);
+    const merged = Object.assign(this._pending[guildId]);
     const merged1 = Object.assign(arg1);
-    _pending[guildId1] = obj;
+    _pending[guildId] = obj;
     const _flush = this._flush;
     _flush.delay();
   }
@@ -167,16 +167,16 @@ class GuildSubscriptions {
     this._onChange(this._pending);
     this._pending = {};
   }
-  subscribeUser(guildId, userId) {
-    let tmp = null != guildId && "null" !== guildId && guildId !== ME && "undefined" !== guildId;
+  subscribeUser(id, userId) {
+    let tmp = null != id && "null" !== id && id !== ME && "undefined" !== id;
     if (tmp) {
       const obj = PseudoGuildLookup;
-      tmp = !obj.isPseudoGuildViewId(guildId);
+      tmp = !obj.isPseudoGuildViewId(id);
     }
     if (tmp) {
       const self = this;
       const _members = this._members;
-      const subscription = _members.subscribe(guildId, userId);
+      const subscription = _members.subscribe(id, userId);
     }
   }
   unsubscribeUser(guildId, userId) {
@@ -191,48 +191,48 @@ class GuildSubscriptions {
       _members.unsubscribe(guildId, userId);
     }
   }
-  subscribeChannel(guildId, arg1, arg2) {
+  subscribeChannel(id, arg1, arg2) {
     let flag = arg3;
     if (arg3 === undefined) {
       flag = false;
     }
-    let tmp = null != guildId && "null" !== guildId && guildId !== ME && "undefined" !== guildId;
+    let tmp = null != id && "null" !== id && id !== ME && "undefined" !== id;
     if (tmp) {
       const obj = PseudoGuildLookup;
-      tmp = !obj.isPseudoGuildViewId(guildId);
+      tmp = !obj.isPseudoGuildViewId(id);
     }
     let subscription = tmp;
     if (subscription) {
       const self = this;
       const _channels = this._channels;
-      subscription = _channels.subscribe(guildId, arg1, arg2, flag);
+      subscription = _channels.subscribe(id, arg1, arg2, flag);
     }
     return subscription;
   }
-  subscribeToMemberUpdates(guildId) {
-    let tmp = null != guildId && "null" !== guildId && guildId !== ME && "undefined" !== guildId;
+  subscribeToMemberUpdates(id) {
+    let tmp = null != id && "null" !== id && id !== ME && "undefined" !== id;
     if (tmp) {
       const obj = PseudoGuildLookup;
-      tmp = !obj.isPseudoGuildViewId(guildId);
+      tmp = !obj.isPseudoGuildViewId(id);
     }
     if (tmp) {
       const self = this;
-      this._enqueue(guildId, { member_updates: true });
+      this._enqueue(id, { member_updates: true });
       const _memberUpdates = this._memberUpdates;
-      _memberUpdates.add(guildId);
+      _memberUpdates.add(id);
     } else {
       return false;
     }
   }
-  unsubscribeFromMemberUpdates(guildId) {
-    let tmp = null != guildId && "null" !== guildId && guildId !== ME && "undefined" !== guildId;
+  unsubscribeFromMemberUpdates(id) {
+    let tmp = null != id && "null" !== id && id !== ME && "undefined" !== id;
     if (tmp) {
       const obj = PseudoGuildLookup;
-      tmp = !obj.isPseudoGuildViewId(guildId);
+      tmp = !obj.isPseudoGuildViewId(id);
     }
     if (tmp) {
       const self = this;
-      this._enqueue(guildId, { member_updates: false });
+      this._enqueue(id, { member_updates: false });
     } else {
       return false;
     }
@@ -265,22 +265,22 @@ class GuildSubscriptions {
     }
     return unsubscribeResult;
   }
-  subscribeToGuild(guildId1) {
-    this._subscribeToFeature(guildId1, this._typing, { typing: true });
-    this._subscribeToFeature(guildId1, this._activities, { activities: true });
-    this._subscribeToFeature(guildId1, this._threads, { threads: true });
+  subscribeToGuild(guildId) {
+    this._subscribeToFeature(guildId, this._typing, { typing: true });
+    this._subscribeToFeature(guildId, this._activities, { activities: true });
+    this._subscribeToFeature(guildId, this._threads, { threads: true });
   }
-  _subscribeToFeature(guildId1, _activities, arg2) {
-    let tmp = null != guildId1 && "null" !== guildId1 && guildId1 !== ME && "undefined" !== guildId1;
+  _subscribeToFeature(guildId, _activities, arg2) {
+    let tmp = null != guildId && "null" !== guildId && guildId !== ME && "undefined" !== guildId;
     if (tmp) {
       const obj = PseudoGuildLookup;
-      tmp = !obj.isPseudoGuildViewId(guildId1);
+      tmp = !obj.isPseudoGuildViewId(guildId);
     }
     if (tmp) {
-      if (!_activities.has(guildId1)) {
+      if (!_activities.has(guildId)) {
         const self = this;
-        _activities.add(guildId1);
-        this._enqueue(guildId1, arg2);
+        _activities.add(guildId);
+        this._enqueue(guildId, arg2);
       }
     }
   }

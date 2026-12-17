@@ -1,11 +1,11 @@
-// Module ID: 14884
-// Function ID: 14885
+// Module ID: 14923
+// Function ID: 14924
 // Name: MediaViewerEntranceJankExperiment
-// Dependencies: [1454, 2]
+// Dependencies: [1455, 2]
 // Exports: useIsMediaViewerEntranceJankFixEnabled
 
-// Module 14884 (MediaViewerEntranceJankExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 14923 (MediaViewerEntranceJankExperiment)
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

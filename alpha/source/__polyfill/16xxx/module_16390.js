@@ -1,9 +1,30 @@
 // Module ID: 16390
 // Function ID: 16391
-// Dependencies: [16368]
+// Dependencies: [16303, 16391]
+// Exports: getSupportedTimeZones
 
 // Module 16390
-import _mod16368 from "module_16368" /* 16368 */;
+const require = globalThis.__r;
+let _require;
 
 
-export default _mod16368({}.isPrototypeOf);
+export function getSupportedTimeZones(locale) {
+  _require = locale;
+  const timezones = require("module_16391").timezones;
+  return timezones.filter((item) => {
+    function isSupported(timeZone, arg1) {
+      let str = arg1;
+      if (undefined === arg1) {
+        str = "en";
+      }
+      try {
+        const obj = { timeZone };
+        const memoizedDateTimeFormat = locale(closure_1_1[0]).createMemoizedDateTimeFormat(str, obj);
+        return memoizedDateTimeFormat.resolvedOptions().timeZone === timeZone;
+      } catch (err) {
+        return false;
+      }
+    }
+    return isSupported(item, locale);
+  });
+}

@@ -1,19 +1,20 @@
-// Module ID: 7915
-// Function ID: 7916
+// Module ID: 7930
+// Function ID: 7931
 // Name: createProxyTicket
-// Dependencies: [5, 502, 1071, 7908, 1288, 7909, 5504, 5429, 7907, 2]
+// Dependencies: [5, 502, 1071, 7923, 5508, 1288, 7924, 5510, 5434, 7922, 2]
 // Exports: createProxyTicket, getProxyTicketURL, prefetchProxyTicket, rememberProxyTicket
 
-// Module 7915 (createProxyTicket)
+// Module 7930 (createProxyTicket)
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import getURLForApplicationDefault from "getURLForApplication" /* 5504 */;
-import FrameTraceGrantConstants from "FrameTraceGrantConstants" /* 7908 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5508 */;
+import getURLForApplicationDefault from "getURLForApplication" /* 5510 */;
+import FrameTraceGrantConstants from "FrameTraceGrantConstants" /* 7923 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 
-let c7, channel_id, closure_5, closure_6, closure_7, set, surface, value2;
+let c7, c8, channel_id, closure_5, closure_7, closure_8, set, share_ticket, surface, value2;
 
 let obj = function _createProxyTicket() {
   obj = _asyncToGenerator(async (arg0, arg1, arg2, arg3) => {
@@ -32,16 +33,17 @@ function takeProxyTicket() {
   return obj(...arguments);
 }
 obj = function _takeProxyTicket() {
-  obj = _asyncToGenerator(async (arg0, arg1, arg2, ticket) => {
+  obj = _asyncToGenerator(async (arg0, arg1, arg2, ticket, arg4) => {
     let closure_0 = arg0;
     let closure_1 = arg1;
     let closure_2 = arg2;
-    let c9 = 0;
+    let closure_4 = arg4;
     let c10 = 0;
-    let c8 = 0;
-    return (async (arg0, value, arg2, arg3) => {
-      if (c10 === 2) {
-        c10 = 3;
+    let c11 = 0;
+    let c9 = 0;
+    return (async (arg0, value, arg2, arg3, arg4) => {
+      if (c11 === 2) {
+        c11 = 3;
         throw new TypeError("Generator functions may not be called on executing generators");
       } else if (tmp3 === 3) {
         if (arg0 === 1) {
@@ -49,99 +51,100 @@ obj = function _takeProxyTicket() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
-          c10 = 2;
-          if (0 === c9) {
+          c11 = 2;
+          if (0 === c10) {
             if (arg0 === 1) {
-              c10 = 3;
+              c11 = 3;
               throw value;
             } else if (arg0 === 2) {
-              c10 = 3;
+              c11 = 3;
               return { value, done: true };
             } else {
-              closure_7 = tmp;
-              closure_6 = tmp4;
+              closure_8 = tmp;
+              closure_7 = tmp4;
               ticket = undefined;
-              if (null != ticket) {
-                value2 = {};
-                c9 = 1;
-                c10 = 1;
-                const obj4 = { value: mintProxyTicket(closure_0, closure_1, closure_2, ticket), done: false };
-                return obj4;
-              } else {
-                const tmp36 = prefetchKey(closure_0, closure_1, closure_2);
-                value = map.get(tmp36);
-                map.delete(tmp36);
-                if (null != value) {
-                  const _Date = Date;
-                  if (value.expiresAt > Date.now()) {
-                    c8 = 1;
-                    c9 = 4;
-                    c10 = 1;
-                    return { value: value.ticket, done: false };
+              if (null == ticket) {
+                if (closure_2 !== EmbeddedSurfaceType.EmbeddedSurfaceType.DEMO) {
+                  const tmp40 = prefetchKey(closure_0, closure_1, closure_2);
+                  value = map.get(tmp40);
+                  map.delete(tmp40);
+                  if (null != value) {
+                    const _Date = Date;
+                    if (value.expiresAt > Date.now()) {
+                      c9 = 1;
+                      c10 = 4;
+                      c11 = 1;
+                      return { value: value.ticket, done: false };
+                    }
                   }
                 }
               }
+              value2 = {};
+              c10 = 1;
+              c11 = 1;
+              const obj5 = { value: mintProxyTicket(closure_0, closure_1, closure_2, ticket, closure_4), done: false };
+              return obj5;
             }
-          } else if (1 === c9) {
+          } else if (1 === c10) {
             if (arg0 === 1) {
-              c10 = 3;
+              c11 = 3;
               throw value;
             } else if (arg0 === 2) {
-              c10 = 3;
+              c11 = 3;
               return { value, done: true };
             } else {
               value2.ticket = value;
               value2.prefetched = false;
-              c10 = 3;
+              c11 = 3;
               return { value: value2, done: true };
             }
-          } else if (2 === c9) {
-            c8 = 0;
-          } else if (3 === c9) {
+          } else if (2 === c10) {
+            c9 = 0;
+          } else if (3 === c10) {
             if (arg0 === 1) {
-              c10 = 3;
+              c11 = 3;
               throw value;
             } else if (arg0 === 2) {
-              c10 = 3;
+              c11 = 3;
               return { value, done: true };
             } else {
               value.ticket = value;
               value.prefetched = false;
-              c10 = 3;
+              c11 = 3;
               return { value, done: true };
             }
           } else if (arg0 === 1) {
-            c10 = 3;
+            c11 = 3;
             throw value;
           } else if (arg0 === 2) {
-            c8 = 0;
-            c10 = 3;
+            c9 = 0;
+            c11 = 3;
             return { value, done: true };
           } else {
             ticket = value;
             if (null != ticket) {
-              c8 = 0;
-              c10 = 3;
+              c9 = 0;
+              c11 = 3;
               return { value: { ticket, prefetched: true }, done: true };
             } else {
-              c8 = 0;
+              c9 = 0;
             }
           }
           value = {};
-          c9 = 3;
-          c10 = 1;
-          const obj12 = { value: closure_135_13(closure_0, closure_1, closure_2), done: false };
+          c10 = 3;
+          c11 = 1;
+          const obj12 = { value: closure_136_13(closure_0, closure_1, closure_2), done: false };
           return obj12;
-        } catch (tmp24) {
-          if (0 === c8) {
-            c10 = 3;
-            throw tmp24;
+        } catch (tmp25) {
+          if (0 === c9) {
+            c11 = 3;
+            throw tmp25;
           } else {
-            c9 = 2;
+            c10 = 2;
           }
         }
       }
@@ -164,7 +167,7 @@ obj = function _prefetchProxyTicket() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c6;
@@ -260,23 +263,24 @@ function mintProxyTicket() {
   return obj(...arguments);
 }
 obj = function _mintProxyTicket() {
-  obj = _asyncToGenerator(async (arg0, arg1, arg2, arg3) => {
-    let c4;
+  obj = _asyncToGenerator(async (arg0, arg1, arg2, arg3, arg4) => {
     let c5;
+    let c6;
     let closure_1;
     let closure_2;
+    let closure_4;
     function prewarmApplication(arg0) {
       const tmp = closure_1_15(arg0);
       if (null != tmp) {
         const _fetch = fetch;
-        const ignoreErrors = closure_1_0(closure_1_2[7]).ignoreErrors;
-        closure_1_0(closure_1_2[7]);
-        obj = closure_1_0(closure_1_2[8]);
+        const ignoreErrors = closure_1_0(closure_1_2[8]).ignoreErrors;
+        closure_1_0(closure_1_2[8]);
+        obj = closure_1_0(closure_1_2[9]);
         ignoreErrors(fetch(obj.withTraceGrant(tmp), { method: "GET", mode: "no-cors", credentials: "omit" }));
       }
     }
     function getTraceGrantHeaders() {
-      obj = closure_1_0(closure_1_2[5]);
+      obj = closure_1_0(closure_1_2[6]);
       const launchTraceGrant = obj.getLaunchTraceGrant();
       if (null != launchTraceGrant) {
         const obj2 = {};
@@ -288,22 +292,27 @@ obj = function _mintProxyTicket() {
     channel_id = arg1;
     surface = arg2;
     let closure_3 = arg3;
-    prewarmApplication(closure_0);
-    const obj4 = { use_stateless_ticket: true };
-    const tmp12 = closure_0;
-    const tmp15 = closure_3;
+    share_ticket = arg4;
+    if (surface !== EmbeddedSurfaceType.EmbeddedSurfaceType.DEMO) {
+      const tmp4 = prewarmApplication(tmp13);
+    }
+    const obj5 = { use_stateless_ticket: true };
     if (null != closure_3) {
-      ({ channelId: obj7.invite_channel_id, messageId: obj7.invite_message_id } = tmp15);
+      ({ channelId: obj3.invite_channel_id, messageId: obj3.invite_message_id } = closure_3);
     }
     if (null != channel_id) {
-      obj4.channel_id = channel_id;
+      obj5.channel_id = channel_id;
     }
     if (null != surface) {
-      obj4.surface = surface;
+      obj5.surface = surface;
+      const tmp6 = tmp15 === tmp18(tmp19[4]).EmbeddedSurfaceType.DEMO && null != tmp17;
+      if (tmp6) {
+        obj5.share_ticket = share_ticket;
+      }
     }
-    const tmp4 = getTraceGrantHeaders();
-    const HTTP = HTTPUtils.HTTP;
-    const request = { url: Endpoints.APPLICATION_PROXY_TICKET(tmp12), body: obj4, headers: tmp4, rejectWithError: true };
+    const tmp7 = getTraceGrantHeaders();
+    const HTTP = tmp18(tmp19[5]).HTTP;
+    const request = { url: Endpoints.APPLICATION_PROXY_TICKET(closure_0), body: obj5, headers: tmp7, rejectWithError: true };
     const post = HTTP.post;
     await post(request);
     return arg1.body.ticket;

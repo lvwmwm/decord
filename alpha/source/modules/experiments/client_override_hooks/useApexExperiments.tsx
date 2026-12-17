@@ -1,13 +1,13 @@
-// Module ID: 11982
-// Function ID: 11983
+// Module ID: 11992
+// Function ID: 11993
 // Name: useApexExperiments
-// Dependencies: [32, 19, 1249, 5937, 5733, 1457, 11983, 504, 2]
+// Dependencies: [32, 19, 1249, 5953, 5748, 1458, 11993, 504, 2]
 // Exports: getApexExperiments, useApexExperiments
 
-// Module 11982 (useApexExperiments)
-import apex_ApexTypes from "apex/ApexTypes" /* 1457 */;
-import ExperimentManager from "ExperimentManager" /* 5733 */;
-import experiment from "experiment" /* 5937 */;
+// Module 11992 (useApexExperiments)
+import apex_ApexTypes from "apex/ApexTypes" /* 1458 */;
+import ExperimentManager from "ExperimentManager" /* 5748 */;
+import experiment from "experiment" /* 5953 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;

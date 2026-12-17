@@ -1,13 +1,13 @@
-// Module ID: 13804
-// Function ID: 13805
+// Module ID: 13870
+// Function ID: 13871
 // Name: ContactSyncActionCreators
-// Dependencies: [5, 7546, 1071, 5138, 1408, 1259, 13800, 7760, 2]
+// Dependencies: [5, 7561, 1071, 5143, 1409, 1259, 13866, 7775, 2]
 
-// Module 13804 (ContactSyncActionCreators)
-import FlagUtils from "FlagUtils" /* 1408 */;
-import UserSettings from "UserSettings" /* 5138 */;
+// Module 13870 (ContactSyncActionCreators)
+import FlagUtils from "FlagUtils" /* 1409 */;
+import UserSettings from "UserSettings" /* 5143 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7546 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7561 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -34,7 +34,7 @@ let obj = function _updateDiscoverability() {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -104,7 +104,7 @@ let obj = function _updateDiscoverability() {
           obj3 = closure_132_0(closure_132_2[6]);
           track(USER_DISCOVERY_UPDATED, obj10);
           c6 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp38) {
         c6 = 3;
@@ -133,7 +133,7 @@ _asyncToGenerator(async (name) => {
       } else if (arg0 === 2) {
         return { value, done: true };
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -176,7 +176,7 @@ _asyncToGenerator(async (name) => {
             }
             track(NAME_SUBMITTED, obj);
             c4 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         }
       } catch (tmp17) {
@@ -204,7 +204,7 @@ let closure_0 = _asyncToGenerator(async (arg0, value) => {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -321,7 +321,7 @@ let closure_0 = _asyncToGenerator(async (arg0, value) => {
         const obj7 = closure_1(setting[5]);
         obj7.track(constants.CONTACT_SYNC_TOGGLED, obj19);
         constants = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } catch (tmp47) {
       constants = 3;

@@ -1,10 +1,10 @@
-// Module ID: 8476
-// Function ID: 8477
+// Module ID: 8486
+// Function ID: 8487
 // Name: EntitlementActionCreators
-// Dependencies: [5, 1071, 572, 1288, 6061, 2]
+// Dependencies: [5, 1071, 572, 1288, 6076, 2]
 // Exports: fetchGiftableEntitlements, fetchUserEntitlements, fetchUserEntitlementsForApplication
 
-// Module 8476 (EntitlementActionCreators)
+// Module 8486 (EntitlementActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -49,9 +49,9 @@ let obj = function _fetchUserEntitlements() {
         obj.dispatch(obj10);
         c4 = 0;
       }
-      await "IconComponent";
+      await "JSON";
       entitlementType = tmp36.entitlementType;
-      return "format";
+      return "formatToPlainString";
     })();
     iter.next();
     return iter;
@@ -72,7 +72,7 @@ obj = function _fetchGiftableEntitlements() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -121,7 +121,7 @@ obj = function _fetchGiftableEntitlements() {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp16) {
         let closure_2 = tmp16;

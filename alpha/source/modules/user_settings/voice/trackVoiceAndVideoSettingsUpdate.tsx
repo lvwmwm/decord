@@ -1,10 +1,10 @@
-// Module ID: 5635
-// Function ID: 5636
+// Module ID: 5641
+// Function ID: 5642
 // Name: trackVoiceAndVideoSettingsUpdate
 // Dependencies: [1071, 1259, 2]
 // Exports: default
 
-// Module 5635 (trackVoiceAndVideoSettingsUpdate)
+// Module 5641 (trackVoiceAndVideoSettingsUpdate)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import size from "module_2" /* 2 */;

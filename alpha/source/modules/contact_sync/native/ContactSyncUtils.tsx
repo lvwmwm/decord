@@ -1,26 +1,26 @@
-// Module ID: 13800
-// Function ID: 13801
+// Module ID: 13866
+// Function ID: 13867
 // Name: ContactSyncUtils
-// Dependencies: [5, 17, 7546, 13799, 13798, 1071, 1362, 5983, 1267, 572, 13801, 5138, 1245, 504, 1408, 2196, 6019, 5878, 2]
+// Dependencies: [5, 17, 7561, 13865, 13864, 1071, 1362, 5693, 1267, 572, 13867, 5143, 1245, 504, 1409, 2197, 6034, 5894, 2]
 // Exports: adminDeleteContactSync, bulkAddFriends, checkContactPermissions, getContacts, getImageForContactId, getOpenLearnMoreUrl, getStoredContacts, handleOpenLearnMoreLink, isContactSyncAvailable, isContactSyncEnabled, transitionToAddFriendsLandingPage, uploadContacts, useContactSyncAccount, useContactSyncEnabled, useContactSyncUserIsDiscoverable
 
-// Module 13800 (ContactSyncUtils)
+// Module 13866 (ContactSyncUtils)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1362 */;
-import FlagUtils from "FlagUtils" /* 1408 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2196 */;
-import UserSettings from "UserSettings" /* 5138 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5983 */;
-import LinkingDefault from "Linking" /* 6019 */;
-import ContactSyncManager from "ContactSyncManager" /* 13801 */;
+import FlagUtils from "FlagUtils" /* 1409 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2197 */;
+import UserSettings from "UserSettings" /* 5143 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5693 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5894 */;
+import LinkingDefault from "Linking" /* 6034 */;
+import ContactSyncManager from "ContactSyncManager" /* 13867 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7546 */;
-import ContactSyncPersistedStore from "ContactSyncPersistedStore" /* 13799 */;
-import ContactSyncConstants from "ContactSyncConstants" /* 13798 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7561 */;
+import ContactSyncPersistedStore from "ContactSyncPersistedStore" /* 13865 */;
+import ContactSyncConstants from "ContactSyncConstants" /* 13864 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -52,7 +52,7 @@ let obj = function _uploadContacts() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -79,7 +79,7 @@ let obj = function _uploadContacts() {
             body = undefined;
             c4 = 1;
             c5 = 1;
-            return { value: "format", done: 1 };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === c4) {
           if (arg0 === 1) {

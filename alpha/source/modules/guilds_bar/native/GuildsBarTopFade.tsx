@@ -1,16 +1,16 @@
-// Module ID: 18841
-// Function ID: 18842
+// Module ID: 18881
+// Function ID: 18882
 // Name: GuildsBarTopFade
-// Dependencies: [19, 21, 575, 5310, 5822, 5475, 1089, 1660, 5858, 12130, 2]
+// Dependencies: [19, 21, 575, 5315, 5837, 5481, 1089, 1661, 5873, 12141, 2]
 // Exports: default
 
-// Module 18841 (GuildsBarTopFade)
+// Module 18881 (GuildsBarTopFade)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import useAppFrameDefault from "useAppFrame" /* 12130 */;
+import useAppFrameDefault from "useAppFrame" /* 12141 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 function TopFade(scrollPosition) {
@@ -23,10 +23,10 @@ function TopFade(scrollPosition) {
   scrollPosition = scrollPosition.scrollPosition;
   let tmp = closure_8();
   let tmp3 = dependencyMap;
-  let obj = gradientValue(5822);
+  let obj = gradientValue(5837);
   const token = obj.useToken(nativeDefault.colors.BACKGROUND_BASE_LOWEST);
-  const obj2 = gradientValue(5475);
-  gradientValue = obj2.useGradientValue(gradientValue(5475).GradientPercentage.START);
+  const obj2 = gradientValue(5481);
+  gradientValue = obj2.useGradientValue(gradientValue(5481).GradientPercentage.START);
   if (gradientValue == null) {
     gradientValue = token;
   }
@@ -48,12 +48,12 @@ function TopFade(scrollPosition) {
     return items;
   }, items);
   const items1 = [closure_9, , , , ];
-  const useAnimatedStyle = tmp2(1660).useAnimatedStyle;
-  gradientValue(1660);
-  items1[1] = gradientValue(1660).interpolate;
+  const useAnimatedStyle = tmp2(1661).useAnimatedStyle;
+  gradientValue(1661);
+  items1[1] = gradientValue(1661).interpolate;
   items1[2] = scrollPosition;
   items1[3] = PX_4;
-  items1[4] = gradientValue(1660).Extrapolation;
+  items1[4] = gradientValue(1661).Extrapolation;
   let c0;
   let c1;
   let c2;
@@ -73,7 +73,7 @@ function TopFade(scrollPosition) {
   GuildsBarTopFadeTsx1.__initData = tmp9;
   const animatedStyle = useAnimatedStyle(GuildsBarTopFadeTsx1);
   const items3 = [tmp.container, animatedStyle];
-  const View = tmp4(1660).View;
+  const View = tmp4(1661).View;
   return <View pointerEvents="none" style={items3}>{null}</View>;
 }
 const jsx = Fragment.jsx;

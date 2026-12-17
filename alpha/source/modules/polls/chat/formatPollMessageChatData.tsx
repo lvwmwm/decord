@@ -1,27 +1,27 @@
-// Module ID: 12248
-// Function ID: 12249
+// Module ID: 12259
+// Function ID: 12260
 // Name: formatPollMessageChatData
-// Dependencies: [5311, 6188, 5162, 5223, 6238, 1390, 11923, 1071, 1082, 6084, 5256, 5260, 1417, 9603, 5248, 5230, 12249, 1114, 8530, 12251, 1382, 12252, 12253, 2]
+// Dependencies: [5316, 6203, 5167, 5228, 6253, 1391, 11933, 1071, 1082, 6099, 5261, 5265, 1418, 9613, 5253, 5235, 12260, 1114, 8540, 12262, 1382, 12263, 12264, 2]
 // Exports: default, isPollMessageDirectlyInteractive
 
-// Module 12248 (formatPollMessageChatData)
+// Module 12259 (formatPollMessageChatData)
 import Constants2 from "Constants" /* 1082 */;
 import intl5 from "intl" /* 1114 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
-import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5230 */;
-import AutomodPermissionUtils from "AutomodPermissionUtils" /* 5248 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5256 */;
-import EmojiUtilsDefault from "EmojiUtils" /* 5260 */;
-import merged5 from "merged5" /* 6084 */;
-import useFormattedExpirationLabel from "useFormattedExpirationLabel" /* 9603 */;
-import PollsInteractionStore from "PollsInteractionStore" /* 11923 */;
-import PollLayoutTypes from "PollLayoutTypes" /* 12251 */;
-import AccessibilityStore from "AccessibilityStore" /* 5311 */;
-import EmojiStore from "EmojiStore" /* 6188 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import GuildMemberStore from "GuildMemberStore" /* 5223 */;
-import MessageStore from "MessageStore" /* 6238 */;
-import UserStore from "UserStore" /* 1390 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
+import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5235 */;
+import AutomodPermissionUtils from "AutomodPermissionUtils" /* 5253 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5261 */;
+import EmojiUtilsDefault from "EmojiUtils" /* 5265 */;
+import merged5 from "merged5" /* 6099 */;
+import useFormattedExpirationLabel from "useFormattedExpirationLabel" /* 9613 */;
+import PollsInteractionStore from "PollsInteractionStore" /* 11933 */;
+import PollLayoutTypes from "PollLayoutTypes" /* 12262 */;
+import AccessibilityStore from "AccessibilityStore" /* 5316 */;
+import EmojiStore from "EmojiStore" /* 6203 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import GuildMemberStore from "GuildMemberStore" /* 5228 */;
+import MessageStore from "MessageStore" /* 6253 */;
+import UserStore from "UserStore" /* 1391 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

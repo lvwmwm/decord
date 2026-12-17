@@ -1,26 +1,26 @@
-// Module ID: 13969
-// Function ID: 13970
+// Module ID: 14036
+// Function ID: 14037
 // Name: ChannelTabsActionCreators
-// Dependencies: [5162, 5498, 5252, 5214, 12616, 6170, 1390, 13966, 1071, 5874, 1100, 5871, 13968, 13967, 5519, 5690, 572, 2]
+// Dependencies: [5167, 5504, 5257, 5219, 12682, 6185, 1391, 14033, 1071, 5890, 1100, 5886, 14035, 14034, 5525, 5706, 572, 2]
 // Exports: closeChannelTab, closeOtherChannelTabs, cycleChannelTab, moveChannelTab, navigateActiveTabHistory, navigateToRoute, openChannelTab, openChannelTabActive, openFriendsTabActive, openTabInBackground, openTabWithoutHistory, reopenClosedChannelTab, saveTabScrollPosition, setChannelTabPinned, showCallViewOnJoin, switchToOpenChannelTab
 
-// Module 13969 (ChannelTabsActionCreators)
+// Module 14036 (ChannelTabsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import router_utils from "router_utils" /* 1100 */;
-import FavoritesUtils from "FavoritesUtils" /* 5519 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5690 */;
-import transitionToChannel from "transitionToChannel" /* 5871 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5874 */;
-import ChannelTabRoutes from "ChannelTabRoutes" /* 13967 */;
-import TabsExperiment from "TabsExperiment" /* 13968 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import ReadStateStore from "ReadStateStore" /* 5498 */;
-import RelationshipStore from "RelationshipStore" /* 5252 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
-import TypingStore from "TypingStore" /* 12616 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6170 */;
-import UserStore from "UserStore" /* 1390 */;
-import ChannelTabsStore from "ChannelTabsStore" /* 13966 */;
+import FavoritesUtils from "FavoritesUtils" /* 5525 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5706 */;
+import transitionToChannel from "transitionToChannel" /* 5886 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5890 */;
+import ChannelTabRoutes from "ChannelTabRoutes" /* 14034 */;
+import TabsExperiment from "TabsExperiment" /* 14035 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import ReadStateStore from "ReadStateStore" /* 5504 */;
+import RelationshipStore from "RelationshipStore" /* 5257 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
+import TypingStore from "TypingStore" /* 12682 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6185 */;
+import UserStore from "UserStore" /* 1391 */;
+import ChannelTabsStore from "ChannelTabsStore" /* 14033 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -29,7 +29,7 @@ let _require, navigation, obj;
 
 let closure_12;
 let unpackModuleId;
-const f107700 = (pinned) => pinned.pinned;
+const f107991 = (pinned) => pinned.pinned;
 function navigateTabToChannel(channelId, guildId, arg2) {
   let obj4;
   obj = arg2;
@@ -118,7 +118,7 @@ function getTabProperties(nextResult) {
   let channelTabPageName;
   let guildId;
   const tabs = ChannelTabsStore.getTabs();
-  obj = { tab_kind: nextResult.kind, tab_route: channelTabPageName, channel_id: channelId, guild_id: guildId, tab_count: tabs.length, pinned_tab_count: tabs.filter(f107700).length };
+  obj = { tab_kind: nextResult.kind, tab_route: channelTabPageName, channel_id: channelId, guild_id: guildId, tab_count: tabs.length, pinned_tab_count: tabs.filter(f107991).length };
   channelTabPageName = null;
   if ("route" === nextResult.kind) {
     const obj2 = ChannelTabRoutes;
@@ -346,7 +346,7 @@ function trackChannelTabPinToggled(found1, source) {
   const CHANNEL_TAB_PIN_TOGGLED = unpackModuleId.CHANNEL_TAB_PIN_TOGGLED;
   AppAnalyticsUtilsDefault;
   const tabs = ChannelTabsStore.getTabs();
-  obj = { tab_kind: found1.kind, tab_route: channelTabPageName, channel_id: channelId, guild_id: guildId, tab_count: tabs.length, pinned_tab_count: tabs.filter(f107700).length };
+  obj = { tab_kind: found1.kind, tab_route: channelTabPageName, channel_id: channelId, guild_id: guildId, tab_count: tabs.length, pinned_tab_count: tabs.filter(f107991).length };
   channelTabPageName = null;
   if ("route" === found1.kind) {
     const obj2 = ChannelTabRoutes;
@@ -590,11 +590,11 @@ export function navigateActiveTabHistory(arg0) {
               const uRL = new URL(tmp11);
               ({ pathname, search, hash } = uRL);
               const _HermesInternal = HermesInternal;
-              const tmpResult = tmp(13967);
+              const tmpResult = tmp(14034);
               const tabLocationForPath = tmpResult.getTabLocationForPath("" + pathname + search + hash);
               let isSameTabLocationResult = null != tabLocationForPath;
               if (isSameTabLocationResult) {
-                const tmpResult2 = tmp(13967);
+                const tmpResult2 = tmp(14034);
                 isSameTabLocationResult = tmpResult2.isSameTabLocation(tabLocationForPath, tmp28);
               }
               flag = isSameTabLocationResult;
@@ -681,11 +681,11 @@ export function moveChannelTab(tabId, toIndex) {
   obj = ChannelTabsStore;
   const tmp6 = -1 !== findIndexResult && -1 !== findIndexResult1 && findIndexResult1 !== findIndexResult;
   if (tmp6) {
-    const trackWithMetadata = tmp2(5690).trackWithMetadata;
+    const trackWithMetadata = tmp2(5706).trackWithMetadata;
     const CHANNEL_TAB_REORDERED = unpackModuleId.CHANNEL_TAB_REORDERED;
     AppAnalyticsUtilsDefault;
     const tabs2 = obj.getTabs();
-    const obj4 = { tab_kind: tabs1[findIndexResult1].kind, tab_route: channelTabPageName, channel_id: channelId, guild_id: guildId, tab_count: tabs2.length, pinned_tab_count: tabs2.filter(f107700).length };
+    const obj4 = { tab_kind: tabs1[findIndexResult1].kind, tab_route: channelTabPageName, channel_id: channelId, guild_id: guildId, tab_count: tabs2.length, pinned_tab_count: tabs2.filter(f107991).length };
     channelTabPageName = null;
     if ("route" === tabs1[findIndexResult1].kind) {
       const obj7 = ChannelTabRoutes;
@@ -750,11 +750,11 @@ export function closeChannelTab(tabId, source) {
     const someResult = tabs1.some((id) => id.id === closure_0);
     const tmp36 = !someResult;
     if (tmp36) {
-      const trackWithMetadata = tmp32(5690).trackWithMetadata;
+      const trackWithMetadata = tmp32(5706).trackWithMetadata;
       const CHANNEL_TAB_CLOSED = unpackModuleId.CHANNEL_TAB_CLOSED;
       AppAnalyticsUtilsDefault;
       const tabs2 = obj.getTabs();
-      const obj5 = { tab_kind: found.kind, tab_route: channelTabPageName, channel_id: channelId, guild_id: guildId, tab_count: tabs2.length, pinned_tab_count: tabs2.filter(f107700).length };
+      const obj5 = { tab_kind: found.kind, tab_route: channelTabPageName, channel_id: channelId, guild_id: guildId, tab_count: tabs2.length, pinned_tab_count: tabs2.filter(f107991).length };
       channelTabPageName = null;
       if ("route" === found.kind) {
         const obj3 = ChannelTabRoutes;

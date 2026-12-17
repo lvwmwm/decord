@@ -1,17 +1,17 @@
-// Module ID: 17865
-// Function ID: 17866
+// Module ID: 17901
+// Function ID: 17902
 // Name: DiskUsageManager
-// Dependencies: [5, 1390, 1071, 3, 1360, 510, 11155, 1382, 17866, 1259, 9838, 7690, 11100, 11101, 2]
+// Dependencies: [5, 1391, 1071, 3, 1360, 510, 11165, 1382, 17902, 1259, 9848, 7705, 11110, 11111, 2]
 
-// Module 17865 (DiskUsageManager)
+// Module 17901 (DiskUsageManager)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 1360 */;
-import BackgroundTaskManagerDefault from "BackgroundTaskManager" /* 11155 */;
-import react_nativeDefault from "react-native" /* 17866 */;
+import BackgroundTaskManagerDefault from "BackgroundTaskManager" /* 11165 */;
+import react_nativeDefault from "react-native" /* 17902 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserStore from "UserStore" /* 1390 */;
+import UserStore from "UserStore" /* 1391 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7705 */;
 import size_mod from "module_2" /* 2 */;
 
 let c2, c3, c5, c6, closure_3;
@@ -41,7 +41,7 @@ let obj = function _measureAndReportInstallSize() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -147,7 +147,7 @@ let obj = function _measureAndReportInstallSize() {
             obj3.endBackgroundTask(caches_directory_bytes);
           }
           c6 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp55) {
         closure_3 = tmp55;
@@ -199,7 +199,7 @@ class DiskUsageManager extends AutomaticLifecycleManager {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

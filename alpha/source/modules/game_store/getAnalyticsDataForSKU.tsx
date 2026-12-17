@@ -1,12 +1,12 @@
-// Module ID: 6083
-// Function ID: 6084
+// Module ID: 6098
+// Function ID: 6099
 // Name: getAnalyticsDataForSKU
-// Dependencies: [2172, 1071, 2]
+// Dependencies: [2173, 1071, 2]
 // Exports: default
 
-// Module 6083 (getAnalyticsDataForSKU)
+// Module 6098 (getAnalyticsDataForSKU)
 import Constants from "Constants" /* 1071 */;
-import ApplicationStore from "ApplicationStore" /* 2172 */;
+import ApplicationStore from "ApplicationStore" /* 2173 */;
 import size from "module_2" /* 2 */;
 
 const SKUFeatureTypes = Constants.SKUFeatureTypes;

@@ -1,10 +1,10 @@
-// Module ID: 6631
-// Function ID: 6632
+// Module ID: 6646
+// Function ID: 6647
 // Name: SortedArrayUtils
 // Dependencies: [2]
 // Exports: insert, insertionIndex, remove
 
-// Module 6631 (SortedArrayUtils)
+// Module 6646 (SortedArrayUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("utils/SortedArrayUtils.tsx");

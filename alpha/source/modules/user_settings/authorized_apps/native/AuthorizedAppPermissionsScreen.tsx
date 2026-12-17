@@ -1,13 +1,13 @@
-// Module ID: 17133
-// Function ID: 17134
+// Module ID: 17169
+// Function ID: 17170
 // Name: AuthorizedAppPermissionsScreen
-// Dependencies: [19, 21, 7434, 17134, 2]
+// Dependencies: [19, 21, 7449, 17170, 2]
 // Exports: default
 
-// Module 17133 (AuthorizedAppPermissionsScreen)
+// Module 17169 (AuthorizedAppPermissionsScreen)
 import Fragment from "Fragment" /* 21 */;
-import useSettingNavigationRoute from "useSettingNavigationRoute" /* 7434 */;
-import UserSettingsAuthedAppPermissionsDefault from "UserSettingsAuthedAppPermissions" /* 17134 */;
+import useSettingNavigationRoute from "useSettingNavigationRoute" /* 7449 */;
+import UserSettingsAuthedAppPermissionsDefault from "UserSettingsAuthedAppPermissions" /* 17170 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

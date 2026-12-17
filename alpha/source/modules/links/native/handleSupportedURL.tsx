@@ -1,52 +1,52 @@
-// Module ID: 6091
-// Function ID: 6092
+// Module ID: 6106
+// Function ID: 6107
 // Name: handleSupportedURL
-// Dependencies: [109, 5, 5883, 5941, 6092, 10440, 502, 1071, 5168, 5888, 6652, 12547, 8420, 6057, 15413, 8561, 13796, 5878, 5482, 15414, 5882, 8346, 14118, 14094, 9597, 12461, 2025, 11928, 1259, 11930, 7805, 12219, 10634, 10506, 10507, 6699, 7764, 12739, 15420, 13829, 7970, 2126, 12548, 12546, 15422, 15424, 1632, 6659, 15433, 6019, 15435, 5174, 9090, 9237, 9362, 9691, 12185, 14601, 5481, 5948, 1100, 572, 7760, 1383, 9330, 15438, 15453, 1382, 5739, 15462, 10807, 12731, 15475, 6062, 15476, 8424, 9432, 15567, 9820, 6181, 9811, 14692, 6182, 10557, 15568, 6163, 9993, 15569, 9492, 9487, 10943, 5696, 15251, 15650, 6051, 2]
+// Dependencies: [109, 5, 5899, 5957, 6107, 10450, 502, 1071, 5173, 5904, 6667, 12561, 8430, 6072, 15450, 8571, 13862, 5894, 5488, 15451, 5898, 8354, 14155, 14131, 9607, 12472, 2026, 11938, 1259, 11940, 7820, 12230, 10644, 10516, 10517, 6714, 7779, 12805, 15457, 13895, 7986, 2127, 12612, 12611, 15459, 15461, 1633, 6674, 15470, 6034, 15472, 5179, 9100, 9247, 9372, 9701, 12196, 14636, 5487, 5964, 1100, 572, 7775, 1383, 9340, 15475, 15490, 1382, 5754, 15499, 10817, 12797, 15512, 6077, 15513, 8434, 9442, 15604, 9830, 6196, 9821, 14731, 6197, 10567, 15605, 6178, 10003, 15606, 9502, 9497, 10953, 5711, 15292, 15687, 6066, 2]
 // Exports: default
 
-// Module 6091 (handleSupportedURL)
+// Module 6106 (handleSupportedURL)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2025 */;
-import asyncRequire from "asyncRequire" /* 2126 */;
-import ChannelConstants from "ChannelConstants" /* 5168 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5481 */;
-import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5696 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
-import PostConnectionCallbackStore from "PostConnectionCallbackStore" /* 5883 */;
-import Constants2 from "Constants" /* 5888 */;
-import PaymentConstants from "PaymentConstants" /* 6057 */;
-import PremiumPlanPurchasedStore from "PremiumPlanPurchasedStore" /* 6092 */;
-import BoostingActionCreators from "BoostingActionCreators" /* 6163 */;
-import QuestContent from "QuestContent" /* 6181 */;
-import AdPlacement from "AdPlacement" /* 6182 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 6652 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7764 */;
-import openUserSettings from "openUserSettings" /* 8346 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8420 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8424 */;
-import SettingsConstants from "SettingsConstants" /* 8561 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9330 */;
-import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 9432 */;
-import GameProfileActionCreators from "GameProfileActionCreators" /* 9487 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9492 */;
-import DisplayedInviteActionCreators from "DisplayedInviteActionCreators" /* 9597 */;
-import QuestUtils from "QuestUtils" /* 9811 */;
-import AnalyticsActions from "AnalyticsActions" /* 9820 */;
-import closeVoicePanelsDefault from "closeVoicePanels" /* 9993 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10807 */;
-import guild_templates_GuildTemplateActionCreatorsDefault from "guild_templates/GuildTemplateActionCreators" /* 12461 */;
-import ApplicationUtils from "ApplicationUtils" /* 12546 */;
-import Constants3 from "Constants" /* 12547 */;
-import BountyActionCreators from "BountyActionCreators" /* 14692 */;
-import openConjureProjectLinkSheetDefault from "openConjureProjectLinkSheet" /* 15251 */;
-import ShareScreenConstants from "ShareScreenConstants" /* 15413 */;
-import MidjourneyOnboardingUtils from "MidjourneyOnboardingUtils" /* 15420 */;
-import GuildSettingsPickerActionCreators from "GuildSettingsPickerActionCreators" /* 15453 */;
-import AgeKeyReturnHandler from "AgeKeyReturnHandler" /* 15567 */;
+import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2026 */;
+import asyncRequire from "asyncRequire" /* 2127 */;
+import ChannelConstants from "ChannelConstants" /* 5173 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5487 */;
+import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5711 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5894 */;
+import PostConnectionCallbackStore from "PostConnectionCallbackStore" /* 5899 */;
+import Constants2 from "Constants" /* 5904 */;
+import PaymentConstants from "PaymentConstants" /* 6072 */;
+import PremiumPlanPurchasedStore from "PremiumPlanPurchasedStore" /* 6107 */;
+import BoostingActionCreators from "BoostingActionCreators" /* 6178 */;
+import QuestContent from "QuestContent" /* 6196 */;
+import AdPlacement from "AdPlacement" /* 6197 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 6667 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7779 */;
+import openUserSettings from "openUserSettings" /* 8354 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8430 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8434 */;
+import SettingsConstants from "SettingsConstants" /* 8571 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9340 */;
+import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 9442 */;
+import GameProfileActionCreators from "GameProfileActionCreators" /* 9497 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9502 */;
+import DisplayedInviteActionCreators from "DisplayedInviteActionCreators" /* 9607 */;
+import QuestUtils from "QuestUtils" /* 9821 */;
+import AnalyticsActions from "AnalyticsActions" /* 9830 */;
+import closeVoicePanelsDefault from "closeVoicePanels" /* 10003 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10817 */;
+import guild_templates_GuildTemplateActionCreatorsDefault from "guild_templates/GuildTemplateActionCreators" /* 12472 */;
+import Constants3 from "Constants" /* 12561 */;
+import ApplicationUtils from "ApplicationUtils" /* 12611 */;
+import BountyActionCreators from "BountyActionCreators" /* 14731 */;
+import openConjureProjectLinkSheetDefault from "openConjureProjectLinkSheet" /* 15292 */;
+import ShareScreenConstants from "ShareScreenConstants" /* 15450 */;
+import MidjourneyOnboardingUtils from "MidjourneyOnboardingUtils" /* 15457 */;
+import GuildSettingsPickerActionCreators from "GuildSettingsPickerActionCreators" /* 15490 */;
+import AgeKeyReturnHandler from "AgeKeyReturnHandler" /* 15604 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5941 */;
-import PremiumNitroNavigationStore from "PremiumNitroNavigationStore" /* 10440 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5957 */;
+import PremiumNitroNavigationStore from "PremiumNitroNavigationStore" /* 10450 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -61,9 +61,9 @@ let closure_17;
 let map1;
 let tmp;
 let tmp3;
-const authorizeCallbackDefault = tmp(12548);
-const FamilyCenterNativeUtils = tmp3(12739);
-const CreateGuildModalActionCreatorsDefault = tmp(13829);
+const authorizeCallbackDefault = tmp(12612);
+const FamilyCenterNativeUtils = tmp3(12805);
+const CreateGuildModalActionCreatorsDefault = tmp(13895);
 let closure_4 = ["code", "state"];
 PostConnectionCallbackStore.addPostConnectionCallback;
 let closure_9 = PremiumPlanPurchasedStore.handleMobileWebCheckoutStatus;
@@ -283,7 +283,7 @@ export default function handleSupportedURL(payload) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -340,7 +340,7 @@ export default function handleSupportedURL(payload) {
             return obj6;
           }
           inviteCode = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         } catch (tmp22) {
           inviteCode = 3;
           throw tmp22;
@@ -417,7 +417,7 @@ export default function handleSupportedURL(payload) {
               });
             } else {
               const obj3 = { callback: authorizeCallbackDefault };
-              const openOAuth2Modal = tmp4(12546).openOAuth2Modal;
+              const openOAuth2Modal = tmp4(12611).openOAuth2Modal;
               ApplicationUtils;
               let merged = Object.assign(payload.props);
               openOAuth2Modal(obj3);
@@ -436,7 +436,7 @@ export default function handleSupportedURL(payload) {
           pathname(null != remoteAuthFingerprint ? (() => {
             const obj = ModalActionCreatorsDefault;
             const obj2 = { remoteAuthFingerprint };
-            obj.pushLazy(asyncRequire(15424, dependencyMap.paths), obj2, "REMOTE_AUTH_MODAL");
+            obj.pushLazy(asyncRequire(15461, dependencyMap.paths), obj2, "REMOTE_AUTH_MODAL");
           }) : (() => {
             let paths;
             let tmp = inviteCode;
@@ -497,7 +497,7 @@ export default function handleSupportedURL(payload) {
                 const obj4 = { value, done: true };
                 return obj4;
               } else {
-                return { value: "IconComponent", done: "IconComponent" };
+                return { value: "JSON", done: null };
               }
             } else {
               try {
@@ -565,7 +565,7 @@ export default function handleSupportedURL(payload) {
                     const result = obj3.openGuildEventDetails(obj10);
                   }
                   c4 = 3;
-                  return { value: "IconComponent", done: "IconComponent" };
+                  return { value: "JSON", done: null };
                 }
               } catch (tmp34) {
                 c4 = 3;
@@ -596,7 +596,7 @@ export default function handleSupportedURL(payload) {
                 const obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "IconComponent", done: "IconComponent" };
+                return { value: "JSON", done: null };
               }
             } else {
               try {
@@ -642,7 +642,7 @@ export default function handleSupportedURL(payload) {
                   obj4.disconnectRemote();
                 }
                 c2 = 3;
-                return { value: "IconComponent", done: "IconComponent" };
+                return { value: "JSON", done: null };
               } catch (tmp36) {
                 c2 = 3;
                 throw tmp36;
@@ -707,7 +707,7 @@ export default function handleSupportedURL(payload) {
                 const obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "IconComponent", done: "IconComponent" };
+                return { value: "JSON", done: null };
               }
             } else {
               try {
@@ -806,7 +806,7 @@ export default function handleSupportedURL(payload) {
                   }
                 }
                 c8 = 3;
-                return { value: "IconComponent", done: "IconComponent" };
+                return { value: "JSON", done: null };
               } catch (tmp29) {
                 c8 = 3;
                 throw tmp29;
@@ -891,7 +891,7 @@ export default function handleSupportedURL(payload) {
                       const obj2 = { value, done: true };
                       return obj2;
                     } else {
-                      return { value: "IconComponent", done: "IconComponent" };
+                      return { value: "JSON", done: null };
                     }
                   } else {
                     try {
@@ -940,7 +940,7 @@ export default function handleSupportedURL(payload) {
                         }
                       }
                       inviteCode = 3;
-                      return { value: "IconComponent", done: "IconComponent" };
+                      return { value: "JSON", done: null };
                     } catch (tmp15) {
                       inviteCode = 3;
                       throw tmp15;

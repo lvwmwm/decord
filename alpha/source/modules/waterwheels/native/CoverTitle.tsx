@@ -1,16 +1,16 @@
-// Module ID: 18741
-// Function ID: 18742
+// Module ID: 18781
+// Function ID: 18782
 // Name: CoverTitle
-// Dependencies: [32, 19, 17, 21, 5310, 5831, 2]
+// Dependencies: [32, 19, 17, 21, 5315, 5846, 2]
 // Exports: default
 
-// Module 18741 (CoverTitle)
+// Module 18781 (CoverTitle)
 import react_native from "react-native" /* 17 */;
-import Text_Text from "Text/Text" /* 5831 */;
+import Text_Text from "Text/Text" /* 5846 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;

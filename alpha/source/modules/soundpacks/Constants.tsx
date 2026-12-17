@@ -1,9 +1,9 @@
-// Module ID: 11031
-// Function ID: 11032
+// Module ID: 11041
+// Function ID: 11042
 // Name: Constants
 // Dependencies: [2]
 
-// Module 11031 (Constants)
+// Module 11041 (Constants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/soundpacks/Constants.tsx");

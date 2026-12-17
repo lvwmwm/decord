@@ -1,11 +1,11 @@
-// Module ID: 15796
-// Function ID: 15797
+// Module ID: 15834
+// Function ID: 15835
 // Name: MentionBadgeColorsExperiment
-// Dependencies: [1454, 2]
+// Dependencies: [1455, 2]
 // Exports: getMentionBadgeColorsConfig, useMentionBadgeColorsConfig
 
-// Module 15796 (MentionBadgeColorsExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 15834 (MentionBadgeColorsExperiment)
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 let obj = { name: "2026-12-contextual-mention-badge-colors", kind: "user", defaultConfig: { enabled: false, colorUnreadBar: false }, variations: { 0: { enabled: false, colorUnreadBar: false }, 1: { enabled: true, colorUnreadBar: true }, 2: { enabled: true, colorUnreadBar: true } } };

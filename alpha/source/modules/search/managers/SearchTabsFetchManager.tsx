@@ -1,14 +1,14 @@
-// Module ID: 12075
-// Function ID: 12076
+// Module ID: 12086
+// Function ID: 12087
 // Name: SearchTabsFetchManager
-// Dependencies: [109, 9190, 1071, 12076, 12077, 2]
+// Dependencies: [109, 9200, 1071, 12087, 12088, 2]
 
-// Module 12075 (SearchTabsFetchManager)
+// Module 12086 (SearchTabsFetchManager)
 import Constants from "Constants" /* 1071 */;
-import AbstractSearchFetchManager2 from "AbstractSearchFetchManager" /* 12076 */;
-import SearchFetcher from "SearchFetcher" /* 12077 */;
+import AbstractSearchFetchManager2 from "AbstractSearchFetchManager" /* 12087 */;
+import SearchFetcher from "SearchFetcher" /* 12088 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
-import SearchConstants from "SearchConstants" /* 9190 */;
+import SearchConstants from "SearchConstants" /* 9200 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

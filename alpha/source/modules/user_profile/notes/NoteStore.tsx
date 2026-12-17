@@ -1,12 +1,12 @@
-// Module ID: 15818
-// Function ID: 15819
+// Module ID: 15856
+// Function ID: 15857
 // Name: NoteStore
-// Dependencies: [5175, 5178, 5186, 2]
+// Dependencies: [5180, 5183, 5191, 2]
 
-// Module 15818 (NoteStore)
-import LibdiscoreStore2 from "LibdiscoreStore" /* 5178 */;
-import libdiscoreExperiments from "libdiscoreExperiments" /* 5186 */;
-import PlainRecord from "PlainRecord" /* 5175 */;
+// Module 15856 (NoteStore)
+import LibdiscoreStore2 from "LibdiscoreStore" /* 5183 */;
+import libdiscoreExperiments from "libdiscoreExperiments" /* 5191 */;
+import PlainRecord from "PlainRecord" /* 5180 */;
 import size from "module_2" /* 2 */;
 
 let TypeTag;

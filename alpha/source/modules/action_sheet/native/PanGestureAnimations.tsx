@@ -1,15 +1,15 @@
-// Module ID: 14676
-// Function ID: 14677
+// Module ID: 14715
+// Function ID: 14716
 // Name: PanGestureAnimations
-// Dependencies: [1189, 5842, 5857, 1660, 7094, 2]
+// Dependencies: [1189, 5857, 5872, 1661, 7109, 2]
 // Exports: default
 
-// Module 14676 (PanGestureAnimations)
+// Module 14715 (PanGestureAnimations)
 import native from "native" /* 1189 */;
-import _mod1660 from "module_1660" /* 1660 */;
-import spring_spring from "spring/spring" /* 5842 */;
-import timing_timing from "timing/timing" /* 5857 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7094 */;
+import _mod1661 from "module_1661" /* 1661 */;
+import spring_spring from "spring/spring" /* 5857 */;
+import timing_timing from "timing/timing" /* 5872 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7109 */;
 import size from "module_2" /* 2 */;
 
 let _Math, flag, obj1, obj3, obj5, result1, result2, set, sum, tmp10Result, tmp4Result, tmp9Result, translationX, velocityX;
@@ -192,9 +192,9 @@ export default function usePanGesture(swipeVelocityThreshold) {
     vertical = true;
   }
   const isGestureInProgress = swipeVelocityThreshold.isGestureInProgress;
-  let obj = _mod1660;
+  let obj = _mod1661;
   const sharedValue = obj.useSharedValue(0);
-  let obj2 = _mod1660;
+  let obj2 = _mod1661;
   const sharedValue1 = obj2.useSharedValue(0);
   const Gesture = LegacyBaseButton.Gesture;
   const items = [closure_5, sharedValue, translate, sharedValue1, isGestureInProgress, onStart];

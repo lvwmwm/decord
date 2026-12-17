@@ -1,30 +1,30 @@
-// Module ID: 18869
-// Function ID: 18870
+// Module ID: 18910
+// Function ID: 18911
 // Name: ManageAccountsModal
-// Dependencies: [32, 5, 19, 17, 502, 5366, 1390, 13511, 13512, 18870, 1071, 21, 10773, 5310, 575, 504, 1189, 5739, 1114, 13515, 6936, 17593, 15465, 1660, 5857, 5971, 1259, 7695, 18871, 15473, 13521, 18872, 6933, 8325, 12071, 7439, 9168, 10783, 18368, 5979, 7393, 18367, 2]
+// Dependencies: [32, 5, 19, 17, 502, 5371, 1391, 13577, 13578, 18911, 1071, 21, 10783, 5315, 575, 504, 1189, 5754, 1114, 13581, 6951, 17629, 15502, 1661, 5872, 5987, 1259, 7710, 18912, 15510, 13587, 18913, 6948, 8333, 12082, 7454, 9178, 10793, 18407, 5995, 7408, 18406, 2]
 
-// Module 18869 (ManageAccountsModal)
+// Module 18910 (ManageAccountsModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5739 */;
-import HeaderShared from "HeaderShared" /* 9168 */;
-import getNavigationModalPresentationDefault from "getNavigationModalPresentation" /* 10783 */;
-import MultiAccountStore from "MultiAccountStore" /* 13511 */;
-import MultiAccountActionCreatorsAll from "MultiAccountActionCreators" /* 13515 */;
-import ManageAccountsConstants from "ManageAccountsConstants" /* 18870 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5754 */;
+import HeaderShared from "HeaderShared" /* 9178 */;
+import getNavigationModalPresentationDefault from "getNavigationModalPresentation" /* 10793 */;
+import MultiAccountStore from "MultiAccountStore" /* 13577 */;
+import MultiAccountActionCreatorsAll from "MultiAccountActionCreators" /* 13581 */;
+import ManageAccountsConstants from "ManageAccountsConstants" /* 18911 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import StreamerModeStore from "StreamerModeStore" /* 5366 */;
-import UserStore from "UserStore" /* 1390 */;
-import Constants_mod from "Constants" /* 13512 */;
+import StreamerModeStore from "StreamerModeStore" /* 5371 */;
+import UserStore from "UserStore" /* 1391 */;
+import Constants_mod from "Constants" /* 13578 */;
 import Constants_mod2 from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import NativeStackView from "NativeStackView" /* 10773 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import NativeStackView from "NativeStackView" /* 10783 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -68,7 +68,7 @@ function RemoveMultiAccountUserButton(user) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -108,7 +108,7 @@ function RemoveMultiAccountUserButton(user) {
               obj.removeAccount(closure_128_0.id);
             }
             c2 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp10) {
           c2 = 3;
@@ -149,10 +149,10 @@ function RemoveMultiAccountUserButton(user) {
         },
       children: closure_18(CircleMinusIcon, obj4)
     };
-    const PressableOpacity = tmp(6936).PressableOpacity;
+    const PressableOpacity = tmp(6951).PressableOpacity;
     intl = tmp(1114).intl;
     obj4 = { color: nativeDefault.colors.ICON_FEEDBACK_CRITICAL };
-    CircleMinusIcon = tmp(17593).CircleMinusIcon;
+    CircleMinusIcon = tmp(17629).CircleMinusIcon;
     return closure_18(PressableOpacity, obj3);
   }
 }

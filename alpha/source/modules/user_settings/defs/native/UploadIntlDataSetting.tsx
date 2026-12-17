@@ -1,20 +1,20 @@
-// Module ID: 17833
-// Function ID: 17834
+// Module ID: 17869
+// Function ID: 17870
 // Name: UploadIntlDataSetting
-// Dependencies: [5, 17, 1071, 21, 560, 1266, 1381, 1118, 1153, 1114, 1382, 1288, 6022, 6044, 11962, 12586, 17008, 2]
+// Dependencies: [5, 17, 1071, 21, 560, 1266, 1381, 1118, 1153, 1114, 1382, 1288, 6037, 6059, 11972, 12650, 17044, 2]
 
-// Module 17833 (UploadIntlDataSetting)
+// Module 17869 (UploadIntlDataSetting)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import AssetJsonUtils from "AssetJsonUtils" /* 1118 */;
 import AssetRegistry from "AssetRegistry" /* 1153 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import FileUpIcon from "FileUpIcon" /* 12586 */;
-import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 17008 */;
+import FileUpIcon from "FileUpIcon" /* 12650 */;
+import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 17044 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
 import module_560 from "module_560" /* 560 */;
-import SettingBuilders from "SettingBuilders" /* 11962 */;
+import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5;
@@ -41,7 +41,7 @@ let obj = function _serializeIntlData() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       let tmp32;
@@ -174,7 +174,7 @@ obj = function _handleUploadIntlDataSettingPress() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -260,7 +260,7 @@ obj = function _handleUploadIntlDataSettingPress() {
           c3 = 0;
           onUploadIntlDataRequestFinish();
           c5 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp28) {
         url = tmp28;

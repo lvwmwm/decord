@@ -1,9 +1,9 @@
-// Module ID: 1404
-// Function ID: 1405
+// Module ID: 1405
+// Function ID: 1406
 // Name: safety_state
-// Dependencies: [32, 1199, 1228, 1405, 1229, 2]
+// Dependencies: [32, 1199, 1228, 1406, 1229, 2]
 
-// Module 1404 (safety_state)
+// Module 1405 (safety_state)
 import _mod1199 from "module_1199" /* 1199 */;
 import timestamp from "timestamp" /* 1228 */;
 import wrappers from "wrappers" /* 1229 */;
@@ -574,7 +574,7 @@ class SafetyState$Type extends MessageType6 {
     return tmp2;
   }
   create(partialSettings) {
-    obj = { state: { oneofKind: "fileBytes" }, reason: 0, annotations: [] };
+    obj = { state: { oneofKind: "isArray" }, reason: 0, annotations: [] };
     const _Object = Object;
     obj2 = { enumerable: false, value: this };
     _Object.defineProperty(obj, _mod1199.MESSAGE_TYPE, obj2);

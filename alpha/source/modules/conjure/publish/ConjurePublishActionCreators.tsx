@@ -1,25 +1,25 @@
-// Module ID: 10928
-// Function ID: 10929
+// Module ID: 10938
+// Function ID: 10939
 // Name: ConjurePublishActionCreators
-// Dependencies: [5, 7885, 5500, 1390, 5489, 7897, 1071, 7952, 1288, 7884, 572, 7933, 10929, 7916, 10930, 7964, 7917, 2]
+// Dependencies: [5, 7900, 5506, 1391, 5495, 7912, 1071, 7968, 1288, 7899, 572, 7949, 5434, 10939, 5496, 7934, 7931, 10940, 7980, 7932, 2]
 // Exports: refreshPreviewApplication, refreshPublishedProject, trackPublishFailed, unpublishLiveApp
 
-// Module 10928 (ConjurePublishActionCreators)
+// Module 10938 (ConjurePublishActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7884 */;
-import ApplicationWidgetConfigActions from "ApplicationWidgetConfigActions" /* 7916 */;
-import UserApplicationIdentityActionCreatorsDefault from "UserApplicationIdentityActionCreators" /* 7917 */;
-import ConjureAnalytics from "ConjureAnalytics" /* 7952 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7899 */;
+import ApplicationWidgetConfigActions from "ApplicationWidgetConfigActions" /* 7931 */;
+import UserApplicationIdentityActionCreatorsDefault from "UserApplicationIdentityActionCreators" /* 7932 */;
+import ConjureAnalytics from "ConjureAnalytics" /* 7968 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7885 */;
-import FramesStore from "FramesStore" /* 5500 */;
-import UserStore from "UserStore" /* 1390 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5489 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7897 */;
+import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7900 */;
+import FramesStore from "FramesStore" /* 5506 */;
+import UserStore from "UserStore" /* 1391 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5495 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7912 */;
 import size from "module_2" /* 2 */;
 
-let also_remove_preview_bot, body, closure_4, delete_channels;
+let also_remove_preview_bot, closure_4, delete_channels;
 
 function unpublishProject() {
   return obj(...arguments);
@@ -44,7 +44,7 @@ let obj = function _unpublishProject() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -64,7 +64,7 @@ let obj = function _unpublishProject() {
               ({ guildId: c1, alsoRemovePreviewBot: c2, deleteChannels: c3 } = closure_1);
               c6 = 1;
               c7 = 1;
-              return { value: "format", done: 1 };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === c6) {
             if (arg0 === 1) {
@@ -138,7 +138,7 @@ obj = function _unpublishLiveApp() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -228,15 +228,14 @@ obj = function _unpublishLiveApp() {
 };
 obj = function _refreshPublishedProject() {
   obj = _asyncToGenerator(async (arg0, arg1) => {
-    let closure_2;
     let closure_0 = arg0;
     let isPreview = arg1;
-    let c4 = 0;
     let c5 = 0;
+    let c6 = 0;
     const iter = (async (arg0, value) => {
-      let obj7;
-      if (c5 === 2) {
-        c5 = 3;
+      let obj14;
+      if (c6 === 2) {
+        c6 = 3;
         throw new TypeError("Generator functions may not be called on executing generators");
       } else if (tmp3 === 3) {
         if (arg0 === 1) {
@@ -244,128 +243,187 @@ obj = function _refreshPublishedProject() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
           let project2;
           let application_id2;
+          let c4;
+          let closure_6;
+          let body;
+          let project;
+          let share_links_enabled;
           let application_id;
-          c5 = 2;
-          if (0 === c4) {
+          let someResult1;
+          c6 = 2;
+          if (0 === c5) {
             if (arg0 === 1) {
-              c5 = 3;
+              c6 = 3;
               throw value;
             } else if (arg0 === 2) {
-              c5 = 3;
+              c6 = 3;
               return { value, done: true };
             } else {
-              closure_3 = tmp4;
+              closure_4 = tmp4;
+              closure_3 = tmp;
               isPreview = undefined;
               isPreview = isPreview.isPreview;
               project2 = undefined;
               application_id2 = undefined;
+              c4 = undefined;
               value = undefined;
+              closure_6 = undefined;
               body = undefined;
+              project = undefined;
+              share_links_enabled = undefined;
               application_id = undefined;
-              c4 = 1;
+              someResult1 = undefined;
               c5 = 1;
-              return { value: "format", done: 1 };
+              c6 = 1;
+              return { value: "formatToPlainString", done: true };
             }
-          } else if (1 === c4) {
+          } else if (1 === c5) {
             if (arg0 === 1) {
-              c5 = 3;
+              c6 = 3;
               throw value;
             } else if (arg0 === 2) {
-              c5 = 3;
+              c6 = 3;
               return { value, done: true };
             } else {
-              project2 = closure_131_7.getProject(closure_0);
-              let tmp22 = null;
+              project2 = closure_132_7.getProject(closure_0);
+              let tmp68 = null;
               if (null != project2) {
                 if (isPreview) {
-                  application_id2 = tmp21.preview_application_id;
+                  application_id2 = tmp67.preview_application_id;
                 } else {
-                  application_id2 = tmp21.application_id;
+                  application_id2 = tmp67.application_id;
                 }
-                tmp22 = application_id2;
+                tmp68 = application_id2;
               }
-              application_id2 = tmp22;
+              application_id2 = tmp68;
               let someResult = !isPreview;
               if (!someResult) {
-                const allFrames = closure_131_5.getAllFrames();
+                const allFrames = closure_132_5.getAllFrames();
                 someResult = allFrames.some((applicationId) => applicationId.applicationId === closure_1_3);
               }
               c4 = someResult;
-              let tmp31 = null;
+              let tmp77 = null;
               if (null != application_id2) {
-                tmp31 = closure_131_14(application_id2, isPreview, c4);
+                tmp77 = closure_132_14(application_id2, isPreview, c4);
               }
-              value = tmp31;
-              c4 = 2;
-              c5 = 1;
-              const obj5 = {
-                value: obj7.queueConjureProjectSave(closure_0, () => {
-                          obj = closure_0(closure_2[9]);
+              value = tmp77;
+              const obj13 = closure_132_0(closure_132_2[12]);
+              obj13.ignoreErrors(value);
+              c5 = 2;
+              c6 = 1;
+              const obj10 = {
+                value: obj14.queueConjureProjectSave(closure_0, () => {
+                          obj = closure_0(c2[9]);
                           return obj.getProject(closure_1_0);
                         }),
                 done: false
               };
-              obj7 = closure_131_0(closure_131_2[12]);
-              return obj5;
+              obj14 = closure_132_0(closure_132_2[13]);
+              return obj10;
             }
           } else {
-            if (2 === c4) {
+            if (2 === c5) {
               if (arg0 === 1) {
-                c5 = 3;
+                c6 = 3;
                 throw value;
               } else if (arg0 === 2) {
-                c5 = 3;
+                c6 = 3;
                 return { value, done: true };
               } else {
-                body = value;
-                const project = body.body.project;
+                closure_6 = value;
+                body = closure_6.body;
+                project = body.project;
+                share_links_enabled = body.share_links_enabled;
+                let isExternalAppProjectResult = !closure_6.ok;
+                if (!isExternalAppProjectResult) {
+                  const obj3 = closure_132_0(closure_132_2[14]);
+                  isExternalAppProjectResult = !obj3.isFullConjureProjectRecord(project);
+                }
+                if (!isExternalAppProjectResult) {
+                  const obj4 = closure_132_0(closure_132_2[14]);
+                  isExternalAppProjectResult = obj4.isExternalAppProject(project);
+                }
+                if (!isExternalAppProjectResult) {
+                  const obj5 = closure_132_0(closure_132_2[14]);
+                  isExternalAppProjectResult = !obj5.isProjectPublic(project) && true !== share_links_enabled;
+                  const tmp22 = !obj5.isProjectPublic(project) && true !== share_links_enabled;
+                }
+                if (!isExternalAppProjectResult) {
+                  let usesPreviewAppResult = isPreview;
+                  if (usesPreviewAppResult) {
+                    const obj6 = closure_132_0(closure_132_2[14]);
+                    usesPreviewAppResult = obj6.usesPreviewApp(project);
+                  }
+                  if (usesPreviewAppResult) {
+                    const supported_surfaces = project.supported_surfaces;
+                    let length;
+                    if (supported_surfaces != null) {
+                      length = supported_surfaces.length;
+                    }
+                    c2 = length;
+                    if (length == null) {
+                      c2 = 0;
+                    }
+                    usesPreviewAppResult = 0 !== c2;
+                  }
+                  isExternalAppProjectResult = usesPreviewAppResult;
+                }
+                if (!isExternalAppProjectResult) {
+                  const obj7 = closure_132_0(closure_132_2[15]);
+                  obj7.prepareShareDemo(closure_0);
+                }
                 if (isPreview) {
-                  application_id = project.preview_application_id;
+                  application_id = tmp44.preview_application_id;
                 } else {
-                  application_id = project.application_id;
+                  application_id = tmp44.application_id;
                 }
                 if (null != application_id) {
                   if (application_id === application_id2) {
                     if (null != value) {
-                      c4 = 3;
-                      c5 = 1;
+                      c5 = 3;
+                      c6 = 1;
                       return { value, done: false };
                     }
                   }
-                  c4 = 4;
-                  c5 = 1;
-                  const obj9 = { value: closure_131_14(application_id, isPreview, c4), done: false };
-                  return obj9;
+                  someResult1 = !isPreview;
+                  if (!someResult1) {
+                    const allFrames1 = closure_132_5.getAllFrames();
+                    someResult1 = allFrames1.some((applicationId) => applicationId.applicationId === closure_1_10);
+                  }
+                  c5 = 4;
+                  c6 = 1;
+                  const obj15 = { value: closure_132_14(application_id, isPreview, someResult1), done: false };
+                  return obj15;
                 }
               }
-            } else if (3 === c4) {
+            } else if (3 === c5) {
               if (arg0 === 1) {
-                c5 = 3;
+                c6 = 3;
                 throw value;
               } else if (arg0 === 2) {
-                c5 = 3;
+                c6 = 3;
                 return { value, done: true };
               }
             } else if (arg0 === 1) {
-              c5 = 3;
+              c6 = 3;
               throw value;
             } else if (arg0 === 2) {
-              c5 = 3;
+              c6 = 3;
               obj = { value, done: true };
               return obj;
             }
-            c5 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            c6 = 3;
+            return { value: "JSON", done: null };
           }
-        } catch (tmp45) {
-          c5 = 3;
-          throw tmp45;
+        } catch (tmp95) {
+          c6 = 3;
+          throw tmp95;
         }
       }
     })();
@@ -396,7 +454,7 @@ obj = function _refreshPublishedApplication() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -439,10 +497,10 @@ obj = function _refreshPublishedApplication() {
             const tmp33 = closure_2;
             if (tmp33) {
               if (closure_1) {
-                const tmp7Result = closure_132_0(closure_132_2[14]);
+                const tmp7Result = closure_132_0(closure_132_2[17]);
                 const result = tmp7Result.reloadAppFramesAfterDeploy(applicationId);
               } else {
-                const tmp7Result2 = closure_132_0(closure_132_2[15]);
+                const tmp7Result2 = closure_132_0(closure_132_2[18]);
                 const result1 = tmp7Result2.reloadConjureAppFrames(applicationId, { refresh: true });
               }
             }
@@ -456,7 +514,7 @@ obj = function _refreshPublishedApplication() {
               refreshUserApplicationIdentities(id);
             }
             c6 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp28) {
           c6 = 3;
@@ -481,7 +539,7 @@ obj = function _refreshUserApplicationIdentities() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -518,7 +576,7 @@ obj = function _refreshUserApplicationIdentities() {
             c3 = 0;
           }
           c1 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp7) {
         if (0 === c3) {

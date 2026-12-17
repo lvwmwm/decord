@@ -1,7 +1,7 @@
 // Module ID: 1389
 // Function ID: 1390
 // Name: ApexLaunchLatch
-// Dependencies: [32, 502, 1082, 4, 510, 1254, 1255, 1256, 2]
+// Dependencies: [32, 502, 1082, 4, 510, 1254, 1255, 1368, 1390, 1256, 2]
 
 // Module 1389 (ApexLaunchLatch)
 import logger_Logger from "logger/Logger" /* 4 */;
@@ -14,7 +14,8 @@ import _slicedToArray from "_slicedToArray" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 
-let map, set;
+const require = globalThis.__r;
+let _instance_members_initializer_ApexLaunchLatchController_, _require, map, set;
 
 function copy(arg0) {
   return JSON.parse(JSON.stringify(arg0));
@@ -45,7 +46,7 @@ function mergeReceipt(receipt, applied2) {
   return flag;
 }
 const WebAnalyticsEvents = Constants.WebAnalyticsEvents;
-const apexLaunchLatch = "apexLaunchLatch";
+let apexLaunchLatch = "apexLaunchLatch";
 const logger = new logger_Logger.Logger("ApexLaunchLatch");
 class StorageLaunchLatchBackend {
   constructor() {
@@ -92,17 +93,17 @@ class StorageLaunchLatchBackend {
       logger.error("Unable to save launch latch", tmp6);
     }
   }
-  recordReceipt(value) {
+  recordReceipt(applied2) {
     const self = this;
     const items = [, , ];
-    ({ kind: arr[0], unitId: arr[1], experimentName: arr[2] } = value);
+    ({ kind: arr[0], unitId: arr[1], experimentName: arr[2] } = applied2);
     const json = JSON.stringify(items);
     const recordedReceipts = this.recordedReceipts;
-    value = recordedReceipts.get(json);
+    let value = recordedReceipts.get(json);
     if (null == value) {
       const _JSON = JSON;
       const _JSON2 = JSON;
-      const parsed = JSON.parse(JSON.stringify(value));
+      const parsed = JSON.parse(JSON.stringify(applied2));
       const recordedReceipts2 = self.recordedReceipts;
       const result = recordedReceipts2.set(json, parsed);
       value = parsed;
@@ -125,10 +126,10 @@ class StorageLaunchLatchBackend {
 }
 const prototype = StorageLaunchLatchBackend.prototype;
 class ApexLaunchLatch {
-  constructor(arg0) {
+  constructor(libdiscoreLaunchLatchBackend) {
     let obj3;
-    let obj = arg0;
-    if (arg0 === undefined) {
+    let obj = libdiscoreLaunchLatchBackend;
+    if (libdiscoreLaunchLatchBackend === undefined) {
       const self = this;
       if (typeof StorageLaunchLatchBackend === "function") {
         const merged = Object.assign({ receipts: null, recordedReceipts: null });
@@ -153,18 +154,26 @@ class ApexLaunchLatch {
       loadResult = obj2;
       obj3 = { user: {}, installation: {} };
     }
-    merged1.pending = JSON.parse(JSON.stringify(loadResult));
-    merged1.active = JSON.parse(JSON.stringify(merged1.pending));
+    merged1.active = JSON.parse(JSON.stringify(loadResult));
+    const loadPending = obj.loadPending;
+    let pending;
+    if (loadPending != null) {
+      pending = loadPending();
+    }
+    if (pending == null) {
+      pending = merged1.active;
+    }
+    merged1.pending = JSON.parse(JSON.stringify(pending));
     merged1.launchUserId = merged1.active.activeUserId;
-    let tmp8;
+    let tmp9;
     if (null != merged1.launchUserId) {
-      tmp8 = merged1.active.units.user[merged1.launchUserId];
+      tmp9 = merged1.active.units.user[merged1.launchUserId];
     }
     let parsed;
-    if (null != tmp8) {
+    if (null != tmp9) {
       const _JSON = JSON;
       const _JSON2 = JSON;
-      parsed = JSON.parse(JSON.stringify(tmp8));
+      parsed = JSON.parse(JSON.stringify(tmp9));
     }
     merged1.launchUserEvaluation = parsed;
     return merged1;
@@ -249,120 +258,149 @@ class ApexLaunchLatch {
     return hasItem;
   }
   read(kind, arg1, experimentName, arg3, arg4) {
-    let tmp12;
-    let tmp15;
-    let tmp16;
+    let str2;
+    let tmp19;
+    let tmp22;
+    let tmp23;
     let tmp2 = tmp;
     if (tmp2) {
       tmp2 = null == arg1 || "" === arg1;
       const tmp4 = null == arg1 || "" === arg1;
     }
     const self = this;
-    let tmp5 = arg3;
     const combined = "" + kind + ":" + experimentName;
     const frozen = this.frozen;
-    let value = frozen.get(combined);
+    const value = frozen.get(combined);
     let flag = false;
+    let tmp7 = value;
     if (null == value) {
+      flag = false;
+      tmp7 = value;
+      if (null != self.backend.read) {
+        const backend = self.backend;
+        let readResult = backend.read(kind, arg1, experimentName, false);
+        let flag3 = false;
+        if (null == readResult) {
+          let launchUserId = arg1;
+          if ("user" === kind) {
+            launchUserId = self.launchUserId;
+          }
+          const obj = { kind, unitId: launchUserId, experimentName, locations: [], applied: false, suppression: str2 };
+          if (null == launchUserId) {
+            str2 = "latch_no_unit";
+          } else {
+            str2 = "latch_no_record";
+          }
+          flag3 = true;
+          readResult = obj;
+        }
+        const frozen2 = self.frozen;
+        const result = frozen2.set(combined, readResult);
+        flag = flag3;
+        tmp7 = readResult;
+      }
+    }
+    let tmp14 = arg3;
+    if (null == tmp7) {
       let launchUserEvaluation;
-      let tmp8;
-      let launchUserId = arg1;
+      let tmp15;
+      let launchUserId2 = arg1;
       if ("user" === kind) {
-        launchUserId = self.launchUserId;
+        launchUserId2 = self.launchUserId;
       }
       if ("user" === kind) {
         launchUserEvaluation = self.launchUserEvaluation;
-      } else if (null != launchUserId) {
-        launchUserEvaluation = self.active.units.installation[launchUserId];
+      } else if (null != launchUserId2) {
+        launchUserEvaluation = self.active.units.installation[launchUserId2];
       }
       if (launchUserEvaluation != null) {
         const assignments = launchUserEvaluation.assignments;
-        const obj = _modDef1254;
-        tmp8 = assignments[obj.v3(obj, experimentName)];
+        const obj2 = _modDef1254;
+        tmp15 = assignments[obj2.v3(obj2, experimentName)];
       }
-      let str3 = "latch_no_unit";
-      if (null != launchUserId) {
-        str3 = "latch_no_unit";
-        if ("" !== launchUserId) {
-          let str4;
-          if (null == tmp8) {
-            str4 = "latch_no_record";
+      let str4 = "latch_no_unit";
+      if (null != launchUserId2) {
+        str4 = "latch_no_unit";
+        if ("" !== launchUserId2) {
+          let str5;
+          if (null == tmp15) {
+            str5 = "latch_no_record";
           }
-          str3 = str4;
+          str4 = str5;
         }
       }
-      const obj2 = { kind, unitId: launchUserId, experimentName, evaluationId: tmp12, assignment: tmp15, locations: [], applied: tmp16, suppression: str3 };
-      tmp12 = undefined;
-      if (null == str3) {
+      const obj3 = { kind, unitId: launchUserId2, experimentName, evaluationId: tmp19, assignment: tmp22, locations: [], applied: tmp23, suppression: str4 };
+      tmp19 = undefined;
+      if (null == str4) {
         let isOverride;
-        if (tmp8 != null) {
-          isOverride = tmp8.isOverride;
+        if (tmp15 != null) {
+          isOverride = tmp15.isOverride;
         }
         if (true !== isOverride) {
           let evaluationId;
           if (launchUserEvaluation != null) {
             evaluationId = launchUserEvaluation.evaluationId;
           }
-          tmp12 = evaluationId;
+          tmp19 = evaluationId;
         }
       }
-      tmp15 = undefined;
-      if (null == str3) {
-        tmp15 = tmp8;
+      tmp22 = undefined;
+      if (null == str4) {
+        tmp22 = tmp15;
       }
-      tmp16 = tmp5;
-      if (tmp16) {
-        tmp16 = tmp2 || arg1 === launchUserId;
+      tmp23 = tmp14;
+      if (tmp23) {
+        tmp23 = tmp2 || arg1 === launchUserId2;
       }
-      if (tmp16) {
-        tmp16 = tmp11;
+      if (tmp23) {
+        tmp23 = tmp18;
       }
-      if (tmp16) {
+      if (tmp23) {
         let isOverride1;
-        if (tmp8 != null) {
-          isOverride1 = tmp8.isOverride;
+        if (tmp15 != null) {
+          isOverride1 = tmp15.isOverride;
         }
-        tmp16 = true !== isOverride1;
+        tmp23 = true !== isOverride1;
       }
-      const frozen2 = self.frozen;
-      const result = frozen2.set(combined, obj2);
+      const frozen3 = self.frozen;
+      const result1 = frozen3.set(combined, obj3);
       flag = true;
-      value = obj2;
+      tmp7 = obj3;
     }
     if (!tmp2) {
-      tmp2 = arg1 === value.unitId;
+      tmp2 = arg1 === tmp7.unitId;
     }
-    let tmp20 = null != arg4 && tmp2;
-    if (tmp20) {
-      const locations = value.locations;
-      tmp20 = !locations.includes(arg4);
+    let tmp27 = null != arg4 && tmp2;
+    if (tmp27) {
+      const locations = tmp7.locations;
+      tmp27 = !locations.includes(arg4);
     }
-    if (tmp20) {
-      const locations1 = value.locations;
+    if (tmp27) {
+      const locations1 = tmp7.locations;
       locations1.push(arg4);
       flag = true;
     }
-    if (tmp5) {
-      tmp5 = tmp2;
+    if (tmp14) {
+      tmp14 = tmp2;
     }
-    if (tmp5) {
-      tmp5 = !value.applied;
+    if (tmp14) {
+      tmp14 = !tmp7.applied;
     }
-    if (tmp5) {
-      tmp5 = null != value.assignment;
+    if (tmp14) {
+      tmp14 = null != tmp7.assignment;
     }
-    if (tmp5) {
-      tmp5 = !value.assignment.isOverride;
+    if (tmp14) {
+      tmp14 = !tmp7.assignment.isOverride;
     }
-    if (tmp5) {
-      value.applied = true;
+    if (tmp14) {
+      tmp7.applied = true;
       flag = true;
     }
     if (flag) {
-      const backend = self.backend;
-      backend.recordReceipt(value);
+      const backend2 = self.backend;
+      backend2.recordReceipt(tmp7);
     }
-    return value;
+    return tmp7;
   }
   appliedUsers() {
     const frozen = this.frozen;
@@ -376,30 +414,70 @@ class ApexLaunchLatch {
 }
 const prototype2 = ApexLaunchLatch.prototype;
 let result = size.fileFinishedImporting("modules/experiments/apex/ApexLaunchLatch.tsx");
+_instance_members_initializer_ApexLaunchLatchController_ = function() {
+  this.latchUserId = null;
+  this.latchInstallationId = null;
+  this.lastLatchUserId = null;
+  this.appliedLatchUsers = new Map();
+  new Map();
+  this.authenticatedUsers = new Set();
+  new Set();
+  this.accountSwitchSuppressions = new Set();
+  new Set();
+  this.receiptStates = new Map();
+  new Map();
+};
 class ApexLaunchLatchController {
-  constructor(host, track, arg2) {
-    let closure_0 = host;
+  constructor(host, track, libdiscoreLaunchLatchBackend) {
+    function clearStorageLaunchLatch() {
+      try {
+        const Storage = host(dependencyMap[4]).Storage;
+        Storage.remove(apexLaunchLatch);
+      } catch (tmp5) {
+        logger.error("Unable to clear the Storage launch latch", tmp5);
+      }
+    }
+    _require = host;
     let fn = arg3;
     if (arg3 === undefined) {
-      fn = function c() {
+      fn = function h() {
         const obj = ApexLaunchLatchFlags;
         return obj.resolveLaunchLatchFlags(host);
       };
     }
-    const merged = Object.assign({ latchUserId: null, latchInstallationId: null, lastLatchUserId: null, appliedLatchUsers: null, authenticatedUsers: null, accountSwitchSuppressions: null, receiptStates: null });
-    merged[3] = new Map();
-    new Map();
-    merged[4] = new Set();
-    new Set();
-    merged[5] = new Set();
-    new Set();
-    merged[6] = new Map();
-    merged.host = host;
-    merged.track = track;
-    merged.getLaunchLatchFlags = fn;
-    new Map();
-    merged.latch = new ApexLaunchLatch(arg2);
-    return merged;
+    let obj = Object.create(new.target.prototype);
+    _instance_members_initializer_ApexLaunchLatchController_();
+    obj.host = host;
+    obj.track = track;
+    obj.getLaunchLatchFlags = fn;
+    if (null == libdiscoreLaunchLatchBackend) {
+      if (obj.getLaunchLatchFlags().libdiscoreBackend) {
+        try {
+          const obj2 = require("shim");
+          const getApexLaunchLatch = obj2.getApexLaunchLatch;
+          apexLaunchLatch = undefined;
+          const tmp2 = _require;
+          if (obj2.isLibdiscoreInitialized()) {
+            apexLaunchLatch = getApexLaunchLatch();
+          }
+          if (null != apexLaunchLatch) {
+            const self = this;
+            const self2 = this;
+            libdiscoreLaunchLatchBackend = new tmp2(1390).LibdiscoreLaunchLatchBackend(tmp5);
+            const self3 = this;
+            if (!libdiscoreLaunchLatchBackend.hasLoadFailure) {
+              obj.latch = new ApexLaunchLatch(libdiscoreLaunchLatchBackend);
+              clearStorageLaunchLatch();
+              return obj;
+            }
+          }
+        } catch (tmp12) {
+          logger.error("Unable to initialize libdiscore launch latch", tmp12);
+        }
+      }
+    }
+    obj.latch = new ApexLaunchLatch(libdiscoreLaunchLatchBackend);
+    return obj;
   }
   updateUnits() {
     const obj = ApexUnitUtils;

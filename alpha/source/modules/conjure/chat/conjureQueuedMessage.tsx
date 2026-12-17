@@ -1,21 +1,21 @@
-// Module ID: 19409
-// Function ID: 19410
+// Module ID: 19440
+// Function ID: 19441
 // Name: conjureQueuedMessage
-// Dependencies: [19, 7877, 7951, 504, 1114, 4451, 2]
+// Dependencies: [19, 7892, 7967, 504, 1114, 4454, 2]
 // Exports: queuedMessageActionHandler, queuedPreview, queuedUserMessages, useConjureQueuedMessages, useConjureQueuedSteerable
 
-// Module 19409 (conjureQueuedMessage)
+// Module 19440 (conjureQueuedMessage)
 import intl2 from "intl" /* 1114 */;
-import _modDef4451 from "module_4451" /* 4451 */;
-import conjureChatConnection from "conjureChatConnection" /* 7951 */;
+import _modDef4454 from "module_4454" /* 4454 */;
+import conjureChatConnection from "conjureChatConnection" /* 7967 */;
 import react from "react" /* 19 */;
-import ConjureChatStore from "ConjureChatStore" /* 7877 */;
+import ConjureChatStore from "ConjureChatStore" /* 7892 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require;
 
-const f119920 = (role) => "user" === role.role && "queued" === role.disposition;
+const f120209 = (role) => "user" === role.role && "queued" === role.disposition;
 const result = size.fileFinishedImporting("modules/conjure/chat/conjureQueuedMessage.tsx");
 
 export function queuedMessageActionHandler(projectId, message, stateFromStores) {
@@ -38,7 +38,7 @@ export function queuedUserMessages(arr) {
   if (arg1 === undefined) {
     items = [];
   }
-  const found = arr.filter(f119920);
+  const found = arr.filter(f120209);
   let tmp3 = found;
   if (0 !== items.length) {
     const items1 = [];
@@ -65,7 +65,7 @@ export function useConjureQueuedMessages(projectId) {
     if (stateFromStores1 === undefined) {
       items = [];
     }
-    const found = arr.filter(f119920);
+    const found = arr.filter(f120209);
     let tmp3 = found;
     if (0 !== items.length) {
       const items1 = [];
@@ -89,7 +89,7 @@ export function queuedPreview(conjureQueuedMessages) {
       content = tmp.content;
     } else {
       const intl = intl2.intl;
-      content = intl.string(_modDef4451["07XimM"]);
+      content = intl.string(_modDef4454["07XimM"]);
     }
     return content;
   }

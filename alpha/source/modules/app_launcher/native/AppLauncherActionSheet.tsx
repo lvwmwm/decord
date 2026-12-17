@@ -1,20 +1,20 @@
-// Module ID: 19377
-// Function ID: 19378
+// Module ID: 19408
+// Function ID: 19409
 // Name: AppLauncherActionSheet
-// Dependencies: [32, 19, 1506, 21, 1660, 12372, 12373, 12374, 7723, 13212, 13334, 7726, 2]
+// Dependencies: [32, 19, 1507, 21, 1661, 12383, 12384, 12385, 7738, 13278, 13400, 7741, 2]
 // Exports: useAppLauncherActionSheet
 
-// Module 19377 (AppLauncherActionSheet)
+// Module 19408 (AppLauncherActionSheet)
 import Fragment from "Fragment" /* 21 */;
-import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1506 */;
-import _mod1660 from "module_1660" /* 1660 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7723 */;
-import reactDefault from "react" /* 7726 */;
-import AppLauncherContext from "AppLauncherContext" /* 12372 */;
-import AppLauncherTypes from "AppLauncherTypes" /* 12373 */;
-import useDefaultAppLauncherWidth from "useDefaultAppLauncherWidth" /* 12374 */;
-import AppLauncherNavigatorDefault from "AppLauncherNavigator" /* 13212 */;
-import getAppDMApplication from "getAppDMApplication" /* 13334 */;
+import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1507 */;
+import _mod1661 from "module_1661" /* 1661 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7738 */;
+import reactDefault from "react" /* 7741 */;
+import AppLauncherContext from "AppLauncherContext" /* 12383 */;
+import AppLauncherTypes from "AppLauncherTypes" /* 12384 */;
+import useDefaultAppLauncherWidth from "useDefaultAppLauncherWidth" /* 12385 */;
+import AppLauncherNavigatorDefault from "AppLauncherNavigator" /* 13278 */;
+import getAppDMApplication from "getAppDMApplication" /* 13400 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -25,9 +25,9 @@ function AppLauncherActionSheet(arg0) {
   let name;
   ({ chatInputRef: closure_129_0, channel } = arg0);
   const ref = react.useRef(null);
-  const obj = _mod1660;
+  const obj = _mod1661;
   const sharedValue = obj.useSharedValue(-1);
-  const obj2 = _mod1660;
+  const obj2 = _mod1661;
   const sharedValue1 = obj2.useSharedValue(0);
   const ref1 = react.useRef(undefined);
   const ref2 = react.useRef(AppLauncherContext.AppLauncherKeyboardCloseReason.DISMISSED);

@@ -1,14 +1,14 @@
-// Module ID: 20839
-// Function ID: 20840
+// Module ID: 20868
+// Function ID: 20869
 // Name: SoundboardCreationUtils
-// Dependencies: [32, 5, 1114, 5739, 11103, 1382, 11104, 20840, 1150, 8932, 11941, 7777, 5740, 20841, 2126, 20842, 2]
+// Dependencies: [32, 5, 1114, 5754, 11113, 1382, 11114, 20869, 1150, 8942, 11951, 7792, 5755, 20870, 2127, 20871, 2]
 // Exports: createSoundboardSound, showAddSoundboardSoundOptions
 
-// Module 20839 (SoundboardCreationUtils)
+// Module 20868 (SoundboardCreationUtils)
 import intl5 from "intl" /* 1114 */;
-import asyncRequire from "asyncRequire" /* 2126 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5739 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import asyncRequire from "asyncRequire" /* 2127 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5754 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
@@ -53,7 +53,7 @@ let obj = function _pickSoundboardSoundFile() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c5;
@@ -425,7 +425,7 @@ obj = function _createSoundboardSound() {
       await closure_132_10(uri, "audio/ogg");
       closure_5 = tmp;
       ({ guildId: c0, name: c1, volume: c2, emojiId: c3, emojiName: c4, localSource: c5, durationMs: c6, trim: c7 } = closure_0);
-      return "format";
+      return "formatToPlainString";
     })();
     iter.next();
     return iter;
@@ -456,7 +456,7 @@ export function showAddSoundboardSoundOptions(guildId) {
     onPress() {
       obj = ActionSheetActionCreatorsDefault;
       const obj2 = { guildId, analyticsSource: "guild_settings_record" };
-      return obj.openLazy(asyncRequire(20841, dependencyMap.paths), "SoundboardRecordSoundActionSheet", obj2);
+      return obj.openLazy(asyncRequire(20870, dependencyMap.paths), "SoundboardRecordSoundActionSheet", obj2);
     }
   };
   intl2 = require("intl").intl;
@@ -479,7 +479,7 @@ export function showAddSoundboardSoundOptions(guildId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -514,7 +514,7 @@ export function showAddSoundboardSoundOptions(guildId) {
             tmp4(c2[15])(obj);
           }
           c3 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp16) {
         c3 = 3;

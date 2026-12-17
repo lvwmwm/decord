@@ -1,13 +1,13 @@
-// Module ID: 9691
-// Function ID: 9692
+// Module ID: 9701
+// Function ID: 9702
 // Name: MobileWebHandoffLinking
-// Dependencies: [5, 502, 1071, 5878, 9692, 9694, 1259, 1257, 9695, 1383, 6019, 2]
+// Dependencies: [5, 502, 1071, 5894, 9702, 9704, 1259, 1257, 9705, 1383, 6034, 2]
 
-// Module 9691 (MobileWebHandoffLinking)
+// Module 9701 (MobileWebHandoffLinking)
 import FingerprintUtils from "FingerprintUtils" /* 1257 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
-import SimpleLoadingModal from "SimpleLoadingModal" /* 9692 */;
-import MobileWebHandoffUtilsDefault from "MobileWebHandoffUtils" /* 9694 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5894 */;
+import SimpleLoadingModal from "SimpleLoadingModal" /* 9702 */;
+import MobileWebHandoffUtilsDefault from "MobileWebHandoffUtils" /* 9704 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Constants from "Constants" /* 1071 */;
@@ -114,7 +114,7 @@ let obj = function _redirectWithHandoffToken() {
     } else {
       obj2.performURLNavigation(uRL.href);
     }
-    await "IconComponent";
+    await "JSON";
     closure_4 = tmp4;
     let obj7 = closure_1;
     if (closure_1 === undefined) {
@@ -122,7 +122,7 @@ let obj = function _redirectWithHandoffToken() {
     }
     flag2 = obj7.forceExternalBrowser ?? false;
     nonce = Object.assign(obj7, Object.assign({ forceExternalBrowser: 0 }));
-    return "format";
+    return "formatToPlainString";
   });
   return obj(...arguments);
 };
@@ -141,7 +141,7 @@ obj = function _redirectDeveloperPortalWithHandoffToken() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -184,7 +184,7 @@ obj = function _redirectDeveloperPortalWithHandoffToken() {
             const obj5 = closure_131_1(closure_131_2[10]);
             obj5.performURLNavigation(uRL.href);
             c5 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp6) {
           c5 = 3;

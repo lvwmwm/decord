@@ -1,19 +1,19 @@
-// Module ID: 5815
-// Function ID: 5816
+// Module ID: 5830
+// Function ID: 5831
 // Name: Backdrop
-// Dependencies: [19, 17, 21, 5310, 575, 1114, 5370, 1635, 1660, 5816, 2]
+// Dependencies: [19, 17, 21, 5315, 575, 1114, 5375, 1636, 1661, 5831, 2]
 // Exports: Backdrop
 
-// Module 5815 (Backdrop)
+// Module 5830 (Backdrop)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;
-import _modDef1660 from "module_1660" /* 1660 */;
-import native from "native" /* 5370 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
+import _modDef1661 from "module_1661" /* 1661 */;
+import native from "native" /* 5375 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -23,7 +23,7 @@ let hasOwnProperty;
 let obj2;
 let obj3;
 let tmp6;
-const VisualEffectViewAnimatedDefault = tmp6(5816);
+const VisualEffectViewAnimatedDefault = tmp6(5831);
 ({ Pressable: c3, StyleSheet } = react_native);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = Fragment);
 let closure_6 = {};
@@ -75,7 +75,7 @@ export function Backdrop(animatedProps) {
   const obj3 = { style: items, pointerEvents: "box-none", animatedProps, children: items2 };
   items = [tmp4.fill, style];
   let tmp8 = null != onDismiss;
-  const View = _modDef1660.View;
+  const View = _modDef1661.View;
   const tmp7 = hasOwnProperty;
   if (tmp8) {
     const obj4 = { style: items1, onPress: onDismiss, accessibilityRole: "button", accessibilityLabel, "aria-hidden": prop };

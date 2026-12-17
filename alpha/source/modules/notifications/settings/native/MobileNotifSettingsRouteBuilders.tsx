@@ -1,13 +1,13 @@
-// Module ID: 18308
-// Function ID: 18309
+// Module ID: 18347
+// Function ID: 18348
 // Name: MobileNotifSettingsRouteBuilders
-// Dependencies: [1114, 3349, 17773, 2]
+// Dependencies: [1114, 3352, 17809, 2]
 // Exports: buildCategoryCallsMessagesSettingsSection, buildCategoryDiscoveryHighlightsSettingsSection, buildCategoryFriendsActivitySettingsSection, buildCategoryServersSettingsSection, buildFriendActivityTitleSettingsSection, buildOverviewCategoriesSection, buildReactionsChoiceSettingsSection
 
-// Module 18308 (MobileNotifSettingsRouteBuilders)
+// Module 18347 (MobileNotifSettingsRouteBuilders)
 import intl2 from "intl" /* 1114 */;
-import _modDef3349 from "module_3349" /* 3349 */;
-import MobileNotifSettings from "MobileNotifSettings" /* 17773 */;
+import _modDef3352 from "module_3352" /* 3352 */;
+import MobileNotifSettings from "MobileNotifSettings" /* 17809 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/notifications/settings/native/MobileNotifSettingsRouteBuilders.tsx");
@@ -15,7 +15,7 @@ const result = size.fileFinishedImporting("modules/notifications/settings/native
 export function buildOverviewCategoriesSection() {
   let intl;
   let items;
-  const obj = { label: intl.string(_modDef3349.ZbuMjU), settings: items };
+  const obj = { label: intl.string(_modDef3352.ZbuMjU), settings: items };
   intl = intl2.intl;
   items = [MobileNotifSettings.MobileNotifSettings.NOTIF_CATEGORY_CALLS_MESSAGES, MobileNotifSettings.MobileNotifSettings.NOTIF_CATEGORY_DISCOVERY_HIGHLIGHTS, MobileNotifSettings.MobileNotifSettings.NOTIF_CATEGORY_FRIENDS_ACTIVITY, MobileNotifSettings.MobileNotifSettings.NOTIF_CATEGORY_SERVERS];
   return obj;

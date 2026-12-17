@@ -1,11 +1,11 @@
-// Module ID: 8000
-// Function ID: 8001
+// Module ID: 8016
+// Function ID: 8017
 // Name: TwoWayLinkStyles
-// Dependencies: [5310, 575, 2]
+// Dependencies: [5315, 575, 2]
 
-// Module 8000 (TwoWayLinkStyles)
+// Module 8016 (TwoWayLinkStyles)
 import nativeDefault from "native" /* 575 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let createStyles = createStyles_mod;

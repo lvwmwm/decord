@@ -1,9 +1,9 @@
-// Module ID: 20945
-// Function ID: 20946
+// Module ID: 20974
+// Function ID: 20975
 // Name: ChangeVanityURLModalStore
 // Dependencies: [1071, 504, 572, 2]
 
-// Module 20945 (ChangeVanityURLModalStore)
+// Module 20974 (ChangeVanityURLModalStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;

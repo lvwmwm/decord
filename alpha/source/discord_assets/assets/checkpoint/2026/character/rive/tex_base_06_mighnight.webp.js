@@ -1,8 +1,8 @@
-// Module ID: 12848
-// Function ID: 12849
+// Module ID: 12914
+// Function ID: 12915
 // Dependencies: [2]
 
-// Module 12848
+// Module 12914
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_base_06_mighnight.webp.js");

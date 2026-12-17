@@ -1,20 +1,20 @@
-// Module ID: 18903
-// Function ID: 18904
+// Module ID: 18944
+// Function ID: 18945
 // Name: VoicePanelDockSlot
-// Dependencies: [19, 17, 17330, 13538, 21, 11805, 1660, 8998, 11768, 18904, 18906, 18993, 5842, 11796, 11991, 5486, 11799, 504, 2]
+// Dependencies: [19, 17, 17366, 13604, 21, 11815, 1661, 9008, 11778, 18945, 18947, 19031, 5857, 11806, 12001, 5492, 11809, 504, 2]
 
-// Module 18903 (VoicePanelDockSlot)
-import _mod1660 from "module_1660" /* 1660 */;
-import useBaseAppContainerDimensionsDefault from "useBaseAppContainerDimensions" /* 5486 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11768 */;
-import MainTabsNavigatorPanelContextDefault from "MainTabsNavigatorPanelContext" /* 11799 */;
-import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 11805 */;
-import VoicePanelDockSlotStore from "VoicePanelDockSlotStore" /* 13538 */;
-import VoicePanelDockGlow from "VoicePanelDockGlow" /* 18904 */;
-import useVoicePanelDockMicLiveDefault from "useVoicePanelDockMicLive" /* 18993 */;
+// Module 18944 (VoicePanelDockSlot)
+import _mod1661 from "module_1661" /* 1661 */;
+import useBaseAppContainerDimensionsDefault from "useBaseAppContainerDimensions" /* 5492 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11778 */;
+import MainTabsNavigatorPanelContextDefault from "MainTabsNavigatorPanelContext" /* 11809 */;
+import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 11815 */;
+import VoicePanelDockSlotStore from "VoicePanelDockSlotStore" /* 13604 */;
+import VoicePanelDockGlow from "VoicePanelDockGlow" /* 18945 */;
+import useVoicePanelDockMicLiveDefault from "useVoicePanelDockMicLive" /* 19031 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import QuestDockStore from "QuestDockStore" /* 17330 */;
+import QuestDockStore from "QuestDockStore" /* 17366 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -27,10 +27,10 @@ let tmp;
 let tmp4;
 let tmp5;
 let tmp6;
-const _modDef1660 = tmp(1660);
-const spring_spring = tmp(5842);
-const useStateFromSharedValueDefault = tmp(8998);
-const VoicePanelDockDefault = tmp(18906);
+const _modDef1661 = tmp(1661);
+const spring_spring = tmp(5857);
+const useStateFromSharedValueDefault = tmp(9008);
+const VoicePanelDockDefault = tmp(18947);
 function VoicePanelDockSlotDock(micLive) {
   let dockMinimizeProgress;
   let dockTouched;
@@ -59,8 +59,8 @@ function VoicePanelDockSlotDock(micLive) {
   const isDockSlotEmpty = context.isDockSlotEmpty;
   ({ dockMinimizeProgress, dockTouched: dockTouched2, wrapperOffset } = context);
   ({ dockTouched, isDockInLayout } = context);
-  const useSharedValue = _mod1660.useSharedValue;
-  _mod1660;
+  const useSharedValue = _mod1661.useSharedValue;
+  _mod1661;
   let value = dockMinimizeProgress.get();
   let value2 = dockTouched2.get();
   const tmp6 = getSlotDockShouldMount;
@@ -83,7 +83,7 @@ function VoicePanelDockSlotDock(micLive) {
     let c2;
     let c3;
     [tmp17, tmp18, tmp19, tmp20, tmp21] = items;
-    const tmp4Result = _mod1660;
+    const tmp4Result = _mod1661;
     class VoicePanelDockSlotTsx2 {
       constructor() {
         const value = _undefined2.get();
@@ -127,7 +127,7 @@ function VoicePanelDockSlotDock(micLive) {
     const items7 = [closure_15, isDockInLayout];
     c0 = undefined;
     [tmp33, tmp34] = items7;
-    const tmp4Result3 = _mod1660;
+    const tmp4Result3 = _mod1661;
     class VoicePanelDockSlotTsx4 {
       constructor() {
         let opacity = 0;
@@ -142,7 +142,7 @@ function VoicePanelDockSlotDock(micLive) {
     VoicePanelDockSlotTsx4.__workletHash = 3748852719938;
     VoicePanelDockSlotTsx4.__initData = tmp33;
     const animatedStyle = tmp4Result3.useAnimatedStyle(VoicePanelDockSlotTsx4);
-    _mod1660;
+    _mod1661;
     const items9 = [closure_16, dockTouched];
     c0 = undefined;
     [tmp39, tmp40] = items9;
@@ -166,7 +166,7 @@ function VoicePanelDockSlotDock(micLive) {
       items11 = [metroImportAll(VoicePanelDockGlow.VoicePanelDockGlow, obj3), , ];
       const obj4 = { style: items12, pointerEvents: "box-none", onLayout: callback, children: metroImportAll(VoicePanelDockDefault, { isInSlot: true }) };
       items12 = [StyleSheet.absoluteFill, animatedStyle];
-      View = _modDef1660.View;
+      View = _modDef1661.View;
       items11[1] = metroImportAll(View, obj4);
       const obj5 = { style: items13, pointerEvents: "none", children: metroImportAll(VoicePanelDockGlow.VoicePanelDockBottomLine, obj6) };
       items13 = [StyleSheet.absoluteFill, ];
@@ -177,7 +177,7 @@ function VoicePanelDockSlotDock(micLive) {
           return _undefined(value, value2, _undefined4.get());
         }
       }
-      const View2 = _modDef1660.View;
+      const View2 = _modDef1661.View;
       obj6 = { micLive };
       items11[2] = metroImportAll(View2, obj5);
       tmp41 = authStore(React4, obj2);
@@ -226,14 +226,14 @@ function VoicePanelDockSlotContent(width) {
   let tmp2 = dependencyMap;
   width = width.width;
   ({ channelId, dockEntryProgress, dockHeight, dockTouched, sheetExitProgress, safeArea, wrapperDimensions } = dockState);
-  let obj = _mod1660;
+  let obj = _mod1661;
   const sharedValue = obj.useSharedValue(0);
-  let obj2 = _mod1660;
+  let obj2 = _mod1661;
   const sharedValue1 = obj2.useSharedValue(0);
   let items = [closure_18, safeArea];
   let c0;
   [tmp5, tmp6] = items;
-  const obj3 = _mod1660;
+  const obj3 = _mod1661;
   class VoicePanelDockSlotTsx6 {
     constructor() {
       const obj = { left: 0, right: 0 };
@@ -250,7 +250,7 @@ function VoicePanelDockSlotContent(width) {
   c0 = undefined;
   let c1;
   [tmp8, tmp9, tmp10] = items2;
-  const tmpResult = _mod1660;
+  const tmpResult = _mod1661;
   class VoicePanelDockSlotTsx7 {
     constructor() {
       const obj = { drawerX: 0, drawerWidth: _undefined2.get() };
@@ -277,8 +277,8 @@ function VoicePanelDockSlotContent(width) {
     const result1 = dockSlotWidth.set(layout.width);
   }, items5);
   const items6 = [closure_20, , , ];
-  const useDerivedValue = _mod1660.useDerivedValue;
-  _mod1660;
+  const useDerivedValue = _mod1661.useDerivedValue;
+  _mod1661;
   items6[1] = spring_spring.withSpring;
   items6[2] = isQuestBarExpanded;
   items6[3] = VoicePanelSheetMorph.DOCK_SPACE_SPRING_CONFIG;
@@ -311,7 +311,7 @@ function VoicePanelDockSlotContent(width) {
   let c5;
   let c6;
   [tmp23, tmp24, tmp25, tmp26, tmp27, tmp28, tmp29, tmp30] = items8;
-  const tmpResult4 = _mod1660;
+  const tmpResult4 = _mod1661;
   class VoicePanelDockSlotTsx9 {
     constructor() {
       let diff;
@@ -343,11 +343,11 @@ function VoicePanelDockSlotContent(width) {
   VoicePanelDockSlotTsx9.__initData = tmp23;
   const animatedStyle = tmpResult4.useAnimatedStyle(VoicePanelDockSlotTsx9);
   const obj4 = { value: memo, children: metroImportAll(View, obj5) };
-  const Provider = tmp13(11768).Provider;
+  const Provider = tmp13(11778).Provider;
   obj5 = { style: items10, onLayout: callback, accessibilityElementsHidden: !tmp22, importantForAccessibility: str, children: metroImportAll(VoicePanelDockSlotDock, { micLive: tmp14 }) };
   items10 = [slot.slot, { width }, animatedStyle];
   str = "no-hide-descendants";
-  View = tmp13(1660).View;
+  View = tmp13(1661).View;
   if (tmp22) {
     str = "auto";
   }
@@ -389,10 +389,10 @@ let closure_21 = { code: "(function VoicePanelDockSlotTsx9(){let[dockHeight,shee
 const memoResult = react.memo(function VoicePanelDockSlot(placement) {
   let tmp7Result;
   placement = placement.placement;
-  const obj = placement(11796);
+  const obj = placement(11806);
   const isMobileRTCV2Enabled = obj.useIsMobileRTCV2Enabled("VoicePanelDockSlot");
   const tmp2 = useVoicePanelDockState();
-  const obj2 = placement(11991);
+  const obj2 = placement(12001);
   const drawerWidth = obj2.useDrawerWidth({ whileSliding: "wider" });
   let width = useBaseAppContainerDimensionsDefault().width;
   const isNavigatorPanelsBesideChannelList = react.useContext(MainTabsNavigatorPanelContextDefault).isNavigatorPanelsBesideChannelList;

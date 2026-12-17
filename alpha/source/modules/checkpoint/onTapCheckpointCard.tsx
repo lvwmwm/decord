@@ -1,12 +1,12 @@
-// Module ID: 12769
-// Function ID: 12770
+// Module ID: 12835
+// Function ID: 12836
 // Name: onTapCheckpointCard
-// Dependencies: [5, 5162, 6615, 12770, 12777, 2]
+// Dependencies: [5, 5167, 6630, 12836, 12843, 2]
 // Exports: onTapCheckpointCard
 
-// Module 12769 (onTapCheckpointCard)
+// Module 12835 (onTapCheckpointCard)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
 import size from "module_2" /* 2 */;
 
 let obj = function _onTapCheckpointCard() {
@@ -46,9 +46,9 @@ let obj = function _onTapCheckpointCard() {
         c4 = 3;
         return { value, done: true };
       }
-      await "IconComponent";
+      await "JSON";
       ({ message: c0, authorId: c1 } = closure_0);
-      return "format";
+      return "formatToPlainString";
     })();
     iter.next();
     return iter;

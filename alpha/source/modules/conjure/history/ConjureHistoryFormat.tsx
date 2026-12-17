@@ -1,14 +1,14 @@
-// Module ID: 19217
-// Function ID: 19218
+// Module ID: 19251
+// Function ID: 19252
 // Name: ConjureHistoryFormat
-// Dependencies: [6254, 5135, 1114, 4451, 2]
+// Dependencies: [6269, 5140, 1114, 4454, 2]
 // Exports: backupRow, formatAuthoredAt, formatHistoryDateTime, formatHistoryTime, groupHistoryByDay, historyDatabaseTitle, historyEnvironmentLabel, historyPreviewSha, historyRewindCopy, matchingPreviewBackup, parseTimestampMs, versionTitle, visibleBackups
 
-// Module 19217 (ConjureHistoryFormat)
+// Module 19251 (ConjureHistoryFormat)
 import intl8 from "intl" /* 1114 */;
-import _modDef4451 from "module_4451" /* 4451 */;
-import DateUtils from "DateUtils" /* 5135 */;
-import getTimestampString from "getTimestampString" /* 6254 */;
+import _modDef4454 from "module_4454" /* 4454 */;
+import DateUtils from "DateUtils" /* 5140 */;
+import getTimestampString from "getTimestampString" /* 6269 */;
 import size from "module_2" /* 2 */;
 
 function startOfDayMs(arg0) {
@@ -25,7 +25,7 @@ function formatHistoryDay(arg0, nowMs) {
   const time1 = date1.getTime();
   if (time === time1) {
     const intl2 = intl8.intl;
-    return intl2.string(_modDef4451.CADyoV);
+    return intl2.string(_modDef4454.CADyoV);
   } else {
     const _Date = Date;
     const self = this;
@@ -34,7 +34,7 @@ function formatHistoryDay(arg0, nowMs) {
     date2.setDate(date2.getDate() - 1);
     if (time === date2.getTime()) {
       const intl = intl8.intl;
-      return intl.string(_modDef4451.mghe4b);
+      return intl.string(_modDef4454.mghe4b);
     } else {
       const _Date2 = Date;
       const self3 = this;
@@ -63,18 +63,18 @@ function backupTitle(origin) {
     let stringResult;
     if ("stable" === origin.deployEnvironment) {
       const intl6 = intl8.intl;
-      stringResult = intl6.string(_modDef4451["4TpI2y"]);
+      stringResult = intl6.string(_modDef4454["4TpI2y"]);
     } else if ("preview" === origin.deployEnvironment) {
       const intl5 = intl8.intl;
-      stringResult = intl5.string(_modDef4451.NdyxPu);
+      stringResult = intl5.string(_modDef4454.NdyxPu);
     } else {
       const intl4 = intl8.intl;
-      stringResult = intl4.string(_modDef4451["4JCH6A"]);
+      stringResult = intl4.string(_modDef4454["4JCH6A"]);
     }
     return stringResult;
   } else if ("undo" === origin) {
     const intl3 = intl8.intl;
-    return intl3.string(_modDef4451.VjJT5R);
+    return intl3.string(_modDef4454.VjJT5R);
   } else {
     const str4 = origin.label;
     const trimmed = str4.trim();
@@ -83,12 +83,12 @@ function backupTitle(origin) {
       if ("Manual restore point" !== trimmed) {
         const intl = intl8.intl;
         const obj = { label: trimmed };
-        formatToPlainStringResult = intl.formatToPlainString(_modDef4451["UKyQ+E"], obj);
+        formatToPlainStringResult = intl.formatToPlainString(_modDef4454["UKyQ+E"], obj);
       }
       return formatToPlainStringResult;
     }
     const intl2 = intl8.intl;
-    formatToPlainStringResult = intl2.string(_modDef4451.ObcM6b);
+    formatToPlainStringResult = intl2.string(_modDef4454.ObcM6b);
   }
 }
 const result = size.fileFinishedImporting("modules/conjure/history/ConjureHistoryFormat.tsx");
@@ -208,13 +208,13 @@ export function versionTitle(subject, arg1) {
         }
       }
       const intl = intl8.intl;
-      const stringResult = intl.string(_modDef4451.Vk8vB1);
+      const stringResult = intl.string(_modDef4454.Vk8vB1);
       obj = { short: stringResult, full: stringResult };
       const obj2 = { short: stringResult, full: stringResult };
     }
     let tmp8 = obj;
     if (flag) {
-      const obj3 = { short: intl3.formatToPlainString(_modDef4451.Z4n6LX, obj4), full: intl4.formatToPlainString(_modDef4451.Z4n6LX, obj5) };
+      const obj3 = { short: intl3.formatToPlainString(_modDef4454.Z4n6LX, obj4), full: intl4.formatToPlainString(_modDef4454.Z4n6LX, obj5) };
       intl3 = intl8.intl;
       obj4 = { title: obj.short };
       intl4 = intl8.intl;
@@ -224,7 +224,7 @@ export function versionTitle(subject, arg1) {
     return tmp8;
   }
   const intl2 = intl8.intl;
-  const stringResult1 = intl2.string(_modDef4451.sFC5fT);
+  const stringResult1 = intl2.string(_modDef4454.sFC5fT);
   obj = { short: stringResult1, full: stringResult1 };
 }
 export function historyEnvironmentLabel(environment) {
@@ -232,9 +232,9 @@ export function historyEnvironmentLabel(environment) {
   const intl = intl8.intl;
   const string = intl.string;
   if ("preview" === environment) {
-    S65Rv3 = _modDef4451.Ebk40C;
+    S65Rv3 = _modDef4454.Ebk40C;
   } else {
-    S65Rv3 = _modDef4451.S65Rv3;
+    S65Rv3 = _modDef4454.S65Rv3;
   }
   return string(S65Rv3);
 }
@@ -244,13 +244,13 @@ export function historyDatabaseTitle(environment, sharedDatabase) {
   const string = intl.string;
   const tmp2 = sharedDatabase;
   if (tmp2) {
-    stringResult = string(_modDef4451.h3WBgO);
+    stringResult = string(_modDef4454.h3WBgO);
   } else {
     let yLsAhA;
     if ("preview" === environment) {
-      yLsAhA = _modDef4451.cjJdqL;
+      yLsAhA = _modDef4454.cjJdqL;
     } else {
-      yLsAhA = _modDef4451.yLsAhA;
+      yLsAhA = _modDef4454.yLsAhA;
     }
     stringResult = string(yLsAhA);
   }
@@ -310,7 +310,7 @@ export function backupRow(createdAt, get) {
   if (null != value) {
     const intl = intl8.intl;
     const obj2 = { title: value };
-    formatToPlainStringResult = intl.formatToPlainString(_modDef4451.V7YNvf, obj2);
+    formatToPlainStringResult = intl.formatToPlainString(_modDef4454.V7YNvf, obj2);
   }
   items[1] = formatToPlainStringResult;
   found = items.filter((item) => null != item);
@@ -332,7 +332,7 @@ export function historyRewindCopy(arg0, arg1) {
   const date = new Date(arg1);
   const dateFormatResult = dateFormat(date, "LLL");
   if ("stable" === arg0) {
-    const obj2 = { title: intl2.string(_modDef4451.G9wD92), body: intl3.formatToPlainString(_modDef4451.vyxJO8, obj3), confirmText: intl4.string(_modDef4451.kap49k), critical: true };
+    const obj2 = { title: intl2.string(_modDef4454.G9wD92), body: intl3.formatToPlainString(_modDef4454.vyxJO8, obj3), confirmText: intl4.string(_modDef4454.kap49k), critical: true };
     intl2 = tmp(1114).intl;
     intl3 = tmp(1114).intl;
     obj3 = { time: dateFormatResult };
@@ -340,17 +340,17 @@ export function historyRewindCopy(arg0, arg1) {
     obj4 = obj2;
   } else {
     let S65Rv3;
-    obj4 = { title: intl5.string(_modDef4451.rR8rgj), body: formatToPlainString(KfgzUO, obj), confirmText: intl.string(_modDef4451.XfeFw5), critical: false };
+    obj4 = { title: intl5.string(_modDef4454.rR8rgj), body: formatToPlainString(KfgzUO, obj), confirmText: intl.string(_modDef4454.XfeFw5), critical: false };
     intl5 = tmp(1114).intl;
     const intl6 = tmp(1114).intl;
     formatToPlainString = intl6.formatToPlainString;
-    KfgzUO = _modDef4451.KfgzUO;
+    KfgzUO = _modDef4454.KfgzUO;
     const intl7 = tmp(1114).intl;
     const string = intl7.string;
     if ("preview" === arg0) {
-      S65Rv3 = tmp7(4451).Ebk40C;
+      S65Rv3 = tmp7(4454).Ebk40C;
     } else {
-      S65Rv3 = tmp7(4451).S65Rv3;
+      S65Rv3 = tmp7(4454).S65Rv3;
     }
     obj = { environment: string(S65Rv3), time: dateFormatResult };
     intl = tmp(1114).intl;

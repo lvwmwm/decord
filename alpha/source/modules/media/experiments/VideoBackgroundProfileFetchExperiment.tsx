@@ -1,11 +1,11 @@
-// Module ID: 8973
-// Function ID: 8974
+// Module ID: 8983
+// Function ID: 8984
 // Name: VideoBackgroundProfileFetchExperiment
-// Dependencies: [1454, 2]
+// Dependencies: [1455, 2]
 // Exports: useIsVideoBackgroundProfileFetchEnabled
 
-// Module 8973 (VideoBackgroundProfileFetchExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 8983 (VideoBackgroundProfileFetchExperiment)
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 let obj = { name: "2026-09-video-background-profile-fetch", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } };

@@ -1,28 +1,7 @@
 // Module ID: 16143
 // Function ID: 16144
-// Dependencies: [16135]
+// Dependencies: []
 
 // Module 16143
-import _mod16135 from "module_16135" /* 16135 */;
 
-
-export default function(version, pre, major2, arg3, arg4) {
-  let tmp = arg4;
-  let tmp2 = arg3;
-  if (typeof major2 === "string") {
-    tmp = arg3;
-    tmp2 = major2;
-  }
-  try {
-    const tmp7 = _mod16135;
-    if (version instanceof _mod16135) {
-      version = version.version;
-    }
-    const self = this;
-    const self2 = this;
-    const tmp72 = new tmp7(version, major2);
-    return tmp72.inc(pre, tmp2, tmp).version;
-  } catch (err) {
-    return null;
-  }
-};
+export default { ">:(": "angry", ">:-(": "angry", ">=(": "angry", ">=-(": "angry", ":\")": "blush", ":-\")": "blush", "=\")": "blush", "=-\")": "blush", "</3": "broken_heart", "<\\3": "broken_heart", ":-\\": "confused", ":-/": "confused", "=-\\": "confused", "=-/": "confused", ":'(": "cry", ":'-(": "cry", ":,(": "cry", ":,-(": "cry", "='(": "cry", "='-(": "cry", "=,(": "cry", "=,-(": "cry", ":(": "slight_frown", ":-(": "slight_frown", "=(": "slight_frown", "=-(": "slight_frown", "<3": "heart", "\u2661": "heart", "]:(": "imp", "]:-(": "imp", "]=(": "imp", "]=-(": "imp", "o:)": "innocent", "O:)": "innocent", "o:-)": "innocent", "O:-)": "innocent", "0:)": "innocent", "0:-)": "innocent", "o=)": "innocent", "O=)": "innocent", "o=-)": "innocent", "O=-)": "innocent", "0=)": "innocent", "0=-)": "innocent", ":'D": "joy", ":'-D": "joy", ":,D": "joy", ":,-D": "joy", "='D": "joy", "='-D": "joy", "=,D": "joy", "=,-D": "joy", ":*": "kissing", ":-*": "kissing", "=*": "kissing", "=-*": "kissing", "x-)": "laughing", "X-)": "laughing", ":|": "neutral_face", ":-|": "neutral_face", "=|": "neutral_face", "=-|": "neutral_face", ":o": "open_mouth", ":-o": "open_mouth", ":O": "open_mouth", ":-O": "open_mouth", "=o": "open_mouth", "=-o": "open_mouth", "=O": "open_mouth", "=-O": "open_mouth", ":@": "rage", ":-@": "rage", "=@": "rage", "=-@": "rage", ":D": "smile", ":-D": "smile", "=D": "smile", "=-D": "smile", ":')": "smiling_face_with_tear", ":'-)": "smiling_face_with_tear", ":,)": "smiling_face_with_tear", ":,-)": "smiling_face_with_tear", "=')": "smiling_face_with_tear", "='-)": "smiling_face_with_tear", "=,)": "smiling_face_with_tear", "=,-)": "smiling_face_with_tear", ":)": "slight_smile", ":-)": "slight_smile", "=)": "slight_smile", "=-)": "slight_smile", "]:)": "smiling_imp", "]:-)": "smiling_imp", "]=)": "smiling_imp", "]=-)": "smiling_imp", ":,'(": "sob", ":,'-(": "sob", ";(": "sob", ";-(": "sob", "=,'(": "sob", "=,'-(": "sob", ":P": "stuck_out_tongue", ":-P": "stuck_out_tongue", "=P": "stuck_out_tongue", "=-P": "stuck_out_tongue", "8-)": "sunglasses", "B-)": "sunglasses", ",:(": "sweat", ",:-(": "sweat", ",=(": "sweat", ",=-(": "sweat", ",:)": "sweat_smile", ",:-)": "sweat_smile", ",=)": "sweat_smile", ",=-)": "sweat_smile", ":s": "unamused", ":-S": "unamused", ":z": "unamused", ":-Z": "unamused", ":$": "unamused", ":-$": "unamused", "=s": "unamused", "=-S": "unamused", "=z": "unamused", "=-Z": "unamused", "=$": "unamused", "=-$": "unamused", ";)": "wink", ";-)": "wink" };

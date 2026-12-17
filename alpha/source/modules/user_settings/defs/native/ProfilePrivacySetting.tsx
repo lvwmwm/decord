@@ -1,21 +1,21 @@
-// Module ID: 17016
-// Function ID: 17017
+// Module ID: 17052
+// Function ID: 17053
 // Name: ProfilePrivacySetting
-// Dependencies: [8561, 5138, 17017, 5740, 17018, 2126, 16981, 1114, 1198, 11962, 2]
+// Dependencies: [8571, 5143, 17053, 5755, 17054, 2127, 17017, 1114, 1198, 11972, 2]
 
-// Module 17016 (ProfilePrivacySetting)
+// Module 17052 (ProfilePrivacySetting)
 import intl7 from "intl" /* 1114 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
-import UserSettings from "UserSettings" /* 5138 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
-import SettingsConstants from "SettingsConstants" /* 8561 */;
-import useProfilePrivacyLock from "useProfilePrivacyLock" /* 16981 */;
-import ActivityPrivacyUpsellUtils from "ActivityPrivacyUpsellUtils" /* 17017 */;
-import SettingBuilders from "SettingBuilders" /* 11962 */;
+import UserSettings from "UserSettings" /* 5143 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
+import SettingsConstants from "SettingsConstants" /* 8571 */;
+import useProfilePrivacyLock from "useProfilePrivacyLock" /* 17017 */;
+import ActivityPrivacyUpsellUtils from "ActivityPrivacyUpsellUtils" /* 17053 */;
+import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 
 let tmp2;
-const asyncRequire = tmp2(2126);
+const asyncRequire = tmp2(2127);
 const MobileUserSettings = SettingsConstants.MobileUserSettings;
 let obj = {
   useTitle() {
@@ -40,7 +40,7 @@ let obj = {
       const obj4 = { direction: null, affectedGuildIds: null, settingName: null, mappedActivityValue: null };
       ({ direction: obj3.direction, affectedGuildIds: obj3.affectedGuildIds, settingName: obj3.settingName, mappedActivityValue: obj3.mappedActivityValue } = profileToActivityUpsell);
       const obj2 = ActionSheetActionCreatorsDefault;
-      obj2.openLazy(asyncRequire(17018, tmp3.paths), "ProfileToActivityPrivacyUpsellActionSheet", obj4);
+      obj2.openLazy(asyncRequire(17054, tmp3.paths), "ProfileToActivityPrivacyUpsellActionSheet", obj4);
     }
   },
   useOptions() {

@@ -1,14 +1,14 @@
-// Module ID: 9700
-// Function ID: 9701
+// Module ID: 9710
+// Function ID: 9711
 // Name: useGameProfileCommunities
-// Dependencies: [5, 2147, 9701, 504, 9702, 1088, 2]
+// Dependencies: [5, 2148, 9711, 504, 9712, 1088, 2]
 
-// Module 9700 (useGameProfileCommunities)
+// Module 9710 (useGameProfileCommunities)
 import DurationsDefault from "Durations" /* 1088 */;
-import DiscoverableGuildsActionCreators from "DiscoverableGuildsActionCreators" /* 9702 */;
+import DiscoverableGuildsActionCreators from "DiscoverableGuildsActionCreators" /* 9712 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GameStore from "GameStore" /* 2147 */;
-import DiscoverableGuildsStore from "DiscoverableGuildsStore" /* 9701 */;
+import GameStore from "GameStore" /* 2148 */;
+import DiscoverableGuildsStore from "DiscoverableGuildsStore" /* 9711 */;
 import get_initialized from "get initialized" /* 504 */;
 import size from "module_2" /* 2 */;
 
@@ -75,7 +75,7 @@ let closure_6 = _asyncToGenerator(async (arg0, value) => {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -107,7 +107,7 @@ let closure_6 = _asyncToGenerator(async (arg0, value) => {
         return obj;
       }
       c1 = 3;
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     } catch (tmp8) {
       c1 = 3;
       throw tmp8;

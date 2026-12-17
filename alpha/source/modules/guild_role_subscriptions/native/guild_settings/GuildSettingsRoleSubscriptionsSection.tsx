@@ -1,22 +1,22 @@
-// Module ID: 20727
-// Function ID: 20728
+// Module ID: 20756
+// Function ID: 20757
 // Name: GuildSettingsRoleSubscriptionsSection
-// Dependencies: [19, 5180, 1390, 1071, 21, 504, 7018, 1114, 6927, 6044, 11616, 20728, 17665, 7819, 2]
+// Dependencies: [19, 5185, 1391, 1071, 21, 504, 7033, 1114, 6942, 6059, 11626, 20757, 17701, 7834, 2]
 // Exports: default
 
-// Module 20727 (GuildSettingsRoleSubscriptionsSection)
+// Module 20756 (GuildSettingsRoleSubscriptionsSection)
 import get_initialized from "get initialized" /* 504 */;
 import intl6 from "intl" /* 1114 */;
-import GuildRecord from "GuildRecord" /* 5180 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 6044 */;
-import TableRow5 from "TableRow" /* 6927 */;
-import TableRowGroup2 from "TableRowGroup" /* 7018 */;
-import GuildRoleSubscriptionSettingUtils from "GuildRoleSubscriptionSettingUtils" /* 7819 */;
-import TagsIcon from "TagsIcon" /* 11616 */;
-import EmojiMoneyMouthFaceIcon from "EmojiMoneyMouthFaceIcon" /* 17665 */;
-import WalletIcon from "WalletIcon" /* 20728 */;
+import GuildRecord from "GuildRecord" /* 5185 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 6059 */;
+import TableRow5 from "TableRow" /* 6942 */;
+import TableRowGroup2 from "TableRowGroup" /* 7033 */;
+import GuildRoleSubscriptionSettingUtils from "GuildRoleSubscriptionSettingUtils" /* 7834 */;
+import TagsIcon from "TagsIcon" /* 11626 */;
+import EmojiMoneyMouthFaceIcon from "EmojiMoneyMouthFaceIcon" /* 17701 */;
+import WalletIcon from "WalletIcon" /* 20757 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1390 */;
+import UserStore from "UserStore" /* 1391 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -85,10 +85,10 @@ function HasCreatedListingsSection(arg0) {
           return dependencyMap(hasOwnProperty.ROLE_SUBSCRIPTIONS_PAYMENTS, obj);
         }
     };
-    const TableRow3 = tmp(6927).TableRow;
+    const TableRow3 = tmp(6942).TableRow;
     intl4 = tmp(1114).intl;
     obj8 = { IconComponent: WalletIcon.WalletIcon };
-    Icon3 = tmp(6927).TableRow.Icon;
+    Icon3 = tmp(6942).TableRow.Icon;
     stateFromStores = tmp5(TableRow3, obj7, "guild-role-subscriptions-payments");
   }
   items1[2] = stateFromStores;
@@ -100,10 +100,10 @@ function HasCreatedListingsSection(arg0) {
       return dependencyMap(hasOwnProperty.ROLE_SUBSCRIPTIONS_EMOJIS);
     }
   };
-  const TableRow4 = tmp(6927).TableRow;
+  const TableRow4 = tmp(6942).TableRow;
   intl5 = tmp(1114).intl;
   obj10 = { IconComponent: EmojiMoneyMouthFaceIcon.EmojiMoneyMouthFaceIcon };
-  Icon4 = tmp(6927).TableRow.Icon;
+  Icon4 = tmp(6942).TableRow.Icon;
   items1[3] = closure_6(TableRow4, obj9, "guild-role-subscriptions-emojis");
   return tmp4(TableRowGroup, obj2);
 }

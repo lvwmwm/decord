@@ -1,16 +1,16 @@
-// Module ID: 10831
-// Function ID: 10832
+// Module ID: 10841
+// Function ID: 10842
 // Name: InstantInviteShareApps
-// Dependencies: [32, 19, 17, 10832, 21, 5310, 575, 5852, 7094, 10866, 8178, 9347, 2]
+// Dependencies: [32, 19, 17, 10842, 21, 5315, 575, 5867, 7109, 10877, 8186, 9357, 2]
 
-// Module 10831 (InstantInviteShareApps)
+// Module 10841 (InstantInviteShareApps)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import InstantInviteConstants from "components/InstantInviteConstants" /* 10832 */;
-import createStyles from "createStyles" /* 5310 */;
+import InstantInviteConstants from "components/InstantInviteConstants" /* 10842 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, gesture, type;
@@ -34,11 +34,11 @@ const memoResult = react.memo(function InstantInviteShareApps(onItemPressed) {
   dependencyMap = undefined;
   const contentContainerStyle = onItemPressed.contentContainerStyle;
   let tmp = closure_10();
-  const obj = onItemPressed(5852);
+  const obj = onItemPressed(5867);
   let closure_1 = obj.useFontScale();
   const tmp2 = _slicedToArray(react.useState(closure_8), 2);
   [arr, c2] = tmp2;
-  let obj2 = onItemPressed(7094);
+  let obj2 = onItemPressed(7109);
   gesture = obj2.useNativeGesture({ disallowInterruption: true });
   const effect = react.useEffect(() => {
     const allPromises = Promise.all(metroImportDefault.map((isAvailable) => isAvailable.isAvailable));
@@ -96,7 +96,7 @@ const memoResult = react.memo(function InstantInviteShareApps(onItemPressed) {
     }
     return <tmp2 key={type} style={obj2}>{tmpResult}</tmp2>;
   })}</closure_6>;
-  return jsx(onItemPressed(7094).GestureDetector, { gesture, children });
+  return jsx(onItemPressed(7109).GestureDetector, { gesture, children });
 });
 const result = size.fileFinishedImporting("modules/instant_invite/native/components/InstantInviteShareApps.tsx");
 

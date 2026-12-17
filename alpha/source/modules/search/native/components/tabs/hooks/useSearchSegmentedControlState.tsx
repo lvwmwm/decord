@@ -1,13 +1,13 @@
-// Module ID: 19831
-// Function ID: 19832
+// Module ID: 19862
+// Function ID: 19863
 // Name: useSearchSegmentedControlState
-// Dependencies: [19, 1660, 9365, 1713, 2]
+// Dependencies: [19, 1661, 9375, 1714, 2]
 // Exports: useSearchSegmentedControlState
 
-// Module 19831 (useSearchSegmentedControlState)
-import _mod1660 from "module_1660" /* 1660 */;
-import _mod1713 from "module_1713" /* 1713 */;
-import SegmentedControlState from "SegmentedControlState" /* 9365 */;
+// Module 19862 (useSearchSegmentedControlState)
+import _mod1661 from "module_1661" /* 1661 */;
+import _mod1714 from "module_1714" /* 1714 */;
+import SegmentedControlState from "SegmentedControlState" /* 9375 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -43,9 +43,9 @@ export function useSearchSegmentedControlState(visibleTabs) {
   let width;
   visibleTabs = visibleTabs.visibleTabs;
   ({ items, onSelectedTabChange, width } = visibleTabs);
-  const obj = _mod1660;
+  const obj = _mod1661;
   const sharedValue = obj.useSharedValue(visibleTabs[0]);
-  const obj2 = _mod1660;
+  const obj2 = _mod1661;
   const sharedValue1 = obj2.useSharedValue(false);
   const items1 = [closure_3, visibleTabs];
   [tmp5, tmp6] = items1;
@@ -56,7 +56,7 @@ export function useSearchSegmentedControlState(visibleTabs) {
   useSearchSegmentedControlStateTsx1.__closure = items2;
   useSearchSegmentedControlStateTsx1.__workletHash = 15809985377575;
   useSearchSegmentedControlStateTsx1.__initData = tmp5;
-  const obj3 = _mod1660;
+  const obj3 = _mod1661;
   const derivedValue = obj3.useDerivedValue(useSearchSegmentedControlStateTsx1);
   const items3 = [sharedValue1];
   const callback = react.useCallback((arg0) => {
@@ -78,7 +78,7 @@ export function useSearchSegmentedControlState(visibleTabs) {
   useSearchSegmentedControlStateTsx2.__closure = items5;
   useSearchSegmentedControlStateTsx2.__workletHash = 486888790446;
   useSearchSegmentedControlStateTsx2.__initData = tmp10;
-  const tmpResult4 = _mod1660;
+  const tmpResult4 = _mod1661;
   const derivedValue1 = tmpResult4.useDerivedValue(useSearchSegmentedControlStateTsx2);
   const items6 = [closure_5, derivedValue];
   [tmp15, tmp16] = items6;
@@ -90,9 +90,9 @@ export function useSearchSegmentedControlState(visibleTabs) {
   useSearchSegmentedControlStateTsx3.__workletHash = 2804619280412;
   useSearchSegmentedControlStateTsx3.__initData = tmp15;
   const items8 = [closure_6, sharedValue1, sharedValue, , ];
-  const useAnimatedReaction = tmp(1660).useAnimatedReaction;
-  _mod1660;
-  items8[3] = _mod1713.scheduleOnRN;
+  const useAnimatedReaction = tmp(1661).useAnimatedReaction;
+  _mod1661;
+  items8[3] = _mod1714.scheduleOnRN;
   items8[4] = setActiveIndex;
   let c3;
   [tmp17, tmp18, tmp19, tmp20, tmp21] = items8;
@@ -126,9 +126,9 @@ export function useSearchSegmentedControlState(visibleTabs) {
   useSearchSegmentedControlStateTsx5.__workletHash = 4304064409818;
   useSearchSegmentedControlStateTsx5.__initData = tmp24;
   const items12 = [closure_8, sharedValue, , ];
-  const useAnimatedReaction2 = tmp(1660).useAnimatedReaction;
-  _mod1660;
-  items12[2] = _mod1713.scheduleOnRN;
+  const useAnimatedReaction2 = tmp(1661).useAnimatedReaction;
+  _mod1661;
+  items12[2] = _mod1714.scheduleOnRN;
   items12[3] = onSelectedTabChange;
   let c0;
   let c1;

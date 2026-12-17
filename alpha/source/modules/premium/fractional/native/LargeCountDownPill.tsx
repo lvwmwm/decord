@@ -1,18 +1,18 @@
-// Module ID: 14205
-// Function ID: 14206
+// Module ID: 14240
+// Function ID: 14241
 // Name: LargeCountDownPill
-// Dependencies: [17, 21, 5310, 575, 6022, 1114, 6044, 5831, 2]
+// Dependencies: [17, 21, 5315, 575, 6037, 1114, 6059, 5846, 2]
 // Exports: default
 
-// Module 14205 (LargeCountDownPill)
+// Module 14240 (LargeCountDownPill)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6022 */;
-import CircleInformationIcon2 from "CircleInformationIcon" /* 6044 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6037 */;
+import CircleInformationIcon2 from "CircleInformationIcon" /* 6059 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let c3;

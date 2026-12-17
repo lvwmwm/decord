@@ -1,10 +1,10 @@
-// Module ID: 5643
-// Function ID: 5644
+// Module ID: 5649
+// Function ID: 5650
 // Name: VideoStabilizationExperiment
-// Dependencies: [1455, 2]
+// Dependencies: [1456, 2]
 
-// Module 5643 (VideoStabilizationExperiment)
-import apex_ApexExperimentDefault from "apex/ApexExperiment" /* 1455 */;
+// Module 5649 (VideoStabilizationExperiment)
+import apex_ApexExperimentDefault from "apex/ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

@@ -1,21 +1,37 @@
 // Module ID: 16388
 // Function ID: 16389
-// Dependencies: [16379, 16389, 16387, 16390]
+// Dependencies: [16303, 16389]
+// Exports: getSupportedNumberingSystems
 
 // Module 16388
-import _mod16379 from "module_16379" /* 16379 */;
-import _mod16387 from "module_16387" /* 16387 */;
-import _mod16389 from "module_16389" /* 16389 */;
+const require = globalThis.__r;
+let _require;
 
-let tmp;
-const _mod16390 = tmp(16390);
 
-export default _mod16379 ? ((arg0) => typeof arg0 === "symbol") : ((arg0) => {
-  const tmp3 = _mod16389("Symbol");
-  let tmpResultResult = _mod16387(tmp3);
-  if (tmpResultResult) {
-    const tmpResult = _mod16390;
-    tmpResultResult = tmpResult(tmp3.prototype, Object(arg0));
-  }
-  return tmpResultResult;
-});
+export function getSupportedNumberingSystems(locale) {
+  _require = locale;
+  const numberingSystemNames = require("numberingSystemNames").numberingSystemNames;
+  return numberingSystemNames.filter((item) => {
+    function isSupportedNumberingSystem(item, arg1) {
+      let str = arg1;
+      if (undefined === arg1) {
+        str = "en";
+      }
+      try {
+        const concat = "".concat;
+        const createMemoizedNumberFormat = locale(closure_1_1[0]).createMemoizedNumberFormat;
+        const combined = "".concat(str, "-u-nu-");
+        const memoizedNumberFormat = createMemoizedNumberFormat(combined.concat(item));
+        const obj3 = memoizedNumberFormat;
+        if (memoizedNumberFormat.resolvedOptions().numberingSystem !== item) {
+          if ("123" === obj3.format(123)) {
+            return false;
+          }
+        }
+        return true;
+      } catch (err) {
+      }
+    }
+    return isSupportedNumberingSystem(item, locale);
+  });
+}

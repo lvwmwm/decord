@@ -1,15 +1,15 @@
-// Module ID: 18588
-// Function ID: 18589
+// Module ID: 18627
+// Function ID: 18628
 // Name: useLiveStageChannels
-// Dependencies: [5162, 5242, 5166, 5169, 504, 1258, 11, 2]
+// Dependencies: [5167, 5247, 5171, 5174, 504, 1258, 11, 2]
 // Exports: default, getAllLiveStageChannels, useAllLiveStageChannels
 
-// Module 18588 (useLiveStageChannels)
+// Module 18627 (useLiveStageChannels)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import PermissionStore from "PermissionStore" /* 5242 */;
-import StageInstanceStore from "StageInstanceStore" /* 5166 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import PermissionStore from "PermissionStore" /* 5247 */;
+import StageInstanceStore from "StageInstanceStore" /* 5171 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

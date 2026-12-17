@@ -1,11 +1,11 @@
-// Module ID: 6682
-// Function ID: 6683
+// Module ID: 6697
+// Function ID: 6698
 // Name: MobileImageEncodingLadderExperiment
-// Dependencies: [1454, 2]
+// Dependencies: [1455, 2]
 // Exports: getMobileImageEncodingLadderConfig
 
-// Module 6682 (MobileImageEncodingLadderExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 6697 (MobileImageEncodingLadderExperiment)
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 let obj = { name: "2026-01-image-optimized-encoding-ladder", kind: "user", defaultConfig: { useImageEncodingLadder: false }, variations: { 0: { useImageEncodingLadder: false }, 1: { useImageEncodingLadder: true } } };

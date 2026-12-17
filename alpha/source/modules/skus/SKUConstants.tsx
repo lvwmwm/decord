@@ -1,9 +1,9 @@
-// Module ID: 2175
-// Function ID: 2176
+// Module ID: 2176
+// Function ID: 2177
 // Name: SKUConstants
 // Dependencies: [2]
 
-// Module 2175 (SKUConstants)
+// Module 2176 (SKUConstants)
 import size from "module_2" /* 2 */;
 
 const set = new Set(["500428425362931713", "451550535720501248", "471376328319303681", "466696214818193408"]);

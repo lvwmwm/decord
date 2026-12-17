@@ -1,14 +1,14 @@
-// Module ID: 19819
-// Function ID: 19820
+// Module ID: 19850
+// Function ID: 19851
 // Name: LinksScreen
-// Dependencies: [19, 9190, 21, 19802, 19809, 19818, 19732, 19810, 19811, 12030, 19816, 19741, 2]
+// Dependencies: [19, 9200, 21, 19833, 19840, 19849, 19763, 19841, 19842, 12041, 19847, 19772, 2]
 
-// Module 19819 (LinksScreen)
+// Module 19850 (LinksScreen)
 import Fragment from "Fragment" /* 21 */;
-import SearchPlatformUtils from "SearchPlatformUtils" /* 12030 */;
-import BaseMessagesScreen from "BaseMessagesScreen" /* 19811 */;
+import SearchPlatformUtils from "SearchPlatformUtils" /* 12041 */;
+import BaseMessagesScreen from "BaseMessagesScreen" /* 19842 */;
 import react from "react" /* 19 */;
-import SearchConstants from "SearchConstants" /* 9190 */;
+import SearchConstants from "SearchConstants" /* 9200 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

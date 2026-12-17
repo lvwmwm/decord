@@ -1,17 +1,17 @@
-// Module ID: 9662
-// Function ID: 9663
+// Module ID: 9672
+// Function ID: 9673
 // Name: StorefrontProductActionCreators
-// Dependencies: [5, 2197, 9658, 8445, 1071, 9663, 572, 6061, 5985, 9660, 2]
+// Dependencies: [5, 2198, 9668, 8455, 1071, 9673, 572, 6076, 6000, 9670, 2]
 // Exports: maybeFetchProductsBySkuIds, maybeFetchProductsWithSkus, shouldFetchProductBySku
 
-// Module 9662 (StorefrontProductActionCreators)
+// Module 9672 (StorefrontProductActionCreators)
 import Constants from "Constants" /* 1071 */;
-import getStorefrontNativeStoreQuery from "getStorefrontNativeStoreQuery" /* 9660 */;
-import StorefrontCacheUtils from "StorefrontCacheUtils" /* 9663 */;
+import getStorefrontNativeStoreQuery from "getStorefrontNativeStoreQuery" /* 9670 */;
+import StorefrontCacheUtils from "StorefrontCacheUtils" /* 9673 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import LocaleStore from "LocaleStore" /* 2197 */;
-import StorefrontProductStore from "StorefrontProductStore" /* 9658 */;
-import StorefrontProductRecord from "StorefrontProductRecord" /* 8445 */;
+import LocaleStore from "LocaleStore" /* 2198 */;
+import StorefrontProductStore from "StorefrontProductStore" /* 9668 */;
+import StorefrontProductRecord from "StorefrontProductRecord" /* 8455 */;
 import size from "module_2" /* 2 */;
 
 let obj = function _maybeFetchProductsWithSkus() {
@@ -86,13 +86,13 @@ let obj = function _maybeFetchProductsWithSkus() {
       dispatch(obj);
       c4 = 0;
     }
-    await "IconComponent";
+    await "JSON";
     length = tmp;
     ({ productIds: c0, ignoreCache } = closure_0);
     if (ignoreCache === undefined) {
       ignoreCache = false;
     }
-    return "format";
+    return "formatToPlainString";
   });
   return obj(...arguments);
 };
@@ -195,13 +195,13 @@ obj = function _maybeFetchProductsBySkuIds() {
       dispatch(obj);
       c4 = 0;
     }
-    await "IconComponent";
+    await "JSON";
     storefrontNativeStoreQuery = tmp;
     ({ skuIds: c0, ignoreCache } = closure_0);
     if (ignoreCache === undefined) {
       ignoreCache = false;
     }
-    return "format";
+    return "formatToPlainString";
   });
   return obj(...arguments);
 };

@@ -1,12 +1,12 @@
-// Module ID: 14337
-// Function ID: 14338
+// Module ID: 14372
+// Function ID: 14373
 // Name: copyGiftCode
-// Dependencies: [5, 6059, 7771, 6021, 2]
+// Dependencies: [5, 6074, 7786, 6036, 2]
 // Exports: default
 
-// Module 14337 (copyGiftCode)
-import GiftCodeUtils from "GiftCodeUtils" /* 6059 */;
-import ClipboardUtils from "ClipboardUtils" /* 7771 */;
+// Module 14372 (copyGiftCode)
+import GiftCodeUtils from "GiftCodeUtils" /* 6074 */;
+import ClipboardUtils from "ClipboardUtils" /* 7786 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -30,7 +30,7 @@ let obj = function _copyGiftCode() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -71,7 +71,7 @@ let obj = function _copyGiftCode() {
               c4 = 0;
             }
             c5 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp9) {
           if (0 === c4) {

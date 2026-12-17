@@ -1,8 +1,8 @@
-// Module ID: 11761
-// Function ID: 11762
+// Module ID: 11771
+// Function ID: 11772
 // Dependencies: [2]
 
-// Module 11761
+// Module 11771
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/age_gate/nsfw_gate_unavailable-3x.png.js");

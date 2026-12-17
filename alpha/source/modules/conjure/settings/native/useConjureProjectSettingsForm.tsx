@@ -1,24 +1,24 @@
-// Module ID: 19277
-// Function ID: 19278
+// Module ID: 19312
+// Function ID: 19313
 // Name: useConjureProjectSettingsForm
-// Dependencies: [5, 19, 17, 5217, 1071, 21, 5310, 575, 19278, 19286, 504, 1114, 4451, 5740, 14013, 2126, 14013, 19287, 5831, 19289, 19291, 7018, 6927, 19294, 6926, 5490, 15624, 19295, 19296, 2]
+// Dependencies: [5, 19, 17, 5222, 1071, 21, 5315, 575, 19313, 19321, 504, 1114, 4454, 5755, 12589, 2127, 12589, 19322, 5846, 19324, 19326, 7033, 6942, 19329, 6941, 5496, 15661, 19330, 19331, 2]
 // Exports: default
 
-// Module 19277 (useConjureProjectSettingsForm)
+// Module 19312 (useConjureProjectSettingsForm)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl11 from "intl" /* 1114 */;
-import asyncRequire from "asyncRequire" /* 2126 */;
-import _modDef4451 from "module_4451" /* 4451 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5490 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
-import ConjureSharingModeSheet from "ConjureSharingModeSheet" /* 14013 */;
+import asyncRequire from "asyncRequire" /* 2127 */;
+import _modDef4454 from "module_4454" /* 4454 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5496 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
+import ConjureSharingModeSheet from "ConjureSharingModeSheet" /* 12589 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import GuildRoleStore from "GuildRoleStore" /* 5217 */;
+import GuildRoleStore from "GuildRoleStore" /* 5222 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -143,7 +143,7 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
     let mapped;
     const tmp = showsManageServerDefault;
     if (tmp) {
-      let obj = { id: "anyone_with_manage_server", label: intl.string(_modDef4451.Ukbq9W) };
+      let obj = { id: "anyone_with_manage_server", label: intl.string(_modDef4454.Ukbq9W) };
       intl = intl11.intl;
       const items = [obj];
       mapped = items;
@@ -179,7 +179,7 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
         return handleSharingModeChange(arg0);
       }
     };
-    const tmp2 = asyncRequire(14013, dependencyMap.paths);
+    const tmp2 = asyncRequire(12589, dependencyMap.paths);
     openLazy(tmp2, ConjureSharingModeSheet.CONJURE_SHARING_MODE_SHEET_KEY, obj, "stack");
   }, items3);
   const items4 = [ensureAppInGuild, arg1, handleRoleSelectionChange, selectedRoleIds];
@@ -199,7 +199,7 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -225,7 +225,7 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
         } else if (1 === tmp4) {
           sharingOptions = 0;
           c3 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         } else if (arg0 === 1) {
           c3 = 3;
           throw value;
@@ -241,11 +241,11 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
             sharingMode(sharingOptions[17])(obj);
           } else {
             c3 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         }
         c3 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       } catch (tmp14) {
         if (0 === sharingOptions) {
           c3 = 3;

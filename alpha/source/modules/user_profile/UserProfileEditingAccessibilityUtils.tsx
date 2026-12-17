@@ -1,14 +1,14 @@
-// Module ID: 16710
-// Function ID: 16711
+// Module ID: 16746
+// Function ID: 16747
 // Name: UserProfileEditingAccessibilityUtils
-// Dependencies: [1114, 16711, 10552, 3445, 7430, 2]
+// Dependencies: [1114, 16747, 10562, 3448, 7445, 2]
 // Exports: getAvatarAccessibleValue, getAvatarDecorationAccessibleValue, getBannerAccessibleValue, getDisplayNameStyleAccessibleValue, getNameplateAccessibleValue, getPerServerFallbackA11yHint, getProfileEffectAccessibleValue
 
-// Module 16710 (UserProfileEditingAccessibilityUtils)
+// Module 16746 (UserProfileEditingAccessibilityUtils)
 import intl5 from "intl" /* 1114 */;
-import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7430 */;
-import useDisplayNameStylesEffectConfigs from "useDisplayNameStylesEffectConfigs" /* 10552 */;
-import getDisplayNameStylesFontNameDefault from "getDisplayNameStylesFontName" /* 16711 */;
+import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7445 */;
+import useDisplayNameStylesEffectConfigs from "useDisplayNameStylesEffectConfigs" /* 10562 */;
+import getDisplayNameStylesFontNameDefault from "getDisplayNameStylesFontName" /* 16747 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_profile/UserProfileEditingAccessibilityUtils.tsx");
@@ -25,7 +25,7 @@ export function getDisplayNameStyleAccessibleValue(displayNameStyles) {
     let OpWJ3f = useDisplayNameStylesEffectConfigs.DISPLAY_NAME_STYLES_EFFECT_NAMES[displayNameStyles.effectId];
     const tmp7 = importDefault;
     if (OpWJ3f == null) {
-      OpWJ3f = tmp7(3445).OpWJ3f;
+      OpWJ3f = tmp7(3448).OpWJ3f;
     }
     const colors = displayNameStyles.colors;
     const stringResult1 = string(OpWJ3f);

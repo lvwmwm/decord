@@ -1,10 +1,10 @@
-// Module ID: 17954
-// Function ID: 17955
+// Module ID: 17990
+// Function ID: 17991
 // Name: getOtaCheckFailureMessage
 // Dependencies: [1114, 2]
 // Exports: default
 
-// Module 17954 (getOtaCheckFailureMessage)
+// Module 17990 (getOtaCheckFailureMessage)
 import intl5 from "intl" /* 1114 */;
 import size from "module_2" /* 2 */;
 

@@ -1,13 +1,13 @@
-// Module ID: 21241
-// Function ID: 21242
+// Module ID: 21285
+// Function ID: 21286
 // Name: openSafetyFlow
-// Dependencies: [5, 5156, 1071, 21242, 20617, 20707, 5878, 20648, 21243, 8299, 21244, 2126, 2]
+// Dependencies: [5, 5161, 1071, 21286, 20646, 20736, 5894, 20677, 21287, 8307, 21288, 2127, 2]
 // Exports: openSafetyFlow
 
-// Module 21241 (openSafetyFlow)
+// Module 21285 (openSafetyFlow)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserRequiredActionStore from "UserRequiredActionStore" /* 5156 */;
+import UserRequiredActionStore from "UserRequiredActionStore" /* 5161 */;
 import size from "module_2" /* 2 */;
 
 let c6;
@@ -87,7 +87,7 @@ let obj = function _openSafetyFlow() {
       } else {
         c5 = 0;
         c7 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       let task;
@@ -105,7 +105,7 @@ let obj = function _openSafetyFlow() {
           if (null == task) {
             c5 = 0;
             c7 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           } else {
             const obj20 = closure_131_0(closure_131_2[7]);
             if (!obj20.isAppStoreConsentReinstatementEnabledForSession()) {
@@ -148,7 +148,7 @@ let obj = function _openSafetyFlow() {
         if (null == value) {
           c5 = 0;
           c7 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       }
       let initialScreen = getInitialScreenForTask(task);
@@ -159,7 +159,7 @@ let obj = function _openSafetyFlow() {
       pushLazy(tmp27, obj21, closure_131_0(closure_131_2[5]).SAFETY_FLOWS_MODAL_KEY);
       c5 = 0;
     }
-    await "IconComponent";
+    await "JSON";
     initialScreen = tmp;
     task = tmp4;
     let obj6 = closure_0;
@@ -167,7 +167,7 @@ let obj = function _openSafetyFlow() {
       obj6 = {};
     }
     requiredAction = obj6.requiredAction;
-    return "format";
+    return "formatToPlainString";
   });
   return obj(...arguments);
 };

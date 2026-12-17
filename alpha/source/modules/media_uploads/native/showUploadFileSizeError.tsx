@@ -1,31 +1,31 @@
-// Module ID: 10070
-// Function ID: 10071
+// Module ID: 10080
+// Function ID: 10081
 // Name: showUploadFileSizeError
-// Dependencies: [1196, 1390, 1071, 5315, 1392, 2115, 10071, 5690, 10072, 10073, 6642, 6651, 10074, 1091, 7764, 1114, 10075, 3025, 5990, 6641, 5738, 2]
+// Dependencies: [1196, 1391, 1071, 5320, 1393, 2116, 10081, 5706, 10082, 10083, 6657, 6666, 10084, 1091, 7779, 1114, 10085, 3028, 6005, 6656, 5753, 2]
 // Exports: default
 
-// Module 10070 (showUploadFileSizeError)
+// Module 10080 (showUploadFileSizeError)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import intl5 from "intl" /* 1114 */;
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2115 */;
-import _modDef3025 from "module_3025" /* 3025 */;
-import MessageConstants from "MessageConstants" /* 5315 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5690 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5738 */;
-import FileSizeUtils from "FileSizeUtils" /* 5990 */;
-import UploadUtils from "UploadUtils" /* 6641 */;
-import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6642 */;
-import utils_UploadUtils from "utils/UploadUtils" /* 6651 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7764 */;
-import logMessageSendFailure from "logMessageSendFailure" /* 10071 */;
-import buildFileSizeLimitEventProperties2 from "buildFileSizeLimitEventProperties" /* 10072 */;
-import getUploaderFileSizeMetrics from "getUploaderFileSizeMetrics" /* 10073 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10074 */;
-import PremiumFeatureUtils from "PremiumFeatureUtils" /* 10075 */;
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2116 */;
+import _modDef3028 from "module_3028" /* 3028 */;
+import MessageConstants from "MessageConstants" /* 5320 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5706 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5753 */;
+import FileSizeUtils from "FileSizeUtils" /* 6005 */;
+import UploadUtils from "UploadUtils" /* 6656 */;
+import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6657 */;
+import utils_UploadUtils from "utils/UploadUtils" /* 6666 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7779 */;
+import logMessageSendFailure from "logMessageSendFailure" /* 10081 */;
+import buildFileSizeLimitEventProperties2 from "buildFileSizeLimitEventProperties" /* 10082 */;
+import getUploaderFileSizeMetrics from "getUploaderFileSizeMetrics" /* 10083 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10084 */;
+import PremiumFeatureUtils from "PremiumFeatureUtils" /* 10085 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
-import UserStore from "UserStore" /* 1390 */;
+import UserStore from "UserStore" /* 1391 */;
 import Constants from "Constants" /* 1071 */;
-import PremiumConstants from "PremiumConstants" /* 1392 */;
+import PremiumConstants from "PremiumConstants" /* 1393 */;
 import size from "module_2" /* 2 */;
 
 let c9;
@@ -143,7 +143,7 @@ export default function showUploadFileSizeError(arg0) {
       const stringResult2 = intl4.string(intl5.t["/tGlcj"]);
       const tmp3Result16 = PremiumFeatureUtils;
       if (tmp3Result16.hasEclairUploadLimit(currentUser, "native.showUploadFileSizeError")) {
-        fxEKdS = _modDef3025["pWVgH/"];
+        fxEKdS = _modDef3028["pWVgH/"];
       } else {
         fxEKdS = tmp3(1114).t.fxEKdS;
       }

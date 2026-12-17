@@ -1,25 +1,25 @@
-// Module ID: 16924
-// Function ID: 16925
+// Module ID: 16960
+// Function ID: 16961
 // Name: TwoFASetupSuccess
-// Dependencies: [5, 32, 19, 17, 21, 5310, 575, 5994, 1114, 16913, 7400, 16914, 6027, 16925, 5831, 1189, 5845, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5315, 575, 6009, 1114, 16949, 7415, 16950, 6042, 16961, 5846, 1189, 5860, 2]
 // Exports: default
 
-// Module 16924 (TwoFASetupSuccess)
+// Module 16960 (TwoFASetupSuccess)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import components_Button_Button from "components/Button/Button" /* 5845 */;
-import FastImageDefault from "FastImage" /* 6027 */;
-import NativeCeremoniesDefault from "NativeCeremonies" /* 7400 */;
-import TwoFASetupModal from "TwoFASetupModal" /* 16914 */;
-import AssetRegistry from "AssetRegistry" /* 16925 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import components_Button_Button from "components/Button/Button" /* 5860 */;
+import FastImageDefault from "FastImage" /* 6042 */;
+import NativeCeremoniesDefault from "NativeCeremonies" /* 7415 */;
+import TwoFASetupModal from "TwoFASetupModal" /* 16950 */;
+import AssetRegistry from "AssetRegistry" /* 16961 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size_mod from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -84,9 +84,9 @@ export default function TwoFASetupSuccess() {
           obj.close();
           c4 = 0;
         }
-        await "IconComponent";
+        await "JSON";
         ({ ticket: c0, credential: c1 } = closure_0);
-        return "format";
+        return "formatToPlainString";
       });
       return obj(...arguments);
     };

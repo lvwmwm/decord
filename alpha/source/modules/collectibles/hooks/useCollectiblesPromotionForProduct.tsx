@@ -1,17 +1,17 @@
-// Module ID: 8846
-// Function ID: 8847
+// Module ID: 8856
+// Function ID: 8857
 // Name: useCollectiblesPromotionForProduct
-// Dependencies: [1071, 8847, 8848, 8853, 2]
+// Dependencies: [1071, 8857, 8858, 8863, 2]
 // Exports: useCollectiblesPromotionForProduct
 
-// Module 8846 (useCollectiblesPromotionForProduct)
+// Module 8856 (useCollectiblesPromotionForProduct)
 import Constants from "Constants" /* 1071 */;
-import usePromotionForApplicationDefault from "usePromotionForApplication" /* 8847 */;
-import CollectiblesPricingPromotionUtils from "CollectiblesPricingPromotionUtils" /* 8848 */;
+import usePromotionForApplicationDefault from "usePromotionForApplication" /* 8857 */;
+import CollectiblesPricingPromotionUtils from "CollectiblesPricingPromotionUtils" /* 8858 */;
 import size from "module_2" /* 2 */;
 
 let tmp3;
-const CollectiblesPromotionUtils = tmp3(8853);
+const CollectiblesPromotionUtils = tmp3(8863);
 let closure_3 = Constants.COLLECTIBLES_APPLICATION_ID;
 const result = size.fileFinishedImporting("modules/collectibles/hooks/useCollectiblesPromotionForProduct.tsx");
 

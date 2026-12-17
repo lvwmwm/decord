@@ -1,11 +1,11 @@
-// Module ID: 6693
-// Function ID: 6694
+// Module ID: 6708
+// Function ID: 6709
 // Name: ImageAttachmentMezzanineV2Experiment
-// Dependencies: [1454, 2]
+// Dependencies: [1455, 2]
 // Exports: getImageAttachmentMezzanineV2Config
 
-// Module 6693 (ImageAttachmentMezzanineV2Experiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 6708 (ImageAttachmentMezzanineV2Experiment)
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 let obj = { name: "2025-09-image-attachment-mezzanine-v2", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true, maxFileSizeBytes: 524288 }, 2: { enabled: true, maxFileSizeBytes: 262144 } } };

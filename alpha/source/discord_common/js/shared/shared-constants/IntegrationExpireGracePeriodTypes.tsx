@@ -1,9 +1,9 @@
-// Module ID: 20864
-// Function ID: 20865
+// Module ID: 20893
+// Function ID: 20894
 // Name: IntegrationExpireGracePeriodTypes
 // Dependencies: [2]
 
-// Module 20864 (IntegrationExpireGracePeriodTypes)
+// Module 20893 (IntegrationExpireGracePeriodTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/IntegrationExpireGracePeriodTypes.tsx");

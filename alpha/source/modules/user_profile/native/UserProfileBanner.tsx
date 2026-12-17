@@ -1,21 +1,21 @@
-// Module ID: 8967
-// Function ID: 8968
+// Module ID: 8977
+// Function ID: 8978
 // Name: UserProfileBanner
-// Dependencies: [32, 19, 17, 1071, 21, 5310, 5138, 8968, 1417, 8975, 6936, 1114, 8661, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5315, 5143, 8978, 1418, 8985, 6951, 1114, 8671, 2]
 // Exports: default
 
-// Module 8967 (UserProfileBanner)
+// Module 8977 (UserProfileBanner)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
-import AvatarUtils from "AvatarUtils" /* 1417 */;
-import UserSettings from "UserSettings" /* 5138 */;
-import profile_customization_ProfileCustomizationUtils from "profile_customization/ProfileCustomizationUtils" /* 8968 */;
-import BannerDefault from "Banner" /* 8975 */;
+import AvatarUtils from "AvatarUtils" /* 1418 */;
+import UserSettings from "UserSettings" /* 5143 */;
+import profile_customization_ProfileCustomizationUtils from "profile_customization/ProfileCustomizationUtils" /* 8978 */;
+import BannerDefault from "Banner" /* 8985 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -90,7 +90,7 @@ export default function UserProfileBanner(user) {
           accessibilityLabel: intl.string(intl2.t["3fzj/l"]),
           children: items
         };
-        const PressableOpacity = tmp2(6936).PressableOpacity;
+        const PressableOpacity = tmp2(6951).PressableOpacity;
         intl = tmp2(1114).intl;
         let banner;
         const obj4 = { style, bannerSource: source, backgroundColor: userProfileBannerColor, bannerSafeArea, bannerHeight };
@@ -104,7 +104,7 @@ export default function UserProfileBanner(user) {
         let tmp14Result = null;
         if (!(setting || first)) {
           const obj5 = { style: tmp.gifTag };
-          tmp14Result = tmp14(tmp17(8661), obj5);
+          tmp14Result = tmp14(tmp17(8671), obj5);
         }
         items[1] = tmp14Result;
         tmp14Result1 = tmp16(PressableOpacity, obj3);

@@ -1,23 +1,23 @@
-// Module ID: 18373
-// Function ID: 18374
+// Module ID: 18412
+// Function ID: 18413
 // Name: RegisterAgeGate
-// Dependencies: [32, 19, 17, 5981, 18338, 18339, 1071, 21, 5310, 575, 2176, 18374, 5370, 1507, 18335, 504, 7408, 18354, 18337, 38, 7417, 1114, 7041, 9247, 18375, 5845, 7392, 9266, 5317, 2]
+// Dependencies: [32, 19, 17, 5997, 18377, 18378, 1071, 21, 5315, 575, 2177, 18413, 5375, 1508, 18374, 504, 7423, 18393, 18376, 38, 7432, 1114, 7056, 9257, 18414, 5860, 7407, 9276, 5322, 2]
 // Exports: default
 
-// Module 18373 (RegisterAgeGate)
+// Module 18412 (RegisterAgeGate)
 import react_native from "react-native" /* 17 */;
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import RegistrationStepsUtils from "RegistrationStepsUtils" /* 18337 */;
+import RegistrationStepsUtils from "RegistrationStepsUtils" /* 18376 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ConsentStore from "ConsentStore" /* 5981 */;
-import RegistrationUIStore from "RegistrationUIStore" /* 18338 */;
-import RegistrationConstants from "RegistrationConstants" /* 18339 */;
+import ConsentStore from "ConsentStore" /* 5997 */;
+import RegistrationUIStore from "RegistrationUIStore" /* 18377 */;
+import RegistrationConstants from "RegistrationConstants" /* 18378 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
-import module_2176_mod from "module_2176" /* 2176 */;
+import createStyles from "createStyles" /* 5315 */;
+import module_2177_mod from "module_2177" /* 2177 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -39,14 +39,14 @@ const AuthStates = Constants.AuthStates;
 let obj = { inputGroup: { marginTop: 24, marginBottom: 24 }, flexGrow: { flexGrow: 1 }, button: { flexGrow: 0, marginBottom: 4, marginTop: 16, flexDirection: "column" }, datePickerButton: obj2, page: { flex: 1 } };
 obj2 = { color: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT };
 let closure_15 = createStyles.createStyles(obj);
-let module_2176 = module_2176_mod;
-module_2176 = module_2176.utc();
-let closure_17 = module_2176.toDate();
-module_2176 = module_2176.clone();
-const endOfResult = module_2176.endOf("year");
+let module_2177 = module_2177_mod;
+module_2177 = module_2177.utc();
+let closure_17 = module_2177.toDate();
+module_2177 = module_2177.clone();
+const endOfResult = module_2177.endOf("year");
 const maximumDate = endOfResult.toDate();
-module_2176 = module_2176.clone();
-const subtractResult = module_2176.subtract(100, "years");
+module_2177 = module_2177.clone();
+const subtractResult = module_2177.subtract(100, "years");
 const minimumDate = subtractResult.toDate();
 let result = size.fileFinishedImporting("modules/auth/native/components/RegisterAgeGate.tsx");
 
@@ -153,7 +153,7 @@ export default function RegisterAgeGate() {
   }
   obj9 = {
     value: formatResult,
-    text: module_2176.format("L"),
+    text: module_2177.format("L"),
     onPress() {
       return ConsentStore(true);
     },
@@ -218,10 +218,10 @@ export default function RegisterAgeGate() {
     minimumDate,
     onConfirm(arg0) {
       ConsentStore(false);
-      closure_3(module_2176(arg0));
+      closure_3(module_2177(arg0));
     },
     onDateChange(date1) {
-      closure_3(module_2176(date1));
+      closure_3(module_2177(date1));
     },
     onCancel() {
       return ConsentStore(false);

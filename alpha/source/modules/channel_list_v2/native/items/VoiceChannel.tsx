@@ -1,24 +1,24 @@
-// Module ID: 18641
-// Function ID: 18642
+// Module ID: 18680
+// Function ID: 18681
 // Name: VoiceChannel
-// Dependencies: [5, 19, 17, 9875, 5242, 5498, 6170, 5516, 5868, 1071, 21, 575, 6854, 6755, 2126, 9208, 9222, 18640, 18642, 10008, 504, 18633, 10714, 6794, 8528, 9341, 1259, 18634, 18523, 10761, 1114, 5918, 18534, 18528, 13181, 2]
+// Dependencies: [5, 19, 17, 9885, 5247, 5504, 6185, 5522, 5883, 1071, 21, 575, 6869, 6770, 2127, 9218, 9232, 18679, 18681, 10018, 504, 18672, 10724, 6809, 8538, 9351, 1259, 18673, 18562, 10771, 1114, 5934, 18573, 18567, 13247, 2]
 
-// Module 18641 (VoiceChannel)
+// Module 18680 (VoiceChannel)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import SortedVoiceStateStore2 from "SortedVoiceStateStore" /* 5516 */;
-import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9341 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10761 */;
-import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 13181 */;
+import SortedVoiceStateStore2 from "SortedVoiceStateStore" /* 5522 */;
+import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9351 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10771 */;
+import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 13247 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
-import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9875 */;
-import PermissionStore from "PermissionStore" /* 5242 */;
-import ReadStateStore from "ReadStateStore" /* 5498 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6170 */;
-import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5868 */;
+import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9885 */;
+import PermissionStore from "PermissionStore" /* 5247 */;
+import ReadStateStore from "ReadStateStore" /* 5504 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6185 */;
+import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5883 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -52,7 +52,7 @@ let obj = function _handleVoiceChannelPress() {
       }
       await require("asyncRequire")(paths[15], paths.paths);
       value.openGuildVoiceModal(guildId, "Channel List");
-      await "IconComponent";
+      await "JSON";
       return value.openMemberVerificationModal(guildId);
     })();
   });

@@ -1,14 +1,14 @@
-// Module ID: 9127
-// Function ID: 9128
+// Module ID: 9137
+// Function ID: 9138
 // Name: isStaffToNonStaffForward
-// Dependencies: [5162, 5174, 1390, 1071, 2]
+// Dependencies: [5167, 5179, 1391, 1071, 2]
 // Exports: default
 
-// Module 9127 (isStaffToNonStaffForward)
+// Module 9137 (isStaffToNonStaffForward)
 import Constants from "Constants" /* 1071 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import GuildStore from "GuildStore" /* 5174 */;
-import UserStore from "UserStore" /* 1390 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import GuildStore from "GuildStore" /* 5179 */;
+import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
 
 let user;
@@ -18,12 +18,12 @@ const result = size.fileFinishedImporting("modules/forwarding/isStaffToNonStaffF
 
 export default function isStaffToNonStaffForward(channel_id, arr) {
   let constants;
-  const f97215 = (item) => {
+  const f97410 = (item) => {
     user = user.getUser(item);
     const tmp = null != user && user.isStaff();
     return tmp;
   };
-  const f97216 = (item) => {
+  const f97411 = (item) => {
     channel = channel.getChannel(item);
     let tmp = null != channel;
     if (tmp) {
@@ -33,7 +33,7 @@ export default function isStaffToNonStaffForward(channel_id, arr) {
         let everyResult;
         if (channel.isPrivate()) {
           const recipients = channel.recipients;
-          everyResult = recipients.every(f97215);
+          everyResult = recipients.every(f97410);
         } else {
           guild = guild.getGuild(channel.guild_id);
           everyResult = null != guild;
@@ -61,7 +61,7 @@ export default function isStaffToNonStaffForward(channel_id, arr) {
       let everyResult;
       if (channel.isPrivate()) {
         let recipients = channel.recipients;
-        everyResult = recipients.every(f97215);
+        everyResult = recipients.every(f97410);
       } else {
         let guild = GuildStore.getGuild(channel.guild_id);
         everyResult = null != guild;
@@ -70,8 +70,8 @@ export default function isStaffToNonStaffForward(channel_id, arr) {
           everyResult = features.has(GuildFeatures.INTERNAL_EMPLOYEE_ONLY);
         }
       }
-      tmp4 = everyResult && arr.some(f97216);
-      const someResult = everyResult && arr.some(f97216);
+      tmp4 = everyResult && arr.some(f97411);
+      const someResult = everyResult && arr.some(f97411);
     }
     return tmp4;
   } else {

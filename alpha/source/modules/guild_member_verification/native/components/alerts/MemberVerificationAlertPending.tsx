@@ -1,11 +1,11 @@
-// Module ID: 6720
-// Function ID: 6721
+// Module ID: 6735
+// Function ID: 6736
 // Name: MemberVerificationAlertPending
-// Dependencies: [19, 21, 6711, 6721, 6722, 1114, 5845, 2]
+// Dependencies: [19, 21, 6726, 6736, 6737, 1114, 5860, 2]
 // Exports: default
 
-// Module 6720 (MemberVerificationAlertPending)
-import MemberVerificationAlertActionCreators from "MemberVerificationAlertActionCreators" /* 6711 */;
+// Module 6735 (MemberVerificationAlertPending)
+import MemberVerificationAlertActionCreators from "MemberVerificationAlertActionCreators" /* 6726 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -35,18 +35,18 @@ export default function MemberVerificationAlertPending(guildId) {
     const obj2 = { guildId };
     const result = obj.openMemberVerificationCancelPendingAlert(obj2);
   }, items);
-  let obj = { icon: guildId(6722).ClipboardListIcon, header: intl.string(guildId(1114).t.zhfXbs), subtitle: intl2.string(guildId(1114).t["SRM/e/"]), buttons: closure_6(closure_5, obj2) };
-  const tmp3 = onClose(6721);
+  let obj = { icon: guildId(6737).ClipboardListIcon, header: intl.string(guildId(1114).t.zhfXbs), subtitle: intl2.string(guildId(1114).t["SRM/e/"]), buttons: closure_6(closure_5, obj2) };
+  const tmp3 = onClose(6736);
   const merged1 = Object.assign(merged);
   intl = guildId(1114).intl;
   intl2 = guildId(1114).intl;
   obj2 = { children: items1 };
   const obj3 = { variant: "secondary", text: intl3.string(guildId(1114).t.f293OM), onPress: onClose };
-  const Button = guildId(5845).Button;
+  const Button = guildId(5860).Button;
   intl3 = guildId(1114).intl;
   items1 = [closure_4(Button, obj3), ];
   const obj4 = { text: intl4.string(guildId(1114).t.mqtdmQ), variant: "destructive", onPress: callback };
-  const Button2 = guildId(5845).Button;
+  const Button2 = guildId(5860).Button;
   intl4 = guildId(1114).intl;
   items1[1] = closure_4(Button2, obj4);
   return closure_4(tmp3, obj);

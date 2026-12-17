@@ -1,9 +1,9 @@
-// Module ID: 11288
-// Function ID: 11289
+// Module ID: 11298
+// Function ID: 11299
 // Name: TooltipActionCreators
 // Dependencies: [572, 2]
 
-// Module 11288 (TooltipActionCreators)
+// Module 11298 (TooltipActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

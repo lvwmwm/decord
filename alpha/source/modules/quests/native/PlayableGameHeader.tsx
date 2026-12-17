@@ -1,22 +1,22 @@
-// Module ID: 20046
-// Function ID: 20047
+// Module ID: 20077
+// Function ID: 20078
 // Name: PlayableGameHeader
-// Dependencies: [19, 17, 21, 5310, 575, 20047, 9635, 17242, 10529, 8178, 7011, 1114, 2]
+// Dependencies: [19, 17, 21, 5315, 575, 20078, 9645, 17278, 10539, 8186, 7026, 1114, 2]
 // Exports: default
 
-// Module 20046 (PlayableGameHeader)
+// Module 20077 (PlayableGameHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
-import XSmallIcon2 from "XSmallIcon" /* 7011 */;
-import IconButton2 from "IconButton" /* 8178 */;
-import _mod9635 from "module_9635" /* 9635 */;
-import virtual_currency_BalanceWidgetPill from "virtual_currency/BalanceWidgetPill" /* 10529 */;
-import BountiesModalTimerDefault from "BountiesModalTimer" /* 17242 */;
-import usePlayableRewardProgressDefault from "usePlayableRewardProgress" /* 20047 */;
+import XSmallIcon2 from "XSmallIcon" /* 7026 */;
+import IconButton2 from "IconButton" /* 8186 */;
+import _mod9645 from "module_9645" /* 9645 */;
+import virtual_currency_BalanceWidgetPill from "virtual_currency/BalanceWidgetPill" /* 10539 */;
+import BountiesModalTimerDefault from "BountiesModalTimer" /* 17278 */;
+import usePlayableRewardProgressDefault from "usePlayableRewardProgress" /* 20078 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -53,7 +53,7 @@ export default function PlayableGameHeader(playable) {
   const obj2 = { style: tmp.header, children: items1 };
   const obj3 = { style: tmp.info, children: items };
   const obj4 = { ref: timerRef, onLayout: onTimerLayout, collapsable: false, children: React3(BountiesModalTimerDefault, obj5) };
-  const obj = _mod9635;
+  const obj = _mod9645;
   const balance = obj.useFetchVirtualCurrencyBalance().balance;
   obj5 = { isCompleted: isClaimed, totalSeconds: playable.rewardTimerSeconds, remainingSeconds };
   items = [React3(View, obj4), React3(virtual_currency_BalanceWidgetPill.BalanceWidgetPill, { balance })];

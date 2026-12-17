@@ -1,11 +1,11 @@
-// Module ID: 11070
-// Function ID: 11071
+// Module ID: 11080
+// Function ID: 11081
 // Name: notificationSettingsFlagUtils
-// Dependencies: [1081, 1408, 2]
+// Dependencies: [1081, 1409, 2]
 // Exports: resetChannelUnreadFlags, resetGuildUnreadFlags, withChannelUnreadFlags, withGuildUnreadFlags
 
-// Module 11070 (notificationSettingsFlagUtils)
-import FlagUtilsAll from "FlagUtils" /* 1408 */;
+// Module 11080 (notificationSettingsFlagUtils)
+import FlagUtilsAll from "FlagUtils" /* 1409 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import size from "module_2" /* 2 */;
 

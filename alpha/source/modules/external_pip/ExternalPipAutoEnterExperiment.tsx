@@ -1,11 +1,11 @@
-// Module ID: 20193
-// Function ID: 20194
+// Module ID: 20222
+// Function ID: 20223
 // Name: ExternalPipAutoEnterExperiment
-// Dependencies: [1454, 2]
+// Dependencies: [1455, 2]
 // Exports: isExternalPipAutoEnterEnabled
 
-// Module 20193 (ExternalPipAutoEnterExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 20222 (ExternalPipAutoEnterExperiment)
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

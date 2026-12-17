@@ -1,33 +1,33 @@
-// Module ID: 14658
-// Function ID: 14659
+// Module ID: 14693
+// Function ID: 14694
 // Name: CallTile
-// Dependencies: [19, 17, 5891, 1390, 10004, 5513, 21, 5310, 5307, 575, 7737, 1635, 504, 5874, 5882, 14370, 14630, 14391, 14423, 14659, 14664, 14665, 8013, 14666, 14667, 1189, 10012, 1660, 5857, 14668, 2]
+// Dependencies: [19, 17, 5907, 1391, 10014, 5519, 21, 5315, 5312, 575, 7752, 1636, 504, 5890, 5898, 14405, 14665, 14426, 14458, 14694, 14703, 14704, 8029, 14705, 14706, 1189, 10022, 1661, 5872, 14707, 2]
 
-// Module 14658 (CallTile)
+// Module 14693 (CallTile)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;
-import _mod1660 from "module_1660" /* 1660 */;
-import timing_timing from "timing/timing" /* 5857 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5874 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5882 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8013 */;
-import RevealProvider from "RevealProvider" /* 10012 */;
-import TouchableStreamPreviewDefault from "TouchableStreamPreview" /* 14659 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 14664 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 14665 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 14666 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 14667 */;
-import ParticipantTitleDefault from "ParticipantTitle" /* 14668 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
+import _mod1661 from "module_1661" /* 1661 */;
+import timing_timing from "timing/timing" /* 5872 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5890 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5898 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8029 */;
+import RevealProvider from "RevealProvider" /* 10022 */;
+import TouchableStreamPreviewDefault from "TouchableStreamPreview" /* 14694 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 14703 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 14704 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 14705 */;
+import AssetRegistryDefault5 from "AssetRegistry" /* 14706 */;
+import ParticipantTitleDefault from "ParticipantTitle" /* 14707 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5891 */;
-import UserStore from "UserStore" /* 1390 */;
-import ChannelCallStore from "ChannelCallStore" /* 10004 */;
-import CallConstants from "CallConstants" /* 5513 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5907 */;
+import UserStore from "UserStore" /* 1391 */;
+import ChannelCallStore from "ChannelCallStore" /* 10014 */;
+import CallConstants from "CallConstants" /* 5519 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
-import ColorUtils_mod from "ColorUtils" /* 5307 */;
+import createStyles_mod from "createStyles" /* 5315 */;
+import ColorUtils_mod from "ColorUtils" /* 5312 */;
 import size from "module_2" /* 2 */;
 
 let obj1;
@@ -59,7 +59,7 @@ class StreamPreviewTile {
     obj2 = {
       guildId: participant.stream.guildId,
       userId: participant.user.id,
-      style: { aspectRatio: "exports", borderRadius: false },
+      style: { aspectRatio: "fileBytes", borderRadius: false },
       disableTransition: true,
       onPress() {
         return closure_1_8();
@@ -125,8 +125,8 @@ class TileOverlay {
     useSafeAreaInsetsDefault();
     const reveal = react.useContext(RevealProvider.RevealContext).reveal;
     const items = [closure_19, , , ];
-    const useAnimatedStyle = _mod1660.useAnimatedStyle;
-    _mod1660;
+    const useAnimatedStyle = _mod1661.useAnimatedStyle;
+    _mod1661;
     items[1] = timing_timing.withTiming;
     items[2] = reveal;
     items[3] = native.STANDARD_EASING;
@@ -171,7 +171,7 @@ class TileOverlay {
     }
     let obj = { pointerEvents: "none", style: items2, children: items3 };
     items2 = [absoluteFill.absoluteFill, rect, animatedStyle];
-    const View = tmp2(1660).View;
+    const View = tmp2(1661).View;
     if (isActiveStream) {
       const obj2 = { style: tmp.liveContainer, children: map1(native.LiveTag, {}) };
       isActiveStream = map1(hasOwnProperty, obj2);

@@ -1,17 +1,17 @@
-// Module ID: 10705
-// Function ID: 10706
+// Module ID: 10715
+// Function ID: 10716
 // Name: PeopleUtils
-// Dependencies: [5, 5252, 1071, 10706, 8092, 10707, 572, 5365, 2]
+// Dependencies: [5, 5257, 1071, 10716, 8108, 10717, 572, 5370, 2]
 
-// Module 10705 (PeopleUtils)
+// Module 10715 (PeopleUtils)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import UserUtilsDefault from "UserUtils" /* 5365 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8092 */;
-import GameRelationshipActionCreatorsDefault from "GameRelationshipActionCreators" /* 10706 */;
-import AcceptFriendRequestModalActionCreators from "AcceptFriendRequestModalActionCreators" /* 10707 */;
+import UserUtilsDefault from "UserUtils" /* 5370 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8108 */;
+import GameRelationshipActionCreatorsDefault from "GameRelationshipActionCreators" /* 10716 */;
+import AcceptFriendRequestModalActionCreators from "AcceptFriendRequestModalActionCreators" /* 10717 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import RelationshipStore from "RelationshipStore" /* 5252 */;
+import RelationshipStore from "RelationshipStore" /* 5257 */;
 import size from "module_2" /* 2 */;
 
 let c2, c5, closure_3, onCancel;
@@ -55,7 +55,7 @@ let obj = function _acceptConfirmedFriendRequest() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -94,7 +94,7 @@ let obj = function _acceptConfirmedFriendRequest() {
             onConfirm3();
           }
           c5 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         } else if (arg0 === 1) {
           c5 = 3;
           throw value;
@@ -118,7 +118,7 @@ let obj = function _acceptConfirmedFriendRequest() {
             onSuccess();
           }
           c5 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp21) {
         closure_3 = tmp21;

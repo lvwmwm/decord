@@ -1,13 +1,13 @@
-// Module ID: 5679
-// Function ID: 5680
+// Module ID: 5685
+// Function ID: 5686
 // Name: AudioSettingsUtils
-// Dependencies: [1081, 5541, 5680, 5681, 2]
+// Dependencies: [1081, 5547, 5686, 5687, 2]
 // Exports: coerceAudioContextForProto, snapVolumeToDefault
 
-// Module 5679 (AudioSettingsUtils)
+// Module 5685 (AudioSettingsUtils)
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5541 */;
-import PerceptualVolumeUtils from "PerceptualVolumeUtils" /* 5681 */;
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5547 */;
+import PerceptualVolumeUtils from "PerceptualVolumeUtils" /* 5687 */;
 import size from "module_2" /* 2 */;
 
 const constants = UserSettingsConstants.ProtoAudioSettingsContextTypes;
@@ -16,9 +16,9 @@ let result = size.fileFinishedImporting("modules/user_settings/voice/AudioSettin
 export function snapVolumeToDefault(effectiveVolume, DEFAULT) {
   let USER;
   if (DEFAULT === BaseConnectionEvent.MediaEngineContextTypes.STREAM) {
-    USER = tmp(5680).AudioSettingsDefaultVolumes.STREAM;
+    USER = tmp(5686).AudioSettingsDefaultVolumes.STREAM;
   } else {
-    USER = tmp(5680).AudioSettingsDefaultVolumes.USER;
+    USER = tmp(5686).AudioSettingsDefaultVolumes.USER;
   }
   let tmp3 = effectiveVolume;
   const tmpResult = PerceptualVolumeUtils;

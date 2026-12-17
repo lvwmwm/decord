@@ -1,17 +1,17 @@
-// Module ID: 9089
-// Function ID: 9090
+// Module ID: 9099
+// Function ID: 9100
 // Name: GuildDiscoveryUtils
-// Dependencies: [5, 5243, 5691, 5174, 1071, 1100, 9090, 7804, 6705, 1259, 1288, 1494, 2]
+// Dependencies: [5, 5248, 5691, 5179, 1071, 1100, 9100, 7819, 6720, 1259, 1288, 1495, 2]
 // Exports: fetchPublicDiscoveryGuild, getDiscoverableGuild, startLurking, trackDiscoveryExited, trackGuildDiscoveryGetFeaturedGuildsFailed, trackGuildDiscoverySearchStart, trackGuildJoinClicked, trackSearchClosed, trackSearchFailed, trackSearchResultsViewed, trackSearchStarted
 
-// Module 9089 (GuildDiscoveryUtils)
+// Module 9099 (GuildDiscoveryUtils)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import _modDef1494 from "module_1494" /* 1494 */;
+import _modDef1495 from "module_1495" /* 1495 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import LurkingStore from "LurkingStore" /* 5243 */;
+import LurkingStore from "LurkingStore" /* 5248 */;
 import GuildMemberCountStore from "GuildMemberCountStore" /* 5691 */;
-import GuildStore from "GuildStore" /* 5174 */;
+import GuildStore from "GuildStore" /* 5179 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -157,12 +157,12 @@ let obj = function _startLurking() {
       if (onSuccess != null) {
         tmp118();
       }
-      await "IconComponent";
+      await "JSON";
       obj4 = closure_2;
       if (closure_2 === undefined) {
         obj4 = {};
       }
-      return "format";
+      return "formatToPlainString";
     })();
     iter.next();
     return iter;
@@ -192,7 +192,7 @@ obj = function _getDiscoverableGuild() {
       const request = { url: constants.GUILD_DISCOVERY, query: obj7.stringify(obj4), oldFormErrors: true, rejectWithError: true };
       const get = HTTP.get;
       obj4 = { guild_ids };
-      obj7 = _modDef1494;
+      obj7 = _modDef1495;
       guild_ids = await get(request);
       const body = guild_ids.body;
       if (body != null) {

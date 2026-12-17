@@ -1,24 +1,24 @@
-// Module ID: 19300
-// Function ID: 19301
+// Module ID: 19335
+// Function ID: 19336
 // Name: useConjureSettingPickerOptions
-// Dependencies: [19, 2172, 5162, 5241, 5223, 5217, 5174, 5252, 5366, 1390, 5489, 1071, 1083, 504, 7807, 5247, 6705, 19288, 5927, 5926, 2]
+// Dependencies: [19, 2173, 5167, 5246, 5228, 5222, 5179, 5257, 5371, 1391, 5495, 1071, 1083, 504, 7822, 5252, 6720, 19323, 5943, 5942, 2]
 // Exports: conjureBotCanAccessChannel, conjureSettingPickedIds, default, useConjureChannelBotAccessWarning, useConjureSettingsGuildId, withPickCap, withSavedPicks
 
-// Module 19300 (useConjureSettingPickerOptions)
-import PermissionUtilsAll from "PermissionUtils" /* 5247 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6705 */;
-import ConjureUtils from "ConjureUtils" /* 7807 */;
+// Module 19335 (useConjureSettingPickerOptions)
+import PermissionUtilsAll from "PermissionUtils" /* 5252 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6720 */;
+import ConjureUtils from "ConjureUtils" /* 7822 */;
 import react from "react" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2172 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import GuildChannelStore from "GuildChannelStore" /* 5241 */;
-import GuildMemberStore from "GuildMemberStore" /* 5223 */;
-import GuildRoleStore from "GuildRoleStore" /* 5217 */;
-import GuildStore from "GuildStore" /* 5174 */;
-import RelationshipStore from "RelationshipStore" /* 5252 */;
-import StreamerModeStore from "StreamerModeStore" /* 5366 */;
-import UserStore from "UserStore" /* 1390 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5489 */;
+import ApplicationStore from "ApplicationStore" /* 2173 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import GuildChannelStore from "GuildChannelStore" /* 5246 */;
+import GuildMemberStore from "GuildMemberStore" /* 5228 */;
+import GuildRoleStore from "GuildRoleStore" /* 5222 */;
+import GuildStore from "GuildStore" /* 5179 */;
+import RelationshipStore from "RelationshipStore" /* 5257 */;
+import StreamerModeStore from "StreamerModeStore" /* 5371 */;
+import UserStore from "UserStore" /* 1391 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5495 */;
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtils from "BigFlagUtils" /* 1083 */;
 import size from "module_2" /* 2 */;

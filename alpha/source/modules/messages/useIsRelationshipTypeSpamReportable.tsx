@@ -1,12 +1,12 @@
-// Module ID: 13710
-// Function ID: 13711
+// Module ID: 13776
+// Function ID: 13777
 // Name: useIsRelationshipTypeSpamReportable
-// Dependencies: [5252, 1071, 504, 2]
+// Dependencies: [5257, 1071, 504, 2]
 // Exports: useIsRelationshipTypeSpamReportable
 
-// Module 13710 (useIsRelationshipTypeSpamReportable)
+// Module 13776 (useIsRelationshipTypeSpamReportable)
 import Constants from "Constants" /* 1071 */;
-import RelationshipStore from "RelationshipStore" /* 5252 */;
+import RelationshipStore from "RelationshipStore" /* 5257 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

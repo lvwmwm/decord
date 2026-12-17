@@ -1,16 +1,16 @@
-// Module ID: 15071
-// Function ID: 15072
+// Module ID: 15112
+// Function ID: 15113
 // Name: SafetySystemNotificationEmbed
-// Dependencies: [17, 1071, 8177, 6833, 8117, 8523, 15069, 15070, 2]
+// Dependencies: [17, 1071, 8185, 6848, 8125, 8533, 15110, 15111, 2]
 // Exports: createSafetySystemNotificationEmbed
 
-// Module 15071 (SafetySystemNotificationEmbed)
+// Module 15112 (SafetySystemNotificationEmbed)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
-import SafetyHubUtils from "SafetyHubUtils" /* 8117 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8523 */;
-import SafetyWarningAgeUtils from "SafetyWarningAgeUtils" /* 15069 */;
-import SafetyWarningAgeTextExperiment from "SafetyWarningAgeTextExperiment" /* 15070 */;
+import SafetyHubUtils from "SafetyHubUtils" /* 8125 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8533 */;
+import SafetyWarningAgeUtils from "SafetyWarningAgeUtils" /* 15110 */;
+import SafetyWarningAgeTextExperiment from "SafetyWarningAgeTextExperiment" /* 15111 */;
 import size from "module_2" /* 2 */;
 
 const Image = react_native.Image;
@@ -66,7 +66,7 @@ export function createSafetySystemNotificationEmbed(message) {
             if (str == null) {
               str = "";
             }
-            const obj2 = { titleText: str, titleIcon: tmp6Result7.getAssetUriForEmbed(Image.resolveAssetSource(importDefault("danger" === parseMessageForPropsResult.icon ? 8177 : 6833))), subtitleText: formatSafetyWarningAge(daysAgo, tmp6Result10.getIsSafetyWarningAgeTextEnabled("safety_warning_system_message")), descriptionText: str4, primaryCtaText: text, primaryCtaType: type1, primaryCtaKey: key, secondaryCtaText: text1, secondaryCtaType: type2, secondaryCtaKey: key1, footerTheme: parseMessageForPropsResult.theme };
+            const obj2 = { titleText: str, titleIcon: tmp6Result7.getAssetUriForEmbed(Image.resolveAssetSource(importDefault("danger" === parseMessageForPropsResult.icon ? 8185 : 6848))), subtitleText: formatSafetyWarningAge(daysAgo, tmp6Result10.getIsSafetyWarningAgeTextEnabled("safety_warning_system_message")), descriptionText: str4, primaryCtaText: text, primaryCtaType: type1, primaryCtaKey: key, secondaryCtaText: text1, secondaryCtaType: type2, secondaryCtaKey: key1, footerTheme: parseMessageForPropsResult.theme };
             tmp6Result7 = renderer_EmbedUtils;
             formatSafetyWarningAge = SafetyWarningAgeUtils.formatSafetyWarningAge;
             SafetyWarningAgeUtils;

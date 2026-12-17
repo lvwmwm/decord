@@ -1,16 +1,16 @@
-// Module ID: 11589
-// Function ID: 11590
+// Module ID: 11599
+// Function ID: 11600
 // Name: Caption
-// Dependencies: [17, 1071, 21, 5310, 575, 5307, 1189, 2]
+// Dependencies: [17, 1071, 21, 5315, 575, 5312, 1189, 2]
 // Exports: Caption
 
-// Module 11589 (Caption)
+// Module 11599 (Caption)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles_mod from "createStyles" /* 5310 */;
-import ColorUtils_mod from "ColorUtils" /* 5307 */;
+import createStyles_mod from "createStyles" /* 5315 */;
+import ColorUtils_mod from "ColorUtils" /* 5312 */;
 import size from "module_2" /* 2 */;
 
 let ColorUtils;

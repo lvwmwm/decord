@@ -1,22 +1,22 @@
-// Module ID: 21135
-// Function ID: 21136
+// Module ID: 21179
+// Function ID: 21180
 // Name: GuildRoleSubscriptionBenefitModalHeader
-// Dependencies: [32, 19, 17, 21, 5310, 575, 17499, 7695, 12708, 5831, 1114, 6955, 2]
+// Dependencies: [32, 19, 17, 21, 5315, 575, 17535, 7710, 12774, 5846, 1114, 6970, 2]
 // Exports: default
 
-// Module 21135 (GuildRoleSubscriptionBenefitModalHeader)
+// Module 21179 (GuildRoleSubscriptionBenefitModalHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import NavigatorHeader from "NavigatorHeader" /* 6955 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7695 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 12708 */;
-import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17499 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import NavigatorHeader from "NavigatorHeader" /* 6970 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7710 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 12774 */;
+import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17535 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;

@@ -1,34 +1,34 @@
-// Module ID: 16507
-// Function ID: 16508
+// Module ID: 16546
+// Function ID: 16547
 // Name: NativeRPCImplementation
-// Dependencies: [5311, 5334, 1241, 1194, 1234, 5366, 16508, 16568, 16569, 16570, 16572, 16573, 16574, 16576, 16577, 16589, 16590, 16591, 16592, 16594, 16595, 16596, 16597, 7856, 14440, 2]
+// Dependencies: [5316, 5339, 1241, 1194, 1234, 5371, 16547, 16607, 16608, 16609, 16611, 16612, 16613, 16615, 16616, 16624, 16625, 16626, 16627, 16629, 16630, 16631, 16632, 7871, 14475, 2]
 
-// Module 16507 (NativeRPCImplementation)
-import NativeRPCServerDefault from "NativeRPCServer" /* 7856 */;
-import WebViewPostMessageTransportDefault from "WebViewPostMessageTransport" /* 14440 */;
-import crossPlatformRPCCommands from "crossPlatformRPCCommands" /* 16508 */;
-import commands_activitiesDefault from "commands/activities" /* 16568 */;
-import audioSessionDefault from "audioSession" /* 16569 */;
-import authDefault from "auth" /* 16570 */;
-import screenCaptureDefault from "screenCapture" /* 16572 */;
-import setRunsInBackgroundDefault from "setRunsInBackground" /* 16573 */;
-import toastDefault from "toast" /* 16574 */;
-import frameRelaunchDeepLinkDefault from "frameRelaunchDeepLink" /* 16576 */;
-import pictureInPictureInteractiveDefault from "pictureInPictureInteractive" /* 16577 */;
-import voiceSettingsDefault from "voiceSettings" /* 16589 */;
-import userPopoutDefault from "userPopout" /* 16590 */;
-import unsupportedDefault from "unsupported" /* 16591 */;
-import crossPlatformRPCEventHandlersDefault from "crossPlatformRPCEventHandlers" /* 16592 */;
-import getNativeDiscordCustomThemeDefault from "getNativeDiscordCustomTheme" /* 16595 */;
-import screenCaptureEvents from "screenCaptureEvents" /* 16596 */;
-import voiceSettingsEventHandlers from "voiceSettingsEventHandlers" /* 16597 */;
-import AccessibilityStore from "AccessibilityStore" /* 5311 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5334 */;
+// Module 16546 (NativeRPCImplementation)
+import NativeRPCServerDefault from "NativeRPCServer" /* 7871 */;
+import WebViewPostMessageTransportDefault from "WebViewPostMessageTransport" /* 14475 */;
+import crossPlatformRPCCommands from "crossPlatformRPCCommands" /* 16547 */;
+import commands_activitiesDefault from "commands/activities" /* 16607 */;
+import audioSessionDefault from "audioSession" /* 16608 */;
+import authDefault from "auth" /* 16609 */;
+import screenCaptureDefault from "screenCapture" /* 16611 */;
+import setRunsInBackgroundDefault from "setRunsInBackground" /* 16612 */;
+import toastDefault from "toast" /* 16613 */;
+import frameRelaunchDeepLinkDefault from "frameRelaunchDeepLink" /* 16615 */;
+import pictureInPictureInteractiveDefault from "pictureInPictureInteractive" /* 16616 */;
+import voiceSettingsDefault from "voiceSettings" /* 16624 */;
+import userPopoutDefault from "userPopout" /* 16625 */;
+import unsupportedDefault from "unsupported" /* 16626 */;
+import crossPlatformRPCEventHandlersDefault from "crossPlatformRPCEventHandlers" /* 16627 */;
+import getNativeDiscordCustomThemeDefault from "getNativeDiscordCustomTheme" /* 16630 */;
+import screenCaptureEvents from "screenCaptureEvents" /* 16631 */;
+import voiceSettingsEventHandlers from "voiceSettingsEventHandlers" /* 16632 */;
+import AccessibilityStore from "AccessibilityStore" /* 5316 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5339 */;
 import CustomThemeMobileStore from "CustomThemeMobileStore" /* 1241 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
-import StreamerModeStore from "StreamerModeStore" /* 5366 */;
-import discordEnvironmentEvents from "discordEnvironmentEvents" /* 16594 */;
+import StreamerModeStore from "StreamerModeStore" /* 5371 */;
+import discordEnvironmentEvents from "discordEnvironmentEvents" /* 16629 */;
 import size from "module_2" /* 2 */;
 
 let items;

@@ -1,18 +1,18 @@
-// Module ID: 17405
-// Function ID: 17406
+// Module ID: 17441
+// Function ID: 17442
 // Name: QuestBottomSheetHeader
-// Dependencies: [32, 19, 17, 1390, 21, 5310, 575, 9814, 9828, 17326, 504, 9935, 9826, 17406, 1114, 17362, 6179, 17365, 17329, 5814, 5824, 5831, 6936, 7985, 2]
+// Dependencies: [32, 19, 17, 1391, 21, 5315, 575, 9824, 9838, 17362, 504, 9945, 9836, 17442, 1114, 17398, 6194, 17401, 17365, 5829, 5839, 5846, 6951, 8001, 2]
 // Exports: default
 
-// Module 17405 (QuestBottomSheetHeader)
+// Module 17441 (QuestBottomSheetHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import react_native2 from "react-native" /* 5824 */;
+import react_native2 from "react-native" /* 5839 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1390 */;
+import UserStore from "UserStore" /* 1391 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -47,9 +47,9 @@ export default function QuestBottomSheetHeader(arg0) {
   let ref;
   let tmp = closure_9();
   let tmp2 = isScreenReaderEnabled;
-  let obj = isScreenReaderEnabled(17365);
+  let obj = isScreenReaderEnabled(17401);
   const questCreative = obj.useQuestCreative(quest);
-  let obj2 = isScreenReaderEnabled(17329);
+  let obj2 = isScreenReaderEnabled(17365);
   let closure_2;
   let gameTitle;
   let c4;
@@ -70,15 +70,15 @@ export default function QuestBottomSheetHeader(arg0) {
   let tmp7 = null != completedAt;
   closure_2 = tmp7;
   gameTitle = quest.config.messages.gameTitle;
-  const tmp2Result = tmp2(9814);
+  const tmp2Result = tmp2(9824);
   const questTaskDetails = tmp2Result.useQuestTaskDetails(quest);
-  const tmp2Result10 = tmp2(9828);
+  const tmp2Result10 = tmp2(9838);
   const hasWatchVideoTasksResult = tmp2Result10.hasWatchVideoTasks(quest);
   c4 = hasWatchVideoTasksResult;
-  const tmp2Result11 = tmp2(9828);
+  const tmp2Result11 = tmp2(9838);
   const isInGameQuestResult = tmp2Result11.isInGameQuest(quest);
   c5 = isInGameQuestResult;
-  const tmp2Result12 = tmp2(9814);
+  const tmp2Result12 = tmp2(9824);
   first = _slicedToArray(tmp2Result12.useTaskPlatformScreen(quest, questTaskDetails), 1)[0];
   targetMinutes = questTaskDetails.targetMinutes;
   const items = [quest];
@@ -87,17 +87,17 @@ export default function QuestBottomSheetHeader(arg0) {
     const obj2 = { quest };
     return obj.hasStreamOnDesktopTask(obj2);
   }, items);
-  const tmp2Result13 = tmp2(17326);
+  const tmp2Result13 = tmp2(17362);
   hasWatchVideoOnMobileTasks = tmp2Result13.useHasWatchVideoOnMobileTasks(quest.config);
   const items1 = [UserStore];
   const tmp2Result14 = tmp2(504);
   const stateFromStores = tmp2Result14.useStateFromStores(items1, () => currentUser.getCurrentUser());
-  const tmp2Result15 = tmp2(9935);
+  const tmp2Result15 = tmp2(9945);
   defaultRewardNameWithArticle = tmp2Result15.getDefaultRewardNameWithArticle(quest.config, stateFromStores);
-  const tmp2Result16 = tmp2(9826);
+  const tmp2Result16 = tmp2(9836);
   const isSponsoredPlayQuestResult = tmp2Result16.isSponsoredPlayQuest(quest);
   c11 = isSponsoredPlayQuestResult;
-  const tmp2Result17 = tmp2(17406);
+  const tmp2Result17 = tmp2(17442);
   const questJoinServerBarCopy = tmp2Result17.useQuestJoinServerBarCopy(quest);
   title = undefined;
   if (questJoinServerBarCopy != null) {
@@ -169,7 +169,7 @@ export default function QuestBottomSheetHeader(arg0) {
       }
     }
   }, items2);
-  const tmp2Result18 = tmp2(5814);
+  const tmp2Result18 = tmp2(5829);
   isScreenReaderEnabled = tmp2Result18.useIsScreenReaderEnabled();
   ref = obj7.useRef(null);
   const items3 = [isScreenReaderEnabled];
@@ -195,7 +195,7 @@ export default function QuestBottomSheetHeader(arg0) {
     let obj4 = { ref, variant: "heading-md/semibold", color: "mobile-text-heading-primary", accessibilityRole: "header", style: items5, children: memo1 };
     items5 = [tmp.title, ];
     let titleWithActionSheet = withActionSheet;
-    const Text = tmp2(5831).Text;
+    const Text = tmp2(5846).Text;
     const tmp26 = closure_7;
     if (withActionSheet) {
       titleWithActionSheet = tmp.titleWithActionSheet;
@@ -206,10 +206,10 @@ export default function QuestBottomSheetHeader(arg0) {
   items6 = [tmp26Result, ];
   if (withActionSheet) {
     let obj5 = { accessibilityRole: "button", accessibilityLabel: intl.string(tmp2(1114).t["UKOtz+"]), onPress: actionSheetPressHandler, style: tmp.actionSheetButton, children: closure_7(MoreHorizontalIcon, obj6) };
-    const PressableOpacity = tmp2(6936).PressableOpacity;
+    const PressableOpacity = tmp2(6951).PressableOpacity;
     intl = tmp2(1114).intl;
     obj6 = { color: ref(575).colors.INTERACTIVE_TEXT_DEFAULT };
-    MoreHorizontalIcon = tmp2(7985).MoreHorizontalIcon;
+    MoreHorizontalIcon = tmp2(8001).MoreHorizontalIcon;
     withActionSheet = closure_7(PressableOpacity, obj5);
   }
   items6[1] = withActionSheet;

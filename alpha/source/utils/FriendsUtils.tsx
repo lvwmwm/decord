@@ -1,14 +1,14 @@
-// Module ID: 8096
-// Function ID: 8097
+// Module ID: 8112
+// Function ID: 8113
 // Name: FriendsUtils
-// Dependencies: [32, 1071, 1114, 38, 1259, 8058, 2]
+// Dependencies: [32, 1071, 1114, 38, 1259, 8074, 2]
 // Exports: humanizeAbortCodeForA11y, isValidDiscordTag
 
-// Module 8096 (FriendsUtils)
+// Module 8112 (FriendsUtils)
 import _modDef38 from "module_38" /* 38 */;
 import intl8 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import ValidationUtilsDefault from "ValidationUtils" /* 8058 */;
+import ValidationUtilsDefault from "ValidationUtils" /* 8074 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

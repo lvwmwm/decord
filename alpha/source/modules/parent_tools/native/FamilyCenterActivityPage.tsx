@@ -1,22 +1,22 @@
-// Module ID: 17039
-// Function ID: 17040
+// Module ID: 17075
+// Function ID: 17076
 // Name: FamilyCenterActivityPage
-// Dependencies: [19, 17, 21, 5310, 575, 8418, 17040, 7695, 17041, 17043, 17045, 17046, 17058, 12744, 17062, 2]
+// Dependencies: [19, 17, 21, 5315, 575, 8428, 17076, 7710, 17077, 17079, 17081, 17082, 17094, 12810, 17098, 2]
 // Exports: default
 
-// Module 17039 (FamilyCenterActivityPage)
+// Module 17075 (FamilyCenterActivityPage)
 import nativeDefault from "native" /* 575 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7695 */;
-import useUserLinks from "useUserLinks" /* 8418 */;
-import FamilyCenterDataConfirmationDefault from "FamilyCenterDataConfirmation" /* 12744 */;
-import useShowParentAgeLockoutDefault from "useShowParentAgeLockout" /* 17040 */;
-import FamilyCenterParentVerificationNoticeDefault from "FamilyCenterParentVerificationNotice" /* 17045 */;
-import FamilyCenterActivityBannerDefault from "FamilyCenterActivityBanner" /* 17046 */;
-import FamilyCenterFeatureRowDefault from "FamilyCenterFeatureRow" /* 17058 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7710 */;
+import useUserLinks from "useUserLinks" /* 8428 */;
+import FamilyCenterDataConfirmationDefault from "FamilyCenterDataConfirmation" /* 12810 */;
+import useShowParentAgeLockoutDefault from "useShowParentAgeLockout" /* 17076 */;
+import FamilyCenterParentVerificationNoticeDefault from "FamilyCenterParentVerificationNotice" /* 17081 */;
+import FamilyCenterActivityBannerDefault from "FamilyCenterActivityBanner" /* 17082 */;
+import FamilyCenterFeatureRowDefault from "FamilyCenterFeatureRow" /* 17094 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -51,9 +51,9 @@ export default function FamilyCenterActivityPage() {
   SafeAreaPaddingView = common_SafeAreaView.SafeAreaPaddingView;
   const tmp6 = React3;
   if (tmp4) {
-    tmp5Result = tmp5(tmp3(17041), { showDisconnect: true });
+    tmp5Result = tmp5(tmp3(17077), { showDisconnect: true });
   } else {
-    tmp5Result = tmp5(tmp3(17043), {});
+    tmp5Result = tmp5(tmp3(17079), {});
   }
   items = [tmp5Result, ];
   let tmp10 = null;
@@ -66,7 +66,7 @@ export default function FamilyCenterActivityPage() {
       items1[3] = hasOwnProperty(_false, obj5);
       tmp5Result1 = tmp7(metroRequire, obj4);
     } else {
-      tmp5Result1 = tmp5(tmp3(17062), {});
+      tmp5Result1 = tmp5(tmp3(17098), {});
     }
     tmp10 = tmp5Result1;
   }

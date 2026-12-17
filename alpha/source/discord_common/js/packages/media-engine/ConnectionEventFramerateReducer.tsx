@@ -1,11 +1,11 @@
-// Module ID: 5557
-// Function ID: 5558
+// Module ID: 5563
+// Function ID: 5564
 // Name: ConnectionEventFramerateReducer
-// Dependencies: [5520, 4, 5558, 2]
+// Dependencies: [5526, 4, 5564, 2]
 
-// Module 5557 (ConnectionEventFramerateReducer)
+// Module 5563 (ConnectionEventFramerateReducer)
 import logger_Logger from "logger/Logger" /* 4 */;
-import Constants from "Constants" /* 5520 */;
+import Constants from "Constants" /* 5526 */;
 import size from "module_2" /* 2 */;
 
 let c2;
@@ -32,8 +32,8 @@ class ConnectionEventFramerateReducer {
     obj.connection = connection;
     obj.sinkWants = sinkWants;
     logger.enableNativeLogger(true);
-    connection.on(obj(5558).BaseConnectionEvent.Speaking, obj.handleSpeaking);
-    connection.on(obj(5558).BaseConnectionEvent.Mute, obj.handleSelfMute);
+    connection.on(obj(5564).BaseConnectionEvent.Speaking, obj.handleSpeaking);
+    connection.on(obj(5564).BaseConnectionEvent.Mute, obj.handleSelfMute);
     obj.initialize();
     return obj;
   }

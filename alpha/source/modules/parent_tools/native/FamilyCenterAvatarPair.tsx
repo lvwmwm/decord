@@ -1,18 +1,18 @@
-// Module ID: 17100
-// Function ID: 17101
+// Module ID: 17136
+// Function ID: 17137
 // Name: FamilyCenterAvatarPair
-// Dependencies: [19, 17, 1390, 21, 5310, 575, 563, 1189, 2]
+// Dependencies: [19, 17, 1391, 21, 5315, 575, 563, 1189, 2]
 // Exports: default
 
-// Module 17100 (FamilyCenterAvatarPair)
+// Module 17136 (FamilyCenterAvatarPair)
 import react_native from "react-native" /* 17 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1390 */;
+import UserStore from "UserStore" /* 1391 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

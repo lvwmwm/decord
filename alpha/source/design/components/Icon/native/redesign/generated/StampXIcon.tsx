@@ -1,14 +1,14 @@
-// Module ID: 12270
-// Function ID: 12271
+// Module ID: 12281
+// Function ID: 12282
 // Name: StampXIcon
-// Dependencies: [19, 21, 575, 6026, 12271, 2]
+// Dependencies: [19, 21, 575, 6041, 12282, 2]
 // Exports: StampXIcon
 
-// Module 12270 (StampXIcon)
+// Module 12281 (StampXIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6026 */;
-import AssetRegistry from "AssetRegistry" /* 12271 */;
+import BaseIconImage2 from "BaseIconImage" /* 6041 */;
+import AssetRegistry from "AssetRegistry" /* 12282 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

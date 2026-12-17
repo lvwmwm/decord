@@ -1,21 +1,21 @@
-// Module ID: 8329
-// Function ID: 8330
+// Module ID: 8337
+// Function ID: 8338
 // Name: BackgroundBlurFill
-// Dependencies: [19, 17, 21, 575, 5307, 5370, 5817, 5822, 5816, 1660, 5842, 5848, 2]
+// Dependencies: [19, 17, 21, 575, 5312, 5375, 5832, 5837, 5831, 1661, 5857, 5863, 2]
 // Exports: BackgroundBlurFill, BackgroundBlurFillAnimated, BackgroundBlurFillWithPress
 
-// Module 8329 (BackgroundBlurFill)
+// Module 8337 (BackgroundBlurFill)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import VisualEffectView from "VisualEffectView" /* 5817 */;
+import VisualEffectView from "VisualEffectView" /* 5832 */;
 import react from "react" /* 19 */;
-import ColorUtils_mod from "ColorUtils" /* 5307 */;
+import ColorUtils_mod from "ColorUtils" /* 5312 */;
 import size from "module_2" /* 2 */;
 
 let tmp4;
-const VisualEffectViewAnimatedDefault = tmp4(5816);
-const VisualEffectViewDefault = tmp4(5817);
+const VisualEffectViewAnimatedDefault = tmp4(5831);
+const VisualEffectViewDefault = tmp4(5832);
 const StyleSheet = react_native.StyleSheet;
 const jsx = Fragment.jsx;
 const BLACK = nativeDefault.unsafe_rawColors.BLACK;
@@ -43,7 +43,7 @@ export function BackgroundBlurFill(arg0) {
   let tintColor;
   ({ blurTheme, blurStyle, tintColor, android_fallbackColor } = arg0);
   ({ style, blurAmount, android_blurTargetViewNativeId } = arg0);
-  const obj = blurTheme(5370);
+  const obj = blurTheme(5375);
   if (blurTheme == null) {
     blurTheme = obj.useThemeContext().theme;
   }
@@ -66,10 +66,10 @@ export function BackgroundBlurFill(arg0) {
       return obj.isBlurThemeLight(blurTheme) ? closure_2_6 : closure_2_8;
     }, items1);
   }
-  const useToken = blurTheme(5822).useToken;
-  blurTheme(5822);
+  const useToken = blurTheme(5837).useToken;
+  blurTheme(5837);
   const BACKGROUND_SCRIM = nativeDefault.colors.BACKGROUND_SCRIM;
-  const tmpResult2 = blurTheme(5817);
+  const tmpResult2 = blurTheme(5832);
   if (android_fallbackColor == null) {
     android_fallbackColor = useToken(BACKGROUND_SCRIM, tmpResult2.normalizeBlurTheme(blurTheme));
   }
@@ -88,7 +88,7 @@ export function BackgroundBlurFillAnimated(arg0) {
   let tintColor;
   ({ blurTheme, blurStyle, tintColor, android_fallbackColor, animatedProps } = arg0);
   ({ style, blurAmount, android_blurTargetViewNativeId } = arg0);
-  let obj = blurTheme(5370);
+  let obj = blurTheme(5375);
   if (blurTheme == null) {
     blurTheme = obj.useThemeContext().theme;
   }
@@ -111,10 +111,10 @@ export function BackgroundBlurFillAnimated(arg0) {
       return obj.isBlurThemeLight(blurTheme) ? closure_2_6 : closure_2_8;
     }, items1);
   }
-  const useToken = blurTheme(5822).useToken;
-  blurTheme(5822);
+  const useToken = blurTheme(5837).useToken;
+  blurTheme(5837);
   const BACKGROUND_SCRIM = nativeDefault.colors.BACKGROUND_SCRIM;
-  const tmpResult2 = blurTheme(5817);
+  const tmpResult2 = blurTheme(5832);
   if (android_fallbackColor == null) {
     android_fallbackColor = useToken(BACKGROUND_SCRIM, tmpResult2.normalizeBlurTheme(blurTheme));
   }
@@ -152,7 +152,7 @@ export function BackgroundBlurFillWithPress(style) {
   ({ blurTheme, pressed } = style);
   style = style.style;
   const merged = Object.assign(style, Object.assign({ style: 0, blurTheme: 0, pressed: 0 }));
-  let obj = blurTheme(5370);
+  let obj = blurTheme(5375);
   if (blurTheme == null) {
     blurTheme = obj.useThemeContext().theme;
   }
@@ -165,27 +165,27 @@ export function BackgroundBlurFillWithPress(style) {
     }
     return str;
   }, items);
-  const tmp2Result = blurTheme(5817);
+  const tmp2Result = blurTheme(5832);
   const normalizeBlurThemeResult = tmp2Result.normalizeBlurTheme(blurTheme);
-  const tmp2Result8 = blurTheme(5817);
+  const tmp2Result8 = blurTheme(5832);
   const tmp6 = tmp2Result8.isBlurThemeLight(blurTheme) ? closure_6 : closure_8;
-  const tmp2Result9 = blurTheme(5817);
+  const tmp2Result9 = blurTheme(5832);
   const tmp7 = tmp2Result9.isBlurThemeLight(blurTheme) ? closure_7 : closure_9;
-  const tmp2Result10 = blurTheme(5822);
+  const tmp2Result10 = blurTheme(5837);
   const token = tmp2Result10.useToken(nativeDefault.colors.BACKGROUND_SCRIM, normalizeBlurThemeResult);
-  const tmp2Result11 = blurTheme(5822);
+  const tmp2Result11 = blurTheme(5837);
   const token1 = tmp2Result11.useToken(nativeDefault.colors.BACKGROUND_SCRIM_LIGHTBOX, normalizeBlurThemeResult);
-  const tmp2Result12 = blurTheme(5817);
+  const tmp2Result12 = blurTheme(5832);
   const isBlurDisabledResult = tmp2Result12.isBlurDisabled(merged);
   const items1 = [closure_10, , , , , , ];
-  const useAnimatedStyle = tmp2(1660).useAnimatedStyle;
-  blurTheme(1660);
-  items1[1] = blurTheme(5842).withSpring;
-  items1[2] = blurTheme(1660).interpolateColor;
+  const useAnimatedStyle = tmp2(1661).useAnimatedStyle;
+  blurTheme(1661);
+  items1[1] = blurTheme(5857).withSpring;
+  items1[2] = blurTheme(1661).interpolateColor;
   items1[3] = pressed;
   items1[4] = token;
   items1[5] = token1;
-  items1[6] = blurTheme(5848).ON_PRESS_SPRING;
+  items1[6] = blurTheme(5863).ON_PRESS_SPRING;
   let c0;
   let c1;
   let c2;
@@ -207,14 +207,14 @@ export function BackgroundBlurFillWithPress(style) {
   BackgroundBlurFillNativeTsx1.__initData = tmp13;
   let animatedStyle = useAnimatedStyle(BackgroundBlurFillNativeTsx1);
   const items3 = [closure_11, isBlurDisabledResult, , , , , , ];
-  const useAnimatedProps = tmp2(1660).useAnimatedProps;
-  blurTheme(1660);
-  items3[2] = blurTheme(5842).withSpring;
-  items3[3] = blurTheme(1660).interpolateColor;
+  const useAnimatedProps = tmp2(1661).useAnimatedProps;
+  blurTheme(1661);
+  items3[2] = blurTheme(5857).withSpring;
+  items3[3] = blurTheme(1661).interpolateColor;
   items3[4] = pressed;
   items3[5] = tmp6;
   items3[6] = tmp7;
-  items3[7] = blurTheme(5848).ON_PRESS_SPRING;
+  items3[7] = blurTheme(5863).ON_PRESS_SPRING;
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;

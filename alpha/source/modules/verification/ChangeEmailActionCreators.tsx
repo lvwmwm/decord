@@ -1,13 +1,13 @@
-// Module ID: 7035
-// Function ID: 7036
+// Module ID: 7050
+// Function ID: 7051
 // Name: ChangeEmailActionCreators
-// Dependencies: [5, 1071, 5983, 1267, 2]
+// Dependencies: [5, 1071, 5693, 1267, 2]
 // Exports: confirmEmailChange, sendConfirmationCode
 
-// Module 7035 (ChangeEmailActionCreators)
+// Module 7050 (ChangeEmailActionCreators)
 import Constants from "Constants" /* 1071 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5983 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5693 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

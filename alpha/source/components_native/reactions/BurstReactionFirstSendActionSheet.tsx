@@ -1,29 +1,29 @@
-// Module ID: 5309
-// Function ID: 5310
+// Module ID: 5314
+// Function ID: 5315
 // Name: BurstReactionFirstSendActionSheet
-// Dependencies: [19, 17, 21, 5310, 575, 5740, 16102, 1114, 7723, 5268, 11651, 8533, 1189, 5831, 5845, 5341, 5146, 5309, 2126, 572, 2]
+// Dependencies: [19, 17, 21, 5315, 575, 5755, 16141, 1114, 7738, 5273, 11661, 8543, 1189, 5846, 5860, 5346, 5151, 5314, 2127, 572, 2]
 // Exports: default, openBurstReactionFirstSendActionSheet
 
-// Module 5309 (BurstReactionFirstSendActionSheet)
+// Module 5314 (BurstReactionFirstSendActionSheet)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
-import asyncRequire from "asyncRequire" /* 2126 */;
-import dismissible_content from "dismissible_content" /* 5146 */;
-import burst_reactions_BurstReactionEffectUtils from "burst_reactions/BurstReactionEffectUtils" /* 5268 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5341 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import components_Button_Button from "components/Button/Button" /* 5845 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7723 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 8533 */;
-import BurstReactionAnimationPreviewDefault from "BurstReactionAnimationPreview" /* 11651 */;
-import getDeviceSpecificString from "getDeviceSpecificString" /* 16102 */;
+import asyncRequire from "asyncRequire" /* 2127 */;
+import dismissible_content from "dismissible_content" /* 5151 */;
+import burst_reactions_BurstReactionEffectUtils from "burst_reactions/BurstReactionEffectUtils" /* 5273 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5346 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import components_Button_Button from "components/Button/Button" /* 5860 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7738 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 8543 */;
+import BurstReactionAnimationPreviewDefault from "BurstReactionAnimationPreview" /* 11661 */;
+import getDeviceSpecificString from "getDeviceSpecificString" /* 16141 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size_mod from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -105,9 +105,9 @@ export function openBurstReactionFirstSendActionSheet(arg0) {
     tmpResult.dispatch(obj3);
   } else {
     const tmp4Result = DismissibleContentUnsafeUtils;
-    const result = tmp4Result.UNSAFE_markDismissibleContentAsDismissed(tmp4(5146).DismissibleContent.SUPER_REACTIONS_FIRST_SENT);
+    const result = tmp4Result.UNSAFE_markDismissibleContentAsDismissed(tmp4(5151).DismissibleContent.SUPER_REACTIONS_FIRST_SENT);
     const obj4 = { channelId, messageId, emoji };
     const tmpResult2 = ActionSheetActionCreatorsDefault;
-    tmpResult2.openLazy(asyncRequire(5309, tmp2.paths), "BurstReactionFirstSendActionSheet", obj4);
+    tmpResult2.openLazy(asyncRequire(5314, tmp2.paths), "BurstReactionFirstSendActionSheet", obj4);
   }
 }

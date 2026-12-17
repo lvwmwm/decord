@@ -1,23 +1,23 @@
-// Module ID: 5241
-// Function ID: 5242
+// Module ID: 5246
+// Function ID: 5247
 // Name: GuildChannelStore
-// Dependencies: [5215, 5165, 502, 5162, 5223, 5174, 5242, 5252, 1390, 1071, 5182, 12, 5927, 1083, 5247, 504, 572, 2]
+// Dependencies: [5220, 5170, 502, 5167, 5228, 5179, 5247, 5257, 1391, 1071, 5187, 12, 5943, 1083, 5252, 504, 572, 2]
 
-// Module 5241 (GuildChannelStore)
+// Module 5246 (GuildChannelStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import PseudoGuildLookup from "PseudoGuildLookup" /* 5182 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5247 */;
-import GatedChannelStore from "GatedChannelStore" /* 5215 */;
-import ChannelRecord from "ChannelRecord" /* 5165 */;
+import PseudoGuildLookup from "PseudoGuildLookup" /* 5187 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5252 */;
+import GatedChannelStore from "GatedChannelStore" /* 5220 */;
+import ChannelRecord from "ChannelRecord" /* 5170 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import GuildMemberStore from "GuildMemberStore" /* 5223 */;
-import GuildStore from "GuildStore" /* 5174 */;
-import PermissionStore from "PermissionStore" /* 5242 */;
-import RelationshipStore from "RelationshipStore" /* 5252 */;
-import UserStore from "UserStore" /* 1390 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import GuildMemberStore from "GuildMemberStore" /* 5228 */;
+import GuildStore from "GuildStore" /* 5179 */;
+import PermissionStore from "PermissionStore" /* 5247 */;
+import RelationshipStore from "RelationshipStore" /* 5257 */;
+import UserStore from "UserStore" /* 1391 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -44,17 +44,22 @@ function resetAllGuildChannels() {
 }
 function rebuildGuildChannels(guildId) {
   let tmp7;
-  function getChannelsForPseudoGuild(pseudoGuild) {
+  function getChannelsForPseudoGuild(reservedPseudoGuild) {
     let channel;
     obj = {};
-    const channels = pseudoGuild.channels;
-    const channelRecords = channels.getChannelRecords((arg0) => channel.getChannel(arg0));
-    for (const item10010 of channelRecords) {
-      let obj2 = { channel: item10010, comparator: item10010.position };
-      obj[item10010.id] = obj2;
-      continue;
+    const availability = reservedPseudoGuild.availability;
+    if (availability.isAvailable()) {
+      const channels = reservedPseudoGuild.channels;
+      const channelRecords = channels.getChannelRecords((arg0) => channel.getChannel(arg0));
+      for (const item10013 of channelRecords) {
+        let obj2 = { channel: item10013, comparator: item10013.position };
+        obj[item10013.id] = obj2;
+        continue;
+      }
+      return obj;
+    } else {
+      return obj;
     }
-    return obj;
   }
   function calculateGuildHasElevatedPermissions(currentUser, guildId) {
     guild = guild.getGuild(guildId);
@@ -94,10 +99,10 @@ function rebuildGuildChannels(guildId) {
   closure_25[guildId] = [];
   const id = obj.id;
   const tmp2 = guildId;
-  let obj2 = obj(5182);
-  const pseudoGuild = obj2.getPseudoGuild(id);
-  if (null != pseudoGuild) {
-    tmp7 = getChannelsForPseudoGuild(pseudoGuild);
+  let obj2 = obj(5187);
+  const reservedPseudoGuild = obj2.getReservedPseudoGuild(id);
+  if (null != reservedPseudoGuild) {
+    tmp7 = getChannelsForPseudoGuild(reservedPseudoGuild);
   } else {
     obj3 = {};
     const mutableGuildChannelsForGuild = ChannelStore.getMutableGuildChannelsForGuild(id);

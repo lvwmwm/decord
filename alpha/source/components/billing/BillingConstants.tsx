@@ -1,9 +1,9 @@
-// Module ID: 2192
-// Function ID: 2193
+// Module ID: 2193
+// Function ID: 2194
 // Name: BillingConstants
 // Dependencies: [2]
 
-// Module 2192 (BillingConstants)
+// Module 2193 (BillingConstants)
 import size from "module_2" /* 2 */;
 
 let items;

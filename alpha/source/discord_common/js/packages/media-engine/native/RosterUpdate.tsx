@@ -1,10 +1,10 @@
-// Module ID: 2144
-// Function ID: 2145
+// Module ID: 2145
+// Function ID: 2146
 // Name: RosterUpdate
 // Dependencies: [2]
 // Exports: parseNativeRosterUpdate, toRosterUpdate
 
-// Module 2144 (RosterUpdate)
+// Module 2145 (RosterUpdate)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/media-engine/native/RosterUpdate.tsx");

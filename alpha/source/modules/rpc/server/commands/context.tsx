@@ -1,14 +1,14 @@
-// Module ID: 16522
-// Function ID: 16523
+// Module ID: 16561
+// Function ID: 16562
 // Name: context
-// Dependencies: [5989, 1071, 5502, 16502, 7855, 7861, 2]
+// Dependencies: [6004, 1071, 5508, 16541, 7870, 7876, 2]
 
-// Module 16522 (context)
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5502 */;
-import isPostMessageSocketDefault from "isPostMessageSocket" /* 7855 */;
-import Constants_mod from "Constants" /* 5989 */;
+// Module 16561 (context)
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5508 */;
+import isPostMessageSocketDefault from "isPostMessageSocket" /* 7870 */;
+import Constants_mod from "Constants" /* 6004 */;
 import Constants_mod2 from "Constants" /* 1071 */;
-import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16502 */;
+import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16541 */;
 import size from "module_2" /* 2 */;
 
 let RPCCommands;
@@ -17,7 +17,7 @@ let RPC_SCOPE_CONFIG;
 let c3;
 let items;
 let tmp;
-const RPCErrorDefault = tmp(7861);
+const RPCErrorDefault = tmp(7876);
 let Constants = Constants_mod2;
 ({ RPC_EMBEDDED_APP_SCOPE, RPC_SCOPE_CONFIG } = Constants);
 Constants = Constants_mod2;
@@ -40,14 +40,20 @@ let obj2 = {
           if (EmbeddedSurfaceType.EmbeddedSurfaceType.VOICE_CHANNEL !== type) {
             let obj2;
             if (EmbeddedSurfaceType.EmbeddedSurfaceType.INTERACTION_MODAL !== type) {
-              if (EmbeddedSurfaceType.EmbeddedSurfaceType.OVERLAY === type) {
+              if (EmbeddedSurfaceType.EmbeddedSurfaceType.DEMO === type) {
+                const _Error2 = Error;
+                const self5 = this;
+                const self6 = this;
+                const error = new Error("Demo frames have no RPC context");
+                throw error;
+              } else if (EmbeddedSurfaceType.EmbeddedSurfaceType.OVERLAY === type) {
                 obj2 = { type: surface.type };
               } else {
                 const _Error = Error;
                 const self3 = this;
                 const self4 = this;
-                const error = new Error("Unknown embedded surface type");
-                throw error;
+                const error1 = new Error("Unknown embedded surface type");
+                throw error1;
               }
             }
             const launch = context.launch;

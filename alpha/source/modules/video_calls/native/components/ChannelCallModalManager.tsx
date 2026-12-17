@@ -1,13 +1,13 @@
-// Module ID: 14478
-// Function ID: 14479
+// Module ID: 14513
+// Function ID: 14514
 // Name: ChannelCallModalManager
-// Dependencies: [1390, 5511, 2128, 9208, 2]
+// Dependencies: [1391, 5517, 2129, 9218, 2]
 
-// Module 14478 (ChannelCallModalManager)
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9208 */;
-import UserStore from "UserStore" /* 1390 */;
-import VoiceStateStore from "VoiceStateStore" /* 5511 */;
-import LifecycleManager from "LifecycleManager" /* 2128 */;
+// Module 14513 (ChannelCallModalManager)
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9218 */;
+import UserStore from "UserStore" /* 1391 */;
+import VoiceStateStore from "VoiceStateStore" /* 5517 */;
+import LifecycleManager from "LifecycleManager" /* 2129 */;
 import size from "module_2" /* 2 */;
 
 class ChannelCallModalManager extends LifecycleManager {

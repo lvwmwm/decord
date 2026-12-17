@@ -1,17 +1,17 @@
-// Module ID: 5689
-// Function ID: 5690
+// Module ID: 5705
+// Function ID: 5706
 // Name: VideoBackgroundUtils
-// Dependencies: [5162, 5515, 5685, 1071, 1417, 5690, 1259, 2]
+// Dependencies: [5167, 5521, 5701, 1071, 1418, 5706, 1259, 2]
 // Exports: getEffectAnalyticsType, getVideoBackgroundOptionFromProto, getVideoBackgroundProtoFromOption, isCustomBackgroundOption, isDefaultBackgroundOption, trackBackgroundOptionAdded, trackBackgroundOptionDeleted, trackBackgroundOptionUpdated
 
-// Module 5689 (VideoBackgroundUtils)
+// Module 5705 (VideoBackgroundUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import AvatarUtils from "AvatarUtils" /* 1417 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5690 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5515 */;
-import VideoBackgroundConstants from "VideoBackgroundConstants" /* 5685 */;
+import AvatarUtils from "AvatarUtils" /* 1418 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5706 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5521 */;
+import VideoBackgroundConstants from "VideoBackgroundConstants" /* 5701 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -41,7 +41,7 @@ function isAnimatedBackgroundOption(type) {
       let isAnimatedIconHashResult = obj.isAnimatedIconHash(type.asset);
       const tmp6 = require;
       if (!isAnimatedIconHashResult) {
-        const tmp6Result = tmp6(1417);
+        const tmp6Result = tmp6(1418);
         isAnimatedIconHashResult = tmp6Result.isVideoAssetHash(type.asset);
       }
       hasItem = isAnimatedIconHashResult;
@@ -166,7 +166,7 @@ export function getVideoBackgroundProtoFromOption(type) {
   let obj;
   let obj3;
   if (null == type) {
-    obj = { oneofKind: "fileBytes" };
+    obj = { oneofKind: "isArray" };
   } else {
     let tmp = null != type && typeof type === "object" && "id" in type;
     if (tmp) {

@@ -1,10 +1,10 @@
-// Module ID: 17460
-// Function ID: 17461
+// Module ID: 17496
+// Function ID: 17497
 // Name: QuestBarAndroidVideoExperiment
-// Dependencies: [1454, 2]
+// Dependencies: [1455, 2]
 
-// Module 17460 (QuestBarAndroidVideoExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 17496 (QuestBarAndroidVideoExperiment)
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-11-quest-bar-android-video", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } };

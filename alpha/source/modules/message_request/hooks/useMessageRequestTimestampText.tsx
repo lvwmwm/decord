@@ -1,13 +1,13 @@
-// Module ID: 20009
-// Function ID: 20010
+// Module ID: 20040
+// Function ID: 20041
 // Name: useMessageRequestTimestampText
-// Dependencies: [5498, 11, 13713, 504, 2176, 8389, 2]
+// Dependencies: [5504, 11, 13779, 504, 2177, 8399, 2]
 // Exports: useMessageRequestRelativeTimestampText, useMessageRequestTimestampText
 
-// Module 20009 (useMessageRequestTimestampText)
+// Module 20040 (useMessageRequestTimestampText)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import _modDef2176 from "module_2176" /* 2176 */;
-import ReadStateStore from "ReadStateStore" /* 5498 */;
+import _modDef2177 from "module_2177" /* 2177 */;
+import ReadStateStore from "ReadStateStore" /* 5504 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -36,7 +36,7 @@ export function useMessageRequestTimestampText(channel) {
     }
     let str = "";
     if (null != extractTimestampResult) {
-      const obj6 = _modDef2176(extractTimestampResult);
+      const obj6 = _modDef2177(extractTimestampResult);
       str = obj6.calendar();
     }
     return str;
@@ -69,7 +69,7 @@ export function useMessageRequestRelativeTimestampText(channel) {
     }
     let str = "";
     if (null != extractTimestampResult) {
-      const tmpResult = tmp(8389);
+      const tmpResult = tmp(8399);
       str = tmpResult.getTimestampString(extractTimestampResult);
     }
     return str;

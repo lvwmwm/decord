@@ -1,18 +1,18 @@
-// Module ID: 6135
-// Function ID: 6136
+// Module ID: 6150
+// Function ID: 6151
 // Name: GuildJoinRequestStore
-// Dependencies: [1390, 5343, 2176, 5345, 5238, 5344, 1088, 504, 572, 2]
+// Dependencies: [1391, 5348, 2177, 5350, 5243, 5349, 1088, 504, 572, 2]
 
-// Module 6135 (GuildJoinRequestStore)
+// Module 6150 (GuildJoinRequestStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import _modDef2176 from "module_2176" /* 2176 */;
-import SecondaryIndexMap from "SecondaryIndexMap" /* 5238 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5343 */;
-import GuildJoinRequestUtils from "GuildJoinRequestUtils" /* 5344 */;
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5345 */;
-import UserStore from "UserStore" /* 1390 */;
+import _modDef2177 from "module_2177" /* 2177 */;
+import SecondaryIndexMap from "SecondaryIndexMap" /* 5243 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5348 */;
+import GuildJoinRequestUtils from "GuildJoinRequestUtils" /* 5349 */;
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5350 */;
+import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
 
 function updateSubmittedGuildJoinRequestTotal(guildId, DELETED, applicationStatus) {
@@ -21,12 +21,12 @@ function updateSubmittedGuildJoinRequestTotal(guildId, DELETED, applicationStatu
       const tmp12 = require;
       if (DELETED === MemberVerificationTypes.GuildJoinRequestApplicationStatuses.SUBMITTED) {
         closure_6[guildId] = closure_6[guildId] + 1;
-        const result = map.set(guildId, _modDef2176());
+        const result = map.set(guildId, _modDef2177());
       }
-      if (applicationStatus === tmp12(5345).GuildJoinRequestApplicationStatuses.SUBMITTED) {
+      if (applicationStatus === tmp12(5350).GuildJoinRequestApplicationStatuses.SUBMITTED) {
         const _Math = Math;
         closure_6[guildId] = Math.max(0, closure_6[guildId] - 1);
-        const result1 = map.set(guildId, _modDef2176());
+        const result1 = map.set(guildId, _modDef2177());
       }
     }
   }
@@ -72,7 +72,7 @@ function handleGuildJoinRequestCreateOrUpdate(guildId) {
         secondaryIndexMap2.delete(tmp.joinRequestId);
         const result1 = secondaryIndexMap1.set(tmp.joinRequestId, tmp);
       }
-      const tmp8Result = tmp8(5344);
+      const tmp8Result = tmp8(5349);
       if (tmp8Result.isActionedApplicationStatus(tmp.applicationStatus)) {
         secondaryIndexMap1.delete(tmp.joinRequestId);
         const result2 = secondaryIndexMap2.set(tmp.joinRequestId, tmp);
@@ -139,7 +139,7 @@ class GuildJoinRequestStoreV2 extends Store {
       const value = obj.get(arg0);
       let tmp3 = null != value;
       if (tmp3) {
-        const obj2 = _modDef2176();
+        const obj2 = _modDef2177();
         tmp3 = obj2.diff(value, "seconds") < closure_19;
       }
       return tmp3;
@@ -216,7 +216,7 @@ let obj = {
     if (status === MemberVerificationTypes.GuildJoinRequestApplicationStatuses.SUBMITTED) {
       let tmp3 = closure_6;
       closure_6[guildId] = total;
-      let result = map.set(guildId, _modDef2176());
+      let result = map.set(guildId, _modDef2177());
     }
     const item = requests.forEach((joinRequestId) => {
       closure_1_18[joinRequestId.joinRequestId] = joinRequestId;
@@ -276,7 +276,7 @@ let obj = {
       if (obj.isActionedApplicationStatus(applicationStatus)) {
         secondaryIndexMap2.clear();
       }
-      const tmpResult = tmp(5344);
+      const tmpResult = tmp(5349);
       if (tmpResult.isSubmittedApplicationStatus(applicationStatus)) {
         secondaryIndexMap1.clear();
       }

@@ -1,15 +1,15 @@
-// Module ID: 15684
-// Function ID: 15685
+// Module ID: 15721
+// Function ID: 15722
 // Name: GatewaySocketAnalytics
-// Dependencies: [109, 1390, 1071, 10, 9, 1259, 2]
+// Dependencies: [109, 1391, 1071, 10, 9, 1259, 2]
 // Exports: createResumeAnalytics, getConnectionPath, getReadyPayloadByteSizeAnalytics, logGatewayConnected, logReadyPayloadReceived, logResumeAnalytics, reportDevtoolsEvent
 
-// Module 15684 (GatewaySocketAnalytics)
+// Module 15721 (GatewaySocketAnalytics)
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import AppStartPerformanceDefault from "AppStartPerformance" /* 10 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
-import UserStore from "UserStore" /* 1390 */;
+import UserStore from "UserStore" /* 1391 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

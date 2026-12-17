@@ -1,11 +1,11 @@
-// Module ID: 21271
-// Function ID: 21272
+// Module ID: 21315
+// Function ID: 21316
 // Name: AccountLinkManagerNative
-// Dependencies: [20114, 6051, 2]
+// Dependencies: [20145, 6066, 2]
 
-// Module 21271 (AccountLinkManagerNative)
-import BrowserManager from "BrowserManager" /* 6051 */;
-import AccountLinkManager2 from "AccountLinkManager" /* 20114 */;
+// Module 21315 (AccountLinkManagerNative)
+import BrowserManager from "BrowserManager" /* 6066 */;
+import AccountLinkManager2 from "AccountLinkManager" /* 20145 */;
 import size from "module_2" /* 2 */;
 
 const AccountLinkManager = AccountLinkManager2.AccountLinkManager;

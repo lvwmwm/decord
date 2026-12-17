@@ -1,22 +1,22 @@
-// Module ID: 14117
-// Function ID: 14118
+// Module ID: 14154
+// Function ID: 14155
 // Name: badgeDetailsCtas
-// Dependencies: [1071, 1073, 5482, 1508, 8867, 1114, 6015, 8346, 8424, 7764, 9811, 6181, 9806, 10557, 2]
+// Dependencies: [1071, 1073, 5488, 1509, 8877, 1114, 6030, 8354, 8434, 7779, 9821, 6196, 9816, 10567, 2]
 // Exports: getBadgeDetailsCta
 
-// Module 14117 (badgeDetailsCtas)
+// Module 14154 (badgeDetailsCtas)
 import Constants from "Constants" /* 1071 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import intl2 from "intl" /* 1114 */;
-import RootNavigationRef from "RootNavigationRef" /* 5482 */;
-import openURLDefault from "openURL" /* 6015 */;
-import QuestContent from "QuestContent" /* 6181 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7764 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8424 */;
-import BadgeId from "BadgeId" /* 8867 */;
-import QuestsEligibility from "QuestsEligibility" /* 9806 */;
-import QuestUtils from "QuestUtils" /* 9811 */;
-import utils_openGiftModal from "utils/openGiftModal" /* 10557 */;
+import RootNavigationRef from "RootNavigationRef" /* 5488 */;
+import openURLDefault from "openURL" /* 6030 */;
+import QuestContent from "QuestContent" /* 6196 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7779 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8434 */;
+import BadgeId from "BadgeId" /* 8877 */;
+import QuestsEligibility from "QuestsEligibility" /* 9816 */;
+import QuestUtils from "QuestUtils" /* 9821 */;
+import utils_openGiftModal from "utils/openGiftModal" /* 10567 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -24,8 +24,8 @@ let obj3;
 let obj4;
 let obj5;
 let tmp;
-const Link = tmp(1508);
-const openUserSettings = tmp(8346);
+const Link = tmp(1509);
+const openUserSettings = tmp(8354);
 const UserSettingsSections = Constants.UserSettingsSections;
 const constants = CollectiblesShopConstants.CollectiblesMobileShopScreen;
 let obj = { [BadgeId.BadgeId.STAFF]: obj2, [BadgeId.BadgeId.PREMIUM_TENURE]: obj3, [BadgeId.BadgeId.GUILD_BOOSTER]: obj4, [BadgeId.BadgeId.ORB_PROFILE]: obj5 };

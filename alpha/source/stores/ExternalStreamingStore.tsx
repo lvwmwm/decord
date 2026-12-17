@@ -1,19 +1,19 @@
-// Module ID: 15305
-// Function ID: 15306
+// Module ID: 15342
+// Function ID: 15343
 // Name: ExternalStreamingStore
-// Dependencies: [5, 7546, 5366, 1071, 1088, 1288, 7760, 572, 7869, 7548, 1347, 504, 2]
+// Dependencies: [5, 7561, 5371, 1071, 1088, 1288, 7775, 572, 7884, 7563, 1347, 504, 2]
 
-// Module 15305 (ExternalStreamingStore)
+// Module 15342 (ExternalStreamingStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import _modDef1347 from "module_1347" /* 1347 */;
-import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7760 */;
+import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7775 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7546 */;
-import StreamerModeStore from "StreamerModeStore" /* 5366 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7561 */;
+import StreamerModeStore from "StreamerModeStore" /* 5371 */;
 import size from "module_2" /* 2 */;
 
 let _null, c7, c8, closure_11, constants;
@@ -126,7 +126,7 @@ class StreamingPoller {
           obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c6;
@@ -315,7 +315,7 @@ class StreamingPoller {
           obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c4;

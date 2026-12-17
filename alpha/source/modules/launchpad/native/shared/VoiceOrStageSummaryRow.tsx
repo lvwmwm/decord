@@ -1,17 +1,17 @@
-// Module ID: 20174
-// Function ID: 20175
+// Module ID: 20203
+// Function ID: 20204
 // Name: VoiceOrStageSummaryRow
-// Dependencies: [19, 17, 21, 5310, 575, 19755, 5831, 1189, 19750, 2]
+// Dependencies: [19, 17, 21, 5315, 575, 19786, 5846, 1189, 19781, 2]
 
-// Module 20174 (VoiceOrStageSummaryRow)
+// Module 20203 (VoiceOrStageSummaryRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import getLayoutStylesDefault from "getLayoutStyles" /* 19755 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import getLayoutStylesDefault from "getLayoutStyles" /* 19786 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -19,7 +19,7 @@ let dependencyMap;
 let closure_4;
 let hasOwnProperty;
 let tmp;
-const AssetRegistryDefault = tmp(19750);
+const AssetRegistryDefault = tmp(19781);
 const View = react_native.View;
 ({ jsx: closure_4, jsxs: hasOwnProperty } = Fragment);
 let closure_6 = createStyles.createStyles((height) => {
@@ -115,7 +115,7 @@ const memoResult = react.memo(function VoiceOrStageSummaryRow(arg0) {
     const Icon = max(1189).Icon;
     items4 = [tmp8(Icon, obj5), ];
     let obj6 = { variant: "body-sm/semibold", style: { marginLeft: 4 }, children: audienceCount };
-    items4[1] = closure_4(max(5831).Text, obj6);
+    items4[1] = closure_4(max(5846).Text, obj6);
     tmp8Result = tmp8(tmp6, obj3);
   }
   items1[1] = tmp8Result;

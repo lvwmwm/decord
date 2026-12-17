@@ -1,14 +1,14 @@
-// Module ID: 19550
-// Function ID: 19551
+// Module ID: 19581
+// Function ID: 19582
 // Name: useConjureOverlayBackground
-// Dependencies: [5, 32, 19, 7945, 504, 7963, 2]
+// Dependencies: [5, 32, 19, 7961, 504, 7979, 2]
 // Exports: default
 
-// Module 19550 (useConjureOverlayBackground)
+// Module 19581 (useConjureOverlayBackground)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ConjureOverlayBackgroundStore from "ConjureOverlayBackgroundStore" /* 7945 */;
+import ConjureOverlayBackgroundStore from "ConjureOverlayBackgroundStore" /* 7961 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -76,7 +76,7 @@ export default function useConjureOverlayBackground(arg0, arg1) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } else {
           let c4;
@@ -122,7 +122,7 @@ export default function useConjureOverlayBackground(arg0, arg1) {
                 c4(closure_0);
               }
               c6 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp19) {
             if (0 === c4) {

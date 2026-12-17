@@ -1,29 +1,29 @@
-// Module ID: 9668
-// Function ID: 9669
+// Module ID: 9678
+// Function ID: 9679
 // Name: GameProfileDetails
-// Dependencies: [19, 17, 9070, 21, 8891, 9669, 7411, 9514, 9671, 9673, 9504, 5310, 575, 6019, 9675, 9676, 9525, 1114, 2124, 5135, 9677, 5831, 2]
+// Dependencies: [19, 17, 9080, 21, 8901, 9679, 7426, 9524, 9681, 9683, 9514, 5315, 575, 6034, 9685, 9686, 9535, 1114, 2125, 5140, 9687, 5846, 2]
 // Exports: default
 
-// Module 9668 (GameProfileDetails)
+// Module 9678 (GameProfileDetails)
 import nativeDefault from "native" /* 575 */;
 import intl13 from "intl" /* 1114 */;
-import Server from "Server" /* 2124 */;
-import DateUtilsAll from "DateUtils" /* 5135 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import LinkingDefault from "Linking" /* 6019 */;
-import MobilePhoneIcon from "MobilePhoneIcon" /* 7411 */;
-import PlatformType from "PlatformType" /* 8891 */;
-import ContentInventoryConstants from "ContentInventoryConstants" /* 9070 */;
-import RobloxNeutralIcon from "RobloxNeutralIcon" /* 9504 */;
-import XboxNeutralIcon from "XboxNeutralIcon" /* 9514 */;
-import SKUUtils from "SKUUtils" /* 9525 */;
-import ScreenIcon from "ScreenIcon" /* 9669 */;
-import PlaystationNeutralIcon from "PlaystationNeutralIcon" /* 9671 */;
-import NintendoSwitchNeutralIcon from "NintendoSwitchNeutralIcon" /* 9673 */;
+import Server from "Server" /* 2125 */;
+import DateUtilsAll from "DateUtils" /* 5140 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import LinkingDefault from "Linking" /* 6034 */;
+import MobilePhoneIcon from "MobilePhoneIcon" /* 7426 */;
+import PlatformType from "PlatformType" /* 8901 */;
+import ContentInventoryConstants from "ContentInventoryConstants" /* 9080 */;
+import RobloxNeutralIcon from "RobloxNeutralIcon" /* 9514 */;
+import XboxNeutralIcon from "XboxNeutralIcon" /* 9524 */;
+import SKUUtils from "SKUUtils" /* 9535 */;
+import ScreenIcon from "ScreenIcon" /* 9679 */;
+import PlaystationNeutralIcon from "PlaystationNeutralIcon" /* 9681 */;
+import NintendoSwitchNeutralIcon from "NintendoSwitchNeutralIcon" /* 9683 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -95,9 +95,9 @@ export default function GameProfileDetails(game) {
   dependencyMap = tmp;
   let tmp2 = game;
   const tmp3 = dependencyMap;
-  obj = game(9675);
+  obj = game(9685);
   const gameProfileLinks = obj.useGameProfileLinks(game);
-  const tmp5 = trackAction(9676)(game);
+  const tmp5 = trackAction(9686)(game);
   const length = tmp5;
   let items = [, , , , , , ];
   ({ linksContainer: arr[0], platformsContainer: arr[1] } = tmp);
@@ -258,7 +258,7 @@ export default function GameProfileDetails(game) {
     let tmp7 = closure_9;
     let obj2 = { style: tmp.container, children: items1 };
     let obj3 = { variant: "heading-xs/semibold", color: "mobile-text-heading-primary", style: tmp.headerText, children: intl.string(tmp2(1114).t["7OjmmH"]) };
-    const Heading = tmp2(5831).Heading;
+    const Heading = tmp2(5846).Heading;
     intl = tmp2(1114).intl;
     items1 = [closure_8(Heading, obj3), ];
     let obj4 = {

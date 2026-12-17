@@ -1,30 +1,30 @@
-// Module ID: 19855
-// Function ID: 19856
+// Module ID: 19886
+// Function ID: 19887
 // Name: AccountSwitcherRail
-// Dependencies: [19, 17, 1409, 5366, 1390, 13511, 15464, 13512, 1071, 21, 575, 5310, 5371, 5365, 1114, 6027, 1417, 7706, 6044, 1635, 5822, 15465, 504, 18868, 1259, 7764, 13515, 6030, 10829, 10131, 2]
+// Dependencies: [19, 17, 1410, 5371, 1391, 13577, 15501, 13578, 1071, 21, 575, 5315, 5376, 5370, 1114, 6042, 1418, 7721, 6059, 1636, 5837, 15502, 504, 18909, 1259, 7779, 13581, 6045, 10839, 10141, 2]
 
-// Module 19855 (AccountSwitcherRail)
+// Module 19886 (AccountSwitcherRail)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
-import FastImageDefault from "FastImage" /* 6027 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7764 */;
-import SettingsIcon2 from "SettingsIcon" /* 10829 */;
-import MultiAccountStore2 from "MultiAccountStore" /* 13511 */;
-import MultiAccountActionCreatorsAll from "MultiAccountActionCreators" /* 13515 */;
-import openManageAccountsModalDefault from "openManageAccountsModal" /* 18868 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
+import FastImageDefault from "FastImage" /* 6042 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7779 */;
+import SettingsIcon2 from "SettingsIcon" /* 10839 */;
+import MultiAccountStore2 from "MultiAccountStore" /* 13577 */;
+import MultiAccountActionCreatorsAll from "MultiAccountActionCreators" /* 13581 */;
+import openManageAccountsModalDefault from "openManageAccountsModal" /* 18909 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UserRecord from "UserRecord" /* 1409 */;
-import StreamerModeStore from "StreamerModeStore" /* 5366 */;
-import UserStore from "UserStore" /* 1390 */;
-import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15464 */;
-import Constants_mod from "Constants" /* 13512 */;
+import UserRecord from "UserRecord" /* 1410 */;
+import StreamerModeStore from "StreamerModeStore" /* 5371 */;
+import UserStore from "UserStore" /* 1391 */;
+import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15501 */;
+import Constants_mod from "Constants" /* 13578 */;
 import Constants_mod2 from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -82,7 +82,7 @@ function AccountButton(user) {
   dependencyMap = closure_22();
   let tmp = user;
   let tmp2 = dependencyMap;
-  let obj = user(5371);
+  let obj = user(5376);
   const radioA11yNative = obj.useRadioA11yNative({ selected, disabled });
   ({ accessibilityRole, accessibilityState } = radioA11yNative);
   const tmp4 = new UserRecord(user);
@@ -125,11 +125,11 @@ function AccountButton(user) {
         items2[1] = tmp12;
         if (selected) {
           const obj4 = { size: "xxs", color: nativeDefault.colors.ICON_OVERLAY_LIGHT, accessible: false };
-          const CheckmarkSmallIcon = tmp13(7706).CheckmarkSmallIcon;
+          const CheckmarkSmallIcon = tmp13(7721).CheckmarkSmallIcon;
           tmp3Result = tmp3(CheckmarkSmallIcon, obj4);
         } else {
           const obj5 = { size: "xxs", color: nativeDefault.colors.ICON_FEEDBACK_CRITICAL, accessible: false };
-          const CircleInformationIcon = tmp13(6044).CircleInformationIcon;
+          const CircleInformationIcon = tmp13(6059).CircleInformationIcon;
           tmp3Result = tmp3(CircleInformationIcon, obj5);
         }
         tmp3Result2 = tmp3(tmp4, obj3);
@@ -141,10 +141,10 @@ function AccountButton(user) {
     }
   };
   str = "always";
-  getUserTag = selected(5365).getUserTag;
+  getUserTag = selected(5370).getUserTag;
   const tmp6 = closure_17;
   const tmp7 = RailButton;
-  const tmp8 = selected(5365);
+  const tmp8 = selected(5370);
   if (hidePersonalInformation) {
     str = "never";
   }

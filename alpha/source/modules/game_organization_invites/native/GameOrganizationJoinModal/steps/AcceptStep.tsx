@@ -1,19 +1,19 @@
-// Module ID: 12498
-// Function ID: 12499
+// Module ID: 12509
+// Function ID: 12510
 // Name: AcceptStep
-// Dependencies: [5, 32, 19, 17, 11667, 12492, 21, 5310, 575, 12488, 12489, 12490, 1267, 1507, 6955, 12306, 12499, 12507, 6022, 1114, 8120, 8122, 5830, 12494, 5831, 2693, 12509, 2695, 12510, 12497, 6162, 5845, 2]
+// Dependencies: [5, 32, 19, 17, 11677, 12503, 21, 5315, 575, 12499, 12500, 12501, 1267, 1508, 6970, 12317, 12510, 12518, 6037, 1114, 8128, 8130, 5845, 12505, 5846, 2696, 12520, 2698, 12521, 12508, 6177, 5860, 2]
 // Exports: AcceptStep
 
-// Module 12498 (AcceptStep)
+// Module 12509 (AcceptStep)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import GameOrganizationJoinModalConstants from "GameOrganizationJoinModalConstants" /* 12492 */;
+import GameOrganizationJoinModalConstants from "GameOrganizationJoinModalConstants" /* 12503 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11667 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11677 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6, navigation;
@@ -71,7 +71,7 @@ export function AcceptStep(code) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c4;
@@ -165,7 +165,7 @@ export function AcceptStep(code) {
             c4 = 0;
             closure_130_5(false);
             c6 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp57) {
           closure_3 = tmp57;

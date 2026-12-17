@@ -1,16 +1,16 @@
-// Module ID: 21274
-// Function ID: 21275
+// Module ID: 21318
+// Function ID: 21319
 // Name: FavoritesPseudoGuild
-// Dependencies: [5517, 18761, 5518, 1071, 1072, 18760, 1114, 2]
+// Dependencies: [5523, 18801, 5524, 1071, 1072, 18800, 1114, 2]
 
-// Module 21274 (FavoritesPseudoGuild)
+// Module 21318 (FavoritesPseudoGuild)
 import Constants from "Constants" /* 1071 */;
 import RouteConstants from "RouteConstants" /* 1072 */;
 import intl2 from "intl" /* 1114 */;
-import FavoritesGuildChannelList from "FavoritesGuildChannelList" /* 18760 */;
-import createFavoritesGuildChannelRecord from "createFavoritesGuildChannelRecord" /* 18761 */;
-import FavoriteStore from "FavoriteStore" /* 5517 */;
-import FavoritesConstants from "FavoritesConstants" /* 5518 */;
+import FavoritesGuildChannelList from "FavoritesGuildChannelList" /* 18800 */;
+import createFavoritesGuildChannelRecord from "createFavoritesGuildChannelRecord" /* 18801 */;
+import FavoriteStore from "FavoriteStore" /* 5523 */;
+import FavoritesConstants from "FavoritesConstants" /* 5524 */;
 import size from "module_2" /* 2 */;
 
 let FAVORITES_RAW_GUILD_ID;
@@ -22,7 +22,23 @@ let obj3;
 let closure_3 = createFavoritesGuildChannelRecord.createFavoritesGuildChannelRecord;
 ({ FAVORITES_GUILD_RECORD: closure_4, FAVORITES_RAW_GUILD_ID } = FavoritesConstants);
 const SearchTypes = Constants.SearchTypes;
-let obj = { identity: obj2, channels: obj3 };
+let obj = {
+  identity: obj2,
+  availability: {
+    isAvailable() {
+      return true;
+    },
+    stores: []
+  },
+  navigation: {
+    getEntryRoute() {
+
+    },
+    remembersSelection: true
+  },
+  channels: obj3,
+  subscriptions: null
+};
 obj2 = {
   id: RouteConstants.FAVORITES,
   aliases: items,
@@ -87,6 +103,9 @@ obj3 = {
       }
       return tmp2;
     }
+  },
+  getChannelRouteGuildId() {
+
   }
 };
 items1 = [FavoriteStore];

@@ -1,30 +1,29 @@
-// Module ID: 17637
-// Function ID: 17638
+// Module ID: 17673
+// Function ID: 17674
 // Name: DisplayNameStylesEditPreview
-// Dependencies: [19, 17, 5311, 8792, 21, 5310, 575, 8798, 2116, 504, 8801, 8958, 1114, 3445, 10548, 17638, 5831, 10549, 10018, 8791, 5135, 1189, 8968, 10550, 2]
+// Dependencies: [19, 17, 5316, 8802, 21, 5315, 575, 8808, 2117, 504, 8811, 8968, 1114, 3448, 10558, 17674, 14964, 10028, 8801, 5140, 1189, 8978, 10559, 10560, 5846, 2]
 // Exports: default
 
-// Module 17637 (DisplayNameStylesEditPreview)
+// Module 17673 (DisplayNameStylesEditPreview)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import DateUtils from "DateUtils" /* 5135 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import usePendingAvatarSettingsDefault from "usePendingAvatarSettings" /* 8791 */;
-import RecentAvatarUtils from "RecentAvatarUtils" /* 8801 */;
-import profile_customization_ProfileCustomizationUtils from "profile_customization/ProfileCustomizationUtils" /* 8968 */;
-import useAvatarDecoration from "useAvatarDecoration" /* 10018 */;
-import UsernameWithEffects from "UsernameWithEffects" /* 10549 */;
-import types from "types" /* 10550 */;
+import DateUtils from "DateUtils" /* 5140 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import usePendingAvatarSettingsDefault from "usePendingAvatarSettings" /* 8801 */;
+import RecentAvatarUtils from "RecentAvatarUtils" /* 8811 */;
+import profile_customization_ProfileCustomizationUtils from "profile_customization/ProfileCustomizationUtils" /* 8978 */;
+import useAvatarDecoration from "useAvatarDecoration" /* 10028 */;
+import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10559 */;
+import types from "types" /* 10560 */;
+import useMaxDisplayNameLineHeight from "useMaxDisplayNameLineHeight" /* 14964 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5311 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8792 */;
+import AccessibilityStore from "AccessibilityStore" /* 5316 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8802 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
-
-const UsernameWithEffectsDefault = UsernameWithEffects;
 
 let items;
 let items1;
@@ -45,8 +44,8 @@ function ChatPreview(chatMessage) {
   let items2;
   let items3;
   let items4;
-  let obj3;
-  let tmp2Result4;
+  let obj6;
+  let tmp2Result;
   let useReducedMotion;
   let user;
   ({ user, guildId, avatarSrcOverride, isTryItOut } = chatMessage);
@@ -56,60 +55,53 @@ function ChatPreview(chatMessage) {
   }
   chatMessage = chatMessage.chatMessage;
   const tmp = closure_10();
-  const tmp5 = Text_Text.TextStyleSheet[c9];
-  let num = tmp5.fontSize;
-  const getMaxDisplayNameLineHeight = UsernameWithEffects.getMaxDisplayNameLineHeight;
-  UsernameWithEffects;
-  const tmp4 = c9;
-  const tmp6 = closure_11;
-  if (num == null) {
-    num = 0;
-  }
-  const tmp6Result = tmp6(getMaxDisplayNameLineHeight(num, tmp5.lineHeight));
-  const tmp2Result = useAvatarDecoration;
-  const avatarDecoration = tmp2Result.useAvatarDecoration(user, guildId);
+  const obj = useMaxDisplayNameLineHeight;
+  const tmp5 = closure_11(obj.useMaxDisplayNameLineHeight(c9));
+  const obj2 = useAvatarDecoration;
+  const avatarDecoration = obj2.useAvatarDecoration(user, guildId);
   const pendingAvatarDecoration = usePendingAvatarSettingsDefault({ guildId, isTryItOut }).pendingAvatarDecoration;
   const items = [AccessibilityStore];
-  const tmp2Result3 = get_initialized;
-  const stateFromStores = tmp2Result3.useStateFromStores(items, () => useReducedMotion.useReducedMotion);
-  let tmp13 = avatarDecoration;
+  const obj3 = get_initialized;
+  const stateFromStores = obj3.useStateFromStores(items, () => useReducedMotion.useReducedMotion);
+  let tmp10 = avatarDecoration;
   const memo = react.useMemo(() => {
     const calendarFormat = DateUtils.calendarFormat;
     DateUtils;
     const date = new Date();
     return calendarFormat(date, true);
   }, []);
+  const tmp4 = c9;
   if (undefined !== pendingAvatarDecoration) {
-    tmp13 = pendingAvatarDecoration;
+    tmp10 = pendingAvatarDecoration;
   }
-  const obj = { style: tmp.chatContainer, pointerEvents: "none", children: items1 };
+  const obj4 = { style: tmp.chatContainer, pointerEvents: "none", children: items1 };
   const Avatar = tmp2(1189).Avatar;
   if (undefined !== avatarSrcOverride) {
-    const obj2 = { source: tmp2Result4.getAvatarSource(user, guildId, avatarSrcOverride, stateFromStores), size: native.AvatarSizes.NORMAL, avatarDecoration: tmp13 };
-    obj3 = obj2;
-    tmp2Result4 = profile_customization_ProfileCustomizationUtils;
+    const obj5 = { source: tmp2Result.getAvatarSource(user, guildId, avatarSrcOverride, stateFromStores), size: native.AvatarSizes.NORMAL, avatarDecoration: tmp10 };
+    obj6 = obj5;
+    tmp2Result = profile_customization_ProfileCustomizationUtils;
   } else {
-    obj3 = { user, size: native.AvatarSizes.NORMAL, guildId, avatarDecoration: tmp13, animate: !stateFromStores };
+    obj6 = { user, size: native.AvatarSizes.NORMAL, guildId, avatarDecoration: tmp10, animate: !stateFromStores };
   }
-  items1 = [metroImportDefault(Avatar, obj3), ];
-  const obj5 = { style: items2, children: items3 };
-  items2 = [tmp.chatHeader, tmp6Result.chatHeaderStable];
-  const obj4 = { style: tmp.chatContent, children: items4 };
-  const obj6 = { userId: user.id, guildId, userName: displayName, variant: tmp4, effectDisplayType: types.EffectDisplayType.PLAIN, lineClamp: 1, pendingDisplayNameStyles: displayNameStyles, style: tmp.chatUsername };
-  const tmp10Result = UsernameWithEffectsDefault;
-  items3 = [metroImportDefault(tmp10Result, obj6), ];
-  const obj7 = { variant: "body-xs/medium", color: "text-muted", style: tmp.chatTimestamp, children: memo };
-  items3[1] = metroImportDefault(Text_Text.Text, obj7);
-  items4 = [metroImportAll(View, obj5), ];
-  const obj8 = { variant: "body-md/normal", color: "text-default", style: tmp.chatMessageText, children: chatMessage };
-  const Text = tmp2(5831).Text;
+  items1 = [metroImportDefault(Avatar, obj6), ];
+  const obj8 = { style: items2, children: items3 };
+  items2 = [tmp.chatHeader, tmp5.chatHeaderStable];
+  const obj7 = { style: tmp.chatContent, children: items4 };
+  const obj9 = { userId: user.id, guildId, userName: displayName, variant: tmp4, effectDisplayType: types.EffectDisplayType.PLAIN, lineClamp: 1, pendingDisplayNameStyles: displayNameStyles, style: tmp.chatUsername };
+  const tmp7Result = UsernameWithEffectsDefault;
+  items3 = [metroImportDefault(tmp7Result, obj9), ];
+  const obj10 = { variant: "body-xs/medium", color: "text-muted", style: tmp.chatTimestamp, children: memo };
+  items3[1] = metroImportDefault(Text_Text.Text, obj10);
+  items4 = [metroImportAll(View, obj8), ];
+  const obj11 = { variant: "body-md/normal", color: "text-default", style: tmp.chatMessageText, children: chatMessage };
+  const Text = tmp2(5846).Text;
   if (chatMessage == null) {
     const intl = tmp2(1114).intl;
-    chatMessage = intl.string(tmp10(3445).h5Cuej);
+    chatMessage = intl.string(tmp7(3448).h5Cuej);
   }
-  items4[1] = metroImportDefault(Text, obj8);
-  items1[1] = metroImportAll(View, obj4);
-  return metroImportAll(View, obj);
+  items4[1] = metroImportDefault(Text, obj11);
+  items1[1] = metroImportAll(View, obj7);
+  return metroImportAll(View, obj4);
 }
 const View = react_native.View;
 ({ jsx: metroImportDefault, jsxs: metroImportAll } = Fragment);

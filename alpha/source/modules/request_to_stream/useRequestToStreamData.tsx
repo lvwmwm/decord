@@ -1,15 +1,15 @@
-// Module ID: 15927
-// Function ID: 15928
+// Module ID: 15965
+// Function ID: 15966
 // Name: useRequestToStreamData
-// Dependencies: [19, 5891, 502, 1071, 12392, 504, 15928, 7738, 15929, 11966, 15930, 2]
+// Dependencies: [19, 5907, 502, 1071, 12403, 504, 15966, 7753, 15967, 11976, 15968, 2]
 // Exports: useRequestToStreamData
 
-// Module 15927 (useRequestToStreamData)
+// Module 15965 (useRequestToStreamData)
 import Constants from "Constants" /* 1071 */;
-import ActivitiesActionCreatorsDefault from "ActivitiesActionCreators" /* 11966 */;
-import RequestToStreamActionCreators from "RequestToStreamActionCreators" /* 15930 */;
+import ActivitiesActionCreatorsDefault from "ActivitiesActionCreators" /* 11976 */;
+import RequestToStreamActionCreators from "RequestToStreamActionCreators" /* 15968 */;
 import react from "react" /* 19 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5891 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5907 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 

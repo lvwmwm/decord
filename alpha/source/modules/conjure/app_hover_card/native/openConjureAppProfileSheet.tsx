@@ -1,20 +1,20 @@
-// Module ID: 15252
-// Function ID: 15253
+// Module ID: 12546
+// Function ID: 12547
 // Name: openConjureAppProfileSheet
-// Dependencies: [5740, 15253, 2126, 2]
+// Dependencies: [5755, 12547, 2127, 2]
 // Exports: default
 
-// Module 15252 (openConjureAppProfileSheet)
-import asyncRequire from "asyncRequire" /* 2126 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+// Module 12546 (openConjureAppProfileSheet)
+import asyncRequire from "asyncRequire" /* 2127 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
 import size from "module_2" /* 2 */;
 
 const ConjureAppProfileSheet = "ConjureAppProfileSheet";
 const result = size.fileFinishedImporting("modules/conjure/app_hover_card/native/openConjureAppProfileSheet.tsx");
 
-export default function openConjureAppProfileSheet(applicationId, guildId, ticket) {
+export default function openConjureAppProfileSheet(applicationId, guildId, ticket, channelId) {
   const obj = ActionSheetActionCreatorsDefault;
-  const obj2 = { applicationId, guildId, ticket };
-  obj.openLazy(asyncRequire(15253, dependencyMap.paths), ConjureAppProfileSheet, obj2);
+  const obj2 = { applicationId, guildId, channelId, ticket };
+  obj.openLazy(asyncRequire(12547, dependencyMap.paths), ConjureAppProfileSheet, obj2);
 };
 export const CONJURE_APP_PROFILE_SHEET_KEY = "ConjureAppProfileSheet";

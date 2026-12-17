@@ -1,14 +1,14 @@
-// Module ID: 21318
-// Function ID: 21319
+// Module ID: 21362
+// Function ID: 21363
 // Name: MuteAction
-// Dependencies: [1081, 21316, 2176, 7691, 7686, 2]
+// Dependencies: [1081, 21360, 2177, 7706, 7701, 2]
 
-// Module 21318 (MuteAction)
+// Module 21362 (MuteAction)
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
-import _modDef2176 from "module_2176" /* 2176 */;
-import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7686 */;
-import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7691 */;
-import HeadlessTaskUtilsDefault from "HeadlessTaskUtils" /* 21316 */;
+import _modDef2177 from "module_2177" /* 2177 */;
+import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7701 */;
+import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7706 */;
+import HeadlessTaskUtilsDefault from "HeadlessTaskUtils" /* 21360 */;
 import size from "module_2" /* 2 */;
 
 const MuteUntilSeconds = UserSettingsConstants.MuteUntilSeconds;
@@ -25,8 +25,8 @@ export default (arg0) => {
       let toISOStringResult = null;
       if (-1 !== closure_0.muteTime) {
         let HOURS_1 = tmp.muteTime;
-        const add = _modDef2176().add;
-        _modDef2176();
+        const add = _modDef2177().add;
+        _modDef2177();
         if (HOURS_1 == null) {
           HOURS_1 = MuteUntilSeconds.HOURS_1;
         }

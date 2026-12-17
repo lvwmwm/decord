@@ -1,21 +1,21 @@
-// Module ID: 16982
-// Function ID: 16983
+// Module ID: 17018
+// Function ID: 17019
 // Name: useParentalControlSettings
-// Dependencies: [5, 19, 8423, 8082, 8485, 16983, 16986, 1198, 8416, 7435, 8418, 504, 8422, 8087, 2]
+// Dependencies: [5, 19, 8433, 8098, 8495, 17019, 17022, 1198, 8426, 7450, 8428, 504, 8432, 8103, 2]
 // Exports: useAllowFriendsFromMutualGuildsOnlyForTeen, useDefaultGuildsRestricted, useIsParentallyControlled, useParentalControlledConsent, useParentalControlledExplicitContentSettings, useParentalControlledGoreContentSettings
 
-// Module 16982 (useParentalControlSettings)
+// Module 17018 (useParentalControlSettings)
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7435 */;
-import Constants from "Constants" /* 8082 */;
-import SensitiveMediaGoreRedactionSettingsUtils from "SensitiveMediaGoreRedactionSettingsUtils" /* 8416 */;
-import useUserLinks from "useUserLinks" /* 8418 */;
-import useSelectedTeen from "useSelectedTeen" /* 8485 */;
-import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 16983 */;
-import FamilyCenterControlledSettingsUtils from "FamilyCenterControlledSettingsUtils" /* 16986 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7450 */;
+import Constants from "Constants" /* 8098 */;
+import SensitiveMediaGoreRedactionSettingsUtils from "SensitiveMediaGoreRedactionSettingsUtils" /* 8426 */;
+import useUserLinks from "useUserLinks" /* 8428 */;
+import useSelectedTeen from "useSelectedTeen" /* 8495 */;
+import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 17019 */;
+import FamilyCenterControlledSettingsUtils from "FamilyCenterControlledSettingsUtils" /* 17022 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import FamilyCenterControlledSettingsStore from "FamilyCenterControlledSettingsStore" /* 8423 */;
+import FamilyCenterControlledSettingsStore from "FamilyCenterControlledSettingsStore" /* 8433 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -124,9 +124,9 @@ export function useDefaultGuildsRestricted() {
 }
 export function useAllowFriendsFromMutualGuildsOnlyForTeen() {
   let controlledSetting;
-  let obj = controlledSetting(8485);
+  let obj = controlledSetting(8495);
   const selectedTeen = obj.useSelectedTeen();
-  const ParentalControlledFriendSourceFlags = controlledSetting(16983).ParentalControlledFriendSourceFlags;
+  const ParentalControlledFriendSourceFlags = controlledSetting(17019).ParentalControlledFriendSourceFlags;
   let id;
   const useControlledSetting = ParentalControlledFriendSourceFlags.useControlledSetting;
   if (selectedTeen != null) {
@@ -168,7 +168,7 @@ export function useParentalControlledConsent(PERSONALIZATION) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -222,7 +222,7 @@ export function useParentalControlledConsent(PERSONALIZATION) {
           c4 = 0;
         }
         c5 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       } catch (tmp15) {
         let closure_3 = tmp15;
         if (0 === c4) {

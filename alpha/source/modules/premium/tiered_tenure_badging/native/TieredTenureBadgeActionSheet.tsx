@@ -1,26 +1,26 @@
-// Module ID: 14161
-// Function ID: 14162
+// Module ID: 14967
+// Function ID: 14968
 // Name: TieredTenureBadgeActionSheet
-// Dependencies: [19, 17, 1390, 1392, 1071, 21, 5310, 575, 14136, 7929, 14162, 6027, 5831, 1114, 14132, 504, 14163, 2115, 5838, 1267, 1635, 8346, 5740, 5882, 10155, 10158, 7723, 7066, 2]
+// Dependencies: [19, 17, 1391, 1393, 1071, 21, 5315, 575, 14172, 7945, 14198, 6042, 5846, 1114, 14168, 504, 14237, 2116, 5853, 1267, 1636, 8354, 5755, 5898, 10165, 10168, 7738, 7081, 2]
 // Exports: default
 
-// Module 14161 (TieredTenureBadgeActionSheet)
+// Module 14967 (TieredTenureBadgeActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import showUserProfileActionSheet from "showUserProfileActionSheet" /* 5882 */;
-import FastImageDefault from "FastImage" /* 6027 */;
-import TieredTenureBadgeUtils from "TieredTenureBadgeUtils" /* 7929 */;
-import openUserSettings from "openUserSettings" /* 8346 */;
-import useMobileTenureBadgeImages from "useMobileTenureBadgeImages" /* 14136 */;
-import useTenureBadgeRequirementString from "useTenureBadgeRequirementString" /* 14162 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import showUserProfileActionSheet from "showUserProfileActionSheet" /* 5898 */;
+import FastImageDefault from "FastImage" /* 6042 */;
+import TieredTenureBadgeUtils from "TieredTenureBadgeUtils" /* 7945 */;
+import openUserSettings from "openUserSettings" /* 8354 */;
+import useMobileTenureBadgeImages from "useMobileTenureBadgeImages" /* 14172 */;
+import useTenureBadgeRequirementString from "useTenureBadgeRequirementString" /* 14198 */;
 import react_mod from "react" /* 19 */;
-import UserStore from "UserStore" /* 1390 */;
-import PremiumConstants from "PremiumConstants" /* 1392 */;
+import UserStore from "UserStore" /* 1391 */;
+import PremiumConstants from "PremiumConstants" /* 1393 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -71,7 +71,7 @@ function TieredTenureBadgeItem(arg0) {
     const obj3 = { resizeMode: "contain", source: small };
     items1 = [authStore(FastImageDefault, obj3), , , ];
     const obj4 = { style: tmp.badgeName, variant: "heading-sm/semibold", color: "mobile-text-heading-primary", children: intl.string(tieredTenureBadgeData.nameUnformatted) };
-    const Text = tmp2(5831).Text;
+    const Text = tmp2(5846).Text;
     intl = tmp2(1114).intl;
     items1[1] = authStore(Text, obj4);
     const obj5 = { style: tmp.badgeRequirement, variant: "body-xs/normal", color: "mobile-text-heading-primary", children: tmp7 };
@@ -82,7 +82,7 @@ function TieredTenureBadgeItem(arg0) {
     }
     if (isUsersBadge) {
       const obj6 = { style: tmp.badgePremiumSince, variant: "body-xs/normal", color: "text-muted", children: formatToPlainString(Hu4jfi, obj7) };
-      const Text2 = tmp2(5831).Text;
+      const Text2 = tmp2(5846).Text;
       const intl2 = tmp2(1114).intl;
       formatToPlainString = intl2.formatToPlainString;
       const _Date = Date;
@@ -128,10 +128,6 @@ export default function TieredTenureBadgeActionSheet(userId) {
   let stringResult1;
   let tmp28;
   userId = userId.userId;
-  let flag = userId.shouldShowCTA;
-  if (flag === undefined) {
-    flag = true;
-  }
   let tieredTenureBadgeDataForUser;
   let tmp = closure_13();
   importDefault = tmp;
@@ -248,13 +244,8 @@ export default function TieredTenureBadgeActionSheet(userId) {
     obj12.children = closure_10(tmp12Result, obj14);
     tmp28 = obj12;
   }
-  let tmp30;
-  const tmp22Result = closure_10(View, tmp28);
+  const obj15 = { scrollable: true, startExpanded: true, footer: closure_10(View, tmp28), children: closure_11(BottomSheetScrollView, obj16) };
   const BottomSheet = tmp2(tmp3[26]).BottomSheet;
-  if (flag) {
-    tmp30 = tmp22Result;
-  }
-  const obj15 = { scrollable: true, startExpanded: true, footer: tmp30, children: closure_11(BottomSheetScrollView, obj16) };
   obj16 = { contentContainerStyle: items5, children: items6 };
   items5 = [tmp.container, ];
   const obj17 = { paddingBottom: bottom + 64 };

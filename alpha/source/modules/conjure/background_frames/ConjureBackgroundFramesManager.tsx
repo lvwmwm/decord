@@ -1,11 +1,11 @@
-// Module ID: 20497
-// Function ID: 20498
+// Module ID: 20526
+// Function ID: 20527
 // Name: ConjureBackgroundFramesManager
-// Dependencies: [5, 7690, 5502, 16578, 2126, 2]
+// Dependencies: [5, 7705, 5508, 16647, 16617, 2127, 2]
 
-// Module 20497 (ConjureBackgroundFramesManager)
+// Module 20526 (ConjureBackgroundFramesManager)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7705 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -28,11 +28,14 @@ let actions = function _handleFrameLaunchStart() {
         c4 = 3;
         const obj4 = { value, done: true };
         return obj4;
-      } else if (type.type === closure_130_0(closure_130_1[2]).EmbeddedSurfaceType.MAIN) {
-        c3 = 2;
-        c4 = 1;
-        const obj5 = { value: closure_130_0(closure_130_1[4])(closure_130_1[3], closure_130_1.paths), done: false };
-        return obj5;
+      } else {
+        const tmp14 = type.type !== closure_130_0(closure_130_2[2]).EmbeddedSurfaceType.MAIN || closure_130_1(closure_130_2[3])(type);
+        if (!tmp14) {
+          c3 = 2;
+          c4 = 1;
+          const obj5 = { value: closure_130_0(closure_130_2[5])(closure_130_2[4], closure_130_2.paths), done: false };
+          return obj5;
+        }
       }
     } else if (arg0 === 1) {
       c4 = 3;
@@ -44,9 +47,9 @@ let actions = function _handleFrameLaunchStart() {
     } else {
       const result = value.closeBackgroundedConjureAppFrames(c0, c1);
     }
-    await "IconComponent";
+    await "JSON";
     ({ applicationId: c0, frameId: c1, surface: c2 } = closure_0);
-    return "format";
+    return "formatToPlainString";
   });
   return obj(...arguments);
 };

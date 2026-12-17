@@ -1,21 +1,21 @@
-// Module ID: 20708
-// Function ID: 20709
+// Module ID: 20737
+// Function ID: 20738
 // Name: VerificationModal
-// Dependencies: [5, 19, 17, 20709, 5156, 1390, 1071, 21, 5310, 1189, 20710, 1114, 5845, 1508, 1267, 6955, 7991, 9373, 7776, 5979, 20714, 7028, 7037, 7034, 7424, 7485, 7486, 7029, 20715, 7518, 7433, 504, 5740, 5896, 7439, 2]
+// Dependencies: [5, 19, 17, 20738, 5161, 1391, 1071, 21, 5315, 1189, 20739, 1114, 5860, 1509, 1267, 6970, 8007, 9383, 7791, 5995, 20743, 7043, 7052, 7049, 7439, 7500, 7501, 7044, 20744, 7533, 7448, 504, 5755, 5912, 7454, 2]
 // Exports: default
 
-// Module 20708 (VerificationModal)
+// Module 20737 (VerificationModal)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import Link from "Link" /* 1508 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import Link from "Link" /* 1509 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import PhoneVerificationStore from "PhoneVerificationStore" /* 20709 */;
-import UserRequiredActionStore from "UserRequiredActionStore" /* 5156 */;
-import UserStore from "UserStore" /* 1390 */;
+import PhoneVerificationStore from "PhoneVerificationStore" /* 20738 */;
+import UserRequiredActionStore from "UserRequiredActionStore" /* 5161 */;
+import UserStore from "UserStore" /* 1391 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2;
@@ -48,9 +48,9 @@ function PhoneThenEmailInterstitial(navigation) {
       dispatch(StackActions.push(ENTER_EMAIL));
     }
   });
-  const Button = navigation(5845).Button;
+  const Button = navigation(5860).Button;
   intl3 = navigation(1114).intl;
-  return <EmptyState Illustration={navigation(20710).VerifyPhone} title={intl.string(navigation(1114).t.KLnLIP)} body={intl2.string(navigation(1114).t.XGbCq3)}>{null}</EmptyState>;
+  return <EmptyState Illustration={navigation(20739).VerifyPhone} title={intl.string(navigation(1114).t.KLnLIP)} body={intl2.string(navigation(1114).t.XGbCq3)}>{null}</EmptyState>;
 }
 const View = react_native.View;
 ({ UserRequiredActions: c9, VerificationModalScenes: c10 } = Constants);
@@ -82,7 +82,7 @@ export default function VerificationModal() {
     const obj2 = stateFromStores(dependencyMap[33]);
     obj2.dismissKeyboard();
   }, []);
-  const Navigator = stateFromStores(7439).Navigator;
+  const Navigator = stateFromStores(7454).Navigator;
   let intl = stateFromStores(1114).intl;
   return <Navigator screens={react.useMemo(() => {
     let obj10;
@@ -267,7 +267,7 @@ export default function VerificationModal() {
                       const obj2 = { value, done: true };
                       return obj2;
                     } else {
-                      return { value: "IconComponent", done: "IconComponent" };
+                      return { value: "JSON", done: null };
                     }
                   } else {
                     let c4;
@@ -353,7 +353,7 @@ export default function VerificationModal() {
                       const obj3 = { value, done: true };
                       return obj3;
                     } else {
-                      return { value: "IconComponent", done: "IconComponent" };
+                      return { value: "JSON", done: null };
                     }
                   } else {
                     try {
@@ -388,7 +388,7 @@ export default function VerificationModal() {
                           closure_0.push(constants2.OVERVIEW);
                         }
                         c2 = 3;
-                        return { value: "IconComponent", done: "IconComponent" };
+                        return { value: "JSON", done: null };
                       }
                     } catch (tmp14) {
                       c2 = 3;

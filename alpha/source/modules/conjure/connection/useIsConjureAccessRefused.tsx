@@ -1,12 +1,12 @@
-// Module ID: 19210
-// Function ID: 19211
+// Module ID: 19248
+// Function ID: 19249
 // Name: useIsConjureAccessRefused
-// Dependencies: [502, 7934, 504, 2]
+// Dependencies: [502, 7950, 504, 2]
 // Exports: default
 
-// Module 19210 (useIsConjureAccessRefused)
+// Module 19248 (useIsConjureAccessRefused)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7934 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7950 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,16 +1,16 @@
-// Module ID: 12635
-// Function ID: 12636
+// Module ID: 12701
+// Function ID: 12702
 // Name: Checkbox
-// Dependencies: [17, 21, 5310, 5371, 1114, 5830, 6946, 5831, 2]
+// Dependencies: [17, 21, 5315, 5376, 1114, 5845, 6961, 5846, 2]
 // Exports: Checkbox
 
-// Module 12635 (Checkbox)
+// Module 12701 (Checkbox)
 import intl3 from "intl" /* 1114 */;
-import react_native from "react-native" /* 5371 */;
-import FormCheckbox from "FormCheckbox" /* 6946 */;
+import react_native from "react-native" /* 5376 */;
+import FormCheckbox from "FormCheckbox" /* 6961 */;
 import react_native2 from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let c2;
@@ -64,15 +64,15 @@ export function Checkbox(onToggle) {
     const _HermesInternal2 = HermesInternal;
     str = ", " + description;
   }
-  Stack = tmp2(5830).Stack;
+  Stack = tmp2(5845).Stack;
   const items = [React3(FormCheckbox.FormCheckbox, { checked }), ];
   const obj3 = { style: tmp.textContainer, children: items2 };
   const obj4 = { style: tmp.labelContainer, children: hasOwnProperty(Text, { variant: "body-md/medium", children: items1 }) };
   items1 = [label, ];
-  Text = tmp2(5831).Text;
+  Text = tmp2(5846).Text;
   if (required) {
     const obj5 = { variant: "body-md/semibold", color: "text-feedback-critical", "aria-label": intl2.string(intl3.t.EkokLy), children: [" ", "*"] };
-    const Text2 = tmp2(5831).Text;
+    const Text2 = tmp2(5846).Text;
     intl2 = tmp2(1114).intl;
     required = tmp10(Text2, obj5);
   }
@@ -81,7 +81,7 @@ export function Checkbox(onToggle) {
   let tmp5Result = null != description;
   if (tmp5Result) {
     const obj6 = { variant: "body-sm/normal", color: "text-subtle", children: description };
-    tmp5Result = tmp5(tmp2(5831).Text, obj6);
+    tmp5Result = tmp5(tmp2(5846).Text, obj6);
   }
   obj7 = { direction: "horizontal", children: items };
   items2[1] = tmp5Result;

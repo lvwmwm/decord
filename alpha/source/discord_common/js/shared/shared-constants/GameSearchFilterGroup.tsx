@@ -1,9 +1,9 @@
-// Module ID: 9118
-// Function ID: 9119
+// Module ID: 9128
+// Function ID: 9129
 // Name: GameSearchFilterGroup
 // Dependencies: [2]
 
-// Module 9118 (GameSearchFilterGroup)
+// Module 9128 (GameSearchFilterGroup)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/GameSearchFilterGroup.tsx");

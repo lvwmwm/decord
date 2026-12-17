@@ -1,17 +1,17 @@
-// Module ID: 7993
-// Function ID: 7994
+// Module ID: 8009
+// Function ID: 8010
 // Name: XboxLinkLanding
-// Dependencies: [19, 7990, 1071, 21, 5310, 1114, 6896, 7994, 6884, 7996, 1507, 2196, 7998, 7999, 2]
+// Dependencies: [19, 8006, 1071, 21, 5315, 1114, 6911, 8010, 6899, 8012, 1508, 2197, 8014, 8015, 2]
 // Exports: default
 
-// Module 7993 (XboxLinkLanding)
+// Module 8009 (XboxLinkLanding)
 import Fragment from "Fragment" /* 21 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2196 */;
-import XboxLinkConstants from "XboxLinkConstants" /* 7990 */;
-import _modDef7998 from "module_7998" /* 7998 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2197 */;
+import XboxLinkConstants from "XboxLinkConstants" /* 8006 */;
+import _modDef8014 from "module_8014" /* 8014 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -26,7 +26,7 @@ const result = size.fileFinishedImporting("modules/user_settings/connections/nat
 
 export default function XboxLinkLanding() {
   const tmp = closure_8();
-  let obj = navigation(1507);
+  let obj = navigation(1508);
   navigation = obj.useNavigation();
   let obj2 = HelpdeskUtilsDefault;
   const articleURL = obj2.getArticleURL(constants.XBOX_CONNECTION);
@@ -56,10 +56,10 @@ export default function XboxLinkLanding() {
     navigation.push(XboxLinkModalScenes.PRE_CONNECT);
   }, items);
   const memo1 = react.useMemo(() => {
-    const obj = { uri: _modDef7998 };
+    const obj = { uri: _modDef8014 };
     return obj;
   }, []);
-  const TwoWayLinkLanding = navigation(7999).TwoWayLinkLanding;
+  const TwoWayLinkLanding = navigation(8015).TwoWayLinkLanding;
   let intl2 = navigation(1114).intl;
   let intl3 = navigation(1114).intl;
   return <TwoWayLinkLanding platformType={constants2.XBOX} img={memo1} imgStyle={tmp.image} headerConnect={intl2.string(navigation(1114).t.m8aahn)} headerReconnect={intl3.string(navigation(1114).t.z3rAhq)} body={formatResult} onNext={callback} valueProps={memo} />;

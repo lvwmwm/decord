@@ -1,17 +1,17 @@
-// Module ID: 17361
-// Function ID: 17362
+// Module ID: 17397
+// Function ID: 17398
 // Name: QuestAccessSuspendedBottomSheet
-// Dependencies: [19, 21, 5740, 17360, 12731, 10887, 1114, 5845, 2]
+// Dependencies: [19, 21, 5755, 17396, 12797, 10898, 1114, 5860, 2]
 // Exports: default
 
-// Module 17361 (QuestAccessSuspendedBottomSheet)
+// Module 17397 (QuestAccessSuspendedBottomSheet)
 import Fragment from "Fragment" /* 21 */;
 import intl4 from "intl" /* 1114 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
-import components_Button_Button from "components/Button/Button" /* 5845 */;
-import PromoSheet2 from "PromoSheet" /* 10887 */;
-import openAccountStanding from "openAccountStanding" /* 12731 */;
-import openQuestAccessSuspendedBottomSheet from "openQuestAccessSuspendedBottomSheet" /* 17360 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
+import components_Button_Button from "components/Button/Button" /* 5860 */;
+import PromoSheet2 from "PromoSheet" /* 10898 */;
+import openAccountStanding from "openAccountStanding" /* 12797 */;
+import openQuestAccessSuspendedBottomSheet from "openQuestAccessSuspendedBottomSheet" /* 17396 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,18 +1,18 @@
-// Module ID: 20970
-// Function ID: 20971
+// Module ID: 21008
+// Function ID: 21009
 // Name: GameOrganizationChannelLinks
-// Dependencies: [19, 21, 5310, 5830, 575, 6929, 6874, 5831, 1114, 2695, 2]
+// Dependencies: [19, 21, 5315, 5845, 575, 6944, 6889, 5846, 1114, 2698, 2]
 // Exports: default
 
-// Module 20970 (GameOrganizationChannelLinks)
+// Module 21008 (GameOrganizationChannelLinks)
 import nativeDefault from "native" /* 575 */;
-import Stack_Stack from "Stack/Stack" /* 5830 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import TextControllerIcon2 from "TextControllerIcon" /* 6874 */;
-import Card_Card from "Card/Card" /* 6929 */;
+import Stack_Stack from "Stack/Stack" /* 5845 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import TextControllerIcon2 from "TextControllerIcon" /* 6889 */;
+import Card_Card from "Card/Card" /* 6944 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -23,7 +23,7 @@ let closure_4;
 let tmp2;
 let tmp5;
 const intl2 = tmp2(1114);
-const _modDef2695 = tmp5(2695);
+const _modDef2698 = tmp5(2698);
 ({ jsx: c3, jsxs: closure_4 } = Fragment);
 let closure_5 = createStyles.createStyles({ linkText: { flex: 1 } });
 const result = size.fileFinishedImporting("modules/game_organizations/native/GameOrganizationChannelLinks.tsx");
@@ -52,7 +52,7 @@ export default function GameOrganizationChannelLinks(links) {
       const Text = Text_Text.Text;
       const tmp4 = React3;
       if (null != chatName) {
-        const obj3 = { variant: "body-sm/normal", color: "text-subtle", style: closure_0.linkText, children: intl.format(_modDef2695["zw+ian"], obj4) };
+        const obj3 = { variant: "body-sm/normal", color: "text-subtle", style: closure_0.linkText, children: intl.format(_modDef2698["zw+ian"], obj4) };
         intl = intl2.intl;
         obj5 = obj3;
         obj4 = {

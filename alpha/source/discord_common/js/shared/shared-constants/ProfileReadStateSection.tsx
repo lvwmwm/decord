@@ -1,9 +1,9 @@
-// Module ID: 7932
-// Function ID: 7933
+// Module ID: 7948
+// Function ID: 7949
 // Name: ProfileReadStateSection
 // Dependencies: [2]
 
-// Module 7932 (ProfileReadStateSection)
+// Module 7948 (ProfileReadStateSection)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ProfileReadStateSection.tsx");

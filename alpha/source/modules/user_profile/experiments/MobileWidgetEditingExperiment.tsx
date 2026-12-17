@@ -1,11 +1,11 @@
-// Module ID: 15130
-// Function ID: 15131
+// Module ID: 15171
+// Function ID: 15172
 // Name: MobileWidgetEditingExperiment
-// Dependencies: [1454, 2]
+// Dependencies: [1455, 2]
 // Exports: useIsMobileWidgetEditingEnabled, useIsMobileWidgetManaDragAndDropEnabled
 
-// Module 15130 (MobileWidgetEditingExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 15171 (MobileWidgetEditingExperiment)
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

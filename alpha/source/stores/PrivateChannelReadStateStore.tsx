@@ -1,23 +1,23 @@
-// Module ID: 15836
-// Function ID: 15837
+// Module ID: 15874
+// Function ID: 15875
 // Name: PrivateChannelReadStateStore
-// Dependencies: [5165, 5162, 5498, 5214, 5495, 2168, 504, 572, 2]
+// Dependencies: [5170, 5167, 5504, 5219, 5501, 2169, 504, 572, 2]
 
-// Module 15836 (PrivateChannelReadStateStore)
+// Module 15874 (PrivateChannelReadStateStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import FunctionUtils from "FunctionUtils" /* 2168 */;
-import ChannelRecord from "ChannelRecord" /* 5165 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import ReadStateStore from "ReadStateStore" /* 5498 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
-import PrivateChannelSortStore from "PrivateChannelSortStore" /* 5495 */;
+import FunctionUtils from "FunctionUtils" /* 2169 */;
+import ChannelRecord from "ChannelRecord" /* 5170 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import ReadStateStore from "ReadStateStore" /* 5504 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
+import PrivateChannelSortStore from "PrivateChannelSortStore" /* 5501 */;
 import size from "module_2" /* 2 */;
 
-const f111594 = (item) => mentionCount.getMentionCount(item) > 0;
+const f111843 = (item) => mentionCount.getMentionCount(item) > 0;
 function rebuildUnreads() {
   const privateChannelIds = PrivateChannelSortStore.getPrivateChannelIds();
-  found = privateChannelIds.filter(f111594);
+  found = privateChannelIds.filter(f111843);
   if (found.length > 20) {
     found.length = 20;
   }
@@ -35,7 +35,7 @@ function rebuildUnreads() {
 }
 function handleConnectionOpen() {
   const privateChannelIds = PrivateChannelSortStore.getPrivateChannelIds();
-  found = privateChannelIds.filter(f111594);
+  found = privateChannelIds.filter(f111843);
   if (found.length > 20) {
     found.length = 20;
   }
@@ -57,7 +57,7 @@ function handleGenericUpdate(channelId) {
   const tmp2 = null == channel || !isPrivate(channel.type);
   if (tmp4) {
     const privateChannelIds = PrivateChannelSortStore.getPrivateChannelIds();
-    found = privateChannelIds.filter(f111594);
+    found = privateChannelIds.filter(f111843);
     if (found.length > 20) {
       found.length = 20;
     }
@@ -100,7 +100,7 @@ let obj = {
     const tmp2 = null == channel || !isPrivate(channel.type);
     if (tmp4) {
       const privateChannelIds = PrivateChannelSortStore.getPrivateChannelIds();
-      found = privateChannelIds.filter(f111594);
+      found = privateChannelIds.filter(f111843);
       if (found.length > 20) {
         found.length = 20;
       }
@@ -122,7 +122,7 @@ let obj = {
     let hasItem = set.has(channel.channel.id);
     if (hasItem) {
       const privateChannelIds = PrivateChannelSortStore.getPrivateChannelIds();
-      found = privateChannelIds.filter(f111594);
+      found = privateChannelIds.filter(f111843);
       if (found.length > 20) {
         found.length = 20;
       }
@@ -146,7 +146,7 @@ let obj = {
     const tmp2 = null == channel || !isPrivate(channel.type);
     if (tmp4) {
       const privateChannelIds = PrivateChannelSortStore.getPrivateChannelIds();
-      found = privateChannelIds.filter(f111594);
+      found = privateChannelIds.filter(f111843);
       if (found.length > 20) {
         found.length = 20;
       }
@@ -171,7 +171,7 @@ let obj = {
     const tmp2 = null == channel || !isPrivate(channel.type);
     if (tmp4) {
       const privateChannelIds = PrivateChannelSortStore.getPrivateChannelIds();
-      found = privateChannelIds.filter(f111594);
+      found = privateChannelIds.filter(f111843);
       if (found.length > 20) {
         found.length = 20;
       }

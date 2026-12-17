@@ -1,13 +1,13 @@
-// Module ID: 17309
-// Function ID: 17310
+// Module ID: 17345
+// Function ID: 17346
 // Name: useOrbsArcadeEnrollmentPause
-// Dependencies: [32, 19, 1088, 6122, 5135, 2]
+// Dependencies: [32, 19, 1088, 6137, 5140, 2]
 // Exports: default
 
-// Module 17309 (useOrbsArcadeEnrollmentPause)
+// Module 17345 (useOrbsArcadeEnrollmentPause)
 import DurationsDefault from "Durations" /* 1088 */;
-import DateUtils from "DateUtils" /* 5135 */;
-import useIntervalDefault from "useInterval" /* 6122 */;
+import DateUtils from "DateUtils" /* 5140 */;
+import useIntervalDefault from "useInterval" /* 6137 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

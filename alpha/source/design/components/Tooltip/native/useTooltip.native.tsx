@@ -1,14 +1,14 @@
-// Module ID: 8832
-// Function ID: 8833
+// Module ID: 8842
+// Function ID: 8843
 // Name: useTooltip
-// Dependencies: [32, 5, 19, 21, 3, 1272, 7732, 8833, 1501, 8838, 2]
+// Dependencies: [32, 5, 19, 21, 3, 1272, 7747, 8843, 1502, 8848, 2]
 // Exports: useTooltip, useTooltipHelper
 
-// Module 8832 (useTooltip)
+// Module 8842 (useTooltip)
 import LoggerDefault from "Logger" /* 3 */;
 import Fragment from "Fragment" /* 21 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1501 */;
-import AnimatedTooltip2 from "AnimatedTooltip" /* 8833 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
+import AnimatedTooltip2 from "AnimatedTooltip" /* 8843 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -41,10 +41,10 @@ export function useTooltip(ref, memo) {
     context.add(arg0, <AnimatedTooltip targetMeasurements={arg1} surfaceMeasurements={arg2} />);
   }, items);
   let closure_1 = ref;
-  const tmp8 = context(1501)();
+  const tmp8 = context(1502)();
   let closure_3 = tmp8;
   let closure_4 = obj.useRef(tmp8);
-  const context1 = obj.useContext(tmp(7732).LayerContext);
+  const context1 = obj.useContext(tmp(7747).LayerContext);
   let closure_6 = obj.useRef(null);
   const items1 = [context1, ref];
   const effect = obj.useEffect(() => {
@@ -79,7 +79,7 @@ export function useTooltip(ref, memo) {
             } else if (arg0 === 2) {
               return { value, done: true };
             } else {
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             }
           } else {
             try {
@@ -130,7 +130,7 @@ export function useTooltip(ref, memo) {
                   c4 = 0;
                 }
                 ref2 = 3;
-                return { value: "IconComponent", done: "IconComponent" };
+                return { value: "JSON", done: null };
               }
             } catch (tmp18) {
               closure_3 = tmp18;
@@ -205,7 +205,7 @@ export function useTooltipHelper(ref, targetRef, callback) {
             } else if (arg0 === 2) {
               return { value, done: true };
             } else {
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             }
           } else {
             try {
@@ -256,7 +256,7 @@ export function useTooltipHelper(ref, targetRef, callback) {
                   c4 = 0;
                 }
                 ref2 = 3;
-                return { value: "IconComponent", done: "IconComponent" };
+                return { value: "JSON", done: null };
               }
             } catch (tmp18) {
               closure_3 = tmp18;

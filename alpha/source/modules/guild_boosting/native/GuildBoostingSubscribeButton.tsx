@@ -1,18 +1,18 @@
-// Module ID: 13702
-// Function ID: 13703
+// Module ID: 13768
+// Function ID: 13769
 // Name: GuildBoostingSubscribeButton
-// Dependencies: [5, 19, 17, 8591, 6165, 1071, 1392, 21, 13652, 5878, 6163, 13703, 1507, 7737, 563, 1403, 13651, 5845, 1114, 6890, 2]
+// Dependencies: [5, 19, 17, 8601, 6180, 1071, 1393, 21, 13718, 5894, 6178, 13769, 1508, 7752, 563, 1404, 13717, 5860, 1114, 6905, 2]
 // Exports: default
 
-// Module 13702 (GuildBoostingSubscribeButton)
+// Module 13768 (GuildBoostingSubscribeButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import PremiumConstants from "PremiumConstants" /* 1392 */;
-import PremiumGuildSubscribeConstants from "PremiumGuildSubscribeConstants" /* 6165 */;
-import GuildBoostPurchasingUtils from "GuildBoostPurchasingUtils" /* 13652 */;
+import PremiumConstants from "PremiumConstants" /* 1393 */;
+import PremiumGuildSubscribeConstants from "PremiumGuildSubscribeConstants" /* 6180 */;
+import GuildBoostPurchasingUtils from "GuildBoostPurchasingUtils" /* 13718 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8591 */;
+import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8601 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -38,7 +38,7 @@ let location = function _handleBoostPress() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -78,7 +78,7 @@ let location = function _handleBoostPress() {
             const obj = closure_131_0(closure_131_2[10]);
             obj.closeApplyBoostModal();
             c5 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp9) {
           c5 = 3;

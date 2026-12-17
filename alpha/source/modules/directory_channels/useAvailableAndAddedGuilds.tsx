@@ -1,18 +1,18 @@
-// Module ID: 13437
-// Function ID: 13438
+// Module ID: 13503
+// Function ID: 13504
 // Name: useAvailableAndAddedGuilds
-// Dependencies: [5, 32, 19, 5174, 5242, 6167, 13431, 1071, 504, 5840, 13435, 2]
+// Dependencies: [5, 32, 19, 5179, 5247, 6182, 13497, 1071, 504, 5855, 13501, 2]
 // Exports: default
 
-// Module 13437 (useAvailableAndAddedGuilds)
+// Module 13503 (useAvailableAndAddedGuilds)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5174 */;
-import PermissionStore from "PermissionStore" /* 5242 */;
-import SortedGuildStore from "SortedGuildStore" /* 6167 */;
-import GuildDirectoryStore from "GuildDirectoryStore" /* 13431 */;
+import GuildStore from "GuildStore" /* 5179 */;
+import PermissionStore from "PermissionStore" /* 5247 */;
+import SortedGuildStore from "SortedGuildStore" /* 6182 */;
+import GuildDirectoryStore from "GuildDirectoryStore" /* 13497 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -62,7 +62,7 @@ export default function useAvailableAndAddedGuilds(arg0, arg1) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -94,7 +94,7 @@ export default function useAvailableAndAddedGuilds(arg0, arg1) {
           } else {
             closure_128_2(false);
             c2 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp14) {
           c2 = 3;

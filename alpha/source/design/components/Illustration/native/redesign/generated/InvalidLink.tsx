@@ -1,14 +1,14 @@
-// Module ID: 12465
-// Function ID: 12466
+// Module ID: 12476
+// Function ID: 12477
 // Name: InvalidLink
-// Dependencies: [19, 21, 9323, 11954, 12466, 11955, 5317, 6027, 2]
+// Dependencies: [19, 21, 9333, 11964, 12477, 11965, 5322, 6042, 2]
 // Exports: InvalidLink, getInvalidLinkSource, useInvalidLinkSource
 
-// Module 12465 (InvalidLink)
+// Module 12476 (InvalidLink)
 import Fragment from "Fragment" /* 21 */;
-import shared from "shared" /* 5317 */;
-import FastImageDefault from "FastImage" /* 6027 */;
-import _mod9323 from "module_9323" /* 9323 */;
+import shared from "shared" /* 5322 */;
+import FastImageDefault from "FastImage" /* 6042 */;
+import _mod9333 from "module_9333" /* 9333 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -27,21 +27,21 @@ const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("design/components/Illustration/native/redesign/generated/InvalidLink.tsx");
 
 export function getInvalidLinkSource(theme) {
-  const obj = _mod9323;
+  const obj = _mod9333;
   const obj2 = { dark, darker, light };
   return obj.getIllustrationSource(theme, obj2);
 }
 export function useInvalidLinkSource() {
   const obj = shared;
   const theme = obj.useThemeContext().theme;
-  const obj2 = _mod9323;
+  const obj2 = _mod9333;
   const obj3 = { dark, darker, light };
   return obj2.getIllustrationSource(theme, obj3);
 }
 export function InvalidLink(arg0) {
   const obj = shared;
   const theme = obj.useThemeContext().theme;
-  const obj2 = _mod9323;
+  const obj2 = _mod9333;
   const obj3 = { dark, darker, light };
   const illustrationSource = obj2.getIllustrationSource(theme, obj3);
   FastImageDefault;

@@ -1,10 +1,10 @@
-// Module ID: 13073
-// Function ID: 13074
+// Module ID: 13138
+// Function ID: 13139
 // Name: CustomizationControls
-// Dependencies: [21, 13074, 13077, 2]
+// Dependencies: [21, 13139, 13142, 2]
 // Exports: default
 
-// Module 13073 (CustomizationControls)
+// Module 13138 (CustomizationControls)
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -20,10 +20,10 @@ export default function CustomizationControls(isFinalizeRoute) {
   ({ activeCustomizationOption, isSaving, isLandscape, onSelectTraitOption } = isFinalizeRoute);
   if (isFinalizeRoute.isFinalizeRoute) {
     const obj2 = { customizationOption: activeCustomizationOption, isCurrentTraitBlocked: tmp, disabled: isSaving, isLandscape, onSelectOption: onSelectTraitOption, onSelectFinalizeOption: tmp2 };
-    tmp3Result = tmp3(tmp4(13074), obj2);
+    tmp3Result = tmp3(tmp4(13139), obj2);
   } else {
     const obj = { customizationOption: activeCustomizationOption, disabled: isSaving, isLandscape, onSelectOption: onSelectTraitOption };
-    tmp3Result = tmp3(tmp4(13077), obj, activeCustomizationOption);
+    tmp3Result = tmp3(tmp4(13142), obj, activeCustomizationOption);
   }
   return tmp3Result;
 };

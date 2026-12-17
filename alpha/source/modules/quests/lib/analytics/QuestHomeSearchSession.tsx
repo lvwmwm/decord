@@ -1,12 +1,12 @@
-// Module ID: 9919
-// Function ID: 9920
+// Module ID: 9929
+// Function ID: 9930
 // Name: QuestHomeSearchSession
-// Dependencies: [1272, 9824, 2]
+// Dependencies: [1272, 9834, 2]
 // Exports: clearQuestHomeSearchSession, getCurrentQuestHomeSearchSession, getOrCreateQuestHomeSearchSession
 
-// Module 9919 (QuestHomeSearchSession)
+// Module 9929 (QuestHomeSearchSession)
 import v1 from "v1" /* 1272 */;
-import SessionUtils from "SessionUtils" /* 9824 */;
+import SessionUtils from "SessionUtils" /* 9834 */;
 import size from "module_2" /* 2 */;
 
 let searchSession;

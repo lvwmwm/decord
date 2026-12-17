@@ -1,13 +1,13 @@
-// Module ID: 8387
-// Function ID: 8388
+// Module ID: 8397
+// Function ID: 8398
 // Name: IntegrationPermissionUtils
-// Dependencies: [32, 2124, 8388, 7888, 1083, 2]
+// Dependencies: [32, 2125, 8398, 7903, 1083, 2]
 // Exports: commandName, commandPermissionChannels, commandPermissionMembersRoles, getRequiredPermissions, keyPermissions, toPermissionKey
 
-// Module 8387 (IntegrationPermissionUtils)
+// Module 8397 (IntegrationPermissionUtils)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import Server from "Server" /* 2124 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8388 */;
+import Server from "Server" /* 2125 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8398 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

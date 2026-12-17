@@ -1,13 +1,13 @@
-// Module ID: 7919
-// Function ID: 7920
+// Module ID: 7935
+// Function ID: 7936
 // Name: releaseConjurePreviewFrame
-// Dependencies: [1196, 7900, 7920, 7921, 2]
+// Dependencies: [1196, 7915, 7936, 7937, 2]
 // Exports: default
 
-// Module 7919 (releaseConjurePreviewFrame)
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7900 */;
-import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 7920 */;
-import leaveFrame from "leaveFrame" /* 7921 */;
+// Module 7935 (releaseConjurePreviewFrame)
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7915 */;
+import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 7936 */;
+import leaveFrame from "leaveFrame" /* 7937 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
 import size from "module_2" /* 2 */;
 

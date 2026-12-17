@@ -1,22 +1,22 @@
-// Module ID: 16495
-// Function ID: 16496
+// Module ID: 16534
+// Function ID: 16535
 // Name: validateConjureAppFrame
-// Dependencies: [2172, 5489, 5162, 1071, 7968, 5502, 16494, 12407, 7861, 2]
+// Dependencies: [2173, 5495, 5167, 1071, 7984, 5508, 16533, 12418, 7876, 2]
 // Exports: default, isUserScopedConjureApplication, isVoiceChannelInFrameGuild
 
-// Module 16495 (validateConjureAppFrame)
+// Module 16534 (validateConjureAppFrame)
 import Constants from "Constants" /* 1071 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5502 */;
-import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7968 */;
-import isConjureApplicationDefault from "isConjureApplication" /* 12407 */;
-import validateEmbeddedAppFrameDefault from "validateEmbeddedAppFrame" /* 16494 */;
-import ApplicationStore from "ApplicationStore" /* 2172 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5489 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5508 */;
+import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7984 */;
+import isConjureApplicationDefault from "isConjureApplication" /* 12418 */;
+import validateEmbeddedAppFrameDefault from "validateEmbeddedAppFrame" /* 16533 */;
+import ApplicationStore from "ApplicationStore" /* 2173 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5495 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const RPCErrorDefault = tmp(7861);
+const RPCErrorDefault = tmp(7876);
 const RPCErrors = Constants.RPCErrors;
 let result = size.fileFinishedImporting("modules/rpc/helpers/validateConjureAppFrame.tsx");
 
@@ -28,7 +28,7 @@ export default function validateConjureAppFrame(arg0) {
     const self = this;
     const self2 = this;
     const obj = { errorCode: RPCErrors.UNAUTHORIZED_FOR_APPLICATION };
-    const tmp6 = new RPCErrorDefault(obj, "Only a Conjuring app can use this API");
+    const tmp6 = new RPCErrorDefault(obj, "Only a Conjure app can use this API");
     throw tmp6;
   }
 };

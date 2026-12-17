@@ -1,24 +1,24 @@
-// Module ID: 7783
-// Function ID: 7784
+// Module ID: 7798
+// Function ID: 7799
 // Name: FormSwitch
-// Dependencies: [32, 19, 17, 21, 1660, 5310, 575, 5847, 5324, 5842, 5848, 5822, 6947, 7784, 5742, 5743, 2]
+// Dependencies: [32, 19, 17, 21, 1661, 5315, 575, 5862, 5329, 5857, 5863, 5837, 6962, 7799, 5757, 5758, 2]
 // Exports: FormSwitch
 
-// Module 7783 (FormSwitch)
+// Module 7798 (FormSwitch)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1660 from "module_1660" /* 1660 */;
-import HapticUtils from "HapticUtils" /* 5742 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5743 */;
-import spring_spring from "spring/spring" /* 5842 */;
-import IconDefault from "Icon" /* 5847 */;
+import _mod1661 from "module_1661" /* 1661 */;
+import HapticUtils from "HapticUtils" /* 5757 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5758 */;
+import spring_spring from "spring/spring" /* 5857 */;
+import IconDefault from "Icon" /* 5862 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size_mod from "module_2" /* 2 */;
 
-const module_1660_mod = _mod1660;
+const module_1661_mod = _mod1661;
 let set;
 
 let obj2;
@@ -26,11 +26,11 @@ let obj3;
 let size;
 let size1;
 let tmp3;
-const springPresets = tmp3(5848);
+const springPresets = tmp3(5863);
 const Pressable = react_native.Pressable;
 const jsx = Fragment.jsx;
-let module_1660 = module_1660_mod;
-let closure_6 = module_1660.createAnimatedComponent(Pressable);
+let module_1661 = module_1661_mod;
+let closure_6 = module_1661.createAnimatedComponent(Pressable);
 let createStyles = createStyles_mod;
 let obj = { switch: size, unselectedIcon: obj2, selectedIcon: obj3, knob: size1 };
 size = { width: nativeDefault.modules.mobile.CONTROL_SWITCH_WIDTH, height: nativeDefault.modules.mobile.CONTROL_SWITCH_HEIGHT, padding: nativeDefault.space.PX_4 - 1, flexGrow: 0, flexShrink: 0, borderRadius: nativeDefault.radii.lg, borderWidth: 1, backgroundColor: nativeDefault.colors.SWITCH_BACKGROUND_DEFAULT, borderColor: nativeDefault.colors.SWITCH_BORDER_DEFAULT };
@@ -39,8 +39,8 @@ obj2 = { tintColor: nativeDefault.colors.SWITCH_THUMB_ICON_DEFAULT };
 obj3 = { tintColor: nativeDefault.colors.SWITCH_THUMB_ICON_ACTIVE };
 size1 = { height: nativeDefault.modules.mobile.CONTROL_SWITCH_KNOB_SIZE, width: nativeDefault.modules.mobile.CONTROL_SWITCH_KNOB_SIZE, alignItems: "center", justifyContent: "center", borderRadius: nativeDefault.radii.round, backgroundColor: nativeDefault.colors.SWITCH_THUMB_BACKGROUND_DEFAULT };
 let closure_7 = createStyles(obj);
-module_1660 = module_1660_mod;
-const Icon = module_1660.createAnimatedComponent(IconDefault);
+module_1661 = module_1661_mod;
+const Icon = module_1661.createAnimatedComponent(IconDefault);
 let closure_9 = { code: "(function FormSwitchNativeTsx1(){let[progress,interpolateColor,trackColor,trackSelectedColor,trackBorderColor,trackBorderSelectedColor]=this.__closure;const t=progress.get();return{backgroundColor:interpolateColor(t,[0,1],[trackColor,trackSelectedColor]),borderColor:interpolateColor(t,[0,1],[trackBorderColor,trackBorderSelectedColor])};})" };
 let closure_10 = { code: "(function FormSwitchNativeTsx2(){let[progress,interpolate,knobCheckedLeft,interpolateColor,knobBackgroundColor,knobSelectedBackgroundColor]=this.__closure;const t=progress.get();return{left:interpolate(t,[0,1],[0,knobCheckedLeft]),backgroundColor:interpolateColor(t,[0,1],[knobBackgroundColor,knobSelectedBackgroundColor])};})" };
 let closure_11 = { code: "(function FormSwitchNativeTsx3(){let[progress,interpolate,off,on,useReducedMotion]=this.__closure;const t=progress.get();const opacity=interpolate(t,[0,1],[off,on]);const scale=useReducedMotion?1:interpolate(t,[0,1],[off,on]);return{opacity:opacity,transform:[{scale:scale}]};})" };
@@ -84,7 +84,7 @@ export function FormSwitch(onValueChange) {
   const switchIconsEnabled = context.switchIconsEnabled;
   const tmp5 = _slicedToArray(sharedValue.useState(value), 2);
   [tmp6, _slicedToArray] = tmp5;
-  const tmp7 = require("module_1660");
+  const tmp7 = require("module_1661");
   let num = 0;
   const useSharedValue = tmp7.useSharedValue;
   if (value) {
@@ -172,9 +172,9 @@ export function FormSwitch(onValueChange) {
     let tmp6;
     let tmp7;
     let items = [closure_11, sharedValue, , , , ];
-    const useAnimatedStyle = _mod1660.useAnimatedStyle;
-    _mod1660;
-    items[2] = _mod1660.interpolate;
+    const useAnimatedStyle = _mod1661.useAnimatedStyle;
+    _mod1661;
+    items[2] = _mod1661.interpolate;
     items[3] = arg1;
     items[4] = arg0;
     items[5] = enabled;

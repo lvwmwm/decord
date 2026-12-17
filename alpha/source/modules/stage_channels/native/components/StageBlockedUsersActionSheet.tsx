@@ -1,24 +1,24 @@
-// Module ID: 8321
-// Function ID: 8322
+// Module ID: 8329
+// Function ID: 8330
 // Name: StageBlockedUsersActionSheet
-// Dependencies: [32, 19, 17, 5252, 6152, 6147, 21, 5310, 575, 504, 1114, 1189, 8322, 5831, 5740, 8323, 7695, 5845, 7723, 7513, 2]
+// Dependencies: [32, 19, 17, 5257, 6167, 6162, 21, 5315, 575, 504, 1114, 1189, 8330, 5846, 5755, 8331, 7710, 5860, 7738, 7528, 2]
 // Exports: default
 
-// Module 8321 (StageBlockedUsersActionSheet)
+// Module 8329 (StageBlockedUsersActionSheet)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import StageChannelsConstants from "StageChannelsConstants" /* 6147 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import StageChannelsConstants from "StageChannelsConstants" /* 6162 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5252 */;
-import StageChannelRoleStore from "StageChannelRoleStore" /* 6152 */;
+import RelationshipStore from "RelationshipStore" /* 5257 */;
+import StageChannelRoleStore from "StageChannelRoleStore" /* 6167 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -72,7 +72,7 @@ function RestrictedUser(guildId) {
   items2 = [closure_9(CutoutableAvatarImage, obj5), ];
   if (speaker) {
     const obj6 = { style: tmp.iconContainer, children: closure_9(Icon, obj7) };
-    obj7 = { style: tmp.icon, source: user(8322), color: user(575).unsafe_rawColors.WHITE };
+    obj7 = { style: tmp.icon, source: user(8330), color: user(575).unsafe_rawColors.WHITE };
     Icon = tmp2(1189).Icon;
     speaker = tmp11(tmp10, obj6);
   }
@@ -81,7 +81,7 @@ function RestrictedUser(guildId) {
   const obj8 = { style: tmp.flex, children: items4 };
   const obj9 = { variant: "body-sm/medium", color: "mobile-text-heading-primary", children: str.toString() };
   str = participant.user;
-  const Text = tmp2(5831).Text;
+  const Text = tmp2(5846).Text;
   items4 = [closure_9(Text, obj9), ];
   const user2 = participant.user;
   let tmp9Result = !user2.hasUniqueUsername();
@@ -89,7 +89,7 @@ function RestrictedUser(guildId) {
   if (tmp9Result) {
     const obj10 = { variant: "body-sm/medium", color: "text-default", children: items5 };
     items5 = ["#", participant.user.discriminator];
-    tmp9Result = tmp9(tmp2(5831).Text, obj10);
+    tmp9Result = tmp9(tmp2(5846).Text, obj10);
   }
   items4[1] = tmp9Result;
   const items6 = [closure_10(View, obj8), ];
@@ -203,9 +203,9 @@ export default function StageBlockedUsersActionSheet(channel) {
   const tmp3 = items1(react.useState(0), 2);
   dependencyMap = tmp3[1];
   const first = tmp3[0];
-  let obj = channel(8323);
+  let obj = channel(8331);
   const stageBlockedUsers = obj.useStageBlockedUsers(channel.id);
-  const obj2 = channel(8323);
+  const obj2 = channel(8331);
   const stageIgnoredUsers = obj2.useStageIgnoredUsers(channel.id);
   const length = stageBlockedUsers.length;
   const length2 = stageIgnoredUsers.length;
@@ -213,7 +213,7 @@ export default function StageBlockedUsersActionSheet(channel) {
     closure_2(nativeEvent.nativeEvent.layout.height);
   }, []);
   const obj3 = { bottom: true, style: tmp2.buttons, onLayout: callback, children: items };
-  const SafeAreaPaddingView = channel(7695).SafeAreaPaddingView;
+  const SafeAreaPaddingView = channel(7710).SafeAreaPaddingView;
   const obj4 = {
     text: intl.string(channel(1114).t.mbD50D),
     onPress: function handleJoin() {
@@ -222,7 +222,7 @@ export default function StageBlockedUsersActionSheet(channel) {
       obj.hideActionSheet(closure_8);
     }
   };
-  const Button = channel(5845).Button;
+  const Button = channel(5860).Button;
   intl = channel(1114).intl;
   items = [closure_9(Button, obj4), ];
   const obj5 = {
@@ -233,14 +233,14 @@ export default function StageBlockedUsersActionSheet(channel) {
       obj.hideActionSheet(closure_1_8);
     }
   };
-  const Button2 = channel(5845).Button;
+  const Button2 = channel(5860).Button;
   intl2 = channel(1114).intl;
   items[1] = closure_9(Button2, obj5);
   items1 = [];
   const tmp6 = closure_10(SafeAreaPaddingView, obj3);
   HermesBuiltin.arraySpread(items1, stageIgnoredUsers, HermesBuiltin.arraySpread(items1, stageBlockedUsers, 0));
   const obj6 = { scrollable: true, header: closure_9(StageBlockedUsersActionSheetHeader, { blockedUserCount: length, ignoredUserCount: length2 }), footer: tmp6, children: items3 };
-  const BottomSheet = channel(7723).BottomSheet;
+  const BottomSheet = channel(7738).BottomSheet;
   const obj7 = {
     inActionSheet: true,
     contentContainerStyle: tmp2.container,
@@ -254,7 +254,7 @@ export default function StageBlockedUsersActionSheet(channel) {
       return 48;
     }
   };
-  const tmp8 = onAccept(7513);
+  const tmp8 = onAccept(7528);
   intl3 = channel(1114).intl;
   items2 = [items1.length];
   items3 = [closure_9(tmp8, obj7), ];

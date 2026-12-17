@@ -1,15 +1,15 @@
-// Module ID: 17476
-// Function ID: 17477
+// Module ID: 17512
+// Function ID: 17513
 // Name: NoFillQuestDock
-// Dependencies: [19, 17, 17332, 21, 5310, 17338, 14702, 6183, 6179, 2]
+// Dependencies: [19, 17, 17368, 21, 5315, 17374, 14741, 6198, 6194, 2]
 // Exports: default
 
-// Module 17476 (NoFillQuestDock)
+// Module 17512 (NoFillQuestDock)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import QuestDockConstants from "QuestDockConstants" /* 17332 */;
+import QuestDockConstants from "QuestDockConstants" /* 17368 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -36,7 +36,7 @@ export default function NoFillQuestDock(noFillDecision) {
     let items = [tmp.placeholder, ];
     const obj3 = { bottom: youBarTotalHeight - 1 };
     items[1] = obj3;
-    tmp7 = <View ref="IconComponent" accessibilityElementsHidden="no-hide-descendants" importantForAccessibility="none" pointerEvents={null} style={items} />;
+    tmp7 = <View ref="JSON" accessibilityElementsHidden="no-hide-descendants" importantForAccessibility="none" pointerEvents={null} style={items} />;
   } else {
     const BillableAdPlacementImpressionTrackerNative = tmp2(tmp3[6]).BillableAdPlacementImpressionTrackerNative;
     tmp7 = <BillableAdPlacementImpressionTrackerNative adContentId={noFillDecision.adContentId} adCreativeType={require("AdCreativeType").AdCreativeType.NO_FILL} noFillDecision={noFillDecision} questContent={require("QuestTypes").QuestContent.QUEST_BAR_MOBILE} overrideVisibility={visible} sourceQuestContent={require("QuestTypes").QuestContent.QUEST_BAR_MOBILE}>{function children(ref) {

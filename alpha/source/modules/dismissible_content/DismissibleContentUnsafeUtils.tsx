@@ -1,19 +1,19 @@
-// Module ID: 5341
-// Function ID: 5342
+// Module ID: 5346
+// Function ID: 5347
 // Name: DismissibleContentUnsafeUtils
-// Dependencies: [5, 1234, 5342, 1088, 5363, 5153, 5147, 11, 5145, 504, 5143, 2]
+// Dependencies: [5, 1234, 5347, 1088, 5368, 5158, 5152, 11, 5150, 504, 5148, 2]
 // Exports: UNSAFE_isSnowflakeBoundDismissibleContentDismissed, UNSAFE_markDismissibleContentAsDismissed, UNSAFE_markSingleUseGuildDismissibleContentAsDismissed, UNSAFE_markSnowflakeBoundGuildDismissibleContentAsDismissed, UNSAFE_markTimeRecurringGuildDismissibleContentAsDismissed, useIsDismissibleContentDismissed_UNSAFE
 
-// Module 5341 (DismissibleContentUnsafeUtils)
+// Module 5346 (DismissibleContentUnsafeUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import Uint8ArrayUtils from "Uint8ArrayUtils" /* 5145 */;
-import DismissibleContentUtils from "DismissibleContentUtils" /* 5147 */;
-import DismissibleContentTypes from "DismissibleContentTypes" /* 5153 */;
-import NewUserDismissibleContentRegistry from "NewUserDismissibleContentRegistry" /* 5363 */;
+import Uint8ArrayUtils from "Uint8ArrayUtils" /* 5150 */;
+import DismissibleContentUtils from "DismissibleContentUtils" /* 5152 */;
+import DismissibleContentTypes from "DismissibleContentTypes" /* 5158 */;
+import NewUserDismissibleContentRegistry from "NewUserDismissibleContentRegistry" /* 5368 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5342 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5347 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -148,12 +148,12 @@ let obj = function _UNSAFE_markDismissibleContentAsDismissed() {
       obj = closure_131_0(closure_131_2[6]);
       const result1 = obj.markDismissibleContentAsDismissedPostProcessing(closure_0, obj6);
     }
-    await "IconComponent";
+    await "JSON";
     obj6 = closure_1;
     if (closure_1 === undefined) {
       obj6 = {};
     }
-    return "format";
+    return "formatToPlainString";
   });
   return obj(...arguments);
 };
@@ -173,7 +173,7 @@ obj = function _UNSAFE_markSingleUseGuildDismissibleContentAsDismissed() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -196,7 +196,7 @@ obj = function _UNSAFE_markSingleUseGuildDismissibleContentAsDismissed() {
             }
             c5 = 1;
             c6 = 1;
-            return { value: "format", done: 1 };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === c5) {
           if (arg0 === 1) {
@@ -226,7 +226,7 @@ obj = function _UNSAFE_markSingleUseGuildDismissibleContentAsDismissed() {
           obj = closure_132_0(closure_132_2[6]);
           const result1 = obj.markDismissibleContentAsDismissedPostProcessing(closure_0, obj6);
           c6 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp25) {
         c6 = 3;
@@ -252,7 +252,7 @@ obj = function _UNSAFE_markTimeRecurringGuildDismissibleContentAsDismissed() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -290,7 +290,7 @@ obj = function _UNSAFE_markTimeRecurringGuildDismissibleContentAsDismissed() {
           obj = closure_132_0(closure_132_2[6]);
           const result1 = obj.markDismissibleContentAsDismissedPostProcessing(closure_0, closure_1);
           c6 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp12) {
         c6 = 3;
@@ -317,7 +317,7 @@ obj = function _UNSAFE_markSnowflakeBoundGuildDismissibleContentAsDismissed() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -356,7 +356,7 @@ obj = function _UNSAFE_markSnowflakeBoundGuildDismissibleContentAsDismissed() {
             obj = closure_133_0(closure_133_2[6]);
             const result1 = obj.markDismissibleContentAsDismissedPostProcessing(closure_0, snowflakeId);
             c7 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp12) {
           c7 = 3;

@@ -1,20 +1,20 @@
-// Module ID: 8167
-// Function ID: 8168
+// Module ID: 8175
+// Function ID: 8176
 // Name: useInitiateAgeVerification
-// Dependencies: [5, 32, 19, 1390, 1071, 8082, 8087, 8168, 504, 572, 8112, 8169, 8116, 2]
+// Dependencies: [5, 32, 19, 1391, 1071, 8098, 8103, 8176, 504, 572, 8120, 8177, 8124, 2]
 // Exports: useInitiateAgeVerification, useInitiateAgeVerificationV2
 
-// Module 8167 (useInitiateAgeVerification)
+// Module 8175 (useInitiateAgeVerification)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import Constants2 from "Constants" /* 8082 */;
-import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8087 */;
-import AgeVerificationURLActionCreators from "AgeVerificationURLActionCreators" /* 8116 */;
-import AgeVerificationRateLimit from "AgeVerificationRateLimit" /* 8168 */;
+import Constants2 from "Constants" /* 8098 */;
+import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8103 */;
+import AgeVerificationURLActionCreators from "AgeVerificationURLActionCreators" /* 8124 */;
+import AgeVerificationRateLimit from "AgeVerificationRateLimit" /* 8176 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1390 */;
+import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
 
 let v2;
@@ -75,7 +75,7 @@ function useAgeVerificationRunner(onComplete) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -176,7 +176,7 @@ function useAgeVerificationRunner(onComplete) {
             tmp80(false);
           }
           c7 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         } catch (tmp80) {
           if (0 === c5) {
             c7 = 3;

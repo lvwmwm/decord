@@ -1,21 +1,21 @@
-// Module ID: 13912
-// Function ID: 13913
+// Module ID: 13978
+// Function ID: 13979
 // Name: ChannelPrompt
-// Dependencies: [5, 32, 19, 17, 5241, 5174, 21, 5310, 7013, 504, 1507, 6955, 1114, 8089, 5984, 7695, 6778, 1417, 5831, 7039, 5845, 7392, 2]
+// Dependencies: [5, 32, 19, 17, 5246, 5179, 21, 5315, 7028, 504, 1508, 6970, 1114, 8105, 5999, 7710, 6793, 1418, 5846, 7054, 5860, 7407, 2]
 // Exports: default
 
-// Module 13912 (ChannelPrompt)
+// Module 13978 (ChannelPrompt)
 import intl5 from "intl" /* 1114 */;
-import NavigatorHeader from "NavigatorHeader" /* 6955 */;
-import NavigatorConstants from "NavigatorConstants" /* 7013 */;
+import NavigatorHeader from "NavigatorHeader" /* 6970 */;
+import NavigatorConstants from "NavigatorConstants" /* 7028 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildChannelStore from "GuildChannelStore" /* 5241 */;
-import GuildStore from "GuildStore" /* 5174 */;
+import GuildChannelStore from "GuildChannelStore" /* 5246 */;
+import GuildStore from "GuildStore" /* 5179 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5, navigation;
@@ -114,7 +114,7 @@ export default function ChannelPrompt(guildId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -170,7 +170,7 @@ export default function ChannelPrompt(guildId) {
           }
           closure_129_6(false);
           c5 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp28) {
         hasSkip = tmp28;

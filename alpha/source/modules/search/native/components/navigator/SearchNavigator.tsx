@@ -1,20 +1,20 @@
-// Module ID: 19996
-// Function ID: 19997
+// Module ID: 20027
+// Function ID: 20028
 // Name: SearchNavigator
-// Dependencies: [19, 9189, 19733, 1071, 21, 10773, 7439, 12052, 12129, 19997, 9168, 19991, 19992, 12131, 12132, 1362, 12144, 2]
+// Dependencies: [19, 9199, 19764, 1071, 21, 10783, 7454, 12063, 12140, 20028, 9178, 20022, 20023, 12142, 12143, 1362, 12155, 2]
 
-// Module 19996 (SearchNavigator)
+// Module 20027 (SearchNavigator)
 import Constants from "Constants" /* 1071 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1362 */;
-import TrackingConstants from "TrackingConstants" /* 9189 */;
-import TrackingDefault from "Tracking" /* 12052 */;
-import AppFrameContainerDefault from "AppFrameContainer" /* 12129 */;
-import ConversationNavigatorHeader from "ConversationNavigatorHeader" /* 12132 */;
-import SearchNavigatorConstants from "SearchNavigatorConstants" /* 19733 */;
-import SearchNavigatorPreviewHeaderDefault from "SearchNavigatorPreviewHeader" /* 19991 */;
+import TrackingConstants from "TrackingConstants" /* 9199 */;
+import TrackingDefault from "Tracking" /* 12063 */;
+import AppFrameContainerDefault from "AppFrameContainer" /* 12140 */;
+import ConversationNavigatorHeader from "ConversationNavigatorHeader" /* 12143 */;
+import SearchNavigatorConstants from "SearchNavigatorConstants" /* 19764 */;
+import SearchNavigatorPreviewHeaderDefault from "SearchNavigatorPreviewHeader" /* 20022 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import NativeStackView from "NativeStackView" /* 10773 */;
+import NativeStackView from "NativeStackView" /* 10783 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -33,7 +33,7 @@ const memoResult = react.memo(function SearchNavigator(route) {
   let obj3;
   let obj4;
   const searchContext = route.route.params.searchContext;
-  let obj = searchContext(7439);
+  let obj = searchContext(7454);
   const accessibilityNativeStackOptions = obj.useAccessibilityNativeStackOptions();
   const items = [searchContext];
   const effect = react.useEffect(() => {
@@ -93,7 +93,7 @@ const memoResult = react.memo(function SearchNavigator(route) {
   };
   items1[1] = closure_7(closure_9.Screen, obj6);
   const obj7 = {
-    name: searchContext(12131).ConversationNavigatorScreens.FOCUS,
+    name: searchContext(12142).ConversationNavigatorScreens.FOCUS,
     options(arg0) {
       let route;
       ({ route, navigation } = arg0);

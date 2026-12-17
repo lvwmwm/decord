@@ -1,14 +1,14 @@
-// Module ID: 9678
-// Function ID: 9679
+// Module ID: 9688
+// Function ID: 9689
 // Name: YoutubeNeutralIcon
-// Dependencies: [19, 21, 575, 6026, 9679, 2]
+// Dependencies: [19, 21, 575, 6041, 9689, 2]
 // Exports: YoutubeNeutralIcon
 
-// Module 9678 (YoutubeNeutralIcon)
+// Module 9688 (YoutubeNeutralIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6026 */;
-import AssetRegistry from "AssetRegistry" /* 9679 */;
+import BaseIconImage2 from "BaseIconImage" /* 6041 */;
+import AssetRegistry from "AssetRegistry" /* 9689 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

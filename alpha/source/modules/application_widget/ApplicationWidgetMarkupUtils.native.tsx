@@ -1,16 +1,16 @@
-// Module ID: 15190
-// Function ID: 15191
+// Module ID: 15231
+// Function ID: 15232
 // Name: ApplicationWidgetMarkupUtils
-// Dependencies: [6798, 12, 6799, 15191, 5866, 6921, 2]
+// Dependencies: [6813, 12, 6814, 15232, 5881, 6936, 2]
 // Exports: parseApplicationWidgetText, parseApplicationWidgetTextToAST
 
-// Module 15190 (ApplicationWidgetMarkupUtils)
-import MarkupReactRulesDefault from "MarkupReactRules" /* 5866 */;
-import MarkupRulesDefault from "MarkupRules" /* 6799 */;
-import MarkupLiteralImageRuleDefault from "MarkupLiteralImageRule" /* 15191 */;
-import combineMarkupRules from "combineMarkupRules" /* 6798 */;
+// Module 15231 (ApplicationWidgetMarkupUtils)
+import MarkupReactRulesDefault from "MarkupReactRules" /* 5881 */;
+import MarkupRulesDefault from "MarkupRules" /* 6814 */;
+import MarkupLiteralImageRuleDefault from "MarkupLiteralImageRule" /* 15232 */;
+import combineMarkupRules from "combineMarkupRules" /* 6813 */;
 import module_12 from "module_12" /* 12 */;
-import MarkupParser_mod from "markup/MarkupParser" /* 6921 */;
+import MarkupParser_mod from "markup/MarkupParser" /* 6936 */;
 import size from "module_2" /* 2 */;
 
 const items = ["text", "link", "emoji"];

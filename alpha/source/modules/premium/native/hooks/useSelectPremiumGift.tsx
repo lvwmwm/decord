@@ -1,10 +1,10 @@
-// Module ID: 10581
-// Function ID: 10582
+// Module ID: 10591
+// Function ID: 10592
 // Name: useSelectPremiumGift
-// Dependencies: [5, 19, 1507, 10560, 10575, 2181, 8696, 5739, 1114, 10558, 2]
+// Dependencies: [5, 19, 1508, 10570, 10585, 2182, 8706, 5754, 1114, 10568, 2]
 // Exports: useSelectPremiumGift
 
-// Module 10581 (useSelectPremiumGift)
+// Module 10591 (useSelectPremiumGift)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -48,7 +48,7 @@ export function useSelectPremiumGift(PremiumGiftPlanSelect) {
       navigation = yield c5(obj4);
       v1(navigation);
       navigation.navigate(navigation(closure_2_2[9]).PremiumGiftScreens.CUSTOMIZATION);
-      yield "IconComponent";
+      yield "JSON";
       const obj6 = { title: intl.string(navigation(closure_2_2[8]).t.R0RpRX), body: intl2.string(navigation(closure_2_2[8]).t.CKsXk3) };
       const show = setPremiumType(closure_2_2[7]).show;
       setPremiumType(closure_2_2[7]);

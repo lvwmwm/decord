@@ -1,14 +1,14 @@
-// Module ID: 16087
-// Function ID: 16088
+// Module ID: 16126
+// Function ID: 16127
 // Name: ChannelListMagnifyingGlassIcon
-// Dependencies: [19, 21, 575, 6026, 16088, 2]
+// Dependencies: [19, 21, 575, 6041, 16127, 2]
 // Exports: ChannelListMagnifyingGlassIcon
 
-// Module 16087 (ChannelListMagnifyingGlassIcon)
+// Module 16126 (ChannelListMagnifyingGlassIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6026 */;
-import AssetRegistry from "AssetRegistry" /* 16088 */;
+import BaseIconImage2 from "BaseIconImage" /* 6041 */;
+import AssetRegistry from "AssetRegistry" /* 16127 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

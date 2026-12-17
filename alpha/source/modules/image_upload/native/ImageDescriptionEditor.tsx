@@ -1,18 +1,18 @@
-// Module ID: 11607
-// Function ID: 11608
+// Module ID: 11617
+// Function ID: 11618
 // Name: ImageDescriptionEditor
-// Dependencies: [32, 19, 17, 11608, 21, 5310, 575, 1501, 1507, 7423, 11609, 9168, 1114, 7525, 10772, 2]
+// Dependencies: [32, 19, 17, 11618, 21, 5315, 575, 1502, 1508, 7438, 11619, 9178, 1114, 7540, 10782, 2]
 // Exports: ImageDescriptionModal
 
-// Module 11607 (ImageDescriptionEditor)
+// Module 11617 (ImageDescriptionEditor)
 import nativeDefault from "native" /* 575 */;
-import ModalStackNavigatorDefault from "ModalStackNavigator" /* 10772 */;
-import AttachmentConstants from "AttachmentConstants" /* 11608 */;
+import ModalStackNavigatorDefault from "ModalStackNavigator" /* 10782 */;
+import AttachmentConstants from "AttachmentConstants" /* 11618 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -50,7 +50,7 @@ class ImageDescriptionEditor {
     let tmp = closure_11();
     ({ width, height } = source);
     let num = 1;
-    const tmp4 = value(1501)({ ignoreKeyboard: true });
+    const tmp4 = value(1502)({ ignoreKeyboard: true });
     if (null != width) {
       num = 1;
       if (null != height) {
@@ -74,12 +74,12 @@ class ImageDescriptionEditor {
     dependencyMap = obj.useRef(value);
     const ref = obj.useRef(null);
     const ref1 = obj.useRef(null);
-    const obj2 = onSave(1507);
+    const obj2 = onSave(1508);
     navigation = obj2.useNavigation();
-    const insets = tmp2(7423)({ includeKeyboardHeight: true }).insets;
+    const insets = tmp2(7438)({ includeKeyboardHeight: true }).insets;
     const obj3 = { insets, inputs: items, scrollViewRef: ref1 };
     items = [{ ref, offset: { type: "toBottom" } }];
-    value(11609)(obj3);
+    value(11619)(obj3);
     const items1 = [value];
     const effect = obj.useEffect(() => {
       closure_2.current = current;
@@ -109,7 +109,7 @@ class ImageDescriptionEditor {
     items4 = [closure_9(closure_5, obj6), ];
     const obj8 = { ref, containerStyle: obj9, label: intl.string(onSave(1114).t.eOB2eR), placeholder: intl2.string(onSave(1114).t.RNH1jn), value, onChange: tmp7, placeholderTextColor: tmp.placeholderText.color, maxLength, autoFocus: true };
     obj9 = { paddingTop: value(575).space.PX_16 };
-    const TextArea = onSave(7525).TextArea;
+    const TextArea = onSave(7540).TextArea;
     intl = onSave(1114).intl;
     intl2 = onSave(1114).intl;
     items4[1] = closure_9(TextArea, obj8);

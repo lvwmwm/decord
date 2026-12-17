@@ -1,19 +1,19 @@
-// Module ID: 16953
-// Function ID: 16954
+// Module ID: 16989
+// Function ID: 16990
 // Name: WebAuthnNameStep
-// Dependencies: [5, 32, 19, 17, 1071, 21, 5310, 7434, 1507, 5994, 6022, 1114, 8325, 1189, 5845, 2]
+// Dependencies: [5, 32, 19, 17, 1071, 21, 5315, 7449, 1508, 6009, 6037, 1114, 8333, 1189, 5860, 2]
 // Exports: default
 
-// Module 16953 (WebAuthnNameStep)
+// Module 16989 (WebAuthnNameStep)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
-import useNavigation from "useNavigation" /* 1507 */;
-import useSettingNavigationRoute from "useSettingNavigationRoute" /* 7434 */;
+import useNavigation from "useNavigation" /* 1508 */;
+import useSettingNavigationRoute from "useSettingNavigationRoute" /* 7449 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let c1, c4, dependencyMap;
@@ -23,8 +23,8 @@ let metroImportAll;
 let tmp;
 const intl4 = tmp(1114);
 const native = tmp(1189);
-const components_Button_Button = tmp(5845);
-const _mod8325 = tmp(8325);
+const components_Button_Button = tmp(5860);
+const _mod8333 = tmp(8333);
 const View = react_native.View;
 const UserSettingsSections = Constants.UserSettingsSections;
 ({ jsx: metroImportAll, jsxs: c9 } = Fragment);
@@ -61,7 +61,7 @@ export default function WebAuthnNameStep() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -114,7 +114,7 @@ export default function WebAuthnNameStep() {
             open("WEBAUTHN_CREDENTIAL_REGISTER_SUCCESS_TOAST_KEY", obj7);
             const replaced = closure_128_2.replace(constants.WEBAUTHN_SUCCESS);
             c4 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp28) {
           body = tmp28;
@@ -149,12 +149,12 @@ export default function WebAuthnNameStep() {
   first1 = tmp5Result[0];
   let obj3 = { children: items };
   const tmp12 = tmp5Result[1];
-  const Form = _mod8325.Form;
+  const Form = _mod8333.Form;
   let obj4 = { showTopContainer: false, value: first1, onChange: tmp12, style: tmp3.margin, error: tmp9, title: intl.string(intl4.t["Jzd+z/"]), placeholder: intl2.string(intl4.t["I/sJtJ"]), disabled: first, clearButtonVisibility: native.ClearButtonVisibility.WITH_CONTENT, autoFocus: true, showBorder: true, required: true, large: true };
-  const FormInput = _mod8325.FormInput;
+  const FormInput = _mod8333.FormInput;
   intl = intl4.intl;
   intl2 = intl4.intl;
-  items = [closure_8(FormInput, obj4), closure_8(_mod8325.FormDivider, {}), ];
+  items = [closure_8(FormInput, obj4), closure_8(_mod8333.FormDivider, {}), ];
   let obj5 = { style: tmp3.margin, children: closure_8(Button, obj6) };
   obj6 = {
     onPress() {

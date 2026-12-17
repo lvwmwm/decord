@@ -1,19 +1,19 @@
-// Module ID: 20744
-// Function ID: 20745
+// Module ID: 20773
+// Function ID: 20774
 // Name: AutomodRuleUtils
-// Dependencies: [502, 20741, 12691, 1258, 20745, 20748, 1114, 8498, 8386, 2]
+// Dependencies: [502, 20770, 12757, 1258, 20774, 20777, 1114, 8508, 8396, 2]
 // Exports: actionTypeToName, createDefaultRule, eventTypeToName, getNewAutomodRuleMockId, getRulesFromTriggerTypeMap, isBackendPersistedRule, isRegexSupported, isRuleApplicationFilter, isRuleDefaultKeywordListFilter, isRuleKeywordFilter, isRuleMLSpamFilter, isRuleMentionSpamFilter, isRuleServerPolicyFilter, isRuleUserProfileFilter, isValidMentionSpamLimit, triggerTypeToName, validateKeywordsOrThrow, validateRegexPatternsOrThrow, validateRuleBeforeSaveOrThrow
 
-// Module 20744 (AutomodRuleUtils)
+// Module 20773 (AutomodRuleUtils)
 import intl8 from "intl" /* 1114 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8386 */;
-import AutomodErrorUtils from "AutomodErrorUtils" /* 8498 */;
-import AutomodStore from "AutomodStore" /* 20741 */;
-import AutomodTriggerConfigs from "AutomodTriggerConfigs" /* 20745 */;
-import AutomodActionUtils from "AutomodActionUtils" /* 20748 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8396 */;
+import AutomodErrorUtils from "AutomodErrorUtils" /* 8508 */;
+import AutomodStore from "AutomodStore" /* 20770 */;
+import AutomodTriggerConfigs from "AutomodTriggerConfigs" /* 20774 */;
+import AutomodActionUtils from "AutomodActionUtils" /* 20777 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import Constants from "Constants" /* 12691 */;
+import Constants from "Constants" /* 12757 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -27,14 +27,14 @@ let metroImportAll;
 let metroImportDefault;
 let metroRequire;
 let unpackModuleId;
-const f123623 = (keyword) => {
+const f123906 = (keyword) => {
   const InvalidKeywordError = AutomodErrorUtils.InvalidKeywordError;
   const intl = intl8.intl;
   const range = { keyword, max, min };
   const invalidKeywordError = new InvalidKeywordError(intl.formatToPlainString(intl8.t.rbRvGe, range));
   throw invalidKeywordError;
 };
-const f123624 = (regex) => {
+const f123907 = (regex) => {
   const InvalidRegexPatternError = AutomodErrorUtils.InvalidRegexPatternError;
   const intl = intl8.intl;
   const range = { regex, max: max2, min: min2 };
@@ -157,7 +157,7 @@ export function validateKeywordsOrThrow(arr, limit) {
     const error = new Error(intl.formatToPlainString(intl8.t.mee4qd, obj));
     throw error;
   } else {
-    const item = arr.forEach(f123623);
+    const item = arr.forEach(f123906);
   }
 }
 export function validateRegexPatternsOrThrow(arr) {
@@ -170,7 +170,7 @@ export function validateRegexPatternsOrThrow(arr) {
     const error = new Error(intl.formatToPlainString(intl8.t.tDjhF1, obj));
     throw error;
   } else {
-    const item = arr.forEach(f123624);
+    const item = arr.forEach(f123907);
   }
 }
 export function isValidMentionSpamLimit(NumberResult) {
@@ -232,7 +232,7 @@ export function validateRuleBeforeSaveOrThrow(triggerType) {
       const error2 = new Error(intl5.formatToPlainString(intl8.t.mee4qd, obj2));
       throw error2;
     } else {
-      const item = keywordFilter.forEach(f123623);
+      const item = keywordFilter.forEach(f123906);
       if (regexPatterns.length > metroRequire) {
         const _Error4 = Error;
         const intl4 = intl8.intl;
@@ -242,7 +242,7 @@ export function validateRuleBeforeSaveOrThrow(triggerType) {
         const error3 = new Error(intl4.formatToPlainString(intl8.t.tDjhF1, obj3));
         throw error3;
       } else {
-        const item1 = regexPatterns.forEach(f123624);
+        const item1 = regexPatterns.forEach(f123907);
       }
     }
   }

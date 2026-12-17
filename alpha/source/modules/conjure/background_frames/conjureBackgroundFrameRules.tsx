@@ -1,20 +1,20 @@
-// Module ID: 16579
-// Function ID: 16580
+// Module ID: 16618
+// Function ID: 16619
 // Name: conjureBackgroundFrameRules
-// Dependencies: [5161, 5500, 1196, 16580, 15284, 5501, 7920, 16495, 5502, 7900, 2]
+// Dependencies: [5166, 5506, 1196, 16619, 15321, 5507, 7936, 16534, 5508, 7915, 2]
 // Exports: isBuilderPreviewFrame, shouldRunInBackgroundOnRelease
 
-// Module 16579 (conjureBackgroundFrameRules)
-import FramesConstants from "FramesConstants" /* 5501 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5502 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7900 */;
-import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 7920 */;
-import validateConjureAppFrame from "validateConjureAppFrame" /* 16495 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5161 */;
-import FramesStore from "FramesStore" /* 5500 */;
+// Module 16618 (conjureBackgroundFrameRules)
+import FramesConstants from "FramesConstants" /* 5507 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5508 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7915 */;
+import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 7936 */;
+import validateConjureAppFrame from "validateConjureAppFrame" /* 16534 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5166 */;
+import FramesStore from "FramesStore" /* 5506 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
-import VoiceChannelAppStore from "VoiceChannelAppStore" /* 16580 */;
-import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 15284 */;
+import VoiceChannelAppStore from "VoiceChannelAppStore" /* 16619 */;
+import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 15321 */;
 import size from "module_2" /* 2 */;
 
 const FrameIntent = FramesConstants.FrameIntent;
@@ -37,7 +37,7 @@ export function shouldRunInBackgroundOnRelease(frame) {
     let tmp11 = frame.surface.type === EmbeddedSurfaceType.EmbeddedSurfaceType.VOICE_CHANNEL;
     const tmp10 = require;
     if (tmp11) {
-      const tmp10Result = tmp10(7900);
+      const tmp10Result = tmp10(7915);
       tmp11 = !tmp10Result.isConjurePreviewSurface(frame.surface);
     }
     let isAppVisibleResult = !tmp11;

@@ -1,36 +1,36 @@
-// Module ID: 14036
-// Function ID: 14037
+// Module ID: 14073
+// Function ID: 14074
 // Name: CollectiblesShopCheckoutDetails
-// Dependencies: [19, 17, 1073, 8904, 21, 5310, 575, 8914, 6027, 14037, 8963, 8927, 8803, 8903, 2116, 8923, 2119, 1074, 9621, 9620, 8915, 1114, 5831, 8436, 9631, 14038, 8810, 2181, 9646, 2]
+// Dependencies: [19, 17, 1073, 8914, 21, 5315, 575, 8924, 6042, 14074, 8973, 8937, 8813, 8913, 2117, 8933, 2120, 1074, 9631, 9630, 8925, 1114, 5846, 8446, 9641, 14075, 8820, 2182, 9656, 2]
 // Exports: default
 
-// Module 14036 (CollectiblesShopCheckoutDetails)
+// Module 14073 (CollectiblesShopCheckoutDetails)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import FractionalPremiumSKUs from "FractionalPremiumSKUs" /* 1074 */;
 import intl8 from "intl" /* 1114 */;
-import utils from "utils" /* 2116 */;
-import CollectiblesItemType from "CollectiblesItemType" /* 2119 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import FastImageDefault from "FastImage" /* 6027 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8436 */;
-import useShopProductItems from "useShopProductItems" /* 8803 */;
-import BundleSampleV2Default from "BundleSampleV2" /* 8903 */;
-import useProfileEffectDefault from "useProfileEffect" /* 8914 */;
-import AvatarDecorationSampleV2Default from "AvatarDecorationSampleV2" /* 8915 */;
-import NameplateDefault from "Nameplate" /* 8923 */;
-import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 8927 */;
-import useMaybeFetchProfileFrameDefault from "useMaybeFetchProfileFrame" /* 8963 */;
-import _modDef9620 from "module_9620" /* 9620 */;
-import FractionalNitroCoinIllustration2 from "FractionalNitroCoinIllustration" /* 9621 */;
-import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9631 */;
-import getProductName from "getProductName" /* 9646 */;
-import _modDef14037 from "module_14037" /* 14037 */;
+import utils from "utils" /* 2117 */;
+import CollectiblesItemType from "CollectiblesItemType" /* 2120 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import FastImageDefault from "FastImage" /* 6042 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8446 */;
+import useShopProductItems from "useShopProductItems" /* 8813 */;
+import BundleSampleV2Default from "BundleSampleV2" /* 8913 */;
+import useProfileEffectDefault from "useProfileEffect" /* 8924 */;
+import AvatarDecorationSampleV2Default from "AvatarDecorationSampleV2" /* 8925 */;
+import NameplateDefault from "Nameplate" /* 8933 */;
+import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 8937 */;
+import useMaybeFetchProfileFrameDefault from "useMaybeFetchProfileFrame" /* 8973 */;
+import _modDef9630 from "module_9630" /* 9630 */;
+import FractionalNitroCoinIllustration2 from "FractionalNitroCoinIllustration" /* 9631 */;
+import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9641 */;
+import getProductName from "getProductName" /* 9656 */;
+import _modDef14074 from "module_14074" /* 14074 */;
 import react_mod from "react" /* 19 */;
-import CollectiblesPreviewConstants from "CollectiblesPreviewConstants" /* 8904 */;
+import CollectiblesPreviewConstants from "CollectiblesPreviewConstants" /* 8914 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size_mod from "module_2" /* 2 */;
 
 let SAMPLE_PROFILE_ASPECT_RATIO;
@@ -55,7 +55,7 @@ function ProfileEffectAssetPreview(item) {
   if (null != tmp4) {
     const obj = { style: tmp.profileEffectContainer, children: items };
     const obj2 = { source: obj3, accessibilityLabel: tmp4.accessibilityLabel, style: tmp.profileEffect, resizeMode: "cover" };
-    obj3 = { uri: _modDef14037 };
+    obj3 = { uri: _modDef14074 };
     const tmp2Result = FastImageDefault;
     items = [metroImportDefault(tmp2Result, obj2), ];
     const obj4 = { style: tmp.profileEffect, source: obj5, accessibilityLabel: tmp4.title, resizeMode: "cover" };
@@ -164,11 +164,11 @@ function CollectibleProductPreviewContent(userAvatarSource) {
   const ALL = FractionalPremiumSKUs.FractionalPremiumSKUsSets.ALL;
   if (ALL.has(product.skuId)) {
     size = { skuId: product.skuId, width: FractionalNitroCoinIllustration2.FRACTIONAL_NITRO_COIN_SIZE.CHECKOUT, height: FractionalNitroCoinIllustration2.FRACTIONAL_NITRO_COIN_SIZE.CHECKOUT };
-    const FractionalNitroCoinIllustration = tmp2(9621).FractionalNitroCoinIllustration;
+    const FractionalNitroCoinIllustration = tmp2(9631).FractionalNitroCoinIllustration;
     return metroImportDefault(FractionalNitroCoinIllustration, size);
   } else if (product.skuId === EXTERNAL_PRODUCT_SKU_IDS.ORB_PROFILE_BADGE) {
     const obj = { source: obj2, style: tmp.externalProductImage };
-    obj2 = { uri: _modDef9620 };
+    obj2 = { uri: _modDef9630 };
     const tmp18 = FastImageDefault;
     return metroImportDefault(tmp18, obj);
   } else {
@@ -320,8 +320,8 @@ let closure_10 = createStyles.createStyles((arg0) => {
     BORDER_FEEDBACK_CRITICAL = colors.BORDER_FEEDBACK_CRITICAL;
     tmp5 = tmp;
   }
-  const obj = { giftProductContainer: { borderWidth: 2, borderColor: BORDER_FEEDBACK_CRITICAL, marginHorizontal: tmp5(575).space.PX_16, backgroundColor: "IconComponent" } };
-  ({ borderWidth: 2, borderColor: BORDER_FEEDBACK_CRITICAL, marginHorizontal: tmp5(575).space.PX_16, backgroundColor: "IconComponent" });
+  const obj = { giftProductContainer: { borderWidth: 2, borderColor: BORDER_FEEDBACK_CRITICAL, marginHorizontal: tmp5(575).space.PX_16, backgroundColor: "JSON" } };
+  ({ borderWidth: 2, borderColor: BORDER_FEEDBACK_CRITICAL, marginHorizontal: tmp5(575).space.PX_16, backgroundColor: "JSON" });
   return obj;
 });
 createStyles = createStyles_mod;

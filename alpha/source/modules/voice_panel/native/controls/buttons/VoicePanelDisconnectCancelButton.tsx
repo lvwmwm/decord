@@ -1,27 +1,27 @@
-// Module ID: 20378
-// Function ID: 20379
+// Module ID: 20407
+// Function ID: 20408
 // Name: VoicePanelDisconnectCancelButton
-// Dependencies: [32, 19, 5161, 5891, 5162, 8077, 11769, 21, 5310, 575, 11768, 10014, 1660, 1713, 9996, 5874, 12156, 14515, 8076, 6144, 13952, 20379, 9196, 20374, 1114, 2]
+// Dependencies: [32, 19, 5166, 5907, 5167, 8093, 11779, 21, 5315, 575, 11778, 10024, 1661, 1714, 10006, 5890, 12167, 14550, 8092, 6159, 14018, 20408, 9206, 20403, 1114, 2]
 // Exports: default
 
-// Module 20378 (VoicePanelDisconnectCancelButton)
+// Module 20407 (VoicePanelDisconnectCancelButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5874 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6144 */;
-import StageChannelActionCreatorExtras from "StageChannelActionCreatorExtras" /* 8076 */;
-import leaveEmbeddedActivity2 from "leaveEmbeddedActivity" /* 9996 */;
-import ChannelRTCParticipants from "ChannelRTCParticipants" /* 10014 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11769 */;
-import StreamActionCreators from "StreamActionCreators" /* 12156 */;
-import shouldShowEndStageModalDefault from "shouldShowEndStageModal" /* 14515 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5890 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6159 */;
+import StageChannelActionCreatorExtras from "StageChannelActionCreatorExtras" /* 8092 */;
+import leaveEmbeddedActivity2 from "leaveEmbeddedActivity" /* 10006 */;
+import ChannelRTCParticipants from "ChannelRTCParticipants" /* 10024 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11779 */;
+import StreamActionCreators from "StreamActionCreators" /* 12167 */;
+import shouldShowEndStageModalDefault from "shouldShowEndStageModal" /* 14550 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5161 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5891 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import VoicePanelStore from "VoicePanelStore" /* 8077 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5166 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5907 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import VoicePanelStore from "VoicePanelStore" /* 8093 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -106,7 +106,7 @@ export default function DisconnectCancelButton(props) {
   let c1;
   let c2;
   [tmp10, tmp11, tmp12, tmp13] = items;
-  const tmp9 = require("module_1660");
+  const tmp9 = require("module_1661");
   class VoicePanelDisconnectCancelButtonTsx1 {
     constructor() {
       let tmp = null;

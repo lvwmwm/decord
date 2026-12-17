@@ -1,13 +1,13 @@
-// Module ID: 14905
-// Function ID: 14906
+// Module ID: 14944
+// Function ID: 14945
 // Name: useEntranceAnimation
-// Dependencies: [32, 19, 1189, 5857, 1713, 2]
+// Dependencies: [32, 19, 1189, 5872, 1714, 2]
 // Exports: useEntranceAnimation
 
-// Module 14905 (useEntranceAnimation)
+// Module 14944 (useEntranceAnimation)
 import native from "native" /* 1189 */;
-import _mod1713 from "module_1713" /* 1713 */;
-import timing_timing from "timing/timing" /* 5857 */;
+import _mod1714 from "module_1714" /* 1714 */;
+import timing_timing from "timing/timing" /* 5872 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -42,7 +42,7 @@ export function useEntranceAnimation(entranceAnimationDriver) {
       set = tmp.set;
       const items = [closure_5, , ];
       const withTiming = timing_timing.withTiming;
-      items[1] = _mod1713.scheduleOnRN;
+      items[1] = _mod1714.scheduleOnRN;
       items[2] = callback;
       let c0;
       let c1;

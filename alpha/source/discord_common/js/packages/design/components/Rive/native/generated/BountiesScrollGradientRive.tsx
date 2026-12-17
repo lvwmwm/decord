@@ -1,14 +1,14 @@
-// Module ID: 5436
-// Function ID: 5437
+// Module ID: 5441
+// Function ID: 5442
 // Name: BountiesScrollGradientRive
-// Dependencies: [109, 19, 21, 5378, 5437, 5431, 2]
+// Dependencies: [109, 19, 21, 5383, 5442, 5436, 2]
 // Exports: BountiesScrollGradientRive
 
-// Module 5436 (BountiesScrollGradientRive)
+// Module 5441 (BountiesScrollGradientRive)
 import Fragment from "Fragment" /* 21 */;
-import BaseRive2 from "BaseRive" /* 5378 */;
-import RiveErrorBoundary2 from "RiveErrorBoundary" /* 5431 */;
-import _modDef5437 from "module_5437" /* 5437 */;
+import BaseRive2 from "BaseRive" /* 5383 */;
+import RiveErrorBoundary2 from "RiveErrorBoundary" /* 5436 */;
+import _modDef5442 from "module_5442" /* 5442 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -31,7 +31,7 @@ function BountiesScrollGradientRiveInner(ref) {
   const tmp2 = _objectWithoutProperties(ref, closure_3);
   const BaseRive = BaseRive2.BaseRive;
   const merged = Object.assign(tmp2);
-  return <BaseRive ref={ref} src={_modDef5437} artboard={str} artboardProperties={artboardProperties} artboardViewModelInstances={artboardViewModelInstances} defaultViewModelInstance={tmp} stateMachine={stateMachine} />;
+  return <BaseRive ref={ref} src={_modDef5442} artboard={str} artboardProperties={artboardProperties} artboardViewModelInstances={artboardViewModelInstances} defaultViewModelInstance={tmp} stateMachine={stateMachine} />;
 }
 let closure_3 = ["ref", "fallback", "artboard", "stateMachine", "defaultViewModelInstance"];
 const jsx = Fragment.jsx;

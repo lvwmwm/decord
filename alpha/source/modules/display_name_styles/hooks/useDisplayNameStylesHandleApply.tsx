@@ -1,16 +1,16 @@
-// Module ID: 17616
-// Function ID: 17617
+// Module ID: 17652
+// Function ID: 17653
 // Name: useDisplayNameStylesHandleApply
-// Dependencies: [5, 32, 19, 1390, 1071, 5335, 1398, 16688, 5338, 7426, 16689, 6179, 8799, 8796, 1259, 1400, 1401, 2]
+// Dependencies: [5, 32, 19, 1391, 1071, 5340, 1399, 16724, 5343, 7441, 16725, 6194, 8809, 8806, 1259, 1401, 1402, 2]
 // Exports: useDisplayNameStylesHandleApply
 
-// Module 17616 (useDisplayNameStylesHandleApply)
+// Module 17652 (useDisplayNameStylesHandleApply)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1390 */;
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5335 */;
+import UserStore from "UserStore" /* 1391 */;
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5340 */;
 import size from "module_2" /* 2 */;
 
 let c3, c4, c5, closure_0, colors, displayNameStyles;
@@ -61,7 +61,7 @@ export function useDisplayNameStylesHandleApply(hasChanges) {
             let obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -99,7 +99,7 @@ export function useDisplayNameStylesHandleApply(hasChanges) {
                         const obj2 = { value, done: true };
                         return obj2;
                       } else {
-                        return { value: "IconComponent", done: "IconComponent" };
+                        return { value: "JSON", done: null };
                       }
                     } else {
                       try {
@@ -225,7 +225,7 @@ export function useDisplayNameStylesHandleApply(hasChanges) {
                           closure_1_8();
                         }
                         c5 = 3;
-                        return { value: "IconComponent", done: "IconComponent" };
+                        return { value: "JSON", done: null };
                       } catch (tmp74) {
                         closure_2 = tmp74;
                         if (0 === c3) {
@@ -323,7 +323,7 @@ export function useDisplayNameStylesHandleApply(hasChanges) {
               return obj;
             }
             c4 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           } catch (tmp34) {
             if (0 === selectedFontId) {
               c4 = 3;

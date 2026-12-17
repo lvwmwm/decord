@@ -1,27 +1,27 @@
-// Module ID: 11795
-// Function ID: 11796
+// Module ID: 11805
+// Function ID: 11806
 // Name: CallTransferDockedCall
-// Dependencies: [11796, 11797, 11798, 1454, 504, 2]
+// Dependencies: [11806, 11807, 11808, 1455, 504, 2]
 // Exports: getDockCandidate, getDockedCall, useDockedSessionId, useIsHeldElsewhere
 
-// Module 11795 (CallTransferDockedCall)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
-import MobileRTCV2Experiment2 from "MobileRTCV2Experiment" /* 11796 */;
-import CallTransferExperiment2 from "CallTransferExperiment" /* 11797 */;
-import CallTransferSession from "CallTransferSession" /* 11798 */;
+// Module 11805 (CallTransferDockedCall)
+import ApexExperiment from "ApexExperiment" /* 1455 */;
+import MobileRTCV2Experiment2 from "MobileRTCV2Experiment" /* 11806 */;
+import CallTransferExperiment2 from "CallTransferExperiment" /* 11807 */;
+import CallTransferSession from "CallTransferSession" /* 11808 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require;
 
-const f103047 = () => {
+const f103245 = () => {
   const CallTransferExperiment = CallTransferExperiment2.CallTransferExperiment;
   let tmp5 = null;
   const obj = { location: CallTransferDock };
   const tmp = channelId;
   const tmp4 = CallTransferDock;
   if (CallTransferExperiment.getConfig(obj, CallTransferExperiment2.NO_EXPOSURE).enabled) {
-    const MobileRTCV2Experiment = tmp2(11796).MobileRTCV2Experiment;
+    const MobileRTCV2Experiment = tmp2(11806).MobileRTCV2Experiment;
     let otherDeviceCall = null;
     const obj2 = { location: tmp4 };
     if (MobileRTCV2Experiment.getConfig(obj2, CallTransferExperiment2.NO_EXPOSURE).enabled) {
@@ -59,7 +59,7 @@ export function getDockedCall(channelId) {
   const obj = { location: CallTransferDock };
   const tmp3 = CallTransferDock;
   if (CallTransferExperiment.getConfig(obj, CallTransferExperiment2.NO_EXPOSURE).enabled) {
-    const MobileRTCV2Experiment = tmp(11796).MobileRTCV2Experiment;
+    const MobileRTCV2Experiment = tmp(11806).MobileRTCV2Experiment;
     let otherDeviceCall = null;
     const obj2 = { location: tmp3 };
     if (MobileRTCV2Experiment.getConfig(obj2, CallTransferExperiment2.NO_EXPOSURE).enabled) {
@@ -75,11 +75,11 @@ export function useDockedSessionId(channelId) {
   _require = channelId;
   items = [channelId];
   const obj = require("get initialized");
-  return obj.useStateFromStores(items, f103047, items);
+  return obj.useStateFromStores(items, f103245, items);
 }
 export function useIsHeldElsewhere(channelId) {
   _require = channelId;
   let obj = require("get initialized");
   items = [channelId];
-  return null != obj.useStateFromStores(items, f103047, items);
+  return null != obj.useStateFromStores(items, f103245, items);
 }

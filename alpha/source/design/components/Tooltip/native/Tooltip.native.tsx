@@ -1,21 +1,21 @@
-// Module ID: 8834
-// Function ID: 8835
+// Module ID: 8844
+// Function ID: 8845
 // Name: Tooltip
-// Dependencies: [32, 19, 17, 21, 5310, 575, 1660, 5822, 8835, 5842, 5831, 2]
+// Dependencies: [32, 19, 17, 21, 5315, 575, 1661, 5837, 8845, 5857, 5846, 2]
 // Exports: Tooltip
 
-// Module 8834 (Tooltip)
+// Module 8844 (Tooltip)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1660 from "module_1660" /* 1660 */;
-import useToken from "useToken" /* 5822 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import spring_spring from "spring/spring" /* 5842 */;
-import reactDefault from "react" /* 8835 */;
+import _mod1661 from "module_1661" /* 1661 */;
+import useToken from "useToken" /* 5837 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import spring_spring from "spring/spring" /* 5857 */;
+import reactDefault from "react" /* 8845 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size_mod from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -77,7 +77,7 @@ export function Tooltip(targetMeasurements) {
   targetMeasurements = targetMeasurements.targetMeasurements;
   let tmp = closure_9();
   let tmp3 = dependencyMap;
-  let obj = _mod1660;
+  let obj = _mod1661;
   const sharedValue = obj.useSharedValue(0);
   const obj2 = useToken;
   const token = obj2.useToken(nativeDefault.colors.CONTROL_PRIMARY_BACKGROUND_DEFAULT);
@@ -102,10 +102,10 @@ export function Tooltip(targetMeasurements) {
     tmp14 = "right" === position;
   }
   const items2 = [closure_10, , , , , , ];
-  const useAnimatedStyle = tmp2(1660).useAnimatedStyle;
-  _mod1660;
+  const useAnimatedStyle = tmp2(1661).useAnimatedStyle;
+  _mod1661;
   items2[1] = spring_spring.withSpring;
-  items2[2] = _mod1660.interpolateColor;
+  items2[2] = _mod1661.interpolateColor;
   items2[3] = sharedValue;
   items2[4] = token;
   items2[5] = token1;
@@ -131,10 +131,10 @@ export function Tooltip(targetMeasurements) {
   TooltipNativeTsx1.__initData = tmp17;
   const animatedStyle = useAnimatedStyle(TooltipNativeTsx1);
   const items4 = [closure_11, , , , , , , ];
-  const useAnimatedStyle2 = tmp2(1660).useAnimatedStyle;
-  _mod1660;
+  const useAnimatedStyle2 = tmp2(1661).useAnimatedStyle;
+  _mod1661;
   items4[1] = spring_spring.withSpring;
-  items4[2] = _mod1660.interpolateColor;
+  items4[2] = _mod1661.interpolateColor;
   items4[3] = sharedValue;
   items4[4] = token;
   items4[5] = token1;
@@ -214,7 +214,7 @@ export function Tooltip(targetMeasurements) {
     const obj6 = { left: -adjustmentX };
     items7[2] = obj6;
     items7[3] = animatedStyle2;
-    tmp38 = metroRequire(tmp5(1660).View, obj5);
+    tmp38 = metroRequire(tmp5(1661).View, obj5);
   } else {
     let str2 = "right";
     tmp38 = null;
@@ -225,13 +225,13 @@ export function Tooltip(targetMeasurements) {
       const obj8 = { top: -adjustmentY };
       items8[2] = obj8;
       items8[3] = animatedStyle2;
-      tmp38 = metroRequire(tmp5(1660).View, obj7);
+      tmp38 = metroRequire(tmp5(1661).View, obj7);
     }
   }
   items9 = [tmp38, , ];
   const obj9 = { style: items10, children: metroRequire(Text_Text.Text, obj10) };
   items10 = [tmp.textContainer, animatedStyle];
-  const View = tmp5(1660).View;
+  const View = tmp5(1661).View;
   obj10 = { style: tmp.text, variant: "body-xs/semibold", color: "text-overlay-light", children: label };
   items9[1] = metroRequire(View, obj9);
   if ("top" === position) {
@@ -241,7 +241,7 @@ export function Tooltip(targetMeasurements) {
     const obj12 = { left: -adjustmentX };
     items11[2] = obj12;
     items11[3] = animatedStyle2;
-    tmp41Result = tmp41(tmp5(1660).View, obj11);
+    tmp41Result = tmp41(tmp5(1661).View, obj11);
   } else {
     tmp41Result = null;
     if ("left" === position) {
@@ -251,7 +251,7 @@ export function Tooltip(targetMeasurements) {
       const obj14 = { top: -adjustmentY };
       items12[2] = obj14;
       items12[3] = animatedStyle2;
-      tmp41Result = tmp41(tmp5(1660).View, obj13);
+      tmp41Result = tmp41(tmp5(1661).View, obj13);
     }
   }
   items9[2] = tmp41Result;

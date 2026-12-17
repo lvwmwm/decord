@@ -1,9 +1,9 @@
-// Module ID: 9694
-// Function ID: 9695
+// Module ID: 9704
+// Function ID: 9705
 // Name: MobileWebHandoffUtils
 // Dependencies: [5, 1071, 1272, 1288, 2]
 
-// Module 9694 (MobileWebHandoffUtils)
+// Module 9704 (MobileWebHandoffUtils)
 import Constants from "Constants" /* 1071 */;
 import v1 from "v1" /* 1272 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
@@ -28,7 +28,7 @@ let obj = function _createHandoffToken() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

@@ -1,12 +1,12 @@
-// Module ID: 20377
-// Function ID: 20378
+// Module ID: 20406
+// Function ID: 20407
 // Name: CircleWithCutout
-// Dependencies: [19, 17, 21, 10037, 8181, 2]
+// Dependencies: [19, 17, 21, 10047, 8189, 2]
 
-// Module 20377 (CircleWithCutout)
+// Module 20406 (CircleWithCutout)
 import react_native from "react-native" /* 17 */;
-import inlineStyles from "inlineStyles" /* 8181 */;
-import CircleWithCutoutUtils from "CircleWithCutoutUtils" /* 10037 */;
+import inlineStyles from "inlineStyles" /* 8189 */;
+import CircleWithCutoutUtils from "CircleWithCutoutUtils" /* 10047 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size_mod from "module_2" /* 2 */;
@@ -73,16 +73,16 @@ const memoResult = react.memo(function CircleWithCutout(arg0) {
   items[0] = obj4;
   const obj5 = { children: React3(Mask, obj6) };
   const tmp11 = inlineStylesDefault;
-  const Defs = tmp4(8181).Defs;
+  const Defs = tmp4(8189).Defs;
   obj6 = { id: "mask", children: items1 };
-  Mask = tmp4(8181).Mask;
+  Mask = tmp4(8189).Mask;
   items1 = [_false(inlineStyles.Rect, { width: result2, height: result2, fill: "white" }), ];
   const obj7 = { cx: diff, cy: tmp8, r: cutoutRadius * num, fill: "black" };
   items1[1] = _false(inlineStyles.Circle, obj7);
   items2 = [_false(Defs, obj5), ];
   const obj8 = { cx: result, cy: result, r: result, fill, mask: str };
   str = undefined;
-  const Circle = tmp4(8181).Circle;
+  const Circle = tmp4(8189).Circle;
   const tmp10 = React3;
   const tmp12 = _false;
   if (enableCutout) {

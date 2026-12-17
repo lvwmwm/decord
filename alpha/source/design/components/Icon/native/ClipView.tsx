@@ -1,16 +1,16 @@
-// Module ID: 8918
-// Function ID: 8919
+// Module ID: 8928
+// Function ID: 8929
 // Name: ClipView
-// Dependencies: [19, 17, 21, 8919, 8921, 1660, 2]
+// Dependencies: [19, 17, 21, 8929, 8931, 1661, 2]
 // Exports: default
 
-// Module 8918 (ClipView)
-import CutoutBackgroundContext from "CutoutBackgroundContext" /* 8919 */;
-import ClipViewNativeComponentDefault from "ClipViewNativeComponent" /* 8921 */;
+// Module 8928 (ClipView)
+import CutoutBackgroundContext from "CutoutBackgroundContext" /* 8929 */;
+import ClipViewNativeComponentDefault from "ClipViewNativeComponent" /* 8931 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import module_1660 from "module_1660" /* 1660 */;
+import module_1661 from "module_1661" /* 1661 */;
 import size_mod from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -66,7 +66,7 @@ obj3 = {};
 const create = StyleSheet.create;
 let merged = Object.assign(StyleSheet.absoluteFillObject);
 let closure_10 = create(obj2);
-const ClipViewNativeComponent = module_1660.createAnimatedComponent(ClipViewNativeComponentDefault);
+const ClipViewNativeComponent = module_1661.createAnimatedComponent(ClipViewNativeComponentDefault);
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/Icon/native/ClipView.tsx");
 

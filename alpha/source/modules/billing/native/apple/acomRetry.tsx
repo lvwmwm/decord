@@ -1,12 +1,12 @@
-// Module ID: 10385
-// Function ID: 10386
+// Module ID: 10395
+// Function ID: 10396
 // Name: acomRetry
-// Dependencies: [5, 10381, 1482, 2]
+// Dependencies: [5, 10391, 1483, 2]
 // Exports: retryACOMRequest
 
-// Module 10385 (acomRetry)
-import networkAwareRetryDefault from "networkAwareRetry" /* 1482 */;
-import ErrorUtilsAll from "ErrorUtils" /* 10381 */;
+// Module 10395 (acomRetry)
+import networkAwareRetryDefault from "networkAwareRetry" /* 1483 */;
+import ErrorUtilsAll from "ErrorUtils" /* 10391 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -98,7 +98,7 @@ export function retryACOMRequest(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;

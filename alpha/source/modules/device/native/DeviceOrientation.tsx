@@ -1,20 +1,20 @@
-// Module ID: 9059
-// Function ID: 9060
+// Module ID: 9069
+// Function ID: 9070
 // Name: DeviceOrientation
-// Dependencies: [19, 17, 560, 1382, 1266, 5267, 9060, 2]
+// Dependencies: [19, 17, 560, 1382, 1266, 5272, 9070, 2]
 // Exports: getOrientation, getOrientationLock, handleOrientationChange, lockOrientation, restoreDefaultOrientation, setLandscapeEnabledGetter, synchronizeDefaultOrientation, unlockOrientation, useOrientation, useOrientationListener
 
-// Module 9059 (DeviceOrientation)
+// Module 9069 (DeviceOrientation)
 import react_native from "react-native" /* 17 */;
 import react_native2 from "react-native" /* 1266 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import DeviceUtils from "DeviceUtils" /* 5267 */;
+import DeviceUtils from "DeviceUtils" /* 5272 */;
 import react from "react" /* 19 */;
 import module_560 from "module_560" /* 560 */;
-import react_native3_mod from "react-native" /* 9060 */;
+import react_native3_mod from "react-native" /* 9070 */;
 import size from "module_2" /* 2 */;
 
-const f96987 = () => {
+const f97182 = () => {
   state.setState({ orientationLock: null });
 };
 function handleOrientationChange(initialOrientation) {
@@ -41,7 +41,7 @@ function handleOrientationChange(initialOrientation) {
           const obj11 = react_native;
           const result = obj11.unlockAllOrientations();
           const tmpResult13 = react_native2;
-          tmpResult13.batchUpdates(f96987);
+          tmpResult13.batchUpdates(f97182);
           c10 = false;
         }
       } else if ("PORTRAIT" === initialOrientation) {
@@ -61,7 +61,7 @@ function handleOrientationChange(initialOrientation) {
           const obj6 = react_native;
           const result1 = obj6.unlockAllOrientations();
           const tmpResult17 = react_native2;
-          tmpResult17.batchUpdates(f96987);
+          tmpResult17.batchUpdates(f97182);
           c10 = false;
         }
       }
@@ -159,7 +159,7 @@ function applyDefaultOrientation(flag) {
     const obj8 = react_native;
     const result = obj8.unlockAllOrientations();
     const tmp9Result4 = react_native2;
-    tmp9Result4.batchUpdates(f96987);
+    tmp9Result4.batchUpdates(f97182);
   } else {
     const obj = react_native;
     obj.ignoreAutoRotate(false);
@@ -225,7 +225,7 @@ let result = react_native3.addOrientationDegreesChangeListener(function handleOr
             const obj4 = react_native;
             const result = obj4.unlockAllOrientations();
             const tmp18Result4 = react_native2;
-            tmp18Result4.batchUpdates(f96987);
+            tmp18Result4.batchUpdates(f97182);
             c10 = false;
           }
         }
@@ -251,7 +251,7 @@ let result = react_native3.addOrientationDegreesChangeListener(function handleOr
       const obj10 = react_native;
       const result1 = obj10.unlockAllOrientations();
       const tmp20Result4 = react_native2;
-      tmp20Result4.batchUpdates(f96987);
+      tmp20Result4.batchUpdates(f97182);
       c10 = false;
     }
   }
@@ -315,7 +315,7 @@ export function unlockOrientation(unlockAfterRotatingToPreviousLock) {
   const obj5 = react_native;
   const result = obj5.unlockAllOrientations();
   const tmpResult4 = react_native2;
-  tmpResult4.batchUpdates(f96987);
+  tmpResult4.batchUpdates(f97182);
 }
 export function lockOrientation(PORTRAIT, flag) {
   c9 = false;
@@ -453,6 +453,6 @@ export function restoreDefaultOrientation() {
   const obj8 = react_native;
   const result = obj8.unlockAllOrientations();
   const tmpResult8 = react_native2;
-  tmpResult8.batchUpdates(f96987);
+  tmpResult8.batchUpdates(f97182);
   lockOrientationForiOS();
 }

@@ -1,21 +1,21 @@
-// Module ID: 19872
-// Function ID: 19873
+// Module ID: 19903
+// Function ID: 19904
 // Name: GroupDMRecipientLimitTitle
-// Dependencies: [19, 17, 1071, 21, 5310, 575, 1382, 12310, 5822, 1114, 5831, 8840, 13328, 2]
+// Dependencies: [19, 17, 1071, 21, 5315, 575, 1382, 12321, 5837, 1114, 5846, 8850, 13394, 2]
 // Exports: default
 
-// Module 19872 (GroupDMRecipientLimitTitle)
+// Module 19903 (GroupDMRecipientLimitTitle)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
-import useToken from "useToken" /* 5822 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import GroupDMNitroUpsellModel from "GroupDMNitroUpsellModel" /* 12310 */;
-import openGroupDMNitroCapInfoActionSheetDefault from "openGroupDMNitroCapInfoActionSheet" /* 13328 */;
+import useToken from "useToken" /* 5837 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import GroupDMNitroUpsellModel from "GroupDMNitroUpsellModel" /* 12321 */;
+import openGroupDMNitroCapInfoActionSheetDefault from "openGroupDMNitroCapInfoActionSheet" /* 13394 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import size from "module_2" /* 2 */;
 
@@ -80,7 +80,7 @@ export default function GroupDMRecipientLimitTitle(arg0) {
   const obj6 = { style: tmp.subtitleRow, children: items1 };
   const tmp14 = metroImportAll;
   if ("entitled" === groupDMNitroAudience && recipientLimit > MAX_GROUP_DM_PARTICIPANTS) {
-    const NitroWheelIcon = tmp2(8840).NitroWheelIcon;
+    const NitroWheelIcon = tmp2(8850).NitroWheelIcon;
     if (memberCount > MAX_GROUP_DM_PARTICIPANTS) {
       token2 = token1;
     }

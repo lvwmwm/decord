@@ -1,18 +1,18 @@
-// Module ID: 18751
-// Function ID: 18752
+// Module ID: 18791
+// Function ID: 18792
 // Name: DiscoverIntro
-// Dependencies: [19, 17, 21, 5310, 575, 5831, 1114, 2697, 2]
+// Dependencies: [19, 17, 21, 5315, 575, 5846, 1114, 2700, 2]
 // Exports: default
 
-// Module 18751 (DiscoverIntro)
+// Module 18791 (DiscoverIntro)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
-import _modDef2697 from "module_2697" /* 2697 */;
-import Text_Text from "Text/Text" /* 5831 */;
+import _modDef2700 from "module_2700" /* 2700 */;
+import Text_Text from "Text/Text" /* 5846 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -41,7 +41,7 @@ export default function DiscoverIntro() {
   const Heading = Text_Text.Heading;
   intl = intl3.intl;
   items = [React3(Heading, obj3), ];
-  const obj4 = { variant: "body-md/normal", color: "text-default", children: intl2.string(_modDef2697.mba5qu) };
+  const obj4 = { variant: "body-md/normal", color: "text-default", children: intl2.string(_modDef2700.mba5qu) };
   const Text = Text_Text.Text;
   intl2 = intl3.intl;
   items[1] = React3(Text, obj4);

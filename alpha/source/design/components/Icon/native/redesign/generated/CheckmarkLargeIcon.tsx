@@ -1,14 +1,14 @@
-// Module ID: 6950
-// Function ID: 6951
+// Module ID: 6965
+// Function ID: 6966
 // Name: CheckmarkLargeIcon
-// Dependencies: [19, 21, 575, 6026, 6951, 2]
+// Dependencies: [19, 21, 575, 6041, 6966, 2]
 // Exports: CheckmarkLargeIcon
 
-// Module 6950 (CheckmarkLargeIcon)
+// Module 6965 (CheckmarkLargeIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6026 */;
-import AssetRegistry from "AssetRegistry" /* 6951 */;
+import BaseIconImage2 from "BaseIconImage" /* 6041 */;
+import AssetRegistry from "AssetRegistry" /* 6966 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,14 +1,14 @@
-// Module ID: 11694
-// Function ID: 11695
+// Module ID: 11704
+// Function ID: 11705
 // Name: SavedMessagesActions
-// Dependencies: [5, 11691, 1071, 1288, 11687, 572, 2]
+// Dependencies: [5, 11701, 1071, 1288, 11697, 572, 2]
 // Exports: deleteSavedMessage, fetchAndUpdateSavedMessages, fetchBookmarks, upsertSavedMessage
 
-// Module 11694 (SavedMessagesActions)
+// Module 11704 (SavedMessagesActions)
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 11691 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 11701 */;
 import size from "module_2" /* 2 */;
 
 let bookmarksFetchState, c3, c4, c8, results;
@@ -28,7 +28,7 @@ let obj = function _upsertSavedMessage() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -110,7 +110,7 @@ obj = function _fetchSavedMessages() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c2;
@@ -169,7 +169,7 @@ obj = function _fetchSavedMessages() {
             return obj10;
           } else {
             c4 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } else if (arg0 === 1) {
           c4 = 3;
@@ -302,13 +302,13 @@ obj = function _fetchBookmarks() {
       obj = closure_132_0(closure_132_2[4]);
       dispatch(obj17);
     }
-    await "IconComponent";
+    await "JSON";
     let obj5 = closure_0;
     if (closure_0 === undefined) {
       obj5 = {};
     }
     flag = obj5.loadMore ?? false;
-    return "format";
+    return "formatToPlainString";
   });
   return obj(...arguments);
 };

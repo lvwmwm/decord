@@ -1,23 +1,23 @@
-// Module ID: 19203
-// Function ID: 19204
+// Module ID: 19241
+// Function ID: 19242
 // Name: AnimatedPressableOpacity
-// Dependencies: [19, 17, 21, 1660, 5857, 6766, 2]
+// Dependencies: [19, 17, 21, 1661, 5872, 6781, 2]
 // Exports: default
 
-// Module 19203 (AnimatedPressableOpacity)
+// Module 19241 (AnimatedPressableOpacity)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import timing_timing from "timing/timing" /* 5857 */;
-import timingPresets from "timingPresets" /* 6766 */;
+import timing_timing from "timing/timing" /* 5872 */;
+import timingPresets from "timingPresets" /* 6781 */;
 import react from "react" /* 19 */;
-import module_1660 from "module_1660" /* 1660 */;
+import module_1661 from "module_1661" /* 1661 */;
 import size from "module_2" /* 2 */;
 
 let set;
 
 const Pressable = react_native.Pressable;
 const jsx = Fragment.jsx;
-let closure_4 = module_1660.createAnimatedComponent(Pressable);
+let closure_4 = module_1661.createAnimatedComponent(Pressable);
 let closure_5 = { code: "(function AnimatedPressableOpacityTsx1(){let[pressed,PRESSED_OPACITY]=this.__closure;return{opacity:1-pressed.get()*(1-PRESSED_OPACITY)};})" };
 let result = size.fileFinishedImporting("modules/conjure/shared/native/AnimatedPressableOpacity.tsx");
 

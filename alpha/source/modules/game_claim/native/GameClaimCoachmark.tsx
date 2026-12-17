@@ -1,23 +1,23 @@
-// Module ID: 18592
-// Function ID: 18593
+// Module ID: 18631
+// Function ID: 18632
 // Name: GameClaimCoachmark
-// Dependencies: [5, 19, 17, 1071, 5159, 21, 575, 18593, 5869, 5850, 5310, 18594, 15104, 1114, 6929, 6936, 7011, 5831, 5845, 12637, 9691, 9695, 2]
+// Dependencies: [5, 19, 17, 1071, 5164, 21, 575, 18632, 5884, 5865, 5315, 18633, 15145, 1114, 6944, 6951, 7026, 5846, 5860, 12703, 9701, 9705, 2]
 // Exports: getScaledGameClaimNoticeHeight
 
-// Module 18592 (GameClaimCoachmark)
+// Module 18631 (GameClaimCoachmark)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5159 */;
-import ButtonConstants from "ButtonConstants" /* 5850 */;
-import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5869 */;
-import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15104 */;
-import GameClaimCardStack from "GameClaimCardStack" /* 18593 */;
-import UnclaimedGamesActionCreators from "UnclaimedGamesActionCreators" /* 18594 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5164 */;
+import ButtonConstants from "ButtonConstants" /* 5865 */;
+import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5884 */;
+import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15145 */;
+import GameClaimCardStack from "GameClaimCardStack" /* 18632 */;
+import UnclaimedGamesActionCreators from "UnclaimedGamesActionCreators" /* 18633 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -34,13 +34,13 @@ let size;
 let tmp2;
 let tmp5;
 const intl5 = tmp2(1114);
-const Text_Text = tmp2(5831);
-const components_Button_Button = tmp2(5845);
-const Card_Card = tmp2(6929);
-const Pressables = tmp2(6936);
-const XSmallIcon = tmp2(7011);
-const LinkExternalSmallIcon = tmp2(12637);
-const GameClaimCardStackDefault = tmp5(18593);
+const Text_Text = tmp2(5846);
+const components_Button_Button = tmp2(5860);
+const Card_Card = tmp2(6944);
+const Pressables = tmp2(6951);
+const XSmallIcon = tmp2(7026);
+const LinkExternalSmallIcon = tmp2(12703);
+const GameClaimCardStackDefault = tmp5(18632);
 const View = react_native.View;
 ({ GuildFeatures: hasOwnProperty, RelativeMarketingURLs: metroRequire } = Constants);
 const ContentDismissActionType = DismissibleContentConstants.ContentDismissActionType;
@@ -135,7 +135,7 @@ const memoResult = react.memo(function GameClaimCoachmark(arg0) {
               const obj3 = { value, done: true };
               return obj3;
             } else {
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             }
           } else {
             try {
@@ -165,7 +165,7 @@ const memoResult = react.memo(function GameClaimCoachmark(arg0) {
                 return obj;
               } else {
                 c0 = 3;
-                return { value: "IconComponent", done: "IconComponent" };
+                return { value: "JSON", done: null };
               }
             } catch (tmp11) {
               c0 = 3;

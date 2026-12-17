@@ -1,11 +1,11 @@
-// Module ID: 6681
-// Function ID: 6682
+// Module ID: 6696
+// Function ID: 6697
 // Name: IosJpegliExperiment
-// Dependencies: [1454, 2]
+// Dependencies: [1455, 2]
 // Exports: getIosJpegliConfig
 
-// Module 6681 (IosJpegliExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 6696 (IosJpegliExperiment)
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 let obj = { name: "2025-11-enhanced-jpeg-encoding-on-ios", kind: "user", defaultConfig: { useJpegliEncoder: false }, variations: { 0: { useJpegliEncoder: false }, 1: { useJpegliEncoder: true } } };

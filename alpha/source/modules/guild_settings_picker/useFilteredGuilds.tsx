@@ -1,14 +1,14 @@
-// Module ID: 15460
-// Function ID: 15461
+// Module ID: 15497
+// Function ID: 15498
 // Name: useFilteredGuilds
-// Dependencies: [19, 5174, 6167, 1390, 504, 38, 2]
+// Dependencies: [19, 5179, 6182, 1391, 504, 38, 2]
 // Exports: default
 
-// Module 15460 (useFilteredGuilds)
+// Module 15497 (useFilteredGuilds)
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5174 */;
-import SortedGuildStore from "SortedGuildStore" /* 6167 */;
-import UserStore from "UserStore" /* 1390 */;
+import GuildStore from "GuildStore" /* 5179 */;
+import SortedGuildStore from "SortedGuildStore" /* 6182 */;
+import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_settings_picker/useFilteredGuilds.tsx");

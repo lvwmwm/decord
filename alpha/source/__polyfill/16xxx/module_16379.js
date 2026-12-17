@@ -1,18 +1,10 @@
 // Module ID: 16379
 // Function ID: 16380
-// Dependencies: [16380]
+// Dependencies: [16380, 16381]
 
 // Module 16379
-import prop_mod from "module_16380" /* 16380 */;
+const require = globalThis.__r;
 
-let prop = prop_mod;
-if (prop) {
-  const _Symbol = Symbol;
-  prop = !Symbol.sham;
-}
-if (prop) {
-  const _Symbol2 = Symbol;
-  prop = typeof Symbol.iterator === "symbol";
-}
 
-export default prop;
+export const shouldPolyfill = require("module_16380").shouldPolyfill;
+export const supportedValuesOf = require("supportedValuesOf").supportedValuesOf;

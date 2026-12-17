@@ -1,20 +1,20 @@
-// Module ID: 14772
-// Function ID: 14773
+// Module ID: 14811
+// Function ID: 14812
 // Name: GuildEventsNoContent
-// Dependencies: [19, 17, 5242, 1071, 1082, 21, 5310, 575, 5915, 504, 5831, 1114, 9330, 2]
+// Dependencies: [19, 17, 5247, 1071, 1082, 21, 5315, 575, 5931, 504, 5846, 1114, 9340, 2]
 // Exports: default
 
-// Module 14772 (GuildEventsNoContent)
+// Module 14811 (GuildEventsNoContent)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants2 from "Constants" /* 1071 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9330 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9340 */;
 import react from "react" /* 19 */;
-import PermissionStore from "PermissionStore" /* 5242 */;
+import PermissionStore from "PermissionStore" /* 5247 */;
 import Constants from "Constants" /* 1082 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
-import TextStyles from "TextStyles" /* 5915 */;
+import createStyles_mod from "createStyles" /* 5315 */;
+import TextStyles from "TextStyles" /* 5931 */;
 import size from "module_2" /* 2 */;
 
 let Fonts;
@@ -52,11 +52,11 @@ export default function GuildEventsNoContent(guild) {
   let stateFromStores = obj.useStateFromStores(items, () => PermissionStore.can(metroRequire.MANAGE_ROLES, guild), items1);
   const obj2 = { style: tmp.container, children: items2 };
   const obj3 = { style: tmp.title, accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: intl.string(guild(1114).t["WgZ+3D"]) };
-  const Text = guild(5831).Text;
+  const Text = guild(5846).Text;
   intl = guild(1114).intl;
   items2 = [closure_7(Text, obj3), , ];
   const obj4 = { style: tmp.subtitle, variant: "body-sm/normal", color: "text-default", children: intl2.string(guild(1114).t["v/S/PG"]) };
-  const Text2 = guild(5831).Text;
+  const Text2 = guild(5846).Text;
   intl2 = guild(1114).intl;
   items2[1] = closure_7(Text2, obj4);
   const tmp5 = closure_8;
@@ -64,7 +64,7 @@ export default function GuildEventsNoContent(guild) {
   const tmp7 = closure_7;
   if (stateFromStores) {
     const obj5 = { style: tmp.subtitle, variant: "body-sm/normal", color: "text-default", children: intl3.format(guild(1114).t["K+DH2o"], obj6) };
-    const Text3 = tmp2(5831).Text;
+    const Text3 = tmp2(5846).Text;
     intl3 = tmp2(1114).intl;
     obj6 = {
       onClick() {

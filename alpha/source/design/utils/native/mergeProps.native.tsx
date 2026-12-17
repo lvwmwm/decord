@@ -1,10 +1,10 @@
-// Module ID: 5472
-// Function ID: 5473
+// Module ID: 5478
+// Function ID: 5479
 // Name: mergeProps
 // Dependencies: [2]
 // Exports: mergeProps, mergeRefs
 
-// Module 5472 (mergeProps)
+// Module 5478 (mergeProps)
 import size from "module_2" /* 2 */;
 
 function chainCallbacks() {

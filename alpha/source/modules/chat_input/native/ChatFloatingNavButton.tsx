@@ -1,19 +1,19 @@
-// Module ID: 13397
-// Function ID: 13398
+// Module ID: 13463
+// Function ID: 13464
 // Name: ChatFloatingNavButton
-// Dependencies: [19, 17, 21, 5310, 575, 1660, 5822, 5842, 5848, 6027, 2]
+// Dependencies: [19, 17, 21, 5315, 575, 1661, 5837, 5857, 5863, 6042, 2]
 // Exports: default
 
-// Module 13397 (ChatFloatingNavButton)
+// Module 13463 (ChatFloatingNavButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1660 from "module_1660" /* 1660 */;
-import useToken from "useToken" /* 5822 */;
-import spring_spring from "spring/spring" /* 5842 */;
-import springPresets from "springPresets" /* 5848 */;
+import _mod1661 from "module_1661" /* 1661 */;
+import useToken from "useToken" /* 5837 */;
+import spring_spring from "spring/spring" /* 5857 */;
+import springPresets from "springPresets" /* 5863 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size_mod from "module_2" /* 2 */;
 
 let size;
@@ -43,7 +43,7 @@ export default function ChatFloatingNavButton(arg0) {
   let tmp9;
   ({ accessibilityLabel, icon, onPress } = arg0);
   const tmp = closure_6();
-  let obj = _mod1660;
+  let obj = _mod1661;
   const sharedValue = obj.useSharedValue(0);
   const obj2 = useToken;
   const token = obj2.useToken(nativeDefault.colors.MOBILE_FLOATINGBAR_BACKGROUND);
@@ -52,10 +52,10 @@ export default function ChatFloatingNavButton(arg0) {
   const obj4 = useToken;
   const token2 = obj4.useToken(nativeDefault.colors.CHAT_INPUT_ICON_DEFAULT_TINT);
   let items = [closure_7, , , , , , ];
-  const useAnimatedStyle = _mod1660.useAnimatedStyle;
-  _mod1660;
+  const useAnimatedStyle = _mod1661.useAnimatedStyle;
+  _mod1661;
   items[1] = spring_spring.withSpring;
-  items[2] = _mod1660.interpolateColor;
+  items[2] = _mod1661.interpolateColor;
   items[3] = sharedValue;
   items[4] = token;
   items[5] = token1;
@@ -86,7 +86,7 @@ export default function ChatFloatingNavButton(arg0) {
     const result = sharedValue.set(1);
   }, items2);
   const items4 = [tmp.pill, animatedStyle];
-  const View = tmp4(1660).View;
+  const View = tmp4(1661).View;
   const items5 = [tmp.icon, { tintColor: token2 }];
   return <Pressable accessibilityRole="button" accessibilityLabel={accessibilityLabel} onPress={onPress} onPressIn={callback} onPressOut={react.useCallback(() => {
     const result = sharedValue.set(0);

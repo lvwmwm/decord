@@ -1,21 +1,21 @@
-// Module ID: 16041
-// Function ID: 16042
+// Module ID: 16081
+// Function ID: 16082
 // Name: UserProfileGameFriendsCard
-// Dependencies: [19, 21, 5310, 7743, 1114, 13751, 7788, 5831, 2]
+// Dependencies: [19, 21, 5315, 7758, 1114, 13817, 7803, 5846, 2]
 // Exports: default
 
-// Module 16041 (UserProfileGameFriendsCard)
+// Module 16081 (UserProfileGameFriendsCard)
 import Fragment from "Fragment" /* 21 */;
-import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7743 */;
-import ApplicationIconAndNameDefault from "ApplicationIconAndName" /* 13751 */;
+import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7758 */;
+import ApplicationIconAndNameDefault from "ApplicationIconAndName" /* 13817 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, importDefault;
 
 let tmp2;
-const UserProfileCardDefault = tmp2(7788);
+const UserProfileCardDefault = tmp2(7803);
 let jsx = Fragment.jsx;
 let closure_4 = createStyles.createStyles({ card: { flexDirection: "column" } });
 const result = size.fileFinishedImporting("modules/user_profile/native/UserProfileGameFriendsCard.tsx");

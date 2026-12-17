@@ -1,17 +1,17 @@
-// Module ID: 14804
-// Function ID: 14805
+// Module ID: 14843
+// Function ID: 14844
 // Name: ProvisionalAccountNoCallAllowed
-// Dependencies: [19, 1071, 21, 5310, 5757, 7044, 1114, 2196, 5757, 2]
+// Dependencies: [19, 1071, 21, 5315, 5772, 7059, 1114, 2197, 5772, 2]
 // Exports: default
 
-// Module 14804 (ProvisionalAccountNoCallAllowed)
+// Module 14843 (ProvisionalAccountNoCallAllowed)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1114 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2196 */;
-import AlertModal2 from "AlertModal" /* 5757 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2197 */;
+import AlertModal2 from "AlertModal" /* 5772 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 const HelpdeskArticles = Constants.HelpdeskArticles;

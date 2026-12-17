@@ -1,16 +1,16 @@
-// Module ID: 13671
-// Function ID: 13672
+// Module ID: 13737
+// Function ID: 13738
 // Name: useGuildPowerupExpiringNotificationsConfig
-// Dependencies: [13672, 13673, 1114, 3509, 8520, 2921, 2]
+// Dependencies: [13738, 13739, 1114, 3512, 8530, 2924, 2]
 // Exports: default
 
-// Module 13671 (useGuildPowerupExpiringNotificationsConfig)
+// Module 13737 (useGuildPowerupExpiringNotificationsConfig)
 import intl4 from "intl" /* 1114 */;
-import _modDef2921 from "module_2921" /* 2921 */;
-import _modDef3509 from "module_3509" /* 3509 */;
-import Powerups from "Powerups" /* 8520 */;
-import useGetExpiringGuildPowerupsDefault from "useGetExpiringGuildPowerups" /* 13672 */;
-import useGameServerGetExpiringEntitlementsDefault from "useGameServerGetExpiringEntitlements" /* 13673 */;
+import _modDef2924 from "module_2924" /* 2924 */;
+import _modDef3512 from "module_3512" /* 3512 */;
+import Powerups from "Powerups" /* 8530 */;
+import useGetExpiringGuildPowerupsDefault from "useGetExpiringGuildPowerups" /* 13738 */;
+import useGameServerGetExpiringEntitlementsDefault from "useGameServerGetExpiringEntitlements" /* 13739 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/powerups/hooks/useGuildPowerupExpiringNotificationsConfig.tsx");
@@ -23,7 +23,7 @@ export default function useGuildPowerupExpiringNotificationsConfig(arg0) {
     let stringResult;
     if (arr2.length > 0) {
       const intl = intl4.intl;
-      stringResult = intl.string(tmp2(3509)["B3OfL/"]);
+      stringResult = intl.string(tmp2(3512)["B3OfL/"]);
     }
     const items = [];
     const arraySpreadResult = HermesBuiltin.arraySpread(items, arr.map((title) => title.title), 0);
@@ -38,12 +38,12 @@ export default function useGuildPowerupExpiringNotificationsConfig(arg0) {
     if (arr.some((skuId) => skuId.skuId === Powerups.VANITY_URL_POWERUP_SKU_ID)) {
       const push = items3.push;
       const intl2 = intl4.intl;
-      push(intl2.string(_modDef2921.Sfr0Jw));
+      push(intl2.string(_modDef2924.Sfr0Jw));
     }
     if (arr2.length > 0) {
       const push2 = items3.push;
       const intl3 = intl4.intl;
-      push2(intl3.string(_modDef3509.wiungr));
+      push2(intl3.string(_modDef3512.wiungr));
     }
     return { shouldShow: arr.length > 0 || arr2.length > 0, expiringPowerups: arr, expiringPowerupNames: items, warnings: items3 };
   } else {

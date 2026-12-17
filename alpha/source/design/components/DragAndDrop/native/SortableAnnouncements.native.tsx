@@ -1,14 +1,14 @@
-// Module ID: 15127
-// Function ID: 15128
+// Module ID: 15168
+// Function ID: 15169
 // Name: SortableAnnouncements
-// Dependencies: [551, 5317, 1114, 2266, 2]
+// Dependencies: [551, 5322, 1114, 2267, 2]
 // Exports: announceDrop, announceMove, announceMoved, announcePickUp
 
-// Module 15127 (SortableAnnouncements)
+// Module 15168 (SortableAnnouncements)
 import debounceDefault from "debounce" /* 551 */;
 import intl3 from "intl" /* 1114 */;
-import _modDef2266 from "module_2266" /* 2266 */;
-import shared from "shared" /* 5317 */;
+import _modDef2267 from "module_2267" /* 2267 */;
+import shared from "shared" /* 5322 */;
 import size from "module_2" /* 2 */;
 
 let closure_3 = debounceDefault((intl) => {
@@ -24,7 +24,7 @@ export function announcePickUp(itemName) {
     const announce = AccessibilityAnnouncer.announce;
     const intl = intl3.intl;
     const obj = { itemName };
-    announce(intl.formatToPlainString(_modDef2266["nZJq+A"], obj));
+    announce(intl.formatToPlainString(_modDef2267["nZJq+A"], obj));
   }
 }
 export function announceMove(itemName, arg1) {
@@ -34,11 +34,11 @@ export function announceMove(itemName, arg1) {
     if ("before" === arg1) {
       const intl = intl3.intl;
       const obj = { itemName };
-      formatToPlainStringResult = intl.formatToPlainString(_modDef2266.bZpyGN, obj);
+      formatToPlainStringResult = intl.formatToPlainString(_modDef2267.bZpyGN, obj);
     } else if ("after" === arg1) {
       const intl2 = intl3.intl;
       const obj2 = { itemName };
-      formatToPlainStringResult = intl2.formatToPlainString(_modDef2266.YZ6nme, obj2);
+      formatToPlainStringResult = intl2.formatToPlainString(_modDef2267.YZ6nme, obj2);
     }
     if (null != formatToPlainStringResult) {
       closure_3(formatToPlainStringResult);
@@ -52,11 +52,11 @@ export function announceMoved(accessibilityLabel, before) {
     if ("before" === before) {
       const intl = intl3.intl;
       const obj = { itemName: accessibilityLabel };
-      formatToPlainStringResult = intl.formatToPlainString(_modDef2266.bZpyGN, obj);
+      formatToPlainStringResult = intl.formatToPlainString(_modDef2267.bZpyGN, obj);
     } else if ("after" === before) {
       const intl2 = intl3.intl;
       const obj2 = { itemName: accessibilityLabel };
-      formatToPlainStringResult = intl2.formatToPlainString(_modDef2266.YZ6nme, obj2);
+      formatToPlainStringResult = intl2.formatToPlainString(_modDef2267.YZ6nme, obj2);
     }
     if (null != formatToPlainStringResult) {
       const AccessibilityAnnouncer = shared.AccessibilityAnnouncer;
@@ -69,5 +69,5 @@ export function announceDrop() {
   const AccessibilityAnnouncer = shared.AccessibilityAnnouncer;
   const announce = AccessibilityAnnouncer.announce;
   const intl = intl3.intl;
-  announce(intl.string(_modDef2266.HfIHG1));
+  announce(intl.string(_modDef2267.HfIHG1));
 }

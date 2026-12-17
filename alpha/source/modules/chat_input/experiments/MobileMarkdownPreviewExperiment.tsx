@@ -1,18 +1,18 @@
-// Module ID: 13380
-// Function ID: 13381
+// Module ID: 13446
+// Function ID: 13447
 // Name: MobileMarkdownPreviewExperiment
-// Dependencies: [1454, 2]
-// Exports: useIsMobileMarkdownPreviewEnabled
+// Dependencies: [1455, 2]
+// Exports: useMobileMarkdownPreviewConfig
 
-// Module 13380 (MobileMarkdownPreviewExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 13446 (MobileMarkdownPreviewExperiment)
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
-let obj = { name: "2026-12-mobile-markdown-preview", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } };
+let obj = { name: "2026-12-mobile-markdown-preview", kind: "user", defaultConfig: { stylingEnabled: false, emojiPreviewEnabled: false }, variations: { 0: { stylingEnabled: false, emojiPreviewEnabled: false }, 1: { stylingEnabled: true, emojiPreviewEnabled: true }, 2: { stylingEnabled: true, emojiPreviewEnabled: false } } };
 let closure_0 = ApexExperiment.createApexExperiment(obj);
 const result = size.fileFinishedImporting("modules/chat_input/experiments/MobileMarkdownPreviewExperiment.tsx");
 
-export function useIsMobileMarkdownPreviewEnabled(ChatInputNativeComponent) {
+export function useMobileMarkdownPreviewConfig(ChatInputNativeComponent) {
   const obj = { location: ChatInputNativeComponent };
-  return closure_0.useConfig(obj).enabled;
+  return closure_0.useConfig(obj);
 }

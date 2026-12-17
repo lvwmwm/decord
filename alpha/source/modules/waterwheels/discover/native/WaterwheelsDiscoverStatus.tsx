@@ -1,17 +1,17 @@
-// Module ID: 18752
-// Function ID: 18753
+// Module ID: 18792
+// Function ID: 18793
 // Name: WaterwheelsDiscoverStatus
-// Dependencies: [19, 17, 21, 5310, 575, 1382, 5319, 1114, 2697, 18753, 5831, 5845, 2]
+// Dependencies: [19, 17, 21, 5315, 575, 1382, 5324, 1114, 2700, 18793, 5846, 5860, 2]
 // Exports: WaterwheelsDiscoverRefreshError, default
 
-// Module 18752 (WaterwheelsDiscoverStatus)
+// Module 18792 (WaterwheelsDiscoverStatus)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import _modDef2697 from "module_2697" /* 2697 */;
+import _modDef2700 from "module_2700" /* 2700 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -100,23 +100,23 @@ export default function WaterwheelsDiscoverStatus(status) {
     const current = obj.isIOS() && visibilityInitialized && ref.current;
     if (current) {
       if ("loading" === status) {
-        const AccessibilityAnnouncer3 = tmp(5319).AccessibilityAnnouncer;
+        const AccessibilityAnnouncer3 = tmp(5324).AccessibilityAnnouncer;
         const announce3 = AccessibilityAnnouncer3.announce;
         const intl4 = tmp(1114).intl;
-        announce3(intl4.string(_modDef2697["71GnER"]), "polite");
+        announce3(intl4.string(_modDef2700["71GnER"]), "polite");
       } else if ("error" === tmp4) {
-        const AccessibilityAnnouncer2 = tmp(5319).AccessibilityAnnouncer;
+        const AccessibilityAnnouncer2 = tmp(5324).AccessibilityAnnouncer;
         const announce2 = AccessibilityAnnouncer2.announce;
         const intl2 = tmp(1114).intl;
-        const items = [intl2.string(_modDef2697.vtx6nV), ];
+        const items = [intl2.string(_modDef2700.vtx6nV), ];
         const intl3 = tmp(1114).intl;
-        items[1] = intl3.string(_modDef2697["9KIqrW"]);
+        items[1] = intl3.string(_modDef2700["9KIqrW"]);
         announce2(items.join(", "), "polite");
       } else {
-        const AccessibilityAnnouncer = tmp(5319).AccessibilityAnnouncer;
+        const AccessibilityAnnouncer = tmp(5324).AccessibilityAnnouncer;
         const announce = AccessibilityAnnouncer.announce;
         const intl = tmp(1114).intl;
-        announce(intl.string(_modDef2697["9KIqrW"]), "polite");
+        announce(intl.string(_modDef2700["9KIqrW"]), "polite");
       }
     }
   }, items3);
@@ -207,19 +207,19 @@ export function WaterwheelsDiscoverRefreshError(visible) {
     const obj = PlatformUtils;
     const current = obj.isIOS() && visibilityInitialized && ref.current;
     if (current) {
-      const AccessibilityAnnouncer = tmp(5319).AccessibilityAnnouncer;
+      const AccessibilityAnnouncer = tmp(5324).AccessibilityAnnouncer;
       const announce = AccessibilityAnnouncer.announce;
       const intl = tmp(1114).intl;
-      announce(intl.string(_modDef2697["4O8kV0"]), "polite");
+      announce(intl.string(_modDef2700["4O8kV0"]), "polite");
     }
   }, items3);
   let obj = { style: tmp.banner, accessibilityLiveRegion: "polite", children: items4 };
-  const obj2 = { variant: "body-sm/medium", color: "text-subtle", style: tmp.bannerText, children: intl.string(visibilityInitialized(2697)["4O8kV0"]) };
-  const Text = visible(5831).Text;
+  const obj2 = { variant: "body-sm/medium", color: "text-subtle", style: tmp.bannerText, children: intl.string(visibilityInitialized(2700)["4O8kV0"]) };
+  const Text = visible(5846).Text;
   intl = visible(1114).intl;
   items4 = [closure_5(Text, obj2), ];
   const obj3 = { size: "sm", variant: "secondary", text: intl2.string(visible(1114).t["7NqTJn"]), onPress: onRetry, disabled: syncExternalStore };
-  const Button = visible(5845).Button;
+  const Button = visible(5860).Button;
   intl2 = visible(1114).intl;
   items4[1] = closure_5(Button, obj3);
   return closure_6(View, obj);

@@ -1,18 +1,18 @@
-// Module ID: 20638
-// Function ID: 20639
+// Module ID: 20667
+// Function ID: 20668
 // Name: ConnectGuardianModal
-// Dependencies: [19, 17, 1071, 8420, 21, 5310, 575, 1635, 20639, 1259, 6772, 5831, 1114, 2889, 17056, 5845, 2]
+// Dependencies: [19, 17, 1071, 8430, 21, 5315, 575, 1636, 20668, 1259, 6787, 5846, 1114, 2892, 17092, 5860, 2]
 // Exports: default
 
-// Module 20638 (ConnectGuardianModal)
+// Module 20667 (ConnectGuardianModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8420 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8430 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -60,8 +60,8 @@ export default function ConnectGuardianModal(route) {
   let connectGuardianGate;
   const onComplete = route.route.params.onComplete;
   const tmp = closure_9();
-  const bottom = connectGuardianGate(1635)().bottom;
-  let obj = onComplete(20639);
+  const bottom = connectGuardianGate(1636)().bottom;
+  let obj = onComplete(20668);
   connectGuardianGate = obj.useConnectGuardianGate();
   dependencyMap = react.useRef(false);
   const items = [connectGuardianGate.state, onComplete];
@@ -78,30 +78,30 @@ export default function ConnectGuardianModal(route) {
     }
   }, items);
   if ("gate" !== connectGuardianGate.state) {
-    let obj2 = { style: items1, children: closure_7(tmp4(6772).ActivityIndicator, {}) };
+    let obj2 = { style: items1, children: closure_7(tmp4(6787).ActivityIndicator, {}) };
     items1 = [, ];
     ({ container: arr2[0], centered: arr2[1] } = tmp);
     tmp9 = closure_7(View, obj2);
   } else {
     const obj3 = { style: tmp.container, children: items3 };
     const obj4 = { style: tmp.header, children: items2 };
-    const obj5 = { style: tmp.title, variant: "heading-xl/semibold", color: "text-default", children: intl.string(connectGuardianGate(2889).ITlV6p) };
-    const Text = tmp4(5831).Text;
+    const obj5 = { style: tmp.title, variant: "heading-xl/semibold", color: "text-default", children: intl.string(connectGuardianGate(2892).ITlV6p) };
+    const Text = tmp4(5846).Text;
     intl = tmp4(1114).intl;
     items2 = [closure_7(Text, obj5), ];
-    const obj6 = { style: tmp.description, variant: "body-sm/medium", color: "text-muted", children: intl2.format(connectGuardianGate(2889).F4GT2S, { link: "https://support.discord.com/hc/articles/14155060633623" }) };
-    const Text2 = tmp4(5831).Text;
+    const obj6 = { style: tmp.description, variant: "body-sm/medium", color: "text-muted", children: intl2.format(connectGuardianGate(2892).F4GT2S, { link: "https://support.discord.com/hc/articles/14155060633623" }) };
+    const Text2 = tmp4(5846).Text;
     intl2 = tmp4(1114).intl;
     items2[1] = closure_7(Text2, obj6);
     items3 = [closure_8(View, obj4), , , ];
     const obj7 = { style: tmp.cardSection, children: items4 };
-    const obj8 = { style: tmp.scanPrompt, variant: "body-md/semibold", color: "text-default", children: intl3.string(connectGuardianGate(2889).Mi60fm) };
-    const Text3 = tmp4(5831).Text;
+    const obj8 = { style: tmp.scanPrompt, variant: "body-md/semibold", color: "text-default", children: intl3.string(connectGuardianGate(2892).Mi60fm) };
+    const Text3 = tmp4(5846).Text;
     intl3 = tmp4(1114).intl;
     items4 = [closure_7(Text3, obj8), ];
     const obj10 = { shareActions: "compact", linkCode: null, expiresAt: null, onRefresh: null };
     ({ linkCode: obj9.linkCode, expiresAt: obj9.expiresAt, refresh: obj9.onRefresh } = connectGuardianGate);
-    items4[1] = closure_7(onComplete(17056).ConnectGuardianCard, obj10);
+    items4[1] = closure_7(onComplete(17092).ConnectGuardianCard, obj10);
     items3[1] = closure_8(View, obj7);
     const obj11 = { style: tmp.grow };
     items3[2] = closure_7(View, obj11);
@@ -121,7 +121,7 @@ export default function ConnectGuardianModal(route) {
           return tmpResult;
         }
     };
-    Button = tmp4(5845).Button;
+    Button = tmp4(5860).Button;
     intl4 = tmp4(1114).intl;
     items3[3] = closure_7(View, obj12);
     tmp9 = closure_8(View, obj3);

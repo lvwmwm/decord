@@ -1,12 +1,12 @@
-// Module ID: 15832
-// Function ID: 15833
+// Module ID: 15870
+// Function ID: 15871
 // Name: TwitchApplicationRecord
-// Dependencies: [2149, 1114, 7548, 2]
+// Dependencies: [2150, 1114, 7563, 2]
 
-// Module 15832 (TwitchApplicationRecord)
+// Module 15870 (TwitchApplicationRecord)
 import intl2 from "intl" /* 1114 */;
-import PlatformsDefault from "Platforms" /* 7548 */;
-import ApplicationRecord from "ApplicationRecord" /* 2149 */;
+import PlatformsDefault from "Platforms" /* 7563 */;
+import ApplicationRecord from "ApplicationRecord" /* 2150 */;
 import size from "module_2" /* 2 */;
 
 let c3 = "twitch:";

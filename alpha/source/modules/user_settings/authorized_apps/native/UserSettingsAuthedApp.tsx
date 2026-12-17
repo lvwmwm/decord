@@ -1,38 +1,38 @@
-// Module ID: 17126
-// Function ID: 17127
+// Module ID: 17162
+// Function ID: 17163
 // Name: UserSettingsAuthedApp
-// Dependencies: [19, 17, 5161, 7679, 5162, 5252, 6170, 2197, 1071, 10764, 11842, 21, 5310, 575, 6044, 5831, 1507, 1508, 1114, 7745, 9996, 7977, 504, 13718, 1417, 5753, 13716, 5740, 11843, 2126, 1267, 8092, 8087, 7431, 7435, 8052, 5482, 7691, 7686, 11, 13177, 13281, 7018, 7782, 2366, 6927, 2]
+// Dependencies: [19, 17, 5166, 7694, 5167, 5257, 6185, 2198, 1071, 10774, 11852, 21, 5315, 575, 6059, 5846, 1508, 1509, 1114, 7760, 10006, 7993, 504, 13784, 1418, 5768, 13782, 5755, 11853, 2127, 1267, 8108, 8103, 7446, 7450, 8068, 5488, 7706, 7701, 11, 13243, 13347, 7033, 7797, 2367, 6942, 2]
 // Exports: default, handleDeleteApp
 
-// Module 17126 (UserSettingsAuthedApp)
+// Module 17162 (UserSettingsAuthedApp)
 import nativeDefault from "native" /* 575 */;
 import intl14 from "intl" /* 1114 */;
-import Link from "Link" /* 1508 */;
-import RootNavigationRef from "RootNavigationRef" /* 5482 */;
-import useAlertStore from "useAlertStore" /* 5753 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import CircleInformationIcon2 from "CircleInformationIcon" /* 6044 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7431 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7435 */;
-import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7686 */;
-import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7691 */;
-import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /* 7745 */;
-import MaskedLinkUtils from "MaskedLinkUtils" /* 8052 */;
-import leaveEmbeddedActivity2 from "leaveEmbeddedActivity" /* 9996 */;
-import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10764 */;
-import RestrictionConfirmationConstants from "RestrictionConfirmationConstants" /* 11842 */;
-import UserSettingsAuthedAppDeleteWarningModalDefault from "UserSettingsAuthedAppDeleteWarningModal" /* 13716 */;
+import Link from "Link" /* 1509 */;
+import RootNavigationRef from "RootNavigationRef" /* 5488 */;
+import useAlertStore from "useAlertStore" /* 5768 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import CircleInformationIcon2 from "CircleInformationIcon" /* 6059 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7446 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7450 */;
+import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7701 */;
+import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7706 */;
+import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /* 7760 */;
+import MaskedLinkUtils from "MaskedLinkUtils" /* 8068 */;
+import leaveEmbeddedActivity2 from "leaveEmbeddedActivity" /* 10006 */;
+import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10774 */;
+import RestrictionConfirmationConstants from "RestrictionConfirmationConstants" /* 11852 */;
+import UserSettingsAuthedAppDeleteWarningModalDefault from "UserSettingsAuthedAppDeleteWarningModal" /* 13782 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5161 */;
-import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7679 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import RelationshipStore from "RelationshipStore" /* 5252 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6170 */;
-import LocaleStore from "LocaleStore" /* 2197 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5166 */;
+import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7694 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import RelationshipStore from "RelationshipStore" /* 5257 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6185 */;
+import LocaleStore from "LocaleStore" /* 2198 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size_mod from "module_2" /* 2 */;
 
 let navigation;
@@ -61,7 +61,7 @@ function AuthorizedAppTwoWay(application) {
   let obj3;
   navigation = undefined;
   application = application.application;
-  const obj = navigation(1507);
+  const obj = navigation(1508);
   navigation = obj.useNavigation();
   const items = [navigation];
   const obj2 = { text: intl.format(navigation(1114).t.jUhnwb, obj3) };

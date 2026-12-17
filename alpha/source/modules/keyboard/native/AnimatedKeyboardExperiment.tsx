@@ -1,12 +1,12 @@
-// Module ID: 11789
-// Function ID: 11790
+// Module ID: 11799
+// Function ID: 11800
 // Name: AnimatedKeyboardExperiment
-// Dependencies: [1454, 1382, 2]
+// Dependencies: [1455, 1382, 2]
 // Exports: isAnimatedAndroidKeyboard
 
-// Module 11789 (AnimatedKeyboardExperiment)
+// Module 11799 (AnimatedKeyboardExperiment)
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

@@ -1,21 +1,21 @@
-// Module ID: 21193
-// Function ID: 21194
+// Module ID: 21237
+// Function ID: 21238
 // Name: QuestFetchManager
-// Dependencies: [5, 9781, 1088, 7690, 9806, 1245, 9817, 21194, 2]
+// Dependencies: [5, 9791, 1088, 7705, 9816, 1245, 9827, 21238, 2]
 
-// Module 21193 (QuestFetchManager)
+// Module 21237 (QuestFetchManager)
 import DurationsDefault from "Durations" /* 1088 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
-import QuestsEligibility from "QuestsEligibility" /* 9806 */;
+import QuestsEligibility from "QuestsEligibility" /* 9816 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import QuestStore from "QuestStore" /* 9781 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
+import QuestStore from "QuestStore" /* 9791 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7705 */;
 import size from "module_2" /* 2 */;
 
 let c0;
 
 let tmp;
-const QuestActionCreators = tmp(9817);
+const QuestActionCreators = tmp(9827);
 const DAY = DurationsDefault.Millis.DAY;
 const HOUR = DurationsDefault.Millis.HOUR;
 const MINUTE = DurationsDefault.Millis.MINUTE;
@@ -57,7 +57,7 @@ class QuestFetchManager extends AutomaticLifecycleManager {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -76,7 +76,7 @@ class QuestFetchManager extends AutomaticLifecycleManager {
                 obj._fetch("post_connect_recurring");
               }
               c0 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp6) {
             c0 = 3;

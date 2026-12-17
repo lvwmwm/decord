@@ -1,15 +1,15 @@
-// Module ID: 14879
-// Function ID: 14880
+// Module ID: 14918
+// Function ID: 14919
 // Name: MediaModalOverlayAltText
-// Dependencies: [19, 21, 5310, 575, 1635, 5138, 6936, 12010, 5831, 1114, 2]
+// Dependencies: [19, 21, 5315, 575, 1636, 5143, 6951, 12021, 5846, 1114, 2]
 
-// Module 14879 (MediaModalOverlayAltText)
+// Module 14918 (MediaModalOverlayAltText)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;
-import openMediaModalOverlayAltTextSheetDefault from "openMediaModalOverlayAltTextSheet" /* 12010 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
+import openMediaModalOverlayAltTextSheetDefault from "openMediaModalOverlayAltTextSheet" /* 12021 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -26,14 +26,14 @@ const memoResult = react.memo(function MediaModalOverlayAltTextButton(descriptio
   if (str == null) {
     str = "";
   }
-  const ViewImageDescriptions = str(5138).ViewImageDescriptions;
+  const ViewImageDescriptions = str(5143).ViewImageDescriptions;
   let tmp4 = null;
   if (ViewImageDescriptions.useSetting()) {
     tmp4 = null;
     if (0 !== str.length) {
-      const PressableOpacity = tmp3(6936).PressableOpacity;
+      const PressableOpacity = tmp3(6951).PressableOpacity;
       ({ variant: "body-xs/semibold", color: "text-overlay-light", children: intl.string(str(1114).t.Q5VqrN) });
-      const Text = tmp3(5831).Text;
+      const Text = tmp3(5846).Text;
       intl = tmp3(1114).intl;
       tmp4 = <PressableOpacity style={tmp2.container} onPress={function onPress() {
         const tmp = openMediaModalOverlayAltTextSheetDefault;

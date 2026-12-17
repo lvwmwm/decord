@@ -1,13 +1,13 @@
-// Module ID: 1403
-// Function ID: 1404
+// Module ID: 1404
+// Function ID: 1405
 // Name: user
-// Dependencies: [32, 1199, 1229, 1404, 1228, 2]
+// Dependencies: [32, 1199, 1229, 1405, 1228, 2]
 
-// Module 1403 (user)
+// Module 1404 (user)
 import _mod1199 from "module_1199" /* 1199 */;
 import timestamp from "timestamp" /* 1228 */;
 import wrappers from "wrappers" /* 1229 */;
-import safety_state from "safety_state" /* 1404 */;
+import safety_state from "safety_state" /* 1405 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
@@ -1190,7 +1190,7 @@ class TypingIndicatorEmoji$Type extends MessageType8 {
     return tmp2;
   }
   create(partialSettings) {
-    obj = { emoji: { oneofKind: "fileBytes" }, animated: false };
+    obj = { emoji: { oneofKind: "isArray" }, animated: false };
     const _Object = Object;
     obj2 = { enumerable: false, value: this };
     _Object.defineProperty(obj, _mod1199.MESSAGE_TYPE, obj2);
@@ -2071,7 +2071,7 @@ class Badge$Type extends MessageType16 {
     return tmp2;
   }
   create(partialSettings) {
-    obj = { badge: { oneofKind: "fileBytes" } };
+    obj = { badge: { oneofKind: "isArray" } };
     const _Object = Object;
     obj2 = { enumerable: false, value: this };
     _Object.defineProperty(obj, _mod1199.MESSAGE_TYPE, obj2);
@@ -4091,7 +4091,7 @@ class PerkConfig$Type extends MessageType30 {
     return tmp2;
   }
   create(partialSettings) {
-    obj = { source: [], kind: { oneofKind: "fileBytes" } };
+    obj = { source: [], kind: { oneofKind: "isArray" } };
     const _Object = Object;
     obj2 = { enumerable: false, value: this };
     _Object.defineProperty(obj, _mod1199.MESSAGE_TYPE, obj2);
@@ -4905,7 +4905,7 @@ const items331 = new items33("discord_protos.users.v1.Perks", items34, tmp6, tmp
 const MessageType37 = _mod1199.MessageType;
 class UserCountryData$Type extends MessageType37 {
   constructor() {
-    const items = [{ no: 1, name: "calculated_country", kind: "scalar", T: 9 }, { no: 2, name: "last_calculated_at", kind: "message", T: T53 }, , , ];
+    const items = [{ no: 1, name: "calculated_country", kind: "scalar", T: 9 }, { no: 2, name: "last_calculated_at", kind: "message", T: T53 }, , , , , , ];
     obj = { no: 3, name: "country_override", kind: "message", T };
     class T {
       constructor() {
@@ -4915,11 +4915,14 @@ class UserCountryData$Type extends MessageType37 {
     items[2] = obj;
     items[3] = { no: 4, name: "override_set_at", kind: "message", T: T54 };
     items[4] = { no: 5, name: "country_scores", kind: "map", K: 9, V: { kind: "scalar", T: 2 } };
+    items[5] = { no: 6, name: "calculated_subdivision", kind: "scalar", T: 9 };
+    items[6] = { no: 7, name: "subdivision_override", kind: "scalar", T: 9 };
+    items[7] = { no: 8, name: "subdivision_scores", kind: "map", K: 9, V: { kind: "scalar", T: 2 } };
     const tmp2 = new tmp("discord_protos.users.v1.UserCountryData", items, T);
     return tmp2;
   }
   create(partialSettings) {
-    obj = { calculatedCountry: "", countryScores: {} };
+    obj = { calculatedCountry: "", countryScores: {}, calculatedSubdivision: "", subdivisionOverride: "", subdivisionScores: {} };
     const _Object = Object;
     obj2 = { enumerable: false, value: this };
     _Object.defineProperty(obj, _mod1199.MESSAGE_TYPE, obj2);
@@ -4955,6 +4958,12 @@ class UserCountryData$Type extends MessageType37 {
           obj.overrideSetAt = Timestamp.internalBinaryRead(pos, pos.uint32(), readUnknownField, obj.overrideSetAt);
         } else if (5 === tmp5) {
           let binaryReadMap5Result = self.binaryReadMap5(obj.countryScores, pos, readUnknownField);
+        } else if (6 === tmp5) {
+          obj.calculatedSubdivision = pos.string();
+        } else if (7 === tmp5) {
+          obj.subdivisionOverride = pos.string();
+        } else if (8 === tmp5) {
+          let binaryReadMap8Result = self.binaryReadMap8(obj.subdivisionScores, pos, readUnknownField);
         } else {
           let onRead = readUnknownField.readUnknownField;
           if ("throw" === onRead) {
@@ -5022,6 +5031,46 @@ class UserCountryData$Type extends MessageType37 {
     }
     countryScores[str] = num;
   }
+  binaryReadMap8(subdivisionScores, pos) {
+    let tmp2;
+    let tmp3;
+    let tmp6;
+    const sum = pos.pos + pos.uint32();
+    let num;
+    let str;
+    if (pos.pos < sum) {
+      while (true) {
+        let floatResult;
+        let tmp5 = _slicedToArray(pos.tag(), 2);
+        [tmp6, r10019] = tmp5;
+        let stringResult = tmp3;
+        if (1 === tmp6) {
+          stringResult = pos.string();
+          floatResult = tmp2;
+        } else if (2 !== tmp6) {
+          break;
+        } else {
+          floatResult = pos.float();
+        }
+        tmp2 = floatResult;
+        tmp3 = stringResult;
+        num = floatResult;
+        str = stringResult;
+      }
+      const _globalThis = globalThis;
+      const self = this;
+      const self2 = this;
+      const error = new Error("unknown map entry field for field discord_protos.users.v1.UserCountryData.subdivision_scores");
+      throw error;
+    }
+    if (str == null) {
+      str = "";
+    }
+    if (num == null) {
+      num = 0;
+    }
+    subdivisionScores[str] = num;
+  }
   internalBinaryWrite(calculatedCountry, tag, writeUnknownFields) {
     if ("" !== calculatedCountry.calculatedCountry) {
       const tagResult = tag.tag(1, _mod1199.WireType.LengthDelimited);
@@ -5064,6 +5113,27 @@ class UserCountryData$Type extends MessageType37 {
       let joined3 = floatResult.join();
       continue;
     }
+    if ("" !== calculatedCountry.calculatedSubdivision) {
+      const tagResult7 = tag.tag(6, _mod1199.WireType.LengthDelimited);
+      tagResult7.string(calculatedCountry.calculatedSubdivision);
+    }
+    if ("" !== calculatedCountry.subdivisionOverride) {
+      const tagResult8 = tag.tag(7, _mod1199.WireType.LengthDelimited);
+      tagResult8.string(calculatedCountry.subdivisionOverride);
+    }
+    const keys1 = Object.keys(calculatedCountry.subdivisionScores);
+    const iter2 = keys1[Symbol.iterator]();
+    const nextResult1 = iter2.next();
+    while (iter2 !== undefined) {
+      let tagResult9 = tag.tag(8, _mod1199.WireType.LengthDelimited);
+      let forkResult1 = tagResult9.fork();
+      let tagResult10 = forkResult1.tag(1, _mod1199.WireType.LengthDelimited);
+      let stringResult4 = tagResult10.string(nextResult1);
+      let tagResult11 = stringResult4.tag(2, _mod1199.WireType.Bit32);
+      let floatResult1 = tagResult11.float(calculatedCountry.subdivisionScores[nextResult1]);
+      let joined4 = floatResult1.join();
+      continue;
+    }
     let onWrite = writeUnknownFields.writeUnknownFields;
     if (false !== onWrite) {
       if (1 == onWrite) {
@@ -5088,10 +5158,13 @@ const items35 = [
     }
   },
   { no: 4, name: "override_set_at", kind: "message", T: T54 },
+  { no: 5, name: "country_scores", kind: "map", K: 9, V: { kind: "scalar", T: 2 } },
+  { no: 6, name: "calculated_subdivision", kind: "scalar", T: 9 },
+  { no: 7, name: "subdivision_override", kind: "scalar", T: 9 },
 
 ];
-const obj41 = { no: 5, name: "country_scores", kind: "map", K: 9, V: { kind: "scalar", T: 2 } };
-items35[4] = obj41;
+const obj41 = { no: 8, name: "subdivision_scores", kind: "map", K: 9, V: { kind: "scalar", T: 2 } };
+items35[7] = obj41;
 const items332 = new items33("discord_protos.users.v1.UserCountryData", items35, tmp6, tmp5, "create", "internalBinaryRead", tmp4, "internalBinaryWrite", UserCountryData$Type, undefined, require, dependencyMap, DayOfWeek, obj2, obj3, obj4, obj5, obj6, obj7, obj8, obj9, obj10, obj11, obj12, obj13, obj14, obj15, obj16, obj17, obj18, obj19, obj20, obj21, tmp8, this, items39, this, items40, mediumUserType, mediumUserType1, mediumUserType2, mediumUserType3, mediumUserType4, mediumUserType5, mediumUserType6, mediumUserType7, mediumUserType8, mediumUserType9, mediumUserType10, mediumUserType11, mediumUserType12, mediumUserType13, mediumUserType14, userDataType, tmp27, tmp28, tmp29, items201, items202, items203, this, items231, guildShardingConfigType, guildShardingConfigType1, guildShardingConfigType2, guildShardingConfigType3, guildShardingConfigType4, guildShardingConfigType5, guildShardingConfigType6, guildShardingConfigType7, guildShardingConfigType8, items331, items33, items35, this, tmp, exports, obj41, undefined, 4, 3, 2, 1, 0, 16, 15, 14, 13);
 const MessageType38 = _mod1199.MessageType;
 class VadColors$Type extends MessageType38 {

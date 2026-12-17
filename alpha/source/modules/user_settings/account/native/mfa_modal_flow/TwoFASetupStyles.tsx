@@ -1,13 +1,13 @@
-// Module ID: 16918
-// Function ID: 16919
+// Module ID: 16954
+// Function ID: 16955
 // Name: TwoFASetupStyles
-// Dependencies: [1071, 5310, 5915, 575, 2]
+// Dependencies: [1071, 5315, 5931, 575, 2]
 
-// Module 16918 (TwoFASetupStyles)
+// Module 16954 (TwoFASetupStyles)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles_mod from "createStyles" /* 5310 */;
-import TextStyles from "TextStyles" /* 5915 */;
+import createStyles_mod from "createStyles" /* 5315 */;
+import TextStyles from "TextStyles" /* 5931 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

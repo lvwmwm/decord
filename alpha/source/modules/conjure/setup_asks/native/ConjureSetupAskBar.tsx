@@ -1,16 +1,16 @@
-// Module ID: 19617
-// Function ID: 19618
+// Module ID: 19648
+// Function ID: 19649
 // Name: ConjureSetupAskBar
-// Dependencies: [19, 17, 21, 5310, 575, 19484, 19297, 5831, 1114, 4451, 5845, 8178, 7011, 2]
+// Dependencies: [19, 17, 21, 5315, 575, 19515, 19332, 5846, 1114, 4454, 5860, 8186, 7026, 2]
 // Exports: default
 
-// Module 19617 (ConjureSetupAskBar)
+// Module 19648 (ConjureSetupAskBar)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import openConjureSetupAskFormDefault from "openConjureSetupAskForm" /* 19484 */;
+import openConjureSetupAskFormDefault from "openConjureSetupAskForm" /* 19515 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -43,23 +43,23 @@ export default function ConjureSetupAskBar(projectId) {
   const callback = react.useCallback(() => openConjureSetupAskFormDefault(projectId, ask.form), items);
   const obj = { style: tmp.bar, children: items2 };
   const obj2 = { style: tmp.label, children: items1 };
-  const obj3 = { variant: "body-sm/semibold", color: "text-default", children: intl.string(ask(4451).DLw3tf) };
-  const tmp3 = ask(19297);
-  const Text = projectId(5831).Text;
+  const obj3 = { variant: "body-sm/semibold", color: "text-default", children: intl.string(ask(4454).DLw3tf) };
+  const tmp3 = ask(19332);
+  const Text = projectId(5846).Text;
   intl = projectId(1114).intl;
   items1 = [closure_5(Text, obj3), ];
-  const obj4 = { variant: "body-sm/normal", color: "text-muted", children: intl2.formatToPlainString(ask(4451).GCBZ4y, obj5) };
-  const Text2 = projectId(5831).Text;
+  const obj4 = { variant: "body-sm/normal", color: "text-muted", children: intl2.formatToPlainString(ask(4454).GCBZ4y, obj5) };
+  const Text2 = projectId(5846).Text;
   intl2 = projectId(1114).intl;
   obj5 = { count: ask.needed };
   items1[1] = closure_5(Text2, obj4);
   items2 = [closure_6(View, obj2), , ];
-  const obj6 = { variant: "primary", size: "sm", text: intl3.string(ask(4451).OCzOAI), onPress: callback };
-  const Button = projectId(5845).Button;
+  const obj6 = { variant: "primary", size: "sm", text: intl3.string(ask(4454).OCzOAI), onPress: callback };
+  const Button = projectId(5860).Button;
   intl3 = projectId(1114).intl;
   items2[1] = closure_5(Button, obj6);
-  const obj7 = { variant: "tertiary", size: "sm", icon: closure_5(projectId(7011).XSmallIcon, { size: "sm" }), onPress: onDismiss, accessibilityLabel: intl4.string(ask(4451)["920tul"]) };
-  const IconButton = projectId(8178).IconButton;
+  const obj7 = { variant: "tertiary", size: "sm", icon: closure_5(projectId(7026).XSmallIcon, { size: "sm" }), onPress: onDismiss, accessibilityLabel: intl4.string(ask(4454)["920tul"]) };
+  const IconButton = projectId(8186).IconButton;
   intl4 = projectId(1114).intl;
   items2[2] = closure_5(IconButton, obj7);
   return closure_6(tmp3, obj);

@@ -1,16 +1,16 @@
-// Module ID: 10129
-// Function ID: 10130
+// Module ID: 10139
+// Function ID: 10140
 // Name: ScheduledMessageCardActionButtons
-// Dependencies: [17, 21, 1114, 6038, 10122, 10130, 6049, 7050, 10131, 8178, 7986, 2]
+// Dependencies: [17, 21, 1114, 6053, 10132, 10140, 6064, 7065, 10141, 8186, 8002, 2]
 // Exports: default, useScheduledMessageCardMenuItems
 
-// Module 10129 (ScheduledMessageCardActionButtons)
+// Module 10139 (ScheduledMessageCardActionButtons)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl5 from "intl" /* 1114 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7986 */;
-import IconButton2 from "IconButton" /* 8178 */;
-import ScheduledMessagesUtils from "ScheduledMessagesUtils" /* 10122 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8002 */;
+import IconButton2 from "IconButton" /* 8186 */;
+import ScheduledMessagesUtils from "ScheduledMessagesUtils" /* 10132 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -24,7 +24,7 @@ export default function ScheduledMessageCardActionButtons(isPendingRemoval) {
   isPendingRemoval = isPendingRemoval.isPendingRemoval;
   const menuItems = isPendingRemoval.menuItems;
   let merged = Object.assign(Object.assign(isPendingRemoval, Object.assign({ menuItems: 0, isPendingRemoval: 0 })));
-  return <View>{jsx(isPendingRemoval(10131).ContextMenu, {
+  return <View>{jsx(isPendingRemoval(10141).ContextMenu, {
     items: menuItems,
     keyboardShouldPersistTaps: "handled",
     triggerOnTap: true,

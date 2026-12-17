@@ -1,12 +1,12 @@
-// Module ID: 18120
-// Function ID: 18121
+// Module ID: 18156
+// Function ID: 18157
 // Name: DesignSystemsModalSetting
-// Dependencies: [8561, 1071, 11962, 18121, 2]
+// Dependencies: [8571, 1071, 11972, 18157, 2]
 
-// Module 18120 (DesignSystemsModalSetting)
+// Module 18156 (DesignSystemsModalSetting)
 import Constants from "Constants" /* 1071 */;
-import SettingsConstants from "SettingsConstants" /* 8561 */;
-import SettingBuilders from "SettingBuilders" /* 11962 */;
+import SettingsConstants from "SettingsConstants" /* 8571 */;
+import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

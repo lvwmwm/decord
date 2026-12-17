@@ -1,31 +1,31 @@
-// Module ID: 10866
-// Function ID: 10867
+// Module ID: 10877
+// Function ID: 10878
 // Name: ImageButton
-// Dependencies: [19, 17, 21, 5310, 5850, 575, 5851, 1660, 5842, 5848, 6027, 5853, 6932, 5831, 2]
+// Dependencies: [19, 17, 21, 5315, 5865, 575, 5866, 1661, 5857, 5863, 6042, 5868, 6947, 5846, 2]
 // Exports: ImageButton
 
-// Module 10866 (ImageButton)
+// Module 10877 (ImageButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1660 from "module_1660" /* 1660 */;
-import spring_spring from "spring/spring" /* 5842 */;
-import springPresets from "springPresets" /* 5848 */;
-import ButtonConstants from "ButtonConstants" /* 5850 */;
-import ButtonHooks from "ButtonHooks" /* 5851 */;
-import FastImageDefault from "FastImage" /* 6027 */;
+import _mod1661 from "module_1661" /* 1661 */;
+import spring_spring from "spring/spring" /* 5857 */;
+import springPresets from "springPresets" /* 5863 */;
+import ButtonConstants from "ButtonConstants" /* 5865 */;
+import ButtonHooks from "ButtonHooks" /* 5866 */;
+import FastImageDefault from "FastImage" /* 6042 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
-const _modDef1660 = _mod1660;
+const _modDef1661 = _mod1661;
 
 let hasOwnProperty;
 let metroRequire;
 let tmp2;
-const Text_Text = tmp2(5831);
-const Button_BaseButton = tmp2(5853);
-const BaseIconButton3 = tmp2(6932);
+const Text_Text = tmp2(5846);
+const Button_BaseButton = tmp2(5868);
+const BaseIconButton3 = tmp2(6947);
 const View = react_native.View;
 ({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);
 let closure_7 = createStyles.createStyles((arg0, arg1, arg2) => {
@@ -33,9 +33,9 @@ let closure_7 = createStyles.createStyles((arg0, arg1, arg2) => {
   let rect;
   let MEDIUM_BUTTON_PADDING = ButtonConstants.LARGE_BUTTON_PADDING;
   if ("sm" === arg0) {
-    MEDIUM_BUTTON_PADDING = tmp(5850).SMALL_BUTTON_PADDING;
+    MEDIUM_BUTTON_PADDING = tmp(5865).SMALL_BUTTON_PADDING;
   } else if ("md" === arg0) {
-    MEDIUM_BUTTON_PADDING = tmp(5850).MEDIUM_BUTTON_PADDING;
+    MEDIUM_BUTTON_PADDING = tmp(5865).MEDIUM_BUTTON_PADDING;
   }
   const sum = arg1 + 2 * MEDIUM_BUTTON_PADDING;
   const tmpResult = ButtonConstants;
@@ -79,7 +79,7 @@ export function ImageButton(size) {
   const tmp2 = require;
   let obj = ButtonHooks;
   const tmp4 = closure_7(str, obj.useIconSizeStyles(str, true, maxFontSizeMultiplier).width, grow);
-  const obj2 = _mod1660;
+  const obj2 = _mod1661;
   const sharedValue = obj2.useSharedValue(0);
   const items = [sharedValue, onPressIn];
   const callback = react.useCallback((arg0) => {
@@ -96,8 +96,8 @@ export function ImageButton(size) {
     }
   }, items1);
   const items2 = [closure_8, , , ];
-  const useAnimatedStyle = _mod1660.useAnimatedStyle;
-  _mod1660;
+  const useAnimatedStyle = _mod1661.useAnimatedStyle;
+  _mod1661;
   items2[1] = spring_spring.withSpring;
   items2[2] = sharedValue;
   items2[3] = springPresets.ON_PRESS_SPRING;
@@ -127,7 +127,7 @@ export function ImageButton(size) {
   items4[0] = hasOwnProperty(FastImageDefault, obj4);
   const obj5 = { style: items5 };
   items5 = [tmp4.imageDim, animatedStyle];
-  items4[1] = hasOwnProperty(_modDef1660.View, obj5);
+  items4[1] = hasOwnProperty(_modDef1661.View, obj5);
   const tmp16 = metroRequire(View, obj3);
   const tmp14 = metroRequire;
   if (null != label) {

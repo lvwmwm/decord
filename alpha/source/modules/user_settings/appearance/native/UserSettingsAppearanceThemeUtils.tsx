@@ -1,21 +1,21 @@
-// Module ID: 17426
-// Function ID: 17427
+// Module ID: 17462
+// Function ID: 17463
 // Name: UserSettingsAppearanceThemeUtils
-// Dependencies: [1241, 1194, 1197, 1071, 1392, 1244, 1198, 17427, 13103, 5699, 1242, 5369, 17428, 1259, 2]
+// Dependencies: [1241, 1194, 1197, 1071, 1393, 1244, 1198, 17463, 13168, 5714, 1242, 5374, 17464, 1259, 2]
 // Exports: disableSameAsDeviceTheme, enableSameAsDeviceTheme, getSyncedModeThemeIndex, getUserThemeIndex, handleSaveSyncedModeTheme, handleSaveTheme, trackClientThemeUpdated
 
-// Module 17426 (UserSettingsAppearanceThemeUtils)
+// Module 17462 (UserSettingsAppearanceThemeUtils)
 import Constants from "Constants" /* 1071 */;
 import ThemeConstants from "ThemeConstants" /* 1197 */;
 import ClientThemesUtils from "ClientThemesUtils" /* 1242 */;
 import ClientThemesTypes from "ClientThemesTypes" /* 1244 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import PremiumConstants from "PremiumConstants" /* 1392 */;
-import ThemeActionCreators from "ThemeActionCreators" /* 5369 */;
-import UserSettingsActionCreators from "UserSettingsActionCreators" /* 5699 */;
-import CustomThemeMobileActionCreators from "CustomThemeMobileActionCreators" /* 13103 */;
-import ClientThemesBackgroundActionCreators from "ClientThemesBackgroundActionCreators" /* 17427 */;
-import SameAsDeviceThemeUtils from "SameAsDeviceThemeUtils" /* 17428 */;
+import PremiumConstants from "PremiumConstants" /* 1393 */;
+import ThemeActionCreators from "ThemeActionCreators" /* 5374 */;
+import UserSettingsActionCreators from "UserSettingsActionCreators" /* 5714 */;
+import CustomThemeMobileActionCreators from "CustomThemeMobileActionCreators" /* 13168 */;
+import ClientThemesBackgroundActionCreators from "ClientThemesBackgroundActionCreators" /* 17463 */;
+import SameAsDeviceThemeUtils from "SameAsDeviceThemeUtils" /* 17464 */;
 import CustomThemeMobileStore from "CustomThemeMobileStore" /* 1241 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 import size from "module_2" /* 2 */;

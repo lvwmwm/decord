@@ -1,18 +1,18 @@
-// Module ID: 8641
-// Function ID: 8642
+// Module ID: 8651
+// Function ID: 8652
 // Name: PollResultSystemMessage
-// Dependencies: [1393, 8547, 8549, 8642, 1114, 1417, 5256, 8643, 8684, 8551, 2]
+// Dependencies: [1394, 8557, 8559, 8652, 1114, 1418, 5261, 8653, 8694, 8561, 2]
 // Exports: createPollResultSystemMessage
 
-// Module 8641 (PollResultSystemMessage)
-import EmojiConstants from "EmojiConstants" /* 1393 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5256 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8547 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8549 */;
-import PollTextUtils from "PollTextUtils" /* 8642 */;
-import MarkupParsers from "MarkupParsers" /* 8643 */;
-import parsePollResultSystemMessageEmbedDefault from "parsePollResultSystemMessageEmbed" /* 8684 */;
+// Module 8651 (PollResultSystemMessage)
+import EmojiConstants from "EmojiConstants" /* 1394 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5261 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8557 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8559 */;
+import PollTextUtils from "PollTextUtils" /* 8652 */;
+import MarkupParsers from "MarkupParsers" /* 8653 */;
+import parsePollResultSystemMessageEmbedDefault from "parsePollResultSystemMessageEmbed" /* 8694 */;
 import size from "module_2" /* 2 */;
 
 const EMOJI_URL_BASE_SIZE = EmojiConstants.EMOJI_URL_BASE_SIZE;
@@ -35,7 +35,7 @@ export function createPollResultSystemMessage(message) {
     tmp5 = null;
     if (null != message.message.messageReference) {
       const obj = { content: formatToParts3Result };
-      const merged = Object.assign(tmp2(8551)(message));
+      const merged = Object.assign(tmp2(8561)(message));
       message = message.message;
       const roleStyle = message.roleStyle;
       const obj2 = useAuthorWithProcessedColor;

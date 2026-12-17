@@ -1,17 +1,17 @@
-// Module ID: 18209
-// Function ID: 18210
+// Module ID: 18244
+// Function ID: 18245
 // Name: useFilterState
-// Dependencies: [5, 19, 1073, 1076, 1077, 560, 5901, 1341, 18210, 17268, 2]
+// Dependencies: [5, 19, 1073, 1076, 1077, 560, 5917, 1341, 18245, 17304, 2]
 // Exports: useFilterStateSubscription
 
-// Module 18209 (useFilterState)
+// Module 18244 (useFilterState)
 import CollectibleSearchSortType from "CollectibleSearchSortType" /* 1076 */;
 import CollectibleSearchSortDirection from "CollectibleSearchSortDirection" /* 1077 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import module_560 from "module_560" /* 560 */;
-import combine from "combine" /* 5901 */;
+import combine from "combine" /* 5917 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -86,8 +86,8 @@ let obj5 = create(combine.subscribeWithSelector((arg0, arg1) => {
       }
       return tmp2;
     },
-    onToggleItemType(arg0) {
-      closure_0 = arg0;
+    onToggleItemType(itemType) {
+      closure_0 = itemType;
       closure_0((itemTypeFilters) => {
         set = new Set(itemTypeFilters.itemTypeFilters);
         if (set.has(closure_0)) {
@@ -227,8 +227,8 @@ let obj5 = create(combine.subscribeWithSelector((arg0, arg1) => {
         return obj;
       });
     },
-    onSetSort(sort) {
-      const obj = { sort, queryPageOffset: 0, userHasSelectedSort: true };
+    onSetSort(found) {
+      const obj = { sort: found, queryPageOffset: 0, userHasSelectedSort: true };
       closure_0(obj);
     },
     onSetResponse(arg0) {
@@ -410,7 +410,7 @@ export function useFilterStateSubscription(arg0) {
             obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } else {
           let c5;
@@ -499,7 +499,7 @@ export function useFilterStateSubscription(arg0) {
               c5 = 0;
               tmp37(false);
               c7 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp37) {
             if (0 === c5) {
@@ -547,7 +547,7 @@ export function useFilterStateSubscription(arg0) {
               obj3 = { value, done: true };
               return obj3;
             } else {
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             }
           } else {
             let c5;
@@ -636,7 +636,7 @@ export function useFilterStateSubscription(arg0) {
                 c5 = 0;
                 tmp37(false);
                 c7 = 3;
-                return { value: "IconComponent", done: "IconComponent" };
+                return { value: "JSON", done: null };
               }
             } catch (tmp37) {
               if (0 === c5) {

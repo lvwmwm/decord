@@ -1,18 +1,18 @@
-// Module ID: 16615
-// Function ID: 16616
+// Module ID: 16651
+// Function ID: 16652
 // Name: SoundboardManager
-// Dependencies: [5, 2138, 5214, 5514, 3, 16616, 11941, 16617, 16618, 11029, 2]
+// Dependencies: [5, 2139, 5219, 5520, 3, 16652, 11951, 16653, 16654, 11039, 2]
 
-// Module 16615 (SoundboardManager)
+// Module 16651 (SoundboardManager)
 import LoggerDefault from "Logger" /* 3 */;
-import SoundUtils from "SoundUtils" /* 11029 */;
-import SoundboardActionCreators from "SoundboardActionCreators" /* 11941 */;
-import getVolumeForSoundDefault from "getVolumeForSound" /* 16617 */;
+import SoundUtils from "SoundUtils" /* 11039 */;
+import SoundboardActionCreators from "SoundboardActionCreators" /* 11951 */;
+import getVolumeForSoundDefault from "getVolumeForSound" /* 16653 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import MediaEngineStore from "MediaEngineStore" /* 2138 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
-import SoundboardStore from "SoundboardStore" /* 5514 */;
-import BaseSoundboardManager from "BaseSoundboardManager" /* 16616 */;
+import MediaEngineStore from "MediaEngineStore" /* 2139 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
+import SoundboardStore from "SoundboardStore" /* 5520 */;
+import BaseSoundboardManager from "BaseSoundboardManager" /* 16652 */;
 import size from "module_2" /* 2 */;
 
 let closure_2;
@@ -58,7 +58,7 @@ class SoundboardManager extends BaseSoundboardManager {
             if (null != value) {
               value.stop();
             }
-            const tmp14 = tmp6(16618)(soundId);
+            const tmp14 = tmp6(16654)(soundId);
             const obj2 = SoundUtils;
             const sound = obj2.createSound(tmp14, "soundboard_sound", tmp8);
             sound.volume = tmp8;
@@ -104,10 +104,10 @@ class SoundboardManager extends BaseSoundboardManager {
         const obj3 = closure_0(closure_2[6]);
         const result = obj3.reportSoundFinishedPlaying(c2, c3);
       }
-      await "IconComponent";
+      await "JSON";
       closure_2 = tmp;
       ({ sound: c0, soundKey: c1, soundId: c2, userId: c3 } = closure_0);
-      return "format";
+      return "formatToPlainString";
     });
     applyArgumentsResult._playSoundWithListener = function() {
       return closure_0(...arguments);

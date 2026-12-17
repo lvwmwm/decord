@@ -1,10 +1,10 @@
-// Module ID: 5188
-// Function ID: 5189
+// Module ID: 5193
+// Function ID: 5194
 // Name: FluxApi
 // Dependencies: [1368, 2]
 // Exports: hasFluxApi
 
-// Module 5188 (FluxApi)
+// Module 5193 (FluxApi)
 import shim_mod from "shim" /* 1368 */;
 import size from "module_2" /* 2 */;
 

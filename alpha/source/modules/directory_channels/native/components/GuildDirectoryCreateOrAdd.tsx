@@ -1,26 +1,26 @@
-// Module ID: 13430
-// Function ID: 13431
+// Module ID: 13496
+// Function ID: 13497
 // Name: GuildDirectoryCreateOrAdd
-// Dependencies: [32, 19, 17, 13431, 13429, 21, 5310, 575, 504, 6927, 6778, 13432, 9365, 1114, 5831, 9366, 1635, 5845, 1507, 6780, 13437, 13428, 7697, 2]
+// Dependencies: [32, 19, 17, 13497, 13495, 21, 5315, 575, 504, 6942, 6793, 13498, 9375, 1114, 5846, 9376, 1636, 5860, 1508, 6795, 13503, 13494, 7712, 2]
 // Exports: default
 
-// Module 13430 (GuildDirectoryCreateOrAdd)
+// Module 13496 (GuildDirectoryCreateOrAdd)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import components_Button_Button from "components/Button/Button" /* 5845 */;
-import GuildIconDefault from "GuildIcon" /* 6778 */;
-import TableRow2 from "TableRow" /* 6927 */;
-import SegmentedControlState from "SegmentedControlState" /* 9365 */;
-import SegmentedControl from "SegmentedControl" /* 9366 */;
-import directory_channels_GuildDirectoryConstants from "directory_channels/GuildDirectoryConstants" /* 13429 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import components_Button_Button from "components/Button/Button" /* 5860 */;
+import GuildIconDefault from "GuildIcon" /* 6793 */;
+import TableRow2 from "TableRow" /* 6942 */;
+import SegmentedControlState from "SegmentedControlState" /* 9375 */;
+import SegmentedControl from "SegmentedControl" /* 9376 */;
+import directory_channels_GuildDirectoryConstants from "directory_channels/GuildDirectoryConstants" /* 13495 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildDirectoryStore from "GuildDirectoryStore" /* 13431 */;
+import GuildDirectoryStore from "GuildDirectoryStore" /* 13497 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -107,8 +107,8 @@ let closure_12 = react.memo(function GuildDirectoryEntryEditRow(guild) {
   const tmp = closure_11();
   const obj = guild(504);
   const stateFromStores = obj.useStateFromStores(items, () => GuildDirectoryStore.getDirectoryEntry(directoryChannelId, guild.id));
-  const obj2 = { label: guild.name, icon: closure_9(directoryChannelId(6778), obj3), trailing: closure_9(directoryChannelId(13432), { entry: stateFromStores }), start, end };
-  const TableRow = guild(6927).TableRow;
+  const obj2 = { label: guild.name, icon: closure_9(directoryChannelId(6793), obj3), trailing: closure_9(directoryChannelId(13498), { entry: stateFromStores }), start, end };
+  const TableRow = guild(6942).TableRow;
   obj3 = { style: tmp.guildIcon, guild };
   return closure_9(TableRow, obj2);
 });

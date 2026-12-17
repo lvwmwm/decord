@@ -1,28 +1,28 @@
-// Module ID: 12677
-// Function ID: 12678
+// Module ID: 12743
+// Function ID: 12744
 // Name: conjureRemoveApp
-// Dependencies: [19, 2172, 7923, 5241, 5223, 5174, 5242, 5252, 1390, 7897, 5489, 1071, 7922, 5927, 504, 12, 6705, 1114, 4451, 5490, 10931, 2]
+// Dependencies: [19, 2173, 7939, 5246, 5228, 5179, 5247, 5257, 1391, 7912, 5495, 1071, 7938, 5943, 504, 12, 6720, 1114, 4454, 5496, 10941, 2]
 // Exports: conjureDeleteProjectBody, conjureDeleteProjectItems, conjureRemoveAppKeptChannels, conjureTitleWithAppTag, conjureUnpublishAppBody, isPublishedConjureUserApp, useConjureRemoveTarget, useIsOwnedConjureServerApp, useIsPublishedConjureUserApp
 
-// Module 12677 (conjureRemoveApp)
+// Module 12743 (conjureRemoveApp)
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
-import _modDef4451 from "module_4451" /* 4451 */;
-import ConjureProjectStore2 from "ConjureProjectStore" /* 5489 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5490 */;
-import useChannelName from "useChannelName" /* 5927 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6705 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 10931 */;
+import _modDef4454 from "module_4454" /* 4454 */;
+import ConjureProjectStore2 from "ConjureProjectStore" /* 5495 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5496 */;
+import useChannelName from "useChannelName" /* 5943 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6720 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 10941 */;
 import react from "react" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2172 */;
-import UserProfileStore from "UserProfileStore" /* 7923 */;
-import GuildChannelStore from "GuildChannelStore" /* 5241 */;
-import GuildMemberStore from "GuildMemberStore" /* 5223 */;
-import GuildStore from "GuildStore" /* 5174 */;
-import PermissionStore from "PermissionStore" /* 5242 */;
-import RelationshipStore from "RelationshipStore" /* 5252 */;
-import UserStore from "UserStore" /* 1390 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7897 */;
+import ApplicationStore from "ApplicationStore" /* 2173 */;
+import UserProfileStore from "UserProfileStore" /* 7939 */;
+import GuildChannelStore from "GuildChannelStore" /* 5246 */;
+import GuildMemberStore from "GuildMemberStore" /* 5228 */;
+import GuildStore from "GuildStore" /* 5179 */;
+import PermissionStore from "PermissionStore" /* 5247 */;
+import RelationshipStore from "RelationshipStore" /* 5257 */;
+import UserStore from "UserStore" /* 1391 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7912 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -49,11 +49,11 @@ function readConjureRemoveTarget(project) {
   if (null != guild) {
     let tmp5 = guild.id === project.guild_id;
     if (tmp5) {
-      const obj = found(7922);
+      const obj = found(7938);
       tmp5 = "in_server" === obj.readConjureAppServerPresence(project);
     }
     if (tmp5) {
-      const obj2 = found(7922);
+      const obj2 = found(7938);
       const result = obj2.findConjureAppChannels(guild.id, project.application_id);
       found = result.filter((item) => PermissionStore.can(constants.MANAGE_CHANNELS, item));
       const obj5 = { projectName: project.name, appName: name, previewAppName: tmp10, guildId: null, guildName: null, channelNames: found.map(channelName), keptChannelNames: found1.map(channelName), canRemoveBot: canRemoveConjureBot(guild, tmp6Result4.conjureProductionBotUserId(project)), canRemovePreviewBot: canRemoveConjureBot2Result };
@@ -84,14 +84,14 @@ function readConjureRemoveTarget(project) {
       }
       ({ id: obj3.guildId, name: obj3.guildName } = guild);
       found1 = result.filter((item) => !found.includes(item));
-      canRemoveConjureBot = found(7922).canRemoveConjureBot;
-      found(7922);
+      canRemoveConjureBot = found(7938).canRemoveConjureBot;
+      found(7938);
       canRemoveConjureBot2Result = null == project.preview_application_id;
-      tmp6Result4 = found(7922);
+      tmp6Result4 = found(7938);
       if (!canRemoveConjureBot2Result) {
-        const canRemoveConjureBot2 = found(7922).canRemoveConjureBot;
-        found(7922);
-        const tmp6Result6 = found(7922);
+        const canRemoveConjureBot2 = found(7938).canRemoveConjureBot;
+        found(7938);
+        const tmp6Result6 = found(7938);
         canRemoveConjureBot2Result = canRemoveConjureBot2(guild, tmp6Result6.conjurePreviewBotUserId(project));
       }
       return obj5;
@@ -220,7 +220,7 @@ export function conjureRemoveAppKeptChannels(target) {
     const formatResult = listFormat.format(keptChannelNames.map((item) => "#" + item));
     const intl = intl3.intl;
     const obj = { channels: formatResult };
-    return intl.formatToPlainString(_modDef4451.pE4Cec, obj);
+    return intl.formatToPlainString(_modDef4454.pE4Cec, obj);
   }
 }
 export function conjureTitleWithAppTag(arg0) {
@@ -231,12 +231,12 @@ export function conjureDeleteProjectBody(target) {
   let guildName;
   ({ appName, guildName } = target);
   const intl = intl3.intl;
-  return intl.formatToPlainString(_modDef4451["9CvVB9"], { app, server });
+  return intl.formatToPlainString(_modDef4454["9CvVB9"], { app, server });
 }
 export function conjureUnpublishAppBody(project) {
   if ("guild" === project.install_scope) {
     const intl2 = intl3.intl;
-    return intl2.string(_modDef4451["6upWvS"]);
+    return intl2.string(_modDef4454["6upWvS"]);
   } else {
     let wve4kB;
     const supported_surfaces = project.supported_surfaces;
@@ -247,9 +247,9 @@ export function conjureUnpublishAppBody(project) {
     const intl = intl3.intl;
     const string = intl.string;
     if (true === hasItem) {
-      wve4kB = _modDef4451["2v0NoQ"];
+      wve4kB = _modDef4454["2v0NoQ"];
     } else {
-      wve4kB = _modDef4451.wve4kB;
+      wve4kB = _modDef4454.wve4kB;
     }
     return string(wve4kB);
   }

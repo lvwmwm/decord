@@ -1,10 +1,10 @@
-// Module ID: 13991
-// Function ID: 13992
+// Module ID: 12576
+// Function ID: 12577
 // Name: useConjureAppProfileActions
-// Dependencies: [13992, 2]
+// Dependencies: [12558, 2]
 // Exports: default
 
-// Module 13991 (useConjureAppProfileActions)
+// Module 12576 (useConjureAppProfileActions)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/app_hover_card/useConjureAppProfileActions.tsx");

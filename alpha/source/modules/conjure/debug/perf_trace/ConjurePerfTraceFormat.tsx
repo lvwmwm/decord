@@ -1,15 +1,15 @@
-// Module ID: 19663
-// Function ID: 19664
+// Module ID: 19694
+// Function ID: 19695
 // Name: ConjurePerfTraceFormat
-// Dependencies: [32, 19664, 1114, 4451, 7956, 19665, 2]
+// Dependencies: [32, 19695, 1114, 4454, 7972, 19696, 2]
 // Exports: formatDuration, formatSpanCount, formatTokens, perfCategoryTotal, perfNodeSections, perfNodeTimeLabel, perfSmallerLabel, perfTickLabel, perfTraceDuration, perfTraceSummary
 
-// Module 19663 (ConjurePerfTraceFormat)
+// Module 19694 (ConjurePerfTraceFormat)
 import intl2 from "intl" /* 1114 */;
-import _modDef4451 from "module_4451" /* 4451 */;
-import ConjurePerfTraceLayout from "ConjurePerfTraceLayout" /* 7956 */;
-import ConjurePerfTraceRounding from "ConjurePerfTraceRounding" /* 19664 */;
-import ConjureTimeFormat from "ConjureTimeFormat" /* 19665 */;
+import _modDef4454 from "module_4454" /* 4454 */;
+import ConjurePerfTraceLayout from "ConjurePerfTraceLayout" /* 7972 */;
+import ConjurePerfTraceRounding from "ConjurePerfTraceRounding" /* 19695 */;
+import ConjureTimeFormat from "ConjureTimeFormat" /* 19696 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
@@ -175,7 +175,7 @@ export function perfNodeTimeLabel(marker) {
 export function perfSmallerLabel(row) {
   const intl = intl2.intl;
   const obj = { count: row.count };
-  return intl.formatToPlainString(_modDef4451.nGUkob, obj);
+  return intl.formatToPlainString(_modDef4454.nGUkob, obj);
 }
 export function perfTickLabel(totalMs) {
   let str = "0";
@@ -353,7 +353,7 @@ export function perfTraceDuration(trace) {
       str = "" + result1.toFixed(2) + "s";
     } else {
       str = "still running";
-      const tmp5Result = tmp5(7956);
+      const tmp5Result = tmp5(7972);
       if (tmp5Result.perfTraceInterrupted(trace)) {
         str = "interrupted";
       }

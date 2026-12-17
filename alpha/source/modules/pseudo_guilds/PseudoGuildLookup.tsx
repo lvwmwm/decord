@@ -1,10 +1,10 @@
-// Module ID: 5182
-// Function ID: 5183
+// Module ID: 5187
+// Function ID: 5188
 // Name: PseudoGuildLookup
 // Dependencies: [2]
-// Exports: getGuildDisplayName, getPseudoGuild, getPseudoGuildStores, getPseudoGuilds, isPseudoGuildViewId, setPseudoGuildLoader
+// Exports: getGuildDisplayName, getPseudoGuild, getPseudoGuildAvailabilityStores, getPseudoGuildStores, getPseudoGuilds, getReservedPseudoGuild, isPseudoGuildViewId, setPseudoGuildLoader
 
-// Module 5182 (PseudoGuildLookup)
+// Module 5187 (PseudoGuildLookup)
 import size from "module_2" /* 2 */;
 
 let map;
@@ -51,7 +51,7 @@ export function setPseudoGuildLoader(getPseudoGuildRegistry) {
   c1 = getPseudoGuildRegistry;
   closure_2 = null;
 }
-export function getPseudoGuild(guildId) {
+export function getReservedPseudoGuild(guildId) {
   if (null != guildId) {
     let tmp4;
     if (null != closure_2) {
@@ -66,7 +66,7 @@ export function getPseudoGuild(guildId) {
     return byId.get(guildId);
   }
 }
-export function isPseudoGuildViewId(guildId) {
+export function getPseudoGuild(guildId) {
   let value;
   if (null != guildId) {
     let tmp5;
@@ -80,6 +80,28 @@ export function isPseudoGuildViewId(guildId) {
     }
     const byId = tmp5.byId;
     value = byId.get(guildId);
+  }
+  if (null != value) {
+    const availability = value.availability;
+    if (availability.isAvailable()) {
+      return value;
+    }
+  }
+}
+export function isPseudoGuildViewId(id) {
+  let value;
+  if (null != id) {
+    let tmp5;
+    if (null != closure_2) {
+      tmp5 = closure_2;
+    } else if (null == c1) {
+      tmp5 = closure_0;
+    } else {
+      tmp5 = loadPseudoGuilds(c1);
+      closure_2 = tmp5;
+    }
+    const byId = tmp5.byId;
+    value = byId.get(id);
   }
   return null != value;
 }
@@ -108,7 +130,26 @@ export function getPseudoGuildStores() {
     closure_2 = tmp3;
   }
   const list = tmp3.list;
-  const _Set1 = new _Set(list.flatMap((channels) => channels.channels.stores));
+  const _Set1 = new _Set(list.flatMap((availability) => {
+    const items = [...availability.availability.stores];
+    return items;
+  }));
+  return from(_Set1);
+}
+export function getPseudoGuildAvailabilityStores() {
+  let tmp3;
+  const _Array = Array;
+  const _Set = Set;
+  if (null != closure_2) {
+    tmp3 = closure_2;
+  } else if (null == c1) {
+    tmp3 = closure_0;
+  } else {
+    tmp3 = loadPseudoGuilds(c1);
+    closure_2 = tmp3;
+  }
+  const list = tmp3.list;
+  const _Set1 = new _Set(list.flatMap((availability) => availability.availability.stores));
   return from(_Set1);
 }
 export function getGuildDisplayName(guild) {
@@ -133,9 +174,16 @@ export function getGuildDisplayName(guild) {
       const byId = tmp5.byId;
       value = byId.get(id);
     }
+    let tmp6;
+    if (null != value) {
+      const availability = value.availability;
+      if (availability.isAvailable()) {
+        tmp6 = value;
+      }
+    }
     let displayName;
-    if (value != null) {
-      const identity = value.identity;
+    if (tmp6 != null) {
+      const identity = tmp6.identity;
       displayName = identity.getDisplayName();
     }
     if (displayName == null) {

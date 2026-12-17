@@ -1,14 +1,14 @@
-// Module ID: 9072
-// Function ID: 9073
+// Module ID: 9082
+// Function ID: 9083
 // Name: WaterwheelsDiscoverExperiment
-// Dependencies: [1249, 502, 1390, 1454, 504, 2]
+// Dependencies: [1249, 502, 1391, 1455, 504, 2]
 // Exports: getWaterwheelsDiscoverEnabled, useWaterwheelsDiscoverEnabled
 
-// Module 9072 (WaterwheelsDiscoverExperiment)
+// Module 9082 (WaterwheelsDiscoverExperiment)
 import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import UserStore from "UserStore" /* 1390 */;
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+import UserStore from "UserStore" /* 1391 */;
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

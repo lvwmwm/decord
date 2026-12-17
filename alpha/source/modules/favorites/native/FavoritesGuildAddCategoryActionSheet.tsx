@@ -1,18 +1,18 @@
-// Module ID: 18558
-// Function ID: 18559
+// Module ID: 18597
+// Function ID: 18598
 // Name: FavoritesGuildAddCategoryActionSheet
-// Dependencies: [32, 19, 5518, 21, 5310, 575, 5519, 10881, 5740, 7723, 7722, 1114, 7040, 5845, 2]
+// Dependencies: [32, 19, 5524, 21, 5315, 575, 5525, 10892, 5755, 7738, 7737, 1114, 7055, 5860, 2]
 // Exports: openFavoritesGuildAddCategoryActionSheet
 
-// Module 18558 (FavoritesGuildAddCategoryActionSheet)
+// Module 18597 (FavoritesGuildAddCategoryActionSheet)
 import nativeDefault from "native" /* 575 */;
-import FavoritesConstants from "FavoritesConstants" /* 5518 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5740 */;
-import FavoritesActionCreators from "FavoritesActionCreators" /* 10881 */;
+import FavoritesConstants from "FavoritesConstants" /* 5524 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5755 */;
+import FavoritesActionCreators from "FavoritesActionCreators" /* 10892 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 const ActionSheetActionCreatorsDefault = ActionSheetActionCreators;
@@ -34,7 +34,7 @@ function FavoritesGuildAddCategoryActionSheet() {
   let value;
   let tmp = closure_9();
   [value, tmp4] = react.useState("");
-  let obj = value(5519);
+  let obj = value(5525);
   const result = obj.isFavoritesGuildCategoryNameValid(value);
   importDefault = result;
   const items = [result, value];
@@ -48,17 +48,17 @@ function FavoritesGuildAddCategoryActionSheet() {
     }
   }, items);
   let obj2 = { contentStyles: tmp.content, bodyStyles: tmp.body, keyboardShouldPersistTaps: "always", header: closure_6(BottomSheetTitleHeader, obj3), children: items1 };
-  const BottomSheet = value(7723).BottomSheet;
+  const BottomSheet = value(7738).BottomSheet;
   obj3 = { title: intl.string(value(1114).t["ISN+NM"]) };
-  BottomSheetTitleHeader = value(7722).BottomSheetTitleHeader;
+  BottomSheetTitleHeader = value(7737).BottomSheetTitleHeader;
   intl = value(1114).intl;
   const obj4 = { label: intl2.string(value(1114).t.OCAkGP), placeholder: intl3.string(value(1114).t.eTVbtx), value, onChange: tmp4, maxLength, autoFocus: true, clearable: true, returnKeyType: "done", onSubmitEditing: callback };
-  const TextInput = value(7040).TextInput;
+  const TextInput = value(7055).TextInput;
   intl2 = value(1114).intl;
   intl3 = value(1114).intl;
   items1 = [closure_6(TextInput, obj4), ];
   const obj5 = { text: intl4.string(value(1114).t.CumH4u), onPress: callback, disabled: !result };
-  const Button = value(5845).Button;
+  const Button = value(5860).Button;
   intl4 = value(1114).intl;
   items1[1] = closure_6(Button, obj5);
   return closure_7(BottomSheet, obj2);

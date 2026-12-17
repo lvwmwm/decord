@@ -1,14 +1,14 @@
-// Module ID: 18726
-// Function ID: 18727
+// Module ID: 18766
+// Function ID: 18767
 // Name: openWaterwheelsInterestPicker
-// Dependencies: [5, 502, 9075, 18727, 18713, 572, 18707, 5878, 18728, 2126, 2]
+// Dependencies: [5, 502, 9085, 18767, 18753, 572, 18747, 5894, 18768, 2127, 2]
 // Exports: default
 
-// Module 18726 (openWaterwheelsInterestPicker)
-import WaterwheelsInterestPickerModalConstants from "WaterwheelsInterestPickerModalConstants" /* 18727 */;
+// Module 18766 (openWaterwheelsInterestPicker)
+import WaterwheelsInterestPickerModalConstants from "WaterwheelsInterestPickerModalConstants" /* 18767 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import InterestPickerSessionStore from "InterestPickerSessionStore" /* 9075 */;
+import InterestPickerSessionStore from "InterestPickerSessionStore" /* 9085 */;
 import size from "module_2" /* 2 */;
 
 let obj = function _openWaterwheelsInterestPicker() {
@@ -83,7 +83,7 @@ let obj = function _openWaterwheelsInterestPicker() {
       c4 = 0;
       cleanup();
     }
-    await "IconComponent";
+    await "JSON";
     flag = closure_0;
     if (closure_0 === undefined) {
       flag = false;
@@ -108,7 +108,7 @@ let obj = function _openWaterwheelsInterestPicker() {
         assert.dispose();
       }
     };
-    return "format";
+    return "formatToPlainString";
   });
   return obj(...arguments);
 };

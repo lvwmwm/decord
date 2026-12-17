@@ -1,16 +1,16 @@
-// Module ID: 11153
-// Function ID: 11154
+// Module ID: 11163
+// Function ID: 11164
 // Name: CloudUploader
-// Dependencies: [5, 1071, 5315, 3, 11154, 11155, 1114, 11160, 11161, 6688, 11162, 11163, 6638, 6640, 1446, 12, 2]
+// Dependencies: [5, 1071, 5320, 3, 11164, 11165, 1114, 11170, 11171, 10085, 6703, 11172, 11173, 6653, 6655, 1447, 12, 2]
 
-// Module 11153 (CloudUploader)
+// Module 11163 (CloudUploader)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef12 from "module_12" /* 12 */;
-import MessageConstants from "MessageConstants" /* 5315 */;
-import UploadPlatform from "UploadPlatform" /* 6640 */;
+import MessageConstants from "MessageConstants" /* 5320 */;
+import UploadPlatform from "UploadPlatform" /* 6655 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
-import UploaderBase from "UploaderBase" /* 11154 */;
+import UploaderBase from "UploaderBase" /* 11164 */;
 import size from "module_2" /* 2 */;
 
 let _self, c2, c4, closure_0, logger, preCompressionSize, set, uri;
@@ -53,7 +53,7 @@ class CloudUploader extends UploaderBase {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c5;
@@ -94,7 +94,7 @@ class CloudUploader extends UploaderBase {
                     const obj2 = { value, done: true };
                     return obj2;
                   } else {
-                    return { value: "IconComponent", done: "IconComponent" };
+                    return { value: "JSON", done: null };
                   }
                 } else {
                   try {
@@ -135,7 +135,7 @@ class CloudUploader extends UploaderBase {
                         obj.endBackgroundTask(_aborted);
                       }
                       c2 = 3;
-                      return { value: "IconComponent", done: "IconComponent" };
+                      return { value: "JSON", done: null };
                     }
                   } catch (tmp12) {
                     c2 = 3;
@@ -168,8 +168,8 @@ class CloudUploader extends UploaderBase {
               });
               c5 = 1;
               self.files = files;
-              const obj17 = _superprop_getUpload();
-              obj17.call(self, files);
+              const obj18 = _superprop_getUpload();
+              obj18.call(self, files);
               self._file.attachmentsCount = files.length;
               self._handleStart(undefined);
               const obj8 = _self(closure_2[7]);
@@ -208,9 +208,12 @@ class CloudUploader extends UploaderBase {
             constants = constants + preCompressionSize;
             closure_131_0._file.totalPreCompressionSize = constants;
             closure_131_0._file.currentSize = constants;
-            const tmp79 = tmp;
-            if (!tmp79) {
-              let obj = _self(closure_2[9]);
+            const items = [preCompressionSize];
+            const obj15 = _self(closure_2[9]);
+            const result = obj15.trackEclairUploadExposure(items);
+            const tmp83 = tmp;
+            if (!tmp83) {
+              let obj = _self(closure_2[10]);
               uploadTarget = obj.getUploadTarget(c5.item.target);
               const tmp12 = c5;
               if (preCompressionSize > uploadTarget.getMaxFileSize(c5.channelId)) {
@@ -239,22 +242,22 @@ class CloudUploader extends UploaderBase {
           if (_self === undefined) {
             const _HermesInternal2 = HermesInternal;
             logger.log("" + closure_131_0.id + " queued");
-            const obj11 = files(closure_2[10]);
+            const obj11 = files(closure_2[11]);
             obj11.enqueue(() => {
               closure_1_0.startUpload();
               return closure_1_0;
             });
             c5 = 0;
             logger = 3;
-            const obj15 = { value: promise, done: true };
-            return obj15;
+            const obj16 = { value: promise, done: true };
+            return obj16;
           } else {
             c5 = tmp45;
             preCompressionSize = 3;
             logger = 1;
-            const obj16 = { value: obj9.getPreCompressionFileSize(c5.item), done: false };
+            const obj17 = { value: obj9.getPreCompressionFileSize(c5.item), done: false };
             obj9 = _self(closure_2[8]);
-            return obj16;
+            return obj17;
           }
         } catch (tmp59) {
           constants = tmp59;
@@ -285,7 +288,7 @@ class CloudUploader extends UploaderBase {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -345,7 +348,7 @@ class CloudUploader extends UploaderBase {
                 return obj6;
               } else {
                 result = closure_129_0.files;
-                if (result.every((status) => status.status === closure_1_0(closure_1_2[12]).CloudUploadStatus.COMPLETED)) {
+                if (result.every((status) => status.status === closure_1_0(closure_1_2[13]).CloudUploadStatus.COMPLETED)) {
                   result = closure_129_0._file.items;
                   if (result != null) {
                     const item = result.forEach((item) => {
@@ -383,7 +386,7 @@ class CloudUploader extends UploaderBase {
               _self();
               if (value) {
                 const result1 = closure_129_0.setUploadingTextForUI();
-                result = tmp(closure_2[11]);
+                result = tmp(closure_2[12]);
                 const _recomputeProgress = closure_129_0._recomputeProgress;
                 c4 = 3;
                 c5 = 1;
@@ -392,12 +395,12 @@ class CloudUploader extends UploaderBase {
               } else {
                 c3 = 0;
                 c5 = 3;
-                return { value: "IconComponent", done: "IconComponent" };
+                return { value: "JSON", done: null };
               }
             }
           }
           c5 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         } catch (tmp57) {
           closure_2 = tmp57;
           if (0 === c3) {
@@ -438,7 +441,7 @@ class CloudUploader extends UploaderBase {
     let mediaEventSubscriptions = this.mediaEventSubscriptions;
     const id = this._file.id;
     set = mediaEventSubscriptions.set;
-    const obj = self(1446);
+    const obj = self(1447);
     let result = set(id, obj.onCompressionProgress((uri) => {
       uri = uri.uri;
       const uploadItems = self.uploadItems;

@@ -1,9 +1,9 @@
-// Module ID: 13542
-// Function ID: 13543
+// Module ID: 13608
+// Function ID: 13609
 // Name: LiveVoiceLevelViewNativeComponent
 // Dependencies: [17, 65, 2]
 
-// Module 13542 (LiveVoiceLevelViewNativeComponent)
+// Module 13608 (LiveVoiceLevelViewNativeComponent)
 import react_native from "react-native" /* 17 */;
 import module_65 from "module_65" /* 65 */;
 import size from "module_2" /* 2 */;

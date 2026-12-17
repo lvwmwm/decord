@@ -1,13 +1,13 @@
-// Module ID: 19970
-// Function ID: 19971
+// Module ID: 20001
+// Function ID: 20002
 // Name: WebhooksStore
-// Dependencies: [19971, 12, 504, 572, 2]
+// Dependencies: [20002, 12, 504, 572, 2]
 
-// Module 19970 (WebhooksStore)
+// Module 20001 (WebhooksStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import WebhooksActionCreatorsDefault from "WebhooksActionCreators" /* 19971 */;
+import WebhooksActionCreatorsDefault from "WebhooksActionCreators" /* 20002 */;
 import size from "module_2" /* 2 */;
 
 let c2;

@@ -1,11 +1,11 @@
-// Module ID: 19346
-// Function ID: 19347
+// Module ID: 19380
+// Function ID: 19381
 // Name: openConjurePublishReview
-// Dependencies: [19347, 2]
+// Dependencies: [19381, 2]
 // Exports: openConjurePublishChanges, openConjurePublishReview
 
-// Module 19346 (openConjurePublishReview)
-import showConjurePublishSheetDefault from "showConjurePublishSheet" /* 19347 */;
+// Module 19380 (openConjurePublishReview)
+import showConjurePublishSheetDefault from "showConjurePublishSheet" /* 19381 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/publish/openConjurePublishReview.native.tsx");
@@ -13,6 +13,6 @@ const result = size.fileFinishedImporting("modules/conjure/publish/openConjurePu
 export function openConjurePublishReview(arg0) {
   showConjurePublishSheetDefault(arg0);
 }
-export function openConjurePublishChanges() {
-  return Promise.resolve("not_listed");
+export function openConjurePublishChanges(arg0) {
+  return showConjurePublishSheetDefault(arg0, "changes");
 }

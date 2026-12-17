@@ -1,11 +1,11 @@
-// Module ID: 16126
-// Function ID: 16127
+// Module ID: 16165
+// Function ID: 16166
 // Name: MuteAwareNoiseCancellationExperiment
-// Dependencies: [1454, 2]
+// Dependencies: [1455, 2]
 // Exports: getMuteAwareNoiseCancellationConfig
 
-// Module 16126 (MuteAwareNoiseCancellationExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 16165 (MuteAwareNoiseCancellationExperiment)
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 let obj = { kind: "user", name: "2026-08-mute-aware-noise-cancellation", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } };

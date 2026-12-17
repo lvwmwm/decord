@@ -1,20 +1,20 @@
-// Module ID: 17907
-// Function ID: 17908
+// Module ID: 17943
+// Function ID: 17944
 // Name: GeneratedTestUserActionCreators
-// Dependencies: [5, 1409, 17884, 1071, 8082, 5979, 8087, 5983, 1267, 572, 17908, 2]
+// Dependencies: [5, 1410, 17920, 1071, 8098, 5995, 8103, 5693, 1267, 572, 17944, 2]
 // Exports: getGeneratedPoolById, loginAsGeneratedUser, removeGeneratedPoolFromList
 
-// Module 17907 (GeneratedTestUserActionCreators)
+// Module 17943 (GeneratedTestUserActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5979 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5983 */;
-import Constants2 from "Constants" /* 8082 */;
-import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8087 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5693 */;
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5995 */;
+import Constants2 from "Constants" /* 8098 */;
+import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8103 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserRecord from "UserRecord" /* 1409 */;
-import GeneratedTestUsersStore from "GeneratedTestUsersStore" /* 17884 */;
+import UserRecord from "UserRecord" /* 1410 */;
+import GeneratedTestUsersStore from "GeneratedTestUsersStore" /* 17920 */;
 import size from "module_2" /* 2 */;
 
 let body, c2, c3;
@@ -35,7 +35,7 @@ let obj = function _getGeneratedPoolById() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

@@ -1,12 +1,12 @@
-// Module ID: 8432
-// Function ID: 8433
+// Module ID: 8442
+// Function ID: 8443
 // Name: ProfileFrameRecord
-// Dependencies: [2118, 2119, 2]
+// Dependencies: [2119, 2120, 2]
 // Exports: isProfileFrameRecord
 
-// Module 8432 (ProfileFrameRecord)
-import CollectiblesItemType from "CollectiblesItemType" /* 2119 */;
-import BaseCollectiblesItemRecord from "BaseCollectiblesItemRecord" /* 2118 */;
+// Module 8442 (ProfileFrameRecord)
+import CollectiblesItemType from "CollectiblesItemType" /* 2120 */;
+import BaseCollectiblesItemRecord from "BaseCollectiblesItemRecord" /* 2119 */;
 import size from "module_2" /* 2 */;
 
 class ProfileFrameRecord extends BaseCollectiblesItemRecord {

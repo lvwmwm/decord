@@ -1,17 +1,17 @@
-// Module ID: 16528
-// Function ID: 16529
+// Module ID: 16567
+// Function ID: 16568
 // Name: invites
-// Dependencies: [5, 5161, 5162, 5989, 1071, 1082, 16502, 5947, 7862, 12423, 16529, 1092, 10049, 2]
+// Dependencies: [5, 5166, 5167, 6004, 1071, 1082, 16541, 5963, 7877, 12434, 16568, 1092, 10059, 2]
 
-// Module 16528 (invites)
+// Module 16567 (invites)
 import Constants2 from "Constants" /* 1071 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 5947 */;
-import Constants3 from "Constants" /* 5989 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 5963 */;
+import Constants3 from "Constants" /* 6004 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5161 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5166 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
 import Constants from "Constants" /* 1082 */;
-import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16502 */;
+import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16541 */;
 import size from "module_2" /* 2 */;
 
 let connectedActivityLocation, userId;
@@ -47,7 +47,7 @@ let obj2 = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c2;
@@ -137,7 +137,7 @@ let obj2 = {
           } else {
             c2 = 0;
             connectedActivityLocation = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp48) {
           if (0 === c2) {

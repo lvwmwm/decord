@@ -1,10 +1,10 @@
-// Module ID: 8509
-// Function ID: 8510
+// Module ID: 8519
+// Function ID: 8520
 // Name: AutomodFeedback
 // Dependencies: [1114, 2]
 // Exports: generateFeedbackOptions, getMostImportantRaidResolutionType
 
-// Module 8509 (AutomodFeedback)
+// Module 8519 (AutomodFeedback)
 import intl3 from "intl" /* 1114 */;
 import size from "module_2" /* 2 */;
 

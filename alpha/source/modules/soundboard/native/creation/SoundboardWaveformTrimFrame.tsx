@@ -1,17 +1,17 @@
-// Module ID: 20848
-// Function ID: 20849
+// Module ID: 20877
+// Function ID: 20878
 // Name: SoundboardWaveformTrimFrame
-// Dependencies: [19, 17, 21, 575, 20840, 5310, 1660, 7094, 1114, 2]
+// Dependencies: [19, 17, 21, 575, 20869, 5315, 1661, 7109, 1114, 2]
 // Exports: default, getTrimInMs, getTrimWindowLimits
 
-// Module 20848 (SoundboardWaveformTrimFrame)
+// Module 20877 (SoundboardWaveformTrimFrame)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7094 */;
-import SoundboardAudioNative from "SoundboardAudioNative" /* 20840 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7109 */;
+import SoundboardAudioNative from "SoundboardAudioNative" /* 20869 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size_mod from "module_2" /* 2 */;
 
 let tmpResult;
@@ -28,7 +28,7 @@ let tmp4;
 let tmp5;
 let tmp6;
 let tmp7;
-const _mod1660 = tmp(1660);
+const _mod1661 = tmp(1661);
 function InnerCorner(corner) {
   let items1;
   let obj4;
@@ -314,7 +314,7 @@ export default function SoundboardWaveformTrimFrame(width) {
     const items4 = [closure_19, , , , ];
     const onFinalize = onBeginResult.onUpdate(SoundboardWaveformTrimFrameTsx7).onFinalize;
     onBeginResult.onUpdate(SoundboardWaveformTrimFrameTsx7);
-    items4[1] = _mod1660.runOnJS;
+    items4[1] = _mod1661.runOnJS;
     items4[2] = onChange;
     items4[3] = tmp4;
     items4[4] = tmp6;

@@ -1,11 +1,11 @@
-// Module ID: 14023
-// Function ID: 14024
+// Module ID: 14061
+// Function ID: 14062
 // Name: IarCallReportingExperiment
-// Dependencies: [1454, 2]
+// Dependencies: [1455, 2]
 // Exports: useIsIarCallReportingEnabled
 
-// Module 14023 (IarCallReportingExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 14061 (IarCallReportingExperiment)
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 let obj = { name: "2026-12-call-live-reporting-v1", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } };

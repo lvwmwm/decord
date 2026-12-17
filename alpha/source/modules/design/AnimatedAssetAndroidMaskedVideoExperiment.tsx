@@ -1,11 +1,11 @@
-// Module ID: 18144
-// Function ID: 18145
+// Module ID: 18180
+// Function ID: 18181
 // Name: AnimatedAssetAndroidMaskedVideoExperiment
-// Dependencies: [1454, 2]
+// Dependencies: [1455, 2]
 // Exports: useIsAnimatedAssetAndroidMaskedVideoEnabled
 
-// Module 18144 (AnimatedAssetAndroidMaskedVideoExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 18180 (AnimatedAssetAndroidMaskedVideoExperiment)
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 let obj = { name: "2026-11-animated-asset-android-masked-video", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } };

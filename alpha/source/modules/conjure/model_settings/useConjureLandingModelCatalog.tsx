@@ -1,17 +1,17 @@
-// Module ID: 19335
-// Function ID: 19336
+// Module ID: 19370
+// Function ID: 19371
 // Name: useConjureLandingModelCatalog
-// Dependencies: [5, 19, 1390, 7944, 1071, 19336, 572, 1288, 504, 2]
+// Dependencies: [5, 19, 1391, 7960, 1071, 19371, 572, 1288, 504, 2]
 // Exports: default
 
-// Module 19335 (useConjureLandingModelCatalog)
+// Module 19370 (useConjureLandingModelCatalog)
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1390 */;
-import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7944 */;
-import ConjureLandingModelChoices_mod from "ConjureLandingModelChoices" /* 19336 */;
+import UserStore from "UserStore" /* 1391 */;
+import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7960 */;
+import ConjureLandingModelChoices_mod from "ConjureLandingModelChoices" /* 19371 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 
@@ -32,7 +32,7 @@ let obj = function _loadConjureLandingModelCatalog() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -88,7 +88,7 @@ let obj = function _loadConjureLandingModelCatalog() {
                 c9 = null;
               }
               c6 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             } else {
               const obj7 = { type: "CONJURE_MODEL_CATALOG_SET", catalog: body };
               obj = closure_130_1(closure_130_2[6]);
@@ -101,7 +101,7 @@ let obj = function _loadConjureLandingModelCatalog() {
             c9 = null;
           }
           c6 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp33) {
         closure_3 = tmp33;

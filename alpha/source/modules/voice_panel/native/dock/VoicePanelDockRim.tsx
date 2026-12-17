@@ -1,14 +1,14 @@
-// Module ID: 13535
-// Function ID: 13536
+// Module ID: 13601
+// Function ID: 13602
 // Name: VoicePanelDockRim
-// Dependencies: [19, 17, 21, 5310, 5822, 575, 5307, 1660, 13536, 5858, 2]
+// Dependencies: [19, 17, 21, 5315, 5837, 575, 5312, 1661, 13602, 5873, 2]
 
-// Module 13535 (VoicePanelDockRim)
+// Module 13601 (VoicePanelDockRim)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 const StyleSheet = react_native.StyleSheet;
@@ -21,7 +21,7 @@ const memoResult = react.memo(function VoicePanelDockRim(style) {
   let token;
   style = style.style;
   const tmp = closure_6();
-  let obj = token(5822);
+  let obj = token(5837);
   const tmp2 = token;
   token = obj.useToken(nativeDefault.colors.ICON_VOICE_SPEAKING);
   let items = [token];
@@ -33,9 +33,9 @@ const memoResult = react.memo(function VoicePanelDockRim(style) {
     });
   }, items);
   const items1 = [closure_7, ];
-  const useAnimatedStyle = token(1660).useAnimatedStyle;
-  token(1660);
-  items1[1] = token(13536).voicePanelDockRimOpacity;
+  const useAnimatedStyle = token(1661).useAnimatedStyle;
+  token(1661);
+  items1[1] = token(13602).voicePanelDockRimOpacity;
   let c0;
   [tmp8, tmp9] = items1;
   class VoicePanelDockRimTsx1 {
@@ -50,8 +50,8 @@ const memoResult = react.memo(function VoicePanelDockRim(style) {
   VoicePanelDockRimTsx1.__initData = tmp8;
   const animatedStyle = useAnimatedStyle(VoicePanelDockRimTsx1);
   const items3 = [tmp.rim, style, animatedStyle];
-  const View = tmp4(1660).View;
-  const VoicePanelDockRimLevel = tmp2(13536).VoicePanelDockRimLevel;
+  const View = tmp4(1661).View;
+  const VoicePanelDockRimLevel = tmp2(13602).VoicePanelDockRimLevel;
   return <View style={items3} pointerEvents="none">{null}</View>;
 });
 const result = size.fileFinishedImporting("modules/voice_panel/native/dock/VoicePanelDockRim.tsx");

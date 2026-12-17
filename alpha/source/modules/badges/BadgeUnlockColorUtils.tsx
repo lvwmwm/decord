@@ -1,11 +1,11 @@
-// Module ID: 14121
-// Function ID: 14122
+// Module ID: 14158
+// Function ID: 14159
 // Name: BadgeUnlockColorUtils
-// Dependencies: [5307, 2]
+// Dependencies: [5312, 2]
 // Exports: pickBadgeColor
 
-// Module 14121 (BadgeUnlockColorUtils)
-import ColorUtils from "ColorUtils" /* 5307 */;
+// Module 14158 (BadgeUnlockColorUtils)
+import ColorUtils from "ColorUtils" /* 5312 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/badges/BadgeUnlockColorUtils.tsx");

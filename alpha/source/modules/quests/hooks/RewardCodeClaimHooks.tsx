@@ -1,15 +1,15 @@
-// Module ID: 14698
-// Function ID: 14699
+// Module ID: 14737
+// Function ID: 14738
 // Name: RewardCodeClaimHooks
-// Dependencies: [5, 32, 19, 9817, 6179, 9955, 9819, 9921, 6183, 9831, 6015, 2]
+// Dependencies: [5, 32, 19, 9827, 6194, 9965, 9829, 9931, 6198, 9841, 6030, 2]
 // Exports: useClaimOrFetchRewardCode, useClaimRewardCodePrimaryCtaClickHandler, useHandleRedemptionLinkClick
 
-// Module 14698 (RewardCodeClaimHooks)
-import QuestTypes from "QuestTypes" /* 6179 */;
-import AdCreativeType from "AdCreativeType" /* 6183 */;
-import QuestActionCreators from "QuestActionCreators" /* 9817 */;
-import captureAdUserAction3 from "captureAdUserAction" /* 9819 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9921 */;
+// Module 14737 (RewardCodeClaimHooks)
+import QuestTypes from "QuestTypes" /* 6194 */;
+import AdCreativeType from "AdCreativeType" /* 6198 */;
+import QuestActionCreators from "QuestActionCreators" /* 9827 */;
+import captureAdUserAction3 from "captureAdUserAction" /* 9829 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9931 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -48,7 +48,7 @@ export function useClaimOrFetchRewardCode(isClaimingReward) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c6;
@@ -91,7 +91,7 @@ export function useClaimOrFetchRewardCode(isClaimingReward) {
             c6 = 0;
           }
           c7 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp26) {
         let closure_5 = tmp26;

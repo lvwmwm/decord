@@ -1,11 +1,11 @@
-// Module ID: 11014
-// Function ID: 11015
+// Module ID: 11024
+// Function ID: 11025
 // Name: getChannelDetailsFromRoute
-// Dependencies: [5481, 2]
+// Dependencies: [5487, 2]
 // Exports: default
 
-// Module 11014 (getChannelDetailsFromRoute)
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5481 */;
+// Module 11024 (getChannelDetailsFromRoute)
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5487 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/navigation/native/getChannelDetailsFromRoute.tsx");

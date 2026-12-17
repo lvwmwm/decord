@@ -1,20 +1,20 @@
-// Module ID: 9893
-// Function ID: 9894
+// Module ID: 9903
+// Function ID: 9904
 // Name: Guilds
-// Dependencies: [5, 5180, 502, 5223, 5217, 5174, 3, 5189, 5221, 5219, 5183, 2]
+// Dependencies: [5, 5185, 502, 5228, 5222, 5179, 3, 5194, 5226, 5224, 5188, 2]
 
-// Module 9893 (Guilds)
+// Module 9903 (Guilds)
 import LoggerDefault from "Logger" /* 3 */;
-import GuildRecord from "GuildRecord" /* 5180 */;
-import GuildRecordUtilsAll from "GuildRecordUtils" /* 5183 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 5189 */;
-import GuildRoleRecordUtilsAll from "GuildRoleRecordUtils" /* 5219 */;
-import GuildRoleUtilsAll from "GuildRoleUtils" /* 5221 */;
+import GuildRecord from "GuildRecord" /* 5185 */;
+import GuildRecordUtilsAll from "GuildRecordUtils" /* 5188 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5194 */;
+import GuildRoleRecordUtilsAll from "GuildRoleRecordUtils" /* 5224 */;
+import GuildRoleUtilsAll from "GuildRoleUtils" /* 5226 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 5223 */;
-import GuildRoleStore from "GuildRoleStore" /* 5217 */;
-import GuildStore from "GuildStore" /* 5174 */;
+import GuildMemberStore from "GuildMemberStore" /* 5228 */;
+import GuildRoleStore from "GuildRoleStore" /* 5222 */;
+import GuildStore from "GuildStore" /* 5179 */;
 import size from "module_2" /* 2 */;
 
 let c0, c1, c2, c3;
@@ -73,7 +73,7 @@ class Guilds {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -139,7 +139,7 @@ class Guilds {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -201,11 +201,11 @@ class Guilds {
             tmp7 = importAll;
           }
           let put = self.put;
-          let tmp7Result = tmp7(5183);
+          let tmp7Result = tmp7(5188);
           let attachSerializedData = tmp7Result.attachSerializedData;
-          let tmp7Result3 = tmp7(5183);
+          let tmp7Result3 = tmp7(5188);
           let fromBackgroundSyncResult = tmp7Result3.fromBackgroundSync(tmp2, tmp23);
-          let tmp7Result4 = tmp7(5219);
+          let tmp7Result4 = tmp7(5224);
           let result = tmp7Result4.toSerializedPartition(filterRoleDeletesResult);
           let putResult = put(attachSerializedData(fromBackgroundSyncResult, result, GuildMemberStore.getSelfMember(tmp2.id)), arg1);
         }

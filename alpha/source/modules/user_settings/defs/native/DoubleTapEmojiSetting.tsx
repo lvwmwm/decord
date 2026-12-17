@@ -1,23 +1,23 @@
-// Module ID: 18274
-// Function ID: 18275
+// Module ID: 18313
+// Function ID: 18314
 // Name: DoubleTapEmojiSetting
-// Dependencies: [5, 19, 8561, 1071, 1393, 21, 5310, 575, 5138, 8555, 1417, 7703, 11631, 1259, 7764, 11634, 11962, 1114, 2]
+// Dependencies: [5, 19, 8571, 1071, 1394, 21, 5315, 575, 5143, 8565, 1418, 7718, 11641, 1259, 7779, 11644, 11972, 1114, 2]
 
-// Module 18274 (DoubleTapEmojiSetting)
+// Module 18313 (DoubleTapEmojiSetting)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
-import EmojiConstants from "EmojiConstants" /* 1393 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
-import UserSettings from "UserSettings" /* 5138 */;
-import EmojiDefault from "Emoji" /* 7703 */;
-import DoubleTapToReactUtils from "DoubleTapToReactUtils" /* 8555 */;
-import SettingsConstants from "SettingsConstants" /* 8561 */;
+import EmojiConstants from "EmojiConstants" /* 1394 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
+import UserSettings from "UserSettings" /* 5143 */;
+import EmojiDefault from "Emoji" /* 7718 */;
+import DoubleTapToReactUtils from "DoubleTapToReactUtils" /* 8565 */;
+import SettingsConstants from "SettingsConstants" /* 8571 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5310 */;
-import SettingBuilders from "SettingBuilders" /* 11962 */;
+import createStyles from "createStyles" /* 5315 */;
+import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -102,7 +102,7 @@ let obj3 = {
           } else if (arg0 === 2) {
             return { value, done: true };
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -141,7 +141,7 @@ let obj3 = {
               const obj = emoji(closure_2[15]);
               const result = obj.showDoubleTapEmojiUpdatedToast(obj16);
               constants = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp11) {
             constants = 3;

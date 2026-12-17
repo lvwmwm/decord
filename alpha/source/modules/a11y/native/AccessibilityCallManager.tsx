@@ -1,18 +1,18 @@
-// Module ID: 16476
-// Function ID: 16477
+// Module ID: 16515
+// Function ID: 16516
 // Name: AccessibilityCallManager
-// Dependencies: [502, 5162, 5252, 1390, 1382, 5138, 5927, 5317, 1114, 2128, 572, 2]
+// Dependencies: [502, 5167, 5257, 1391, 1382, 5143, 5943, 5322, 1114, 2129, 572, 2]
 
-// Module 16476 (AccessibilityCallManager)
+// Module 16515 (AccessibilityCallManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl2 from "intl" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import useChannelName from "useChannelName" /* 5927 */;
+import useChannelName from "useChannelName" /* 5943 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import RelationshipStore from "RelationshipStore" /* 5252 */;
-import UserStore from "UserStore" /* 1390 */;
-import LifecycleManager from "LifecycleManager" /* 2128 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import RelationshipStore from "RelationshipStore" /* 5257 */;
+import UserStore from "UserStore" /* 1391 */;
+import LifecycleManager from "LifecycleManager" /* 2129 */;
 import size from "module_2" /* 2 */;
 
 const set = new Set();

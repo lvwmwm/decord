@@ -1,22 +1,22 @@
-// Module ID: 6242
-// Function ID: 6243
+// Module ID: 6257
+// Function ID: 6258
 // Name: InteractionComponentUtils
-// Dependencies: [6243, 3, 1417, 1114, 6245, 6247, 6248, 2124, 6249, 6250, 1272, 1258, 6251, 6252, 6265, 2]
+// Dependencies: [6258, 3, 1418, 1114, 6260, 6262, 6263, 2125, 6264, 6265, 1272, 1258, 6266, 6267, 6280, 2]
 // Exports: canSelectBeEmpty, deserializeComponentUploadId, getAllTextDisplayContent, getFileUploadComponentSubtitle, getFirstInteractionComponentMedia, getLayoutComponentErrorText, getOverflowMenuComponentActionSheetKey, getParents, getSelectPlaceholder, isActionComponent, makeComponentUploadId, transformComponents
 
-// Module 6242 (InteractionComponentUtils)
+// Module 6257 (InteractionComponentUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import intl7 from "intl" /* 1114 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import v1 from "v1" /* 1272 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
-import Server from "Server" /* 2124 */;
-import CheckpointConstants from "CheckpointConstants" /* 6243 */;
-import interactionCallbackErrorReason from "interactionCallbackErrorReason" /* 6245 */;
-import InteractionTypes from "InteractionTypes" /* 6247 */;
-import interactions_InteractionTypes from "interactions/InteractionTypes" /* 6248 */;
-import getComponentChildren from "getComponentChildren" /* 6249 */;
-import InteractionComponentTypes from "InteractionComponentTypes" /* 6251 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
+import Server from "Server" /* 2125 */;
+import CheckpointConstants from "CheckpointConstants" /* 6258 */;
+import interactionCallbackErrorReason from "interactionCallbackErrorReason" /* 6260 */;
+import InteractionTypes from "InteractionTypes" /* 6262 */;
+import interactions_InteractionTypes from "interactions/InteractionTypes" /* 6263 */;
+import getComponentChildren from "getComponentChildren" /* 6264 */;
+import InteractionComponentTypes from "InteractionComponentTypes" /* 6266 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
@@ -98,33 +98,33 @@ function transformComponent(type) {
   let tmp = getChildComponent;
   let tmp2 = dependencyMap;
   let flag = false;
-  if (getChildComponent(2124).ComponentType.UNKNOWN !== type) {
-    if (tmp(2124).ComponentType.ACTION_ROW !== type) {
-      if (tmp(2124).ComponentType.BUTTON !== type) {
-        if (tmp(2124).ComponentType.STRING_SELECT !== type) {
-          if (tmp(2124).ComponentType.TEXT_INPUT !== type) {
-            if (tmp(2124).ComponentType.USER_SELECT !== type) {
-              if (tmp(2124).ComponentType.ROLE_SELECT !== type) {
-                if (tmp(2124).ComponentType.MENTIONABLE_SELECT !== type) {
-                  if (tmp(2124).ComponentType.CHANNEL_SELECT !== type) {
-                    if (tmp(2124).ComponentType.SECTION !== type) {
-                      if (tmp(2124).ComponentType.TEXT_DISPLAY !== type) {
-                        if (tmp(2124).ComponentType.THUMBNAIL !== type) {
-                          if (tmp(2124).ComponentType.MEDIA_GALLERY !== type) {
-                            if (tmp(2124).ComponentType.FILE !== type) {
-                              if (tmp(2124).ComponentType.SEPARATOR !== type) {
-                                if (tmp(2124).ComponentType.CONTENT_INVENTORY_ENTRY !== type) {
-                                  if (tmp(2124).ComponentType.CONTAINER !== type) {
-                                    if (tmp(2124).ComponentType.LABEL !== type) {
-                                      if (tmp(2124).ComponentType.FILE_UPLOAD !== type) {
-                                        if (tmp(2124).ComponentType.CHECKPOINT_CARD !== type) {
-                                          if (tmp(2124).ComponentType.RADIO_GROUP !== type) {
-                                            if (tmp(2124).ComponentType.CHECKBOX_GROUP !== type) {
-                                              if (tmp(2124).ComponentType.CHECKBOX !== type) {
-                                                if (tmp(2124).ComponentType.COLLAPSIBLE !== type) {
-                                                  if (tmp(2124).ComponentType.OVERFLOW_MENU !== type) {
-                                                    if (tmp(2124).ComponentType.MENU_ACTION_ITEM !== type) {
-                                                      if (tmp(2124).ComponentType.COLOR_PICKER !== type) {
+  if (getChildComponent(2125).ComponentType.UNKNOWN !== type) {
+    if (tmp(2125).ComponentType.ACTION_ROW !== type) {
+      if (tmp(2125).ComponentType.BUTTON !== type) {
+        if (tmp(2125).ComponentType.STRING_SELECT !== type) {
+          if (tmp(2125).ComponentType.TEXT_INPUT !== type) {
+            if (tmp(2125).ComponentType.USER_SELECT !== type) {
+              if (tmp(2125).ComponentType.ROLE_SELECT !== type) {
+                if (tmp(2125).ComponentType.MENTIONABLE_SELECT !== type) {
+                  if (tmp(2125).ComponentType.CHANNEL_SELECT !== type) {
+                    if (tmp(2125).ComponentType.SECTION !== type) {
+                      if (tmp(2125).ComponentType.TEXT_DISPLAY !== type) {
+                        if (tmp(2125).ComponentType.THUMBNAIL !== type) {
+                          if (tmp(2125).ComponentType.MEDIA_GALLERY !== type) {
+                            if (tmp(2125).ComponentType.FILE !== type) {
+                              if (tmp(2125).ComponentType.SEPARATOR !== type) {
+                                if (tmp(2125).ComponentType.CONTENT_INVENTORY_ENTRY !== type) {
+                                  if (tmp(2125).ComponentType.CONTAINER !== type) {
+                                    if (tmp(2125).ComponentType.LABEL !== type) {
+                                      if (tmp(2125).ComponentType.FILE_UPLOAD !== type) {
+                                        if (tmp(2125).ComponentType.CHECKPOINT_CARD !== type) {
+                                          if (tmp(2125).ComponentType.RADIO_GROUP !== type) {
+                                            if (tmp(2125).ComponentType.CHECKBOX_GROUP !== type) {
+                                              if (tmp(2125).ComponentType.CHECKBOX !== type) {
+                                                if (tmp(2125).ComponentType.COLLAPSIBLE !== type) {
+                                                  if (tmp(2125).ComponentType.OVERFLOW_MENU !== type) {
+                                                    if (tmp(2125).ComponentType.MENU_ACTION_ITEM !== type) {
+                                                      if (tmp(2125).ComponentType.COLOR_PICKER !== type) {
                                                         flag = false;
                                                       }
                                                     }
@@ -157,13 +157,13 @@ function transformComponent(type) {
   if (flag) {
     importDefault = true;
     const type2 = type.type;
-    if (tmp(2124).ComponentType.ACTION_ROW === type2) {
+    if (tmp(2125).ComponentType.ACTION_ROW === type2) {
       let components = type.components;
       let mapped = components.map(getChildComponent);
-      let obj6 = { type: tmp(2124).ComponentType.ACTION_ROW, id: type.id, components: found };
+      let obj6 = { type: tmp(2125).ComponentType.ACTION_ROW, id: type.id, components: found };
       found = mapped.filter(tmp(1258).isNotNullish);
       return obj6;
-    } else if (tmp(2124).ComponentType.BUTTON === type2) {
+    } else if (tmp(2125).ComponentType.BUTTON === type2) {
       let tmp53;
       if (null != type.emoji) {
         const emoji2 = type.emoji;
@@ -187,11 +187,11 @@ function transformComponent(type) {
         }
       }
       ({ id: obj34.id, custom_id: obj34.customId, style: obj34.style, disabled: obj34.disabled, url: obj34.url, label: obj34.label } = type);
-      const obj20 = { type: tmp(2124).ComponentType.BUTTON, id: null, customId: null, style: null, disabled: null, url: null, label: null, emoji: tmp53, skuId: type.sku_id };
+      const obj20 = { type: tmp(2125).ComponentType.BUTTON, id: null, customId: null, style: null, disabled: null, url: null, label: null, emoji: tmp53, skuId: type.sku_id };
       return obj20;
-    } else if (tmp(2124).ComponentType.STRING_SELECT === type2) {
+    } else if (tmp(2125).ComponentType.STRING_SELECT === type2) {
       const obj23 = {
-        type: tmp(2124).ComponentType.STRING_SELECT,
+        type: tmp(2125).ComponentType.STRING_SELECT,
         id: null,
         customId: null,
         disabled: null,
@@ -238,7 +238,7 @@ function transformComponent(type) {
       options = type.options;
       ({ placeholder: obj31.placeholder, min_values: obj31.minValues, max_values: obj31.maxValues } = type);
       return obj23;
-    } else if (tmp(2124).ComponentType.TEXT_INPUT === type2) {
+    } else if (tmp(2125).ComponentType.TEXT_INPUT === type2) {
       const obj25 = { type: null, id: null, style: null, customId: null, label: null, value: null, placeholder: null, disabled: null, required: required9, minLength: null, maxLength: null };
       ({ type: obj30.type, id: obj30.id, style: obj30.style, custom_id: obj30.customId, label: obj30.label, value: obj30.value, placeholder: obj30.placeholder, disabled: obj30.disabled, required: required9 } = type);
       if (required9 == null) {
@@ -246,39 +246,39 @@ function transformComponent(type) {
       }
       ({ min_length: obj30.minLength, max_length: obj30.maxLength } = type);
       return obj25;
-    } else if (tmp(2124).ComponentType.USER_SELECT === type2) {
-      const obj35 = { type: tmp(2124).ComponentType.USER_SELECT, id: null, customId: null, disabled: null, required: required8, placeholder: null, minValues: null, maxValues: null, defaultValues: null };
+    } else if (tmp(2125).ComponentType.USER_SELECT === type2) {
+      const obj35 = { type: tmp(2125).ComponentType.USER_SELECT, id: null, customId: null, disabled: null, required: required8, placeholder: null, minValues: null, maxValues: null, defaultValues: null };
       ({ id: obj29.id, custom_id: obj29.customId, disabled: obj29.disabled, required: required8 } = type);
       if (required8 == null) {
         required8 = false;
       }
       ({ placeholder: obj29.placeholder, min_values: obj29.minValues, max_values: obj29.maxValues, default_values: obj29.defaultValues } = type);
       return obj35;
-    } else if (tmp(2124).ComponentType.ROLE_SELECT === type2) {
-      const obj36 = { type: tmp(2124).ComponentType.ROLE_SELECT, id: null, customId: null, disabled: null, required: required7, placeholder: null, minValues: null, maxValues: null, defaultValues: null };
+    } else if (tmp(2125).ComponentType.ROLE_SELECT === type2) {
+      const obj36 = { type: tmp(2125).ComponentType.ROLE_SELECT, id: null, customId: null, disabled: null, required: required7, placeholder: null, minValues: null, maxValues: null, defaultValues: null };
       ({ id: obj28.id, custom_id: obj28.customId, disabled: obj28.disabled, required: required7 } = type);
       if (required7 == null) {
         required7 = false;
       }
       ({ placeholder: obj28.placeholder, min_values: obj28.minValues, max_values: obj28.maxValues, default_values: obj28.defaultValues } = type);
       return obj36;
-    } else if (tmp(2124).ComponentType.MENTIONABLE_SELECT === type2) {
-      const obj67 = { type: tmp(2124).ComponentType.MENTIONABLE_SELECT, id: null, customId: null, disabled: null, required: required6, placeholder: null, minValues: null, maxValues: null, defaultValues: null };
+    } else if (tmp(2125).ComponentType.MENTIONABLE_SELECT === type2) {
+      const obj67 = { type: tmp(2125).ComponentType.MENTIONABLE_SELECT, id: null, customId: null, disabled: null, required: required6, placeholder: null, minValues: null, maxValues: null, defaultValues: null };
       ({ id: obj27.id, custom_id: obj27.customId, disabled: obj27.disabled, required: required6 } = type);
       if (required6 == null) {
         required6 = false;
       }
       ({ placeholder: obj27.placeholder, min_values: obj27.minValues, max_values: obj27.maxValues, default_values: obj27.defaultValues } = type);
       return obj67;
-    } else if (tmp(2124).ComponentType.CHANNEL_SELECT === type2) {
-      const obj68 = { type: tmp(2124).ComponentType.CHANNEL_SELECT, id: null, customId: null, disabled: null, required: required5, placeholder: null, minValues: null, maxValues: null, channelTypes: null, defaultValues: null };
+    } else if (tmp(2125).ComponentType.CHANNEL_SELECT === type2) {
+      const obj68 = { type: tmp(2125).ComponentType.CHANNEL_SELECT, id: null, customId: null, disabled: null, required: required5, placeholder: null, minValues: null, maxValues: null, channelTypes: null, defaultValues: null };
       ({ id: obj26.id, custom_id: obj26.customId, disabled: obj26.disabled, required: required5 } = type);
       if (required5 == null) {
         required5 = false;
       }
       ({ placeholder: obj26.placeholder, min_values: obj26.minValues, max_values: obj26.maxValues, channel_types: obj26.channelTypes, default_values: obj26.defaultValues } = type);
       return obj68;
-    } else if (tmp(2124).ComponentType.SECTION === type2) {
+    } else if (tmp(2125).ComponentType.SECTION === type2) {
       const components1 = type.components;
       const mapped1 = components1.map(getChildComponent);
       const found1 = mapped1.filter(tmp(1258).isNotNullish);
@@ -294,21 +294,21 @@ function transformComponent(type) {
           }
           tmp41 = tmp44;
         }
-        const obj69 = { type: tmp(2124).ComponentType.SECTION, id: type.id, components: found1, accessory: tmp41 };
+        const obj69 = { type: tmp(2125).ComponentType.SECTION, id: type.id, components: found1, accessory: tmp41 };
         return obj69;
       }
-    } else if (tmp(2124).ComponentType.TEXT_DISPLAY === type2) {
+    } else if (tmp(2125).ComponentType.TEXT_DISPLAY === type2) {
       ({ id: obj24.id, content: obj24.content } = type);
-      const obj70 = { type: tmp(2124).ComponentType.TEXT_DISPLAY, id: null, content: null };
+      const obj70 = { type: tmp(2125).ComponentType.TEXT_DISPLAY, id: null, content: null };
       return obj70;
-    } else if (tmp(2124).ComponentType.THUMBNAIL === type2) {
-      const obj71 = { type: tmp(2124).ComponentType.THUMBNAIL, id: type.id, media: tmpResult.toUnfurledMediaItem(type.media), description: null, spoiler: null, size: null };
+    } else if (tmp(2125).ComponentType.THUMBNAIL === type2) {
+      const obj71 = { type: tmp(2125).ComponentType.THUMBNAIL, id: type.id, media: tmpResult.toUnfurledMediaItem(type.media), description: null, spoiler: null, size: null };
       ({ description: obj22.description, spoiler: obj22.spoiler, size: obj22.size } = type);
-      tmpResult = tmp(6250);
+      tmpResult = tmp(6265);
       return obj71;
-    } else if (tmp(2124).ComponentType.MEDIA_GALLERY === type2) {
+    } else if (tmp(2125).ComponentType.MEDIA_GALLERY === type2) {
       const obj72 = {
-        type: tmp(2124).ComponentType.MEDIA_GALLERY,
+        type: tmp(2125).ComponentType.MEDIA_GALLERY,
         id: null,
         items: items.map((media) => {
               let obj2;
@@ -320,38 +320,38 @@ function transformComponent(type) {
       };
       ({ id: obj21.id, items } = type);
       return obj72;
-    } else if (tmp(2124).ComponentType.FILE === type2) {
-      const obj73 = { type: tmp(2124).ComponentType.FILE, id: type.id, file: tmpResult4.toUnfurledMediaItem(type.file), name: null, size: null, spoiler: null };
+    } else if (tmp(2125).ComponentType.FILE === type2) {
+      const obj73 = { type: tmp(2125).ComponentType.FILE, id: type.id, file: tmpResult4.toUnfurledMediaItem(type.file), name: null, size: null, spoiler: null };
       ({ name: obj19.name, size: obj19.size, spoiler: obj19.spoiler } = type);
-      tmpResult4 = tmp(6250);
+      tmpResult4 = tmp(6265);
       return obj73;
-    } else if (tmp(2124).ComponentType.SEPARATOR === type2) {
-      const obj74 = { type: tmp(2124).ComponentType.SEPARATOR, id: null, divider, spacing: SMALL };
+    } else if (tmp(2125).ComponentType.SEPARATOR === type2) {
+      const obj74 = { type: tmp(2125).ComponentType.SEPARATOR, id: null, divider, spacing: SMALL };
       ({ id: obj18.id, divider } = type);
       if (divider == null) {
         divider = true;
       }
       SMALL = type.spacing;
       if (SMALL == null) {
-        SMALL = tmp(2124).SeparatorSpacingSize.SMALL;
+        SMALL = tmp(2125).SeparatorSpacingSize.SMALL;
       }
       return obj74;
-    } else if (tmp(2124).ComponentType.CONTENT_INVENTORY_ENTRY === type2) {
+    } else if (tmp(2125).ComponentType.CONTENT_INVENTORY_ENTRY === type2) {
       let tmp38 = null;
       if (null != type.content_inventory_entry) {
         ({ id: obj17.id, content_inventory_entry: obj17.contentInventoryEntry } = type);
-        tmp38 = { type: tmp(2124).ComponentType.CONTENT_INVENTORY_ENTRY, id: null, contentInventoryEntry: null };
-        const obj75 = { type: tmp(2124).ComponentType.CONTENT_INVENTORY_ENTRY, id: null, contentInventoryEntry: null };
+        tmp38 = { type: tmp(2125).ComponentType.CONTENT_INVENTORY_ENTRY, id: null, contentInventoryEntry: null };
+        const obj75 = { type: tmp(2125).ComponentType.CONTENT_INVENTORY_ENTRY, id: null, contentInventoryEntry: null };
       }
       return tmp38;
-    } else if (tmp(2124).ComponentType.CONTAINER === type2) {
+    } else if (tmp(2125).ComponentType.CONTAINER === type2) {
       const components2 = type.components;
       const mapped2 = components2.map(getChildComponent);
-      const obj76 = { type: tmp(2124).ComponentType.CONTAINER, id: null, accentColor: null, spoiler: null, components: found2 };
+      const obj76 = { type: tmp(2125).ComponentType.CONTAINER, id: null, accentColor: null, spoiler: null, components: found2 };
       found2 = mapped2.filter(tmp(1258).isNotNullish);
       ({ id: obj16.id, accent_color: obj16.accentColor, spoiler: obj16.spoiler } = type);
       return obj76;
-    } else if (tmp(2124).ComponentType.LABEL === type2) {
+    } else if (tmp(2125).ComponentType.LABEL === type2) {
       const tmp33 = transformComponent(type.component);
       let tmp35 = null;
       if (null != tmp33) {
@@ -360,11 +360,11 @@ function transformComponent(type) {
       let tmp36 = null;
       if (null != tmp35) {
         ({ id: obj15.id, label: obj15.label, description: obj15.description } = type);
-        tmp36 = { type: tmp(2124).ComponentType.LABEL, id: null, label: null, description: null, component: tmp35 };
-        const obj77 = { type: tmp(2124).ComponentType.LABEL, id: null, label: null, description: null, component: tmp35 };
+        tmp36 = { type: tmp(2125).ComponentType.LABEL, id: null, label: null, description: null, component: tmp35 };
+        const obj77 = { type: tmp(2125).ComponentType.LABEL, id: null, label: null, description: null, component: tmp35 };
       }
       return tmp36;
-    } else if (tmp(2124).ComponentType.FILE_UPLOAD === type2) {
+    } else if (tmp(2125).ComponentType.FILE_UPLOAD === type2) {
       const obj78 = { type: null, id: null, customId: null, disabled: null, required: required4, minValues: null, maxValues: null, fileTypes: null };
       ({ type: obj14.type, id: obj14.id, custom_id: obj14.customId, disabled: obj14.disabled, required: required4 } = type);
       if (required4 == null) {
@@ -372,7 +372,7 @@ function transformComponent(type) {
       }
       ({ min_values: obj14.minValues, max_values: obj14.maxValues, file_types: obj14.fileTypes } = type);
       return obj78;
-    } else if (tmp(2124).ComponentType.CHECKPOINT_CARD === type2) {
+    } else if (tmp(2125).ComponentType.CHECKPOINT_CARD === type2) {
       let tmp29;
       const checkpoint_data = type.checkpoint_data;
       const version = checkpoint_data.version;
@@ -380,11 +380,11 @@ function transformComponent(type) {
         ({ type: obj12.type, id: obj12.id } = type);
         const obj79 = { type: null, id: null, checkpointData: tmpResult5.transformCheckpoint2025CardComponent(checkpoint_data) };
         tmp29 = obj79;
-        tmpResult5 = tmp(6252);
+        tmpResult5 = tmp(6267);
       } else {
         tmp29 = null;
         if (tmp27.V2026 === version) {
-          const tmpResult6 = tmp(6265);
+          const tmpResult6 = tmp(6280);
           const result = tmpResult6.transformCheckpoint2026CardComponent(checkpoint_data);
           let tmp30 = null;
           if (null != result) {
@@ -396,27 +396,27 @@ function transformComponent(type) {
         }
       }
       return tmp29;
-    } else if (tmp(2124).ComponentType.RADIO_GROUP === type2) {
+    } else if (tmp(2125).ComponentType.RADIO_GROUP === type2) {
       const obj81 = { type: null, id: null, customId: null, options: null, required: required3 };
       ({ type: obj10.type, id: obj10.id, custom_id: obj10.customId, options: obj10.options, required: required3 } = type);
       if (required3 == null) {
         required3 = false;
       }
       return obj81;
-    } else if (tmp(2124).ComponentType.CHECKBOX_GROUP === type2) {
+    } else if (tmp(2125).ComponentType.CHECKBOX_GROUP === type2) {
       const obj82 = { type: null, id: null, customId: null, options: null, minValues: null, maxValues: null, required: required2 };
       ({ type: obj9.type, id: obj9.id, custom_id: obj9.customId, options: obj9.options, min_values: obj9.minValues, max_values: obj9.maxValues, required: required2 } = type);
       if (required2 == null) {
         required2 = false;
       }
       return obj82;
-    } else if (tmp(2124).ComponentType.CHECKBOX === type2) {
+    } else if (tmp(2125).ComponentType.CHECKBOX === type2) {
       const obj83 = { type: null, id: null, customId: null, default: null };
       ({ type: obj8.type, id: obj8.id, custom_id: obj8.customId, default: obj8.default } = type);
       return obj83;
-    } else if (tmp(2124).ComponentType.COLLAPSIBLE === type2) {
+    } else if (tmp(2125).ComponentType.COLLAPSIBLE === type2) {
       const items1 = type.items;
-      const obj84 = { type: tmp(2124).ComponentType.COLLAPSIBLE, id: type.id, items: mapped3 };
+      const obj84 = { type: tmp(2125).ComponentType.COLLAPSIBLE, id: type.id, items: mapped3 };
       mapped3 = items1.map((label) => {
         let flag;
         let mapped;
@@ -430,7 +430,7 @@ function transformComponent(type) {
         return obj;
       });
       return obj84;
-    } else if (tmp(2124).ComponentType.OVERFLOW_MENU === type2) {
+    } else if (tmp(2125).ComponentType.OVERFLOW_MENU === type2) {
       const groups = type.groups;
       const mapped4 = groups.map((label) => {
         let mapped;
@@ -442,13 +442,13 @@ function transformComponent(type) {
       const found3 = mapped4.filter((components) => components.components.length > 0);
       let tmp23 = null;
       if (0 !== found3.length) {
-        tmp23 = { type: tmp(2124).ComponentType.OVERFLOW_MENU, id: type.id, groups: found3 };
-        const obj85 = { type: tmp(2124).ComponentType.OVERFLOW_MENU, id: type.id, groups: found3 };
+        tmp23 = { type: tmp(2125).ComponentType.OVERFLOW_MENU, id: type.id, groups: found3 };
+        const obj85 = { type: tmp(2125).ComponentType.OVERFLOW_MENU, id: type.id, groups: found3 };
       }
       return tmp23;
-    } else if (tmp(2124).ComponentType.MENU_ACTION_ITEM === type2) {
+    } else if (tmp(2125).ComponentType.MENU_ACTION_ITEM === type2) {
       ({ id: obj3.id, custom_id: obj3.customId, disabled: obj3.disabled, label: obj3.label, style: obj3.style, description: obj3.description, url: obj3.url } = type);
-      const obj86 = { type: tmp(2124).ComponentType.MENU_ACTION_ITEM, id: null, customId: null, disabled: null, label: null, style: null, description: null, url: null, emoji: tmp18 };
+      const obj86 = { type: tmp(2125).ComponentType.MENU_ACTION_ITEM, id: null, customId: null, disabled: null, label: null, style: null, description: null, url: null, emoji: tmp18 };
       tmp18 = undefined;
       if (null != type.emoji) {
         let emoji = type.emoji;
@@ -472,14 +472,14 @@ function transformComponent(type) {
         }
       }
       return obj86;
-    } else if (tmp(2124).ComponentType.COLOR_PICKER === type2) {
+    } else if (tmp(2125).ComponentType.COLOR_PICKER === type2) {
       const obj89 = { type: null, id: null, customId: null, required, default: type.default };
       ({ type: obj2.type, id: obj2.id, custom_id: obj2.customId, required } = type);
       if (required == null) {
         required = false;
       }
       return obj89;
-    } else if (tmp(2124).ComponentType.SECTION_V2 === type2) {
+    } else if (tmp(2125).ComponentType.SECTION_V2 === type2) {
       const components3 = type.components;
       const mapped5 = components3.map(getChildComponent);
       const found4 = mapped5.filter(tmp(1258).isNotNullish);
@@ -504,7 +504,7 @@ function transformComponent(type) {
           }
           tmp11 = tmp14;
         }
-        let obj = { type: tmp(2124).ComponentType.SECTION_V2, id: type.id, components: found4, leadingAccessory: tmp10, trailingAccessory: tmp11 };
+        let obj = { type: tmp(2125).ComponentType.SECTION_V2, id: type.id, components: found4, leadingAccessory: tmp10, trailingAccessory: tmp11 };
         return obj;
       }
     } else {
@@ -621,7 +621,7 @@ export function getFirstInteractionComponentMedia(components) {
       if (null == first) {
         continue;
       } else {
-        let tmp4Result = tmp4(6250);
+        let tmp4Result = tmp4(6265);
         let unfurledMediaItemType = tmp4Result.getUnfurledMediaItemType(tmp14.media);
         if ("INVALID" !== unfurledMediaItemType) {
           let obj2 = { type: tmp17, alt: tmp14.description };
@@ -630,8 +630,8 @@ export function getFirstInteractionComponentMedia(components) {
           return obj2;
         }
       }
-    } else if (tmp3.type === tmp4(2124).ComponentType.THUMBNAIL) {
-      let tmp4Result2 = tmp4(6250);
+    } else if (tmp3.type === tmp4(2125).ComponentType.THUMBNAIL) {
+      let tmp4Result2 = tmp4(6265);
       let unfurledMediaItemType1 = tmp4Result2.getUnfurledMediaItemType(tmp3.media);
       if ("INVALID" !== unfurledMediaItemType1) {
         let obj3 = { type: tmp25, alt: tmp3.description };
@@ -706,7 +706,7 @@ export function isActionComponent(type) {
                                                 if (Server.ComponentType.CHECKPOINT_CARD !== type) {
                                                   if (Server.ComponentType.COLLAPSIBLE !== type) {
                                                     if (Server.ComponentType.OVERFLOW_MENU !== type) {
-                                                      const SECTION_V2 = tmp(2124).ComponentType.SECTION_V2;
+                                                      const SECTION_V2 = tmp(2125).ComponentType.SECTION_V2;
                                                     }
                                                   }
                                                 }

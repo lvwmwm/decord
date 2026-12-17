@@ -1,19 +1,19 @@
-// Module ID: 15964
-// Function ID: 15965
+// Module ID: 16003
+// Function ID: 16004
 // Name: WishlistUtils
-// Dependencies: [32, 2174, 8876, 8877, 8878, 1071, 1392, 1114, 7826, 2]
-// Exports: buildReorderedWishlistData, createNitroSuggestedSku, isEligibleWishlistItemOnMobile
+// Dependencies: [32, 2175, 8886, 8887, 8888, 1071, 1393, 1114, 7841, 2]
+// Exports: buildReorderedWishlistData, createNitroSuggestedSku, getRemoveFromWishlistAccessibilityLabel, getWishlistItemAccessibilityLabel, isEligibleWishlistItemOnMobile
 
-// Module 15964 (WishlistUtils)
+// Module 16003 (WishlistUtils)
 import Constants from "Constants" /* 1071 */;
-import intl2 from "intl" /* 1114 */;
-import PremiumConstants from "PremiumConstants" /* 1392 */;
-import StorefrontUtils from "StorefrontUtils" /* 7826 */;
-import CollectiblesWishlistItemRecord from "CollectiblesWishlistItemRecord" /* 8876 */;
-import PremiumWishlistItemRecord from "PremiumWishlistItemRecord" /* 8877 */;
-import SKUWishlistItemRecord from "SKUWishlistItemRecord" /* 8878 */;
+import intl3 from "intl" /* 1114 */;
+import PremiumConstants from "PremiumConstants" /* 1393 */;
+import StorefrontUtils from "StorefrontUtils" /* 7841 */;
+import CollectiblesWishlistItemRecord from "CollectiblesWishlistItemRecord" /* 8886 */;
+import PremiumWishlistItemRecord from "PremiumWishlistItemRecord" /* 8887 */;
+import SKUWishlistItemRecord from "SKUWishlistItemRecord" /* 8888 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import SKURecord from "SKURecord" /* 2174 */;
+import SKURecord from "SKURecord" /* 2175 */;
 import size from "module_2" /* 2 */;
 
 let closure_4 = CollectiblesWishlistItemRecord.isCollectiblesWishlistItemRecord;
@@ -25,8 +25,8 @@ const result = size.fileFinishedImporting("modules/wishlists/WishlistUtils.tsx")
 
 export function createNitroSuggestedSku() {
   let intl;
-  const obj = { id: PremiumSubscriptionSKUs.TIER_2, productLine: SKUProductLines.PREMIUM, name: intl.string(intl2.t.lG6a5x), features: new Set(), genres: new Set(), manifests: [], availableRegions: [], locales: [], bundledSkuIds: [], selectedOptions: [], eligibleOffers: [], prices: {} };
-  intl = intl2.intl;
+  const obj = { id: PremiumSubscriptionSKUs.TIER_2, productLine: SKUProductLines.PREMIUM, name: intl.string(intl3.t.lG6a5x), features: new Set(), genres: new Set(), manifests: [], availableRegions: [], locales: [], bundledSkuIds: [], selectedOptions: [], eligibleOffers: [], prices: {} };
+  intl = intl3.intl;
   new Set();
   new Set();
   const tmp3 = new SKURecord(obj);
@@ -47,19 +47,43 @@ export function isEligibleWishlistItemOnMobile(sku, isWishlistOwner) {
   }
   tmp2 = closure_4(sku) || closure_5(sku);
 }
-export function buildReorderedWishlistData(set, arg1, arg2, arg3) {
+export function getWishlistItemAccessibilityLabel(value) {
+  let combined;
+  const skuName = value.skuName;
+  if (value.isOwned) {
+    const intl = intl3.intl;
+    const _HermesInternal = HermesInternal;
+    combined = "" + skuName + ", " + intl.string(intl3.t["6cfuDj"]);
+  } else {
+    combined = skuName;
+  }
+  return combined;
+}
+export function getRemoveFromWishlistAccessibilityLabel(value) {
+  const intl = intl3.intl;
+  const obj = { productName: value.skuName };
+  const formatToPlainStringResult = intl.formatToPlainString(intl3.t["IBBF8/"], obj);
+  let combined = formatToPlainStringResult;
+  if (value.isOwned) {
+    const intl2 = tmp(1114).intl;
+    const _HermesInternal = HermesInternal;
+    combined = "" + formatToPlainStringResult + ", " + intl2.string(tmp(1114).t["6cfuDj"]);
+  }
+  return combined;
+}
+export function buildReorderedWishlistData(wishlist, items, findIndexResult, findIndexResult1) {
   let skuId2;
   let skuId3;
-  if (arg2 < arg3) {
+  if (findIndexResult < findIndexResult1) {
     let skuId;
-    if (arg1[arg3] != null) {
+    if (items[findIndexResult1] != null) {
       skuId = tmp6.skuId;
     }
     if (skuId == null) {
       skuId = null;
     }
     let skuId1;
-    if (arg1[arg3 + 1] != null) {
+    if (items[findIndexResult1 + 1] != null) {
       skuId1 = tmp9.skuId;
     }
     if (skuId1 == null) {
@@ -69,22 +93,22 @@ export function buildReorderedWishlistData(set, arg1, arg2, arg3) {
     skuId2 = skuId;
   } else {
     skuId2 = undefined;
-    if (arg1[arg3 - 1] != null) {
+    if (items[findIndexResult1 - 1] != null) {
       skuId2 = tmp.skuId;
     }
     if (skuId2 == null) {
       skuId2 = null;
     }
     skuId3 = undefined;
-    if (arg1[arg3] != null) {
+    if (items[findIndexResult1] != null) {
       skuId3 = tmp4.skuId;
     }
     if (skuId3 == null) {
       skuId3 = null;
     }
   }
-  const items = [...arg1];
-  items.splice(arg3, 0, _slicedToArray(items.splice(arg2, 1), 1)[0]);
-  const obj = { newWishlistData: set.set("items", items), previousSkuId: skuId2, nextSkuId: skuId3 };
+  items = [...items];
+  items.splice(findIndexResult1, 0, _slicedToArray(items.splice(findIndexResult, 1), 1)[0]);
+  const obj = { newWishlistData: wishlist.set("items", items), previousSkuId: skuId2, nextSkuId: skuId3 };
   return obj;
 }

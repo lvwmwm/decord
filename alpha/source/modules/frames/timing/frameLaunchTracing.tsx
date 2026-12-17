@@ -1,12 +1,12 @@
-// Module ID: 7909
-// Function ID: 7910
+// Module ID: 7924
+// Function ID: 7925
 // Name: frameLaunchTracing
-// Dependencies: [7910, 5138, 2]
+// Dependencies: [7925, 5143, 2]
 // Exports: getLaunchTraceGrant, isLaunchTracingEnabled
 
-// Module 7909 (frameLaunchTracing)
-import UserSettings from "UserSettings" /* 5138 */;
-import FrameTraceGrantStore from "FrameTraceGrantStore" /* 7910 */;
+// Module 7924 (frameLaunchTracing)
+import UserSettings from "UserSettings" /* 5143 */;
+import FrameTraceGrantStore from "FrameTraceGrantStore" /* 7925 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/frames/timing/frameLaunchTracing.tsx");

@@ -1,10 +1,10 @@
-// Module ID: 7840
-// Function ID: 7841
+// Module ID: 7855
+// Function ID: 7856
 // Name: BulkRoleActionsExperiment
-// Dependencies: [1454, 2]
+// Dependencies: [1455, 2]
 
-// Module 7840 (BulkRoleActionsExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 7855 (BulkRoleActionsExperiment)
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 const obj = { kind: "guild", name: "2026-10-guild-bulk-role-actions", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } };

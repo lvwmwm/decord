@@ -1,26 +1,26 @@
-// Module ID: 18325
-// Function ID: 18326
+// Module ID: 18364
+// Function ID: 18365
 // Name: DevWidget
-// Dependencies: [19, 9821, 573, 21, 5310, 575, 1660, 11800, 13154, 7094, 1713, 5842, 5848, 6936, 16654, 17873, 18326, 17872, 2]
+// Dependencies: [19, 9831, 573, 21, 5315, 575, 1661, 11810, 13220, 7109, 1714, 5857, 5863, 6951, 16690, 17909, 18365, 17908, 2]
 // Exports: default
 
-// Module 18325 (DevWidget)
+// Module 18364 (DevWidget)
 import Constants from "Constants" /* 573 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1660 from "module_1660" /* 1660 */;
-import _mod1713 from "module_1713" /* 1713 */;
-import spring_spring from "spring/spring" /* 5842 */;
-import springPresets from "springPresets" /* 5848 */;
-import Pressables from "Pressables" /* 6936 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7094 */;
-import useSafeAreaInsetsSharedValueDefault from "useSafeAreaInsetsSharedValue" /* 11800 */;
-import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 13154 */;
-import StaffBadgeIcon from "StaffBadgeIcon" /* 17873 */;
-import VEVOODefault from "VEVOO" /* 18326 */;
+import _mod1661 from "module_1661" /* 1661 */;
+import _mod1714 from "module_1714" /* 1714 */;
+import spring_spring from "spring/spring" /* 5857 */;
+import springPresets from "springPresets" /* 5863 */;
+import Pressables from "Pressables" /* 6951 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7109 */;
+import useSafeAreaInsetsSharedValueDefault from "useSafeAreaInsetsSharedValue" /* 11810 */;
+import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 13220 */;
+import StaffBadgeIcon from "StaffBadgeIcon" /* 17909 */;
+import VEVOODefault from "VEVOO" /* 18365 */;
 import react from "react" /* 19 */;
-import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9821 */;
+import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9831 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -31,7 +31,7 @@ let metroImportDefault;
 let metroRequire;
 let size;
 let tmp6;
-const _modDef1660 = tmp6(1660);
+const _modDef1661 = tmp6(1661);
 function DraggableContainer(arg0) {
   let children;
   let contentHeight;
@@ -77,15 +77,15 @@ function DraggableContainer(arg0) {
   }
   ({ onChangePosition, children } = arg0);
   const tmp = closure_9();
-  let obj = _mod1660;
+  let obj = _mod1661;
   const sharedValue = obj.useSharedValue(x.get());
-  const obj2 = _mod1660;
+  const obj2 = _mod1661;
   const sharedValue1 = obj2.useSharedValue(y.get());
   const tmp7 = useSafeAreaInsetsSharedValueDefault();
   const tmp8 = useWindowDimensionsSharedValueDefault();
   let items = [closure_10, tmp8, tmp7, , , , ];
   const useCallback = react.useCallback;
-  items[3] = _mod1660.clamp;
+  items[3] = _mod1661.clamp;
   items[4] = dragBoundsPadding;
   items[5] = contentWidth;
   items[6] = contentHeight;
@@ -153,7 +153,7 @@ function DraggableContainer(arg0) {
   DevWidgetTsx3.__initData = tmp24;
   const items7 = [closure_13, , , , ];
   const usePanGesture = tmp2Result.usePanGesture;
-  items7[1] = _mod1713.scheduleOnRN;
+  items7[1] = _mod1714.scheduleOnRN;
   items7[2] = onChangePosition;
   items7[3] = x;
   items7[4] = y;
@@ -175,8 +175,8 @@ function DraggableContainer(arg0) {
   DevWidgetTsx4.__initData = tmp30;
   const panGesture = usePanGesture(obj3);
   const items9 = [closure_14, callback, x, y, , ];
-  const useAnimatedStyle = _mod1660.useAnimatedStyle;
-  _mod1660;
+  const useAnimatedStyle = _mod1661.useAnimatedStyle;
+  _mod1661;
   items9[4] = spring_spring.withSpring;
   items9[5] = springPresets.springUnclamped;
   c0 = undefined;
@@ -204,8 +204,8 @@ function DraggableContainer(arg0) {
   DevWidgetTsx5.__workletHash = 4562461506226;
   DevWidgetTsx5.__initData = tmp37;
   const animatedStyle = useAnimatedStyle(DevWidgetTsx5);
-  const obj4 = { gesture: panGesture, children: metroRequire(_modDef1660.View, obj5) };
-  const GestureDetector = tmp2(7094).GestureDetector;
+  const obj4 = { gesture: panGesture, children: metroRequire(_modDef1661.View, obj5) };
+  const GestureDetector = tmp2(7109).GestureDetector;
   obj5 = { style: items11, children };
   items11 = [tmp.widgetContainer, animatedStyle];
   return metroRequire(GestureDetector, obj4);
@@ -243,9 +243,9 @@ let result = size.fileFinishedImporting("modules/devtools/native/components/DevW
 
 export default function DevWidget() {
   let items;
-  let obj = _mod1660;
+  let obj = _mod1661;
   const sharedValue = obj.useSharedValue(DevToolsSettingsStore.devWidgetPosition.x);
-  let obj2 = _mod1660;
+  let obj2 = _mod1661;
   const sharedValue1 = obj2.useSharedValue(DevToolsSettingsStore.devWidgetPosition.y);
   const obj3 = { children: items };
   items = [metroRequire(VEVOODefault, { x: sharedValue, y: sharedValue1 }), ];

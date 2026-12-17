@@ -1,10 +1,10 @@
-// Module ID: 21312
-// Function ID: 21313
+// Module ID: 21356
+// Function ID: 21357
 // Name: executeHeadlessTask
-// Dependencies: [5, 17, 502, 20424, 1071, 3, 1245, 11157, 15, 9, 15706, 1259, 1267, 20527, 5157, 2]
+// Dependencies: [5, 17, 502, 20453, 1071, 3, 1245, 11167, 15, 9, 15743, 1259, 1267, 20556, 5162, 2]
 // Exports: default
 
-// Module 21312 (executeHeadlessTask)
+// Module 21356 (executeHeadlessTask)
 import LoggerDefault from "Logger" /* 3 */;
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import fast_connect from "fast_connect" /* 15 */;
@@ -12,11 +12,11 @@ import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import RequestGatewaySocketAll from "RequestGatewaySocket" /* 11157 */;
-import PauseGatewaySocketAll from "PauseGatewaySocket" /* 15706 */;
+import RequestGatewaySocketAll from "RequestGatewaySocket" /* 11167 */;
+import PauseGatewaySocketAll from "PauseGatewaySocket" /* 15743 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import NativeAppStartup from "NativeAppStartup" /* 20424 */;
+import NativeAppStartup from "NativeAppStartup" /* 20453 */;
 import size from "module_2" /* 2 */;
 
 let closure_10, closure_7, closure_8, duration_ms, value2;
@@ -48,7 +48,7 @@ let obj = function _executeHeadlessTask() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -360,7 +360,7 @@ let obj = function _executeHeadlessTask() {
               closure_8 = closure_10;
               value.warn("Failed to submit analytics", closure_8);
               c12 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             }
             case 13:
             {

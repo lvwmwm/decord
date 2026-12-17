@@ -1,15 +1,15 @@
-// Module ID: 12127
-// Function ID: 12128
+// Module ID: 12138
+// Function ID: 12139
 // Name: lurkGuildFromRoute
-// Dependencies: [5, 502, 5174, 6705, 5360, 2]
+// Dependencies: [5, 502, 5179, 6720, 5187, 5365, 2]
 // Exports: default
 
-// Module 12127 (lurkGuildFromRoute)
-import RouteUtils from "RouteUtils" /* 5360 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6705 */;
+// Module 12138 (lurkGuildFromRoute)
+import PseudoGuildLookup from "PseudoGuildLookup" /* 5187 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6720 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildStore from "GuildStore" /* 5174 */;
+import GuildStore from "GuildStore" /* 5179 */;
 import size from "module_2" /* 2 */;
 
 let c6, c7, closure_4;
@@ -28,7 +28,7 @@ let obj = function _lurk() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c5;
@@ -121,29 +121,35 @@ let obj = function _lurk() {
 const map = new Map();
 let result = size.fileFinishedImporting("modules/lurker_mode/lurkGuildFromRoute.tsx");
 
-export default function lurkGuildFromRoute(guildId) {
+export default function lurkGuildFromRoute(id) {
   function lurk() {
     return obj(...arguments);
   }
-  if (null != GuildStore.getGuild(guildId)) {
+  if (null != GuildStore.getGuild(id)) {
     return Promise.resolve(true);
   } else {
-    const sessionId = AuthenticationStore.getSessionId();
-    const obj2 = RouteUtils;
-    if (obj2.isValidGuildId(guildId)) {
-      if (null != sessionId) {
-        const _HermesInternal = HermesInternal;
-        const combined = "" + sessionId + ":" + guildId;
-        obj = map;
-        let value = map.get(combined);
-        if (null == value) {
-          const tmp4 = lurk(guildId, combined);
-          const result = obj.set(combined, tmp4);
-          value = tmp4;
+    const obj3 = PseudoGuildLookup;
+    const tmp11 = require;
+    if (obj3.isPseudoGuildViewId(id)) {
+      return Promise.resolve(false);
+    } else {
+      const sessionId = AuthenticationStore.getSessionId();
+      const tmp11Result = tmp11(5365);
+      if (tmp11Result.isValidGuildId(id)) {
+        if (null != sessionId) {
+          const _HermesInternal = HermesInternal;
+          const combined = "" + sessionId + ":" + id;
+          let value = map.get(combined);
+          const obj2 = map;
+          if (null == value) {
+            const tmp6 = lurk(id, combined);
+            const result = obj2.set(combined, tmp6);
+            value = tmp6;
+          }
+          return value;
         }
-        return value;
       }
+      return Promise.resolve(false);
     }
-    return Promise.resolve(false);
   }
 };

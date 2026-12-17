@@ -1,37 +1,37 @@
-// Module ID: 9104
-// Function ID: 9105
+// Module ID: 9114
+// Function ID: 9115
 // Name: ForwardModal
-// Dependencies: [5, 32, 19, 17, 8515, 9062, 5162, 6238, 9091, 9105, 9106, 21, 5310, 575, 1501, 9107, 504, 9102, 9101, 6961, 9124, 6022, 1114, 1258, 9127, 5753, 9128, 9129, 5871, 9163, 9164, 5918, 5742, 5743, 6021, 7771, 1382, 9167, 7991, 6036, 10700, 13963, 14852, 13973, 2]
+// Dependencies: [5, 32, 19, 17, 8525, 9072, 5167, 6253, 9101, 9115, 9116, 21, 5315, 575, 1502, 9117, 504, 9112, 9111, 6976, 9134, 6037, 1114, 1258, 9137, 5768, 9138, 9139, 5886, 9173, 9174, 5934, 5757, 5758, 6036, 7786, 1382, 9177, 8007, 6051, 10710, 14030, 14891, 14040, 2]
 // Exports: default
 
-// Module 9104 (ForwardModal)
+// Module 9114 (ForwardModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import HapticUtils from "HapticUtils" /* 5742 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5743 */;
-import ChannelUtils from "ChannelUtils" /* 5918 */;
-import ToastUtils from "ToastUtils" /* 6021 */;
-import LinkIcon from "LinkIcon" /* 6036 */;
-import ClipboardUtils from "ClipboardUtils" /* 7771 */;
-import HeaderActionButton2 from "HeaderActionButton" /* 7991 */;
-import ForwardModalUtils from "ForwardModalUtils" /* 9101 */;
-import ForwardingAnalyticsUtils from "ForwardingAnalyticsUtils" /* 9102 */;
-import ForwardConstants from "ForwardConstants" /* 9105 */;
-import UserRowConstants from "UserRowConstants" /* 9106 */;
-import formatResults from "formatResults" /* 9107 */;
-import ForwardDestinationUtils from "ForwardDestinationUtils" /* 9124 */;
+import HapticUtils from "HapticUtils" /* 5757 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5758 */;
+import ChannelUtils from "ChannelUtils" /* 5934 */;
+import ToastUtils from "ToastUtils" /* 6036 */;
+import LinkIcon from "LinkIcon" /* 6051 */;
+import ClipboardUtils from "ClipboardUtils" /* 7786 */;
+import HeaderActionButton2 from "HeaderActionButton" /* 8007 */;
+import ForwardModalUtils from "ForwardModalUtils" /* 9111 */;
+import ForwardingAnalyticsUtils from "ForwardingAnalyticsUtils" /* 9112 */;
+import ForwardConstants from "ForwardConstants" /* 9115 */;
+import UserRowConstants from "UserRowConstants" /* 9116 */;
+import formatResults from "formatResults" /* 9117 */;
+import ForwardDestinationUtils from "ForwardDestinationUtils" /* 9134 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ConversationStore from "ConversationStore" /* 8515 */;
-import ICYMIStore from "ICYMIStore" /* 9062 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import MessageStore from "MessageStore" /* 6238 */;
-import MessagePreviewStore from "MessagePreviewStore" /* 9091 */;
+import ConversationStore from "ConversationStore" /* 8525 */;
+import ICYMIStore from "ICYMIStore" /* 9072 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import MessageStore from "MessageStore" /* 6253 */;
+import MessagePreviewStore from "MessagePreviewStore" /* 9101 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let failedDestinations;
@@ -205,7 +205,7 @@ export default function ForwardModal(message) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -362,7 +362,7 @@ export default function ForwardModal(message) {
             }
           }
           c4 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         } catch (tmp94) {
           c4 = 3;
           throw tmp94;

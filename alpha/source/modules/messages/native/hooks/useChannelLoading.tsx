@@ -1,13 +1,13 @@
-// Module ID: 12018
-// Function ID: 12019
+// Module ID: 12029
+// Function ID: 12030
 // Name: useChannelLoading
-// Dependencies: [32, 19, 12019, 11618, 5841, 2]
+// Dependencies: [32, 19, 12030, 11628, 5856, 2]
 // Exports: default
 
-// Module 12018 (useChannelLoading)
-import reactDefault from "react" /* 5841 */;
-import messages_MessagesUtils from "messages/MessagesUtils" /* 11618 */;
-import ChannelLatestMessageLoadingStatsManagerDefault from "ChannelLatestMessageLoadingStatsManager" /* 12019 */;
+// Module 12029 (useChannelLoading)
+import reactDefault from "react" /* 5856 */;
+import messages_MessagesUtils from "messages/MessagesUtils" /* 11628 */;
+import ChannelLatestMessageLoadingStatsManagerDefault from "ChannelLatestMessageLoadingStatsManager" /* 12030 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

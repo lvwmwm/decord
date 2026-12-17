@@ -1,24 +1,24 @@
-// Module ID: 15473
-// Function ID: 15474
+// Module ID: 15510
+// Function ID: 15511
 // Name: AccountSwitcherListItem
-// Dependencies: [19, 17, 1409, 5366, 1390, 13511, 21, 5310, 504, 7753, 575, 6044, 5831, 1114, 6936, 5371, 1189, 5365, 2]
+// Dependencies: [19, 17, 1410, 5371, 1391, 13577, 21, 5315, 504, 7768, 575, 6059, 5846, 1114, 6951, 5376, 1189, 5370, 2]
 // Exports: default
 
-// Module 15473 (AccountSwitcherListItem)
+// Module 15510 (AccountSwitcherListItem)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
-import UserUtilsDefault from "UserUtils" /* 5365 */;
-import react_native from "react-native" /* 5371 */;
-import MultiAccountStore from "MultiAccountStore" /* 13511 */;
+import UserUtilsDefault from "UserUtils" /* 5370 */;
+import react_native from "react-native" /* 5376 */;
+import MultiAccountStore from "MultiAccountStore" /* 13577 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
-import UserRecord from "UserRecord" /* 1409 */;
-import StreamerModeStore from "StreamerModeStore" /* 5366 */;
-import UserStore from "UserStore" /* 1390 */;
+import UserRecord from "UserRecord" /* 1410 */;
+import StreamerModeStore from "StreamerModeStore" /* 5371 */;
+import UserStore from "UserStore" /* 1391 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -40,13 +40,13 @@ class AccountStatusIcon {
     }
     if (id === id1) {
       const obj2 = { color: nativeDefault.colors.TEXT_BRAND };
-      const CircleCheckIcon = tmp(7753).CircleCheckIcon;
+      const CircleCheckIcon = tmp(7768).CircleCheckIcon;
       tmp6 = React4(CircleCheckIcon, obj2);
     } else {
       tmp6 = null;
       if (user.tokenStatus === MultiAccountTokenStatus.INVALID) {
         const obj3 = { color: nativeDefault.colors.ICON_FEEDBACK_CRITICAL };
-        const CircleInformationIcon = tmp(6044).CircleInformationIcon;
+        const CircleInformationIcon = tmp(6059).CircleInformationIcon;
         tmp6 = React4(CircleInformationIcon, obj3);
       }
     }
@@ -101,14 +101,14 @@ export default function AccountSwitcherListItem(arg0) {
     let PressableOpacity;
     if (showActiveAccountLabel) {
       const obj4 = { variant: "body-sm/semibold", color: "text-brand", children: intl.string(intl4.t.seV8yt) };
-      const Text = tmp2(5831).Text;
+      const Text = tmp2(5846).Text;
       intl = tmp2(1114).intl;
       tmp8 = React4(Text, obj4);
     }
     if (null == onPressUser) {
       PressableOpacity = _false;
     } else {
-      PressableOpacity = tmp2(6936).PressableOpacity;
+      PressableOpacity = tmp2(6951).PressableOpacity;
     }
     const obj5 = { selected: id === id1 };
     const tmp2Result = react_native;
@@ -128,7 +128,7 @@ export default function AccountSwitcherListItem(arg0) {
     const obj10 = { style: tmp.accountListTag, children: items5 };
     const obj11 = { style: tmp.tagContainer, children: items4 };
     const obj12 = { variant: "body-md/semibold", color: "text-default", style: tmp.username, lineClamp: 1, children: getUserTag(obj3, obj13) };
-    const Text2 = tmp2(5831).Text;
+    const Text2 = tmp2(5846).Text;
     let str = "always";
     getUserTag = UserUtilsDefault.getUserTag;
     UserUtilsDefault;
@@ -141,7 +141,7 @@ export default function AccountSwitcherListItem(arg0) {
     if (tmp18Result) {
       const _HermesInternal = HermesInternal;
       const obj14 = { variant: "body-md/normal", color: "text-muted", children: "#" + obj3.discriminator };
-      const Text3 = tmp2(5831).Text;
+      const Text3 = tmp2(5846).Text;
       tmp18Result = tmp18(Text3, obj14);
     }
     items4[1] = tmp18Result;
@@ -158,7 +158,7 @@ export default function AccountSwitcherListItem(arg0) {
   tmp8 = null;
   if (user.tokenStatus === MultiAccountTokenStatus.INVALID) {
     const obj16 = { variant: "body-sm/semibold", color: "text-feedback-critical", children: intl3.string(intl4.t.tYX2ps) };
-    const Text4 = tmp2(5831).Text;
+    const Text4 = tmp2(5846).Text;
     intl3 = tmp2(1114).intl;
     tmp8 = React4(Text4, obj16);
   }

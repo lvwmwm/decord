@@ -1,13 +1,13 @@
-// Module ID: 7946
-// Function ID: 7947
+// Module ID: 7962
+// Function ID: 7963
 // Name: ConjureLastPublishStatusStore
-// Dependencies: [504, 558, 7898, 572, 2]
+// Dependencies: [504, 558, 7913, 572, 2]
 
-// Module 7946 (ConjureLastPublishStatusStore)
+// Module 7962 (ConjureLastPublishStatusStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import shallowEqual from "shallowEqual" /* 558 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureViewsStatus from "conjureViewsStatus" /* 7898 */;
+import conjureViewsStatus from "conjureViewsStatus" /* 7913 */;
 import size from "module_2" /* 2 */;
 
 let closure_3;
@@ -109,7 +109,7 @@ let obj2 = {
     const statuses1 = closure_3.statuses;
     const obj3 = { statuses: items.slice(-20) };
     items = [];
-    items[HermesBuiltin.arraySpread(items, statuses1.filter((projectId) => projectId.projectId !== f94946), 0)] = { projectId, status };
+    items[HermesBuiltin.arraySpread(items, statuses1.filter((projectId) => projectId.projectId !== f95150), 0)] = { projectId, status };
     closure_3 = obj3;
   },
   CONJURE_PROJECT_DELETE_SUCCESS: function handleProjectDeleteSuccess(projectId) {

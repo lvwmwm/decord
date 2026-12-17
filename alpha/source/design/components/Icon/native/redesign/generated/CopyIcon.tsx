@@ -1,14 +1,14 @@
-// Module ID: 6040
-// Function ID: 6041
+// Module ID: 6055
+// Function ID: 6056
 // Name: CopyIcon
-// Dependencies: [19, 21, 575, 6026, 6041, 2]
+// Dependencies: [19, 21, 575, 6041, 6056, 2]
 // Exports: CopyIcon
 
-// Module 6040 (CopyIcon)
+// Module 6055 (CopyIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6026 */;
-import AssetRegistry from "AssetRegistry" /* 6041 */;
+import BaseIconImage2 from "BaseIconImage" /* 6041 */;
+import AssetRegistry from "AssetRegistry" /* 6056 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

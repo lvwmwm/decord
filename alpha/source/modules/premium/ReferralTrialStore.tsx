@@ -1,15 +1,15 @@
-// Module ID: 6129
-// Function ID: 6130
+// Module ID: 6144
+// Function ID: 6145
 // Name: ReferralTrialStore
-// Dependencies: [1390, 1071, 6130, 1087, 504, 572, 2]
+// Dependencies: [1391, 1071, 6145, 1087, 504, 572, 2]
 
-// Module 6129 (ReferralTrialStore)
+// Module 6144 (ReferralTrialStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import MessageTypes from "MessageTypes" /* 1087 */;
-import ReferralTrialActionCreators from "ReferralTrialActionCreators" /* 6130 */;
-import UserStore from "UserStore" /* 1390 */;
+import ReferralTrialActionCreators from "ReferralTrialActionCreators" /* 6145 */;
+import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
 
 let closure_14;
@@ -91,7 +91,7 @@ class ReferralTrialStore extends Store {
       const referralsRemaining = obj.fetchReferralsRemaining();
     }
   }
-  getReferralsRemaining(arg0) {
+  getReferralsRemaining() {
     let obj = arg0;
     if (arg0 === undefined) {
       obj = {};

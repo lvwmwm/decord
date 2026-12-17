@@ -1,12 +1,12 @@
-// Module ID: 14918
-// Function ID: 14919
+// Module ID: 14957
+// Function ID: 14958
 // Name: getClearAfterDuration
-// Dependencies: [14914, 38, 2]
+// Dependencies: [14953, 38, 2]
 // Exports: default
 
-// Module 14918 (getClearAfterDuration)
+// Module 14957 (getClearAfterDuration)
 import _modDef38 from "module_38" /* 38 */;
-import Constants from "Constants" /* 14914 */;
+import Constants from "Constants" /* 14953 */;
 import size from "module_2" /* 2 */;
 
 const ClearAfterValues = Constants.ClearAfterValues;

@@ -1,11 +1,11 @@
-// Module ID: 10899
-// Function ID: 10900
+// Module ID: 10909
+// Function ID: 10910
 // Name: buildFavoritesSectionButtons
-// Dependencies: [5, 10881, 2126, 1114, 4031, 9970, 9968, 2]
+// Dependencies: [5, 10892, 2127, 1114, 4034, 9980, 9978, 2]
 // Exports: default
 
-// Module 10899 (buildFavoritesSectionButtons)
-import _modDef4031 from "module_4031" /* 4031 */;
+// Module 10909 (buildFavoritesSectionButtons)
+import _modDef4034 from "module_4034" /* 4034 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -26,7 +26,7 @@ let obj = function _removeChannelFromFavorites() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -56,7 +56,7 @@ let obj = function _removeChannelFromFavorites() {
         } else {
           const result = value.removeFavoriteChannel(closure_0);
           c3 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp11) {
         c3 = 3;
@@ -77,8 +77,8 @@ export default function buildFavoritesSectionButtons(channelId) {
     let tmp3;
     if (channelId.isChannelInFavorites) {
       const obj2 = {
-        label: intl2.string(_modDef4031.TN4nAX),
-        IconComponent: channelId(9970).StarIcon,
+        label: intl2.string(_modDef4034.TN4nAX),
+        IconComponent: channelId(9980).StarIcon,
         isDestructive: true,
         onPress() {
               function removeChannelFromFavorites() {
@@ -92,7 +92,7 @@ export default function buildFavoritesSectionButtons(channelId) {
     } else {
       tmp3 = null;
       if (!tmp) {
-        obj = { label: intl.string(_modDef4031.G9fGlP), IconComponent: channelId(9968).StarOutlineIcon, onPress: channelId.addToFavorites };
+        obj = { label: intl.string(_modDef4034.G9fGlP), IconComponent: channelId(9978).StarOutlineIcon, onPress: channelId.addToFavorites };
         intl = channelId(1114).intl;
         tmp3 = obj;
       }

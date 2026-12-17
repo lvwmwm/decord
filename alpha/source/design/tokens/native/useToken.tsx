@@ -1,14 +1,14 @@
-// Module ID: 5822
-// Function ID: 5823
+// Module ID: 5837
+// Function ID: 5838
 // Name: useToken
-// Dependencies: [575, 5469, 12, 5370, 2]
+// Dependencies: [575, 5475, 12, 5375, 2]
 // Exports: useToken
 
-// Module 5822 (useToken)
+// Module 5837 (useToken)
 import _modDef12 from "module_12" /* 12 */;
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 5370 */;
-import SemanticColorContext from "SemanticColorContext" /* 5469 */;
+import native from "native" /* 5375 */;
+import SemanticColorContext from "SemanticColorContext" /* 5475 */;
 import size from "module_2" /* 2 */;
 
 const map = new Map();

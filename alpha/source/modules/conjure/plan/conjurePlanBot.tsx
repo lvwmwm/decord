@@ -1,20 +1,20 @@
-// Module ID: 19560
-// Function ID: 19561
+// Module ID: 19591
+// Function ID: 19592
 // Name: conjurePlanBot
-// Dependencies: [2124, 19548, 5490, 2]
+// Dependencies: [2125, 19579, 5496, 2]
 // Exports: getConjurePlanBotExchanges, getConjurePlanBotInteraction, getConjurePlanExperienceBotExchanges, getConjurePlanSectionBotExchanges, mergeConjurePlanBotExchanges
 
-// Module 19560 (conjurePlanBot)
-import Server from "Server" /* 2124 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5490 */;
-import conjurePlanTags from "conjurePlanTags" /* 19548 */;
+// Module 19591 (conjurePlanBot)
+import Server from "Server" /* 2125 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5496 */;
+import conjurePlanTags from "conjurePlanTags" /* 19579 */;
 import size from "module_2" /* 2 */;
 
-const f120239 = (bot) => {
+const f120528 = (bot) => {
   const str = bot.bot;
   return "" !== str.trim();
 };
-const f120240 = (item) => {
+const f120529 = (item) => {
   let bot;
   let obj2;
   let user;
@@ -32,7 +32,7 @@ const f120240 = (item) => {
   }
   return obj2;
 };
-const f120241 = (kind) => {
+const f120530 = (kind) => {
   let tmp = "command" === kind.kind;
   if (!tmp) {
     tmp = "user_command" === kind.kind || "message_command" === kind.kind;
@@ -127,14 +127,14 @@ export function getConjurePlanBotInteraction(bot) {
   return tmp2;
 }
 export function getConjurePlanExperienceBotExchanges(arr) {
-  const found = arr.filter(f120239);
+  const found = arr.filter(f120528);
   const substr = found.slice(0, 3);
-  return substr.map(f120240);
+  return substr.map(f120529);
 }
 export function mergeConjurePlanBotExchanges(arr, arg1) {
   if (0 !== arg1.length) {
     let items;
-    if (!arr.some(f120241)) {
+    if (!arr.some(f120530)) {
       items = [];
       items[HermesBuiltin.arraySpread(items, arr.slice(0, 2), 0)] = arg1[0];
     }
@@ -151,15 +151,15 @@ export function getConjurePlanSectionBotExchanges(kind, arg1, arg2) {
       example_exchanges = [];
     }
     let arr2 = arg1;
-    const found = example_exchanges.filter(f120239);
+    const found = example_exchanges.filter(f120528);
     const substr = found.slice(0, 3);
-    const mapped = substr.map(f120240);
+    const mapped = substr.map(f120529);
     if (mapped.length > 0) {
       arr2 = mapped;
     }
     if (0 !== arg2.length) {
       let items;
-      if (!arr2.some(f120241)) {
+      if (!arr2.some(f120530)) {
         items = [];
         let tmp2 = items;
         items[HermesBuiltin.arraySpread(items, arr2.slice(0, 2), 0)] = arg2[0];

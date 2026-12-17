@@ -1,12 +1,12 @@
-// Module ID: 21278
-// Function ID: 21279
+// Module ID: 21322
+// Function ID: 21323
 // Name: externalFingerprint
-// Dependencies: [502, 5948, 572, 2]
+// Dependencies: [502, 5964, 572, 2]
 // Exports: default
 
-// Module 21278 (externalFingerprint)
+// Module 21322 (externalFingerprint)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import _mod5948 from "module_5948" /* 5948 */;
+import _mod5964 from "module_5964" /* 5964 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 
@@ -14,9 +14,9 @@ const result = size.fileFinishedImporting("modules/auth/externalFingerprint.tsx"
 
 export default function externalFingerprint(arg0) {
   if (!AuthenticationStore.isAuthenticated()) {
-    const parse = _mod5948.parse;
-    _mod5948;
-    const obj = _mod5948;
+    const parse = _mod5964.parse;
+    _mod5964;
+    const obj = _mod5964;
     const fingerprint = parse(obj.extract(arg0)).fingerprint;
     if (null != fingerprint) {
       const obj3 = { type: "FINGERPRINT", fingerprint };

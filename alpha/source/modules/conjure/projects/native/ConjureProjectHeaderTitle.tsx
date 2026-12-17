@@ -1,18 +1,18 @@
-// Module ID: 19339
-// Function ID: 19340
+// Module ID: 19374
+// Function ID: 19375
 // Name: ConjureProjectHeaderTitle
-// Dependencies: [19, 21, 5310, 575, 5831, 19203, 1114, 10965, 2]
+// Dependencies: [19, 21, 5315, 575, 5846, 19241, 1114, 10975, 2]
 // Exports: default
 
-// Module 19339 (ConjureProjectHeaderTitle)
+// Module 19374 (ConjureProjectHeaderTitle)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import ConjureProjectIconDefault from "ConjureProjectIcon" /* 10965 */;
-import AnimatedPressableOpacityDefault from "AnimatedPressableOpacity" /* 19203 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import ConjureProjectIconDefault from "ConjureProjectIcon" /* 10975 */;
+import AnimatedPressableOpacityDefault from "AnimatedPressableOpacity" /* 19241 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let c3;

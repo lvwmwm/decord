@@ -1,13 +1,13 @@
-// Module ID: 10936
-// Function ID: 10937
+// Module ID: 10946
+// Function ID: 10947
 // Name: conjureCopyPlan
-// Dependencies: [7934, 10904, 10937, 2]
+// Dependencies: [7950, 10914, 10947, 2]
 // Exports: conjureCopyKeepsUpdates, sendConjureCopyFirstMessage
 
-// Module 10936 (conjureCopyPlan)
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7934 */;
-import ConjureRemix from "ConjureRemix" /* 10904 */;
-import startConjureScopeMigration from "startConjureScopeMigration" /* 10937 */;
+// Module 10946 (conjureCopyPlan)
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7950 */;
+import ConjureRemix from "ConjureRemix" /* 10914 */;
+import startConjureScopeMigration from "startConjureScopeMigration" /* 10947 */;
 import size from "module_2" /* 2 */;
 
 const sendUserMessage = ConjureConnectionStore.sendUserMessage;

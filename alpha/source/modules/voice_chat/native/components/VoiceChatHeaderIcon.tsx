@@ -1,22 +1,22 @@
-// Module ID: 14592
-// Function ID: 14593
+// Module ID: 14627
+// Function ID: 14628
 // Name: VoiceChatHeaderIcon
-// Dependencies: [19, 17, 5498, 1071, 21, 5310, 575, 7013, 504, 14529, 12, 5370, 6936, 1189, 2]
+// Dependencies: [19, 17, 5504, 1071, 21, 5315, 575, 7028, 504, 14564, 12, 5375, 6951, 1189, 2]
 // Exports: VoiceChatCallScreenHeaderIcon, default, useVoiceChatMentions
 
-// Module 14592 (VoiceChatHeaderIcon)
+// Module 14627 (VoiceChatHeaderIcon)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 1189 */;
-import native2 from "native" /* 5370 */;
-import Pressables from "Pressables" /* 6936 */;
-import NavigatorConstants from "NavigatorConstants" /* 7013 */;
-import ChannelCallNavigatorIconDefault from "ChannelCallNavigatorIcon" /* 14529 */;
+import native2 from "native" /* 5375 */;
+import Pressables from "Pressables" /* 6951 */;
+import NavigatorConstants from "NavigatorConstants" /* 7028 */;
+import ChannelCallNavigatorIconDefault from "ChannelCallNavigatorIcon" /* 14564 */;
 import react from "react" /* 19 */;
-import ReadStateStore from "ReadStateStore" /* 5498 */;
+import ReadStateStore from "ReadStateStore" /* 5504 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

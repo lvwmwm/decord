@@ -1,26 +1,26 @@
-// Module ID: 14334
-// Function ID: 14335
+// Module ID: 14369
+// Function ID: 14370
 // Name: GiftSubscriptionInventoryCard
-// Dependencies: [32, 19, 17, 11927, 1390, 8473, 6699, 1392, 21, 5310, 575, 1114, 14323, 2493, 2953, 504, 5365, 6929, 11928, 6027, 14335, 5831, 7733, 6772, 14336, 2]
+// Dependencies: [32, 19, 17, 11937, 1391, 8483, 6714, 1393, 21, 5315, 575, 1114, 14358, 2494, 2956, 504, 5370, 6944, 11938, 6042, 14370, 5846, 7748, 6787, 14371, 2]
 
-// Module 14334 (GiftSubscriptionInventoryCard)
+// Module 14369 (GiftSubscriptionInventoryCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import PremiumConstants from "PremiumConstants" /* 1392 */;
-import _modDef2493 from "module_2493" /* 2493 */;
-import _modDef2953 from "module_2953" /* 2953 */;
-import FastImageDefault from "FastImage" /* 6027 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7733 */;
-import GiftCodeActionCreatorsDefault from "GiftCodeActionCreators" /* 11928 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 14335 */;
+import PremiumConstants from "PremiumConstants" /* 1393 */;
+import _modDef2494 from "module_2494" /* 2494 */;
+import _modDef2956 from "module_2956" /* 2956 */;
+import FastImageDefault from "FastImage" /* 6042 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7748 */;
+import GiftCodeActionCreatorsDefault from "GiftCodeActionCreators" /* 11938 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 14370 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import GiftCodeStore from "GiftCodeStore" /* 11927 */;
-import UserStore from "UserStore" /* 1390 */;
-import EntitlementStore from "EntitlementStore" /* 8473 */;
-import SKUStore from "SKUStore" /* 6699 */;
+import GiftCodeStore from "GiftCodeStore" /* 11937 */;
+import UserStore from "UserStore" /* 1391 */;
+import EntitlementStore from "EntitlementStore" /* 8483 */;
+import SKUStore from "SKUStore" /* 6714 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap, importDefault;
@@ -80,7 +80,7 @@ const memoResult = react.memo(function GiftSubscriptionInventoryCard(subscriptio
   let closure_7;
   const tmp = closure_13();
   let tmp2 = recipientUserId;
-  let obj = recipientUserId(14323);
+  let obj = recipientUserId(14358);
   const giftedSubscriptionRowState = obj.getGiftedSubscriptionRowState(subscription);
   recipientUserId = null;
   if ("pending" !== giftedSubscriptionRowState.kind) {
@@ -96,7 +96,7 @@ const memoResult = react.memo(function GiftSubscriptionInventoryCard(subscriptio
     return user;
   });
   ({ initialEntitlementId: c1, initialGiftCode: c2 } = subscription.giftSubscription);
-  const tmp2Result6 = tmp2(5365);
+  const tmp2Result6 = tmp2(5370);
   const userTag = tmp2Result6.useUserTag(stateFromStores, { decoration: "auto" });
   const items1 = [EntitlementStore];
   const tmp2Result7 = tmp2(504);
@@ -153,18 +153,18 @@ const memoResult = react.memo(function GiftSubscriptionInventoryCard(subscriptio
     if ("active" === kind) {
       const intl2 = tmp2(1114).intl;
       const obj3 = { renewalDate: giftedSubscriptionRowState.renewsAt };
-      formatToPlainStringResult = intl2.formatToPlainString(_modDef2493.MR4VnX, obj3);
+      formatToPlainStringResult = intl2.formatToPlainString(_modDef2494.MR4VnX, obj3);
     } else if ("canceled" === kind) {
       const intl = tmp2(1114).intl;
-      formatToPlainStringResult = intl.string(_modDef2953.bWW0Gp);
+      formatToPlainStringResult = intl.string(_modDef2956.bWW0Gp);
     } else if ("payment_failed" === kind) {
       const intl7 = tmp2(1114).intl;
-      formatToPlainStringResult = intl7.string(_modDef2953.nZIlOV);
+      formatToPlainStringResult = intl7.string(_modDef2956.nZIlOV);
     }
   }
   let tmp21 = !tmp14;
   const obj4 = { style: tmp.card, children: items7 };
-  const Card = tmp2(6929).Card;
+  const Card = tmp2(6944).Card;
   if ("pending" === giftedSubscriptionRowState.kind && null != stateFromStores1 && null != stateFromStores2) {
     tmp21 = !first1;
   }
@@ -194,10 +194,10 @@ const memoResult = react.memo(function GiftSubscriptionInventoryCard(subscriptio
   const tmp24 = FastImageDefault;
   items4 = [closure_11(tmp24, obj8), , ];
   const obj9 = { style: tmp.details, children: items5 };
-  const Text = tmp2(5831).Text;
+  const Text = tmp2(5846).Text;
   const intl4 = tmp2(1114).intl;
   const stringResult = intl4.string(tmp2(1114).t.lG6a5x);
-  const tmp2Result10 = tmp2(14323);
+  const tmp2Result10 = tmp2(14358);
   const giftSubscriptionInterval = tmp2Result10.getGiftSubscriptionInterval(subscription.planId);
   let formatToPlainString2Result = stringResult;
   if (null != giftSubscriptionInterval) {
@@ -217,15 +217,15 @@ const memoResult = react.memo(function GiftSubscriptionInventoryCard(subscriptio
   if ("pending" !== giftedSubscriptionRowState.kind) {
     tmp20Result = null;
     if (null != stateFromStores) {
-      const obj11 = { variant: "body-sm/medium", color: "text-muted", children: intl6.formatToPlainString(_modDef2953.kVUGot, obj12) };
-      const Text2 = tmp2(5831).Text;
+      const obj11 = { variant: "body-sm/medium", color: "text-muted", children: intl6.formatToPlainString(_modDef2956.kVUGot, obj12) };
+      const Text2 = tmp2(5846).Text;
       intl6 = tmp2(1114).intl;
       obj12 = { username: userTag };
       tmp20Result = tmp20(Text2, obj11);
     }
   }
   items5[1] = tmp20Result;
-  items5[2] = closure_11(tmp2(5831).Text, { variant: "body-sm/medium", color: "text-muted", children: formatToPlainStringResult });
+  items5[2] = closure_11(tmp2(5846).Text, { variant: "body-sm/medium", color: "text-muted", children: formatToPlainStringResult });
   items4[1] = closure_12(first, obj9);
   let tmp20Result4 = null;
   if ("pending" === giftedSubscriptionRowState.kind && null != stateFromStores1 && null != stateFromStores2) {
@@ -248,7 +248,7 @@ const memoResult = react.memo(function GiftSubscriptionInventoryCard(subscriptio
       let tmp20Result5 = null;
       const obj14 = { style: tmp.body, children: items8 };
       if (isFetching) {
-        tmp20Result5 = tmp20(tmp2(6772).ActivityIndicator, {});
+        tmp20Result5 = tmp20(tmp2(6787).ActivityIndicator, {});
       }
       items8 = [tmp20Result5, ];
       let tmp20Result6 = null;
@@ -258,7 +258,7 @@ const memoResult = react.memo(function GiftSubscriptionInventoryCard(subscriptio
           tmp20Result6 = null;
           if (null != stateFromStores2) {
             const obj15 = { giftCode, sku: stateFromStores2, isFirst: true, canRevoke: false, showCopy: true };
-            tmp20Result6 = tmp20(tmp23(14336), obj15);
+            tmp20Result6 = tmp20(tmp23(14371), obj15);
           }
         }
       }

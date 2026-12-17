@@ -1,18 +1,18 @@
-// Module ID: 10686
-// Function ID: 10687
+// Module ID: 10696
+// Function ID: 10697
 // Name: LockedRecipientField
-// Dependencies: [19, 17, 21, 5310, 575, 1189, 5831, 5365, 2]
+// Dependencies: [19, 17, 21, 5315, 575, 1189, 5846, 5370, 2]
 // Exports: default
 
-// Module 10686 (LockedRecipientField)
+// Module 10696 (LockedRecipientField)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import UserUtilsDefault from "UserUtils" /* 5365 */;
-import Text_Text from "Text/Text" /* 5831 */;
+import UserUtilsDefault from "UserUtils" /* 5370 */;
+import Text_Text from "Text/Text" /* 5846 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

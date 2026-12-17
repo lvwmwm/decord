@@ -1,18 +1,18 @@
-// Module ID: 12667
-// Function ID: 12668
+// Module ID: 12733
+// Function ID: 12734
 // Name: TransferOwnershipModal
-// Dependencies: [5, 19, 12668, 21, 12666, 1267, 1114, 6955, 12669, 7038, 9330, 6021, 7439, 2]
+// Dependencies: [5, 19, 12734, 21, 12732, 1267, 1114, 6970, 12735, 7053, 9340, 6036, 7454, 2]
 // Exports: default
 
-// Module 12667 (TransferOwnershipModal)
+// Module 12733 (TransferOwnershipModal)
 import Fragment from "Fragment" /* 21 */;
 import intl3 from "intl" /* 1114 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
-import NavigatorHeader from "NavigatorHeader" /* 6955 */;
-import TransferOwnershipModalActionCreatorsDefault from "TransferOwnershipModalActionCreators" /* 12666 */;
+import NavigatorHeader from "NavigatorHeader" /* 6970 */;
+import TransferOwnershipModalActionCreatorsDefault from "TransferOwnershipModalActionCreators" /* 12732 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import TransferOwnershipConstants from "TransferOwnershipConstants" /* 12668 */;
+import TransferOwnershipConstants from "TransferOwnershipConstants" /* 12734 */;
 import size from "module_2" /* 2 */;
 
 let c0;
@@ -86,7 +86,7 @@ export default function TransferOwnershipModal(guild) {
                 const obj3 = { value, done: true };
                 return obj3;
               } else {
-                return { value: "IconComponent", done: "IconComponent" };
+                return { value: "JSON", done: null };
               }
             } else {
               try {
@@ -115,7 +115,7 @@ export default function TransferOwnershipModal(guild) {
                   return obj;
                 } else {
                   c0 = 3;
-                  return { value: "IconComponent", done: "IconComponent" };
+                  return { value: "JSON", done: null };
                 }
               } catch (tmp7) {
                 c0 = 3;
@@ -149,7 +149,7 @@ export default function TransferOwnershipModal(guild) {
     obj2[CONFIRM_EMAIL_CODE] = obj5;
     return obj2;
   }, items);
-  const Navigator = guild(7439).Navigator;
+  const Navigator = guild(7454).Navigator;
   let intl = guild(1114).intl;
   return <Navigator screens={memo} initialRouteName={constants.TRANFSER_OWNERSHIP} headerBackTitle={intl.string(guild(1114).t["13/7kX"])} />;
 };

@@ -1,15 +1,15 @@
-// Module ID: 7062
-// Function ID: 7063
+// Module ID: 7077
+// Function ID: 7078
 // Name: BaseTextField
-// Dependencies: [19, 21, 1382, 7060, 5473, 7063, 7388, 5472, 2]
+// Dependencies: [19, 21, 1382, 7075, 5479, 7078, 7403, 5478, 2]
 // Exports: BaseTextField
 
-// Module 7062 (BaseTextField)
+// Module 7077 (BaseTextField)
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import mergeProps from "mergeProps" /* 5472 */;
-import useFocus from "useFocus" /* 5473 */;
-import InputFieldContainer2 from "InputFieldContainer" /* 7060 */;
-import _objectWithoutProperties from "_objectWithoutProperties" /* 7388 */;
+import mergeProps from "mergeProps" /* 5478 */;
+import useFocus from "useFocus" /* 5479 */;
+import InputFieldContainer2 from "InputFieldContainer" /* 7075 */;
+import _objectWithoutProperties from "_objectWithoutProperties" /* 7403 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -85,11 +85,11 @@ export function BaseTextField(onChangeText) {
     }
   }, items);
   const obj6 = { isFocused, children: items1 };
-  const InputFieldContainer = tmp(7060).InputFieldContainer;
+  const InputFieldContainer = tmp(7075).InputFieldContainer;
   const merged = Object.assign(iter);
   items1 = [iter.leading, , ];
   const obj7 = { value: replaced, defaultValue: replaced1, onChangeText: callback, ref: tmpResult10.mergeRefs(ref1, ref), style: items2, placeholderTextColor: inputStyles.placeholderText.color };
-  const NativeTextInput = tmp(7063).NativeTextInput;
+  const NativeTextInput = tmp(7078).NativeTextInput;
   const merged1 = Object.assign(tmp6);
   const propsForNativeTextInput = _objectWithoutProperties.propsForNativeTextInput;
   _objectWithoutProperties;

@@ -1,14 +1,14 @@
-// Module ID: 5975
-// Function ID: 5976
+// Module ID: 5991
+// Function ID: 5992
 // Name: getAgeNoticeWarningDescriptions
-// Dependencies: [5976, 1114, 5977, 3705, 2]
+// Dependencies: [5992, 1114, 5993, 3708, 2]
 // Exports: getAgeNoticeServerDescriptions, getAgeNoticeWarningDescriptions
 
-// Module 5975 (getAgeNoticeWarningDescriptions)
+// Module 5991 (getAgeNoticeWarningDescriptions)
 import intl6 from "intl" /* 1114 */;
-import _modDef3705 from "module_3705" /* 3705 */;
-import AgeNoticeExperiment from "AgeNoticeExperiment" /* 5977 */;
-import AgeNoticeConstants from "AgeNoticeConstants" /* 5976 */;
+import _modDef3708 from "module_3708" /* 3708 */;
+import AgeNoticeExperiment from "AgeNoticeExperiment" /* 5993 */;
+import AgeNoticeConstants from "AgeNoticeConstants" /* 5992 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -43,13 +43,13 @@ export function getAgeNoticeWarningDescriptions(tmp4Result, guildName) {
       tmp7 = obj2;
     } else {
       const obj3 = { guildName };
-      obj2.adult = intl.formatToPlainString(_modDef3705.iK0n30, obj3);
+      obj2.adult = intl.formatToPlainString(_modDef3708.iK0n30, obj3);
       const intl2 = tmp2(1114).intl;
       const obj4 = { guildName };
-      obj2.teen = intl2.formatToPlainString(_modDef3705.ezJA0R, obj4);
+      obj2.teen = intl2.formatToPlainString(_modDef3708.ezJA0R, obj4);
       const intl3 = tmp2(1114).intl;
       const obj5 = { guildName };
-      obj2.unverified = intl3.formatToPlainString(_modDef3705.h4HbnI, obj5);
+      obj2.unverified = intl3.formatToPlainString(_modDef3708.h4HbnI, obj5);
       tmp7 = obj2;
     }
     tmp4 = tmp7;

@@ -1,23 +1,10 @@
 // Module ID: 7003
 // Function ID: 7004
 // Name: react
-// Dependencies: [19, 7002]
-// Exports: useHeaderHeight
+// Dependencies: [7004]
 
 // Module 7003 (react)
-import react2 from "react" /* 7002 */;
-import react from "react" /* 19 */;
+import react from "react" /* 7004 */;
 
 
-export function useHeaderHeight() {
-  const context = react.useContext(react2.HeaderHeightContext);
-  if (undefined === context) {
-    const _Error = Error;
-    const self = this;
-    const self2 = this;
-    const error = new Error("Couldn't find the header height. Are you inside a screen in a navigator with a header?");
-    throw error;
-  } else {
-    return context;
-  }
-}
+export default react;

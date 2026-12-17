@@ -1,16 +1,16 @@
-// Module ID: 8380
-// Function ID: 8381
+// Module ID: 8390
+// Function ID: 8391
 // Name: ApplicationCommandStore
-// Dependencies: [32, 8381, 5214, 8386, 12, 504, 572, 2]
+// Dependencies: [32, 8391, 5219, 8396, 12, 504, 572, 2]
 
-// Module 8380 (ApplicationCommandStore)
+// Module 8390 (ApplicationCommandStore)
 import _mod12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8386 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8396 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 8381 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 8391 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
 import size from "module_2" /* 2 */;
 
 let closure_5, currentSidebarChannelId;
@@ -160,7 +160,7 @@ function handleUpdateOptionStates(changedOptionStates) {
           }
         }
       } else {
-        obj[tmp9] = { hasValue: false, isActive: false, lastValidationResult: null, optionValue: null, location: "isArray", length: "IconComponent" };
+        obj[tmp9] = { hasValue: false, isActive: false, lastValidationResult: null, optionValue: null, location: "isArray", length: "JSON" };
         if (tmp.activeOptionName === tmp9) {
           tmp.activeOptionName = null;
         }

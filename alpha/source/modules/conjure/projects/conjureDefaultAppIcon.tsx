@@ -1,14 +1,14 @@
-// Module ID: 10970
-// Function ID: 10971
+// Module ID: 10980
+// Function ID: 10981
 // Name: conjureDefaultAppIcon
-// Dependencies: [9464, 10555, 5307, 671, 2]
+// Dependencies: [9474, 10565, 5312, 671, 2]
 // Exports: getConjureDefaultAppIcon, getConjureDefaultAppIconColors
 
-// Module 10970 (conjureDefaultAppIcon)
+// Module 10980 (conjureDefaultAppIcon)
 import _modDef671 from "module_671" /* 671 */;
-import ColorUtils from "ColorUtils" /* 5307 */;
-import GuildProfileConstants from "GuildProfileConstants" /* 9464 */;
-import _modDef10555 from "module_10555" /* 10555 */;
+import ColorUtils from "ColorUtils" /* 5312 */;
+import GuildProfileConstants from "GuildProfileConstants" /* 9474 */;
+import _modDef10565 from "module_10565" /* 10565 */;
 import size from "module_2" /* 2 */;
 
 const BANNER_PALETTE_PRESETS = GuildProfileConstants.BANNER_PALETTE_PRESETS;
@@ -34,7 +34,7 @@ export function getConjureDefaultAppIcon(id, name) {
   if (null != name) {
     let first;
     const replaced = name.replace(/^(?:[\t-\r \xA0\xAD\u0600-\u0605\u061C\u06DD\u070F\u0890\u0891\u08E2\u1680\u180E\u2000-\u200F\u2028-\u202F\u205F-\u2064\u2066-\u206F\u3000\uFEFF\uFFF9-\uFFFB]|\uD804[\uDCBD\uDCCD]|\uD80D[\uDC30-\uDC3F]|\uD82F[\uDCA0-\uDCA3]|\uD834[\uDD73-\uDD7A]|\uDB40[\uDC01\uDC20-\uDC7F])+/, "");
-    const obj = _modDef10555();
+    const obj = _modDef10565();
     const match = obj.exec(replaced);
     let index;
     if (match != null) {

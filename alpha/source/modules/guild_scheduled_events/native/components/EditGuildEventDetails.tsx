@@ -1,22 +1,22 @@
-// Module ID: 9338
-// Function ID: 9339
+// Module ID: 9348
+// Function ID: 9349
 // Name: EditGuildEventDetails
-// Dependencies: [32, 19, 5941, 5167, 21, 5310, 2176, 1114, 9225, 5319, 1507, 5831, 5845, 2025, 9238, 9244, 9328, 9246, 2]
+// Dependencies: [32, 19, 5957, 5172, 21, 5315, 2177, 1114, 9235, 5324, 1508, 5846, 5860, 2026, 9248, 9254, 9338, 9256, 2]
 // Exports: default
 
-// Module 9338 (EditGuildEventDetails)
+// Module 9348 (EditGuildEventDetails)
 import intl9 from "intl" /* 1114 */;
-import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2025 */;
-import _modDef2176 from "module_2176" /* 2176 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5167 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5319 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5941 */;
-import ScheduleUtils from "ScheduleUtils" /* 9225 */;
-import EditGuildEventUtils from "EditGuildEventUtils" /* 9238 */;
+import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2026 */;
+import _modDef2177 from "module_2177" /* 2177 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5172 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5324 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5957 */;
+import ScheduleUtils from "ScheduleUtils" /* 9235 */;
+import EditGuildEventUtils from "EditGuildEventUtils" /* 9248 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let current, navigation;
@@ -50,9 +50,9 @@ export default function EditGuildEventDetails(guildEvent) {
   let name;
   let scheduledStartTime;
   let tmp12;
-  const f97949 = () => {
+  const f98144 = () => {
     const obj = ScheduleUtils;
-    return obj.recurrenceRuleToOption(_modDef2176(scheduledStartTime), recurrenceRule);
+    return obj.recurrenceRuleToOption(_modDef2177(scheduledStartTime), recurrenceRule);
   };
   guildEvent = guildEvent.guildEvent;
   const onChange = guildEvent.onChange;
@@ -71,20 +71,20 @@ export default function EditGuildEventDetails(guildEvent) {
   const items = [scheduledStartTime];
   let tmp = c11();
   ({ name, entityType } = guildEvent);
-  memo = memo.useMemo(() => _modDef2176(scheduledStartTime), items);
+  memo = memo.useMemo(() => _modDef2177(scheduledStartTime), items);
   const items1 = [scheduledEndTime, scheduledStartTime];
   const memo1 = memo.useMemo(() => {
     let addResult;
     if (null != scheduledEndTime) {
-      addResult = _modDef2176(tmp);
+      addResult = _modDef2177(tmp);
     } else {
-      const obj = _modDef2176(scheduledStartTime);
+      const obj = _modDef2177(scheduledStartTime);
       addResult = obj.add(1, "hour");
     }
     return addResult;
   }, items1);
-  [c6, c7] = recurrenceRule(memo.useState(f97949), 2);
-  const tmp4 = recurrenceRule(memo.useState(f97949), 2);
+  [c6, c7] = recurrenceRule(memo.useState(f98144), 2);
+  const tmp4 = recurrenceRule(memo.useState(f98144), 2);
   const memo2 = memo.useMemo(() => onChange(scheduledEndTime[6])(), []);
   const items2 = [memo];
   const memo3 = memo.useMemo(() => {
@@ -92,7 +92,7 @@ export default function EditGuildEventDetails(guildEvent) {
     return obj.add(guildEvent(scheduledEndTime[8]).MAX_DAYS_AHEAD_AN_EVENT_CAN_START, "days");
   }, []);
   const memo4 = memo.useMemo(() => {
-    const obj = _modDef2176(memo);
+    const obj = _modDef2177(memo);
     return obj.add(15, "minutes");
   }, items2);
   const memo5 = memo.useMemo(() => {
@@ -210,17 +210,17 @@ export default function EditGuildEventDetails(guildEvent) {
         const intl = intl9.intl;
         return _undefined2(intl.string(intl9.t.nKIaRG));
       } else {
-        const obj = _modDef2176(arg0);
+        const obj = _modDef2177(arg0);
         const startOfResult = obj.startOf("minute");
         const obj2 = { scheduledStartTime: startOfResult.toISOString() };
         let isBeforeResult = null != scheduledEndTime;
         if (isBeforeResult) {
-          const obj4 = _modDef2176(tmp5);
+          const obj4 = _modDef2177(tmp5);
           const startOfResult1 = obj4.startOf("minute");
           isBeforeResult = startOfResult1.isBefore(startOfResult);
         }
         if (isBeforeResult) {
-          const obj6 = _modDef2176(startOfResult);
+          const obj6 = _modDef2177(startOfResult);
           const addResult = obj6.add(1, "hour");
           obj2.scheduledEndTime = addResult.toISOString();
         }
@@ -250,7 +250,7 @@ export default function EditGuildEventDetails(guildEvent) {
       onChange: function handleChangeEventEndTime(arg0) {
           let startOfResult;
           const obj = { scheduledEndTime: startOfResult.toISOString() };
-          const obj2 = _modDef2176(arg0);
+          const obj2 = _modDef2177(arg0);
           startOfResult = obj2.startOf("minute");
           _undefined2(null);
           onChange(obj);

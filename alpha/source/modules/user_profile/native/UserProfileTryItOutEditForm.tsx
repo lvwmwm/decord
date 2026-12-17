@@ -1,39 +1,39 @@
-// Module ID: 16774
-// Function ID: 16775
+// Module ID: 16810
+// Function ID: 16811
 // Name: UserProfileTryItOutEditForm
-// Dependencies: [19, 17, 8792, 7789, 21, 7737, 7764, 16662, 16671, 1114, 8961, 16673, 15406, 16752, 1635, 16775, 504, 8885, 8962, 8801, 8966, 8959, 8870, 575, 5370, 14909, 16676, 14911, 14924, 5845, 8841, 16777, 14675, 16784, 2]
+// Dependencies: [19, 17, 8802, 7804, 21, 7752, 7779, 16698, 16707, 1114, 8971, 16709, 15443, 16788, 1636, 16811, 504, 8895, 8972, 8811, 8976, 8969, 8880, 575, 5375, 14948, 16712, 14950, 14963, 5860, 8851, 16813, 14714, 16820, 2]
 // Exports: default
 
-// Module 16774 (UserProfileTryItOutEditForm)
+// Module 16810 (UserProfileTryItOutEditForm)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;
-import useAnalyticsLocations from "useAnalyticsLocations" /* 7737 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7764 */;
-import Constants from "Constants" /* 7789 */;
-import RecentAvatarUtils from "RecentAvatarUtils" /* 8801 */;
-import useUserProfileColors from "useUserProfileColors" /* 8870 */;
-import useDisplayProfileDefault from "useDisplayProfile" /* 8885 */;
-import useProfileThemeDefault from "useProfileTheme" /* 8959 */;
-import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 8961 */;
-import userSettingToActivity from "userSettingToActivity" /* 8962 */;
-import useBadgesDefault from "useBadges" /* 8966 */;
-import UserProfileGradientContainerDefault from "UserProfileGradientContainer" /* 14909 */;
-import UserProfileCustomStatusBubbleDefault from "UserProfileCustomStatusBubble" /* 14911 */;
-import UserProfilePrimaryInfoDefault from "UserProfilePrimaryInfo" /* 14924 */;
-import UserProfilePremiumTryItOutMobileRefreshExperiment from "UserProfilePremiumTryItOutMobileRefreshExperiment" /* 15406 */;
-import useOpenChangeBannerActionSheetDefault from "useOpenChangeBannerActionSheet" /* 16662 */;
-import UserProfileEditBannerButtonDefault from "UserProfileEditBannerButton" /* 16671 */;
-import UserProfileEditFormSharedStylesDefault from "UserProfileEditFormSharedStyles" /* 16673 */;
-import EditUserProfileAvatarDefault from "EditUserProfileAvatar" /* 16676 */;
-import usePremiumTryItOutPresetShuffleDefault from "usePremiumTryItOutPresetShuffle" /* 16752 */;
-import UserProfileFloatingUpsell from "UserProfileFloatingUpsell" /* 16775 */;
-import UserProfileTryItOutFieldsDefault from "UserProfileTryItOutFields" /* 16777 */;
-import UserProfileTryItOutGetPremiumUpsellDefault from "UserProfileTryItOutGetPremiumUpsell" /* 16784 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
+import useAnalyticsLocations from "useAnalyticsLocations" /* 7752 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7779 */;
+import Constants from "Constants" /* 7804 */;
+import RecentAvatarUtils from "RecentAvatarUtils" /* 8811 */;
+import useUserProfileColors from "useUserProfileColors" /* 8880 */;
+import useDisplayProfileDefault from "useDisplayProfile" /* 8895 */;
+import useProfileThemeDefault from "useProfileTheme" /* 8969 */;
+import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 8971 */;
+import userSettingToActivity from "userSettingToActivity" /* 8972 */;
+import useBadgesDefault from "useBadges" /* 8976 */;
+import UserProfileGradientContainerDefault from "UserProfileGradientContainer" /* 14948 */;
+import UserProfileCustomStatusBubbleDefault from "UserProfileCustomStatusBubble" /* 14950 */;
+import UserProfilePrimaryInfoDefault from "UserProfilePrimaryInfo" /* 14963 */;
+import UserProfilePremiumTryItOutMobileRefreshExperiment from "UserProfilePremiumTryItOutMobileRefreshExperiment" /* 15443 */;
+import useOpenChangeBannerActionSheetDefault from "useOpenChangeBannerActionSheet" /* 16698 */;
+import UserProfileEditBannerButtonDefault from "UserProfileEditBannerButton" /* 16707 */;
+import UserProfileEditFormSharedStylesDefault from "UserProfileEditFormSharedStyles" /* 16709 */;
+import EditUserProfileAvatarDefault from "EditUserProfileAvatar" /* 16712 */;
+import usePremiumTryItOutPresetShuffleDefault from "usePremiumTryItOutPresetShuffle" /* 16788 */;
+import UserProfileFloatingUpsell from "UserProfileFloatingUpsell" /* 16811 */;
+import UserProfileTryItOutFieldsDefault from "UserProfileTryItOutFields" /* 16813 */;
+import UserProfileTryItOutGetPremiumUpsellDefault from "UserProfileTryItOutGetPremiumUpsell" /* 16820 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8792 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8802 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -150,7 +150,7 @@ export default function UserProfileTryItOutEditForm(currentUser) {
   obj7 = { style: items1, children: items10 };
   items1 = [tmp4.container, { backgroundColor: gradientSecondaryBackground }];
   const obj8 = { style: tmp4.bounceOffset };
-  const ThemeContextProvider = tmp5(5370).ThemeContextProvider;
+  const ThemeContextProvider = tmp5(5375).ThemeContextProvider;
   const items2 = [metroImportDefault(React3, obj8), ];
   const obj9 = { fallbackBackground: gradientFallbackBackground, primaryColor, secondaryColor, containerStyle: { backgroundColor: gradientSecondaryBackground }, children: items3 };
   items3 = [, ];
@@ -177,9 +177,9 @@ export default function UserProfileTryItOutEditForm(currentUser) {
   const tmp22 = _false;
   if (tmp19Result) {
     const obj14 = { icon: metroImportDefault(DiceIcon, obj15), text: intl.string(intl2.t.VzqqFC), variant: "secondary", onPress: tmp6 };
-    const Button = tmp5(5845).Button;
+    const Button = tmp5(5860).Button;
     obj15 = { size: "sm", color: nativeDefault.colors.CONTROL_SECONDARY_TEXT_DEFAULT };
-    DiceIcon = tmp5(8841).DiceIcon;
+    DiceIcon = tmp5(8851).DiceIcon;
     intl = tmp5(1114).intl;
     tmp19Result = tmp19(Button, obj14);
   }
@@ -192,7 +192,7 @@ export default function UserProfileTryItOutEditForm(currentUser) {
   items2[1] = metroImportAll(tmpResult, obj9);
   items10 = [metroImportAll(tmp22, obj16), ];
   const obj18 = { children: metroImportDefault(UserProfileTryItOutGetPremiumUpsellDefault, { onLayout }) };
-  const DisableCustomTheme = tmp5(14675).DisableCustomTheme;
+  const DisableCustomTheme = tmp5(14714).DisableCustomTheme;
   items10[1] = metroImportDefault(DisableCustomTheme, obj18);
   return metroImportDefault(ThemeContextProvider, obj6);
 };

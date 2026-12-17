@@ -1,11 +1,11 @@
-// Module ID: 2188
-// Function ID: 2189
+// Module ID: 2189
+// Function ID: 2190
 // Name: SubscriptionActiveDiscountRecord
-// Dependencies: [1410, 1392, 2]
+// Dependencies: [1411, 1393, 2]
 
-// Module 2188 (SubscriptionActiveDiscountRecord)
-import PremiumConstants from "PremiumConstants" /* 1392 */;
-import Record from "Record" /* 1410 */;
+// Module 2189 (SubscriptionActiveDiscountRecord)
+import PremiumConstants from "PremiumConstants" /* 1393 */;
+import Record from "Record" /* 1411 */;
 import size from "module_2" /* 2 */;
 
 const React = PremiumConstants.DiscountUserUsageLimitIntervalTypes;

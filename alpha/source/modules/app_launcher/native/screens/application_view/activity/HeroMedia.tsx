@@ -1,23 +1,23 @@
-// Module ID: 13215
-// Function ID: 13216
+// Module ID: 13281
+// Function ID: 13282
 // Name: HeroMedia
-// Dependencies: [19, 5311, 1506, 21, 5310, 12374, 13179, 504, 7743, 13180, 9029, 1114, 2]
+// Dependencies: [19, 5316, 1507, 21, 5315, 12385, 13245, 504, 7758, 13246, 9039, 1114, 2]
 // Exports: default, useHeroMediaDimensions
 
-// Module 13215 (HeroMedia)
+// Module 13281 (HeroMedia)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
-import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1506 */;
-import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7743 */;
-import useDefaultAppLauncherWidth from "useDefaultAppLauncherWidth" /* 12374 */;
-import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 13179 */;
+import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1507 */;
+import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7758 */;
+import useDefaultAppLauncherWidth from "useDefaultAppLauncherWidth" /* 12385 */;
+import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 13245 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5311 */;
-import createStyles from "createStyles" /* 5310 */;
+import AccessibilityStore from "AccessibilityStore" /* 5316 */;
+import createStyles from "createStyles" /* 5315 */;
 import size_mod from "module_2" /* 2 */;
 
 let tmp6;
-const getPreviewVideoAssetUrlDefault = tmp6(13180);
+const getPreviewVideoAssetUrlDefault = tmp6(13246);
 const DEFAULT_CONTENT_PADDING = AppLauncherNativeConstants.DEFAULT_CONTENT_PADDING;
 const jsx = Fragment.jsx;
 let closure_6 = createStyles.createStyles({ mediaBackground: { backgroundColor: "black" } });

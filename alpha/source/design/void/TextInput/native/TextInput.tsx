@@ -1,18 +1,18 @@
-// Module ID: 9319
-// Function ID: 9320
+// Module ID: 9329
+// Function ID: 9330
 // Name: void/TextInput/TextInput
-// Dependencies: [19, 17, 1071, 21, 5310, 575, 5317, 1382, 5307, 2]
+// Dependencies: [19, 17, 1071, 21, 5315, 575, 5322, 1382, 5312, 2]
 
-// Module 9319 (void/TextInput/TextInput)
+// Module 9329 (void/TextInput/TextInput)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import ColorUtils from "ColorUtils" /* 5307 */;
-import shared from "shared" /* 5317 */;
+import ColorUtils from "ColorUtils" /* 5312 */;
+import shared from "shared" /* 5322 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let Fonts;

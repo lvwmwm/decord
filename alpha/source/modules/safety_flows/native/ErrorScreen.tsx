@@ -1,17 +1,17 @@
-// Module ID: 21264
-// Function ID: 21265
+// Module ID: 21308
+// Function ID: 21309
 // Name: ErrorScreen
-// Dependencies: [5, 32, 19, 17, 21, 5310, 575, 1507, 21243, 21247, 5831, 1114, 5830, 5845, 5979, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5315, 575, 1508, 21287, 21291, 5846, 1114, 5845, 5860, 5995, 2]
 // Exports: default
 
-// Module 21264 (ErrorScreen)
+// Module 21308 (ErrorScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -52,7 +52,7 @@ export default function ErrorScreen() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -99,7 +99,7 @@ export default function ErrorScreen() {
             c3 = 0;
             closure_129_0(false);
             c5 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp29) {
           closure_2 = tmp29;

@@ -1,11 +1,11 @@
-// Module ID: 15070
-// Function ID: 15071
+// Module ID: 15111
+// Function ID: 15112
 // Name: SafetyWarningAgeTextExperiment
-// Dependencies: [1454, 2]
+// Dependencies: [1455, 2]
 // Exports: getIsSafetyWarningAgeTextEnabled, useIsSafetyWarningAgeTextEnabled
 
-// Module 15070 (SafetyWarningAgeTextExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 15111 (SafetyWarningAgeTextExperiment)
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 let obj = { name: "2026-09-safety-warning-age-text", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } };

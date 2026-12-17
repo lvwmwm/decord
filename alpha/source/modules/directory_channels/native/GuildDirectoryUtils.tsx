@@ -1,10 +1,10 @@
-// Module ID: 13440
-// Function ID: 13441
+// Module ID: 13506
+// Function ID: 13507
 // Name: directory_channels/GuildDirectoryUtils
-// Dependencies: [5, 19, 21, 13435, 5739, 13441, 2126, 2]
+// Dependencies: [5, 19, 21, 13501, 5754, 13507, 2127, 2]
 // Exports: onAddDirectoryGuildEntry
 
-// Module 13440 (directory_channels/GuildDirectoryUtils)
+// Module 13506 (directory_channels/GuildDirectoryUtils)
 import Fragment from "Fragment" /* 21 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -41,9 +41,9 @@ let obj = function _onAddDirectoryGuildEntry() {
       isDismissable: false
     };
     obj.openLazy(obj8);
-    await "IconComponent";
+    await "JSON";
     ({ directoryChannelId: c0, directoryGuildName: c1, guild: c2, description: c3, category: c4, onClose: c5 } = closure_0);
-    return "format";
+    return "formatToPlainString";
   });
   return obj(...arguments);
 };

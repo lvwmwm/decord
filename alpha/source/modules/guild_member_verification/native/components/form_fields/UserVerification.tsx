@@ -1,15 +1,15 @@
-// Module ID: 6948
-// Function ID: 6949
+// Module ID: 6963
+// Function ID: 6964
 // Name: UserVerification
-// Dependencies: [19, 21, 5310, 5345, 6949, 5831, 1114, 2]
+// Dependencies: [19, 21, 5315, 5350, 6964, 5846, 1114, 2]
 // Exports: default
 
-// Module 6948 (UserVerification)
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5345 */;
-import IdentityVerificationFieldDefault from "IdentityVerificationField" /* 6949 */;
+// Module 6963 (UserVerification)
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5350 */;
+import IdentityVerificationFieldDefault from "IdentityVerificationField" /* 6964 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -41,7 +41,7 @@ export default function UserVerification(arg0) {
     const tmp8 = IdentityVerificationFieldDefault;
     items[1] = _false(tmp8, obj2);
     const obj3 = { style: tmp.emailPhoneNote, variant: "body-xs/medium", color: "text-default", children: stringResult };
-    const Text = tmp12(5831).Text;
+    const Text = tmp12(5846).Text;
     const tmp6 = _false;
     if (platform === MemberVerificationTypes.UserVerificationFieldPlatforms.PHONE) {
       const intl2 = tmp12(1114).intl;

@@ -1,8 +1,8 @@
-// Module ID: 10238
-// Function ID: 10239
+// Module ID: 10248
+// Function ID: 10249
 // Dependencies: [2]
 
-// Module 10238
+// Module 10248
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/activated/img_boost_activated_border-2x.png.js");

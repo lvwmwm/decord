@@ -1,12 +1,12 @@
-// Module ID: 13631
-// Function ID: 13632
+// Module ID: 13697
+// Function ID: 13698
 // Name: useGetGuildPowerupBannerImage
-// Dependencies: [5311, 504, 2]
+// Dependencies: [5316, 504, 2]
 // Exports: default, getGuildPowerupBannerImage
 
-// Module 13631 (useGetGuildPowerupBannerImage)
+// Module 13697 (useGetGuildPowerupBannerImage)
 import get_initialized from "get initialized" /* 504 */;
-import AccessibilityStore from "AccessibilityStore" /* 5311 */;
+import AccessibilityStore from "AccessibilityStore" /* 5316 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/powerups/hooks/useGetGuildPowerupBannerImage.tsx");

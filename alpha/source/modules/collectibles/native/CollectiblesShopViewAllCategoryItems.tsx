@@ -1,25 +1,25 @@
-// Module ID: 18225
-// Function ID: 18226
+// Module ID: 18264
+// Function ID: 18265
 // Name: CollectiblesShopViewAllCategoryItems
-// Dependencies: [5, 32, 19, 17, 5834, 8855, 6110, 1073, 1071, 21, 5310, 575, 1507, 504, 18226, 2194, 9631, 10212, 7764, 9647, 18227, 1114, 5831, 5845, 18174, 10511, 7737, 1635, 17270, 1660, 5842, 5848, 1259, 8477, 8826, 10652, 18228, 18193, 18220, 2]
+// Dependencies: [5, 32, 19, 17, 5849, 8865, 6125, 1073, 1071, 21, 5315, 575, 1508, 504, 18265, 2195, 9641, 10222, 7779, 9657, 18266, 1114, 5846, 5860, 18210, 10521, 7752, 1636, 17306, 1661, 5857, 5863, 1259, 8487, 8836, 10662, 18267, 18229, 18259, 2]
 
-// Module 18225 (CollectiblesShopViewAllCategoryItems)
+// Module 18264 (CollectiblesShopViewAllCategoryItems)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import spring_spring from "spring/spring" /* 5842 */;
-import CollectiblesPerfLogging from "CollectiblesPerfLogging" /* 8477 */;
-import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9631 */;
+import spring_spring from "spring/spring" /* 5857 */;
+import CollectiblesPerfLogging from "CollectiblesPerfLogging" /* 8487 */;
+import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9641 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import DevSettingsStore from "DevSettingsStore" /* 5834 */;
-import StorefrontCollectionStore from "StorefrontCollectionStore" /* 8855 */;
-import IAPStore from "IAPStore" /* 6110 */;
+import DevSettingsStore from "DevSettingsStore" /* 5849 */;
+import StorefrontCollectionStore from "StorefrontCollectionStore" /* 8865 */;
+import IAPStore from "IAPStore" /* 6125 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let c1, c3, constants, set;
@@ -38,8 +38,8 @@ let obj3;
 let obj4;
 let tmp;
 let tmp2;
-const springPresets = tmp2(5848);
-const AnalyticsLocationDefault = tmp(7764);
+const springPresets = tmp2(5863);
+const AnalyticsLocationDefault = tmp(7779);
 function CategoryItemsBySku(categorySkuId) {
   let _undefined;
   let _undefined2;
@@ -191,7 +191,7 @@ function CategoryItemsBySku(categorySkuId) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } else {
           let c2;
@@ -237,7 +237,7 @@ function CategoryItemsBySku(categorySkuId) {
                 c2 = 0;
               }
               c3 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp17) {
             if (0 === c2) {

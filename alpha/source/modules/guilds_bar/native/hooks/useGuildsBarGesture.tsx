@@ -1,29 +1,29 @@
-// Module ID: 18773
-// Function ID: 18774
+// Module ID: 18813
+// Function ID: 18814
 // Name: useGuildsBarGesture
-// Dependencies: [5, 19, 17, 5174, 6167, 18774, 18771, 1660, 551, 5742, 5317, 12, 1245, 1114, 7513, 18429, 5822, 575, 5226, 13214, 1266, 6705, 5699, 10133, 1382, 1635, 5814, 18775, 18776, 10133, 17336, 7094, 1713, 2]
+// Dependencies: [5, 19, 17, 5179, 6182, 18814, 18811, 1661, 551, 5757, 5322, 12, 1245, 1114, 7528, 18468, 5837, 575, 5231, 13280, 1266, 6720, 5714, 10143, 1382, 1636, 5829, 18815, 18816, 10143, 17372, 7109, 1714, 2]
 // Exports: default
 
-// Module 18773 (useGuildsBarGesture)
+// Module 18813 (useGuildsBarGesture)
 import react_native from "react-native" /* 17 */;
 import intl15 from "intl" /* 1114 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import react_native2 from "react-native" /* 1266 */;
-import _mod1713 from "module_1713" /* 1713 */;
-import shared from "shared" /* 5317 */;
-import HapticUtils from "HapticUtils" /* 5742 */;
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5814 */;
-import SortedGuildStore2 from "SortedGuildStore" /* 6167 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7094 */;
-import FastList from "FastList" /* 7513 */;
-import ContextMenuState from "ContextMenuState" /* 10133 */;
+import _mod1714 from "module_1714" /* 1714 */;
+import shared from "shared" /* 5322 */;
+import HapticUtils from "HapticUtils" /* 5757 */;
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5829 */;
+import SortedGuildStore2 from "SortedGuildStore" /* 6182 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7109 */;
+import FastList from "FastList" /* 7528 */;
+import ContextMenuState from "ContextMenuState" /* 10143 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5174 */;
-import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18774 */;
-import GuildsBarConstants from "GuildsBarConstants" /* 18771 */;
-import "module_1660";
-import module_1660_mod from "module_1660" /* 1660 */;
+import GuildStore from "GuildStore" /* 5179 */;
+import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18814 */;
+import GuildsBarConstants from "GuildsBarConstants" /* 18811 */;
+import "module_1661";
+import module_1661_mod from "module_1661" /* 1661 */;
 import debounce from "debounce" /* 551 */;
 import module_12_mod from "module_12" /* 12 */;
 import size_mod from "module_2" /* 2 */;
@@ -33,7 +33,7 @@ const SortedGuildStore = SortedGuildStore2;
 let _undefined, closure_1, closure_2, gesture, importDefault, set, set2;
 
 let c10;
-let module_1660;
+let module_1661;
 let unpackModuleId;
 function getDropIndex(dragNode, dragNode2, overState) {
   let tmp = dragNode2;
@@ -268,7 +268,7 @@ function getItemAndNodeFromTouchEvent(arg0, arg1, fastListRef, map) {
     sectionItemFromPosition = current.getSectionItemFromPosition(bound, map);
   }
   if (sectionItemFromPosition == null) {
-    sectionItemFromPosition = { item: "exports", positionPercentage: false };
+    sectionItemFromPosition = { item: "fileBytes", positionPercentage: false };
   }
   const item = sectionItemFromPosition.item;
   let tmp6;
@@ -285,7 +285,7 @@ function getItemAndNodeFromTouchEvent(arg0, arg1, fastListRef, map) {
             if (null != element) {
               tmp7 = element;
             }
-          } else if (tmp10(7513).FastListItemTypes.ITEM === type) {
+          } else if (tmp10(7528).FastListItemTypes.ITEM === type) {
             if (element.type !== GuildsNodeType.ROOT) {
               let tmp13 = element;
               if (element.type !== GuildsNodeType.FOLDER) {
@@ -309,8 +309,8 @@ const Dimensions = react_native.Dimensions;
 const GuildsNodeType = SortedGuildStore2.GuildsNodeType;
 ({ FastListRenderSections: c10, useGuildWrapperSize: unpackModuleId } = GuildsBarConstants);
 let c12 = 160;
-let obj = { pan: module_1660.makeMutable(-1), itemMeasurements: module_1660.makeMutable([]), activeIndex: module_1660.makeMutable(-1) };
-module_1660 = module_1660_mod;
+let obj = { pan: module_1661.makeMutable(-1), itemMeasurements: module_1661.makeMutable([]), activeIndex: module_1661.makeMutable(-1) };
+module_1661 = module_1661_mod;
 let closure_15 = debounce(HapticUtils.triggerHapticFeedback, 16);
 let closure_16 = debounce((intl) => {
   const AccessibilityAnnouncer = shared.AccessibilityAnnouncer;
@@ -594,7 +594,7 @@ export default function useGuildsBarGesture() {
                             const obj3 = { value, done: true };
                             return obj3;
                           } else {
-                            return { value: "IconComponent", done: "IconComponent" };
+                            return { value: "JSON", done: null };
                           }
                         } else {
                           let c3;
@@ -631,7 +631,7 @@ export default function useGuildsBarGesture() {
                                 c3 = 0;
                               }
                               c0 = 3;
-                              return { value: "IconComponent", done: "IconComponent" };
+                              return { value: "JSON", done: null };
                             }
                           } catch (tmp8) {
                             closure_2 = tmp8;
@@ -702,7 +702,7 @@ export default function useGuildsBarGesture() {
         const close = menu.requestClose(-1 === activeIndex.get());
       }
     }
-    setStateShallow({ dragSpecs: "fileFinishedImporting", overSpecs: "AnalyticEvents" });
+    setStateShallow({ dragSpecs: "t", overSpecs: "formatToPlainString" });
     const value = gestureState.get();
     if (null != value.mode) {
       const obj10 = { mode: null };
@@ -904,7 +904,7 @@ export default function useGuildsBarGesture() {
         id1 = node.id;
       }
       if (id !== id1) {
-        const ContextMenuStore = tmp66(10133).ContextMenuStore;
+        const ContextMenuStore = tmp66(10143).ContextMenuStore;
         if (null != ContextMenuStore.getState().menu) {
           const tmp66Result = ContextMenuState;
           tmp66Result.hideContextMenu();
@@ -1181,7 +1181,7 @@ export default function useGuildsBarGesture() {
     items[3] = dragRegion;
     const onTouchesDown = Gesture2.LongPress().onTouchesDown;
     Gesture2.LongPress();
-    items[4] = _mod1713.scheduleOnRN;
+    items[4] = _mod1714.scheduleOnRN;
     items[5] = callback1;
     [tmp5, tmp6, tmp7, tmp8, tmp9, tmp10] = items;
     function useGuildsBarGestureTsx2(changedTouches, fail) {
@@ -1227,7 +1227,7 @@ export default function useGuildsBarGesture() {
     const items4 = [closure_26, tmp4, , ];
     const onStart = onTouchesDownResult.onTouchesMove(useGuildsBarGestureTsx3).onStart;
     onTouchesDownResult.onTouchesMove(useGuildsBarGestureTsx3);
-    items4[2] = _mod1713.scheduleOnRN;
+    items4[2] = _mod1714.scheduleOnRN;
     items4[3] = callback2;
     [tmp14, tmp15, tmp16, tmp17] = items4;
     function useGuildsBarGestureTsx4(arg0) {
@@ -1245,7 +1245,7 @@ export default function useGuildsBarGesture() {
     const items6 = [closure_27, tmp4, , ];
     const onEnd = onStart(useGuildsBarGestureTsx4).onEnd;
     onStart(useGuildsBarGestureTsx4);
-    items6[2] = _mod1713.scheduleOnRN;
+    items6[2] = _mod1714.scheduleOnRN;
     items6[3] = callback;
     [tmp20, tmp21, tmp22, tmp23] = items6;
     function useGuildsBarGestureTsx5() {
@@ -1260,7 +1260,7 @@ export default function useGuildsBarGesture() {
     const items8 = [closure_28, tmp4, , ];
     const onTouchesCancelled = onEnd(useGuildsBarGestureTsx5).onTouchesCancelled;
     onEnd(useGuildsBarGestureTsx5);
-    items8[2] = _mod1713.scheduleOnRN;
+    items8[2] = _mod1714.scheduleOnRN;
     items8[3] = callback;
     [tmp25, tmp26, tmp27, tmp28] = items8;
     function useGuildsBarGestureTsx6() {
@@ -1285,7 +1285,7 @@ export default function useGuildsBarGesture() {
     let result1 = result.shouldCancelWhenOutside(false);
     const items10 = [closure_29, tmp4, dragDropInProgress, 10, , , ];
     const onTouchesMove = result1.onTouchesMove;
-    items10[4] = _mod1713.scheduleOnRN;
+    items10[4] = _mod1714.scheduleOnRN;
     items10[5] = callback3;
     items10[6] = callback4;
     [tmp33, tmp34, tmp35, tmp36, tmp37, tmp38, tmp39] = items10;
@@ -1334,7 +1334,7 @@ export default function useGuildsBarGesture() {
     const items12 = [closure_30, tmp4, listInsets, c12, windowSize, , , ];
     const onUpdate = onTouchesMove(useGuildsBarGestureTsx7).onUpdate;
     onTouchesMove(useGuildsBarGestureTsx7);
-    items12[5] = _mod1713.scheduleOnRN;
+    items12[5] = _mod1714.scheduleOnRN;
     items12[6] = callback4;
     items12[7] = callback3;
     let c3;
@@ -1378,7 +1378,7 @@ export default function useGuildsBarGesture() {
     const items14 = [closure_31, tmp4, , ];
     const onEnd2 = onUpdate(useGuildsBarGestureTsx8).onEnd;
     onUpdate(useGuildsBarGestureTsx8);
-    items14[2] = _mod1713.scheduleOnRN;
+    items14[2] = _mod1714.scheduleOnRN;
     items14[3] = callback;
     let c2;
     [tmp50, tmp51, tmp52, tmp53] = items14;
@@ -1399,7 +1399,7 @@ export default function useGuildsBarGesture() {
     const items16 = [closure_32, , ];
     const onTouchesCancelled2 = onEnd2(useGuildsBarGestureTsx9).onTouchesCancelled;
     onEnd2(useGuildsBarGestureTsx9);
-    items16[1] = _mod1713.scheduleOnRN;
+    items16[1] = _mod1714.scheduleOnRN;
     items16[2] = callback;
     let c0;
     let c1;

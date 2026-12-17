@@ -1,12 +1,12 @@
-// Module ID: 15944
-// Function ID: 15945
+// Module ID: 15983
+// Function ID: 15984
 // Name: UserProfileStackedActivityCardUtils
-// Dependencies: [12, 5693, 2]
+// Dependencies: [12, 5708, 2]
 // Exports: getUserProfileLiveActivities, getUserProfileStackedActivityCards
 
-// Module 15944 (UserProfileStackedActivityCardUtils)
+// Module 15983 (UserProfileStackedActivityCardUtils)
 import _mod12 from "module_12" /* 12 */;
-import ActivityTypes from "ActivityTypes" /* 5693 */;
+import ActivityTypes from "ActivityTypes" /* 5708 */;
 import size from "module_2" /* 2 */;
 
 let type;

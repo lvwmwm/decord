@@ -1,14 +1,14 @@
-// Module ID: 6650
-// Function ID: 6651
+// Module ID: 6665
+// Function ID: 6666
 // Name: AttachmentFile
-// Dependencies: [5, 3, 38, 6640, 6651, 6641, 2]
+// Dependencies: [5, 3, 38, 6655, 6666, 6656, 2]
 // Exports: cancelGetAttachmentFile, fileIsInAppDir, getAttachmentFile
 
-// Module 6650 (AttachmentFile)
+// Module 6665 (AttachmentFile)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef38 from "module_38" /* 38 */;
-import UploadPlatform from "UploadPlatform" /* 6640 */;
-import utils_UploadUtils from "utils/UploadUtils" /* 6651 */;
+import UploadPlatform from "UploadPlatform" /* 6655 */;
+import utils_UploadUtils from "utils/UploadUtils" /* 6666 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -33,7 +33,7 @@ let obj = function _getAttachmentFile() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -136,7 +136,7 @@ obj = function _cancelGetAttachmentFile() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -165,7 +165,7 @@ obj = function _cancelGetAttachmentFile() {
           return obj;
         } else {
           c1 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp7) {
         c1 = 3;
@@ -193,7 +193,7 @@ export function fileIsInAppDir(uri) {
     const tmp2 = require;
     if (startsWithResult) {
       const startsWith = replaced.startsWith;
-      const tmp2Result = tmp2(6651);
+      const tmp2Result = tmp2(6666);
       startsWithResult = startsWith(tmp2Result.getAppDir());
     }
     return startsWithResult;

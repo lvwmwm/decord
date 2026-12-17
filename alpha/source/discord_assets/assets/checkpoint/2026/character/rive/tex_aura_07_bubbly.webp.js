@@ -1,8 +1,8 @@
-// Module ID: 12835
-// Function ID: 12836
+// Module ID: 12901
+// Function ID: 12902
 // Dependencies: [2]
 
-// Module 12835
+// Module 12901
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_aura_07_bubbly.webp.js");

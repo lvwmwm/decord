@@ -1,18 +1,18 @@
-// Module ID: 20107
-// Function ID: 20108
+// Module ID: 20138
+// Function ID: 20139
 // Name: NitroFileUploadUpsellPromoSheet
-// Dependencies: [19, 17, 1071, 5159, 21, 5310, 575, 5840, 8346, 10155, 10887, 20103, 1114, 2993, 5845, 2]
+// Dependencies: [19, 17, 1071, 5164, 21, 5315, 575, 5855, 8354, 10165, 10898, 20134, 1114, 2996, 5860, 2]
 // Exports: default
 
-// Module 20107 (NitroFileUploadUpsellPromoSheet)
+// Module 20138 (NitroFileUploadUpsellPromoSheet)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5159 */;
-import openUserSettings from "openUserSettings" /* 8346 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5164 */;
+import openUserSettings from "openUserSettings" /* 8354 */;
 import react_mod from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -76,12 +76,12 @@ export default function NitroFileUploadUpsellPromoSheet(markAsDismissed) {
   const PromoSheet = markAsDismissed(callback[10]).PromoSheet;
   const intl = markAsDismissed(callback[12]).intl;
   const intl2 = markAsDismissed(callback[12]).intl;
-  ({ grow: true, size: "lg", variant: "primary", loading, text: intl3.string(require("module_2993").mRy6sO), onPress: tmp9 });
+  ({ grow: true, size: "lg", variant: "primary", loading, text: intl3.string(require("module_2996").mRy6sO), onPress: tmp9 });
   const Button = markAsDismissed(callback[14]).Button;
   intl3 = markAsDismissed(callback[12]).intl;
   tmp9 = null;
   if (!loading) {
     tmp9 = callback2;
   }
-  return <PromoSheet illustration={null} title={intl.string(require("module_2993")["Uty2/X"])} description={intl2.string(require("module_2993").VAgI8Q)} onDismiss={callback3} actions={null} />;
+  return <PromoSheet illustration={null} title={intl.string(require("module_2996")["Uty2/X"])} description={intl2.string(require("module_2996").VAgI8Q)} onDismiss={callback3} actions={null} />;
 };

@@ -1,18 +1,18 @@
-// Module ID: 10888
-// Function ID: 10889
+// Module ID: 10899
+// Function ID: 10900
 // Name: Graphic
-// Dependencies: [19, 17, 21, 5310, 6027, 5370, 5468, 10889, 2]
+// Dependencies: [19, 17, 21, 5315, 6042, 5375, 5473, 2]
 // Exports: Graphic
 
-// Module 10888 (Graphic)
+// Module 10899 (Graphic)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import native from "native" /* 5370 */;
-import GraphicTypes from "GraphicTypes" /* 5468 */;
-import FastImageDefault from "FastImage" /* 6027 */;
+import native from "native" /* 5375 */;
+import GraphicTypes from "GraphicTypes" /* 5473 */;
+import FastImageDefault from "FastImage" /* 6042 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5310 */;
-import size from "module_2" /* 2 */;
+import createStyles from "createStyles" /* 5315 */;
+import size_mod from "module_2" /* 2 */;
 
 function ImageGraphic(src) {
   src = src.src;
@@ -40,10 +40,39 @@ function AnimatedAssetGraphic(fit) {
   ({ anchor, padColor, loop } = fit);
   return <View style={closure_7().image}><animation width="100%" height="100%" fit={str} anchor={anchor} padColor={padColor} loop={loop} aria-hidden /></View>;
 }
+function IllustrationGraphic(size) {
+  let fit;
+  let illustration;
+  let tmp4Result;
+  ({ illustration, fit } = size);
+  if (fit === undefined) {
+    fit = "pad";
+  }
+  let DEFAULT_ILLOCON_GRAPHIC_SIZE = size.size;
+  if (DEFAULT_ILLOCON_GRAPHIC_SIZE === undefined) {
+    DEFAULT_ILLOCON_GRAPHIC_SIZE = native.DEFAULT_ILLOCON_GRAPHIC_SIZE;
+  }
+  const tmp3 = closure_7();
+  const obj = native;
+  if (obj.isIlloconComponent(illustration)) {
+    const obj2 = { accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: null };
+    tmp4Result = tmp4(tmp5, obj2);
+  } else {
+    let str = "contain";
+    const obj4 = { style: tmp3.image, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: null };
+    if ("crop" === fit) {
+      str = "cover";
+    }
+    size = { accessible: false, width: "100%", height: "100%", resizeMode: str };
+    tmp4Result = tmp4(tmp5, obj4);
+  }
+  return tmp4Result;
+}
 const View = react_native.View;
 const jsx = Fragment.jsx;
 const ASPECT_RATIO_MAP = { "21/9": 2.3333333333333335, "16/9": 1.7777777777777777, "6/4": 1.5, "2/1": 2, "1/1": 1 };
 let closure_7 = createStyles.createStyles({ container: { width: "100%", justifyContent: "center", alignItems: "center", overflow: "hidden" }, image: { width: "100%", height: "100%" } });
+let size = size_mod;
 const result = size.fileFinishedImporting("design/components/Graphic/native/Graphic.native.tsx");
 
 export { ASPECT_RATIO_MAP };
@@ -52,25 +81,48 @@ export function Graphic(aspectRatio) {
   let str = aspectRatio.aspectRatio;
   const style = aspectRatio.style;
   let merged = Object.assign(aspectRatio, Object.assign({ aspectRatio: 0, style: 0 }));
-  [][0] = merged;
+  const items = [merged];
+  let graphicOwnAspectRatio;
   const tmp2 = closure_7();
-  if (null == str) {
-    let animatedAssetAspectRatio;
-    let tmp4 = merged;
-    obj = merged(5370);
-    if (obj.isAnimatedAsset(merged)) {
-      const tmp4Result = tmp4(10889);
-      animatedAssetAspectRatio = tmp4Result.getAnimatedAssetAspectRatio(merged.animation);
+  const memo = react.useMemo(() => {
+    let tmp4;
+    const obj = native;
+    if (obj.isImage(merged)) {
+      merged = Object.assign(tmp3);
+      tmp4 = <ImageGraphic />;
+    } else {
+      const tmpResult = GraphicTypes;
+      if (tmpResult.isRive(merged)) {
+        const merged1 = Object.assign(tmp3);
+        tmp4 = <RiveGraphic />;
+      } else {
+        const tmpResult3 = native;
+        if (tmpResult3.isAnimatedAsset(merged)) {
+          const merged2 = Object.assign(tmp3);
+          tmp4 = <AnimatedAssetGraphic />;
+        } else {
+          tmp4 = null;
+          const tmpResult4 = native;
+          if (tmpResult4.isIllustration(merged)) {
+            const merged3 = Object.assign(tmp3);
+            tmp4 = <IllustrationGraphic />;
+          }
+        }
+      }
     }
-    const items = [tmp2.container, , ];
-    const obj3 = { aspectRatio: animatedAssetAspectRatio };
-    items[1] = obj3;
-    items[2] = style;
-    return <View style={items}>{tmp3}</View>;
+    return tmp4;
+  }, items);
+  if (null == str) {
+    obj = merged(5375);
+    graphicOwnAspectRatio = obj.getGraphicOwnAspectRatio(merged);
   }
-  const tmp6 = obj;
-  if (str == null) {
-    str = "16/9";
+  if (graphicOwnAspectRatio == null) {
+    const tmp7 = obj;
+    if (str == null) {
+      str = "16/9";
+    }
+    graphicOwnAspectRatio = tmp7[str];
   }
-  animatedAssetAspectRatio = tmp6[str];
+  const items1 = [tmp2.container, { aspectRatio: graphicOwnAspectRatio }, style];
+  return <View style={items1}>{memo}</View>;
 }

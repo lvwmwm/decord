@@ -1,15 +1,15 @@
-// Module ID: 5343
-// Function ID: 5344
+// Module ID: 5348
+// Function ID: 5349
 // Name: UserGuildJoinRequestStore
-// Dependencies: [1390, 5344, 504, 5183, 572, 2]
+// Dependencies: [1391, 5349, 504, 5188, 572, 2]
 // Exports: joinRequestFromServer
 
-// Module 5343 (UserGuildJoinRequestStore)
+// Module 5348 (UserGuildJoinRequestStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5183 */;
-import GuildJoinRequestUtils from "GuildJoinRequestUtils" /* 5344 */;
-import UserStore from "UserStore" /* 1390 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5188 */;
+import GuildJoinRequestUtils from "GuildJoinRequestUtils" /* 5349 */;
+import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
 
 let closure_4, closure_7, guild_id;

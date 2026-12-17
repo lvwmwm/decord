@@ -49,7 +49,7 @@ export function makeOfflineTransport(makeFetchTransport) {
             obj = { value, done: true };
             return obj;
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -94,7 +94,7 @@ export function makeOfflineTransport(makeFetchTransport) {
                 });
               }
               c3 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp16) {
             c3 = 3;
@@ -129,7 +129,7 @@ export function makeOfflineTransport(makeFetchTransport) {
               obj = { value, done: true };
               return obj;
             } else {
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             }
           } else {
             try {
@@ -174,7 +174,7 @@ export function makeOfflineTransport(makeFetchTransport) {
                   });
                 }
                 c3 = 3;
-                return { value: "IconComponent", done: "IconComponent" };
+                return { value: "JSON", done: null };
               }
             } catch (tmp16) {
               c3 = 3;
@@ -379,7 +379,7 @@ export function makeOfflineTransport(makeFetchTransport) {
         if (closure_1 === undefined) {
           flag = false;
         }
-        return "format";
+        return "formatToPlainString";
       });
       return obj(...arguments);
     };
@@ -409,7 +409,7 @@ export function makeOfflineTransport(makeFetchTransport) {
                 obj = { value, done: true };
                 return obj;
               } else {
-                return { value: "IconComponent", done: "IconComponent" };
+                return { value: "JSON", done: null };
               }
             } else {
               try {
@@ -454,7 +454,7 @@ export function makeOfflineTransport(makeFetchTransport) {
                     });
                   }
                   c3 = 3;
-                  return { value: "IconComponent", done: "IconComponent" };
+                  return { value: "JSON", done: null };
                 }
               } catch (tmp16) {
                 c3 = 3;
@@ -498,7 +498,7 @@ export function makeOfflineTransport(makeFetchTransport) {
                     obj = { value, done: true };
                     return obj;
                   } else {
-                    return { value: "IconComponent", done: "IconComponent" };
+                    return { value: "JSON", done: null };
                   }
                 } else {
                   try {
@@ -543,7 +543,7 @@ export function makeOfflineTransport(makeFetchTransport) {
                         });
                       }
                       c3 = 3;
-                      return { value: "IconComponent", done: "IconComponent" };
+                      return { value: "JSON", done: null };
                     }
                   } catch (tmp16) {
                     c3 = 3;

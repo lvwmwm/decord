@@ -1,40 +1,53 @@
-// Module ID: 13144
-// Function ID: 13145
+// Module ID: 13209
+// Function ID: 13210
 // Name: useChatInputRefs
-// Dependencies: [19, 8380, 6229, 8354, 11926, 10065, 1390, 10023, 1071, 6801, 5315, 6789, 5896, 12, 13145, 13147, 12592, 13148, 13149, 10063, 8377, 5898, 1633, 1505, 1382, 5899, 2025, 5824, 1259, 12229, 6133, 12230, 12591, 8725, 12590, 6625, 13150, 7064, 2]
+// Dependencies: [19, 8390, 6244, 8362, 11936, 10075, 1391, 10033, 1071, 6816, 5320, 5315, 575, 6804, 5912, 12, 13210, 10073, 8735, 12659, 12657, 13212, 7493, 13213, 12656, 13214, 13215, 8387, 5914, 1634, 1506, 1382, 5915, 2026, 5839, 1259, 12240, 6148, 12241, 12655, 12654, 6640, 13216, 7079, 504, 8545, 2]
 // Exports: default
 
-// Module 13144 (useChatInputRefs)
+// Module 13209 (useChatInputRefs)
+import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import MessageConstants from "MessageConstants" /* 5315 */;
-import ChatInputUtils from "ChatInputUtils" /* 5896 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6133 */;
-import StickersUtils from "StickersUtils" /* 6625 */;
-import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6801 */;
-import DraftStore2 from "DraftStore" /* 8354 */;
-import useChatBottomManagerUIStore from "useChatBottomManagerUIStore" /* 10023 */;
-import LongPressMessageActionSheetUtils from "LongPressMessageActionSheetUtils" /* 12229 */;
-import PendingReplyActionCreators from "PendingReplyActionCreators" /* 12230 */;
-import ChatInputSendUtils from "ChatInputSendUtils" /* 12590 */;
-import ChatInputNativeCommandsDefault from "ChatInputNativeCommands" /* 13145 */;
+import MessageConstants from "MessageConstants" /* 5320 */;
+import ChatInputUtils from "ChatInputUtils" /* 5912 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6148 */;
+import StickersUtils from "StickersUtils" /* 6640 */;
+import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6816 */;
+import RunAfterInteractionsUtils from "RunAfterInteractionsUtils" /* 7493 */;
+import DraftStore2 from "DraftStore" /* 8362 */;
+import FakePlaceholderPrivateChannel from "FakePlaceholderPrivateChannel" /* 8545 */;
+import MessageParser from "MessageParser" /* 8735 */;
+import useChatBottomManagerUIStore from "useChatBottomManagerUIStore" /* 10033 */;
+import useMessageMaxLength from "useMessageMaxLength" /* 10073 */;
+import LongPressMessageActionSheetUtils from "LongPressMessageActionSheetUtils" /* 12240 */;
+import PendingReplyActionCreators from "PendingReplyActionCreators" /* 12241 */;
+import ChatInputSendUtils from "ChatInputSendUtils" /* 12654 */;
+import ChatInputParser from "ChatInputParser" /* 12657 */;
+import ChatInputContentLength from "ChatInputContentLength" /* 12659 */;
+import ChatInputNativeCommandsDefault from "ChatInputNativeCommands" /* 13210 */;
+import CharacterLimitOverflowExperiment2 from "CharacterLimitOverflowExperiment" /* 13212 */;
 import react_mod from "react" /* 19 */;
-import ApplicationCommandStore from "ApplicationCommandStore" /* 8380 */;
-import StickersStore from "StickersStore" /* 6229 */;
-import EditMessageStore from "EditMessageStore" /* 11926 */;
-import SlowmodeStore from "SlowmodeStore" /* 10065 */;
-import UserStore from "UserStore" /* 1390 */;
+import ApplicationCommandStore from "ApplicationCommandStore" /* 8390 */;
+import StickersStore from "StickersStore" /* 6244 */;
+import EditMessageStore from "EditMessageStore" /* 11936 */;
+import SlowmodeStore from "SlowmodeStore" /* 10075 */;
+import UserStore from "UserStore" /* 1391 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 const DraftStore = DraftStore2;
-let chatInputActions, dependencyMap, map, scheduledMessage;
+let _undefined, c0, c1, chatInputActions, dependencyMap, map;
 
+let obj2;
 let react = react_mod;
 const DraftType = DraftStore2.DraftType;
 let closure_11 = useChatBottomManagerUIStore.updateChatInputContainerHeight;
 const AnalyticEvents = Constants.AnalyticEvents;
 const COMMAND_SENTINEL = ChannelAutocompleteConstants.COMMAND_SENTINEL;
 const MessageSendLocation = MessageConstants.MessageSendLocation;
+let obj = { overflow: obj2 };
+obj2 = { color: nativeDefault.colors.TEXT_FEEDBACK_CRITICAL };
+let closure_15 = createStyles.createStyles(obj);
 let result = size.fileFinishedImporting("modules/chat_input/native/useChatInputRefs.tsx");
 
 export default function useChatInputRefs(chatInputProps) {
@@ -54,11 +67,13 @@ export default function useChatInputRefs(chatInputProps) {
   const useRef = react.useRef;
   map = new Map();
   const chatInputTextFlushedResponses = useRef(map);
-  let tmp2 = chatInputTextFieldHeight(6789)(() => {
+  const ref = react.useRef(null);
+  let closure_13 = react.useRef(null);
+  let tmp2 = chatInputTextFieldHeight(6804)(() => {
     const obj = ChatInputUtils;
     return obj.createInputRefTracker(chatInputProps.channel.id, chatInputProps.screenIndex);
   });
-  let closure_12 = tmp2;
+  let closure_14 = tmp2;
   const propsPrev = react.useRef(chatInputProps);
   const props = react.useRef(chatInputProps);
   let items = [chatInputProps];
@@ -75,41 +90,234 @@ export default function useChatInputRefs(chatInputProps) {
   }, items);
   let items1 = [chatInputProps.channel.id];
   const effect1 = react.useEffect(() => {
-    ref.current.handledHereMention = false;
+    ref2.current.handledHereMention = false;
   }, items1);
   const items2 = [tmp2, chatInputProps.channel.id];
   const effect2 = react.useEffect(() => {
     let channel;
-    closure_12.handleRef(chatInput.current, chatInputProps.channel.id);
+    closure_14.handleRef(chatInput.current, chatInputProps.channel.id);
     return () => {
-      closure_1_12.handleRef(null, channel.channel.id);
+      closure_1_14.handleRef(null, channel.channel.id);
     };
   }, items2);
-  const state = react.useRef(chatInputTextFieldHeight(6789)(() => ({ editId: null, focused: false, selectionStart: 0, selectionEnd: 0, text: chatInputProps.defaultValue, textPrev: chatInputProps.defaultValue, textFieldContentSize: 0, textFieldHeight: chatInputTextFieldHeight })));
-  const ref = react.useRef({ handledHereMention: false, sending: false });
+  const state = react.useRef(chatInputTextFieldHeight(6804)(() => ({ editId: null, focused: false, selectionStart: 0, selectionEnd: 0, text: chatInputProps.defaultValue, textPrev: chatInputProps.defaultValue, textFieldContentSize: 0, textFieldHeight: chatInputTextFieldHeight })));
+  const ref2 = react.useRef({ handledHereMention: false, sending: false });
   const items3 = [tmp2];
   const memo = react.useMemo(() => {
-    let channelOnCooldown;
     let chatInputRef;
-    let ref2;
+    let closure_2;
     let ref3;
     let ref4;
-    let obj = chatInputTextFieldHeight(chatInputActions[13]);
-    let closure_0 = obj.throttle((arg0, arg1) => {
-      const obj = chatInputTextFieldHeight(ref[14]);
-      obj.updateTextBlocks(channelOnCooldown.current, arg0, arg1);
+    function chatInputSetOverflowNode(current) {
+      const current1 = ref2.current;
+      ref2.current = current;
+      let _location;
+      if (current1 != null) {
+        _location = current1.location;
+      }
+      let _location1;
+      if (current != null) {
+        _location1 = current.location;
+      }
+      if (_location !== _location1) {
+        current = updateContentLength.current;
+        let applicationCommandManager;
+        if (current != null) {
+          applicationCommandManager = current.getApplicationCommandManager();
+        }
+        let chatInputNodes;
+        const tmp7 = closure_2;
+        if (applicationCommandManager != null) {
+          chatInputNodes = applicationCommandManager.chatInputNodes;
+        }
+        if (chatInputNodes == null) {
+          chatInputNodes = [];
+        }
+        tmp7(chatInputNodes, state.current.editId);
+      }
+    }
+    function updateContentLength(text) {
+      const channel = props.current.channel;
+      const current = updateContentLength.current;
+      let applicationCommandManager;
+      if (current != null) {
+        applicationCommandManager = current.getApplicationCommandManager();
+      }
+      const obj = useMessageMaxLength;
+      const maxMessageLength = obj.getMaxMessageLength();
+      if (_undefined == null) {
+        const tmp2Result = MessageParser;
+        _undefined = tmp2Result.createParserStateCache();
+      }
+      let mentionGames;
+      const getComposerContentLengthAndOverflow = ChatInputContentLength.getComposerContentLengthAndOverflow;
+      const get = _undefined.get;
+      ChatInputContentLength;
+      if (applicationCommandManager != null) {
+        mentionGames = applicationCommandManager.getMentionGames();
+      }
+      const composerContentLengthAndOverflow = getComposerContentLengthAndOverflow(channel, text, applicationCommandManager, maxMessageLength, get(channel, mentionGames));
+      const overflowStart = composerContentLengthAndOverflow.overflowStart;
+      let tmp9 = null;
+      const contentLength = composerContentLengthAndOverflow.contentLength;
+      if (null != overflowStart) {
+        const current2 = ref3.current;
+        tmp9 = null;
+        if (null != current2) {
+          tmp9 = { type: ChatInputParser.ChatInputNodeType.OVERFLOW, location: overflowStart, length: text.length - overflowStart, style: current2 };
+          const obj2 = { type: ChatInputParser.ChatInputNodeType.OVERFLOW, location: overflowStart, length: text.length - overflowStart, style: current2 };
+        }
+      }
+      chatInputSetOverflowNode(tmp9);
+      let tmp12 = null;
+      if (null != tmp9) {
+        tmp12 = { start: tmp9.location, end: text.length };
+        const obj3 = { start: tmp9.location, end: text.length };
+      }
+      const current3 = chatInputCharCounter.current;
+      if (current3 != null) {
+        const result = current3.onMessageLengthChanged(contentLength, tmp12);
+      }
+      return tmp12;
+    }
+    function updateCurrentContentLength() {
+      c1 = undefined;
+      const text = state.current.text;
+      const channel = props.current.channel;
+      const obj = useMessageMaxLength;
+      const maxMessageLength = obj.getMaxMessageLength();
+      let enabled = null == ApplicationCommandStore.getActiveCommand(channel.id);
+      if (enabled) {
+        const length = text.length;
+        const tmpResult = ChatInputContentLength;
+        enabled = length >= maxMessageLength - tmpResult.getCharCounterWarningThreshold(maxMessageLength);
+      }
+      if (enabled) {
+        enabled = text.length <= 20000;
+      }
+      if (enabled) {
+        const CharacterLimitOverflowExperiment = tmp(13212).CharacterLimitOverflowExperiment;
+        enabled = CharacterLimitOverflowExperiment.getConfig({ location: "ChatInput" }).enabled;
+      }
+      if (enabled) {
+        updateContentLength(text);
+      } else {
+        chatInputSetOverflowNode(null);
+        const current = chatInputCharCounter.current;
+        if (current != null) {
+          const result = current.onMessageLengthChanged(text.length, null);
+        }
+      }
+    }
+    refreshContentLength = function refreshContentLength(arg0) {
+      let flag = arg0;
+      if (arg0 === undefined) {
+        flag = false;
+      }
+      const obj = c1;
+      if (c1 != null) {
+        obj.cancel();
+      }
+      c1 = undefined;
+      const text = state.current.text;
+      const channel = props.current.channel;
+      const obj2 = useMessageMaxLength;
+      const maxMessageLength = obj2.getMaxMessageLength();
+      let enabled = null == ApplicationCommandStore.getActiveCommand(channel.id);
+      if (enabled) {
+        const length = text.length;
+        const tmp2Result = ChatInputContentLength;
+        enabled = length >= maxMessageLength - tmp2Result.getCharCounterWarningThreshold(maxMessageLength);
+      }
+      if (enabled) {
+        enabled = text.length <= 20000;
+      }
+      if (enabled) {
+        const CharacterLimitOverflowExperiment = tmp2(13212).CharacterLimitOverflowExperiment;
+        enabled = CharacterLimitOverflowExperiment.getConfig({ location: "ChatInput" }).enabled;
+      }
+      if (enabled) {
+        if (flag) {
+          closure_6.cancel();
+          const tmp15 = updateContentLength(text);
+          closure_2.flush();
+          return tmp15;
+        } else {
+          closure_6();
+        }
+      } else {
+        closure_6.cancel();
+        chatInputSetOverflowNode(null);
+        const current = closure_6.current;
+        if (current != null) {
+          const result = current.onMessageLengthChanged(text.length, null);
+        }
+        if (flag) {
+          closure_2.flush();
+        }
+      }
+      return null;
+    };
+    let obj = chatInputTextFieldHeight(chatInputActions[15]);
+    chatInputActions = obj.throttle((arg0, arg1) => {
+      const current = ref2.current;
+      let tmp3 = arg0;
+      const updateTextBlocks = chatInputTextFieldHeight(chatInputActions[16]).updateTextBlocks;
+      const current2 = channelOnCooldown.current;
+      chatInputTextFieldHeight(chatInputActions[16]);
+      if (null != current) {
+        const items = [];
+        items[HermesBuiltin.arraySpread(items, arg0, 0)] = current;
+        tmp3 = items;
+      }
+      updateTextBlocks(current2, tmp3, arg1);
     }, 200);
-    let obj2 = chatInputTextFieldHeight(chatInputActions[13]);
-    let closure_1 = obj2.throttle((text) => {
+    let obj2 = chatInputTextFieldHeight(chatInputActions[15]);
+    let closure_6 = obj2.throttle(() => {
+      if (state.current.text.length > 10000) {
+        const obj2 = RunAfterInteractionsUtils;
+        c1 = obj2.runAfterInteractions(updateCurrentContentLength);
+      } else {
+        c1 = undefined;
+        const text = tmp.current.text;
+        const channel = props.current.channel;
+        const obj3 = useMessageMaxLength;
+        const maxMessageLength = obj3.getMaxMessageLength();
+        let enabled = null == ApplicationCommandStore.getActiveCommand(channel.id);
+        if (enabled) {
+          const length = text.length;
+          const obj = ChatInputContentLength;
+          enabled = length >= maxMessageLength - obj.getCharCounterWarningThreshold(maxMessageLength);
+        }
+        if (enabled) {
+          enabled = text.length <= 20000;
+        }
+        if (enabled) {
+          const CharacterLimitOverflowExperiment = CharacterLimitOverflowExperiment2.CharacterLimitOverflowExperiment;
+          enabled = CharacterLimitOverflowExperiment.getConfig({ location: "ChatInput" }).enabled;
+        }
+        if (enabled) {
+          updateContentLength(text);
+        } else {
+          chatInputSetOverflowNode(null);
+          const current = chatInputCharCounter.current;
+          if (current != null) {
+            const result = current.onMessageLengthChanged(text.length, null);
+          }
+        }
+      }
+    }, 200);
+    let obj3 = chatInputTextFieldHeight(chatInputActions[15]);
+    let closure_8 = obj3.throttle((content) => {
       const current = props.current;
       const channel = current.channel;
       if (null == current.pendingEdit) {
-        if (text.length > 0) {
-          if (!text.startsWith(propsPrev)) {
-            const obj = chatInputTextFieldHeight(ref[15]);
+        if (content.length > 0) {
+          if (!content.startsWith(closure_13)) {
+            const obj = chatInputTextFieldHeight(chatInputActions[23]);
             obj.startTyping(channel.id);
           }
-          const current2 = ref2.current;
+          const current2 = updateContentLength.current;
           let applicationCommandManager;
           if (current2 != null) {
             applicationCommandManager = current2.getApplicationCommandManager();
@@ -122,60 +330,60 @@ export default function useChatInputRefs(chatInputProps) {
           if (applicationCommandManager != null) {
             mentionTimestamps = applicationCommandManager.getMentionTimestamps();
           }
-          let result = text;
+          let result = content;
           if (null != mentionGames) {
-            result = text;
+            result = content;
             if (mentionGames.size > 0) {
-              const obj3 = chatInputProps(ref[16]);
-              result = obj3.serializeComposerGameMentions(text, mentionGames);
+              const obj3 = chatInputProps(chatInputActions[24]);
+              result = obj3.serializeComposerGameMentions(content, mentionGames);
             }
           }
           let result1 = result;
           const tmp16 = null != mentionTimestamps && mentionTimestamps.size > 0;
           if (tmp16) {
-            obj4 = chatInputProps(ref[16]);
+            const obj4 = chatInputProps(chatInputActions[24]);
             result1 = obj4.serializeComposerTimestampMentions(result, mentionTimestamps);
           }
-          const obj5 = chatInputProps(ref[17]);
-          const toDraftCommandResult = obj5.toDraftCommand(ref2.getActiveCommand(channel.id), result1);
+          obj5 = chatInputProps(chatInputActions[25]);
+          const toDraftCommandResult = obj5.toDraftCommand(updateContentLength.getActiveCommand(channel.id), result1);
           if (null == tmp) {
             if (!ref4.current.handledHereMention) {
-              const tryUpdateSubscriptionForHereMention = chatInputProps(ref[18]).tryUpdateSubscriptionForHereMention;
-              const tmp34 = chatInputProps(ref[18]);
-              const obj7 = chatInputProps(ref[19]);
-              if (tryUpdateSubscriptionForHereMention(text, obj7.getMaxMessageLength(), channel.guild_id, channel.id)) {
+              const tryUpdateSubscriptionForHereMention = chatInputProps(chatInputActions[26]).tryUpdateSubscriptionForHereMention;
+              const tmp34 = chatInputProps(chatInputActions[26]);
+              const obj7 = chatInputProps(chatInputActions[17]);
+              if (tryUpdateSubscriptionForHereMention(content, obj7.getMaxMessageLength(), channel.guild_id, channel.id)) {
                 tmp31.current.handledHereMention = true;
               }
             }
-            const obj8 = chatInputTextFieldHeight(ref[20]);
-            obj8.saveDraft(channel.id, result1, chatInputCover.ChannelMessage, toDraftCommandResult);
+            const obj8 = chatInputTextFieldHeight(chatInputActions[27]);
+            obj8.saveDraft(channel.id, result1, refreshContentLength.ChannelMessage, toDraftCommandResult);
           } else {
-            const obj6 = chatInputTextFieldHeight(ref[20]);
-            obj6.saveDraft(channel.id, result1, chatInputCover.FirstThreadMessage, toDraftCommandResult);
+            const obj6 = chatInputTextFieldHeight(chatInputActions[27]);
+            obj6.saveDraft(channel.id, result1, refreshContentLength.FirstThreadMessage, toDraftCommandResult);
           }
         }
-        const obj2 = chatInputTextFieldHeight(ref[15]);
+        const obj2 = chatInputTextFieldHeight(chatInputActions[23]);
         obj2.stopTyping(channel.id);
       }
     }, 500);
-    let obj3 = chatInputTextFieldHeight(chatInputActions[13]);
-    chatInputActions = obj3.debounce((arg0) => {
-      ref3(props.current.screenIndex, arg0);
+    let obj4 = chatInputTextFieldHeight(chatInputActions[15]);
+    const channelOnCooldown = obj4.debounce((arg0) => {
+      ref(props.current.screenIndex, arg0);
     }, 32);
-    let obj4 = {
+    let obj5 = {
       backspace() {
-        const obj = chatInputTextFieldHeight(ref[14]);
+        const obj = chatInputTextFieldHeight(chatInputActions[16]);
         obj.backspace(channelOnCooldown.current);
       },
       blur() {
-        const obj = chatInputTextFieldHeight(ref[14]);
+        const obj = chatInputTextFieldHeight(chatInputActions[16]);
         obj.blur(channelOnCooldown.current);
       },
       chatInputTrackerRegister() {
-        closure_1_12.register();
+        closure_1_14.register();
       },
       chatInputTrackerUnregister() {
-        closure_1_12.unregister();
+        closure_1_14.unregister();
       },
       clearText() {
         const current = chatInputRef.current;
@@ -184,24 +392,24 @@ export default function useChatInputRefs(chatInputProps) {
         }
       },
       closeCustomKeyboard() {
-        const obj = chatInputProps(ref[21]);
+        const obj = chatInputProps(chatInputActions[28]);
         const keyboardType = obj.getKeyboardType();
-        if (keyboardType !== chatInputProps(ref[22]).KeyboardTypes.SYSTEM) {
-          const obj2 = { type: chatInputProps(ref[22]).KeyboardTypes.SYSTEM };
-          const setKeyboardType = chatInputProps(ref[23]).setKeyboardType;
-          chatInputProps(ref[23]);
+        if (keyboardType !== chatInputProps(chatInputActions[29]).KeyboardTypes.SYSTEM) {
+          const obj2 = { type: chatInputProps(chatInputActions[29]).KeyboardTypes.SYSTEM };
+          const setKeyboardType = chatInputProps(chatInputActions[30]).setKeyboardType;
+          chatInputProps(chatInputActions[30]);
           setKeyboardType(obj2);
         }
-        const tmpResult3 = chatInputProps(ref[24]);
+        const tmpResult3 = chatInputProps(chatInputActions[31]);
         if (!tmpResult3.isAndroid()) {
-          obj4 = chatInputTextFieldHeight(ref[14]);
+          const obj4 = chatInputTextFieldHeight(chatInputActions[16]);
           obj4.closeCustomKeyboard(channelOnCooldown.current);
         }
-        const tmpResult4 = chatInputProps(ref[25]);
+        const tmpResult4 = chatInputProps(chatInputActions[32]);
         const result = tmpResult4.closePortalKeyboardRequest();
       },
       dismissKeyboard() {
-        const obj = chatInputProps(ref[26]);
+        const obj = chatInputProps(chatInputActions[33]);
         const result = obj.dismissGlobalKeyboard();
         const current = chatInputRef.current;
         if (current != null) {
@@ -209,25 +417,25 @@ export default function useChatInputRefs(chatInputProps) {
         }
       },
       flushPendingDraftSave() {
-        closure_1.flush();
+        closure_8.flush();
       },
       focus() {
-        const obj = chatInputTextFieldHeight(ref[14]);
+        const obj = chatInputTextFieldHeight(chatInputActions[16]);
         obj.focus(channelOnCooldown.current);
       },
       focusAccessibility(delay) {
-        const obj = chatInputProps(ref[27]);
+        const obj = chatInputProps(chatInputActions[34]);
         const obj2 = { ref: channelOnCooldown, delay };
         const result = obj.setAccessibilityFocus(obj2);
       },
       focusPhotosButton() {
-        const current = ref.current;
+        const current = closure_2.current;
         if (current != null) {
           current.focusPhotosButton();
         }
       },
       getApplicationCommandManager() {
-        const current = ref2.current;
+        const current = updateContentLength.current;
         let applicationCommandManager;
         if (current != null) {
           applicationCommandManager = current.getApplicationCommandManager();
@@ -241,7 +449,7 @@ export default function useChatInputRefs(chatInputProps) {
         let id;
         let obj3;
         const channel = props.current.channel;
-        closure_1.cancel();
+        closure_8.cancel();
         const editingMessage = EditMessageStore.getEditingMessage(channel.id);
         if (null != editingMessage) {
           ({ id: obj2.channel_id, guild_id: obj2.guild_id } = channel);
@@ -257,7 +465,7 @@ export default function useChatInputRefs(chatInputProps) {
             id = currentUser.id;
           }
           track(CHAT_CONTEXT_BAR_ACTION_CANCELED, obj);
-          const tmp6Result = tmp6(6133);
+          const tmp6Result = tmp6(6148);
           tmp6Result.endEditMessage(channel.id);
         }
       },
@@ -297,7 +505,7 @@ export default function useChatInputRefs(chatInputProps) {
               current2.handleCancelEditing();
             }
           } else if (null != pendingReply) {
-            const obj = chatInputProps(ref[31]);
+            const obj = chatInputProps(chatInputActions[38]);
             obj.deletePendingReply(channel.id);
           }
         }
@@ -314,12 +522,12 @@ export default function useChatInputRefs(chatInputProps) {
           }
           if (true !== result) {
             const channel = props.current.channel;
-            closure_1_1.cancel();
-            const obj6 = editingMessage;
-            editingMessage = editingMessage.getEditingMessage(channel.id);
+            closure_1_8.cancel();
+            const editingMessage = chatInputEmojiSuggestions.getEditingMessage(channel.id);
+            const obj6 = chatInputEmojiSuggestions;
             if (null != editingMessage) {
               const obj = { channel, isEdit: true };
-              const obj7 = chatInputProps(chatInputActions[32]);
+              const obj7 = chatInputProps(chatInputActions[39]);
               const handleLegacyCommandsResult = obj7.handleLegacyCommands(text, obj);
               let content1;
               const tmp23 = chatInputProps;
@@ -348,22 +556,22 @@ export default function useChatInputRefs(chatInputProps) {
                 if (null != mentionTimestamps) {
                   result1 = content;
                   if (mentionTimestamps.size > 0) {
-                    const tmp23Result = tmp23(chatInputActions[16]);
+                    const tmp23Result = tmp23(chatInputActions[24]);
                     result1 = tmp23Result.serializeComposerTimestampMentions(content, mentionTimestamps);
                   }
                 }
-                const obj3 = chatInputTextFieldHeight(chatInputActions[33]);
+                const obj3 = chatInputTextFieldHeight(chatInputActions[18]);
                 const parsed = obj3.parse(channel, result1, undefined, mentionGames);
                 const tmp8 = chatInputTextFieldHeight;
                 if (parsed.content !== editingMessage.content) {
-                  const tmp8Result = tmp8(chatInputActions[30]);
+                  const tmp8Result = tmp8(chatInputActions[37]);
                   tmp8Result.editMessage(channel.id, editingMessage.id, parsed);
                 }
                 if (applicationCommandManager1 != null) {
                   const result2 = applicationCommandManager1.clearTimestampMentions();
                 }
               }
-              const obj5 = chatInputTextFieldHeight(chatInputActions[30]);
+              obj5 = chatInputTextFieldHeight(chatInputActions[37]);
               obj5.endEditMessage(channel.id);
               const current2 = tmp.current;
               if (current2 != null) {
@@ -374,21 +582,20 @@ export default function useChatInputRefs(chatInputProps) {
         }
         if (null == text) {
           let obj = ChatInputNativeCommandsDefault;
-          text = obj.getText(channelOnCooldown.current, ref3.current, handleSaveEditing);
+          text = obj.getText(channelOnCooldown.current, ref.current, handleSaveEditing);
         } else {
           handleSaveEditing(text);
         }
       },
       handleSend() {
-        let threadCreationCallback;
         const tmp = ref4;
         if (!ref4.current.sending) {
           tmp.current.sending = true;
-          threadCreationCallback.cancel();
-          threadCreationCallback = props.current.threadCreationCallback;
+          closure_2.cancel();
+          const threadCreationCallback = props.current.threadCreationCallback;
           if (null != threadCreationCallback) {
-            let obj2 = chatInputTextFieldHeight(ref[14]);
-            const text = obj2.getText(channelOnCooldown.current, ref3.current, (text) => {
+            let obj2 = chatInputTextFieldHeight(closure_2[16]);
+            const text = obj2.getText(channelOnCooldown.current, ref.current, (text) => {
               let obj2;
               const current = chatInputRef.current;
               let result;
@@ -408,7 +615,7 @@ export default function useChatInputRefs(chatInputProps) {
                 const tmp6 = require;
                 if (null != result1) {
                   const obj3 = { text: result1.content, threadCreationCallback };
-                  const tmp6Result = tmp6(12590);
+                  const tmp6Result = tmp6(12654);
                   const result2 = tmp6Result.chatInputCreateThread(obj3);
                   const current2 = chatInputRef.current;
                   if (current2 != null) {
@@ -433,18 +640,18 @@ export default function useChatInputRefs(chatInputProps) {
                 const obj = { applicationCommand: obj2, params: obj3 };
                 obj2 = { command, optionValues };
                 obj3 = { chatInputRef };
-                const chatInputSendApplicationCommand = threadCreationCallback(closure_2[34]).chatInputSendApplicationCommand;
-                threadCreationCallback(closure_2[34]);
+                const chatInputSendApplicationCommand = threadCreationCallback(closure_2[40]).chatInputSendApplicationCommand;
+                threadCreationCallback(closure_2[40]);
                 const merged = Object.assign(ref.current);
                 const result = chatInputSendApplicationCommand(obj);
               });
             }
             if (!sendCommandResult) {
-              let obj = chatInputTextFieldHeight(ref[14]);
-              const text1 = obj.getText(channelOnCooldown.current, ref3.current, (text) => {
+              let obj = chatInputTextFieldHeight(closure_2[16]);
+              const text1 = obj.getText(channelOnCooldown.current, ref.current, (text) => {
                 let obj3;
                 if (null != props.current.pendingEdit) {
-                  closure_1_1.cancel();
+                  closure_1_8.cancel();
                   const current = chatInputRef.current;
                   if (current != null) {
                     current.handleSaveEditing(text);
@@ -459,18 +666,18 @@ export default function useChatInputRefs(chatInputProps) {
                     }
                   }
                   if (true !== result) {
-                    closure_1_1.cancel();
+                    closure_1_8.cancel();
                     const obj = { text, params: obj3 };
                     obj3 = { chatInputRef };
-                    const chatInputHandleSendText = chatInputProps(chatInputActions[34]).chatInputHandleSendText;
-                    chatInputProps(chatInputActions[34]);
+                    const chatInputHandleSendText = chatInputProps(chatInputActions[40]).chatInputHandleSendText;
+                    chatInputProps(chatInputActions[40]);
                     const merged = Object.assign(tmp.current);
                     const result1 = chatInputHandleSendText(obj);
                   }
                 }
-                const obj2 = chatInputProps(chatInputActions[21]);
+                const obj2 = chatInputProps(chatInputActions[28]);
                 const keyboardType = obj2.getKeyboardType();
-                if (keyboardType === chatInputProps(chatInputActions[22]).KeyboardTypes.SYSTEM) {
+                if (keyboardType === chatInputProps(chatInputActions[29]).KeyboardTypes.SYSTEM) {
                   const current2 = chatInputRef.current;
                   current2.focus();
                 }
@@ -485,7 +692,7 @@ export default function useChatInputRefs(chatInputProps) {
         let scheduledTimestamp;
         let threadCreationCallback;
         url = url.url;
-        const current = ref.current;
+        const current = props.current;
         ({ channel, threadCreationCallback } = current);
         const pendingReply = current.pendingReply;
         const isChannelOnCooldownResult = channelOnCooldown.isChannelOnCooldown(channel) || 0 === url.length;
@@ -494,21 +701,21 @@ export default function useChatInputRefs(chatInputProps) {
             const result = threadCreationCallback(url);
           } else {
             const id = channel.id;
-            const sendMessage = chatInputTextFieldHeight(ref[30]).sendMessage;
-            const tmp16 = chatInputTextFieldHeight(ref[30]);
-            const obj2 = chatInputTextFieldHeight(ref[33]);
+            const sendMessage = chatInputTextFieldHeight(chatInputActions[37]).sendMessage;
+            const tmp16 = chatInputTextFieldHeight(chatInputActions[37]);
+            const obj2 = chatInputTextFieldHeight(chatInputActions[18]);
             const parsed = obj2.parse(channel, url);
-            const obj3 = { location: ref.GIF_REPLY, scheduledTimestamp };
-            obj4 = chatInputTextFieldHeight(ref[30]);
+            const obj3 = { location: closure_14.GIF_REPLY, scheduledTimestamp };
+            const obj4 = chatInputTextFieldHeight(chatInputActions[37]);
             const merged = Object.assign(obj4.getSendMessageOptionsForReply(pendingReply));
-            scheduledMessage = scheduledMessage.getScheduledMessage(channel.id);
+            const scheduledMessage = chatInputCharCounter.getScheduledMessage(channel.id);
             scheduledTimestamp = undefined;
-            const tmp15 = ref;
+            const tmp15 = chatInputActions;
             if (scheduledMessage != null) {
               scheduledTimestamp = scheduledMessage.scheduledTimestamp;
             }
             sendMessage(id, parsed, true, obj3);
-            const obj = chatInputProps(tmp15[31]);
+            const obj = chatInputProps(tmp15[38]);
             obj.deletePendingReply(channel.id);
           }
           const current2 = chatInputRef.current;
@@ -559,7 +766,7 @@ export default function useChatInputRefs(chatInputProps) {
               const result1 = chatInputValidateContentLength(obj);
               let flag2 = null != result1;
               if (flag2) {
-                closure_1.cancel();
+                closure_8.cancel();
                 if (null != threadCreationCallback) {
                   const items = [sticker.id];
                   const result2 = threadCreationCallback(sum, items);
@@ -570,7 +777,7 @@ export default function useChatInputRefs(chatInputProps) {
                   const obj3 = { location: MessageSendLocation.STICKER_REPLY, scheduledTimestamp };
                   const obj9 = MessageActionCreatorsDefault;
                   const merged1 = Object.assign(obj9.getSendMessageOptionsForReply(pendingReply));
-                  scheduledMessage = DraftStore.getScheduledMessage(channel.id);
+                  const scheduledMessage = DraftStore.getScheduledMessage(channel.id);
                   scheduledTimestamp = undefined;
                   const tmp34 = importDefault;
                   if (scheduledMessage != null) {
@@ -586,7 +793,7 @@ export default function useChatInputRefs(chatInputProps) {
                   }
                   const tmp31Result2 = PendingReplyActionCreators;
                   tmp31Result2.deletePendingReply(channel.id);
-                  const tmp34Result = tmp34(8377);
+                  const tmp34Result = tmp34(8387);
                   tmp34Result.saveDraft(channel.id, "", DraftType.ChannelMessage);
                   const current5 = tmp6.current;
                   if (current5 != null) {
@@ -608,17 +815,18 @@ export default function useChatInputRefs(chatInputProps) {
         return false;
       },
       hideSideActions() {
-        const current = ref.current;
+        const current = closure_2.current;
         if (current != null) {
           current.onDismissActions(state.current.focused);
         }
-        const current2 = obj4.current;
+        const current2 = chatInputSetOverflowNode.current;
         if (current2 != null) {
           current2.onDismissActions(state.current.focused);
         }
       },
       handleTextChanged(text) {
-        closure_1(text);
+        closure_8(text);
+        refreshContentLength();
       },
       insertText(addTimestampMentionResult, tokenStart, flag, items1, selectionEnd) {
         let editId;
@@ -648,64 +856,145 @@ export default function useChatInputRefs(chatInputProps) {
         let secondaryTextFieldRef;
         ({ channel, secondaryTextFieldRef } = props.current);
         const obj = { channelId: channel.id, chatInputRef, chatInputNativeRef: channelOnCooldown, keyboardParams, secondaryTextFieldRef };
-        chatInputTextFieldHeight(ref[36])(obj);
+        chatInputTextFieldHeight(chatInputActions[42])(obj);
       },
       openSystemKeyboard() {
-        const obj = chatInputProps(ref[21]);
+        const obj = chatInputProps(chatInputActions[28]);
         const keyboardType = obj.getKeyboardType();
-        let keyboardIsOpen = keyboardType === chatInputProps(ref[22]).KeyboardTypes.SYSTEM;
+        let keyboardIsOpen = keyboardType === chatInputProps(chatInputActions[29]).KeyboardTypes.SYSTEM;
         if (keyboardIsOpen) {
-          const tmpResult = chatInputProps(ref[37]);
+          const tmpResult = chatInputProps(chatInputActions[43]);
           keyboardIsOpen = tmpResult.getKeyboardIsOpen({ includeCustomKeyboard: false });
         }
         if (!keyboardIsOpen) {
-          const obj2 = { type: chatInputProps(ref[22]).KeyboardTypes.SYSTEM, context: { keyboardWillOpen: true } };
-          const setKeyboardType = chatInputProps(ref[23]).setKeyboardType;
-          chatInputProps(ref[23]);
+          const obj2 = { type: chatInputProps(chatInputActions[29]).KeyboardTypes.SYSTEM, context: { keyboardWillOpen: true } };
+          const setKeyboardType = chatInputProps(chatInputActions[30]).setKeyboardType;
+          chatInputProps(chatInputActions[30]);
           setKeyboardType(obj2);
-          obj4 = chatInputTextFieldHeight(ref[14]);
+          const obj4 = chatInputTextFieldHeight(chatInputActions[16]);
           obj4.openSystemKeyboard(channelOnCooldown.current);
         }
       },
       replaceRange(arg0) {
-        const obj = chatInputTextFieldHeight(ref[14]);
+        const obj = chatInputTextFieldHeight(chatInputActions[16]);
         obj.replaceRange(channelOnCooldown.current, arg0);
       },
       setSelectedRange(arg0, arg1) {
-        const obj = chatInputTextFieldHeight(ref[14]);
+        const obj = chatInputTextFieldHeight(chatInputActions[16]);
         obj.setSelectedRange(channelOnCooldown.current, arg0, arg1);
       },
-      setText(arg0) {
-        const obj = chatInputTextFieldHeight(ref[14]);
-        obj.setText(channelOnCooldown.current, arg0);
+      setText(text) {
+        if (null != channelOnCooldown.current) {
+          const obj = ChatInputNativeCommandsDefault;
+          obj.setText(tmp.current, text);
+          state.current.textPrev = state.current.text;
+          state.current.text = text;
+          const current = updateContentLength.current;
+          if (current != null) {
+            current.updateState();
+          }
+          refreshContentLength(true);
+        }
       },
       showSideActions() {
-        const current = ref.current;
+        const current = closure_2.current;
         if (current != null) {
           current.onShowActions(state.current.focused);
         }
-        const current2 = obj4.current;
+        const current2 = chatInputSetOverflowNode.current;
         if (current2 != null) {
           current2.onShowActions(state.current.focused);
         }
       },
       updateNativeTextBlocksThrottled(chatInputNodes, editId) {
-        closure_0(chatInputNodes, editId);
+        closure_2(chatInputNodes, editId);
       },
       updateChatInputContainerHeightDebounced(height) {
-        ref(height);
+        channelOnCooldown(height);
       }
     };
-    let obj5 = {
-      chatInputRefObject: obj4,
+    let obj6 = {
+      chatInputRefObject: obj5,
       chatInputRefObjectCallback() {
-        return obj4;
+        return obj5;
+      },
+      refreshContentLength,
+      selectOverflow() {
+        const tmp = refreshContentLength(true);
+        let composerOverflow = null != tmp;
+        if (composerOverflow) {
+          const obj = ChatInputContentLength;
+          composerOverflow = obj.selectComposerOverflow(chatInput, state.current, tmp);
+        }
+        return composerOverflow;
+      },
+      disposeContentLength() {
+        closure_6.cancel();
+        const obj = c1;
+        if (c1 != null) {
+          obj.cancel();
+        }
+        c1 = undefined;
+        closure_2.cancel();
+        const obj2 = c0;
+        if (c0 != null) {
+          obj2.dispose();
+        }
+        c0 = undefined;
       }
     };
-    return obj5;
+    return obj6;
   }, items3);
+  let refreshContentLength = memo.refreshContentLength;
+  const selectOverflow = memo.selectOverflow;
+  const disposeContentLength = memo.disposeContentLength;
   const chatInputRefObjectCallback = memo.chatInputRefObjectCallback;
   const chatInput = react.useRef(memo.chatInputRefObject);
+  let tmp7 = chatInputTextFieldHeight(10073)();
+  let obj = chatInputProps(504);
+  const items4 = [chatInputAppCommandManager];
+  const items5 = [chatInputProps.channel.id];
+  const stateFromStores = obj.useStateFromStores(items4, () => ApplicationCommandStore.getActiveCommand(chatInputProps.channel.id), items5);
+  let tmp9 = propsPrev();
+  const overflow = tmp9;
+  const items6 = [tmp9];
+  const effect3 = react.useEffect(() => {
+    const obj = ChatInputParser;
+    const convertToNativeStyleResult = obj.convertToNativeStyle(overflow.overflow);
+    closure_13.current = convertToNativeStyleResult;
+    const current = ref.current;
+    if (null != current) {
+      const obj2 = { style: convertToNativeStyleResult };
+      const merged = Object.assign(current);
+      tmp2.current = obj2;
+      const current2 = chatInputAppCommandManager.current;
+      let applicationCommandManager;
+      if (current2 != null) {
+        applicationCommandManager = current2.getApplicationCommandManager();
+      }
+      const current3 = chatInput.current;
+      let chatInputNodes;
+      const updateNativeTextBlocksThrottled = current3.updateNativeTextBlocksThrottled;
+      if (applicationCommandManager != null) {
+        chatInputNodes = applicationCommandManager.chatInputNodes;
+      }
+      if (chatInputNodes == null) {
+        chatInputNodes = [];
+      }
+      const result = updateNativeTextBlocksThrottled(chatInputNodes, state.current.editId);
+    }
+  }, items6);
+  const items7 = [tmp7, stateFromStores, chatInputProps.channel.id, refreshContentLength];
+  const effect4 = react.useEffect(() => {
+    const id = propsPrev.current.channel.id;
+    const tmp = id !== chatInputProps.channel.id && id !== FakePlaceholderPrivateChannel.FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID;
+    if (!tmp) {
+      refreshContentLength(true);
+    }
+  }, items7);
+  const items8 = [disposeContentLength];
+  const effect5 = react.useEffect(() => disposeContentLength, items8);
   const imperativeHandle = react.useImperativeHandle(ref, chatInputRefObjectCallback);
-  return react.useMemo(() => ({ chatInput, chatInputCharCounter, chatInputCover, chatInputActions, chatInputRightActions, chatInputAutocomplete, chatInputEmojiSuggestions, chatInputAppCommandManager, chatInputNative, chatInputSendButton, chatInputTextFlushedResponses, props, propsPrev, state }), []);
+  const items9 = [selectOverflow];
+  return react.useMemo(() => ({ chatInput, chatInputCharCounter, chatInputCover, chatInputActions, chatInputRightActions, chatInputAutocomplete, chatInputEmojiSuggestions, chatInputAppCommandManager, chatInputNative, chatInputSendButton, chatInputTextFlushedResponses, props, propsPrev, state, selectOverflow }), items9);
 };

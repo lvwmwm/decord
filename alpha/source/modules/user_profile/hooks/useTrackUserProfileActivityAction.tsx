@@ -1,13 +1,13 @@
-// Module ID: 15924
-// Function ID: 15925
+// Module ID: 15962
+// Function ID: 15963
 // Name: useTrackUserProfileActivityAction
-// Dependencies: [19, 8888, 8980, 7737, 504, 8981, 2]
+// Dependencies: [19, 8898, 8990, 7752, 504, 8991, 2]
 // Exports: default
 
-// Module 15924 (useTrackUserProfileActivityAction)
+// Module 15962 (useTrackUserProfileActivityAction)
 import react from "react" /* 19 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8981 */;
-import ContentInventoryOutboxStore from "ContentInventoryOutboxStore" /* 8888 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8991 */;
+import ContentInventoryOutboxStore from "ContentInventoryOutboxStore" /* 8898 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

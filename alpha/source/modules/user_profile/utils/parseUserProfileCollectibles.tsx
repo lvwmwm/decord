@@ -1,11 +1,11 @@
-// Module ID: 7930
-// Function ID: 7931
+// Module ID: 7946
+// Function ID: 7947
 // Name: parseUserProfileCollectibles
-// Dependencies: [2119, 2]
+// Dependencies: [2120, 2]
 // Exports: default
 
-// Module 7930 (parseUserProfileCollectibles)
-import CollectiblesItemType from "CollectiblesItemType" /* 2119 */;
+// Module 7946 (parseUserProfileCollectibles)
+import CollectiblesItemType from "CollectiblesItemType" /* 2120 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_profile/utils/parseUserProfileCollectibles.tsx");
@@ -21,7 +21,7 @@ export default function parseUserProfileCollectibles(collectibles) {
     collectibles1 = collectibles.collectibles;
   }
   if (null == collectibles1) {
-    return { collectibles: "t", profileEffect: "unicodeVersion", profileFrame: "LengthDelimited" };
+    return { collectibles: "displayName", profileEffect: "unicodeVersion", profileFrame: "name" };
   } else {
     const items = [];
     collectibles = collectibles.collectibles;
@@ -53,8 +53,8 @@ export default function parseUserProfileCollectibles(collectibles) {
           floorResult = floor(date1.getTime() / 1000);
         }
         tmp = obj2;
-      } else if (tmp7.type === tmp12(2119).CollectiblesItemType.PROFILE_FRAME) {
-        let obj3 = { skuId: tmp7.sku_id, type: tmp12(2119).CollectiblesItemType.PROFILE_FRAME, expiresAt: date2 };
+      } else if (tmp7.type === tmp12(2120).CollectiblesItemType.PROFILE_FRAME) {
+        let obj3 = { skuId: tmp7.sku_id, type: tmp12(2120).CollectiblesItemType.PROFILE_FRAME, expiresAt: date2 };
         date2 = undefined;
         if (null != tmp7.expires_at) {
           let _Date2 = Date;

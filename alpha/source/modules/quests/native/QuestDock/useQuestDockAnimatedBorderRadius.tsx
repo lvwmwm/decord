@@ -1,12 +1,12 @@
-// Module ID: 17433
-// Function ID: 17434
+// Module ID: 17469
+// Function ID: 17470
 // Name: useQuestDockAnimatedBorderRadius
-// Dependencies: [19, 17336, 1660, 2]
+// Dependencies: [19, 17372, 1661, 2]
 // Exports: default
 
-// Module 17433 (useQuestDockAnimatedBorderRadius)
-import _mod1660 from "module_1660" /* 1660 */;
-import QuestDockExternalCoordinationContext from "QuestDockExternalCoordinationContext" /* 17336 */;
+// Module 17469 (useQuestDockAnimatedBorderRadius)
+import _mod1661 from "module_1661" /* 1661 */;
+import QuestDockExternalCoordinationContext from "QuestDockExternalCoordinationContext" /* 17372 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -26,13 +26,13 @@ export default function useQuestDockAnimatedBorderRadius(arg0) {
   }
   const questDockOffset = react.useContext(QuestDockExternalCoordinationContext.QuestDockExternalCoordinationContext).questDockOffset;
   let items = [closure_3, , , , , ];
-  const useDerivedValue = _mod1660.useDerivedValue;
-  _mod1660;
-  items[1] = _mod1660.interpolate;
+  const useDerivedValue = _mod1661.useDerivedValue;
+  _mod1661;
+  items[1] = _mod1661.interpolate;
   items[2] = questDockOffset;
   items[3] = num;
   items[4] = arg0;
-  items[5] = _mod1660.Extrapolation;
+  items[5] = _mod1661.Extrapolation;
   let c0;
   let c1;
   let c2;

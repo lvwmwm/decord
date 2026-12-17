@@ -1,24 +1,24 @@
-// Module ID: 8691
-// Function ID: 8692
+// Module ID: 8701
+// Function ID: 8702
 // Name: PremiumGroupUtils
-// Dependencies: [1390, 2195, 5365, 1114, 3865, 2, 8692]
+// Dependencies: [1391, 2196, 5370, 1114, 3868, 2, 8702]
 // Exports: getPremiumGroupInviteEmbedText, useCheckoutInstancePremiumGroupPurchaseEligibility, useIsEligibleForPremiumGroupPurchase
 
-// Module 8691 (PremiumGroupUtils)
+// Module 8701 (PremiumGroupUtils)
 import intl7 from "intl" /* 1114 */;
-import _modDef3865 from "module_3865" /* 3865 */;
-import UserUtils from "UserUtils" /* 5365 */;
-import _mod8692 from "module_8692" /* 8692 */;
-import UserStore from "UserStore" /* 1390 */;
-import PremiumGroupConstants from "PremiumGroupConstants" /* 2195 */;
+import _modDef3868 from "module_3868" /* 3868 */;
+import UserUtils from "UserUtils" /* 5370 */;
+import _mod8702 from "module_8702" /* 8702 */;
+import UserStore from "UserStore" /* 1391 */;
+import PremiumGroupConstants from "PremiumGroupConstants" /* 2196 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
 let hasOwnProperty;
 ({ getPremiumGroupProductName: closure_4, HELP_CENTER_LINK: hasOwnProperty } = PremiumGroupConstants);
 const result = size.fileFinishedImporting("modules/premium/premium_group/PremiumGroupUtils.native.tsx");
-for (const key10025 in _mod8692) {
-  exports[key10025] = _mod8692[key10025];
+for (const key10025 in _mod8702) {
+  exports[key10025] = _mod8702[key10025];
   continue;
 }
 
@@ -56,7 +56,7 @@ export function getPremiumGroupInviteEmbedText(isSender) {
     }
     let tmp15 = null;
     if (null != tmp8) {
-      const obj2 = { message: intl4.format(_modDef3865.MkcFjx, obj3), header: intl5.formatToPlainString(_modDef3865["5uwv8J"], obj4), body: intl6.formatToPlainString(_modDef3865["AmE0B/"], obj6) };
+      const obj2 = { message: intl4.format(_modDef3868.MkcFjx, obj3), header: intl5.formatToPlainString(_modDef3868["5uwv8J"], obj4), body: intl6.formatToPlainString(_modDef3868["AmE0B/"], obj6) };
       intl4 = intl7.intl;
       obj3 = { receiverName: tmp8, premiumGroupProductName: tmp };
       intl5 = intl7.intl;
@@ -69,7 +69,7 @@ export function getPremiumGroupInviteEmbedText(isSender) {
   } else {
     const obj = UserUtils;
     const nameFromUserResult1 = obj.nameFromUser(sender);
-    const obj7 = { message: intl.format(_modDef3865["51Kv/4"], obj8), header: intl2.string(_modDef3865.ssge1y), body: intl3.formatToPlainString(_modDef3865.tej76V, obj9) };
+    const obj7 = { message: intl.format(_modDef3868["51Kv/4"], obj8), header: intl2.string(_modDef3868.ssge1y), body: intl3.formatToPlainString(_modDef3868.tej76V, obj9) };
     intl = intl7.intl;
     obj8 = { senderName: nameFromUserResult1, premiumGroupProductName: tmp, helpCenterLink: hasOwnProperty };
     intl2 = intl7.intl;

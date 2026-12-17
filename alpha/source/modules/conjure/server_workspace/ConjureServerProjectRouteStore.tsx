@@ -1,14 +1,14 @@
-// Module ID: 5488
-// Function ID: 5489
+// Module ID: 5494
+// Function ID: 5495
 // Name: ConjureServerProjectRouteStore
-// Dependencies: [5489, 5168, 504, 5491, 572, 2]
+// Dependencies: [5495, 5173, 504, 5497, 572, 2]
 
-// Module 5488 (ConjureServerProjectRouteStore)
+// Module 5494 (ConjureServerProjectRouteStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelConstants from "ChannelConstants" /* 5168 */;
-import conjureServerProject from "conjureServerProject" /* 5491 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5489 */;
+import ChannelConstants from "ChannelConstants" /* 5173 */;
+import conjureServerProject from "conjureServerProject" /* 5497 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5495 */;
 import size from "module_2" /* 2 */;
 
 const StaticChannelRoute = ChannelConstants.StaticChannelRoute;

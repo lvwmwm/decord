@@ -1,14 +1,14 @@
-// Module ID: 2171
-// Function ID: 2172
+// Module ID: 2172
+// Function ID: 2173
 // Name: LibraryApplicationRecord
-// Dependencies: [1410, 2172, 2173, 1071, 2176, 1408, 2]
+// Dependencies: [1411, 2173, 2174, 1071, 2177, 1409, 2]
 
-// Module 2171 (LibraryApplicationRecord)
-import FlagUtilsAll from "FlagUtils" /* 1408 */;
-import _modDef2176 from "module_2176" /* 2176 */;
-import Record from "Record" /* 1410 */;
-import ApplicationStore from "ApplicationStore" /* 2172 */;
-import EntitlementRecord from "EntitlementRecord" /* 2173 */;
+// Module 2172 (LibraryApplicationRecord)
+import FlagUtilsAll from "FlagUtils" /* 1409 */;
+import _modDef2177 from "module_2177" /* 2177 */;
+import Record from "Record" /* 1411 */;
+import ApplicationStore from "ApplicationStore" /* 2173 */;
+import EntitlementRecord from "EntitlementRecord" /* 2174 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -41,7 +41,7 @@ class LibraryApplicationRecord extends Record {
     obj2 = { id: id.sku.id, type: id.sku.type, premium: id.sku.premium, preorderReleaseAt: entitlementsResult, preorderApproximateReleaseDate: prop };
     entitlementsResult = null;
     if (null != id.sku.preorder_release_at) {
-      entitlements = _modDef2176;
+      entitlements = _modDef2177;
       entitlementsResult = entitlements(id.sku.preorder_release_at);
     }
     prop = null;

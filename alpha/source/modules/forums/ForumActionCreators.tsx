@@ -1,15 +1,15 @@
-// Module ID: 9202
-// Function ID: 9203
+// Module ID: 9212
+// Function ID: 9213
 // Name: ForumActionCreators
-// Dependencies: [5, 1071, 5738, 1114, 572, 1288, 8351, 9203, 9204, 9205, 8353, 2]
+// Dependencies: [5, 1071, 5753, 1114, 572, 1288, 8359, 9213, 9214, 9215, 8361, 2]
 
-// Module 9202 (ForumActionCreators)
+// Module 9212 (ForumActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl3 from "intl" /* 1114 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import AnalyticsFeedItemSeenActionCreators from "AnalyticsFeedItemSeenActionCreators" /* 9203 */;
-import ForumChannelSeenManager from "ForumChannelSeenManager" /* 9204 */;
-import AnalyticsFeedItemSeenManager from "AnalyticsFeedItemSeenManager" /* 9205 */;
+import AnalyticsFeedItemSeenActionCreators from "AnalyticsFeedItemSeenActionCreators" /* 9213 */;
+import ForumChannelSeenManager from "ForumChannelSeenManager" /* 9214 */;
+import AnalyticsFeedItemSeenManager from "AnalyticsFeedItemSeenManager" /* 9215 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -71,7 +71,7 @@ let body = function _withErrorHandling() {
           show(obj6);
         }
       }
-      await "IconComponent";
+      await "JSON";
       return value;
     })();
   });
@@ -190,7 +190,7 @@ body = {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -243,7 +243,7 @@ body = {
               c2 = 0;
             }
             c4 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp10) {
           if (0 === c2) {

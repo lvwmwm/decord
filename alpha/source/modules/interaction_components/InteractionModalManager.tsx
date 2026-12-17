@@ -1,16 +1,16 @@
-// Module ID: 20565
-// Function ID: 20566
+// Module ID: 20594
+// Function ID: 20595
 // Name: InteractionModalManager
-// Dependencies: [5, 8511, 1071, 20566, 2126, 1259, 20567, 16612, 5502, 20570, 7690, 2]
+// Dependencies: [5, 8521, 1071, 20595, 2127, 1259, 20596, 16648, 5508, 20599, 7705, 2]
 
-// Module 20565 (InteractionModalManager)
+// Module 20594 (InteractionModalManager)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import isPostMessageDisconnectDefault from "isPostMessageDisconnect" /* 16612 */;
-import openInteractionIframeModalDefault from "openInteractionIframeModal" /* 20567 */;
+import isPostMessageDisconnectDefault from "isPostMessageDisconnect" /* 16648 */;
+import openInteractionIframeModalDefault from "openInteractionIframeModal" /* 20596 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import InteractionStore from "InteractionStore" /* 8511 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
+import InteractionStore from "InteractionStore" /* 8521 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7705 */;
 import size from "module_2" /* 2 */;
 
 let closure_1, closure_2, iFrameModal;
@@ -31,7 +31,7 @@ let obj = function _handleInteractionModalCreate() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -63,7 +63,7 @@ let obj = function _handleInteractionModalCreate() {
             obj = closure_130_1(closure_130_2[5]);
             obj.track(closure_130_5.OPEN_MODAL, obj6);
             c4 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp19) {
           c4 = 3;
@@ -108,23 +108,25 @@ class InteractionModalManager extends AutomaticLifecycleManager {
         obj.track(AnalyticEvents.MODAL_DISMISSED, obj2);
         tmp.iframeModalOpenTimeMs = undefined;
       },
-      RPC_APP_DISCONNECTED(context) {
+      RPC_APP_DISCONNECTED(reason) {
         iFrameModal = iFrameModal.getIFrameModal();
-        if (null != iFrameModal) {
-          const tmp7 = importDefault;
-          if (isPostMessageDisconnectDefault(context)) {
-            context = context.context;
-            let tmp3 = context.surface.type === require("EmbeddedSurfaceType").EmbeddedSurfaceType.INTERACTION_MODAL;
-            if (tmp3) {
-              const launch = context.launch;
-              let interactionId;
-              if (launch != null) {
-                interactionId = launch.interactionId;
+        if (null != reason.reason) {
+          if (null != iFrameModal) {
+            const tmp6 = importDefault;
+            if (isPostMessageDisconnectDefault(reason)) {
+              const context = reason.context;
+              let tmp3 = context.surface.type === require("EmbeddedSurfaceType").EmbeddedSurfaceType.INTERACTION_MODAL;
+              if (tmp3) {
+                const launch = context.launch;
+                let interactionId;
+                if (launch != null) {
+                  interactionId = launch.interactionId;
+                }
+                tmp3 = interactionId === iFrameModal.interactionId;
               }
-              tmp3 = interactionId === iFrameModal.interactionId;
-            }
-            if (tmp3) {
-              tmp7(dependencyMap[9])(iFrameModal.applicationId, iFrameModal.modalKey);
+              if (tmp3) {
+                tmp6(dependencyMap[9])(iFrameModal.applicationId, iFrameModal.modalKey);
+              }
             }
           }
         }

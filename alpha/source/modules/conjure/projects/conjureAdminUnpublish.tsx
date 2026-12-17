@@ -1,19 +1,19 @@
-// Module ID: 19260
-// Function ID: 19261
+// Module ID: 19295
+// Function ID: 19296
 // Name: conjureAdminUnpublish
-// Dependencies: [5, 19, 2172, 7923, 5241, 5174, 5242, 1390, 5489, 7922, 504, 7933, 12677, 2]
+// Dependencies: [5, 19, 2173, 7939, 5246, 5179, 5247, 1391, 5495, 7938, 504, 7949, 12743, 2]
 // Exports: conjureAdminUnpublishTarget, useConjureAdminUnpublishLookup, useConjureAdminUnpublishTarget
 
-// Module 19260 (conjureAdminUnpublish)
-import ConjureProjectStore2 from "ConjureProjectStore" /* 5489 */;
+// Module 19295 (conjureAdminUnpublish)
+import ConjureProjectStore2 from "ConjureProjectStore" /* 5495 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2172 */;
-import UserProfileStore from "UserProfileStore" /* 7923 */;
-import GuildChannelStore from "GuildChannelStore" /* 5241 */;
-import GuildStore from "GuildStore" /* 5174 */;
-import PermissionStore from "PermissionStore" /* 5242 */;
-import UserStore from "UserStore" /* 1390 */;
+import ApplicationStore from "ApplicationStore" /* 2173 */;
+import UserProfileStore from "UserProfileStore" /* 7939 */;
+import GuildChannelStore from "GuildChannelStore" /* 5246 */;
+import GuildStore from "GuildStore" /* 5179 */;
+import PermissionStore from "PermissionStore" /* 5247 */;
+import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -34,7 +34,7 @@ let obj = function _loadBotServers() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -71,7 +71,7 @@ let obj = function _loadBotServers() {
             c3 = 0;
           }
           c1 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp7) {
         if (0 === c3) {

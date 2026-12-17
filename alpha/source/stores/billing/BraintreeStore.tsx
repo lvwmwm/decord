@@ -1,9 +1,9 @@
-// Module ID: 5129
-// Function ID: 5130
+// Module ID: 5134
+// Function ID: 5135
 // Name: BraintreeStore
 // Dependencies: [1071, 1382, 1288, 504, 572, 2]
 
-// Module 5129 (BraintreeStore)
+// Module 5134 (BraintreeStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;

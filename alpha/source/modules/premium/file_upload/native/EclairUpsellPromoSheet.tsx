@@ -1,20 +1,20 @@
-// Module ID: 20111
-// Function ID: 20112
+// Module ID: 20142
+// Function ID: 20143
 // Name: EclairUpsellPromoSheet
-// Dependencies: [19, 17, 1071, 5159, 21, 5310, 575, 20109, 5840, 8346, 10155, 20110, 10887, 20103, 6943, 5845, 1114, 2]
+// Dependencies: [19, 17, 1071, 5164, 21, 5315, 575, 20140, 5855, 8354, 10165, 20141, 10898, 20134, 6958, 5860, 1114, 2]
 // Exports: default
 
-// Module 20111 (EclairUpsellPromoSheet)
+// Module 20142 (EclairUpsellPromoSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5159 */;
-import openUserSettings from "openUserSettings" /* 8346 */;
-import usePremiumFeatureUpsellGetNitroDefault from "usePremiumFeatureUpsellGetNitro" /* 10155 */;
-import EclairAnnouncementUtils from "EclairAnnouncementUtils" /* 20109 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5164 */;
+import openUserSettings from "openUserSettings" /* 8354 */;
+import usePremiumFeatureUpsellGetNitroDefault from "usePremiumFeatureUpsellGetNitro" /* 10165 */;
+import EclairAnnouncementUtils from "EclairAnnouncementUtils" /* 20140 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, importDefault;
@@ -64,7 +64,7 @@ export default function EclairUpsellPromoSheet(markAsDismissed) {
       markAsDismissed(arg0);
     }
   }, items);
-  let obj = markAsDismissed(5840);
+  let obj = markAsDismissed(5855);
   const unmountEffect = obj.useUnmountEffect(() => {
     callback(ref.current);
   });
@@ -86,15 +86,15 @@ export default function EclairUpsellPromoSheet(markAsDismissed) {
   const callback3 = callback.useCallback(() => {
     callback(ContentDismissActionType.USER_DISMISS);
   }, items3);
-  let obj2 = markAsDismissed(20109);
-  const eclairAnnouncementCopy = obj2.getEclairAnnouncementCopy(markAsDismissed(20110).EclairAnnouncementVariant.UPSELL);
+  let obj2 = markAsDismissed(20140);
+  const eclairAnnouncementCopy = obj2.getEclairAnnouncementCopy(markAsDismissed(20141).EclairAnnouncementVariant.UPSELL);
   ({ title, body } = eclairAnnouncementCopy);
   const obj3 = { illustration: closure_9(onPress, obj4), title, description: body, onDismiss: callback3, actions: closure_8(Button, obj5) };
   obj4 = { style: tmp.illustration, children: items4 };
-  const PromoSheet = markAsDismissed(10887).PromoSheet;
-  items4 = [closure_8(markAsDismissed(20103).FileUploadSpotIllustration, { accessible: false, resizeMode: "contain" }), closure_8(markAsDismissed(6943).Badge, { type: "beta", variant: "primary" })];
+  const PromoSheet = markAsDismissed(10898).PromoSheet;
+  items4 = [closure_8(markAsDismissed(20134).FileUploadSpotIllustration, { accessible: false, resizeMode: "contain" }), closure_8(markAsDismissed(6958).Badge, { type: "beta", variant: "primary" })];
   obj5 = { grow: true, size: "lg", variant: "primary", loading, text: intl.string(markAsDismissed(1114).t["9CM5v9"]), onPress: tmp10 };
-  Button = markAsDismissed(5845).Button;
+  Button = markAsDismissed(5860).Button;
   intl = markAsDismissed(1114).intl;
   tmp10 = null;
   if (!loading) {

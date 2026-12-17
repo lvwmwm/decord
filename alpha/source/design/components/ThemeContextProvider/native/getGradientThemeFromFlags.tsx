@@ -1,11 +1,11 @@
-// Module ID: 5474
-// Function ID: 5475
+// Module ID: 5480
+// Function ID: 5481
 // Name: getGradientThemeFromFlags
-// Dependencies: [5370, 2]
+// Dependencies: [5375, 2]
 // Exports: getGradientThemeFromFlags
 
-// Module 5474 (getGradientThemeFromFlags)
-import native from "native" /* 5370 */;
+// Module 5480 (getGradientThemeFromFlags)
+import native from "native" /* 5375 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("design/components/ThemeContextProvider/native/getGradientThemeFromFlags.tsx");

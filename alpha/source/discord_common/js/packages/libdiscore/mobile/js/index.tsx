@@ -10,6 +10,8 @@ import global_types from "global_types" /* 1370 */;
 import clock from "clock" /* 1371 */;
 import size from "module_2" /* 2 */;
 
+let ApexLaunchLatch;
+let ExperimentCacher;
 let LibDiscoreModule;
 const NativeModules = react_native.NativeModules;
 if (NativeModules.LibDiscoreModule) {
@@ -28,7 +30,7 @@ if (NativeModules.LibDiscoreModule) {
 }
 LibDiscoreModule.bridgeJSIFunctions();
 const LIBDISCORE_JSI = global_types.typedGlobal.LIBDISCORE_JSI;
-const ExperimentCacher = LIBDISCORE_JSI.ExperimentCacher;
+({ ExperimentCacher, ApexLaunchLatch } = LIBDISCORE_JSI);
 let result = size.fileFinishedImporting("../discord_common/js/packages/libdiscore/mobile/js/index.tsx");
 class BlockedDomainsStore {
   static isBlockedDomain(arg0) {
@@ -40,6 +42,7 @@ class BlockedDomainsStore {
 }
 
 export { ExperimentCacher };
+export { ApexLaunchLatch };
 export function rustMultiply(arg0, arg1) {
   return LIBDISCORE_JSI.rustMultiply(arg0, arg1);
 }

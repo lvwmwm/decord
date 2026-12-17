@@ -1,15 +1,15 @@
-// Module ID: 8361
-// Function ID: 8362
+// Module ID: 8369
+// Function ID: 8370
 // Name: UploadAttachmentStore
-// Dependencies: [8354, 1071, 5738, 1114, 12, 6638, 6649, 1259, 504, 572, 2]
+// Dependencies: [8362, 1071, 5753, 1114, 12, 6653, 6664, 1259, 504, 572, 2]
 
-// Module 8361 (UploadAttachmentStore)
+// Module 8369 (UploadAttachmentStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import CloudUpload from "CloudUpload" /* 6638 */;
-import uploader_UploadUtils from "uploader/UploadUtils" /* 6649 */;
-import DraftStore from "DraftStore" /* 8354 */;
+import CloudUpload from "CloudUpload" /* 6653 */;
+import uploader_UploadUtils from "uploader/UploadUtils" /* 6664 */;
+import DraftStore from "DraftStore" /* 8362 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

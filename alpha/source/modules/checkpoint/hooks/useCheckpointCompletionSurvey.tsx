@@ -1,13 +1,13 @@
-// Module ID: 12804
-// Function ID: 12805
+// Module ID: 12870
+// Function ID: 12871
 // Name: useCheckpointCompletionSurvey
-// Dependencies: [19, 572, 8098, 8105, 2]
+// Dependencies: [19, 572, 5689, 5698, 2]
 // Exports: default
 
-// Module 12804 (useCheckpointCompletionSurvey)
+// Module 12870 (useCheckpointCompletionSurvey)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import QualtricsActionCreators from "QualtricsActionCreators" /* 8098 */;
-import SurveyActionTypes from "SurveyActionTypes" /* 8105 */;
+import QualtricsActionCreators from "QualtricsActionCreators" /* 5689 */;
+import SurveyActionTypes from "SurveyActionTypes" /* 5698 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

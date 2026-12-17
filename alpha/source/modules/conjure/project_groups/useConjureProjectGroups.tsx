@@ -1,16 +1,16 @@
-// Module ID: 14729
-// Function ID: 14730
+// Module ID: 14768
+// Function ID: 14769
 // Name: useConjureProjectGroups
-// Dependencies: [19, 6167, 1390, 5489, 14720, 504, 14730, 14731, 2]
+// Dependencies: [19, 6182, 1391, 5495, 14759, 504, 14769, 14770, 2]
 // Exports: default
 
-// Module 14729 (useConjureProjectGroups)
-import conjureProjectGroups from "conjureProjectGroups" /* 14730 */;
-import filterConjureProjectsByName from "filterConjureProjectsByName" /* 14731 */;
+// Module 14768 (useConjureProjectGroups)
+import conjureProjectGroups from "conjureProjectGroups" /* 14769 */;
+import filterConjureProjectsByName from "filterConjureProjectsByName" /* 14770 */;
 import react from "react" /* 19 */;
-import SortedGuildStore from "SortedGuildStore" /* 6167 */;
-import UserStore from "UserStore" /* 1390 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5489 */;
+import SortedGuildStore from "SortedGuildStore" /* 6182 */;
+import UserStore from "UserStore" /* 1391 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5495 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

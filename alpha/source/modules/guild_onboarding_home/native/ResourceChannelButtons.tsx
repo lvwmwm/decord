@@ -1,17 +1,17 @@
-// Module ID: 13403
-// Function ID: 13404
+// Module ID: 13469
+// Function ID: 13470
 // Name: ResourceChannelButtons
-// Dependencies: [32, 19, 17, 21, 5310, 575, 1508, 13404, 13405, 5845, 1189, 12117, 13406, 2]
+// Dependencies: [32, 19, 17, 21, 5315, 575, 1509, 13470, 13471, 5860, 1189, 12128, 13472, 2]
 // Exports: default
 
-// Module 13403 (ResourceChannelButtons)
+// Module 13469 (ResourceChannelButtons)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13405 */;
+import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13471 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let navigation;

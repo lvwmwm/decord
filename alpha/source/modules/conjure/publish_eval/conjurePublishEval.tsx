@@ -1,30 +1,30 @@
-// Module ID: 10951
-// Function ID: 10952
+// Module ID: 10961
+// Function ID: 10962
 // Name: conjurePublishEval
-// Dependencies: [32, 5, 19, 5174, 1390, 7877, 7897, 10952, 10953, 10954, 504, 10955, 10956, 572, 4451, 1114, 10957, 2]
+// Dependencies: [32, 5, 19, 5179, 1391, 7892, 7912, 10962, 10963, 10964, 504, 10965, 10966, 572, 4454, 1114, 10967, 2]
 // Exports: conjurePublishEvalDimensionLabel, conjurePublishEvalScoreLabel, dismissConjurePublishEval, getPendingConjurePublishEval, isConjurePublishEvalUser, requestConjurePublishEval, useActiveConjurePublishEval, useConjurePublishEvalForm, usePendingConjurePublishEval, useVisibleConjurePublishEval
 
-// Module 10951 (conjurePublishEval)
+// Module 10961 (conjurePublishEval)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl3 from "intl" /* 1114 */;
-import _modDef4451 from "module_4451" /* 4451 */;
-import ConjurePublishEvalTypes from "ConjurePublishEvalTypes" /* 10954 */;
-import conjurePublishEvalVisit2 from "conjurePublishEvalVisit" /* 10956 */;
+import _modDef4454 from "module_4454" /* 4454 */;
+import ConjurePublishEvalTypes from "ConjurePublishEvalTypes" /* 10964 */;
+import conjurePublishEvalVisit2 from "conjurePublishEvalVisit" /* 10966 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5174 */;
-import UserStore from "UserStore" /* 1390 */;
-import ConjureChatStore from "ConjureChatStore" /* 7877 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7897 */;
-import ConjurePublishEvalCooldownStore from "ConjurePublishEvalCooldownStore" /* 10952 */;
-import ConjurePublishEvalStore from "ConjurePublishEvalStore" /* 10953 */;
+import GuildStore from "GuildStore" /* 5179 */;
+import UserStore from "UserStore" /* 1391 */;
+import ConjureChatStore from "ConjureChatStore" /* 7892 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7912 */;
+import ConjurePublishEvalCooldownStore from "ConjurePublishEvalCooldownStore" /* 10962 */;
+import ConjurePublishEvalStore from "ConjurePublishEvalStore" /* 10963 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, c1, c3, c6, c7, importDefault, publishStatus;
 
-const f100977 = (item) => null != guild.getGuild(item);
+const f101175 = (item) => null != guild.getGuild(item);
 function useConjurePublishEvalSoak(projectId, arg1) {
   let stateFromStores;
   let closure_0 = projectId;
@@ -52,7 +52,7 @@ function useConjurePublishEvalSoak(projectId, arg1) {
         closure_0 = GuildStore;
         const CONJURE_PUBLISH_EVAL_GUILD_IDS = stateFromStores(dependencyMap[9]).CONJURE_PUBLISH_EVAL_GUILD_IDS;
         tmp3 = null;
-        if (CONJURE_PUBLISH_EVAL_GUILD_IDS.some(f100977)) {
+        if (CONJURE_PUBLISH_EVAL_GUILD_IDS.some(f101175)) {
           tmp3 = pending;
         }
       }
@@ -61,7 +61,7 @@ function useConjurePublishEvalSoak(projectId, arg1) {
   }, items1);
   let result = null;
   if (null != stateFromStores) {
-    const tmpResult = tmp(10954);
+    const tmpResult = tmp(10964);
     result = tmpResult.conjurePublishEvalShowAt(stateFromStores, arg1);
   }
   importDefault = result;
@@ -78,8 +78,8 @@ function useConjurePublishEvalSoak(projectId, arg1) {
     tmp3 = closure_12;
   }, items2);
   let createdAt;
-  const useConjureTipClock = tmp(10955).useConjureTipClock;
-  tmp(10955);
+  const useConjureTipClock = tmp(10965).useConjureTipClock;
+  tmp(10965);
   if (stateFromStores != null) {
     createdAt = stateFromStores.createdAt;
   }
@@ -90,7 +90,7 @@ function useConjurePublishEvalSoak(projectId, arg1) {
   if (null != stateFromStores) {
     if (null != result) {
       let obj2;
-      const tmpResult4 = tmp(10954);
+      const tmpResult4 = tmp(10964);
       if (!tmpResult4.isConjurePublishEvalExpired(stateFromStores, conjureTipClock)) {
         obj2 = { active: stateFromStores, soaked: conjureTipClock >= result };
       }
@@ -117,7 +117,7 @@ let obj = function _submitConjurePublishEval() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -181,7 +181,7 @@ let obj = function _submitConjurePublishEval() {
           obj = closure_133_1(closure_133_2[13]);
           obj.dispatch(obj13);
           c7 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp30) {
         c7 = 3;
@@ -195,13 +195,13 @@ let _asyncToGenerator = _asyncToGenerator_mod;
 let react = react_mod;
 let closure_12 = [];
 let closure_14 = { quality: null, metExpectations: null, speed: null };
-obj = { quality: _modDef4451["N94/JU"], metExpectations: _modDef4451["7mnit0"], speed: _modDef4451["J/xftE"] };
+obj = { quality: _modDef4454["N94/JU"], metExpectations: _modDef4454["7mnit0"], speed: _modDef4454["J/xftE"] };
 let result = size.fileFinishedImporting("modules/conjure/publish_eval/conjurePublishEval.tsx");
 
 export function isConjurePublishEvalUser() {
   let closure_0 = GuildStore;
   const CONJURE_PUBLISH_EVAL_GUILD_IDS = ConjurePublishEvalTypes.CONJURE_PUBLISH_EVAL_GUILD_IDS;
-  return CONJURE_PUBLISH_EVAL_GUILD_IDS.some(f100977);
+  return CONJURE_PUBLISH_EVAL_GUILD_IDS.some(f101175);
 }
 export function getPendingConjurePublishEval() {
   const pending = ConjurePublishEvalStore.getPending();
@@ -219,10 +219,10 @@ export function getPendingConjurePublishEval() {
       const CONJURE_PUBLISH_EVAL_GUILD_IDS = ConjurePublishEvalTypes.CONJURE_PUBLISH_EVAL_GUILD_IDS;
       tmp2 = null;
       const tmp7 = require;
-      if (CONJURE_PUBLISH_EVAL_GUILD_IDS.some(f100977)) {
+      if (CONJURE_PUBLISH_EVAL_GUILD_IDS.some(f101175)) {
         const _Date = Date;
         let tmp10 = null;
-        const tmp7Result = tmp7(10954);
+        const tmp7Result = tmp7(10964);
         if (!tmp7Result.isConjurePublishEvalExpired(pending, Date.now())) {
           tmp10 = pending;
         }
@@ -257,7 +257,7 @@ export function usePendingConjurePublishEval(arg0) {
         closure_0 = GuildStore;
         const CONJURE_PUBLISH_EVAL_GUILD_IDS = stateFromStores(dependencyMap[9]).CONJURE_PUBLISH_EVAL_GUILD_IDS;
         tmp3 = null;
-        if (CONJURE_PUBLISH_EVAL_GUILD_IDS.some(f100977)) {
+        if (CONJURE_PUBLISH_EVAL_GUILD_IDS.some(f101175)) {
           tmp3 = pending;
         }
       }
@@ -333,7 +333,7 @@ export function requestConjurePublishEval(projectId) {
   if (null != id1) {
     let closure_0 = GuildStore;
     const CONJURE_PUBLISH_EVAL_GUILD_IDS = ConjurePublishEvalTypes.CONJURE_PUBLISH_EVAL_GUILD_IDS;
-    if (CONJURE_PUBLISH_EVAL_GUILD_IDS.some(f100977)) {
+    if (CONJURE_PUBLISH_EVAL_GUILD_IDS.some(f101175)) {
       const submittedAt = ConjurePublishEvalCooldownStore.getSubmittedAt(id1, projectId);
       if (null == submittedAt) {
         const _Date2 = Date;
@@ -386,7 +386,7 @@ export function conjurePublishEvalScoreLabel(dimension, score) {
   const intl = intl3.intl;
   const formatToPlainString = intl.formatToPlainString;
   obj = { score, dimension: intl2.string(obj[dimension]) };
-  const fML8aJ = _modDef4451.fML8aJ;
+  const fML8aJ = _modDef4454.fML8aJ;
   intl2 = intl3.intl;
   return formatToPlainString(fML8aJ, obj);
 }
@@ -452,7 +452,7 @@ export function useConjurePublishEvalForm(pending) {
         obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c2;
@@ -497,7 +497,7 @@ export function useConjurePublishEvalForm(pending) {
           c2 = 0;
         }
         c3 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       } catch (tmp18) {
         if (0 === c2) {
           c3 = 3;
@@ -518,7 +518,7 @@ export function useConjurePublishEvalForm(pending) {
   const tmp14 = _require;
   if (first2) {
     const intl = tmp14(tmp15[15]).intl;
-    stringResult = intl.string(require("module_4451").Nu6mEB);
+    stringResult = intl.string(require("module_4454").Nu6mEB);
   }
   return obj3;
 }

@@ -1,20 +1,20 @@
-// Module ID: 16945
-// Function ID: 16946
+// Module ID: 16981
+// Function ID: 16982
 // Name: WebAuthnRegisterStep
-// Dependencies: [32, 19, 17, 1071, 21, 5310, 575, 7400, 1114, 1189, 1507, 1382, 16946, 7695, 16947, 5831, 6162, 5845, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5315, 575, 7415, 1114, 1189, 1508, 1382, 16982, 7710, 16983, 5846, 6177, 5860, 2]
 // Exports: default
 
-// Module 16945 (WebAuthnRegisterStep)
+// Module 16981 (WebAuthnRegisterStep)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
-import NativeCeremoniesDefault from "NativeCeremonies" /* 7400 */;
+import NativeCeremoniesDefault from "NativeCeremonies" /* 7415 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, importDefault, navigation;
@@ -86,7 +86,7 @@ export default function WebAuthnRegisterStep() {
   let tmp11;
   let tmp7;
   let tmp8;
-  const obj = navigation(1507);
+  const obj = navigation(1508);
   navigation = obj.useNavigation();
   const tmp4 = closure_10();
   [tmp7, tmp8] = authenticatorSelection(onRegisterSuccess.useState(false), 2);
@@ -107,15 +107,15 @@ export default function WebAuthnRegisterStep() {
   let closure_5 = obj2.useMemo(() => obj4[first], items1);
   const items2 = [onRegisterSuccess, tmp11, tmp8];
   let closure_6 = obj2.useMemo(() => ({ onRegisterSuccess, setError: dependencyMap, setRegistering: importDefault }), items2);
-  const tmpResult = navigation(16946);
+  const tmpResult = navigation(16982);
   const announceError = tmpResult.useAnnounceError(tmp10);
   obj4 = { contentContainerStyle: tmp4.scrollContent, alwaysBounceVertical: false, children: closure_9(SafeAreaPaddingView, rect) };
   rect = { bottom: true, left: true, right: true, style: tmp4.flexContainer, children: items4 };
   const obj5 = { style: tmp4.centerFlex, children: items3 };
-  SafeAreaPaddingView = tmp(7695).SafeAreaPaddingView;
-  items3 = [closure_8(navigation(16947).KeyImage, {}), , ];
+  SafeAreaPaddingView = tmp(7710).SafeAreaPaddingView;
+  items3 = [closure_8(navigation(16983).KeyImage, {}), , ];
   const obj6 = { style: tmp4.margin, variant: "body-md/normal", children: stringResult };
-  const Text = tmp(5831).Text;
+  const Text = tmp(5846).Text;
   const intl = tmp(1114).intl;
   const string = intl.string;
   const t = tmp(1114).t;
@@ -130,7 +130,7 @@ export default function WebAuthnRegisterStep() {
   let tmp18Result = "" !== tmp10;
   if (tmp18Result) {
     const obj7 = { variant: "body-md/normal", color: "text-feedback-critical", children: tmp10 };
-    tmp18Result = tmp18(tmp(5831).Text, obj7);
+    tmp18Result = tmp18(tmp(5846).Text, obj7);
   }
   items3[2] = tmp18Result;
   items4 = [closure_9(tmp21, obj5), , ];
@@ -140,8 +140,8 @@ export default function WebAuthnRegisterStep() {
     shouldDisplayAndroidFidoSelector = tmp18(AndroidPasskeyRadioGroup, obj8);
   }
   items4[1] = shouldDisplayAndroidFidoSelector;
-  const ButtonGroup = tmp(6162).ButtonGroup;
-  const Button = tmp(5845).Button;
+  const ButtonGroup = tmp(6177).ButtonGroup;
+  const Button = tmp(5860).Button;
   const intl2 = tmp(1114).intl;
   const string2 = intl2.string;
   const t2 = tmp(1114).t;

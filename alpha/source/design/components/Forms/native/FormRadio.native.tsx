@@ -1,21 +1,21 @@
-// Module ID: 7020
-// Function ID: 7021
+// Module ID: 7035
+// Function ID: 7036
 // Name: FormRadio
-// Dependencies: [19, 21, 5310, 575, 5324, 1660, 5842, 5848, 2]
+// Dependencies: [19, 21, 5315, 575, 5329, 1661, 5857, 5863, 2]
 // Exports: FormRadio
 
-// Module 7020 (FormRadio)
+// Module 7035 (FormRadio)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1660 from "module_1660" /* 1660 */;
-import react2 from "react" /* 5324 */;
-import spring_spring from "spring/spring" /* 5842 */;
-import springPresets from "springPresets" /* 5848 */;
+import _mod1661 from "module_1661" /* 1661 */;
+import react2 from "react" /* 5329 */;
+import spring_spring from "spring/spring" /* 5857 */;
+import springPresets from "springPresets" /* 5863 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size_mod from "module_2" /* 2 */;
 
-const _modDef1660 = _mod1660;
+const _modDef1661 = _mod1661;
 
 const jsx = Fragment.jsx;
 let closure_5 = createStyles.createStyles(() => {
@@ -65,7 +65,7 @@ export function FormRadio(selected) {
   const enabled = react.useContext(react2.AccessibilityPreferencesContext).reducedMotion.enabled;
   ({ selected: selected2, unselected } = closure_5());
   closure_5();
-  let obj = _mod1660;
+  let obj = _mod1661;
   const sharedValue = obj.useSharedValue(selected);
   let items = [selected, sharedValue];
   const effect = react.useEffect(() => {
@@ -74,8 +74,8 @@ export function FormRadio(selected) {
   const borderColor = selected2.borderColor;
   const borderColor2 = unselected.borderColor;
   const items1 = [closure_6, , , , , ];
-  const useDerivedValue = _mod1660.useDerivedValue;
-  _mod1660;
+  const useDerivedValue = _mod1661.useDerivedValue;
+  _mod1661;
   items1[1] = spring_spring.withSpring;
   items1[2] = sharedValue;
   items1[3] = borderColor;
@@ -100,8 +100,8 @@ export function FormRadio(selected) {
   const backgroundColor = selected2.backgroundColor;
   const backgroundColor2 = unselected.backgroundColor;
   const items3 = [closure_7, , , , , ];
-  const useDerivedValue2 = tmp2(1660).useDerivedValue;
-  _mod1660;
+  const useDerivedValue2 = tmp2(1661).useDerivedValue;
+  _mod1661;
   items3[1] = spring_spring.withSpring;
   items3[2] = sharedValue;
   items3[3] = backgroundColor;
@@ -127,7 +127,7 @@ export function FormRadio(selected) {
   c0 = undefined;
   c1 = undefined;
   [tmp23, tmp24, tmp25] = items5;
-  const tmp2Result3 = _mod1660;
+  const tmp2Result3 = _mod1661;
   class FormRadioNativeTsx3 {
     constructor() {
       const obj = { borderColor: _undefined.get(), backgroundColor: _undefined2.get() };
@@ -140,8 +140,8 @@ export function FormRadio(selected) {
   FormRadioNativeTsx3.__initData = tmp23;
   const animatedStyle = tmp2Result3.useAnimatedStyle(FormRadioNativeTsx3);
   const items7 = [closure_9, enabled, , , ];
-  const useAnimatedStyle = tmp2(1660).useAnimatedStyle;
-  _mod1660;
+  const useAnimatedStyle = tmp2(1661).useAnimatedStyle;
+  _mod1661;
   items7[2] = spring_spring.withSpring;
   items7[3] = selected;
   items7[4] = springPresets.SUBTLE_SPRING;
@@ -177,7 +177,7 @@ export function FormRadio(selected) {
   FormRadioNativeTsx4.__initData = tmp28;
   const animatedStyle1 = useAnimatedStyle(FormRadioNativeTsx4);
   const items9 = [tmp.radio, animatedStyle];
-  const View = _modDef1660.View;
+  const View = _modDef1661.View;
   const items10 = [tmp.dot, animatedStyle1];
   return <View style={items9}>{null}</View>;
 }

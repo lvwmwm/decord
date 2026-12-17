@@ -1,18 +1,18 @@
-// Module ID: 12387
-// Function ID: 12388
+// Module ID: 12398
+// Function ID: 12399
 // Name: UserActivitySpotify
-// Dependencies: [5, 19, 17, 7849, 21, 1381, 1288, 6019, 12388, 5845, 8785, 1114, 1189, 2]
+// Dependencies: [5, 19, 17, 7864, 21, 1381, 1288, 6034, 12399, 5860, 8795, 1114, 1189, 2]
 // Exports: SpotifyPlayButton
 
-// Module 12387 (UserActivitySpotify)
+// Module 12398 (UserActivitySpotify)
 import native from "native" /* 1189 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import react_nativeAll from "react-native" /* 1381 */;
-import SpotifyUtils from "SpotifyUtils" /* 12388 */;
+import SpotifyUtils from "SpotifyUtils" /* 12399 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import SpotifyConstants from "SpotifyConstants" /* 7849 */;
+import SpotifyConstants from "SpotifyConstants" /* 7864 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -39,7 +39,7 @@ let obj = function _attributeInstall() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c2;
@@ -80,7 +80,7 @@ let obj = function _attributeInstall() {
             c2 = 0;
           }
           c0 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp4) {
         if (0 === c2) {
@@ -112,7 +112,7 @@ obj = function _openUrl() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c5;
@@ -141,7 +141,7 @@ obj = function _openUrl() {
             closure_3 = undefined;
             c6 = 1;
             c7 = 1;
-            return { value: "format", done: 1 };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === c6) {
           if (arg0 === 1) {
@@ -210,7 +210,7 @@ obj = function _openTrack() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -243,7 +243,7 @@ obj = function _openTrack() {
               c3 = 0;
             }
             c1 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp7) {
           if (0 === c3) {
@@ -277,7 +277,7 @@ obj = function _openArtist() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c5;
@@ -334,7 +334,7 @@ obj = function _openArtist() {
             c5 = 0;
           }
           c7 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp16) {
         if (0 === c5) {
@@ -366,7 +366,7 @@ obj = function _openAlbum() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -423,7 +423,7 @@ obj = function _openAlbum() {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp14) {
         if (0 === c4) {
@@ -562,7 +562,7 @@ export function SpotifyPlayButton(activity) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c2;
@@ -604,7 +604,7 @@ export function SpotifyPlayButton(activity) {
               c2 = 0;
             }
             c3 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp16) {
           if (0 === c2) {
@@ -630,9 +630,9 @@ export function SpotifyPlayButton(activity) {
     },
     grow: true
   };
-  Button = activity(5845).Button;
-  obj3 = { source: obj(8785) };
-  Icon = activity(5845).Button.Icon;
+  Button = activity(5860).Button;
+  obj3 = { source: obj(8795) };
+  Icon = activity(5860).Button.Icon;
   intl = activity(1114).intl;
   obj4 = { platform: activity.name };
   return closure_9(closure_6, obj);

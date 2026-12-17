@@ -1,15 +1,15 @@
-// Module ID: 8356
-// Function ID: 8357
+// Module ID: 8364
+// Function ID: 8365
 // Name: ForumPostMessagesStore
-// Dependencies: [7847, 1390, 11, 6240, 504, 572, 2]
+// Dependencies: [7862, 1391, 11, 6255, 504, 572, 2]
 
-// Module 8356 (ForumPostMessagesStore)
+// Module 8364 (ForumPostMessagesStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6240 */;
-import GuildSubscriptionsStore from "GuildSubscriptionsStore" /* 7847 */;
-import UserStore from "UserStore" /* 1390 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6255 */;
+import GuildSubscriptionsStore from "GuildSubscriptionsStore" /* 7862 */;
+import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
 
 let closure_5;

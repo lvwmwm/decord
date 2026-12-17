@@ -1,18 +1,18 @@
-// Module ID: 19806
-// Function ID: 19807
+// Module ID: 19837
+// Function ID: 19838
 // Name: GroupDMNitroCapBanner
-// Dependencies: [19, 17, 21, 5310, 575, 5822, 10498, 5858, 8840, 2]
+// Dependencies: [19, 17, 21, 5315, 575, 5837, 10508, 5873, 8850, 2]
 // Exports: default
 
-// Module 19806 (GroupDMNitroCapBanner)
+// Module 19837 (GroupDMNitroCapBanner)
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5822 */;
-import LinearGradientDefault from "LinearGradient" /* 5858 */;
-import usePremiumPrimaryGradientColorsDefault from "usePremiumPrimaryGradientColors" /* 10498 */;
+import useToken from "useToken" /* 5837 */;
+import LinearGradientDefault from "LinearGradient" /* 5873 */;
+import usePremiumPrimaryGradientColorsDefault from "usePremiumPrimaryGradientColors" /* 10508 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -25,7 +25,7 @@ let obj4;
 let obj5;
 let obj6;
 let tmp2;
-const NitroWheelIcon2 = tmp2(8840);
+const NitroWheelIcon2 = tmp2(8850);
 ({ StyleSheet: c3, View: closure_4 } = react_native);
 ({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);
 const locations = [0.0065, 0.5046, 0.9196];

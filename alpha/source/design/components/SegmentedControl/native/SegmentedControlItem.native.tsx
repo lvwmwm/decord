@@ -1,19 +1,19 @@
-// Module ID: 9367
-// Function ID: 9368
+// Module ID: 9377
+// Function ID: 9378
 // Name: SegmentedControlItem
-// Dependencies: [19, 17, 21, 5310, 575, 8998, 1660, 5842, 1382, 1114, 5831, 2]
+// Dependencies: [19, 17, 21, 5315, 575, 9008, 1661, 5857, 1382, 1114, 5846, 2]
 // Exports: SegmentedControlItem
 
-// Module 9367 (SegmentedControlItem)
+// Module 9377 (SegmentedControlItem)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import _mod1660 from "module_1660" /* 1660 */;
-import spring_spring from "spring/spring" /* 5842 */;
-import useStateFromSharedValue from "useStateFromSharedValue" /* 8998 */;
+import _mod1661 from "module_1661" /* 1661 */;
+import spring_spring from "spring/spring" /* 5857 */;
+import useStateFromSharedValue from "useStateFromSharedValue" /* 9008 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -77,7 +77,7 @@ export function SegmentedControlItem(index) {
   let obj = useStateFromSharedValue;
   const derivedStateFromSharedValue = obj.useDerivedStateFromSharedValue(activeIndex, (arg0) => ({ selected: arg0 === index }));
   ({ active, inactive, pressed: pressed2 } = tmp2);
-  let tmp6 = _mod1660;
+  let tmp6 = _mod1661;
   const items = [closure_10, inactive, pressed, index, activeIndex, pressed2, active, , ];
   const useAnimatedStyle = tmp6.useAnimatedStyle;
   items[7] = spring_spring.withSpring;
@@ -131,7 +131,7 @@ export function SegmentedControlItem(index) {
   items3 = [icon, ];
   const obj5 = { animated: true, variant: "body-sm/semibold", style: animatedStyle, lineClamp: 1, maxFontSizeMultiplier: num2, children: label };
   num2 = undefined;
-  const Text = tmp3(5831).Text;
+  const Text = tmp3(5846).Text;
   tmp20 = metroRequire;
   tmp21 = React3;
   if ("experimental_Large" === variant) {

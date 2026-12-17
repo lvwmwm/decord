@@ -1,13 +1,13 @@
-// Module ID: 9285
-// Function ID: 9286
+// Module ID: 9295
+// Function ID: 9296
 // Name: ChannelSettingsPermissionsActionCreators
-// Dependencies: [5, 9286, 572, 8089, 2]
+// Dependencies: [5, 9296, 572, 8105, 2]
 // Exports: init, saveAndClearPermissionUpdates, savePermissionUpdates, selectPermission, setAdvancedMode, updatePermission
 
-// Module 9285 (ChannelSettingsPermissionsActionCreators)
+// Module 9295 (ChannelSettingsPermissionsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8089 */;
-import DefaultChannelThresholdUtils from "DefaultChannelThresholdUtils" /* 9286 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8105 */;
+import DefaultChannelThresholdUtils from "DefaultChannelThresholdUtils" /* 9296 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -29,7 +29,7 @@ let obj = function _updatePermission() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -76,7 +76,7 @@ let obj = function _updatePermission() {
           const obj2 = closure_133_1(closure_133_2[2]);
           obj2.dispatch(obj7);
           c7 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         } catch (tmp15) {
           c7 = 3;
           throw tmp15;

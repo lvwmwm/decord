@@ -1,16 +1,16 @@
-// Module ID: 17997
-// Function ID: 17998
+// Module ID: 18033
+// Function ID: 18034
 // Name: PremiumPerksList
-// Dependencies: [19, 17, 21, 5310, 575, 5831, 2]
+// Dependencies: [19, 17, 21, 5315, 575, 5846, 2]
 // Exports: default
 
-// Module 17997 (PremiumPerksList)
+// Module 18033 (PremiumPerksList)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5831 */;
+import Text_Text from "Text/Text" /* 5846 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size_mod from "module_2" /* 2 */;
 
 let c3;

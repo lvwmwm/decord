@@ -1,27 +1,27 @@
-// Module ID: 7723
-// Function ID: 7724
+// Module ID: 7738
+// Function ID: 7739
 // Name: Sheet/BottomSheet
-// Dependencies: [32, 19, 17, 7724, 21, 5310, 575, 1382, 1635, 5814, 7725, 7066, 7013, 5858, 1091, 1501, 1660, 7726, 5324, 7727, 5840, 1713, 7728, 7729, 7480, 5477, 7730, 7731, 5370, 2]
+// Dependencies: [32, 19, 17, 7739, 21, 5315, 575, 1382, 1636, 5829, 7740, 7081, 7028, 5873, 1091, 1502, 1661, 7741, 5491, 5329, 7742, 5855, 1714, 7743, 7744, 7495, 5483, 7745, 7746, 5375, 2]
 // Exports: BottomSheet, useBottomSheetContainerStyle, useBottomSheetWidth
 
-// Module 7723 (Sheet/BottomSheet)
+// Module 7738 (Sheet/BottomSheet)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1501 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5814 */;
-import LinearGradientDefault from "LinearGradient" /* 5858 */;
-import BottomSheetModal from "BottomSheetModal" /* 7066 */;
-import BottomSheetSnapPoints from "BottomSheetSnapPoints" /* 7725 */;
-import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7728 */;
-import Sheet_BottomSheetBackdrop from "Sheet/BottomSheetBackdrop" /* 7729 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5829 */;
+import LinearGradientDefault from "LinearGradient" /* 5873 */;
+import BottomSheetModal from "BottomSheetModal" /* 7081 */;
+import BottomSheetSnapPoints from "BottomSheetSnapPoints" /* 7740 */;
+import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7743 */;
+import Sheet_BottomSheetBackdrop from "Sheet/BottomSheetBackdrop" /* 7744 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 7724 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 7739 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let Platform;
@@ -40,9 +40,9 @@ let metroRequire;
 let tmp2;
 let tmp4;
 let unpackModuleId;
-const NavigatorConstants = tmp4(7013);
-const BottomSheetModalDefault = tmp2(7066);
-const NavScrim = tmp2(7480);
+const NavigatorConstants = tmp4(7028);
+const BottomSheetModalDefault = tmp2(7081);
+const NavScrim = tmp2(7495);
 function Background(arg0) {
   const obj = {};
   const merged = Object.assign(arg0);
@@ -134,7 +134,7 @@ let closure_18 = createStyles.createStyles((arg0) => {
 function ContentSizeBottomSheetInner(windowDimensions) {
   let BottomSheetScrollView;
   let _undefined;
-  let c7;
+  let c8;
   let children;
   let followWindowHeight;
   let hasEverExpanded;
@@ -143,60 +143,66 @@ function ContentSizeBottomSheetInner(windowDimensions) {
   let obj5;
   let ref;
   let scrollViewStyle;
-  let startExpanded;
   let startHeight;
   let tmp13;
   let wrapperStyle;
   ({ startHeight, hasEverExpanded } = windowDimensions);
   let height = windowDimensions.windowDimensions.height;
+  const startExpanded = windowDimensions.startExpanded;
   const onChange = windowDimensions.onChange;
   const onExpand = windowDimensions.onExpand;
   ({ maxDynamicContentSize, followWindowHeight } = windowDimensions);
-  ({ wrapperStyle, scrollViewStyle, startExpanded, keyboardShouldPersistTaps, children, ref } = windowDimensions);
+  ({ wrapperStyle, scrollViewStyle, keyboardShouldPersistTaps, children, ref } = windowDimensions);
   const merged = Object.assign(windowDimensions, Object.assign({ startHeight: 0, hasEverExpanded: 0, windowDimensions: 0, wrapperStyle: 0, scrollViewStyle: 0, startExpanded: 0, onChange: 0, onExpand: 0, keyboardShouldPersistTaps: 0, children: 0, maxDynamicContentSize: 0, followWindowHeight: 0, ref: 0 }));
   startHeight = undefined;
   let first1;
-  let closure_6;
-  c7 = undefined;
+  let closure_7;
+  c8 = undefined;
   let droppedStartHeight;
-  let tmp2 = onExpand;
-  let tmp4 = onChange;
-  const top = onExpand(followWindowHeight[8])().top;
-  let obj = onChange(followWindowHeight[9]);
+  let tmp2 = onChange;
+  let tmp4 = startExpanded;
+  const top = onChange(onExpand[8])().top;
+  let obj = startExpanded(onExpand[9]);
   const isScreenReaderEnabled = obj.useIsScreenReaderEnabled();
   if (startHeight == null) {
-    startHeight = height * c7;
+    startHeight = height * closure_7;
   }
-  let obj2 = startHeight;
-  startHeight = isScreenReaderEnabled(startHeight.useState(startHeight), 1)[0];
+  let obj2 = isScreenReaderEnabled;
+  startHeight = followWindowHeight(isScreenReaderEnabled.useState(startHeight), 1)[0];
   let tmp9 = isScreenReaderEnabled;
   const useState = obj2.useState;
   if (!isScreenReaderEnabled) {
     tmp9 = true === startExpanded;
   }
-  const tmp7Result = isScreenReaderEnabled(useState(tmp9), 2);
+  const tmp7Result = followWindowHeight(useState(tmp9), 2);
   first1 = tmp7Result[0];
-  closure_6 = tmp7Result[1];
-  [tmp13, c7] = isScreenReaderEnabled(obj2.useState({ contentHeight: null, droppedStartHeight: null }), 2);
+  closure_7 = tmp7Result[1];
+  [tmp13, c8] = followWindowHeight(obj2.useState({ contentHeight: null, droppedStartHeight: null }), 2);
   const items = [isScreenReaderEnabled];
-  isScreenReaderEnabled(obj2.useState({ contentHeight: null, droppedStartHeight: null }), 2);
+  followWindowHeight(obj2.useState({ contentHeight: null, droppedStartHeight: null }), 2);
   const effect = obj2.useEffect(() => {
     const tmp = isScreenReaderEnabled;
     if (tmp) {
-      closure_6(true);
+      closure_7(true);
     }
   }, items);
   let obj3 = { startHeight };
   const resolveDroppedStartHeight = tmp4(tmp3[10]).resolveDroppedStartHeight;
-  tmp4(followWindowHeight[10]);
+  tmp4(onExpand[10]);
   const merged1 = Object.assign(tmp13);
   droppedStartHeight = resolveDroppedStartHeight(obj3);
-  const items1 = [startHeight, droppedStartHeight, first1];
+  const items1 = [startHeight, droppedStartHeight, first1, startExpanded];
   const items2 = [followWindowHeight, startHeight];
   const memo = obj2.useMemo(() => {
-    const obj = BottomSheetSnapPoints;
-    const obj2 = { startHeight, droppedStartHeight, forceFullHeight: first1 };
-    return obj.getContentSizeSnapPoints(obj2);
+    let tmp2;
+    const obj = { startHeight, droppedStartHeight, forceFullHeight: tmp2 };
+    tmp2 = first1;
+    const getContentSizeSnapPoints = BottomSheetSnapPoints.getContentSizeSnapPoints;
+    BottomSheetSnapPoints;
+    if (!first1) {
+      tmp2 = true === startExpanded;
+    }
+    return getContentSizeSnapPoints(obj);
   }, items1);
   const items3 = [onChange, onExpand];
   const callback = obj2.useCallback((nativeEvent) => {
@@ -229,12 +235,12 @@ function ContentSizeBottomSheetInner(windowDimensions) {
     }
   }, items3);
   const obj4 = { enableDynamicSizing: true, snapPoints: memo, maxDynamicContentSize, ref, onChange: callback1, children: closure_16(BottomSheetScrollView, obj5) };
-  const tmp2Result = tmp2(followWindowHeight[11]);
+  const tmp2Result = tmp2(onExpand[11]);
   const merged2 = Object.assign(merged);
   if (maxDynamicContentSize == null) {
     maxDynamicContentSize = height - tmp4(tmp3[12]).NAV_BAR_HEIGHT_MULTILINE - top;
   }
-  obj5 = { bounces: false, keyboardShouldPersistTaps, style: scrollViewStyle, children: closure_16(closure_6, { onLayout: callback, style: wrapperStyle, children }) };
+  obj5 = { bounces: false, keyboardShouldPersistTaps, style: scrollViewStyle, children: closure_16(first1, { onLayout: callback, style: wrapperStyle, children }) };
   BottomSheetScrollView = tmp4(tmp3[11]).BottomSheetScrollView;
   return closure_16(tmp2Result, obj4);
 }
@@ -336,8 +342,10 @@ export function useBottomSheetWidth() {
   return tmp.width - memo.marginLeft - memo.marginRight;
 }
 export function BottomSheet(scrollable) {
+  let _undefined;
   let backgroundStyles;
   let bodyStyles;
+  let c12;
   let children;
   let containerHeight;
   let contentHeight;
@@ -361,15 +369,16 @@ export function BottomSheet(scrollable) {
   let startExpanded;
   let startHeight;
   let str;
-  let tmp18;
+  let tmp10;
   let tmp19;
-  let tmp22;
+  let tmp20;
   let tmp23;
   let tmp24;
   let tmp25;
   let tmp26;
   let tmp27;
-  let tmp39;
+  let tmp28;
+  let tmp40;
   let waitFor;
   let flag = scrollable.scrollable;
   if (flag === undefined) {
@@ -396,6 +405,9 @@ export function BottomSheet(scrollable) {
   }
   ({ simultaneousHandlers, waitFor, ref } = scrollable);
   let merged = Object.assign(scrollable, Object.assign({ scrollable: 0, startHeight: 0, maxHeight: 0, containerHeight: 0, startExpanded: 0, backdropOpacity: 0, backdropChildren: 0, header: 0, handleComponent: 0, handleDisabled: 0, dismissAccessibilityLabel: 0, footer: 0, onExpand: 0, onDismiss: 0, keyboardShouldPersistTaps: 0, children: 0, backgroundStyles: 0, contentStyles: 0, bodyStyles: 0, borderGradient: 0, showGradient: 0, extraContent: 0, contentHeight: 0, resyncOnRotation: 0, simultaneousHandlers: 0, waitFor: 0, ref: 0 }));
+  c12 = undefined;
+  let ref2;
+  ref = undefined;
   let obj = onExpand;
   let tmp2 = backdropChildren;
   const context = onExpand.useContext(backdropChildren(dismissAccessibilityLabel[17]));
@@ -407,18 +419,22 @@ export function BottomSheet(scrollable) {
   const top = rect.top;
   const tmp5 = closure_18(handleDisabled, Math.max(rect.bottom, closure_15), flag);
   const ref1 = onExpand.useRef(null);
-  const tmp7 = footer(onExpand.useState(startExpanded), 2);
-  let closure_12 = tmp7[1];
-  const first = tmp7[0];
-  const ref2 = onExpand.useRef(false);
-  ref = onExpand.useRef(true);
+  let obj2 = backdropOpacity(dismissAccessibilityLabel[18]);
+  const windowHeightClassifier = obj2.useWindowHeightClassifier();
+  if (!startExpanded) {
+    startExpanded = windowHeightClassifier === backdropOpacity(dismissAccessibilityLabel[18]).WindowHeightClassifier.COMPACT;
+  }
+  [tmp10, c12] = footer(obj.useState(false), 2);
+  const tmp9 = footer(obj.useState(false), 2);
+  ref2 = obj.useRef(false);
+  ref = obj.useRef(true);
   let items = [onDismiss, registerDismissHandler];
-  const tmp11 = onExpand.useContext(backdropOpacity(dismissAccessibilityLabel[18]).AccessibilityPreferencesContext).reducedMotion.enabled ? registerDismissHandler : onLeave;
+  const tmp12 = obj.useContext(backdropOpacity(dismissAccessibilityLabel[19]).AccessibilityPreferencesContext).reducedMotion.enabled ? registerDismissHandler : onLeave;
   const layoutEffect = obj.useLayoutEffect(() => {
     registerDismissHandler(onDismiss);
   }, items);
-  const tmp10Result = backdropOpacity(dismissAccessibilityLabel[19]);
-  const bottomSheetImperativeHandle = tmp10Result.useBottomSheetImperativeHandle(ref, ref1);
+  const tmp7Result = backdropOpacity(dismissAccessibilityLabel[20]);
+  const bottomSheetImperativeHandle = tmp7Result.useBottomSheetImperativeHandle(ref, ref1);
   let items1 = [transitionState, close];
   const effect = obj.useEffect(() => {
     let current = "exiting" !== transitionState;
@@ -438,8 +454,8 @@ export function BottomSheet(scrollable) {
       close();
     }
   }, items1);
-  const tmp10Result6 = backdropOpacity(dismissAccessibilityLabel[20]);
-  const unmountEffect = tmp10Result6.useUnmountEffect(() => {
+  const tmp7Result6 = backdropOpacity(dismissAccessibilityLabel[21]);
+  const unmountEffect = tmp7Result6.useUnmountEffect(() => {
     if (ref.current) {
       if (onDismiss != null) {
         tmp();
@@ -468,50 +484,50 @@ export function BottomSheet(scrollable) {
   }, items2);
   let animatedIndex = merged.animatedIndex;
   const callback1 = obj.useCallback(() => {
-    closure_12(true);
+    _undefined(true);
     if (onExpand != null) {
       onExpand();
     }
   }, items3);
-  const tmp10Result7 = backdropOpacity(dismissAccessibilityLabel[16]);
+  const tmp7Result7 = backdropOpacity(dismissAccessibilityLabel[16]);
   if (animatedIndex == null) {
-    animatedIndex = tmp10Result7.useSharedValue(-1);
+    animatedIndex = tmp7Result7.useSharedValue(-1);
   }
   const items4 = [closure_24, animatedIndex];
   let c0;
-  [tmp18, tmp19] = items4;
-  const tmp10Result8 = backdropOpacity(dismissAccessibilityLabel[16]);
+  [tmp19, tmp20] = items4;
+  const tmp7Result8 = backdropOpacity(dismissAccessibilityLabel[16]);
   class BottomSheetNativeTsx1 {
     constructor() {
       return _undefined.get() <= -1;
     }
   }
-  const items5 = [tmp19];
+  const items5 = [tmp20];
   BottomSheetNativeTsx1.__closure = items5;
   BottomSheetNativeTsx1.__workletHash = 4031587621117;
-  BottomSheetNativeTsx1.__initData = tmp18;
-  const derivedValue = tmp10Result8.useDerivedValue(BottomSheetNativeTsx1);
+  BottomSheetNativeTsx1.__initData = tmp19;
+  const derivedValue = tmp7Result8.useDerivedValue(BottomSheetNativeTsx1);
   const items6 = [closure_25, derivedValue];
   c0 = undefined;
-  [tmp22, tmp23] = items6;
-  const tmp10Result9 = backdropOpacity(dismissAccessibilityLabel[16]);
+  [tmp23, tmp24] = items6;
+  const tmp7Result9 = backdropOpacity(dismissAccessibilityLabel[16]);
   class BottomSheetNativeTsx2 {
     constructor() {
       return _undefined.get();
     }
   }
-  const items7 = [tmp23];
+  const items7 = [tmp24];
   BottomSheetNativeTsx2.__closure = items7;
   BottomSheetNativeTsx2.__workletHash = 8974006408707;
-  BottomSheetNativeTsx2.__initData = tmp22;
+  BottomSheetNativeTsx2.__initData = tmp23;
   const items8 = [closure_26, transitionState, , ];
-  const useAnimatedReaction = tmp10Result9.useAnimatedReaction;
-  items8[2] = backdropOpacity(dismissAccessibilityLabel[21]).scheduleOnRN;
+  const useAnimatedReaction = tmp7Result9.useAnimatedReaction;
+  items8[2] = backdropOpacity(dismissAccessibilityLabel[22]).scheduleOnRN;
   items8[3] = onLeave;
   c0 = undefined;
   let c1;
   let c2;
-  [tmp24, tmp25, tmp26, tmp27] = items8;
+  [tmp25, tmp26, tmp27, tmp28] = items8;
   class BottomSheetNativeTsx3 {
     constructor(arg0) {
       const tmp = arg0 && "exiting" === c0;
@@ -520,10 +536,10 @@ export function BottomSheet(scrollable) {
       }
     }
   }
-  const items9 = [tmp25, tmp26, tmp27];
+  const items9 = [tmp26, tmp27, tmp28];
   BottomSheetNativeTsx3.__closure = items9;
   BottomSheetNativeTsx3.__workletHash = 15635557182085;
-  BottomSheetNativeTsx3.__initData = tmp24;
+  BottomSheetNativeTsx3.__initData = tmp25;
   const animatedReaction = useAnimatedReaction(BottomSheetNativeTsx2, BottomSheetNativeTsx3);
   const items10 = [dismissAccessibilityLabel];
   const items11 = [backdropOpacity, backdropChildren];
@@ -562,8 +578,8 @@ export function BottomSheet(scrollable) {
     }
     return authStore3(BottomSheetFooter, obj);
   }, items12);
-  const tmp32 = tmp2(dismissAccessibilityLabel[15])({ ignoreKeyboard: true });
-  const width = tmp32.width;
+  const tmp33 = tmp2(dismissAccessibilityLabel[15])({ ignoreKeyboard: true });
+  const width = tmp33.width;
   const rect2 = tmp2(tmp3[8])();
   const left = rect2.left;
   const right = rect2.right;
@@ -574,12 +590,12 @@ export function BottomSheet(scrollable) {
     const obj = { marginLeft: Math.max(c2, left), marginRight: Math.max(c2, right) };
     return obj;
   }, items13);
-  const tmp35 = flag ? ScrollableBottomSheetInner : ContentSizeBottomSheetInner;
+  const tmp36 = flag ? ScrollableBottomSheetInner : ContentSizeBottomSheetInner;
   if (resyncOnRotation) {
-    const tmp10Result10 = backdropOpacity(dismissAccessibilityLabel[7]);
-    resyncOnRotation = tmp10Result10.isAndroid();
+    const tmp7Result10 = backdropOpacity(dismissAccessibilityLabel[7]);
+    resyncOnRotation = tmp7Result10.isAndroid();
   }
-  const tmp36 = tmp2(dismissAccessibilityLabel[25])();
+  const tmp37 = tmp2(dismissAccessibilityLabel[26])();
   const items14 = [borderGradient];
   let callback5 = obj.useCallback((arg0) => {
     let tmp2 = null;
@@ -597,49 +613,49 @@ export function BottomSheet(scrollable) {
     }
     backgroundComponent = callback5;
   }
-  let obj2 = { ref: ref1, accessible: false, accessibilityRole: "none", accessibilityLabel: "", startHeight, contentHeight, maxHeight, containerHeight, startExpanded, hasEverExpanded: first, windowDimensions: tmp32, followWindowHeight: resyncOnRotation, wrapperStyle: items15, onExpand: callback1, enablePanDownToClose: true, simultaneousHandlers, waitFor, containerStyle: memo, backgroundStyle: items16, topInset: top, keyboardBehavior: str, keyboardBlurBehavior: "restore", keyboardShouldPersistTaps, animationConfigs: tmp11, overrideReduceMotion: backdropOpacity(tmp3[16]).ReduceMotion.Never, handleIndicatorStyle: tmp5.handleIndicator, handleComponent: tmp39, backdropComponent: callback3, backgroundComponent, renderFooter: callback4, animatedIndex, onAnimate: callback, onClose: onLeave, extraContent, children: items17 };
+  const obj3 = { ref: ref1, accessible: false, accessibilityRole: "none", accessibilityLabel: "", startHeight, contentHeight, maxHeight, containerHeight, startExpanded, hasEverExpanded: tmp10, windowDimensions: tmp33, followWindowHeight: resyncOnRotation, wrapperStyle: items15, onExpand: callback1, enablePanDownToClose: true, simultaneousHandlers, waitFor, containerStyle: memo, backgroundStyle: items16, topInset: top, keyboardBehavior: str, keyboardBlurBehavior: "restore", keyboardShouldPersistTaps, animationConfigs: tmp12, overrideReduceMotion: backdropOpacity(dismissAccessibilityLabel[16]).ReduceMotion.Never, handleIndicatorStyle: tmp5.handleIndicator, handleComponent: tmp40, backdropComponent: callback3, backgroundComponent, renderFooter: callback4, animatedIndex, onAnimate: callback, onClose: onLeave, extraContent, children: items17 };
   items15 = [tmp5.wrapper, null != borderGradient && tmp5.wrapperWithBorder];
   items16 = [tmp5.background, backgroundStyles];
   str = "interactive";
   if (flag) {
     str = "extend";
   }
-  tmp39 = null;
+  tmp40 = null;
   if (!handleDisabled) {
     if (handleComponent == null) {
       handleComponent = callback2;
     }
-    tmp39 = handleComponent;
+    tmp40 = handleComponent;
   }
   if (resyncOnRotation) {
-    const obj3 = { bottomSheetRef: ref1, isExitingRef: ref2 };
-    resyncOnRotation = closure_16(tmp10(tmp3[26]).BottomSheetRotationResync, obj3);
+    const obj4 = { bottomSheetRef: ref1, isExitingRef: ref2 };
+    resyncOnRotation = closure_16(tmp7(tmp3[27]).BottomSheetRotationResync, obj4);
   }
   items17 = [resyncOnRotation, ];
-  const obj4 = { style: items18, children: items19 };
+  const obj5 = { style: items18, children: items19 };
   items18 = [tmp5.content, contentStyles];
-  let tmp41Result = null != header;
-  const LayerScope = tmp10(tmp3[27]).LayerScope;
-  if (tmp41Result) {
-    const obj5 = { style: tmp5.header, children: header };
-    tmp41Result = tmp41(tmp42, obj5);
+  let tmp42Result = null != header;
+  const LayerScope = tmp7(tmp3[28]).LayerScope;
+  if (tmp42Result) {
+    const obj6 = { style: tmp5.header, children: header };
+    tmp42Result = tmp42(tmp43, obj6);
   }
-  items19 = [tmp41Result, ];
-  const obj7 = { style: items20, children };
+  items19 = [tmp42Result, ];
+  const obj8 = { style: items20, children };
   items20 = [tmp5.body, bodyStyles];
-  const obj6 = { children: closure_17(borderGradient, obj4) };
-  items19[1] = closure_16(borderGradient, obj7);
-  items17[1] = closure_16(LayerScope, obj6);
-  const tmp38Result = closure_17(tmp35, obj2);
-  let tmp41Result2 = tmp38Result;
+  const obj7 = { children: closure_17(borderGradient, obj5) };
+  items19[1] = closure_16(borderGradient, obj8);
+  items17[1] = closure_16(LayerScope, obj7);
+  const tmp39Result = closure_17(tmp36, obj3);
+  let tmp42Result2 = tmp39Result;
   if (showGradient) {
-    let tmp46 = tmp36;
-    const ThemeContextProvider = tmp10(tmp3[28]).ThemeContextProvider;
-    if (tmp36 == null) {
-      tmp46 = null;
+    let tmp47 = tmp37;
+    const ThemeContextProvider = tmp7(tmp3[29]).ThemeContextProvider;
+    if (tmp37 == null) {
+      tmp47 = null;
     }
-    const obj8 = { gradient: tmp46, children: tmp38Result };
-    tmp41Result2 = tmp41(ThemeContextProvider, obj8);
+    const obj9 = { gradient: tmp47, children: tmp39Result };
+    tmp42Result2 = tmp42(ThemeContextProvider, obj9);
   }
-  return tmp41Result2;
+  return tmp42Result2;
 }

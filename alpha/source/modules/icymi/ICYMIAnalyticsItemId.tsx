@@ -1,15 +1,15 @@
-// Module ID: 9087
-// Function ID: 9088
+// Module ID: 9097
+// Function ID: 9098
 // Name: ICYMIAnalyticsItemId
-// Dependencies: [9067, 9077, 2]
+// Dependencies: [9077, 9087, 2]
 // Exports: getDehydratedAnalyticsItemId, getListAnalyticsItemId
 
-// Module 9087 (ICYMIAnalyticsItemId)
-import ICYMITypes from "ICYMITypes" /* 9067 */;
+// Module 9097 (ICYMIAnalyticsItemId)
+import ICYMITypes from "ICYMITypes" /* 9077 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const parseWaterwheelsCard = tmp(9077);
+const parseWaterwheelsCard = tmp(9087);
 const result = size.fileFinishedImporting("modules/icymi/ICYMIAnalyticsItemId.tsx");
 
 export function getDehydratedAnalyticsItemId(type) {

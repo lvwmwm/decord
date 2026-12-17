@@ -1,11 +1,11 @@
-// Module ID: 10578
-// Function ID: 10579
+// Module ID: 10588
+// Function ID: 10589
 // Name: GiftingPromotionPlanEligibility
-// Dependencies: [1392, 2]
+// Dependencies: [1393, 2]
 // Exports: isPlanEligibleForGiftingPromotion
 
-// Module 10578 (GiftingPromotionPlanEligibility)
-import PremiumConstants from "PremiumConstants" /* 1392 */;
+// Module 10588 (GiftingPromotionPlanEligibility)
+import PremiumConstants from "PremiumConstants" /* 1393 */;
 import size from "module_2" /* 2 */;
 
 const SubscriptionPlans = PremiumConstants.SubscriptionPlans;

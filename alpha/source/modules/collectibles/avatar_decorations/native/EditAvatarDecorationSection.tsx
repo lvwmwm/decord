@@ -1,20 +1,20 @@
-// Module ID: 14981
-// Function ID: 14982
+// Module ID: 15022
+// Function ID: 15023
 // Name: EditAvatarDecorationSection
-// Dependencies: [19, 17, 8430, 1418, 21, 5310, 14982, 14976, 14983, 7764, 8917, 2]
+// Dependencies: [19, 17, 8440, 1419, 21, 5315, 15023, 15017, 15024, 7779, 8927, 2]
 
-// Module 14981 (EditAvatarDecorationSection)
+// Module 15022 (EditAvatarDecorationSection)
 import react_native from "react-native" /* 17 */;
-import AvatarDecorationConstants from "AvatarDecorationConstants" /* 1418 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7764 */;
-import AvatarDecorationRecord from "AvatarDecorationRecord" /* 8430 */;
-import CutoutableAvatarDecorationDefault from "CutoutableAvatarDecoration" /* 8917 */;
-import useAvatarDecorationSections from "useAvatarDecorationSections" /* 14976 */;
-import useCollectibleListLayout from "useCollectibleListLayout" /* 14982 */;
-import CollectiblesEditUserProfileListItems from "CollectiblesEditUserProfileListItems" /* 14983 */;
+import AvatarDecorationConstants from "AvatarDecorationConstants" /* 1419 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7779 */;
+import AvatarDecorationRecord from "AvatarDecorationRecord" /* 8440 */;
+import CutoutableAvatarDecorationDefault from "CutoutableAvatarDecoration" /* 8927 */;
+import useAvatarDecorationSections from "useAvatarDecorationSections" /* 15017 */;
+import useCollectibleListLayout from "useCollectibleListLayout" /* 15023 */;
+import CollectiblesEditUserProfileListItems from "CollectiblesEditUserProfileListItems" /* 15024 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size_mod from "module_2" /* 2 */;
 
 let avatarDecoration;
@@ -60,7 +60,7 @@ const memoResult = react.memo((size) => {
         return metroImportDefault(CollectiblesEditUserProfileListItems.EditCollectiblesListItemNone, obj2, "none");
       } else if (avatarDecoration === useAvatarDecorationSections.SHOP_ITEM) {
         const obj3 = { size, analyticsSource: AnalyticsLocationDefault.EDIT_AVATAR_DECORATION_SHEET };
-        const EditCollectiblesListItemShop = tmp(14983).EditCollectiblesListItemShop;
+        const EditCollectiblesListItemShop = tmp(15024).EditCollectiblesListItemShop;
         return metroImportDefault(EditCollectiblesListItemShop, obj3, "shop");
       } else if (isAvatarDecorationRecord(avatarDecoration)) {
         const obj4 = { avatarDecoration, isSelected: require === avatarDecoration.skuId, setSelectedAvatarDecoration, isTryItOut, size };

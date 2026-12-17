@@ -1,19 +1,19 @@
-// Module ID: 5310
-// Function ID: 5311
+// Module ID: 5315
+// Function ID: 5316
 // Name: createStyles
-// Dependencies: [32, 17, 5311, 5334, 5370, 1382, 575, 5469, 1660, 5857, 6766, 16100, 2]
+// Dependencies: [32, 17, 5316, 5339, 5375, 1382, 575, 5475, 1661, 5872, 6781, 16139, 2]
 // Exports: createAnimatedThemedStyles, createLegacyClassComponentStyles, createNativeStyleProperties, createStyleProperties, createStyles, experimental_createToken, processColorOrThrow, useLegacyClassComponentStyles
 
-// Module 5310 (createStyles)
+// Module 5315 (createStyles)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import native from "native" /* 5370 */;
-import SemanticColorContext from "SemanticColorContext" /* 5469 */;
-import MobileThemesUtils from "MobileThemesUtils" /* 16100 */;
+import native from "native" /* 5375 */;
+import SemanticColorContext from "SemanticColorContext" /* 5475 */;
+import MobileThemesUtils from "MobileThemesUtils" /* 16139 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import AccessibilityStore from "AccessibilityStore" /* 5311 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5334 */;
+import AccessibilityStore from "AccessibilityStore" /* 5316 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5339 */;
 import size from "module_2" /* 2 */;
 
 let map;
@@ -275,14 +275,14 @@ export function createNativeStyleProperties(arg0) {
       const setThemeFlag = native.setThemeFlag;
       native;
       if ("light" === customBackgroundGradient.theme) {
-        MOBILE_DARK_GRADIENT_THEME_ENABLED = tmp3(5370).ThemeContextFlags.MOBILE_LIGHT_GRADIENT_THEME_ENABLED;
+        MOBILE_DARK_GRADIENT_THEME_ENABLED = tmp3(5375).ThemeContextFlags.MOBILE_LIGHT_GRADIENT_THEME_ENABLED;
       } else {
-        MOBILE_DARK_GRADIENT_THEME_ENABLED = tmp3(5370).ThemeContextFlags.MOBILE_DARK_GRADIENT_THEME_ENABLED;
+        MOBILE_DARK_GRADIENT_THEME_ENABLED = tmp3(5375).ThemeContextFlags.MOBILE_DARK_GRADIENT_THEME_ENABLED;
       }
       num = setThemeFlag(0, MOBILE_DARK_GRADIENT_THEME_ENABLED);
     }
     const obj2 = { flags: num, saturation, theme, enabledExperiments: ["mobile-visual-refresh"], gradient: customBackgroundGradient };
-    const merged = Object.assign(tmp3(5370).FALLBACK_THEME_CONTEXT_VALUE);
+    const merged = Object.assign(tmp3(5375).FALLBACK_THEME_CONTEXT_VALUE);
     const obj3 = { key: json };
     json = JSON.stringify(obj2);
     const merged1 = Object.assign(obj2);

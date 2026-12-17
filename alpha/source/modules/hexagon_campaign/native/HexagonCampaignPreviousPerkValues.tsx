@@ -1,16 +1,16 @@
-// Module ID: 17548
-// Function ID: 17549
+// Module ID: 17584
+// Function ID: 17585
 // Name: HexagonCampaignPreviousPerkValues
-// Dependencies: [5334, 1241, 1194, 1196, 5335, 1243, 1197, 16100, 1244, 5338, 16688, 2]
+// Dependencies: [5339, 1241, 1194, 1196, 5340, 1243, 1197, 16139, 1244, 5343, 16724, 2]
 // Exports: getHexagonCampaignClientThemeItem, saveHexagonCampaignPreviousClientTheme
 
-// Module 17548 (HexagonCampaignPreviousPerkValues)
+// Module 17584 (HexagonCampaignPreviousPerkValues)
 import ThemeConstants from "ThemeConstants" /* 1197 */;
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5335 */;
-import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5338 */;
-import MobileThemesUtils from "MobileThemesUtils" /* 16100 */;
-import HexagonActionCreators from "HexagonActionCreators" /* 16688 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5334 */;
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5340 */;
+import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5343 */;
+import MobileThemesUtils from "MobileThemesUtils" /* 16139 */;
+import HexagonActionCreators from "HexagonActionCreators" /* 16724 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5339 */;
 import CustomThemeMobileStore from "CustomThemeMobileStore" /* 1241 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;

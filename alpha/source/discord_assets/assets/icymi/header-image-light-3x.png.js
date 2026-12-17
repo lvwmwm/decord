@@ -1,8 +1,8 @@
-// Module ID: 19065
-// Function ID: 19066
+// Module ID: 19103
+// Function ID: 19104
 // Dependencies: [2]
 
-// Module 19065
+// Module 19103
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/icymi/header-image-light-3x.png.js");

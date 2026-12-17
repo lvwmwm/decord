@@ -1,27 +1,27 @@
-// Module ID: 15901
-// Function ID: 15902
+// Module ID: 15939
+// Function ID: 15940
 // Name: ContentInventoryActivityImageUtils
-// Dependencies: [19, 2172, 1071, 2151, 8890, 7869, 1114, 15902, 9458, 15903, 10727, 1417, 15834, 7548, 15907, 5694, 7743, 504, 1259, 8893, 2]
+// Dependencies: [19, 2173, 1071, 2152, 8900, 7884, 1114, 15940, 9468, 15941, 10737, 1418, 15872, 7563, 15945, 5709, 7758, 504, 1259, 8903, 2]
 // Exports: getApplicationImage, useImageForActivity, useImageForContentEntry
 
-// Module 15901 (ContentInventoryActivityImageUtils)
+// Module 15939 (ContentInventoryActivityImageUtils)
 import react from "react" /* 19 */;
 import intl5 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
-import Constants2 from "Constants" /* 2151 */;
-import conjurePresenceActivity from "conjurePresenceActivity" /* 5694 */;
-import PlatformsDefault from "Platforms" /* 7548 */;
-import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7743 */;
-import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7869 */;
-import ContentInventoryTypes from "ContentInventoryTypes" /* 8890 */;
-import isCrunchyrollActivityDefault from "isCrunchyrollActivity" /* 8893 */;
-import useGame2 from "useGame" /* 9458 */;
-import StageChannelRichPresenceUtils from "StageChannelRichPresenceUtils" /* 10727 */;
-import isOnXboxDefault from "isOnXbox" /* 15834 */;
-import useEntryActivityAndApplicationDefault from "useEntryActivityAndApplication" /* 15902 */;
-import isOnPlayStationDefault from "isOnPlayStation" /* 15907 */;
-import ApplicationStore from "ApplicationStore" /* 2172 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
+import Constants2 from "Constants" /* 2152 */;
+import conjurePresenceActivity from "conjurePresenceActivity" /* 5709 */;
+import PlatformsDefault from "Platforms" /* 7563 */;
+import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7758 */;
+import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7884 */;
+import ContentInventoryTypes from "ContentInventoryTypes" /* 8900 */;
+import isCrunchyrollActivityDefault from "isCrunchyrollActivity" /* 8903 */;
+import useGame2 from "useGame" /* 9468 */;
+import StageChannelRichPresenceUtils from "StageChannelRichPresenceUtils" /* 10737 */;
+import isOnXboxDefault from "isOnXbox" /* 15872 */;
+import useEntryActivityAndApplicationDefault from "useEntryActivityAndApplication" /* 15940 */;
+import isOnPlayStationDefault from "isOnPlayStation" /* 15945 */;
+import ApplicationStore from "ApplicationStore" /* 2173 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -239,7 +239,7 @@ function useRichImageForActivity(activity, activityApplication) {
   }
   const data = useGame(canonicalGameId).data;
   if (null == activity) {
-    return { largeImage: "fileFinishedImporting", smallImage: "AnalyticEvents" };
+    return { largeImage: "t", smallImage: "formatToPlainString" };
   } else {
     let large_image;
     if (activity != null) {

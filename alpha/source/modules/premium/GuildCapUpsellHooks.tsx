@@ -1,16 +1,16 @@
-// Module ID: 7793
-// Function ID: 7794
+// Module ID: 7808
+// Function ID: 7809
 // Name: GuildCapUpsellHooks
-// Dependencies: [5174, 1390, 1071, 504, 7794, 2181, 2]
+// Dependencies: [5179, 1391, 1071, 504, 7809, 2182, 2]
 // Exports: hasIncreasedGuildCap, hideInlineGuildCapUpsell, isAtGuildCapAndNonPremium, useShouldShowInlineGuildCapUpsell
 
-// Module 7793 (GuildCapUpsellHooks)
+// Module 7808 (GuildCapUpsellHooks)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2181 */;
-import HotspotStore2 from "HotspotStore" /* 7794 */;
-import GuildStore from "GuildStore" /* 5174 */;
-import UserStore from "UserStore" /* 1390 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2182 */;
+import HotspotStore2 from "HotspotStore" /* 7809 */;
+import GuildStore from "GuildStore" /* 5179 */;
+import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
 
 const MAX_USER_GUILDS = Constants.MAX_USER_GUILDS;

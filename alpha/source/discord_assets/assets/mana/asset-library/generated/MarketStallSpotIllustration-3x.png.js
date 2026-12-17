@@ -1,8 +1,8 @@
-// Module ID: 21099
-// Function ID: 21100
+// Module ID: 21143
+// Function ID: 21144
 // Dependencies: [2]
 
-// Module 21099
+// Module 21143
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/MarketStallSpotIllustration-3x.png.js");

@@ -1,15 +1,15 @@
-// Module ID: 9458
-// Function ID: 9459
+// Module ID: 9468
+// Function ID: 9469
 // Name: useGame
-// Dependencies: [5, 19, 2147, 1071, 504, 1088, 9459, 2]
+// Dependencies: [5, 19, 2148, 1071, 504, 1088, 9469, 2]
 // Exports: useGames
 
-// Module 9458 (useGame)
+// Module 9468 (useGame)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import GameStore from "GameStore" /* 2147 */;
+import GameStore from "GameStore" /* 2148 */;
 import get_initialized from "get initialized" /* 504 */;
 import size from "module_2" /* 2 */;
 
@@ -89,12 +89,12 @@ let closure_2 = _asyncToGenerator(async (arg0, value) => {
     const obj = { value, done: true };
     return obj;
   }
-  await "IconComponent";
+  await "JSON";
   flag = closure_1;
   if (closure_1 === undefined) {
     flag = false;
   }
-  return "format";
+  return "formatToPlainString";
 });
 const fetchStore = createFetchStore(GameStore, obj);
 const result = size.fileFinishedImporting("modules/games/hooks/useGame.tsx");

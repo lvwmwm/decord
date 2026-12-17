@@ -1,20 +1,20 @@
-// Module ID: 13939
-// Function ID: 13940
+// Module ID: 14005
+// Function ID: 14006
 // Name: useCreateGameInvitePost
-// Dependencies: [5, 32, 19, 7873, 7872, 10065, 1071, 5168, 12623, 9989, 504, 12400, 10064, 9126, 2]
+// Dependencies: [5, 32, 19, 7888, 7887, 10075, 1071, 5173, 12689, 9999, 504, 12411, 10074, 9136, 2]
 // Exports: useCreateGameInvitePost
 
-// Module 13939 (useCreateGameInvitePost)
+// Module 14005 (useCreateGameInvitePost)
 import Constants from "Constants" /* 1071 */;
-import ChannelConstants from "ChannelConstants" /* 5168 */;
-import SlowmodeStore2 from "SlowmodeStore" /* 10065 */;
-import getCurrentUserPresenceActivityDefault from "getCurrentUserPresenceActivity" /* 12400 */;
-import GameInvitesChannelUtils from "GameInvitesChannelUtils" /* 12623 */;
+import ChannelConstants from "ChannelConstants" /* 5173 */;
+import SlowmodeStore2 from "SlowmodeStore" /* 10075 */;
+import getCurrentUserPresenceActivityDefault from "getCurrentUserPresenceActivity" /* 12411 */;
+import GameInvitesChannelUtils from "GameInvitesChannelUtils" /* 12689 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import LocalActivityStore from "LocalActivityStore" /* 7873 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7872 */;
+import LocalActivityStore from "LocalActivityStore" /* 7888 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7887 */;
 import size from "module_2" /* 2 */;
 
 const SlowmodeStore = SlowmodeStore2;
@@ -137,7 +137,7 @@ export function useCreateGameInvitePost(parentChannel) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c2;
@@ -183,7 +183,7 @@ export function useCreateGameInvitePost(parentChannel) {
           c2 = 0;
         }
         c3 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       } catch (tmp16) {
         if (0 === c2) {
           c3 = 3;

@@ -1,23 +1,23 @@
-// Module ID: 16865
-// Function ID: 16866
+// Module ID: 16901
+// Function ID: 16902
 // Name: UniqueUsernamesStore
-// Dependencies: [1458, 1088, 504, 572, 2]
+// Dependencies: [1459, 1088, 504, 572, 2]
 
-// Module 16865 (UniqueUsernamesStore)
+// Module 16901 (UniqueUsernamesStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import LRUCacheDefault from "LRUCache" /* 1458 */;
+import LRUCacheDefault from "LRUCache" /* 1459 */;
 import size from "module_2" /* 2 */;
 
 let set;
 
 let obj2;
 let tmp2;
-let closure_2 = { taken: null, error: "IconComponent", rateLimited: null };
+let closure_2 = { taken: null, error: "JSON", rateLimited: null };
 let obj = { validations: tmp2, currentUsernameInvalid: false, retryAfterTime: null, suggestions: obj2 };
 tmp2 = new LRUCacheDefault({ max: 100, maxAge: 60000 });
-obj2 = { migration: { suggestion: { username: "fileBytes" }, fetched: false, usernameSuggestionLoading: false }, registration: { suggestion: { username: "fileBytes" }, source: "format", fetched: null } };
+obj2 = { migration: { suggestion: { username: "isArray" }, fetched: false, usernameSuggestionLoading: false }, registration: { suggestion: { username: "isArray" }, source: "formatToPlainString", fetched: null } };
 const Store = get_initializedDefault.Store;
 class UniqueUsernamesStore extends Store {
   isRateLimited() {
@@ -97,8 +97,8 @@ const obj3 = {
     }
   },
   UNIQUE_USERNAME_SUGGESTIONS_RESET: function handleUniqueUsernameSuggestionsReset() {
-    obj.suggestions.migration = { suggestion: { username: "fileBytes" }, fetched: false, usernameSuggestionLoading: false };
-    obj.suggestions.registration = { suggestion: { username: "fileBytes" }, source: "format", fetched: null };
+    obj.suggestions.migration = { suggestion: { username: "isArray" }, fetched: false, usernameSuggestionLoading: false };
+    obj.suggestions.registration = { suggestion: { username: "isArray" }, source: "formatToPlainString", fetched: null };
   },
   UNIQUE_USERNAME_SUGGESTIONS_SUCCESS: function handleUniqueUsernameSuggestionsSuccess(suggestion) {
     suggestion = suggestion.suggestion;

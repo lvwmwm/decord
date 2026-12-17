@@ -1,14 +1,14 @@
-// Module ID: 17808
-// Function ID: 17809
+// Module ID: 17844
+// Function ID: 17845
 // Name: ProfileUpdatesNotificationUtils
-// Dependencies: [5255, 1071, 5138, 1259, 2]
+// Dependencies: [5260, 1071, 5143, 1259, 2]
 // Exports: onProfileUpdatesNotificationSettingsChanged
 
-// Module 17808 (ProfileUpdatesNotificationUtils)
+// Module 17844 (ProfileUpdatesNotificationUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import UserSettings from "UserSettings" /* 5138 */;
-import NotificationConstants from "NotificationConstants" /* 5255 */;
+import UserSettings from "UserSettings" /* 5143 */;
+import NotificationConstants from "NotificationConstants" /* 5260 */;
 import size from "module_2" /* 2 */;
 
 const constants = NotificationConstants.NotificationSettingsUpdateType;

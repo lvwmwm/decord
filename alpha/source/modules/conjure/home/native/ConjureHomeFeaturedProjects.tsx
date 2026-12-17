@@ -1,22 +1,22 @@
-// Module ID: 19658
-// Function ID: 19659
+// Module ID: 19689
+// Function ID: 19690
 // Name: ConjureHomeFeaturedProjects
-// Dependencies: [19, 17, 21, 575, 8181, 5310, 19626, 6995, 17180, 19630, 5831, 6929, 1114, 4451, 12, 2]
+// Dependencies: [19, 17, 21, 575, 8189, 5315, 19657, 7010, 17216, 19661, 5846, 6944, 1114, 4454, 12, 2]
 
-// Module 19658 (ConjureHomeFeaturedProjects)
+// Module 19689 (ConjureHomeFeaturedProjects)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import Card_Card from "Card/Card" /* 6929 */;
-import _modDef6995 from "module_6995" /* 6995 */;
-import inlineStyles2 from "inlineStyles" /* 8181 */;
-import LocalSvgDefault from "LocalSvg" /* 17180 */;
-import conjureHomeCategoryIconsDefault from "conjureHomeCategoryIcons" /* 19626 */;
-import conjureHomeInspirationArt from "conjureHomeInspirationArt" /* 19630 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import Card_Card from "Card/Card" /* 6944 */;
+import _modDef7010 from "module_7010" /* 7010 */;
+import inlineStyles2 from "inlineStyles" /* 8189 */;
+import LocalSvgDefault from "LocalSvg" /* 17216 */;
+import conjureHomeCategoryIconsDefault from "conjureHomeCategoryIcons" /* 19657 */;
+import conjureHomeInspirationArt from "conjureHomeInspirationArt" /* 19661 */;
 import react from "react" /* 19 */;
 import Fragment_mod from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size_mod from "module_2" /* 2 */;
 
 const conjureHomeInspirationArtDefault = conjureHomeInspirationArt;
@@ -34,7 +34,7 @@ let size3;
 let tmp2;
 let tmp8;
 const intl2 = tmp8(1114);
-const _modDef4451 = tmp2(4451);
+const _modDef4454 = tmp2(4454);
 const View = react_native.View;
 let Fragment = Fragment_mod;
 const jsx = Fragment.jsx;
@@ -70,7 +70,7 @@ let closure_9 = react.memo(function FeaturedProject(inspiration) {
   const onCopyPrompt = inspiration.onCopyPrompt;
   const tmp = closure_8();
   conjureHomeCategoryIconsDefault[inspiration.category];
-  _modDef6995;
+  _modDef7010;
   LocalSvgDefault;
   const items = [<tmp7 asset={conjureHomeInspirationArt.CONJURE_HOME_INSPIRATION_BACKDROP} width="100%" height="100%" preserveAspectRatio="xMidYMid slice" style={tmp.backdrop} />, ];
   LocalSvgDefault;
@@ -98,7 +98,7 @@ let closure_9 = react.memo(function FeaturedProject(inspiration) {
           return onCopyPrompt(inspiration.fullPrompt);
         },
       accessibilityLabel: "" + inspiration.name + ", " + inspiration.shortPrompt,
-      accessibilityHint: intl.string(_modDef4451["6CQjTy"]),
+      accessibilityHint: intl.string(_modDef4454["6CQjTy"]),
       children: tmp10
     };
     const _HermesInternal = HermesInternal;

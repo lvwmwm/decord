@@ -1,8 +1,8 @@
-// Module ID: 20984
-// Function ID: 20985
+// Module ID: 21028
+// Function ID: 21029
 // Dependencies: [2]
 
-// Module 20984
+// Module 21028
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/illustrations/img_bans_empty_light-2x.png.js");

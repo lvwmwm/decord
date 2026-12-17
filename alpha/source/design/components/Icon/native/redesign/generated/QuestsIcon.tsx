@@ -1,14 +1,14 @@
-// Module ID: 14743
-// Function ID: 14744
+// Module ID: 14782
+// Function ID: 14783
 // Name: QuestsIcon
-// Dependencies: [19, 21, 575, 6026, 14744, 2]
+// Dependencies: [19, 21, 575, 6041, 14783, 2]
 // Exports: QuestsIcon
 
-// Module 14743 (QuestsIcon)
+// Module 14782 (QuestsIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6026 */;
-import AssetRegistry from "AssetRegistry" /* 14744 */;
+import BaseIconImage2 from "BaseIconImage" /* 6041 */;
+import AssetRegistry from "AssetRegistry" /* 14783 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

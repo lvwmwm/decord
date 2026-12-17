@@ -1,18 +1,18 @@
-// Module ID: 8717
-// Function ID: 8718
+// Module ID: 8727
+// Function ID: 8728
 // Name: FriendRequestAcceptedSystemMessage
-// Dependencies: [5162, 1390, 8547, 8549, 5310, 575, 1114, 8523, 8718, 8551, 2]
+// Dependencies: [5167, 1391, 8557, 8559, 5315, 575, 1114, 8533, 8728, 8561, 2]
 // Exports: createFriendRequestAcceptedSystemMessage
 
-// Module 8717 (FriendRequestAcceptedSystemMessage)
+// Module 8727 (FriendRequestAcceptedSystemMessage)
 import nativeDefault from "native" /* 575 */;
-import createStyles from "createStyles" /* 5310 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8523 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8547 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8549 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8718 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import UserStore from "UserStore" /* 1390 */;
+import createStyles from "createStyles" /* 5315 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8533 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8557 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8559 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8728 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/FriendRequestAcceptedSystemMessage.tsx");
@@ -66,7 +66,7 @@ export function createFriendRequestAcceptedSystemMessage(message) {
             }
             const obj8 = { content: formatToPartsResult, iconUrl: tmp18Result2.getAssetUriForEmbed(AssetRegistryDefault), textColor: tmp6 };
             tmp18Result2 = renderer_EmbedUtils;
-            const merged2 = Object.assign(tmp21(8551)(message));
+            const merged2 = Object.assign(tmp21(8561)(message));
             return obj8;
           }
           const intl = tmp18(1114).intl;

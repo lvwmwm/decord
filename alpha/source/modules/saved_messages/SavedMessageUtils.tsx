@@ -1,18 +1,18 @@
-// Module ID: 11701
-// Function ID: 11702
+// Module ID: 11711
+// Function ID: 11712
 // Name: SavedMessageUtils
-// Dependencies: [5, 19, 5165, 502, 5162, 1071, 1114, 2176, 504, 8089, 7804, 5481, 2]
+// Dependencies: [5, 19, 5170, 502, 5167, 1071, 1114, 2177, 504, 8105, 7819, 5487, 2]
 // Exports: savedMessageJumpToMessage, useDueInString, useSavedMessageChannel
 
-// Module 11701 (SavedMessageUtils)
+// Module 11711 (SavedMessageUtils)
 import intl2 from "intl" /* 1114 */;
-import _modDef2176 from "module_2176" /* 2176 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8089 */;
+import _modDef2177 from "module_2177" /* 2177 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8105 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ChannelRecord from "ChannelRecord" /* 5165 */;
+import ChannelRecord from "ChannelRecord" /* 5170 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -38,7 +38,7 @@ let obj = function _savedMessageJumpToMessage() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c5;
@@ -85,11 +85,11 @@ let obj = function _savedMessageJumpToMessage() {
             if (null == guildId.recipients) {
               c5 = 0;
               c7 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             } else if (guildId.recipients.length > 1) {
               c5 = 0;
               c7 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             } else {
               const recipients = guildId.recipients;
               const obj2 = closure_131_1(closure_131_2[9]);
@@ -113,9 +113,10 @@ let obj = function _savedMessageJumpToMessage() {
         }
         guildId = closure_1 == null;
         let guildId1;
+        const safeTransitionToForDirectNavigation = closure_131_0(closure_131_2[10]).safeTransitionToForDirectNavigation;
         const CHANNEL = closure_131_10.CHANNEL;
         const obj5 = closure_1;
-        const tmp16 = closure_131_1(closure_131_2[10]);
+        const tmp16 = closure_131_0(closure_131_2[10]);
         if (!guildId) {
           guildId1 = obj5.getGuildId();
         }
@@ -123,9 +124,9 @@ let obj = function _savedMessageJumpToMessage() {
         const obj6 = closure_131_0(closure_131_2[11]);
         guildId = !obj6.isGuildsOnTopOfTabs();
         const obj11 = { openChannel: true, navigationReplace: !guildId };
-        guildId = tmp16(CHANNELResult, obj11);
+        guildId = safeTransitionToForDirectNavigation(CHANNELResult, obj11);
         c7 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       } catch (tmp29) {
         let closure_4 = tmp29;
         if (0 === c5) {
@@ -179,8 +180,8 @@ export function useDueInString(arg0) {
     const intl = tmp(1114).intl;
     formatToPlainString = intl.formatToPlainString;
     obj2 = { duration: durationResult.humanize() };
-    const duration = _modDef2176.duration;
-    _modDef2176;
+    const duration = _modDef2177.duration;
+    _modDef2177;
     const time = dueAt.getTime();
     durationResult = duration(time - now.getTime(), "millisecond");
     return obj;

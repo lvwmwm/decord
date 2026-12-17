@@ -1,19 +1,19 @@
-// Module ID: 5135
-// Function ID: 5136
+// Module ID: 5140
+// Function ID: 5141
 // Name: DateUtils
-// Dependencies: [2197, 3, 5136, 5138, 1198, 16109, 1114, 572, 2176, 16111, 2]
+// Dependencies: [2198, 3, 5141, 5143, 1198, 16148, 1114, 572, 2177, 16150, 2]
 // Exports: accessibilityLabelCalendarFormat, calendarFormat, calendarFormatCompact, dateStringToMoment, diffAsUnits, differenceInDays, formatDateForDatetimeLocal, getDaysRemainingInMonth, getESTDate, getMonthlyProgressPercentage, isSameDay, isSameHourMoment, isWithinInterval, unitsAsStrings, uses12HourClock
 
-// Module 5135 (DateUtils)
+// Module 5140 (DateUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import intl4 from "intl" /* 1114 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
-import _modDef2176 from "module_2176" /* 2176 */;
-import react_nativeDefault from "react-native" /* 5136 */;
-import UserSettings from "UserSettings" /* 5138 */;
-import SystemDateFormatter from "SystemDateFormatter" /* 16109 */;
-import makeDateFormatterDefault from "makeDateFormatter" /* 16111 */;
-import LocaleStore from "LocaleStore" /* 2197 */;
+import _modDef2177 from "module_2177" /* 2177 */;
+import react_nativeDefault from "react-native" /* 5141 */;
+import UserSettings from "UserSettings" /* 5143 */;
+import SystemDateFormatter from "SystemDateFormatter" /* 16148 */;
+import makeDateFormatterDefault from "makeDateFormatter" /* 16150 */;
+import LocaleStore from "LocaleStore" /* 2198 */;
 import Dispatcher_mod from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 
@@ -96,9 +96,9 @@ function differenceInCalendarDays(date, date2) {
 }
 function dateFormat(date, LL, setting) {
   let obj2 = date;
-  const obj = _modDef2176;
+  const obj = _modDef2177;
   if (!obj.isMoment(date)) {
-    obj2 = tmp(2176)(date);
+    obj2 = tmp(2177)(date);
   }
   const localeResult = obj2.locale();
   if (setting == null) {
@@ -113,7 +113,7 @@ function dateFormat(date, LL, setting) {
     tmp7 = tmp9;
   }
   let toDateResult = date;
-  const tmpResult = _modDef2176;
+  const tmpResult = _modDef2177;
   if (tmpResult.isMoment(date)) {
     toDateResult = date.toDate();
   }
@@ -162,7 +162,7 @@ export function isWithinInterval(timestamp, timestamp2, arg2) {
 export function uses12HourClock() {
   const obj = SystemDateFormatter;
   if (obj.supportsSystemDateFormatter()) {
-    const TimestampHourCycle = tmp(5138).TimestampHourCycle;
+    const TimestampHourCycle = tmp(5143).TimestampHourCycle;
     const setting = TimestampHourCycle.getSetting();
     let tmp5 = setting === tmp(1198).TimestampHourCycle.H12;
     if (!tmp5) {
@@ -182,7 +182,7 @@ export function uses12HourClock() {
     }
     return tmp5;
   } else {
-    const obj2 = _modDef2176;
+    const obj2 = _modDef2177;
     const localeDataResult = obj2.localeData();
     const longDateFormatResult = localeDataResult.longDateFormat("LT");
     return longDateFormatResult.includes("h");
@@ -194,11 +194,11 @@ export function calendarFormat(timestamp, arg1, setting) {
   if (arg1 === undefined) {
     flag = false;
   }
-  const obj = _modDef2176;
+  const obj = _modDef2177;
   const localeDataResult = obj.localeData();
-  const obj2 = _modDef2176();
+  const obj2 = _modDef2177();
   let toDateResult = timestamp;
-  const obj3 = _modDef2176;
+  const obj3 = _modDef2177;
   const tmp4 = differenceInCalendarDays;
   if (obj3.isMoment(timestamp)) {
     toDateResult = timestamp.toDate();
@@ -225,19 +225,19 @@ export function calendarFormat(timestamp, arg1, setting) {
     const calendar = localeDataResult.calendar;
     let tmp9 = timestamp;
     const tmp8 = dateFormat;
-    const tmpResult = _modDef2176;
+    const tmpResult = _modDef2177;
     if (!tmpResult.isMoment(timestamp)) {
-      tmp9 = tmp(2176)(timestamp);
+      tmp9 = tmp(2177)(timestamp);
     }
     return tmp8(timestamp, calendar(str2, tmp9, obj2), setting);
   }
 }
 export function calendarFormatCompact(timestamp, arg1) {
-  const obj = _modDef2176;
+  const obj = _modDef2177;
   const localeDataResult = obj.localeData();
-  const obj2 = _modDef2176();
+  const obj2 = _modDef2177();
   let toDateResult = timestamp;
-  const obj3 = _modDef2176;
+  const obj3 = _modDef2177;
   const tmp4 = differenceInCalendarDays;
   if (obj3.isMoment(timestamp)) {
     toDateResult = timestamp.toDate();
@@ -250,9 +250,9 @@ export function calendarFormatCompact(timestamp, arg1) {
     if (-1 === tmp4Result) {
       const calendar = localeDataResult.calendar;
       let tmp8 = timestamp;
-      const tmpResult = _modDef2176;
+      const tmpResult = _modDef2177;
       if (!tmpResult.isMoment(timestamp)) {
-        tmp8 = tmp(2176)(timestamp);
+        tmp8 = tmp(2177)(timestamp);
       }
       str2 = calendar("lastDay", tmp8, obj2);
     } else {
@@ -273,11 +273,11 @@ export function dateStringToMoment(arg0) {
     const error = new Error("Date string exceeds maximum length");
     throw error;
   } else {
-    return _modDef2176(arg0);
+    return _modDef2177(arg0);
   }
 }
 export function accessibilityLabelCalendarFormat(timestamp) {
-  const obj = _modDef2176;
+  const obj = _modDef2177;
   const localeDataResult = obj.localeData();
   const date = new Date();
   const tmp5 = differenceInCalendarDays(timestamp, date);
@@ -301,8 +301,8 @@ export function accessibilityLabelCalendarFormat(timestamp) {
   let str5 = "LLL";
   if ("sameElse" !== str) {
     const calendar = localeDataResult.calendar;
-    const tmp7 = _modDef2176(timestamp);
-    str5 = calendar(str, tmp7, tmp(2176)(date));
+    const tmp7 = _modDef2177(timestamp);
+    str5 = calendar(str, tmp7, tmp(2177)(date));
   }
   return tmp6(timestamp, str5);
 }
@@ -396,7 +396,7 @@ export function formatDateForDatetimeLocal(arg0) {
       const error = new Error("Date string exceeds maximum length");
       throw error;
     } else {
-      const obj = _modDef2176(arg0);
+      const obj = _modDef2177(arg0);
       str = obj.format("YYYY-MM-DDTHH:mm");
     }
   }

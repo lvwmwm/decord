@@ -1,14 +1,14 @@
-// Module ID: 15014
-// Function ID: 15015
+// Module ID: 15055
+// Function ID: 15056
 // Name: CustomActivityLinkUtils
-// Dependencies: [5, 15015, 1071, 15017, 1288, 572, 13199, 5429, 2]
+// Dependencies: [5, 15056, 1071, 15058, 1288, 572, 13265, 5434, 2]
 // Exports: getCustomActivityLinkParams, getCustomActivityLinkSession, getOrFetchCustomActivityLink
 
-// Module 15014 (CustomActivityLinkUtils)
+// Module 15055 (CustomActivityLinkUtils)
 import Constants from "Constants" /* 1071 */;
-import utils_FunctionUtils from "utils/FunctionUtils" /* 5429 */;
+import utils_FunctionUtils from "utils/FunctionUtils" /* 5434 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import CustomActivityLinksStore from "CustomActivityLinksStore" /* 15015 */;
+import CustomActivityLinksStore from "CustomActivityLinksStore" /* 15056 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 
@@ -34,7 +34,7 @@ let obj = function _fetchCustomActivityLink() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -145,7 +145,7 @@ obj = function _getCustomActivityLinkParams() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -182,7 +182,7 @@ obj = function _getCustomActivityLinkParams() {
           } else if (1 === tmp3) {
             c6 = 0;
             c7 = 3;
-            return { value: { customId: "fileBytes" }, done: true };
+            return { value: { customId: "isArray" }, done: true };
           } else if (arg0 === 1) {
             c7 = 3;
             throw value;
@@ -193,7 +193,7 @@ obj = function _getCustomActivityLinkParams() {
           } else {
             custom_id = value;
             if (null == custom_id) {
-              obj = { customId: "fileBytes" };
+              obj = { customId: "isArray" };
             } else {
               obj = { customId: custom_id.custom_id };
             }
@@ -242,7 +242,7 @@ function loadCustomActivityLink(id, linkId) {
           } else {
             dependencyMap = closure_11;
             const signal = abortController.signal;
-            const tmp16Result = tmp16(13199);
+            const tmp16Result = tmp16(13265);
             const result1 = tmp16Result.queueMessageLinkFetch(signal(function*(arg0, value) {
               let closure_1;
               if (c3 === 2) {
@@ -255,7 +255,7 @@ function loadCustomActivityLink(id, linkId) {
                   const obj2 = { value, done: true };
                   return obj2;
                 } else {
-                  return { value: "IconComponent", done: "IconComponent" };
+                  return { value: "JSON", done: null };
                 }
               } else {
                 try {
@@ -300,7 +300,7 @@ function loadCustomActivityLink(id, linkId) {
                       }
                     }
                     c3 = 3;
-                    return { value: "IconComponent", done: "IconComponent" };
+                    return { value: "JSON", done: null };
                   }
                 } catch (tmp21) {
                   c3 = 3;

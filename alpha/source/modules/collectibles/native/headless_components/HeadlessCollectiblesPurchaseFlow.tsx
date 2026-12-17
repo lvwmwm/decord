@@ -1,25 +1,25 @@
-// Module ID: 14972
-// Function ID: 14973
+// Module ID: 15013
+// Function ID: 15014
 // Name: HeadlessCollectiblesPurchaseFlow
-// Dependencies: [19, 1071, 1082, 21, 8811, 8947, 14035, 1382, 2194, 10652, 10642, 5740, 8808, 14973, 2]
+// Dependencies: [19, 1071, 1082, 21, 8821, 8957, 14072, 1382, 2195, 10662, 10652, 5755, 8818, 15014, 2]
 // Exports: default
 
-// Module 14972 (HeadlessCollectiblesPurchaseFlow)
+// Module 15013 (HeadlessCollectiblesPurchaseFlow)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import BillingPlatformUtils from "BillingPlatformUtils" /* 2194 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
-import openProductDetailsActionSheet from "openProductDetailsActionSheet" /* 8808 */;
-import ACOMExperiments from "ACOMExperiments" /* 8811 */;
-import useProductPurchaseState from "useProductPurchaseState" /* 8947 */;
-import useCollectiblesExternalGatewayFacetDefault from "useCollectiblesExternalGatewayFacet" /* 14035 */;
+import BillingPlatformUtils from "BillingPlatformUtils" /* 2195 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
+import openProductDetailsActionSheet from "openProductDetailsActionSheet" /* 8818 */;
+import ACOMExperiments from "ACOMExperiments" /* 8821 */;
+import useProductPurchaseState from "useProductPurchaseState" /* 8957 */;
+import useCollectiblesExternalGatewayFacetDefault from "useCollectiblesExternalGatewayFacet" /* 14072 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let tmp3;
-const NativeCheckoutStoreProviderDefault = tmp3(10642);
+const NativeCheckoutStoreProviderDefault = tmp3(10652);
 const application_id = Constants.COLLECTIBLES_APPLICATION_ID;
 const PaymentGateways = Constants2.PaymentGateways;
 const jsx = Fragment.jsx;
@@ -61,7 +61,7 @@ export default function HeadlessCollectiblesPurchaseFlow(arg0) {
     }
     tmp7 = tmp8;
   }
-  const NativePaymentContextProvider = tmp(10652).NativePaymentContextProvider;
+  const NativePaymentContextProvider = tmp(10662).NativePaymentContextProvider;
   const items = [product.skuId];
   const obj5 = { is_gift: false, location_stack: analyticsLocations, payment_type: "sku", sku_id: product.skuId, application_id };
   NativeCheckoutStoreProviderDefault;

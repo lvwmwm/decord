@@ -1,19 +1,19 @@
-// Module ID: 9243
-// Function ID: 9244
+// Module ID: 9253
+// Function ID: 9254
 // Name: EditGuildEventModalNavbar
-// Dependencies: [32, 19, 17, 21, 5310, 9238, 1258, 7695, 5831, 1114, 7991, 7992, 2]
+// Dependencies: [32, 19, 17, 21, 5315, 9248, 1258, 7710, 5846, 1114, 8007, 8008, 2]
 // Exports: default
 
-// Module 9243 (EditGuildEventModalNavbar)
+// Module 9253 (EditGuildEventModalNavbar)
 import react_native from "react-native" /* 17 */;
 import intl3 from "intl" /* 1114 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7992 */;
-import EditGuildEventUtils from "EditGuildEventUtils" /* 9238 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8008 */;
+import EditGuildEventUtils from "EditGuildEventUtils" /* 9248 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -49,15 +49,15 @@ export default function EditGuildEventModalNavbar(screen) {
   const obj = { top: true, style: tmp.header, children: items1 };
   const obj2 = { style: tmp.buttonContainer };
   _slicedToArray(items, 2);
-  const SafeAreaPaddingView = tmp2(7695).SafeAreaPaddingView;
+  const SafeAreaPaddingView = tmp2(7710).SafeAreaPaddingView;
   items1 = [hasOwnProperty(View, obj2), , ];
   const obj3 = { style: tmp.headerTitle, variant: "body-sm/medium", color: "text-default", children: intl.format(intl3.t["42HaFY"], { step: tmp6, total: tmp7 }) };
-  const Text = tmp2(5831).Text;
+  const Text = tmp2(5846).Text;
   intl = tmp2(1114).intl;
   items1[1] = hasOwnProperty(Text, obj3);
   const obj4 = { style: tmp.buttonContainer, children: hasOwnProperty(HeaderActionButton, obj5) };
   obj5 = { accessibilityLabel: intl2.string(intl3.t.cpT0Cq), onPress: onClose, source: AssetRegistryDefault, style: tmp.rightButton };
-  HeaderActionButton = tmp2(7991).HeaderActionButton;
+  HeaderActionButton = tmp2(8007).HeaderActionButton;
   intl2 = tmp2(1114).intl;
   items1[2] = hasOwnProperty(View, obj4);
   return metroRequire(SafeAreaPaddingView, obj);

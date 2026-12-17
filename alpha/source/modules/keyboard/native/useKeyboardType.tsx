@@ -1,12 +1,12 @@
-// Module ID: 5898
-// Function ID: 5899
+// Module ID: 5914
+// Function ID: 5915
 // Name: useKeyboardType
-// Dependencies: [19, 1504, 1505, 1660, 1633, 2]
+// Dependencies: [19, 1505, 1506, 1661, 1634, 2]
 // Exports: default, getKeyboardContextForType, getKeyboardType, getKeyboardTypePrevious, useKeyboardContextForType, useKeyboardTypePrevious, useKeyboardTypeSharedValue, useKeyboardWillOpenSharedValue
 
-// Module 5898 (useKeyboardType)
-import AppEntryKeyContext from "AppEntryKeyContext" /* 1504 */;
-import KeyboardUIStore from "KeyboardUIStore" /* 1505 */;
+// Module 5914 (useKeyboardType)
+import AppEntryKeyContext from "AppEntryKeyContext" /* 1505 */;
+import KeyboardUIStore from "KeyboardUIStore" /* 1506 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -59,15 +59,15 @@ export function useKeyboardTypeSharedValue() {
   let appEntryKey;
   let sharedValue;
   let tmp = appEntryKey;
-  let obj = appEntryKey(1504);
+  let obj = appEntryKey(1505);
   appEntryKey = obj.useAppEntryKey();
   let DEFAULT_APP_ENTRY_KEY = appEntryKey;
-  const useSharedValue = appEntryKey(1660).useSharedValue;
-  appEntryKey(1660);
+  const useSharedValue = appEntryKey(1661).useSharedValue;
+  appEntryKey(1661);
   if (appEntryKey === undefined) {
-    DEFAULT_APP_ENTRY_KEY = tmp(1504).DEFAULT_APP_ENTRY_KEY;
+    DEFAULT_APP_ENTRY_KEY = tmp(1505).DEFAULT_APP_ENTRY_KEY;
   }
-  const obj2 = sharedValue(1505);
+  const obj2 = sharedValue(1506);
   sharedValue = useSharedValue(obj2.getState().byAppEntry[DEFAULT_APP_ENTRY_KEY].keyboardType);
   const items = [appEntryKey, sharedValue];
   const effect = react.useEffect(() => {
@@ -89,16 +89,16 @@ export function useKeyboardWillOpenSharedValue() {
   let appEntryKey;
   let sharedValue;
   let tmp = appEntryKey;
-  let obj = appEntryKey(1504);
+  let obj = appEntryKey(1505);
   appEntryKey = obj.useAppEntryKey();
-  const useSharedValue = appEntryKey(1660).useSharedValue;
+  const useSharedValue = appEntryKey(1661).useSharedValue;
   let DEFAULT_APP_ENTRY_KEY = appEntryKey;
-  const tmp4 = appEntryKey(1660);
-  const SYSTEM = appEntryKey(1633).KeyboardTypes.SYSTEM;
+  const tmp4 = appEntryKey(1661);
+  const SYSTEM = appEntryKey(1634).KeyboardTypes.SYSTEM;
   if (appEntryKey === undefined) {
-    DEFAULT_APP_ENTRY_KEY = tmp(1504).DEFAULT_APP_ENTRY_KEY;
+    DEFAULT_APP_ENTRY_KEY = tmp(1505).DEFAULT_APP_ENTRY_KEY;
   }
-  const obj2 = sharedValue(1505);
+  const obj2 = sharedValue(1506);
   sharedValue = useSharedValue(true === obj2.getState().byAppEntry[DEFAULT_APP_ENTRY_KEY].keyboardContexts[SYSTEM].keyboardWillOpen);
   const items = [appEntryKey, sharedValue];
   const effect = react.useEffect(() => {

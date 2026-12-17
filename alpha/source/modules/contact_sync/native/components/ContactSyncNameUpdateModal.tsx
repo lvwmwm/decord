@@ -1,22 +1,22 @@
-// Module ID: 17011
-// Function ID: 17012
+// Module ID: 17047
+// Function ID: 17048
 // Name: ContactSyncNameUpdateModal
-// Dependencies: [5, 32, 19, 17, 13798, 21, 5878, 5310, 575, 7013, 13800, 13804, 6022, 1114, 13818, 6955, 7439, 2]
+// Dependencies: [5, 32, 19, 17, 13864, 21, 5894, 5315, 575, 7028, 13866, 13870, 6037, 1114, 13884, 6970, 7454, 2]
 // Exports: default
 
-// Module 17011 (ContactSyncNameUpdateModal)
+// Module 17047 (ContactSyncNameUpdateModal)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
-import NavigatorConstants from "NavigatorConstants" /* 7013 */;
-import Navigator from "Navigator" /* 7439 */;
-import ContactSyncConstants from "ContactSyncConstants" /* 13798 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5894 */;
+import NavigatorConstants from "NavigatorConstants" /* 7028 */;
+import Navigator from "Navigator" /* 7454 */;
+import ContactSyncConstants from "ContactSyncConstants" /* 13864 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5310 */;
-import NavigatorHeader_mod from "NavigatorHeader" /* 6955 */;
+import createStyles from "createStyles" /* 5315 */;
+import NavigatorHeader_mod from "NavigatorHeader" /* 6970 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -49,7 +49,7 @@ function ContactSyncNameInputScreen() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -95,7 +95,7 @@ function ContactSyncNameInputScreen() {
               c3 = 0;
             }
             c4 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp25) {
           if (0 === c3) {

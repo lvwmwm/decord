@@ -1,17 +1,17 @@
-// Module ID: 14763
-// Function ID: 14764
+// Module ID: 14802
+// Function ID: 14803
 // Name: GuildTagCreateGuildListBottomSheet
-// Dependencies: [19, 5691, 21, 504, 6927, 1114, 6778, 5740, 13594, 8520, 7779, 7722, 7018, 2]
+// Dependencies: [19, 5691, 21, 504, 6942, 1114, 6793, 5755, 13660, 8530, 7794, 7737, 7033, 2]
 // Exports: default
 
-// Module 14763 (GuildTagCreateGuildListBottomSheet)
+// Module 14802 (GuildTagCreateGuildListBottomSheet)
 import intl3 from "intl" /* 1114 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
-import TableRowGroup2 from "TableRowGroup" /* 7018 */;
-import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7722 */;
-import ActionSheet2 from "ActionSheet" /* 7779 */;
-import Powerups from "Powerups" /* 8520 */;
-import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13594 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
+import TableRowGroup2 from "TableRowGroup" /* 7033 */;
+import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7737 */;
+import ActionSheet2 from "ActionSheet" /* 7794 */;
+import Powerups from "Powerups" /* 8530 */;
+import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13660 */;
 import react from "react" /* 19 */;
 import GuildMemberCountStore from "GuildMemberCountStore" /* 5691 */;
 import Fragment from "Fragment" /* 21 */;
@@ -43,14 +43,14 @@ function GuildRow(guild) {
     }
   };
   formatToPlainStringResult = null;
-  const TableRow = guild(6927).TableRow;
+  const TableRow = guild(6942).TableRow;
   if (null != stateFromStores) {
     const intl = tmp(1114).intl;
     const obj3 = { count: stateFromStores };
     formatToPlainStringResult = intl.formatToPlainString(tmp(1114).t.zRl6XR, obj3);
   }
-  obj4 = { guild, size: guild(6778).GuildIconSizes.SMALL_32 };
-  tmp6 = analyticsLocation(6778);
+  obj4 = { guild, size: guild(6793).GuildIconSizes.SMALL_32 };
+  tmp6 = analyticsLocation(6793);
   return closure_4(TableRow, obj2);
 }
 ({ jsx: closure_4, jsxs: hasOwnProperty } = Fragment);

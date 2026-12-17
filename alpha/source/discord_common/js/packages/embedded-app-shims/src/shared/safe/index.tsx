@@ -1,11 +1,11 @@
-// Module ID: 20516
-// Function ID: 20517
+// Module ID: 20545
+// Function ID: 20546
 // Name: Safe
-// Dependencies: [20517, 2]
+// Dependencies: [20546, 2]
 
-// Module 20516 (Safe)
+// Module 20545 (Safe)
 import "passThrough";
-import passThrough_mod from "passThrough" /* 20517 */;
+import passThrough_mod from "passThrough" /* 20546 */;
 import size from "module_2" /* 2 */;
 
 let passThrough;

@@ -1,11 +1,11 @@
-// Module ID: 20122
-// Function ID: 20123
+// Module ID: 20152
+// Function ID: 20153
 // Name: bloonsTDBattlesUpsellExperiment
-// Dependencies: [1454, 20123, 2]
+// Dependencies: [1455, 20153, 2]
 
-// Module 20122 (bloonsTDBattlesUpsellExperiment)
-import accountLinkUpsellExperimentConfig from "accountLinkUpsellExperimentConfig" /* 20123 */;
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 20152 (bloonsTDBattlesUpsellExperiment)
+import accountLinkUpsellExperimentConfig from "accountLinkUpsellExperimentConfig" /* 20153 */;
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 const obj = { 0: { enabled: true, orbQuantity: 100 }, 1: { enabled: true, orbQuantity: 200 } };

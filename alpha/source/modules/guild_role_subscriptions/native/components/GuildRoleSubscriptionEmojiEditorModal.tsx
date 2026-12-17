@@ -1,21 +1,21 @@
-// Module ID: 21137
-// Function ID: 21138
+// Module ID: 21181
+// Function ID: 21182
 // Name: GuildRoleSubscriptionEmojiEditorModal
-// Dependencies: [5, 32, 19, 17, 5265, 21, 5310, 575, 21129, 504, 6027, 1417, 21135, 1114, 5738, 5863, 6926, 21125, 5831, 2]
+// Dependencies: [5, 32, 19, 17, 5270, 21, 5315, 575, 21173, 504, 6042, 1418, 21179, 1114, 5753, 5878, 6941, 21169, 5846, 2]
 // Exports: default
 
-// Module 21137 (GuildRoleSubscriptionEmojiEditorModal)
+// Module 21181 (GuildRoleSubscriptionEmojiEditorModal)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5738 */;
-import AlertDefault from "Alert" /* 5863 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5753 */;
+import AlertDefault from "Alert" /* 5878 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import SubscriptionRoleStore from "SubscriptionRoleStore" /* 5265 */;
+import SubscriptionRoleStore from "SubscriptionRoleStore" /* 5270 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let c1, c4, roles, set;
@@ -71,7 +71,7 @@ export default function GuildRoleSubscriptionEmojiEditorModal(guildId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -109,7 +109,7 @@ export default function GuildRoleSubscriptionEmojiEditorModal(guildId) {
               c3 = 0;
             }
             c4 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp11) {
           let closure_2 = tmp11;

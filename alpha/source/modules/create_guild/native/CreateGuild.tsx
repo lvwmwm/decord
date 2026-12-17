@@ -1,18 +1,18 @@
-// Module ID: 13453
-// Function ID: 13454
+// Module ID: 13519
+// Function ID: 13520
 // Name: CreateGuild
-// Dependencies: [19, 17, 1390, 1071, 21, 5310, 575, 5814, 5824, 5830, 5831, 1114, 12467, 7040, 7782, 5845, 7392, 2]
+// Dependencies: [19, 17, 1391, 1071, 21, 5315, 575, 5829, 5839, 5845, 5846, 1114, 12478, 7055, 7797, 5860, 7407, 2]
 // Exports: default
 
-// Module 13453 (CreateGuild)
+// Module 13519 (CreateGuild)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import react_native2 from "react-native" /* 5824 */;
+import react_native2 from "react-native" /* 5839 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1390 */;
+import UserStore from "UserStore" /* 1391 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -60,7 +60,7 @@ export default function CreateGuild(arg0) {
     isStaffResult = currentUser.isStaff();
   }
   const tmp3 = !isStaffResult;
-  let obj2 = isScreenReaderEnabled(5814);
+  let obj2 = isScreenReaderEnabled(5829);
   isScreenReaderEnabled = obj2.useIsScreenReaderEnabled();
   ref = react.useRef(null);
   const items = [isScreenReaderEnabled];
@@ -73,9 +73,9 @@ export default function CreateGuild(arg0) {
     }
   }, items);
   let obj = { style: tmp.flex, contentInset: { top: 0 }, automaticallyAdjustContentInsets: false, keyboardShouldPersistTaps: "handled", alwaysBounceVertical: false, contentContainerStyle: tmp.contentContainer, children: tmp11(Stack, { children: items1 }) };
-  Stack = isScreenReaderEnabled(5830).Stack;
+  Stack = isScreenReaderEnabled(5845).Stack;
   const obj3 = { ref, style: tmp.header, accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: customTitle };
-  const Text = isScreenReaderEnabled(5831).Text;
+  const Text = isScreenReaderEnabled(5846).Text;
   const tmp10 = ScrollView;
   tmp11 = closure_8;
   if (customTitle == null) {
@@ -84,16 +84,16 @@ export default function CreateGuild(arg0) {
   }
   items1 = [closure_7(Text, obj3), , , , , , , ];
   const obj4 = { style: tmp.description, variant: "body-sm/medium", color: "text-default", children: customDescription };
-  const Text2 = tmp4(5831).Text;
+  const Text2 = tmp4(5846).Text;
   if (customDescription == null) {
     const intl2 = tmp4(1114).intl;
     customDescription = intl2.string(tmp4(1114).t["/k/L/j"]);
   }
   items1[1] = closure_7(Text2, obj4);
   const obj5 = { iconBackgroundColor: tmp.contentContainer.backgroundColor, style: tmp.iconUploader, onPress: onIconPress, icon: guild.icon };
-  items1[2] = closure_7(ref(12467), obj5);
+  items1[2] = closure_7(ref(12478), obj5);
   const obj6 = { clearable: true, label: intl3.string(isScreenReaderEnabled(1114).t.dBih7e), errorMessage: firstFieldErrorMessage, value: guild.name, onChange: onNameChange, autoFocus, autoCorrect: false, returnKeyType: "done" };
-  const TextInput = tmp4(7040).TextInput;
+  const TextInput = tmp4(7055).TextInput;
   intl3 = tmp4(1114).intl;
   firstFieldErrorMessage = undefined;
   const tmp12 = ref;
@@ -107,18 +107,18 @@ export default function CreateGuild(arg0) {
   items1[3] = closure_7(TextInput, obj6);
   if (tmp9Result) {
     const obj7 = { onValueChange: onStaffOnlyChange, value: guild.staffOnly, start: true, end: true, label: "Staff Only", subLabel: intl4.string(isScreenReaderEnabled(1114).t.edQ5va) };
-    const TableSwitchRow = tmp4(7782).TableSwitchRow;
+    const TableSwitchRow = tmp4(7797).TableSwitchRow;
     intl4 = tmp4(1114).intl;
     tmp9Result = tmp9(TableSwitchRow, obj7);
   }
   items1[4] = tmp9Result;
   const obj8 = { style: tmp.hint, variant: "body-xs/medium", color: "text-muted", children: intl5.format(isScreenReaderEnabled(1114).t["2bprXx"], obj9) };
-  const Text3 = tmp4(5831).Text;
+  const Text3 = tmp4(5846).Text;
   intl5 = tmp4(1114).intl;
   obj9 = { guidelinesURL: MarketingURLs.GUIDELINES };
   items1[5] = closure_7(Text3, obj8);
   const obj10 = { disabled: "" === guild.name, size: "md", grow: true, text: customButtonLabel, onPress: onCreate, loading: submitting };
-  const Button = tmp4(5845).Button;
+  const Button = tmp4(5860).Button;
   if (customButtonLabel == null) {
     const intl6 = tmp4(1114).intl;
     customButtonLabel = intl6.string(tmp4(1114).t["O0p/lS"]);
@@ -143,7 +143,7 @@ export default function CreateGuild(arg0) {
       tmp9Result2 = null;
       if ("" !== message1) {
         let message2;
-        const tmp12Result = tmp12(7392);
+        const tmp12Result = tmp12(7407);
         if (error != null) {
           message2 = error.message;
         }

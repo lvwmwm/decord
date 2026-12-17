@@ -1,15 +1,15 @@
-// Module ID: 9474
-// Function ID: 9475
+// Module ID: 9484
+// Function ID: 9485
 // Name: ExperimentalWebBadgeIcon
-// Dependencies: [19, 17, 21, 575, 6026, 9475, 9476, 2]
+// Dependencies: [19, 17, 21, 575, 6041, 9485, 9486, 2]
 // Exports: ExperimentalWebBadgeIcon
 
-// Module 9474 (ExperimentalWebBadgeIcon)
+// Module 9484 (ExperimentalWebBadgeIcon)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage3 from "BaseIconImage" /* 6026 */;
-import AssetRegistry from "AssetRegistry" /* 9475 */;
-import AssetRegistry2 from "AssetRegistry" /* 9476 */;
+import BaseIconImage3 from "BaseIconImage" /* 6041 */;
+import AssetRegistry from "AssetRegistry" /* 9485 */;
+import AssetRegistry2 from "AssetRegistry" /* 9486 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

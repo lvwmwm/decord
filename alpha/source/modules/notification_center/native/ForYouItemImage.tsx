@@ -1,21 +1,21 @@
-// Module ID: 19014
-// Function ID: 19015
+// Module ID: 19052
+// Function ID: 19053
 // Name: ForYouItemImage
-// Dependencies: [19, 17, 5180, 5174, 1390, 19015, 21, 5310, 575, 9175, 10857, 19016, 19017, 19018, 19019, 6027, 19020, 1189, 19021, 19022, 7737, 504, 6936, 5882, 8968, 19023, 5831, 2]
+// Dependencies: [19, 17, 5185, 5179, 1391, 19053, 21, 5315, 575, 9185, 10868, 19054, 19055, 19056, 19057, 6042, 19058, 1189, 19059, 19060, 7752, 504, 6951, 5898, 8978, 19061, 5846, 2]
 
-// Module 19014 (ForYouItemImage)
+// Module 19052 (ForYouItemImage)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import GuildRecord from "GuildRecord" /* 5180 */;
-import Pressables from "Pressables" /* 6936 */;
-import profile_customization_ProfileCustomizationUtils from "profile_customization/ProfileCustomizationUtils" /* 8968 */;
+import GuildRecord from "GuildRecord" /* 5185 */;
+import Pressables from "Pressables" /* 6951 */;
+import profile_customization_ProfileCustomizationUtils from "profile_customization/ProfileCustomizationUtils" /* 8978 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5174 */;
-import UserStore from "UserStore" /* 1390 */;
-import Constants from "Constants" /* 19015 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import GuildStore from "GuildStore" /* 5179 */;
+import UserStore from "UserStore" /* 1391 */;
+import Constants from "Constants" /* 19053 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size_mod from "module_2" /* 2 */;
 
 let FRIEND_BACKGROUND;

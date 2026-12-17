@@ -1,13 +1,13 @@
-// Module ID: 10783
-// Function ID: 10784
+// Module ID: 10793
+// Function ID: 10794
 // Name: getNavigationModalPresentation
-// Dependencies: [1382, 7396, 5267, 9059, 1501, 2]
+// Dependencies: [1382, 7411, 5272, 9069, 1502, 2]
 // Exports: default
 
-// Module 10783 (getNavigationModalPresentation)
-import DeviceUtils from "DeviceUtils" /* 5267 */;
-import useIsWindowLarge from "useIsWindowLarge" /* 7396 */;
-import DeviceOrientation from "DeviceOrientation" /* 9059 */;
+// Module 10793 (getNavigationModalPresentation)
+import DeviceUtils from "DeviceUtils" /* 5272 */;
+import useIsWindowLarge from "useIsWindowLarge" /* 7411 */;
+import DeviceOrientation from "DeviceOrientation" /* 9069 */;
 import PlatformUtils_mod from "PlatformUtils" /* 1382 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -65,7 +65,7 @@ export default function getNavigationModalPresentation() {
       let str5 = "portrait";
       str4 = "portrait";
       if (null == orientationLock) {
-        const tmp5Result = tmp5(1501);
+        const tmp5Result = tmp5(1502);
         size = tmp5Result.getWindowDimensions({ ignoreKeyboard: true });
         if (size.width > size.height) {
           str5 = "landscape";

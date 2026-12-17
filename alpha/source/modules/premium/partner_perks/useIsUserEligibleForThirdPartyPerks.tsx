@@ -1,15 +1,15 @@
-// Module ID: 10444
-// Function ID: 10445
+// Module ID: 10454
+// Function ID: 10455
 // Name: useIsUserEligibleForThirdPartyPerks
-// Dependencies: [1390, 2186, 504, 2115, 10445, 2]
+// Dependencies: [1391, 2187, 504, 2116, 10455, 2]
 // Exports: useIsUserEligibleForThirdPartyPerks
 
-// Module 10444 (useIsUserEligibleForThirdPartyPerks)
+// Module 10454 (useIsUserEligibleForThirdPartyPerks)
 import get_initialized from "get initialized" /* 504 */;
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2115 */;
-import ThirdPartyPerkUtils from "ThirdPartyPerkUtils" /* 10445 */;
-import UserStore from "UserStore" /* 1390 */;
-import SubscriptionStore from "SubscriptionStore" /* 2186 */;
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2116 */;
+import ThirdPartyPerkUtils from "ThirdPartyPerkUtils" /* 10455 */;
+import UserStore from "UserStore" /* 1391 */;
+import SubscriptionStore from "SubscriptionStore" /* 2187 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/premium/partner_perks/useIsUserEligibleForThirdPartyPerks.tsx");

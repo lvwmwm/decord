@@ -1,32 +1,39 @@
 // Module ID: 7187
 // Function ID: 7188
-// Dependencies: [7138]
-// Exports: createLastUpdateEventMap
+// Dependencies: [19, 7186, 7155]
+// Exports: useGestureRelationsUpdater
 
 // Module 7187
-import reanimatedWrapper from "reanimatedWrapper" /* 7138 */;
+import traverseAndConfigureRelations from "traverseAndConfigureRelations" /* 7186 */;
+import react from "react" /* 19 */;
 
-let map;
+let c2;
+let c3;
+({ useEffect: c2, useMemo: c3 } = react);
 
-
-export function createLastUpdateEventMap() {
-  const Worklets = reanimatedWrapper.Worklets;
-  let createShareable1;
-  if (Worklets != null) {
-    createShareable1 = Worklets.createShareable;
-  }
-  if (undefined !== createShareable1) {
-    if (undefined !== reanimatedWrapper.Worklets.UIRuntimeId) {
-      if (undefined !== reanimatedWrapper.Reanimated) {
-        const Worklets2 = tmp(7138).Worklets;
-        const createShareable = Worklets2.createShareable;
-        const _Map = Map;
-        const self = this;
-        const self2 = this;
-        const UIRuntimeId = tmp(7138).Worklets.UIRuntimeId;
-        map = new Map();
-        return createShareable(UIRuntimeId, map);
-      }
+export function useGestureRelationsUpdater(gesture) {
+  let closure_0 = gesture;
+  const items = [gesture];
+  const tmp = closure_3(() => {
+    let configureRelationsResult = null;
+    if (gesture) {
+      const obj = traverseAndConfigureRelations;
+      configureRelationsResult = obj.configureRelations(tmp);
     }
-  }
+    return configureRelationsResult;
+  }, items);
+  let closure_1 = tmp;
+  const items1 = [tmp];
+  closure_2(() => {
+    if (closure_1) {
+      const _requestAnimationFrame = requestAnimationFrame;
+      let closure_0 = requestAnimationFrame(() => {
+        const item = closure_1_1.forEach((item, index) => {
+          const NativeProxy = closure_1_0(closure_1_1[2]).NativeProxy;
+          NativeProxy.configureRelations(index, item);
+        });
+      });
+      return () => cancelAnimationFrame(closure_0);
+    }
+  }, items1);
 }

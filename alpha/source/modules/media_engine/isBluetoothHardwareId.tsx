@@ -1,10 +1,10 @@
-// Module ID: 5716
-// Function ID: 5717
+// Module ID: 5731
+// Function ID: 5732
 // Name: isBluetoothHardwareId
 // Dependencies: [2]
 // Exports: default
 
-// Module 5716 (isBluetoothHardwareId)
+// Module 5731 (isBluetoothHardwareId)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/media_engine/isBluetoothHardwareId.tsx");

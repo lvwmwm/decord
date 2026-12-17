@@ -1,11 +1,11 @@
-// Module ID: 7065
-// Function ID: 7066
+// Module ID: 7080
+// Function ID: 7081
 // Name: useBottomSheetKeyboardHandling
-// Dependencies: [19, 7066, 2]
+// Dependencies: [19, 7081, 2]
 // Exports: default
 
-// Module 7065 (useBottomSheetKeyboardHandling)
-import BottomSheetModal from "BottomSheetModal" /* 7066 */;
+// Module 7080 (useBottomSheetKeyboardHandling)
+import BottomSheetModal from "BottomSheetModal" /* 7081 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

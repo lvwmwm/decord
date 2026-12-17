@@ -1,26 +1,26 @@
-// Module ID: 14193
-// Function ID: 14194
+// Module ID: 14227
+// Function ID: 14228
 // Name: useGiftCardMobileConsumptionHalfsheet
-// Dependencies: [32, 19, 14194, 2183, 5159, 1082, 14195, 504, 5146, 9799, 6062, 572, 14196, 2126, 5740, 2]
+// Dependencies: [32, 19, 14228, 2184, 5164, 1082, 14229, 504, 5151, 9809, 6077, 572, 14230, 2127, 5755, 2]
 // Exports: useGiftCardMobileConsumptionHalfsheet
 
-// Module 14193 (useGiftCardMobileConsumptionHalfsheet)
+// Module 14227 (useGiftCardMobileConsumptionHalfsheet)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1082 */;
-import dismissible_content from "dismissible_content" /* 5146 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5159 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
-import actions_BillingActionCreators from "actions/BillingActionCreators" /* 6062 */;
+import dismissible_content from "dismissible_content" /* 5151 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5164 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
+import actions_BillingActionCreators from "actions/BillingActionCreators" /* 6077 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import WalletBalanceStore from "WalletBalanceStore" /* 14194 */;
-import PaymentSourceStore from "PaymentSourceStore" /* 2183 */;
+import WalletBalanceStore from "WalletBalanceStore" /* 14228 */;
+import PaymentSourceStore from "PaymentSourceStore" /* 2184 */;
 import size from "module_2" /* 2 */;
 
 let Idle, dependencyMap;
 
 let tmp;
-const asyncRequire = tmp(2126);
+const asyncRequire = tmp(2127);
 let react = react_mod;
 const ContentDismissActionType = DismissibleContentConstants.ContentDismissActionType;
 const PaymentSourceTypes = Constants.PaymentSourceTypes;
@@ -39,7 +39,7 @@ export function useGiftCardMobileConsumptionHalfsheet() {
   let ref;
   let tmp = enabled;
   let tmp2 = dependencyMap;
-  obj = enabled(14195);
+  obj = enabled(14229);
   enabled = obj.useGiftCardsExperimentConfig({ location: "useGiftCardMobileConsumptionHalfsheet" }).enabled;
   let obj2 = enabled(504);
   let items = [markAsDismissed];
@@ -105,7 +105,7 @@ export function useGiftCardMobileConsumptionHalfsheet() {
     }
     return items1;
   }, items6);
-  const tmpResult = tmp(9799);
+  const tmpResult = tmp(9809);
   let tmp10 = first(tmpResult.useSelectedDismissibleContent(memo, { bypassAutoDismiss: true }), 2);
   first = tmp10[0];
   react = tmp12;
@@ -148,7 +148,7 @@ export function useGiftCardMobileConsumptionHalfsheet() {
         let c0 = false;
         obj = DispatcherDefault;
         const subscription = obj.subscribe("SHOW_ACTION_SHEET", handleShow);
-        const promise = asyncRequire(14196, tmp2.paths);
+        const promise = asyncRequire(14230, tmp2.paths);
         promise.catch(() => {
           const tmp = c0 || Idle !== closure_2_10.Opening;
           if (!tmp) {

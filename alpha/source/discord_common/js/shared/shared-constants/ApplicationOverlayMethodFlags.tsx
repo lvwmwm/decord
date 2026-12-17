@@ -1,9 +1,9 @@
-// Module ID: 2157
-// Function ID: 2158
+// Module ID: 2158
+// Function ID: 2159
 // Name: ApplicationOverlayMethodFlags
 // Dependencies: [2]
 
-// Module 2157 (ApplicationOverlayMethodFlags)
+// Module 2158 (ApplicationOverlayMethodFlags)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ApplicationOverlayMethodFlags.tsx");

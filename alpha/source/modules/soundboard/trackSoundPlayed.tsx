@@ -1,20 +1,20 @@
-// Module ID: 14572
-// Function ID: 14573
+// Module ID: 14607
+// Function ID: 14608
 // Name: trackSoundPlayed
-// Dependencies: [2146, 5162, 5515, 5214, 6815, 1071, 1392, 14573, 6817, 1259, 2]
+// Dependencies: [2147, 5167, 5521, 5219, 6830, 1071, 1393, 14608, 6832, 1259, 2]
 // Exports: default
 
-// Module 14572 (trackSoundPlayed)
+// Module 14607 (trackSoundPlayed)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import SoundboardConstants from "SoundboardConstants" /* 6815 */;
-import SoundboardTypes from "SoundboardTypes" /* 6817 */;
-import isKnownNitroPremiumSoundDefault from "isKnownNitroPremiumSound" /* 14573 */;
-import RunningGameStore from "RunningGameStore" /* 2146 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5515 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
-import PremiumConstants from "PremiumConstants" /* 1392 */;
+import SoundboardConstants from "SoundboardConstants" /* 6830 */;
+import SoundboardTypes from "SoundboardTypes" /* 6832 */;
+import isKnownNitroPremiumSoundDefault from "isKnownNitroPremiumSound" /* 14608 */;
+import RunningGameStore from "RunningGameStore" /* 2147 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5521 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
+import PremiumConstants from "PremiumConstants" /* 1393 */;
 import size from "module_2" /* 2 */;
 
 let c10;

@@ -1,177 +1,113 @@
 // Module ID: 7286
 // Function ID: 7287
-// Dependencies: [19, 21, 1660, 7070, 7284, 7067, 7077, 7260, 5903]
-// Exports: default
+// Dependencies: [19, 21, 7086, 7109, 7093, 1661]
 
 // Module 7286
-import GESTURE_SOURCE from "GESTURE_SOURCE" /* 7067 */;
-import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7109 */;
+import react_mod from "react" /* 19 */;
 
-let c2;
+let nativeGestureRef;
+
 let c3;
-let closure_4;
-let hasOwnProperty;
-let metroRequire;
+let memo;
 let react = react_mod;
-({ useCallback: c2, useMemo: c3, useRef: closure_4 } = react);
+({ useMemo: c3, memo } = react);
 react = react_mod;
-({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);
-
-export default function _default(children) {
-  let BottomSheetModalInternalProvider;
-  let items2;
+const jsx = Fragment.jsx;
+const memoResult = memo((nativeGestureRef) => {
+  let Provider;
+  let View;
+  let children;
   let obj4;
-  let sharedValue;
-  let sharedValue1;
-  let closure_3;
-  let mountSheet;
-  children = children.children;
-  let obj = sharedValue(sharedValue1[2]);
-  sharedValue = obj.useSharedValue(sharedValue(sharedValue1[3]).INITIAL_CONTAINER_HEIGHT);
-  const obj2 = sharedValue(sharedValue1[2]);
-  sharedValue1 = obj2.useSharedValue(sharedValue(sharedValue1[3]).INITIAL_CONTAINER_OFFSET);
-  let tmp3 = closure_3(() => {
-    const obj = sharedValue(sharedValue1[4]);
-    return "bottom-sheet-portal-" + obj.id();
-  }, []);
-  const hostName = tmp3;
-  closure_3 = mountSheet([]);
-  let tmp4 = hostName((key, current, arg2) => {
-    let closure_0 = key;
-    const current1 = closure_3.current;
-    const substr = current1.slice();
-    const findIndexResult = substr.findIndex((key) => key.key === closure_0);
-    const tmp = closure_3;
-    if (-1 === findIndexResult) {
-      const tmp5 = substr[substr.length - 1] && !substr[substr.length - 1].willUnmount;
-      if (tmp5) {
-        const tmp7 = require;
-        if (arg2 === GESTURE_SOURCE.MODAL_STACK_BEHAVIOR.replace) {
-          if (substr[substr.length - 1].ref != null) {
-            const current2 = ref2.current;
-            if (current2 != null) {
-              current2.dismiss();
-            }
-          }
-        } else if (arg2 === tmp7(7067).MODAL_STACK_BEHAVIOR.switch) {
-          if (substr[substr.length - 1].ref != null) {
-            current = ref.current;
-            if (current != null) {
-              current.minimize();
-            }
-          }
-        }
-      }
-      if (-1 !== findIndexResult) {
-        substr.splice(findIndexResult, 1);
-        if (current != null) {
-          const current3 = current.current;
-          if (current3 != null) {
-            current3.restore();
-          }
-        }
-      }
-      const obj = { key, ref: current, willUnmount: false };
-      substr.push(obj);
-      tmp.current = substr;
+  let obj5;
+  let style;
+  nativeGestureRef = nativeGestureRef.nativeGestureRef;
+  const refreshControlGestureRef = nativeGestureRef.refreshControlGestureRef;
+  ({ style, children } = nativeGestureRef);
+  const merged = Object.assign(nativeGestureRef, Object.assign({ nativeGestureRef: 0, refreshControlGestureRef: 0, style: 0, children: 0 }));
+  let enableContentPanningGesture;
+  const obj = nativeGestureRef(enableContentPanningGesture[2]);
+  const bottomSheetInternal = obj.useBottomSheetInternal();
+  enableContentPanningGesture = bottomSheetInternal.enableContentPanningGesture;
+  const simultaneousHandlers = bottomSheetInternal.simultaneousHandlers;
+  const waitFor = bottomSheetInternal.waitFor;
+  const activeOffsetX = bottomSheetInternal.activeOffsetX;
+  const activeOffsetY = bottomSheetInternal.activeOffsetY;
+  const failOffsetX = bottomSheetInternal.failOffsetX;
+  const failOffsetY = bottomSheetInternal.failOffsetY;
+  const obj2 = nativeGestureRef(enableContentPanningGesture[2]);
+  const contentPanGestureHandler = obj2.useBottomSheetGestureHandlers().contentPanGestureHandler;
+  let items = [simultaneousHandlers, nativeGestureRef, refreshControlGestureRef];
+  const tmp3 = simultaneousHandlers(() => {
+    const items = [];
+    if (nativeGestureRef) {
+      items.push(tmp2);
     }
-  }, []);
-  mountSheet = tmp4;
-  let tmp5 = hostName((arg0) => {
-    let closure_0 = arg0;
-    const current1 = closure_3.current;
-    const substr = current1.slice();
-    const findIndexResult = substr.findIndex((key) => key.key === closure_0);
-    let tmp3 = findIndexResult === substr.length - 1;
-    substr.splice(findIndexResult, 1);
-    closure_3.current = substr;
-    if (tmp3) {
-      tmp3 = closure_3.current.length > 0;
+    if (refreshControlGestureRef) {
+      items.push(tmp4);
     }
-    if (tmp3) {
-      tmp3 = tmp5;
-    }
-    if (tmp3) {
-      tmp3 = !tmp5.willUnmount;
-    }
-    if (tmp3) {
-      const ref = closure_3.current[closure_3.current.length - 1].ref;
-      if (ref != null) {
-        const current = ref.current;
-        if (current != null) {
-          current.restore();
-        }
+    if (simultaneousHandlers) {
+      const _Array = Array;
+      const push = items.push;
+      if (Array.isArray(simultaneousHandlers)) {
+        const items1 = [];
+        HermesBuiltin.arraySpread(items1, simultaneousHandlers, 0);
+        HermesBuiltin.apply(push, items1, items);
+      } else {
+        push(simultaneousHandlers);
       }
     }
-  }, []);
-  const unmountSheet = tmp5;
-  const tmp6 = hostName((arg0) => {
-    let closure_0 = arg0;
-    const current1 = closure_3.current;
-    const substr = current1.slice();
-    const findIndexResult = substr.findIndex((key) => key.key === closure_0);
-    const diff = substr.length - 1;
-    const tmp = closure_3;
-    if (-1 !== findIndexResult) {
-      substr[findIndexResult].willUnmount = true;
+    return items;
+  }, items);
+  let closure_10 = tmp3;
+  let items1 = [activeOffsetX, activeOffsetY, enableContentPanningGesture, failOffsetX, failOffsetY, tmp3, waitFor, , , , ];
+  ({ handleOnChange: arr2[7], handleOnEnd: arr2[8], handleOnFinalize: arr2[9], handleOnStart: arr2[10] } = contentPanGestureHandler);
+  const tmp4 = simultaneousHandlers(() => {
+    const Gesture = LegacyBaseButton.Gesture;
+    const PanResult = Gesture.Pan();
+    const enabledResult = PanResult.enabled(enableContentPanningGesture);
+    const result = enabledResult.shouldCancelWhenOutside(false);
+    const runOnJSResult = result.runOnJS(false);
+    const onStartResult = runOnJSResult.onStart(contentPanGestureHandler.handleOnStart);
+    const onChangeResult = onStartResult.onChange(contentPanGestureHandler.handleOnChange);
+    const onEndResult = onChangeResult.onEnd(contentPanGestureHandler.handleOnEnd);
+    const onFinalizeResult = onEndResult.onFinalize(contentPanGestureHandler.handleOnFinalize);
+    let result1 = onFinalizeResult;
+    if (waitFor) {
+      result1 = onFinalizeResult.requireExternalGestureToFail(tmp);
     }
-    const tmp4 = findIndexResult === diff && substr.length > 1;
-    if (tmp4) {
-      if (substr[substr.length - 2].ref != null) {
-        const current = ref.current;
-        if (current != null) {
-          current.restore();
-        }
-      }
+    let result2 = result1;
+    if (closure_10) {
+      result2 = result1.simultaneousWithExternalGesture(tmp2);
     }
-    tmp.current = substr;
-  }, []);
-  const willUnmountSheet = tmp6;
-  let tmp7 = hostName((arg0) => {
-    let found;
-    let closure_0 = arg0;
-    const current1 = closure_3.current;
-    if (arg0) {
-      found = current1.find((key) => key.key === closure_0);
-    } else {
-      found = current1[tmp.current.length - 1];
+    let activeOffsetXResult = result2;
+    if (activeOffsetX) {
+      activeOffsetXResult = result2.activeOffsetX(tmp3);
     }
-    let flag = found;
-    if (flag) {
-      flag = true;
-      if (found.ref != null) {
-        const current = ref.current;
-        flag = true;
-        if (current != null) {
-          current.dismiss();
-          flag = true;
-        }
-      }
+    let activeOffsetYResult = activeOffsetXResult;
+    if (activeOffsetY) {
+      activeOffsetYResult = activeOffsetXResult.activeOffsetY(tmp4);
     }
-    return flag;
-  }, []);
-  const dismiss = tmp7;
-  const tmp8 = hostName(() => {
-    let current = closure_3.current;
-    const mapped = current.map((ref) => {
-      if (ref.ref != null) {
-        const current = ref.current;
-        if (current != null) {
-          current.dismiss();
-        }
-      }
-    });
-  }, []);
-  const dismissAll = tmp8;
-  const items = [tmp7, tmp8];
-  const items1 = [tmp3, sharedValue, sharedValue1, tmp4, tmp5, tmp6];
-  const tmp9 = closure_3(() => ({ dismiss, dismissAll }), items);
-  const obj3 = { value: tmp9, children: willUnmountSheet(BottomSheetModalInternalProvider, obj4) };
-  const tmp10 = closure_3(() => ({ hostName, containerHeight: sharedValue, containerOffset: sharedValue1, mountSheet, unmountSheet, willUnmountSheet }), items1);
-  const BottomSheetModalProvider = sharedValue(sharedValue1[6]).BottomSheetModalProvider;
-  obj4 = { value: tmp10, children: items2 };
-  BottomSheetModalInternalProvider = sharedValue(sharedValue1[6]).BottomSheetModalInternalProvider;
-  items2 = [unmountSheet(sharedValue(sharedValue1[7]).BottomSheetHostingContainer, { containerOffset: sharedValue1, containerHeight: sharedValue }), unmountSheet(sharedValue(sharedValue1[8]).PortalProvider, { rootHostName: tmp3, children })];
-  return unmountSheet(BottomSheetModalProvider, obj3);
-};
+    let failOffsetXResult = activeOffsetYResult;
+    if (failOffsetX) {
+      failOffsetXResult = activeOffsetYResult.failOffsetX(tmp5);
+    }
+    let failOffsetYResult = failOffsetXResult;
+    if (failOffsetY) {
+      failOffsetYResult = failOffsetXResult.failOffsetY(tmp6);
+    }
+    return failOffsetYResult;
+  }, items1);
+  const obj3 = { gesture: tmp4, children: waitFor(Provider, obj4) };
+  const GestureDetector = nativeGestureRef(enableContentPanningGesture[3]).GestureDetector;
+  obj4 = { value: tmp4, children: waitFor(View, obj5) };
+  Provider = nativeGestureRef(enableContentPanningGesture[4]).BottomSheetDraggableContext.Provider;
+  obj5 = { style, children };
+  View = refreshControlGestureRef(enableContentPanningGesture[5]).View;
+  const merged1 = Object.assign(merged);
+  return waitFor(GestureDetector, obj3);
+});
+memoResult.displayName = "BottomSheetDraggableView";
+
+export default memoResult;

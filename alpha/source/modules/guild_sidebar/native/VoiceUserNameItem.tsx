@@ -1,20 +1,20 @@
-// Module ID: 18531
-// Function ID: 18532
+// Module ID: 18570
+// Function ID: 18571
 // Name: VoiceUserNameItem
-// Dependencies: [32, 19, 17, 21, 5310, 6617, 9450, 5831, 5365, 1114, 18532, 2]
+// Dependencies: [32, 19, 17, 21, 5315, 6632, 9460, 5846, 5370, 1114, 18571, 2]
 // Exports: default
 
-// Module 18531 (VoiceUserNameItem)
+// Module 18570 (VoiceUserNameItem)
 import react_native from "react-native" /* 17 */;
 import intl2 from "intl" /* 1114 */;
-import UserUtilsDefault from "UserUtils" /* 5365 */;
-import useDisplayNameStylesDefault from "useDisplayNameStyles" /* 6617 */;
-import useDisplayNameStylesFont from "useDisplayNameStylesFont" /* 9450 */;
-import VoiceGuildTagDefault from "VoiceGuildTag" /* 18532 */;
+import UserUtilsDefault from "UserUtils" /* 5370 */;
+import useDisplayNameStylesDefault from "useDisplayNameStyles" /* 6632 */;
+import useDisplayNameStylesFont from "useDisplayNameStylesFont" /* 9460 */;
+import VoiceGuildTagDefault from "VoiceGuildTag" /* 18571 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -83,7 +83,7 @@ export default function VoiceUserNameItem(arg0) {
   items[1] = measuringTag;
   const obj4 = { variant, color, lineClamp: 1, onLayout: callback1, style: tmp20, children: items1 };
   tmp20 = null != displayNameStylesFont;
-  const Text = tmp5(5831).Text;
+  const Text = tmp5(5846).Text;
   if (tmp20) {
     tmp20 = { fontFamily: displayNameStylesFont };
     const obj5 = { fontFamily: displayNameStylesFont };
@@ -99,7 +99,7 @@ export default function VoiceUserNameItem(arg0) {
   items1 = [nick, ];
   if (isGuest) {
     const obj6 = { variant: "body-sm/normal", lineClamp: 1, color: "status-positive", children: items2 };
-    const Text2 = tmp5(5831).Text;
+    const Text2 = tmp5(5846).Text;
     const intl = tmp5(1114).intl;
     items2 = ["\u00A0", intl.string(intl2.t["pFO/Ph"])];
     isGuest = tmp18(Text2, obj6);

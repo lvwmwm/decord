@@ -1,12 +1,12 @@
-// Module ID: 10585
-// Function ID: 10586
+// Module ID: 10595
+// Function ID: 10596
 // Name: GiftingBadgeIcon
-// Dependencies: [19, 21, 6027, 2]
+// Dependencies: [19, 21, 6042, 2]
 // Exports: default
 
-// Module 10585 (GiftingBadgeIcon)
+// Module 10595 (GiftingBadgeIcon)
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 6027 */;
+import FastImageDefault from "FastImage" /* 6042 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 

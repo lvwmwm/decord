@@ -1,38 +1,38 @@
-// Module ID: 12740
-// Function ID: 12741
+// Module ID: 12806
+// Function ID: 12807
 // Name: FamilyCenterModalRequest
-// Dependencies: [5, 19, 17, 1390, 8420, 21, 5310, 575, 1507, 563, 8422, 12741, 12742, 8120, 8122, 1189, 1417, 1114, 2889, 5831, 6027, 12743, 12744, 12497, 6162, 5845, 5878, 12752, 12746, 38, 12100, 7992, 6772, 5971, 2124, 3705, 8112, 5967, 12756, 5957, 6955, 12294, 2]
+// Dependencies: [5, 19, 17, 1391, 8430, 21, 5315, 575, 1508, 563, 8432, 12807, 12808, 8128, 8130, 1189, 1418, 1114, 2892, 5846, 6042, 12809, 12810, 12508, 6177, 5860, 5894, 12818, 12812, 38, 12111, 8008, 6787, 5987, 2125, 3708, 8120, 5983, 12822, 5973, 6970, 12305, 2]
 // Exports: default
 
-// Module 12740 (FamilyCenterModalRequest)
+// Module 12806 (FamilyCenterModalRequest)
 import react_native from "react-native" /* 17 */;
 import _modDef38 from "module_38" /* 38 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import intl8 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
-import useNavigation from "useNavigation" /* 1507 */;
-import Server from "Server" /* 2124 */;
-import _modDef2889 from "module_2889" /* 2889 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import components_Button_Button from "components/Button/Button" /* 5845 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
-import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6772 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7992 */;
-import ModalScreen2 from "ModalScreen" /* 8120 */;
-import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8422 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 12100 */;
-import ModalFooter2 from "ModalFooter" /* 12497 */;
-import FamilyCenterModalRequestRouting from "FamilyCenterModalRequestRouting" /* 12741 */;
-import useIsParentExperienceDefault from "useIsParentExperience" /* 12746 */;
-import EnvelopeSpotIllustration from "EnvelopeSpotIllustration" /* 12752 */;
+import useNavigation from "useNavigation" /* 1508 */;
+import Server from "Server" /* 2125 */;
+import _modDef2892 from "module_2892" /* 2892 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import components_Button_Button from "components/Button/Button" /* 5860 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5894 */;
+import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6787 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8008 */;
+import ModalScreen2 from "ModalScreen" /* 8128 */;
+import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8432 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 12111 */;
+import ModalFooter2 from "ModalFooter" /* 12508 */;
+import FamilyCenterModalRequestRouting from "FamilyCenterModalRequestRouting" /* 12807 */;
+import useIsParentExperienceDefault from "useIsParentExperience" /* 12812 */;
+import EnvelopeSpotIllustration from "EnvelopeSpotIllustration" /* 12818 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1390 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8420 */;
+import UserStore from "UserStore" /* 1391 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8430 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
-import NavigatorHeader_mod from "NavigatorHeader" /* 6955 */;
+import createStyles_mod from "createStyles" /* 5315 */;
+import NavigatorHeader_mod from "NavigatorHeader" /* 6970 */;
 import size_mod from "module_2" /* 2 */;
 
 let c2, c3, dependencyMap, navigation;
@@ -62,7 +62,7 @@ let size;
 let size1;
 let size2;
 let unpackModuleId;
-const f105291 = () => {
+const f105575 = () => {
   currentUser = currentUser.getCurrentUser();
   let prop;
   if (currentUser != null) {
@@ -272,22 +272,22 @@ class FamilyCenterModalRequestSuccess {
       const arr2 = ModalActionCreatorsDefault;
       let arr = arr2.pop();
     }
-    const ModalScreen = tmp2(8120).ModalScreen;
+    const ModalScreen = tmp2(8128).ModalScreen;
     const obj2 = { style: tmp.content, children: authStore2(View, obj3) };
     obj3 = { style: tmp.textWrapper, children: items1 };
     const obj4 = { style: tmp.illustration, children: unpackModuleId(EnvelopeSpotIllustration.EnvelopeSpotIllustration, { scale: 0.7 }) };
-    const ModalContent = tmp2(8122).ModalContent;
+    const ModalContent = tmp2(8130).ModalContent;
     items1 = [unpackModuleId(View, obj4), , ];
-    const obj5 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", style: tmp.header, children: intl.string(_modDef2889.EpwfZl) };
-    const Text = tmp2(5831).Text;
+    const obj5 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", style: tmp.header, children: intl.string(_modDef2892.EpwfZl) };
+    const Text = tmp2(5846).Text;
     intl = tmp2(1114).intl;
     items1[1] = unpackModuleId(Text, obj5);
     const obj6 = { variant: "body-sm/medium", color: "text-muted", style: tmp.description, children: format(dVtWId, { email }) };
-    const Text2 = tmp2(5831).Text;
+    const Text2 = tmp2(5846).Text;
     const intl2 = tmp2(1114).intl;
     format = intl2.format;
     email = undefined;
-    dVtWId = _modDef2889.dVtWId;
+    dVtWId = _modDef2892.dVtWId;
     if (stateFromStores != null) {
       email = stateFromStores.email;
     }
@@ -296,9 +296,9 @@ class FamilyCenterModalRequestSuccess {
     items1[2] = unpackModuleId(Text2, obj6);
     items2 = [unpackModuleId(ModalContent, obj8), ];
     const obj9 = { children: unpackModuleId(Button, obj10) };
-    const ModalFooter = tmp2(12497).ModalFooter;
+    const ModalFooter = tmp2(12508).ModalFooter;
     obj10 = { size: "lg", text: intl3.string(intl8.t.cpT0Cq), onPress: callback };
-    Button = tmp2(5845).Button;
+    Button = tmp2(5860).Button;
     intl3 = tmp2(1114).intl;
     items2[1] = unpackModuleId(ModalFooter, obj9);
     return authStore2(ModalScreen, obj7);
@@ -335,13 +335,13 @@ class FamilyCenterModalRequestError {
     const CHECK = constants2.CHECK;
     const headerResult = metroImportAll[failureCode].header(obj4);
     const descriptionResult = metroImportAll[failureCode].description(obj4);
-    const ModalScreen = tmp2(8120).ModalScreen;
+    const ModalScreen = tmp2(8128).ModalScreen;
     const obj5 = { style: items1, children: unpackModuleId(View, obj6) };
     items1 = [tmp.ring, boxShadowStyle];
     const items2 = [tmp.iconContainer, ];
     obj6 = { style: items2, children: tmp14Result };
     items2[1] = icon === CHECK ? tmp.positive : tmp.negative;
-    const ModalContent = tmp2(8122).ModalContent;
+    const ModalContent = tmp2(8130).ModalContent;
     const tmp12 = constants2;
     if (icon === tmp12.CHECK) {
       const obj7 = { source: AssetRegistryDefault2, color: "#FFF" };
@@ -361,9 +361,9 @@ class FamilyCenterModalRequestError {
     items3[2] = unpackModuleId(Text_Text.Text, obj12);
     items4 = [authStore2(ModalContent, obj10), ];
     const obj13 = { children: unpackModuleId(Button, obj14) };
-    const ModalFooter = tmp2(12497).ModalFooter;
+    const ModalFooter = tmp2(12508).ModalFooter;
     obj14 = { text: intl.string(intl8.t.cpT0Cq), onPress: callback };
-    Button = tmp2(5845).Button;
+    Button = tmp2(5860).Button;
     intl = tmp2(1114).intl;
     items4[1] = unpackModuleId(ModalFooter, obj13);
     return authStore2(ModalScreen, obj9);
@@ -395,7 +395,7 @@ function FamilyCenterPrereqLoading(arg0) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -439,7 +439,7 @@ function FamilyCenterPrereqLoading(arg0) {
                 const replaced1 = c2.replace(tmp.section, tmp.params);
               }
               c3 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp28) {
             c3 = 3;
@@ -500,12 +500,12 @@ function FamilyCenterConfirmAgeScreen(teenIdentity) {
   teenIdentity = teenIdentity.teenIdentity;
   const tmp = closure_24();
   navigation = undefined;
-  let obj = navigation(1507);
+  let obj = navigation(1508);
   navigation = obj.useNavigation();
   let obj2 = navigation(563);
   const items = [UserStore];
-  const stateFromStores = obj2.useStateFromStores(items, f105291);
-  const tmp7 = stateFromStores(5971)(stateFromStores);
+  const stateFromStores = obj2.useStateFromStores(items, f105575);
+  const tmp7 = stateFromStores(5987)(stateFromStores);
   dependencyMap = tmp7;
   const items1 = [stateFromStores, tmp7, navigation];
   const effect = react.useEffect(() => {
@@ -515,22 +515,22 @@ function FamilyCenterConfirmAgeScreen(teenIdentity) {
     }
   }, items1);
   const obj3 = navigation(1114);
-  const syncMessages = obj3.useSyncMessages(navigation(3705).messagesLoader);
+  const syncMessages = obj3.useSyncMessages(navigation(3708).messagesLoader);
   const callback = react.useCallback(() => {
     const obj = stateFromStores(closure_2[36]);
     const obj2 = { entryPoint: navigation(closure_2[37]).AgeVerificationModalEntryPoint.FAMILY_CENTER_CONNECTION };
     const result = obj.showAgeVerificationGetStartedModal(obj2);
   }, []);
   const obj4 = { style: tmp.content, children: items2 };
-  const obj5 = { style: tmp.art, children: closure_11(navigation(12756).FamilyShieldSpotIllustration, {}) };
-  const ModalScreen = navigation(8120).ModalScreen;
+  const obj5 = { style: tmp.art, children: closure_11(navigation(12822).FamilyShieldSpotIllustration, {}) };
+  const ModalScreen = navigation(8128).ModalScreen;
   items2 = [closure_11(View, obj5), , ];
   const obj6 = { variant: "heading-xl/semibold", color: "mobile-text-heading-primary", style: tmp.title, children: formatToPlainString(pQQMJ7, { username: str }) };
-  const Text = navigation(5831).Text;
+  const Text = navigation(5846).Text;
   const intl = navigation(1114).intl;
   formatToPlainString = intl.formatToPlainString;
   str = undefined;
-  pQQMJ7 = stateFromStores(2889).pQQMJ7;
+  pQQMJ7 = stateFromStores(2892).pQQMJ7;
   const tmp12 = View;
   if (teenIdentity != null) {
     str = teenIdentity.global_name;
@@ -547,17 +547,17 @@ function FamilyCenterConfirmAgeScreen(teenIdentity) {
   }
   const obj7 = { children: items3 };
   items2[1] = closure_11(Text, obj6);
-  const obj8 = { variant: "body-sm/medium", color: "text-muted", style: tmp.description, children: intl2.format(stateFromStores(2889)["0o3yg8"], { link: "https://support.discord.com/hc/articles/14155060633623" }) };
-  const Text2 = tmp2(5831).Text;
+  const obj8 = { variant: "body-sm/medium", color: "text-muted", style: tmp.description, children: intl2.format(stateFromStores(2892)["0o3yg8"], { link: "https://support.discord.com/hc/articles/14155060633623" }) };
+  const Text2 = tmp2(5846).Text;
   intl2 = tmp2(1114).intl;
   items2[2] = closure_11(Text2, obj8);
   items3 = [closure_12(tmp12, obj4), ];
   const obj9 = { children: closure_12(ButtonGroup, obj10) };
-  const ModalFooter = tmp2(12497).ModalFooter;
+  const ModalFooter = tmp2(12508).ModalFooter;
   obj10 = { children: items4 };
-  ButtonGroup = tmp2(6162).ButtonGroup;
-  const obj11 = { variant: "primary", text: intl3.string(stateFromStores(3705)["cI+bc/"]), onPress: callback };
-  const Button = tmp2(5845).Button;
+  ButtonGroup = tmp2(6177).ButtonGroup;
+  const obj11 = { variant: "primary", text: intl3.string(stateFromStores(3708)["cI+bc/"]), onPress: callback };
+  const Button = tmp2(5860).Button;
   intl3 = tmp2(1114).intl;
   items4 = [closure_11(Button, obj11), ];
   const obj12 = {
@@ -568,7 +568,7 @@ function FamilyCenterConfirmAgeScreen(teenIdentity) {
       return arr.pop();
     }
   };
-  const Button2 = tmp2(5845).Button;
+  const Button2 = tmp2(5860).Button;
   intl4 = tmp2(1114).intl;
   items4[1] = closure_11(Button2, obj12);
   items3[1] = closure_11(ModalFooter, obj9);
@@ -625,7 +625,7 @@ function FamilyCenterPrereqInvalidCodeScreen() {
   let intl2;
   let intl3;
   let obj2;
-  const obj = { title: intl.string(_modDef2889.ewSb6o), description: intl2.string(_modDef2889.jcUN2F), primaryButton: obj2 };
+  const obj = { title: intl.string(_modDef2892.ewSb6o), description: intl2.string(_modDef2892.jcUN2F), primaryButton: obj2 };
   intl = intl8.intl;
   intl2 = intl8.intl;
   obj2 = { text: intl3.string(intl8.t.WAI6xu), onPress: ModalActionCreatorsDefault.pop };
@@ -639,12 +639,12 @@ function FamilyCenterPrereqMustBeAdultScreen() {
   let intl3;
   let obj4;
   let obj5;
-  let obj = navigation(1507);
+  let obj = navigation(1508);
   navigation = obj.useNavigation();
   let obj2 = navigation(563);
   const items = [UserStore];
-  const stateFromStores = obj2.useStateFromStores(items, f105291);
-  const tmp3 = stateFromStores(5971)(stateFromStores);
+  const stateFromStores = obj2.useStateFromStores(items, f105575);
+  const tmp3 = stateFromStores(5987)(stateFromStores);
   dependencyMap = tmp3;
   const items1 = [stateFromStores, tmp3, navigation];
   const effect = react.useEffect(() => {
@@ -653,7 +653,7 @@ function FamilyCenterPrereqMustBeAdultScreen() {
       const replaced = navigation.replace(FamilyCenterModalRequestRouting.FamilyCenterModalRequestSections.VERIFYING);
     }
   }, items1);
-  const obj3 = { title: intl.string(stateFromStores(2889).BQFHXW), description: intl2.format(stateFromStores(2889).WDjaKn, obj4), primaryButton: obj5 };
+  const obj3 = { title: intl.string(stateFromStores(2892).BQFHXW), description: intl2.format(stateFromStores(2892).WDjaKn, obj4), primaryButton: obj5 };
   const callback = react.useCallback(() => {
     const obj = stateFromStores(closure_2[36]);
     const obj2 = { entryPoint: navigation(closure_2[37]).AgeVerificationModalEntryPoint.FAMILY_CENTER_CONNECTION };
@@ -662,7 +662,7 @@ function FamilyCenterPrereqMustBeAdultScreen() {
   intl = navigation(1114).intl;
   intl2 = navigation(1114).intl;
   obj4 = { link: { onClick: callback } };
-  obj5 = { text: intl3.string(navigation(1114).t["NX+WJN"]), onPress: stateFromStores(5878).pop };
+  obj5 = { text: intl3.string(navigation(1114).t["NX+WJN"]), onPress: stateFromStores(5894).pop };
   intl3 = navigation(1114).intl;
   return closure_11(FamilyCenterPrereqScreen, obj3);
 }
@@ -826,8 +826,8 @@ export default function FamilyCenterRequestModal(userId) {
     obj12 = NavigatorHeader;
     return obj;
   }, items);
-  let obj = { initialRouteName: userId(12741).FamilyCenterModalRequestSections.PREREQ_LOADING, screens: memo, headerBackTitle: intl.string(userId(1114).t["13/7kX"]) };
-  const Modal = userId(12294).Modal;
+  let obj = { initialRouteName: userId(12807).FamilyCenterModalRequestSections.PREREQ_LOADING, screens: memo, headerBackTitle: intl.string(userId(1114).t["13/7kX"]) };
+  const Modal = userId(12305).Modal;
   intl = userId(1114).intl;
   return closure_11(Modal, obj);
 };

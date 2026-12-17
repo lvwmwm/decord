@@ -1,15 +1,15 @@
-// Module ID: 10730
-// Function ID: 10731
+// Module ID: 10740
+// Function ID: 10741
 // Name: ActivityEmoji
-// Dependencies: [19, 21, 5310, 5138, 1417, 9607, 7703, 2]
+// Dependencies: [19, 21, 5315, 5143, 1418, 9617, 7718, 2]
 // Exports: default
 
-// Module 10730 (ActivityEmoji)
+// Module 10740 (ActivityEmoji)
 import Fragment from "Fragment" /* 21 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
-import EmojiDefault from "Emoji" /* 7703 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
+import EmojiDefault from "Emoji" /* 7718 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
@@ -33,7 +33,7 @@ export default function ActivityEmoji(emoji) {
   }
   importDefault = undefined;
   const tmp = closure_5();
-  const AnimateEmoji = emoji(5138).AnimateEmoji;
+  const AnimateEmoji = emoji(5143).AnimateEmoji;
   let animated;
   const setting = AnimateEmoji.useSetting();
   const _Boolean = Boolean;
@@ -57,7 +57,7 @@ export default function ActivityEmoji(emoji) {
   if (null != emoji) {
     let tmp11;
     if (null == emoji) {
-      tmp11 = jsx(tmp2(9607).ReactionIcon, { style, size: "sm" });
+      tmp11 = jsx(tmp2(9617).ReactionIcon, { style, size: "sm" });
     } else {
       const items1 = [style, ];
       const size1 = { width: size, height: size };

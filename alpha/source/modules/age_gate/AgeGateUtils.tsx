@@ -1,30 +1,30 @@
-// Module ID: 5973
-// Function ID: 5974
+// Module ID: 5989
+// Function ID: 5990
 // Name: AgeGateUtils
-// Dependencies: [5180, 5162, 5974, 5174, 5214, 1390, 1096, 1071, 1114, 11, 5970, 5969, 5975, 5957, 504, 5956, 5967, 2196, 5978, 5999, 6001, 6002, 2]
+// Dependencies: [5185, 5167, 5990, 5179, 5219, 1391, 1096, 1071, 1114, 11, 5986, 5985, 5991, 5973, 504, 5972, 5983, 2197, 5994, 6014, 6016, 6017, 2]
 // Exports: getAgeGateType, guildNeedsAgeGate, isChannelAgeVerificationGated, isCurrentUserMissingDateOfBirth, maybeOpenAgeGateForVoiceChannel, maybeShowAgeGate, shouldAgeVerifyForSettingsToggles, shouldShowAgeGateForChannelId, shouldShowAgeGateForCurrentUser, shouldShowAgeGateForGuildContentLevel, shouldShowAgeGateForVoiceChannel, useAgeGateVerifyContent, useAgeGateVerifyContentForGuild, useShouldAgeVerifyForSettingsToggles, useShouldHideChannelContent, userNeedsAgeGate
 
-// Module 5973 (AgeGateUtils)
+// Module 5989 (AgeGateUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initialized from "get initialized" /* 504 */;
 import intl17 from "intl" /* 1114 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2196 */;
-import GuildRecord from "GuildRecord" /* 5180 */;
-import shouldAgeVerifyForAgeGate2 from "shouldAgeVerifyForAgeGate" /* 5956 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 5957 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5967 */;
-import AgeGatedFeature from "AgeGatedFeature" /* 5969 */;
-import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5970 */;
-import getAgeNoticeWarningDescriptions from "getAgeNoticeWarningDescriptions" /* 5975 */;
-import AgeGateModalActionCreators from "AgeGateModalActionCreators" /* 5978 */;
-import shouldShowAdminRestrictedServerGate from "shouldShowAdminRestrictedServerGate" /* 5999 */;
-import NSFWContentGate from "NSFWContentGate" /* 6001 */;
-import SpoilerChannelUtils from "SpoilerChannelUtils" /* 6002 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import GuildNSFWAgreeStore from "GuildNSFWAgreeStore" /* 5974 */;
-import GuildStore from "GuildStore" /* 5174 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
-import UserStore from "UserStore" /* 1390 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2197 */;
+import GuildRecord from "GuildRecord" /* 5185 */;
+import shouldAgeVerifyForAgeGate2 from "shouldAgeVerifyForAgeGate" /* 5972 */;
+import AgeVerificationUtils from "AgeVerificationUtils" /* 5973 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5983 */;
+import AgeGatedFeature from "AgeGatedFeature" /* 5985 */;
+import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5986 */;
+import getAgeNoticeWarningDescriptions from "getAgeNoticeWarningDescriptions" /* 5991 */;
+import AgeGateModalActionCreators from "AgeGateModalActionCreators" /* 5994 */;
+import shouldShowAdminRestrictedServerGate from "shouldShowAdminRestrictedServerGate" /* 6014 */;
+import NSFWContentGate from "NSFWContentGate" /* 6016 */;
+import SpoilerChannelUtils from "SpoilerChannelUtils" /* 6017 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import GuildNSFWAgreeStore from "GuildNSFWAgreeStore" /* 5990 */;
+import GuildStore from "GuildStore" /* 5179 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
+import UserStore from "UserStore" /* 1391 */;
 import AgeGateConstants from "AgeGateConstants" /* 1096 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

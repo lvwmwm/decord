@@ -1,21 +1,21 @@
-// Module ID: 14813
-// Function ID: 14814
+// Module ID: 14852
+// Function ID: 14853
 // Name: useAppChannelOverflowMenuItems
-// Dependencies: [19, 5501, 5502, 14809, 7808, 14814, 14815, 14816, 13954, 14817, 5882, 14820, 1114, 14015, 13952, 4451, 10974, 6044, 11270, 2]
+// Dependencies: [19, 5507, 5508, 14848, 7823, 14853, 14854, 14855, 14020, 14856, 5898, 14859, 1114, 12591, 14018, 4454, 10984, 6059, 11280, 2]
 // Exports: default
 
-// Module 14813 (useAppChannelOverflowMenuItems)
+// Module 14852 (useAppChannelOverflowMenuItems)
 import intl6 from "intl" /* 1114 */;
-import _modDef4451 from "module_4451" /* 4451 */;
-import FramesConstants from "FramesConstants" /* 5501 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5502 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 6044 */;
-import ShieldIcon from "ShieldIcon" /* 10974 */;
-import FlagIcon from "FlagIcon" /* 11270 */;
-import DoorExitIcon from "DoorExitIcon" /* 13952 */;
-import closeFrameDefault from "closeFrame" /* 13954 */;
-import RefreshIcon from "RefreshIcon" /* 14015 */;
-import restartFrames from "restartFrames" /* 14816 */;
+import _modDef4454 from "module_4454" /* 4454 */;
+import FramesConstants from "FramesConstants" /* 5507 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5508 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 6059 */;
+import ShieldIcon from "ShieldIcon" /* 10984 */;
+import FlagIcon from "FlagIcon" /* 11280 */;
+import RefreshIcon from "RefreshIcon" /* 12591 */;
+import DoorExitIcon from "DoorExitIcon" /* 14018 */;
+import closeFrameDefault from "closeFrame" /* 14020 */;
+import restartFrames from "restartFrames" /* 14855 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -38,7 +38,7 @@ function useAppChannelAppActions(channel) {
     const obj = { type: EmbeddedSurfaceType.EmbeddedSurfaceType.APP_CHANNEL, channelId: channel.id, guildId: channel.guild_id };
     return obj;
   }, items);
-  const tmp5 = application_id(14809)(application_id, memo);
+  const tmp5 = application_id(14848)(application_id, memo);
   dependencyMap = tmp5;
   const obj2 = require("useAppChannelApplication");
   const appChannelApplication = obj2.useAppChannelApplication(channel);
@@ -46,9 +46,9 @@ function useAppChannelAppActions(channel) {
   if (appChannelApplication != null) {
     bot = appChannelApplication.bot;
   }
-  const tmp8 = application_id(14814)(application_id);
+  const tmp8 = application_id(14853)(application_id);
   let closure_4 = tmp8;
-  const tmp9 = application_id(14815)(application_id).length > 0;
+  const tmp9 = application_id(14854)(application_id).length > 0;
   let closure_5 = tmp9;
   const items1 = [application_id, bot, channel, tmp8, tmp5, tmp9];
   return obj.useMemo(() => {
@@ -145,7 +145,7 @@ export default function useAppChannelOverflowMenuItems(channel) {
       const items1 = [];
       if (null != devicePermissions) {
         const push2 = items1.push;
-        const obj3 = { label: intl2.string(_modDef4451.wum6n2), IconComponent: ShieldIcon.ShieldIcon, action: tmp10 };
+        const obj3 = { label: intl2.string(_modDef4454.wum6n2), IconComponent: ShieldIcon.ShieldIcon, action: tmp10 };
         intl2 = intl6.intl;
         push2(obj3);
       }

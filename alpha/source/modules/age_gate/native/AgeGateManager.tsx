@@ -1,18 +1,18 @@
-// Module ID: 20458
-// Function ID: 20459
+// Module ID: 20487
+// Function ID: 20488
 // Name: AgeGateManager
-// Dependencies: [5, 5162, 5214, 5342, 1096, 1071, 7690, 5973, 5878, 20459, 2126, 20463, 1091, 2]
+// Dependencies: [5, 5167, 5219, 5347, 1096, 1071, 7705, 5989, 5894, 20488, 2127, 20492, 1091, 2]
 
-// Module 20458 (AgeGateManager)
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
-import AgeGateUtils from "AgeGateUtils" /* 5973 */;
+// Module 20487 (AgeGateManager)
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5894 */;
+import AgeGateUtils from "AgeGateUtils" /* 5989 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5342 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5347 */;
 import AgeGateConstants from "AgeGateConstants" /* 1096 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7705 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3, closure_1, importDefault;
@@ -57,7 +57,7 @@ class AgeGateManager extends AutomaticLifecycleManager {
   handleAgeGateModalOpen(source) {
     source = source.source;
     const channelId = source.channelId;
-    let obj = source(5973);
+    let obj = source(5989);
     importDefault = obj.getAgeGateType(source);
     let obj2 = ModalActionCreatorsDefault;
     obj2.pushLazy(_asyncToGenerator(async (arg0, value) => {
@@ -71,7 +71,7 @@ class AgeGateManager extends AutomaticLifecycleManager {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

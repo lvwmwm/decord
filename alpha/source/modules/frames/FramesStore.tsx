@@ -1,17 +1,17 @@
-// Module ID: 5500
-// Function ID: 5501
+// Module ID: 5506
+// Function ID: 5507
 // Name: FramesStore
-// Dependencies: [5501, 5503, 1082, 5504, 1383, 504, 5507, 5508, 572, 2]
+// Dependencies: [5507, 5509, 1082, 5510, 1383, 504, 5513, 5514, 572, 2]
 
-// Module 5500 (FramesStore)
+// Module 5506 (FramesStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1082 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5503 */;
-import getURLForApplicationDefault from "getURLForApplication" /* 5504 */;
-import EmbeddedAppTypes from "EmbeddedAppTypes" /* 5507 */;
-import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5508 */;
-import FramesConstants from "FramesConstants" /* 5501 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5509 */;
+import getURLForApplicationDefault from "getURLForApplication" /* 5510 */;
+import EmbeddedAppTypes from "EmbeddedAppTypes" /* 5513 */;
+import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5514 */;
+import FramesConstants from "FramesConstants" /* 5507 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -567,10 +567,11 @@ let obj = {
     }
     return tmp2;
   },
-  FRAME_PAGE_LOADED: function handleFramePageLoaded(frameId) {
+  FRAME_PAGE_LOADED: function handleFramePageLoaded(arg0) {
+    let demoStatus;
     let obj2;
-    let tmp13;
-    frameId = frameId.frameId;
+    let tmp15;
+    ({ frameId, demoStatus } = arg0);
     let flag = false;
     if (null != frameId) {
       const value = map.get(frameId);
@@ -578,21 +579,30 @@ let obj = {
       const tmp2 = map;
       if (tmp5) {
         const data = value.data;
-        let flag2 = data.iframeId === tmp && !data.pageLoaded;
+        let tmp6 = data.iframeId === tmp;
+        if (tmp6) {
+          const pageLoaded = data.pageLoaded;
+          let tmp7 = !pageLoaded;
+          if (pageLoaded) {
+            tmp7 = null != demoStatus && null == data.demoStatus;
+          }
+          tmp6 = tmp7;
+        }
+        let flag2 = tmp6;
         if (flag2) {
           const obj = { data: obj2 };
           set = tmp2.set;
           const merged = Object.assign(value);
           const data2 = value.data;
-          obj2 = { pageLoaded: true, launch: tmp13 };
+          obj2 = { pageLoaded: true, demoStatus, launch: tmp15 };
           const merged1 = Object.assign(data2);
           const launch = data2.launch;
           if (data2.launch.waitForPreviewContent) {
             const obj3 = { waitForPreviewContent: false };
             const merged2 = Object.assign(launch);
-            tmp13 = obj3;
+            tmp15 = obj3;
           } else {
-            tmp13 = launch;
+            tmp15 = launch;
           }
           const result = set(frameId, obj);
           flag2 = true;
@@ -618,7 +628,7 @@ let obj = {
           const obj = { data: obj2 };
           set = tmp.set;
           const merged = Object.assign(value);
-          obj2 = { iframeId, pageLoaded: false, pictureInPictureInteractive: false };
+          obj2 = { iframeId, demoStatus: undefined, pageLoaded: false, pictureInPictureInteractive: false };
           const merged1 = Object.assign(value.data);
           const merged2 = Object.assign(closure_13);
           const result = set(frameId, obj);

@@ -1,12 +1,12 @@
-// Module ID: 6060
-// Function ID: 6061
+// Module ID: 6075
+// Function ID: 6076
 // Name: PremiumPaymentModalStore
-// Dependencies: [5984, 504, 572, 2]
+// Dependencies: [5999, 504, 572, 2]
 
-// Module 6060 (PremiumPaymentModalStore)
+// Module 6075 (PremiumPaymentModalStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5984 */;
+import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5999 */;
 import size from "module_2" /* 2 */;
 
 function handleSubscribeFailure(error) {

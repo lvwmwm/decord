@@ -1,32 +1,32 @@
-// Module ID: 20082
-// Function ID: 20083
+// Module ID: 20113
+// Function ID: 20114
 // Name: RobloxConnectionCoachmark
-// Dependencies: [32, 19, 17, 7546, 1390, 15788, 1071, 5159, 21, 5310, 575, 5370, 1635, 5740, 7723, 7722, 7780, 5830, 7985, 5831, 1114, 5845, 14848, 7987, 8346, 5332, 7548, 1417, 1189, 504, 15789, 7760, 5341, 5146, 2]
+// Dependencies: [32, 19, 17, 7561, 1391, 15826, 1071, 5164, 21, 5315, 575, 5375, 1636, 5755, 7738, 7737, 7795, 5845, 8001, 5846, 1114, 5860, 14887, 8003, 8354, 5337, 7563, 1418, 1189, 504, 15827, 7775, 5346, 5151, 2]
 // Exports: default, useShouldShowRobloxConnectionCoachmark
 
-// Module 20082 (RobloxConnectionCoachmark)
+// Module 20113 (RobloxConnectionCoachmark)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import AvatarUtils from "AvatarUtils" /* 1417 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;
-import dismissible_content from "dismissible_content" /* 5146 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5159 */;
-import themes from "themes" /* 5332 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5341 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
-import PlatformsDefault from "Platforms" /* 7548 */;
-import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7760 */;
-import openUserSettings from "openUserSettings" /* 8346 */;
+import AvatarUtils from "AvatarUtils" /* 1418 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
+import dismissible_content from "dismissible_content" /* 5151 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5164 */;
+import themes from "themes" /* 5337 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5346 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
+import PlatformsDefault from "Platforms" /* 7563 */;
+import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7775 */;
+import openUserSettings from "openUserSettings" /* 8354 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7546 */;
-import UserStore from "UserStore" /* 1390 */;
-import LocalAppDetectionStore from "LocalAppDetectionStore" /* 15788 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7561 */;
+import UserStore from "UserStore" /* 1391 */;
+import LocalAppDetectionStore from "LocalAppDetectionStore" /* 15826 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -40,7 +40,7 @@ let size;
 let size1;
 let tmp;
 let unpackModuleId;
-const authorizeConnectionDefault = tmp(7987);
+const authorizeConnectionDefault = tmp(8003);
 function RobloxIcon(theme) {
   let Icon;
   let items;
@@ -117,7 +117,7 @@ export default function RobloxConnectionActionSheet(markAsDismissed) {
     }
   }
   let tmp = closure_15();
-  let obj = markAsDismissed(5370);
+  let obj = markAsDismissed(5375);
   const theme = obj.useThemeContext().theme;
   const bottom = useSafeAreaInsetsDefault().bottom;
   let obj2 = {
@@ -129,32 +129,32 @@ export default function RobloxConnectionActionSheet(markAsDismissed) {
     },
     children: closure_14(Stack, obj4)
   };
-  const BottomSheet = markAsDismissed(7723).BottomSheet;
-  obj3 = { title: null, leading: closure_13(markAsDismissed(7780).ActionSheetCloseButton, { onPress: handleCancel }) };
-  BottomSheetTitleHeader = markAsDismissed(7722).BottomSheetTitleHeader;
+  const BottomSheet = markAsDismissed(7738).BottomSheet;
+  obj3 = { title: null, leading: closure_13(markAsDismissed(7795).ActionSheetCloseButton, { onPress: handleCancel }) };
+  BottomSheetTitleHeader = markAsDismissed(7737).BottomSheetTitleHeader;
   obj4 = { spacing: 24, style: { paddingBottom: bottom }, children: items1 };
-  Stack = markAsDismissed(5830).Stack;
+  Stack = markAsDismissed(5845).Stack;
   const obj5 = { justify: "center", align: "center", direction: "horizontal", children: items };
-  const Stack2 = markAsDismissed(5830).Stack;
+  const Stack2 = markAsDismissed(5845).Stack;
   items = [closure_13(RobloxIcon, { theme }), , ];
   const obj6 = { size: "md", color: nativeDefault.colors.ICON_MUTED, accessible: false };
-  const MoreHorizontalIcon = markAsDismissed(7985).MoreHorizontalIcon;
+  const MoreHorizontalIcon = markAsDismissed(8001).MoreHorizontalIcon;
   items[1] = closure_13(MoreHorizontalIcon, obj6);
   items[2] = closure_13(UserIcon, {});
   items1 = [closure_14(Stack2, obj5), , ];
   const obj7 = { justify: "center", children: items2 };
-  const Stack3 = markAsDismissed(5830).Stack;
+  const Stack3 = markAsDismissed(5845).Stack;
   const obj8 = { variant: "heading-xl/semibold", style: tmp.text, children: intl.string(markAsDismissed(1114).t.t3asUZ) };
-  const Text = markAsDismissed(5831).Text;
+  const Text = markAsDismissed(5846).Text;
   intl = markAsDismissed(1114).intl;
   items2 = [closure_13(Text, obj8), ];
   const obj9 = { variant: "body-md/medium", style: tmp.text, children: intl2.string(markAsDismissed(1114).t.no96NU) };
-  const Text2 = markAsDismissed(5831).Text;
+  const Text2 = markAsDismissed(5846).Text;
   intl2 = markAsDismissed(1114).intl;
   items2[1] = closure_13(Text2, obj9);
   items1[1] = closure_14(Stack3, obj7);
   const obj10 = { children: items3 };
-  const Stack4 = markAsDismissed(5830).Stack;
+  const Stack4 = markAsDismissed(5845).Stack;
   const obj11 = {
     text: intl3.string(markAsDismissed(1114).t.ItuabN),
     icon: closure_13(WindowLaunchIcon, obj12),
@@ -173,13 +173,13 @@ export default function RobloxConnectionActionSheet(markAsDismissed) {
       obj3.openUserSettings(obj4);
     }
   };
-  const Button = markAsDismissed(5845).Button;
+  const Button = markAsDismissed(5860).Button;
   intl3 = markAsDismissed(1114).intl;
   obj12 = { size: "sm", color: nativeDefault.colors.WHITE };
-  WindowLaunchIcon = markAsDismissed(14848).WindowLaunchIcon;
+  WindowLaunchIcon = markAsDismissed(14887).WindowLaunchIcon;
   items3 = [closure_13(Button, obj11), ];
   const obj13 = { text: intl4.string(markAsDismissed(1114).t.DiGJy3), variant: "secondary", size: "lg", onPress: handleCancel };
-  const Button2 = markAsDismissed(5845).Button;
+  const Button2 = markAsDismissed(5860).Button;
   intl4 = markAsDismissed(1114).intl;
   items3[1] = closure_13(Button2, obj13);
   items1[2] = closure_14(Stack4, obj10);

@@ -1,13 +1,13 @@
-// Module ID: 8372
-// Function ID: 8373
+// Module ID: 8382
+// Function ID: 8383
 // Name: trackChannelOpenedClickstream
-// Dependencies: [5162, 1071, 5168, 8373, 2]
+// Dependencies: [5167, 1071, 5173, 8383, 2]
 // Exports: default
 
-// Module 8372 (trackChannelOpenedClickstream)
-import ChannelConstants from "ChannelConstants" /* 5168 */;
-import Clickstream from "Clickstream" /* 8373 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
+// Module 8382 (trackChannelOpenedClickstream)
+import ChannelConstants from "ChannelConstants" /* 5173 */;
+import Clickstream from "Clickstream" /* 8383 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

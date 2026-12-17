@@ -1,16 +1,16 @@
-// Module ID: 11305
-// Function ID: 11306
+// Module ID: 11315
+// Function ID: 11316
 // Name: StickerSendability
-// Dependencies: [5223, 6232, 1071, 2181, 6625, 5247, 2]
+// Dependencies: [5228, 6247, 1071, 2182, 6640, 5252, 2]
 // Exports: isSendableSticker
 
-// Module 11305 (StickerSendability)
+// Module 11315 (StickerSendability)
 import Constants from "Constants" /* 1071 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2181 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5247 */;
-import StickersUtils from "StickersUtils" /* 6625 */;
-import GuildMemberStore from "GuildMemberStore" /* 5223 */;
-import StickersPackStore from "StickersPackStore" /* 6232 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2182 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5252 */;
+import StickersUtils from "StickersUtils" /* 6640 */;
+import GuildMemberStore from "GuildMemberStore" /* 5228 */;
+import StickersPackStore from "StickersPackStore" /* 6247 */;
 import size from "module_2" /* 2 */;
 
 function getStickerSendability(item10025, currentUser, channel) {
@@ -32,7 +32,7 @@ function getStickerSendability(item10025, currentUser, channel) {
       }
       NONSENDABLE = SENDABLE;
     } else {
-      const tmp19Result = tmp19(6625);
+      const tmp19Result = tmp19(6640);
       if (tmp19Result.isGuildSticker(item10025)) {
         if (null != channel) {
           let SENDABLE_WITH_BOOSTED_GUILD;

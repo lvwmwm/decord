@@ -1,10 +1,10 @@
-// Module ID: 8384
-// Function ID: 8385
+// Module ID: 8394
+// Function ID: 8395
 // Name: FriendsSidebarExperiment
-// Dependencies: [1454, 2]
+// Dependencies: [1455, 2]
 
-// Module 8384 (FriendsSidebarExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 8394 (FriendsSidebarExperiment)
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-09-friends-sidebar", kind: "user", defaultConfig: { sidebarEnabled: false, appBarToggleEnabled: false }, variations: { 0: { sidebarEnabled: false, appBarToggleEnabled: false }, 1: { sidebarEnabled: true, appBarToggleEnabled: false }, 2: { sidebarEnabled: true, appBarToggleEnabled: true } } };

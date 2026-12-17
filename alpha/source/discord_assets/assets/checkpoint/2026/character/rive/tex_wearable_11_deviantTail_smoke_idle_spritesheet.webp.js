@@ -1,8 +1,8 @@
-// Module ID: 12988
-// Function ID: 12989
+// Module ID: 13054
+// Function ID: 13055
 // Dependencies: [2]
 
-// Module 12988
+// Module 13054
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_wearable_11_deviantTail_smoke_idle_spritesheet.webp.js");

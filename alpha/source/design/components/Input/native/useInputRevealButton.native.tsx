@@ -1,10 +1,10 @@
-// Module ID: 7053
-// Function ID: 7054
+// Module ID: 7068
+// Function ID: 7069
 // Name: useInputRevealButton
-// Dependencies: [19, 21, 7054, 7056, 1114, 2]
+// Dependencies: [19, 21, 7069, 7071, 1114, 2]
 // Exports: useInputRevealButtonConfig
 
-// Module 7053 (useInputRevealButton)
+// Module 7068 (useInputRevealButton)
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -26,10 +26,10 @@ export function useInputRevealButtonConfig(merged, state) {
     if (tmp2) {
       let tmp8;
       if (isRevealed) {
-        let EyeIcon = tmp5(7054).EyeSlashIcon;
+        let EyeIcon = tmp5(7069).EyeSlashIcon;
         tmp8 = tmp5;
       } else {
-        EyeIcon = tmp5(7056).EyeIcon;
+        EyeIcon = tmp5(7071).EyeIcon;
         tmp8 = tmp5;
       }
       const obj = { content: <EyeIcon size="xs" color="input-icon-default" accessible={false} />, pressableProps: obj2 };

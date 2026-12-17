@@ -1,19 +1,19 @@
-// Module ID: 6107
-// Function ID: 6108
+// Module ID: 6122
+// Function ID: 6123
 // Name: payments/OrderActionCreators
-// Dependencies: [5, 6102, 1071, 3, 5986, 6108, 1114, 6104, 2493, 1288, 6064, 2]
+// Dependencies: [5, 6117, 1071, 3, 6001, 6123, 1114, 6119, 2494, 1288, 6079, 2]
 // Exports: fetchOrderEntitlementsWithRetry, getOrder, signOrder
 
-// Module 6107 (payments/OrderActionCreators)
+// Module 6122 (payments/OrderActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import _modDef2493 from "module_2493" /* 2493 */;
-import BillingError2 from "BillingError" /* 5986 */;
-import OrderSigningErrors from "OrderSigningErrors" /* 6108 */;
+import _modDef2494 from "module_2494" /* 2494 */;
+import BillingError2 from "BillingError" /* 6001 */;
+import OrderSigningErrors from "OrderSigningErrors" /* 6123 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import OrderConstants from "OrderConstants" /* 6102 */;
+import OrderConstants from "OrderConstants" /* 6117 */;
 import size from "module_2" /* 2 */;
 
 const BillingError_mod = BillingError2;
@@ -21,7 +21,7 @@ let c11, c12, c7, closure_10, closure_4, error;
 
 let SPENDING_LIMIT_REACHED;
 let SPENDING_LIMIT_WILL_EXCEED;
-const f92205 = (reason_code) => reason_code.reason_code === constants.PURCHASE_RESTRICTED;
+const f92407 = (reason_code) => reason_code.reason_code === constants.PURCHASE_RESTRICTED;
 function getConflictingOrder(status) {
   let body1 = null;
   if (status instanceof HTTPUtils.HTTPResponseError) {
@@ -59,7 +59,7 @@ function getOrderSigningConstraintsError(status) {
                 if (prop == null) {
                   prop = [];
                 }
-                const someResult = prop.some(f92205);
+                const someResult = prop.some(f92407);
                 let orderSigningError = null;
                 if (someResult) {
                   obj = OrderSigningErrors;
@@ -125,7 +125,7 @@ let obj = function _signOrder() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c5;
@@ -159,7 +159,7 @@ let obj = function _signOrder() {
             closure_7 = undefined;
             c6 = 1;
             c7 = 1;
-            return { value: "format", done: 1 };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === c6) {
           if (arg0 === 1) {
@@ -260,7 +260,7 @@ obj = function _getOrder() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -338,7 +338,7 @@ obj = function _fetchOrderEntitlements() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -416,7 +416,7 @@ obj = function _fetchOrderEntitlementsWithRetry() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c9;
@@ -469,7 +469,7 @@ obj = function _fetchOrderEntitlementsWithRetry() {
                     const obj2 = { value, done: true };
                     return obj2;
                   } else {
-                    return { value: "IconComponent", done: "IconComponent" };
+                    return { value: "JSON", done: null };
                   }
                 } else {
                   try {
@@ -522,7 +522,7 @@ obj = function _fetchOrderEntitlementsWithRetry() {
                     } else {
                       length = value;
                       c3 = 3;
-                      return { value: "IconComponent", done: "IconComponent" };
+                      return { value: "JSON", done: null };
                     }
                   } catch (tmp13) {
                     c3 = 3;
@@ -654,7 +654,7 @@ class OrderSigningFailedWithConstraintsError extends BillingError {
     if (prop == null) {
       prop = [];
     }
-    const someResult = prop.some(f92205);
+    const someResult = prop.some(f92407);
     let orderSigningError = null;
     if (someResult) {
       let tmp3 = require;
@@ -714,8 +714,8 @@ class OrderSigningFailedWithConstraintsError extends BillingError {
     } else if (null != blockingReasonCode) {
       const prop = self.unsatisfiedConstraints;
       const found = prop.find((reason_code) => reason_code.reason_code === blockingReasonCode);
-      const getOrderConstraintMessage = blockingReasonCode(6104).getOrderConstraintMessage;
-      blockingReasonCode(6104);
+      const getOrderConstraintMessage = blockingReasonCode(6119).getOrderConstraintMessage;
+      blockingReasonCode(6119);
       if (null != found) {
         blockingReasonCode = found;
       }
@@ -728,7 +728,7 @@ class OrderSigningFailedWithConstraintsError extends BillingError {
         return !obj.isOrderDriftReasonCode(reason_code.reason_code);
       });
       if (null != found1) {
-        const obj2 = blockingReasonCode(6104);
+        const obj2 = blockingReasonCode(6119);
         message = obj2.getOrderConstraintMessage(found1, fallbackMessage);
       } else {
         message = fallbackMessage;
@@ -757,9 +757,9 @@ class OrderSigningOrderChangedError extends OrderSigningFailedWithConstraintsErr
     const intl = intl3.intl;
     const string = intl.string;
     if (true === someResult) {
-      vfMgld = _modDef2493.vfMgld;
+      vfMgld = _modDef2494.vfMgld;
     } else {
-      vfMgld = _modDef2493["Wq++Jf"];
+      vfMgld = _modDef2494["Wq++Jf"];
     }
     tmp4.message = string(vfMgld);
     return tmp4;

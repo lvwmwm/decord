@@ -1,23 +1,23 @@
-// Module ID: 9596
-// Function ID: 9597
+// Module ID: 9606
+// Function ID: 9607
 // Name: GameProfileGuildCard
-// Dependencies: [19, 17, 21, 575, 5310, 7396, 9591, 6778, 5831, 9473, 1189, 1114, 5845, 2]
+// Dependencies: [19, 17, 21, 575, 5315, 7411, 9601, 6793, 5846, 9483, 1189, 1114, 5860, 2]
 // Exports: GameProfileGuildCardSkeleton, default
 
-// Module 9596 (GameProfileGuildCard)
+// Module 9606 (GameProfileGuildCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import components_Button_Button from "components/Button/Button" /* 5845 */;
-import GuildIcon from "GuildIcon" /* 6778 */;
-import useIsWindowLargeDefault from "useIsWindowLarge" /* 7396 */;
-import GuildBadgeV2Default from "GuildBadgeV2" /* 9473 */;
-import GameProfileSkeleton from "GameProfileSkeleton" /* 9591 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import components_Button_Button from "components/Button/Button" /* 5860 */;
+import GuildIcon from "GuildIcon" /* 6793 */;
+import useIsWindowLargeDefault from "useIsWindowLarge" /* 7411 */;
+import GuildBadgeV2Default from "GuildBadgeV2" /* 9483 */;
+import GameProfileSkeleton from "GameProfileSkeleton" /* 9601 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size_mod from "module_2" /* 2 */;
 
 const GuildIconDefault = GuildIcon;
@@ -125,7 +125,7 @@ export default function GameProfileGuildCard(arg0) {
     const obj15 = { style: tmp.onlineEllipse };
     items4 = [React3(View, obj15), ];
     const obj16 = { variant: "body-xs/normal", color: "text-default", children: intl.formatToPlainString(intl3.t["LC+S+m"], obj17) };
-    const Text = tmp7(5831).Text;
+    const Text = tmp7(5846).Text;
     intl = tmp7(1114).intl;
     obj17 = { membersOnline: presenceCount };
     items4[1] = React3(Text, obj16);
@@ -138,7 +138,7 @@ export default function GameProfileGuildCard(arg0) {
     const obj19 = { style: tmp.membersEllipse };
     items6 = [React3(View, obj19), ];
     const obj20 = { variant: "body-xs/normal", color: "text-default", children: intl2.formatToPlainString(intl3.t.zRl6XR, obj39) };
-    const Text2 = tmp7(5831).Text;
+    const Text2 = tmp7(5846).Text;
     intl2 = tmp7(1114).intl;
     obj39 = { count: memberCount };
     items6[1] = React3(Text2, obj20);

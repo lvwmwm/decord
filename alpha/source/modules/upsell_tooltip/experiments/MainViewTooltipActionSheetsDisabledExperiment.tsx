@@ -1,10 +1,10 @@
-// Module ID: 20136
-// Function ID: 20137
+// Module ID: 20166
+// Function ID: 20167
 // Name: MainViewTooltipActionSheetsDisabledExperiment
-// Dependencies: [1454, 2]
+// Dependencies: [1455, 2]
 
-// Module 20136 (MainViewTooltipActionSheetsDisabledExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 20166 (MainViewTooltipActionSheetsDisabledExperiment)
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 const obj = { kind: "user", name: "2026-01-mobile-action-sheet-killswitch", defaultConfig: { disabled: false }, variations: { 0: { disabled: false }, 1: { disabled: true } } };

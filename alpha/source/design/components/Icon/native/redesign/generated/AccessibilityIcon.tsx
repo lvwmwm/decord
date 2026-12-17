@@ -1,14 +1,14 @@
-// Module ID: 17608
-// Function ID: 17609
+// Module ID: 17644
+// Function ID: 17645
 // Name: AccessibilityIcon
-// Dependencies: [19, 21, 575, 6026, 17609, 2]
+// Dependencies: [19, 21, 575, 6041, 17645, 2]
 // Exports: AccessibilityIcon
 
-// Module 17608 (AccessibilityIcon)
+// Module 17644 (AccessibilityIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6026 */;
-import AssetRegistry from "AssetRegistry" /* 17609 */;
+import BaseIconImage2 from "BaseIconImage" /* 6041 */;
+import AssetRegistry from "AssetRegistry" /* 17645 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

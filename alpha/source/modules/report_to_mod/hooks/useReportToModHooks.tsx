@@ -1,18 +1,18 @@
-// Module ID: 12228
-// Function ID: 12229
+// Module ID: 12239
+// Function ID: 12240
 // Name: useReportToModHooks
-// Dependencies: [19, 5174, 6238, 504, 7841, 9883, 11148, 6133, 7933, 2]
+// Dependencies: [19, 5179, 6253, 504, 7856, 9893, 11158, 6148, 7949, 2]
 // Exports: loadOriginalAuthorFromSnapshot, useIsModeratorReportOrPostChannel, useIsModeratorReportPostChannel, useIsReportToModEnabled, useLoadReportedMessage, useReportToModChannelId
 
-// Module 12228 (useReportToModHooks)
+// Module 12239 (useReportToModHooks)
 import react from "react" /* 19 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6133 */;
-import getGuildModeratorReportingEnabledDefault from "getGuildModeratorReportingEnabled" /* 7841 */;
-import UserActionCreators from "UserActionCreators" /* 7933 */;
-import getGuildModeratorReportChannelIdDefault from "getGuildModeratorReportChannelId" /* 9883 */;
-import ReportToModUtils from "ReportToModUtils" /* 11148 */;
-import GuildStore from "GuildStore" /* 5174 */;
-import MessageStore from "MessageStore" /* 6238 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6148 */;
+import getGuildModeratorReportingEnabledDefault from "getGuildModeratorReportingEnabled" /* 7856 */;
+import UserActionCreators from "UserActionCreators" /* 7949 */;
+import getGuildModeratorReportChannelIdDefault from "getGuildModeratorReportChannelId" /* 9893 */;
+import ReportToModUtils from "ReportToModUtils" /* 11158 */;
+import GuildStore from "GuildStore" /* 5179 */;
+import MessageStore from "MessageStore" /* 6253 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -21,13 +21,12 @@ let _require;
 const useEffect = react.useEffect;
 const result = size.fileFinishedImporting("modules/report_to_mod/hooks/useReportToModHooks.tsx");
 
-export function useIsReportToModEnabled(arg0) {
-  let closure_0;
-  _require = arg0;
+export function useIsReportToModEnabled(id3) {
+  _require = id3;
   const items = [GuildStore];
   const obj = require("get initialized");
   return obj.useStateFromStores(items, () => {
-    if (null == closure_0) {
+    if (null == id3) {
       return false;
     } else {
       const guild = GuildStore.getGuild(tmp);

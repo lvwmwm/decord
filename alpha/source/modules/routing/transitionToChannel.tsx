@@ -1,16 +1,16 @@
-// Module ID: 5871
-// Function ID: 5872
+// Module ID: 5886
+// Function ID: 5887
 // Name: transitionToChannel
-// Dependencies: [5162, 1071, 5872, 5873, 1100, 5874, 38, 2]
-// Exports: transitionToChannel, transitionToMessage, transitionToStaticChannelRoute, transitionToThread, transitionToThreadMessage, tryTransitionToThreadMessage
+// Dependencies: [5167, 1071, 5887, 5889, 1100, 5890, 38, 2]
+// Exports: transitionToChannel, transitionToChannelFromDirectNavigation, transitionToMessage, transitionToMessageFromDirectNavigation, transitionToStaticChannelRoute, transitionToThread, transitionToThreadMessage, tryTransitionToThreadMessage
 
-// Module 5871 (transitionToChannel)
+// Module 5886 (transitionToChannel)
 import _modDef38 from "module_38" /* 38 */;
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1100 */;
-import useGuildIdForChannelRoute from "useGuildIdForChannelRoute" /* 5872 */;
-import preloadChannelDefault from "preloadChannel" /* 5873 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
+import useGuildIdForChannelRoute from "useGuildIdForChannelRoute" /* 5887 */;
+import preloadChannelDefault from "preloadChannel" /* 5889 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
 import size from "module_2" /* 2 */;
 
 const Routes = Constants.Routes;
@@ -37,9 +37,36 @@ export function transitionToChannel(id, openTextInVoiceIfVoiceChannel) {
       prop = channel.isGuildVocal();
     }
     if (prop) {
-      const tmp7Result = tmp7(5874);
+      const tmp7Result = tmp7(5890);
       tmp7Result.updateChatOpen(channel.id, true);
     }
+  }
+}
+export function transitionToChannelFromDirectNavigation(id2, openTextInVoiceIfVoiceChannel) {
+  const channel = ChannelStore.getChannel(id2);
+  if (null != channel) {
+    const obj2 = useGuildIdForChannelRoute;
+    const guildIdForDirectNavigation = obj2.getGuildIdForDirectNavigation(channel, "transitionToChannelFromDirectNavigation");
+    preloadChannelDefault(channel.guild_id, channel.id);
+    const transitionTo = router_utils.transitionTo;
+    const obj = { openChannel: true };
+    router_utils;
+    const CHANNELResult = Routes.CHANNEL(guildIdForDirectNavigation, channel.id);
+    const merged = Object.assign(openTextInVoiceIfVoiceChannel);
+    transitionTo(CHANNELResult, obj);
+    let prop;
+    const tmp5 = importDefault;
+    if (openTextInVoiceIfVoiceChannel != null) {
+      prop = openTextInVoiceIfVoiceChannel.openTextInVoiceIfVoiceChannel;
+    }
+    if (prop) {
+      prop = channel.isGuildVocal();
+    }
+    if (prop) {
+      const tmp5Result = tmp5(5890);
+      tmp5Result.updateChatOpen(channel.id, true);
+    }
+    return guildIdForDirectNavigation;
   }
 }
 export function transitionToThread(channel, arg1) {
@@ -98,7 +125,7 @@ export function tryTransitionToThreadMessage(parentChannelId, threadId, messageI
         prop = channel1.isGuildVocal();
       }
       if (prop) {
-        const tmp21Result = tmp21(5874);
+        const tmp21Result = tmp21(5890);
         tmp21Result.updateChatOpen(channel1.id, true);
       }
     }
@@ -116,6 +143,16 @@ export function transitionToMessage(id, id2, arg2) {
     const merged = Object.assign(arg2);
     transitionTo(CHANNELResult, obj2);
   }
+}
+export function transitionToMessageFromDirectNavigation(id, arg1, arg2) {
+  const obj = useGuildIdForChannelRoute;
+  const guildIdForDirectNavigation = obj.getGuildIdForDirectNavigation(id, "transitionToMessageFromDirectNavigation");
+  const transitionTo = router_utils.transitionTo;
+  const obj2 = { openChannel: true };
+  router_utils;
+  const CHANNELResult = Routes.CHANNEL(guildIdForDirectNavigation, id.id, arg1);
+  const merged = Object.assign(arg2);
+  transitionTo(CHANNELResult, obj2);
 }
 export function transitionToStaticChannelRoute(guildId, channelId, arg2) {
   const transitionTo = router_utils.transitionTo;

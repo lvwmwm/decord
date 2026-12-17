@@ -1,17 +1,17 @@
-// Module ID: 20964
-// Function ID: 20965
+// Module ID: 21012
+// Function ID: 21013
 // Name: useLinkedGameOrganizationManagement
-// Dependencies: [19, 5241, 5217, 5242, 5252, 1390, 1071, 7743, 12339, 20965, 504, 20726, 5927, 2]
+// Dependencies: [19, 5246, 5222, 5247, 5257, 1391, 1071, 7758, 12350, 21013, 504, 20755, 5943, 2]
 // Exports: default
 
-// Module 20964 (useLinkedGameOrganizationManagement)
+// Module 21012 (useLinkedGameOrganizationManagement)
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
-import GuildChannelStore from "GuildChannelStore" /* 5241 */;
-import GuildRoleStore from "GuildRoleStore" /* 5217 */;
-import PermissionStore from "PermissionStore" /* 5242 */;
-import RelationshipStore from "RelationshipStore" /* 5252 */;
-import UserStore from "UserStore" /* 1390 */;
+import GuildChannelStore from "GuildChannelStore" /* 5246 */;
+import GuildRoleStore from "GuildRoleStore" /* 5222 */;
+import PermissionStore from "PermissionStore" /* 5247 */;
+import RelationshipStore from "RelationshipStore" /* 5257 */;
+import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

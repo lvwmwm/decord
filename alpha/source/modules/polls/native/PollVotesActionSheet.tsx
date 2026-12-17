@@ -1,35 +1,35 @@
-// Module ID: 12247
-// Function ID: 12248
+// Module ID: 12258
+// Function ID: 12259
 // Name: PollVotesActionSheet
-// Dependencies: [32, 5, 19, 17, 5311, 6188, 5162, 6238, 1390, 21, 5310, 575, 504, 1417, 7703, 8642, 6794, 1114, 6936, 5831, 8530, 7094, 12248, 7737, 12254, 11641, 8533, 5926, 5365, 6927, 1189, 9379, 5882, 1660, 5857, 7697, 6120, 6027, 5317, 12255, 12256, 7764, 5740, 7723, 2]
+// Dependencies: [32, 5, 19, 17, 5316, 6203, 5167, 6253, 1391, 21, 5315, 575, 504, 1418, 7718, 8652, 6809, 1114, 6951, 5846, 8540, 7109, 12259, 7752, 12265, 11651, 8543, 5942, 5370, 6942, 1189, 9389, 5898, 1661, 5872, 7712, 6135, 6042, 5322, 12266, 12267, 7779, 5755, 7738, 2]
 // Exports: default
 
-// Module 12247 (PollVotesActionSheet)
+// Module 12258 (PollVotesActionSheet)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
-import shared from "shared" /* 5317 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
-import timing_timing from "timing/timing" /* 5857 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5882 */;
-import FastImageDefault from "FastImage" /* 6027 */;
-import useThemeDefault from "useTheme" /* 6120 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6794 */;
-import EmojiDefault from "Emoji" /* 7703 */;
-import PollsUtils from "PollsUtils" /* 8530 */;
-import PollTextUtils from "PollTextUtils" /* 8642 */;
-import formatPollMessageChatData from "formatPollMessageChatData" /* 12248 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
+import shared from "shared" /* 5322 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
+import timing_timing from "timing/timing" /* 5872 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5898 */;
+import FastImageDefault from "FastImage" /* 6042 */;
+import useThemeDefault from "useTheme" /* 6135 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6809 */;
+import EmojiDefault from "Emoji" /* 7718 */;
+import PollsUtils from "PollsUtils" /* 8540 */;
+import PollTextUtils from "PollTextUtils" /* 8652 */;
+import formatPollMessageChatData from "formatPollMessageChatData" /* 12259 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5311 */;
-import EmojiStore from "EmojiStore" /* 6188 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import MessageStore from "MessageStore" /* 6238 */;
-import UserStore from "UserStore" /* 1390 */;
+import AccessibilityStore from "AccessibilityStore" /* 5316 */;
+import EmojiStore from "EmojiStore" /* 6203 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import MessageStore from "MessageStore" /* 6253 */;
+import UserStore from "UserStore" /* 1391 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let c2, item, set, user;
@@ -195,7 +195,7 @@ function PollVotesHeader(message) {
           let obj = { value, done: true };
           return obj;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -309,11 +309,11 @@ function PollVotesHeader(message) {
               }
               ref2.current = true;
               c3 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             }
           }
           c3 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         } catch (tmp29) {
           c3 = 3;
           throw tmp29;
@@ -497,17 +497,17 @@ function NoResults() {
   const tmp5 = gesture;
   const tmp6 = metroRequire;
   if (obj3.isThemeDark(tmp4)) {
-    tmp2Result = tmp2(12255);
+    tmp2Result = tmp2(12266);
   } else {
-    tmp2Result = tmp2(12256);
+    tmp2Result = tmp2(12267);
   }
   items = [map1(tmp8, obj2), , ];
   const obj4 = { style: tmp.noResultsTitle, variant: "heading-sm/semibold", color: "mobile-text-heading-primary", children: intl.string(intl3.t.vhQK3o) };
-  const Text = tmp9(5831).Text;
+  const Text = tmp9(5846).Text;
   intl = tmp9(1114).intl;
   items[1] = map1(Text, obj4);
   const obj5 = { style: tmp.noResultsSubtitle, variant: "body-sm/semibold", color: "text-default", children: intl2.string(intl3.t.bwytdh) };
-  const Text2 = tmp9(5831).Text;
+  const Text2 = tmp9(5846).Text;
   intl2 = tmp9(1114).intl;
   items[2] = map1(Text2, obj5);
   return tmp5(tmp6, obj);

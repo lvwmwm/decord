@@ -1,14 +1,14 @@
-// Module ID: 14099
-// Function ID: 14100
+// Module ID: 14136
+// Function ID: 14137
 // Name: BadgeUtils
-// Dependencies: [8866, 8867, 1114, 8983, 2160, 2]
+// Dependencies: [8876, 8877, 1114, 8993, 2161, 2]
 // Exports: findTier, getAlwaysVisibleCopy, getBadgeUnlockLabel, getDirectoryBadges, getDisplayTier, getLegacyDescriptionByBadgeId, getLegacyIconUrlByBadgeId, getProfileBadgeLabel, getTierRowSubtitle, groupCustomizableBadges, isPersonalizationGatedBadge
 
-// Module 14099 (BadgeUtils)
+// Module 14136 (BadgeUtils)
 import intl2 from "intl" /* 1114 */;
-import Constants from "Constants" /* 8866 */;
-import BadgeId from "BadgeId" /* 8867 */;
-import BadgeIdResolution from "BadgeIdResolution" /* 8983 */;
+import Constants from "Constants" /* 8876 */;
+import BadgeId from "BadgeId" /* 8877 */;
+import BadgeIdResolution from "BadgeIdResolution" /* 8993 */;
 import size from "module_2" /* 2 */;
 
 let map;
@@ -115,7 +115,7 @@ export function getProfileBadgeLabel(description, info_label) {
     const obj = BadgeIdResolution;
     const tmp = require;
     if (!obj.isLegacyBadgeId(info_label.badge_id)) {
-      tmp(2160);
+      tmp(2161);
     }
     return info_label;
   }

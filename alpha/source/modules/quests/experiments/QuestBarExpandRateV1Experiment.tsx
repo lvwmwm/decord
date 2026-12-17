@@ -1,11 +1,11 @@
-// Module ID: 17439
-// Function ID: 17440
+// Module ID: 17475
+// Function ID: 17476
 // Name: QuestBarExpandRateV1Experiment
-// Dependencies: [1454, 2]
+// Dependencies: [1455, 2]
 // Exports: useQuestBarExpandRateV1Config
 
-// Module 17439 (QuestBarExpandRateV1Experiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 17475 (QuestBarExpandRateV1Experiment)
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 let obj = { name: "2026-11-quest-bar-expand-rate-asset-cta", kind: "user", defaultConfig: { squareAsset: "default", rewardMessage: "generic" }, variations: { 0: { squareAsset: "default", rewardMessage: "generic" }, 1: { squareAsset: "reward", rewardMessage: "generic" }, 2: { squareAsset: "reward", rewardMessage: "orbAmount" }, 3: { squareAsset: "reward", rewardMessage: "bountyIllustration" }, 4: { squareAsset: "advertiser", rewardMessage: "orbAmount" }, 5: { squareAsset: "advertiser", rewardMessage: "bountyIllustration" } } };

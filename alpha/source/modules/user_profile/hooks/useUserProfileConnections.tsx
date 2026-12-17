@@ -1,12 +1,12 @@
-// Module ID: 16045
-// Function ID: 16046
+// Module ID: 16085
+// Function ID: 16086
 // Name: useUserProfileConnections
-// Dependencies: [19, 7923, 9866, 504, 7548, 2]
+// Dependencies: [19, 7939, 9876, 504, 7563, 2]
 // Exports: default
 
-// Module 16045 (useUserProfileConnections)
+// Module 16085 (useUserProfileConnections)
 import react from "react" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 7923 */;
+import UserProfileStore from "UserProfileStore" /* 7939 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

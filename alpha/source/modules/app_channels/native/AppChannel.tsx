@@ -1,31 +1,31 @@
-// Module ID: 19698
-// Function ID: 19699
+// Module ID: 19729
+// Function ID: 19730
 // Name: AppChannel
-// Dependencies: [19, 17, 19699, 21, 5310, 575, 2028, 11792, 7423, 19362, 19700, 16578, 19361, 19363, 7807, 5871, 19366, 16587, 19703, 7964, 19704, 19707, 1114, 7738, 6027, 1417, 10968, 5845, 5502, 19708, 9193, 11016, 19709, 11758, 2]
+// Dependencies: [19, 17, 19730, 21, 5315, 575, 2029, 11802, 7438, 19396, 19731, 16617, 19395, 12560, 7822, 5886, 12562, 12566, 19734, 7980, 19735, 19738, 1114, 7753, 6042, 1418, 10978, 5860, 5508, 19739, 9203, 11026, 19740, 11768, 2]
 // Exports: default
 
-// Module 19698 (AppChannel)
+// Module 19729 (AppChannel)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1114 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5502 */;
-import transitionToChannel from "transitionToChannel" /* 5871 */;
-import FastImageDefault from "FastImage" /* 6027 */;
-import ApplicationActionCreators from "ApplicationActionCreators" /* 7738 */;
-import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7964 */;
-import openChannelSecondaryViewChat from "openChannelSecondaryViewChat" /* 9193 */;
-import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 10968 */;
-import conjureDMAppChannel from "conjureDMAppChannel" /* 11016 */;
-import useChannelContentGate from "useChannelContentGate" /* 11758 */;
-import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19362 */;
-import ConjureFrameUpdateStore from "ConjureFrameUpdateStore" /* 19699 */;
-import FrameSurfaceState from "FrameSurfaceState" /* 19707 */;
-import useAppChannelClosedDefault from "useAppChannelClosed" /* 19708 */;
-import useChannelAppFrameTeardownDefault from "useChannelAppFrameTeardown" /* 19709 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5508 */;
+import transitionToChannel from "transitionToChannel" /* 5886 */;
+import FastImageDefault from "FastImage" /* 6042 */;
+import ApplicationActionCreators from "ApplicationActionCreators" /* 7753 */;
+import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7980 */;
+import openChannelSecondaryViewChat from "openChannelSecondaryViewChat" /* 9203 */;
+import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 10978 */;
+import conjureDMAppChannel from "conjureDMAppChannel" /* 11026 */;
+import useChannelContentGate from "useChannelContentGate" /* 11768 */;
+import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19396 */;
+import ConjureFrameUpdateStore from "ConjureFrameUpdateStore" /* 19730 */;
+import FrameSurfaceState from "FrameSurfaceState" /* 19738 */;
+import useAppChannelClosedDefault from "useAppChannelClosed" /* 19739 */;
+import useChannelAppFrameTeardownDefault from "useChannelAppFrameTeardown" /* 19740 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size_mod from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -189,7 +189,7 @@ function ClosedAppChannel(arg0) {
     name = data.name;
   }
   obj15 = { text: intl.string(intl6.t.PPYvuv), onPress: onLaunch };
-  Button = tmp2(5845).Button;
+  Button = tmp2(5860).Button;
   intl = tmp2(1114).intl;
   return metroRequire(FrameSurfaceExplanation, obj14);
 }
@@ -256,7 +256,7 @@ export default function ConnectedAppChannel(channel) {
     result = tmpResult2.renderChannelContentGate(channelContentGate);
   } else if (null == application_id) {
     const obj2 = { heading: intl.string(intl6.t.tU5fiM), description: intl2.string(intl6.t.E94mJf) };
-    const FrameSurfaceExplanation = tmp(19707).FrameSurfaceExplanation;
+    const FrameSurfaceExplanation = tmp(19738).FrameSurfaceExplanation;
     intl = tmp(1114).intl;
     intl2 = tmp(1114).intl;
     result = metroRequire(FrameSurfaceExplanation, obj2);

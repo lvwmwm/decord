@@ -1,21 +1,21 @@
-// Module ID: 6824
-// Function ID: 6825
+// Module ID: 6839
+// Function ID: 6840
 // Name: PlatformMarkupRules
-// Dependencies: [17, 6825, 6902, 2159, 1114, 5256, 2075, 6919, 6806, 1417, 6807, 6810, 2]
+// Dependencies: [17, 6840, 6917, 2160, 1114, 5261, 2076, 6934, 6821, 1418, 6822, 6825, 2]
 // Exports: decorateWithIcon, hydrateGameMention
 
-// Module 6824 (PlatformMarkupRules)
+// Module 6839 (PlatformMarkupRules)
 import react_native from "react-native" /* 17 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
-import _modDef2075 from "module_2075" /* 2075 */;
-import getGameMediaRefURLDefault from "getGameMediaRefURL" /* 2159 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5256 */;
-import MarkupTextRuleDefault from "MarkupTextRule" /* 6806 */;
-import MarkupChannelMentionRuleDefault from "MarkupChannelMentionRule" /* 6807 */;
-import MarkupAttachmentLinkRuleDefault from "MarkupAttachmentLinkRule" /* 6810 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6825 */;
-import useGameMentionData from "useGameMentionData" /* 6902 */;
-import MarkupInvisibleUnicode from "MarkupInvisibleUnicode" /* 6919 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
+import _modDef2076 from "module_2076" /* 2076 */;
+import getGameMediaRefURLDefault from "getGameMediaRefURL" /* 2160 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5261 */;
+import MarkupTextRuleDefault from "MarkupTextRule" /* 6821 */;
+import MarkupChannelMentionRuleDefault from "MarkupChannelMentionRule" /* 6822 */;
+import MarkupAttachmentLinkRuleDefault from "MarkupAttachmentLinkRule" /* 6825 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6840 */;
+import useGameMentionData from "useGameMentionData" /* 6917 */;
+import MarkupInvisibleUnicode from "MarkupInvisibleUnicode" /* 6934 */;
 import size from "module_2" /* 2 */;
 
 let resolveAssetSource;
@@ -23,7 +23,7 @@ let resolveAssetSource;
 let obj2;
 let obj3;
 let obj4;
-const f92997 = (type) => {
+const f93199 = (type) => {
   let uri;
   let tmp = type;
   if ("channel" === type.type) {
@@ -114,7 +114,7 @@ let obj = {
             const items = [content];
             arr2 = items;
           }
-          mapped = arr2.map(f92997);
+          mapped = arr2.map(f93199);
         }
       }
       const inContent = parsed.inContent;
@@ -128,7 +128,7 @@ let obj = {
             const items1 = [inContent];
             arr4 = items1;
           }
-          mapped1 = arr4.map(f92997);
+          mapped1 = arr4.map(f93199);
         }
       }
       return obj;
@@ -175,7 +175,7 @@ let obj = {
             const items = [content];
             arr2 = items;
           }
-          mapped = arr2.map(f92997);
+          mapped = arr2.map(f93199);
         }
       }
       const inContent = parsed.inContent;
@@ -189,7 +189,7 @@ let obj = {
             const items1 = [inContent];
             arr4 = items1;
           }
-          mapped1 = arr4.map(f92997);
+          mapped1 = arr4.map(f93199);
         }
       }
       return obj;
@@ -214,7 +214,7 @@ let obj = {
             const items = [content];
             arr2 = items;
           }
-          mapped = arr2.map(f92997);
+          mapped = arr2.map(f93199);
         }
       }
       const inContent = parsed.inContent;
@@ -228,7 +228,7 @@ let obj = {
             const items1 = [inContent];
             arr4 = items1;
           }
-          mapped1 = arr4.map(f92997);
+          mapped1 = arr4.map(f93199);
         }
       }
       return obj;
@@ -252,7 +252,7 @@ obj2 = {
     return { type: "text", content: "" };
   }
 };
-let merged = Object.assign(_modDef2075.defaultRules.escape);
+let merged = Object.assign(_modDef2076.defaultRules.escape);
 obj3 = {
   order: MarkupTextRuleDefault.order,
   requiredFirstCharacters: ["<"],
@@ -306,7 +306,7 @@ export function decorateWithIcon(content) {
         const items = [content];
         arr2 = items;
       }
-      mapped = arr2.map(f92997);
+      mapped = arr2.map(f93199);
     }
   }
   return mapped;

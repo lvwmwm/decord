@@ -1,19 +1,19 @@
-// Module ID: 19620
-// Function ID: 19621
+// Module ID: 19651
+// Function ID: 19652
 // Name: conjureComposerPills
-// Dependencies: [32, 17, 1390, 19241, 11064, 5365, 19384, 1114, 4451, 12593, 2]
+// Dependencies: [32, 17, 1391, 19275, 11074, 5370, 19415, 1114, 4454, 12657, 2]
 // Exports: conjureFilePillIcon, conjurePillNodes, conjurePillText, conjureUserPillLabel, decodeConjurePills, encodeConjurePills
 
-// Module 19620 (conjureComposerPills)
+// Module 19651 (conjureComposerPills)
 import react_native from "react-native" /* 17 */;
 import intl2 from "intl" /* 1114 */;
-import _modDef4451 from "module_4451" /* 4451 */;
-import UserUtils from "UserUtils" /* 5365 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11064 */;
-import ChatInputParser from "ChatInputParser" /* 12593 */;
+import _modDef4454 from "module_4454" /* 4454 */;
+import UserUtils from "UserUtils" /* 5370 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11074 */;
+import ChatInputParser from "ChatInputParser" /* 12657 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import UserStore from "UserStore" /* 1390 */;
-import ConjureStoredAttachmentStore from "ConjureStoredAttachmentStore" /* 19241 */;
+import UserStore from "UserStore" /* 1391 */;
+import ConjureStoredAttachmentStore from "ConjureStoredAttachmentStore" /* 19275 */;
 import size from "module_2" /* 2 */;
 
 let map, set;
@@ -67,7 +67,7 @@ export function conjureUserPillLabel(id) {
 export function decodeConjurePills(draft) {
   map = new Map();
   let obj = {
-    text: draft.replace(map(19384).CONJURE_ANY_MENTION, (raw, arg1, arg2) => {
+    text: draft.replace(map(19415).CONJURE_ANY_MENTION, (raw, arg1, arg2) => {
       let combined;
       let uri;
       if (null != arg1) {
@@ -87,7 +87,7 @@ export function decodeConjurePills(draft) {
         }
         if (combined == null) {
           const intl = intl2.intl;
-          combined = intl.string(_modDef4451.ff9Q4C);
+          combined = intl.string(_modDef4454.ff9Q4C);
         }
       }
       const combined1 = "\u2060" + combined;

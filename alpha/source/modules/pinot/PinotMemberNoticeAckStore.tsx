@@ -1,9 +1,9 @@
-// Module ID: 11882
-// Function ID: 11883
+// Module ID: 11892
+// Function ID: 11893
 // Name: PinotMemberNoticeAckStore
 // Dependencies: [504, 572, 2]
 
-// Module 11882 (PinotMemberNoticeAckStore)
+// Module 11892 (PinotMemberNoticeAckStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

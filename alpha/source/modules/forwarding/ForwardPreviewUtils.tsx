@@ -1,12 +1,12 @@
-// Module ID: 14856
-// Function ID: 14857
+// Module ID: 14895
+// Function ID: 14896
 // Name: ForwardPreviewUtils
-// Dependencies: [5242, 504, 6623, 2]
+// Dependencies: [5247, 504, 6638, 2]
 // Exports: useForwardPreviewContent
 
-// Module 14856 (ForwardPreviewUtils)
-import EmbedUtils from "EmbedUtils" /* 6623 */;
-import PermissionStore from "PermissionStore" /* 5242 */;
+// Module 14895 (ForwardPreviewUtils)
+import EmbedUtils from "EmbedUtils" /* 6638 */;
+import PermissionStore from "PermissionStore" /* 5247 */;
 import size from "module_2" /* 2 */;
 
 let set;

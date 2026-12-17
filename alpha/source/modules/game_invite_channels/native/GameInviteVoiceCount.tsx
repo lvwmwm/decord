@@ -1,16 +1,16 @@
-// Module ID: 12628
-// Function ID: 12629
+// Module ID: 12694
+// Function ID: 12695
 // Name: GameInviteVoiceCount
-// Dependencies: [19, 17, 5516, 21, 5310, 504, 6896, 575, 5831, 2]
+// Dependencies: [19, 17, 5522, 21, 5315, 504, 6911, 575, 5846, 2]
 // Exports: default
 
-// Module 12628 (GameInviteVoiceCount)
+// Module 12694 (GameInviteVoiceCount)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5516 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5522 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -32,10 +32,10 @@ export default function GameInviteVoiceCount(channel) {
   if (0 !== stateFromStores) {
     const obj2 = { style: tmp.container, children: items2 };
     const obj3 = { size: "xs", color: nativeDefault.colors.ICON_FEEDBACK_POSITIVE };
-    const VoiceNormalIcon = tmp2(6896).VoiceNormalIcon;
+    const VoiceNormalIcon = tmp2(6911).VoiceNormalIcon;
     items2 = [closure_5(VoiceNormalIcon, obj3), ];
     const obj4 = { variant: "body-sm/medium", color: "text-feedback-positive", children: stateFromStores };
-    items2[1] = closure_5(channel(5831).Text, obj4);
+    items2[1] = closure_5(channel(5846).Text, obj4);
     tmp5 = closure_6(View, obj2);
   }
   return tmp5;

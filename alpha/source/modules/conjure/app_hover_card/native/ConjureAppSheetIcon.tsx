@@ -1,17 +1,17 @@
-// Module ID: 13996
-// Function ID: 13997
+// Module ID: 12551
+// Function ID: 12552
 // Name: ConjureAppSheetIcon
-// Dependencies: [19, 17, 21, 5310, 575, 10968, 6027, 1417, 2]
+// Dependencies: [19, 17, 21, 5315, 575, 10978, 6042, 1418, 2]
 // Exports: default
 
-// Module 13996 (ConjureAppSheetIcon)
+// Module 12551 (ConjureAppSheetIcon)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
-import FastImageDefault from "FastImage" /* 6027 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
+import FastImageDefault from "FastImage" /* 6042 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size_mod from "module_2" /* 2 */;
 
 const View = react_native.View;

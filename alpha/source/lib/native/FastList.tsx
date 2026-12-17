@@ -1,17 +1,17 @@
-// Module ID: 7513
-// Function ID: 7514
+// Module ID: 7528
+// Function ID: 7529
 // Name: FastList
-// Dependencies: [109, 32, 19, 17, 21, 12, 558, 6781, 5831, 1382, 1660, 7514, 7066, 7515, 2]
+// Dependencies: [109, 32, 19, 17, 21, 12, 558, 6796, 5846, 1382, 1661, 7529, 7081, 7530, 2]
 // Exports: getItemSizeOverrideKey
 
-// Module 7513 (FastList)
+// Module 7528 (FastList)
 import _modDef12 from "module_12" /* 12 */;
 import shallowEqual from "shallowEqual" /* 558 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import _mod1660 from "module_1660" /* 1660 */;
-import NativeViewDefault from "NativeView" /* 6781 */;
-import BottomSheetModal from "BottomSheetModal" /* 7066 */;
-import refObjectUnionAsPropDefault from "refObjectUnionAsProp" /* 7515 */;
+import _mod1661 from "module_1661" /* 1661 */;
+import NativeViewDefault from "NativeView" /* 6796 */;
+import BottomSheetModal from "BottomSheetModal" /* 7081 */;
+import refObjectUnionAsPropDefault from "refObjectUnionAsProp" /* 7530 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -21,7 +21,7 @@ import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 const shallowEqualDefault = shallowEqual;
-const module_1660 = _mod1660;
+const module_1661 = _mod1661;
 let _require, obj1, set, transform;
 
 let StyleSheet;
@@ -49,7 +49,7 @@ function FastListScrollWorklet(scrollViewRef) {
   scrollViewRef = scrollViewRef.scrollViewRef;
   let event;
   ({ scrollPosValue, horizontal, onScrollWorklet } = scrollViewRef);
-  obj = scrollViewRef(1660);
+  obj = scrollViewRef(1661);
   const mutable = obj.makeMutable(false);
   const items = [closure_29, horizontal, mutable, scrollPosValue, onScrollWorklet];
   let c0;
@@ -57,7 +57,7 @@ function FastListScrollWorklet(scrollViewRef) {
   let c2;
   let c3;
   [tmp2, tmp3, tmp4, tmp5, tmp6] = items;
-  const obj2 = scrollViewRef(1660);
+  const obj2 = scrollViewRef(1661);
   class FastListTsx2 {
     constructor(contentOffset) {
       contentOffset = contentOffset.contentOffset;
@@ -1102,9 +1102,9 @@ let closure_20 = react.memo(function FastListStickySectionRendererComponent(chil
     items1.push(1);
   }
   const items2 = [closure_19, scrollPosValue, , , , ];
-  const useAnimatedStyle = _mod1660.useAnimatedStyle;
-  _mod1660;
-  items2[2] = _mod1660.interpolate;
+  const useAnimatedStyle = _mod1661.useAnimatedStyle;
+  _mod1661;
+  items2[2] = _mod1661.interpolate;
   items2[3] = items;
   items2[4] = items1;
   items2[5] = horizontal;
@@ -1151,7 +1151,7 @@ let closure_20 = react.memo(function FastListStickySectionRendererComponent(chil
   const animatedStyle = useAnimatedStyle(FastListTsx1);
   const onlyResult = Children.only(children(section, fastListInstance, scrollPosValue, layoutStart));
   let style;
-  const View = module_1660.View;
+  const View = module_1661.View;
   const tmp20 = authStore;
   if (null != onlyResult) {
     if ("props" in onlyResult) {
@@ -2002,7 +2002,7 @@ class FastList extends PureComponent {
         const result2 = scrollPosValue.set(tmp8);
         self.scrollPosValue = scrollPosValue;
       } else {
-        const obj3 = _mod1660;
+        const obj3 = _mod1661;
         self.scrollPosValue = obj3.makeMutable(tmp8);
       }
       if (endImportTime > 0) {
@@ -2503,7 +2503,7 @@ class FastList extends PureComponent {
 const prototype4 = FastList.prototype;
 FastList.defaultProps = { batchesToRender: 12, contentInset: { top: 0, right: 0, left: 0, bottom: 0 }, disableRecyclingOnFullCompute: false, stickyHeaderFooter: false };
 let closure_29 = { code: "(function FastListTsx2(event){let[horizontal,workletMounted,scrollPosValue,onScrollWorklet]=this.__closure;const scrollPosition=!horizontal?event.contentOffset.y:event.contentOffset.x;const contentSize=!horizontal?event.contentSize.height:event.contentSize.width;if(contentSize===0&&!workletMounted.get())return;workletMounted.set(true);scrollPosValue.set(Math.min(scrollPosition,contentSize));if(onScrollWorklet!=null){const layoutSize=!horizontal?event.layoutMeasurement.height:event.layoutMeasurement.width;onScrollWorklet(scrollPosition,contentSize,layoutSize);}})" };
-const animatedComponent = module_1660.createAnimatedComponent(FastList);
+const animatedComponent = module_1661.createAnimatedComponent(FastList);
 let size = size_mod;
 let result = size.fileFinishedImporting("lib/native/FastList.tsx");
 

@@ -1,17 +1,17 @@
-// Module ID: 20043
-// Function ID: 20044
+// Module ID: 20074
+// Function ID: 20075
 // Name: ConjureHomeScreen
-// Dependencies: [32, 19, 17, 5885, 21, 5310, 575, 1508, 19272, 504, 19190, 19188, 5831, 1114, 4451, 5845, 2]
+// Dependencies: [32, 19, 17, 5901, 21, 5315, 575, 1509, 19307, 504, 19228, 19226, 5846, 1114, 4454, 5860, 2]
 // Exports: default
 
-// Module 20043 (ConjureHomeScreen)
+// Module 20074 (ConjureHomeScreen)
 import nativeDefault from "native" /* 575 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5885 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5901 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let c9;

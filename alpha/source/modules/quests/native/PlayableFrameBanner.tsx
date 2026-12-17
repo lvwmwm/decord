@@ -1,23 +1,23 @@
-// Module ID: 20048
-// Function ID: 20049
+// Module ID: 20079
+// Function ID: 20080
 // Name: PlayableFrameBanner
-// Dependencies: [5, 32, 19, 17327, 1071, 21, 3, 575, 5310, 1635, 504, 9955, 6051, 1109, 572, 9944, 9957, 6183, 9831, 6179, 17241, 17240, 2]
+// Dependencies: [5, 32, 19, 17363, 1071, 21, 3, 575, 5315, 1636, 504, 9965, 6066, 1109, 572, 9954, 9967, 6198, 9841, 6194, 17277, 17276, 2]
 // Exports: default
 
-// Module 20048 (PlayableFrameBanner)
+// Module 20079 (PlayableFrameBanner)
 import LoggerDefault from "Logger" /* 3 */;
 import Fragment from "Fragment" /* 21 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
-import QuestTypes from "QuestTypes" /* 6179 */;
-import PlayableTypes from "PlayableTypes" /* 9944 */;
+import QuestTypes from "QuestTypes" /* 6194 */;
+import PlayableTypes from "PlayableTypes" /* 9954 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import PlayableStore from "PlayableStore" /* 17327 */;
-import createStyles from "createStyles" /* 5310 */;
+import PlayableStore from "PlayableStore" /* 17363 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let ref2;
@@ -112,7 +112,7 @@ export default function PlayableFrameBanner(frameId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -180,7 +180,7 @@ export default function PlayableFrameBanner(frameId) {
           ref2.current = false;
         }
         ref2 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       } catch (tmp35) {
         if (0 === c4) {
           ref2 = 3;

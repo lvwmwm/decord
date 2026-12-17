@@ -1,14 +1,14 @@
-// Module ID: 16059
-// Function ID: 16060
+// Module ID: 16069
+// Function ID: 16070
 // Name: ProfileWidgetReadStateExperiment
-// Dependencies: [1249, 1390, 1454, 504, 2]
+// Dependencies: [1249, 1391, 1455, 504, 2]
 // Exports: ProfileWidgetReadStateExposure, useProfileWidgetReadStateConfigPeek
 
-// Module 16059 (ProfileWidgetReadStateExperiment)
+// Module 16069 (ProfileWidgetReadStateExperiment)
 import get_initialized from "get initialized" /* 504 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
-import UserStore from "UserStore" /* 1390 */;
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+import UserStore from "UserStore" /* 1391 */;
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 function getProfileWidgetReadStateConfigPeek() {

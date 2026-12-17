@@ -1,21 +1,24 @@
-// Module ID: 7804
-// Function ID: 7805
+// Module ID: 7819
+// Function ID: 7820
 // Name: safeTransitionTo
-// Dependencies: [5, 5174, 1071, 5875, 7805, 1100, 7806, 5739, 1114, 11148, 3155, 13876, 6090, 2]
-// Exports: default
+// Dependencies: [5, 5179, 1071, 5891, 7820, 1100, 7821, 5754, 1114, 11158, 3158, 13942, 6105, 2]
+// Exports: safeTransitionToForDirectNavigation
 
-// Module 7804 (safeTransitionTo)
+// Module 7819 (safeTransitionTo)
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1100 */;
-import LinkUtils from "LinkUtils" /* 5875 */;
-import DiceRollActionCreators from "DiceRollActionCreators" /* 7805 */;
-import isAccessibleChannelOrThreadPathDefault from "isAccessibleChannelOrThreadPath" /* 7806 */;
+import LinkUtils from "LinkUtils" /* 5891 */;
+import DiceRollActionCreators from "DiceRollActionCreators" /* 7820 */;
+import isAccessibleChannelOrThreadPathDefault from "isAccessibleChannelOrThreadPath" /* 7821 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildStore from "GuildStore" /* 5174 */;
+import GuildStore from "GuildStore" /* 5179 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6;
 
+function safeTransitionTo() {
+  return obj(...arguments);
+}
 let obj = function _safeTransitionTo() {
   obj = _asyncToGenerator(async (arg0, value) => {
     let closure_3;
@@ -40,7 +43,7 @@ let obj = function _safeTransitionTo() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -139,7 +142,7 @@ let obj = function _safeTransitionTo() {
             obj2.transitionTo(closure_0, closure_1);
           }
           c6 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
         if (null != c2) {
           if (null != c2.guildId) {
@@ -166,7 +169,7 @@ let obj = function _safeTransitionTo() {
         const maybePerformRoleSubscriptionUpsellRedirect = closure_132_1(closure_132_2[11]).maybePerformRoleSubscriptionUpsellRedirect;
         const tmp68 = closure_132_1(closure_132_2[11]);
         if (c2 == null) {
-          closure_2 = { guildId: "fileBytes" };
+          closure_2 = { guildId: "isArray" };
         }
         c5 = 2;
         c6 = 1;
@@ -183,6 +186,7 @@ let obj = function _safeTransitionTo() {
 const Routes = Constants.Routes;
 const result = size.fileFinishedImporting("modules/links/safeTransitionTo.native.tsx");
 
-export default function safeTransitionTo() {
-  return obj(...arguments);
-};
+export default safeTransitionTo;
+export function safeTransitionToForDirectNavigation(path, arg1) {
+  return safeTransitionTo(path, arg1);
+}

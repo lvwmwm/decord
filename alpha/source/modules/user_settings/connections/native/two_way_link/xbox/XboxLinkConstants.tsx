@@ -1,9 +1,9 @@
-// Module ID: 7990
-// Function ID: 7991
+// Module ID: 8006
+// Function ID: 8007
 // Name: XboxLinkConstants
 // Dependencies: [2]
 
-// Module 7990 (XboxLinkConstants)
+// Module 8006 (XboxLinkConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_settings/connections/native/two_way_link/xbox/XboxLinkConstants.tsx");

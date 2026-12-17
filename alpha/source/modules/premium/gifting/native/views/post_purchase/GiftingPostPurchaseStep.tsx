@@ -1,20 +1,20 @@
-// Module ID: 14076
-// Function ID: 14077
+// Module ID: 14113
+// Function ID: 14114
 // Name: GiftingPostPurchaseStep
-// Dependencies: [32, 19, 17, 1390, 21, 5310, 575, 14077, 6962, 1635, 1507, 10560, 7737, 7764, 504, 14078, 1114, 2991, 10557, 8121, 14080, 14084, 14086, 5845, 8730, 2]
+// Dependencies: [32, 19, 17, 1391, 21, 5315, 575, 14114, 6977, 1636, 1508, 10570, 7752, 7779, 504, 14115, 1114, 2994, 10567, 8129, 14117, 14121, 14123, 5860, 8740, 2]
 // Exports: default
 
-// Module 14076 (GiftingPostPurchaseStep)
+// Module 14113 (GiftingPostPurchaseStep)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
-import _modDef2991 from "module_2991" /* 2991 */;
-import utils_openGiftModal from "utils/openGiftModal" /* 10557 */;
+import _modDef2994 from "module_2994" /* 2994 */;
+import utils_openGiftModal from "utils/openGiftModal" /* 10567 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UserStore from "UserStore" /* 1390 */;
+import UserStore from "UserStore" /* 1391 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let currentUser, navigation;
@@ -81,7 +81,7 @@ export default function GiftingPostPurchaseStep(quantity) {
   const layoutEffect = react.useLayoutEffect(() => {
     let intl;
     const setOptions = navigation.setOptions;
-    const obj = { title: intl.formatToPlainString(_modDef2991.qDxWRO, { count: 1 }), headerTransparent: true, headerStyle };
+    const obj = { title: intl.formatToPlainString(_modDef2994.qDxWRO, { count: 1 }), headerTransparent: true, headerStyle };
     intl = intl2.intl;
     setOptions(obj);
   }, items1);

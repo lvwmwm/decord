@@ -1,19 +1,19 @@
-// Module ID: 15998
-// Function ID: 15999
+// Module ID: 16037
+// Function ID: 16038
 // Name: conjureServerWidgetConsent
-// Dependencies: [5, 7923, 15085, 1390, 10913, 15999, 7927, 15090, 15093, 1114, 15092, 4451, 1245, 15202, 5947, 7968, 1383, 2]
+// Dependencies: [5, 7939, 15126, 1391, 10923, 16038, 7943, 15131, 15134, 1114, 15133, 4454, 1245, 15243, 5963, 7984, 1383, 2]
 // Exports: addOwnConjureWidgetToProfile, getConjureServerWidgetConsentRequest, isLoadedProfile, isTurningOnConjureServerWidget
 
-// Module 15998 (conjureServerWidgetConsent)
+// Module 16037 (conjureServerWidgetConsent)
 import intl2 from "intl" /* 1114 */;
 import URLUtilsDefault from "URLUtils" /* 1383 */;
-import UserWidgetLimits from "UserWidgetLimits" /* 15092 */;
-import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 15093 */;
+import UserWidgetLimits from "UserWidgetLimits" /* 15133 */;
+import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 15134 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserProfileStore from "UserProfileStore" /* 7923 */;
-import WidgetStore from "WidgetStore" /* 15085 */;
-import UserStore from "UserStore" /* 1390 */;
-import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 10913 */;
+import UserProfileStore from "UserProfileStore" /* 7939 */;
+import WidgetStore from "WidgetStore" /* 15126 */;
+import UserStore from "UserStore" /* 1391 */;
+import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 10923 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -34,7 +34,7 @@ let obj = function _exchangeConsentCode() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -71,7 +71,7 @@ let obj = function _exchangeConsentCode() {
             project_id = value;
             if (project_id.ok) {
               c4 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             } else {
               const _Error = Error;
               const _HermesInternal = HermesInternal;
@@ -120,7 +120,7 @@ obj = function _addConjureWidgetToProfile() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -233,7 +233,7 @@ obj = function _addOwnConjureWidgetToProfile() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -315,7 +315,7 @@ obj = function _exchangeAndAdd() {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c7;
@@ -338,7 +338,7 @@ obj = function _exchangeAndAdd() {
             closure_5 = undefined;
             c8 = 1;
             c9 = 1;
-            return { value: "format", done: 1 };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === c8) {
           if (arg0 === 1) {
@@ -402,7 +402,7 @@ obj = function _exchangeAndAdd() {
               } else {
                 closure_133_12(c4);
                 c9 = 3;
-                return { value: "IconComponent", done: "IconComponent" };
+                return { value: "JSON", done: null };
               }
             }
           } else if (5 === c8) {
@@ -457,7 +457,7 @@ obj = function _finishTurnOn() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c7;
@@ -502,7 +502,7 @@ obj = function _finishTurnOn() {
           closure_133_9.delete(closure_0);
         }
         c9 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       } catch (tmp28) {
         closure_6 = tmp28;
         if (0 === c7) {

@@ -1,20 +1,20 @@
-// Module ID: 12723
-// Function ID: 12724
+// Module ID: 12789
+// Function ID: 12790
 // Name: AppealIngestionExternalLink
-// Dependencies: [19, 17, 21, 5310, 575, 6936, 6019, 5831, 1189, 8408, 2]
+// Dependencies: [19, 17, 21, 5315, 575, 6951, 6034, 5846, 1189, 8418, 2]
 // Exports: default
 
-// Module 12723 (AppealIngestionExternalLink)
+// Module 12789 (AppealIngestionExternalLink)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import LinkingDefault from "Linking" /* 6019 */;
-import Pressables from "Pressables" /* 6936 */;
-import AssetRegistry from "AssetRegistry" /* 8408 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import LinkingDefault from "Linking" /* 6034 */;
+import Pressables from "Pressables" /* 6951 */;
+import AssetRegistry from "AssetRegistry" /* 8418 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

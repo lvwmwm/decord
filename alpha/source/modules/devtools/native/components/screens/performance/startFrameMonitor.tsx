@@ -1,10 +1,10 @@
-// Module ID: 18042
-// Function ID: 18043
+// Module ID: 18078
+// Function ID: 18079
 // Name: startFrameMonitor
 // Dependencies: [2]
 // Exports: startFrameMonitor
 
-// Module 18042 (startFrameMonitor)
+// Module 18078 (startFrameMonitor)
 import size from "module_2" /* 2 */;
 
 let closure_3, closure_4;

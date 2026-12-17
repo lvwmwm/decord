@@ -1,18 +1,18 @@
-// Module ID: 20057
-// Function ID: 20058
+// Module ID: 20088
+// Function ID: 20089
 // Name: OrbsArcadeFrameHeaderInfo
-// Dependencies: [19, 17, 2172, 17283, 21, 5310, 575, 5850, 504, 9636, 5831, 10528, 2]
+// Dependencies: [19, 17, 2173, 17319, 21, 5315, 575, 5865, 504, 9646, 5846, 10538, 2]
 // Exports: default
 
-// Module 20057 (OrbsArcadeFrameHeaderInfo)
+// Module 20088 (OrbsArcadeFrameHeaderInfo)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ButtonConstants from "ButtonConstants" /* 5850 */;
+import ButtonConstants from "ButtonConstants" /* 5865 */;
 import react from "react" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2172 */;
-import OrbsArcadeStore from "OrbsArcadeStore" /* 17283 */;
+import ApplicationStore from "ApplicationStore" /* 2173 */;
+import OrbsArcadeStore from "OrbsArcadeStore" /* 17319 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;

@@ -1,20 +1,20 @@
-// Module ID: 10035
-// Function ID: 10036
+// Module ID: 10045
+// Function ID: 10046
 // Name: CallBarAction
-// Dependencies: [19, 17, 10004, 21, 5307, 575, 5310, 10036, 6936, 10037, 6027, 5831, 2]
+// Dependencies: [19, 17, 10014, 21, 5312, 575, 5315, 10046, 6951, 10047, 6042, 5846, 2]
 // Exports: NotifiedActionButton, PrimaryActionButton, ToggledActionButton
 
-// Module 10035 (CallBarAction)
+// Module 10045 (CallBarAction)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import Pressables from "Pressables" /* 6936 */;
-import ChannelCallStore from "ChannelCallStore" /* 10004 */;
-import CircleWithCutoutUtils from "CircleWithCutoutUtils" /* 10037 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import Pressables from "Pressables" /* 6951 */;
+import ChannelCallStore from "ChannelCallStore" /* 10014 */;
+import CircleWithCutoutUtils from "CircleWithCutoutUtils" /* 10047 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import ColorUtils from "ColorUtils" /* 5307 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import ColorUtils from "ColorUtils" /* 5312 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -108,7 +108,7 @@ class ActionButton {
       cloneElementResult = tmp10(IconComponent, obj6);
     } else {
       const obj7 = { source, style: imageStyle };
-      cloneElementResult = tmp10(tmp2(6027), obj7);
+      cloneElementResult = tmp10(tmp2(6042), obj7);
     }
     items1[1] = closure_6(View, obj4);
     let tmp10Result = null;

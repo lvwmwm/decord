@@ -1,16 +1,16 @@
-// Module ID: 15896
-// Function ID: 15897
+// Module ID: 15934
+// Function ID: 15935
 // Name: UserProfileTextButtonGroup
-// Dependencies: [19, 17, 7789, 21, 5310, 1501, 2]
+// Dependencies: [19, 17, 7804, 21, 5315, 1502, 2]
 // Exports: default
 
-// Module 15896 (UserProfileTextButtonGroup)
+// Module 15934 (UserProfileTextButtonGroup)
 import react_native from "react-native" /* 17 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1501 */;
-import Constants from "Constants" /* 7789 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
+import Constants from "Constants" /* 7804 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

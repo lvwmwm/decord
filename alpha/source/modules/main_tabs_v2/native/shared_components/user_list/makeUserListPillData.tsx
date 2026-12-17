@@ -1,13 +1,13 @@
-// Module ID: 10694
-// Function ID: 10695
+// Module ID: 10704
+// Function ID: 10705
 // Name: makeUserListPillData
-// Dependencies: [19, 21, 5365, 1189, 2]
+// Dependencies: [19, 21, 5370, 1189, 2]
 // Exports: default
 
-// Module 10694 (makeUserListPillData)
+// Module 10704 (makeUserListPillData)
 import Fragment from "Fragment" /* 21 */;
 import native from "native" /* 1189 */;
-import UserUtilsDefault from "UserUtils" /* 5365 */;
+import UserUtilsDefault from "UserUtils" /* 5370 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,9 +1,9 @@
-// Module ID: 9522
-// Function ID: 9523
+// Module ID: 9532
+// Function ID: 9533
 // Name: GameProfileConstants
 // Dependencies: [2]
 
-// Module 9522 (GameProfileConstants)
+// Module 9532 (GameProfileConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/game_profile/GameProfileConstants.tsx");

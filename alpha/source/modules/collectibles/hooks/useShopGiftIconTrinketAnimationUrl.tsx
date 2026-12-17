@@ -1,16 +1,16 @@
-// Module ID: 14956
-// Function ID: 14957
+// Module ID: 14997
+// Function ID: 14998
 // Name: useShopGiftIconTrinketAnimationUrl
-// Dependencies: [10499, 9717, 2160, 2]
+// Dependencies: [10509, 9727, 2161, 2]
 // Exports: useShopGiftIconTrinketAnimationUrl
 
-// Module 14956 (useShopGiftIconTrinketAnimationUrl)
-import MarketingSurfaceType from "MarketingSurfaceType" /* 9717 */;
-import usePromotionMarketingSurface from "usePromotionMarketingSurface" /* 10499 */;
+// Module 14997 (useShopGiftIconTrinketAnimationUrl)
+import MarketingSurfaceType from "MarketingSurfaceType" /* 9727 */;
+import usePromotionMarketingSurface from "usePromotionMarketingSurface" /* 10509 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const StringUtils = tmp(2160);
+const StringUtils = tmp(2161);
 const result = size.fileFinishedImporting("modules/collectibles/hooks/useShopGiftIconTrinketAnimationUrl.tsx");
 
 export function useShopGiftIconTrinketAnimationUrl() {

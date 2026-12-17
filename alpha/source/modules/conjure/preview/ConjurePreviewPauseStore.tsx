@@ -1,9 +1,9 @@
-// Module ID: 7965
-// Function ID: 7966
+// Module ID: 7981
+// Function ID: 7982
 // Name: ConjurePreviewPauseStore
 // Dependencies: [504, 572, 2]
 
-// Module 7965 (ConjurePreviewPauseStore)
+// Module 7981 (ConjurePreviewPauseStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

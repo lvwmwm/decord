@@ -1,16 +1,19 @@
-// Module ID: 5485
-// Function ID: 5486
+// Module ID: 5491
+// Function ID: 5492
 // Name: useWindowSizeClassifier
-// Dependencies: [5486, 2]
-// Exports: default, getWindowSizeClassifier
+// Dependencies: [5492, 1502, 2]
+// Exports: default, getWindowHeightClassifier, getWindowSizeClassifier, useWindowHeightClassifier
 
-// Module 5485 (useWindowSizeClassifier)
-import useBaseAppContainerDimensions from "useBaseAppContainerDimensions" /* 5486 */;
+// Module 5491 (useWindowSizeClassifier)
+import useWindowDimensions from "useWindowDimensions" /* 1502 */;
+import useBaseAppContainerDimensions from "useBaseAppContainerDimensions" /* 5492 */;
 import size from "module_2" /* 2 */;
 
+const useWindowDimensionsDefault = useWindowDimensions;
 const useBaseAppContainerDimensionsDefault = useBaseAppContainerDimensions;
 
 const WindowSizeClassifier = { SMALL: 0, [0]: "SMALL", NORMAL: 1, [1]: "NORMAL", LARGE: 2, [2]: "LARGE", XLARGE: 3, [3]: "XLARGE" };
+const obj2 = { COMPACT: 0, [0]: "COMPACT", REGULAR: 1, [1]: "REGULAR" };
 const result = size.fileFinishedImporting("modules/screen/native/useWindowSizeClassifier.tsx");
 
 export default function useWindowSizeClassifier() {
@@ -30,6 +33,7 @@ export default function useWindowSizeClassifier() {
 export const WINDOW_SIZE_THRESHOLD_SMALL = 360;
 export const WINDOW_SIZE_THRESHOLD_LARGE = 600;
 export const WINDOW_SIZE_THRESHOLD_XLARGE = 840;
+export const WINDOW_HEIGHT_THRESHOLD_COMPACT = 480;
 export { WindowSizeClassifier };
 export function getWindowSizeClassifier() {
   let XLARGE;
@@ -45,4 +49,24 @@ export function getWindowSizeClassifier() {
     XLARGE = obj.XLARGE;
   }
   return XLARGE;
+}
+export const WindowHeightClassifier = obj2;
+export function getWindowHeightClassifier() {
+  let REGULAR;
+  const obj = useWindowDimensions;
+  if (obj.getWindowDimensions({ ignoreKeyboard: true }).height < 480) {
+    REGULAR = obj2.COMPACT;
+  } else {
+    REGULAR = obj2.REGULAR;
+  }
+  return REGULAR;
+}
+export function useWindowHeightClassifier() {
+  let REGULAR;
+  if (useWindowDimensionsDefault({ ignoreKeyboard: true }).height < 480) {
+    REGULAR = obj2.COMPACT;
+  } else {
+    REGULAR = obj2.REGULAR;
+  }
+  return REGULAR;
 }

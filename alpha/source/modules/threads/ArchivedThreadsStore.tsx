@@ -1,22 +1,22 @@
-// Module ID: 8352
-// Function ID: 8353
+// Module ID: 8360
+// Function ID: 8361
 // Name: ArchivedThreadsStore
-// Dependencies: [32, 5165, 5162, 5498, 5244, 5170, 8353, 12, 5172, 11, 8365, 504, 572, 2]
+// Dependencies: [32, 5170, 5167, 5504, 5249, 5175, 8361, 12, 5177, 11, 8375, 504, 572, 2]
 
-// Module 8352 (ArchivedThreadsStore)
+// Module 8360 (ArchivedThreadsStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelRecord from "ChannelRecord" /* 5165 */;
-import ThreadSortOrder from "ThreadSortOrder" /* 5170 */;
-import ThreadSearchTagSetting from "ThreadSearchTagSetting" /* 5172 */;
-import Tracking from "Tracking" /* 8353 */;
-import ForumUtils from "ForumUtils" /* 8365 */;
+import ChannelRecord from "ChannelRecord" /* 5170 */;
+import ThreadSortOrder from "ThreadSortOrder" /* 5175 */;
+import ThreadSearchTagSetting from "ThreadSearchTagSetting" /* 5177 */;
+import Tracking from "Tracking" /* 8361 */;
+import ForumUtils from "ForumUtils" /* 8375 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import ReadStateStore from "ReadStateStore" /* 5498 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5244 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import ReadStateStore from "ReadStateStore" /* 5504 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5249 */;
 import size from "module_2" /* 2 */;
 
 let appliedTags;
@@ -58,7 +58,7 @@ function resortListState(value) {
     let id;
     let tmp3 = sortOrder;
     let tmp4 = dependencyMap;
-    if (sortOrder === sortOrder(5170).ThreadSortOrder.LATEST_ACTIVITY) {
+    if (sortOrder === sortOrder(5175).ThreadSortOrder.LATEST_ACTIVITY) {
       const tmp5 = ReadStateStore;
       id = ReadStateStore.lastMessageId(channel.id);
     } else {
@@ -84,7 +84,7 @@ function resortListState(value) {
         if (true !== someResult) {
           return false;
         }
-      } else if (tmp21(5172).ThreadSearchTagSetting.MATCH_ALL === tmp20) {
+      } else if (tmp21(5177).ThreadSearchTagSetting.MATCH_ALL === tmp20) {
         const values = obj.values();
         const iter = values[Symbol.iterator]();
         const nextResult = iter.next();

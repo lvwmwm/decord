@@ -1,13 +1,13 @@
-// Module ID: 19891
-// Function ID: 19892
+// Module ID: 19922
+// Function ID: 19923
 // Name: ClearAllIncomingRequestsAlertModal
-// Dependencies: [5, 19, 21, 8092, 5757, 1114, 5757, 2]
+// Dependencies: [5, 19, 21, 8108, 5772, 1114, 5772, 2]
 // Exports: default
 
-// Module 19891 (ClearAllIncomingRequestsAlertModal)
+// Module 19922 (ClearAllIncomingRequestsAlertModal)
 import intl5 from "intl" /* 1114 */;
-import AlertModal2 from "AlertModal" /* 5757 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8092 */;
+import AlertModal2 from "AlertModal" /* 5772 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8108 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -33,7 +33,7 @@ let obj = function _handleConfirm() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -62,7 +62,7 @@ let obj = function _handleConfirm() {
           return obj;
         } else {
           c0 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp6) {
         c0 = 3;

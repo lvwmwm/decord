@@ -1,31 +1,31 @@
-// Module ID: 18038
-// Function ID: 18039
+// Module ID: 18074
+// Function ID: 18075
 // Name: DevToolsInAppNotificationTestingScreen
-// Dependencies: [19, 17, 6229, 5165, 5253, 5162, 5174, 5214, 1390, 1071, 21, 5310, 575, 6022, 11021, 11023, 6231, 11, 1635, 1189, 7018, 6927, 17879, 6940, 2]
+// Dependencies: [19, 17, 6244, 5170, 5258, 5167, 5179, 5219, 1391, 1071, 21, 5315, 575, 6037, 11031, 11033, 6246, 11, 1636, 1189, 7033, 6942, 17915, 6955, 2]
 // Exports: default
 
-// Module 18038 (DevToolsInAppNotificationTestingScreen)
+// Module 18074 (DevToolsInAppNotificationTestingScreen)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;
-import ChannelRecord from "ChannelRecord" /* 5165 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6022 */;
-import StickersTypes from "StickersTypes" /* 6231 */;
-import TableRowGroup2 from "TableRowGroup" /* 7018 */;
-import InAppNotificationUtils from "InAppNotificationUtils" /* 11021 */;
-import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 11023 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
+import ChannelRecord from "ChannelRecord" /* 5170 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6037 */;
+import StickersTypes from "StickersTypes" /* 6246 */;
+import TableRowGroup2 from "TableRowGroup" /* 7033 */;
+import InAppNotificationUtils from "InAppNotificationUtils" /* 11031 */;
+import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 11033 */;
 import react from "react" /* 19 */;
-import StickersStore from "StickersStore" /* 6229 */;
-import MessageRecord from "MessageRecord" /* 5253 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import GuildStore from "GuildStore" /* 5174 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
-import UserStore from "UserStore" /* 1390 */;
+import StickersStore from "StickersStore" /* 6244 */;
+import MessageRecord from "MessageRecord" /* 5258 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import GuildStore from "GuildStore" /* 5179 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
+import UserStore from "UserStore" /* 1391 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment_mod from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,25 +1,25 @@
-// Module ID: 15001
-// Function ID: 15002
+// Module ID: 15042
+// Function ID: 15043
 // Name: ExecutedCommand
-// Dependencies: [17, 1409, 5162, 1390, 1071, 1419, 1417, 6616, 12188, 575, 8386, 6247, 8548, 8550, 12430, 1114, 12402, 2]
+// Dependencies: [17, 1410, 5167, 1391, 1071, 1420, 1418, 6631, 12199, 575, 8396, 6262, 8558, 8560, 12441, 1114, 12413, 2]
 // Exports: createExecutedCommand
 
-// Module 15001 (ExecutedCommand)
+// Module 15042 (ExecutedCommand)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
-import InteractionTypes from "InteractionTypes" /* 6247 */;
-import useMessageAuthor from "useMessageAuthor" /* 6616 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8386 */;
-import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8548 */;
-import createDisplayNameStylesMobile from "createDisplayNameStylesMobile" /* 8550 */;
-import ApplicationInteractionInfoUtils from "ApplicationInteractionInfoUtils" /* 12188 */;
-import AppLauncherUtils from "AppLauncherUtils" /* 12402 */;
-import ActivitiesInTextUtils from "ActivitiesInTextUtils" /* 12430 */;
-import UserRecord from "UserRecord" /* 1409 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import UserStore from "UserStore" /* 1390 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
+import InteractionTypes from "InteractionTypes" /* 6262 */;
+import useMessageAuthor from "useMessageAuthor" /* 6631 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8396 */;
+import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8558 */;
+import createDisplayNameStylesMobile from "createDisplayNameStylesMobile" /* 8560 */;
+import ApplicationInteractionInfoUtils from "ApplicationInteractionInfoUtils" /* 12199 */;
+import AppLauncherUtils from "AppLauncherUtils" /* 12413 */;
+import ActivitiesInTextUtils from "ActivitiesInTextUtils" /* 12441 */;
+import UserRecord from "UserRecord" /* 1410 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
 
 const processColor = react_native.processColor;
@@ -64,7 +64,7 @@ export function createExecutedCommand(message, channel, roleStyle, forcedTheme, 
       if (channel != null) {
         guildId = channel.getGuildId();
       }
-      tmp7(1419);
+      tmp7(1420);
       if (null != guildMemberAvatar) {
         let guildMemberAvatarSource;
         if (null != guildId) {

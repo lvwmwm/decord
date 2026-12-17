@@ -1,18 +1,18 @@
-// Module ID: 17336
-// Function ID: 17337
+// Module ID: 17372
+// Function ID: 17373
 // Name: QuestDockExternalCoordinationContext
-// Dependencies: [19, 6176, 17332, 21, 1088, 7514, 1660, 9817, 1382, 17337, 1713, 2]
+// Dependencies: [19, 6191, 17368, 21, 1088, 7529, 1661, 9827, 1382, 17373, 1714, 2]
 // Exports: useExternalScrollEventHandler
 
-// Module 17336 (QuestDockExternalCoordinationContext)
+// Module 17372 (QuestDockExternalCoordinationContext)
 import Fragment from "Fragment" /* 21 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import QuestActionCreators from "QuestActionCreators" /* 9817 */;
-import QuestDockConstants from "QuestDockConstants" /* 17332 */;
+import QuestActionCreators from "QuestActionCreators" /* 9827 */;
+import QuestDockConstants from "QuestDockConstants" /* 17368 */;
 import react from "react" /* 19 */;
-import QuestConstants from "QuestConstants" /* 6176 */;
+import QuestConstants from "QuestConstants" /* 6191 */;
 import "ReanimatedHelperTypes";
-import ReanimatedHelperTypes_mod from "ReanimatedHelperTypes" /* 7514 */;
+import ReanimatedHelperTypes_mod from "ReanimatedHelperTypes" /* 7529 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import size from "module_2" /* 2 */;
 
@@ -39,20 +39,17 @@ const memoResult = react.memo(function QuestDockExternalCoordinationContextProvi
   let sharedValue1;
   let obj = sharedValue(sharedValue1[6]);
   sharedValue = obj.useSharedValue(null);
-  let obj2 = sharedValue(sharedValue1[6]);
+  const obj2 = sharedValue(sharedValue1[6]);
   sharedValue1 = obj2.useSharedValue(0);
   const obj3 = sharedValue(sharedValue1[6]);
   const sharedValue2 = obj3.useSharedValue(setRestingQuestDockMode.COLLAPSED);
   const items = [sharedValue2, sharedValue1];
   setRestingQuestDockMode = sharedValue2.useCallback((mode, creativeId) => {
     const result = sharedValue1.set(0);
-    const obj = sharedValue2;
-    if (sharedValue2.get() !== mode) {
-      const result1 = obj.set(mode);
-    }
+    const result1 = sharedValue2.set(mode);
     if (mode !== QuestDockMode.RESET_TO_PREVIOUS) {
-      const obj2 = QuestActionCreators;
-      const result2 = obj2.updatePrevRestingQuestDockMode(mode, creativeId);
+      const obj = QuestActionCreators;
+      const result2 = obj.updatePrevRestingQuestDockMode(mode, creativeId);
     }
   }, items);
   const items1 = [sharedValue, sharedValue2, setRestingQuestDockMode, sharedValue1];

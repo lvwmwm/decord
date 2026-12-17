@@ -1,11 +1,11 @@
-// Module ID: 17378
-// Function ID: 17379
+// Module ID: 17414
+// Function ID: 17415
 // Name: useVideoSegmentAnalytics
-// Dependencies: [32, 19, 9784, 2]
+// Dependencies: [32, 19, 9794, 2]
 // Exports: default
 
-// Module 17378 (useVideoSegmentAnalytics)
-import DiscordVideoPlayerTypes from "DiscordVideoPlayerTypes" /* 9784 */;
+// Module 17414 (useVideoSegmentAnalytics)
+import DiscordVideoPlayerTypes from "DiscordVideoPlayerTypes" /* 9794 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import "react";
 import react from "react" /* 19 */;

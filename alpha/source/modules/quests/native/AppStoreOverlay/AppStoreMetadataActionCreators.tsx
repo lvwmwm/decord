@@ -1,14 +1,14 @@
-// Module ID: 9961
-// Function ID: 9962
+// Module ID: 9971
+// Function ID: 9972
 // Name: AppStoreMetadataActionCreators
-// Dependencies: [5, 2197, 1071, 1088, 572, 1288, 559, 2]
+// Dependencies: [5, 2198, 1071, 1088, 572, 1288, 559, 2]
 // Exports: fetchAppStoreMetadata, getAppStoreMetadataCacheKey
 
-// Module 9961 (AppStoreMetadataActionCreators)
+// Module 9971 (AppStoreMetadataActionCreators)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import LocaleStore from "LocaleStore" /* 2197 */;
+import LocaleStore from "LocaleStore" /* 2198 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 
@@ -80,7 +80,7 @@ export function fetchAppStoreMetadata(os) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } else {
           let c3;

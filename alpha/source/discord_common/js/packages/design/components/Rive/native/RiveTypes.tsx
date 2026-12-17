@@ -1,10 +1,10 @@
-// Module ID: 5428
-// Function ID: 5429
+// Module ID: 5433
+// Function ID: 5434
 // Name: RiveTypes
-// Dependencies: [5379, 2]
+// Dependencies: [5384, 2]
 
-// Module 5428 (RiveTypes)
-import DataBindByName from "DataBindByName" /* 5379 */;
+// Module 5433 (RiveTypes)
+import DataBindByName from "DataBindByName" /* 5384 */;
 import size from "module_2" /* 2 */;
 
 const obj = { fill: DataBindByName.Fit.Fill, contain: DataBindByName.Fit.Contain, cover: DataBindByName.Fit.Cover, "fit-width": DataBindByName.Fit.FitWidth, "fit-height": DataBindByName.Fit.FitHeight, none: DataBindByName.Fit.None, "scale-down": DataBindByName.Fit.ScaleDown, layout: DataBindByName.Fit.Layout };

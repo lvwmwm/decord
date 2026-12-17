@@ -1,21 +1,21 @@
-// Module ID: 16021
-// Function ID: 16022
+// Module ID: 16060
+// Function ID: 16061
 // Name: ConjureCustomWidgetAddOption
-// Dependencies: [19, 17, 21, 5310, 575, 16014, 9809, 5740, 16016, 8327, 10971, 1114, 4451, 2]
+// Dependencies: [19, 17, 21, 5315, 575, 16053, 9819, 5755, 16055, 8335, 10981, 1114, 4454, 2]
 // Exports: default
 
-// Module 16021 (ConjureCustomWidgetAddOption)
+// Module 16060 (ConjureCustomWidgetAddOption)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef4451 from "module_4451" /* 4451 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5740 */;
-import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9809 */;
-import MagicWandIcon from "MagicWandIcon" /* 10971 */;
-import ConjureCustomWidget from "ConjureCustomWidget" /* 16014 */;
-import ConjureCustomWidgetSheet from "ConjureCustomWidgetSheet" /* 16016 */;
+import _modDef4454 from "module_4454" /* 4454 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5755 */;
+import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9819 */;
+import MagicWandIcon from "MagicWandIcon" /* 10981 */;
+import ConjureCustomWidget from "ConjureCustomWidget" /* 16053 */;
+import ConjureCustomWidgetSheet from "ConjureCustomWidgetSheet" /* 16055 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -37,10 +37,10 @@ export default function ConjureCustomWidgetAddOption() {
   const isConjureMobileEnabled = obj2.useIsConjureMobileEnabled(canConjureCustomWidget, ConjureCustomWidgetAddOption_str);
   let tmp7 = null;
   if (isConjureMobileEnabled) {
-    ({ icon: null, label: intl.string(_modDef4451["5WHmVU"]), subLabel: intl2.string(_modDef4451.yI85oV), onPress: tmp6 });
-    const RowButton = tmp2(8327).RowButton;
+    ({ icon: null, label: intl.string(_modDef4454["5WHmVU"]), subLabel: intl2.string(_modDef4454.yI85oV), onPress: tmp6 });
+    const RowButton = tmp2(8335).RowButton;
     ({ IconComponent: MagicWandIcon.MagicWandIcon, variant: "default" });
-    const Icon = tmp2(8327).RowButton.Icon;
+    const Icon = tmp2(8335).RowButton.Icon;
     intl = tmp2(1114).intl;
     intl2 = tmp2(1114).intl;
     tmp7 = <View style={tmp.container}>{null}</View>;

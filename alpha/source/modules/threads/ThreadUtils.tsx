@@ -1,22 +1,22 @@
-// Module ID: 8389
-// Function ID: 8390
+// Module ID: 8399
+// Function ID: 8400
 // Name: ThreadUtils
-// Dependencies: [109, 5498, 6170, 5244, 1113, 1071, 1114, 8390, 5690, 1259, 8367, 7686, 1408, 504, 11, 2176, 2]
+// Dependencies: [109, 5504, 6185, 5249, 1113, 1071, 1114, 8400, 5706, 1259, 8377, 7701, 1409, 504, 11, 2177, 2]
 // Exports: getTimestampAccessibilityLabel, trackActiveThreadsPopoutOpened, trackThreadBrowserOpened, trackThreadBrowserTab, trackThreadNotificationSettingsUpdated, useLastMessageTimestamp
 
-// Module 8389 (ThreadUtils)
+// Module 8399 (ThreadUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import ThreadConstants from "ThreadConstants" /* 1113 */;
 import intl2 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import _modDef2176 from "module_2176" /* 2176 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5690 */;
-import ThreadAnalyticsUtils from "ThreadAnalyticsUtils" /* 8367 */;
-import getTimestampStringDefault from "getTimestampString" /* 8390 */;
+import _modDef2177 from "module_2177" /* 2177 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5706 */;
+import ThreadAnalyticsUtils from "ThreadAnalyticsUtils" /* 8377 */;
+import getTimestampStringDefault from "getTimestampString" /* 8400 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
-import ReadStateStore from "ReadStateStore" /* 5498 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6170 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5244 */;
+import ReadStateStore from "ReadStateStore" /* 5504 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6185 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5249 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -26,7 +26,7 @@ let _require;
 let c10;
 let c9;
 let tmp;
-const NotificationSettingsUtils = tmp(7686);
+const NotificationSettingsUtils = tmp(7701);
 function getAccessibilityLabelFormatter() {
   let intl;
   const time = { minutes: intl2.t["1Rcf/h"], hours: intl2.t.vgnx51, days: intl2.t.fNvE50, month: intl.string(intl2.t.P7Gygz) };
@@ -137,7 +137,7 @@ export function useLastMessageTimestamp(thread) {
   }
   let valueOfResult = null;
   if (null != createTimestamp) {
-    const obj3 = _modDef2176(createTimestamp);
+    const obj3 = _modDef2177(createTimestamp);
     valueOfResult = obj3.valueOf();
   }
   if (extractTimestampResult == null) {

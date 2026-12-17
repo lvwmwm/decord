@@ -1,37 +1,37 @@
-// Module ID: 20282
-// Function ID: 20283
+// Module ID: 20311
+// Function ID: 20312
 // Name: VoicePanelTitleButton
-// Dependencies: [19, 17, 2172, 5166, 5162, 5513, 21, 5310, 575, 14766, 1114, 5846, 7715, 504, 5927, 9409, 9247, 11768, 5926, 20283, 5830, 6830, 20230, 20280, 6160, 6154, 12797, 5831, 6884, 11729, 14526, 6834, 8998, 1092, 20279, 18920, 2]
+// Dependencies: [19, 17, 2173, 5171, 5167, 5519, 21, 5315, 575, 14805, 1114, 5861, 7730, 504, 5943, 9419, 9257, 11778, 5942, 20312, 5845, 6845, 20259, 20309, 6175, 6169, 12863, 5846, 6899, 11739, 14561, 6849, 9008, 1092, 20308, 18959, 2]
 
-// Module 20282 (VoicePanelTitleButton)
+// Module 20311 (VoicePanelTitleButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
-import CallConstants from "CallConstants" /* 5513 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import BaseTextButton from "BaseTextButton" /* 5846 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5926 */;
-import useChannelNameDefault from "useChannelName" /* 5927 */;
-import StageChannelParticipants from "StageChannelParticipants" /* 6154 */;
-import StageChannelParticipantStoreHooks from "StageChannelParticipantStoreHooks" /* 6160 */;
-import AssetRegistryDefault from "AssetRegistry" /* 6830 */;
-import GroupIcon2 from "GroupIcon" /* 6884 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 7715 */;
-import native from "native" /* 9247 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11768 */;
-import MicrophoneIcon2 from "MicrophoneIcon" /* 12797 */;
-import useStageSummaryDefault from "useStageSummary" /* 14526 */;
-import ShieldLockIcon2 from "ShieldLockIcon" /* 14766 */;
-import VoicePanelSettingsActionCreators from "VoicePanelSettingsActionCreators" /* 18920 */;
-import QuestActivityButtonDefault from "QuestActivityButton" /* 20230 */;
-import VoicePanelHeaderUserState from "VoicePanelHeaderUserState" /* 20280 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 20283 */;
+import CallConstants from "CallConstants" /* 5519 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import BaseTextButton from "BaseTextButton" /* 5861 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5942 */;
+import useChannelNameDefault from "useChannelName" /* 5943 */;
+import StageChannelParticipants from "StageChannelParticipants" /* 6169 */;
+import StageChannelParticipantStoreHooks from "StageChannelParticipantStoreHooks" /* 6175 */;
+import AssetRegistryDefault from "AssetRegistry" /* 6845 */;
+import GroupIcon2 from "GroupIcon" /* 6899 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 7730 */;
+import native from "native" /* 9257 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11778 */;
+import MicrophoneIcon2 from "MicrophoneIcon" /* 12863 */;
+import useStageSummaryDefault from "useStageSummary" /* 14561 */;
+import ShieldLockIcon2 from "ShieldLockIcon" /* 14805 */;
+import VoicePanelSettingsActionCreators from "VoicePanelSettingsActionCreators" /* 18959 */;
+import QuestActivityButtonDefault from "QuestActivityButton" /* 20259 */;
+import VoicePanelHeaderUserState from "VoicePanelHeaderUserState" /* 20309 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 20312 */;
 import react from "react" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2172 */;
-import StageInstanceStore from "StageInstanceStore" /* 5166 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
+import ApplicationStore from "ApplicationStore" /* 2173 */;
+import StageInstanceStore from "StageInstanceStore" /* 5171 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let id;
@@ -42,7 +42,7 @@ let obj2;
 let obj3;
 let obj4;
 let tmp5;
-const AssetRegistryDefault2 = tmp5(6834);
+const AssetRegistryDefault2 = tmp5(6849);
 function ChannelButtonIcons() {
   let intl;
   let items;
@@ -65,10 +65,10 @@ function ChannelButton(channelId) {
   const obj = channelId(504);
   const stateFromStores = obj.useStateFromStores(items, () => ChannelStore.getChannel(channelId));
   let str = useChannelNameDefault(stateFromStores);
-  const obj2 = channelId(9409);
+  const obj2 = channelId(9419);
   const isCallSecureFramesVerified = obj2.useIsCallSecureFramesVerified({ channelId });
   const obj3 = { accessibilityRole: "button", accessibilityHint: intl.string(channelId(1114).t["Y2b7+e"]), text: str, icon: tmp3Result, iconOpticalOffsetMargin: -nativeDefault.space.PX_4, iconPosition: "end", onPress, maxFontSizeMultiplier: 2 };
-  const HeaderButton = channelId(9247).HeaderButton;
+  const HeaderButton = channelId(9257).HeaderButton;
   intl = channelId(1114).intl;
   if (str == null) {
     str = "???";
@@ -76,7 +76,7 @@ function ChannelButton(channelId) {
   if (isCallSecureFramesVerified) {
     tmp3Result = tmp5(ChannelButtonIcons, {});
   } else {
-    tmp3Result = tmp3(7715);
+    tmp3Result = tmp3(7730);
   }
   return closure_9(HeaderButton, obj3);
 }
@@ -108,9 +108,9 @@ function ActivityButton(participant) {
   const obj = participant(504);
   const stateFromStores = obj.useStateFromStores(items, () => ApplicationStore.getApplication(participant.applicationId));
   const obj2 = { direction: "horizontal", spacing: nativeDefault.space.PX_8, children: items1 };
-  const Stack = participant(5830).Stack;
+  const Stack = participant(5845).Stack;
   const obj3 = { accessibilityRole: "button", accessibilityHint: intl.string(participant(1114).t["Y2b7+e"]), text: str, icon: AssetRegistryDefault, iconPosition: "start", onPress, shrink: true };
-  const HeaderButton = participant(9247).HeaderButton;
+  const HeaderButton = participant(9257).HeaderButton;
   intl = participant(1114).intl;
   str = undefined;
   const tmp3 = closure_10;
@@ -185,7 +185,7 @@ function StageButton(channelId) {
   const obj2 = channelId(504);
   const stateFromStores1 = obj2.useStateFromStores(items2, () => ChannelStore.getChannel(channelId));
   const tmp6 = useChannelNameDefault(stateFromStores1);
-  const obj3 = channelId(11729);
+  const obj3 = channelId(11739);
   const isStageUnifiedCall = obj3.useIsStageUnifiedCall(stateFromStores1, "VoicePanelTitleButton");
   let topic;
   const tmp8 = useStageSummaryDefault(channelId);
@@ -199,7 +199,7 @@ function StageButton(channelId) {
     const intl = tmp(1114).intl;
     topic = intl.string(tmp(1114).t.zLZPmk);
   }
-  const HeaderButton = tmp(9247).HeaderButton;
+  const HeaderButton = tmp(9257).HeaderButton;
   if (isStageUnifiedCall) {
     const obj4 = { accessibilityRole: "button", accessibilityHint: intl3.string(channelId(1114).t["Y2b7+e"]), accessibilityLabel: "" + topic + ", " + tmp8, text: topic, icon: closure_9(StageCounts, obj5), iconPosition: "end", onPress, shrink: true };
     intl3 = tmp(1114).intl;
@@ -226,11 +226,11 @@ const memoResult = react.memo(function VoicePanelTitleButton() {
   let channelId;
   let channelType;
   let focused;
-  const context = react.useContext(channelId(11768));
+  const context = react.useContext(channelId(11778));
   const guildId = context.guildId;
   channelId = context.channelId;
   ({ channelType, focused } = context);
-  let obj = guildId(8998);
+  let obj = guildId(9008);
   const derivedStateFromSharedValue = obj.useDerivedStateFromSharedValue(focused, (id) => {
     id = undefined;
     if (id != null) {
@@ -239,7 +239,7 @@ const memoResult = react.memo(function VoicePanelTitleButton() {
     return id;
   });
   const GUILD_STAGE_VOICE = guildId(1092).ChannelTypes.GUILD_STAGE_VOICE;
-  const tmp3 = channelId(20279)(derivedStateFromSharedValue, channelId, guildId);
+  const tmp3 = channelId(20308)(derivedStateFromSharedValue, channelId, guildId);
   const items = [guildId, channelId];
   const onPress = react.useCallback(() => {
     const obj = VoicePanelSettingsActionCreators;

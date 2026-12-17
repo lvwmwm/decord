@@ -1,14 +1,14 @@
-// Module ID: 14908
-// Function ID: 14909
+// Module ID: 14947
+// Function ID: 14948
 // Name: ZoomLayoutPager
-// Dependencies: [32, 19, 17, 21, 5848, 1660, 1713, 5842, 7094, 2]
+// Dependencies: [32, 19, 17, 21, 5863, 1661, 1714, 5857, 7109, 2]
 
-// Module 14908 (ZoomLayoutPager)
+// Module 14947 (ZoomLayoutPager)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import _modDef1660 from "module_1660" /* 1660 */;
-import springPresets from "springPresets" /* 5848 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7094 */;
+import _modDef1661 from "module_1661" /* 1661 */;
+import springPresets from "springPresets" /* 5863 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7109 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
@@ -624,7 +624,7 @@ const memoResult = react.memo(function ZoomLayoutPager(firstPage) {
       let str;
       obj = { accessibilityElementsHidden: item !== first, importantForAccessibility: str, style: items, children: closure_9(item) };
       str = "no-hide-descendants";
-      View = _modDef1660.View;
+      View = _modDef1661.View;
       const tmp = jsx;
       if (item === first) {
         str = "auto";

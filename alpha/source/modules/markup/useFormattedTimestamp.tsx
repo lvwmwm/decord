@@ -1,12 +1,12 @@
-// Module ID: 11058
-// Function ID: 11059
+// Module ID: 11068
+// Function ID: 11069
 // Name: useFormattedTimestamp
-// Dependencies: [32, 19, 1088, 2176, 6820, 2]
+// Dependencies: [32, 19, 1088, 2177, 6835, 2]
 // Exports: default
 
-// Module 11058 (useFormattedTimestamp)
+// Module 11068 (useFormattedTimestamp)
 import DurationsDefault from "Durations" /* 1088 */;
-import _modDef2176 from "module_2176" /* 2176 */;
+import _modDef2177 from "module_2177" /* 2177 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -17,7 +17,7 @@ let _require;
 function getTimestampUpdateInterval(parsed, timestamp) {
   let tmp = timestamp;
   if (timestamp === undefined) {
-    tmp = _modDef2176();
+    tmp = _modDef2177();
   }
   const absolute = Math.abs(parsed.diff(tmp));
   const obj = items1[Symbol.iterator]();

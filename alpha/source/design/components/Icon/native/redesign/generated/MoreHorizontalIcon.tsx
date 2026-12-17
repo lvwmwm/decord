@@ -1,14 +1,14 @@
-// Module ID: 7985
-// Function ID: 7986
+// Module ID: 8001
+// Function ID: 8002
 // Name: MoreHorizontalIcon
-// Dependencies: [19, 21, 575, 6026, 7986, 2]
+// Dependencies: [19, 21, 575, 6041, 8002, 2]
 // Exports: MoreHorizontalIcon
 
-// Module 7985 (MoreHorizontalIcon)
+// Module 8001 (MoreHorizontalIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6026 */;
-import AssetRegistry from "AssetRegistry" /* 7986 */;
+import BaseIconImage2 from "BaseIconImage" /* 6041 */;
+import AssetRegistry from "AssetRegistry" /* 8002 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

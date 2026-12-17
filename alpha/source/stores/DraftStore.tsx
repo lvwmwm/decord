@@ -1,20 +1,20 @@
-// Module ID: 8354
-// Function ID: 8355
+// Module ID: 8362
+// Function ID: 8363
 // Name: DraftStore
-// Dependencies: [32, 502, 5162, 6169, 1071, 8355, 12, 11, 504, 1258, 572, 2]
+// Dependencies: [32, 502, 5167, 6184, 1071, 8363, 12, 11, 504, 1258, 572, 2]
 
-// Module 8354 (DraftStore)
+// Module 8362 (DraftStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import DraftCommand from "DraftCommand" /* 8355 */;
+import DraftCommand from "DraftCommand" /* 8363 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6169 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6184 */;
 import size from "module_2" /* 2 */;
 
 let closure_9;

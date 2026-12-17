@@ -1,11 +1,11 @@
-// Module ID: 5132
-// Function ID: 5133
+// Module ID: 5137
+// Function ID: 5138
 // Name: importWithRetry
-// Dependencies: [1493, 2]
+// Dependencies: [1494, 2]
 // Exports: awaitOnline, importWithRetry, pausedPromise, setAwaitOnline
 
-// Module 5132 (importWithRetry)
-import retryAsyncDefault from "retryAsync" /* 1493 */;
+// Module 5137 (importWithRetry)
+import retryAsyncDefault from "retryAsync" /* 1494 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

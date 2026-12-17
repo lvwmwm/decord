@@ -1,9 +1,9 @@
-// Module ID: 6911
-// Function ID: 6912
+// Module ID: 6926
+// Function ID: 6927
 // Name: DiscordContentClassificationFlags
 // Dependencies: [1083, 2]
 
-// Module 6911 (DiscordContentClassificationFlags)
+// Module 6926 (DiscordContentClassificationFlags)
 import "BigFlagUtils";
 import BigFlagUtils_mod from "BigFlagUtils" /* 1083 */;
 import size from "module_2" /* 2 */;

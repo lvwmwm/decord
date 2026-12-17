@@ -1,19 +1,19 @@
-// Module ID: 5672
-// Function ID: 5673
+// Module ID: 5678
+// Function ID: 5679
 // Name: SpatialAudioStore
-// Dependencies: [1249, 2138, 5515, 5673, 5520, 12, 510, 5674, 1245, 504, 5541, 572, 2]
+// Dependencies: [1249, 2139, 5521, 5679, 5526, 12, 510, 5680, 1245, 504, 5547, 572, 2]
 
-// Module 5672 (SpatialAudioStore)
+// Module 5678 (SpatialAudioStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
-import SpatialAudioForVoiceExperimentDefault from "SpatialAudioForVoiceExperiment" /* 5674 */;
+import SpatialAudioForVoiceExperimentDefault from "SpatialAudioForVoiceExperiment" /* 5680 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
-import MediaEngineStore from "MediaEngineStore" /* 2138 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5515 */;
-import SpatialAudioConstants from "SpatialAudioConstants" /* 5673 */;
-import Constants from "Constants" /* 5520 */;
+import MediaEngineStore from "MediaEngineStore" /* 2139 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5521 */;
+import SpatialAudioConstants from "SpatialAudioConstants" /* 5679 */;
+import Constants from "Constants" /* 5526 */;
 import module_12 from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
 
@@ -128,7 +128,7 @@ class SpatialAudioStore extends DeviceSettingsStore {
     let items = [ApexExperimentStore];
     self.syncWith(items, handleExperimentChange);
     let mediaEngine = MediaEngineStore.getMediaEngine();
-    mediaEngine.on(self(5541).MediaEngineEvent.Connection, (setSpatialAudioEnabled) => {
+    mediaEngine.on(self(5547).MediaEngineEvent.Connection, (setSpatialAudioEnabled) => {
       const result = setSpatialAudioEnabled.setSpatialAudioEnabled(closure_1_15.isSpatial);
       isSpatial = closure_1_15.isSpatial;
       const setSpatialAudioActive = setSpatialAudioEnabled.setSpatialAudioActive;
@@ -137,7 +137,7 @@ class SpatialAudioStore extends DeviceSettingsStore {
       }
       const result1 = setSpatialAudioActive(isSpatial);
     });
-    mediaEngine.on(self(5541).MediaEngineEvent.SpatialAudioStatus, (arg0) => {
+    mediaEngine.on(self(5547).MediaEngineEvent.SpatialAudioStatus, (arg0) => {
       let items;
       let mediaEngine1;
       let obj2;

@@ -1,16 +1,16 @@
-// Module ID: 7952
-// Function ID: 7953
+// Module ID: 7968
+// Function ID: 7969
 // Name: ConjureAnalytics
-// Dependencies: [5489, 1071, 7807, 5690, 1382, 1259, 2]
+// Dependencies: [5495, 1071, 7822, 5706, 1382, 1259, 2]
 // Exports: trackConjureBuilderOpened, trackConjureErrored, trackConjurePublishActionClicked, trackConjureTurnResulted
 
-// Module 7952 (ConjureAnalytics)
+// Module 7968 (ConjureAnalytics)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import ConjureProjectStore2 from "ConjureProjectStore" /* 5489 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5690 */;
-import ConjureUtils from "ConjureUtils" /* 7807 */;
+import ConjureProjectStore2 from "ConjureProjectStore" /* 5495 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5706 */;
+import ConjureUtils from "ConjureUtils" /* 7822 */;
 import size from "module_2" /* 2 */;
 
 const ConjureProjectStore = ConjureProjectStore2;

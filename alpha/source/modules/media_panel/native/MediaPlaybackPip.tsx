@@ -1,27 +1,27 @@
-// Module ID: 20418
-// Function ID: 20419
+// Module ID: 20447
+// Function ID: 20448
 // Name: MediaPlaybackPip
-// Dependencies: [32, 19, 17, 5162, 6238, 5252, 1390, 1071, 20199, 21, 20419, 5310, 575, 5822, 504, 5927, 8997, 5831, 20422, 5858, 6133, 7804, 1660, 5857, 1114, 9247, 6959, 10732, 1259, 16613, 5228, 12013, 20416, 9006, 8038, 2]
+// Dependencies: [32, 19, 17, 5167, 6253, 5257, 1391, 1071, 20228, 21, 20448, 5315, 575, 5837, 504, 5943, 9007, 5846, 20451, 5873, 6148, 7819, 1661, 5872, 1114, 9257, 6974, 10742, 1259, 16649, 5233, 12024, 20445, 9016, 8054, 2]
 // Exports: default
 
-// Module 20418 (MediaPlaybackPip)
+// Module 20447 (MediaPlaybackPip)
 import nativeDefault from "native" /* 575 */;
-import _modDef1660 from "module_1660" /* 1660 */;
-import useChannelName from "useChannelName" /* 5927 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6133 */;
-import MediaPlayerManagerDefault from "MediaPlayerManager" /* 16613 */;
-import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 20199 */;
-import CircularProgress from "CircularProgress" /* 20419 */;
+import _modDef1661 from "module_1661" /* 1661 */;
+import useChannelName from "useChannelName" /* 5943 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6148 */;
+import MediaPlayerManagerDefault from "MediaPlayerManager" /* 16649 */;
+import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 20228 */;
+import CircularProgress from "CircularProgress" /* 20448 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import MessageStore from "MessageStore" /* 6238 */;
-import RelationshipStore from "RelationshipStore" /* 5252 */;
-import UserStore from "UserStore" /* 1390 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import MessageStore from "MessageStore" /* 6253 */;
+import RelationshipStore from "RelationshipStore" /* 5257 */;
+import UserStore from "UserStore" /* 1391 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -84,7 +84,7 @@ function MediaInfo(message) {
   react = undefined;
   ({ isVoiceMessage, isControlVisible } = message);
   const tmp = closure_18();
-  let obj = message(5822);
+  let obj = message(5837);
   const token = obj.useToken(first(575).colors.BACKGROUND_SURFACE_HIGH);
   const items = [ChannelStore, UserStore, RelationshipStore];
   const items1 = [message];
@@ -125,7 +125,7 @@ function MediaInfo(message) {
           if (contentMessage.attachments.length > 0) {
             str2 = "";
             if (null != activeMediaPlayerSource.attachmentIndex) {
-              str2 = tmp4(8997)(contentMessage.attachments[activeMediaPlayerSource.attachmentIndex]);
+              str2 = tmp4(9007)(contentMessage.attachments[activeMediaPlayerSource.attachmentIndex]);
             }
           }
         }
@@ -138,7 +138,7 @@ function MediaInfo(message) {
                 },
           children: str2
         };
-        const tmp14 = closure_15(message(5831).Text, obj3);
+        const tmp14 = closure_15(message(5846).Text, obj3);
         const obj4 = {
           accessibilityElementsHidden: isControlVisible,
           style: tmp.infoContent,
@@ -152,17 +152,17 @@ function MediaInfo(message) {
         if (memo) {
           const obj6 = { style: { flex: 1 }, children: items3 };
           const obj7 = { spacing: 20, speed: 0.2, children: tmp14 };
-          items3 = [closure_15(message(20422).Marquee, obj7), ];
+          items3 = [closure_15(message(20451).Marquee, obj7), ];
           const obj8 = { start: { x: 0, y: 0 }, end: { x: 1, y: 0 }, locations: [0, 0.1, 0.2, 0.8, 0.9, 1], colors: items4, style: tmp.infoContainerGradient };
           items4 = [token, `${tmp5}CC`, `${tmp5}00`, `${tmp5}00`, `${tmp5}CC`, token];
-          items3[1] = closure_15(first(5858), obj8);
+          items3[1] = closure_15(first(5873), obj8);
           tmp16Result = tmp16(tmp15, obj6);
         }
         items5 = [tmp16Result, ];
         let tmp13Result = null != stateFromStores;
         if (tmp13Result) {
           const obj9 = { variant: "body-xs/medium", color: "text-subtle", lineClamp: 1, children: stateFromStores };
-          tmp13Result = tmp13(tmp2(5831).Text, obj9);
+          tmp13Result = tmp13(tmp2(5846).Text, obj9);
         }
         items5[1] = tmp13Result;
         return closure_15(closure_7, obj4);
@@ -200,16 +200,16 @@ function PiPControls(message) {
           if (channel != null) {
             guildId = channel.getGuildId();
           }
-          const tmp6Result = tmp6(7804);
+          const tmp6Result = tmp6(7819);
           tmp6Result(gesture.CHANNEL(guildId, message.channel_id, message.id), { navigationReplace: true, openChannel: true });
         }
       }
     }
   }, items);
   const items1 = [closure_20, , ];
-  const useAnimatedStyle = message(1660).useAnimatedStyle;
-  message(1660);
-  items1[1] = message(5857).withTiming;
+  const useAnimatedStyle = message(1661).useAnimatedStyle;
+  message(1661);
+  items1[1] = message(5872).withTiming;
   items1[2] = visible;
   let c0;
   let c1;
@@ -248,13 +248,13 @@ function PiPControls(message) {
   }
   let obj = { style: items3, children: items4 };
   items3 = [tmp.pipControls, animatedStyle];
-  const View = _modDef1660.View;
-  items4 = [closure_15(message(9247).BackgroundBlurFill, { blurAmount: 0.05 }), , ];
-  const obj2 = { disabled: !visible, style: items5, onPress: callback, accessible: true, accessibilityRole: "button", accessibilityLabel: stringResult, children: closure_15(message(6959).ArrowLargeLeftIcon, { size: "sm" }) };
+  const View = _modDef1661.View;
+  items4 = [closure_15(message(9257).BackgroundBlurFill, { blurAmount: 0.05 }), , ];
+  const obj2 = { disabled: !visible, style: items5, onPress: callback, accessible: true, accessibilityRole: "button", accessibilityLabel: stringResult, children: closure_15(message(6974).ArrowLargeLeftIcon, { size: "sm" }) };
   items5 = [, ];
   ({ pipButton: arr6[0], backButton: arr6[1] } = tmp);
   items4[1] = closure_15(closure_6, obj2);
-  const obj3 = { disabled: !visible, style: items6, onPress: handleClosePip, accessible: true, accessibilityRole: "button", accessibilityLabel: string2Result, children: closure_15(message(10732).XLargeIcon, { size: "sm" }) };
+  const obj3 = { disabled: !visible, style: items6, onPress: handleClosePip, accessible: true, accessibilityRole: "button", accessibilityLabel: string2Result, children: closure_15(message(10742).XLargeIcon, { size: "sm" }) };
   items6 = [, ];
   ({ pipButton: arr7[0], dismissButton: arr7[1] } = tmp);
   items4[2] = closure_15(closure_6, obj3);
@@ -515,9 +515,9 @@ export default function MediaPlaybackPip() {
     let PlayIcon;
     const tmp = closure_15;
     if (isPlaying) {
-      PlayIcon = tmp2(9006).PauseIcon;
+      PlayIcon = tmp2(9016).PauseIcon;
     } else {
-      PlayIcon = tmp2(8038).PlayIcon;
+      PlayIcon = tmp2(8054).PlayIcon;
     }
     const obj = { color: nativeDefault.colors.WHITE, size: "md" };
     return tmp(PlayIcon, obj);

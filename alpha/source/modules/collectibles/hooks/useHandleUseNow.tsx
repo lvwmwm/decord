@@ -1,10 +1,10 @@
-// Module ID: 10520
-// Function ID: 10521
+// Module ID: 10530
+// Function ID: 10531
 // Name: hooks/useHandleUseNow
-// Dependencies: [5, 32, 19, 1073, 2119, 1114, 8803, 10521, 8799, 7426, 2]
+// Dependencies: [5, 32, 19, 1073, 2120, 1114, 8813, 10531, 8809, 7441, 2]
 // Exports: useHandleUseNow
 
-// Module 10520 (hooks/useHandleUseNow)
+// Module 10530 (hooks/useHandleUseNow)
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
@@ -102,7 +102,7 @@ export function useHandleUseNow(product) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c5;
@@ -166,7 +166,7 @@ export function useHandleUseNow(product) {
                 return obj9;
               }
               c7 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             }
           } else if (1 === c6) {
             c5 = 0;

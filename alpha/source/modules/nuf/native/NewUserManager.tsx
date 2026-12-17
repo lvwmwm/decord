@@ -1,24 +1,24 @@
-// Module ID: 20601
-// Function ID: 20602
+// Module ID: 20630
+// Function ID: 20631
 // Name: NewUserManager
-// Dependencies: [5, 7394, 7546, 1390, 5884, 13826, 1071, 13880, 20602, 13796, 13825, 1091, 10807, 572, 7690, 13803, 13913, 2]
+// Dependencies: [5, 7409, 7561, 1391, 5900, 13892, 1071, 13946, 20631, 13862, 13891, 1091, 10817, 572, 7705, 13869, 13979, 2]
 
-// Module 20601 (NewUserManager)
+// Module 20630 (NewUserManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10807 */;
-import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 13796 */;
-import NUFActionCreators from "NUFActionCreators" /* 13825 */;
-import NUFConstants from "NUFConstants" /* 13826 */;
-import HubConstants from "HubConstants" /* 13880 */;
-import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 20602 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10817 */;
+import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 13862 */;
+import NUFActionCreators from "NUFActionCreators" /* 13891 */;
+import NUFConstants from "NUFConstants" /* 13892 */;
+import HubConstants from "HubConstants" /* 13946 */;
+import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 20631 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import PhoneStore from "PhoneStore" /* 7394 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7546 */;
-import UserStore from "UserStore" /* 1390 */;
-import NewUserStore from "NewUserStore" /* 5884 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
+import PhoneStore from "PhoneStore" /* 7409 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7561 */;
+import UserStore from "UserStore" /* 1391 */;
+import NewUserStore from "NewUserStore" /* 5900 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7705 */;
 import size from "module_2" /* 2 */;
 
 const NewUserTypes = NUFConstants.NewUserTypes;
@@ -183,11 +183,11 @@ class NewUserManager extends AutomaticLifecycleManager {
         const obj = { skip: flag };
         closure_132_1.handleOnboardingStep(obj);
       }
-      await "IconComponent";
+      await "JSON";
       flag = closure_0.skip ?? false;
       flag2 = tmp80.skipAttempt ?? false;
       flag3 = tmp80.back ?? false;
-      return "format";
+      return "formatToPlainString";
     });
     applyArgumentsResult.handleOnboardingStep = function() {
       return closure_0(...arguments);

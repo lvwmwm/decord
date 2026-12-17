@@ -39,7 +39,7 @@ export function makePromiseBuffer(bufferSize) {
       }
     },
     drain(arg0) {
-      const f125981 = (arg0) => {
+      const f126291 = (arg0) => {
         closure_0 = arg0;
         return setTimeout(() => closure_0(false), closure_0);
       };
@@ -52,8 +52,8 @@ export function makePromiseBuffer(bufferSize) {
           const items = [nextPromise, ];
           const self = this;
           const self2 = this;
-          items[1] = new Promise(f125981);
-          const promise = new Promise(f125981);
+          items[1] = new Promise(f126291);
+          const promise = new Promise(f126291);
           return Promise.race(items);
         } else {
           return nextPromise;

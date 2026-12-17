@@ -1,13 +1,13 @@
-// Module ID: 5440
-// Function ID: 5441
+// Module ID: 5445
+// Function ID: 5446
 // Name: CameraRive
-// Dependencies: [109, 19, 21, 5378, 5441, 5431, 2]
+// Dependencies: [109, 19, 21, 5383, 5446, 5436, 2]
 // Exports: CameraRive
 
-// Module 5440 (CameraRive)
+// Module 5445 (CameraRive)
 import Fragment from "Fragment" /* 21 */;
-import BaseRive2 from "BaseRive" /* 5378 */;
-import RiveErrorBoundary2 from "RiveErrorBoundary" /* 5431 */;
+import BaseRive2 from "BaseRive" /* 5383 */;
+import RiveErrorBoundary2 from "RiveErrorBoundary" /* 5436 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -69,7 +69,7 @@ let closure_8 = {
     }
     const colorBinding = useColorBinding("fill", instance, fill, fill1, playIfNeeded);
     let on;
-    const useBooleanBinding = tmp(5378).useBooleanBinding;
+    const useBooleanBinding = tmp(5383).useBooleanBinding;
     BaseRive2;
     if (dataBinding != null) {
       on = dataBinding.on;

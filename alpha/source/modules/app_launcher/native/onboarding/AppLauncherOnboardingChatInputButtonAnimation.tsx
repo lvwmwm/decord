@@ -1,26 +1,26 @@
-// Module ID: 13367
-// Function ID: 13368
+// Module ID: 13433
+// Function ID: 13434
 // Name: AppLauncherOnboardingChatInputButtonAnimation
-// Dependencies: [19, 17, 5311, 21, 5310, 5850, 575, 5857, 6766, 504, 9184, 13158, 1660, 6713, 13368, 13186, 2]
+// Dependencies: [19, 17, 5316, 21, 5315, 5865, 575, 5872, 6781, 504, 9194, 13224, 1661, 6728, 13434, 13252, 2]
 // Exports: AppLauncherOnboardingChatInputButtonAnimation
 
-// Module 13367 (AppLauncherOnboardingChatInputButtonAnimation)
+// Module 13433 (AppLauncherOnboardingChatInputButtonAnimation)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef1660 from "module_1660" /* 1660 */;
-import ButtonConstants from "ButtonConstants" /* 5850 */;
-import timing_timing from "timing/timing" /* 5857 */;
-import LottieAnimationViewDefault from "LottieAnimationView" /* 6713 */;
-import timingPresets from "timingPresets" /* 6766 */;
-import ClientThemesOverrides from "ClientThemesOverrides" /* 9184 */;
-import useAppLauncherOnboardingContentDefault from "useAppLauncherOnboardingContent" /* 13158 */;
-import AssetRegistry from "AssetRegistry" /* 13186 */;
-import AssetRegistry2 from "AssetRegistry" /* 13368 */;
+import _modDef1661 from "module_1661" /* 1661 */;
+import ButtonConstants from "ButtonConstants" /* 5865 */;
+import timing_timing from "timing/timing" /* 5872 */;
+import LottieAnimationViewDefault from "LottieAnimationView" /* 6728 */;
+import timingPresets from "timingPresets" /* 6781 */;
+import ClientThemesOverrides from "ClientThemesOverrides" /* 9194 */;
+import useAppLauncherOnboardingContentDefault from "useAppLauncherOnboardingContent" /* 13224 */;
+import AssetRegistry from "AssetRegistry" /* 13252 */;
+import AssetRegistry2 from "AssetRegistry" /* 13434 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5311 */;
+import AccessibilityStore from "AccessibilityStore" /* 5316 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size_mod from "module_2" /* 2 */;
 
 let c3;
@@ -95,7 +95,7 @@ export function AppLauncherOnboardingChatInputButtonAnimation(channelId) {
   const obj4 = { entering: EnteringAnimation, exiting: ExitingAnimation, style: items1, collapsable: false, children: items2 };
   items1 = [absoluteFill.absoluteFill, tmp.glowAnimation];
   const obj3 = { children: items4 };
-  const View = _modDef1660.View;
+  const View = _modDef1661.View;
   const obj5 = { collapsable: false, style: tmp.glowLottie, source: AssetRegistry2, autoPlay: !stateFromStores };
   const tmp5 = LottieAnimationViewDefault;
   items2 = [metroRequire(tmp5, obj5), , ];

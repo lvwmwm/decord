@@ -1,20 +1,20 @@
-// Module ID: 18358
-// Function ID: 18359
+// Module ID: 18397
+// Function ID: 18398
 // Name: RegisterDisplayName
-// Dependencies: [5, 32, 19, 17, 16865, 18338, 18339, 21, 5310, 575, 1114, 7395, 1507, 18335, 18354, 18337, 1091, 18353, 15643, 16866, 7991, 7408, 7417, 7040, 5845, 6773, 2]
+// Dependencies: [5, 32, 19, 17, 16901, 18377, 18378, 21, 5315, 575, 1114, 7410, 1508, 18374, 18393, 18376, 1091, 18392, 15680, 16902, 8007, 7423, 7432, 7055, 5860, 6788, 2]
 // Exports: default
 
-// Module 18358 (RegisterDisplayName)
+// Module 18397 (RegisterDisplayName)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UniqueUsernamesStore from "UniqueUsernamesStore" /* 16865 */;
-import RegistrationUIStore from "RegistrationUIStore" /* 18338 */;
-import RegistrationConstants from "RegistrationConstants" /* 18339 */;
+import UniqueUsernamesStore from "UniqueUsernamesStore" /* 16901 */;
+import RegistrationUIStore from "RegistrationUIStore" /* 18377 */;
+import RegistrationConstants from "RegistrationConstants" /* 18378 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -123,7 +123,7 @@ export default function RegisterDisplayName() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -155,7 +155,7 @@ export default function RegisterDisplayName() {
               const obj4 = globalName(str[15]);
               const result = obj4.handleNextOrSubmitRegistration(globalName(str[16]).AuthStates.REGISTER_DISPLAY_NAME, globalName, closure_1_4);
               c3 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             }
           } else if (arg0 === 1) {
             c3 = 3;

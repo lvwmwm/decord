@@ -1,13 +1,13 @@
-// Module ID: 6696
-// Function ID: 6697
+// Module ID: 6711
+// Function ID: 6712
 // Name: canEditMessage
-// Dependencies: [1071, 6697, 6240, 6698, 2]
-// Exports: default
+// Dependencies: [1071, 6712, 6255, 6713, 2]
+// Exports: default, isSocialSdkComponentsMessage
 
-// Module 6696 (canEditMessage)
-import MessageRecordUtils from "MessageRecordUtils" /* 6240 */;
-import isSystemMessageDefault from "isSystemMessage" /* 6697 */;
-import isForwardMessageDefault from "isForwardMessage" /* 6698 */;
+// Module 6711 (canEditMessage)
+import MessageRecordUtils from "MessageRecordUtils" /* 6255 */;
+import isSystemMessageDefault from "isSystemMessage" /* 6712 */;
+import isForwardMessageDefault from "isForwardMessage" /* 6713 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -33,24 +33,29 @@ export default function canEditMessage(author, arg1) {
             let tmp14 = !author.hasFlag(constants.IS_VOICE_MESSAGE);
             author.hasFlag(constants.IS_VOICE_MESSAGE);
             if (tmp14) {
-              let tmp16 = !author.hasFlag(tmp12.DISCORD_MANAGED);
+              let tmp16 = !author.hasFlag(constants.DISCORD_MANAGED);
               author.hasFlag(constants.DISCORD_MANAGED);
               if (tmp16) {
-                let tmp17 = null == author.referralTrialOfferId;
-                if (tmp17) {
-                  let tmp19 = !author.isPoll();
-                  author.isPoll();
+                let tmp18 = !(author.hasFlag(constants.SENT_BY_SOCIAL_LAYER_INTEGRATION) && author.hasFlag(constants.IS_COMPONENTS_V2));
+                author.hasFlag(constants.SENT_BY_SOCIAL_LAYER_INTEGRATION) && author.hasFlag(constants.IS_COMPONENTS_V2);
+                if (tmp18) {
+                  let tmp19 = null == author.referralTrialOfferId;
                   if (tmp19) {
-                    let tmp21 = !tmp6(6698)(author);
-                    isForwardMessageDefault(author);
+                    let tmp21 = !author.isPoll();
+                    author.isPoll();
                     if (tmp21) {
-                      tmp21 = author.type !== hasOwnProperty.MEDIA_MENTION_MESSAGE;
+                      let tmp23 = !tmp6(6713)(author);
+                      isForwardMessageDefault(author);
+                      if (tmp23) {
+                        tmp23 = author.type !== hasOwnProperty.MEDIA_MENTION_MESSAGE;
+                      }
+                      tmp21 = tmp23;
                     }
                     tmp19 = tmp21;
                   }
-                  tmp17 = tmp19;
+                  tmp18 = tmp19;
                 }
-                tmp16 = tmp17;
+                tmp16 = tmp18;
               }
               tmp14 = tmp16;
             }
@@ -66,3 +71,7 @@ export default function canEditMessage(author, arg1) {
   }
   return tmp;
 };
+export function isSocialSdkComponentsMessage(message) {
+  const tmp2 = message.hasFlag(constants.SENT_BY_SOCIAL_LAYER_INTEGRATION) && message.hasFlag(constants.IS_COMPONENTS_V2);
+  return tmp2;
+}

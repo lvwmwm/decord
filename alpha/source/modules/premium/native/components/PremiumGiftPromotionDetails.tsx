@@ -1,21 +1,21 @@
-// Module ID: 10591
-// Function ID: 10592
+// Module ID: 10601
+// Function ID: 10602
 // Name: PremiumGiftPromotionDetails
-// Dependencies: [19, 17, 5311, 21, 575, 5310, 5831, 504, 6027, 2119, 8868, 6890, 2]
+// Dependencies: [19, 17, 5316, 21, 575, 5315, 5846, 504, 6042, 2120, 8878, 6905, 2]
 // Exports: PremiumGiftPromotionCollectibleRewardDetails, default
 
-// Module 10591 (PremiumGiftPromotionDetails)
+// Module 10601 (PremiumGiftPromotionDetails)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import CollectiblesItemType from "CollectiblesItemType" /* 2119 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import FastImageDefault from "FastImage" /* 6027 */;
-import SKUPreview from "SKUPreview" /* 8868 */;
+import CollectiblesItemType from "CollectiblesItemType" /* 2120 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import FastImageDefault from "FastImage" /* 6042 */;
+import SKUPreview from "SKUPreview" /* 8878 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5311 */;
+import AccessibilityStore from "AccessibilityStore" /* 5316 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;
@@ -175,7 +175,7 @@ export function PremiumGiftPromotionCollectibleRewardDetails(product) {
     if (flag) {
       let obj3 = { style: tmp2.lockedOverlay, children: closure_7(LockIcon, obj4) };
       obj4 = { size: "xs", color: nativeDefault.colors.ICON_OVERLAY_LIGHT };
-      LockIcon = tmp9(6890).LockIcon;
+      LockIcon = tmp9(6905).LockIcon;
       flag = tmp4(tmp8, obj3);
     }
     items1[1] = flag;

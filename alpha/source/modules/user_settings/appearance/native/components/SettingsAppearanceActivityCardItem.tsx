@@ -1,20 +1,20 @@
-// Module ID: 17575
-// Function ID: 17576
+// Module ID: 17611
+// Function ID: 17612
 // Name: SettingsAppearanceActivityCardItem
-// Dependencies: [19, 17, 2197, 17576, 21, 1660, 1189, 5310, 575, 563, 8918, 6027, 5831, 2032, 17577, 17578, 17579, 2]
+// Dependencies: [19, 17, 2198, 17612, 21, 1661, 1189, 5315, 575, 563, 8928, 6042, 5846, 2033, 17613, 17614, 17615, 2]
 // Exports: default
 
-// Module 17575 (SettingsAppearanceActivityCardItem)
+// Module 17611 (SettingsAppearanceActivityCardItem)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import ClipView from "ClipView" /* 8918 */;
+import ClipView from "ClipView" /* 8928 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import LocaleStore from "LocaleStore" /* 2197 */;
-import HappeningNowConstants from "HappeningNowConstants" /* 17576 */;
+import LocaleStore from "LocaleStore" /* 2198 */;
+import HappeningNowConstants from "HappeningNowConstants" /* 17612 */;
 import Fragment from "Fragment" /* 21 */;
-import module_1660 from "module_1660" /* 1660 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import module_1661 from "module_1661" /* 1661 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -41,7 +41,7 @@ let size2;
 ({ View: c3, StyleSheet } = react_native);
 ({ HAPPENING_NOW_BADGE_SIZE, HAPPENING_NOW_CONTENT_HEIGHT, HAPPENING_NOW_CARD_HEIGHT, HAPPENING_NOW_CARD_MARGIN_RIGHT, HAPPENING_NOW_CARD_PADDING, HAPPENING_NOW_CARD_PADDING_RIGHT } = HappeningNowConstants);
 ({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);
-let closure_7 = module_1660.createAnimatedComponent(native.Icon);
+let closure_7 = module_1661.createAnimatedComponent(native.Icon);
 let createStyles = createStyles_mod;
 let obj = { card: obj2, cardBadgeWrapper: { position: "absolute", top: 0, right: 0 }, cardImage: obj3, cardBadge: size, cardImageAssetContainer: obj4, cardImageAssetBackground: size1, cardImageAsset: size2, shiftedAvatar: { marginLeft: -4 }, userCounter: obj5 };
 obj2 = { borderRadius: nativeDefault.radii.lg, borderWidth: StyleSheet.hairlineWidth, padding: HAPPENING_NOW_CARD_PADDING, paddingRight: HAPPENING_NOW_CARD_PADDING_RIGHT, marginRight: HAPPENING_NOW_CARD_MARGIN_RIGHT, height: HAPPENING_NOW_CARD_HEIGHT, flexDirection: "row", alignItems: "center" };

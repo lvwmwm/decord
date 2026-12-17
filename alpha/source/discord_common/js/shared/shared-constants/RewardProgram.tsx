@@ -1,9 +1,9 @@
-// Module ID: 15809
-// Function ID: 15810
+// Module ID: 15847
+// Function ID: 15848
 // Name: RewardProgram
 // Dependencies: [2]
 
-// Module 15809 (RewardProgram)
+// Module 15847 (RewardProgram)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/RewardProgram.tsx");

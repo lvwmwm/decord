@@ -1,12 +1,12 @@
-// Module ID: 14963
-// Function ID: 14964
+// Module ID: 15004
+// Function ID: 15005
 // Name: useOrbCheckoutOrder
-// Dependencies: [5, 32, 19, 6057, 1082, 6106, 10643, 5126, 5986, 2]
+// Dependencies: [5, 32, 19, 6072, 1082, 6121, 10653, 5131, 6001, 2]
 // Exports: useOrbCheckoutOrder
 
-// Module 14963 (useOrbCheckoutOrder)
+// Module 15004 (useOrbCheckoutOrder)
 import Constants from "Constants" /* 1082 */;
-import PaymentConstants from "PaymentConstants" /* 6057 */;
+import PaymentConstants from "PaymentConstants" /* 6072 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -74,7 +74,7 @@ export function useOrbCheckoutOrder(skuId) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } else {
           let c3;
@@ -168,7 +168,7 @@ export function useOrbCheckoutOrder(skuId) {
               c3 = 0;
               tmp59(false);
               c5 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp59) {
             if (0 === c3) {

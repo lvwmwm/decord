@@ -1,20 +1,20 @@
-// Module ID: 19383
-// Function ID: 19384
+// Module ID: 19414
+// Function ID: 19415
 // Name: ConjureEditorReplyPreview
-// Dependencies: [32, 19, 7877, 21, 5310, 575, 19384, 5317, 1660, 6929, 1114, 4451, 5831, 504, 2]
+// Dependencies: [32, 19, 7892, 21, 5315, 575, 19415, 5322, 1661, 6944, 1114, 4454, 5846, 504, 2]
 // Exports: default
 
-// Module 19383 (ConjureEditorReplyPreview)
+// Module 19414 (ConjureEditorReplyPreview)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef1660 from "module_1660" /* 1660 */;
-import _modDef4451 from "module_4451" /* 4451 */;
-import shared from "shared" /* 5317 */;
-import conjureMentions from "conjureMentions" /* 19384 */;
+import _modDef1661 from "module_1661" /* 1661 */;
+import _modDef4454 from "module_4454" /* 4454 */;
+import shared from "shared" /* 5322 */;
+import conjureMentions from "conjureMentions" /* 19415 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ConjureChatStore from "ConjureChatStore" /* 7877 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import ConjureChatStore from "ConjureChatStore" /* 7892 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -26,7 +26,7 @@ function ReplyBubble(summary) {
   summary = summary.summary;
   const onOpenChat = summary.onOpenChat;
   const tmp = closure_7();
-  let obj = summary(19384);
+  let obj = summary(19415);
   const items = [summary.text];
   const conjureMentionNames = obj.useConjureMentionNames(summary.text);
   const effect = react.useEffect(() => {
@@ -35,11 +35,11 @@ function ReplyBubble(summary) {
     const obj = conjureMentions;
     announce(obj.withConjureMentionNames(summary.text), "polite");
   }, items);
-  const View = _modDef1660.View;
-  ({ variant: "surface-highest", border: "subtle", radius: 12, padding: "none", style: tmp.card, onPress: onOpenChat, accessibilityHint: intl.string(_modDef4451.Xgqbtc), children: null });
-  const Card = summary(6929).Card;
+  const View = _modDef1661.View;
+  ({ variant: "surface-highest", border: "subtle", radius: 12, padding: "none", style: tmp.card, onPress: onOpenChat, accessibilityHint: intl.string(_modDef4454.Xgqbtc), children: null });
+  const Card = summary(6944).Card;
   intl = summary(1114).intl;
-  return <View entering={summary(1660).FadeIn} exiting={summary(1660).FadeOut} style={tmp.bubble}>{null}</View>;
+  return <View entering={summary(1661).FadeIn} exiting={summary(1661).FadeOut} style={tmp.bubble}>{null}</View>;
 }
 const jsx = Fragment.jsx;
 let createStyles = createStyles_mod;

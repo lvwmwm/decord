@@ -1,28 +1,29 @@
-// Module ID: 5671
-// Function ID: 5672
+// Module ID: 5677
+// Function ID: 5678
 // Name: AudioActionCreators
-// Dependencies: [5, 5672, 5675, 5162, 2138, 5515, 5214, 1390, 1071, 5677, 5520, 3, 1259, 5678, 551, 572, 5679, 5635, 5683, 5709, 2]
+// Dependencies: [5, 5678, 5681, 5167, 2139, 5521, 5219, 1391, 1071, 5683, 5526, 3, 1259, 5684, 551, 572, 5685, 5641, 5689, 5698, 5699, 5724, 2]
 
-// Module 5671 (AudioActionCreators)
+// Module 5677 (AudioActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import debounceDefault from "debounce" /* 551 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import Constants2 from "Constants" /* 5520 */;
-import trackVoiceAndVideoSettingsUpdateDefault from "trackVoiceAndVideoSettingsUpdate" /* 5635 */;
-import Constants3 from "Constants" /* 5677 */;
-import sanitizeAudioDeviceHardwareIdDefault from "sanitizeAudioDeviceHardwareId" /* 5678 */;
-import AudioSettingsUtils from "AudioSettingsUtils" /* 5679 */;
-import applyBackgroundOption from "applyBackgroundOption" /* 5683 */;
-import StreamQualityUtils from "StreamQualityUtils" /* 5709 */;
+import Constants2 from "Constants" /* 5526 */;
+import trackVoiceAndVideoSettingsUpdateDefault from "trackVoiceAndVideoSettingsUpdate" /* 5641 */;
+import Constants3 from "Constants" /* 5683 */;
+import sanitizeAudioDeviceHardwareIdDefault from "sanitizeAudioDeviceHardwareId" /* 5684 */;
+import AudioSettingsUtils from "AudioSettingsUtils" /* 5685 */;
+import SurveyActionTypes from "SurveyActionTypes" /* 5698 */;
+import applyBackgroundOption from "applyBackgroundOption" /* 5699 */;
+import StreamQualityUtils from "StreamQualityUtils" /* 5724 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SpatialAudioStore from "SpatialAudioStore" /* 5672 */;
-import CertifiedDeviceStore from "CertifiedDeviceStore" /* 5675 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import MediaEngineStore from "MediaEngineStore" /* 2138 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5515 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
-import UserStore from "UserStore" /* 1390 */;
+import SpatialAudioStore from "SpatialAudioStore" /* 5678 */;
+import CertifiedDeviceStore from "CertifiedDeviceStore" /* 5681 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import MediaEngineStore from "MediaEngineStore" /* 2139 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5521 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
+import UserStore from "UserStore" /* 1391 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -292,9 +293,21 @@ let obj2 = {
   setSpatialAudio(arg0, arg1) {
     if (typeof isNotSupported === "function") {
       const self = this;
-      const result = SpatialAudioStore.isSpatialAudioEnabled();
+      let result = SpatialAudioStore.isSpatialAudioEnabled();
+      const isSpatialAudioActiveResult = SpatialAudioStore.isSpatialAudioActive();
       trackVoiceAndVideoSettingsUpdateDefault("spatial_audio_enabled", arg0, result, arg1);
       const result1 = this.setSpatialAudioEnabled(arg0);
+      const tmp6 = importDefault;
+      if (result) {
+        result = isSpatialAudioActiveResult;
+      }
+      if (result) {
+        result = !arg0;
+      }
+      if (result) {
+        const tmp6Result = tmp6(5689);
+        tmp6Result.fireSurveyAction(SurveyActionTypes.SurveyActionTypes.SPATIAL_AUDIO_OPT_OUT);
+      }
     } else {
       throw new TypeError("Trying to call a non-function");
     }
@@ -696,7 +709,7 @@ let obj2 = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -730,7 +743,7 @@ let obj2 = {
             obj = c1(c2[15]);
             obj.dispatch(obj6);
             c2 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp17) {
           c2 = 3;
@@ -786,7 +799,7 @@ let obj2 = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -820,7 +833,7 @@ let obj2 = {
             obj = c1(c2[15]);
             obj.dispatch(obj6);
             c2 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp17) {
           c2 = 3;

@@ -1,14 +1,14 @@
-// Module ID: 10966
-// Function ID: 10967
+// Module ID: 10976
+// Function ID: 10977
 // Name: useConjureProjectIcon
-// Dependencies: [19, 2172, 504, 10967, 1417, 2]
+// Dependencies: [19, 2173, 504, 10977, 1418, 2]
 // Exports: conjureProjectIconMetrics, default
 
-// Module 10966 (useConjureProjectIcon)
-import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
-import prefetchConjureApplicationDefault from "prefetchConjureApplication" /* 10967 */;
+// Module 10976 (useConjureProjectIcon)
+import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
+import prefetchConjureApplicationDefault from "prefetchConjureApplication" /* 10977 */;
 import react from "react" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2172 */;
+import ApplicationStore from "ApplicationStore" /* 2173 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/projects/useConjureProjectIcon.tsx");

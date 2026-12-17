@@ -1,18 +1,18 @@
-// Module ID: 13739
-// Function ID: 13740
+// Module ID: 13805
+// Function ID: 13806
 // Name: Pile
-// Dependencies: [19, 17, 21, 5310, 1258, 12, 8918, 13740, 2]
+// Dependencies: [19, 17, 21, 5315, 1258, 12, 8928, 13806, 2]
 // Exports: Pile
 
-// Module 13739 (Pile)
+// Module 13805 (Pile)
 import _mod12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import ClipView from "ClipView" /* 8918 */;
-import PileOverflow from "PileOverflow" /* 13740 */;
+import ClipView from "ClipView" /* 8928 */;
+import PileOverflow from "PileOverflow" /* 13806 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size_mod from "module_2" /* 2 */;
 
 const ClipViewDefault = ClipView;

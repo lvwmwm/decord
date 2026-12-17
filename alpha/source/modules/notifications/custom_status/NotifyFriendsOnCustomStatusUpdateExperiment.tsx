@@ -1,11 +1,11 @@
-// Module ID: 18298
-// Function ID: 18299
+// Module ID: 18337
+// Function ID: 18338
 // Name: NotifyFriendsOnCustomStatusUpdateExperiment
-// Dependencies: [1454, 2]
+// Dependencies: [1455, 2]
 // Exports: getNotifyFriendsOnCustomStatusUpdateExperiment, useNotifyFriendsOnCustomStatusUpdateExperiment
 
-// Module 18298 (NotifyFriendsOnCustomStatusUpdateExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 18337 (NotifyFriendsOnCustomStatusUpdateExperiment)
+import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 let obj = { kind: "user", name: "2026-11-notify-friends-on-custom-status-update", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } };

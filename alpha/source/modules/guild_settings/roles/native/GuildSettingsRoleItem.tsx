@@ -1,17 +1,17 @@
-// Module ID: 20922
-// Function ID: 20923
+// Module ID: 20951
+// Function ID: 20952
 // Name: GuildSettingsRoleItem
-// Dependencies: [5, 19, 17, 1071, 21, 5310, 575, 5831, 6804, 7769, 5739, 1114, 12111, 6705, 5863, 8178, 6047, 7787, 7785, 5858, 1258, 1089, 9314, 6927, 6884, 1189, 11207, 6890, 2]
+// Dependencies: [5, 19, 17, 1071, 21, 5315, 575, 5846, 6819, 7784, 5754, 1114, 12122, 6720, 5878, 8186, 6062, 7802, 7800, 5873, 1258, 1089, 9324, 6942, 6899, 1189, 11217, 6905, 2]
 
-// Module 20922 (GuildSettingsRoleItem)
+// Module 20951 (GuildSettingsRoleItem)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import Text_Text from "Text/Text" /* 5831 */;
+import Text_Text from "Text/Text" /* 5846 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -167,7 +167,7 @@ const memoResult = react.memo(function GuildSettingsRoleItem(guildId) {
                         const obj4 = { value, done: true };
                         return obj4;
                       } else {
-                        return { value: "IconComponent", done: "IconComponent" };
+                        return { value: "JSON", done: null };
                       }
                     } else {
                       try {
@@ -201,7 +201,7 @@ const memoResult = react.memo(function GuildSettingsRoleItem(guildId) {
                         const obj2 = require("GuildActionCreators");
                         obj2.deleteRole(guildId, tmp.id);
                         c2 = 3;
-                        return { value: "IconComponent", done: "IconComponent" };
+                        return { value: "JSON", done: null };
                       } catch (tmp15) {
                         c2 = 3;
                         throw tmp15;

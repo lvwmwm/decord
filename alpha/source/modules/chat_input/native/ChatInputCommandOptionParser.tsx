@@ -1,25 +1,25 @@
-// Module ID: 12592
-// Function ID: 12593
+// Module ID: 12656
+// Function ID: 12657
 // Name: ChatInputCommandOptionParser
-// Dependencies: [32, 17, 5311, 6188, 5217, 5242, 1071, 6801, 1393, 12593, 5260, 12594, 2159, 2160, 8296, 6820, 11170, 5138, 575, 5927, 2]
+// Dependencies: [32, 17, 5316, 6203, 5222, 5247, 1071, 6816, 1394, 12657, 5265, 12658, 2160, 2161, 8304, 6835, 11180, 5143, 575, 5943, 2]
 // Exports: formatTimestampPillText, getChannelHighlightNodes, getCommandOptionValueEnd, getEmojiHighlightNodes, getGameHighlightNodes, getGameMentionInputNodes, getMatchedOptionsWithValue, getRoleHighlightNodes, getSilentHighlightNodes, getTextBeforeFirstOption, getTimestampHighlightNodes, getTimestampMentionInputNodes, getUsernameHighlightNodes, serializeComposerGameMentions, serializeComposerTimestampMentions, uniqueTimestampPillText
 
-// Module 12592 (ChatInputCommandOptionParser)
+// Module 12656 (ChatInputCommandOptionParser)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
-import EmojiConstants from "EmojiConstants" /* 1393 */;
-import getGameMediaRefURLDefault from "getGameMediaRefURL" /* 2159 */;
-import StringUtils from "StringUtils" /* 2160 */;
-import EmojiUtilsDefault from "EmojiUtils" /* 5260 */;
-import useChannelName from "useChannelName" /* 5927 */;
-import ChatInputParser from "ChatInputParser" /* 12593 */;
-import ApplicationCommandOptionValueParser from "ApplicationCommandOptionValueParser" /* 12594 */;
+import EmojiConstants from "EmojiConstants" /* 1394 */;
+import getGameMediaRefURLDefault from "getGameMediaRefURL" /* 2160 */;
+import StringUtils from "StringUtils" /* 2161 */;
+import EmojiUtilsDefault from "EmojiUtils" /* 5265 */;
+import useChannelName from "useChannelName" /* 5943 */;
+import ChatInputParser from "ChatInputParser" /* 12657 */;
+import ApplicationCommandOptionValueParser from "ApplicationCommandOptionValueParser" /* 12658 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import AccessibilityStore from "AccessibilityStore" /* 5311 */;
-import EmojiStore from "EmojiStore" /* 6188 */;
-import GuildRoleStore from "GuildRoleStore" /* 5217 */;
-import PermissionStore from "PermissionStore" /* 5242 */;
-import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6801 */;
+import AccessibilityStore from "AccessibilityStore" /* 5316 */;
+import EmojiStore from "EmojiStore" /* 6203 */;
+import GuildRoleStore from "GuildRoleStore" /* 5222 */;
+import PermissionStore from "PermissionStore" /* 5247 */;
+import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6816 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -30,7 +30,7 @@ let closure_12;
 let map1;
 let tmp;
 let unpackModuleId;
-const AssetRegistryDefault = tmp(8296);
+const AssetRegistryDefault = tmp(8304);
 function findTokenLocations(arr, arg1, fn) {
   const items = [];
   let index = arr.indexOf(arg1);
@@ -81,16 +81,15 @@ function buildGameMentionResult(id) {
   }
   return obj;
 }
-function findAllTimestampPillMatches(size, text) {
-  let closure_0 = text;
-  if (0 === size.size) {
+function findAllTimestampPillMatches(mentionTimestamps, arr) {
+  let closure_0 = arr;
+  if (0 === mentionTimestamps.size) {
     return [];
   } else {
     const items = [];
     let tmp2 = items;
-    HermesBuiltin.arraySpread(items, size.entries(), 0);
+    HermesBuiltin.arraySpread(items, mentionTimestamps.entries(), 0);
     const sorted = items.sort((arg0, arg1) => {
-      let arr;
       let arr2;
       [arr] = arg0;
       [arr2] = arg1;
@@ -105,7 +104,7 @@ function findAllTimestampPillMatches(size, text) {
       });
       for (const item10010 of tmp) {
         let obj = { location: item10010, pillText, mention };
-        let arr = items1.push(obj);
+        arr = items1.push(obj);
         continue;
       }
     }
@@ -351,32 +350,32 @@ export function getEmojiHighlightNodes(channel, arg1) {
   }
 }
 export function getUsernameHighlightNodes(channel, arg1) {
-  const f143699 = (text) => _require(text.text) === closure_0;
+  const f144060 = (text) => _require(text.text) === closure_0;
   const items = [];
   const obj = ApplicationCommandOptionValueParser;
   const users = obj.getUsers(channel);
-  const f104891 = (arg0) => arg0;
+  const f105171 = (arg0) => arg0;
   let match = re17.exec(arg1);
   const obj2 = re17;
   if (null != match) {
     do {
       let str = match[1];
       let closure_0 = str.trim();
-      if (null != users.find(f143699)) {
+      if (null != users.find(f144060)) {
         let obj3 = { location: match.index, length: match[0].length };
         let arr = items.push(obj3);
       }
       match = obj2.exec(arg1);
     } while (null != match);
   }
-  const f104892 = (arg0) => arg0.split("#")[0];
+  const f105172 = (arg0) => arg0.split("#")[0];
   let match1 = re18.exec(arg1);
   const obj4 = re18;
   if (null != match1) {
     do {
       let str2 = match1[1];
       closure_0 = str2.trim();
-      if (null != users.find(f143699)) {
+      if (null != users.find(f144060)) {
         let obj5 = { location: match1.index, length: match1[0].length };
         let arr2 = items.push(obj5);
       }
@@ -386,14 +385,14 @@ export function getUsernameHighlightNodes(channel, arg1) {
   return items;
 }
 export { findGameMentionTokens };
-export function serializeComposerGameMentions(text, mentionGames) {
+export function serializeComposerGameMentions(content, mentionGames) {
   let items = [];
   const values = mentionGames.values();
   for (const item10008 of values) {
     let arr = items.push(item10008.name);
     continue;
   }
-  let closure_1 = text;
+  let closure_1 = content;
   function _loop2() {
     const arr = closure_1;
     name = name.name;
@@ -498,8 +497,8 @@ export function uniqueTimestampPillText(mentionTimestamps, arg1, timestamp) {
   return tmp2;
 }
 export { findAllTimestampPillMatches };
-export function serializeComposerTimestampMentions(text, mentionTimestamps) {
-  const arr = findAllTimestampPillMatches(mentionTimestamps, text);
+export function serializeComposerTimestampMentions(content, mentionTimestamps) {
+  const arr = findAllTimestampPillMatches(mentionTimestamps, content);
   const sorted = arr.sort((location, location2) => location2.location - location.location);
   return arr.reduce((arr, pillText) => {
     let _location;
@@ -510,10 +509,10 @@ export function serializeComposerTimestampMentions(text, mentionTimestamps) {
     const obj = require("TimestampUtils");
     const sum = substr + obj.unparseTimestamp(mention.timestamp, mention.format);
     return sum + arr.slice(_location + pillText.length);
-  }, text);
+  }, content);
 }
-export function getTimestampHighlightNodes(mentionTimestamps, text) {
-  const arr = findAllTimestampPillMatches(mentionTimestamps, text);
+export function getTimestampHighlightNodes(mentionTimestamps, arr) {
+  arr = findAllTimestampPillMatches(mentionTimestamps, arr);
   return arr.map((location) => ({ location: location.location, length: location.pillText.length }));
 }
 export function getTimestampMentionInputNodes(arr) {

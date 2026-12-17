@@ -1,20 +1,20 @@
-// Module ID: 8969
-// Function ID: 8970
+// Module ID: 8979
+// Function ID: 8980
 // Name: VideoBackground
-// Dependencies: [32, 19, 17, 1071, 21, 5310, 12, 8970, 8971, 5307, 575, 2030, 8972, 1189, 5858, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5315, 12, 8980, 8981, 5312, 575, 2031, 8982, 1189, 5873, 2]
 // Exports: useDominantColorFromImage
 
-// Module 8969 (VideoBackground)
+// Module 8979 (VideoBackground)
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 1189 */;
-import react_nativeDefault from "react-native" /* 2030 */;
-import VideoBackgroundManagerDefault from "VideoBackgroundManager" /* 8971 */;
-import useProfileTileGradientDefault from "useProfileTileGradient" /* 8972 */;
+import react_nativeDefault from "react-native" /* 2031 */;
+import VideoBackgroundManagerDefault from "VideoBackgroundManager" /* 8981 */;
+import useProfileTileGradientDefault from "useProfileTileGradient" /* 8982 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import module_12 from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
 
@@ -26,7 +26,7 @@ let hasOwnProperty;
 let metroImportAll;
 let metroRequire;
 let tmp6;
-const LinearGradientDefault = tmp6(5858);
+const LinearGradientDefault = tmp6(5873);
 function useDominantRGBFromImage(arg0, arg1) {
   let closure_0;
   let closure_2;
@@ -40,13 +40,13 @@ function useDominantRGBFromImage(arg0, arg1) {
     tmp = first;
   }
   let tmp3 = first;
-  const tmp5 = first(8970)();
+  const tmp5 = first(8980)();
   dependencyMap = tmp5;
   let obj = react;
   let hexToRgbResult;
   const useState = react.useState;
   if (null != arg0) {
-    hexToRgbResult = tmp3(8971).cachedDominantColors[arg0];
+    hexToRgbResult = tmp3(8981).cachedDominantColors[arg0];
   }
   if (hexToRgbResult == null) {
     const obj2 = require("ColorUtils");

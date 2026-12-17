@@ -1,14 +1,14 @@
-// Module ID: 8732
-// Function ID: 8733
+// Module ID: 8742
+// Function ID: 8743
 // Name: EphemeralIndication
-// Dependencies: [8497, 1071, 8733, 1114, 2196, 2]
+// Dependencies: [8507, 1071, 8743, 1114, 2197, 2]
 // Exports: createEphemeralIndication
 
-// Module 8732 (EphemeralIndication)
+// Module 8742 (EphemeralIndication)
 import intl6 from "intl" /* 1114 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2196 */;
-import ApplicationCommandUserAppUtils from "ApplicationCommandUserAppUtils" /* 8733 */;
-import GuildAutomodMessageStore from "GuildAutomodMessageStore" /* 8497 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2197 */;
+import ApplicationCommandUserAppUtils from "ApplicationCommandUserAppUtils" /* 8743 */;
+import GuildAutomodMessageStore from "GuildAutomodMessageStore" /* 8507 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -60,7 +60,7 @@ export function createEphemeralIndication(message) {
       const tmp12 = importDefault;
       const tmp13 = constants;
       if (null != GuildAutomodMessageStore.getMessage(message.id)) {
-        const tmp12Result = tmp12(2196);
+        const tmp12Result = tmp12(2197);
         obj4.helpArticleLink = tmp12Result.getArticleURL(tmp13.GUILD_AUTOMOD_BLOCKED_MESSAGE);
         const intl = tmp10(1114).intl;
         obj4.helpButtonAccessibilityLabel = intl.string(intl6.t.OiCBhP);

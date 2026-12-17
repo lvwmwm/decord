@@ -1,14 +1,14 @@
-// Module ID: 6894
-// Function ID: 6895
+// Module ID: 6909
+// Function ID: 6910
 // Name: VoiceWarningIcon
-// Dependencies: [19, 21, 575, 6026, 6838, 2]
+// Dependencies: [19, 21, 575, 6041, 6853, 2]
 // Exports: VoiceWarningIcon
 
-// Module 6894 (VoiceWarningIcon)
+// Module 6909 (VoiceWarningIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6026 */;
-import AssetRegistry from "AssetRegistry" /* 6838 */;
+import BaseIconImage2 from "BaseIconImage" /* 6041 */;
+import AssetRegistry from "AssetRegistry" /* 6853 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,22 +1,22 @@
-// Module ID: 9903
-// Function ID: 9904
+// Module ID: 9913
+// Function ID: 9914
 // Name: FriendSuggestionStore
-// Dependencies: [1409, 1390, 12, 9904, 9905, 504, 572, 2]
+// Dependencies: [1410, 1391, 12, 9914, 9915, 504, 572, 2]
 // Exports: transformFriendSuggestions
 
-// Module 9903 (FriendSuggestionStore)
+// Module 9913 (FriendSuggestionStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import FriendSuggestionActionCreatorsDefault from "FriendSuggestionActionCreators" /* 9904 */;
-import maybeDispatchDevOnlyDummyFriendSuggestionsDefault from "maybeDispatchDevOnlyDummyFriendSuggestions" /* 9905 */;
-import UserRecord from "UserRecord" /* 1409 */;
-import UserStore from "UserStore" /* 1390 */;
+import FriendSuggestionActionCreatorsDefault from "FriendSuggestionActionCreators" /* 9914 */;
+import maybeDispatchDevOnlyDummyFriendSuggestionsDefault from "maybeDispatchDevOnlyDummyFriendSuggestions" /* 9915 */;
+import UserRecord from "UserRecord" /* 1410 */;
+import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
 
-const f99505 = function(contact_names) {
+const f99701 = function(contact_names) {
   let name;
   let tmp7;
   if (null != contact_names.contact_names) {
@@ -37,7 +37,7 @@ const f99505 = function(contact_names) {
     return obj;
   }
 };
-const f99506 = (key) => key.key;
+const f99702 = (key) => key.key;
 const React3 = {};
 let friendSuggestionCount = 0;
 let c6 = false;
@@ -121,8 +121,8 @@ let obj = {
     suggestions = suggestions.suggestions;
     let obj = _modDef12;
     const chainResult = obj.chain(suggestions);
-    const mapped = chainResult.map(f99505);
-    const iter = mapped.keyBy(f99506);
+    const mapped = chainResult.map(f99701);
+    const iter = mapped.keyBy(f99702);
     closure_4 = iter.value();
     const obj3 = _modDef12;
     friendSuggestionCount = obj3.keys(closure_4).length;
@@ -139,7 +139,7 @@ export default friendSuggestionStore;
 export function transformFriendSuggestions(arg0) {
   const obj = _modDef12;
   const chainResult = obj.chain(arg0);
-  const mapped = chainResult.map(f99505);
-  const iter = mapped.keyBy(f99506);
+  const mapped = chainResult.map(f99701);
+  const iter = mapped.keyBy(f99702);
   return iter.value();
 }

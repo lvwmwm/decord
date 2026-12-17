@@ -1,15 +1,15 @@
-// Module ID: 18366
-// Function ID: 18367
+// Module ID: 18405
+// Function ID: 18406
 // Name: RegistrationBailoutButton
-// Dependencies: [19, 21, 5310, 1189, 1114, 2]
+// Dependencies: [19, 21, 5315, 1189, 1114, 2]
 // Exports: default
 
-// Module 18366 (RegistrationBailoutButton)
+// Module 18405 (RegistrationBailoutButton)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;

@@ -1,12 +1,12 @@
-// Module ID: 14973
-// Function ID: 14974
+// Module ID: 15014
+// Function ID: 15015
 // Name: HeadlessCollectiblesPurchaseRunner
-// Dependencies: [19, 6095, 14974, 2]
+// Dependencies: [19, 6110, 15015, 2]
 // Exports: HeadlessCollectiblesPurchaseRunner
 
-// Module 14973 (HeadlessCollectiblesPurchaseRunner)
-import NativeCheckoutStore from "NativeCheckoutStore" /* 6095 */;
-import useHandleBuyNowDefault from "useHandleBuyNow" /* 14974 */;
+// Module 15014 (HeadlessCollectiblesPurchaseRunner)
+import NativeCheckoutStore from "NativeCheckoutStore" /* 6110 */;
+import useHandleBuyNowDefault from "useHandleBuyNow" /* 15015 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

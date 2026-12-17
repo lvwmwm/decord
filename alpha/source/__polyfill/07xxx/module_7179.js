@@ -1,60 +1,106 @@
 // Module ID: 7179
 // Function ID: 7180
-// Dependencies: [19, 7098, 7142]
-// Exports: Wrap
+// Dependencies: []
+// Exports: containsDuplicates, isComposedGesture, prepareRelations
 
 // Module 7179
-import react2 from "react" /* 19 */;
-import assignRef2 from "assignRef" /* 7142 */;
+let set;
 
-const react = react2;
 
-const useCallback = react2.useCallback;
-
-export const Wrap = function(ref) {
-  ref = ref.ref;
-  let ref2;
-  try {
-    let obj = react;
-    const Children = react.Children;
-    const onlyResult = Children.only(tmp);
-    const tmp3 = onlyResult;
-    ref2 = onlyResult.props.ref;
-    const items = [ref2, ref];
-    let obj2 = {
-      collapsable: false,
-      ref: useCallback((__internalInstanceHandle) => {
-          let assignRefResult1;
-          let obj = ref(ref2[2]);
-          let assignRefResult = obj.assignRef(assignRefResult1, __internalInstanceHandle);
-          ref = assignRefResult;
-          const assignRef = ref(ref2[2]).assignRef;
-          ref(ref2[2]);
-          let obj2 = ref(ref2[2]);
-          assignRefResult1 = assignRef(ref, obj2.preferHostInstance(__internalInstanceHandle));
-          return () => {
-            if (typeof assignRefResult === "function") {
-              tmp();
-            } else {
-              const obj = assignRef2;
-              assignRefResult = obj.assignRef(ref2, null);
-            }
-            if (typeof assignRefResult1 === "function") {
-              tmp3();
-            } else {
-              const obj2 = assignRef2;
-              assignRefResult1 = obj2.assignRef(ref, null);
-            }
-          };
-        }, items)
-    };
-    return obj.cloneElement(onlyResult, obj2, onlyResult.props.children);
-  } catch (err) {
-    const _Error = Error;
-    const self = this;
-    const self2 = this;
-    const obj3 = ref(ref2[1]);
-    const error = new Error(obj3.tagMessage("VirtualGestureDetector expects exactly one React element as its child. To use a gesture with multiple views, wrap them in a single parent view and attach the gesture to that."));
-    throw error;
+export function isComposedGesture(gesture) {
+  return "handlerTags" in gesture;
+}
+export function prepareRelations(config, handlerTag) {
+  let items;
+  let items1;
+  let items2;
+  const f93492 = (handlerTags) => {
+    if ("handlerTags" in handlerTags) {
+      handlerTags = handlerTags.handlerTags;
+    } else {
+      handlerTags = [handlerTags.handlerTag];
+    }
+    return handlerTags;
+  };
+  const simultaneousWith1 = config.simultaneousWith;
+  let closure_0 = handlerTag;
+  if (simultaneousWith1) {
+    let tmp = globalThis;
+    const _Array = Array;
+    if (Array.isArray(simultaneousWith1)) {
+      const item = simultaneousWith1.forEach(function processSingleGesture(externalSimultaneousHandlers) {
+        let prop;
+        if ("handlerTags" in externalSimultaneousHandlers) {
+          prop = externalSimultaneousHandlers.externalSimultaneousHandlers;
+        } else {
+          prop = externalSimultaneousHandlers.gestureRelations.simultaneousHandlers;
+        }
+        const tmp = handlerTag;
+        if (!prop.includes(handlerTag)) {
+          prop.push(tmp);
+        }
+      });
+    } else {
+      let prop;
+      if ("handlerTags" in simultaneousWith1) {
+        prop = simultaneousWith1.externalSimultaneousHandlers;
+      } else {
+        prop = simultaneousWith1.gestureRelations.simultaneousHandlers;
+      }
+      if (!prop.includes(handlerTag)) {
+        prop.push(handlerTag);
+      }
+    }
   }
-};
+  const simultaneousWith = config.simultaneousWith;
+  if (simultaneousWith) {
+    let flatMapResult;
+    const _Array2 = Array;
+    if (Array.isArray(simultaneousWith)) {
+      flatMapResult = simultaneousWith.flatMap(f93492);
+    } else if ("handlerTags" in simultaneousWith) {
+      flatMapResult = simultaneousWith.handlerTags;
+    } else {
+      flatMapResult = [simultaneousWith.handlerTag];
+    }
+    items = flatMapResult;
+  } else {
+    items = [];
+  }
+  const requireToFail = config.requireToFail;
+  const obj = { simultaneousHandlers: items, waitFor: items1, blocksHandlers: items2 };
+  if (requireToFail) {
+    let flatMapResult1;
+    const _Array3 = Array;
+    if (Array.isArray(requireToFail)) {
+      flatMapResult1 = requireToFail.flatMap(f93492);
+    } else if ("handlerTags" in requireToFail) {
+      flatMapResult1 = requireToFail.handlerTags;
+    } else {
+      flatMapResult1 = [requireToFail.handlerTag];
+    }
+    items1 = flatMapResult1;
+  } else {
+    items1 = [];
+  }
+  const block = config.block;
+  if (block) {
+    let flatMapResult2;
+    const _Array4 = Array;
+    if (Array.isArray(block)) {
+      flatMapResult2 = block.flatMap(f93492);
+    } else if ("handlerTags" in block) {
+      flatMapResult2 = block.handlerTags;
+    } else {
+      flatMapResult2 = [block.handlerTag];
+    }
+    items2 = flatMapResult2;
+  } else {
+    items2 = [];
+  }
+  return obj;
+}
+export function containsDuplicates(flatMapResult1) {
+  set = new Set(flatMapResult1);
+  return set.size !== flatMapResult1.length;
+}

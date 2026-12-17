@@ -2,7 +2,7 @@
 // Function ID: 1101
 // Name: router_utils
 // Dependencies: [1071, 3, 1101, 1109, 1112, 2]
-// Exports: addNavigationBlocker, back, currentRouteHasBackNavigation, forward, getFingerprintLocation, getHistory, getLastRouteChangeSource, getLastRouteChangeSourceLocationStack, hasNavigated, isValidFingerprintRoute, replaceWith, shouldNavigate, transitionToGuild
+// Exports: addNavigationBlocker, back, currentRouteHasBackNavigation, forward, getFingerprintLocation, getHistory, getLastRouteChangeSource, getLastRouteChangeSourceLocationStack, hasNavigated, isValidFingerprintRoute, replaceWith, setChannelRouteRewriter, shouldNavigate, transitionToGuild
 
 // Module 1100 (router_utils)
 import LoggerDefault from "Logger" /* 3 */;
@@ -55,10 +55,17 @@ function transitionTo(CHANNELResult, source) {
     if (source != null) {
       sourceLocationStack = source.sourceLocationStack;
     }
+    let tmp22Result;
+    if (unpackModuleId != null) {
+      tmp22Result = tmp22(obj, module_1101.location.pathname);
+    }
+    if (tmp22Result == null) {
+      tmp22Result = obj;
+    }
     const _location2 = module_1101.location;
-    let tmp22 = _location2.pathname === obj.pathname;
-    if (tmp22) {
-      const search2 = obj.search;
+    let tmp25 = _location2.pathname === tmp22Result.pathname;
+    if (tmp25) {
+      const search2 = tmp22Result.search;
       let str9 = "";
       const search = _location2.search;
       if (null != search2) {
@@ -74,10 +81,10 @@ function transitionTo(CHANNELResult, source) {
           }
         }
       }
-      tmp22 = search === str9;
+      tmp25 = search === str9;
     }
-    if (tmp22) {
-      const hash2 = obj.hash;
+    if (tmp25) {
+      const hash2 = tmp22Result.hash;
       let str12 = "";
       const hash = _location2.hash;
       if (null != hash2) {
@@ -93,10 +100,12 @@ function transitionTo(CHANNELResult, source) {
           }
         }
       }
-      tmp22 = hash === str12;
+      tmp25 = hash === str12;
     }
-    if (tmp22) {
-      const replaced = str7.replace(obj);
+    if (tmp25) {
+      const replaced = str7.replace(tmp22Result);
+    } else if (tmp22Result !== obj) {
+      module_1101.push(tmp22Result);
     } else if (null == source) {
       module_1101.push(CHANNELResult);
     } else {
@@ -113,9 +122,9 @@ const tmp3 = new LoggerDefault("Routing/Utils");
 const set = new Set();
 let module_1101 = module_1101_mod;
 module_1101 = module_1101.createMemoryHistory();
-let closure_11 = module_1101.listen((arg0, arg1) => {
+let closure_12 = module_1101.listen((arg0, arg1) => {
   if ("REPLACE" !== arg1) {
-    closure_11();
+    closure_12();
   }
 });
 const result = size.fileFinishedImporting("modules/routing/router_utils.tsx");
@@ -130,6 +139,9 @@ export function addNavigationBlocker(arg0) {
 export function shouldNavigate() {
   const ComponentDispatch = ComponentDispatchUtils.ComponentDispatch;
   return !ComponentDispatch.hasSubscribers(metroImportDefault.MODAL_CLOSE);
+}
+export function setChannelRouteRewriter(arg0) {
+  let closure_1_11 = arg0;
 }
 export { transitionTo };
 export function transitionToGuild(guildId, channelId, messageId, source) {

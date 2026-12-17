@@ -1,13 +1,13 @@
-// Module ID: 14946
-// Function ID: 14947
+// Module ID: 14987
+// Function ID: 14988
 // Name: useProductDescription
-// Dependencies: [19, 1114, 2119, 2]
+// Dependencies: [19, 1114, 2120, 2]
 // Exports: useProductDescription
 
-// Module 14946 (useProductDescription)
+// Module 14987 (useProductDescription)
 import react from "react" /* 19 */;
 import intl7 from "intl" /* 1114 */;
-import CollectiblesItemType from "CollectiblesItemType" /* 2119 */;
+import CollectiblesItemType from "CollectiblesItemType" /* 2120 */;
 import size from "module_2" /* 2 */;
 
 function getBundleDescription(bundledProducts, flag) {
@@ -41,12 +41,12 @@ function getBundleDescription(bundledProducts, flag) {
         let intl2 = tmp6(1114).intl;
         let obj3 = { itemName: tmp4.name };
         let push2Result = push2(intl2.formatToPlainString(tmp6(1114).t.Ntv9Jt, obj3));
-      } else if (tmp6(2119).CollectiblesItemType.PROFILE_EFFECT === type) {
+      } else if (tmp6(2120).CollectiblesItemType.PROFILE_EFFECT === type) {
         let push = items.push;
         let intl = tmp6(1114).intl;
         let obj = { itemName: tmp4.name };
         let arr = push(intl.formatToPlainString(tmp6(1114).t["3Y8q7a"], obj));
-      } else if (tmp6(2119).CollectiblesItemType.NAMEPLATE === type) {
+      } else if (tmp6(2120).CollectiblesItemType.NAMEPLATE === type) {
         let push3 = items.push;
         let intl6 = tmp6(1114).intl;
         let obj4 = { itemName: tmp4.name };

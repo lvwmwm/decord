@@ -1,9 +1,9 @@
-// Module ID: 2024
-// Function ID: 2025
+// Module ID: 2025
+// Function ID: 2026
 // Name: KeyboardStateDebugging
 // Dependencies: [3, 1362, 2]
 
-// Module 2024 (KeyboardStateDebugging)
+// Module 2025 (KeyboardStateDebugging)
 import LoggerDefault from "Logger" /* 3 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1362 */;
 import size from "module_2" /* 2 */;

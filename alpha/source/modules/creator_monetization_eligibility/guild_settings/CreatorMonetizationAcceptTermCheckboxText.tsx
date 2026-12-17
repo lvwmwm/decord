@@ -1,13 +1,13 @@
-// Module ID: 21093
-// Function ID: 21094
+// Module ID: 21137
+// Function ID: 21138
 // Name: CreatorMonetizationAcceptTermCheckboxText
-// Dependencies: [1071, 1114, 2196, 2]
+// Dependencies: [1071, 1114, 2197, 2]
 // Exports: getCreatorMonetizationAcceptTermsCheckboxText
 
-// Module 21093 (CreatorMonetizationAcceptTermCheckboxText)
+// Module 21137 (CreatorMonetizationAcceptTermCheckboxText)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2196 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2197 */;
 import size from "module_2" /* 2 */;
 
 const HelpdeskArticles = Constants.HelpdeskArticles;

@@ -1,12 +1,12 @@
-// Module ID: 15303
-// Function ID: 15304
+// Module ID: 15340
+// Function ID: 15341
 // Name: conjureLinkEmbeds
-// Dependencies: [5, 32, 19, 1383, 12703, 2]
+// Dependencies: [5, 32, 19, 1383, 12769, 2]
 // Exports: readyConjureLinkEmbeds, resetConjureLinkEmbedsForTests, useConjureLinkPrefetch
 
-// Module 15303 (conjureLinkEmbeds)
+// Module 15340 (conjureLinkEmbeds)
 import URLUtilsDefault from "URLUtils" /* 1383 */;
-import MediaChannelActionCreators from "MediaChannelActionCreators" /* 12703 */;
+import MediaChannelActionCreators from "MediaChannelActionCreators" /* 12769 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -14,26 +14,76 @@ import size from "module_2" /* 2 */;
 
 let c0, c1, c11, c12, set2;
 
-const f110525 = (item) => {
+const f110773 = (item) => {
   obj = /^https?:\/\//i;
   return obj.test(item);
 };
 function conjureLinkUrls(arr) {
   if (arr.includes("http")) {
-    let match = arr.match(URLUtilsDefault.URL_REGEX);
+    const str2 = arr.replace(/```[\s\S]*?```/g, " ");
+    const str3 = str2.replace(/\\`|``[^`\n]*``|`[^`\n]*`/g, " ");
+    const str4 = str3.replace(/[<>`]/g, " ");
+    let match = str4.match(URLUtilsDefault.URL_REGEX);
     if (match == null) {
       match = [];
     }
+    const found = match.filter(f110773);
     const _Set = Set;
     const self = this;
     const self2 = this;
     const items = [];
-    set = new Set(match.filter(f110525));
+    set = new Set(found.map(trimMatchedUrl));
     HermesBuiltin.arraySpread(items, set, 0);
     return items.slice(0, 4);
   } else {
     return [];
   }
+}
+function trimMatchedUrl(arr) {
+  let num;
+  obj = { "(": 0, ")": 0, "[": 0, "]": 0, "{": 0, "}": 0 };
+  for (let num = 0; num < arr.length; num = num + 1) {
+    let tmp = arr[num];
+    if (tmp in obj) {
+      obj[tmp] = obj[tmp] + 1;
+    }
+  }
+  let length = arr.length;
+  let tmp3 = length;
+  if (length > 0) {
+    while (true) {
+      let diff;
+      let tmp4 = arr[length - 1];
+      if (set1.has(tmp4)) {
+        diff = length - 1;
+        length = diff;
+        tmp3 = diff;
+        if (diff <= 0) {
+          break;
+        }
+      } else {
+        let tmp8 = closure_9[tmp4];
+        tmp3 = length;
+        if (null == tmp8) {
+          break;
+        } else {
+          tmp3 = length;
+          if (obj[tmp4] <= obj[tmp8]) {
+            break;
+          } else {
+            obj[tmp4] = obj[tmp4] - 1;
+            diff = length - 1;
+          }
+        }
+      }
+      break;
+    }
+  }
+  let substr = arr;
+  if (tmp3 !== arr.length) {
+    substr = arr.slice(0, tmp3);
+  }
+  return substr;
 }
 function prefetchConjureLinkEmbeds(arg0) {
   return obj(...arguments);
@@ -51,7 +101,7 @@ let obj = function _prefetchConjureLinkEmbeds() {
         let obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       while (true) {
@@ -95,7 +145,7 @@ let obj = function _prefetchConjureLinkEmbeds() {
         } else if (1 === tmp6) {
           c10 = 0;
           let deleteResult = closure_136_7.delete(joined);
-          throw prefetchConjureLinkEmbeds;
+          throw closure_1_9;
         } else {
           if (2 === tmp6) {
             c10 = 1;
@@ -248,17 +298,17 @@ let obj = function _prefetchConjureLinkEmbeds() {
                 c10 = 1;
               }
             } else {
-              let tmp7 = prefetchConjureLinkEmbeds;
+              let tmp7 = closure_1_9;
               c10 = 2;
               closure_2.return();
-              throw prefetchConjureLinkEmbeds;
+              throw closure_1_9;
             }
           }
           c10 = 0;
           let deleteResult2 = closure_136_7.delete(joined);
         }
         c12 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     }
   });
@@ -266,6 +316,8 @@ let obj = function _prefetchConjureLinkEmbeds() {
 };
 let map = new Map();
 let set = new Set();
+const set1 = new Set([".", ",", ";", ":", "'", "\""]);
+let closure_9 = { ")": "(", "]": "[", "}": "{" };
 let result = size.fileFinishedImporting("modules/conjure/chat/conjureLinkEmbeds.tsx");
 
 export const MAX_CONJURE_LINK_EMBEDS = 4;
@@ -276,28 +328,32 @@ export function readyConjureLinkEmbeds(trimmed) {
   let substr;
   const get = map.get;
   if (trimmed.includes("http")) {
-    let match = trimmed.match(URLUtilsDefault.URL_REGEX);
+    const str2 = trimmed.replace(/```[\s\S]*?```/g, " ");
+    const str3 = str2.replace(/\\`|``[^`\n]*``|`[^`\n]*`/g, " ");
+    const str4 = str3.replace(/[<>`]/g, " ");
+    let match = str4.match(URLUtilsDefault.URL_REGEX);
     if (match == null) {
       match = [];
     }
+    const found = match.filter(f110773);
     const _Set = Set;
     const self = this;
     const self2 = this;
     const items = [];
-    set = new Set(match.filter(f110525));
+    set = new Set(found.map(trimMatchedUrl));
     HermesBuiltin.arraySpread(items, set, 0);
     substr = items.slice(0, 4);
   } else {
     substr = [];
   }
   const value = get(substr.join(" "));
-  let tmp10;
+  let tmp11;
   if (null != value) {
     if (value.length > 0) {
-      tmp10 = value;
+      tmp11 = value;
     }
   }
-  return tmp10;
+  return tmp11;
 }
 export function useConjureLinkPrefetch(arg0) {
   let closure_0 = arg0;
@@ -307,17 +363,20 @@ export function useConjureLinkPrefetch(arg0) {
     let timeout;
     const str = timeout;
     if (timeout.includes("http")) {
+      const str3 = str.replace(/```[\s\S]*?```/g, " ");
       const tmp2 = dependencyMap;
-      let match = str.match(URLUtilsDefault.URL_REGEX);
+      const str4 = str3.replace(/\\`|``[^`\n]*``|`[^`\n]*`/g, " ");
+      const str5 = str4.replace(/[<>`]/g, " ");
+      let match = str5.match(URLUtilsDefault.URL_REGEX);
       if (match == null) {
         match = [];
       }
+      const found = match.filter(f110773);
       const _Set = Set;
       const self = this;
       const self2 = this;
-      set = new Set(match.filter(f110525));
+      set = new Set(found.map(trimMatchedUrl));
       const items = [];
-      const tmp6 = set;
       HermesBuiltin.arraySpread(items, set, 0);
       substr = items.slice(0, 4);
     } else {
@@ -336,7 +395,7 @@ export function useConjureLinkPrefetch(arg0) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -364,7 +423,7 @@ export function useConjureLinkPrefetch(arg0) {
               return obj;
             } else {
               c0 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp6) {
             c0 = 3;

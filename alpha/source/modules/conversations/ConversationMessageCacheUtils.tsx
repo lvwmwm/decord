@@ -1,14 +1,14 @@
-// Module ID: 8516
-// Function ID: 8517
+// Module ID: 8526
+// Function ID: 8527
 // Name: ConversationMessageCacheUtils
-// Dependencies: [502, 5252, 6240, 5254, 2]
+// Dependencies: [502, 5257, 6255, 5259, 2]
 // Exports: applyHydratedMessages, applyReaction, applyRelationshipFlags, removeHydratedMessage, replaceHydratedMessage
 
-// Module 8516 (ConversationMessageCacheUtils)
-import ReactionUtils from "ReactionUtils" /* 5254 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6240 */;
+// Module 8526 (ConversationMessageCacheUtils)
+import ReactionUtils from "ReactionUtils" /* 5259 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6255 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import RelationshipStore from "RelationshipStore" /* 5252 */;
+import RelationshipStore from "RelationshipStore" /* 5257 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/conversations/ConversationMessageCacheUtils.tsx");

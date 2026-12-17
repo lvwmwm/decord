@@ -1,18 +1,18 @@
-// Module ID: 16568
-// Function ID: 16569
+// Module ID: 16607
+// Function ID: 16608
 // Name: commands/activities
-// Dependencies: [5, 5989, 1071, 6652, 16502, 5947, 16529, 7861, 10807, 16520, 7855, 5508, 7900, 6653, 6659, 10049, 5985, 2]
+// Dependencies: [5, 6004, 1071, 6667, 16541, 5963, 16568, 7876, 10817, 16559, 7870, 5514, 7915, 6668, 6674, 10059, 6000, 2]
 
-// Module 16568 (commands/activities)
-import OAuth2Scopes from "OAuth2Scopes" /* 5947 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 6652 */;
-import RPCErrorDefault from "RPCError" /* 7861 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10807 */;
-import validateOpenInviteDialog from "validateOpenInviteDialog" /* 16529 */;
+// Module 16607 (commands/activities)
+import OAuth2Scopes from "OAuth2Scopes" /* 5963 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 6667 */;
+import RPCErrorDefault from "RPCError" /* 7876 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10817 */;
+import validateOpenInviteDialog from "validateOpenInviteDialog" /* 16568 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import Constants_mod from "Constants" /* 5989 */;
+import Constants_mod from "Constants" /* 6004 */;
 import Constants_mod2 from "Constants" /* 1071 */;
-import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16502 */;
+import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16541 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3, c4;
@@ -49,7 +49,7 @@ let obj2 = {
     } else {
       const obj3 = { source: constants.ACTIVITY_INVITE, targetApplicationId: id };
       id = socket.application.id;
-      const showInstantInviteActionSheet = tmp(10807).showInstantInviteActionSheet;
+      const showInstantInviteActionSheet = tmp(10817).showInstantInviteActionSheet;
       instant_invite_InstantInviteUtils;
       const result1 = showInstantInviteActionSheet(tmp4, obj3);
     }
@@ -84,7 +84,7 @@ let obj4 = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

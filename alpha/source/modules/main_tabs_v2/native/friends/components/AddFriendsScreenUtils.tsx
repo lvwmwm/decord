@@ -1,16 +1,16 @@
-// Module ID: 18450
-// Function ID: 18451
+// Module ID: 18489
+// Function ID: 18490
 // Name: AddFriendsScreenUtils
-// Dependencies: [5, 5162, 1071, 5315, 10705, 8089, 6021, 1114, 13394, 6133, 8092, 2]
+// Dependencies: [5, 5167, 1071, 5320, 10715, 8105, 6036, 1114, 13460, 6148, 8108, 2]
 // Exports: acceptIncomingRequest, addContactSuggestion, dismissIncomingRequest, sendWave
 
-// Module 18450 (AddFriendsScreenUtils)
+// Module 18489 (AddFriendsScreenUtils)
 import Constants from "Constants" /* 1071 */;
-import MessageConstants from "MessageConstants" /* 5315 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8092 */;
-import PeopleUtilsDefault from "PeopleUtils" /* 10705 */;
+import MessageConstants from "MessageConstants" /* 5320 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8108 */;
+import PeopleUtilsDefault from "PeopleUtils" /* 10715 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
 import size from "module_2" /* 2 */;
 
 let channelId;
@@ -100,13 +100,13 @@ let obj = function _sendWave() {
           obj.openPrivateChannel(obj15);
         }
       }
-      await "IconComponent";
+      await "JSON";
       channelId = tmp4;
       flag = closure_1;
       if (closure_1 === undefined) {
         flag = true;
       }
-      return "format";
+      return "formatToPlainString";
     })();
     iter.next();
     return iter;
@@ -138,7 +138,7 @@ export function sendWave() {
 }
 export function addContactSuggestion(user) {
   let obj3;
-  const obj2 = { userId: user.id, context: obj3, type: "IconComponent", fromFriendSuggestion: null };
+  const obj2 = { userId: user.id, context: obj3, type: "JSON", fromFriendSuggestion: null };
   obj3 = { location: AnalyticsSections.FRIENDS_ADD_FRIENDS_MODAL };
   obj = RelationshipActionCreatorsDefault;
   obj.addRelationship(obj2);

@@ -1,12 +1,12 @@
-// Module ID: 12282
-// Function ID: 12283
+// Module ID: 12293
+// Function ID: 12294
 // Name: useDownloadedFile
-// Dependencies: [5, 32, 19, 1114, 5990, 5954, 2]
+// Dependencies: [5, 32, 19, 1114, 6005, 5970, 2]
 // Exports: getBytesLeftNotice, useDownloadedFile
 
-// Module 12282 (useDownloadedFile)
+// Module 12293 (useDownloadedFile)
 import intl2 from "intl" /* 1114 */;
-import FileSizeUtils from "FileSizeUtils" /* 5990 */;
+import FileSizeUtils from "FileSizeUtils" /* 6005 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -95,7 +95,7 @@ export function useDownloadedFile(url, arg1) {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             }
           } else {
             let c6;
@@ -201,7 +201,7 @@ export function useDownloadedFile(url, arg1) {
                   c6 = 0;
                 }
                 c9 = 3;
-                return { value: "IconComponent", done: "IconComponent" };
+                return { value: "JSON", done: null };
               }
             } catch (tmp44) {
               let closure_7 = tmp44;

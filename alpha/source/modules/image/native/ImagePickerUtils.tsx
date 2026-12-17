@@ -1,11 +1,11 @@
-// Module ID: 6654
-// Function ID: 6655
+// Module ID: 6669
+// Function ID: 6670
 // Name: ImagePickerUtils
-// Dependencies: [1632, 2]
+// Dependencies: [1633, 2]
 // Exports: isActionPickSupported, isImageCaptureIntentSupported
 
-// Module 6654 (ImagePickerUtils)
-import MetaQuestUtils from "MetaQuestUtils" /* 1632 */;
+// Module 6669 (ImagePickerUtils)
+import MetaQuestUtils from "MetaQuestUtils" /* 1633 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/image/native/ImagePickerUtils.tsx");

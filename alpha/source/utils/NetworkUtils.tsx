@@ -1,10 +1,10 @@
-// Module ID: 1483
-// Function ID: 1484
+// Module ID: 1484
+// Function ID: 1485
 // Name: NetworkUtils
-// Dependencies: [1484, 2]
+// Dependencies: [1485, 2]
 
-// Module 1483 (NetworkUtils)
-import utils_NetworkUtils from "utils/NetworkUtils" /* 1484 */;
+// Module 1484 (NetworkUtils)
+import utils_NetworkUtils from "utils/NetworkUtils" /* 1485 */;
 import size from "module_2" /* 2 */;
 
 function whenOnline() {

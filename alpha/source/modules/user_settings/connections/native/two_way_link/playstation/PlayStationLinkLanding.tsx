@@ -1,17 +1,17 @@
-// Module ID: 8026
-// Function ID: 8027
+// Module ID: 8042
+// Function ID: 8043
 // Name: PlayStationLinkLanding
-// Dependencies: [19, 8025, 1071, 21, 5310, 1114, 6896, 7996, 1507, 2196, 8027, 7999, 2]
+// Dependencies: [19, 8041, 1071, 21, 5315, 1114, 6911, 8012, 1508, 2197, 8043, 8015, 2]
 // Exports: PlayStationLinkLanding
 
-// Module 8026 (PlayStationLinkLanding)
+// Module 8042 (PlayStationLinkLanding)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2196 */;
-import PlayStationLinkConstants from "PlayStationLinkConstants" /* 8025 */;
-import _modDef8027 from "module_8027" /* 8027 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2197 */;
+import PlayStationLinkConstants from "PlayStationLinkConstants" /* 8041 */;
+import _modDef8043 from "module_8043" /* 8043 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -27,7 +27,7 @@ export function PlayStationLinkLanding(platformType) {
   navigation = undefined;
   platformType = platformType.platformType;
   const tmp = closure_7();
-  let obj = navigation(1507);
+  let obj = navigation(1508);
   navigation = obj.useNavigation();
   let obj2 = HelpdeskUtilsDefault;
   const articleURL = obj2.getArticleURL(HelpdeskArticles.PS_CONNECTION);
@@ -51,10 +51,10 @@ export function PlayStationLinkLanding(platformType) {
     navigation.push(constants.PRE_CONNECT);
   }, items);
   const memo1 = react.useMemo(() => {
-    const obj = { uri: _modDef8027 };
+    const obj = { uri: _modDef8043 };
     return obj;
   }, []);
-  const TwoWayLinkLanding = navigation(7999).TwoWayLinkLanding;
+  const TwoWayLinkLanding = navigation(8015).TwoWayLinkLanding;
   let intl2 = navigation(1114).intl;
   let intl3 = navigation(1114).intl;
   return <TwoWayLinkLanding platformType={platformType} img={memo1} imgStyle={tmp.image} headerConnect={intl2.string(navigation(1114).t.xAWHOy)} headerReconnect={intl3.string(navigation(1114).t["ZJ/vBh"])} body={formatResult} onNext={callback} valueProps={memo} />;

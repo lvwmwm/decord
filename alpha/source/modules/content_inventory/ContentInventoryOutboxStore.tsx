@@ -1,12 +1,12 @@
-// Module ID: 8888
-// Function ID: 8889
+// Module ID: 8898
+// Function ID: 8899
 // Name: ContentInventoryOutboxStore
-// Dependencies: [504, 8889, 572, 2]
+// Dependencies: [504, 8899, 572, 2]
 
-// Module 8888 (ContentInventoryOutboxStore)
+// Module 8898 (ContentInventoryOutboxStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import matchUtils from "matchUtils" /* 8889 */;
+import matchUtils from "matchUtils" /* 8899 */;
 import size from "module_2" /* 2 */;
 
 let map = new Map();

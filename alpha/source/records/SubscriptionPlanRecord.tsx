@@ -1,12 +1,12 @@
-// Module ID: 2178
-// Function ID: 2179
+// Module ID: 2179
+// Function ID: 2180
 // Name: SubscriptionPlanRecord
-// Dependencies: [1410, 1392, 2]
+// Dependencies: [1411, 1393, 2]
 // Exports: getPriceFromServer, isNoneSubscription
 
-// Module 2178 (SubscriptionPlanRecord)
-import Record from "Record" /* 1410 */;
-import PremiumConstants from "PremiumConstants" /* 1392 */;
+// Module 2179 (SubscriptionPlanRecord)
+import Record from "Record" /* 1411 */;
+import PremiumConstants from "PremiumConstants" /* 1393 */;
 import size from "module_2" /* 2 */;
 
 let _window;

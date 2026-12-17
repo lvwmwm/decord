@@ -1,17 +1,17 @@
-// Module ID: 19008
-// Function ID: 19009
+// Module ID: 19046
+// Function ID: 19047
 // Name: ForYouMentionPlaceholder
-// Dependencies: [19, 17, 5311, 21, 5310, 575, 504, 1660, 5857, 2]
+// Dependencies: [19, 17, 5316, 21, 5315, 575, 504, 1661, 5872, 2]
 // Exports: ForYouMentionPlaceholder
 
-// Module 19008 (ForYouMentionPlaceholder)
+// Module 19046 (ForYouMentionPlaceholder)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef1660 from "module_1660" /* 1660 */;
+import _modDef1661 from "module_1661" /* 1661 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5311 */;
+import AccessibilityStore from "AccessibilityStore" /* 5316 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -52,21 +52,21 @@ export function ForYouMentionPlaceholder() {
   let obj = require("get initialized");
   let items = [AccessibilityStore];
   const stateFromStores = obj.useStateFromStores(items, () => useReducedMotion.useReducedMotion);
-  const obj2 = require("module_1660");
+  const obj2 = require("module_1661");
   const sharedValue = obj2.useSharedValue(0.3);
   set = sharedValue.set;
-  const withRepeat = require("module_1660").withRepeat;
-  require("module_1660");
-  const obj3 = { duration: 1000, easing: Easing.inOut(require("module_1660").Easing.ease) };
+  const withRepeat = require("module_1661").withRepeat;
+  require("module_1661");
+  const obj3 = { duration: 1000, easing: Easing.inOut(require("module_1661").Easing.ease) };
   const withTiming = require("timing/timing").withTiming;
   require("timing/timing");
-  Easing = require("module_1660").Easing;
+  Easing = require("module_1661").Easing;
   const result = set(withRepeat(withTiming(0.7, obj3), -1, true));
   const items1 = [closure_9, stateFromStores, sharedValue];
   let c0;
   let c1;
   [tmp8, tmp9, tmp10] = items1;
-  const obj4 = require("module_1660");
+  const obj4 = require("module_1661");
   class ForYouMentionPlaceholderTsx1 {
     constructor() {
       let opacity = 0.7;
@@ -84,7 +84,7 @@ export function ForYouMentionPlaceholder() {
   const obj5 = { style: items3, children: items4 };
   items3 = [tmp.placeholder, animatedStyle];
   const obj6 = { style: tmp.placeholderImage };
-  View = _modDef1660.View;
+  View = _modDef1661.View;
   items4 = [closure_5(View, obj6), ];
   const obj7 = { children: items5 };
   items5 = [, ];

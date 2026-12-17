@@ -1,15 +1,15 @@
-// Module ID: 9999
-// Function ID: 10000
+// Module ID: 10009
+// Function ID: 10010
 // Name: fetchDeveloperApplications
-// Dependencies: [5, 2149, 1071, 572, 1288, 2]
+// Dependencies: [5, 2150, 1071, 572, 1288, 2]
 // Exports: fetchDeveloperApplications
 
-// Module 9999 (fetchDeveloperApplications)
+// Module 10009 (fetchDeveloperApplications)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationRecord from "ApplicationRecord" /* 2149 */;
+import ApplicationRecord from "ApplicationRecord" /* 2150 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5;
@@ -27,7 +27,7 @@ let obj = function _fetchDeveloperApplications() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -83,7 +83,7 @@ let obj = function _fetchDeveloperApplications() {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp10) {
         applications = tmp10;

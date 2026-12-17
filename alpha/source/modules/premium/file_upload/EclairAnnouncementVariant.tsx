@@ -1,11 +1,11 @@
-// Module ID: 20110
-// Function ID: 20111
+// Module ID: 20141
+// Function ID: 20142
 // Name: EclairAnnouncementVariant
-// Dependencies: [1392, 2]
+// Dependencies: [1393, 2]
 // Exports: getEclairAnnouncementVariant
 
-// Module 20110 (EclairAnnouncementVariant)
-import PremiumConstants from "PremiumConstants" /* 1392 */;
+// Module 20141 (EclairAnnouncementVariant)
+import PremiumConstants from "PremiumConstants" /* 1393 */;
 import size from "module_2" /* 2 */;
 
 const PremiumTypes = PremiumConstants.PremiumTypes;

@@ -1,21 +1,21 @@
-// Module ID: 8045
-// Function ID: 8046
+// Module ID: 8061
+// Function ID: 8062
 // Name: CrunchyrollLinkSuccess
-// Dependencies: [19, 17, 21, 5310, 8000, 6027, 8046, 5831, 1114, 7695, 5845, 2]
+// Dependencies: [19, 17, 21, 5315, 8016, 6042, 8062, 5846, 1114, 7710, 5860, 2]
 // Exports: default
 
-// Module 8045 (CrunchyrollLinkSuccess)
+// Module 8061 (CrunchyrollLinkSuccess)
 import react_native from "react-native" /* 17 */;
 import intl4 from "intl" /* 1114 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import components_Button_Button from "components/Button/Button" /* 5845 */;
-import FastImageDefault from "FastImage" /* 6027 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7695 */;
-import TwoWayLinkStyles from "TwoWayLinkStyles" /* 8000 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8046 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import components_Button_Button from "components/Button/Button" /* 5860 */;
+import FastImageDefault from "FastImage" /* 6042 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7710 */;
+import TwoWayLinkStyles from "TwoWayLinkStyles" /* 8016 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8062 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

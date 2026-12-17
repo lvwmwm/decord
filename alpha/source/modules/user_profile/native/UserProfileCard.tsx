@@ -1,19 +1,19 @@
-// Module ID: 7788
-// Function ID: 7789
+// Module ID: 7803
+// Function ID: 7804
 // Name: UserProfileCard
-// Dependencies: [19, 17, 7789, 21, 5310, 575, 6936, 5831, 7790, 7791, 2]
+// Dependencies: [19, 17, 7804, 21, 5315, 575, 6951, 5846, 7805, 7806, 2]
 // Exports: UserProfileCardRows, UserProfileFormRow, default
 
-// Module 7788 (UserProfileCard)
+// Module 7803 (UserProfileCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5831 */;
-import Pressables from "Pressables" /* 6936 */;
-import UserProfileCardTitleDefault from "UserProfileCardTitle" /* 7791 */;
+import Text_Text from "Text/Text" /* 5846 */;
+import Pressables from "Pressables" /* 6951 */;
+import UserProfileCardTitleDefault from "UserProfileCardTitle" /* 7806 */;
 import react from "react" /* 19 */;
-import Constants from "Constants" /* 7789 */;
+import Constants from "Constants" /* 7804 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let CARD_ROWS_COLUMN_GAP;
@@ -24,7 +24,7 @@ let metroImportDefault;
 let metroRequire;
 let obj2;
 let tmp3;
-const ChevronSmallRightIcon = tmp3(7790);
+const ChevronSmallRightIcon = tmp3(7805);
 const View = react_native.View;
 ({ CARD_ROWS_COLUMN_GAP, CARD_ROWS_ICON_SIZE, CARD_ROWS_ICON_SIZE_VARIANT: hasOwnProperty } = Constants);
 ({ jsx: metroRequire, jsxs: metroImportDefault, Fragment: metroImportAll } = Fragment);

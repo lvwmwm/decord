@@ -1,18 +1,18 @@
-// Module ID: 9994
-// Function ID: 9995
+// Module ID: 10004
+// Function ID: 10005
 // Name: launchFrame
-// Dependencies: [32, 5, 5500, 5501, 5503, 7914, 7912, 9995, 572, 5508, 7915, 7902, 9997, 10002, 7921, 2]
+// Dependencies: [32, 5, 5506, 5507, 5509, 7929, 7927, 10005, 572, 5514, 5508, 7930, 7917, 10007, 10012, 7937, 2]
 // Exports: attachFrameHostWindow, attachFrameIframe, detachFrameHostWindow, detachFrameIframe, launchFrame, refreshProxyTicket, resetFrameGuestClaims, resetFrameLayoutModes, setFramePictureInPictureInteractive, setFrameRunsInBackground, setFrameUserMuted, updateFramePanelMode
 
-// Module 9994 (launchFrame)
+// Module 10004 (launchFrame)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5503 */;
-import leaveFrame from "leaveFrame" /* 7921 */;
-import leaveCurrentEmbeddedActivity from "leaveCurrentEmbeddedActivity" /* 9995 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5509 */;
+import leaveFrame from "leaveFrame" /* 7937 */;
+import leaveCurrentEmbeddedActivity from "leaveCurrentEmbeddedActivity" /* 10005 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import FramesStore from "FramesStore" /* 5500 */;
-import FramesConstants from "FramesConstants" /* 5501 */;
+import FramesStore from "FramesStore" /* 5506 */;
+import FramesConstants from "FramesConstants" /* 5507 */;
 import size from "module_2" /* 2 */;
 
 let analyticsContext, closure_4, error, finish, hostWindowKey, intent, launch, launchRequestId, message, proxyTicket, span;
@@ -47,16 +47,16 @@ let obj = function _launchFrame() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
           let surface;
           let invite;
           let frameId;
-          let closure_12;
           let closure_13;
           let closure_14;
+          let closure_15;
           c7 = 2;
           const tmp4 = c6;
           if (0 === c6) {
@@ -75,27 +75,28 @@ let obj = function _launchFrame() {
               launch = undefined;
               analyticsContext = undefined;
               hostWindowKey = undefined;
+              c5 = undefined;
               showErrorModal = undefined;
               invite = undefined;
-              ({ applicationId: c0, surface: c1, launch: c2, analyticsContext: c3, hostWindowKey: c4, showErrorModal } = closure_0);
-              const tmp144 = closure_0;
+              ({ applicationId: c0, surface: c1, launch: c2, analyticsContext: c3, hostWindowKey: c4, shareTicket: c5, showErrorModal } = closure_0);
+              const tmp145 = closure_0;
               if (showErrorModal === undefined) {
                 showErrorModal = true;
               }
-              invite = tmp144.invite;
+              invite = tmp145.invite;
               frameId = undefined;
               intent = undefined;
               finish = undefined;
               span = undefined;
               launchRequestId = undefined;
-              closure_12 = undefined;
               closure_13 = undefined;
               closure_14 = undefined;
+              closure_15 = undefined;
               proxyTicket = undefined;
               message = undefined;
               c6 = 1;
               c7 = 1;
-              return { value: "format", done: 1 };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === tmp4) {
             if (arg0 === 1) {
@@ -103,7 +104,7 @@ let obj = function _launchFrame() {
               throw value;
             } else if (arg0 === 2) {
               c7 = 3;
-              const obj5 = { value, done: true };
+              let obj5 = { value, done: true };
               return obj5;
             } else {
               frameId = closure_131_10(applicationId, surface);
@@ -135,36 +136,95 @@ let obj = function _launchFrame() {
                 span = obj9.startLaunchTiming(closure_131_0(closure_131_2[6]).LaunchTrigger.LAUNCH_FRAME, frameId, applicationId, surface);
                 sum = sum + 1;
                 launchRequestId = sum;
+                let obj10 = closure_131_1(closure_131_2[8]);
                 const obj16 = { type: "FRAME_LAUNCH_START", applicationId, frameId, surface, hostWindowKey, launch, invite, launchRequestId };
-                const obj10 = closure_131_1(closure_131_2[8]);
                 obj10.dispatch(obj16);
                 c5 = 1;
                 span = span.span;
-                closure_12 = span(closure_131_0(closure_131_2[6]).LaunchStep.PROXY_TICKET, (() => {
+                closure_13 = span(closure_131_0(closure_131_2[6]).LaunchStep.PROXY_TICKET, (() => {
                   let closure_0 = hostWindowKey((arg0) => {
-                    let closure_2;
                     const status = arg0;
                     let c3 = 0;
                     let c4 = 0;
-                    return (function*(arg0) {
-                      let tmp;
-                      const obj6 = status(closure_2_2[9]);
-                      const proxyTicketChannelId = obj6.getProxyTicketChannelId(tmp);
-                      const obj7 = status(closure_2_2[10]);
-                      tmp = yield obj7.takeProxyTicket(status, proxyTicketChannelId, tmp.type, closure_1_6);
-                      if (tmp.prefetched) {
-                        status.setStatus(status(closure_2_2[6]).StepStatus.PREFETCHED);
+                    return (function*(arg0, value) {
+                      if (c4 === 2) {
+                        c4 = 3;
+                        throw new TypeError("Generator functions may not be called on executing generators");
+                      } else if (tmp3 === 3) {
+                        if (arg0 === 1) {
+                          throw value;
+                        } else if (arg0 === 2) {
+                          return { value, done: true };
+                        } else {
+                          return { value: "JSON", done: null };
+                        }
+                      } else {
+                        try {
+                          let tmp;
+                          c4 = 2;
+                          if (0 === c3) {
+                            if (arg0 === 1) {
+                              c4 = 3;
+                              throw value;
+                            } else if (arg0 === 2) {
+                              c4 = 3;
+                              return { value, done: true };
+                            } else {
+                              closure_2 = tmp4;
+                              tmp = undefined;
+                              const obj10 = status(closure_2_2[9]);
+                              const proxyTicketChannelId = obj10.getProxyTicketChannelId(tmp);
+                              if (tmp.type === status(closure_2_2[10]).EmbeddedSurfaceType.DEMO) {
+                                c3 = 2;
+                                c4 = 1;
+                                const obj6 = status(closure_2_2[11]);
+                                const obj5 = { value: obj6.takeProxyTicket(status, undefined, tmp.type, undefined, closure_1_5), done: false };
+                                return obj5;
+                              } else {
+                                c3 = 1;
+                                c4 = 1;
+                                const obj4 = status(closure_2_2[11]);
+                                const obj7 = { value: obj4.takeProxyTicket(status, proxyTicketChannelId, tmp.type, closure_1_7), done: false };
+                                return obj7;
+                              }
+                            }
+                          } else {
+                            if (1 === c3) {
+                              if (arg0 === 1) {
+                                c4 = 3;
+                                throw value;
+                              } else if (arg0 === 2) {
+                                c4 = 3;
+                                return { value, done: true };
+                              }
+                            } else if (arg0 === 1) {
+                              c4 = 3;
+                              throw value;
+                            } else if (arg0 === 2) {
+                              c4 = 3;
+                              return { value, done: true };
+                            }
+                            tmp = value;
+                            if (tmp.prefetched) {
+                              status.setStatus(status(closure_2_2[6]).StepStatus.PREFETCHED);
+                            }
+                            c4 = 3;
+                            return { value: tmp.ticket, done: true };
+                          }
+                        } catch (tmp26) {
+                          c4 = 3;
+                          throw tmp26;
+                        }
                       }
-                      return tmp.ticket;
                     })();
                   });
                   return function() {
                     return closure_0(...arguments);
                   };
                 })());
-                const obj12 = closure_131_0(closure_131_2[11]);
-                closure_13 = obj12.loadLaunchCSP(span, applicationId);
-                const items = [closure_12, closure_13];
+                const obj12 = closure_131_0(closure_131_2[12]);
+                closure_14 = obj12.loadLaunchCSP(span, applicationId);
+                const items = [closure_13, closure_14];
                 c6 = 3;
                 c7 = 1;
                 const obj17 = { value: Promise.all(items), done: false };
@@ -177,7 +237,7 @@ let obj = function _launchFrame() {
               error = closure_4;
               const tmp20 = showErrorModal;
               if (tmp20) {
-                let obj6 = closure_131_0(closure_131_2[12]);
+                let obj6 = closure_131_0(closure_131_2[13]);
                 c6 = 4;
                 c7 = 1;
                 const obj18 = { value: obj6.getActivityLaunchErrorInfo(error, applicationId), done: false };
@@ -192,8 +252,8 @@ let obj = function _launchFrame() {
                 c7 = 3;
                 return { value, done: true };
               } else {
-                closure_14 = value;
-                proxyTicket = closure_131_3(closure_14, 1)[0];
+                closure_15 = value;
+                proxyTicket = closure_131_3(closure_15, 1)[0];
                 const obj20 = { type: "FRAME_LAUNCH", applicationId, frameId, surface, proxyTicket, analyticsContext, launch, invite, hostWindowKey, launchRequestId };
                 const dispatch = closure_131_1(closure_131_2[8]).dispatch;
                 closure_131_1(closure_131_2[8]);
@@ -214,18 +274,19 @@ let obj = function _launchFrame() {
               return obj;
             } else {
               message = value;
-              closure_131_1(closure_131_2[13])(message.message);
+              closure_131_1(closure_131_2[14])(message.message);
             }
-            const obj4 = closure_131_1(closure_131_2[8]);
-            const obj22 = { type: "FRAME_LAUNCH_FAIL", applicationId, frameId, launchRequestId, error, analyticsContext };
+            let obj4 = closure_131_1(closure_131_2[8]);
+            const tmp26 = applicationId;
+            const obj22 = { type: "FRAME_LAUNCH_FAIL", surface, applicationId, frameId, launchRequestId, error, analyticsContext };
             obj4.dispatch(obj22);
             throw error;
           }
-        } catch (tmp110) {
-          closure_4 = tmp110;
+        } catch (tmp111) {
+          closure_4 = tmp111;
           if (0 === c5) {
             c7 = 3;
-            throw tmp110;
+            throw tmp111;
           } else {
             c6 = 2;
           }
@@ -289,7 +350,7 @@ function promoteFrame(frameId) {
     const tmp4 = require;
     if (null != mainFrame1) {
       if (mainFrame1.intent === metroRequire.MAIN) {
-        const tmp4Result = tmp4(7921);
+        const tmp4Result = tmp4(7937);
         tmp4Result.leaveFrame(mainFrame1.id);
       } else {
         demoteMainFrame(mainFrame1.id);
@@ -329,7 +390,7 @@ obj = function _refreshProxyTicket() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -363,7 +424,7 @@ obj = function _refreshProxyTicket() {
               message = undefined;
               c6 = 1;
               c7 = 1;
-              return { value: "format", done: 1 };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === c6) {
             if (arg0 === 1) {
@@ -380,22 +441,27 @@ obj = function _refreshProxyTicket() {
               } else {
                 applicationId = frame.applicationId;
                 surface = frame.surface;
-                if (closure_131_9(frame)) {
-                  invite = tmp105.data.invite;
+                if (surface.type === closure_131_0(closure_131_2[10]).EmbeddedSurfaceType.DEMO) {
+                  c7 = 3;
+                  return { value: false, done: true };
                 } else {
-                  invite = tmp105.invite;
+                  if (closure_131_9(frame)) {
+                    invite = tmp110.data.invite;
+                  } else {
+                    invite = tmp110.invite;
+                  }
+                  const obj8 = { type: "FRAME_SET_PROXY_TICKET_REFRESHING", applicationId, frameId, refreshing: true };
+                  const obj11 = closure_131_1(closure_131_2[8]);
+                  obj11.dispatch(obj8);
+                  c5 = 2;
+                  const createProxyTicket = closure_131_0(closure_131_2[11]).createProxyTicket;
+                  c6 = 5;
+                  c7 = 1;
+                  const tmp47 = closure_131_0(closure_131_2[11]);
+                  const obj10 = { value: createProxyTicket(applicationId, obj13.getProxyTicketChannelId(surface), surface.type, invite), done: false };
+                  obj13 = closure_131_0(closure_131_2[9]);
+                  return obj10;
                 }
-                const obj8 = { type: "FRAME_SET_PROXY_TICKET_REFRESHING", applicationId, frameId, refreshing: true };
-                const obj11 = closure_131_1(closure_131_2[8]);
-                obj11.dispatch(obj8);
-                c5 = 2;
-                const createProxyTicket = closure_131_0(closure_131_2[10]).createProxyTicket;
-                c6 = 5;
-                c7 = 1;
-                const tmp47 = closure_131_0(closure_131_2[10]);
-                const obj10 = { value: createProxyTicket(applicationId, obj13.getProxyTicketChannelId(surface), surface.type, invite), done: false };
-                obj13 = closure_131_0(closure_131_2[9]);
-                return obj10;
               }
             }
           } else if (2 === c6) {
@@ -410,7 +476,7 @@ obj = function _refreshProxyTicket() {
             c6 = 4;
             c7 = 1;
             const obj14 = { value: obj7.getActivityLaunchErrorInfo(closure_8, applicationId), done: false };
-            obj7 = closure_131_0(closure_131_2[12]);
+            obj7 = closure_131_0(closure_131_2[13]);
             return obj14;
           } else if (4 === c6) {
             if (arg0 === 1) {
@@ -425,7 +491,7 @@ obj = function _refreshProxyTicket() {
               return { value, done: true };
             } else {
               message = value;
-              closure_131_1(closure_131_2[13])(message.message);
+              closure_131_1(closure_131_2[14])(message.message);
               c5 = 0;
               const obj17 = { type: "FRAME_SET_PROXY_TICKET_REFRESHING", applicationId, frameId, refreshing: false };
               const obj23 = closure_131_1(closure_131_2[8]);

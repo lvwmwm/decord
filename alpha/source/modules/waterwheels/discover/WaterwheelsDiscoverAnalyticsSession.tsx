@@ -1,9 +1,9 @@
-// Module ID: 18722
-// Function ID: 18723
+// Module ID: 18762
+// Function ID: 18763
 // Name: WaterwheelsDiscoverAnalyticsSession
 // Dependencies: [5, 32, 1272, 2]
 
-// Module 18722 (WaterwheelsDiscoverAnalyticsSession)
+// Module 18762 (WaterwheelsDiscoverAnalyticsSession)
 import v1 from "v1" /* 1272 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
@@ -458,7 +458,7 @@ class WaterwheelsDiscoverAnalyticsSession {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c2;
@@ -494,7 +494,7 @@ class WaterwheelsDiscoverAnalyticsSession {
               c2 = 0;
             }
             c0 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp5) {
           if (0 === c2) {

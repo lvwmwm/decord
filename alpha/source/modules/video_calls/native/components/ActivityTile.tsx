@@ -1,25 +1,25 @@
-// Module ID: 14423
-// Function ID: 14424
+// Module ID: 14458
+// Function ID: 14459
 // Name: ActivityTile
-// Dependencies: [5, 32, 19, 17, 5161, 1390, 1071, 1193, 12412, 21, 1189, 5310, 575, 504, 1258, 7743, 5926, 5365, 13183, 7737, 7764, 11237, 1114, 14424, 12417, 14426, 14427, 6936, 14428, 14474, 5831, 5846, 5370, 2]
+// Dependencies: [5, 32, 19, 17, 5166, 1391, 1071, 1193, 12423, 21, 1189, 5315, 575, 504, 1258, 7758, 5942, 5370, 13249, 7752, 7779, 11247, 1114, 14459, 12428, 14461, 14462, 6951, 14463, 14509, 5846, 5861, 5375, 2]
 // Exports: default
 
-// Module 14423 (ActivityTile)
+// Module 14458 (ActivityTile)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import FormConstants from "FormConstants" /* 1193 */;
-import native2 from "native" /* 5370 */;
-import Constants2 from "Constants" /* 12412 */;
-import handlePressJoinActivityDefault from "handlePressJoinActivity" /* 14427 */;
+import native2 from "native" /* 5375 */;
+import Constants2 from "Constants" /* 12423 */;
+import handlePressJoinActivityDefault from "handlePressJoinActivity" /* 14462 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5161 */;
-import UserStore from "UserStore" /* 1390 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5166 */;
+import UserStore from "UserStore" /* 1391 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size_mod from "module_2" /* 2 */;
 
 let applicationId, c2;
@@ -70,7 +70,7 @@ function ActivityTileInner(participant) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -109,7 +109,7 @@ function ActivityTileInner(participant) {
             const result = obj.setOrientationLockState(closure_128_3);
           }
           c2 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         } catch (tmp17) {
           c2 = 3;
           throw tmp17;

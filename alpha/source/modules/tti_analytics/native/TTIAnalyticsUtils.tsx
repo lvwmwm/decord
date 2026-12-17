@@ -1,31 +1,31 @@
-// Module ID: 9838
-// Function ID: 9839
+// Module ID: 9848
+// Function ID: 9849
 // Name: TTIAnalyticsUtils
-// Dependencies: [32, 5, 9839, 5729, 1194, 502, 5162, 1364, 1071, 9910, 5168, 21, 5267, 5646, 1272, 1381, 3, 5482, 5481, 9911, 10, 1245, 1259, 9912, 9914, 9, 1088, 9915, 1376, 1382, 9916, 9918, 5739, 5863, 2126, 2]
+// Dependencies: [32, 5, 9849, 5744, 1194, 502, 5167, 1364, 1071, 9920, 5173, 21, 5272, 5652, 1272, 1381, 3, 5488, 5487, 9921, 10, 1245, 1259, 9922, 9924, 9, 1088, 9925, 1376, 1382, 9926, 9928, 5754, 5878, 2127, 2]
 // Exports: currentLoadId, getLastTrackedAppUiViewed2Properties, trackAppLaunchCompleted, trackAppOpened, trackAppUIViewed
 
-// Module 9838 (TTIAnalyticsUtils)
+// Module 9848 (TTIAnalyticsUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import AppStartPerformanceDefault from "AppStartPerformance" /* 10 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import ChannelConstants from "ChannelConstants" /* 5168 */;
-import DeviceUtils from "DeviceUtils" /* 5267 */;
-import RootNavigationRef from "RootNavigationRef" /* 5482 */;
-import getMediaPerformanceClassDefault from "getMediaPerformanceClass" /* 5646 */;
-import AcceptInviteConstants from "AcceptInviteConstants" /* 9910 */;
-import react_nativeDefault from "react-native" /* 9911 */;
-import AppStartInfo2 from "AppStartInfo" /* 9912 */;
-import DidBackgroundAppNativeExperimentDefault from "DidBackgroundAppNativeExperiment" /* 9915 */;
+import ChannelConstants from "ChannelConstants" /* 5173 */;
+import DeviceUtils from "DeviceUtils" /* 5272 */;
+import RootNavigationRef from "RootNavigationRef" /* 5488 */;
+import getMediaPerformanceClassDefault from "getMediaPerformanceClass" /* 5652 */;
+import AcceptInviteConstants from "AcceptInviteConstants" /* 9920 */;
+import react_nativeDefault from "react-native" /* 9921 */;
+import AppStartInfo2 from "AppStartInfo" /* 9922 */;
+import DidBackgroundAppNativeExperimentDefault from "DidBackgroundAppNativeExperiment" /* 9925 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import CacheStore from "CacheStore" /* 9839 */;
-import ExperimentStore from "ExperimentStore" /* 5729 */;
+import CacheStore from "CacheStore" /* 9849 */;
+import ExperimentStore from "ExperimentStore" /* 5744 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
 import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1364 */;
 import v1 from "v1" /* 1272 */;
 import react_native from "react-native" /* 1381 */;
@@ -34,7 +34,7 @@ import size from "module_2" /* 2 */;
 let c6, c7, c8;
 
 let tmp;
-const NavigationRouteUtils = tmp(5481);
+const NavigationRouteUtils = tmp(5487);
 function getDeviceMetadata() {
   let obj2;
   let obj3;
@@ -144,7 +144,7 @@ let obj = function _consumeAppOpenBadgeState() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -215,7 +215,7 @@ obj = function _getLastBackgroundedAt() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -359,7 +359,7 @@ obj = function _trackAppUIViewedAsync() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -420,7 +420,7 @@ obj = function _trackAppUIViewedAsync() {
             }, 1000);
             scheduleTrackAppUiViewed2();
             c6 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp5) {
           c6 = 3;
@@ -449,7 +449,7 @@ obj = function _logLegacyAppUiViewed() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -509,7 +509,7 @@ obj = function _logLegacyAppUiViewed() {
           const merged2 = Object.assign(closure_0);
           track(APP_UI_VIEWED, obj8, { logEventProperties: true });
           c8 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp6) {
         c8 = 3;
@@ -567,7 +567,7 @@ obj = function _trackAppUIViewed() {
         let obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -755,7 +755,7 @@ obj = function _trackAppUIViewed() {
             logToDevice(obj18);
           }
           c6 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp89) {
         c6 = 3;
@@ -801,7 +801,7 @@ obj = function _trackAppLaunchCompletedAsync() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -842,7 +842,7 @@ obj = function _trackAppLaunchCompletedAsync() {
           obj = closure_132_1(closure_132_2[22]);
           obj.track(closure_132_11.APP_LAUNCH_COMPLETED, closure_0, { logEventProperties: true });
           c8 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp20) {
         c8 = 3;

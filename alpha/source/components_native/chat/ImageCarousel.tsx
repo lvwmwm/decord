@@ -1,39 +1,39 @@
-// Module ID: 11565
-// Function ID: 11566
+// Module ID: 11575
+// Function ID: 11576
 // Name: ImageCarousel
-// Dependencies: [19, 17, 8354, 8361, 11566, 21, 5310, 575, 1660, 5857, 1189, 5842, 504, 11567, 11572, 38, 6640, 1114, 11611, 10855, 5831, 8038, 7056, 6936, 11115, 7391, 1501, 10067, 11573, 6639, 2]
+// Dependencies: [19, 17, 8362, 8369, 11576, 21, 5315, 575, 1661, 5872, 1189, 5857, 504, 11577, 11582, 38, 6655, 1114, 11621, 10866, 5846, 8054, 7071, 6951, 11125, 7406, 1502, 10077, 11583, 6654, 2]
 
-// Module 11565 (ImageCarousel)
+// Module 11575 (ImageCarousel)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
-import useWindowDimensions from "useWindowDimensions" /* 1501 */;
-import _mod1660 from "module_1660" /* 1660 */;
-import spring_spring from "spring/spring" /* 5842 */;
-import timing_timing from "timing/timing" /* 5857 */;
-import Upload from "Upload" /* 6639 */;
-import UploadPlatform from "UploadPlatform" /* 6640 */;
-import Pressables from "Pressables" /* 6936 */;
-import EyeIcon from "EyeIcon" /* 7056 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7391 */;
-import PlayIcon from "PlayIcon" /* 8038 */;
-import DraftStore from "DraftStore" /* 8354 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10067 */;
-import AttachmentPreviewDefault from "AttachmentPreview" /* 11115 */;
-import showUploadPreviewActionSheetDefault from "showUploadPreviewActionSheet" /* 11567 */;
-import trackMediaDraftActionsOpened from "trackMediaDraftActionsOpened" /* 11572 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11573 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 11611 */;
+import useWindowDimensions from "useWindowDimensions" /* 1502 */;
+import _mod1661 from "module_1661" /* 1661 */;
+import spring_spring from "spring/spring" /* 5857 */;
+import timing_timing from "timing/timing" /* 5872 */;
+import Upload from "Upload" /* 6654 */;
+import UploadPlatform from "UploadPlatform" /* 6655 */;
+import Pressables from "Pressables" /* 6951 */;
+import EyeIcon from "EyeIcon" /* 7071 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7406 */;
+import PlayIcon from "PlayIcon" /* 8054 */;
+import DraftStore from "DraftStore" /* 8362 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10077 */;
+import AttachmentPreviewDefault from "AttachmentPreview" /* 11125 */;
+import showUploadPreviewActionSheetDefault from "showUploadPreviewActionSheet" /* 11577 */;
+import trackMediaDraftActionsOpened from "trackMediaDraftActionsOpened" /* 11582 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11583 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 11621 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8361 */;
-import ImageCarouselConstants from "ImageCarouselConstants" /* 11566 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8369 */;
+import ImageCarouselConstants from "ImageCarouselConstants" /* 11576 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size_mod from "module_2" /* 2 */;
 
-const _modDef1660 = _mod1660;
+const _modDef1661 = _mod1661;
 let current;
 
 let StyleSheet;
@@ -57,15 +57,15 @@ function useTileEntranceAnimatedStyle(itemKey) {
   let tmp6;
   let tmp7;
   let tmp8;
-  let obj = _mod1660;
+  let obj = _mod1661;
   const sharedValue = obj.useSharedValue(0);
   let items = [sharedValue, itemKey];
   const effect = react.useEffect(() => {
     const result = sharedValue.set(1);
   }, items);
   const items1 = [closure_14, , , , ];
-  const useAnimatedStyle = _mod1660.useAnimatedStyle;
-  _mod1660;
+  const useAnimatedStyle = _mod1661.useAnimatedStyle;
+  _mod1661;
   items1[1] = timing_timing.withTiming;
   items1[2] = sharedValue;
   items1[3] = native.STANDARD_EASING;
@@ -218,7 +218,7 @@ class UploadAttachmentTile {
     const obj4 = { style: tmp.decorationsContainer, children: items1 };
     if (spoiler) {
       const obj5 = { style: tmp.spoilerOverlay };
-      tmp13 = unpackModuleId(tmp2(10855), obj5);
+      tmp13 = unpackModuleId(tmp2(10866), obj5);
     }
     items1 = [tmp13, , ];
     let tmp15 = null;
@@ -230,7 +230,7 @@ class UploadAttachmentTile {
       tmp15 = null;
       if (length > 0) {
         const obj6 = { variant: "body-xs/medium", color: "text-overlay-light", allowFontScaling: false, style: tmp.altTagText, children: intl4.string(intl5.t.QEW81z) };
-        const Text = tmp5(5831).Text;
+        const Text = tmp5(5846).Text;
         intl4 = tmp5(1114).intl;
         tmp15 = unpackModuleId(Text, obj6);
       }
@@ -322,16 +322,16 @@ class ImageCarouselTile {
     items2[1] = isHighlighted;
     obj4 = { style: items3, children: items4 };
     items3 = [tmp.tileContainer, { width: tmp6, height: diff }, tmp8];
-    View = _modDef1660.View;
+    View = _modDef1661.View;
     size = { uri, isImage, isVideo, width: tmp6, height: diff, maxFileWidth: num2, fileName, borderRadius: nativeDefault.radii.md };
     const tmp14 = AttachmentPreviewDefault;
     items4 = [unpackModuleId(tmp14, size), children];
     items5 = [unpackModuleId(PressableOpacity, obj2), ];
     const obj5 = { accessibilityRole: "button", accessibilityLabel: removeAccessibilityLabel, style: tmp.closeButton, onPress: onRemove, hitSlop: { top: 4, bottom: 4, left: 4, right: 4 }, children: unpackModuleId(View2, obj6) };
-    const PressableOpacity2 = tmp9(6936).PressableOpacity;
+    const PressableOpacity2 = tmp9(6951).PressableOpacity;
     obj6 = { style: items6, children: unpackModuleId(Icon, obj7) };
     items6 = [tmp.closeContainer, tmp8];
-    View2 = _modDef1660.View;
+    View2 = _modDef1661.View;
     obj7 = { source: AssetRegistryDefault, size: native.Icon.Sizes.MEDIUM, color: nativeDefault.unsafe_rawColors.PRIMARY_500, style: tmp.closeButtonIcon };
     Icon = tmp9(1189).Icon;
     items5[1] = unpackModuleId(PressableOpacity2, obj5);

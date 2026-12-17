@@ -1,17 +1,17 @@
-// Module ID: 17303
-// Function ID: 17304
+// Module ID: 17339
+// Function ID: 17340
 // Name: OrbsArcadeClaimRewardButton
-// Dependencies: [5, 19, 17283, 21, 6022, 1114, 504, 17284, 17289, 17304, 5845, 2]
+// Dependencies: [5, 19, 17319, 21, 6037, 1114, 504, 17320, 17325, 17340, 5860, 2]
 // Exports: default
 
-// Module 17303 (OrbsArcadeClaimRewardButton)
+// Module 17339 (OrbsArcadeClaimRewardButton)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6022 */;
-import OrbsArcadeRewardUtils from "OrbsArcadeRewardUtils" /* 17284 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6037 */;
+import OrbsArcadeRewardUtils from "OrbsArcadeRewardUtils" /* 17320 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import OrbsArcadeStore from "OrbsArcadeStore" /* 17283 */;
+import OrbsArcadeStore from "OrbsArcadeStore" /* 17319 */;
 import size_mod from "module_2" /* 2 */;
 
 let c2, c3, c4;
@@ -61,7 +61,7 @@ export default function OrbsArcadeClaimRewardButton(game) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -94,7 +94,7 @@ export default function OrbsArcadeClaimRewardButton(game) {
           c2 = 0;
           showOrbsArcadeClaimRewardsError();
           c4 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         } else if (arg0 === 1) {
           c4 = 3;
           throw value;
@@ -125,7 +125,7 @@ export default function OrbsArcadeClaimRewardButton(game) {
             }
           }
           c4 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp20) {
         if (0 === c2) {
@@ -138,7 +138,7 @@ export default function OrbsArcadeClaimRewardButton(game) {
     }
   }), items4);
   let obj3 = { grow: true, size, variant: "primary", text: string(WK589K), loading: stateFromStores, onPress: callback };
-  const Button = game(5845).Button;
+  const Button = game(5860).Button;
   const intl = game(1114).intl;
   string = intl.string;
   const tmp6 = jsx;

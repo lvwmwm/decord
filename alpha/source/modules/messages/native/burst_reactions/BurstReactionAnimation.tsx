@@ -1,16 +1,16 @@
-// Module ID: 11652
-// Function ID: 11653
+// Module ID: 11662
+// Function ID: 11663
 // Name: BurstReactionAnimation
-// Dependencies: [19, 5311, 21, 5310, 5268, 504, 11629, 6713, 2]
+// Dependencies: [19, 5316, 21, 5315, 5273, 504, 11639, 6728, 2]
 // Exports: default
 
-// Module 11652 (BurstReactionAnimation)
+// Module 11662 (BurstReactionAnimation)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
-import burst_reactions_BurstReactionEffectUtils from "burst_reactions/BurstReactionEffectUtils" /* 5268 */;
+import burst_reactions_BurstReactionEffectUtils from "burst_reactions/BurstReactionEffectUtils" /* 5273 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5311 */;
-import createStyles from "createStyles" /* 5310 */;
+import AccessibilityStore from "AccessibilityStore" /* 5316 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -41,7 +41,7 @@ export default function BurstReactionAnimation(arg0) {
     return null;
   } else {
     let obj3;
-    const tmp7 = importDefault(withFadeOut ? 11629 : 6713);
+    const tmp7 = importDefault(withFadeOut ? 11639 : 6728);
     if (withFadeOut) {
       obj3 = { onComplete };
       const obj2 = { onComplete };

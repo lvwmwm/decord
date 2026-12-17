@@ -1,12 +1,12 @@
-// Module ID: 18152
-// Function ID: 18153
+// Module ID: 18188
+// Function ID: 18189
 // Name: DesignSystemDragHandleSetting
-// Dependencies: [8561, 1071, 11962, 18153, 2]
+// Dependencies: [8571, 1071, 11972, 18189, 2]
 
-// Module 18152 (DesignSystemDragHandleSetting)
+// Module 18188 (DesignSystemDragHandleSetting)
 import Constants from "Constants" /* 1071 */;
-import SettingsConstants from "SettingsConstants" /* 8561 */;
-import SettingBuilders from "SettingBuilders" /* 11962 */;
+import SettingsConstants from "SettingsConstants" /* 8571 */;
+import SettingBuilders from "SettingBuilders" /* 11972 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

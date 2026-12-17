@@ -1,14 +1,17 @@
-// Module ID: 8397
-// Function ID: 8398
+// Module ID: 8408
+// Function ID: 8409
 // Name: showReportModal
-// Dependencies: [5, 1071, 8396, 8398, 5690, 8399, 8400, 8401, 5878, 8402, 2126, 2]
+// Dependencies: [5, 8406, 1071, 8407, 5706, 8409, 8410, 8411, 5894, 8412, 2127, 2]
 // Exports: hideReportModal, showReportModal
 
-// Module 8397 (showReportModal)
+// Module 8408 (showReportModal)
 import Constants from "Constants" /* 1071 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5894 */;
+import VoiceCallReportStore2 from "VoiceCallReportStore" /* 8406 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
+
+let voiceCallMediaSessionId;
 
 let obj = function _showReportModal() {
   obj = _asyncToGenerator(async (reportType, arg1, afterSubmit) => {
@@ -31,43 +34,40 @@ let obj = function _showReportModal() {
           c7 = 3;
           return { value, done: true };
         } else {
-          c5 = 1;
-          let voiceCallReportSession;
-          if (reportType.name === closure_132_0(closure_132_2[2]).ReportNames.VOICE_CALL) {
-            const obj3 = closure_132_0(closure_132_2[3]);
-            voiceCallReportSession = obj3.getVoiceCallReportSession(reportType.record.id);
+          let c5 = 1;
+          let tmp10;
+          if (reportType.name === closure_132_0(closure_132_2[3]).ReportNames.VOICE_CALL) {
+            tmp10 = closure_132_5(reportType.record.id);
           }
-          let reportId;
-          if (voiceCallReportSession != null) {
-            reportId = voiceCallReportSession.reportId;
-          }
-          const tmp16 = null != reportId && reportType.name === closure_132_0(closure_132_2[2]).ReportNames.VOICE_CALL;
+          voiceCallMediaSessionId = tmp10;
+          const initialReportId = closure_132_4.getReportId(voiceCallMediaSessionId);
+          const tmp16 = null != initialReportId && reportType.name === closure_132_0(closure_132_2[3]).ReportNames.VOICE_CALL;
           if (tmp16) {
-            const obj7 = { report_type: reportType.name, report_id: reportId, channel_id: reportType.record.id, guild_id: reportType.record.guild_id, location };
-            const obj4 = closure_132_1(closure_132_2[4]);
-            obj4.trackWithMetadata(closure_132_4.IN_APP_REPORT_REPEAT_ATTEMPT, obj7);
+            const obj6 = { report_type: reportType.name, report_id: initialReportId, channel_id: reportType.record.id, guild_id: reportType.record.guild_id, location };
+            const obj3 = closure_132_1(closure_132_2[4]);
+            obj3.trackWithMetadata(closure_132_6.IN_APP_REPORT_REPEAT_ATTEMPT, obj6);
           }
-          if (null != reportId) {
-            const obj8 = closure_132_0(closure_132_2[5]);
-            alreadyReportedVoiceCallMenu = obj8.getAlreadyReportedVoiceCallMenu();
-            const obj10 = { menu: alreadyReportedVoiceCallMenu, voiceCallSession: voiceCallReportSession, initialReportId: reportId, reportType, afterSubmit, isEligibleForFeedback };
-            const obj9 = closure_132_1(closure_132_2[8]);
-            obj9.pushLazy(closure_132_0(closure_132_2[10])(closure_132_2[9], closure_132_2.paths), obj10, closure_132_5);
+          if (null != initialReportId) {
+            const obj7 = closure_132_0(closure_132_2[5]);
+            alreadyReportedVoiceCallMenu = obj7.getAlreadyReportedVoiceCallMenu();
+            const obj9 = { menu: alreadyReportedVoiceCallMenu, voiceCallMediaSessionId, initialReportId, reportType, afterSubmit, isEligibleForFeedback };
+            const obj8 = closure_132_1(closure_132_2[8]);
+            obj8.pushLazy(closure_132_0(closure_132_2[10])(closure_132_2[9], closure_132_2.paths), obj9, closure_132_7);
             c5 = 0;
           } else {
             const REPORT_TO_MOD = closure_132_0(closure_132_2[6]).ReportMenuTypeSets.REPORT_TO_MOD;
             const hasItem = REPORT_TO_MOD.has(reportType.name);
-            const obj14 = closure_132_0(closure_132_2[7]);
+            const obj13 = closure_132_0(closure_132_2[7]);
             if (hasItem) {
               c6 = 4;
               c7 = 1;
-              const obj11 = { value: obj14.getReportMenuForModeratorReport(reportType, closure_1), done: false };
-              return obj11;
+              const obj10 = { value: obj13.getReportMenuForModeratorReport(reportType, closure_1), done: false };
+              return obj10;
             } else {
               c6 = 3;
               c7 = 1;
-              const obj12 = { value: obj14.getReportMenu(reportType, closure_1), done: false };
-              return obj12;
+              const obj11 = { value: obj13.getReportMenu(reportType, closure_1), done: false };
+              return obj11;
             }
           }
         }
@@ -96,20 +96,21 @@ let obj = function _showReportModal() {
           return { value, done: true };
         }
       }
-      await "IconComponent";
+      await "JSON";
       ({ onSubmit: c2, isEligibleForFeedback } = closure_2);
       const tmp60 = closure_2;
       if (isEligibleForFeedback === undefined) {
         isEligibleForFeedback = true;
       }
       location = tmp60.location;
-      return "format";
+      return "formatToPlainString";
     })();
     iter.next();
     return iter;
   });
   return obj(...arguments);
 };
+let closure_5 = VoiceCallReportStore2.getVoiceCallMediaSessionId;
 const AnalyticEvents = Constants.AnalyticEvents;
 const IN_APP_REPORT_MODAL_KEY = "IN_APP_REPORT_MODAL_KEY";
 const result = size.fileFinishedImporting("modules/in_app_reports/showReportModal.native.tsx");

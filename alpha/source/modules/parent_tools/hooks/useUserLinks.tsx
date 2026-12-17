@@ -1,17 +1,17 @@
-// Module ID: 8418
-// Function ID: 8419
+// Module ID: 8428
+// Function ID: 8429
 // Name: useUserLinks
-// Dependencies: [19, 1390, 8419, 8420, 563, 8482, 8483, 8485, 8486, 2]
+// Dependencies: [19, 1391, 8429, 8430, 563, 8492, 8493, 8495, 8496, 2]
 // Exports: getActiveLinkUserIds, useAcceptedRequestsCount, useActiveLinkUserIds, useActiveLinkUsers, useActivityWindowTimeStamp, useHasActiveLinks, useHasActiveParentLinks, useHasActiveTeenLinks, useHasMaxConnections, useLinkTimestampText, usePendingRequestCount, useRequiresParentalConsent, useUserIdsForLinkStatus, useUserQRLinkUrl, useUsersForLinkStatus
 
-// Module 8418 (useUserLinks)
+// Module 8428 (useUserLinks)
 import useStateFromStores from "useStateFromStores" /* 563 */;
-import useIsInAdultAgeGroupDefault from "useIsInAdultAgeGroup" /* 8482 */;
-import useSubscriptionParentalConsentEnabledDefault from "useSubscriptionParentalConsentEnabled" /* 8483 */;
+import useIsInAdultAgeGroupDefault from "useIsInAdultAgeGroup" /* 8492 */;
+import useSubscriptionParentalConsentEnabledDefault from "useSubscriptionParentalConsentEnabled" /* 8493 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1390 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8419 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8420 */;
+import UserStore from "UserStore" /* 1391 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8429 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8430 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -24,13 +24,13 @@ let metroImportAll;
 let metroImportDefault;
 let metroRequire;
 let unpackModuleId;
-const f95982 = () => linkedUsers.getLinkedUsers();
-const f95984 = () => {
+const f96172 = () => linkedUsers.getLinkedUsers();
+const f96174 = () => {
   let user;
   return closure_0.map((item) => user.getUser(item));
 };
-const f95985 = (item) => null != item;
-const f95986 = () => linkedUsers.getLinkedUsers();
+const f96175 = (item) => null != item;
+const f96176 = () => linkedUsers.getLinkedUsers();
 ({ ACCEPTED_LINK_REQUEST_TIMESTAMP_FORMATTER: metroRequire, FAMILY_CENTER_REQUEST_QR_CODE_URL: metroImportDefault, MAX_PARENT_TO_TEEN_ACTIVE_CONNECTIONS: metroImportAll, MAX_TEEN_TO_PARENT_ACTIVE_CONNECTIONS: c9, PENDING_LINK_REQUEST_TIMESTAMP_FORMATTER: c10, UserLinkStatus: unpackModuleId, UserLinkType: closure_12 } = FamilyCenterConstants);
 let result = size.fileFinishedImporting("modules/parent_tools/hooks/useUserLinks.tsx");
 
@@ -39,7 +39,7 @@ export function useUserIdsForLinkStatus(arg0) {
   _require = arg0;
   const items = [FamilyCenterStore];
   const obj = require("useStateFromStores");
-  const stateFromStores = obj.useStateFromStores(items, f95982);
+  const stateFromStores = obj.useStateFromStores(items, f96172);
   const items1 = [stateFromStores, arg0];
   return react.useMemo(() => {
     const values = Object.values(stateFromStores);
@@ -59,7 +59,7 @@ export function useUsersForLinkStatus(PENDING) {
   _require = PENDING;
   const items = [FamilyCenterStore];
   const obj = require("useStateFromStores");
-  const stateFromStores = obj.useStateFromStores(items, f95982);
+  const stateFromStores = obj.useStateFromStores(items, f96172);
   const items1 = [stateFromStores, PENDING];
   _require = react.useMemo(() => {
     const values = Object.values(stateFromStores);
@@ -75,14 +75,14 @@ export function useUsersForLinkStatus(PENDING) {
   }, items1);
   const items2 = [UserStore];
   const obj2 = require("useStateFromStores");
-  const stateFromStoresArray = obj2.useStateFromStoresArray(items2, f95984);
-  return stateFromStoresArray.filter(f95985);
+  const stateFromStoresArray = obj2.useStateFromStoresArray(items2, f96174);
+  return stateFromStoresArray.filter(f96175);
 }
 export function useActiveLinkUserIds() {
   const ACTIVE = constants.ACTIVE;
   const items = [FamilyCenterStore];
   const obj = ACTIVE(563);
-  const stateFromStores = obj.useStateFromStores(items, f95982);
+  const stateFromStores = obj.useStateFromStores(items, f96172);
   const items1 = [stateFromStores, ACTIVE];
   return react.useMemo(() => {
     const values = Object.values(stateFromStores);
@@ -115,7 +115,7 @@ export function useActiveLinkUsers() {
   _require = undefined;
   const items = [FamilyCenterStore];
   const obj = require("useStateFromStores");
-  const stateFromStores = obj.useStateFromStores(items, f95982);
+  const stateFromStores = obj.useStateFromStores(items, f96172);
   const items1 = [stateFromStores, ACTIVE];
   _require = react.useMemo(() => {
     const values = Object.values(stateFromStores);
@@ -131,14 +131,14 @@ export function useActiveLinkUsers() {
   }, items1);
   const items2 = [UserStore];
   const obj2 = require("useStateFromStores");
-  const stateFromStoresArray = obj2.useStateFromStoresArray(items2, f95984);
-  return stateFromStoresArray.filter(f95985);
+  const stateFromStoresArray = obj2.useStateFromStoresArray(items2, f96174);
+  return stateFromStoresArray.filter(f96175);
 }
 export function useHasActiveLinks() {
   const ACTIVE = constants.ACTIVE;
   const items = [FamilyCenterStore];
   const obj = ACTIVE(563);
-  const stateFromStores = obj.useStateFromStores(items, f95982);
+  const stateFromStores = obj.useStateFromStores(items, f96172);
   const items1 = [stateFromStores, ACTIVE];
   return react.useMemo(() => {
     const values = Object.values(stateFromStores);
@@ -170,7 +170,7 @@ export function useHasActiveTeenLinks() {
   let stateFromStores;
   const items = [FamilyCenterStore];
   const obj = stateFromStores(563);
-  stateFromStores = obj.useStateFromStores(items, f95986);
+  stateFromStores = obj.useStateFromStores(items, f96176);
   const items1 = [stateFromStores];
   return react.useMemo(() => {
     let constants2;
@@ -202,7 +202,7 @@ export function useHasMaxConnections() {
   const tmp = useIsInAdultAgeGroupDefault();
   const items = [FamilyCenterStore];
   const obj = stateFromStores(563);
-  stateFromStores = obj.useStateFromStores(items, f95986);
+  stateFromStores = obj.useStateFromStores(items, f96176);
   const items1 = [stateFromStores];
   const ACTIVE = constants.ACTIVE;
   const memo = react.useMemo(() => {
@@ -212,7 +212,7 @@ export function useHasMaxConnections() {
   }, items1);
   const items2 = [FamilyCenterStore];
   const obj2 = stateFromStores(563);
-  const stateFromStores1 = obj2.useStateFromStores(items2, f95982);
+  const stateFromStores1 = obj2.useStateFromStores(items2, f96172);
   const items3 = [stateFromStores1, ACTIVE];
   if (!tmp) {
     let tmp5;
@@ -263,7 +263,7 @@ export function useAcceptedRequestsCount() {
   const ACTIVE = constants.ACTIVE;
   const items = [FamilyCenterStore];
   const obj = ACTIVE(563);
-  const stateFromStores = obj.useStateFromStores(items, f95982);
+  const stateFromStores = obj.useStateFromStores(items, f96172);
   const items1 = [stateFromStores, ACTIVE];
   return react.useMemo(() => {
     const values = Object.values(stateFromStores);
@@ -304,7 +304,7 @@ export function useActivityWindowTimeStamp(activityWindowTimestampFormatter) {
     const date = new Date(stateFromStores);
     const time = date.getTime();
     if (tmp2) {
-      num = tmp3(8486).ACTIVITY_WINDOW_DAYS;
+      num = tmp3(8496).ACTIVITY_WINDOW_DAYS;
     }
     result = formatUserActivityTimestamp(time, () => activityWindowTimestampFormatter, num);
   }
@@ -319,7 +319,7 @@ export function useLinkTimestampText(id, status) {
   const tmp = _require;
   if (null != stateFromStores) {
     const _Date = Date;
-    const tmpResult = tmp(8486);
+    const tmpResult = tmp(8496);
     formatLinkTimestampResult = tmpResult.formatLinkTimestamp(Date.parse(stateFromStores), status === constants.PENDING ? closure_10 : closure_6);
   }
   return formatLinkTimestampResult;

@@ -1,28 +1,28 @@
-// Module ID: 13606
-// Function ID: 13607
+// Module ID: 13672
+// Function ID: 13673
 // Name: useGuildPowerupsNotifications
-// Dependencies: [32, 19, 8597, 5174, 13607, 8600, 8601, 1071, 5159, 8590, 13609, 13610, 8520, 1258, 5146, 7842, 8596, 13611, 5147, 563, 13608, 13614, 13616, 13617, 13618, 13619, 13603, 2]
+// Dependencies: [32, 19, 8607, 5179, 13673, 8610, 8611, 1071, 5164, 8600, 13675, 13676, 8530, 1258, 5151, 7857, 8606, 13677, 5152, 563, 13674, 13680, 13682, 13683, 13684, 13685, 13669, 2]
 // Exports: default, maybeGetGameServerHostingGuildEligiblePopoutDCF, maybeGetLevelUnlockedPopoutDCF, useAutoDismissGuildPowerupsNotifications
 
-// Module 13606 (useGuildPowerupsNotifications)
-import dismissible_content from "dismissible_content" /* 5146 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5159 */;
-import GameServerExperiment from "GameServerExperiment" /* 7842 */;
-import GuildBoostingUtils from "GuildBoostingUtils" /* 8590 */;
-import useGuildPowerupsBoostCountDefault from "useGuildPowerupsBoostCount" /* 8596 */;
-import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13603 */;
-import getExpiringGuildEntitlements2 from "getExpiringGuildEntitlements" /* 13608 */;
-import GuildDismissibleContentUtils from "GuildDismissibleContentUtils" /* 13609 */;
-import GuildPowerupsNotification from "GuildPowerupsNotification" /* 13610 */;
-import useGuildPowerupRollbackNotificationConfigDefault from "useGuildPowerupRollbackNotificationConfig" /* 13611 */;
-import useGuildPowerupNewPerkMarketingVersionDefault from "useGuildPowerupNewPerkMarketingVersion" /* 13616 */;
+// Module 13672 (useGuildPowerupsNotifications)
+import dismissible_content from "dismissible_content" /* 5151 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5164 */;
+import GameServerExperiment from "GameServerExperiment" /* 7857 */;
+import GuildBoostingUtils from "GuildBoostingUtils" /* 8600 */;
+import useGuildPowerupsBoostCountDefault from "useGuildPowerupsBoostCount" /* 8606 */;
+import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13669 */;
+import getExpiringGuildEntitlements2 from "getExpiringGuildEntitlements" /* 13674 */;
+import GuildDismissibleContentUtils from "GuildDismissibleContentUtils" /* 13675 */;
+import GuildPowerupsNotification from "GuildPowerupsNotification" /* 13676 */;
+import useGuildPowerupRollbackNotificationConfigDefault from "useGuildPowerupRollbackNotificationConfig" /* 13677 */;
+import useGuildPowerupNewPerkMarketingVersionDefault from "useGuildPowerupNewPerkMarketingVersion" /* 13682 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import GameServerStore from "GameServerStore" /* 8597 */;
-import GuildStore from "GuildStore" /* 5174 */;
-import GuildPowerupsNotificationStore from "GuildPowerupsNotificationStore" /* 13607 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8600 */;
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8601 */;
+import GameServerStore from "GameServerStore" /* 8607 */;
+import GuildStore from "GuildStore" /* 5179 */;
+import GuildPowerupsNotificationStore from "GuildPowerupsNotificationStore" /* 13673 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8610 */;
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8611 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -38,8 +38,8 @@ let closure_16;
 let closure_17;
 let map1;
 let unpackModuleId;
-const f106964 = () => notificationStateForGuild.getNotificationStateForGuild(closure_0);
-const f106965 = () => stateForGuild.getStateForGuild(closure_0);
+const f107252 = () => notificationStateForGuild.getNotificationStateForGuild(closure_0);
+const f107253 = () => stateForGuild.getStateForGuild(closure_0);
 function maybeGetPerkPurchaseablePopoutDCF(c0, arg1, available) {
   function markAsDismissed(AUTO_DISMISS) {
     const obj = GuildDismissibleContentUtils;
@@ -95,10 +95,10 @@ function maybeGetPerkPurchaseablePopoutDCF(c0, arg1, available) {
   if (0 !== found.length) {
     if (1 === found.length) {
       let obj;
-      const tmp4Result = tmp4(13609);
-      if (!tmp4Result.isContentDismissed(tmp4(5146).DismissibleGuildContent.GUILD_POWERUP_SINGLE_SKU_PURCHASE_COACHMARK, c0)) {
+      const tmp4Result = tmp4(13675);
+      if (!tmp4Result.isContentDismissed(tmp4(5151).DismissibleGuildContent.GUILD_POWERUP_SINGLE_SKU_PURCHASE_COACHMARK, c0)) {
         obj = {
-          type: tmp4(13610).GuildPowerupNotificationPopoutType.PERKS_PURCHASABLE,
+          type: tmp4(13676).GuildPowerupNotificationPopoutType.PERKS_PURCHASABLE,
           powerups: found,
           markAsDismissed(AUTO_DISMISS) {
                   const obj = GuildDismissibleContentUtils;
@@ -110,10 +110,10 @@ function maybeGetPerkPurchaseablePopoutDCF(c0, arg1, available) {
     }
     let tmp6;
     if (found.length > 1) {
-      const tmp4Result2 = tmp4(13609);
-      if (!tmp4Result2.isContentDismissed(tmp4(5146).DismissibleGuildContent.GUILD_POWERUP_CHOICE_SKU_PURCHASE_COACHMARK, c0)) {
-        tmp6 = { type: tmp4(13610).GuildPowerupNotificationPopoutType.PERKS_PURCHASABLE, powerups: found, markAsDismissed };
-        const obj2 = { type: tmp4(13610).GuildPowerupNotificationPopoutType.PERKS_PURCHASABLE, powerups: found, markAsDismissed };
+      const tmp4Result2 = tmp4(13675);
+      if (!tmp4Result2.isContentDismissed(tmp4(5151).DismissibleGuildContent.GUILD_POWERUP_CHOICE_SKU_PURCHASE_COACHMARK, c0)) {
+        tmp6 = { type: tmp4(13676).GuildPowerupNotificationPopoutType.PERKS_PURCHASABLE, powerups: found, markAsDismissed };
+        const obj2 = { type: tmp4(13676).GuildPowerupNotificationPopoutType.PERKS_PURCHASABLE, powerups: found, markAsDismissed };
       }
     }
     obj = tmp6;
@@ -165,7 +165,7 @@ function useGuildPowerupsNotificationIndicator(arg0, arg1, lastBoostCount) {
     let obj2;
     let obj5;
     if (null == closure_1) {
-      return { indicator: "format", showUnread: 1 };
+      return { indicator: "formatToPlainString", showUnread: true };
     } else {
       const unlockedPowerups = tmp2.unlockedPowerups;
       const _Object = Object;
@@ -220,7 +220,7 @@ function useGuildPowerupsNotificationIndicator(arg0, arg1, lastBoostCount) {
               obj2 = { type: GuildPowerupsNotification.GuildPowerupNotificationIndicatorType.UNREAD, count: diff };
             }
           }
-          obj3 = { indicator: "format", showUnread: 1 };
+          obj3 = { indicator: "formatToPlainString", showUnread: true };
         }
         return obj3;
       }
@@ -274,14 +274,14 @@ function useGuildPowerupsChannelListPopout(c0, arg1) {
   const tmp3Result = tmp3(useNewPerkAvailableCoachmarkDCF(tmp12, tmp10), 2);
   let tmp14 = tmp3Result[1];
   const markAsDismissed2 = tmp14;
-  let tmp15 = tmp3Result[0] === tmp(5146).DismissibleContent.GUILD_POWERUP_NEW_PERK_AVAILABLE_COACHMARK;
+  let tmp15 = tmp3Result[0] === tmp(5151).DismissibleContent.GUILD_POWERUP_NEW_PERK_AVAILABLE_COACHMARK;
   let closure_9 = tmp15;
-  let tmp16 = tmp7(13617)(c0);
+  let tmp16 = tmp7(13683)(c0);
   let closure_10 = tmp16;
-  let tmp17 = tmp7(13618)();
+  let tmp17 = tmp7(13684)();
   let tmp19 = null != arg1;
-  const useBoostToUnlockCoachmarkDCF = tmp(13614).useBoostToUnlockCoachmarkDCF;
-  tmp(13614);
+  const useBoostToUnlockCoachmarkDCF = tmp(13680).useBoostToUnlockCoachmarkDCF;
+  tmp(13680);
   if (tmp19) {
     tmp19 = !tmp6;
   }
@@ -297,19 +297,19 @@ function useGuildPowerupsChannelListPopout(c0, arg1) {
   const tmp3Result4 = tmp3(useBoostToUnlockCoachmarkDCF(tmp19, c0), 2);
   let tmp21 = tmp3Result4[1];
   const markAsDismissed3 = tmp21;
-  const tmp22 = tmp3Result4[0] === tmp(5146).DismissibleContent.BOOST_TO_UNLOCK_COACHMARK;
+  const tmp22 = tmp3Result4[0] === tmp(5151).DismissibleContent.BOOST_TO_UNLOCK_COACHMARK;
   let closure_12 = tmp22;
-  const tmpResult4 = tmp(7842);
+  const tmpResult4 = tmp(7857);
   const gameServerEnabled = tmpResult4.getGameServerEnabled(c0, "useGuildPowerupsChannelListPopout");
   let tmp25 = null != arg1;
-  const useNewGamesCoachmarkDC = tmp(13614).useNewGamesCoachmarkDC;
-  tmp(13614);
+  const useNewGamesCoachmarkDC = tmp(13680).useNewGamesCoachmarkDC;
+  tmp(13680);
   if (tmp25) {
     tmp25 = gameServerEnabled;
   }
   const tmp3Result5 = tmp3(useNewGamesCoachmarkDC(tmp25), 2);
   const markAsDismissed4 = tmp27;
-  const tmp28 = tmp3Result5[0] === tmp(5146).DismissibleContent.GAME_SERVER_NEW_GAMES_COACHMARK;
+  const tmp28 = tmp3Result5[0] === tmp(5151).DismissibleContent.GAME_SERVER_NEW_GAMES_COACHMARK;
   let closure_14 = tmp28;
   const items2 = [c0, arg1, tmp6, tmp15, tmp28, tmp22, available, stateFromStores, stateFromStores1];
   const memo = available.useMemo(() => {
@@ -406,7 +406,7 @@ function useGuildPowerupsChannelListPopout(c0, arg1) {
       }
     }
   }, items2);
-  const tmpResult6 = tmp(13614);
+  const tmpResult6 = tmp(13680);
   const tmp3Result6 = tmp3(tmpResult6.useGuildPowerupNotificationDCF(null != memo), 2);
   const first = tmp3Result6[0];
   constants = tmp32;
@@ -479,10 +479,10 @@ export default function useGuildPowerupsNotifications(arg0) {
   const items = [GuildPowerupsNotificationStore];
   const items1 = [arg0];
   const obj = require("useStateFromStores");
-  const stateFromStores = obj.useStateFromStores(items, f106964, items1);
+  const stateFromStores = obj.useStateFromStores(items, f107252, items1);
   const items2 = [GuildPowerupsStore];
   const obj2 = require("useStateFromStores");
-  const stateFromStores1 = obj2.useStateFromStores(items2, f106965);
+  const stateFromStores1 = obj2.useStateFromStores(items2, f107253);
   ({ indicator, showUnread } = useGuildPowerupsNotificationIndicator(arg0, stateFromStores1, stateFromStores));
   useGuildPowerupsNotificationIndicator(arg0, stateFromStores1, stateFromStores);
   const tmp6Result = useGuildPowerupsChannelListPopout(arg0, stateFromStores1);
@@ -569,10 +569,10 @@ export function useAutoDismissGuildPowerupsNotifications(guildId) {
   const items1 = [GuildPowerupsNotificationStore];
   const items2 = [guildId];
   const obj2 = require("useStateFromStores");
-  const stateFromStores1 = obj2.useStateFromStores(items1, f106964, items2);
+  const stateFromStores1 = obj2.useStateFromStores(items1, f107252, items2);
   const items3 = [GuildPowerupsStore];
   const obj3 = require("useStateFromStores");
-  const stateFromStores2 = obj3.useStateFromStores(items3, f106965);
+  const stateFromStores2 = obj3.useStateFromStores(items3, f107253);
   ({ indicator, showUnread } = useGuildPowerupsNotificationIndicator(guildId, stateFromStores2, stateFromStores1));
   useGuildPowerupsNotificationIndicator(guildId, stateFromStores2, stateFromStores1);
   let tmp12;

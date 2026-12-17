@@ -1,15 +1,15 @@
-// Module ID: 16051
-// Function ID: 16052
+// Module ID: 16091
+// Function ID: 16092
 // Name: CheckpointTestingOptions
-// Dependencies: [5, 16049, 12777, 3671, 12780, 16052, 1114, 16050, 2]
+// Dependencies: [5, 16089, 12843, 3674, 12846, 16092, 1114, 16090, 2]
 // Exports: getCheckpointTestingOptions
 
-// Module 16051 (CheckpointTestingOptions)
-import _modDef3671 from "module_3671" /* 3671 */;
-import openCheckpoint2 from "openCheckpoint" /* 12777 */;
-import CheckpointActionCreators from "CheckpointActionCreators" /* 12780 */;
-import CheckpointMitigationOverrideStore from "CheckpointMitigationOverrideStore" /* 16049 */;
-import CheckpointMockData from "CheckpointMockData" /* 16050 */;
+// Module 16091 (CheckpointTestingOptions)
+import _modDef3674 from "module_3674" /* 3674 */;
+import openCheckpoint2 from "openCheckpoint" /* 12843 */;
+import CheckpointActionCreators from "CheckpointActionCreators" /* 12846 */;
+import CheckpointMitigationOverrideStore from "CheckpointMitigationOverrideStore" /* 16089 */;
+import CheckpointMockData from "CheckpointMockData" /* 16090 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -26,12 +26,12 @@ function action() {
 }
 let closure_2 = CheckpointMitigationOverrideStore.getCheckpointMitigationMock;
 let c0;
-let obj = { id: "open", label: _modDef3671.yLZjcu, action };
+let obj = { id: "open", label: _modDef3674.yLZjcu, action };
 const items = [obj, , , , ];
 let obj2 = {
   id: "reset",
-  label: _modDef3671["2DL3aX"],
-  description: _modDef3671.X1JWCe,
+  label: _modDef3674["2DL3aX"],
+  description: _modDef3674.X1JWCe,
   action() {
     return closure_3(...arguments);
   }
@@ -48,7 +48,7 @@ let closure_3 = _asyncToGenerator(async (arg0, value) => {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -88,7 +88,7 @@ let closure_3 = _asyncToGenerator(async (arg0, value) => {
           const result1 = showCheckpointTestingToast(string(t.fEptJP), "failure");
         }
         c2 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } catch (tmp8) {
       c2 = 3;
@@ -97,17 +97,17 @@ let closure_3 = _asyncToGenerator(async (arg0, value) => {
   }
 });
 items[1] = obj2;
-const kPBZ5M = _modDef3671.kPBZ5M;
+const kPBZ5M = _modDef3674.kPBZ5M;
 const FAKE_DATA = CheckpointMockData.CheckpointMocks.FAKE_DATA;
 items[2] = { id: "open-fake-data", label: kPBZ5M, action };
-const UwiUbM = _modDef3671.UwiUbM;
+const UwiUbM = _modDef3674.UwiUbM;
 const GLOBAL_STATS = CheckpointMockData.CheckpointMocks.GLOBAL_STATS;
 items[3] = { id: "open-global-stats", label: UwiUbM, action };
-const BYW9oX = _modDef3671.BYW9oX;
+const BYW9oX = _modDef3674.BYW9oX;
 const ZERO_STATS = CheckpointMockData.CheckpointMocks.ZERO_STATS;
 items[4] = { id: "open-zero-stats", label: BYW9oX, action };
 const items1 = [...items];
-const v58TARv = _modDef3671["58TARv"];
+const v58TARv = _modDef3674["58TARv"];
 const UNAVAILABLE = CheckpointMockData.CheckpointMocks.UNAVAILABLE;
 let obj3 = { id: "open-unavailable", label: v58TARv, action };
 const items2 = [obj3];

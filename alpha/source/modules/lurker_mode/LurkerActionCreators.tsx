@@ -1,15 +1,15 @@
-// Module ID: 15236
-// Function ID: 15237
+// Module ID: 15277
+// Function ID: 15278
 // Name: LurkerActionCreators
-// Dependencies: [5, 5515, 5243, 1071, 572, 1288, 1258, 2]
+// Dependencies: [5, 5521, 5248, 1071, 572, 1288, 1258, 2]
 // Exports: stopLurking
 
-// Module 15236 (LurkerActionCreators)
+// Module 15277 (LurkerActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5515 */;
-import LurkingStore from "LurkingStore" /* 5243 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5521 */;
+import LurkingStore from "LurkingStore" /* 5248 */;
 import size from "module_2" /* 2 */;
 
 let c0, c2, c3, closure_3, closure_4, length, lurkingSource, map;
@@ -31,7 +31,7 @@ let obj = function _stopLurkingAll() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -80,7 +80,7 @@ let obj = function _stopLurkingAll() {
                                   } else if (arg0 === 2) {
                                     return { value, done: true };
                                   } else {
-                                    return { value: "IconComponent", done: "IconComponent" };
+                                    return { value: "JSON", done: null };
                                   }
                                 } else {
                                   try {
@@ -127,7 +127,7 @@ let obj = function _stopLurkingAll() {
                                         c5 = 0;
                                       }
                                       c7 = 3;
-                                      return { value: "IconComponent", done: "IconComponent" };
+                                      return { value: "JSON", done: null };
                                     }
                                   } catch (tmp18) {
                                     closure_4 = tmp18;
@@ -159,7 +159,7 @@ let obj = function _stopLurkingAll() {
           return obj;
         }
         c1 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       } catch (tmp10) {
         c1 = 3;
         throw tmp10;
@@ -199,14 +199,14 @@ obj = function _stopLurking() {
       obj = { value, done: true };
       return obj;
     }
-    await "IconComponent";
+    await "JSON";
     closure_2 = tmp3;
     let tmp18 = closure_0;
     if (closure_0 === undefined) {
       tmp18 = null;
     }
     c0 = tmp18;
-    return "format";
+    return "formatToPlainString";
   });
   return obj(...arguments);
 };

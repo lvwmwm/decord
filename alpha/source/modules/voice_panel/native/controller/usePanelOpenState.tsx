@@ -1,16 +1,16 @@
-// Module ID: 20266
-// Function ID: 20267
+// Module ID: 20295
+// Function ID: 20296
 // Name: usePanelOpenState
-// Dependencies: [32, 19, 8077, 11769, 1071, 1660, 1713, 11795, 1109, 14684, 5347, 5360, 14677, 9993, 2]
+// Dependencies: [32, 19, 8093, 11779, 1071, 1661, 1714, 11805, 1109, 14723, 5352, 5365, 14716, 10003, 2]
 // Exports: default
 
-// Module 20266 (usePanelOpenState)
+// Module 20295 (usePanelOpenState)
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11769 */;
-import CallTransferDockedCall from "CallTransferDockedCall" /* 11795 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11779 */;
+import CallTransferDockedCall from "CallTransferDockedCall" /* 11805 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import VoicePanelStore from "VoicePanelStore" /* 8077 */;
+import VoicePanelStore from "VoicePanelStore" /* 8093 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -44,7 +44,7 @@ export default function usePanelOpenState(arg0, arg1, arg2, arg3) {
   _slicedToArray = arg3;
   let tmp = _require;
   let tmp2 = dependencyMap;
-  let tmp3 = require("module_1660");
+  let tmp3 = require("module_1661");
   const items = [closure_9, arg3];
   [tmp4, tmp5] = items;
   function usePanelOpenStateTsx1() {
@@ -57,7 +57,7 @@ export default function usePanelOpenState(arg0, arg1, arg2, arg3) {
   usePanelOpenStateTsx1.__initData = tmp4;
   const items2 = [closure_10, , ];
   const useAnimatedReaction = tmp3.useAnimatedReaction;
-  items2[1] = tmp(1713).scheduleOnRN;
+  items2[1] = tmp(1714).scheduleOnRN;
   items2[2] = function doCloseChannel() {
     const obj = CallTransferDockedCall;
     const tmp = closure_0;

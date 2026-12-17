@@ -1,15 +1,15 @@
-// Module ID: 12154
-// Function ID: 12155
+// Module ID: 12165
+// Function ID: 12166
 // Name: NsfwServerInviteWarningVariant
-// Dependencies: [1071, 5975, 1114, 6000, 5957, 12155, 2]
+// Dependencies: [1071, 5991, 1114, 6015, 5973, 12166, 2]
 // Exports: getNsfwServerInviteWarningAgeGroupForError, getNsfwServerInviteWarningVariant, useGatedAgeGroup
 
-// Module 12154 (NsfwServerInviteWarningVariant)
+// Module 12165 (NsfwServerInviteWarningVariant)
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 5957 */;
-import getAgeNoticeWarningDescriptions from "getAgeNoticeWarningDescriptions" /* 5975 */;
-import AgeGroup2 from "AgeGroup" /* 6000 */;
+import AgeVerificationUtils from "AgeVerificationUtils" /* 5973 */;
+import getAgeNoticeWarningDescriptions from "getAgeNoticeWarningDescriptions" /* 5991 */;
+import AgeGroup2 from "AgeGroup" /* 6015 */;
 import size from "module_2" /* 2 */;
 
 const AbortCodes = Constants.AbortCodes;
@@ -61,7 +61,7 @@ export function getNsfwServerInviteWarningAgeGroupForError(arg0) {
     return null;
   }
   let tmp7 = null;
-  const tmp3Result = tmp3(12155);
+  const tmp3Result = tmp3(12166);
   if (tmp3Result.getIsInviteAcceptAgeGroupErrorsEnabled("invite_accept_error")) {
     tmp7 = UNVERIFIED;
   }

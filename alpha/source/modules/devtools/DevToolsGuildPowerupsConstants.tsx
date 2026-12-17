@@ -1,11 +1,11 @@
-// Module ID: 18011
-// Function ID: 18012
+// Module ID: 18047
+// Function ID: 18048
 // Name: DevToolsGuildPowerupsConstants
-// Dependencies: [5146, 2]
+// Dependencies: [5151, 2]
 // Exports: getGuildDCString, getUserDCString
 
-// Module 18011 (DevToolsGuildPowerupsConstants)
-import dismissible_content from "dismissible_content" /* 5146 */;
+// Module 18047 (DevToolsGuildPowerupsConstants)
+import dismissible_content from "dismissible_content" /* 5151 */;
 import size from "module_2" /* 2 */;
 
 const items = [dismissible_content.DismissibleContent.GUILD_POWERUP_PERKS_COACHMARK, dismissible_content.DismissibleContent.GUILD_POWERUPS_OVERVIEW_SIDEBAR_COACHMARK, dismissible_content.DismissibleContent.GUILD_POWERUP_NOTIFICATION, dismissible_content.DismissibleContent.GUILD_POWERUP_NEW_PERK_AVAILABLE_COACHMARK, dismissible_content.DismissibleContent.GUILD_POWERUP_NEW_PERK_AVAILABLE_BADGE];

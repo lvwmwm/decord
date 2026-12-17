@@ -1,72 +1,105 @@
 // Module ID: 7210
 // Function ID: 7211
-// Dependencies: [7165, 7098, 7138]
-// Exports: useComposedGesture
+// Dependencies: [32, 7153, 7180, 7197, 7171]
+// Exports: usePanGesture
 
 // Module 7210
-import _mod7165 from "module_7165" /* 7165 */;
+import reanimatedWrapper from "reanimatedWrapper" /* 7153 */;
+import ComposedGestureName from "ComposedGestureName" /* 7171 */;
+import _mod7180 from "module_7180" /* 7180 */;
+import _mod7197 from "module_7197" /* 7197 */;
+import _slicedToArray from "_slicedToArray" /* 32 */;
 
-const require = globalThis.__r;
-let _require, dependencyMap, handlerTags;
-
-
-export function useComposedGesture(type) {
-  let _undefined;
-  _require = type;
-  const substr = [...arguments].slice();
-  const flatMapResult = substr.flatMap((type) => {
-    const obj = _mod7165;
-    if (obj.isComposedGesture(type)) {
-      let gestures;
-      if (type.type === type) {
-        gestures = type.gestures;
-      }
-      return gestures;
-    }
-    gestures = [type];
-  });
-  dependencyMap = flatMapResult;
-  const flatMapResult1 = flatMapResult.flatMap((handlerTags) => {
-    const obj = type(_undefined[0]);
-    if (obj.isComposedGesture(handlerTags)) {
-      handlerTags = handlerTags.handlerTags;
+let tmp3;
+let tmp4;
+function transformOffsetProp(iter, activeOffsetX) {
+  let tmp10;
+  let tmp9;
+  if (undefined !== iter[activeOffsetX]) {
+    const _Array = Array;
+    if (Array.isArray(iter[activeOffsetX])) {
+      const _HermesInternal4 = HermesInternal;
+      iter["" + activeOffsetX + "Start"] = iter[activeOffsetX][0];
+      const _HermesInternal5 = HermesInternal;
+      iter["" + activeOffsetX + "End"] = iter[activeOffsetX][1];
     } else {
-      handlerTags = [handlerTags.handlerTag];
-    }
-    return handlerTags;
-  });
-  let tmp2 = _require;
-  const obj2 = require("module_7165");
-  if (obj2.containsDuplicates(flatMapResult1)) {
-    const _Error2 = Error;
-    const self3 = this;
-    const self4 = this;
-    const tmp2Result = tmp2(7098);
-    const error = new Error(tmp2Result.tagMessage("Each gesture can be used only once in the gesture composition."));
-    throw error;
-  } else {
-    let obj = { shouldUseReanimatedDetector: flatMapResult.some((config) => config.config.shouldUseReanimatedDetector), dispatchesAnimatedEvents: flatMapResult.some((config) => config.config.dispatchesAnimatedEvents) };
-    if (obj.shouldUseReanimatedDetector) {
-      if (obj.dispatchesAnimatedEvents) {
-        const _Error = Error;
-        const self = this;
-        const self2 = this;
-        const tmp2Result2 = tmp2(7098);
-        const error1 = new Error(tmp2Result2.tagMessage("Composed gestures cannot use both Reanimated and Animated events at the same time."));
-        throw error1;
+      const Reanimated = reanimatedWrapper.Reanimated;
+      let isSharedValueResult;
+      const tmp3 = require;
+      if (Reanimated != null) {
+        isSharedValueResult = Reanimated.isSharedValue(iter);
+      }
+      if (isSharedValueResult) {
+        const tmp3Result = tmp3(7180);
+        const _HermesInternal2 = HermesInternal;
+        [tmp9, tmp10] = tmp3Result.splitSingleOffset(iter[activeOffsetX].value);
+        iter["" + activeOffsetX + "Start"] = tmp9;
+        const _HermesInternal3 = HermesInternal;
+        iter["" + activeOffsetX + "End"] = tmp10;
+        _slicedToArray(tmp3Result.splitSingleOffset(iter[activeOffsetX].value), 2);
+      } else {
+        let str = "End";
+        if (iter[activeOffsetX] < 0) {
+          str = "Start";
+        }
+        const _HermesInternal = HermesInternal;
+        iter["" + activeOffsetX + str] = iter[activeOffsetX];
       }
     }
-    const Reanimated = tmp2(7138).Reanimated;
-    let composedEventHandler;
-    if (Reanimated != null) {
-      composedEventHandler = Reanimated.useComposedEventHandler(flatMapResult.map((detectorCallbacks) => detectorCallbacks.detectorCallbacks.reanimatedEventHandler || null));
-    }
-    const found = flatMapResult.filter((detectorCallbacks) => undefined !== detectorCallbacks.detectorCallbacks.animatedEventHandler);
-    let animatedEventHandler;
-    if (found.length > 0) {
-      animatedEventHandler = found[0].detectorCallbacks.animatedEventHandler;
-    }
-    const obj3 = { handlerTags: flatMapResult1, type, config: obj, detectorCallbacks: obj4, externalSimultaneousHandlers: [], gestures: flatMapResult };
-    return obj3;
+    delete tmp[tmp2];
   }
+}
+function transformPanProps(iter) {
+  transformOffsetProp(iter, "activeOffsetY");
+  transformOffsetProp(iter, "failOffsetX");
+  transformOffsetProp(iter, "failOffsetY");
+  transformOffsetProp(iter, "activeOffsetX");
+  const obj = _mod7180;
+  iter.changeEventCalculator = obj.getChangeEventCalculator(diffCalculator);
+  iter.fillInDefaultValues = fillInDefaultValues;
+  return iter;
+}
+const items = [["minDistance", "minDist"], ["averageTouches", "avgTouches"]];
+const map = new Map(items);
+const items1 = [{ code: "(function diffCalculator_Pnpm_usePanGestureTs1(current,previous){return{changeX:previous?current.translationX-previous.translationX:current.translationX,changeY:previous?current.translationY-previous.translationY:current.translationY};})" }];
+[tmp3] = items1;
+function diffCalculator(translationX, translationX2) {
+  let diff;
+  let diff1;
+  translationX = translationX.translationX;
+  if (translationX2) {
+    diff = translationX - translationX2.translationX;
+  } else {
+    diff = translationX;
+  }
+  const translationY = translationX.translationY;
+  const obj = { changeX: diff, changeY: diff1 };
+  if (translationX2) {
+    diff1 = translationY - translationX2.translationY;
+  } else {
+    diff1 = translationY;
+  }
+  return obj;
+}
+diffCalculator.__workletHash = 15159965948275;
+diffCalculator.__initData = tmp3;
+const items2 = [{ code: "(function fillInDefaultValues_Pnpm_usePanGestureTs2(event){event.changeX=0;event.changeY=0;})" }];
+[tmp4] = items2;
+function fillInDefaultValues(arg0) {
+  arg0.changeX = 0;
+  arg0.changeY = 0;
+}
+fillInDefaultValues.__workletHash = 1036941275160;
+fillInDefaultValues.__initData = tmp4;
+let closure_8 = {};
+
+export function usePanGesture(gestureHandlerProps) {
+  let tmp = gestureHandlerProps;
+  if (gestureHandlerProps === undefined) {
+    tmp = closure_8;
+  }
+  const obj = _mod7180;
+  const clonedAndRemappedConfig = obj.useClonedAndRemappedConfig(tmp, map, transformPanProps);
+  const obj2 = _mod7197;
+  return obj2.useGesture(ComposedGestureName.SingleGestureName.Pan, clonedAndRemappedConfig);
 }

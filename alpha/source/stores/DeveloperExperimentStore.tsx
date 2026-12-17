@@ -1,16 +1,16 @@
-// Module ID: 9822
-// Function ID: 9823
+// Module ID: 9832
+// Function ID: 9833
 // Name: DeveloperExperimentStore
-// Dependencies: [5174, 1390, 5730, 1407, 1406, 504, 572, 2]
+// Dependencies: [5179, 1391, 5745, 1408, 1407, 504, 572, 2]
 
-// Module 9822 (DeveloperExperimentStore)
+// Module 9832 (DeveloperExperimentStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import UserStoreUtils from "UserStoreUtils" /* 1406 */;
-import UserStoreConstants from "UserStoreConstants" /* 1407 */;
-import ExperimentConstants from "ExperimentConstants" /* 5730 */;
-import GuildStore from "GuildStore" /* 5174 */;
-import UserStore from "UserStore" /* 1390 */;
+import UserStoreUtils from "UserStoreUtils" /* 1407 */;
+import UserStoreConstants from "UserStoreConstants" /* 1408 */;
+import ExperimentConstants from "ExperimentConstants" /* 5745 */;
+import GuildStore from "GuildStore" /* 5179 */;
+import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
 
 const ExperimentBuckets = ExperimentConstants.ExperimentBuckets;
@@ -42,7 +42,7 @@ class DeveloperExperimentStore extends Store {
       }
     };
     Object.defineProperties(this, obj);
-    const obj3 = self(1406);
+    const obj3 = self(1407);
     closure_5 = obj3.isStaffEnv(UserStore.getCurrentUser());
     const timerId = setTimeout(() => Object.freeze(self));
   }

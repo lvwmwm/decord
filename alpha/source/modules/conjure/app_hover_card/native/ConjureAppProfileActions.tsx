@@ -1,19 +1,19 @@
-// Module ID: 14000
-// Function ID: 14001
+// Module ID: 12575
+// Function ID: 12576
 // Name: ConjureAppProfileActions
-// Dependencies: [19, 17, 21, 5310, 575, 13991, 5696, 9809, 5845, 1114, 10943, 14001, 4451, 12537, 12534, 2]
+// Dependencies: [19, 17, 21, 5315, 575, 12576, 5711, 9819, 5860, 1114, 10953, 12577, 4454, 12597, 12598, 2]
 // Exports: default
 
-// Module 14000 (ConjureAppProfileActions)
+// Module 12575 (ConjureAppProfileActions)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10943 */;
-import openConjureMakeYourOwnDefault from "openConjureMakeYourOwn" /* 12534 */;
-import openConjureSharedProjectRemixSheetDefault from "openConjureSharedProjectRemixSheet" /* 12537 */;
-import openConjureShareSheetDefault from "openConjureShareSheet" /* 14001 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10953 */;
+import openConjureShareSheetDefault from "openConjureShareSheet" /* 12577 */;
+import openConjureSharedProjectRemixSheetDefault from "openConjureSharedProjectRemixSheet" /* 12597 */;
+import openConjureMakeYourOwnDefault from "openConjureMakeYourOwn" /* 12598 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -40,7 +40,6 @@ export default function ConjureAppProfileActions(arg0) {
   let Button4;
   let editProject;
   let intl;
-  let intl2;
   let intl3;
   let intl4;
   let items;
@@ -51,9 +50,9 @@ export default function ConjureAppProfileActions(arg0) {
   let obj5;
   let obj7;
   let remixProject;
-  ({ guildId: require, onClose: importDefault } = arg0);
+  ({ guildId: require, linkRemix, onClose: importDefault } = arg0);
   let ownerProject;
-  ({ remixProject, editProject, linkRemix } = arg0);
+  ({ remixProject, editProject } = arg0);
   const tmp = closure_7();
   const tmp4 = require("useConjureAppProfileActions")(remixProject, editProject, linkRemix);
   ownerProject = tmp4.ownerProject;
@@ -99,6 +98,7 @@ export default function ConjureAppProfileActions(arg0) {
       items[1] = copyTicket(copyProject, obj6);
       obj8 = obj3;
     } else {
+      let ORN9V2;
       obj8 = { style: tmp.actions, children: items1 };
       let tmp11 = null;
       if (null != copyProject) {
@@ -107,7 +107,7 @@ export default function ConjureAppProfileActions(arg0) {
           variant: "primary",
           size: "md",
           grow: true,
-          text: intl.string(require("module_4451").XWgAfc),
+          text: intl.string(require("module_4454").XWgAfc),
           onPress() {
                   importDefault();
                   openConjureSharedProjectRemixSheetDefault(copyProject, require, copyTicket);
@@ -119,18 +119,24 @@ export default function ConjureAppProfileActions(arg0) {
       }
       items1 = [tmp11, ];
       const obj11 = { style: tmp.action, children: copyTicket(Button2, obj12) };
+      Button2 = tmp5(tmp3[8]).Button;
+      const intl2 = tmp5(tmp3[9]).intl;
+      const string = intl2.string;
+      if (null != linkRemix) {
+        ORN9V2 = tmp2(tmp3[12])["wjP/aC"];
+      } else {
+        ORN9V2 = tmp2(tmp3[12]).ORN9V2;
+      }
       obj12 = {
         variant: "secondary",
         size: "md",
         grow: true,
-        text: intl2.string(require("module_4451").ORN9V2),
+        text: string(ORN9V2),
         onPress() {
               importDefault();
               openConjureMakeYourOwnDefault(require);
             }
       };
-      Button2 = tmp5(tmp3[8]).Button;
-      intl2 = tmp5(tmp3[9]).intl;
       items1[1] = copyTicket(copyProject, obj11);
     }
     tmp8Result = tmp8(tmp9, obj8);

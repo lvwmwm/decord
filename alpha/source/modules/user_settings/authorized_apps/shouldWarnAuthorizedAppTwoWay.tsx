@@ -1,11 +1,11 @@
-// Module ID: 13718
-// Function ID: 13719
+// Module ID: 13784
+// Function ID: 13785
 // Name: shouldWarnAuthorizedAppTwoWay
-// Dependencies: [8010, 2]
+// Dependencies: [8026, 2]
 // Exports: default, useShouldWarnAuthorizedAppTwoWay
 
-// Module 13718 (shouldWarnAuthorizedAppTwoWay)
-import ConsoleOAuthApplications from "ConsoleOAuthApplications" /* 8010 */;
+// Module 13784 (shouldWarnAuthorizedAppTwoWay)
+import ConsoleOAuthApplications from "ConsoleOAuthApplications" /* 8026 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_settings/authorized_apps/shouldWarnAuthorizedAppTwoWay.tsx");

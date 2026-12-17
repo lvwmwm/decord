@@ -1,18 +1,18 @@
-// Module ID: 8098
-// Function ID: 8099
+// Module ID: 5689
+// Function ID: 5690
 // Name: QualtricsActionCreators
-// Dependencies: [32, 5, 8099, 8101, 8102, 8103, 1071, 1288, 572, 1245, 8104, 2]
+// Dependencies: [32, 5, 5690, 5694, 5695, 5696, 1071, 1288, 572, 1245, 5697, 2]
 // Exports: fetchSurveyDetails, fireSurveyAction, submitSurveyResponse
 
-// Module 8098 (QualtricsActionCreators)
+// Module 5689 (QualtricsActionCreators)
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import QualtricsResponseStore from "QualtricsResponseStore" /* 8101 */;
+import QualtricsResponseStore from "QualtricsResponseStore" /* 5694 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SurveyStore from "SurveyStore" /* 8099 */;
-import QualtricsStore from "QualtricsStore" /* 8102 */;
-import QualtricsConstants from "QualtricsConstants" /* 8103 */;
+import SurveyStore from "SurveyStore" /* 5690 */;
+import QualtricsStore from "QualtricsStore" /* 5695 */;
+import QualtricsConstants from "QualtricsConstants" /* 5696 */;
 import size from "module_2" /* 2 */;
 
 let closure_1, closure_2, closure_3, closure_4, closure_5, force_survey_id, state;
@@ -37,7 +37,7 @@ let obj = function _fetchSurveyDetails() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -214,7 +214,7 @@ obj = function _submitSurveyResponse() {
           } else if (arg0 === 2) {
             return { value, done: true };
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -356,7 +356,7 @@ obj = function _fireSurveyAction() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -415,7 +415,7 @@ obj = function _fireSurveyAction() {
             c5 = 0;
           }
           c7 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         } catch (tmp15) {
           if (0 === c5) {
             c7 = 3;

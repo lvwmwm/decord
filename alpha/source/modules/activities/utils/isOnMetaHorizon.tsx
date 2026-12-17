@@ -1,12 +1,12 @@
-// Module ID: 15922
-// Function ID: 15923
+// Module ID: 15960
+// Function ID: 15961
 // Name: isOnMetaHorizon
-// Dependencies: [2151, 8008, 2]
+// Dependencies: [2152, 8024, 2]
 // Exports: default
 
-// Module 15922 (isOnMetaHorizon)
-import Constants from "Constants" /* 2151 */;
-import ActivityGamePlatforms from "ActivityGamePlatforms" /* 8008 */;
+// Module 15960 (isOnMetaHorizon)
+import Constants from "Constants" /* 2152 */;
+import ActivityGamePlatforms from "ActivityGamePlatforms" /* 8024 */;
 import size from "module_2" /* 2 */;
 
 let closure_2 = Constants.META_PRESENCE_APPLICATION_ID;
@@ -30,7 +30,7 @@ export default function isOnMetaHorizon(application_id) {
       if (application_id != null) {
         platform1 = application_id.platform;
       }
-      tmp6 = platform1 === tmp4(8008).ActivityGamePlatforms.IOS;
+      tmp6 = platform1 === tmp4(8024).ActivityGamePlatforms.IOS;
     }
     tmp2 = tmp6;
   }

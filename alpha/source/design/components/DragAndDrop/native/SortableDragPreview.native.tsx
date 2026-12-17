@@ -1,19 +1,19 @@
-// Module ID: 15129
-// Function ID: 15130
+// Module ID: 15170
+// Function ID: 15171
 // Name: SortableDragPreview
-// Dependencies: [19, 21, 15118, 1660, 5842, 1713, 2]
+// Dependencies: [19, 21, 15159, 1661, 5857, 1714, 2]
 // Exports: SortableDragPreview
 
-// Module 15129 (SortableDragPreview)
+// Module 15170 (SortableDragPreview)
 import Fragment from "Fragment" /* 21 */;
-import _mod1660 from "module_1660" /* 1660 */;
-import _mod1713 from "module_1713" /* 1713 */;
-import spring_spring from "spring/spring" /* 5842 */;
-import SortableListContext from "SortableListContext" /* 15118 */;
+import _mod1661 from "module_1661" /* 1661 */;
+import _mod1714 from "module_1714" /* 1714 */;
+import spring_spring from "spring/spring" /* 5857 */;
+import SortableListContext from "SortableListContext" /* 15159 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
-const _modDef1660 = _mod1660;
+const _modDef1661 = _mod1661;
 let _Math, _Math2, _Math3, _Math4, _Math5, _Math6, bound, bound1, bound2, diff, diff1, height, num, num10, num2, num3, num4, num5, num6, num7, num8, num9, obj3, obj4, obj5, obj6, rect, set, size1, size2, str, str2, str3, str4, str5, str6, tmp2, tmp21, tmp22, tmp23, tmp24, tmp25, tmp26, tmp3, tmp30, tmp31, tmp32, tmp33, tmp34, tmp35, tmp36, tmp37, top2, value, value1, value2, width;
 
 const jsx = Fragment.jsx;
@@ -51,15 +51,15 @@ export function SortableDragPreview(children) {
   let obj = SortableListContext;
   const sortableListContext = obj.useSortableListContext();
   ({ gap, gestureState, dragRegion, dragSource, dropTarget, scrollPosition, handleGestureEndCleanup } = sortableListContext);
-  let obj2 = _mod1660;
+  let obj2 = _mod1661;
   const sharedValue = obj2.useSharedValue({ top: 0, left: 0, height: 0, width: 0 });
-  let tmp4 = _mod1660;
+  let tmp4 = _mod1661;
   let items = [closure_7, gestureState, dragRegion, dragSource, dropTarget, sharedValue, scrollPosition, gap, , , , , , ];
   const useAnimatedStyle = tmp4.useAnimatedStyle;
   items[8] = spring_spring.withSpring;
   items[9] = closure_4;
   items[10] = closure_6;
-  items[11] = _mod1713.scheduleOnRN;
+  items[11] = _mod1714.scheduleOnRN;
   items[12] = handleGestureEndCleanup;
   items[13] = closure_5;
   let c0;
@@ -281,5 +281,5 @@ export function SortableDragPreview(children) {
   SortableDragPreviewNativeTsx2.__workletHash = 13755998548208;
   SortableDragPreviewNativeTsx2.__initData = tmp5;
   const style = useAnimatedStyle(SortableDragPreviewNativeTsx2);
-  return jsx(_modDef1660.View, { style, "aria-hidden": true, children });
+  return jsx(_modDef1661.View, { style, "aria-hidden": true, children });
 }

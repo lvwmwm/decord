@@ -1,13 +1,13 @@
-// Module ID: 11006
-// Function ID: 11007
+// Module ID: 11016
+// Function ID: 11017
 // Name: FamilyCenterRestrictedHoursUtils
-// Dependencies: [1403, 1114, 2889, 2]
+// Dependencies: [1404, 1114, 2892, 2]
 // Exports: computeOverlappingInfo, formatDuration, formatRestrictedScheduleInAppSubtitle, formatTime, getDayLabels, sortRulesByStartTime, timeToMinutes, toTimeProto
 
-// Module 11006 (FamilyCenterRestrictedHoursUtils)
+// Module 11016 (FamilyCenterRestrictedHoursUtils)
 import intl4 from "intl" /* 1114 */;
-import user from "user" /* 1403 */;
-import _modDef2889 from "module_2889" /* 2889 */;
+import user from "user" /* 1404 */;
+import _modDef2892 from "module_2892" /* 2892 */;
 import size from "module_2" /* 2 */;
 
 function setsEqual(set, set2) {
@@ -31,13 +31,13 @@ function formatDays(days) {
   set = new Set(days);
   if (setsEqual(set, set2)) {
     const intl3 = intl4.intl;
-    return intl3.string(_modDef2889.bPjqd1);
+    return intl3.string(_modDef2892.bPjqd1);
   } else if (setsEqual(set, set)) {
     const intl2 = intl4.intl;
-    return intl2.string(_modDef2889["4dr9L9"]);
+    return intl2.string(_modDef2892["4dr9L9"]);
   } else if (setsEqual(set, set1)) {
     const intl = intl4.intl;
-    return intl.string(_modDef2889["6lTTJ+"]);
+    return intl.string(_modDef2892["6lTTJ+"]);
   } else {
     const _Intl = Intl;
     let self = this;
@@ -124,7 +124,7 @@ export function formatDuration(arg0) {
   const isIntegerResult = Number.isInteger(result);
   const intl = intl4.intl;
   const formatToPlainString = intl.formatToPlainString;
-  const tmp3 = _modDef2889;
+  const tmp3 = _modDef2892;
   if (isIntegerResult) {
     const obj2 = { hours: result };
     formatToPlainStringResult = formatToPlainString(tmp3.hFDcmZ, obj2);
@@ -168,9 +168,9 @@ export function formatRestrictedScheduleInAppSubtitle(startTime) {
       const format2Result = format2(date1);
       const tmp7 = require;
       if (60 * startTime2.hours + startTime2.minutes > 60 * endTime2.hours + endTime2.minutes) {
-        OxveI8 = _modDef2889.OxveI8;
+        OxveI8 = _modDef2892.OxveI8;
       } else {
-        OxveI8 = _modDef2889["ERTn+E"];
+        OxveI8 = _modDef2892["ERTn+E"];
       }
       const intl = tmp7(1114).intl;
       const obj = { days: tmp5, startTime: formatResult, endTime: format2Result };

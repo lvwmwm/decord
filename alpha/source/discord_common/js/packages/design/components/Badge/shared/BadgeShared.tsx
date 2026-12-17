@@ -1,9 +1,9 @@
-// Module ID: 6944
-// Function ID: 6945
+// Module ID: 6959
+// Function ID: 6960
 // Name: BadgeShared
 // Dependencies: [2]
 
-// Module 6944 (BadgeShared)
+// Module 6959 (BadgeShared)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/design/components/Badge/shared/BadgeShared.tsx");

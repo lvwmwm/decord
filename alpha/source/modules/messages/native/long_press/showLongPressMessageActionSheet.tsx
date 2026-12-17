@@ -1,17 +1,19 @@
-// Module ID: 12220
-// Function ID: 12221
+// Module ID: 12231
+// Function ID: 12232
 // Name: showLongPressMessageActionSheet
-// Dependencies: [5740, 12221, 2126, 2]
+// Dependencies: [5755, 12232, 2127, 2]
 // Exports: showLongPressMessageActionSheet
 
-// Module 12220 (showLongPressMessageActionSheet)
-import asyncRequire from "asyncRequire" /* 2126 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+// Module 12231 (showLongPressMessageActionSheet)
+import asyncRequire from "asyncRequire" /* 2127 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
 import size from "module_2" /* 2 */;
 
+const MessageLongPressActionSheet = "MessageLongPressActionSheet";
 const result = size.fileFinishedImporting("modules/messages/native/long_press/showLongPressMessageActionSheet.tsx");
 
+export const ACTION_SHEET_KEY = "MessageLongPressActionSheet";
 export function showLongPressMessageActionSheet(arg0) {
   const obj = ActionSheetActionCreatorsDefault;
-  obj.openLazy(asyncRequire(12221, dependencyMap.paths), "MessageLongPressActionSheet", arg0);
+  obj.openLazy(asyncRequire(12232, dependencyMap.paths), MessageLongPressActionSheet, arg0);
 }

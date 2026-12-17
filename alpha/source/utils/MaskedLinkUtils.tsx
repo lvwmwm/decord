@@ -1,19 +1,19 @@
-// Module ID: 8052
-// Function ID: 8053
+// Module ID: 8068
+// Function ID: 8069
 // Name: MaskedLinkUtils
-// Dependencies: [8053, 5162, 5174, 8054, 6238, 5252, 5214, 1071, 2075, 5738, 1114, 1259, 8055, 8056, 8057, 8059, 6015, 15256, 15260, 15261, 6802, 15262, 15264, 2]
+// Dependencies: [8069, 5167, 5179, 8070, 6253, 5257, 5219, 1071, 2076, 5753, 1114, 1259, 8071, 8072, 8073, 8075, 6030, 15293, 15297, 15298, 6817, 15299, 15301, 2]
 // Exports: handleClick, isLinkTrusted
 
-// Module 8052 (MaskedLinkUtils)
-import openURLDefault from "openURL" /* 6015 */;
-import LinkAnalyticsUtilsDefault from "LinkAnalyticsUtils" /* 8057 */;
-import BlockedDomainStore from "BlockedDomainStore" /* 8053 */;
-import ChannelStore_mod from "ChannelStore" /* 5162 */;
-import GuildStore from "GuildStore" /* 5174 */;
-import MaskedLinkStore from "MaskedLinkStore" /* 8054 */;
-import MessageStore from "MessageStore" /* 6238 */;
-import RelationshipStore from "RelationshipStore" /* 5252 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
+// Module 8068 (MaskedLinkUtils)
+import openURLDefault from "openURL" /* 6030 */;
+import LinkAnalyticsUtilsDefault from "LinkAnalyticsUtils" /* 8073 */;
+import BlockedDomainStore from "BlockedDomainStore" /* 8069 */;
+import ChannelStore_mod from "ChannelStore" /* 5167 */;
+import GuildStore from "GuildStore" /* 5179 */;
+import MaskedLinkStore from "MaskedLinkStore" /* 8070 */;
+import MessageStore from "MessageStore" /* 6253 */;
+import RelationshipStore from "RelationshipStore" /* 5257 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -73,15 +73,15 @@ export function handleClick(href, preventDefault, arg2, contextKey) {
     };
   }
   let tmp = channelId;
-  let obj = channelId(2075);
+  let obj = channelId(2076);
   const sanitizeUrlResult = obj.sanitizeUrl(href.href);
   if (null == sanitizeUrlResult) {
     if (null != preventDefault) {
       preventDefault.preventDefault();
     }
     let obj2 = { title: intl.string(require("intl").t.x87gan), body: intl2.format(require("intl").t["9rqRwl"], obj3), isDismissable: true, contextKey };
-    const show3 = tmp(5738).show;
-    tmp(5738);
+    const show3 = tmp(5753).show;
+    tmp(5753);
     intl = require("intl").intl;
     intl2 = require("intl").intl;
     obj3 = { url: href.href };
@@ -228,13 +228,13 @@ export function handleClick(href, preventDefault, arg2, contextKey) {
         obj4 = require("MaskedLinkStoreMethodsAdditional");
         track(URL_CLICKED, obj5);
       }
-      if (tmp(8056)(channelId)) {
+      if (tmp(8072)(channelId)) {
         const obj6 = { cta_type: "inline_link", target: tmp6 };
         const tmpResult9 = tmp(1259);
         tmpResult9.track(constants2.CHANGE_LOG_CTA_CLICKED, obj6);
       }
     }
-    const tmpResult10 = tmp(8057);
+    const tmpResult10 = tmp(8073);
     tmpResult10.trackLinkClicked(tmp6);
     if (null == onClick) {
       const obj7 = { skipExtensionCheck: "Array", analyticsLocations: items, messageId, channelId };
@@ -244,7 +244,7 @@ export function handleClick(href, preventDefault, arg2, contextKey) {
       if (preventDefault != null) {
         preventDefault.preventDefault();
       }
-      const tmpResult11 = tmp(15256);
+      const tmpResult11 = tmp(15293);
       tmpResult11.show(tmp6);
       onCancel();
     } else {
@@ -257,7 +257,7 @@ export function handleClick(href, preventDefault, arg2, contextKey) {
         trustedResult = TRUSTED_URLS.has(tmp6);
       }
       if (!trustedResult) {
-        trustedResult = tmp(15261)(tmp6);
+        trustedResult = tmp(15298)(tmp6);
       }
       const obj9 = require("MaskedLinkStoreMethodsAdditional");
       const protocol = obj9.getProtocol(tmp6);
@@ -280,8 +280,8 @@ export function handleClick(href, preventDefault, arg2, contextKey) {
         }
         if (!("http:" === protocol || "https:" === protocol)) {
           const obj8 = { url: tmp6, trustUrl: require("MaskedLinkActionCreators").trustProtocol, onConfirm: handleConfirm, onCancel, isProtocol: true, contextKey };
-          const show2 = tmp(15262).show;
-          tmp(15262);
+          const show2 = tmp(15299).show;
+          tmp(15299);
           show2(obj8);
         } else {
           const tmp52Result = require("MarkupLinkRule");
@@ -291,8 +291,8 @@ export function handleClick(href, preventDefault, arg2, contextKey) {
             displayTarget = punycodeLinkResult.displayTarget;
           }
           const obj10 = { url: displayTarget, trustUrl: require("MaskedLinkActionCreators").trustDomain, onConfirm: handleConfirm, onCancel, isProtocol: false, contextKey };
-          const show = tmp(15262).show;
-          tmp(15262);
+          const show = tmp(15299).show;
+          tmp(15299);
           show(obj10);
         }
       }
@@ -300,7 +300,7 @@ export function handleClick(href, preventDefault, arg2, contextKey) {
         handleConfirm();
       } else if (flag2) {
         const obj11 = { messageId: tmp11, channelId, guildId: tmp12, sourceChannelId: tmp10, sourceGuildId: tmp9 };
-        const tmpResult14 = tmp(8057);
+        const tmpResult14 = tmp(8073);
         let result = tmpResult14.trackAnnouncementMessageLinkClicked(obj11);
       }
     }

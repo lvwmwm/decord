@@ -1,22 +1,22 @@
-// Module ID: 14252
-// Function ID: 14253
+// Module ID: 14287
+// Function ID: 14288
 // Name: PremiumMarketingFloatingSubscribeButton
-// Dependencies: [19, 17, 5311, 1071, 21, 5310, 575, 1635, 504, 14250, 7764, 671, 1660, 5857, 5858, 10158, 2]
+// Dependencies: [19, 17, 5316, 1071, 21, 5315, 575, 1636, 504, 14285, 7779, 671, 1661, 5872, 5873, 10168, 2]
 // Exports: default
 
-// Module 14252 (PremiumMarketingFloatingSubscribeButton)
+// Module 14287 (PremiumMarketingFloatingSubscribeButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import Constants from "Constants" /* 1071 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7764 */;
-import NitroUpsellButtonDefault from "NitroUpsellButton" /* 10158 */;
-import useOpenPremiumMarketingPaymentDefault from "useOpenPremiumMarketingPayment" /* 14250 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7779 */;
+import NitroUpsellButtonDefault from "NitroUpsellButton" /* 10168 */;
+import useOpenPremiumMarketingPaymentDefault from "useOpenPremiumMarketingPayment" /* 14285 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5311 */;
+import AccessibilityStore from "AccessibilityStore" /* 5316 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -70,9 +70,9 @@ export default function PremiumMarketingFloatingSubscribeButton(style) {
     return items;
   }, items1);
   const items2 = [closure_10, , , , , ];
-  const useAnimatedStyle = backgroundColor(1660).useAnimatedStyle;
-  backgroundColor(1660);
-  items2[1] = backgroundColor(5857).withTiming;
+  const useAnimatedStyle = backgroundColor(1661).useAnimatedStyle;
+  backgroundColor(1661);
+  items2[1] = backgroundColor(5872).withTiming;
   items2[2] = isVisible;
   items2[3] = stateFromStores;
   items2[4] = 150;
@@ -118,7 +118,7 @@ export default function PremiumMarketingFloatingSubscribeButton(style) {
   const items4 = [closure_11, isVisible];
   c0 = undefined;
   [tmp17, tmp18] = items4;
-  const tmp4Result = tmp4(1660);
+  const tmp4Result = tmp4(1661);
   class PremiumMarketingFloatingSubscribeButtonTsx2 {
     constructor() {
       let str2;
@@ -141,9 +141,9 @@ export default function PremiumMarketingFloatingSubscribeButton(style) {
   const animatedProps = tmp4Result.useAnimatedProps(PremiumMarketingFloatingSubscribeButtonTsx2);
   let obj2 = { animatedProps, style: items6, children: items7 };
   items6 = [tmp.container, animatedStyle];
-  View = tmp2(1660).View;
+  View = tmp2(1661).View;
   const obj3 = { pointerEvents: "none", style: tmp.gradient, colors: memo, locations: [0, 0.75, 1], start: VerticalGradient.START, end: VerticalGradient.END };
-  items7 = [closure_7(tmp2(5858), obj3), ];
+  items7 = [closure_7(tmp2(5873), obj3), ];
   const obj4 = { style: items8, children: closure_7(NitroUpsellButtonDefault, { onPress: openPayment, text: buttonText }) };
   items8 = [tmp.buttonContainer, { paddingBottom: Math.max(bottom, tmp2(575).space.PX_16) }, style];
   ({ paddingBottom: Math.max(bottom, nativeDefault.space.PX_16) });

@@ -1,16 +1,16 @@
-// Module ID: 12130
-// Function ID: 12131
+// Module ID: 12141
+// Function ID: 12142
 // Name: useAppFrame
-// Dependencies: [17, 5310, 575, 1635, 5484, 5267, 2]
+// Dependencies: [17, 5315, 575, 1636, 5490, 5272, 2]
 // Exports: default
 
-// Module 12130 (useAppFrame)
+// Module 12141 (useAppFrame)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;
-import DeviceUtils from "DeviceUtils" /* 5267 */;
-import useChatLayoutDefault from "useChatLayout" /* 5484 */;
-import createStyles from "createStyles" /* 5310 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
+import DeviceUtils from "DeviceUtils" /* 5272 */;
+import useChatLayoutDefault from "useChatLayout" /* 5490 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 const StyleSheet = react_native.StyleSheet;

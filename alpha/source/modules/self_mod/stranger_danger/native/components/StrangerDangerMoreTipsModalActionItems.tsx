@@ -1,20 +1,20 @@
-// Module ID: 11847
-// Function ID: 11848
+// Module ID: 11857
+// Function ID: 11858
 // Name: StrangerDangerMoreTipsModalActionItems
-// Dependencies: [32, 19, 5252, 1390, 10763, 21, 504, 5365, 11825, 8092, 1114, 7056, 7054, 11848, 7018, 11849, 2]
+// Dependencies: [32, 19, 5257, 1391, 10773, 21, 504, 5370, 11835, 8108, 1114, 7071, 7069, 11858, 7033, 11859, 2]
 // Exports: default
 
-// Module 11847 (StrangerDangerMoreTipsModalActionItems)
+// Module 11857 (StrangerDangerMoreTipsModalActionItems)
 import Fragment2 from "Fragment" /* 21 */;
 import intl5 from "intl" /* 1114 */;
-import UserUtilsDefault from "UserUtils" /* 5365 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8092 */;
-import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10763 */;
-import SafetyWarningUtils from "SafetyWarningUtils" /* 11825 */;
+import UserUtilsDefault from "UserUtils" /* 5370 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8108 */;
+import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10773 */;
+import SafetyWarningUtils from "SafetyWarningUtils" /* 11835 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5252 */;
-import UserStore from "UserStore" /* 1390 */;
+import RelationshipStore from "RelationshipStore" /* 5257 */;
+import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
 
 const SafetyWarningTypes = ChannelSafetyWarningsStore.SafetyWarningTypes;
@@ -92,9 +92,9 @@ export default function StrangerDangerMoreTipsModalActionItems(channelId) {
       stringResult = intl2.string(intl5.t.naWE6W);
     }
     if (first) {
-      let EyeSlashIcon = tmp11(7056).EyeIcon;
+      let EyeSlashIcon = tmp11(7071).EyeIcon;
     } else {
-      EyeSlashIcon = tmp11(7054).EyeSlashIcon;
+      EyeSlashIcon = tmp11(7069).EyeSlashIcon;
     }
     const items = [obj3, ];
     const intl3 = intl5.intl;

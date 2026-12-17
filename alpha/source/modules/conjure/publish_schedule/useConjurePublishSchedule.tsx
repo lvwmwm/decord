@@ -1,13 +1,13 @@
-// Module ID: 19322
-// Function ID: 19323
+// Module ID: 19357
+// Function ID: 19358
 // Name: useConjurePublishSchedule
-// Dependencies: [5, 32, 19, 7934, 504, 15292, 1114, 4451, 15293, 2]
+// Dependencies: [5, 32, 19, 7950, 504, 15329, 1114, 4454, 15330, 2]
 // Exports: default
 
-// Module 19322 (useConjurePublishSchedule)
+// Module 19357 (useConjurePublishSchedule)
 import intl3 from "intl" /* 1114 */;
-import _modDef4451 from "module_4451" /* 4451 */;
-import ConjureConnectionStore2 from "ConjureConnectionStore" /* 7934 */;
+import _modDef4454 from "module_4454" /* 4454 */;
+import ConjureConnectionStore2 from "ConjureConnectionStore" /* 7950 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -83,7 +83,7 @@ export default function useConjurePublishSchedule(arg0, arg1) {
         nextPromise.catch(() => {
           if (ref.current.value === closure_1) {
             const intl = intl3.intl;
-            closure_8(intl.string(_modDef4451.n25haz));
+            closure_8(intl.string(_modDef4454.n25haz));
             closure_4(false);
           }
         });
@@ -120,7 +120,7 @@ export default function useConjurePublishSchedule(arg0, arg1) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -207,7 +207,7 @@ export default function useConjurePublishSchedule(arg0, arg1) {
                   closure_129_7(false);
                 }
                 c5 = 3;
-                return { value: "IconComponent", done: "IconComponent" };
+                return { value: "JSON", done: null };
               } else {
                 closure_129_3(tmp);
                 result = closure_129_9;
@@ -224,7 +224,7 @@ export default function useConjurePublishSchedule(arg0, arg1) {
             }
           }
           c5 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         } catch (tmp72) {
           message = tmp72;
           if (0 === c3) {

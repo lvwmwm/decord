@@ -1,32 +1,32 @@
-// Module ID: 20175
-// Function ID: 20176
+// Module ID: 20204
+// Function ID: 20205
 // Name: LaunchPadSearchResultUser
-// Dependencies: [5, 19, 5311, 2197, 5162, 5692, 12616, 6170, 1071, 6171, 21, 5310, 575, 19755, 8089, 6021, 5852, 504, 11, 9176, 20164, 6936, 19756, 20165, 1189, 8979, 19758, 5365, 11041, 9191, 20166, 18828, 17598, 2]
+// Dependencies: [5, 19, 5316, 2198, 5167, 5707, 12682, 6185, 1071, 6186, 21, 5315, 575, 19786, 8105, 6036, 5867, 504, 11, 9186, 20193, 6951, 19787, 20194, 1189, 8989, 19789, 5370, 11051, 9201, 20195, 18868, 17634, 2]
 
-// Module 20175 (LaunchPadSearchResultUser)
+// Module 20204 (LaunchPadSearchResultUser)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import UserUtilsDefault from "UserUtils" /* 5365 */;
-import ReadStateConstants from "ReadStateConstants" /* 6171 */;
-import useChannelUnreadBadgeState from "useChannelUnreadBadgeState" /* 18828 */;
-import getLayoutStylesDefault from "getLayoutStyles" /* 19755 */;
-import renderChannelWrapperDefault from "renderChannelWrapper" /* 19756 */;
-import renderChannelContentDefault from "renderChannelContent" /* 19758 */;
-import renderChannelPressableWrapperDefault from "renderChannelPressableWrapper" /* 20164 */;
-import UnreadBadgeDefault from "UnreadBadge" /* 20165 */;
-import renderChannelBadgeDefault from "renderChannelBadge" /* 20166 */;
+import UserUtilsDefault from "UserUtils" /* 5370 */;
+import ReadStateConstants from "ReadStateConstants" /* 6186 */;
+import useChannelUnreadBadgeState from "useChannelUnreadBadgeState" /* 18868 */;
+import getLayoutStylesDefault from "getLayoutStyles" /* 19786 */;
+import renderChannelWrapperDefault from "renderChannelWrapper" /* 19787 */;
+import renderChannelContentDefault from "renderChannelContent" /* 19789 */;
+import renderChannelPressableWrapperDefault from "renderChannelPressableWrapper" /* 20193 */;
+import UnreadBadgeDefault from "UnreadBadge" /* 20194 */;
+import renderChannelBadgeDefault from "renderChannelBadge" /* 20195 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5311 */;
-import LocaleStore from "LocaleStore" /* 2197 */;
-import ChannelStore from "ChannelStore" /* 5162 */;
-import PresenceStore from "PresenceStore" /* 5692 */;
-import TypingStore from "TypingStore" /* 12616 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6170 */;
+import AccessibilityStore from "AccessibilityStore" /* 5316 */;
+import LocaleStore from "LocaleStore" /* 2198 */;
+import ChannelStore from "ChannelStore" /* 5167 */;
+import PresenceStore from "PresenceStore" /* 5707 */;
+import TypingStore from "TypingStore" /* 12682 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6185 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5, closure_2;
@@ -89,7 +89,7 @@ function UserResult(user) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -132,7 +132,7 @@ function UserResult(user) {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp16) {
         closure_2 = tmp16;
@@ -145,7 +145,7 @@ function UserResult(user) {
       }
     }
   }), items);
-  let obj = user(5852);
+  let obj = user(5867);
   const fontScale = obj.useFontScale();
   let obj2 = user(504);
   const items1 = [LocaleStore];
@@ -168,7 +168,7 @@ function UserResult(user) {
   }
   let relativeTimestamp = null;
   if (null != extractTimestampResult) {
-    const tmp6Result = user(9176);
+    const tmp6Result = user(9186);
     relativeTimestamp = tmp6Result.getRelativeTimestamp(extractTimestampResult);
   }
   let str = "text-muted";
@@ -181,13 +181,13 @@ function UserResult(user) {
   let obj5 = { onPress: callback, underlayColor: tmp.pressableUnderlayColor.backgroundColor, style: items4, children: tmp2Result6(tmp16(tmp17, obj10), { fontScale }) };
   items4 = [tmp.pressable, { borderRadius: tmp4.container.borderRadius }];
   const tmp2Result5 = renderChannelPressableWrapperDefault;
-  const PressableHighlight = tmp6(6936).PressableHighlight;
+  const PressableHighlight = tmp6(6951).PressableHighlight;
   tmp16 = closure_15;
   let obj6 = { unread, resolvedUnreadSetting: UnreadSetting.ALL_MESSAGES };
   const items5 = [, , ];
   tmp2Result6 = renderChannelWrapperDefault;
   items5[0] = closure_13(UnreadBadgeDefault, obj6);
-  let obj7 = { user, guildId: "Date", isMobileOnline, isVROnline, status: tmp19, streaming: tmp2(8979)(activities), style: tmp4.icon.margin, size: tmp4.icon.avatarSize, animate: tmp21, typing: flag2, autoStatusCutout: null };
+  let obj7 = { user, guildId: "Date", isMobileOnline, isVROnline, status: tmp19, streaming: tmp2(8989)(activities), style: tmp4.icon.margin, size: tmp4.icon.avatarSize, animate: tmp21, typing: flag2, autoStatusCutout: null };
   const Avatar = tmp6(1189).Avatar;
   tmp19 = null;
   tmp17 = closure_14;
@@ -212,8 +212,8 @@ function UserResult(user) {
   tmp14Result = undefined;
   if (null != lastMessage) {
     if (null != channel) {
-      const obj9 = { channel, message: lastMessage, color: str, muted: flag, layout: user(9191).ChannelListLayoutTypes.COMPACT };
-      const ChannelRowPreview = tmp6(11041).ChannelRowPreview;
+      const obj9 = { channel, message: lastMessage, color: str, muted: flag, layout: user(9201).ChannelListLayoutTypes.COMPACT };
+      const ChannelRowPreview = tmp6(11051).ChannelRowPreview;
       tmp14Result = tmp14(ChannelRowPreview, obj9);
     }
   }
@@ -238,7 +238,7 @@ function UserResultWithChannel(arg0) {
   const obj3 = get_initialized;
   const stateFromStores1 = obj3.useStateFromStores(items1, () => TypingStore.isTyping(channel.id, require.id));
   const obj4 = { channel, lastMessage: tmp4, unread, mentionCount, muted: stateFromStores, isTyping: stateFromStores1 };
-  tmp4 = channel(17598)(channel, { unread });
+  tmp4 = channel(17634)(channel, { unread });
   const merged = Object.assign(arg0);
   return closure_13(UserResult, obj4);
 }

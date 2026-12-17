@@ -1,18 +1,18 @@
-// Module ID: 18687
-// Function ID: 18688
+// Module ID: 18727
+// Function ID: 18728
 // Name: MobileGameCommunitiesActionCreators
-// Dependencies: [5, 15788, 17916, 1071, 15789, 17917, 1288, 1494, 572, 504, 1088, 2]
+// Dependencies: [5, 15826, 17952, 1071, 15827, 17953, 1288, 1495, 572, 504, 1088, 2]
 // Exports: dismissGuild
 
-// Module 18687 (MobileGameCommunitiesActionCreators)
+// Module 18727 (MobileGameCommunitiesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import _modDef1494 from "module_1494" /* 1494 */;
+import _modDef1495 from "module_1495" /* 1495 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import LocalAppDetectionStore from "LocalAppDetectionStore" /* 15788 */;
-import MobileGameCommunitiesStore from "MobileGameCommunitiesStore" /* 17916 */;
+import LocalAppDetectionStore from "LocalAppDetectionStore" /* 15826 */;
+import MobileGameCommunitiesStore from "MobileGameCommunitiesStore" /* 17952 */;
 import get_initialized from "get initialized" /* 504 */;
 import size from "module_2" /* 2 */;
 
@@ -44,7 +44,7 @@ let obj = function _fetchDetectedGameCommunities() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -69,7 +69,7 @@ let obj = function _fetchDetectedGameCommunities() {
             const get = HTTP.get;
             obj4 = { game_ids: tmp17, limit: 20, ignored_guild_ids: Array.from(dismissedGuildIds.getDismissedGuildIds()) };
             const _Array = Array;
-            stringify = _modDef1494.stringify;
+            stringify = _modDef1495.stringify;
             c2 = 1;
             c3 = 1;
             const obj5 = { value: get(request), done: false };
@@ -88,7 +88,7 @@ let obj = function _fetchDetectedGameCommunities() {
           const obj7 = { type: "MOBILE_GAME_COMMUNITIES_FETCH_SUCCESS", guilds, gameIds };
           obj.dispatch(obj7);
           c3 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp13) {
         c3 = 3;
@@ -131,7 +131,7 @@ let closure_8 = _asyncToGenerator(async (arg0, value) => {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -163,7 +163,7 @@ let closure_8 = _asyncToGenerator(async (arg0, value) => {
         return obj;
       }
       c0 = 3;
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     } catch (tmp7) {
       c0 = 3;
       throw tmp7;

@@ -1,15 +1,15 @@
-// Module ID: 5878
-// Function ID: 5879
+// Module ID: 5894
+// Function ID: 5895
 // Name: ModalActionCreators
-// Dependencies: [1071, 5839, 5481, 5879, 5880, 572, 5482, 5881, 2]
+// Dependencies: [1071, 5854, 5487, 5895, 5896, 572, 5488, 5897, 2]
 
-// Module 5878 (ModalActionCreators)
+// Module 5894 (ModalActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5481 */;
-import uniqueIdDefault from "uniqueId" /* 5839 */;
-import getDeprecatedModalDataDefault from "getDeprecatedModalData" /* 5879 */;
-import Types from "Types" /* 5880 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5487 */;
+import uniqueIdDefault from "uniqueId" /* 5854 */;
+import getDeprecatedModalDataDefault from "getDeprecatedModalData" /* 5895 */;
+import Types from "Types" /* 5896 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

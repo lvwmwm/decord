@@ -1,20 +1,20 @@
-// Module ID: 11928
-// Function ID: 11929
+// Module ID: 11938
+// Function ID: 11939
 // Name: GiftCodeActionCreators
-// Dependencies: [5, 2172, 8425, 8433, 1071, 1392, 572, 6059, 7738, 8424, 5984, 5134, 1245, 1288, 11929, 11930, 2]
+// Dependencies: [5, 2173, 8435, 8443, 1071, 1393, 572, 6074, 7753, 8434, 5999, 5139, 1245, 1288, 11939, 11940, 2]
 // Exports: deliverGiftCodes, reportUnexpectedGiftCodeError, resolveGiftCode
 
-// Module 11928 (GiftCodeActionCreators)
+// Module 11938 (GiftCodeActionCreators)
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import PremiumConstants from "PremiumConstants" /* 1392 */;
-import errors_V6OrEarlierAPIErrorDefault from "errors/V6OrEarlierAPIError" /* 5134 */;
-import UnknownCollectiblesItemRecord from "UnknownCollectiblesItemRecord" /* 8433 */;
-import CodedLinkActionCreatorsDefault from "CodedLinkActionCreators" /* 11929 */;
-import actions_GiftCodeActionCreators from "actions/GiftCodeActionCreators" /* 11930 */;
+import PremiumConstants from "PremiumConstants" /* 1393 */;
+import errors_V6OrEarlierAPIErrorDefault from "errors/V6OrEarlierAPIError" /* 5139 */;
+import UnknownCollectiblesItemRecord from "UnknownCollectiblesItemRecord" /* 8443 */;
+import CodedLinkActionCreatorsDefault from "CodedLinkActionCreators" /* 11939 */;
+import actions_GiftCodeActionCreators from "actions/GiftCodeActionCreators" /* 11940 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2172 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8425 */;
+import ApplicationStore from "ApplicationStore" /* 2173 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8435 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -46,7 +46,7 @@ let obj = function _resolveGiftCode() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -71,7 +71,7 @@ let obj = function _resolveGiftCode() {
               product = undefined;
               c6 = 1;
               c7 = 1;
-              return { value: "format", done: 1 };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === c6) {
             if (arg0 === 1) {
@@ -257,7 +257,7 @@ obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -308,7 +308,7 @@ obj = {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp20) {
           closure_2 = tmp20;
@@ -352,7 +352,7 @@ obj = {
       const obj8 = { type: "GIFT_CODE_CREATE_FAILURE", skuId: closure_129_0, subscriptionPlanId: closure_129_1 };
       const obj5 = tmp(gift_style[6]);
       obj5.dispatch(obj8);
-      sku_id = await "IconComponent";
+      sku_id = await "JSON";
       const obj11 = { type: "GIFT_CODE_CREATE_SUCCESS", giftCode: sku_id.body };
       obj = tmp(gift_style[6]);
       obj.dispatch(obj11);
@@ -373,7 +373,7 @@ obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -422,7 +422,7 @@ obj = {
               c3 = 0;
             }
             c4 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp16) {
           closure_2 = tmp16;

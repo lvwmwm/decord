@@ -1,12 +1,12 @@
-// Module ID: 13560
-// Function ID: 13561
+// Module ID: 13626
+// Function ID: 13627
 // Name: ChatInputGuardSpamMessageRequest
-// Dependencies: [19, 1390, 21, 1507, 504, 13561, 13553, 6022, 1114, 13559, 5871, 2]
+// Dependencies: [19, 1391, 21, 1508, 504, 13627, 13619, 6037, 1114, 13625, 5886, 2]
 
-// Module 13560 (ChatInputGuardSpamMessageRequest)
+// Module 13626 (ChatInputGuardSpamMessageRequest)
 import Fragment from "Fragment" /* 21 */;
 import react_mod from "react" /* 19 */;
-import UserStore from "UserStore" /* 1390 */;
+import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, navigation;
@@ -30,18 +30,18 @@ const memoResult = react.memo(function ChatInputGuardSpamMessageRequest(channel)
   react = undefined;
   c4 = undefined;
   const tmp = channel;
-  let obj = channel(1507);
+  let obj = channel(1508);
   navigation = obj.useNavigation();
   const items = [c4];
   const obj2 = channel(504);
   const stateFromStores = obj2.useStateFromStores(items, () => UserStore.getUser(channel.getRecipientId()));
-  const obj3 = channel(13561);
+  const obj3 = channel(13627);
   dependencyMap = obj3.useLongestChannelMessageBeforeReply(channel.id, channel.getRecipientId());
   const items1 = [navigation];
   const callback = react.useCallback(() => {
     navigation.pop();
   }, items1);
-  const obj4 = channel(13553);
+  const obj4 = channel(13619);
   const obj5 = {
     user: stateFromStores,
     onError: function handleRequestError() {
@@ -80,7 +80,7 @@ const memoResult = react.memo(function ChatInputGuardSpamMessageRequest(channel)
     buttonSecondaryDisabled: isRejectLoading || isUserProfileLoading || isOptimisticRejected,
     buttonSecondaryLoading: isUserProfileLoading
   };
-  const tmp9 = navigation(13559);
+  const tmp9 = navigation(13625);
   intl = tmp(1114).intl;
   intl2 = tmp(1114).intl;
   intl3 = tmp(1114).intl;

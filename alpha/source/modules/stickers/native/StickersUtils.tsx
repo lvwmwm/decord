@@ -1,18 +1,18 @@
-// Module ID: 11306
-// Function ID: 11307
+// Module ID: 11316
+// Function ID: 11317
 // Name: stickers/StickersUtils
-// Dependencies: [19, 17, 5174, 1390, 11307, 1071, 1230, 11303, 504, 6231, 11308, 11309, 11310, 1633, 2]
+// Dependencies: [19, 17, 5179, 1391, 11317, 1071, 1230, 11313, 504, 6246, 11318, 11319, 11320, 1634, 2]
 // Exports: dropPreloadedSticker, openStickerPickerToPackId, preloadSticker, useStickerCategories
 
-// Module 11306 (stickers/StickersUtils)
+// Module 11316 (stickers/StickersUtils)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1230 */;
-import KeyboardTypes from "KeyboardTypes" /* 1633 */;
-import StickerPickerStore from "StickerPickerStore" /* 11307 */;
+import KeyboardTypes from "KeyboardTypes" /* 1634 */;
+import StickerPickerStore from "StickerPickerStore" /* 11317 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5174 */;
-import UserStore from "UserStore" /* 1390 */;
+import GuildStore from "GuildStore" /* 5179 */;
+import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

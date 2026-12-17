@@ -1,10 +1,10 @@
-// Module ID: 5125
-// Function ID: 5126
+// Module ID: 5130
+// Function ID: 5131
 // Name: getLocalizedLink
 // Dependencies: [1114, 2]
 // Exports: default
 
-// Module 5125 (getLocalizedLink)
+// Module 5130 (getLocalizedLink)
 import intl from "intl" /* 1114 */;
 import size from "module_2" /* 2 */;
 

@@ -1,189 +1,87 @@
 // Module ID: 9578
 // Function ID: 9579
-// Dependencies: [9565]
-// Exports: existsOne, filter, findAll, findOneChild
+// Dependencies: [9579, 9586, 9587, 9588, 9589, 9590, 9591, 9575]
 
 // Module 9578
-import DomHandler from "DomHandler" /* 9565 */;
+import _mod9579 from "module_9579" /* 9579 */;
+import _mod9586 from "module_9586" /* 9586 */;
+import _mod9587 from "module_9587" /* 9587 */;
+import _mod9588 from "module_9588" /* 9588 */;
+import testElement from "testElement" /* 9589 */;
+import DocumentPosition from "DocumentPosition" /* 9590 */;
+import _mod9591 from "module_9591" /* 9591 */;
 
-function find(fn, arg1, arg2, arg3) {
-  const items = [];
-  let tmp = arg1;
-  if (!Array.isArray(arg1)) {
-    const items1 = [arg1];
-    tmp = items1;
-  }
-  let tmp2 = arg3;
-  const items2 = [tmp];
-  const items3 = [0];
-  while (true) {
-    if (items3[0] >= items2[0].length) {
-      if (1 === items3.length) {
-        return items;
+const require = globalThis.__r;
+let hasOwnProperty;
+
+const self = this;
+let tmp = this && self.__createBinding;
+if (!tmp) {
+  let tmp2 = globalThis;
+  let _Object = Object;
+  tmp = Object.create ? ((arg0, __esModule, arg2, arg3) => {
+    function get() {
+      return __esModule[closure_1];
+    }
+    let closure_0 = __esModule;
+    let closure_1 = arg2;
+    let tmp = arg3;
+    if (undefined === arg3) {
+      tmp = arg2;
+    }
+    let ownPropertyDescriptor = Object.getOwnPropertyDescriptor(__esModule, arg2);
+    let tmp3 = ownPropertyDescriptor;
+    if (tmp3) {
+      let tmp4;
+      if ("get" in ownPropertyDescriptor) {
+        tmp4 = !__esModule.__esModule;
       } else {
-        let arr = items2.shift();
-        let arr2 = items3.shift();
-        continue;
+        tmp4 = ownPropertyDescriptor.writable || ownPropertyDescriptor.configurable;
       }
+      tmp3 = !tmp4;
+    }
+    if (!tmp3) {
+      ownPropertyDescriptor = { enumerable: true, get };
+      const obj = { enumerable: true, get };
+    }
+    Object.defineProperty(arg0, tmp, ownPropertyDescriptor);
+  }) : ((arg0, arg1, arg2, arg3) => {
+    let tmp = arg3;
+    if (undefined === arg3) {
+      tmp = arg2;
+    }
+    arg0[tmp] = arg1[arg2];
+  });
+}
+let closure_2 = tmp;
+let tmp3 = self && self.__exportStar || ((obj, arg1) => {
+  for (const key10007 in obj) {
+    let callResult = "default" === key10007;
+    if (!callResult) {
+      let _Object = Object;
+      hasOwnProperty = Object.prototype.hasOwnProperty;
+      callResult = hasOwnProperty.call(arg1, key10007);
+    }
+    if (callResult) {
+      continue;
     } else {
-      let tmp13 = +items3[0];
-      items3[0] = tmp13 + 1;
-      let tmp14 = items2[0][tmp13];
-      let diff = tmp2;
-      if (fn(tmp14)) {
-        let arr3 = items.push(tmp14);
-        diff = tmp2 - 1;
-        if (diff <= 0) {
-          break;
-        }
-      }
-      let hasChildrenResult = arg2;
-      if (hasChildrenResult) {
-        hasChildrenResult = DomHandler.hasChildren(tmp14);
-      }
-      if (hasChildrenResult) {
-        hasChildrenResult = tmp14.children.length > 0;
-      }
-      tmp2 = diff;
-      if (!hasChildrenResult) {
-        continue;
-      } else {
-        let arr4 = items3.unshift(0);
-        let arr9 = items2.unshift(tmp14.children);
-        tmp2 = diff;
-        continue;
-      }
+      let tmp3 = closure_2(arg1, obj, key10007);
       continue;
     }
+    continue;
   }
-  return items;
-}
-function findOne(fn, children, flag) {
-  let tmp;
-  if (undefined === flag) {
-    flag = true;
-  }
-  let arr = children;
-  if (!Array.isArray(children)) {
-    const items = [children];
-    arr = items;
-  }
-  let num = 0;
-  if (0 < arr.length) {
-    while (true) {
-      tmp = arr[num];
-      let tmp2 = require;
-      if (DomHandler.isTag(tmp)) {
-        if (fn(tmp)) {
-          break;
-        }
-      }
-      if (flag) {
-        if (tmp2(9565).hasChildren(tmp)) {
-          if (tmp.children.length > 0) {
-            let tmp6 = findOne(fn, tmp.children, true);
-            if (tmp6) {
-              return tmp6;
-            }
-          }
-        }
-      }
-      num = num + 1;
-    }
-    return tmp;
-  }
-  return null;
-}
+});
+tmp3(_mod9579, exports);
+tmp3(_mod9586, exports);
+tmp3(_mod9587, exports);
+tmp3(_mod9588, exports);
+tmp3(testElement, exports);
+tmp3(DocumentPosition, exports);
+tmp3(_mod9591, exports);
 
-export function filter(arg0, arg1, arg2, arg3) {
-  let flag = arg2;
-  if (undefined === arg2) {
-    flag = true;
-  }
-  let num = arg3;
-  if (undefined === arg3) {
-    num = Infinity;
-  }
-  let tmp2 = arg1;
-  const tmp = find;
-  if (!Array.isArray(arg1)) {
-    const items = [arg1];
-    tmp2 = items;
-  }
-  return tmp(arg0, tmp2, flag, num);
-}
-export { find };
-export function findOneChild(arg0, arr) {
-  return arr.find(arg0);
-}
-export { findOne };
-export function existsOne(arg0, arg1) {
-  const f98495 = (children) => {
-    let isTagResult = DomHandler.isTag(children);
-    if (isTagResult) {
-      isTagResult = closure_0(children);
-    }
-    if (!isTagResult) {
-      let hasChildrenResult = DomHandler.hasChildren(children);
-      if (hasChildrenResult) {
-        children = children.children;
-        const _Array = Array;
-        let obj = children;
-        if (!Array.isArray(children)) {
-          const items = [children];
-          obj = items;
-        }
-        hasChildrenResult = obj.some(f98495);
-      }
-      isTagResult = hasChildrenResult;
-    }
-    return isTagResult;
-  };
-  let closure_0 = arg0;
-  let obj = arg1;
-  if (!Array.isArray(arg1)) {
-    let items = [arg1];
-    obj = items;
-  }
-  return obj.some(f98495);
-}
-export function findAll(fn, arg1) {
-  const items = [];
-  let tmp = arg1;
-  if (!Array.isArray(arg1)) {
-    const items1 = [arg1];
-    tmp = items1;
-  }
-  const items2 = [tmp];
-  const items3 = [0];
-  while (true) {
-    if (items3[0] >= items2[0].length) {
-      if (1 === items2.length) {
-        break;
-      } else {
-        let arr = items2.shift();
-        let arr2 = items3.shift();
-        continue;
-      }
-    } else {
-      let tmp9 = +items3[0];
-      items3[0] = tmp9 + 1;
-      let tmp10 = items2[0][tmp9];
-      let tmp11 = require;
-      let tmp2 = DomHandler.isTag(tmp10) && fn(tmp10);
-      if (tmp2) {
-        let arr3 = items.push(tmp10);
-      }
-      let tmp4 = tmp11(9565).hasChildren(tmp10) && tmp10.children.length > 0;
-      if (!tmp4) {
-        continue;
-      } else {
-        let arr4 = items3.unshift(0);
-        let arr9 = items2.unshift(tmp10.children);
-        continue;
-      }
-      continue;
-    }
-  }
-  return items;
-}
+export const isTag = require("DomHandler").isTag;
+export const isCDATA = require("DomHandler").isCDATA;
+export const isText = require("DomHandler").isText;
+export const isComment = require("DomHandler").isComment;
+export const isDocument = require("DomHandler").isDocument;
+export const hasChildren = require("DomHandler").hasChildren;

@@ -1,19 +1,19 @@
-// Module ID: 12651
-// Function ID: 12652
+// Module ID: 12717
+// Function ID: 12718
 // Name: GuildAntiRaidActionCreators
-// Dependencies: [5, 5174, 8615, 1071, 1259, 5690, 9330, 2176, 1288, 11026, 2]
+// Dependencies: [5, 5179, 8625, 1071, 1259, 5706, 9340, 2177, 1288, 11036, 2]
 // Exports: handleReportRaid, handleResolveRaid, setGuildIncidentActions, setGuildRaidAlerts, trackReportRaidViewed
 
-// Module 12651 (GuildAntiRaidActionCreators)
+// Module 12717 (GuildAntiRaidActionCreators)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import _modDef2176 from "module_2176" /* 2176 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5690 */;
-import GuildAntiRaidConstants from "GuildAntiRaidConstants" /* 8615 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9330 */;
-import getGuildSafetyAlertsChannelIdDefault from "getGuildSafetyAlertsChannelId" /* 11026 */;
+import _modDef2177 from "module_2177" /* 2177 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5706 */;
+import GuildAntiRaidConstants from "GuildAntiRaidConstants" /* 8625 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9340 */;
+import getGuildSafetyAlertsChannelIdDefault from "getGuildSafetyAlertsChannelId" /* 11036 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildStore from "GuildStore" /* 5174 */;
+import GuildStore from "GuildStore" /* 5179 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -39,7 +39,7 @@ let obj = function _setGuildRaidAlerts() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -83,7 +83,7 @@ let obj = function _setGuildRaidAlerts() {
             return { value, done: true };
           } else {
             c2 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp10) {
           c2 = 3;
@@ -116,7 +116,7 @@ obj = function _setGuildIncidentActions() {
     }
     let toISOStringResult = null;
     if (tmp4) {
-      const obj3 = _modDef2176();
+      const obj3 = _modDef2177();
       const addResult = obj3.add(closure_4, "hours");
       toISOStringResult = addResult.toISOString();
     }
@@ -175,7 +175,7 @@ obj = function _handleReportRaid() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

@@ -1,8 +1,8 @@
-// Module ID: 19505
-// Function ID: 19506
+// Module ID: 19536
+// Function ID: 19537
 // Dependencies: [2]
 
-// Module 19505
+// Module 19536
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/FrogIllocon-3x.png.js");

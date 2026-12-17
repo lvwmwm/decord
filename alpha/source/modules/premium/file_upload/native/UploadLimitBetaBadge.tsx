@@ -1,16 +1,16 @@
-// Module ID: 10330
-// Function ID: 10331
+// Module ID: 10340
+// Function ID: 10341
 // Name: UploadLimitBetaBadge
-// Dependencies: [19, 17, 21, 5310, 575, 6943, 2]
+// Dependencies: [19, 17, 21, 5315, 575, 6958, 2]
 // Exports: WithUploadLimitBetaBadge
 
-// Module 10330 (UploadLimitBetaBadge)
+// Module 10340 (UploadLimitBetaBadge)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Badge_Badge from "Badge/Badge" /* 6943 */;
+import Badge_Badge from "Badge/Badge" /* 6958 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5310 */;
+import createStyles from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let c3;

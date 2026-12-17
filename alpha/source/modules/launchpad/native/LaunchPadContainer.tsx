@@ -1,25 +1,25 @@
-// Module ID: 20148
-// Function ID: 20149
+// Module ID: 20177
+// Function ID: 20178
 // Name: LaunchPadContainer
-// Dependencies: [19, 17, 11958, 21, 5310, 20149, 5758, 7094, 20150, 11959, 20178, 8998, 13154, 1660, 5842, 18407, 2]
+// Dependencies: [19, 17, 11968, 21, 5315, 20178, 5773, 7109, 20179, 11969, 20207, 9008, 13220, 1661, 5857, 18446, 2]
 // Exports: default
 
-// Module 20148 (LaunchPadContainer)
-import _mod1660 from "module_1660" /* 1660 */;
-import OverlayViewDefault from "OverlayView" /* 5758 */;
-import spring_spring from "spring/spring" /* 5842 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7094 */;
-import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8998 */;
-import useLaunchPadTypeDefault from "useLaunchPadType" /* 11959 */;
-import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 13154 */;
-import useLaunchPadGestureDefault from "useLaunchPadGesture" /* 20149 */;
-import LaunchPadWrapperDefault from "LaunchPadWrapper" /* 20150 */;
-import useLaunchPadStateDefault from "useLaunchPadState" /* 20178 */;
+// Module 20177 (LaunchPadContainer)
+import _mod1661 from "module_1661" /* 1661 */;
+import OverlayViewDefault from "OverlayView" /* 5773 */;
+import spring_spring from "spring/spring" /* 5857 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7109 */;
+import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 9008 */;
+import useLaunchPadTypeDefault from "useLaunchPadType" /* 11969 */;
+import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 13220 */;
+import useLaunchPadGestureDefault from "useLaunchPadGesture" /* 20178 */;
+import LaunchPadWrapperDefault from "LaunchPadWrapper" /* 20179 */;
+import useLaunchPadStateDefault from "useLaunchPadState" /* 20207 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import LaunchPadConstants from "LaunchPadConstants" /* 11958 */;
+import LaunchPadConstants from "LaunchPadConstants" /* 11968 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let diff, gesture, obj1, onWindowHeightChangeResult, value;
@@ -101,7 +101,7 @@ export default function LaunchPadContainer(children) {
   ({ gesture, gestureRef } = useLaunchPadGestureDefault({ launchPadType: tmp4, launchPadSharedState, launchPadPullTabState, launchPadShown, gestureState, updaters }));
   useLaunchPadGestureDefault({ launchPadType: tmp4, launchPadSharedState, launchPadPullTabState, launchPadShown, gestureState, updaters });
   const tmp8 = useWindowDimensionsSharedValueDefault({ ignoreKeyboard: true });
-  let obj = _mod1660;
+  let obj = _mod1661;
   let items = [closure_11, tmp8];
   let c0;
   [tmp10, tmp11] = items;
@@ -135,9 +135,9 @@ export default function LaunchPadContainer(children) {
   LaunchPadContainerTsx2.__initData = tmp12;
   const animatedReaction = obj.useAnimatedReaction(LaunchPadContainerTsx1, LaunchPadContainerTsx2);
   const items4 = [closure_13, , , , , ];
-  const useAnimatedStyle = _mod1660.useAnimatedStyle;
-  _mod1660;
-  items4[1] = _mod1660.interpolate;
+  const useAnimatedStyle = _mod1661.useAnimatedStyle;
+  _mod1661;
+  items4[1] = _mod1661.interpolate;
   items4[2] = launchPadSharedState;
   items4[3] = spring_spring.withSpring;
   items4[4] = tmp8;
@@ -171,15 +171,15 @@ export default function LaunchPadContainer(children) {
   LaunchPadContainerTsx3.__initData = tmp16;
   const animatedStyle = useAnimatedStyle(LaunchPadContainerTsx3);
   let obj2 = { value: gestureRef, children: items7 };
-  const Provider = tmp2(18407).Provider;
+  const Provider = tmp2(18446).Provider;
   const obj3 = { gesture, children: metroImportDefault(tmp25, obj4) };
   obj4 = { style: tmp.wrapper, children: metroImportDefault(View, obj5) };
-  const GestureDetector = tmp9(7094).GestureDetector;
+  const GestureDetector = tmp9(7109).GestureDetector;
   obj5 = { style: items6, pointerEvents: str2, accessibilityElementsHidden: tmp6, importantForAccessibility: str, children };
   items6 = [tmp.container, animatedStyle];
   str = "auto";
   str2 = "auto";
-  View = tmp2(1660).View;
+  View = tmp2(1661).View;
   const tmp23 = metroImportAll;
   tmp25 = _false;
   if (tmp6) {

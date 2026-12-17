@@ -1,17 +1,17 @@
-// Module ID: 8373
-// Function ID: 8374
+// Module ID: 8383
+// Function ID: 8384
 // Name: Clickstream
-// Dependencies: [32, 502, 5515, 11, 8374, 1259, 8375, 2]
+// Dependencies: [32, 502, 5521, 11, 8384, 1259, 8385, 2]
 // Exports: trackClickstream
 
-// Module 8373 (Clickstream)
+// Module 8383 (Clickstream)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import ClickstreamExperiment from "ClickstreamExperiment" /* 8374 */;
-import ClickstreamEvents from "ClickstreamEvents" /* 8375 */;
+import ClickstreamExperiment from "ClickstreamExperiment" /* 8384 */;
+import ClickstreamEvents from "ClickstreamEvents" /* 8385 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5515 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5521 */;
 import size from "module_2" /* 2 */;
 
 function isClickstreamEnabled(flag) {

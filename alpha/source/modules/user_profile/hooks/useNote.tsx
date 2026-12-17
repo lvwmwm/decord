@@ -1,15 +1,15 @@
-// Module ID: 15958
-// Function ID: 15959
+// Module ID: 15997
+// Function ID: 15998
 // Name: useNote
-// Dependencies: [5, 19, 15818, 1071, 504, 572, 1288, 2]
+// Dependencies: [5, 19, 15856, 1071, 504, 572, 1288, 2]
 // Exports: default
 
-// Module 15958 (useNote)
+// Module 15997 (useNote)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import NoteStore from "NoteStore" /* 15818 */;
+import NoteStore from "NoteStore" /* 15856 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -28,7 +28,7 @@ let obj = function _fetchNote() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -89,7 +89,7 @@ let obj = function _fetchNote() {
             }
           }
           c6 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp21) {
         let closure_3 = tmp21;

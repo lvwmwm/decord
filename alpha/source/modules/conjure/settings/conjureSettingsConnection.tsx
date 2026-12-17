@@ -1,16 +1,16 @@
-// Module ID: 15294
-// Function ID: 15295
+// Module ID: 15331
+// Function ID: 15332
 // Name: conjureSettingsConnection
-// Dependencies: [5, 7948, 572, 7964, 15290, 559, 15295, 2]
+// Dependencies: [5, 7964, 572, 7980, 15327, 559, 15332, 2]
 // Exports: requestProjectRebuild, retryFailedOverlayProjectSettings, submitProjectSettings
 
-// Module 15294 (conjureSettingsConnection)
+// Module 15331 (conjureSettingsConnection)
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7964 */;
-import conjureWorkerFetch from "conjureWorkerFetch" /* 15290 */;
+import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7980 */;
+import conjureWorkerFetch from "conjureWorkerFetch" /* 15327 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConjureSettingsStore from "ConjureSettingsStore" /* 7948 */;
+import ConjureSettingsStore from "ConjureSettingsStore" /* 7964 */;
 import size from "module_2" /* 2 */;
 
 let c0, c1, c2, closure_5, closure_6, importDefault, rebuild_required, secrets, set, values;
@@ -42,7 +42,7 @@ let obj = function _fetchProjectSettings() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -137,7 +137,7 @@ let obj = function _fetchProjectSettings() {
               obj.dispatch(obj11);
             }
             c8 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp46) {
           c8 = 3;
@@ -168,7 +168,7 @@ obj = function _fetchWithRetry() {
       closure_1.retries = 0;
       const backoff = closure_1.backoff;
       backoff.succeed();
-      await "IconComponent";
+      await "JSON";
       closure_1.inFlight = false;
       if (closure_1.retries >= 5) {
         const obj6 = { type: "CONJURE_SETTINGS_LOAD_STATE_SET", projectId, state: "failed" };
@@ -239,7 +239,7 @@ obj = function _submitProjectSettings() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c4;
@@ -393,7 +393,7 @@ export function requestProjectRebuild(arg0) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -431,7 +431,7 @@ export function requestProjectRebuild(arg0) {
               c3 = 0;
             }
             c0 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp8) {
           closure_2 = tmp8;

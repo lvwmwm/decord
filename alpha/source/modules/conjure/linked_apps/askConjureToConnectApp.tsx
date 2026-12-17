@@ -1,13 +1,13 @@
-// Module ID: 19319
-// Function ID: 19320
+// Module ID: 19354
+// Function ID: 19355
 // Name: askConjureToConnectApp
-// Dependencies: [19320, 1114, 4451, 2]
+// Dependencies: [19355, 1114, 4454, 2]
 // Exports: default
 
-// Module 19319 (askConjureToConnectApp)
+// Module 19354 (askConjureToConnectApp)
 import intl2 from "intl" /* 1114 */;
-import _modDef4451 from "module_4451" /* 4451 */;
-import conjureComposerPrefill2 from "conjureComposerPrefill" /* 19320 */;
+import _modDef4454 from "module_4454" /* 4454 */;
+import conjureComposerPrefill2 from "conjureComposerPrefill" /* 19355 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/linked_apps/askConjureToConnectApp.tsx");
@@ -16,5 +16,5 @@ export default function askConjureToConnectApp(projectId) {
   const requestConjureComposerPrefill = conjureComposerPrefill2.requestConjureComposerPrefill;
   conjureComposerPrefill2;
   const intl = intl2.intl;
-  const conjureComposerPrefill = requestConjureComposerPrefill(projectId, intl.string(_modDef4451.Lzc5tO));
+  const conjureComposerPrefill = requestConjureComposerPrefill(projectId, intl.string(_modDef4454.Lzc5tO));
 };

@@ -1,105 +1,25 @@
 // Module ID: 7195
 // Function ID: 7196
-// Dependencies: [32, 7138, 7165, 7182, 7156]
-// Exports: usePanGesture
+// Dependencies: [7196, 7203, 7204, 7205, 7206, 7207, 7208, 7209, 7210]
 
 // Module 7195
-import reanimatedWrapper from "reanimatedWrapper" /* 7138 */;
-import ComposedGestureName from "ComposedGestureName" /* 7156 */;
-import _mod7165 from "module_7165" /* 7165 */;
-import _mod7182 from "module_7182" /* 7182 */;
-import _slicedToArray from "_slicedToArray" /* 32 */;
+import _mod7196 from "module_7196" /* 7196 */;
+import _mod7203 from "module_7203" /* 7203 */;
+import _mod7204 from "module_7204" /* 7204 */;
+import _mod7205 from "module_7205" /* 7205 */;
+import _mod7206 from "module_7206" /* 7206 */;
+import _mod7207 from "module_7207" /* 7207 */;
+import _mod7208 from "module_7208" /* 7208 */;
+import _mod7209 from "module_7209" /* 7209 */;
+import _mod7210 from "module_7210" /* 7210 */;
 
-let tmp3;
-let tmp4;
-function transformOffsetProp(iter, activeOffsetX) {
-  let tmp10;
-  let tmp9;
-  if (undefined !== iter[activeOffsetX]) {
-    const _Array = Array;
-    if (Array.isArray(iter[activeOffsetX])) {
-      const _HermesInternal4 = HermesInternal;
-      iter["" + activeOffsetX + "Start"] = iter[activeOffsetX][0];
-      const _HermesInternal5 = HermesInternal;
-      iter["" + activeOffsetX + "End"] = iter[activeOffsetX][1];
-    } else {
-      const Reanimated = reanimatedWrapper.Reanimated;
-      let isSharedValueResult;
-      const tmp3 = require;
-      if (Reanimated != null) {
-        isSharedValueResult = Reanimated.isSharedValue(iter);
-      }
-      if (isSharedValueResult) {
-        const tmp3Result = tmp3(7165);
-        const _HermesInternal2 = HermesInternal;
-        [tmp9, tmp10] = tmp3Result.splitSingleOffset(iter[activeOffsetX].value);
-        iter["" + activeOffsetX + "Start"] = tmp9;
-        const _HermesInternal3 = HermesInternal;
-        iter["" + activeOffsetX + "End"] = tmp10;
-        _slicedToArray(tmp3Result.splitSingleOffset(iter[activeOffsetX].value), 2);
-      } else {
-        let str = "End";
-        if (iter[activeOffsetX] < 0) {
-          str = "Start";
-        }
-        const _HermesInternal = HermesInternal;
-        iter["" + activeOffsetX + str] = iter[activeOffsetX];
-      }
-    }
-    delete tmp[tmp2];
-  }
-}
-function transformPanProps(iter) {
-  transformOffsetProp(iter, "activeOffsetY");
-  transformOffsetProp(iter, "failOffsetX");
-  transformOffsetProp(iter, "failOffsetY");
-  transformOffsetProp(iter, "activeOffsetX");
-  const obj = _mod7165;
-  iter.changeEventCalculator = obj.getChangeEventCalculator(diffCalculator);
-  iter.fillInDefaultValues = fillInDefaultValues;
-  return iter;
-}
-const items = [["minDistance", "minDist"], ["averageTouches", "avgTouches"]];
-const map = new Map(items);
-const items1 = [{ code: "(function diffCalculator_Pnpm_usePanGestureTs1(current,previous){return{changeX:previous?current.translationX-previous.translationX:current.translationX,changeY:previous?current.translationY-previous.translationY:current.translationY};})" }];
-[tmp3] = items1;
-function diffCalculator(translationX, translationX2) {
-  let diff;
-  let diff1;
-  translationX = translationX.translationX;
-  if (translationX2) {
-    diff = translationX - translationX2.translationX;
-  } else {
-    diff = translationX;
-  }
-  const translationY = translationX.translationY;
-  const obj = { changeX: diff, changeY: diff1 };
-  if (translationX2) {
-    diff1 = translationY - translationX2.translationY;
-  } else {
-    diff1 = translationY;
-  }
-  return obj;
-}
-diffCalculator.__workletHash = 15159965948275;
-diffCalculator.__initData = tmp3;
-const items2 = [{ code: "(function fillInDefaultValues_Pnpm_usePanGestureTs2(event){event.changeX=0;event.changeY=0;})" }];
-[tmp4] = items2;
-function fillInDefaultValues(arg0) {
-  arg0.changeX = 0;
-  arg0.changeY = 0;
-}
-fillInDefaultValues.__workletHash = 1036941275160;
-fillInDefaultValues.__initData = tmp4;
-let closure_8 = {};
 
-export function usePanGesture(gestureHandlerProps) {
-  let tmp = gestureHandlerProps;
-  if (gestureHandlerProps === undefined) {
-    tmp = closure_8;
-  }
-  const obj = _mod7165;
-  const clonedAndRemappedConfig = obj.useClonedAndRemappedConfig(tmp, map, transformPanProps);
-  const obj2 = _mod7182;
-  return obj2.useGesture(ComposedGestureName.SingleGestureName.Pan, clonedAndRemappedConfig);
-}
+export const useTapGesture = _mod7196.useTapGesture;
+export const useFlingGesture = _mod7203.useFlingGesture;
+export const useLongPressGesture = _mod7204.useLongPressGesture;
+export const usePinchGesture = _mod7205.usePinchGesture;
+export const useRotationGesture = _mod7206.useRotationGesture;
+export const useHoverGesture = _mod7207.useHoverGesture;
+export const useManualGesture = _mod7208.useManualGesture;
+export const useNativeGesture = _mod7209.useNativeGesture;
+export const usePanGesture = _mod7210.usePanGesture;

@@ -1,9 +1,9 @@
-// Module ID: 18008
-// Function ID: 18009
+// Module ID: 18044
+// Function ID: 18045
 // Name: BillingFlows
 // Dependencies: [17, 21, 2]
 
-// Module 18008 (BillingFlows)
+// Module 18044 (BillingFlows)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

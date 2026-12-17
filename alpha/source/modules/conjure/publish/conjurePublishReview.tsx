@@ -1,31 +1,31 @@
-// Module ID: 19344
-// Function ID: 19345
+// Module ID: 12569
+// Function ID: 12570
 // Name: conjurePublishReview
-// Dependencies: [5490, 4451, 1114, 10931, 2]
+// Dependencies: [5496, 4454, 1114, 10941, 2]
 // Exports: conjureAddedSurfaces, conjureIncludesBesideViews, conjurePlacesViewsAsFirstPublish, conjurePublishIncludes, conjurePublishReviewReason, conjureReviewComponents
 
-// Module 19344 (conjurePublishReview)
-import _modDef4451 from "module_4451" /* 4451 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5490 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 10931 */;
+// Module 12569 (conjurePublishReview)
+import _modDef4454 from "module_4454" /* 4454 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5496 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 10941 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require;
 
-let items = [ConjureProjectTypes.ConjureSupportedSurface.BOT, _modDef4451.UnoAgo];
+let items = [ConjureProjectTypes.ConjureSupportedSurface.BOT, _modDef4454.UnoAgo];
 let items1 = [items, , , , , ];
-let items2 = [ConjureProjectTypes.ConjureSupportedSurface.ACTIVITY, _modDef4451["I88/iG"]];
+let items2 = [ConjureProjectTypes.ConjureSupportedSurface.ACTIVITY, _modDef4454["I88/iG"]];
 items1[1] = items2;
-let items3 = [ConjureProjectTypes.ConjureSupportedSurface.VOICE_CHANNEL, _modDef4451.skjf5I];
+let items3 = [ConjureProjectTypes.ConjureSupportedSurface.VOICE_CHANNEL, _modDef4454.skjf5I];
 items1[2] = items3;
-let items4 = [ConjureProjectTypes.ConjureSupportedSurface.PROFILE_WIDGET, _modDef4451.gXY1x1];
+let items4 = [ConjureProjectTypes.ConjureSupportedSurface.PROFILE_WIDGET, _modDef4454.gXY1x1];
 items1[3] = items4;
-const items5 = [ConjureProjectTypes.ConjureSupportedSurface.AUTOMOD, _modDef4451.Q9ruoM];
+const items5 = [ConjureProjectTypes.ConjureSupportedSurface.AUTOMOD, _modDef4454.Q9ruoM];
 items1[4] = items5;
-const items6 = [ConjureProjectTypes.ConjureSupportedSurface.OVERLAY, _modDef4451.KR5R34];
+const items6 = [ConjureProjectTypes.ConjureSupportedSurface.OVERLAY, _modDef4454.KR5R34];
 items1[5] = items6;
-let obj = { screen_capture: _modDef4451["8/7kE7"], connect_user_to_voice: _modDef4451.uvDWXa };
+let obj = { screen_capture: _modDef4454["8/7kE7"], connect_user_to_voice: _modDef4454.uvDWXa };
 const items7 = [
   ConjureProjectTypes.ConjureSupportedSurface.APP_CHANNEL,
   ...items1.map((item) => {
@@ -40,18 +40,18 @@ new Set(items8);
 const result = size.fileFinishedImporting("modules/conjure/publish/conjurePublishReview.tsx");
 
 export const CONJURE_REVIEW_COMPONENTS = items1;
-export function conjureReviewComponents(arr) {
-  _require = arr;
+export function conjureReviewComponents(supported_surfaces) {
+  _require = supported_surfaces;
   const found = items1.filter((item) => {
     let tmp;
     [tmp] = item;
     return found1.includes(tmp);
   });
   let found1 = found;
-  arr = items1;
+  const arr = items1;
   if (0 === found.length) {
     found1 = found;
-    if (arr.includes(require("ConjureProjectTypes").ConjureSupportedSurface.APPLICATION_COMMANDS)) {
+    if (supported_surfaces.includes(require("ConjureProjectTypes").ConjureSupportedSurface.APPLICATION_COMMANDS)) {
       found1 = arr.filter((item) => {
         let tmp;
         [tmp] = item;
@@ -70,14 +70,14 @@ export function conjureReviewComponents(arr) {
   });
 }
 export const CONJURE_REVIEW_PERMISSION_LABELS = obj;
-export function conjureAddedSurfaces(supported_surfaces) {
-  supported_surfaces = supported_surfaces.supported_surfaces;
+export function conjureAddedSurfaces(project) {
+  let supported_surfaces = project.supported_surfaces;
   const _Set = Set;
   if (supported_surfaces == null) {
     supported_surfaces = [];
   }
   const _Set1 = new _Set(supported_surfaces);
-  let prop = supported_surfaces.preview_supported_surfaces;
+  let prop = project.preview_supported_surfaces;
   if (prop == null) {
     prop = [];
   }
@@ -93,7 +93,7 @@ export function conjurePublishReviewReason(project, publishStatus, stateFromStor
     tmp = null;
     if (true !== publishStatus.safetyHold) {
       let str2 = "first_publish";
-      const obj = _Set1(10931);
+      const obj = _Set1(10941);
       if (obj.isConjureLive(publishStatus.publishState)) {
         let supported_surfaces = project.supported_surfaces;
         const _Set = Set;
@@ -128,20 +128,20 @@ export function conjurePublishReviewReason(project, publishStatus, stateFromStor
   }
   return tmp;
 }
-export function conjurePlacesViewsAsFirstPublish(arg0, publishState, arg2) {
-  let isConjureLiveResult = "guild" === arg0 && null != publishState;
+export function conjurePlacesViewsAsFirstPublish(install_scope, status, conjureBotInGuild) {
+  let isConjureLiveResult = "guild" === install_scope && null != status;
   if (isConjureLiveResult) {
     const obj = ConjurePublishTypes;
-    isConjureLiveResult = obj.isConjureLive(publishState.publishState);
+    isConjureLiveResult = obj.isConjureLive(status.publishState);
   }
   if (isConjureLiveResult) {
-    isConjureLiveResult = false === arg2;
+    isConjureLiveResult = false === conjureBotInGuild;
   }
   if (isConjureLiveResult) {
-    isConjureLiveResult = null != publishState.views;
+    isConjureLiveResult = null != status.views;
   }
   if (isConjureLiveResult) {
-    isConjureLiveResult = !publishState.views.placed;
+    isConjureLiveResult = !status.views.placed;
   }
   return isConjureLiveResult;
 }

@@ -1,23 +1,23 @@
-// Module ID: 16553
-// Function ID: 16554
+// Module ID: 16592
+// Function ID: 16593
 // Name: subscriptionHelpers
-// Dependencies: [5161, 15284, 9781, 1071, 2151, 5501, 12412, 7854, 16499, 16500, 10045, 16501, 9828, 2]
+// Dependencies: [5166, 15321, 9791, 1071, 2152, 5507, 12423, 7869, 16538, 16539, 10055, 16540, 9838, 2]
 // Exports: getInitialSubscriptionPayload
 
-// Module 16553 (subscriptionHelpers)
+// Module 16592 (subscriptionHelpers)
 import Constants from "Constants" /* 1071 */;
-import Constants2 from "Constants" /* 2151 */;
-import FramesConstants from "FramesConstants" /* 5501 */;
-import getSocketFrameDefault from "getSocketFrame" /* 7854 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9828 */;
-import useIsScreenLandscape from "useIsScreenLandscape" /* 10045 */;
-import Constants3 from "Constants" /* 12412 */;
-import useThermalState from "useThermalState" /* 16499 */;
-import ThermalStates from "ThermalStates" /* 16500 */;
-import activityInstanceConnectedParticipants from "activityInstanceConnectedParticipants" /* 16501 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5161 */;
-import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 15284 */;
-import QuestStore from "QuestStore" /* 9781 */;
+import Constants2 from "Constants" /* 2152 */;
+import FramesConstants from "FramesConstants" /* 5507 */;
+import getSocketFrameDefault from "getSocketFrame" /* 7869 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9838 */;
+import useIsScreenLandscape from "useIsScreenLandscape" /* 10055 */;
+import Constants3 from "Constants" /* 12423 */;
+import useThermalState from "useThermalState" /* 16538 */;
+import ThermalStates from "ThermalStates" /* 16539 */;
+import activityInstanceConnectedParticipants from "activityInstanceConnectedParticipants" /* 16540 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5166 */;
+import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 15321 */;
+import QuestStore from "QuestStore" /* 9791 */;
 import size from "module_2" /* 2 */;
 
 const RPCEvents = Constants.RPCEvents;

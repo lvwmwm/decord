@@ -1,17 +1,17 @@
-// Module ID: 17966
-// Function ID: 17967
+// Module ID: 18002
+// Function ID: 18003
 // Name: MFAModal
-// Dependencies: [5, 19, 17, 21, 7402, 5878, 1114, 17967, 7991, 7992, 6955, 17968, 17969, 17974, 17977, 17978, 17979, 7439, 5739, 2]
+// Dependencies: [5, 19, 17, 21, 7417, 5894, 1114, 18003, 8007, 8008, 6970, 18004, 18005, 18010, 18013, 18014, 18015, 7454, 5754, 2]
 // Exports: openMFAModal
 
-// Module 17966 (MFAModal)
+// Module 18002 (MFAModal)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5739 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
-import NavigatorHeader from "NavigatorHeader" /* 6955 */;
-import MFAUtils from "MFAUtils" /* 7402 */;
-import MfaStepsTypes from "MfaStepsTypes" /* 17967 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5754 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5894 */;
+import NavigatorHeader from "NavigatorHeader" /* 6970 */;
+import MFAUtils from "MFAUtils" /* 7417 */;
+import MfaStepsTypes from "MfaStepsTypes" /* 18003 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -59,10 +59,10 @@ class MFAModal {
         yield data(obj5);
         const obj = finish(cancel[5]);
         obj.popWithKey(callback1);
-        yield "IconComponent";
+        yield "JSON";
         data = tmp;
         ({ mfaType: c0, data: c1 } = closure_0);
-        return "format";
+        return "formatToPlainString";
       })();
       iter.next();
       return iter;

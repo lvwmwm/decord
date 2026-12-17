@@ -1,16 +1,16 @@
-// Module ID: 7827
-// Function ID: 7828
+// Module ID: 7842
+// Function ID: 7843
 // Name: SKUPricesStore
-// Dependencies: [2197, 504, 1258, 572, 2]
+// Dependencies: [2198, 504, 1258, 572, 2]
 
-// Module 7827 (SKUPricesStore)
+// Module 7842 (SKUPricesStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import LocaleStore from "LocaleStore" /* 2197 */;
+import LocaleStore from "LocaleStore" /* 2198 */;
 import size from "module_2" /* 2 */;
 
-const f94547 = (skuId) => {
+const f94749 = (skuId) => {
   let combined;
   obj = { type: "sku", skuId };
   if ("application" === obj.type) {
@@ -42,7 +42,7 @@ function setPriceIdState(priceId, arg1) {
     const merged1 = Object.assign(obj4);
     const _Object = Object;
     const skuIds = priceId.skuIds;
-    const merged2 = Object.assign(Object.fromEntries(skuIds.map(f94547)));
+    const merged2 = Object.assign(Object.fromEntries(skuIds.map(f94749)));
   }
 }
 function resetStoreState() {
@@ -158,7 +158,7 @@ let obj = {
       const merged1 = Object.assign(obj4);
       const _Object = Object;
       const skuIds = priceId.skuIds;
-      const merged2 = Object.assign(Object.fromEntries(skuIds.map(f94547)));
+      const merged2 = Object.assign(Object.fromEntries(skuIds.map(f94749)));
     }
   },
   SKUS_PRICING_FETCH_SUCCESS: function handleFetchSuccess(arg0) {
@@ -220,7 +220,7 @@ let obj = {
       const merged1 = Object.assign(obj4);
       const _Object = Object;
       const skuIds = priceId.skuIds;
-      const merged2 = Object.assign(Object.fromEntries(skuIds.map(f94547)));
+      const merged2 = Object.assign(Object.fromEntries(skuIds.map(f94749)));
     }
   },
   STOREFRONT_PROMOTION_ID_OVERRIDE_SET: resetStoreState

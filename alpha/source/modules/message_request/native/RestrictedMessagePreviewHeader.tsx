@@ -1,21 +1,21 @@
-// Module ID: 20031
-// Function ID: 20032
+// Module ID: 20062
+// Function ID: 20063
 // Name: RestrictedMessagePreviewHeader
-// Dependencies: [19, 17, 13554, 21, 5310, 575, 7737, 5365, 5882, 7771, 6021, 5740, 13722, 2126, 8981, 9090, 5878, 6936, 1114, 1189, 5831, 20011, 6778, 20032, 2]
+// Dependencies: [19, 17, 13620, 21, 5315, 575, 7752, 5370, 5898, 7786, 6036, 5755, 13788, 2127, 8991, 9100, 5894, 6951, 1114, 1189, 5846, 20042, 6793, 20063, 2]
 // Exports: default
 
-// Module 20031 (RestrictedMessagePreviewHeader)
+// Module 20062 (RestrictedMessagePreviewHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import asyncRequire from "asyncRequire" /* 2126 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5882 */;
-import ToastUtils from "ToastUtils" /* 6021 */;
-import ClipboardUtils from "ClipboardUtils" /* 7771 */;
-import MessageRequestConstants from "MessageRequestConstants" /* 13554 */;
+import asyncRequire from "asyncRequire" /* 2127 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5898 */;
+import ToastUtils from "ToastUtils" /* 6036 */;
+import ClipboardUtils from "ClipboardUtils" /* 7786 */;
+import MessageRequestConstants from "MessageRequestConstants" /* 13620 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5310 */;
+import createStyles_mod from "createStyles" /* 5315 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -80,7 +80,7 @@ export default function RestrictedMessagePreviewHeader(channel) {
         obj4.popWithKey(closure_1_5);
       }
     };
-    obj.openLazy(asyncRequire(13722, dependencyMap.paths), "MutualGuildsActionSheet", obj2);
+    obj.openLazy(asyncRequire(13788, dependencyMap.paths), "MutualGuildsActionSheet", obj2);
   }, items2);
   let obj4 = { accessibilityRole: "button", accessibilityLabel: intl.string(channel(analyticsLocations[18]).t.iXAna6), onPress: callback, children: closure_6(Avatar, obj5) };
   const PressableOpacity = channel(analyticsLocations[17]).PressableOpacity;

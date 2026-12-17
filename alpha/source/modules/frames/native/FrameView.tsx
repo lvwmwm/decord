@@ -1,21 +1,21 @@
-// Module ID: 20183
-// Function ID: 20184
+// Module ID: 20212
+// Function ID: 20213
 // Name: FrameView
-// Dependencies: [32, 19, 5489, 5501, 21, 7738, 504, 7900, 20184, 7909, 572, 7921, 20185, 14428, 20186, 5739, 1114, 5507, 20187, 14445, 16585, 14473, 2]
+// Dependencies: [32, 19, 5495, 5507, 21, 7753, 504, 7915, 20213, 7924, 572, 7937, 20214, 14463, 20215, 5754, 1114, 5513, 20216, 14480, 12564, 5508, 14508, 2]
 // Exports: default
 
-// Module 20183 (FrameView)
+// Module 20212 (FrameView)
 import Fragment from "Fragment" /* 21 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl3 from "intl" /* 1114 */;
-import FramesConstants from "FramesConstants" /* 5501 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5739 */;
-import leaveFrame from "leaveFrame" /* 7921 */;
-import FramePoolManagerDefault from "FramePoolManager" /* 16585 */;
-import frames_getDefaultOrientationLockState from "frames/getDefaultOrientationLockState" /* 20185 */;
+import FramesConstants from "FramesConstants" /* 5507 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5754 */;
+import leaveFrame from "leaveFrame" /* 7937 */;
+import FramePoolManagerDefault from "FramePoolManager" /* 12564 */;
+import frames_getDefaultOrientationLockState from "frames/getDefaultOrientationLockState" /* 20214 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5489 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5495 */;
 import size from "module_2" /* 2 */;
 
 let _slicedToArray = _slicedToArray_mod;
@@ -24,6 +24,7 @@ const jsx = Fragment.jsx;
 let result = size.fileFinishedImporting("modules/frames/native/FrameView.tsx");
 
 export default function FrameView(frame) {
+  let allowPopupsResult;
   let c3;
   let fn;
   let isLandscape;
@@ -32,7 +33,6 @@ export default function FrameView(frame) {
   let tmp17;
   let tmp8;
   let tmp9;
-  let tmpResult8;
   frame = frame.frame;
   const iframeId = frame.iframeId;
   const presentation = frame.presentation;
@@ -125,7 +125,7 @@ export default function FrameView(frame) {
     },
     onLoadError: callback,
     onLoadEnd: fn,
-    allowPopups: tmpResult8.allowPopups(data),
+    allowPopups: allowPopupsResult,
     referrerPolicy: "origin",
     isPipOrGridMode: layoutMode === FrameLayoutModes.PIP,
     safeAreasConfig: portraitSafeAreasConfig,
@@ -141,7 +141,11 @@ export default function FrameView(frame) {
       return obj.setWebViewLoaded(frame.id, iframeId);
     };
   }
-  tmpResult8 = tmp(tmp2[21]);
+  allowPopupsResult = frame.surface.type !== tmp(tmp2[21]).EmbeddedSurfaceType.DEMO;
+  if (allowPopupsResult) {
+    const tmpResult8 = tmp(tmp2[22]);
+    allowPopupsResult = tmpResult8.allowPopups(data);
+  }
   if (isLandscape) {
     portraitSafeAreasConfig = landscapeSafeAreasConfig;
   }

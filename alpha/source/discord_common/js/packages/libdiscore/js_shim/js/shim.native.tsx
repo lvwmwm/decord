@@ -2,7 +2,7 @@
 // Function ID: 1369
 // Name: shim
 // Dependencies: [1369, 2, 1372]
-// Exports: consumeLogs, getExperimentCacher, getHttpClientAPI, isBlockedDomain, isUnsupportedBrowser, startFetchingBlockedDomains
+// Exports: consumeLogs, getApexLaunchLatch, getExperimentCacher, getHttpClientAPI, isBlockedDomain, isUnsupportedBrowser, startFetchingBlockedDomains
 
 // Module 1368 (shim)
 import ExperimentCacher from "ExperimentCacher" /* 1369 */;
@@ -38,3 +38,6 @@ export const crash = ExperimentCacher.crash;
 export const generateLaunchSignature = ExperimentCacher.generateLaunchSignature;
 export const getFluxApi = ExperimentCacher.getFluxApi;
 export const isLibdiscoreInitialized = initLibdiscore.isLibdiscoreInitialized;
+export function getApexLaunchLatch() {
+  return ExperimentCacher.ApexLaunchLatch;
+}

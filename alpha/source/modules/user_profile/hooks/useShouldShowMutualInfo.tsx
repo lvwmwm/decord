@@ -1,13 +1,13 @@
-// Module ID: 11975
-// Function ID: 11976
+// Module ID: 11985
+// Function ID: 11986
 // Name: useShouldShowMutualInfo
-// Dependencies: [1390, 504, 11974, 2]
+// Dependencies: [1391, 504, 11984, 2]
 // Exports: default, getShouldShowMutualInfo
 
-// Module 11975 (useShouldShowMutualInfo)
+// Module 11985 (useShouldShowMutualInfo)
 import get_initialized from "get initialized" /* 504 */;
-import useIsUserProfileObfuscatedDefault from "useIsUserProfileObfuscated" /* 11974 */;
-import UserStore from "UserStore" /* 1390 */;
+import useIsUserProfileObfuscatedDefault from "useIsUserProfileObfuscated" /* 11984 */;
+import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_profile/hooks/useShouldShowMutualInfo.tsx");

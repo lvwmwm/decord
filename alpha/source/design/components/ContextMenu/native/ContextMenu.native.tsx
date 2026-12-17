@@ -1,18 +1,18 @@
-// Module ID: 10131
-// Function ID: 10132
+// Module ID: 10141
+// Function ID: 10142
 // Name: ContextMenu
-// Dependencies: [19, 21, 1382, 1660, 5869, 10132, 5831, 1501, 10133, 5852, 5824, 10134, 5317, 1114, 10135, 1713, 7094, 5742, 5814, 2]
+// Dependencies: [19, 21, 1382, 1661, 5884, 10142, 5846, 1502, 10143, 5867, 5839, 10144, 5322, 1114, 10145, 1714, 7109, 5757, 5829, 2]
 // Exports: ContextMenu
 
-// Module 10131 (ContextMenu)
+// Module 10141 (ContextMenu)
 import intl2 from "intl" /* 1114 */;
-import _mod1713 from "module_1713" /* 1713 */;
-import HapticUtils from "HapticUtils" /* 5742 */;
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5814 */;
-import react_native from "react-native" /* 5824 */;
-import ContextMenuConstants from "ContextMenuConstants" /* 10132 */;
-import ContextMenuState from "ContextMenuState" /* 10133 */;
-import UID from "UID" /* 10134 */;
+import _mod1714 from "module_1714" /* 1714 */;
+import HapticUtils from "HapticUtils" /* 5757 */;
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5829 */;
+import react_native from "react-native" /* 5839 */;
+import ContextMenuConstants from "ContextMenuConstants" /* 10142 */;
+import ContextMenuState from "ContextMenuState" /* 10143 */;
+import UID from "UID" /* 10144 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
@@ -161,17 +161,17 @@ export function ContextMenu(triggerOnLongPress) {
         const result = 2 * ContextMenuConstants.CONTEXT_MENU_ITEM_PADDING;
         const sum = result + ContextMenuConstants.CONTEXT_MENU_ITEM_GAP;
         if (null != tmp) {
-          num = tmp11(10132).CONTEXT_MENU_ITEM_ICON_SIZE;
+          num = tmp11(10142).CONTEXT_MENU_ITEM_ICON_SIZE;
         } else {
           num = 0;
         }
         let num2 = 0;
         const sum1 = sum + num;
         if (null != tmp3) {
-          num2 = tmp11(10132).CONTEXT_MENU_ITEM_GAP + tmp11(10132).CONTEXT_MENU_ITEM_ICON_SIZE;
+          num2 = tmp11(10142).CONTEXT_MENU_ITEM_GAP + tmp11(10142).CONTEXT_MENU_ITEM_ICON_SIZE;
         }
         const sum2 = sum1 + num2;
-        const match = str.match(tmp11(10132).CONTEXT_MENU_ITEM_SUB_LABEL_FULL_WIDTH_CHARACTERS);
+        const match = str.match(tmp11(10142).CONTEXT_MENU_ITEM_SUB_LABEL_FULL_WIDTH_CHARACTERS);
         let num3;
         if (match != null) {
           num3 = match.length;
@@ -249,7 +249,7 @@ export function ContextMenu(triggerOnLongPress) {
     obj3.showContextMenu(size);
     const obj4 = PlatformUtils;
     if (obj4.isAndroid()) {
-      const AccessibilityAnnouncer = tmp3(5317).AccessibilityAnnouncer;
+      const AccessibilityAnnouncer = tmp3(5322).AccessibilityAnnouncer;
       const announce = AccessibilityAnnouncer.announce;
       const intl = tmp3(1114).intl;
       announce(intl.string(intl2.t.ZqK0uI));
@@ -590,7 +590,7 @@ export function ContextMenu(triggerOnLongPress) {
     let tmp5;
     let tmp6;
     items = [closure_11, activeIndex2, , ];
-    items[2] = _mod1713.scheduleOnRN;
+    items[2] = _mod1714.scheduleOnRN;
     items[3] = callback;
     let c0;
     let c1;
@@ -605,7 +605,7 @@ export function ContextMenu(triggerOnLongPress) {
     onPanGestureEnd.__initData = tmp3;
     const tmp7 = flag;
     if (tmp7) {
-      const Gesture2 = tmp(7094).Gesture;
+      const Gesture2 = tmp(7109).Gesture;
       const PanResult = Gesture2.Pan();
       const items2 = [closure_12, , ];
       const onUpdate2 = PanResult.enabled(flag5).onUpdate;
@@ -627,14 +627,14 @@ export function ContextMenu(triggerOnLongPress) {
       ContextMenuNativeTsx6.__initData = tmp37;
       const onUpdate2Result = onUpdate2(ContextMenuNativeTsx6);
       const onEndResult = onUpdate2Result.onEnd(onPanGestureEnd);
-      const Gesture3 = tmp(7094).Gesture;
+      const Gesture3 = tmp(7109).Gesture;
       const LongPressResult = Gesture3.LongPress();
       const enabledResult1 = LongPressResult.enabled(tmp32);
       const minDurationResult = enabledResult1.minDuration(ContextMenuConstants.CONTEXT_MENU_LONG_PRESS_DURATION_MS);
       const result = minDurationResult.shouldCancelWhenOutside(false);
       const items4 = [closure_13, , , , ];
       const onStart = result.onStart;
-      items4[1] = _mod1713.scheduleOnRN;
+      items4[1] = _mod1714.scheduleOnRN;
       items4[2] = HapticUtils.triggerHapticFeedback;
       items4[3] = ContextMenuConstants.CONTEXT_MENU_OPEN_HAPTIC;
       items4[4] = callback3;
@@ -654,11 +654,11 @@ export function ContextMenu(triggerOnLongPress) {
       ContextMenuNativeTsx7.__workletHash = 8112947832354;
       ContextMenuNativeTsx7.__initData = tmp45;
       const onStartResult = onStart(ContextMenuNativeTsx7);
-      const Gesture4 = tmp(7094).Gesture;
+      const Gesture4 = tmp(7109).Gesture;
       return Gesture4.Simultaneous(onStartResult, onEndResult);
     } else {
       let onStartResult1;
-      const Gesture = tmp(7094).Gesture;
+      const Gesture = tmp(7109).Gesture;
       if (flag2) {
         const items6 = [closure_14, callback3];
         c0 = undefined;
@@ -685,7 +685,7 @@ export function ContextMenu(triggerOnLongPress) {
         const items8 = [closure_15, , , , ];
         const onBegin = PanResult1.enabled(flag5).onBegin;
         PanResult1.enabled(flag5);
-        items8[1] = _mod1713.scheduleOnRN;
+        items8[1] = _mod1714.scheduleOnRN;
         items8[2] = HapticUtils.triggerHapticFeedback;
         items8[3] = ContextMenuConstants.CONTEXT_MENU_OPEN_HAPTIC;
         class ContextMenuNativeTsx8 {
@@ -774,7 +774,7 @@ export function ContextMenu(triggerOnLongPress) {
       isAndroidResult = tmpResult.getIsScreenReaderEnabled();
     }
     if (isAndroidResult) {
-      const tmpResult2 = _mod1713;
+      const tmpResult2 = _mod1714;
       tmpResult2.scheduleOnUI(callback3);
     }
   }, items15);

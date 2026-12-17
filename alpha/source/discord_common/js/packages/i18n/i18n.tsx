@@ -1,14 +1,13 @@
-// Module ID: 2035
-// Function ID: 2036
+// Module ID: 2036
+// Function ID: 2037
 // Name: i18n
-// Dependencies: [2036, 2045, 2046, 2047, 2048, 2049, 2050, 2051, 2052, 2053, 2054, 2055, 2056, 2057, 2058, 2059, 2060, 2061, 2062, 2063, 2064, 2065, 2066, 2067, 2068, 2069, 2070, 2071, 2072, 568, 2073, 1353, 2]
+// Dependencies: [2037, 2046, 2047, 2048, 2049, 2050, 2051, 2052, 2053, 2054, 2055, 2056, 2057, 2058, 2059, 2060, 2061, 2062, 2063, 2064, 2065, 2066, 2067, 2068, 2069, 2070, 2071, 2072, 2073, 568, 2074, 1353, 2]
 
-// Module 2035 (i18n)
+// Module 2036 (i18n)
 import _mod568 from "module_568" /* 568 */;
 import react_native from "react-native" /* 1353 */;
-import _modDef2036 from "module_2036" /* 2036 */;
-import parse from "parse" /* 2073 */;
-import module_2045 from "module_2045" /* 2045 */;
+import _modDef2037 from "module_2037" /* 2037 */;
+import parse from "parse" /* 2074 */;
 import module_2046 from "module_2046" /* 2046 */;
 import module_2047 from "module_2047" /* 2047 */;
 import module_2048 from "module_2048" /* 2048 */;
@@ -36,11 +35,12 @@ import module_2069 from "module_2069" /* 2069 */;
 import module_2070 from "module_2070" /* 2070 */;
 import module_2071 from "module_2071" /* 2071 */;
 import module_2072 from "module_2072" /* 2072 */;
+import module_2073 from "module_2073" /* 2073 */;
 import size from "module_2" /* 2 */;
 
 let _instance_members_initializer_I18N_;
 
-global.IntlMessageFormat = _modDef2036;
+global.IntlMessageFormat = _modDef2037;
 delete global["IntlMessageFormat"];
 const React2 = "en-US";
 class Provider {
@@ -167,15 +167,15 @@ class I18N extends EventEmitter {
     let getLanguages;
     let initialLocale;
     let tmp8;
-    const f85896 = (resolveLanguageLoaded) => {
+    const f86079 = (resolveLanguageLoaded) => {
       obj.resolveLanguageLoaded = resolveLanguageLoaded;
     };
     ({ initialLocale, getLanguages } = getMessages);
     getMessages = getMessages.getMessages;
     const obj = new I18N(tmp4, tmp3, new.target, this, tmp2, tmp, getLanguages);
     _instance_members_initializer_I18N_();
-    obj.initialLanguageLoad = new Promise(f85896);
-    new Promise(f85896);
+    obj.initialLanguageLoad = new Promise(f86079);
+    new Promise(f86079);
     obj._languages = getLanguages();
     if (null != window.Proxy) {
       const self2 = this;
