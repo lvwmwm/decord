@@ -69,7 +69,7 @@ let obj = function _acceptRemix() {
               let c9;
               c6 = 1;
               c7 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "formatToPlainString", done: null };
             }
           } else if (1 === tmp4) {
             if (arg0 === 1) {

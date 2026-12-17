@@ -357,7 +357,7 @@ export function useSortable(id, accessibilityLabel) {
       }
       return obj;
     }
-    obj = { accessibilityHint: "t", accessibilityActions: "code", onAccessibilityAction: "stringify" };
+    obj = { accessibilityHint: "t", accessibilityActions: "code", onAccessibilityAction: "applicationId" };
   }, items11);
   const accessibilityHint = memo1.accessibilityHint;
   const accessibilityActions = memo1.accessibilityActions;

@@ -433,7 +433,7 @@ obj = function _setupTTITest() {
               error2 = undefined;
               c6 = 1;
               c7 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "formatToPlainString", done: null };
             }
             break;
           }

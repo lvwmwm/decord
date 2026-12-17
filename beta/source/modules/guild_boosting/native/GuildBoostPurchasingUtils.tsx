@@ -89,7 +89,7 @@ let obj = function _launchGuildBoostFlowOrAlert() {
               allowYearlyBundles = undefined;
               onPaymentDismiss = 1;
               c6 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "formatToPlainString", done: null };
             }
           } else {
             if (1 === onPaymentDismiss) {

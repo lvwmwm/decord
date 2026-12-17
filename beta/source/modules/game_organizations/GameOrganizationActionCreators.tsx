@@ -249,7 +249,7 @@ obj = function _linkGameOrganization() {
               body = undefined;
               c5 = 1;
               c6 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "formatToPlainString", done: null };
             }
           } else if (1 === c5) {
             if (arg0 === 1) {
@@ -354,7 +354,7 @@ obj = function _unlinkGameOrganization() {
             ({ gameOrganizationId: c0, applicationId: c1 } = closure_0);
             c5 = 1;
             c6 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
         } else if (1 === c5) {
           if (arg0 === 1) {

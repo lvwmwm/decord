@@ -52,7 +52,7 @@ let obj = function _resolveGameForProfile() {
             canonicalGameId = undefined;
             c5 = 1;
             c6 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
         } else {
           let tmp11;

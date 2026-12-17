@@ -331,7 +331,7 @@ export function createConjureRemix(project, arg1, shareTicket) {
               value = undefined;
               c7 = 1;
               c8 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "formatToPlainString", done: null };
             }
           } else if (1 === c7) {
             if (arg0 === 1) {

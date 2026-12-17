@@ -156,7 +156,7 @@ let closure_4 = {
   enumerable: true,
   configurable: true
 };
-let closure_5 = { value: "formatToPlainString", enumerable: true };
+let closure_5 = { value: "formatToPlainString", enumerable: null };
 let items = [Object.prototype, Error.prototype];
 const weakSet = new WeakSet(items);
 function initializer(arg0, value) {

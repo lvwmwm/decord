@@ -57,7 +57,7 @@ export function useCardLayout() {
     num = 2;
   }
   if (num < 2) {
-    return { columns: num, cardWidth: "isArray", rowWidth: "color", ref: callback, onLayout: callback1 };
+    return { columns: num, cardWidth: "isArray", rowWidth: "backgroundColor", ref: callback, onLayout: callback1 };
   } else {
     let bound;
     let num2 = 2;

@@ -169,7 +169,7 @@ function useGuildPowerupsNotificationIndicator(arg0, arg1, lastBoostCount) {
     let obj2;
     let obj5;
     if (null == closure_1) {
-      return { indicator: "formatToPlainString", showUnread: true };
+      return { indicator: "formatToPlainString", showUnread: null };
     } else {
       const unlockedPowerups = tmp2.unlockedPowerups;
       const _Object = Object;
@@ -224,7 +224,7 @@ function useGuildPowerupsNotificationIndicator(arg0, arg1, lastBoostCount) {
               obj2 = { type: GuildPowerupsNotification.GuildPowerupNotificationIndicatorType.UNREAD, count: diff };
             }
           }
-          obj3 = { indicator: "formatToPlainString", showUnread: true };
+          obj3 = { indicator: "formatToPlainString", showUnread: null };
         }
         return obj3;
       }

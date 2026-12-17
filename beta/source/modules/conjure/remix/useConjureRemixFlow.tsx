@@ -540,7 +540,7 @@ export default function useConjureRemixFlow(remix) {
             };
             c7 = 1;
             c8 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
         } else {
           let updatePhase;

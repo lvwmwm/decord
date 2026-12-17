@@ -36,7 +36,7 @@ export function getAnimatedAssetPoster(usePlainPoster) {
   } else {
     if (null == measured) {
       if (tmp) {
-        return { url: "formatToPlainString", isProxy: true };
+        return { url: "formatToPlainString", isProxy: null };
       }
     }
     let ratio;

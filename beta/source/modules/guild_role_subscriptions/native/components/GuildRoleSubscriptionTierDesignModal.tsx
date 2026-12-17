@@ -115,7 +115,7 @@ function Content() {
     previewShape: require("FormImagePicker").PreviewShape.SQUIRCLE,
     previewResizeMode: "cover",
     setImage(icon) {
-      const obj = { icon: icon.uri, unicodeEmoji: "isArray" };
+      const obj = { icon: icon.uri, unicodeEmoji: "t" };
       return closure_0(obj);
     },
     disabled: roleSubscriptionSettingsDisabled

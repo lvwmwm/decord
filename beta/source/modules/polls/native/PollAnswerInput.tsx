@@ -244,8 +244,8 @@ export default function PollAnswerInput(answer) {
     accessibilityHint: formatToPlainStringResult,
     maxLength,
     returnKeyType: null,
-    required: "baseline",
-    autoCorrect: 14,
+    required: 8,
+    autoCorrect: 40,
     "aria-invalid": error
   };
   const FormInput = tmp9(tmp10[22]).FormInput;

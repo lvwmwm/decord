@@ -35,7 +35,7 @@ import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const CheckpointStore = CheckpointStore2;
-let c3, closure_2, closure_4, closure_5, dependencyMap;
+let c3, closure_2, dependencyMap;
 
 let CHECKPOINT_CONTROL_SIZE;
 let CHECKPOINT_LOGO_SIZE;
@@ -63,6 +63,7 @@ function CheckpointAvailableModal(source) {
   let _undefined;
   let c9;
   let characterStage;
+  let closure_4;
   let clydeLogoStaticImage;
   let first;
   let height;
@@ -152,7 +153,7 @@ function CheckpointAvailableModal(source) {
     items = [obj3];
     const tmp2 = new MessageRecord(obj2);
     const tmp3 = ForwardModalUtils;
-    let obj6 = {
+    const obj6 = {
       message: tmp2,
       source: "checkpoint",
       customSendHandler() {
@@ -161,6 +162,7 @@ function CheckpointAvailableModal(source) {
     };
     const openForwardModal = tmp3.openForwardModal;
     let closure_1 = _asyncToGenerator(async (arg0, arg1, arg2) => {
+      let closure_5;
       closure_0 = arg0;
       let withMessage = arg1;
       closure_2 = arg2;
@@ -168,95 +170,27 @@ function CheckpointAvailableModal(source) {
       let c8 = 0;
       let c6 = 0;
       const iter = (async (arg0, value, arg2) => {
-        let tmp43;
-        if (c8 === 2) {
-          c8 = 3;
-          throw new TypeError("Generator functions may not be called on executing generators");
-        } else if (tmp3 === 3) {
-          if (arg0 === 1) {
-            throw value;
-          } else if (arg0 === 2) {
-            return { value, done: true };
-          } else {
-            return { value: "JSON", done: "JSON" };
-          }
-        } else {
-          try {
-            c8 = 2;
-            if (0 === c7) {
-              if (arg0 === 1) {
-                c8 = 3;
-                throw value;
-              } else if (arg0 === 2) {
-                c8 = 3;
-                return { value, done: true };
-              } else {
-                closure_5 = tmp;
-                closure_4 = tmp43;
-                withMessage = undefined;
-                closure_2 = undefined;
-                withMessage = withMessage.withMessage;
-                c7 = 1;
-                c8 = 1;
-                return { value: "formatToPlainString", done: true };
-              }
-            } else if (1 === c7) {
-              if (arg0 === 1) {
-                c8 = 3;
-                throw value;
-              } else if (arg0 === 2) {
-                c8 = 3;
-                return { value, done: true };
-              } else {
-                closure_2(true);
-                c6 = 1;
-                c3 = withMessage;
-                const sendCheckpointCard = closure_0(closure_2[42]).sendCheckpointCard;
-                closure_0(closure_2[42]);
-                const tmp34 = closure_0;
-                if (withMessage == null) {
-                  c3 = "";
-                }
-                c7 = 3;
-                c8 = 1;
-                const obj6 = { value: sendCheckpointCard(tmp34, c3, closure_133_0), done: false };
-                return obj6;
-              }
-            } else if (2 === c7) {
-              c6 = 0;
-              closure_2(false);
-              const presentError = closure_0(closure_2[44]).presentError;
-              closure_0(closure_2[44]);
-              const intl = closure_0(closure_2[45]).intl;
-              presentError(intl.string(closure_0(closure_2[45]).t.fEptJP));
-              c8 = 3;
-              return { value: undefined, done: true };
-            } else if (arg0 === 1) {
-              c8 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c6 = 0;
-              c8 = 3;
-              return { value, done: true };
-            } else {
-              const obj = closure_0(closure_2[43]);
-              const result = obj.trackCheckpoint2026CardShared(closure_133_0);
-              c6 = 0;
-              const obj2 = closure_0(closure_2[41]);
-              obj2.closeForwardModal();
-              c8 = 3;
-              return { value: "JSON", done: "JSON" };
-            }
-          } catch (tmp42) {
-            tmp43 = c6;
-            if (0 === c6) {
-              c8 = 3;
-              throw tmp42;
-            } else {
-              c7 = 2;
-            }
-          }
+        withMessage = withMessage.withMessage;
+        await "formatToPlainString";
+        closure_2(true);
+        c3 = withMessage;
+        const sendCheckpointCard = closure_0(closure_2[42]).sendCheckpointCard;
+        closure_0(closure_2[42]);
+        const tmp34 = closure_0;
+        if (withMessage == null) {
+          c3 = "";
         }
+        await sendCheckpointCard(tmp34, c3, closure_133_0);
+        const obj = closure_0(closure_2[43]);
+        const result = obj.trackCheckpoint2026CardShared(closure_133_0);
+        const obj2 = closure_0(closure_2[41]);
+        obj2.closeForwardModal();
+        await "JSON";
+        closure_2(false);
+        const presentError = closure_0(closure_2[44]).presentError;
+        closure_0(closure_2[44]);
+        const intl = closure_0(closure_2[45]).intl;
+        presentError(intl.string(closure_0(closure_2[45]).t.fEptJP));
       })();
       iter.next();
       return iter;

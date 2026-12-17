@@ -365,7 +365,7 @@ export function useHeaderConfigProps(headerLargeTitle) {
   let tmp19 = null != headerBack;
   let headerLeftResult;
   if (headerLeft != null) {
-    let obj5 = { tintColor: text, canGoBack: tmp19, label: tmp21, href: "formatToPlainString" };
+    let obj5 = { tintColor: text, canGoBack: tmp19, label: tmp21, href: "t" };
     tmp21 = headerBackTitle;
     if (headerBackTitle == null) {
       let title1;

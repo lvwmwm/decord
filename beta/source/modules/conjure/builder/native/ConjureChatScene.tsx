@@ -47,7 +47,7 @@ const ConjureHistorySheetDefault = ConjureHistorySheet;
 const ConjureConnectToolSheetDefault = ConjureConnectToolSheet;
 const ConjureChatMoreSheetDefault = ConjureChatMoreSheet;
 const ConjureProjectStore = ConjureProjectStore2;
-let _require, c6, navigation;
+let _require, c6, c7, closure_3, closure_4, navigation;
 
 let closure_12;
 let closure_19;
@@ -143,7 +143,6 @@ export default function ConjureChatScene(guildId) {
   let Text3;
   let _undefined;
   let c20;
-  let closure_3;
   let entryPoint;
   let frameLaunchParams;
   let has_activity;
@@ -980,99 +979,147 @@ export default function ConjureChatScene(guildId) {
     let obj7;
     closure_0 = arg0;
     let closure_1 = value;
-    if (1 === c6) {
-      if (arg0 === 1) {
-        let c7 = 3;
-        throw value;
-      } else if (arg0 === 2) {
-        c7 = 3;
-        const obj5 = { value, done: true };
-        return obj5;
-      } else if (!ref.current) {
-        ref.current = true;
-        const obj6 = { text: intl2.string(projectId(navigation[34]).qqlUiW), icon: closure_0(navigation[57]).UndoIcon };
-        const open = projectId(navigation[32]).open;
-        const tmp40 = projectId(navigation[32]);
-        intl2 = closure_0(navigation[33]).intl;
-        open("CONJURE_VERSION_RESTORING", obj6);
-        let c5 = 2;
-        c6 = 4;
-        c7 = 1;
-        const obj8 = { value: obj7.restoreSourceHistoryEntry(closure_1, closure_0.sha), done: false };
-        obj7 = closure_0(navigation[58]);
-        return obj8;
-      }
-    } else if (2 === c6) {
-      c5 = 0;
-      ref.current = false;
-      throw closure_4;
-    } else if (3 === c6) {
-      const presentError = closure_0(navigation[59]).presentError;
-      const tmp23 = closure_0(navigation[59]);
-      const intl = closure_0(navigation[33]).intl;
-      presentError(intl.string(projectId(navigation[34])["PSdo+w"]));
-      c5 = 0;
-      ref.current = false;
+    if (c7 === 2) {
       c7 = 3;
-      const obj9 = { value: undefined, done: true };
-      return obj9;
-    } else {
-      if (4 === c6) {
-        if (arg0 === 1) {
-          c7 = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          c5 = 0;
-          ref.current = false;
-          c7 = 3;
-          const obj10 = { value, done: true };
-          return obj10;
-        } else {
-          c5 = 1;
-          const obj11 = { text: formatToPlainString(Z4n6LX, obj13), icon: closure_0(navigation[57]).UndoIcon };
-          const open2 = projectId(navigation[32]).open;
-          const tmp73 = projectId(navigation[32]);
-          const intl3 = closure_0(navigation[33]).intl;
-          formatToPlainString = intl3.formatToPlainString;
-          obj13 = { title: obj15.versionTitle(closure_0.subject).short };
-          Z4n6LX = projectId(navigation[34]).Z4n6LX;
-          obj15 = closure_0(navigation[60]);
-          open2("CONJURE_VERSION_RESTORED", obj11);
-          if (null != c1) {
-            c6 = 5;
-            c7 = 1;
-            const obj14 = { value: obj2.rewindDataAfterVersionRestore(closure_1, c1), done: false };
-            obj2 = closure_0(navigation[61]);
-            return obj14;
-          }
-        }
-      } else if (arg0 === 1) {
-        c7 = 3;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp3 === 3) {
+      if (arg0 === 1) {
         throw value;
       } else if (arg0 === 2) {
-        c5 = 0;
-        ref.current = false;
-        c7 = 3;
-        const obj = { value, done: true };
-        return obj;
+        const obj3 = { value, done: true };
+        return obj3;
       } else {
-        let closure_2 = value;
-        if (null != closure_2) {
-          const obj12 = closure_0(navigation[59]);
-          obj12.presentError(closure_2);
+        return { value: "JSON", done: "JSON" };
+      }
+    } else {
+      let c5;
+      try {
+        let closure_2;
+        let c1;
+        c7 = 2;
+        if (0 === c6) {
+          if (arg0 === 1) {
+            c7 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c7 = 3;
+            const obj4 = { value, done: true };
+            return obj4;
+          } else {
+            closure_3 = tmp;
+            closure_2 = tmp4;
+            c1 = undefined;
+            let tmp55 = closure_1;
+            if (closure_1 === undefined) {
+              tmp55 = null;
+            }
+            c1 = tmp55;
+            closure_2 = undefined;
+            c6 = 1;
+            c7 = 1;
+            return { value: "formatToPlainString", done: null };
+          }
+        } else {
+          if (1 === c6) {
+            if (arg0 === 1) {
+              c7 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c7 = 3;
+              const obj5 = { value, done: true };
+              return obj5;
+            } else if (!ref.current) {
+              ref.current = true;
+              const obj6 = { text: intl2.string(projectId(navigation[34]).qqlUiW), icon: closure_0(navigation[57]).UndoIcon };
+              const open = projectId(navigation[32]).open;
+              const tmp40 = projectId(navigation[32]);
+              intl2 = closure_0(navigation[33]).intl;
+              open("CONJURE_VERSION_RESTORING", obj6);
+              c5 = 2;
+              c6 = 4;
+              c7 = 1;
+              const obj8 = { value: obj7.restoreSourceHistoryEntry(closure_1, closure_0.sha), done: false };
+              obj7 = closure_0(navigation[58]);
+              return obj8;
+            }
+          } else if (2 === c6) {
+            c5 = 0;
+            ref.current = false;
+            throw closure_4;
+          } else if (3 === c6) {
+            const presentError = closure_0(navigation[59]).presentError;
+            const tmp23 = closure_0(navigation[59]);
+            const intl = closure_0(navigation[33]).intl;
+            presentError(intl.string(projectId(navigation[34])["PSdo+w"]));
+            c5 = 0;
+            ref.current = false;
+            c7 = 3;
+            const obj9 = { value: undefined, done: true };
+            return obj9;
+          } else {
+            if (4 === c6) {
+              if (arg0 === 1) {
+                c7 = 3;
+                throw value;
+              } else if (arg0 === 2) {
+                c5 = 0;
+                ref.current = false;
+                c7 = 3;
+                const obj10 = { value, done: true };
+                return obj10;
+              } else {
+                c5 = 1;
+                const obj11 = { text: formatToPlainString(Z4n6LX, obj13), icon: closure_0(navigation[57]).UndoIcon };
+                const open2 = projectId(navigation[32]).open;
+                const tmp73 = projectId(navigation[32]);
+                const intl3 = closure_0(navigation[33]).intl;
+                formatToPlainString = intl3.formatToPlainString;
+                obj13 = { title: obj15.versionTitle(closure_0.subject).short };
+                Z4n6LX = projectId(navigation[34]).Z4n6LX;
+                obj15 = closure_0(navigation[60]);
+                open2("CONJURE_VERSION_RESTORED", obj11);
+                if (null != c1) {
+                  c6 = 5;
+                  c7 = 1;
+                  const obj14 = { value: obj2.rewindDataAfterVersionRestore(closure_1, c1), done: false };
+                  obj2 = closure_0(navigation[61]);
+                  return obj14;
+                }
+              }
+            } else if (arg0 === 1) {
+              c7 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c5 = 0;
+              ref.current = false;
+              c7 = 3;
+              const obj = { value, done: true };
+              return obj;
+            } else {
+              closure_2 = value;
+              if (null != closure_2) {
+                const obj12 = closure_0(navigation[59]);
+                obj12.presentError(closure_2);
+              }
+            }
+            c5 = 0;
+            ref.current = false;
+          }
+          c7 = 3;
+          return { value: "JSON", done: "JSON" };
+        }
+      } catch (tmp56) {
+        closure_4 = tmp56;
+        if (0 === c5) {
+          c7 = 3;
+          throw tmp56;
+        } else if (1 === tmp58) {
+          c6 = 2;
+        } else {
+          c6 = 3;
         }
       }
-      c5 = 0;
-      ref.current = false;
     }
-    yield "JSON";
-    closure_2 = tmp4;
-    let tmp55 = closure_1;
-    if (closure_1 === undefined) {
-      tmp55 = null;
-    }
-    c1 = tmp55;
-    return "formatToPlainString";
   });
   const items42 = [projectId];
   callback7 = useCallback(function() {

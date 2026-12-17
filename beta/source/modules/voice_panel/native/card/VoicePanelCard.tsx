@@ -2021,7 +2021,8 @@ const memoResult = react.memo(function VoicePanelCard(cleanUp) {
       tmp41 = closure_24;
     }
   }
-  tmp40 = closure_24(closure_42, { isRinging: tmp9, avatarURI: "Array", avatarDecoration: "backgroundColor", layout: callback, layoutPhysics: memo, channelId });
+  const obj13 = { isRinging: tmp9, avatarURI: "Array", avatarDecoration: "backgroundColor", layout: callback, layoutPhysics: memo, channelId };
+  tmp40 = closure_24(closure_42, obj13);
   tmp41 = closure_24;
 });
 size = size_mod;
