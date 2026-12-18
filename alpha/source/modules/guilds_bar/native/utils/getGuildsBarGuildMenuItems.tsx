@@ -1,15 +1,15 @@
-// Module ID: 18815
-// Function ID: 18816
+// Module ID: 18892
+// Function ID: 18893
 // Name: getGuildsBarGuildMenuItems
-// Dependencies: [5, 5179, 1071, 7536, 1114, 15570, 2127, 9358, 7706, 10839, 15513, 2]
+// Dependencies: [5, 5191, 1071, 7546, 1114, 15691, 2127, 9374, 7716, 10857, 15634, 2]
 // Exports: default
 
-// Module 18815 (getGuildsBarGuildMenuItems)
+// Module 18892 (getGuildsBarGuildMenuItems)
 import Constants from "Constants" /* 1071 */;
-import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7706 */;
-import openGuildActionSheetDefault from "openGuildActionSheet" /* 15513 */;
+import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7716 */;
+import openGuildActionSheetDefault from "openGuildActionSheet" /* 15634 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildStore from "GuildStore" /* 5179 */;
+import GuildStore from "GuildStore" /* 5191 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

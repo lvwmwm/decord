@@ -1,13 +1,13 @@
-// Module ID: 16660
-// Function ID: 16661
+// Module ID: 16783
+// Function ID: 16784
 // Name: CollectiblesMarketingManager
-// Dependencies: [5849, 2129, 572, 16661, 8434, 8489, 2]
+// Dependencies: [5858, 2129, 572, 16784, 8449, 8504, 2]
 
-// Module 16660 (CollectiblesMarketingManager)
+// Module 16783 (CollectiblesMarketingManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8434 */;
-import CollectiblesMarketingCacheExperiment from "CollectiblesMarketingCacheExperiment" /* 16661 */;
-import DevSettingsStore from "DevSettingsStore" /* 5849 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8449 */;
+import CollectiblesMarketingCacheExperiment from "CollectiblesMarketingCacheExperiment" /* 16784 */;
+import DevSettingsStore from "DevSettingsStore" /* 5858 */;
 import LifecycleManager from "LifecycleManager" /* 2129 */;
 import size from "module_2" /* 2 */;
 

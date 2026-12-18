@@ -1,18 +1,18 @@
-// Module ID: 10866
-// Function ID: 10867
+// Module ID: 10884
+// Function ID: 10885
 // Name: VisualEffectViewThemed
-// Dependencies: [19, 21, 6135, 5322, 5832, 2]
+// Dependencies: [19, 21, 6144, 5334, 5841, 2]
 // Exports: default
 
-// Module 10866 (VisualEffectViewThemed)
+// Module 10884 (VisualEffectViewThemed)
 import Fragment from "Fragment" /* 21 */;
-import shared from "shared" /* 5322 */;
-import useThemeDefault from "useTheme" /* 6135 */;
+import shared from "shared" /* 5334 */;
+import useThemeDefault from "useTheme" /* 6144 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let tmp2;
-const VisualEffectViewDefault = tmp2(5832);
+const VisualEffectViewDefault = tmp2(5841);
 const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("modules/visual_effect_view/native/VisualEffectViewThemed.tsx");
 

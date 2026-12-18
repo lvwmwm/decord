@@ -1,12 +1,12 @@
-// Module ID: 20708
-// Function ID: 20709
+// Module ID: 20754
+// Function ID: 20755
 // Name: SelfPresenceStoreManager
-// Dependencies: [7887, 7705, 572, 2]
+// Dependencies: [7900, 7715, 572, 2]
 
-// Module 20708 (SelfPresenceStoreManager)
+// Module 20754 (SelfPresenceStoreManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7887 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7705 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7900 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7715 */;
 import size from "module_2" /* 2 */;
 
 let map;

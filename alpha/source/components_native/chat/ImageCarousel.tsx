@@ -1,36 +1,36 @@
-// Module ID: 11575
-// Function ID: 11576
+// Module ID: 11596
+// Function ID: 11597
 // Name: ImageCarousel
-// Dependencies: [19, 17, 8362, 8369, 11576, 21, 5315, 575, 1661, 5872, 1189, 5857, 504, 11577, 11582, 38, 6655, 1114, 11621, 10866, 5846, 8054, 7071, 6951, 11125, 7406, 1502, 10077, 11583, 6654, 2]
+// Dependencies: [19, 17, 8377, 8384, 11597, 21, 5327, 575, 1661, 5881, 1189, 5866, 504, 11598, 11603, 38, 6665, 1114, 11642, 10884, 5855, 8068, 7081, 6961, 11146, 7416, 1502, 10093, 11604, 6664, 2]
 
-// Module 11575 (ImageCarousel)
+// Module 11596 (ImageCarousel)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
 import useWindowDimensions from "useWindowDimensions" /* 1502 */;
 import _mod1661 from "module_1661" /* 1661 */;
-import spring_spring from "spring/spring" /* 5857 */;
-import timing_timing from "timing/timing" /* 5872 */;
-import Upload from "Upload" /* 6654 */;
-import UploadPlatform from "UploadPlatform" /* 6655 */;
-import Pressables from "Pressables" /* 6951 */;
-import EyeIcon from "EyeIcon" /* 7071 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7406 */;
-import PlayIcon from "PlayIcon" /* 8054 */;
-import DraftStore from "DraftStore" /* 8362 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10077 */;
-import AttachmentPreviewDefault from "AttachmentPreview" /* 11125 */;
-import showUploadPreviewActionSheetDefault from "showUploadPreviewActionSheet" /* 11577 */;
-import trackMediaDraftActionsOpened from "trackMediaDraftActionsOpened" /* 11582 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11583 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 11621 */;
+import spring_spring from "spring/spring" /* 5866 */;
+import timing_timing from "timing/timing" /* 5881 */;
+import Upload from "Upload" /* 6664 */;
+import UploadPlatform from "UploadPlatform" /* 6665 */;
+import Pressables from "Pressables" /* 6961 */;
+import EyeIcon from "EyeIcon" /* 7081 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7416 */;
+import PlayIcon from "PlayIcon" /* 8068 */;
+import DraftStore from "DraftStore" /* 8377 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10093 */;
+import AttachmentPreviewDefault from "AttachmentPreview" /* 11146 */;
+import showUploadPreviewActionSheetDefault from "showUploadPreviewActionSheet" /* 11598 */;
+import trackMediaDraftActionsOpened from "trackMediaDraftActionsOpened" /* 11603 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11604 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 11642 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8369 */;
-import ImageCarouselConstants from "ImageCarouselConstants" /* 11576 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8384 */;
+import ImageCarouselConstants from "ImageCarouselConstants" /* 11597 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size_mod from "module_2" /* 2 */;
 
 const _modDef1661 = _mod1661;
@@ -218,7 +218,7 @@ class UploadAttachmentTile {
     const obj4 = { style: tmp.decorationsContainer, children: items1 };
     if (spoiler) {
       const obj5 = { style: tmp.spoilerOverlay };
-      tmp13 = unpackModuleId(tmp2(10866), obj5);
+      tmp13 = unpackModuleId(tmp2(10884), obj5);
     }
     items1 = [tmp13, , ];
     let tmp15 = null;
@@ -230,7 +230,7 @@ class UploadAttachmentTile {
       tmp15 = null;
       if (length > 0) {
         const obj6 = { variant: "body-xs/medium", color: "text-overlay-light", allowFontScaling: false, style: tmp.altTagText, children: intl4.string(intl5.t.QEW81z) };
-        const Text = tmp5(5846).Text;
+        const Text = tmp5(5855).Text;
         intl4 = tmp5(1114).intl;
         tmp15 = unpackModuleId(Text, obj6);
       }
@@ -279,7 +279,9 @@ class ImageCarouselTile {
     let onPress;
     let onRemove;
     let removeAccessibilityLabel;
-    let tmp4;
+    let tmp16;
+    let tmp17;
+    let tmp6;
     let uri;
     ({ isImage, isVideo, isHighlighted } = arg0);
     ({ itemKey, uri, fileName } = arg0);
@@ -289,53 +291,66 @@ class ImageCarouselTile {
     ({ onPress, onRemove } = arg0);
     ({ accessibilityLabel, accessibilityHint, removeAccessibilityLabel, children } = arg0);
     const tmp = closure_13();
-    const tmp2 = isImage || isVideo;
-    if (isHighlighted) {
-      diff = tmp3 - 4;
-      tmp4 = tmp3;
-    } else {
-      tmp4 = tmp3;
-      diff = tmp3;
+    let tmp4 = isImage;
+    if (!isImage) {
+      tmp4 = isVideo;
     }
-    let tmp6;
-    if (tmp2) {
-      tmp6 = tmp4;
+    if (isHighlighted) {
+      diff = tmp5 - 4;
+      tmp6 = tmp5;
+    } else {
+      tmp6 = tmp5;
+      diff = tmp5;
+    }
+    let tmp8;
+    if (tmp4) {
+      tmp8 = tmp6;
     }
     const items = [onRemove];
     const callback = react.useCallback((nativeEvent) => {
       if ("remove" === nativeEvent.nativeEvent.actionName) {
-        onRemove();
+        if (onRemove != null) {
+          tmp();
+        }
       }
     }, items);
-    const tmp8 = useTileEntranceAnimatedStyle(itemKey);
+    const tmp10 = useTileEntranceAnimatedStyle(itemKey);
     const obj = { name: "remove", label: intl.string(intl5.t.kFwAsa) };
     intl = intl5.intl;
     const items1 = [obj];
-    const obj2 = { accessibilityRole: "button", accessibilityLabel, accessibilityHint, accessibilityActions: items1, onAccessibilityAction: callback, disabled: null == onPress, onPress, style: items2, children: authStore2(View, obj4) };
-    items2 = [tmp.pressableContainer, ];
+    const obj2 = { accessibilityRole: "button", accessibilityLabel, accessibilityHint, accessibilityActions: tmp16, onAccessibilityAction: tmp17, disabled: null == onPress, accessibilityState: { disabled: null == onPress }, onPress, style: items2, children: authStore2(View, obj4) };
+    tmp16 = undefined;
     const PressableOpacity = Pressables.PressableOpacity;
-    const tmp12 = React3;
+    const tmp14 = React3;
+    if (null != onRemove) {
+      tmp16 = items1;
+    }
+    tmp17 = undefined;
+    if (null != onRemove) {
+      tmp17 = callback;
+    }
+    items2 = [tmp.pressableContainer, ];
     if (isHighlighted) {
       isHighlighted = tmp.highlightedTileContainer;
     }
     const obj3 = { children: items5 };
     items2[1] = isHighlighted;
     obj4 = { style: items3, children: items4 };
-    items3 = [tmp.tileContainer, { width: tmp6, height: diff }, tmp8];
+    items3 = [tmp.tileContainer, { width: tmp8, height: diff }, tmp10];
     View = _modDef1661.View;
-    size = { uri, isImage, isVideo, width: tmp6, height: diff, maxFileWidth: num2, fileName, borderRadius: nativeDefault.radii.md };
-    const tmp14 = AttachmentPreviewDefault;
-    items4 = [unpackModuleId(tmp14, size), children];
+    size = { uri, isImage, isVideo, width: tmp8, height: diff, maxFileWidth: num2, fileName, borderRadius: nativeDefault.radii.md };
+    const tmp19 = AttachmentPreviewDefault;
+    items4 = [unpackModuleId(tmp19, size), children];
     items5 = [unpackModuleId(PressableOpacity, obj2), ];
-    const obj5 = { accessibilityRole: "button", accessibilityLabel: removeAccessibilityLabel, style: tmp.closeButton, onPress: onRemove, hitSlop: { top: 4, bottom: 4, left: 4, right: 4 }, children: unpackModuleId(View2, obj6) };
-    const PressableOpacity2 = tmp9(6951).PressableOpacity;
+    const obj5 = { accessibilityRole: "button", accessibilityLabel: removeAccessibilityLabel, style: tmp.closeButton, onPress: onRemove, disabled: null == onRemove, accessibilityState: { disabled: null == onRemove }, hitSlop: { top: 4, bottom: 4, left: 4, right: 4 }, children: unpackModuleId(View2, obj6) };
+    const PressableOpacity2 = tmp11(6961).PressableOpacity;
     obj6 = { style: items6, children: unpackModuleId(Icon, obj7) };
-    items6 = [tmp.closeContainer, tmp8];
+    items6 = [tmp.closeContainer, tmp10];
     View2 = _modDef1661.View;
     obj7 = { source: AssetRegistryDefault, size: native.Icon.Sizes.MEDIUM, color: nativeDefault.unsafe_rawColors.PRIMARY_500, style: tmp.closeButtonIcon };
-    Icon = tmp9(1189).Icon;
+    Icon = tmp11(1189).Icon;
     items5[1] = unpackModuleId(PressableOpacity2, obj5);
-    return authStore2(tmp12, obj3);
+    return authStore2(tmp14, obj3);
   }
 }
 function CustomScrollView(scrollToEndOnAdd) {

@@ -1,10 +1,10 @@
-// Module ID: 16157
-// Function ID: 16158
+// Module ID: 16280
+// Function ID: 16281
 // Name: getPOVExportTarget
 // Dependencies: [2]
 // Exports: default
 
-// Module 16157 (getPOVExportTarget)
+// Module 16280 (getPOVExportTarget)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/clips/getPOVExportTarget.tsx");

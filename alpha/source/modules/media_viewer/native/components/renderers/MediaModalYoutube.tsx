@@ -1,12 +1,12 @@
-// Module ID: 14926
-// Function ID: 14927
+// Module ID: 14957
+// Function ID: 14958
 // Name: MediaModalYoutube
-// Dependencies: [32, 19, 2126, 1071, 21, 9037, 5987, 9002, 9006, 14927, 1382, 2]
+// Dependencies: [32, 19, 2126, 1071, 21, 9052, 5996, 9017, 9021, 14958, 1382, 2]
 
-// Module 14926 (MediaModalYoutube)
+// Module 14957 (MediaModalYoutube)
 import Fragment from "Fragment" /* 21 */;
-import MediaViewerAnalyticsManager from "MediaViewerAnalyticsManager" /* 9002 */;
-import MediaModalWebViewBase from "MediaModalWebViewBase" /* 9037 */;
+import MediaViewerAnalyticsManager from "MediaViewerAnalyticsManager" /* 9017 */;
+import MediaModalWebViewBase from "MediaModalWebViewBase" /* 9052 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import AppStateStore from "AppStateStore" /* 2126 */;
@@ -44,12 +44,12 @@ const memoResult = react.memo(function MediaModalYoutube(visible) {
   let tmp = visible;
   let tmp2 = dependencyMap;
   ({ style, onError, onLoad, onLoadStart, onToggleOverlay } = visible);
-  [playerState, dependencyMap] = react.useState(visible(9037).PlayerState.UNREADY);
+  [playerState, dependencyMap] = react.useState(visible(9052).PlayerState.UNREADY);
   [first1, _slicedToArray] = react.useState(undefined);
   let tmp7 = playerState;
-  const tmp8 = playerState(5987)(playerState);
+  const tmp8 = playerState(5996)(playerState);
   react = tmp8;
-  const tmp9 = playerState(5987)(visible);
+  const tmp9 = playerState(5996)(visible);
   let closure_5 = tmp9;
   const ref = react.useRef(null);
   const effect = react.useEffect(() => {
@@ -158,18 +158,18 @@ const memoResult = react.memo(function MediaModalYoutube(visible) {
       ref.current = null;
     }
   }, items1);
-  let obj = visible(9006);
+  let obj = visible(9021);
   let youtubeVideoIdFromURI = obj.getYoutubeVideoIdFromURI(source.uri);
   if (youtubeVideoIdFromURI == null) {
-    const tmpResult = tmp(9006);
+    const tmpResult = tmp(9021);
     youtubeVideoIdFromURI = tmpResult.getYoutubeClipVideoIdFromURI(source.uri);
   }
   if (null == youtubeVideoIdFromURI) {
     return null;
   } else {
-    if (playerState === tmp(9037).PlayerState.ERRORED) {
+    if (playerState === tmp(9052).PlayerState.ERRORED) {
       if ("embed_not_allowed" === first1) {
-        return jsx(tmp7(14927), { videoId: youtubeVideoIdFromURI.videoId });
+        return jsx(tmp7(14958), { videoId: youtubeVideoIdFromURI.videoId });
       }
     }
     const tmpResult2 = tmp(1382);
@@ -178,7 +178,7 @@ const memoResult = react.memo(function MediaModalYoutube(visible) {
     let str2 = "";
     let str3 = "";
     const obj3 = { ref, style, source: obj4, baseURL, playerState, onDataReceived: callback, onToggleOverlay, javaScriptCanOpenWindowsAutomatically: true, domStorageEnabled: isAndroidResult || undefined, mixedContentMode: str19, nestedScrollEnabled: isAndroidResult || undefined, onError, onLoad, onLoadStart, overScrollMode: str20 };
-    const tmp7Result = tmp7(9037);
+    const tmp7Result = tmp7(9052);
     if (null != youtubeVideoIdFromURI.start) {
       const _HermesInternal = HermesInternal;
       str3 = "'start': " + youtubeVideoIdFromURI.start + ",";

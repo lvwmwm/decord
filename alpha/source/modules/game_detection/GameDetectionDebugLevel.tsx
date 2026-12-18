@@ -1,9 +1,9 @@
-// Module ID: 6761
-// Function ID: 6762
+// Module ID: 6771
+// Function ID: 6772
 // Name: GameDetectionDebugLevel
 // Dependencies: [2]
 
-// Module 6761 (GameDetectionDebugLevel)
+// Module 6771 (GameDetectionDebugLevel)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/game_detection/GameDetectionDebugLevel.tsx");

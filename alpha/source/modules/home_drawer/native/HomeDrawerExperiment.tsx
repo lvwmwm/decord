@@ -1,9 +1,9 @@
-// Module ID: 16138
-// Function ID: 16139
+// Module ID: 16261
+// Function ID: 16262
 // Name: HomeDrawerExperiment
 // Dependencies: [1456, 2]
 
-// Module 16138 (HomeDrawerExperiment)
+// Module 16261 (HomeDrawerExperiment)
 import apex_ApexExperimentDefault from "apex/ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

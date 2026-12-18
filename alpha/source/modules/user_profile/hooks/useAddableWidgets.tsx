@@ -1,27 +1,33 @@
-// Module ID: 16032
-// Function ID: 16033
+// Module ID: 16156
+// Function ID: 16157
 // Name: useAddableWidgets
-// Dependencies: [19, 7900, 1391, 7942, 15225, 5143, 563, 15127, 15693, 16033, 7779, 7931, 7943, 16034, 7940, 1258, 7944, 7941, 2]
+// Dependencies: [19, 7913, 1391, 7956, 10976, 10978, 5155, 563, 15158, 15814, 16157, 7789, 7945, 7957, 16158, 7954, 1258, 7958, 7955, 2]
 // Exports: default
 
-// Module 16032 (useAddableWidgets)
-import ApplicationWidgetConfigActions from "ApplicationWidgetConfigActions" /* 7931 */;
-import UserProfileWidgetConstants from "UserProfileWidgetConstants" /* 7942 */;
-import ApplicationWidgetConfigSurface from "ApplicationWidgetConfigSurface" /* 15225 */;
+// Module 16156 (useAddableWidgets)
+import ApplicationWidgetConfigActions from "ApplicationWidgetConfigActions" /* 7945 */;
+import UserProfileWidgetConstants from "UserProfileWidgetConstants" /* 7956 */;
+import applicationWidgetSurfaces from "applicationWidgetSurfaces" /* 10976 */;
 import react from "react" /* 19 */;
-import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7900 */;
+import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7913 */;
 import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let importDefault, set;
 
+let tmp;
+const ApplicationWidgetConfigSurface = tmp(10978);
 function hasAddableApplicationWidgetSurfaces(found) {
-  const tmp3 = null != found.surfaces[ApplicationWidgetConfigSurface.ApplicationWidgetConfigSurface.WIDGET_TOP] && null != found.surfaces[tmp(undefined, 15225).ApplicationWidgetConfigSurface.WIDGET_BOTTOM] && null != found.surfaces[tmp(undefined, 15225).ApplicationWidgetConfigSurface.ADD_WIDGET_PREVIEW];
-  return tmp3;
+  const obj = applicationWidgetSurfaces;
+  let result = obj.hasApplicationWidgetCard(found.surfaces);
+  if (result) {
+    result = null != found.surfaces[ApplicationWidgetConfigSurface.ApplicationWidgetConfigSurface.ADD_WIDGET_PREVIEW];
+  }
+  return result;
 }
 const WIDGET_SORT_ORDER = UserProfileWidgetConstants.WIDGET_SORT_ORDER;
-const result = size.fileFinishedImporting("modules/user_profile/hooks/useAddableWidgets.tsx");
+let result = size.fileFinishedImporting("modules/user_profile/hooks/useAddableWidgets.tsx");
 
 export default function useAddableWidgets() {
   let closure_1;
@@ -31,9 +37,9 @@ export default function useAddableWidgets() {
   let stateFromStores3;
   let tmp = setting;
   const tmp2 = stateFromStores1;
-  const DeveloperMode = setting(stateFromStores1[5]).DeveloperMode;
+  const DeveloperMode = setting(stateFromStores1[6]).DeveloperMode;
   setting = DeveloperMode.useSetting();
-  let obj = setting(stateFromStores1[6]);
+  let obj = setting(stateFromStores1[7]);
   let items = [currentUser];
   const stateFromStores = obj.useStateFromStores(items, () => currentUser.getCurrentUser());
   let id;
@@ -43,19 +49,19 @@ export default function useAddableWidgets() {
   }
   const tmp6Result = tmp6(id);
   importDefault = tmp6Result;
-  let tmpResult = tmp(tmp2[6]);
+  let tmpResult = tmp(tmp2[7]);
   let items1 = [stateFromStores3];
   stateFromStores1 = tmpResult.useStateFromStores(items1, () => stateFromStores3.getAllConfigsByApplication());
   const items2 = [stateFromStores3];
-  const tmpResult4 = tmp(tmp2[6]);
+  const tmpResult4 = tmp(tmp2[7]);
   const stateFromStores2 = tmpResult4.useStateFromStores(items2, () => stateFromStores3.getFeaturedApplicationIds());
   const items3 = [stateFromStores3];
-  const tmpResult5 = tmp(tmp2[6]);
+  const tmpResult5 = tmp(tmp2[7]);
   stateFromStores3 = tmpResult5.useStateFromStores(items3, () => stateFromStores3.getDeveloperApplicationIds());
-  const tmpResult6 = tmp(tmp2[8]);
+  const tmpResult6 = tmp(tmp2[9]);
   const isClipsAvailable = tmpResult6.useIsClipsAvailable();
   const tmp5Result = require("ClipsOnProfileSetterExperiment");
-  let obj2 = { location: tmp5(tmp2[10]).USER_PROFILE_MODAL_V2 };
+  let obj2 = { location: tmp5(tmp2[11]).USER_PROFILE_MODAL_V2 };
   const tmp13 = tmp5Result.useConfig(obj2).enabled && isClipsAvailable;
   currentUser = tmp13;
   const items4 = [setting];
@@ -77,15 +83,15 @@ export default function useAddableWidgets() {
   const items5 = [setting, stateFromStores1, stateFromStores2, stateFromStores3, tmp6Result, tmp13];
   return stateFromStores2.useMemo(() => {
     let set1;
-    let found = set1.filter((item) => item instanceof set(stateFromStores1[12]).ApplicationWidget);
+    let found = set1.filter((item) => item instanceof set(stateFromStores1[13]).ApplicationWidget);
     set = new Set(found.map((applicationId) => applicationId.applicationId));
     set1 = new Set(set1.map((type) => type.type));
     let found1 = WIDGET_SORT_ORDER.filter((item) => {
-      const ADDABLE_WIDGET_TYPES = set(stateFromStores1[13]).ADDABLE_WIDGET_TYPES;
+      const ADDABLE_WIDGET_TYPES = set(stateFromStores1[14]).ADDABLE_WIDGET_TYPES;
       return ADDABLE_WIDGET_TYPES.has(item);
     });
     return found1.flatMap(function(type) {
-      if (setting(stateFromStores1[14]).WidgetType.APPLICATION === type) {
+      if (setting(stateFromStores1[15]).WidgetType.APPLICATION === type) {
         const items = [];
         const _Set = Set;
         const arraySpreadResult = HermesBuiltin.arraySpread(items, stateFromStores2, 0);
@@ -97,16 +103,16 @@ export default function useAddableWidgets() {
         const _Object = Object;
         const values = Object.values(closure_1_2);
         const mapped = values.map((item) => item[0]);
-        const found = mapped.filter(tmp2(tmp3[15]).isNotNullish);
+        const found = mapped.filter(tmp2(tmp3[16]).isNotNullish);
         const found1 = found.filter((application_id) => _Set1.has(application_id.application_id));
         const found2 = found1.filter((application_id) => !_Set1.has(application_id.application_id));
         const found3 = found2.filter(hasAddableApplicationWidgetSurfaces);
         return found3.map((applicationId) => {
           const obj = { applicationId: applicationId.application_id };
-          const applicationWidget = new _Set1(closure_1_2[12]).ApplicationWidget(obj);
+          const applicationWidget = new _Set1(closure_1_2[13]).ApplicationWidget(obj);
           return applicationWidget;
         });
-      } else if (setting(stateFromStores1[14]).WidgetType.CLIPS_GALLERY === type) {
+      } else if (setting(stateFromStores1[15]).WidgetType.CLIPS_GALLERY === type) {
         const tmp7 = currentUser;
         if (tmp7) {
           let clipsGalleryWidget;
@@ -114,14 +120,14 @@ export default function useAddableWidgets() {
             let obj = { clips: [] };
             const self3 = this;
             const self4 = this;
-            clipsGalleryWidget = new tmp2(tmp3[16]).ClipsGalleryWidget(obj);
+            clipsGalleryWidget = new tmp2(tmp3[17]).ClipsGalleryWidget(obj);
           }
           return clipsGalleryWidget;
         }
         clipsGalleryWidget = [];
       } else {
         let assertNeverResult;
-        const tmp2Result = setting(stateFromStores1[17]);
+        const tmp2Result = setting(stateFromStores1[18]);
         if (tmp2Result.isGameWidgetType(type)) {
           let items1;
           if (set1.has(type)) {
@@ -130,11 +136,11 @@ export default function useAddableWidgets() {
             const self = this;
             const self2 = this;
             const obj2 = { type, games: [] };
-            items1 = new tmp2(tmp3[17]).BaseGameWidget(obj2);
+            items1 = new tmp2(tmp3[18]).BaseGameWidget(obj2);
           }
           assertNeverResult = items1;
         } else {
-          const tmp2Result2 = setting(stateFromStores1[15]);
+          const tmp2Result2 = setting(stateFromStores1[16]);
           assertNeverResult = tmp2Result2.assertNever(type);
         }
         return assertNeverResult;

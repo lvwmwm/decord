@@ -1,12 +1,12 @@
-// Module ID: 13527
-// Function ID: 13528
+// Module ID: 13550
+// Function ID: 13551
 // Name: useIsHubForGuild
-// Dependencies: [5179, 1071, 504, 2]
+// Dependencies: [5191, 1071, 504, 2]
 // Exports: default
 
-// Module 13527 (useIsHubForGuild)
+// Module 13550 (useIsHubForGuild)
 import Constants from "Constants" /* 1071 */;
-import GuildStore from "GuildStore" /* 5179 */;
+import GuildStore from "GuildStore" /* 5191 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

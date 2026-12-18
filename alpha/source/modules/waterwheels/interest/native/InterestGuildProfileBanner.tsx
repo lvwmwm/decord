@@ -1,22 +1,22 @@
-// Module ID: 18733
-// Function ID: 18734
+// Module ID: 15560
+// Function ID: 15561
 // Name: InterestGuildProfileBanner
-// Dependencies: [19, 17, 5179, 1071, 21, 5315, 1418, 8979, 1502, 504, 5188, 9477, 6042, 2]
+// Dependencies: [19, 17, 5191, 1071, 21, 5327, 1418, 8994, 1502, 504, 5200, 9493, 6051, 2]
 // Exports: default
 
-// Module 18733 (InterestGuildProfileBanner)
+// Module 15560 (InterestGuildProfileBanner)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5188 */;
-import FastImageDefault from "FastImage" /* 6042 */;
-import VideoBackground from "VideoBackground" /* 8979 */;
-import getDevicePixelRatioDefault from "getDevicePixelRatio" /* 9477 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5200 */;
+import FastImageDefault from "FastImage" /* 6051 */;
+import VideoBackground from "VideoBackground" /* 8994 */;
+import getDevicePixelRatioDefault from "getDevicePixelRatio" /* 9493 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5179 */;
-import createStyles from "createStyles" /* 5315 */;
+import GuildStore from "GuildStore" /* 5191 */;
+import createStyles from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 function InterestGuildProfileSolidBanner(profile) {

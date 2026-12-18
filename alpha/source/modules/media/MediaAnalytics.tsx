@@ -1,10 +1,10 @@
-// Module ID: 12768
-// Function ID: 12769
+// Module ID: 12798
+// Function ID: 12799
 // Name: MediaAnalytics
 // Dependencies: [1071, 1259, 2]
 // Exports: logMediaAttachmentPlaybackEnded, logMediaAttachmentPlaybackStarted
 
-// Module 12768 (MediaAnalytics)
+// Module 12798 (MediaAnalytics)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import size from "module_2" /* 2 */;

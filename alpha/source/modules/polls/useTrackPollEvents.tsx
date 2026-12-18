@@ -1,13 +1,13 @@
-// Module ID: 13411
-// Function ID: 13412
+// Module ID: 13434
+// Function ID: 13435
 // Name: useTrackPollEvents
-// Dependencies: [19, 1071, 5706, 12262, 2]
+// Dependencies: [19, 1071, 5715, 12292, 2]
 // Exports: useTrackPollCreationEvents
 
-// Module 13411 (useTrackPollEvents)
+// Module 13434 (useTrackPollEvents)
 import Constants from "Constants" /* 1071 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5706 */;
-import PollLayoutTypes from "PollLayoutTypes" /* 12262 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5715 */;
+import PollLayoutTypes from "PollLayoutTypes" /* 12292 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

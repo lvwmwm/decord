@@ -1,23 +1,23 @@
-// Module ID: 9825
-// Function ID: 9826
+// Module ID: 9841
+// Function ID: 9842
 // Name: AdDeliveryStore
-// Dependencies: [717, 1088, 9808, 559, 6197, 6198, 9800, 504, 572, 2]
+// Dependencies: [717, 1088, 9824, 559, 6207, 6208, 9816, 504, 572, 2]
 
-// Module 9825 (AdDeliveryStore)
+// Module 9841 (AdDeliveryStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import AdPlacement from "AdPlacement" /* 6197 */;
-import QuestServerUtils from "QuestServerUtils" /* 9800 */;
-import AdDecisionUtils from "AdDecisionUtils" /* 9808 */;
+import AdPlacement from "AdPlacement" /* 6207 */;
+import QuestServerUtils from "QuestServerUtils" /* 9816 */;
+import AdDecisionUtils from "AdDecisionUtils" /* 9824 */;
 import _toArray from "_toArray" /* 717 */;
 import size from "module_2" /* 2 */;
 
 let set2;
 
 let tmp;
-const AdCreativeType = tmp(6198);
+const AdCreativeType = tmp(6208);
 function updateQuestSeriesRewardUserStatus(fn, fn2) {
   let obj3;
   let obj4;
@@ -310,7 +310,9 @@ let obj = {
     const result = map.set(placement, true);
   },
   QUESTS_FETCH_QUEST_HOME_HERO_SUCCESS: function handleFetchQuestHomeHeroSuccess(fetchedAt) {
-    let obj5;
+    let min;
+    let obj6;
+    let responseTtl;
     c14 = false;
     closure_13 = Date.now();
     const placement = fetchedAt.placement;
@@ -326,9 +328,12 @@ let obj = {
       tmp4 = { type: AdCreativeType.AdCreativeType.QUEST_HOME_HERO, questHomeHero: fetchedAt.questHomeHero };
       const obj = { type: AdCreativeType.AdCreativeType.QUEST_HOME_HERO, questHomeHero: fetchedAt.questHomeHero };
     }
-    const obj2 = { creative: tmp4, fetchedAt: fetchedAt.fetchedAt, ttlMillis: obj5.resolveResponseTtl(fetchedAt.responseTtlSeconds), adDecisionData: null, adContext: null, metadataSealed: null, trafficMetadataSealed: null, provenanceMetadataSealed: null };
+    const obj2 = { creative: tmp4, fetchedAt: fetchedAt.fetchedAt, ttlMillis: min(responseTtl, obj6.resolveResponseTtl(fetchedAt.batchTtlSeconds)), adDecisionData: null, adContext: null, metadataSealed: null, trafficMetadataSealed: null, provenanceMetadataSealed: null };
+    min = Math.min;
+    const obj5 = AdDecisionUtils;
+    responseTtl = obj5.resolveResponseTtl(fetchedAt.responseTtlSeconds);
     ({ adDecisionData: obj4.adDecisionData, adContext: obj4.adContext, metadataSealed: obj4.metadataSealed, trafficMetadataSealed: obj4.trafficMetadataSealed, provenanceMetadataSealed: obj4.provenanceMetadataSealed } = fetchedAt);
-    obj5 = AdDecisionUtils;
+    obj6 = AdDecisionUtils;
     map1 = new Map(map1);
     items = [obj2];
     const result1 = map1.set(fetchedAt.placement, items);

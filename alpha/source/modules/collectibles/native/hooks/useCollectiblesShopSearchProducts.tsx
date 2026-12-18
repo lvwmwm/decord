@@ -1,23 +1,23 @@
-// Module ID: 18253
-// Function ID: 18254
+// Module ID: 18367
+// Function ID: 18368
 // Name: useCollectiblesShopSearchProducts
-// Dependencies: [19, 9667, 17308, 17307, 2]
+// Dependencies: [19, 9683, 17426, 17425, 2]
 // Exports: useCollectiblesShopSearchProducts
 
-// Module 18253 (useCollectiblesShopSearchProducts)
-import useCollectiblesShopProducts from "useCollectiblesShopProducts" /* 9667 */;
-import useBadBundleFilter from "useBadBundleFilter" /* 17307 */;
-import useAndroidUnsyncedFilter from "useAndroidUnsyncedFilter" /* 17308 */;
+// Module 18367 (useCollectiblesShopSearchProducts)
+import useCollectiblesShopProducts from "useCollectiblesShopProducts" /* 9683 */;
+import useBadBundleFilter from "useBadBundleFilter" /* 17425 */;
+import useAndroidUnsyncedFilter from "useAndroidUnsyncedFilter" /* 17426 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/collectibles/native/hooks/useCollectiblesShopSearchProducts.tsx");
 
-export function useCollectiblesShopSearchProducts(pageState) {
+export function useCollectiblesShopSearchProducts(skus) {
   let items;
-  let closure_0 = pageState;
+  let closure_0 = skus;
   const obj = useCollectiblesShopProducts;
-  const collectiblesShopProducts = obj.useCollectiblesShopProducts(pageState, { needsCategory: false, flattenVariants: true });
+  const collectiblesShopProducts = obj.useCollectiblesShopProducts(skus, { needsCategory: false, flattenVariants: true });
   const obj2 = useAndroidUnsyncedFilter;
   const androidUnsyncedFilter = obj2.useAndroidUnsyncedFilter();
   const obj3 = useBadBundleFilter;
@@ -33,7 +33,7 @@ export function useCollectiblesShopSearchProducts(pageState) {
       });
       return badBundleFilter(androidUnsyncedFilter(mapped.filter((item) => null != item)));
     }, items),
-    isLoadingProducts: pageState.some((item) => {
+    isLoadingProducts: skus.some((item) => {
       let state;
       if (collectiblesShopProducts[item] != null) {
         state = tmp.state;
@@ -41,6 +41,6 @@ export function useCollectiblesShopSearchProducts(pageState) {
       return "loading" === state;
     })
   };
-  items = [pageState, collectiblesShopProducts, androidUnsyncedFilter, badBundleFilter];
+  items = [skus, collectiblesShopProducts, androidUnsyncedFilter, badBundleFilter];
   return obj4;
 }

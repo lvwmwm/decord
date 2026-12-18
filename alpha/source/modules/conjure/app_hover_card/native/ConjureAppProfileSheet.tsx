@@ -1,21 +1,21 @@
-// Module ID: 12547
-// Function ID: 12548
+// Module ID: 12577
+// Function ID: 12578
 // Name: ConjureAppProfileSheet
-// Dependencies: [19, 17, 5219, 21, 5315, 575, 5755, 12546, 12548, 12014, 12549, 6787, 5845, 6905, 5846, 1114, 4454, 12550, 12555, 12575, 7794, 12601, 12602, 2]
+// Dependencies: [19, 17, 5231, 21, 5327, 575, 5764, 12576, 12578, 12044, 12579, 6797, 5854, 6915, 5855, 1114, 4462, 12580, 12585, 12605, 7804, 12631, 12632, 2]
 // Exports: default
 
-// Module 12547 (ConjureAppProfileSheet)
+// Module 12577 (ConjureAppProfileSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
-import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 12014 */;
-import openConjureAppProfileSheet from "openConjureAppProfileSheet" /* 12546 */;
-import useConjureProjectPeople from "useConjureProjectPeople" /* 12601 */;
-import ConjureAppProfileCreatorDefault from "ConjureAppProfileCreator" /* 12602 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
+import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 12044 */;
+import openConjureAppProfileSheet from "openConjureAppProfileSheet" /* 12576 */;
+import useConjureProjectPeople from "useConjureProjectPeople" /* 12631 */;
+import ConjureAppProfileCreatorDefault from "ConjureAppProfileCreator" /* 12632 */;
 import react from "react" /* 19 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5231 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5315 */;
+import createStyles from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;

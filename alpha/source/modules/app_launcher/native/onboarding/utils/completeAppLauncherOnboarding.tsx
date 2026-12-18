@@ -1,12 +1,12 @@
-// Module ID: 13233
-// Function ID: 13234
+// Module ID: 13263
+// Function ID: 13264
 // Name: completeAppLauncherOnboarding
-// Dependencies: [5346, 5151, 2]
+// Dependencies: [7858, 5163, 2]
 // Exports: default
 
-// Module 13233 (completeAppLauncherOnboarding)
-import dismissible_content from "dismissible_content" /* 5151 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5346 */;
+// Module 13263 (completeAppLauncherOnboarding)
+import dismissible_content from "dismissible_content" /* 5163 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7858 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/app_launcher/native/onboarding/utils/completeAppLauncherOnboarding.tsx");

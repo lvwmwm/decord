@@ -1,19 +1,19 @@
-// Module ID: 9252
-// Function ID: 9253
+// Module ID: 9268
+// Function ID: 9269
 // Name: GuildEventRsvpUtils
-// Dependencies: [502, 5957, 5172, 1114, 6768, 5062, 9239, 9238, 9235, 2]
+// Dependencies: [502, 5966, 5184, 1114, 6778, 5070, 9255, 9254, 9251, 2]
 // Exports: getExistingRsvp, getResponseOptions, handleRsvp
 
-// Module 9252 (GuildEventRsvpUtils)
+// Module 9268 (GuildEventRsvpUtils)
 import intl3 from "intl" /* 1114 */;
-import _modDef5062 from "module_5062" /* 5062 */;
-import CopyRefreshV3Split from "CopyRefreshV3Split" /* 6768 */;
-import ScheduleUtils from "ScheduleUtils" /* 9235 */;
-import useEventSchedule from "useEventSchedule" /* 9238 */;
-import useEventException from "useEventException" /* 9239 */;
+import _modDef5070 from "module_5070" /* 5070 */;
+import CopyRefreshV3Split from "CopyRefreshV3Split" /* 6778 */;
+import ScheduleUtils from "ScheduleUtils" /* 9251 */;
+import useEventSchedule from "useEventSchedule" /* 9254 */;
+import useEventException from "useEventException" /* 9255 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5957 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5172 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5966 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5184 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -32,13 +32,13 @@ export function getResponseOptions() {
   let pickCopyRefreshV3Split2;
   let string;
   let string2;
-  obj = { name: string(pickCopyRefreshV3Split(intl3.t.uoorxi, _modDef5062.kTCAOR)), value: obj.SERIES };
+  obj = { name: string(pickCopyRefreshV3Split(intl3.t.uoorxi, _modDef5070.kTCAOR)), value: obj.SERIES };
   const intl = intl3.intl;
   string = intl.string;
   pickCopyRefreshV3Split = CopyRefreshV3Split.pickCopyRefreshV3Split;
   CopyRefreshV3Split;
   const items = [obj, ];
-  const obj2 = { name: string2(pickCopyRefreshV3Split2(intl3.t.lwZCFT, _modDef5062.hMtFpI)), value: obj.RECURRENCE };
+  const obj2 = { name: string2(pickCopyRefreshV3Split2(intl3.t.lwZCFT, _modDef5070.hMtFpI)), value: obj.RECURRENCE };
   const intl2 = intl3.intl;
   string2 = intl2.string;
   pickCopyRefreshV3Split2 = CopyRefreshV3Split.pickCopyRefreshV3Split;

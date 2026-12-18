@@ -1,12 +1,12 @@
-// Module ID: 8592
-// Function ID: 8593
+// Module ID: 8607
+// Function ID: 8608
 // Name: transformSticker
-// Dependencies: [5146, 6640, 8593, 8538, 1114, 5143, 2]
+// Dependencies: [5158, 6650, 8608, 8553, 1114, 5155, 2]
 // Exports: transformSticker
 
-// Module 8592 (transformSticker)
+// Module 8607 (transformSticker)
 import intl3 from "intl" /* 1114 */;
-import StickersConstants from "StickersConstants" /* 5146 */;
+import StickersConstants from "StickersConstants" /* 5158 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -42,7 +42,7 @@ export function transformSticker(tmp2Result4) {
   if (str2 == null) {
     str2 = "";
   }
-  NativeLottieRenderMode = tmp(8593).NativeLottieRenderMode;
+  NativeLottieRenderMode = tmp(8608).NativeLottieRenderMode;
   obj3 = {
     expensive() {
       const intl = intl3.intl;

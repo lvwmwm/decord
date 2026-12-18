@@ -1,14 +1,14 @@
-// Module ID: 20282
-// Function ID: 20283
+// Module ID: 20365
+// Function ID: 20366
 // Name: useChannelFloatingCTAContent
-// Dependencies: [19, 2139, 5521, 563, 14633, 19021, 5151, 2]
+// Dependencies: [19, 2139, 5523, 563, 14664, 19099, 5163, 2]
 // Exports: default
 
-// Module 20282 (useChannelFloatingCTAContent)
-import dismissible_content from "dismissible_content" /* 5151 */;
+// Module 20365 (useChannelFloatingCTAContent)
+import dismissible_content from "dismissible_content" /* 5163 */;
 import react from "react" /* 19 */;
 import MediaEngineStore from "MediaEngineStore" /* 2139 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5521 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5523 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

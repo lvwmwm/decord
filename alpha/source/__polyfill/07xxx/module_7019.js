@@ -1,19 +1,32 @@
 // Module ID: 7019
 // Function ID: 7020
-// Dependencies: []
-// Exports: getLabel
+// Dependencies: [19, 17, 21, 7020]
+// Exports: MaskedView
 
 // Module 7019
+import react_native from "react-native" /* 17 */;
+import Fragment from "Fragment" /* 21 */;
+import _mod7020 from "module_7020" /* 7020 */;
+import react from "react" /* 19 */;
 
-export function getLabel(label, arg1) {
-  let title;
-  if (undefined !== label.label) {
-    title = label.label;
-  } else {
-    title = arg1;
-    if (undefined !== label.title) {
-      title = label.title;
+const UIManager = react_native.UIManager;
+const jsx = Fragment.jsx;
+try {
+  let closure_0 = _mod7020.default;
+} catch (err) {
+}
+let closure_2 = null != UIManager.getViewManagerConfig("RNCMaskedView");
+
+export function MaskedView(children) {
+  children = children.children;
+  const merged = Object.assign(children, Object.assign({ children: 0 }));
+  let tmp2 = children;
+  if (closure_2) {
+    tmp2 = children;
+    if (closure_0) {
+      const merged1 = Object.assign(merged);
+      tmp2 = <tmp3>{children}</tmp3>;
     }
   }
-  return title;
+  return tmp2;
 }

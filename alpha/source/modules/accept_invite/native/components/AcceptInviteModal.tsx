@@ -1,14 +1,14 @@
-// Module ID: 20485
-// Function ID: 20486
+// Module ID: 20569
+// Function ID: 20570
 // Name: AcceptInviteModal
-// Dependencies: [19, 7437, 21, 1267, 5946, 13941, 9607, 7454, 2]
+// Dependencies: [19, 7447, 21, 1267, 5955, 13964, 9623, 7464, 2]
 // Exports: default
 
-// Module 20485 (AcceptInviteModal)
+// Module 20569 (AcceptInviteModal)
 import Fragment from "Fragment" /* 21 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
-import InviteCodeUtils from "InviteCodeUtils" /* 5946 */;
-import CreateGuildConstants from "CreateGuildConstants" /* 7437 */;
+import InviteCodeUtils from "InviteCodeUtils" /* 5955 */;
+import CreateGuildConstants from "CreateGuildConstants" /* 7447 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,13 +1,13 @@
-// Module ID: 19301
-// Function ID: 19302
+// Module ID: 19382
+// Function ID: 19383
 // Name: conjureArchiveRequests
-// Dependencies: [5, 15327, 10947, 1114, 4454, 2]
+// Dependencies: [5, 15356, 10965, 1114, 4462, 2]
 // Exports: describeImportFailure, exportProjectArchive, importProjectArchive
 
-// Module 19301 (conjureArchiveRequests)
+// Module 19382 (conjureArchiveRequests)
 import intl4 from "intl" /* 1114 */;
-import _modDef4454 from "module_4454" /* 4454 */;
-import conjureWorkerFetch from "conjureWorkerFetch" /* 15327 */;
+import _modDef4462 from "module_4462" /* 4462 */;
+import conjureWorkerFetch from "conjureWorkerFetch" /* 15356 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -209,13 +209,13 @@ export function describeImportFailure(importError) {
   }
   if (409 === status) {
     const intl3 = intl4.intl;
-    stringResult = intl3.string(_modDef4454.I94Q7H);
+    stringResult = intl3.string(_modDef4462.I94Q7H);
   } else if (400 === status) {
     const intl2 = intl4.intl;
-    stringResult = intl2.string(_modDef4454.ZXWxwN);
+    stringResult = intl2.string(_modDef4462.ZXWxwN);
   } else {
     const intl = intl4.intl;
-    stringResult = intl.string(_modDef4454["Q+l4Hv"]);
+    stringResult = intl.string(_modDef4462["Q+l4Hv"]);
   }
   return stringResult;
 }

@@ -1,26 +1,26 @@
-// Module ID: 20234
-// Function ID: 20235
+// Module ID: 20317
+// Function ID: 20318
 // Name: ConjureAppPictureInPicture
-// Dependencies: [19, 17, 5506, 5179, 1071, 20087, 5507, 11780, 21, 5272, 5315, 575, 20233, 7880, 504, 6793, 5846, 14849, 13135, 6911, 7758, 14051, 20235, 16622, 1661, 14020, 5757, 7109, 1714, 5872, 5857, 1114, 4454, 5375, 12562, 12566, 2]
+// Dependencies: [19, 17, 5508, 5191, 1071, 20172, 5509, 11801, 21, 5284, 5327, 575, 20316, 7893, 504, 6803, 5855, 14880, 13165, 6921, 7768, 14074, 20318, 16745, 1661, 14043, 5766, 7119, 1714, 5881, 5866, 1114, 4462, 5360, 12592, 12596, 2]
 
-// Module 20234 (ConjureAppPictureInPicture)
+// Module 20317 (ConjureAppPictureInPicture)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7109 */;
-import getGuildIdForEmbeddedSurfaceDefault from "getGuildIdForEmbeddedSurface" /* 7880 */;
-import MorphablePanelConstants from "MorphablePanelConstants" /* 11780 */;
-import conjureFrameSound from "conjureFrameSound" /* 14849 */;
-import ActivityPanelNativeConstants from "ActivityPanelNativeConstants" /* 20087 */;
-import conjureAppPictureInPictureLayout from "conjureAppPictureInPictureLayout" /* 20233 */;
-import conjureAppPictureInPictureActions2 from "conjureAppPictureInPictureActions" /* 20235 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7119 */;
+import getGuildIdForEmbeddedSurfaceDefault from "getGuildIdForEmbeddedSurface" /* 7893 */;
+import MorphablePanelConstants from "MorphablePanelConstants" /* 11801 */;
+import conjureFrameSound from "conjureFrameSound" /* 14880 */;
+import ActivityPanelNativeConstants from "ActivityPanelNativeConstants" /* 20172 */;
+import conjureAppPictureInPictureLayout from "conjureAppPictureInPictureLayout" /* 20316 */;
+import conjureAppPictureInPictureActions2 from "conjureAppPictureInPictureActions" /* 20318 */;
 import react from "react" /* 19 */;
-import FramesStore from "FramesStore" /* 5506 */;
-import GuildStore from "GuildStore" /* 5179 */;
-import FramesConstants from "FramesConstants" /* 5507 */;
+import FramesStore from "FramesStore" /* 5508 */;
+import GuildStore from "GuildStore" /* 5191 */;
+import FramesConstants from "FramesConstants" /* 5509 */;
 import Fragment from "Fragment" /* 21 */;
-import DeviceUtils_mod from "DeviceUtils" /* 5272 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import DeviceUtils_mod from "DeviceUtils" /* 5284 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -40,7 +40,7 @@ let tmp;
 let tmp2;
 let unpackModuleId;
 const _mod1714 = tmp(1714);
-const GuildIconDefault = tmp2(6793);
+const GuildIconDefault = tmp2(6803);
 function StaticCard(arg0) {
   let appName;
   let closure_0;
@@ -74,9 +74,9 @@ function SoundBadge(frame) {
   if (obj.showsFrameSoundToggle(frame)) {
     let VoiceNormalIcon;
     if (frame.data.userMuted) {
-      VoiceNormalIcon = tmp2(13135).VoiceXIcon;
+      VoiceNormalIcon = tmp2(13165).VoiceXIcon;
     } else {
-      VoiceNormalIcon = tmp2(6911).VoiceNormalIcon;
+      VoiceNormalIcon = tmp2(6921).VoiceNormalIcon;
     }
     const obj2 = { style: tmp.soundBadge, pointerEvents: "none", children: authStore(VoiceNormalIcon, obj3) };
     obj3 = { size: "xs", color: nativeDefault.colors.ICON_STRONG };

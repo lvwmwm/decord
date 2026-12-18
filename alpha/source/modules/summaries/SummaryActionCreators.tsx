@@ -1,24 +1,24 @@
-// Module ID: 11793
-// Function ID: 11794
+// Module ID: 11814
+// Function ID: 11815
 // Name: SummaryActionCreators
-// Dependencies: [5, 19, 5901, 5167, 11794, 1071, 1088, 572, 1288, 5999, 12, 11796, 563, 2]
+// Dependencies: [5, 19, 5910, 5179, 11815, 1071, 1088, 572, 1288, 6008, 12, 11817, 563, 2]
 // Exports: deleteSummary, fetchSummaries, setHighlightedSummary, setSelectedSummary, setSummaryFeedback, stopPolling, toggleTopicsBar, updateVisibleMessages, useChannelSummaries, useMaybeFetchChannelAffinitiesAndSummaries
 
-// Module 11793 (SummaryActionCreators)
+// Module 11814 (SummaryActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5901 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import SummaryStore from "SummaryStore" /* 11794 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5910 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import SummaryStore from "SummaryStore" /* 11815 */;
 import size from "module_2" /* 2 */;
 
 let channel, closure_3;
 
-const f103204 = () => connected.isConnected();
+const f103413 = () => connected.isConnected();
 function fetchSummary() {
   return obj(...arguments);
 }
@@ -504,7 +504,7 @@ function useChannelSummaries(channelIds) {
   let memo;
   obj = channelIds(memo[12]);
   const items = [GatewayConnectionStore];
-  const stateFromStores = obj.useStateFromStores(items, f103204);
+  const stateFromStores = obj.useStateFromStores(items, f103413);
   const items1 = [channelIds];
   memo = react.useMemo(() => channelIds.join(","), items1);
   const items2 = [memo, stateFromStores];
@@ -718,7 +718,7 @@ export function useMaybeFetchChannelAffinitiesAndSummaries() {
   let memo;
   const items1 = [GatewayConnectionStore];
   obj = items(memo[12]);
-  const stateFromStores = obj.useStateFromStores(items1, f103204);
+  const stateFromStores = obj.useStateFromStores(items1, f103413);
   const items2 = [items];
   memo = react.useMemo(() => channelIds.join(","), items2);
   const items3 = [memo, stateFromStores];

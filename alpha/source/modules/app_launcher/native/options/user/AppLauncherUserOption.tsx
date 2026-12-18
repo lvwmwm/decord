@@ -1,22 +1,22 @@
-// Module ID: 13390
-// Function ID: 13391
+// Module ID: 13413
+// Function ID: 13414
 // Name: AppLauncherUserOption
-// Dependencies: [32, 19, 5316, 21, 5315, 575, 504, 13382, 2026, 5755, 13391, 2127, 13391, 1189, 13385, 10775, 13388, 5846, 2]
+// Dependencies: [32, 19, 5328, 21, 5327, 575, 504, 13405, 2026, 5764, 13414, 2127, 13414, 1189, 13408, 10793, 13411, 5855, 2]
 // Exports: default
 
-// Module 13390 (AppLauncherUserOption)
+// Module 13413 (AppLauncherUserOption)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2026 */;
 import asyncRequire from "asyncRequire" /* 2127 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
-import AppLauncherSelectOptionFormRowDefault from "AppLauncherSelectOptionFormRow" /* 13382 */;
-import AppLauncherOptionIconDefault from "AppLauncherOptionIcon" /* 13385 */;
-import AppLauncherUserListActionSheet from "AppLauncherUserListActionSheet" /* 13391 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
+import AppLauncherSelectOptionFormRowDefault from "AppLauncherSelectOptionFormRow" /* 13405 */;
+import AppLauncherOptionIconDefault from "AppLauncherOptionIcon" /* 13408 */;
+import AppLauncherUserListActionSheet from "AppLauncherUserListActionSheet" /* 13414 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5316 */;
-import createStyles from "createStyles" /* 5315 */;
+import AccessibilityStore from "AccessibilityStore" /* 5328 */;
+import createStyles from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -87,7 +87,7 @@ export default function AppLauncherUserOption(option) {
         },
         onActionSheetDismiss: _slicedToArray
       };
-      const tmp5 = asyncRequire(13391, dependencyMap.paths);
+      const tmp5 = asyncRequire(13414, dependencyMap.paths);
       openLazy(tmp5, AppLauncherUserListActionSheet.APP_LAUNCHER_USER_LIST_ACTION_SHEET_KEY, obj2);
     },
     leading: tmp9Result,
@@ -105,18 +105,18 @@ export default function AppLauncherUserOption(option) {
     const Avatar = tmp2(1189).Avatar;
     tmp9Result = tmp9(Avatar, obj3);
   } else {
-    const obj4 = { icon: jsx(option(10775).UserCircleIcon, { size: "sm", color: "interactive-text-default" }), wrapperStyle: tmp.iconWrapper };
+    const obj4 = { icon: jsx(option(10793).UserCircleIcon, { size: "sm", color: "interactive-text-default" }), wrapperStyle: tmp.iconWrapper };
     const tmp10Result = AppLauncherOptionIconDefault;
     tmp9Result = tmp9(tmp10Result, obj4);
   }
   if (null != tmp8) {
     const obj5 = { guildId: guild_id, user: tmp8 };
-    tmp9Result2 = tmp9(tmp10(13388), obj5);
+    tmp9Result2 = tmp9(tmp10(13411), obj5);
   } else {
     tmp9Result2 = null;
     if (null != tmp6) {
       const obj6 = { variant: "body-md/medium", color: "text-default", children: tmp6 };
-      tmp9Result2 = tmp9(tmp2(5846).Text, obj6);
+      tmp9Result2 = tmp9(tmp2(5855).Text, obj6);
     }
   }
   return jsx(tmp11, obj2);

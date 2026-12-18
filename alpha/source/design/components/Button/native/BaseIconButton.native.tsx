@@ -1,17 +1,17 @@
-// Module ID: 6947
-// Function ID: 6948
+// Module ID: 6957
+// Function ID: 6958
 // Name: BaseIconButton
-// Dependencies: [19, 21, 5315, 5865, 1661, 5862, 5866, 5868, 5870, 2]
+// Dependencies: [19, 21, 5327, 5874, 1661, 5871, 5875, 5877, 5879, 2]
 // Exports: BaseIconButton
 
-// Module 6947 (BaseIconButton)
+// Module 6957 (BaseIconButton)
 import Fragment from "Fragment" /* 21 */;
 import _mod1661 from "module_1661" /* 1661 */;
-import IconDefault from "Icon" /* 5862 */;
-import ButtonConstants from "ButtonConstants" /* 5865 */;
-import ButtonHooks from "ButtonHooks" /* 5866 */;
+import IconDefault from "Icon" /* 5871 */;
+import ButtonConstants from "ButtonConstants" /* 5874 */;
+import ButtonHooks from "ButtonHooks" /* 5875 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5315 */;
+import createStyles from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 const module_1661 = _mod1661;
@@ -76,17 +76,17 @@ export function BaseIconButton(ref) {
   const iconSizeStyles = obj3.useIconSizeStyles(DEFAULT_BUTTON_SIZE, true, maxFontSizeMultiplier);
   let MEDIUM_BUTTON_HEIGHT = ButtonConstants.LARGE_BUTTON_HEIGHT;
   if ("sm" === DEFAULT_BUTTON_SIZE) {
-    MEDIUM_BUTTON_HEIGHT = tmp5(5865).SMALL_BUTTON_HEIGHT;
+    MEDIUM_BUTTON_HEIGHT = tmp5(5874).SMALL_BUTTON_HEIGHT;
   } else if ("md" === DEFAULT_BUTTON_SIZE) {
-    MEDIUM_BUTTON_HEIGHT = tmp5(5865).MEDIUM_BUTTON_HEIGHT;
+    MEDIUM_BUTTON_HEIGHT = tmp5(5874).MEDIUM_BUTTON_HEIGHT;
   }
-  const bound = Math.max((tmp5(5865).MINIMUM_HIT_AREA - MEDIUM_BUTTON_HEIGHT) / 2, 0);
-  const BaseButton = tmp5(5868).BaseButton;
+  const bound = Math.max((tmp5(5874).MINIMUM_HIT_AREA - MEDIUM_BUTTON_HEIGHT) / 2, 0);
+  const BaseButton = tmp5(5877).BaseButton;
   const merged1 = Object.assign(merged);
   const items = [tmp4.button, style];
   const items1 = [tmp4.pill, pillStyle];
   let str3 = "xs";
-  const ButtonPill = tmp5(5870).ButtonPill;
+  const ButtonPill = tmp5(5879).ButtonPill;
   if ("lg" === DEFAULT_BUTTON_SIZE) {
     str3 = "sm";
   }

@@ -1,12 +1,12 @@
-// Module ID: 19576
-// Function ID: 19577
+// Module ID: 19661
+// Function ID: 19662
 // Name: conjurePlanOverlayDesign
-// Dependencies: [19577, 19580, 2]
+// Dependencies: [19662, 19665, 2]
 // Exports: conjurePlanDesignPreviews, conjurePlanOverlayWidgetBox
 
-// Module 19576 (conjurePlanOverlayDesign)
-import conjurePlanExperienceSurfaces from "conjurePlanExperienceSurfaces" /* 19577 */;
-import conjureOverlayPreview from "conjureOverlayPreview" /* 19580 */;
+// Module 19661 (conjurePlanOverlayDesign)
+import conjurePlanExperienceSurfaces from "conjurePlanExperienceSurfaces" /* 19662 */;
+import conjureOverlayPreview from "conjureOverlayPreview" /* 19665 */;
 import size_mod from "module_2" /* 2 */;
 
 let c2 = 1920;
@@ -103,7 +103,7 @@ export function conjurePlanDesignPreviews(proposal) {
     if (null != id3) {
       const obj4 = { experienceId: id3, design: overlay_design_image1, size: overlayWidgetPreviewSize(overlay_widget) };
       overlay_widget = proposal.overlay_widget;
-      overlayWidgetPreviewSize = tmp(19580).overlayWidgetPreviewSize;
+      overlayWidgetPreviewSize = tmp(19665).overlayWidgetPreviewSize;
       conjureOverlayPreview;
       if (overlay_widget == null) {
         overlay_widget = null;

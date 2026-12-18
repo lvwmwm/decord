@@ -1,12 +1,12 @@
-// Module ID: 8539
-// Function ID: 8540
+// Module ID: 8554
+// Function ID: 8555
 // Name: useIsAccessibilityServiceEnabled
-// Dependencies: [560, 5770, 5829, 2]
+// Dependencies: [560, 5779, 5838, 2]
 // Exports: getIsAccessibilityServiceEnabled, useIsAccessibilityServiceEnabled
 
-// Module 8539 (useIsAccessibilityServiceEnabled)
-import react_nativeDefault from "react-native" /* 5770 */;
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5829 */;
+// Module 8554 (useIsAccessibilityServiceEnabled)
+import react_nativeDefault from "react-native" /* 5779 */;
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5838 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

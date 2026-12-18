@@ -1,18 +1,18 @@
-// Module ID: 17613
-// Function ID: 17614
+// Module ID: 17731
+// Function ID: 17732
 // Name: HappeningNowCard
-// Dependencies: [19, 17, 17612, 21, 5315, 7411, 5483, 6944, 5846, 2]
+// Dependencies: [19, 17, 17730, 21, 5327, 7421, 5468, 6954, 5855, 2]
 // Exports: HappeningNowCardHeader, HappeningNowCardSubtitle, default
 
-// Module 17613 (HappeningNowCard)
+// Module 17731 (HappeningNowCard)
 import react_native from "react-native" /* 17 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import Card_Card from "Card/Card" /* 6944 */;
-import useIsWindowLargeDefault from "useIsWindowLarge" /* 7411 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import Card_Card from "Card/Card" /* 6954 */;
+import useIsWindowLargeDefault from "useIsWindowLarge" /* 7421 */;
 import react from "react" /* 19 */;
-import HappeningNowConstants from "HappeningNowConstants" /* 17612 */;
+import HappeningNowConstants from "HappeningNowConstants" /* 17730 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size_mod from "module_2" /* 2 */;
 
 let HAPPENING_NOW_BADGE_SIZE;
@@ -33,7 +33,7 @@ let metroRequire;
 let obj2;
 let tmp;
 let unpackModuleId;
-const useColorThemeBackgroundDefault = tmp(5483);
+const useColorThemeBackgroundDefault = tmp(5468);
 const View = react_native.View;
 const HAPPENING_NOW_CARD_MARGIN_RIGHT = HappeningNowConstants.HAPPENING_NOW_CARD_MARGIN_RIGHT;
 ({ HAPPENING_NOW_CARD_PADDING: hasOwnProperty, HAPPENING_NOW_CARD_HEIGHT: metroRequire, HAPPENING_NOW_BADGE_SIZE } = HappeningNowConstants);

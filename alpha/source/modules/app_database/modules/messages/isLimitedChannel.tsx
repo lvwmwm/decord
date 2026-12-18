@@ -1,13 +1,13 @@
-// Module ID: 9858
-// Function ID: 9859
+// Module ID: 9874
+// Function ID: 9875
 // Name: isLimitedChannel
-// Dependencies: [5167, 5691, 1071, 2]
+// Dependencies: [5179, 5696, 1071, 2]
 // Exports: isLimitedChannel, isLimitedChannelId
 
-// Module 9858 (isLimitedChannel)
+// Module 9874 (isLimitedChannel)
 import Constants from "Constants" /* 1071 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5691 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5696 */;
 import size from "module_2" /* 2 */;
 
 const ChannelTypes = Constants.ChannelTypes;

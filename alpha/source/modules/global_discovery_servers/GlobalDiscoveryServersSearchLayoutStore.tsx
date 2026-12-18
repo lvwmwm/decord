@@ -1,13 +1,13 @@
-// Module ID: 15808
-// Function ID: 15809
+// Module ID: 15932
+// Function ID: 15933
 // Name: GlobalDiscoveryServersSearchLayoutStore
-// Dependencies: [15807, 15809, 504, 572, 2]
+// Dependencies: [15931, 15933, 504, 572, 2]
 
-// Module 15808 (GlobalDiscoveryServersSearchLayoutStore)
+// Module 15932 (GlobalDiscoveryServersSearchLayoutStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GlobalDiscoveryServersSearchCountsStore from "GlobalDiscoveryServersSearchCountsStore" /* 15807 */;
-import GlobalDiscoveryServersSearchResultsStore from "GlobalDiscoveryServersSearchResultsStore" /* 15809 */;
+import GlobalDiscoveryServersSearchCountsStore from "GlobalDiscoveryServersSearchCountsStore" /* 15931 */;
+import GlobalDiscoveryServersSearchResultsStore from "GlobalDiscoveryServersSearchResultsStore" /* 15933 */;
 import size from "module_2" /* 2 */;
 
 function reset() {

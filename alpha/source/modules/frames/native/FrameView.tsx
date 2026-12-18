@@ -1,21 +1,21 @@
-// Module ID: 20212
-// Function ID: 20213
+// Module ID: 20295
+// Function ID: 20296
 // Name: FrameView
-// Dependencies: [32, 19, 5495, 5507, 21, 7753, 504, 7915, 20213, 7924, 572, 7937, 20214, 14463, 20215, 5754, 1114, 5513, 20216, 14480, 12564, 5508, 14508, 2]
+// Dependencies: [32, 19, 5481, 5509, 21, 7763, 504, 7928, 20296, 7936, 572, 7951, 20297, 14494, 20298, 5763, 1114, 5515, 20299, 14511, 12594, 5510, 14539, 2]
 // Exports: default
 
-// Module 20212 (FrameView)
+// Module 20295 (FrameView)
 import Fragment from "Fragment" /* 21 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl3 from "intl" /* 1114 */;
-import FramesConstants from "FramesConstants" /* 5507 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5754 */;
-import leaveFrame from "leaveFrame" /* 7937 */;
-import FramePoolManagerDefault from "FramePoolManager" /* 12564 */;
-import frames_getDefaultOrientationLockState from "frames/getDefaultOrientationLockState" /* 20214 */;
+import FramesConstants from "FramesConstants" /* 5509 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5763 */;
+import leaveFrame from "leaveFrame" /* 7951 */;
+import FramePoolManagerDefault from "FramePoolManager" /* 12594 */;
+import frames_getDefaultOrientationLockState from "frames/getDefaultOrientationLockState" /* 20297 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5495 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5481 */;
 import size from "module_2" /* 2 */;
 
 let _slicedToArray = _slicedToArray_mod;

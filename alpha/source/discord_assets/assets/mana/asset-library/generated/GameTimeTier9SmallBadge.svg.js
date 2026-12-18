@@ -1,8 +1,8 @@
-// Module ID: 16012
-// Function ID: 16013
+// Module ID: 16136
+// Function ID: 16137
 // Dependencies: [2]
 
-// Module 16012
+// Module 16136
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/GameTimeTier9SmallBadge.svg.js");

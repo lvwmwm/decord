@@ -1,25 +1,21 @@
-// Module ID: 5339
-// Function ID: 5340
+// Module ID: 5351
+// Function ID: 5352
 // Name: ClientThemesBackgroundStore
-// Dependencies: [1195, 1194, 1196, 1234, 5170, 5167, 1391, 1243, 5340, 1197, 5343, 5344, 5143, 5346, 5151, 5370, 2182, 5373, 5374, 504, 1242, 572, 2]
+// Dependencies: [1195, 1194, 1196, 1234, 1391, 1243, 5352, 1197, 5355, 5356, 5155, 2182, 5358, 5359, 504, 1242, 572, 2]
 
-// Module 5339 (ClientThemesBackgroundStore)
+// Module 5351 (ClientThemesBackgroundStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ThemeConstants from "ThemeConstants" /* 1197 */;
 import ClientThemesUtils from "ClientThemesUtils" /* 1242 */;
 import ClientThemesConstants from "ClientThemesConstants" /* 1243 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2182 */;
-import dismissible_content from "dismissible_content" /* 5151 */;
-import ChannelRecord from "ChannelRecord" /* 5170 */;
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5340 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5346 */;
-import ThemeActionCreators from "ThemeActionCreators" /* 5374 */;
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5352 */;
+import ThemeActionCreators from "ThemeActionCreators" /* 5359 */;
 import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1195 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
 import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
 
@@ -35,7 +31,7 @@ function getAppliedHexagonCampaignPreset() {
     let tmp5;
     if (null != backgroundGradientPresetId) {
       let tmp8;
-      if (null != closure_12[backgroundGradientPresetId]) {
+      if (null != closure_10[backgroundGradientPresetId]) {
         const tmpResult = require("HexagonCampaignUtils");
         const result = tmpResult.isHexagonCampaignClientThemePreset(tmp7.id);
         let tmp10 = !result;
@@ -57,17 +53,16 @@ function getAppliedHexagonCampaignPreset() {
   return tmp3;
 }
 function reset() {
-  const tmp = closure_15;
+  const tmp = closure_13;
   if (tmp) {
     let closure_3 = getAppliedHexagonCampaignPreset();
   }
-  c17 = false;
-  c16 = false;
+  c14 = false;
 }
 function handleUserStoreChange() {
   let flag;
   if (null != user) {
-    const tmp = c17;
+    const tmp = c14;
     if (!tmp) {
       const obj = require("HexagonCampaignUtils");
       const result = obj.isHexagonCampaignClientThemePreset(user.id);
@@ -77,7 +72,7 @@ function handleUserStoreChange() {
         tmp6 = null == UserStore.getCurrentUser();
       }
       if (!tmp6) {
-        const tmp3Result = tmp3(5344);
+        const tmp3Result = tmp3(5356);
         tmp6 = !tmp3Result.isHexagonCampaignPerkExpiredForCurrentUser(HexagonCampaignPerk.CLIENT_THEME);
       }
       if (!tmp6) {
@@ -86,11 +81,11 @@ function handleUserStoreChange() {
       }
       const obj3 = PremiumUtilsDefault;
       const tmp14 = !obj3.canUseClientThemes(UserStore.getCurrentUser());
-      if (tmp14 === closure_15) {
+      if (tmp14 === closure_13) {
         return flag;
       } else {
-        closure_15 = tmp14;
-        c17 = false;
+        closure_13 = tmp14;
+        c14 = false;
       }
     }
   }
@@ -117,7 +112,7 @@ function handleSelectivelySyncedStoreChange() {
     let tmp10;
     if (null != backgroundGradientPresetId) {
       let tmp5;
-      if (null != closure_12[backgroundGradientPresetId]) {
+      if (null != closure_10[backgroundGradientPresetId]) {
         const tmpResult = require("HexagonCampaignUtils");
         const result = tmpResult.isHexagonCampaignClientThemePreset(tmp4.id);
         let tmp7 = !result;
@@ -165,7 +160,7 @@ function handleUserSettingsProtoStoreUpdate() {
     tmpResult4.setUseSystemTheme(tmp3.OFF);
   }
   if (null != backgroundGradientPresetId) {
-    if (null != closure_12[backgroundGradientPresetId]) {
+    if (null != closure_10[backgroundGradientPresetId]) {
       const tmpResult5 = require("HexagonCampaignUtils");
       const result1 = tmpResult5.isHexagonCampaignClientThemePreset(tmp9.id);
       let tmp11 = !result1;
@@ -181,7 +176,7 @@ function handleUserSettingsProtoStoreUpdate() {
         if (user != null) {
           id = user.id;
         }
-        if (id !== closure_12[backgroundGradientPresetId].id) {
+        if (id !== closure_10[backgroundGradientPresetId].id) {
           user = tmp9;
         }
       } else {
@@ -192,13 +187,11 @@ function handleUserSettingsProtoStoreUpdate() {
     user = undefined;
   }
 }
-const isGuildTextChannelType = ChannelRecord.isGuildTextChannelType;
-const authStore2 = ClientThemesConstants.BACKGROUND_GRADIENT_PRESETS_MAP;
+const authStore = ClientThemesConstants.BACKGROUND_GRADIENT_PRESETS_MAP;
 const HexagonCampaignPerk = HexagonCampaignConstants.HexagonCampaignPerk;
 const SystemThemeState = ThemeConstants.SystemThemeState;
-let closure_15 = true;
-let c16 = false;
-let c17 = false;
+let closure_13 = true;
+let c14 = false;
 const PersistedStore = get_initializedDefault.PersistedStore;
 class ClientThemesBackgroundStore extends PersistedStore {
   constructor() {
@@ -219,13 +212,13 @@ class ClientThemesBackgroundStore extends PersistedStore {
     return applyArgumentsResult;
   }
   initialize(gradientPresetId) {
-    c17 = false;
+    c14 = false;
     if (null != gradientPresetId) {
       gradientPresetId = gradientPresetId.gradientPresetId;
       let tmp10;
       if (null != gradientPresetId) {
         let tmp3;
-        if (null != closure_12[gradientPresetId]) {
+        if (null != closure_10[gradientPresetId]) {
           const obj = require("HexagonCampaignUtils");
           const result = obj.isHexagonCampaignClientThemePreset(tmp2.id);
           let tmp7 = !result;
@@ -234,7 +227,7 @@ class ClientThemesBackgroundStore extends PersistedStore {
             tmp7 = null == UserStore.getCurrentUser();
           }
           if (!tmp7) {
-            const tmp4Result = tmp4(5344);
+            const tmp4Result = tmp4(5356);
             tmp7 = !tmp4Result.isHexagonCampaignPerkExpiredForCurrentUser(HexagonCampaignPerk.CLIENT_THEME);
           }
           if (tmp7) {
@@ -244,9 +237,9 @@ class ClientThemesBackgroundStore extends PersistedStore {
         tmp10 = tmp3;
       }
       let closure_3 = tmp10;
-      closure_15 = true !== gradientPresetId.canUseClientThemes;
+      closure_13 = true !== gradientPresetId.canUseClientThemes;
     }
-    this.waitFor(ChannelStore, SelectivelySyncedUserSettingsStore, ThemeStore, UnsyncedUserSettingsStore, UserSettingsProtoStore, UserStore);
+    this.waitFor(SelectivelySyncedUserSettingsStore, ThemeStore, UnsyncedUserSettingsStore, UserSettingsProtoStore, UserStore);
     const items = [UserStore];
     this.syncWith(items, handleUserStoreChange);
     const items1 = [SelectivelySyncedUserSettingsStore];
@@ -254,9 +247,9 @@ class ClientThemesBackgroundStore extends PersistedStore {
   }
   getState() {
     let obj;
-    const tmp = closure_15;
+    const tmp = closure_13;
     if (tmp) {
-      const tmp4 = c17;
+      const tmp4 = c14;
       if (!tmp4) {
         if (null != user) {
           let obj3;
@@ -299,7 +292,7 @@ Object.defineProperty(prototype, "gradientPreset", {
       let tmp16;
       if (null != prop) {
         let tmp19;
-        if (null != closure_12[prop]) {
+        if (null != closure_10[prop]) {
           const tmpResult = require("HexagonCampaignUtils");
           const result = tmpResult.isHexagonCampaignClientThemePreset(tmp18.id);
           let tmp21 = !result;
@@ -317,9 +310,9 @@ Object.defineProperty(prototype, "gradientPreset", {
         tmp16 = tmp19;
       }
       let tmp25 = tmp16;
-      if (closure_15) {
+      if (closure_13) {
         let tmp27;
-        const tmp26 = c17;
+        const tmp26 = c14;
         if (tmp26) {
           tmp27 = user;
         } else if (null != tmp16) {
@@ -334,7 +327,7 @@ Object.defineProperty(prototype, "gradientPreset", {
     } else {
       let tmp5;
       if (null != user) {
-        const tmp6 = c17;
+        const tmp6 = c14;
         if (tmp6) {
           tmp5 = user;
         } else {
@@ -371,19 +364,13 @@ Object.defineProperty(prototype, "hasHiddenHexagonCampaignPreset", {
 });
 Object.defineProperty(prototype, "isPreview", {
   get: function isPreview() {
-    return closure_15;
+    return closure_13;
   },
   set: undefined
 });
 Object.defineProperty(prototype, "isUpsellGradientPreview", {
   get: function isUpsellGradientPreview() {
-    return c17;
-  },
-  set: undefined
-});
-Object.defineProperty(prototype, "isCoachmark", {
-  get: function isCoachmark() {
-    return c16;
+    return c14;
   },
   set: undefined
 });
@@ -398,21 +385,21 @@ ClientThemesBackgroundStore.persistKey = "ClientThemesBackgroundStore";
 let obj = {
   UPDATE_BACKGROUND_GRADIENT_PRESET: function handleUpdateBackgroundGradientPreset(presetId) {
     presetId = presetId.presetId;
-    let tmp = closure_15 && null != presetId;
+    let tmp = closure_13 && null != presetId;
     if (tmp) {
       const obj = require("HexagonCampaignUtils");
       let result = obj.isHexagonCampaignClientThemePreset(presetId);
       const tmp3 = require;
       if (result) {
-        const tmp3Result = tmp3(5344);
+        const tmp3Result = tmp3(5356);
         result = !tmp3Result.isHexagonCampaignPerkExpiredForCurrentUser(HexagonCampaignPerk.CLIENT_THEME);
       }
       tmp = !result;
     }
-    c17 = tmp;
+    c14 = tmp;
     let tmp7;
     if (null != presetId) {
-      tmp7 = closure_12[presetId];
+      tmp7 = closure_10[presetId];
     }
     let closure_3 = tmp7;
   },
@@ -426,33 +413,13 @@ let obj = {
   },
   RESET_PREVIEW_CLIENT_THEME: function handleResetPreviewClientTheme() {
     let tmp;
-    if (closure_15) {
+    if (closure_13) {
       tmp = getAppliedHexagonCampaignPreset();
     }
     let closure_3 = tmp;
-    c17 = false;
+    c14 = false;
   },
   CLIENT_THEMES_EDITOR_CLOSE: reset,
-  CHANNEL_SELECT: function handleChannelSelect(channelId) {
-    channelId = channelId.channelId;
-    const guildId = channelId.guildId;
-    if (null != channelId) {
-      if (null != guildId) {
-        const obj2 = DismissibleContentUnsafeUtils;
-        const tmp6 = require;
-        if (!obj2.UNSAFE_isDismissibleContentDismissed(dismissible_content.DismissibleContent.CLIENT_THEMES_COACHMARK)) {
-          const tmp6Result = tmp6(5370);
-          if (tmp6Result.ageEligibleForPremiumUpsell(tmp)) {
-            const channel = ChannelStore.getChannel(channelId);
-            const tmp4 = null != channel && isGuildTextChannelType(channel.type);
-            if (tmp4) {
-              c16 = true;
-            }
-          }
-        }
-      }
-    }
-  },
   LOGOUT: reset,
   CACHE_LOADED: handleUserSettingsProtoStoreUpdate,
   CONNECTION_OPEN: handleUserSettingsProtoStoreUpdate,

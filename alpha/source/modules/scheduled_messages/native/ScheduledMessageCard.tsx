@@ -1,21 +1,21 @@
-// Module ID: 10138
-// Function ID: 10139
+// Module ID: 10156
+// Function ID: 10157
 // Name: ScheduledMessageCard
-// Dependencies: [19, 17, 5167, 1071, 21, 5315, 575, 504, 1100, 5894, 10139, 6944, 1114, 10146, 6787, 10148, 10153, 5846, 10133, 10155, 10156, 2]
+// Dependencies: [19, 17, 5179, 1071, 21, 5327, 575, 504, 1100, 5903, 10157, 6954, 1114, 10164, 6797, 10166, 10171, 5855, 10151, 10173, 10174, 2]
 
-// Module 10138 (ScheduledMessageCard)
+// Module 10156 (ScheduledMessageCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1100 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5894 */;
-import ScheduledMessageUtils from "ScheduledMessageUtils" /* 10133 */;
-import ForLaterCardStatusHeader2 from "ForLaterCardStatusHeader" /* 10155 */;
-import CalendarPlusIcon from "CalendarPlusIcon" /* 10156 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5903 */;
+import ScheduledMessageUtils from "ScheduledMessageUtils" /* 10151 */;
+import ForLaterCardStatusHeader2 from "ForLaterCardStatusHeader" /* 10173 */;
+import CalendarPlusIcon from "CalendarPlusIcon" /* 10174 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5315 */;
+import createStyles from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;

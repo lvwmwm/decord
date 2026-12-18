@@ -1,20 +1,20 @@
-// Module ID: 20114
-// Function ID: 20115
+// Module ID: 20197
+// Function ID: 20198
 // Name: GooglePlayPriceChangeActionSheet
-// Dependencies: [19, 17, 2187, 20115, 1071, 5164, 21, 5315, 575, 504, 2182, 6114, 7738, 5846, 1114, 2197, 5860, 2]
+// Dependencies: [19, 17, 2187, 20198, 1071, 5176, 21, 5327, 575, 504, 2182, 6123, 7748, 5855, 1114, 2197, 5869, 2]
 // Exports: default
 
-// Module 20114 (GooglePlayPriceChangeActionSheet)
+// Module 20197 (GooglePlayPriceChangeActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2197 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5164 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5176 */;
 import react from "react" /* 19 */;
 import SubscriptionStore from "SubscriptionStore" /* 2187 */;
-import GooglePlayPriceChangeStore from "GooglePlayPriceChangeStore" /* 20115 */;
+import GooglePlayPriceChangeStore from "GooglePlayPriceChangeStore" /* 20198 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 let c9;
@@ -68,20 +68,20 @@ export default function GooglePlayPriceChangeActionSheet(markAsDismissed) {
   const intervalType = tmp2Result5.getInterval(str).intervalType;
   const tmp2Result6 = markAsDismissed(2182);
   const intervalStringAsNoun = tmp2Result6.getIntervalStringAsNoun(intervalType);
-  const tmp2Result7 = markAsDismissed(6114);
+  const tmp2Result7 = markAsDismissed(6123);
   const formatPriceResult = tmp2Result7.formatPrice(stateFromStores.oldPrice, stateFromStores.oldCurrency);
-  const tmp2Result8 = markAsDismissed(6114);
+  const tmp2Result8 = markAsDismissed(6123);
   const obj3 = { children: closure_9(View, obj4) };
   obj4 = { style: tmp.container, children: items3 };
   const obj5 = { style: tmp.textContainer, children: items2 };
   const formatPriceResult1 = tmp2Result8.formatPrice(stateFromStores.newPrice, stateFromStores.newCurrency);
-  const BottomSheet = tmp2(7738).BottomSheet;
+  const BottomSheet = tmp2(7748).BottomSheet;
   const obj6 = { variant: "heading-xl/semibold", style: tmp.header, children: intl.format(markAsDismissed(1114).t.x0bFvn, { subscriptionName: tierDisplayNameByPlanId }) };
-  const Text = tmp2(5846).Text;
+  const Text = tmp2(5855).Text;
   intl = tmp2(1114).intl;
   items2 = [closure_8(Text, obj6), ];
   const obj7 = { variant: "body-md/medium", style: tmp.body, children: format(prop, obj8) };
-  const Text2 = tmp2(5846).Text;
+  const Text2 = tmp2(5855).Text;
   const intl2 = tmp2(1114).intl;
   format = intl2.format;
   obj8 = { subscriptionName: tierDisplayNameByPlanId, changeDate: new Date(stateFromStores.expectedChargeTime), interval: intervalStringAsNoun, newPrice: formatPriceResult1, oldPrice: formatPriceResult, hc_article_url: obj14.getArticleURL(HelpdeskArticles.SUBSCRIPTION_CANCEL) };
@@ -97,7 +97,7 @@ export default function GooglePlayPriceChangeActionSheet(markAsDismissed) {
       markAsDismissed(ContentDismissActionType.USER_DISMISS);
     }
   };
-  const Button = tmp2(5860).Button;
+  const Button = tmp2(5869).Button;
   intl3 = tmp2(1114).intl;
   items3[1] = closure_8(Button, obj9);
   return closure_8(BottomSheet, obj3);

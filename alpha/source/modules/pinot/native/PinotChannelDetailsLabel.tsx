@@ -1,16 +1,16 @@
-// Module ID: 19879
-// Function ID: 19880
+// Module ID: 19964
+// Function ID: 19965
 // Name: PinotChannelDetailsLabel
-// Dependencies: [19, 21, 5315, 575, 11889, 1114, 3740, 6951, 6037, 5846, 2]
+// Dependencies: [19, 21, 5327, 575, 11910, 1114, 3748, 6961, 6046, 5855, 2]
 // Exports: PinotChannelDetailsLabel
 
-// Module 19879 (PinotChannelDetailsLabel)
+// Module 19964 (PinotChannelDetailsLabel)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef3740 from "module_3740" /* 3740 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6037 */;
+import _modDef3748 from "module_3748" /* 3748 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6046 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -29,13 +29,13 @@ export function PinotChannelDetailsLabel(channel) {
   let stringResult1;
   channel = channel.channel;
   const tmp = closure_5();
-  let obj = stringResult1(11889);
+  let obj = stringResult1(11910);
   if (obj.useIsPinotChannelLabelVisible(channel, "mobile_channel_details_label")) {
     const intl = tmp2(1114).intl;
-    const stringResult = intl.string(_modDef3740.uneDIi);
+    const stringResult = intl.string(_modDef3748.uneDIi);
     const intl2 = tmp2(1114).intl;
-    stringResult1 = intl2.string(_modDef3740["01KOls"]);
-    const PressableOpacity = tmp2(6951).PressableOpacity;
+    stringResult1 = intl2.string(_modDef3748["01KOls"]);
+    const PressableOpacity = tmp2(6961).PressableOpacity;
     return <PressableOpacity onPress={function handlePress() {
       const obj = ToastActionCreatorsDefault;
       const obj2 = { text: stringResult1 };

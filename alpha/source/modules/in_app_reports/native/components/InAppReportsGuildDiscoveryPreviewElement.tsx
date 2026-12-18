@@ -1,22 +1,22 @@
-// Module ID: 15255
-// Function ID: 15256
+// Module ID: 15284
+// Function ID: 15285
 // Name: InAppReportsGuildDiscoveryPreviewElement
-// Dependencies: [19, 17, 5316, 21, 5315, 575, 504, 5312, 5846, 1114, 6793, 5188, 2]
+// Dependencies: [19, 17, 5328, 21, 5327, 575, 504, 5324, 5855, 1114, 6803, 5200, 2]
 // Exports: default
 
-// Module 15255 (InAppReportsGuildDiscoveryPreviewElement)
+// Module 15284 (InAppReportsGuildDiscoveryPreviewElement)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5188 */;
-import ColorUtils from "ColorUtils" /* 5312 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import GuildIconDefault from "GuildIcon" /* 6793 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5200 */;
+import ColorUtils from "ColorUtils" /* 5324 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import GuildIconDefault from "GuildIcon" /* 6803 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5316 */;
+import AccessibilityStore from "AccessibilityStore" /* 5328 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;

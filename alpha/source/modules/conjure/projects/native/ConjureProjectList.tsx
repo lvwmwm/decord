@@ -1,31 +1,31 @@
-// Module ID: 19681
-// Function ID: 19682
+// Module ID: 19765
+// Function ID: 19766
 // Name: ConjureProjectList
-// Dependencies: [5, 32, 19, 17, 5179, 21, 575, 5315, 1661, 5872, 6781, 7506, 1114, 4454, 14116, 13153, 5846, 19682, 19683, 6977, 9195, 5837, 5481, 1636, 1382, 19684, 19307, 19229, 1508, 504, 19685, 5857, 5863, 14770, 19235, 19370, 19672, 19661, 19669, 19686, 5755, 19366, 19371, 10912, 19292, 8186, 7507, 12650, 5860, 7899, 6787, 10710, 19688, 19689, 13457, 5830, 19650, 19673, 13430, 17229, 2]
+// Dependencies: [5, 32, 19, 17, 5191, 21, 575, 5327, 1661, 5881, 6791, 7516, 1114, 4462, 14139, 13183, 5855, 19766, 19767, 6987, 9211, 5846, 5466, 1636, 1382, 19768, 19388, 19307, 1508, 504, 19769, 5866, 5872, 14801, 19313, 19451, 19756, 19745, 19753, 19770, 5764, 19447, 19452, 10930, 19373, 8201, 7517, 12680, 5869, 7912, 6797, 10728, 19772, 19773, 13480, 5839, 19734, 19757, 13453, 17347, 2]
 // Exports: default
 
-// Module 19681 (ConjureProjectList)
+// Module 19765 (ConjureProjectList)
 import nativeDefault from "native" /* 575 */;
-import _modDef4454 from "module_4454" /* 4454 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5755 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import spring_spring from "spring/spring" /* 5857 */;
-import timing_timing from "timing/timing" /* 5872 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7899 */;
-import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9195 */;
-import ConjureRemixSheet from "ConjureRemixSheet" /* 10912 */;
-import filterConjureProjectsByName from "filterConjureProjectsByName" /* 14770 */;
-import conjureStandaloneScenes from "conjureStandaloneScenes" /* 19235 */;
-import ConjureEffortPicker from "ConjureEffortPicker" /* 19366 */;
-import useConjureCollapsedProjectsDefault from "useConjureCollapsedProjects" /* 19682 */;
-import ConjureServerProjectRowDefault from "ConjureServerProjectRow" /* 19683 */;
+import _modDef4462 from "module_4462" /* 4462 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5764 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import spring_spring from "spring/spring" /* 5866 */;
+import timing_timing from "timing/timing" /* 5881 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7912 */;
+import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9211 */;
+import ConjureRemixSheet from "ConjureRemixSheet" /* 10930 */;
+import filterConjureProjectsByName from "filterConjureProjectsByName" /* 14801 */;
+import conjureStandaloneScenes from "conjureStandaloneScenes" /* 19313 */;
+import ConjureEffortPicker from "ConjureEffortPicker" /* 19447 */;
+import useConjureCollapsedProjectsDefault from "useConjureCollapsedProjects" /* 19766 */;
+import ConjureServerProjectRowDefault from "ConjureServerProjectRow" /* 19767 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildStore from "GuildStore" /* 5179 */;
+import GuildStore from "GuildStore" /* 5191 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 const ConjureRemixSheetDefault = ConjureRemixSheet;
@@ -56,18 +56,18 @@ let tmp9;
 let unpackModuleId;
 const useSafeAreaInsetsDefault = tmp9(1636);
 const _modDef1661 = tmp9(1661);
-const springPresets = tmp2(5863);
-const timingPresets = tmp2(6781);
-const ThemedGradientDefault = tmp9(10710);
-const ChatInputActionButtonDefault = tmp9(13430);
-const useAnimatedKeyboardHeightDefault = tmp9(19229);
-const useConjureLandingModelCatalogDefault = tmp9(19370);
-const ConjureLandingModelChoices = tmp(19371);
-const ConjureNativeComposerDefault = tmp9(19650);
-const useConjureNativeHomeCreateDefault = tmp9(19672);
-const useConjureServerProjectsDefault = tmp9(19685);
-const ConjureProjectListGradientDefault = tmp9(19688);
-const ConjureHomeFeaturedProjectsDefault = tmp9(19689);
+const springPresets = tmp2(5872);
+const timingPresets = tmp2(6791);
+const ThemedGradientDefault = tmp9(10728);
+const ChatInputActionButtonDefault = tmp9(13453);
+const useAnimatedKeyboardHeightDefault = tmp9(19307);
+const useConjureLandingModelCatalogDefault = tmp9(19451);
+const ConjureLandingModelChoices = tmp(19452);
+const ConjureNativeComposerDefault = tmp9(19734);
+const useConjureNativeHomeCreateDefault = tmp9(19756);
+const useConjureServerProjectsDefault = tmp9(19769);
+const ConjureProjectListGradientDefault = tmp9(19772);
+const ConjureHomeFeaturedProjectsDefault = tmp9(19773);
 function ExpandingSearchBar(open) {
   let SearchBar;
   let intl;
@@ -159,10 +159,10 @@ function ShowMoreToggle(expanded) {
   const tmp = closure_15();
   let closure_0 = tmp;
   if (expanded) {
-    ChevronSmallDownIcon = tmp2(14116).ChevronSmallUpIcon;
+    ChevronSmallDownIcon = tmp2(14139).ChevronSmallUpIcon;
     tmp4 = tmp2;
   } else {
-    ChevronSmallDownIcon = tmp2(13153).ChevronSmallDownIcon;
+    ChevronSmallDownIcon = tmp2(13183).ChevronSmallDownIcon;
     tmp4 = tmp2;
   }
   const obj = {
@@ -185,10 +185,10 @@ function ShowMoreToggle(expanded) {
   obj3 = { size: "sm", color: nativeDefault.colors.ICON_MUTED };
   items = [unpackModuleId(React4, obj2), ];
   const obj4 = { variant: "body-sm/medium", color: "text-muted", style: tmp.showMoreLabel, children: string(expanded ? tmp9["ErYwU+"] : tmp9.Im1k9X) };
-  const Text = tmp4(5846).Text;
+  const Text = tmp4(5855).Text;
   const intl = tmp4(1114).intl;
   string = intl.string;
-  tmp9 = _modDef4454;
+  tmp9 = _modDef4462;
   items[1] = unpackModuleId(Text, obj4);
   return authStore2(metroRequire, obj);
 }
@@ -372,7 +372,7 @@ export default function ConjureProjectList(guildId) {
   let callback13;
   let tmp = guildId;
   let tmp2 = dependencyMap;
-  let obj = guildId(6977);
+  let obj = guildId(6987);
   const headerHeight = obj.useHeaderHeight();
   let obj2 = navigation;
   let tmp4 = _slicedToArray;
@@ -383,10 +383,10 @@ export default function ConjureProjectList(guildId) {
   dependencyMap = tmp8;
   let tmp9 = importDefault;
   const tmp10 = useIsUsingClientThemeDefault();
-  let obj3 = guildId(5837);
+  let obj3 = guildId(5846);
   const token = obj3.useToken(nativeDefault.colors.BACKGROUND_BASE_LOWEST);
-  let obj4 = guildId(5481);
-  let gradientValue = obj4.useGradientValue(guildId(5481).GradientPercentage.END);
+  let obj4 = guildId(5466);
+  let gradientValue = obj4.useGradientValue(guildId(5466).GradientPercentage.END);
   if (gradientValue == null) {
     gradientValue = token;
   }
@@ -397,9 +397,9 @@ export default function ConjureProjectList(guildId) {
     const _Math = Math;
     bound = Math.max(0, bottom - nativeDefault.space.PX_12);
   }
-  const isConjureEligibleGuild = tmp(19684).isConjureEligibleGuild;
-  tmp(19684);
-  const tmpResult11 = tmp(19307);
+  const isConjureEligibleGuild = tmp(19768).isConjureEligibleGuild;
+  tmp(19768);
+  const tmpResult11 = tmp(19388);
   let result = isConjureEligibleGuild(tmpResult11.useConjureEligibleGuilds("ConjureProjectList"), guildId);
   _asyncToGenerator = result;
   [tmp18, c4] = tmp4(obj2.useState(0), 2);
@@ -769,8 +769,8 @@ export default function ConjureProjectList(guildId) {
       let tmp84;
       if (0 === memo1.length) {
         let obj5 = { style: tmp8.listState, children: closure_11(Text2, obj6) };
-        obj6 = { variant: "body-md/normal", color: "text-muted", children: intl3.string(_modDef4454.X37fkR) };
-        Text2 = tmp(5846).Text;
+        obj6 = { variant: "body-md/normal", color: "text-muted", children: intl3.string(_modDef4462.X37fkR) };
+        Text2 = tmp(5855).Text;
         intl3 = tmp(1114).intl;
         tmp73Result2 = closure_11(sharedValue, obj5);
       }
@@ -791,15 +791,15 @@ export default function ConjureProjectList(guildId) {
       const obj11 = { style: tmp8.heading, children: items25 };
       const obj12 = { style: tmp8.hero, accessible: true, accessibilityRole: "header", children: items24 };
       const View = _modDef1661.View;
-      const obj13 = { variant: "nitro-sm", color: "text-muted", children: intl4.string(_modDef4454["t5Ls6/"]) };
-      const Text3 = tmp(5846).Text;
+      const obj13 = { variant: "nitro-sm", color: "text-muted", children: intl4.string(_modDef4462["t5Ls6/"]) };
+      const Text3 = tmp(5855).Text;
       intl4 = tmp(1114).intl;
       items24 = [tmp84(Text3, obj13), ];
       let tmp84Result = null;
       const tmp85 = shared;
       if (null != stateFromStores) {
         const obj14 = { variant: "nitro-sm", color: "text-default", lineClamp: 2, children: stateFromStores };
-        tmp84Result = tmp84(tmp(5846).Text, obj14);
+        tmp84Result = tmp84(tmp(5855).Text, obj14);
       }
       items24[1] = tmp84Result;
       items25 = [ref1(sharedValue, obj12), ];
@@ -811,15 +811,15 @@ export default function ConjureProjectList(guildId) {
       items25[1] = tmp84Result5;
       items26 = [ref1(sharedValue, obj11), , , , ];
       const obj16 = { title: tmpResult18.conjureHomeYourProjectsTitle(guildId, stateFromStores), titleLineClamp: 1, projects: memo, onOpen: callback7, onMore: callback14, onShowLess: callback4 };
-      tmpResult18 = tmp(19685);
+      tmpResult18 = tmp(19769);
       items26[1] = tmp84(onChange, obj16);
-      const obj17 = { title: intl5.string(_modDef4454["0A2hXa"]), projects: memo1, onOpen: callback7, onMore: callback14, onShowLess: callback4 };
+      const obj17 = { title: intl5.string(_modDef4462["0A2hXa"]), projects: memo1, onOpen: callback7, onMore: callback14, onShowLess: callback4 };
       intl5 = tmp(1114).intl;
       items26[2] = tmp84(onChange, obj17);
       items26[3] = tmp73Result2;
       const obj18 = { style: tmp8.section, children: items27 };
-      const obj19 = { variant: "body-sm/medium", color: "text-subtle", accessibilityRole: "header", style: tmp8.sectionTitle, children: intl6.string(_modDef4454.sJEboV) };
-      const Text4 = tmp(5846).Text;
+      const obj19 = { variant: "body-sm/medium", color: "text-subtle", accessibilityRole: "header", style: tmp8.sectionTitle, children: intl6.string(_modDef4462.sJEboV) };
+      const Text4 = tmp(5855).Text;
       intl6 = tmp(1114).intl;
       items27 = [tmp84(Text4, obj19), ];
       const obj20 = { inspirations: memo3, onCopyPrompt: tmp91 };
@@ -845,7 +845,7 @@ export default function ConjureProjectList(guildId) {
       items29 = [tmp8.bottomStack, animatedStyle1];
       const View2 = _modDef1661.View;
       const obj24 = { scrimBase: gradientValue };
-      items30 = [tmp84(tmp(13457).ChatInputScrimGradient, obj24), ];
+      items30 = [tmp84(tmp(13480).ChatInputScrimGradient, obj24), ];
       class ConjureProjectListTsx3 {
         constructor() {
           const obj = { paddingBottom: Math.max(_undefined.get(), c1 + c2) };
@@ -859,7 +859,7 @@ export default function ConjureProjectList(guildId) {
       if (result) {
         tmp84Result6 = null;
         if (tmp60) {
-          const obj25 = { style: ref.absoluteFill, entering: tmp(1661).FadeIn, exiting: tmp(1661).FadeOut, children: tmp84(tmp(5830).Backdrop, obj26) };
+          const obj25 = { style: ref.absoluteFill, entering: tmp(1661).FadeIn, exiting: tmp(1661).FadeOut, children: tmp84(tmp(5839).Backdrop, obj26) };
           const View3 = _modDef1661.View;
           obj26 = { onDismiss: callback9 };
           tmp84Result6 = tmp84(View3, obj25);
@@ -876,15 +876,15 @@ export default function ConjureProjectList(guildId) {
         const tmp97 = first1;
         if (null != createError) {
           const obj29 = { variant: "body-sm/normal", color: "text-feedback-critical", style: tmp8.error, children: createError };
-          tmp84Result7 = tmp84(tmp(5846).Text, obj29);
+          tmp84Result7 = tmp84(tmp(5855).Text, obj29);
         }
         const obj30 = { children: items32 };
         items32 = [tmp84Result7, ];
-        const obj31 = { projectId: tmp(19673).CONJURE_HOME_DRAFT_KEY, canSend: true, running: false, onSendFiles: handleSend, sending, ref: ref2, onFocusChange: tmp61, placeholder: intl7.string(_modDef4454.EuZPev), stackedAccessory: tmp84(sharedValue, obj32) };
+        const obj31 = { projectId: tmp(19757).CONJURE_HOME_DRAFT_KEY, canSend: true, running: false, onSendFiles: handleSend, sending, ref: ref2, onFocusChange: tmp61, placeholder: intl7.string(_modDef4462.EuZPev), stackedAccessory: tmp84(sharedValue, obj32) };
         const tmp9Result3 = ConjureNativeComposerDefault;
         intl7 = tmp(1114).intl;
         obj32 = { style: tmp8.composerAccessory, children: tmp84(tmp9Result4, obj33) };
-        obj33 = { IconComponent: tmp(17229).FiltersHorizontalIcon, onPress: callback12, disabled: sending, accessibilityLabel: intl8.string(_modDef4454["k2JN/p"]) };
+        obj33 = { IconComponent: tmp(17347).FiltersHorizontalIcon, onPress: callback12, disabled: sending, accessibilityLabel: intl8.string(_modDef4462["k2JN/p"]) };
         tmp9Result4 = ChatInputActionButtonDefault;
         intl8 = tmp(1114).intl;
         items32[1] = tmp84(tmp9Result3, obj31);
@@ -893,8 +893,8 @@ export default function ConjureProjectList(guildId) {
       items33 = [tmp84(sharedValue, obj28), ];
       let tmp84Result8 = null;
       if (result) {
-        const obj34 = { variant: "footnote/normal", color: "text-muted", style: tmp20.disclaimer, onLayout: callback1, children: intl9.string(_modDef4454.hebdhA) };
-        const Text5 = tmp(5846).Text;
+        const obj34 = { variant: "footnote/normal", color: "text-muted", style: tmp20.disclaimer, onLayout: callback1, children: intl9.string(_modDef4462.hebdhA) };
+        const Text5 = tmp(5855).Text;
         intl9 = tmp(1114).intl;
         tmp84Result8 = tmp84(Text5, obj34);
       }
@@ -914,25 +914,25 @@ export default function ConjureProjectList(guildId) {
     const tmp74 = sharedValue;
     if ("error" === fetchState) {
       const obj36 = { children: items34 };
-      const obj37 = { variant: "body-md/normal", color: "text-muted", children: intl.string(_modDef4454.DJAPMO) };
-      const Text = tmp(5846).Text;
+      const obj37 = { variant: "body-md/normal", color: "text-muted", children: intl.string(_modDef4462.DJAPMO) };
+      const Text = tmp(5855).Text;
       intl = tmp(1114).intl;
       items34 = [closure_11(Text, obj37), ];
       const obj38 = {
         variant: "secondary",
         size: "sm",
-        text: intl2.string(_modDef4454["WFJ/vb"]),
+        text: intl2.string(_modDef4462["WFJ/vb"]),
         onPress() {
               const obj = ConjureActionCreators;
               return obj.listGuildProjects(guildId);
             }
       };
-      const Button = tmp(5860).Button;
+      const Button = tmp(5869).Button;
       intl2 = tmp(1114).intl;
       items34[1] = closure_11(Button, obj38);
       tmp73Result = ref1(first1, obj36);
     } else {
-      tmp73Result = tmp73(tmp(6787).ActivityIndicator, {});
+      tmp73Result = tmp73(tmp(6797).ActivityIndicator, {});
     }
     tmp73Result2 = tmp73(tmp74, obj35);
   }

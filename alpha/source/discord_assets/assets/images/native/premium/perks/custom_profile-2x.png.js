@@ -1,8 +1,8 @@
-// Module ID: 10468
-// Function ID: 10469
+// Module ID: 10486
+// Function ID: 10487
 // Dependencies: [2]
 
-// Module 10468
+// Module 10486
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/perks/custom_profile-2x.png.js");

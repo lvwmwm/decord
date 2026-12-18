@@ -1,9 +1,9 @@
-// Module ID: 10703
-// Function ID: 10704
+// Module ID: 10721
+// Function ID: 10722
 // Name: UserAffinitiesTypes
 // Dependencies: [2]
 
-// Module 10703 (UserAffinitiesTypes)
+// Module 10721 (UserAffinitiesTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_affinities/UserAffinitiesTypes.tsx");

@@ -1,30 +1,30 @@
-// Module ID: 9120
-// Function ID: 9121
+// Module ID: 9136
+// Function ID: 9137
 // Name: Autocompleter
-// Dependencies: [7861, 9121, 5246, 5257, 1391, 6715, 6189, 9122, 5148, 6719, 9124, 9128, 2161, 5944, 5948, 2076, 1383, 12, 6718, 2]
+// Dependencies: [7874, 9137, 5258, 5269, 1391, 6725, 6199, 9138, 5160, 6729, 9140, 9144, 2161, 5953, 5957, 2076, 1383, 12, 6728, 2]
 
-// Module 9120 (Autocompleter)
+// Module 9136 (Autocompleter)
 import _modDef12 from "module_12" /* 12 */;
 import URLUtilsDefault from "URLUtils" /* 1383 */;
 import _modDef2076 from "module_2076" /* 2076 */;
 import StringUtils from "StringUtils" /* 2161 */;
-import GuildChannelStore from "GuildChannelStore" /* 5246 */;
-import findCodedLinks from "findCodedLinks" /* 5944 */;
-import CodedLink from "CodedLink" /* 5948 */;
-import AutocompleteUtils from "AutocompleteUtils" /* 6189 */;
-import autocompleter_AutocompleterConstants from "autocompleter/AutocompleterConstants" /* 6715 */;
-import sortByMatchScoreDefault from "sortByMatchScore" /* 6718 */;
-import GuildUtilsDefault from "GuildUtils" /* 6719 */;
-import UserSearchManagerDefault from "UserSearchManager" /* 9122 */;
-import ThreadMemberListStore from "ThreadMemberListStore" /* 7861 */;
-import LinkRecord from "LinkRecord" /* 9121 */;
-import RelationshipStore from "RelationshipStore" /* 5257 */;
+import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5160 */;
+import GuildChannelStore from "GuildChannelStore" /* 5258 */;
+import findCodedLinks from "findCodedLinks" /* 5953 */;
+import CodedLink from "CodedLink" /* 5957 */;
+import AutocompleteUtils from "AutocompleteUtils" /* 6199 */;
+import autocompleter_AutocompleterConstants from "autocompleter/AutocompleterConstants" /* 6725 */;
+import sortByMatchScoreDefault from "sortByMatchScore" /* 6728 */;
+import GuildUtilsDefault from "GuildUtils" /* 6729 */;
+import UserSearchManagerDefault from "UserSearchManager" /* 9138 */;
+import ThreadMemberListStore from "ThreadMemberListStore" /* 7874 */;
+import LinkRecord from "LinkRecord" /* 9137 */;
+import RelationshipStore from "RelationshipStore" /* 5269 */;
 import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
 
-const require = globalThis.__r;
 const AutocompleteUtilsDefault = AutocompleteUtils;
-let _require, set;
+let _require, dependencyMap, set;
 
 function getAutocompleterBoosterMap(USER, options) {
   let boosterMap;
@@ -54,7 +54,7 @@ class Autocompleter {
     if (arg4 === undefined) {
       num2 = 0;
     }
-    let obj = Object.create(new.target.prototype);
+    const obj = Object.create(new.target.prototype);
     obj.query = "";
     obj.options = options;
     obj.results = [];
@@ -69,39 +69,56 @@ class Autocompleter {
     obj._inAppNavigations = [];
     obj._userBlacklist = null;
     obj._refetched = false;
+    obj._searchId = 0;
+    obj._dispatchedSearchId = 0;
+    obj._pendingUserQuery = null;
     obj.parseUserResults = function parseUserResults(results) {
       let comparator;
-      let obj2;
+      let obj3;
       let score;
-      let tmp19;
+      let tmp26;
       results = results.results;
-      const tmp2 = obj;
+      const query = results.query;
       if (obj._include(AutocompleterResultTypes.USER)) {
-        tmp2._userResults = [];
-        const iter = results[Symbol.iterator]();
-        const nextResult = iter.next();
-        while (iter !== undefined) {
-          ({ score, comparator } = nextResult);
-          let user = UserStore.getUser(nextResult.id);
-          if (null != user) {
-            let _userResults = obj._userResults;
-            obj = { type: AutocompleterResultTypes.USER, record: tmp11, score: obj2.calculateScore(score), comparator: tmp19 };
-            let push = _userResults.push;
-            obj2 = AutocompleteUtils;
-            tmp19 = comparator;
-            let arr = push(obj);
+        if (!obj._isAsyncSearch()) {
+          let tmp4 = query === obj._pendingUserQuery;
+          if (tmp4) {
+            const userSearchContext = obj.userSearchContext;
+            let hasQueuedQueryResult;
+            if (userSearchContext != null) {
+              hasQueuedQueryResult = userSearchContext.hasQueuedQuery();
+            }
+            tmp4 = true !== hasQueuedQueryResult;
           }
-          continue;
+          if (tmp4) {
+            obj._pendingUserQuery = null;
+          }
+          obj._userResults = [];
+          const iter = results[Symbol.iterator]();
+          const nextResult = iter.next();
+          while (iter !== undefined) {
+            ({ score, comparator } = nextResult);
+            let user = UserStore.getUser(nextResult.id);
+            if (null != user) {
+              let _userResults = obj._userResults;
+              let obj2 = { type: AutocompleterResultTypes.USER, record: tmp18, score: obj3.calculateScore(score), comparator: tmp26 };
+              let push = _userResults.push;
+              obj3 = AutocompleteUtils;
+              tmp26 = comparator;
+              let arr = push(obj2);
+            }
+            continue;
+          }
+          const result = obj._willRefetchIfSingleCategoryResults();
+          const tmp30 = !result && obj4._userResults.length > obj4._limit;
+          if (tmp30) {
+            obj._userResults.length = obj._limit;
+          }
+          if (result) {
+            const result1 = obj4.refetchIfSingleCategoryResults();
+          }
+          obj.updateAllResults();
         }
-        const result = obj._willRefetchIfSingleCategoryResults();
-        const tmp23 = !result && obj3._userResults.length > obj3._limit;
-        if (tmp23) {
-          obj._userResults.length = obj._limit;
-        }
-        if (result) {
-          const result1 = obj3.refetchIfSingleCategoryResults();
-        }
-        obj.updateAllResults();
       }
     };
     obj.updateAllResults = function updateAllResults() {
@@ -178,7 +195,10 @@ class Autocompleter {
     }
     const self3 = this;
     this.resultTypes = set;
-    self3._userResults = this._include(AutocompleterResultTypes.USER) ? self3._userResults : [];
+    if (!this._include(AutocompleterResultTypes.USER)) {
+      self3._pendingUserQuery = null;
+    }
+    self3._userResults = self3._include(AutocompleterResultTypes.USER) ? self3._userResults : [];
     self3._groupDMResults = self3._include(AutocompleterResultTypes.GROUP_DM) ? self3._groupDMResults : [];
     self3._textChannelResults = self3._include(AutocompleterResultTypes.TEXT_CHANNEL) ? self3._textChannelResults : [];
     self3._voiceChannelResults = self3._include(AutocompleterResultTypes.VOICE_CHANNEL) ? self3._voiceChannelResults : [];
@@ -282,39 +302,46 @@ class Autocompleter {
     }
   }
   search(query, arg1) {
-    let closure_0;
+    let closure_2;
     const self = this;
     let closure_1 = query;
-    _require = arg1;
+    dependencyMap = arg1;
     this.query = query;
     this._refetched = false;
+    const sum = this._searchId + 1;
+    this._searchId = sum;
+    const require = sum;
     if ("" === query.trim()) {
       self.clear();
+      self._dispatchedSearchId = sum;
       self.updateAllResults();
     } else {
       let ifNecessary;
       if (self.options.frecencyBoosters) {
-        const FrecencyUserSettingsActionCreators = require("UserSettingsProtoActionCreators").FrecencyUserSettingsActionCreators;
+        const FrecencyUserSettingsActionCreators = UserSettingsProtoActionCreators.FrecencyUserSettingsActionCreators;
         ifNecessary = FrecencyUserSettingsActionCreators.loadIfNecessary();
       } else {
         ifNecessary = Promise.resolve();
       }
       ifNecessary.finally(() => {
-        self.queryUsers(query, closure_0, self._limit);
-        self._groupDMResults = self.queryGroupDMs(query, self._limit);
-        self._textChannelResults = self.queryTextChannels(query, self._limit);
-        self._voiceChannelResults = self.queryVoiceChannels(query, self._limit);
-        self._guildResults = self.queryGuilds(query, self._limit);
-        self._applicationResults = self.queryApplications(query, self._limit);
-        self._gameProfileResults = self.queryGameProfiles(query, self._limit);
-        self._inAppNavigations = self.queryInAppNavigations(query, self._limit);
-        if (self._isAsyncSearch()) {
-          const _clearTimeout = clearTimeout;
-          clearTimeout(self._asyncTimeout);
-          const _setTimeout = setTimeout;
-          self._asyncTimeout = setTimeout(self.updateAllResults, 300);
-        } else if (!self._include(AutocompleterResultTypes.USER)) {
-          self.updateAllResults();
+        if (require === self._searchId) {
+          self.queryUsers(query, closure_2, self._limit);
+          self._groupDMResults = self.queryGroupDMs(query, self._limit);
+          self._textChannelResults = self.queryTextChannels(query, self._limit);
+          self._voiceChannelResults = self.queryVoiceChannels(query, self._limit);
+          self._guildResults = self.queryGuilds(query, self._limit);
+          self._applicationResults = self.queryApplications(query, self._limit);
+          self._gameProfileResults = self.queryGameProfiles(query, self._limit);
+          self._inAppNavigations = self.queryInAppNavigations(query, self._limit);
+          self._dispatchedSearchId = tmp;
+          if (self._isAsyncSearch()) {
+            const _clearTimeout = clearTimeout;
+            clearTimeout(self._asyncTimeout);
+            const _setTimeout = setTimeout;
+            self._asyncTimeout = setTimeout(self.updateAllResults, 300);
+          } else if (!self._include(AutocompleterResultTypes.USER)) {
+            self.updateAllResults();
+          }
         }
       });
     }
@@ -325,6 +352,7 @@ class Autocompleter {
     if (null != userSearchContext) {
       userSearchContext.clearQuery();
     }
+    self._pendingUserQuery = null;
     self.results = [];
     self._userResults = [];
     self._groupDMResults = [];
@@ -435,16 +463,16 @@ class Autocompleter {
       return [];
     }
   }
-  queryUsers(query, arg1, limit) {
+  queryUsers(_pendingUserQuery, arg1, limit) {
     const self = this;
     const userSearchContext = this.userSearchContext;
     if (null != userSearchContext) {
-      const tmp25 = AutocompleterResultTypes;
+      const tmp = AutocompleterResultTypes;
       if (self._include(AutocompleterResultTypes.USER)) {
         options = self.options;
         const userFilters = options.userFilters;
         const allowSnowflake = options.allowSnowflake;
-        const tmp2 = getAutocompleterBoosterMap(tmp25.USER, self.options);
+        const tmp3 = getAutocompleterBoosterMap(tmp.USER, self.options);
         let thread;
         if (userFilters != null) {
           thread = userFilters.thread;
@@ -452,53 +480,57 @@ class Autocompleter {
         if (null == thread) {
           if (undefined !== arg1) {
             const obj4 = GuildUtilsDefault;
-            const members = obj4.requestMembers(arg1, query, 100);
+            const members = obj4.requestMembers(arg1, _pendingUserQuery, 100);
           }
           userSearchContext.setLimit(limit);
-          const obj3 = { query, filters: userFilters, blacklist: self._userBlacklist, boosters: tmp2 };
+          self._pendingUserQuery = _pendingUserQuery;
+          const obj3 = { query: _pendingUserQuery, filters: userFilters, blacklist: self._userBlacklist, boosters: tmp3 };
           userSearchContext.setQuery(obj3);
         } else {
+          userSearchContext.clearQuery();
+          self._pendingUserQuery = null;
           const memberListSections = ThreadMemberListStore.getMemberListSections(userFilters.thread);
           const items = [];
-          for (const key10017 in memberListSections) {
-            let tmp30 = memberListSections[key10017];
-            let userIds = tmp30.userIds;
-            for (const item10019 of userIds) {
-              let tmp7 = item10019;
+          for (const key10021 in memberListSections) {
+            let tmp31 = memberListSections[key10021];
+            let userIds = tmp31.userIds;
+            for (const item10023 of userIds) {
+              let tmp8 = item10023;
               let friends;
               if (userFilters != null) {
                 friends = userFilters.friends;
               }
               if (friends) {
-                friends = !RelationshipStore.isFriend(tmp7);
+                friends = !RelationshipStore.isFriend(tmp8);
               }
               if (!friends) {
                 let _userBlacklist = self._userBlacklist;
                 let hasItem;
                 if (_userBlacklist != null) {
-                  hasItem = _userBlacklist.includes(tmp7);
+                  hasItem = _userBlacklist.includes(tmp8);
                 }
                 friends = hasItem;
               }
               if (!friends) {
-                let obj = { userId: tmp7, nick: displayName };
-                let tmp14 = tmp30.usersById[tmp7];
+                let obj = { userId: tmp8, nick: displayName };
+                let tmp15 = tmp31.usersById[tmp8];
                 let displayName;
                 let push = items.push;
-                if (tmp14 != null) {
-                  displayName = tmp14.displayName;
+                if (tmp15 != null) {
+                  displayName = tmp15.displayName;
                 }
                 let arr = push(obj);
               }
               continue;
             }
           }
-          const obj5 = { query, users: items, limit, boosters: tmp2, allowSnowflake };
+          const obj5 = { query: _pendingUserQuery, users: items, limit, boosters: tmp3, allowSnowflake };
           const obj2 = AutocompleteUtilsDefault;
           self._userResults = obj2.queryUsers(obj5);
         }
       }
     }
+    self._pendingUserQuery = null;
   }
   queryGroupDMs(query, limit) {
     const self = this;
@@ -642,6 +674,11 @@ class Autocompleter {
     return result;
   }
 }
-const prototype = Autocompleter.prototype;
+Object.defineProperty(Autocompleter.prototype, "isSearching", {
+  get: function isSearching() {
+    return this._dispatchedSearchId !== this._searchId || null != this._pendingUserQuery;
+  },
+  set: undefined
+});
 
 export default Autocompleter;

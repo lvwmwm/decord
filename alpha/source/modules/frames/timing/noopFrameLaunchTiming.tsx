@@ -1,9 +1,9 @@
-// Module ID: 7928
-// Function ID: 7929
+// Module ID: 7931
+// Function ID: 7932
 // Name: noopFrameLaunchTiming
 // Dependencies: [2]
 
-// Module 7928 (noopFrameLaunchTiming)
+// Module 7931 (noopFrameLaunchTiming)
 import size from "module_2" /* 2 */;
 
 const obj = {
@@ -15,7 +15,7 @@ const frozen = Object.freeze(obj);
 const obj2 = {
   frameId: "",
   launchId: "",
-  span(PROXY_TICKET, fn) {
+  span(CSP, fn) {
     return fn(frozen);
   },
   event() {

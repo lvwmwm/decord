@@ -1,18 +1,18 @@
-// Module ID: 14031
-// Function ID: 14032
+// Module ID: 14054
+// Function ID: 14055
 // Name: useShareSearchResults
-// Dependencies: [32, 19, 5901, 502, 6252, 9133, 14032, 504, 14039, 11297, 9117, 2]
+// Dependencies: [32, 19, 5910, 502, 6262, 9149, 14055, 504, 14062, 11318, 9133, 2]
 // Exports: makeAutocompleterSearchParams, useShareSearchResults
 
-// Module 14031 (useShareSearchResults)
-import formatResultsDefault from "formatResults" /* 9117 */;
-import ShareConstants from "ShareConstants" /* 9133 */;
-import QuickSwitcherActionCreators from "QuickSwitcherActionCreators" /* 14032 */;
+// Module 14054 (useShareSearchResults)
+import formatResultsDefault from "formatResults" /* 9133 */;
+import ShareConstants from "ShareConstants" /* 9149 */;
+import QuickSwitcherActionCreators from "QuickSwitcherActionCreators" /* 14055 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5901 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5910 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import FrecencyStore from "FrecencyStore" /* 6252 */;
+import FrecencyStore from "FrecencyStore" /* 6262 */;
 import size from "module_2" /* 2 */;
 
 let results;
@@ -82,6 +82,7 @@ export function useShareSearchResults(targetDestination) {
   search = tmp5.search;
   let query = tmp5.query;
   results = tmp5.results;
+  const isSearching = tmp5.isSearching;
   const useState = flag.useState;
   const obj3 = targetDestination(originDestination[6]);
   let quickSwitcherOptions = obj3.getQuickSwitcherOptions("");
@@ -156,6 +157,7 @@ export function useShareSearchResults(targetDestination) {
       const obj = { results, hasQuery, queryMode: queryMode2, targetDestination, frequentChannels: stateFromStores1, selectedDestinations, pinnedDestinations: current, originDestination, channelFilter, includeMissingDMs: flag, isConnected: stateFromStores2 };
       return formatResultsDefault(obj);
     }, items8),
+    isSearching,
     updateSearchText: callback
   };
   items8 = [results, "" !== query, queryMode2, targetDestination, stateFromStores1, selectedDestinations, current, originDestination, channelFilter, flag, stateFromStores2];

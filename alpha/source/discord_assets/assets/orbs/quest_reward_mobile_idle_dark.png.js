@@ -1,8 +1,8 @@
-// Module ID: 14746
-// Function ID: 14747
+// Module ID: 14777
+// Function ID: 14778
 // Dependencies: [2]
 
-// Module 14746
+// Module 14777
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/orbs/quest_reward_mobile_idle_dark.png.js");

@@ -1,10 +1,10 @@
-// Module ID: 13674
-// Function ID: 13675
+// Module ID: 13697
+// Function ID: 13698
 // Name: getExpiringGuildEntitlements
 // Dependencies: [2]
 // Exports: getExpiringGuildEntitlements
 
-// Module 13674 (getExpiringGuildEntitlements)
+// Module 13697 (getExpiringGuildEntitlements)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/powerups/utils/getExpiringGuildEntitlements.tsx");

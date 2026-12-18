@@ -1,12 +1,12 @@
-// Module ID: 15243
-// Function ID: 15244
+// Module ID: 15272
+// Function ID: 15273
 // Name: refreshApplicationWidget
-// Dependencies: [5, 1071, 5434, 1288, 2]
+// Dependencies: [5, 1071, 5419, 1288, 2]
 // Exports: refreshApplicationWidget
 
-// Module 15243 (refreshApplicationWidget)
+// Module 15272 (refreshApplicationWidget)
 import Constants from "Constants" /* 1071 */;
-import utils_FunctionUtils from "utils/FunctionUtils" /* 5434 */;
+import utils_FunctionUtils from "utils/FunctionUtils" /* 5419 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

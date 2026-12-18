@@ -1,11 +1,11 @@
-// Module ID: 20998
-// Function ID: 20999
+// Module ID: 21044
+// Function ID: 21045
 // Name: ReviewStep
-// Dependencies: [5, 32, 19, 20981, 21, 1508, 12500, 7758, 20999, 6970, 15574, 21000, 21002, 8128, 8130, 5845, 575, 20983, 1114, 2698, 21005, 21006, 21007, 10885, 21008, 12508, 5860, 2]
+// Dependencies: [5, 32, 19, 21027, 21, 1508, 12530, 7768, 21045, 6980, 15695, 21046, 21048, 8143, 8145, 5854, 575, 21029, 1114, 2706, 21051, 21052, 21053, 10903, 21054, 12538, 5869, 2]
 // Exports: ReviewStep
 
-// Module 20998 (ReviewStep)
-import LinkGameOrganizationModalConstants from "LinkGameOrganizationModalConstants" /* 20981 */;
+// Module 21044 (ReviewStep)
+import LinkGameOrganizationModalConstants from "LinkGameOrganizationModalConstants" /* 21027 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -161,7 +161,7 @@ export function ReviewStep(game) {
   const ModalContent = game(gameOrganization[14]).ModalContent;
   let obj3 = { spacing: require("native").space.PX_32, children: items1 };
   const Stack = game(gameOrganization[15]).Stack;
-  let obj4 = { title: intl.string(require("module_2698")["5Y95WX"]) };
+  let obj4 = { title: intl.string(require("module_2706")["5Y95WX"]) };
   const tmp14 = require("LinkGameOrganizationStepHeader");
   intl = game(gameOrganization[18]).intl;
   items1 = [disabled(tmp14, obj4), ];

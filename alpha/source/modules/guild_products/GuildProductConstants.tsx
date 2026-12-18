@@ -1,9 +1,9 @@
-// Module ID: 6705
-// Function ID: 6706
+// Module ID: 6715
+// Function ID: 6716
 // Name: GuildProductConstants
 // Dependencies: [2]
 
-// Module 6705 (GuildProductConstants)
+// Module 6715 (GuildProductConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_products/GuildProductConstants.tsx");

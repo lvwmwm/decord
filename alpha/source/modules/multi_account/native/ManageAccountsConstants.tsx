@@ -1,9 +1,9 @@
-// Module ID: 18911
-// Function ID: 18912
+// Module ID: 18989
+// Function ID: 18990
 // Name: ManageAccountsConstants
 // Dependencies: [1071, 2]
 
-// Module 18911 (ManageAccountsConstants)
+// Module 18989 (ManageAccountsConstants)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

@@ -1,16 +1,16 @@
-// Module ID: 5692
-// Function ID: 5693
+// Module ID: 5701
+// Function ID: 5702
 // Name: surveyFetch
-// Dependencies: [1071, 5693, 1267, 5178, 1288, 572, 2]
+// Dependencies: [1071, 5702, 1267, 5190, 1288, 572, 2]
 // Exports: surveyFetch
 
-// Module 5692 (surveyFetch)
+// Module 5701 (surveyFetch)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import TypeUtils from "TypeUtils" /* 5178 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5693 */;
+import TypeUtils from "TypeUtils" /* 5190 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5702 */;
 import size from "module_2" /* 2 */;
 
 const Endpoints = Constants.Endpoints;

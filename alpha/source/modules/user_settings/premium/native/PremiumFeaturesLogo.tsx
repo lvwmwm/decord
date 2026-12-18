@@ -1,15 +1,15 @@
-// Module ID: 10242
-// Function ID: 10243
+// Module ID: 10260
+// Function ID: 10261
 // Name: PremiumFeaturesLogo
-// Dependencies: [19, 1393, 21, 10243, 6133, 6042, 2182, 2]
+// Dependencies: [19, 1393, 21, 10261, 6142, 6051, 2182, 2]
 // Exports: default
 
-// Module 10242 (PremiumFeaturesLogo)
+// Module 10260 (PremiumFeaturesLogo)
 import Fragment from "Fragment" /* 21 */;
 import PremiumConstants from "PremiumConstants" /* 1393 */;
 import PremiumUtils from "PremiumUtils" /* 2182 */;
-import AssetRegistryDefault from "AssetRegistry" /* 6133 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 10243 */;
+import AssetRegistryDefault from "AssetRegistry" /* 6142 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 10261 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -29,7 +29,7 @@ export default function PremiumFeaturesLogo(premiumType) {
     tmp = importDefault;
     tmp3 = AssetRegistryDefault;
   }
-  tmp(6042);
+  tmp(6051);
   const obj2 = PremiumUtils;
   return <tmpResult accessible accessibilityLabel={obj2.getPremiumTypeDisplayName(premiumType)} accessibilityRole="header" style={style} resizeMode="contain" source={tmp3} />;
 };

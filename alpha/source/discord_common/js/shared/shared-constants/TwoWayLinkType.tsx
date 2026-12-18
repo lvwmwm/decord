@@ -1,9 +1,9 @@
-// Module ID: 8021
-// Function ID: 8022
+// Module ID: 8035
+// Function ID: 8036
 // Name: TwoWayLinkType
 // Dependencies: [2]
 
-// Module 8021 (TwoWayLinkType)
+// Module 8035 (TwoWayLinkType)
 import size from "module_2" /* 2 */;
 
 const obj = { ALL: new Set(["desktop", "device_code", "mobile", "web"]) };

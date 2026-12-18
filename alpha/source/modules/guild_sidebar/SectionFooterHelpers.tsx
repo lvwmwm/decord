@@ -1,16 +1,16 @@
-// Module ID: 18687
-// Function ID: 18688
+// Module ID: 18794
+// Function ID: 18795
 // Name: SectionFooterHelpers
-// Dependencies: [7704, 5247, 9892, 1071, 9886, 5187, 2]
+// Dependencies: [7714, 5259, 9908, 1071, 9902, 5199, 2]
 // Exports: getSectionFooterActiveVoiceChannels, getSectionFooterConfig, isSectionFooterWithActiveVoiceChannels
 
-// Module 18687 (SectionFooterHelpers)
+// Module 18794 (SectionFooterHelpers)
 import Constants from "Constants" /* 1071 */;
-import PseudoGuildLookup from "PseudoGuildLookup" /* 5187 */;
-import ChannelListState from "ChannelListState" /* 9886 */;
-import GuildSidebarConstants from "GuildSidebarConstants" /* 9892 */;
-import CategoryCollapseStore from "CategoryCollapseStore" /* 7704 */;
-import PermissionStore from "PermissionStore" /* 5247 */;
+import PseudoGuildLookup from "PseudoGuildLookup" /* 5199 */;
+import ChannelListState from "ChannelListState" /* 9902 */;
+import GuildSidebarConstants from "GuildSidebarConstants" /* 9908 */;
+import CategoryCollapseStore from "CategoryCollapseStore" /* 7714 */;
+import PermissionStore from "PermissionStore" /* 5259 */;
 import size from "module_2" /* 2 */;
 
 const ChannelListGuildActionRow = GuildSidebarConstants.ChannelListGuildActionRow;
@@ -33,18 +33,18 @@ export function getSectionFooterConfig(guildChannels, optInChannelsEnabled, sect
   }
   let tmp6 = !tmp3;
   if (tmp6) {
-    let tmp7 = section === tmp(9886).SECTION_INDEX_GUILD_ACTIONS;
+    let tmp7 = section === tmp(9902).SECTION_INDEX_GUILD_ACTIONS;
     if (!tmp7) {
       let tmp8;
       const tmpResult = PseudoGuildLookup;
       if (tmpResult.isPseudoGuildViewId(guildChannels.id)) {
         tmp8 = section !== guildChannels.getSections(false).length - 1;
       } else {
-        tmp8 = section === tmp(9886).SECTION_INDEX_FAVORITES;
+        tmp8 = section === tmp(9902).SECTION_INDEX_FAVORITES;
         if (!tmp8) {
           let tmp10 = optInChannelsEnabled;
           if (tmp10) {
-            let tmp11 = section !== tmp(9886).SECTION_INDEX_UNCATEGORIZED_CHANNELS;
+            let tmp11 = section !== tmp(9902).SECTION_INDEX_UNCATEGORIZED_CHANNELS;
             if (tmp11) {
               let flag2 = section === guildChannels.recentsSectionNumber;
               if (!flag2) {

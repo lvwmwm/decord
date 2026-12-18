@@ -1,18 +1,18 @@
-// Module ID: 15078
-// Function ID: 15079
+// Module ID: 15109
+// Function ID: 15110
 // Name: createSocialLayerStorefrontMultiSkuEmbed
-// Dependencies: [2173, 6714, 7838, 1071, 5958, 13159, 12007, 12008, 13783, 5968, 15079, 8531, 15080, 6076, 7836, 2]
+// Dependencies: [2173, 6724, 7848, 1071, 5967, 13189, 12037, 12038, 13806, 5977, 15110, 8546, 15111, 6085, 7846, 2]
 // Exports: createSocialLayerStorefrontMultiSkuEmbed
 
-// Module 15078 (createSocialLayerStorefrontMultiSkuEmbed)
+// Module 15109 (createSocialLayerStorefrontMultiSkuEmbed)
 import Constants from "Constants" /* 1071 */;
-import Constants2 from "Constants" /* 5958 */;
-import CodedLinksConstants from "CodedLinksConstants" /* 13159 */;
-import isSocialLayerApplicationDefault from "isSocialLayerApplication" /* 13783 */;
-import getSocialLayerStorefrontSkuEmbedDetails from "getSocialLayerStorefrontSkuEmbedDetails" /* 15079 */;
+import Constants2 from "Constants" /* 5967 */;
+import CodedLinksConstants from "CodedLinksConstants" /* 13189 */;
+import isSocialLayerApplicationDefault from "isSocialLayerApplication" /* 13806 */;
+import getSocialLayerStorefrontSkuEmbedDetails from "getSocialLayerStorefrontSkuEmbedDetails" /* 15110 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;
-import SKUStore from "SKUStore" /* 6714 */;
-import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7838 */;
+import SKUStore from "SKUStore" /* 6724 */;
+import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7848 */;
 import size from "module_2" /* 2 */;
 
 const ThemeTypes = Constants.ThemeTypes;
@@ -29,9 +29,9 @@ export function createSocialLayerStorefrontMultiSkuEmbed(arg0) {
   let application;
   const tmp2 = dependencyMap;
   ({ skuIds, guildOrApplication } = arg0);
-  let obj = application(12007);
+  let obj = application(12037);
   const isEligibleForSocialLayerStorefrontMobileEmbed = obj.getIsEligibleForSocialLayerStorefrontMobileEmbed({ location: "create_coded_link_embeds", autoTrackExposure: true });
-  let obj2 = application(12008);
+  let obj2 = application(12038);
   if (isEligibleForSocialLayerStorefrontMobileEmbed) {
     if (obj2.getIsEligibleForSocialLayerStorefrontMobileMultiSkuEmbed({ location: "create_coded_link_embeds", autoTrackExposure: true })) {
       const storefrontFetchState = SocialLayerStorefrontStore.getStorefrontFetchState(guildOrApplication);
@@ -46,7 +46,7 @@ export function createSocialLayerStorefrontMultiSkuEmbed(arg0) {
         if (null != application) {
           const tmp18 = importDefault;
           if (isSocialLayerApplicationDefault(application)) {
-            const tmpResult = application(5968);
+            const tmpResult = application(5977);
             const result = tmpResult.normalizeStorefrontSkuIds(skuIds);
             const flatMapResult = result.flatMap((skuId) => {
               const value = SKUStore.get(skuId);
@@ -70,14 +70,14 @@ export function createSocialLayerStorefrontMultiSkuEmbed(arg0) {
                 lightThemeLogoAssetId = storefront.lightThemeLogoAssetId;
               }
               const obj3 = { backgroundColor: tmpResult4.getSocialLayerStorefrontEmbedColors(ThemeTypes.DARK).backgroundColor, extendedType: CodedLinkExtendedType.SOCIAL_LAYER_STOREFRONT_MULTI_SKU_EMBED, type: InviteTypes.GUILD, headerText: storefront.title, headerLogoUrl: assetURL, headerBackgroundImageUrl: socialLayerStorefrontBackgroundImageURL, headerAccessibilityLabel: "" + application.name + " " + storefront.title, firstItemFullWidth: flatMapResult.length % 2 === 1, items: flatMapResult, embedCanBeTapped: true };
-              let merged = Object.assign(tmp18(8531)(ThemeTypes.DARK).baseColors);
+              let merged = Object.assign(tmp18(8546)(ThemeTypes.DARK).baseColors);
               assetURL = undefined;
-              tmpResult4 = application(15080);
+              tmpResult4 = application(15111);
               if (null != lightThemeLogoAssetId) {
-                const tmpResult5 = application(6076);
+                const tmpResult5 = application(6085);
                 assetURL = tmpResult5.getAssetURL(application.id, lightThemeLogoAssetId, 128);
               }
-              const tmpResult6 = application(7836);
+              const tmpResult6 = application(7846);
               socialLayerStorefrontBackgroundImageURL = tmpResult6.getSocialLayerStorefrontBackgroundImageURL(storefront);
               const _HermesInternal = HermesInternal;
               return obj3;

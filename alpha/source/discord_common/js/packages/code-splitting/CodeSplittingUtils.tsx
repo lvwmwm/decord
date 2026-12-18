@@ -1,12 +1,12 @@
-// Module ID: 5136
-// Function ID: 5137
+// Module ID: 5148
+// Function ID: 5149
 // Name: CodeSplittingUtils
-// Dependencies: [32, 19, 21, 5137, 2]
+// Dependencies: [32, 19, 21, 5149, 2]
 // Exports: LazyLibrary, loaderMaker, makeLazy, makeLazyWithPreload
 
-// Module 5136 (CodeSplittingUtils)
+// Module 5148 (CodeSplittingUtils)
 import Fragment from "Fragment" /* 21 */;
-import importWithRetry from "importWithRetry" /* 5137 */;
+import importWithRetry from "importWithRetry" /* 5149 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
@@ -79,7 +79,7 @@ export function makeLazyWithPreload(arg0) {
   let memo;
   let name;
   let webpackId;
-  const f127652 = (result) => {
+  const f128004 = (result) => {
     closure_4 = result.default;
     return result;
   };
@@ -95,7 +95,7 @@ export function makeLazyWithPreload(arg0) {
       const obj2 = { createPromise: require, webpackId: dependencyMap };
       const obj = importWithRetry;
       const importWithRetryResult = obj.importWithRetry(obj2);
-      closure_3 = importWithRetryResult.then(f127652);
+      closure_3 = importWithRetryResult.then(f128004);
     }
     return closure_3;
   });
@@ -151,7 +151,7 @@ export function makeLazyWithPreload(arg0) {
       const obj2 = { createPromise: require, webpackId: dependencyMap };
       const obj = importWithRetry;
       const importWithRetryResult = obj.importWithRetry(obj2);
-      closure_3 = importWithRetryResult.then(f127652);
+      closure_3 = importWithRetryResult.then(f128004);
     }
   };
   return memoResult;

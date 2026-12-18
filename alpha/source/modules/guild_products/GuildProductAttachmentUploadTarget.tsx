@@ -1,11 +1,11 @@
-// Module ID: 6704
-// Function ID: 6705
+// Module ID: 6714
+// Function ID: 6715
 // Name: GuildProductAttachmentUploadTarget
-// Dependencies: [6705, 1071, 2]
+// Dependencies: [6715, 1071, 2]
 
-// Module 6704 (GuildProductAttachmentUploadTarget)
+// Module 6714 (GuildProductAttachmentUploadTarget)
 import Constants from "Constants" /* 1071 */;
-import GuildProductConstants from "GuildProductConstants" /* 6705 */;
+import GuildProductConstants from "GuildProductConstants" /* 6715 */;
 import size from "module_2" /* 2 */;
 
 let _window;

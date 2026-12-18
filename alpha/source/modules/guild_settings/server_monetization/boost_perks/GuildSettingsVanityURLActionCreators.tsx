@@ -1,10 +1,10 @@
-// Module ID: 9344
-// Function ID: 9345
+// Module ID: 9360
+// Function ID: 9361
 // Name: GuildSettingsVanityURLActionCreators
 // Dependencies: [1071, 1288, 572, 2]
 // Exports: fetchVanityUrl, resetCode, saveCode, setCode
 
-// Module 9344 (GuildSettingsVanityURLActionCreators)
+// Module 9360 (GuildSettingsVanityURLActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;

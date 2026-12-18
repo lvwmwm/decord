@@ -1,11 +1,11 @@
-// Module ID: 5728
-// Function ID: 5729
+// Module ID: 5737
+// Function ID: 5738
 // Name: VoiceDuration
-// Dependencies: [5530, 5564, 2]
+// Dependencies: [5535, 5569, 2]
 
-// Module 5728 (VoiceDuration)
-import TimeUtils from "TimeUtils" /* 5530 */;
-import discord_common_BaseConnectionEvent from "discord_common/BaseConnectionEvent" /* 5564 */;
+// Module 5737 (VoiceDuration)
+import TimeUtils from "TimeUtils" /* 5535 */;
+import discord_common_BaseConnectionEvent from "discord_common/BaseConnectionEvent" /* 5569 */;
 import size from "module_2" /* 2 */;
 
 let closure_2, closure_3;

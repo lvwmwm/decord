@@ -1,10 +1,10 @@
-// Module ID: 14037
-// Function ID: 14038
+// Module ID: 14060
+// Function ID: 14061
 // Name: PlaygroundAccessExperiment
 // Dependencies: [1391, 1455, 504, 2]
 // Exports: getHasPlaygroundAccess, getPlaygroundAccessExperiment, useHasPlaygroundAccess, usePlaygroundAccessExperiment
 
-// Module 14037 (PlaygroundAccessExperiment)
+// Module 14060 (PlaygroundAccessExperiment)
 import get_initialized from "get initialized" /* 504 */;
 import UserStore from "UserStore" /* 1391 */;
 import ApexExperiment from "ApexExperiment" /* 1455 */;

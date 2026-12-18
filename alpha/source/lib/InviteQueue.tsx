@@ -1,14 +1,14 @@
-// Module ID: 10882
-// Function ID: 10883
+// Module ID: 10900
+// Function ID: 10901
 // Name: InviteQueue
-// Dependencies: [5167, 1088, 6651, 3, 6148, 8105, 2]
+// Dependencies: [5179, 1088, 6661, 3, 6158, 8119, 2]
 
-// Module 10882 (InviteQueue)
+// Module 10900 (InviteQueue)
 import LoggerDefault from "Logger" /* 3 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6148 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import Queue from "Queue" /* 6651 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6158 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import Queue from "Queue" /* 6661 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -40,7 +40,7 @@ function drain(location, sum) {
   if (self.GROUP_DM !== type) {
     if (self.CHANNEL !== type) {
       if (self.USER === type) {
-        const obj = inviteAnalyticsMetadata(8105);
+        const obj = inviteAnalyticsMetadata(8119);
         const ensurePrivateChannelResult = obj.ensurePrivateChannel(location.user.id);
         ensurePrivateChannelResult.then((result) => {
           const channel = ChannelStore.getChannel(result);

@@ -1,16 +1,16 @@
-// Module ID: 17732
-// Function ID: 17733
+// Module ID: 17850
+// Function ID: 17851
 // Name: EnableSwitchIconsSetting
-// Dependencies: [5316, 8571, 504, 11972, 1114, 16508, 2]
+// Dependencies: [5328, 8586, 504, 11993, 1114, 16631, 2]
 // Exports: useEnableSwitchIconsSettingValue
 
-// Module 17732 (EnableSwitchIconsSetting)
+// Module 17850 (EnableSwitchIconsSetting)
 import get_initialized from "get initialized" /* 504 */;
 import intl2 from "intl" /* 1114 */;
-import SettingsConstants from "SettingsConstants" /* 8571 */;
-import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16508 */;
-import AccessibilityStore from "AccessibilityStore" /* 5316 */;
-import SettingBuilders from "SettingBuilders" /* 11972 */;
+import SettingsConstants from "SettingsConstants" /* 8586 */;
+import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16631 */;
+import AccessibilityStore from "AccessibilityStore" /* 5328 */;
+import SettingBuilders from "SettingBuilders" /* 11993 */;
 import size from "module_2" /* 2 */;
 
 function useEnableSwitchIconsSettingValue() {

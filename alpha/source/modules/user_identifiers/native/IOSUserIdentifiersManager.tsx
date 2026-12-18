@@ -1,16 +1,16 @@
-// Module ID: 20600
-// Function ID: 20601
+// Module ID: 20684
+// Function ID: 20685
 // Name: IOSUserIdentifiersManager
-// Dependencies: [5, 17, 1391, 1071, 7705, 1382, 20601, 1288, 1245, 1259, 2]
+// Dependencies: [5, 17, 1391, 1071, 7715, 1382, 20685, 1288, 1245, 1259, 2]
 
-// Module 20600 (IOSUserIdentifiersManager)
+// Module 20684 (IOSUserIdentifiersManager)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserStore from "UserStore" /* 1391 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7705 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7715 */;
 import size from "module_2" /* 2 */;
 
 let _self, c1, c4;

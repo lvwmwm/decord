@@ -1,8 +1,8 @@
-// Module ID: 10115
-// Function ID: 10116
+// Module ID: 10133
+// Function ID: 10134
 // Dependencies: [2]
 
-// Module 10115
+// Module 10133
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/upsell/img_nitro_longer_message_upsell_light-3x.png.js");

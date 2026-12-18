@@ -1,16 +1,16 @@
-// Module ID: 13771
-// Function ID: 13772
+// Module ID: 13794
+// Function ID: 13795
 // Name: GuildProgressItem
-// Dependencies: [19, 21, 5315, 13652, 13656, 13655, 13772, 1114, 13773, 2]
+// Dependencies: [19, 21, 5327, 13675, 13679, 13678, 13795, 1114, 13796, 2]
 // Exports: default
 
-// Module 13771 (GuildProgressItem)
+// Module 13794 (GuildProgressItem)
 import Fragment from "Fragment" /* 21 */;
-import GuildProgressUtils from "GuildProgressUtils" /* 13652 */;
-import GuildProgressActionCreatorsDefault from "GuildProgressActionCreators" /* 13655 */;
-import GuildProgressCircleDefault from "GuildProgressCircle" /* 13773 */;
+import GuildProgressUtils from "GuildProgressUtils" /* 13675 */;
+import GuildProgressActionCreatorsDefault from "GuildProgressActionCreators" /* 13678 */;
+import GuildProgressCircleDefault from "GuildProgressCircle" /* 13796 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5315 */;
+import createStyles from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;

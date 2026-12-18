@@ -1,19 +1,19 @@
-// Module ID: 20650
-// Function ID: 20651
+// Module ID: 15519
+// Function ID: 15520
 // Name: NewUserModal
-// Dependencies: [19, 17, 21, 10783, 5315, 575, 20651, 2127, 5768, 7454, 20649, 5894, 20648, 6976, 20652, 1382, 18431, 20653, 13883, 13871, 20654, 20661, 20667, 2]
+// Dependencies: [19, 17, 21, 10801, 5327, 575, 15520, 2127, 5777, 7464, 15511, 5903, 15510, 6986, 15521, 1382, 15523, 15528, 13906, 13894, 15543, 15548, 15581, 15587, 2]
 // Exports: default
 
-// Module 20650 (NewUserModal)
+// Module 15519 (NewUserModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import NewUserUtils from "NewUserUtils" /* 20649 */;
-import InterestPickerPicksContextDefault from "InterestPickerPicksContext" /* 20652 */;
+import NewUserUtils from "NewUserUtils" /* 15511 */;
+import InterestPickerPicksContextDefault from "InterestPickerPicksContext" /* 15521 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import NativeStackView from "NativeStackView" /* 10783 */;
-import createStyles from "createStyles" /* 5315 */;
+import NativeStackView from "NativeStackView" /* 10801 */;
+import createStyles from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -110,7 +110,7 @@ export default function NewUserModal(arg0) {
   if (initialRouteName == null) {
     initialRouteName = "choose-avatar";
   }
-  items = [, , , , , ];
+  items = [, , , , , , ];
   const obj4 = { children: tmp5(Navigator, obj3) };
   const obj5 = {
     name: "enable-notification",
@@ -162,7 +162,7 @@ export default function NewUserModal(arg0) {
   };
   items[2] = closure_5(Navigator.Screen, obj7);
   const obj8 = {
-    name: "interest-picker",
+    name: "steam-contact-sync",
     options: { headerShown: false },
     getComponent() {
       return closure_0(closure_2[20]).default;
@@ -171,7 +171,7 @@ export default function NewUserModal(arg0) {
   };
   items[3] = closure_5(Navigator.Screen, obj8);
   const obj9 = {
-    name: "discoverability",
+    name: "interest-picker",
     options: { headerShown: false },
     getComponent() {
       return closure_0(closure_2[21]).default;
@@ -180,12 +180,21 @@ export default function NewUserModal(arg0) {
   };
   items[4] = closure_5(Navigator.Screen, obj9);
   const obj10 = {
-    name: "connect-guardian",
+    name: "discoverability",
+    options: { headerShown: false },
     getComponent() {
       return closure_0(closure_2[22]).default;
     },
     initialParams: { onComplete }
   };
   items[5] = closure_5(Navigator.Screen, obj10);
+  const obj11 = {
+    name: "connect-guardian",
+    getComponent() {
+      return closure_0(closure_2[23]).default;
+    },
+    initialParams: { onComplete }
+  };
+  items[6] = closure_5(Navigator.Screen, obj11);
   return closure_5(tmp4, obj4);
 };

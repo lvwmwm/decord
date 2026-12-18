@@ -1,14 +1,14 @@
-// Module ID: 18848
-// Function ID: 18849
+// Module ID: 18926
+// Function ID: 18927
 // Name: StreamingSubtitle
-// Dependencies: [19, 21, 5846, 1114, 5942, 2]
+// Dependencies: [19, 21, 5855, 1114, 5951, 2]
 // Exports: default
 
-// Module 18848 (StreamingSubtitle)
+// Module 18926 (StreamingSubtitle)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5942 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5951 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

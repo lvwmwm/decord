@@ -1,11 +1,11 @@
-// Module ID: 20242
-// Function ID: 20243
+// Module ID: 20325
+// Function ID: 20326
 // Name: useActivityWebViewLockManager
-// Dependencies: [32, 19, 1661, 5375, 2]
+// Dependencies: [32, 19, 1661, 5360, 2]
 // Exports: default, useLockedWebView
 
-// Module 20242 (useActivityWebViewLockManager)
-import native from "native" /* 5375 */;
+// Module 20325 (useActivityWebViewLockManager)
+import native from "native" /* 5360 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -76,7 +76,7 @@ export default function useActivityWebViewLockManager() {
       }, items);
       const items1 = [id, tmp4];
       const layoutEffect = getCanRender.useLayoutEffect(() => {
-        const f145733 = () => {
+        const f146201 = () => {
           let tmp6;
           let tmp8;
           const tmp2 = closure_1_2[Symbol.iterator]();
@@ -100,12 +100,12 @@ export default function useActivityWebViewLockManager() {
         if (null == id) {
           const tmp = globalThis;
           let resolved = Promise.resolve();
-          id = resolved.then(f145733);
+          id = resolved.then(f146201);
         }
         return () => {
           if (null == closure_0) {
             const resolved = Promise.resolve();
-            closure_0 = resolved.then(f145733);
+            closure_0 = resolved.then(f146201);
           }
         };
       }, items1);

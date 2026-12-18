@@ -1,19 +1,19 @@
-// Module ID: 18548
-// Function ID: 18549
+// Module ID: 18654
+// Function ID: 18655
 // Name: MessagesFastestList
-// Dependencies: [19, 21, 5315, 575, 18490, 18476, 18543, 18487, 18486, 18544, 18505, 18542, 18545, 7520, 7518, 7511, 2]
+// Dependencies: [19, 21, 5327, 575, 18596, 18582, 18649, 18593, 18592, 18650, 18611, 18648, 18651, 7530, 7528, 7521, 2]
 
-// Module 18548 (MessagesFastestList)
+// Module 18654 (MessagesFastestList)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import FastestListPropsPlaceholder from "FastestListPropsPlaceholder" /* 7518 */;
-import FastestListItemTypeDefault from "FastestListItemType" /* 7520 */;
-import MessagesItemChannel from "MessagesItemChannel" /* 18476 */;
-import MessagesItemPlaceholderDefault from "MessagesItemPlaceholder" /* 18486 */;
-import useMessagesData from "useMessagesData" /* 18490 */;
-import MessagesItemSeparator from "MessagesItemSeparator" /* 18543 */;
+import FastestListPropsPlaceholder from "FastestListPropsPlaceholder" /* 7528 */;
+import FastestListItemTypeDefault from "FastestListItemType" /* 7530 */;
+import MessagesItemChannel from "MessagesItemChannel" /* 18582 */;
+import MessagesItemPlaceholderDefault from "MessagesItemPlaceholder" /* 18592 */;
+import useMessagesData from "useMessagesData" /* 18596 */;
+import MessagesItemSeparator from "MessagesItemSeparator" /* 18649 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5315 */;
+import createStyles from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 const MessagesItemSeparatorDefault = MessagesItemSeparator;
@@ -78,7 +78,7 @@ const memoResult = react.memo(function MessagesFastestList(listItemSizes) {
       return jsx(MessagesItemSeparatorDefault, {});
     } else if (useMessagesData.MessagesDataSections.SuggestedFriends === arg0) {
       const obj4 = { suggestedFriend: friendSuggestions[row], onAddFriendSuggestions: setAddedFriendSuggestions };
-      const MessagesItemSuggestedFriendFast = tmp(18487).MessagesItemSuggestedFriendFast;
+      const MessagesItemSuggestedFriendFast = tmp(18593).MessagesItemSuggestedFriendFast;
       const merged = Object.assign(obj4);
       return <MessagesItemSuggestedFriendFast height={listItemSuggestedFriendHeight} />;
     } else if (useMessagesData.MessagesDataSections.Placeholders === arg0) {
@@ -195,7 +195,7 @@ const memoResult = react.memo(function MessagesFastestList(listItemSizes) {
           const tmp5 = require;
           if (useMessagesData.MessagesDataSections.FavoriteChannels === arg1) {
             return channelFavorites[arg2].channelId;
-          } else if (tmp5(18490).MessagesDataSections.Channels === arg1) {
+          } else if (tmp5(18596).MessagesDataSections.Channels === arg1) {
             return channels[arg2].channelId;
           }
         }

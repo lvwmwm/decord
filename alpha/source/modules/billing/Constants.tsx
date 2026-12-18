@@ -1,9 +1,9 @@
-// Module ID: 5132
-// Function ID: 5133
+// Module ID: 5144
+// Function ID: 5145
 // Name: Constants
 // Dependencies: [2]
 
-// Module 5132 (Constants)
+// Module 5144 (Constants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/billing/Constants.tsx");

@@ -1,10 +1,10 @@
-// Module ID: 5682
-// Function ID: 5683
+// Module ID: 5687
+// Function ID: 5688
 // Name: CertifiedDeviceStoreRemovalExperiment
 // Dependencies: [1455, 2]
 // Exports: getIsCertifiedDeviceStoreRemovalEnabled
 
-// Module 5682 (CertifiedDeviceStoreRemovalExperiment)
+// Module 5687 (CertifiedDeviceStoreRemovalExperiment)
 import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 

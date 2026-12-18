@@ -1,10 +1,10 @@
-// Module ID: 15130
-// Function ID: 15131
+// Module ID: 15161
+// Function ID: 15162
 // Name: useAreGamesLoading
 // Dependencies: [2148, 504, 2]
 // Exports: default
 
-// Module 15130 (useAreGamesLoading)
+// Module 15161 (useAreGamesLoading)
 import GameStore from "GameStore" /* 2148 */;
 import size from "module_2" /* 2 */;
 

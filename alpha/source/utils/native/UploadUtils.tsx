@@ -1,29 +1,29 @@
-// Module ID: 6666
-// Function ID: 6667
+// Module ID: 6676
+// Function ID: 6677
 // Name: utils/UploadUtils
-// Dependencies: [109, 5, 17, 1196, 5663, 1391, 1071, 6667, 3, 6668, 6674, 6656, 6685, 1382, 6036, 1114, 1447, 2182, 6655, 1150, 6688, 6690, 6691, 6662, 5272, 38, 6692, 6693, 6694, 1258, 6695, 6696, 6697, 6265, 6698, 2]
+// Dependencies: [109, 5, 17, 1196, 5668, 1391, 1071, 6677, 3, 6678, 6684, 6666, 6695, 1382, 6045, 1114, 1447, 2182, 6665, 1150, 6698, 6700, 6701, 6672, 5284, 38, 6702, 6703, 6704, 1258, 6705, 6706, 6707, 6275, 6708, 2]
 // Exports: cancelGetFileInfo, getAppDir, getCaptionLabel, getFileFromUploadItem, getFileInfo, getFileSize, getImageCompressionQuality, getImageDimensionsIfMissing, getType, openImagePicker, resolveModeToVideoQualityForFreeUser, resolveModeToVideoQualityForUserWithFeature, shouldResolveToMediaFilePath
 
-// Module 6666 (utils/UploadUtils)
+// Module 6676 (utils/UploadUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
 import react_nativeDefault from "react-native" /* 1150 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import react_nativeDefault2 from "react-native" /* 1447 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2182 */;
-import UploadPlatform from "UploadPlatform" /* 6655 */;
-import FileUtils from "FileUtils" /* 6662 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 6667 */;
-import ImagePickerDefault from "ImagePicker" /* 6668 */;
-import NativePermissionUtilsDefault from "NativePermissionUtils" /* 6674 */;
-import ImageConversionDecision from "ImageConversionDecision" /* 6688 */;
-import VideoUploadUtils from "VideoUploadUtils" /* 6690 */;
-import UploadLimits from "UploadLimits" /* 6691 */;
-import utils_TimeUtils from "utils/TimeUtils" /* 6698 */;
+import UploadPlatform from "UploadPlatform" /* 6665 */;
+import FileUtils from "FileUtils" /* 6672 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 6677 */;
+import ImagePickerDefault from "ImagePicker" /* 6678 */;
+import NativePermissionUtilsDefault from "NativePermissionUtils" /* 6684 */;
+import ImageConversionDecision from "ImageConversionDecision" /* 6698 */;
+import VideoUploadUtils from "VideoUploadUtils" /* 6700 */;
+import UploadLimits from "UploadLimits" /* 6701 */;
+import utils_TimeUtils from "utils/TimeUtils" /* 6708 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UnsyncedUserSettingsStore_mod from "UnsyncedUserSettingsStore" /* 1196 */;
-import NetworkStore from "NetworkStore" /* 5663 */;
+import NetworkStore from "NetworkStore" /* 5668 */;
 import UserStore from "UserStore" /* 1391 */;
 import Constants from "Constants" /* 1071 */;
 import size_mod from "module_2" /* 2 */;
@@ -41,8 +41,8 @@ let closure_17;
 let metroImportAll;
 let metroImportDefault;
 let tmp;
-const DeviceUtils = tmp(5272);
-const UploadUtils = tmp(6656);
+const DeviceUtils = tmp(5284);
+const UploadUtils = tmp(6666);
 function openImagePickerUnhandled() {
   return obj(...arguments);
 }
@@ -1322,7 +1322,7 @@ function convertVideo(videoMetadata) {
               } else {
                 isVideo = null != str3.match(/^assets-library:\/\/.+&ext=(mov|qt)$/i);
                 if (isVideo) {
-                  const obj4 = { uri: require, overrideType: "isArray" };
+                  const obj4 = { uri: require, overrideType: "JSON" };
                   const tmp12Result8 = UploadUtils;
                   isVideo = tmp12Result8.getFile(obj4).isVideo;
                 }
@@ -1348,7 +1348,7 @@ function convertVideo(videoMetadata) {
                 } else {
                   isVideo2 = null != str3.match(/^assets-library:\/\/.+&ext=mp4$/i);
                   if (isVideo2) {
-                    obj6 = { uri: require, overrideType: "isArray" };
+                    obj6 = { uri: require, overrideType: "JSON" };
                     const tmp12Result11 = UploadUtils;
                     isVideo2 = tmp12Result11.getFile(obj6).isVideo;
                   }
@@ -2388,7 +2388,7 @@ function getCaptionLabel(type, isVideo, playableDuration) {
   }
   return str2;
 }
-function getImageDimensionsIfMissing(c0, c1, c2, c12) {
+function getImageDimensionsIfMissing(uri, c1, c2, c12) {
   return obj(...arguments);
 }
 obj = function _getImageDimensionsIfMissing() {

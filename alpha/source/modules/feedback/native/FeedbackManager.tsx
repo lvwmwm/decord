@@ -1,16 +1,16 @@
-// Module ID: 20557
-// Function ID: 20558
+// Module ID: 20641
+// Function ID: 20642
 // Name: FeedbackManager
-// Dependencies: [2173, 5167, 5521, 5903, 12206, 20558, 5908, 20561, 2127, 7493, 5755, 5237, 20565, 20568, 20570, 2]
+// Dependencies: [2173, 5179, 5523, 5912, 12236, 20642, 5917, 20645, 2127, 7503, 5764, 5249, 20649, 20652, 20654, 2]
 
-// Module 20557 (FeedbackManager)
-import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5237 */;
-import Constants from "Constants" /* 12206 */;
+// Module 20641 (FeedbackManager)
+import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5249 */;
+import Constants from "Constants" /* 12236 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5521 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5903 */;
-import FeedbackManager2 from "feedback/FeedbackManager" /* 20558 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5523 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5912 */;
+import FeedbackManager2 from "feedback/FeedbackManager" /* 20642 */;
 import size from "module_2" /* 2 */;
 
 let videoStats;

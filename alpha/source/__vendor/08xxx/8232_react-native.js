@@ -1,14 +1,14 @@
 // Module ID: 8232
 // Function ID: 8233
 // Name: react-native
-// Dependencies: [17, 65]
+// Dependencies: [8233]
+// Exports: playTouchSound
 
 // Module 8232 (react-native)
-import react_native from "react-native" /* 17 */;
-import module_65 from "module_65" /* 65 */;
+import react_native from "react-native" /* 8233 */;
 
-const codegenNativeComponent = react_native.codegenNativeComponent;
-const __INTERNAL_VIEW_CONFIG = { uiViewClassName: "RNSVGFeColorMatrix", validAttributes: { x: true, y: true, width: true, height: true, result: true, in1: true, type: true, values: true } };
 
-export default module_65.get("RNSVGFeColorMatrix", () => obj);
-export { __INTERNAL_VIEW_CONFIG };
+export function playTouchSound() {
+  const _default = react_native.default;
+  _default.playTouchSound();
+}

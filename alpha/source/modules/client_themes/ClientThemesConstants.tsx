@@ -1,7 +1,7 @@
 // Module ID: 1243
 // Function ID: 1244
 // Name: ClientThemesConstants
-// Dependencies: [1082, 1198, 1244, 1114, 4838, 12, 2]
+// Dependencies: [1082, 1198, 1244, 1114, 4846, 12, 2]
 // Exports: isSelectableGradientPreset
 
 // Module 1243 (ClientThemesConstants)
@@ -9,7 +9,7 @@ import Constants from "Constants" /* 1082 */;
 import intl2 from "intl" /* 1114 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
 import ClientThemesTypes from "ClientThemesTypes" /* 1244 */;
-import _modDef4838 from "module_4838" /* 4838 */;
+import _modDef4846 from "module_4846" /* 4846 */;
 import module_12 from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
 
@@ -405,7 +405,7 @@ const obj24 = {
   angle: 135,
   getName() {
     const intl = intl2.intl;
-    return intl.string(_modDef4838["+xs8ZP"]);
+    return intl.string(_modDef4846["+xs8ZP"]);
   },
   midpointPercentage: 35,
   unsupported_overlayOpacityMultiplier: 0.8

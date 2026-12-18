@@ -1,18 +1,18 @@
-// Module ID: 5323
-// Function ID: 5324
+// Module ID: 5335
+// Function ID: 5336
 // Name: design/shared
-// Dependencies: [2, 5324, 5329, 5330, 5331, 5332, 5333, 5334, 5335]
+// Dependencies: [2, 5336, 5341, 5342, 5343, 5344, 5345, 5346, 5347]
 
-// Module 5323 (design/shared)
-import AccessibilityAnnouncer from "AccessibilityAnnouncer" /* 5324 */;
-import react from "react" /* 5329 */;
-import ThemeUtils from "ThemeUtils" /* 5331 */;
-import ThemeContext from "ThemeContext" /* 5332 */;
-import ThemeContextProvider from "ThemeContextProvider" /* 5333 */;
-import ThemeContextProvider_ThemeTypes from "ThemeContextProvider/ThemeTypes" /* 5334 */;
-import ThemeContextFlags from "ThemeContextFlags" /* 5335 */;
+// Module 5335 (design/shared)
+import AccessibilityAnnouncer from "AccessibilityAnnouncer" /* 5336 */;
+import react from "react" /* 5341 */;
+import ThemeUtils from "ThemeUtils" /* 5343 */;
+import ThemeContext from "ThemeContext" /* 5344 */;
+import ThemeContextProvider from "ThemeContextProvider" /* 5345 */;
+import ThemeContextProvider_ThemeTypes from "ThemeContextProvider/ThemeTypes" /* 5346 */;
+import ThemeContextFlags from "ThemeContextFlags" /* 5347 */;
 import size from "module_2" /* 2 */;
-import AccessibilityConstants from "AccessibilityPreferencesContext/AccessibilityConstants" /* 5330 */;
+import AccessibilityConstants from "AccessibilityPreferencesContext/AccessibilityConstants" /* 5342 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/design/shared.tsx");
 for (const key10018 in AccessibilityAnnouncer) {

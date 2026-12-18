@@ -1,17 +1,17 @@
-// Module ID: 18940
-// Function ID: 18941
+// Module ID: 19018
+// Function ID: 19019
 // Name: CUJSurveyCardHooks
-// Dependencies: [32, 5, 19, 5695, 504, 18941, 5689, 18057, 1245, 2]
+// Dependencies: [32, 5, 19, 5704, 504, 19019, 5694, 18175, 1245, 2]
 // Exports: useCUJSurveyCardController, useCUJSurveyCardDelivery
 
-// Module 18940 (CUJSurveyCardHooks)
-import QualtricsActionCreators from "QualtricsActionCreators" /* 5689 */;
-import SurveyActionCreators from "SurveyActionCreators" /* 18057 */;
-import CUJSurveyCardUtils from "CUJSurveyCardUtils" /* 18941 */;
+// Module 19018 (CUJSurveyCardHooks)
+import QualtricsActionCreators from "QualtricsActionCreators" /* 5694 */;
+import SurveyActionCreators from "SurveyActionCreators" /* 18175 */;
+import CUJSurveyCardUtils from "CUJSurveyCardUtils" /* 19019 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import QualtricsStore from "QualtricsStore" /* 5695 */;
+import QualtricsStore from "QualtricsStore" /* 5704 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

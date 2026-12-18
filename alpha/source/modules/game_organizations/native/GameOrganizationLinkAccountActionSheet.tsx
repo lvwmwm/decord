@@ -1,19 +1,19 @@
-// Module ID: 12541
-// Function ID: 12542
+// Module ID: 12571
+// Function ID: 12572
 // Name: GameOrganizationLinkAccountActionSheet
-// Dependencies: [1391, 21, 504, 10898, 7737, 12542, 7762, 2160, 1189, 1114, 2696, 5860, 9603, 575, 2]
+// Dependencies: [1391, 21, 504, 10916, 7747, 12572, 7772, 2160, 1189, 1114, 2704, 5869, 9619, 575, 2]
 // Exports: default
 
-// Module 12541 (GameOrganizationLinkAccountActionSheet)
+// Module 12571 (GameOrganizationLinkAccountActionSheet)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import getGameMediaRefURL from "getGameMediaRefURL" /* 2160 */;
-import _modDef2696 from "module_2696" /* 2696 */;
-import GameIcon from "GameIcon" /* 7762 */;
-import PromoSheet2 from "PromoSheet" /* 10898 */;
-import GameOrganizationLinkGraphicDefault from "GameOrganizationLinkGraphic" /* 12542 */;
+import _modDef2704 from "module_2704" /* 2704 */;
+import GameIcon from "GameIcon" /* 7772 */;
+import PromoSheet2 from "PromoSheet" /* 10916 */;
+import GameOrganizationLinkGraphicDefault from "GameOrganizationLinkGraphic" /* 12572 */;
 import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
 
@@ -58,10 +58,10 @@ export default function GameOrganizationLinkAccountActionSheet(arg0) {
   ({ source: avatarSource, size: native.AvatarSizes.XXLARGE });
   const intl = tmp(1114).intl;
   const intl2 = tmp(1114).intl;
-  ({ text: intl3.string(_modDef2696.qD9GKX), icon: null, iconPosition: "start", size: "lg", onPress: onLinkAccount });
-  const Button = tmp(5860).Button;
+  ({ text: intl3.string(_modDef2704.qD9GKX), icon: null, iconPosition: "start", size: "lg", onPress: onLinkAccount });
+  const Button = tmp(5869).Button;
   intl3 = tmp(1114).intl;
   ({ size: "sm", color: nativeDefault.colors.WHITE });
-  const ExperimentalGameControllerLinkIcon = tmp(9603).ExperimentalGameControllerLinkIcon;
-  return <PromoSheet header={null} illustration={null} title={intl.formatToPlainString(_modDef2696.a1DdcF, { gameName, displayNoun })} description={intl2.formatToPlainString(_modDef2696["xd+PSv"], { displayNoun })} actions={null} />;
+  const ExperimentalGameControllerLinkIcon = tmp(9619).ExperimentalGameControllerLinkIcon;
+  return <PromoSheet header={null} illustration={null} title={intl.formatToPlainString(_modDef2704.a1DdcF, { gameName, displayNoun })} description={intl2.formatToPlainString(_modDef2704["xd+PSv"], { displayNoun })} actions={null} />;
 };

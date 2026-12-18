@@ -1,14 +1,14 @@
-// Module ID: 5469
-// Function ID: 5470
+// Module ID: 5454
+// Function ID: 5455
 // Name: TeenScreenTimeRive
-// Dependencies: [109, 19, 21, 5383, 5470, 5436, 2]
+// Dependencies: [109, 19, 21, 5368, 5455, 5421, 2]
 // Exports: TeenScreenTimeRive
 
-// Module 5469 (TeenScreenTimeRive)
+// Module 5454 (TeenScreenTimeRive)
 import Fragment from "Fragment" /* 21 */;
-import BaseRive2 from "BaseRive" /* 5383 */;
-import RiveErrorBoundary2 from "RiveErrorBoundary" /* 5436 */;
-import _modDef5470 from "module_5470" /* 5470 */;
+import BaseRive2 from "BaseRive" /* 5368 */;
+import RiveErrorBoundary2 from "RiveErrorBoundary" /* 5421 */;
+import _modDef5455 from "module_5455" /* 5455 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -31,7 +31,7 @@ function TeenScreenTimeRiveInner(ref) {
   const tmp2 = _objectWithoutProperties(ref, closure_3);
   const BaseRive = BaseRive2.BaseRive;
   const merged = Object.assign(tmp2);
-  return <BaseRive ref={ref} src={_modDef5470} artboard={str} artboardProperties={artboardProperties} artboardViewModelInstances={artboardViewModelInstances} defaultViewModelInstance={tmp} stateMachine={stateMachine} />;
+  return <BaseRive ref={ref} src={_modDef5455} artboard={str} artboardProperties={artboardProperties} artboardViewModelInstances={artboardViewModelInstances} defaultViewModelInstance={tmp} stateMachine={stateMachine} />;
 }
 let closure_3 = ["ref", "fallback", "artboard", "stateMachine", "defaultViewModelInstance"];
 const jsx = Fragment.jsx;

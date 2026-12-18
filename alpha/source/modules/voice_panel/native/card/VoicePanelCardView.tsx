@@ -1,26 +1,26 @@
-// Module ID: 20326
-// Function ID: 20327
+// Module ID: 20409
+// Function ID: 20410
 // Name: VoicePanelCardView
-// Dependencies: [32, 19, 17, 5505, 5521, 11779, 11777, 20228, 11782, 5519, 21, 20327, 1661, 10043, 1714, 11778, 504, 5837, 575, 11785, 13280, 5857, 11815, 11789, 11788, 6795, 5797, 20288, 12, 5324, 1114, 5375, 2]
+// Dependencies: [32, 19, 17, 5507, 5523, 11800, 11798, 20311, 11803, 5521, 21, 20410, 1661, 10059, 1714, 11799, 504, 5846, 575, 11806, 13303, 5866, 11836, 11810, 11809, 6805, 5806, 20371, 20418, 12, 5336, 1114, 5360, 2]
 
-// Module 20326 (VoicePanelCardView)
+// Module 20409 (VoicePanelCardView)
 import _modDef12 from "module_12" /* 12 */;
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
 import _modDef1661 from "module_1661" /* 1661 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5324 */;
-import CallConstants from "CallConstants" /* 5519 */;
-import react2 from "react" /* 5797 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11777 */;
-import VoicePanelCardConstants from "VoicePanelCardConstants" /* 11782 */;
-import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 20228 */;
-import VoicePanelCardDefault from "VoicePanelCard" /* 20327 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5336 */;
+import CallConstants from "CallConstants" /* 5521 */;
+import react2 from "react" /* 5806 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11798 */;
+import VoicePanelCardConstants from "VoicePanelCardConstants" /* 11803 */;
+import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 20311 */;
+import VoicePanelCardDefault from "VoicePanelCard" /* 20410 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5505 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5521 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11779 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5507 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5523 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11800 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -429,12 +429,14 @@ const memoResult = react.memo(function VoicePanelCardView(viewableChunks) {
   chunkedParticipants = tmp5Result.useChunkedParticipants(channelId, tmp3);
   const items4 = [ChannelRTCStore];
   const items5 = [channelId];
-  const tmp5Result2 = channelId(tmp[16]);
-  stateFromStoresArray = tmp5Result2.useStateFromStoresArray(items4, () => {
+  const tmp5Result3 = channelId(tmp[16]);
+  stateFromStoresArray = tmp5Result3.useStateFromStoresArray(items4, () => {
     const participants = ChannelRTCStore.getParticipants(channelId);
     return participants.filter((item) => closure_1_14(item));
   }, items5);
   _slicedToArray = obj.useRef(stateFromStoresArray);
+  const tmp5Result4 = channelId(tmp[28]);
+  const voicePanelGridAlignmentSentry = tmp5Result4.useVoicePanelGridAlignmentSentry(chunkedParticipants);
   const items6 = [stateFromStoresArray, channelId];
   const effect = obj.useEffect(() => {
     obj = _modDef12;

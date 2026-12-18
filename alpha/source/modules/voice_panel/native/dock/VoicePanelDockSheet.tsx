@@ -1,20 +1,20 @@
-// Module ID: 20300
-// Function ID: 20301
+// Module ID: 20383
+// Function ID: 20384
 // Name: VoicePanelDockSheet
-// Dependencies: [19, 17, 11779, 11803, 21, 11815, 5837, 575, 5312, 1661, 11778, 20301, 18947, 2]
+// Dependencies: [19, 17, 11800, 11824, 21, 11836, 5846, 575, 5324, 1661, 11799, 20384, 19025, 2]
 // Exports: VoicePanelContentWithDock, getDockSheetShadowOpacity, getDockSheetShape, getDockSheetSurfaceStyle, getDockSheetTransform, useDockSheetSurfaceFills
 
-// Module 20300 (VoicePanelDockSheet)
+// Module 20383 (VoicePanelDockSheet)
 import react_native from "react-native" /* 17 */;
 import _mod1661 from "module_1661" /* 1661 */;
-import ColorUtils from "ColorUtils" /* 5312 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11778 */;
-import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 11815 */;
-import VoicePanelDockDefault from "VoicePanelDock" /* 18947 */;
-import useVoicePanelDockStatusDefault from "useVoicePanelDockStatus" /* 20301 */;
+import ColorUtils from "ColorUtils" /* 5324 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11799 */;
+import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 11836 */;
+import VoicePanelDockDefault from "VoicePanelDock" /* 19025 */;
+import useVoicePanelDockStatusDefault from "useVoicePanelDockStatus" /* 20384 */;
 import react from "react" /* 19 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11779 */;
-import VoicePanelDockConstants from "VoicePanelDockConstants" /* 11803 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11800 */;
+import VoicePanelDockConstants from "VoicePanelDockConstants" /* 11824 */;
 import Fragment from "Fragment" /* 21 */;
 import size_mod from "module_2" /* 2 */;
 

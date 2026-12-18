@@ -1,17 +1,17 @@
-// Module ID: 19587
-// Function ID: 19588
+// Module ID: 19672
+// Function ID: 19673
 // Name: conjurePlanWidget
-// Dependencies: [32, 19, 2198, 5495, 15186, 19588, 19589, 15225, 19276, 504, 2]
+// Dependencies: [32, 19, 2198, 5481, 15216, 19673, 19674, 10976, 19355, 504, 2]
 // Exports: useConjurePlanWidget
 
-// Module 19587 (conjurePlanWidget)
-import _mod15186 from "module_15186" /* 15186 */;
-import ApplicationAssetType from "ApplicationAssetType" /* 19588 */;
-import ApplicationAssetVisibility from "ApplicationAssetVisibility" /* 19589 */;
+// Module 19672 (conjurePlanWidget)
+import _mod15216 from "module_15216" /* 15216 */;
+import ApplicationAssetType from "ApplicationAssetType" /* 19673 */;
+import ApplicationAssetVisibility from "ApplicationAssetVisibility" /* 19674 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2198 */;
-import ConjureProjectStore_mod from "ConjureProjectStore" /* 5495 */;
+import ConjureProjectStore_mod from "ConjureProjectStore" /* 5481 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -119,19 +119,19 @@ function sampleValues(surfaces, sample_data, arg2) {
       let _String = String;
       let tmp13 = arg2[String(undefined, tmp8)];
       if (null != tmp13) {
-        let obj3 = { type: _mod15186.ResolvedValueType.MEDIA, media: size };
+        let obj3 = { type: _mod15216.ResolvedValueType.MEDIA, media: size };
         size = { url: tmp14, width: v256, height: v256 };
         obj2[tmp7] = obj3;
       }
     } else {
       let obj5;
       if (typeof tmp8 === "number") {
-        let obj4 = { type: _mod15186.ResolvedValueType.NUMBER, value: tmp8 };
+        let obj4 = { type: _mod15216.ResolvedValueType.NUMBER, value: tmp8 };
         let tmp10 = dependencyMap;
         let tmp11 = tmp8;
         obj5 = obj4;
       } else {
-        obj5 = { type: _mod15186.ResolvedValueType.STRING, value: tmp8 };
+        obj5 = { type: _mod15216.ResolvedValueType.STRING, value: tmp8 };
       }
       obj2[tmp7] = obj5;
     }
@@ -249,29 +249,29 @@ export function useConjurePlanWidget(projectId, proposal) {
       }
       const applicationWidgetSurfaceConfigsSchema = projectId(widget_config[4]).applicationWidgetSurfaceConfigsSchema;
       const safeParseResult = applicationWidgetSurfaceConfigsSchema.safeParse(obj);
+      const tmp12 = projectId;
+      const tmp13 = widget_config;
       if (safeParseResult.success) {
         const data = safeParseResult.data;
         let tmp15 = null;
-        if (null != data[projectId(undefined, widget_config[7]).ApplicationWidgetConfigSurface.WIDGET_TOP]) {
-          tmp15 = null;
-          if (null != data[projectId(undefined, widget_config[7]).ApplicationWidgetConfigSurface.WIDGET_BOTTOM]) {
-            const obj2 = { locale: stateFromStores, surfaceConfigs: data, isLoading: false, hasIdentity: true, resolutionContext: obj3 };
-            const _Object = Object;
-            obj3 = {
-              data: closure_1_12(widget_config, widget_preview, arg2),
-              applicationAssets: keys.map(closure_1_13),
-              getApplicationAssetUrl(arg0) {
-                      let str = closure_0[arg0.key];
-                      if (str == null) {
-                        str = "";
-                      }
-                      return str;
-                    },
-              localizedStrings
-            };
-            keys = Object.keys(arg2);
-            tmp15 = obj2;
-          }
+        const tmp12Result = tmp12(tmp13[7]);
+        if (tmp12Result.hasApplicationWidgetCard(data)) {
+          const obj2 = { locale: stateFromStores, surfaceConfigs: data, isLoading: false, hasIdentity: true, resolutionContext: obj3 };
+          const _Object = Object;
+          obj3 = {
+            data: closure_1_12(widget_config, widget_preview, arg2),
+            applicationAssets: keys.map(closure_1_13),
+            getApplicationAssetUrl(arg0) {
+                  let str = closure_0[arg0.key];
+                  if (str == null) {
+                    str = "";
+                  }
+                  return str;
+                },
+            localizedStrings
+          };
+          keys = Object.keys(arg2);
+          tmp15 = obj2;
         }
         return tmp15;
       } else {

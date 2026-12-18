@@ -1,22 +1,22 @@
-// Module ID: 8036
-// Function ID: 8037
+// Module ID: 8050
+// Function ID: 8051
 // Name: TwoWayLinkError
-// Dependencies: [19, 17, 21, 5315, 8016, 6042, 8037, 5846, 7710, 5845, 5860, 1114, 2]
+// Dependencies: [19, 17, 21, 5327, 8030, 6051, 8051, 5855, 7720, 5854, 5869, 1114, 2]
 // Exports: TwoWayLinkError
 
-// Module 8036 (TwoWayLinkError)
+// Module 8050 (TwoWayLinkError)
 import react_native from "react-native" /* 17 */;
 import intl3 from "intl" /* 1114 */;
-import Stack_Stack from "Stack/Stack" /* 5845 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import components_Button_Button from "components/Button/Button" /* 5860 */;
-import FastImageDefault from "FastImage" /* 6042 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7710 */;
-import TwoWayLinkStyles from "TwoWayLinkStyles" /* 8016 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8037 */;
+import Stack_Stack from "Stack/Stack" /* 5854 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import components_Button_Button from "components/Button/Button" /* 5869 */;
+import FastImageDefault from "FastImage" /* 6051 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7720 */;
+import TwoWayLinkStyles from "TwoWayLinkStyles" /* 8030 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8051 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5315 */;
+import createStyles from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

@@ -1,14 +1,14 @@
-// Module ID: 17625
-// Function ID: 17626
+// Module ID: 17743
+// Function ID: 17744
 // Name: SettingsAppearanceDarkModeThemePickerScreen
-// Dependencies: [19, 1197, 21, 17579, 1114, 2]
+// Dependencies: [19, 1197, 21, 17697, 1114, 2]
 // Exports: default
 
-// Module 17625 (SettingsAppearanceDarkModeThemePickerScreen)
+// Module 17743 (SettingsAppearanceDarkModeThemePickerScreen)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
 import ThemeConstants from "ThemeConstants" /* 1197 */;
-import SettingsAppearanceThemePickerScreenDefault from "SettingsAppearanceThemePickerScreen" /* 17579 */;
+import SettingsAppearanceThemePickerScreenDefault from "SettingsAppearanceThemePickerScreen" /* 17697 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

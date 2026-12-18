@@ -1,21 +1,21 @@
-// Module ID: 8853
-// Function ID: 8854
+// Module ID: 8868
+// Function ID: 8869
 // Name: LimitedTimeBadge
-// Dependencies: [19, 17, 2198, 1194, 21, 5315, 575, 1114, 504, 5322, 6136, 5846, 2]
+// Dependencies: [19, 17, 2198, 1194, 21, 5327, 575, 1114, 504, 5334, 6145, 5855, 2]
 // Exports: default
 
-// Module 8853 (LimitedTimeBadge)
+// Module 8868 (LimitedTimeBadge)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl8 from "intl" /* 1114 */;
-import shared from "shared" /* 5322 */;
-import useCountdownDefault from "useCountdown" /* 6136 */;
+import shared from "shared" /* 5334 */;
+import useCountdownDefault from "useCountdown" /* 6145 */;
 import react from "react" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2198 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -90,7 +90,7 @@ export default function LimitedTimeBadge(unpublishedAt) {
   items3[1] = stateFromStores ? tmp.backgroundDarkMode : tmp.backgroundLightMode;
   items3[2] = style;
   let str2 = "text-overlay-light";
-  const Text = tmp2(5846).Text;
+  const Text = tmp2(5855).Text;
   if (stateFromStores) {
     str2 = "text-overlay-dark";
   }

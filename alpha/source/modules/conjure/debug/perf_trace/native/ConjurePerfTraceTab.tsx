@@ -1,29 +1,29 @@
-// Module ID: 19691
-// Function ID: 19692
+// Module ID: 19776
+// Function ID: 19777
 // Name: ConjurePerfTraceTab
-// Dependencies: [32, 5, 19, 17, 7951, 21, 5315, 575, 5894, 19692, 2127, 6944, 19702, 7972, 5846, 19694, 1272, 8942, 19703, 11114, 1636, 504, 19697, 19699, 1114, 4454, 7712, 7506, 19704, 6057, 19693, 2]
+// Dependencies: [32, 5, 19, 17, 7965, 21, 5327, 575, 5903, 19777, 2127, 6954, 19787, 7986, 5855, 19779, 1272, 8957, 19788, 11135, 1636, 504, 19782, 19784, 1114, 4462, 7722, 7516, 19789, 6066, 19778, 2]
 // Exports: default, openPerfTrace
 
-// Module 19691 (ConjurePerfTraceTab)
+// Module 19776 (ConjurePerfTraceTab)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import v1 from "v1" /* 1272 */;
 import asyncRequire from "asyncRequire" /* 2127 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5894 */;
-import Card_Card from "Card/Card" /* 6944 */;
-import ConjurePerfTraceLayout from "ConjurePerfTraceLayout" /* 7972 */;
-import FileManagerUtils from "FileManagerUtils" /* 8942 */;
-import ConjurePerfTraceFormat from "ConjurePerfTraceFormat" /* 19694 */;
-import ConjurePerfTraceStats from "ConjurePerfTraceStats" /* 19697 */;
-import ConjurePerfTraceAgentCategories from "ConjurePerfTraceAgentCategories" /* 19699 */;
-import ConjurePerfTraceList from "ConjurePerfTraceList" /* 19703 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5903 */;
+import Card_Card from "Card/Card" /* 6954 */;
+import ConjurePerfTraceLayout from "ConjurePerfTraceLayout" /* 7986 */;
+import FileManagerUtils from "FileManagerUtils" /* 8957 */;
+import ConjurePerfTraceFormat from "ConjurePerfTraceFormat" /* 19779 */;
+import ConjurePerfTraceStats from "ConjurePerfTraceStats" /* 19782 */;
+import ConjurePerfTraceAgentCategories from "ConjurePerfTraceAgentCategories" /* 19784 */;
+import ConjurePerfTraceList from "ConjurePerfTraceList" /* 19788 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ConjureDebugStore from "ConjureDebugStore" /* 7951 */;
+import ConjureDebugStore from "ConjureDebugStore" /* 7965 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2;
@@ -64,7 +64,7 @@ function PerfTraceRow(arg0) {
       const id = trace.id;
       const obj = ModalActionCreatorsDefault;
       const obj2 = { projectId: require, traceId: id };
-      obj.pushLazy(asyncRequire(19692, dependencyMap.paths), obj2, "CONJURE_PERF_TRACE_MODAL");
+      obj.pushLazy(asyncRequire(19777, dependencyMap.paths), obj2, "CONJURE_PERF_TRACE_MODAL");
     },
     accessibilityLabel: trace.name,
     children: tmp8(View, obj3)
@@ -73,7 +73,7 @@ function PerfTraceRow(arg0) {
   const obj4 = { style: tmp.rowTop, children: items };
   Card = Card_Card.Card;
   const obj5 = { status: obj6.perfTraceStatus(trace) };
-  const tmp9 = trace(19702);
+  const tmp9 = trace(19787);
   obj6 = ConjurePerfTraceLayout;
   items = [closure_8(tmp9, obj5), , ];
   const obj7 = { variant: "body-sm/semibold", color: "text-default", style: tmp.rowName, lineClamp: 1, children: trace.name };
@@ -321,5 +321,5 @@ export default function ConjurePerfTraceTab(projectId) {
 export function openPerfTrace(projectId, traceId) {
   const obj = ModalActionCreatorsDefault;
   const obj2 = { projectId, traceId };
-  obj.pushLazy(asyncRequire(19692, dependencyMap.paths), obj2, "CONJURE_PERF_TRACE_MODAL");
+  obj.pushLazy(asyncRequire(19777, dependencyMap.paths), obj2, "CONJURE_PERF_TRACE_MODAL");
 }

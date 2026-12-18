@@ -1,12 +1,12 @@
-// Module ID: 13547
-// Function ID: 13548
+// Module ID: 13570
+// Function ID: 13571
 // Name: useGameMentionSearchBarHeight
-// Dependencies: [17, 5884, 2]
+// Dependencies: [17, 5893, 2]
 // Exports: default
 
-// Module 13547 (useGameMentionSearchBarHeight)
+// Module 13570 (useGameMentionSearchBarHeight)
 import react_native from "react-native" /* 17 */;
-import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5884 */;
+import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5893 */;
 import size from "module_2" /* 2 */;
 
 const StyleSheet = react_native.StyleSheet;

@@ -1,9 +1,9 @@
-// Module ID: 15134
-// Function ID: 15135
+// Module ID: 15165
+// Function ID: 15166
 // Name: WidgetActionCreators
-// Dependencies: [5, 1391, 1071, 572, 1288, 7944, 1245, 2]
+// Dependencies: [5, 1391, 1071, 572, 1288, 7958, 1245, 2]
 
-// Module 15134 (WidgetActionCreators)
+// Module 15165 (WidgetActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;

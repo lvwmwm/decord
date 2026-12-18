@@ -1,23 +1,23 @@
-// Module ID: 15309
-// Function ID: 15310
+// Module ID: 15338
+// Function ID: 15339
 // Name: WebhookGuildChannelSelector
-// Dependencies: [5, 32, 19, 17, 5170, 5257, 1391, 21, 5315, 575, 5755, 9267, 2127, 1114, 5943, 7995, 5846, 1189, 8333, 2]
+// Dependencies: [5, 32, 19, 17, 5182, 5269, 1391, 21, 5327, 575, 5764, 9283, 2127, 1114, 5952, 8009, 5855, 1189, 8348, 2]
 // Exports: default
 
-// Module 15309 (WebhookGuildChannelSelector)
+// Module 15338 (WebhookGuildChannelSelector)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import asyncRequire from "asyncRequire" /* 2127 */;
-import ChannelRecord from "ChannelRecord" /* 5170 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
+import ChannelRecord from "ChannelRecord" /* 5182 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5257 */;
+import RelationshipStore from "RelationshipStore" /* 5269 */;
 import UserStore from "UserStore" /* 1391 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 let closure_2, v3;
@@ -85,7 +85,7 @@ export default function WebhookGuildChannelSelector(selectedGuildId) {
         hasIcons: false
       };
       ActionSheetActionCreatorsDefault;
-      const tmp8 = asyncRequire(9267, dependencyMap.paths);
+      const tmp8 = asyncRequire(9283, dependencyMap.paths);
       intl = intl4.intl;
       channels = tmp.channels;
       openLazy(tmp8, WebhookGuildChannelSelector_str, obj);

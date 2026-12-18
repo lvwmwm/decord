@@ -1,10 +1,10 @@
-// Module ID: 19733
-// Function ID: 19734
+// Module ID: 19818
+// Function ID: 19819
 // Name: useIsFrameRenderingElsewhere
 // Dependencies: [2]
 // Exports: default
 
-// Module 19733 (useIsFrameRenderingElsewhere)
+// Module 19818 (useIsFrameRenderingElsewhere)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/frames/useIsFrameRenderingElsewhere.native.tsx");

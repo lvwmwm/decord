@@ -1,14 +1,14 @@
-// Module ID: 9310
-// Function ID: 9311
+// Module ID: 9326
+// Function ID: 9327
 // Name: GuildProfileStore
-// Dependencies: [1071, 559, 6746, 504, 572, 2]
+// Dependencies: [1071, 559, 6756, 504, 572, 2]
 
-// Module 9310 (GuildProfileStore)
+// Module 9326 (GuildProfileStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import GuildProfileBuilders from "GuildProfileBuilders" /* 6746 */;
+import GuildProfileBuilders from "GuildProfileBuilders" /* 6756 */;
 import size from "module_2" /* 2 */;
 
 let obj, set, set2;

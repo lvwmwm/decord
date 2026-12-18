@@ -1,12 +1,12 @@
-// Module ID: 9467
-// Function ID: 9468
+// Module ID: 9483
+// Function ID: 9484
 // Name: useGetGameForAppId
-// Dependencies: [19, 2173, 2148, 7758, 9468, 504, 1258, 2]
+// Dependencies: [19, 2173, 2148, 7768, 9484, 504, 1258, 2]
 // Exports: default, useGetGameResultsForAppIds, useGetGamesForAppIds
 
-// Module 9467 (useGetGameForAppId)
+// Module 9483 (useGetGameForAppId)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7758 */;
+import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7768 */;
 import react from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;
 import GameStore from "GameStore" /* 2148 */;
@@ -16,7 +16,7 @@ const require = globalThis.__r;
 let _require, importDefault;
 
 let tmp;
-const useGame = tmp(9468);
+const useGame = tmp(9484);
 const result = size.fileFinishedImporting("modules/games/hooks/useGetGameForAppId.tsx");
 
 export default function useGetGameForAppId(applicationId) {
@@ -102,7 +102,7 @@ export function useGetGameResultsForAppIds(arg0) {
 export function useGetGamesForAppIds(stateFromStoresArray) {
   let closure_0;
   let memo;
-  const tmp = memo(7758)(stateFromStoresArray);
+  const tmp = memo(7768)(stateFromStoresArray);
   _require = tmp;
   const items = [tmp];
   memo = react.useMemo(() => {

@@ -1,16 +1,17 @@
-// Module ID: 11578
-// Function ID: 11579
+// Module ID: 11599
+// Function ID: 11600
 // Name: ChannelUploadPreviewActionSheet
-// Dependencies: [19, 8362, 8369, 21, 11579, 11580, 38, 6655, 11581, 10077, 11616, 2]
+// Dependencies: [19, 8377, 8384, 21, 11600, 11601, 38, 6665, 11602, 7789, 10093, 11637, 2]
 // Exports: default
 
-// Module 11578 (ChannelUploadPreviewActionSheet)
+// Module 11599 (ChannelUploadPreviewActionSheet)
 import Fragment from "Fragment" /* 21 */;
-import DraftStore from "DraftStore" /* 8362 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10077 */;
-import AddImageDescriptionModalActionCreators from "AddImageDescriptionModalActionCreators" /* 11616 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7789 */;
+import DraftStore from "DraftStore" /* 8377 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10093 */;
+import AddImageDescriptionModalActionCreators from "AddImageDescriptionModalActionCreators" /* 11637 */;
 import react from "react" /* 19 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8369 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8384 */;
 import size from "module_2" /* 2 */;
 
 const DraftType = DraftStore.DraftType;
@@ -31,9 +32,15 @@ export default function ChannelUploadPreviewActionSheet(channelId) {
   let obj = {
     upload,
     spoiler: upload.spoiler,
+    analyticsLocation: upload(item[9]).CHANNEL_UPLOAD_PREVIEW,
     onUpdate(arg0) {
-      const obj = UploadAttachmentActionCreatorsDefault;
-      return obj.update(channelId, upload.id, DraftType.ChannelMessage, arg0);
+      const id = upload.id;
+      const obj = { location: AnalyticsLocationDefault.CHANNEL_UPLOAD_PREVIEW };
+      const update = UploadAttachmentActionCreatorsDefault.update;
+      const ChannelMessage = DraftType.ChannelMessage;
+      UploadAttachmentActionCreatorsDefault;
+      const merged = Object.assign(arg0);
+      return update(channelId, id, ChannelMessage, obj);
     },
     onAddDescription() {
       let description;
@@ -45,9 +52,9 @@ export default function ChannelUploadPreviewActionSheet(channelId) {
         onSave(description) {
           const id = user.id;
           const ChannelMessage = DraftType.ChannelMessage;
-          const obj = { description };
-          const update = upload(item[9]).update;
-          upload(item[9]);
+          const obj = { description, location: upload(item[9]).CHANNEL_UPLOAD_PREVIEW };
+          const update = upload(item[10]).update;
+          upload(item[10]);
           const merged = Object.assign(upload.getUpload(channelId, user.id, DraftType.ChannelMessage));
           return update(channelId, id, ChannelMessage, obj);
         }

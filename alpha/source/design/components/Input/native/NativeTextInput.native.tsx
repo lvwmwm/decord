@@ -1,12 +1,12 @@
-// Module ID: 7078
-// Function ID: 7079
+// Module ID: 7088
+// Function ID: 7089
 // Name: NativeTextInput
-// Dependencies: [19, 17, 1504, 1071, 21, 7079, 5855, 5829, 7080, 5375, 5476, 2]
+// Dependencies: [19, 17, 1504, 1071, 21, 7089, 5864, 5838, 7090, 5360, 5461, 2]
 // Exports: NativeTextInput, useKeyboardBlurring
 
-// Module 7078 (NativeTextInput)
+// Module 7088 (NativeTextInput)
 import Constants from "Constants" /* 1071 */;
-import useBottomSheetKeyboardHandlingDefault from "useBottomSheetKeyboardHandling" /* 7080 */;
+import useBottomSheetKeyboardHandlingDefault from "useBottomSheetKeyboardHandling" /* 7090 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import subscribeToKeyboardUIStore from "subscribeToKeyboardUIStore" /* 1504 */;
@@ -80,7 +80,7 @@ export const NativeTextInput = function TextInput(ref) {
       setNativeProps(obj);
     }
   }, items1);
-  let obj = ref1(5855);
+  let obj = ref1(5864);
   const mountLayoutEffect = obj.useMountLayoutEffect(() => {
     const current = ref1.current;
     if (current != null) {
@@ -89,7 +89,7 @@ export const NativeTextInput = function TextInput(ref) {
     }
   });
   const items2 = [ref1];
-  const obj2 = ref1(5829);
+  const obj2 = ref1(5838);
   const isScreenReaderEnabled = obj2.useIsScreenReaderEnabled();
   const callback = react.useCallback(() => {
     const current = ref1.current;
@@ -99,15 +99,15 @@ export const NativeTextInput = function TextInput(ref) {
     }
     return focusResult;
   }, items2);
-  ref1(5375);
+  ref1(5360);
   if (null == iter.keyboardAppearance) {
-    const tmp6Result = ref1(5476);
+    const tmp6Result = ref1(5461);
     iter.keyboardAppearance = tmp6Result.isThemeDark(tmp11) ? KeyboardThemes.DARK : KeyboardThemes.LIGHT;
   }
   const obj3 = { ref: tmp6Result4.mergeRefs(ref1, ref) };
-  const tmp6Result3 = ref1(5476);
-  const merged = Object.assign(tmp6Result3.mergeProps(iter, tmp4, { value: "t", defaultValue: "formatToPlainString" }));
-  tmp6Result4 = ref1(5476);
+  const tmp6Result3 = ref1(5461);
+  const merged = Object.assign(tmp6Result3.mergeProps(iter, tmp4, { value: "resolve", defaultValue: "unicodeVersion" }));
+  tmp6Result4 = ref1(5461);
   const tmp15 = closure_10(closure_5, obj3);
   let tmp17Result = tmp15;
   const tmp13 = closure_10;

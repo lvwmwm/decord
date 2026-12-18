@@ -1,16 +1,16 @@
-// Module ID: 20693
-// Function ID: 20694
+// Module ID: 20739
+// Function ID: 20740
 // Name: PromotionsManager
-// Dependencies: [2198, 2187, 9723, 1082, 7705, 9787, 2181, 2]
+// Dependencies: [2198, 2187, 9739, 1082, 7715, 9803, 2181, 2]
 
-// Module 20693 (PromotionsManager)
+// Module 20739 (PromotionsManager)
 import Constants from "Constants" /* 1082 */;
 import EntitlementTypes from "EntitlementTypes" /* 2181 */;
-import PromotionsActionCreators from "PromotionsActionCreators" /* 9787 */;
+import PromotionsActionCreators from "PromotionsActionCreators" /* 9803 */;
 import LocaleStore from "LocaleStore" /* 2198 */;
 import SubscriptionStore from "SubscriptionStore" /* 2187 */;
-import PromotionsStore from "PromotionsStore" /* 9723 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7705 */;
+import PromotionsStore from "PromotionsStore" /* 9739 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7715 */;
 import size from "module_2" /* 2 */;
 
 let map;

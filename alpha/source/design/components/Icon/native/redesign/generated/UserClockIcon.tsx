@@ -1,14 +1,14 @@
-// Module ID: 16118
-// Function ID: 16119
+// Module ID: 16241
+// Function ID: 16242
 // Name: UserClockIcon
-// Dependencies: [19, 21, 575, 6041, 16119, 2]
+// Dependencies: [19, 21, 575, 6050, 16242, 2]
 // Exports: UserClockIcon
 
-// Module 16118 (UserClockIcon)
+// Module 16241 (UserClockIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6041 */;
-import AssetRegistry from "AssetRegistry" /* 16119 */;
+import BaseIconImage2 from "BaseIconImage" /* 6050 */;
+import AssetRegistry from "AssetRegistry" /* 16242 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

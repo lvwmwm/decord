@@ -1,12 +1,12 @@
-// Module ID: 20047
-// Function ID: 20048
+// Module ID: 20132
+// Function ID: 20133
 // Name: useMessageRequestsCount
-// Dependencies: [5502, 504, 2]
+// Dependencies: [5504, 504, 2]
 // Exports: useMessageRequestsCount
 
-// Module 20047 (useMessageRequestsCount)
+// Module 20132 (useMessageRequestsCount)
 import get_initialized from "get initialized" /* 504 */;
-import MessageRequestStore from "MessageRequestStore" /* 5502 */;
+import MessageRequestStore from "MessageRequestStore" /* 5504 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/message_request/hooks/useMessageRequestsCount.tsx");

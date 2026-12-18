@@ -1,8 +1,8 @@
-// Module ID: 6445
-// Function ID: 6446
+// Module ID: 6455
+// Function ID: 6456
 // Dependencies: [2]
 
-// Module 6445
+// Module 6455
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/layer/outfit/goth_serpent.png.js");

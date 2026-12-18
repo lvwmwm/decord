@@ -1,14 +1,14 @@
-// Module ID: 8012
-// Function ID: 8013
+// Module ID: 8026
+// Function ID: 8027
 // Name: GameControllerIcon
-// Dependencies: [19, 21, 575, 6041, 8013, 2]
+// Dependencies: [19, 21, 575, 6050, 8027, 2]
 // Exports: GameControllerIcon
 
-// Module 8012 (GameControllerIcon)
+// Module 8026 (GameControllerIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6041 */;
-import AssetRegistry from "AssetRegistry" /* 8013 */;
+import BaseIconImage2 from "BaseIconImage" /* 6050 */;
+import AssetRegistry from "AssetRegistry" /* 8027 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

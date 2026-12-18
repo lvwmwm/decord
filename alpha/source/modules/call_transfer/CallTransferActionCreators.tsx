@@ -1,16 +1,16 @@
-// Module ID: 18989
-// Function ID: 18990
+// Module ID: 19067
+// Function ID: 19068
 // Name: CallTransferActionCreators
-// Dependencies: [502, 2139, 5526, 572, 15774, 11808, 504, 5677, 2]
+// Dependencies: [502, 2139, 5531, 572, 15895, 11829, 504, 5682, 2]
 // Exports: carryOverOtherDeviceCallState, disconnectRemoteCall, queryRemoteDeviceInfo, sendRemoteDeviceInfo, sendRemoteWatchedStream, setRemoteVoiceState
 
-// Module 18989 (CallTransferActionCreators)
+// Module 19067 (CallTransferActionCreators)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import Constants from "Constants" /* 5526 */;
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5677 */;
-import CallTransferSession from "CallTransferSession" /* 11808 */;
-import CallTransferTypes from "CallTransferTypes" /* 15774 */;
+import Constants from "Constants" /* 5531 */;
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 5682 */;
+import CallTransferSession from "CallTransferSession" /* 11829 */;
+import CallTransferTypes from "CallTransferTypes" /* 15895 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2139 */;
 import size from "module_2" /* 2 */;

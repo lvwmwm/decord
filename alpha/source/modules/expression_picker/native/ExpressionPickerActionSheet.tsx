@@ -1,25 +1,25 @@
-// Module ID: 11190
-// Function ID: 11191
+// Module ID: 11211
+// Function ID: 11212
 // Name: ExpressionPickerActionSheet
-// Dependencies: [19, 5167, 7739, 11191, 21, 1661, 5914, 1634, 504, 11192, 5755, 1502, 1636, 7028, 1382, 11193, 7738, 11194, 2]
+// Dependencies: [19, 5179, 7749, 11212, 21, 1661, 5923, 1634, 504, 11213, 5764, 1502, 1636, 7038, 1382, 11214, 7748, 11215, 2]
 // Exports: default
 
-// Module 11190 (ExpressionPickerActionSheet)
+// Module 11211 (ExpressionPickerActionSheet)
 import get_initialized from "get initialized" /* 504 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
 import KeyboardTypes from "KeyboardTypes" /* 1634 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
 import _mod1661 from "module_1661" /* 1661 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
-import useKeyboardType from "useKeyboardType" /* 5914 */;
-import NavigatorConstants from "NavigatorConstants" /* 7028 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 7739 */;
-import StickerPickerConstants from "StickerPickerConstants" /* 11191 */;
-import react_native from "react-native" /* 11192 */;
-import ExpressionPickerDefault from "ExpressionPicker" /* 11194 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
+import useKeyboardType from "useKeyboardType" /* 5923 */;
+import NavigatorConstants from "NavigatorConstants" /* 7038 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 7749 */;
+import StickerPickerConstants from "StickerPickerConstants" /* 11212 */;
+import react_native from "react-native" /* 11213 */;
+import ExpressionPickerDefault from "ExpressionPicker" /* 11215 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -58,12 +58,12 @@ export default function ExpressionPickerActionSheet(arg0) {
     const tmp15 = closure_8;
     if (isIOSResult) {
       const obj4 = { animatedSheetIndex: sharedValue, followSystemKeyboard: true, constrainToActionSheet: true };
-      isIOSResult = closure_7(tmp6(11193), obj4);
+      isIOSResult = closure_7(tmp6(11214), obj4);
     }
     const obj5 = { children: items1 };
     items1 = [isIOSResult, ];
     const obj6 = { scrollable: true, animatedIndex: sharedValue, startHeight: height * closure_5, containerHeight: diff, onDismiss, children: closure_7(ExpressionPickerDefault, obj7) };
-    const BottomSheet = tmp2(7738).BottomSheet;
+    const BottomSheet = tmp2(7748).BottomSheet;
     obj7 = {
       bottomSheetRef: ref,
       bottomSheetIndex: sharedValue,

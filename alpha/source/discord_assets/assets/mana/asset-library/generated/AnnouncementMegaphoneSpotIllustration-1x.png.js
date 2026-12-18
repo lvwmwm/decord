@@ -1,8 +1,8 @@
-// Module ID: 21098
-// Function ID: 21099
+// Module ID: 21144
+// Function ID: 21145
 // Dependencies: [2]
 
-// Module 21098
+// Module 21144
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/AnnouncementMegaphoneSpotIllustration-1x.png.js");

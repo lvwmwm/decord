@@ -1,13 +1,13 @@
-// Module ID: 12383
-// Function ID: 12384
+// Module ID: 12413
+// Function ID: 12414
 // Name: AppLauncherContext
-// Dependencies: [19, 1661, 12384, 12385, 2]
+// Dependencies: [19, 1661, 12414, 12415, 2]
 // Exports: useAppLauncherChatInputRefDummy, useAppLauncherContext, useRequiredAppLauncherContext
 
-// Module 12383 (AppLauncherContext)
+// Module 12413 (AppLauncherContext)
 import _mod1661 from "module_1661" /* 1661 */;
-import AppLauncherTypes from "AppLauncherTypes" /* 12384 */;
-import useDefaultAppLauncherWidth from "useDefaultAppLauncherWidth" /* 12385 */;
+import AppLauncherTypes from "AppLauncherTypes" /* 12414 */;
+import useDefaultAppLauncherWidth from "useDefaultAppLauncherWidth" /* 12415 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

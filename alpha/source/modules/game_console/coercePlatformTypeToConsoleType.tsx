@@ -1,12 +1,12 @@
-// Module ID: 14634
-// Function ID: 14635
+// Module ID: 14665
+// Function ID: 14666
 // Name: coercePlatformTypeToConsoleType
-// Dependencies: [8023, 1071, 2]
+// Dependencies: [8037, 1071, 2]
 // Exports: coerceConsoleTypeToPlatformType, coercePlatformTypeToConsoleType
 
-// Module 14634 (coercePlatformTypeToConsoleType)
+// Module 14665 (coercePlatformTypeToConsoleType)
 import Constants from "Constants" /* 1071 */;
-import GameConsoleConstants from "GameConsoleConstants" /* 8023 */;
+import GameConsoleConstants from "GameConsoleConstants" /* 8037 */;
 import size from "module_2" /* 2 */;
 
 const GameConsoleTypes = GameConsoleConstants.GameConsoleTypes;

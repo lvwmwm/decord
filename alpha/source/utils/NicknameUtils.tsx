@@ -1,15 +1,15 @@
-// Module ID: 5942
-// Function ID: 5943
+// Module ID: 5951
+// Function ID: 5952
 // Name: NicknameUtils
-// Dependencies: [5167, 5228, 5257, 1114, 5370, 504, 2]
+// Dependencies: [5179, 5240, 5269, 1114, 5527, 504, 2]
 // Exports: getNickname, useName
 
-// Module 5942 (NicknameUtils)
+// Module 5951 (NicknameUtils)
 import intl2 from "intl" /* 1114 */;
-import UserUtilsDefault from "UserUtils" /* 5370 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import GuildMemberStore from "GuildMemberStore" /* 5228 */;
-import RelationshipStore from "RelationshipStore" /* 5257 */;
+import UserUtilsDefault from "UserUtils" /* 5527 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import GuildMemberStore from "GuildMemberStore" /* 5240 */;
+import RelationshipStore from "RelationshipStore" /* 5269 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,26 +1,26 @@
-// Module ID: 16832
-// Function ID: 16833
+// Module ID: 16954
+// Function ID: 16955
 // Name: UserProfileDisplayNameStylesEditButton
-// Dependencies: [32, 19, 17, 1071, 5164, 21, 5315, 575, 1508, 9809, 5151, 8808, 6632, 10562, 1402, 16833, 1259, 1114, 16747, 1189, 15025, 10559, 3448, 16836, 16771, 16838, 2]
+// Dependencies: [32, 19, 17, 1071, 5176, 21, 5327, 575, 1508, 9825, 5163, 8823, 6642, 10580, 1402, 16955, 1259, 1114, 16869, 1189, 15056, 10577, 3456, 16958, 16893, 16960, 2]
 // Exports: default
 
-// Module 16832 (UserProfileDisplayNameStylesEditButton)
+// Module 16954 (UserProfileDisplayNameStylesEditButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import _modDef3448 from "module_3448" /* 3448 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5164 */;
-import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10559 */;
-import AssetRegistryDefault from "AssetRegistry" /* 15025 */;
-import getDisplayNameStylesFontNameDefault from "getDisplayNameStylesFontName" /* 16747 */;
-import DisplayNameStylesColorSwatchDefault from "DisplayNameStylesColorSwatch" /* 16836 */;
+import _modDef3456 from "module_3456" /* 3456 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5176 */;
+import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10577 */;
+import AssetRegistryDefault from "AssetRegistry" /* 15056 */;
+import getDisplayNameStylesFontNameDefault from "getDisplayNameStylesFontName" /* 16869 */;
+import DisplayNameStylesColorSwatchDefault from "DisplayNameStylesColorSwatch" /* 16958 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;
@@ -121,7 +121,7 @@ export default function UserProfileDisplayNameStylesEditButton(user) {
       const Icon = native.Icon;
       tmp8 = <Icon source={AssetRegistryDefault} style={closure_3.noneIcon} />;
     } else {
-      ({ userId: user.id, guildId, userName: intl.string(_modDef3448["0VKwr0"]), pendingDisplayNameStyles: tmp, ignoreDisabledStylesSetting: true, variant: "heading-xl/semibold" });
+      ({ userId: user.id, guildId, userName: intl.string(_modDef3456["0VKwr0"]), pendingDisplayNameStyles: tmp, ignoreDisabledStylesSetting: true, variant: "heading-xl/semibold" });
       UsernameWithEffectsDefault;
       intl = intl3.intl;
       tmp8 = <View style={closure_3.ggContainer}>{null}</View>;

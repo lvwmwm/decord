@@ -1,16 +1,16 @@
-// Module ID: 17049
-// Function ID: 17050
+// Module ID: 17171
+// Function ID: 17172
 // Name: DiscoveryByPhoneSetting
-// Dependencies: [8571, 1071, 1114, 5143, 1409, 13870, 11972, 2]
+// Dependencies: [8586, 1071, 1114, 5155, 1409, 13893, 11993, 2]
 
-// Module 17049 (DiscoveryByPhoneSetting)
+// Module 17171 (DiscoveryByPhoneSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import FlagUtils from "FlagUtils" /* 1409 */;
-import UserSettings from "UserSettings" /* 5143 */;
-import SettingsConstants from "SettingsConstants" /* 8571 */;
-import ContactSyncActionCreatorsDefault from "ContactSyncActionCreators" /* 13870 */;
-import SettingBuilders from "SettingBuilders" /* 11972 */;
+import UserSettings from "UserSettings" /* 5155 */;
+import SettingsConstants from "SettingsConstants" /* 8586 */;
+import ContactSyncActionCreatorsDefault from "ContactSyncActionCreators" /* 13893 */;
+import SettingBuilders from "SettingBuilders" /* 11993 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

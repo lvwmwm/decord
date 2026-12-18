@@ -1,14 +1,14 @@
-// Module ID: 10803
-// Function ID: 10804
+// Module ID: 10821
+// Function ID: 10822
 // Name: ArrowSmallRightIcon
-// Dependencies: [19, 21, 575, 6041, 10804, 2]
+// Dependencies: [19, 21, 575, 6050, 10822, 2]
 // Exports: ArrowSmallRightIcon
 
-// Module 10803 (ArrowSmallRightIcon)
+// Module 10821 (ArrowSmallRightIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6041 */;
-import AssetRegistry from "AssetRegistry" /* 10804 */;
+import BaseIconImage2 from "BaseIconImage" /* 6050 */;
+import AssetRegistry from "AssetRegistry" /* 10822 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

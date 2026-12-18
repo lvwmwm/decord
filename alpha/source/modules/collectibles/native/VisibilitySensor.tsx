@@ -1,10 +1,10 @@
-// Module ID: 18226
-// Function ID: 18227
+// Module ID: 18338
+// Function ID: 18339
 // Name: VisibilitySensor
 // Dependencies: [19, 17, 21, 1502, 2]
 // Exports: default
 
-// Module 18226 (VisibilitySensor)
+// Module 18338 (VisibilitySensor)
 import react_native from "react-native" /* 17 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
 import react_mod from "react" /* 19 */;

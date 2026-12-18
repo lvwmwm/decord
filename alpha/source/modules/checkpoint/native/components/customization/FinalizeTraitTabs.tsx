@@ -1,22 +1,22 @@
-// Module ID: 13151
-// Function ID: 13152
+// Module ID: 13181
+// Function ID: 13182
 // Name: FinalizeTraitTabs
-// Dependencies: [19, 17, 5316, 6258, 21, 575, 5755, 13152, 2127, 5315, 1382, 1114, 13086, 5846, 6626, 504, 5837, 13091, 3672, 13153, 2]
+// Dependencies: [19, 17, 5328, 6268, 21, 575, 5764, 13182, 2127, 5327, 1382, 1114, 13116, 5855, 6636, 504, 5846, 13121, 3680, 13183, 2]
 // Exports: FinalizeTraitTabs
 
-// Module 13151 (FinalizeTraitTabs)
+// Module 13181 (FinalizeTraitTabs)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import asyncRequire from "asyncRequire" /* 2127 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
-import CheckpointPressable from "CheckpointPressable" /* 13086 */;
-import showNitroLockedToastDefault from "showNitroLockedToast" /* 13091 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
+import CheckpointPressable from "CheckpointPressable" /* 13116 */;
+import showNitroLockedToastDefault from "showNitroLockedToast" /* 13121 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5316 */;
-import CheckpointConstants from "CheckpointConstants" /* 6258 */;
+import AccessibilityStore from "AccessibilityStore" /* 5328 */;
+import CheckpointConstants from "CheckpointConstants" /* 6268 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 const CheckpointPressableDefault = CheckpointPressable;
@@ -82,7 +82,7 @@ function TraitTab(arg0) {
   obj5 = { selected: isActive, disabled: isBlocked || disabled };
   if (tmp6Result) {
     const obj6 = { variant: CheckpointPressable.CHECKPOINT_PRESSABLE_SIZES.sm.textVariant, style: items2, children: label };
-    const Text = tmp2(5846).Text;
+    const Text = tmp2(5855).Text;
     items2 = [tmp.tabLabel, , ];
     if (isActive) {
       isActive = tmp.tabLabelActive;
@@ -178,22 +178,22 @@ export function FinalizeTraitTabs(activeCustomizationOption) {
   let tmp = ref();
   let tmp2 = activeCustomizationOption;
   let tmp3 = dependencyMap;
-  let tmp4 = activeCustomizationOption(6626).CUSTOMIZATION_OPTION_TO_TRAIT[activeCustomizationOption];
+  let tmp4 = activeCustomizationOption(6636).CUSTOMIZATION_OPTION_TO_TRAIT[activeCustomizationOption];
   let closure_5 = tmp4;
   let nitroLockedMessage;
   if (isCurrentTraitBlocked) {
     if (!flag) {
-      const tmp2Result = tmp2(6626);
+      const tmp2Result = tmp2(6636);
       nitroLockedMessage = tmp2Result.getNitroLockedMessage(tmp4);
     }
   }
-  const sum = tmp2(6626).FINALIZE_TAB_OPTIONS.length + 1;
+  const sum = tmp2(6636).FINALIZE_TAB_OPTIONS.length + 1;
   c7 = sum;
-  const FINALIZE_MORE_OPTIONS = tmp2(6626).FINALIZE_MORE_OPTIONS;
+  const FINALIZE_MORE_OPTIONS = tmp2(6636).FINALIZE_MORE_OPTIONS;
   const hasItem = FINALIZE_MORE_OPTIONS.includes(activeCustomizationOption);
   let customizationOptionName;
   if (null != moreTabOption) {
-    const tmp2Result6 = tmp2(6626);
+    const tmp2Result6 = tmp2(6636);
     customizationOptionName = tmp2Result6.getCustomizationOptionName(moreTabOption);
   }
   closure_8 = tmp9;
@@ -238,7 +238,7 @@ export function FinalizeTraitTabs(activeCustomizationOption) {
   ref3 = isCurrentTraitBlocked.useRef(0);
   const items1 = [str, stateFromStores];
   const effect = isCurrentTraitBlocked.useEffect(scrollActiveTabIntoView, items1);
-  const tmp2Result8 = tmp2(5837);
+  const tmp2Result8 = tmp2(5846);
   let token = tmp2Result8.useToken("text-subtle");
   if (!isCurrentTraitBlocked) {
     let BLACK;
@@ -305,7 +305,7 @@ export function FinalizeTraitTabs(activeCustomizationOption) {
   if (tmp2Result10.isAndroid()) {
     str3 = "tablist";
   }
-  const FINALIZE_TAB_OPTIONS = tmp2(6626).FINALIZE_TAB_OPTIONS;
+  const FINALIZE_TAB_OPTIONS = tmp2(6636).FINALIZE_TAB_OPTIONS;
   items2 = [
     FINALIZE_TAB_OPTIONS.map((item, index) => {
       let obj2;
@@ -358,7 +358,7 @@ export function FinalizeTraitTabs(activeCustomizationOption) {
           if (tmp3) {
             const obj = { selectedOption: activeCustomizationOption, onSelectOption: dependencyMap };
             const obj2 = ActionSheetActionCreatorsDefault;
-            obj2.openLazy(asyncRequire(13152, dependencyMap.paths), "CheckpointFinalizeTraitPicker", obj);
+            obj2.openLazy(asyncRequire(13182, dependencyMap.paths), "CheckpointFinalizeTraitPicker", obj);
           } else if (null != moreTabOption) {
             dependencyMap(tmp4);
           }
@@ -368,24 +368,24 @@ export function FinalizeTraitTabs(activeCustomizationOption) {
     onLayout(nativeEvent) {
       handleTabLayout("more", nativeEvent);
     },
-    trailing: str(tmp2(13153).ChevronSmallDownIcon, { color: token, size: "xs" })
+    trailing: str(tmp2(13183).ChevronSmallDownIcon, { color: token, size: "xs" })
   };
   const tmp20 = ref2;
   if (null != customizationOptionName) {
     const intl2 = tmp2(1114).intl;
     const obj4 = { category: customizationOptionName };
-    formatToPlainStringResult = intl2.formatToPlainString(moreTabOption(3672).QX1VPx, obj4);
+    formatToPlainStringResult = intl2.formatToPlainString(moreTabOption(3680).QX1VPx, obj4);
     tmp21 = moreTabOption;
   } else {
     const intl = tmp2(1114).intl;
     tmp21 = moreTabOption;
-    formatToPlainStringResult = intl.string(moreTabOption(3672).jepsQ6);
+    formatToPlainStringResult = intl.string(moreTabOption(3680).jepsQ6);
   }
   if (nitroLockedMessage == null) {
     let stringResult;
     if (null == moreTabOption || hasItem) {
       const intl3 = tmp2(1114).intl;
-      stringResult = intl3.string(tmp21(3672)["8cGmXF"]);
+      stringResult = intl3.string(tmp21(3680)["8cGmXF"]);
     }
     nitroLockedMessage = stringResult;
   }

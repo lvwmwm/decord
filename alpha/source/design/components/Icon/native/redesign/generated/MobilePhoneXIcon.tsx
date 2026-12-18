@@ -1,14 +1,14 @@
-// Module ID: 18955
-// Function ID: 18956
+// Module ID: 19033
+// Function ID: 19034
 // Name: MobilePhoneXIcon
-// Dependencies: [19, 21, 575, 6041, 18956, 2]
+// Dependencies: [19, 21, 575, 6050, 19034, 2]
 // Exports: MobilePhoneXIcon
 
-// Module 18955 (MobilePhoneXIcon)
+// Module 19033 (MobilePhoneXIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6041 */;
-import AssetRegistry from "AssetRegistry" /* 18956 */;
+import BaseIconImage2 from "BaseIconImage" /* 6050 */;
+import AssetRegistry from "AssetRegistry" /* 19034 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

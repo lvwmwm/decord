@@ -1,15 +1,15 @@
-// Module ID: 18960
-// Function ID: 18961
+// Module ID: 19038
+// Function ID: 19039
 // Name: VoicePanelSettingsActionSheet
-// Dependencies: [19, 21, 5315, 7738, 7081, 7710, 18961, 2]
+// Dependencies: [19, 21, 5327, 7748, 7091, 7720, 19039, 2]
 
-// Module 18960 (VoicePanelSettingsActionSheet)
+// Module 19038 (VoicePanelSettingsActionSheet)
 import Fragment from "Fragment" /* 21 */;
-import BottomSheetModal from "BottomSheetModal" /* 7081 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7710 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7738 */;
+import BottomSheetModal from "BottomSheetModal" /* 7091 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7720 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7748 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5315 */;
+import createStyles from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;

@@ -1,23 +1,23 @@
-// Module ID: 8482
-// Function ID: 8483
+// Module ID: 8497
+// Function ID: 8498
 // Name: useFractionalPremiumInfo
-// Dependencies: [32, 19, 1391, 2187, 8483, 1071, 1393, 2177, 38, 5131, 8485, 2182, 504, 5855, 8486, 2181, 12, 2]
+// Dependencies: [32, 19, 1391, 2187, 8498, 1071, 1393, 2177, 38, 5143, 8500, 2182, 504, 5864, 8501, 2181, 12, 2]
 // Exports: default
 
-// Module 8482 (useFractionalPremiumInfo)
+// Module 8497 (useFractionalPremiumInfo)
 import _modDef38 from "module_38" /* 38 */;
 import Constants from "Constants" /* 1071 */;
 import _modDef2177 from "module_2177" /* 2177 */;
 import EntitlementTypes from "EntitlementTypes" /* 2181 */;
 import PremiumUtils from "PremiumUtils" /* 2182 */;
-import BillingUtils from "BillingUtils" /* 5131 */;
-import EntitlementSourceTypes from "EntitlementSourceTypes" /* 8485 */;
-import EntitlementActionCreators from "EntitlementActionCreators" /* 8486 */;
+import BillingUtils from "BillingUtils" /* 5143 */;
+import EntitlementSourceTypes from "EntitlementSourceTypes" /* 8500 */;
+import EntitlementActionCreators from "EntitlementActionCreators" /* 8501 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1391 */;
 import SubscriptionStore from "SubscriptionStore" /* 2187 */;
-import EntitlementStore from "EntitlementStore" /* 8483 */;
+import EntitlementStore from "EntitlementStore" /* 8498 */;
 import PremiumConstants from "PremiumConstants" /* 1393 */;
 import size from "module_2" /* 2 */;
 

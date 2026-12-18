@@ -1,19 +1,19 @@
-// Module ID: 15499
-// Function ID: 15500
+// Module ID: 15616
+// Function ID: 15617
 // Name: ShareScreenModal
-// Dependencies: [5, 32, 19, 5167, 15450, 21, 3, 5894, 9103, 504, 8105, 1092, 15500, 2]
+// Dependencies: [5, 32, 19, 5179, 15479, 21, 3, 5903, 9119, 504, 8119, 1092, 7504, 15617, 2]
 // Exports: default
 
-// Module 15499 (ShareScreenModal)
+// Module 15616 (ShareScreenModal)
 import LoggerDefault from "Logger" /* 3 */;
 import Fragment from "Fragment" /* 21 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5894 */;
-import ShareScreenConstants from "ShareScreenConstants" /* 15450 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5903 */;
+import ShareScreenConstants from "ShareScreenConstants" /* 15479 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5, closure_2;
@@ -85,7 +85,7 @@ export default function ShareScreenModal(text) {
                     c3 = 1;
                     c4 = 2;
                     c5 = 1;
-                    const obj5 = { value: obj2.sharedAttachments(tmp17, tmp18), done: false };
+                    const obj5 = { value: obj2.sharedAttachments(tmp19, tmp20), done: false };
                     obj2 = channelId(shareId[8]);
                     return obj5;
                   }
@@ -95,6 +95,7 @@ export default function ShareScreenModal(text) {
               c3 = 0;
               closure_1 = closure_2;
               logger.error("Error fetching attachments:", closure_1);
+              c5([]);
             } else if (arg0 === 1) {
               c5 = 3;
               throw value;
@@ -110,11 +111,11 @@ export default function ShareScreenModal(text) {
             }
             c5 = 3;
             return { value: "JSON", done: null };
-          } catch (tmp21) {
-            closure_2 = tmp21;
+          } catch (tmp23) {
+            closure_2 = tmp23;
             if (0 === c3) {
               c5 = 3;
-              throw tmp21;
+              throw tmp23;
             } else {
               c4 = 1;
             }
@@ -125,14 +126,14 @@ export default function ShareScreenModal(text) {
     };
     const tmp = !fetchAttachments();
   }, items);
-  let tmp4 = shareId;
+  let tmp4 = require;
   let obj2 = require("get initialized");
   const items1 = [stateFromStores];
   stateFromStores = obj2.useStateFromStores(items1, () => ChannelStore.getChannel(channelId));
-  const tmp6 = first(react.useState(null), 2);
-  let closure_7 = tmp6[1];
+  const tmp7 = first(react.useState(null), 2);
+  let closure_7 = tmp7[1];
   const items2 = [channelId, stateFromStores];
-  let first1 = tmp6[0];
+  let first1 = tmp7[0];
   const effect1 = react.useEffect(() => {
     function fetchChannel() {
       return obj(...arguments);
@@ -214,12 +215,12 @@ export default function ShareScreenModal(text) {
     };
     const tmp = !fetchChannel();
   }, items2);
-  let tmp9 = stateFromStores;
+  let tmp10 = stateFromStores;
   if (stateFromStores == null) {
-    tmp9 = first1;
+    tmp10 = first1;
   }
-  first1 = tmp9;
-  const items3 = [text, first, channelId, tmp9];
+  first1 = tmp10;
+  const items3 = [text, first, channelId, tmp10];
   const memo = obj.useMemo(() => {
     let items;
     const obj = { text: require, attachments: items };
@@ -253,6 +254,15 @@ export default function ShareScreenModal(text) {
     }
     return obj;
   }, items3);
+  if (null == first) {
+    if (null != shareId) {
+      let tmp12;
+      if (null != attachmentManifest) {
+        tmp12 = first1(tmp4(tmp5[12]).SceneLoadingIndicator, {});
+      }
+      return tmp12;
+    }
+  }
   let obj3 = { sharedContent: memo, onClose };
-  return first1(channelId(tmp4[12]), obj3);
+  tmp12 = first1(channelId(tmp5[13]), obj3);
 };

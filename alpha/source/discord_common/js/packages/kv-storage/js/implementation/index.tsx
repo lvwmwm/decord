@@ -1,9 +1,9 @@
-// Module ID: 5196
-// Function ID: 5197
-// Dependencies: [2, 5197]
+// Module ID: 5208
+// Function ID: 5209
+// Dependencies: [2, 5209]
 
-// Module 5196
-import react_native from "react-native" /* 5197 */;
+// Module 5208
+import react_native from "react-native" /* 5209 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/kv-storage/js/implementation/index.tsx");

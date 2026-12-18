@@ -1,19 +1,19 @@
-// Module ID: 7701
-// Function ID: 7702
+// Module ID: 7711
+// Function ID: 7712
 // Name: NotificationSettingsUtils
-// Dependencies: [7702, 5167, 6253, 6185, 1071, 5260, 6186, 1081, 1409, 5706, 1259, 2]
+// Dependencies: [7712, 5179, 6263, 6195, 1071, 5272, 6196, 1081, 1409, 5715, 1259, 2]
 // Exports: getCurrentChannelSettings, getCurrentGuildSettings, getManyCurrentChannelSettings, getManyCurrentGuildSettings, muteConfigToTimestamp, trackAccountNotificationSettingUpdated, trackChannelNotificationSettingsUpdate, trackGuildNotificationSettingsUpdate
 
-// Module 7701 (NotificationSettingsUtils)
+// Module 7711 (NotificationSettingsUtils)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import FlagUtils from "FlagUtils" /* 1409 */;
-import NotificationConstants from "NotificationConstants" /* 5260 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5706 */;
-import ReadStateConstants from "ReadStateConstants" /* 6186 */;
-import LastMentionTimestampStore from "LastMentionTimestampStore" /* 7702 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import MessageStore from "MessageStore" /* 6253 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6185 */;
+import NotificationConstants from "NotificationConstants" /* 5272 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5715 */;
+import ReadStateConstants from "ReadStateConstants" /* 6196 */;
+import LastMentionTimestampStore from "LastMentionTimestampStore" /* 7712 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import MessageStore from "MessageStore" /* 6263 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6195 */;
 import Constants from "Constants" /* 1071 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import size from "module_2" /* 2 */;

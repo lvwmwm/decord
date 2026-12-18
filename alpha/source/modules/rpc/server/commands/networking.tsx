@@ -1,12 +1,12 @@
-// Module ID: 16579
-// Function ID: 16580
+// Module ID: 16702
+// Function ID: 16703
 // Name: networking
-// Dependencies: [6004, 1071, 1288, 1259, 2]
+// Dependencies: [6013, 1071, 1288, 1259, 2]
 
-// Module 16579 (networking)
+// Module 16702 (networking)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import Constants2 from "Constants" /* 6004 */;
+import Constants2 from "Constants" /* 6013 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

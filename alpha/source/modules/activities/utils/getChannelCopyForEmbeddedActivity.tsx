@@ -1,10 +1,10 @@
-// Module ID: 10735
-// Function ID: 10736
+// Module ID: 10753
+// Function ID: 10754
 // Name: getChannelCopyForEmbeddedActivity
 // Dependencies: [1114, 2]
 // Exports: default
 
-// Module 10735 (getChannelCopyForEmbeddedActivity)
+// Module 10753 (getChannelCopyForEmbeddedActivity)
 import intl2 from "intl" /* 1114 */;
 import size from "module_2" /* 2 */;
 

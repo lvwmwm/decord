@@ -1,16 +1,16 @@
-// Module ID: 20486
-// Function ID: 20487
+// Module ID: 20570
+// Function ID: 20571
 // Name: FriendInviteUtils
-// Dependencies: [5167, 5257, 8076, 6037, 1114, 572, 12386, 2]
+// Dependencies: [5179, 5269, 8090, 6046, 1114, 572, 12416, 2]
 // Exports: acceptFriendInvite, revokeAllFriendInvites
 
-// Module 20486 (FriendInviteUtils)
+// Module 20570 (FriendInviteUtils)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl2 from "intl" /* 1114 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6037 */;
-import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 8076 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import RelationshipStore from "RelationshipStore" /* 5257 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6046 */;
+import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 8090 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import RelationshipStore from "RelationshipStore" /* 5269 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/friend_invites/native/FriendInviteUtils.tsx");
@@ -30,7 +30,7 @@ export function revokeAllFriendInvites() {
   });
 }
 export function acceptFriendInvite(invite, context) {
-  const f123155 = () => closure_1_1(closure_1_2[6])();
+  const f123600 = () => closure_1_1(closure_1_2[6])();
   let tmp = null == invite.channel && null == invite.guild && null != invite.inviter;
   if (tmp) {
     let dMFromUserId = null;
@@ -41,7 +41,7 @@ export function acceptFriendInvite(invite, context) {
       const obj3 = InstantInviteActionCreatorsDefault;
       obj3.transitionToInvite(invite, { forceTransition: true });
       const obj4 = DispatcherDefault;
-      obj4.wait(f123155);
+      obj4.wait(f123600);
     } else {
       let obj = InstantInviteActionCreatorsDefault;
       const obj2 = {
@@ -61,7 +61,7 @@ export function acceptFriendInvite(invite, context) {
               const obj = { text: formatToPlainString(st2dcs, { username }), variant: "success" };
               open("FRIEND_INVITE_ACCEPT_CONFIRMATION", obj);
               const tmpResult = DispatcherDefault;
-              tmpResult.wait(f123155);
+              tmpResult.wait(f123600);
             }
       };
       const result = obj.acceptInviteAndTransitionToInviteChannel(obj2);

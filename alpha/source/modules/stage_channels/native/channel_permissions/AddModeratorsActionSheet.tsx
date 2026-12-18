@@ -1,19 +1,19 @@
-// Module ID: 19985
-// Function ID: 19986
+// Module ID: 20070
+// Function ID: 20071
 // Name: AddModeratorsActionSheet
-// Dependencies: [5, 32, 19, 17, 5179, 8100, 21, 5315, 575, 504, 5943, 6163, 2125, 9295, 6036, 5755, 7738, 7737, 1114, 5860, 9337, 5174, 2]
+// Dependencies: [5, 32, 19, 17, 5191, 8114, 21, 5327, 575, 504, 5952, 6173, 2125, 9311, 6045, 5764, 7748, 7747, 1114, 5869, 9353, 5186, 2]
 // Exports: default
 
-// Module 19985 (AddModeratorsActionSheet)
+// Module 20070 (AddModeratorsActionSheet)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 8100 */;
+import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 8114 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5179 */;
-import createStyles from "createStyles" /* 5315 */;
+import GuildStore from "GuildStore" /* 5191 */;
+import createStyles from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5, closure_0, closure_1, closure_2, id, row;

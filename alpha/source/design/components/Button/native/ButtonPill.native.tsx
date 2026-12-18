@@ -1,27 +1,27 @@
-// Module ID: 5870
-// Function ID: 5871
+// Module ID: 5879
+// Function ID: 5880
 // Name: ButtonPill
-// Dependencies: [32, 19, 17, 21, 5865, 5315, 575, 5866, 5375, 5837, 5871, 5873, 1661, 5322, 5877, 5329, 5857, 5863, 2]
+// Dependencies: [32, 19, 17, 21, 5874, 5327, 575, 5875, 5360, 5846, 5880, 5882, 1661, 5334, 5886, 5341, 5866, 5872, 2]
 // Exports: ButtonPill
 
-// Module 5870 (ButtonPill)
+// Module 5879 (ButtonPill)
 import nativeDefault from "native" /* 575 */;
 import _mod1661 from "module_1661" /* 1661 */;
-import shared from "shared" /* 5322 */;
-import react2 from "react" /* 5329 */;
-import native from "native" /* 5375 */;
-import useToken from "useToken" /* 5837 */;
-import spring_spring from "spring/spring" /* 5857 */;
-import springPresets from "springPresets" /* 5863 */;
-import ButtonHooks from "ButtonHooks" /* 5866 */;
-import LinearGradientDefault from "LinearGradient" /* 5873 */;
-import ButtonEllipsis from "ButtonEllipsis" /* 5877 */;
+import shared from "shared" /* 5334 */;
+import react2 from "react" /* 5341 */;
+import native from "native" /* 5360 */;
+import useToken from "useToken" /* 5846 */;
+import spring_spring from "spring/spring" /* 5866 */;
+import springPresets from "springPresets" /* 5872 */;
+import ButtonHooks from "ButtonHooks" /* 5875 */;
+import LinearGradientDefault from "LinearGradient" /* 5882 */;
+import ButtonEllipsis from "ButtonEllipsis" /* 5886 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import ButtonConstants_mod from "ButtonConstants" /* 5865 */;
-import createStyles from "createStyles" /* 5315 */;
+import ButtonConstants_mod from "ButtonConstants" /* 5874 */;
+import createStyles from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 const _modDef1661 = _mod1661;
@@ -75,7 +75,7 @@ function PillWrapper(pressed) {
   let tmp7 = null;
   if (shiny) {
     const obj7 = { variant };
-    tmp7 = metroImportDefault(tmp(5871).ButtonShine, obj7);
+    tmp7 = metroImportDefault(tmp(5880).ButtonShine, obj7);
   }
   if ("experimental_premium-primary" !== variant) {
     let obj11;
@@ -85,7 +85,7 @@ function PillWrapper(pressed) {
         const obj8 = { style: items2, children: metroImportDefault(ExpressiveButtonRive, obj9) };
         items2 = [metroRequire.absoluteFill, tmp5.expressivePill];
         obj9 = { withReducedMotion: "short-loop", ref: expressiveRiveRef, fit: "layout", artboard: str, dataBinding: obj10 };
-        ExpressiveButtonRive = tmp(5375).ExpressiveButtonRive;
+        ExpressiveButtonRive = tmp(5360).ExpressiveButtonRive;
         str = "Mobile Expressive Button Dark Mode";
         const tmp12 = hasOwnProperty;
         const tmpResult = shared;

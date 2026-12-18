@@ -1,20 +1,20 @@
-// Module ID: 11941
-// Function ID: 11942
+// Module ID: 11962
+// Function ID: 11963
 // Name: GiftCodeRedeemModal
-// Dependencies: [19, 11937, 1391, 21, 6970, 5894, 11942, 11962, 11963, 504, 11944, 7454, 2]
+// Dependencies: [19, 11958, 1391, 21, 6980, 5903, 11963, 11983, 11984, 504, 11965, 7464, 2]
 // Exports: default
 
-// Module 11941 (GiftCodeRedeemModal)
+// Module 11962 (GiftCodeRedeemModal)
 import Fragment from "Fragment" /* 21 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5894 */;
-import GiftCodeRedeemStartDefault from "GiftCodeRedeemStart" /* 11942 */;
-import useGiftCodeErrorMessageDefault from "useGiftCodeErrorMessage" /* 11944 */;
-import GiftCodeRedeemSuccessDefault from "GiftCodeRedeemSuccess" /* 11962 */;
-import GiftCodeRedeemErrorDefault from "GiftCodeRedeemError" /* 11963 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5903 */;
+import GiftCodeRedeemStartDefault from "GiftCodeRedeemStart" /* 11963 */;
+import useGiftCodeErrorMessageDefault from "useGiftCodeErrorMessage" /* 11965 */;
+import GiftCodeRedeemSuccessDefault from "GiftCodeRedeemSuccess" /* 11983 */;
+import GiftCodeRedeemErrorDefault from "GiftCodeRedeemError" /* 11984 */;
 import react from "react" /* 19 */;
-import GiftCodeStore from "GiftCodeStore" /* 11937 */;
+import GiftCodeStore from "GiftCodeStore" /* 11958 */;
 import UserStore from "UserStore" /* 1391 */;
-import NavigatorHeader from "NavigatorHeader" /* 6970 */;
+import NavigatorHeader from "NavigatorHeader" /* 6980 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -60,7 +60,7 @@ export default function GiftCodeRedeemModal(code) {
         }
     };
     obj2[START] = obj3;
-    tmp2Result4 = code(6970);
+    tmp2Result4 = code(6980);
     const SUCCESS = obj.SUCCESS;
     const obj4 = {
       headerTitle,
@@ -75,7 +75,7 @@ export default function GiftCodeRedeemModal(code) {
         }
     };
     obj2[SUCCESS] = obj4;
-    tmp2Result5 = code(6970);
+    tmp2Result5 = code(6980);
     const ERROR = obj.ERROR;
     const obj5 = {
       headerTitle,
@@ -91,10 +91,10 @@ export default function GiftCodeRedeemModal(code) {
     };
     obj2[ERROR] = obj5;
     let tmp6Result = null;
-    tmp2Result6 = code(6970);
+    tmp2Result6 = code(6980);
     if (null != giftCodeDebugOverride) {
       const obj6 = { screens: obj2, initialRouteStack: items3 };
-      const Navigator = tmp2(7454).Navigator;
+      const Navigator = tmp2(7464).Navigator;
       const tmp6 = jsx;
       if (null != tmp5) {
         const obj7 = { name: obj.ERROR, params: obj8 };

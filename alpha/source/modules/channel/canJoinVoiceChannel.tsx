@@ -1,12 +1,12 @@
-// Module ID: 5933
-// Function ID: 5934
+// Module ID: 5942
+// Function ID: 5943
 // Name: canJoinVoiceChannel
-// Dependencies: [5170, 1071, 2]
+// Dependencies: [5182, 1071, 2]
 // Exports: default
 
-// Module 5933 (canJoinVoiceChannel)
+// Module 5942 (canJoinVoiceChannel)
 import Constants from "Constants" /* 1071 */;
-import ChannelRecord from "ChannelRecord" /* 5170 */;
+import ChannelRecord from "ChannelRecord" /* 5182 */;
 import size from "module_2" /* 2 */;
 
 const isPrivate = ChannelRecord.isPrivate;

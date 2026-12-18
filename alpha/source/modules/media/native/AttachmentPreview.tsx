@@ -1,35 +1,35 @@
-// Module ID: 11125
-// Function ID: 11126
+// Module ID: 11146
+// Function ID: 11147
 // Name: AttachmentPreview
-// Dependencies: [19, 17, 21, 5315, 575, 11126, 11127, 11128, 11129, 11130, 11131, 11132, 11133, 11134, 11135, 11136, 11137, 11138, 11139, 6662, 6042, 5846, 1382, 1189, 9544, 9039, 2]
+// Dependencies: [19, 17, 21, 5327, 575, 11147, 11148, 11149, 11150, 11151, 11152, 11153, 11154, 11155, 11156, 11157, 11158, 11159, 11160, 6672, 6051, 5855, 1382, 1189, 9560, 9054, 2]
 // Exports: default
 
-// Module 11125 (AttachmentPreview)
+// Module 11146 (AttachmentPreview)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import FastImageDefault from "FastImage" /* 6042 */;
-import FileUtils from "FileUtils" /* 6662 */;
-import common_Video from "common/Video" /* 9039 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11126 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 11127 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 11128 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 11129 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 11130 */;
-import AssetRegistryDefault6 from "AssetRegistry" /* 11131 */;
-import AssetRegistryDefault7 from "AssetRegistry" /* 11132 */;
-import AssetRegistryDefault8 from "AssetRegistry" /* 11133 */;
-import AssetRegistryDefault9 from "AssetRegistry" /* 11134 */;
-import AssetRegistryDefault10 from "AssetRegistry" /* 11135 */;
-import AssetRegistryDefault11 from "AssetRegistry" /* 11136 */;
-import AssetRegistryDefault12 from "AssetRegistry" /* 11137 */;
-import AssetRegistryDefault13 from "AssetRegistry" /* 11138 */;
-import AssetRegistryDefault14 from "AssetRegistry" /* 11139 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import FastImageDefault from "FastImage" /* 6051 */;
+import FileUtils from "FileUtils" /* 6672 */;
+import common_Video from "common/Video" /* 9054 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11147 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 11148 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 11149 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 11150 */;
+import AssetRegistryDefault5 from "AssetRegistry" /* 11151 */;
+import AssetRegistryDefault6 from "AssetRegistry" /* 11152 */;
+import AssetRegistryDefault7 from "AssetRegistry" /* 11153 */;
+import AssetRegistryDefault8 from "AssetRegistry" /* 11154 */;
+import AssetRegistryDefault9 from "AssetRegistry" /* 11155 */;
+import AssetRegistryDefault10 from "AssetRegistry" /* 11156 */;
+import AssetRegistryDefault11 from "AssetRegistry" /* 11157 */;
+import AssetRegistryDefault12 from "AssetRegistry" /* 11158 */;
+import AssetRegistryDefault13 from "AssetRegistry" /* 11159 */;
+import AssetRegistryDefault14 from "AssetRegistry" /* 11160 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5315 */;
+import createStyles from "createStyles" /* 5327 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -230,7 +230,7 @@ export default function AttachmentPreview(isImage) {
       const size2 = { uri, width, height: num, borderRadius, style, fileName };
       const obj7 = { style, children: items };
       items = [hasOwnProperty(closure_12, size2), ];
-      const obj8 = { style: tmp5.videoIcon, children: hasOwnProperty(tmp8(9544).CirclePlayIcon, { size: "md", color: "white", secondaryColor: "black" }) };
+      const obj8 = { style: tmp5.videoIcon, children: hasOwnProperty(tmp8(9560).CirclePlayIcon, { size: "md", color: "white", secondaryColor: "black" }) };
       items[1] = hasOwnProperty(View, obj8);
       tmp16 = metroRequire(View, obj7);
     } else {

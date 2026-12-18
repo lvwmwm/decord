@@ -1,22 +1,22 @@
-// Module ID: 14123
-// Function ID: 14124
+// Module ID: 14146
+// Function ID: 14147
 // Name: GiftingPostPurchasePromoSection
-// Dependencies: [19, 17, 21, 5315, 575, 10528, 12, 7721, 5846, 1114, 2994, 5860, 10601, 8447, 14124, 14115, 2]
+// Dependencies: [19, 17, 21, 5327, 575, 10546, 12, 7731, 5855, 1114, 3002, 5869, 10619, 8462, 14147, 14138, 2]
 // Exports: default
 
-// Module 14123 (GiftingPostPurchasePromoSection)
+// Module 14146 (GiftingPostPurchasePromoSection)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
-import _modDef2994 from "module_2994" /* 2994 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8447 */;
-import useHandleUseNow from "useHandleUseNow" /* 10528 */;
-import PremiumGiftPromotionDetails from "PremiumGiftPromotionDetails" /* 10601 */;
-import GiftingPostPurchaseSectionDefault from "GiftingPostPurchaseSection" /* 14115 */;
+import _modDef3002 from "module_3002" /* 3002 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8462 */;
+import useHandleUseNow from "useHandleUseNow" /* 10546 */;
+import PremiumGiftPromotionDetails from "PremiumGiftPromotionDetails" /* 10619 */;
+import GiftingPostPurchaseSectionDefault from "GiftingPostPurchaseSection" /* 14138 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
@@ -44,10 +44,10 @@ function UnlockedRewardAction(isPending) {
   if (isEquipped) {
     const obj3 = { style: tmp.equipped, children: items };
     const obj4 = { size: "refresh_sm", color: nativeDefault.colors.ICON_FEEDBACK_POSITIVE };
-    const CheckmarkSmallIcon = tmp2(7721).CheckmarkSmallIcon;
+    const CheckmarkSmallIcon = tmp2(7731).CheckmarkSmallIcon;
     items = [React3(CheckmarkSmallIcon, obj4), ];
-    const obj5 = { variant: "body-md/medium", color: "text-feedback-positive", children: intl2.string(_modDef2994.tWnL3X) };
-    const Text = tmp2(5846).Text;
+    const obj5 = { variant: "body-md/medium", color: "text-feedback-positive", children: intl2.string(_modDef3002.tWnL3X) };
+    const Text = tmp2(5855).Text;
     intl2 = tmp2(1114).intl;
     items[1] = React3(Text, obj5);
     tmp9Result = hasOwnProperty(View, obj3);
@@ -55,7 +55,7 @@ function UnlockedRewardAction(isPending) {
     tmp9Result = null;
     if (tmp7) {
       const obj6 = { variant: "primary", text: intl.string(intl3.t.MAS7uK), loading: isApplying, disabled: isPending, onPress: tmp6 };
-      const Button = tmp2(5860).Button;
+      const Button = tmp2(5869).Button;
       intl = tmp2(1114).intl;
       const tmp9 = React3;
       if (!isApplying) {
@@ -93,7 +93,7 @@ function GiftingPromoRewardRow(arg0) {
     tmp4Result = null;
     if (null != onUnlock) {
       const obj6 = { variant: "secondary", text: intl.string(intl3.t.zA9d1J), onPress: onUnlock };
-      const Button = tmp5(5860).Button;
+      const Button = tmp5(5869).Button;
       intl = tmp5(1114).intl;
       tmp4Result = tmp4(Button, obj6);
     }
@@ -129,11 +129,11 @@ export default function GiftingPostPurchasePromoSection(onUnlock) {
   importDefault = undefined;
   ({ claimedRewardSkuIds, currentUserId, isExpanded, onToggle } = onUnlock);
   let tmp = closure_6();
-  let obj = onUnlock(14124);
+  let obj = onUnlock(14147);
   const giftingPromotionState = obj.useGiftingPromotionState({ claimedRewardSkuIds, currentUserId });
   ({ rewards, isPromotionActive: c1 } = giftingPromotionState);
   ({ earnedCount, totalCount, timeRemaining } = giftingPromotionState);
-  const obj2 = { id: onUnlock(14115).GiftingPostPurchaseSectionKey.PROMO, isExpanded, onToggle, title: intl.formatToPlainString(_modDef2994.J8HTtz, { earnedCount, totalCount }), timeRemaining, children: closure_4(View, obj3) };
+  const obj2 = { id: onUnlock(14138).GiftingPostPurchaseSectionKey.PROMO, isExpanded, onToggle, title: intl.formatToPlainString(_modDef3002.J8HTtz, { earnedCount, totalCount }), timeRemaining, children: closure_4(View, obj3) };
   let tmp3 = GiftingPostPurchaseSectionDefault;
   intl = onUnlock(1114).intl;
   obj3 = {

@@ -1,11 +1,11 @@
-// Module ID: 20658
-// Function ID: 20659
+// Module ID: 15553
+// Function ID: 15554
 // Name: InterestGuildsResource
-// Dependencies: [5, 18745, 2]
+// Dependencies: [5, 15554, 2]
 // Exports: interestGuildsKey
 
-// Module 20658 (InterestGuildsResource)
-import InterestGamePickerConstants from "InterestGamePickerConstants" /* 18745 */;
+// Module 15553 (InterestGuildsResource)
+import InterestGamePickerConstants from "InterestGamePickerConstants" /* 15554 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -111,8 +111,8 @@ class InterestGuildsResource {
     const listeners = this.listeners;
     listeners.clear();
   }
-  publish(entryPoint) {
-    this.snapshot = entryPoint;
+  publish(dependencyMap) {
+    this.snapshot = dependencyMap;
     const listeners = this.listeners;
     const item = listeners.forEach((fn) => fn());
   }

@@ -1,19 +1,19 @@
-// Module ID: 12655
-// Function ID: 12656
+// Module ID: 12685
+// Function ID: 12686
 // Name: LegacyCommands
-// Dependencies: [32, 6203, 6253, 1071, 5143, 10072, 2076, 8542, 5259, 6148, 5706, 2]
+// Dependencies: [32, 6213, 6263, 1071, 5155, 10088, 2076, 8557, 5271, 6158, 5715, 2]
 // Exports: handleLegacyCommands
 
-// Module 12655 (LegacyCommands)
-import UserSettings from "UserSettings" /* 5143 */;
-import ReactionUtils from "ReactionUtils" /* 5259 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5706 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6148 */;
-import ReactionActionCreators from "ReactionActionCreators" /* 8542 */;
-import ChangeNicknameActionCreatorsDefault from "ChangeNicknameActionCreators" /* 10072 */;
+// Module 12685 (LegacyCommands)
+import UserSettings from "UserSettings" /* 5155 */;
+import ReactionUtils from "ReactionUtils" /* 5271 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5715 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6158 */;
+import ReactionActionCreators from "ReactionActionCreators" /* 8557 */;
+import ChangeNicknameActionCreatorsDefault from "ChangeNicknameActionCreators" /* 10088 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import EmojiStore from "EmojiStore" /* 6203 */;
-import MessageStore from "MessageStore" /* 6253 */;
+import EmojiStore from "EmojiStore" /* 6213 */;
+import MessageStore from "MessageStore" /* 6263 */;
 import Constants from "Constants" /* 1071 */;
 import module_2076_mod from "module_2076" /* 2076 */;
 import size from "module_2" /* 2 */;

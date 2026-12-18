@@ -1,17 +1,17 @@
-// Module ID: 11065
-// Function ID: 11066
+// Module ID: 11086
+// Function ID: 11087
 // Name: HighlightText
-// Dependencies: [19, 1071, 21, 5315, 5312, 575, 1189, 2]
+// Dependencies: [19, 1071, 21, 5327, 5324, 575, 1189, 2]
 // Exports: default
 
-// Module 11065 (HighlightText)
+// Module 11086 (HighlightText)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 1189 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5315 */;
-import ColorUtils_mod from "ColorUtils" /* 5312 */;
+import createStyles_mod from "createStyles" /* 5327 */;
+import ColorUtils_mod from "ColorUtils" /* 5324 */;
 import size from "module_2" /* 2 */;
 
 let ColorUtils;

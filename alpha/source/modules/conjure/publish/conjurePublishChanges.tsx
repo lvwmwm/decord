@@ -1,28 +1,28 @@
-// Module ID: 19392
-// Function ID: 19393
+// Module ID: 19477
+// Function ID: 19478
 // Name: conjurePublishChanges
-// Dependencies: [5, 19, 2173, 5167, 5222, 5179, 5247, 5257, 1391, 5495, 19377, 7912, 1071, 5496, 12569, 1114, 4454, 19378, 19379, 7902, 10941, 7899, 7938, 5943, 504, 12, 7914, 2]
+// Dependencies: [5, 19, 2173, 5179, 5234, 5191, 5259, 5269, 1391, 5481, 19458, 7925, 1071, 5482, 12599, 1114, 4462, 19459, 19460, 7915, 10959, 7912, 7952, 5952, 504, 12, 7927, 2]
 // Exports: conjurePublishChangesListed, conjurePublishIdentityKnown, readConjureRemovedAppChannels, useConjurePublishChanges
 
-// Module 19392 (conjurePublishChanges)
+// Module 19477 (conjurePublishChanges)
 import Constants from "Constants" /* 1071 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5496 */;
-import conjureAppInServer from "conjureAppInServer" /* 7938 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 10941 */;
-import conjurePendingViewPlacement from "conjurePendingViewPlacement" /* 19378 */;
-import conjureViewPlacement from "conjureViewPlacement" /* 19379 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5482 */;
+import conjureAppInServer from "conjureAppInServer" /* 7952 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 10959 */;
+import conjurePendingViewPlacement from "conjurePendingViewPlacement" /* 19459 */;
+import conjureViewPlacement from "conjureViewPlacement" /* 19460 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import GuildRoleStore from "GuildRoleStore" /* 5222 */;
-import GuildStore from "GuildStore" /* 5179 */;
-import PermissionStore from "PermissionStore" /* 5247 */;
-import RelationshipStore from "RelationshipStore" /* 5257 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import GuildRoleStore from "GuildRoleStore" /* 5234 */;
+import GuildStore from "GuildStore" /* 5191 */;
+import PermissionStore from "PermissionStore" /* 5259 */;
+import RelationshipStore from "RelationshipStore" /* 5269 */;
 import UserStore from "UserStore" /* 1391 */;
-import ConjureProjectStore_mod from "ConjureProjectStore" /* 5495 */;
-import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 19377 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7912 */;
+import ConjureProjectStore_mod from "ConjureProjectStore" /* 5481 */;
+import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 19458 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7925 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -30,8 +30,8 @@ let _require, c1, c2, c5, c6, channel, closure_11, dependencyMap, importDefault;
 
 function conjurePublishChanges(removedAppChannels) {
   let detail;
-  let intl10;
   let intl2;
+  let intl8;
   let intl9;
   let items1;
   let items3;
@@ -52,7 +52,6 @@ function conjurePublishChanges(removedAppChannels) {
   let removedBotPermissions;
   let status;
   let stringResult1;
-  let stringResult2;
   let stringResult3;
   ({ project, status } = removedAppChannels);
   ({ pendingBotPermissions, removedBotPermissions, pendingPlacement } = removedAppChannels);
@@ -100,7 +99,7 @@ function conjurePublishChanges(removedAppChannels) {
     newAppChannels = [];
   }
   let intl = status(mapped[15]).intl;
-  importDefault = intl.string(require("module_4454").xI4N6Q);
+  importDefault = intl.string(require("module_4462").xI4N6Q);
   mapped = newAppChannels.map((label) => {
     obj = { key: "added:channel:" + label, group: "added", icon: "app_channel", label, detail };
     return obj;
@@ -119,7 +118,7 @@ function conjurePublishChanges(removedAppChannels) {
   if (found.includes(status(mapped[13]).ConjureSupportedSurface.APP_CHANNEL)) {
     let _HermesInternal = HermesInternal;
     let str2 = ":surface:";
-    const obj8 = { key: "" + "added" + ":surface:" + status(mapped[13]).ConjureSupportedSurface.APP_CHANNEL, group: "added", icon: "app_channel", label: intl2.string(require("module_4454").xI4N6Q), detail: null };
+    const obj8 = { key: "" + "added" + ":surface:" + status(mapped[13]).ConjureSupportedSurface.APP_CHANNEL, group: "added", icon: "app_channel", label: intl2.string(require("module_4462").xI4N6Q), detail: null };
     intl2 = tmp14(tmp15[15]).intl;
     let items = [obj8];
     items1 = items;
@@ -177,7 +176,7 @@ function conjurePublishChanges(removedAppChannels) {
   if (tmp14Result9.usesPreviewApp(project2)) {
     let items5;
     const intl5 = tmp14(tmp15[15]).intl;
-    const stringResult = intl5.string(require("module_4454").cNoEi9);
+    const stringResult = intl5.string(require("module_4462").cNoEi9);
     if (undefined !== liveCoverImage) {
       if (undefined !== previewCoverImage) {
         if (liveCoverImage === previewCoverImage) {
@@ -233,17 +232,30 @@ function conjurePublishChanges(removedAppChannels) {
           const intl6 = tmp14(tmp15[15]).intl;
           const _HermesInternal4 = HermesInternal;
           const obj12 = { key: "modified:" + "name", group: "modified", icon: "name", label: stringResult1, detail: null };
-          stringResult1 = intl6.string(require("module_4454").knevPu);
+          stringResult1 = intl6.string(require("module_4462").knevPu);
           let arr = push(obj12);
         }
-        const tmp35 = null != previewApplication2.icon && previewApplication2.icon !== liveApplication2.icon;
-        if (tmp35) {
-          const push2 = items11.push;
-          const intl7 = tmp14(tmp15[15]).intl;
-          const _HermesInternal5 = HermesInternal;
-          const obj13 = { key: "modified:" + "icon", group: "modified", icon: "icon", label: stringResult2, detail: null };
-          stringResult2 = intl7.string(require("module_4454").H14A8i);
-          push2(obj13);
+        let icon = previewApplication2.icon;
+        if (icon == null) {
+          icon = null;
+        }
+        let icon1 = liveApplication2.icon;
+        if (icon1 == null) {
+          icon1 = null;
+        }
+        if (icon !== icon1) {
+          let obj14;
+          const intl10 = tmp14(tmp15[15]).intl;
+          const stringResult2 = intl10.string(require("module_4462").H14A8i);
+          const push3 = items11.push;
+          if (null == previewApplication2.icon) {
+            obj14 = { key: "removed:icon", group: "removed", icon: "icon", label: stringResult2, detail: null };
+            const obj13 = { key: "removed:icon", group: "removed", icon: "icon", label: stringResult2, detail: null };
+          } else {
+            obj14 = { key: "modified:" + "icon", group: "modified", icon: "icon", label: stringResult2, detail: null };
+            const _HermesInternal5 = HermesInternal;
+          }
+          push3(obj14);
         }
         let str12 = previewApplication2.description;
         const _Array = Array;
@@ -260,12 +272,12 @@ function conjurePublishChanges(removedAppChannels) {
         }
         items27 = items11;
         if (trimmed !== str15) {
-          const push3 = items11.push;
-          const intl8 = tmp14(tmp15[15]).intl;
+          const push2 = items11.push;
+          const intl7 = tmp14(tmp15[15]).intl;
           const _HermesInternal6 = HermesInternal;
-          const obj14 = { key: "modified:" + "description", group: "modified", icon: "description", label: stringResult3, detail: null };
-          stringResult3 = intl8.string(require("module_4454").ynaGa1);
-          push3(obj14);
+          const obj15 = { key: "modified:" + "description", group: "modified", icon: "description", label: stringResult3, detail: null };
+          stringResult3 = intl7.string(require("module_4462").ynaGa1);
+          push2(obj15);
           items27 = items11;
         }
       }
@@ -411,9 +423,9 @@ function conjurePublishChanges(removedAppChannels) {
               }), 0);
               if (items17.includes(status(mapped[13]).ConjureSupportedSurface.APP_CHANNEL)) {
                 const _HermesInternal7 = HermesInternal;
-                const obj15 = { key: "" + "removed" + ":surface:" + status(mapped[13]).ConjureSupportedSurface.APP_CHANNEL, group: "removed", icon: "app_channel", label: intl9.string(require("module_4454").xI4N6Q), detail: null };
-                intl9 = tmp14(tmp15[15]).intl;
-                const items19 = [obj15];
+                const obj16 = { key: "" + "removed" + ":surface:" + status(mapped[13]).ConjureSupportedSurface.APP_CHANNEL, group: "removed", icon: "app_channel", label: intl8.string(require("module_4462").xI4N6Q), detail: null };
+                intl8 = tmp14(tmp15[15]).intl;
+                const items19 = [obj16];
                 items20 = items19;
               } else {
                 items20 = [];
@@ -472,9 +484,9 @@ function conjurePublishChanges(removedAppChannels) {
             removed = "removed";
             if (found4.includes(status(mapped[13]).ConjureSupportedSurface.APP_CHANNEL)) {
               const _HermesInternal8 = HermesInternal;
-              const obj16 = { key: "" + "removed" + ":surface:" + status(mapped[13]).ConjureSupportedSurface.APP_CHANNEL, group: "removed", icon: "app_channel", label: intl10.string(require("module_4454").xI4N6Q), detail: null };
-              intl10 = tmp14(tmp15[15]).intl;
-              const items24 = [obj16];
+              const obj17 = { key: "" + "removed" + ":surface:" + status(mapped[13]).ConjureSupportedSurface.APP_CHANNEL, group: "removed", icon: "app_channel", label: intl9.string(require("module_4462").xI4N6Q), detail: null };
+              intl9 = tmp14(tmp15[15]).intl;
+              const items24 = [obj17];
               items25 = items24;
             } else {
               items25 = [];
@@ -946,7 +958,7 @@ export function useConjurePublishChanges(id) {
   const stateFromStoresObject = obj.useStateFromStoresObject(items, () => {
     obj = readConjurePublishChangesInput(id);
     if (obj == null) {
-      obj = { project: null, status: null, liveApplication: null, previewApplication: null, pendingBotPermissions: null, liveCoverImage: "t", previewCoverImage: "clearTimeout", removedBotPermissions: null };
+      obj = { project: null, status: null, liveApplication: null, previewApplication: null, pendingBotPermissions: null, liveCoverImage: "t", previewCoverImage: "apply", removedBotPermissions: false };
     }
     return obj;
   }, items1);

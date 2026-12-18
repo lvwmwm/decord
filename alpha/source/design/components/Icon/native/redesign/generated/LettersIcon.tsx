@@ -1,14 +1,14 @@
-// Module ID: 17996
-// Function ID: 17997
+// Module ID: 18114
+// Function ID: 18115
 // Name: LettersIcon
-// Dependencies: [19, 21, 575, 6041, 17997, 2]
+// Dependencies: [19, 21, 575, 6050, 18115, 2]
 // Exports: LettersIcon
 
-// Module 17996 (LettersIcon)
+// Module 18114 (LettersIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6041 */;
-import AssetRegistry from "AssetRegistry" /* 17997 */;
+import BaseIconImage2 from "BaseIconImage" /* 6050 */;
+import AssetRegistry from "AssetRegistry" /* 18115 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

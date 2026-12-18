@@ -1,8 +1,8 @@
-// Module ID: 6343
-// Function ID: 6344
+// Module ID: 6353
+// Function ID: 6354
 // Dependencies: [2]
 
-// Module 6343
+// Module 6353
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/shoes/socks.png.js");

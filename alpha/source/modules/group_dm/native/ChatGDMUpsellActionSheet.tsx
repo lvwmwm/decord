@@ -1,19 +1,19 @@
-// Module ID: 12335
-// Function ID: 12336
+// Module ID: 12365
+// Function ID: 12366
 // Name: ChatGDMUpsellActionSheet
-// Dependencies: [19, 17, 21, 5315, 575, 1636, 5346, 5151, 5755, 7738, 12336, 5860, 1114, 7081, 5846, 12339, 6051, 2]
+// Dependencies: [19, 17, 21, 5327, 575, 1636, 7858, 5163, 5764, 7748, 12366, 5869, 1114, 7091, 5855, 12369, 6060, 2]
 // Exports: default
 
-// Module 12335 (ChatGDMUpsellActionSheet)
+// Module 12365 (ChatGDMUpsellActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
-import dismissible_content from "dismissible_content" /* 5151 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5346 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
+import dismissible_content from "dismissible_content" /* 5163 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7858 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -68,14 +68,14 @@ export default function ChatGDMUpsellActionSheet(onClick) {
     onClick();
   }, items);
   let obj = { showGradient: true, scrollable: true, startExpanded: true, header: closure_5(View, obj2), footer: closure_6(View, obj3), children: closure_6(BottomSheetScrollView, obj8) };
-  obj2 = { style: tmp.titleImage, children: closure_5(onClick(12336).ChatGDMUpsellImage, { resizeMode: "contain" }) };
-  const BottomSheet = onClick(7738).BottomSheet;
+  obj2 = { style: tmp.titleImage, children: closure_5(onClick(12366).ChatGDMUpsellImage, { resizeMode: "contain" }) };
+  const BottomSheet = onClick(7748).BottomSheet;
   obj3 = { style: items1, children: items2 };
   items1 = [tmp.footer, ];
   const obj4 = { padding: 16, paddingBottom: bottom + 16 };
   items1[1] = obj4;
   const obj5 = { text: intl.string(onClick(1114).t["3PatSz"]), onPress: callback };
-  const Button = onClick(5860).Button;
+  const Button = onClick(5869).Button;
   intl = onClick(1114).intl;
   items2 = [closure_5(Button, obj5), ];
   const obj6 = { style: tmp.button, children: closure_5(Button2, obj7) };
@@ -87,35 +87,35 @@ export default function ChatGDMUpsellActionSheet(onClick) {
     },
     variant: "tertiary"
   };
-  Button2 = onClick(5860).Button;
+  Button2 = onClick(5869).Button;
   intl2 = onClick(1114).intl;
   items2[1] = closure_5(View, obj6);
   obj8 = { children: items3 };
-  BottomSheetScrollView = onClick(7081).BottomSheetScrollView;
+  BottomSheetScrollView = onClick(7091).BottomSheetScrollView;
   const obj9 = { style: tmp.title, variant: "heading-lg/semibold", accessibilityRole: "header", children: intl3.string(onClick(1114).t["bkqux/"]) };
-  const Text = onClick(5846).Text;
+  const Text = onClick(5855).Text;
   intl3 = onClick(1114).intl;
   items3 = [closure_5(Text, obj9), , ];
   const obj10 = { style: tmp.body, variant: "body-md/medium", color: "text-muted", children: intl4.string(onClick(1114).t.N6TdqN) };
-  const Text2 = onClick(5846).Text;
+  const Text2 = onClick(5855).Text;
   intl4 = onClick(1114).intl;
   items3[1] = closure_5(Text2, obj10);
   const obj12 = { style: tmp.innerContainer, children: items4 };
   items4 = [, ];
   const obj11 = { style: tmp.noticeContainer, children: items5 };
-  const obj13 = { style: tmp.item, children: closure_5(onClick(12339).TimerIcon, { size: "sm" }) };
+  const obj13 = { style: tmp.item, children: closure_5(onClick(12369).TimerIcon, { size: "sm" }) };
   items4[0] = closure_5(View, obj13);
   const obj14 = { style: tmp.text, variant: "body-sm/medium", color: "text-default", children: intl5.string(onClick(1114).t.Fq3DJb) };
-  const Text3 = onClick(5846).Text;
+  const Text3 = onClick(5855).Text;
   intl5 = onClick(1114).intl;
   items4[1] = closure_5(Text3, obj14);
   items5 = [closure_6(View, obj12), ];
   const obj15 = { style: tmp.secondInnerContainer, children: items6 };
   items6 = [, ];
-  const obj16 = { style: tmp.item, children: closure_5(onClick(6051).LinkIcon, { size: "sm" }) };
+  const obj16 = { style: tmp.item, children: closure_5(onClick(6060).LinkIcon, { size: "sm" }) };
   items6[0] = closure_5(View, obj16);
   const obj17 = { style: tmp.text, variant: "body-sm/medium", color: "text-default", children: intl6.string(onClick(1114).t.XKbf2G) };
-  const Text4 = onClick(5846).Text;
+  const Text4 = onClick(5855).Text;
   intl6 = onClick(1114).intl;
   items6[1] = closure_5(Text4, obj17);
   items5[1] = closure_6(View, obj15);

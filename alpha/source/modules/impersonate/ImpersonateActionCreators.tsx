@@ -1,23 +1,23 @@
-// Module ID: 6750
-// Function ID: 6751
+// Module ID: 6760
+// Function ID: 6761
 // Name: ImpersonateActionCreators
-// Dependencies: [5167, 5246, 5228, 5222, 5247, 5219, 6185, 5221, 1071, 5173, 1259, 5706, 5227, 572, 1100, 2]
+// Dependencies: [5179, 5258, 5240, 5234, 5259, 5231, 6195, 5233, 1071, 5185, 1259, 5715, 5239, 572, 1100, 2]
 // Exports: startImpersonating, stopImpersonating, updateImpersonatedChannels, updateImpersonatedData, updateImpersonatedRoles
 
-// Module 6750 (ImpersonateActionCreators)
+// Module 6760 (ImpersonateActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import ChannelConstants from "ChannelConstants" /* 5173 */;
-import ImpersonateTypes from "ImpersonateTypes" /* 5227 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5706 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import GuildChannelStore from "GuildChannelStore" /* 5246 */;
-import GuildMemberStore from "GuildMemberStore" /* 5228 */;
-import GuildRoleStore from "GuildRoleStore" /* 5222 */;
-import PermissionStore from "PermissionStore" /* 5247 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6185 */;
-import ImpersonateStore from "ImpersonateStore" /* 5221 */;
+import ChannelConstants from "ChannelConstants" /* 5185 */;
+import ImpersonateTypes from "ImpersonateTypes" /* 5239 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5715 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import GuildChannelStore from "GuildChannelStore" /* 5258 */;
+import GuildMemberStore from "GuildMemberStore" /* 5240 */;
+import GuildRoleStore from "GuildRoleStore" /* 5234 */;
+import PermissionStore from "PermissionStore" /* 5259 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5231 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6195 */;
+import ImpersonateStore from "ImpersonateStore" /* 5233 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

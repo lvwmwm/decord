@@ -1,37 +1,37 @@
-// Module ID: 20275
-// Function ID: 20276
+// Module ID: 20358
+// Function ID: 20359
 // Name: VoicePanelController
-// Dependencies: [32, 19, 17, 5316, 5166, 5505, 5221, 9030, 14515, 10034, 502, 5167, 2139, 5247, 5521, 5219, 5517, 8093, 11779, 11777, 1071, 5509, 5519, 11780, 21, 20276, 1661, 10043, 1714, 1088, 504, 20277, 13606, 6037, 1114, 9415, 15991, 20278, 5677, 10059, 20279, 1502, 1636, 20283, 11787, 11805, 20284, 11781, 11783, 12, 1272, 1109, 1266, 11811, 13221, 6083, 1259, 11739, 2153, 9069, 10024, 20241, 5375, 20286, 5890, 5912, 5706, 7493, 20287, 20288, 11806, 5237, 20289, 20290, 20295, 20296, 20243, 11789, 11778, 14014, 18974, 2]
+// Dependencies: [32, 19, 17, 5328, 5178, 5507, 5233, 9045, 14546, 10050, 502, 5179, 2139, 5259, 5523, 5231, 5519, 8107, 11800, 11798, 1071, 5511, 5521, 11801, 21, 20359, 1661, 10059, 1714, 1088, 504, 20360, 13629, 6046, 1114, 9431, 16115, 20361, 5682, 10075, 20362, 1502, 1636, 20366, 11808, 11826, 20367, 11802, 11804, 12, 1272, 1109, 1266, 11832, 13251, 6092, 1259, 11760, 2153, 9084, 10040, 20324, 5360, 20369, 5899, 5921, 5715, 7503, 20370, 20371, 11827, 5249, 20372, 20373, 20378, 20379, 20326, 11810, 11799, 14037, 19052, 2]
 // Exports: default
 
-// Module 20275 (VoicePanelController)
+// Module 20358 (VoicePanelController)
 import react_native from "react-native" /* 17 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5237 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5509 */;
-import CallConstants from "CallConstants" /* 5519 */;
-import EmbeddedActivitiesActionCreators from "EmbeddedActivitiesActionCreators" /* 10059 */;
-import MorphablePanelConstants from "MorphablePanelConstants" /* 11780 */;
-import VoicePanelPIPStateContext from "VoicePanelPIPStateContext" /* 11789 */;
+import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5249 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5511 */;
+import CallConstants from "CallConstants" /* 5521 */;
+import EmbeddedActivitiesActionCreators from "EmbeddedActivitiesActionCreators" /* 10075 */;
+import MorphablePanelConstants from "MorphablePanelConstants" /* 11801 */;
+import VoicePanelPIPStateContext from "VoicePanelPIPStateContext" /* 11810 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5316 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5166 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5505 */;
-import ImpersonateStore from "ImpersonateStore" /* 5221 */;
-import AppFreezeStore from "AppFreezeStore" /* 9030 */;
-import SafeAreaDisabledStore from "SafeAreaDisabledStore" /* 14515 */;
-import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 10034 */;
+import AccessibilityStore from "AccessibilityStore" /* 5328 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5178 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5507 */;
+import ImpersonateStore from "ImpersonateStore" /* 5233 */;
+import AppFreezeStore from "AppFreezeStore" /* 9045 */;
+import SafeAreaDisabledStore from "SafeAreaDisabledStore" /* 14546 */;
+import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 10050 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
 import MediaEngineStore from "MediaEngineStore" /* 2139 */;
-import PermissionStore from "PermissionStore" /* 5247 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5521 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
-import VoiceStateStore from "VoiceStateStore" /* 5517 */;
-import VoicePanelStore from "VoicePanelStore" /* 8093 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11779 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11777 */;
+import PermissionStore from "PermissionStore" /* 5259 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5523 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5231 */;
+import VoiceStateStore from "VoiceStateStore" /* 5519 */;
+import VoicePanelStore from "VoicePanelStore" /* 8107 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11800 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11798 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import size_mod from "module_2" /* 2 */;
@@ -449,8 +449,7 @@ export default function VoicePanelController(channelId) {
   derivedValue = tmpResult59.useDerivedValue(VoicePanelControllerTsx6);
   first5 = tmp5(obj2.useState(() => {
     const obj = new guildId(first[47])(channelId);
-    obj.updateItems(items);
-    const obj2 = { windowWidth: size.width, windowHeight: size.height, safeAreaLeft: rect.left, safeAreaRight: rect.right, safeAreaTop: rect.top, safeAreaBottom: rect.bottom, controlBarSize: stateFromStores ? closure_24 : first4 };
+    const obj2 = { items, windowWidth: size.width, windowHeight: size.height, safeAreaLeft: rect.left, safeAreaRight: rect.right, safeAreaTop: rect.top, safeAreaBottom: rect.bottom, controlBarSize: stateFromStores ? closure_24 : first4 };
     obj.updateProps(obj2);
     return obj;
   }), 1)[0];
@@ -1160,14 +1159,15 @@ export default function VoicePanelController(channelId) {
         };
       }
     }, items48);
+    let tmp155;
+    const updateProps = first5.updateProps;
     const tmp139 = sharedValue13;
     if (!tmp141) {
-      first5.updateItems(items);
+      tmp155 = items;
     }
-    const obj10 = { windowWidth: null, windowHeight: null, safeAreaLeft: null, safeAreaRight: null, safeAreaTop: null, safeAreaBottom: null, controlBarSize: tmp99 };
+    const obj10 = { items: tmp155, windowWidth: null, windowHeight: null, safeAreaLeft: null, safeAreaRight: null, safeAreaTop: null, safeAreaBottom: null, controlBarSize: tmp99 };
     ({ width: obj36.windowWidth, height: obj36.windowHeight } = first7);
     ({ left: obj36.safeAreaLeft, right: obj36.safeAreaRight, top: obj36.safeAreaTop, bottom: obj36.safeAreaBottom } = first8);
-    const updateProps = first5.updateProps;
     if (stateFromStores) {
       tmp99 = tmp98;
     }

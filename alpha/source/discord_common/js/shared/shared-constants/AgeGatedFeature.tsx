@@ -1,9 +1,9 @@
-// Module ID: 5985
-// Function ID: 5986
+// Module ID: 5994
+// Function ID: 5995
 // Name: AgeGatedFeature
 // Dependencies: [2]
 
-// Module 5985 (AgeGatedFeature)
+// Module 5994 (AgeGatedFeature)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/AgeGatedFeature.tsx");

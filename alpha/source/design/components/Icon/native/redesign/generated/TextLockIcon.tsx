@@ -1,14 +1,14 @@
-// Module ID: 6888
-// Function ID: 6889
+// Module ID: 6898
+// Function ID: 6899
 // Name: TextLockIcon
-// Dependencies: [19, 21, 575, 6041, 6866, 2]
+// Dependencies: [19, 21, 575, 6050, 6876, 2]
 // Exports: TextLockIcon
 
-// Module 6888 (TextLockIcon)
+// Module 6898 (TextLockIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6041 */;
-import AssetRegistry from "AssetRegistry" /* 6866 */;
+import BaseIconImage2 from "BaseIconImage" /* 6050 */;
+import AssetRegistry from "AssetRegistry" /* 6876 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

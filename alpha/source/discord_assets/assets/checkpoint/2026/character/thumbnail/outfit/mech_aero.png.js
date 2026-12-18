@@ -1,8 +1,8 @@
-// Module ID: 6484
-// Function ID: 6485
+// Module ID: 6494
+// Function ID: 6495
 // Dependencies: [2]
 
-// Module 6484
+// Module 6494
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/outfit/mech_aero.png.js");

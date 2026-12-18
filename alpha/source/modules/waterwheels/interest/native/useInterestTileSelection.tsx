@@ -1,15 +1,15 @@
-// Module ID: 18788
-// Function ID: 18789
+// Module ID: 15578
+// Function ID: 15579
 // Name: useInterestTileSelection
-// Dependencies: [19, 18745, 1661, 5857, 5872, 2]
+// Dependencies: [19, 15554, 1661, 5866, 5881, 2]
 // Exports: default, interestTileFrame
 
-// Module 18788 (useInterestTileSelection)
+// Module 15578 (useInterestTileSelection)
 import _mod1661 from "module_1661" /* 1661 */;
-import spring_spring from "spring/spring" /* 5857 */;
-import timing_timing from "timing/timing" /* 5872 */;
+import spring_spring from "spring/spring" /* 5866 */;
+import timing_timing from "timing/timing" /* 5881 */;
 import react from "react" /* 19 */;
-import InterestGamePickerConstants from "InterestGamePickerConstants" /* 18745 */;
+import InterestGamePickerConstants from "InterestGamePickerConstants" /* 15554 */;
 import size from "module_2" /* 2 */;
 
 let set;

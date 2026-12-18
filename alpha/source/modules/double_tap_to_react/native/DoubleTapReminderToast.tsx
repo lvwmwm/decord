@@ -1,17 +1,17 @@
-// Module ID: 11643
-// Function ID: 11644
+// Module ID: 11664
+// Function ID: 11665
 // Name: DoubleTapReminderToast
-// Dependencies: [5164, 5346, 5151, 5143, 8565, 6037, 1114, 11644, 2]
+// Dependencies: [5176, 7858, 5163, 5155, 8580, 6046, 1114, 11665, 2]
 // Exports: maybeShowDoubleTapReminderToast
 
-// Module 11643 (DoubleTapReminderToast)
+// Module 11664 (DoubleTapReminderToast)
 import intl2 from "intl" /* 1114 */;
-import dismissible_content from "dismissible_content" /* 5151 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5164 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5346 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6037 */;
-import DoubleTapToReactUtils from "DoubleTapToReactUtils" /* 8565 */;
-import DoubleTapEmojiUpdatedToast from "DoubleTapEmojiUpdatedToast" /* 11644 */;
+import dismissible_content from "dismissible_content" /* 5163 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5176 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6046 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7858 */;
+import DoubleTapToReactUtils from "DoubleTapToReactUtils" /* 8580 */;
+import DoubleTapEmojiUpdatedToast from "DoubleTapEmojiUpdatedToast" /* 11665 */;
 import size from "module_2" /* 2 */;
 
 const ContentDismissActionType = DismissibleContentConstants.ContentDismissActionType;
@@ -23,7 +23,7 @@ export function maybeShowDoubleTapReminderToast(name) {
   let tmpResult5;
   const obj = DismissibleContentUnsafeUtils;
   if (!obj.UNSAFE_isDismissibleContentDismissed(dismissible_content.DismissibleContent.DOUBLE_TAP_TO_REACT_REMINDER)) {
-    const DoubleTapReactionEmoji = tmp(5143).DoubleTapReactionEmoji;
+    const DoubleTapReactionEmoji = tmp(5155).DoubleTapReactionEmoji;
     const setting = DoubleTapReactionEmoji.getSetting();
     let flag = setting.disableDoubleTap;
     if (flag == null) {
@@ -51,7 +51,7 @@ export function maybeShowDoubleTapReminderToast(name) {
       open("DOUBLE_TAP_TO_REACT_REMINDER", obj2);
       const obj4 = { dismissAction: ContentDismissActionType.AUTO_DISMISS, forceTrack: true };
       const tmpResult6 = DismissibleContentUnsafeUtils;
-      const result1 = tmpResult6.UNSAFE_markDismissibleContentAsDismissed(tmp(5151).DismissibleContent.DOUBLE_TAP_TO_REACT_REMINDER, obj4);
+      const result1 = tmpResult6.UNSAFE_markDismissibleContentAsDismissed(tmp(5163).DismissibleContent.DOUBLE_TAP_TO_REACT_REMINDER, obj4);
     }
   }
 }

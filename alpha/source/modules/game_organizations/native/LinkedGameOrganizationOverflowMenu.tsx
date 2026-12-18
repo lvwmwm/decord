@@ -1,13 +1,13 @@
-// Module ID: 21014
-// Function ID: 21015
+// Module ID: 21060
+// Function ID: 21061
 // Name: LinkedGameOrganizationOverflowMenu
-// Dependencies: [5, 19, 21, 15575, 10141, 1114, 2698, 5772, 15574, 21002, 8186, 8002, 2]
+// Dependencies: [5, 19, 21, 15696, 10159, 1114, 2706, 5781, 15695, 21048, 8201, 8016, 2]
 // Exports: default
 
-// Module 21014 (LinkedGameOrganizationOverflowMenu)
+// Module 21060 (LinkedGameOrganizationOverflowMenu)
 import Fragment from "Fragment" /* 21 */;
-import _modDef2698 from "module_2698" /* 2698 */;
-import useLinkedGameOrganizationDisplayNounDefault from "useLinkedGameOrganizationDisplayNoun" /* 15575 */;
+import _modDef2706 from "module_2706" /* 2706 */;
+import useLinkedGameOrganizationDisplayNounDefault from "useLinkedGameOrganizationDisplayNoun" /* 15696 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -31,7 +31,7 @@ export default function LinkedGameOrganizationOverflowMenu(gameOrganization) {
   _require = tmp;
   ({ id: c1, applicationId: c2 } = gameOrganization);
   let obj2 = {
-    label: intl.formatToPlainString(_modDef2698["2PrGj3"], { displayNoun: tmp }),
+    label: intl.formatToPlainString(_modDef2706["2PrGj3"], { displayNoun: tmp }),
     variant: "destructive",
     action: function handleUnlink() {
       let closure_0;

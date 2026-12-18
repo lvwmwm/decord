@@ -1,27 +1,27 @@
-// Module ID: 9901
-// Function ID: 9902
+// Module ID: 9917
+// Function ID: 9918
 // Name: GuildBasicChannels
-// Dependencies: [32, 5, 5901, 5170, 502, 5167, 5228, 5222, 5179, 5247, 5168, 3, 5194, 9902, 11, 5235, 5252, 1083, 5256, 2]
+// Dependencies: [32, 5, 5910, 5182, 502, 5179, 5240, 5234, 5191, 5259, 5180, 3, 5206, 9918, 11, 5247, 5264, 1083, 5268, 2]
 
-// Module 9901 (GuildBasicChannels)
+// Module 9917 (GuildBasicChannels)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import ChannelStore2 from "ChannelStore" /* 5167 */;
-import ChannelRecord from "ChannelRecord" /* 5170 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 5194 */;
-import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5235 */;
-import PermissionUtils from "PermissionUtils" /* 5252 */;
-import BasicPermissionUtilsDefault from "BasicPermissionUtils" /* 5256 */;
+import ChannelStore2 from "ChannelStore" /* 5179 */;
+import ChannelRecord from "ChannelRecord" /* 5182 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5206 */;
+import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5247 */;
+import PermissionUtils from "PermissionUtils" /* 5264 */;
+import BasicPermissionUtilsDefault from "BasicPermissionUtils" /* 5268 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5901 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5910 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 5228 */;
-import GuildRoleStore from "GuildRoleStore" /* 5222 */;
-import GuildStore from "GuildStore" /* 5179 */;
-import PermissionStore from "PermissionStore" /* 5247 */;
-import BasicChannelCacheStore from "BasicChannelCacheStore" /* 5168 */;
+import GuildMemberStore from "GuildMemberStore" /* 5240 */;
+import GuildRoleStore from "GuildRoleStore" /* 5234 */;
+import GuildStore from "GuildStore" /* 5191 */;
+import PermissionStore from "PermissionStore" /* 5259 */;
+import BasicChannelCacheStore from "BasicChannelCacheStore" /* 5180 */;
 import size from "module_2" /* 2 */;
 
 const ChannelStore = ChannelStore2;
@@ -113,7 +113,7 @@ function haveSelfMemberPermissionInputsChanged(roles, member) {
         if (num2 == null) {
           num2 = 0;
         }
-        tmp7 = tmp13 != (num2 & tmp11(5252).PERMISSION_MEMBER_FLAGS_MASK);
+        tmp7 = tmp13 != (num2 & tmp11(5264).PERMISSION_MEMBER_FLAGS_MASK);
       }
       tmp2 = tmp7;
     }

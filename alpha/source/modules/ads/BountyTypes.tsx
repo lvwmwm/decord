@@ -1,12 +1,12 @@
-// Module ID: 9938
-// Function ID: 9939
+// Module ID: 9954
+// Function ID: 9955
 // Name: BountyTypes
-// Dependencies: [32, 9939, 9940, 2]
+// Dependencies: [32, 9955, 9956, 2]
 // Exports: bountyCtaFromServer, bountyFromServer
 
-// Module 9938 (BountyTypes)
-import BountyAspectRatio from "BountyAspectRatio" /* 9939 */;
-import AssetUtils from "AssetUtils" /* 9940 */;
+// Module 9954 (BountyTypes)
+import BountyAspectRatio from "BountyAspectRatio" /* 9955 */;
+import AssetUtils from "AssetUtils" /* 9956 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
@@ -30,7 +30,7 @@ function videoRenditionsFromServer(video_preview_renditions) {
         hasItem = "" !== tmp12;
       }
       if (hasItem) {
-        let tmp13Result = tmp13(9940);
+        let tmp13Result = tmp13(9956);
         obj[tmp11] = tmp13Result.resolveAdCreativeCdnUrl(tmp12);
       }
       continue;

@@ -1,12 +1,12 @@
-// Module ID: 14776
-// Function ID: 14777
+// Module ID: 14807
+// Function ID: 14808
 // Name: useConjureProjectShareTarget
-// Dependencies: [5179, 504, 1114, 4454, 2]
+// Dependencies: [5191, 504, 1114, 4462, 2]
 // Exports: isConjureProjectWithoutServer, useConjureProjectShareTargetDetails
 
-// Module 14776 (useConjureProjectShareTarget)
-import _modDef4454 from "module_4454" /* 4454 */;
-import GuildStore from "GuildStore" /* 5179 */;
+// Module 14807 (useConjureProjectShareTarget)
+import _modDef4462 from "module_4462" /* 4462 */;
+import GuildStore from "GuildStore" /* 5191 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/projects/useConjureProjectShareTarget.tsx");
@@ -36,7 +36,7 @@ export function useConjureProjectShareTargetDetails(project) {
   if (null != project) {
     let tmp6;
     if ("user" === project.install_scope) {
-      const obj2 = { kind: "user", label: intl.string(_modDef4454.KxFFKT) };
+      const obj2 = { kind: "user", label: intl.string(_modDef4462.KxFFKT) };
       intl = tmp2(1114).intl;
       tmp6 = obj2;
     } else {

@@ -1,9 +1,9 @@
-// Module ID: 5622
-// Function ID: 5623
+// Module ID: 5627
+// Function ID: 5628
 // Name: BrowserConstants
 // Dependencies: [1358, 2]
 
-// Module 5622 (BrowserConstants)
+// Module 5627 (BrowserConstants)
 import _modDef1358 from "module_1358" /* 1358 */;
 import size from "module_2" /* 2 */;
 

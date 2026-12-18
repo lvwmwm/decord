@@ -1,13 +1,13 @@
-// Module ID: 14635
-// Function ID: 14636
+// Module ID: 14666
+// Function ID: 14667
 // Name: beginConsoleTransfer
-// Dependencies: [5, 1071, 14636, 14638, 5755, 14645, 2127, 1267, 14648, 2]
+// Dependencies: [5, 1071, 14667, 14669, 5764, 14676, 2127, 1267, 14679, 2]
 // Exports: beginConsoleTransfer
 
-// Module 14635 (beginConsoleTransfer)
+// Module 14666 (beginConsoleTransfer)
 import Constants from "Constants" /* 1071 */;
-import GameConsoleActionCreators from "GameConsoleActionCreators" /* 14636 */;
-import transferToXboxDefault from "transferToXbox" /* 14648 */;
+import GameConsoleActionCreators from "GameConsoleActionCreators" /* 14667 */;
+import transferToXboxDefault from "transferToXbox" /* 14679 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

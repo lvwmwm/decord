@@ -1,46 +1,46 @@
-// Module ID: 12159
-// Function ID: 12160
+// Module ID: 12189
+// Function ID: 12190
 // Name: handleMessagesTapLink
-// Dependencies: [5, 10060, 2173, 8507, 11794, 1410, 5167, 5945, 6253, 1391, 1071, 1507, 5173, 5998, 1113, 12160, 6070, 5956, 12161, 9502, 9497, 8068, 12035, 5898, 5755, 9472, 2127, 6159, 12167, 12197, 10777, 12198, 6148, 7779, 12199, 1634, 12200, 6631, 1100, 8586, 12203, 12226, 6036, 2]
+// Dependencies: [5, 10076, 2173, 8522, 11815, 1410, 5179, 5954, 6263, 1391, 1071, 1507, 5185, 6007, 1113, 12190, 6079, 5965, 12191, 9518, 9513, 8082, 12065, 5907, 5764, 9488, 2127, 6169, 12197, 12227, 10795, 12228, 6158, 7789, 12229, 1634, 12230, 6641, 1100, 8601, 12233, 12256, 6045, 2]
 // Exports: handleMessagesTapLink
 
-// Module 12159 (handleMessagesTapLink)
+// Module 12189 (handleMessagesTapLink)
 import router_utils from "router_utils" /* 1100 */;
 import ThreadConstants from "ThreadConstants" /* 1113 */;
 import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1507 */;
 import KeyboardTypes from "KeyboardTypes" /* 1634 */;
 import asyncRequire from "asyncRequire" /* 2127 */;
-import ChannelConstants from "ChannelConstants" /* 5173 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5898 */;
-import PushNotificationConstants from "PushNotificationConstants" /* 5998 */;
-import parseURLDefault from "parseURL" /* 6070 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6148 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6159 */;
-import useMessageAuthor from "useMessageAuthor" /* 6631 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7779 */;
-import MaskedLinkUtils from "MaskedLinkUtils" /* 8068 */;
-import GuildRoleSubscriptionSystemMessageUtils from "GuildRoleSubscriptionSystemMessageUtils" /* 8586 */;
-import GameProfileActionCreators from "GameProfileActionCreators" /* 9497 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9502 */;
-import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10060 */;
-import showChatGDMCustomizeActionSheetDefault from "showChatGDMCustomizeActionSheet" /* 10777 */;
-import isAlertOrActionSheetOpen from "isAlertOrActionSheetOpen" /* 12035 */;
-import MarkupReactLinkUtils from "MarkupReactLinkUtils" /* 12160 */;
-import StreamActionCreators from "StreamActionCreators" /* 12167 */;
-import openPinnedMessagesDefault from "openPinnedMessages" /* 12197 */;
-import GuildAutomodMessageActionCreators from "GuildAutomodMessageActionCreators" /* 12198 */;
-import ApplicationInteractionInfoUtils from "ApplicationInteractionInfoUtils" /* 12199 */;
-import showExecutedApplicationCommandPopoutDefault from "showExecutedApplicationCommandPopout" /* 12200 */;
-import GuildHighlightsNotificationsActionCreators from "GuildHighlightsNotificationsActionCreators" /* 12203 */;
+import ChannelConstants from "ChannelConstants" /* 5185 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5907 */;
+import PushNotificationConstants from "PushNotificationConstants" /* 6007 */;
+import parseURLDefault from "parseURL" /* 6079 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6158 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6169 */;
+import useMessageAuthor from "useMessageAuthor" /* 6641 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7789 */;
+import MaskedLinkUtils from "MaskedLinkUtils" /* 8082 */;
+import GuildRoleSubscriptionSystemMessageUtils from "GuildRoleSubscriptionSystemMessageUtils" /* 8601 */;
+import GameProfileActionCreators from "GameProfileActionCreators" /* 9513 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9518 */;
+import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10076 */;
+import showChatGDMCustomizeActionSheetDefault from "showChatGDMCustomizeActionSheet" /* 10795 */;
+import isAlertOrActionSheetOpen from "isAlertOrActionSheetOpen" /* 12065 */;
+import MarkupReactLinkUtils from "MarkupReactLinkUtils" /* 12190 */;
+import StreamActionCreators from "StreamActionCreators" /* 12197 */;
+import openPinnedMessagesDefault from "openPinnedMessages" /* 12227 */;
+import GuildAutomodMessageActionCreators from "GuildAutomodMessageActionCreators" /* 12228 */;
+import ApplicationInteractionInfoUtils from "ApplicationInteractionInfoUtils" /* 12229 */;
+import showExecutedApplicationCommandPopoutDefault from "showExecutedApplicationCommandPopout" /* 12230 */;
+import GuildHighlightsNotificationsActionCreators from "GuildHighlightsNotificationsActionCreators" /* 12233 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;
-import GuildAutomodMessageStore from "GuildAutomodMessageStore" /* 8507 */;
-import SummaryStore from "SummaryStore" /* 11794 */;
+import GuildAutomodMessageStore from "GuildAutomodMessageStore" /* 8522 */;
+import SummaryStore from "SummaryStore" /* 11815 */;
 import UserRecord from "UserRecord" /* 1410 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import InviteStore from "InviteStore" /* 5945 */;
-import MessageStore from "MessageStore" /* 6253 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import InviteStore from "InviteStore" /* 5954 */;
+import MessageStore from "MessageStore" /* 6263 */;
 import UserStore from "UserStore" /* 1391 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -71,11 +71,11 @@ function handleMessagesTapURLLink(data, channelId) {
             const invite = InviteStore.getInvite(payload.inviteCode);
             let num = null == invite;
             if (!num) {
-              const tmp2Result = tmp2(5956);
+              const tmp2Result = tmp2(5965);
               num = !tmp2Result.isGuildScheduledEventInviteEmbed(invite);
             }
             if (!num) {
-              tmp4(12161)(invite);
+              tmp4(12191)(invite);
               num = 0;
             }
             flag2 = !num;
@@ -116,7 +116,7 @@ function handleMessagesTapURLLink(data, channelId) {
       MaskedLinkUtils;
       const tmp19 = require;
       if (isLinkTrustedResult) {
-        const tmp19Result = tmp19(12160);
+        const tmp19Result = tmp19(12190);
         isLinkTrustedResult = tmp19Result.isLinkTrusted(data.node);
       }
       handleClick(obj4);
@@ -237,7 +237,7 @@ export function handleMessagesTapLink(tapLinkData) {
                 const _HermesInternal = HermesInternal;
                 ActionSheetActionCreatorsDefault;
                 const obj6 = { guildId: guild_id };
-                const tmp96 = asyncRequire(9472, dependencyMap.paths);
+                const tmp96 = asyncRequire(9488, dependencyMap.paths);
                 openLazy(tmp96, "GuildProfileActionSheet:" + guild_id, obj6);
               }
             }
@@ -451,7 +451,7 @@ export function handleMessagesTapLink(tapLinkData) {
               } else {
                 const obj41 = { location: map1.MESSAGE_EMBED, messageId: data.message.id, notificationType: TOP_MESSAGE_PUSH };
                 TOP_MESSAGE_PUSH = data.notificationType;
-                const tmp105 = asyncRequire(12226, dependencyMap.paths);
+                const tmp105 = asyncRequire(12256, dependencyMap.paths);
                 const openLazy2 = ActionSheetActionCreatorsDefault.openLazy;
                 ActionSheetActionCreatorsDefault;
                 if (TOP_MESSAGE_PUSH == null) {

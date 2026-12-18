@@ -1,12 +1,12 @@
-// Module ID: 19315
-// Function ID: 19316
+// Module ID: 19396
+// Function ID: 19397
 // Name: conjureLiveReloadStatus
-// Dependencies: [4454, 1114, 2]
+// Dependencies: [4462, 1114, 2]
 // Exports: liveReloadDescription, liveReloadDirection, liveReloadSettledDirection
 
-// Module 19315 (conjureLiveReloadStatus)
+// Module 19396 (conjureLiveReloadStatus)
 import intl4 from "intl" /* 1114 */;
-import _modDef4454 from "module_4454" /* 4454 */;
+import _modDef4462 from "module_4462" /* 4462 */;
 import size from "module_2" /* 2 */;
 
 function liveReloadProgress(phase, step) {
@@ -52,9 +52,9 @@ function liveReloadProgress(phase, step) {
     string = intl.string;
     const tmp7 = require;
     if ("enable" === tmp4) {
-      NeoP8L = _modDef4454.NeoP8L;
+      NeoP8L = _modDef4462.NeoP8L;
     } else {
-      NeoP8L = _modDef4454["3+DCLs"];
+      NeoP8L = _modDef4462["3+DCLs"];
     }
     stringResult = null;
     if (null != str6) {
@@ -70,7 +70,7 @@ function liveReloadProgress(phase, step) {
   }
 }
 let closure_3 = { enable: ["sandbox", "files", "packages", "prepare", "build", "server", "reload"], disable: ["snapshot", "stopping", "reload"] };
-let obj = { sandbox: _modDef4454.wYBwzU, files: _modDef4454["5hvVF1"], packages: _modDef4454.DKR23W, prepare: _modDef4454.qc4VkW, build: _modDef4454.ZcJIE6, server: _modDef4454.mAXkyS, stopping: _modDef4454.dI8HGD, snapshot: _modDef4454.E3ZRQo, reload: _modDef4454.ZWcCXh };
+let obj = { sandbox: _modDef4462.wYBwzU, files: _modDef4462["5hvVF1"], packages: _modDef4462.DKR23W, prepare: _modDef4462.qc4VkW, build: _modDef4462.ZcJIE6, server: _modDef4462.mAXkyS, stopping: _modDef4462.dI8HGD, snapshot: _modDef4462.E3ZRQo, reload: _modDef4462.ZWcCXh };
 const result = size.fileFinishedImporting("modules/conjure/live_reload/conjureLiveReloadStatus.tsx");
 
 export function liveReloadDirection(arg0) {
@@ -105,12 +105,12 @@ export function liveReloadSettledDirection(arg0, arg1) {
 export { liveReloadProgress };
 export function liveReloadDescription(stateFromStores) {
   const intl = intl4.intl;
-  const stringResult = intl.string(_modDef4454.xjblZt);
+  const stringResult = intl.string(_modDef4462.xjblZt);
   if ("error" === stateFromStores.phase) {
     const intl3 = tmp(1114).intl;
     const formatToPlainString = intl3.formatToPlainString;
     const enabled = stateFromStores.enabled;
-    const tmp3Result = _modDef4454;
+    const tmp3Result = _modDef4462;
     let str6 = stateFromStores.error;
     const tmp9 = enabled ? tmp3Result["9YJAIN"] : tmp3Result.JUqlqE;
     if (str6 == null) {
@@ -137,7 +137,7 @@ export function liveReloadDescription(stateFromStores) {
         if (stateFromStores.enabled) {
           const intl2 = tmp(1114).intl;
           const _HermesInternal = HermesInternal;
-          combined = "" + intl2.string(tmp3(4454).gCey7s) + " \u00B7 " + stringResult;
+          combined = "" + intl2.string(tmp3(4462).gCey7s) + " \u00B7 " + stringResult;
         }
       }
     }

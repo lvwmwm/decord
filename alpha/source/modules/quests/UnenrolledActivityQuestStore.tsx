@@ -1,9 +1,9 @@
-// Module ID: 20260
-// Function ID: 20261
+// Module ID: 20343
+// Function ID: 20344
 // Name: UnenrolledActivityQuestStore
 // Dependencies: [11, 504, 572, 2]
 
-// Module 20260 (UnenrolledActivityQuestStore)
+// Module 20343 (UnenrolledActivityQuestStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -52,7 +52,7 @@ UnenrolledActivityQuestStore.displayName = "UnenrolledActivityQuestStore";
 UnenrolledActivityQuestStore.persistKey = "UnenrolledActivityQuestStore";
 let obj = {
   UNENROLLED_ACTIVITY_QUEST_DISMISS: function handleDismissUnenrolledActivityQuest(questId) {
-    const f122542 = (item) => item.toString();
+    const f122984 = (item) => item.toString();
     if (_Set1.size >= 20) {
       const _Array = Array;
       const arr = Array.from(_Set1);
@@ -62,8 +62,8 @@ let obj = {
       const _Set = Set;
       const self = this;
       const self2 = this;
-      _Set1 = new Set(substr.map(f122542));
-      set = new Set(substr.map(f122542));
+      _Set1 = new Set(substr.map(f122984));
+      set = new Set(substr.map(f122984));
     }
     _Set1.add(questId.questId);
     return true;

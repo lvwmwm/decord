@@ -1,9 +1,9 @@
-// Module ID: 15610
-// Function ID: 15611
+// Module ID: 15731
+// Function ID: 15732
 // Name: Easing/Easing
 // Dependencies: [1661, 2]
 
-// Module 15610 (Easing/Easing)
+// Module 15731 (Easing/Easing)
 import _mod1661 from "module_1661" /* 1661 */;
 import size from "module_2" /* 2 */;
 

@@ -1,9 +1,9 @@
-// Module ID: 17244
-// Function ID: 17245
+// Module ID: 17362
+// Function ID: 17363
 // Name: AdsVideoTypes
 // Dependencies: [2]
 
-// Module 17244 (AdsVideoTypes)
+// Module 17362 (AdsVideoTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/quests/native/AdsVideoTypes.tsx");

@@ -1,14 +1,14 @@
-// Module ID: 12778
-// Function ID: 12779
+// Module ID: 12808
+// Function ID: 12809
 // Name: AutomatedUnderageAppealModalActionCreators
-// Dependencies: [5, 8126, 5982, 21, 12776, 572, 8150, 5983, 8120, 5894, 8162, 2127, 2]
+// Dependencies: [5, 8141, 5991, 21, 12806, 572, 8165, 5992, 8135, 5903, 8177, 2127, 2]
 
-// Module 12778 (AutomatedUnderageAppealModalActionCreators)
+// Module 12808 (AutomatedUnderageAppealModalActionCreators)
 import Fragment from "Fragment" /* 21 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import AgeVerificationConstants from "AgeVerificationConstants" /* 5982 */;
-import SafetyHubConstants from "SafetyHubConstants" /* 8126 */;
-import SafetyHubActionCreators from "SafetyHubActionCreators" /* 12776 */;
+import AgeVerificationConstants from "AgeVerificationConstants" /* 5991 */;
+import SafetyHubConstants from "SafetyHubConstants" /* 8141 */;
+import SafetyHubActionCreators from "SafetyHubActionCreators" /* 12806 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

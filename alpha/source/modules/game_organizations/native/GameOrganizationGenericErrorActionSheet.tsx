@@ -1,17 +1,17 @@
-// Module ID: 21003
-// Function ID: 21004
+// Module ID: 21049
+// Function ID: 21050
 // Name: GameOrganizationGenericErrorActionSheet
-// Dependencies: [20978, 21, 10898, 7737, 1114, 2698, 21004, 5860, 5755, 2]
+// Dependencies: [21024, 21, 10916, 7747, 1114, 2706, 21050, 5869, 5764, 2]
 // Exports: default
 
-// Module 21003 (GameOrganizationGenericErrorActionSheet)
+// Module 21049 (GameOrganizationGenericErrorActionSheet)
 import Fragment from "Fragment" /* 21 */;
 import intl4 from "intl" /* 1114 */;
-import _modDef2698 from "module_2698" /* 2698 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
-import PromoSheet2 from "PromoSheet" /* 10898 */;
-import GameOrganizationsConstants from "GameOrganizationsConstants" /* 20978 */;
-import getGameOrganizationServerErrorMessageDefault from "getGameOrganizationServerErrorMessage" /* 21004 */;
+import _modDef2706 from "module_2706" /* 2706 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
+import PromoSheet2 from "PromoSheet" /* 10916 */;
+import GameOrganizationsConstants from "GameOrganizationsConstants" /* 21024 */;
+import getGameOrganizationServerErrorMessageDefault from "getGameOrganizationServerErrorMessage" /* 21050 */;
 import size from "module_2" /* 2 */;
 
 let closure_3 = GameOrganizationsConstants.GAME_ORGANIZATION_GENERIC_ERROR_ACTION_SHEET_KEY;
@@ -36,7 +36,7 @@ export default function GameOrganizationGenericErrorActionSheet(error) {
       return obj.hideActionSheet(closure_1_3);
     }
   });
-  const Button = tmp2(5860).Button;
+  const Button = tmp2(5869).Button;
   intl3 = tmp2(1114).intl;
-  return <PromoSheet header={null} title={intl.string(_modDef2698["qt/+EX"])} description={stringResult} actions={null} />;
+  return <PromoSheet header={null} title={intl.string(_modDef2706["qt/+EX"])} description={stringResult} actions={null} />;
 };

@@ -1,20 +1,20 @@
-// Module ID: 20886
-// Function ID: 20887
+// Module ID: 20932
+// Function ID: 20933
 // Name: GuildSettingsServerTagBadgeGrid
-// Dependencies: [19, 17, 8529, 21, 575, 5315, 20887, 13660, 5845, 5846, 1114, 20888, 20889, 15525, 7805, 2]
+// Dependencies: [19, 17, 8544, 21, 575, 5327, 20933, 13683, 5854, 5855, 1114, 20934, 20935, 15646, 7815, 2]
 // Exports: default
 
-// Module 20886 (GuildSettingsServerTagBadgeGrid)
+// Module 20932 (GuildSettingsServerTagBadgeGrid)
 import nativeDefault from "native" /* 575 */;
-import GuildTagConstants from "GuildTagConstants" /* 8529 */;
-import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13660 */;
-import useGuildTagBadgeCollectionDefault from "useGuildTagBadgeCollection" /* 20887 */;
-import GuildSettingsServerTagPickerCellDefault from "GuildSettingsServerTagPickerCell" /* 20888 */;
-import getGuildTagBadgeLabelDefault from "getGuildTagBadgeLabel" /* 20889 */;
+import GuildTagConstants from "GuildTagConstants" /* 8544 */;
+import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13683 */;
+import useGuildTagBadgeCollectionDefault from "useGuildTagBadgeCollection" /* 20933 */;
+import GuildSettingsServerTagPickerCellDefault from "GuildSettingsServerTagPickerCell" /* 20934 */;
+import getGuildTagBadgeLabelDefault from "getGuildTagBadgeLabel" /* 20935 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;
@@ -56,9 +56,9 @@ export default function GuildSettingsServerTagBadgeGrid(guildId) {
     openGuildPowerupsModalDefault(obj);
   }, items);
   let obj = { spacing: nativeDefault.space.PX_8, children: items1 };
-  const Stack = guildId(5845).Stack;
+  const Stack = guildId(5854).Stack;
   const obj2 = { variant: "body-md/medium", color: "text-subtle", accessibilityRole: "header", children: intl.string(guildId(1114).t.wRnfnY) };
-  const Text = guildId(5846).Text;
+  const Text = guildId(5855).Text;
   intl = guildId(1114).intl;
   items1 = [closure_7(Text, obj2), , ];
   const obj3 = {
@@ -95,11 +95,11 @@ export default function GuildSettingsServerTagBadgeGrid(guildId) {
     substr = lockedBadges.slice(0, 10);
     items2 = [closure_7(tmp9, obj5), , ];
     const obj6 = { variant: "body-md/medium", color: "text-subtle", style: tmp.upsellText, children: intl3.string(guildId(1114).t.U5p3GZ) };
-    const Text2 = tmp7(5846).Text;
+    const Text2 = tmp7(5855).Text;
     intl3 = tmp7(1114).intl;
     items2[1] = closure_7(Text2, obj6);
     const obj7 = { size: "md", color: nativeDefault.colors.ICON_SUBTLE };
-    const ChevronSmallRightIcon = tmp7(7805).ChevronSmallRightIcon;
+    const ChevronSmallRightIcon = tmp7(7815).ChevronSmallRightIcon;
     items2[2] = closure_7(ChevronSmallRightIcon, obj7);
     tmp6Result = tmp6(closure_4, obj4);
   }

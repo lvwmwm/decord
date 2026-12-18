@@ -1,17 +1,17 @@
-// Module ID: 6145
-// Function ID: 6146
+// Module ID: 6154
+// Function ID: 6155
 // Name: ReferralTrialActionCreators
-// Dependencies: [5, 6146, 1410, 5219, 1071, 1288, 559, 1088, 572, 1245, 6148, 2]
+// Dependencies: [5, 6155, 1410, 5231, 1071, 1288, 559, 1088, 572, 1245, 6158, 2]
 // Exports: createReferralTrial, createReferralTrials, fetchReferralEligibleUsers, fetchReferralsRemaining, maybeFetchRecipientEligibility, resolveReferralTrialOffer
 
-// Module 6145 (ReferralTrialActionCreators)
+// Module 6154 (ReferralTrialActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6146 */;
+import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6155 */;
 import UserRecord from "UserRecord" /* 1410 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5231 */;
 import Constants from "Constants" /* 1071 */;
 import Backoff from "Backoff" /* 559 */;
 import size from "module_2" /* 2 */;

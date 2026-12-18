@@ -1,10 +1,10 @@
-// Module ID: 13579
-// Function ID: 13580
+// Module ID: 13602
+// Function ID: 13603
 // Name: isStaffFromRawUser
 // Dependencies: [1071, 2]
 // Exports: default
 
-// Module 13579 (isStaffFromRawUser)
+// Module 13602 (isStaffFromRawUser)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

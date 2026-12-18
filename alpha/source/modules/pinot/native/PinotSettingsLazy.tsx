@@ -1,10 +1,10 @@
-// Module ID: 18280
-// Function ID: 18281
+// Module ID: 18394
+// Function ID: 18395
 // Name: PinotSettingsLazy
-// Dependencies: [2, 18281]
+// Dependencies: [2, 18395]
 
-// Module 18280 (PinotSettingsLazy)
-import PinotMemberSetting from "PinotMemberSetting" /* 18281 */;
+// Module 18394 (PinotSettingsLazy)
+import PinotMemberSetting from "PinotMemberSetting" /* 18395 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/pinot/native/PinotSettingsLazy.tsx");

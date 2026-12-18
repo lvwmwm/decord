@@ -1,0 +1,231 @@
+// Module ID: 15546
+// Function ID: 15547
+// Name: SteamContactSyncUtils
+// Dependencies: [1071, 2177, 2]
+// Exports: countSteamContactSyncAddableFriends, findSteamMatch, getDiscordMatchIdentity, getSteamContactSyncFocusRef, getSteamMatchIdentity, shouldAnnounceSteamContactSyncStatus
+
+// Module 15546 (SteamContactSyncUtils)
+import Constants from "Constants" /* 1071 */;
+import _modDef2177 from "module_2177" /* 2177 */;
+import size from "module_2" /* 2 */;
+
+const RelationshipTypes = Constants.RelationshipTypes;
+const result = size.fileFinishedImporting("modules/nuf/native/SteamContactSyncUtils.tsx");
+
+export function countSteamContactSyncAddableFriends(first4, first3, fn) {
+  let num = 0;
+  const iter = first4[Symbol.iterator]();
+  const nextResult = iter.next();
+  while (iter !== undefined) {
+    let tmp2 = nextResult;
+    let hasItem = first3.has(nextResult);
+    if (!hasItem) {
+      hasItem = fn(tmp2) !== RelationshipTypes.NONE;
+    }
+    if (!hasItem) {
+      num = num + 1;
+    }
+    continue;
+  }
+  return num;
+}
+export function findSteamMatch(steam_matches, id) {
+  let tmp3;
+  let tmp5;
+  let tmp7;
+  let tmp9;
+  let closure_0 = id;
+  if (Array.isArray(steam_matches)) {
+    const found = steam_matches.find((suggested_user_id) => {
+      let tmp = null != suggested_user_id && typeof suggested_user_id === "object";
+      if (tmp) {
+        const _Array = Array;
+        tmp = !Array.isArray(suggested_user_id);
+      }
+      if (tmp) {
+        tmp = suggested_user_id.suggested_user_id === id;
+      }
+      return tmp;
+    });
+    if (null != found) {
+      const obj = { suggested_user_id: id, steam_name: tmp3, friend_since: tmp5, steam_avatar_url: tmp7, steam_display_name: tmp9 };
+      tmp3 = null;
+      if (typeof found.steam_name === "string") {
+        const str5 = found.steam_name.trim();
+        let tmp4 = null;
+        const str7 = str5.replace(/[\u061C\u200B-\u200F\u202A-\u202E\u2060-\u206F\uFEFF]/g, "");
+        if (str7.trim().length > 0) {
+          tmp4 = str5;
+        }
+        tmp3 = tmp4;
+      }
+      tmp5 = null;
+      if (typeof found.friend_since === "string") {
+        const str8 = found.friend_since.trim();
+        let tmp6 = null;
+        const str10 = str8.replace(/[\u061C\u200B-\u200F\u202A-\u202E\u2060-\u206F\uFEFF]/g, "");
+        if (str10.trim().length > 0) {
+          tmp6 = str8;
+        }
+        tmp5 = tmp6;
+      }
+      tmp7 = null;
+      if (typeof found.steam_avatar_url === "string") {
+        const str11 = found.steam_avatar_url.trim();
+        let tmp8 = null;
+        const str13 = str11.replace(/[\u061C\u200B-\u200F\u202A-\u202E\u2060-\u206F\uFEFF]/g, "");
+        if (str13.trim().length > 0) {
+          tmp8 = str11;
+        }
+        tmp7 = tmp8;
+      }
+      tmp9 = null;
+      if (typeof found.steam_display_name === "string") {
+        const str14 = found.steam_display_name.trim();
+        let tmp10 = null;
+        const str16 = str14.replace(/[\u061C\u200B-\u200F\u202A-\u202E\u2060-\u206F\uFEFF]/g, "");
+        if (str16.trim().length > 0) {
+          tmp10 = str14;
+        }
+        tmp9 = tmp10;
+      }
+      return obj;
+    }
+  }
+}
+export function getDiscordMatchIdentity(suggested_user) {
+  let username = null;
+  if (typeof suggested_user.username === "string") {
+    const str3 = suggested_user.username.trim();
+    let tmp2 = null;
+    const str5 = str3.replace(/[\u061C\u200B-\u200F\u202A-\u202E\u2060-\u206F\uFEFF]/g, "");
+    if (str5.trim().length > 0) {
+      tmp2 = str3;
+    }
+    username = tmp2;
+  }
+  let name = null;
+  if (typeof suggested_user.global_name === "string") {
+    const str6 = suggested_user.global_name.trim();
+    let tmp4 = null;
+    const str8 = str6.replace(/[\u061C\u200B-\u200F\u202A-\u202E\u2060-\u206F\uFEFF]/g, "");
+    if (str8.trim().length > 0) {
+      tmp4 = str6;
+    }
+    name = tmp4;
+  }
+  if (name == null) {
+    name = username;
+  }
+  return { name, username };
+}
+export function getSteamMatchIdentity(match, arg1) {
+  let tmp = arg1;
+  if (arg1 === undefined) {
+    tmp = null;
+  }
+  let steam_avatar_url;
+  if (match != null) {
+    steam_avatar_url = match.steam_avatar_url;
+  }
+  let tmp3 = null;
+  if (typeof steam_avatar_url === "string") {
+    const str3 = steam_avatar_url.trim();
+    let tmp4 = null;
+    const str5 = str3.replace(/[\u061C\u200B-\u200F\u202A-\u202E\u2060-\u206F\uFEFF]/g, "");
+    if (str5.trim().length > 0) {
+      tmp4 = str3;
+    }
+    tmp3 = tmp4;
+  }
+  let tmp5 = null;
+  if (tmp3 !== tmp) {
+    tmp5 = tmp3;
+  }
+  let steam_display_name;
+  if (match != null) {
+    steam_display_name = match.steam_display_name;
+  }
+  let tmp7 = null;
+  if (typeof steam_display_name === "string") {
+    const str6 = steam_display_name.trim();
+    let tmp8 = null;
+    const str8 = str6.replace(/[\u061C\u200B-\u200F\u202A-\u202E\u2060-\u206F\uFEFF]/g, "");
+    if (str8.trim().length > 0) {
+      tmp8 = str6;
+    }
+    tmp7 = tmp8;
+  }
+  let steam_name;
+  if (match != null) {
+    steam_name = match.steam_name;
+  }
+  let tmp10 = null;
+  if (typeof steam_name === "string") {
+    const str9 = steam_name.trim();
+    let tmp11 = null;
+    const str11 = str9.replace(/[\u061C\u200B-\u200F\u202A-\u202E\u2060-\u206F\uFEFF]/g, "");
+    if (str11.trim().length > 0) {
+      tmp11 = str9;
+    }
+    tmp10 = tmp11;
+  }
+  let friend_since;
+  if (match != null) {
+    friend_since = match.friend_since;
+  }
+  let tmp13 = null;
+  if (typeof friend_since === "string") {
+    const str12 = friend_since.trim();
+    let tmp14 = null;
+    const str14 = str12.replace(/[\u061C\u200B-\u200F\u202A-\u202E\u2060-\u206F\uFEFF]/g, "");
+    if (str14.trim().length > 0) {
+      tmp14 = str12;
+    }
+    tmp13 = tmp14;
+  }
+  let parseZoneResult = null;
+  if (null == tmp7) {
+    parseZoneResult = null;
+    if (null != tmp13) {
+      const obj = _modDef2177;
+      parseZoneResult = obj.parseZone(tmp13, _modDef2177.ISO_8601, true);
+    }
+  }
+  let isValidResult;
+  if (parseZoneResult != null) {
+    isValidResult = parseZoneResult.isValid();
+  }
+  let formatResult = null;
+  if (isValidResult) {
+    const utcResult = parseZoneResult.utc();
+    const localeResult = utcResult.locale("en");
+    formatResult = localeResult.format("MMM YYYY");
+  }
+  return { avatarURL: tmp5, displayName: tmp7, username: tmp10, friendSince: formatResult, hasIdentity: null != tmp5 || null != tmp7 || null != tmp10 || null != formatResult };
+}
+export function getSteamContactSyncFocusRef(status, ref1, ref2) {
+  let tmp;
+  if ("not_connected" === status) {
+    tmp = ref2;
+  } else {
+    tmp = ref1;
+  }
+  return tmp;
+}
+export function shouldAnnounceSteamContactSyncStatus(status, hasItem, size) {
+  let tmp = "intro" !== status;
+  if (tmp) {
+    let tmp2 = hasItem;
+    if (tmp2) {
+      let tmp3 = "sending" === status;
+      if (!tmp3) {
+        tmp3 = "ok" === status && size > 0;
+        const tmp4 = "ok" === status && size > 0;
+      }
+      tmp2 = tmp3;
+    }
+    tmp = !tmp2;
+  }
+  return tmp;
+}

@@ -1,40 +1,42 @@
-// Module ID: 8108
-// Function ID: 8109
+// Module ID: 8122
+// Function ID: 8123
 // Name: RelationshipActionCreators
-// Dependencies: [32, 5, 5257, 1391, 1071, 8109, 8098, 6751, 5753, 6722, 1114, 8110, 8111, 8112, 8113, 5689, 5698, 1288, 5370, 5322, 8104, 572, 8103, 2]
+// Dependencies: [32, 5, 7571, 5269, 1391, 1071, 8123, 8112, 6761, 5762, 6732, 1114, 8124, 8125, 8126, 8127, 5694, 5707, 1288, 8128, 5527, 5334, 8118, 572, 8117, 2]
 
-// Module 8108 (RelationshipActionCreators)
+// Module 8122 (RelationshipActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl14 from "intl" /* 1114 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import shared from "shared" /* 5322 */;
-import UserUtilsDefault from "UserUtils" /* 5370 */;
-import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 5689 */;
-import SurveyActionTypes from "SurveyActionTypes" /* 5698 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5753 */;
-import openQuarantineModeInfoModalDefault from "openQuarantineModeInfoModal" /* 6722 */;
-import ContextMenuActionCreators from "ContextMenuActionCreators" /* 6751 */;
-import Constants2 from "Constants" /* 8098 */;
-import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8103 */;
-import SafetyToastsUtils from "SafetyToastsUtils" /* 8104 */;
-import RelationshipConstants from "RelationshipConstants" /* 8109 */;
-import ClaimAccountModalActionCreatorsAll from "ClaimAccountModalActionCreators" /* 8110 */;
-import UserLimitedAccessUtils from "UserLimitedAccessUtils" /* 8111 */;
-import FriendsUtils from "FriendsUtils" /* 8112 */;
-import getRequestFailureMessageDefault from "getRequestFailureMessage" /* 8113 */;
+import shared from "shared" /* 5334 */;
+import UserUtilsDefault from "UserUtils" /* 5527 */;
+import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 5694 */;
+import SurveyActionTypes from "SurveyActionTypes" /* 5707 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5762 */;
+import openQuarantineModeInfoModalDefault from "openQuarantineModeInfoModal" /* 6732 */;
+import ContextMenuActionCreators from "ContextMenuActionCreators" /* 6761 */;
+import Constants2 from "Constants" /* 8112 */;
+import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8117 */;
+import SafetyToastsUtils from "SafetyToastsUtils" /* 8118 */;
+import RelationshipConstants from "RelationshipConstants" /* 8123 */;
+import ClaimAccountModalActionCreatorsAll from "ClaimAccountModalActionCreators" /* 8124 */;
+import UserLimitedAccessUtils from "UserLimitedAccessUtils" /* 8125 */;
+import FriendsUtils from "FriendsUtils" /* 8126 */;
+import getRequestFailureMessageDefault from "getRequestFailureMessage" /* 8127 */;
+import getSteamFriendRequestNoteDefault from "getSteamFriendRequestNote" /* 8128 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import RelationshipStore from "RelationshipStore" /* 5257 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7571 */;
+import RelationshipStore from "RelationshipStore" /* 5269 */;
 import UserStore from "UserStore" /* 1391 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, c5, dependencyMap, importAll, note, obj;
+let _require, c5, dependencyMap, importAll, importDefault, note, obj;
 
 let c10;
 let c9;
-let metroImportAll;
+let unpackModuleId;
 function handleRelationshipAddError(error, SHOW_ALWAYS, userTag, type) {
   let body;
   let intl5;
@@ -51,7 +53,7 @@ function handleRelationshipAddError(error, SHOW_ALWAYS, userTag, type) {
       const intl13 = intl14.intl;
       const string2 = intl13.string;
       const t2 = intl14.t;
-      if (type === constants2.BLOCKED) {
+      if (type === unpackModuleId.BLOCKED) {
         obj2.title = string2(t2.Whhv4w);
         const intl11 = tmp35(1114).intl;
         obj2.body = intl11.string(intl14.t.GX91jv);
@@ -68,7 +70,7 @@ function handleRelationshipAddError(error, SHOW_ALWAYS, userTag, type) {
         tmp25 = tmp35;
         tmp26 = obj2;
       }
-      const tmp25Result = tmp25(6751);
+      const tmp25Result = tmp25(6761);
       tmp25Result.closeContextMenu();
       const obj9 = AlertActionCreatorsDefault;
       obj9.show(tmp26);
@@ -128,7 +130,7 @@ function handleRelationshipAddError(error, SHOW_ALWAYS, userTag, type) {
             let tmp9 = getRequestFailureMessageDefault(error);
             const tmp8 = importDefault;
             if (tmp9 == null) {
-              if (type === constants2.BLOCKED) {
+              if (type === unpackModuleId.BLOCKED) {
                 humanizeAbortCodeResult = stringResult;
               }
               tmp9 = humanizeAbortCodeResult;
@@ -136,7 +138,7 @@ function handleRelationshipAddError(error, SHOW_ALWAYS, userTag, type) {
             const intl4 = tmp30(1114).intl;
             const string = intl4.string;
             const t = tmp30(1114).t;
-            if (type === constants2.BLOCKED) {
+            if (type === unpackModuleId.BLOCKED) {
               stringResult1 = string(t.R0RpRX);
             } else {
               stringResult1 = string(t["6moJ8s"]);
@@ -145,7 +147,7 @@ function handleRelationshipAddError(error, SHOW_ALWAYS, userTag, type) {
             intl5 = tmp30(1114).intl;
             const tmp30Result2 = ContextMenuActionCreators;
             tmp30Result2.closeContextMenu();
-            const tmp8Result = tmp8(5753);
+            const tmp8Result = tmp8(5762);
             tmp8Result.show(obj);
           }
         }
@@ -155,7 +157,7 @@ function handleRelationshipAddError(error, SHOW_ALWAYS, userTag, type) {
   throw error;
 }
 function fireFriendRequestSurveyAction(arg0) {
-  if (arg0 === constants2.PENDING_INCOMING) {
+  if (arg0 === unpackModuleId.PENDING_INCOMING) {
     obj2 = QualtricsActionCreatorsDefault;
     obj2.fireSurveyAction(SurveyActionTypes.SurveyActionTypes.FRIEND_REQUEST_ACCEPTED);
   } else if (arg0 === tmp.NONE) {
@@ -163,7 +165,7 @@ function fireFriendRequestSurveyAction(arg0) {
     obj.fireSurveyAction(SurveyActionTypes.SurveyActionTypes.FRIEND_REQUEST_SENT);
   }
 }
-({ Endpoints: metroImportAll, AbortCodes: c9, RelationshipTypes: c10 } = Constants);
+({ Endpoints: c9, AbortCodes: c10, RelationshipTypes: unpackModuleId } = Constants);
 const ClearFriendRequestFilters = RelationshipConstants.ClearFriendRequestFilters;
 const SafetyToastType = Constants2.SafetyToastType;
 const items = [, ];
@@ -248,13 +250,13 @@ let obj2 = {
               NONE = constants.NONE;
             }
             note = 1;
-            const HTTP = postResult(note[17]).HTTP;
-            const request = { url: closure_1_8.USER_RELATIONSHIPS(), body: obj6, context: importDefault, oldFormErrors: true, rejectWithError: obj5.rejectWithMigratedError() };
+            const HTTP = postResult(note[18]).HTTP;
+            const request = { url: closure_1_9.USER_RELATIONSHIPS(), body: obj6, context: importDefault, oldFormErrors: true, rejectWithError: obj5.rejectWithMigratedError() };
             const post = HTTP.post;
             obj6 = { username: tmp37, discriminator: parseInt(tmp38), note: dependencyMap };
             const _parseInt = parseInt;
             const merged = Object.assign(importAll);
-            obj5 = postResult(note[17]);
+            obj5 = postResult(note[18]);
             postResult = post(request);
             errorUxConfig = 2;
             c5 = 1;
@@ -273,36 +275,51 @@ let obj2 = {
       }
     })();
   },
-  addRelationship(captchaPayload, arg1) {
-    let body;
+  addRelationship(captchaPayload, arg1, SHOW_ONLY_IF_ACTION_NEEDED) {
+    let closure_1;
     let closure_3;
-    let closure_4;
     let confirmStrangerRequest;
     let context;
     let fromFriendSuggestion;
     let obj3;
+    let steamAccountId;
+    let tmp7Result;
     let type;
     let userId;
-    ({ userId, type } = captchaPayload);
+    ({ userId, context, type } = captchaPayload);
     captchaPayload = captchaPayload.captchaPayload;
-    let closure_1 = arg1;
-    let SHOW_ALWAYS = arg2;
-    ({ context, fromFriendSuggestion, confirmStrangerRequest } = captchaPayload);
-    if (arg2 === undefined) {
-      SHOW_ALWAYS = body.SHOW_ALWAYS;
+    importDefault = arg1;
+    let SHOW_ALWAYS = SHOW_ONLY_IF_ACTION_NEEDED;
+    ({ fromFriendSuggestion, confirmStrangerRequest, steamAccountId } = captchaPayload);
+    if (SHOW_ONLY_IF_ACTION_NEEDED === undefined) {
+      SHOW_ALWAYS = obj.SHOW_ALWAYS;
     }
     dependencyMap = UserStore.getUser(userId);
     const relationshipType = RelationshipStore.getRelationshipType(userId);
+    let _location;
+    let tmp4 = getSteamFriendRequestNoteDefault;
+    if (context != null) {
+      _location = context.location;
+    }
+    obj = { location: _location, steamAccountId, relationshipType, type, accounts: ConnectedAccountsStore.getAccounts() };
+    const tmp4Result = tmp4(obj);
     const HTTP = type(1288).HTTP;
-    const request = { url: closure_8.USER_RELATIONSHIP(userId), body, context, oldFormErrors: true, rejectWithError: obj3.rejectWithMigratedError() };
+    const request = { url: closure_9.USER_RELATIONSHIP(userId), body: obj2, context, oldFormErrors: true, rejectWithError: tmp7Result.rejectWithMigratedError() };
     const put = HTTP.put;
-    body = { type, from_friend_suggestion: fromFriendSuggestion, confirm_stranger_request: confirmStrangerRequest };
-    const merged = Object.assign(captchaPayload);
-    obj3 = type(1288);
+    obj2 = { type, from_friend_suggestion: fromFriendSuggestion, confirm_stranger_request: confirmStrangerRequest };
+    const tmp7 = type;
+    if (null == tmp4Result) {
+      obj3 = {};
+    } else {
+      obj3 = { note: tmp4Result };
+    }
+    const merged = Object.assign(obj3);
+    const merged1 = Object.assign(captchaPayload);
+    tmp7Result = tmp7(1288);
     const putResult = put(request);
     const nextPromise = putResult.then(() => {
-      if (type === constants.BLOCKED) {
-        if (closure_4 !== constants.BLOCKED) {
+      if (type === unpackModuleId.BLOCKED) {
+        if (relationshipType !== unpackModuleId.BLOCKED) {
           obj2 = QualtricsActionCreatorsDefault;
           obj2.fireSurveyAction(SurveyActionTypes.SurveyActionTypes.USER_BLOCKED);
         }
@@ -310,12 +327,12 @@ let obj2 = {
           tmp14();
         }
       }
-      const tmp4 = null != type && type !== constants.FRIEND;
+      const tmp4 = null != type && type !== unpackModuleId.FRIEND;
       if (!tmp4) {
-        if (closure_4 === constants.PENDING_INCOMING) {
+        if (relationshipType === unpackModuleId.PENDING_INCOMING) {
           obj = QualtricsActionCreatorsDefault;
           obj.fireSurveyAction(SurveyActionTypes.SurveyActionTypes.FRIEND_REQUEST_ACCEPTED);
-        } else if (tmp5 === constants.NONE) {
+        } else if (tmp5 === unpackModuleId.NONE) {
           const obj3 = QualtricsActionCreatorsDefault;
           obj3.fireSurveyAction(SurveyActionTypes.SurveyActionTypes.FRIEND_REQUEST_SENT);
         }
@@ -390,7 +407,7 @@ let obj2 = {
     let closure_1 = arg3;
     const HTTP = require("HTTPUtils").HTTP;
     const del = HTTP.del;
-    obj = { url: closure_8.USER_RELATIONSHIP(userId), context, oldFormErrors: true, rejectWithError: obj2.rejectWithMigratedError() };
+    obj = { url: closure_9.USER_RELATIONSHIP(userId), context, oldFormErrors: true, rejectWithError: obj2.rejectWithMigratedError() };
     obj2 = require("HTTPUtils");
     const delResult = del(obj);
     const nextPromise = delResult.then(() => {
@@ -412,7 +429,7 @@ let obj2 = {
     let body;
     let obj3;
     const HTTP = HTTPUtils.HTTP;
-    const request = { url: metroImportAll.USER_RELATIONSHIP(userId), body, rejectWithError: obj3.rejectWithMigratedError() };
+    const request = { url: React4.USER_RELATIONSHIP(userId), body, rejectWithError: obj3.rejectWithMigratedError() };
     const patch = HTTP.patch;
     body = { nickname: c0 };
     obj3 = HTTPUtils;
@@ -420,7 +437,7 @@ let obj2 = {
   },
   fetchRelationships() {
     const HTTP = HTTPUtils.HTTP;
-    obj = { url: metroImportAll.USER_RELATIONSHIPS(), oldFormErrors: true, rejectWithError: true };
+    obj = { url: React4.USER_RELATIONSHIPS(), oldFormErrors: true, rejectWithError: true };
     const value = HTTP.get(obj);
     value.then((body) => {
       obj = DispatcherDefault;
@@ -435,9 +452,9 @@ let obj2 = {
     let obj3;
     let query;
     const HTTP = HTTPUtils.HTTP;
-    const request = { url: metroImportAll.USER_RELATIONSHIPS(), query, rejectWithError: obj3.rejectWithMigratedError() };
+    const request = { url: React4.USER_RELATIONSHIPS(), query, rejectWithError: obj3.rejectWithMigratedError() };
     const del = HTTP.del;
-    query = { relationship_type: constants2.PENDING_INCOMING };
+    query = { relationship_type: unpackModuleId.PENDING_INCOMING };
     obj3 = HTTPUtils;
     const delResult = del(request);
     const nextPromise = delResult.then(() => {
@@ -456,9 +473,9 @@ let obj2 = {
     let obj4;
     let query;
     const HTTP = HTTPUtils.HTTP;
-    const request = { url: metroImportAll.USER_RELATIONSHIPS(), query, body: obj2, rejectWithError: obj4.rejectWithMigratedError() };
+    const request = { url: React4.USER_RELATIONSHIPS(), query, body: obj2, rejectWithError: obj4.rejectWithMigratedError() };
     const del = HTTP.del;
-    query = { relationship_type: constants2.PENDING_INCOMING };
+    query = { relationship_type: unpackModuleId.PENDING_INCOMING };
     obj2 = { filters: items };
     obj4 = HTTPUtils;
     const delResult = del(request);
@@ -479,7 +496,7 @@ let obj2 = {
     let userId;
     _require = id;
     const HTTP = require("HTTPUtils").HTTP;
-    obj = { url: closure_8.IGNORE_USER(id), context: obj2, rejectWithError: obj3.rejectWithMigratedError() };
+    obj = { url: closure_9.IGNORE_USER(id), context: obj2, rejectWithError: obj3.rejectWithMigratedError() };
     const put = HTTP.put;
     obj2 = { location: IGNORE_CONFIRMATION_ACTION_SHEET };
     obj3 = require("HTTPUtils");
@@ -496,12 +513,12 @@ let obj2 = {
       announce(obj4.getSafetyToastTypeContent(SafetyToastType.IGNORE_SUCCESS, userId, channelId));
     });
     return nextPromise.catch(() => {
-      obj = channelId(dependencyMap[22]);
+      obj = channelId(dependencyMap[24]);
       obj.showFailedToast();
-      const AccessibilityAnnouncer = userId(dependencyMap[19]).AccessibilityAnnouncer;
+      const AccessibilityAnnouncer = userId(dependencyMap[21]).AccessibilityAnnouncer;
       const announce = AccessibilityAnnouncer.announce;
-      const intl = userId(dependencyMap[10]).intl;
-      announce(intl.string(userId(dependencyMap[10]).t.n6Jo3E));
+      const intl = userId(dependencyMap[11]).intl;
+      announce(intl.string(userId(dependencyMap[11]).t.n6Jo3E));
     });
   },
   unignoreUser(id, UserProfileRemediatedNotice, channelId) {
@@ -509,7 +526,7 @@ let obj2 = {
     let userId;
     _require = id;
     const HTTP = require("HTTPUtils").HTTP;
-    obj = { url: closure_8.IGNORE_USER(id), context: obj2, rejectWithError: obj3.rejectWithMigratedError() };
+    obj = { url: closure_9.IGNORE_USER(id), context: obj2, rejectWithError: obj3.rejectWithMigratedError() };
     const del = HTTP.del;
     obj2 = { location: UserProfileRemediatedNotice };
     obj3 = require("HTTPUtils");
@@ -526,12 +543,12 @@ let obj2 = {
       announce(obj4.getSafetyToastTypeContent(SafetyToastType.UNIGNORE_SUCCESS, userId, channelId));
     });
     return nextPromise.catch(() => {
-      obj = channelId(dependencyMap[22]);
+      obj = channelId(dependencyMap[24]);
       obj.showFailedToast();
-      const AccessibilityAnnouncer = userId(dependencyMap[19]).AccessibilityAnnouncer;
+      const AccessibilityAnnouncer = userId(dependencyMap[21]).AccessibilityAnnouncer;
       const announce = AccessibilityAnnouncer.announce;
-      const intl = userId(dependencyMap[10]).intl;
-      announce(intl.string(userId(dependencyMap[10]).t.n6Jo3E));
+      const intl = userId(dependencyMap[11]).intl;
+      announce(intl.string(userId(dependencyMap[11]).t.n6Jo3E));
     });
   }
 };

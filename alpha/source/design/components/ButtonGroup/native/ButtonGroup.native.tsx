@@ -1,14 +1,14 @@
-// Module ID: 6177
-// Function ID: 6178
+// Module ID: 6187
+// Function ID: 6188
 // Name: ButtonGroup
-// Dependencies: [19, 21, 5315, 5845, 2]
+// Dependencies: [19, 21, 5327, 5854, 2]
 // Exports: ButtonGroup
 
-// Module 6177 (ButtonGroup)
+// Module 6187 (ButtonGroup)
 import Fragment from "Fragment" /* 21 */;
-import Stack_Stack from "Stack/Stack" /* 5845 */;
+import Stack_Stack from "Stack/Stack" /* 5854 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5315 */;
+import createStyles from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;

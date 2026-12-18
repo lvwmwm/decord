@@ -1,28 +1,28 @@
-// Module ID: 9877
-// Function ID: 9878
+// Module ID: 9893
+// Function ID: 9894
 // Name: KeyboardConstants
-// Dependencies: [9878, 2]
+// Dependencies: [9894, 2]
 
-// Module 9877 (KeyboardConstants)
-import _mod9878 from "module_9878" /* 9878 */;
+// Module 9893 (KeyboardConstants)
+import _mod9894 from "module_9894" /* 9894 */;
 import size from "module_2" /* 2 */;
 
-const F6 = _mod9878.Key.F6;
-const items = [_mod9878.Key.F6, "f6"];
+const F6 = _mod9894.Key.F6;
+const items = [_mod9894.Key.F6, "f6"];
 const items1 = [items, , , , , , , ];
-const items2 = [_mod9878.Key.Tab, "tab"];
+const items2 = [_mod9894.Key.Tab, "tab"];
 items1[1] = items2;
-const items3 = [_mod9878.Key.ArrowDown, "down"];
+const items3 = [_mod9894.Key.ArrowDown, "down"];
 items1[2] = items3;
-const items4 = [_mod9878.Key.ArrowUp, "up"];
+const items4 = [_mod9894.Key.ArrowUp, "up"];
 items1[3] = items4;
-const items5 = [_mod9878.Key.ArrowLeft, "left"];
+const items5 = [_mod9894.Key.ArrowLeft, "left"];
 items1[4] = items5;
-const items6 = [_mod9878.Key.ArrowRight, "right"];
+const items6 = [_mod9894.Key.ArrowRight, "right"];
 items1[5] = items6;
-const items7 = [_mod9878.Key.Home, "home"];
+const items7 = [_mod9894.Key.Home, "home"];
 items1[6] = items7;
-const items8 = [_mod9878.Key.End, "end"];
+const items8 = [_mod9894.Key.End, "end"];
 items1[7] = items8;
 const map = new Map(items1);
 const set = new Set(["tab", "shift+tab", "down", "up", "left", "right", "home", "end"]);
@@ -33,7 +33,7 @@ const merged = Object.assign(Object.freeze({ "^": 220, "\u00a7": 220, "\u00bd": 
 const freezeResult = freeze(point);
 const result = size.fileFinishedImporting("../discord_common/js/shared/constants/KeyboardConstants.tsx");
 
-export const KeyboardEventKey = _mod9878.Key;
+export const KeyboardEventKey = _mod9894.Key;
 export const IME_COMPOSITION_KEY_CODE = 229;
 export const FOCUS_SECTION_JUMP_KEY = F6;
 export const NavigationKeyShortcutMap = map;

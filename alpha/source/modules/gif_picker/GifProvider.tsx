@@ -1,10 +1,10 @@
-// Module ID: 11291
-// Function ID: 11292
+// Module ID: 11312
+// Function ID: 11313
 // Name: GifProvider
 // Dependencies: [1114, 2]
 // Exports: getSearchPlaceholder
 
-// Module 11291 (GifProvider)
+// Module 11312 (GifProvider)
 import intl2 from "intl" /* 1114 */;
 import size from "module_2" /* 2 */;
 

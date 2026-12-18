@@ -1,19 +1,19 @@
-// Module ID: 19006
-// Function ID: 19007
+// Module ID: 19084
+// Function ID: 19085
 // Name: useSoundboardNewSounds
-// Dependencies: [32, 19, 1234, 5179, 1391, 5520, 5164, 11, 5151, 504, 5346, 2]
+// Dependencies: [32, 19, 1234, 5191, 1391, 5522, 5176, 11, 5163, 504, 7858, 2]
 // Exports: default, useGuildHasNewSounds
 
-// Module 19006 (useSoundboardNewSounds)
-import dismissible_content from "dismissible_content" /* 5151 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5164 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5346 */;
+// Module 19084 (useSoundboardNewSounds)
+import dismissible_content from "dismissible_content" /* 5163 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5176 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7858 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
-import GuildStore from "GuildStore" /* 5179 */;
+import GuildStore from "GuildStore" /* 5191 */;
 import UserStore from "UserStore" /* 1391 */;
-import SoundboardStore from "SoundboardStore" /* 5520 */;
+import SoundboardStore from "SoundboardStore" /* 5522 */;
 import SnowflakeUtils from "SnowflakeUtils" /* 11 */;
 import size from "module_2" /* 2 */;
 

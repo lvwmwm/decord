@@ -1,12 +1,12 @@
-// Module ID: 8847
-// Function ID: 8848
+// Module ID: 8862
+// Function ID: 8863
 // Name: AnimatedEnterExitItem
-// Dependencies: [19, 21, 1661, 5375, 1714, 2]
+// Dependencies: [19, 21, 1661, 5360, 1714, 2]
 // Exports: default
 
-// Module 8847 (AnimatedEnterExitItem)
+// Module 8862 (AnimatedEnterExitItem)
 import react2 from "react" /* 19 */;
-import native from "native" /* 5375 */;
+import native from "native" /* 5360 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 

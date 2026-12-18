@@ -1,17 +1,17 @@
-// Module ID: 7697
-// Function ID: 7698
+// Module ID: 7707
+// Function ID: 7708
 // Name: ReadStateActionCreators
-// Dependencies: [6249, 5170, 5167, 7698, 1391, 1071, 572, 11, 2]
+// Dependencies: [6259, 5182, 5179, 7708, 1391, 1071, 572, 11, 2]
 // Exports: ackChannel, ackGuildFeature, ackUserFeature, bulkAck, clearOldestUnreadMessageId, disableAutomaticAck, enableAutomaticAck, localAck, registerVisibleInlineChannel, unregisterVisibleInlineChannel
 
-// Module 7697 (ReadStateActionCreators)
+// Module 7707 (ReadStateActionCreators)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import ChannelRecord from "ChannelRecord" /* 5170 */;
-import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6249 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import GuildCategoryStore from "GuildCategoryStore" /* 7698 */;
+import ChannelRecord from "ChannelRecord" /* 5182 */;
+import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6259 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import GuildCategoryStore from "GuildCategoryStore" /* 7708 */;
 import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
 

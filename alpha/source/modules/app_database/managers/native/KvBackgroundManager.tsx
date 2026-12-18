@@ -1,18 +1,18 @@
-// Module ID: 20555
-// Function ID: 20556
+// Module ID: 20639
+// Function ID: 20640
 // Name: KvBackgroundManager
-// Dependencies: [32, 5, 13577, 9851, 9852, 1088, 3, 7705, 20556, 11165, 1382, 5194, 5195, 5211, 2]
+// Dependencies: [32, 5, 13600, 9867, 9868, 1088, 3, 7715, 20640, 11186, 1382, 5206, 5207, 5223, 2]
 
-// Module 20555 (KvBackgroundManager)
+// Module 20639 (KvBackgroundManager)
 import LoggerDefault from "Logger" /* 3 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import reportMalformedStorageValuesDefault from "reportMalformedStorageValues" /* 20556 */;
+import reportMalformedStorageValuesDefault from "reportMalformedStorageValues" /* 20640 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import MultiAccountStore from "MultiAccountStore" /* 13577 */;
-import SaveableChannelsStore_mod from "SaveableChannelsStore" /* 9851 */;
-import FileSystemStore from "FileSystemStore" /* 9852 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7705 */;
+import MultiAccountStore from "MultiAccountStore" /* 13600 */;
+import SaveableChannelsStore_mod from "SaveableChannelsStore" /* 9867 */;
+import FileSystemStore from "FileSystemStore" /* 9868 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7715 */;
 import size from "module_2" /* 2 */;
 
 let _self, c0, c2, c4, c5, c6, c7, saveableChannels, set;

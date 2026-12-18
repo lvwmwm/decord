@@ -1,20 +1,20 @@
-// Module ID: 18771
-// Function ID: 18772
+// Module ID: 15517
+// Function ID: 15518
 // Name: WaterwheelsDiscoverNavigation
-// Dependencies: [5347, 1071, 9082, 18772, 9100, 2]
+// Dependencies: [5697, 1071, 9097, 15518, 9116, 2]
 // Exports: leaveWaterwheelsDiscover, selectWaterwheelsDiscover, selectWaterwheelsDiscoverFromGuildsBar
 
-// Module 18771 (WaterwheelsDiscoverNavigation)
-import WaterwheelsDiscoverExperiment from "WaterwheelsDiscoverExperiment" /* 9082 */;
-import transitionGuildsBarToGuildOrOpenSelectedChannelDefault from "transitionGuildsBarToGuildOrOpenSelectedChannel" /* 18772 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5347 */;
+// Module 15517 (WaterwheelsDiscoverNavigation)
+import WaterwheelsDiscoverExperiment from "WaterwheelsDiscoverExperiment" /* 9097 */;
+import transitionGuildsBarToGuildOrOpenSelectedChannelDefault from "transitionGuildsBarToGuildOrOpenSelectedChannel" /* 15518 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5697 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
 let hasOwnProperty;
 let tmp;
-const transitionToGuild = tmp(9100);
+const transitionToGuild = tmp(9116);
 ({ ME: closure_4, WATERWHEELS: hasOwnProperty } = Constants);
 const WaterwheelsDiscoverNavigation = "WaterwheelsDiscoverNavigation";
 const result = size.fileFinishedImporting("modules/waterwheels/discover/native/WaterwheelsDiscoverNavigation.tsx");

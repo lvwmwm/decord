@@ -1,19 +1,19 @@
-// Module ID: 19458
-// Function ID: 19459
+// Module ID: 19543
+// Function ID: 19544
 // Name: ConjureAppBuildRequest
-// Dependencies: [32, 19, 5495, 7912, 1114, 4454, 19459, 504, 19460, 19453, 10916, 10949, 2]
+// Dependencies: [32, 19, 5481, 7925, 1114, 4462, 19544, 504, 19545, 19538, 10934, 10967, 2]
 // Exports: appBuildRequestPreviewNote, appBuildRequestPublishLabel, appBuildRequestPublishWarning, appBuildRequestSeeMessageLabel, appBuildRequestSentToast, appBuildRequestSubmitLabel, appBuildRequestTitle, useConjureAppBuildRequestForm
 
-// Module 19458 (ConjureAppBuildRequest)
+// Module 19543 (ConjureAppBuildRequest)
 import intl3 from "intl" /* 1114 */;
-import _modDef4454 from "module_4454" /* 4454 */;
-import ConjureProjectStore2 from "ConjureProjectStore" /* 5495 */;
-import createNonce from "createNonce" /* 10916 */;
-import conjureSendToProject from "conjureSendToProject" /* 10949 */;
-import useConjureProjectPickerOptionsDefault from "useConjureProjectPickerOptions" /* 19459 */;
+import _modDef4462 from "module_4462" /* 4462 */;
+import ConjureProjectStore2 from "ConjureProjectStore" /* 5481 */;
+import createNonce from "createNonce" /* 10934 */;
+import conjureSendToProject from "conjureSendToProject" /* 10967 */;
+import useConjureProjectPickerOptionsDefault from "useConjureProjectPickerOptions" /* 19544 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7912 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7925 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -31,7 +31,7 @@ export function appBuildRequestSentToast(arr) {
   const intl = intl3.intl;
   const formatToPlainString = intl.formatToPlainString;
   const obj = { names: mapped.join(", ") };
-  const RZO35O = _modDef4454.RZO35O;
+  const RZO35O = _modDef4462.RZO35O;
   mapped = arr.map((name) => name.name);
   return formatToPlainString(RZO35O, obj);
 }
@@ -40,13 +40,13 @@ export function appBuildRequestTitle(targets, summary) {
   if (1 === targets.length) {
     const intl2 = intl3.intl;
     const obj2 = { name: targets[0].name };
-    formatToPlainStringResult = intl2.formatToPlainString(_modDef4454["7QrosO"], obj2);
+    formatToPlainStringResult = intl2.formatToPlainString(_modDef4462["7QrosO"], obj2);
   } else {
     formatToPlainStringResult = summary;
     if (targets.length > 1) {
       const intl = intl3.intl;
       const obj = { count: targets.length };
-      formatToPlainStringResult = intl.formatToPlainString(_modDef4454["xFr/Q+"], obj);
+      formatToPlainStringResult = intl.formatToPlainString(_modDef4462["xFr/Q+"], obj);
     }
   }
   return formatToPlainStringResult;
@@ -55,10 +55,10 @@ export function appBuildRequestSubmitLabel(targets) {
   let stringResult;
   if (targets.length > 0) {
     const intl2 = intl3.intl;
-    stringResult = intl2.string(_modDef4454.huArw2);
+    stringResult = intl2.string(_modDef4462.huArw2);
   } else {
     const intl = intl3.intl;
-    stringResult = intl.string(_modDef4454.gG4j6o);
+    stringResult = intl.string(_modDef4462.gG4j6o);
   }
   return stringResult;
 }
@@ -67,10 +67,10 @@ export function appBuildRequestPublishLabel(driftTargets) {
   if (1 === driftTargets.length) {
     const intl2 = intl3.intl;
     const obj = { name: driftTargets[0].name };
-    formatToPlainStringResult = intl2.formatToPlainString(_modDef4454.lOHlck, obj);
+    formatToPlainStringResult = intl2.formatToPlainString(_modDef4462.lOHlck, obj);
   } else {
     const intl = intl3.intl;
-    formatToPlainStringResult = intl.string(_modDef4454["6rbn4J"]);
+    formatToPlainStringResult = intl.string(_modDef4462["6rbn4J"]);
   }
   return formatToPlainStringResult;
 }
@@ -79,10 +79,10 @@ export function appBuildRequestPublishWarning(driftTargets) {
   if (1 === driftTargets.length) {
     const intl2 = intl3.intl;
     const obj = { name: driftTargets[0].name };
-    formatToPlainStringResult = intl2.formatToPlainString(_modDef4454.am3RPD, obj);
+    formatToPlainStringResult = intl2.formatToPlainString(_modDef4462.am3RPD, obj);
   } else {
     const intl = intl3.intl;
-    formatToPlainStringResult = intl.string(_modDef4454.PpgWc1);
+    formatToPlainStringResult = intl.string(_modDef4462.PpgWc1);
   }
   return formatToPlainStringResult;
 }
@@ -91,9 +91,9 @@ export function appBuildRequestSeeMessageLabel(targets) {
   const intl = intl3.intl;
   const string = intl.string;
   if (1 === targets.length) {
-    hGUZMk = _modDef4454.Yj0oT9;
+    hGUZMk = _modDef4462.Yj0oT9;
   } else {
-    hGUZMk = _modDef4454.hGUZMk;
+    hGUZMk = _modDef4462.hGUZMk;
   }
   return string(hGUZMk);
 }
@@ -102,12 +102,12 @@ export function appBuildRequestPreviewNote(targets) {
   if (1 === targets.length) {
     const intl2 = intl3.intl;
     const obj = { name: targets[0].name };
-    formatToPlainStringResult = intl2.formatToPlainString(_modDef4454["6HM3q+"], obj);
+    formatToPlainStringResult = intl2.formatToPlainString(_modDef4462["6HM3q+"], obj);
   } else {
     formatToPlainStringResult = null;
     if (targets.length > 1) {
       const intl = intl3.intl;
-      formatToPlainStringResult = intl.string(_modDef4454["8uZLia"]);
+      formatToPlainStringResult = intl.string(_modDef4462["8uZLia"]);
     }
   }
   return formatToPlainStringResult;

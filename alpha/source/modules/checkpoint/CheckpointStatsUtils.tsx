@@ -1,13 +1,13 @@
-// Module ID: 6629
-// Function ID: 6630
+// Module ID: 6639
+// Function ID: 6640
 // Name: CheckpointStatsUtils
-// Dependencies: [1410, 2161, 1114, 5188, 11, 2]
+// Dependencies: [1410, 2161, 1114, 5200, 11, 2]
 // Exports: formatCheckpointCompactNumber, formatCheckpointPeakHour, getCheckpointOdysseyCopies, getCheckpointTopPercent, getGuildAcronymCharacter, globalStatsFromServer, hasCheckpointEmojis, hasCheckpointGameDays, hasCheckpointGames, hasCheckpointGuilds, hasCheckpointMessages, hasCheckpointSidekick, hasCheckpointSquad, hasCheckpointVoiceMinutes, statsFromServer
 
-// Module 6629 (CheckpointStatsUtils)
+// Module 6639 (CheckpointStatsUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import StringUtils from "StringUtils" /* 2161 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5188 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5200 */;
 import UserRecord from "UserRecord" /* 1410 */;
 import size from "module_2" /* 2 */;
 

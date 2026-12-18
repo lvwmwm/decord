@@ -1,21 +1,21 @@
-// Module ID: 18764
-// Function ID: 18765
+// Module ID: 18862
+// Function ID: 18863
 // Name: DiscoverAnnouncementCard
-// Dependencies: [32, 19, 17, 1071, 21, 575, 5315, 18482, 5846, 1114, 5188, 2177, 2700, 6042, 9483, 7805, 6904, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 575, 5327, 18588, 5855, 1114, 5200, 2177, 2708, 6051, 9499, 7815, 6914, 2]
 // Exports: default
 
-// Module 18764 (DiscoverAnnouncementCard)
+// Module 18862 (DiscoverAnnouncementCard)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import _modDef2700 from "module_2700" /* 2700 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5188 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import useRelativeTimestamp from "useRelativeTimestamp" /* 18482 */;
+import _modDef2708 from "module_2708" /* 2708 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5200 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import useRelativeTimestamp from "useRelativeTimestamp" /* 18588 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size_mod from "module_2" /* 2 */;
 
 let set;
@@ -77,7 +77,7 @@ function AnnouncementBody(arg0) {
     const intl = tmp7(1114).intl;
     const formatToPlainString = intl.formatToPlainString;
     const obj3 = { body, action: string(first ? t["6MwJo/"] : t.lBeKY2) };
-    const P3IwIo = _modDef2700.P3IwIo;
+    const P3IwIo = _modDef2708.P3IwIo;
     const intl2 = tmp7(1114).intl;
     string = intl2.string;
     t = tmp7(1114).t;
@@ -167,7 +167,7 @@ export default function DiscoverAnnouncementCard(announcement) {
   let obj2 = { style: tmp.header, children: items6 };
   const items1 = [title, , , ];
   let tmp6 = null;
-  const obj3 = { style: tmp.identity, accessibilityRole: "button", accessibilityLabel: found.join(", "), accessibilityHint: intl3.string(title(2700).nkweXX), onPress: onProfileOpen, children: items2 };
+  const obj3 = { style: tmp.identity, accessibilityRole: "button", accessibilityLabel: found.join(", "), accessibilityHint: intl3.string(title(2708).nkweXX), onPress: onProfileOpen, children: items2 };
   const tmp5 = closure_5;
   if (null != memo) {
     let stringResult;
@@ -204,7 +204,7 @@ export default function DiscoverAnnouncementCard(announcement) {
   if (null != announcement.iconUrl) {
     const obj5 = { accessible: false, source: obj6, style: tmp.icon };
     obj6 = { uri: announcement.iconUrl };
-    tmp19 = closure_8(tmp17(6042), obj5);
+    tmp19 = closure_8(tmp17(6051), obj5);
     tmp18 = closure_8;
   } else {
     tmp18 = closure_8;
@@ -216,26 +216,26 @@ export default function DiscoverAnnouncementCard(announcement) {
   items3 = [, , ];
   const obj10 = { variant: "heading-sm/semibold", color: "text-strong", lineClamp: 1, style: tmp.name, children: title };
   const obj8 = { style: tmp.copy, children: items4 };
-  items3[0] = tmp18(announcement(5846).Heading, obj10);
+  items3[0] = tmp18(announcement(5855).Heading, obj10);
   let tmp18Result = null;
   if (null != memo) {
-    const obj11 = { accessible: false, style: tmp.badgeContainer, children: tmp18(title(9483), obj12) };
+    const obj11 = { accessible: false, style: tmp.badgeContainer, children: tmp18(title(9499), obj12) };
     obj12 = { guild: memo, style: tmp.badge };
     tmp18Result = tmp18(tmp4, obj11);
   }
   items3[1] = tmp18Result;
   const obj13 = { size: "xxs", color: title(575).colors.ICON_SUBTLE, accessible: false };
-  const ChevronSmallRightIcon = tmp15(7805).ChevronSmallRightIcon;
+  const ChevronSmallRightIcon = tmp15(7815).ChevronSmallRightIcon;
   items3[2] = tmp18(ChevronSmallRightIcon, obj13);
   items4 = [closure_9(tmp4, obj9), ];
   let tmp3Result = null;
   if (null != channelName) {
     const obj14 = { style: tmp.subtitle, children: items5 };
     const obj15 = { size: "xxs", color: title(575).colors.ICON_MUTED, accessible: false };
-    const AnnouncementsIcon = tmp15(6904).AnnouncementsIcon;
+    const AnnouncementsIcon = tmp15(6914).AnnouncementsIcon;
     items5 = [tmp18(AnnouncementsIcon, obj15), , ];
     const obj16 = { variant: "body-sm/medium", color: "text-muted", lineClamp: 1, style: tmp.name, children: channelName };
-    items5[1] = tmp18(announcement(5846).Text, obj16);
+    items5[1] = tmp18(announcement(5855).Text, obj16);
     let tmp18Result2 = null;
     if (null != timestamp) {
       const obj17 = { timestamp };

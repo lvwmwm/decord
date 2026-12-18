@@ -1,19 +1,19 @@
-// Module ID: 8670
-// Function ID: 8671
+// Module ID: 8685
+// Function ID: 8686
 // Name: ChangelogInlineImage
-// Dependencies: [32, 19, 17, 21, 5315, 575, 1502, 5143, 8669, 6042, 1114, 8671, 2]
+// Dependencies: [32, 19, 17, 21, 5327, 575, 1502, 5155, 8684, 6051, 1114, 8686, 2]
 // Exports: default
 
-// Module 8670 (ChangelogInlineImage)
+// Module 8685 (ChangelogInlineImage)
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
-import UserSettings from "UserSettings" /* 5143 */;
-import ChangelogImageUtils from "ChangelogImageUtils" /* 8669 */;
+import UserSettings from "UserSettings" /* 5155 */;
+import ChangelogImageUtils from "ChangelogImageUtils" /* 8684 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -24,8 +24,8 @@ let obj2;
 let obj3;
 let rect;
 let tmp2;
-const FastImageDefault = tmp2(6042);
-const GifTagDefault = tmp2(8671);
+const FastImageDefault = tmp2(6051);
+const GifTagDefault = tmp2(8686);
 ({ Pressable: hasOwnProperty, View: metroRequire } = react_native);
 ({ jsx: metroImportDefault, jsxs: metroImportAll } = Fragment);
 let createStyles = createStyles_mod;

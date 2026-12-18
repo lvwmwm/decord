@@ -1,20 +1,20 @@
-// Module ID: 16107
-// Function ID: 16108
+// Module ID: 16230
+// Function ID: 16231
 // Name: AddToWishlistItemCard
-// Dependencies: [5, 32, 19, 17, 1071, 21, 5315, 575, 16105, 8878, 8870, 1259, 8890, 6037, 1114, 8879, 8959, 2]
+// Dependencies: [5, 32, 19, 17, 1071, 21, 5327, 575, 16228, 8893, 8885, 1259, 8905, 6046, 1114, 8894, 8974, 2]
 // Exports: default
 
-// Module 16107 (AddToWishlistItemCard)
+// Module 16230 (AddToWishlistItemCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import HeartOutlineIcon2 from "HeartOutlineIcon" /* 8870 */;
-import SKUPreviewDefault from "SKUPreview" /* 8878 */;
+import HeartOutlineIcon2 from "HeartOutlineIcon" /* 8885 */;
+import SKUPreviewDefault from "SKUPreview" /* 8893 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5315 */;
+import createStyles from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 let c4;

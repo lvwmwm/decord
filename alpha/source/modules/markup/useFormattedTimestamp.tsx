@@ -1,10 +1,10 @@
-// Module ID: 11068
-// Function ID: 11069
+// Module ID: 11089
+// Function ID: 11090
 // Name: useFormattedTimestamp
-// Dependencies: [32, 19, 1088, 2177, 6835, 2]
+// Dependencies: [32, 19, 1088, 2177, 6845, 2]
 // Exports: default
 
-// Module 11068 (useFormattedTimestamp)
+// Module 11089 (useFormattedTimestamp)
 import DurationsDefault from "Durations" /* 1088 */;
 import _modDef2177 from "module_2177" /* 2177 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

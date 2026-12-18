@@ -1,10 +1,10 @@
-// Module ID: 5833
-// Function ID: 5834
+// Module ID: 5842
+// Function ID: 5843
 // Name: VEVOOStore
 // Dependencies: [560, 1266, 2]
 // Exports: clearVisualEffectViewOverrides, getVisualEffectViewOverrides, setVisualEffectViewOverides, useVisualEffectViewOverrides
 
-// Module 5833 (VEVOOStore)
+// Module 5842 (VEVOOStore)
 import react_native from "react-native" /* 1266 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;

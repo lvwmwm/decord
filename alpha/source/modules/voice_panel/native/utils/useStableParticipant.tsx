@@ -1,16 +1,16 @@
-// Module ID: 20308
-// Function ID: 20309
+// Module ID: 20391
+// Function ID: 20392
 // Name: useStableParticipant
-// Dependencies: [5505, 502, 2139, 1391, 5519, 558, 504, 5942, 10028, 11784, 2]
+// Dependencies: [5507, 502, 2139, 1391, 5521, 558, 504, 5951, 10044, 11805, 2]
 // Exports: default, isStableActivityParticipant, isStableParticipantWithUser, isStableStreamParticipant, isStableUserParticipant, stableParticipantHasVideo
 
-// Module 20308 (useStableParticipant)
+// Module 20391 (useStableParticipant)
 import shallowEqualDefault from "shallowEqual" /* 558 */;
-import CallConstants from "CallConstants" /* 5519 */;
-import NicknameUtils from "NicknameUtils" /* 5942 */;
-import useAvatarDecoration from "useAvatarDecoration" /* 10028 */;
-import participantHasVideoDefault from "participantHasVideo" /* 11784 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5505 */;
+import CallConstants from "CallConstants" /* 5521 */;
+import NicknameUtils from "NicknameUtils" /* 5951 */;
+import useAvatarDecoration from "useAvatarDecoration" /* 10044 */;
+import participantHasVideoDefault from "participantHasVideo" /* 11805 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5507 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2139 */;
 import UserStore from "UserStore" /* 1391 */;

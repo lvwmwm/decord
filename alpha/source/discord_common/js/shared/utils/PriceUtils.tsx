@@ -1,13 +1,13 @@
-// Module ID: 6115
-// Function ID: 6116
+// Module ID: 6124
+// Function ID: 6125
 // Name: utils/PriceUtils
-// Dependencies: [32, 109, 1082, 6113, 5977, 2]
+// Dependencies: [32, 109, 1082, 6122, 5986, 2]
 // Exports: convertToMinorCurrencyUnits, currencyCodeFromBCP47Locale, floorToWholeCurrencyUnits, formatPrice
 
-// Module 6115 (utils/PriceUtils)
+// Module 6124 (utils/PriceUtils)
 import Constants from "Constants" /* 1082 */;
-import CountryCodes from "CountryCodes" /* 5977 */;
-import _modDef6113 from "module_6113" /* 6113 */;
+import CountryCodes from "CountryCodes" /* 5986 */;
+import _modDef6122 from "module_6122" /* 6122 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import size from "module_2" /* 2 */;
@@ -28,7 +28,7 @@ function convertToMajorCurrencyUnits(diff1, USD) {
   } else {
     const self = this;
     const self2 = this;
-    obj = new _modDef6113(diff1);
+    obj = new _modDef6122(diff1);
     const dividedByResult = obj.dividedBy(10 ** obj[USD]);
     return dividedByResult.toNumber();
   }
@@ -84,7 +84,7 @@ export const formatPrice = function(arg0, currency, arg2) {
         } else {
           const self = this;
           const self2 = this;
-          const obj5 = new _modDef6113(arg0);
+          const obj5 = new _modDef6122(arg0);
           const dividedByResult = obj5.dividedBy(10 ** obj[currency]);
           toNumberResult = dividedByResult.toNumber();
         }
@@ -109,7 +109,7 @@ export const convertToMinorCurrencyUnits = function(arg0, arg1) {
   } else {
     const self = this;
     const self2 = this;
-    obj = new _modDef6113(arg0);
+    obj = new _modDef6122(arg0);
     const timesResult = obj.times(10 ** obj[arg1]);
     return timesResult.toNumber();
   }

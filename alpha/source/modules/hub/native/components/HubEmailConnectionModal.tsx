@@ -1,22 +1,22 @@
-// Module ID: 13956
-// Function ID: 13957
+// Module ID: 13979
+// Function ID: 13980
 // Name: HubEmailConnectionModal
-// Dependencies: [19, 13946, 21, 5315, 7028, 6970, 13957, 1267, 13960, 13967, 13969, 13970, 13971, 13974, 7710, 1508, 6804, 13976, 7454, 1114, 2]
+// Dependencies: [19, 13969, 21, 5327, 7038, 6980, 13980, 1267, 13983, 13990, 13992, 13993, 13994, 13997, 7720, 1508, 6814, 13999, 7464, 1114, 2]
 // Exports: HubEmailConnectionScreen, default
 
-// Module 13956 (HubEmailConnectionModal)
+// Module 13979 (HubEmailConnectionModal)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
 import useNavigation from "useNavigation" /* 1508 */;
-import reactDefault from "react" /* 6804 */;
-import NavigatorHeader from "NavigatorHeader" /* 6970 */;
-import NavigatorConstants from "NavigatorConstants" /* 7028 */;
-import Navigator2 from "Navigator" /* 7454 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7710 */;
-import HubConstants from "HubConstants" /* 13946 */;
-import HubEmailConnectionModalActionCreatorsDefault from "HubEmailConnectionModalActionCreators" /* 13976 */;
+import reactDefault from "react" /* 6814 */;
+import NavigatorHeader from "NavigatorHeader" /* 6980 */;
+import NavigatorConstants from "NavigatorConstants" /* 7038 */;
+import Navigator2 from "Navigator" /* 7464 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7720 */;
+import HubConstants from "HubConstants" /* 13969 */;
+import HubEmailConnectionModalActionCreatorsDefault from "HubEmailConnectionModalActionCreators" /* 13999 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5315 */;
+import createStyles from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

@@ -1,23 +1,23 @@
-// Module ID: 9263
-// Function ID: 9264
+// Module ID: 9279
+// Function ID: 9280
 // Name: CollapsibleFloatingActionButton
-// Dependencies: [19, 21, 5865, 5315, 1661, 5857, 5863, 5861, 9264, 575, 2]
+// Dependencies: [19, 21, 5874, 5327, 1661, 5866, 5872, 5870, 9280, 575, 2]
 // Exports: CollapsibleFloatingActionButton
 
-// Module 9263 (CollapsibleFloatingActionButton)
+// Module 9279 (CollapsibleFloatingActionButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1661 from "module_1661" /* 1661 */;
-import spring_spring from "spring/spring" /* 5857 */;
-import springPresets from "springPresets" /* 5863 */;
-import FloatingActionButton from "FloatingActionButton" /* 9264 */;
+import spring_spring from "spring/spring" /* 5866 */;
+import springPresets from "springPresets" /* 5872 */;
+import FloatingActionButton from "FloatingActionButton" /* 9280 */;
 import react from "react" /* 19 */;
-import ButtonConstants from "ButtonConstants" /* 5865 */;
-import createStyles from "createStyles" /* 5315 */;
+import ButtonConstants from "ButtonConstants" /* 5874 */;
+import createStyles from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 let tmp2;
-const BaseTextButton2 = tmp2(5861);
+const BaseTextButton2 = tmp2(5870);
 function CollapsableButton(arg0) {
   let state;
   let style;
@@ -99,18 +99,18 @@ export function CollapsibleFloatingActionButton(arg0) {
   }
   const items = [styles.button, ];
   if (positionRight == null) {
-    positionRight = tmp3(9264).DEFAULT_POSITION_OFFSET;
+    positionRight = tmp3(9280).DEFAULT_POSITION_OFFSET;
   }
   const rect = { position: "absolute", right: positionRight, bottom: positionBottom };
   if (positionBottom == null) {
-    positionBottom = tmp3(9264).DEFAULT_POSITION_OFFSET;
+    positionBottom = tmp3(9280).DEFAULT_POSITION_OFFSET;
   }
   items[1] = rect;
   if (null != state) {
     const merged1 = Object.assign(merged);
     tmp13 = <CollapsableButton state={state} text={text} style={items} icon={cloneElementResult} />;
   } else {
-    const BaseTextButton = tmp3(5861).BaseTextButton;
+    const BaseTextButton = tmp3(5870).BaseTextButton;
     const merged2 = Object.assign(merged);
     tmp13 = <BaseTextButton text={text} size="lg" variant="primary" textVariant="body-md/semibold" icon={cloneElementResult} style={items} pillStyle={tmp2.textButtonPill} />;
   }

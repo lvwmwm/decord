@@ -1,9 +1,9 @@
-// Module ID: 5474
-// Function ID: 5475
+// Module ID: 5459
+// Function ID: 5460
 // Dependencies: [2]
 // Exports: getAnimatedAssetAspectRatio, getIllustrationAspectRatio, isIlloconComponent
 
-// Module 5474
+// Module 5459
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/design/components/Graphic/GraphicTypes.shared.tsx");

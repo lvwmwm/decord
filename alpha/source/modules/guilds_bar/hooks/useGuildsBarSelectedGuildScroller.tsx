@@ -1,12 +1,12 @@
-// Module ID: 18887
-// Function ID: 18888
+// Module ID: 18965
+// Function ID: 18966
 // Name: useGuildsBarSelectedGuildScroller
-// Dependencies: [19, 5347, 2]
+// Dependencies: [19, 5697, 2]
 // Exports: default
 
-// Module 18887 (useGuildsBarSelectedGuildScroller)
+// Module 18965 (useGuildsBarSelectedGuildScroller)
 import react_mod from "react" /* 19 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5347 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5697 */;
 import size from "module_2" /* 2 */;
 
 let react = react_mod;

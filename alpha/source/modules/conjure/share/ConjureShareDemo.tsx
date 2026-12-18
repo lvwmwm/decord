@@ -1,12 +1,12 @@
-// Module ID: 7934
-// Function ID: 7935
+// Module ID: 7948
+// Function ID: 7949
 // Name: ConjureShareDemo
-// Dependencies: [5, 7909, 5434, 2]
+// Dependencies: [5, 7922, 5419, 2]
 // Exports: prepareShareDemo
 
-// Module 7934 (ConjureShareDemo)
-import utils_FunctionUtils from "utils/FunctionUtils" /* 5434 */;
-import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7909 */;
+// Module 7948 (ConjureShareDemo)
+import utils_FunctionUtils from "utils/FunctionUtils" /* 5419 */;
+import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7922 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

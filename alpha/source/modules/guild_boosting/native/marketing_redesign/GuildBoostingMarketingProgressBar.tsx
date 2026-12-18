@@ -1,21 +1,21 @@
-// Module ID: 15365
-// Function ID: 15366
+// Module ID: 15394
+// Function ID: 15395
 // Name: GuildBoostingMarketingProgressBar
-// Dependencies: [32, 19, 17, 5316, 1071, 21, 5315, 15366, 575, 6135, 563, 1661, 1714, 8600, 5857, 5873, 5322, 2]
+// Dependencies: [32, 19, 17, 5328, 1071, 21, 5327, 15395, 575, 6144, 563, 1661, 1714, 8615, 5866, 5882, 5334, 2]
 // Exports: default
 
-// Module 15365 (GuildBoostingMarketingProgressBar)
+// Module 15394 (GuildBoostingMarketingProgressBar)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import spring_spring from "spring/spring" /* 5857 */;
-import GuildBoostingUtils from "GuildBoostingUtils" /* 8600 */;
-import GuildBoostingMarketingProgressBarMarker from "GuildBoostingMarketingProgressBarMarker" /* 15366 */;
+import spring_spring from "spring/spring" /* 5866 */;
+import GuildBoostingUtils from "GuildBoostingUtils" /* 8615 */;
+import GuildBoostingMarketingProgressBarMarker from "GuildBoostingMarketingProgressBarMarker" /* 15395 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5316 */;
+import AccessibilityStore from "AccessibilityStore" /* 5328 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size_mod from "module_2" /* 2 */;
 
 const GuildBoostingMarketingProgressBarMarkerDefault = GuildBoostingMarketingProgressBarMarker;

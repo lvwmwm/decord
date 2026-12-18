@@ -1,14 +1,14 @@
-// Module ID: 16629
-// Function ID: 16630
+// Module ID: 16752
+// Function ID: 16753
 // Name: discordEnvironmentEvents
-// Dependencies: [109, 5316, 6004, 1071, 14465, 12, 2]
+// Dependencies: [109, 5328, 6013, 1071, 14496, 12, 2]
 // Exports: createDiscordEnvironmentEvents
 
-// Module 16629 (discordEnvironmentEvents)
+// Module 16752 (discordEnvironmentEvents)
 import Constants2 from "Constants" /* 1071 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
-import AccessibilityStore from "AccessibilityStore" /* 5316 */;
-import Constants from "Constants" /* 6004 */;
+import AccessibilityStore from "AccessibilityStore" /* 5328 */;
+import Constants from "Constants" /* 6013 */;
 import size from "module_2" /* 2 */;
 
 let _null;

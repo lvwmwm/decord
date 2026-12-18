@@ -1,17 +1,17 @@
-// Module ID: 10016
-// Function ID: 10017
+// Module ID: 10032
+// Function ID: 10033
 // Name: useIsPrivateAudioOnlyCall
-// Dependencies: [32, 5166, 5505, 5907, 2139, 5517, 5519, 504, 2]
+// Dependencies: [32, 5178, 5507, 5916, 2139, 5519, 5521, 504, 2]
 // Exports: default
 
-// Module 10016 (useIsPrivateAudioOnlyCall)
-import CallConstants from "CallConstants" /* 5519 */;
+// Module 10032 (useIsPrivateAudioOnlyCall)
+import CallConstants from "CallConstants" /* 5521 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5166 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5505 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5907 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5178 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5507 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5916 */;
 import MediaEngineStore from "MediaEngineStore" /* 2139 */;
-import VoiceStateStore from "VoiceStateStore" /* 5517 */;
+import VoiceStateStore from "VoiceStateStore" /* 5519 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

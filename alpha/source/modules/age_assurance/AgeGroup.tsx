@@ -1,11 +1,11 @@
-// Module ID: 6015
-// Function ID: 6016
+// Module ID: 6024
+// Function ID: 6025
 // Name: AgeGroup
-// Dependencies: [5973, 2]
+// Dependencies: [5982, 2]
 // Exports: getAgeGroup, useAgeGroup
 
-// Module 6015 (AgeGroup)
-import AgeVerificationUtils from "AgeVerificationUtils" /* 5973 */;
+// Module 6024 (AgeGroup)
+import AgeVerificationUtils from "AgeVerificationUtils" /* 5982 */;
 import size from "module_2" /* 2 */;
 
 const AgeGroup = { ADULT: "adult", TEEN: "teen", UNVERIFIED: "unverified" };

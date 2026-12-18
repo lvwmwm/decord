@@ -1,10 +1,10 @@
-// Module ID: 20748
-// Function ID: 20749
+// Module ID: 20794
+// Function ID: 20795
 // Name: LinkedGameOrganizationExperiment
 // Dependencies: [1455, 2]
 // Exports: getLinkedGameOrganizationExperimentEnabled, useLinkedGameOrganizationExperimentEnabled
 
-// Module 20748 (LinkedGameOrganizationExperiment)
+// Module 20794 (LinkedGameOrganizationExperiment)
 import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 

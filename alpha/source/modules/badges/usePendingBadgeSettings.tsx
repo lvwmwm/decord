@@ -1,12 +1,12 @@
-// Module ID: 16711
-// Function ID: 16712
+// Module ID: 16833
+// Function ID: 16834
 // Name: usePendingBadgeSettings
-// Dependencies: [8802, 504, 2]
+// Dependencies: [8817, 504, 2]
 // Exports: default
 
-// Module 16711 (usePendingBadgeSettings)
+// Module 16833 (usePendingBadgeSettings)
 import get_initialized from "get initialized" /* 504 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8802 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8817 */;
 import size from "module_2" /* 2 */;
 
 let pendingChanges;

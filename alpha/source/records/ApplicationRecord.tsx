@@ -406,7 +406,6 @@ class ApplicationRecord extends BasicApplicationRecord {
     let guildId;
     let hashes;
     let hook;
-    let icon;
     let installParams;
     let integrationTypesConfig;
     let isDiscoverable;
@@ -438,14 +437,10 @@ class ApplicationRecord extends BasicApplicationRecord {
     if (id == null) {
       id = self.id;
     }
-    let obj = { id, name, icon, splash, overlay, overlayWarn, overlayCompatibilityHook, overlayMethods, hook, aliases, publishers, developers, primarySkuId, storeListingSkuId, guildId, guild, hashes, description, eulaId, slug, coverImage, bot, flags, maxParticipants, tags, embeddedActivityConfig, embeddedSurfaces, type, team, roleConnectionsVerificationUrl, _connectionEntrypointUrl, integrationTypesConfig, isMonetized, storefront_available, termsOfServiceUrl, privacyPolicyUrl, isVerified, customInstallUrl, installParams, isDiscoverable, directoryEntry, categories, linkedGames: tmp5, deepLinkUri, applicationAccountLinkBenefitConfig, conjureProjectId, contentClassification, parentId };
+    let obj = { id, name, icon: undefined !== id.icon ? id.icon : self.icon, splash, overlay, overlayWarn, overlayCompatibilityHook, overlayMethods, hook, aliases, publishers, developers, primarySkuId, storeListingSkuId, guildId, guild, hashes, description, eulaId, slug, coverImage, bot, flags, maxParticipants, tags, embeddedActivityConfig, embeddedSurfaces, type, team, roleConnectionsVerificationUrl, _connectionEntrypointUrl, integrationTypesConfig, isMonetized, storefront_available, termsOfServiceUrl, privacyPolicyUrl, isVerified, customInstallUrl, installParams, isDiscoverable, directoryEntry, categories, linkedGames: tmp5, deepLinkUri, applicationAccountLinkBenefitConfig, conjureProjectId, contentClassification, parentId };
     name = id.name;
     if (name == null) {
       name = self.name;
-    }
-    icon = id.icon;
-    if (icon == null) {
-      icon = self.icon;
     }
     splash = id.splash;
     if (splash == null) {

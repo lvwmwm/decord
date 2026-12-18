@@ -1,10 +1,10 @@
-// Module ID: 15282
-// Function ID: 15283
+// Module ID: 15311
+// Function ID: 15312
 // Name: inviteLookupCooldown
 // Dependencies: [2]
 // Exports: deferAutomaticInviteLookupsFor, getInviteLookupRetryAt
 
-// Module 15282 (inviteLookupCooldown)
+// Module 15311 (inviteLookupCooldown)
 import size from "module_2" /* 2 */;
 
 let closure_0 = 0;

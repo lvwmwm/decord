@@ -1,10 +1,10 @@
-// Module ID: 20701
-// Function ID: 20702
+// Module ID: 20747
+// Function ID: 20748
 // Name: RTCLatencyTestActionCreators
 // Dependencies: [1288, 572, 2]
 // Exports: completeRTCLatencyTest, fetchRTCLatencyTestRegions
 
-// Module 20701 (RTCLatencyTestActionCreators)
+// Module 20747 (RTCLatencyTestActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import size from "module_2" /* 2 */;

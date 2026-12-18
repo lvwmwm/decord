@@ -1,16 +1,16 @@
-// Module ID: 21076
-// Function ID: 21077
+// Module ID: 21122
+// Function ID: 21123
 // Name: GuildSettingsAnalyticsCard
-// Dependencies: [19, 17, 21, 5315, 575, 6037, 6944, 5846, 6059, 1114, 11916, 21077, 2]
+// Dependencies: [19, 17, 21, 5327, 575, 6046, 6954, 5855, 6068, 1114, 11937, 21123, 2]
 // Exports: default
 
-// Module 21076 (GuildSettingsAnalyticsCard)
+// Module 21122 (GuildSettingsAnalyticsCard)
 import nativeDefault from "native" /* 575 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6037 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6046 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -58,19 +58,19 @@ export default function GuildSettingsAnalyticsCard(metricKey) {
   }, items);
   let obj = { variant: "secondary", border: "subtle", style: tmp.card, children: items2 };
   let obj2 = { style: tmp.line, children: items1 };
-  const Card = metricKey(6944).Card;
-  items1 = [closure_6(metricKey(5846).Text, { variant: "body-md/medium", color: "text-subtle", children: title }), ];
+  const Card = metricKey(6954).Card;
+  items1 = [closure_6(metricKey(5855).Text, { variant: "body-md/medium", color: "text-subtle", children: title }), ];
   let tmp7Result = null;
   if (null != description) {
     const obj3 = { onPress: callback, hitSlop: 14, accessibilityRole: "button", accessibilityLabel: description, children: closure_6(CircleInformationIcon, obj4) };
     obj4 = { size: "xs", color: description(575).colors.INTERACTIVE_ICON_DEFAULT };
-    CircleInformationIcon = tmp4(6059).CircleInformationIcon;
+    CircleInformationIcon = tmp4(6068).CircleInformationIcon;
     tmp7Result = tmp7(closure_4, obj3);
   }
   items1[1] = tmp7Result;
   items2 = [tmp3(closure_5, obj2), , ];
   let str = "text-muted";
-  const Text = tmp4(5846).Text;
+  const Text = tmp4(5855).Text;
   if (null != localizedNumber) {
     str = "text-strong";
   }
@@ -86,7 +86,7 @@ export default function GuildSettingsAnalyticsCard(metricKey) {
     const obj6 = { style: tmp.line, children: items3 };
     if (isTrendingUp) {
       const obj7 = { size: "xxs", color: description(575).colors.TEXT_FEEDBACK_POSITIVE, accessible: true, accessibilityLabel: intl2.string(metricKey(1114).t["8mcccd"]) };
-      const ArrowLargeUpIcon = tmp4(11916).ArrowLargeUpIcon;
+      const ArrowLargeUpIcon = tmp4(11937).ArrowLargeUpIcon;
       intl2 = tmp4(1114).intl;
       tmp7Result3 = tmp7(ArrowLargeUpIcon, obj7);
     }
@@ -94,13 +94,13 @@ export default function GuildSettingsAnalyticsCard(metricKey) {
     let tmp7Result4 = null;
     if (isTrendingDown) {
       const obj8 = { size: "xxs", color: description(575).colors.TEXT_FEEDBACK_CRITICAL, accessible: true, accessibilityLabel: intl3.string(metricKey(1114).t.NLl6Q3) };
-      const ArrowLargeDownIcon = tmp4(21077).ArrowLargeDownIcon;
+      const ArrowLargeDownIcon = tmp4(21123).ArrowLargeDownIcon;
       intl3 = tmp4(1114).intl;
       tmp7Result4 = tmp7(ArrowLargeDownIcon, obj8);
     }
     items3[1] = tmp7Result4;
     const obj9 = { variant: "body-xs/normal", color: "text-subtle", children: subtext };
-    items3[2] = closure_6(metricKey(5846).Text, obj9);
+    items3[2] = closure_6(metricKey(5855).Text, obj9);
     tmp3Result = tmp3(tmp6, obj6);
   }
   items2[2] = tmp3Result;

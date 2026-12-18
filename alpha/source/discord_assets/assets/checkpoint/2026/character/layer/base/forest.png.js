@@ -1,8 +1,8 @@
-// Module ID: 6315
-// Function ID: 6316
+// Module ID: 6325
+// Function ID: 6326
 // Dependencies: [2]
 
-// Module 6315
+// Module 6325
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/layer/base/forest.png.js");

@@ -1,13 +1,13 @@
-// Module ID: 7809
-// Function ID: 7810
+// Module ID: 7819
+// Function ID: 7820
 // Name: HotspotStore
-// Dependencies: [7810, 2, 7811, 7812]
+// Dependencies: [7820, 2, 7821, 7822]
 
-// Module 7809 (HotspotStore)
-import HotspotActionCreators from "HotspotActionCreators" /* 7812 */;
-import HotspotStore from "hotspot/HotspotStore" /* 7810 */;
+// Module 7819 (HotspotStore)
+import HotspotActionCreators from "HotspotActionCreators" /* 7822 */;
+import HotspotStore from "hotspot/HotspotStore" /* 7820 */;
 import size from "module_2" /* 2 */;
-import Constants from "Constants" /* 7811 */;
+import Constants from "Constants" /* 7821 */;
 
 const result = size.fileFinishedImporting("modules/hotspot/index.tsx");
 for (const key10022 in Constants) {

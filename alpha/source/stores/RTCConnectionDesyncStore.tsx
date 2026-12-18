@@ -1,22 +1,22 @@
-// Module ID: 15876
-// Function ID: 15877
+// Module ID: 16000
+// Function ID: 16001
 // Name: RTCConnectionDesyncStore
-// Dependencies: [5518, 5167, 5521, 1391, 5517, 5522, 1071, 5519, 2168, 5942, 10028, 5547, 504, 572, 2]
+// Dependencies: [5520, 5179, 5523, 1391, 5519, 5524, 1071, 5521, 2168, 5951, 10044, 5552, 504, 572, 2]
 
-// Module 15876 (RTCConnectionDesyncStore)
+// Module 16000 (RTCConnectionDesyncStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import CachedEntriesMapDefault from "CachedEntriesMap" /* 2168 */;
-import CallConstants from "CallConstants" /* 5519 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5522 */;
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5547 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5942 */;
-import useAvatarDecoration from "useAvatarDecoration" /* 10028 */;
-import VoiceStateRecord from "VoiceStateRecord" /* 5518 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5521 */;
+import CallConstants from "CallConstants" /* 5521 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5524 */;
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5552 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5951 */;
+import useAvatarDecoration from "useAvatarDecoration" /* 10044 */;
+import VoiceStateRecord from "VoiceStateRecord" /* 5520 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5523 */;
 import UserStore from "UserStore" /* 1391 */;
-import VoiceStateStore from "VoiceStateStore" /* 5517 */;
+import VoiceStateStore from "VoiceStateStore" /* 5519 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

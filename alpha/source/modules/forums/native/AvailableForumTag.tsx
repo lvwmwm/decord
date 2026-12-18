@@ -1,18 +1,18 @@
-// Module ID: 11625
-// Function ID: 11626
+// Module ID: 11646
+// Function ID: 11647
 // Name: AvailableForumTag
-// Dependencies: [19, 6203, 1394, 21, 5315, 575, 504, 11572, 9257, 7718, 1418, 5846, 2]
+// Dependencies: [19, 6213, 1394, 21, 5327, 575, 504, 11593, 9273, 7728, 1418, 5855, 2]
 // Exports: default
 
-// Module 11625 (AvailableForumTag)
+// Module 11646 (AvailableForumTag)
 import nativeDefault from "native" /* 575 */;
 import EmojiConstants from "EmojiConstants" /* 1394 */;
-import EmojiDefault from "Emoji" /* 7718 */;
-import native from "native" /* 9257 */;
+import EmojiDefault from "Emoji" /* 7728 */;
+import native from "native" /* 9273 */;
 import react from "react" /* 19 */;
-import EmojiStore from "EmojiStore" /* 6203 */;
+import EmojiStore from "EmojiStore" /* 6213 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -22,7 +22,7 @@ let metroRequire;
 let obj2;
 let obj3;
 let tmp3;
-const Text_Text = tmp3(5846);
+const Text_Text = tmp3(5855);
 const EMOJI_URL_BASE_SIZE = EmojiConstants.EMOJI_URL_BASE_SIZE;
 ({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
 let createStyles = createStyles_mod;

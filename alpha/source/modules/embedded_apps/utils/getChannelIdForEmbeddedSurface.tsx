@@ -1,11 +1,11 @@
-// Module ID: 5514
-// Function ID: 5515
+// Module ID: 5516
+// Function ID: 5517
 // Name: getChannelIdForEmbeddedSurface
-// Dependencies: [5508, 2]
+// Dependencies: [5510, 2]
 // Exports: default, getProxyTicketChannelId
 
-// Module 5514 (getChannelIdForEmbeddedSurface)
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5508 */;
+// Module 5516 (getChannelIdForEmbeddedSurface)
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5510 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/embedded_apps/utils/getChannelIdForEmbeddedSurface.tsx");
@@ -18,7 +18,7 @@ export default function getChannelIdForEmbeddedSurface(type) {
         if (EmbeddedSurfaceType.EmbeddedSurfaceType.VOICE_CHANNEL !== type) {
           if (EmbeddedSurfaceType.EmbeddedSurfaceType.INTERACTION_MODAL !== type) {
             if (EmbeddedSurfaceType.EmbeddedSurfaceType.DEMO !== type) {
-              const OVERLAY = tmp(5508).EmbeddedSurfaceType.OVERLAY;
+              const OVERLAY = tmp(5510).EmbeddedSurfaceType.OVERLAY;
             }
           }
         }
@@ -38,7 +38,7 @@ export function getProxyTicketChannelId(surface) {
         if (EmbeddedSurfaceType.EmbeddedSurfaceType.VOICE_CHANNEL !== type) {
           if (EmbeddedSurfaceType.EmbeddedSurfaceType.INTERACTION_MODAL !== type) {
             if (EmbeddedSurfaceType.EmbeddedSurfaceType.DEMO !== type) {
-              const OVERLAY = tmp(5508).EmbeddedSurfaceType.OVERLAY;
+              const OVERLAY = tmp(5510).EmbeddedSurfaceType.OVERLAY;
             }
           }
         }

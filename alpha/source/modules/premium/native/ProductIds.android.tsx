@@ -1,10 +1,10 @@
-// Module ID: 8706
-// Function ID: 8707
+// Module ID: 8721
+// Function ID: 8722
 // Name: ProductIds
 // Dependencies: [1393, 1633, 2]
 // Exports: getPlanIdForGift, getProductIdForGift
 
-// Module 8706 (ProductIds)
+// Module 8721 (ProductIds)
 import PremiumConstants from "PremiumConstants" /* 1393 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1633 */;
 import size from "module_2" /* 2 */;

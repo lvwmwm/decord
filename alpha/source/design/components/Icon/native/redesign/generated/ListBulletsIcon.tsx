@@ -1,14 +1,14 @@
-// Module ID: 20815
-// Function ID: 20816
+// Module ID: 20861
+// Function ID: 20862
 // Name: ListBulletsIcon
-// Dependencies: [19, 21, 575, 6041, 20816, 2]
+// Dependencies: [19, 21, 575, 6050, 20862, 2]
 // Exports: ListBulletsIcon
 
-// Module 20815 (ListBulletsIcon)
+// Module 20861 (ListBulletsIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6041 */;
-import AssetRegistry from "AssetRegistry" /* 20816 */;
+import BaseIconImage2 from "BaseIconImage" /* 6050 */;
+import AssetRegistry from "AssetRegistry" /* 20862 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,14 +1,14 @@
-// Module ID: 5500
-// Function ID: 5501
+// Module ID: 5502
+// Function ID: 5503
 // Name: GuildOnboardingStore
-// Dependencies: [1071, 504, 5187, 572, 2]
+// Dependencies: [1071, 504, 5199, 572, 2]
 // Exports: isOnboarding
 
-// Module 5500 (GuildOnboardingStore)
+// Module 5502 (GuildOnboardingStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import PseudoGuildLookup from "PseudoGuildLookup" /* 5187 */;
+import PseudoGuildLookup from "PseudoGuildLookup" /* 5199 */;
 import size from "module_2" /* 2 */;
 
 let closure_4, closure_5;

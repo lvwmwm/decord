@@ -1,9 +1,9 @@
-// Module ID: 6838
-// Function ID: 6839
+// Module ID: 6848
+// Function ID: 6849
 // Name: MarkupSubtextRule
 // Dependencies: [2076, 2]
 
-// Module 6838 (MarkupSubtextRule)
+// Module 6848 (MarkupSubtextRule)
 import _mod2076 from "module_2076" /* 2076 */;
 import size from "module_2" /* 2 */;
 

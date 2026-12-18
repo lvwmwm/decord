@@ -1,11 +1,11 @@
-// Module ID: 19521
-// Function ID: 19522
+// Module ID: 19606
+// Function ID: 19607
 // Name: chat/ConjureAwaitingUser
-// Dependencies: [7893, 2]
+// Dependencies: [7906, 2]
 // Exports: activeAwaitingUser
 
-// Module 19521 (chat/ConjureAwaitingUser)
-import conjureChatTurns from "conjureChatTurns" /* 7893 */;
+// Module 19606 (chat/ConjureAwaitingUser)
+import conjureChatTurns from "conjureChatTurns" /* 7906 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/chat/ConjureAwaitingUser.tsx");

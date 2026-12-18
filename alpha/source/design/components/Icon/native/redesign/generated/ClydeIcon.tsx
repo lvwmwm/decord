@@ -1,14 +1,14 @@
-// Module ID: 10658
-// Function ID: 10659
+// Module ID: 10676
+// Function ID: 10677
 // Name: ClydeIcon
-// Dependencies: [19, 21, 575, 6041, 10659, 2]
+// Dependencies: [19, 21, 575, 6050, 10677, 2]
 // Exports: ClydeIcon
 
-// Module 10658 (ClydeIcon)
+// Module 10676 (ClydeIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6041 */;
-import AssetRegistry from "AssetRegistry" /* 10659 */;
+import BaseIconImage2 from "BaseIconImage" /* 6050 */;
+import AssetRegistry from "AssetRegistry" /* 10677 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

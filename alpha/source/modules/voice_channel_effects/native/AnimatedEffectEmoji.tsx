@@ -1,19 +1,19 @@
-// Module ID: 14457
-// Function ID: 14458
+// Module ID: 14488
+// Function ID: 14489
 // Name: AnimatedEffectEmoji
-// Dependencies: [19, 17, 5316, 21, 1088, 5315, 575, 6042, 1189, 504, 1661, 5872, 14428, 2]
+// Dependencies: [19, 17, 5328, 21, 1088, 5327, 575, 6051, 1189, 504, 1661, 5881, 14459, 2]
 // Exports: default
 
-// Module 14457 (AnimatedEffectEmoji)
+// Module 14488 (AnimatedEffectEmoji)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import native from "native" /* 1189 */;
-import FastImageDefault from "FastImage" /* 6042 */;
+import FastImageDefault from "FastImage" /* 6051 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5316 */;
-import createStyles from "createStyles" /* 5315 */;
+import AccessibilityStore from "AccessibilityStore" /* 5328 */;
+import createStyles from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 let rect;
@@ -93,7 +93,7 @@ export default function AnimatedEffectEmoji(userId) {
     };
   }, items1);
   const tmp6 = onComplete(1661);
-  const items2 = [closure_11, onComplete(1661).withSequence, onComplete(5872).withTiming, -120, onComplete(1661).withDelay, stateFromStores, onComplete(1189).STANDARD_EASING];
+  const items2 = [closure_11, onComplete(1661).withSequence, onComplete(5881).withTiming, -120, onComplete(1661).withDelay, stateFromStores, onComplete(1189).STANDARD_EASING];
   let c0;
   let c1;
   let c2;
@@ -140,7 +140,7 @@ export default function AnimatedEffectEmoji(userId) {
     items4[3] = hasNotch;
     const obj3 = { style: tmp.voiceChannelEffectEmoji, children: null };
     ({ url: tmp2Result2.getEffectUrl(emoji), surrogates: emoji.name });
-    tmp2Result2 = tmp2(14428);
+    tmp2Result2 = tmp2(14459);
     tmp16Result = tmp16(View, obj2);
   }
   return tmp16Result;

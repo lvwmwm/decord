@@ -1,13 +1,13 @@
-// Module ID: 18628
-// Function ID: 18629
+// Module ID: 18734
+// Function ID: 18735
 // Name: useActiveEventOrStageInstanceChannel
-// Dependencies: [5167, 9232, 18627, 2]
+// Dependencies: [5179, 9248, 18733, 2]
 // Exports: useActiveEventOrStageInstanceChannel
 
-// Module 18628 (useActiveEventOrStageInstanceChannel)
-import useGuildScheduledEvents from "useGuildScheduledEvents" /* 9232 */;
-import useLiveStageChannelsDefault from "useLiveStageChannels" /* 18627 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
+// Module 18734 (useActiveEventOrStageInstanceChannel)
+import useGuildScheduledEvents from "useGuildScheduledEvents" /* 9248 */;
+import useLiveStageChannelsDefault from "useLiveStageChannels" /* 18733 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_scheduled_events/useActiveEventOrStageInstanceChannel.tsx");

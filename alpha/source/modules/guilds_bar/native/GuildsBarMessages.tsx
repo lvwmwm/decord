@@ -1,20 +1,22 @@
-// Module ID: 18837
-// Function ID: 18838
+// Module ID: 18914
+// Function ID: 18915
 // Name: GuildsBarMessages
-// Dependencies: [19, 9072, 5347, 1071, 21, 18772, 18823, 504, 18826, 575, 1114, 18838, 6881, 2]
+// Dependencies: [19, 9087, 5697, 1071, 21, 18915, 7789, 15518, 18900, 504, 18903, 575, 1114, 18916, 6891, 2]
 
-// Module 18837 (GuildsBarMessages)
+// Module 18914 (GuildsBarMessages)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
-import transitionGuildsBarToGuildOrOpenSelectedChannelDefault from "transitionGuildsBarToGuildOrOpenSelectedChannel" /* 18772 */;
-import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 18823 */;
-import useGuildsBarBottomRightBadgeDefault from "useGuildsBarBottomRightBadge" /* 18826 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7789 */;
+import transitionGuildsBarToGuildOrOpenSelectedChannelDefault from "transitionGuildsBarToGuildOrOpenSelectedChannel" /* 15518 */;
+import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 18900 */;
+import useGuildsBarBottomRightBadgeDefault from "useGuildsBarBottomRightBadge" /* 18903 */;
+import trackNavButtonClickedDefault from "trackNavButtonClicked" /* 18915 */;
 import react from "react" /* 19 */;
-import ICYMIStore from "ICYMIStore" /* 9072 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5347 */;
+import ICYMIStore from "ICYMIStore" /* 9087 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5697 */;
 import size from "module_2" /* 2 */;
 
 const GuildsBarAnimatedItemWrapperDefault = GuildsBarAnimatedItemWrapper;
@@ -24,6 +26,9 @@ const ME = Constants.ME;
 const jsx = Fragment.jsx;
 const config = {
   onPress() {
+    const obj = { location: AnalyticsLocationDefault.GUILDS_LIST, button: "dm" };
+    const tmp = trackNavButtonClickedDefault;
+    tmp(obj);
     transitionGuildsBarToGuildOrOpenSelectedChannelDefault(ME);
   }
 };

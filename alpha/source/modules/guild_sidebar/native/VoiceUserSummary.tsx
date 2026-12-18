@@ -1,15 +1,15 @@
-// Module ID: 18573
-// Function ID: 18574
+// Module ID: 18679
+// Function ID: 18680
 // Name: VoiceUserSummary
-// Dependencies: [19, 17, 21, 1189, 5315, 9195, 9194, 6907, 6911, 2]
+// Dependencies: [19, 17, 21, 1189, 5327, 9211, 9210, 6917, 6921, 2]
 
-// Module 18573 (VoiceUserSummary)
+// Module 18679 (VoiceUserSummary)
 import react_native from "react-native" /* 17 */;
 import native from "native" /* 1189 */;
-import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9195 */;
+import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9211 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5315 */;
+import createStyles from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -35,13 +35,13 @@ const memoResult = react.memo(function UserSummaryItem(guildId) {
   if (useIsUsingClientThemeDefault()) {
     transparentBorder = tmp.transparentBorder;
   }
-  let obj = guildId(9194);
+  let obj = guildId(9210);
   const obj2 = { style: items, children: null };
   items = [noPadding ? tmp.containerNoPadding : tmp.container, obj.useClientThemesOverride()];
   if (renderIcon) {
     let VoiceNormalIcon;
     if (stageIcon) {
-      VoiceNormalIcon = tmp4(6907).StageIcon;
+      VoiceNormalIcon = tmp4(6917).StageIcon;
     }
     const obj3 = { size: "sm", color: "channel-icon", style: tmp.redesignChannelIcon };
     const items1 = [closure_4(VoiceNormalIcon, obj3), ];
@@ -70,7 +70,7 @@ const memoResult = react.memo(function UserSummaryItem(guildId) {
     obj2.children = items1;
     return tmp5(tmp6, obj2);
   }
-  VoiceNormalIcon = tmp4(6911).VoiceNormalIcon;
+  VoiceNormalIcon = tmp4(6921).VoiceNormalIcon;
 });
 const result = size.fileFinishedImporting("modules/guild_sidebar/native/VoiceUserSummary.tsx");
 

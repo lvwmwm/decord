@@ -1,13 +1,13 @@
-// Module ID: 13552
-// Function ID: 13553
+// Module ID: 13575
+// Function ID: 13576
 // Name: ChannelAutocompleteAnalytics
-// Dependencies: [1071, 1259, 5706, 2]
+// Dependencies: [1071, 1259, 5715, 2]
 // Exports: iOSTrackAutocompleteOpen, iOSTrackAutocompleteSelect
 
-// Module 13552 (ChannelAutocompleteAnalytics)
+// Module 13575 (ChannelAutocompleteAnalytics)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5706 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5715 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

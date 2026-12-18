@@ -1,8 +1,8 @@
-// Module ID: 5468
-// Function ID: 5469
+// Module ID: 5453
+// Function ID: 5454
 // Dependencies: [2]
 
-// Module 5468
+// Module 5453
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/rive/native/OmnibuttonCoachmark.riv.js");

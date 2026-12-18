@@ -1,19 +1,19 @@
-// Module ID: 14713
-// Function ID: 14714
+// Module ID: 14744
+// Function ID: 14745
 // Name: ActiveSpeakerTooltip
-// Dependencies: [32, 19, 17, 5505, 14682, 1071, 21, 5315, 575, 504, 6176, 6951, 12121, 5846, 1114, 2]
+// Dependencies: [32, 19, 17, 5507, 14713, 1071, 21, 5327, 575, 504, 6186, 6961, 12151, 5855, 1114, 2]
 
-// Module 14713 (ActiveSpeakerTooltip)
+// Module 14744 (ActiveSpeakerTooltip)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import UserSummaryItemDefault from "UserSummaryItem" /* 12121 */;
+import UserSummaryItemDefault from "UserSummaryItem" /* 12151 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5505 */;
-import StageChannelListStore from "StageChannelListStore" /* 14682 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5507 */;
+import StageChannelListStore from "StageChannelListStore" /* 14713 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 let c9;
@@ -52,7 +52,7 @@ const memoResult = react.memo(function ActiveSpeakerTooltip(channel) {
     const speakingParticipants = ChannelRTCStore.getSpeakingParticipants(channel.id);
     const items = [speakingParticipants.map((user) => user.user), ChannelRTCStore.getParticipantsVersion(channel.id)];
     return items;
-  }, items1, channel(6176).isVersionEqual), 1)[0];
+  }, items1, channel(6186).isVersionEqual), 1)[0];
   const first1 = _slicedToArray(closure_7(), 1)[0];
   let tmp6 = null;
   if (0 !== first.length) {
@@ -61,13 +61,13 @@ const memoResult = react.memo(function ActiveSpeakerTooltip(channel) {
       const obj2 = { accessibilityRole: "button", style: tmp.container, onPress: tmp5, children: closure_9(View, obj3) };
       obj3 = { style: tmp.participantItemContainer, children: items2 };
       const obj4 = { style: tmp.participantAvatarContainer, children: closure_8(tmp11, obj5) };
-      const PressableOpacity = tmp2(6951).PressableOpacity;
+      const PressableOpacity = tmp2(6961).PressableOpacity;
       obj5 = { namesStyle: tmp.participantAvatarText, users: first, withNames: true, channelId: channel.id, guildId: channel.getGuildId() };
       tmp11 = UserSummaryItemDefault;
       items2 = [closure_8(View, obj4), ];
       const obj6 = { style: tmp.participantNameplateContainer, children: closure_8(Text, obj7) };
       obj7 = { style: tmp.participantNameplateSpeakingText, variant: "body-xs/medium", color: "text-default", children: intl.format(channel(1114).t["+dia6l"], obj8) };
-      Text = tmp2(5846).Text;
+      Text = tmp2(5855).Text;
       intl = tmp2(1114).intl;
       obj8 = { count: first.length };
       items2[1] = closure_8(View, obj6);

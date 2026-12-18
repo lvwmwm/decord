@@ -1,8 +1,8 @@
-// Module ID: 8043
-// Function ID: 8044
+// Module ID: 8057
+// Function ID: 8058
 // Dependencies: [2]
 
-// Module 8043
+// Module 8057
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/connections/ps_link_landing.png.js");

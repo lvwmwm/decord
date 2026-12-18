@@ -1,13 +1,13 @@
-// Module ID: 9711
-// Function ID: 9712
+// Module ID: 9727
+// Function ID: 9728
 // Name: DiscoverableGuildsStore
-// Dependencies: [502, 9099, 504, 1258, 572, 2]
+// Dependencies: [502, 9115, 504, 1258, 572, 2]
 
-// Module 9711 (DiscoverableGuildsStore)
+// Module 9727 (DiscoverableGuildsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import GuildDiscoveryUtils from "GuildDiscoveryUtils" /* 9099 */;
+import GuildDiscoveryUtils from "GuildDiscoveryUtils" /* 9115 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 

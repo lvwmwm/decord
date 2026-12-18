@@ -1,19 +1,19 @@
-// Module ID: 7743
-// Function ID: 7744
+// Module ID: 7753
+// Function ID: 7754
 // Name: ActionSheetHeaderBar
-// Dependencies: [19, 17, 21, 5315, 575, 1114, 1502, 5837, 5829, 2]
+// Dependencies: [19, 17, 21, 5327, 575, 1114, 1502, 5846, 5838, 2]
 // Exports: ActionSheetHeaderBar
 
-// Module 7743 (ActionSheetHeaderBar)
+// Module 7753 (ActionSheetHeaderBar)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5829 */;
-import useToken from "useToken" /* 5837 */;
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5838 */;
+import useToken from "useToken" /* 5846 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5315 */;
+import createStyles from "createStyles" /* 5327 */;
 import size_mod from "module_2" /* 2 */;
 
 let c3;

@@ -1,17 +1,17 @@
-// Module ID: 16845
-// Function ID: 16846
+// Module ID: 16967
+// Function ID: 16968
 // Name: useHexagonCampaignDisplayNameStyleToggle
-// Dependencies: [5, 32, 19, 1391, 5340, 8808, 6632, 5343, 5855, 8806, 16724, 2]
+// Dependencies: [5, 32, 19, 1391, 5352, 8823, 6642, 5355, 5864, 8821, 16846, 2]
 // Exports: useHexagonCampaignDisplayNameStyleToggle
 
-// Module 16845 (useHexagonCampaignDisplayNameStyleToggle)
-import useDisplayNameStylesDefault from "useDisplayNameStyles" /* 6632 */;
-import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8806 */;
+// Module 16967 (useHexagonCampaignDisplayNameStyleToggle)
+import useDisplayNameStylesDefault from "useDisplayNameStyles" /* 6642 */;
+import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8821 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1391 */;
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5340 */;
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5352 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -35,14 +35,14 @@ export function useHexagonCampaignDisplayNameStyleToggle(user, showEnrollmentErr
   const tmp3 = useDisplayNameStylesDefault(obj2);
   let result = null != tmp3;
   if (result) {
-    const tmpResult = tmp(5343);
+    const tmpResult = tmp(5355);
     result = tmpResult.isHexagonCampaignDisplayNameStyle(tmp3);
   }
   let tmp5 = _slicedToArray(react.useState(false), 2);
   [tmp6, importDefault] = tmp5;
   dependencyMap = react.useRef(false);
   _asyncToGenerator = react.useRef(true);
-  const tmpResult2 = tmp(5855);
+  const tmpResult2 = tmp(5864);
   const unmountEffect = tmpResult2.useUnmountEffect(() => {
     closure_3.current = false;
   });
@@ -162,7 +162,7 @@ export function useHexagonCampaignDisplayNameStyleToggle(user, showEnrollmentErr
       const tmp5 = require;
       if (null != displayNameStyles) {
         tmp8 = null;
-        const tmp5Result = tmp5(5343);
+        const tmp5Result = tmp5(5355);
         if (!tmp5Result.isHexagonCampaignDisplayNameStyle(displayNameStyles)) {
           tmp8 = displayNameStyles;
         }

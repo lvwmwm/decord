@@ -1,28 +1,28 @@
-// Module ID: 18562
-// Function ID: 18563
+// Module ID: 18668
+// Function ID: 18669
 // Name: ChannelItem
-// Dependencies: [109, 19, 17, 5707, 5257, 1391, 1071, 5173, 6186, 21, 5315, 575, 6188, 13533, 1418, 6042, 18563, 6885, 6840, 504, 1189, 6823, 18564, 5943, 1100, 2]
+// Dependencies: [109, 19, 17, 5716, 5269, 1391, 1071, 5185, 6196, 21, 5327, 575, 6198, 13556, 1418, 6051, 18669, 6895, 6850, 504, 1189, 6833, 18670, 5952, 1100, 2]
 
-// Module 18562 (ChannelItem)
+// Module 18668 (ChannelItem)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1100 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
-import ChannelConstants from "ChannelConstants" /* 5173 */;
-import ReadStateConstants from "ReadStateConstants" /* 6186 */;
-import LegacyTokens from "LegacyTokens" /* 6188 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6840 */;
-import BookCheckIcon2 from "BookCheckIcon" /* 6885 */;
-import BaseChannelItem from "BaseChannelItem" /* 13533 */;
-import AssetRegistryDefault from "AssetRegistry" /* 18563 */;
+import ChannelConstants from "ChannelConstants" /* 5185 */;
+import ReadStateConstants from "ReadStateConstants" /* 6196 */;
+import LegacyTokens from "LegacyTokens" /* 6198 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6850 */;
+import BookCheckIcon2 from "BookCheckIcon" /* 6895 */;
+import BaseChannelItem from "BaseChannelItem" /* 13556 */;
+import AssetRegistryDefault from "AssetRegistry" /* 18669 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
-import PresenceStore from "PresenceStore" /* 5707 */;
-import RelationshipStore from "RelationshipStore" /* 5257 */;
+import PresenceStore from "PresenceStore" /* 5716 */;
+import RelationshipStore from "RelationshipStore" /* 5269 */;
 import UserStore from "UserStore" /* 1391 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -94,7 +94,7 @@ function ChannelIcon(arg0) {
       const tmp5 = importDefault;
       if (null != channelIconSource) {
         const obj5 = { style: tmp.groupDmAvatar, source: channelIconSource };
-        return map1(tmp5(6042), obj5);
+        return map1(tmp5(6051), obj5);
       }
     }
     if (tmp2) {
@@ -113,7 +113,7 @@ function ChannelIcon(arg0) {
     }
     const obj8 = { mode: tmp3, source: tmp13, isChannelLive, style: channelIconLive };
     channelIconLive = undefined;
-    const BaseChannelIcon = tmp10(13533).BaseChannelIcon;
+    const BaseChannelIcon = tmp10(13556).BaseChannelIcon;
     const tmp17 = map1;
     if (isChannelLive) {
       channelIconLive = tmp.channelIconLive;

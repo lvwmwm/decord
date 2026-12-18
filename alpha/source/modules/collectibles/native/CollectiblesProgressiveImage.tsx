@@ -1,15 +1,15 @@
-// Module ID: 18267
-// Function ID: 18268
+// Module ID: 18381
+// Function ID: 18382
 // Name: CollectiblesProgressiveImage
-// Dependencies: [19, 17, 21, 1661, 6042, 5872, 2]
+// Dependencies: [19, 17, 21, 1661, 6051, 5881, 2]
 // Exports: CollectiblesProgressiveImage
 
-// Module 18267 (CollectiblesProgressiveImage)
+// Module 18381 (CollectiblesProgressiveImage)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import _mod1661 from "module_1661" /* 1661 */;
-import timing_timing from "timing/timing" /* 5872 */;
-import FastImageDefault from "FastImage" /* 6042 */;
+import timing_timing from "timing/timing" /* 5881 */;
+import FastImageDefault from "FastImage" /* 6051 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,17 +1,17 @@
-// Module ID: 12537
-// Function ID: 12538
+// Module ID: 12567
+// Function ID: 12568
 // Name: ModalStepIndicator
-// Dependencies: [19, 17, 21, 5315, 575, 1661, 5837, 5857, 1114, 2267, 2]
+// Dependencies: [19, 17, 21, 5327, 575, 1661, 5846, 5866, 1114, 2275, 2]
 // Exports: ModalStepIndicator
 
-// Module 12537 (ModalStepIndicator)
+// Module 12567 (ModalStepIndicator)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
-import _modDef2267 from "module_2267" /* 2267 */;
-import spring_spring from "spring/spring" /* 5857 */;
+import _modDef2275 from "module_2275" /* 2275 */;
+import spring_spring from "spring/spring" /* 5866 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5315 */;
+import createStyles from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -49,10 +49,10 @@ function StepPill(isActive) {
     num2 = 1;
   }
   sharedValue = useSharedValue(num2);
-  const tmp6Result = isActive(5837);
+  const tmp6Result = isActive(5846);
   const token = tmp6Result.useToken(TEXT_BRAND);
   let items = [isActive, sharedValue];
-  const tmp6Result3 = isActive(5837);
+  const tmp6Result3 = isActive(5846);
   const token1 = tmp6Result3.useToken(BACKGROUND_MOD_STRONG);
   const effect = react.useEffect(() => {
     let num = 0;
@@ -132,7 +132,7 @@ export function ModalStepIndicator(arg0) {
     } else {
       const intl = intl2.intl;
       const range = { min: 1, max: totalSteps, now: currentStep + 1 };
-      return <View accessible accessibilityRole="progressbar" accessibilityLabel={intl.string(_modDef2267.KUwsC0)} accessibilityValue={range} importantForAccessibility="yes" style={tmp.container}>{items}</View>;
+      return <View accessible accessibilityRole="progressbar" accessibilityLabel={intl.string(_modDef2275.KUwsC0)} accessibilityValue={range} importantForAccessibility="yes" style={tmp.container}>{items}</View>;
     }
   }
 }

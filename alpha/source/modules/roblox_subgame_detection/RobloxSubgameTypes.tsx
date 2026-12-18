@@ -1,10 +1,10 @@
-// Module ID: 6026
-// Function ID: 6027
+// Module ID: 6035
+// Function ID: 6036
 // Name: RobloxSubgameTypes
 // Dependencies: [2]
 // Exports: ROBLOX_DEFERRED_WEB_URL
 
-// Module 6026 (RobloxSubgameTypes)
+// Module 6035 (RobloxSubgameTypes)
 import size from "module_2" /* 2 */;
 
 class ROBLOX_PROTOCOL_URL {

@@ -1,26 +1,26 @@
-// Module ID: 10149
-// Function ID: 10150
+// Module ID: 10167
+// Function ID: 10168
 // Name: ChatItem
-// Dependencies: [32, 19, 17, 5316, 1071, 8502, 21, 575, 10150, 1087, 10151, 6712, 10152, 5315, 1382, 8783, 5837, 671, 5873, 2]
+// Dependencies: [32, 19, 17, 5328, 1071, 8517, 21, 575, 10168, 1087, 10169, 6722, 10170, 5327, 1382, 8798, 5846, 671, 5882, 2]
 // Exports: default
 
-// Module 10149 (ChatItem)
+// Module 10167 (ChatItem)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import Constants from "Constants" /* 1071 */;
 import MessageTypes2 from "MessageTypes" /* 1087 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import isSystemMessageDefault from "isSystemMessage" /* 6712 */;
-import AutoModerationSystemMessageViewNativeComponent from "AutoModerationSystemMessageViewNativeComponent" /* 10150 */;
-import MessageViewNativeComponent from "MessageViewNativeComponent" /* 10151 */;
-import SystemMessageViewNativeComponent from "SystemMessageViewNativeComponent" /* 10152 */;
+import isSystemMessageDefault from "isSystemMessage" /* 6722 */;
+import AutoModerationSystemMessageViewNativeComponent from "AutoModerationSystemMessageViewNativeComponent" /* 10168 */;
+import MessageViewNativeComponent from "MessageViewNativeComponent" /* 10169 */;
+import SystemMessageViewNativeComponent from "SystemMessageViewNativeComponent" /* 10170 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore_mod from "AccessibilityStore" /* 5316 */;
-import RowGeneratorConstants from "RowGeneratorConstants" /* 8502 */;
+import AccessibilityStore_mod from "AccessibilityStore" /* 5328 */;
+import RowGeneratorConstants from "RowGeneratorConstants" /* 8517 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5315 */;
+import createStyles from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -28,7 +28,7 @@ let c9;
 let metroImportAll;
 let tmp;
 let unpackModuleId;
-const RowGeneratorTypes = tmp(8783);
+const RowGeneratorTypes = tmp(8798);
 function DCDChatItem(message) {
   let tmp3Result;
   message = message.message;

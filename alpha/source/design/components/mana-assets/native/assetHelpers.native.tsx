@@ -1,10 +1,10 @@
-// Module ID: 7042
-// Function ID: 7043
+// Module ID: 7052
+// Function ID: 7053
 // Name: react-native
 // Dependencies: [17, 2]
 // Exports: getAssetResizeMode, getAssetSizeStyle, getAssetSource
 
-// Module 7042 (react-native)
+// Module 7052 (react-native)
 import react_native from "react-native" /* 17 */;
 import size_mod from "module_2" /* 2 */;
 

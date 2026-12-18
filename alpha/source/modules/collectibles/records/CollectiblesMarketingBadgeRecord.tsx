@@ -1,10 +1,10 @@
-// Module ID: 8457
-// Function ID: 8458
+// Module ID: 8472
+// Function ID: 8473
 // Name: CollectiblesMarketingBadgeRecord
-// Dependencies: [8458, 2]
+// Dependencies: [8473, 2]
 
-// Module 8457 (CollectiblesMarketingBadgeRecord)
-import CollectiblesMarketingType from "CollectiblesMarketingType" /* 8458 */;
+// Module 8472 (CollectiblesMarketingBadgeRecord)
+import CollectiblesMarketingType from "CollectiblesMarketingType" /* 8473 */;
 import size from "module_2" /* 2 */;
 
 class CollectiblesMarketingBadgeRecord {

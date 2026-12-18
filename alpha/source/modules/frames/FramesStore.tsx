@@ -1,17 +1,17 @@
-// Module ID: 5506
-// Function ID: 5507
+// Module ID: 5508
+// Function ID: 5509
 // Name: FramesStore
-// Dependencies: [5507, 5509, 1082, 5510, 1383, 504, 5513, 5514, 572, 2]
+// Dependencies: [5509, 5511, 1082, 5512, 1383, 504, 5515, 5516, 572, 2]
 
-// Module 5506 (FramesStore)
+// Module 5508 (FramesStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1082 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5509 */;
-import getURLForApplicationDefault from "getURLForApplication" /* 5510 */;
-import EmbeddedAppTypes from "EmbeddedAppTypes" /* 5513 */;
-import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5514 */;
-import FramesConstants from "FramesConstants" /* 5507 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5511 */;
+import getURLForApplicationDefault from "getURLForApplication" /* 5512 */;
+import EmbeddedAppTypes from "EmbeddedAppTypes" /* 5515 */;
+import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5516 */;
+import FramesConstants from "FramesConstants" /* 5509 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -54,9 +54,9 @@ class FramesStoreClass extends Store {
     const pageLoaded = metroImportAll(value) && value.data.iframeId === iframeId && value.data.pageLoaded;
     return pageLoaded;
   }
-  getFrame(frameId) {
-    if (null != frameId) {
-      return map.get(frameId);
+  getFrame(arg0) {
+    if (null != arg0) {
+      return map.get(arg0);
     }
   }
   isFramePooled(frameId) {

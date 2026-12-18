@@ -1,19 +1,19 @@
-// Module ID: 16037
-// Function ID: 16038
+// Module ID: 16161
+// Function ID: 16162
 // Name: conjureServerWidgetConsent
-// Dependencies: [5, 7939, 15126, 1391, 10923, 16038, 7943, 15131, 15134, 1114, 15133, 4454, 1245, 15243, 5963, 7984, 1383, 2]
+// Dependencies: [5, 7953, 15157, 1391, 10941, 16162, 7957, 15162, 15165, 1114, 15164, 4462, 1245, 15272, 5972, 7998, 1383, 2]
 // Exports: addOwnConjureWidgetToProfile, getConjureServerWidgetConsentRequest, isLoadedProfile, isTurningOnConjureServerWidget
 
-// Module 16037 (conjureServerWidgetConsent)
+// Module 16161 (conjureServerWidgetConsent)
 import intl2 from "intl" /* 1114 */;
 import URLUtilsDefault from "URLUtils" /* 1383 */;
-import UserWidgetLimits from "UserWidgetLimits" /* 15133 */;
-import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 15134 */;
+import UserWidgetLimits from "UserWidgetLimits" /* 15164 */;
+import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 15165 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserProfileStore from "UserProfileStore" /* 7939 */;
-import WidgetStore from "WidgetStore" /* 15126 */;
+import UserProfileStore from "UserProfileStore" /* 7953 */;
+import WidgetStore from "WidgetStore" /* 15157 */;
 import UserStore from "UserStore" /* 1391 */;
-import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 10923 */;
+import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 10941 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

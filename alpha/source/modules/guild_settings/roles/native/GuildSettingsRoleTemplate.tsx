@@ -1,28 +1,28 @@
-// Module ID: 20942
-// Function ID: 20943
+// Module ID: 20988
+// Function ID: 20989
 // Name: GuildSettingsRoleTemplate
-// Dependencies: [32, 19, 17, 5316, 5179, 20938, 1071, 21, 5315, 575, 7411, 1502, 5829, 1661, 1259, 5706, 9018, 6951, 5846, 10604, 1189, 12111, 5860, 1114, 2]
+// Dependencies: [32, 19, 17, 5328, 5191, 20984, 1071, 21, 5327, 575, 7421, 1502, 5838, 1661, 1259, 5715, 9033, 6961, 5855, 10622, 1189, 12141, 5869, 1114, 2]
 // Exports: default
 
-// Module 20942 (GuildSettingsRoleTemplate)
+// Module 20988 (GuildSettingsRoleTemplate)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5706 */;
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5829 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import useIsWindowLargeDefault from "useIsWindowLarge" /* 7411 */;
-import AssetRegistryDefault from "AssetRegistry" /* 12111 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5715 */;
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5838 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import useIsWindowLargeDefault from "useIsWindowLarge" /* 7421 */;
+import AssetRegistryDefault from "AssetRegistry" /* 12141 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5316 */;
-import GuildStore from "GuildStore" /* 5179 */;
-import GuildSettingsRoleConstants from "GuildSettingsRoleConstants" /* 20938 */;
+import AccessibilityStore from "AccessibilityStore" /* 5328 */;
+import GuildStore from "GuildStore" /* 5191 */;
+import GuildSettingsRoleConstants from "GuildSettingsRoleConstants" /* 20984 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size_mod from "module_2" /* 2 */;
 
 let title;
@@ -42,8 +42,8 @@ let tmp11;
 let tmp2;
 let unpackModuleId;
 const _mod1661 = tmp11(1661);
-const _modDef9018 = tmp2(9018);
-const PaginationDefault = tmp2(10604);
+const _modDef9033 = tmp2(9033);
+const PaginationDefault = tmp2(10622);
 let _slicedToArray = _slicedToArray_mod;
 ({ View: hasOwnProperty, Dimensions, ScrollView: metroRequire } = react_native);
 ({ PermissionTemplateTypes: c9, PermissionTemplates: c10, DEFAULT_TEMPLATE_TYPE: unpackModuleId } = GuildSettingsRoleConstants);
@@ -173,7 +173,7 @@ export default function GuildSettingsRoleTemplate(arg0) {
   const values = Object.values(closure_10);
   let obj3 = { ref, style: tmp.container, children: items5 };
   let obj4 = { style: tmp.sliderContainer, children: items4 };
-  let obj5 = { accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: closure_14(_modDef9018, obj6) };
+  let obj5 = { accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: closure_14(_modDef9033, obj6) };
   obj6 = { maximumValue: values.length - 1, minimumTrackTintColor: values[value].color, minimumValue: constants.COSMETIC, onSlidingComplete: updateLevel, style: tmp.slider, thumbTintColor: values[value].color, value, accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no" };
   items4 = [closure_14(ref1, obj5), ];
   let obj7 = {

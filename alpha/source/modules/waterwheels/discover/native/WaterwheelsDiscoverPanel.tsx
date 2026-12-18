@@ -1,28 +1,28 @@
-// Module ID: 18730
-// Function ID: 18731
+// Module ID: 18837
+// Function ID: 18838
 // Name: WaterwheelsDiscoverPanel
-// Dependencies: [5, 32, 19, 17, 1249, 9072, 502, 1391, 9085, 1071, 21, 575, 5315, 5755, 18731, 18736, 9088, 17374, 18752, 9084, 18755, 18761, 1502, 5867, 9086, 8354, 18764, 18765, 7712, 18791, 18792, 1114, 2700, 9082, 504, 18771, 18496, 12295, 1245, 2]
+// Dependencies: [5, 32, 19, 17, 1249, 9087, 502, 1391, 9100, 1071, 21, 575, 5327, 5764, 15558, 18838, 9103, 17492, 18850, 9099, 18853, 18859, 1502, 5876, 9101, 8369, 18862, 18863, 7722, 18868, 18869, 1114, 2708, 9097, 504, 15517, 18602, 12325, 1245, 2]
 // Exports: default
 
-// Module 18730 (WaterwheelsDiscoverPanel)
+// Module 18837 (WaterwheelsDiscoverPanel)
 import nativeDefault from "native" /* 575 */;
-import openUserSettings from "openUserSettings" /* 8354 */;
-import WaterwheelsDiscoverContentTypesExperiment from "WaterwheelsDiscoverContentTypesExperiment" /* 9086 */;
-import useWaterwheelsDiscoverAnalytics from "useWaterwheelsDiscoverAnalytics" /* 18761 */;
-import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 18771 */;
-import WaterwheelsDiscoverStatusDefault from "WaterwheelsDiscoverStatus" /* 18792 */;
+import openUserSettings from "openUserSettings" /* 8369 */;
+import WaterwheelsDiscoverContentTypesExperiment from "WaterwheelsDiscoverContentTypesExperiment" /* 9101 */;
+import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 15517 */;
+import useWaterwheelsDiscoverAnalytics from "useWaterwheelsDiscoverAnalytics" /* 18859 */;
+import WaterwheelsDiscoverStatusDefault from "WaterwheelsDiscoverStatus" /* 18869 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
-import ICYMIStore from "ICYMIStore" /* 9072 */;
+import ICYMIStore from "ICYMIStore" /* 9087 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import UserStore from "UserStore" /* 1391 */;
-import InterestPickerSessionStore from "InterestPickerSessionStore" /* 9085 */;
+import InterestPickerSessionStore from "InterestPickerSessionStore" /* 9100 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -773,7 +773,7 @@ export default function WaterwheelsDiscoverPanel(style) {
   let waterwheelsDiscoverEnabled;
   style = style.style;
   let tmp = closure_22();
-  let obj = waterwheelsDiscoverEnabled(9082);
+  let obj = waterwheelsDiscoverEnabled(9097);
   waterwheelsDiscoverEnabled = obj.useWaterwheelsDiscoverEnabled(WaterwheelsDiscoverPanel_str);
   const items = [AuthenticationStore, UserStore, ApexExperimentStore];
   const obj2 = waterwheelsDiscoverEnabled(504);
@@ -796,11 +796,11 @@ export default function WaterwheelsDiscoverPanel(style) {
   }, items1);
   const obj3 = { style, children: tmp7Result };
   tmp7Result = null;
-  const tmp8 = gateReady(18496);
+  const tmp8 = gateReady(18602);
   if (waterwheelsDiscoverEnabled) {
     const obj4 = { style: tmp.content, children: closure_15(ErrorBoundary, obj5, userId) };
     obj5 = {
-      onReset: waterwheelsDiscoverEnabled(18755).retryWaterwheelsDiscover,
+      onReset: waterwheelsDiscoverEnabled(18853).retryWaterwheelsDiscover,
       onError(arg0) {
           const obj = gateReady(dependencyMap[38]);
           return obj.captureException(arg0, { tags: { feature: "waterwheels_discover" } });
@@ -811,7 +811,7 @@ export default function WaterwheelsDiscoverPanel(style) {
         },
       children: closure_15(WaterwheelsDiscoverFeed, obj6)
     };
-    ErrorBoundary = tmp2(12295).ErrorBoundary;
+    ErrorBoundary = tmp2(12325).ErrorBoundary;
     obj6 = { enabled: waterwheelsDiscoverEnabled };
     tmp7Result = tmp7(closure_7, obj4);
   }

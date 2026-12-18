@@ -1,18 +1,18 @@
-// Module ID: 14101
-// Function ID: 14102
+// Module ID: 14124
+// Function ID: 14125
 // Name: WishlistViewMoreCard
-// Dependencies: [19, 17, 21, 5315, 575, 1114, 14096, 5846, 2]
+// Dependencies: [19, 17, 21, 5327, 575, 1114, 14119, 5855, 2]
 // Exports: default
 
-// Module 14101 (WishlistViewMoreCard)
+// Module 14124 (WishlistViewMoreCard)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import WishlistItemCardDefault from "WishlistItemCard" /* 14096 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import WishlistItemCardDefault from "WishlistItemCard" /* 14119 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5315 */;
+import createStyles from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 let c3;

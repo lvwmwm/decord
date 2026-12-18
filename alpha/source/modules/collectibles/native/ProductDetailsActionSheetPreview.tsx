@@ -1,21 +1,21 @@
-// Module ID: 8962
-// Function ID: 8963
+// Module ID: 8977
+// Function ID: 8978
 // Name: ProductDetailsActionSheetPreview
-// Dependencies: [17, 21, 5315, 575, 8963, 2120, 8964, 8966, 2]
+// Dependencies: [17, 21, 5327, 575, 8978, 2120, 8979, 8981, 2]
 // Exports: default
 
-// Module 8962 (ProductDetailsActionSheetPreview)
+// Module 8977 (ProductDetailsActionSheetPreview)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2120 */;
-import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8963 */;
-import createStyles from "createStyles" /* 5315 */;
+import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8978 */;
+import createStyles from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
 let tmp2;
-const BundleProductDetailsActionSheetPreviewDefault = tmp2(8964);
+const BundleProductDetailsActionSheetPreviewDefault = tmp2(8979);
 const View = react_native.View;
 const jsx = Fragment.jsx;
 const obj = { previewContainer: { flex: 1 }, previewDivider: obj2 };

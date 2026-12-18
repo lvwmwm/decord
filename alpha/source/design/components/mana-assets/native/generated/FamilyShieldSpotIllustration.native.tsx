@@ -1,26 +1,26 @@
-// Module ID: 12822
-// Function ID: 12823
+// Module ID: 12852
+// Function ID: 12853
 // Name: FamilyShieldSpotIllustration
-// Dependencies: [19, 21, 12823, 12824, 12825, 7042, 6042, 2]
+// Dependencies: [19, 21, 12853, 12854, 12855, 7052, 6051, 2]
 // Exports: FamilyShieldSpotIllustration
 
-// Module 12822 (FamilyShieldSpotIllustration)
+// Module 12852 (FamilyShieldSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7042 */;
-import _modDef12823 from "module_12823" /* 12823 */;
-import _modDef12824 from "module_12824" /* 12824 */;
-import _modDef12825 from "module_12825" /* 12825 */;
+import react_native from "react-native" /* 7052 */;
+import _modDef12853 from "module_12853" /* 12853 */;
+import _modDef12854 from "module_12854" /* 12854 */;
+import _modDef12855 from "module_12855" /* 12855 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef12823 };
+let obj2 = { uri: _modDef12853 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef12824 };
+let obj3 = { uri: _modDef12854 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef12825 };
-({ uri: _modDef12825 });
+obj[3] = { uri: _modDef12855 };
+({ uri: _modDef12855 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/FamilyShieldSpotIllustration.native.tsx");
 

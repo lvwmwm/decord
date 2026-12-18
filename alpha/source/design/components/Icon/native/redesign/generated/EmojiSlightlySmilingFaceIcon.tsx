@@ -1,14 +1,14 @@
-// Module ID: 12855
-// Function ID: 12856
+// Module ID: 12885
+// Function ID: 12886
 // Name: EmojiSlightlySmilingFaceIcon
-// Dependencies: [19, 21, 575, 6041, 12856, 2]
+// Dependencies: [19, 21, 575, 6050, 12886, 2]
 // Exports: EmojiSlightlySmilingFaceIcon
 
-// Module 12855 (EmojiSlightlySmilingFaceIcon)
+// Module 12885 (EmojiSlightlySmilingFaceIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6041 */;
-import AssetRegistry from "AssetRegistry" /* 12856 */;
+import BaseIconImage2 from "BaseIconImage" /* 6050 */;
+import AssetRegistry from "AssetRegistry" /* 12886 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

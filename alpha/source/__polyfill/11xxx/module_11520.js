@@ -1,9 +1,9 @@
 // Module ID: 11520
 // Function ID: 11521
-// Dependencies: [41, 42, 93, 95, 98, 11391]
+// Dependencies: [41, 42, 93, 95, 98, 11415]
 
 // Module 11520
-import _mod11391 from "module_11391" /* 11391 */;
+import _mod11415 from "module_11415" /* 11415 */;
 import _classCallCheck from "_classCallCheck" /* 41 */;
 import _createClass from "_createClass" /* 42 */;
 import map from "_possibleConstructorReturn" /* 93 */;
@@ -42,12 +42,12 @@ if (!fn) {
     return tmp2;
   };
 }
-class ESMergeDateRangeRefiner {
+class ZHHansMergeDateTimeRefiner {
   constructor() {
     let constructResult;
     const self = this;
-    _classCallCheck(this, ESMergeDateRangeRefiner);
-    const obj = _getPrototypeOf(ESMergeDateRangeRefiner);
+    _classCallCheck(this, ZHHansMergeDateTimeRefiner);
+    const obj = _getPrototypeOf(ZHHansMergeDateTimeRefiner);
     const tmp2 = _getPrototypeOf;
     const tmp3 = map;
     if (_isNativeReflectConstruct()) {
@@ -59,13 +59,13 @@ class ESMergeDateRangeRefiner {
     return tmp3(self, constructResult);
   }
 }
-_inherits(ESMergeDateRangeRefiner, fn(_mod11391).default);
+_inherits(ZHHansMergeDateTimeRefiner, fn(_mod11415).default);
 const entry = {
   key: "patternBetween",
   value: function patternBetween() {
-    return /^\s*(?:-)\s*$/i;
+    return /^\s*$/i;
   }
 };
 const items = [entry];
 
-export default _createClass(ESMergeDateRangeRefiner, items);
+export default _createClass(ZHHansMergeDateTimeRefiner, items);

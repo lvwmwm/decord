@@ -1,94 +1,141 @@
 // Module ID: 11521
 // Function ID: 11522
-// Dependencies: [41, 42, 93, 95, 98, 11373, 11517, 11374, 11380]
+// Dependencies: [11522, 11524, 11526, 11527, 11528, 11529, 11530, 11531, 11532, 11533, 11534, 11390, 11397, 11399, 11423, 11535, 11430]
+// Exports: createCasualConfiguration, parse, parseDate
 
 // Module 11521
-import repeatedTimeunitPattern from "repeatedTimeunitPattern" /* 11373 */;
-import findMostLikelyADYear from "findMostLikelyADYear" /* 11374 */;
-import AbstractParserWithWordBoundaryChecking from "AbstractParserWithWordBoundaryChecking" /* 11380 */;
-import _mod11517 from "module_11517" /* 11517 */;
-import _classCallCheck from "_classCallCheck" /* 41 */;
-import _createClass from "_createClass" /* 42 */;
-import c3 from "_possibleConstructorReturn" /* 93 */;
-import _getPrototypeOf from "_getPrototypeOf" /* 95 */;
-import _inherits from "_inherits" /* 98 */;
+import _mod11423 from "module_11423" /* 11423 */;
+import includeCommonConfiguration2 from "includeCommonConfiguration" /* 11430 */;
+import _mod11522 from "module_11522" /* 11522 */;
+import _mod11524 from "module_11524" /* 11524 */;
+import _mod11526 from "module_11526" /* 11526 */;
+import _mod11527 from "module_11527" /* 11527 */;
+import _mod11528 from "module_11528" /* 11528 */;
+import _mod11529 from "module_11529" /* 11529 */;
+import _mod11530 from "module_11530" /* 11530 */;
+import _mod11531 from "module_11531" /* 11531 */;
+import _mod11532 from "module_11532" /* 11532 */;
+import _mod11533 from "module_11533" /* 11533 */;
+import _mod11534 from "module_11534" /* 11534 */;
+import _mod11535 from "module_11535" /* 11535 */;
+import { Chrono } from "module_11390" /* 11390 */;
 
-function _isNativeReflectConstruct() {
-  try {
-    const _Boolean = Boolean;
-    const _Reflect = Reflect;
-    const _Boolean2 = Boolean;
-    let closure_0 = !valueOf.call(Reflect.construct(Boolean, [], () => {
+const require = globalThis.__r;
 
-    }));
-    _isNativeReflectConstruct = function _isNativeReflectConstruct() {
-      return closure_0;
-    };
-    return _isNativeReflectConstruct();
-  } catch (err) {
+function createConfiguration(flag) {
+  let items;
+  let items1;
+  if (flag === undefined) {
+    flag = true;
   }
+  const obj = { parsers: items, refiners: items1 };
+  const includeCommonConfiguration = includeCommonConfiguration2.includeCommonConfiguration;
+  items = [new module_11423.default(true), , , , , ];
+  new module_11423.default(true);
+  items[1] = new module_11522.default();
+  new module_11522.default();
+  items[2] = new module_11524.default();
+  new module_11524.default();
+  items[3] = new module_11533.default();
+  new module_11533.default();
+  items[4] = new module_11527.default(flag);
+  new module_11527.default(flag);
+  items[5] = new module_11528.default();
+  new module_11528.default();
+  items1 = [new module_11530.default(), ];
+  new module_11530.default();
+  items1[1] = new module_11529.default();
+  new module_11529.default();
+  return includeCommonConfiguration(obj, flag);
 }
-const matchAnyPatternResult = repeatedTimeunitPattern.matchAnyPattern(_mod11517.MONTH_DICTIONARY);
-const regExp = new RegExp("([0-9]{1,2})(?:\u00BA|\u00AA|\u00B0)?(?:\\s*(?:desde|de|\\-|\\\u2013|ao?|\\s)\\s*([0-9]{1,2})(?:\u00BA|\u00AA|\u00B0)?)?\\s*(?:de)?\\s*(?:-|/|\\s*(?:de|,)?\\s*)(" + matchAnyPatternResult + ")(?:\\s*(?:de|,)?\\s*(" + _mod11517.YEAR_PATTERN + "))?(?=\\W|$)", "i");
-class ESMonthNameLittleEndianParser {
-  constructor() {
-    let constructResult;
-    const self = this;
-    _classCallCheck(this, ESMonthNameLittleEndianParser);
-    const obj = _getPrototypeOf(ESMonthNameLittleEndianParser);
-    const tmp2 = _getPrototypeOf;
-    const tmp3 = c3;
-    if (_isNativeReflectConstruct()) {
-      const _Reflect = Reflect;
-      constructResult = Reflect.construct(obj, arguments, tmp2(self).constructor);
-    } else {
-      constructResult = obj(...arguments);
-    }
-    return tmp3(self, constructResult);
+const fn = this && this.__importDefault || ((__esModule) => {
+  let tmp2;
+  const tmp = __esModule;
+  if (!tmp) {
+    tmp2 = { default: __esModule };
+    const obj = { default: __esModule };
+  } else {
+    tmp2 = __esModule;
   }
+  return tmp2;
+});
+function createCasualConfiguration() {
+  const tmp = createConfiguration(false);
+  const parsers = tmp.parsers;
+  const unshift = parsers.unshift;
+  const _default = new module_11531.default();
+  unshift(_default);
+  const parsers1 = tmp.parsers;
+  const unshift2 = parsers1.unshift;
+  const _default1 = new module_11532.default();
+  unshift2(_default1);
+  const parsers2 = tmp.parsers;
+  const unshift3 = parsers2.unshift;
+  const _default2 = new module_11526.default();
+  unshift3(_default2);
+  const parsers3 = tmp.parsers;
+  const unshift4 = parsers3.unshift;
+  const _default3 = new module_11534.default();
+  unshift4(_default3);
+  const parsers4 = tmp.parsers;
+  const unshift5 = parsers4.unshift;
+  const _default4 = new module_11535.default();
+  unshift5(_default4);
+  return tmp;
 }
-_inherits(ESMonthNameLittleEndianParser, AbstractParserWithWordBoundaryChecking.AbstractParserWithWordBoundaryChecking);
-const entry = {
-  key: "innerPattern",
-  value: function innerPattern() {
-    return regExp;
-  }
-};
-const items = [
-  entry,
-  {
-    key: "innerExtract",
-    value: function innerExtract(createParsingResult, index) {
-      const parsingResult = createParsingResult.createParsingResult(index.index, index[0]);
-      const tmp4 = _mod11517.MONTH_DICTIONARY[index[3].toLowerCase(index[3])];
-      const parsed = parseInt(index[1]);
-      if (parsed > 31) {
-        index.index = index.index + index[1].length;
-        return null;
-      } else {
-        const start4 = parsingResult.start;
-        start4.assign("month", tmp4);
-        const start5 = parsingResult.start;
-        start5.assign("day", parsed);
-        if (index[4]) {
-          const start2 = parsingResult.start;
-          start2.assign("year", _mod11517.parseYear(index[4]));
-        } else {
-          const start = parsingResult.start;
-          start.imply("year", findMostLikelyADYear.findYearClosestToRef(createParsingResult.refDate, parsed, tmp4));
-        }
-        if (index[2]) {
-          const _parseInt = parseInt;
-          const start3 = parsingResult.start;
-          const parsed1 = parseInt(index[2]);
-          parsingResult.end = start3.clone();
-          const end = parsingResult.end;
-          end.assign("day", parsed1);
-        }
-        return parsingResult;
-      }
-    }
-  }
-];
+const module_11522 = fn(_mod11522);
+const module_11524 = fn(_mod11524);
+const module_11526 = fn(_mod11526);
+const module_11527 = fn(_mod11527);
+const module_11528 = fn(_mod11528);
+const module_11529 = fn(_mod11529);
+const module_11530 = fn(_mod11530);
+const module_11531 = fn(_mod11531);
+const module_11532 = fn(_mod11532);
+const module_11533 = fn(_mod11533);
+const module_11534 = fn(_mod11534);
+const module_11423 = fn(_mod11423);
+const module_11535 = fn(_mod11535);
+const configuration = createConfiguration(false);
+let parsers = configuration.parsers;
+let unshift = parsers.unshift;
+let _default = new module_11531.default();
+unshift(_default);
+let parsers1 = configuration.parsers;
+let unshift2 = parsers1.unshift;
+let _default1 = new module_11532.default();
+unshift2(_default1);
+let parsers2 = configuration.parsers;
+let unshift3 = parsers2.unshift;
+let _default2 = new module_11526.default();
+unshift3(_default2);
+let parsers3 = configuration.parsers;
+let unshift4 = parsers3.unshift;
+let _default3 = new module_11534.default();
+unshift4(_default3);
+let parsers4 = configuration.parsers;
+let unshift5 = parsers4.unshift;
+let _default4 = new module_11535.default();
+unshift5(_default4);
+const chrono = new Chrono(configuration);
+const chrono1 = new require("module_11390").Chrono(createConfiguration(true));
+const Chrono_export = require("module_11390").Chrono;
 
-export default _createClass(ESMonthNameLittleEndianParser, items);
+export function parse(arg0, arg1, arg2) {
+  const casual = exports.casual;
+  return casual.parse(arg0, arg1, arg2);
+}
+export function parseDate(arg0, arg1, arg2) {
+  const casual = exports.casual;
+  return casual.parseDate(arg0, arg1, arg2);
+}
+export { createCasualConfiguration };
+export { createConfiguration };
+export { Chrono_export as Chrono };
+export const ParsingResult = require("ReferenceWithTimezone").ParsingResult;
+export const ParsingComponents = require("ReferenceWithTimezone").ParsingComponents;
+export const ReferenceWithTimezone = require("ReferenceWithTimezone").ReferenceWithTimezone;
+export const Meridiem = require("Meridiem").Meridiem;
+export const Weekday = require("Meridiem").Weekday;
+export const casual = chrono;
+export const strict = chrono1;

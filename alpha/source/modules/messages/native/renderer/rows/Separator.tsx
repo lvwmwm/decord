@@ -1,15 +1,15 @@
-// Module ID: 15114
-// Function ID: 15115
+// Module ID: 15145
+// Function ID: 15146
 // Name: Separator
-// Dependencies: [8502, 5315, 575, 5481, 1258, 2]
+// Dependencies: [8517, 5327, 575, 5466, 1258, 2]
 // Exports: generateSeparatorRowData
 
-// Module 15114 (Separator)
+// Module 15145 (Separator)
 import nativeDefault from "native" /* 575 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import client_themes_ClientThemesUtils from "client_themes/ClientThemesUtils" /* 5481 */;
-import RowGeneratorConstants from "RowGeneratorConstants" /* 8502 */;
-import createStyles from "createStyles" /* 5315 */;
+import client_themes_ClientThemesUtils from "client_themes/ClientThemesUtils" /* 5466 */;
+import RowGeneratorConstants from "RowGeneratorConstants" /* 8517 */;
+import createStyles from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 let c2;

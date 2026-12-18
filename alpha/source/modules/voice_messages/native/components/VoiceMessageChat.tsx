@@ -1,23 +1,23 @@
-// Module ID: 13839
-// Function ID: 13840
+// Module ID: 13862
+// Function ID: 13863
 // Name: VoiceMessageChat
-// Dependencies: [32, 19, 17, 5316, 13182, 13183, 21, 1661, 5315, 575, 1382, 5857, 5863, 5872, 5837, 6698, 5846, 2]
+// Dependencies: [32, 19, 17, 5328, 13212, 13213, 21, 1661, 5327, 575, 1382, 5866, 5872, 5881, 5846, 6708, 5855, 2]
 
-// Module 13839 (VoiceMessageChat)
+// Module 13862 (VoiceMessageChat)
 import nativeDefault from "native" /* 575 */;
 import _mod1661 from "module_1661" /* 1661 */;
-import spring_spring from "spring/spring" /* 5857 */;
-import springPresets from "springPresets" /* 5863 */;
-import timing_timing from "timing/timing" /* 5872 */;
-import utils_TimeUtils from "utils/TimeUtils" /* 6698 */;
-import VoiceMessagesUIStore from "VoiceMessagesUIStore" /* 13182 */;
+import spring_spring from "spring/spring" /* 5866 */;
+import springPresets from "springPresets" /* 5872 */;
+import timing_timing from "timing/timing" /* 5881 */;
+import utils_TimeUtils from "utils/TimeUtils" /* 6708 */;
+import VoiceMessagesUIStore from "VoiceMessagesUIStore" /* 13212 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5316 */;
-import VoiceMessageConstants from "VoiceMessageConstants" /* 13183 */;
+import AccessibilityStore from "AccessibilityStore" /* 5328 */;
+import VoiceMessageConstants from "VoiceMessageConstants" /* 13213 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import PlatformUtils_mod from "PlatformUtils" /* 1382 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -189,7 +189,7 @@ function VoiceMessageStoreDuration(animationValue) {
   const items1 = [first];
   const effect1 = react.useEffect(() => {
     let flash;
-    const f144325 = (arg0) => !arg0;
+    const f144747 = (arg0) => !arg0;
     if (null != flash) {
       if (flash !== constants.ENDED) {
         let num = 1000;
@@ -201,10 +201,10 @@ function VoiceMessageStoreDuration(animationValue) {
           num = num2;
         }
         flash = function flash() {
-          closure_5(f144325);
+          closure_5(f144747);
           const timeout = setTimeout(flash, num);
         };
-        closure_5(f144325);
+        closure_5(f144747);
         const _setTimeout = setTimeout;
         let timeout = setTimeout(flash, num);
         return () => {
@@ -239,7 +239,7 @@ function DurationLabel(durationMillis) {
   const isRecordingActive = durationMillis.isRecordingActive;
   ({ animationValue, isCritical } = durationMillis);
   let tmp = closure_17();
-  let obj = durationMillis(5837);
+  let obj = durationMillis(5846);
   const tmp4 = maxDurationMillis;
   const items = [durationMillis, maxDurationMillis];
   const token = obj.useToken(maxDurationMillis(575).modules.mobile.VOICE_MESSAGE_DURATION_TEXT_STYLE);
@@ -284,7 +284,7 @@ function DurationLabel(durationMillis) {
   items5 = [closure_13(tmp12, { style: items4 }), ];
   const obj4 = { style: tmp.duration, variant: token, color: str, tabularNumbers: true, children: memo };
   str = "text-default";
-  const Text = tmp2(5846).Text;
+  const Text = tmp2(5855).Text;
   if (isCritical) {
     str = "text-feedback-critical";
   }
@@ -350,7 +350,7 @@ const memoResult = react.memo(function VoiceMessageChat(isRecording) {
   let sharedValue;
   ({ initialAnimation, backgroundColor, leftAccessory, rightAccessory } = isRecording);
   let tmp = closure_17();
-  let obj = isRecording(5837);
+  let obj = isRecording(5846);
   const token = obj.useToken(sharedValue(575).colors.MOBILE_VOICE_MESSAGE_RECORDING_SPINNER_COLOR);
   let obj2 = isRecording(1661);
   const tmp4 = sharedValue;
@@ -391,7 +391,7 @@ const memoResult = react.memo(function VoiceMessageChat(isRecording) {
   VoiceMessageChatTsx3.__initData = tmp10;
   const items3 = [closure_27, sharedValue1, , , ];
   const useAnimatedReaction = tmp9.useAnimatedReaction;
-  items3[2] = isRecording(5872).withTiming;
+  items3[2] = isRecording(5881).withTiming;
   items3[3] = quad;
   items3[4] = sharedValue;
   c0 = undefined;

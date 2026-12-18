@@ -1,10 +1,10 @@
-// Module ID: 6098
-// Function ID: 6099
+// Module ID: 6107
+// Function ID: 6108
 // Name: getAnalyticsDataForSKU
 // Dependencies: [2173, 1071, 2]
 // Exports: default
 
-// Module 6098 (getAnalyticsDataForSKU)
+// Module 6107 (getAnalyticsDataForSKU)
 import Constants from "Constants" /* 1071 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;
 import size from "module_2" /* 2 */;

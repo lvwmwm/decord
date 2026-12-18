@@ -1,24 +1,24 @@
-// Module ID: 9675
-// Function ID: 9676
+// Module ID: 9691
+// Function ID: 9692
 // Name: GameProfileSimilarGames
-// Dependencies: [19, 17, 9532, 21, 575, 5315, 9494, 9502, 9497, 1114, 9537, 9601, 9600, 9610, 9676, 1502, 7712, 9548, 2]
+// Dependencies: [19, 17, 9548, 21, 575, 5327, 9510, 9518, 9513, 1114, 9553, 9617, 9616, 9626, 9692, 1502, 7722, 9564, 2]
 // Exports: default
 
-// Module 9675 (GameProfileSimilarGames)
+// Module 9691 (GameProfileSimilarGames)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
-import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9497 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9502 */;
-import GameProfileConstants from "GameProfileConstants" /* 9532 */;
-import GameProfileHorizontalScrollViewDefault from "GameProfileHorizontalScrollView" /* 9548 */;
-import GameProfileSectionDefault from "GameProfileSection" /* 9600 */;
-import GameProfileSkeleton from "GameProfileSkeleton" /* 9601 */;
-import GameProfileSkeletonCardRowDefault from "GameProfileSkeletonCardRow" /* 9610 */;
-import useSimilarGamesDefault from "useSimilarGames" /* 9676 */;
+import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9513 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9518 */;
+import GameProfileConstants from "GameProfileConstants" /* 9548 */;
+import GameProfileHorizontalScrollViewDefault from "GameProfileHorizontalScrollView" /* 9564 */;
+import GameProfileSectionDefault from "GameProfileSection" /* 9616 */;
+import GameProfileSkeleton from "GameProfileSkeleton" /* 9617 */;
+import GameProfileSkeletonCardRowDefault from "GameProfileSkeletonCardRow" /* 9626 */;
+import useSimilarGamesDefault from "useSimilarGames" /* 9692 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size_mod from "module_2" /* 2 */;
 
 let importDefault;
@@ -108,7 +108,7 @@ let closure_16 = react.memo(function GameProfileSimilarGameSkeleton(cardWidth) {
 let closure_17 = react.memo(function GameProfileSimilarGamesSkeleton(cardWidth) {
   cardWidth = cardWidth.cardWidth;
   const tmp = closure_12();
-  const GameProfileSectionSkeleton = cardWidth(9600).GameProfileSectionSkeleton;
+  const GameProfileSectionSkeleton = cardWidth(9616).GameProfileSectionSkeleton;
   ({ contentContainerStyle: tmp.skeletonCards, children: Array.from({ length: 4 }, (arg0, arg1) => <closure_16 key={arg1} animationDelayMs={arg1 * GameProfileSkeleton.SKELETON_CARD_ANIMATION_DELAY_MS} cardWidth={cardWidth} />) });
   GameProfileSkeletonCardRowDefault;
   return <GameProfileSectionSkeleton style={tmp.container} headerStyle={tmp.header} showViewAllSkeleton={false} skeletonTitleWidth={124}>{null}</GameProfileSectionSkeleton>;
@@ -151,7 +151,7 @@ export default function GameProfileSimilarGames(trackAction) {
         snapToInterval: result + tmp5,
         maintainVisibleContentPosition
       });
-      const FlashList = trackAction(7712).FlashList;
+      const FlashList = trackAction(7722).FlashList;
       tmp7 = <tmp2Result style={null} headerStyle={null} title={intl.string(trackAction(1114).t["6rLyQB"])}>{null}</tmp2Result>;
     }
   }

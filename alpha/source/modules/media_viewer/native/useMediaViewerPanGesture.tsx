@@ -1,14 +1,14 @@
-// Module ID: 14941
-// Function ID: 14942
+// Module ID: 14972
+// Function ID: 14973
 // Name: useMediaViewerPanGesture
-// Dependencies: [19, 1661, 9003, 9002, 5857, 1714, 7430, 7109, 2]
+// Dependencies: [19, 1661, 9018, 9017, 5866, 1714, 7440, 7119, 2]
 // Exports: useMediaViewerPanGesture, useMediaViewerPanGestureConfig
 
-// Module 14941 (useMediaViewerPanGesture)
+// Module 14972 (useMediaViewerPanGesture)
 import _mod1714 from "module_1714" /* 1714 */;
-import spring_spring from "spring/spring" /* 5857 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7109 */;
-import useVideoControls from "useVideoControls" /* 9003 */;
+import spring_spring from "spring/spring" /* 5866 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7119 */;
+import useVideoControls from "useVideoControls" /* 9018 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -16,7 +16,7 @@ const require = globalThis.__r;
 let _require, dependencyMap, set;
 
 let tmp;
-const MediaViewerAnalyticsManager = tmp(9002);
+const MediaViewerAnalyticsManager = tmp(9017);
 let closure_4 = { damping: 15, mass: 1, stiffness: 250, overshootClamping: true };
 let closure_5 = { code: "(function useMediaViewerPanGestureTsx1(){let[scheduleOnRN,handleClose]=this.__closure;scheduleOnRN(handleClose);})" };
 let closure_6 = { code: "(function useMediaViewerPanGestureTsx2(){let[startY,translatePos,isInteracting]=this.__closure;startY.set(translatePos.get());isInteracting.set(true);})" };

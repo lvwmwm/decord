@@ -1,11 +1,10 @@
-// Module ID: 14039
-// Function ID: 14040
+// Module ID: 14062
+// Function ID: 14063
 // Name: useAutocompleter
-// Dependencies: [32, 19, 6804, 9119, 2]
+// Dependencies: [32, 19, 6814, 9135, 2]
 // Exports: default
 
-// Module 14039 (useAutocompleter)
-import _modDef9119 from "module_9119" /* 9119 */;
+// Module 14062 (useAutocompleter)
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -16,6 +15,7 @@ let _slicedToArray = _slicedToArray_mod;
 const result = size.fileFinishedImporting("modules/share/useAutocompleter.tsx");
 
 export default function useAutocompleter(searchOptions) {
+  let _undefined;
   let c1;
   let items2;
   let options;
@@ -23,12 +23,12 @@ export default function useAutocompleter(searchOptions) {
   searchOptions = searchOptions.searchOptions;
   dependencyMap = undefined;
   _slicedToArray = undefined;
-  let tmp = _slicedToArray(react.useState({ results: [], query: "" }), 2);
+  let tmp = _slicedToArray(react.useState({ results: [], query: "", isSearching: false }), 2);
   [tmp2, c1] = tmp;
-  const tmp3 = searchOptions(6804)(() => {
-    let obj = new _modDef9119((results, query) => {
-      const obj = { results, query };
-      closure_1_1(obj);
+  const tmp3 = searchOptions(6814)(() => {
+    let obj = new searchOptions(c1[3])((results, query) => {
+      obj = { results, query, isSearching: obj.isSearching };
+      c1(obj);
     });
     obj.setLimit(20);
     obj.search("");
@@ -46,18 +46,19 @@ export default function useAutocompleter(searchOptions) {
   }, items1);
   let obj = {
     search: react.useCallback((arg0) => {
+      let isSearching;
       let query;
       let resultTypes;
-      const f144376 = (item) => resultTypes2.has(item);
       ({ query, resultTypes } = arg0);
+      let obj = options;
       let tmp = null != options.resultTypes;
       if (tmp) {
         const resultTypes2 = obj.resultTypes;
-        tmp = resultTypes.length === resultTypes2.size && resultTypes.every(f144376);
-        resultTypes.length === resultTypes2.size && resultTypes.every(f144376);
+        let tmp2 = resultTypes.length === resultTypes2.size && resultTypes.every((item) => resultTypes2.has(item));
+        tmp = tmp2;
       }
       if (!tmp) {
-        options.setResultTypes(resultTypes);
+        obj.setResultTypes(resultTypes);
         let num = 20;
         const setLimit = obj.setLimit;
         if (1 === resultTypes.length) {
@@ -71,9 +72,18 @@ export default function useAutocompleter(searchOptions) {
         str = query;
       }
       search(str);
+      c1((isSearching) => {
+        let tmp2 = isSearching;
+        if (isSearching.isSearching !== isSearching.isSearching) {
+          const obj = { isSearching: tmp.isSearching };
+          const merged = Object.assign(isSearching);
+          tmp2 = obj;
+        }
+        return tmp2;
+      });
     }, items2)
   };
   items2 = [tmp3];
-  const merged = Object.assign(tmp2);
+  let merged = Object.assign(tmp2);
   return obj;
 };

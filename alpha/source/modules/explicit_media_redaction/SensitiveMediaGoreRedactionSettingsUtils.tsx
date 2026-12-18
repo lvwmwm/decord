@@ -1,16 +1,16 @@
-// Module ID: 8426
-// Function ID: 8427
+// Module ID: 8441
+// Function ID: 8442
 // Name: SensitiveMediaGoreRedactionSettingsUtils
-// Dependencies: [19, 1391, 1071, 1198, 5986, 8423, 5973, 5143, 2]
+// Dependencies: [19, 1391, 1071, 1198, 5995, 8438, 5982, 5155, 2]
 // Exports: getGoreContentSettingOrDefault, resolveGoreSettingWithDefaultsForTeen, updateGoreContentSetting, useSensitiveContentFilterHelpArticle
 
-// Module 8426 (SensitiveMediaGoreRedactionSettingsUtils)
+// Module 8441 (SensitiveMediaGoreRedactionSettingsUtils)
 import Constants from "Constants" /* 1071 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
-import UserSettings from "UserSettings" /* 5143 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 5973 */;
-import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5986 */;
-import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8423 */;
+import UserSettings from "UserSettings" /* 5155 */;
+import AgeVerificationUtils from "AgeVerificationUtils" /* 5982 */;
+import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5995 */;
+import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8438 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;

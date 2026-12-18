@@ -37,7 +37,7 @@ export function reactRouterV3BrowserTracingIntegration(instrumentNavigation) {
       if (_location) {
         let tmp5 = require;
         const _location2 = feedbackAsyncIntegration.WINDOW.location;
-        const f126563 = (name) => {
+        const f126915 = (name) => {
           let obj3;
           let str = arg1;
           if (arg1 === undefined) {
@@ -47,7 +47,7 @@ export function reactRouterV3BrowserTracingIntegration(instrumentNavigation) {
           const obj = feedbackAsyncIntegration;
           obj3 = { [closure_3_0(closure_3_1[1]).SEMANTIC_ATTRIBUTE_SENTRY_OP]: "pageload", [closure_3_0(closure_3_1[1]).SEMANTIC_ATTRIBUTE_SENTRY_ORIGIN]: "auto.pageload.react.reactrouter_v3" };
           obj3[_mod681.SEMANTIC_ATTRIBUTE_SENTRY_SOURCE] = str;
-          require = obj.startBrowserTracingPageLoadSpan(f126563, obj2);
+          require = obj.startBrowserTracingPageLoadSpan(f126915, obj2);
         };
         const pathname = _location2.pathname;
         let obj = { location: _location2, routes };
@@ -102,14 +102,14 @@ export function reactRouterV3BrowserTracingIntegration(instrumentNavigation) {
               if (0 !== str2.length) {
                 let tmp9;
                 if ("/*" !== str2) {
-                  tmp9 = f141392(str2, "route");
+                  tmp9 = f141810(str2, "route");
                 }
                 return tmp9;
               }
-              tmp9 = f141392(str2);
+              tmp9 = f141810(str2);
             }
           }
-          return f141392(str2);
+          return f141810(str2);
         });
       }
       let listen = closure_5;
@@ -126,7 +126,7 @@ export function reactRouterV3BrowserTracingIntegration(instrumentNavigation) {
           }
           if (!tmp) {
             let tmp2 = routes;
-            const f141392 = (name) => {
+            const f141810 = (name) => {
               let obj3;
               let str = arg1;
               if (arg1 === undefined) {
@@ -136,7 +136,7 @@ export function reactRouterV3BrowserTracingIntegration(instrumentNavigation) {
               const obj = closure_0(closure_3_1[0]);
               obj3 = { [closure_3_0(closure_3_1[1]).SEMANTIC_ATTRIBUTE_SENTRY_OP]: "navigation", [closure_3_0(closure_3_1[1]).SEMANTIC_ATTRIBUTE_SENTRY_ORIGIN]: "auto.navigation.react.reactrouter_v3" };
               obj3[closure_0(closure_3_1[1]).SEMANTIC_ATTRIBUTE_SENTRY_SOURCE] = str;
-              result = obj.startBrowserTracingNavigationSpan(f141392, obj2);
+              result = obj.startBrowserTracingNavigationSpan(f141810, obj2);
             };
             let str2 = action.pathname;
             let obj = { location: action, routes };
@@ -191,14 +191,14 @@ export function reactRouterV3BrowserTracingIntegration(instrumentNavigation) {
                   if (0 !== str2.length) {
                     let tmp9;
                     if ("/*" !== str2) {
-                      tmp9 = f141392(str2, "route");
+                      tmp9 = f141810(str2, "route");
                     }
                     return tmp9;
                   }
-                  tmp9 = f141392(str2);
+                  tmp9 = f141810(str2);
                 }
               }
-              return f141392(str2);
+              return f141810(str2);
             });
           }
         });

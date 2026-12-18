@@ -1,23 +1,23 @@
-// Module ID: 7559
-// Function ID: 7560
+// Module ID: 7569
+// Function ID: 7570
 // Name: GuildOnboardingActionCreators
-// Dependencies: [5, 32, 5221, 5167, 5228, 1391, 7554, 1071, 5234, 6186, 1288, 572, 1245, 6750, 12, 7560, 1258, 7696, 1259, 5706, 7697, 11, 1409, 7700, 7707, 2]
+// Dependencies: [5, 32, 5233, 5179, 5240, 1391, 7564, 1071, 5246, 6196, 1288, 572, 1245, 6760, 12, 7570, 1258, 7706, 1259, 5715, 7707, 11, 1409, 7710, 7717, 2]
 
-// Module 7559 (GuildOnboardingActionCreators)
+// Module 7569 (GuildOnboardingActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import GuildMemberConstants from "GuildMemberConstants" /* 5234 */;
-import ReadStateConstants from "ReadStateConstants" /* 6186 */;
-import ImpersonateActionCreators from "ImpersonateActionCreators" /* 6750 */;
-import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7700 */;
+import GuildMemberConstants from "GuildMemberConstants" /* 5246 */;
+import ReadStateConstants from "ReadStateConstants" /* 6196 */;
+import ImpersonateActionCreators from "ImpersonateActionCreators" /* 6760 */;
+import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7710 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ImpersonateStore from "ImpersonateStore" /* 5221 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import GuildMemberStore from "GuildMemberStore" /* 5228 */;
+import ImpersonateStore from "ImpersonateStore" /* 5233 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import GuildMemberStore from "GuildMemberStore" /* 5240 */;
 import UserStore from "UserStore" /* 1391 */;
-import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7554 */;
+import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7564 */;
 import Constants from "Constants" /* 1071 */;
 import module_12_mod from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
@@ -180,23 +180,23 @@ let obj = {
       tmp = prompts[prompts.length - 1];
     }
     const selectedOptions = GuildOnboardingPromptsStore.getSelectedOptions(guildId);
-    const obj2 = items1(7560);
+    const obj2 = items1(7570);
     const selectedRoleIds = obj2.getSelectedRoleIds(selectedOptions);
-    const obj3 = items1(7560);
+    const obj3 = items1(7570);
     const selectedChannelIds = obj3.getSelectedChannelIds(selectedOptions);
     if (GuildOnboardingPromptsStore.getEnabled(guildId)) {
       defaultChannelIds = obj.getDefaultChannelIds(guildId);
     } else {
       defaultChannelIds = [];
     }
-    const tmp2Result = items1(7560);
+    const tmp2Result = items1(7570);
     [arr3, arr4] = tmp2Result.getChannelCoverageForOnboarding(guildId, prompts, defaultChannelIds);
     const items = [...defaultChannelIds];
     _slicedToArray(tmp2Result.getChannelCoverageForOnboarding(guildId, prompts, defaultChannelIds), 2);
     const mapped = items.map((item) => channel.getChannel(item));
     const found = mapped.filter(tmp2(1258).isNotNullish);
-    const getFlattenedChannels = items1(7696).getFlattenedChannels;
-    items1(7696);
+    const getFlattenedChannels = items1(7706).getFlattenedChannels;
+    items1(7706);
     set = new Set(items);
     const length = getFlattenedChannels(guildId, set, found, true).length;
     if (null == tmp) {
@@ -206,15 +206,15 @@ let obj = {
       items1 = options.map((id) => id.id);
     }
     const connections = obj.getConnections(guildId);
-    const tmp2Result12 = items1(7560);
+    const tmp2Result12 = items1(7570);
     const providerConnectionState = tmp2Result12.getProviderConnectionState(connections);
-    const tmp2Result13 = items1(7560);
+    const tmp2Result13 = items1(7570);
     const applicationConnectionState = tmp2Result13.getApplicationConnectionState(connections);
     const obj4 = { step: prompts.length - 1, options_selected: num2, skipped: items1.length > 0, back: false, in_onboarding: true, is_final_step: true, roles_granted: selectedRoleIds.size, channels_granted: length, guild_onboarding_covered_channel_ids: arr3.map((id) => id.id), guild_onboarding_uncovered_channel_ids: arr4.map((id) => id.id) };
     const track = AnalyticsUtilsDefault.track;
     const GUILD_ONBOARDING_STEP_COMPLETED = constants.GUILD_ONBOARDING_STEP_COMPLETED;
     AnalyticsUtilsDefault;
-    const tmp2Result14 = items1(5706);
+    const tmp2Result14 = items1(5715);
     const merged = Object.assign(tmp2Result14.collectGuildAnalyticsMetadata(guildId));
     num2 = 0;
     if (null != tmp) {
@@ -223,20 +223,20 @@ let obj = {
     ({ connected: obj7.provider_connections_connected, notConnected: obj7.provider_connections_not_connected } = providerConnectionState);
     ({ connected: obj7.application_connections_connected, notConnected: obj7.application_connections_not_connected } = applicationConnectionState);
     track(GUILD_ONBOARDING_STEP_COMPLETED, obj4);
-    const ackGuildFeature = items1(7697).ackGuildFeature;
+    const ackGuildFeature = items1(7707).ackGuildFeature;
     const GUILD_ONBOARDING_QUESTION = ReadStateTypes.GUILD_ONBOARDING_QUESTION;
-    items1(7697);
+    items1(7707);
     const tmp13Result = SnowflakeUtilsDefault;
     ackGuildFeature(guildId, GUILD_ONBOARDING_QUESTION, tmp13Result.fromTimestamp(Date.now()));
     _updateOnboardingResponses(guildId, true);
     if (ImpersonateStore.isFullServerPreview(guildId)) {
-      const tmp2Result16 = items1(6750);
+      const tmp2Result16 = items1(6760);
       const result = tmp2Result16.updateImpersonatedChannels(guildId, items, []);
       const obj5 = { optInEnabled: defaultChannelIds.length > 0 };
-      const tmp2Result17 = items1(6750);
+      const tmp2Result17 = items1(6760);
       const result1 = tmp2Result17.updateImpersonatedData(guildId, obj5);
       const _Array = Array;
-      const tmp2Result18 = items1(6750);
+      const tmp2Result18 = items1(6760);
       const result2 = tmp2Result18.updateImpersonatedRoles(guildId, Array.from(selectedRoleIds));
       const currentUser = UserStore.getCurrentUser();
       if (null != currentUser) {
@@ -250,8 +250,8 @@ let obj = {
         }
         const obj6 = { memberOptions: obj8 };
         obj8 = { flags: tmp2Result20.setFlag(num3, GuildMemberFlags.COMPLETED_ONBOARDING, true) };
-        const updateImpersonatedData = items1(6750).updateImpersonatedData;
-        items1(6750);
+        const updateImpersonatedData = items1(6760).updateImpersonatedData;
+        items1(6760);
         tmp2Result20 = items1(1409);
         const result3 = updateImpersonatedData(guildId, obj6);
       }

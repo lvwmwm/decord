@@ -1,26 +1,26 @@
-// Module ID: 15905
-// Function ID: 15906
+// Module ID: 16029
+// Function ID: 16030
 // Name: GuildInviteActionSheet
-// Dependencies: [32, 19, 17, 21, 5315, 575, 1189, 1114, 15906, 15907, 15903, 5846, 7438, 13789, 15908, 7737, 7738, 7506, 10819, 2]
+// Dependencies: [32, 19, 17, 21, 5327, 575, 1189, 1114, 16030, 16031, 16027, 5855, 7448, 13812, 16032, 7747, 7748, 7516, 10837, 2]
 // Exports: default
 
-// Module 15905 (GuildInviteActionSheet)
+// Module 16029 (GuildInviteActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import SearchBar2 from "SearchBar" /* 7506 */;
-import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7737 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7738 */;
-import InstantInviteUtilsDefault from "InstantInviteUtils" /* 10819 */;
-import AssetRegistryDefault from "AssetRegistry" /* 15906 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 15907 */;
-import GuildInviteRowDefault from "GuildInviteRow" /* 15908 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import SearchBar2 from "SearchBar" /* 7516 */;
+import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7747 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7748 */;
+import InstantInviteUtilsDefault from "InstantInviteUtils" /* 10837 */;
+import AssetRegistryDefault from "AssetRegistry" /* 16030 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 16031 */;
+import GuildInviteRowDefault from "GuildInviteRow" /* 16032 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -55,7 +55,7 @@ function GuildList(recipientId) {
   dependencyMap = closure_8();
   let tmp = recipientId;
   let tmp2 = dependencyMap;
-  let obj = recipientId(15903);
+  let obj = recipientId(16027);
   [arr, arr2] = _slicedToArray(obj.useServerInviteRows(recipientId, query), 2);
   const tmp3 = _slicedToArray(obj.useServerInviteRows(recipientId, query), 2);
   if (0 === arr.length) {
@@ -63,7 +63,7 @@ function GuildList(recipientId) {
       items = [];
     }
     let tmp5 = 0 === arr.length;
-    const insets = source(7438)().insets;
+    const insets = source(7448)().insets;
     const tmp4 = source;
     if (!tmp5) {
       tmp5 = 0 === arr2.length;
@@ -100,7 +100,7 @@ function GuildList(recipientId) {
         },
       ListEmptyComponent: EmptyGuildList
     };
-    const UserProfileStackedActionSheetSectionList = tmp(13789).UserProfileStackedActionSheetSectionList;
+    const UserProfileStackedActionSheetSectionList = tmp(13812).UserProfileStackedActionSheetSectionList;
     const tmp6 = closure_6;
     if (tmp5) {
       num = 24;

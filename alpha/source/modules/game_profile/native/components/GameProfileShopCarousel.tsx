@@ -1,22 +1,22 @@
-// Module ID: 9623
-// Function ID: 9624
+// Module ID: 9639
+// Function ID: 9640
 // Name: GameProfileShopCarousel
-// Dependencies: [19, 17, 21, 5315, 575, 9624, 9600, 9610, 9665, 9666, 9502, 8434, 7779, 1114, 7712, 9548, 2]
+// Dependencies: [19, 17, 21, 5327, 575, 9640, 9616, 9626, 9681, 9682, 9518, 8449, 7789, 1114, 7722, 9564, 2]
 // Exports: default
 
-// Module 9623 (GameProfileShopCarousel)
+// Module 9639 (GameProfileShopCarousel)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7779 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8434 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9502 */;
-import GameProfileSection from "GameProfileSection" /* 9600 */;
-import GameProfileSkeletonCardRowDefault from "GameProfileSkeletonCardRow" /* 9610 */;
-import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 9624 */;
-import SkeletonCardDefault from "SkeletonCard" /* 9665 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7789 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8449 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9518 */;
+import GameProfileSection from "GameProfileSection" /* 9616 */;
+import GameProfileSkeletonCardRowDefault from "GameProfileSkeletonCardRow" /* 9626 */;
+import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 9640 */;
+import SkeletonCardDefault from "SkeletonCard" /* 9681 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -36,7 +36,7 @@ function GameProfileShopCarouselContent(trackAction) {
   trackAction = trackAction.trackAction;
   const tmp = closure_7();
   dependencyMap = tmp;
-  let obj = closeModal(9666);
+  let obj = closeModal(9682);
   const gameProfileShopCollectionProducts = obj.useGameProfileShopCollectionProducts(collectionId);
   const products = gameProfileShopCollectionProducts.products;
   let items = [trackAction, closeModal];
@@ -46,11 +46,11 @@ function GameProfileShopCarouselContent(trackAction) {
     tmp6 = null;
     if (0 !== products.length) {
       ({ container: obj2.style, header: obj2.headerStyle } = tmp);
-      trackAction(9600);
+      trackAction(9616);
       const intl = tmp2(1114).intl;
       ({
         horizontal: true,
-        renderScrollComponent: trackAction(9548),
+        renderScrollComponent: trackAction(9564),
         data: products,
         renderItem(item) {
               item = item.item;
@@ -78,10 +78,10 @@ function GameProfileShopCarouselContent(trackAction) {
         ListHeaderComponent: HorizontalSpacing,
         ListFooterComponent: HorizontalSpacing,
         decelerationRate: "fast",
-        snapToInterval: closeModal(9624).COLLECTIBLES_SHOP_CARD_WIDTH + closeModal(9624).COLLECTIBLES_SHOP_CARD_GAP,
+        snapToInterval: closeModal(9640).COLLECTIBLES_SHOP_CARD_WIDTH + closeModal(9640).COLLECTIBLES_SHOP_CARD_GAP,
         maintainVisibleContentPosition
       });
-      const FlashList = tmp2(7712).FlashList;
+      const FlashList = tmp2(7722).FlashList;
       tmp6 = <tmp11 style={null} headerStyle={null} title={intl.string(tmp2(1114).t["5DYPT8"])} onPressViewAll={tmp5}>{null}</tmp11>;
     }
   }

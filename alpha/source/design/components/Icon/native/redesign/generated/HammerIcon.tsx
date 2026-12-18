@@ -1,14 +1,14 @@
-// Module ID: 12750
-// Function ID: 12751
+// Module ID: 12780
+// Function ID: 12781
 // Name: HammerIcon
-// Dependencies: [19, 21, 575, 6041, 12751, 2]
+// Dependencies: [19, 21, 575, 6050, 12781, 2]
 // Exports: HammerIcon
 
-// Module 12750 (HammerIcon)
+// Module 12780 (HammerIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6041 */;
-import AssetRegistry from "AssetRegistry" /* 12751 */;
+import BaseIconImage2 from "BaseIconImage" /* 6050 */;
+import AssetRegistry from "AssetRegistry" /* 12781 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

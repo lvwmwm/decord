@@ -1,15 +1,15 @@
-// Module ID: 17120
-// Function ID: 17121
+// Module ID: 17239
+// Function ID: 17240
 // Name: TeenSubscriptionPurchasesRow
-// Dependencies: [19, 8429, 21, 504, 7797, 1114, 2892, 5846, 2]
+// Dependencies: [19, 8444, 21, 504, 7807, 1114, 2900, 5855, 2]
 // Exports: default, useShowTeenSubscriptionPurchasesRow
 
-// Module 17120 (TeenSubscriptionPurchasesRow)
+// Module 17239 (TeenSubscriptionPurchasesRow)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
-import _modDef2892 from "module_2892" /* 2892 */;
+import _modDef2900 from "module_2900" /* 2900 */;
 import react from "react" /* 19 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8429 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8444 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -23,12 +23,12 @@ export default function TeenSubscriptionPurchasesRow() {
   const stateFromStores = obj.useStateFromStores(items, () => subscriptionPurchasesAllowed.getSubscriptionPurchasesAllowed());
   let tmp4 = null;
   if (null != stateFromStores) {
-    const TableSwitchRow = tmp(7797).TableSwitchRow;
+    const TableSwitchRow = tmp(7807).TableSwitchRow;
     const intl = tmp(1114).intl;
-    ({ variant: "body-xs/medium", color: "text-muted", children: intl2.string(_modDef2892["v4z/im"]) });
-    const Text = tmp(5846).Text;
+    ({ variant: "body-xs/medium", color: "text-muted", children: intl2.string(_modDef2900["v4z/im"]) });
+    const Text = tmp(5855).Text;
     intl2 = tmp(1114).intl;
-    tmp4 = <TableSwitchRow label={intl.string(_modDef2892.bUeYRf)} subLabel={null} value={stateFromStores} disabled onValueChange={function onValueChange() {
+    tmp4 = <TableSwitchRow label={intl.string(_modDef2900.bUeYRf)} subLabel={null} value={stateFromStores} disabled onValueChange={function onValueChange() {
 
     }} />;
   }

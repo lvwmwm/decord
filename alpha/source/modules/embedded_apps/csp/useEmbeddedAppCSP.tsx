@@ -1,21 +1,21 @@
-// Module ID: 14493
-// Function ID: 14494
+// Module ID: 14524
+// Function ID: 14525
 // Name: useEmbeddedAppCSP
-// Dependencies: [5, 7919, 504, 7921, 7920, 5510, 2]
+// Dependencies: [5, 7941, 504, 7943, 7942, 5512, 2]
 // Exports: default
 
-// Module 14493 (useEmbeddedAppCSP)
-import EmbeddedAppFramePolicyExperiment from "EmbeddedAppFramePolicyExperiment" /* 7920 */;
-import EmbeddedAppCSPActionCreators from "EmbeddedAppCSPActionCreators" /* 7921 */;
+// Module 14524 (useEmbeddedAppCSP)
+import EmbeddedAppFramePolicyExperiment from "EmbeddedAppFramePolicyExperiment" /* 7942 */;
+import EmbeddedAppCSPActionCreators from "EmbeddedAppCSPActionCreators" /* 7943 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import EmbeddedAppCSPStore from "EmbeddedAppCSPStore" /* 7919 */;
+import EmbeddedAppCSPStore from "EmbeddedAppCSPStore" /* 7941 */;
 import get_initialized from "get initialized" /* 504 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2;
 
 let tmp;
-const getURLForApplication = tmp(5510);
+const getURLForApplication = tmp(5512);
 let obj = {
   getQueryId(arg0) {
     let combined = null;
@@ -89,16 +89,16 @@ let closure_2 = _asyncToGenerator(async (arg0, value) => {
 const fetchStore = createFetchStore(EmbeddedAppCSPStore, obj);
 const result = size.fileFinishedImporting("modules/embedded_apps/csp/useEmbeddedAppCSP.tsx");
 
-export default function useEmbeddedAppCSP(assetURL) {
+export default function useEmbeddedAppCSP(url) {
   let obj4;
   const obj = EmbeddedAppFramePolicyExperiment;
   const isEmbeddedAppFramePolicyEnabled = obj.useIsEmbeddedAppFramePolicyEnabled("useEmbeddedAppCSP");
   let applicationRouterOrigin = null;
   if (isEmbeddedAppFramePolicyEnabled) {
     applicationRouterOrigin = null;
-    if (null != assetURL) {
+    if (null != url) {
       const tmpResult = getURLForApplication;
-      applicationRouterOrigin = tmpResult.getApplicationRouterOrigin(assetURL);
+      applicationRouterOrigin = tmpResult.getApplicationRouterOrigin(url);
     }
   }
   const data = fetchStore(applicationRouterOrigin).data;

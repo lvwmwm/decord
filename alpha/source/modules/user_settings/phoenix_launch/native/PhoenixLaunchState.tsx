@@ -1,19 +1,19 @@
-// Module ID: 18088
-// Function ID: 18089
+// Module ID: 14192
+// Function ID: 14193
 // Name: PhoenixLaunchState
-// Dependencies: [5, 19, 3, 1261, 18089, 18090, 1266, 18091, 2]
-// Exports: resetPhoenixRollout, setShouldLaunchPhoenix, storePhoenixRollout, useIsPhoenixInstalled, useIsPhoenixRolloutForced, useShouldLaunchPhoenix
+// Dependencies: [5, 19, 3, 1261, 14193, 14194, 1266, 14195, 2]
+// Exports: getPhoenixInstallState, resetPhoenixRollout, setShouldLaunchPhoenix, storePhoenixRollout, useIsPhoenixInstalled, useIsPhoenixRolloutForced, useShouldLaunchPhoenix
 
-// Module 18088 (PhoenixLaunchState)
+// Module 14192 (PhoenixLaunchState)
 import LoggerDefault from "Logger" /* 3 */;
-import react_nativeDefault from "react-native" /* 18089 */;
-import LaunchClient2 from "LaunchClient" /* 18090 */;
+import react_nativeDefault from "react-native" /* 14193 */;
+import LaunchClient2 from "LaunchClient" /* 14194 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import module_1261 from "module_1261" /* 1261 */;
 import size from "module_2" /* 2 */;
 
-let c5, c6, c8, closure_7;
+let c5, c6, c8;
 
 function readPhoenixLaunchState() {
   return closure_1_15(...arguments);
@@ -211,7 +211,7 @@ obj = function _readPhoenixLaunchState() {
           if (1 === c4) {
             c3 = 0;
             closure_0 = closure_2;
-            c7 = null;
+            let c7 = null;
             logger.error("Failed to read the launch client", closure_0);
           } else if (arg0 === 1) {
             c5 = 3;
@@ -237,6 +237,25 @@ obj = function _readPhoenixLaunchState() {
         }
       }
     }
+  });
+  return obj(...arguments);
+};
+function loadPhoenixLaunchState() {
+  if (closure_7 == null) {
+    closure_7 = readPhoenixLaunchState();
+  }
+  return closure_7;
+}
+obj = function _getPhoenixInstallState() {
+  obj = _asyncToGenerator(async () => {
+    let c2;
+    let c3;
+    let closure_0;
+    let closure_1;
+    await loadPhoenixLaunchState();
+    const tmp2 = closure_129_6.getState();
+    obj = { isInstalled: tmp2.hasPhoenix, isRolloutForced: tmp2.isRolloutForced };
+    return obj;
   });
   return obj(...arguments);
 };
@@ -598,15 +617,18 @@ obj = function _setShouldLaunchPhoenix() {
   });
   return obj(...arguments);
 };
-const tmp2 = new LoggerDefault("PhoenixLaunchState");
+let tmp2 = new LoggerDefault("PhoenixLaunchState");
 let closure_5 = tmp2;
 let closure_6 = module_1261.createWithEqualityFn(() => ({ hasPhoenix: false, shouldLaunchPhoenix: false, isRolloutForced: false }));
-let c7 = null;
+let closure_7 = null;
 let closure_8 = { launch: 0, rollout: 0 };
 const result = size.fileFinishedImporting("modules/user_settings/phoenix_launch/native/PhoenixLaunchState.tsx");
 
 export { getPhoenixLaunchNativeState };
 export { refreshPhoenixLaunchState };
+export function getPhoenixInstallState() {
+  return obj(...arguments);
+}
 export function useIsPhoenixInstalled() {
   const effect = react.useEffect(() => {
     if (closure_7 == null) {

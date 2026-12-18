@@ -1,14 +1,14 @@
-// Module ID: 14887
-// Function ID: 14888
+// Module ID: 14918
+// Function ID: 14919
 // Name: WindowLaunchIcon
-// Dependencies: [19, 21, 575, 6041, 14888, 2]
+// Dependencies: [19, 21, 575, 6050, 14919, 2]
 // Exports: WindowLaunchIcon
 
-// Module 14887 (WindowLaunchIcon)
+// Module 14918 (WindowLaunchIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6041 */;
-import AssetRegistry from "AssetRegistry" /* 14888 */;
+import BaseIconImage2 from "BaseIconImage" /* 6050 */;
+import AssetRegistry from "AssetRegistry" /* 14919 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

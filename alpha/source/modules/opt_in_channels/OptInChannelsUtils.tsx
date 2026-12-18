@@ -1,28 +1,28 @@
-// Module ID: 12106
-// Function ID: 12107
+// Module ID: 12136
+// Function ID: 12137
 // Name: OptInChannelsUtils
-// Dependencies: [19, 5167, 7698, 5504, 5257, 1391, 1071, 5173, 9892, 6186, 7849, 6717, 5943, 7699, 9886, 12107, 7697, 1100, 5346, 5151, 504, 1114, 2177, 11, 2]
+// Dependencies: [19, 5179, 7708, 5506, 5269, 1391, 1071, 5185, 9908, 6196, 7862, 6727, 5952, 7709, 9902, 12137, 7707, 1100, 7858, 5163, 504, 1114, 2177, 11, 2]
 // Exports: clearRecentChannels, getActiveAgoTimestamp, getFirstRouteFor, useChannelBrowserChannelCount, useChannelBrowserSections, useFilterCategoriesByQuery
 
-// Module 12106 (OptInChannelsUtils)
+// Module 12136 (OptInChannelsUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import intl2 from "intl" /* 1114 */;
 import _modDef2177 from "module_2177" /* 2177 */;
-import useChannelName from "useChannelName" /* 5943 */;
-import ReadStateConstants from "ReadStateConstants" /* 6186 */;
-import fuzzysearchDefault from "fuzzysearch" /* 6717 */;
-import ReadStateActionCreators from "ReadStateActionCreators" /* 7697 */;
-import ChannelListState from "ChannelListState" /* 9886 */;
-import GuildSidebarConstants from "GuildSidebarConstants" /* 9892 */;
-import RecentChannelsActionCreators from "RecentChannelsActionCreators" /* 12107 */;
+import useChannelName from "useChannelName" /* 5952 */;
+import ReadStateConstants from "ReadStateConstants" /* 6196 */;
+import fuzzysearchDefault from "fuzzysearch" /* 6727 */;
+import ReadStateActionCreators from "ReadStateActionCreators" /* 7707 */;
+import ChannelListState from "ChannelListState" /* 9902 */;
+import GuildSidebarConstants from "GuildSidebarConstants" /* 9908 */;
+import RecentChannelsActionCreators from "RecentChannelsActionCreators" /* 12137 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import GuildCategoryStore from "GuildCategoryStore" /* 7698 */;
-import ReadStateStore from "ReadStateStore" /* 5504 */;
-import RelationshipStore from "RelationshipStore" /* 5257 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import GuildCategoryStore from "GuildCategoryStore" /* 7708 */;
+import ReadStateStore from "ReadStateStore" /* 5506 */;
+import RelationshipStore from "RelationshipStore" /* 5269 */;
 import UserStore from "UserStore" /* 1391 */;
 import Constants from "Constants" /* 1071 */;
-import ChannelConstants from "ChannelConstants" /* 5173 */;
+import ChannelConstants from "ChannelConstants" /* 5185 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

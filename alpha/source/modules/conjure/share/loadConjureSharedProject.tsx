@@ -1,18 +1,18 @@
-// Module ID: 12015
-// Function ID: 12016
+// Module ID: 12045
+// Function ID: 12046
 // Name: loadConjureSharedProject
-// Dependencies: [5, 2173, 5495, 12011, 1071, 7899, 572, 5969, 5711, 559, 7753, 12016, 2]
+// Dependencies: [5, 2173, 5481, 12041, 1071, 7912, 572, 5978, 5720, 559, 7763, 12046, 2]
 // Exports: default
 
-// Module 12015 (loadConjureSharedProject)
+// Module 12045 (loadConjureSharedProject)
 import Constants from "Constants" /* 1071 */;
-import conjureProjectLink from "conjureProjectLink" /* 5969 */;
-import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7753 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7899 */;
+import conjureProjectLink from "conjureProjectLink" /* 5978 */;
+import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7763 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7912 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5495 */;
-import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12011 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5481 */;
+import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12041 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 
@@ -494,7 +494,7 @@ export default function loadConjureSharedProject(arg0) {
         }
         let result1 = "info_only" === type;
         if (result1) {
-          const tmp29Result = tmp29(5711);
+          const tmp29Result = tmp29(5720);
           result1 = tmp29Result.hasConjureGuildWithoutExposure(loadConjureSharedProject_str);
         }
         if (null != status) {

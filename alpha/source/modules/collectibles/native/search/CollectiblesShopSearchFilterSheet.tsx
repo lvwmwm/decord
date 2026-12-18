@@ -1,28 +1,28 @@
-// Module ID: 18248
-// Function ID: 18249
+// Module ID: 18360
+// Function ID: 18361
 // Name: CollectiblesShopSearchFilterSheet
-// Dependencies: [32, 19, 17, 1073, 21, 1114, 1075, 1076, 1077, 5315, 575, 18244, 18246, 7031, 7034, 6941, 6177, 5860, 5829, 1636, 5855, 5755, 5322, 2596, 7794, 7737, 7081, 5845, 7033, 2]
+// Dependencies: [32, 19, 17, 1073, 21, 1114, 1075, 1076, 1077, 5327, 575, 18356, 18358, 7041, 7044, 6951, 6187, 5869, 5838, 1636, 5864, 5764, 5334, 2604, 7804, 7747, 7091, 5854, 7043, 2]
 // Exports: default
 
-// Module 18248 (CollectiblesShopSearchFilterSheet)
+// Module 18360 (CollectiblesShopSearchFilterSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import CollectibleSearchItemType from "CollectibleSearchItemType" /* 1075 */;
 import CollectibleSearchSortType from "CollectibleSearchSortType" /* 1076 */;
 import CollectibleSearchSortDirection from "CollectibleSearchSortDirection" /* 1077 */;
 import intl3 from "intl" /* 1114 */;
-import _modDef2596 from "module_2596" /* 2596 */;
-import shared from "shared" /* 5322 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
-import components_Button_Button from "components/Button/Button" /* 5860 */;
-import ButtonGroup2 from "ButtonGroup" /* 6177 */;
-import useFilterState2 from "useFilterState" /* 18244 */;
-import CollectiblesShopSearchFilterSheetUtils from "CollectiblesShopSearchFilterSheetUtils" /* 18246 */;
+import _modDef2604 from "module_2604" /* 2604 */;
+import shared from "shared" /* 5334 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
+import components_Button_Button from "components/Button/Button" /* 5869 */;
+import ButtonGroup2 from "ButtonGroup" /* 6187 */;
+import useFilterState2 from "useFilterState" /* 18356 */;
+import CollectiblesShopSearchFilterSheetUtils from "CollectiblesShopSearchFilterSheetUtils" /* 18358 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5315 */;
+import createStyles from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -86,7 +86,7 @@ function SortSection(analyticsContext) {
   dependencyMap = undefined;
   let POPULARITY;
   let tmp = analyticsContext;
-  obj = analyticsContext(18244);
+  obj = analyticsContext(18356);
   const filterState = obj.useFilterState();
   ({ sort, onSetSort } = filterState);
   const hasRelevanceFiltersResult = filterState.hasRelevanceFilters();
@@ -164,7 +164,7 @@ function SortSection(analyticsContext) {
       return closure_1_8(TableRadioRow, obj, value);
     })
   };
-  const TableRadioGroup = tmp(7031).TableRadioGroup;
+  const TableRadioGroup = tmp(7041).TableRadioGroup;
   intl = tmp(1114).intl;
   return closure_8(TableRadioGroup, obj2);
 }
@@ -270,7 +270,7 @@ export default function _default(analyticsContext) {
     const AccessibilityAnnouncer = shared.AccessibilityAnnouncer;
     const announce = AccessibilityAnnouncer.announce;
     const intl = intl3.intl;
-    announce(intl.string(_modDef2596.x4qjXg));
+    announce(intl.string(_modDef2604.x4qjXg));
   }, items1);
   let intl = tmp(tmp2[5]).intl;
   const stringResult = intl.string(tmp(filterState[5]).t.UdhTtk);

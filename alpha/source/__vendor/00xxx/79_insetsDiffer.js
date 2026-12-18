@@ -5,7 +5,7 @@
 // Exports: default
 
 // Module 79 (insetsDiffer)
-let closure_0 = { top: "loadJsonAsset", left: "unicodeVersion", right: "header", bottom: "no" };
+let closure_0 = { top: "options", left: "clearTimeout", right: "replace", bottom: "y" };
 
 export default function insetsDiffer(arg0, arg1) {
   const rect = arg0 || closure_0;

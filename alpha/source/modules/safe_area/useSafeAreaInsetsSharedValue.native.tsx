@@ -1,14 +1,14 @@
-// Module ID: 11810
-// Function ID: 11811
+// Module ID: 11831
+// Function ID: 11832
 // Name: useSafeAreaInsetsSharedValue
-// Dependencies: [1661, 1636, 11811, 11783, 1649, 1505, 2]
+// Dependencies: [1661, 1636, 11832, 11804, 1649, 1505, 2]
 // Exports: default
 
-// Module 11810 (useSafeAreaInsetsSharedValue)
+// Module 11831 (useSafeAreaInsetsSharedValue)
 import AppEntryKeyContext from "AppEntryKeyContext" /* 1505 */;
 import AppEntryKey from "AppEntryKey" /* 1649 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11783 */;
-import subscribeToSafeAreaInsetsDefault from "subscribeToSafeAreaInsets" /* 11811 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11804 */;
+import subscribeToSafeAreaInsetsDefault from "subscribeToSafeAreaInsets" /* 11832 */;
 import module_1661_mod from "module_1661" /* 1661 */;
 import useSafeAreaInsets_mod from "useSafeAreaInsets" /* 1636 */;
 import size from "module_2" /* 2 */;

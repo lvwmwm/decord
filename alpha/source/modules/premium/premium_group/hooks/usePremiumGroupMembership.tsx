@@ -1,13 +1,13 @@
-// Module ID: 14279
-// Function ID: 14280
+// Module ID: 14310
+// Function ID: 14311
 // Name: usePremiumGroupMembership
-// Dependencies: [19, 14280, 504, 572, 2]
+// Dependencies: [19, 14311, 504, 572, 2]
 // Exports: default
 
-// Module 14279 (usePremiumGroupMembership)
+// Module 14310 (usePremiumGroupMembership)
 import react from "react" /* 19 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import PremiumGroupStore from "PremiumGroupStore" /* 14280 */;
+import PremiumGroupStore from "PremiumGroupStore" /* 14311 */;
 import size from "module_2" /* 2 */;
 
 const useEffect = react.useEffect;

@@ -1,13 +1,13 @@
-// Module ID: 11035
-// Function ID: 11036
+// Module ID: 11056
+// Function ID: 11057
 // Name: GuildAntiRaidPermissionsUtils
-// Dependencies: [5247, 11013, 1071, 504, 8624, 2]
+// Dependencies: [5259, 11034, 1071, 504, 8639, 2]
 // Exports: canEnableRaidAlerts, canReportRaid, useCanEnableRaidAlerts, useCanReportRaid
 
-// Module 11035 (GuildAntiRaidPermissionsUtils)
+// Module 11056 (GuildAntiRaidPermissionsUtils)
 import Constants from "Constants" /* 1071 */;
-import PermissionStore from "PermissionStore" /* 5247 */;
-import GuildIncidentsStore from "GuildIncidentsStore" /* 11013 */;
+import PermissionStore from "PermissionStore" /* 5259 */;
+import GuildIncidentsStore from "GuildIncidentsStore" /* 11034 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -48,7 +48,7 @@ export function useCanReportRaid(guild) {
   }, items3);
   let hasDetectedActivityResult = null != stateFromStores1;
   if (hasDetectedActivityResult) {
-    const tmpResult = tmp(8624);
+    const tmpResult = tmp(8639);
     hasDetectedActivityResult = tmpResult.hasDetectedActivity(stateFromStores1);
   }
   return !hasDetectedActivityResult && stateFromStores;

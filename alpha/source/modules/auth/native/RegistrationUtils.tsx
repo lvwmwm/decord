@@ -1,18 +1,18 @@
-// Module ID: 18384
-// Function ID: 18385
+// Module ID: 18498
+// Function ID: 18499
 // Name: RegistrationUtils
-// Dependencies: [19, 5945, 9608, 18377, 18378, 1071, 21, 1259, 18374, 6977, 2]
+// Dependencies: [19, 5954, 9624, 18491, 18492, 1071, 21, 1259, 18488, 6987, 2]
 // Exports: BackButtonWithTracking, getCommonErrorDetails, getTrackRegTransition, hasAllRegistrationFieldsCompleted
 
-// Module 18384 (RegistrationUtils)
+// Module 18498 (RegistrationUtils)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import react from "react" /* 19 */;
-import InviteStore from "InviteStore" /* 5945 */;
-import DisplayedInviteStore from "DisplayedInviteStore" /* 9608 */;
-import RegistrationUIStore from "RegistrationUIStore" /* 18377 */;
-import RegistrationConstants from "RegistrationConstants" /* 18378 */;
+import InviteStore from "InviteStore" /* 5954 */;
+import DisplayedInviteStore from "DisplayedInviteStore" /* 9624 */;
+import RegistrationUIStore from "RegistrationUIStore" /* 18491 */;
+import RegistrationConstants from "RegistrationConstants" /* 18492 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -169,7 +169,7 @@ export function BackButtonWithTracking(arg0) {
   let step;
   _require = react.useContext(require("Auth").TrackRegistrationContext);
   ({ destinationStep: importDefault, onPress: dependencyMap } = arg0);
-  const HeaderBackButton = require("module_6977").HeaderBackButton;
+  const HeaderBackButton = require("module_6987").HeaderBackButton;
   const merged = Object.assign(arg0);
   return <HeaderBackButton onPress={function handlePress() {
     if (null != dependencyMap) {

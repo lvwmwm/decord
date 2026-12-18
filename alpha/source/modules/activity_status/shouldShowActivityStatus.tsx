@@ -1,12 +1,12 @@
-// Module ID: 18924
-// Function ID: 18925
+// Module ID: 19002
+// Function ID: 19003
 // Name: shouldShowActivityStatus
-// Dependencies: [1082, 5708, 2]
+// Dependencies: [1082, 5717, 2]
 // Exports: default
 
-// Module 18924 (shouldShowActivityStatus)
+// Module 19002 (shouldShowActivityStatus)
 import Constants from "Constants" /* 1082 */;
-import ActivityTypes from "ActivityTypes" /* 5708 */;
+import ActivityTypes from "ActivityTypes" /* 5717 */;
 import size from "module_2" /* 2 */;
 
 const StatusTypes = Constants.StatusTypes;

@@ -1,14 +1,14 @@
-// Module ID: 12573
-// Function ID: 12574
+// Module ID: 12603
+// Function ID: 12604
 // Name: BadgeIcon
-// Dependencies: [19, 21, 575, 6041, 12574, 2]
+// Dependencies: [19, 21, 575, 6050, 12604, 2]
 // Exports: BadgeIcon
 
-// Module 12573 (BadgeIcon)
+// Module 12603 (BadgeIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6041 */;
-import AssetRegistry from "AssetRegistry" /* 12574 */;
+import BaseIconImage2 from "BaseIconImage" /* 6050 */;
+import AssetRegistry from "AssetRegistry" /* 12604 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

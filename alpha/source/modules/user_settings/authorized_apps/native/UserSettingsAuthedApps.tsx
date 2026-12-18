@@ -1,27 +1,27 @@
-// Module ID: 17164
-// Function ID: 17165
+// Module ID: 17283
+// Function ID: 17284
 // Name: UserSettingsAuthedApps
-// Dependencies: [19, 17, 7694, 1071, 21, 5315, 575, 7991, 9314, 15312, 6059, 504, 1509, 7760, 5846, 1114, 1508, 6942, 9305, 7446, 7450, 2]
+// Dependencies: [19, 17, 7704, 1071, 21, 5327, 575, 8005, 9330, 15341, 6068, 504, 1509, 7770, 5855, 1114, 1508, 6952, 9321, 7456, 7460, 2]
 // Exports: AuthorizedAppRow, AuthorizedAppsEmpty, AuthorizedAppsHeader, DisclosureIcon, useAuthorizedApps
 
-// Module 17164 (UserSettingsAuthedApps)
+// Module 17283 (UserSettingsAuthedApps)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 6059 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7446 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7450 */;
-import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 7694 */;
-import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /* 7760 */;
-import applications from "applications" /* 7991 */;
-import TableRowApplicationIconDefault from "TableRowApplicationIcon" /* 9305 */;
-import GlobeEarthIcon from "GlobeEarthIcon" /* 9314 */;
-import EmbedIcon from "EmbedIcon" /* 15312 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 6068 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7456 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7460 */;
+import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 7704 */;
+import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /* 7770 */;
+import applications from "applications" /* 8005 */;
+import TableRowApplicationIconDefault from "TableRowApplicationIcon" /* 9321 */;
+import GlobeEarthIcon from "GlobeEarthIcon" /* 9330 */;
+import EmbedIcon from "EmbedIcon" /* 15341 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 const AuthorizedAppsStore = AuthorizedAppsStore2;
@@ -162,7 +162,7 @@ export function AuthorizedAppRow(app) {
     start,
     end
   };
-  const TableRow = app(6942).TableRow;
+  const TableRow = app(6952).TableRow;
   obj3 = { application: app.application };
   return closure_10(TableRow, obj2);
 }

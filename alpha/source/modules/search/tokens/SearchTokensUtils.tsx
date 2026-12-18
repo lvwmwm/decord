@@ -1,11 +1,11 @@
-// Module ID: 12054
-// Function ID: 12055
+// Module ID: 12084
+// Function ID: 12085
 // Name: SearchTokensUtils
-// Dependencies: [5893, 2]
+// Dependencies: [5902, 2]
 // Exports: makeRegexForOptionsWithNegation, validateForMapWithNegation
 
-// Module 12054 (SearchTokensUtils)
-import RegexUtilsDefault from "RegexUtils" /* 5893 */;
+// Module 12084 (SearchTokensUtils)
+import RegexUtilsDefault from "RegexUtils" /* 5902 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/search/tokens/SearchTokensUtils.tsx");

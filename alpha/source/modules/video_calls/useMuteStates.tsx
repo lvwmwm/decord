@@ -1,16 +1,16 @@
-// Module ID: 13606
-// Function ID: 13607
+// Module ID: 13629
+// Function ID: 13630
 // Name: useMuteStates
-// Dependencies: [5221, 502, 2139, 5247, 5517, 1071, 504, 2]
+// Dependencies: [5233, 502, 2139, 5259, 5519, 1071, 504, 2]
 // Exports: default
 
-// Module 13606 (useMuteStates)
+// Module 13629 (useMuteStates)
 import Constants from "Constants" /* 1071 */;
-import ImpersonateStore_mod from "ImpersonateStore" /* 5221 */;
+import ImpersonateStore_mod from "ImpersonateStore" /* 5233 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore_mod from "MediaEngineStore" /* 2139 */;
-import PermissionStore_mod from "PermissionStore" /* 5247 */;
-import VoiceStateStore_mod from "VoiceStateStore" /* 5517 */;
+import PermissionStore_mod from "PermissionStore" /* 5259 */;
+import VoiceStateStore_mod from "VoiceStateStore" /* 5519 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,15 +1,15 @@
-// Module ID: 7707
-// Function ID: 7708
+// Module ID: 7717
+// Function ID: 7718
 // Name: GuildMemberActionCreators
-// Dependencies: [5221, 1071, 6750, 572, 1288, 2]
+// Dependencies: [5233, 1071, 6760, 572, 1288, 2]
 // Exports: updateGuildSelfMember
 
-// Module 7707 (GuildMemberActionCreators)
+// Module 7717 (GuildMemberActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import ImpersonateActionCreators from "ImpersonateActionCreators" /* 6750 */;
-import ImpersonateStore from "ImpersonateStore" /* 5221 */;
+import ImpersonateActionCreators from "ImpersonateActionCreators" /* 6760 */;
+import ImpersonateStore from "ImpersonateStore" /* 5233 */;
 import size from "module_2" /* 2 */;
 
 const Endpoints = Constants.Endpoints;

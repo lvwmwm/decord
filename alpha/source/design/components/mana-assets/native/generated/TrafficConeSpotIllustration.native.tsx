@@ -1,26 +1,26 @@
-// Module ID: 7038
-// Function ID: 7039
+// Module ID: 7048
+// Function ID: 7049
 // Name: TrafficConeSpotIllustration
-// Dependencies: [19, 21, 7039, 7040, 7041, 7042, 6042, 2]
+// Dependencies: [19, 21, 7049, 7050, 7051, 7052, 6051, 2]
 // Exports: TrafficConeSpotIllustration
 
-// Module 7038 (TrafficConeSpotIllustration)
+// Module 7048 (TrafficConeSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import _modDef7039 from "module_7039" /* 7039 */;
-import _modDef7040 from "module_7040" /* 7040 */;
-import _modDef7041 from "module_7041" /* 7041 */;
-import react_native from "react-native" /* 7042 */;
+import _modDef7049 from "module_7049" /* 7049 */;
+import _modDef7050 from "module_7050" /* 7050 */;
+import _modDef7051 from "module_7051" /* 7051 */;
+import react_native from "react-native" /* 7052 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef7039 };
+let obj2 = { uri: _modDef7049 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef7040 };
+let obj3 = { uri: _modDef7050 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef7041 };
-({ uri: _modDef7041 });
+obj[3] = { uri: _modDef7051 };
+({ uri: _modDef7051 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/TrafficConeSpotIllustration.native.tsx");
 

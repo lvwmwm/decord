@@ -1,21 +1,21 @@
-// Module ID: 15311
-// Function ID: 15312
+// Module ID: 15340
+// Function ID: 15341
 // Name: ApplicationDetails
-// Dependencies: [19, 17, 21, 5315, 575, 7990, 9314, 15312, 11, 5962, 6051, 1114, 6905, 7992, 12750, 6064, 5963, 12285, 10984, 5846, 2]
+// Dependencies: [19, 17, 21, 5327, 575, 8004, 9330, 15341, 11, 5971, 6060, 1114, 6915, 8006, 12780, 6073, 5972, 12315, 11005, 5855, 2]
 // Exports: default
 
-// Module 15311 (ApplicationDetails)
+// Module 15340 (ApplicationDetails)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import scopes from "scopes" /* 5962 */;
-import disclosures from "disclosures" /* 7990 */;
-import GlobeEarthIcon from "GlobeEarthIcon" /* 9314 */;
-import EmbedIcon from "EmbedIcon" /* 15312 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import scopes from "scopes" /* 5971 */;
+import disclosures from "disclosures" /* 8004 */;
+import GlobeEarthIcon from "GlobeEarthIcon" /* 9330 */;
+import EmbedIcon from "EmbedIcon" /* 15341 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5315 */;
+import createStyles from "createStyles" /* 5327 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;
@@ -23,14 +23,14 @@ let hasOwnProperty;
 let size;
 let tmp4;
 const intl5 = tmp4(1114);
-const OAuth2Scopes = tmp4(5963);
-const LinkIcon = tmp4(6051);
-const ClockIcon = tmp4(6064);
-const LockIcon = tmp4(6905);
-const Utils = tmp4(7992);
-const ShieldIcon = tmp4(10984);
-const RobotIcon = tmp4(12285);
-const HammerIcon = tmp4(12750);
+const OAuth2Scopes = tmp4(5972);
+const LinkIcon = tmp4(6060);
+const ClockIcon = tmp4(6073);
+const LockIcon = tmp4(6915);
+const Utils = tmp4(8006);
+const ShieldIcon = tmp4(11005);
+const RobotIcon = tmp4(12315);
+const HammerIcon = tmp4(12780);
 function ApplicationDetailsEntry(iconComponent) {
   let items;
   iconComponent = iconComponent.iconComponent;

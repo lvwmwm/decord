@@ -1,27 +1,27 @@
-// Module ID: 13239
-// Function ID: 13240
+// Module ID: 13269
+// Function ID: 13270
 // Name: FrecencySection
-// Dependencies: [32, 19, 17, 5166, 13240, 1071, 21, 5315, 575, 12413, 1258, 7758, 13241, 12383, 504, 12384, 5706, 1661, 5872, 1114, 9391, 13242, 13238, 2125, 9257, 13243, 5846, 10141, 13153, 6951, 13244, 8398, 6042, 13250, 2]
+// Dependencies: [32, 19, 17, 5178, 13270, 1071, 21, 5327, 575, 12443, 1258, 7768, 13271, 12413, 504, 12414, 5715, 1661, 5881, 1114, 9407, 13272, 13268, 2125, 9273, 13273, 5855, 10159, 13183, 6961, 13274, 8413, 6051, 13280, 2]
 // Exports: default
 
-// Module 13239 (FrecencySection)
+// Module 13269 (FrecencySection)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1114 */;
 import _modDef1661 from "module_1661" /* 1661 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5706 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import AppLauncherTypes from "AppLauncherTypes" /* 12384 */;
-import AppLauncherUtils from "AppLauncherUtils" /* 12413 */;
-import FrecencySectionStore2 from "FrecencySectionStore" /* 13240 */;
-import react2 from "react" /* 13241 */;
-import FrecencySectionStoreActionCreators from "FrecencySectionStoreActionCreators" /* 13242 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5715 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import AppLauncherTypes from "AppLauncherTypes" /* 12414 */;
+import AppLauncherUtils from "AppLauncherUtils" /* 12443 */;
+import FrecencySectionStore2 from "FrecencySectionStore" /* 13270 */;
+import react2 from "react" /* 13271 */;
+import FrecencySectionStoreActionCreators from "FrecencySectionStoreActionCreators" /* 13272 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5166 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5178 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -42,7 +42,7 @@ let size1;
 let size2;
 let tmp6;
 let unpackModuleId;
-const ChevronSmallDownIcon = tmp6(13153);
+const ChevronSmallDownIcon = tmp6(13183);
 function Placeholder() {
   let items;
   let items1;
@@ -72,7 +72,7 @@ function FrecentActivityOneClickCTA(context) {
   let onActivityItemSelected;
   let tmp6;
   let tmp7;
-  const f106016 = () => {
+  const f106281 = () => {
     const items = [EmbeddedActivitiesStore.isLaunchingActivity(), ];
     let id;
     const getLaunchState = EmbeddedActivitiesStore.getLaunchState;
@@ -92,8 +92,8 @@ function FrecentActivityOneClickCTA(context) {
   let id = react.useId();
   let items = [EmbeddedActivitiesStore];
   const obj3 = context(handleActivityItemSelected[14]);
-  [tmp6, tmp7] = obj3.useStateFromStoresArray(items, f106016);
-  _slicedToArray(obj3.useStateFromStoresArray(items, f106016), 2);
+  [tmp6, tmp7] = obj3.useStateFromStoresArray(items, f106281);
+  _slicedToArray(obj3.useStateFromStoresArray(items, f106281), 2);
   let isLaunching = null != tmp7;
   const obj4 = context(handleActivityItemSelected[30]);
   const obj5 = { context, applicationId: app.applicationId };
@@ -135,7 +135,7 @@ function FrecentApp(app) {
   if (null == app.section) {
     return null;
   } else {
-    const obj4 = app(13238);
+    const obj4 = app(13268);
     const appLauncherIconSource = obj4.getAppLauncherIconSource(app.section.application);
     let obj = {
       style: disabled ? tmp.appContainerDisabled : tmp.appContainer,
@@ -158,7 +158,7 @@ function FrecentApp(app) {
     };
     const application = app.section.application;
     name = undefined;
-    const PressableOpacity = app(6951).PressableOpacity;
+    const PressableOpacity = app(6961).PressableOpacity;
     const tmp10 = closure_12;
     const tmp7 = app;
     if (application != null) {
@@ -167,11 +167,11 @@ function FrecentApp(app) {
     let tmp3 = null != appLauncherIconSource;
     if (tmp3) {
       const obj2 = { style: tmp.appIcon, source: appLauncherIconSource };
-      tmp3 = closure_11(onAppSelected(6042), obj2);
+      tmp3 = closure_11(onAppSelected(6051), obj2);
     }
     items = [tmp3, ];
     const obj3 = { submitting, style: tmp.submittingOverlay };
-    items[1] = closure_11(tmp7(13250).SubmittingOverlay, obj3);
+    items[1] = closure_11(tmp7(13280).SubmittingOverlay, obj3);
     return tmp10(PressableOpacity, obj, app.applicationId);
   }
 }
@@ -282,9 +282,9 @@ export default function FrecencySection(loading) {
         }
         const obj = { num: length, section_name: RECENT_COMMANDS, location: AppLauncherTypes.AppLauncherLocations.HOME };
         if (tmp9 === tmp10.APPS) {
-          RECENT_COMMANDS = tmp5(12384).AppLauncherSectionName.RECENT_APPS;
+          RECENT_COMMANDS = tmp5(12414).AppLauncherSectionName.RECENT_APPS;
         } else {
-          RECENT_COMMANDS = tmp5(12384).AppLauncherSectionName.RECENT_COMMANDS;
+          RECENT_COMMANDS = tmp5(12414).AppLauncherSectionName.RECENT_COMMANDS;
         }
         trackWithMetadata(APP_LAUNCHER_FRECENTS_SEEN, obj);
       }

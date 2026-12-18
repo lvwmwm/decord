@@ -1,14 +1,14 @@
-// Module ID: 9611
-// Function ID: 9612
+// Module ID: 9627
+// Function ID: 9628
 // Name: AnnouncementMessageUtils
-// Dependencies: [5258, 2125, 6265, 5939, 1089, 9612, 6255, 9613, 1114, 1452, 1383, 2]
+// Dependencies: [5270, 2125, 6275, 5948, 1089, 9628, 6265, 9629, 1114, 1452, 1383, 2]
 // Exports: getAnnouncementMediaURL, getPollExpiryLabel, getPosterUrl, toAnnouncementMessages
 
-// Module 9611 (AnnouncementMessageUtils)
+// Module 9627 (AnnouncementMessageUtils)
 import URLUtilsDefault from "URLUtils" /* 1383 */;
 import ImageLoaderUtils from "ImageLoaderUtils" /* 1452 */;
-import MessageRecord from "MessageRecord" /* 5258 */;
-import useFormattedExpirationLabel from "useFormattedExpirationLabel" /* 9613 */;
+import MessageRecord from "MessageRecord" /* 5270 */;
+import useFormattedExpirationLabel from "useFormattedExpirationLabel" /* 9629 */;
 import size from "module_2" /* 2 */;
 
 let reactions;
@@ -273,14 +273,14 @@ export function getPollExpiryLabel(poll) {
   }
   return result;
 }
-export function getAnnouncementMediaURL(assetURL, arg1, arg2) {
+export function getAnnouncementMediaURL(url, arg1, arg2) {
   const getBestMediaProxySize = ImageLoaderUtils.getBestMediaProxySize;
   ImageLoaderUtils;
   const obj = ImageLoaderUtils;
   const str = getBestMediaProxySize(arg2 * obj.getDevicePixelRatio());
   const str2 = Math.round(str / arg1);
   const obj2 = URLUtilsDefault;
-  const str3 = obj2.toURLSafe(assetURL);
+  const str3 = obj2.toURLSafe(url);
   let str1 = null;
   if (null != str3) {
     const searchParams = str3.searchParams;
@@ -296,7 +296,7 @@ export function getAnnouncementMediaURL(assetURL, arg1, arg2) {
     str1 = str3.toString();
   }
   if (str1 == null) {
-    str1 = assetURL;
+    str1 = url;
   }
   return str1;
 }

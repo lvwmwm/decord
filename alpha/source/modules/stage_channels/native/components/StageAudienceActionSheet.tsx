@@ -1,29 +1,29 @@
-// Module ID: 14557
-// Function ID: 14558
+// Module ID: 14588
+// Function ID: 14589
 // Name: StageAudienceActionSheet
-// Dependencies: [32, 19, 17, 5167, 5228, 21, 5315, 575, 14558, 7797, 1114, 7752, 504, 5936, 8097, 6942, 1189, 5898, 5845, 11858, 7069, 10233, 8186, 14554, 7026, 5846, 4584, 6163, 6175, 14559, 14561, 7794, 7737, 7712, 7033, 7779, 2]
+// Dependencies: [32, 19, 17, 5179, 5240, 21, 5327, 575, 14589, 7807, 1114, 7762, 504, 5945, 8111, 6952, 1189, 5907, 5854, 11879, 7079, 10251, 8201, 14585, 7036, 5855, 4592, 6173, 6185, 14590, 14592, 7804, 7747, 7722, 7043, 7789, 2]
 // Exports: default
 
-// Module 14557 (StageAudienceActionSheet)
+// Module 14588 (StageAudienceActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
-import _modDef4584 from "module_4584" /* 4584 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5898 */;
-import TableRowGroup2 from "TableRowGroup" /* 7033 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7752 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7779 */;
-import TableSwitchRow2 from "TableSwitchRow" /* 7797 */;
-import StageChannelActionCreators from "StageChannelActionCreators" /* 8097 */;
-import useRequestToSpeakPermission from "useRequestToSpeakPermission" /* 14558 */;
-import useStageSummaryDefault from "useStageSummary" /* 14561 */;
+import _modDef4592 from "module_4592" /* 4592 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5907 */;
+import TableRowGroup2 from "TableRowGroup" /* 7043 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7762 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7789 */;
+import TableSwitchRow2 from "TableSwitchRow" /* 7807 */;
+import StageChannelActionCreators from "StageChannelActionCreators" /* 8111 */;
+import useRequestToSpeakPermission from "useRequestToSpeakPermission" /* 14589 */;
+import useStageSummaryDefault from "useStageSummary" /* 14592 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import GuildMemberStore from "GuildMemberStore" /* 5228 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import GuildMemberStore from "GuildMemberStore" /* 5240 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, importDefault;
@@ -69,7 +69,7 @@ function StageAudienceEmptyState() {
   const Text = Text_Text.Text;
   intl = intl5.intl;
   items = [metroImportAll(Text, obj2), ];
-  const obj3 = { style: tmp.centered, variant: "body-sm/normal", color: "text-default", children: intl2.string(_modDef4584.eo2IxJ) };
+  const obj3 = { style: tmp.centered, variant: "body-sm/normal", color: "text-default", children: intl2.string(_modDef4592.eo2IxJ) };
   const Text2 = Text_Text.Text;
   intl2 = intl5.intl;
   items[1] = metroImportAll(Text2, obj3);
@@ -89,14 +89,14 @@ function StageAudienceActionSheetContent(channel) {
   channel = channel.channel;
   let tmp = closure_11();
   importDefault = tmp;
-  let obj = channel(6163);
+  let obj = channel(6173);
   dependencyMap = obj.useCanModerateRequestToSpeak(channel.id);
   const tmp2 = useStageSummaryDefault(channel.id);
-  let obj2 = channel(6163);
+  let obj2 = channel(6173);
   const canToggleRequestToSpeak = obj2.useCanToggleRequestToSpeak(channel);
-  let obj3 = channel(6175);
+  let obj3 = channel(6185);
   const sortedRequestToSpeakParticipants = obj3.useSortedRequestToSpeakParticipants(channel.id);
-  let obj4 = channel(14559);
+  let obj4 = channel(14590);
   const throttledStageAudience = obj4.useThrottledStageAudience(channel.id);
   let items = [canToggleRequestToSpeak, sortedRequestToSpeakParticipants, throttledStageAudience];
   const memo = react.useMemo(() => {
@@ -135,11 +135,11 @@ function StageAudienceActionSheetContent(channel) {
     });
     return items;
   }, items);
-  const obj5 = { scrollable: true, startExpanded: true, dismissAccessibilityLabel: intl.string(_modDef4584["ZSmz+r"]), header: closure_8(BottomSheetTitleHeader, obj6), children: closure_8(channel(7712).BottomSheetFlashList, obj7) };
-  const ActionSheet = channel(7794).ActionSheet;
+  const obj5 = { scrollable: true, startExpanded: true, dismissAccessibilityLabel: intl.string(_modDef4592["ZSmz+r"]), header: closure_8(BottomSheetTitleHeader, obj6), children: closure_8(channel(7722).BottomSheetFlashList, obj7) };
+  const ActionSheet = channel(7804).ActionSheet;
   intl = channel(1114).intl;
   obj6 = { title: intl2.string(channel(1114).t.suRApw), subtitle: tmp2 };
-  BottomSheetTitleHeader = channel(7737).BottomSheetTitleHeader;
+  BottomSheetTitleHeader = channel(7747).BottomSheetTitleHeader;
   intl2 = channel(1114).intl;
   obj7 = {
     contentContainerStyle: tmp.list,
@@ -336,7 +336,7 @@ export default function StageAudienceActionSheet(channelId) {
   if (null != stateFromStores) {
     const obj2 = { value: analyticsLocations, children: closure_8(StageAudienceActionSheetContent, obj3) };
     obj3 = { channel: stateFromStores };
-    const AnalyticsLocationProvider = tmp3(7752).AnalyticsLocationProvider;
+    const AnalyticsLocationProvider = tmp3(7762).AnalyticsLocationProvider;
     tmp5 = closure_8(AnalyticsLocationProvider, obj2);
   }
   return tmp5;

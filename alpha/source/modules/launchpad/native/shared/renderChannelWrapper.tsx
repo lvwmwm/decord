@@ -1,14 +1,14 @@
-// Module ID: 19787
-// Function ID: 19788
+// Module ID: 19872
+// Function ID: 19873
 // Name: renderChannelWrapper
-// Dependencies: [19, 17, 21, 19786, 19788, 2]
+// Dependencies: [19, 17, 21, 19871, 19873, 2]
 // Exports: default
 
-// Module 19787 (renderChannelWrapper)
+// Module 19872 (renderChannelWrapper)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import getLayoutStylesDefault from "getLayoutStyles" /* 19786 */;
-import getScaledChannelRowHeightDefault from "getScaledChannelRowHeight" /* 19788 */;
+import getLayoutStylesDefault from "getLayoutStyles" /* 19871 */;
+import getScaledChannelRowHeightDefault from "getScaledChannelRowHeight" /* 19873 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

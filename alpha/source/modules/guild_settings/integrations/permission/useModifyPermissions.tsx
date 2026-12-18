@@ -1,25 +1,25 @@
-// Module ID: 20902
-// Function ID: 20903
+// Module ID: 20948
+// Function ID: 20949
 // Name: useModifyPermissions
-// Dependencies: [32, 19, 5167, 5222, 5179, 5247, 1391, 20901, 1071, 504, 12, 20903, 8396, 8397, 8398, 38, 1258, 2]
+// Dependencies: [32, 19, 5179, 5234, 5191, 5259, 1391, 20947, 1071, 504, 12, 20949, 8411, 8412, 8413, 38, 1258, 2]
 // Exports: default
 
-// Module 20902 (useModifyPermissions)
+// Module 20948 (useModifyPermissions)
 import _modDef12 from "module_12" /* 12 */;
 import _modDef38 from "module_38" /* 38 */;
 import Constants from "Constants" /* 1071 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8396 */;
-import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8397 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8398 */;
-import IntegrationSettingsActionCreatorsDefault from "IntegrationSettingsActionCreators" /* 20903 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8411 */;
+import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8412 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8413 */;
+import IntegrationSettingsActionCreatorsDefault from "IntegrationSettingsActionCreators" /* 20949 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import GuildRoleStore from "GuildRoleStore" /* 5222 */;
-import GuildStore from "GuildStore" /* 5179 */;
-import PermissionStore from "PermissionStore" /* 5247 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import GuildRoleStore from "GuildRoleStore" /* 5234 */;
+import GuildStore from "GuildStore" /* 5191 */;
+import PermissionStore from "PermissionStore" /* 5259 */;
 import UserStore from "UserStore" /* 1391 */;
-import IntegrationPermissionStore from "IntegrationPermissionStore" /* 20901 */;
+import IntegrationPermissionStore from "IntegrationPermissionStore" /* 20947 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

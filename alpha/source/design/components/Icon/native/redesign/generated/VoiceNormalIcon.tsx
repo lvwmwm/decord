@@ -1,14 +1,14 @@
-// Module ID: 6911
-// Function ID: 6912
+// Module ID: 6921
+// Function ID: 6922
 // Name: VoiceNormalIcon
-// Dependencies: [19, 21, 575, 6041, 6850, 2]
+// Dependencies: [19, 21, 575, 6050, 6860, 2]
 // Exports: VoiceNormalIcon
 
-// Module 6911 (VoiceNormalIcon)
+// Module 6921 (VoiceNormalIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6041 */;
-import AssetRegistry from "AssetRegistry" /* 6850 */;
+import BaseIconImage2 from "BaseIconImage" /* 6050 */;
+import AssetRegistry from "AssetRegistry" /* 6860 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

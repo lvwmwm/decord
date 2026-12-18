@@ -1,17 +1,17 @@
-// Module ID: 10516
-// Function ID: 10517
+// Module ID: 10534
+// Function ID: 10535
 // Name: SocialLayerStorefrontActionCreators
-// Dependencies: [5, 8825, 7838, 1071, 1088, 572, 7836, 10399, 10517, 1288, 2161, 559, 2]
+// Dependencies: [5, 8840, 7848, 1071, 1088, 572, 7846, 10417, 10535, 1288, 2161, 559, 2]
 // Exports: fetchSocialLayerSKUPurchaseEligibility, fetchSocialLayerStorefront, fetchSocialLayerStorefrontAnnouncement, fetchSocialLayerStorefrontById, fetchSocialLayerStorefrontConfig, fetchSocialLayerStorefrontEntries, fetchSocialLayerStorefrontForApplication, fetchSocialLayerStorefrontLaunchAnnouncement, fetchSocialLayerStorefrontSku, fetchSocialLayerStorefrontSkuForApplication, setSocialLayerStorefrontState
 
-// Module 10516 (SocialLayerStorefrontActionCreators)
+// Module 10534 (SocialLayerStorefrontActionCreators)
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import StorefrontPromotionOverrideStore from "StorefrontPromotionOverrideStore" /* 8825 */;
-import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7838 */;
+import StorefrontPromotionOverrideStore from "StorefrontPromotionOverrideStore" /* 8840 */;
+import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7848 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

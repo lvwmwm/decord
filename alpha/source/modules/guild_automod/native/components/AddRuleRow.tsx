@@ -1,15 +1,15 @@
-// Module ID: 20787
-// Function ID: 20788
+// Module ID: 20833
+// Function ID: 20834
 // Name: AddRuleRow
-// Dependencies: [19, 21, 6942, 12082, 1114, 20774, 2]
+// Dependencies: [19, 21, 6952, 12112, 1114, 20820, 2]
 // Exports: default
 
-// Module 20787 (AddRuleRow)
+// Module 20833 (AddRuleRow)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
-import TableRow2 from "TableRow" /* 6942 */;
-import CirclePlusIcon from "CirclePlusIcon" /* 12082 */;
-import AutomodTriggerConfigs from "AutomodTriggerConfigs" /* 20774 */;
+import TableRow2 from "TableRow" /* 6952 */;
+import CirclePlusIcon from "CirclePlusIcon" /* 12112 */;
+import AutomodTriggerConfigs from "AutomodTriggerConfigs" /* 20820 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

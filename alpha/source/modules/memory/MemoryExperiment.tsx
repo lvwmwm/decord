@@ -1,9 +1,9 @@
-// Module ID: 16504
-// Function ID: 16505
+// Module ID: 16627
+// Function ID: 16628
 // Name: MemoryExperiment
 // Dependencies: [1455, 2]
 
-// Module 16504 (MemoryExperiment)
+// Module 16627 (MemoryExperiment)
 import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 

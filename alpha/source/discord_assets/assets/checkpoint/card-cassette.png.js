@@ -1,8 +1,8 @@
-// Module ID: 6279
-// Function ID: 6280
+// Module ID: 6289
+// Function ID: 6290
 // Dependencies: [2]
 
-// Module 6279
+// Module 6289
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/card-cassette.png.js");

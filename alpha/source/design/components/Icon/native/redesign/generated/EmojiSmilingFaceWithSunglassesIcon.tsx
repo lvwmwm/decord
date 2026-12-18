@@ -1,14 +1,14 @@
-// Module ID: 17713
-// Function ID: 17714
+// Module ID: 17831
+// Function ID: 17832
 // Name: EmojiSmilingFaceWithSunglassesIcon
-// Dependencies: [19, 21, 575, 6041, 17714, 2]
+// Dependencies: [19, 21, 575, 6050, 17832, 2]
 // Exports: EmojiSmilingFaceWithSunglassesIcon
 
-// Module 17713 (EmojiSmilingFaceWithSunglassesIcon)
+// Module 17831 (EmojiSmilingFaceWithSunglassesIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6041 */;
-import AssetRegistry from "AssetRegistry" /* 17714 */;
+import BaseIconImage2 from "BaseIconImage" /* 6050 */;
+import AssetRegistry from "AssetRegistry" /* 17832 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

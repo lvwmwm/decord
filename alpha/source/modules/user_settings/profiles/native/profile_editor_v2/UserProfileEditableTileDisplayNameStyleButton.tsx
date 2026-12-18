@@ -1,17 +1,17 @@
-// Module ID: 16752
-// Function ID: 16753
+// Module ID: 16874
+// Function ID: 16875
 // Name: UserProfileEditableTileDisplayNameStyleButton
-// Dependencies: [19, 17, 1071, 21, 5315, 575, 1508, 16753, 8808, 1259, 16745, 1114, 16746, 10559, 10560, 2]
+// Dependencies: [19, 17, 1071, 21, 5327, 575, 1508, 16875, 8823, 1259, 16867, 1114, 16868, 10577, 10578, 2]
 // Exports: default
 
-// Module 16752 (UserProfileEditableTileDisplayNameStyleButton)
+// Module 16874 (UserProfileEditableTileDisplayNameStyleButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles from "createStyles" /* 5315 */;
+import createStyles from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -37,12 +37,12 @@ export default function _default(disabled) {
   const tmp = closure_8();
   let obj = guildId(1508);
   const nativeStackNavigation = obj.useNativeStackNavigation();
-  let obj2 = guildId(16753);
+  let obj2 = guildId(16875);
   const displayNameAfterSave = obj2.useDisplayNameAfterSave(user, guildId);
-  const obj3 = guildId(8808);
+  const obj3 = guildId(8823);
   const guildMemberOrUserPendingDisplayNameStyles = obj3.useGuildMemberOrUserPendingDisplayNameStyles(user, guildId);
   ({ userDisplayNameStyles, guildDisplayNameStyles, pendingDisplayNameStyles } = guildMemberOrUserPendingDisplayNameStyles);
-  const obj4 = guildId(8808);
+  const obj4 = guildId(8823);
   let profilePreviewValue = obj4.getProfilePreviewValue({ userValue: userDisplayNameStyles, guildValue: guildDisplayNameStyles, pendingValue: pendingDisplayNameStyles, guildId });
   const items = [nativeStackNavigation, guildId];
   const callback = react.useCallback(() => {
@@ -51,11 +51,11 @@ export default function _default(disabled) {
     const obj2 = { guildId };
     nativeStackNavigation.navigate(metroRequire.DISPLAY_NAME_STYLES, obj2);
   }, items);
-  nativeStackNavigation(16745);
+  nativeStackNavigation(16867);
   const intl = guildId(1114).intl;
-  const obj6 = guildId(16746);
-  ({ userId: user.id, userName: displayNameAfterSave, pendingDisplayNameStyles: profilePreviewValue, ignoreDisabledStylesSetting: true, effectDisplayType: tmp2(10560).EffectDisplayType.STATIC, variant: "heading-xl/semibold", defaultColor: "text-muted", lineClamp: 1 });
-  nativeStackNavigation(10559);
+  const obj6 = guildId(16868);
+  ({ userId: user.id, userName: displayNameAfterSave, pendingDisplayNameStyles: profilePreviewValue, ignoreDisabledStylesSetting: true, effectDisplayType: tmp2(10578).EffectDisplayType.STATIC, variant: "heading-xl/semibold", defaultColor: "text-muted", lineClamp: 1 });
+  nativeStackNavigation(10577);
   tmp2 = guildId;
   if (profilePreviewValue == null) {
     profilePreviewValue = null;

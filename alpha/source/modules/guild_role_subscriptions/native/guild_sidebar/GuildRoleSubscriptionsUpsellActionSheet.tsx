@@ -1,22 +1,22 @@
-// Module ID: 18689
-// Function ID: 18690
+// Module ID: 18796
+// Function ID: 18797
 // Name: GuildRoleSubscriptionsUpsellActionSheet
-// Dependencies: [19, 17, 1071, 5164, 21, 5315, 7738, 18690, 5846, 1114, 5860, 9340, 2]
+// Dependencies: [19, 17, 1071, 5176, 21, 5327, 7748, 18797, 5855, 1114, 5869, 9356, 2]
 // Exports: default
 
-// Module 18689 (GuildRoleSubscriptionsUpsellActionSheet)
+// Module 18796 (GuildRoleSubscriptionsUpsellActionSheet)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1114 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5164 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import components_Button_Button from "components/Button/Button" /* 5860 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7738 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9340 */;
-import PremiumRoleUnavailableImage from "PremiumRoleUnavailableImage" /* 18690 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5176 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import components_Button_Button from "components/Button/Button" /* 5869 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7748 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9356 */;
+import PremiumRoleUnavailableImage from "PremiumRoleUnavailableImage" /* 18797 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5315 */;
+import createStyles from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;

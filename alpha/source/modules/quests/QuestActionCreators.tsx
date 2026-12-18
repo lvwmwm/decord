@@ -1,37 +1,37 @@
-// Module ID: 9827
-// Function ID: 9828
+// Module ID: 9843
+// Function ID: 9844
 // Name: QuestActionCreators
-// Dependencies: [5, 9825, 9828, 6183, 5663, 6182, 9791, 9793, 6191, 1071, 3, 6194, 1288, 572, 6000, 1114, 9800, 1245, 5693, 1267, 9829, 9931, 6198, 9932, 9835, 5689, 5698, 9933, 9934, 6157, 9833, 5365, 6193, 9936, 9937, 9808, 9955, 1259, 9847, 9957, 9940, 1088, 9958, 9956, 9959, 2, 9961]
+// Dependencies: [5, 9841, 9844, 6193, 5668, 6192, 9807, 9809, 6201, 1071, 3, 6204, 1288, 572, 6009, 1114, 9816, 1245, 5702, 1267, 9845, 9947, 6208, 9948, 9851, 5694, 5707, 9949, 9950, 6167, 9849, 5499, 6203, 9952, 9953, 9824, 9971, 1259, 9863, 9973, 9956, 1088, 9974, 9972, 9975, 2, 9977]
 // Exports: checkInPlatformQuest, claimRewardModalReward, completeQuestPreview, dismissProgressTrackingFailureNotice, dismissQuestActivityModal, dismissQuestContent, enrollInQuest, fetchClaimedQuests, fetchEarnedQuestToDeliver, fetchQuest, fetchQuestHomeHero, fetchQuestHomeHeroPreview, fetchQuestPreview, fetchQuestRewardCode, fetchQuestToDeliver, fetchVideoTranscript, manualStopConsoleQuest, manuallyStartConsoleQuest, markAdContentSeen, markAdContentUnseen, markQuestDiscovered, overrideQuestForPlacement, questsVisibleMobileMessagesChanged, resetOptimisticProgress, resetQuestDismissibilityStatus, resetQuestPreviewStatus, resetQuestSeriesRewardPreviewStatus, resetRecentQuestCompletions, selectTaskPlatform, sendHeartbeat, setAutoEnroll, updateOptimisticProgress, updatePrevRestingQuestDockMode, updateQuestDockExpandedOnScreen, updateQuestDockVisibilityEligibility, updateVideoProgress
 
-// Module 9827 (QuestActionCreators)
+// Module 9843 (QuestActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5693 */;
-import SessionHeartbeatScheduler from "SessionHeartbeatScheduler" /* 6157 */;
-import QuestTypes from "QuestTypes" /* 6194 */;
-import AdCreativeType from "AdCreativeType" /* 6198 */;
-import VideoQuestUIStore2 from "VideoQuestUIStore" /* 9793 */;
-import AdDecisionUtils from "AdDecisionUtils" /* 9808 */;
-import SidebarVisibilityMethodStore from "SidebarVisibilityMethodStore" /* 9828 */;
-import captureAdUserAction2 from "captureAdUserAction" /* 9829 */;
-import QuestDataUtils from "QuestDataUtils" /* 9835 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9931 */;
-import VirtualCurrencyUtils from "VirtualCurrencyUtils" /* 9932 */;
-import DiscordAppStateDefault from "DiscordAppState" /* 9956 */;
-import EarnedDecisionRoundtripTrackerDefault from "EarnedDecisionRoundtripTracker" /* 9957 */;
-import QuestHomeHeroSharedAdRefreshExperiment2 from "QuestHomeHeroSharedAdRefreshExperiment" /* 9958 */;
-import AdDeliveryActionCreators from "AdDeliveryActionCreators" /* 9961 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5702 */;
+import SessionHeartbeatScheduler from "SessionHeartbeatScheduler" /* 6167 */;
+import QuestTypes from "QuestTypes" /* 6204 */;
+import AdCreativeType from "AdCreativeType" /* 6208 */;
+import VideoQuestUIStore2 from "VideoQuestUIStore" /* 9809 */;
+import AdDecisionUtils from "AdDecisionUtils" /* 9824 */;
+import SidebarVisibilityMethodStore from "SidebarVisibilityMethodStore" /* 9844 */;
+import captureAdUserAction2 from "captureAdUserAction" /* 9845 */;
+import QuestDataUtils from "QuestDataUtils" /* 9851 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9947 */;
+import VirtualCurrencyUtils from "VirtualCurrencyUtils" /* 9948 */;
+import DiscordAppStateDefault from "DiscordAppState" /* 9972 */;
+import EarnedDecisionRoundtripTrackerDefault from "EarnedDecisionRoundtripTracker" /* 9973 */;
+import QuestHomeHeroSharedAdRefreshExperiment2 from "QuestHomeHeroSharedAdRefreshExperiment" /* 9974 */;
+import AdDeliveryActionCreators from "AdDeliveryActionCreators" /* 9977 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import AdDeliveryStore from "AdDeliveryStore" /* 9825 */;
-import ExpandedGuildFolderStore from "ExpandedGuildFolderStore" /* 6183 */;
-import NetworkStore from "NetworkStore" /* 5663 */;
-import SortedGuildStore from "SortedGuildStore" /* 6182 */;
-import QuestStore from "QuestStore" /* 9791 */;
-import QuestConstants from "QuestConstants" /* 6191 */;
+import AdDeliveryStore from "AdDeliveryStore" /* 9841 */;
+import ExpandedGuildFolderStore from "ExpandedGuildFolderStore" /* 6193 */;
+import NetworkStore from "NetworkStore" /* 5668 */;
+import SortedGuildStore from "SortedGuildStore" /* 6192 */;
+import QuestStore from "QuestStore" /* 9807 */;
+import QuestConstants from "QuestConstants" /* 6201 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -2410,7 +2410,7 @@ obj = function _fetchQuestHomeHero() {
     let prop;
     let prop1;
     let response_ttl_seconds;
-    let tmp85;
+    let tmp86;
     if (c7 === 2) {
       c7 = 3;
       throw new TypeError("Generator functions may not be called on executing generators");
@@ -2490,12 +2490,12 @@ obj = function _fetchQuestHomeHero() {
         } else if (1 === c6) {
           c5 = 0;
           let closure_9 = closure_4;
-          const obj7 = { type: "QUESTS_FETCH_QUEST_HOME_HERO_FAILURE", error: tmp85, placement: QUEST_HOME_BANNER_DESKTOP };
+          const obj7 = { type: "QUESTS_FETCH_QUEST_HOME_HERO_FAILURE", error: tmp86, placement: QUEST_HOME_BANNER_DESKTOP };
           const dispatch2 = closure_131_1(closure_131_2[13]).dispatch;
           const self = this;
           const self2 = this;
-          const tmp81 = closure_131_1(closure_131_2[13]);
-          tmp85 = new closure_131_1(closure_131_2[14])(closure_9);
+          const tmp82 = closure_131_1(closure_131_2[13]);
+          tmp86 = new closure_131_1(closure_131_2[14])(closure_9);
           dispatch = dispatch2(obj7);
           throw closure_9;
         } else if (2 === c6) {
@@ -2563,6 +2563,7 @@ obj = function _fetchQuestHomeHero() {
           return obj19;
         } else {
           body = value.body;
+          const batch_ttl_seconds = body.batch_ttl_seconds;
           dispatch = body.decisions;
           let first;
           if (dispatch != null) {
@@ -2595,7 +2596,7 @@ obj = function _fetchQuestHomeHero() {
             questHomeHero = obj.questHomeHeroFromServer(creative_type);
           }
           dispatch = closure_131_1(closure_131_2[13]).dispatch;
-          const obj20 = { type: "QUESTS_FETCH_QUEST_HOME_HERO_SUCCESS", questHomeHero, adDecisionData: obj21, metadataSealed: metadata_sealed, trafficMetadataSealed: prop, provenanceMetadataSealed: prop1, adContext: ad_context, responseTtlSeconds: response_ttl_seconds, placement: QUEST_HOME_BANNER_DESKTOP, fetchedAt };
+          const obj20 = { type: "QUESTS_FETCH_QUEST_HOME_HERO_SUCCESS", questHomeHero, adDecisionData: obj21, metadataSealed: metadata_sealed, trafficMetadataSealed: prop, provenanceMetadataSealed: prop1, adContext: ad_context, responseTtlSeconds: response_ttl_seconds, batchTtlSeconds: body.batch_ttl_seconds, placement: QUEST_HOME_BANNER_DESKTOP, fetchedAt };
           let ad_id;
           const tmp25 = closure_131_1(closure_131_2[13]);
           if (closure_6 != null) {
@@ -2662,11 +2663,11 @@ obj = function _fetchQuestHomeHero() {
         }
         c7 = 3;
         return { value: "JSON", done: null };
-      } catch (tmp100) {
-        closure_4 = tmp100;
+      } catch (tmp101) {
+        closure_4 = tmp101;
         if (0 === c5) {
           c7 = 3;
-          throw tmp100;
+          throw tmp101;
         } else {
           c6 = 1;
         }

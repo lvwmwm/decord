@@ -1,15 +1,15 @@
-// Module ID: 17539
-// Function ID: 17540
+// Module ID: 17657
+// Function ID: 17658
 // Name: GuildRoleSubscriptionTypeUtils
-// Dependencies: [17514, 1393, 1082, 1114, 6114, 2]
+// Dependencies: [17632, 1393, 1082, 1114, 6123, 2]
 // Exports: formatMonthlyPriceLabel, formatPlanInterval, formatPlanIntervalDuration, getBenefitKey, isChannelBenefit, isIntangibleBenefit
 
-// Module 17539 (GuildRoleSubscriptionTypeUtils)
+// Module 17657 (GuildRoleSubscriptionTypeUtils)
 import Constants from "Constants" /* 1082 */;
 import intl5 from "intl" /* 1114 */;
 import PremiumConstants from "PremiumConstants" /* 1393 */;
-import PriceUtils from "PriceUtils" /* 6114 */;
-import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17514 */;
+import PriceUtils from "PriceUtils" /* 6123 */;
+import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17632 */;
 import size from "module_2" /* 2 */;
 
 const constants = GuildRoleSubscriptionsConstants.GuildRoleSubscriptionBenefitTypes;

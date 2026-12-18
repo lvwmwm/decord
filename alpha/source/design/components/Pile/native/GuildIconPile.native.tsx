@@ -1,14 +1,14 @@
-// Module ID: 13804
-// Function ID: 13805
+// Module ID: 13827
+// Function ID: 13828
 // Name: GuildIconPile
-// Dependencies: [19, 21, 6793, 13805, 13807, 8928, 13806, 2]
+// Dependencies: [19, 21, 6803, 13828, 13830, 8943, 13829, 2]
 // Exports: GuildIconPile
 
-// Module 13804 (GuildIconPile)
-import GuildIcon from "GuildIcon" /* 6793 */;
-import ClipView from "ClipView" /* 8928 */;
-import Pile2 from "Pile" /* 13805 */;
-import ListUtils from "ListUtils" /* 13807 */;
+// Module 13827 (GuildIconPile)
+import GuildIcon from "GuildIcon" /* 6803 */;
+import ClipView from "ClipView" /* 8943 */;
+import Pile2 from "Pile" /* 13828 */;
+import ListUtils from "ListUtils" /* 13830 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -16,7 +16,7 @@ import size from "module_2" /* 2 */;
 let c3;
 let closure_4;
 let tmp2;
-const PileOverflow = tmp2(13806);
+const PileOverflow = tmp2(13829);
 ({ jsx: c3, jsxs: closure_4 } = Fragment);
 const result = size.fileFinishedImporting("design/components/Pile/native/GuildIconPile.native.tsx");
 

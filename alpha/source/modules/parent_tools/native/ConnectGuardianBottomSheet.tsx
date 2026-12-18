@@ -1,23 +1,23 @@
-// Module ID: 17090
-// Function ID: 17091
+// Module ID: 17210
+// Function ID: 17211
 // Name: ConnectGuardianBottomSheet
-// Dependencies: [19, 17, 8429, 8430, 21, 5315, 575, 563, 5755, 17091, 7738, 5846, 1114, 2892, 17092, 5860, 2]
+// Dependencies: [19, 17, 8444, 8445, 21, 5327, 575, 563, 5764, 17211, 7748, 5855, 1114, 2900, 15589, 5869, 2]
 // Exports: default
 
-// Module 17090 (ConnectGuardianBottomSheet)
+// Module 17210 (ConnectGuardianBottomSheet)
 import react_native from "react-native" /* 17 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef2892 from "module_2892" /* 2892 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7738 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8430 */;
-import useOnNewPendingRequestDefault from "useOnNewPendingRequest" /* 17091 */;
+import _modDef2900 from "module_2900" /* 2900 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7748 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8445 */;
+import useOnNewPendingRequestDefault from "useOnNewPendingRequest" /* 17211 */;
 import react from "react" /* 19 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8429 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8444 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -67,19 +67,19 @@ export default function ConnectGuardianBottomSheet(arg0) {
   const Text = Text_Text.Text;
   if (title == null) {
     const intl = tmp2(1114).intl;
-    title = intl.string(tmp7(2892).aCUVfL);
+    title = intl.string(tmp7(2900).aCUVfL);
   }
   items2 = [metroImportDefault(Text, obj5), ];
   const obj6 = { style: tmp.centered, variant: "body-md/medium", color: "text-default", children: body };
-  const Text2 = tmp2(5846).Text;
+  const Text2 = tmp2(5855).Text;
   if (body == null) {
     const intl2 = tmp2(1114).intl;
-    body = intl2.format(tmp7(2892)["2O6ltn"], { link: "https://support.discord.com/hc/articles/14155060633623" });
+    body = intl2.format(tmp7(2900)["2O6ltn"], { link: "https://support.discord.com/hc/articles/14155060633623" });
   }
   items2[1] = metroImportDefault(Text2, obj6);
   items3 = [metroImportAll(View, obj4), , ];
   const obj7 = { style: tmp.cardContainer, children: metroImportDefault(ConnectGuardianCard, obj8) };
-  ConnectGuardianCard = tmp2(17092).ConnectGuardianCard;
+  ConnectGuardianCard = tmp2(15589).ConnectGuardianCard;
   if (stateFromStores == null) {
     stateFromStores = linkCode;
   }
@@ -89,8 +89,8 @@ export default function ConnectGuardianBottomSheet(arg0) {
   }
   const obj9 = { startExpanded: true, children: metroImportAll(View, obj3) };
   items3[1] = metroImportDefault(View, obj7);
-  const obj10 = { variant: "secondary", size: "md", text: intl3.string(_modDef2892.Hsm5IF), onPress: callback };
-  const Button = tmp2(5860).Button;
+  const obj10 = { variant: "secondary", size: "md", text: intl3.string(_modDef2900.Hsm5IF), onPress: callback };
+  const Button = tmp2(5869).Button;
   intl3 = tmp2(1114).intl;
   items3[2] = metroImportDefault(Button, obj10);
   return metroImportDefault(BottomSheet, obj9);

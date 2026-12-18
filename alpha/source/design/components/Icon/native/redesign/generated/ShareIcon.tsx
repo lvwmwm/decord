@@ -1,14 +1,14 @@
-// Module ID: 12596
-// Function ID: 12597
+// Module ID: 12626
+// Function ID: 12627
 // Name: ShareIcon
-// Dependencies: [19, 21, 575, 6041, 9357, 2]
+// Dependencies: [19, 21, 575, 6050, 9373, 2]
 // Exports: ShareIcon
 
-// Module 12596 (ShareIcon)
+// Module 12626 (ShareIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6041 */;
-import AssetRegistry from "AssetRegistry" /* 9357 */;
+import BaseIconImage2 from "BaseIconImage" /* 6050 */;
+import AssetRegistry from "AssetRegistry" /* 9373 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

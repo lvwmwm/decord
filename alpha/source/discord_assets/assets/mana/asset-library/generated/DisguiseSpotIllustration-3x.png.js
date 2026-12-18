@@ -1,8 +1,8 @@
-// Module ID: 20471
-// Function ID: 20472
+// Module ID: 20555
+// Function ID: 20556
 // Dependencies: [2]
 
-// Module 20471
+// Module 20555
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/DisguiseSpotIllustration-3x.png.js");

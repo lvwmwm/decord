@@ -1,17 +1,17 @@
-// Module ID: 19647
-// Function ID: 19648
+// Module ID: 19731
+// Function ID: 19732
 // Name: ConjureAppBuildProgressNotice
-// Dependencies: [19, 17, 21, 5315, 575, 19460, 8183, 5846, 8186, 7026, 1114, 4454, 2]
+// Dependencies: [19, 17, 21, 5327, 575, 19545, 8198, 5855, 8201, 7036, 1114, 4462, 2]
 // Exports: default
 
-// Module 19647 (ConjureAppBuildProgressNotice)
+// Module 19731 (ConjureAppBuildProgressNotice)
 import nativeDefault from "native" /* 575 */;
-import _modDef4454 from "module_4454" /* 4454 */;
-import conjureAppBuildProgress2 from "conjureAppBuildProgress" /* 19460 */;
+import _modDef4462 from "module_4462" /* 4462 */;
+import conjureAppBuildProgress2 from "conjureAppBuildProgress" /* 19545 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5315 */;
+import createStyles from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -31,33 +31,33 @@ export default function ConjureAppBuildProgressNotice(projectId) {
   let items;
   projectId = projectId.projectId;
   const tmp = closure_7();
-  let obj = projectId(19460);
+  let obj = projectId(19545);
   const conjureAppBuildProgress = obj.useConjureAppBuildProgress(projectId);
   if (null == conjureAppBuildProgress) {
     return null;
   } else {
     let tmp6;
-    const tmp2Result = projectId(19460);
+    const tmp2Result = projectId(19545);
     const result = tmp2Result.formatConjureAppBuildProgress(conjureAppBuildProgress);
     if ("publish_failed" === conjureAppBuildProgress.phase) {
       const obj2 = { type: "warning", role: "alert", message: result };
-      tmp6 = closure_5(tmp2(8183).InlineNotice, obj2);
+      tmp6 = closure_5(tmp2(8198).InlineNotice, obj2);
     } else {
       const obj3 = { style: tmp.pill, accessibilityLiveRegion: "polite", children: items };
       items = [closure_5(closure_3, { size: "small" }), , ];
       const obj4 = { variant: "body-sm/medium", color: "text-default", style: tmp.label, children: result };
-      items[1] = closure_5(projectId(5846).Text, obj4);
+      items[1] = closure_5(projectId(5855).Text, obj4);
       const obj5 = {
         variant: "tertiary",
         size: "sm",
-        icon: closure_5(projectId(7026).XSmallIcon, { size: "sm" }),
-        accessibilityLabel: intl.string(_modDef4454.KQUuAZ),
+        icon: closure_5(projectId(7036).XSmallIcon, { size: "sm" }),
+        accessibilityLabel: intl.string(_modDef4462.KQUuAZ),
         onPress() {
               const obj = conjureAppBuildProgress2;
               return obj.dismissConjureAppBuildProgress(projectId);
             }
       };
-      const IconButton = tmp2(8186).IconButton;
+      const IconButton = tmp2(8201).IconButton;
       intl = tmp2(1114).intl;
       items[2] = closure_5(IconButton, obj5);
       tmp6 = closure_6(closure_4, obj3);

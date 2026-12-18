@@ -1,26 +1,26 @@
-// Module ID: 16532
-// Function ID: 16533
+// Module ID: 16655
+// Function ID: 16656
 // Name: ConjureVoiceSessionCoordinator
-// Dependencies: [5506, 502, 2139, 5521, 1391, 5517, 1071, 5679, 5526, 16533, 5680, 7876, 16534, 1272, 572, 16535, 12, 5677, 16536, 5514, 2]
+// Dependencies: [5508, 502, 2139, 5523, 1391, 5519, 1071, 5684, 5531, 16656, 5685, 7889, 16657, 1272, 572, 16658, 12, 5682, 16659, 5516, 2]
 
-// Module 16532 (ConjureVoiceSessionCoordinator)
+// Module 16655 (ConjureVoiceSessionCoordinator)
 import _modDef12 from "module_12" /* 12 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants2 from "Constants" /* 1071 */;
-import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5514 */;
-import SpatialAudioConstants from "SpatialAudioConstants" /* 5679 */;
-import SpatialAudioForVoiceExperimentDefault from "SpatialAudioForVoiceExperiment" /* 5680 */;
-import RPCErrorDefault from "RPCError" /* 7876 */;
-import validateEmbeddedAppFrame from "validateEmbeddedAppFrame" /* 16533 */;
-import ConjureVoiceAcoustics from "ConjureVoiceAcoustics" /* 16535 */;
-import ConjureVoiceGeometry from "ConjureVoiceGeometry" /* 16536 */;
-import FramesStore from "FramesStore" /* 5506 */;
+import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5516 */;
+import SpatialAudioConstants from "SpatialAudioConstants" /* 5684 */;
+import SpatialAudioForVoiceExperimentDefault from "SpatialAudioForVoiceExperiment" /* 5685 */;
+import RPCErrorDefault from "RPCError" /* 7889 */;
+import validateEmbeddedAppFrame from "validateEmbeddedAppFrame" /* 16656 */;
+import ConjureVoiceAcoustics from "ConjureVoiceAcoustics" /* 16658 */;
+import ConjureVoiceGeometry from "ConjureVoiceGeometry" /* 16659 */;
+import FramesStore from "FramesStore" /* 5508 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2139 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5521 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5523 */;
 import UserStore from "UserStore" /* 1391 */;
-import VoiceStateStore from "VoiceStateStore" /* 5517 */;
-import Constants from "Constants" /* 5526 */;
+import VoiceStateStore from "VoiceStateStore" /* 5519 */;
+import Constants from "Constants" /* 5531 */;
 import size from "module_2" /* 2 */;
 
 const validateEmbeddedAppFrameDefault = validateEmbeddedAppFrame;
@@ -29,7 +29,7 @@ let dependencyMap, importDefault, set, user, user_id;
 let closure_12;
 let tmp7;
 let unpackModuleId;
-const AudioActionCreatorsDefault = tmp7(5677);
+const AudioActionCreatorsDefault = tmp7(5682);
 const RPCErrors = Constants2.RPCErrors;
 const authStore = SpatialAudioConstants.SpatialAudioOverrideSource;
 ({ Features: unpackModuleId, MediaEngineContextTypes: closure_12 } = Constants);
@@ -149,11 +149,11 @@ class ConjureVoiceSessionCoordinator {
     if (null != connectedRTCConnection) {
       if (null != mediaEngineConnectionId) {
         if (channelId !== connectedRTCConnection.channelId) {
-          const obj13 = handleFrameLifecycleChange(16534);
+          const obj13 = handleFrameLifecycleChange(16657);
           if (obj13.isConjureApplication(applicationId)) {
-            const tmp33Result = handleFrameLifecycleChange(16534);
+            const tmp33Result = handleFrameLifecycleChange(16657);
             if (!tmp33Result.isUserScopedConjureApplication(applicationId)) {
-              const tmp33Result2 = handleFrameLifecycleChange(16534);
+              const tmp33Result2 = handleFrameLifecycleChange(16657);
               if (!tmp33Result2.isVoiceChannelInFrameGuild(frame, connectedRTCConnection.channelId)) {
                 const self4 = this;
                 const self5 = this;
@@ -259,7 +259,7 @@ class ConjureVoiceSessionCoordinator {
         const tmp18 = new RPCErrorDefault(obj3, roomError);
         throw tmp18;
       } else {
-        const tmp9Result = tmp9(16535);
+        const tmp9Result = tmp9(16658);
         validateSessionResult.acoustics = tmp9Result.toSpatialAudioOverrides(acoustics);
         const result = self.syncSpatialAudioOverrides();
       }

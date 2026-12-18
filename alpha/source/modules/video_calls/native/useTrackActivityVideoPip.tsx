@@ -1,14 +1,14 @@
-// Module ID: 14512
-// Function ID: 14513
+// Module ID: 14543
+// Function ID: 14544
 // Name: useTrackActivityVideoPip
-// Dependencies: [19, 10034, 1071, 563, 5987, 13248, 1259, 2]
+// Dependencies: [19, 10050, 1071, 563, 5996, 13278, 1259, 2]
 // Exports: default
 
-// Module 14512 (useTrackActivityVideoPip)
+// Module 14543 (useTrackActivityVideoPip)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import react_mod from "react" /* 19 */;
-import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 10034 */;
+import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 10050 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -27,9 +27,9 @@ export default function useTrackActivityPip(arg0) {
   let obj = require("useStateFromStores");
   const items = [ChannelCallLifecycleStore];
   const stateFromStores = obj.useStateFromStores(items, () => pipEnabledWhileFocusedOnActivityOrStream.isPipEnabledWhileFocusedOnActivityOrStream());
-  const tmp2 = stateFromStores(5987)(stateFromStores);
+  const tmp2 = stateFromStores(5996)(stateFromStores);
   dependencyMap = tmp2;
-  const tmp3 = stateFromStores(13248)();
+  const tmp3 = stateFromStores(13278)();
   react = tmp3;
   const items1 = [stateFromStores, tmp2, arg0, tmp3];
   const effect = react.useEffect(() => {

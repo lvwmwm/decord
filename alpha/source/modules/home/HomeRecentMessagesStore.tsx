@@ -1,20 +1,20 @@
-// Module ID: 15815
-// Function ID: 15816
+// Module ID: 15939
+// Function ID: 15940
 // Name: HomeRecentMessagesStore
-// Dependencies: [502, 5257, 1391, 15816, 559, 1088, 6255, 11, 15817, 504, 572, 2]
+// Dependencies: [502, 5269, 1391, 15940, 559, 1088, 6265, 11, 15941, 504, 572, 2]
 
-// Module 15815 (HomeRecentMessagesStore)
+// Module 15939 (HomeRecentMessagesStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6255 */;
-import uniqByDefault from "uniqBy" /* 15817 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6265 */;
+import uniqByDefault from "uniqBy" /* 15941 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import RelationshipStore from "RelationshipStore" /* 5257 */;
+import RelationshipStore from "RelationshipStore" /* 5269 */;
 import UserStore from "UserStore" /* 1391 */;
-import HomeConstants from "HomeConstants" /* 15816 */;
+import HomeConstants from "HomeConstants" /* 15940 */;
 import size from "module_2" /* 2 */;
 
 let set;

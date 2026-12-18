@@ -1,10 +1,10 @@
-// Module ID: 10351
-// Function ID: 10352
+// Module ID: 10369
+// Function ID: 10370
 // Name: IAPUtils
-// Dependencies: [5, 17, 5849, 5975, 1391, 6125, 1071, 1393, 1382, 10352, 10353, 3, 38, 10372, 8706, 12, 1272, 5131, 504, 10373, 1381, 5272, 10374, 2]
+// Dependencies: [5, 17, 5858, 5984, 1391, 6134, 1071, 1393, 1382, 10370, 10371, 3, 38, 10390, 8721, 12, 1272, 5143, 504, 10391, 1381, 5284, 10392, 2]
 // Exports: makeIAPRequest, manageSubscription, shouldMockIAPForceEnable, useCanPurchaseIAP
 
-// Module 10351 (IAPUtils)
+// Module 10369 (IAPUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
@@ -12,17 +12,17 @@ import _modDef38 from "module_38" /* 38 */;
 import v1 from "v1" /* 1272 */;
 import react_nativeAll from "react-native" /* 1381 */;
 import PremiumConstants from "PremiumConstants" /* 1393 */;
-import DeviceUtils from "DeviceUtils" /* 5272 */;
-import CountryCodeUtils from "CountryCodeUtils" /* 5975 */;
-import react_native2 from "react-native" /* 10352 */;
-import _mod10353 from "module_10353" /* 10353 */;
-import StorekitIAPQueueDefault from "StorekitIAPQueue" /* 10372 */;
-import GeneratedPaymentCurrencies from "GeneratedPaymentCurrencies" /* 10373 */;
-import iapProducts from "iapProducts" /* 10374 */;
+import DeviceUtils from "DeviceUtils" /* 5284 */;
+import CountryCodeUtils from "CountryCodeUtils" /* 5984 */;
+import react_native2 from "react-native" /* 10370 */;
+import _mod10371 from "module_10371" /* 10371 */;
+import StorekitIAPQueueDefault from "StorekitIAPQueue" /* 10390 */;
+import GeneratedPaymentCurrencies from "GeneratedPaymentCurrencies" /* 10391 */;
+import iapProducts from "iapProducts" /* 10392 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import DevSettingsStore from "DevSettingsStore" /* 5849 */;
+import DevSettingsStore from "DevSettingsStore" /* 5858 */;
 import UserStore from "UserStore" /* 1391 */;
-import IAPStore from "IAPStore" /* 6125 */;
+import IAPStore from "IAPStore" /* 6134 */;
 import Constants from "Constants" /* 1071 */;
 import PlatformUtils_mod from "PlatformUtils" /* 1382 */;
 import size from "module_2" /* 2 */;
@@ -33,7 +33,7 @@ let _require, arr4, c4, closure_3, closure_4, closure_5;
 let IOS_BUNDLE_ID;
 let metroImportAll;
 let tmp;
-const ProductIds = tmp(8706);
+const ProductIds = tmp(8721);
 function serializePurchaseResponse(originalTransactionDate) {
   let parsed;
   _modDef38(null != originalTransactionDate.transactionId, "should have transactionId");
@@ -98,8 +98,8 @@ let obj = function _makeIAPRequest() {
               } else {
                 c6 = 1;
                 const obj5 = { requestJSONString: tmp45, sku: tmp46, appAccountToken: convertToUUID(currentUser.id), andDangerouslyFinishTransactionAutomaticallyIOS: false, useACOM: tmp47 };
-                const requestPurchase = require("module_10353").requestPurchase;
-                require("module_10353");
+                const requestPurchase = require("module_10371").requestPurchase;
+                require("module_10371");
                 c7 = 2;
                 c8 = 1;
                 const obj6 = { value: requestPurchase(obj5), done: false };
@@ -199,7 +199,7 @@ obj = function _purchaseProduct() {
                 c5 = 1;
                 c6 = 1;
                 const obj5 = { value: obj7.clearTransactionIOS(), done: false };
-                obj7 = require("module_10353");
+                obj7 = require("module_10371");
                 return obj5;
               }
             }
@@ -488,7 +488,7 @@ obj = function _fetchStoreFront() {
               c4 = 2;
               c5 = 1;
               const obj6 = { value: obj4.getStorefront(), done: false };
-              obj4 = require("module_10353");
+              obj4 = require("module_10371");
               return obj6;
             } else {
               c5 = 3;
@@ -547,7 +547,7 @@ let _default = null;
 if (PlatformUtils.isIOS()) {
   _default = react_native2.default;
 }
-let items = [_mod10353.ErrorCode.E_USER_CANCELLED, StoreKitErrors.PAYMENT_CANCELED, _mod10353.ErrorCode.E_UNKNOWN];
+let items = [_mod10371.ErrorCode.E_USER_CANCELLED, StoreKitErrors.PAYMENT_CANCELED, _mod10371.ErrorCode.E_UNKNOWN];
 let set = new Set(items);
 new LoggerDefault("IAPUtils.tsx");
 obj = {

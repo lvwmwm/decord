@@ -1,15 +1,15 @@
-// Module ID: 16222
-// Function ID: 16223
+// Module ID: 16345
+// Function ID: 16346
 // Name: KeyboardUtils
-// Dependencies: [32, 9877, 1382, 12, 16223, 16224, 16225, 1258, 2]
+// Dependencies: [32, 9893, 1382, 12, 16346, 16347, 16348, 1258, 2]
 // Exports: areKeyCombosEqual, codeToKey, getEnv, getRawCodeFromKey, isKeyboardActivatedMouseEvent, normalizeModifierDeviceTypes, toBrowserEvents, toCombo, toKeyNames, toString
 
-// Module 16222 (KeyboardUtils)
+// Module 16345 (KeyboardUtils)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import keyCodeDefault from "keyCode" /* 16223 */;
-import KeyboardLayoutMapUtils from "KeyboardLayoutMapUtils" /* 16224 */;
+import keyCodeDefault from "keyCode" /* 16346 */;
+import KeyboardLayoutMapUtils from "KeyboardLayoutMapUtils" /* 16347 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import KeyboardConstants from "KeyboardConstants" /* 9877 */;
+import KeyboardConstants from "KeyboardConstants" /* 9893 */;
 import PlatformUtils_mod from "PlatformUtils" /* 1382 */;
 import module_12_mod from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
@@ -43,7 +43,7 @@ function _codeToKey(items1) {
   }
   return tmp14;
 }
-const f112498 = (item) => {
+const f113046 = (item) => {
   let combined;
   let items1;
   let tmp;
@@ -353,7 +353,7 @@ function codeToKey(items1) {
   }
 }
 function toKeyNames(arr) {
-  const mapped = arr.map(f112498);
+  const mapped = arr.map(f113046);
   return mapped.filter(GlobalUtils.isNotNullish);
 }
 const frozen2 = Object.freeze(invertResult2);
@@ -478,7 +478,7 @@ export function toCombo(shortcut) {
   }
   let str = shortcut.replace(/numpad plus/i, "");
   const str2 = str.replace(/NUMPAD \+/i, "numpad plus");
-  const str3 = str2.replace(/mod/i, KEYBOARD_KEY(16225).modKey);
+  const str3 = str2.replace(/mod/i, KEYBOARD_KEY(16348).modKey);
   const parts = str3.split("+");
   const mapped = parts.map((item) => {
     const str = item.trim();
@@ -556,7 +556,7 @@ export function toString(arr) {
   if (arg1 === undefined) {
     flag = false;
   }
-  const mapped = arr.map(f112498);
+  const mapped = arr.map(f113046);
   const found = mapped.filter(GlobalUtils.isNotNullish);
   if (flag) {
     const tmp2 = global;

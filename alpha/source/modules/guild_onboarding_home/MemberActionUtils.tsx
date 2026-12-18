@@ -1,15 +1,15 @@
-// Module ID: 13474
-// Function ID: 13475
+// Module ID: 13497
+// Function ID: 13498
 // Name: MemberActionUtils
-// Dependencies: [5228, 7850, 8381, 5234, 7852, 563, 1409, 2]
+// Dependencies: [5240, 7863, 8396, 5246, 7865, 563, 1409, 2]
 // Exports: useAllActionsCompleted, useMemberActionsForChannel, useNextMemberAction
 
-// Module 13474 (MemberActionUtils)
-import GuildMemberConstants from "GuildMemberConstants" /* 5234 */;
-import useIsNewMemberDefault from "useIsNewMember" /* 7852 */;
-import GuildMemberStore from "GuildMemberStore" /* 5228 */;
-import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7850 */;
-import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8381 */;
+// Module 13497 (MemberActionUtils)
+import GuildMemberConstants from "GuildMemberConstants" /* 5246 */;
+import useIsNewMemberDefault from "useIsNewMember" /* 7865 */;
+import GuildMemberStore from "GuildMemberStore" /* 5240 */;
+import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7863 */;
+import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8396 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

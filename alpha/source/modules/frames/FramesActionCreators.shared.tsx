@@ -1,18 +1,18 @@
-// Module ID: 10004
-// Function ID: 10005
+// Module ID: 10020
+// Function ID: 10021
 // Name: launchFrame
-// Dependencies: [32, 5, 5506, 5507, 5509, 7929, 7927, 10005, 572, 5514, 5508, 7930, 7917, 10007, 10012, 7937, 2]
+// Dependencies: [32, 5, 5508, 5509, 5511, 7932, 7933, 10021, 572, 5516, 5510, 7934, 7939, 10023, 10028, 7951, 2]
 // Exports: attachFrameHostWindow, attachFrameIframe, detachFrameHostWindow, detachFrameIframe, launchFrame, refreshProxyTicket, resetFrameGuestClaims, resetFrameLayoutModes, setFramePictureInPictureInteractive, setFrameRunsInBackground, setFrameUserMuted, updateFramePanelMode
 
-// Module 10004 (launchFrame)
+// Module 10020 (launchFrame)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5509 */;
-import leaveFrame from "leaveFrame" /* 7937 */;
-import leaveCurrentEmbeddedActivity from "leaveCurrentEmbeddedActivity" /* 10005 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5511 */;
+import leaveFrame from "leaveFrame" /* 7951 */;
+import leaveCurrentEmbeddedActivity from "leaveCurrentEmbeddedActivity" /* 10021 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import FramesStore from "FramesStore" /* 5506 */;
-import FramesConstants from "FramesConstants" /* 5507 */;
+import FramesStore from "FramesStore" /* 5508 */;
+import FramesConstants from "FramesConstants" /* 5509 */;
 import size from "module_2" /* 2 */;
 
 let analyticsContext, closure_4, error, finish, hostWindowKey, intent, launch, launchRequestId, message, proxyTicket, span;
@@ -350,7 +350,7 @@ function promoteFrame(frameId) {
     const tmp4 = require;
     if (null != mainFrame1) {
       if (mainFrame1.intent === metroRequire.MAIN) {
-        const tmp4Result = tmp4(7937);
+        const tmp4Result = tmp4(7951);
         tmp4Result.leaveFrame(mainFrame1.id);
       } else {
         demoteMainFrame(mainFrame1.id);

@@ -1,10 +1,10 @@
-// Module ID: 5669
-// Function ID: 5670
+// Module ID: 5674
+// Function ID: 5675
 // Name: Avx512EntropyHistogramExperiment
 // Dependencies: [1455, 2]
 // Exports: getIsAvx512EntropyHistogramEnabled
 
-// Module 5669 (Avx512EntropyHistogramExperiment)
+// Module 5674 (Avx512EntropyHistogramExperiment)
 import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 

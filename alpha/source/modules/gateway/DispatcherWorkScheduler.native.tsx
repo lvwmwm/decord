@@ -1,14 +1,14 @@
-// Module ID: 15718
-// Function ID: 15719
+// Module ID: 15839
+// Function ID: 15840
 // Name: DispatcherWorkScheduler
-// Dependencies: [15717, 1071, 15719, 572, 2]
+// Dependencies: [15838, 1071, 15840, 572, 2]
 // Exports: createDispatcherWorkScheduler
 
-// Module 15718 (DispatcherWorkScheduler)
+// Module 15839 (DispatcherWorkScheduler)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import BasicWorkScheduler2 from "BasicWorkScheduler" /* 15719 */;
-import DispatcherWorkConstants from "DispatcherWorkConstants" /* 15717 */;
+import BasicWorkScheduler2 from "BasicWorkScheduler" /* 15840 */;
+import DispatcherWorkConstants from "DispatcherWorkConstants" /* 15838 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
@@ -17,7 +17,7 @@ let c2;
 let c3;
 let closure_4;
 let hasOwnProperty;
-const f111278 = (state) => {
+const f111817 = (state) => {
   const result = closure_0._trackAppBackgrounded(state.state === AppStates.BACKGROUND);
 };
 ({ DISPATCHER_CALLBACK_MAX_TIME_REMAINING_MS: c2, NATIVE_WORK_BACKOFF_MS: c3, NATIVE_WORK_DEADLINE_MS: closure_4, WorkIdleDeadline: hasOwnProperty } = DispatcherWorkConstants);
@@ -29,7 +29,7 @@ class DispatcherWorkScheduler extends BasicWorkScheduler {
     const tmp3 = new DispatcherWorkScheduler(tmp2, tmp, new.target, this, undefined);
     importDefault = tmp3;
     const obj = DispatcherDefault;
-    const subscription = obj.subscribe("APP_STATE_UPDATE", f111278);
+    const subscription = obj.subscribe("APP_STATE_UPDATE", f111817);
     return tmp3;
   }
   _queueIdleCallback() {
@@ -71,7 +71,7 @@ export function createDispatcherWorkScheduler() {
     const tmp5 = new DispatcherWorkScheduler(tmp2, tmp, tmp3, this, undefined);
     importDefault = tmp5;
     const obj = DispatcherDefault;
-    const subscription = obj.subscribe("APP_STATE_UPDATE", f111278);
+    const subscription = obj.subscribe("APP_STATE_UPDATE", f111817);
     return tmp5;
   } else {
     throw new TypeError("Trying to call a non-function");

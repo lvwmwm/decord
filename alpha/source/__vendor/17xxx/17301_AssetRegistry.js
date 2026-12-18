@@ -1,0 +1,10 @@
+// Module ID: 17301
+// Function ID: 17302
+// Name: AssetRegistry
+// Dependencies: [1120]
+
+// Module 17301 (AssetRegistry)
+import AssetRegistry from "AssetRegistry" /* 1120 */;
+
+
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images", width: 24, height: 24, scales: [2, 3], hash: "e5597814a0893b2321f6b666c9cfcb40", name: "ClipsIcon", type: "png" });

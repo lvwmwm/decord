@@ -1,17 +1,17 @@
-// Module ID: 19740
-// Function ID: 19741
+// Module ID: 19825
+// Function ID: 19826
 // Name: useChannelAppFrameTeardown
-// Dependencies: [19, 5167, 5247, 5506, 5507, 1071, 504, 7937, 2]
+// Dependencies: [19, 5179, 5259, 5508, 5509, 1071, 504, 7951, 2]
 // Exports: default
 
-// Module 19740 (useChannelAppFrameTeardown)
+// Module 19825 (useChannelAppFrameTeardown)
 import Constants from "Constants" /* 1071 */;
-import FramesConstants from "FramesConstants" /* 5507 */;
-import leaveFrame from "leaveFrame" /* 7937 */;
+import FramesConstants from "FramesConstants" /* 5509 */;
+import leaveFrame from "leaveFrame" /* 7951 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import PermissionStore from "PermissionStore" /* 5247 */;
-import FramesStore from "FramesStore" /* 5506 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import PermissionStore from "PermissionStore" /* 5259 */;
+import FramesStore from "FramesStore" /* 5508 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

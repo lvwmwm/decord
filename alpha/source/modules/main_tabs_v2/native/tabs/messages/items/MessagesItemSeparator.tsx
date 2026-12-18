@@ -1,14 +1,14 @@
-// Module ID: 18543
-// Function ID: 18544
+// Module ID: 18649
+// Function ID: 18650
 // Name: MessagesItemSeparator
-// Dependencies: [19, 17, 21, 575, 5315, 2]
+// Dependencies: [19, 17, 21, 575, 5327, 2]
 
-// Module 18543 (MessagesItemSeparator)
+// Module 18649 (MessagesItemSeparator)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 let StyleSheet;

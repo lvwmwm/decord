@@ -1,16 +1,16 @@
-// Module ID: 15966
-// Function ID: 15967
+// Module ID: 16090
+// Function ID: 16091
 // Name: useStreamRequestActivities
-// Dependencies: [19, 502, 5707, 7887, 8024, 9466, 504, 2]
+// Dependencies: [19, 502, 5716, 7900, 8038, 9482, 504, 2]
 // Exports: default, getStreamRequestActivities
 
-// Module 15966 (useStreamRequestActivities)
-import ActivityGamePlatforms from "ActivityGamePlatforms" /* 8024 */;
-import isPlayingGameActivityDefault from "isPlayingGameActivity" /* 9466 */;
+// Module 16090 (useStreamRequestActivities)
+import ActivityGamePlatforms from "ActivityGamePlatforms" /* 8038 */;
+import isPlayingGameActivityDefault from "isPlayingGameActivity" /* 9482 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import PresenceStore from "PresenceStore" /* 5707 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7887 */;
+import PresenceStore from "PresenceStore" /* 5716 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7900 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

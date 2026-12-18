@@ -1,20 +1,20 @@
-// Module ID: 8104
-// Function ID: 8105
+// Module ID: 8118
+// Function ID: 8119
 // Name: SafetyToastsUtils
-// Dependencies: [5167, 1391, 8098, 5942, 5370, 1114, 6768, 5062, 3676, 3158, 2892, 2]
+// Dependencies: [5179, 1391, 8112, 5951, 5527, 1114, 6778, 5070, 3684, 3166, 2900, 2]
 // Exports: getSafetyToastTypeContent
 
-// Module 8104 (SafetyToastsUtils)
+// Module 8118 (SafetyToastsUtils)
 import intl21 from "intl" /* 1114 */;
-import _modDef2892 from "module_2892" /* 2892 */;
-import _modDef3158 from "module_3158" /* 3158 */;
-import _modDef3676 from "module_3676" /* 3676 */;
-import _modDef5062 from "module_5062" /* 5062 */;
-import UserUtilsDefault from "UserUtils" /* 5370 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5942 */;
-import CopyRefreshV3Split from "CopyRefreshV3Split" /* 6768 */;
-import Constants from "Constants" /* 8098 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
+import _modDef2900 from "module_2900" /* 2900 */;
+import _modDef3166 from "module_3166" /* 3166 */;
+import _modDef3684 from "module_3684" /* 3684 */;
+import _modDef5070 from "module_5070" /* 5070 */;
+import UserUtilsDefault from "UserUtils" /* 5527 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5951 */;
+import CopyRefreshV3Split from "CopyRefreshV3Split" /* 6778 */;
+import Constants from "Constants" /* 8112 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
 import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
 
@@ -72,16 +72,16 @@ export function getSafetyToastTypeContent(BLOCK_SUCCESS, id, channelId) {
     const string = intl13.string;
     const pickCopyRefreshV3Split = CopyRefreshV3Split.pickCopyRefreshV3Split;
     CopyRefreshV3Split;
-    return string(pickCopyRefreshV3Split(intl21.t.c6kn6F, _modDef5062.IK9rxE));
+    return string(pickCopyRefreshV3Split(intl21.t.c6kn6F, _modDef5070.IK9rxE));
   } else if (SafetyToastType.AGE_VERIFICATION_FAE_FAILED === BLOCK_SUCCESS) {
     const intl12 = intl21.intl;
-    return intl12.string(_modDef3676["9F2y52"]);
+    return intl12.string(_modDef3684["9F2y52"]);
   } else if (SafetyToastType.AGE_VERIFICATION_ID_FAILED === BLOCK_SUCCESS) {
     const intl11 = intl21.intl;
-    return intl11.string(_modDef3676["40UKek"]);
+    return intl11.string(_modDef3684["40UKek"]);
   } else if (SafetyToastType.AGE_VERIFICATION_UNDERAGE === BLOCK_SUCCESS) {
     const intl10 = intl21.intl;
-    return intl10.string(_modDef3676.XBGt7g);
+    return intl10.string(_modDef3684.XBGt7g);
   } else if (SafetyToastType.AGE_VERIFICATION_VERIFIED === BLOCK_SUCCESS) {
     const intl9 = intl21.intl;
     return intl9.string(intl21.t["7nKAXx"]);
@@ -90,7 +90,7 @@ export function getSafetyToastTypeContent(BLOCK_SUCCESS, id, channelId) {
     return intl8.string(intl21.t.zBpoc7);
   } else if (SafetyToastType.REPORT_TO_MOD_SUCCESS === BLOCK_SUCCESS) {
     const intl7 = intl21.intl;
-    return intl7.string(_modDef3158.iBypeZ);
+    return intl7.string(_modDef3166.iBypeZ);
   } else if (SafetyToastType.SAFETY_FEEDBACK_SUCCESS === BLOCK_SUCCESS) {
     const intl6 = intl21.intl;
     return intl6.string(intl21.t.TcFR5k);
@@ -99,13 +99,13 @@ export function getSafetyToastTypeContent(BLOCK_SUCCESS, id, channelId) {
     return intl5.string(intl21.t["susqq/"]);
   } else if (SafetyToastType.AGE_VERIFICATION_METHOD_UNAVAILABLE === BLOCK_SUCCESS) {
     const intl4 = intl21.intl;
-    return intl4.string(_modDef3676.vVwFCK);
+    return intl4.string(_modDef3684.vVwFCK);
   } else if (SafetyToastType.FAMILY_CENTER_TEEN_SETTINGS_SAVE_ERROR === BLOCK_SUCCESS) {
     const intl3 = intl21.intl;
-    return intl3.string(_modDef2892.fZG8IY);
+    return intl3.string(_modDef2900.fZG8IY);
   } else if (SafetyToastType.FAMILY_CENTER_TEEN_SETTINGS_LOAD_ERROR === BLOCK_SUCCESS) {
     const intl2 = intl21.intl;
-    return intl2.string(_modDef2892.onKDuP);
+    return intl2.string(_modDef2900.onKDuP);
   } else {
     const intl = intl21.intl;
     return intl.string(intl21.t["+c5xtT"]);

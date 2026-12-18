@@ -1,10 +1,10 @@
-// Module ID: 9200
-// Function ID: 9201
+// Module ID: 9216
+// Function ID: 9217
 // Name: SearchConstants
-// Dependencies: [1071, 9201, 2]
+// Dependencies: [1071, 9217, 2]
 
-// Module 9200 (SearchConstants)
-import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9201 */;
+// Module 9216 (SearchConstants)
+import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9217 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

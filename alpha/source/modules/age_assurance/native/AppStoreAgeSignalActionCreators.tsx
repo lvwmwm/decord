@@ -1,10 +1,10 @@
-// Module ID: 8320
-// Function ID: 8321
+// Module ID: 8335
+// Function ID: 8336
 // Name: AppStoreAgeSignalActionCreators
 // Dependencies: [5, 1071, 1288, 2]
 // Exports: registerAgeSignalAttestKey, reinstateAppStoreConsent, requestAgeSignalChallenge, submitAgeSignal
 
-// Module 8320 (AppStoreAgeSignalActionCreators)
+// Module 8335 (AppStoreAgeSignalActionCreators)
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;

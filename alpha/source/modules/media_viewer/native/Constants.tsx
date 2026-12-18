@@ -1,9 +1,9 @@
-// Module ID: 9032
-// Function ID: 9033
+// Module ID: 9047
+// Function ID: 9048
 // Name: Constants
 // Dependencies: [2]
 
-// Module 9032 (Constants)
+// Module 9047 (Constants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/media_viewer/native/Constants.tsx");

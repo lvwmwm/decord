@@ -1,11 +1,11 @@
-// Module ID: 14403
-// Function ID: 14404
+// Module ID: 14434
+// Function ID: 14435
 // Name: useParticipantTileTapGesture
-// Dependencies: [7109, 2]
+// Dependencies: [7119, 2]
 // Exports: default
 
-// Module 14403 (useParticipantTileTapGesture)
-import LegacyBaseButton from "LegacyBaseButton" /* 7109 */;
+// Module 14434 (useParticipantTileTapGesture)
+import LegacyBaseButton from "LegacyBaseButton" /* 7119 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/video_calls/native/useParticipantTileTapGesture.tsx");

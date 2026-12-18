@@ -1,9 +1,9 @@
-// Module ID: 21320
-// Function ID: 21321
+// Module ID: 21366
+// Function ID: 21367
 // Name: DeepLinkTypes
 // Dependencies: [2]
 
-// Module 21320 (DeepLinkTypes)
+// Module 21366 (DeepLinkTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/deep_link/DeepLinkTypes.tsx");

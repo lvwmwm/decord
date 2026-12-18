@@ -1,17 +1,17 @@
-// Module ID: 18457
-// Function ID: 18458
+// Module ID: 18563
+// Function ID: 18564
 // Name: YouBarStackNavigator
-// Dependencies: [19, 17, 5219, 5347, 10529, 21, 10783, 18458, 19032, 19080, 504, 19153, 9092, 7454, 7746, 2]
+// Dependencies: [19, 17, 5231, 5697, 10547, 21, 10801, 18564, 19110, 19158, 504, 19231, 9108, 7464, 7756, 2]
 
-// Module 18457 (YouBarStackNavigator)
-import MainTabsConstants from "MainTabsConstants" /* 10529 */;
-import Notifications from "Notifications" /* 19032 */;
+// Module 18563 (YouBarStackNavigator)
+import MainTabsConstants from "MainTabsConstants" /* 10547 */;
+import Notifications from "Notifications" /* 19110 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5347 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5231 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5697 */;
 import Fragment from "Fragment" /* 21 */;
-import NativeStackView from "NativeStackView" /* 10783 */;
+import NativeStackView from "NativeStackView" /* 10801 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,16 +1,16 @@
-// Module ID: 10937
-// Function ID: 10938
+// Module ID: 10955
+// Function ID: 10956
 // Name: conjureVoiceChannelPin
-// Dependencies: [5, 5167, 5247, 1071, 572, 7908, 8357, 2]
+// Dependencies: [5, 5179, 5259, 1071, 572, 7921, 8372, 2]
 // Exports: parseVoiceChannelPinOutcome, pinVoiceChannel, resolveVoiceChannelPin
 
-// Module 10937 (conjureVoiceChannelPin)
+// Module 10955 (conjureVoiceChannelPin)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7908 */;
-import ChannelSettingsActionCreators from "ChannelSettingsActionCreators" /* 8357 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7921 */;
+import ChannelSettingsActionCreators from "ChannelSettingsActionCreators" /* 8372 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import PermissionStore from "PermissionStore" /* 5247 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import PermissionStore from "PermissionStore" /* 5259 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

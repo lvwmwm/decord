@@ -1,15 +1,15 @@
-// Module ID: 12138
-// Function ID: 12139
+// Module ID: 12168
+// Function ID: 12169
 // Name: lurkGuildFromRoute
-// Dependencies: [5, 502, 5179, 6720, 5187, 5365, 2]
+// Dependencies: [5, 502, 5191, 6730, 5199, 5499, 2]
 // Exports: default
 
-// Module 12138 (lurkGuildFromRoute)
-import PseudoGuildLookup from "PseudoGuildLookup" /* 5187 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6720 */;
+// Module 12168 (lurkGuildFromRoute)
+import PseudoGuildLookup from "PseudoGuildLookup" /* 5199 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6730 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildStore from "GuildStore" /* 5179 */;
+import GuildStore from "GuildStore" /* 5191 */;
 import size from "module_2" /* 2 */;
 
 let c6, c7, closure_4;
@@ -134,7 +134,7 @@ export default function lurkGuildFromRoute(id) {
       return Promise.resolve(false);
     } else {
       const sessionId = AuthenticationStore.getSessionId();
-      const tmp11Result = tmp11(5365);
+      const tmp11Result = tmp11(5499);
       if (tmp11Result.isValidGuildId(id)) {
         if (null != sessionId) {
           const _HermesInternal = HermesInternal;

@@ -1,14 +1,14 @@
-// Module ID: 6907
-// Function ID: 6908
+// Module ID: 6917
+// Function ID: 6918
 // Name: StageIcon
-// Dependencies: [19, 21, 575, 6041, 6849, 2]
+// Dependencies: [19, 21, 575, 6050, 6859, 2]
 // Exports: StageIcon
 
-// Module 6907 (StageIcon)
+// Module 6917 (StageIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6041 */;
-import AssetRegistry from "AssetRegistry" /* 6849 */;
+import BaseIconImage2 from "BaseIconImage" /* 6050 */;
+import AssetRegistry from "AssetRegistry" /* 6859 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

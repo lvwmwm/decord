@@ -1,14 +1,14 @@
-// Module ID: 14896
-// Function ID: 14897
+// Module ID: 14927
+// Function ID: 14928
 // Name: MosaicMediaType
-// Dependencies: [1071, 5939, 1409, 12304, 2]
+// Dependencies: [1071, 5948, 1409, 12334, 2]
 // Exports: getMosaicMediaTypeForAttachment, getMosaicMediaTypeForUnfurledMediaItem, isVisualMedia
 
-// Module 14896 (MosaicMediaType)
+// Module 14927 (MosaicMediaType)
 import Constants from "Constants" /* 1071 */;
 import FlagUtils from "FlagUtils" /* 1409 */;
-import MediaFormatTesters from "MediaFormatTesters" /* 5939 */;
-import PlaintextFilePreviewHelpers from "PlaintextFilePreviewHelpers" /* 12304 */;
+import MediaFormatTesters from "MediaFormatTesters" /* 5948 */;
+import PlaintextFilePreviewHelpers from "PlaintextFilePreviewHelpers" /* 12334 */;
 import size from "module_2" /* 2 */;
 
 const MessageAttachmentFlags = Constants.MessageAttachmentFlags;
@@ -88,7 +88,7 @@ export function getMosaicMediaTypeForUnfurledMediaItem(arg0) {
           if (obj.isImageContentType(contentType)) {
             return "IMAGE";
           } else {
-            const tmpResult = tmp(5939);
+            const tmpResult = tmp(5948);
             if (tmpResult.isVideoContentType(contentType)) {
               return "VIDEO";
             }

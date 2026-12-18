@@ -1,12 +1,12 @@
-// Module ID: 15340
-// Function ID: 15341
+// Module ID: 15369
+// Function ID: 15370
 // Name: conjureLinkEmbeds
-// Dependencies: [5, 32, 19, 1383, 12769, 2]
+// Dependencies: [5, 32, 19, 1383, 12799, 2]
 // Exports: readyConjureLinkEmbeds, resetConjureLinkEmbedsForTests, useConjureLinkPrefetch
 
-// Module 15340 (conjureLinkEmbeds)
+// Module 15369 (conjureLinkEmbeds)
 import URLUtilsDefault from "URLUtils" /* 1383 */;
-import MediaChannelActionCreators from "MediaChannelActionCreators" /* 12769 */;
+import MediaChannelActionCreators from "MediaChannelActionCreators" /* 12799 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -14,7 +14,7 @@ import size from "module_2" /* 2 */;
 
 let c0, c1, c11, c12, set2;
 
-const f110773 = (item) => {
+const f111006 = (item) => {
   obj = /^https?:\/\//i;
   return obj.test(item);
 };
@@ -27,7 +27,7 @@ function conjureLinkUrls(arr) {
     if (match == null) {
       match = [];
     }
-    const found = match.filter(f110773);
+    const found = match.filter(f111006);
     const _Set = Set;
     const self = this;
     const self2 = this;
@@ -335,7 +335,7 @@ export function readyConjureLinkEmbeds(trimmed) {
     if (match == null) {
       match = [];
     }
-    const found = match.filter(f110773);
+    const found = match.filter(f111006);
     const _Set = Set;
     const self = this;
     const self2 = this;
@@ -371,7 +371,7 @@ export function useConjureLinkPrefetch(arg0) {
       if (match == null) {
         match = [];
       }
-      const found = match.filter(f110773);
+      const found = match.filter(f111006);
       const _Set = Set;
       const self = this;
       const self2 = this;

@@ -1,18 +1,18 @@
-// Module ID: 21275
-// Function ID: 21276
+// Module ID: 21321
+// Function ID: 21322
 // Name: ApplicationStreamingManager
-// Dependencies: [19, 5725, 5621, 5526, 21, 3, 21276, 5754, 21277, 2127, 12463, 5677, 2]
+// Dependencies: [19, 5734, 5626, 5531, 21, 3, 21322, 5763, 21323, 2127, 12493, 5682, 2]
 
-// Module 21275 (ApplicationStreamingManager)
+// Module 21321 (ApplicationStreamingManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Fragment from "Fragment" /* 21 */;
-import Constants from "Constants" /* 5526 */;
-import StreamSettingsConstants from "StreamSettingsConstants" /* 5621 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5754 */;
-import MobileGoLiveUpsellExperimentDefault from "MobileGoLiveUpsellExperiment" /* 12463 */;
+import Constants from "Constants" /* 5531 */;
+import StreamSettingsConstants from "StreamSettingsConstants" /* 5626 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5763 */;
+import MobileGoLiveUpsellExperimentDefault from "MobileGoLiveUpsellExperiment" /* 12493 */;
 import react from "react" /* 19 */;
-import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5725 */;
-import ApplicationStreamingManager2 from "go_live/ApplicationStreamingManager" /* 21276 */;
+import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5734 */;
+import ApplicationStreamingManager2 from "go_live/ApplicationStreamingManager" /* 21322 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -63,7 +63,7 @@ class ApplicationStreamingManager extends ApplicationStreamingManager2 {
       const obj2 = { desktopSettings: obj3, qualityOptions: obj4, context: MediaEngineContextTypes.STREAM };
       obj3 = { sourceId, sound: soundshareEnabled };
       obj4 = { preset, resolution, frameRate: fps };
-      const tmp4Result = tmp4(5677);
+      const tmp4Result = tmp4(5682);
       tmp4Result.setGoLiveSource(obj2);
     } else {
       const _HermesInternal = HermesInternal;

@@ -1,16 +1,16 @@
-// Module ID: 9084
-// Function ID: 9085
+// Module ID: 9099
+// Function ID: 9100
 // Name: ICYMIActionCreators
-// Dependencies: [5, 9085, 502, 1391, 1071, 559, 9081, 572, 1245, 9082, 9086, 9087, 9089, 1288, 9090, 9091, 6082, 6087, 9092, 9093, 5143, 2]
+// Dependencies: [5, 9100, 502, 1391, 1071, 559, 9096, 572, 1245, 9097, 9101, 9102, 9104, 1288, 9105, 9106, 9107, 9108, 9109, 5155, 2]
 
-// Module 9084 (ICYMIActionCreators)
+// Module 9099 (ICYMIActionCreators)
 import BackoffDefault from "Backoff" /* 559 */;
 import Constants from "Constants" /* 1071 */;
-import DiscoverRequestState from "DiscoverRequestState" /* 9081 */;
-import WaterwheelsDiscoverExperiment from "WaterwheelsDiscoverExperiment" /* 9082 */;
-import ICYMIExperiment from "ICYMIExperiment" /* 9092 */;
+import DiscoverRequestState from "DiscoverRequestState" /* 9096 */;
+import WaterwheelsDiscoverExperiment from "WaterwheelsDiscoverExperiment" /* 9097 */;
+import ICYMIExperiment from "ICYMIExperiment" /* 9108 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import InterestPickerSessionStore from "InterestPickerSessionStore" /* 9085 */;
+import InterestPickerSessionStore from "InterestPickerSessionStore" /* 9100 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import UserStore_mod from "UserStore" /* 1391 */;
 import Dispatcher_mod from "Dispatcher" /* 572 */;
@@ -602,7 +602,6 @@ function fetchDiscoverDehydrated(arg0) {
   obj = function _captureRequestErrors() {
     obj = _asyncToGenerator(async (arg0, value) => {
       let bound;
-      let items;
       let obj5;
       let retry_after;
       function runRequest() {
@@ -634,8 +633,8 @@ function fetchDiscoverDehydrated(arg0) {
               throw value;
             } else if (arg0 === 2) {
               c6 = 3;
-              const obj4 = { value, done: true };
-              return obj4;
+              const obj6 = { value, done: true };
+              return obj6;
             } else {
               closure_0 = undefined;
               closure_1 = undefined;
@@ -644,8 +643,8 @@ function fetchDiscoverDehydrated(arg0) {
               c4 = 2;
               c5 = 3;
               c6 = 1;
-              const obj6 = { value: runRequest(), done: false };
-              return obj6;
+              const obj7 = { value: runRequest(), done: false };
+              return obj7;
             }
           } else if (1 === c5) {
             c4 = 0;
@@ -653,31 +652,69 @@ function fetchDiscoverDehydrated(arg0) {
             closure_1_24();
             throw closure_3;
           } else {
-            let status;
             if (2 === c5) {
               c4 = 1;
-              status = closure_3;
+              const status = closure_3;
               const tmp25 = closure_130_11;
               if (tmp25) {
                 if (closure_130_17()) {
-                  if (null != closure_130_14) {
-                    if (status === closure_130_9) {
-                      const obj7 = { name: retry_after(closure_2[17]).MetricEvents.DISCOVER_FETCH_FAILED, tags: items };
-                      const increment = closure_1(closure_2[16]).increment;
-                      const tmp35 = closure_1(closure_2[16]);
-                      const _HermesInternal = HermesInternal;
-                      items = ["reason:" + closure_130_14];
-                      increment(obj7);
-                      c4 = 1;
+                  const tmp33 = null != closure_130_14 && status === closure_130_9;
+                  if (tmp33) {
+                    const obj4 = retry_after(closure_2[16]);
+                    const result = obj4.reportDiscoverFetchFailure(closure_130_14, status);
+                  }
+                  if (null == bound) {
+                    closure_0 = canApply.fail();
+                    const _Date = Date;
+                    let num7 = 0;
+                    const sum = Date.now() + closure_0;
+                    if (closure_0 === canApply.max) {
+                      const _Math = Math;
+                      num7 = Math.random() * closure_0;
+                    }
+                    let closure_16 = sum + num7;
+                  }
+                  if (null != status) {
+                    if (typeof status === "object") {
+                      if ("status" in status) {
+                        if (429 === status.status) {
+                          closure_1 = status;
+                          const retryAfter = closure_1.retryAfter;
+                          retry_after = retryAfter;
+                          if (retryAfter == null) {
+                            const body = closure_1.body;
+                            retry_after = undefined;
+                            if (body != null) {
+                              retry_after = body.retry_after;
+                            }
+                          }
+                          closure_2 = retry_after;
+                          if (typeof closure_2 === "number") {
+                            const _Number = Number;
+                            if (Number.isFinite(closure_2)) {
+                              if (closure_2 >= 0) {
+                                const _Math2 = Math;
+                                DEFAULT_RATE_LIMIT_RETRY_AFTER_SECS = Math.max(1, closure_2);
+                              }
+                              const _Math3 = Math;
+                              const _Date2 = Date;
+                              bound = Math.max(bound, Date.now() + 1000 * DEFAULT_RATE_LIMIT_RETRY_AFTER_SECS);
+                            }
+                          }
+                          DEFAULT_RATE_LIMIT_RETRY_AFTER_SECS = retry_after(closure_2[13]).DEFAULT_RATE_LIMIT_RETRY_AFTER_SECS;
+                        }
+                      }
                     }
                   }
+                  c4 = 3;
+                  const obj8 = { type: "DISCOVER_REQUEST_FAILED", identity, retryAfterAt: bound };
+                  c5 = 5;
+                  c6 = 1;
+                  const obj9 = { value: obj5.dispatch(obj8), done: false };
+                  obj5 = closure_1(closure_2[7]);
+                  return obj9;
                 }
               }
-              c4 = 0;
-              closure_10 = closure_10 - 1;
-              closure_1_24();
-              c6 = 3;
-              return { value: "JSON", done: null };
             } else if (3 === c5) {
               if (arg0 === 1) {
                 c6 = 3;
@@ -687,14 +724,12 @@ function fetchDiscoverDehydrated(arg0) {
                 closure_10 = closure_10 - 1;
                 closure_1_24();
                 c6 = 3;
-                const obj8 = { value, done: true };
-                return obj8;
+                const obj10 = { value, done: true };
+                return obj10;
               } else {
                 c4 = 1;
               }
             } else if (4 === c5) {
-              c4 = 1;
-            } else if (5 === c5) {
               c4 = 1;
               let closure_5 = closure_3;
               const obj2 = closure_1(closure_2[8]);
@@ -712,70 +747,23 @@ function fetchDiscoverDehydrated(arg0) {
             } else {
               c4 = 1;
             }
-            if (null == bound) {
-              closure_0 = canApply.fail();
-              const _Date = Date;
-              let num7 = 0;
-              const sum = Date.now() + closure_0;
-              if (closure_0 === canApply.max) {
-                const _Math = Math;
-                num7 = Math.random() * closure_0;
-              }
-              let closure_16 = sum + num7;
-            }
-            if (null != status) {
-              if (typeof status === "object") {
-                if ("status" in status) {
-                  if (429 === status.status) {
-                    closure_1 = status;
-                    const retryAfter = closure_1.retryAfter;
-                    retry_after = retryAfter;
-                    if (retryAfter == null) {
-                      const body = closure_1.body;
-                      retry_after = undefined;
-                      if (body != null) {
-                        retry_after = body.retry_after;
-                      }
-                    }
-                    closure_2 = retry_after;
-                    if (typeof closure_2 === "number") {
-                      const _Number = Number;
-                      if (Number.isFinite(closure_2)) {
-                        if (closure_2 >= 0) {
-                          const _Math2 = Math;
-                          DEFAULT_RATE_LIMIT_RETRY_AFTER_SECS = Math.max(1, closure_2);
-                        }
-                        const _Math3 = Math;
-                        const _Date2 = Date;
-                        bound = Math.max(bound, Date.now() + 1000 * DEFAULT_RATE_LIMIT_RETRY_AFTER_SECS);
-                      }
-                    }
-                    DEFAULT_RATE_LIMIT_RETRY_AFTER_SECS = retry_after(closure_2[13]).DEFAULT_RATE_LIMIT_RETRY_AFTER_SECS;
-                  }
-                }
-              }
-            }
-            c4 = 4;
-            const obj9 = { type: "DISCOVER_REQUEST_FAILED", identity, retryAfterAt: bound };
-            c5 = 6;
-            c6 = 1;
-            const obj10 = { value: obj5.dispatch(obj9), done: false };
-            obj5 = closure_1(closure_2[7]);
-            return obj10;
+            c4 = 0;
+            closure_10 = closure_10 - 1;
+            closure_1_24();
+            c6 = 3;
+            return { value: "JSON", done: null };
           }
-        } catch (tmp84) {
-          closure_3 = tmp84;
+        } catch (tmp89) {
+          closure_3 = tmp89;
           if (0 === c4) {
             c6 = 3;
-            throw tmp84;
+            throw tmp89;
           } else if (1 === c4) {
             c5 = 1;
           } else if (2 === c4) {
             c5 = 2;
-          } else if (3 === c4) {
-            c5 = 4;
           } else {
-            c5 = 5;
+            c5 = 4;
           }
         }
       }
@@ -1201,7 +1189,7 @@ timeout = {
                 }
                 dispatchDiscoverPickerCommit(captureResult, startTime);
               }
-              const obj9 = isInitialLoad(startTime[18]);
+              const obj9 = isInitialLoad(startTime[17]);
               if (obj9.icymiEnabled("fetchDehydrated")) {
                 const tmp34Result = isInitialLoad(startTime[9]);
                 if (tmp34Result.getWaterwheelsDiscoverEnabled("fetchDehydrated")) {
@@ -1311,7 +1299,7 @@ timeout = {
             } else {
               _location = tmp;
               items = tmp4;
-              const obj8 = items(closure_2[18]);
+              const obj8 = items(closure_2[17]);
               const tmp23 = items;
               if (obj8.icymiEnabled("gravityJoinGuild")) {
                 if (0 !== items.length) {
@@ -1393,7 +1381,7 @@ timeout = {
             } else {
               message_id = tmp;
               channel_id = undefined;
-              const obj11 = channel_id(closure_2[18]);
+              const obj11 = channel_id(closure_2[17]);
               const tmp31 = channel_id;
               if (obj11.icymiEnabled("fetchInitial")) {
                 c3 = 1;
@@ -1499,7 +1487,7 @@ timeout = {
               activityItems = undefined;
               tmp30 = undefined;
               hydrationId = undefined;
-              const obj15 = startingIndex(tmp30[18]);
+              const obj15 = startingIndex(tmp30[17]);
               if (obj15.icymiEnabled("fetchHydrated")) {
                 messageItems = tmp30.messageItems;
                 activityItems = tmp30.activityItems;
@@ -1525,7 +1513,7 @@ timeout = {
             let closure_4 = tmp30;
             const obj2 = endingIndex(tmp30[8]);
             obj2.captureException(closure_4);
-            const obj3 = startingIndex(tmp30[19]);
+            const obj3 = startingIndex(tmp30[18]);
             hydrationId = obj3.generateHydrationId(closure_129_0, closure_129_1);
             const obj11 = { type: "LOAD_ICYMI_HYDRATED_FAILED", hydrationId };
             const obj4 = endingIndex(tmp30[7]);
@@ -1749,7 +1737,7 @@ timeout = {
               body = undefined;
               const obj7 = ICYMIExperiment;
               if (obj7.icymiEnabled("mediaForCurrentStatus")) {
-                const CustomStatusSetting = tmp32(dependencyMap[20]).CustomStatusSetting;
+                const CustomStatusSetting = tmp32(dependencyMap[19]).CustomStatusSetting;
                 setting = CustomStatusSetting.getSetting();
                 if (null != setting) {
                   if (null != setting.createdAtMs) {

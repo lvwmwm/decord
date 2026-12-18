@@ -1,17 +1,17 @@
-// Module ID: 19322
-// Function ID: 19323
+// Module ID: 19403
+// Function ID: 19404
 // Name: ConjureCollaboratorRolesSheet
-// Dependencies: [32, 19, 17, 21, 5315, 575, 19323, 5496, 5755, 7794, 1114, 4454, 7737, 9275, 7506, 5846, 7033, 6941, 12725, 2]
+// Dependencies: [32, 19, 17, 21, 5327, 575, 19404, 5482, 5764, 7804, 1114, 4462, 7747, 9291, 7516, 5855, 7043, 6951, 12755, 2]
 // Exports: default
 
-// Module 19322 (ConjureCollaboratorRolesSheet)
+// Module 19403 (ConjureCollaboratorRolesSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5755 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5764 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5315 */;
+import createStyles from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

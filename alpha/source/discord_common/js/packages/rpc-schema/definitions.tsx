@@ -1,25 +1,25 @@
-// Module ID: 16542
-// Function ID: 16543
+// Module ID: 16665
+// Function ID: 16666
 // Name: definitions
-// Dependencies: [1082, 12423, 8024, 14480, 1092, 5508, 2181, 5963, 2153, 16543, 16539, 16544, 5959, 5708, 10734, 16545, 2]
+// Dependencies: [1082, 12453, 8038, 14511, 1092, 5510, 2181, 5972, 2153, 16666, 16662, 16667, 5968, 5717, 10752, 16668, 2]
 
-// Module 16542 (definitions)
+// Module 16665 (definitions)
 import Constants2 from "Constants" /* 1082 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import EmbeddedActivityOrientationLockState2 from "EmbeddedActivityOrientationLockState" /* 2153 */;
 import EntitlementTypes from "EntitlementTypes" /* 2181 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5508 */;
-import ActivityTypes from "ActivityTypes" /* 5708 */;
-import InviteTargetTypes from "InviteTargetTypes" /* 5959 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 5963 */;
-import ActivityGamePlatforms from "ActivityGamePlatforms" /* 8024 */;
-import StatusDisplayTypes from "StatusDisplayTypes" /* 10734 */;
-import ActivityPlatform from "ActivityPlatform" /* 14480 */;
-import ThermalStates from "ThermalStates" /* 16539 */;
-import SKUTypes from "SKUTypes" /* 16543 */;
-import discord_common_helpers from "discord_common/helpers" /* 16544 */;
-import contextMenuIcons from "contextMenuIcons" /* 16545 */;
-import Constants from "Constants" /* 12423 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5510 */;
+import ActivityTypes from "ActivityTypes" /* 5717 */;
+import InviteTargetTypes from "InviteTargetTypes" /* 5968 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 5972 */;
+import ActivityGamePlatforms from "ActivityGamePlatforms" /* 8038 */;
+import StatusDisplayTypes from "StatusDisplayTypes" /* 10752 */;
+import ActivityPlatform from "ActivityPlatform" /* 14511 */;
+import ThermalStates from "ThermalStates" /* 16662 */;
+import SKUTypes from "SKUTypes" /* 16666 */;
+import discord_common_helpers from "discord_common/helpers" /* 16667 */;
+import contextMenuIcons from "contextMenuIcons" /* 16668 */;
+import Constants from "Constants" /* 12453 */;
 import size_mod from "module_2" /* 2 */;
 
 let ActivityIntent;
@@ -2429,7 +2429,7 @@ const obj48 = {
     minResult = stringResult1.min(0);
     return obj;
   },
-  response: "formatToPlainString"
+  response: "Boolean"
 };
 const obj49 = {
   embeddedAppSDK: true,
@@ -2606,7 +2606,7 @@ const obj61 = {
     maxResult1 = stringResult1.max(1000);
     return obj;
   },
-  response: "formatToPlainString"
+  response: "Boolean"
 };
 const obj62 = {
   embeddedAppSDK: true,
@@ -2650,7 +2650,7 @@ const obj65 = {
     obj4 = joiEnum(number, "EmbeddedActivityOrientationLockState", { nullable: true });
     return obj;
   },
-  response: "formatToPlainString"
+  response: "Boolean"
 };
 const obj66 = {
   embeddedAppSDK: true,

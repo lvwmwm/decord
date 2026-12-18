@@ -1,17 +1,17 @@
-// Module ID: 8525
-// Function ID: 8526
+// Module ID: 8540
+// Function ID: 8541
 // Name: ConversationStore
-// Dependencies: [32, 502, 5167, 5257, 1391, 8526, 8527, 6255, 504, 572, 2]
+// Dependencies: [32, 502, 5179, 5269, 1391, 8541, 8542, 6265, 504, 572, 2]
 
-// Module 8525 (ConversationStore)
+// Module 8540 (ConversationStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6255 */;
-import ConversationMessageCacheUtils from "ConversationMessageCacheUtils" /* 8526 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6265 */;
+import ConversationMessageCacheUtils from "ConversationMessageCacheUtils" /* 8541 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import RelationshipStore from "RelationshipStore" /* 5257 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import RelationshipStore from "RelationshipStore" /* 5269 */;
 import UserStore from "UserStore" /* 1391 */;
 import size_mod from "module_2" /* 2 */;
 

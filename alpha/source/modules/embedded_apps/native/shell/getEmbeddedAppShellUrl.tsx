@@ -1,25 +1,25 @@
-// Module ID: 14500
-// Function ID: 14501
+// Module ID: 14531
+// Function ID: 14532
 // Name: getEmbeddedAppShellUrl
-// Dependencies: [14501, 1383, 2]
+// Dependencies: [14532, 1383, 2]
 // Exports: getEmbeddedAppShellUrl
 
-// Module 14500 (getEmbeddedAppShellUrl)
+// Module 14531 (getEmbeddedAppShellUrl)
 import URLUtilsDefault from "URLUtils" /* 1383 */;
-import getNativeShellOriginForEmbeddedApp from "getNativeShellOriginForEmbeddedApp" /* 14501 */;
+import getNativeShellOriginForEmbeddedApp from "getNativeShellOriginForEmbeddedApp" /* 14532 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/embedded_apps/native/shell/getEmbeddedAppShellUrl.tsx");
 
-export function getEmbeddedAppShellUrl(assetURL) {
+export function getEmbeddedAppShellUrl(url) {
   const obj = getNativeShellOriginForEmbeddedApp;
-  const nativeShellOriginForEmbeddedApp = obj.getNativeShellOriginForEmbeddedApp(assetURL);
+  const nativeShellOriginForEmbeddedApp = obj.getNativeShellOriginForEmbeddedApp(url);
   if (null != nativeShellOriginForEmbeddedApp) {
     const _HermesInternal = HermesInternal;
     return "" + nativeShellOriginForEmbeddedApp + "/";
   } else {
     const obj2 = URLUtilsDefault;
-    const toURLSafeResult = obj2.toURLSafe(assetURL);
+    const toURLSafeResult = obj2.toURLSafe(url);
     let protocol;
     if (toURLSafeResult != null) {
       protocol = toURLSafeResult.protocol;

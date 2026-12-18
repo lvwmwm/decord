@@ -1,9 +1,9 @@
-// Module ID: 10822
-// Function ID: 10823
+// Module ID: 10840
+// Function ID: 10841
 // Name: InstantInviteConstants
 // Dependencies: [2]
 
-// Module 10822 (InstantInviteConstants)
+// Module 10840 (InstantInviteConstants)
 import size from "module_2" /* 2 */;
 
 const obj = { TWITTER: "twitter", WHATSAPP: "whatsapp", GMAIL: "googlegmail", LINE: "line", MESSENGER: "fb-messenger", TELEGRAM: "tg" };

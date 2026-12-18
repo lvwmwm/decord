@@ -1,15 +1,15 @@
-// Module ID: 15135
-// Function ID: 15136
+// Module ID: 15166
+// Function ID: 15167
 // Name: SuggestedGameHooks
-// Dependencies: [32, 19, 2148, 15126, 15136, 9468, 504, 15134, 2]
+// Dependencies: [32, 19, 2148, 15157, 15167, 9484, 504, 15165, 2]
 // Exports: useFetchSuggestedGames, useSuggestedGames
 
-// Module 15135 (SuggestedGameHooks)
-import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 15134 */;
+// Module 15166 (SuggestedGameHooks)
+import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 15165 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import GameStore from "GameStore" /* 2148 */;
-import WidgetStore from "WidgetStore" /* 15126 */;
+import WidgetStore from "WidgetStore" /* 15157 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

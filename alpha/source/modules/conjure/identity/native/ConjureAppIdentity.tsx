@@ -1,39 +1,36 @@
-// Module ID: 19326
-// Function ID: 19327
+// Module ID: 19407
+// Function ID: 19408
 // Name: ConjureAppIdentity
-// Dependencies: [32, 5, 19, 17, 21, 575, 5315, 6656, 6668, 19278, 1114, 4454, 1499, 19317, 10229, 10981, 10141, 16716, 6944, 19327, 6042, 5845, 7055, 5496, 5846, 7540, 2]
-// Exports: ConjureAppIdentitySection
+// Dependencies: [32, 5, 19, 17, 21, 575, 5327, 6666, 6678, 19357, 1114, 4462, 1499, 19398, 10247, 11002, 10159, 16838, 6954, 19408, 6051, 5854, 7065, 5482, 5855, 7550, 2]
+// Exports: ConjureAppIdentitySection, useConjureAppImagePicker
 
-// Module 19326 (ConjureAppIdentity)
+// Module 19407 (ConjureAppIdentity)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl4 from "intl" /* 1114 */;
-import _modDef4454 from "module_4454" /* 4454 */;
-import FastImageDefault from "FastImage" /* 6042 */;
-import ImagePickerDefault from "ImagePicker" /* 6668 */;
-import Card_Card from "Card/Card" /* 6944 */;
-import UploadIcon from "UploadIcon" /* 10229 */;
-import MagicWandIcon from "MagicWandIcon" /* 10981 */;
-import _slicedToArray from "_slicedToArray" /* 32 */;
+import _modDef4462 from "module_4462" /* 4462 */;
+import FastImageDefault from "FastImage" /* 6051 */;
+import ImagePickerDefault from "ImagePicker" /* 6678 */;
+import Card_Card from "Card/Card" /* 6954 */;
+import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size_mod from "module_2" /* 2 */;
 
-let c3, c4, importDefault;
+let c4, importDefault;
 
 let c9;
 let metroImportAll;
 let metroImportDefault;
 let obj2;
 let rect;
-let value = function _pickConjureAppIcon() {
+let value = function _pickConjureAppImage() {
   let obj = _asyncToGenerator(async (arg0, value) => {
     let intl;
     let intl2;
     let obj8;
-    function pickedIconType(arg0) {
+    function pickedImageType(arg0) {
       const items = [, , ];
       ({ mimeType: arr[0], fileType: arr[1], type: arr[2] } = arg0);
       const str = items.find((arr) => {
@@ -79,7 +76,7 @@ let value = function _pickConjureAppIcon() {
         let imagepng;
         let first;
         let closure_2;
-        let icon;
+        let image;
         c4 = 2;
         if (0 === c3) {
           if (arg0 === 1) {
@@ -94,7 +91,7 @@ let value = function _pickConjureAppIcon() {
             imagepng = undefined;
             first = undefined;
             closure_2 = undefined;
-            icon = undefined;
+            image = undefined;
             c3 = 1;
             c4 = 1;
             const obj5 = { value: obj8.launchImageLibraryAsync({ mediaType: "photo", selectionLimit: 1, includeBase64: true }), done: false };
@@ -129,7 +126,7 @@ let value = function _pickConjureAppIcon() {
             return { value: null, done: true };
           } else {
             let obj10;
-            closure_2 = pickedIconType(first);
+            closure_2 = pickedImageType(first);
             if (null != closure_2) {
               const CONJURE_VIEWABLE_IMAGE_TYPES = closure_130_0(closure_130_2[9]).CONJURE_VIEWABLE_IMAGE_TYPES;
               if (!CONJURE_VIEWABLE_IMAGE_TYPES.has(closure_2)) {
@@ -148,15 +145,15 @@ let value = function _pickConjureAppIcon() {
             const _HermesInternal = HermesInternal;
             const str2 = ";base64,";
             let str3 = "data:";
-            icon = "data:" + c0 + ";base64," + first.base64;
+            image = "data:" + c0 + ";base64," + first.base64;
             let obj3 = closure_130_0(closure_130_2[12]);
-            const dataUriFileSizeResult = obj3.dataUriFileSize(icon);
+            const dataUriFileSizeResult = obj3.dataUriFileSize(image);
             if (dataUriFileSizeResult > closure_130_0(closure_130_2[13]).MAX_CONJURE_APP_ICON_BYTES) {
               const obj9 = { error: intl2.string(closure_130_1(closure_130_2[11]).ZTAAMc) };
               intl2 = closure_130_0(closure_130_2[10]).intl;
               obj10 = obj9;
             } else {
-              obj10 = { icon };
+              obj10 = { image };
             }
             c4 = 3;
             const obj11 = { value: obj10, done: true };
@@ -173,9 +170,11 @@ let value = function _pickConjureAppIcon() {
 };
 class ConjureAppIconTile {
   constructor(iconURL) {
-    let callback;
     let items2;
-    let tmp6;
+    let onChange;
+    let onConjure;
+    let onError;
+    let tmp10;
     let tmp9;
     iconURL = iconURL.iconURL;
     size = iconURL.size;
@@ -184,14 +183,17 @@ class ConjureAppIconTile {
       num = 16;
     }
     const disabled = iconURL.disabled;
-    const onChange = iconURL.onChange;
-    const onError = iconURL.onError;
-    const onConjure = iconURL.onConjure;
+    ({ onChange, onError, onConjure } = iconURL);
     const tmp = closure_11();
+    const tmp3 = num;
+    let intl = iconURL(num[10]).intl;
+    const tmp4 = size;
+    const stringResult = intl.string(size(num[11]).vrKnie);
+    let c3 = stringResult;
     let items = [onChange, onError];
-    const onPress = onError.useCallback(onChange(function*(arg0, value) {
+    const callback = react.useCallback(_asyncToGenerator(async (arg0, value) => {
       let closure_0;
-      function pickConjureAppIcon() {
+      function pickConjureAppImage() {
         return closure_1_12(...arguments);
       }
       if (c4 === 2) {
@@ -220,11 +222,11 @@ class ConjureAppIconTile {
               return obj3;
             } else {
               let closure_1 = tmp;
-              iconURL = undefined;
+              onChange = undefined;
               c2 = 1;
               c3 = 2;
               c4 = 1;
-              const obj4 = { value: pickConjureAppIcon(), done: false };
+              const obj4 = { value: pickConjureAppImage(), done: false };
               return obj4;
             }
           } else if (1 === c3) {
@@ -240,14 +242,14 @@ class ConjureAppIconTile {
             const obj = { value, done: true };
             return obj;
           } else {
-            iconURL = value;
+            onChange = value;
             c2 = 0;
-            if (null != iconURL) {
-              if ("error" in iconURL) {
-                closure_129_5(iconURL.error);
+            if (null != onChange) {
+              if ("error" in onChange) {
+                closure_129_1(onChange.error);
               } else {
-                closure_129_5(null);
-                closure_129_4(iconURL.icon);
+                closure_129_1(null);
+                closure_129_0(onChange.image);
               }
             }
             c4 = 3;
@@ -263,31 +265,31 @@ class ConjureAppIconTile {
         }
       }
     }), items);
-    const items1 = [onConjure, onPress];
-    const memo = onError.useMemo(() => {
+    const items1 = [stringResult, onConjure, callback];
+    const memo = react.useMemo(() => {
       let intl;
-      let intl2;
-      let tmp2 = null;
-      if (null != onConjure) {
-        const obj = { label: intl.string(intl4.t["MsUY/S"]), IconComponent: UploadIcon.UploadIcon, action };
-        intl = intl4.intl;
-        const items = [obj, ];
-        const obj2 = { label: intl2.string(_modDef4454.vrKnie), IconComponent: MagicWandIcon.MagicWandIcon, action: tmp };
-        intl2 = intl4.intl;
-        items[1] = obj2;
-        tmp2 = items;
+      let items;
+      if (null == onConjure) {
+        items = [];
+      } else {
+        const obj = { label: intl.string(iconURL(num[10]).t["MsUY/S"]), IconComponent: iconURL(num[14]).UploadIcon, action };
+        intl = iconURL(num[10]).intl;
+        items = [obj, ];
+        items[1] = { label, IconComponent: iconURL(num[15]).MagicWandIcon, action: tmp };
+        const obj2 = { label, IconComponent: iconURL(num[15]).MagicWandIcon, action: tmp };
       }
-      return tmp2;
+      return items;
     }, items1);
     let obj = { style: tmp.tileFrame, children: items2 };
-    const tmp4 = closure_8;
-    const tmp5 = onConjure;
-    if (null == memo) {
-      let obj2 = { iconURL, size, radius: num, disabled, onPress };
-      tmp9 = onPress(IconTileCard, obj2);
-      tmp6 = onPress;
+    const tmp2 = iconURL;
+    const tmp7 = closure_8;
+    const tmp8 = View;
+    if (0 === memo.length) {
+      let obj2 = { iconURL, size, radius: num, disabled, onPress: callback };
+      tmp10 = closure_7(IconTileCard, obj2);
+      tmp9 = closure_7;
     } else {
-      tmp6 = onPress;
+      tmp9 = closure_7;
       let obj3 = {
         items: memo,
         align: "below",
@@ -298,19 +300,19 @@ class ConjureAppIconTile {
             return metroImportDefault(View, obj);
           }
       };
-      tmp9 = onPress(iconURL(num[16]).ContextMenu, obj3);
+      tmp10 = closure_7(tmp2(tmp3[16]).ContextMenu, obj3);
     }
-    items2 = [tmp9, ];
-    let tmp6Result = null;
+    items2 = [tmp10, ];
+    let tmp9Result = null;
     if (null != iconURL) {
-      tmp6Result = null;
+      tmp9Result = null;
       if (!disabled) {
         let obj4 = { style: tmp.editIcon };
-        tmp6Result = tmp6(size(num[17]), obj4);
+        tmp9Result = tmp9(tmp4(tmp3[17]), obj4);
       }
     }
-    items2[1] = tmp6Result;
-    return tmp4(tmp5, obj);
+    items2[1] = tmp9Result;
+    return tmp7(tmp8, obj);
   }
 }
 function IconTileCard(arg0) {
@@ -338,7 +340,7 @@ function IconTileCard(arg0) {
   t = tmp4(1114).t;
   if (null == iconURL) {
     const obj2 = { size: "md", color: nativeDefault.colors.ICON_MUTED };
-    const ImagePlusIcon = tmp4(19327).ImagePlusIcon;
+    const ImagePlusIcon = tmp4(19408).ImagePlusIcon;
     tmp3Result = tmp3(ImagePlusIcon, obj2);
   } else {
     const obj3 = { source: obj4, style: tmp.tileImage, resizeMode: "cover" };
@@ -347,6 +349,7 @@ function IconTileCard(arg0) {
   }
   return metroImportDefault(Card, obj);
 }
+let _slicedToArray = _slicedToArray_mod;
 const View = react_native.View;
 ({ jsx: metroImportDefault, jsxs: metroImportAll, Fragment: c9 } = Fragment);
 const PX_4 = nativeDefault.space.PX_4;
@@ -359,6 +362,112 @@ const unpackModuleId = createStyles(value);
 let size = size_mod;
 const result = size.fileFinishedImporting("modules/conjure/identity/native/ConjureAppIdentity.tsx");
 
+export function useConjureAppImagePicker(onChange) {
+  onChange = onChange.onChange;
+  const onError = onChange.onError;
+  const onConjure = onChange.onConjure;
+  let stringResult = arg1;
+  if (arg1 === undefined) {
+    const intl = onChange(onConjure[10]).intl;
+    stringResult = intl.string(onError(onConjure[11]).vrKnie);
+  }
+  _slicedToArray = stringResult;
+  let pick;
+  const items = [onChange, onError];
+  pick = react.useCallback(pick(async (arg0, value) => {
+    let closure_0;
+    function pickConjureAppImage() {
+      return closure_1_12(...arguments);
+    }
+    if (c4 === 2) {
+      c4 = 3;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp3 === 3) {
+      if (arg0 === 1) {
+        throw value;
+      } else if (arg0 === 2) {
+        const obj2 = { value, done: true };
+        return obj2;
+      } else {
+        return { value: "JSON", done: null };
+      }
+    } else {
+      let c2;
+      try {
+        c4 = 2;
+        if (0 === c3) {
+          if (arg0 === 1) {
+            c4 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c4 = 3;
+            const obj3 = { value, done: true };
+            return obj3;
+          } else {
+            let closure_1 = tmp;
+            onChange = undefined;
+            c2 = 1;
+            c3 = 2;
+            c4 = 1;
+            const obj4 = { value: pickConjureAppImage(), done: false };
+            return obj4;
+          }
+        } else if (1 === c3) {
+          c2 = 0;
+          c4 = 3;
+          return { value: "JSON", done: null };
+        } else if (arg0 === 1) {
+          c4 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c2 = 0;
+          c4 = 3;
+          const obj = { value, done: true };
+          return obj;
+        } else {
+          onChange = value;
+          c2 = 0;
+          if (null != onChange) {
+            if ("error" in onChange) {
+              closure_129_1(onChange.error);
+            } else {
+              closure_129_1(null);
+              closure_129_0(onChange.image);
+            }
+          }
+          c4 = 3;
+          return { value: "JSON", done: null };
+        }
+      } catch (tmp18) {
+        if (0 === c2) {
+          c4 = 3;
+          throw tmp18;
+        } else {
+          c3 = 1;
+        }
+      }
+    }
+  }), items);
+  const items1 = [stringResult, onConjure, pick];
+  const obj = {
+    pick,
+    menuItems: react.useMemo(() => {
+      let intl;
+      let items;
+      if (null == onConjure) {
+        items = [];
+      } else {
+        const obj = { label: intl.string(iconURL(num[10]).t["MsUY/S"]), IconComponent: iconURL(num[14]).UploadIcon, action };
+        intl = iconURL(num[10]).intl;
+        items = [obj, ];
+        items[1] = { label, IconComponent: iconURL(num[15]).MagicWandIcon, action: tmp };
+        const obj2 = { label, IconComponent: iconURL(num[15]).MagicWandIcon, action: tmp };
+      }
+      return items;
+    }, items1)
+  };
+  return obj;
+}
 export { ConjureAppIconTile };
 export function ConjureAppIdentitySection(nameError) {
   let TextInput;
@@ -398,27 +507,27 @@ export function ConjureAppIdentitySection(nameError) {
     }
   }, items);
   const obj = { spacing: nativeDefault.space.PX_8, children: items2 };
-  const Stack = nameError(5845).Stack;
+  const Stack = nameError(5854).Stack;
   const obj2 = { style: tmp.nameRow, children: items1 };
   items1 = [closure_7(ConjureAppIconTile, { iconURL, size: first1, disabled: flag, onChange: onIconChange, onError: tmp4 }), ];
   const obj3 = { style: tmp.nameField, onLayout: callback, children: closure_7(TextInput, obj4) };
-  obj4 = { label: intl.string(_modDef4454.GWBCF9), value: name, onChange: onNameChange, maxLength: nameError(5496).MAX_PROJECT_NAME_LENGTH, disabled: flag, errorMessage: nameError };
-  TextInput = nameError(7055).TextInput;
+  obj4 = { label: intl.string(_modDef4462.GWBCF9), value: name, onChange: onNameChange, maxLength: nameError(5482).MAX_PROJECT_NAME_LENGTH, disabled: flag, errorMessage: nameError };
+  TextInput = nameError(7065).TextInput;
   intl = nameError(1114).intl;
   items1[1] = closure_7(View, obj3);
   items2 = [closure_8(View, obj2), ];
   let tmp14Result = null;
   const tmp9 = closure_9;
   if (null != first) {
-    const obj5 = { accessibilityLiveRegion: "polite", children: closure_7(nameError(5846).Text, obj6) };
+    const obj5 = { accessibilityLiveRegion: "polite", children: closure_7(nameError(5855).Text, obj6) };
     obj6 = { variant: "body-xs/normal", color: "text-feedback-critical", children: first };
     tmp14Result = tmp14(tmp13, obj5);
   }
   const obj7 = { children: items3 };
   items2[1] = tmp14Result;
   items3 = [closure_8(Stack, obj), ];
-  const obj8 = { label: intl2.string(_modDef4454.ynaGa1), placeholder: intl3.string(_modDef4454["I+3UTL"]), value: description, onChange: onDescriptionChange, maxLength: nameError(5496).MAX_APP_DESCRIPTION_LENGTH, disabled: flag };
-  const TextArea = tmp10(7540).TextArea;
+  const obj8 = { label: intl2.string(_modDef4462.ynaGa1), placeholder: intl3.string(_modDef4462["I+3UTL"]), value: description, onChange: onDescriptionChange, maxLength: nameError(5482).MAX_APP_DESCRIPTION_LENGTH, disabled: flag };
+  const TextArea = tmp10(7550).TextArea;
   intl2 = tmp10(1114).intl;
   intl3 = tmp10(1114).intl;
   items3[1] = closure_7(TextArea, obj8);

@@ -1,17 +1,17 @@
-// Module ID: 9266
-// Function ID: 9267
+// Module ID: 9282
+// Function ID: 9283
 // Name: ActionSheetDragHandle
-// Dependencies: [19, 17, 9258, 21, 5315, 575, 1114, 1661, 2]
+// Dependencies: [19, 17, 9274, 21, 5327, 575, 1114, 1661, 2]
 
-// Module 9266 (ActionSheetDragHandle)
+// Module 9282 (ActionSheetDragHandle)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import _modDef1661 from "module_1661" /* 1661 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ActionSheetDragHandleConstants from "ActionSheetDragHandleConstants" /* 9258 */;
-import createStyles from "createStyles" /* 5315 */;
+import ActionSheetDragHandleConstants from "ActionSheetDragHandleConstants" /* 9274 */;
+import createStyles from "createStyles" /* 5327 */;
 import size_mod from "module_2" /* 2 */;
 
 let DRAG_HANDLE_BAR_HEIGHT;

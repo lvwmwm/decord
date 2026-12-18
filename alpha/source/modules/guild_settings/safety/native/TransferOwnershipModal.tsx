@@ -1,18 +1,18 @@
-// Module ID: 12733
-// Function ID: 12734
+// Module ID: 12763
+// Function ID: 12764
 // Name: TransferOwnershipModal
-// Dependencies: [5, 19, 12734, 21, 12732, 1267, 1114, 6970, 12735, 7053, 9340, 6036, 7454, 2]
+// Dependencies: [5, 19, 12764, 21, 12762, 1267, 1114, 6980, 12765, 7063, 9356, 6045, 7464, 2]
 // Exports: default
 
-// Module 12733 (TransferOwnershipModal)
+// Module 12763 (TransferOwnershipModal)
 import Fragment from "Fragment" /* 21 */;
 import intl3 from "intl" /* 1114 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
-import NavigatorHeader from "NavigatorHeader" /* 6970 */;
-import TransferOwnershipModalActionCreatorsDefault from "TransferOwnershipModalActionCreators" /* 12732 */;
+import NavigatorHeader from "NavigatorHeader" /* 6980 */;
+import TransferOwnershipModalActionCreatorsDefault from "TransferOwnershipModalActionCreators" /* 12762 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import TransferOwnershipConstants from "TransferOwnershipConstants" /* 12734 */;
+import TransferOwnershipConstants from "TransferOwnershipConstants" /* 12764 */;
 import size from "module_2" /* 2 */;
 
 let c0;
@@ -149,7 +149,7 @@ export default function TransferOwnershipModal(guild) {
     obj2[CONFIRM_EMAIL_CODE] = obj5;
     return obj2;
   }, items);
-  const Navigator = guild(7454).Navigator;
+  const Navigator = guild(7464).Navigator;
   let intl = guild(1114).intl;
   return <Navigator screens={memo} initialRouteName={constants.TRANFSER_OWNERSHIP} headerBackTitle={intl.string(guild(1114).t["13/7kX"])} />;
 };

@@ -1,15 +1,15 @@
-// Module ID: 12078
-// Function ID: 12079
+// Module ID: 12108
+// Function ID: 12109
 // Name: NoResults
-// Dependencies: [19, 17, 21, 5315, 5846, 2]
+// Dependencies: [19, 17, 21, 5327, 5855, 2]
 // Exports: default
 
-// Module 12078 (NoResults)
-import Text_Text from "Text/Text" /* 5846 */;
+// Module 12108 (NoResults)
+import Text_Text from "Text/Text" /* 5855 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5315 */;
+import createStyles from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 let c2;

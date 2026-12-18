@@ -1,16 +1,16 @@
-// Module ID: 15661
-// Function ID: 15662
+// Module ID: 15782
+// Function ID: 15783
 // Name: TagGroup
-// Dependencies: [19, 17, 21, 5315, 575, 15662, 15664, 2]
+// Dependencies: [19, 17, 21, 5327, 575, 15783, 15785, 2]
 // Exports: TagGroup
 
-// Module 15661 (TagGroup)
+// Module 15782 (TagGroup)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import Tag from "Tag" /* 15664 */;
+import Tag from "Tag" /* 15785 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5315 */;
+import createStyles from "createStyles" /* 5327 */;
 import size_mod from "module_2" /* 2 */;
 
 let obj2;

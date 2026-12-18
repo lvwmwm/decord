@@ -1,8 +1,8 @@
-// Module ID: 18434
-// Function ID: 18435
+// Module ID: 15526
+// Function ID: 15527
 // Dependencies: [2]
 
-// Module 18434
+// Module 15526
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/BellSpotIllustration-2x.png.js");

@@ -1,14 +1,14 @@
-// Module ID: 9717
-// Function ID: 9718
+// Module ID: 9733
+// Function ID: 9734
 // Name: LanguageIcon
-// Dependencies: [19, 21, 575, 6041, 9718, 2]
+// Dependencies: [19, 21, 575, 6050, 9734, 2]
 // Exports: LanguageIcon
 
-// Module 9717 (LanguageIcon)
+// Module 9733 (LanguageIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6041 */;
-import AssetRegistry from "AssetRegistry" /* 9718 */;
+import BaseIconImage2 from "BaseIconImage" /* 6050 */;
+import AssetRegistry from "AssetRegistry" /* 9734 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

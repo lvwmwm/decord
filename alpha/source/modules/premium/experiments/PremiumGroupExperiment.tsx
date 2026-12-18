@@ -1,10 +1,10 @@
-// Module ID: 9664
-// Function ID: 9665
+// Module ID: 9680
+// Function ID: 9681
 // Name: PremiumGroupExperiment
 // Dependencies: [1455, 2]
 // Exports: default
 
-// Module 9664 (PremiumGroupExperiment)
+// Module 9680 (PremiumGroupExperiment)
 import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 

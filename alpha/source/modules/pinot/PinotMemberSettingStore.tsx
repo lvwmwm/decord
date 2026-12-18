@@ -1,9 +1,9 @@
-// Module ID: 11897
-// Function ID: 11898
+// Module ID: 11918
+// Function ID: 11919
 // Name: PinotMemberSettingStore
 // Dependencies: [504, 572, 2]
 
-// Module 11897 (PinotMemberSettingStore)
+// Module 11918 (PinotMemberSettingStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

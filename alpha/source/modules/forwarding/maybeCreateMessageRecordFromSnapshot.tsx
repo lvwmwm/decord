@@ -1,11 +1,11 @@
-// Module ID: 9612
-// Function ID: 9613
+// Module ID: 9628
+// Function ID: 9629
 // Name: maybeCreateMessageRecordFromSnapshot
-// Dependencies: [6713, 2]
+// Dependencies: [6723, 2]
 // Exports: default
 
-// Module 9612 (maybeCreateMessageRecordFromSnapshot)
-import isForwardMessageDefault from "isForwardMessage" /* 6713 */;
+// Module 9628 (maybeCreateMessageRecordFromSnapshot)
+import isForwardMessageDefault from "isForwardMessage" /* 6723 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/forwarding/maybeCreateMessageRecordFromSnapshot.tsx");

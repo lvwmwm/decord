@@ -1,15 +1,15 @@
-// Module ID: 7540
-// Function ID: 7541
+// Module ID: 7550
+// Function ID: 7551
 // Name: TextArea
-// Dependencies: [109, 19, 21, 5377, 7056, 7541, 7057, 2]
+// Dependencies: [109, 19, 21, 5362, 7066, 7551, 7067, 2]
 // Exports: TextArea
 
-// Module 7540 (TextArea)
+// Module 7550 (TextArea)
 import Fragment from "Fragment" /* 21 */;
-import useFieldLabelA11yNative from "useFieldLabelA11yNative" /* 5377 */;
-import Input2 from "Input" /* 7056 */;
-import getRequiredFieldA11yName from "getRequiredFieldA11yName" /* 7057 */;
-import TextAreaField2 from "TextAreaField" /* 7541 */;
+import useFieldLabelA11yNative from "useFieldLabelA11yNative" /* 5362 */;
+import Input2 from "Input" /* 7066 */;
+import getRequiredFieldA11yName from "getRequiredFieldA11yName" /* 7067 */;
+import TextAreaField2 from "TextAreaField" /* 7551 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

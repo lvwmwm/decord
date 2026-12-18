@@ -1,36 +1,36 @@
-// Module ID: 19717
-// Function ID: 19718
+// Module ID: 19802
+// Function ID: 19803
 // Name: ConjureDebugGitSection
-// Dependencies: [32, 19, 17, 21, 5315, 575, 6884, 10140, 14753, 19718, 9367, 19720, 10889, 19722, 12464, 11073, 7768, 8184, 7065, 18106, 18108, 19724, 19711, 1114, 4454, 5846, 5376, 5772, 5845, 6961, 5860, 11095, 2]
+// Dependencies: [32, 19, 17, 21, 5327, 575, 6894, 10158, 14784, 19803, 9383, 19805, 10907, 19807, 12494, 11094, 7778, 8199, 7075, 18218, 18220, 19809, 19796, 1114, 4462, 5855, 5361, 5781, 5854, 6971, 5869, 11116, 2]
 // Exports: ConjureDebugGitSection, ConjureDebugRestartAgent
 
-// Module 19717 (ConjureDebugGitSection)
+// Module 19802 (ConjureDebugGitSection)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
-import _modDef4454 from "module_4454" /* 4454 */;
-import AlertModal from "AlertModal" /* 5772 */;
-import FolderIcon from "FolderIcon" /* 6884 */;
-import CircleXIcon from "CircleXIcon" /* 7065 */;
-import CircleCheckIcon from "CircleCheckIcon" /* 7768 */;
-import WarningIcon from "WarningIcon" /* 8184 */;
-import CalendarIcon from "CalendarIcon" /* 9367 */;
-import PencilIcon from "PencilIcon" /* 10140 */;
-import ServerIcon from "ServerIcon" /* 10889 */;
-import FileIcon from "FileIcon" /* 11073 */;
-import SpeedometerIcon from "SpeedometerIcon" /* 12464 */;
-import CloudIcon from "CloudIcon" /* 14753 */;
-import ArrowSmallUpIcon from "ArrowSmallUpIcon" /* 18106 */;
-import ArrowSmallDownIcon from "ArrowSmallDownIcon" /* 18108 */;
-import ConjureDebugPrimitives from "ConjureDebugPrimitives" /* 19711 */;
-import ListNumberedIcon from "ListNumberedIcon" /* 19718 */;
-import SaveIcon from "SaveIcon" /* 19720 */;
-import CloudDownloadIcon from "CloudDownloadIcon" /* 19722 */;
-import ConjureDebugGit from "ConjureDebugGit" /* 19724 */;
+import _modDef4462 from "module_4462" /* 4462 */;
+import AlertModal from "AlertModal" /* 5781 */;
+import FolderIcon from "FolderIcon" /* 6894 */;
+import CircleXIcon from "CircleXIcon" /* 7075 */;
+import CircleCheckIcon from "CircleCheckIcon" /* 7778 */;
+import WarningIcon from "WarningIcon" /* 8199 */;
+import CalendarIcon from "CalendarIcon" /* 9383 */;
+import PencilIcon from "PencilIcon" /* 10158 */;
+import ServerIcon from "ServerIcon" /* 10907 */;
+import FileIcon from "FileIcon" /* 11094 */;
+import SpeedometerIcon from "SpeedometerIcon" /* 12494 */;
+import CloudIcon from "CloudIcon" /* 14784 */;
+import ArrowSmallUpIcon from "ArrowSmallUpIcon" /* 18218 */;
+import ArrowSmallDownIcon from "ArrowSmallDownIcon" /* 18220 */;
+import ConjureDebugPrimitives from "ConjureDebugPrimitives" /* 19796 */;
+import ListNumberedIcon from "ListNumberedIcon" /* 19803 */;
+import SaveIcon from "SaveIcon" /* 19805 */;
+import CloudDownloadIcon from "CloudDownloadIcon" /* 19807 */;
+import ConjureDebugGit from "ConjureDebugGit" /* 19809 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -48,7 +48,7 @@ let metroRequire;
 let obj2;
 let obj3;
 let tmp2;
-const Text_Text = tmp2(5846);
+const Text_Text = tmp2(5855);
 ({ Pressable: hasOwnProperty, View: metroRequire } = react_native);
 ({ jsx: metroImportDefault, jsxs: metroImportAll } = Fragment);
 let createStyles = createStyles_mod;
@@ -77,7 +77,7 @@ export function ConjureDebugGitSection(projectId) {
   const state = obj.useConjureDebugGitInfo(projectId).state;
   let obj2 = ConjureDebugGit;
   const gitInfoStatusResult = obj2.gitInfoStatus(state);
-  let obj3 = { title: intl.string(_modDef4454.yMn68a), children: items };
+  let obj3 = { title: intl.string(_modDef4462.yMn68a), children: items };
   const DebugSection = ConjureDebugPrimitives.DebugSection;
   intl = intl2.intl;
   let tmp6 = metroImportDefault;

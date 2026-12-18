@@ -1,22 +1,22 @@
-// Module ID: 19466
-// Function ID: 19467
+// Module ID: 19551
+// Function ID: 19552
 // Name: ConjureShellGlow
-// Dependencies: [32, 19, 17, 5316, 1194, 21, 1382, 575, 671, 5315, 504, 5323, 1661, 5872, 5873, 19467, 7010, 2]
+// Dependencies: [32, 19, 17, 5328, 1194, 21, 1382, 575, 671, 5327, 504, 5335, 1661, 5881, 5882, 19552, 7020, 2]
 // Exports: default
 
-// Module 19466 (ConjureShellGlow)
+// Module 19551 (ConjureShellGlow)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import _mod1661 from "module_1661" /* 1661 */;
-import timing_timing from "timing/timing" /* 5872 */;
+import timing_timing from "timing/timing" /* 5881 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5316 */;
+import AccessibilityStore from "AccessibilityStore" /* 5328 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 import Fragment from "Fragment" /* 21 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import createStyles from "createStyles" /* 5315 */;
+import createStyles from "createStyles" /* 5327 */;
 import size_mod from "module_2" /* 2 */;
 
 let set, set2, set3;

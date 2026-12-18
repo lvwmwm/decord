@@ -1,12 +1,12 @@
-// Module ID: 13996
-// Function ID: 13997
+// Module ID: 14019
+// Function ID: 14020
 // Name: ReportToModChannelStore
-// Dependencies: [560, 5917, 1266, 9795, 2]
+// Dependencies: [560, 5926, 1266, 9811, 2]
 // Exports: useShouldShowResolvedFlagsForChannel
 
-// Module 13996 (ReportToModChannelStore)
+// Module 14019 (ReportToModChannelStore)
 import module_560 from "module_560" /* 560 */;
-import combine_mod from "combine" /* 5917 */;
+import combine_mod from "combine" /* 5926 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

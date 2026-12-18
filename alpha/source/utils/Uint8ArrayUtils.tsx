@@ -1,10 +1,10 @@
-// Module ID: 5150
-// Function ID: 5151
+// Module ID: 5162
+// Function ID: 5163
 // Name: Uint8ArrayUtils
 // Dependencies: [2]
 // Exports: addBit, hasBit, isSerializedUint8Array, isUint8Array, removeBit
 
-// Module 5150 (Uint8ArrayUtils)
+// Module 5162 (Uint8ArrayUtils)
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("utils/Uint8ArrayUtils.tsx");

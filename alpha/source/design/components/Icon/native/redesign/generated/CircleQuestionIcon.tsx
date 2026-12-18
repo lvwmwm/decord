@@ -1,15 +1,15 @@
-// Module ID: 10554
-// Function ID: 10555
+// Module ID: 10572
+// Function ID: 10573
 // Name: CircleQuestionIcon
-// Dependencies: [19, 17, 21, 575, 6041, 10555, 10556, 2]
+// Dependencies: [19, 17, 21, 575, 6050, 10573, 10574, 2]
 // Exports: CircleQuestionIcon
 
-// Module 10554 (CircleQuestionIcon)
+// Module 10572 (CircleQuestionIcon)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage3 from "BaseIconImage" /* 6041 */;
-import AssetRegistry from "AssetRegistry" /* 10555 */;
-import AssetRegistry2 from "AssetRegistry" /* 10556 */;
+import BaseIconImage3 from "BaseIconImage" /* 6050 */;
+import AssetRegistry from "AssetRegistry" /* 10573 */;
+import AssetRegistry2 from "AssetRegistry" /* 10574 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

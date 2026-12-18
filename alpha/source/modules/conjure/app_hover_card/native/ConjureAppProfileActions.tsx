@@ -1,19 +1,19 @@
-// Module ID: 12575
-// Function ID: 12576
+// Module ID: 12605
+// Function ID: 12606
 // Name: ConjureAppProfileActions
-// Dependencies: [19, 17, 21, 5315, 575, 12576, 5711, 9819, 5860, 1114, 10953, 12577, 4454, 12597, 12598, 2]
+// Dependencies: [19, 17, 21, 5327, 575, 12606, 5720, 9835, 5869, 1114, 10971, 12607, 4462, 12627, 12628, 2]
 // Exports: default
 
-// Module 12575 (ConjureAppProfileActions)
+// Module 12605 (ConjureAppProfileActions)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10953 */;
-import openConjureShareSheetDefault from "openConjureShareSheet" /* 12577 */;
-import openConjureSharedProjectRemixSheetDefault from "openConjureSharedProjectRemixSheet" /* 12597 */;
-import openConjureMakeYourOwnDefault from "openConjureMakeYourOwn" /* 12598 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10971 */;
+import openConjureShareSheetDefault from "openConjureShareSheet" /* 12607 */;
+import openConjureSharedProjectRemixSheetDefault from "openConjureSharedProjectRemixSheet" /* 12627 */;
+import openConjureMakeYourOwnDefault from "openConjureMakeYourOwn" /* 12628 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -107,7 +107,7 @@ export default function ConjureAppProfileActions(arg0) {
           variant: "primary",
           size: "md",
           grow: true,
-          text: intl.string(require("module_4454").XWgAfc),
+          text: intl.string(require("module_4462").XWgAfc),
           onPress() {
                   importDefault();
                   openConjureSharedProjectRemixSheetDefault(copyProject, require, copyTicket);

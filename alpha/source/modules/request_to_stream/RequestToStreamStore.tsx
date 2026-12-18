@@ -1,18 +1,18 @@
-// Module ID: 15937
-// Function ID: 15938
+// Module ID: 16061
+// Function ID: 16062
 // Name: RequestToStreamStore
-// Dependencies: [32, 502, 5521, 1071, 15938, 6255, 5908, 504, 572, 2]
+// Dependencies: [32, 502, 5523, 1071, 16062, 6265, 5917, 504, 572, 2]
 
-// Module 15937 (RequestToStreamStore)
+// Module 16061 (RequestToStreamStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import StreamKeyUtilsAll from "StreamKeyUtils" /* 5908 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6255 */;
-import RequestToStreamNewEntryPointExperimentDefault from "RequestToStreamNewEntryPointExperiment" /* 15938 */;
+import StreamKeyUtilsAll from "StreamKeyUtils" /* 5917 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6265 */;
+import RequestToStreamNewEntryPointExperimentDefault from "RequestToStreamNewEntryPointExperiment" /* 16062 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5521 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5523 */;
 import size from "module_2" /* 2 */;
 
 let closure_9, user;

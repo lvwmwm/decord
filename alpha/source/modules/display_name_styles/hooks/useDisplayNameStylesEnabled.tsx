@@ -1,14 +1,14 @@
-// Module ID: 6633
-// Function ID: 6634
+// Module ID: 6643
+// Function ID: 6644
 // Name: useDisplayNameStylesEnabled
-// Dependencies: [19, 5316, 504, 6634, 2]
+// Dependencies: [19, 5328, 504, 6644, 2]
 // Exports: useDisplayNameStylesEnabled
 
-// Module 6633 (useDisplayNameStylesEnabled)
+// Module 6643 (useDisplayNameStylesEnabled)
 import react from "react" /* 19 */;
 import get_initialized from "get initialized" /* 504 */;
-import react2 from "react" /* 6634 */;
-import AccessibilityStore from "AccessibilityStore" /* 5316 */;
+import react2 from "react" /* 6644 */;
+import AccessibilityStore from "AccessibilityStore" /* 5328 */;
 import size from "module_2" /* 2 */;
 
 const useContext = react.useContext;

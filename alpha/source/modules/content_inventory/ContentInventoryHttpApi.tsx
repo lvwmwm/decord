@@ -1,14 +1,14 @@
-// Module ID: 16064
-// Function ID: 16065
+// Module ID: 16187
+// Function ID: 16188
 // Name: ContentInventoryHttpApi
-// Dependencies: [5, 9080, 1071, 1288, 5999, 572, 1114, 2]
+// Dependencies: [5, 9095, 1071, 1288, 6008, 572, 1114, 2]
 // Exports: deleteContentInventoryEntryHistory, getContentInventoryOutbox, getMyContentInventory, postTrackToContentInventory
 
-// Module 16064 (ContentInventoryHttpApi)
+// Module 16187 (ContentInventoryHttpApi)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import ContentInventoryConstants from "ContentInventoryConstants" /* 9080 */;
+import ContentInventoryConstants from "ContentInventoryConstants" /* 9095 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

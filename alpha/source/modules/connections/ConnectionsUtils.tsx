@@ -1,19 +1,19 @@
-// Module ID: 7776
-// Function ID: 7777
+// Module ID: 7786
+// Function ID: 7787
 // Name: ConnectionsUtils
-// Dependencies: [5222, 5179, 7777, 1071, 1383, 38, 1114, 12, 7778, 2]
+// Dependencies: [5234, 5191, 7787, 1071, 1383, 38, 1114, 12, 7788, 2]
 // Exports: getCallbackParamsFromURL, getConnectionsCheckText, getCreatedAtDate, getVisibleConnectionsRole, isVerifiedRolesChannelVisible
 
-// Module 7776 (ConnectionsUtils)
+// Module 7786 (ConnectionsUtils)
 import _modDef12 from "module_12" /* 12 */;
 import _modDef38 from "module_38" /* 38 */;
 import Constants2 from "Constants" /* 1071 */;
 import intl29 from "intl" /* 1114 */;
 import URLUtilsDefault from "URLUtils" /* 1383 */;
-import getConnectionsRolesDefault from "getConnectionsRoles" /* 7778 */;
-import GuildRoleStore from "GuildRoleStore" /* 5222 */;
-import GuildStore from "GuildStore" /* 5179 */;
-import Constants from "Constants" /* 7777 */;
+import getConnectionsRolesDefault from "getConnectionsRoles" /* 7788 */;
+import GuildRoleStore from "GuildRoleStore" /* 5234 */;
+import GuildStore from "GuildStore" /* 5191 */;
+import Constants from "Constants" /* 7787 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -27,14 +27,14 @@ const result = size.fileFinishedImporting("modules/connections/ConnectionsUtils.
 
 export const officialApplicationIds = ["426537812993638400", "1042836142560645130", "296023718839451649", "979802510766268446", "1031611223235637258", "512333785338216465"];
 export const ConnectionConfigurationRuleOperator = { AND: 0, [0]: "AND", OR: 1, [1]: "OR" };
-export function getCallbackParamsFromURL(c0) {
+export function getCallbackParamsFromURL(url) {
   let code;
   let error;
   let error_description;
   let state;
   let uRLSearchParams;
   const obj = URLUtilsDefault;
-  let toURLSafeResult = obj.toURLSafe(c0);
+  let toURLSafeResult = obj.toURLSafe(url);
   if (toURLSafeResult == null) {
     const _URLSearchParams = URLSearchParams;
     const self = this;

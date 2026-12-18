@@ -1,13 +1,13 @@
-// Module ID: 19436
-// Function ID: 19437
+// Module ID: 19521
+// Function ID: 19522
 // Name: useConjureIncompleteAppNotice
-// Dependencies: [32, 19, 5179, 10958, 504, 1114, 4454, 2]
+// Dependencies: [32, 19, 5191, 10979, 504, 1114, 4462, 2]
 // Exports: default
 
-// Module 19436 (useConjureIncompleteAppNotice)
+// Module 19521 (useConjureIncompleteAppNotice)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5179 */;
+import GuildStore from "GuildStore" /* 5191 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -24,7 +24,7 @@ export default function useConjureIncompleteAppNotice(arg0) {
   _require = arg0;
   const tmp = guildId;
   let tmp2 = dependencyMap;
-  const tmp3 = guildId(10958)(arg0);
+  const tmp3 = guildId(10979)(arg0);
   guildId = undefined;
   if (tmp3 != null) {
     guildId = tmp3.guildId;
@@ -66,9 +66,9 @@ export default function useConjureIncompleteAppNotice(arg0) {
       const intl = tmp5(1114).intl;
       const format = intl.format;
       if ("channel" === missingSurface) {
-        Lm7IRC = tmp(4454)["1cm4fj"];
+        Lm7IRC = tmp(4462)["1cm4fj"];
       } else {
-        Lm7IRC = tmp(4454).Lm7IRC;
+        Lm7IRC = tmp(4462).Lm7IRC;
       }
       let str2 = stateFromStores;
       if (stateFromStores == null) {

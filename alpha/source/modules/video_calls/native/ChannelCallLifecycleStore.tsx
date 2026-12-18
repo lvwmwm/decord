@@ -1,15 +1,15 @@
-// Module ID: 10034
-// Function ID: 10035
+// Module ID: 10050
+// Function ID: 10051
 // Name: ChannelCallLifecycleStore
-// Dependencies: [5219, 10015, 9069, 1347, 504, 572, 2]
+// Dependencies: [5231, 10031, 9084, 1347, 504, 572, 2]
 
-// Module 10034 (ChannelCallLifecycleStore)
+// Module 10050 (ChannelCallLifecycleStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _modDef1347 from "module_1347" /* 1347 */;
-import DeviceOrientation from "DeviceOrientation" /* 9069 */;
-import ChannelCallConstants from "ChannelCallConstants" /* 10015 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
+import DeviceOrientation from "DeviceOrientation" /* 9084 */;
+import ChannelCallConstants from "ChannelCallConstants" /* 10031 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5231 */;
 import size_mod from "module_2" /* 2 */;
 
 let voiceChannelId;

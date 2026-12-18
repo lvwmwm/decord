@@ -1,15 +1,15 @@
-// Module ID: 13078
-// Function ID: 13079
+// Module ID: 13108
+// Function ID: 13109
 // Name: CheckpointBackground
-// Dependencies: [19, 6258, 1071, 21, 5315, 5873, 6042, 12845, 2]
+// Dependencies: [19, 6268, 1071, 21, 5327, 5882, 6051, 12875, 2]
 // Exports: default
 
-// Module 13078 (CheckpointBackground)
+// Module 13108 (CheckpointBackground)
 import Constants from "Constants" /* 1071 */;
-import CheckpointConstants from "CheckpointConstants" /* 6258 */;
+import CheckpointConstants from "CheckpointConstants" /* 6268 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5315 */;
+import createStyles from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -37,10 +37,10 @@ export default function CheckpointBackground(gradientStartColor) {
   }, items);
   items1 = [, ];
   const obj2 = { colors: memo, start: VerticalGradient.START, end: VerticalGradient.END, style: tmp2.background };
-  items1[0] = closure_5(gradientStartColor(5873), obj2);
+  items1[0] = closure_5(gradientStartColor(5882), obj2);
   const obj3 = { source: obj4, style: tmp2.background, resizeMode: "cover" };
-  obj4 = { uri: gradientStartColor(12845) };
-  const tmp4 = gradientStartColor(6042);
+  obj4 = { uri: gradientStartColor(12875) };
+  const tmp4 = gradientStartColor(6051);
   items1[1] = closure_5(tmp4, obj3);
   return closure_7(closure_6, obj);
 };

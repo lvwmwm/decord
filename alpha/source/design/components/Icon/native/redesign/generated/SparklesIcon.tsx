@@ -1,14 +1,14 @@
-// Module ID: 18160
-// Function ID: 18161
+// Module ID: 18272
+// Function ID: 18273
 // Name: SparklesIcon
-// Dependencies: [19, 21, 575, 6041, 18161, 2]
+// Dependencies: [19, 21, 575, 6050, 18273, 2]
 // Exports: SparklesIcon
 
-// Module 18160 (SparklesIcon)
+// Module 18272 (SparklesIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6041 */;
-import AssetRegistry from "AssetRegistry" /* 18161 */;
+import BaseIconImage2 from "BaseIconImage" /* 6050 */;
+import AssetRegistry from "AssetRegistry" /* 18273 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

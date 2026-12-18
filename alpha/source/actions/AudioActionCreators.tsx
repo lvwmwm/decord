@@ -1,28 +1,28 @@
-// Module ID: 5677
-// Function ID: 5678
+// Module ID: 5682
+// Function ID: 5683
 // Name: AudioActionCreators
-// Dependencies: [5, 5678, 5681, 5167, 2139, 5521, 5219, 1391, 1071, 5683, 5526, 3, 1259, 5684, 551, 572, 5685, 5641, 5689, 5698, 5699, 5724, 2]
+// Dependencies: [5, 5683, 5686, 5179, 2139, 5523, 5231, 1391, 1071, 5688, 5531, 3, 1259, 5689, 551, 572, 5690, 5646, 5694, 5707, 5708, 5733, 2]
 
-// Module 5677 (AudioActionCreators)
+// Module 5682 (AudioActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import debounceDefault from "debounce" /* 551 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import Constants2 from "Constants" /* 5526 */;
-import trackVoiceAndVideoSettingsUpdateDefault from "trackVoiceAndVideoSettingsUpdate" /* 5641 */;
-import Constants3 from "Constants" /* 5683 */;
-import sanitizeAudioDeviceHardwareIdDefault from "sanitizeAudioDeviceHardwareId" /* 5684 */;
-import AudioSettingsUtils from "AudioSettingsUtils" /* 5685 */;
-import SurveyActionTypes from "SurveyActionTypes" /* 5698 */;
-import applyBackgroundOption from "applyBackgroundOption" /* 5699 */;
-import StreamQualityUtils from "StreamQualityUtils" /* 5724 */;
+import Constants2 from "Constants" /* 5531 */;
+import trackVoiceAndVideoSettingsUpdateDefault from "trackVoiceAndVideoSettingsUpdate" /* 5646 */;
+import Constants3 from "Constants" /* 5688 */;
+import sanitizeAudioDeviceHardwareIdDefault from "sanitizeAudioDeviceHardwareId" /* 5689 */;
+import AudioSettingsUtils from "AudioSettingsUtils" /* 5690 */;
+import SurveyActionTypes from "SurveyActionTypes" /* 5707 */;
+import applyBackgroundOption from "applyBackgroundOption" /* 5708 */;
+import StreamQualityUtils from "StreamQualityUtils" /* 5733 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SpatialAudioStore from "SpatialAudioStore" /* 5678 */;
-import CertifiedDeviceStore from "CertifiedDeviceStore" /* 5681 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
+import SpatialAudioStore from "SpatialAudioStore" /* 5683 */;
+import CertifiedDeviceStore from "CertifiedDeviceStore" /* 5686 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
 import MediaEngineStore from "MediaEngineStore" /* 2139 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5521 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5523 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5231 */;
 import UserStore from "UserStore" /* 1391 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -305,7 +305,7 @@ let obj2 = {
         result = !arg0;
       }
       if (result) {
-        const tmp6Result = tmp6(5689);
+        const tmp6Result = tmp6(5694);
         tmp6Result.fireSurveyAction(SurveyActionTypes.SurveyActionTypes.SPATIAL_AUDIO_OPT_OUT);
       }
     } else {

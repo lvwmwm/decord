@@ -1,17 +1,17 @@
-// Module ID: 11990
-// Function ID: 11991
+// Module ID: 12020
+// Function ID: 12021
 // Name: useCodedLinksExperimentEmbeds
-// Dependencies: [32, 19, 1391, 5744, 1249, 504, 11991, 11992, 2]
+// Dependencies: [32, 19, 1391, 5753, 1249, 504, 12021, 12022, 2]
 // Exports: canSeeExperimentEmbeds, useCanSeeExperimentEmbeds, useCodedLinksExperimentEmbeds
 
-// Module 11990 (useCodedLinksExperimentEmbeds)
+// Module 12020 (useCodedLinksExperimentEmbeds)
 import get_initialized from "get initialized" /* 504 */;
-import useLegacyExperiments from "useLegacyExperiments" /* 11991 */;
-import useApexExperiments from "useApexExperiments" /* 11992 */;
+import useLegacyExperiments from "useLegacyExperiments" /* 12021 */;
+import useApexExperiments from "useApexExperiments" /* 12022 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1391 */;
-import ExperimentStore from "ExperimentStore" /* 5744 */;
+import ExperimentStore from "ExperimentStore" /* 5753 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
 import size from "module_2" /* 2 */;
 

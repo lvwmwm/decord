@@ -1,15 +1,16 @@
-// Module ID: 17311
-// Function ID: 17312
+// Module ID: 17429
+// Function ID: 17430
 // Name: BountiesBannerBackground
-// Dependencies: [19, 17, 5316, 21, 504, 9039, 5873, 2]
+// Dependencies: [19, 17, 5328, 21, 504, 9054, 9956, 5882, 2]
 
-// Module 17311 (BountiesBannerBackground)
+// Module 17429 (BountiesBannerBackground)
 import get_initialized from "get initialized" /* 504 */;
-import LinearGradientDefault from "LinearGradient" /* 5873 */;
-import common_Video from "common/Video" /* 9039 */;
+import LinearGradientDefault from "LinearGradient" /* 5882 */;
+import common_Video from "common/Video" /* 9054 */;
+import AssetUtils from "AssetUtils" /* 9956 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5316 */;
+import AccessibilityStore from "AccessibilityStore" /* 5328 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -21,25 +22,35 @@ let metroRequire;
 ({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
 const locations = [0, 0.6];
 const colors = ["rgba(0, 0, 0, 0)", "rgba(0, 0, 0, 0.9)"];
-const memoResult = react.memo(function BountiesBannerBackground(arg0) {
+const memoResult = react.memo(function BountiesBannerBackground(uri) {
   let children;
+  let isInView;
   let items1;
+  let result;
   let style;
-  let uri;
   let useReducedMotion;
-  ({ children, style, uri } = arg0);
+  uri = uri.uri;
+  ({ children, style, isInView } = uri);
   const items = [AccessibilityStore];
-  const obj2 = { style, children: items1 };
   const obj = get_initialized;
-  const stateFromStores = obj.useStateFromStores(items, () => useReducedMotion.useReducedMotion);
-  items1 = [, , ];
-  const obj3 = { source: { uri }, style: _false.absoluteFillObject, resizeMode: "cover", muted: true, disableFocus: true, paused: stateFromStores, importantForAccessibility: "no-hide-descendants" };
-  items1[0] = metroRequire(common_Video.VideoComponent, obj3);
-  const obj4 = { colors, locations, style: _false.absoluteFillObject };
-  items1[1] = metroRequire(LinearGradientDefault, obj4);
+  let stateFromStores = obj.useStateFromStores(items, () => useReducedMotion.useReducedMotion);
+  const obj2 = { style, children: items1 };
+  const obj3 = { source: { uri }, poster: result, posterResizeMode: "cover", style: absoluteFillObject.absoluteFillObject, resizeMode: "cover", muted: true, disableFocus: true, preventsDisplaySleepDuringVideoPlayback: false, paused: stateFromStores, importantForAccessibility: "no-hide-descendants" };
+  const VideoComponent = common_Video.VideoComponent;
+  const obj4 = AssetUtils;
+  result = obj4.convertVideoToFirstFrameImageWithMediaProxy(uri);
+  const tmp3 = metroImportDefault;
+  const tmp4 = React3;
+  const tmp7 = absoluteFillObject;
+  if (!stateFromStores) {
+    stateFromStores = !isInView;
+  }
+  items1 = [metroRequire(VideoComponent, obj3), , ];
+  const obj5 = { colors, locations, style: tmp7.absoluteFillObject };
+  items1[1] = metroRequire(LinearGradientDefault, obj5);
   items1[2] = children;
-  return metroImportDefault(React3, obj2);
+  return tmp3(tmp4, obj2);
 });
-const result = size.fileFinishedImporting("modules/quests/native/BountiesBannerBackground.tsx");
+let result = size.fileFinishedImporting("modules/quests/native/BountiesBannerBackground.tsx");
 
 export default memoResult;

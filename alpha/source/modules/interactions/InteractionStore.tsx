@@ -1,18 +1,18 @@
-// Module ID: 8521
-// Function ID: 8522
+// Module ID: 8536
+// Function ID: 8537
 // Name: InteractionStore
-// Dependencies: [32, 502, 5167, 1088, 6263, 6262, 6148, 504, 572, 2]
+// Dependencies: [32, 502, 5179, 1088, 6273, 6272, 6158, 504, 572, 2]
 
-// Module 8521 (InteractionStore)
+// Module 8536 (InteractionStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6148 */;
-import InteractionTypes from "InteractionTypes" /* 6262 */;
-import interactions_InteractionTypes from "interactions/InteractionTypes" /* 6263 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6158 */;
+import InteractionTypes from "InteractionTypes" /* 6272 */;
+import interactions_InteractionTypes from "interactions/InteractionTypes" /* 6273 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
 import size from "module_2" /* 2 */;
 
 let closure_10, closure_8, closure_9;
@@ -125,7 +125,7 @@ obj = {
       if (null != closure_8[nonce]) {
         const tmp4 = require;
         if (closure_8[nonce].state === interactions_InteractionTypes.InteractionState.QUEUED) {
-          closure_8[nonce].state = tmp4(6263).InteractionState.CREATED;
+          closure_8[nonce].state = tmp4(6273).InteractionState.CREATED;
           const onCreate = tmp3.onCreate;
           if (onCreate != null) {
             onCreate(tmp);
@@ -191,7 +191,7 @@ obj = {
           delete closure_12[nonce];
         }
       } else {
-        obj = { state: tmp7(6263).InteractionState.FAILED, errorCode, errorMessage, reasonCode };
+        obj = { state: tmp7(6273).InteractionState.FAILED, errorCode, errorMessage, reasonCode };
         const merged = Object.assign(tmp21);
         closure_8[nonce] = obj;
       }

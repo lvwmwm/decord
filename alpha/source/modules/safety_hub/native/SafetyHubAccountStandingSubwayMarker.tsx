@@ -1,17 +1,17 @@
-// Module ID: 16940
-// Function ID: 16941
+// Module ID: 17062
+// Function ID: 17063
 // Name: SafetyHubAccountStandingSubwayMarker
-// Dependencies: [19, 17, 21, 5315, 575, 1114, 5846, 2]
+// Dependencies: [19, 17, 21, 5327, 575, 1114, 5855, 2]
 // Exports: default
 
-// Module 16940 (SafetyHubAccountStandingSubwayMarker)
+// Module 17062 (SafetyHubAccountStandingSubwayMarker)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
-import Text_Text from "Text/Text" /* 5846 */;
+import Text_Text from "Text/Text" /* 5855 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -26,7 +26,7 @@ let createStyles = createStyles_mod;
 let obj = { container: { width: 56, display: "flex", flexDirection: "column", justifyContent: "space-between", alignItems: "center", rowGap: 8, flex: 1 }, marker: obj2, empty: size, label: { textAlign: "center" }, firstOption: { alignItems: "flex-start", textAlign: "left" }, lastOption: { alignItems: "flex-end", textAlign: "right" } };
 obj2 = { display: "flex", justifyContent: "center", alignItems: "center", zIndex: 1, padding: nativeDefault.space.PX_4, borderRadius: nativeDefault.radii.round, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
 createStyles = createStyles.createStyles;
-size = { display: "flex", borderRadius: nativeDefault.radii.round, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, width: "100%", height: "100%" };
+size = { display: "flex", borderRadius: nativeDefault.radii.round, backgroundColor: nativeDefault.colors.BORDER_STRONG, width: "100%", height: "100%" };
 let closure_6 = createStyles(obj);
 size = size_mod;
 const result = size.fileFinishedImporting("modules/safety_hub/native/SafetyHubAccountStandingSubwayMarker.tsx");

@@ -1,33 +1,33 @@
-// Module ID: 19832
-// Function ID: 19833
+// Module ID: 19917
+// Function ID: 19918
 // Name: MembersScreen
-// Dependencies: [19, 17, 7886, 5167, 5228, 5179, 5219, 1391, 12075, 12056, 9200, 9199, 1071, 21, 5315, 575, 563, 1636, 11802, 7752, 12049, 19769, 5252, 2026, 12063, 5898, 1114, 5324, 19833, 19773, 19831, 19829, 12307, 19834, 7779, 12322, 13392, 19836, 2]
+// Dependencies: [19, 17, 7899, 5179, 5240, 5191, 5231, 1391, 12105, 12086, 9216, 9215, 1071, 21, 5327, 575, 563, 1636, 11823, 7762, 12079, 19854, 5264, 2026, 12093, 5907, 1114, 5336, 19918, 19858, 19916, 19914, 12337, 19919, 7789, 12352, 13415, 19921, 2]
 
-// Module 19832 (MembersScreen)
+// Module 19917 (MembersScreen)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2026 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5252 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5324 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5898 */;
-import ChannelMemberStore from "ChannelMemberStore" /* 7886 */;
-import TrackingConstants from "TrackingConstants" /* 9199 */;
-import TrackingDefault from "Tracking" /* 12063 */;
-import getGroupDMRecipientLimitDefault from "getGroupDMRecipientLimit" /* 12322 */;
-import SearchList from "SearchList" /* 19773 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5264 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5336 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5907 */;
+import ChannelMemberStore from "ChannelMemberStore" /* 7899 */;
+import TrackingConstants from "TrackingConstants" /* 9215 */;
+import TrackingDefault from "Tracking" /* 12093 */;
+import getGroupDMRecipientLimitDefault from "getGroupDMRecipientLimit" /* 12352 */;
+import SearchList from "SearchList" /* 19858 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import GuildMemberStore from "GuildMemberStore" /* 5228 */;
-import GuildStore from "GuildStore" /* 5179 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import GuildMemberStore from "GuildMemberStore" /* 5240 */;
+import GuildStore from "GuildStore" /* 5191 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5231 */;
 import UserStore from "UserStore" /* 1391 */;
-import SearchMemberTabStore from "SearchMemberTabStore" /* 12075 */;
-import SearchQueryStore from "SearchQueryStore" /* 12056 */;
-import SearchConstants from "SearchConstants" /* 9200 */;
+import SearchMemberTabStore from "SearchMemberTabStore" /* 12105 */;
+import SearchQueryStore from "SearchQueryStore" /* 12086 */;
+import SearchConstants from "SearchConstants" /* 9216 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles from "createStyles" /* 5315 */;
+import createStyles from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -56,9 +56,9 @@ function SearchableMembersScreen(searchContext) {
   let tmp2 = guildId;
   let tmp3 = dependencyMap;
   let tmp = closure_21();
-  const analyticsLocations = guildId(7752)().analyticsLocations;
+  const analyticsLocations = guildId(7762)().analyticsLocations;
   let tmp4 = searchContext;
-  let obj = searchContext(12049);
+  let obj = searchContext(12079);
   dependencyMap = obj.getSearchContextId(searchContext);
   let obj2 = searchContext(563);
   let items = [contentContainerStyles];
@@ -82,7 +82,7 @@ function SearchableMembersScreen(searchContext) {
   const tmp4Result = tmp4(563);
   stateFromStores2 = tmp4Result.useStateFromStores(items3, () => stateFromStores5.getChannelId());
   let obj4 = { placeholderHeight, numColumns: 1 };
-  const tmp4Result9 = tmp4(19769);
+  const tmp4Result9 = tmp4(19854);
   fullscreenPlaceholderCount = tmp4Result9.useFullscreenPlaceholderCount(obj4);
   const items4 = [callback];
   const tmp4Result10 = tmp4(563);
@@ -242,10 +242,10 @@ function SearchableMembersScreen(searchContext) {
     }
     return items;
   }, items13);
-  const tmp4Result14 = tmp4(19833);
+  const tmp4Result14 = tmp4(19918);
   contentContainerStyles = tmp4Result14.useContentContainerStyles();
   const bottom = tmp2(1636)().bottom;
-  const tmp4Result15 = tmp4(11802);
+  const tmp4Result15 = tmp4(11823);
   const channelDockHeight = tmp4Result15.useChannelDockHeight();
   bound = undefined;
   const obj9 = stateFromStores;
@@ -265,17 +265,17 @@ function SearchableMembersScreen(searchContext) {
     }
     return membersContentContainer;
   }, items14);
-  const tmp4Result16 = tmp4(19831);
+  const tmp4Result16 = tmp4(19916);
   const messageTabCountsErrorText = tmp4Result16.useMessageTabCountsErrorText({ searchContext });
   if (null != messageTabCountsErrorText) {
-    tmp29 = jsx(tmp2(19829), { text: messageTabCountsErrorText });
+    tmp29 = jsx(tmp2(19914), { text: messageTabCountsErrorText });
   } else {
     if (stateFromStores5) {
       if (null != stateFromStores4) {
-        tmp29 = jsx(tmp2(12307), { onUserPress: callback1, onUserLongPress: callback2, channelId: stateFromStores4, guildId, disableStickySections: true, listStyleOverride: tmp.userList, isNameplatedList: true, canShowDisplayNameStylesFont: true, disableBottomSafeZone: null != bound, insetEnd: bound });
+        tmp29 = jsx(tmp2(12337), { onUserPress: callback1, onUserLongPress: callback2, channelId: stateFromStores4, guildId, disableStickySections: true, listStyleOverride: tmp.userList, isNameplatedList: true, canShowDisplayNameStylesFont: true, disableBottomSafeZone: null != bound, insetEnd: bound });
       }
     }
-    tmp29 = jsx(tmp2(19773), { contentContainerStyle: memo1, data: memo });
+    tmp29 = jsx(tmp2(19858), { contentContainerStyle: memo1, data: memo });
   }
   return tmp29;
 }
@@ -286,7 +286,7 @@ function ThreadMembersScreen(searchContext) {
   const guildId = searchContext.guildId;
   let tmp2 = dependencyMap;
   const bottom = channelId(1636)().bottom;
-  const obj = searchContext(11802);
+  const obj = searchContext(11823);
   const channelDockHeight = obj.useChannelDockHeight();
   const tmp = channelId;
   if (channelDockHeight > 0) {
@@ -315,7 +315,7 @@ function ThreadMembersScreen(searchContext) {
       const tmp2 = SearchQueryStore.isInitialSearchQuery(searchContext) && !SearchQueryStore.isTagsEmpty(searchContext);
       return tmp2;
     }, items2)) {
-      tmp(19834);
+      tmp(19919);
       tmp11 = <tmpResult channelId={channelId} guildId={guildId} onUserPress={searchContext(2026).dismissGlobalKeyboard} disableStickySections disableBottomSafeZone={null != bound} insetEnd={bound} />;
     }
     return tmp11;
@@ -339,10 +339,10 @@ const memoResult = react.memo(function MembersScreen(searchContext) {
   let stateFromStores;
   let tmp = closure_21();
   let tmp2 = stateFromStores;
-  const tmp4 = stateFromStores(7752);
-  const analyticsLocations = tmp4(stateFromStores(7779).SEARCH_MEMBERS).analyticsLocations;
+  const tmp4 = stateFromStores(7762);
+  const analyticsLocations = tmp4(stateFromStores(7789).SEARCH_MEMBERS).analyticsLocations;
   const bottom = stateFromStores(1636)().bottom;
-  const obj = channelId(11802);
+  const obj = channelId(11823);
   const channelDockHeight = obj.useChannelDockHeight();
   if (channelDockHeight > 0) {
     const _Math = Math;
@@ -396,13 +396,13 @@ const memoResult = react.memo(function MembersScreen(searchContext) {
   [][0] = stateFromStores;
   const type = searchContext.type;
   if (constants3.CHANNEL === type) {
-    const AnalyticsLocationProvider2 = tmp5(7752).AnalyticsLocationProvider;
+    const AnalyticsLocationProvider2 = tmp5(7762).AnalyticsLocationProvider;
     ({ channelId: searchContext.channelId, disableStickySections: true, listStyleOverride: tmp.userList, onUserPress: channelId(2026).dismissGlobalKeyboard, disableBottomSafeZone: null != bound, insetEnd: bound, listHeaderContent: tmp22Result });
-    tmp2(13392);
+    tmp2(13415);
     tmp22Result = null;
     if (stateFromStores) {
       const obj5 = { location: "GroupDMDetailsMembers", memberCount: stateFromStores1, recipientLimit: tmp14, wrapperStyle: tmp.promoBanner };
-      tmp22Result = tmp22(tmp2(19836), obj5);
+      tmp22Result = tmp22(tmp2(19921), obj5);
     }
     return <AnalyticsLocationProvider2 value={analyticsLocations}>{null}</AnalyticsLocationProvider2>;
   } else if (constants3.THREAD === type) {
@@ -419,7 +419,7 @@ const memoResult = react.memo(function MembersScreen(searchContext) {
         throw error;
       }
     }
-    const AnalyticsLocationProvider = tmp5(7752).AnalyticsLocationProvider;
+    const AnalyticsLocationProvider = tmp5(7762).AnalyticsLocationProvider;
     return <AnalyticsLocationProvider value={analyticsLocations}>{null}</AnalyticsLocationProvider>;
   }
 });

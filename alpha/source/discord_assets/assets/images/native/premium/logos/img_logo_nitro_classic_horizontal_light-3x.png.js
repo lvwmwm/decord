@@ -1,8 +1,8 @@
-// Module ID: 10315
-// Function ID: 10316
+// Module ID: 10333
+// Function ID: 10334
 // Dependencies: [2]
 
-// Module 10315
+// Module 10333
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/logos/img_logo_nitro_classic_horizontal_light-3x.png.js");

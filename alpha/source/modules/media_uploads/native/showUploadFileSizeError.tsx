@@ -1,27 +1,27 @@
-// Module ID: 10080
-// Function ID: 10081
+// Module ID: 10097
+// Function ID: 10098
 // Name: showUploadFileSizeError
-// Dependencies: [1196, 1391, 1071, 5320, 1393, 2116, 10081, 5706, 10082, 10083, 6657, 6666, 10084, 1091, 7779, 1114, 10085, 3028, 6005, 6656, 5753, 2]
+// Dependencies: [1196, 1391, 1071, 5332, 1393, 2116, 10098, 5715, 10099, 10100, 6667, 10101, 6676, 10102, 1091, 7789, 1114, 10103, 3036, 6014, 6666, 5762, 2]
 // Exports: default
 
-// Module 10080 (showUploadFileSizeError)
+// Module 10097 (showUploadFileSizeError)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import intl5 from "intl" /* 1114 */;
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2116 */;
-import _modDef3028 from "module_3028" /* 3028 */;
-import MessageConstants from "MessageConstants" /* 5320 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5706 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5753 */;
-import FileSizeUtils from "FileSizeUtils" /* 6005 */;
-import UploadUtils from "UploadUtils" /* 6656 */;
-import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6657 */;
-import utils_UploadUtils from "utils/UploadUtils" /* 6666 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7779 */;
-import logMessageSendFailure from "logMessageSendFailure" /* 10081 */;
-import buildFileSizeLimitEventProperties2 from "buildFileSizeLimitEventProperties" /* 10082 */;
-import getUploaderFileSizeMetrics from "getUploaderFileSizeMetrics" /* 10083 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10084 */;
-import PremiumFeatureUtils from "PremiumFeatureUtils" /* 10085 */;
+import _modDef3036 from "module_3036" /* 3036 */;
+import MessageConstants from "MessageConstants" /* 5332 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5715 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5762 */;
+import FileSizeUtils from "FileSizeUtils" /* 6014 */;
+import UploadUtils from "UploadUtils" /* 6666 */;
+import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6667 */;
+import utils_UploadUtils from "utils/UploadUtils" /* 6676 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7789 */;
+import logMessageSendFailure from "logMessageSendFailure" /* 10098 */;
+import buildFileSizeLimitEventProperties2 from "buildFileSizeLimitEventProperties" /* 10099 */;
+import getUploaderFileSizeMetrics from "getUploaderFileSizeMetrics" /* 10100 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10102 */;
+import PremiumFeatureUtils from "PremiumFeatureUtils" /* 10103 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
 import UserStore from "UserStore" /* 1391 */;
 import Constants from "Constants" /* 1071 */;
@@ -35,7 +35,6 @@ let metroRequire;
 ({ AnalyticEvents: hasOwnProperty, AnalyticsSections: metroRequire } = Constants);
 const FileUploadErrorTypes = MessageConstants.FileUploadErrorTypes;
 ({ PremiumTypes: metroImportAll, PremiumUpsellTypes: c9 } = PremiumConstants);
-const constants = { NITRO_UPSELL: "Nitro Upsell", OVER_MAX_SIZE: "Over Max Size" };
 let result = size.fileFinishedImporting("modules/media_uploads/native/showUploadFileSizeError.tsx");
 
 export default function showUploadFileSizeError(arg0) {
@@ -123,10 +122,11 @@ export default function showUploadFileSizeError(arg0) {
   if (!tmp23) {
     tmp23 = errorReason === tmp21.ERROR_SOURCE_UNKNOWN;
   }
-  const obj3 = { alert_type: tmp23 ? constants.OVER_MAX_SIZE : constants.NITRO_UPSELL, num_attachments: file.attachmentsCount, total_attachment_size: file.currentSize, has_image: file.hasImage, has_video: file.hasVideo, is_premium: isPremiumExactlyResult, image_compression_quality: tmp3Result15.getImageCompressionQuality(), image_compression_setting_enabled: UnsyncedUserSettingsStore.dataSavingMode };
   const trackWithMetadata2 = AppAnalyticsUtils.trackWithMetadata;
   const FILE_UPLOAD_ALERT_VIEWED = tmp8.FILE_UPLOAD_ALERT_VIEWED;
   AppAnalyticsUtils;
+  const FileUploadAlertType = tmp3(10101).FileUploadAlertType;
+  const obj3 = { alert_type: tmp23 ? FileUploadAlertType.OVER_MAX_SIZE : FileUploadAlertType.NITRO_UPSELL, num_attachments: file.attachmentsCount, total_attachment_size: file.currentSize, has_image: file.hasImage, has_video: file.hasVideo, is_premium: isPremiumExactlyResult, image_compression_quality: tmp3Result15.getImageCompressionQuality(), image_compression_setting_enabled: UnsyncedUserSettingsStore.dataSavingMode };
   tmp3Result15 = utils_UploadUtils;
   trackWithMetadata2(FILE_UPLOAD_ALERT_VIEWED, obj3);
   if (tmp23) {
@@ -143,7 +143,7 @@ export default function showUploadFileSizeError(arg0) {
       const stringResult2 = intl4.string(intl5.t["/tGlcj"]);
       const tmp3Result16 = PremiumFeatureUtils;
       if (tmp3Result16.hasEclairUploadLimit(currentUser, "native.showUploadFileSizeError")) {
-        fxEKdS = _modDef3028["pWVgH/"];
+        fxEKdS = _modDef3036["pWVgH/"];
       } else {
         fxEKdS = tmp3(1114).t.fxEKdS;
       }

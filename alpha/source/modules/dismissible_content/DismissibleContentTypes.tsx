@@ -1,11 +1,11 @@
-// Module ID: 5158
-// Function ID: 5159
+// Module ID: 5170
+// Function ID: 5171
 // Name: DismissibleContentTypes
-// Dependencies: [5151, 2]
+// Dependencies: [5163, 2]
 // Exports: isGuildDismissibleContent, isRecurringDismissibleContent, isSingleUseDismissibleContent, isSingleUseGuildDismissibleContent, isSnowflakeBoundDismissibleContent, isSnowflakeBoundGuildDismissibleContent, isTimeRecurringDismissibleContent, isTimeRecurringGuildDismissibleContent, isVersionedDismissibleContent
 
-// Module 5158 (DismissibleContentTypes)
-import dismissible_content from "dismissible_content" /* 5151 */;
+// Module 5170 (DismissibleContentTypes)
+import dismissible_content from "dismissible_content" /* 5163 */;
 import size from "module_2" /* 2 */;
 
 function isSingleUseDismissibleContent(item) {

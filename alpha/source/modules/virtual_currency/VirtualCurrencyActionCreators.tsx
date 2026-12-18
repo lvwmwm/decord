@@ -1,10 +1,10 @@
-// Module ID: 9648
-// Function ID: 9649
+// Module ID: 9664
+// Function ID: 9665
 // Name: VirtualCurrencyActionCreators
-// Dependencies: [5, 1071, 572, 1288, 5999, 2]
+// Dependencies: [5, 1071, 572, 1288, 6008, 2]
 // Exports: dispatchVirtualCurrencyRedeemSuccess, fetchVirtualCurrencyBalance, fetchVirtualCurrencyTotalRedeemed, setBalancePillOverlay
 
-// Module 9648 (VirtualCurrencyActionCreators)
+// Module 9664 (VirtualCurrencyActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;

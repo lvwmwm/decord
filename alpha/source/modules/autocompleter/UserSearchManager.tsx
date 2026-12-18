@@ -1,24 +1,24 @@
-// Module ID: 9122
-// Function ID: 9123
+// Module ID: 9138
+// Function ID: 9139
 // Name: UserSearchManager
-// Dependencies: [5170, 1410, 5167, 5228, 5257, 1391, 1071, 5370, 1409, 1272, 7705, 9123, 1258, 1245, 12, 11, 2]
+// Dependencies: [5182, 1410, 5179, 5240, 5269, 1391, 1071, 5527, 1409, 1272, 7715, 9139, 1258, 1245, 12, 11, 2]
 
-// Module 9122 (UserSearchManager)
+// Module 9138 (UserSearchManager)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import Constants from "Constants" /* 1071 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import FlagUtilsAll from "FlagUtils" /* 1409 */;
-import ChannelRecord from "ChannelRecord" /* 5170 */;
-import UserUtilsDefault from "UserUtils" /* 5370 */;
-import _mod9123 from "module_9123" /* 9123 */;
+import ChannelRecord from "ChannelRecord" /* 5182 */;
+import UserUtilsDefault from "UserUtils" /* 5527 */;
+import _mod9139 from "module_9139" /* 9139 */;
 import UserRecord from "UserRecord" /* 1410 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import GuildMemberStore from "GuildMemberStore" /* 5228 */;
-import RelationshipStore from "RelationshipStore" /* 5257 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import GuildMemberStore from "GuildMemberStore" /* 5240 */;
+import RelationshipStore from "RelationshipStore" /* 5269 */;
 import UserStore from "UserStore" /* 1391 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7705 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7715 */;
 import size from "module_2" /* 2 */;
 
 let currentUser, map, member, mutableAllGuildsAndMembers, participants;
@@ -267,6 +267,9 @@ class UserSearchContext {
       _worker.postMessage(obj);
     }
   }
+  hasQueuedQuery() {
+    return null != this._nextQuery;
+  }
   setQuery(query) {
     let boosterFallback;
     let boosters;
@@ -451,7 +454,7 @@ class UserSearchManager extends AutomaticLifecycleManager {
     applyArgumentsResult._handleConnectionOpenSupplemental = function _handleConnectionOpenSupplemental(guilds) {
       guilds = guilds.guilds;
       const timerId = setTimeout(() => {
-        const f143131 = (activity_instances) => {
+        const f143552 = (activity_instances) => {
           let closure_0 = activity_instances;
           const items = [];
           activity_instances = activity_instances.activity_instances;
@@ -510,8 +513,8 @@ class UserSearchManager extends AutomaticLifecycleManager {
           return items;
         });
         const obj2 = _modDef12;
-        let items = [...obj2.flatMap(guilds, f143131)];
-        obj2.flatMap(guilds, f143131);
+        let items = [...obj2.flatMap(guilds, f143552)];
+        obj2.flatMap(guilds, f143552);
         require.updateUsers(items, "connection_open_supplemental");
       }, 3000);
     };
@@ -914,7 +917,7 @@ class UserSearchManager extends AutomaticLifecycleManager {
       _worker.terminate();
       self._worker = null;
     }
-    self._worker = _mod9123;
+    self._worker = _mod9139;
   }
   updateUsers(arr, action) {
     const _worker = this._worker;

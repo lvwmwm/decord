@@ -1,13 +1,13 @@
-// Module ID: 10798
-// Function ID: 10799
+// Module ID: 10816
+// Function ID: 10817
 // Name: CountDown
-// Dependencies: [19, 21, 1114, 1088, 5846, 2]
+// Dependencies: [19, 21, 1114, 1088, 5855, 2]
 
-// Module 10798 (CountDown)
+// Module 10816 (CountDown)
 import Fragment from "Fragment" /* 21 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import intl6 from "intl" /* 1114 */;
-import Text_Text from "Text/Text" /* 5846 */;
+import Text_Text from "Text/Text" /* 5855 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

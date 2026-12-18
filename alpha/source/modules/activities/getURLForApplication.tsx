@@ -1,14 +1,14 @@
-// Module ID: 5510
-// Function ID: 5511
+// Module ID: 5512
+// Function ID: 5513
 // Name: getURLForApplication
-// Dependencies: [32, 5511, 5512, 1383, 2]
+// Dependencies: [32, 5513, 5514, 1383, 2]
 // Exports: default, getApplicationRouterOrigin, getNonTestModeUrlForApplication, isUsingDevShelfActivityUrlOverride
 
-// Module 5510 (getURLForApplication)
+// Module 5512 (getURLForApplication)
 import URLUtilsDefault from "URLUtils" /* 1383 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import TestModeStore from "TestModeStore" /* 5511 */;
-import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5512 */;
+import TestModeStore from "TestModeStore" /* 5513 */;
+import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5514 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activities/getURLForApplication.tsx");
@@ -73,9 +73,9 @@ export function getNonTestModeUrlForApplication(arg0) {
     return "https://" + arg0 + "." + ACTIVITY_APPLICATION_HOST;
   }
 }
-export function getApplicationRouterOrigin(assetURL) {
+export function getApplicationRouterOrigin(url) {
   const obj = URLUtilsDefault;
-  const toURLSafeResult = obj.toURLSafe(assetURL);
+  const toURLSafeResult = obj.toURLSafe(url);
   if (null == toURLSafeResult) {
     return null;
   } else {

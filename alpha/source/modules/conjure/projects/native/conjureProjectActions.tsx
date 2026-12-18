@@ -1,22 +1,22 @@
-// Module ID: 19299
-// Function ID: 19300
+// Module ID: 19380
+// Function ID: 19381
 // Name: conjureProjectActions
-// Dependencies: [5, 7950, 7912, 5495, 19300, 6036, 5772, 1114, 4454, 19301, 7786, 6037, 6055, 12743, 19302, 7899, 2]
+// Dependencies: [5, 7964, 7925, 5481, 19381, 6045, 5781, 1114, 4462, 19382, 7796, 6046, 6064, 12773, 19383, 7912, 2]
 // Exports: canUnpublishConjureUserApp, copyConjureProjectId, deleteConjureProject, exportConjureProject, importConjureProject
 
-// Module 19299 (conjureProjectActions)
+// Module 19380 (conjureProjectActions)
 import intl4 from "intl" /* 1114 */;
-import _modDef4454 from "module_4454" /* 4454 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5495 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6037 */;
-import CopyIcon from "CopyIcon" /* 6055 */;
-import ClipboardUtils from "ClipboardUtils" /* 7786 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7899 */;
-import conjureRemoveApp from "conjureRemoveApp" /* 12743 */;
-import openConjureRemoveAppAlertDefault from "openConjureRemoveAppAlert" /* 19302 */;
+import _modDef4462 from "module_4462" /* 4462 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5481 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6046 */;
+import CopyIcon from "CopyIcon" /* 6064 */;
+import ClipboardUtils from "ClipboardUtils" /* 7796 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7912 */;
+import conjureRemoveApp from "conjureRemoveApp" /* 12773 */;
+import openConjureRemoveAppAlertDefault from "openConjureRemoveAppAlert" /* 19383 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7950 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7912 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7964 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7925 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -201,7 +201,7 @@ export function exportConjureProject(project, fn) {
   React3(project.id);
   const id = project.id;
   const intl = intl4.intl;
-  hasOwnProperty(id, intl.string(_modDef4454.oU20rd));
+  hasOwnProperty(id, intl.string(_modDef4462.oU20rd));
 }
 export function importConjureProject(project, arg1) {
   function importIntoProject() {
@@ -212,14 +212,14 @@ export function importConjureProject(project, arg1) {
     const presentError = require("ToastUtils").presentError;
     require("ToastUtils");
     const intl = require("intl").intl;
-    presentError(intl.string(_modDef4454["Q+l4Hv"]));
+    presentError(intl.string(_modDef4462["Q+l4Hv"]));
   });
 }
 export function copyConjureProjectId(project) {
   let intl;
   obj = ClipboardUtils;
   obj.copy(project.id);
-  const obj2 = { text: intl.string(_modDef4454.CmfaZG), icon: CopyIcon.CopyIcon };
+  const obj2 = { text: intl.string(_modDef4462.CmfaZG), icon: CopyIcon.CopyIcon };
   const open = ToastActionCreatorsDefault.open;
   ToastActionCreatorsDefault;
   intl = intl4.intl;
@@ -242,8 +242,8 @@ export function deleteConjureProject(project, removeTarget) {
   if (null == removeTarget) {
     const obj2 = {
       key: "ConjureProjectDelete",
-      title: intl.formatToPlainString(_modDef4454.CJBhb2, obj3),
-      content: intl2.string(_modDef4454["0OmrVn"]),
+      title: intl.formatToPlainString(_modDef4462.CJBhb2, obj3),
+      content: intl2.string(_modDef4462["0OmrVn"]),
       confirmText: intl3.string(require("intl").t.oyYWHE),
       onConfirm() {
           obj = ConjureActionCreators;

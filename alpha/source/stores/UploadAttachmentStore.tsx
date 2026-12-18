@@ -1,26 +1,23 @@
-// Module ID: 8369
-// Function ID: 8370
+// Module ID: 8384
+// Function ID: 8385
 // Name: UploadAttachmentStore
-// Dependencies: [8362, 1071, 5753, 1114, 12, 6653, 6664, 1259, 504, 572, 2]
+// Dependencies: [8377, 1071, 5762, 1114, 12, 6663, 6674, 504, 572, 2]
 
-// Module 8369 (UploadAttachmentStore)
+// Module 8384 (UploadAttachmentStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import CloudUpload from "CloudUpload" /* 6653 */;
-import uploader_UploadUtils from "uploader/UploadUtils" /* 6664 */;
-import DraftStore from "DraftStore" /* 8362 */;
 import Constants from "Constants" /* 1071 */;
+import CloudUpload from "CloudUpload" /* 6663 */;
+import uploader_UploadUtils from "uploader/UploadUtils" /* 6674 */;
+import DraftStore from "DraftStore" /* 8377 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 
-let closure_4;
-let hasOwnProperty;
 const DraftType = DraftStore.DraftType;
-({ AnalyticEvents: closure_4, MAX_UPLOAD_COUNT: hasOwnProperty } = Constants);
+const MAX_UPLOAD_COUNT = Constants.MAX_UPLOAD_COUNT;
 let map = new Map();
-let closure_7 = [];
+let closure_6 = [];
 const Store = get_initializedDefault.Store;
 class UploadAttachmentStore extends Store {
   getFirstUpload(arg0, arg1) {
@@ -36,7 +33,7 @@ class UploadAttachmentStore extends Store {
       value2 = map.get(arg1);
     }
     if (value2 == null) {
-      value2 = closure_7;
+      value2 = closure_6;
     }
     let first = null;
     if (value2.length > 0) {
@@ -57,7 +54,7 @@ class UploadAttachmentStore extends Store {
       value2 = map.get(arg1);
     }
     if (value2 == null) {
-      value2 = closure_7;
+      value2 = closure_6;
     }
     let num = value2.length;
     if (num == null) {
@@ -78,7 +75,7 @@ class UploadAttachmentStore extends Store {
       value2 = map.get(ChannelMessage);
     }
     if (value2 == null) {
-      value2 = closure_7;
+      value2 = closure_6;
     }
     return value2;
   }
@@ -95,7 +92,7 @@ class UploadAttachmentStore extends Store {
       value2 = map.get(draftType);
     }
     if (value2 == null) {
-      value2 = closure_7;
+      value2 = closure_6;
     }
     let num = value2.length;
     if (num == null) {
@@ -117,7 +114,7 @@ class UploadAttachmentStore extends Store {
       value2 = map.get(ChannelMessage);
     }
     if (value2 == null) {
-      value2 = closure_7;
+      value2 = closure_6;
     }
     return value2.find((id) => id.id === closure_0);
   }
@@ -134,7 +131,7 @@ class UploadAttachmentStore extends Store {
       value2 = map.get(ChannelMessage);
     }
     if (value2 == null) {
-      value2 = closure_7;
+      value2 = closure_6;
     }
     return value2.find(arg2);
   }
@@ -158,7 +155,7 @@ let obj = {
       value3 = map.get(ChannelMessage);
     }
     if (value3 == null) {
-      value3 = closure_7;
+      value3 = closure_6;
     }
     const items = [...value3];
     items.shift();
@@ -195,10 +192,10 @@ let obj = {
       value3 = map.get(draftType);
     }
     if (value3 == null) {
-      value3 = closure_7;
+      value3 = closure_6;
     }
     items = [...value3];
-    if (items.length + files.length > closure_5) {
+    if (items.length + files.length > MAX_UPLOAD_COUNT) {
       if (draftType !== DraftType.SlashCommand) {
         if (draftType !== DraftType.ApplicationLauncherCommand) {
           const obj2 = { title: intl.string(channelId(items[3]).t.wOr6hB), body: intl2.formatToPlainString(channelId(items[3]).t["qqyp/e"], obj3) };
@@ -228,15 +225,15 @@ let obj = {
   },
   UPLOAD_ATTACHMENT_UPDATE_FILE: function handleUpdateFile(arg0) {
     let channelId;
-    let closure_4;
+    let closure_129_0;
+    let closure_129_1;
+    let closure_129_2;
+    let closure_129_3;
+    let closure_129_4;
     let draftType;
-    let filename;
-    let isThumbnail;
-    ({ channelId, id: require, filename: importDefault, description: dependencyMap, spoiler: DraftType, thumbnail: closure_4, draftType } = arg0);
-    let obj = map;
+    ({ channelId, id: closure_129_0, filename: closure_129_1, description: closure_129_2, spoiler: closure_129_3, thumbnail: closure_129_4, draftType } = arg0);
     map = map.get(channelId);
     if (map == null) {
-      const tmp = globalThis;
       const _Map = Map;
       const self = this;
       const self2 = this;
@@ -247,58 +244,27 @@ let obj = {
       value3 = map.get(draftType);
     }
     if (value3 == null) {
-      value3 = closure_7;
+      value3 = closure_6;
     }
     const mapped = value3.map((id) => {
-      let mimeType;
-      let tmp4;
-      if (id.id === require) {
-        let tmp3;
-        if (null != DraftType) {
-          if (DraftType !== id.spoiler) {
-            tmp3 = tmp;
-          }
+      if (id.id === closure_1_0) {
+        if (null != filename) {
+          id.filename = filename;
         }
-        const obj = { spoilered: tmp3, has_alt_text: tmp4 };
-        tmp4 = undefined;
-        if (null != dependencyMap) {
-          if (dependencyMap !== id.description) {
-            tmp4 = str.trim().length > 0;
-          }
+        if (null != spoiler) {
+          id.spoiler = spoiler;
         }
-        const tmp5 = null == obj.spoilered && null == obj.has_alt_text;
-        if (!tmp5) {
-          const obj2 = { mime_type: mimeType };
-          const track = AnalyticsUtilsDefault.track;
-          const MEDIA_DRAFT_EDITED = isThumbnail.MEDIA_DRAFT_EDITED;
-          AnalyticsUtilsDefault;
-          const merged = Object.assign(obj);
-          mimeType = undefined;
-          if ("" !== id.mimeType) {
-            mimeType = id.mimeType;
-          }
-          track(MEDIA_DRAFT_EDITED, obj2);
-        }
-        if (null != importDefault) {
-          id.filename = importDefault;
-        }
-        if (null != DraftType) {
-          id.spoiler = DraftType;
-        }
-        if (null != dependencyMap) {
-          id.description = dependencyMap;
+        if (null != description) {
+          id.description = description;
         }
         if (null != isThumbnail) {
           id.isThumbnail = isThumbnail;
         }
-        return id;
-      } else {
-        return id;
       }
+      return id;
     });
     let value4 = obj.get(channelId);
     if (value4 == null) {
-      let tmp4 = globalThis;
       const _Map2 = Map;
       const self3 = this;
       const self4 = this;
@@ -324,7 +290,7 @@ let obj = {
       value3 = map.get(draftType);
     }
     if (value3 == null) {
-      value3 = closure_7;
+      value3 = closure_6;
     }
     const items = [...value3];
     const findIndexResult = items.findIndex((item) => {
@@ -364,7 +330,7 @@ let obj = {
       value3 = map.get(draftType);
     }
     if (value3 == null) {
-      value3 = closure_7;
+      value3 = closure_6;
     }
     items = [...value3];
     const item = attachmentIds.forEach((item) => {
@@ -435,7 +401,7 @@ let obj = {
       value3 = map.get(draftType);
     }
     if (value3 == null) {
-      value3 = closure_7;
+      value3 = closure_6;
     }
     const items = [...value3];
     const found = items.filter((id) => id.id !== closure_1_0);

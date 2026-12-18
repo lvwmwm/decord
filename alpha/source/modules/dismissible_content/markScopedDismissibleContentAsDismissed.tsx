@@ -1,12 +1,12 @@
-// Module ID: 9814
-// Function ID: 9815
+// Module ID: 9830
+// Function ID: 9831
 // Name: markScopedDismissibleContentAsDismissed
-// Dependencies: [5346, 5152, 2]
+// Dependencies: [7858, 5164, 2]
 // Exports: markScopedDismissibleContentAsDismissed
 
-// Module 9814 (markScopedDismissibleContentAsDismissed)
-import DismissibleContentUtils from "DismissibleContentUtils" /* 5152 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5346 */;
+// Module 9830 (markScopedDismissibleContentAsDismissed)
+import DismissibleContentUtils from "DismissibleContentUtils" /* 5164 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7858 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/dismissible_content/markScopedDismissibleContentAsDismissed.tsx");

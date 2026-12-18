@@ -1,12 +1,12 @@
-// Module ID: 7753
-// Function ID: 7754
+// Module ID: 7763
+// Function ID: 7764
 // Name: ApplicationActionCreators
-// Dependencies: [5, 7754, 2150, 2173, 1071, 572, 1288, 504, 2]
+// Dependencies: [5, 7764, 2150, 2173, 1071, 572, 1288, 504, 2]
 // Exports: useApplication, useApplicationWithLoggedOutContext
 
-// Module 7753 (ApplicationActionCreators)
+// Module 7763 (ApplicationActionCreators)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationDirectoryApplicationsStore from "ApplicationDirectoryApplicationsStore" /* 7754 */;
+import ApplicationDirectoryApplicationsStore from "ApplicationDirectoryApplicationsStore" /* 7764 */;
 import ApplicationRecord from "ApplicationRecord" /* 2150 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;
 import Constants from "Constants" /* 1071 */;
@@ -20,7 +20,7 @@ let _require, c0, c1, c4, c5, c9, closure_3, constants;
 let QueryIds;
 let metroImportAll;
 let metroImportDefault;
-const f129788 = async function(arg0, value) {
+const f130136 = async function(arg0, value) {
   let closure_0;
   let closure_5;
   let obj5;
@@ -836,7 +836,7 @@ class OpportunisticApplicationQueue {
     obj.isDispatchingOwnFetch = false;
     obj.sessionGeneration = 0;
     new Set();
-    obj.sendBatch = _asyncToGenerator(f129788);
+    obj.sendBatch = _asyncToGenerator(f130136);
     return obj;
   }
   isNotFound(application_id) {
@@ -1048,7 +1048,7 @@ const set1 = new Set();
 obj3.otherFetchIds = set1;
 obj3.isDispatchingOwnFetch = false;
 obj3.sessionGeneration = 0;
-obj3.sendBatch = _asyncToGenerator(f129788);
+obj3.sendBatch = _asyncToGenerator(f130136);
 let Dispatcher = Dispatcher_mod;
 const subscription = Dispatcher.subscribe("APPLICATION_FETCH", (applicationId) => {
   const items = [applicationId.applicationId];

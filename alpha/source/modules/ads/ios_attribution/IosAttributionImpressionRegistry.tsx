@@ -1,21 +1,21 @@
-// Module ID: 9991
-// Function ID: 9992
+// Module ID: 10007
+// Function ID: 10008
 // Name: IosAttributionImpressionRegistry
-// Dependencies: [5, 9992, 3, 9989, 9993, 9994, 2]
+// Dependencies: [5, 10008, 3, 10005, 10009, 10010, 2]
 // Exports: endImpression, getStoreKitCredential, registerViewThroughImpression
 
-// Module 9991 (IosAttributionImpressionRegistry)
+// Module 10007 (IosAttributionImpressionRegistry)
 import LoggerDefault from "Logger" /* 3 */;
-import IosAttributionNativeModule from "IosAttributionNativeModule" /* 9989 */;
-import IosAttributionFramework from "IosAttributionFramework" /* 9992 */;
-import IosAttributionMetrics from "IosAttributionMetrics" /* 9993 */;
+import IosAttributionNativeModule from "IosAttributionNativeModule" /* 10005 */;
+import IosAttributionFramework from "IosAttributionFramework" /* 10008 */;
+import IosAttributionMetrics from "IosAttributionMetrics" /* 10009 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
 let impressionToken;
 
 let obj3;
-const f99793 = () => {
+const f100001 = () => {
 
 };
 function isCurrentImpression(arg0, arg1) {
@@ -31,7 +31,7 @@ function endImpressionToken(arg0) {
   if (null != arg0) {
     obj = IosAttributionNativeModule;
     const endImpressionResult = obj.endImpression(arg0);
-    endImpressionResult.catch(f99793);
+    endImpressionResult.catch(f100001);
   }
 }
 let obj = function _startNativeImpression() {
@@ -412,7 +412,7 @@ export function endImpression(arg0) {
     if (null != token) {
       const obj2 = IosAttributionNativeModule;
       const endImpressionResult = obj2.endImpression(token);
-      endImpressionResult.catch(f99793);
+      endImpressionResult.catch(f100001);
     }
   }
 }

@@ -1,10 +1,10 @@
-// Module ID: 9468
-// Function ID: 9469
+// Module ID: 9484
+// Function ID: 9485
 // Name: useGame
-// Dependencies: [5, 19, 2148, 1071, 504, 1088, 9469, 2]
+// Dependencies: [5, 19, 2148, 1071, 504, 1088, 9485, 2]
 // Exports: useGames
 
-// Module 9468 (useGame)
+// Module 9484 (useGame)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;

@@ -1,26 +1,26 @@
-// Module ID: 17587
-// Function ID: 17588
+// Module ID: 17705
+// Function ID: 17706
 // Name: SettingsAppearanceThemeSelectorItem
-// Dependencies: [19, 17, 1194, 17586, 1082, 21, 5315, 575, 5313, 5337, 10710, 1189, 17588, 563, 5837, 17589, 16139, 1244, 5376, 6951, 1114, 2]
+// Dependencies: [19, 17, 1194, 17704, 1082, 21, 5327, 575, 5325, 5349, 10728, 1189, 17706, 563, 5846, 17707, 16262, 1244, 5361, 6961, 1114, 2]
 // Exports: default
 
-// Module 17587 (SettingsAppearanceThemeSelectorItem)
+// Module 17705 (SettingsAppearanceThemeSelectorItem)
 import react_native from "react-native" /* 17 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import ClientThemesTypes from "ClientThemesTypes" /* 1244 */;
-import utils_ColorDefault from "utils/Color" /* 5313 */;
-import themes from "themes" /* 5337 */;
-import react_native2 from "react-native" /* 5376 */;
-import useToken from "useToken" /* 5837 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10710 */;
-import MobileThemesUtils from "MobileThemesUtils" /* 16139 */;
+import utils_ColorDefault from "utils/Color" /* 5325 */;
+import themes from "themes" /* 5349 */;
+import react_native2 from "react-native" /* 5361 */;
+import useToken from "useToken" /* 5846 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10728 */;
+import MobileThemesUtils from "MobileThemesUtils" /* 16262 */;
 import react from "react" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
-import SettingsAppearanceConstants from "SettingsAppearanceConstants" /* 17586 */;
+import SettingsAppearanceConstants from "SettingsAppearanceConstants" /* 17704 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size_mod from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -32,8 +32,8 @@ let tmp;
 let tmp5;
 let tmp8;
 const native = tmp(1189);
-const AssetRegistryDefault = tmp8(17588);
-const SynchronizeIconNativeDefault = tmp5(17589);
+const AssetRegistryDefault = tmp8(17706);
+const SynchronizeIconNativeDefault = tmp5(17707);
 function GradientThemeBackground(arg0) {
   let isThemeLocked;
   let item;
@@ -114,7 +114,7 @@ function CustomThemeBackground(arg0) {
   items[1] = obj2;
   const obj4 = { componentStyles: obj5, mix: true, mixColorOverride: isThemeDarkResult ? closure_10 : closure_11, customTheme: item };
   obj5 = { borderRadius: nativeDefault.radii.sm };
-  const CustomThemedGradient = tmp(10710).CustomThemedGradient;
+  const CustomThemedGradient = tmp(10728).CustomThemedGradient;
   items1 = [metroRequire(CustomThemedGradient, obj4), ];
   if (isThemeLocked) {
     const obj6 = { source: AssetRegistryDefault, style: tmp4.lock };
@@ -192,7 +192,7 @@ export default function ThemeSelectorItem(onPress) {
   const radioA11yNative = tmp4Result.useRadioA11yNative({ selected: isSelected, disabled: isPreview });
   ({ accessibilityRole, accessibilityState } = radioA11yNative);
   const obj5 = { style: tmp.themeSelectorItemContainer, androidRippleConfig: tmp.rippleColor, onPress, accessibilityRole, accessibilityLabel: themePreset.getName(), accessibilityState, accessibilityHint: stringResult, children: tmp16(View, obj6) };
-  const PressableOpacity = tmp4(6951).PressableOpacity;
+  const PressableOpacity = tmp4(6961).PressableOpacity;
   stringResult = undefined;
   if (isPreview) {
     const intl = tmp4(1114).intl;

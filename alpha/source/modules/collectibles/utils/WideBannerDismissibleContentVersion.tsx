@@ -1,13 +1,13 @@
-// Module ID: 16146
-// Function ID: 16147
+// Module ID: 16269
+// Function ID: 16270
 // Name: WideBannerDismissibleContentVersion
-// Dependencies: [8477, 1073, 8465, 2]
+// Dependencies: [8492, 1073, 8480, 2]
 // Exports: getWideBannerDismissibleContentVersion
 
-// Module 16146 (WideBannerDismissibleContentVersion)
+// Module 16269 (WideBannerDismissibleContentVersion)
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
-import ShopBlockType from "ShopBlockType" /* 8465 */;
-import CollectiblesShopHomeStore from "CollectiblesShopHomeStore" /* 8477 */;
+import ShopBlockType from "ShopBlockType" /* 8480 */;
+import CollectiblesShopHomeStore from "CollectiblesShopHomeStore" /* 8492 */;
 import size from "module_2" /* 2 */;
 
 const CollectibleShopTab = CollectiblesShopConstants.CollectibleShopTab;

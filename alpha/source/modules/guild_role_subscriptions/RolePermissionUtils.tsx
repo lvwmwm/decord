@@ -1,13 +1,13 @@
-// Module ID: 5239
-// Function ID: 5240
+// Module ID: 5251
+// Function ID: 5252
 // Name: RolePermissionUtils
-// Dependencies: [5223, 1071, 1083, 2]
+// Dependencies: [5235, 1071, 1083, 2]
 // Exports: hasViewChannelPermission, isChannelAccessDeniedBy, isChannelAccessGrantedBy
 
-// Module 5239 (RolePermissionUtils)
+// Module 5251 (RolePermissionUtils)
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import GuildRoleRecord from "GuildRoleRecord" /* 5223 */;
+import GuildRoleRecord from "GuildRoleRecord" /* 5235 */;
 import size from "module_2" /* 2 */;
 
 const hasPermission = GuildRoleRecord.hasPermission;

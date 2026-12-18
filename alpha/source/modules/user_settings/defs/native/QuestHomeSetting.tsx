@@ -1,16 +1,16 @@
-// Module ID: 17203
-// Function ID: 17204
+// Module ID: 17322
+// Function ID: 17323
 // Name: QuestHomeSetting
-// Dependencies: [1071, 11972, 1114, 9816, 14782, 17204, 9836, 6196, 2]
+// Dependencies: [1071, 11993, 1114, 9832, 14813, 17323, 9852, 6206, 2]
 
-// Module 17203 (QuestHomeSetting)
+// Module 17322 (QuestHomeSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
-import QuestContent from "QuestContent" /* 6196 */;
-import QuestsEligibility from "QuestsEligibility" /* 9816 */;
-import utils_QuestUtils from "utils/QuestUtils" /* 9836 */;
-import QuestsIcon from "QuestsIcon" /* 14782 */;
-import SettingBuilders from "SettingBuilders" /* 11972 */;
+import QuestContent from "QuestContent" /* 6206 */;
+import QuestsEligibility from "QuestsEligibility" /* 9832 */;
+import utils_QuestUtils from "utils/QuestUtils" /* 9852 */;
+import QuestsIcon from "QuestsIcon" /* 14813 */;
+import SettingBuilders from "SettingBuilders" /* 11993 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

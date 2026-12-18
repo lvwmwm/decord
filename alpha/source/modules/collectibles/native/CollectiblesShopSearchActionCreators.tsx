@@ -1,10 +1,10 @@
-// Module ID: 18241
-// Function ID: 18242
+// Module ID: 18353
+// Function ID: 18354
 // Name: CollectiblesShopSearchActionCreators
-// Dependencies: [5, 5894, 18242, 2127, 2]
+// Dependencies: [5, 5903, 18354, 2127, 2]
 
-// Module 18241 (CollectiblesShopSearchActionCreators)
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5894 */;
+// Module 18353 (CollectiblesShopSearchActionCreators)
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5903 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

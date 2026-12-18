@@ -1,23 +1,23 @@
-// Module ID: 5724
-// Function ID: 5725
+// Module ID: 5733
+// Function ID: 5734
 // Name: StreamQualityUtils
-// Dependencies: [19, 5725, 502, 5179, 5521, 1391, 1071, 5621, 1393, 5526, 1114, 504, 5726, 1259, 2]
+// Dependencies: [19, 5734, 502, 5191, 5523, 1391, 1071, 5626, 1393, 5531, 1114, 504, 5735, 1259, 2]
 // Exports: getFPSText, getMaxQuality, getPremiumRequirement, getResolutionText, isPremiumFPS, isPremiumRequirement, isPremiumResolution, trackStreamSettingsUpdate, useMaxQuality
 
-// Module 5724 (StreamQualityUtils)
+// Module 5733 (StreamQualityUtils)
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import PremiumConstants from "PremiumConstants" /* 1393 */;
-import Constants2 from "Constants" /* 5526 */;
-import getReportedStreamResolutionDefault from "getReportedStreamResolution" /* 5726 */;
+import Constants2 from "Constants" /* 5531 */;
+import getReportedStreamResolutionDefault from "getReportedStreamResolution" /* 5735 */;
 import react from "react" /* 19 */;
-import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5725 */;
+import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5734 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildStore from "GuildStore" /* 5179 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5521 */;
+import GuildStore from "GuildStore" /* 5191 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5523 */;
 import UserStore from "UserStore" /* 1391 */;
-import StreamSettingsConstants from "StreamSettingsConstants" /* 5621 */;
+import StreamSettingsConstants from "StreamSettingsConstants" /* 5626 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

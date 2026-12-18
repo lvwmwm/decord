@@ -1,13 +1,13 @@
-// Module ID: 15715
-// Function ID: 15716
+// Module ID: 15836
+// Function ID: 15837
 // Name: GatewaySocketOpCodes
-// Dependencies: [5620, 568, 2137, 11, 2]
+// Dependencies: [5625, 568, 2137, 11, 2]
 
-// Module 15715 (GatewaySocketOpCodes)
+// Module 15836 (GatewaySocketOpCodes)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _mod568 from "module_568" /* 568 */;
 import GatewaySocketOpcode from "GatewaySocketOpcode" /* 2137 */;
-import RTCRegionStore from "RTCRegionStore" /* 5620 */;
+import RTCRegionStore from "RTCRegionStore" /* 5625 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

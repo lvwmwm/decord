@@ -1,14 +1,14 @@
-// Module ID: 9698
-// Function ID: 9699
+// Module ID: 9714
+// Function ID: 9715
 // Name: FandomNeutralIcon
-// Dependencies: [19, 21, 575, 6041, 9699, 2]
+// Dependencies: [19, 21, 575, 6050, 9715, 2]
 // Exports: FandomNeutralIcon
 
-// Module 9698 (FandomNeutralIcon)
+// Module 9714 (FandomNeutralIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6041 */;
-import AssetRegistry from "AssetRegistry" /* 9699 */;
+import BaseIconImage2 from "BaseIconImage" /* 6050 */;
+import AssetRegistry from "AssetRegistry" /* 9715 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

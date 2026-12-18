@@ -1,15 +1,15 @@
-// Module ID: 18272
-// Function ID: 18273
+// Module ID: 18386
+// Function ID: 18387
 // Name: SecureFramesPersistentCodesSetting
-// Dependencies: [5540, 8571, 504, 18273, 11972, 1114, 2]
+// Dependencies: [5545, 8586, 504, 18387, 11993, 1114, 2]
 
-// Module 18272 (SecureFramesPersistentCodesSetting)
+// Module 18386 (SecureFramesPersistentCodesSetting)
 import get_initialized from "get initialized" /* 504 */;
 import intl2 from "intl" /* 1114 */;
-import SettingsConstants from "SettingsConstants" /* 8571 */;
-import updatePersistentCodesEnabled from "updatePersistentCodesEnabled" /* 18273 */;
-import SecureFramesPersistedStore from "SecureFramesPersistedStore" /* 5540 */;
-import SettingBuilders from "SettingBuilders" /* 11972 */;
+import SettingsConstants from "SettingsConstants" /* 8586 */;
+import updatePersistentCodesEnabled from "updatePersistentCodesEnabled" /* 18387 */;
+import SecureFramesPersistedStore from "SecureFramesPersistedStore" /* 5545 */;
+import SettingBuilders from "SettingBuilders" /* 11993 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

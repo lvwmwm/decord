@@ -1,29 +1,29 @@
-// Module ID: 20679
-// Function ID: 20680
+// Module ID: 20725
+// Function ID: 20726
 // Name: ParentalConsentWarningModal
-// Dependencies: [19, 17, 8429, 8430, 1071, 5164, 21, 5151, 8432, 5488, 8354, 5897, 5315, 575, 1636, 1114, 2892, 1259, 572, 5152, 5755, 5894, 20680, 2127, 7738, 5845, 20681, 5846, 5860, 2]
+// Dependencies: [19, 17, 8444, 8445, 1071, 5176, 21, 5163, 8447, 5473, 8369, 5906, 5327, 575, 1636, 1114, 2900, 1259, 572, 5164, 5764, 5903, 20726, 2127, 7748, 5854, 20727, 5855, 5869, 2]
 // Exports: default
 
-// Module 20679 (ParentalConsentWarningModal)
+// Module 20725 (ParentalConsentWarningModal)
 import react_native from "react-native" /* 17 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import asyncRequire from "asyncRequire" /* 2127 */;
-import dismissible_content from "dismissible_content" /* 5151 */;
-import DismissibleContentUtils from "DismissibleContentUtils" /* 5152 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5164 */;
-import RootNavigationRef from "RootNavigationRef" /* 5488 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5894 */;
-import ModalDispatchQueueDefault from "ModalDispatchQueue" /* 5897 */;
-import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8432 */;
+import dismissible_content from "dismissible_content" /* 5163 */;
+import DismissibleContentUtils from "DismissibleContentUtils" /* 5164 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5176 */;
+import RootNavigationRef from "RootNavigationRef" /* 5473 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5903 */;
+import ModalDispatchQueueDefault from "ModalDispatchQueue" /* 5906 */;
+import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8447 */;
 import react from "react" /* 19 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8429 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8430 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8444 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8445 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -125,7 +125,7 @@ export default function ParentalConsentWarningModal(daysRemaining) {
       if (null != rootNavigationRef) {
         if (rootNavigationRef.isReady()) {
           let obj2 = { screen: constants2.FAMILY_CENTER };
-          const tmp9Result = tmp9(8354);
+          const tmp9Result = tmp9(8369);
           tmp9Result.openUserSettings(obj2);
         }
       }
@@ -137,7 +137,7 @@ export default function ParentalConsentWarningModal(daysRemaining) {
       });
     } else {
       const tmp2Result4 = ModalActionCreatorsDefault;
-      tmp2Result4.pushLazy(asyncRequire(20680, tmp3.paths));
+      tmp2Result4.pushLazy(asyncRequire(20726, tmp3.paths));
     }
   }, items2);
   const intl = daysRemaining(callback[15]).intl;

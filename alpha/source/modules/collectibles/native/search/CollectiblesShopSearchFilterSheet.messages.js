@@ -1,10 +1,10 @@
-// Module ID: 2596
-// Function ID: 2597
-// Dependencies: [1118, 2597, 1154, 2]
+// Module ID: 2604
+// Function ID: 2605
+// Dependencies: [1118, 2605, 1154, 2]
 
-// Module 2596
+// Module 2604
 import AssetJsonUtils from "AssetJsonUtils" /* 1118 */;
-import AssetRegistry from "AssetRegistry" /* 2597 */;
+import AssetRegistry from "AssetRegistry" /* 2605 */;
 import module_1154_mod from "module_1154" /* 1154 */;
 import size from "module_2" /* 2 */;
 

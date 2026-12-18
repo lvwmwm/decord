@@ -1,20 +1,21 @@
-// Module ID: 9002
-// Function ID: 9003
+// Module ID: 9017
+// Function ID: 9018
 // Name: MediaViewerAnalyticsManager
-// Dependencies: [5167, 1071, 560, 1259, 2]
+// Dependencies: [5179, 5668, 1071, 560, 1259, 2]
 
-// Module 9002 (MediaViewerAnalyticsManager)
+// Module 9017 (MediaViewerAnalyticsManager)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import NetworkStore from "NetworkStore" /* 5668 */;
 import Constants from "Constants" /* 1071 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 
-let c3;
 let closure_4;
 let fromEntries;
+let hasOwnProperty;
 let values;
-({ AnalyticEvents: c3, AnalyticsSections: closure_4 } = Constants);
+({ AnalyticEvents: closure_4, AnalyticsSections: hasOwnProperty } = Constants);
 let obj = { VIEWER_SWIPE: "number_viewer_swipes", THUMBNAIL_SWIPE: "number_thumbnail_swipes", SELECTED_ITEM_CHANGE: "number_selected_item_changes", ZOOM_IN_BUTTON_PRESSED: "number_zoom_in_button_pressed", ZOOM_IN_IMAGE_PRESSED: "number_zoom_in_image_pressed", ZOOM_OUT_BUTTON_PRESSED: "number_zoom_out_button_pressed", ZOOM_OUT_IMAGE_PRESSED: "number_zoom_out_image_pressed", FORWARD_PRESSED: "number_forward_button_pressed", SAVE_MEDIA_PRESSED: "number_save_media_button_pressed", OPEN_LINK_PRESSED: "number_open_link_button_pressed", MORE_BUTTON_PRESSED: "number_more_button_pressed", COPY_IMAGE_PRESSED: "number_copy_image_more_menu_pressed", COPY_LINK_PRESSED: "number_copy_link_more_menu_pressed", CONTEXT_MENU_OPENED: "number_context_menu_opened" };
 let obj2 = {
   guildId: "fileBytes",
@@ -22,7 +23,7 @@ let obj2 = {
   channelType: "AnalyticEvents",
   numMediaItems: "t",
   hasMediaOptions: "clearTimeout",
-  source: "ACTIVITY_JOIN_REQUEST",
+  source: null,
   incrementableActions: fromEntries(values.map((item) => {
     const items = [item, 0];
     return items;
@@ -30,7 +31,7 @@ let obj2 = {
 };
 fromEntries = Object.fromEntries;
 values = Object.values(obj);
-let closure_6 = module_560.create(() => obj2);
+let closure_7 = module_560.create(() => obj2);
 const obj3 = {
   markSessionStarted(channelId) {
     let guild_id;
@@ -38,7 +39,7 @@ const obj3 = {
     let type;
     let type1;
     const channel = ChannelStore.getChannel(channelId.channelId);
-    const obj = { type: constants2.MEDIA_VIEWER, source: channelId.source, channel_id: channelId.channelId, channel_type: type, guild_id };
+    const obj = { type: hasOwnProperty.MEDIA_VIEWER, source: channelId.source, channel_id: channelId.channelId, channel_type: type, guild_id };
     type = undefined;
     const track = AnalyticsUtilsDefault.track;
     const OPEN_MODAL = constants.OPEN_MODAL;
@@ -52,7 +53,7 @@ const obj3 = {
     }
     track(OPEN_MODAL, obj);
     obj2 = { channelId: channelId.channelId, channelType: type1, guildId: guild_id1 };
-    const setState = closure_6.setState;
+    const setState = closure_7.setState;
     const merged = Object.assign(obj2);
     const merged1 = Object.assign(channelId);
     type1 = undefined;
@@ -66,7 +67,7 @@ const obj3 = {
     setState(obj2);
   },
   markSessionCompleted() {
-    const state = closure_6.getState();
+    const state = closure_7.getState();
     const track = AnalyticsUtilsDefault.track;
     const MEDIA_VIEWER_SESSION_COMPLETED = constants.MEDIA_VIEWER_SESSION_COMPLETED;
     const obj = { source: state.source, guild_id: state.guildId, channel_id: state.channelId, channel_type: state.channelType, number_media_items: state.numMediaItems, has_media_options: state.hasMediaOptions };
@@ -74,13 +75,13 @@ const obj3 = {
     const merged = Object.assign(state.incrementableActions);
     track(MEDIA_VIEWER_SESSION_COMPLETED, obj);
     obj2 = {};
-    const setState = closure_6.setState;
+    const setState = closure_7.setState;
     const merged1 = Object.assign(obj2);
     setState(obj2);
   },
   markActionPerformed(SELECTED_ITEM_CHANGE) {
     let closure_0 = SELECTED_ITEM_CHANGE;
-    closure_6.setState((incrementableActions) => {
+    closure_7.setState((incrementableActions) => {
       const obj = { incrementableActions: obj2 };
       obj2 = {};
       const merged = Object.assign(incrementableActions.incrementableActions);
@@ -92,7 +93,7 @@ const obj3 = {
     let success;
     let url;
     ({ url, success } = arg0);
-    const state = closure_6.getState();
+    const state = closure_7.getState();
     const obj = AnalyticsUtilsDefault;
     obj2 = { url, success, channel_id: state.channelId };
     obj.track(constants.MEDIA_VIEWER_IMAGE_SAVED, obj2);
@@ -101,7 +102,7 @@ const obj3 = {
     let success;
     let url;
     ({ url, success } = arg0);
-    const state = closure_6.getState();
+    const state = closure_7.getState();
     const obj = AnalyticsUtilsDefault;
     obj2 = { url, success, channel_id: state.channelId };
     obj.track(constants.MEDIA_VIEWER_IMAGE_COPIED, obj2);
@@ -110,28 +111,34 @@ const obj3 = {
     let href;
     let success;
     ({ href, success } = arg0);
-    const state = closure_6.getState();
+    const state = closure_7.getState();
     const obj = AnalyticsUtilsDefault;
     obj2 = { href, success, channel_id: state.channelId };
     obj.track(constants.MEDIA_VIEWER_LINK_COPIED, obj2);
   },
   trackMediaViewerLinkOpened(href) {
     href = href.href;
-    const state = closure_6.getState();
+    const state = closure_7.getState();
     const obj = AnalyticsUtilsDefault;
     obj2 = { href, channel_id: state.channelId };
     obj.track(constants.MEDIA_VIEWER_LINK_OPENED, obj2);
   },
-  trackMediaViewerDownloadButtonTapped() {
-    const state = closure_6.getState();
+  trackMediaViewerDownloadButtonTapped(arg0) {
+    let fileSize;
+    let mimeType;
+    ({ fileSize, mimeType } = arg0);
+    const state = closure_7.getState();
     const obj = AnalyticsUtilsDefault;
-    obj2 = { guild_id: state.guildId, channel_id: state.channelId, channel_type: state.channelType };
+    obj2 = { guild_id: state.guildId, channel_id: state.channelId, channel_type: state.channelType, file_size: fileSize, mime_type: mimeType, connection_type: NetworkStore.getType() };
     obj.track(constants.MEDIA_VIEWER_DOWNLOAD_BUTTON_TAPPED, obj2);
   },
-  trackMediaViewerShareButtonTapped() {
-    const state = closure_6.getState();
+  trackMediaViewerShareButtonTapped(arg0) {
+    let fileSize;
+    let mimeType;
+    ({ fileSize, mimeType } = arg0);
+    const state = closure_7.getState();
     const obj = AnalyticsUtilsDefault;
-    obj2 = { guild_id: state.guildId, channel_id: state.channelId, channel_type: state.channelType };
+    obj2 = { guild_id: state.guildId, channel_id: state.channelId, channel_type: state.channelType, file_size: fileSize, mime_type: mimeType, connection_type: NetworkStore.getType() };
     obj.track(constants.MEDIA_VIEWER_SHARE_BUTTON_TAPPED, obj2);
   },
   trackMessageEmbedsActionCompleted(arg0) {

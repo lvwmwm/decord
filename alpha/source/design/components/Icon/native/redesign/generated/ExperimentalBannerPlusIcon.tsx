@@ -1,14 +1,14 @@
-// Module ID: 12346
-// Function ID: 12347
+// Module ID: 12376
+// Function ID: 12377
 // Name: ExperimentalBannerPlusIcon
-// Dependencies: [19, 21, 575, 6041, 12347, 2]
+// Dependencies: [19, 21, 575, 6050, 12377, 2]
 // Exports: ExperimentalBannerPlusIcon
 
-// Module 12346 (ExperimentalBannerPlusIcon)
+// Module 12376 (ExperimentalBannerPlusIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6041 */;
-import AssetRegistry from "AssetRegistry" /* 12347 */;
+import BaseIconImage2 from "BaseIconImage" /* 6050 */;
+import AssetRegistry from "AssetRegistry" /* 12377 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,25 +1,19 @@
-// Module ID: 17853
-// Function ID: 17854
+// Module ID: 17971
+// Function ID: 17972
 // Name: AppIconsSetting
-// Dependencies: [1071, 16917, 5151, 11972, 1114, 17854, 14223, 17855, 2]
+// Dependencies: [1071, 11993, 1114, 17972, 14254, 17973, 2]
 
-// Module 17853 (AppIconsSetting)
+// Module 17971 (AppIconsSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
-import dismissible_content from "dismissible_content" /* 5151 */;
-import AppIconUtils from "AppIconUtils" /* 14223 */;
-import SettingsItemAppIconDefault from "SettingsItemAppIcon" /* 17854 */;
-import DismissibleBadgeUtils from "DismissibleBadgeUtils" /* 16917 */;
-import SettingBuilders from "SettingBuilders" /* 11972 */;
+import AppIconUtils from "AppIconUtils" /* 14254 */;
+import SettingsItemAppIconDefault from "SettingsItemAppIcon" /* 17972 */;
+import SettingBuilders from "SettingBuilders" /* 11993 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 
-let usePreNavigationAction;
-let useTrailing;
 const UserSettingsSections = Constants.UserSettingsSections;
-const dismissibleBadgeRouteProps = DismissibleBadgeUtils.createDismissibleBadgeRouteProps(dismissible_content.DismissibleContent.CUSTOM_APP_ICONS_NEW_BADGE);
-({ useTrailing, usePreNavigationAction } = dismissibleBadgeRouteProps);
 let obj = {
   useTitle() {
     const intl = intl2.intl;
@@ -27,8 +21,6 @@ let obj = {
   },
   parent: null,
   IconComponent: SettingsItemAppIconDefault,
-  useTrailing,
-  usePreNavigationAction,
   usePredicate() {
     const obj = AppIconUtils;
     return obj.isAppIconsSupported();

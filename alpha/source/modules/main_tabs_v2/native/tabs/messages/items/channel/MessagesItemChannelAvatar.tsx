@@ -1,20 +1,20 @@
-// Module ID: 18480
-// Function ID: 18481
+// Module ID: 18586
+// Function ID: 18587
 // Name: MessagesItemChannelAvatar
-// Dependencies: [19, 5316, 502, 5707, 12682, 1391, 5883, 21, 5315, 575, 1189, 504, 10147, 2]
+// Dependencies: [19, 5328, 502, 5716, 12712, 1391, 5892, 21, 5327, 575, 1189, 504, 10165, 2]
 
-// Module 18480 (MessagesItemChannelAvatar)
+// Module 18586 (MessagesItemChannelAvatar)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5883 */;
-import GroupDMAvatarDefault from "GroupDMAvatar" /* 10147 */;
+import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5892 */;
+import GroupDMAvatarDefault from "GroupDMAvatar" /* 10165 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5316 */;
+import AccessibilityStore from "AccessibilityStore" /* 5328 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import PresenceStore from "PresenceStore" /* 5707 */;
-import TypingStore from "TypingStore" /* 12682 */;
+import PresenceStore from "PresenceStore" /* 5716 */;
+import TypingStore from "TypingStore" /* 12712 */;
 import UserStore from "UserStore" /* 1391 */;
-import createStyles from "createStyles" /* 5315 */;
+import createStyles from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;

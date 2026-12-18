@@ -1,12 +1,12 @@
-// Module ID: 12021
-// Function ID: 12022
+// Module ID: 12051
+// Function ID: 12052
 // Name: openMediaModalOverlayAltTextSheet
-// Dependencies: [5755, 12022, 2127, 2]
+// Dependencies: [5764, 12052, 2127, 2]
 // Exports: default
 
-// Module 12021 (openMediaModalOverlayAltTextSheet)
+// Module 12051 (openMediaModalOverlayAltTextSheet)
 import asyncRequire from "asyncRequire" /* 2127 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/media_viewer/native/components/overlay/openMediaModalOverlayAltTextSheet.tsx");
@@ -14,5 +14,5 @@ const result = size.fileFinishedImporting("modules/media_viewer/native/component
 export default function openMediaModalOverlayAltTextSheet(description) {
   description = description.description;
   const obj = ActionSheetActionCreatorsDefault;
-  obj.openLazy(asyncRequire(12022, dependencyMap.paths), "MediaModalOverlayAltTextSheet", { description });
+  obj.openLazy(asyncRequire(12052, dependencyMap.paths), "MediaModalOverlayAltTextSheet", { description });
 };

@@ -1,10 +1,10 @@
-// Module ID: 8441
-// Function ID: 8442
+// Module ID: 8456
+// Function ID: 8457
 // Name: ProfileEffectRecord
 // Dependencies: [2119, 2120, 2]
 // Exports: isProfileEffectRecord
 
-// Module 8441 (ProfileEffectRecord)
+// Module 8456 (ProfileEffectRecord)
 import CollectiblesItemType from "CollectiblesItemType" /* 2120 */;
 import BaseCollectiblesItemRecord from "BaseCollectiblesItemRecord" /* 2119 */;
 import size from "module_2" /* 2 */;

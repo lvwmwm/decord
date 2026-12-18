@@ -1,12 +1,12 @@
-// Module ID: 10536
-// Function ID: 10537
+// Module ID: 10554
+// Function ID: 10555
 // Name: ProfileCustomizationNavigationStore
-// Dependencies: [5916, 8876, 1081, 2]
+// Dependencies: [5925, 8891, 1081, 2]
 
-// Module 10536 (ProfileCustomizationNavigationStore)
+// Module 10554 (ProfileCustomizationNavigationStore)
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
-import ZustandStore from "ZustandStore" /* 5916 */;
-import Constants from "Constants" /* 8876 */;
+import ZustandStore from "ZustandStore" /* 5925 */;
+import Constants from "Constants" /* 8891 */;
 import size from "module_2" /* 2 */;
 
 const createZustandStore = ZustandStore.createZustandStore;

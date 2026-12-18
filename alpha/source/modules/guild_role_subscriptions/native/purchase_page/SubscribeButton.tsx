@@ -1,23 +1,23 @@
-// Module ID: 19186
-// Function ID: 19187
+// Module ID: 19264
+// Function ID: 19265
 // Name: SubscribeButton
-// Dependencies: [5, 32, 19, 17, 5219, 5241, 1071, 5173, 21, 17535, 504, 10221, 5846, 5754, 1114, 6770, 2177, 1189, 19180, 5755, 19187, 2127, 19176, 6869, 5860, 11216, 2]
+// Dependencies: [5, 32, 19, 17, 5231, 5253, 1071, 5185, 21, 17653, 504, 10239, 5855, 5763, 1114, 6780, 2177, 1189, 19258, 5764, 19265, 2127, 19254, 6879, 5869, 11237, 2]
 // Exports: default
 
-// Module 19186 (SubscribeButton)
+// Module 19264 (SubscribeButton)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1114 */;
 import asyncRequire from "asyncRequire" /* 2127 */;
-import ChannelConstants from "ChannelConstants" /* 5173 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5754 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
-import Text_Text from "Text/Text" /* 5846 */;
+import ChannelConstants from "ChannelConstants" /* 5185 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5763 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
+import Text_Text from "Text/Text" /* 5855 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
-import GuildRoleSubscriptionsStore from "GuildRoleSubscriptionsStore" /* 5241 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5231 */;
+import GuildRoleSubscriptionsStore from "GuildRoleSubscriptionsStore" /* 5253 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -37,13 +37,13 @@ function SwitchTiersButton(activeSubscription) {
   activeSubscription = activeSubscription.activeSubscription;
   const activeListingId = activeSubscription.activeListingId;
   const changeToListingId = activeSubscription.changeToListingId;
-  let obj = changeToListingId(17535);
+  let obj = changeToListingId(17653);
   const first = _slicedToArray(obj.useName(activeListingId), 1)[0];
   const obj3 = { children: items };
   const obj2 = activeListingId(2177)(activeSubscription.currentPeriodEnd);
   const obj4 = { variant: "body-xs/normal", color: "text-muted", children: intl.format(activeSubscription(1114).t.lA7ztO, obj5) };
   const formatResult = obj2.format("MMMM Do");
-  const Text = activeSubscription(5846).Text;
+  const Text = activeSubscription(5855).Text;
   intl = activeSubscription(1114).intl;
   obj5 = { activeListingName: first, billingEndDate: formatResult, emphasisHook };
   items = [closure_12(Text, obj4), closure_12(activeSubscription(1189).Spacer, { size: 16 }), ];
@@ -53,11 +53,11 @@ function SwitchTiersButton(activeSubscription) {
       const openLazy = ActionSheetActionCreatorsDefault.openLazy;
       ActionSheetActionCreatorsDefault;
       const obj = { activeSubscription, activeListingId, changeToListingId };
-      const tmp2 = asyncRequire(19187, dependencyMap.paths);
+      const tmp2 = asyncRequire(19265, dependencyMap.paths);
       openLazy(tmp2, "ChangeSubscriptionCard:" + changeToListingId, obj);
     }
   };
-  const ArrowButton = activeSubscription(19180).ArrowButton;
+  const ArrowButton = activeSubscription(19258).ArrowButton;
   intl2 = activeSubscription(1114).intl;
   items[2] = closure_12(ArrowButton, obj6);
   return closure_13(View, obj3);

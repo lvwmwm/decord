@@ -1,21 +1,21 @@
-// Module ID: 20672
-// Function ID: 20673
+// Module ID: 20718
+// Function ID: 20719
 // Name: NotificationReactivationActionSheet
-// Dependencies: [19, 13574, 1071, 21, 5315, 575, 1259, 13575, 5755, 10898, 6042, 20673, 1114, 6177, 5860, 2]
+// Dependencies: [19, 13597, 1071, 21, 5327, 575, 1259, 13598, 5764, 10916, 6051, 20719, 1114, 6187, 5869, 2]
 // Exports: default
 
-// Module 20672 (NotificationReactivationActionSheet)
+// Module 20718 (NotificationReactivationActionSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
-import FastImageDefault from "FastImage" /* 6042 */;
-import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13574 */;
-import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13575 */;
-import AssetRegistryDefault from "AssetRegistry" /* 20673 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
+import FastImageDefault from "FastImage" /* 6051 */;
+import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13597 */;
+import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13598 */;
+import AssetRegistryDefault from "AssetRegistry" /* 20719 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5315 */;
+import createStyles from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -59,19 +59,19 @@ export default function NotificationReactivationActionSheet(location) {
     obj3.hideActionSheet();
   }, items1);
   let obj = { illustration: closure_6(tmp4, obj2), title: intl.string(_location(1114).t.a4bgO0), description: intl2.string(_location(1114).t["rW5gw/"]), actions: closure_7(ButtonGroup, obj3) };
-  const PromoSheet = _location(10898).PromoSheet;
+  const PromoSheet = _location(10916).PromoSheet;
   obj2 = { style: tmp.image, source: AssetRegistryDefault, resizeMode: "contain", accessible: false, importantForAccessibility: "no-hide-descendants" };
   tmp4 = FastImageDefault;
   intl = _location(1114).intl;
   intl2 = _location(1114).intl;
   obj3 = { style: tmp.buttons, children: items2 };
-  ButtonGroup = _location(6177).ButtonGroup;
+  ButtonGroup = _location(6187).ButtonGroup;
   const obj4 = { text: intl3.string(_location(1114).t.a4bgO0), onPress: callback };
-  const Button = _location(5860).Button;
+  const Button = _location(5869).Button;
   intl3 = _location(1114).intl;
   items2 = [closure_6(Button, obj4), ];
   const obj5 = { text: intl4.string(_location(1114).t["/L3kom"]), onPress: callback1, variant: "secondary" };
-  const Button2 = _location(5860).Button;
+  const Button2 = _location(5869).Button;
   intl4 = _location(1114).intl;
   items2[1] = closure_6(Button2, obj5);
   return closure_6(PromoSheet, obj);

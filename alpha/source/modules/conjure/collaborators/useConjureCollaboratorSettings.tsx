@@ -1,22 +1,22 @@
-// Module ID: 19424
-// Function ID: 19425
+// Module ID: 19509
+// Function ID: 19510
 // Name: useConjureCollaboratorSettings
-// Dependencies: [32, 5, 19, 5222, 5495, 5496, 19318, 7899, 19313, 19323, 10939, 1114, 4454, 2]
+// Dependencies: [32, 5, 19, 5234, 5481, 5482, 19399, 7912, 19394, 19404, 10957, 1114, 4462, 2]
 // Exports: default
 
-// Module 19424 (useConjureCollaboratorSettings)
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5496 */;
+// Module 19509 (useConjureCollaboratorSettings)
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5482 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import GuildRoleStore from "GuildRoleStore" /* 5222 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5495 */;
+import GuildRoleStore from "GuildRoleStore" /* 5234 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5481 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, c1, c5, closure_3, closure_5, closure_6, closure_7, importDefault, map;
 
-const f120093 = (id) => id.id;
+const f120527 = (id) => id.id;
 function existingRoleIds(arr, arr2) {
   if (0 === arr2.length) {
     return arr;
@@ -24,7 +24,7 @@ function existingRoleIds(arr, arr2) {
     const _Set = Set;
     const self = this;
     const self2 = this;
-    new Set(arr2.map(f120093));
+    new Set(arr2.map(f120527));
     let found = arr.filter((item) => set.has(item));
     if (found.length === arr.length) {
       found = arr;
@@ -197,7 +197,7 @@ export default function useConjureCollaboratorSettings(arg0, guildId) {
       const _Set = Set;
       const self = this;
       const self2 = this;
-      set = new Set(arr2.map(f120093));
+      set = new Set(arr2.map(f120527));
       let found = arr.filter((item) => set.has(item));
       if (found.length === selectedRoleIds.length) {
         found = arr;

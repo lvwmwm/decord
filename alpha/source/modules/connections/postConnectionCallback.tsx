@@ -1,10 +1,10 @@
-// Module ID: 7693
-// Function ID: 7694
+// Module ID: 7703
+// Function ID: 7704
 // Name: postConnectionCallback
 // Dependencies: [1071, 1288, 2]
 // Exports: postConnectionCallback
 
-// Module 7693 (postConnectionCallback)
+// Module 7703 (postConnectionCallback)
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -14,18 +14,22 @@ let c3;
 ({ Endpoints: c2, FRIEND_SYNC_PLATFORM_TYPES: c3 } = Constants);
 const result = size.fileFinishedImporting("modules/connections/postConnectionCallback.tsx");
 
-export function postConnectionCallback(provider, arg1) {
+export function postConnectionCallback(provider, friend_sync) {
   let obj;
-  let obj3;
+  let tmpResult;
   let flag = arg2;
   if (arg2 === undefined) {
     flag = false;
   }
   const HTTP = HTTPUtils.HTTP;
-  const request = { url: React2.CONNECTIONS_CALLBACK(provider), body: obj, oldFormErrors: true, rejectWithError: obj3.rejectWithMigratedError() };
+  const request = { url: React2.CONNECTIONS_CALLBACK(provider), body: obj, oldFormErrors: true, rejectWithError: tmpResult.rejectWithMigratedError() };
   const post = HTTP.post;
-  obj = { insecure: flag, friend_sync: set.has(provider) };
-  const merged = Object.assign(arg1);
-  obj3 = HTTPUtils;
+  obj = { insecure: flag, friend_sync };
+  const merged = Object.assign(friend_sync);
+  friend_sync = friend_sync.friend_sync;
+  if (friend_sync == null) {
+    friend_sync = set.has(provider);
+  }
+  tmpResult = HTTPUtils;
   return post(request);
 }

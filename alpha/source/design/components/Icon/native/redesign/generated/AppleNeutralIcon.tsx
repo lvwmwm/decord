@@ -1,14 +1,14 @@
-// Module ID: 8169
-// Function ID: 8170
+// Module ID: 8184
+// Function ID: 8185
 // Name: AppleNeutralIcon
-// Dependencies: [19, 21, 575, 6041, 8170, 2]
+// Dependencies: [19, 21, 575, 6050, 8185, 2]
 // Exports: AppleNeutralIcon
 
-// Module 8169 (AppleNeutralIcon)
+// Module 8184 (AppleNeutralIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6041 */;
-import AssetRegistry from "AssetRegistry" /* 8170 */;
+import BaseIconImage2 from "BaseIconImage" /* 6050 */;
+import AssetRegistry from "AssetRegistry" /* 8185 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

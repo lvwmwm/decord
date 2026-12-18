@@ -1,8 +1,8 @@
-// Module ID: 6273
-// Function ID: 6274
+// Module ID: 6283
+// Function ID: 6284
 // Dependencies: [2]
 
-// Module 6273
+// Module 6283
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/card-disco.png.js");

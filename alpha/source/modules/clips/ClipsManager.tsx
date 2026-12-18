@@ -1,32 +1,32 @@
-// Module ID: 21224
-// Function ID: 21225
+// Module ID: 21270
+// Function ID: 21271
 // Name: clips/ClipsManager
-// Dependencies: [32, 5, 5541, 1234, 502, 5167, 2139, 5521, 5903, 1391, 2146, 6659, 1071, 5904, 5526, 21225, 7705, 15693, 5547, 5908, 1259, 5143, 572, 21226, 21227, 21228, 15692, 2]
+// Dependencies: [32, 5, 5546, 1234, 502, 5179, 2139, 5523, 5912, 1391, 2146, 6669, 1071, 5913, 5531, 21271, 7715, 15814, 5552, 5917, 1259, 5155, 572, 21272, 21273, 21274, 15813, 2]
 
-// Module 21224 (clips/ClipsManager)
+// Module 21270 (clips/ClipsManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import UserSettings from "UserSettings" /* 5143 */;
-import Constants2 from "Constants" /* 5526 */;
-import SystemAnalyticsStore from "SystemAnalyticsStore" /* 5541 */;
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5547 */;
-import Constants3 from "Constants" /* 5904 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5908 */;
-import ClipsExperiment from "ClipsExperiment" /* 15693 */;
-import AutoclipsExperimentDefault from "AutoclipsExperiment" /* 21226 */;
+import UserSettings from "UserSettings" /* 5155 */;
+import Constants2 from "Constants" /* 5531 */;
+import SystemAnalyticsStore from "SystemAnalyticsStore" /* 5546 */;
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5552 */;
+import Constants3 from "Constants" /* 5913 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5917 */;
+import ClipsExperiment from "ClipsExperiment" /* 15814 */;
+import AutoclipsExperimentDefault from "AutoclipsExperiment" /* 21272 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
 import MediaEngineStore from "MediaEngineStore" /* 2139 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5521 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5903 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5523 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5912 */;
 import UserStore from "UserStore" /* 1391 */;
 import ClipsStore from "ClipsStore" /* 2146 */;
-import ClipsConstants from "ClipsConstants" /* 6659 */;
+import ClipsConstants from "ClipsConstants" /* 6669 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7705 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7715 */;
 import size from "module_2" /* 2 */;
 
 const StreamKeyUtilsAll = StreamKeyUtils;
@@ -40,8 +40,8 @@ let closure_19;
 let closure_20;
 let closure_21;
 let tmp;
-const isClipsEnabled = tmp(15692);
-const isVoiceRecordingAllowedForUser = tmp(21228);
+const isClipsEnabled = tmp(15813);
+const isVoiceRecordingAllowedForUser = tmp(21274);
 function getCodecSurvey() {
   return obj(...arguments);
 }
@@ -521,7 +521,7 @@ class ClipsManager extends AutomaticLifecycleManager {
           let tmp7 = tmp6 && classification === tmp.MEETS_AUTO_ENABLE;
           let allowDefaultOn = null;
           if (true === nsfwAllowed) {
-            const tmp2Result = tmp2(21227);
+            const tmp2Result = tmp2(21273);
             allowDefaultOn = tmp2Result.getConfig({ location: "getClipsDefaultSettingsDecision" }).allowDefaultOn;
           }
           const obj2 = { clipsEnabled: tmp7, enableAutoclipping: tmp7, allowVoiceRecording: true === allowDefaultOn, nsfwAllowed, geoAllowed: allowDefaultOn };

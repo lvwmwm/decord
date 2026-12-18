@@ -1,26 +1,26 @@
-// Module ID: 13585
-// Function ID: 13586
+// Module ID: 13608
+// Function ID: 13609
 // Name: ChatInputContextBar
-// Dependencies: [19, 17, 5316, 8362, 1391, 1071, 21, 1189, 5315, 575, 5837, 5846, 1114, 6951, 7406, 504, 5376, 6632, 9460, 8558, 13586, 5481, 1661, 5872, 1714, 12241, 1259, 12240, 1100, 6631, 13587, 8387, 10132, 10134, 2]
+// Dependencies: [19, 17, 5328, 8377, 1391, 1071, 21, 1189, 5327, 575, 5846, 5855, 1114, 6961, 7416, 504, 5361, 6642, 9476, 8573, 13609, 5466, 1661, 5881, 1714, 12271, 1259, 12270, 1100, 6641, 13610, 8402, 10150, 10152, 2]
 
-// Module 13585 (ChatInputContextBar)
+// Module 13608 (ChatInputContextBar)
 import nativeDefault from "native" /* 575 */;
 import intl9 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
-import useToken from "useToken" /* 5837 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import Pressables from "Pressables" /* 6951 */;
-import DraftStore2 from "DraftStore" /* 8362 */;
-import DraftActionCreatorsDefault from "DraftActionCreators" /* 8387 */;
-import ScheduledMessagesUtils from "ScheduledMessagesUtils" /* 10132 */;
-import ScheduledMessageTypes from "ScheduledMessageTypes" /* 10134 */;
+import useToken from "useToken" /* 5846 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import Pressables from "Pressables" /* 6961 */;
+import DraftStore2 from "DraftStore" /* 8377 */;
+import DraftActionCreatorsDefault from "DraftActionCreators" /* 8402 */;
+import ScheduledMessagesUtils from "ScheduledMessagesUtils" /* 10150 */;
+import ScheduledMessageTypes from "ScheduledMessageTypes" /* 10152 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5316 */;
+import AccessibilityStore from "AccessibilityStore" /* 5328 */;
 import UserStore from "UserStore" /* 1391 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size_mod from "module_2" /* 2 */;
 
 const DraftStore = DraftStore2;
@@ -34,7 +34,7 @@ let hasOwnProperty;
 let map1;
 let tmp4;
 let unpackModuleId;
-const AssetRegistryDefault = tmp4(7406);
+const AssetRegistryDefault = tmp4(7416);
 function ChatInputReplyBarNoAuthor(onCancelReplying) {
   let Icon;
   let PressableOpacity;
@@ -376,8 +376,8 @@ function ContextBarItem(arg0) {
   dependencyMap = undefined;
   ({ children, ref } = arg0);
   let tmp = dependencyMap;
-  obj = sharedValue(5481);
-  backgroundColor = closure_16(obj.useGradientValue(sharedValue(5481).GradientPercentage.END)).contextBar.backgroundColor;
+  obj = sharedValue(5466);
+  backgroundColor = closure_16(obj.useGradientValue(sharedValue(5466).GradientPercentage.END)).contextBar.backgroundColor;
   let tmp2 = closure_17();
   const obj2 = sharedValue(1661);
   sharedValue = obj2.useSharedValue(0);

@@ -1,13 +1,13 @@
-// Module ID: 7760
-// Function ID: 7761
+// Module ID: 7770
+// Function ID: 7771
 // Name: AuthorizedAppsActionCreators
-// Dependencies: [5, 7694, 1071, 5162, 572, 1288, 2]
+// Dependencies: [5, 7704, 1071, 5174, 572, 1288, 2]
 
-// Module 7760 (AuthorizedAppsActionCreators)
+// Module 7770 (AuthorizedAppsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import Timers from "Timers" /* 5162 */;
-import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 7694 */;
+import Timers from "Timers" /* 5174 */;
+import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 7704 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -146,10 +146,10 @@ obj = {
 };
 const batchInvocationManager = new Timers.BatchInvocationManager(fetchAuthorizedApps, obj);
 let obj2 = {
-  fetch(items) {
+  fetch(arg0) {
     if (AuthorizedAppsStore.getFetchState() !== FetchState.FETCHING) {
-      if (null != items) {
-        const queueResult = batchInvocationManager.queue(items);
+      if (null != arg0) {
+        const queueResult = batchInvocationManager.queue(arg0);
         queueResult.catch((error) => {
           if (!(error instanceof require("Timers").BatchInvocationManagerResetError)) {
             throw error;

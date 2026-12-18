@@ -1,18 +1,18 @@
-// Module ID: 12695
-// Function ID: 12696
+// Module ID: 12725
+// Function ID: 12726
 // Name: ForumPostPlaceholder
-// Dependencies: [32, 19, 5316, 21, 5315, 575, 504, 1661, 5872, 6944, 2]
+// Dependencies: [32, 19, 5328, 21, 5327, 575, 504, 1661, 5881, 6954, 2]
 
-// Module 12695 (ForumPostPlaceholder)
+// Module 12725 (ForumPostPlaceholder)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1661 from "module_1661" /* 1661 */;
-import timing_timing from "timing/timing" /* 5872 */;
+import timing_timing from "timing/timing" /* 5881 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5316 */;
-import createStyles from "createStyles" /* 5315 */;
+import AccessibilityStore from "AccessibilityStore" /* 5328 */;
+import createStyles from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 const _modDef1661 = _mod1661;

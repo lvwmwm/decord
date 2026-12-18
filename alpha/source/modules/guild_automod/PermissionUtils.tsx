@@ -1,13 +1,13 @@
-// Module ID: 19598
-// Function ID: 19599
+// Module ID: 19683
+// Function ID: 19684
 // Name: guild_automod/PermissionUtils
-// Dependencies: [5179, 5247, 12757, 1071, 504, 2]
+// Dependencies: [5191, 5259, 12787, 1071, 504, 2]
 // Exports: canCurrentUserManageAutomod, canCurrentUserManageMessageFilters, hasMentionRaidLimitAccess, useCanCurrentUserManageAutomod, useHasMentionRaidLimitAccess, useIsUndeletableMentionSpamRule, useIsUserProfileRuleEnabled
 
-// Module 19598 (guild_automod/PermissionUtils)
-import Constants2 from "Constants" /* 12757 */;
-import GuildStore from "GuildStore" /* 5179 */;
-import PermissionStore from "PermissionStore" /* 5247 */;
+// Module 19683 (guild_automod/PermissionUtils)
+import Constants2 from "Constants" /* 12787 */;
+import GuildStore from "GuildStore" /* 5191 */;
+import PermissionStore from "PermissionStore" /* 5259 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

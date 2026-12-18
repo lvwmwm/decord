@@ -1,23 +1,23 @@
-// Module ID: 15875
-// Function ID: 15876
+// Module ID: 15999
+// Function ID: 16000
 // Name: PrivateChannelRecipientsInviteStore
-// Dependencies: [5744, 8723, 5170, 5167, 5997, 6252, 5228, 5179, 5257, 1391, 1071, 2161, 5370, 9122, 504, 572, 2]
+// Dependencies: [5753, 8738, 5182, 5179, 6006, 6262, 5240, 5191, 5269, 1391, 1071, 2161, 5527, 9138, 504, 572, 2]
 
-// Module 15875 (PrivateChannelRecipientsInviteStore)
+// Module 15999 (PrivateChannelRecipientsInviteStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import StringUtils from "StringUtils" /* 2161 */;
-import ChannelRecord from "ChannelRecord" /* 5170 */;
-import UserUtilsDefault from "UserUtils" /* 5370 */;
-import UserSearchManagerDefault from "UserSearchManager" /* 9122 */;
-import ExperimentStore from "ExperimentStore" /* 5744 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8723 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import ConsentStore from "ConsentStore" /* 5997 */;
-import FrecencyStore from "FrecencyStore" /* 6252 */;
-import GuildMemberStore from "GuildMemberStore" /* 5228 */;
-import GuildStore from "GuildStore" /* 5179 */;
-import RelationshipStore from "RelationshipStore" /* 5257 */;
+import ChannelRecord from "ChannelRecord" /* 5182 */;
+import UserUtilsDefault from "UserUtils" /* 5527 */;
+import UserSearchManagerDefault from "UserSearchManager" /* 9138 */;
+import ExperimentStore from "ExperimentStore" /* 5753 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8738 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import ConsentStore from "ConsentStore" /* 6006 */;
+import FrecencyStore from "FrecencyStore" /* 6262 */;
+import GuildMemberStore from "GuildMemberStore" /* 5240 */;
+import GuildStore from "GuildStore" /* 5191 */;
+import RelationshipStore from "RelationshipStore" /* 5269 */;
 import UserStore from "UserStore" /* 1391 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

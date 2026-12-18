@@ -1,17 +1,17 @@
-// Module ID: 20030
-// Function ID: 20031
+// Module ID: 20115
+// Function ID: 20116
 // Name: ContextMenuCommandNavigator
-// Dependencies: [19, 21, 10783, 5315, 575, 9848, 7454, 12140, 9178, 1114, 20031, 20033, 2]
+// Dependencies: [19, 21, 10801, 5327, 575, 9864, 7464, 12170, 9194, 1114, 20116, 20118, 2]
 // Exports: default
 
-// Module 20030 (ContextMenuCommandNavigator)
+// Module 20115 (ContextMenuCommandNavigator)
 import nativeDefault from "native" /* 575 */;
-import HeaderShared from "HeaderShared" /* 9178 */;
-import AppFrameContainerDefault from "AppFrameContainer" /* 12140 */;
+import HeaderShared from "HeaderShared" /* 9194 */;
+import AppFrameContainerDefault from "AppFrameContainer" /* 12170 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import NativeStackView from "NativeStackView" /* 10783 */;
-import createStyles from "createStyles" /* 5315 */;
+import NativeStackView from "NativeStackView" /* 10801 */;
+import createStyles from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,19 +1,19 @@
-// Module ID: 14847
-// Function ID: 14848
+// Module ID: 14878
+// Function ID: 14879
 // Name: useConjureAppChannelSoundButton
-// Dependencies: [19, 5506, 5507, 7822, 5508, 14848, 504, 14849, 13135, 6911, 1114, 4454, 6037, 10002, 2]
+// Dependencies: [19, 5508, 5509, 7832, 5510, 14879, 504, 14880, 13165, 6921, 1114, 4462, 6046, 10018, 2]
 // Exports: default
 
-// Module 14847 (useConjureAppChannelSoundButton)
+// Module 14878 (useConjureAppChannelSoundButton)
 import intl2 from "intl" /* 1114 */;
-import _modDef4454 from "module_4454" /* 4454 */;
-import FramesConstants from "FramesConstants" /* 5507 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5508 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6037 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 10002 */;
-import VoiceXIcon from "VoiceXIcon" /* 13135 */;
+import _modDef4462 from "module_4462" /* 4462 */;
+import FramesConstants from "FramesConstants" /* 5509 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5510 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6046 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 10018 */;
+import VoiceXIcon from "VoiceXIcon" /* 13165 */;
 import react from "react" /* 19 */;
-import FramesStore from "FramesStore" /* 5506 */;
+import FramesStore from "FramesStore" /* 5508 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -75,7 +75,7 @@ export default function useConjureAppChannelSoundButton(application_id, arg1) {
           onPress() {
                   let intl;
                   if (stateFromStores) {
-                    const obj = { text: intl.string(_modDef4454.W8Q9fy), icon: VoiceXIcon.VoiceXIcon };
+                    const obj = { text: intl.string(_modDef4462.W8Q9fy), icon: VoiceXIcon.VoiceXIcon };
                     const open = ToastActionCreatorsDefault.open;
                     ToastActionCreatorsDefault;
                     intl = intl2.intl;

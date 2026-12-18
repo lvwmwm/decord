@@ -1,16 +1,16 @@
-// Module ID: 19488
-// Function ID: 19489
+// Module ID: 19573
+// Function ID: 19574
 // Name: ConjureLiveBehindTip
-// Dependencies: [19, 21, 19376, 19484, 10229, 1114, 4454, 19474, 2]
+// Dependencies: [19, 21, 19457, 19569, 10247, 1114, 4462, 19559, 2]
 
-// Module 19488 (ConjureLiveBehindTip)
+// Module 19573 (ConjureLiveBehindTip)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
-import _modDef4454 from "module_4454" /* 4454 */;
-import UploadIcon from "UploadIcon" /* 10229 */;
-import useConjureStartPublishDefault from "useConjureStartPublish" /* 19376 */;
-import conjureLiveBehindTip from "conjureLiveBehindTip" /* 19474 */;
-import ConjureTipHintDefault from "ConjureTipHint" /* 19484 */;
+import _modDef4462 from "module_4462" /* 4462 */;
+import UploadIcon from "UploadIcon" /* 10247 */;
+import useConjureStartPublishDefault from "useConjureStartPublish" /* 19457 */;
+import conjureLiveBehindTip from "conjureLiveBehindTip" /* 19559 */;
+import ConjureTipHintDefault from "ConjureTipHint" /* 19569 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -27,7 +27,7 @@ function LiveBehindHint(arg0) {
       return closure_0("outdated_notice");
     }
   };
-  return <tmp icon={UploadIcon.UploadIcon} onDismiss={onDismiss}>{intl.format(_modDef4454.fWfeZ8, obj2)}</tmp>;
+  return <tmp icon={UploadIcon.UploadIcon} onDismiss={onDismiss}>{intl.format(_modDef4462.fWfeZ8, obj2)}</tmp>;
 }
 const jsx = Fragment.jsx;
 const obj = {

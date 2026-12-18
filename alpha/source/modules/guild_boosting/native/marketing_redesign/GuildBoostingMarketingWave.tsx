@@ -1,14 +1,14 @@
-// Module ID: 15363
-// Function ID: 15364
+// Module ID: 15392
+// Function ID: 15393
 // Name: GuildBoostingMarketingWave
-// Dependencies: [19, 21, 5837, 575, 8189, 2]
+// Dependencies: [19, 21, 5846, 575, 8204, 2]
 // Exports: default
 
-// Module 15363 (GuildBoostingMarketingWave)
+// Module 15392 (GuildBoostingMarketingWave)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5837 */;
-import inlineStyles from "inlineStyles" /* 8189 */;
+import useToken from "useToken" /* 5846 */;
+import inlineStyles from "inlineStyles" /* 8204 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

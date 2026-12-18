@@ -1,19 +1,19 @@
-// Module ID: 8579
-// Function ID: 8580
+// Module ID: 8594
+// Function ID: 8595
 // Name: useIsCallActive
-// Dependencies: [8115, 5505, 5519, 504, 2]
+// Dependencies: [8130, 5507, 5521, 504, 2]
 // Exports: checkIsCallActive, default, useIsCallActiveNullable
 
-// Module 8579 (useIsCallActive)
-import CallConstants from "CallConstants" /* 5519 */;
-import CallStore from "CallStore" /* 8115 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5505 */;
+// Module 8594 (useIsCallActive)
+import CallConstants from "CallConstants" /* 5521 */;
+import CallStore from "CallStore" /* 8130 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5507 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, dependencyMap;
 
-const f96467 = (type) => type.type === constants.USER && !type.ringing;
+const f96670 = (type) => type.type === constants.USER && !type.ringing;
 const ParticipantTypes = CallConstants.ParticipantTypes;
 const result = size.fileFinishedImporting("modules/calls/mobile/useIsCallActive.tsx");
 
@@ -30,7 +30,7 @@ export default function useIsCallActive(arg0, arg1) {
     const tmp = closure_0;
     if (isCallActiveResult) {
       const participants = ChannelRTCStore.getParticipants(tmp);
-      isCallActiveResult = participants.some(f96467);
+      isCallActiveResult = participants.some(f96670);
     }
     return isCallActiveResult;
   }, items1);
@@ -39,7 +39,7 @@ export function checkIsCallActive(channelId, id) {
   let isCallActiveResult = CallStore.isCallActive(channelId, id);
   if (isCallActiveResult) {
     const participants = ChannelRTCStore.getParticipants(channelId);
-    isCallActiveResult = participants.some(f96467);
+    isCallActiveResult = participants.some(f96670);
   }
   return isCallActiveResult;
 }
@@ -57,7 +57,7 @@ export function useIsCallActiveNullable(id, arg1) {
       let isCallActiveResult = CallStore.isCallActive(tmp, closure_1);
       if (isCallActiveResult) {
         const participants = ChannelRTCStore.getParticipants(tmp);
-        isCallActiveResult = participants.some(f96467);
+        isCallActiveResult = participants.some(f96670);
       }
       tmp2 = isCallActiveResult;
     }

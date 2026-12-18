@@ -1,11 +1,11 @@
-// Module ID: 16009
-// Function ID: 16010
+// Module ID: 16133
+// Function ID: 16134
 // Name: BadgeDirectoryNuxGraphicUtils
-// Dependencies: [32, 8877, 2]
+// Dependencies: [32, 8892, 2]
 // Exports: getBadgeDirectoryNuxGraphicIconUrls, getBadgeDirectoryNuxGraphicLayout
 
-// Module 16009 (BadgeDirectoryNuxGraphicUtils)
-import BadgeId from "BadgeId" /* 8877 */;
+// Module 16133 (BadgeDirectoryNuxGraphicUtils)
+import BadgeId from "BadgeId" /* 8892 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

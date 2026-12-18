@@ -1,13 +1,13 @@
-// Module ID: 13229
-// Function ID: 13230
+// Module ID: 13259
+// Function ID: 13260
 // Name: useDeveloperActivityShelfItems
-// Dependencies: [19, 5512, 2152, 504, 2]
+// Dependencies: [19, 5514, 2152, 504, 2]
 // Exports: useDeveloperActivityShelfItems
 
-// Module 13229 (useDeveloperActivityShelfItems)
+// Module 13259 (useDeveloperActivityShelfItems)
 import Constants from "Constants" /* 2152 */;
 import react from "react" /* 19 */;
-import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5512 */;
+import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5514 */;
 import size from "module_2" /* 2 */;
 
 let closure_4 = Constants.DEFAULT_EMBEDDED_ACTIVITY_CONFIG;

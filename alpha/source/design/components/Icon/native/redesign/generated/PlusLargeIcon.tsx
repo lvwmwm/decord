@@ -1,14 +1,14 @@
-// Module ID: 10163
-// Function ID: 10164
+// Module ID: 10181
+// Function ID: 10182
 // Name: PlusLargeIcon
-// Dependencies: [19, 21, 575, 6041, 10164, 2]
+// Dependencies: [19, 21, 575, 6050, 10182, 2]
 // Exports: PlusLargeIcon
 
-// Module 10163 (PlusLargeIcon)
+// Module 10181 (PlusLargeIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6041 */;
-import AssetRegistry from "AssetRegistry" /* 10164 */;
+import BaseIconImage2 from "BaseIconImage" /* 6050 */;
+import AssetRegistry from "AssetRegistry" /* 10182 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

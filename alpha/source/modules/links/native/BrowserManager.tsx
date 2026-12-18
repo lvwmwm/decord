@@ -1,15 +1,15 @@
-// Module ID: 6066
-// Function ID: 6067
+// Module ID: 6075
+// Function ID: 6076
 // Name: BrowserManager
-// Dependencies: [5, 17, 1382, 6067, 6068, 560, 1091, 6034, 1258, 2]
+// Dependencies: [5, 17, 1382, 6076, 6077, 560, 1091, 6043, 1258, 2]
 // Exports: browserManagerClearWebsiteData, browserManagerCloseBrowser, browserManagerOpenUrl, browserManagerSelectBrowser, getBrowserManagerSelectedBrowser, getIsInAppBrowserOpen, openPlayStoreInlineInstall, subscribeToIsInAppBrowserOpen, useBrowserManagerSelectedBrowser, useBrowserManagerSupportsInAppBrowser, useIsInAppBrowserOpen
 
-// Module 6066 (BrowserManager)
+// Module 6075 (BrowserManager)
 import react_native from "react-native" /* 17 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import LinkingDefault from "Linking" /* 6034 */;
-import react_native2 from "react-native" /* 6067 */;
-import react_nativeDefault2 from "react-native" /* 6068 */;
+import LinkingDefault from "Linking" /* 6043 */;
+import react_native2 from "react-native" /* 6076 */;
+import react_nativeDefault2 from "react-native" /* 6077 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import module_560 from "module_560" /* 560 */;
@@ -116,10 +116,10 @@ export function subscribeToIsInAppBrowserOpen(arg0) {
     }
   });
 }
-export function browserManagerOpenUrl(tryHandleUniversalLink, EXTERNAL) {
+export function browserManagerOpenUrl(tryHandleUniversalLink, IN_APP) {
   let nextPromise;
-  let selectedBrowser = EXTERNAL;
-  if (EXTERNAL === undefined) {
+  let selectedBrowser = IN_APP;
+  if (IN_APP === undefined) {
     selectedBrowser = state.getState().selectedBrowser;
   }
   let tmp2 = require;

@@ -1,11 +1,11 @@
-// Module ID: 19517
-// Function ID: 19518
+// Module ID: 19602
+// Function ID: 19603
 // Name: conjureSecretsRequests
-// Dependencies: [5, 15327, 2]
+// Dependencies: [5, 15356, 2]
 // Exports: submitProjectSecrets
 
-// Module 19517 (conjureSecretsRequests)
-import conjureWorkerFetch from "conjureWorkerFetch" /* 15327 */;
+// Module 19602 (conjureSecretsRequests)
+import conjureWorkerFetch from "conjureWorkerFetch" /* 15356 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

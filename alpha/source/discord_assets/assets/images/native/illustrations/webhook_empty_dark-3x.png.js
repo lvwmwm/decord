@@ -1,8 +1,8 @@
-// Module ID: 20007
-// Function ID: 20008
+// Module ID: 20092
+// Function ID: 20093
 // Dependencies: [2]
 
-// Module 20007
+// Module 20092
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/illustrations/webhook_empty_dark-3x.png.js");

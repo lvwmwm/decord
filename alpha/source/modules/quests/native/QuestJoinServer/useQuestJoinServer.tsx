@@ -1,10 +1,10 @@
-// Module ID: 17400
-// Function ID: 17401
+// Module ID: 17518
+// Function ID: 17519
 // Name: useQuestJoinServer
-// Dependencies: [5, 32, 19, 9827, 2]
+// Dependencies: [5, 32, 19, 9843, 2]
 // Exports: useQuestJoinServer
 
-// Module 17400 (useQuestJoinServer)
+// Module 17518 (useQuestJoinServer)
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

@@ -1,12 +1,12 @@
-// Module ID: 15158
-// Function ID: 15159
+// Module ID: 15189
+// Function ID: 15190
 // Name: useSortable
-// Dependencies: [19, 15159, 1661, 5857, 1114, 2267, 2]
+// Dependencies: [19, 15190, 1661, 5866, 1114, 2275, 2]
 // Exports: useSortable
 
-// Module 15158 (useSortable)
+// Module 15189 (useSortable)
 import intl4 from "intl" /* 1114 */;
-import _modDef2267 from "module_2267" /* 2267 */;
+import _modDef2275 from "module_2275" /* 2275 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -336,7 +336,7 @@ export function useSortable(id, accessibilityLabel) {
       const tmp2 = dragDisabled;
       if (!tmp2) {
         obj = {
-          accessibilityHint: intl.string(_modDef2267.IdLbJn),
+          accessibilityHint: intl.string(_modDef2275.IdLbJn),
           accessibilityActions: items,
           onAccessibilityAction(nativeEvent) {
                 const actionName = nativeEvent.nativeEvent.actionName;
@@ -348,16 +348,16 @@ export function useSortable(id, accessibilityLabel) {
               }
         };
         intl = intl4.intl;
-        const obj2 = { name: "move-up", label: intl2.string(_modDef2267.mRmvIb) };
+        const obj2 = { name: "move-up", label: intl2.string(_modDef2275.mRmvIb) };
         intl2 = intl4.intl;
         items = [obj2, ];
-        const obj3 = { name: "move-down", label: intl3.string(_modDef2267.xjVHBb) };
+        const obj3 = { name: "move-down", label: intl3.string(_modDef2275.xjVHBb) };
         intl3 = intl4.intl;
         items[1] = obj3;
       }
       return obj;
     }
-    obj = { accessibilityHint: "displayName", accessibilityActions: "unicodeVersion", onAccessibilityAction: "name" };
+    obj = { accessibilityHint: "t", accessibilityActions: "clearTimeout", onAccessibilityAction: "mode" };
   }, items11);
   const accessibilityHint = memo1.accessibilityHint;
   const accessibilityActions = memo1.accessibilityActions;

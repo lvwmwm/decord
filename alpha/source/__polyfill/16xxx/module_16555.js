@@ -1,0 +1,13 @@
+// Module ID: 16555
+// Function ID: 16556
+// Dependencies: []
+
+// Module 16555
+
+export default (arg0) => {
+  try {
+    return String(arg0);
+  } catch (err) {
+    return "Object";
+  }
+};

@@ -1,18 +1,18 @@
-// Module ID: 12004
-// Function ID: 12005
+// Module ID: 12034
+// Function ID: 12035
 // Name: useSocialLayerStorefrontEmbedData
-// Dependencies: [32, 5, 19, 6714, 7838, 12005, 5948, 5968, 12007, 12008, 504, 1258, 558, 7753, 12009, 12006, 2]
+// Dependencies: [32, 5, 19, 6724, 7848, 12035, 5957, 5977, 12037, 12038, 504, 1258, 558, 7763, 12039, 12036, 2]
 // Exports: collectSocialLayerStorefrontEmbedLinks, shouldRefreshSocialLayerStorefrontEmbed, useSocialLayerStorefrontEmbedData
 
-// Module 12004 (useSocialLayerStorefrontEmbedData)
+// Module 12034 (useSocialLayerStorefrontEmbedData)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import CodedLink from "CodedLink" /* 5948 */;
+import CodedLink from "CodedLink" /* 5957 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import SKUStore from "SKUStore" /* 6714 */;
-import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7838 */;
-import SocialLayerStorefrontEmbedStore from "SocialLayerStorefrontEmbedStore" /* 12005 */;
+import SKUStore from "SKUStore" /* 6724 */;
+import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7848 */;
+import SocialLayerStorefrontEmbedStore from "SocialLayerStorefrontEmbedStore" /* 12035 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -255,11 +255,11 @@ export function useSocialLayerStorefrontEmbedData(stateFromStores) {
   const items7 = [tmp14];
   const tmp9Result = tmp9(tmp10[10]);
   const stateFromStoresArray = tmp9Result.useStateFromStoresArray(items6, () => {
-    const f132843 = (applicationId) => applicationId.applicationId;
+    const f133216 = (applicationId) => applicationId.applicationId;
     const mapped = closure_7.map((item) => stateFromStoresObject1.get(item));
     const found = mapped.filter(GlobalUtils.isNotNullish);
-    const items = [...new Set(found.map(f132843))];
-    new Set(found.map(f132843));
+    const items = [...new Set(found.map(f133216))];
+    new Set(found.map(f133216));
     return items;
   }, items7);
   const items8 = [stateFromStoresArray, stateFromStoresObject, stateFromStoresObject1];

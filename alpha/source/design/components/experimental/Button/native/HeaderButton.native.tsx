@@ -1,15 +1,15 @@
-// Module ID: 9260
-// Function ID: 9261
+// Module ID: 9276
+// Function ID: 9277
 // Name: Button/HeaderButton
-// Dependencies: [19, 21, 5865, 5846, 5315, 5861, 2]
+// Dependencies: [19, 21, 5874, 5855, 5327, 5870, 2]
 
-// Module 9260 (Button/HeaderButton)
+// Module 9276 (Button/HeaderButton)
 import Fragment from "Fragment" /* 21 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import BaseTextButton2 from "BaseTextButton" /* 5861 */;
-import ButtonConstants from "ButtonConstants" /* 5865 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import BaseTextButton2 from "BaseTextButton" /* 5870 */;
+import ButtonConstants from "ButtonConstants" /* 5874 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5315 */;
+import createStyles from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 class HeaderButton {

@@ -1,17 +1,17 @@
-// Module ID: 17339
-// Function ID: 17340
+// Module ID: 17457
+// Function ID: 17458
 // Name: OrbsArcadeClaimRewardButton
-// Dependencies: [5, 19, 17319, 21, 6037, 1114, 504, 17320, 17325, 17340, 5860, 2]
+// Dependencies: [5, 19, 17437, 21, 6046, 1114, 504, 17438, 17443, 17458, 5869, 2]
 // Exports: default
 
-// Module 17339 (OrbsArcadeClaimRewardButton)
+// Module 17457 (OrbsArcadeClaimRewardButton)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6037 */;
-import OrbsArcadeRewardUtils from "OrbsArcadeRewardUtils" /* 17320 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6046 */;
+import OrbsArcadeRewardUtils from "OrbsArcadeRewardUtils" /* 17438 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import OrbsArcadeStore from "OrbsArcadeStore" /* 17319 */;
+import OrbsArcadeStore from "OrbsArcadeStore" /* 17437 */;
 import size_mod from "module_2" /* 2 */;
 
 let c2, c3, c4;
@@ -138,7 +138,7 @@ export default function OrbsArcadeClaimRewardButton(game) {
     }
   }), items4);
   let obj3 = { grow: true, size, variant: "primary", text: string(WK589K), loading: stateFromStores, onPress: callback };
-  const Button = game(5860).Button;
+  const Button = game(5869).Button;
   const intl = game(1114).intl;
   string = intl.string;
   const tmp6 = jsx;

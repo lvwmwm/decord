@@ -1,22 +1,22 @@
-// Module ID: 20680
-// Function ID: 20681
+// Module ID: 20726
+// Function ID: 20727
 // Name: ConnectGuardianShareModal
-// Dependencies: [19, 17, 8429, 21, 5315, 575, 1114, 2892, 6036, 5894, 12808, 563, 17091, 8128, 8130, 5845, 5846, 17092, 6787, 6970, 12305, 2]
+// Dependencies: [19, 17, 8444, 21, 5327, 575, 1114, 2900, 6045, 5903, 12838, 563, 17211, 8143, 8145, 5854, 5855, 15589, 6797, 6980, 12335, 2]
 // Exports: default
 
-// Module 20680 (ConnectGuardianShareModal)
+// Module 20726 (ConnectGuardianShareModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
-import _modDef2892 from "module_2892" /* 2892 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5894 */;
-import NavigatorHeader from "NavigatorHeader" /* 6970 */;
-import Modal2 from "Modal" /* 12305 */;
-import useOnNewPendingRequestDefault from "useOnNewPendingRequest" /* 17091 */;
+import _modDef2900 from "module_2900" /* 2900 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5903 */;
+import NavigatorHeader from "NavigatorHeader" /* 6980 */;
+import Modal2 from "Modal" /* 12335 */;
+import useOnNewPendingRequestDefault from "useOnNewPendingRequest" /* 17211 */;
 import react from "react" /* 19 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8429 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8444 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5315 */;
+import createStyles from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -31,7 +31,7 @@ function ConnectGuardianShareScreen() {
   let obj13;
   const tmp = closure_8();
   const obj = getLinkCode(1114);
-  const syncMessages = obj.useSyncMessages(getLinkCode(2892).messagesLoader);
+  const syncMessages = obj.useSyncMessages(getLinkCode(2900).messagesLoader);
   const callback = react.useCallback(() => {
     const presentFailedToast = getLinkCode(dependencyMap[8]).presentFailedToast;
     getLinkCode(dependencyMap[8]);
@@ -40,7 +40,7 @@ function ConnectGuardianShareScreen() {
     const arr = ModalActionCreatorsDefault;
     arr.pop();
   }, []);
-  const obj2 = getLinkCode(12808);
+  const obj2 = getLinkCode(12838);
   getLinkCode = obj2.useFamilyCenterActions({ onError: callback }).getLinkCode;
   const items = [FamilyCenterStore];
   const obj3 = getLinkCode(563);
@@ -53,32 +53,32 @@ function ConnectGuardianShareScreen() {
   }, []);
   const tmp9 = useOnNewPendingRequestDefault;
   tmp9(ModalActionCreatorsDefault.pop);
-  const ModalScreen = getLinkCode(8128).ModalScreen;
-  const ModalContent = getLinkCode(8130).ModalContent;
+  const ModalScreen = getLinkCode(8143).ModalScreen;
+  const ModalContent = getLinkCode(8145).ModalContent;
   const obj5 = { spacing: nativeDefault.space.PX_40, children: null };
-  const Stack = getLinkCode(5845).Stack;
+  const Stack = getLinkCode(5854).Stack;
   const obj6 = { spacing: nativeDefault.space.PX_8, children: items2 };
-  const Stack2 = getLinkCode(5845).Stack;
-  const obj7 = { style: tmp.title, variant: "heading-xl/semibold", color: "mobile-text-heading-primary", accessibilityRole: "header", children: intl.string(_modDef2892.ITlV6p) };
-  const Text = getLinkCode(5846).Text;
+  const Stack2 = getLinkCode(5854).Stack;
+  const obj7 = { style: tmp.title, variant: "heading-xl/semibold", color: "mobile-text-heading-primary", accessibilityRole: "header", children: intl.string(_modDef2900.ITlV6p) };
+  const Text = getLinkCode(5855).Text;
   intl = getLinkCode(1114).intl;
   items2 = [closure_6(Text, obj7), ];
-  const obj8 = { style: tmp.body, variant: "body-sm/medium", color: "text-muted", children: intl2.format(_modDef2892.F4GT2S, { link: "https://support.discord.com/hc/articles/14155060633623" }) };
-  const Text2 = getLinkCode(5846).Text;
+  const obj8 = { style: tmp.body, variant: "body-sm/medium", color: "text-muted", children: intl2.format(_modDef2900.F4GT2S, { link: "https://support.discord.com/hc/articles/14155060633623" }) };
+  const Text2 = getLinkCode(5855).Text;
   intl2 = getLinkCode(1114).intl;
   items2[1] = closure_6(Text2, obj8);
   const items3 = [closure_7(Stack2, obj6), ];
   const obj9 = { spacing: nativeDefault.space.PX_24, style: tmp.cardSection, children: null };
-  const Stack3 = getLinkCode(5845).Stack;
-  const obj10 = { style: tmp.qrLabel, variant: "body-md/semibold", color: "mobile-text-heading-primary", children: intl3.string(_modDef2892.pojgfk) };
-  const Text3 = getLinkCode(5846).Text;
+  const Stack3 = getLinkCode(5854).Stack;
+  const obj10 = { style: tmp.qrLabel, variant: "body-md/semibold", color: "mobile-text-heading-primary", children: intl3.string(_modDef2900.pojgfk) };
+  const Text3 = getLinkCode(5855).Text;
   intl3 = getLinkCode(1114).intl;
   const items4 = [closure_6(Text3, obj10), ];
   if (null != stateFromStores) {
     let tmp11Result;
     if (null != stateFromStores1) {
       const obj11 = { shareActions: "full", linkCode: stateFromStores, expiresAt: stateFromStores1, onRefresh: getLinkCode };
-      tmp11Result = tmp11(tmp2(17092).ConnectGuardianCard, obj11);
+      tmp11Result = tmp11(tmp2(15589).ConnectGuardianCard, obj11);
     }
     const obj12 = { children: closure_6(ModalContent, obj13) };
     items4[1] = tmp11Result;
@@ -88,7 +88,7 @@ function ConnectGuardianShareScreen() {
     obj5.children = items3;
     return closure_6(ModalScreen, obj12);
   }
-  const obj14 = { style: tmp.loading, children: closure_6(getLinkCode(6787).ActivityIndicator, {}) };
+  const obj14 = { style: tmp.loading, children: closure_6(getLinkCode(6797).ActivityIndicator, {}) };
   tmp11Result = tmp11(View, obj14);
 }
 const View = react_native.View;

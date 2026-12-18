@@ -1,18 +1,18 @@
-// Module ID: 15016
-// Function ID: 15017
+// Module ID: 15047
+// Function ID: 15048
 // Name: ProductDetailsActionSheetSkeleton
-// Dependencies: [19, 17, 21, 5315, 575, 5865, 1661, 5872, 2]
+// Dependencies: [19, 17, 21, 5327, 575, 5874, 1661, 5881, 2]
 // Exports: default
 
-// Module 15016 (ProductDetailsActionSheetSkeleton)
+// Module 15047 (ProductDetailsActionSheetSkeleton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1661 from "module_1661" /* 1661 */;
-import ButtonConstants from "ButtonConstants" /* 5865 */;
-import timing_timing from "timing/timing" /* 5872 */;
+import ButtonConstants from "ButtonConstants" /* 5874 */;
+import timing_timing from "timing/timing" /* 5881 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size_mod from "module_2" /* 2 */;
 
 const _modDef1661 = _mod1661;

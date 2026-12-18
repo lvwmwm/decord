@@ -1,16 +1,16 @@
-// Module ID: 15346
-// Function ID: 15347
+// Module ID: 15375
+// Function ID: 15376
 // Name: GuildSubscriptions
-// Dependencies: [1071, 5187, 15347, 12309, 15348, 5162, 12, 2]
+// Dependencies: [1071, 5199, 15376, 12339, 15377, 5174, 12, 2]
 
-// Module 15346 (GuildSubscriptions)
+// Module 15375 (GuildSubscriptions)
 import _modDef12 from "module_12" /* 12 */;
 import Constants from "Constants" /* 1071 */;
-import Timers from "Timers" /* 5162 */;
-import PseudoGuildLookup from "PseudoGuildLookup" /* 5187 */;
-import GuildChannelSubscriptions from "GuildChannelSubscriptions" /* 12309 */;
-import GuildMemberSubscriptionsDefault from "GuildMemberSubscriptions" /* 15347 */;
-import GuildThreadSubscriptionsDefault from "GuildThreadSubscriptions" /* 15348 */;
+import Timers from "Timers" /* 5174 */;
+import PseudoGuildLookup from "PseudoGuildLookup" /* 5199 */;
+import GuildChannelSubscriptions from "GuildChannelSubscriptions" /* 12339 */;
+import GuildMemberSubscriptionsDefault from "GuildMemberSubscriptions" /* 15376 */;
+import GuildThreadSubscriptionsDefault from "GuildThreadSubscriptions" /* 15377 */;
 import size from "module_2" /* 2 */;
 
 const GuildChannelSubscriptionsDefault = GuildChannelSubscriptions;
@@ -19,25 +19,25 @@ const ME = Constants.ME;
 const result = size.fileFinishedImporting("lib/guild/GuildSubscriptions.tsx");
 class GuildSubscriptions {
   constructor(_onChange) {
-    const f110788 = (guildId, members) => {
+    const f111021 = (guildId, members) => {
       obj = { members };
       return obj._enqueue(guildId, obj);
     };
-    const f110789 = (guildId, channels) => {
+    const f111022 = (guildId, channels) => {
       obj = { channels };
       return obj._enqueue(guildId, obj);
     };
-    const f110790 = (guildId, thread_member_lists) => {
+    const f111023 = (guildId, thread_member_lists) => {
       obj = { thread_member_lists };
       return obj._enqueue(guildId, obj);
     };
     let obj = Object.create(new.target.prototype);
-    obj._members = new GuildMemberSubscriptionsDefault(f110788);
-    new GuildMemberSubscriptionsDefault(f110788);
-    obj._channels = new GuildChannelSubscriptionsDefault(f110789);
-    new GuildChannelSubscriptionsDefault(f110789);
-    obj._threadMemberLists = new GuildThreadSubscriptionsDefault(f110790);
-    new GuildThreadSubscriptionsDefault(f110790);
+    obj._members = new GuildMemberSubscriptionsDefault(f111021);
+    new GuildMemberSubscriptionsDefault(f111021);
+    obj._channels = new GuildChannelSubscriptionsDefault(f111022);
+    new GuildChannelSubscriptionsDefault(f111022);
+    obj._threadMemberLists = new GuildThreadSubscriptionsDefault(f111023);
+    new GuildThreadSubscriptionsDefault(f111023);
     obj._typing = new Set();
     new Set();
     obj._threads = new Set();

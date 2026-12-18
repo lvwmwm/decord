@@ -1,20 +1,20 @@
-// Module ID: 20631
-// Function ID: 20632
+// Module ID: 15540
+// Function ID: 15541
 // Name: AddAvatarModalActionCreators
-// Dependencies: [20632, 1071, 1259, 7441, 5753, 1114, 8806, 8808, 5894, 20633, 2127, 13891, 2]
+// Dependencies: [15541, 1071, 1259, 7451, 5762, 1114, 8821, 8823, 5903, 15542, 2127, 13914, 2]
 // Exports: handlePressNext, openAddAvatarModal, showSkipAvatarModal
 
-// Module 20631 (AddAvatarModalActionCreators)
+// Module 15540 (AddAvatarModalActionCreators)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import asyncRequire from "asyncRequire" /* 2127 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5753 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5894 */;
-import UserSettingsAccountActionCreators from "UserSettingsAccountActionCreators" /* 7441 */;
-import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8806 */;
-import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 8808 */;
-import NUFActionCreators from "NUFActionCreators" /* 13891 */;
-import AddAvatarModalConstants from "AddAvatarModalConstants" /* 20632 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5762 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5903 */;
+import UserSettingsAccountActionCreators from "UserSettingsAccountActionCreators" /* 7451 */;
+import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8821 */;
+import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 8823 */;
+import NUFActionCreators from "NUFActionCreators" /* 13914 */;
+import AddAvatarModalConstants from "AddAvatarModalConstants" /* 15541 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -83,5 +83,5 @@ export function showSkipAvatarModal(arg0) {
 }
 export function openAddAvatarModal() {
   const obj = ModalActionCreatorsDefault;
-  obj.pushLazy(asyncRequire(20633, dependencyMap.paths), {}, ADD_AVATAR_MODAL_KEY);
+  obj.pushLazy(asyncRequire(15542, dependencyMap.paths), {}, ADD_AVATAR_MODAL_KEY);
 }

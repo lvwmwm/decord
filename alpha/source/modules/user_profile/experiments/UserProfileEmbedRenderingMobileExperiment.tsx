@@ -1,10 +1,10 @@
-// Module ID: 11989
-// Function ID: 11990
+// Module ID: 12011
+// Function ID: 12012
 // Name: UserProfileEmbedRenderingMobileExperiment
 // Dependencies: [1455, 2]
 // Exports: getIsUserProfileEmbedRenderingMobileEnabled
 
-// Module 11989 (UserProfileEmbedRenderingMobileExperiment)
+// Module 12011 (UserProfileEmbedRenderingMobileExperiment)
 import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
@@ -15,7 +15,7 @@ obj2[1] = { enabled: true };
 const config = ApexExperiment.createApexExperiment(obj);
 const result = size.fileFinishedImporting("modules/user_profile/experiments/UserProfileEmbedRenderingMobileExperiment.tsx");
 
-export function getIsUserProfileEmbedRenderingMobileEnabled(MessageCodedLinkManager) {
-  const obj = { location: MessageCodedLinkManager };
+export function getIsUserProfileEmbedRenderingMobileEnabled(Messages) {
+  const obj = { location: Messages };
   return config.getConfig(obj).enabled;
 }

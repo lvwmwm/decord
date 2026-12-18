@@ -1,23 +1,23 @@
-// Module ID: 14982
-// Function ID: 14983
+// Module ID: 15013
+// Function ID: 15014
 // Name: FractionalNitroPreview
-// Dependencies: [19, 17, 1071, 1393, 21, 5315, 575, 1114, 6657, 2182, 5873, 6042, 14983, 14984, 7721, 5846, 2]
+// Dependencies: [19, 17, 1071, 1393, 21, 5327, 575, 1114, 6667, 2182, 5882, 6051, 15014, 15015, 7731, 5855, 2]
 // Exports: FractionalNitroPreview
 
-// Module 14982 (FractionalNitroPreview)
+// Module 15013 (FractionalNitroPreview)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import PremiumConstants from "PremiumConstants" /* 1393 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import LinearGradientDefault from "LinearGradient" /* 5873 */;
-import FastImageDefault from "FastImage" /* 6042 */;
-import CheckmarkSmallIcon2 from "CheckmarkSmallIcon" /* 7721 */;
-import _modDef14983 from "module_14983" /* 14983 */;
-import NitroIconDefault from "NitroIcon" /* 14984 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import LinearGradientDefault from "LinearGradient" /* 5882 */;
+import FastImageDefault from "FastImage" /* 6051 */;
+import CheckmarkSmallIcon2 from "CheckmarkSmallIcon" /* 7731 */;
+import _modDef15014 from "module_15014" /* 15014 */;
+import NitroIconDefault from "NitroIcon" /* 15015 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -75,7 +75,7 @@ export function FractionalNitroPreview() {
   const obj5 = { colors: ["#000000", "#36266d"], start: VerticalGradient.START, end: VerticalGradient.END, style: tmp.gradient };
   items1[0] = closure_6(LinearGradientDefault, obj5);
   const obj6 = { source: obj7, style: tmp.headerImage };
-  obj7 = { uri: _modDef14983 };
+  obj7 = { uri: _modDef15014 };
   const tmp3 = FastImageDefault;
   items1[1] = closure_6(tmp3, obj6);
   const obj8 = { style: tmp.nitroIconContainer, children: closure_6(NitroIconDefault, {}) };

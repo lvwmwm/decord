@@ -1,26 +1,26 @@
-// Module ID: 21354
-// Function ID: 21355
+// Module ID: 21400
+// Function ID: 21401
 // Name: AppShare
-// Dependencies: [32, 19, 17, 6156, 16499, 502, 1071, 13578, 21, 504, 5995, 1382, 6681, 16505, 13581, 9848, 1633, 9103, 1259, 5855, 5754, 16667, 21355, 15500, 7494, 20090, 20173, 5772, 2]
+// Dependencies: [32, 19, 17, 6166, 16622, 502, 1071, 13601, 21, 504, 6004, 1382, 6691, 16628, 13604, 9864, 1633, 9119, 1259, 5864, 5763, 16790, 21401, 15617, 7504, 20175, 20256, 5781, 2]
 // Exports: default
 
-// Module 21354 (AppShare)
+// Module 21400 (AppShare)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5754 */;
-import useMountEffectDefault from "useMountEffect" /* 5855 */;
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5995 */;
-import react_nativeDefault from "react-native" /* 9103 */;
-import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9848 */;
-import Constants2 from "Constants" /* 13578 */;
-import AccessibilityManagerDefault from "AccessibilityManager" /* 16505 */;
-import AppContainerDefault from "AppContainer" /* 16667 */;
-import AppToastContainerDefault from "AppToastContainer" /* 20173 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5763 */;
+import useMountEffectDefault from "useMountEffect" /* 5864 */;
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 6004 */;
+import react_nativeDefault from "react-native" /* 9119 */;
+import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9864 */;
+import Constants2 from "Constants" /* 13601 */;
+import AccessibilityManagerDefault from "AccessibilityManager" /* 16628 */;
+import AppContainerDefault from "AppContainer" /* 16790 */;
+import AppToastContainerDefault from "AppToastContainer" /* 20256 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AnalyticsTrackingStore from "stores/AnalyticsTrackingStore" /* 6156 */;
-import ShareStore from "ShareStore" /* 16499 */;
+import AnalyticsTrackingStore from "stores/AnalyticsTrackingStore" /* 6166 */;
+import ShareStore from "ShareStore" /* 16622 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -161,14 +161,14 @@ export default function AppShare(targetUserId) {
   const tmp22 = AppContainerDefault;
   if (null != tmp14) {
     const obj5 = { reason: tmp14, onClose: exitApp };
-    tmp24Result = closure_9(tmp19(21355), obj5);
+    tmp24Result = closure_9(tmp19(21401), obj5);
     tmp26 = closure_9;
   } else if (first) {
     const obj6 = { appEntryKey: share, sharedContent: targetUserId, onClose: exitApp };
-    tmp24Result = tmp24(tmp19(15500), obj6);
+    tmp24Result = tmp24(tmp19(15617), obj6);
     tmp26 = tmp24;
   } else {
-    tmp24Result = tmp24(tmp10(7494).SceneLoadingIndicator, {});
+    tmp24Result = tmp24(tmp10(7504).SceneLoadingIndicator, {});
     tmp26 = tmp24;
   }
   items5 = [tmp24Result, tmp26(require("MainShared").ActionSheetContainer, { appEntryKey: share }), tmp26(AppToastContainerDefault, { appChrome: false }), tmp26(require("AlertModal").AlertModalContainer, {})];

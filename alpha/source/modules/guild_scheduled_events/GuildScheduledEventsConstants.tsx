@@ -1,9 +1,9 @@
-// Module ID: 5172
-// Function ID: 5173
+// Module ID: 5184
+// Function ID: 5185
 // Name: GuildScheduledEventsConstants
 // Dependencies: [1071, 1088, 2]
 
-// Module 5172 (GuildScheduledEventsConstants)
+// Module 5184 (GuildScheduledEventsConstants)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import size from "module_2" /* 2 */;

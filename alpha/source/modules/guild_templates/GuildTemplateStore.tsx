@@ -1,13 +1,13 @@
-// Module ID: 6151
-// Function ID: 6152
+// Module ID: 6161
+// Function ID: 6162
 // Name: GuildTemplateStore
-// Dependencies: [6152, 6153, 504, 572, 2]
+// Dependencies: [6162, 6163, 504, 572, 2]
 
-// Module 6151 (GuildTemplateStore)
+// Module 6161 (GuildTemplateStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildTemplatesConstants from "GuildTemplatesConstants" /* 6152 */;
-import createResolvedGuildTemplateDefault from "createResolvedGuildTemplate" /* 6153 */;
+import GuildTemplatesConstants from "GuildTemplatesConstants" /* 6162 */;
+import createResolvedGuildTemplateDefault from "createResolvedGuildTemplate" /* 6163 */;
 import size from "module_2" /* 2 */;
 
 function handleGuildTemplateResolveSuccess(guildTemplate) {

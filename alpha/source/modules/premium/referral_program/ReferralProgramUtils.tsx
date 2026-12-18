@@ -1,19 +1,19 @@
-// Module ID: 8708
-// Function ID: 8709
+// Module ID: 8723
+// Function ID: 8724
 // Name: ReferralProgramUtils
-// Dependencies: [1234, 6144, 5164, 1088, 1114, 5346, 5151, 11, 5152, 8709, 504, 2]
+// Dependencies: [1234, 6153, 5176, 1088, 1114, 7858, 5163, 11, 5164, 8724, 504, 2]
 // Exports: getReferralTrialOfferExpirationCopy, isReferralProgramBadgeAcknowledged, markReferralProgramBadgeAcknowledged, markReferralProgramEntrypointBadgeAcknowledged, markReferralProgramPopoverSeen, useIsReferralProgramBadgeShowable, useIsReferralProgramEntrypointBadgeAcknowledged, useIsReferralProgramPopoverShowable
 
-// Module 8708 (ReferralProgramUtils)
+// Module 8723 (ReferralProgramUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import intl4 from "intl" /* 1114 */;
-import dismissible_content from "dismissible_content" /* 5151 */;
-import DismissibleContentUtils from "DismissibleContentUtils" /* 5152 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5164 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5346 */;
+import dismissible_content from "dismissible_content" /* 5163 */;
+import DismissibleContentUtils from "DismissibleContentUtils" /* 5164 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5176 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7858 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
-import ReferralTrialStore from "ReferralTrialStore" /* 6144 */;
+import ReferralTrialStore from "ReferralTrialStore" /* 6153 */;
 import size from "module_2" /* 2 */;
 
 const ContentDismissActionType = DismissibleContentConstants.ContentDismissActionType;
@@ -97,7 +97,7 @@ export function markReferralProgramPopoverSeen(promotionId) {
 }
 export function useIsReferralProgramPopoverShowable() {
   let stateFromStores1;
-  let obj = stateFromStores1(8709);
+  let obj = stateFromStores1(8724);
   let isEligibleSenderForReferralProgram = obj.useIsEligibleSenderForReferralProgram(false);
   const items = [ReferralTrialStore];
   const obj2 = stateFromStores1(504);

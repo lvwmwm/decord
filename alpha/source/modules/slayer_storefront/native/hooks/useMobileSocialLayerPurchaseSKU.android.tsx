@@ -1,13 +1,13 @@
-// Module ID: 10655
-// Function ID: 10656
+// Module ID: 10673
+// Function ID: 10674
 // Name: useMobileSocialLayerPurchaseSKU
-// Dependencies: [19, 1071, 10222, 10656, 2]
+// Dependencies: [19, 1071, 10240, 10674, 2]
 // Exports: default
 
-// Module 10655 (useMobileSocialLayerPurchaseSKU)
+// Module 10673 (useMobileSocialLayerPurchaseSKU)
 import Constants from "Constants" /* 1071 */;
-import GPlayActionCreators from "GPlayActionCreators" /* 10222 */;
-import useMobilePurchaseSKUDefault from "useMobilePurchaseSKU" /* 10656 */;
+import GPlayActionCreators from "GPlayActionCreators" /* 10240 */;
+import useMobilePurchaseSKUDefault from "useMobilePurchaseSKU" /* 10674 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

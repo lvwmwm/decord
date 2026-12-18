@@ -1,9 +1,9 @@
-// Module ID: 13655
-// Function ID: 13656
+// Module ID: 13678
+// Function ID: 13679
 // Name: GuildProgressActionCreators
 // Dependencies: [572, 2]
 
-// Module 13655 (GuildProgressActionCreators)
+// Module 13678 (GuildProgressActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

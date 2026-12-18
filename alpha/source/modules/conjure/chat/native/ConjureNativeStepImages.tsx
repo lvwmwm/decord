@@ -1,18 +1,18 @@
-// Module ID: 19571
-// Function ID: 19572
+// Module ID: 19656
+// Function ID: 19657
 // Name: ConjureNativeStepImages
-// Dependencies: [19, 17, 21, 5315, 575, 19279, 6042, 19280, 2]
+// Dependencies: [19, 17, 21, 5327, 575, 19358, 6051, 19359, 2]
 // Exports: default
 
-// Module 19571 (ConjureNativeStepImages)
+// Module 19656 (ConjureNativeStepImages)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import FastImageDefault from "FastImage" /* 6042 */;
-import useConjureAttachmentImage from "useConjureAttachmentImage" /* 19279 */;
-import openConjureNativeImages2 from "openConjureNativeImages" /* 19280 */;
+import FastImageDefault from "FastImage" /* 6051 */;
+import useConjureAttachmentImage from "useConjureAttachmentImage" /* 19358 */;
+import openConjureNativeImages2 from "openConjureNativeImages" /* 19359 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

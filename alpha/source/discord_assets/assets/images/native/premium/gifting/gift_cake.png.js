@@ -1,8 +1,8 @@
-// Module ID: 14082
-// Function ID: 14083
+// Module ID: 14105
+// Function ID: 14106
 // Dependencies: [2]
 
-// Module 14082
+// Module 14105
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/gifting/gift_cake.png.js");

@@ -1,19 +1,19 @@
-// Module ID: 14115
-// Function ID: 14116
+// Module ID: 14138
+// Function ID: 14139
 // Name: GiftingPostPurchaseSection
-// Dependencies: [19, 17, 21, 5315, 575, 13774, 10595, 6064, 5846, 13944, 14116, 13153, 1661, 2]
+// Dependencies: [19, 17, 21, 5327, 575, 13797, 10613, 6073, 5855, 13967, 14139, 13183, 1661, 2]
 // Exports: default
 
-// Module 14115 (GiftingPostPurchaseSection)
+// Module 14138 (GiftingPostPurchaseSection)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import ClockIcon2 from "ClockIcon" /* 6064 */;
-import ProgressCircleDefault from "ProgressCircle" /* 13774 */;
-import useEaseInEaseOutLayoutAnimationsDefault from "useEaseInEaseOutLayoutAnimations" /* 13944 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import ClockIcon2 from "ClockIcon" /* 6073 */;
+import ProgressCircleDefault from "ProgressCircle" /* 13797 */;
+import useEaseInEaseOutLayoutAnimationsDefault from "useEaseInEaseOutLayoutAnimations" /* 13967 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;
@@ -29,7 +29,7 @@ let obj6;
 let obj7;
 let size;
 let tmp5;
-const GiftingBadgeIconDefault = tmp5(10595);
+const GiftingBadgeIconDefault = tmp5(10613);
 function ProgressRing(iconUrl) {
   let items;
   let tmp4Result;
@@ -121,7 +121,7 @@ export default function GiftingPostPurchaseSection(id) {
   let tmp14Result = null != subtitle;
   if (tmp14Result) {
     const obj3 = { variant: "body-sm/medium", color: "text-muted", children: subtitle };
-    tmp14Result = tmp14(tmp15(5846).Text, obj3);
+    tmp14Result = tmp14(tmp15(5855).Text, obj3);
   }
   items2[1] = tmp14Result;
   let tmp14Result5 = null != timeRemaining;
@@ -135,9 +135,9 @@ export default function GiftingPostPurchaseSection(id) {
   if (tmp14Result6) {
     let ChevronSmallDownIcon;
     if (isExpanded) {
-      ChevronSmallDownIcon = tmp15(14116).ChevronSmallUpIcon;
+      ChevronSmallDownIcon = tmp15(14139).ChevronSmallUpIcon;
     } else {
-      ChevronSmallDownIcon = tmp15(13153).ChevronSmallDownIcon;
+      ChevronSmallDownIcon = tmp15(13183).ChevronSmallDownIcon;
     }
     const obj5 = { color: nativeDefault.colors.ICON_SUBTLE };
     tmp14Result6 = tmp14(ChevronSmallDownIcon, obj5);

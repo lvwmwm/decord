@@ -1,15 +1,15 @@
-// Module ID: 19599
-// Function ID: 19600
+// Module ID: 19684
+// Function ID: 19685
 // Name: permissions/PermissionUtils
-// Dependencies: [1082, 1114, 6768, 5062, 1258, 2]
+// Dependencies: [1082, 1114, 6778, 5070, 1258, 2]
 // Exports: generateChannelAppsSection, generateChannelEventsSection, generateChannelGeneralSection, generateChannelMembershipSection, generateChannelStageSection, generateChannelStageVoiceSection, generateChannelTextSection, generateChannelVoiceChatSection, generateChannelVoiceSection, generateGuildPermissionSpec, renderDescription
 
-// Module 19599 (permissions/PermissionUtils)
+// Module 19684 (permissions/PermissionUtils)
 import Constants from "Constants" /* 1082 */;
 import intl56 from "intl" /* 1114 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import _modDef5062 from "module_5062" /* 5062 */;
-import CopyRefreshV3Split from "CopyRefreshV3Split" /* 6768 */;
+import _modDef5070 from "module_5070" /* 5070 */;
+import CopyRefreshV3Split from "CopyRefreshV3Split" /* 6778 */;
 import size from "module_2" /* 2 */;
 
 function getGuildPermissionSpec(permissionOptions) {
@@ -132,7 +132,7 @@ function getGuildPermissionSpec(permissionOptions) {
   const str63 = str11.toString();
   intl11 = intl56.intl;
   obj[str63] = obj12;
-  const obj13 = { title: string(pickCopyRefreshV3Split(intl56.t.dilOF6, _modDef5062.XAa37W)), description: intl56.t["b8B++j"], flag: Permissions.CHANGE_NICKNAME };
+  const obj13 = { title: string(pickCopyRefreshV3Split(intl56.t.dilOF6, _modDef5070.XAa37W)), description: intl56.t["b8B++j"], flag: Permissions.CHANGE_NICKNAME };
   const str12 = Permissions.CHANGE_NICKNAME;
   const str64 = str12.toString();
   const intl12 = intl56.intl;
@@ -402,7 +402,7 @@ export function generateGuildPermissionSpec(showCreatorMonetizationAnalyticsPerm
   let permissions3;
   let permissions4;
   let permissions7;
-  const f120556 = (isExperimental) => !isExperimental.isExperimental;
+  const f120990 = (isExperimental) => !isExperimental.isExperimental;
   const tmp = getGuildPermissionSpec(showCreatorMonetizationAnalyticsPermission);
   const items = [, , , , , , ];
   ({ VIEW_CHANNEL: arr[0], MANAGE_CHANNELS: arr[1], MANAGE_ROLES: arr[2], CREATE_GUILD_EXPRESSIONS: arr[3], MANAGE_GUILD_EXPRESSIONS: arr[4], VIEW_AUDIT_LOG: arr[5], VIEW_GUILD_ANALYTICS: arr[6] } = Permissions);
@@ -411,13 +411,13 @@ export function generateGuildPermissionSpec(showCreatorMonetizationAnalyticsPerm
   }
   items.push(Permissions.MANAGE_WEBHOOKS);
   items.push(Permissions.MANAGE_GUILD);
-  const obj = { title: intl.string(intl56.t["mYck+B"]), permissions: permissions.filter(f120556) };
+  const obj = { title: intl.string(intl56.t["mYck+B"]), permissions: permissions.filter(f120990) };
   intl = intl56.intl;
   permissions = obj.permissions;
   const items1 = [obj, , , , ];
   const items2 = [, , , , , ];
   ({ CREATE_INSTANT_INVITE: arr4[0], CHANGE_NICKNAME: arr4[1], MANAGE_NICKNAMES: arr4[2], KICK_MEMBERS: arr4[3], BAN_MEMBERS: arr4[4], MODERATE_MEMBERS: arr4[5] } = Permissions);
-  const obj2 = { title: intl2.string(intl56.t.Ny49TN), permissions: permissions1.filter(f120556) };
+  const obj2 = { title: intl2.string(intl56.t.Ny49TN), permissions: permissions1.filter(f120990) };
   intl2 = intl56.intl;
   let closure_0 = tmp;
   permissions1 = obj2.permissions;
@@ -428,19 +428,19 @@ export function generateGuildPermissionSpec(showCreatorMonetizationAnalyticsPerm
   if (!showCreatorMonetizationAnalyticsPermission.inSoundmojiExperiment) {
     found = items3.filter((item) => item !== constants.USE_EXTERNAL_SOUNDS);
   }
-  const obj3 = { title: intl3.string(intl56.t.cKobO5), permissions: permissions2.filter(f120556) };
+  const obj3 = { title: intl3.string(intl56.t.cKobO5), permissions: permissions2.filter(f120990) };
   intl3 = tmp6(1114).intl;
   permissions2 = obj3.permissions;
   items1[2] = obj3;
   const items4 = [, , , , , , , , , , ];
   ({ CONNECT: arr9[0], SPEAK: arr9[1], STREAM: arr9[2], USE_SOUNDBOARD: arr9[3], USE_EXTERNAL_SOUNDS: arr9[4], USE_VAD: arr9[5], PRIORITY_SPEAKER: arr9[6], MUTE_MEMBERS: arr9[7], DEAFEN_MEMBERS: arr9[8], MOVE_MEMBERS: arr9[9], SET_VOICE_CHANNEL_STATUS: arr9[10] } = Permissions);
-  const obj4 = { title: intl4.string(intl56.t["46Ra1b"]), permissions: permissions3.filter(f120556) };
+  const obj4 = { title: intl4.string(intl56.t["46Ra1b"]), permissions: permissions3.filter(f120990) };
   intl4 = tmp6(1114).intl;
   permissions3 = obj4.permissions;
   items1[3] = obj4;
   const items5 = [, , ];
   ({ USE_APPLICATION_COMMANDS: arr11[0], USE_EMBEDDED_ACTIVITIES: arr11[1], USE_EXTERNAL_APPS: arr11[2] } = Permissions);
-  const obj5 = { title: intl5.string(intl56.t["rrh/W6"]), permissions: permissions4.filter(f120556) };
+  const obj5 = { title: intl5.string(intl56.t["rrh/W6"]), permissions: permissions4.filter(f120990) };
   intl5 = tmp6(1114).intl;
   closure_0 = tmp;
   permissions4 = obj5.permissions;
@@ -457,7 +457,7 @@ export function generateGuildPermissionSpec(showCreatorMonetizationAnalyticsPerm
     }
     if (!flag) {
       const permissions5 = obj6.permissions;
-      obj6.permissions = permissions5.filter(f120556);
+      obj6.permissions = permissions5.filter(f120990);
     }
     push(obj6);
   }
@@ -473,10 +473,10 @@ export function generateGuildPermissionSpec(showCreatorMonetizationAnalyticsPerm
   }
   if (!flag2) {
     const permissions6 = obj7.permissions;
-    obj7.permissions = permissions6.filter(f120556);
+    obj7.permissions = permissions6.filter(f120990);
   }
   push2(obj7);
-  const obj8 = { title: intl8.string(intl56.t["3uI5CX"]), permissions: permissions7.filter(f120556) };
+  const obj8 = { title: intl8.string(intl56.t["3uI5CX"]), permissions: permissions7.filter(f120990) };
   const push3 = items1.push;
   intl8 = tmp6(1114).intl;
   const items8 = [Permissions.ADMINISTRATOR];

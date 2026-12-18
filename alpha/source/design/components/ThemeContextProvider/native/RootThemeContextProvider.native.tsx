@@ -1,13 +1,13 @@
-// Module ID: 14714
-// Function ID: 14715
+// Module ID: 14745
+// Function ID: 14746
 // Name: ThemeContextProvider/RootThemeContextProvider
-// Dependencies: [19, 1082, 21, 5375, 2]
+// Dependencies: [19, 1082, 21, 5360, 2]
 // Exports: DisableCustomTheme, RootThemeContextProvider
 
-// Module 14714 (ThemeContextProvider/RootThemeContextProvider)
+// Module 14745 (ThemeContextProvider/RootThemeContextProvider)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1082 */;
-import native from "native" /* 5375 */;
+import native from "native" /* 5360 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

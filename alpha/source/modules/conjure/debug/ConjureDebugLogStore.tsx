@@ -1,12 +1,12 @@
-// Module ID: 7956
-// Function ID: 7957
+// Module ID: 7970
+// Function ID: 7971
 // Name: ConjureDebugLogStore
-// Dependencies: [504, 7957, 572, 2]
+// Dependencies: [504, 7971, 572, 2]
 
-// Module 7956 (ConjureDebugLogStore)
+// Module 7970 (ConjureDebugLogStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjureSequencedBuffer from "ConjureSequencedBuffer" /* 7957 */;
+import ConjureSequencedBuffer from "ConjureSequencedBuffer" /* 7971 */;
 import size from "module_2" /* 2 */;
 
 function logSeq(log) {

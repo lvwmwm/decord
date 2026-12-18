@@ -1,17 +1,17 @@
-// Module ID: 21019
-// Function ID: 21020
+// Module ID: 21065
+// Function ID: 21066
 // Name: GuildTemplateSettingsUtils
-// Dependencies: [5, 32, 19, 5167, 5247, 6151, 1071, 504, 8117, 5999, 2]
+// Dependencies: [5, 32, 19, 5179, 5259, 6161, 1071, 504, 8132, 6008, 2]
 // Exports: isGuildTemplateNameValid, useCanViewAllChannels, useGuildTemplate
 
-// Module 21019 (GuildTemplateSettingsUtils)
+// Module 21065 (GuildTemplateSettingsUtils)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import PermissionStore from "PermissionStore" /* 5247 */;
-import GuildTemplateStore from "GuildTemplateStore" /* 6151 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import PermissionStore from "PermissionStore" /* 5259 */;
+import GuildTemplateStore from "GuildTemplateStore" /* 6161 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

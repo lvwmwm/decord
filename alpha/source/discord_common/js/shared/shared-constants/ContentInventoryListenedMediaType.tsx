@@ -1,9 +1,9 @@
-// Module ID: 8794
-// Function ID: 8795
+// Module ID: 8809
+// Function ID: 8810
 // Name: ContentInventoryListenedMediaType
 // Dependencies: [2]
 
-// Module 8794 (ContentInventoryListenedMediaType)
+// Module 8809 (ContentInventoryListenedMediaType)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ContentInventoryListenedMediaType.tsx");

@@ -1,16 +1,16 @@
-// Module ID: 6955
-// Function ID: 6956
+// Module ID: 6965
+// Function ID: 6966
 // Name: TableRowArrow
-// Dependencies: [19, 21, 5315, 575, 5862, 6956, 2]
+// Dependencies: [19, 21, 5327, 575, 5871, 6966, 2]
 // Exports: TableRowArrow
 
-// Module 6955 (TableRowArrow)
+// Module 6965 (TableRowArrow)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import Icon from "Icon" /* 5862 */;
-import AssetRegistryDefault from "AssetRegistry" /* 6956 */;
+import Icon from "Icon" /* 5871 */;
+import AssetRegistryDefault from "AssetRegistry" /* 6966 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size_mod from "module_2" /* 2 */;
 
 const IconDefault = Icon;

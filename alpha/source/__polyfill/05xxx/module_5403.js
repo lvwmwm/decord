@@ -1,7 +1,39 @@
 // Module ID: 5403
 // Function ID: 5404
-// Dependencies: []
+// Dependencies: [32, 5391, 5404]
+// Exports: useRiveNumber
 
 // Module 5403
+import react from "react" /* 5391 */;
+import _mod5404 from "module_5404" /* 5404 */;
+import _slicedToArray from "_slicedToArray" /* 32 */;
 
-export default { uiViewClassName: "RiveView", supportsRawText: false, bubblingEventTypes: {}, directEventTypes: {}, validAttributes: { artboardName: true, stateMachineName: true, autoPlay: true, file: true, alignment: true, fit: true, layoutScaleFactor: true, dataBind: true, onError: true, hybridRef: true } };
+function getNumberProperty(numberProperty, arg1) {
+  return numberProperty.numberProperty(arg1);
+}
+
+export function useRiveNumber(chapterID, instance) {
+  let tmp3;
+  let tmp4;
+  let tmp5;
+  const obj = react;
+  const cResult = obj.c(4);
+  const obj2 = _mod5404;
+  [tmp3, tmp4, tmp5] = obj2.useRiveProperty(instance, chapterID, getNumberProperty);
+  _slicedToArray(obj2.useRiveProperty(instance, chapterID, getNumberProperty), 3);
+  if (cResult[0] === tmp5) {
+    if (cResult[1] === tmp4) {
+      let tmp6;
+      if (cResult[2] === tmp3) {
+        tmp6 = cResult[3];
+      }
+      return tmp6;
+    }
+  }
+  const obj3 = { value: tmp3, setValue: tmp4, error: tmp5 };
+  cResult[0] = tmp5;
+  cResult[1] = tmp4;
+  cResult[2] = tmp3;
+  cResult[3] = obj3;
+  tmp6 = obj3;
+}

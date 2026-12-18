@@ -1,18 +1,18 @@
-// Module ID: 8939
-// Function ID: 8940
+// Module ID: 8954
+// Function ID: 8955
 // Name: ProfileFrame
-// Dependencies: [19, 17, 8940, 8949, 21, 5315, 8950, 6042, 8938, 8951, 2]
+// Dependencies: [19, 17, 8955, 8964, 21, 5327, 8965, 6051, 8953, 8966, 2]
 // Exports: default
 
-// Module 8939 (ProfileFrame)
+// Module 8954 (ProfileFrame)
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 6042 */;
-import FramePreviewOverrideStore from "FramePreviewOverrideStore" /* 8940 */;
-import FramePreviewOverrideFrameDefault from "FramePreviewOverrideFrame" /* 8951 */;
+import FastImageDefault from "FastImage" /* 6051 */;
+import FramePreviewOverrideStore from "FramePreviewOverrideStore" /* 8955 */;
+import FramePreviewOverrideFrameDefault from "FramePreviewOverrideFrame" /* 8966 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ProfileFrameConstants from "ProfileFrameConstants" /* 8949 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import ProfileFrameConstants from "ProfileFrameConstants" /* 8964 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size_mod from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -150,8 +150,8 @@ function LiveProfileFrame(frame) {
   }, items);
   if (0 !== memo.length) {
     if (0 !== containerWidth) {
-      ({ overflowTop: c6, overflowBottom: c7, overflowHorizontal: c8 } = containerWidth(8938)(frame, containerWidth));
-      const tmp4 = containerWidth(8938)(frame, containerWidth);
+      ({ overflowTop: c6, overflowBottom: c7, overflowHorizontal: c8 } = containerWidth(8953)(frame, containerWidth));
+      const tmp4 = containerWidth(8953)(frame, containerWidth);
       return <frameOrder style={tmp.container}>{memo.map((layer) => <ProfileFrameLayer key={arg0.id} skuId={frame.skuId} layer={arg0} overflowTop={c6} overflowBottom={c7} overflowHorizontal={c8} containerWidth={containerWidth} containerHeight={dependencyMap} />)}</frameOrder>;
     }
   }

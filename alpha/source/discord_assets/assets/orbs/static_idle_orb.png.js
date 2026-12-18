@@ -1,8 +1,8 @@
-// Module ID: 14745
-// Function ID: 14746
+// Module ID: 14776
+// Function ID: 14777
 // Dependencies: [2]
 
-// Module 14745
+// Module 14776
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/orbs/static_idle_orb.png.js");

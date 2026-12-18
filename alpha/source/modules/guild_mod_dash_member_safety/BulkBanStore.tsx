@@ -1,9 +1,9 @@
-// Module ID: 6721
-// Function ID: 6722
+// Module ID: 6731
+// Function ID: 6732
 // Name: BulkBanStore
 // Dependencies: [502, 504, 572, 2]
 
-// Module 6721 (BulkBanStore)
+// Module 6731 (BulkBanStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

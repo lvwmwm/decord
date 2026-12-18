@@ -1,18 +1,18 @@
-// Module ID: 5165
-// Function ID: 5166
+// Module ID: 5177
+// Function ID: 5178
 // Name: VersionedDismissibleContentUtils
-// Dependencies: [5166, 8450, 1393, 5151, 14786, 16145, 2125, 16146, 5178, 2]
+// Dependencies: [5178, 8465, 1393, 5163, 14817, 16268, 2125, 16269, 5190, 2]
 // Exports: getVersionedDismissibleContentCurrentVersion
 
-// Module 5165 (VersionedDismissibleContentUtils)
+// Module 5177 (VersionedDismissibleContentUtils)
 import PremiumConstants from "PremiumConstants" /* 1393 */;
 import Server from "Server" /* 2125 */;
-import dismissible_content from "dismissible_content" /* 5151 */;
-import TypeUtils from "TypeUtils" /* 5178 */;
-import AppLauncherBadgeUtils from "AppLauncherBadgeUtils" /* 16145 */;
-import WideBannerDismissibleContentVersion from "WideBannerDismissibleContentVersion" /* 16146 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5166 */;
-import CollectiblesMarketingsStore from "CollectiblesMarketingsStore" /* 8450 */;
+import dismissible_content from "dismissible_content" /* 5163 */;
+import TypeUtils from "TypeUtils" /* 5190 */;
+import AppLauncherBadgeUtils from "AppLauncherBadgeUtils" /* 16268 */;
+import WideBannerDismissibleContentVersion from "WideBannerDismissibleContentVersion" /* 16269 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5178 */;
+import CollectiblesMarketingsStore from "CollectiblesMarketingsStore" /* 8465 */;
 import size from "module_2" /* 2 */;
 
 let closure_4 = PremiumConstants.HIGH_INTENT_NUDGE_DISMISSIBLE_CONTENT_VERSION;
@@ -59,7 +59,7 @@ export function getVersionedDismissibleContentCurrentVersion(id) {
       }
     }
   }
-  const marketingBySurface = CollectiblesMarketingsStore.getMarketingBySurface(tmp(14786).CollectiblesMarketingSurface.MOBILE_SHOP_BUTTON);
+  const marketingBySurface = CollectiblesMarketingsStore.getMarketingBySurface(tmp(14817).CollectiblesMarketingSurface.MOBILE_SHOP_BUTTON);
   let num5;
   if (marketingBySurface != null) {
     num5 = marketingBySurface.version;

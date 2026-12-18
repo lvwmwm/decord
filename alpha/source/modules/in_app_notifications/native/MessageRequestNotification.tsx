@@ -1,10 +1,10 @@
-// Module ID: 11735
-// Function ID: 11736
+// Module ID: 11756
+// Function ID: 11757
 // Name: MessageRequestNotification
-// Dependencies: [19, 21, 1114, 11033, 5488, 11087, 1189, 11049, 2]
+// Dependencies: [19, 21, 1114, 11054, 5473, 11108, 1189, 11070, 2]
 // Exports: default
 
-// Module 11735 (MessageRequestNotification)
+// Module 11756 (MessageRequestNotification)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
 import react from "react" /* 19 */;
@@ -34,11 +34,11 @@ export default function MessageRequestInAppNotification(notification) {
       rootNavigationRef.navigate("message-requests");
     }
   }, []);
-  const NotificationPressable = author(11087).NotificationPressable;
+  const NotificationPressable = author(11108).NotificationPressable;
   let obj2 = { user: author, size: author(1189).AvatarSizes.NORMAL, guildId: "t" };
   const Avatar = author(1189).Avatar;
   ({ text: intl.string(author(1114).t["Bx4/Lf"]) });
-  const SystemMessageText = author(11049).SystemMessageText;
+  const SystemMessageText = author(11070).SystemMessageText;
   intl = author(1114).intl;
   return <NotificationPressable icon={null} header={memo} onPress={callback} notification={notification}>{null}</NotificationPressable>;
 };

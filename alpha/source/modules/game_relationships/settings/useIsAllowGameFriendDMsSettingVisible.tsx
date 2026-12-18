@@ -1,12 +1,12 @@
-// Module ID: 18311
-// Function ID: 18312
+// Module ID: 18425
+// Function ID: 18426
 // Name: useIsAllowGameFriendDMsSettingVisible
-// Dependencies: [9911, 504, 2]
+// Dependencies: [9927, 504, 2]
 // Exports: useIsAllowGameFriendDMsSettingVisible
 
-// Module 18311 (useIsAllowGameFriendDMsSettingVisible)
+// Module 18425 (useIsAllowGameFriendDMsSettingVisible)
 import get_initialized from "get initialized" /* 504 */;
-import GameRelationshipStore from "GameRelationshipStore" /* 9911 */;
+import GameRelationshipStore from "GameRelationshipStore" /* 9927 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/game_relationships/settings/useIsAllowGameFriendDMsSettingVisible.tsx");

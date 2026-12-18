@@ -2,28 +2,34 @@
 // Function ID: 5799
 // Name: react-native
 // Dependencies: [17]
-// Exports: executeNativeBackPress, parseBooleanToOptionalBooleanNativeProp
+// Exports: parseAndroidIconToNativeProps
 
 // Module 5798 (react-native)
 import react_native from "react-native" /* 17 */;
 
-let Platform;
-let _window;
-({ BackHandler: _window, Platform } = react_native);
-const items = ["ios", "android"];
+const Image = react_native.Image;
 
-export const isSearchBarAvailableForCurrentPlatform = items.includes("android");
-export const isHeaderBarButtonsAvailableForCurrentPlatform = false;
-export function executeNativeBackPress() {
-  React.exitApp();
-  return true;
-}
-export function parseBooleanToOptionalBooleanNativeProp(fullScreenSwipeEnabled) {
-  if (undefined === fullScreenSwipeEnabled) {
-    return "undefined";
-  } else if (true === fullScreenSwipeEnabled) {
-    return "true";
-  } else if (false === fullScreenSwipeEnabled) {
-    return "false";
+export function parseAndroidIconToNativeProps(icon) {
+  const tmp = icon;
+  if (tmp) {
+    if ("imageSource" === icon.type) {
+      const assetSource = Image.resolveAssetSource(icon.imageSource);
+      if (!assetSource) {
+        const _console = console;
+        console.error("[RNScreens] Failed to resolve an asset.");
+      }
+      const obj2 = { imageIconResource: tmp9 };
+      return obj2;
+    } else if ("drawableResource" === icon.type) {
+      return { drawableIconResourceName: icon.name };
+    } else {
+      const _Error = Error;
+      const self = this;
+      const self2 = this;
+      const error = new Error("[RNScreens] Incorrect icon format for Android. You must provide `imageSource` or `drawableResource`.");
+      throw error;
+    }
+  } else {
+    return {};
   }
 }

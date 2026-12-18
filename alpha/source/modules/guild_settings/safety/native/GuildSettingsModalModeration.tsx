@@ -1,27 +1,27 @@
-// Module ID: 20768
-// Function ID: 20769
+// Module ID: 20814
+// Function ID: 20815
 // Name: GuildSettingsModalModeration
-// Dependencies: [19, 5185, 5179, 5247, 9341, 1071, 21, 5315, 575, 504, 11773, 9340, 5845, 7033, 1114, 2197, 7797, 8183, 5375, 6970, 8007, 7031, 17039, 7034, 5846, 8333, 7495, 1508, 2]
+// Dependencies: [19, 5197, 5191, 5259, 9357, 1071, 21, 5327, 575, 504, 11794, 9356, 5854, 7043, 1114, 2197, 7807, 8198, 5360, 6980, 8021, 7041, 17162, 7044, 5855, 8348, 7505, 1508, 2]
 // Exports: default
 
-// Module 20768 (GuildSettingsModalModeration)
+// Module 20814 (GuildSettingsModalModeration)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2197 */;
-import GuildRecord from "GuildRecord" /* 5185 */;
-import native from "native" /* 5375 */;
-import Stack_Stack from "Stack/Stack" /* 5845 */;
-import TableRadioRow2 from "TableRadioRow" /* 7034 */;
-import HeaderActionButton2 from "HeaderActionButton" /* 8007 */;
-import _mod8333 from "module_8333" /* 8333 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9340 */;
+import GuildRecord from "GuildRecord" /* 5197 */;
+import native from "native" /* 5360 */;
+import Stack_Stack from "Stack/Stack" /* 5854 */;
+import TableRadioRow2 from "TableRadioRow" /* 7044 */;
+import HeaderActionButton2 from "HeaderActionButton" /* 8021 */;
+import _mod8348 from "module_8348" /* 8348 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9356 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5179 */;
-import PermissionStore from "PermissionStore" /* 5247 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9341 */;
+import GuildStore from "GuildStore" /* 5191 */;
+import PermissionStore from "PermissionStore" /* 5259 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9357 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5315 */;
+import createStyles from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -36,8 +36,8 @@ let obj2;
 let tmp2;
 let tmp5;
 let unpackModuleId;
-const Text_Text = tmp2(5846);
-const NavScrim = tmp5(7495);
+const Text_Text = tmp2(5855);
+const NavScrim = tmp5(7505);
 function GuildSettingsOwnerConfiguredContentLevel(guild) {
   let TableSwitchRow;
   let format;
@@ -57,16 +57,16 @@ function GuildSettingsOwnerConfiguredContentLevel(guild) {
   const items = [GuildStore];
   const stateFromStores = obj.useStateFromStores(items, () => GuildStore.getGuild(guild.id));
   const tmp5 = closure_4(stateFromStores);
-  let obj2 = guild(11773);
+  let obj2 = guild(11794);
   const isAgeRestrictedServerSettingVisible = obj2.useIsAgeRestrictedServerSettingVisible(stateFromStores);
-  const obj3 = guild(11773);
+  const obj3 = guild(11794);
   const restrictedServerSettingNotice = obj3.useRestrictedServerSettingNotice(stateFromStores);
   let tmp10Result = null;
   if (isAgeRestrictedServerSettingVisible) {
     const obj4 = { spacing: nativeDefault.space.PX_8, children: items1 };
-    const Stack = tmp2(5845).Stack;
+    const Stack = tmp2(5854).Stack;
     const obj5 = { title: intl.string(guild(1114).t.YJlvBM), hasIcons: false, description: format(iyQQ62, obj6), children: closure_12(TableSwitchRow, obj8) };
-    const TableRowGroup = tmp2(7033).TableRowGroup;
+    const TableRowGroup = tmp2(7043).TableRowGroup;
     intl = tmp2(1114).intl;
     const intl2 = tmp2(1114).intl;
     format = intl2.format;
@@ -74,7 +74,7 @@ function GuildSettingsOwnerConfiguredContentLevel(guild) {
     iyQQ62 = tmp2(1114).t.iyQQ62;
     obj7 = HelpdeskUtilsDefault;
     obj8 = { label: intl3.string(guild(1114).t.N9xEJF), value: DEFAULT === constants4.AGE_RESTRICTED, onValueChange: tmp8, disabled: tmp5 };
-    TableSwitchRow = tmp2(7797).TableSwitchRow;
+    TableSwitchRow = tmp2(7807).TableSwitchRow;
     intl3 = tmp2(1114).intl;
     items1 = [closure_12(TableRowGroup, obj5, "filter-section"), ];
     let tmp12Result = null;
@@ -82,7 +82,7 @@ function GuildSettingsOwnerConfiguredContentLevel(guild) {
     const tmp12 = closure_12;
     if (null != restrictedServerSettingNotice) {
       const obj9 = { type: "info", message: restrictedServerSettingNotice, role: "none" };
-      tmp12Result = tmp12(tmp2(8183).InlineNotice, obj9);
+      tmp12Result = tmp12(tmp2(8198).InlineNotice, obj9);
     }
     items1[1] = tmp12Result;
     tmp10Result = tmp10(Stack, obj4);
@@ -182,10 +182,10 @@ class GuildSettingsModalModeration extends PureComponent {
         return authStore2(TableRadioRow, obj, "level-" + value);
       })
     };
-    const TableRadioGroup = self(7031).TableRadioGroup;
+    const TableRadioGroup = self(7041).TableRadioGroup;
     intl = self(1114).intl;
     intl2 = self(1114).intl;
-    let obj2 = self(17039);
+    let obj2 = self(17162);
     const features = guild.features;
     verificationLevelOptions = obj2.generateVerificationLevelOptions(features.has(constants.COMMUNITY));
     return closure_12(TableRadioGroup, obj, "level-section");
@@ -225,7 +225,7 @@ class GuildSettingsModalModeration extends PureComponent {
         return tmp(TableRadioRow, obj, "filter-" + value);
       })
     };
-    const TableRadioGroup = self(7031).TableRadioGroup;
+    const TableRadioGroup = self(7041).TableRadioGroup;
     intl = self(1114).intl;
     const intl2 = self(1114).intl;
     format = intl2.format;
@@ -233,7 +233,7 @@ class GuildSettingsModalModeration extends PureComponent {
     BI4ukC = self(1114).t.BI4ukC;
     const features = guild.features;
     obj3 = HelpdeskUtilsDefault;
-    const obj4 = self(17039);
+    const obj4 = self(17162);
     contentFilterOptions = obj4.generateContentFilterOptions(features.has(constants.COMMUNITY));
     return closure_12(TableRadioGroup, obj, "filter-section");
   }
@@ -251,7 +251,7 @@ class GuildSettingsModalModeration extends PureComponent {
     const obj = { contentContainerStyle: items, children: map1(Stack, obj2) };
     items = [{ paddingTop: 16 }, this.props.contentContainerStyle];
     const tmp = closure_15(this.context);
-    const Form = _mod8333.Form;
+    const Form = _mod8348.Form;
     obj2 = { style: tmp.stack, spacing: nativeDefault.space.PX_24, children: items1 };
     Stack = Stack_Stack.Stack;
     items1 = [this.renderVerificationLevelSection(), this.renderExplicitContentFilter(), ];

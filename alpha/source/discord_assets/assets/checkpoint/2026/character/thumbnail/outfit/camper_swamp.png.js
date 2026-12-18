@@ -1,8 +1,8 @@
-// Module ID: 6422
-// Function ID: 6423
+// Module ID: 6432
+// Function ID: 6433
 // Dependencies: [2]
 
-// Module 6422
+// Module 6432
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/outfit/camper_swamp.png.js");

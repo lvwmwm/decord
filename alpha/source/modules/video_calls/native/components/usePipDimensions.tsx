@@ -1,11 +1,11 @@
-// Module ID: 10040
-// Function ID: 10041
+// Module ID: 10056
+// Function ID: 10057
 // Name: usePipDimensions
-// Dependencies: [19, 10041, 1502, 9069, 2]
+// Dependencies: [19, 10057, 1502, 9084, 2]
 // Exports: default
 
-// Module 10040 (usePipDimensions)
-import DeviceOrientation from "DeviceOrientation" /* 9069 */;
+// Module 10056 (usePipDimensions)
+import DeviceOrientation from "DeviceOrientation" /* 9084 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -30,7 +30,7 @@ export default function usePipDimensions(forcedOrientation) {
     let tmp3 = width > height;
     let tmp7 = forcedOrientation === DeviceOrientation.OrientationType.LANDSCAPE;
     if (!tmp7) {
-      tmp7 = tmp3 && tmp4 !== tmp5(9069).OrientationType.PORTRAIT;
+      tmp7 = tmp3 && tmp4 !== tmp5(9084).OrientationType.PORTRAIT;
       tmp3 && forcedOrientation !== DeviceOrientation.OrientationType.PORTRAIT;
     }
     height = 96;

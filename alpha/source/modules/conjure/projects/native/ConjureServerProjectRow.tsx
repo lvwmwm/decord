@@ -1,14 +1,14 @@
-// Module ID: 19683
-// Function ID: 19684
+// Module ID: 19767
+// Function ID: 19768
 // Name: ConjureServerProjectRow
-// Dependencies: [19, 17, 21, 575, 5315, 14758, 7905, 19429, 12017, 5370, 1114, 4454, 5846, 1189, 9257, 10975, 6787, 18659, 2]
+// Dependencies: [19, 17, 21, 575, 5327, 14789, 7918, 19514, 12047, 5527, 1114, 4462, 5855, 1189, 9273, 10996, 6797, 18765, 2]
 
-// Module 19683 (ConjureServerProjectRow)
+// Module 19767 (ConjureServerProjectRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

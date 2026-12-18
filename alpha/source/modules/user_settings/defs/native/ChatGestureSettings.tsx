@@ -1,17 +1,17 @@
-// Module ID: 11971
-// Function ID: 11972
+// Module ID: 11992
+// Function ID: 11993
 // Name: ChatGestureSettings
-// Dependencies: [8571, 1071, 1198, 1114, 1259, 5143, 11972, 2]
+// Dependencies: [8586, 1071, 1198, 1114, 1259, 5155, 11993, 2]
 // Exports: getSwipeToReplySettingValue, useSwipeToReplySettingValue
 
-// Module 11971 (ChatGestureSettings)
+// Module 11992 (ChatGestureSettings)
 import intl4 from "intl" /* 1114 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import UserSettings from "UserSettings" /* 5143 */;
-import SettingsConstants from "SettingsConstants" /* 8571 */;
+import UserSettings from "UserSettings" /* 5155 */;
+import SettingsConstants from "SettingsConstants" /* 8586 */;
 import Constants from "Constants" /* 1071 */;
-import SettingBuilders from "SettingBuilders" /* 11972 */;
+import SettingBuilders from "SettingBuilders" /* 11993 */;
 import size from "module_2" /* 2 */;
 
 let c3;

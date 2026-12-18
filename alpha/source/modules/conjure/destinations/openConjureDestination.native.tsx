@@ -1,15 +1,15 @@
-// Module ID: 10920
-// Function ID: 10921
+// Module ID: 10938
+// Function ID: 10939
 // Name: openConjureDestination
-// Dependencies: [502, 8876, 5898, 10921, 5755, 10925, 2127, 2]
+// Dependencies: [502, 8891, 5907, 10939, 5764, 10943, 2127, 2]
 // Exports: canOpenConjureOverlay, canPinConjureAppToRail, openConjureDestination, openConjurePatchNotesEditor, openOwnProfileWidgets
 
-// Module 10920 (openConjureDestination)
+// Module 10938 (openConjureDestination)
 import asyncRequire from "asyncRequire" /* 2127 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5898 */;
-import Constants from "Constants" /* 8876 */;
-import openConjureDestinationShared from "openConjureDestinationShared" /* 10921 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5907 */;
+import Constants from "Constants" /* 8891 */;
+import openConjureDestinationShared from "openConjureDestinationShared" /* 10939 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 
@@ -40,5 +40,5 @@ export function openConjureDestination(destination, transitionToGuildFirst) {
 }
 export function openConjurePatchNotesEditor(editorProps) {
   const obj = ActionSheetActionCreatorsDefault;
-  obj.openLazy(asyncRequire(10925, dependencyMap.paths), "ConjurePublishNotesSheet", editorProps);
+  obj.openLazy(asyncRequire(10943, dependencyMap.paths), "ConjurePublishNotesSheet", editorProps);
 }

@@ -1,18 +1,18 @@
-// Module ID: 17858
-// Function ID: 17859
+// Module ID: 17976
+// Function ID: 17977
 // Name: HexagonCampaignAppIconSection
-// Dependencies: [19, 17, 5340, 21, 5315, 575, 5344, 16725, 6194, 5341, 5376, 1114, 4838, 5837, 5329, 5846, 16846, 5375, 16839, 16840, 17674, 6787, 7035, 16842, 2]
+// Dependencies: [19, 17, 5352, 21, 5327, 575, 5356, 16847, 6204, 5353, 5361, 1114, 4846, 5846, 5341, 5855, 16968, 5360, 16961, 16962, 17792, 6797, 7045, 16964, 2]
 // Exports: default
 
-// Module 17858 (HexagonCampaignAppIconSection)
+// Module 17976 (HexagonCampaignAppIconSection)
 import nativeDefault from "native" /* 575 */;
-import AppIconTypes from "AppIconTypes" /* 5341 */;
-import Text_Text from "Text/Text" /* 5846 */;
+import AppIconTypes from "AppIconTypes" /* 5353 */;
+import Text_Text from "Text/Text" /* 5855 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5340 */;
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5352 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -32,7 +32,7 @@ let obj5;
 let obj6;
 let tmp2;
 let unpackModuleId;
-const openHexagonCampaignLearnMore = tmp2(16842);
+const openHexagonCampaignLearnMore = tmp2(16964);
 ({ Pressable: closure_4, View: hasOwnProperty } = react_native);
 ({ HEXAGON_CAMPAIGN_NON_PREMIUM_CUTOFF_AT_MS: metroRequire, HEXAGON_CAMPAIGN_PREMIUM_CUTOFF_AT_MS: metroImportDefault, HexagonCampaignPerk: metroImportAll, HexagonCampaignPerkAvailability: c9 } = HexagonCampaignConstants);
 ({ jsx: c10, jsxs: unpackModuleId } = Fragment);
@@ -80,13 +80,13 @@ export default function HexagonCampaignAppIconSection(isPending) {
   const obj2 = onSelect(alwaysShowLinkDecorations[10]);
   const radioA11yNative = obj2.useRadioA11yNative({ selected: tmp8, busy: flag });
   const intl = onSelect(alwaysShowLinkDecorations[11]).intl;
-  const stringResult = intl.string(require("module_4838").JC4Pii);
+  const stringResult = intl.string(require("module_4846").JC4Pii);
   const obj3 = onSelect(alwaysShowLinkDecorations[13]);
   const token = obj3.useToken(require("native").colors.WHITE);
   alwaysShowLinkDecorations = react.useContext(onSelect(alwaysShowLinkDecorations[14]).AccessibilityPreferencesContext).alwaysShowLinkDecorations;
   const obj4 = { style: tmp.section, children: items1 };
   const obj5 = { style: tmp.header, children: items };
-  const obj6 = { variant: "body-sm/semibold", color: "text-subtle", children: intl2.string(require("module_4838")["2UCcmW"]) };
+  const obj6 = { variant: "body-sm/semibold", color: "text-subtle", children: intl2.string(require("module_4846")["2UCcmW"]) };
   let Text = onSelect(alwaysShowLinkDecorations[15]).Text;
   intl2 = onSelect(alwaysShowLinkDecorations[11]).intl;
   items = [closure_10(Text, obj6), ];
@@ -127,7 +127,7 @@ export default function HexagonCampaignAppIconSection(isPending) {
   items2[3] = tmp15Result2;
   items3 = [closure_10(ThemeContextProvider, obj8), ];
   const obj15 = { style: tmp.legal, children: closure_10(Text2, obj16) };
-  obj16 = { variant: "body-xs/medium", color: "text-muted", children: intl3.format(require("module_4838").y2YmJv, obj17) };
+  obj16 = { variant: "body-xs/medium", color: "text-muted", children: intl3.format(require("module_4846").y2YmJv, obj17) };
   Text2 = tmp2(tmp3[15]).Text;
   intl3 = tmp2(tmp3[11]).intl;
   obj17 = {

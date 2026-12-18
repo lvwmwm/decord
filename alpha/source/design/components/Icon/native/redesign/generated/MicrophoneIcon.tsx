@@ -1,14 +1,14 @@
-// Module ID: 12863
-// Function ID: 12864
+// Module ID: 12893
+// Function ID: 12894
 // Name: MicrophoneIcon
-// Dependencies: [19, 21, 575, 6041, 12864, 2]
+// Dependencies: [19, 21, 575, 6050, 12894, 2]
 // Exports: MicrophoneIcon
 
-// Module 12863 (MicrophoneIcon)
+// Module 12893 (MicrophoneIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6041 */;
-import AssetRegistry from "AssetRegistry" /* 12864 */;
+import BaseIconImage2 from "BaseIconImage" /* 6050 */;
+import AssetRegistry from "AssetRegistry" /* 12894 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

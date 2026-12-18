@@ -1,22 +1,22 @@
-// Module ID: 19390
-// Function ID: 19391
+// Module ID: 19476
+// Function ID: 19477
 // Name: ConjureViewPlacementSection
-// Dependencies: [19, 17, 21, 5315, 575, 7914, 5846, 1114, 4454, 5860, 9660, 6965, 10141, 15376, 7055, 19389, 8186, 6062, 2]
+// Dependencies: [19, 17, 21, 5327, 575, 7927, 5855, 1114, 4462, 5869, 9676, 6975, 10159, 15405, 7065, 19475, 8201, 6071, 2]
 // Exports: default
 
-// Module 19390 (ConjureViewPlacementSection)
+// Module 19476 (ConjureViewPlacementSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl8 from "intl" /* 1114 */;
-import _modDef4454 from "module_4454" /* 4454 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import components_Button_Button from "components/Button/Button" /* 5860 */;
-import TrashIcon from "TrashIcon" /* 6062 */;
-import TextInput_TextInput from "TextInput/TextInput" /* 7055 */;
-import ConjureViewsTypes from "ConjureViewsTypes" /* 7914 */;
+import _modDef4462 from "module_4462" /* 4462 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import components_Button_Button from "components/Button/Button" /* 5869 */;
+import TrashIcon from "TrashIcon" /* 6071 */;
+import TextInput_TextInput from "TextInput/TextInput" /* 7065 */;
+import ConjureViewsTypes from "ConjureViewsTypes" /* 7927 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -35,7 +35,7 @@ let obj7;
 let obj8;
 let obj9;
 let tmp2;
-const ChevronLargeDownIcon = tmp2(15376);
+const ChevronLargeDownIcon = tmp2(15405);
 function StatusRow(row) {
   let items1;
   let string;
@@ -56,14 +56,14 @@ function StatusRow(row) {
   const obj2 = { variant: "body-sm/medium", color: str, style: tmp.statusName, children: row.name };
   items1[0] = hasOwnProperty(Text, obj2);
   let str2 = "text-muted";
-  const Text2 = tmp6(5846).Text;
+  const Text2 = tmp6(5855).Text;
   if ("cant_add" === row.status) {
     str2 = "text-feedback-warning";
   }
   const obj3 = { variant: "body-xs/medium", color: str2, children: string("cant_add" === row.status ? tmp8.TK2mQq : tmp8.IvElKv) };
   const intl = tmp6(1114).intl;
   string = intl.string;
-  tmp8 = _modDef4454;
+  tmp8 = _modDef4462;
   items1[1] = hasOwnProperty(Text2, obj3);
   return tmp3(tmp4, obj);
 }
@@ -100,7 +100,7 @@ function ViewPicker(label) {
   label = choices.find((value) => value.value === dependencyMap);
   let obj = { style: tmp.pickerRow, children: items1 };
   let str = "text-strong";
-  const Text = label(5846).Text;
+  const Text = label(5855).Text;
   const tmp3 = closure_6;
   const tmp4 = disabled;
   const tmp6 = label;
@@ -133,7 +133,7 @@ function ViewPicker(label) {
       return hasOwnProperty(Button, obj);
     }
   };
-  items1[1] = label(tmp6(10141).ContextMenu, obj3);
+  items1[1] = label(tmp6(10159).ContextMenu, obj3);
   return tmp3(tmp4, obj);
 }
 function AppChannel(row) {
@@ -154,7 +154,7 @@ function AppChannel(row) {
   const trimmed = str.trim();
   if ("" === trimmed) {
     const intl = intl8.intl;
-    stringResult = intl.string(_modDef4454.xI4N6Q);
+    stringResult = intl.string(_modDef4462.xI4N6Q);
   } else {
     const _HermesInternal = HermesInternal;
     stringResult = "#" + trimmed;
@@ -168,7 +168,7 @@ function AppChannel(row) {
   }
   const obj = { style: tmp.channel, children: items1 };
   const obj2 = {
-    label: intl2.string(_modDef4454.RXXA5n),
+    label: intl2.string(_modDef4462.RXXA5n),
     value: row.name,
     onChange(arg0) {
       return placement.renameAppChannel(row.key, arg0);
@@ -183,7 +183,7 @@ function AppChannel(row) {
   items1 = [hasOwnProperty(TextInput, obj2), ];
   const obj3 = { style: tmp.channelFooter, children: items2 };
   const obj4 = { style: tmp.channelPicker, children: hasOwnProperty(ViewPicker, obj5) };
-  obj5 = { label: intl3.formatToPlainString(_modDef4454.oAyECS, { channel: stringResult }), choices: placement.channelChoices(row.view), value: row.view, missing: placement.isMissing(row.view), onChange: callback, disabled };
+  obj5 = { label: intl3.formatToPlainString(_modDef4462.oAyECS, { channel: stringResult }), choices: placement.channelChoices(row.view), value: row.view, missing: placement.isMissing(row.view), onChange: callback, disabled };
   intl3 = tmp13(1114).intl;
   items2 = [hasOwnProperty(View, obj4), , ];
   let tmp12Result = null;
@@ -199,7 +199,7 @@ function AppChannel(row) {
         disabled
       };
       ({ label: obj6.channelLabel, isPrivate: obj6.checked } = found);
-      tmp12Result = tmp12(tmp15(19389), obj7);
+      tmp12Result = tmp12(tmp15(19475), obj7);
     }
   }
   items2[1] = tmp12Result;
@@ -208,12 +208,12 @@ function AppChannel(row) {
     size: "sm",
     icon: hasOwnProperty(TrashIcon.TrashIcon, { size: "sm" }),
     disabled,
-    accessibilityLabel: intl4.formatToPlainString(_modDef4454.B3mNv4, { channel: stringResult }),
+    accessibilityLabel: intl4.formatToPlainString(_modDef4462.B3mNv4, { channel: stringResult }),
     onPress() {
       return placement.removeAppChannel(row.key);
     }
   };
-  const IconButton = tmp13(8186).IconButton;
+  const IconButton = tmp13(8201).IconButton;
   intl4 = tmp13(1114).intl;
   items2[2] = hasOwnProperty(IconButton, obj13);
   items1[1] = metroRequire(View, obj3);
@@ -265,11 +265,11 @@ export default function ConjureViewPlacementSection(placement) {
   if (!placement.personal) {
     let obj = { style: tmp.section, children: items1 };
     const obj2 = { style: tmp.heading, children: items };
-    const obj3 = { variant: "body-sm/medium", color: "text-subtle", accessibilityRole: "header", children: intl.string(require("module_4454")["zI+Y/G"]) };
+    const obj3 = { variant: "body-sm/medium", color: "text-subtle", accessibilityRole: "header", children: intl.string(require("module_4462")["zI+Y/G"]) };
     const Text = tmp2(tmp3[6]).Text;
     intl = tmp2(tmp3[7]).intl;
     items = [closure_5(Text, obj3), ];
-    const obj4 = { variant: "body-xs/normal", color: "text-muted", children: intl2.string(require("module_4454").yUT1lm) };
+    const obj4 = { variant: "body-xs/normal", color: "text-muted", children: intl2.string(require("module_4462").yUT1lm) };
     const Text2 = tmp2(tmp3[6]).Text;
     intl2 = tmp2(tmp3[7]).intl;
     items[1] = closure_5(Text2, obj4);
@@ -283,13 +283,13 @@ export default function ConjureViewPlacementSection(placement) {
     let tmp7Result = null;
     if (!placement.personal) {
       const obj6 = { style: tmp.appChannels, children: items2 };
-      const obj7 = { variant: "body-sm/medium", color: "text-default", accessibilityRole: "header", children: intl3.string(require("module_4454")["8NKFKk"]) };
+      const obj7 = { variant: "body-sm/medium", color: "text-default", accessibilityRole: "header", children: intl3.string(require("module_4462")["8NKFKk"]) };
       const Text3 = tmp2(tmp3[6]).Text;
       intl3 = tmp2(tmp3[7]).intl;
       items2 = [closure_5(Text3, obj7), , , , , ];
       let tmp9Result3 = null;
       if (0 === draft.appChannels.length) {
-        const obj8 = { variant: "body-xs/normal", color: "text-muted", children: intl4.string(require("module_4454")["62VVHK"]) };
+        const obj8 = { variant: "body-xs/normal", color: "text-muted", children: intl4.string(require("module_4462")["62VVHK"]) };
         const Text4 = tmp2(tmp3[6]).Text;
         intl4 = tmp2(tmp3[7]).intl;
         tmp9Result3 = tmp9(Text4, obj8);
@@ -306,14 +306,14 @@ export default function ConjureViewPlacementSection(placement) {
       });
       let tmp9Result4 = null;
       if (placement.hasExistingAppChannel) {
-        const obj9 = { variant: "body-xs/normal", color: "text-muted", children: intl5.string(require("module_4454").AMgl7V) };
+        const obj9 = { variant: "body-xs/normal", color: "text-muted", children: intl5.string(require("module_4462").AMgl7V) };
         const Text5 = tmp2(tmp3[6]).Text;
         intl5 = tmp2(tmp3[7]).intl;
         tmp9Result4 = tmp9(Text5, obj9);
       }
       items2[4] = tmp9Result4;
       const obj10 = { style: tmp.addRow, children: items3 };
-      const obj11 = { variant: "secondary", size: "sm", text: intl6.string(require("module_4454")["3g7BVY"]), icon: closure_5(placement(disabled[10]).PlusSmallIcon, { size: "xs" }), disabled, onPress: placement.addAppChannel };
+      const obj11 = { variant: "secondary", size: "sm", text: intl6.string(require("module_4462")["3g7BVY"]), icon: closure_5(placement(disabled[10]).PlusSmallIcon, { size: "xs" }), disabled, onPress: placement.addAppChannel };
       const Button = tmp2(tmp3[9]).Button;
       intl6 = tmp2(tmp3[7]).intl;
       if (!disabled) {

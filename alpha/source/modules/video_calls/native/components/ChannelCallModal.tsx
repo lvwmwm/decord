@@ -1,26 +1,26 @@
-// Module ID: 10020
-// Function ID: 10021
+// Module ID: 10036
+// Function ID: 10037
 // Name: ChannelCallModal
-// Dependencies: [32, 19, 5505, 5167, 10014, 10015, 10021, 1071, 21, 10018, 10022, 5487, 10032, 14513, 10029, 14514, 1661, 1714, 5912, 14715, 504, 1502, 10023, 14716, 7752, 7779, 14727, 9218, 7109, 11009, 2]
+// Dependencies: [32, 19, 5507, 5179, 10030, 10031, 10037, 1071, 21, 10034, 10038, 5472, 10048, 14544, 10045, 14545, 1661, 1714, 5921, 14746, 504, 1502, 10039, 14747, 7762, 7789, 14758, 9234, 7119, 11030, 2]
 
-// Module 10020 (ChannelCallModal)
+// Module 10036 (ChannelCallModal)
 import Constants2 from "Constants" /* 1071 */;
 import _mod1714 from "module_1714" /* 1714 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5487 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9218 */;
-import ChannelCallConstants from "ChannelCallConstants" /* 10015 */;
-import VoiceChatHooks from "VoiceChatHooks" /* 10018 */;
-import RevealProvider from "RevealProvider" /* 10022 */;
-import CameraPreviewDefault from "CameraPreview" /* 10032 */;
-import ChannelCallModalManagerDefault from "ChannelCallModalManager" /* 14513 */;
-import ChannelCallNavigatorDefault from "ChannelCallNavigator" /* 14514 */;
-import RouteManagerUtils from "RouteManagerUtils" /* 14716 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5472 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9234 */;
+import ChannelCallConstants from "ChannelCallConstants" /* 10031 */;
+import VoiceChatHooks from "VoiceChatHooks" /* 10034 */;
+import RevealProvider from "RevealProvider" /* 10038 */;
+import CameraPreviewDefault from "CameraPreview" /* 10048 */;
+import ChannelCallModalManagerDefault from "ChannelCallModalManager" /* 14544 */;
+import ChannelCallNavigatorDefault from "ChannelCallNavigator" /* 14545 */;
+import RouteManagerUtils from "RouteManagerUtils" /* 14747 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5505 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import ChannelCallStore from "ChannelCallStore" /* 10014 */;
-import Constants from "Constants" /* 10021 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5507 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import ChannelCallStore from "ChannelCallStore" /* 10030 */;
+import Constants from "Constants" /* 10037 */;
 import Fragment from "Fragment" /* 21 */;
 import size_mod from "module_2" /* 2 */;
 

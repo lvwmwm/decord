@@ -1,13 +1,13 @@
-// Module ID: 8017
-// Function ID: 8018
+// Module ID: 8031
+// Function ID: 8032
 // Name: TwoWayLinkStepHeader
-// Dependencies: [19, 21, 5846, 1114, 2]
+// Dependencies: [19, 21, 5855, 1114, 2]
 // Exports: TwoWayLinkStepHeader
 
-// Module 8017 (TwoWayLinkStepHeader)
+// Module 8031 (TwoWayLinkStepHeader)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
-import Text_Text from "Text/Text" /* 5846 */;
+import Text_Text from "Text/Text" /* 5855 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

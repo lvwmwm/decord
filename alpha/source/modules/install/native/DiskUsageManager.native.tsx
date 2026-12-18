@@ -1,17 +1,17 @@
-// Module ID: 17901
-// Function ID: 17902
+// Module ID: 18019
+// Function ID: 18020
 // Name: DiskUsageManager
-// Dependencies: [5, 1391, 1071, 3, 1360, 510, 11165, 1382, 17902, 1259, 9848, 7705, 11110, 11111, 2]
+// Dependencies: [5, 1391, 1071, 3, 1360, 510, 11186, 1382, 18020, 1259, 9864, 7715, 11131, 11132, 2]
 
-// Module 17901 (DiskUsageManager)
+// Module 18019 (DiskUsageManager)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 1360 */;
-import BackgroundTaskManagerDefault from "BackgroundTaskManager" /* 11165 */;
-import react_nativeDefault from "react-native" /* 17902 */;
+import BackgroundTaskManagerDefault from "BackgroundTaskManager" /* 11186 */;
+import react_nativeDefault from "react-native" /* 18020 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserStore from "UserStore" /* 1391 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7705 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7715 */;
 import size_mod from "module_2" /* 2 */;
 
 let c2, c3, c5, c6, closure_3;

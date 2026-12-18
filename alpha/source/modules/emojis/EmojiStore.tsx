@@ -1,9 +1,9 @@
-// Module ID: 6203
-// Function ID: 6204
+// Module ID: 6213
+// Function ID: 6214
 // Name: EmojiStore
-// Dependencies: [32, 5, 5744, 5270, 2198, 1234, 5228, 5169, 5222, 5179, 6182, 1391, 6204, 5266, 6205, 1394, 1071, 6206, 1081, 5261, 5269, 11, 12, 1088, 5194, 5214, 10, 6207, 572, 5538, 38, 5893, 1258, 6208, 6209, 6241, 5238, 2177, 504, 5265, 5264, 2]
+// Dependencies: [32, 5, 5753, 5282, 2198, 1234, 5240, 5181, 5234, 5191, 6192, 1391, 6214, 5278, 6215, 1394, 1071, 6216, 1081, 5273, 5281, 11, 12, 1088, 5206, 5226, 10, 6217, 572, 5543, 38, 5902, 1258, 6218, 6219, 6251, 5250, 2177, 504, 5277, 5276, 2]
 
-// Module 6203 (EmojiStore)
+// Module 6213 (EmojiStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -11,36 +11,36 @@ import Constants from "Constants" /* 1071 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import _modDef2177 from "module_2177" /* 2177 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 5194 */;
-import TryLoad from "TryLoad" /* 5214 */;
-import PremiumRoleUtils from "PremiumRoleUtils" /* 5238 */;
-import EmojiTypes from "EmojiTypes" /* 5264 */;
-import EmojiUtilsDefault from "EmojiUtils" /* 5265 */;
-import RoleSubscriptionEmojiUtils from "RoleSubscriptionEmojiUtils" /* 5269 */;
-import RegexUtilsDefault from "RegexUtils" /* 5893 */;
-import EmojiPickerConstants from "EmojiPickerConstants" /* 6206 */;
-import dedupeEmojisByNameOrIdDefault from "dedupeEmojisByNameOrId" /* 6208 */;
-import EmojiTermsDefault from "EmojiTerms" /* 6209 */;
-import IAPEligibility from "IAPEligibility" /* 6241 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5206 */;
+import TryLoad from "TryLoad" /* 5226 */;
+import PremiumRoleUtils from "PremiumRoleUtils" /* 5250 */;
+import EmojiTypes from "EmojiTypes" /* 5276 */;
+import EmojiUtilsDefault from "EmojiUtils" /* 5277 */;
+import RoleSubscriptionEmojiUtils from "RoleSubscriptionEmojiUtils" /* 5281 */;
+import RegexUtilsDefault from "RegexUtils" /* 5902 */;
+import EmojiPickerConstants from "EmojiPickerConstants" /* 6216 */;
+import dedupeEmojisByNameOrIdDefault from "dedupeEmojisByNameOrId" /* 6218 */;
+import EmojiTermsDefault from "EmojiTerms" /* 6219 */;
+import IAPEligibility from "IAPEligibility" /* 6251 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ExperimentStore from "ExperimentStore" /* 5744 */;
-import SubscriptionRoleStore from "SubscriptionRoleStore" /* 5270 */;
+import ExperimentStore from "ExperimentStore" /* 5753 */;
+import SubscriptionRoleStore from "SubscriptionRoleStore" /* 5282 */;
 import LocaleStore from "LocaleStore" /* 2198 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
-import GuildMemberStore from "GuildMemberStore" /* 5228 */;
-import GuildMembershipStore from "GuildMembershipStore" /* 5169 */;
-import GuildRoleStore from "GuildRoleStore" /* 5222 */;
-import GuildStore from "GuildStore" /* 5179 */;
-import SortedGuildStore from "SortedGuildStore" /* 6182 */;
+import GuildMemberStore from "GuildMemberStore" /* 5240 */;
+import GuildMembershipStore from "GuildMembershipStore" /* 5181 */;
+import GuildRoleStore from "GuildRoleStore" /* 5234 */;
+import GuildStore from "GuildStore" /* 5191 */;
+import SortedGuildStore from "SortedGuildStore" /* 6192 */;
 import UserStore from "UserStore" /* 1391 */;
-import RawGuildEmojiStore from "RawGuildEmojiStore" /* 6204 */;
-import EmojiPackStore from "EmojiPackStore" /* 5266 */;
-import TopEmojiStore from "TopEmojiStore" /* 6205 */;
+import RawGuildEmojiStore from "RawGuildEmojiStore" /* 6214 */;
+import EmojiPackStore from "EmojiPackStore" /* 5278 */;
+import TopEmojiStore from "TopEmojiStore" /* 6215 */;
 import EmojiConstants from "EmojiConstants" /* 1394 */;
-import UnicodeEmojis from "UnicodeEmojis" /* 5261 */;
+import UnicodeEmojis from "UnicodeEmojis" /* 5273 */;
 import SnowflakeUtils from "SnowflakeUtils" /* 11 */;
-import Frecency_mod from "Frecency" /* 5538 */;
+import Frecency_mod from "Frecency" /* 5543 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -1145,7 +1145,7 @@ class EmojiStore extends PersistedStore {
     let closure_2;
     let closure_0 = intention;
     let formatted = query.toLowerCase();
-    obj = formatted(5893);
+    obj = formatted(5902);
     const escapeResult = obj.escape(formatted);
     let orderByResult = locked;
     const tmp2 = formatted;

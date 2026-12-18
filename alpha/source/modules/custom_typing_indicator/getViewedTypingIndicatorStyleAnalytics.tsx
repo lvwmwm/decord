@@ -1,12 +1,12 @@
-// Module ID: 13188
-// Function ID: 13189
+// Module ID: 13218
+// Function ID: 13219
 // Name: getViewedTypingIndicatorStyleAnalytics
-// Dependencies: [1391, 13189, 12324, 2]
+// Dependencies: [1391, 13219, 12354, 2]
 // Exports: default
 
-// Module 13188 (getViewedTypingIndicatorStyleAnalytics)
-import PremiumPerkGates from "PremiumPerkGates" /* 12324 */;
-import CustomTypingIndicatorAnalytics from "CustomTypingIndicatorAnalytics" /* 13189 */;
+// Module 13218 (getViewedTypingIndicatorStyleAnalytics)
+import PremiumPerkGates from "PremiumPerkGates" /* 12354 */;
+import CustomTypingIndicatorAnalytics from "CustomTypingIndicatorAnalytics" /* 13219 */;
 import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
 

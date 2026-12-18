@@ -1,9 +1,9 @@
-// Module ID: 5167
-// Function ID: 5168
+// Module ID: 5179
+// Function ID: 5180
 // Name: ChannelStore
-// Dependencies: [32, 5, 5168, 5170, 502, 5179, 1391, 1071, 5173, 3, 1258, 5194, 5214, 5215, 572, 5216, 10, 11, 5217, 12, 5187, 504, 2]
+// Dependencies: [32, 5, 5180, 5182, 502, 5191, 1391, 1071, 5185, 3, 1258, 5206, 5226, 5227, 572, 5228, 10, 11, 5229, 12, 5199, 504, 2]
 
-// Module 5167 (ChannelStore)
+// Module 5179 (ChannelStore)
 import LoggerDefault from "Logger" /* 3 */;
 import AppStartPerformanceDefault from "AppStartPerformance" /* 10 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
@@ -11,18 +11,18 @@ import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import ChannelConstants from "ChannelConstants" /* 5173 */;
-import PseudoGuildLookup from "PseudoGuildLookup" /* 5187 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 5194 */;
-import ChannelReaderDefault from "ChannelReader" /* 5215 */;
-import deserializeChannels from "deserializeChannels" /* 5216 */;
-import isChangelogUserDefault from "isChangelogUser" /* 5217 */;
+import ChannelConstants from "ChannelConstants" /* 5185 */;
+import PseudoGuildLookup from "PseudoGuildLookup" /* 5199 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5206 */;
+import ChannelReaderDefault from "ChannelReader" /* 5227 */;
+import deserializeChannels from "deserializeChannels" /* 5228 */;
+import isChangelogUserDefault from "isChangelogUser" /* 5229 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import BasicChannelCacheStore from "BasicChannelCacheStore" /* 5168 */;
-import ChannelRecord from "ChannelRecord" /* 5170 */;
+import BasicChannelCacheStore from "BasicChannelCacheStore" /* 5180 */;
+import ChannelRecord from "ChannelRecord" /* 5182 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildStore from "GuildStore" /* 5179 */;
+import GuildStore from "GuildStore" /* 5191 */;
 import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
 
@@ -36,7 +36,7 @@ let metroImportAll;
 let metroImportDefault;
 let metroRequire;
 let unpackModuleId;
-const f90365 = (item) => isChangelogUserDefault(item);
+const f90563 = (item) => isChangelogUserDefault(item);
 function ensureGuildLoaded(guild_id, Full, getBasicChannel) {
   let arr;
   let tmp41;
@@ -198,7 +198,7 @@ function setChannel(isPrivate) {
     } else {
       delete closure_32[id3];
       const recipients = isPrivate.recipients;
-      if (null == recipients.find(f90365)) {
+      if (null == recipients.find(f90563)) {
         closure_21[isPrivate.id] = isPrivate;
         if (isPrivate.type === ChannelTypes.DM) {
           closure_25[isPrivate.getRecipientId()] = isPrivate.id;
@@ -207,22 +207,22 @@ function setChannel(isPrivate) {
       }
     }
   } else if (isPrivate.isThread()) {
-    let nsfw;
+    let isNSFWResult;
     ({ id: id2, merge } = isPrivate);
-    const tmp13 = closure_23;
+    const tmp12 = closure_23;
     if (closure_19[isPrivate.parent_id] != null) {
-      nsfw = tmp12.nsfw;
+      isNSFWResult = obj3.isNSFW();
     }
-    const obj2 = { nsfw: true === nsfw, parentChannelThreadType: type };
+    const obj2 = { nsfw: true === isNSFWResult, parentChannelThreadType: type };
     type = undefined;
     if (closure_19[isPrivate.parent_id] != null) {
-      type = tmp12.type;
+      type = obj3.type;
     }
-    tmp13[id2] = merge(obj2);
+    tmp12[id2] = merge(obj2);
     if (isPrivate.isScheduledForDeletion()) {
-      const obj3 = { type: "THREAD_DELETE", channel: isPrivate };
-      const obj4 = DispatcherDefault;
-      obj4.dispatch(obj3);
+      const obj4 = { type: "THREAD_DELETE", channel: isPrivate };
+      const obj5 = DispatcherDefault;
+      obj5.dispatch(obj4);
     }
   } else if (metroImportAll.has(isPrivate.type)) {
     ({ id, guild_id } = isPrivate);
@@ -241,12 +241,12 @@ function setChannel(isPrivate) {
     }
     tmp6[guild_id] = num + 1;
     if (null != isPrivate.linkedLobby) {
-      let obj5 = closure_24[guild_id];
+      let obj6 = closure_24[guild_id];
       const tmp9 = closure_24;
-      if (obj5 == null) {
-        obj5 = {};
+      if (obj6 == null) {
+        obj6 = {};
       }
-      tmp9[guild_id] = obj5;
+      tmp9[guild_id] = obj6;
       closure_24[guild_id][id] = isPrivate;
     } else if (closure_24[guild_id] != null) {
       delete closure_24[guild_id][id];
@@ -255,7 +255,7 @@ function setChannel(isPrivate) {
 }
 function setPrivateChannel(recipients) {
   recipients = recipients.recipients;
-  if (null != recipients.find(f90365)) {
+  if (null != recipients.find(f90563)) {
     return false;
   } else {
     closure_21[recipients.id] = recipients;
@@ -269,22 +269,22 @@ function setThread(isScheduledForDeletion) {
   let id;
   let merge;
   let type;
-  let nsfw;
+  let isNSFWResult;
   ({ id, merge } = isScheduledForDeletion);
-  const tmp2 = closure_23;
+  const tmp = closure_23;
   if (closure_19[isScheduledForDeletion.parent_id] != null) {
-    nsfw = tmp.nsfw;
+    isNSFWResult = obj.isNSFW();
   }
-  const obj = { nsfw: true === nsfw, parentChannelThreadType: type };
+  const obj2 = { nsfw: true === isNSFWResult, parentChannelThreadType: type };
   type = undefined;
   if (closure_19[isScheduledForDeletion.parent_id] != null) {
-    type = tmp.type;
+    type = obj.type;
   }
-  tmp2[id] = merge(obj);
+  tmp[id] = merge(obj2);
   if (isScheduledForDeletion.isScheduledForDeletion()) {
-    const obj3 = { type: "THREAD_DELETE", channel: isScheduledForDeletion };
-    const obj2 = DispatcherDefault;
-    obj2.dispatch(obj3);
+    const obj4 = { type: "THREAD_DELETE", channel: isScheduledForDeletion };
+    const obj3 = DispatcherDefault;
+    obj3.dispatch(obj4);
   }
 }
 function setGuildChannel(item10028) {
@@ -501,22 +501,22 @@ function addThreadIfMissing(id) {
   const hasItem = null != id && !(id.id in closure_23) && set3.has(id.type);
   if (hasItem) {
     const obj = metroRequire(id);
-    let nsfw;
+    let isNSFWResult;
     ({ id, merge } = obj);
-    const tmp7 = closure_23;
+    const tmp6 = closure_23;
     if (closure_19[obj.parent_id] != null) {
-      nsfw = tmp6.nsfw;
+      isNSFWResult = obj2.isNSFW();
     }
-    const obj2 = { nsfw: true === nsfw, parentChannelThreadType: type };
+    const obj3 = { nsfw: true === isNSFWResult, parentChannelThreadType: type };
     type = undefined;
     if (closure_19[obj.parent_id] != null) {
-      type = tmp6.type;
+      type = obj2.type;
     }
-    tmp7[id] = merge(obj2);
+    tmp6[id] = merge(obj3);
     if (obj.isScheduledForDeletion()) {
-      const obj4 = { type: "THREAD_DELETE", channel: obj };
-      const obj3 = DispatcherDefault;
-      obj3.dispatch(obj4);
+      const obj5 = { type: "THREAD_DELETE", channel: obj };
+      const obj4 = DispatcherDefault;
+      obj4.dispatch(obj5);
     }
   }
 }
@@ -608,7 +608,7 @@ class ChannelLoader {
         dependencyMap = closure_31;
         let tmp7 = _asyncToGenerator;
         let str = "loadChannels";
-        const tmpResult = tmp(5214);
+        const tmpResult = tmp(5226);
         return tmpResult.tryLoadOrResetCacheGatewayAsync("loadChannels", _asyncToGenerator(async (arg0, value) => {
           let closure_1;
           if (c7 === 2) {
@@ -1119,18 +1119,18 @@ let obj = {
     let tmp3;
     ({ channels, channels: channels2 } = arg0);
     const someResult = channels.some((id) => {
-      const tmp = getChannel(id.id);
-      let nsfw1;
-      const nsfw = id.nsfw;
-      if (tmp != null) {
-        nsfw1 = tmp.nsfw;
+      const obj = getChannel(id.id);
+      let isNSFWResult1;
+      const isNSFWResult = id.isNSFW();
+      if (obj != null) {
+        isNSFWResult1 = obj.isNSFW();
       }
-      let tmp3 = nsfw !== nsfw1;
+      let tmp3 = isNSFWResult !== isNSFWResult1;
       if (!tmp3) {
         let type1;
         const type = id.type;
-        if (tmp != null) {
-          type1 = tmp.type;
+        if (obj != null) {
+          type1 = obj.type;
         }
         tmp3 = type !== type1;
       }

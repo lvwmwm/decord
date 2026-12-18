@@ -1,12 +1,12 @@
-// Module ID: 13454
-// Function ID: 13455
+// Module ID: 13477
+// Function ID: 13478
 // Name: useVoiceMessageBottomInset
-// Dependencies: [19, 7438, 6790, 11802, 1661, 5857, 11815, 2]
+// Dependencies: [19, 7448, 6800, 11823, 1661, 5866, 11836, 2]
 // Exports: default
 
-// Module 13454 (useVoiceMessageBottomInset)
-import spring_spring from "spring/spring" /* 5857 */;
-import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 11815 */;
+// Module 13477 (useVoiceMessageBottomInset)
+import spring_spring from "spring/spring" /* 5866 */;
+import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 11836 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -21,9 +21,9 @@ export default function useVoiceMessageBottomInset() {
   let tmp5;
   let tmp6;
   let tmp7;
-  const insets = sharedValue(7438)({ includeCustomKeyboardHeight: true, includeKeyboardHeight: true }).insets;
-  const tmp = sharedValue(6790)(insets.bottom);
-  let obj = channelDockHeight(11802);
+  const insets = sharedValue(7448)({ includeCustomKeyboardHeight: true, includeKeyboardHeight: true }).insets;
+  const tmp = sharedValue(6800)(insets.bottom);
+  let obj = channelDockHeight(11823);
   channelDockHeight = obj.useChannelDockHeight();
   const obj2 = channelDockHeight(1661);
   sharedValue = obj2.useSharedValue(channelDockHeight);

@@ -1,9 +1,9 @@
-// Module ID: 12641
-// Function ID: 12642
+// Module ID: 12671
+// Function ID: 12672
 // Name: SelectActionComponentViewNativeComponent
 // Dependencies: [17, 106, 65, 2]
 
-// Module 12641 (SelectActionComponentViewNativeComponent)
+// Module 12671 (SelectActionComponentViewNativeComponent)
 import react_native from "react-native" /* 17 */;
 import DynamicallyInjectedByGestureHandler from "DynamicallyInjectedByGestureHandler" /* 106 */;
 import module_65 from "module_65" /* 65 */;

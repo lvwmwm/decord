@@ -1,12 +1,12 @@
-// Module ID: 8573
-// Function ID: 8574
+// Module ID: 8588
+// Function ID: 8589
 // Name: useUserCommunicationDisabled
-// Dependencies: [5228, 1391, 504, 5235, 2]
+// Dependencies: [5240, 1391, 504, 5247, 2]
 // Exports: default, useCurrentUserCommunicationDisabled, userCommunicationDisabled
 
-// Module 8573 (useUserCommunicationDisabled)
-import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5235 */;
-import GuildMemberStore from "GuildMemberStore" /* 5228 */;
+// Module 8588 (useUserCommunicationDisabled)
+import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5247 */;
+import GuildMemberStore from "GuildMemberStore" /* 5240 */;
 import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
 
@@ -43,7 +43,7 @@ export default function useUserCommunicationDisabled(arg0, arg1) {
     prop = null;
   }
   const items2 = [prop, ];
-  const tmpResult = tmp(5235);
+  const tmpResult = tmp(5247);
   items2[1] = tmpResult.isMemberCommunicationDisabled(stateFromStores);
   return items2;
 };
@@ -82,7 +82,7 @@ export function useCurrentUserCommunicationDisabled(guild_id) {
     prop = null;
   }
   const items3 = [prop, ];
-  const tmpResult2 = tmp(5235);
+  const tmpResult2 = tmp(5247);
   items3[1] = tmpResult2.isMemberCommunicationDisabled(stateFromStores1);
   return items3;
 }

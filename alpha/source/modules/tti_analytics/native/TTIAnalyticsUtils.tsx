@@ -1,31 +1,31 @@
-// Module ID: 9848
-// Function ID: 9849
+// Module ID: 9864
+// Function ID: 9865
 // Name: TTIAnalyticsUtils
-// Dependencies: [32, 5, 9849, 5744, 1194, 502, 5167, 1364, 1071, 9920, 5173, 21, 5272, 5652, 1272, 1381, 3, 5488, 5487, 9921, 10, 1245, 1259, 9922, 9924, 9, 1088, 9925, 1376, 1382, 9926, 9928, 5754, 5878, 2127, 2]
+// Dependencies: [32, 5, 9865, 5753, 1194, 502, 5179, 1364, 1071, 9936, 5185, 21, 5284, 5657, 1272, 1381, 3, 5473, 5472, 9937, 10, 1245, 1259, 9938, 9940, 9, 1088, 9941, 1376, 1382, 9942, 9944, 5763, 5887, 2127, 2]
 // Exports: currentLoadId, getLastTrackedAppUiViewed2Properties, trackAppLaunchCompleted, trackAppOpened, trackAppUIViewed
 
-// Module 9848 (TTIAnalyticsUtils)
+// Module 9864 (TTIAnalyticsUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import AppStartPerformanceDefault from "AppStartPerformance" /* 10 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import ChannelConstants from "ChannelConstants" /* 5173 */;
-import DeviceUtils from "DeviceUtils" /* 5272 */;
-import RootNavigationRef from "RootNavigationRef" /* 5488 */;
-import getMediaPerformanceClassDefault from "getMediaPerformanceClass" /* 5652 */;
-import AcceptInviteConstants from "AcceptInviteConstants" /* 9920 */;
-import react_nativeDefault from "react-native" /* 9921 */;
-import AppStartInfo2 from "AppStartInfo" /* 9922 */;
-import DidBackgroundAppNativeExperimentDefault from "DidBackgroundAppNativeExperiment" /* 9925 */;
+import ChannelConstants from "ChannelConstants" /* 5185 */;
+import DeviceUtils from "DeviceUtils" /* 5284 */;
+import RootNavigationRef from "RootNavigationRef" /* 5473 */;
+import getMediaPerformanceClassDefault from "getMediaPerformanceClass" /* 5657 */;
+import AcceptInviteConstants from "AcceptInviteConstants" /* 9936 */;
+import react_nativeDefault from "react-native" /* 9937 */;
+import AppStartInfo2 from "AppStartInfo" /* 9938 */;
+import DidBackgroundAppNativeExperimentDefault from "DidBackgroundAppNativeExperiment" /* 9941 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import CacheStore from "CacheStore" /* 9849 */;
-import ExperimentStore from "ExperimentStore" /* 5744 */;
+import CacheStore from "CacheStore" /* 9865 */;
+import ExperimentStore from "ExperimentStore" /* 5753 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
 import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1364 */;
 import v1 from "v1" /* 1272 */;
 import react_native from "react-native" /* 1381 */;
@@ -34,7 +34,7 @@ import size from "module_2" /* 2 */;
 let c6, c7, c8;
 
 let tmp;
-const NavigationRouteUtils = tmp(5487);
+const NavigationRouteUtils = tmp(5472);
 function getDeviceMetadata() {
   let obj2;
   let obj3;

@@ -1,17 +1,17 @@
-// Module ID: 21208
-// Function ID: 21209
+// Module ID: 21254
+// Function ID: 21255
 // Name: GuildRoleSubscriptionTierTemplateUtils
-// Dependencies: [1092, 6888, 6908, 6906, 6896, 6895, 6903, 2]
+// Dependencies: [1092, 6898, 6918, 6916, 6906, 6905, 6913, 2]
 // Exports: getPrivateChannelIconComponent
 
-// Module 21208 (GuildRoleSubscriptionTierTemplateUtils)
+// Module 21254 (GuildRoleSubscriptionTierTemplateUtils)
 import ChannelTypes from "ChannelTypes" /* 1092 */;
-import TextLockIcon from "TextLockIcon" /* 6888 */;
-import ImageLockIcon from "ImageLockIcon" /* 6895 */;
-import ForumLockIcon from "ForumLockIcon" /* 6896 */;
-import AnnouncementsLockIcon from "AnnouncementsLockIcon" /* 6903 */;
-import StageLockIcon from "StageLockIcon" /* 6906 */;
-import VoiceLockIcon from "VoiceLockIcon" /* 6908 */;
+import TextLockIcon from "TextLockIcon" /* 6898 */;
+import ImageLockIcon from "ImageLockIcon" /* 6905 */;
+import ForumLockIcon from "ForumLockIcon" /* 6906 */;
+import AnnouncementsLockIcon from "AnnouncementsLockIcon" /* 6913 */;
+import StageLockIcon from "StageLockIcon" /* 6916 */;
+import VoiceLockIcon from "VoiceLockIcon" /* 6918 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_role_subscriptions/native/guild_settings/tier_templates/GuildRoleSubscriptionTierTemplateUtils.tsx");

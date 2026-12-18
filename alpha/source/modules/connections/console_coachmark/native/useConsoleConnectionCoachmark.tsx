@@ -1,14 +1,14 @@
-// Module ID: 19930
-// Function ID: 19931
+// Module ID: 20015
+// Function ID: 20016
 // Name: useConsoleConnectionCoachmark
-// Dependencies: [32, 19, 5164, 19931, 9809, 5151, 1114, 575, 5755, 19932, 2127, 19934, 2]
+// Dependencies: [32, 19, 5176, 20016, 9825, 5163, 1114, 575, 5764, 20017, 2127, 20019, 2]
 // Exports: useConsoleConnectionCoachmark
 
-// Module 19930 (useConsoleConnectionCoachmark)
+// Module 20015 (useConsoleConnectionCoachmark)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5164 */;
-import _modDef19934 from "module_19934" /* 19934 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5176 */;
+import _modDef20019 from "module_20019" /* 20019 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -32,7 +32,7 @@ export function useConsoleConnectionCoachmark(disabled) {
   if (isConsoleConnectionCoachmarkEligible) {
     let items;
     if (!disabled) {
-      items = [tmp(5151).DismissibleContent.CONSOLE_CONNECTION_COACHMARK];
+      items = [tmp(5163).DismissibleContent.CONSOLE_CONNECTION_COACHMARK];
     }
     const tmp7 = _slicedToArray(tmp5(items), 2);
     _require = tmp8;

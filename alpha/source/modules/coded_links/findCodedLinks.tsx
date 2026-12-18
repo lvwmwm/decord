@@ -1,27 +1,27 @@
-// Module ID: 5944
-// Function ID: 5945
+// Module ID: 5953
+// Function ID: 5954
 // Name: findCodedLinks
-// Dependencies: [5945, 1071, 1073, 5893, 1385, 5948, 5949, 1379, 5950, 5946, 5956, 5961, 5963, 5967, 5964, 5968, 5969, 5970, 2]
+// Dependencies: [5954, 1071, 1073, 5902, 1385, 5957, 5958, 1379, 5959, 5955, 5965, 5970, 5972, 5976, 5973, 5977, 5978, 5979, 2]
 // Exports: containsCodedLink, default, findCodedLink, isSuspiciousCodedLink, parseGameOrganizationInviteCode, parseGameServerShareCode, parseQuestsEmbedCode, parseUserProfileEmbedCode, parseUserWishlistCodedLink, remainingPathFromDiscordHostMatch, tryParseSocialLayerStorefrontPath
 
-// Module 5944 (findCodedLinks)
+// Module 5953 (findCodedLinks)
 import Constants from "Constants" /* 1071 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import BuildOverrideUtils from "BuildOverrideUtils" /* 1379 */;
 import urlParse from "urlParse" /* 1385 */;
-import InviteCodeUtils from "InviteCodeUtils" /* 5946 */;
-import CodedLink from "CodedLink" /* 5948 */;
-import findCodedLinkUrlsDefault from "findCodedLinkUrls" /* 5949 */;
-import ExperimentEmbedUtils from "ExperimentEmbedUtils" /* 5950 */;
-import InviteTypeUtils from "InviteTypeUtils" /* 5956 */;
-import Authorize from "Authorize" /* 5961 */;
-import _mod5964 from "module_5964" /* 5964 */;
-import _slicedToArray from "_slicedToArray" /* 5967 */;
-import storefrontCodedLink2 from "storefrontCodedLink" /* 5968 */;
-import conjureProjectLink from "conjureProjectLink" /* 5969 */;
-import UnicodeSanitizationUtils from "UnicodeSanitizationUtils" /* 5970 */;
-import InviteStore from "InviteStore" /* 5945 */;
-import RegexUtils_mod from "RegexUtils" /* 5893 */;
+import InviteCodeUtils from "InviteCodeUtils" /* 5955 */;
+import CodedLink from "CodedLink" /* 5957 */;
+import findCodedLinkUrlsDefault from "findCodedLinkUrls" /* 5958 */;
+import ExperimentEmbedUtils from "ExperimentEmbedUtils" /* 5959 */;
+import InviteTypeUtils from "InviteTypeUtils" /* 5965 */;
+import Authorize from "Authorize" /* 5970 */;
+import _mod5973 from "module_5973" /* 5973 */;
+import _slicedToArray from "_slicedToArray" /* 5976 */;
+import storefrontCodedLink2 from "storefrontCodedLink" /* 5977 */;
+import conjureProjectLink from "conjureProjectLink" /* 5978 */;
+import UnicodeSanitizationUtils from "UnicodeSanitizationUtils" /* 5979 */;
+import InviteStore from "InviteStore" /* 5954 */;
+import RegexUtils_mod from "RegexUtils" /* 5902 */;
 import size from "module_2" /* 2 */;
 
 let WEBAPP_ENDPOINT, invite, set;
@@ -31,7 +31,7 @@ let obj17;
 let obj20;
 let obj4;
 let obj7;
-const f91851 = (arg0, arg1, arg2, arg3) => {
+const f92042 = (arg0, arg1, arg2, arg3) => {
   let combined = arg0;
   if (null == arg2) {
     const _HermesInternal = HermesInternal;
@@ -55,7 +55,7 @@ const coerceLinksToCodedLinks2 = function coerceLinksToCodedLinks(arg0) {
         let templateHostRemainingPath;
         let tmp101;
         let url;
-        const f91853 = (item) => {
+        const f92044 = (item) => {
           let parts;
           if (typeof item === "string") {
             parts = item.split(",");
@@ -370,7 +370,7 @@ const coerceLinksToCodedLinks2 = function coerceLinksToCodedLinks(arg0) {
               const skuId = tmp99.skuId;
               let parsed = null;
               if (null != query) {
-                const tmp4Result24 = _mod5964;
+                const tmp4Result24 = _mod5973;
                 parsed = tmp4Result24.parse(query);
               }
               if (typeof skuId === "string") {
@@ -389,7 +389,7 @@ const coerceLinksToCodedLinks2 = function coerceLinksToCodedLinks(arg0) {
                   const _Array = Array;
                   if (Array.isArray(skuIds)) {
                     const tmp4Result27 = storefrontCodedLink2;
-                    result1 = tmp4Result27.normalizeStorefrontSkuIds(skuIds.flatMap(f91853));
+                    result1 = tmp4Result27.normalizeStorefrontSkuIds(skuIds.flatMap(f92044));
                   } else {
                     result1 = [];
                   }
@@ -519,7 +519,7 @@ const coerceLinksToCodedLinks2 = function coerceLinksToCodedLinks(arg0) {
               let applicationId2;
               let parsed1 = null;
               if (null != query) {
-                const tmp4Result30 = _mod5964;
+                const tmp4Result30 = _mod5973;
                 parsed1 = tmp4Result30.parse(query);
               }
               let str16;
@@ -553,7 +553,7 @@ const coerceLinksToCodedLinks2 = function coerceLinksToCodedLinks(arg0) {
                       const _Array2 = Array;
                       if (Array.isArray(skuIds1)) {
                         const tmp4Result33 = storefrontCodedLink2;
-                        result3 = tmp4Result33.normalizeStorefrontSkuIds(skuIds1.flatMap(f91853));
+                        result3 = tmp4Result33.normalizeStorefrontSkuIds(skuIds1.flatMap(f92044));
                       } else {
                         result3 = [];
                       }
@@ -1009,7 +1009,7 @@ function findCodedLinks(str) {
   if (null == str) {
     return [];
   } else {
-    str = str.replace(regExp2, f91851);
+    str = str.replace(regExp2, f92042);
     const tmp4 = findCodedLinkUrlsDefault(str);
     let match = str.match(re25);
     const concat = tmp4.concat;
@@ -1279,7 +1279,7 @@ export function findCodedLink(sanitizeUrlResult) {
   if (null == sanitizeUrlResult) {
     items = [];
   } else {
-    const str = sanitizeUrlResult.replace(regExp2, f91851);
+    const str = sanitizeUrlResult.replace(regExp2, f92042);
     const tmp4 = findCodedLinkUrlsDefault(str);
     let match = str.match(re25);
     const concat = tmp4.concat;
@@ -1303,7 +1303,7 @@ export function containsCodedLink(displayTarget) {
       items = [];
     } else {
       let tmp4 = regExp2;
-      const str2 = str.replace(regExp2, f91851);
+      const str2 = str.replace(regExp2, f92042);
       let tmp5 = importDefault;
       const tmp6 = findCodedLinkUrlsDefault(str2);
       let match = str2.match(re25);

@@ -11,8 +11,8 @@ import _slicedToArray from "_slicedToArray" /* 32 */;
 const require = globalThis.__r;
 let _require, obj;
 
-const f85328 = (offset, offset2) => offset.offset - offset2.offset;
-const f85329 = (arr, item) => {
+const f85520 = (offset, offset2) => offset.offset - offset2.offset;
+const f85521 = (arr, item) => {
   if (arr[arr.length - 1]) {
     if (arr[arr.length - 1].offset === item.offset) {
       const props = {};
@@ -157,8 +157,8 @@ export function processKeyframes(arg0, arg1) {
     nextResult1 = {};
     tmp8 = tmp6;
   });
-  const sorted = flatMapResult.sort(f85328);
-  return sorted.reduce(f85329, []);
+  const sorted = flatMapResult.sort(f85520);
+  return sorted.reduce(f85521, []);
 }
 export function normalizeAnimationKeyframes(cssRules, compoundComponentName) {
   let closure_0;
@@ -218,8 +218,8 @@ export function normalizeAnimationKeyframes(cssRules, compoundComponentName) {
     nextResult1 = {};
     tmp8 = tmp6;
   });
-  const sorted = flatMapResult.sort(f85328);
-  const reduced = sorted.reduce(f85329, []);
+  const sorted = flatMapResult.sort(f85520);
+  const reduced = sorted.reduce(f85521, []);
   const item = reduced.forEach((props) => {
     let offset;
     let timingFunction;

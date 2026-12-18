@@ -1,18 +1,18 @@
-// Module ID: 13623
-// Function ID: 13624
+// Module ID: 13646
+// Function ID: 13647
 // Name: MessageRequestModalActionCreators
-// Dependencies: [13620, 1071, 1259, 5754, 1114, 5878, 5755, 13624, 2127, 2]
+// Dependencies: [13643, 1071, 1259, 5763, 1114, 5887, 5764, 13647, 2127, 2]
 // Exports: onMarkAsNotSpamConfirmationModal, openAcceptMessageRequestConfirmModal
 
-// Module 13623 (MessageRequestModalActionCreators)
+// Module 13646 (MessageRequestModalActionCreators)
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import asyncRequire from "asyncRequire" /* 2127 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5754 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
-import AlertDefault from "Alert" /* 5878 */;
-import MessageRequestConstants from "MessageRequestConstants" /* 13620 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5763 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
+import AlertDefault from "Alert" /* 5887 */;
+import MessageRequestConstants from "MessageRequestConstants" /* 13643 */;
 import size from "module_2" /* 2 */;
 
 const type = MessageRequestConstants.MESSAGE_REQUEST_ACCEPT_CONFIRMATION_MODAL;
@@ -46,5 +46,5 @@ export function onMarkAsNotSpamConfirmationModal(arg0) {
   let onConfirm;
   ({ onConfirm, onCancel, channel } = arg0);
   const obj = ActionSheetActionCreatorsDefault;
-  obj.openLazy(asyncRequire(13624, dependencyMap.paths), "SpamMessageHamActionSheet", { channel, onConfirm, onCancel });
+  obj.openLazy(asyncRequire(13647, dependencyMap.paths), "SpamMessageHamActionSheet", { channel, onConfirm, onCancel });
 }

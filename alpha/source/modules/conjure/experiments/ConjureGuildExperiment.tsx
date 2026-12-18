@@ -1,13 +1,13 @@
-// Module ID: 5711
-// Function ID: 5712
+// Module ID: 5720
+// Function ID: 5721
 // Name: ConjureGuildExperiment
-// Dependencies: [5179, 1071, 1455, 5712, 504, 2]
+// Dependencies: [5191, 1071, 1455, 5721, 504, 2]
 // Exports: hasConjureExperimentGuild, useHasConjureGuild, useIsConjureGuildEnabled
 
-// Module 5711 (ConjureGuildExperiment)
+// Module 5720 (ConjureGuildExperiment)
 import Constants from "Constants" /* 1071 */;
-import ConjureUserExperiment from "ConjureUserExperiment" /* 5712 */;
-import GuildStore from "GuildStore" /* 5179 */;
+import ConjureUserExperiment from "ConjureUserExperiment" /* 5721 */;
+import GuildStore from "GuildStore" /* 5191 */;
 import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 

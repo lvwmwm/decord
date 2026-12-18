@@ -1,16 +1,16 @@
-// Module ID: 15113
-// Function ID: 15114
+// Module ID: 15144
+// Function ID: 15145
 // Name: CtaButton
-// Dependencies: [8753, 12799, 5973, 1114, 12801, 3772, 2]
+// Dependencies: [8768, 12829, 5982, 1114, 12831, 3780, 2]
 // Exports: createCtaButtons
 
-// Module 15113 (CtaButton)
+// Module 15144 (CtaButton)
 import intl5 from "intl" /* 1114 */;
-import _modDef3772 from "module_3772" /* 3772 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 5973 */;
-import CtaButtonUtils from "CtaButtonUtils" /* 12799 */;
-import AgeVerificationSystemNotificationUtils from "AgeVerificationSystemNotificationUtils" /* 12801 */;
-import ExplicitMediaStore from "ExplicitMediaStore" /* 8753 */;
+import _modDef3780 from "module_3780" /* 3780 */;
+import AgeVerificationUtils from "AgeVerificationUtils" /* 5982 */;
+import CtaButtonUtils from "CtaButtonUtils" /* 12829 */;
+import AgeVerificationSystemNotificationUtils from "AgeVerificationSystemNotificationUtils" /* 12831 */;
+import ExplicitMediaStore from "ExplicitMediaStore" /* 8768 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/messages/native/renderer/row_data/CtaButton.tsx");
@@ -34,7 +34,7 @@ export function createCtaButtons(id, channel_id, arg2) {
     ({ reportFpTextColor: obj10.textColor, reportFpBackgroundColor: obj10.backgroundColor } = arg2);
     prop = undefined;
     if (ExplicitMediaStore.canSubmitFpReport(id)) {
-      prop = tmp(12799).CtaButtonType.MARK_AS_FALSE_POSITIVE;
+      prop = tmp(12829).CtaButtonType.MARK_AS_FALSE_POSITIVE;
     }
     return { ctaButton: obj3 };
   } else if (CtaButtonUtils.CtaButtonType.AGE_VERIFICATION_RETRY === ctaButtonType) {
@@ -47,18 +47,18 @@ export function createCtaButtons(id, channel_id, arg2) {
     const obj7 = { text: string(result ? t.DVywUB : t["/nicWo"]), textColor: null, backgroundColor: null, callback: prop1 };
     prop1 = undefined;
     if (needsAgeVerificationResult) {
-      prop1 = tmp(12799).CtaButtonType.AGE_VERIFICATION_RETRY;
+      prop1 = tmp(12829).CtaButtonType.AGE_VERIFICATION_RETRY;
     }
     const obj8 = { ctaButton: obj7, secondaryCtaButton: tmp7 };
     tmp7 = undefined;
     const tmpResult2 = AgeVerificationSystemNotificationUtils;
     if (tmpResult2.isAgeVerificationMessageWithManualReviewCta(channel_id, id)) {
-      const obj11 = { text: intl3.string(_modDef3772.Z61nkt), textColor: null, backgroundColor: null, callback: prop2 };
+      const obj11 = { text: intl3.string(_modDef3780.Z61nkt), textColor: null, backgroundColor: null, callback: prop2 };
       intl3 = tmp(1114).intl;
       ({ reportFpTextColor: obj9.textColor, reportFpBackgroundColor: obj9.backgroundColor } = arg2);
       prop2 = undefined;
       if (needsAgeVerificationResult) {
-        prop2 = tmp(12799).CtaButtonType.AGE_VERIFICATION_MANUAL_REVIEW;
+        prop2 = tmp(12829).CtaButtonType.AGE_VERIFICATION_MANUAL_REVIEW;
       }
       tmp7 = obj11;
     }

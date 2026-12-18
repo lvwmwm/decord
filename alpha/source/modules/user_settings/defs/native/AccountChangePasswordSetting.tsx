@@ -1,13 +1,13 @@
-// Module ID: 16943
-// Function ID: 16944
+// Module ID: 17065
+// Function ID: 17066
 // Name: AccountChangePasswordSetting
-// Dependencies: [8571, 1071, 11972, 1114, 16944, 2]
+// Dependencies: [8586, 1071, 11993, 1114, 17066, 2]
 
-// Module 16943 (AccountChangePasswordSetting)
+// Module 17065 (AccountChangePasswordSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
-import SettingsConstants from "SettingsConstants" /* 8571 */;
-import SettingBuilders from "SettingBuilders" /* 11972 */;
+import SettingsConstants from "SettingsConstants" /* 8586 */;
+import SettingBuilders from "SettingBuilders" /* 11993 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

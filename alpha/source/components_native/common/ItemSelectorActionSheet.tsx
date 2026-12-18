@@ -1,10 +1,10 @@
-// Module ID: 9267
-// Function ID: 9268
+// Module ID: 9283
+// Function ID: 9284
 // Name: ItemSelectorActionSheet
-// Dependencies: [19, 21, 5837, 575, 1636, 7738, 7737, 7795, 7081, 7031, 7034, 2]
+// Dependencies: [19, 21, 5846, 575, 1636, 7748, 7747, 7805, 7091, 7041, 7044, 2]
 // Exports: default
 
-// Module 9267 (ItemSelectorActionSheet)
+// Module 9283 (ItemSelectorActionSheet)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
 import react from "react" /* 19 */;
@@ -31,25 +31,25 @@ export default function ItemSelectorActionSheet(arg0) {
   ({ title, items } = arg0);
   ({ selectedItem: importDefault, onItemSelect: dependencyMap, onClose } = arg0);
   ({ body, hasIcons } = arg0);
-  let obj = items(5837);
+  let obj = items(5846);
   const token = obj.useToken(nativeDefault.modules.mobile.TABLE_ROW_PADDING);
   const bottom = useSafeAreaInsetsDefault().bottom;
   const findIndexResult = items.findIndex((value) => value.value === importDefault);
-  const BottomSheet = items(7738).BottomSheet;
+  const BottomSheet = items(7748).BottomSheet;
   const obj2 = { title, trailing: tmp6Result };
   tmp6Result = null;
-  const BottomSheetTitleHeader = items(7737).BottomSheetTitleHeader;
+  const BottomSheetTitleHeader = items(7747).BottomSheetTitleHeader;
   if (null != onClose) {
     const obj3 = { onPress: onClose };
-    tmp6Result = tmp6(tmp(7795).ActionSheetCloseButton, obj3);
+    tmp6Result = tmp6(tmp(7805).ActionSheetCloseButton, obj3);
   }
   const obj4 = { scrollable: true, header: closure_3(BottomSheetTitleHeader, obj2), children: tmp8(BottomSheetScrollView, obj5) };
   obj5 = { contentContainerStyle: obj6, children: items1 };
   obj6 = { paddingHorizontal: token, paddingBottom: bottom + nativeDefault.space.PX_16 };
-  BottomSheetScrollView = tmp(7081).BottomSheetScrollView;
+  BottomSheetScrollView = tmp(7091).BottomSheetScrollView;
   items1 = [body, ];
   let num = -1;
-  const TableRadioGroup = tmp(7031).TableRadioGroup;
+  const TableRadioGroup = tmp(7041).TableRadioGroup;
   tmp8 = closure_4;
   if (findIndexResult >= 0) {
     num = findIndexResult;

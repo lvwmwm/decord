@@ -1,8 +1,8 @@
-// Module ID: 12946
-// Function ID: 12947
+// Module ID: 12976
+// Function ID: 12977
 // Dependencies: [2]
 
-// Module 12946
+// Module 12976
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_headwear_04_piercings.webp.js");

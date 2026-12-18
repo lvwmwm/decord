@@ -1,26 +1,26 @@
-// Module ID: 12513
-// Function ID: 12514
+// Module ID: 12543
+// Function ID: 12544
 // Name: HighFiveSpotIllustration
-// Dependencies: [19, 21, 12514, 12515, 12516, 7042, 6042, 2]
+// Dependencies: [19, 21, 12544, 12545, 12546, 7052, 6051, 2]
 // Exports: HighFiveSpotIllustration
 
-// Module 12513 (HighFiveSpotIllustration)
+// Module 12543 (HighFiveSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7042 */;
-import _modDef12514 from "module_12514" /* 12514 */;
-import _modDef12515 from "module_12515" /* 12515 */;
-import _modDef12516 from "module_12516" /* 12516 */;
+import react_native from "react-native" /* 7052 */;
+import _modDef12544 from "module_12544" /* 12544 */;
+import _modDef12545 from "module_12545" /* 12545 */;
+import _modDef12546 from "module_12546" /* 12546 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef12514 };
+let obj2 = { uri: _modDef12544 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef12515 };
+let obj3 = { uri: _modDef12545 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef12516 };
-({ uri: _modDef12516 });
+obj[3] = { uri: _modDef12546 };
+({ uri: _modDef12546 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/HighFiveSpotIllustration.native.tsx");
 

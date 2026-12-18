@@ -1,19 +1,19 @@
-// Module ID: 14365
-// Function ID: 14366
+// Module ID: 14396
+// Function ID: 14397
 // Name: OutboundPromotionClaimAlert
-// Dependencies: [32, 19, 17, 21, 5315, 575, 14366, 7752, 7779, 9786, 6042, 14367, 5846, 1114, 5860, 7786, 14368, 5878, 6034, 2]
+// Dependencies: [32, 19, 17, 21, 5327, 575, 14397, 7762, 7789, 9802, 6051, 14398, 5855, 1114, 5869, 7796, 14399, 5887, 6043, 2]
 // Exports: default
 
-// Module 14365 (OutboundPromotionClaimAlert)
+// Module 14396 (OutboundPromotionClaimAlert)
 import nativeDefault from "native" /* 575 */;
-import LinkingDefault from "Linking" /* 6034 */;
-import ClipboardUtils from "ClipboardUtils" /* 7786 */;
-import PromotionUtils from "PromotionUtils" /* 9786 */;
+import LinkingDefault from "Linking" /* 6043 */;
+import ClipboardUtils from "ClipboardUtils" /* 7796 */;
+import PromotionUtils from "PromotionUtils" /* 9802 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 let c9;

@@ -1,21 +1,21 @@
-// Module ID: 13260
-// Function ID: 13261
+// Module ID: 13290
+// Function ID: 13291
 // Name: ApplicationDirectoryActionCreators
-// Dependencies: [5, 5849, 2198, 1364, 7754, 13261, 13262, 13257, 13263, 13264, 1071, 572, 13265, 1288, 13258, 1382, 13272, 13273, 13274, 2]
+// Dependencies: [5, 5858, 2198, 1364, 7764, 13291, 13292, 13287, 13293, 13294, 1071, 572, 12013, 1288, 13288, 1382, 13295, 13296, 13297, 2]
 // Exports: fetchCollections, fetchIntegrationApplicationIdsForMyGuilds, getApplication, getCategories, getEmbedApplication, getSimilarApplications, search
 
-// Module 13260 (ApplicationDirectoryActionCreators)
+// Module 13290 (ApplicationDirectoryActionCreators)
 import Constants from "Constants" /* 1071 */;
-import ApplicationDirectoryApplicationsStore2 from "ApplicationDirectoryApplicationsStore" /* 7754 */;
-import ApplicationDirectorySearchStore2 from "ApplicationDirectorySearchStore" /* 13257 */;
-import ApplicationDirectoryCollectionsStore2 from "ApplicationDirectoryCollectionsStore" /* 13262 */;
-import ApplicationDirectorySimilarApplicationsStore2 from "ApplicationDirectorySimilarApplicationsStore" /* 13263 */;
-import MyGuildApplicationsStore2 from "MyGuildApplicationsStore" /* 13264 */;
+import ApplicationDirectoryApplicationsStore2 from "ApplicationDirectoryApplicationsStore" /* 7764 */;
+import ApplicationDirectorySearchStore2 from "ApplicationDirectorySearchStore" /* 13287 */;
+import ApplicationDirectoryCollectionsStore2 from "ApplicationDirectoryCollectionsStore" /* 13292 */;
+import ApplicationDirectorySimilarApplicationsStore2 from "ApplicationDirectorySimilarApplicationsStore" /* 13293 */;
+import MyGuildApplicationsStore2 from "MyGuildApplicationsStore" /* 13294 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
-import DevSettingsStore from "DevSettingsStore" /* 5849 */;
+import DevSettingsStore from "DevSettingsStore" /* 5858 */;
 import LocaleStore from "LocaleStore" /* 2198 */;
 import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1364 */;
-import ApplicationDirectoryCategoriesStore from "ApplicationDirectoryCategoriesStore" /* 13261 */;
+import ApplicationDirectoryCategoriesStore from "ApplicationDirectoryCategoriesStore" /* 13291 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 
@@ -567,7 +567,7 @@ let result = size.fileFinishedImporting("modules/global_discovery_apps/Applicati
 export function getEmbedApplication(applicationId) {
   let c1;
   let closure_3;
-  const f106086 = async (arg0, value) => {
+  const f106351 = async (arg0, value) => {
     let obj7;
     let tmp;
     let tmp2;
@@ -751,7 +751,7 @@ export function getEmbedApplication(applicationId) {
         obj3.dispatch(obj4);
         _asyncToGenerator = closure_20;
         const obj5 = require("codedLinkQueue");
-        const result1 = obj5.queueMessageLinkFetch(_asyncToGenerator(f106086));
+        const result1 = obj5.queueMessageLinkFetch(_asyncToGenerator(f106351));
       }
     }
   }

@@ -1,17 +1,17 @@
-// Module ID: 21194
-// Function ID: 21195
+// Module ID: 21240
+// Function ID: 21241
 // Name: StepsIndicator
-// Dependencies: [19, 17, 5316, 21, 5315, 575, 1661, 5872, 5846, 504, 2]
+// Dependencies: [19, 17, 5328, 21, 5327, 575, 1661, 5881, 5855, 504, 2]
 // Exports: default
 
-// Module 21194 (StepsIndicator)
+// Module 21240 (StepsIndicator)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1661 from "module_1661" /* 1661 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5316 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import AccessibilityStore from "AccessibilityStore" /* 5328 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 const _modDef1661 = _mod1661;
@@ -20,8 +20,8 @@ let set;
 let obj2;
 let obj3;
 let tmp2;
-const Text_Text = tmp2(5846);
-const timing_timing = tmp2(5872);
+const Text_Text = tmp2(5855);
+const timing_timing = tmp2(5881);
 function StepNode(isCurrent) {
   let isDone;
   let label;

@@ -1,15 +1,15 @@
-// Module ID: 7713
-// Function ID: 7714
+// Module ID: 7723
+// Function ID: 7724
 // Name: usePromptHelpText
-// Dependencies: [5167, 5222, 5247, 5257, 1391, 1071, 1114, 504, 5943, 2]
+// Dependencies: [5179, 5234, 5259, 5269, 1391, 1071, 1114, 504, 5952, 2]
 // Exports: default, useCustomizeCommunityPromptHelpText
 
-// Module 7713 (usePromptHelpText)
+// Module 7723 (usePromptHelpText)
 import Constants from "Constants" /* 1071 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import GuildRoleStore from "GuildRoleStore" /* 5222 */;
-import PermissionStore from "PermissionStore" /* 5247 */;
-import RelationshipStore from "RelationshipStore" /* 5257 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import GuildRoleStore from "GuildRoleStore" /* 5234 */;
+import PermissionStore from "PermissionStore" /* 5259 */;
+import RelationshipStore from "RelationshipStore" /* 5269 */;
 import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
 

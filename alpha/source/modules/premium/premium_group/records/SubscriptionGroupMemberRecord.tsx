@@ -1,9 +1,9 @@
-// Module ID: 14282
-// Function ID: 14283
+// Module ID: 14313
+// Function ID: 14314
 // Name: SubscriptionGroupMemberRecord
 // Dependencies: [1411, 1410, 2]
 
-// Module 14282 (SubscriptionGroupMemberRecord)
+// Module 14313 (SubscriptionGroupMemberRecord)
 import Record from "Record" /* 1411 */;
 import UserRecord from "UserRecord" /* 1410 */;
 import size from "module_2" /* 2 */;

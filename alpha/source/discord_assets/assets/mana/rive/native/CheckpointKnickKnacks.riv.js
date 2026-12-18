@@ -1,8 +1,8 @@
-// Module ID: 5456
-// Function ID: 5457
+// Module ID: 5441
+// Function ID: 5442
 // Dependencies: [2]
 
-// Module 5456
+// Module 5441
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/rive/native/CheckpointKnickKnacks.riv.js");

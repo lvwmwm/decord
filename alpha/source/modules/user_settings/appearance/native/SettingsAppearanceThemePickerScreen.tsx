@@ -1,31 +1,31 @@
-// Module ID: 17579
-// Function ID: 17580
+// Module ID: 17697
+// Function ID: 17698
 // Name: SettingsAppearanceThemePickerScreen
-// Dependencies: [5, 32, 19, 17, 5339, 1241, 1391, 1195, 1194, 1196, 1197, 5340, 1082, 21, 5315, 575, 1382, 1114, 17580, 11733, 17582, 1502, 563, 16139, 1198, 1244, 5337, 6804, 17462, 5343, 1509, 7752, 7779, 6977, 8963, 9375, 1661, 1714, 5312, 5481, 5872, 6781, 17584, 16724, 16725, 6194, 6037, 5375, 9192, 5846, 6787, 6951, 6976, 17463, 17585, 9376, 17595, 17607, 17616, 7710, 10029, 2]
+// Dependencies: [5, 32, 19, 17, 5351, 1241, 1391, 1195, 1194, 1196, 1197, 5352, 1082, 21, 5327, 575, 1382, 1114, 17698, 11754, 17700, 1502, 563, 16262, 1198, 1244, 5349, 6814, 17580, 5355, 1509, 7762, 7789, 6987, 8978, 9391, 1661, 1714, 5324, 5466, 5881, 6791, 17702, 16846, 16847, 6204, 6046, 5360, 9208, 5855, 6797, 6961, 6986, 17581, 17703, 9392, 17713, 17725, 17734, 7720, 10045, 2]
 // Exports: default
 
-// Module 17579 (SettingsAppearanceThemePickerScreen)
+// Module 17697 (SettingsAppearanceThemePickerScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import intl4 from "intl" /* 1114 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5340 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import QuestTypes from "QuestTypes" /* 6194 */;
-import ThemeDarkIcon from "ThemeDarkIcon" /* 11733 */;
-import MobileThemesUtils from "MobileThemesUtils" /* 16139 */;
-import HexagonActionCreators from "HexagonActionCreators" /* 16724 */;
-import HexagonCampaignAnalytics from "HexagonCampaignAnalytics" /* 16725 */;
-import UserSettingsAppearanceThemeUtils from "UserSettingsAppearanceThemeUtils" /* 17462 */;
-import ClientThemesBackgroundActionCreators from "ClientThemesBackgroundActionCreators" /* 17463 */;
-import ThemeLightIcon from "ThemeLightIcon" /* 17580 */;
-import ThemeMidnightIcon from "ThemeMidnightIcon" /* 17582 */;
-import HexagonCampaignPreviousPerkValues from "HexagonCampaignPreviousPerkValues" /* 17584 */;
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5352 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import QuestTypes from "QuestTypes" /* 6204 */;
+import ThemeDarkIcon from "ThemeDarkIcon" /* 11754 */;
+import MobileThemesUtils from "MobileThemesUtils" /* 16262 */;
+import HexagonActionCreators from "HexagonActionCreators" /* 16846 */;
+import HexagonCampaignAnalytics from "HexagonCampaignAnalytics" /* 16847 */;
+import UserSettingsAppearanceThemeUtils from "UserSettingsAppearanceThemeUtils" /* 17580 */;
+import ClientThemesBackgroundActionCreators from "ClientThemesBackgroundActionCreators" /* 17581 */;
+import ThemeLightIcon from "ThemeLightIcon" /* 17698 */;
+import ThemeMidnightIcon from "ThemeMidnightIcon" /* 17700 */;
+import HexagonCampaignPreviousPerkValues from "HexagonCampaignPreviousPerkValues" /* 17702 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5339 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5351 */;
 import CustomThemeMobileStore from "CustomThemeMobileStore" /* 1241 */;
 import UserStore from "UserStore" /* 1391 */;
 import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1195 */;
@@ -33,7 +33,7 @@ import ThemeStore from "ThemeStore" /* 1194 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
 import ThemeConstants from "ThemeConstants" /* 1197 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import size from "module_2" /* 2 */;
 
@@ -49,7 +49,7 @@ let num;
 let obj3;
 let obj4;
 let tmp;
-const HexagonCampaignUtils = tmp(5343);
+const HexagonCampaignUtils = tmp(5355);
 function needsHexagonCampaignEnrollment(themes) {
   const obj = MobileThemesUtils;
   let result = obj.isHexagonCampaignMobileTheme(themes);
@@ -759,11 +759,11 @@ function ThemePicker(defaultIndex) {
         let tmp5;
         let tmpResult;
         if (first1) {
-          tmpResult = tmp(tmp2(6787).ActivityIndicator, { size: "small" });
+          tmpResult = tmp(tmp2(6797).ActivityIndicator, { size: "small" });
         } else {
           let obj2 = result;
           const obj = { hitSlop: 8, disabled: result, onPress: callback2, children: tmp5(Text, obj3) };
-          const PressableOpacity = tmp2(6951).PressableOpacity;
+          const PressableOpacity = tmp2(6961).PressableOpacity;
           items = [obj4.textBrand, ];
           Text = Text_Text.Text;
           tmp5 = authStore4;

@@ -1,19 +1,19 @@
-// Module ID: 12843
-// Function ID: 12844
+// Module ID: 12873
+// Function ID: 12874
 // Name: openCheckpoint
-// Dependencies: [12844, 5487, 2031, 12845, 5755, 12846, 12847, 5894, 12848, 2127, 2]
+// Dependencies: [12874, 5472, 2031, 12875, 5764, 12876, 12877, 5903, 12878, 2127, 2]
 // Exports: openCheckpoint
 
-// Module 12843 (openCheckpoint)
+// Module 12873 (openCheckpoint)
 import react_nativeDefault from "react-native" /* 2031 */;
 import asyncRequire from "asyncRequire" /* 2127 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5487 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5894 */;
-import CheckpointModalConstants from "CheckpointModalConstants" /* 12844 */;
-import _modDef12845 from "module_12845" /* 12845 */;
-import CheckpointActionCreators from "CheckpointActionCreators" /* 12846 */;
-import useCheckpointGuildsBarEntrypoint from "useCheckpointGuildsBarEntrypoint" /* 12847 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5472 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5903 */;
+import CheckpointModalConstants from "CheckpointModalConstants" /* 12874 */;
+import _modDef12875 from "module_12875" /* 12875 */;
+import CheckpointActionCreators from "CheckpointActionCreators" /* 12876 */;
+import useCheckpointGuildsBarEntrypoint from "useCheckpointGuildsBarEntrypoint" /* 12877 */;
 import size from "module_2" /* 2 */;
 
 const CHECKPOINT_MODAL_KEY = CheckpointModalConstants.CHECKPOINT_MODAL_KEY;
@@ -31,7 +31,7 @@ export function openCheckpoint(devtools, FAKE_DATA) {
   if (obj2.isModalOpen(CHECKPOINT_MODAL_KEY)) {
     resolved = Promise.resolve(false);
   } else {
-    const obj3 = { uri: _modDef12845 };
+    const obj3 = { uri: _modDef12875 };
     const preload = react_nativeDefault.preload;
     react_nativeDefault;
     preload(obj3);
@@ -43,7 +43,7 @@ export function openCheckpoint(devtools, FAKE_DATA) {
     const result = tmpResult2.dismissCheckpointIntro(devtools);
     const obj5 = { source: devtools };
     const obj7 = ModalActionCreatorsDefault;
-    obj7.pushLazy(asyncRequire(12848, tmp2.paths), obj5, tmp3);
+    obj7.pushLazy(asyncRequire(12878, tmp2.paths), obj5, tmp3);
     resolved = Promise.resolve(true);
   }
   return resolved;

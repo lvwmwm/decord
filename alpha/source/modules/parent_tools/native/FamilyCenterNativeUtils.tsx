@@ -1,17 +1,17 @@
-// Module ID: 12805
-// Function ID: 12806
+// Module ID: 12835
+// Function ID: 12836
 // Name: FamilyCenterNativeUtils
-// Dependencies: [11932, 8430, 1071, 1259, 8432, 5894, 12806, 2127, 2]
+// Dependencies: [11953, 8445, 1071, 1259, 8447, 5903, 12836, 2127, 2]
 // Exports: handleFamilyCenterQRCodeScan, resumeFamilyCenterConnection
 
-// Module 12805 (FamilyCenterNativeUtils)
+// Module 12835 (FamilyCenterNativeUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import asyncRequire from "asyncRequire" /* 2127 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5894 */;
-import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8432 */;
-import FamilyCenterPendingConnectionStore from "FamilyCenterPendingConnectionStore" /* 11932 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8430 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5903 */;
+import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8447 */;
+import FamilyCenterPendingConnectionStore from "FamilyCenterPendingConnectionStore" /* 11953 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8445 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -34,7 +34,7 @@ export function handleFamilyCenterQRCodeScan(pathname, FamilyCenterQRCodeScan) {
     obj3.setPendingConnection(match[1], match[2]);
     const obj5 = { userId: match[1], linkCode: match[2] };
     const obj4 = ModalActionCreatorsDefault;
-    obj4.pushLazy(asyncRequire(12806, dependencyMap.paths), obj5, c7);
+    obj4.pushLazy(asyncRequire(12836, dependencyMap.paths), obj5, c7);
   }
 }
 export function resumeFamilyCenterConnection() {
@@ -46,7 +46,7 @@ export function resumeFamilyCenterConnection() {
     const obj4 = { userId: null, linkCode: null };
     ({ teenId: obj3.userId, linkCode: obj3.linkCode } = pendingConnection);
     const obj2 = ModalActionCreatorsDefault;
-    obj2.pushLazy(asyncRequire(12806, dependencyMap.paths), obj4, c7);
+    obj2.pushLazy(asyncRequire(12836, dependencyMap.paths), obj4, c7);
     flag = true;
   }
   return flag;

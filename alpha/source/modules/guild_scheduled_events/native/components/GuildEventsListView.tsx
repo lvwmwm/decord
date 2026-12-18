@@ -1,15 +1,15 @@
-// Module ID: 14810
-// Function ID: 14811
+// Module ID: 14841
+// Function ID: 14842
 // Name: GuildEventsListView
-// Dependencies: [19, 17, 21, 575, 1636, 7081, 14811, 7712, 14812, 11, 2]
+// Dependencies: [19, 17, 21, 575, 1636, 7091, 14842, 7722, 14843, 11, 2]
 // Exports: default
 
-// Module 14810 (GuildEventsListView)
+// Module 14841 (GuildEventsListView)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import GuildEventsNoContentDefault from "GuildEventsNoContent" /* 14811 */;
-import GuildEventCardDefault from "GuildEventCard" /* 14812 */;
+import GuildEventsNoContentDefault from "GuildEventsNoContent" /* 14842 */;
+import GuildEventCardDefault from "GuildEventCard" /* 14843 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 

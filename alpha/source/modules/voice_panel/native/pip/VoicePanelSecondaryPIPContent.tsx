@@ -1,21 +1,21 @@
-// Module ID: 20384
-// Function ID: 20385
+// Module ID: 20468
+// Function ID: 20469
 // Name: VoicePanelSecondaryPIPContent
-// Dependencies: [19, 5166, 5506, 5167, 5509, 5507, 12423, 21, 5315, 11778, 11789, 504, 5237, 1661, 13280, 11925, 20248, 12562, 12566, 14463, 2]
+// Dependencies: [19, 5178, 5508, 5179, 5511, 5509, 12453, 21, 5327, 11799, 11810, 504, 5249, 1661, 13303, 11946, 20331, 12592, 12596, 14494, 2]
 // Exports: default
 
-// Module 20384 (VoicePanelSecondaryPIPContent)
+// Module 20468 (VoicePanelSecondaryPIPContent)
 import Fragment from "Fragment" /* 21 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5509 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11778 */;
-import Constants from "Constants" /* 12423 */;
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 13280 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5511 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11799 */;
+import Constants from "Constants" /* 12453 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 13303 */;
 import react from "react" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5166 */;
-import FramesStore from "FramesStore" /* 5506 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import FramesConstants from "FramesConstants" /* 5507 */;
-import createStyles from "createStyles" /* 5315 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5178 */;
+import FramesStore from "FramesStore" /* 5508 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import FramesConstants from "FramesConstants" /* 5509 */;
+import createStyles from "createStyles" /* 5327 */;
 import size_mod from "module_2" /* 2 */;
 
 let pipOrientationLockState;
@@ -25,10 +25,10 @@ let c9;
 let metroImportAll;
 let tmp;
 const _modDef1661 = tmp(1661);
-const isVoiceEmbeddedActivityDefault = tmp(11925);
-const FrameRenderTargetDefault = tmp(12562);
-const EmbeddedActivityViewDefault = tmp(14463);
-const getActivityContainerPIPStylesSpecDefault = tmp(20248);
+const isVoiceEmbeddedActivityDefault = tmp(11946);
+const FrameRenderTargetDefault = tmp(12592);
+const EmbeddedActivityViewDefault = tmp(14494);
+const getActivityContainerPIPStylesSpecDefault = tmp(20331);
 const ActivityPanelModes = ActivityPanelConstants.ActivityPanelModes;
 ({ asLaunched: metroImportAll, FrameLayoutModes: c9, getPipOrientationLockStateForFrame: c10 } = FramesConstants);
 const ActivityLayoutMode = Constants.ActivityLayoutMode;
@@ -68,7 +68,7 @@ export default function VoicePanelSecondaryPIPContent() {
   let width;
   let tmp = importDefault;
   const windowDimensions = react.useContext(VoicePanelStateContextDefault).windowDimensions;
-  let obj = connectedEmbeddedActivityChannelId(11789);
+  let obj = connectedEmbeddedActivityChannelId(11810);
   const pIPState = obj.usePIPState();
   const tmp5 = closure_13();
   let obj2 = connectedEmbeddedActivityChannelId(504);
@@ -192,7 +192,7 @@ export default function VoicePanelSecondaryPIPContent() {
     if (null != mainFrameId && framePanelMode === ActivityPanelModes.PIP) {
       let tmp30Result;
       if (null != mainFrameId) {
-        const obj7 = { frameId: mainFrameId, level: connectedEmbeddedActivityChannelId(12566).FrameStackLevel.AboveAppContent, presentation: obj8 };
+        const obj7 = { frameId: mainFrameId, level: connectedEmbeddedActivityChannelId(12596).FrameStackLevel.AboveAppContent, presentation: obj8 };
         obj8 = { layoutMode: constants.PIP };
         const tmpResult = FrameRenderTargetDefault;
         tmp30Result = tmp30(tmpResult, obj7);

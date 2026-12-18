@@ -1,9 +1,9 @@
-// Module ID: 10828
-// Function ID: 10829
+// Module ID: 10846
+// Function ID: 10847
 // Name: HubProgressBarConstants
 // Dependencies: [1198, 2]
 
-// Module 10828 (HubProgressBarConstants)
+// Module 10846 (HubProgressBarConstants)
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
 import size from "module_2" /* 2 */;
 

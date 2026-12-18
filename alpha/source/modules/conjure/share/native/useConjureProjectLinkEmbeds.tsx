@@ -1,22 +1,22 @@
-// Module ID: 12010
-// Function ID: 12011
+// Module ID: 12040
+// Function ID: 12041
 // Name: useConjureProjectLinkEmbeds
-// Dependencies: [32, 19, 2173, 5167, 5228, 5179, 5247, 1391, 5495, 12011, 5948, 5969, 504, 5711, 1455, 12012, 12015, 12017, 12018, 2]
+// Dependencies: [32, 19, 2173, 5179, 5240, 5191, 5259, 1391, 5481, 12041, 5957, 5978, 504, 5720, 1455, 12042, 12045, 12047, 12048, 2]
 // Exports: default
 
-// Module 12010 (useConjureProjectLinkEmbeds)
-import conjureProjectLinkCard2 from "conjureProjectLinkCard" /* 12012 */;
-import loadConjureSharedProjectDefault from "loadConjureSharedProject" /* 12015 */;
+// Module 12040 (useConjureProjectLinkEmbeds)
+import conjureProjectLinkCard2 from "conjureProjectLinkCard" /* 12042 */;
+import loadConjureSharedProjectDefault from "loadConjureSharedProject" /* 12045 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import GuildMemberStore from "GuildMemberStore" /* 5228 */;
-import GuildStore from "GuildStore" /* 5179 */;
-import PermissionStore from "PermissionStore" /* 5247 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import GuildMemberStore from "GuildMemberStore" /* 5240 */;
+import GuildStore from "GuildStore" /* 5191 */;
+import PermissionStore from "PermissionStore" /* 5259 */;
 import UserStore from "UserStore" /* 1391 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5495 */;
-import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12011 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5481 */;
+import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12041 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -157,7 +157,7 @@ export default function useConjureProjectLinkEmbeds(channelId) {
             tmp14 = null == tmp12.creatorName;
           }
           if (tmp14) {
-            let tmp9Result = tmp9(12017);
+            let tmp9Result = tmp9(12047);
             let messageAuthor = tmp9Result.requestMessageAuthor(tmp12.ownerId);
           }
           continue;

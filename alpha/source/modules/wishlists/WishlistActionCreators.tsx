@@ -1,18 +1,18 @@
-// Module ID: 8890
-// Function ID: 8891
+// Module ID: 8905
+// Function ID: 8906
 // Name: WishlistActionCreators
-// Dependencies: [5, 7939, 1391, 2183, 7837, 8884, 1071, 1362, 1258, 572, 7841, 1288, 8889, 1245, 5999, 1259, 7949, 2]
+// Dependencies: [5, 7953, 1391, 2183, 7847, 8899, 1071, 1362, 1258, 572, 7851, 1288, 8904, 1245, 6008, 1259, 7963, 2]
 
-// Module 8890 (WishlistActionCreators)
+// Module 8905 (WishlistActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1362 */;
-import WishlistRecord2 from "WishlistRecord" /* 8884 */;
+import WishlistRecord2 from "WishlistRecord" /* 8899 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
-import UserProfileStore from "UserProfileStore" /* 7939 */;
+import UserProfileStore from "UserProfileStore" /* 7953 */;
 import UserStore from "UserStore" /* 1391 */;
 import BillingInfoStore from "BillingInfoStore" /* 2183 */;
-import WishlistRecommendationRecord from "WishlistRecommendationRecord" /* 7837 */;
+import WishlistRecommendationRecord from "WishlistRecommendationRecord" /* 7847 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -23,8 +23,8 @@ let c10;
 let closure_12;
 let tmp;
 let unpackModuleId;
-const StorefrontUtils = tmp(7841);
-const f96878 = (id) => id.id;
+const StorefrontUtils = tmp(7851);
+const f97081 = (id) => id.id;
 function extraWishlistParams() {
   const obj = {};
   if (null != BillingInfoStore.ipCountryCode) {
@@ -52,7 +52,7 @@ function maybeDispatchAdditionalActions(wishlist_items) {
   const storefront_pricing = wishlist_items.storefront_pricing;
   if (null != storefront_pricing) {
     const obj2 = { type: "SKUS_PRICING_FETCH_SUCCESS", priceId: obj3, data: tmpResult.transformStorefrontPricesServer(storefront_pricing) };
-    obj3 = { type: "skus", skuIds: found.map(f96878) };
+    obj3 = { type: "skus", skuIds: found.map(f97081) };
     const dispatch = tmp3(572).dispatch;
     DispatcherDefault;
     tmpResult = StorefrontUtils;
@@ -679,7 +679,7 @@ let obj = {
         ({ storefront_pricing, skus: skus2 } = body);
         if (null != storefront_pricing) {
           const obj2 = { type: "SKUS_PRICING_FETCH_SUCCESS", priceId: obj3, data: obj4.transformStorefrontPricesServer(storefront_pricing) };
-          obj3 = { type: "skus", skuIds: skus2.map(f96878) };
+          obj3 = { type: "skus", skuIds: skus2.map(f97081) };
           const dispatch = tmp(closure_1_2[9]).dispatch;
           closure_1_1(closure_1_2[9]);
           obj4 = closure_1_0(closure_1_2[10]);

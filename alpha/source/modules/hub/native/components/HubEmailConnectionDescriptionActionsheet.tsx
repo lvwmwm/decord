@@ -1,20 +1,20 @@
-// Module ID: 13961
-// Function ID: 13962
+// Module ID: 13984
+// Function ID: 13985
 // Name: HubEmailConnectionDescriptionActionsheet
-// Dependencies: [19, 17, 21, 5315, 575, 5855, 7738, 7737, 1114, 5846, 2]
+// Dependencies: [19, 17, 21, 5327, 575, 5864, 7748, 7747, 1114, 5855, 2]
 // Exports: default
 
-// Module 13961 (HubEmailConnectionDescriptionActionsheet)
+// Module 13984 (HubEmailConnectionDescriptionActionsheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import useMountEffect from "useMountEffect" /* 5855 */;
-import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7737 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7738 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import useMountEffect from "useMountEffect" /* 5864 */;
+import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7747 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7748 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5315 */;
+import createStyles from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 let c3;

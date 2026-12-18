@@ -1,16 +1,16 @@
-// Module ID: 5871
-// Function ID: 5872
+// Module ID: 5880
+// Function ID: 5881
 // Name: ButtonShine
-// Dependencies: [32, 19, 21, 5866, 671, 5322, 1661, 5872, 5315, 2]
+// Dependencies: [32, 19, 21, 5875, 671, 5334, 1661, 5881, 5327, 2]
 // Exports: ButtonShine
 
-// Module 5871 (ButtonShine)
+// Module 5880 (ButtonShine)
 import Fragment from "Fragment" /* 21 */;
 import _modDef671 from "module_671" /* 671 */;
 import _mod1661 from "module_1661" /* 1661 */;
-import shared from "shared" /* 5322 */;
-import ButtonHooks from "ButtonHooks" /* 5866 */;
-import timing_timing from "timing/timing" /* 5872 */;
+import shared from "shared" /* 5334 */;
+import ButtonHooks from "ButtonHooks" /* 5875 */;
+import timing_timing from "timing/timing" /* 5881 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
@@ -19,7 +19,7 @@ const _modDef1661 = _mod1661;
 let num, num2, obj1, obj6, obj7, obj8, str, tmp3, tmp4, tmp5;
 
 let tmp;
-const createStyles = tmp(5315);
+const createStyles = tmp(5327);
 function useShineEffectStyles(arg0, variant) {
   let animatedStyle;
   let items2;

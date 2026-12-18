@@ -1,9 +1,9 @@
-// Module ID: 15622
-// Function ID: 15623
+// Module ID: 15743
+// Function ID: 15744
 // Name: AIShimmerTypes
 // Dependencies: [2]
 
-// Module 15622 (AIShimmerTypes)
+// Module 15743 (AIShimmerTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("design/visual-identities/ai/AIShimmer/AIShimmerTypes.tsx");

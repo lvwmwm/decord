@@ -1,20 +1,20 @@
-// Module ID: 14027
-// Function ID: 14028
+// Module ID: 14050
+// Function ID: 14051
 // Name: FavoritesGuildAddChannelModal
-// Dependencies: [5, 32, 19, 17, 5524, 9116, 21, 5315, 575, 14028, 14029, 9117, 1258, 6036, 1114, 10892, 14026, 1502, 1382, 9177, 4034, 10710, 14030, 14040, 14042, 2]
+// Dependencies: [5, 32, 19, 17, 5526, 9132, 21, 5327, 575, 14051, 14052, 9133, 1258, 6045, 1114, 10910, 14049, 1502, 1382, 9193, 4042, 10728, 14053, 14063, 14065, 2]
 // Exports: default
 
-// Module 14027 (FavoritesGuildAddChannelModal)
+// Module 14050 (FavoritesGuildAddChannelModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import FavoritesConstants from "FavoritesConstants" /* 5524 */;
-import UserRowConstants from "UserRowConstants" /* 9116 */;
+import FavoritesConstants from "FavoritesConstants" /* 5526 */;
+import UserRowConstants from "UserRowConstants" /* 9132 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5315 */;
+import createStyles from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 let c3, c4, dependencyMap;
@@ -46,8 +46,8 @@ export default function FavoritesGuildAddChannelModal(parentId) {
   const source = parentId.source;
   const tmp = closure_11();
   const tmp3 = dependencyMap;
-  const tmp4 = first(14028)();
-  first(14029)(source);
+  const tmp4 = first(14051)();
+  first(14052)(source);
   const tmp2 = first;
   [first, dependencyMap] = react.useState([]);
   const callback = react.useCallback((arg0) => {
@@ -134,22 +134,22 @@ export default function FavoritesGuildAddChannelModal(parentId) {
     }, items1),
     children: items2
   };
-  let obj2 = { title: intl.string(first(4034).Rp35U1), onClose: parentId(14026).closeFavoritesGuildAddChannelModal };
-  const tmp12 = first(9177);
+  let obj2 = { title: intl.string(first(4042).Rp35U1), onClose: parentId(14049).closeFavoritesGuildAddChannelModal };
+  const tmp12 = first(9193);
   intl = parentId(1114).intl;
   items2 = [closure_9(tmp12, obj2), ];
   let obj3 = { style: tmp.container, children: items3 };
-  items3 = [closure_9(first(10710), { absolute: true }), , ];
+  items3 = [closure_9(first(10728), { absolute: true }), , ];
   let obj4 = { rowMode: UserRowModes.TOGGLE, initialSelectedDestinations: [], onSelectedDestinationChange: callback, channelFilter: tmp4, insetEnd: num, disableGradient: true, disableStickySections: true, disableSelection: first.length >= closure_7 };
   num = 0;
-  const tmp14 = first(14030);
+  const tmp14 = first(14053);
   if (first.length > 0) {
     num = tmp2(575).space.PX_80;
   }
   items3[1] = closure_9(tmp14, obj4);
   let obj5 = { isVisible: length > 0, floatingBackgroundColor: tmp.container.backgroundColor, text: tmp13Result.getFavoritesAddButtonLabel(first.length), onPress: callback1 };
-  const ModalFloatingAction = tmp13(14040).ModalFloatingAction;
-  tmp13Result = parentId(14042);
+  const ModalFloatingAction = tmp13(14063).ModalFloatingAction;
+  tmp13Result = parentId(14065);
   items3[2] = closure_9(ModalFloatingAction, obj5);
   items2[1] = closure_10(View, obj3);
   return closure_10(View, obj);

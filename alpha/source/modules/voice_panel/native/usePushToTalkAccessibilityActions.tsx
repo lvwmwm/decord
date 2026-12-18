@@ -1,10 +1,10 @@
-// Module ID: 20386
-// Function ID: 20387
+// Module ID: 20470
+// Function ID: 20471
 // Name: usePushToTalkAccessibilityActions
 // Dependencies: [19, 1114, 2]
 // Exports: default
 
-// Module 20386 (usePushToTalkAccessibilityActions)
+// Module 20470 (usePushToTalkAccessibilityActions)
 import intl3 from "intl" /* 1114 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

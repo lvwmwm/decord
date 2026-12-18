@@ -1,9 +1,9 @@
-// Module ID: 10066
-// Function ID: 10067
+// Module ID: 10082
+// Function ID: 10083
 // Name: ApplicationCommandQueryTypes
 // Dependencies: [2]
 
-// Module 10066 (ApplicationCommandQueryTypes)
+// Module 10082 (ApplicationCommandQueryTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/application_commands/ApplicationCommandQueryTypes.tsx");

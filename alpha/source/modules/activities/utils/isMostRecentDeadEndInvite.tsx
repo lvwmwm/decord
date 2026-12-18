@@ -1,12 +1,12 @@
-// Module ID: 15099
-// Function ID: 15100
+// Module ID: 15130
+// Function ID: 15131
 // Name: isMostRecentDeadEndInvite
-// Dependencies: [1071, 12402, 2]
+// Dependencies: [1071, 12432, 2]
 // Exports: isMostRecentDeadEndInvite
 
-// Module 15099 (isMostRecentDeadEndInvite)
+// Module 15130 (isMostRecentDeadEndInvite)
 import Constants from "Constants" /* 1071 */;
-import isInviteActiveDefault from "isInviteActive" /* 12402 */;
+import isInviteActiveDefault from "isInviteActive" /* 12432 */;
 import size from "module_2" /* 2 */;
 
 const ActivityActionTypes = Constants.ActivityActionTypes;

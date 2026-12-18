@@ -1,9 +1,9 @@
-// Module ID: 12434
-// Function ID: 12435
+// Module ID: 12464
+// Function ID: 12465
 // Name: EmbeddedActivityLocationKind
 // Dependencies: [2]
 
-// Module 12434 (EmbeddedActivityLocationKind)
+// Module 12464 (EmbeddedActivityLocationKind)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/EmbeddedActivityLocationKind.tsx");

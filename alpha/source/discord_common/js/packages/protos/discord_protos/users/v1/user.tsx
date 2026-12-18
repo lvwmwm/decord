@@ -176,13 +176,13 @@ const T49 = function T() {
   return guildShardingConfigType6;
 };
 const T50 = function T() {
-  return guildShardingConfigType8;
+  return guildShardingConfigType7;
 };
 const T51 = function T() {
-  return mediumUserType2;
+  return guildShardingConfigType9;
 };
 const T52 = function T() {
-  return require("timestamp").Timestamp;
+  return mediumUserType2;
 };
 const T53 = function T() {
   return require("timestamp").Timestamp;
@@ -194,12 +194,15 @@ const T55 = function T() {
   return require("timestamp").Timestamp;
 };
 const T56 = function T() {
-  return require("wrappers").StringValue;
+  return require("timestamp").Timestamp;
 };
 const T57 = function T() {
-  return vadColorsType;
+  return require("wrappers").StringValue;
 };
 const T58 = function T() {
+  return vadColorsType;
+};
+const T59 = function T() {
   return vadColorsType;
 };
 const DayOfWeek = { DAY_OF_WEEK_UNSPECIFIED: 0, [0]: "DAY_OF_WEEK_UNSPECIFIED", MONDAY: 1, [1]: "MONDAY", TUESDAY: 2, [2]: "TUESDAY", WEDNESDAY: 3, [3]: "WEDNESDAY", THURSDAY: 4, [4]: "THURSDAY", FRIDAY: 5, [5]: "FRIDAY", SATURDAY: 6, [6]: "SATURDAY", SUNDAY: 7, [7]: "SUNDAY" };
@@ -207,13 +210,13 @@ let obj2 = { UNSPECIFIED: 0, [0]: "UNSPECIFIED", DEFAULT: 11, [11]: "DEFAULT", B
 let obj3 = { UNSPECIFIED: 0, [0]: "UNSPECIFIED", SOLID: 1, [1]: "SOLID", GRADIENT: 2, [2]: "GRADIENT", NEON: 3, [3]: "NEON", TOON: 4, [4]: "TOON", POP: 5, [5]: "POP", GLOW: 6, [6]: "GLOW", PRISM: 7, [7]: "PRISM", GUMMY: 8, [8]: "GUMMY", TEST_1: 1001, [1001]: "TEST_1", TEST_2: 1002, [1002]: "TEST_2", TEST_3: 1003, [1003]: "TEST_3", TEST_4: 1004, [1004]: "TEST_4" };
 let obj4 = { UNSPECIFIED: 0, [0]: "UNSPECIFIED", PULSE: 1, [1]: "PULSE", RING: 2, [2]: "RING", WAVE: 3, [3]: "WAVE" };
 let obj5 = { UNSPECIFIED: 0, [0]: "UNSPECIFIED", YAPPING: 1, [1]: "YAPPING", VENTING: 2, [2]: "VENTING", OVERSHARING: 3, [3]: "OVERSHARING", BARKING: 4, [4]: "BARKING", BABBLING: 5, [5]: "BABBLING", DAYDREAMING: 6, [6]: "DAYDREAMING", MEOWING: 7, [7]: "MEOWING", PURRING: 8, [8]: "PURRING", CHIRPING: 9, [9]: "CHIRPING", KEYSMASHING: 10, [10]: "KEYSMASHING", THINKING: 11, [11]: "THINKING", SQUEAKING: 12, [12]: "SQUEAKING" };
-const obj6 = { BADGE_TYPE_UNSPECIFIED: 0, [0]: "BADGE_TYPE_UNSPECIFIED", APRIL_FOOLS_2026: 1, [1]: "APRIL_FOOLS_2026" };
+let obj6 = { BADGE_TYPE_UNSPECIFIED: 0, [0]: "BADGE_TYPE_UNSPECIFIED", APRIL_FOOLS_2026: 1, [1]: "APRIL_FOOLS_2026" };
 const obj7 = { UNSPECIFIED: 0, [0]: "UNSPECIFIED", TO_BE_ANONYMIZED_USER: 1, [1]: "TO_BE_ANONYMIZED_USER", INACCESSIBLE_ANONYMIZED_USER: 2, [2]: "INACCESSIBLE_ANONYMIZED_USER", ANONYMOUS_USER: 3, [3]: "ANONYMOUS_USER", ABANDONED_ZOMBIE: 4, [4]: "ABANDONED_ZOMBIE" };
 const obj8 = { AGE_ASSURANCE_TIER_UNSPECIFIED: 0, [0]: "AGE_ASSURANCE_TIER_UNSPECIFIED", AGE_ASSURANCE_TIER_1: 1, [1]: "AGE_ASSURANCE_TIER_1", AGE_ASSURANCE_TIER_2: 2, [2]: "AGE_ASSURANCE_TIER_2", AGE_ASSURANCE_TIER_3: 3, [3]: "AGE_ASSURANCE_TIER_3", AGE_ASSURANCE_TIER_4: 4, [4]: "AGE_ASSURANCE_TIER_4" };
 const obj9 = { UNSPECIFIED: 0, [0]: "UNSPECIFIED", ID_SELFIE_MATCH: 1, [1]: "ID_SELFIE_MATCH", ID_SCAN: 2, [2]: "ID_SCAN", FACIAL_AGE_ESTIMATION: 3, [3]: "FACIAL_AGE_ESTIMATION", BEHAVIORAL_INFERENCE: 4, [4]: "BEHAVIORAL_INFERENCE", CREDIT_CARD: 5, [5]: "CREDIT_CARD", EMAIL_DOMAIN: 6, [6]: "EMAIL_DOMAIN", OS_SIGNAL: 7, [7]: "OS_SIGNAL", ML_AGE_INFERENCE: 8, [8]: "ML_AGE_INFERENCE", GOOGLE_WALLET: 9, [9]: "GOOGLE_WALLET", AGE_KEY: 10, [10]: "AGE_KEY", MANUAL_REVIEW: 11, [11]: "MANUAL_REVIEW", OS_SIGNAL_CONFIRMED: 12, [12]: "OS_SIGNAL_CONFIRMED", TNS_DETERMINATION: 13, [13]: "TNS_DETERMINATION" };
-let obj10 = { UNSPECIFIED: 0, [0]: "UNSPECIFIED", K_ID: 1, [1]: "K_ID", PERSONA: 2, [2]: "PERSONA", INCODE: 3, [3]: "INCODE", DISCORD: 4, [4]: "DISCORD", GOOGLE_WALLET: 5, [5]: "GOOGLE_WALLET", APPLE_APP_STORE: 6, [6]: "APPLE_APP_STORE", GOOGLE_PLAY: 7, [7]: "GOOGLE_PLAY" };
+const obj10 = { UNSPECIFIED: 0, [0]: "UNSPECIFIED", K_ID: 1, [1]: "K_ID", PERSONA: 2, [2]: "PERSONA", INCODE: 3, [3]: "INCODE", DISCORD: 4, [4]: "DISCORD", GOOGLE_WALLET: 5, [5]: "GOOGLE_WALLET", APPLE_APP_STORE: 6, [6]: "APPLE_APP_STORE", GOOGLE_PLAY: 7, [7]: "GOOGLE_PLAY" };
 const obj11 = { AGE_ASSURANCE_GROUP_UNSPECIFIED: 0, [0]: "AGE_ASSURANCE_GROUP_UNSPECIFIED", AGE_ASSURANCE_GROUP_13: 1, [1]: "AGE_ASSURANCE_GROUP_13", AGE_ASSURANCE_GROUP_14: 2, [2]: "AGE_ASSURANCE_GROUP_14", AGE_ASSURANCE_GROUP_15: 3, [3]: "AGE_ASSURANCE_GROUP_15", AGE_ASSURANCE_GROUP_16: 4, [4]: "AGE_ASSURANCE_GROUP_16", AGE_ASSURANCE_GROUP_17: 5, [5]: "AGE_ASSURANCE_GROUP_17", AGE_ASSURANCE_GROUP_18_21: 6, [6]: "AGE_ASSURANCE_GROUP_18_21", AGE_ASSURANCE_GROUP_22_24: 7, [7]: "AGE_ASSURANCE_GROUP_22_24", AGE_ASSURANCE_GROUP_25_34: 8, [8]: "AGE_ASSURANCE_GROUP_25_34", AGE_ASSURANCE_GROUP_35_UP: 9, [9]: "AGE_ASSURANCE_GROUP_35_UP" };
-const obj12 = { USER_LINK_TYPE_UNSPECIFIED: 0, [0]: "USER_LINK_TYPE_UNSPECIFIED", PARENT: 1, [1]: "PARENT", CHILD: 2, [2]: "CHILD" };
+let obj12 = { USER_LINK_TYPE_UNSPECIFIED: 0, [0]: "USER_LINK_TYPE_UNSPECIFIED", PARENT: 1, [1]: "PARENT", CHILD: 2, [2]: "CHILD" };
 const obj13 = { USER_LINK_STATUS_UNSPECIFIED: 0, [0]: "USER_LINK_STATUS_UNSPECIFIED", PENDING: 1, [1]: "PENDING", ACTIVE: 2, [2]: "ACTIVE", INACTIVE: 3, [3]: "INACTIVE", DECLINED: 4, [4]: "DECLINED" };
 const obj14 = { RATE_LIMIT_TIER_UNSPECIFIED: 0, [0]: "RATE_LIMIT_TIER_UNSPECIFIED", UNLIMITED: 1, [1]: "UNLIMITED", TIER_2: 2, [2]: "TIER_2", TIER_3: 3, [3]: "TIER_3", TIER_4: 4, [4]: "TIER_4", DISABLED: 5, [5]: "DISABLED" };
 const obj15 = { FEATURE_LIMIT_NAME_UNSPECIFIED: 0, [0]: "FEATURE_LIMIT_NAME_UNSPECIFIED", GUILD_MESSAGE_SEND: 1, [1]: "GUILD_MESSAGE_SEND", DM_SEND: 2, [2]: "DM_SEND", FRIEND_REQUEST: 3, [3]: "FRIEND_REQUEST", GUILD_CREATE: 4, [4]: "GUILD_CREATE", GUILD_JOIN: 5, [5]: "GUILD_JOIN", GUILD_TEXT_CHANNEL_CREATE: 6, [6]: "GUILD_TEXT_CHANNEL_CREATE", GUILD_UPLOAD_ATTACHMENT: 7, [7]: "GUILD_UPLOAD_ATTACHMENT", DM_UPLOAD_ATTACHMENT: 8, [8]: "DM_UPLOAD_ATTACHMENT", GDM_UPLOAD_ATTACHMENT: 9, [9]: "GDM_UPLOAD_ATTACHMENT", GDM_SEND: 10, [10]: "GDM_SEND", GUILD_VOICE_CHANNEL_CREATE: 11, [11]: "GUILD_VOICE_CHANNEL_CREATE", USER_PROFILE_EDIT: 12, [12]: "USER_PROFILE_EDIT", QUEST_PARTICIPATION: 14, [14]: "QUEST_PARTICIPATION", REPORT_SUBMISSION: 15, [15]: "REPORT_SUBMISSION" };
@@ -221,7 +224,7 @@ const obj16 = { SAFETY_FLAG_TYPE_UNSPECIFIED: 0, [0]: "SAFETY_FLAG_TYPE_UNSPECIF
 const obj17 = { NONE_UNSPECIFIED: 0, [0]: "NONE_UNSPECIFIED", SUBSCRIPTION: 1, [1]: "SUBSCRIPTION", FRACTIONAL_NITRO: 2, [2]: "FRACTIONAL_NITRO", REVERSE_TRIAL: 3, [3]: "REVERSE_TRIAL", SUBSCRIPTION_GROUP: 4, [4]: "SUBSCRIPTION_GROUP" };
 const obj18 = { NONE_UNSPECIFIED: 0, [0]: "NONE_UNSPECIFIED", BOOST_ONLY: 1, [1]: "BOOST_ONLY", TIER_0: 2, [2]: "TIER_0", TIER_1: 3, [3]: "TIER_1", TIER_2: 4, [4]: "TIER_2" };
 const obj19 = { UNSPECIFIED: 0, [0]: "UNSPECIFIED", PRIMARY: 1, [1]: "PRIMARY", MEMBER: 2, [2]: "MEMBER" };
-const obj20 = { UNSPECIFIED: 0, [0]: "UNSPECIFIED", ANIMATED_EMOJIS: 1, [1]: "ANIMATED_EMOJIS", EMOJIS_EVERYWHERE: 2, [2]: "EMOJIS_EVERYWHERE", STICKERS_EVERYWHERE: 3, [3]: "STICKERS_EVERYWHERE", SOUNDBOARD_EVERYWHERE: 4, [4]: "SOUNDBOARD_EVERYWHERE", ANIMATED_AVATAR: 5, [5]: "ANIMATED_AVATAR", CUSTOM_DISCRIMINATOR: 6, [6]: "CUSTOM_DISCRIMINATOR", PREMIUM_GUILD_MEMBER_PROFILE: 7, [7]: "PREMIUM_GUILD_MEMBER_PROFILE", PROFILE_PREMIUM_FEATURES: 8, [8]: "PROFILE_PREMIUM_FEATURES", STREAM_MID_QUALITY: 9, [9]: "STREAM_MID_QUALITY", STREAM_HIGH_QUALITY: 10, [10]: "STREAM_HIGH_QUALITY", CUSTOM_NOTIFICATION_SOUNDS: 11, [11]: "CUSTOM_NOTIFICATION_SOUNDS", VIDEO_FILTER_ASSETS: 12, [12]: "VIDEO_FILTER_ASSETS", INCREASED_FILE_UPLOAD_SIZE: 13, [13]: "INCREASED_FILE_UPLOAD_SIZE", INCREASED_GUILD_LIMIT: 14, [14]: "INCREASED_GUILD_LIMIT", INCREASED_MESSAGE_LENGTH: 15, [15]: "INCREASED_MESSAGE_LENGTH", NITRO_REACTION_TOGGLE: 16, [16]: "NITRO_REACTION_TOGGLE", CLIENT_THEMES: 17, [17]: "CLIENT_THEMES", PREMIUM_COLLECTIBLES: 18, [18]: "PREMIUM_COLLECTIBLES", CUSTOM_CALL_SOUNDS: 19, [19]: "CUSTOM_CALL_SOUNDS", PREMIUM_VOICE_FILTERS: 21, [21]: "PREMIUM_VOICE_FILTERS", CHAT_WALLPAPERS: 22, [22]: "CHAT_WALLPAPERS", MONTHLY_ORBS: 23, [23]: "MONTHLY_ORBS", SHOP_DISCOUNTS: 24, [24]: "SHOP_DISCOUNTS", MORE_QUEST_ORBS: 25, [25]: "MORE_QUEST_ORBS", PROFILE_BADGES: 26, [26]: "PROFILE_BADGES", APP_ICONS: 27, [27]: "APP_ICONS", BOOST_DISCOUNT: 28, [28]: "BOOST_DISCOUNT", FREE_BOOSTS: 29, [29]: "FREE_BOOSTS", INSTALL_PREMIUM_APPLICATIONS: 30, [30]: "INSTALL_PREMIUM_APPLICATIONS", INCREASED_VIDEO_UPLOAD_QUALITY: 31, [31]: "INCREASED_VIDEO_UPLOAD_QUALITY", DISPLAY_NAME_STYLES: 32, [32]: "DISPLAY_NAME_STYLES", VAD_COLORS: 33, [33]: "VAD_COLORS", CUSTOM_TYPING_INDICATOR: 34, [34]: "CUSTOM_TYPING_INDICATOR", PREMIUM_REFERRALS: 35, [35]: "PREMIUM_REFERRALS", PREMIUM_TENURE_BADGE: 36, [36]: "PREMIUM_TENURE_BADGE", SCHEDULED_MESSAGES: 37, [37]: "SCHEDULED_MESSAGES", INCREASED_GROUP_DM_SIZE_LIMIT: 38, [38]: "INCREASED_GROUP_DM_SIZE_LIMIT" };
+const obj20 = { UNSPECIFIED: 0, [0]: "UNSPECIFIED", ANIMATED_EMOJIS: 1, [1]: "ANIMATED_EMOJIS", EMOJIS_EVERYWHERE: 2, [2]: "EMOJIS_EVERYWHERE", STICKERS_EVERYWHERE: 3, [3]: "STICKERS_EVERYWHERE", SOUNDBOARD_EVERYWHERE: 4, [4]: "SOUNDBOARD_EVERYWHERE", ANIMATED_AVATAR: 5, [5]: "ANIMATED_AVATAR", CUSTOM_DISCRIMINATOR: 6, [6]: "CUSTOM_DISCRIMINATOR", PREMIUM_GUILD_MEMBER_PROFILE: 7, [7]: "PREMIUM_GUILD_MEMBER_PROFILE", PROFILE_PREMIUM_FEATURES: 8, [8]: "PROFILE_PREMIUM_FEATURES", STREAM_MID_QUALITY: 9, [9]: "STREAM_MID_QUALITY", STREAM_HIGH_QUALITY: 10, [10]: "STREAM_HIGH_QUALITY", CUSTOM_NOTIFICATION_SOUNDS: 11, [11]: "CUSTOM_NOTIFICATION_SOUNDS", VIDEO_FILTER_ASSETS: 12, [12]: "VIDEO_FILTER_ASSETS", INCREASED_FILE_UPLOAD_SIZE: 13, [13]: "INCREASED_FILE_UPLOAD_SIZE", INCREASED_GUILD_LIMIT: 14, [14]: "INCREASED_GUILD_LIMIT", INCREASED_MESSAGE_LENGTH: 15, [15]: "INCREASED_MESSAGE_LENGTH", NITRO_REACTION_TOGGLE: 16, [16]: "NITRO_REACTION_TOGGLE", CLIENT_THEMES: 17, [17]: "CLIENT_THEMES", PREMIUM_COLLECTIBLES: 18, [18]: "PREMIUM_COLLECTIBLES", CUSTOM_CALL_SOUNDS: 19, [19]: "CUSTOM_CALL_SOUNDS", PREMIUM_VOICE_FILTERS: 21, [21]: "PREMIUM_VOICE_FILTERS", CHAT_WALLPAPERS: 22, [22]: "CHAT_WALLPAPERS", MONTHLY_ORBS: 23, [23]: "MONTHLY_ORBS", SHOP_DISCOUNTS: 24, [24]: "SHOP_DISCOUNTS", MORE_QUEST_ORBS: 25, [25]: "MORE_QUEST_ORBS", PROFILE_BADGES: 26, [26]: "PROFILE_BADGES", APP_ICONS: 27, [27]: "APP_ICONS", BOOST_DISCOUNT: 28, [28]: "BOOST_DISCOUNT", FREE_BOOSTS: 29, [29]: "FREE_BOOSTS", INSTALL_PREMIUM_APPLICATIONS: 30, [30]: "INSTALL_PREMIUM_APPLICATIONS", INCREASED_VIDEO_UPLOAD_QUALITY: 31, [31]: "INCREASED_VIDEO_UPLOAD_QUALITY", DISPLAY_NAME_STYLES: 32, [32]: "DISPLAY_NAME_STYLES", VAD_COLORS: 33, [33]: "VAD_COLORS", CUSTOM_TYPING_INDICATOR: 34, [34]: "CUSTOM_TYPING_INDICATOR", PREMIUM_REFERRALS: 35, [35]: "PREMIUM_REFERRALS", PREMIUM_TENURE_BADGE: 36, [36]: "PREMIUM_TENURE_BADGE", SCHEDULED_MESSAGES: 37, [37]: "SCHEDULED_MESSAGES", INCREASED_GROUP_DM_SIZE_LIMIT: 38, [38]: "INCREASED_GROUP_DM_SIZE_LIMIT", CLOUD_CLIPS: 39, [39]: "CLOUD_CLIPS" };
 const obj21 = { SOURCE_UNSPECIFIED: 0, [0]: "SOURCE_UNSPECIFIED", SOURCE_NITRO: 1, [1]: "SOURCE_NITRO", SOURCE_THIRDPARTY_CROISSANT: 2, [2]: "SOURCE_THIRDPARTY_CROISSANT", SOURCE_BOT: 3, [3]: "SOURCE_BOT", SOURCE_HEXAGON_CAMPAIGN: 4, [4]: "SOURCE_HEXAGON_CAMPAIGN" };
 const MessageType = _mod1199.MessageType;
 class TimeOfDay$Type extends MessageType {
@@ -473,7 +476,7 @@ const items1 = [
   },
   { no: 14, name: "vad_colors", kind: "message", T: T8 }
 ];
-const items39 = new items("discord_protos.users.v1.User", items1, tmp6, tmp5, "create", "internalBinaryRead", tmp4, "internalBinaryWrite", tmp3, undefined, require, dependencyMap, DayOfWeek, obj2, obj3, obj4, obj5, obj6, obj7, obj8, obj9, obj10, obj11, obj12);
+const items40 = new items("discord_protos.users.v1.User", items1, tmp6, tmp5, "create", "internalBinaryRead", tmp4, "internalBinaryWrite", tmp3, undefined, require, dependencyMap, DayOfWeek, obj2, obj3, obj4, obj5, obj6, obj7, obj8, obj9, obj10, obj11, obj12);
 const MessageType3 = _mod1199.MessageType;
 class MediumUser$Type extends MessageType3 {
   constructor() {
@@ -635,7 +638,7 @@ const items2 = [
   },
   { no: 8, name: "phone", kind: "message", T: T10 }
 ];
-const items40 = new items("discord_protos.users.v1.MediumUser", items2, tmp6, tmp5, "create", "internalBinaryRead", tmp4, "internalBinaryWrite", tmp3, undefined, require, dependencyMap, DayOfWeek, obj2, obj3, obj4, obj5, obj6, obj7, obj8, obj9, obj10, obj11, obj12);
+const items41 = new items("discord_protos.users.v1.MediumUser", items2, tmp6, tmp5, "create", "internalBinaryRead", tmp4, "internalBinaryWrite", tmp3, undefined, require, dependencyMap, DayOfWeek, obj2, obj3, obj4, obj5, obj6, obj7, obj8, obj9, obj10, obj11, obj12);
 const MessageType4 = _mod1199.MessageType;
 class UserAvatarDecoration$Type extends MessageType4 {
   constructor() {
@@ -2499,7 +2502,7 @@ class UserData$Type extends MessageType19 {
       name: "perks",
       kind: "message",
       T() {
-        return items331;
+        return items341;
       }
     };
     items[14] = {
@@ -2515,7 +2518,7 @@ class UserData$Type extends MessageType19 {
       name: "country_data",
       kind: "message",
       T() {
-        return items332;
+        return items342;
       }
     };
     items[16] = { no: 17, name: "is_pending_required_action", kind: "scalar", T: 8 };
@@ -2865,7 +2868,7 @@ class UserData$Type extends MessageType19 {
       const joined15 = result.join();
     }
     if (linkedUsers.perks) {
-      const internalBinaryWrite11 = items331.internalBinaryWrite;
+      const internalBinaryWrite11 = items341.internalBinaryWrite;
       const perks = linkedUsers.perks;
       const tagResult19 = tag.tag(14, _mod1199.WireType.LengthDelimited);
       const result1 = internalBinaryWrite11(perks, tagResult19.fork(), writeUnknownFields);
@@ -2879,7 +2882,7 @@ class UserData$Type extends MessageType19 {
       const joined17 = result2.join();
     }
     if (linkedUsers.countryData) {
-      const internalBinaryWrite13 = items332.internalBinaryWrite;
+      const internalBinaryWrite13 = items342.internalBinaryWrite;
       const countryData = linkedUsers.countryData;
       const tagResult21 = tag.tag(16, _mod1199.WireType.LengthDelimited);
       const result3 = internalBinaryWrite13(countryData, tagResult21.fork(), writeUnknownFields);
@@ -4073,20 +4076,21 @@ const guildShardingConfigType2 = new GuildShardingConfig$Type("discord_protos.us
 const MessageType30 = _mod1199.MessageType;
 class PerkConfig$Type extends MessageType30 {
   constructor() {
-    let items = [, , , , , ];
+    let items = [, , , , , , ];
     obj = { no: 1, name: "source", kind: "enum", repeat: 1, T: T46 };
     items[0] = obj;
     items[1] = { no: 2, name: "increased_file_upload_size", kind: "message", oneof: "kind", T: T47 };
     items[2] = { no: 3, name: "increased_guild_limit", kind: "message", oneof: "kind", T: T48 };
     items[3] = { no: 4, name: "display_name_styles", kind: "message", oneof: "kind", T: T49 };
-    obj2 = { no: 5, name: "client_themes", kind: "message", oneof: "kind", T };
+    items[4] = { no: 5, name: "client_themes", kind: "message", oneof: "kind", T: T50 };
+    obj2 = { no: 6, name: "app_icons", kind: "message", oneof: "kind", T };
     class T {
       constructor() {
-        return closure_1_47;
+        return closure_1_48;
       }
     }
-    items[4] = obj2;
-    items[5] = { no: 6, name: "app_icons", kind: "message", oneof: "kind", T: T50 };
+    items[5] = obj2;
+    items[6] = { no: 7, name: "cloud_clips", kind: "message", oneof: "kind", T: T51 };
     const tmp2 = new tmp("discord_protos.users.v1.PerkConfig", items, T);
     return tmp2;
   }
@@ -4138,10 +4142,13 @@ class PerkConfig$Type extends MessageType30 {
           obj5 = { oneofKind: "displayNameStyles", displayNameStyles: guildShardingConfigType6.internalBinaryRead(pos, pos.uint32(), readUnknownField, obj2.kind.displayNameStyles) };
           obj2.kind = obj5;
         } else if (5 === tmp5) {
-          obj10 = { oneofKind: "clientThemes", clientThemes: guildShardingConfigType7.internalBinaryRead(pos, pos.uint32(), readUnknownField, obj2.kind.clientThemes) };
-          obj2.kind = obj10;
+          let obj6 = { oneofKind: "clientThemes", clientThemes: guildShardingConfigType7.internalBinaryRead(pos, pos.uint32(), readUnknownField, obj2.kind.clientThemes) };
+          obj2.kind = obj6;
         } else if (6 === tmp5) {
-          let kind = { oneofKind: "appIcons", appIcons: guildShardingConfigType8.internalBinaryRead(pos, pos.uint32(), readUnknownField, obj2.kind.appIcons) };
+          obj12 = { oneofKind: "appIcons", appIcons: guildShardingConfigType8.internalBinaryRead(pos, pos.uint32(), readUnknownField, obj2.kind.appIcons) };
+          obj2.kind = obj12;
+        } else if (7 === tmp5) {
+          let kind = { oneofKind: "cloudClips", cloudClips: guildShardingConfigType9.internalBinaryRead(pos, pos.uint32(), readUnknownField, obj2.kind.cloudClips) };
           obj2.kind = kind;
         } else {
           let onRead = readUnknownField.readUnknownField;
@@ -4220,6 +4227,13 @@ class PerkConfig$Type extends MessageType30 {
       const internalBinaryWrite5Result = internalBinaryWrite5(appIcons, tagResult5.fork(), writeUnknownFields);
       const joined5 = internalBinaryWrite5Result.join();
     }
+    if ("cloudClips" === source.kind.oneofKind) {
+      internalBinaryWrite6 = guildShardingConfigType9.internalBinaryWrite;
+      const cloudClips = source.kind.cloudClips;
+      const tagResult6 = tag.tag(7, _mod1199.WireType.LengthDelimited);
+      const internalBinaryWrite6Result = internalBinaryWrite6(cloudClips, tagResult6.fork(), writeUnknownFields);
+      const joined6 = internalBinaryWrite6Result.join();
+    }
     let onWrite = writeUnknownFields.writeUnknownFields;
     if (false !== onWrite) {
       if (1 == onWrite) {
@@ -4232,22 +4246,23 @@ class PerkConfig$Type extends MessageType30 {
   }
 }
 const prototype30 = PerkConfig$Type.prototype;
-const items28 = [, , , , , ];
+const items28 = [, , , , , , ];
 const obj38 = { no: 1, name: "source", kind: "enum", repeat: 1, T: T46 };
 items28[0] = obj38;
 items28[1] = { no: 2, name: "increased_file_upload_size", kind: "message", oneof: "kind", T: T47 };
 items28[2] = { no: 3, name: "increased_guild_limit", kind: "message", oneof: "kind", T: T48 };
 items28[3] = { no: 4, name: "display_name_styles", kind: "message", oneof: "kind", T: T49 };
-items28[4] = {
-  no: 5,
-  name: "client_themes",
+items28[4] = { no: 5, name: "client_themes", kind: "message", oneof: "kind", T: T50 };
+items28[5] = {
+  no: 6,
+  name: "app_icons",
   kind: "message",
   oneof: "kind",
   T() {
-    return guildShardingConfigType7;
+    return guildShardingConfigType8;
   }
 };
-items28[5] = { no: 6, name: "app_icons", kind: "message", oneof: "kind", T: T50 };
+items28[6] = { no: 7, name: "cloud_clips", kind: "message", oneof: "kind", T: T51 };
 const guildShardingConfigType3 = new GuildShardingConfig$Type("discord_protos.users.v1.PerkConfig", items28, tmp6, tmp5, "create", "internalBinaryRead", tmp4, "internalBinaryWrite", tmp3, undefined, require, dependencyMap, DayOfWeek, obj2, obj3, obj4, obj5, obj6, obj7, obj8, obj9, obj10, obj11, obj12, obj13, obj14);
 const MessageType31 = _mod1199.MessageType;
 class PerkConfigIncreasedFileUploadSize$Type extends MessageType31 {
@@ -4411,7 +4426,7 @@ const guildShardingConfigType5 = new GuildShardingConfig$Type("discord_protos.us
 const MessageType33 = _mod1199.MessageType;
 class PerkConfigDisplayNameStyles$Type extends MessageType33 {
   constructor() {
-    const items = [{ no: 1, name: "is_restricted_to_allowed_options", kind: "scalar", T: 8 }, { no: 2, name: "allowed_styles", kind: "message", repeat: 1, T: T51 }];
+    const items = [{ no: 1, name: "is_restricted_to_allowed_options", kind: "scalar", T: 8 }, { no: 2, name: "allowed_styles", kind: "message", repeat: 1, T: T52 }];
     const tmp2 = new tmp("discord_protos.users.v1.PerkConfigDisplayNameStyles", items, new.target);
     return tmp2;
   }
@@ -4501,7 +4516,7 @@ class PerkConfigDisplayNameStyles$Type extends MessageType33 {
   }
 }
 const prototype33 = PerkConfigDisplayNameStyles$Type.prototype;
-const items31 = [{ no: 1, name: "is_restricted_to_allowed_options", kind: "scalar", T: 8 }, { no: 2, name: "allowed_styles", kind: "message", repeat: 1, T: T51 }];
+const items31 = [{ no: 1, name: "is_restricted_to_allowed_options", kind: "scalar", T: 8 }, { no: 2, name: "allowed_styles", kind: "message", repeat: 1, T: T52 }];
 const guildShardingConfigType6 = new GuildShardingConfig$Type("discord_protos.users.v1.PerkConfigDisplayNameStyles", items31, tmp6, tmp5, "create", "internalBinaryRead", tmp4, "internalBinaryWrite", tmp3, undefined, require, dependencyMap, DayOfWeek, obj2, obj3, obj4, obj5, obj6, obj7, obj8, obj9, obj10, obj11, obj12, obj13, obj14);
 const MessageType34 = _mod1199.MessageType;
 class PerkConfigClientThemes$Type extends MessageType34 {
@@ -4703,7 +4718,87 @@ const prototype35 = PerkConfigAppIcons$Type.prototype;
 const items33 = [{ no: 1, name: "is_restricted_to_allowed_options", kind: "scalar", T: 8 }, { no: 2, name: "allowed_icon_ids", kind: "scalar", repeat: 2, T: 9 }];
 const guildShardingConfigType8 = new GuildShardingConfig$Type("discord_protos.users.v1.PerkConfigAppIcons", items33, tmp6, tmp5, "create", "internalBinaryRead", tmp4, "internalBinaryWrite", tmp3, undefined, require, dependencyMap, DayOfWeek, obj2, obj3, obj4, obj5, obj6, obj7, obj8, obj9, obj10, obj11, obj12, obj13, obj14);
 const MessageType36 = _mod1199.MessageType;
-class Perks$Type extends MessageType36 {
+class PerkConfigCloudClips$Type extends MessageType36 {
+  constructor() {
+    const items = [{ no: 1, name: "quota_bytes", kind: "scalar", T: 4 }];
+    const tmp2 = new tmp("discord_protos.users.v1.PerkConfigCloudClips", items, new.target);
+    return tmp2;
+  }
+  create(partialSettings) {
+    obj = { quotaBytes: "0" };
+    const _Object = Object;
+    obj2 = { enumerable: false, value: this };
+    _Object.defineProperty(obj, _mod1199.MESSAGE_TYPE, obj2);
+    if (undefined !== partialSettings) {
+      const tmpResult = _mod1199;
+      const result = tmpResult.reflectionMergePartial(this, obj, partialSettings);
+    }
+    return obj;
+  }
+  internalBinaryRead(pos, arg1, readUnknownField, arg3) {
+    let tmp5;
+    let tmp6;
+    const self = this;
+    obj = arg3;
+    if (arg3 == null) {
+      obj = self.create();
+    }
+    const sum = pos.pos + arg1;
+    if (pos.pos < sum) {
+      do {
+        let tmp4 = _slicedToArray(pos.tag(), 2);
+        [tmp5, tmp6] = tmp4;
+        if (1 === tmp5) {
+          let str4 = pos.uint64();
+          obj.quotaBytes = str4.toString();
+        } else {
+          let onRead = readUnknownField.readUnknownField;
+          if ("throw" === onRead) {
+            let tmp15 = globalThis;
+            let _globalThis = globalThis;
+            let _HermesInternal = HermesInternal;
+            let str = ") for ";
+            let str2 = " (wire type ";
+            let str3 = "Unknown field ";
+            let self2 = this;
+            let self3 = this;
+            let error = new Error("Unknown field " + tmp5 + " (wire type " + tmp6 + ") for " + self.typeName);
+            throw error;
+          } else {
+            let skipResult = pos.skip(tmp6);
+            if (false !== onRead) {
+              if (true === onRead) {
+                onRead = _mod1199.UnknownFieldHandler.onRead;
+              }
+              let onReadResult = onRead(self.typeName, obj, tmp5, tmp6, skipResult);
+            }
+          }
+        }
+      } while (pos.pos < sum);
+    }
+    return obj;
+  }
+  internalBinaryWrite(quotaBytes, tag, writeUnknownFields) {
+    if ("0" !== quotaBytes.quotaBytes) {
+      const tagResult = tag.tag(1, _mod1199.WireType.Varint);
+      tagResult.uint64(quotaBytes.quotaBytes);
+    }
+    let onWrite = writeUnknownFields.writeUnknownFields;
+    if (false !== onWrite) {
+      if (1 == onWrite) {
+        onWrite = _mod1199.UnknownFieldHandler.onWrite;
+      }
+      const self = this;
+      onWrite(this.typeName, quotaBytes, tag);
+    }
+    return tag;
+  }
+}
+const prototype36 = PerkConfigCloudClips$Type.prototype;
+const items34 = [{ no: 1, name: "quota_bytes", kind: "scalar", T: 4 }];
+const guildShardingConfigType9 = new GuildShardingConfig$Type("discord_protos.users.v1.PerkConfigCloudClips", items34, tmp6, tmp5, "create", "internalBinaryRead", tmp4, "internalBinaryWrite", tmp3, undefined, require, dependencyMap, DayOfWeek, obj2, obj3, obj4, obj5, obj6, obj7, obj8, obj9, obj10, obj11, obj12, obj13, obj14);
+const MessageType37 = _mod1199.MessageType;
+class Perks$Type extends MessageType37 {
   constructor() {
     const items = [{ no: 1, name: "active_perks_bitmask", kind: "scalar", repeat: 1, T: 4 }, , , ];
     obj = { no: 2, name: "config_by_perk", kind: "map", K: 13, V: obj2 };
@@ -4715,7 +4810,7 @@ class Perks$Type extends MessageType36 {
     }
     items[1] = obj;
     items[2] = { no: 3, name: "rules_version", kind: "scalar", T: 13 };
-    items[3] = { no: 4, name: "updated_at", kind: "message", T: T52 };
+    items[3] = { no: 4, name: "updated_at", kind: "message", T: T53 };
     const tmp2 = new tmp("discord_protos.users.v1.Perks", items, T);
     return tmp2;
   }
@@ -4889,8 +4984,8 @@ class Perks$Type extends MessageType36 {
     return tag;
   }
 }
-const prototype36 = Perks$Type.prototype;
-const items34 = [{ no: 1, name: "active_perks_bitmask", kind: "scalar", repeat: 1, T: 4 }, , , ];
+const prototype37 = Perks$Type.prototype;
+const items35 = [{ no: 1, name: "active_perks_bitmask", kind: "scalar", repeat: 1, T: 4 }, , , ];
 const obj39 = { no: 2, name: "config_by_perk", kind: "map", K: 13, V: obj40 };
 obj40 = { kind: "message", T };
 class T {
@@ -4898,14 +4993,14 @@ class T {
     return guildShardingConfigType3;
   }
 }
-items34[1] = obj39;
-items34[2] = { no: 3, name: "rules_version", kind: "scalar", T: 13 };
-items34[3] = { no: 4, name: "updated_at", kind: "message", T: T52 };
-const items331 = new items33("discord_protos.users.v1.Perks", items34, tmp6, tmp5, "create", "internalBinaryRead", tmp4, "internalBinaryWrite", T, undefined, require, dependencyMap, DayOfWeek, obj2, obj3, obj4, obj5, obj6, obj7, obj8, obj9, obj10, obj11, obj12, obj13);
-const MessageType37 = _mod1199.MessageType;
-class UserCountryData$Type extends MessageType37 {
+items35[1] = obj39;
+items35[2] = { no: 3, name: "rules_version", kind: "scalar", T: 13 };
+items35[3] = { no: 4, name: "updated_at", kind: "message", T: T53 };
+const items341 = new items34("discord_protos.users.v1.Perks", items35, tmp6, tmp5, "create", "internalBinaryRead", tmp4, "internalBinaryWrite", T, undefined, require, dependencyMap, DayOfWeek, obj2, obj3, obj4, obj5, obj6, obj7, obj8, obj9, obj10, obj11, obj12, obj13);
+const MessageType38 = _mod1199.MessageType;
+class UserCountryData$Type extends MessageType38 {
   constructor() {
-    const items = [{ no: 1, name: "calculated_country", kind: "scalar", T: 9 }, { no: 2, name: "last_calculated_at", kind: "message", T: T53 }, , , , , , ];
+    const items = [{ no: 1, name: "calculated_country", kind: "scalar", T: 9 }, { no: 2, name: "last_calculated_at", kind: "message", T: T54 }, , , , , , ];
     obj = { no: 3, name: "country_override", kind: "message", T };
     class T {
       constructor() {
@@ -4913,7 +5008,7 @@ class UserCountryData$Type extends MessageType37 {
       }
     }
     items[2] = obj;
-    items[3] = { no: 4, name: "override_set_at", kind: "message", T: T54 };
+    items[3] = { no: 4, name: "override_set_at", kind: "message", T: T55 };
     items[4] = { no: 5, name: "country_scores", kind: "map", K: 9, V: { kind: "scalar", T: 2 } };
     items[5] = { no: 6, name: "calculated_subdivision", kind: "scalar", T: 9 };
     items[6] = { no: 7, name: "subdivision_override", kind: "scalar", T: 9 };
@@ -5145,10 +5240,10 @@ class UserCountryData$Type extends MessageType37 {
     return tag;
   }
 }
-const prototype37 = UserCountryData$Type.prototype;
-const items35 = [
+const prototype38 = UserCountryData$Type.prototype;
+const items36 = [
   { no: 1, name: "calculated_country", kind: "scalar", T: 9 },
-  { no: 2, name: "last_calculated_at", kind: "message", T: T53 },
+  { no: 2, name: "last_calculated_at", kind: "message", T: T54 },
   {
     no: 3,
     name: "country_override",
@@ -5157,17 +5252,17 @@ const items35 = [
       return require("wrappers").StringValue;
     }
   },
-  { no: 4, name: "override_set_at", kind: "message", T: T54 },
+  { no: 4, name: "override_set_at", kind: "message", T: T55 },
   { no: 5, name: "country_scores", kind: "map", K: 9, V: { kind: "scalar", T: 2 } },
   { no: 6, name: "calculated_subdivision", kind: "scalar", T: 9 },
   { no: 7, name: "subdivision_override", kind: "scalar", T: 9 },
 
 ];
 const obj41 = { no: 8, name: "subdivision_scores", kind: "map", K: 9, V: { kind: "scalar", T: 2 } };
-items35[7] = obj41;
-const items332 = new items33("discord_protos.users.v1.UserCountryData", items35, tmp6, tmp5, "create", "internalBinaryRead", tmp4, "internalBinaryWrite", UserCountryData$Type, undefined, require, dependencyMap, DayOfWeek, obj2, obj3, obj4, obj5, obj6, obj7, obj8, obj9, obj10, obj11, obj12, obj13, obj14, obj15, obj16, obj17, obj18, obj19, obj20, obj21, tmp8, this, items39, this, items40, mediumUserType, mediumUserType1, mediumUserType2, mediumUserType3, mediumUserType4, mediumUserType5, mediumUserType6, mediumUserType7, mediumUserType8, mediumUserType9, mediumUserType10, mediumUserType11, mediumUserType12, mediumUserType13, mediumUserType14, userDataType, tmp27, tmp28, tmp29, items201, items202, items203, this, items231, guildShardingConfigType, guildShardingConfigType1, guildShardingConfigType2, guildShardingConfigType3, guildShardingConfigType4, guildShardingConfigType5, guildShardingConfigType6, guildShardingConfigType7, guildShardingConfigType8, items331, items33, items35, this, tmp, exports, obj41, undefined, 4, 3, 2, 1, 0, 16, 15, 14, 13);
-const MessageType38 = _mod1199.MessageType;
-class VadColors$Type extends MessageType38 {
+items36[7] = obj41;
+const items342 = new items34("discord_protos.users.v1.UserCountryData", items36, tmp6, tmp5, "create", "internalBinaryRead", tmp4, "internalBinaryWrite", UserCountryData$Type, undefined, require, dependencyMap, DayOfWeek, obj2, obj3, obj4, obj5, obj6, obj7, obj8, obj9, obj10, obj11, obj12, obj13, obj14, obj15, obj16, obj17, obj18, obj19, obj20, obj21, tmp8, this, items40, this, items41, mediumUserType, mediumUserType1, mediumUserType2, mediumUserType3, mediumUserType4, mediumUserType5, mediumUserType6, mediumUserType7, mediumUserType8, mediumUserType9, mediumUserType10, mediumUserType11, mediumUserType12, mediumUserType13, mediumUserType14, userDataType, tmp27, tmp28, tmp29, items201, items202, items203, this, items231, guildShardingConfigType, guildShardingConfigType1, guildShardingConfigType2, guildShardingConfigType3, guildShardingConfigType4, guildShardingConfigType5, guildShardingConfigType6, guildShardingConfigType7, guildShardingConfigType8, guildShardingConfigType9, items341, items34, items36, this, tmp, exports, obj41, undefined, 4, 3, 2, 1, 0, 16, 15, 14, 13);
+const MessageType39 = _mod1199.MessageType;
+class VadColors$Type extends MessageType39 {
   constructor() {
     const items = [{ no: 1, name: "colors", kind: "scalar", repeat: 1, T: 13 }];
     const tmp2 = new tmp("discord_protos.users.v1.VadColors", items, new.target);
@@ -5264,18 +5359,18 @@ class VadColors$Type extends MessageType38 {
     return tag;
   }
 }
-const prototype38 = VadColors$Type.prototype;
-const items36 = [];
+const prototype39 = VadColors$Type.prototype;
+const items37 = [];
 const obj42 = { no: 1, name: "colors", kind: "scalar", repeat: 1, T: 13 };
-items36[0] = obj42;
-const userCountryDataType = new UserCountryData$Type("discord_protos.users.v1.VadColors", items36, tmp6, tmp5, "create", "internalBinaryRead", VadColors$Type, "internalBinaryWrite", UserCountryData$Type, undefined, require, dependencyMap, DayOfWeek, obj2, obj3, obj4, obj5, obj6, obj7, obj8, obj9, obj10, obj11, obj12, obj13, obj14, obj15, obj16, obj17, obj18, obj19, obj20, obj21, tmp8, this, items39, this, items40, mediumUserType, mediumUserType1, mediumUserType2, mediumUserType3, mediumUserType4, mediumUserType5, mediumUserType6, mediumUserType7, mediumUserType8, mediumUserType9, mediumUserType10, mediumUserType11, mediumUserType12, mediumUserType13, mediumUserType14, userDataType, tmp27, tmp28, tmp29, items201, items202, items203, this, items231, guildShardingConfigType, guildShardingConfigType1, guildShardingConfigType2, guildShardingConfigType3, guildShardingConfigType4, guildShardingConfigType5, guildShardingConfigType6, guildShardingConfigType7, guildShardingConfigType8, items331, items332, items36, this, tmp, exports, obj42, undefined, 4, 3, 2, 1, 0, 16, 15, 14, 13, 12, 11);
-const MessageType39 = _mod1199.MessageType;
-class AgreementAcceptance$Type extends MessageType39 {
+items37[0] = obj42;
+const userCountryDataType = new UserCountryData$Type("discord_protos.users.v1.VadColors", items37, tmp6, tmp5, "create", "internalBinaryRead", VadColors$Type, "internalBinaryWrite", UserCountryData$Type, undefined, require, dependencyMap, DayOfWeek, obj2, obj3, obj4, obj5, obj6, obj7, obj8, obj9, obj10, obj11, obj12, obj13, obj14, obj15, obj16, obj17, obj18, obj19, obj20, obj21, tmp8, this, items40, this, items41, mediumUserType, mediumUserType1, mediumUserType2, mediumUserType3, mediumUserType4, mediumUserType5, mediumUserType6, mediumUserType7, mediumUserType8, mediumUserType9, mediumUserType10, mediumUserType11, mediumUserType12, mediumUserType13, mediumUserType14, userDataType, tmp27, tmp28, tmp29, items201, items202, items203, this, items231, guildShardingConfigType, guildShardingConfigType1, guildShardingConfigType2, guildShardingConfigType3, guildShardingConfigType4, guildShardingConfigType5, guildShardingConfigType6, guildShardingConfigType7, guildShardingConfigType8, guildShardingConfigType9, items341, items342, items37, this, tmp, exports, obj42, undefined, 4, 3, 2, 1, 0, 16, 15, 14, 13, 12, 11);
+const MessageType40 = _mod1199.MessageType;
+class AgreementAcceptance$Type extends MessageType40 {
   constructor() {
     const items = [, ];
-    obj = { no: 1, name: "accepted_at", kind: "message", T: T55 };
+    obj = { no: 1, name: "accepted_at", kind: "message", T: T56 };
     items[0] = obj;
-    items[1] = { no: 2, name: "version", kind: "message", T: T56 };
+    items[1] = { no: 2, name: "version", kind: "message", T: T57 };
     const tmp2 = new tmp("discord_protos.users.v1.AgreementAcceptance", items, new.target);
     return tmp2;
   }
@@ -5364,20 +5459,20 @@ class AgreementAcceptance$Type extends MessageType39 {
     return tag;
   }
 }
-const prototype39 = AgreementAcceptance$Type.prototype;
-const items37 = [, ];
-const obj43 = { no: 1, name: "accepted_at", kind: "message", T: T55 };
-items37[0] = obj43;
-const obj44 = { no: 2, name: "version", kind: "message", T: T56 };
-items37[1] = obj44;
-const vadColorsType = new VadColors$Type("discord_protos.users.v1.AgreementAcceptance", items37, tmp6, AgreementAcceptance$Type, "create", "internalBinaryRead", VadColors$Type, "internalBinaryWrite", items37, undefined, require, dependencyMap, DayOfWeek, obj2, obj3, obj4, obj5, obj6, obj7, obj8, obj9, obj10, obj11, obj12, obj13, obj14, obj15, obj16, obj17, obj18, obj19, obj20, obj21, tmp8, this, items39, this, items40, mediumUserType, mediumUserType1, mediumUserType2, mediumUserType3, mediumUserType4, mediumUserType5, mediumUserType6, mediumUserType7, mediumUserType8, mediumUserType9, mediumUserType10, mediumUserType11, mediumUserType12, mediumUserType13, mediumUserType14, userDataType, tmp27, tmp28, tmp29, items201, items202, items203, this, items231, guildShardingConfigType, guildShardingConfigType1, guildShardingConfigType2, guildShardingConfigType3, guildShardingConfigType4, guildShardingConfigType5, guildShardingConfigType6, guildShardingConfigType7, guildShardingConfigType8, items331, items332, userCountryDataType, this, tmp, exports, obj44, undefined, 4, 3, 2, 1, 0, 16, 15, 14, 13, 12, 11, 10, 9, 8);
-const MessageType40 = _mod1199.MessageType;
-class AgreementsHistory$Type extends MessageType40 {
+const prototype40 = AgreementAcceptance$Type.prototype;
+const items38 = [, ];
+const obj43 = { no: 1, name: "accepted_at", kind: "message", T: T56 };
+items38[0] = obj43;
+const obj44 = { no: 2, name: "version", kind: "message", T: T57 };
+items38[1] = obj44;
+const vadColorsType = new VadColors$Type("discord_protos.users.v1.AgreementAcceptance", items38, tmp6, AgreementAcceptance$Type, "create", "internalBinaryRead", VadColors$Type, "internalBinaryWrite", items38, undefined, require, dependencyMap, DayOfWeek, obj2, obj3, obj4, obj5, obj6, obj7, obj8, obj9, obj10, obj11, obj12, obj13, obj14, obj15, obj16, obj17, obj18, obj19, obj20, obj21, tmp8, this, items40, this, items41, mediumUserType, mediumUserType1, mediumUserType2, mediumUserType3, mediumUserType4, mediumUserType5, mediumUserType6, mediumUserType7, mediumUserType8, mediumUserType9, mediumUserType10, mediumUserType11, mediumUserType12, mediumUserType13, mediumUserType14, userDataType, tmp27, tmp28, tmp29, items201, items202, items203, this, items231, guildShardingConfigType, guildShardingConfigType1, guildShardingConfigType2, guildShardingConfigType3, guildShardingConfigType4, guildShardingConfigType5, guildShardingConfigType6, guildShardingConfigType7, guildShardingConfigType8, guildShardingConfigType9, items341, items342, userCountryDataType, this, tmp, exports, obj44, undefined, 4, 3, 2, 1, 0, 16, 15, 14, 13, 12, 11, 10, 9, 8);
+const MessageType41 = _mod1199.MessageType;
+class AgreementsHistory$Type extends MessageType41 {
   constructor() {
     const items = [, ];
-    obj = { no: 1, name: "terms", kind: "message", repeat: 1, T: T57 };
+    obj = { no: 1, name: "terms", kind: "message", repeat: 1, T: T58 };
     items[0] = obj;
-    items[1] = { no: 2, name: "privacy", kind: "message", repeat: 1, T: T58 };
+    items[1] = { no: 2, name: "privacy", kind: "message", repeat: 1, T: T59 };
     const tmp2 = new tmp("discord_protos.users.v1.AgreementsHistory", items, new.target);
     return tmp2;
   }
@@ -5476,13 +5571,13 @@ class AgreementsHistory$Type extends MessageType40 {
     return tag;
   }
 }
-const prototype40 = AgreementsHistory$Type.prototype;
-const items38 = [, ];
-const obj45 = { no: 1, name: "terms", kind: "message", repeat: 1, T: T57 };
-items38[0] = obj45;
-const obj46 = { no: 2, name: "privacy", kind: "message", repeat: 1, T: T58 };
-items38[1] = obj46;
-const tmp47 = new "internalBinaryWrite"("discord_protos.users.v1.AgreementsHistory", items38, tmp6, AgreementAcceptance$Type, "create", "internalBinaryRead", AgreementsHistory$Type, "internalBinaryWrite", items38, undefined, require, dependencyMap, DayOfWeek, obj2, obj3, obj4, obj5, obj6, obj7, obj8, obj9, obj10, obj11, obj12, obj13, obj14, obj15, obj16, obj17, obj18, obj19, obj20, obj21, tmp8, this, items39, this, items40, mediumUserType, mediumUserType1, mediumUserType2, mediumUserType3, mediumUserType4, mediumUserType5, mediumUserType6, mediumUserType7, mediumUserType8, mediumUserType9, mediumUserType10, mediumUserType11, mediumUserType12, mediumUserType13, mediumUserType14, userDataType, tmp27, tmp28, tmp29, items201, items202, items203, this, items231, guildShardingConfigType, guildShardingConfigType1, guildShardingConfigType2, guildShardingConfigType3, guildShardingConfigType4, guildShardingConfigType5, guildShardingConfigType6, guildShardingConfigType7, guildShardingConfigType8, items331, items332, userCountryDataType, vadColorsType, this, exports, obj46, undefined, 4, 3, 2, 1, 0, 16, 15, 14, 13, 12, 11);
+const prototype41 = AgreementsHistory$Type.prototype;
+const items39 = [, ];
+const obj45 = { no: 1, name: "terms", kind: "message", repeat: 1, T: T58 };
+items39[0] = obj45;
+const obj46 = { no: 2, name: "privacy", kind: "message", repeat: 1, T: T59 };
+items39[1] = obj46;
+const tmp48 = new "internalBinaryWrite"("discord_protos.users.v1.AgreementsHistory", items39, tmp6, AgreementAcceptance$Type, "create", "internalBinaryRead", AgreementsHistory$Type, "internalBinaryWrite", items39, undefined, require, dependencyMap, DayOfWeek, obj2, obj3, obj4, obj5, obj6, obj7, obj8, obj9, obj10, obj11, obj12, obj13, obj14, obj15, obj16, obj17, obj18, obj19, obj20, obj21, tmp8, this, items40, this, items41, mediumUserType, mediumUserType1, mediumUserType2, mediumUserType3, mediumUserType4, mediumUserType5, mediumUserType6, mediumUserType7, mediumUserType8, mediumUserType9, mediumUserType10, mediumUserType11, mediumUserType12, mediumUserType13, mediumUserType14, userDataType, tmp27, tmp28, tmp29, items201, items202, items203, this, items231, guildShardingConfigType, guildShardingConfigType1, guildShardingConfigType2, guildShardingConfigType3, guildShardingConfigType4, guildShardingConfigType5, guildShardingConfigType6, guildShardingConfigType7, guildShardingConfigType8, guildShardingConfigType9, items341, items342, userCountryDataType, vadColorsType, this, exports, obj46, undefined, 4, 3, 2, 1, 0, 16, 15, 14, 13, 12, 11);
 let result = size.fileFinishedImporting("../discord_common/js/packages/protos/discord_protos/users/v1/user.tsx");
 
 export { DayOfWeek };
@@ -5507,8 +5602,8 @@ export const PremiumSubscriptionGroupRole = obj19;
 export const Perk = obj20;
 export const PerkSource = obj21;
 export const TimeOfDay = tmp8;
-export const User = items39;
-export const MediumUser = items40;
+export const User = items40;
+export const MediumUser = items41;
 export const UserAvatarDecoration = mediumUserType;
 export const UserNameplate = mediumUserType1;
 export const DisplayNameStyles = mediumUserType2;
@@ -5541,8 +5636,9 @@ export const PerkConfigIncreasedGuildLimit = guildShardingConfigType5;
 export const PerkConfigDisplayNameStyles = guildShardingConfigType6;
 export const PerkConfigClientThemes = guildShardingConfigType7;
 export const PerkConfigAppIcons = guildShardingConfigType8;
-export const Perks = items331;
-export const UserCountryData = items332;
+export const PerkConfigCloudClips = guildShardingConfigType9;
+export const Perks = items341;
+export const UserCountryData = items342;
 export const VadColors = userCountryDataType;
 export const AgreementAcceptance = vadColorsType;
-export const AgreementsHistory = tmp47;
+export const AgreementsHistory = tmp48;

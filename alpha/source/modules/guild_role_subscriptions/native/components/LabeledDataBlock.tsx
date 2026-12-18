@@ -1,16 +1,16 @@
-// Module ID: 17530
-// Function ID: 17531
+// Module ID: 17648
+// Function ID: 17649
 // Name: LabeledDataBlock
-// Dependencies: [19, 17, 21, 5315, 575, 5846, 6951, 2]
+// Dependencies: [19, 17, 21, 5327, 575, 5855, 6961, 2]
 // Exports: default
 
-// Module 17530 (LabeledDataBlock)
+// Module 17648 (LabeledDataBlock)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5846 */;
+import Text_Text from "Text/Text" /* 5855 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5315 */;
+import createStyles from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -44,7 +44,7 @@ export default function LabeledDataBlock(arg0) {
   let tmp4Result = null != icon;
   if (tmp4Result) {
     const obj4 = { accessibilityRole: "button", onPress: onPressIcon, children: _false(icon, { size: "sm" }) };
-    const PressableOpacity = tmp5(6951).PressableOpacity;
+    const PressableOpacity = tmp5(6961).PressableOpacity;
     tmp4Result = tmp4(PressableOpacity, obj4);
   }
   items1[1] = tmp4Result;
@@ -52,7 +52,7 @@ export default function LabeledDataBlock(arg0) {
   let tmp4Result2 = children;
   if (typeof children === "string") {
     const obj5 = { variant: "heading-xl/medium", color: "mobile-text-heading-primary", children };
-    tmp4Result2 = tmp4(tmp5(5846).Text, obj5);
+    tmp4Result2 = tmp4(tmp5(5855).Text, obj5);
   }
   items2[1] = tmp4Result2;
   return React3(View, obj);

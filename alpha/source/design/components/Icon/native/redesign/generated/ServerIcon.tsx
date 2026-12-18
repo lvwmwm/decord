@@ -1,14 +1,14 @@
-// Module ID: 10889
-// Function ID: 10890
+// Module ID: 10907
+// Function ID: 10908
 // Name: ServerIcon
-// Dependencies: [19, 21, 575, 6041, 10890, 2]
+// Dependencies: [19, 21, 575, 6050, 10908, 2]
 // Exports: ServerIcon
 
-// Module 10889 (ServerIcon)
+// Module 10907 (ServerIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6041 */;
-import AssetRegistry from "AssetRegistry" /* 10890 */;
+import BaseIconImage2 from "BaseIconImage" /* 6050 */;
+import AssetRegistry from "AssetRegistry" /* 10908 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

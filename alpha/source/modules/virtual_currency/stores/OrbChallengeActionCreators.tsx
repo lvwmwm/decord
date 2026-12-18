@@ -1,10 +1,10 @@
-// Module ID: 15860
-// Function ID: 15861
+// Module ID: 15984
+// Function ID: 15985
 // Name: OrbChallengeActionCreators
-// Dependencies: [5, 1071, 572, 1288, 5999, 1245, 2]
+// Dependencies: [5, 1071, 572, 1288, 6008, 1245, 2]
 // Exports: ackOrbChallengesUnread, claimOrbChallenge, fetchOrbChallenges, fetchOrbChallengesUnread
 
-// Module 15860 (OrbChallengeActionCreators)
+// Module 15984 (OrbChallengeActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;

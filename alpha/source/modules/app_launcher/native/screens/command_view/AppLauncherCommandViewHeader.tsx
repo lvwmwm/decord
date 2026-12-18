@@ -1,21 +1,21 @@
-// Module ID: 13360
-// Function ID: 13361
+// Module ID: 13383
+// Function ID: 13384
 // Name: AppLauncherCommandViewHeader
-// Dependencies: [19, 17, 1507, 21, 13329, 5315, 575, 13238, 1661, 5837, 8788, 6042, 5846, 13361, 2]
+// Dependencies: [19, 17, 1507, 21, 13352, 5327, 575, 13268, 1661, 5846, 8803, 6051, 5855, 13384, 2]
 // Exports: AppLauncherCommandViewHeader
 
-// Module 13360 (AppLauncherCommandViewHeader)
+// Module 13383 (AppLauncherCommandViewHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef1661 from "module_1661" /* 1661 */;
-import useAvatarColorDefault from "useAvatarColor" /* 8788 */;
-import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 13238 */;
-import AppLauncherBackButton from "AppLauncherBackButton" /* 13329 */;
-import CommandDetailsOverflowMenuDefault from "CommandDetailsOverflowMenu" /* 13361 */;
+import useAvatarColorDefault from "useAvatarColor" /* 8803 */;
+import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 13268 */;
+import AppLauncherBackButton from "AppLauncherBackButton" /* 13352 */;
+import CommandDetailsOverflowMenuDefault from "CommandDetailsOverflowMenu" /* 13384 */;
 import react from "react" /* 19 */;
 import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1507 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size_mod from "module_2" /* 2 */;
 
 const AppLauncherBackButtonDefault = AppLauncherBackButton;
@@ -189,7 +189,7 @@ export function AppLauncherCommandViewHeader(onPressBack) {
   AppLauncherCommandViewHeaderTsx3.__workletHash = 3726184428877;
   AppLauncherCommandViewHeaderTsx3.__initData = tmp22;
   const animatedStyle3 = useAnimatedStyle3(AppLauncherCommandViewHeaderTsx3);
-  const tmp3Result4 = section(5837);
+  const tmp3Result4 = section(5846);
   let str = tmp3Result4.useToken(nativeDefault.colors.BACKGROUND_BASE_LOW);
   let tmp29 = memo;
   const tmp28 = useAvatarColorDefault;
@@ -206,7 +206,7 @@ export function AppLauncherCommandViewHeader(onPressBack) {
   const tmp28Result = tmp28(tmp29, str);
   if (null != memo) {
     let obj = { style: tmp.appIcon, source: memo };
-    tmp34 = closure_6(tmp27(6042), obj);
+    tmp34 = closure_6(tmp27(6051), obj);
     tmp35 = closure_6;
   } else {
     let obj2 = { style: items7 };
@@ -230,7 +230,7 @@ export function AppLauncherCommandViewHeader(onPressBack) {
   const obj5 = { lineClamp: 1, animated: true, style: items11, variant: "heading-lg/semibold", color: "text-overlay-light", children: displayName };
   items11 = [tmp.appSmallName, animatedStyle];
   displayName = undefined;
-  const Text = tmp3(5846).Text;
+  const Text = tmp3(5855).Text;
   if (command != null) {
     displayName = command.displayName;
   }

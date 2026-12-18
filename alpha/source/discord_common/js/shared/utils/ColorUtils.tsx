@@ -8,7 +8,7 @@
 import _modDef671 from "module_671" /* 671 */;
 import size from "module_2" /* 2 */;
 
-const f83563 = (item) => {
+const f83752 = (item) => {
   let result1;
   const result = item / 255;
   if (result <= 0.03928) {
@@ -176,14 +176,14 @@ export function int2hsl(color, arg1, saturation) {
   }
   return combined;
 }
-export function hex2rgb(PRIMARY_200, ROLE_ICON_BACKGROUND_ALPHA) {
+export function hex2rgb(token, ROLE_ICON_BACKGROUND_ALPHA) {
   let alphaResult = ROLE_ICON_BACKGROUND_ALPHA;
   if (ROLE_ICON_BACKGROUND_ALPHA === undefined) {
     alphaResult = null;
   }
   const obj = _modDef671;
-  if (obj.valid(PRIMARY_200)) {
-    const obj2 = _modDef671(PRIMARY_200);
+  if (obj.valid(token)) {
+    const obj2 = _modDef671(token);
     const alpha = obj2.alpha;
     if (alphaResult == null) {
       alphaResult = obj2.alpha();
@@ -261,7 +261,7 @@ export function int2rgbArray(modalV2BackgroundColor) {
 }
 export function getLuminance(arg0, arg1, arg2) {
   const items = [arg0, arg1, arg2];
-  const mapped = items.map(f83563);
+  const mapped = items.map(f83752);
   return 0.2126 * mapped[0] + 0.7152 * mapped[1] + 0.0722 * mapped[2];
 }
 export function getContrast(hex2intResult, hex2intResult1) {
@@ -269,11 +269,11 @@ export function getContrast(hex2intResult, hex2intResult1) {
   const items1 = [hex2intResult1 >> 16 & 255, hex2intResult1 >> 8 & 255, 255 & hex2intResult1];
   const items2 = [, , ];
   [arr3[0], arr3[1], arr3[2]] = items;
-  const mapped = items2.map(f83563);
+  const mapped = items2.map(f83752);
   const sum = 0.2126 * mapped[0] + 0.7152 * mapped[1] + 0.0722 * mapped[2];
   const items3 = [, , ];
   [arr4[0], arr4[1], arr4[2]] = items1;
-  const mapped1 = items3.map(f83563);
+  const mapped1 = items3.map(f83752);
   const sum1 = 0.2126 * mapped1[0] + 0.7152 * mapped1[1] + 0.0722 * mapped1[2];
   const sum2 = Math.max(sum, sum1) + 0.05;
   return sum2 / (Math.min(sum, sum1) + 0.05);

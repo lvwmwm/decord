@@ -1,14 +1,15 @@
-// Module ID: 15505
-// Function ID: 15506
+// Module ID: 15623
+// Function ID: 15624
 // Name: ShareUtils
-// Dependencies: [5, 8362, 5320, 6037, 6059, 10077, 8387, 6655, 6653, 8735, 10063, 6148, 2]
-// Exports: sendShareMessage, showInformationToast
+// Dependencies: [5, 8377, 5332, 6665, 6046, 6068, 10093, 8402, 6663, 8750, 10079, 6158, 2]
+// Exports: getSharedAttachmentUploadItem, sendShareMessage, showInformationToast
 
-// Module 15505 (ShareUtils)
-import MessageConstants from "MessageConstants" /* 5320 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6037 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 6059 */;
-import DraftStore from "DraftStore" /* 8362 */;
+// Module 15623 (ShareUtils)
+import MessageConstants from "MessageConstants" /* 5332 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6046 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 6068 */;
+import UploadPlatform from "UploadPlatform" /* 6665 */;
+import DraftStore from "DraftStore" /* 8377 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -74,8 +75,20 @@ let obj = function _sendShareMessage() {
           } else {
             id = user.id;
             attachmentsToUpload = c0.map((uri) => {
-              size = { uri: uri.uri, originalUri: uri.uri, mimeType: uri.mimeType, filename: uri.name, platform: closure_0(c2[7]).UploadPlatform.REACT_NATIVE, width: uri.width, height: uri.height, preTranscodeSourceSize: uri.originalSize };
-              const cloudUpload = new closure_0(c2[8]).CloudUpload(size, guildId.id);
+              size = { uri: uri.uri, originalUri: uri.uri, mimeType: uri.mimeType, filename: uri.name, platform: closure_0(c2[3]).UploadPlatform.REACT_NATIVE, width: null, height: null, preTranscodeSourceSize: null };
+              const CloudUpload = closure_0(c2[8]).CloudUpload;
+              ({ width: obj.width, height: obj.height, originalSize: obj.preTranscodeSourceSize } = uri);
+              const cloudUpload = new CloudUpload(size, guildId.id);
+              let flag = uri.spoiler;
+              if (flag == null) {
+                flag = false;
+              }
+              cloudUpload.spoiler = flag;
+              let description = uri.description;
+              if (description == null) {
+                description = null;
+              }
+              cloudUpload.description = description;
               return cloudUpload;
             });
             user = c2;
@@ -87,7 +100,7 @@ let obj = function _sendShareMessage() {
             }
             closure_5 = parse(tmp44, user);
             if (attachmentsToUpload.length > 0) {
-              let obj3 = closure_131_1(closure_131_2[5]);
+              let obj3 = closure_131_1(closure_131_2[6]);
               obj3.clearAll(id, closure_131_4.ChannelMessage);
             }
             const self = this;
@@ -102,13 +115,14 @@ let obj = function _sendShareMessage() {
                         obj = { uploadError: { file, guildId: guildId.getGuildId(), code, reason } };
                         ({ file, guildId: guildId.getGuildId(), code, reason });
                         closure_1_6.reject(obj);
-                        const obj3 = guildId(c2[5]);
+                        const obj3 = guildId(c2[6]);
                         const obj4 = { channelId, uploads, draftType: uploads.ChannelMessage, resetState: true };
                         obj3.setUploads(obj4);
-                        const obj5 = guildId(c2[6]);
+                        const obj5 = guildId(c2[7]);
                         obj5.saveDraft(channelId, closure_1_2, uploads.ChannelMessage);
                       }
             };
+            let flag = false;
             c4 = 2;
             c5 = 1;
             const obj8 = { value: obj4.sendMessage(user.id, closure_5, false, obj7), done: false };
@@ -140,6 +154,10 @@ const MessageSendLocation = MessageConstants.MessageSendLocation;
 let size = size_mod;
 const result = size.fileFinishedImporting("modules/share/native/ShareUtils.tsx");
 
+export function getSharedAttachmentUploadItem(attachment) {
+  size = { uri: attachment.uri, originalUri: attachment.uri, mimeType: attachment.mimeType, filename: attachment.name, platform: UploadPlatform.UploadPlatform.REACT_NATIVE, width: attachment.width, height: attachment.height, preTranscodeSourceSize: attachment.originalSize };
+  return size;
+}
 export function showInformationToast(intl) {
   const open = ToastActionCreatorsDefault.open;
   obj = { text: intl, icon: CircleInformationIcon.CircleInformationIcon };

@@ -1,14 +1,14 @@
-// Module ID: 8129
-// Function ID: 8130
+// Module ID: 8144
+// Function ID: 8145
 // Name: ExpressiveGradient
-// Dependencies: [19, 17, 21, 575, 5837, 671, 5873, 2]
+// Dependencies: [19, 17, 21, 575, 5846, 671, 5882, 2]
 // Exports: ExpressiveGradient
 
-// Module 8129 (ExpressiveGradient)
+// Module 8144 (ExpressiveGradient)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
-import useToken from "useToken" /* 5837 */;
-import LinearGradientDefault from "LinearGradient" /* 5873 */;
+import useToken from "useToken" /* 5846 */;
+import LinearGradientDefault from "LinearGradient" /* 5882 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

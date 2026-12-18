@@ -1,20 +1,20 @@
-// Module ID: 15777
-// Function ID: 15778
+// Module ID: 15898
+// Function ID: 15899
 // Name: LayoutStore
-// Dependencies: [15778, 15779, 1071, 15780, 15781, 1272, 15782, 12, 504, 510, 572, 2]
+// Dependencies: [15899, 15900, 1071, 15901, 15902, 1272, 15903, 12, 504, 510, 572, 2]
 
-// Module 15777 (LayoutStore)
+// Module 15898 (LayoutStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import v1 from "v1" /* 1272 */;
-import LayoutStoreTypes from "LayoutStoreTypes" /* 15781 */;
-import LayoutUtils from "LayoutUtils" /* 15782 */;
-import LayoutRecord from "LayoutRecord" /* 15778 */;
-import WidgetRecord from "WidgetRecord" /* 15779 */;
-import OverlayLayoutConstants from "OverlayLayoutConstants" /* 15780 */;
+import LayoutStoreTypes from "LayoutStoreTypes" /* 15902 */;
+import LayoutUtils from "LayoutUtils" /* 15903 */;
+import LayoutRecord from "LayoutRecord" /* 15899 */;
+import WidgetRecord from "WidgetRecord" /* 15900 */;
+import OverlayLayoutConstants from "OverlayLayoutConstants" /* 15901 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -30,7 +30,7 @@ const OVERLAY_LEGACY_LAYOUT_VERSION = OverlayLayoutConstants.OVERLAY_LEGACY_LAYO
 ({ OVERLAY_V3_LAYOUT_VERSION, CONJURE_OVERLAY_WIDGET_CHROME } = OverlayLayoutConstants);
 const migrated = "migrated";
 let obj = {};
-let obj2 = { resizeX: false, resizeY: true, dragAnywhere: false, layoutPolicy: LayoutStoreTypes.OverlayWidgetLayoutPolicy.OPTIONAL, defaultSettings: { anchor: { left: 0.175, top: 0.05, bottom: "clearTimeout", right: "_distance" }, size: { width: "auto", height: 0.65 }, pinned: false, minSize: { width: 312, height: 300 } }, version: OVERLAY_LEGACY_LAYOUT_VERSION };
+let obj2 = { resizeX: false, resizeY: true, dragAnywhere: false, layoutPolicy: LayoutStoreTypes.OverlayWidgetLayoutPolicy.OPTIONAL, defaultSettings: { anchor: { left: 0.175, top: 0.05, bottom: "clearTimeout", right: "__workletHash" }, size: { width: "auto", height: 0.65 }, pinned: false, minSize: { width: 312, height: 300 } }, version: OVERLAY_LEGACY_LAYOUT_VERSION };
 obj[OverlayWidgets.GUILDS] = obj2;
 let obj3 = { resizeX: true, resizeY: true, dragAnywhere: false, layoutPolicy: LayoutStoreTypes.OverlayWidgetLayoutPolicy.OPTIONAL, defaultSettings: { anchor: { left: 0.26, top: 0.05, bottom: "set", right: "Map" }, size: { width: 0.565, height: 0.65 }, pinned: true, minSize: { width: 430, height: 300 } }, version: OVERLAY_LEGACY_LAYOUT_VERSION };
 obj[OverlayWidgets.TEXT] = obj3;
@@ -302,7 +302,7 @@ let items = [
     let closure_129_1;
     let items2;
     let pinnedWidgets;
-    const f135680 = (id) => {
+    const f136190 = (id) => {
       let rect = null;
       if (null != closure_1_0) {
         rect = closure_1_0[id];
@@ -332,9 +332,9 @@ let items = [
         let items = [];
         const items1 = [migrated, ];
         obj2 = { layouts: items2, widgets: items };
-        items1[1] = { id: migrated, widgets: pinnedWidgets.map(f135680) };
+        items1[1] = { id: migrated, widgets: pinnedWidgets.map(f136190) };
         items2 = [items1];
-        const obj3 = { id: migrated, widgets: pinnedWidgets.map(f135680) };
+        const obj3 = { id: migrated, widgets: pinnedWidgets.map(f136190) };
         return obj2;
       }
     }

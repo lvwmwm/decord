@@ -1,19 +1,19 @@
-// Module ID: 6803
-// Function ID: 6804
+// Module ID: 6813
+// Function ID: 6814
 // Name: MemberVerificationForm
-// Dependencies: [5, 32, 19, 17, 6774, 1071, 21, 5315, 6037, 1114, 6776, 6804, 5350, 504, 6805, 6745, 6806, 7407, 5860, 2]
+// Dependencies: [5, 32, 19, 17, 6784, 1071, 21, 5327, 6046, 1114, 6786, 6814, 5700, 504, 6815, 6755, 6816, 7417, 5869, 2]
 // Exports: default
 
-// Module 6803 (MemberVerificationForm)
+// Module 6813 (MemberVerificationForm)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5350 */;
-import MemberVerificationFormStore2 from "MemberVerificationFormStore" /* 6774 */;
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5700 */;
+import MemberVerificationFormStore2 from "MemberVerificationFormStore" /* 6784 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5315 */;
+import createStyles from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

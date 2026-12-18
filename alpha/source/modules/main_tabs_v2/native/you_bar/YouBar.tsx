@@ -1,35 +1,37 @@
-// Module ID: 18892
-// Function ID: 18893
+// Module ID: 18970
+// Function ID: 18971
 // Name: YouBar
-// Dependencies: [5, 19, 17, 5339, 18893, 5347, 1391, 17371, 1071, 5164, 21, 5315, 575, 17362, 11806, 11802, 11815, 12001, 17370, 17375, 1661, 5857, 9082, 9092, 9817, 18894, 16909, 504, 10744, 18903, 5488, 5757, 1258, 12, 18904, 2127, 5487, 12387, 9100, 5151, 1114, 8354, 11809, 7109, 1714, 1189, 18918, 18919, 18920, 18925, 18927, 18929, 13601, 5375, 18930, 18931, 2]
+// Dependencies: [5, 19, 17, 5351, 18971, 5697, 1391, 17489, 1071, 5176, 21, 5327, 575, 17480, 11827, 11823, 11836, 12031, 17488, 17493, 1661, 5866, 9097, 9108, 9833, 18972, 17031, 504, 10762, 18981, 5473, 5766, 1258, 12, 18915, 7789, 18982, 2127, 5472, 12417, 9116, 5163, 1114, 8369, 11830, 7119, 1714, 1189, 18996, 18997, 18998, 19003, 19005, 19007, 13624, 5360, 19008, 19009, 2]
 
-// Module 18892 (YouBar)
+// Module 18970 (YouBar)
 import _mod12 from "module_12" /* 12 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import dismissible_content from "dismissible_content" /* 5151 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5164 */;
-import native from "native" /* 5375 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5487 */;
-import HapticUtils from "HapticUtils" /* 5757 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7109 */;
-import openUserSettings from "openUserSettings" /* 8354 */;
-import transitionToGuild from "transitionToGuild" /* 9100 */;
-import getNavigatorCurrentRouteDefault from "getNavigatorCurrentRoute" /* 12387 */;
-import SurveyInviteStore from "SurveyInviteStore" /* 18893 */;
-import YouBarFloatingShadeDefault from "YouBarFloatingShade" /* 18930 */;
-import ConnectionBannerDefault from "ConnectionBanner" /* 18931 */;
+import dismissible_content from "dismissible_content" /* 5163 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5176 */;
+import native from "native" /* 5360 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5472 */;
+import HapticUtils from "HapticUtils" /* 5766 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7119 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7789 */;
+import openUserSettings from "openUserSettings" /* 8369 */;
+import transitionToGuild from "transitionToGuild" /* 9116 */;
+import getNavigatorCurrentRouteDefault from "getNavigatorCurrentRoute" /* 12417 */;
+import trackNavButtonClickedDefault from "trackNavButtonClicked" /* 18915 */;
+import SurveyInviteStore from "SurveyInviteStore" /* 18971 */;
+import YouBarFloatingShadeDefault from "YouBarFloatingShade" /* 19008 */;
+import ConnectionBannerDefault from "ConnectionBanner" /* 19009 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5339 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5347 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5351 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5697 */;
 import UserStore from "UserStore" /* 1391 */;
-import YouBarConstants from "YouBarConstants" /* 17371 */;
+import YouBarConstants from "YouBarConstants" /* 17489 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -76,10 +78,10 @@ let closure_27 = react.memo(function YouBar() {
   let animatedRef;
   let avatarAnchorRef;
   let intl;
-  let items11;
-  let items12;
   let items13;
+  let items14;
   let items15;
+  let items17;
   let markAsDismissed;
   let obj8;
   let sharedValue;
@@ -91,9 +93,8 @@ let closure_27 = react.memo(function YouBar() {
   let tmp23;
   let tmp24;
   let tmp25;
-  let tmp50;
-  let tmp54Result4;
-  let translateX;
+  let tmp52;
+  let tmp56Result4;
   let youBarHorizontalMargin;
   let tmp = closure_22();
   const tmp2 = youBarHorizontalMargin;
@@ -105,13 +106,13 @@ let closure_27 = react.memo(function YouBar() {
   let obj3 = youBarHorizontalMargin(sharedValue[14]);
   const isMobileRTCV2Enabled = obj3.useIsMobileRTCV2Enabled("YouBar");
   let obj4 = youBarHorizontalMargin(sharedValue[15]);
-  let tmp54Result5 = obj4.useVoicePanelDockHeight() > 0;
+  let tmp56Result5 = obj4.useVoicePanelDockHeight() > 0;
   let str = "quest-bar";
   if (!isMobileQuestDockRenderedBase) {
     let str2 = "survey-card";
     if (!tmp8) {
       let str3 = null;
-      if (tmp54Result5) {
+      if (tmp56Result5) {
         str3 = "voice-panel-dock";
       }
       str2 = str3;
@@ -199,9 +200,9 @@ let closure_27 = react.memo(function YouBar() {
     ref2.current = visibleContent;
     ref.current = markAsDismissed;
   }, items3);
-  let items4 = [translateX];
+  let items4 = [gesture];
   const tmp2Result23 = tmp2(tmp3[27]);
-  const stateFromStores = tmp2Result23.useStateFromStores(items4, () => translateX.getCurrentUser());
+  const stateFromStores = tmp2Result23.useStateFromStores(items4, () => gesture.getCurrentUser());
   const tmp2Result24 = tmp2(tmp3[28]);
   const nameplate = tmp2Result24.useNameplate({ user: stateFromStores });
   const tmp2Result25 = tmp2(tmp3[29]);
@@ -270,10 +271,25 @@ let closure_27 = react.memo(function YouBar() {
       }
     }, 500, { leading: true, trailing: false });
   }, items5);
-  const items6 = [sharedValue];
-  const items7 = [sharedValue];
-  const callback = obj9.useCallback(visibleContent(function*(arg0, value) {
+  const items6 = [memo1];
+  const items7 = [memo1];
+  const callback = obj9.useCallback(() => {
+    const obj = { location: AnalyticsLocationDefault.YOU_BAR, button: "profile" };
+    const tmp = trackNavButtonClickedDefault;
+    tmp(obj);
+    memo1();
+  }, items6);
+  const callback1 = obj9.useCallback(() => {
+    const obj = { location: AnalyticsLocationDefault.YOU_BAR, button: "avatar" };
+    const tmp = trackNavButtonClickedDefault;
+    tmp(obj);
+    memo1();
+  }, items7);
+  const items8 = [sharedValue];
+  const items9 = [sharedValue];
+  const callback2 = obj9.useCallback(visibleContent(function*(arg0, value) {
     let closure_0;
+    let closure_1;
     let paths;
     if (c3 === 2) {
       c3 = 3;
@@ -300,12 +316,14 @@ let closure_27 = react.memo(function YouBar() {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            let closure_1 = tmp4;
             tmp = undefined;
+            const obj4 = { location: tmp4(sharedValue[35]).YOU_BAR, button: "profile", gesture: "long_press" };
+            const tmp22 = tmp4(sharedValue[34]);
+            tmp22(obj4);
             sharedValue = 1;
             c3 = 1;
-            const obj4 = { value: tmp(sharedValue[35])(sharedValue[34], sharedValue.paths), done: false };
-            return obj4;
+            const obj6 = { value: tmp(sharedValue[37])(sharedValue[36], sharedValue.paths), done: false };
+            return obj6;
           }
         } else if (arg0 === 1) {
           c3 = 3;
@@ -323,25 +341,25 @@ let closure_27 = react.memo(function YouBar() {
           c3 = 3;
           return { value: "JSON", done: null };
         }
-      } catch (tmp9) {
+      } catch (tmp5) {
         c3 = 3;
-        throw tmp9;
+        throw tmp5;
       }
     }
-  }), items6);
-  const items8 = [sharedValue];
-  const callback1 = obj9.useCallback(() => {
-    const result = sharedValue.set(true);
-  }, items7);
-  const callback2 = obj9.useCallback(() => {
-    const result = sharedValue.set(false);
-  }, items8);
+  }), items8);
+  const items10 = [sharedValue];
   const callback3 = obj9.useCallback(() => {
+    const result = sharedValue.set(true);
+  }, items9);
+  const callback4 = obj9.useCallback(() => {
+    const result = sharedValue.set(false);
+  }, items10);
+  const callback5 = obj9.useCallback(() => {
     const obj = NavigationRouteUtils;
     const coerceGuildsRouteResult = obj.coerceGuildsRoute(getNavigatorCurrentRouteDefault());
     if (null != coerceGuildsRouteResult) {
       const tmpResult = HapticUtils;
-      const result = tmpResult.triggerHapticFeedback(tmp(5757).HapticFeedbackTypes.SOFT);
+      const result = tmpResult.triggerHapticFeedback(tmp(5766).HapticFeedbackTypes.SOFT);
       const params = coerceGuildsRouteResult.params;
       let guildId;
       if (params != null) {
@@ -362,33 +380,33 @@ let closure_27 = react.memo(function YouBar() {
       }
     }
   }, []);
-  const items9 = [callback3];
+  const items11 = [callback5];
   const memo2 = obj9.useMemo(() => {
     let intl;
     let intl2;
-    const obj = { name: "open-settings", label: intl.string(youBarHorizontalMargin(sharedValue[40]).t["3/IlR0"]) };
-    intl = youBarHorizontalMargin(sharedValue[40]).intl;
+    const obj = { name: "open-settings", label: intl.string(youBarHorizontalMargin(sharedValue[42]).t["3/IlR0"]) };
+    intl = youBarHorizontalMargin(sharedValue[42]).intl;
     const items = [obj, ];
-    const obj2 = { name: "open-dms", label: intl2.string(youBarHorizontalMargin(sharedValue[40]).t.GqXUt1) };
-    intl2 = youBarHorizontalMargin(sharedValue[40]).intl;
+    const obj2 = { name: "open-dms", label: intl2.string(youBarHorizontalMargin(sharedValue[42]).t.GqXUt1) };
+    intl2 = youBarHorizontalMargin(sharedValue[42]).intl;
     items[1] = obj2;
     return items;
   }, []);
-  const callback4 = obj9.useCallback((nativeEvent) => {
+  const callback6 = obj9.useCallback((nativeEvent) => {
     const actionName = nativeEvent.nativeEvent.actionName;
     if ("open-settings" === actionName) {
       const obj = openUserSettings;
       obj.openUserSettings();
     } else if ("open-dms" === actionName) {
-      callback3();
+      callback5();
     }
-  }, items9);
+  }, items11);
   const context = obj9.useContext(require("MainTabsNavigatorPanelContext"));
   gesture = context.gesture;
-  translateX = context.translateX;
+  const translateX = context.translateX;
   const tmp2Result26 = tmp2(tmp3[20]);
   const sharedValue1 = tmp2Result26.useSharedValue(0);
-  const items10 = [callback3, gesture, sharedValue1, translateX];
+  const items12 = [callback5, gesture, sharedValue1, translateX];
   const memo3 = obj9.useMemo(() => {
     let tmp10;
     let tmp12;
@@ -445,7 +463,7 @@ let closure_27 = react.memo(function YouBar() {
     const onEnd = onBeginResult.onTouchesMove(YouBarTsx3).onEnd;
     onBeginResult.onTouchesMove(YouBarTsx3);
     items4[1] = _mod1714.scheduleOnRN;
-    items4[2] = callback3;
+    items4[2] = callback5;
     c0 = undefined;
     c1 = undefined;
     [tmp12, tmp13, tmp14] = items4;
@@ -465,61 +483,61 @@ let closure_27 = react.memo(function YouBar() {
     YouBarTsx4.__workletHash = 14643495293573;
     YouBarTsx4.__initData = tmp12;
     return onEnd(YouBarTsx4);
-  }, items10);
-  const AVATAR_SIZE_MAP = tmp2(tmp3[45]).AVATAR_SIZE_MAP;
+  }, items12);
+  const AVATAR_SIZE_MAP = tmp2(tmp3[47]).AVATAR_SIZE_MAP;
   if (tmp9) {
-    tmp50 = AVATAR_SIZE_MAP[closure_15];
+    tmp52 = AVATAR_SIZE_MAP[closure_15];
   } else {
-    tmp50 = AVATAR_SIZE_MAP[closure_14];
+    tmp52 = AVATAR_SIZE_MAP[closure_14];
   }
-  let obj5 = { ref: animatedRef, style: items11, shouldRasterizeIOS: true, children: items12 };
-  items11 = [tmp.youRow, memo, animatedStyle];
+  let obj5 = { ref: animatedRef, style: items13, shouldRasterizeIOS: true, children: items14 };
+  items13 = [tmp.youRow, memo, animatedStyle];
   const View = tmp29(tmp3[20]).View;
-  items12 = [closure_19(require("YouBarBackground"), { hasNameplate: null != nameplate, barWidth: diff, condensedReason: str, avatarSize: tmp50 }), , , ];
-  let tmp54Result = tmp36;
-  const tmp53 = closure_21;
-  if (tmp54Result) {
-    const obj6 = { nameplate, barWidth: diff, isQuestRendered: isMobileQuestDockRenderedBase, avatarSize: tmp50 };
-    tmp54Result = tmp54(tmp29(tmp3[47]), obj6);
+  items14 = [closure_19(require("YouBarBackground"), { hasNameplate: null != nameplate, barWidth: diff, condensedReason: str, avatarSize: tmp52 }), , , ];
+  let tmp56Result = tmp36;
+  const tmp55 = closure_21;
+  if (tmp56Result) {
+    let obj6 = { nameplate, barWidth: diff, isQuestRendered: isMobileQuestDockRenderedBase, avatarSize: tmp52 };
+    tmp56Result = tmp56(tmp29(tmp3[49]), obj6);
   }
-  items12[1] = tmp54Result;
+  items14[1] = tmp56Result;
   const obj7 = { gesture: memo3, children: closure_19(ref2, obj8) };
-  obj8 = { style: tmp.youPressable, android_ripple: { color: "transparent" }, accessibilityRole: "button", accessibilityLabel: youBarAccessibilityLabel, accessibilityHint: intl.string(tmp2(tmp3[40]).t.cSgdvE), accessibilityActions: memo2, onAccessibilityAction: callback4, onPressIn: callback1, onPressOut: callback2, onPress: memo1, onLongPress: callback, hitSlop, testID: "you_bar_profile_button", children: closure_19(require("YouBarUser"), { isCondensed: tmp9, onAvatarPress: memo1, avatarCoachmarkAnchorRef: avatarAnchorRef }) };
-  const GestureDetector = tmp2(tmp3[43]).GestureDetector;
-  intl = tmp2(tmp3[40]).intl;
-  items12[2] = closure_19(GestureDetector, obj7);
+  obj8 = { style: tmp.youPressable, android_ripple: { color: "transparent" }, accessibilityRole: "button", accessibilityLabel: youBarAccessibilityLabel, accessibilityHint: intl.string(tmp2(tmp3[42]).t.cSgdvE), accessibilityActions: memo2, onAccessibilityAction: callback6, onPressIn: callback3, onPressOut: callback4, onPress: callback, onLongPress: callback2, hitSlop, testID: "you_bar_profile_button", children: closure_19(require("YouBarUser"), { isCondensed: tmp9, onAvatarPress: callback1, avatarCoachmarkAnchorRef: avatarAnchorRef }) };
+  const GestureDetector = tmp2(tmp3[45]).GestureDetector;
+  intl = tmp2(tmp3[42]).intl;
+  items14[2] = closure_19(GestureDetector, obj7);
   let placement;
-  const obj10 = { style: tmp.youRowRight, children: items13 };
-  const tmp56 = ref;
+  const obj10 = { style: tmp.youRowRight, children: items15 };
+  const tmp58 = ref;
   if (tmp30 != null) {
     placement = tmp30.placement;
   }
   if ("you_bar" === placement) {
     const obj11 = { hasNameplate: null != nameplate, canUnpin: tmp30.canPin };
-    tmp54Result4 = tmp54(tmp29(tmp3[49]), obj11);
+    tmp56Result4 = tmp56(tmp29(tmp3[51]), obj11);
   } else {
-    tmp54Result4 = null;
+    tmp56Result4 = null;
     if (tmp28) {
       const obj12 = { hasNameplate: null != nameplate };
-      tmp54Result4 = tmp54(tmp29(tmp3[50]), obj12);
+      tmp56Result4 = tmp56(tmp29(tmp3[52]), obj12);
     }
   }
-  items13 = [tmp54Result4, closure_19(require("YouBarNotificationsButton"), { hasNameplate: null != nameplate })];
-  items12[3] = closure_20(tmp56, obj10);
+  items15 = [tmp56Result4, closure_19(require("YouBarNotificationsButton"), { hasNameplate: null != nameplate })];
+  items14[3] = closure_20(tmp58, obj10);
   const children = [closure_20(View, obj5), ];
-  let tmp54Result6 = isMobileRTCV2Enabled;
-  if (tmp54Result6) {
-    const obj13 = { style: items15, pointerEvents: "none", collapsable: false, children: tmp54Result5 };
-    items15 = [tmp.dockRimRow, memo, animatedStyle];
+  let tmp56Result6 = isMobileRTCV2Enabled;
+  if (tmp56Result6) {
+    const obj13 = { style: items17, pointerEvents: "none", collapsable: false, children: tmp56Result5 };
+    items17 = [tmp.dockRimRow, memo, animatedStyle];
     const View2 = tmp29(tmp3[20]).View;
-    if (tmp54Result5) {
+    if (tmp56Result5) {
       const obj14 = { style: tmp.dockRim };
-      tmp54Result5 = tmp54(tmp29(tmp3[52]), obj14);
+      tmp56Result5 = tmp56(tmp29(tmp3[54]), obj14);
     }
-    tmp54Result6 = tmp54(View2, obj13);
+    tmp56Result6 = tmp56(View2, obj13);
   }
-  children[1] = tmp54Result6;
-  return closure_20(tmp53, { children });
+  children[1] = tmp56Result6;
+  return closure_20(tmp55, { children });
 });
 const memoResult = react.memo(function YouBarThemed() {
   let gradientPreset;

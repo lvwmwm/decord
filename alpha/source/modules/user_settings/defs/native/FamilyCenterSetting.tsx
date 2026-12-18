@@ -1,19 +1,19 @@
-// Module ID: 17066
-// Function ID: 17067
+// Module ID: 17188
+// Function ID: 17189
 // Name: FamilyCenterSetting
-// Dependencies: [19, 1071, 21, 17067, 17068, 8184, 575, 1114, 2892, 11972, 6899, 17071, 2]
+// Dependencies: [19, 1071, 21, 17189, 17190, 8199, 575, 1114, 2900, 11993, 6909, 17193, 2]
 
-// Module 17066 (FamilyCenterSetting)
+// Module 17188 (FamilyCenterSetting)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
-import _modDef2892 from "module_2892" /* 2892 */;
-import GroupIcon from "GroupIcon" /* 6899 */;
-import useIsParentalConsentBannerActive from "useIsParentalConsentBannerActive" /* 17067 */;
-import useParentalConsentWarning from "useParentalConsentWarning" /* 17068 */;
+import _modDef2900 from "module_2900" /* 2900 */;
+import GroupIcon from "GroupIcon" /* 6909 */;
+import useIsParentalConsentBannerActive from "useIsParentalConsentBannerActive" /* 17189 */;
+import useParentalConsentWarning from "useParentalConsentWarning" /* 17190 */;
 import react from "react" /* 19 */;
-import SettingBuilders from "SettingBuilders" /* 11972 */;
+import SettingBuilders from "SettingBuilders" /* 11993 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -23,7 +23,7 @@ const jsx = Fragment.jsx;
 let obj = {
   useTitle() {
     const intl = intl2.intl;
-    return intl.string(_modDef2892.RZqaJn);
+    return intl.string(_modDef2900.RZqaJn);
   },
   parent: null,
   IconComponent: GroupIcon.GroupIcon,
@@ -45,9 +45,9 @@ let obj = {
       if (null != daysRemaining) {
         tmp6 = null;
         if (daysRemaining >= 0) {
-          const WarningIcon = tmp(8184).WarningIcon;
+          const WarningIcon = tmp(8199).WarningIcon;
           const intl = tmp(1114).intl;
-          tmp6 = <WarningIcon size="sm" color={nativeDefault.colors.ICON_FEEDBACK_WARNING} accessible accessibilityLabel={intl.string(_modDef2892.wucWfE)} />;
+          tmp6 = <WarningIcon size="sm" color={nativeDefault.colors.ICON_FEEDBACK_WARNING} accessible accessibilityLabel={intl.string(_modDef2900.wucWfE)} />;
         }
       }
     }

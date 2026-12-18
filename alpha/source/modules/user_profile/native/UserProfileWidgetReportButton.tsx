@@ -1,18 +1,18 @@
-// Module ID: 15180
-// Function ID: 15181
+// Module ID: 15211
+// Function ID: 15212
 // Name: UserProfileWidgetReportButton
-// Dependencies: [19, 17, 21, 1114, 11280, 15181, 10141, 8001, 575, 2]
+// Dependencies: [19, 17, 21, 1114, 11301, 15212, 10159, 8015, 575, 2]
 // Exports: default
 
-// Module 15180 (UserProfileWidgetReportButton)
+// Module 15211 (UserProfileWidgetReportButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
-import MoreHorizontalIcon2 from "MoreHorizontalIcon" /* 8001 */;
-import ContextMenu from "ContextMenu" /* 10141 */;
-import FlagIcon from "FlagIcon" /* 11280 */;
-import showReportModalForUserWidget from "showReportModalForUserWidget" /* 15181 */;
+import MoreHorizontalIcon2 from "MoreHorizontalIcon" /* 8015 */;
+import ContextMenu from "ContextMenu" /* 10159 */;
+import FlagIcon from "FlagIcon" /* 11301 */;
+import showReportModalForUserWidget from "showReportModalForUserWidget" /* 15212 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

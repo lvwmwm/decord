@@ -1,16 +1,16 @@
-// Module ID: 8066
-// Function ID: 8067
+// Module ID: 8080
+// Function ID: 8081
 // Name: FederatedSocialModal
-// Dependencies: [5, 32, 19, 21, 5315, 7563, 1114, 7775, 6034, 8067, 7710, 5846, 7054, 1189, 5860, 6970, 7454, 2]
+// Dependencies: [5, 32, 19, 21, 5327, 7573, 1114, 7785, 6043, 8081, 7720, 5855, 7064, 1189, 5869, 6980, 7464, 2]
 // Exports: default
 
-// Module 8066 (FederatedSocialModal)
-import PlatformsDefault from "Platforms" /* 7563 */;
+// Module 8080 (FederatedSocialModal)
+import PlatformsDefault from "Platforms" /* 7573 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5315 */;
+import createStyles from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

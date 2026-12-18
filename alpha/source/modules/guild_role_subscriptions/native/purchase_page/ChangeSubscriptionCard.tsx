@@ -1,24 +1,24 @@
-// Module ID: 19187
-// Function ID: 19188
+// Module ID: 19265
+// Function ID: 19266
 // Name: ChangeSubscriptionCard
-// Dependencies: [32, 19, 17, 1071, 21, 5315, 575, 5846, 1636, 17535, 2177, 7738, 1114, 1189, 19180, 5894, 19188, 2127, 5755, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5327, 575, 5855, 1636, 17653, 2177, 7748, 1114, 1189, 19258, 5903, 19266, 2127, 5764, 2]
 // Exports: default
 
-// Module 19187 (ChangeSubscriptionCard)
+// Module 19265 (ChangeSubscriptionCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
 import asyncRequire from "asyncRequire" /* 2127 */;
 import _modDef2177 from "module_2177" /* 2177 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5894 */;
-import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17535 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5903 */;
+import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17653 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5315 */;
+import createStyles from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 let c9;
@@ -62,13 +62,13 @@ export default function ChangeSubscriptionCard(activeSubscription) {
   const obj5 = { paddingBottom: 16 + bottom };
   items[1] = obj5;
   const formatResult = obj3.format("MMMM Do");
-  const BottomSheet = activeSubscription(7738).BottomSheet;
+  const BottomSheet = activeSubscription(7748).BottomSheet;
   const obj6 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", children: intl.format(activeSubscription(1114).t.l3uCCX, { activeListingName: first }) };
-  const Text = activeSubscription(5846).Text;
+  const Text = activeSubscription(5855).Text;
   intl = activeSubscription(1114).intl;
   items1 = [closure_7(Text, obj6), closure_7(activeSubscription(1189).Spacer, { size: 16 }), , ];
   const obj7 = { variant: "body-sm/normal", color: "text-default", children: items2 };
-  const Text2 = activeSubscription(5846).Text;
+  const Text2 = activeSubscription(5855).Text;
   const intl2 = activeSubscription(1114).intl;
   items2 = [, , ];
   const obj8 = { activeListingName: first, changeToListingName: first1, billingEndDate: formatResult, emphasisHook };
@@ -88,12 +88,12 @@ export default function ChangeSubscriptionCard(activeSubscription) {
       onPress: function handleCancelSubscription() {
           const obj = ModalActionCreatorsDefault;
           const obj2 = { subscriptionId: activeSubscription.id };
-          obj.pushLazy(asyncRequire(19188, dependencyMap.paths), obj2);
+          obj.pushLazy(asyncRequire(19266, dependencyMap.paths), obj2);
           const obj3 = ActionSheetActionCreatorsDefault;
           obj3.hideActionSheet();
         }
     };
-    const ArrowButton = tmp7(19180).ArrowButton;
+    const ArrowButton = tmp7(19258).ArrowButton;
     intl4 = tmp7(1114).intl;
     items3[1] = closure_7(ArrowButton, obj11);
     tmp8Result = tmp8(closure_9, obj10);

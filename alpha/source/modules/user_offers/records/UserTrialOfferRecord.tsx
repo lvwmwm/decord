@@ -1,124 +1,97 @@
-// Module ID: 6146
-// Function ID: 6147
+// Module ID: 6155
+// Function ID: 6156
 // Name: UserTrialOfferRecord
-// Dependencies: [1411, 6147, 1393, 2]
+// Dependencies: [1411, 6156, 1393, 6157, 2]
 
-// Module 6146 (UserTrialOfferRecord)
+// Module 6155 (UserTrialOfferRecord)
 import PremiumConstants from "PremiumConstants" /* 1393 */;
+import OfferDateUtils from "OfferDateUtils" /* 6157 */;
 import Record from "Record" /* 1411 */;
-import SubscriptionTrialRecord from "SubscriptionTrialRecord" /* 6147 */;
+import SubscriptionTrialRecord from "SubscriptionTrialRecord" /* 6156 */;
 import size from "module_2" /* 2 */;
 
-let closure_1 = PremiumConstants.PREMIUM_TIER_2_REFERRAL_TRIAL_ID;
+let closure_3 = PremiumConstants.PREMIUM_TIER_2_REFERRAL_TRIAL_ID;
 class UserTrialOfferRecord extends Record {
-  constructor(referrerId) {
+  constructor(referrer) {
     let expiresAt;
-    const tmp = new UserTrialOfferRecord(new.target, this, referrerId);
-    ({ id: tmp.id, userId: tmp.userId, trialId: tmp.trialId, expiresAt } = referrerId);
+    let referrerId;
+    const tmp = new UserTrialOfferRecord(new.target, this, referrer);
+    ({ id: tmp.id, userId: tmp.userId, trialId: tmp.trialId, expiresAt } = referrer);
     if (expiresAt == null) {
       expiresAt = null;
     }
     tmp.expiresAt = expiresAt;
-    referrerId = referrerId.referrerId;
+    ({ acknowledgedAt: tmp.acknowledgedAt, offerExpiresAt: tmp.offerExpiresAt, referrerId } = referrer);
     if (referrerId == null) {
       referrerId = null;
     }
     tmp.referrerId = referrerId;
-    let referrer = referrerId.referrer;
+    referrer = referrer.referrer;
     if (referrer == null) {
       referrer = null;
     }
     tmp.referrer = referrer;
-    let subscriptionTrial = referrerId.subscriptionTrial;
+    let subscriptionTrial = referrer.subscriptionTrial;
     if (subscriptionTrial == null) {
       subscriptionTrial = null;
     }
     tmp.subscriptionTrial = subscriptionTrial;
-    let redeemedAt = referrerId.redeemedAt;
+    let redeemedAt = referrer.redeemedAt;
     if (redeemedAt == null) {
       redeemedAt = null;
     }
     tmp.redeemedAt = redeemedAt;
-    let flag = referrerId.isGeneric;
+    let flag = referrer.isGeneric;
     if (flag == null) {
       flag = false;
     }
     tmp.isGeneric = flag;
     return tmp;
   }
-  static createFromServer(expires_at) {
-    let _Date2;
-    let id;
-    let self3;
-    let trial_id;
-    let user_id;
-    ({ id, user_id, trial_id } = expires_at);
-    let date = null;
-    if (null != expires_at.expires_at) {
+  static createFromServer(id) {
+    let date;
+    let date1;
+    let flag;
+    let fromServer;
+    let obj2;
+    let obj3;
+    let referrer;
+    let referrer_id;
+    const obj = { id: id.id, userId: id.user_id, trialId: id.trial_id, expiresAt: date, acknowledgedAt: obj2.parseOptionalOfferDate(id.acknowledged_at), offerExpiresAt: obj3.parseOptionalOfferDate(id.offer_expires_at), referrerId: referrer_id, referrer, subscriptionTrial: fromServer, redeemedAt: date1, isGeneric: flag };
+    date = null;
+    const tmp = UserTrialOfferRecord;
+    if (null != id.expires_at) {
       const _Date = Date;
       const self = this;
       const self2 = this;
-      date = new Date(expires_at.expires_at);
+      date = new Date(id.expires_at);
     }
-    let referrer_id = expires_at.referrer_id;
+    obj2 = OfferDateUtils;
+    referrer_id = id.referrer_id;
+    obj3 = OfferDateUtils;
     if (referrer_id == null) {
       referrer_id = null;
     }
-    let referrer = expires_at.referrer;
+    referrer = id.referrer;
     if (referrer == null) {
       referrer = null;
     }
-    let fromServer = null;
-    if (null != expires_at.subscription_trial) {
-      self3 = SubscriptionTrialRecord;
-      fromServer = SubscriptionTrialRecord.createFromServer(expires_at.subscription_trial);
+    fromServer = null;
+    if (null != id.subscription_trial) {
+      fromServer = SubscriptionTrialRecord.createFromServer(id.subscription_trial);
     }
-    let date1 = null;
-    if (null != expires_at.redeemed_at) {
-      self3 = this;
+    date1 = null;
+    if (null != id.redeemed_at) {
+      const _Date2 = Date;
+      const self3 = this;
       const self4 = this;
-      _Date2 = Date;
-      date1 = new Date(expires_at.redeemed_at);
+      date1 = new Date(id.redeemed_at);
     }
-    let flag = expires_at.is_generic;
+    flag = id.is_generic;
     if (flag == null) {
       flag = false;
     }
-    if (typeof UserTrialOfferRecord === "function") {
-      const self5 = this;
-      const self6 = this;
-      const tmp11 = new UserTrialOfferRecord(tmp4, _Date2, self3, UserTrialOfferRecord, this, id, user_id, trial_id, date, referrer_id, referrer, fromServer);
-      tmp11.id = id;
-      tmp11.userId = user_id;
-      tmp11.trialId = trial_id;
-      if (date == null) {
-        date = null;
-      }
-      tmp11.expiresAt = date;
-      if (referrer_id == null) {
-        referrer_id = null;
-      }
-      tmp11.referrerId = referrer_id;
-      if (referrer == null) {
-        referrer = null;
-      }
-      tmp11.referrer = referrer;
-      if (fromServer == null) {
-        fromServer = null;
-      }
-      tmp11.subscriptionTrial = fromServer;
-      if (date1 == null) {
-        date1 = null;
-      }
-      tmp11.redeemedAt = date1;
-      if (flag == null) {
-        flag = false;
-      }
-      tmp11.isGeneric = flag;
-      return tmp11;
-    } else {
-      throw new TypeError("Trying to call a non-function");
-    }
+    return new tmp(obj);
   }
 }
 const prototype = UserTrialOfferRecord.prototype;
@@ -149,7 +122,7 @@ Object.defineProperty(prototype, "hasAcknowledged", {
 });
 Object.defineProperty(prototype, "isReferralTrial", {
   get: function isReferralTrial() {
-    return this.trialId === closure_1 || null != this.referrerId;
+    return this.trialId === closure_3 || null != this.referrerId;
   },
   set: undefined
 });

@@ -1,21 +1,21 @@
-// Module ID: 14210
-// Function ID: 14211
+// Module ID: 14241
+// Function ID: 14242
 // Name: ReferralProgramShareConfirmationActionSheet
-// Dependencies: [17, 1071, 21, 5315, 575, 5370, 6145, 1189, 5846, 1114, 5860, 6881, 5755, 8105, 2197, 7738, 7737, 5845, 14211, 2]
+// Dependencies: [17, 1071, 21, 5327, 575, 5527, 6154, 1189, 5855, 1114, 5869, 6891, 5764, 8119, 2197, 7748, 7747, 5854, 14242, 2]
 // Exports: default
 
-// Module 14210 (ReferralProgramShareConfirmationActionSheet)
+// Module 14241 (ReferralProgramShareConfirmationActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1114 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2197 */;
-import UserUtilsDefault from "UserUtils" /* 5370 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
-import ReferralTrialActionCreators from "ReferralTrialActionCreators" /* 6145 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8105 */;
+import UserUtilsDefault from "UserUtils" /* 5527 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
+import ReferralTrialActionCreators from "ReferralTrialActionCreators" /* 6154 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8119 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -40,7 +40,7 @@ function SharedUser(user) {
   const tmp = closure_8();
   let obj = UserUtilsDefault;
   const name = obj.getName(user);
-  const tmp6 = trialCreationResult === user(6145).CreateReferralStatus.FAIL;
+  const tmp6 = trialCreationResult === user(6154).CreateReferralStatus.FAIL;
   let obj2 = { style: tmp.recipientRow, children: items1 };
   const items = [tmp.avatarContainer, ];
   let erroredAvatar = tmp6;
@@ -55,16 +55,16 @@ function SharedUser(user) {
   if (tmp6) {
     const obj4 = { children: items2 };
     const obj5 = { variant: "body-md/medium", color: "text-muted", style: tmp.recipientDisplayName, children: name };
-    items2 = [closure_5(user(5846).Text, obj5), ];
+    items2 = [closure_5(user(5855).Text, obj5), ];
     const obj6 = { variant: "body-md/medium", color: "text-muted", children: intl.format(user(1114).t.RO3T4B, obj7) };
-    const Text = tmp5(5846).Text;
+    const Text = tmp5(5855).Text;
     intl = tmp5(1114).intl;
     obj7 = { userName: name };
     items2[1] = closure_5(Text, obj6);
     tmp9Result = tmp7(closure_6, obj4);
   } else {
     const obj8 = { variant: "body-md/medium", color: "text-strong", style: tmp.recipientDisplayName, children: name };
-    tmp9Result = tmp9(tmp5(5846).Text, obj8);
+    tmp9Result = tmp9(tmp5(5855).Text, obj8);
   }
   items1[1] = tmp9Result;
   const obj9 = {
@@ -80,10 +80,10 @@ function SharedUser(user) {
       obj2.openPrivateChannel(obj3);
     }
   };
-  const Button = tmp5(5860).Button;
+  const Button = tmp5(5869).Button;
   intl2 = tmp5(1114).intl;
   obj10 = { size: "xs", color: nativeDefault.colors.CONTROL_SECONDARY_TEXT_DEFAULT };
-  ChatIcon = tmp5(6881).ChatIcon;
+  ChatIcon = tmp5(6891).ChatIcon;
   items1[2] = closure_5(Button, obj9);
   return closure_7(tmp8, obj2);
 }
@@ -127,17 +127,17 @@ export default function ReferralProgramShareConfirmationActionSheet(trialCreatio
   let obj = { helpdeskArticle: obj2.getArticleURL(HelpdeskArticles.REFERRAL_PROGRAM) };
   const AwGSWl = tmp5(1114).t.AwGSWl;
   obj2 = HelpdeskUtilsDefault;
-  const obj3 = { startExpanded: true, contentStyles: tmp.content, header: closure_5(tmp5(7737).BottomSheetTitleHeader, { title: null }), children: closure_7(Stack, obj4) };
+  const obj3 = { startExpanded: true, contentStyles: tmp.content, header: closure_5(tmp5(7747).BottomSheetTitleHeader, { title: null }), children: closure_7(Stack, obj4) };
   const formatResult = format(AwGSWl, obj);
-  const BottomSheet = tmp5(7738).BottomSheet;
+  const BottomSheet = tmp5(7748).BottomSheet;
   obj4 = { children: items };
-  const obj5 = { style: tmp.headerAsset, children: closure_5(tmp5(14211).FistBumpSpotIllustration, {}) };
-  Stack = tmp5(5845).Stack;
+  const obj5 = { style: tmp.headerAsset, children: closure_5(tmp5(14242).FistBumpSpotIllustration, {}) };
+  Stack = tmp5(5854).Stack;
   items = [closure_5(View, obj5), , , ];
   const obj6 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", style: tmp.header, children: stringResult };
-  items[1] = closure_5(tmp5(5846).Text, obj6);
+  items[1] = closure_5(tmp5(5855).Text, obj6);
   const obj7 = { variant: "body-md/medium", color: "text-default", style: tmp.subheader, children: formatResult };
-  items[2] = closure_5(tmp5(5846).Text, obj7);
+  items[2] = closure_5(tmp5(5855).Text, obj7);
   const obj8 = {
     style: tmp.recipientContainer,
     children: arr2.map((user) => {

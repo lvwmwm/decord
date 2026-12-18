@@ -1,16 +1,16 @@
-// Module ID: 13421
-// Function ID: 13422
+// Module ID: 13444
+// Function ID: 13445
 // Name: PollCreationInputError
-// Dependencies: [19, 17, 21, 5315, 575, 5324, 1189, 5846, 2]
+// Dependencies: [19, 17, 21, 5327, 575, 5336, 1189, 5855, 2]
 // Exports: default
 
-// Module 13421 (PollCreationInputError)
+// Module 13444 (PollCreationInputError)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5324 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5336 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5315 */;
+import createStyles from "createStyles" /* 5327 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;
@@ -37,6 +37,6 @@ export default function PollCreationInputError(message) {
   }, items);
   size = { width: 16, height: 16, style: tmp.icon };
   const obj = { style: tmp.container, children: items1 };
-  items1 = [closure_4(message(1189).WarningCircle, size), closure_4(message(5846).Text, { variant: "body-xs/medium", color: "text-feedback-critical", children: message })];
+  items1 = [closure_4(message(1189).WarningCircle, size), closure_4(message(5855).Text, { variant: "body-xs/medium", color: "text-feedback-critical", children: message })];
   return closure_5(View, obj);
 };

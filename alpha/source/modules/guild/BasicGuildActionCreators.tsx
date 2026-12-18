@@ -1,16 +1,16 @@
-// Module ID: 21247
-// Function ID: 21248
+// Module ID: 21293
+// Function ID: 21294
 // Name: BasicGuildActionCreators
-// Dependencies: [5, 5179, 8552, 1071, 572, 1288, 2]
+// Dependencies: [5, 5191, 8567, 1071, 572, 1288, 2]
 // Exports: fetchBasicGuild
 
-// Module 21247 (BasicGuildActionCreators)
+// Module 21293 (BasicGuildActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildStore from "GuildStore" /* 5179 */;
-import BasicGuildStore from "BasicGuildStore" /* 8552 */;
+import GuildStore from "GuildStore" /* 5191 */;
+import BasicGuildStore from "BasicGuildStore" /* 8567 */;
 import size from "module_2" /* 2 */;
 
 let closure_1, closure_2, closure_3;

@@ -1,12 +1,12 @@
-// Module ID: 12559
-// Function ID: 12560
+// Module ID: 12589
+// Function ID: 12590
 // Name: findLoadedAppChannel
-// Dependencies: [5167, 5247, 1071, 2]
+// Dependencies: [5179, 5259, 1071, 2]
 // Exports: default
 
-// Module 12559 (findLoadedAppChannel)
-import ChannelStore from "ChannelStore" /* 5167 */;
-import PermissionStore from "PermissionStore" /* 5247 */;
+// Module 12589 (findLoadedAppChannel)
+import ChannelStore from "ChannelStore" /* 5179 */;
+import PermissionStore from "PermissionStore" /* 5259 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

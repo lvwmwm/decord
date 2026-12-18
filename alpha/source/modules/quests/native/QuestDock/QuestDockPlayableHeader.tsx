@@ -1,19 +1,19 @@
-// Module ID: 17506
-// Function ID: 17507
+// Module ID: 17624
+// Function ID: 17625
 // Name: QuestDockPlayableHeader
-// Dependencies: [19, 17, 6191, 17368, 21, 575, 5315, 17401, 17369, 1661, 5857, 9008, 17497, 17365, 17387, 6194, 9841, 17483, 17478, 1382, 6042, 5846, 6951, 1114, 2]
+// Dependencies: [19, 17, 6201, 17486, 21, 575, 5327, 17519, 17487, 1661, 5866, 9023, 17615, 17483, 17505, 6204, 9857, 17601, 17596, 1382, 6051, 5855, 6961, 1114, 2]
 
-// Module 17506 (QuestDockPlayableHeader)
+// Module 17624 (QuestDockPlayableHeader)
 import nativeDefault from "native" /* 575 */;
-import QuestConstants from "QuestConstants" /* 6191 */;
-import QuestTypes from "QuestTypes" /* 6194 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9841 */;
-import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 17387 */;
+import QuestConstants from "QuestConstants" /* 6201 */;
+import QuestTypes from "QuestTypes" /* 6204 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9857 */;
+import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 17505 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import QuestDockConstants from "QuestDockConstants" /* 17368 */;
+import QuestDockConstants from "QuestDockConstants" /* 17486 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size_mod from "module_2" /* 2 */;
 
 let QUEST_DOCK_COLLAPSED_HEADER_PADDING_LEFT;

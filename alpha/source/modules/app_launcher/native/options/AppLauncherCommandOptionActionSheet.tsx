@@ -1,17 +1,17 @@
-// Module ID: 13372
-// Function ID: 13373
+// Module ID: 13395
+// Function ID: 13396
 // Name: AppLauncherCommandOptionActionSheet
-// Dependencies: [19, 17, 1507, 21, 5315, 575, 7738, 7737, 7795, 5755, 2]
+// Dependencies: [19, 17, 1507, 21, 5327, 575, 7748, 7747, 7805, 5764, 2]
 // Exports: AppLauncherCommandOptionActionSheet
 
-// Module 13372 (AppLauncherCommandOptionActionSheet)
+// Module 13395 (AppLauncherCommandOptionActionSheet)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1507 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5315 */;
+import createStyles from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -39,9 +39,9 @@ export function AppLauncherCommandOptionActionSheet(startExpanded) {
   }
   const merged = Object.assign(startExpanded, Object.assign({ option: 0, children: 0, contentContainerStyles: 0, scrollable: 0, startExpanded: 0 }));
   const tmp2 = closure_5();
-  const BottomSheet = merged(7738).BottomSheet;
+  const BottomSheet = merged(7748).BottomSheet;
   const merged1 = Object.assign(merged);
-  const BottomSheetTitleHeader = merged(7737).BottomSheetTitleHeader;
+  const BottomSheetTitleHeader = merged(7747).BottomSheetTitleHeader;
   ({ displayName: obj2.title, displayDescription: obj2.subtitle } = option);
   const items = [tmp2.contentContainer, contentContainerStyles];
   return <BottomSheet key={option.name} backgroundStyles={tmp2.actionSheetBackground} scrollable={scrollable} startExpanded={flag} header={<BottomSheetTitleHeader leading={null} title={null} subtitle={null} />}><View style={items}>{children}</View></BottomSheet>;

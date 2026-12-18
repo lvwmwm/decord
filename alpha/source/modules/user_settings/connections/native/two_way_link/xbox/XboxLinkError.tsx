@@ -1,16 +1,16 @@
-// Module ID: 8034
-// Function ID: 8035
+// Module ID: 8048
+// Function ID: 8049
 // Name: XboxLinkError
-// Dependencies: [19, 8006, 21, 1508, 8035, 8036, 1114, 2]
+// Dependencies: [19, 8020, 21, 1508, 8049, 8050, 1114, 2]
 // Exports: default
 
-// Module 8034 (XboxLinkError)
+// Module 8048 (XboxLinkError)
 import Fragment from "Fragment" /* 21 */;
 import intl3 from "intl" /* 1114 */;
 import useNavigation from "useNavigation" /* 1508 */;
-import XboxLinkConstants from "XboxLinkConstants" /* 8006 */;
-import react2 from "react" /* 8035 */;
-import TwoWayLinkError2 from "TwoWayLinkError" /* 8036 */;
+import XboxLinkConstants from "XboxLinkConstants" /* 8020 */;
+import react2 from "react" /* 8049 */;
+import TwoWayLinkError2 from "TwoWayLinkError" /* 8050 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

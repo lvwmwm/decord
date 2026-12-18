@@ -1,22 +1,22 @@
-// Module ID: 18602
-// Function ID: 18603
+// Module ID: 18708
+// Function ID: 18709
 // Name: GuildThemeNuxActionSheet
-// Dependencies: [5, 32, 19, 17, 5347, 9895, 5164, 21, 3, 5315, 575, 18603, 6644, 504, 5755, 1114, 7738, 18604, 5846, 7031, 7034, 8183, 5860, 2]
+// Dependencies: [5, 32, 19, 17, 5697, 9911, 5176, 21, 3, 5327, 575, 18709, 6654, 504, 5764, 1114, 7748, 18710, 5855, 7041, 7044, 8198, 5869, 2]
 // Exports: default
 
-// Module 18602 (GuildThemeNuxActionSheet)
+// Module 18708 (GuildThemeNuxActionSheet)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5164 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5176 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5347 */;
-import GuildThemeRuntimeStore from "GuildThemeRuntimeStore" /* 9895 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5697 */;
+import GuildThemeRuntimeStore from "GuildThemeRuntimeStore" /* 9911 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 let _undefined, c5, closure_2, dependencyMap;
@@ -87,14 +87,14 @@ export default function GuildThemeNuxActionSheet(guildId) {
   const tmp = closure_14();
   let tmp2 = guildId;
   const tmp3 = dependencyMap;
-  const tmp4 = _slicedToArray(react.useState(guildId(18603).getInitialGuildThemeNuxSelection), 2);
+  const tmp4 = _slicedToArray(react.useState(guildId(18709).getInitialGuildThemeNuxSelection), 2);
   [tmp5, c2] = tmp4;
   [tmp7, c3] = _slicedToArray(react.useState(null), 2);
   const tmp6 = _slicedToArray(react.useState(null), 2);
   [tmp9, c4] = _slicedToArray(react.useState(false), 2);
   const tmp8 = _slicedToArray(react.useState(false), 2);
   react = react.useRef(false);
-  const tmp10 = tmp5 === guildId(6644).GuildThemeSourcePreference.PERSONAL;
+  const tmp10 = tmp5 === guildId(6654).GuildThemeSourcePreference.PERSONAL;
   let closure_6 = tmp10;
   let obj = guildId(504);
   const items = [stateFromStores];
@@ -229,26 +229,26 @@ export default function GuildThemeNuxActionSheet(guildId) {
     stringResult = string(t["cY+Oob"]);
   }
   let obj3 = { startExpanded: true, dismissAccessibilityLabel: intl2.string(tmp2(1114).t.cpT0Cq), onDismiss: callback3, contentStyles: tmp.container, children: items7 };
-  const BottomSheet = tmp2(7738).BottomSheet;
+  const BottomSheet = tmp2(7748).BottomSheet;
   intl2 = tmp2(1114).intl;
-  items7 = [closure_10(markAsDismissed(18604), { themeSettings: stateFromStores1, isPersonal: tmp10 }), , , , , , ];
+  items7 = [closure_10(markAsDismissed(18710), { themeSettings: stateFromStores1, isPersonal: tmp10 }), , , , , , ];
   let obj4 = { accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", style: tmp.title, children: intl3.string(tmp2(1114).t.Q9zFy9) };
-  const Text = tmp2(5846).Text;
+  const Text = tmp2(5855).Text;
   intl3 = tmp2(1114).intl;
   items7[1] = closure_10(Text, obj4);
   let obj5 = { variant: "body-md/normal", color: "text-default", style: tmp.description, children: intl4.string(tmp2(1114).t.XLpBLj) };
-  const Text2 = tmp2(5846).Text;
+  const Text2 = tmp2(5855).Text;
   intl4 = tmp2(1114).intl;
   items7[2] = closure_10(Text2, obj5);
   let obj6 = { style: tmp.options, children: closure_11(TableRadioGroup, obj7) };
   obj7 = { hasIcons: false, value: tmp5, onChange: callback, children: items8 };
-  TableRadioGroup = tmp2(7031).TableRadioGroup;
-  const obj8 = { label: intl5.string(tmp2(1114).t.aN3RNQ), value: tmp2(6644).GuildThemeSourcePreference.GUILD };
-  const TableRadioRow = tmp2(7034).TableRadioRow;
+  TableRadioGroup = tmp2(7041).TableRadioGroup;
+  const obj8 = { label: intl5.string(tmp2(1114).t.aN3RNQ), value: tmp2(6654).GuildThemeSourcePreference.GUILD };
+  const TableRadioRow = tmp2(7044).TableRadioRow;
   intl5 = tmp2(1114).intl;
   items8 = [closure_10(TableRadioRow, obj8), ];
-  const obj9 = { label: intl6.string(tmp2(1114).t.js8y7t), value: tmp2(6644).GuildThemeSourcePreference.PERSONAL };
-  const TableRadioRow2 = tmp2(7034).TableRadioRow;
+  const obj9 = { label: intl6.string(tmp2(1114).t.js8y7t), value: tmp2(6654).GuildThemeSourcePreference.PERSONAL };
+  const TableRadioRow2 = tmp2(7044).TableRadioRow;
   intl6 = tmp2(1114).intl;
   items8[1] = closure_10(TableRadioRow2, obj9);
   items7[3] = closure_10(closure_6, obj6);
@@ -257,14 +257,14 @@ export default function GuildThemeNuxActionSheet(guildId) {
   if (tmp10) {
     const obj10 = { style: tmp.warning, children: closure_10(InlineNotice, obj11) };
     obj11 = { type: "warning", message: intl7.string(tmp2(1114).t.tTHQAy), role: "status" };
-    InlineNotice = tmp2(8183).InlineNotice;
+    InlineNotice = tmp2(8198).InlineNotice;
     intl7 = tmp2(1114).intl;
     tmp20Result = tmp20(tmp21, obj10);
   }
   items7[4] = tmp20Result;
   let tmp20Result2 = null;
   if (null != tmp7) {
-    const obj12 = { style: tmp.warning, children: closure_10(tmp2(8183).InlineNotice, obj13) };
+    const obj12 = { style: tmp.warning, children: closure_10(tmp2(8198).InlineNotice, obj13) };
     obj13 = { type: "critical", message: tmp7, role: "alert" };
     tmp20Result2 = tmp20(tmp21, obj12);
   }
@@ -272,7 +272,7 @@ export default function GuildThemeNuxActionSheet(guildId) {
   const obj14 = { style: tmp.footer, children: closure_10(Button, obj15) };
   obj15 = { text: stringResult, variant: str, loading: tmp9, disabled: tmp9, onPress: callback2 };
   str = "primary";
-  Button = tmp2(5860).Button;
+  Button = tmp2(5869).Button;
   if (tmp10) {
     str = "secondary";
   }

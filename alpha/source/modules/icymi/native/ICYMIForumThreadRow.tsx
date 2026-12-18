@@ -1,21 +1,21 @@
-// Module ID: 19149
-// Function ID: 19150
+// Module ID: 19227
+// Function ID: 19228
 // Name: ICYMIForumThreadRow
-// Dependencies: [19, 17, 5167, 5179, 21, 19083, 575, 504, 6720, 9084, 19122, 10771, 19114, 5943, 19124, 1114, 11, 6951, 5846, 6809, 19128, 19130, 2]
+// Dependencies: [19, 17, 5179, 5191, 21, 19161, 575, 504, 6730, 9099, 19200, 10789, 19192, 5952, 19202, 1114, 11, 6961, 5855, 6819, 19206, 19208, 2]
 // Exports: default
 
-// Module 19149 (ICYMIForumThreadRow)
+// Module 19227 (ICYMIForumThreadRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6720 */;
-import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9084 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10771 */;
-import ICYMIShared from "ICYMIShared" /* 19122 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6730 */;
+import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9099 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10789 */;
+import ICYMIShared from "ICYMIShared" /* 19200 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import GuildStore from "GuildStore" /* 5179 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import GuildStore from "GuildStore" /* 5191 */;
 import Fragment from "Fragment" /* 21 */;
-import createICYMIStyles from "createICYMIStyles" /* 19083 */;
+import createICYMIStyles from "createICYMIStyles" /* 19161 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;

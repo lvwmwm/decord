@@ -1,28 +1,28 @@
-// Module ID: 19113
-// Function ID: 19114
+// Module ID: 19191
+// Function ID: 19192
 // Name: ICYMIJoinGuildsScreen
-// Dependencies: [5, 32, 19, 17, 5316, 5179, 19112, 1071, 21, 19083, 575, 6793, 10889, 1661, 5872, 7511, 504, 1418, 8928, 6042, 6951, 5846, 5860, 7768, 1114, 1636, 16503, 9084, 6037, 5894, 19098, 7712, 2]
+// Dependencies: [5, 32, 19, 17, 5328, 5191, 19190, 1071, 21, 19161, 575, 6803, 10907, 1661, 5881, 7521, 504, 1418, 8943, 6051, 6961, 5855, 5869, 7778, 1114, 1636, 16626, 9099, 6046, 5903, 19176, 7722, 2]
 // Exports: default
 
-// Module 19113 (ICYMIJoinGuildsScreen)
+// Module 19191 (ICYMIJoinGuildsScreen)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
-import GuildIcon from "GuildIcon" /* 6793 */;
-import ClipViewDefault from "ClipView" /* 8928 */;
-import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9084 */;
-import ServerIcon2 from "ServerIcon" /* 10889 */;
-import ICYMIAnalytics2 from "ICYMIAnalytics" /* 16503 */;
-import ICYMIInfoModalTypes from "ICYMIInfoModalTypes" /* 19098 */;
+import GuildIcon from "GuildIcon" /* 6803 */;
+import ClipViewDefault from "ClipView" /* 8943 */;
+import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9099 */;
+import ServerIcon2 from "ServerIcon" /* 10907 */;
+import ICYMIAnalytics2 from "ICYMIAnalytics" /* 16626 */;
+import ICYMIInfoModalTypes from "ICYMIInfoModalTypes" /* 19176 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5316 */;
-import GuildStore from "GuildStore" /* 5179 */;
-import ICYMIPopularGuildsStore from "ICYMIPopularGuildsStore" /* 19112 */;
+import AccessibilityStore from "AccessibilityStore" /* 5328 */;
+import GuildStore from "GuildStore" /* 5191 */;
+import ICYMIPopularGuildsStore from "ICYMIPopularGuildsStore" /* 19190 */;
 import Fragment from "Fragment" /* 21 */;
-import createICYMIStyles from "createICYMIStyles" /* 19083 */;
+import createICYMIStyles from "createICYMIStyles" /* 19161 */;
 import size_mod from "module_2" /* 2 */;
 
 const GuildIconDefault = GuildIcon;
@@ -109,7 +109,7 @@ function SelectedServersRow(selectedGuilds) {
   const items2 = [closure_17, , , , ];
   const useAnimatedStyle = selectedGuilds(1661).useAnimatedStyle;
   selectedGuilds(1661);
-  items2[1] = selectedGuilds(5872).withTiming;
+  items2[1] = selectedGuilds(5881).withTiming;
   items2[2] = length;
   items2[3] = 50;
   items2[4] = PX_24;
@@ -148,7 +148,7 @@ function SelectedServersRow(selectedGuilds) {
   const View = tmp7(1661).View;
   let num = 3;
   obj2 = { ref, sections: items5, insetStart: first(575).space.PX_24, insetEnd: first(575).space.PX_12, renderItem: callback, estimatedListSize: "windowSize", itemSize: 50 + first(575).space.PX_12, horizontal: true, listId: "selected-servers-list", showsHorizontalScrollIndicator: false };
-  tmp7Result = first(7511);
+  tmp7Result = first(7521);
   if (selectedGuilds.length >= 3) {
     let num2 = 1;
     num = selectedGuilds.length + 1;
@@ -184,13 +184,13 @@ function CutoutGuildBanner(guild) {
   }
   const obj3 = { style: tmp.bannerImage, children: items3 };
   const obj4 = { cutouts: items1, children: tmp11Result };
-  size = { shape: guild(8928).CutoutShape.RoundedRect, x: 8, y: 46, width: 56, height: 56, cornerRadius: 20 };
+  size = { shape: guild(8943).CutoutShape.RoundedRect, x: 8, y: 46, width: 56, height: 56, cornerRadius: 20 };
   items1 = [size];
   const tmp13 = ClipViewDefault;
   const tmp9 = closure_13;
   if (null != guild.banner) {
     const obj5 = { style: tmp.bannerImage, source: animatableSourceWithFallback, resizeMode: "cover" };
-    tmp11Result = tmp11(tmp12(6042), obj5);
+    tmp11Result = tmp11(tmp12(6051), obj5);
   } else {
     const obj6 = { style: items2 };
     items2 = [, ];
@@ -198,7 +198,7 @@ function CutoutGuildBanner(guild) {
     tmp11Result = tmp11(tmp10, obj6);
   }
   items3 = [closure_12(tmp13, obj4), ];
-  const obj7 = { style: items4, guild, size: guild(6793).GuildIconSizes.LARGE, animate: !stateFromStores };
+  const obj7 = { style: items4, guild, size: guild(6803).GuildIconSizes.LARGE, animate: !stateFromStores };
   items4 = [, ];
   ({ guildIcon: arr5[0], guildIconBorder: arr5[1] } = tmp);
   const tmp12Result = GuildIconDefault;
@@ -222,21 +222,21 @@ function FeaturedServer(guild) {
     handlePress(guild);
   }, items1);
   const obj2 = { underlayColor: tmp.pressableUnderlayColor.backgroundColor, unstable_pressDelay: 50, style: tmp.featuredServerContainer, onPress: callback, children: null };
-  const PressableHighlight = guild(6951).PressableHighlight;
+  const PressableHighlight = guild(6961).PressableHighlight;
   const items2 = [closure_12(CutoutGuildBanner, { guild }), ];
   const obj3 = { style: tmp.featuredServerInnerContainer, children: null };
   const items3 = [, , ];
   const obj4 = { maxFontSizeMultiplier: 1, style: tmp.featuredServerTitle, variant: "body-md/semibold", color: "mobile-text-heading-primary", children: guild.name };
-  items3[0] = closure_12(guild(5846).Text, obj4);
+  items3[0] = closure_12(guild(5855).Text, obj4);
   const obj5 = { maxFontSizeMultiplier: 1, lineClamp: 2, variant: "body-xs/normal", color: "text-default", children: guild.description };
-  items3[1] = closure_12(guild(5846).Text, obj5);
+  items3[1] = closure_12(guild(5855).Text, obj5);
   const obj6 = { style: tmp.buttonContainer, children: null };
   const obj7 = { accessibilityHint: "checkbox", accessibilityState: { checked: selected }, disabled: stateFromStores, icon: tmp7Result, text: null, size: "sm", onPress: null, variant: null, grow: true };
   tmp7Result = undefined;
-  const Button = guild(5860).Button;
+  const Button = guild(5869).Button;
   if (selected) {
     const obj8 = { size: "sm", color: handlePress(575).colors.CONTROL_CONNECTED_TEXT_DEFAULT };
-    const CircleCheckIcon = tmp2(7768).CircleCheckIcon;
+    const CircleCheckIcon = tmp2(7778).CircleCheckIcon;
     tmp7Result = tmp7(CircleCheckIcon, obj8);
   }
   if (stateFromStores) {

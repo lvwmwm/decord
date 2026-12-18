@@ -1,21 +1,21 @@
-// Module ID: 20031
-// Function ID: 20032
+// Module ID: 20116
+// Function ID: 20117
 // Name: ContextMenuCommandRootScreen
-// Dependencies: [32, 19, 17, 5179, 6815, 21, 5315, 575, 504, 11361, 10066, 11354, 7438, 7505, 5884, 1114, 5846, 20032, 7506, 7511, 2]
+// Dependencies: [32, 19, 17, 5191, 6825, 21, 5327, 575, 504, 11382, 10082, 11375, 7448, 7515, 5893, 1114, 5855, 20117, 7516, 7521, 2]
 // Exports: default
 
-// Module 20031 (ContextMenuCommandRootScreen)
+// Module 20116 (ContextMenuCommandRootScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import executeCommandDefault from "executeCommand" /* 11354 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import executeCommandDefault from "executeCommand" /* 11375 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5179 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6815 */;
+import GuildStore from "GuildStore" /* 5191 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6825 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 let c10;

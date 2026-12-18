@@ -1,11 +1,11 @@
-// Module ID: 19732
-// Function ID: 19733
+// Module ID: 19817
+// Function ID: 19818
 // Name: useFrame
-// Dependencies: [5506, 504, 2]
+// Dependencies: [5508, 504, 2]
 // Exports: default
 
-// Module 19732 (useFrame)
-import FramesStore from "FramesStore" /* 5506 */;
+// Module 19817 (useFrame)
+import FramesStore from "FramesStore" /* 5508 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

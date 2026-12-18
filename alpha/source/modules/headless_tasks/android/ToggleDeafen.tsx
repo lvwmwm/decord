@@ -1,13 +1,13 @@
-// Module ID: 21363
-// Function ID: 21364
+// Module ID: 21409
+// Function ID: 21410
 // Name: ToggleDeafen
-// Dependencies: [5167, 21360, 14659, 13605, 2]
+// Dependencies: [5179, 21406, 14690, 13628, 2]
 
-// Module 21363 (ToggleDeafen)
-import VoiceActionUtils from "VoiceActionUtils" /* 13605 */;
-import useDeafStates from "useDeafStates" /* 14659 */;
-import HeadlessTaskUtilsDefault from "HeadlessTaskUtils" /* 21360 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
+// Module 21409 (ToggleDeafen)
+import VoiceActionUtils from "VoiceActionUtils" /* 13628 */;
+import useDeafStates from "useDeafStates" /* 14690 */;
+import HeadlessTaskUtilsDefault from "HeadlessTaskUtils" /* 21406 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/headless_tasks/android/ToggleDeafen.tsx");

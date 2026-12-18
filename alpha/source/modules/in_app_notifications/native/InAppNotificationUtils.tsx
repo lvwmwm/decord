@@ -1,17 +1,17 @@
-// Module ID: 11031
-// Function ID: 11032
+// Module ID: 11052
+// Function ID: 11053
 // Name: InAppNotificationUtils
-// Dependencies: [19, 11032, 1071, 12, 1272, 1362, 1088, 6713, 5706, 2]
+// Dependencies: [19, 11053, 1071, 12, 1272, 1362, 1088, 6723, 5715, 2]
 // Exports: extractMetadataFromNotification, generateInAppNotificationId, getMessagePreviewTextVariant, getNotificationDuration, isReactionMilestoneNotification, trackDismissed, useHasPreviewableMedia
 
-// Module 11031 (InAppNotificationUtils)
+// Module 11052 (InAppNotificationUtils)
 import _mod12 from "module_12" /* 12 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import v1 from "v1" /* 1272 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1362 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5706 */;
-import isForwardMessageDefault from "isForwardMessage" /* 6713 */;
-import InAppNotificationConstants from "InAppNotificationConstants" /* 11032 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5715 */;
+import isForwardMessageDefault from "isForwardMessage" /* 6723 */;
+import InAppNotificationConstants from "InAppNotificationConstants" /* 11053 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -97,7 +97,7 @@ export function getNotificationDuration(ALERT) {
 export function useHasPreviewableMedia(message) {
   const items = [message];
   return react.useMemo(() => {
-    const f101258 = (type) => type.type === constants.GIFV;
+    const f101467 = (type) => type.type === constants.GIFV;
     let hasFlagResult = message.hasFlag(constants.IS_VOICE_MESSAGE);
     if (!hasFlagResult) {
       hasFlagResult = tmp.attachments.length > 0;
@@ -106,7 +106,7 @@ export function useHasPreviewableMedia(message) {
       let everyResult = tmp.embeds.length > 0;
       if (everyResult) {
         let embeds = tmp.embeds;
-        everyResult = embeds.every(f101258);
+        everyResult = embeds.every(f101467);
       }
       hasFlagResult = everyResult;
     }
@@ -124,7 +124,7 @@ export function useHasPreviewableMedia(message) {
             let everyResult = message.embeds.length > 0;
             if (everyResult) {
               const embeds = message.embeds;
-              everyResult = embeds.every(f101258);
+              everyResult = embeds.every(f101467);
             }
             hasFlagResult = everyResult;
           }

@@ -1,19 +1,19 @@
-// Module ID: 16646
-// Function ID: 16647
+// Module ID: 16769
+// Function ID: 16770
 // Name: FramesManager
-// Dependencies: [5170, 5506, 1071, 7705, 16647, 16551, 7937, 5508, 16648, 14021, 1259, 2]
+// Dependencies: [5182, 5508, 1071, 7715, 16770, 16674, 7951, 5510, 16771, 14044, 1259, 2]
 
-// Module 16646 (FramesManager)
+// Module 16769 (FramesManager)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import ChannelRecord from "ChannelRecord" /* 5170 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5508 */;
-import leaveFrame from "leaveFrame" /* 7937 */;
-import closeFramePopoutDefault from "closeFramePopout" /* 14021 */;
-import isShareSurfaceDefault from "isShareSurface" /* 16647 */;
-import isPostMessageDisconnectDefault from "isPostMessageDisconnect" /* 16648 */;
-import FramesStore from "FramesStore" /* 5506 */;
+import ChannelRecord from "ChannelRecord" /* 5182 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5510 */;
+import leaveFrame from "leaveFrame" /* 7951 */;
+import closeFramePopoutDefault from "closeFramePopout" /* 14044 */;
+import isShareSurfaceDefault from "isShareSurface" /* 16770 */;
+import isPostMessageDisconnectDefault from "isPostMessageDisconnect" /* 16771 */;
+import FramesStore from "FramesStore" /* 5508 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7705 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7715 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;

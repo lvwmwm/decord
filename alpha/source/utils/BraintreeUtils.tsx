@@ -1,13 +1,13 @@
-// Module ID: 5133
-// Function ID: 5134
+// Module ID: 5145
+// Function ID: 5146
 // Name: BraintreeUtils
-// Dependencies: [5134, 1071, 5135, 5138, 2127, 5138, 2]
+// Dependencies: [5146, 1071, 5147, 5150, 2127, 5150, 2]
 // Exports: collectDeviceData, getBraintreeSDK
 
-// Module 5133 (BraintreeUtils)
+// Module 5145 (BraintreeUtils)
 import Constants from "Constants" /* 1071 */;
-import core_CodeSplittingUtils from "core/CodeSplittingUtils" /* 5135 */;
-import BraintreeStore from "BraintreeStore" /* 5134 */;
+import core_CodeSplittingUtils from "core/CodeSplittingUtils" /* 5147 */;
+import BraintreeStore from "BraintreeStore" /* 5146 */;
 import size from "module_2" /* 2 */;
 
 let dataCollector;
@@ -15,25 +15,25 @@ let dataCollector;
 function createPromise() {
   return closure_1_0(paths[4])(paths[3], paths.paths);
 }
-const f90006 = (result) => result.default;
+const f90204 = (result) => result.default;
 const PaymentSettings = Constants.PaymentSettings;
 const result = size.fileFinishedImporting("utils/BraintreeUtils.tsx");
 
 export function getBraintreeSDK() {
   const obj = core_CodeSplittingUtils;
-  const obj2 = { createPromise, webpackId: 5138 };
+  const obj2 = { createPromise, webpackId: 5150 };
   const importWithRetryResult = obj.importWithRetry(obj2);
-  return importWithRetryResult.then(f90006);
+  return importWithRetryResult.then(f90204);
 }
 export function collectDeviceData() {
   let constants;
   let nextPromise1;
   let client = BraintreeStore.getClient();
   if (null == client) {
-    let obj2 = { createPromise, webpackId: 5138 };
+    let obj2 = { createPromise, webpackId: 5150 };
     const obj3 = core_CodeSplittingUtils;
     let importWithRetryResult = obj3.importWithRetry(obj2);
-    let nextPromise = importWithRetryResult.then(f90006);
+    let nextPromise = importWithRetryResult.then(f90204);
     nextPromise1 = nextPromise.then((client) => {
       client = client.client;
       let obj = { authorization: constants.BRAINTREE.KEY };
@@ -44,7 +44,7 @@ export function collectDeviceData() {
         let obj = closure_1_0(closure_1_1[2]);
         let obj2 = { createPromise, webpackId: closure_1_1[5] };
         const importWithRetryResult = obj.importWithRetry(obj2);
-        let nextPromise = importWithRetryResult.then(f90006);
+        let nextPromise = importWithRetryResult.then(f90204);
         return nextPromise.then((dataCollector) => {
           dataCollector = dataCollector.dataCollector;
           const obj = { client };
@@ -57,9 +57,9 @@ export function collectDeviceData() {
     });
   } else {
     let obj = core_CodeSplittingUtils;
-    const obj4 = { createPromise, webpackId: 5138 };
+    const obj4 = { createPromise, webpackId: 5150 };
     const importWithRetryResult1 = obj.importWithRetry(obj4);
-    const nextPromise2 = importWithRetryResult1.then(f90006);
+    const nextPromise2 = importWithRetryResult1.then(f90204);
     nextPromise1 = nextPromise2.then((dataCollector) => {
       dataCollector = dataCollector.dataCollector;
       const obj = { client };

@@ -1,9 +1,9 @@
-// Module ID: 5518
-// Function ID: 5519
+// Module ID: 5520
+// Function ID: 5521
 // Name: VoiceStateRecord
 // Dependencies: [1411, 2]
 
-// Module 5518 (VoiceStateRecord)
+// Module 5520 (VoiceStateRecord)
 import Record from "Record" /* 1411 */;
 import size from "module_2" /* 2 */;
 

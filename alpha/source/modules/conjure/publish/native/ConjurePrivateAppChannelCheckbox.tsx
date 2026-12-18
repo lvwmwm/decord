@@ -1,20 +1,20 @@
-// Module ID: 19389
-// Function ID: 19390
+// Module ID: 19475
+// Function ID: 19476
 // Name: ConjurePrivateAppChannelCheckbox
-// Dependencies: [19, 21, 5315, 575, 5376, 6951, 1114, 4454, 6961, 5846, 2]
+// Dependencies: [19, 21, 5327, 575, 5361, 6961, 1114, 4462, 6971, 5855, 2]
 // Exports: default
 
-// Module 19389 (ConjurePrivateAppChannelCheckbox)
+// Module 19475 (ConjurePrivateAppChannelCheckbox)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
-import _modDef4454 from "module_4454" /* 4454 */;
-import react_native from "react-native" /* 5376 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import Pressables from "Pressables" /* 6951 */;
-import FormCheckbox from "FormCheckbox" /* 6961 */;
+import _modDef4462 from "module_4462" /* 4462 */;
+import react_native from "react-native" /* 5361 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import Pressables from "Pressables" /* 6961 */;
+import FormCheckbox from "FormCheckbox" /* 6971 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5315 */;
+import createStyles from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -48,7 +48,7 @@ export default function ConjurePrivateAppChannelCheckbox(checked) {
     style: tmp.checkbox,
     accessibilityRole,
     accessibilityState,
-    accessibilityLabel: intl.formatToPlainString(_modDef4454["/qaFpv"], { channel: channelLabel }),
+    accessibilityLabel: intl.formatToPlainString(_modDef4462["/qaFpv"], { channel: channelLabel }),
     disabled,
     onPress() {
       return closure_1_1(!checked);
@@ -58,7 +58,7 @@ export default function ConjurePrivateAppChannelCheckbox(checked) {
   const PressableOpacity = Pressables.PressableOpacity;
   intl = intl3.intl;
   items = [_false(FormCheckbox.FormCheckbox, { checked }), ];
-  const obj3 = { variant: "body-sm/medium", color: "text-muted", children: intl2.string(_modDef4454.RSyIc9) };
+  const obj3 = { variant: "body-sm/medium", color: "text-muted", children: intl2.string(_modDef4462.RSyIc9) };
   const Text = Text_Text.Text;
   intl2 = intl3.intl;
   items[1] = _false(Text, obj3);

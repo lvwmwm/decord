@@ -1,11 +1,13 @@
-// Module ID: 10956
-// Function ID: 10957
+// Module ID: 10974
+// Function ID: 10975
 // Name: conjurePreviewModes
-// Dependencies: [7916, 5496, 10957, 2]
+// Dependencies: [7929, 5482, 10975, 10976, 10978, 2]
 // Exports: previewBotInstallBlocksMode, previewCapabilitiesFromSurfaces, previewModeAvailability, profileSurfaceAvailability, profileWidgetState, requiresPermissionReview, resolvePreviewMode, showsFramePreview
 
-// Module 10956 (conjurePreviewModes)
-import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 7916 */;
+// Module 10974 (conjurePreviewModes)
+import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 7929 */;
+import applicationWidgetSurfaces from "applicationWidgetSurfaces" /* 10976 */;
+import ApplicationWidgetConfigSurface from "ApplicationWidgetConfigSurface" /* 10978 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -25,7 +27,7 @@ let obj = {
     return true === hasBotDm.hasBotDm;
   }
 };
-const result = size.fileFinishedImporting("modules/conjure/preview/conjurePreviewModes.tsx");
+let result = size.fileFinishedImporting("modules/conjure/preview/conjurePreviewModes.tsx");
 
 export function previewCapabilitiesFromSurfaces(previewSupportedSurfaces, arg1) {
   let botDmResolvable;
@@ -40,10 +42,10 @@ export function previewCapabilitiesFromSurfaces(previewSupportedSurfaces, arg1) 
       obj = { hasFrame: obj2.declaresPreviewFrame(previewSupportedSurfaces), hasProfileWidget: widgetResolvable, hasBotDm: botDmResolvable };
       obj2 = conjurePreviewFrameSurfaces;
       if (widgetResolvable) {
-        widgetResolvable = previewSupportedSurfaces.includes(tmp3(5496).ConjureSupportedSurface.PROFILE_WIDGET);
+        widgetResolvable = previewSupportedSurfaces.includes(tmp3(5482).ConjureSupportedSurface.PROFILE_WIDGET);
       }
       if (botDmResolvable) {
-        const hasItem = previewSupportedSurfaces.includes(tmp3(5496).ConjureSupportedSurface.BOT) || previewSupportedSurfaces.includes(tmp3(5496).ConjureSupportedSurface.APPLICATION_COMMANDS);
+        const hasItem = previewSupportedSurfaces.includes(tmp3(5482).ConjureSupportedSurface.BOT) || previewSupportedSurfaces.includes(tmp3(5482).ConjureSupportedSurface.APPLICATION_COMMANDS);
         botDmResolvable = hasItem;
       }
       tmp = obj;
@@ -114,14 +116,19 @@ export function showsFramePreview(modes, arg1) {
   }
   return hasItem;
 }
-export function profileSurfaceAvailability(widgetTop) {
-  let tmp = widgetTop.widgetTop && widgetTop.widgetBottom;
-  const miniProfile = widgetTop.miniProfile;
-  obj = { hasMainCard: tmp, hasPopoutCard: miniProfile, hasAny: tmp };
-  if (!tmp) {
-    tmp = miniProfile;
+export function profileSurfaceAvailability(surfaces) {
+  obj = surfaces;
+  if (surfaces === undefined) {
+    obj = {};
   }
-  return obj;
+  const obj2 = applicationWidgetSurfaces;
+  let result = obj2.hasApplicationWidgetCard(obj);
+  const tmp2 = null != obj[ApplicationWidgetConfigSurface.ApplicationWidgetConfigSurface.MINI_PROFILE];
+  const obj3 = { hasMainCard: result, hasPopoutCard: tmp2, hasAny: result };
+  if (!result) {
+    result = tmp2;
+  }
+  return obj3;
 }
 export function requiresPermissionReview(arg0) {
   let botPermissionsChanged;

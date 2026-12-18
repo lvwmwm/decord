@@ -1,11 +1,11 @@
-// Module ID: 21043
-// Function ID: 21044
+// Module ID: 21089
+// Function ID: 21090
 // Name: EnableCommunitySharedStyles
-// Dependencies: [17, 5315, 2]
+// Dependencies: [17, 5327, 2]
 
-// Module 21043 (EnableCommunitySharedStyles)
+// Module 21089 (EnableCommunitySharedStyles)
 import react_native from "react-native" /* 17 */;
-import createStyles from "createStyles" /* 5315 */;
+import createStyles from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 const Platform = react_native.Platform;

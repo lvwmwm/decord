@@ -1,17 +1,17 @@
-// Module ID: 9672
-// Function ID: 9673
+// Module ID: 9688
+// Function ID: 9689
 // Name: StorefrontProductActionCreators
-// Dependencies: [5, 2198, 9668, 8455, 1071, 9673, 572, 6076, 6000, 9670, 2]
+// Dependencies: [5, 2198, 9684, 8470, 1071, 9689, 572, 6085, 6009, 9686, 2]
 // Exports: maybeFetchProductsBySkuIds, maybeFetchProductsWithSkus, shouldFetchProductBySku
 
-// Module 9672 (StorefrontProductActionCreators)
+// Module 9688 (StorefrontProductActionCreators)
 import Constants from "Constants" /* 1071 */;
-import getStorefrontNativeStoreQuery from "getStorefrontNativeStoreQuery" /* 9670 */;
-import StorefrontCacheUtils from "StorefrontCacheUtils" /* 9673 */;
+import getStorefrontNativeStoreQuery from "getStorefrontNativeStoreQuery" /* 9686 */;
+import StorefrontCacheUtils from "StorefrontCacheUtils" /* 9689 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import LocaleStore from "LocaleStore" /* 2198 */;
-import StorefrontProductStore from "StorefrontProductStore" /* 9668 */;
-import StorefrontProductRecord from "StorefrontProductRecord" /* 8455 */;
+import StorefrontProductStore from "StorefrontProductStore" /* 9684 */;
+import StorefrontProductRecord from "StorefrontProductRecord" /* 8470 */;
 import size from "module_2" /* 2 */;
 
 let obj = function _maybeFetchProductsWithSkus() {

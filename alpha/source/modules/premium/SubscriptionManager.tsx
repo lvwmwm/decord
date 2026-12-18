@@ -1,17 +1,17 @@
-// Module ID: 20721
-// Function ID: 20722
+// Module ID: 20767
+// Function ID: 20768
 // Name: SubscriptionManager
-// Dependencies: [5, 1391, 2183, 2187, 8483, 1393, 7705, 2116, 6077, 8486, 2]
+// Dependencies: [5, 1391, 2183, 2187, 8498, 1393, 7715, 2116, 6086, 8501, 2]
 
-// Module 20721 (SubscriptionManager)
+// Module 20767 (SubscriptionManager)
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2116 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserStore from "UserStore" /* 1391 */;
 import BillingInfoStore from "BillingInfoStore" /* 2183 */;
 import SubscriptionStore from "SubscriptionStore" /* 2187 */;
-import EntitlementStore from "EntitlementStore" /* 8483 */;
+import EntitlementStore from "EntitlementStore" /* 8498 */;
 import PremiumConstants from "PremiumConstants" /* 1393 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7705 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7715 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2, currentUser, isFetchingMostRecentSubscription;

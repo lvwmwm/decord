@@ -1,8 +1,8 @@
-// Module ID: 10422
-// Function ID: 10423
+// Module ID: 10440
+// Function ID: 10441
 // Dependencies: [2]
 
-// Module 10422
+// Module 10440
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/illustrations/img_what_you_lose_emojis-2x.png.js");

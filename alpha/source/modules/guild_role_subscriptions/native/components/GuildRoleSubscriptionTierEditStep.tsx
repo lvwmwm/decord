@@ -1,21 +1,21 @@
-// Module ID: 21157
-// Function ID: 21158
+// Module ID: 21203
+// Function ID: 21204
 // Name: GuildRoleSubscriptionTierEditStep
-// Dependencies: [19, 17, 21, 5315, 575, 7710, 5846, 17526, 1114, 1636, 5860, 1508, 2]
+// Dependencies: [19, 17, 21, 5327, 575, 7720, 5855, 17644, 1114, 1636, 5869, 1508, 2]
 // Exports: default
 
-// Module 21157 (GuildRoleSubscriptionTierEditStep)
+// Module 21203 (GuildRoleSubscriptionTierEditStep)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import useNavigation from "useNavigation" /* 1508 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7710 */;
-import FormSeparatorDefault from "FormSeparator" /* 17526 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7720 */;
+import FormSeparatorDefault from "FormSeparator" /* 17644 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -67,7 +67,7 @@ function Footer(arg0) {
     stringResult = intl.string(intl3.t["bm6P5/"]);
     tmp5 = require;
   }
-  const obj = { style: items, children: metroRequire(tmp5(5860).Button, obj3) };
+  const obj = { style: items, children: metroRequire(tmp5(5869).Button, obj3) };
   items = [tmp.footerContainer, { paddingBottom: useSafeAreaInsetsDefault().bottom }];
   ({ paddingBottom: useSafeAreaInsetsDefault().bottom });
   obj3 = { loading: submitting, disabled: !canProceedToNextStep, text: stringResult, onPress: onProceed };

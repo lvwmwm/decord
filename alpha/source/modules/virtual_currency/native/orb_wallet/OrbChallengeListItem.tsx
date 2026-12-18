@@ -1,22 +1,22 @@
-// Module ID: 17214
-// Function ID: 17215
+// Module ID: 17333
+// Function ID: 17334
 // Name: OrbChallengeListItem
-// Dependencies: [5, 32, 19, 17, 21, 5315, 575, 15859, 1114, 2430, 14735, 9952, 5860, 7805, 5846, 8854, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5327, 575, 15983, 1114, 2438, 14766, 9968, 5869, 7815, 5855, 8869, 2]
 // Exports: OrbChallengeListItem
 
-// Module 17214 (OrbChallengeListItem)
+// Module 17333 (OrbChallengeListItem)
 import nativeDefault from "native" /* 575 */;
-import _modDef2430 from "module_2430" /* 2430 */;
-import OrbsIcon2 from "OrbsIcon" /* 8854 */;
-import _modDef9952 from "module_9952" /* 9952 */;
-import QuestDockRewardTileDefault from "QuestDockRewardTile" /* 14735 */;
-import OrbChallengeTypes from "OrbChallengeTypes" /* 15859 */;
+import _modDef2438 from "module_2438" /* 2438 */;
+import OrbsIcon2 from "OrbsIcon" /* 8869 */;
+import _modDef9968 from "module_9968" /* 9968 */;
+import QuestDockRewardTileDefault from "QuestDockRewardTile" /* 14766 */;
+import OrbChallengeTypes from "OrbChallengeTypes" /* 15983 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size_mod from "module_2" /* 2 */;
 
 let c1, c4, closure_2;
@@ -42,15 +42,15 @@ function OrbChallengeAsset(achievementStatus) {
   if (achievementStatus !== OrbChallengeTypes.UserAchievementStatus.COMPLETED) {
     let tmp8;
     if (achievementStatus !== OrbChallengeTypes.UserAchievementStatus.CLAIMED) {
-      size = { assetUrl: _modDef9952, isAnimatedAsset, height: 40, width: 40 };
+      size = { assetUrl: _modDef9968, isAnimatedAsset, height: 40, width: 40 };
       const tmp6 = QuestDockRewardTileDefault;
       tmp8 = metroImportAll(tmp6, size);
     }
     return tmp8;
   }
-  const obj = { style: tmp.completedRing, accessible: true, accessibilityLabel: intl.string(_modDef2430.k6h2J3), children: metroImportAll(tmp9, size1) };
+  const obj = { style: tmp.completedRing, accessible: true, accessibilityLabel: intl.string(_modDef2438.k6h2J3), children: metroImportAll(tmp9, size1) };
   intl = tmp2(1114).intl;
-  size1 = { assetUrl: _modDef9952, isAnimatedAsset, height: 32, width: 32, style: tmp.completedTile };
+  size1 = { assetUrl: _modDef9968, isAnimatedAsset, height: 32, width: 32, style: tmp.completedTile };
   tmp9 = QuestDockRewardTileDefault;
   tmp8 = metroImportAll(metroImportDefault, obj);
 }
@@ -175,14 +175,14 @@ export function OrbChallengeListItem(achievementIdentifier) {
         tmp6 = null;
         if (tmp3) {
           const obj = { size: "md", color: nativeDefault.colors.ICON_SUBTLE, accessible: false };
-          const ChevronSmallRightIcon = tmp4(7805).ChevronSmallRightIcon;
+          const ChevronSmallRightIcon = tmp4(7815).ChevronSmallRightIcon;
           tmp6 = metroImportAll(ChevronSmallRightIcon, obj);
         }
       }
       return tmp6;
     }
-    const obj2 = { variant: "primary", size: "sm", text: intl.string(_modDef2430.WmfVjs), loading, onPress: tmp2 };
-    const Button = tmp4(5860).Button;
+    const obj2 = { variant: "primary", size: "sm", text: intl.string(_modDef2438.WmfVjs), loading, onPress: tmp2 };
+    const Button = tmp4(5869).Button;
     intl = tmp4(1114).intl;
     tmp6 = metroImportAll(Button, obj2);
   }, items1);

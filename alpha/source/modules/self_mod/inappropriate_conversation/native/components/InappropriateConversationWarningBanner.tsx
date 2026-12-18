@@ -1,17 +1,17 @@
-// Module ID: 11860
-// Function ID: 11861
+// Module ID: 11881
+// Function ID: 11882
 // Name: InappropriateConversationWarningBanner
-// Dependencies: [19, 5257, 10773, 21, 11835, 504, 11836, 5754, 11861, 2127, 11864, 11837, 1114, 2]
+// Dependencies: [19, 5269, 10791, 21, 11856, 504, 11857, 5763, 11882, 2127, 11885, 11858, 1114, 2]
 
-// Module 11860 (InappropriateConversationWarningBanner)
+// Module 11881 (InappropriateConversationWarningBanner)
 import Fragment from "Fragment" /* 21 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5754 */;
-import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10773 */;
-import SafetyWarningUtils from "SafetyWarningUtils" /* 11835 */;
-import ChannelSafetyWarningsActionCreators from "ChannelSafetyWarningsActionCreators" /* 11836 */;
-import SafetyToolsActionCreators from "SafetyToolsActionCreators" /* 11864 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5763 */;
+import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10791 */;
+import SafetyWarningUtils from "SafetyWarningUtils" /* 11856 */;
+import ChannelSafetyWarningsActionCreators from "ChannelSafetyWarningsActionCreators" /* 11857 */;
+import SafetyToolsActionCreators from "SafetyToolsActionCreators" /* 11885 */;
 import react from "react" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5257 */;
+import RelationshipStore from "RelationshipStore" /* 5269 */;
 import size from "module_2" /* 2 */;
 
 class InappropriateConversationWarningBanner {

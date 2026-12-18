@@ -1,17 +1,17 @@
-// Module ID: 18389
-// Function ID: 18390
+// Module ID: 18502
+// Function ID: 18503
 // Name: trackAgeGateSubmitted
-// Dependencies: [1071, 1259, 2177, 18390, 2]
+// Dependencies: [1071, 1259, 2177, 18503, 2]
 // Exports: default
 
-// Module 18389 (trackAgeGateSubmitted)
+// Module 18502 (trackAgeGateSubmitted)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import _modDef2177 from "module_2177" /* 2177 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const formatDateForAPIDefault = tmp(18390);
+const formatDateForAPIDefault = tmp(18503);
 const AnalyticEvents = Constants.AnalyticEvents;
 const result = size.fileFinishedImporting("modules/auth/experiment/trackAgeGateSubmitted.tsx");
 

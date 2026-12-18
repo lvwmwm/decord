@@ -1,17 +1,17 @@
-// Module ID: 21202
-// Function ID: 21203
+// Module ID: 21248
+// Function ID: 21249
 // Name: SelectEmojiRolesActionSheet
-// Dependencies: [32, 19, 17, 5222, 21, 5315, 575, 1636, 7505, 17521, 504, 6951, 5846, 1114, 7737, 7738, 7511, 6941, 12725, 6958, 2]
+// Dependencies: [32, 19, 17, 5234, 21, 5327, 575, 1636, 7515, 17639, 504, 6961, 5855, 1114, 7747, 7748, 7521, 6951, 12755, 6968, 2]
 // Exports: default
 
-// Module 21202 (SelectEmojiRolesActionSheet)
+// Module 21248 (SelectEmojiRolesActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildRoleStore from "GuildRoleStore" /* 5222 */;
+import GuildRoleStore from "GuildRoleStore" /* 5234 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

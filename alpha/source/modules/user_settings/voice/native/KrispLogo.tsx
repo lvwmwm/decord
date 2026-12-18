@@ -1,16 +1,16 @@
-// Module ID: 14620
-// Function ID: 14621
+// Module ID: 14651
+// Function ID: 14652
 // Name: KrispLogo
-// Dependencies: [19, 17, 1194, 1071, 21, 2197, 1259, 1114, 6034, 504, 5322, 14621, 14622, 6042, 5846, 2]
+// Dependencies: [19, 17, 1194, 1071, 21, 2197, 1259, 1114, 6043, 504, 5334, 14652, 14653, 6051, 5855, 2]
 // Exports: default
 
-// Module 14620 (KrispLogo)
+// Module 14651 (KrispLogo)
 import get_initialized from "get initialized" /* 504 */;
 import intl4 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2197 */;
-import shared from "shared" /* 5322 */;
-import LinkingDefault from "Linking" /* 6034 */;
+import shared from "shared" /* 5334 */;
+import LinkingDefault from "Linking" /* 6043 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
@@ -62,21 +62,21 @@ export default function KrispLogo() {
   const stateFromStores = obj.useStateFromStores(items, () => theme.theme);
   const obj2 = shared;
   if (obj2.isThemeLight(stateFromStores)) {
-    tmp4Result = tmp4(14621);
+    tmp4Result = tmp4(14652);
     tmp6 = tmp4;
   } else {
-    tmp4Result = tmp4(14622);
+    tmp4Result = tmp4(14653);
     tmp6 = tmp4;
   }
   const obj3 = { style: closure_12.detailsView, children: items1 };
   const obj4 = { style: closure_12.logo, source: tmp4Result, accessibilityLabel: intl.string(intl4.t.vFiCSx) };
-  const tmp6Result = tmp6(6042);
+  const tmp6Result = tmp6(6051);
   intl = tmp(1114).intl;
   items1 = [authStore(tmp6Result, obj4), ];
   const obj5 = { accessibilityRole: "link", accessibilityLabel: intl2.string(intl4.t.hvVgAZ), onPress: handleKrispLinkPressed, children: authStore(Text, obj6) };
   intl2 = tmp(1114).intl;
   obj6 = { variant: "body-sm/medium", color: "text-link", children: intl3.string(intl4.t.hvVgAZ) };
-  Text = tmp(5846).Text;
+  Text = tmp(5855).Text;
   intl3 = tmp(1114).intl;
   items1[1] = authStore(React3, obj5);
   return unpackModuleId(_false, obj3);

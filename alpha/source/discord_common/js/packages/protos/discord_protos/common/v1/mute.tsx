@@ -1,9 +1,9 @@
-// Module ID: 15758
-// Function ID: 15759
+// Module ID: 15879
+// Function ID: 15880
 // Name: mute
 // Dependencies: [32, 1199, 1228, 1229, 2]
 
-// Module 15758 (mute)
+// Module 15879 (mute)
 import _mod1199 from "module_1199" /* 1199 */;
 import timestamp from "timestamp" /* 1228 */;
 import wrappers from "wrappers" /* 1229 */;

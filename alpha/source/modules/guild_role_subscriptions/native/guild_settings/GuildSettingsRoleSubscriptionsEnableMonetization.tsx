@@ -1,15 +1,15 @@
-// Module ID: 21144
-// Function ID: 21145
+// Module ID: 21190
+// Function ID: 21191
 // Name: GuildSettingsRoleSubscriptionsEnableMonetization
-// Dependencies: [19, 5179, 21, 504, 21080, 19173, 1114, 2]
+// Dependencies: [19, 5191, 21, 504, 21126, 19251, 1114, 2]
 // Exports: default
 
-// Module 21144 (GuildSettingsRoleSubscriptionsEnableMonetization)
+// Module 21190 (GuildSettingsRoleSubscriptionsEnableMonetization)
 import Fragment from "Fragment" /* 21 */;
-import UnavailableNoticeDefault from "UnavailableNotice" /* 19173 */;
-import PlaceholderDefault from "Placeholder" /* 21080 */;
+import UnavailableNoticeDefault from "UnavailableNotice" /* 19251 */;
+import PlaceholderDefault from "Placeholder" /* 21126 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5179 */;
+import GuildStore from "GuildStore" /* 5191 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;

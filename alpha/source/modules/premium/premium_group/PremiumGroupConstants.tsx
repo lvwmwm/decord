@@ -1,12 +1,12 @@
 // Module ID: 2196
 // Function ID: 2197
 // Name: PremiumGroupConstants
-// Dependencies: [1071, 2197, 1114, 3868, 2]
+// Dependencies: [1071, 2197, 1114, 3876, 2]
 // Exports: getPremiumGroupCountryName, getPremiumGroupProductName
 
 // Module 2196 (PremiumGroupConstants)
 import intl2 from "intl" /* 1114 */;
-import _modDef3868 from "module_3868" /* 3868 */;
+import _modDef3876 from "module_3876" /* 3876 */;
 import Constants from "Constants" /* 1071 */;
 import HelpdeskUtils from "HelpdeskUtils" /* 2197 */;
 import size from "module_2" /* 2 */;
@@ -26,7 +26,7 @@ export const HELP_CENTER_LINK = articleURL;
 export const CANNOT_INVITE_STATUSES = items;
 export function getPremiumGroupProductName() {
   const intl = intl2.intl;
-  return intl.string(_modDef3868.aFBQ3d);
+  return intl.string(_modDef3876.aFBQ3d);
 }
 export function getPremiumGroupCountryName() {
   const intl = intl2.intl;

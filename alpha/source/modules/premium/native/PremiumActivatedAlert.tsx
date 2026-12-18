@@ -1,22 +1,22 @@
-// Module ID: 10382
-// Function ID: 10383
+// Module ID: 10400
+// Function ID: 10401
 // Name: PremiumActivatedAlert
-// Dependencies: [19, 17, 1071, 21, 5315, 6188, 2182, 10245, 10383, 8719, 10384, 5322, 10385, 10386, 1114, 6135, 5878, 10246, 6042, 10387, 10388, 1189, 2]
+// Dependencies: [19, 17, 1071, 21, 5327, 6198, 2182, 10263, 10401, 8734, 10402, 5334, 10403, 10404, 1114, 6144, 5887, 10264, 6051, 10405, 10406, 1189, 2]
 // Exports: default
 
-// Module 10382 (PremiumActivatedAlert)
+// Module 10400 (PremiumActivatedAlert)
 import Constants from "Constants" /* 1071 */;
 import PremiumUtils from "PremiumUtils" /* 2182 */;
-import AlertDefault from "Alert" /* 5878 */;
-import FastImageDefault from "FastImage" /* 6042 */;
-import useThemeDefault from "useTheme" /* 6135 */;
-import LegacyTokens from "LegacyTokens" /* 6188 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10387 */;
-import ShineAnimationDefault from "ShineAnimation" /* 10388 */;
+import AlertDefault from "Alert" /* 5887 */;
+import FastImageDefault from "FastImage" /* 6051 */;
+import useThemeDefault from "useTheme" /* 6144 */;
+import LegacyTokens from "LegacyTokens" /* 6198 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10405 */;
+import ShineAnimationDefault from "ShineAnimation" /* 10406 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -28,9 +28,9 @@ let obj3;
 let tmp7;
 const intl5 = tmp7(1114);
 const native = tmp7(1189);
-const shared = tmp7(5322);
-const PremiumImages4 = tmp7(10245);
-const PremiumImage4 = tmp7(10246);
+const shared = tmp7(5334);
+const PremiumImages4 = tmp7(10263);
+const PremiumImage4 = tmp7(10264);
 ({ View: c3, StyleSheet } = react_native);
 const SubscriptionStatusTypes = Constants.SubscriptionStatusTypes;
 ({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);
@@ -137,7 +137,7 @@ export default function PremiumActivatedAlert(subscription) {
   } else if (PremiumUtils.Branding.TIER_2 === premiumBranding) {
     boostHeaderBackground = PremiumImages4.PremiumImages.tier2HeaderBackground;
   } else if (PremiumUtils.Branding.BUNDLE === premiumBranding) {
-    boostHeaderBackground = tmp4(10383);
+    boostHeaderBackground = tmp4(10401);
   } else if (PremiumUtils.Branding.PREMIUM_GUILD === premiumBranding) {
     boostHeaderBackground = PremiumImages4.PremiumImages.boostHeaderBackground;
   }
@@ -153,11 +153,11 @@ export default function PremiumActivatedAlert(subscription) {
     if (PremiumUtils.Branding.BUNDLE !== premiumBranding) {
       if (PremiumUtils.Branding.TIER_2 !== premiumBranding) {
         if (PremiumUtils.Branding.PREMIUM_GUILD === premiumBranding) {
-          tier1Logo = tmp4(10384);
+          tier1Logo = tmp4(10402);
         }
       }
     }
-    tier1Logo = tmp4(8719);
+    tier1Logo = tmp4(8734);
   }
   const obj9 = { image: tier1Logo, style: tmp9.logo };
   items[1] = hasOwnProperty(PremiumImage2, obj9);
@@ -195,9 +195,9 @@ export default function PremiumActivatedAlert(subscription) {
     let tmp4Result6;
     const tmp7Result5 = shared;
     if (tmp7Result5.isThemeDark(tmp6)) {
-      tmp4Result6 = tmp4(10385);
+      tmp4Result6 = tmp4(10403);
     } else {
-      tmp4Result6 = tmp4(10386);
+      tmp4Result6 = tmp4(10404);
     }
     boostActivated = tmp4Result6;
   } else if (PremiumUtils.Branding.TIER_2 === premiumBranding) {

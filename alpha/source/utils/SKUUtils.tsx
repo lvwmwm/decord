@@ -1,15 +1,15 @@
-// Module ID: 9535
-// Function ID: 9536
+// Module ID: 9551
+// Function ID: 9552
 // Name: SKUUtils
-// Dependencies: [32, 1071, 5352, 1114, 6076, 1382, 2177, 2]
+// Dependencies: [32, 1071, 5486, 1114, 6085, 1382, 2177, 2]
 // Exports: canUserInstall, getGenreIdFromURLSlug, getGenreText, getGenreURLSlugFromId, getReadablePreorderReleaseDate, getSKUIdFromURL, isThirdPartySKU
 
-// Module 9535 (SKUUtils)
+// Module 9551 (SKUUtils)
 import intl71 from "intl" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import _modDef2177 from "module_2177" /* 2177 */;
-import matchPathCompat from "matchPathCompat" /* 5352 */;
-import StoreUtils from "StoreUtils" /* 6076 */;
+import matchPathCompat from "matchPathCompat" /* 5486 */;
+import StoreUtils from "StoreUtils" /* 6085 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

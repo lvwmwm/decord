@@ -1,15 +1,15 @@
-// Module ID: 13780
-// Function ID: 13781
+// Module ID: 13803
+// Function ID: 13804
 // Name: MessageRequestPreviewStore
-// Dependencies: [1391, 5502, 5503, 6255, 504, 572, 2]
+// Dependencies: [1391, 5504, 5505, 6265, 504, 572, 2]
 
-// Module 13780 (MessageRequestPreviewStore)
+// Module 13803 (MessageRequestPreviewStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6255 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6265 */;
 import UserStore from "UserStore" /* 1391 */;
-import MessageRequestStore from "MessageRequestStore" /* 5502 */;
-import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5503 */;
+import MessageRequestStore from "MessageRequestStore" /* 5504 */;
+import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5505 */;
 import size from "module_2" /* 2 */;
 
 let closure_5;

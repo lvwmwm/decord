@@ -1,13 +1,13 @@
-// Module ID: 20542
-// Function ID: 20543
+// Module ID: 20626
+// Function ID: 20627
 // Name: TopEmojisDataManager
-// Dependencies: [5347, 1394, 7705, 11196, 2]
+// Dependencies: [5697, 1394, 7715, 11217, 2]
 
-// Module 20542 (TopEmojisDataManager)
+// Module 20626 (TopEmojisDataManager)
 import EmojiConstants from "EmojiConstants" /* 1394 */;
-import TopEmojisUtils from "TopEmojisUtils" /* 11196 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5347 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7705 */;
+import TopEmojisUtils from "TopEmojisUtils" /* 11217 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5697 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7715 */;
 import size from "module_2" /* 2 */;
 
 const EmojiInteractionPoint = EmojiConstants.EmojiInteractionPoint;

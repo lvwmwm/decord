@@ -1,9 +1,9 @@
-// Module ID: 16511
-// Function ID: 16512
+// Module ID: 16634
+// Function ID: 16635
 // Name: SystemTelecomManager
-// Dependencies: [5, 32, 17, 5901, 5170, 502, 5167, 2139, 5521, 5257, 5219, 1391, 5517, 5522, 1071, 5526, 3, 16512, 572, 16513, 1259, 5706, 7779, 6159, 11, 8107, 5677, 11167, 1272, 16514, 5943, 8105, 1382, 2129, 2]
+// Dependencies: [5, 32, 17, 5910, 5182, 502, 5179, 2139, 5523, 5269, 5231, 1391, 5519, 5524, 1071, 5531, 3, 16635, 572, 16636, 1259, 5715, 7789, 6169, 11, 8121, 5682, 11188, 1272, 16637, 5952, 8119, 1382, 2129, 2]
 
-// Module 16511 (SystemTelecomManager)
+// Module 16634 (SystemTelecomManager)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
@@ -11,32 +11,32 @@ import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import v1 from "v1" /* 1272 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import ChannelRecord from "ChannelRecord" /* 5170 */;
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5677 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5706 */;
-import useChannelName from "useChannelName" /* 5943 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6159 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7779 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8105 */;
-import CallActionCreatorsDefault from "CallActionCreators" /* 8107 */;
-import RequestGatewaySocketAll from "RequestGatewaySocket" /* 11167 */;
-import SystemTelecomPlatform from "SystemTelecomPlatform" /* 16513 */;
-import SystemTelecomUtils from "SystemTelecomUtils" /* 16514 */;
+import ChannelRecord from "ChannelRecord" /* 5182 */;
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 5682 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5715 */;
+import useChannelName from "useChannelName" /* 5952 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6169 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7789 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8119 */;
+import CallActionCreatorsDefault from "CallActionCreators" /* 8121 */;
+import RequestGatewaySocketAll from "RequestGatewaySocket" /* 11188 */;
+import SystemTelecomPlatform from "SystemTelecomPlatform" /* 16636 */;
+import SystemTelecomUtils from "SystemTelecomUtils" /* 16637 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5901 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5910 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
 import MediaEngineStore from "MediaEngineStore" /* 2139 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5521 */;
-import RelationshipStore from "RelationshipStore" /* 5257 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5523 */;
+import RelationshipStore from "RelationshipStore" /* 5269 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5231 */;
 import UserStore from "UserStore" /* 1391 */;
-import VoiceStateStore from "VoiceStateStore" /* 5517 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5522 */;
+import VoiceStateStore from "VoiceStateStore" /* 5519 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5524 */;
 import Constants_mod from "Constants" /* 1071 */;
-import Constants_mod2 from "Constants" /* 5526 */;
-import react_native2 from "react-native" /* 16512 */;
+import Constants_mod2 from "Constants" /* 5531 */;
+import react_native2 from "react-native" /* 16635 */;
 import LifecycleManager from "LifecycleManager" /* 2129 */;
 import size from "module_2" /* 2 */;
 

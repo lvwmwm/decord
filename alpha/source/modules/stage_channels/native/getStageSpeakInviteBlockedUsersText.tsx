@@ -1,10 +1,10 @@
-// Module ID: 14531
-// Function ID: 14532
+// Module ID: 14562
+// Function ID: 14563
 // Name: getStageSpeakInviteBlockedUsersText
 // Dependencies: [1114, 2]
 // Exports: default
 
-// Module 14531 (getStageSpeakInviteBlockedUsersText)
+// Module 14562 (getStageSpeakInviteBlockedUsersText)
 import intl4 from "intl" /* 1114 */;
 import size from "module_2" /* 2 */;
 

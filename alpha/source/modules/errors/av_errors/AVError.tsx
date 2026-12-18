@@ -1,9 +1,9 @@
-// Module ID: 5732
-// Function ID: 5733
+// Module ID: 5741
+// Function ID: 5742
 // Name: AVError
 // Dependencies: [109, 3, 572, 2]
 
-// Module 5732 (AVError)
+// Module 5741 (AVError)
 import _mod2 from "module_2" /* 2 */;
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

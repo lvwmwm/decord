@@ -1,13 +1,13 @@
-// Module ID: 7715
-// Function ID: 7716
+// Module ID: 7725
+// Function ID: 7726
 // Name: useGuildRoleMemberCounts
-// Dependencies: [19, 7716, 504, 7717, 2]
+// Dependencies: [19, 7726, 504, 7727, 2]
 // Exports: default
 
-// Module 7715 (useGuildRoleMemberCounts)
-import GuildRoleMemberActionCreatorsAll from "GuildRoleMemberActionCreators" /* 7717 */;
+// Module 7725 (useGuildRoleMemberCounts)
+import GuildRoleMemberActionCreatorsAll from "GuildRoleMemberActionCreators" /* 7727 */;
 import react from "react" /* 19 */;
-import GuildRoleMemberCountStore from "GuildRoleMemberCountStore" /* 7716 */;
+import GuildRoleMemberCountStore from "GuildRoleMemberCountStore" /* 7726 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

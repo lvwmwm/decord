@@ -1,18 +1,18 @@
-// Module ID: 7049
-// Function ID: 7050
+// Module ID: 7059
+// Function ID: 7060
 // Name: ConfirmEmailChangeStart
-// Dependencies: [5, 32, 19, 17, 1391, 21, 5315, 1508, 504, 7050, 1091, 6000, 6037, 1114, 6042, 7051, 5846, 5860, 2]
+// Dependencies: [5, 32, 19, 17, 1391, 21, 5327, 1508, 504, 7060, 1091, 6009, 6046, 1114, 6051, 7061, 5855, 5869, 2]
 // Exports: default
 
-// Module 7049 (ConfirmEmailChangeStart)
-import Text_Text from "Text/Text" /* 5846 */;
+// Module 7059 (ConfirmEmailChangeStart)
+import Text_Text from "Text/Text" /* 5855 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1391 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5315 */;
+import createStyles from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -54,12 +54,12 @@ export default function ConfirmEmailChangeStart() {
     let obj3 = { oldEmail: stateFromStores.email };
     let obj4 = { keyboardShouldPersistTaps: "handled", alwaysBounceVertical: false, children: closure_10(closure_6, obj5) };
     obj5 = { style: tmp.container, children: items1 };
-    let obj6 = { style: tmp.image, source: navigation(7051) };
+    let obj6 = { style: tmp.image, source: navigation(7061) };
     const formatResult = intl.format(require("intl").t.oMFSgi, obj3);
-    const tmp14 = navigation(6042);
+    const tmp14 = navigation(6051);
     items1 = [closure_9(tmp14, obj6), , , ];
     let obj7 = { style: tmp.title, accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: intl2.string(tmp2(1114).t.dQ71Wa) };
-    const Text = tmp2(5846).Text;
+    const Text = tmp2(5855).Text;
     intl2 = tmp2(1114).intl;
     items1[1] = closure_9(Text, obj7);
     items1[2] = formatResult.map((children, index) => {
@@ -68,7 +68,7 @@ export default function ConfirmEmailChangeStart() {
     });
     let obj8 = { style: tmp.button, children: closure_9(Button, obj9) };
     obj9 = { text: intl3.string(require("intl").t.rXV81H), onPress: tmp8, loading: first, grow: true };
-    Button = tmp2(5860).Button;
+    Button = tmp2(5869).Button;
     intl3 = tmp2(1114).intl;
     items1[3] = closure_9(closure_6, obj8);
     return closure_9(closure_7, obj4);

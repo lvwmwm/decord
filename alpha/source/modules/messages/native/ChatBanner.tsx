@@ -1,27 +1,27 @@
-// Module ID: 11921
-// Function ID: 11922
+// Module ID: 11942
+// Function ID: 11943
 // Name: ChatBanner
-// Dependencies: [19, 17, 5901, 5504, 11922, 1071, 21, 5315, 575, 11923, 11924, 504, 11, 1259, 5706, 7700, 5846, 1114, 5860, 7860, 8359, 6951, 7697, 11926, 2]
+// Dependencies: [19, 17, 5910, 5506, 11943, 1071, 21, 5327, 575, 11944, 11945, 504, 11, 1259, 5715, 7710, 5855, 1114, 5869, 7873, 8374, 6961, 7707, 11947, 2]
 // Exports: default
 
-// Module 11921 (ChatBanner)
+// Module 11942 (ChatBanner)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5706 */;
-import ReadStateActionCreators from "ReadStateActionCreators" /* 7697 */;
-import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7700 */;
-import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8359 */;
-import ChatOverlayConstants from "ChatOverlayConstants" /* 11922 */;
-import useShowChannelOptInNoticeDefault from "useShowChannelOptInNotice" /* 11923 */;
-import useAllowedChatOverlaysDefault from "useAllowedChatOverlays" /* 11924 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5715 */;
+import ReadStateActionCreators from "ReadStateActionCreators" /* 7707 */;
+import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7710 */;
+import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8374 */;
+import ChatOverlayConstants from "ChatOverlayConstants" /* 11943 */;
+import useShowChannelOptInNoticeDefault from "useShowChannelOptInNotice" /* 11944 */;
+import useAllowedChatOverlaysDefault from "useAllowedChatOverlays" /* 11945 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5901 */;
-import ReadStateStore from "ReadStateStore" /* 5504 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5910 */;
+import ReadStateStore from "ReadStateStore" /* 5506 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -83,12 +83,12 @@ class OptInChannelBanner {
     let obj = { style: items2, children: items3 };
     items2[1] = topBorder1;
     let obj2 = { lineClamp: 2, style: tmp.optInChannelBannerText, variant: "body-sm/semibold", children: intl.string(channel(1114).t.iOWmmB) };
-    const Text = channel(5846).Text;
+    const Text = channel(5855).Text;
     intl = channel(1114).intl;
     items3 = [closure_12(Text, obj2), ];
     let obj3 = { style: tmp.optInChannelBannerButtonContainer, children: closure_12(Button, obj4) };
     obj4 = { onPress: callback, size: "sm", text: intl2.string(channel(1114).t["TD/+zP"]) };
-    Button = channel(5860).Button;
+    Button = channel(5869).Button;
     let merged = Object.assign(ctaProps);
     intl2 = channel(1114).intl;
     items3[1] = closure_12(closure_4, obj3);
@@ -115,11 +115,11 @@ function ArchivedLockedThreadChatBanner(channel) {
     const merged1 = Object.assign(obj3.collectChannelAnalyticsMetadata(channel));
     track(CHANNEL_BANNER_VIEWED, obj);
   }, items);
-  let obj = channel(7860);
+  let obj = channel(7873);
   let canUnarchiveThread = obj.useCanUnarchiveThread(channel);
   let obj2 = { style: tmp.threadBannerContainer, children: items1 };
   let obj3 = { lineClamp: 4, style: tmp.threadBannerTitle, variant: "body-sm/medium", color: "text-default", children: stringResult };
-  const Text = channel(5846).Text;
+  const Text = channel(5855).Text;
   const isForumPostResult = channel.isForumPost();
   const intl = channel(1114).intl;
   const string = intl.string;
@@ -151,7 +151,7 @@ function ArchivedLockedThreadChatBanner(channel) {
           obj4.unarchiveThread(channel, false);
         }
     };
-    Button = tmp3(5860).Button;
+    Button = tmp3(5869).Button;
     intl2 = tmp3(1114).intl;
     canUnarchiveThread = tmp8(tmp7, obj4);
   }
@@ -178,11 +178,11 @@ function LockedThreadChatBanner(channel) {
     const merged1 = Object.assign(obj3.collectChannelAnalyticsMetadata(channel));
     track(CHANNEL_BANNER_VIEWED, obj);
   }, items);
-  let obj = channel(7860);
+  let obj = channel(7873);
   let isThreadModerator = obj.useIsThreadModerator(channel);
   let obj2 = { style: tmp.threadBannerContainer, children: items1 };
   let obj3 = { lineClamp: 4, style: tmp.threadBannerTitle, variant: "body-sm/medium", color: "text-default", children: stringResult };
-  const Text = channel(5846).Text;
+  const Text = channel(5855).Text;
   const isForumPostResult = channel.isForumPost();
   const intl = channel(1114).intl;
   const string = intl.string;
@@ -214,7 +214,7 @@ function LockedThreadChatBanner(channel) {
           obj4.unlockThread(channel);
         }
     };
-    Button = tmp3(5860).Button;
+    Button = tmp3(5869).Button;
     intl2 = tmp3(1114).intl;
     isThreadModerator = tmp8(tmp7, obj4);
   }
@@ -248,9 +248,9 @@ function NewMessagesChatBar(channel) {
       let obj2 = { style: tmp.newMessageBar, children: items1 };
       const obj3 = { accessibilityRole: "button", style: tmp.newMessageBarTextContainer, onPress: handleScrollToNewMessages, children: closure_12(Text, obj4) };
       const tmp8 = isEstimatedResult ? t.wvtbbG : t["BctFH/"];
-      const PressableOpacity = tmp2(6951).PressableOpacity;
+      const PressableOpacity = tmp2(6961).PressableOpacity;
       obj4 = { variant: "body-sm/semibold", color: "text-overlay-light", children: intl.format(tmp8, obj5) };
-      Text = tmp2(5846).Text;
+      Text = tmp2(5855).Text;
       intl = tmp2(1114).intl;
       obj5 = { count: unreadCount, timestamp: oldestUnreadTimestamp };
       items1 = [closure_12(PressableOpacity, obj3), ];
@@ -265,10 +265,10 @@ function NewMessagesChatBar(channel) {
             },
         children: closure_12(XSmallBoldIcon, obj7)
       };
-      const PressableOpacity2 = tmp2(6951).PressableOpacity;
+      const PressableOpacity2 = tmp2(6961).PressableOpacity;
       intl2 = tmp2(1114).intl;
       obj7 = { size: "sm", color: nativeDefault.colors.WHITE };
-      XSmallBoldIcon = tmp2(11926).XSmallBoldIcon;
+      XSmallBoldIcon = tmp2(11947).XSmallBoldIcon;
       items1[1] = closure_12(PressableOpacity2, obj6);
       tmp5 = closure_13(closure_4, obj2);
     }

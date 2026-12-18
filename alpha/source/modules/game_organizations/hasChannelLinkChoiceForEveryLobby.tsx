@@ -1,11 +1,11 @@
-// Module ID: 20997
-// Function ID: 20998
+// Module ID: 21043
+// Function ID: 21044
 // Name: hasChannelLinkChoiceForEveryLobby
-// Dependencies: [20978, 2]
+// Dependencies: [21024, 2]
 // Exports: default
 
-// Module 20997 (hasChannelLinkChoiceForEveryLobby)
-import GameOrganizationsConstants from "GameOrganizationsConstants" /* 20978 */;
+// Module 21043 (hasChannelLinkChoiceForEveryLobby)
+import GameOrganizationsConstants from "GameOrganizationsConstants" /* 21024 */;
 import size from "module_2" /* 2 */;
 
 let closure_0 = GameOrganizationsConstants.GameOrganizationChannelLinkType;

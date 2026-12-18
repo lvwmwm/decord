@@ -1,31 +1,31 @@
-// Module ID: 11100
-// Function ID: 11101
+// Module ID: 11121
+// Function ID: 11122
 // Name: BugReporterModal
-// Dependencies: [5, 32, 19, 17, 1391, 11099, 21, 5315, 575, 671, 1088, 5894, 1508, 504, 1114, 6970, 6655, 6654, 6037, 11101, 559, 11102, 8007, 11112, 7034, 6042, 1418, 1382, 6668, 11113, 1650, 7541, 5845, 8183, 5846, 6944, 11125, 6951, 1189, 8008, 5860, 7055, 7033, 6942, 5755, 11140, 2127, 7031, 7540, 1365, 11141, 11093, 7454, 2]
+// Dependencies: [5, 32, 19, 17, 1391, 11120, 21, 5327, 575, 671, 1088, 5903, 1508, 504, 1114, 6980, 6665, 6664, 6046, 11122, 559, 11123, 8021, 11133, 7044, 6051, 1418, 1382, 6678, 11134, 1650, 7551, 5854, 8198, 5855, 6954, 11146, 6961, 1189, 8022, 5869, 7065, 7043, 6952, 5764, 11161, 2127, 7041, 7550, 1365, 11162, 11114, 7464, 2]
 // Exports: default
 
-// Module 11100 (BugReporterModal)
+// Module 11121 (BugReporterModal)
 import nativeDefault from "native" /* 575 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import intl15 from "intl" /* 1114 */;
 import AvatarUtils from "AvatarUtils" /* 1418 */;
 import asyncRequire from "asyncRequire" /* 2127 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5894 */;
-import FastImageDefault from "FastImage" /* 6042 */;
-import UploadDefault from "Upload" /* 6654 */;
-import UploadPlatform from "UploadPlatform" /* 6655 */;
-import NavigatorHeader from "NavigatorHeader" /* 6970 */;
-import TableRadioRow2 from "TableRadioRow" /* 7034 */;
-import HeaderActionButton2 from "HeaderActionButton" /* 8007 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5903 */;
+import FastImageDefault from "FastImage" /* 6051 */;
+import UploadDefault from "Upload" /* 6664 */;
+import UploadPlatform from "UploadPlatform" /* 6665 */;
+import NavigatorHeader from "NavigatorHeader" /* 6980 */;
+import TableRadioRow2 from "TableRadioRow" /* 7044 */;
+import HeaderActionButton2 from "HeaderActionButton" /* 8021 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1391 */;
-import BugReportStore from "BugReportStore" /* 11099 */;
+import BugReportStore from "BugReportStore" /* 11120 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import module_671 from "module_671" /* 671 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -824,23 +824,23 @@ class BugCreateScreen {
     let tmp38 = closure_11;
     let tmp40 = first4;
     let tmp39 = callback;
-    let obj3 = { bottomOffset: screenshotUri(7541).TEXT_AREA_HEIGHT, children: tmp38(Stack, obj4) };
+    let obj3 = { bottomOffset: screenshotUri(7551).TEXT_AREA_HEIGHT, children: tmp38(Stack, obj4) };
     const KeyboardAwareScrollView = screenshotUri(1650).KeyboardAwareScrollView;
     obj4 = { spacing: 24, style: tmp.container, children: items6 };
     let tmp40Result = null;
-    Stack = screenshotUri(5845).Stack;
+    Stack = screenshotUri(5854).Stack;
     if (tmp35) {
       let obj5 = { type: "critical", title: intl.string(tmp25(1114).t.cTVCIK), message: intl2.string(tmp25(1114).t.x18RUs), role: "status" };
-      const InlineNotice = tmp25(8183).InlineNotice;
+      const InlineNotice = tmp25(8198).InlineNotice;
       intl = tmp25(1114).intl;
       intl2 = tmp25(1114).intl;
       tmp40Result = tmp40(InlineNotice, obj5);
     }
     items6 = [tmp40Result, , , , , , , ];
     let obj6 = { spacing: 8, children: items7 };
-    const Stack2 = tmp25(5845).Stack;
+    const Stack2 = tmp25(5854).Stack;
     let obj7 = { variant: "body-sm/semibold", color: "text-subtle", children: intl3.string(tmp25(1114).t.tM969v) };
-    let Text = tmp25(5846).Text;
+    let Text = tmp25(5855).Text;
     intl3 = tmp25(1114).intl;
     items7 = [tmp40(Text, obj7), ];
     let obj8 = { children: items8 };
@@ -878,7 +878,7 @@ class BugCreateScreen {
         return closure_11(first2, obj2, uri.id);
       })
     };
-    const Card = tmp25(6944).Card;
+    const Card = tmp25(6954).Card;
     items8 = [tmp40(first3, obj9), ];
     let obj10 = {
       text: intl4.string(tmp25(1114).t.HVxmOD),
@@ -886,31 +886,31 @@ class BugCreateScreen {
         return obj(...arguments);
       }
     };
-    const Button = tmp25(5860).Button;
+    const Button = tmp25(5869).Button;
     intl4 = tmp25(1114).intl;
     items8[1] = tmp40(Button, obj10);
     items7[1] = tmp38(Card, obj8);
     items6[1] = tmp38(Stack2, obj6);
     let obj11 = { label: intl5.string(tmp25(1114).t.OZRgjw), placeholder: intl6.string(tmp25(1114).t["6mpW05"]), onChange: tmp4, clearable: true, autoCapitalize: "sentences" };
-    const TextInput = tmp25(7055).TextInput;
+    const TextInput = tmp25(7065).TextInput;
     intl5 = tmp25(1114).intl;
     intl6 = tmp25(1114).intl;
     items6[2] = tmp40(TextInput, obj11);
     if (stateFromStores) {
       let obj12 = { title: intl7.string(tmp25(1114).t["77VVd8"]), hasIcons: false, children: tmp40(TableRow, obj13) };
-      const TableRowGroup = tmp25(7033).TableRowGroup;
+      const TableRowGroup = tmp25(7043).TableRowGroup;
       intl7 = tmp25(1114).intl;
       obj13 = {
         disabled: null == first7,
         onPress() {
             obj = ActionSheetActionCreatorsDefault;
             const obj2 = { features: null != first7 ? first7.features : [], feature: first8, setFeature };
-            return obj.openLazy(asyncRequire(11140, dependencyMap.paths), "BugReporterFeatureActionSheet", obj2);
+            return obj.openLazy(asyncRequire(11161, dependencyMap.paths), "BugReporterFeatureActionSheet", obj2);
           },
         label: name,
         arrow: true
       };
-      TableRow = tmp25(6942).TableRow;
+      TableRow = tmp25(6952).TableRow;
       if (null != first8) {
         name = first8.name;
       } else {
@@ -944,21 +944,21 @@ class BugCreateScreen {
         return authStore(TableRadioRow, obj, value);
       })
     };
-    const TableRadioGroup = tmp25(7031).TableRadioGroup;
+    const TableRadioGroup = tmp25(7041).TableRadioGroup;
     intl9 = tmp25(1114).intl;
     if (num == null) {
       num = -1;
     }
-    const tmp25Result = tmp25(11102);
+    const tmp25Result = tmp25(11123);
     priorities = tmp25Result.getPriorities();
     items6[4] = tmp40(TableRadioGroup, obj14);
     const obj15 = { label: intl10.string(tmp25(1114).t["1SplH2"]), placeholder: intl11.string(tmp25(1114).t.CQmAZd), onChange: tmp7, autoCorrect: true, autoCapitalize: "sentences" };
-    const TextArea = tmp25(7540).TextArea;
+    const TextArea = tmp25(7550).TextArea;
     intl10 = tmp25(1114).intl;
     intl11 = tmp25(1114).intl;
     items6[5] = tmp40(TextArea, obj15);
     const obj16 = { label: intl12.string(tmp25(1114).t["7p5pqh"]), placeholder: intl13.string(tmp25(1114).t.HewMzo), onChange: tmp12, clearable: true };
-    const TextInput2 = tmp25(7055).TextInput;
+    const TextInput2 = tmp25(7065).TextInput;
     intl12 = tmp25(1114).intl;
     intl13 = tmp25(1114).intl;
     items6[6] = tmp40(TextInput2, obj16);
@@ -983,7 +983,7 @@ class BugCreateScreen {
         open("BUG_REPORT_HAS_BEEN_TURNED_OFF_TEXT", obj3);
       }
     };
-    Button2 = tmp25(5860).Button;
+    Button2 = tmp25(5869).Button;
     intl14 = tmp25(1114).intl;
     items6[7] = tmp40(first2, obj17);
     const children = [tmp40(KeyboardAwareScrollView, obj3), ];
@@ -1048,6 +1048,6 @@ export default function BugReportModal(screenshotUri) {
     intl = intl15.intl;
     return obj2;
   }, items);
-  return closure_10(screenshotUri(7454).Navigator, { screens, initialRouteName: "BUG_REPORT_CREATE" });
+  return closure_10(screenshotUri(7464).Navigator, { screens, initialRouteName: "BUG_REPORT_CREATE" });
 };
 export { BugCreateScreen };

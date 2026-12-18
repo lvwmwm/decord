@@ -1,23 +1,23 @@
-// Module ID: 8722
-// Function ID: 8723
+// Module ID: 8737
+// Function ID: 8738
 // Name: VoiceSessionUtils
-// Dependencies: [19, 8723, 5167, 1391, 8725, 504, 8578, 6631, 1114, 12, 2]
+// Dependencies: [19, 8738, 5179, 1391, 8740, 504, 8593, 6641, 1114, 12, 2]
 // Exports: getSortedVoiceSessionParticipants, getVoiceSessionMessageContent, useSortedVoiceSessionParticipants
 
-// Module 8722 (VoiceSessionUtils)
-import useMessageAuthor from "useMessageAuthor" /* 6631 */;
-import getHumanizedCallDurationDefault from "getHumanizedCallDuration" /* 8578 */;
-import maybeSortByProbability from "maybeSortByProbability" /* 8725 */;
+// Module 8737 (VoiceSessionUtils)
+import useMessageAuthor from "useMessageAuthor" /* 6641 */;
+import getHumanizedCallDurationDefault from "getHumanizedCallDuration" /* 8593 */;
+import maybeSortByProbability from "maybeSortByProbability" /* 8740 */;
 import react from "react" /* 19 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8723 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8738 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
 import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require;
 
-const f130514 = (acc, item) => {
+const f130866 = (acc, item) => {
   user = user.getUser(item);
   let tmp3 = acc;
   if (null != user) {
@@ -38,7 +38,7 @@ export function getSortedVoiceSessionParticipants(message) {
   let reduced;
   if (call != null) {
     const participants = call.participants;
-    reduced = participants.reduce(f130514, []);
+    reduced = participants.reduce(f130866, []);
   }
   if (reduced == null) {
     reduced = [];
@@ -97,13 +97,13 @@ export function getVoiceSessionMessageContent(channel_id) {
   let reduced;
   if (call != null) {
     const participants = call.participants;
-    reduced = participants.reduce(f130514, []);
+    reduced = participants.reduce(f130866, []);
   }
   if (reduced == null) {
     reduced = [];
   }
   const userAffinitiesMap = UserAffinitiesV2Store.getUserAffinitiesMap();
-  const tmp3Result = tmp3(8725);
+  const tmp3Result = tmp3(8740);
   const result = tmp3Result.maybeSortByProbability(reduced, userAffinitiesMap, "VoiceSessionUtils - participants");
   const mapped = result.map((user) => {
     let obj2;

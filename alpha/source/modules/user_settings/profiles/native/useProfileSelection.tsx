@@ -1,17 +1,17 @@
-// Module ID: 16722
-// Function ID: 16723
+// Module ID: 16844
+// Function ID: 16845
 // Name: useProfileSelection
-// Dependencies: [32, 19, 10536, 6182, 1081, 8876, 504, 10537, 2]
+// Dependencies: [32, 19, 10554, 6192, 1081, 8891, 504, 10555, 2]
 // Exports: default
 
-// Module 16722 (useProfileSelection)
+// Module 16844 (useProfileSelection)
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
-import Constants from "Constants" /* 8876 */;
-import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 10537 */;
+import Constants from "Constants" /* 8891 */;
+import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 10555 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10536 */;
-import SortedGuildStore from "SortedGuildStore" /* 6182 */;
+import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10554 */;
+import SortedGuildStore from "SortedGuildStore" /* 6192 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

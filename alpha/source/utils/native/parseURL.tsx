@@ -1,10 +1,10 @@
-// Module ID: 6070
-// Function ID: 6071
+// Module ID: 6079
+// Function ID: 6080
 // Name: parseURL
-// Dependencies: [32, 1071, 1073, 5892, 6071, 6072, 1495, 2076, 1385, 5944, 5948, 6073, 5969, 6074, 6101, 1383, 5891, 11, 5961, 6102, 1633, 1382, 6103, 1259, 1257, 6104, 2]
+// Dependencies: [32, 1071, 1073, 5901, 6080, 6081, 1495, 2076, 1385, 5953, 5957, 6082, 5978, 6083, 6110, 1383, 5900, 11, 5970, 6111, 1633, 1382, 6112, 1259, 1257, 6113, 2]
 // Exports: default
 
-// Module 6070 (parseURL)
+// Module 6079 (parseURL)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
@@ -13,23 +13,23 @@ import urlParseDefault from "urlParse" /* 1385 */;
 import _modDef1495 from "module_1495" /* 1495 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1633 */;
 import _modDef2076 from "module_2076" /* 2076 */;
-import LinkUtils from "LinkUtils" /* 5891 */;
-import ConversationConstants from "ConversationConstants" /* 5892 */;
-import findCodedLinks from "findCodedLinks" /* 5944 */;
-import CodedLink from "CodedLink" /* 5948 */;
-import Authorize from "Authorize" /* 5961 */;
-import conjureProjectLink from "conjureProjectLink" /* 5969 */;
-import MobileNativeUpdateConstants from "MobileNativeUpdateConstants" /* 6071 */;
-import useVirtualCurrencyMobileEnabled from "useVirtualCurrencyMobileEnabled" /* 6073 */;
-import GiftCodeUtils from "GiftCodeUtils" /* 6074 */;
-import QRLoginUtils from "QRLoginUtils" /* 6101 */;
-import MobileWebRedirectCheckoutUtils from "MobileWebRedirectCheckoutUtils" /* 6102 */;
-import SecureFramesDeeplinkExperiment from "SecureFramesDeeplinkExperiment" /* 6103 */;
-import urlPartToSettingsEnumDefault from "urlPartToSettingsEnum" /* 6104 */;
+import LinkUtils from "LinkUtils" /* 5900 */;
+import ConversationConstants from "ConversationConstants" /* 5901 */;
+import findCodedLinks from "findCodedLinks" /* 5953 */;
+import CodedLink from "CodedLink" /* 5957 */;
+import Authorize from "Authorize" /* 5970 */;
+import conjureProjectLink from "conjureProjectLink" /* 5978 */;
+import MobileNativeUpdateConstants from "MobileNativeUpdateConstants" /* 6080 */;
+import useVirtualCurrencyMobileEnabled from "useVirtualCurrencyMobileEnabled" /* 6082 */;
+import GiftCodeUtils from "GiftCodeUtils" /* 6083 */;
+import QRLoginUtils from "QRLoginUtils" /* 6110 */;
+import MobileWebRedirectCheckoutUtils from "MobileWebRedirectCheckoutUtils" /* 6111 */;
+import SecureFramesDeeplinkExperiment from "SecureFramesDeeplinkExperiment" /* 6112 */;
+import urlPartToSettingsEnumDefault from "urlPartToSettingsEnum" /* 6113 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import Constants from "Constants" /* 1071 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
-import PaymentConstants from "PaymentConstants" /* 6072 */;
+import PaymentConstants from "PaymentConstants" /* 6081 */;
 import size from "module_2" /* 2 */;
 
 let c9;
@@ -97,7 +97,6 @@ export default function parseURL(arg0) {
   let filter;
   let fingerprint;
   let fingerprint3;
-  let first1;
   let host;
   let hostname;
   let installationId;
@@ -126,7 +125,7 @@ export default function parseURL(arg0) {
   let redirect;
   let referrer_id;
   let sort;
-  let tmp115;
+  let tmp114;
   let tmp16;
   let tmp5Result11;
   let tmp86Result;
@@ -359,13 +358,13 @@ export default function parseURL(arg0) {
               }
               if (null != pathname.match(re27)) {
                 let obj47;
-                let str27 = query;
+                let str29 = query;
                 const parse2 = _modDef1495.parse;
                 _modDef1495;
                 if (query == null) {
-                  str27 = "";
+                  str29 = "";
                 }
-                let ad_creative_ids1 = parse2(str27).ad_creative_ids;
+                let ad_creative_ids1 = parse2(str29).ad_creative_ids;
                 if (ad_creative_ids1 == null) {
                   ad_creative_ids1 = [];
                 }
@@ -408,11 +407,11 @@ export default function parseURL(arg0) {
                   }
                 }
                 if (null != pathname.match(re18)) {
-                  let str26 = query;
+                  let str28 = query;
                   if (query == null) {
-                    str26 = "";
+                    str28 = "";
                   }
-                  let token = tmp165(str26).token;
+                  let token = tmp165(str28).token;
                   const obj56 = { fingerprint, attemptId, installationId, payload: obj57 };
                   obj57 = { type: metroImportDefault.ONE_TIME_LOGIN, token };
                   if (token == null) {
@@ -813,28 +812,39 @@ export default function parseURL(arg0) {
                   } else {
                     const match5 = pathname.match(re20);
                     if (null != match5) {
-                      let str23 = query;
+                      let str25 = query;
                       const _decodeURIComponent3 = decodeURIComponent;
                       if (query == null) {
-                        str23 = "";
+                        str25 = "";
                       }
                       const obj101 = { fingerprint, attemptId, installationId, payload: obj103 };
                       obj103 = { type: metroImportDefault.USER_CONNECTIONS_LINK_CALLBACK, provider: match5[1], callbackCode: null, callbackState: null };
-                      ({ code: obj65.callbackCode, state: obj65.callbackState } = parseQuery(_decodeURIComponent3(str23)));
-                      parseQuery(_decodeURIComponent3(str23));
+                      ({ code: obj65.callbackCode, state: obj65.callbackState } = parseQuery(_decodeURIComponent3(str25)));
+                      parseQuery(_decodeURIComponent3(str25));
                       return obj101;
                     } else {
                       const match6 = pathname.match(re21);
                       if (null != match6) {
-                        [first1, tmp115] = match6;
-                        let str22 = query;
-                        const _decodeURIComponent2 = decodeURIComponent;
-                        const tmp116 = parseQuery;
-                        if (query == null) {
-                          str22 = "";
+                        let _decodeURIComponent2Result;
+                        [r10414, tmp114] = match6;
+                        _slicedToArray(match6, 2);
+                        const tmp115 = parseQuery;
+                        if ("steam" === tmp114) {
+                          let str24 = query;
+                          if (query == null) {
+                            str24 = "";
+                          }
+                          _decodeURIComponent2Result = str24;
+                        } else {
+                          let str23 = query;
+                          const _decodeURIComponent2 = decodeURIComponent;
+                          if (query == null) {
+                            str23 = "";
+                          }
+                          _decodeURIComponent2Result = _decodeURIComponent2(str23);
                         }
                         const obj104 = { fingerprint, attemptId, installationId, payload: obj105 };
-                        obj105 = { type: metroImportDefault.USER_CONNECTIONS_CALLBACK, provider: tmp115, searchParams: tmp116(_decodeURIComponent2(str22)) };
+                        obj105 = { type: metroImportDefault.USER_CONNECTIONS_CALLBACK, provider: tmp114, searchParams: tmp115(_decodeURIComponent2Result) };
                         return obj104;
                       } else {
                         const match7 = pathname.match(re22);

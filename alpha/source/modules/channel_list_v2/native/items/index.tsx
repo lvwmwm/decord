@@ -1,12 +1,12 @@
-// Module ID: 18551
-// Function ID: 18552
+// Module ID: 18657
+// Function ID: 18658
 // Name: CategoryChannel
-// Dependencies: [2, 18552, 18559, 18574]
+// Dependencies: [2, 18658, 18665, 18680]
 
-// Module 18551 (CategoryChannel)
-import RedesignCategory from "RedesignCategory" /* 18552 */;
-import ThreadChannelDefault from "ThreadChannel" /* 18559 */;
-import RedesignVoiceUserSummaryDefault from "RedesignVoiceUserSummary" /* 18574 */;
+// Module 18657 (CategoryChannel)
+import RedesignCategory from "RedesignCategory" /* 18658 */;
+import ThreadChannelDefault from "ThreadChannel" /* 18665 */;
+import RedesignVoiceUserSummaryDefault from "RedesignVoiceUserSummary" /* 18680 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/channel_list_v2/native/items/index.tsx");

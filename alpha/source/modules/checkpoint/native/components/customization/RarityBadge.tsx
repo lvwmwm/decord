@@ -1,20 +1,20 @@
-// Module ID: 13144
-// Function ID: 13145
+// Module ID: 13174
+// Function ID: 13175
 // Name: RarityBadge
-// Dependencies: [32, 19, 17, 6258, 21, 5315, 575, 6259, 8189, 6626, 5846, 1114, 8850, 2]
+// Dependencies: [32, 19, 17, 6268, 21, 5327, 575, 6269, 8204, 6636, 5855, 1114, 8865, 2]
 // Exports: default
 
-// Module 13144 (RarityBadge)
+// Module 13174 (RarityBadge)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import CheckpointTraitRarity from "CheckpointTraitRarity" /* 6259 */;
-import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6626 */;
-import inlineStylesDefault from "inlineStyles" /* 8189 */;
+import CheckpointTraitRarity from "CheckpointTraitRarity" /* 6269 */;
+import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6636 */;
+import inlineStylesDefault from "inlineStyles" /* 8204 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import CheckpointConstants from "CheckpointConstants" /* 6258 */;
+import CheckpointConstants from "CheckpointConstants" /* 6268 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size_mod from "module_2" /* 2 */;
 
 let c9;
@@ -90,7 +90,7 @@ export default function RarityBadge(rarity) {
     ({ width: obj2.width, height: obj2.height } = size);
     obj3 = { points: tmp3Result.getChamferedRectPoints(size.width, size.height, 6), fill: metroRequire[rarity] };
     const tmp10 = inlineStylesDefault;
-    Polygon = tmp3(8189).Polygon;
+    Polygon = tmp3(8204).Polygon;
     tmp3Result = CheckpointCustomizationUtils;
     tmp7 = metroImportAll(tmp10, size1);
   }
@@ -98,13 +98,13 @@ export default function RarityBadge(rarity) {
   items1 = [tmp7, ];
   const obj4 = { style: tmp.badgeContent, children: items2 };
   const obj5 = { variant: "mono-md/bold", style: tmp.badgeLabel, children: intl.string(metroImportDefault[rarity]) };
-  const Text = tmp3(5846).Text;
+  const Text = tmp3(5855).Text;
   intl = tmp3(1114).intl;
   items2 = [metroImportAll(Text, obj5), ];
   const tmp13 = metroImportAll;
   if (tmp13Result) {
     const obj6 = { size: "xxs", color: nativeDefault.colors.BLACK };
-    const NitroWheelIcon = tmp3(8850).NitroWheelIcon;
+    const NitroWheelIcon = tmp3(8865).NitroWheelIcon;
     tmp13Result = tmp13(NitroWheelIcon, obj6);
   }
   items2[1] = tmp13Result;

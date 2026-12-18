@@ -268,7 +268,7 @@ class FeedbackWidget {
                 let fileName1;
                 uri1 = undefined;
                 if (self._hasScreenshot()) {
-                  obj10.setState({ filename: "displayName", attachment: "unicodeVersion", attachmentUri: "name" });
+                  obj10.setState({ filename: "t", attachment: "clearTimeout", attachmentUri: "mode" });
                 } else {
                   imagePicker = obj10.props.imagePicker;
                   if (imagePicker) {

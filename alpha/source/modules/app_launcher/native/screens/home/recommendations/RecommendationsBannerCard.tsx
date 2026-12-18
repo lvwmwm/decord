@@ -1,20 +1,20 @@
-// Module ID: 13288
-// Function ID: 13289
+// Module ID: 13311
+// Function ID: 13312
 // Name: RecommendationsBannerCard
-// Dependencies: [19, 17, 1071, 21, 5315, 575, 12413, 8892, 1418, 13279, 6951, 13289, 2125, 13283, 5846, 1114, 13243, 6955, 2]
+// Dependencies: [19, 17, 1071, 21, 5327, 575, 12443, 8907, 1418, 13302, 6961, 13312, 2125, 13306, 5855, 1114, 13273, 6965, 2]
 // Exports: default
 
-// Module 13288 (RecommendationsBannerCard)
+// Module 13311 (RecommendationsBannerCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8892 */;
-import ActivityShelfBadgeDefault from "ActivityShelfBadge" /* 13283 */;
-import RecommendationsBannerDefault from "RecommendationsBanner" /* 13289 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8907 */;
+import ActivityShelfBadgeDefault from "ActivityShelfBadge" /* 13306 */;
+import RecommendationsBannerDefault from "RecommendationsBanner" /* 13312 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -65,10 +65,10 @@ export default function RecommendationsBannerCard(application) {
   const overrideImageUrl = application.overrideImageUrl;
   let tmp = closure_8();
   if (!showsPromoted) {
-    const obj = application(12413);
+    const obj = application(12443);
     showsPromoted = obj.isPromotedApplication(application);
   }
-  const obj2 = application(12413);
+  const obj2 = application(12443);
   const shelfBadgeTypeIfActive = obj2.getShelfBadgeTypeIfActive(application);
   let bot = application.bot;
   let id;
@@ -94,13 +94,13 @@ export default function RecommendationsBannerCard(application) {
   const applicationIconSource = obj3.getApplicationIconSource(obj4);
   if (isLandscape) {
     const obj5 = { application, iconSource: applicationIconSource, onPress, isFirstRow: isFirst, isLastRow: isLast };
-    tmp12Result2 = closure_6(tmp4(13279).BaseAppRow, obj5);
+    tmp12Result2 = closure_6(tmp4(13302).BaseAppRow, obj5);
   } else {
     let tmp12Result;
     const items1 = [tmp.container, , ];
     let num = 8;
     let num2 = 8;
-    const PressableOpacity = tmp4(6951).PressableOpacity;
+    const PressableOpacity = tmp4(6961).PressableOpacity;
     if (isFirst) {
       num2 = 0;
     }
@@ -115,7 +115,7 @@ export default function RecommendationsBannerCard(application) {
     const obj10 = { applicationBot: application.bot, isActivity: tmp4Result.isActivityApp(application), applicationId: null, applicationIcon: icon, overrideImageUrl };
     const tmp10Result = RecommendationsBannerDefault;
     ({ id: obj8.applicationId, icon } = application);
-    tmp4Result = application(12413);
+    tmp4Result = application(12443);
     items2 = [closure_6(tmp10Result, obj10), ];
     if (showsPromoted) {
       const obj11 = { style: tmp.notifsContainer, children: items3 };
@@ -124,7 +124,7 @@ export default function RecommendationsBannerCard(application) {
       if (showsPromoted) {
         const obj13 = { style: tmp.promotedLabelWrapper, children: closure_6(Text, obj14) };
         obj14 = { variant: "footnote/medium", color: "mobile-text-heading-primary", children: intl.string(application(1114).t["/eVltv"]) };
-        Text = tmp4(5846).Text;
+        Text = tmp4(5855).Text;
         intl = tmp4(1114).intl;
         showsPromoted = tmp14(tmp13, obj13);
       }
@@ -139,16 +139,16 @@ export default function RecommendationsBannerCard(application) {
     const obj15 = { style: tmp.appDetailsContainer, children: items5 };
     if (tmp14Result) {
       const obj16 = { iconSource: applicationIconSource, iconSize: 36, wrapperStyle: tmp.appIconContainer };
-      tmp14Result = tmp14(tmp10(13243), obj16);
+      tmp14Result = tmp14(tmp10(13273), obj16);
     }
     items5 = [tmp14Result, , ];
     const obj17 = { style: tmp.appDetails, children: items6 };
     const obj18 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", lineClamp: 1, children: application.name };
-    items6 = [closure_6(application(5846).Text, obj18), ];
+    items6 = [closure_6(application(5855).Text, obj18), ];
     const obj19 = { variant: "body-sm/normal", color: "text-subtle", lineClamp: 1, children: application.description };
-    items6[1] = closure_6(application(5846).Text, obj19);
+    items6[1] = closure_6(application(5855).Text, obj19);
     items5[1] = closure_7(View, obj17);
-    items5[2] = closure_6(application(6955).TableRowArrow, {});
+    items5[2] = closure_6(application(6965).TableRowArrow, {});
     items4[1] = closure_7(View, obj15);
     tmp12Result2 = tmp12(PressableOpacity, obj7);
   }

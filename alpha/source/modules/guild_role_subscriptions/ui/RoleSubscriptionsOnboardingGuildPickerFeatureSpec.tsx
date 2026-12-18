@@ -1,13 +1,13 @@
-// Module ID: 15493
-// Function ID: 15494
+// Module ID: 15610
+// Function ID: 15611
 // Name: RoleSubscriptionsOnboardingGuildPickerFeatureSpec
-// Dependencies: [5744, 5185, 1114, 504, 7834, 7835, 5240, 2]
+// Dependencies: [5753, 5197, 1114, 504, 7844, 7845, 5252, 2]
 
-// Module 15493 (RoleSubscriptionsOnboardingGuildPickerFeatureSpec)
+// Module 15610 (RoleSubscriptionsOnboardingGuildPickerFeatureSpec)
 import get_initialized from "get initialized" /* 504 */;
 import intl2 from "intl" /* 1114 */;
-import GuildRecord from "GuildRecord" /* 5185 */;
-import ExperimentStore from "ExperimentStore" /* 5744 */;
+import GuildRecord from "GuildRecord" /* 5197 */;
+import ExperimentStore from "ExperimentStore" /* 5753 */;
 import size from "module_2" /* 2 */;
 
 const isGuildOwner = GuildRecord.isGuildOwner;

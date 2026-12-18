@@ -1,11 +1,11 @@
-// Module ID: 9762
-// Function ID: 9763
+// Module ID: 9778
+// Function ID: 9779
 // Name: outbound_promotion_claim_modal_card
-// Dependencies: [32, 1199, 9734, 2]
+// Dependencies: [32, 1199, 9750, 2]
 
-// Module 9762 (outbound_promotion_claim_modal_card)
+// Module 9778 (outbound_promotion_claim_modal_card)
 import _mod1199 from "module_1199" /* 1199 */;
-import theme_aware_asset from "theme_aware_asset" /* 9734 */;
+import theme_aware_asset from "theme_aware_asset" /* 9750 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

@@ -1,13 +1,13 @@
-// Module ID: 15828
-// Function ID: 15829
+// Module ID: 15952
+// Function ID: 15953
 // Name: LocalAppDetectionUtils
-// Dependencies: [5, 5997, 1071, 15827, 1362, 6028, 1259, 572, 2]
+// Dependencies: [5, 6006, 1071, 15951, 1362, 6037, 1259, 572, 2]
 // Exports: detectLocalApps
 
-// Module 15828 (LocalAppDetectionUtils)
-import LocalAppDetectionTypes from "LocalAppDetectionTypes" /* 15827 */;
+// Module 15952 (LocalAppDetectionUtils)
+import LocalAppDetectionTypes from "LocalAppDetectionTypes" /* 15951 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConsentStore from "ConsentStore" /* 5997 */;
+import ConsentStore from "ConsentStore" /* 6006 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

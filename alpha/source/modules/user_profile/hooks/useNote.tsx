@@ -1,15 +1,15 @@
-// Module ID: 15997
-// Function ID: 15998
+// Module ID: 16121
+// Function ID: 16122
 // Name: useNote
-// Dependencies: [5, 19, 15856, 1071, 504, 572, 1288, 2]
+// Dependencies: [5, 19, 15980, 1071, 504, 572, 1288, 2]
 // Exports: default
 
-// Module 15997 (useNote)
+// Module 16121 (useNote)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import NoteStore from "NoteStore" /* 15856 */;
+import NoteStore from "NoteStore" /* 15980 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

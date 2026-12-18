@@ -1,15 +1,15 @@
-// Module ID: 9177
-// Function ID: 9178
+// Module ID: 9193
+// Function ID: 9194
 // Name: SearchableDestinationListHeader
-// Dependencies: [19, 21, 5315, 575, 1509, 5829, 5839, 1636, 1382, 6977, 9178, 6970, 2]
+// Dependencies: [19, 21, 575, 5893, 5855, 9194, 5327, 1509, 5838, 5848, 1636, 1382, 5876, 6987, 6980, 2]
 // Exports: default
 
-// Module 9177 (SearchableDestinationListHeader)
+// Module 9193 (SearchableDestinationListHeader)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import HeaderShared from "HeaderShared" /* 9178 */;
+import HeaderShared from "HeaderShared" /* 9194 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -18,38 +18,43 @@ let obj2;
 let obj3;
 let obj4;
 const jsx = Fragment.jsx;
+let c5 = "heading-md/semibold";
+const PX_4 = nativeDefault.space.PX_4;
 let createStyles = createStyles_mod;
 let obj = { headerLeftContainer: obj2, headerRightContainer: obj3, header: obj4 };
 obj2 = { paddingLeft: nativeDefault.space.PX_16 };
 createStyles = createStyles.createStyles;
 obj3 = { paddingRight: nativeDefault.space.PX_16 };
 obj4 = { borderBottomWidth: 0, shadowColor: "transparent", backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND };
-let closure_5 = createStyles(obj);
+let closure_7 = createStyles(obj);
 let result = size.fileFinishedImporting("modules/share/native/SearchableDestinationListHeader.tsx");
 
-export default function SearchableDestinationListHeader(arg0) {
+export default function SearchableDestinationListHeader(subtitle) {
   let focusTitleOnMount;
   let headerCloseButton;
   let headerRight;
   let headerStatusBarHeight;
   let onClose;
-  let subtitle;
   let subtitleColor;
   let title;
-  ({ subtitle: require, subtitleColor: importDefault, headerStatusBarHeight, onClose, focusTitleOnMount } = arg0);
-  ({ title, headerRight } = arg0);
+  let variant;
+  subtitle = subtitle.subtitle;
+  ({ subtitleColor: importDefault, headerStatusBarHeight, onClose, focusTitleOnMount } = subtitle);
+  ({ title, headerRight } = subtitle);
   if (focusTitleOnMount === undefined) {
     focusTitleOnMount = false;
   }
   let ref;
+  let rounded;
+  let obj = ref;
   ref = ref.useRef(null);
-  let tmp2 = require;
+  let tmp2 = subtitle;
   const tmp3 = focusTitleOnMount;
-  const context = ref.useContext(require("Link").NavigationContext);
-  let obj = require("useIsScreenReaderEnabled");
-  const isScreenReaderEnabled = obj.useIsScreenReaderEnabled();
-  let closure_4 = ref.useRef(false);
-  const items = [focusTitleOnMount, context, isScreenReaderEnabled, ref];
+  const context = ref.useContext(subtitle(focusTitleOnMount[7]).NavigationContext);
+  let obj2 = subtitle(focusTitleOnMount[8]);
+  const isScreenReaderEnabled = obj2.useIsScreenReaderEnabled();
+  ref.useRef(false);
+  let items = [focusTitleOnMount, context, isScreenReaderEnabled, ref];
   const effect = ref.useEffect(() => {
     let ref2;
     const tmp = focusTitleOnMount;
@@ -63,7 +68,7 @@ export default function SearchableDestinationListHeader(arg0) {
             if (!current) {
               ref2.current = true;
               const obj2 = { ref, delay: 300 };
-              const obj = ref(context[6]);
+              const obj = ref(context[9]);
               const result = obj.setAccessibilityFocus(obj2);
             }
           });
@@ -71,11 +76,12 @@ export default function SearchableDestinationListHeader(arg0) {
       }
     }
   }, items);
-  const tmp7 = closure_5();
+  const tmp7 = closure_7();
+  const header = tmp7;
   const top = require("useSafeAreaInsets")().top;
-  const context1 = ref.useContext(require("Link").NavigationRouteContext);
-  let obj2 = require("PlatformUtils");
-  let isIOSResult = obj2.isIOS();
+  const context1 = ref.useContext(subtitle(focusTitleOnMount[7]).NavigationRouteContext);
+  const obj3 = subtitle(focusTitleOnMount[11]);
+  let isIOSResult = obj3.isIOS();
   const tmp8 = importDefault;
   if (isIOSResult) {
     let presentation;
@@ -87,12 +93,41 @@ export default function SearchableDestinationListHeader(arg0) {
     }
     isIOSResult = "modal" === presentation;
   }
+  if (headerStatusBarHeight == null) {
+    let num = 0;
+    if (!isIOSResult) {
+      num = top;
+    }
+    headerStatusBarHeight = num + tmp8(tmp3[2]).space.PX_8;
+  }
+  const tmp2Result = tmp2(tmp3[12]);
+  const fontScale = tmp2Result.useFontScale();
+  let num2 = 0;
+  const tmp2Result4 = tmp2(tmp3[3]);
+  const scaleTextLineHeightResult = tmp2Result4.scaleTextLineHeight(rounded, fontScale);
+  const minResult = min(scaleTextLineHeightResult, tmp2(tmp3[4]).TextStyleSheet[rounded].lineHeight * tmp2(tmp3[5]).GENERIC_HEADER_TITLE_MAX_FONT_SIZE_MULTIPLIER);
+  if (null != subtitle) {
+    const GENERIC_HEADER_SUBTITLE_VARIANT = tmp2(tmp3[5]).GENERIC_HEADER_SUBTITLE_VARIANT;
+    const _Math = Math;
+    const min2 = Math.min;
+    const tmp2Result5 = tmp2(tmp3[3]);
+    const scaleTextLineHeightResult1 = tmp2Result5.scaleTextLineHeight(GENERIC_HEADER_SUBTITLE_VARIANT, fontScale);
+    num2 = min2(scaleTextLineHeightResult1, tmp2(tmp3[4]).TextStyleSheet[GENERIC_HEADER_SUBTITLE_VARIANT].lineHeight * tmp2(tmp3[5]).GENERIC_HEADER_TITLE_MAX_FONT_SIZE_MULTIPLIER);
+  }
+  rounded = Math.ceil(headerStatusBarHeight + (minResult + num2) + PX_4);
+  const items1 = [tmp7.header, rounded];
+  const memo = obj.useMemo(() => {
+    const items = [header.header, ];
+    const obj = { minHeight: rounded };
+    items[1] = obj;
+    return items;
+  }, items1);
   const obj4 = {
-    headerStyle: tmp7.header,
+    headerStyle: memo,
     title,
     headerTitle(children) {
       let tmp2;
-      const obj = { title: children.children, titleRef: tmp2, subtitle: require, subtitleColor: importDefault, variant: "heading-md/semibold" };
+      const obj = { title: children.children, titleRef: tmp2, subtitle, subtitleColor: importDefault, variant };
       tmp2 = undefined;
       const GenericHeaderTitle = HeaderShared.GenericHeaderTitle;
       const tmp = jsx;
@@ -109,19 +144,12 @@ export default function SearchableDestinationListHeader(arg0) {
     headerStatusBarHeight
   };
   headerCloseButton = undefined;
-  const Header = tmp2(tmp3[9]).Header;
-  const tmp12 = jsx;
+  const Header = tmp2(tmp3[13]).Header;
+  const tmp18 = header;
   if (null != onClose) {
-    const tmp2Result = tmp2(tmp3[11]);
-    headerCloseButton = tmp2Result.getHeaderCloseButton(onClose);
+    const tmp2Result6 = tmp2(tmp3[14]);
+    headerCloseButton = tmp2Result6.getHeaderCloseButton(onClose);
   }
-  ({ headerLeftContainer: obj3.headerLeftContainerStyle, headerRightContainer: obj3.headerRightContainerStyle } = tmp7);
-  if (headerStatusBarHeight == null) {
-    let num = 0;
-    if (!isIOSResult) {
-      num = top;
-    }
-    headerStatusBarHeight = num + tmp8(tmp3[3]).space.PX_8;
-  }
-  return tmp12(Header, obj4);
+  ({ headerLeftContainer: obj7.headerLeftContainerStyle, headerRightContainer: obj7.headerRightContainerStyle } = tmp7);
+  return tmp18(Header, obj4);
 };

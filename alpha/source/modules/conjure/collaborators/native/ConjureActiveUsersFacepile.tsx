@@ -1,13 +1,13 @@
-// Module ID: 19419
-// Function ID: 19420
+// Module ID: 19504
+// Function ID: 19505
 // Name: ConjureActiveUsersFacepile
-// Dependencies: [19, 21, 19420, 15682, 1189, 5370, 2]
+// Dependencies: [19, 21, 19505, 15803, 1189, 5527, 2]
 // Exports: default
 
-// Module 19419 (ConjureActiveUsersFacepile)
+// Module 19504 (ConjureActiveUsersFacepile)
 import Fragment from "Fragment" /* 21 */;
 import native from "native" /* 1189 */;
-import useConjureOtherActiveUsersDefault from "useConjureOtherActiveUsers" /* 19420 */;
+import useConjureOtherActiveUsersDefault from "useConjureOtherActiveUsers" /* 19505 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -24,7 +24,7 @@ export default function ConjureActiveUsersFacepile(guildId) {
     if (arr.length > 3) {
       substr = arr.slice(0, 2);
     }
-    const AvatarPile = guildId(15682).AvatarPile;
+    const AvatarPile = guildId(15803).AvatarPile;
     return <AvatarPile size={guildId(1189).AvatarSizes.XSMALL} names={arr.map((item) => {
       const obj = guildId(dependencyMap[5]);
       return obj.getName(item);

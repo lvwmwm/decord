@@ -1,16 +1,16 @@
-// Module ID: 16724
-// Function ID: 16725
+// Module ID: 16846
+// Function ID: 16847
 // Name: HexagonActionCreators
-// Dependencies: [5, 1391, 5340, 3, 1088, 1288, 5343, 572, 2]
+// Dependencies: [5, 1391, 5352, 3, 1088, 1288, 5355, 572, 2]
 // Exports: clearHexagonCampaignAppliedPerks, ensureHexagonCampaignEnrollment, getPendingHexagonCampaignEnrollment, markHexagonCampaignDisplayNameStylesVisited, markHexagonCampaignExpiredClientThemeRestored, markHexagonCampaignPerkApplied, saveHexagonCampaignPreviousAppIcon, saveHexagonCampaignPreviousDisplayNameStyles, saveHexagonCampaignPreviousPerkValues
 
-// Module 16724 (HexagonActionCreators)
+// Module 16846 (HexagonActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5340 */;
-import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5343 */;
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5352 */;
+import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5355 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;

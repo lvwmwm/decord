@@ -1,14 +1,14 @@
-// Module ID: 11707
-// Function ID: 11708
+// Module ID: 11728
+// Function ID: 11729
 // Name: SavedMessageHelpers
-// Dependencies: [5, 11701, 1071, 11708, 11704, 5753, 1114, 11696, 11697, 6037, 6064, 11709, 5324, 1382, 2]
+// Dependencies: [5, 11722, 1071, 11729, 11725, 5762, 1114, 11717, 11718, 6046, 6073, 11730, 5336, 1382, 2]
 // Exports: addOrUpdateSavedMessage, removeSavedMessage
 
-// Module 11707 (SavedMessageHelpers)
+// Module 11728 (SavedMessageHelpers)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 11701 */;
-import SavedMessagesConstants from "SavedMessagesConstants" /* 11708 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 11722 */;
+import SavedMessagesConstants from "SavedMessagesConstants" /* 11729 */;
 import size from "module_2" /* 2 */;
 
 let text;

@@ -1,9 +1,9 @@
-// Module ID: 5543
-// Function ID: 5544
+// Module ID: 5548
+// Function ID: 5549
 // Name: VoiceCallTypes
 // Dependencies: [2]
 
-// Module 5543 (VoiceCallTypes)
+// Module 5548 (VoiceCallTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/voice_calls/VoiceCallTypes.tsx");

@@ -1,16 +1,16 @@
-// Module ID: 9305
-// Function ID: 9306
+// Module ID: 9321
+// Function ID: 9322
 // Name: TableRowApplicationIcon
-// Dependencies: [19, 21, 5315, 575, 6042, 1418, 2]
+// Dependencies: [19, 21, 5327, 575, 6051, 1418, 2]
 // Exports: default
 
-// Module 9305 (TableRowApplicationIcon)
+// Module 9321 (TableRowApplicationIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
-import FastImageDefault from "FastImage" /* 6042 */;
+import FastImageDefault from "FastImage" /* 6051 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5315 */;
+import createStyles from "createStyles" /* 5327 */;
 import size_mod from "module_2" /* 2 */;
 
 let size;

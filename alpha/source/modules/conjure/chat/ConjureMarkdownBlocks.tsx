@@ -1,13 +1,14 @@
-// Module ID: 19264
-// Function ID: 19265
+// Module ID: 19342
+// Function ID: 19343
 // Name: ConjureMarkdownBlocks
-// Dependencies: [2]
+// Dependencies: [19343, 2]
 // Exports: splitMarkdownBlocks
 
-// Module 19264 (ConjureMarkdownBlocks)
+// Module 19342 (ConjureMarkdownBlocks)
+import conjureMarkdownTables from "conjureMarkdownTables" /* 19343 */;
 import size from "module_2" /* 2 */;
 
-const re0 = /^( *)([-*]|\d+\.) +(.*)$/;
+const re2 = /^( *)([-*]|\d+\.) +(.*)$/;
 const length = ["\u2022", "\u25E6", "\u25AA"];
 const result = size.fileFinishedImporting("modules/conjure/chat/ConjureMarkdownBlocks.tsx");
 
@@ -19,136 +20,203 @@ export function splitMarkdownBlocks(source) {
   let items2 = [];
   let tmp = null;
   let num = 0;
-  let obj = items1;
   let tmp2 = null;
+  let obj = items1;
+  let tmp3 = null;
   if (0 < parts.length) {
     do {
-      let items6;
       let items3;
-      let items5;
+      let tmp12;
+      let items7;
       let diff;
+      let tmp14;
       let str = parts[num];
-      let match = re0.exec(str);
-      if (null == match) {
-        let tmp17 = tmp;
-        let items4 = items2;
-        if (null == tmp) {
-          let arr = items1.push(str);
-          items6 = tmp17;
-          items3 = items4;
-          items5 = items1;
-          diff = num;
-        } else if ("" === str.trim()) {
-          let sum = num + 1;
-          let tmp23 = sum;
-          if (sum < parts.length) {
-            let str3 = parts[sum];
-            let tmp24 = sum;
-            tmp23 = sum;
-            if ("" === str3.trim()) {
-              let sum1 = tmp24 + 1;
-              tmp23 = sum1;
-              while (sum1 < parts.length) {
-                let str4 = parts[sum1];
-                tmp24 = sum1;
-                tmp23 = sum1;
-                if ("" !== str4.trim()) {
-                  break;
+      if (null == tmp2) {
+        let tmp15 = require;
+        let obj3 = conjureMarkdownTables;
+        let openingCodeFenceResult = obj3.openingCodeFence(str);
+        if (null == openingCodeFenceResult) {
+          let tmp15Result = tmp15(19343);
+          let parseMarkdownTableAtResult = tmp15Result.parseMarkdownTableAt(parts, num);
+          if (null == parseMarkdownTableAtResult) {
+            let match = re2.exec(str);
+            if (null == match) {
+              let items4 = items2;
+              let tmp36 = tmp;
+              if (null == tmp) {
+                let arr = items1.push(str);
+                items3 = items4;
+                tmp12 = tmp36;
+                items7 = items1;
+                diff = num;
+                tmp14 = tmp2;
+              } else if ("" === str.trim()) {
+                let sum = num + 1;
+                let tmp42 = sum;
+                if (sum < parts.length) {
+                  let str4 = parts[sum];
+                  let tmp43 = sum;
+                  tmp42 = sum;
+                  if ("" === str4.trim()) {
+                    let sum1 = tmp43 + 1;
+                    tmp42 = sum1;
+                    while (sum1 < parts.length) {
+                      let str5 = parts[sum1];
+                      tmp43 = sum1;
+                      tmp42 = sum1;
+                      if ("" !== str5.trim()) {
+                        break;
+                      }
+                    }
+                  }
+                }
+                if (tmp42 < parts.length) {
+                  if (re2.test(parts[tmp42])) {
+                    diff = tmp42 - 1;
+                    items7 = items1;
+                    items3 = items2;
+                    tmp12 = tmp;
+                    tmp14 = tmp2;
+                  }
+                }
+                let tmp46 = null != tmp && tmp.length > 0;
+                if (tmp46) {
+                  let obj4 = { kind: "list", items: tmp };
+                  let arr2 = items.push(obj4);
+                }
+                items3 = [];
+                items7 = items1;
+                tmp12 = null;
+                diff = num;
+                tmp14 = tmp2;
+              } else {
+                let obj16 = /^\s/;
+                if (obj16.test(str)) {
+                  let tmp40 = tmp[tmp.length - 1];
+                  let _HermesInternal2 = HermesInternal;
+                  tmp40.text = "" + tmp40.text + " " + str.trim();
+                  items7 = items1;
+                  items3 = items2;
+                  tmp12 = tmp;
+                  diff = num;
+                  tmp14 = tmp2;
+                } else {
+                  let tmp37 = null != tmp && tmp.length > 0;
+                  if (tmp37) {
+                    let obj5 = { kind: "list", items: tmp };
+                    let arr3 = items.push(obj5);
+                  }
+                  items4 = [];
+                  tmp36 = null;
                 }
               }
-            }
-          }
-          if (tmp23 < parts.length) {
-            if (re0.test(parts[tmp23])) {
-              diff = tmp23 - 1;
-              items5 = items1;
-              items6 = tmp;
+            } else {
+              let items5 = items1;
+              let items6 = tmp;
+              if (null == tmp) {
+                let str3 = items1.join("\n");
+                let trimmed = str3.trim();
+                if ("" !== trimmed) {
+                  let obj6 = { kind: "text", text: trimmed };
+                  let arr4 = items.push(obj6);
+                }
+                items5 = [];
+                items6 = [];
+              }
+              let _Math = Math;
+              let rounded = Math.floor(match[1].length / 2);
+              items2.length = rounded + 1;
+              let num2 = items2[rounded];
+              if (num2 == null) {
+                num2 = 0;
+              }
+              items2[rounded] = num2 + 1;
+              let obj7 = { text: match[3], depth: rounded, marker: combined };
+              let obj11 = /\d/;
+              let push = items6.push;
+              let tmp32 = items2[rounded];
+              if (obj11.test(match[2])) {
+                let _HermesInternal = HermesInternal;
+                combined = "" + tmp32 + ".";
+              } else {
+                let _Math2 = Math;
+                combined = length[Math.min(Math, rounded, length.length - 1)];
+              }
+              let arr5 = push(obj7);
+              items7 = items5;
               items3 = items2;
+              tmp12 = items6;
+              diff = num;
+              tmp14 = tmp2;
             }
+          } else {
+            let tmp22 = null != tmp && tmp.length > 0;
+            if (tmp22) {
+              let obj8 = { kind: "list", items: tmp };
+              let arr6 = items.push(obj8);
+            }
+            let str2 = items1.join("\n");
+            let trimmed1 = str2.trim();
+            if ("" !== trimmed1) {
+              let obj9 = { kind: "text", text: trimmed1 };
+              let arr7 = items.push(obj9);
+            }
+            items3 = [];
+            items7 = [];
+            let obj10 = { kind: "table", table: parseMarkdownTableAtResult.table };
+            let arr8 = items.push(obj10);
+            diff = parseMarkdownTableAtResult.endIndex - 1;
+            tmp12 = null;
+            tmp14 = tmp2;
           }
-          let tmp27 = null != tmp && tmp.length > 0;
-          if (tmp27) {
-            let obj2 = { kind: "list", items: tmp };
-            let arr2 = items.push(obj2);
+        } else {
+          let tmp18 = null != tmp && tmp.length > 0;
+          if (tmp18) {
+            let obj12 = { kind: "list", items: tmp };
+            let arr9 = items.push(obj12);
           }
           items3 = [];
-          items5 = items1;
-          items6 = null;
+          let arr22 = items1.push(str);
+          items7 = items1;
+          tmp12 = null;
           diff = num;
-        } else {
-          let obj9 = /^\s/;
-          if (obj9.test(str)) {
-            let tmp21 = tmp[tmp.length - 1];
-            let _HermesInternal2 = HermesInternal;
-            tmp21.text = "" + tmp21.text + " " + str.trim();
-            items5 = items1;
-            items6 = tmp;
-            items3 = items2;
-            diff = num;
-          } else {
-            let tmp18 = null != tmp && tmp.length > 0;
-            if (tmp18) {
-              let obj3 = { kind: "list", items: tmp };
-              let arr3 = items.push(obj3);
-            }
-            items4 = [];
-            tmp17 = null;
-          }
+          tmp14 = openingCodeFenceResult;
         }
       } else {
-        items5 = items1;
-        items6 = tmp;
-        if (null == tmp) {
-          let str2 = items1.join("\n");
-          let trimmed = str2.trim();
-          if ("" !== trimmed) {
-            let obj5 = { kind: "text", text: trimmed };
-            let arr4 = items.push(obj5);
-          }
-          items5 = [];
-          items6 = [];
-        }
-        let _Math = Math;
-        let rounded = Math.floor(match[1].length / 2);
-        items2.length = rounded + 1;
-        let num2 = items2[rounded];
-        if (num2 == null) {
-          num2 = 0;
-        }
-        items2[rounded] = num2 + 1;
-        let obj6 = { text: match[3], depth: rounded, marker: combined };
-        let obj4 = /\d/;
-        let push = items6.push;
-        let tmp12 = items2[rounded];
-        if (obj4.test(match[2])) {
-          let _HermesInternal = HermesInternal;
-          combined = "" + tmp12 + ".";
-        } else {
-          let _Math2 = Math;
-          combined = length[Math.min(Math, rounded, length.length - 1)];
-        }
-        let arr5 = push(obj6);
+        let arr23 = items1.push(str);
+        let obj2 = conjureMarkdownTables;
+        items7 = items1;
         items3 = items2;
+        tmp12 = tmp;
         diff = num;
+        tmp14 = tmp2;
+        if (obj2.closesCodeFence(str, tmp2)) {
+          items7 = items1;
+          items3 = items2;
+          tmp12 = tmp;
+          diff = num;
+          tmp14 = null;
+        }
       }
       num = diff + 1;
-      items1 = items5;
-      tmp = items6;
+      items1 = items7;
       items2 = items3;
-      obj = items5;
-      tmp2 = items6;
+      tmp = tmp12;
+      tmp2 = tmp14;
+      obj = items7;
+      tmp3 = tmp12;
     } while (num < parts.length);
   }
-  const tmp29 = null != tmp2 && tmp2.length > 0;
-  if (tmp29) {
-    const obj7 = { kind: "list", items: tmp2 };
-    items.push(obj7);
+  const tmp48 = null != tmp3 && tmp3.length > 0;
+  if (tmp48) {
+    const obj13 = { kind: "list", items: tmp3 };
+    items.push(obj13);
   }
-  const str5 = obj.join("\n");
-  const trimmed1 = str5.trim();
-  if ("" !== trimmed1) {
-    const obj8 = { kind: "text", text: trimmed1 };
-    items.push(obj8);
+  const str6 = obj.join("\n");
+  const trimmed2 = str6.trim();
+  if ("" !== trimmed2) {
+    const obj14 = { kind: "text", text: trimmed2 };
+    items.push(obj14);
   }
   return items;
 }

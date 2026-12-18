@@ -1,15 +1,15 @@
-// Module ID: 11689
-// Function ID: 11690
+// Module ID: 11710
+// Function ID: 11711
 // Name: useFavoritesGuildChannelActions
-// Dependencies: [5, 19, 502, 5228, 5523, 7741, 5525, 504, 10893, 10892, 2127, 2]
+// Dependencies: [5, 19, 502, 5240, 5525, 7751, 5530, 504, 10911, 10910, 2127, 2]
 // Exports: default
 
-// Module 11689 (useFavoritesGuildChannelActions)
+// Module 11710 (useFavoritesGuildChannelActions)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 5228 */;
-import FavoriteStore from "FavoriteStore" /* 5523 */;
+import GuildMemberStore from "GuildMemberStore" /* 5240 */;
+import FavoriteStore from "FavoriteStore" /* 5525 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -23,7 +23,7 @@ export default function useFavoritesGuildChannelActions(channelId) {
   _require = channelId;
   let obj = react;
   const tmp = dependencyMap;
-  const context = react.useContext(waitForClose(7741));
+  const context = react.useContext(waitForClose(7751));
   waitForClose = undefined;
   if (context != null) {
     waitForClose = context.waitForClose;

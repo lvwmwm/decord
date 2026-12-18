@@ -1,22 +1,22 @@
-// Module ID: 9836
-// Function ID: 9837
+// Module ID: 9852
+// Function ID: 9853
 // Name: utils/QuestUtils
-// Dependencies: [32, 5515, 5179, 5247, 5517, 9837, 6191, 9838, 9839, 5932, 9840, 9841, 2]
+// Dependencies: [32, 5517, 5191, 5259, 5519, 9853, 6201, 9854, 9855, 5941, 9856, 9857, 2]
 // Exports: canLaunchActivity, filterQuestsForSocialEntrypoints, getQuestType, isPlayAnyActivityQuest, isQuestFeaturedByHero, isShareableQuest, isStreamingAndCanWatch, setQuestHomeUtmContext, shouldShowBountiesGivenFilters
 
-// Module 9836 (utils/QuestUtils)
-import StreamPermissionUtils from "StreamPermissionUtils" /* 5932 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9838 */;
-import QuestSharePolicy from "QuestSharePolicy" /* 9839 */;
-import QuestType2 from "QuestType" /* 9840 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9841 */;
+// Module 9852 (utils/QuestUtils)
+import StreamPermissionUtils from "StreamPermissionUtils" /* 5941 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9854 */;
+import QuestSharePolicy from "QuestSharePolicy" /* 9855 */;
+import QuestType2 from "QuestType" /* 9856 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9857 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import GameConsoleStore from "GameConsoleStore" /* 5515 */;
-import GuildStore from "GuildStore" /* 5179 */;
-import PermissionStore from "PermissionStore" /* 5247 */;
-import VoiceStateStore from "VoiceStateStore" /* 5517 */;
-import QuestUtmStore from "QuestUtmStore" /* 9837 */;
-import QuestConstants from "QuestConstants" /* 6191 */;
+import GameConsoleStore from "GameConsoleStore" /* 5517 */;
+import GuildStore from "GuildStore" /* 5191 */;
+import PermissionStore from "PermissionStore" /* 5259 */;
+import VoiceStateStore from "VoiceStateStore" /* 5519 */;
+import QuestUtmStore from "QuestUtmStore" /* 9853 */;
+import QuestConstants from "QuestConstants" /* 6201 */;
 import size from "module_2" /* 2 */;
 
 let map, set;
@@ -114,13 +114,13 @@ export function isQuestFeaturedByHero(questHomeHero, id) {
 }
 export function shouldShowBountiesGivenFilters(filters) {
   let constants2;
-  const f99421 = (item) => item.filter === constants.VIRTUAL_CURRENCY;
+  const f99627 = (item) => item.filter === constants.VIRTUAL_CURRENCY;
   const found = filters.filter((group) => "task" === group.group);
   const found1 = filters.filter((group) => "reward" === group.group);
   let tmp = 0 === found.length || found.some((item) => item.filter === constants2.VIDEO);
   if (tmp) {
-    tmp = 0 === found1.length || found1.some(f99421);
-    0 === found1.length || found1.some(f99421);
+    tmp = 0 === found1.length || found1.some(f99627);
+    0 === found1.length || found1.some(f99627);
   }
   return tmp;
 }

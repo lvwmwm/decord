@@ -1,18 +1,18 @@
-// Module ID: 15786
-// Function ID: 15787
+// Module ID: 15907
+// Function ID: 15908
 // Name: ConnectivityIndicatorStateStore
-// Dependencies: [9849, 502, 6253, 5219, 2126, 1071, 3, 15787, 504, 1484, 572, 2]
+// Dependencies: [9865, 502, 6263, 5231, 2126, 1071, 3, 15908, 504, 1484, 572, 2]
 
-// Module 15786 (ConnectivityIndicatorStateStore)
+// Module 15907 (ConnectivityIndicatorStateStore)
 import LoggerDefault from "Logger" /* 3 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import NetworkUtilsDefault from "NetworkUtils" /* 1484 */;
-import CacheStore from "CacheStore" /* 9849 */;
+import CacheStore from "CacheStore" /* 9865 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import MessageStore from "MessageStore" /* 6253 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
+import MessageStore from "MessageStore" /* 6263 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5231 */;
 import AppStateStore from "AppStateStore" /* 2126 */;
 import size from "module_2" /* 2 */;
 
@@ -60,7 +60,7 @@ function updateState() {
           } else if (tmp10.CONNECTING === UNKNOWN) {
             const obj4 = { state: obj.WAITING_FOR_NETWORK, delayMs: tmp26 };
             if (CacheStore.hasCache()) {
-              const obj17 = state(15787);
+              const obj17 = state(15908);
               let num2 = obj17.getConfig({ location: "ConnectivityIndicatorStateStore" }).timeoutMs;
               if (num2 == null) {
                 num2 = 10000;
@@ -85,7 +85,7 @@ function updateState() {
           } else if (tmp10.CONNECTING === UNKNOWN) {
             const obj8 = { state: obj.WAITING_FOR_NETWORK, delayMs: tmp21 };
             if (CacheStore.hasCache()) {
-              const obj12 = state(15787);
+              const obj12 = state(15908);
               let num = obj12.getConfig({ location: "ConnectivityIndicatorStateStore" }).timeoutMs;
               if (num == null) {
                 num = 10000;

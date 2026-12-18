@@ -1,14 +1,14 @@
-// Module ID: 20868
-// Function ID: 20869
+// Module ID: 20914
+// Function ID: 20915
 // Name: SoundboardCreationUtils
-// Dependencies: [32, 5, 1114, 5754, 11113, 1382, 11114, 20869, 1150, 8942, 11951, 7792, 5755, 20870, 2127, 20871, 2]
+// Dependencies: [32, 5, 1114, 5763, 11134, 1382, 11135, 20915, 1150, 8957, 11972, 7802, 5764, 20916, 2127, 20917, 2]
 // Exports: createSoundboardSound, showAddSoundboardSoundOptions
 
-// Module 20868 (SoundboardCreationUtils)
+// Module 20914 (SoundboardCreationUtils)
 import intl5 from "intl" /* 1114 */;
 import asyncRequire from "asyncRequire" /* 2127 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5754 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5763 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
@@ -456,7 +456,7 @@ export function showAddSoundboardSoundOptions(guildId) {
     onPress() {
       obj = ActionSheetActionCreatorsDefault;
       const obj2 = { guildId, analyticsSource: "guild_settings_record" };
-      return obj.openLazy(asyncRequire(20870, dependencyMap.paths), "SoundboardRecordSoundActionSheet", obj2);
+      return obj.openLazy(asyncRequire(20916, dependencyMap.paths), "SoundboardRecordSoundActionSheet", obj2);
     }
   };
   intl2 = require("intl").intl;

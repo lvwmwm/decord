@@ -1,17 +1,17 @@
-// Module ID: 6089
-// Function ID: 6090
+// Module ID: 6098
+// Function ID: 6099
 // Name: BillingPaymentGatewayActionCreators
-// Dependencies: [5, 1071, 1082, 3, 1114, 6078, 6090, 572, 38, 6091, 6092, 1288, 6001, 5999, 2]
+// Dependencies: [5, 1071, 1082, 3, 1114, 6087, 6099, 572, 38, 6100, 6101, 1288, 6010, 6008, 2]
 // Exports: confirmCardPaymentSource, confirmEPS, confirmPaymentElementSource, confirmPrzelewy24, createAdyenPaymentSourceToken, createAdyenPrepaidPaymentSource, createAdyenVaultablePaymentSource, createBraintreePaymentSource, createCardToken, createExpressCheckoutPaymentMethod, createPaymentSourceToken, createStripePaymentSource, paymentIntentSucceeded, submitElementsAndCreateStripePaymentMethod
 
-// Module 6089 (BillingPaymentGatewayActionCreators)
+// Module 6098 (BillingPaymentGatewayActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl2 from "intl" /* 1114 */;
-import BillingSharedActionCreators from "BillingSharedActionCreators" /* 6078 */;
-import react from "react" /* 6090 */;
-import StripeUtilsAll from "StripeUtils" /* 6092 */;
+import BillingSharedActionCreators from "BillingSharedActionCreators" /* 6087 */;
+import react from "react" /* 6099 */;
+import StripeUtilsAll from "StripeUtils" /* 6101 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants_mod from "Constants" /* 1071 */;
 import Constants_mod2 from "Constants" /* 1082 */;
@@ -892,9 +892,9 @@ obj = function _confirmPaymentElementSource() {
                   if (closure_135_25.has(paymentSourceType)) {
                     current = ref.current;
                     if (null != current) {
-                      closure_10 = { setupIntent: current, error: "isArray" };
+                      closure_10 = { setupIntent: current, error: "JSON" };
                       error = closure_10.error;
-                      const obj8 = { setupIntent: current, error: "isArray" };
+                      const obj8 = { setupIntent: current, error: "JSON" };
                       if (!shouldRecreateSetupIntentForPaymentElement(error)) {
                         setupIntent = closure_135_16(closure_10.setupIntent, closure_10.error, (error) => {
                           let selectedElementType = closure_1_3;

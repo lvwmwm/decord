@@ -1,16 +1,16 @@
-// Module ID: 5743
-// Function ID: 5744
+// Module ID: 5752
+// Function ID: 5753
 // Name: createExperiment
-// Dependencies: [32, 19, 502, 5744, 5745, 5748, 5749, 5750, 2]
+// Dependencies: [32, 19, 502, 5753, 5754, 5757, 5758, 5759, 2]
 // Exports: default
 
-// Module 5743 (createExperiment)
-import ExperimentManager from "ExperimentManager" /* 5748 */;
+// Module 5752 (createExperiment)
+import ExperimentManager from "ExperimentManager" /* 5757 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ExperimentStore from "ExperimentStore" /* 5744 */;
-import ExperimentConstants from "ExperimentConstants" /* 5745 */;
+import ExperimentStore from "ExperimentStore" /* 5753 */;
+import ExperimentConstants from "ExperimentConstants" /* 5754 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

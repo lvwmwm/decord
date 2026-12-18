@@ -1,21 +1,21 @@
-// Module ID: 7561
-// Function ID: 7562
+// Module ID: 7571
+// Function ID: 7572
 // Name: ConnectedAccountsStore
-// Dependencies: [7562, 1071, 7563, 5188, 7692, 7693, 504, 572, 2]
+// Dependencies: [7572, 1071, 7573, 5200, 7702, 7703, 504, 572, 2]
 
-// Module 7561 (ConnectedAccountsStore)
+// Module 7571 (ConnectedAccountsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import PlatformsDefault from "Platforms" /* 7563 */;
-import fetchConnectedAccounts from "fetchConnectedAccounts" /* 7692 */;
-import postConnectionCallback from "postConnectionCallback" /* 7693 */;
-import ConnectedAccountRecord from "ConnectedAccountRecord" /* 7562 */;
+import PlatformsDefault from "Platforms" /* 7573 */;
+import fetchConnectedAccounts from "fetchConnectedAccounts" /* 7702 */;
+import postConnectionCallback from "postConnectionCallback" /* 7703 */;
+import ConnectedAccountRecord from "ConnectedAccountRecord" /* 7572 */;
 import size from "module_2" /* 2 */;
 
 let closure_6, closure_7, integrations;
 
-const f94367 = (type) => {
+const f94558 = (type) => {
   const hasItem = set.has(type.type);
   let isSupportedResult = !hasItem;
   if (isSupportedResult) {
@@ -24,7 +24,7 @@ const f94367 = (type) => {
   }
   return isSupportedResult;
 };
-const f94368 = (type) => set.has(type.type);
+const f94559 = (type) => set.has(type.type);
 const items = [Constants.PlatformTypes.CONTACTS];
 const set = new Set(items);
 let c5 = true;
@@ -82,8 +82,8 @@ let obj = {
       const tmp = new ConnectedAccountRecord(item);
       return tmp;
     });
-    closure_6 = mapped.filter(f94367);
-    closure_7 = mapped.filter(f94368);
+    closure_6 = mapped.filter(f94558);
+    closure_7 = mapped.filter(f94559);
     c5 = false;
   },
   USER_CONNECTIONS_UPDATE: function handleConnectionsUpdate(local) {
@@ -109,8 +109,8 @@ let obj = {
           const tmp2 = new ConnectedAccountRecord(obj);
           return tmp2;
         });
-        closure_6 = mapped.filter(f94367);
-        closure_7 = mapped.filter(f94368);
+        closure_6 = mapped.filter(f94558);
+        closure_7 = mapped.filter(f94559);
         c5 = false;
       }
     }
@@ -124,9 +124,11 @@ let obj = {
     let accessToken;
     let closure_129_0;
     let closure_129_1;
+    let friendSync;
     let revoked;
     let showActivity;
-    ({ platformType: closure_129_0, id: closure_129_1, revoked, accessToken, showActivity } = arg0);
+    let visibility;
+    ({ platformType: closure_129_0, id: closure_129_1, revoked, accessToken, showActivity, visibility, friendSync } = arg0);
     const found = closure_6.find((id) => id.id === closure_1_1 && id.type === closure_1_0);
     if (null == found) {
       return false;
@@ -139,6 +141,12 @@ let obj = {
       }
       if (null != showActivity) {
         found.showActivity = showActivity;
+      }
+      if (null != visibility) {
+        found.visibility = visibility;
+      }
+      if (null != friendSync) {
+        found.friendSync = friendSync;
       }
     }
   },

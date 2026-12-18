@@ -1,14 +1,14 @@
-// Module ID: 10564
-// Function ID: 10565
+// Module ID: 10582
+// Function ID: 10583
 // Name: PerLetterEffect
-// Dependencies: [19, 17, 21, 5315, 10565, 10566, 5846, 2]
+// Dependencies: [19, 17, 21, 5327, 10583, 10584, 5855, 2]
 // Exports: default
 
-// Module 10564 (PerLetterEffect)
+// Module 10582 (PerLetterEffect)
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import createStyles from "createStyles" /* 5315 */;
+import createStyles from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -66,7 +66,7 @@ export default function PerLetterEffect(name) {
     });
   }, items);
   obj2 = { textBreakStrategy: "simple", accessibilityLabel, style: items2, children: memo };
-  Text = name(5846).Text;
+  Text = name(5855).Text;
   const merged = Object.assign(textProps);
   accessibilityLabel = textProps.accessibilityLabel;
   const tmp4 = closure_4;

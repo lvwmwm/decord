@@ -1,11 +1,11 @@
-// Module ID: 19788
-// Function ID: 19789
+// Module ID: 19873
+// Function ID: 19874
 // Name: getScaledChannelRowHeight
-// Dependencies: [19786, 2]
+// Dependencies: [19871, 2]
 // Exports: default
 
-// Module 19788 (getScaledChannelRowHeight)
-import getLayoutStylesDefault from "getLayoutStyles" /* 19786 */;
+// Module 19873 (getScaledChannelRowHeight)
+import getLayoutStylesDefault from "getLayoutStyles" /* 19871 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/launchpad/native/shared/getScaledChannelRowHeight.tsx");

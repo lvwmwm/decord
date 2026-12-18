@@ -1,10 +1,10 @@
-// Module ID: 5162
-// Function ID: 5163
+// Module ID: 5174
+// Function ID: 5175
 // Name: Timers
 // Dependencies: [5, 2]
 // Exports: timeoutPromise
 
-// Module 5162 (Timers)
+// Module 5174 (Timers)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -140,12 +140,12 @@ class BatchInvocationManager {
       throw new TypeError("Trying to call a non-function");
     }
   }
-  queue(items) {
+  queue(arg0) {
     let resolved;
     const self = this;
-    let tmp = items;
-    if (!Array.isArray(items)) {
-      items = [items];
+    let tmp = arg0;
+    if (!Array.isArray(arg0)) {
+      const items = [arg0];
       tmp = items;
     }
     const items1 = [];

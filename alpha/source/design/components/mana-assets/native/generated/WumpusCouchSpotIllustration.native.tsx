@@ -1,26 +1,26 @@
-// Module ID: 17390
-// Function ID: 17391
+// Module ID: 17508
+// Function ID: 17509
 // Name: WumpusCouchSpotIllustration
-// Dependencies: [19, 21, 17391, 17392, 17393, 7042, 6042, 2]
+// Dependencies: [19, 21, 17509, 17510, 17511, 7052, 6051, 2]
 // Exports: WumpusCouchSpotIllustration
 
-// Module 17390 (WumpusCouchSpotIllustration)
+// Module 17508 (WumpusCouchSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7042 */;
-import _modDef17391 from "module_17391" /* 17391 */;
-import _modDef17392 from "module_17392" /* 17392 */;
-import _modDef17393 from "module_17393" /* 17393 */;
+import react_native from "react-native" /* 7052 */;
+import _modDef17509 from "module_17509" /* 17509 */;
+import _modDef17510 from "module_17510" /* 17510 */;
+import _modDef17511 from "module_17511" /* 17511 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef17391 };
+let obj2 = { uri: _modDef17509 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef17392 };
+let obj3 = { uri: _modDef17510 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef17393 };
-({ uri: _modDef17393 });
+obj[3] = { uri: _modDef17511 };
+({ uri: _modDef17511 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/WumpusCouchSpotIllustration.native.tsx");
 

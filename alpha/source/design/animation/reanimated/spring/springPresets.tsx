@@ -1,11 +1,11 @@
-// Module ID: 5863
-// Function ID: 5864
+// Module ID: 5872
+// Function ID: 5873
 // Name: springPresets
-// Dependencies: [2, 5864, 1661]
+// Dependencies: [2, 5873, 1661]
 
-// Module 5863 (springPresets)
+// Module 5872 (springPresets)
 import _mod1661 from "module_1661" /* 1661 */;
-import SMOOTH_FAST_SPRING from "SMOOTH_FAST_SPRING" /* 5864 */;
+import SMOOTH_FAST_SPRING from "SMOOTH_FAST_SPRING" /* 5873 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("design/animation/reanimated/spring/springPresets.tsx");

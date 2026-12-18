@@ -1,9 +1,9 @@
-// Module ID: 21324
-// Function ID: 21325
+// Module ID: 21370
+// Function ID: 21371
 // Name: DeepLinkProcessor
 // Dependencies: [1382, 2]
 
-// Module 21324 (DeepLinkProcessor)
+// Module 21370 (DeepLinkProcessor)
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import size from "module_2" /* 2 */;
 

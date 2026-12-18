@@ -1,9 +1,9 @@
-// Module ID: 13263
-// Function ID: 13264
+// Module ID: 13293
+// Function ID: 13294
 // Name: ApplicationDirectorySimilarApplicationsStore
 // Dependencies: [1459, 504, 572, 2]
 
-// Module 13263 (ApplicationDirectorySimilarApplicationsStore)
+// Module 13293 (ApplicationDirectorySimilarApplicationsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import LRUCacheDefault from "LRUCache" /* 1459 */;

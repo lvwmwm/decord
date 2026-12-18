@@ -1,17 +1,17 @@
-// Module ID: 17188
-// Function ID: 17189
+// Module ID: 17307
+// Function ID: 17308
 // Name: ScanQrCodeSetting
-// Dependencies: [5, 6667, 12, 1633, 6674, 5894, 15470, 2127, 11972, 1114, 17093, 2]
+// Dependencies: [5, 6677, 12, 1633, 6684, 5903, 15499, 2127, 11993, 1114, 17212, 2]
 
-// Module 17188 (ScanQrCodeSetting)
+// Module 17307 (ScanQrCodeSetting)
 import intl2 from "intl" /* 1114 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1633 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 6667 */;
-import NativePermissionUtilsDefault from "NativePermissionUtils" /* 6674 */;
-import QrCodeIcon from "QrCodeIcon" /* 17093 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 6677 */;
+import NativePermissionUtilsDefault from "NativePermissionUtils" /* 6684 */;
+import QrCodeIcon from "QrCodeIcon" /* 17212 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import module_12 from "module_12" /* 12 */;
-import SettingBuilders from "SettingBuilders" /* 11972 */;
+import SettingBuilders from "SettingBuilders" /* 11993 */;
 import size from "module_2" /* 2 */;
 
 let c1, c3;

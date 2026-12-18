@@ -1,14 +1,14 @@
-// Module ID: 6901
-// Function ID: 6902
+// Module ID: 6911
+// Function ID: 6912
 // Name: AnnouncementsWarningIcon
-// Dependencies: [19, 21, 575, 6041, 6858, 2]
+// Dependencies: [19, 21, 575, 6050, 6868, 2]
 // Exports: AnnouncementsWarningIcon
 
-// Module 6901 (AnnouncementsWarningIcon)
+// Module 6911 (AnnouncementsWarningIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6041 */;
-import AssetRegistry from "AssetRegistry" /* 6858 */;
+import BaseIconImage2 from "BaseIconImage" /* 6050 */;
+import AssetRegistry from "AssetRegistry" /* 6868 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

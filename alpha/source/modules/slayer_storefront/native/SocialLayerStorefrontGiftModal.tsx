@@ -1,17 +1,17 @@
-// Module ID: 10664
-// Function ID: 10665
+// Module ID: 10682
+// Function ID: 10683
 // Name: SocialLayerStorefrontGiftModal
-// Dependencies: [19, 6714, 1071, 21, 504, 7752, 7779, 1382, 8821, 10650, 10651, 2195, 5855, 1259, 10644, 10665, 1114, 7494, 10662, 10652, 10666, 14066, 14067, 2]
+// Dependencies: [19, 6724, 1071, 21, 504, 7762, 7789, 1382, 8836, 10668, 10669, 2195, 5864, 1259, 10662, 10683, 1114, 7504, 10680, 10670, 10684, 14089, 14090, 2]
 // Exports: default
 
-// Module 10664 (SocialLayerStorefrontGiftModal)
+// Module 10682 (SocialLayerStorefrontGiftModal)
 import Fragment from "Fragment" /* 21 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import SocialLayerStorefrontNativeActionCreators from "SocialLayerStorefrontNativeActionCreators" /* 10644 */;
-import SocialLayerStorefrontGiftProductDetailsDefault from "SocialLayerStorefrontGiftProductDetails" /* 14066 */;
-import SocialLayerStorefrontGiftPurchaseSectionDefault from "SocialLayerStorefrontGiftPurchaseSection" /* 14067 */;
+import SocialLayerStorefrontNativeActionCreators from "SocialLayerStorefrontNativeActionCreators" /* 10662 */;
+import SocialLayerStorefrontGiftProductDetailsDefault from "SocialLayerStorefrontGiftProductDetails" /* 14089 */;
+import SocialLayerStorefrontGiftPurchaseSectionDefault from "SocialLayerStorefrontGiftPurchaseSection" /* 14090 */;
 import react from "react" /* 19 */;
-import SKUStore from "SKUStore" /* 6714 */;
+import SKUStore from "SKUStore" /* 6724 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

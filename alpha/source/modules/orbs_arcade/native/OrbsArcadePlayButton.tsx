@@ -1,21 +1,21 @@
-// Module ID: 17342
-// Function ID: 17343
+// Module ID: 17460
+// Function ID: 17461
 // Name: OrbsArcadePlayButton
-// Dependencies: [19, 17, 9822, 17319, 21, 5315, 1114, 8854, 575, 5846, 5865, 17343, 7752, 17344, 504, 17345, 17328, 5755, 17346, 17320, 17339, 5860, 5861, 2]
+// Dependencies: [19, 17, 9838, 17437, 21, 5327, 1114, 8869, 575, 5855, 5874, 17461, 7762, 17462, 504, 17463, 17446, 5764, 17464, 17438, 17457, 5869, 5870, 2]
 // Exports: default
 
-// Module 17342 (OrbsArcadePlayButton)
+// Module 17460 (OrbsArcadePlayButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import ButtonConstants from "ButtonConstants" /* 5865 */;
-import QuestHomeNavigationStore2 from "QuestHomeNavigationStore" /* 9822 */;
-import OrbsArcadeAnalytics from "OrbsArcadeAnalytics" /* 17328 */;
-import launchOrbsArcadeGameDefault from "launchOrbsArcadeGame" /* 17346 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import ButtonConstants from "ButtonConstants" /* 5874 */;
+import QuestHomeNavigationStore2 from "QuestHomeNavigationStore" /* 9838 */;
+import OrbsArcadeAnalytics from "OrbsArcadeAnalytics" /* 17446 */;
+import launchOrbsArcadeGameDefault from "launchOrbsArcadeGame" /* 17464 */;
 import react from "react" /* 19 */;
-import OrbsArcadeStore from "OrbsArcadeStore" /* 17319 */;
-import createStyles from "createStyles" /* 5315 */;
+import OrbsArcadeStore from "OrbsArcadeStore" /* 17437 */;
+import createStyles from "createStyles" /* 5327 */;
 import size_mod from "module_2" /* 2 */;
 
 const QuestHomeNavigationStore = QuestHomeNavigationStore2;
@@ -109,7 +109,7 @@ export default function OrbsArcadePlayButton(game) {
   }
   if (null != tmp8) {
     const kind = tmp8.kind;
-    const obj4 = { grow: true, size: DEFAULT_BUTTON_SIZE, variant: "primary", text, loading: "nextRoundStarting" === tmp8.kind, disabled: true, onPress: "t" };
+    const obj4 = { grow: true, size: DEFAULT_BUTTON_SIZE, variant: "primary", text, loading: "nextRoundStarting" === tmp8.kind, disabled: true, onPress: "Array" };
     const Button = tmp6(tmp4[21]).Button;
     const tmp15 = jsx;
     if ("enrollmentClosed" === kind) {

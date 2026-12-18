@@ -1,9 +1,9 @@
-// Module ID: 11289
-// Function ID: 11290
+// Module ID: 11310
+// Function ID: 11311
 // Name: GIFPickerViewStore
 // Dependencies: [1071, 1235, 1114, 504, 572, 2]
 
-// Module 11289 (GIFPickerViewStore)
+// Module 11310 (GIFPickerViewStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;

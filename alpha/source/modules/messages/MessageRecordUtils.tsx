@@ -1,24 +1,24 @@
-// Module ID: 6255
-// Function ID: 6256
+// Module ID: 6265
+// Function ID: 6266
 // Name: MessageRecordUtils
-// Dependencies: [6256, 5258, 1410, 502, 5257, 1391, 1071, 6257, 5944, 6631, 11, 6636, 6074, 6637, 2177, 6638, 6640, 2]
+// Dependencies: [6266, 5270, 1410, 502, 5269, 1391, 1071, 6267, 5953, 6641, 11, 6646, 6083, 6647, 2177, 6648, 6650, 2]
 // Exports: canEditMessageWithStickers, hasEphemeralAppearance, updateMessageRecord, updateServerMessage
 
-// Module 6255 (MessageRecordUtils)
+// Module 6265 (MessageRecordUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef2177 from "module_2177" /* 2177 */;
-import findCodedLinksDefault from "findCodedLinks" /* 5944 */;
-import GiftCodeUtils from "GiftCodeUtils" /* 6074 */;
-import useMessageAuthor from "useMessageAuthor" /* 6631 */;
-import isMessageMentioned from "isMessageMentioned" /* 6636 */;
-import transformMessagPollDefault from "transformMessagPoll" /* 6637 */;
-import EmbedUtils from "EmbedUtils" /* 6638 */;
-import StickersUtils from "StickersUtils" /* 6640 */;
-import InteractionRecord from "InteractionRecord" /* 6256 */;
-import MessageRecord_mod from "MessageRecord" /* 5258 */;
+import findCodedLinksDefault from "findCodedLinks" /* 5953 */;
+import GiftCodeUtils from "GiftCodeUtils" /* 6083 */;
+import useMessageAuthor from "useMessageAuthor" /* 6641 */;
+import isMessageMentioned from "isMessageMentioned" /* 6646 */;
+import transformMessagPollDefault from "transformMessagPoll" /* 6647 */;
+import EmbedUtils from "EmbedUtils" /* 6648 */;
+import StickersUtils from "StickersUtils" /* 6650 */;
+import InteractionRecord from "InteractionRecord" /* 6266 */;
+import MessageRecord_mod from "MessageRecord" /* 5270 */;
 import UserRecord from "UserRecord" /* 1410 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import RelationshipStore from "RelationshipStore" /* 5257 */;
+import RelationshipStore from "RelationshipStore" /* 5269 */;
 import UserStore from "UserStore" /* 1391 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -32,11 +32,11 @@ let closure_4;
 let hasOwnProperty;
 let map1;
 let unpackModuleId;
-const f92772 = (item) => {
+const f92963 = (item) => {
   const obj = EmbedUtils;
   return obj.sanitizeEmbed(message2.channel_id, message2.id, item);
 };
-const f92774 = (item) => {
+const f92965 = (item) => {
   const obj = {};
   const merged = Object.assign(item);
   if (null != obj.count_details) {
@@ -59,7 +59,7 @@ const f92774 = (item) => {
   }
   return obj;
 };
-const f92775 = (message) => {
+const f92966 = (message) => {
   const obj = { message: createMinimalMessageRecord(message.message), moderator_report: message.moderator_report };
   const tmp = new closure_1_4(obj);
   return tmp;
@@ -91,7 +91,7 @@ function createMinimalMessageRecord(timestamp) {
     items = [];
   } else {
     const embeds = timestamp.embeds;
-    const mapped = embeds.map(f92772);
+    const mapped = embeds.map(f92963);
     const obj2 = require("EmbedUtils");
     items = obj2.mergeEmbedsOnURL(mapped);
   }
@@ -274,7 +274,7 @@ function createMessageRecord(message, arg1) {
     items = [];
   } else {
     const message_snapshots = message.message_snapshots;
-    items = message_snapshots.map(f92775);
+    items = message_snapshots.map(f92966);
   }
   if (reactions == null) {
     reactions = message.reactions;
@@ -335,7 +335,7 @@ function createMessageRecord(message, arg1) {
     mapped1 = [];
   }
   HermesBuiltin.arraySpread(items2, mapped1, tmp49);
-  items1 = items2.map(f92774);
+  items1 = items2.map(f92965);
 }
 function isCurrentReactionType(count_details) {
   count_details = count_details.count_details;
@@ -436,7 +436,7 @@ export function updateMessageRecord(message, message2) {
         items = [];
       } else {
         const embeds = message2.embeds;
-        const mapped = embeds.map(f92772);
+        const mapped = embeds.map(f92963);
         const obj7 = require("EmbedUtils");
         items = obj7.mergeEmbedsOnURL(mapped);
       }
@@ -450,7 +450,7 @@ export function updateMessageRecord(message, message2) {
         items1 = [];
       } else {
         const message_snapshots = message2.message_snapshots;
-        items1 = message_snapshots.map(f92775);
+        items1 = message_snapshots.map(f92966);
       }
       set2Result = set2("messageSnapshots", items1);
     }
@@ -500,7 +500,7 @@ export function updateMessageRecord(message, message2) {
         let num = 0;
         const arraySpreadResult = HermesBuiltin.arraySpread(items3, reactions.filter(isCurrentReactionType), 0);
         HermesBuiltin.arraySpread(items3, [], arraySpreadResult);
-        items2 = items3.map(f92774);
+        items2 = items3.map(f92965);
       }
       set5Result = set5("reactions", items2);
     }

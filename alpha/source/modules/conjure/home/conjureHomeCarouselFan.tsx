@@ -1,10 +1,10 @@
-// Module ID: 19660
-// Function ID: 19661
+// Module ID: 19744
+// Function ID: 19745
 // Name: conjureHomeCarouselFan
 // Dependencies: [2]
 // Exports: conjureHomeCarouselFan, wrapConjureHomeCarouselDistance
 
-// Module 19660 (conjureHomeCarouselFan)
+// Module 19744 (conjureHomeCarouselFan)
 import size from "module_2" /* 2 */;
 
 let tmp2;

@@ -1,16 +1,16 @@
-// Module ID: 21318
-// Function ID: 21319
+// Module ID: 21364
+// Function ID: 21365
 // Name: FavoritesPseudoGuild
-// Dependencies: [5523, 18801, 5524, 1071, 1072, 18800, 1114, 2]
+// Dependencies: [5525, 18878, 5526, 1071, 1072, 18877, 1114, 2]
 
-// Module 21318 (FavoritesPseudoGuild)
+// Module 21364 (FavoritesPseudoGuild)
 import Constants from "Constants" /* 1071 */;
 import RouteConstants from "RouteConstants" /* 1072 */;
 import intl2 from "intl" /* 1114 */;
-import FavoritesGuildChannelList from "FavoritesGuildChannelList" /* 18800 */;
-import createFavoritesGuildChannelRecord from "createFavoritesGuildChannelRecord" /* 18801 */;
-import FavoriteStore from "FavoriteStore" /* 5523 */;
-import FavoritesConstants from "FavoritesConstants" /* 5524 */;
+import FavoritesGuildChannelList from "FavoritesGuildChannelList" /* 18877 */;
+import createFavoritesGuildChannelRecord from "createFavoritesGuildChannelRecord" /* 18878 */;
+import FavoriteStore from "FavoriteStore" /* 5525 */;
+import FavoritesConstants from "FavoritesConstants" /* 5526 */;
 import size from "module_2" /* 2 */;
 
 let FAVORITES_RAW_GUILD_ID;
@@ -34,7 +34,8 @@ let obj = {
     getEntryRoute() {
 
     },
-    remembersSelection: true
+    remembersSelection: true,
+    resolveRoute: null
   },
   channels: obj3,
   subscriptions: null

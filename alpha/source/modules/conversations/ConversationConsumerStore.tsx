@@ -1,9 +1,9 @@
-// Module ID: 11997
-// Function ID: 11998
+// Module ID: 12027
+// Function ID: 12028
 // Name: ConversationConsumerStore
 // Dependencies: [504, 2]
 
-// Module 11997 (ConversationConsumerStore)
+// Module 12027 (ConversationConsumerStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import size from "module_2" /* 2 */;
 

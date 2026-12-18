@@ -1,17 +1,17 @@
-// Module ID: 12721
-// Function ID: 12722
+// Module ID: 12751
+// Function ID: 12752
 // Name: GuildMemberUtils
-// Dependencies: [5228, 5179, 5247, 1391, 5234, 1071, 504, 11, 1409, 2]
+// Dependencies: [5240, 5191, 5259, 1391, 5246, 1071, 504, 11, 1409, 2]
 // Exports: canManageMessages, hasBanMemberPerms, hasKickMemberPerms, useCanBanMember, useCanKickMember, useCanManageMessages, useGuildMemberAgeInRange, useNewMemberBadge
 
-// Module 12721 (GuildMemberUtils)
+// Module 12751 (GuildMemberUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import Constants from "Constants" /* 1071 */;
 import FlagUtils from "FlagUtils" /* 1409 */;
-import GuildMemberConstants from "GuildMemberConstants" /* 5234 */;
-import GuildMemberStore from "GuildMemberStore" /* 5228 */;
-import GuildStore from "GuildStore" /* 5179 */;
-import PermissionStore from "PermissionStore" /* 5247 */;
+import GuildMemberConstants from "GuildMemberConstants" /* 5246 */;
+import GuildMemberStore from "GuildMemberStore" /* 5240 */;
+import GuildStore from "GuildStore" /* 5191 */;
+import PermissionStore from "PermissionStore" /* 5259 */;
 import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
 

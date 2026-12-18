@@ -1,15 +1,15 @@
-// Module ID: 7438
-// Function ID: 7439
+// Module ID: 7448
+// Function ID: 7449
 // Name: useSafeAreaInsetsKeyboardAware
-// Dependencies: [32, 19, 1504, 1636, 1505, 1382, 2029, 5914, 1634, 6789, 2]
+// Dependencies: [32, 19, 1504, 1636, 1505, 1382, 2029, 5923, 1634, 6799, 2]
 // Exports: default
 
-// Module 7438 (useSafeAreaInsetsKeyboardAware)
+// Module 7448 (useSafeAreaInsetsKeyboardAware)
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import KeyboardTypes from "KeyboardTypes" /* 1634 */;
 import useSystemKeyboardHeight from "useSystemKeyboardHeight" /* 2029 */;
-import useKeyboardType from "useKeyboardType" /* 5914 */;
-import useCustomKeyboardHeight from "useCustomKeyboardHeight" /* 6789 */;
+import useKeyboardType from "useKeyboardType" /* 5923 */;
+import useCustomKeyboardHeight from "useCustomKeyboardHeight" /* 6799 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import subscribeToKeyboardUIStore from "subscribeToKeyboardUIStore" /* 1504 */;

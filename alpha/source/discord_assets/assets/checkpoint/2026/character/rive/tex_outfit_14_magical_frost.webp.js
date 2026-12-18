@@ -1,8 +1,8 @@
-// Module ID: 13026
-// Function ID: 13027
+// Module ID: 13056
+// Function ID: 13057
 // Dependencies: [2]
 
-// Module 13026
+// Module 13056
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_outfit_14_magical_frost.webp.js");

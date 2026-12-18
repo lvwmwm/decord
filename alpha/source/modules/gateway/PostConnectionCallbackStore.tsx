@@ -1,12 +1,12 @@
-// Module ID: 5899
-// Function ID: 5900
+// Module ID: 5908
+// Function ID: 5909
 // Name: PostConnectionCallbackStore
-// Dependencies: [5900, 5901, 572, 2]
+// Dependencies: [5909, 5910, 572, 2]
 // Exports: addPostConnectionCallback
 
-// Module 5899 (PostConnectionCallbackStore)
-import NewUserStore from "NewUserStore" /* 5900 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5901 */;
+// Module 5908 (PostConnectionCallbackStore)
+import NewUserStore from "NewUserStore" /* 5909 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5910 */;
 import Dispatcher_mod from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

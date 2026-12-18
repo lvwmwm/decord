@@ -1,14 +1,14 @@
-// Module ID: 10547
-// Function ID: 10548
+// Module ID: 10565
+// Function ID: 10566
 // Name: BalanceCounter
-// Dependencies: [32, 19, 21, 1661, 5329, 5857, 1714, 10548, 5846, 2]
+// Dependencies: [32, 19, 21, 1661, 5341, 5866, 1714, 10566, 5855, 2]
 
-// Module 10547 (BalanceCounter)
+// Module 10565 (BalanceCounter)
 import Fragment from "Fragment" /* 21 */;
 import _mod1661 from "module_1661" /* 1661 */;
 import _mod1714 from "module_1714" /* 1714 */;
-import react2 from "react" /* 5329 */;
-import spring_spring from "spring/spring" /* 5857 */;
+import react2 from "react" /* 5341 */;
+import spring_spring from "spring/spring" /* 5866 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -20,7 +20,7 @@ let hasOwnProperty;
 let metroImportDefault;
 let metroRequire;
 let tmp;
-const Text_Text = tmp(5846);
+const Text_Text = tmp(5855);
 let react = react_mod;
 ({ useState: closure_4, useEffect: hasOwnProperty, useRef: metroRequire, useCallback: metroImportDefault } = react);
 react = react_mod;

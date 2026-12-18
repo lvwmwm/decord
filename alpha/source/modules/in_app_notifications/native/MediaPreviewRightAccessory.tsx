@@ -1,36 +1,36 @@
-// Module ID: 11091
-// Function ID: 11092
+// Module ID: 11112
+// Function ID: 11113
 // Name: MediaPreviewRightAccessory
-// Dependencies: [19, 17, 5316, 11032, 21, 5315, 575, 8054, 5846, 5837, 1382, 5832, 6891, 7071, 563, 8758, 11092, 11070, 8782, 9006, 1501, 6042, 8752, 8757, 9039, 11093, 1189, 8928, 2]
+// Dependencies: [19, 17, 5328, 11053, 21, 5327, 575, 8068, 5855, 5846, 1382, 5841, 6901, 7081, 563, 8773, 11113, 11091, 8797, 9021, 1501, 6051, 8767, 8772, 9054, 11114, 1189, 8943, 2]
 // Exports: MediaPreviewRightAccessory
 
-// Module 11091 (MediaPreviewRightAccessory)
+// Module 11112 (MediaPreviewRightAccessory)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import utils_ImageUtils from "utils/ImageUtils" /* 1501 */;
-import useToken from "useToken" /* 5837 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import FastImageDefault from "FastImage" /* 6042 */;
-import EyeIcon from "EyeIcon" /* 7071 */;
-import PlayIcon from "PlayIcon" /* 8054 */;
-import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8752 */;
-import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8757 */;
-import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8758 */;
-import ExplicitMediaUtils from "ExplicitMediaUtils" /* 8782 */;
-import ClipView from "ClipView" /* 8928 */;
-import MediaSourceUtil from "MediaSourceUtil" /* 9006 */;
-import common_VideoDefault from "common/Video" /* 9039 */;
-import InAppNotificationConstants from "InAppNotificationConstants" /* 11032 */;
-import usePreviewableMedia from "usePreviewableMedia" /* 11070 */;
-import useContentHarmTypes from "useContentHarmTypes" /* 11092 */;
-import StickerDefault from "Sticker" /* 11093 */;
+import useToken from "useToken" /* 5846 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import FastImageDefault from "FastImage" /* 6051 */;
+import EyeIcon from "EyeIcon" /* 7081 */;
+import PlayIcon from "PlayIcon" /* 8068 */;
+import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8767 */;
+import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8772 */;
+import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8773 */;
+import ExplicitMediaUtils from "ExplicitMediaUtils" /* 8797 */;
+import ClipView from "ClipView" /* 8943 */;
+import MediaSourceUtil from "MediaSourceUtil" /* 9021 */;
+import common_VideoDefault from "common/Video" /* 9054 */;
+import InAppNotificationConstants from "InAppNotificationConstants" /* 11053 */;
+import usePreviewableMedia from "usePreviewableMedia" /* 11091 */;
+import useContentHarmTypes from "useContentHarmTypes" /* 11113 */;
+import StickerDefault from "Sticker" /* 11114 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5316 */;
+import AccessibilityStore from "AccessibilityStore" /* 5328 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size_mod from "module_2" /* 2 */;
 
 const ClipViewDefault = ClipView;
@@ -48,7 +48,7 @@ let obj8;
 let size;
 let size1;
 let tmp4;
-const VisualEffectViewDefault = tmp4(5832);
+const VisualEffectViewDefault = tmp4(5841);
 function VideoBadge() {
   let obj2;
   const tmp = closure_11();
@@ -97,7 +97,7 @@ function ObscuredMediaOverlay(isSpoiler) {
   items[2] = tmp11;
   const obj4 = { style: tmp.spoilerIconContainer, children: tmp14Result };
   if (isObscured) {
-    tmp14Result = tmp14(tmp2(6891).ImageWarningIcon, { size: "sm", color: "white" });
+    tmp14Result = tmp14(tmp2(6901).ImageWarningIcon, { size: "sm", color: "white" });
   } else {
     const obj5 = { style: tmp.spoilerPill, children: metroImportAll(EyeIcon.EyeIcon, { size: "sm", color: "white" }) };
     tmp14Result = tmp14(tmp15, obj5);

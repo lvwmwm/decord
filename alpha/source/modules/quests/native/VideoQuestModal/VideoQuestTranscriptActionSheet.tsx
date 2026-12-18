@@ -1,18 +1,18 @@
-// Module ID: 17434
-// Function ID: 17435
+// Module ID: 17552
+// Function ID: 17553
 // Name: VideoQuestTranscriptActionSheet
-// Dependencies: [19, 17, 9793, 21, 5315, 575, 1636, 9940, 9827, 7794, 7737, 1114, 7081, 5845, 5846, 2]
+// Dependencies: [19, 17, 9809, 21, 5327, 575, 1636, 9956, 9843, 7804, 7747, 1114, 7091, 5854, 5855, 2]
 // Exports: default
 
-// Module 17434 (VideoQuestTranscriptActionSheet)
+// Module 17552 (VideoQuestTranscriptActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
-import AssetUtils from "AssetUtils" /* 9940 */;
+import AssetUtils from "AssetUtils" /* 9956 */;
 import react from "react" /* 19 */;
-import VideoQuestUIStore from "VideoQuestUIStore" /* 9793 */;
+import VideoQuestUIStore from "VideoQuestUIStore" /* 9809 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5315 */;
+import createStyles from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
@@ -23,7 +23,7 @@ let metroImportDefault;
 let metroRequire;
 let obj2;
 let tmp;
-const QuestActionCreators = tmp(9827);
+const QuestActionCreators = tmp(9843);
 const ActivityIndicator = react_native.ActivityIndicator;
 ({ FetchStatus: hasOwnProperty, useVideoQuestUIStore: metroRequire } = VideoQuestUIStore);
 ({ jsx: metroImportDefault, jsxs: metroImportAll } = Fragment);
@@ -42,7 +42,7 @@ export default function VideoQuestTranscriptActionSheet(quest) {
   let obj3;
   let obj4;
   let tmp8;
-  const f115097 = (children, index) => {
+  const f115643 = (children, index) => {
     const obj = { variant: "heading-sm/medium", color: "text-muted", children };
     return closure_1_7(quest(dependencyMap[14]).Text, obj, index);
   };
@@ -99,15 +99,15 @@ export default function VideoQuestTranscriptActionSheet(quest) {
     return items;
   }, items1);
   let obj = { scrollable: true, header: closure_7(BottomSheetTitleHeader, obj2), children: tmp7(BottomSheetScrollView, obj3) };
-  const ActionSheet = quest(7794).ActionSheet;
+  const ActionSheet = quest(7804).ActionSheet;
   obj2 = { title: intl.string(quest(1114).t["1YS80z"]) };
-  BottomSheetTitleHeader = quest(7737).BottomSheetTitleHeader;
+  BottomSheetTitleHeader = quest(7747).BottomSheetTitleHeader;
   intl = quest(1114).intl;
   obj3 = { contentContainerStyle: { paddingBottom: bottom }, children: tmp8(Stack, obj4) };
-  BottomSheetScrollView = quest(7081).BottomSheetScrollView;
+  BottomSheetScrollView = quest(7091).BottomSheetScrollView;
   let fetchStatus;
   obj4 = { spacing: 16, style: tmp.content, children: items2 };
-  Stack = quest(5845).Stack;
+  Stack = quest(5854).Stack;
   tmp8 = closure_8;
   if (tmp2 != null) {
     fetchStatus = tmp2.fetchStatus;
@@ -117,7 +117,7 @@ export default function VideoQuestTranscriptActionSheet(quest) {
     const obj5 = { style: tmp.loadingSpinner, size: "large" };
     tmp7Result = tmp7(ActivityIndicator, obj5);
   }
-  items2 = [tmp7Result, memo.length > 0 && memo.map(f115097)];
-  memo.length > 0 && memo.map(f115097);
+  items2 = [tmp7Result, memo.length > 0 && memo.map(f115643)];
+  memo.length > 0 && memo.map(f115643);
   return closure_7(ActionSheet, obj);
 };

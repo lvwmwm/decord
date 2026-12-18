@@ -1,14 +1,14 @@
-// Module ID: 18909
-// Function ID: 18910
+// Module ID: 18987
+// Function ID: 18988
 // Name: openManageAccountsModal
-// Dependencies: [13578, 5755, 5894, 18910, 2127, 2]
+// Dependencies: [13601, 5764, 5903, 18988, 2127, 2]
 // Exports: default
 
-// Module 18909 (openManageAccountsModal)
+// Module 18987 (openManageAccountsModal)
 import asyncRequire from "asyncRequire" /* 2127 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5894 */;
-import Constants from "Constants" /* 13578 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5903 */;
+import Constants from "Constants" /* 13601 */;
 import size from "module_2" /* 2 */;
 
 const SWITCH_ACCOUNTS_MODAL_KEY = Constants.SWITCH_ACCOUNTS_MODAL_KEY;
@@ -19,5 +19,5 @@ export default function openManageAccountsModal(initialRouteName) {
   obj.hideActionSheet();
   const obj2 = ModalActionCreatorsDefault;
   const obj3 = { initialRouteName };
-  obj2.pushLazy(asyncRequire(18910, dependencyMap.paths), obj3, SWITCH_ACCOUNTS_MODAL_KEY);
+  obj2.pushLazy(asyncRequire(18988, dependencyMap.paths), obj3, SWITCH_ACCOUNTS_MODAL_KEY);
 };

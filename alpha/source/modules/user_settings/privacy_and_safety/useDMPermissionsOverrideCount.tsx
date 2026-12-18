@@ -1,11 +1,11 @@
-// Module ID: 18294
-// Function ID: 18295
+// Module ID: 18408
+// Function ID: 18409
 // Name: useDMPermissionsOverrideCount
-// Dependencies: [5179, 5143, 18295, 504, 2]
+// Dependencies: [5191, 5155, 18409, 504, 2]
 // Exports: useDMPermissionsOverrideCount
 
-// Module 18294 (useDMPermissionsOverrideCount)
-import GuildStore from "GuildStore" /* 5179 */;
+// Module 18408 (useDMPermissionsOverrideCount)
+import GuildStore from "GuildStore" /* 5191 */;
 import size from "module_2" /* 2 */;
 
 let guildIds, set;

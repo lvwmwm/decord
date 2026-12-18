@@ -1,13 +1,13 @@
-// Module ID: 5628
-// Function ID: 5629
+// Module ID: 5633
+// Function ID: 5634
 // Name: RTCConnectionStats
-// Dependencies: [1071, 5530, 12, 5629, 2]
+// Dependencies: [1071, 5535, 12, 5634, 2]
 
-// Module 5628 (RTCConnectionStats)
+// Module 5633 (RTCConnectionStats)
 import _modDef12 from "module_12" /* 12 */;
 import Constants from "Constants" /* 1071 */;
-import TimeUtils from "TimeUtils" /* 5530 */;
-import zipWithNextDefault from "zipWithNext" /* 5629 */;
+import TimeUtils from "TimeUtils" /* 5535 */;
+import zipWithNextDefault from "zipWithNext" /* 5634 */;
 import size from "module_2" /* 2 */;
 
 const RTCConnectionStates = Constants.RTCConnectionStates;
@@ -52,7 +52,7 @@ class StateHistory {
     let obj7;
     let obj8;
     let obj9;
-    const f128482 = (state) => {
+    const f128829 = (state) => {
       let num = 0;
       if (state.state === RTC_DISCONNECTED) {
         num = state.durationMs;
@@ -65,7 +65,7 @@ class StateHistory {
     }
     const stateDurations = this.getStateDurations(nowResult);
     const AWAITING_ENDPOINT = RTCConnectionStates.AWAITING_ENDPOINT;
-    const obj2 = { state_awaiting_endpoint_ms: obj3.sumBy(stateDurations, f128482), state_authenticating_ms: obj4.sumBy(stateDurations, f128482), state_connecting_ms: obj5.sumBy(stateDurations, f128482), state_disconnected_ms: obj6.sumBy(stateDurations, f128482), state_ice_checking_ms: obj7.sumBy(stateDurations, f128482), state_no_route_ms: obj8.sumBy(stateDurations, f128482), state_rtc_connecting_ms: obj9.sumBy(stateDurations, f128482), state_rtc_disconnected_ms: obj10.sumBy(stateDurations, f128482) };
+    const obj2 = { state_awaiting_endpoint_ms: obj3.sumBy(stateDurations, f128829), state_authenticating_ms: obj4.sumBy(stateDurations, f128829), state_connecting_ms: obj5.sumBy(stateDurations, f128829), state_disconnected_ms: obj6.sumBy(stateDurations, f128829), state_ice_checking_ms: obj7.sumBy(stateDurations, f128829), state_no_route_ms: obj8.sumBy(stateDurations, f128829), state_rtc_connecting_ms: obj9.sumBy(stateDurations, f128829), state_rtc_disconnected_ms: obj10.sumBy(stateDurations, f128829) };
     const AUTHENTICATING = RTCConnectionStates.AUTHENTICATING;
     obj3 = _modDef12;
     const CONNECTING = RTCConnectionStates.CONNECTING;

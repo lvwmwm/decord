@@ -1,22 +1,37 @@
 // Module ID: 7208
 // Function ID: 7209
-// Dependencies: [7180, 7197, 7171]
-// Exports: useManualGesture
+// Dependencies: [7190, 7209, 7163, 7211]
+// Exports: useGestureCallbacks
 
 // Module 7208
-import ComposedGestureName from "ComposedGestureName" /* 7171 */;
-import _mod7180 from "module_7180" /* 7180 */;
-import _mod7197 from "module_7197" /* 7197 */;
+import _mod7190 from "module_7190" /* 7190 */;
+import react from "react" /* 7209 */;
+import useReanimatedEventHandler from "useReanimatedEventHandler" /* 7211 */;
 
 let closure_2 = {};
 
-export function useManualGesture(gestureHandlerProps) {
-  let tmp = gestureHandlerProps;
-  if (gestureHandlerProps === undefined) {
-    tmp = closure_2;
+export function useGestureCallbacks(arg0, disableReanimated) {
+  const obj = _mod7190;
+  const memoizedGestureCallbacks = obj.useMemoizedGestureCallbacks(disableReanimated);
+  let reanimatedEventHandler;
+  const obj2 = react;
+  const jsEventHandler = obj2.useGestureEventHandler(arg0, memoizedGestureCallbacks, disableReanimated);
+  if (!disableReanimated.disableReanimated) {
+    let tmp6 = memoizedGestureCallbacks;
+    if (true === disableReanimated.runOnJS) {
+      tmp6 = closure_2;
+    }
+    const Reanimated = tmp(7163).Reanimated;
+    let handler;
+    if (Reanimated != null) {
+      handler = Reanimated.useHandler(tmp6);
+    }
+    const tmpResult = useReanimatedEventHandler;
+    reanimatedEventHandler = tmpResult.useReanimatedEventHandler(arg0, tmp6, handler, disableReanimated.changeEventCalculator, disableReanimated.fillInDefaultValues);
   }
-  const obj = _mod7180;
-  const clonedAndRemappedConfig = obj.useClonedAndRemappedConfig(tmp);
-  const obj2 = _mod7197;
-  return obj2.useGesture(ComposedGestureName.SingleGestureName.Manual, clonedAndRemappedConfig);
+  let animatedEventHandler;
+  if (disableReanimated.dispatchesAnimatedEvents) {
+    animatedEventHandler = disableReanimated.onUpdate;
+  }
+  return { jsEventHandler, reanimatedEventHandler, animatedEventHandler };
 }

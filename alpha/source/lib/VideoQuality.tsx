@@ -1,19 +1,19 @@
-// Module ID: 5734
-// Function ID: 5735
+// Module ID: 5743
+// Function ID: 5744
 // Name: VideoQuality
-// Dependencies: [5700, 5550, 5662, 5530, 5656, 5547, 5735, 11, 12, 1382, 5182, 2]
+// Dependencies: [5709, 5555, 5667, 5535, 5661, 5552, 5744, 11, 12, 1382, 5194, 2]
 
-// Module 5734 (VideoQuality)
+// Module 5743 (VideoQuality)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import TimeUtils from "TimeUtils" /* 5530 */;
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5547 */;
-import Histogram from "Histogram" /* 5656 */;
-import NetworkQualityDefault from "NetworkQuality" /* 5662 */;
-import VideoQualityStats from "VideoQualityStats" /* 5735 */;
-import VideoBackgroundStore_mod from "VideoBackgroundStore" /* 5700 */;
-import TypedEventEmitter from "TypedEventEmitter" /* 5550 */;
+import TimeUtils from "TimeUtils" /* 5535 */;
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5552 */;
+import Histogram from "Histogram" /* 5661 */;
+import NetworkQualityDefault from "NetworkQuality" /* 5667 */;
+import VideoQualityStats from "VideoQualityStats" /* 5744 */;
+import VideoBackgroundStore_mod from "VideoBackgroundStore" /* 5709 */;
+import TypedEventEmitter from "TypedEventEmitter" /* 5555 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap, importDefault, map, map1, set, vmafHistogram;
@@ -344,23 +344,23 @@ class VideoQuality extends TypedEventEmitter {
         if (num == null) {
           num = 0;
         }
-        num2 = value.get(tmp2(5735).CodecTypes.H265);
+        num2 = value.get(tmp2(5744).CodecTypes.H265);
         if (num2 == null) {
           num2 = 0;
         }
-        num3 = value.get(tmp2(5735).CodecTypes.VP8);
+        num3 = value.get(tmp2(5744).CodecTypes.VP8);
         if (num3 == null) {
           num3 = 0;
         }
-        num4 = value.get(tmp2(5735).CodecTypes.VP9);
+        num4 = value.get(tmp2(5744).CodecTypes.VP9);
         if (num4 == null) {
           num4 = 0;
         }
-        num5 = value.get(tmp2(5735).CodecTypes.AV1);
+        num5 = value.get(tmp2(5744).CodecTypes.AV1);
         if (num5 == null) {
           num5 = 0;
         }
-        num6 = value.get(tmp2(5735).CodecTypes.UNKNOWN);
+        num6 = value.get(tmp2(5744).CodecTypes.UNKNOWN);
         if (num6 == null) {
           num6 = 0;
         }
@@ -378,23 +378,23 @@ class VideoQuality extends TypedEventEmitter {
     if (num8 == null) {
       num8 = 0;
     }
-    num9 = map.get(tmp7(5735).CodecTypes.H265);
+    num9 = map.get(tmp7(5744).CodecTypes.H265);
     if (num9 == null) {
       num9 = 0;
     }
-    num10 = map.get(tmp7(5735).CodecTypes.VP8);
+    num10 = map.get(tmp7(5744).CodecTypes.VP8);
     if (num10 == null) {
       num10 = 0;
     }
-    num11 = map.get(tmp7(5735).CodecTypes.VP9);
+    num11 = map.get(tmp7(5744).CodecTypes.VP9);
     if (num11 == null) {
       num11 = 0;
     }
-    num12 = map.get(tmp7(5735).CodecTypes.AV1);
+    num12 = map.get(tmp7(5744).CodecTypes.AV1);
     if (num12 == null) {
       num12 = 0;
     }
-    num13 = map.get(tmp7(5735).CodecTypes.UNKNOWN);
+    num13 = map.get(tmp7(5744).CodecTypes.UNKNOWN);
     if (num13 == null) {
       num13 = 0;
     }
@@ -1430,13 +1430,13 @@ class VideoQuality extends TypedEventEmitter {
     self.updateSendState({ receivers: num });
     let value = self.cameraDuration.value;
     const cameraDuration = self.cameraDuration;
-    let tmp13 = self.connection.context === tmp(5547).MediaEngineContextTypes.DEFAULT;
+    let tmp13 = self.connection.context === tmp(5552).MediaEngineContextTypes.DEFAULT;
     if (tmp13) {
       tmp13 = null != transport.camera;
     }
     cameraDuration.value = tmp13;
     const cameraOpportunityDuration = self.cameraOpportunityDuration;
-    let tmp15 = self.connection.context === tmp(5547).MediaEngineContextTypes.DEFAULT;
+    let tmp15 = self.connection.context === tmp(5552).MediaEngineContextTypes.DEFAULT;
     if (tmp15) {
       let tmp16 = null;
       tmp15 = null != transport.camera;
@@ -1446,7 +1446,7 @@ class VideoQuality extends TypedEventEmitter {
     }
     cameraOpportunityDuration.value = tmp15;
     const cameraSendDuration = self.cameraSendDuration;
-    let tmp17 = self.connection.context === tmp(5547).MediaEngineContextTypes.DEFAULT;
+    let tmp17 = self.connection.context === tmp(5552).MediaEngineContextTypes.DEFAULT;
     if (tmp17) {
       tmp17 = null != transport.camera;
     }
@@ -1460,7 +1460,7 @@ class VideoQuality extends TypedEventEmitter {
       self.cameraToggles = self.cameraToggles + 1;
     }
     const videoBackgroundEnabledDuration = self.videoBackgroundEnabledDuration;
-    let liveBackgroundEnabled = self.connection.context === tmp(5547).MediaEngineContextTypes.DEFAULT;
+    let liveBackgroundEnabled = self.connection.context === tmp(5552).MediaEngineContextTypes.DEFAULT;
     if (liveBackgroundEnabled) {
       liveBackgroundEnabled = null != transport.camera;
     }
@@ -1781,7 +1781,7 @@ class VideoQuality extends TypedEventEmitter {
     }
     const tmp27 = 0 !== set.size && 0 !== set1.size;
     if (tmp27) {
-      const tmpResult = tmp(5182);
+      const tmpResult = tmp(5194);
       if (tmpResult.areSetsEqual(set, set1)) {
         self.symmetricCodecUpdates = self.symmetricCodecUpdates + 1;
       } else {

@@ -1,24 +1,24 @@
-// Module ID: 5861
-// Function ID: 5862
+// Module ID: 5870
+// Function ID: 5871
 // Name: BaseTextButton
-// Dependencies: [32, 19, 17, 21, 5315, 575, 1661, 5862, 5857, 5863, 5865, 1382, 5866, 5846, 5329, 5757, 5868, 5476, 5870, 38, 2]
+// Dependencies: [32, 19, 17, 21, 5327, 575, 1661, 5871, 5866, 5872, 5874, 1382, 5875, 5855, 5341, 5766, 5877, 5461, 5879, 38, 2]
 
-// Module 5861 (BaseTextButton)
+// Module 5870 (BaseTextButton)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import _mod1661 from "module_1661" /* 1661 */;
-import HapticUtils from "HapticUtils" /* 5757 */;
-import spring_spring from "spring/spring" /* 5857 */;
-import IconDefault from "Icon" /* 5862 */;
-import springPresets from "springPresets" /* 5863 */;
-import ButtonConstants from "ButtonConstants" /* 5865 */;
-import ButtonHooks from "ButtonHooks" /* 5866 */;
+import HapticUtils from "HapticUtils" /* 5766 */;
+import spring_spring from "spring/spring" /* 5866 */;
+import IconDefault from "Icon" /* 5871 */;
+import springPresets from "springPresets" /* 5872 */;
+import ButtonConstants from "ButtonConstants" /* 5874 */;
+import ButtonHooks from "ButtonHooks" /* 5875 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size_mod from "module_2" /* 2 */;
 
 const module_1661 = _mod1661;
@@ -33,7 +33,7 @@ let rect;
 let rect1;
 let rect2;
 let tmp4;
-const Text_Text = tmp4(5846);
+const Text_Text = tmp4(5855);
 function CollapsingText(collapseText) {
   let items7;
   let tmp10;
@@ -457,12 +457,12 @@ let closure_18 = createStyles.createStyles((arg0, marginLeft) => {
 let obj3 = { sm: rect, md: rect1, lg: rect2 };
 const LARGE_BUTTON_HEIGHT = ButtonConstants.LARGE_BUTTON_HEIGHT;
 const bound = Math.max((ButtonConstants.MINIMUM_HIT_AREA - ButtonConstants.SMALL_BUTTON_HEIGHT) / 2, 0);
-rect = { top: bound, left: "t", right: "push", bottom: bound };
+rect = { top: bound, left: "t", right: "AnalyticEvents", bottom: bound };
 const LARGE_BUTTON_HEIGHT2 = ButtonConstants.LARGE_BUTTON_HEIGHT;
 const bound1 = Math.max((ButtonConstants.MINIMUM_HIT_AREA - ButtonConstants.MEDIUM_BUTTON_HEIGHT) / 2, 0);
-rect1 = { top: bound1, left: "t", right: "push", bottom: bound1 };
+rect1 = { top: bound1, left: "t", right: "AnalyticEvents", bottom: bound1 };
 const bound2 = Math.max((ButtonConstants.MINIMUM_HIT_AREA - ButtonConstants.LARGE_BUTTON_HEIGHT) / 2, 0);
-rect2 = { top: bound2, left: "t", right: "push", bottom: bound2 };
+rect2 = { top: bound2, left: "t", right: "AnalyticEvents", bottom: bound2 };
 function getTextPlatformLineHeight(arg0, arg1) {
 
 }

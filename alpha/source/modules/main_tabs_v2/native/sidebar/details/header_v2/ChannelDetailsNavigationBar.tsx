@@ -1,34 +1,34 @@
-// Module ID: 19876
-// Function ID: 19877
+// Module ID: 19961
+// Function ID: 19962
 // Name: ChannelDetailsNavigationBar
-// Dependencies: [19, 17, 5248, 5249, 5167, 6185, 9198, 10774, 1071, 9199, 21, 5315, 13524, 575, 5837, 504, 1508, 8186, 1114, 11002, 8536, 12040, 12063, 5989, 7508, 10771, 8357, 10840, 19877, 5375, 1661, 5872, 1714, 19745, 6781, 12345, 6951, 6974, 2]
+// Dependencies: [19, 17, 5260, 5261, 5179, 6195, 9214, 10792, 1071, 9215, 21, 5327, 13547, 575, 5846, 504, 1508, 8201, 1114, 11023, 8551, 12070, 12093, 5998, 7518, 10789, 8372, 10858, 19962, 5360, 1661, 5881, 1714, 19830, 6791, 12375, 6961, 6984, 2]
 
-// Module 19876 (ChannelDetailsNavigationBar)
+// Module 19961 (ChannelDetailsNavigationBar)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import _mod1661 from "module_1661" /* 1661 */;
 import _mod1714 from "module_1714" /* 1714 */;
-import native from "native" /* 5375 */;
-import timing_timing from "timing/timing" /* 5872 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7508 */;
-import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8357 */;
-import TrackingConstants from "TrackingConstants" /* 9199 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10771 */;
-import useSearchContext from "useSearchContext" /* 12040 */;
-import TrackingDefault from "Tracking" /* 12063 */;
-import ChannelDetailsUtils from "ChannelDetailsUtils" /* 12345 */;
-import SearchButton2 from "SearchButton" /* 13524 */;
-import ChannelDetailsSearchBarDefault from "ChannelDetailsSearchBar" /* 19745 */;
+import native from "native" /* 5360 */;
+import timing_timing from "timing/timing" /* 5881 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7518 */;
+import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8372 */;
+import TrackingConstants from "TrackingConstants" /* 9215 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10789 */;
+import useSearchContext from "useSearchContext" /* 12070 */;
+import TrackingDefault from "Tracking" /* 12093 */;
+import ChannelDetailsUtils from "ChannelDetailsUtils" /* 12375 */;
+import SearchButton2 from "SearchButton" /* 13547 */;
+import ChannelDetailsSearchBarDefault from "ChannelDetailsSearchBar" /* 19830 */;
 import react from "react" /* 19 */;
-import LurkingStore from "LurkingStore" /* 5248 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5249 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6185 */;
-import ChannelDetailsStore from "ChannelDetailsStore" /* 9198 */;
-import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10774 */;
+import LurkingStore from "LurkingStore" /* 5260 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5261 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6195 */;
+import ChannelDetailsStore from "ChannelDetailsStore" /* 9214 */;
+import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10792 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 const _modDef1661 = _mod1661;
@@ -70,12 +70,12 @@ function MuteButton(channelId) {
     const obj = { screen: constants.MUTE, channelId, source: "channel-details-navigation-bar" };
     navigation.navigate("sidebar", obj);
   }, items1);
-  const obj3 = channelId(5837);
+  const obj3 = channelId(5846);
   const token = obj3.useToken(navigation(575).modules.mobile.CHANNEL_DETAILS_NAV_ICON_BUTTON_SIZE);
-  const obj4 = channelId(5837);
+  const obj4 = channelId(5846);
   const token1 = obj4.useToken(navigation(575).modules.mobile.CHANNEL_DETAILS_NAV_ICON_BUTTON_VARIANT);
-  const obj5 = { accessibilityLabel: intl.string(channelId(1114).t.w4m945), onPress: callback, variant: token1, size: token, icon: navigation(stateFromStores ? 11002 : 8536) };
-  const IconButton = channelId(8186).IconButton;
+  const obj5 = { accessibilityLabel: intl.string(channelId(1114).t.w4m945), onPress: callback, variant: token1, size: token, icon: navigation(stateFromStores ? 11023 : 8551) };
+  const IconButton = channelId(8201).IconButton;
   intl = channelId(1114).intl;
   return closure_15(IconButton, obj5, constants.MUTE);
 }
@@ -100,14 +100,14 @@ function SearchButton(channelId) {
   let obj = channelId(504);
   const items1 = [ChannelStore];
   const stateFromStores = obj.useStateFromStores(items1, () => ChannelStore.getChannel(channelId));
-  let obj2 = channelId(5989);
+  let obj2 = channelId(5998);
   const shouldHideChannelContent = obj2.useShouldHideChannelContent(stateFromStores);
-  const obj3 = channelId(5837);
+  const obj3 = channelId(5846);
   const token = obj3.useToken(nativeDefault.modules.mobile.CHANNEL_DETAILS_NAV_ICON_BUTTON_SIZE);
-  let obj4 = channelId(5837);
+  let obj4 = channelId(5846);
   const token1 = obj4.useToken(nativeDefault.modules.mobile.CHANNEL_DETAILS_NAV_ICON_BUTTON_VARIANT);
   const obj5 = { accessibilityLabel: intl.string(channelId(1114).t["5h0QOP"]), onPress: callback, variant: token1, size: token, icon: AssetRegistryDefault, disabled: shouldHideChannelContent };
-  const IconButton = channelId(8186).IconButton;
+  const IconButton = channelId(8201).IconButton;
   intl = channelId(1114).intl;
   return closure_15(IconButton, obj5, constants.SEARCH);
 }
@@ -131,12 +131,12 @@ function SettingsButton(channel) {
       const result = obj4.openChannelLongPressActionSheet(obj.id);
     }
   }, items);
-  let obj2 = channel(5837);
+  let obj2 = channel(5846);
   const token = obj2.useToken(navigation(575).modules.mobile.CHANNEL_DETAILS_NAV_ICON_BUTTON_SIZE);
-  let obj3 = channel(5837);
+  let obj3 = channel(5846);
   const token1 = obj3.useToken(navigation(575).modules.mobile.CHANNEL_DETAILS_NAV_ICON_BUTTON_VARIANT);
-  let obj4 = { accessibilityLabel: intl.string(channel(1114).t["3D5yo/"]), onPress: callback, accessibilityRole: "button", variant: token1, size: token, icon: navigation(10840) };
-  const IconButton = channel(8186).IconButton;
+  let obj4 = { accessibilityLabel: intl.string(channel(1114).t["3D5yo/"]), onPress: callback, accessibilityRole: "button", variant: token1, size: token, icon: navigation(10858) };
+  const IconButton = channel(8201).IconButton;
   intl = channel(1114).intl;
   return closure_15(IconButton, obj4, constants.SETTINGS);
 }

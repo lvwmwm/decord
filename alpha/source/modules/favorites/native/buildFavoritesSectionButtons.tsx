@@ -1,11 +1,11 @@
-// Module ID: 10909
-// Function ID: 10910
+// Module ID: 10927
+// Function ID: 10928
 // Name: buildFavoritesSectionButtons
-// Dependencies: [5, 10892, 2127, 1114, 4034, 9980, 9978, 2]
+// Dependencies: [5, 10910, 2127, 1114, 4042, 9996, 9994, 2]
 // Exports: default
 
-// Module 10909 (buildFavoritesSectionButtons)
-import _modDef4034 from "module_4034" /* 4034 */;
+// Module 10927 (buildFavoritesSectionButtons)
+import _modDef4042 from "module_4042" /* 4042 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -77,8 +77,8 @@ export default function buildFavoritesSectionButtons(channelId) {
     let tmp3;
     if (channelId.isChannelInFavorites) {
       const obj2 = {
-        label: intl2.string(_modDef4034.TN4nAX),
-        IconComponent: channelId(9980).StarIcon,
+        label: intl2.string(_modDef4042.TN4nAX),
+        IconComponent: channelId(9996).StarIcon,
         isDestructive: true,
         onPress() {
               function removeChannelFromFavorites() {
@@ -92,7 +92,7 @@ export default function buildFavoritesSectionButtons(channelId) {
     } else {
       tmp3 = null;
       if (!tmp) {
-        obj = { label: intl.string(_modDef4034.G9fGlP), IconComponent: channelId(9978).StarOutlineIcon, onPress: channelId.addToFavorites };
+        obj = { label: intl.string(_modDef4042.G9fGlP), IconComponent: channelId(9994).StarOutlineIcon, onPress: channelId.addToFavorites };
         intl = channelId(1114).intl;
         tmp3 = obj;
       }

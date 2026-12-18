@@ -1,21 +1,21 @@
-// Module ID: 9372
-// Function ID: 9373
+// Module ID: 9388
+// Function ID: 9389
 // Name: guild_scheduled_events/GuildScheduledEventModalActionCreators
-// Dependencies: [5, 5172, 9243, 5755, 9373, 2127, 9235, 9393, 2]
+// Dependencies: [5, 5184, 9259, 5764, 9389, 2127, 9251, 9409, 2]
 // Exports: openEndEventModal, transitionToEventDetailsFromInvite
 
-// Module 9372 (guild_scheduled_events/GuildScheduledEventModalActionCreators)
+// Module 9388 (guild_scheduled_events/GuildScheduledEventModalActionCreators)
 import asyncRequire from "asyncRequire" /* 2127 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5172 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
-import GuildEventModalConstants from "GuildEventModalConstants" /* 9243 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5184 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
+import GuildEventModalConstants from "GuildEventModalConstants" /* 9259 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
 let closure_2, closure_3;
 
 let tmp3;
-const ScheduleUtils = tmp3(9235);
+const ScheduleUtils = tmp3(9251);
 function openGuildEventDetails(arg0) {
   let event;
   let eventId;
@@ -26,7 +26,7 @@ function openGuildEventDetails(arg0) {
   const openLazy = ActionSheetActionCreatorsDefault.openLazy;
   ActionSheetActionCreatorsDefault;
   obj = { eventId, event, onCloseActionSheet: onClose, recurrenceId };
-  const tmp4 = asyncRequire(9373, dependencyMap.paths);
+  const tmp4 = asyncRequire(9389, dependencyMap.paths);
   const tmp5 = closure_5;
   if (recurrenceId == null) {
     const tmp3Result = ScheduleUtils;
@@ -106,5 +106,5 @@ export function transitionToEventDetailsFromInvite() {
 export function openEndEventModal(channel) {
   obj = ActionSheetActionCreatorsDefault;
   const obj2 = { channel };
-  obj.openLazy(asyncRequire(9393, dependencyMap.paths), closure_4, obj2);
+  obj.openLazy(asyncRequire(9409, dependencyMap.paths), closure_4, obj2);
 }

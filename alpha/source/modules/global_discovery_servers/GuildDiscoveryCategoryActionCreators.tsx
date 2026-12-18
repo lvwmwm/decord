@@ -1,15 +1,15 @@
-// Module ID: 19100
-// Function ID: 19101
+// Module ID: 19178
+// Function ID: 19179
 // Name: GuildDiscoveryCategoryActionCreators
-// Dependencies: [5, 2198, 19101, 1071, 1288, 572, 2]
+// Dependencies: [5, 2198, 19179, 1071, 1288, 572, 2]
 // Exports: addGuildCategory, deleteGuildCategory, fetchMetadataForGuild, fetchSlugForGuild, maybeFetchGuildDiscoveryCategories, saveGuildMetadata, updateGuildDiscoveryMetadataAbout, updateGuildDiscoveryMetadataIsPublished, updateGuildDiscoveryMetadataReasonsToJoin, updateGuildDiscoveryMetadataSocialLinks, updateGuildEmojiDiscoverabilityEnabled, updateGuildKeywords, updateGuildPrimaryCategory
 
-// Module 19100 (GuildDiscoveryCategoryActionCreators)
+// Module 19178 (GuildDiscoveryCategoryActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import LocaleStore from "LocaleStore" /* 2198 */;
-import GuildDiscoveryCategoryStore from "GuildDiscoveryCategoryStore" /* 19101 */;
+import GuildDiscoveryCategoryStore from "GuildDiscoveryCategoryStore" /* 19179 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

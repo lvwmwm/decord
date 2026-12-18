@@ -1,18 +1,18 @@
-// Module ID: 18148
-// Function ID: 18149
+// Module ID: 18260
+// Function ID: 18261
 // Name: UserSettingsDesignSystemTooltip
-// Dependencies: [32, 19, 17, 21, 5315, 9069, 8842, 5860, 7797, 7031, 7034, 5846, 7710, 7746, 2]
+// Dependencies: [32, 19, 17, 21, 5327, 9084, 8857, 5869, 7807, 7041, 7044, 5855, 7720, 7756, 2]
 // Exports: default, useCanRotate
 
-// Module 18148 (UserSettingsDesignSystemTooltip)
+// Module 18260 (UserSettingsDesignSystemTooltip)
 import react_native from "react-native" /* 17 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7710 */;
-import LayerScope2 from "LayerScope" /* 7746 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7720 */;
+import LayerScope2 from "LayerScope" /* 7756 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5315 */;
+import createStyles from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -67,10 +67,10 @@ function Content() {
       return closure_1_1(false);
     }
   }), items1);
-  const obj2 = visible(8842);
+  const obj2 = visible(8857);
   const tooltip = obj2.useTooltip(ref, memo);
   const obj3 = { children: items2 };
-  const obj4 = { style: tmp.container, children: closure_5(visible(5860).Button, obj5) };
+  const obj4 = { style: tmp.container, children: closure_5(visible(5869).Button, obj5) };
   obj5 = {
     ref,
     onPress() {
@@ -80,7 +80,7 @@ function Content() {
     text: str,
     size: "md"
   };
-  items2 = [closure_5(View, obj4), closure_5(visible(7797).TableSwitchRow, { label: "Unlock Orientation", value: tmp10, onValueChange: tmp11 }), , ];
+  items2 = [closure_5(View, obj4), closure_5(visible(7807).TableSwitchRow, { label: "Unlock Orientation", value: tmp10, onValueChange: tmp11 }), , ];
   const obj6 = {
     title: "Position",
     value: first2,
@@ -91,7 +91,7 @@ function Content() {
       return closure_1_5(first(closure_1[10]).TableRadioRow, obj, label);
     })
   };
-  const TableRadioGroup = visible(7031).TableRadioGroup;
+  const TableRadioGroup = visible(7041).TableRadioGroup;
   items2[2] = closure_5(TableRadioGroup, obj6);
   items2[3] = closure_5(TooltipNote, {});
   return closure_7(closure_6, obj3);

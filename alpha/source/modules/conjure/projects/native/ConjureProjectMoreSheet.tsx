@@ -1,27 +1,27 @@
-// Module ID: 19292
-// Function ID: 19293
+// Module ID: 19373
+// Function ID: 19374
 // Name: ConjureProjectMoreSheet
-// Dependencies: [19, 17, 19293, 5495, 21, 5315, 575, 5755, 12601, 14758, 10975, 5846, 1114, 4454, 5370, 7797, 6954, 6942, 7906, 15318, 19294, 19248, 19295, 12743, 19296, 12577, 19304, 19311, 7794, 7033, 2]
+// Dependencies: [19, 17, 19374, 5481, 21, 5327, 575, 5764, 12631, 14789, 10996, 5855, 1114, 4462, 5527, 7807, 6964, 6952, 7919, 15347, 19375, 19326, 19376, 12773, 19377, 12607, 19385, 19392, 7804, 7043, 2]
 // Exports: default
 
-// Module 19292 (ConjureProjectMoreSheet)
+// Module 19373 (ConjureProjectMoreSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef4454 from "module_4454" /* 4454 */;
-import UserUtils from "UserUtils" /* 5370 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import ConjureProjectIconDefault from "ConjureProjectIcon" /* 10975 */;
-import openConjureShareSheetDefault from "openConjureShareSheet" /* 12577 */;
-import useConjureProjectPeople from "useConjureProjectPeople" /* 12601 */;
-import conjureHomeProjectState from "conjureHomeProjectState" /* 14758 */;
-import showConjureMoveProjectSheetDefault from "showConjureMoveProjectSheet" /* 19304 */;
-import ConjureSettingsSheet from "ConjureSettingsSheet" /* 19311 */;
+import _modDef4462 from "module_4462" /* 4462 */;
+import UserUtils from "UserUtils" /* 5527 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import ConjureProjectIconDefault from "ConjureProjectIcon" /* 10996 */;
+import openConjureShareSheetDefault from "openConjureShareSheet" /* 12607 */;
+import useConjureProjectPeople from "useConjureProjectPeople" /* 12631 */;
+import conjureHomeProjectState from "conjureHomeProjectState" /* 14789 */;
+import showConjureMoveProjectSheetDefault from "showConjureMoveProjectSheet" /* 19385 */;
+import ConjureSettingsSheet from "ConjureSettingsSheet" /* 19392 */;
 import react from "react" /* 19 */;
-import conjureDesignFeedbackStore from "conjureDesignFeedbackStore" /* 19293 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5495 */;
+import conjureDesignFeedbackStore from "conjureDesignFeedbackStore" /* 19374 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5481 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -65,8 +65,8 @@ function MoreHeader(project) {
     let tmp7Result = null != result;
     const obj6 = { style: tmp.details, children: items2 };
     if (tmp7Result) {
-      const obj7 = { variant: "body-sm/normal", color: "text-subtle", children: intl.formatToPlainString(_modDef4454.VeeFz6, obj8) };
-      const Text = tmp2(5846).Text;
+      const obj7 = { variant: "body-sm/normal", color: "text-subtle", children: intl.formatToPlainString(_modDef4462.VeeFz6, obj8) };
+      const Text = tmp2(5855).Text;
       intl = tmp2(1114).intl;
       obj8 = { time: result };
       tmp7Result = tmp7(Text, obj7);
@@ -81,11 +81,11 @@ function MoreHeader(project) {
     let tmp7Result4 = null != creator;
     if (tmp7Result4) {
       const obj10 = { variant: "body-sm/normal", color: "text-subtle", lineClamp: 1, style: tmp.author, children: formatToPlainString(ThorDA, obj11) };
-      const Text2 = tmp2(5846).Text;
+      const Text2 = tmp2(5855).Text;
       const intl2 = tmp2(1114).intl;
       formatToPlainString = intl2.formatToPlainString;
       obj11 = { name: tmp2Result.getName(creator) };
-      ThorDA = tmp8(4454).ThorDA;
+      ThorDA = tmp8(4462).ThorDA;
       tmp2Result = UserUtils;
       tmp7Result4 = tmp7(Text2, obj10);
     }
@@ -105,7 +105,7 @@ function MoreRow(row) {
     const obj2 = {
       label: null,
       subLabel: null,
-      icon: closure_9(row(6954).TableRowIcon, obj4),
+      icon: closure_9(row(6964).TableRowIcon, obj4),
       value: null,
       disabled: null,
       onValueChange(arg0) {
@@ -117,7 +117,7 @@ function MoreRow(row) {
           row.onValueChange(arg0);
         }
     };
-    const TableSwitchRow = row(7797).TableSwitchRow;
+    const TableSwitchRow = row(7807).TableSwitchRow;
     obj4 = { IconComponent: row.IconComponent };
     ({ value: obj3.value, disabled: obj3.disabled } = row);
     return closure_9(TableSwitchRow, obj2);
@@ -130,14 +130,14 @@ function MoreRow(row) {
     let obj = {
       label: row.label,
       variant: str,
-      icon: closure_9(row(6954).TableRowIcon, obj7),
+      icon: closure_9(row(6964).TableRowIcon, obj7),
       onPress() {
           const obj = ActionSheetActionCreatorsDefault;
           obj.hideActionSheet(ConjureProjectMoreSheet_str);
           row.onPress();
         }
     };
-    const TableRow = row(6942).TableRow;
+    const TableRow = row(6952).TableRow;
     obj7 = { IconComponent: row.IconComponent, variant: str };
     return closure_9(TableRow, obj);
   }

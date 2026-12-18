@@ -1,30 +1,30 @@
-// Module ID: 13113
-// Function ID: 13114
+// Module ID: 13143
+// Function ID: 13144
 // Name: CheckpointTopServerStatsScreen
-// Dependencies: [17, 12838, 6258, 21, 5315, 575, 13081, 504, 6629, 1114, 3672, 13071, 13110, 6793, 13112, 13109, 10889, 13073, 13102, 13101, 13103, 2]
+// Dependencies: [17, 12868, 6268, 21, 5327, 575, 13111, 504, 6639, 1114, 3680, 13101, 13140, 6803, 13142, 13139, 10907, 13103, 13132, 13131, 13133, 2]
 // Exports: default
 
-// Module 13113 (CheckpointTopServerStatsScreen)
+// Module 13143 (CheckpointTopServerStatsScreen)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef3672 from "module_3672" /* 3672 */;
-import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6629 */;
-import GuildIcon from "GuildIcon" /* 6793 */;
-import ServerIcon from "ServerIcon" /* 10889 */;
-import CheckpointScreenDefault from "CheckpointScreen" /* 13071 */;
-import CheckpointTextDefault from "CheckpointText" /* 13073 */;
-import useIsCheckpointWide from "useIsCheckpointWide" /* 13081 */;
-import CheckpointCountUpStatNumberDefault from "CheckpointCountUpStatNumber" /* 13101 */;
-import CheckpointNumberUtils from "CheckpointNumberUtils" /* 13102 */;
-import CheckpointEmphasisDefault from "CheckpointEmphasis" /* 13103 */;
-import CheckpointGuildStatsDefault from "CheckpointGuildStats" /* 13109 */;
-import CheckpointRankTagDefault from "CheckpointRankTag" /* 13110 */;
-import CheckpointTruncatedTextDefault from "CheckpointTruncatedText" /* 13112 */;
-import CheckpointStore from "CheckpointStore" /* 12838 */;
-import CheckpointConstants from "CheckpointConstants" /* 6258 */;
+import _modDef3680 from "module_3680" /* 3680 */;
+import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6639 */;
+import GuildIcon from "GuildIcon" /* 6803 */;
+import ServerIcon from "ServerIcon" /* 10907 */;
+import CheckpointScreenDefault from "CheckpointScreen" /* 13101 */;
+import CheckpointTextDefault from "CheckpointText" /* 13103 */;
+import useIsCheckpointWide from "useIsCheckpointWide" /* 13111 */;
+import CheckpointCountUpStatNumberDefault from "CheckpointCountUpStatNumber" /* 13131 */;
+import CheckpointNumberUtils from "CheckpointNumberUtils" /* 13132 */;
+import CheckpointEmphasisDefault from "CheckpointEmphasis" /* 13133 */;
+import CheckpointGuildStatsDefault from "CheckpointGuildStats" /* 13139 */;
+import CheckpointRankTagDefault from "CheckpointRankTag" /* 13140 */;
+import CheckpointTruncatedTextDefault from "CheckpointTruncatedText" /* 13142 */;
+import CheckpointStore from "CheckpointStore" /* 12868 */;
+import CheckpointConstants from "CheckpointConstants" /* 6268 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size_mod from "module_2" /* 2 */;
 
 const GuildIconDefault = GuildIcon;
@@ -109,11 +109,11 @@ export default function CheckpointTopServerStatsScreen() {
   const checkpointTopPercent = getCheckpointTopPercent(prop);
   const intl = tmp5(1114).intl;
   let formatToPlainStringResult;
-  const stringResult = intl.string(_modDef3672["M+a+t1"]);
+  const stringResult = intl.string(_modDef3680["M+a+t1"]);
   if (null != checkpointTopPercent) {
     const intl2 = tmp5(1114).intl;
     const obj2 = { numDays: roundResult, percent: checkpointTopPercent };
-    formatToPlainStringResult = intl2.formatToPlainString(tmp2(3672).BRQODX, obj2);
+    formatToPlainStringResult = intl2.formatToPlainString(tmp2(3680).BRQODX, obj2);
   }
   const obj3 = { centered: tmp4, children: metroImportDefault(View, obj4) };
   const obj5 = { style: tmp4 ? tmp.wideSpotlightContainer : tmp.spotlightContainer, children: tmp14Result };
@@ -170,11 +170,11 @@ export default function CheckpointTopServerStatsScreen() {
           return closure_1_6(CheckpointEmphasisDefault, obj, arg1);
         }
     };
-    formatResult = intl4.format(tmp2(3672).sIDTV1, obj18);
+    formatResult = intl4.format(tmp2(3680).sIDTV1, obj18);
   } else {
     const intl3 = tmp5(1114).intl;
     const obj19 = { numDays: roundResult };
-    formatResult = intl3.format(tmp2(3672).nLCUQ4, obj19);
+    formatResult = intl3.format(tmp2(3680).nLCUQ4, obj19);
   }
   items6[2] = metroRequire(tmp2Result8, obj17);
   items4[1] = metroImportDefault(View, obj12);

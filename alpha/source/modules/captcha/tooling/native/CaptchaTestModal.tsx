@@ -1,20 +1,20 @@
-// Module ID: 18023
-// Function ID: 18024
+// Module ID: 18141
+// Function ID: 18142
 // Name: CaptchaTestModal
-// Dependencies: [5, 32, 19, 17, 21, 5315, 575, 18024, 18025, 6037, 5846, 1189, 7710, 5860, 5894, 6970, 7454, 1114, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5327, 575, 18142, 18143, 6046, 5855, 1189, 7720, 5869, 5903, 6980, 7464, 1114, 2]
 // Exports: default
 
-// Module 18023 (CaptchaTestModal)
+// Module 18141 (CaptchaTestModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import NavigatorHeader from "NavigatorHeader" /* 6970 */;
-import CaptchaTestUtils from "CaptchaTestUtils" /* 18024 */;
-import CaptchaTestActionCreators from "CaptchaTestActionCreators" /* 18025 */;
+import NavigatorHeader from "NavigatorHeader" /* 6980 */;
+import CaptchaTestUtils from "CaptchaTestUtils" /* 18142 */;
+import CaptchaTestActionCreators from "CaptchaTestActionCreators" /* 18143 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

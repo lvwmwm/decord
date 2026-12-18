@@ -1,21 +1,21 @@
-// Module ID: 19725
-// Function ID: 19726
+// Module ID: 19810
+// Function ID: 19811
 // Name: CreateThreadView
-// Dependencies: [5, 32, 19, 17, 8362, 10075, 1071, 21, 5315, 575, 10074, 8387, 7752, 7779, 1636, 7438, 10710, 6883, 19726, 7797, 1114, 19728, 7746, 13204, 13180, 13832, 11817, 1509, 1259, 5706, 5896, 1100, 11162, 19727, 5912, 2]
+// Dependencies: [5, 32, 19, 17, 8377, 10091, 1071, 21, 5327, 575, 10090, 8402, 7762, 7789, 1636, 7448, 10728, 6893, 19811, 7807, 1114, 19813, 7756, 13234, 13210, 13855, 11838, 1509, 1259, 5715, 5905, 1100, 11183, 19812, 5921, 2]
 
-// Module 19725 (CreateThreadView)
+// Module 19810 (CreateThreadView)
 import nativeDefault from "native" /* 575 */;
-import DraftStore from "DraftStore" /* 8362 */;
-import DraftActionCreatorsDefault from "DraftActionCreators" /* 8387 */;
-import SlowmodeStore from "SlowmodeStore" /* 10075 */;
-import useCreateThreadViewPropsDefault from "useCreateThreadViewProps" /* 11817 */;
+import DraftStore from "DraftStore" /* 8377 */;
+import DraftActionCreatorsDefault from "DraftActionCreators" /* 8402 */;
+import SlowmodeStore from "SlowmodeStore" /* 10091 */;
+import useCreateThreadViewPropsDefault from "useCreateThreadViewProps" /* 11838 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_3, errors, guild_id, navigation, v1;
@@ -58,7 +58,7 @@ function CreateThreadViewInner(threadSettingsDraft) {
   const screenIndex = threadSettingsDraft.screenIndex;
   const tmp = closure_15();
   const tmp3 = dependencyMap;
-  let obj = threadSettingsDraft(10074);
+  let obj = threadSettingsDraft(10090);
   const privateThreadMode = obj.usePrivateThreadMode(parentChannel);
   let obj2 = react;
   const items = [parentChannel.id];
@@ -118,7 +118,7 @@ function CreateThreadViewInner(threadSettingsDraft) {
   }, items1);
   let obj4 = { parentChannel, parentMessageId: threadSettingsDraft.parentMessageId, threadSettings: threadSettingsDraft, privateThreadMode, location: str, onThreadCreated: callback, useDefaultThreadName: true };
   str = threadSettingsDraft.location;
-  const tmp13 = parentChannel(11162);
+  const tmp13 = parentChannel(11183);
   if (str == null) {
     str = "(unknown)";
   }
@@ -250,17 +250,17 @@ function CreateThreadViewInner(threadSettingsDraft) {
   const callback1 = useCallback(function() {
     return closure_0(...arguments);
   }, items2);
-  const tmp12Result = parentChannel(7752);
-  const analyticsLocations = tmp12Result(tmp12(7779).CREATE_THREAD).analyticsLocations;
+  const tmp12Result = parentChannel(7762);
+  const analyticsLocations = tmp12Result(tmp12(7789).CREATE_THREAD).analyticsLocations;
   const tmp17 = parentChannel(1636)();
-  const insets = tmp12(7438)({ isKeyboardAwareOnAndroid: false, includeKeyboardHeight: true }).insets;
+  const insets = tmp12(7448)({ isKeyboardAwareOnAndroid: false, includeKeyboardHeight: true }).insets;
   const isForumLikeChannelResult = parentChannel.isForumLikeChannel();
   const ref = obj2.useRef(null);
   const ref1 = obj2.useRef(null);
   let tmp21 = null != threadSettingsDraft.parentMessageId;
   let obj5 = { value: analyticsLocations, children: items3 };
-  const AnalyticsLocationProvider = tmp2(7752).AnalyticsLocationProvider;
-  items3 = [closure_13(tmp12(10710), { absolute: true }), ];
+  const AnalyticsLocationProvider = tmp2(7762).AnalyticsLocationProvider;
+  items3 = [closure_13(tmp12(10728), { absolute: true }), ];
   const tmp24 = closure_6;
   let obj6 = { style: items4, children: items5 };
   items4 = [tmp.container, { marginBottom: insets.bottom - tmp17.bottom }];
@@ -269,20 +269,20 @@ function CreateThreadViewInner(threadSettingsDraft) {
   let obj8 = { style: tmp.containerContent, children: tmp22(tmp24, obj9) };
   obj9 = { style: tmp.options, children: items7 };
   let obj10 = { style: tmp.optionsInner, children: items6 };
-  const obj11 = { style: tmp.threadIconContainer, children: closure_13(tmp2(6883).ThreadIcon, { size: "lg" }) };
-  items6 = [closure_13(closure_6, obj11), closure_13(tmp12(19726), { ref: ref1, chatInputRef: ref, threadSettingsDraft, threadNameError: first, optional: tmp21 }), ];
+  const obj11 = { style: tmp.threadIconContainer, children: closure_13(tmp2(6893).ThreadIcon, { size: "lg" }) };
+  items6 = [closure_13(closure_6, obj11), closure_13(tmp12(19811), { ref: ref1, chatInputRef: ref, threadSettingsDraft, threadNameError: first, optional: tmp21 }), ];
   let tmp23Result = null;
   const tmp25 = closure_7;
   if (!isForumLikeChannelResult) {
     tmp23Result = null;
     if (null == threadSettingsDraft.parentMessageId) {
       tmp23Result = null;
-      if (privateThreadMode !== threadSettingsDraft(10074).PrivateThreadMode.Disabled) {
+      if (privateThreadMode !== threadSettingsDraft(10090).PrivateThreadMode.Disabled) {
         const obj12 = { style: tmp.optionPrivateThread, children: closure_13(TableSwitchRow, obj13) };
         obj13 = {
           start: true,
           end: true,
-          disabled: privateThreadMode !== threadSettingsDraft(10074).PrivateThreadMode.Enabled,
+          disabled: privateThreadMode !== threadSettingsDraft(10090).PrivateThreadMode.Enabled,
           label: intl.string(threadSettingsDraft(1114).t.F1zyvU),
           subLabel: intl2.string(threadSettingsDraft(1114).t.Wy5RIQ),
           value: tmp2Result.getIsPrivate(threadSettingsDraft, privateThreadMode),
@@ -295,10 +295,10 @@ function CreateThreadViewInner(threadSettingsDraft) {
                   }
                 }
         };
-        TableSwitchRow = tmp2(7797).TableSwitchRow;
+        TableSwitchRow = tmp2(7807).TableSwitchRow;
         intl = tmp2(1114).intl;
         intl2 = tmp2(1114).intl;
-        tmp2Result = threadSettingsDraft(10074);
+        tmp2Result = threadSettingsDraft(10090);
         tmp23Result = tmp23(tmp24, obj12);
       }
     }
@@ -311,7 +311,7 @@ function CreateThreadViewInner(threadSettingsDraft) {
     const obj15 = { style: tmp.border };
     items8 = [tmp23(tmp24, obj15), ];
     const obj16 = { channelId: parentChannel.id, messageId: threadSettingsDraft.parentMessageId };
-    items8[1] = closure_13(threadSettingsDraft(19728).ThreadCreationStarterMessage, obj16);
+    items8[1] = closure_13(threadSettingsDraft(19813).ThreadCreationStarterMessage, obj16);
     tmp22Result = tmp22(tmp24, obj14);
   }
   items7[1] = tmp22Result;
@@ -319,16 +319,16 @@ function CreateThreadViewInner(threadSettingsDraft) {
   let tmp23Result2 = null;
   if (parentChannel.rateLimitPerUser > 0) {
     const obj17 = { children: closure_13(tmp24, obj18) };
-    obj18 = { style: tmp.typingWrapper, children: closure_13(parentChannel(13204), obj19) };
-    const LayerScope = tmp2(7746).LayerScope;
+    obj18 = { style: tmp.typingWrapper, children: closure_13(parentChannel(13234), obj19) };
+    const LayerScope = tmp2(7756).LayerScope;
     obj19 = { channel: parentChannel, hasTypingText: false, slowmodeType: SlowmodeType.CreateThread };
     tmp23Result2 = tmp23(LayerScope, obj17);
   }
   items5[2] = tmp23Result2;
   const obj20 = { ref, channel: parentChannel, onJumpToPresent, screenIndex, secondaryTextFieldRef: ref1, threadCreationCallback: callback1 };
-  items5[3] = closure_13(parentChannel(13180), obj20);
+  items5[3] = closure_13(parentChannel(13210), obj20);
   const obj21 = { channelId: parentChannel.id };
-  items5[4] = closure_13(parentChannel(13832), obj21);
+  items5[4] = closure_13(parentChannel(13855), obj21);
   items3[1] = closure_14(tmp24, obj6);
   return closure_14(AnalyticsLocationProvider, obj5);
 }

@@ -1,14 +1,14 @@
-// Module ID: 19672
-// Function ID: 19673
+// Module ID: 19756
+// Function ID: 19757
 // Name: useConjureNativeHomeCreate
-// Dependencies: [32, 5, 19, 7892, 19613, 19652, 19673, 19674, 6037, 2]
+// Dependencies: [32, 5, 19, 7905, 19697, 19736, 19757, 19758, 6046, 2]
 // Exports: default
 
-// Module 19672 (useConjureNativeHomeCreate)
+// Module 19756 (useConjureNativeHomeCreate)
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
-import ConjureChatStore from "ConjureChatStore" /* 7892 */;
+import ConjureChatStore from "ConjureChatStore" /* 7905 */;
 import size from "module_2" /* 2 */;
 
 let describeConjurePromptCreateFailure, ref, ref2, text;
@@ -80,12 +80,12 @@ export default function useConjureNativeHomeCreate(guildId) {
       function whenFirstPromptShown(value) {
         closure_0 = value;
         const promise = new Promise((fn) => {
-          const f148609 = (role) => "user" === role.role;
+          const f149112 = (role) => "user" === role.role;
           closure_0 = fn;
           function check() {
             const messages = ref2.getMessages(closure_0);
             obj = ref2;
-            if (messages.some(f148609)) {
+            if (messages.some(f149112)) {
               obj.removeChangeListener(check);
               const _clearTimeout = clearTimeout;
               clearTimeout(timerId);
@@ -100,7 +100,7 @@ export default function useConjureNativeHomeCreate(guildId) {
           obj = closure_1_6;
           closure_1_6.addChangeListener(check);
           let messages = closure_1_6.getMessages(closure_0);
-          if (messages.some(f148609)) {
+          if (messages.some(f149112)) {
             obj.removeChangeListener(check);
             let _clearTimeout = clearTimeout;
             clearTimeout(timerId);

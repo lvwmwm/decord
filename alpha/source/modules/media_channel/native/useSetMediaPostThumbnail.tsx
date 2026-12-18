@@ -1,15 +1,16 @@
-// Module ID: 11580
-// Function ID: 11581
+// Module ID: 11601
+// Function ID: 11602
 // Name: useSetMediaPostThumbnail
-// Dependencies: [19, 8362, 8369, 563, 6655, 10077, 5755, 2]
+// Dependencies: [19, 8377, 8384, 563, 6665, 10093, 7789, 5764, 2]
 // Exports: default
 
-// Module 11580 (useSetMediaPostThumbnail)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
-import DraftStore from "DraftStore" /* 8362 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10077 */;
+// Module 11601 (useSetMediaPostThumbnail)
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7789 */;
+import DraftStore from "DraftStore" /* 8377 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10093 */;
 import react from "react" /* 19 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8369 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8384 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -53,7 +54,7 @@ export default function useSetMediaPostThumbnail(arg0, arg1) {
       let tmp4 = null != stateFromStores;
       if (tmp4) {
         let id2;
-        const id = tmp25.id;
+        const id = tmp27.id;
         if (closure_1 != null) {
           id2 = tmp.id;
         }
@@ -75,8 +76,9 @@ export default function useSetMediaPostThumbnail(arg0, arg1) {
       if (closure_1 != null) {
         id3 = tmp.id;
       }
-      const obj2 = { thumbnail: !flag, spoiler: false };
-      update(closure_0, id3, DraftType.ChannelMessage, obj2);
+      const ChannelMessage = DraftType.ChannelMessage;
+      const obj2 = { thumbnail: !flag, spoiler: false, location: AnalyticsLocationDefault.CHANNEL_UPLOAD_PREVIEW };
+      update(closure_0, id3, ChannelMessage, obj2);
       const obj3 = ActionSheetActionCreatorsDefault;
       obj3.hideActionSheet();
     }

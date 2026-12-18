@@ -1,15 +1,15 @@
-// Module ID: 10070
-// Function ID: 10071
+// Module ID: 10086
+// Function ID: 10087
 // Name: application_commands/ApplicationCommandBuiltIns
-// Dependencies: [5257, 1391, 6815, 2125, 8398, 1114, 5943, 10071, 8105, 6148, 2]
+// Dependencies: [5269, 1391, 6825, 2125, 8413, 1114, 5952, 10087, 8119, 6158, 2]
 
-// Module 10070 (application_commands/ApplicationCommandBuiltIns)
+// Module 10086 (application_commands/ApplicationCommandBuiltIns)
 import Server from "Server" /* 2125 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6148 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6815 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8105 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8398 */;
-import RelationshipStore from "RelationshipStore" /* 5257 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6158 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6825 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8119 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8413 */;
+import RelationshipStore from "RelationshipStore" /* 5269 */;
 import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
 
@@ -33,7 +33,7 @@ let obj = {
     let intl4;
     channel = channel.channel;
     if (null != channel) {
-      const obj4 = channel(5943);
+      const obj4 = channel(5952);
       const channelName = obj4.computeChannelName(channel, UserStore, RelationshipStore);
       const intl5 = channel(1114).intl;
       const obj2 = { name: channelName };
@@ -69,8 +69,8 @@ let obj = {
             }
           }
       };
-      const openLeaveGroupDMConfirmationAlert = channel(10071).openLeaveGroupDMConfirmationAlert;
-      channel(10071);
+      const openLeaveGroupDMConfirmationAlert = channel(10087).openLeaveGroupDMConfirmationAlert;
+      channel(10087);
       intl3 = tmp5(1114).intl;
       intl4 = tmp5(1114).intl;
       const result = openLeaveGroupDMConfirmationAlert(obj6);

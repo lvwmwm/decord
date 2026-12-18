@@ -1,11 +1,11 @@
-// Module ID: 10047
-// Function ID: 10048
+// Module ID: 10063
+// Function ID: 10064
 // Name: CircleWithCutoutUtils
-// Dependencies: [19, 21, 8189, 2]
+// Dependencies: [19, 21, 8204, 2]
 // Exports: default, getBadgeLeft, getBadgeTop, getCutoutCenterX, getCutoutCenterY
 
-// Module 10047 (CircleWithCutoutUtils)
-import inlineStyles from "inlineStyles" /* 8189 */;
+// Module 10063 (CircleWithCutoutUtils)
+import inlineStyles from "inlineStyles" /* 8204 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size_mod from "module_2" /* 2 */;

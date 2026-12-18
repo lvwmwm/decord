@@ -1,12 +1,12 @@
-// Module ID: 16073
-// Function ID: 16074
+// Module ID: 16196
+// Function ID: 16197
 // Name: useUserProfileGameFriendApplicationIds
-// Dependencies: [19, 5257, 1391, 504, 16006, 2]
+// Dependencies: [19, 5269, 1391, 504, 16130, 2]
 // Exports: useUserProfileGameFriendApplicationIds
 
-// Module 16073 (useUserProfileGameFriendApplicationIds)
+// Module 16196 (useUserProfileGameFriendApplicationIds)
 import react from "react" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5257 */;
+import RelationshipStore from "RelationshipStore" /* 5269 */;
 import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
 

@@ -1,14 +1,14 @@
-// Module ID: 18814
-// Function ID: 18815
+// Module ID: 18891
+// Function ID: 18892
 // Name: GuildsBarDnDStore
-// Dependencies: [6182, 1261, 1661, 1266, 1245, 5231, 2]
+// Dependencies: [6192, 1261, 1661, 1266, 1245, 5243, 2]
 // Exports: useFolderBGHeightOffset, useItemDragState
 
-// Module 18814 (GuildsBarDnDStore)
+// Module 18891 (GuildsBarDnDStore)
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import react_native from "react-native" /* 1266 */;
-import _slicedToArray from "_slicedToArray" /* 5231 */;
-import SortedGuildStore from "SortedGuildStore" /* 6182 */;
+import _slicedToArray from "_slicedToArray" /* 5243 */;
+import SortedGuildStore from "SortedGuildStore" /* 6192 */;
 import module_1261 from "module_1261" /* 1261 */;
 import size from "module_2" /* 2 */;
 
@@ -37,7 +37,7 @@ const withEqualityFn = module_1261.createWithEqualityFn((arg0, arg1) => {
     dragDropInProgress: obj4.makeMutable(false),
     listInsets: obj5.makeMutable({ start: 0, end: 0 }),
     scrollPosition: obj6.makeMutable(0),
-    windowSize: true,
+    windowSize: false,
     setStateShallow(obj) {
       closure_0 = obj;
       const tmp = closure_1();
@@ -77,7 +77,7 @@ const withEqualityFn = module_1261.createWithEqualityFn((arg0, arg1) => {
       } else {
         const obj4 = dropSpecs(tmp2[3]);
         obj4.batchUpdates(() => {
-          const obj = { dropSpecs, dragSpecs: "t", overSpecs: "push" };
+          const obj = { dropSpecs, dragSpecs: "t", overSpecs: "AnalyticEvents" };
           return dropSpecs(obj);
         });
         const _clearTimeout = clearTimeout;

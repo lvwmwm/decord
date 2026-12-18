@@ -1,17 +1,17 @@
-// Module ID: 7821
-// Function ID: 7822
+// Module ID: 7831
+// Function ID: 7832
 // Name: isAccessibleChannelOrThreadPath
-// Dependencies: [5, 5500, 5167, 5222, 5179, 1071, 5173, 7822, 7824, 7833, 7836, 7846, 7848, 7849, 7854, 7856, 7857, 7858, 10749, 1258, 10907, 8105, 15349, 2]
+// Dependencies: [5, 5502, 5179, 5234, 5191, 1071, 5185, 7832, 7834, 7843, 7846, 7856, 7861, 7862, 7867, 7869, 7870, 7871, 10767, 1258, 10925, 8119, 15378, 2]
 // Exports: default
 
-// Module 7821 (isAccessibleChannelOrThreadPath)
+// Module 7831 (isAccessibleChannelOrThreadPath)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildOnboardingStore from "GuildOnboardingStore" /* 5500 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import GuildRoleStore from "GuildRoleStore" /* 5222 */;
-import GuildStore from "GuildStore" /* 5179 */;
+import GuildOnboardingStore from "GuildOnboardingStore" /* 5502 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import GuildRoleStore from "GuildRoleStore" /* 5234 */;
+import GuildStore from "GuildStore" /* 5191 */;
 import Constants from "Constants" /* 1071 */;
-import ChannelConstants from "ChannelConstants" /* 5173 */;
+import ChannelConstants from "ChannelConstants" /* 5185 */;
 import size from "module_2" /* 2 */;
 
 let id, obj11;

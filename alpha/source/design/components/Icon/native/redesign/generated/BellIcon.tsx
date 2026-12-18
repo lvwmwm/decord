@@ -1,14 +1,14 @@
-// Module ID: 9358
-// Function ID: 9359
+// Module ID: 9374
+// Function ID: 9375
 // Name: BellIcon
-// Dependencies: [19, 21, 575, 6041, 8536, 2]
+// Dependencies: [19, 21, 575, 6050, 8551, 2]
 // Exports: BellIcon
 
-// Module 9358 (BellIcon)
+// Module 9374 (BellIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6041 */;
-import AssetRegistry from "AssetRegistry" /* 8536 */;
+import BaseIconImage2 from "BaseIconImage" /* 6050 */;
+import AssetRegistry from "AssetRegistry" /* 8551 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

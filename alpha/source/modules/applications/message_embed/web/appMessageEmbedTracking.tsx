@@ -1,10 +1,10 @@
-// Module ID: 15427
-// Function ID: 15428
+// Module ID: 15456
+// Function ID: 15457
 // Name: appMessageEmbedTracking
-// Dependencies: [19, 1071, 1259, 15428, 15429, 2]
+// Dependencies: [19, 1071, 1259, 15457, 15458, 2]
 // Exports: trackAppEmbedClick, trackAppEmbedLinkSent, trackAppEmbedViewed, useTrackAppEmbedViewed
 
-// Module 15427 (appMessageEmbedTracking)
+// Module 15456 (appMessageEmbedTracking)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import react from "react" /* 19 */;

@@ -1,39 +1,39 @@
-// Module ID: 19227
-// Function ID: 19228
+// Module ID: 19305
+// Function ID: 19306
 // Name: ConjureChatScene
-// Dependencies: [5, 32, 19, 17, 2126, 7950, 7904, 5495, 7962, 7912, 5507, 21, 5315, 575, 1508, 19228, 1636, 19229, 1650, 1714, 504, 19230, 7899, 10914, 7753, 10941, 19231, 19232, 15328, 19234, 19235, 5510, 19236, 6037, 5496, 19237, 10951, 10956, 1661, 19238, 19240, 5857, 5863, 7980, 7935, 19242, 19248, 5755, 10912, 1114, 4454, 17383, 19249, 6036, 19251, 19252, 19254, 19284, 7915, 14848, 14855, 1509, 19285, 19287, 19292, 19372, 10920, 19374, 19375, 9195, 10710, 5846, 5860, 19394, 19414, 19416, 19418, 19427, 10958, 19269, 19435, 5488, 5487, 6976, 2]
+// Dependencies: [5, 32, 19, 17, 2126, 7964, 7917, 5481, 7976, 7925, 5509, 21, 5327, 575, 1508, 19306, 1636, 19307, 1650, 1714, 504, 19308, 7912, 10932, 7763, 10959, 19309, 19310, 15357, 19312, 19313, 5512, 19314, 6046, 5482, 19315, 10969, 10974, 1661, 19316, 19318, 5866, 5872, 7994, 7949, 19320, 19326, 5764, 10930, 1114, 4462, 17501, 19327, 6045, 19329, 19330, 19332, 19365, 7928, 14879, 14886, 1509, 19366, 19368, 19373, 19453, 10938, 19455, 19456, 9211, 10728, 5855, 5869, 19479, 19499, 19501, 19503, 19512, 10979, 19348, 19520, 5473, 5472, 6986, 2]
 // Exports: default
 
-// Module 19227 (ConjureChatScene)
+// Module 19305 (ConjureChatScene)
 import nativeDefault from "native" /* 575 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5487 */;
-import RootNavigationRef from "RootNavigationRef" /* 5488 */;
-import FramesConstants from "FramesConstants" /* 5507 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5755 */;
-import spring_spring from "spring/spring" /* 5857 */;
-import useNavigatorBackPressHandler from "useNavigatorBackPressHandler" /* 6976 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7899 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7915 */;
-import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7980 */;
-import ConjureRemixSheet from "ConjureRemixSheet" /* 10912 */;
-import ConjureRemix from "ConjureRemix" /* 10914 */;
-import restartFrames from "restartFrames" /* 14855 */;
-import conjureStandaloneScenes from "conjureStandaloneScenes" /* 19235 */;
-import conjurePreviewTargets from "conjurePreviewTargets" /* 19238 */;
-import ConjureHistorySheet from "ConjureHistorySheet" /* 19254 */;
-import ConjureProjectMoreSheet from "ConjureProjectMoreSheet" /* 19292 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5472 */;
+import RootNavigationRef from "RootNavigationRef" /* 5473 */;
+import FramesConstants from "FramesConstants" /* 5509 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5764 */;
+import spring_spring from "spring/spring" /* 5866 */;
+import useNavigatorBackPressHandler from "useNavigatorBackPressHandler" /* 6986 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7912 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7928 */;
+import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7994 */;
+import ConjureRemixSheet from "ConjureRemixSheet" /* 10930 */;
+import ConjureRemix from "ConjureRemix" /* 10932 */;
+import restartFrames from "restartFrames" /* 14886 */;
+import conjureStandaloneScenes from "conjureStandaloneScenes" /* 19313 */;
+import conjurePreviewTargets from "conjurePreviewTargets" /* 19316 */;
+import ConjureHistorySheet from "ConjureHistorySheet" /* 19332 */;
+import ConjureProjectMoreSheet from "ConjureProjectMoreSheet" /* 19373 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AppStateStore from "AppStateStore" /* 2126 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7950 */;
-import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7904 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5495 */;
-import ConjureLastPublishStatusStore from "ConjureLastPublishStatusStore" /* 7962 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7912 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7964 */;
+import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7917 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5481 */;
+import ConjureLastPublishStatusStore from "ConjureLastPublishStatusStore" /* 7976 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7925 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5315 */;
+import createStyles from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 const ConjureRemixSheetDefault = ConjureRemixSheet;
@@ -49,7 +49,7 @@ let metroImportDefault;
 let metroRequire;
 let tmp2;
 let unpackModuleId;
-const springPresets = tmp2(5863);
+const springPresets = tmp2(5872);
 function isShowingProject(arg0, isFocused) {
   let findLastResult;
   let index;

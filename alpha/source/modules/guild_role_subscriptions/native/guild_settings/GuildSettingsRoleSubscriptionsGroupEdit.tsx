@@ -1,14 +1,14 @@
-// Module ID: 21145
-// Function ID: 21146
+// Module ID: 21191
+// Function ID: 21192
 // Name: GuildSettingsRoleSubscriptionsGroupEdit
-// Dependencies: [5, 32, 19, 17, 1367, 21, 1508, 17521, 21146, 21079, 7438, 21147, 12, 6970, 8007, 1114, 6036, 575, 21149, 21153, 21158, 2]
+// Dependencies: [5, 32, 19, 17, 1367, 21, 1508, 17639, 21192, 21125, 7448, 21193, 12, 6980, 8021, 1114, 6045, 575, 21195, 21199, 21204, 2]
 // Exports: default
 
-// Module 21145 (GuildSettingsRoleSubscriptionsGroupEdit)
+// Module 21191 (GuildSettingsRoleSubscriptionsGroupEdit)
 import react_native from "react-native" /* 17 */;
 import ApplicationConstants from "ApplicationConstants" /* 1367 */;
-import ToastUtils from "ToastUtils" /* 6036 */;
-import GuildSettingsRoleSubscriptionContainerDefault from "GuildSettingsRoleSubscriptionContainer" /* 21158 */;
+import ToastUtils from "ToastUtils" /* 6045 */;
+import GuildSettingsRoleSubscriptionContainerDefault from "GuildSettingsRoleSubscriptionContainer" /* 21204 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

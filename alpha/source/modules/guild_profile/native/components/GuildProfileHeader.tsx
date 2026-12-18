@@ -1,25 +1,25 @@
-// Module ID: 9479
-// Function ID: 9480
+// Module ID: 9495
+// Function ID: 9496
 // Name: GuildProfileHeader
-// Dependencies: [19, 17, 2198, 502, 5228, 9480, 21, 5315, 575, 504, 5960, 11, 5188, 9481, 9482, 6037, 5755, 9100, 6793, 5846, 6951, 9483, 1114, 2]
+// Dependencies: [19, 17, 2198, 502, 5240, 9496, 21, 5327, 575, 504, 5969, 11, 5200, 9497, 9498, 6046, 5764, 9116, 6803, 5855, 6961, 9499, 1114, 2]
 // Exports: default
 
-// Module 9479 (GuildProfileHeader)
+// Module 9495 (GuildProfileHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5188 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6037 */;
-import transitionToGuild from "transitionToGuild" /* 9100 */;
-import GuildBadgeConstants from "GuildBadgeConstants" /* 9480 */;
-import GuildTraits from "GuildTraits" /* 9481 */;
-import BadgeCategory from "BadgeCategory" /* 9482 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5200 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6046 */;
+import transitionToGuild from "transitionToGuild" /* 9116 */;
+import GuildBadgeConstants from "GuildBadgeConstants" /* 9496 */;
+import GuildTraits from "GuildTraits" /* 9497 */;
+import BadgeCategory from "BadgeCategory" /* 9498 */;
 import react from "react" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2198 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 5228 */;
+import GuildMemberStore from "GuildMemberStore" /* 5240 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size_mod from "module_2" /* 2 */;
 
 let c10;

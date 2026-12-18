@@ -1,11 +1,11 @@
-// Module ID: 8702
-// Function ID: 8703
-// Dependencies: [2186, 2182, 6114, 2]
+// Module ID: 8717
+// Function ID: 8718
+// Dependencies: [2186, 2182, 6123, 2]
 // Exports: getPriceString
 
-// Module 8702
+// Module 8717
 import PremiumUtils from "PremiumUtils" /* 2182 */;
-import PriceUtils from "PriceUtils" /* 6114 */;
+import PriceUtils from "PriceUtils" /* 6123 */;
 import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2186 */;
 import size from "module_2" /* 2 */;
 
@@ -31,7 +31,7 @@ export function getPriceString(hasAnyPremiumGroup, arg1) {
           const tmp2 = require;
           if (tmp) {
             ({ interval, intervalCount } = value);
-            const tmp2Result = tmp2(6114);
+            const tmp2Result = tmp2(6123);
             return tmp2Result.formatRate(formatPriceResult, interval, intervalCount);
           } else {
             return formatPriceResult;

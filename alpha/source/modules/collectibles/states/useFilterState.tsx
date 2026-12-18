@@ -1,28 +1,28 @@
-// Module ID: 18244
-// Function ID: 18245
+// Module ID: 18356
+// Function ID: 18357
 // Name: useFilterState
-// Dependencies: [5, 19, 1073, 1076, 1077, 560, 5917, 1341, 18245, 17304, 2]
+// Dependencies: [5, 19, 1073, 1076, 1077, 560, 5926, 1341, 18357, 17422, 2]
 // Exports: useFilterStateSubscription
 
-// Module 18244 (useFilterState)
+// Module 18356 (useFilterState)
 import CollectibleSearchSortType from "CollectibleSearchSortType" /* 1076 */;
 import CollectibleSearchSortDirection from "CollectibleSearchSortDirection" /* 1077 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import module_560 from "module_560" /* 560 */;
-import combine from "combine" /* 5917 */;
+import combine from "combine" /* 5926 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, c6, c7, state;
+let _require, c6, c7;
 
 let closure_4;
 let hasOwnProperty;
 let set;
 let set1;
 let set2;
-function fromFilterStateToRequestBody(itemTypeFilters, arg1) {
+function fromFilterStateToRequestBody(state, arg1) {
   let colorFilters;
   let offerEligible;
   let orbEligible;
@@ -32,9 +32,9 @@ function fromFilterStateToRequestBody(itemTypeFilters, arg1) {
   let substr;
   let themeFilters;
   let thirdPartyOnly;
-  ({ thirdPartyOnly, sort, searchQuery } = itemTypeFilters);
-  const obj = { item_types: Array.from(itemTypeFilters.itemTypeFilters), colors: Array.from(colorFilters), themes: Array.from(themeFilters), orbs_eligible: orbEligible || undefined, is_first_party: !thirdPartyOnly && undefined, promotion_filter: offerEligible || undefined, offset: queryPageOffset, limit: queryPageSize, sort_type: sort.sortType, sort_direction: sort.sortDirection, search: substr, include_unpublished: arg1 || undefined, published_collections_only: true };
-  ({ colorFilters, themeFilters, orbEligible, offerEligible, queryPageSize, queryPageOffset } = itemTypeFilters);
+  ({ thirdPartyOnly, sort, searchQuery } = state);
+  const obj = { item_types: Array.from(state.itemTypeFilters), colors: Array.from(colorFilters), themes: Array.from(themeFilters), orbs_eligible: orbEligible || undefined, is_first_party: !thirdPartyOnly && undefined, promotion_filter: offerEligible || undefined, offset: queryPageOffset, limit: queryPageSize, sort_type: sort.sortType, sort_direction: sort.sortDirection, search: substr, include_unpublished: arg1 || undefined, published_collections_only: true };
+  ({ colorFilters, themeFilters, orbEligible, offerEligible, queryPageSize, queryPageOffset } = state);
   substr = undefined;
   if ("" !== searchQuery) {
     substr = searchQuery.slice(0, hasOwnProperty);

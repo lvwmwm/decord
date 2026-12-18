@@ -1,18 +1,18 @@
-// Module ID: 20375
-// Function ID: 20376
+// Module ID: 20459
+// Function ID: 20460
 // Name: useVoicePanelDockPIPStream
-// Dependencies: [5505, 5907, 502, 5167, 20376, 1071, 5519, 504, 5908, 2]
+// Dependencies: [5507, 5916, 502, 5179, 20460, 1071, 5521, 504, 5917, 2]
 // Exports: default
 
-// Module 20375 (useVoicePanelDockPIPStream)
+// Module 20459 (useVoicePanelDockPIPStream)
 import Constants from "Constants" /* 1071 */;
-import CallConstants from "CallConstants" /* 5519 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5908 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5505 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5907 */;
+import CallConstants from "CallConstants" /* 5521 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5917 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5507 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5916 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import VoicePanelDockPIPWatchPromptStore from "VoicePanelDockPIPWatchPromptStore" /* 20376 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import VoicePanelDockPIPWatchPromptStore from "VoicePanelDockPIPWatchPromptStore" /* 20460 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

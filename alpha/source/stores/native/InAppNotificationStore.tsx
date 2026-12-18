@@ -1,40 +1,40 @@
-// Module ID: 11012
-// Function ID: 11013
+// Module ID: 11033
+// Function ID: 11034
 // Name: InAppNotificationStore
-// Dependencies: [5166, 5505, 11013, 7702, 8429, 1234, 5167, 5179, 11014, 5504, 5219, 5161, 1391, 1071, 8626, 8624, 2177, 12, 11015, 11017, 6017, 6712, 11018, 5634, 6255, 11030, 11031, 11033, 11022, 11034, 11036, 5891, 5143, 1198, 11037, 5706, 11, 504, 572, 2]
+// Dependencies: [5178, 5507, 11034, 7712, 8444, 1234, 5179, 5191, 11035, 5506, 5231, 5173, 1391, 1071, 8641, 8639, 2177, 12, 11036, 11038, 6026, 6722, 11039, 5639, 6265, 11051, 11052, 11054, 11043, 11055, 11057, 5900, 5155, 1198, 11058, 5715, 11, 504, 572, 2]
 
-// Module 11012 (InAppNotificationStore)
+// Module 11033 (InAppNotificationStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _modDef2177 from "module_2177" /* 2177 */;
-import ExternalPipDefault from "ExternalPip" /* 5634 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5706 */;
-import SpoilerChannelUtils from "SpoilerChannelUtils" /* 6017 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6255 */;
-import isSystemMessageDefault from "isSystemMessage" /* 6712 */;
-import LastMentionTimestampStore from "LastMentionTimestampStore" /* 7702 */;
-import GuildAntiRaidUtils from "GuildAntiRaidUtils" /* 8624 */;
-import GuildAntiRaidTypes from "GuildAntiRaidTypes" /* 8626 */;
-import RestrictedScheduleNotificationUtils from "RestrictedScheduleNotificationUtils" /* 11015 */;
-import MessageUtils from "MessageUtils" /* 11017 */;
-import NotificationTextUtils from "NotificationTextUtils" /* 11018 */;
-import isChannelFocused from "isChannelFocused" /* 11022 */;
-import useFormattedMessagePreview from "useFormattedMessagePreview" /* 11030 */;
-import InAppNotificationUtils from "InAppNotificationUtils" /* 11031 */;
-import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 11033 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5166 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5505 */;
-import GuildIncidentsStore from "GuildIncidentsStore" /* 11013 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8429 */;
+import ExternalPipDefault from "ExternalPip" /* 5639 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5715 */;
+import SpoilerChannelUtils from "SpoilerChannelUtils" /* 6026 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6265 */;
+import isSystemMessageDefault from "isSystemMessage" /* 6722 */;
+import LastMentionTimestampStore from "LastMentionTimestampStore" /* 7712 */;
+import GuildAntiRaidUtils from "GuildAntiRaidUtils" /* 8639 */;
+import GuildAntiRaidTypes from "GuildAntiRaidTypes" /* 8641 */;
+import RestrictedScheduleNotificationUtils from "RestrictedScheduleNotificationUtils" /* 11036 */;
+import MessageUtils from "MessageUtils" /* 11038 */;
+import NotificationTextUtils from "NotificationTextUtils" /* 11039 */;
+import isChannelFocused from "isChannelFocused" /* 11043 */;
+import useFormattedMessagePreview from "useFormattedMessagePreview" /* 11051 */;
+import InAppNotificationUtils from "InAppNotificationUtils" /* 11052 */;
+import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 11054 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5178 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5507 */;
+import GuildIncidentsStore from "GuildIncidentsStore" /* 11034 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8444 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
-import ChannelStore from "ChannelStore" /* 5167 */;
-import GuildStore from "GuildStore" /* 5179 */;
-import NotificationSettingsStore from "NotificationSettingsStore" /* 11014 */;
-import ReadStateStore from "ReadStateStore" /* 5504 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5219 */;
-import UserRequiredActionStore from "UserRequiredActionStore" /* 5161 */;
+import ChannelStore from "ChannelStore" /* 5179 */;
+import GuildStore from "GuildStore" /* 5191 */;
+import NotificationSettingsStore from "NotificationSettingsStore" /* 11035 */;
+import ReadStateStore from "ReadStateStore" /* 5506 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5231 */;
+import UserRequiredActionStore from "UserRequiredActionStore" /* 5173 */;
 import UserStore from "UserStore" /* 1391 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -46,16 +46,16 @@ let closure_17;
 let closure_18;
 let closure_19;
 let tmp;
-const playInAppMessageSound = tmp(11037);
+const playInAppMessageSound = tmp(11058);
 function handleAlertMessage() {
   let channel;
   let guild;
   let obj4;
   let tmpResult3;
   let tmpResult4;
-  let obj = guild(11018);
+  let obj = guild(11039);
   if (obj.allowInAppNotifications()) {
-    const tmpResult = guild(11034);
+    const tmpResult = guild(11055);
     const result = tmpResult.shouldShowRaidInAppNotification();
     const guildId = result.guildId;
     if (result.show) {
@@ -64,7 +64,7 @@ function handleAlertMessage() {
         if (null == guild) {
           return false;
         } else {
-          channel = ChannelStore.getChannel(channel(11036)(guild));
+          channel = ChannelStore.getChannel(channel(11057)(guild));
           if (null == channel) {
             return false;
           } else if (SelectedChannelStore.getChannelId() === channel.id) {
@@ -90,8 +90,8 @@ function handleAlertMessage() {
                 guild,
                 inAppNotificationId: tmpResult4.generateInAppNotificationId()
               };
-              tmpResult3 = guild(11031);
-              tmpResult4 = guild(11031);
+              tmpResult3 = guild(11052);
+              tmpResult4 = guild(11052);
               handleEnqueueNotification(obj3);
             }
           }
@@ -317,7 +317,7 @@ let obj3 = {
         if (!optimistic) {
           const tmpResult8 = NotificationTextUtils;
           if (tmpResult8.allowInAppNotifications()) {
-            const tmp3Result = tmp3(5634);
+            const tmp3Result = tmp3(5639);
             if (!tmp3Result.isEnabled()) {
               if (!ChannelRTCStore.getChatOpen(channel_id)) {
                 const tmpResult9 = NotificationTextUtils;
@@ -419,11 +419,11 @@ let obj3 = {
       tmp = tmp4;
     }
     if (tmp) {
-      obj2 = channelId(11031);
+      obj2 = channelId(11052);
       const result = obj2.extractMetadataFromNotification(_null);
       ({ guildId, channelId: channelId2, messageId: messageId2 } = result);
       const obj4 = { type: _null.type, guild_id: guildId, channel_id: channelId2, message_id: messageId2, dismiss_reason: "message_acked", in_app_notification_id: _null.inAppNotificationId };
-      const obj3 = messageId(5706);
+      const obj3 = messageId(5715);
       obj3.trackWithMetadata(constants.IN_APP_NOTIFICATION_DISMISSED, obj4);
     }
     obj2.removeAll(function predicate(type) {
@@ -464,9 +464,9 @@ let obj3 = {
     if (null != message) {
       if (null != message.reactions) {
         if (null != emoji) {
-          const obj13 = emoji(11018);
+          const obj13 = emoji(11039);
           if (obj13.allowInAppNotifications()) {
-            const tmp20Result = emoji(5891);
+            const tmp20Result = emoji(5900);
             let tryParseChannelPathResult = tmp20Result.tryParseChannelPath(tmp);
             if (tryParseChannelPathResult == null) {
               tryParseChannelPathResult = { channelId: null, guildId: null };
@@ -474,7 +474,7 @@ let obj3 = {
             ({ channelId, guildId } = tryParseChannelPathResult);
             if (null != channelId) {
               if (null != guildId) {
-                const ReactionNotifications = tmp20(5143).ReactionNotifications;
+                const ReactionNotifications = tmp20(5155).ReactionNotifications;
                 const setting = ReactionNotifications.getSetting();
                 if (setting === emoji(1198).ReactionNotificationType.NOTIFICATIONS_DISABLED) {
                   return false;
@@ -487,9 +487,9 @@ let obj3 = {
                     type1 = channel.type;
                   }
                   let result = null != type1 && channel.type === constants2.GUILD_ANNOUNCEMENT;
-                  const isReactionMilestoneNotification = emoji(11031).isReactionMilestoneNotification;
+                  const isReactionMilestoneNotification = emoji(11052).isReactionMilestoneNotification;
                   const reactions = message.reactions;
-                  emoji(11031);
+                  emoji(11052);
                   if (channel != null) {
                     type = channel.type;
                   }
@@ -502,14 +502,14 @@ let obj3 = {
                     const obj3 = ExternalPipDefault;
                     if (!obj3.isEnabled()) {
                       if (!ChannelRTCStore.getChatOpen(channelId)) {
-                        const tmp20Result9 = emoji(11018);
+                        const tmp20Result9 = emoji(11039);
                         const result1 = tmp20Result9.shouldIncludeSelectedChannel();
                         let obj = { message, channel, reactor: user, includeSelectedChannel: result1 };
-                        const tmp20Result10 = emoji(11018);
+                        const tmp20Result10 = emoji(11039);
                         if (tmp20Result10.shouldNotifyForReaction(obj)) {
-                          const tmp20Result11 = emoji(6255);
+                          const tmp20Result11 = emoji(6265);
                           const messageRecord = tmp20Result11.createMessageRecord(message);
-                          const tmp20Result12 = emoji(11030);
+                          const tmp20Result12 = emoji(11051);
                           if (tmp20Result12.isMessageContentPreviewable(messageRecord)) {
                             const reactions1 = message.reactions;
                             const found = reactions1.find((emoji) => emoji.emoji.id === emoji.id && null != tmp.id || emoji.emoji.name === tmp.name);
@@ -536,8 +536,8 @@ let obj3 = {
                               reaction: found,
                               inAppNotificationId: tmp20Result14.generateInAppNotificationId()
                             };
-                            tmp20Result13 = emoji(11031);
-                            tmp20Result14 = emoji(11031);
+                            tmp20Result13 = emoji(11052);
+                            tmp20Result14 = emoji(11052);
                             handleEnqueueNotification(obj2);
                           } else {
                             return false;
@@ -719,7 +719,7 @@ let obj3 = {
       tmp = tmp4;
     }
     if (tmp) {
-      const obj = channelId(11031);
+      const obj = channelId(11052);
       const result = obj.extractMetadataFromNotification(_null);
       ({ guildId, channelId: channelId2, messageId } = result);
       obj2 = AppAnalyticsUtilsDefault;
@@ -771,10 +771,10 @@ let obj3 = {
       tmp = _null.type === constants3.MESSAGE && _null.channel.id === channelId && chatOpen;
     }
     if (tmp) {
-      const obj = channelId(11031);
+      const obj = channelId(11052);
       const result = obj.extractMetadataFromNotification(_null);
       ({ guildId, channelId: channelId2, messageId } = result);
-      obj2 = chatOpen(5706);
+      obj2 = chatOpen(5715);
       const obj3 = { type: _null.type, guild_id: guildId, channel_id: channelId2, message_id: messageId, dismiss_reason: "notification_clicked", in_app_notification_id: _null.inAppNotificationId };
       obj2.trackWithMetadata(constants.IN_APP_NOTIFICATION_DISMISSED, obj3);
     }
@@ -845,7 +845,7 @@ let obj3 = {
       const tmp3Result = RestrictedScheduleNotificationUtils;
       const diffSchedulesResult = tmp3Result.diffSchedules(tmp2, toScheduleSnapshotResult);
       if (null != diffSchedulesResult) {
-        const EnableScreenDowntimeScheduleNotifications = tmp3(5143).EnableScreenDowntimeScheduleNotifications;
+        const EnableScreenDowntimeScheduleNotifications = tmp3(5155).EnableScreenDowntimeScheduleNotifications;
         if (EnableScreenDowntimeScheduleNotifications.getSetting()) {
           const tmp3Result7 = NotificationTextUtils;
           if (tmp3Result7.allowInAppNotifications()) {

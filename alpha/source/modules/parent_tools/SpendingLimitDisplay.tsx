@@ -1,17 +1,17 @@
-// Module ID: 17119
-// Function ID: 17120
+// Module ID: 17238
+// Function ID: 17239
 // Name: SpendingLimitDisplay
-// Dependencies: [8429, 1393, 504, 17021, 6114, 6115, 1114, 2892, 2]
+// Dependencies: [8444, 1393, 504, 17144, 6123, 6124, 1114, 2900, 2]
 // Exports: useSpendingLimitDisplayState, useTeenSpendingLimit
 
-// Module 17119 (SpendingLimitDisplay)
+// Module 17238 (SpendingLimitDisplay)
 import get_initialized from "get initialized" /* 504 */;
 import PremiumConstants from "PremiumConstants" /* 1393 */;
-import _modDef2892 from "module_2892" /* 2892 */;
-import PriceUtils from "PriceUtils" /* 6114 */;
-import utils_PriceUtils from "utils/PriceUtils" /* 6115 */;
-import SpendingLimitUtils from "SpendingLimitUtils" /* 17021 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8429 */;
+import _modDef2900 from "module_2900" /* 2900 */;
+import PriceUtils from "PriceUtils" /* 6123 */;
+import utils_PriceUtils from "utils/PriceUtils" /* 6124 */;
+import SpendingLimitUtils from "SpendingLimitUtils" /* 17144 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8444 */;
 import size from "module_2" /* 2 */;
 
 let spendingLimit;
@@ -49,7 +49,7 @@ function getSpendingLimitDisplayState(currency, arg1) {
         const obj4 = { kind: "close-to-limit", monthlyText: formatRateResult, remainingText: formatToPlainString(prop, obj6) };
         const intl = tmp11(1114).intl;
         formatToPlainString = intl.formatToPlainString;
-        prop = _modDef2892["+Q+bU1"];
+        prop = _modDef2900["+Q+bU1"];
         let obj5;
         const formatPrice2 = PriceUtils.formatPrice;
         PriceUtils;

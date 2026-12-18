@@ -1,11 +1,15 @@
-// Module ID: 10077
-// Function ID: 10078
+// Module ID: 10093
+// Function ID: 10094
 // Name: UploadAttachmentActionCreators
-// Dependencies: [572, 10078, 2]
+// Dependencies: [8384, 572, 10094, 10095, 2]
 
-// Module 10077 (UploadAttachmentActionCreators)
+// Module 10093 (UploadAttachmentActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
+import MediaDraftAnalytics from "MediaDraftAnalytics" /* 10095 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8384 */;
 import size from "module_2" /* 2 */;
+
+let set;
 
 let obj = {
   popFirstFile(channelId) {
@@ -19,13 +23,13 @@ let obj = {
     ({ files, channelId } = draftType);
     draftType = draftType.draftType;
     const tmp = channelId;
-    if (files.some(channelId(10078).itemNeedsImagePreConversion)) {
+    if (files.some(channelId(10094).itemNeedsImagePreConversion)) {
       function dispatch(files) {
         const obj = DispatcherDefault;
         const obj2 = { type: "UPLOAD_ATTACHMENT_ADD_FILES", channelId, files, draftType };
         obj.dispatch(obj2);
       }
-      const allPromises = Promise.all(files.map(tmp(10078).maybePreConvertImageItem));
+      const allPromises = Promise.all(files.map(tmp(10094).maybePreConvertImageItem));
       allPromises.then(dispatch);
     } else {
       let obj = draftType(572);
@@ -40,7 +44,7 @@ let obj = {
     ({ file, channelId } = draftType);
     draftType = draftType.draftType;
     const allowOptimization = draftType.allowOptimization;
-    let obj = channelId(allowOptimization[1]);
+    let obj = channelId(allowOptimization[2]);
     const tmp = channelId;
     if (obj.itemNeedsImagePreConversion(file)) {
       function dispatch(result) {
@@ -50,11 +54,11 @@ let obj = {
         const obj = DispatcherDefault;
         obj.dispatch(obj2);
       }
-      const tmpResult = tmp(allowOptimization[1]);
+      const tmpResult = tmp(allowOptimization[2]);
       const result = tmpResult.maybePreConvertImageItem(file);
       result.then(dispatch);
     } else {
-      let obj2 = draftType(tmp2[0]);
+      let obj2 = draftType(tmp2[1]);
       const obj3 = { type: "UPLOAD_ATTACHMENT_ADD_FILES", channelId, files: items, draftType, allowOptimization };
       items = [file];
       obj2.dispatch(obj3);
@@ -76,14 +80,25 @@ let obj = {
     obj.dispatch(obj2);
   },
   update(channelId, id, draftType, arg3) {
+    let _location;
     let description;
     let filename;
     let spoiler;
     let thumbnail;
-    ({ description, filename, spoiler, thumbnail } = arg3);
-    const obj = DispatcherDefault;
-    const obj2 = { type: "UPLOAD_ATTACHMENT_UPDATE_FILE", channelId, id, filename, description, thumbnail, spoiler, draftType };
-    obj.dispatch(obj2);
+    ({ description, spoiler } = arg3);
+    ({ filename, thumbnail, location: _location } = arg3);
+    set = new Set(UploadAttachmentStore.getUploads(channelId, draftType));
+    for (const item10022 of set) {
+      if (item10022.id === id) {
+        let obj = MediaDraftAnalytics;
+        let obj2 = { spoiler, description };
+        let result = obj.trackMediaDraftUpdate(tmp2, obj2, _location);
+      }
+      continue;
+    }
+    const obj3 = DispatcherDefault;
+    const obj4 = { type: "UPLOAD_ATTACHMENT_UPDATE_FILE", channelId, id, filename, description, thumbnail, spoiler, draftType };
+    obj3.dispatch(obj4);
   },
   setUploads(uploads) {
     let channelId;

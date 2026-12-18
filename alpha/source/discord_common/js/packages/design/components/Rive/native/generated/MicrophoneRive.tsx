@@ -1,13 +1,13 @@
-// Module ID: 5463
-// Function ID: 5464
+// Module ID: 5448
+// Function ID: 5449
 // Name: MicrophoneRive
-// Dependencies: [109, 19, 21, 5383, 5464, 5436, 2]
+// Dependencies: [109, 19, 21, 5368, 5449, 5421, 2]
 // Exports: MicrophoneRive
 
-// Module 5463 (MicrophoneRive)
+// Module 5448 (MicrophoneRive)
 import Fragment from "Fragment" /* 21 */;
-import BaseRive2 from "BaseRive" /* 5383 */;
-import RiveErrorBoundary2 from "RiveErrorBoundary" /* 5436 */;
+import BaseRive2 from "BaseRive" /* 5368 */;
+import RiveErrorBoundary2 from "RiveErrorBoundary" /* 5421 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -69,7 +69,7 @@ let closure_8 = {
     }
     const colorBinding = useColorBinding("fill", instance, fill, fill1, playIfNeeded);
     let on;
-    const useBooleanBinding = tmp(5383).useBooleanBinding;
+    const useBooleanBinding = tmp(5368).useBooleanBinding;
     BaseRive2;
     if (dataBinding != null) {
       on = dataBinding.on;
@@ -102,7 +102,7 @@ let closure_8 = {
     }
     const colorBinding = useColorBinding("fill", instance, fill, fill1, playIfNeeded);
     let on;
-    const useBooleanBinding = tmp(5383).useBooleanBinding;
+    const useBooleanBinding = tmp(5368).useBooleanBinding;
     BaseRive2;
     if (dataBinding != null) {
       on = dataBinding.on;

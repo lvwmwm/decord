@@ -1,12 +1,12 @@
-// Module ID: 20646
-// Function ID: 20647
+// Module ID: 15508
+// Function ID: 15509
 // Name: SafetyFlowsLegacyRequiredActionsExperiment
-// Dependencies: [1071, 1455, 20647, 2]
+// Dependencies: [1071, 1455, 15509, 2]
 // Exports: shouldUseSafetyFlowsForRequiredAction
 
-// Module 20646 (SafetyFlowsLegacyRequiredActionsExperiment)
+// Module 15508 (SafetyFlowsLegacyRequiredActionsExperiment)
 import Constants from "Constants" /* 1071 */;
-import SafetyFlowsExperiment from "SafetyFlowsExperiment" /* 20647 */;
+import SafetyFlowsExperiment from "SafetyFlowsExperiment" /* 15509 */;
 import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
@@ -25,13 +25,13 @@ function config() {
   return obj;
 }
 function union() {
-  const f123521 = (requiredActions) => {
+  const f111182 = (requiredActions) => {
     const items = [...requiredActions.requiredActions];
     return items;
   };
   let items = [...arguments];
-  const obj = { requiredActions: new Set(items.flatMap(f123521)) };
-  new Set(items.flatMap(f123521));
+  const obj = { requiredActions: new Set(items.flatMap(f111182)) };
+  new Set(items.flatMap(f111182));
   return obj;
 }
 ({ REQUIRE_VERIFIED_EMAIL, REQUIRE_VERIFIED_PHONE, REQUIRE_VERIFIED_EMAIL_OR_VERIFIED_PHONE, REQUIRE_REVERIFIED_EMAIL_OR_VERIFIED_PHONE, REQUIRE_CAPTCHA, REQUIRE_REVERIFIED_EMAIL, REQUIRE_REVERIFIED_PHONE, REQUIRE_VERIFIED_EMAIL_OR_REVERIFIED_PHONE, REQUIRE_REVERIFIED_EMAIL_OR_REVERIFIED_PHONE } = Constants.UserRequiredActions);

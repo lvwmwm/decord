@@ -1,19 +1,19 @@
-// Module ID: 18948
-// Function ID: 18949
+// Module ID: 19026
+// Function ID: 19027
 // Name: useVoicePanelDockContextMenuItems
-// Dependencies: [109, 19, 1071, 11778, 14059, 18949, 14577, 18950, 18951, 18952, 10054, 6164, 1109, 18954, 1114, 6045, 18955, 18957, 3576, 15991, 11052, 12571, 6881, 10839, 18959, 2]
+// Dependencies: [109, 19, 1071, 11799, 14082, 19027, 14608, 19028, 19029, 19030, 10070, 6174, 1109, 19032, 1114, 6054, 19033, 19035, 3584, 16115, 11073, 12601, 6891, 10857, 19037, 2]
 // Exports: default
 
-// Module 18948 (useVoicePanelDockContextMenuItems)
+// Module 19026 (useVoicePanelDockContextMenuItems)
 import Constants from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import intl6 from "intl" /* 1114 */;
-import _modDef3576 from "module_3576" /* 3576 */;
-import UserPlusIcon from "UserPlusIcon" /* 6045 */;
-import ChatIcon from "ChatIcon" /* 6881 */;
-import SettingsIcon from "SettingsIcon" /* 10839 */;
-import ActivitiesIcon from "ActivitiesIcon" /* 12571 */;
-import trackVoicePanelTabOpened from "trackVoicePanelTabOpened" /* 18954 */;
+import _modDef3584 from "module_3584" /* 3584 */;
+import UserPlusIcon from "UserPlusIcon" /* 6054 */;
+import ChatIcon from "ChatIcon" /* 6891 */;
+import SettingsIcon from "SettingsIcon" /* 10857 */;
+import ActivitiesIcon from "ActivitiesIcon" /* 12601 */;
+import trackVoicePanelTabOpened from "trackVoicePanelTabOpened" /* 19032 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -97,9 +97,9 @@ export default function useVoicePanelDockContextMenuItems(id, arg1) {
       const obj2 = { label: closure_7.text, IconComponent: MobilePhoneShareIcon, action: tmp14.onPress };
       tmp14 = closure_7;
       if (closure_7.isActive) {
-        MobilePhoneShareIcon = tmp15(18955).MobilePhoneXIcon;
+        MobilePhoneShareIcon = tmp15(19033).MobilePhoneXIcon;
       } else {
-        MobilePhoneShareIcon = tmp15(18957).MobilePhoneShareIcon;
+        MobilePhoneShareIcon = tmp15(19035).MobilePhoneShareIcon;
       }
       push2(obj2);
     }
@@ -116,7 +116,7 @@ export default function useVoicePanelDockContextMenuItems(id, arg1) {
       const isVideoEnabled = closure_8.isVideoEnabled;
       const intl2 = intl6.intl;
       const string = intl2.string;
-      const tmp26 = _modDef3576;
+      const tmp26 = _modDef3584;
       if (isVideoEnabled) {
         stringResult = string(tmp26.q0eP6a);
       } else {
@@ -124,9 +124,9 @@ export default function useVoicePanelDockContextMenuItems(id, arg1) {
       }
       const obj3 = { label: stringResult, IconComponent: VideoIcon, action: closure_8.onPress };
       if (closure_8.isVideoEnabled) {
-        VideoIcon = tmp28(15991).VideoSlashIcon;
+        VideoIcon = tmp28(16115).VideoSlashIcon;
       } else {
-        VideoIcon = tmp28(11052).VideoIcon;
+        VideoIcon = tmp28(11073).VideoIcon;
       }
       push3(obj3);
     }

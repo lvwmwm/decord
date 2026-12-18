@@ -1,21 +1,21 @@
-// Module ID: 18252
-// Function ID: 18253
+// Module ID: 18364
+// Function ID: 18365
 // Name: CollectiblesShopSearchResultTile
-// Dependencies: [19, 17, 1073, 21, 5315, 575, 9624, 9625, 8446, 8957, 9662, 9626, 7752, 8836, 9627, 5755, 8818, 6951, 9656, 9629, 6804, 1272, 2]
+// Dependencies: [19, 17, 1073, 21, 5327, 575, 9640, 9641, 8461, 8972, 9678, 9642, 7762, 8851, 9643, 5764, 8833, 6961, 9672, 9645, 6814, 1272, 2]
 
-// Module 18252 (CollectiblesShopSearchResultTile)
+// Module 18364 (CollectiblesShopSearchResultTile)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import v1 from "v1" /* 1272 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5755 */;
-import reactDefault from "react" /* 6804 */;
-import openProductDetailsActionSheet2 from "openProductDetailsActionSheet" /* 8818 */;
-import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8836 */;
-import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 9624 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
+import reactDefault from "react" /* 6814 */;
+import openProductDetailsActionSheet2 from "openProductDetailsActionSheet" /* 8833 */;
+import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8851 */;
+import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 9640 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5315 */;
+import createStyles from "createStyles" /* 5327 */;
 import size_mod from "module_2" /* 2 */;
 
 let position;

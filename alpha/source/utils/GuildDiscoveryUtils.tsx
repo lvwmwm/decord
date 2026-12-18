@@ -1,17 +1,17 @@
-// Module ID: 9099
-// Function ID: 9100
+// Module ID: 9115
+// Function ID: 9116
 // Name: GuildDiscoveryUtils
-// Dependencies: [5, 5248, 5691, 5179, 1071, 1100, 9100, 7819, 6720, 1259, 1288, 1495, 2]
+// Dependencies: [5, 5260, 5696, 5191, 1071, 1100, 9116, 7829, 6730, 1259, 1288, 1495, 2]
 // Exports: fetchPublicDiscoveryGuild, getDiscoverableGuild, startLurking, trackDiscoveryExited, trackGuildDiscoveryGetFeaturedGuildsFailed, trackGuildDiscoverySearchStart, trackGuildJoinClicked, trackSearchClosed, trackSearchFailed, trackSearchResultsViewed, trackSearchStarted
 
-// Module 9099 (GuildDiscoveryUtils)
+// Module 9115 (GuildDiscoveryUtils)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import _modDef1495 from "module_1495" /* 1495 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import LurkingStore from "LurkingStore" /* 5248 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5691 */;
-import GuildStore from "GuildStore" /* 5179 */;
+import LurkingStore from "LurkingStore" /* 5260 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5696 */;
+import GuildStore from "GuildStore" /* 5191 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

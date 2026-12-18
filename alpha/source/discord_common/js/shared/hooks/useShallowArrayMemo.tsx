@@ -1,12 +1,12 @@
-// Module ID: 17452
-// Function ID: 17453
+// Module ID: 17570
+// Function ID: 17571
 // Name: useShallowArrayMemo
-// Dependencies: [8838, 558, 2]
+// Dependencies: [8853, 558, 2]
 // Exports: default
 
-// Module 17452 (useShallowArrayMemo)
+// Module 17570 (useShallowArrayMemo)
 import shallowEqual from "shallowEqual" /* 558 */;
-import useMemoWithEqualityFunctionDefault from "useMemoWithEqualityFunction" /* 8838 */;
+import useMemoWithEqualityFunctionDefault from "useMemoWithEqualityFunction" /* 8853 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/hooks/useShallowArrayMemo.tsx");

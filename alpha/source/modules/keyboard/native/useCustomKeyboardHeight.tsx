@@ -1,10 +1,10 @@
-// Module ID: 6789
-// Function ID: 6790
+// Module ID: 6799
+// Function ID: 6800
 // Name: useCustomKeyboardHeight
 // Dependencies: [1505, 1506, 2]
 // Exports: default, getCustomKeyboardHeight
 
-// Module 6789 (useCustomKeyboardHeight)
+// Module 6799 (useCustomKeyboardHeight)
 import AppEntryKeyContext from "AppEntryKeyContext" /* 1505 */;
 import KeyboardUIStoreDefault from "KeyboardUIStore" /* 1506 */;
 import size from "module_2" /* 2 */;

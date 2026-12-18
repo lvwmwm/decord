@@ -1,10 +1,10 @@
-// Module ID: 10519
-// Function ID: 10520
+// Module ID: 10537
+// Function ID: 10538
 // Name: ProductPurchaseSuccessActionCreators
-// Dependencies: [5, 5894, 10520, 2127, 2]
+// Dependencies: [5, 5903, 10538, 2127, 2]
 
-// Module 10519 (ProductPurchaseSuccessActionCreators)
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5894 */;
+// Module 10537 (ProductPurchaseSuccessActionCreators)
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5903 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

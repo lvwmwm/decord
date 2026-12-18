@@ -1,12 +1,12 @@
-// Module ID: 11995
-// Function ID: 11996
+// Module ID: 12025
+// Function ID: 12026
 // Name: useSelectedConversation
-// Dependencies: [8525, 11996, 504, 2]
+// Dependencies: [8540, 12026, 504, 2]
 // Exports: default
 
-// Module 11995 (useSelectedConversation)
-import ConversationStore from "ConversationStore" /* 8525 */;
-import SelectedConversationStore from "SelectedConversationStore" /* 11996 */;
+// Module 12025 (useSelectedConversation)
+import ConversationStore from "ConversationStore" /* 8540 */;
+import SelectedConversationStore from "SelectedConversationStore" /* 12026 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

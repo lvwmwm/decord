@@ -1,23 +1,23 @@
-// Module ID: 18757
-// Function ID: 18758
+// Module ID: 18855
+// Function ID: 18856
 // Name: WaterwheelsCard
-// Dependencies: [19, 17, 7561, 13569, 1071, 6667, 21, 5315, 575, 9088, 504, 18758, 6042, 5846, 18751, 5860, 6797, 1114, 7805, 2]
+// Dependencies: [19, 17, 7571, 13592, 1071, 6677, 21, 5327, 575, 9103, 504, 18856, 6051, 5855, 18849, 5869, 6807, 1114, 7815, 2]
 // Exports: WaterwheelsCard, useWaterwheelsCardEligible
 
-// Module 18757 (WaterwheelsCard)
+// Module 18855 (WaterwheelsCard)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import Text_Text from "Text/Text" /* 5846 */;
-import FastImageDefault from "FastImage" /* 6042 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 6667 */;
-import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 9088 */;
-import entry_data_ErrorBoundary from "entry_data/ErrorBoundary" /* 18758 */;
+import Text_Text from "Text/Text" /* 5855 */;
+import FastImageDefault from "FastImage" /* 6051 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 6677 */;
+import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 9103 */;
+import entry_data_ErrorBoundary from "entry_data/ErrorBoundary" /* 18856 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7561 */;
-import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13569 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7571 */;
+import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13592 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5315 */;
+import createStyles_mod from "createStyles" /* 5327 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -108,14 +108,14 @@ function WaterwheelsCardContent(card) {
       if (null != layout.header.iconUrl) {
         let obj6 = { style: tmp.icon, source: obj7 };
         obj7 = { uri: layout.header.iconUrl };
-        tmp16 = closure_10(onAction(6042), obj6);
+        tmp16 = closure_10(onAction(6051), obj6);
       }
       items1 = [tmp16, ];
       const obj8 = { children: items2 };
       const obj9 = { variant: "heading-xs/semibold", children: layout.header.title };
-      items2 = [closure_10(tmp2(5846).Heading, obj9), ];
+      items2 = [closure_10(tmp2(5855).Heading, obj9), ];
       const obj10 = { variant: "body-sm/normal", children: layout.header.subtitle };
-      items2[1] = closure_10(tmp2(5846).Text, obj10);
+      items2[1] = closure_10(tmp2(5855).Text, obj10);
       items1[1] = closure_11(closure_5, obj8);
       items3 = [closure_11(closure_5, obj5), ];
       const obj11 = {
@@ -163,23 +163,23 @@ function WaterwheelsCardContent(card) {
       if (action != null) {
         type = action.type;
       }
-      if (type === tmp2(9088).WaterwheelsActionType.OPEN_CONNECTION) {
-        const obj12 = { style: tmp.card, children: closure_10(onAction(18751), obj13) };
+      if (type === tmp2(9103).WaterwheelsActionType.OPEN_CONNECTION) {
+        const obj12 = { style: tmp.card, children: closure_10(onAction(18849), obj13) };
         obj13 = { post: layout, action, onAction: handleAction };
         tmp26Result = closure_10(closure_5, obj12);
       } else {
         const obj14 = { style: tmp.card, children: items5 };
         const obj15 = { variant: "heading-sm/semibold", children: layout.title };
-        items5 = [closure_10(tmp2(5846).Heading, obj15), , , ];
+        items5 = [closure_10(tmp2(5855).Heading, obj15), , , ];
         const obj16 = { variant: "body-md/normal", children: layout.body };
-        items5[1] = closure_10(tmp2(5846).Text, obj16);
+        items5[1] = closure_10(tmp2(5855).Text, obj16);
         let tmp28Result = null;
         const tmp26 = closure_11;
         const tmp27 = closure_5;
         if (null != layout.imageUrl) {
           const obj17 = { style: tmp.media, source: obj18 };
           obj18 = { uri: layout.imageUrl };
-          tmp28Result = tmp28(onAction(6042), obj17);
+          tmp28Result = tmp28(onAction(6051), obj17);
         }
         items5[2] = tmp28Result;
         let tmp28Result2 = null;
@@ -192,7 +192,7 @@ function WaterwheelsCardContent(card) {
                           onAction(first, card);
                         }
             };
-            tmp28Result2 = tmp28(tmp2(5860).Button, obj19);
+            tmp28Result2 = tmp28(tmp2(5869).Button, obj19);
           }
         }
         items5[3] = tmp28Result2;

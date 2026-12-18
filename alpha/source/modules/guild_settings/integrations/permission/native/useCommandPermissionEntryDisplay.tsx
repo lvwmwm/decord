@@ -1,24 +1,24 @@
-// Module ID: 20909
-// Function ID: 20910
+// Module ID: 20955
+// Function ID: 20956
 // Name: useCommandPermissionEntryDisplay
-// Dependencies: [19, 1071, 21, 20910, 6840, 6942, 6890, 1114, 7784, 7802, 9324, 1189, 5370, 2]
+// Dependencies: [19, 1071, 21, 20956, 6850, 6952, 6900, 1114, 7794, 7812, 9340, 1189, 5527, 2]
 // Exports: useChannelEntryDisplay, useRoleEntryDisplay, useUserEntryDisplay
 
-// Module 20909 (useCommandPermissionEntryDisplay)
+// Module 20955 (useCommandPermissionEntryDisplay)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
-import UserUtilsDefault from "UserUtils" /* 5370 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6840 */;
-import TextIcon from "TextIcon" /* 6890 */;
-import useRoleIconProps from "useRoleIconProps" /* 7784 */;
-import RoleIconDefault from "RoleIcon" /* 7802 */;
-import useCommandPermissionIdentifier from "useCommandPermissionIdentifier" /* 20910 */;
+import UserUtilsDefault from "UserUtils" /* 5527 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6850 */;
+import TextIcon from "TextIcon" /* 6900 */;
+import useRoleIconProps from "useRoleIconProps" /* 7794 */;
+import RoleIconDefault from "RoleIcon" /* 7812 */;
+import useCommandPermissionIdentifier from "useCommandPermissionIdentifier" /* 20956 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const ShieldUserIcon2 = tmp(9324);
+const ShieldUserIcon2 = tmp(9340);
 const DEFAULT_ROLE_COLOR_HEX = Constants.DEFAULT_ROLE_COLOR_HEX;
 const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("modules/guild_settings/integrations/permission/native/useCommandPermissionEntryDisplay.tsx");
@@ -34,7 +34,7 @@ export function useChannelEntryDisplay(guild, id) {
   if (commandPermissionChannel.isAllChannels) {
     const obj2 = { icon: null, label: intl.string(intl2.t["7YqSGx"]) };
     ({ IconComponent: TextIcon.TextIcon });
-    const Icon = tmp(6942).TableRow.Icon;
+    const Icon = tmp(6952).TableRow.Icon;
     intl = tmp(1114).intl;
     tmp6 = obj2;
   } else {

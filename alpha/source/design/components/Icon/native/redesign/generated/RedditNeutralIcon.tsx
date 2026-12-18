@@ -1,14 +1,14 @@
-// Module ID: 9692
-// Function ID: 9693
+// Module ID: 9708
+// Function ID: 9709
 // Name: RedditNeutralIcon
-// Dependencies: [19, 21, 575, 6041, 9693, 2]
+// Dependencies: [19, 21, 575, 6050, 9709, 2]
 // Exports: RedditNeutralIcon
 
-// Module 9692 (RedditNeutralIcon)
+// Module 9708 (RedditNeutralIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6041 */;
-import AssetRegistry from "AssetRegistry" /* 9693 */;
+import BaseIconImage2 from "BaseIconImage" /* 6050 */;
+import AssetRegistry from "AssetRegistry" /* 9709 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

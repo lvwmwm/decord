@@ -1,17 +1,17 @@
-// Module ID: 19937
-// Function ID: 19938
+// Module ID: 20022
+// Function ID: 20023
 // Name: ShopCoachmark
-// Dependencies: [19, 5164, 21, 5315, 1189, 575, 1114, 11647, 2]
+// Dependencies: [19, 5176, 21, 5327, 1189, 575, 1114, 11668, 2]
 // Exports: default
 
-// Module 19937 (ShopCoachmark)
+// Module 20022 (ShopCoachmark)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5164 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5176 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5315 */;
+import createStyles from "createStyles" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 function CoachmarkImg(arg0) {

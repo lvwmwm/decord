@@ -1,12 +1,12 @@
-// Module ID: 18297
-// Function ID: 18298
+// Module ID: 18411
+// Function ID: 18412
 // Name: useAuthorizedSlayerApplications
-// Dependencies: [19, 7694, 504, 13783, 7760, 2]
+// Dependencies: [19, 7704, 504, 13806, 7770, 2]
 // Exports: default
 
-// Module 18297 (useAuthorizedSlayerApplications)
-import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 7694 */;
-import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /* 7760 */;
+// Module 18411 (useAuthorizedSlayerApplications)
+import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 7704 */;
+import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /* 7770 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

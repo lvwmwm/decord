@@ -1,12 +1,12 @@
-// Module ID: 10712
-// Function ID: 10713
+// Module ID: 10730
+// Function ID: 10731
 // Name: useScaledSectionHeight
-// Dependencies: [10708, 5867, 2]
+// Dependencies: [10726, 5876, 2]
 // Exports: default
 
-// Module 10712 (useScaledSectionHeight)
-import useFontScale from "useFontScale" /* 5867 */;
-import UsersFastListConstants from "UsersFastListConstants" /* 10708 */;
+// Module 10730 (useScaledSectionHeight)
+import useFontScale from "useFontScale" /* 5876 */;
+import UsersFastListConstants from "UsersFastListConstants" /* 10726 */;
 import size from "module_2" /* 2 */;
 
 let c2;

@@ -1,22 +1,22 @@
-// Module ID: 18787
-// Function ID: 18788
+// Module ID: 15577
+// Function ID: 15578
 // Name: InterestGameTile
-// Dependencies: [19, 17, 18745, 21, 5315, 575, 18786, 18788, 1661, 5872, 6781, 1114, 2700, 18780, 18784, 2]
+// Dependencies: [19, 17, 15554, 21, 5327, 575, 15576, 15578, 1661, 5881, 6791, 1114, 2708, 15570, 15574, 2]
 
-// Module 18787 (InterestGameTile)
+// Module 15577 (InterestGameTile)
 import nativeDefault from "native" /* 575 */;
 import _mod1661 from "module_1661" /* 1661 */;
-import timing_timing from "timing/timing" /* 5872 */;
-import timingPresets from "timingPresets" /* 6781 */;
-import GameCoverDefault from "GameCover" /* 18780 */;
-import InterestTileEdgeDefault from "InterestTileEdge" /* 18784 */;
-import InterestGridReveal from "InterestGridReveal" /* 18786 */;
-import useInterestTileSelection from "useInterestTileSelection" /* 18788 */;
+import timing_timing from "timing/timing" /* 5881 */;
+import timingPresets from "timingPresets" /* 6791 */;
+import GameCoverDefault from "GameCover" /* 15570 */;
+import InterestTileEdgeDefault from "InterestTileEdge" /* 15574 */;
+import InterestGridReveal from "InterestGridReveal" /* 15576 */;
+import useInterestTileSelection from "useInterestTileSelection" /* 15578 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import InterestGamePickerConstants from "InterestGamePickerConstants" /* 18745 */;
+import InterestGamePickerConstants from "InterestGamePickerConstants" /* 15554 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5315 */;
+import createStyles from "createStyles" /* 5327 */;
 import size_mod from "module_2" /* 2 */;
 
 const _modDef1661 = _mod1661;
@@ -313,7 +313,7 @@ const memoResult = react.memo(function InterestGameTile(game) {
   if (unavailable) {
     const intl = tmp3(1114).intl;
     const obj3 = { count: max, max };
-    formatToPlainStringResult = intl.formatToPlainString(tmp7(2700).v9v0uY, obj3);
+    formatToPlainStringResult = intl.formatToPlainString(tmp7(2708).v9v0uY, obj3);
   }
   items13 = [tmp.wrapper, ];
   size = { width, height: obj.roundToNearestPixel(width / metroImportAll) };
