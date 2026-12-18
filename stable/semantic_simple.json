@@ -2381,6 +2381,72 @@
         "onyx": "#c9cace",
         "dark": "#e4e4e6"
     },
+    "TEXT_CODE_BUILTIN": {
+        "ash": "#ffc252",
+        "light": "#884800",
+        "onyx": "#dc8d00",
+        "dark": "#f49f00"
+    },
+    "TEXT_CODE_COMMENT": {
+        "ash": "#b3b3b9",
+        "light": "#696a73",
+        "onyx": "#888991",
+        "dark": "#999aa1"
+    },
+    "TEXT_CODE_DECORATOR": {
+        "ash": "#ffc252",
+        "light": "#884800",
+        "onyx": "#dc8d00",
+        "dark": "#f49f00"
+    },
+    "TEXT_CODE_ERROR": {
+        "ash": "#ffbdb9",
+        "light": "#a9232e",
+        "onyx": "#f67774",
+        "dark": "#ff9691"
+    },
+    "TEXT_CODE_ESCAPE": {
+        "ash": "#ffb6ed",
+        "light": "#9b277e",
+        "onyx": "#ff59d5",
+        "dark": "#ff8be2"
+    },
+    "TEXT_CODE_KEYWORD": {
+        "ash": "#ffbdb9",
+        "light": "#a9232e",
+        "onyx": "#f67774",
+        "dark": "#ff9691"
+    },
+    "TEXT_CODE_NAMESPACE": {
+        "ash": "#abcfff",
+        "light": "#0158ab",
+        "onyx": "#5ea0f1",
+        "dark": "#82b7f8"
+    },
+    "TEXT_CODE_NUMBER": {
+        "ash": "#fcc0a1",
+        "light": "#963b03",
+        "onyx": "#e18752",
+        "dark": "#efa275"
+    },
+    "TEXT_CODE_OPERATOR": {
+        "ash": "#ffcfcd",
+        "light": "#971d28",
+        "onyx": "#fc8884",
+        "dark": "#ffaba6"
+    },
+    "TEXT_CODE_STRING": {
+        "ash": "#96dda9",
+        "light": "#006734",
+        "onyx": "#57af74",
+        "dark": "#73c48b"
+    },
+    "TEXT_CODE_TITLE": {
+        "ash": "#bccaff",
+        "light": "#404eb1",
+        "onyx": "#8195fb",
+        "dark": "#9db0ff"
+    },
     "TEXT_DEFAULT": {
         "ash": "#f3f3f4",
         "light": "#2e2e34",
