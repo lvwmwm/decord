@@ -1,10 +1,10 @@
-// Module ID: 17399
-// Function ID: 17400
+// Module ID: 17542
+// Function ID: 17543
 // Name: getDisplayNameStylesGradientLocations
 // Dependencies: [1398, 1400, 558, 2]
 // Exports: default
 
-// Module 17399 (getDisplayNameStylesGradientLocations)
+// Module 17542 (getDisplayNameStylesGradientLocations)
 import shallowEqual from "shallowEqual" /* 558 */;
 import DisplayNameStylesConstants from "DisplayNameStylesConstants" /* 1398 */;
 import size from "module_2" /* 2 */;

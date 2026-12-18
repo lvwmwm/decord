@@ -1,14 +1,16 @@
-// Module ID: 15364
-// Function ID: 15365
+// Module ID: 15485
+// Function ID: 15486
 // Name: PassthroughTouchNativeComponent
-// Dependencies: [106, 65, 2]
+// Dependencies: [17, 106, 65, 2]
 
-// Module 15364 (PassthroughTouchNativeComponent)
+// Module 15485 (PassthroughTouchNativeComponent)
+import react_native from "react-native" /* 17 */;
 import DynamicallyInjectedByGestureHandler from "DynamicallyInjectedByGestureHandler" /* 106 */;
 import module_65 from "module_65" /* 65 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
+const codegenNativeComponent = react_native.codegenNativeComponent;
 const __INTERNAL_VIEW_CONFIG = { uiViewClassName: "PassthroughTouchView", directEventTypes: { topTouchDown: { registrationName: "onTouchDown" } }, validAttributes: obj2 };
 obj2 = {};
 const merged = Object.assign(DynamicallyInjectedByGestureHandler.ConditionallyIgnoredEventHandlers({ onTouchDown: true }));

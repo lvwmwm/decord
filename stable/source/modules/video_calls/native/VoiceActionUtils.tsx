@@ -1,11 +1,11 @@
-// Module ID: 13342
-// Function ID: 13343
+// Module ID: 13456
+// Function ID: 13457
 // Name: VoiceActionUtils
-// Dependencies: [9231, 2]
+// Dependencies: [9305, 2]
 // Exports: createDeafHandler, createMuteHandler
 
-// Module 13342 (VoiceActionUtils)
-import CallsUtils from "CallsUtils" /* 9231 */;
+// Module 13456 (VoiceActionUtils)
+import CallsUtils from "CallsUtils" /* 9305 */;
 import size from "module_2" /* 2 */;
 
 function NOOP() {

@@ -1,9 +1,9 @@
-// Module ID: 19770
-// Function ID: 19771
+// Module ID: 19981
+// Function ID: 19982
 // Name: AccountLinkingCampaignStore
 // Dependencies: [504, 572, 2]
 
-// Module 19770 (AccountLinkingCampaignStore)
+// Module 19981 (AccountLinkingCampaignStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

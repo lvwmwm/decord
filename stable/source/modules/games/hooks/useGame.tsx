@@ -1,15 +1,15 @@
-// Module ID: 9305
-// Function ID: 9306
+// Module ID: 9379
+// Function ID: 9380
 // Name: useGame
-// Dependencies: [5, 19, 2145, 1071, 504, 1088, 9306, 2]
+// Dependencies: [5, 19, 2146, 1071, 504, 1088, 9380, 2]
 // Exports: useGames
 
-// Module 9305 (useGame)
+// Module 9379 (useGame)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import GameStore from "GameStore" /* 2145 */;
+import GameStore from "GameStore" /* 2146 */;
 import get_initialized from "get initialized" /* 504 */;
 import size from "module_2" /* 2 */;
 

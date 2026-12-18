@@ -1,11 +1,11 @@
-// Module ID: 14882
-// Function ID: 14883
+// Module ID: 15000
+// Function ID: 15001
 // Name: useAreGamesLoading
-// Dependencies: [2145, 504, 2]
+// Dependencies: [2146, 504, 2]
 // Exports: default
 
-// Module 14882 (useAreGamesLoading)
-import GameStore from "GameStore" /* 2145 */;
+// Module 15000 (useAreGamesLoading)
+import GameStore from "GameStore" /* 2146 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

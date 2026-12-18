@@ -1,27 +1,27 @@
-// Module ID: 18808
-// Function ID: 18809
+// Module ID: 18988
+// Function ID: 18989
 // Name: ICYMIShareModal
-// Dependencies: [32, 5, 19, 17, 5037, 1071, 8954, 5193, 21, 5188, 575, 9193, 1113, 18809, 5901, 7298, 14648, 14660, 5724, 5757, 8955, 1257, 8576, 6011, 1633, 1499, 1381, 9014, 13771, 2]
+// Dependencies: [32, 5, 19, 17, 5093, 1071, 9028, 5249, 21, 5244, 575, 9267, 1113, 18989, 5953, 7353, 14765, 14777, 5776, 5809, 9029, 1257, 8650, 6063, 1634, 1500, 1381, 9088, 13882, 2]
 // Exports: GameShareModal, GuildEventShareModal
 
-// Module 18808 (ICYMIShareModal)
+// Module 18988 (ICYMIShareModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import MessageConstants from "MessageConstants" /* 5193 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5901 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7298 */;
-import UserRowConstants from "UserRowConstants" /* 8954 */;
-import ShareEventUtils from "ShareEventUtils" /* 9193 */;
-import useShareChatInputActions from "useShareChatInputActions" /* 14648 */;
+import MessageConstants from "MessageConstants" /* 5249 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7353 */;
+import UserRowConstants from "UserRowConstants" /* 9028 */;
+import ShareEventUtils from "ShareEventUtils" /* 9267 */;
+import useShareChatInputActions from "useShareChatInputActions" /* 14765 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5037 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5188 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -31,7 +31,7 @@ let closure_12;
 let obj2;
 let tmp5;
 let unpackModuleId;
-const ShareChatInputDefault = tmp5(14660);
+const ShareChatInputDefault = tmp5(14777);
 function GravityShareFooter(arg0) {
   let count;
   let handleMessageBlur;
@@ -73,7 +73,7 @@ function GravityShareFooter(arg0) {
     items2 = [unpackModuleId(ShareChatInputDefault, obj4), ];
     const obj5 = { variant: "primary", size: "md", text: stringResult, disabled: 0 === count, onPress: tmp17, loading: isSending };
     tmp17 = undefined;
-    const Button = tmp7(5724).Button;
+    const Button = tmp7(5776).Button;
     const tmp14 = authStore2;
     const tmp15 = View;
     const tmp16 = unpackModuleId;
@@ -119,7 +119,7 @@ class ICYMIShareModal {
               let obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else {
             try {
@@ -167,7 +167,7 @@ class ICYMIShareModal {
                         const obj3 = { value, done: true };
                         return obj3;
                       } else {
-                        return { value: "JSON", done: null };
+                        return { value: "JSON", done: "JSON" };
                       }
                     } else {
                       try {
@@ -213,7 +213,7 @@ class ICYMIShareModal {
                           return obj;
                         }
                         c1 = 3;
-                        return { value: "JSON", done: null };
+                        return { value: "JSON", done: "JSON" };
                       } catch (tmp16) {
                         c1 = 3;
                         throw tmp16;
@@ -228,7 +228,7 @@ class ICYMIShareModal {
                 const arr3 = tmp2(closure_2[19]);
                 arr3.pop();
                 c4 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             } catch (tmp6) {
               c4 = 3;
@@ -334,7 +334,7 @@ export function GameShareModal(content) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c4;
@@ -392,7 +392,7 @@ export function GameShareModal(content) {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp32) {
         closure_3 = tmp32;

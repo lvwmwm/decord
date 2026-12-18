@@ -1,19 +1,19 @@
-// Module ID: 19251
-// Function ID: 19252
+// Module ID: 19445
+// Function ID: 19446
 // Name: ConjurePlanBotPreview
-// Dependencies: [19, 17, 21, 8348, 5188, 575, 19126, 9980, 19237, 19252, 2]
+// Dependencies: [19, 17, 21, 8416, 5244, 575, 19324, 10060, 19431, 19446, 2]
 // Exports: default
 
-// Module 19251 (ConjurePlanBotPreview)
+// Module 19445 (ConjurePlanBotPreview)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import RowGeneratorDefault from "RowGenerator" /* 8348 */;
-import ChatItemDefault from "ChatItem" /* 9980 */;
-import ConjureNativeStatusLine from "ConjureNativeStatusLine" /* 19126 */;
-import ConjurePlanCommandMenuPreviewDefault from "ConjurePlanCommandMenuPreview" /* 19252 */;
+import RowGeneratorDefault from "RowGenerator" /* 8416 */;
+import ChatItemDefault from "ChatItem" /* 10060 */;
+import ConjureNativeStatusLine from "ConjureNativeStatusLine" /* 19324 */;
+import ConjurePlanCommandMenuPreviewDefault from "ConjurePlanCommandMenuPreview" /* 19446 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

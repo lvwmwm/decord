@@ -1,11 +1,11 @@
-// Module ID: 18932
-// Function ID: 18933
+// Module ID: 19116
+// Function ID: 19117
 // Name: useConjurePublishRemix
-// Dependencies: [32, 19, 13810, 2]
+// Dependencies: [32, 19, 13922, 2]
 // Exports: default
 
-// Module 18932 (useConjurePublishRemix)
-import useConjureSharingModeDefault from "useConjureSharingMode" /* 13810 */;
+// Module 19116 (useConjurePublishRemix)
+import useConjureSharingModeDefault from "useConjureSharingMode" /* 13922 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -22,7 +22,8 @@ export default function useConjurePublishRemix(arg0) {
   let canChange = tmp.canChange;
   const changeMode = tmp.changeMode;
   const items = [first, mode, canChange, changeMode];
-  const obj = { options: tmp.options, value: first, setValue: tmp4, canChange, save: callback };
+  const project = tmp.project;
+  const obj = { options: tmp.options, value: first, setValue: tmp4, canChange, loading: null != project && null == mode && !tmp.loadFailed, loadFailed: tmp.loadFailed && null == mode, reload: tmp.reload, save: callback };
   tmp4 = tmp2[1];
   callback = react.useCallback(() => {
     if (null != first) {

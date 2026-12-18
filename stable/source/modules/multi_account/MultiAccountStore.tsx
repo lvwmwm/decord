@@ -1,15 +1,15 @@
-// Module ID: 13314
-// Function ID: 13315
+// Module ID: 13428
+// Function ID: 13429
 // Name: MultiAccountStore
-// Dependencies: [13315, 13316, 1098, 13317, 504, 572, 2]
+// Dependencies: [13429, 13430, 1098, 13431, 504, 572, 2]
 
-// Module 13314 (MultiAccountStore)
+// Module 13428 (MultiAccountStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import TokenManagerAll from "TokenManager" /* 1098 */;
-import Constants from "Constants" /* 13315 */;
-import isStaffFromRawUserDefault from "isStaffFromRawUser" /* 13316 */;
-import DragAndDropUtils from "DragAndDropUtils" /* 13317 */;
+import Constants from "Constants" /* 13429 */;
+import isStaffFromRawUserDefault from "isStaffFromRawUser" /* 13430 */;
+import DragAndDropUtils from "DragAndDropUtils" /* 13431 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5, canUseMultiAccountMobile;
@@ -39,6 +39,7 @@ class MultiAccountStore extends PersistedStore {
     return users;
   }
   getValidUsers() {
+    let constants;
     return users.filter((tokenStatus) => tokenStatus.tokenStatus !== constants.INVALID);
   }
   getLastChannelId(id) {
@@ -54,6 +55,7 @@ class MultiAccountStore extends PersistedStore {
     return users.length > 0;
   }
   getIsValidatingUsers() {
+    let constants;
     return users.some((tokenStatus) => tokenStatus.tokenStatus === constants.VALIDATING);
   }
 }

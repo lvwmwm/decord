@@ -1,16 +1,16 @@
-// Module ID: 9306
-// Function ID: 9307
+// Module ID: 9380
+// Function ID: 9381
 // Name: GameActionCreators
-// Dependencies: [5, 2145, 1071, 1287, 572, 5032, 12, 2]
+// Dependencies: [5, 2146, 1071, 1287, 572, 5087, 12, 2]
 // Exports: fetchGamesWithSupplementalData
 
-// Module 9306 (GameActionCreators)
+// Module 9380 (GameActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import Timers from "Timers" /* 5032 */;
+import Timers from "Timers" /* 5087 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GameStore from "GameStore" /* 2145 */;
+import GameStore from "GameStore" /* 2146 */;
 import size from "module_2" /* 2 */;
 
 let c1;
@@ -19,6 +19,7 @@ function requestGames() {
   return obj(...arguments);
 }
 let obj = function _requestGames() {
+  let constants;
   obj = _asyncToGenerator(async (arg0, value) => {
     let closure_0;
     let obj5;
@@ -32,7 +33,7 @@ let obj = function _requestGames() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -82,7 +83,7 @@ let obj = function _requestGames() {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp18) {
         if (0 === c3) {
@@ -159,7 +160,7 @@ let closure_0 = _asyncToGenerator(async (arg0, value) => {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -189,7 +190,7 @@ let closure_0 = _asyncToGenerator(async (arg0, value) => {
         return obj;
       } else {
         c1 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } catch (tmp9) {
       c1 = 3;

@@ -1,30 +1,30 @@
-// Module ID: 19071
-// Function ID: 19072
+// Module ID: 19266
+// Function ID: 19267
 // Name: MediaKeyboard
-// Dependencies: [19, 8214, 8221, 1629, 1071, 1504, 12913, 21, 1258, 1658, 5777, 1631, 19072, 5701, 575, 12178, 19073, 12334, 11394, 6528, 5775, 6517, 1381, 6516, 11392, 13090, 1113, 6776, 6743, 11397, 9984, 6757, 11399, 19074, 19075, 11401, 19076, 11402, 2]
+// Dependencies: [19, 8282, 8289, 1630, 1071, 1505, 13023, 21, 1258, 1659, 5829, 1632, 19267, 5753, 575, 12299, 19268, 12455, 11495, 6581, 5827, 6569, 1381, 6568, 11489, 11494, 13204, 1113, 6831, 6798, 11498, 10064, 6812, 11500, 19269, 19270, 11502, 19271, 11503, 2]
 
-// Module 19071 (MediaKeyboard)
+// Module 19266 (MediaKeyboard)
 import intl6 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1504 */;
-import ChatInputUtils from "ChatInputUtils" /* 5775 */;
-import Upload from "Upload" /* 6517 */;
-import ThreadIcon from "ThreadIcon" /* 6743 */;
-import ImageIcon from "ImageIcon" /* 6757 */;
-import AppsIcon from "AppsIcon" /* 6776 */;
-import DraftStore from "DraftStore" /* 8214 */;
-import AttachmentIcon from "AttachmentIcon" /* 9984 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11394 */;
-import PollsIcon from "PollsIcon" /* 11397 */;
-import MediaKeyboardBottomSheetHeaderSimpleDefault from "MediaKeyboardBottomSheetHeaderSimple" /* 11399 */;
-import MediaKeyboardBottomSheetActionsDefault from "MediaKeyboardBottomSheetActions" /* 11401 */;
-import PortalKeyboardConstants from "PortalKeyboardConstants" /* 12913 */;
-import PollCreationModalActionCreators from "PollCreationModalActionCreators" /* 13090 */;
-import MediaKeyboardAccessoriesContainerDefault from "MediaKeyboardAccessoriesContainer" /* 19074 */;
-import MediaKeyboardFloatingSendDefault from "MediaKeyboardFloatingSend" /* 19075 */;
+import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1505 */;
+import ChatInputUtils from "ChatInputUtils" /* 5827 */;
+import Upload from "Upload" /* 6569 */;
+import ThreadIcon from "ThreadIcon" /* 6798 */;
+import ImageIcon from "ImageIcon" /* 6812 */;
+import AppsIcon from "AppsIcon" /* 6831 */;
+import DraftStore from "DraftStore" /* 8282 */;
+import AttachmentIcon from "AttachmentIcon" /* 10064 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11495 */;
+import PollsIcon from "PollsIcon" /* 11498 */;
+import MediaKeyboardBottomSheetHeaderSimpleDefault from "MediaKeyboardBottomSheetHeaderSimple" /* 11500 */;
+import MediaKeyboardBottomSheetActionsDefault from "MediaKeyboardBottomSheetActions" /* 11502 */;
+import PortalKeyboardConstants from "PortalKeyboardConstants" /* 13023 */;
+import PollCreationModalActionCreators from "PollCreationModalActionCreators" /* 13204 */;
+import MediaKeyboardAccessoriesContainerDefault from "MediaKeyboardAccessoriesContainer" /* 19269 */;
+import MediaKeyboardFloatingSendDefault from "MediaKeyboardFloatingSend" /* 19270 */;
 import react from "react" /* 19 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8221 */;
-import MediaKeyboardConstants from "MediaKeyboardConstants" /* 1629 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8289 */;
+import MediaKeyboardConstants from "MediaKeyboardConstants" /* 1630 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -226,12 +226,12 @@ const memoResult = react.memo(function MediaKeyboard(channel) {
       },
       onLongPressItem(channelId) {
         let fn2;
-        let tmp8;
+        let tmp9;
         channelId = channelId.channelId;
         const item = channelId.item;
         const isIncluded = channelId.isIncluded;
         let onRemove;
-        const tmp = ref;
+        const tmp = channel;
         let obj = channel(ref[18]);
         const result = obj.mediaNodeToUploadItem(item);
         const cloudUpload = new channel(ref[23]).CloudUpload(result, channelId);
@@ -247,10 +247,12 @@ const memoResult = react.memo(function MediaKeyboard(channel) {
           };
         }
         const obj2 = {
+          type: "channel",
+          source: tmp(ref[25]).MediaDraftActionsSource.MEDIA_KEYBOARD,
           channelId,
           disableAddDescription: null == upload,
           disableSpoiler: null == upload,
-          upload: tmp8,
+          upload: tmp9,
           onAdd: fn2,
           onEdit(arg0) {
             if (fn != null) {
@@ -261,10 +263,10 @@ const memoResult = react.memo(function MediaKeyboard(channel) {
           },
           onRemove
         };
-        tmp8 = upload;
-        const tmp7 = chatInputRef(tmp[24]);
+        tmp9 = upload;
+        const tmp8 = chatInputRef(ref[24]);
         if (upload == null) {
-          tmp8 = cloudUpload;
+          tmp9 = cloudUpload;
         }
         fn2 = undefined;
         if (null == upload) {
@@ -273,7 +275,7 @@ const memoResult = react.memo(function MediaKeyboard(channel) {
             return onSelectItem(obj);
           };
         }
-        tmp7(obj2);
+        tmp8(obj2);
       },
       onPollsPress() {
         const obj = AnalyticsUtilsDefault;
@@ -396,10 +398,10 @@ const memoResult = react.memo(function MediaKeyboard(channel) {
       return current.focusPhotosButton();
     },
     transitionState,
-    children: memo(chatInputRef(ref[37]), obj9)
+    children: memo(chatInputRef(ref[38]), obj9)
   };
   obj9 = { channel, draftType: tmp8.draftType, onPressCamera: memo.onPressCamera, onAttachPress: memo.onAttachPress, onPressItem: memo.onPressItem, onLongPressItem: memo.onLongPressItem, onViewAll: memo.onViewAll, onManageLimited: memo.onManageLimited, includedUploadIds: tmp8.includedUploadIds, extensions: allowedExtensions, allowCamera: mediaFilesAllowed, uploadDisabled: tmp8.uploadDisabled, uploadLimit: tmp8.uploadLimit, disableWhenReachedLimit: tmp8.disableWhenReachedLimit };
-  const tmp14 = chatInputRef(ref[36]);
+  const tmp14 = chatInputRef(ref[37]);
   return memo(tmp14, obj8);
 });
 let result = size.fileFinishedImporting("modules/media_keyboard/native/components/MediaKeyboard.tsx");

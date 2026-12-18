@@ -1,12 +1,12 @@
-// Module ID: 12518
-// Function ID: 12519
+// Module ID: 12629
+// Function ID: 12630
 // Name: getInlineForwardOptions
-// Dependencies: [1071, 5802, 2]
+// Dependencies: [1071, 5854, 2]
 // Exports: getInlineForwardOptions
 
-// Module 12518 (getInlineForwardOptions)
+// Module 12629 (getInlineForwardOptions)
 import Constants from "Constants" /* 1071 */;
-import MediaFormatTesters from "MediaFormatTesters" /* 5802 */;
+import MediaFormatTesters from "MediaFormatTesters" /* 5854 */;
 import size from "module_2" /* 2 */;
 
 let filename;

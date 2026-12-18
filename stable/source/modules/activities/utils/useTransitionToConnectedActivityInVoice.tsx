@@ -1,16 +1,16 @@
-// Module ID: 19896
-// Function ID: 19897
+// Module ID: 20115
+// Function ID: 20116
 // Name: useTransitionToConnectedActivityInVoice
-// Dependencies: [5, 19, 5037, 5091, 1071, 5109, 11733, 12177, 9851, 1108, 2]
+// Dependencies: [5, 19, 5093, 5147, 1071, 5165, 11837, 12298, 9924, 1108, 2]
 // Exports: default
 
-// Module 19896 (useTransitionToConnectedActivityInVoice)
+// Module 20115 (useTransitionToConnectedActivityInVoice)
 import Constants from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5037 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5091 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
 import size from "module_2" /* 2 */;
 
 let channelId, guild_id;
@@ -19,6 +19,7 @@ const ComponentActions = Constants.ComponentActions;
 const result = size.fileFinishedImporting("modules/activities/utils/useTransitionToConnectedActivityInVoice.tsx");
 
 export default function useTransitionToConnectedActivityInVoice(onTransition) {
+  let constants;
   onTransition = onTransition.onTransition;
   const items = [onTransition];
   const effect = react.useEffect(() => {
@@ -42,7 +43,7 @@ export default function useTransitionToConnectedActivityInVoice(onTransition) {
             } else if (arg0 === 2) {
               return { value, done: true };
             } else {
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else {
             try {
@@ -86,7 +87,7 @@ export default function useTransitionToConnectedActivityInVoice(onTransition) {
                       }
                     }
                     c4 = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "JSON", done: "JSON" };
                   }
                 } else if (arg0 === 1) {
                   c4 = 3;

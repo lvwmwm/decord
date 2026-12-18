@@ -1,10 +1,10 @@
-// Module ID: 19350
-// Function ID: 19351
+// Module ID: 19549
+// Function ID: 19550
 // Name: ConjureDebugFormat
 // Dependencies: [2]
 // Exports: debugLogEnv, formatBytes, formatCount, formatMs, formatObservedAt, shortBuildLabel
 
-// Module 19350 (ConjureDebugFormat)
+// Module 19549 (ConjureDebugFormat)
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/conjure/debug/ConjureDebugFormat.tsx");
@@ -110,10 +110,10 @@ export function formatMs(cpu_ms) {
   }
   return "\u2014";
 }
-export function formatCount(cache_read_input_tokens) {
+export function formatCount(errors) {
   let str = "\u2014";
-  if (Number.isFinite(cache_read_input_tokens)) {
-    str = cache_read_input_tokens.toLocaleString();
+  if (Number.isFinite(errors)) {
+    str = errors.toLocaleString();
   }
   return str;
 }

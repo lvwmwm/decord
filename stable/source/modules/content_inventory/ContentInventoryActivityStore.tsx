@@ -1,19 +1,22 @@
-// Module ID: 15532
-// Function ID: 15533
+// Module ID: 15659
+// Function ID: 15660
 // Name: ContentInventoryActivityStore
-// Dependencies: [5571, 8913, 8628, 8632, 8932, 5572, 8740, 8739, 12, 504, 572, 2]
+// Dependencies: [5093, 5623, 5445, 8987, 8702, 8706, 9006, 5624, 8815, 8814, 12, 504, 572, 2]
 
-// Module 15532 (ContentInventoryActivityStore)
+// Module 15659 (ContentInventoryActivityStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ActivityTypes from "ActivityTypes" /* 5572 */;
-import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8628 */;
-import utils from "utils" /* 8632 */;
-import matchUtils from "matchUtils" /* 8739 */;
-import ContentInventoryTypes from "ContentInventoryTypes" /* 8740 */;
-import PresenceStore from "PresenceStore" /* 5571 */;
-import ContentInventoryStore from "ContentInventoryStore" /* 8913 */;
+import ActivityTypes from "ActivityTypes" /* 5624 */;
+import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8702 */;
+import utils from "utils" /* 8706 */;
+import matchUtils from "matchUtils" /* 8814 */;
+import ContentInventoryTypes from "ContentInventoryTypes" /* 8815 */;
+import ContentInventoryAuthorType from "ContentInventoryAuthorType" /* 9006 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import PresenceStore from "PresenceStore" /* 5623 */;
+import VoiceStateStore from "VoiceStateStore" /* 5445 */;
+import ContentInventoryStore from "ContentInventoryStore" /* 8987 */;
 import size from "module_2" /* 2 */;
 
 let _require;
@@ -27,10 +30,10 @@ function getMatchingActivity(author_type) {
   let tmp3 = null;
   const obj = require("utils");
   if (!obj.isEntryExpired(author_type)) {
-    let tmpResult = tmp(8632);
+    let tmpResult = tmp(8706);
     let found;
     if (tmpResult.isEntryActive(author_type)) {
-      if (author_type.author_type === tmp(8932).ContentInventoryAuthorType.USER) {
+      if (author_type.author_type === tmp(9006).ContentInventoryAuthorType.USER) {
         const activities = PresenceStore.getActivities(author_type.author_id);
         found = activities.find((type) => {
           let result;
@@ -43,7 +46,7 @@ function getMatchingActivity(author_type) {
             }
             return result;
           }
-          let tmp4 = type.type !== tmp(5572).ActivityTypes.LISTENING;
+          let tmp4 = type.type !== tmp(5624).ActivityTypes.LISTENING;
           if (!tmp4) {
             const tmpResult5 = ContentInventoryTypes;
             tmp4 = !tmpResult5.isListenedSessionEntry(author_type);
@@ -59,6 +62,49 @@ function getMatchingActivity(author_type) {
     tmp3 = found;
   }
   return tmp3;
+}
+function hasAuthorLeftActivityVoiceChannel(content) {
+  const obj = ContentInventoryTypes;
+  if (obj.isLaunchedActivityEntry(content)) {
+    const tmpResult = utils;
+    if (tmpResult.isEntryActive(content)) {
+      if (content.author_type === ContentInventoryAuthorType.ContentInventoryAuthorType.USER) {
+        const channel = ChannelStore.getChannel(content.channel_id);
+        let tmp6 = !(null == channel || !channel.isGuildVocal());
+        null == channel || !channel.isGuildVocal();
+        if (tmp6) {
+          tmp6 = null == VoiceStateStore.getVoiceStateForChannel(channel.id, content.author_id);
+        }
+        return tmp6;
+      }
+    }
+  }
+  return false;
+}
+function detectAuthorLeftVoiceEntries() {
+  set = new Set();
+  const feeds = ContentInventoryStore.getFeeds();
+  const values = feeds.values();
+  const iter = values[Symbol.iterator]();
+  while (iter !== undefined) {
+    let entries = iter.next().entries;
+    for (const item10023 of entries) {
+      let content = item10023.content;
+      let tmp4 = content;
+      if (hasAuthorLeftActivityVoiceChannel(content)) {
+        let addResult = set.add(entryToKey(tmp4));
+      }
+      continue;
+    }
+    continue;
+  }
+  const obj3 = _modDef12;
+  let flag = !obj3.isEqual(set, set);
+  obj3.isEqual(set, set);
+  if (flag) {
+    flag = true;
+  }
+  return flag;
 }
 function detectMatchingActivityForEntries(entries) {
   const updatedKeys = new Set();
@@ -136,8 +182,10 @@ function handlePresenceUpdates() {
   return flag;
 }
 let items = [ContentInventoryEntryType.ContentInventoryEntryType.LISTENED_SESSION];
-let set = new Set(items);
+new Set(items);
 const map = new Map();
+let set1 = new Set();
+let set = set1;
 const Store = get_initializedDefault.Store;
 class ContentInventoryActivityStore extends Store {
   constructor() {
@@ -160,9 +208,14 @@ class ContentInventoryActivityStore extends Store {
     return applyArgumentsResult;
   }
   initialize() {
-    this.waitFor(ContentInventoryStore, PresenceStore);
+    this.waitFor(ChannelStore, ContentInventoryStore, PresenceStore, VoiceStateStore);
     const items = [PresenceStore];
     this.syncWith(items, handlePresenceUpdates);
+    const items1 = [ChannelStore, VoiceStateStore];
+    this.syncWith(items1, detectAuthorLeftVoiceEntries);
+  }
+  isAuthorLeftVoice(author_id) {
+    return set.has("" + author_id.author_id + ":" + author_id.id);
   }
   getMatchingActivity(author_id) {
     let value = null;
@@ -179,9 +232,11 @@ ContentInventoryActivityStore.displayName = "ContentInventoryActivityStore";
 let obj = {
   CONNECTION_OPEN: function handleConnectionOpen() {
     map.clear();
+    new Set();
   },
   CONTENT_INVENTORY_SET_FEED: function handleSetContentInventoryFeed(feed) {
-    return detectMatchingActivityForEntries(feed.feed.entries).updatedKeys.size > 0;
+    const tmp = detectMatchingActivityForEntries(feed.feed.entries).updatedKeys.size > 0 || detectAuthorLeftVoiceEntries();
+    return tmp;
   }
 };
 const contentInventoryActivityStore = new ContentInventoryActivityStore(DispatcherDefault, obj);

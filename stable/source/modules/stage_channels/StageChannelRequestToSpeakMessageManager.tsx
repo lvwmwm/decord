@@ -1,18 +1,18 @@
-// Module ID: 20337
-// Function ID: 20338
+// Module ID: 20554
+// Function ID: 20555
 // Name: StageChannelRequestToSpeakMessageManager
-// Dependencies: [502, 5037, 6116, 5120, 5091, 1389, 1071, 7565, 5045, 20338, 1087, 6011, 2]
+// Dependencies: [502, 5093, 6168, 5176, 5147, 1389, 1071, 7620, 5101, 20555, 1087, 6063, 2]
 
-// Module 20337 (StageChannelRequestToSpeakMessageManager)
+// Module 20554 (StageChannelRequestToSpeakMessageManager)
 import Constants from "Constants" /* 1071 */;
 import MessageTypes from "MessageTypes" /* 1087 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5037 */;
-import MessageStore from "MessageStore" /* 6116 */;
-import PermissionStore from "PermissionStore" /* 5120 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5091 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import MessageStore from "MessageStore" /* 6168 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
 import UserStore from "UserStore" /* 1389 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7565 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 import size from "module_2" /* 2 */;
 
 let can, messages, requestToSpeakTimestamp, user;
@@ -26,6 +26,7 @@ class StageChannelRequestToSpeakMessageManager extends AutomaticLifecycleManager
   }
   handleVoiceStateUpdates(voiceStates) {
     let channel;
+    let constants;
     let id;
     let voiceChannelId;
     voiceStates = voiceStates.voiceStates;

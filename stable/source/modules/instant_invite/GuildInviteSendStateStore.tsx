@@ -1,10 +1,10 @@
-// Module ID: 15641
-// Function ID: 15642
+// Module ID: 15774
+// Function ID: 15775
 // Name: GuildInviteSendStateStore
 // Dependencies: [560, 1265, 2]
 // Exports: setSendState
 
-// Module 15641 (GuildInviteSendStateStore)
+// Module 15774 (GuildInviteSendStateStore)
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

@@ -1,14 +1,13 @@
-// Module ID: 9666
-// Function ID: 9667
+// Module ID: 14615
+// Function ID: 14616
 // Name: ContentImpressionTrackerConstants
 // Dependencies: [2]
 
-// Module 9666 (ContentImpressionTrackerConstants)
+// Module 14615 (ContentImpressionTrackerConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/quests/lib/analytics/ContentImpressionTrackerConstants.tsx");
 
-export const MAX_BRAND_SAFETY_CONTEXT_ARRAY_LEN = 100;
 export const HEARTBEAT_SECONDS = 60;
 export const MIN_QUEST_VIEW_TIME_SECONDS = 1;
 export const MIN_QUEST_CONTENT_VISIBILITY_PERCENTAGE = 0.5;

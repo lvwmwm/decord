@@ -1,10 +1,10 @@
-// Module ID: 5724
-// Function ID: 5725
+// Module ID: 5776
+// Function ID: 5777
 // Name: components/Button/Button
-// Dependencies: [2, 5725]
+// Dependencies: [2, 5777]
 
-// Module 5724 (components/Button/Button)
-import BaseTextButton from "BaseTextButton" /* 5725 */;
+// Module 5776 (components/Button/Button)
+import BaseTextButton from "BaseTextButton" /* 5777 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("design/components/Button/native/Button.native.tsx");

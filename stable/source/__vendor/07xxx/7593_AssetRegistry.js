@@ -7,4 +7,4 @@
 import AssetRegistry from "AssetRegistry" /* 1119 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native", width: 24, height: 24, scales: [2, 3], hash: "6b87bd10c997f01ea0ccd2cea57f04c5", name: "ic_selection_none_24px", type: "png" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/platforms", width: 500, height: 500, scales: [1], hash: "df9cdfb6f7f1a0f370383360cce3dd97", name: "img_account_sync_crunchyroll_light_and_dark", type: "png" });

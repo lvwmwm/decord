@@ -1,16 +1,16 @@
-// Module ID: 20251
-// Function ID: 20252
+// Module ID: 20468
+// Function ID: 20469
 // Name: NativeOnDemandResourceManager
-// Dependencies: [5, 2136, 2123, 1071, 7565, 1150, 510, 5550, 2]
+// Dependencies: [5, 2137, 2124, 1071, 7620, 1150, 510, 5602, 2]
 
-// Module 20251 (NativeOnDemandResourceManager)
+// Module 20468 (NativeOnDemandResourceManager)
 import Storage3 from "Storage" /* 510 */;
 import Constants from "Constants" /* 1071 */;
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5550 */;
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 5602 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import MediaEngineStore from "MediaEngineStore" /* 2136 */;
-import AppStateStore from "AppStateStore" /* 2123 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7565 */;
+import MediaEngineStore from "MediaEngineStore" /* 2137 */;
+import AppStateStore from "AppStateStore" /* 2124 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3;
@@ -18,6 +18,7 @@ let c2, c3;
 const AppStates = Constants.AppStates;
 class NativeOnDemandResourceManager extends AutomaticLifecycleManager {
   constructor() {
+    let constants;
     let modeOptions;
     const applyArgumentsResult = HermesBuiltin.applyArguments(this, new.target);
     require = applyArgumentsResult;
@@ -51,7 +52,7 @@ class NativeOnDemandResourceManager extends AutomaticLifecycleManager {
           const obj7 = { value, done: true };
           return obj7;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -124,7 +125,7 @@ class NativeOnDemandResourceManager extends AutomaticLifecycleManager {
             closure_129_0.restoreAutoThreshold();
           }
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp32) {
           c3 = 3;
           throw tmp32;

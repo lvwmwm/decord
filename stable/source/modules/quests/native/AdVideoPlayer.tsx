@@ -1,21 +1,21 @@
-// Module ID: 16978
-// Function ID: 16979
+// Module ID: 17132
+// Function ID: 17133
 // Name: AdVideoPlayer
-// Dependencies: [32, 19, 17, 2123, 1071, 21, 575, 8880, 5188, 671, 16963, 1658, 5721, 5727, 5736, 6641, 1108, 504, 1381, 1244, 1633, 1113, 6811, 16979, 16981, 16983, 16985, 16986, 10912, 7904, 8856, 16987, 16988, 2]
+// Dependencies: [32, 19, 17, 2124, 1071, 21, 575, 8954, 5244, 671, 17116, 1659, 5773, 5779, 5788, 6696, 1108, 504, 1381, 1244, 1634, 1113, 6866, 17133, 17135, 17137, 17139, 17140, 11006, 7966, 8931, 17141, 17142, 2]
 
-// Module 16978 (AdVideoPlayer)
+// Module 17132 (AdVideoPlayer)
 import nativeDefault from "native" /* 575 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import media_playback_VideoDefault from "media_playback/Video" /* 8880 */;
-import AdsVideoTypes from "AdsVideoTypes" /* 16963 */;
+import media_playback_VideoDefault from "media_playback/Video" /* 8954 */;
+import AdsVideoTypes from "AdsVideoTypes" /* 17116 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AppStateStore from "AppStateStore" /* 2123 */;
+import AppStateStore from "AppStateStore" /* 2124 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import module_671 from "module_671" /* 671 */;
 import size_mod from "module_2" /* 2 */;
 

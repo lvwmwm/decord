@@ -1,18 +1,18 @@
-// Module ID: 20872
-// Function ID: 20873
+// Module ID: 21091
+// Function ID: 21092
 // Name: UpdateAppScreen
-// Dependencies: [17, 21, 5188, 575, 5710, 1113, 3240, 5724, 2]
+// Dependencies: [17, 21, 5244, 575, 5762, 1113, 3247, 5776, 2]
 // Exports: default
 
-// Module 20872 (UpdateAppScreen)
+// Module 21091 (UpdateAppScreen)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
-import _modDef3240 from "module_3240" /* 3240 */;
-import Text_Text from "Text/Text" /* 5710 */;
-import components_Button_Button from "components/Button/Button" /* 5724 */;
+import _modDef3247 from "module_3247" /* 3247 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import components_Button_Button from "components/Button/Button" /* 5776 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let BundleUpdaterManager;
@@ -42,11 +42,11 @@ export default function UpdateAppScreen() {
   let obj5;
   const tmp = closure_7();
   const obj = { style: tmp.container, children: items };
-  const obj2 = { variant: "heading-lg/semibold", children: intl.string(_modDef3240.yxqMCD) };
+  const obj2 = { variant: "heading-lg/semibold", children: intl.string(_modDef3247.yxqMCD) };
   const Text = Text_Text.Text;
   intl = intl4.intl;
   items = [hasOwnProperty(Text, obj2), , ];
-  const obj3 = { variant: "body-md/normal", color: "text-muted", children: intl2.string(_modDef3240.VBZJJg) };
+  const obj3 = { variant: "body-md/normal", color: "text-muted", children: intl2.string(_modDef3247.VBZJJg) };
   const Text2 = Text_Text.Text;
   intl2 = intl4.intl;
   items[1] = hasOwnProperty(Text2, obj3);
@@ -56,7 +56,7 @@ export default function UpdateAppScreen() {
       BundleUpdaterManager = BundleUpdaterManager.BundleUpdaterManager;
       BundleUpdaterManager.reload();
     },
-    text: intl3.string(_modDef3240.o4D6fm),
+    text: intl3.string(_modDef3247.o4D6fm),
     variant: "primary",
     size: "md"
   };

@@ -1,27 +1,30 @@
-// Module ID: 6005
-// Function ID: 6006
+// Module ID: 6057
+// Function ID: 6058
 // Name: UserOfferStore
-// Dependencies: [6006, 6007, 8557, 6009, 1389, 8332, 2184, 1391, 1082, 12, 504, 15194, 2179, 572, 2]
+// Dependencies: [6058, 6059, 8631, 6061, 1389, 8400, 2185, 1391, 1082, 15312, 12, 504, 1453, 15313, 2180, 15314, 572, 2]
 
-// Module 6005 (UserOfferStore)
+// Module 6057 (UserOfferStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1082 */;
-import PremiumUtils from "PremiumUtils" /* 2179 */;
-import PremiumOfferReminderExperiment from "PremiumOfferReminderExperiment" /* 15194 */;
-import DiscountRecord from "DiscountRecord" /* 6006 */;
-import ReferralTrialStore from "ReferralTrialStore" /* 6007 */;
-import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8557 */;
-import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6009 */;
+import ApexExperiment from "ApexExperiment" /* 1453 */;
+import PremiumUtils from "PremiumUtils" /* 2180 */;
+import ClearFetchingOfferCacheExperimentDefault from "ClearFetchingOfferCacheExperiment" /* 15312 */;
+import PremiumOfferReminderExperiment from "PremiumOfferReminderExperiment" /* 15313 */;
+import shouldIncludeGenericTrialOffers from "shouldIncludeGenericTrialOffers" /* 15314 */;
+import DiscountRecord from "DiscountRecord" /* 6058 */;
+import ReferralTrialStore from "ReferralTrialStore" /* 6059 */;
+import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8631 */;
+import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6061 */;
 import UserStore from "UserStore" /* 1389 */;
-import EntitlementStore from "EntitlementStore" /* 8332 */;
-import SubscriptionStore from "SubscriptionStore" /* 2184 */;
+import EntitlementStore from "EntitlementStore" /* 8400 */;
+import SubscriptionStore from "SubscriptionStore" /* 2185 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require;
+let _require, expiresAt;
 
 let c10;
 let closure_12;
@@ -93,6 +96,7 @@ function handleSubscriptionStoreUpdate() {
     const obj = _modDef12;
     closure_19.userDiscountOffers = obj.pick(closure_19.userDiscountOffers, unpackModuleId);
     closure_19.userTrialOffers = {};
+    closure_19.availableNudge = null;
     flag = true;
   }
   return flag;
@@ -103,8 +107,9 @@ function handleReferralTrialStoreUpdate() {
 ({ ANNUAL_DISCOUNT_IDS: c10, CHURN_DISCOUNT_IDS: unpackModuleId, DISCOUNT_OFFERS_REQUIRES_REMINDER_ROLLOUT: closure_12, SubscriptionPlanInfo: map1, SubscriptionTrials: closure_14, TRIAL_OFFERS_REQUIRES_REMINDER_ROLLOUT: closure_15 } = PremiumConstants);
 const OfferTriggerTypes = Constants.OfferTriggerTypes;
 let closure_17 = performance.now();
-let cooldownExpirationTimestamps = { userOffersLastFetchedAtDate: "isArray", userTrialOffers: {}, userDiscountOffers: {}, userDiscounts: "\u{1F1F2}\u{1F1EA}", isFetching: 6, lastFetchSuccessful: 1515, shouldTriggerOffer: "TRANSPARENT", cooldownExpirationTimestamps: { [OfferTriggerTypes.CHANNEL_OPENED]: 0, [OfferTriggerTypes.JOIN_VOICE_CHANNEL]: 0, [OfferTriggerTypes.PREMIUM_UPSELL_VIEWED]: 0, [OfferTriggerTypes.USER_PROFILE_ACTION]: 0, [OfferTriggerTypes.VIDEO_STREAM_ENDED]: 0 } };
+let cooldownExpirationTimestamps = { userOffersLastFetchedAtDate: "isArray", userTrialOffers: {}, userDiscountOffers: {}, userDiscounts: null, isFetching: false, shouldTriggerOffer: null, cooldownExpirationTimestamps: { [OfferTriggerTypes.CHANNEL_OPENED]: 0, [OfferTriggerTypes.JOIN_VOICE_CHANNEL]: 0, [OfferTriggerTypes.PREMIUM_UPSELL_VIEWED]: 0, [OfferTriggerTypes.USER_PROFILE_ACTION]: 0, [OfferTriggerTypes.VIDEO_STREAM_ENDED]: 0 }, availableNudge: null };
 let closure_19 = cooldownExpirationTimestamps;
+let c20 = false;
 const PersistedStore = get_initializedDefault.PersistedStore;
 class UserOfferStore extends PersistedStore {
   initialize(userTrialOffers) {
@@ -160,7 +165,8 @@ class UserOfferStore extends PersistedStore {
             [tmp, tmp2] = item;
             const items = [tmp, rehydrateDiscountOffer(tmp2)];
             return items;
-          }))
+          })),
+        availableNudge: null
       };
       const tmp2 = obj;
       let tmp3 = userTrialOffers;
@@ -187,9 +193,12 @@ class UserOfferStore extends PersistedStore {
       tmp = obj;
     }
     closure_19 = tmp;
-    this.waitFor(EntitlementStore, ReferralTrialStore, SubscriptionStore, UserStore);
-    let items = [UserStore];
-    this.syncWith(items, emitChanges);
+    c20 = false;
+    this.waitFor(ApexExperiment.ApexExperimentStore, EntitlementStore, ReferralTrialStore, SubscriptionStore, UserStore);
+    let items = [UserStore, ];
+    const syncWith = this.syncWith;
+    items[1] = ApexExperiment.ApexExperimentStore;
+    syncWith(items, emitChanges);
     const items1 = [SubscriptionStore];
     this.syncWith(items1, handleSubscriptionStoreUpdate);
     const items2 = [ReferralTrialStore];
@@ -216,10 +225,79 @@ class UserOfferStore extends PersistedStore {
     }
     return null;
   }
+  getGenericUserTrialOfferId() {
+    const values = Object.values(closure_19.userTrialOffers);
+    const found = values.filter((isGeneric) => isGeneric.isGeneric && !isGeneric.hasExpired && !isGeneric.isRedeemed);
+    const obj = _modDef12;
+    const minByResult = obj.minBy(found, (expiresAt) => {
+      expiresAt = expiresAt.expiresAt;
+      let num;
+      if (expiresAt != null) {
+        num = expiresAt.getTime();
+      }
+      if (num == null) {
+        num = Infinity;
+      }
+      return num;
+    });
+    let trialId;
+    if (minByResult != null) {
+      trialId = minByResult.trialId;
+    }
+    if (trialId == null) {
+      trialId = null;
+    }
+    return trialId;
+  }
+  getGenericUserDiscountOfferId(arg0) {
+    let closure_0 = arg0;
+    const values = Object.values(closure_19.userDiscountOffers);
+    const found = values.filter((isGeneric) => {
+      let tmp = isGeneric.isGeneric && !isGeneric.hasExpired() && !isGeneric.isApplied();
+      if (tmp) {
+        const discount = isGeneric.discount;
+        let hasItem;
+        if (discount != null) {
+          const planIds = discount.planIds;
+          if (planIds != null) {
+            hasItem = planIds.includes(closure_0);
+          }
+        }
+        tmp = true === hasItem;
+      }
+      return tmp;
+    });
+    const obj = _modDef12;
+    const minByResult = obj.minBy(found, (expiresAt) => {
+      expiresAt = expiresAt.expiresAt;
+      let num;
+      if (expiresAt != null) {
+        num = expiresAt.getTime();
+      }
+      if (num == null) {
+        num = Infinity;
+      }
+      return num;
+    });
+    let discountId;
+    if (minByResult != null) {
+      discountId = minByResult.discountId;
+    }
+    if (discountId == null) {
+      discountId = null;
+    }
+    return discountId;
+  }
   isFetchingOffer() {
-    let flag = closure_19.isFetching;
-    if (flag == null) {
-      flag = false;
+    let flag;
+    const obj = ClearFetchingOfferCacheExperimentDefault;
+    if (obj.getConfig({ location: "UserOfferStore.isFetching" })) {
+      flag = c20;
+    } else {
+      flag = closure_19.isFetching;
+      if (flag == null) {
+        flag = false;
+      }
     }
     return flag;
   }
@@ -227,28 +305,34 @@ class UserOfferStore extends PersistedStore {
     return null != closure_19.userOffersLastFetchedAtDate;
   }
   shouldFetchReferralOffer(tmp9Result) {
+    let flag;
     const userOffersLastFetchedAtDate = closure_19.userOffersLastFetchedAtDate;
-    let flag = closure_19.isFetching;
-    if (flag == null) {
-      flag = false;
+    const obj = ClearFetchingOfferCacheExperimentDefault;
+    if (obj.getConfig({ location: "UserOfferStore.isFetching" })) {
+      flag = c20;
+    } else {
+      flag = closure_19.isFetching;
+      if (flag == null) {
+        flag = false;
+      }
     }
     if (null == userOffersLastFetchedAtDate) {
       return !flag;
     } else {
       const _Date = Date;
-      let tmp2 = Date.now() - 600000 > userOffersLastFetchedAtDate;
-      let tmp3 = !flag;
-      if (tmp3) {
-        if (!tmp2) {
+      let tmp4 = Date.now() - 600000 > userOffersLastFetchedAtDate;
+      let tmp5 = !flag;
+      if (tmp5) {
+        if (!tmp4) {
           let num2 = tmp9Result;
           if (tmp9Result == null) {
             num2 = 0;
           }
-          tmp2 = num2 > userOffersLastFetchedAtDate;
+          tmp4 = num2 > userOffersLastFetchedAtDate;
         }
-        tmp3 = tmp2;
+        tmp5 = tmp4;
       }
-      return tmp3;
+      return tmp5;
     }
   }
   shouldShowTrialOfferReminder(trialId) {
@@ -274,18 +358,30 @@ class UserOfferStore extends PersistedStore {
       return items;
     }
     const values2 = Object.values(closure_19.userTrialOffers);
-    items = values2.filter((trialId) => {
-      let hasItem = closure_0.includes(trialId.trialId) && null != trialId.expiresAt && null != trialId.subscriptionTrial && items.includes(trialId.subscriptionTrial.skuId);
+    items = values2.filter((expiresAt) => {
+      let hasItem = null != expiresAt.expiresAt && null != expiresAt.subscriptionTrial && items.includes(expiresAt.subscriptionTrial.skuId);
       if (hasItem) {
-        const expiresAt = trialId.expiresAt;
+        expiresAt = expiresAt.expiresAt;
         const _Date = Date;
         const time = expiresAt.getTime();
         const timestamp = Date.now();
         const obj = PremiumUtils;
-        hasItem = time < timestamp + obj.getOfferNoticeThreshold(trialId);
+        hasItem = time < timestamp + obj.getOfferNoticeThreshold(expiresAt);
       }
       if (hasItem) {
-        hasItem = self.shouldShowTrialOfferReminder(trialId);
+        let hasItem1 = closure_0.includes(expiresAt.trialId);
+        if (!hasItem1) {
+          let isGeneric = expiresAt.isGeneric;
+          if (isGeneric) {
+            const obj2 = shouldIncludeGenericTrialOffers;
+            isGeneric = obj2.shouldIncludeGenericTrialOffers();
+          }
+          hasItem1 = isGeneric;
+        }
+        hasItem = hasItem1;
+      }
+      if (hasItem) {
+        hasItem = self.shouldShowTrialOfferReminder(expiresAt);
       }
       return hasItem;
     });
@@ -333,6 +429,14 @@ class UserOfferStore extends PersistedStore {
       return someResult;
     });
   }
+  getAvailableNudge() {
+    let availableNudge = null;
+    const obj = PremiumUtils;
+    if (!obj.isPremium(UserStore.getCurrentUser())) {
+      availableNudge = closure_19.availableNudge;
+    }
+    return availableNudge;
+  }
   getAcknowledgedOffers(arg0) {
     let closure_0 = arg0;
     const currentUser = UserStore.getCurrentUser();
@@ -378,9 +482,10 @@ class UserOfferStore extends PersistedStore {
     });
   }
   getUnacknowledgedOffers(arg0) {
-    let closure_0 = arg0;
+    let closure_0;
+    _require = arg0;
     const currentUser = UserStore.getCurrentUser();
-    const obj = PremiumUtils;
+    let obj = require("PremiumUtils");
     if (obj.isPremium(currentUser)) {
       let items;
       const self = this;
@@ -390,9 +495,21 @@ class UserOfferStore extends PersistedStore {
       return items;
     }
     const values = Object.values(closure_19.userTrialOffers);
-    items = values.filter((trialId) => {
-      const hasItem = closure_0.includes(trialId.trialId) && null == trialId.expiresAt;
-      return hasItem;
+    items = values.filter((expiresAt) => {
+      let tmp = null == expiresAt.expiresAt;
+      if (tmp) {
+        let hasItem = closure_0.includes(expiresAt.trialId);
+        if (!hasItem) {
+          let isGeneric = expiresAt.isGeneric;
+          if (isGeneric) {
+            const obj = shouldIncludeGenericTrialOffers;
+            isGeneric = obj.shouldIncludeGenericTrialOffers();
+          }
+          hasItem = isGeneric;
+        }
+        tmp = hasItem;
+      }
+      return tmp;
     });
   }
   hasAnyUnexpiredOffer() {
@@ -426,11 +543,10 @@ class UserOfferStore extends PersistedStore {
     closure_19.userDiscountOffers = {};
     closure_19.userOffersLastFetchedAtDate = undefined;
     closure_19.isFetching = false;
+    c20 = false;
+    closure_19.availableNudge = null;
     closure_19.shouldTriggerOffer = false;
     closure_19.cooldownExpirationTimestamps = { [closure_1_16.CHANNEL_OPENED]: 0, [closure_1_16.JOIN_VOICE_CHANNEL]: 0, [closure_1_16.PREMIUM_UPSELL_VIEWED]: 0, [closure_1_16.USER_PROFILE_ACTION]: 0, [closure_1_16.VIDEO_STREAM_ENDED]: 0 };
-  }
-  lastFetchSuccessful() {
-    return closure_19.lastFetchSuccessful;
   }
   canTriggerUserOffer(triggerType) {
     return false;
@@ -527,12 +643,31 @@ let items = [
       obj2[OfferTriggerTypes.VIDEO_STREAM_ENDED] = 0;
       return obj;
     }
+  },
+  (arg0) => {
+    let tmp = arg0;
+    if (null != arg0) {
+      const obj = { availableNudge: null };
+      const merged = Object.assign(arg0);
+      tmp = obj;
+    }
+    return tmp;
+  },
+  (arg0) => {
+    if (null != arg0) {
+      const _Object = Object;
+      if (Object.hasOwn(arg0, "lastFetchSuccessful")) {
+        delete tmp[`lastFetchSuccessful`];
+      }
+      return arg0;
+    }
   }
 ];
 UserOfferStore.migrations = items;
 let obj2 = {
   BILLING_USER_OFFER_FETCH_START: function handleUserOfferFetchStart() {
     closure_19.isFetching = true;
+    c20 = true;
   },
   BILLING_USER_TRIAL_OFFER_ACKNOWLEDGED_SUCCESS: function handleUserTrialOfferAcknowledgedSuccess(userTrialOffer) {
     userTrialOffer = userTrialOffer.userTrialOffer;
@@ -544,16 +679,19 @@ let obj2 = {
     closure_19.userOffersLastFetchedAtDate = Date.now();
   },
   BILLING_USER_OFFER_FETCH_SUCCESS: function handleUserOfferFetchSuccess(arg0) {
+    let availableNudge;
     let shouldTriggerOffer;
     let userDiscountOffer;
     let userTrialOffer;
-    ({ userTrialOffer, userDiscountOffer, shouldTriggerOffer } = arg0);
+    ({ userTrialOffer, userDiscountOffer, shouldTriggerOffer, availableNudge } = arg0);
     const tmp = null == userTrialOffer && null == userDiscountOffer;
     if (tmp) {
       closure_19.userTrialOffers = {};
       closure_19.userDiscountOffers = {};
       closure_19.userOffersLastFetchedAtDate = undefined;
       closure_19.isFetching = false;
+      c20 = false;
+      closure_19.availableNudge = null;
       if (!shouldTriggerOffer) {
         closure_19.shouldTriggerOffer = false;
         cooldownExpirationTimestamps = {};
@@ -574,12 +712,17 @@ let obj2 = {
     }
     closure_19.userOffersLastFetchedAtDate = Date.now();
     closure_19.isFetching = false;
-    closure_19.lastFetchSuccessful = true;
-    const tmp14 = closure_19;
+    c20 = false;
+    const tmp15 = closure_19;
     if (shouldTriggerOffer == null) {
       shouldTriggerOffer = false;
     }
-    tmp14.shouldTriggerOffer = shouldTriggerOffer;
+    tmp15.shouldTriggerOffer = shouldTriggerOffer;
+    const tmp16 = closure_19;
+    if (availableNudge == null) {
+      availableNudge = null;
+    }
+    tmp16.availableNudge = availableNudge;
   },
   BILLING_USER_OFFER_ACKNOWLEDGED_SUCCESS: function handleUserOfferAcknowledgedSuccess(arg0) {
     let userDiscount;
@@ -605,11 +748,12 @@ let obj2 = {
     closure_19.userDiscountOffers = {};
     closure_19.userOffersLastFetchedAtDate = undefined;
     closure_19.isFetching = false;
+    closure_19.availableNudge = null;
     closure_19.shouldTriggerOffer = false;
     closure_19.cooldownExpirationTimestamps = { [closure_1_16.CHANNEL_OPENED]: 0, [closure_1_16.JOIN_VOICE_CHANNEL]: 0, [closure_1_16.PREMIUM_UPSELL_VIEWED]: 0, [closure_1_16.USER_PROFILE_ACTION]: 0, [closure_1_16.VIDEO_STREAM_ENDED]: 0 };
     closure_19.userOffersLastFetchedAtDate = Date.now();
     closure_19.isFetching = false;
-    closure_19.lastFetchSuccessful = false;
+    c20 = false;
   },
   BILLING_USER_OFFER_REDEEMED: function handleUserOfferRedeemed(offerId) {
     offerId = offerId.offerId;
@@ -650,22 +794,26 @@ let obj2 = {
       closure_19.userTrialOffers[userTrialOffer.trialId] = userTrialOffer;
       closure_19.userDiscountOffers = {};
       closure_19.shouldTriggerOffer = false;
+      closure_19.availableNudge = null;
     } else if (null != userDiscountOffer) {
       closure_19.userDiscountOffers[userDiscountOffer.discountId] = userDiscountOffer;
       closure_19.userTrialOffers = {};
       closure_19.shouldTriggerOffer = false;
+      closure_19.availableNudge = null;
     } else if (true === triggerSuccess) {
       closure_19.shouldTriggerOffer = false;
     }
     closure_19.userOffersLastFetchedAtDate = Date.now();
     closure_19.isFetching = false;
-    closure_19.lastFetchSuccessful = true;
+    c20 = false;
   },
   LOGOUT: function handleLogout() {
     closure_19.userTrialOffers = {};
     closure_19.userDiscountOffers = {};
     closure_19.userOffersLastFetchedAtDate = undefined;
     closure_19.isFetching = false;
+    c20 = false;
+    closure_19.availableNudge = null;
     closure_19.shouldTriggerOffer = false;
     closure_19.cooldownExpirationTimestamps = { [closure_1_16.CHANNEL_OPENED]: 0, [closure_1_16.JOIN_VOICE_CHANNEL]: 0, [closure_1_16.PREMIUM_UPSELL_VIEWED]: 0, [closure_1_16.USER_PROFILE_ACTION]: 0, [closure_1_16.VIDEO_STREAM_ENDED]: 0 };
   }

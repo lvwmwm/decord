@@ -1,10 +1,10 @@
-// Module ID: 20863
-// Function ID: 20864
+// Module ID: 21082
+// Function ID: 21083
 // Name: SafetyFlowsModal
-// Dependencies: [32, 19, 21, 7314, 20861, 20864, 20868, 6830, 20870, 20872, 20873, 20874, 20875, 20883, 20884, 20866, 20865, 12273, 2]
+// Dependencies: [32, 19, 21, 7369, 21080, 21083, 21087, 6885, 21089, 21091, 21092, 21093, 21101, 21102, 21085, 21084, 12394, 2]
 // Exports: default
 
-// Module 20863 (SafetyFlowsModal)
+// Module 21082 (SafetyFlowsModal)
 import Fragment from "Fragment" /* 21 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -20,7 +20,7 @@ export default function SafetyFlowsModal(initialScreen) {
   setTask = undefined;
   initialScreen = initialScreen.initialScreen;
   [task, setTask] = react.useState(initialScreen.task);
-  let obj = task(7314);
+  let obj = task(7369);
   const items = [task];
   const navigatorScreens = obj.useNavigatorScreens(() => {
     let obj2;
@@ -69,30 +69,19 @@ export default function SafetyFlowsModal(initialScreen) {
         return closure_1_5(setTask(closure_1_2[9]), {});
       }
     };
-    obj[first(dependencyMap[4]).SafetyFlowScreens.AGE_VERIFICATION] = {
-      headerLeft() {
-        return null;
-      },
-      headerTitle() {
-        return null;
-      },
-      render() {
-        return closure_1_5(setTask(closure_1_2[10]), {});
-      }
-    };
     obj[first(dependencyMap[4]).SafetyFlowScreens.PARENTAL_CONSENT_CONNECTION] = {
       headerShown: false,
       customNavbar() {
-        return closure_1_5(task(closure_1_2[11]).ParentalConsentConnectionNavbar, {});
+        return closure_1_5(task(closure_1_2[10]).ParentalConsentConnectionNavbar, {});
       },
       render() {
-        return closure_1_5(setTask(closure_1_2[12]), {});
+        return closure_1_5(setTask(closure_1_2[11]), {});
       }
     };
     obj[first(dependencyMap[4]).SafetyFlowScreens.APP_STORE_PARENTAL_REVOCATION] = {
       headerShown: false,
       render() {
-        return closure_1_5(setTask(closure_1_2[13]), {});
+        return closure_1_5(setTask(closure_1_2[12]), {});
       }
     };
     obj[first(dependencyMap[4]).SafetyFlowScreens.ERROR] = {
@@ -103,7 +92,7 @@ export default function SafetyFlowsModal(initialScreen) {
         return null;
       },
       render() {
-        return closure_1_5(setTask(closure_1_2[14]), {});
+        return closure_1_5(setTask(closure_1_2[13]), {});
       }
     };
     obj5 = first(dependencyMap[7]);
@@ -123,7 +112,7 @@ export default function SafetyFlowsModal(initialScreen) {
       if (1 !== tasks.length) {
         const tasks1 = tmp.flow_context.tasks;
         const mapped = tasks1.map((task_type) => {
-          const obj = task(closure_1_2[15]);
+          const obj = task(closure_1_2[14]);
           return obj.getScreensForTaskType(task_type.task_type);
         });
         const found = mapped.filter((item) => null != item);
@@ -135,6 +124,6 @@ export default function SafetyFlowsModal(initialScreen) {
     }
   }, items);
   const memo1 = react.useMemo(() => ({ task, setTask }), items1);
-  const Provider = task(20865).SafetyFlowTaskContext.Provider;
+  const Provider = task(21084).SafetyFlowTaskContext.Provider;
   return <Provider value={memo1}>{null}</Provider>;
 };

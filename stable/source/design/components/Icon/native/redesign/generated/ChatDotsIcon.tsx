@@ -1,14 +1,14 @@
-// Module ID: 17403
-// Function ID: 17404
+// Module ID: 17548
+// Function ID: 17549
 // Name: ChatDotsIcon
-// Dependencies: [19, 21, 575, 5905, 17404, 2]
+// Dependencies: [19, 21, 575, 5957, 17549, 2]
 // Exports: ChatDotsIcon
 
-// Module 17403 (ChatDotsIcon)
+// Module 17548 (ChatDotsIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5905 */;
-import AssetRegistry from "AssetRegistry" /* 17404 */;
+import BaseIconImage2 from "BaseIconImage" /* 5957 */;
+import AssetRegistry from "AssetRegistry" /* 17549 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

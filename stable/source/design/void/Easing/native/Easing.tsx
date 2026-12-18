@@ -1,15 +1,15 @@
-// Module ID: 15361
-// Function ID: 15362
+// Module ID: 15482
+// Function ID: 15483
 // Name: Easing/Easing
-// Dependencies: [1658, 2]
+// Dependencies: [1659, 2]
 
-// Module 15361 (Easing/Easing)
-import _mod1658 from "module_1658" /* 1658 */;
+// Module 15482 (Easing/Easing)
+import _mod1659 from "module_1659" /* 1659 */;
 import size from "module_2" /* 2 */;
 
-const Easing = _mod1658.Easing;
+const Easing = _mod1659.Easing;
 const bezierResult = Easing.bezier(0.4, 0, 0.2, 1);
-const Easing2 = _mod1658.Easing;
+const Easing2 = _mod1659.Easing;
 const bezierResult1 = Easing2.bezier(0, 0, 0.2, 1);
 const result = size.fileFinishedImporting("design/void/Easing/native/Easing.tsx");
 

@@ -1,12 +1,12 @@
-// Module ID: 20065
-// Function ID: 20066
+// Module ID: 20279
+// Function ID: 20280
 // Name: getStreamIssueReportOptions
-// Dependencies: [5767, 1113, 2]
+// Dependencies: [5819, 1113, 2]
 // Exports: default
 
-// Module 20065 (getStreamIssueReportOptions)
+// Module 20279 (getStreamIssueReportOptions)
 import intl10 from "intl" /* 1113 */;
-import Constants from "Constants" /* 5767 */;
+import Constants from "Constants" /* 5819 */;
 import size from "module_2" /* 2 */;
 
 const StreamIssueReportReasons = Constants.StreamIssueReportReasons;

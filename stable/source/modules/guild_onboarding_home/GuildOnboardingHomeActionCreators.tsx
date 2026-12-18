@@ -1,20 +1,20 @@
-// Module ID: 13160
-// Function ID: 13161
+// Module ID: 13274
+// Function ID: 13275
 // Name: GuildOnboardingHomeActionCreators
-// Dependencies: [5, 5093, 5037, 7709, 8231, 1071, 572, 1287, 7710, 1258, 5750, 11, 2]
+// Dependencies: [5, 5149, 5093, 7765, 8299, 1071, 572, 1287, 7766, 1258, 5802, 11, 2]
 // Exports: clearNewMemberActions, completeNewMemberAction, fetchGuildHomeSettings, fetchNewMemberActions, selectHomeResourceChannel, selectNewMemberActionChannel
 
-// Module 13160 (GuildOnboardingHomeActionCreators)
+// Module 13274 (GuildOnboardingHomeActionCreators)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import transitionToChannel from "transitionToChannel" /* 5750 */;
+import transitionToChannel from "transitionToChannel" /* 5802 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ImpersonateStore from "ImpersonateStore" /* 5093 */;
-import ChannelStore from "ChannelStore" /* 5037 */;
-import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7709 */;
-import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8231 */;
+import ImpersonateStore from "ImpersonateStore" /* 5149 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7765 */;
+import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8299 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -68,7 +68,7 @@ obj = function _fetchNewMemberActions() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -122,7 +122,7 @@ obj = function _fetchNewMemberActions() {
             return { value: tmp, done: true };
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp18) {
           closure_3 = tmp18;
           if (0 === c4) {
@@ -152,7 +152,7 @@ obj = function _clearNewMemberActions() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -199,7 +199,7 @@ obj = function _clearNewMemberActions() {
               c4 = 0;
             }
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp18) {
           closure_3 = tmp18;

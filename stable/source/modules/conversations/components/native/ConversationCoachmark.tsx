@@ -1,20 +1,20 @@
-// Module ID: 14620
-// Function ID: 14621
+// Module ID: 14735
+// Function ID: 14736
 // Name: ConversationCoachmark
-// Dependencies: [32, 19, 17, 5034, 21, 5021, 5188, 575, 5710, 1113, 9646, 11460, 2]
+// Dependencies: [32, 19, 17, 5090, 21, 5076, 5244, 575, 5762, 1113, 9720, 11559, 2]
 // Exports: ConversationCoachmark
 
-// Module 14620 (ConversationCoachmark)
+// Module 14735 (ConversationCoachmark)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
-import dismissible_content from "dismissible_content" /* 5021 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5034 */;
-import Text_Text from "Text/Text" /* 5710 */;
+import dismissible_content from "dismissible_content" /* 5076 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
+import Text_Text from "Text/Text" /* 5762 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -44,12 +44,13 @@ const result = size.fileFinishedImporting("modules/conversations/components/nati
 export function ConversationCoachmark(arg0) {
   let children;
   let closure_1;
+  let constants;
   let isLast;
   let first;
   ({ children, isLast } = arg0);
   const tmp = closure_9();
   const ref = react.useRef(null);
-  let obj = first(9646);
+  let obj = first(9720);
   const tmp3 = _slicedToArray(obj.useSelectedDismissibleContent(items), 2);
   first = tmp3[0];
   dependencyMap = tmp5;
@@ -73,7 +74,7 @@ export function ConversationCoachmark(arg0) {
     intl2 = intl3.intl;
     return obj;
   }, items);
-  const obj2 = first(11460);
+  const obj2 = first(11559);
   const coachmark = obj2.useCoachmark(ref, memo);
   const items1 = [tmp3[1]];
   let coachmarkWrapper;

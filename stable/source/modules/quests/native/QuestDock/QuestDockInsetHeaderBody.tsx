@@ -1,25 +1,25 @@
-// Module ID: 17225
-// Function ID: 17226
+// Module ID: 17361
+// Function ID: 17362
 // Name: QuestDockInsetHeaderBody
-// Dependencies: [19, 17, 6054, 17114, 21, 575, 5188, 14494, 14493, 17111, 17202, 17226, 1633, 17187, 17184, 5710, 5724, 1188, 2]
+// Dependencies: [19, 17, 6106, 17241, 21, 575, 5244, 14608, 14607, 17238, 17338, 17362, 1634, 17320, 17317, 5762, 5776, 1188, 2]
 // Exports: QuestDockBodyQuestRewardTile, QuestDockBodyRewardTile
 
-// Module 17225 (QuestDockInsetHeaderBody)
+// Module 17361 (QuestDockInsetHeaderBody)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5710 */;
-import QuestConstants from "QuestConstants" /* 6054 */;
-import QuestRewardTileDefault from "QuestRewardTile" /* 14493 */;
-import QuestDockRewardTileDefault from "QuestDockRewardTile" /* 14494 */;
-import QuestDockHooks from "QuestDockHooks" /* 17111 */;
-import QuestDockBlurredContentBackgroundDefault from "QuestDockBlurredContentBackground" /* 17184 */;
-import PremiumRewardGradientDefault from "PremiumRewardGradient" /* 17187 */;
-import reactDefault from "react" /* 17202 */;
-import MobileQuestBarStandardCtaExperiment2 from "MobileQuestBarStandardCtaExperiment" /* 17226 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import QuestConstants from "QuestConstants" /* 6106 */;
+import QuestRewardTileDefault from "QuestRewardTile" /* 14607 */;
+import QuestDockRewardTileDefault from "QuestDockRewardTile" /* 14608 */;
+import QuestDockHooks from "QuestDockHooks" /* 17238 */;
+import QuestDockBlurredContentBackgroundDefault from "QuestDockBlurredContentBackground" /* 17317 */;
+import PremiumRewardGradientDefault from "PremiumRewardGradient" /* 17320 */;
+import reactDefault from "react" /* 17338 */;
+import MobileQuestBarStandardCtaExperiment2 from "MobileQuestBarStandardCtaExperiment" /* 17362 */;
 import react from "react" /* 19 */;
-import QuestDockConstants from "QuestDockConstants" /* 17114 */;
+import QuestDockConstants from "QuestDockConstants" /* 17241 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -99,7 +99,7 @@ const memoResult = react.memo(function QuestDockInsetHeaderBody(showBonusOrbsGra
     isVisibleToUser = "shiny" === ctaButtonVariant;
   }
   const enabled = useConfig(obj2, { autoTrackExposure: isVisibleToUser }).enabled;
-  const bottom = tmp5(1633)().bottom;
+  const bottom = tmp5(1634)().bottom;
   const obj3 = { visible: flag, glow: true, style: items, children: items5 };
   items = [tmp.wrapper, ];
   const obj4 = { paddingBottom: Math.max(bottom, QUEST_DOCK_EXPANDED_PADDING_BOTTOM) };
@@ -139,7 +139,7 @@ const memoResult = react.memo(function QuestDockInsetHeaderBody(showBonusOrbsGra
   if ("primary" === ctaButtonVariant) {
     const obj15 = { variant: "primary", grow: true, onPress: onCtaPress, loading: ctaLoading, icon: renderCtaIconResult, text: ctaText };
     renderCtaIconResult = undefined;
-    const Button = tmp2(5724).Button;
+    const Button = tmp2(5776).Button;
     if (renderCtaIcon != null) {
       renderCtaIconResult = renderCtaIcon();
     }

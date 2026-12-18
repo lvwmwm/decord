@@ -1,16 +1,16 @@
-// Module ID: 14543
-// Function ID: 14544
+// Module ID: 14658
+// Function ID: 14659
 // Name: MobileShopButtonCoachmark
-// Dependencies: [19, 5034, 21, 5188, 575, 5906, 1113, 11460, 2]
+// Dependencies: [19, 5090, 21, 5244, 575, 5958, 1113, 11559, 2]
 // Exports: default
 
-// Module 14543 (MobileShopButtonCoachmark)
+// Module 14658 (MobileShopButtonCoachmark)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5034 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5188 */;
+import createStyles from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let size;
@@ -49,6 +49,7 @@ export default function MobileShopButtonCoachmark(marketing) {
     closure_9.current = onDismiss;
   });
   const effect1 = onDismiss.useEffect(() => {
+    let constants;
     let ref;
     let ref2;
     return () => {

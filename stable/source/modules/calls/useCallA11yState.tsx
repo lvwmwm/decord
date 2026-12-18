@@ -1,12 +1,12 @@
-// Module ID: 18186
-// Function ID: 18187
+// Module ID: 18334
+// Function ID: 18335
 // Name: useCallA11yState
-// Dependencies: [502, 7972, 504, 2]
+// Dependencies: [502, 8035, 504, 2]
 // Exports: default
 
-// Module 18186 (useCallA11yState)
+// Module 18334 (useCallA11yState)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import CallStore from "CallStore" /* 7972 */;
+import CallStore from "CallStore" /* 8035 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

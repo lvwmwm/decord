@@ -1,29 +1,30 @@
-// Module ID: 7958
-// Function ID: 7959
+// Module ID: 8020
+// Function ID: 8021
 // Name: RelationshipActionCreators
-// Dependencies: [32, 5, 5130, 1389, 1071, 7959, 7948, 6613, 5617, 6584, 1113, 7960, 7961, 7962, 7963, 7970, 1287, 5244, 5195, 7954, 572, 7953, 2]
+// Dependencies: [32, 5, 5186, 1389, 1071, 8021, 8010, 6666, 5669, 6637, 1113, 8022, 8023, 8024, 8025, 8026, 8033, 1287, 5299, 5251, 8016, 572, 8015, 2]
 
-// Module 7958 (RelationshipActionCreators)
+// Module 8020 (RelationshipActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl10 from "intl" /* 1113 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import shared from "shared" /* 5195 */;
-import UserUtilsDefault from "UserUtils" /* 5244 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5617 */;
-import openQuarantineModeInfoModalDefault from "openQuarantineModeInfoModal" /* 6584 */;
-import ContextMenuActionCreators from "ContextMenuActionCreators" /* 6613 */;
-import Constants2 from "Constants" /* 7948 */;
-import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 7953 */;
-import SafetyToastsUtils from "SafetyToastsUtils" /* 7954 */;
-import RelationshipConstants from "RelationshipConstants" /* 7959 */;
-import ClaimAccountModalActionCreatorsAll from "ClaimAccountModalActionCreators" /* 7960 */;
-import UserLimitedAccessUtils from "UserLimitedAccessUtils" /* 7961 */;
-import FriendsUtils from "FriendsUtils" /* 7962 */;
-import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 7963 */;
-import SurveyActionTypes from "SurveyActionTypes" /* 7970 */;
+import shared from "shared" /* 5251 */;
+import UserUtilsDefault from "UserUtils" /* 5299 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
+import openQuarantineModeInfoModalDefault from "openQuarantineModeInfoModal" /* 6637 */;
+import ContextMenuActionCreators from "ContextMenuActionCreators" /* 6666 */;
+import Constants2 from "Constants" /* 8010 */;
+import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8015 */;
+import SafetyToastsUtils from "SafetyToastsUtils" /* 8016 */;
+import RelationshipConstants from "RelationshipConstants" /* 8021 */;
+import ClaimAccountModalActionCreatorsAll from "ClaimAccountModalActionCreators" /* 8022 */;
+import UserLimitedAccessUtils from "UserLimitedAccessUtils" /* 8023 */;
+import getRequestFailureMessageDefault from "getRequestFailureMessage" /* 8024 */;
+import FriendsUtils from "FriendsUtils" /* 8025 */;
+import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 8026 */;
+import SurveyActionTypes from "SurveyActionTypes" /* 8033 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import RelationshipStore from "RelationshipStore" /* 5130 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -61,7 +62,7 @@ function handleRelationshipAddError(error, SHOW_ALWAYS, userTag) {
   } else {
     if (403 === status) {
       if (num === constants.EMAIL_VERIFICATION_REQUIRED) {
-        const obj5 = {
+        const obj3 = {
           title: intl4.string(intl10.t.Gqf33E),
           body: intl5.string(intl10.t.GHOBdx),
           confirmText: intl6.string(intl10.t.HbTSE6),
@@ -76,7 +77,7 @@ function handleRelationshipAddError(error, SHOW_ALWAYS, userTag) {
         const obj6 = ContextMenuActionCreators;
         obj6.closeContextMenu();
         const obj7 = AlertActionCreatorsDefault;
-        obj7.show(obj5);
+        obj7.show(obj3);
       }
     }
     if (num === constants.USER_QUARANTINED) {
@@ -88,25 +89,30 @@ function handleRelationshipAddError(error, SHOW_ALWAYS, userTag) {
       if (!obj8.isLimitedAccessErrorCode(status, num)) {
         if (num !== tmp2.RELATIONSHIP_INVALID_NO_CONFIRMATION) {
           if (SHOW_ALWAYS === obj.SHOW_ALWAYS) {
-            let humanizeAbortCodeResult;
-            if (null != userTag) {
-              const humanizeAbortCode = FriendsUtils.humanizeAbortCode;
-              FriendsUtils;
-              if (!num) {
-                num = 0;
+            let tmp6 = getRequestFailureMessageDefault(error);
+            const tmp23 = importDefault;
+            if (tmp6 == null) {
+              let humanizeAbortCodeResult;
+              if (null != userTag) {
+                const humanizeAbortCode = FriendsUtils.humanizeAbortCode;
+                FriendsUtils;
+                if (!num) {
+                  num = 0;
+                }
+                humanizeAbortCodeResult = humanizeAbortCode(num, userTag);
+              } else {
+                const intl = tmp20(1113).intl;
+                humanizeAbortCodeResult = intl.string(tmp20(1113).t.paDJBM);
               }
-              humanizeAbortCodeResult = humanizeAbortCode(num, userTag);
-            } else {
-              const intl = tmp19(1113).intl;
-              humanizeAbortCodeResult = intl.string(tmp19(1113).t.paDJBM);
+              tmp6 = humanizeAbortCodeResult;
             }
-            obj = { title: intl2.string(intl10.t["6moJ8s"]), body: humanizeAbortCodeResult, confirmText: intl3.string(intl10.t.BddRzS) };
-            intl2 = tmp19(1113).intl;
-            intl3 = tmp19(1113).intl;
-            const tmp19Result2 = ContextMenuActionCreators;
-            tmp19Result2.closeContextMenu();
-            const obj3 = AlertActionCreatorsDefault;
-            obj3.show(obj);
+            obj = { title: intl2.string(intl10.t["6moJ8s"]), body: tmp6, confirmText: intl3.string(intl10.t.BddRzS) };
+            intl2 = tmp20(1113).intl;
+            intl3 = tmp20(1113).intl;
+            const tmp20Result2 = ContextMenuActionCreators;
+            tmp20Result2.closeContextMenu();
+            const tmp23Result = tmp23(5669);
+            tmp23Result.show(obj);
           }
         }
       }
@@ -158,7 +164,7 @@ let obj2 = {
           obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -208,13 +214,13 @@ let obj2 = {
               NONE = constants.NONE;
             }
             note = 1;
-            const HTTP = postResult(note[16]).HTTP;
+            const HTTP = postResult(note[17]).HTTP;
             const request = { url: closure_1_8.USER_RELATIONSHIPS(), body: obj6, context: importDefault, oldFormErrors: true, rejectWithError: obj5.rejectWithMigratedError() };
             const post = HTTP.post;
             obj6 = { username: tmp37, discriminator: parseInt(tmp38), note: dependencyMap };
             const _parseInt = parseInt;
             const merged = Object.assign(importAll);
-            obj5 = postResult(note[16]);
+            obj5 = postResult(note[17]);
             postResult = post(request);
             errorUxConfig = 2;
             c5 = 1;
@@ -321,19 +327,33 @@ let obj2 = {
       announce(obj.getSafetyToastTypeContent(SafetyToastType.BLOCK_SUCCESS, id, channelId));
     });
   },
-  unblockUser(id, arg1, channelId) {
+  unblockUser(id, arg1, channelId, onError) {
     let closure_0 = id;
     let closure_1 = channelId;
-    return obj2.removeRelationship(id, arg1, function onSuccess() {
+    let closure_2 = onError;
+    onError = undefined;
+    const removeRelationship = obj2.removeRelationship;
+    if (onError != null) {
+      onError = onError.onError;
+    }
+    return removeRelationship(id, arg1, function onSuccess() {
       const AccessibilityAnnouncer = shared.AccessibilityAnnouncer;
       const announce = AccessibilityAnnouncer.announce;
       obj = SafetyToastsUtils;
       announce(obj.getSafetyToastTypeContent(SafetyToastType.UNBLOCK_SUCCESS, id, channelId));
-    });
+      const tmp2 = onError;
+      if (onError != null) {
+        const onSuccess = tmp2.onSuccess;
+        if (onSuccess != null) {
+          onSuccess();
+        }
+      }
+    }, onError);
   },
-  removeRelationship(userId, context, arg2) {
+  removeRelationship(userId, context, arg2, arg3) {
     let closure_0;
     _require = arg2;
+    let closure_1 = arg3;
     const HTTP = require("HTTPUtils").HTTP;
     const del = HTTP.del;
     obj = { url: closure_8.USER_RELATIONSHIP(userId), context, oldFormErrors: true, rejectWithError: obj2.rejectWithMigratedError() };
@@ -345,10 +365,13 @@ let obj2 = {
       }
     });
     return nextPromise.catch(() => {
-      const AccessibilityAnnouncer = closure_0(dependencyMap[18]).AccessibilityAnnouncer;
+      const AccessibilityAnnouncer = shared.AccessibilityAnnouncer;
       const announce = AccessibilityAnnouncer.announce;
-      const intl = closure_0(dependencyMap[10]).intl;
-      announce(intl.string(closure_0(dependencyMap[10]).t.n6Jo3E));
+      const intl = intl10.intl;
+      announce(intl.string(intl10.t.n6Jo3E));
+      if (closure_1 != null) {
+        closure_1();
+      }
     });
   },
   updateRelationship(userId, c0) {
@@ -439,9 +462,9 @@ let obj2 = {
       announce(obj4.getSafetyToastTypeContent(SafetyToastType.IGNORE_SUCCESS, userId, channelId));
     });
     return nextPromise.catch(() => {
-      obj = channelId(dependencyMap[21]);
+      obj = channelId(dependencyMap[22]);
       obj.showFailedToast();
-      const AccessibilityAnnouncer = userId(dependencyMap[18]).AccessibilityAnnouncer;
+      const AccessibilityAnnouncer = userId(dependencyMap[19]).AccessibilityAnnouncer;
       const announce = AccessibilityAnnouncer.announce;
       const intl = userId(dependencyMap[10]).intl;
       announce(intl.string(userId(dependencyMap[10]).t.n6Jo3E));
@@ -469,9 +492,9 @@ let obj2 = {
       announce(obj4.getSafetyToastTypeContent(SafetyToastType.UNIGNORE_SUCCESS, userId, channelId));
     });
     return nextPromise.catch(() => {
-      obj = channelId(dependencyMap[21]);
+      obj = channelId(dependencyMap[22]);
       obj.showFailedToast();
-      const AccessibilityAnnouncer = userId(dependencyMap[18]).AccessibilityAnnouncer;
+      const AccessibilityAnnouncer = userId(dependencyMap[19]).AccessibilityAnnouncer;
       const announce = AccessibilityAnnouncer.announce;
       const intl = userId(dependencyMap[10]).intl;
       announce(intl.string(userId(dependencyMap[10]).t.n6Jo3E));

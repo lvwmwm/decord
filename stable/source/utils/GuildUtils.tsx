@@ -1,16 +1,16 @@
-// Module ID: 6581
-// Function ID: 6582
+// Module ID: 6634
+// Function ID: 6635
 // Name: GuildUtils
-// Dependencies: [5059, 1389, 1458, 1088, 572, 6582, 5244, 1113, 2]
+// Dependencies: [5115, 1389, 1457, 1088, 572, 6635, 5299, 1113, 2]
 // Exports: getGuildNameSuggestion
 
-// Module 6581 (GuildUtils)
+// Module 6634 (GuildUtils)
 import DurationsDefault from "Durations" /* 1088 */;
 import intl2 from "intl" /* 1113 */;
-import UserUtilsAll from "UserUtils" /* 5244 */;
-import GuildStore from "GuildStore" /* 5059 */;
+import UserUtilsAll from "UserUtils" /* 5299 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import UserStore from "UserStore" /* 1389 */;
-import LRUCache from "LRUCache" /* 1458 */;
+import LRUCache from "LRUCache" /* 1457 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 
@@ -50,7 +50,7 @@ let obj2 = {
     let closure_4;
     let flag2;
     let timeout;
-    const f91344 = () => {
+    const f92318 = () => {
       items = [];
       if (null == items) {
         const push = items.push;
@@ -128,7 +128,7 @@ let obj2 = {
           clearTimeout(timeout);
         }
         const _setTimeout2 = setTimeout;
-        timeout = setTimeout(f91344, 200);
+        timeout = setTimeout(f92318, 200);
       }
     }
     if (flag2) {
@@ -139,7 +139,7 @@ let obj2 = {
         clearTimeout(timeout);
       }
       const _setTimeout = setTimeout;
-      timeout = setTimeout(f91344, 200);
+      timeout = setTimeout(f92318, 200);
     }
   }
 };

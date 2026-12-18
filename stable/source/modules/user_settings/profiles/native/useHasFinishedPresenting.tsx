@@ -1,11 +1,11 @@
-// Module ID: 16566
-// Function ID: 16567
+// Module ID: 16647
+// Function ID: 16648
 // Name: useHasFinishedPresenting
-// Dependencies: [32, 19, 1505, 2]
+// Dependencies: [32, 19, 1506, 2]
 // Exports: default
 
-// Module 16566 (useHasFinishedPresenting)
-import useNavigation from "useNavigation" /* 1505 */;
+// Module 16647 (useHasFinishedPresenting)
+import useNavigation from "useNavigation" /* 1506 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

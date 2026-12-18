@@ -1,49 +1,50 @@
-// Module ID: 17227
-// Function ID: 17228
+// Module ID: 17363
+// Function ID: 17364
 // Name: QuestDockUnenrolledBackground
-// Dependencies: [19, 6054, 17114, 21, 575, 17146, 17108, 17228, 17224, 9679, 17229, 2]
+// Dependencies: [19, 6106, 17241, 21, 17275, 17235, 5753, 575, 17364, 17360, 9752, 17365, 2]
 
-// Module 17227 (QuestDockUnenrolledBackground)
+// Module 17363 (QuestDockUnenrolledBackground)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import QuestConstants from "QuestConstants" /* 6054 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9679 */;
-import QuestDockConstants from "QuestDockConstants" /* 17114 */;
-import QuestDockVideoBackgroundDefault from "QuestDockVideoBackground" /* 17229 */;
+import QuestConstants from "QuestConstants" /* 6106 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9752 */;
+import QuestDockConstants from "QuestDockConstants" /* 17241 */;
+import QuestDockVideoBackgroundDefault from "QuestDockVideoBackground" /* 17365 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 const QuestsExperimentLocations = QuestConstants.QuestsExperimentLocations;
 const expandedHeight = QuestDockConstants.QUEST_DOCK_LANDSCAPE_MEDIA_EXPANDED_HEIGHT;
 const jsx = Fragment.jsx;
-const NEUTRAL_79 = nativeDefault.unsafe_rawColors.NEUTRAL_79;
 const memoResult = react.memo(function QuestDockUnenrolledBackground() {
   let handleAcceptQuest;
   let mimetype;
   let staticUrl;
-  let tmp9;
+  let tmp10;
   let url;
   let videoAsset;
-  const obj = handleAcceptQuest(17146);
+  const obj = handleAcceptQuest(17275);
   const questDockQuest = obj.useQuestDockQuest();
-  const obj2 = handleAcceptQuest(17108);
+  const obj2 = handleAcceptQuest(17235);
   const questDockHeroAsset = obj2.useQuestDockHeroAsset(questDockQuest);
   ({ videoAsset, staticUrl } = questDockHeroAsset);
-  const QuestBarStartQuestOnClickExperiment = handleAcceptQuest(17228).QuestBarStartQuestOnClickExperiment;
-  const obj3 = { location: QuestsExperimentLocations.QUESTS_BAR_MOBILE };
-  let enabled = QuestBarStartQuestOnClickExperiment.useConfig(obj3).enabled;
-  const obj4 = handleAcceptQuest(17224);
-  const questDockAcceptQuest = obj4.useQuestDockAcceptQuest();
+  const obj3 = handleAcceptQuest(5753);
+  const token = obj3.useToken(nativeDefault.colors.BACKGROUND_SURFACE_HIGH);
+  const QuestBarStartQuestOnClickExperiment = handleAcceptQuest(17364).QuestBarStartQuestOnClickExperiment;
+  const obj4 = { location: QuestsExperimentLocations.QUESTS_BAR_MOBILE };
+  let enabled = QuestBarStartQuestOnClickExperiment.useConfig(obj4).enabled;
+  const obj5 = handleAcceptQuest(17360);
+  const questDockAcceptQuest = obj5.useQuestDockAcceptQuest();
   handleAcceptQuest = questDockAcceptQuest.handleAcceptQuest;
   const items = [handleAcceptQuest];
   const isEnrolling = questDockAcceptQuest.isEnrolling;
   const callback = react.useCallback(() => {
     handleAcceptQuest(AnalyticsTypes.QuestContentCTA.QUEST_BAR_HERO);
   }, items);
-  const obj5 = { expandedHeight, imageUrl: staticUrl, videoUrl: url, videoMimetype: mimetype, gradientBaseColor: NEUTRAL_79, onPress: tmp9, disabled: enabled };
+  const obj6 = { expandedHeight, imageUrl: staticUrl, videoUrl: url, videoMimetype: mimetype, gradientBaseColor: token, onPress: tmp10, disabled: enabled };
   url = undefined;
-  const tmp5 = jsx;
-  const tmp6 = QuestDockVideoBackgroundDefault;
+  const tmp6 = jsx;
+  const tmp7 = QuestDockVideoBackgroundDefault;
   if (videoAsset != null) {
     url = videoAsset.url;
   }
@@ -54,14 +55,14 @@ const memoResult = react.memo(function QuestDockUnenrolledBackground() {
   if (mimetype == null) {
     mimetype = null;
   }
-  tmp9 = undefined;
+  tmp10 = undefined;
   if (enabled) {
-    tmp9 = callback;
+    tmp10 = callback;
   }
   if (enabled) {
     enabled = isEnrolling;
   }
-  return tmp5(tmp6, obj5);
+  return tmp6(tmp7, obj6);
 });
 const result = size.fileFinishedImporting("modules/quests/native/QuestDock/QuestDockUnenrolledBackground.tsx");
 

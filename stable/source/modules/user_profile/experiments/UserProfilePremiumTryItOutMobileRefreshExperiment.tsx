@@ -1,11 +1,11 @@
-// Module ID: 15195
-// Function ID: 15196
+// Module ID: 15315
+// Function ID: 15316
 // Name: UserProfilePremiumTryItOutMobileRefreshExperiment
-// Dependencies: [1454, 2]
+// Dependencies: [1453, 2]
 // Exports: useTryItOutMobileRefreshConfig
 
-// Module 15195 (UserProfilePremiumTryItOutMobileRefreshExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 15315 (UserProfilePremiumTryItOutMobileRefreshExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

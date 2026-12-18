@@ -1,11 +1,11 @@
-// Module ID: 5079
-// Function ID: 5080
+// Module ID: 5135
+// Function ID: 5136
 // Name: GuildEntityDao
-// Dependencies: [5071, 5073, 2]
+// Dependencies: [5127, 5129, 2]
 
-// Module 5079 (GuildEntityDao)
-import Table from "Table" /* 5071 */;
-import TableId from "TableId" /* 5073 */;
+// Module 5135 (GuildEntityDao)
+import Table from "Table" /* 5127 */;
+import TableId from "TableId" /* 5129 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

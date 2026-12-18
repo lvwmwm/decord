@@ -1,11 +1,11 @@
-// Module ID: 14254
-// Function ID: 14255
+// Module ID: 14367
+// Function ID: 14368
 // Name: WebViewWindowProxySocketFactory
-// Dependencies: [14255, 14242, 2]
+// Dependencies: [14368, 14355, 2]
 // Exports: default
 
-// Module 14254 (WebViewWindowProxySocketFactory)
-import stripSensitiveLoggingDataDefault from "stripSensitiveLoggingData" /* 14242 */;
+// Module 14367 (WebViewWindowProxySocketFactory)
+import stripSensitiveLoggingDataDefault from "stripSensitiveLoggingData" /* 14355 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/rpc/native/server/transports/WebViewWindowProxySocketFactory.tsx");
@@ -33,6 +33,6 @@ export default function _default(logger) {
       info(combined, stripSensitiveLoggingDataDefault(arg0));
     }
   };
-  const tmp = new logger(14255)(obj);
+  const tmp = new logger(14368)(obj);
   return tmp;
 };

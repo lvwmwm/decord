@@ -1,16 +1,16 @@
-// Module ID: 7743
-// Function ID: 7744
+// Module ID: 7799
+// Function ID: 7800
 // Name: ApplicationAssetUtils
-// Dependencies: [32, 5, 7744, 1071, 38, 3, 1287, 572, 1451, 2]
+// Dependencies: [32, 5, 7800, 1071, 38, 3, 1287, 572, 1450, 2]
 // Exports: getAssetFromImageURL, getAssetIds, getAssetImage
 
-// Module 7743 (ApplicationAssetUtils)
+// Module 7799 (ApplicationAssetUtils)
 import _modDef38 from "module_38" /* 38 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import ImageLoaderUtils from "ImageLoaderUtils" /* 1451 */;
+import ImageLoaderUtils from "ImageLoaderUtils" /* 1450 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationAssetsStore from "ApplicationAssetsStore" /* 7744 */;
+import ApplicationAssetsStore from "ApplicationAssetsStore" /* 7800 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -20,7 +20,7 @@ let PlatformTypes;
 let metroRequire;
 let tmp;
 const LoggerDefault = tmp(3);
-const f93259 = (item) => {
+const f94233 = (item) => {
   let startsWithResult;
   if (item != null) {
     startsWithResult = item.startsWith("http:");
@@ -104,7 +104,7 @@ obj = function _resolveExternalAssets() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       while (true) {
@@ -175,7 +175,7 @@ obj = function _resolveExternalAssets() {
           }
         }
         c9 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     }
   });
@@ -183,7 +183,7 @@ obj = function _resolveExternalAssets() {
 };
 function updateUrlAssetIds(arr, arg1) {
   let num = 0;
-  if (arr.filter(f93259).length > 0) {
+  if (arr.filter(f94233).length > 0) {
     let num3 = 0;
     let num4 = 0;
     num = 0;
@@ -522,7 +522,7 @@ export { fetchAssetIds };
 export function getAssetIds(id, arr) {
   const items = [];
   let num = 0;
-  if (arr.filter(f93259).length > 0) {
+  if (arr.filter(f94233).length > 0) {
     let num3 = 0;
     let num4 = 0;
     num = 0;

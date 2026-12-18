@@ -1,12 +1,12 @@
-// Module ID: 20328
-// Function ID: 20329
+// Module ID: 20545
+// Function ID: 20546
 // Name: SearchTokensManager
-// Dependencies: [2196, 7565, 13222, 2]
+// Dependencies: [2197, 7620, 13336, 2]
 
-// Module 20328 (SearchTokensManager)
-import IntlLoaderStore from "IntlLoaderStore" /* 2196 */;
-import SearchUtils from "SearchUtils" /* 13222 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7565 */;
+// Module 20545 (SearchTokensManager)
+import IntlLoaderStore from "IntlLoaderStore" /* 2197 */;
+import SearchUtils from "SearchUtils" /* 13336 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 import size from "module_2" /* 2 */;
 
 const React2 = IntlLoaderStore.subscribeToIntlLoadingSuccess;

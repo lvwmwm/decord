@@ -1,12 +1,12 @@
-// Module ID: 12760
-// Function ID: 12761
+// Module ID: 12871
+// Function ID: 12872
 // Name: useCheckpointHasUserStats
-// Dependencies: [12528, 504, 2]
+// Dependencies: [12639, 504, 2]
 // Exports: default
 
-// Module 12760 (useCheckpointHasUserStats)
+// Module 12871 (useCheckpointHasUserStats)
 import get_initialized from "get initialized" /* 504 */;
-import CheckpointStore2 from "CheckpointStore" /* 12528 */;
+import CheckpointStore2 from "CheckpointStore" /* 12639 */;
 import size from "module_2" /* 2 */;
 
 const CheckpointStore = CheckpointStore2;
@@ -15,6 +15,7 @@ const CheckpointFetchStates = CheckpointStore2.CheckpointFetchStates;
 const result = size.fileFinishedImporting("modules/checkpoint/hooks/useCheckpointHasUserStats.tsx");
 
 export default function useCheckpointHasUserStats() {
+  let constants;
   const items = [CheckpointStore];
   const obj = get_initialized;
   return obj.useStateFromStores(items, () => CheckpointStore.fetchState !== constants.SUCCESS || null != CheckpointStore.stats);

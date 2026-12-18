@@ -1,11 +1,11 @@
-// Module ID: 9855
-// Function ID: 9856
+// Module ID: 9928
+// Function ID: 9929
 // Name: useSelectedParticipant
-// Dependencies: [5382, 504, 2]
+// Dependencies: [5433, 504, 2]
 // Exports: default
 
-// Module 9855 (useSelectedParticipant)
-import ChannelRTCStore from "ChannelRTCStore" /* 5382 */;
+// Module 9928 (useSelectedParticipant)
+import ChannelRTCStore from "ChannelRTCStore" /* 5433 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

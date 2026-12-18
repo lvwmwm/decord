@@ -1,26 +1,26 @@
-// Module ID: 19579
-// Function ID: 19580
+// Module ID: 19783
+// Function ID: 19784
 // Name: DisplayNameLockeAbstractUI
-// Dependencies: [19, 21, 19580, 19581, 19582, 6902, 5906, 2]
+// Dependencies: [19, 21, 19784, 19785, 19786, 6957, 5958, 2]
 // Exports: DisplayNameLockeAbstractUI
 
-// Module 19579 (DisplayNameLockeAbstractUI)
+// Module 19783 (DisplayNameLockeAbstractUI)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 6902 */;
-import _modDef19580 from "module_19580" /* 19580 */;
-import _modDef19581 from "module_19581" /* 19581 */;
-import _modDef19582 from "module_19582" /* 19582 */;
+import react_native from "react-native" /* 6957 */;
+import _modDef19784 from "module_19784" /* 19784 */;
+import _modDef19785 from "module_19785" /* 19785 */;
+import _modDef19786 from "module_19786" /* 19786 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef19580 };
+let obj2 = { uri: _modDef19784 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef19581 };
+let obj3 = { uri: _modDef19785 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef19582 };
-({ uri: _modDef19582 });
+obj[3] = { uri: _modDef19786 };
+({ uri: _modDef19786 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/DisplayNameLockeAbstractUI.native.tsx");
 

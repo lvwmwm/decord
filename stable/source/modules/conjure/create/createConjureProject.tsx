@@ -1,15 +1,15 @@
-// Module ID: 19311
-// Function ID: 19312
+// Module ID: 19516
+// Function ID: 19517
 // Name: createConjureProject
-// Dependencies: [5, 7802, 7758, 19312, 2]
+// Dependencies: [5, 7863, 7814, 19216, 2]
 // Exports: default
 
-// Module 19311 (createConjureProject)
+// Module 19516 (createConjureProject)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7802 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7863 */;
 import size from "module_2" /* 2 */;
 
-let closure_1, guild_id, templateId;
+let closure_1, closure_3, guild_id;
 
 let c3;
 let closure_4;
@@ -20,7 +20,6 @@ let obj = function _createConjureProject() {
     const iter = (async (arg0, value) => {
       let c0;
       let c1;
-      let c2;
       if (c5 === 2) {
         c5 = 3;
         throw new TypeError("Generator functions may not be called on executing generators");
@@ -30,7 +29,7 @@ let obj = function _createConjureProject() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -43,11 +42,10 @@ let obj = function _createConjureProject() {
               c5 = 3;
               return { value, done: true };
             } else {
-              let closure_2 = tmp;
+              closure_3 = tmp4;
               guild_id = undefined;
               c1 = undefined;
-              templateId = undefined;
-              ({ guildId: c0, modelSettings: c1, templateId: c2 } = closure_0);
+              ({ guildId: c0, modelSettings: c1 } = closure_0);
               value = undefined;
               c4 = 1;
               c5 = 1;
@@ -82,15 +80,14 @@ let obj = function _createConjureProject() {
             c5 = 3;
             return { value, done: true };
           } else {
-            const obj9 = { templateId };
-            closure_131_3(value, obj9);
+            closure_131_3(value);
             closure_1 = c1;
-            const tmp31 = closure_131_4;
-            const tmp32 = value;
+            const tmp30 = closure_131_4;
+            const tmp31 = value;
             if (c1 == null) {
               closure_1 = closure_131_0(closure_131_1[3]).CONJURE_DEFAULT_TIER_SETTINGS;
             }
-            tmp31(tmp32, closure_1);
+            tmp30(tmp31, closure_1);
             c5 = 3;
             return { value, done: true };
           }

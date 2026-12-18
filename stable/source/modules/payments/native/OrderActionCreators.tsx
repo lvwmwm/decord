@@ -1,14 +1,14 @@
-// Module ID: 5984
-// Function ID: 5985
+// Module ID: 6036
+// Function ID: 6037
 // Name: OrderActionCreators
-// Dependencies: [5, 5936, 1071, 3, 1287, 5000, 572, 5985, 2]
+// Dependencies: [5, 5988, 1071, 3, 1287, 5056, 572, 6037, 2]
 // Exports: cancelOrderSigning, discardOrder, getOrCreateOrder, markOrderAsSigningInProgress, patchOrder, patchOrderLineItem, updateOrder
 
-// Module 5984 (OrderActionCreators)
+// Module 6036 (OrderActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import PaymentConstants from "PaymentConstants" /* 5936 */;
+import PaymentConstants from "PaymentConstants" /* 5988 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -18,6 +18,7 @@ function getOrders() {
   return obj(...arguments);
 }
 let obj = function _getOrders() {
+  let constants;
   obj = _asyncToGenerator(async (options) => {
     let c5 = 0;
     let c6 = 0;
@@ -33,7 +34,7 @@ let obj = function _getOrders() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -169,7 +170,7 @@ obj = function _createOrder() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -398,7 +399,7 @@ obj = function _getOrCreateOrder() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -565,7 +566,7 @@ obj = function _patchOrderLineItem() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -705,7 +706,7 @@ obj = function _patchOrder() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -854,7 +855,7 @@ obj = function _updateOrder() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c4;
@@ -1035,7 +1036,7 @@ obj = function _markOrderAsSigningInProgress() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -1075,7 +1076,7 @@ obj = function _markOrderAsSigningInProgress() {
                   const obj2 = { value, done: true };
                   return obj2;
                 } else {
-                  return { value: "JSON", done: null };
+                  return { value: "JSON", done: "JSON" };
                 }
               } else {
                 let c4;
@@ -1198,7 +1199,7 @@ obj = function _markOrderAsSigningInProgress() {
                       c4 = 0;
                       c11 = null;
                       logger = 3;
-                      return { value: "JSON", done: null };
+                      return { value: "JSON", done: "JSON" };
                     }
                   } else if (arg0 === 1) {
                     logger = 3;
@@ -1257,7 +1258,7 @@ obj = function _markOrderAsSigningInProgress() {
           return obj;
         } else {
           c1 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp8) {
         c1 = 3;
@@ -1268,7 +1269,6 @@ obj = function _markOrderAsSigningInProgress() {
   return obj(...arguments);
 };
 obj = function _cancelOrderSigning() {
-  let logger;
   obj = _asyncToGenerator(async (arg0, value) => {
     let closure_0 = arg0;
     if (c1 === 2) {
@@ -1282,7 +1282,7 @@ obj = function _cancelOrderSigning() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -1323,7 +1323,7 @@ obj = function _cancelOrderSigning() {
                     const obj2 = { value, done: true };
                     return obj2;
                   } else {
-                    return { value: "JSON", done: null };
+                    return { value: "JSON", done: "JSON" };
                   }
                 } else {
                   let c3;
@@ -1497,9 +1497,8 @@ let closure_6 = tmp2;
 let c11 = null;
 const map = new Map();
 let result = size.fileFinishedImporting("modules/payments/native/OrderActionCreators.tsx");
-const logger_export = tmp2;
 
-export { logger_export as logger };
+export const logger = tmp2;
 export const DRAFT_ORDER_LOOKBACK_DAYS = 3;
 export { getOrders };
 export { createOrder };

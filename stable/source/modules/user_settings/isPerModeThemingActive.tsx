@@ -1,10 +1,10 @@
-// Module ID: 5247
-// Function ID: 5248
+// Module ID: 5302
+// Function ID: 5303
 // Name: isPerModeThemingActive
 // Dependencies: [1193, 1195, 1196, 2]
 // Exports: isPerModeThemingActive
 
-// Module 5247 (isPerModeThemingActive)
+// Module 5302 (isPerModeThemingActive)
 import ThemeConstants from "ThemeConstants" /* 1196 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;

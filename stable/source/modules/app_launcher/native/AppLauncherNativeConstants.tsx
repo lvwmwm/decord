@@ -1,13 +1,13 @@
-// Module ID: 1504
-// Function ID: 1505
+// Module ID: 1505
+// Function ID: 1506
 // Name: AppLauncherNativeConstants
-// Dependencies: [1505, 575, 2, 1628]
+// Dependencies: [1506, 575, 2, 1629]
 // Exports: useAppLauncherNavigation
 
-// Module 1504 (AppLauncherNativeConstants)
+// Module 1505 (AppLauncherNativeConstants)
 import nativeDefault from "native" /* 575 */;
-import useNavigation from "useNavigation" /* 1505 */;
-import AssetRegistryDefault from "AssetRegistry" /* 1628 */;
+import useNavigation from "useNavigation" /* 1506 */;
+import AssetRegistryDefault from "AssetRegistry" /* 1629 */;
 import size from "module_2" /* 2 */;
 
 const PX_16 = nativeDefault.space.PX_16;

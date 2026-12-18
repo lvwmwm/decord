@@ -1,24 +1,24 @@
-// Module ID: 7268
-// Function ID: 7269
+// Module ID: 7323
+// Function ID: 7324
 // Name: Login
-// Dependencies: [5, 32, 19, 17, 7269, 502, 1071, 21, 5188, 6811, 5710, 5618, 1113, 1381, 6545, 7270, 1505, 504, 1508, 5858, 7272, 5632, 7273, 7274, 7275, 5863, 7276, 7280, 7281, 7283, 7277, 5724, 7284, 1630, 7286, 7288, 6915, 7292, 5709, 7296, 7267, 2]
+// Dependencies: [5, 32, 19, 17, 7324, 502, 1071, 21, 5244, 6866, 5762, 5670, 1113, 1381, 6598, 7325, 1506, 504, 1509, 5910, 7327, 5684, 7328, 7329, 7330, 5915, 7331, 7335, 7336, 7338, 7332, 5776, 7339, 1631, 7341, 7343, 6970, 7347, 5761, 7351, 7322, 2]
 // Exports: default
 
-// Module 7268 (Login)
+// Module 7323 (Login)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl10 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5618 */;
-import Text_Text from "Text/Text" /* 5710 */;
-import Pressables from "Pressables" /* 6811 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5670 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import Pressables from "Pressables" /* 6866 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import PhoneStore from "PhoneStore" /* 7269 */;
+import PhoneStore from "PhoneStore" /* 7324 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5188 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -190,7 +190,7 @@ export default function Login(isMultiAccount) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -242,7 +242,7 @@ export default function Login(isMultiAccount) {
               v0 = 0;
               closure_129_3(false);
               c5 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             } else {
               if (closure_0 === closure_0(ref[20]).PasswordResetMethods.ONE_TIME_LOGIN) {
                 const obj = closure_0(ref[21]);
@@ -262,7 +262,7 @@ export default function Login(isMultiAccount) {
           v0 = 0;
           closure_129_3(false);
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp43) {
         ref = tmp43;
@@ -297,7 +297,7 @@ export default function Login(isMultiAccount) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -357,7 +357,7 @@ export default function Login(isMultiAccount) {
               c6 = 0;
             }
             c8 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp19) {
           closure_5 = tmp19;
@@ -396,7 +396,7 @@ export default function Login(isMultiAccount) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -461,7 +461,7 @@ export default function Login(isMultiAccount) {
           closure_129_3(false);
         }
         c5 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp48) {
         ref = tmp48;
         if (0 === v0) {

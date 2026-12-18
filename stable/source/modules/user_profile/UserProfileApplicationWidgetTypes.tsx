@@ -1,11 +1,11 @@
-// Module ID: 7793
-// Function ID: 7794
+// Module ID: 7856
+// Function ID: 7857
 // Name: UserProfileApplicationWidgetTypes
-// Dependencies: [7790, 2]
+// Dependencies: [7853, 2]
 // Exports: isApplicationWidgetWithId
 
-// Module 7793 (UserProfileApplicationWidgetTypes)
-import WidgetType from "WidgetType" /* 7790 */;
+// Module 7856 (UserProfileApplicationWidgetTypes)
+import WidgetType from "WidgetType" /* 7853 */;
 import size from "module_2" /* 2 */;
 
 class ApplicationWidget {
@@ -53,6 +53,6 @@ const prototype = ApplicationWidget.prototype;
 const result = size.fileFinishedImporting("modules/user_profile/UserProfileApplicationWidgetTypes.tsx");
 
 export { ApplicationWidget };
-export function isApplicationWidgetWithId(applicationId, arg1) {
-  return null != arg1 && applicationId instanceof ApplicationWidget && applicationId.applicationId === arg1;
+export function isApplicationWidgetWithId(applicationId, application_id) {
+  return null != application_id && applicationId instanceof ApplicationWidget && applicationId.applicationId === application_id;
 }

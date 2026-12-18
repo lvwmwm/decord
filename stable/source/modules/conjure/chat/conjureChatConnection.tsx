@@ -1,17 +1,17 @@
-// Module ID: 7818
-// Function ID: 7819
+// Module ID: 7879
+// Function ID: 7880
 // Name: conjureChatConnection
-// Dependencies: [572, 7755, 1113, 4340, 7819, 7763, 7758, 2]
+// Dependencies: [572, 7811, 1113, 4381, 7880, 7823, 7814, 2]
 // Exports: appendTurnStep, sendFailedStep, sendQueuedMessageAction
 
-// Module 7818 (conjureChatConnection)
+// Module 7879 (conjureChatConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl2 from "intl" /* 1113 */;
-import _modDef4340 from "module_4340" /* 4340 */;
-import conjureAgentReaction from "conjureAgentReaction" /* 7755 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7758 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7763 */;
-import ConjureAnalytics from "ConjureAnalytics" /* 7819 */;
+import _modDef4381 from "module_4381" /* 4381 */;
+import conjureAgentReaction from "conjureAgentReaction" /* 7811 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7814 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7823 */;
+import ConjureAnalytics from "ConjureAnalytics" /* 7880 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -87,6 +87,12 @@ let obj = {
     const obj2 = { type: "CONJURE_TURN_NOTIFICATION", projectId, body: body.summary, nonce: body.nonce };
     obj.dispatch(obj2);
   },
+  turn_released(turnId, projectId) {
+    projectId = projectId.projectId;
+    const obj = DispatcherDefault;
+    const obj2 = { type: "CONJURE_CHAT_TURN_RELEASED", projectId, turnId: turnId.turn_id };
+    obj.dispatch(obj2);
+  },
   provisional_todo(turnId, projectId) {
     projectId = projectId.projectId;
     const obj = DispatcherDefault;
@@ -120,7 +126,7 @@ let obj2 = {
       obj5.dispatch(obj);
     } else {
       const intl = intl2.intl;
-      const stringResult = intl.string(_modDef4340["913RMa"]);
+      const stringResult = intl.string(_modDef4381["913RMa"]);
       let tmp = obj4;
       const tmp13 = importDefault;
       if (obj4 === undefined) {
@@ -131,7 +137,7 @@ let obj2 = {
       const tmp13Result = tmp13(572);
       tmp13Result.dispatch(obj3);
       const obj6 = { message: stringResult };
-      const trackConjureErrored = tmp11(7819).trackConjureErrored;
+      const trackConjureErrored = tmp11(7880).trackConjureErrored;
       ConjureAnalytics;
       const merged = Object.assign(tmp);
       trackConjureErrored(projectId, obj6);
@@ -221,7 +227,7 @@ let obj2 = {
       obj5.dispatch(obj);
     } else {
       const intl = intl2.intl;
-      const stringResult = intl.string(_modDef4340["0+RUWx"]);
+      const stringResult = intl.string(_modDef4381["0+RUWx"]);
       let tmp = obj4;
       const tmp13 = importDefault;
       if (obj4 === undefined) {
@@ -232,7 +238,7 @@ let obj2 = {
       const tmp13Result = tmp13(572);
       tmp13Result.dispatch(obj3);
       const obj6 = { message: stringResult };
-      const trackConjureErrored = tmp11(7819).trackConjureErrored;
+      const trackConjureErrored = tmp11(7880).trackConjureErrored;
       ConjureAnalytics;
       const merged = Object.assign(tmp);
       trackConjureErrored(projectId, obj6);
@@ -263,6 +269,14 @@ let obj2 = {
     if (null != server_change.server_change) {
       const obj2 = { type: "CONJURE_CHAT_TURN_PATCH", projectId: tmp, turnId: server_change.turn_id, patch: obj3 };
       obj3 = { serverChange: server_change.server_change };
+      const obj = DispatcherDefault;
+      obj.dispatch(obj2);
+    }
+  },
+  discord_access_request(discord_access_request, arg1) {
+    if (null != discord_access_request.discord_access_request) {
+      const obj2 = { type: "CONJURE_CHAT_TURN_PATCH", projectId: tmp, turnId: discord_access_request.turn_id, patch: obj3 };
+      obj3 = { discordAccessRequest: discord_access_request.discord_access_request };
       const obj = DispatcherDefault;
       obj.dispatch(obj2);
     }

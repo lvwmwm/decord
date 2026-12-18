@@ -1,30 +1,32 @@
-// Module ID: 11015
-// Function ID: 11016
+// Module ID: 11109
+// Function ID: 11110
 // Name: trackOnEmojiPickerOpened
-// Dependencies: [19, 6066, 5037, 5091, 1071, 1392, 1229, 11016, 11017, 5569, 5138, 2]
+// Dependencies: [19, 6118, 5093, 5147, 1071, 1392, 1229, 11110, 11111, 11112, 5621, 5194, 2]
 // Exports: useTrackOnEmojiPickerOpenedForReactions
 
-// Module 11015 (trackOnEmojiPickerOpened)
+// Module 11109 (trackOnEmojiPickerOpened)
 import Constants from "Constants" /* 1071 */;
 import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1229 */;
 import EmojiConstants from "EmojiConstants" /* 1392 */;
-import EmojiUtilsDefault from "EmojiUtils" /* 5138 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5569 */;
-import useTopAndNewlyAddedEmojis from "useTopAndNewlyAddedEmojis" /* 11016 */;
+import EmojiUtilsDefault from "EmojiUtils" /* 5194 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5621 */;
+import ExpressionPickerSession from "ExpressionPickerSession" /* 11110 */;
+import useTopAndNewlyAddedEmojis from "useTopAndNewlyAddedEmojis" /* 11111 */;
 import react from "react" /* 19 */;
-import EmojiStore from "EmojiStore" /* 6066 */;
-import ChannelStore from "ChannelStore" /* 5037 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5091 */;
+import EmojiStore from "EmojiStore" /* 6118 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
 import size from "module_2" /* 2 */;
 
 let animated;
 
 let tmp6;
-const useEmojiHotrail = tmp6(11017);
+const useEmojiHotrail = tmp6(11112);
 function trackOnEmojiPickerOpened(current) {
   let EXPRESSION_PICKER_OPENED;
   let analyticsObject;
   let containerWidth;
+  let extraProperties;
   let guildEmoji;
   let intention;
   let isBurstReaction;
@@ -37,7 +39,7 @@ function trackOnEmojiPickerOpened(current) {
   let topEmojis;
   let visibleNewlyAddedEmojis;
   let visibleTopEmojis;
-  ({ intention, analyticsObject } = current);
+  ({ intention, analyticsObject, extraProperties } = current);
   ({ containerWidth, rowSize, isBurstReaction } = current);
   const channel = ChannelStore.getChannel(SelectedChannelStore.getChannelId());
   let guildId;
@@ -137,12 +139,13 @@ function trackOnEmojiPickerOpened(current) {
     const obj4 = { location_object: analyticsObject };
   }
   const merged1 = Object.assign(tmp18);
+  const merged2 = Object.assign(extraProperties);
   trackWithMetadata(EXPRESSION_PICKER_OPENED, obj);
 }
 const AnalyticEvents = Constants.AnalyticEvents;
 const EmojiIntention = EmojiConstants.EmojiIntention;
 const ExpressionPickerViewType = ExpressionPickerConstants.ExpressionPickerViewType;
-const result = size.fileFinishedImporting("modules/emoji_picker/analytics/trackOnEmojiPickerOpened.tsx");
+let result = size.fileFinishedImporting("modules/emoji_picker/analytics/trackOnEmojiPickerOpened.tsx");
 
 export default trackOnEmojiPickerOpened;
 export function useTrackOnEmojiPickerOpenedForReactions(set) {
@@ -150,6 +153,12 @@ export function useTrackOnEmojiPickerOpenedForReactions(set) {
   const effect = react.useEffect(() => {
     if (ref.current.intention === EmojiIntention.REACTION) {
       trackOnEmojiPickerOpened(tmp.current);
+      const obj = { location: ExpressionPickerSession.REACTION_PICKER_SESSION_LOCATION, locationObject: tmp2 };
+      const beginExpressionPickerSession = ExpressionPickerSession.beginExpressionPickerSession;
+      const EMOJI = ExpressionPickerViewType.EMOJI;
+      ExpressionPickerSession;
+      const result = beginExpressionPickerSession(EMOJI, obj);
+      return ExpressionPickerSession.endExpressionPickerSession;
     }
   }, []);
 }

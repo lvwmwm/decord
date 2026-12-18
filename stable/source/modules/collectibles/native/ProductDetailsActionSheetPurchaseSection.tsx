@@ -1,35 +1,35 @@
-// Module ID: 14752
-// Function ID: 14753
+// Module ID: 14867
+// Function ID: 14868
 // Name: ProductDetailsActionSheetPurchaseSection
-// Dependencies: [32, 19, 17, 8300, 1073, 1071, 10367, 1391, 21, 5188, 575, 8041, 12505, 5619, 13839, 1113, 9481, 9500, 8797, 5730, 1505, 7612, 5757, 14753, 2124, 8283, 14761, 1074, 14762, 10357, 8694, 5710, 5725, 2117, 8660, 504, 14723, 2179, 8296, 8295, 9482, 10061, 8656, 14764, 9480, 10366, 14765, 14766, 1633, 5724, 14767, 1244, 1381, 5947, 5618, 2]
+// Dependencies: [32, 19, 17, 8368, 1073, 1071, 10440, 1391, 21, 5244, 575, 8106, 12616, 5671, 13950, 1113, 9555, 9573, 8872, 5782, 1506, 7667, 5809, 14868, 2125, 8351, 14875, 1074, 14876, 10430, 8769, 5762, 5777, 2118, 8735, 504, 14838, 2180, 8364, 8363, 9556, 10132, 8731, 14878, 9554, 10439, 14879, 14880, 1634, 5776, 14881, 1244, 1381, 5999, 5670, 2]
 // Exports: default
 
-// Module 14752 (ProductDetailsActionSheetPurchaseSection)
+// Module 14867 (ProductDetailsActionSheetPurchaseSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1113 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import CollectiblesItemType from "CollectiblesItemType" /* 2117 */;
-import asyncRequire from "asyncRequire" /* 2124 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5618 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5619 */;
-import Text_Text from "Text/Text" /* 5710 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5757 */;
-import ReleaseChannelUtils from "ReleaseChannelUtils" /* 5947 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7612 */;
-import OrbsIcon from "OrbsIcon" /* 8694 */;
-import ProductPurchaseSuccessActionCreatorsDefault from "ProductPurchaseSuccessActionCreators" /* 10357 */;
-import MainTabsConstants from "MainTabsConstants" /* 10367 */;
-import openGiftModal from "openGiftModal" /* 13839 */;
+import CollectiblesItemType from "CollectiblesItemType" /* 2118 */;
+import asyncRequire from "asyncRequire" /* 2125 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5670 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
+import ReleaseChannelUtils from "ReleaseChannelUtils" /* 5999 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7667 */;
+import OrbsIcon from "OrbsIcon" /* 8769 */;
+import ProductPurchaseSuccessActionCreatorsDefault from "ProductPurchaseSuccessActionCreators" /* 10430 */;
+import MainTabsConstants from "MainTabsConstants" /* 10440 */;
+import openGiftModal from "openGiftModal" /* 13950 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8300 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8368 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let importDefault, navigation;
@@ -111,12 +111,12 @@ function VCButton(balance) {
   const tmp = closure_17();
   react = tmp;
   const tmp2 = balance;
-  let obj = balance(9481);
+  let obj = balance(9555);
   const virtualCurrencyData = obj.useVirtualCurrencyData(product, flag);
   ({ price, canAfford } = virtualCurrencyData);
-  let obj2 = balance(9500);
+  let obj2 = balance(9573);
   let isDisabled = obj2.useProductDisableState(product.skuId).isDisabled;
-  let obj3 = balance(8797);
+  let obj3 = balance(8872);
   const isPartiallyOwnedBundle = obj3.useProductPurchaseState(product).isPartiallyOwnedBundle;
   if (!isDisabled) {
     isDisabled = !canAfford;
@@ -129,9 +129,9 @@ function VCButton(balance) {
   } else {
     str = "primary";
   }
-  const tmp2Result = tmp2(5730);
+  const tmp2Result = tmp2(5782);
   color = tmp2Result.useButtonTextColorStyles(str);
-  const tmp2Result2 = tmp2(1505);
+  const tmp2Result2 = tmp2(1506);
   navigation = tmp2Result2.useNavigation();
   analyticsLocations = useAnalyticsLocationsDefault().analyticsLocations;
   let items = [navigation, product, balance, analyticsLocations, stageCollectibleChangeForEditProfile];
@@ -197,7 +197,7 @@ function VCButton(balance) {
         }
       }
     };
-    obj2.pushLazy(asyncRequire(14753, dependencyMap.paths), obj3, ORB_CHECKOUT_MODAL);
+    obj2.pushLazy(asyncRequire(14868, dependencyMap.paths), obj3, ORB_CHECKOUT_MODAL);
   }, items);
   if (null == price) {
     return null;
@@ -236,7 +236,7 @@ function VCButton(balance) {
     };
     intl = tmp2(1113).intl;
     obj6 = { orbPrice: price.amount };
-    const obj7 = { style: tmp.buttonContainer, children: closure_13(tmp2(5725).BaseTextButton, obj8) };
+    const obj7 = { style: tmp.buttonContainer, children: closure_13(tmp2(5777).BaseTextButton, obj8) };
     obj8 = {
       loading: false,
       textElement: closure_13(color, obj5),
@@ -338,7 +338,7 @@ export default function ProductDetailsActionSheetPurchaseSection(product) {
   const result1 = obj7.isFreeCollectiblesProduct(product);
   const obj8 = require("CollectiblesProductUtils");
   const result2 = obj8.isOrbsExclusiveProduct(product);
-  const obj9 = require("module_9482");
+  const obj9 = require("module_9556");
   const balance = obj9.useFetchVirtualCurrencyBalance().balance;
   const obj10 = require("NativePaymentHooks");
   nativePaymentsConnected = obj10.useNativeIAPPayments().nativePaymentsConnected;

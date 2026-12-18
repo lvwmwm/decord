@@ -1,20 +1,20 @@
-// Module ID: 20336
-// Function ID: 20337
+// Module ID: 20553
+// Function ID: 20554
 // Name: StageBoostUpsellManager
-// Dependencies: [5620, 5037, 5120, 5091, 6025, 7565, 5619, 6027, 9234, 5045, 6037, 2124, 2]
+// Dependencies: [5672, 5093, 5176, 5147, 6077, 7620, 5671, 6079, 9308, 5101, 6089, 2125, 2]
 
-// Module 20336 (StageBoostUpsellManager)
-import asyncRequire from "asyncRequire" /* 2124 */;
-import StageChannelPermissions from "StageChannelPermissions" /* 5045 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5619 */;
-import StageChannelsConstants from "StageChannelsConstants" /* 6025 */;
-import StageMediaHooks from "StageMediaHooks" /* 6027 */;
-import useChannelVideoLimit from "useChannelVideoLimit" /* 9234 */;
-import ActionSheetStore from "ActionSheetStore" /* 5620 */;
-import ChannelStore from "ChannelStore" /* 5037 */;
-import PermissionStore from "PermissionStore" /* 5120 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5091 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7565 */;
+// Module 20553 (StageBoostUpsellManager)
+import asyncRequire from "asyncRequire" /* 2125 */;
+import StageChannelPermissions from "StageChannelPermissions" /* 5101 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import StageChannelsConstants from "StageChannelsConstants" /* 6077 */;
+import StageMediaHooks from "StageMediaHooks" /* 6079 */;
+import useChannelVideoLimit from "useChannelVideoLimit" /* 9308 */;
+import ActionSheetStore from "ActionSheetStore" /* 5672 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 import size from "module_2" /* 2 */;
 
 const STAGE_BOOSTING_SHEET_KEY = StageChannelsConstants.STAGE_BOOSTING_SHEET_KEY;
@@ -52,7 +52,7 @@ class StageBoostUpsellManager extends AutomaticLifecycleManager {
                 if (PermissionStore.can(StageChannelPermissions.MODERATE_STAGE_CHANNEL_PERMISSIONS, channel)) {
                   const obj2 = { channel };
                   const obj3 = ActionSheetActionCreatorsDefault;
-                  obj3.openLazy(asyncRequire(6037, tmp7.paths), STAGE_BOOSTING_SHEET_KEY, obj2);
+                  obj3.openLazy(asyncRequire(6089, tmp7.paths), STAGE_BOOSTING_SHEET_KEY, obj2);
                   c8 = true;
                 }
               }

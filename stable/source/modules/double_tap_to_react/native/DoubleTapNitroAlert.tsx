@@ -1,21 +1,21 @@
-// Module ID: 8418
-// Function ID: 8419
+// Module ID: 8485
+// Function ID: 8486
 // Name: DoubleTapNitroAlert
-// Dependencies: [19, 17, 8414, 1071, 8419, 21, 5188, 8206, 5632, 5636, 6919, 1113, 2]
+// Dependencies: [19, 17, 8481, 1071, 8486, 21, 5244, 8274, 5684, 5688, 6974, 1113, 2]
 // Exports: default
 
-// Module 8418 (DoubleTapNitroAlert)
+// Module 8485 (DoubleTapNitroAlert)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1113 */;
-import AlertModal2 from "AlertModal" /* 5636 */;
-import CircleErrorIcon from "CircleErrorIcon" /* 6919 */;
-import openUserSettings from "openUserSettings" /* 8206 */;
-import DoubleTapToRaectConstants from "DoubleTapToRaectConstants" /* 8414 */;
-import SettingsConstants from "SettingsConstants" /* 8419 */;
+import AlertModal2 from "AlertModal" /* 5688 */;
+import CircleErrorIcon from "CircleErrorIcon" /* 6974 */;
+import openUserSettings from "openUserSettings" /* 8274 */;
+import DoubleTapToRaectConstants from "DoubleTapToRaectConstants" /* 8481 */;
+import SettingsConstants from "SettingsConstants" /* 8486 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5188 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c9;
@@ -30,6 +30,7 @@ let closure_10 = createStyles.createStyles({ icon: { alignItems: "center", justi
 const result = size.fileFinishedImporting("modules/double_tap_to_react/native/DoubleTapNitroAlert.tsx");
 
 export default function DoubleTapNitroAlert(emojiName) {
+  let constants;
   let constants2;
   let intl;
   let intl2;

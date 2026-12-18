@@ -1,25 +1,25 @@
-// Module ID: 20522
-// Function ID: 20523
+// Module ID: 20737
+// Function ID: 20738
 // Name: useModifyPermissions
-// Dependencies: [32, 19, 5037, 5094, 5059, 5120, 1389, 20521, 1071, 504, 12, 20523, 8246, 8247, 8248, 38, 1257, 2]
+// Dependencies: [32, 19, 5093, 5150, 5115, 5176, 1389, 20736, 1071, 504, 12, 20738, 8314, 8315, 8316, 38, 1257, 2]
 // Exports: default
 
-// Module 20522 (useModifyPermissions)
+// Module 20737 (useModifyPermissions)
 import _modDef12 from "module_12" /* 12 */;
 import _modDef38 from "module_38" /* 38 */;
 import Constants from "Constants" /* 1071 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8246 */;
-import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8247 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8248 */;
-import IntegrationSettingsActionCreatorsDefault from "IntegrationSettingsActionCreators" /* 20523 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8314 */;
+import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8315 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8316 */;
+import IntegrationSettingsActionCreatorsDefault from "IntegrationSettingsActionCreators" /* 20738 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5037 */;
-import GuildRoleStore from "GuildRoleStore" /* 5094 */;
-import GuildStore from "GuildStore" /* 5059 */;
-import PermissionStore from "PermissionStore" /* 5120 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildRoleStore from "GuildRoleStore" /* 5150 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
 import UserStore from "UserStore" /* 1389 */;
-import IntegrationPermissionStore from "IntegrationPermissionStore" /* 20521 */;
+import IntegrationPermissionStore from "IntegrationPermissionStore" /* 20736 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -33,6 +33,7 @@ export default function useModifyPermissions(id, arg1, arg2) {
   let applicationPermissions;
   let closure_1;
   let closure_2;
+  let constants;
   let items22;
   let stateFromStores2;
   _require = id;

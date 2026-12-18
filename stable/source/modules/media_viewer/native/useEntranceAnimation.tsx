@@ -1,35 +1,23 @@
-// Module ID: 14698
-// Function ID: 14699
+// Module ID: 14817
+// Function ID: 14818
 // Name: useEntranceAnimation
-// Dependencies: [32, 19, 1188, 560, 1265, 5736, 1711, 2]
+// Dependencies: [32, 19, 1188, 5788, 1712, 2]
 // Exports: useEntranceAnimation
 
-// Module 14698 (useEntranceAnimation)
+// Module 14817 (useEntranceAnimation)
 import native from "native" /* 1188 */;
-import react_native from "react-native" /* 1265 */;
-import _mod1711 from "module_1711" /* 1711 */;
-import timing_timing from "timing/timing" /* 5736 */;
+import _mod1712 from "module_1712" /* 1712 */;
+import timing_timing from "timing/timing" /* 5788 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 
-const require = globalThis.__r;
-let _require, set;
+let set;
 
-function setUseEntranceAnimationState(arg0) {
-  let closure_0;
-  _require = arg0;
-  obj = require("react-native");
-  obj.batchUpdates(() => obj2.setState(closure_0));
-}
 let obj = { duration: 300, easing: native.STANDARD_EASING };
-const obj2 = module_560.create(() => ({ isComplete: false }));
-let closure_7 = { code: "(function useEntranceAnimationTsx1(){let[scheduleOnRN,setUseEntranceAnimationState]=this.__closure;scheduleOnRN(setUseEntranceAnimationState,{isComplete:true});})" };
-let closure_8 = { code: "(function useEntranceAnimationTsx2(){let[scheduleOnRN,setUseEntranceAnimationState,incrementLoads]=this.__closure;scheduleOnRN(setUseEntranceAnimationState,{isComplete:true});scheduleOnRN(incrementLoads);})" };
+let closure_5 = { code: "(function useEntranceAnimationTsx1(){let[scheduleOnRN,incrementLoads]=this.__closure;scheduleOnRN(incrementLoads);})" };
 let result = size.fileFinishedImporting("modules/media_viewer/native/useEntranceAnimation.tsx");
 
-export const useEntranceAnimationState = obj2;
 export function useEntranceAnimation(entranceAnimationDriver) {
   let callback;
   let tmp2;
@@ -41,59 +29,32 @@ export function useEntranceAnimation(entranceAnimationDriver) {
   let items = [entranceAnimationDriver];
   let items1 = [callback, entranceAnimationDriver];
   const handleLoadStart = react.useCallback(() => {
-    let state;
-    let tmp5;
-    let tmp6;
-    let tmp7;
-    obj = react_native;
-    obj.batchUpdates(() => state.setState({ isComplete: false }));
-    const items = [closure_7, , ];
     set = entranceAnimationDriver.set;
-    const withTiming = timing_timing.withTiming;
-    timing_timing;
-    items[1] = _mod1711.scheduleOnRN;
-    items[2] = setUseEntranceAnimationState;
-    let c0;
-    let c1;
-    [tmp5, tmp6, tmp7] = items;
-    function useEntranceAnimationTsx1() {
-      _undefined(c1, { isComplete: true });
-    }
-    const items1 = [tmp6, tmp7];
-    useEntranceAnimationTsx1.__closure = items1;
-    useEntranceAnimationTsx1.__workletHash = 16107047177659;
-    useEntranceAnimationTsx1.__initData = tmp5;
-    const result = set(withTiming(1, obj, "respect-motion-settings", useEntranceAnimationTsx1));
+    obj = timing_timing;
+    const result = set(obj.withTiming(1, obj));
   }, items);
   const handleError = react.useCallback(() => {
-    let state;
+    let tmp11;
+    let tmp12;
     let tmp13;
-    let tmp14;
-    let tmp15;
-    let tmp16;
     const tmp = entranceAnimationDriver;
     if (1 !== entranceAnimationDriver.get()) {
-      obj = react_native;
-      obj.batchUpdates(() => state.setState({ isComplete: false }));
       set = tmp.set;
-      const items = [closure_8, , , ];
+      const items = [closure_5, , ];
       const withTiming = timing_timing.withTiming;
-      items[1] = _mod1711.scheduleOnRN;
-      items[2] = setUseEntranceAnimationState;
-      items[3] = callback;
+      items[1] = _mod1712.scheduleOnRN;
+      items[2] = callback;
       let c0;
       let c1;
-      let c2;
-      [tmp13, tmp14, tmp15, tmp16] = items;
-      function useEntranceAnimationTsx2() {
-        _undefined(c1, { isComplete: true });
-        _undefined(c2);
+      [tmp11, tmp12, tmp13] = items;
+      function useEntranceAnimationTsx1() {
+        _undefined(c1);
       }
-      const items1 = [tmp14, tmp15, tmp16];
-      useEntranceAnimationTsx2.__closure = items1;
-      useEntranceAnimationTsx2.__workletHash = 8615314949238;
-      useEntranceAnimationTsx2.__initData = tmp13;
-      const result = set(withTiming(1, tmp8, "respect-motion-settings", useEntranceAnimationTsx2));
+      const items1 = [tmp12, tmp13];
+      useEntranceAnimationTsx1.__closure = items1;
+      useEntranceAnimationTsx1.__workletHash = 7358816578862;
+      useEntranceAnimationTsx1.__initData = tmp11;
+      const result = set(withTiming(1, tmp7, "respect-motion-settings", useEntranceAnimationTsx1));
     } else {
       callback();
     }

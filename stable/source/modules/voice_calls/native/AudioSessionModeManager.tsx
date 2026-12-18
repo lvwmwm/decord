@@ -1,23 +1,23 @@
-// Module ID: 20128
-// Function ID: 20129
+// Module ID: 20342
+// Function ID: 20343
 // Name: AudioSessionModeManager
-// Dependencies: [17, 5036, 6030, 5770, 502, 5037, 2136, 5091, 5394, 2123, 1071, 1381, 20129, 7565, 2]
+// Dependencies: [17, 5092, 6082, 5822, 502, 5093, 2137, 5147, 5445, 2124, 1071, 1381, 20343, 7620, 2]
 
-// Module 20128 (AudioSessionModeManager)
+// Module 20342 (AudioSessionModeManager)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
-import VoicePermissionManager from "VoicePermissionManager" /* 20129 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5036 */;
-import StageChannelRoleStore from "StageChannelRoleStore" /* 6030 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5770 */;
+import VoicePermissionManager from "VoicePermissionManager" /* 20343 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
+import StageChannelRoleStore from "StageChannelRoleStore" /* 6082 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5037 */;
-import MediaEngineStore from "MediaEngineStore" /* 2136 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5091 */;
-import VoiceStateStore from "VoiceStateStore" /* 5394 */;
-import AppStateStore from "AppStateStore" /* 2123 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import MediaEngineStore from "MediaEngineStore" /* 2137 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
+import VoiceStateStore from "VoiceStateStore" /* 5445 */;
+import AppStateStore from "AppStateStore" /* 2124 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7565 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 import size from "module_2" /* 2 */;
 
 let map;

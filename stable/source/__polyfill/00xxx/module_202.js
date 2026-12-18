@@ -5,9 +5,8 @@
 // Module 202
 import get from "module_30" /* 30 */;
 
-let constants;
-
 function getConstants() {
+  let constants;
   if (null == constants) {
     constants = _window.getConstants();
   }

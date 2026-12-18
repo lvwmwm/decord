@@ -1,11 +1,11 @@
-// Module ID: 17968
-// Function ID: 17969
+// Module ID: 18116
+// Function ID: 18117
 // Name: ShopTwelveDaysPromoExperiment
-// Dependencies: [1454, 2]
+// Dependencies: [1453, 2]
 // Exports: useShopTwelveDaysPromoConfig
 
-// Module 17968 (ShopTwelveDaysPromoExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 18116 (ShopTwelveDaysPromoExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 let obj = { enabled: false };
@@ -13,7 +13,7 @@ const obj2 = { name: "2026-10-shop-twelve-days-promo", kind: "user", defaultConf
 let closure_0 = ApexExperiment.createApexExperiment(obj2);
 const result = size.fileFinishedImporting("modules/collectibles/experiments/ShopTwelveDaysPromoExperiment.tsx");
 
-export function useShopTwelveDaysPromoConfig(TwelveDaysHomeNagbar, autoTrackExposure) {
+export function useShopTwelveDaysPromoConfig(TwelveDaysHomeNagbar, NO_EXPOSURE) {
   const obj = { location: TwelveDaysHomeNagbar };
-  return closure_0.useConfig(obj, autoTrackExposure);
+  return closure_0.useConfig(obj, NO_EXPOSURE);
 }

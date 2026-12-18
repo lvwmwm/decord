@@ -1,20 +1,20 @@
-// Module ID: 20887
-// Function ID: 20888
+// Module ID: 21105
+// Function ID: 21106
 // Name: RestrictedHoursManager
-// Dependencies: [10831, 1389, 8279, 1113, 2876, 1414, 10833, 572, 20102, 7565, 2]
+// Dependencies: [10925, 1389, 8347, 1113, 2881, 1414, 10927, 572, 20316, 7620, 2]
 // Exports: getCurrentRestrictedHoursState
 
-// Module 20887 (RestrictedHoursManager)
+// Module 21105 (RestrictedHoursManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl2 from "intl" /* 1113 */;
 import FamilyCenterModels from "FamilyCenterModels" /* 1414 */;
-import _modDef2876 from "module_2876" /* 2876 */;
-import FamilyCenterRestrictedHoursUtils from "FamilyCenterRestrictedHoursUtils" /* 10833 */;
-import RestrictedHoursActionCreators from "RestrictedHoursActionCreators" /* 20102 */;
-import NotificationSettingsStore from "NotificationSettingsStore" /* 10831 */;
+import _modDef2881 from "module_2881" /* 2881 */;
+import FamilyCenterRestrictedHoursUtils from "FamilyCenterRestrictedHoursUtils" /* 10927 */;
+import RestrictedHoursActionCreators from "RestrictedHoursActionCreators" /* 20316 */;
+import NotificationSettingsStore from "NotificationSettingsStore" /* 10925 */;
 import UserStore from "UserStore" /* 1389 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8279 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7565 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8347 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 import size from "module_2" /* 2 */;
 
 let isInRestrictedHours, map;
@@ -62,7 +62,7 @@ function scheduleUpcomingWarning() {
         const _Date2 = Date;
         const self3 = this;
         const self4 = this;
-        const stringResult = intl.string(_modDef2876["0JlDg0"]);
+        const stringResult = intl.string(_modDef2881["0JlDg0"]);
         const JS_DAY_TO_DAY_OF_WEEK = FamilyCenterModels.JS_DAY_TO_DAY_OF_WEEK;
         const date2 = new Date(startAtMs);
         const items = [JS_DAY_TO_DAY_OF_WEEK[date2.getDay(date2)]];

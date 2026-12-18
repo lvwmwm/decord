@@ -1,19 +1,19 @@
-// Module ID: 9876
-// Function ID: 9877
+// Module ID: 9949
+// Function ID: 9950
 // Name: usePipVideoOrStream
-// Dependencies: [5036, 5382, 9877, 5770, 502, 5037, 2136, 5398, 5396, 504, 5771, 5364, 9858, 2]
+// Dependencies: [5092, 5433, 9950, 5822, 502, 5093, 2137, 5449, 5447, 504, 5823, 5415, 9931, 2]
 // Exports: default, useHasPipParticipant
 
-// Module 9876 (usePipVideoOrStream)
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5036 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5382 */;
-import VideoSpeakerStore from "VideoSpeakerStore" /* 9877 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5770 */;
+// Module 9949 (usePipVideoOrStream)
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5433 */;
+import VideoSpeakerStore from "VideoSpeakerStore" /* 9950 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5037 */;
-import MediaEngineStore from "MediaEngineStore" /* 2136 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5398 */;
-import CallConstants from "CallConstants" /* 5396 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import MediaEngineStore from "MediaEngineStore" /* 2137 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
+import CallConstants from "CallConstants" /* 5447 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -150,6 +150,7 @@ export default function usePipVideoOrStream(arg0) {
 };
 export function useHasPipParticipant(isActivityViewFocused) {
   let channelId;
+  let constants;
   isActivityViewFocused = isActivityViewFocused.isActivityViewFocused;
   let stateFromStores1;
   let tmp = isActivityViewFocused;

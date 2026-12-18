@@ -1,25 +1,25 @@
-// Module ID: 11168
-// Function ID: 11169
+// Module ID: 11264
+// Function ID: 11265
 // Name: AutocompleteOptions
-// Dependencies: [8239, 8240, 6778, 6107, 5037, 5100, 5059, 1071, 6675, 6676, 11169, 1392, 12, 11170, 6052, 5013, 8962, 8966, 9546, 11180, 11130, 11131, 1416, 1113, 2]
+// Dependencies: [8307, 8308, 6833, 6159, 5093, 5156, 5115, 1071, 6730, 6731, 11265, 1392, 12, 11266, 6104, 5068, 9036, 9040, 9619, 11277, 11226, 11227, 1416, 1113, 2]
 // Exports: getAutocompleteOptions
 
-// Module 11168 (AutocompleteOptions)
-import intl2 from "intl" /* 1113 */;
-import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6052 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6675 */;
-import StickersActionCreators from "StickersActionCreators" /* 11130 */;
-import channel_text_area_ChannelAutocompleteConstants from "channel_text_area/ChannelAutocompleteConstants" /* 11169 */;
-import executeCommandDefault from "executeCommand" /* 11170 */;
-import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8239 */;
-import ApplicationCommandStore from "ApplicationCommandStore" /* 8240 */;
-import GameAutocompleteStore from "GameAutocompleteStore" /* 6778 */;
-import StickersStore from "StickersStore" /* 6107 */;
-import ChannelStore from "ChannelStore" /* 5037 */;
-import GuildMemberStore from "GuildMemberStore" /* 5100 */;
-import GuildStore from "GuildStore" /* 5059 */;
+// Module 11264 (AutocompleteOptions)
+import intl3 from "intl" /* 1113 */;
+import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6104 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6730 */;
+import StickersActionCreators from "StickersActionCreators" /* 11226 */;
+import channel_text_area_ChannelAutocompleteConstants from "channel_text_area/ChannelAutocompleteConstants" /* 11265 */;
+import executeCommandDefault from "executeCommand" /* 11266 */;
+import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8307 */;
+import ApplicationCommandStore from "ApplicationCommandStore" /* 8308 */;
+import GameAutocompleteStore from "GameAutocompleteStore" /* 6833 */;
+import StickersStore from "StickersStore" /* 6159 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import Constants from "Constants" /* 1071 */;
-import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6676 */;
+import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6731 */;
 import EmojiConstants from "EmojiConstants" /* 1392 */;
 import module_12 from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
@@ -306,7 +306,8 @@ export function getAutocompleteOptions(channel, arg1, setting) {
     stores: items2,
     queryResults(query, option) {
       let intl;
-      let items1;
+      let intl2;
+      let items2;
       let obj4;
       let obj5;
       let autocomplete;
@@ -327,29 +328,40 @@ export function getAutocompleteOptions(channel, arg1, setting) {
             optionValues = option.optionValues;
           }
           if (null != optionValues) {
-            let fillResult;
+            let mapped;
             const obj2 = { command: null, optionValues: null, context: obj4 };
             ({ activeCommand: obj3.command, optionValues: obj3.optionValues } = option);
             obj4 = { channel, guild: GuildStore.getGuild(channel.guild_id), autocomplete: obj5 };
             obj5 = { name: option.option.name, query };
             executeCommand(obj2);
             const autocompleteChoices = ApplicationCommandAutocompleteStore.getAutocompleteChoices(channel.id, option.option.name, query);
+            const obj6 = ApplicationCommandAutocompleteStore;
+            const tmp8 = channel;
             if (null == autocompleteChoices) {
-              const _Array = Array;
-              const self = this;
-              const self2 = this;
-              const array = new Array(4);
-              const obj6 = { type: constants.CHOICE_LOADING };
-              fillResult = array.fill(obj6);
+              let fillResult;
+              if (obj6.getAutocompleteFailed(tmp8.id, option.option.name, query)) {
+                const obj7 = { type: constants.LABEL, label: intl2.string(intl3.t.rTAbPn) };
+                intl2 = intl3.intl;
+                const items = [obj7];
+                fillResult = items;
+              } else {
+                const _Array = Array;
+                const self = this;
+                const self2 = this;
+                const array = new Array(4);
+                const obj8 = { type: constants.CHOICE_LOADING };
+                fillResult = array.fill(obj8);
+              }
+              mapped = fillResult;
             } else if (0 === autocompleteChoices.length) {
-              const obj7 = { type: constants.LABEL, label: intl.string(intl2.t["41014u"]) };
-              intl = intl2.intl;
-              const items = [obj7];
-              fillResult = items;
+              const obj9 = { type: constants.LABEL, label: intl.string(intl3.t["41014u"]) };
+              intl = intl3.intl;
+              const items1 = [obj9];
+              mapped = items1;
             } else {
-              fillResult = autocompleteChoices.map((choice) => ({ type: constants.CHOICE, choice }));
+              mapped = autocompleteChoices.map((choice) => ({ type: constants.CHOICE, choice }));
             }
-            return fillResult;
+            return mapped;
           }
         }
       }
@@ -358,14 +370,14 @@ export function getAutocompleteOptions(channel, arg1, setting) {
         choices = option.choices;
       }
       if (null == choices) {
-        items1 = [];
+        items2 = [];
       } else {
         const obj = AutocompleteUtilsDefault;
-        const obj8 = { query, choices };
-        const choices1 = obj.queryChoiceResults(obj8).choices;
-        items1 = choices1.map((choice) => ({ type: constants.CHOICE, choice }));
+        const obj10 = { query, choices };
+        const choices1 = obj.queryChoiceResults(obj10).choices;
+        items2 = choices1.map((choice) => ({ type: constants.CHOICE, choice }));
       }
-      return items1;
+      return items2;
     },
     matches() {
       return false;

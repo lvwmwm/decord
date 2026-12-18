@@ -1,16 +1,16 @@
-// Module ID: 20315
-// Function ID: 20316
+// Module ID: 20532
+// Function ID: 20533
 // Name: PromotionsManager
-// Dependencies: [2195, 2184, 9561, 1082, 7565, 9624, 2178, 2]
+// Dependencies: [2196, 2185, 9634, 1082, 7620, 9698, 2179, 2]
 
-// Module 20315 (PromotionsManager)
+// Module 20532 (PromotionsManager)
 import Constants from "Constants" /* 1082 */;
-import EntitlementTypes from "EntitlementTypes" /* 2178 */;
-import PromotionsActionCreators from "PromotionsActionCreators" /* 9624 */;
-import LocaleStore from "LocaleStore" /* 2195 */;
-import SubscriptionStore from "SubscriptionStore" /* 2184 */;
-import PromotionsStore from "PromotionsStore" /* 9561 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7565 */;
+import EntitlementTypes from "EntitlementTypes" /* 2179 */;
+import PromotionsActionCreators from "PromotionsActionCreators" /* 9698 */;
+import LocaleStore from "LocaleStore" /* 2196 */;
+import SubscriptionStore from "SubscriptionStore" /* 2185 */;
+import PromotionsStore from "PromotionsStore" /* 9634 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 import size from "module_2" /* 2 */;
 
 let map;
@@ -25,9 +25,11 @@ class PromotionsManager extends AutomaticLifecycleManager {
     let onOfferUpdated3;
     let onPostConnectionOpen;
     let onPostConnectionOpen2;
+    let onUserOfferResponse;
+    let onUserOfferResponse2;
     let onVCRedeemed;
     const applyArgumentsResult = HermesBuiltin.applyArguments(this, new.target);
-    const obj = { POST_CONNECTION_OPEN: onPostConnectionOpen.bind(applyArgumentsResult), EXPERIMENTS_FETCH_SUCCESS: onPostConnectionOpen2.bind(applyArgumentsResult), IAP_PURCHASE_PRODUCT_SUCCESS: onMobilePurchaseSuccess.bind(applyArgumentsResult), GPLAY_PURCHASE_VERIFIED: onMobilePurchaseSuccess2.bind(applyArgumentsResult), BILLING_USER_OFFER_ACKNOWLEDGED_SUCCESS: onOfferUpdated.bind(applyArgumentsResult), BILLING_USER_TRIAL_OFFER_ACKNOWLEDGED_SUCCESS: onOfferUpdated2.bind(applyArgumentsResult), BILLING_REFERRAL_RESOLVE_SUCCESS: onOfferUpdated3.bind(applyArgumentsResult), VIRTUAL_CURRENCY_REDEEM_SUCCESS: onVCRedeemed.bind(applyArgumentsResult) };
+    const obj = { POST_CONNECTION_OPEN: onPostConnectionOpen.bind(applyArgumentsResult), EXPERIMENTS_FETCH_SUCCESS: onPostConnectionOpen2.bind(applyArgumentsResult), IAP_PURCHASE_PRODUCT_SUCCESS: onMobilePurchaseSuccess.bind(applyArgumentsResult), GPLAY_PURCHASE_VERIFIED: onMobilePurchaseSuccess2.bind(applyArgumentsResult), BILLING_USER_OFFER_ACKNOWLEDGED_SUCCESS: onOfferUpdated.bind(applyArgumentsResult), BILLING_USER_TRIAL_OFFER_ACKNOWLEDGED_SUCCESS: onOfferUpdated2.bind(applyArgumentsResult), BILLING_REFERRAL_RESOLVE_SUCCESS: onOfferUpdated3.bind(applyArgumentsResult), VIRTUAL_CURRENCY_REDEEM_SUCCESS: onVCRedeemed.bind(applyArgumentsResult), BILLING_USER_OFFER_FETCH_SUCCESS: onUserOfferResponse.bind(applyArgumentsResult), BILLING_USER_OFFER_TRIGGER_SUCCESS: onUserOfferResponse2.bind(applyArgumentsResult) };
     onPostConnectionOpen = applyArgumentsResult.onPostConnectionOpen;
     onPostConnectionOpen2 = applyArgumentsResult.onPostConnectionOpen;
     onMobilePurchaseSuccess = applyArgumentsResult.onMobilePurchaseSuccess;
@@ -36,6 +38,8 @@ class PromotionsManager extends AutomaticLifecycleManager {
     onOfferUpdated2 = applyArgumentsResult.onOfferUpdated;
     onOfferUpdated3 = applyArgumentsResult.onOfferUpdated;
     onVCRedeemed = applyArgumentsResult.onVCRedeemed;
+    onUserOfferResponse = applyArgumentsResult.onUserOfferResponse;
+    onUserOfferResponse2 = applyArgumentsResult.onUserOfferResponse;
     applyArgumentsResult.actions = obj;
     const onLocaleChanged = applyArgumentsResult.onLocaleChanged;
     map = new Map();
@@ -64,6 +68,7 @@ class PromotionsManager extends AutomaticLifecycleManager {
     const result = obj.maybeFetchActivePromotions();
   }
   onSubscriptionStateChanged() {
+    let constants;
     const subscriptions = SubscriptionStore.getSubscriptions(false);
     let str = "";
     if (null != subscriptions) {
@@ -114,6 +119,17 @@ class PromotionsManager extends AutomaticLifecycleManager {
     if (entitlements.some((type) => type.type === EntitlementTypes.EntitlementTypes.FRACTIONAL_REDEMPTION)) {
       const obj = PromotionsActionCreators;
       const result = obj.maybeFetchActivePromotions(false);
+    }
+  }
+  onUserOfferResponse(offerCreated) {
+    if (offerCreated.offerCreated) {
+      if (PromotionsStore.isFetchingActivePromotions) {
+        const self = this;
+        this.hasPendingSubscriptionRefetch = true;
+      } else {
+        const obj = PromotionsActionCreators;
+        const result = obj.maybeFetchActivePromotions(false);
+      }
     }
   }
 }

@@ -1,13 +1,13 @@
-// Module ID: 18154
-// Function ID: 18155
+// Module ID: 18302
+// Function ID: 18303
 // Name: react
 // Dependencies: [19, 2]
 
-// Module 18154 (react)
+// Module 18302 (react)
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
-const context = react.createContext({ current: "isArray" });
+const context = react.createContext({ current: "fileFinishedImporting" });
 const result = size.fileFinishedImporting("modules/launchpad/native/LaunchPadGestureRefContext.tsx");
 
 export default context;

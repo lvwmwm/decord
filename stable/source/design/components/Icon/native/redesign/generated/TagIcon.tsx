@@ -1,14 +1,14 @@
-// Module ID: 8800
-// Function ID: 8801
+// Module ID: 8875
+// Function ID: 8876
 // Name: TagIcon
-// Dependencies: [19, 21, 575, 5905, 8801, 2]
+// Dependencies: [19, 21, 575, 5957, 8876, 2]
 // Exports: TagIcon
 
-// Module 8800 (TagIcon)
+// Module 8875 (TagIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5905 */;
-import AssetRegistry from "AssetRegistry" /* 8801 */;
+import BaseIconImage2 from "BaseIconImage" /* 5957 */;
+import AssetRegistry from "AssetRegistry" /* 8876 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

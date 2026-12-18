@@ -1,11 +1,11 @@
-// Module ID: 17986
-// Function ID: 17987
+// Module ID: 18134
+// Function ID: 18135
 // Name: AdTopicOptOutClientExperiment
-// Dependencies: [1454, 2]
+// Dependencies: [1453, 2]
 // Exports: isAdTopicOptOutClientEnabled, useIsAdTopicOptOutClientEnabled
 
-// Module 17986 (AdTopicOptOutClientExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 18134 (AdTopicOptOutClientExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

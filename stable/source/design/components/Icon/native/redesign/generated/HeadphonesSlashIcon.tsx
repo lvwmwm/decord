@@ -1,14 +1,14 @@
-// Module ID: 9248
-// Function ID: 9249
+// Module ID: 9322
+// Function ID: 9323
 // Name: HeadphonesSlashIcon
-// Dependencies: [19, 21, 575, 5905, 9249, 2]
+// Dependencies: [19, 21, 575, 5957, 9323, 2]
 // Exports: HeadphonesSlashIcon
 
-// Module 9248 (HeadphonesSlashIcon)
+// Module 9322 (HeadphonesSlashIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5905 */;
-import AssetRegistry from "AssetRegistry" /* 9249 */;
+import BaseIconImage2 from "BaseIconImage" /* 5957 */;
+import AssetRegistry from "AssetRegistry" /* 9323 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

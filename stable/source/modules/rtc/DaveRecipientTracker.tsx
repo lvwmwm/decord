@@ -1,10 +1,10 @@
-// Module ID: 5499
-// Function ID: 5500
+// Module ID: 5552
+// Function ID: 5553
 // Name: DaveRecipientTracker
-// Dependencies: [5404, 2]
+// Dependencies: [5455, 2]
 
-// Module 5499 (DaveRecipientTracker)
-import TimeUtils from "TimeUtils" /* 5404 */;
+// Module 5552 (DaveRecipientTracker)
+import TimeUtils from "TimeUtils" /* 5455 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, set;
@@ -50,7 +50,7 @@ class DaveRecipientTracker {
     const submitted = this.submitted;
     submitted.push(arg0);
   }
-  mlsMessageProcessed(arg0, arg1, protocolVersion, items) {
+  mlsMessageProcessed(arg0, arg1, arg2, items) {
     let submitted;
     let submitted2;
     const self = this;
@@ -64,7 +64,7 @@ class DaveRecipientTracker {
       const self3 = this;
       self.newestRoster = new Set(items);
       set = new Set(items);
-      self.prepare(arg0, protocolVersion);
+      self.prepare(arg0, arg2);
       if (0 === arg0) {
         self.execute(arg0, false);
       } else {

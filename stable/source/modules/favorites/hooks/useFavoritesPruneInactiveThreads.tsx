@@ -1,15 +1,15 @@
-// Module ID: 18505
-// Function ID: 18506
+// Module ID: 18656
+// Function ID: 18657
 // Name: useFavoritesPruneInactiveThreads
-// Dependencies: [5, 19, 5764, 5091, 5040, 504, 10728, 2]
+// Dependencies: [5, 19, 5816, 5147, 5096, 504, 10802, 2]
 // Exports: default
 
-// Module 18505 (useFavoritesPruneInactiveThreads)
+// Module 18656 (useFavoritesPruneInactiveThreads)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5764 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5091 */;
-import FavoriteStore from "FavoriteStore" /* 5040 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5816 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
+import FavoriteStore from "FavoriteStore" /* 5096 */;
 import size from "module_2" /* 2 */;
 
 let c0, c1;
@@ -48,7 +48,7 @@ export default function useFavoritesPruneInactiveThreads() {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           let c2;
@@ -73,7 +73,7 @@ export default function useFavoritesPruneInactiveThreads() {
             } else if (1 === tmp3) {
               c2 = 0;
               c0 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             } else if (arg0 === 1) {
               c0 = 3;
               throw value;
@@ -85,7 +85,7 @@ export default function useFavoritesPruneInactiveThreads() {
             } else {
               c2 = 0;
               c0 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp6) {
             if (0 === c2) {

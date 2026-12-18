@@ -1,8 +1,8 @@
-// Module ID: 12271
-// Function ID: 12272
+// Module ID: 12392
+// Function ID: 12393
 // Dependencies: [2]
 
-// Module 12271
+// Module 12392
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/GuildInviteAbstractUI-2x.png.js");

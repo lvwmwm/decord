@@ -1,17 +1,17 @@
-// Module ID: 11035
-// Function ID: 11036
+// Module ID: 11131
+// Function ID: 11132
 // Name: useEmojiPickerData
-// Dependencies: [19, 6066, 6069, 11024, 504, 11036, 11037, 11038, 11040, 2]
+// Dependencies: [19, 6118, 6121, 11120, 504, 11132, 11133, 11134, 11136, 2]
 // Exports: default
 
-// Module 11035 (useEmojiPickerData)
-import EmojiStore2 from "EmojiStore" /* 6066 */;
-import EmojiPickerConstants from "EmojiPickerConstants" /* 6069 */;
-import EmojiPickerListConstants from "EmojiPickerListConstants" /* 11024 */;
-import getEmojiPickerDataRowItemNativeSectionDefault from "getEmojiPickerDataRowItemNativeSection" /* 11036 */;
-import getEmojiPickerDataRowPremiumInlineRoadblockDefault from "getEmojiPickerDataRowPremiumInlineRoadblock" /* 11037 */;
-import PremiumUpsellSectionDivider from "PremiumUpsellSectionDivider" /* 11038 */;
-import getEmojiPickerDataRowItemSlimEmojiDefault from "getEmojiPickerDataRowItemSlimEmoji" /* 11040 */;
+// Module 11131 (useEmojiPickerData)
+import EmojiStore2 from "EmojiStore" /* 6118 */;
+import EmojiPickerConstants from "EmojiPickerConstants" /* 6121 */;
+import EmojiPickerListConstants from "EmojiPickerListConstants" /* 11120 */;
+import getEmojiPickerDataRowItemNativeSectionDefault from "getEmojiPickerDataRowItemNativeSection" /* 11132 */;
+import getEmojiPickerDataRowPremiumInlineRoadblockDefault from "getEmojiPickerDataRowPremiumInlineRoadblock" /* 11133 */;
+import PremiumUpsellSectionDivider from "PremiumUpsellSectionDivider" /* 11134 */;
+import getEmojiPickerDataRowItemSlimEmojiDefault from "getEmojiPickerDataRowItemSlimEmoji" /* 11136 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -25,6 +25,7 @@ const EmojiPickerItemType = { PLACEHOLDER: 0, [0]: "PLACEHOLDER", TITLE: 1, [1]:
 const result = size.fileFinishedImporting("modules/emoji_picker/native/components/data/useEmojiPickerData.tsx");
 
 export default function useEmojiPickerData(emojiSections) {
+  let constants;
   emojiSections = emojiSections.emojiSections;
   const rowSize = emojiSections.rowSize;
   const isNativeEmojiPickerEnabled = emojiSections.isNativeEmojiPickerEnabled;

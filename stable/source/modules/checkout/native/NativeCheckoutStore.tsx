@@ -1,18 +1,18 @@
-// Module ID: 5974
-// Function ID: 5975
+// Module ID: 6026
+// Function ID: 6027
 // Name: NativeCheckoutStore
-// Dependencies: [5, 32, 19, 5975, 5936, 5983, 5103, 1260, 5984, 12, 5985, 5000, 5987, 2]
+// Dependencies: [5, 32, 19, 6027, 5988, 6035, 5159, 1260, 6036, 12, 6037, 5056, 6039, 2]
 // Exports: createNativeStore, useNativeCheckoutStore, useNativeCheckoutStoreOrNull
 
-// Module 5974 (NativeCheckoutStore)
+// Module 6026 (NativeCheckoutStore)
 import _mod1260 from "module_1260" /* 1260 */;
-import _slicedToArray2 from "_slicedToArray" /* 5103 */;
-import PaymentConstants from "PaymentConstants" /* 5936 */;
-import ContextUtilsDefault from "ContextUtils" /* 5983 */;
+import _slicedToArray2 from "_slicedToArray" /* 5159 */;
+import PaymentConstants from "PaymentConstants" /* 5988 */;
+import ContextUtilsDefault from "ContextUtils" /* 6035 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import OrderRecord from "OrderRecord" /* 5975 */;
+import OrderRecord from "OrderRecord" /* 6027 */;
 import size from "module_2" /* 2 */;
 
 let c6, c7, checkoutInitParameters, closure_1, country, paymentGateway;
@@ -71,7 +71,7 @@ export function createNativeStore(arg0) {
             } else if (arg0 === 2) {
               return { value, done: true };
             } else {
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else {
             try {
@@ -147,7 +147,7 @@ export function createNativeStore(arg0) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -211,7 +211,7 @@ export function createNativeStore(arg0) {
               closure_130_0(obj);
             }
             paymentGateway = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           } catch (tmp23) {
             paymentGateway = 3;
             throw tmp23;
@@ -224,6 +224,7 @@ export function createNativeStore(arg0) {
       return obj(...arguments);
     }
     obj = function _runRevertOrderToDraft() {
+      let constants;
       obj = _asyncToGenerator(async function(arg0, value) {
         let obj3;
         let obj6;
@@ -237,7 +238,7 @@ export function createNativeStore(arg0) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -324,7 +325,7 @@ export function createNativeStore(arg0) {
               }
             }
             c7 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           } catch (tmp40) {
             c7 = 3;
             throw tmp40;
@@ -408,7 +409,7 @@ export function createNativeStore(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c5;
@@ -516,7 +517,7 @@ export function createNativeStore(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c4;
@@ -590,7 +591,7 @@ export function createNativeStore(arg0) {
             c4 = 0;
             closure_130_0({ isCreateOrderLoading: false });
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp39) {
           closure_3 = tmp39;
@@ -618,7 +619,7 @@ export function createNativeStore(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c3;
@@ -692,7 +693,7 @@ export function createNativeStore(arg0) {
             c3 = 0;
             closure_129_0({ isCreateOrderLoading: false });
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp38) {
           closure_2 = tmp38;

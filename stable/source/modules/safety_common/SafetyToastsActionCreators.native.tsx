@@ -1,12 +1,12 @@
-// Module ID: 7953
-// Function ID: 7954
+// Module ID: 8015
+// Function ID: 8016
 // Name: SafetyToastsActionCreators
-// Dependencies: [7948, 5900, 7954, 2]
+// Dependencies: [8010, 5952, 8016, 2]
 
-// Module 7953 (SafetyToastsActionCreators)
-import ToastUtils from "ToastUtils" /* 5900 */;
-import Constants from "Constants" /* 7948 */;
-import SafetyToastsUtils from "SafetyToastsUtils" /* 7954 */;
+// Module 8015 (SafetyToastsActionCreators)
+import ToastUtils from "ToastUtils" /* 5952 */;
+import Constants from "Constants" /* 8010 */;
+import SafetyToastsUtils from "SafetyToastsUtils" /* 8016 */;
 import size from "module_2" /* 2 */;
 
 const SafetyToastType = Constants.SafetyToastType;
@@ -66,16 +66,20 @@ let obj = {
     const obj = SafetyToastsUtils;
     showSafetySuccess(REPORT_TO_MOD_SUCCESS, obj.getSafetyToastTypeContent(REPORT_TO_MOD_SUCCESS));
   },
-  showFailedToast(AGE_VERIFICATION_ERROR) {
-    let GENERIC_ERROR = AGE_VERIFICATION_ERROR;
+  showFailedToast(AGE_VERIFICATION_ERROR, rateLimitToastMessage) {
+    let safetyToastTypeContent = rateLimitToastMessage;
     const presentFailedToast = ToastUtils.presentFailedToast;
     ToastUtils;
-    const getSafetyToastTypeContent = SafetyToastsUtils.getSafetyToastTypeContent;
-    SafetyToastsUtils;
-    if (AGE_VERIFICATION_ERROR == null) {
-      GENERIC_ERROR = SafetyToastType.GENERIC_ERROR;
+    if (rateLimitToastMessage == null) {
+      let GENERIC_ERROR = AGE_VERIFICATION_ERROR;
+      const getSafetyToastTypeContent = tmp2(8016).getSafetyToastTypeContent;
+      SafetyToastsUtils;
+      if (AGE_VERIFICATION_ERROR == null) {
+        GENERIC_ERROR = SafetyToastType.GENERIC_ERROR;
+      }
+      safetyToastTypeContent = getSafetyToastTypeContent(GENERIC_ERROR);
     }
-    presentFailedToast(getSafetyToastTypeContent(GENERIC_ERROR));
+    presentFailedToast(safetyToastTypeContent);
   }
 };
 const result = size.fileFinishedImporting("modules/safety_common/SafetyToastsActionCreators.native.tsx");

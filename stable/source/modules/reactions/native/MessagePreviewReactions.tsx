@@ -1,49 +1,47 @@
-// Module ID: 11480
-// Function ID: 11481
+// Module ID: 11579
+// Function ID: 11580
 // Name: MessagePreviewReactions
-// Dependencies: [19, 8372, 8375, 8939, 21, 504, 7612, 7639, 11464, 2]
+// Dependencies: [19, 8440, 9013, 21, 504, 7667, 7694, 11563, 2]
 // Exports: default
 
-// Module 11480 (MessagePreviewReactions)
+// Module 11579 (MessagePreviewReactions)
 import Fragment from "Fragment" /* 21 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7667 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
 import react from "react" /* 19 */;
-import ChannelConversationsStore from "ChannelConversationsStore" /* 8372 */;
-import ConversationPreviewStore from "ConversationPreviewStore" /* 8375 */;
-import MessagePreviewStore from "MessagePreviewStore" /* 8939 */;
+import ConversationStore from "ConversationStore" /* 8440 */;
+import MessagePreviewStore from "MessagePreviewStore" /* 9013 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
-let closure_7 = [];
+let closure_6 = [];
 const result = size.fileFinishedImporting("modules/reactions/native/MessagePreviewReactions.tsx");
 
-export default function MessagePreviewReactions(emoji) {
+export default function MessagePreviewReactions(messageId) {
   let channelId;
-  let messageId;
+  let emoji;
   let tmp4Result;
-  ({ channelId, messageId } = emoji);
-  const tmp = channelId;
-  emoji = emoji.emoji;
-  const items = [MessagePreviewStore, ChannelConversationsStore, ConversationPreviewStore];
-  const items1 = [channelId, messageId];
-  const obj = channelId(504);
+  messageId = messageId.messageId;
+  let tmp = messageId;
+  ({ channelId, emoji } = messageId);
+  const items = [MessagePreviewStore, ConversationStore];
+  const items1 = [messageId];
+  const obj = messageId(504);
   const stateFromStores = obj.useStateFromStores(items, () => {
     let message = MessagePreviewStore.getMessage(messageId);
+    const tmp = messageId;
     if (message == null) {
-      message = ChannelConversationsStore.getMessage(channelId, tmp);
+      message = ConversationStore.getMessage(tmp);
     }
-    if (message == null) {
-      message = ConversationPreviewStore.getMessage(tmp);
-    }
-    return null != message ? message.reactions : closure_7;
+    return null != message ? message.reactions : closure_6;
   }, items1);
-  const tmp3 = messageId(7612);
-  const obj2 = { value: tmp3(messageId(7639).MESSAGE_PREVIEW_REACTIONS).analyticsLocations, children: tmp4Result };
-  const AnalyticsLocationProvider = channelId(7612).AnalyticsLocationProvider;
+  const tmp3 = useAnalyticsLocationsDefault;
+  const AnalyticsLocationProvider = messageId(7667).AnalyticsLocationProvider;
   if (stateFromStores.length > 0) {
     const obj3 = { channelId, messageId, emoji, reactions: stateFromStores };
-    tmp4Result = tmp4(tmp(11464).MessageReactionsContent, obj3);
+    tmp4Result = tmp4(tmp(11563).MessageReactionsContent, obj3);
   } else {
-    tmp4Result = tmp4(tmp(11464).MessageReactionsEmpty, {});
+    tmp4Result = tmp4(tmp(11563).MessageReactionsEmpty, {});
   }
-  return jsx(AnalyticsLocationProvider, obj2);
+  return <AnalyticsLocationProvider value={tmp3(AnalyticsLocationDefault.MESSAGE_PREVIEW_REACTIONS).analyticsLocations}>{tmp4Result}</AnalyticsLocationProvider>;
 };

@@ -1,23 +1,23 @@
-// Module ID: 18861
-// Function ID: 18862
+// Module ID: 19041
+// Function ID: 19042
 // Name: SubscribeButton
-// Dependencies: [5, 32, 19, 17, 5091, 5113, 1071, 5044, 21, 17269, 504, 10061, 5710, 5618, 1113, 6630, 2174, 1188, 18855, 5619, 18862, 2124, 18851, 6729, 5724, 11032, 2]
+// Dependencies: [5, 32, 19, 17, 5147, 5169, 1071, 5100, 21, 17406, 504, 10132, 5762, 5670, 1113, 6685, 2175, 1188, 19035, 5671, 19042, 2125, 19031, 6784, 5776, 11128, 2]
 // Exports: default
 
-// Module 18861 (SubscribeButton)
+// Module 19041 (SubscribeButton)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1113 */;
-import asyncRequire from "asyncRequire" /* 2124 */;
-import ChannelConstants from "ChannelConstants" /* 5044 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5618 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5619 */;
-import Text_Text from "Text/Text" /* 5710 */;
+import asyncRequire from "asyncRequire" /* 2125 */;
+import ChannelConstants from "ChannelConstants" /* 5100 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5670 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import Text_Text from "Text/Text" /* 5762 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5091 */;
-import GuildRoleSubscriptionsStore from "GuildRoleSubscriptionsStore" /* 5113 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
+import GuildRoleSubscriptionsStore from "GuildRoleSubscriptionsStore" /* 5169 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -37,13 +37,13 @@ function SwitchTiersButton(activeSubscription) {
   activeSubscription = activeSubscription.activeSubscription;
   const activeListingId = activeSubscription.activeListingId;
   const changeToListingId = activeSubscription.changeToListingId;
-  let obj = changeToListingId(17269);
+  let obj = changeToListingId(17406);
   const first = _slicedToArray(obj.useName(activeListingId), 1)[0];
   const obj3 = { children: items };
-  const obj2 = activeListingId(2174)(activeSubscription.currentPeriodEnd);
+  const obj2 = activeListingId(2175)(activeSubscription.currentPeriodEnd);
   const obj4 = { variant: "body-xs/normal", color: "text-muted", children: intl.format(activeSubscription(1113).t.lA7ztO, obj5) };
   const formatResult = obj2.format("MMMM Do");
-  const Text = activeSubscription(5710).Text;
+  const Text = activeSubscription(5762).Text;
   intl = activeSubscription(1113).intl;
   obj5 = { activeListingName: first, billingEndDate: formatResult, emphasisHook };
   items = [closure_12(Text, obj4), closure_12(activeSubscription(1188).Spacer, { size: 16 }), ];
@@ -53,11 +53,11 @@ function SwitchTiersButton(activeSubscription) {
       const openLazy = ActionSheetActionCreatorsDefault.openLazy;
       ActionSheetActionCreatorsDefault;
       const obj = { activeSubscription, activeListingId, changeToListingId };
-      const tmp2 = asyncRequire(18862, dependencyMap.paths);
+      const tmp2 = asyncRequire(19042, dependencyMap.paths);
       openLazy(tmp2, "ChangeSubscriptionCard:" + changeToListingId, obj);
     }
   };
-  const ArrowButton = activeSubscription(18855).ArrowButton;
+  const ArrowButton = activeSubscription(19035).ArrowButton;
   intl2 = activeSubscription(1113).intl;
   items[2] = closure_12(ArrowButton, obj6);
   return closure_13(View, obj3);
@@ -129,7 +129,7 @@ export default function SubscribeButton(listingId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -169,7 +169,7 @@ export default function SubscribeButton(listingId) {
           c3 = 0;
           closure_128_1(false);
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp19) {
         closure_2 = tmp19;

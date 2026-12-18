@@ -1,23 +1,25 @@
-// Module ID: 11679
-// Function ID: 11680
+// Module ID: 11787
+// Function ID: 11788
 // Name: VibingWumpusModal
-// Dependencies: [32, 19, 17, 5189, 11626, 11680, 1071, 21, 5188, 575, 563, 10808, 1258, 5906, 11681, 6590, 11682, 5710, 1113, 5724, 5757, 7904, 8856, 7314, 2]
+// Dependencies: [32, 19, 17, 5245, 11734, 11788, 1071, 21, 11789, 11790, 5244, 575, 563, 10902, 1258, 5958, 6957, 6643, 11791, 5762, 1113, 5776, 5809, 7966, 8931, 7369, 2]
 // Exports: default
 
-// Module 11679 (VibingWumpusModal)
+// Module 11787 (VibingWumpusModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import Navigator from "Navigator" /* 7314 */;
-import InappropriateConversationsActionCreators from "InappropriateConversationsActionCreators" /* 10808 */;
-import Constants2 from "Constants" /* 11626 */;
+import Navigator from "Navigator" /* 7369 */;
+import InappropriateConversationsActionCreators from "InappropriateConversationsActionCreators" /* 10902 */;
+import Constants2 from "Constants" /* 11734 */;
+import _modDef11789 from "module_11789" /* 11789 */;
+import _modDef11790 from "module_11790" /* 11790 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5189 */;
-import InappropriateConversationsConstants from "InappropriateConversationsConstants" /* 11680 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import InappropriateConversationsConstants from "InappropriateConversationsConstants" /* 11788 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -27,9 +29,9 @@ let c9;
 let closure_12;
 let map1;
 let metroImportAll;
-let obj2;
-let obj3;
-let obj4;
+let obj6;
+let obj7;
+let obj8;
 let unpackModuleId;
 class VibingWumpusScreen {
   constructor() {
@@ -44,44 +46,46 @@ class VibingWumpusScreen {
     let items3;
     let items4;
     let num;
-    let obj12;
+    let obj13;
+    let obj3;
     let stateFromStores;
     let stringResult;
     let useReducedMotion;
-    const tmp = closure_14();
+    const tmp = closure_15();
     const tmp2 = stateFromStores(react.useState(false), 2);
     const first = tmp2[0];
     importDefault = tmp2[1];
     const ref = react.useRef(null);
-    let obj = first(ref[10]);
+    obj = first(ref[12]);
     const items = [AccessibilityStore];
     stateFromStores = obj.useStateFromStores(items, () => useReducedMotion.useReducedMotion);
     const effect = react.useEffect(() => {
       let date = new Date();
-      let obj = date(ref[11]);
+      obj = date(ref[13]);
       let result = obj.playVibingWumpusMusic();
       let obj3 = { source: constants2.INAPPROPRIATE_CONVERSATION };
-      const obj2 = closure_1(ref[12]);
+      const obj2 = closure_1(ref[14]);
       obj2.track(constants3.VIBING_WUMPUS_VIEWED, obj3);
       return () => {
         let time;
-        const obj = { duration_open_ms: time - date.getTime(), source: constants2.INAPPROPRIATE_CONVERSATION };
-        const track = closure_1(ref[12]).track;
+        obj = { duration_open_ms: time - date.getTime(), source: constants2.INAPPROPRIATE_CONVERSATION };
+        const track = closure_1(ref[14]).track;
         const VIBING_WUMPUS_CLOSED = constants3.VIBING_WUMPUS_CLOSED;
-        closure_1(ref[12]);
+        closure_1(ref[14]);
         date = new Date();
         time = date.getTime();
         track(VIBING_WUMPUS_CLOSED, obj);
-        const obj3 = first(ref[11]);
+        const obj3 = first(ref[13]);
         const result = obj3.stopVibingWumpusMusic();
       };
     }, []);
-    let obj2 = { source: require("AssetRegistry"), style: tmp.rings };
+    let obj2 = { source: obj3.getAssetSource(obj), style: tmp.rings };
     const tmp13 = require("FastImage");
+    obj3 = first(ref[16]);
     const items1 = [closure_11(tmp13, obj2), ];
     let tmp14 = View;
-    let obj3 = { style: tmp.container, children: items2 };
-    let obj4 = { source: first(ref[16]), ref, autoPlay: !stateFromStores, loop: true, style: tmp.wumpus, progress: num };
+    let obj4 = { style: tmp.container, children: items2 };
+    let obj5 = { source: first(ref[18]), ref, autoPlay: !stateFromStores, loop: true, style: tmp.wumpus, progress: num };
     num = undefined;
     const tmp10 = closure_13;
     const tmp12 = importDefault;
@@ -89,50 +93,50 @@ class VibingWumpusScreen {
     if (stateFromStores) {
       num = 0.8;
     }
-    items2 = [tmp11(tmp15, obj4), , ];
-    let obj5 = { style: tmp.warningText, children: items3 };
-    const obj6 = { variant: "heading-xl/semibold", style: tmp.takeoverHeader, accessibilityRole: "header", children: intl.string(first(ref[18]).t.L4ifkZ) };
-    const Text = tmp5(tmp6[17]).Text;
-    intl = tmp5(tmp6[18]).intl;
-    items3 = [tmp11(Text, obj6), ];
-    const obj7 = { variant: "body-md/medium", style: tmp.takeoverDescription, children: intl2.string(first(ref[18]).t.R8LCMZ) };
-    const Text2 = tmp5(tmp6[17]).Text;
-    intl2 = tmp5(tmp6[18]).intl;
-    items3[1] = closure_11(Text2, obj7);
-    items2[1] = closure_12(tmp14, obj5);
-    const obj8 = { style: tmp.ctaContainer, children: items4 };
-    const obj9 = {
+    items2 = [tmp11(tmp15, obj5), , ];
+    const obj6 = { style: tmp.warningText, children: items3 };
+    const obj7 = { variant: "heading-xl/semibold", style: tmp.takeoverHeader, accessibilityRole: "header", children: intl.string(first(ref[20]).t.L4ifkZ) };
+    const Text = tmp5(tmp6[19]).Text;
+    intl = tmp5(tmp6[20]).intl;
+    items3 = [tmp11(Text, obj7), ];
+    const obj8 = { variant: "body-md/medium", style: tmp.takeoverDescription, children: intl2.string(first(ref[20]).t.R8LCMZ) };
+    const Text2 = tmp5(tmp6[19]).Text;
+    intl2 = tmp5(tmp6[20]).intl;
+    items3[1] = closure_11(Text2, obj8);
+    items2[1] = closure_12(tmp14, obj6);
+    const obj9 = { style: tmp.ctaContainer, children: items4 };
+    const obj10 = {
       variant: "primary",
       size: "lg",
-      text: intl3.string(first(ref[18]).t["8eKkaf"]),
+      text: intl3.string(first(ref[20]).t["8eKkaf"]),
       grow: true,
       onPress: function handleBackToConversation() {
-        const obj = closure_1(ref[12]);
+        obj = closure_1(ref[14]);
         const obj2 = { action: constants.BACK_TO_CONVERSATION };
         obj.track(constants3.VIBING_WUMPUS_ACTION, obj2);
-        const obj3 = closure_1(ref[20]);
+        const obj3 = closure_1(ref[22]);
         obj3.popWithKey(VIBING_WUMPUS_MODAL_KEY);
       }
     };
-    const Button = tmp5(tmp6[19]).Button;
-    intl3 = tmp5(tmp6[18]).intl;
-    items4 = [tmp11(Button, obj9), ];
-    const Button2 = tmp5(tmp6[19]).Button;
-    const intl4 = tmp5(tmp6[18]).intl;
+    const Button = tmp5(tmp6[21]).Button;
+    intl3 = tmp5(tmp6[20]).intl;
+    items4 = [tmp11(Button, obj10), ];
+    const Button2 = tmp5(tmp6[21]).Button;
+    const intl4 = tmp5(tmp6[20]).intl;
     const string = intl4.string;
-    const t = tmp5(tmp6[18]).t;
+    const t = tmp5(tmp6[20]).t;
     if (first) {
       stringResult = string(t.RscU7I);
     } else {
       stringResult = string(t.ZcgDJX);
     }
-    const obj10 = {
+    const obj11 = {
       variant: "tertiary",
       size: "lg",
       text: stringResult,
       grow: true,
       onPress: function handlePauseTogglePress() {
-        const obj = InappropriateConversationsActionCreators;
+        obj = InappropriateConversationsActionCreators;
         if (first) {
           const result = obj.playVibingWumpusMusic();
           const obj3 = { action: metroImportAll.PLAY };
@@ -164,19 +168,19 @@ class VibingWumpusScreen {
           }
         }
       },
-      icon: closure_11(PauseIcon, obj12)
+      icon: closure_11(PauseIcon, obj13)
     };
     if (first) {
-      PauseIcon = tmp5(tmp6[21]).PlayIcon;
+      PauseIcon = tmp5(tmp6[23]).PlayIcon;
     } else {
-      PauseIcon = tmp5(tmp6[22]).PauseIcon;
+      PauseIcon = tmp5(tmp6[24]).PauseIcon;
     }
-    const obj11 = { children: items1 };
-    obj12 = { size: "md", color: tmp12(ref[9]).colors.REDESIGN_BUTTON_TERTIARY_TEXT };
-    items4[1] = closure_11(Button2, obj10);
-    items2[2] = closure_12(tmp14, obj8);
-    items1[1] = closure_12(tmp14, obj3);
-    return closure_12(tmp10, obj11);
+    const obj12 = { children: items1 };
+    obj13 = { size: "md", color: tmp12(ref[11]).colors.REDESIGN_BUTTON_TERTIARY_TEXT };
+    items4[1] = closure_11(Button2, obj11);
+    items2[2] = closure_12(tmp14, obj9);
+    items1[1] = closure_12(tmp14, obj4);
+    return closure_12(tmp10, obj12);
   }
 }
 const View = react_native.View;
@@ -184,18 +188,25 @@ const VIBING_WUMPUS_MODAL_KEY = Constants2.VIBING_WUMPUS_MODAL_KEY;
 ({ VibingWumpusAction: metroImportAll, VibingWumpusSource: c9 } = InappropriateConversationsConstants);
 const AnalyticEvents = Constants.AnalyticEvents;
 ({ jsx: unpackModuleId, jsxs: closure_12, Fragment: map1 } = Fragment);
+let obj = { 1: null, 2: null, 3: null };
+let obj2 = { uri: _modDef11789 };
+obj[1] = obj2;
+let obj3 = { uri: _modDef11789 };
+obj[2] = obj3;
+let obj4 = { uri: _modDef11790 };
+obj[3] = obj4;
 let createStyles = createStyles_mod;
-let obj = { container: obj2, warningText: obj3, ctaContainer: obj4, takeoverHeader: { textAlign: "center" }, takeoverDescription: { textAlign: "center" }, wumpus: { height: 187 }, rings: { position: "absolute", width: "100%", height: 440, top: 120 } };
-obj2 = { display: "flex", alignItems: "center", justifyContent: "center", padding: nativeDefault.space.PX_32, gap: nativeDefault.space.PX_16, height: "100%" };
+let obj5 = { container: obj6, warningText: obj7, ctaContainer: obj8, takeoverHeader: { textAlign: "center" }, takeoverDescription: { textAlign: "center" }, wumpus: { height: 187 }, rings: { position: "absolute", width: "100%", height: 440, top: 120 } };
+obj6 = { display: "flex", alignItems: "center", justifyContent: "center", padding: nativeDefault.space.PX_32, gap: nativeDefault.space.PX_16, height: "100%" };
 createStyles = createStyles.createStyles;
-obj3 = { marginBottom: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_4 };
-obj4 = { display: "flex", alignItems: "center", alignSelf: "stretch", gap: nativeDefault.space.PX_16 };
-const gesture = createStyles(obj);
+obj7 = { marginBottom: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_4 };
+obj8 = { display: "flex", alignItems: "center", alignSelf: "stretch", gap: nativeDefault.space.PX_16 };
+let closure_15 = createStyles(obj5);
 let result = size.fileFinishedImporting("modules/self_mod/inappropriate_conversation/native/VibingWumpusModal.tsx");
 
 export default function VibingWumpusModal() {
   let obj2;
-  const obj = { screens: obj2, initialRouteName: "VIBING_WUMPUS" };
+  obj = { screens: obj2, initialRouteName: "VIBING_WUMPUS" };
   obj2 = {
     VIBING_WUMPUS: {
       title: "",

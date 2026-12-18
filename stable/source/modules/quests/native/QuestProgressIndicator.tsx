@@ -1,18 +1,18 @@
-// Module ID: 17156
-// Function ID: 17157
+// Module ID: 17285
+// Function ID: 17286
 // Name: QuestProgressIndicator
-// Dependencies: [19, 17, 5189, 21, 1658, 8043, 5188, 575, 504, 5736, 6811, 1113, 6590, 17080, 14493, 2]
+// Dependencies: [19, 17, 5245, 21, 1659, 8109, 5244, 575, 504, 5788, 6866, 1113, 6643, 17207, 14607, 2]
 
-// Module 17156 (QuestProgressIndicator)
+// Module 17285 (QuestProgressIndicator)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import timing_timing from "timing/timing" /* 5736 */;
-import inlineStyles from "inlineStyles" /* 8043 */;
+import timing_timing from "timing/timing" /* 5788 */;
+import inlineStyles from "inlineStyles" /* 8109 */;
 import react_mod from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5189 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import Fragment from "Fragment" /* 21 */;
-import module_1658 from "module_1658" /* 1658 */;
-import createStyles from "createStyles" /* 5188 */;
+import module_1659 from "module_1659" /* 1659 */;
+import createStyles from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let set;
@@ -28,26 +28,25 @@ react = react_mod;
 let View = react_native.View;
 ({ jsx: c9, jsxs: c10 } = Fragment);
 let closure_11 = ["#666777", "#535564"];
-let closure_12 = module_1658.createAnimatedComponent(inlineStyles.Circle);
+let closure_12 = module_1659.createAnimatedComponent(inlineStyles.Circle);
 const QUEST_PROGRESS_DIAMETER_BY_SIZE = { "x-sm": 40, sm: 64, md: 70, "md-lg": 100, lg: 128 };
 let closure_14 = createStyles.createStyles((arg0) => {
   let items;
   let obj2;
-  let rect;
-  const obj = { wrapper: { position: "relative" }, container: { position: "relative", display: "flex", justifyContent: "center", alignItems: "center", zIndex: 1 }, completionGlow: { shadowOffset: { width: 0, height: 0 }, shadowRadius: 20, shadowOpacity: 0, elevation: 4, shadowColor: "#30C77399" }, canvas: obj2, imageContainer: size, progressPath: { color: nativeDefault.colors.STATUS_POSITIVE }, confetti: { position: "absolute", pointerEvents: "none" }, opacityMask: rect };
+  const obj = { wrapper: { position: "relative" }, container: { position: "relative", display: "flex", justifyContent: "center", alignItems: "center", zIndex: 1 }, completionGlow: { shadowOffset: { width: 0, height: 0 }, shadowRadius: 20, shadowOpacity: 0, elevation: 4, shadowColor: "#30C77399" }, canvas: obj2, imageContainer: size, progressPath: { color: nativeDefault.colors.STATUS_POSITIVE }, confetti: { position: "absolute", pointerEvents: "none" } };
   obj2 = { transform: items };
   items = [{ rotate: "-90deg" }];
   size = { position: "absolute", height: 0.78 * arg0, width: 0.78 * arg0, borderRadius: nativeDefault.radii.round, overflow: "hidden" };
   ({ color: nativeDefault.colors.STATUS_POSITIVE });
-  rect = { backgroundColor: nativeDefault.colors.CARD_BACKGROUND_DEFAULT, position: "absolute", top: 0, left: 0, right: 0, bottom: 0, zIndex: 2 };
   return obj;
 });
 let closure_15 = { code: "(function QuestProgressIndicatorTsx1(){let[glowOpacity]=this.__closure;return{shadowOpacity:glowOpacity.get()};})" };
 let closure_16 = { code: "(function QuestProgressIndicatorTsx2(){let[circumference,animatedProgress]=this.__closure;return{strokeDashoffset:circumference-circumference*animatedProgress.get()};})" };
-let closure_17 = { code: "(function QuestProgressIndicatorTsx3(){let[underlayOpacity,styles]=this.__closure;return{opacity:underlayOpacity.get(),...styles.opacityMask};})" };
+let closure_17 = { code: "(function QuestProgressIndicatorTsx3(){let[inactiveOpacity]=this.__closure;return{opacity:1-inactiveOpacity.get()};})" };
 const memoResult = react.memo(function QuestProgressIndicator(loading) {
   let LinearGradient;
   let PressableOpacity;
+  let View2;
   let accessibilityLabel;
   let formatToPlainStringResult;
   let items11;
@@ -57,6 +56,7 @@ const memoResult = react.memo(function QuestProgressIndicator(loading) {
   let items15;
   let obj3;
   let obj5;
+  let obj7;
   let obj9;
   let onPress;
   let paused;
@@ -70,7 +70,7 @@ const memoResult = react.memo(function QuestProgressIndicator(loading) {
   let tmp25;
   let tmp27;
   let tmp28;
-  let tmp29;
+  let tmp41;
   let withAnimation;
   ({ quest, size, progress } = loading);
   let flag = loading.loading;
@@ -157,21 +157,19 @@ const memoResult = react.memo(function QuestProgressIndicator(loading) {
   QuestProgressIndicatorTsx2.__workletHash = 3809633407287;
   QuestProgressIndicatorTsx2.__initData = tmp23;
   const animatedProps = tmpResult5.useAnimatedProps(QuestProgressIndicatorTsx2);
-  const items5 = [closure_17, sharedValue1, tmp10];
+  const items5 = [closure_17, sharedValue1];
   c0 = undefined;
-  c1 = undefined;
-  [tmp27, tmp28, tmp29] = items5;
+  [tmp27, tmp28] = items5;
   const tmpResult6 = tmp(tmp2[4]);
   class QuestProgressIndicatorTsx3 {
     constructor() {
-      const obj = { opacity: _undefined.get() };
-      const merged = Object.assign(_undefined2.opacityMask);
+      const obj = { opacity: 1 - _undefined.get() };
       return obj;
     }
   }
-  const items6 = [tmp28, tmp29];
+  const items6 = [tmp28];
   QuestProgressIndicatorTsx3.__closure = items6;
-  QuestProgressIndicatorTsx3.__workletHash = 14807344640177;
+  QuestProgressIndicatorTsx3.__workletHash = 5193287759488;
   QuestProgressIndicatorTsx3.__initData = tmp27;
   const items7 = [sharedValue, progress, stateFromStores];
   const animatedStyle1 = tmpResult6.useAnimatedStyle(QuestProgressIndicatorTsx3);
@@ -205,11 +203,11 @@ const memoResult = react.memo(function QuestProgressIndicator(loading) {
       obj.cancelAnimation(sharedValue1);
     };
   }, items8);
-  const tmp33 = confetti(null);
-  ref = tmp33;
+  const tmp32 = confetti(null);
+  ref = tmp32;
   const items9 = [tmp10.confetti, tmp6, tmp5];
   const items10 = [null != completedAt, sharedValue2, stateFromStores];
-  const tmp34 = closure_3(() => {
+  const tmp33 = closure_3(() => {
     let items;
     const obj = { width: height, height, transform: items };
     const merged = Object.assign(confetti.confetti);
@@ -249,9 +247,9 @@ const memoResult = react.memo(function QuestProgressIndicator(loading) {
   } else {
     obj3 = { onPress };
   }
-  const obj4 = { children: ref(View, obj5) };
+  const obj4 = { children: sharedValue2(View, obj5) };
   let merged = Object.assign(obj3);
-  obj5 = { style: items11, accessible: true, accessibilityRole: "progressbar", accessibilityLabel: formatToPlainStringResult, accessibilityValue: { min: 0, max: 100, now: rounded }, children: items12 };
+  obj5 = { style: items11, accessible: true, accessibilityRole: "progressbar", accessibilityLabel: formatToPlainStringResult, accessibilityValue: { min: 0, max: 100, now: rounded }, children: tmp41(View2, obj7) };
   items11 = [, , ];
   ({ wrapper: arr12[0], completionGlow: arr12[1] } = tmp10);
   items11[2] = animatedStyle;
@@ -262,9 +260,10 @@ const memoResult = react.memo(function QuestProgressIndicator(loading) {
     const obj6 = { percent: rounded };
     formatToPlainStringResult = intl.formatToPlainString(tmp(tmp2[11]).t.Gj8Jqn, obj6);
   }
-  items12 = [sharedValue2(flag(tmp2[4]).View, { style: animatedStyle1 }), ];
+  obj7 = { style: items12, children: items15 };
+  items12 = [tmp10.container, animatedStyle1];
+  View2 = tmp39(tmp2[4]).View;
   const size1 = { height: tmp5, width: tmp5, style: tmp10.canvas, children: items14 };
-  const obj7 = { style: tmp10.container, children: items15 };
   const Svg = tmp(tmp2[5]).Svg;
   const obj8 = { children: ref(LinearGradient, obj9) };
   const Defs = tmp(tmp2[5]).Defs;
@@ -281,17 +280,17 @@ const memoResult = react.memo(function QuestProgressIndicator(loading) {
   const obj13 = { cx: obj[size] / 2, cy: obj[size] / 2, r: diff, fill: "none", stroke: tmp10.progressPath.color, strokeWidth: tmp4, strokeDasharray: result3, strokeLinecap: "round", animatedProps };
   items14[2] = sharedValue2(closure_12, obj13);
   items15 = [ref(Svg, size1), , ];
-  let tmp38Result = null;
+  let tmp37Result = null;
+  tmp41 = ref;
   if (flag2) {
-    const obj14 = { ref: tmp33, style: tmp34, source: tmp(tmp2[13]), autoPlay: false, loop: false };
-    const tmp41Result = flag(tmp2[12]);
-    tmp38Result = tmp38(tmp41Result, obj14);
+    const obj14 = { ref: tmp32, style: tmp33, source: tmp(tmp2[13]), autoPlay: false, loop: false };
+    const tmp39Result = flag(tmp2[12]);
+    tmp37Result = tmp37(tmp39Result, obj14);
   }
-  items15[1] = tmp38Result;
+  items15[1] = tmp37Result;
   const obj15 = { style: tmp10.imageContainer, children: sharedValue2(flag(tmp2[14]), size2) };
   size2 = { quest, height: 0.78 * tmp5, width: 0.78 * tmp5, withAnimation, paused, accessibilityLabelPrefix: accessibilityLabel };
   items15[2] = sharedValue2(sharedValue1, obj15);
-  items12[1] = ref(sharedValue1, obj7);
   return sharedValue2(PressableOpacity, obj4);
 });
 let size = size_mod;

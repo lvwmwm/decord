@@ -1,33 +1,33 @@
-// Module ID: 11909
-// Function ID: 11910
+// Module ID: 12025
+// Function ID: 12026
 // Name: StreamActionCreators
-// Dependencies: [5, 5392, 11910, 11911, 5589, 5770, 502, 5037, 5059, 5091, 5394, 1071, 5767, 572, 5771, 38, 5797, 11912, 5753, 11938, 1287, 1088, 5862, 1266, 5588, 6022, 7955, 7957, 2]
+// Dependencies: [5, 5443, 12026, 12027, 5641, 5822, 502, 5093, 5115, 5147, 5445, 1071, 5819, 572, 5823, 38, 5849, 12028, 5805, 12054, 1287, 1088, 5914, 1266, 5640, 6074, 8017, 8019, 2]
 // Exports: changeStreamRegion, closeStream, fetchStreamPreview, joinPrivateChannelAndWatchStream, notifyStreamStart, setLayout, setStreamPaused, startStream, stopOwnStream, stopStream, toggleSelfStreamHidden, updateStreamSettings, watchStreamAndTransitionToStream
 
-// Module 11909 (StreamActionCreators)
+// Module 12025 (StreamActionCreators)
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import StreamQualityUtils from "StreamQualityUtils" /* 5588 */;
-import Constants2 from "Constants" /* 5767 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5771 */;
-import ChannelUtils from "ChannelUtils" /* 5797 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5862 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6022 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7955 */;
-import CallActionCreatorsDefault from "CallActionCreators" /* 7957 */;
-import transitionToStreamDefault from "transitionToStream" /* 11938 */;
+import StreamQualityUtils from "StreamQualityUtils" /* 5640 */;
+import Constants2 from "Constants" /* 5819 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5823 */;
+import ChannelUtils from "ChannelUtils" /* 5849 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5914 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6074 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8017 */;
+import CallActionCreatorsDefault from "CallActionCreators" /* 8019 */;
+import transitionToStreamDefault from "transitionToStream" /* 12054 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GameConsoleStore from "GameConsoleStore" /* 5392 */;
-import PopoutWindowStore from "PopoutWindowStore" /* 11910 */;
-import ApplicationStreamPreviewStore from "ApplicationStreamPreviewStore" /* 11911 */;
-import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5589 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5770 */;
+import GameConsoleStore from "GameConsoleStore" /* 5443 */;
+import PopoutWindowStore from "PopoutWindowStore" /* 12026 */;
+import ApplicationStreamPreviewStore from "ApplicationStreamPreviewStore" /* 12027 */;
+import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5641 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5037 */;
-import GuildStore from "GuildStore" /* 5059 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5091 */;
-import VoiceStateStore from "VoiceStateStore" /* 5394 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
+import VoiceStateStore from "VoiceStateStore" /* 5445 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -37,16 +37,16 @@ let _require, c1, c2, closure_4, closure_5, importDefault;
 let closure_14;
 let closure_15;
 let closure_16;
-function watchStream(stream, forceMultiple) {
+function watchStream(streamForUser, forceMultiple) {
   let analyticsLocations;
   let channelId;
   let guildId;
   let id;
   if (null == GameConsoleStore.getRemoteSessionId()) {
-    ({ guildId, channelId } = stream);
+    ({ guildId, channelId } = streamForUser);
     if (null == guildId) {
       const obj2 = StreamKeyUtils;
-      const encodeStreamKeyResult = obj2.encodeStreamKey(stream);
+      const encodeStreamKeyResult = obj2.encodeStreamKey(streamForUser);
       forceMultiple = undefined;
       const tmp12 = require;
       if (forceMultiple != null) {
@@ -66,7 +66,7 @@ function watchStream(stream, forceMultiple) {
       }
       dispatch(obj3);
       if (null != guildId) {
-        const tmp12Result = tmp12(11912);
+        const tmp12Result = tmp12(12028);
         const result = tmp12Result.maybeSetGuildRoomVideoOverlay(true, guildId, channelId);
       }
       let forceFocus;
@@ -85,8 +85,8 @@ function watchStream(stream, forceMultiple) {
         tmp24 = forceMultiple;
       }
       if (!tmp24) {
-        const tmp18Result = tmp18(5753);
-        const participant = tmp18Result.selectParticipant(stream.channelId, encodeStreamKeyResult);
+        const tmp18Result = tmp18(5805);
+        const participant = tmp18Result.selectParticipant(streamForUser.channelId, encodeStreamKeyResult);
       }
     } else {
       const channel = ChannelStore.getChannel(channelId);
@@ -120,7 +120,7 @@ let obj = function _fetchStreamPreview() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -193,7 +193,7 @@ let obj = function _fetchStreamPreview() {
             c6 = 0;
           }
           c8 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp40) {
           closure_5 = tmp40;
           if (0 === c6) {
@@ -222,7 +222,7 @@ obj = function _notifyStreamStart() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c4;
@@ -261,7 +261,7 @@ obj = function _notifyStreamStart() {
             c4 = 0;
           }
           c1 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp5) {
         let closure_3 = tmp5;

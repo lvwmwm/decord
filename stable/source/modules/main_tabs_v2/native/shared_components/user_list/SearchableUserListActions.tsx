@@ -1,13 +1,13 @@
-// Module ID: 10542
-// Function ID: 10543
+// Module ID: 10616
+// Function ID: 10617
 // Name: SearchableUserListActions
-// Dependencies: [19, 17, 21, 10543, 6893, 6802, 2]
+// Dependencies: [19, 17, 21, 10617, 6948, 6857, 2]
 // Exports: useUserListActionsProps
 
-// Module 10542 (SearchableUserListActions)
+// Module 10616 (SearchableUserListActions)
 import Fragment from "Fragment" /* 21 */;
-import TableRow2 from "TableRow" /* 6802 */;
-import TableRowGroup2 from "TableRowGroup" /* 6893 */;
+import TableRow2 from "TableRow" /* 6857 */;
+import TableRowGroup2 from "TableRowGroup" /* 6948 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import size from "module_2" /* 2 */;
@@ -46,7 +46,7 @@ export function useUserListActionsProps(actions) {
   let closure_2;
   actions = actions.actions;
   const style = actions.style;
-  const tmp = style(10543)();
+  const tmp = style(10617)();
   dependencyMap = tmp;
   const items = [actions, tmp, style];
   return react.useMemo(() => {

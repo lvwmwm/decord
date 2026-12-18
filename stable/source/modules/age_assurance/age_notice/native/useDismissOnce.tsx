@@ -1,11 +1,11 @@
-// Module ID: 16642
-// Function ID: 16643
+// Module ID: 16784
+// Function ID: 16785
 // Name: useDismissOnce
-// Dependencies: [19, 5034, 2]
+// Dependencies: [19, 5090, 2]
 // Exports: useDismissOnce
 
-// Module 16642 (useDismissOnce)
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5034 */;
+// Module 16784 (useDismissOnce)
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -29,6 +29,9 @@ export function useDismissOnce(markAsDismissed) {
     }
   }, []);
   const items1 = [callback];
-  const effect1 = react.useEffect(() => () => callback(constants.AUTO_DISMISS), items1);
+  const effect1 = react.useEffect(() => {
+    let constants;
+    return () => callback(constants.AUTO_DISMISS);
+  }, items1);
   return callback;
 }

@@ -1,23 +1,23 @@
-// Module ID: 18497
-// Function ID: 18498
+// Module ID: 18648
+// Function ID: 18649
 // Name: DiscoverFeedSkeleton
-// Dependencies: [32, 19, 17, 5189, 21, 575, 18458, 5188, 5701, 504, 1658, 5736, 1113, 2684, 6870, 5737, 2]
+// Dependencies: [32, 19, 17, 5245, 21, 575, 18610, 5244, 5753, 504, 1659, 5788, 1113, 2689, 6925, 5789, 2]
 // Exports: default
 
-// Module 18497 (DiscoverFeedSkeleton)
+// Module 18648 (DiscoverFeedSkeleton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import _modDef2684 from "module_2684" /* 2684 */;
-import timing_timing from "timing/timing" /* 5736 */;
-import LinearGradientDefault from "LinearGradient" /* 5737 */;
-import _modDef6870 from "module_6870" /* 6870 */;
-import DiscoverShortWindowLayout from "DiscoverShortWindowLayout" /* 18458 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import _modDef2689 from "module_2689" /* 2689 */;
+import timing_timing from "timing/timing" /* 5788 */;
+import LinearGradientDefault from "LinearGradient" /* 5789 */;
+import _modDef6925 from "module_6925" /* 6925 */;
+import DiscoverShortWindowLayout from "DiscoverShortWindowLayout" /* 18610 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5189 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -91,7 +91,7 @@ export default function DiscoverFeedSkeleton() {
   const tmp10 = stateFromStores(first.useState(false), 2);
   first = tmp10[0];
   let closure_5 = tmp10[1];
-  let obj5 = require("module_1658");
+  let obj5 = require("module_1659");
   sharedValue = obj5.useSharedValue(0);
   const effect = first.useEffect(() => {
     const timeout = setTimeout(() => closure_1_5(true), 80);
@@ -105,16 +105,16 @@ export default function DiscoverFeedSkeleton() {
       if (tmp2) {
         const result = sharedValue.set(0);
         set = sharedValue.set;
-        const withRepeat = _mod1658.withRepeat;
-        _mod1658;
-        const withSequence = _mod1658.withSequence;
-        _mod1658;
-        let obj = { duration: 1400, easing: _mod1658.Easing.linear };
+        const withRepeat = _mod1659.withRepeat;
+        _mod1659;
+        const withSequence = _mod1659.withSequence;
+        _mod1659;
+        let obj = { duration: 1400, easing: _mod1659.Easing.linear };
         const withTiming = timing_timing.withTiming;
         timing_timing;
         const withTimingResult = withTiming(1, obj);
-        const withDelay = _mod1658.withDelay;
-        _mod1658;
+        const withDelay = _mod1659.withDelay;
+        _mod1659;
         const obj2 = timing_timing;
         const result1 = set(withRepeat(withSequence(withTimingResult, withDelay(350, obj2.withTiming(0, { duration: 0 }))), -1, false));
         return () => {
@@ -124,7 +124,7 @@ export default function DiscoverFeedSkeleton() {
       }
     }
   }, items1);
-  let obj6 = require("module_1658");
+  let obj6 = require("module_1659");
   let items2 = [closure_10, tmp8, sharedValue];
   let c0;
   let c1;
@@ -184,7 +184,7 @@ export default function DiscoverFeedSkeleton() {
       return dependencyMap(nativeEvent.nativeEvent.layout.width);
     },
     accessible: true,
-    accessibilityLabel: intl.string(_modDef2684["71GnER"]),
+    accessibilityLabel: intl.string(_modDef2689["71GnER"]),
     accessibilityState: { busy: true },
     accessibilityLiveRegion: "polite",
     children: closure_7(tmp4Result, obj9)
@@ -194,7 +194,7 @@ export default function DiscoverFeedSkeleton() {
   let items4 = [tmp.fill, ];
   let staticFill = stateFromStores;
   obj9 = { style: tmp.masked, maskElement: tmp21, children: closure_7(closure_5, obj10) };
-  tmp4Result = _modDef6870;
+  tmp4Result = _modDef6925;
   if (!stateFromStores) {
     staticFill = !first;
   }
@@ -213,7 +213,7 @@ export default function DiscoverFeedSkeleton() {
     const obj12 = { width: 3 * tmp8 };
     items5[1] = obj12;
     items5[2] = animatedStyle;
-    View = tmp4(1658).View;
+    View = tmp4(1659).View;
     obj13 = { colors: items6, start: { x: 0, y: 0 }, end: { x: 1, y: 0 }, style: tmp.gradient };
     items6 = [token, token1, token];
     tmp19Result = tmp19(View, obj11);

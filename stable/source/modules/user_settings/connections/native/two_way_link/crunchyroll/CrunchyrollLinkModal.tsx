@@ -1,17 +1,17 @@
-// Module ID: 7901
-// Function ID: 7902
+// Module ID: 7963
+// Function ID: 7964
 // Name: CrunchyrollLinkModal
-// Dependencies: [19, 7902, 1071, 21, 7857, 7858, 7900, 1113, 7903, 7867, 7907, 7910, 7911, 7913, 7866, 7888, 7314, 2]
+// Dependencies: [19, 7964, 1071, 21, 7919, 7920, 7962, 1113, 7965, 7929, 7969, 7972, 7973, 7975, 7928, 7950, 7369, 2]
 // Exports: default
 
-// Module 7901 (CrunchyrollLinkModal)
+// Module 7963 (CrunchyrollLinkModal)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
-import HeaderActionButton2 from "HeaderActionButton" /* 7857 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7858 */;
-import CrunchyrollLinkModalActionCreatorsDefault from "CrunchyrollLinkModalActionCreators" /* 7900 */;
-import CrunchyrollLinkConstants from "CrunchyrollLinkConstants" /* 7902 */;
+import HeaderActionButton2 from "HeaderActionButton" /* 7919 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7920 */;
+import CrunchyrollLinkModalActionCreatorsDefault from "CrunchyrollLinkModalActionCreators" /* 7962 */;
+import CrunchyrollLinkConstants from "CrunchyrollLinkConstants" /* 7964 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -31,7 +31,7 @@ const result = size.fileFinishedImporting("modules/user_settings/connections/nat
 export default function CrunchyrollLinkModal(locationStack) {
   let twoWayLinkStyles;
   locationStack = locationStack.locationStack;
-  let obj = twoWayLinkStyles(7866);
+  let obj = twoWayLinkStyles(7928);
   twoWayLinkStyles = obj.useTwoWayLinkStyles();
   const items = [twoWayLinkStyles];
   const memo = react.useMemo(() => {
@@ -100,9 +100,9 @@ export default function CrunchyrollLinkModal(locationStack) {
       }
     };
   }, items);
-  const obj2 = twoWayLinkStyles(7888);
+  const obj2 = twoWayLinkStyles(7950);
   const accountLinkStepTracking = obj2.useAccountLinkStepTracking(PlatformTypes.CRUNCHYROLL, locationStack);
-  const Navigator = twoWayLinkStyles(7314).Navigator;
+  const Navigator = twoWayLinkStyles(7369).Navigator;
   const intl = twoWayLinkStyles(1113).intl;
   return <Navigator onStateChange={accountLinkStepTracking} screens={memo} initialRouteName={constants.LANDING} headerBackTitle={intl.string(twoWayLinkStyles(1113).t["13/7kX"])} />;
 };

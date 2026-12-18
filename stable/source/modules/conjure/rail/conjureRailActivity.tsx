@@ -1,18 +1,18 @@
-// Module ID: 14538
-// Function ID: 14539
+// Module ID: 14653
+// Function ID: 14654
 // Name: conjureRailActivity
-// Dependencies: [32, 19, 1233, 5381, 7751, 5372, 7767, 7761, 7760, 504, 2]
+// Dependencies: [32, 19, 1233, 5432, 7807, 5423, 7827, 7821, 7820, 504, 2]
 // Exports: useConjureRailTabActivity
 
-// Module 14538 (conjureRailActivity)
-import conjureProjectMute from "conjureProjectMute" /* 7761 */;
+// Module 14653 (conjureRailActivity)
+import conjureProjectMute from "conjureProjectMute" /* 7821 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import ReadStateStore from "ReadStateStore" /* 5381 */;
-import ConjureChatStore from "ConjureChatStore" /* 7751 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5372 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7767 */;
+import ReadStateStore from "ReadStateStore" /* 5432 */;
+import ConjureChatStore from "ConjureChatStore" /* 7807 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7827 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -43,7 +43,7 @@ function readConjureRailActivity(id, arg1) {
           str2 = "working";
           if (true !== publishing) {
             let str3 = "unread";
-            const tmp2Result = tmp2(7760);
+            const tmp2Result = tmp2(7820);
             if (!tmp2Result.isConjureProjectUnread(id)) {
               let str4 = null;
               if (flag) {

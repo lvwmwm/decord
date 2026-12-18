@@ -1,10 +1,10 @@
-// Module ID: 15527
-// Function ID: 15528
+// Module ID: 15653
+// Function ID: 15654
 // Name: LayoutUtils
 // Dependencies: [2]
 // Exports: convertFullCordsToMatchingOrientedCoords, fitFullCoordsToContainer, getAnchorCoordsFromFullCoords, getFullCoordsFromLayoutSize, getLeftWidgetSpecs, getRightWidgetSpecs, getSizePercentageFromSize
 
-// Module 15527 (LayoutUtils)
+// Module 15653 (LayoutUtils)
 import size_mod from "module_2" /* 2 */;
 
 function getAnchorCoordsFromLayoutSize(arg0, height) {
@@ -416,7 +416,7 @@ export function getRightWidgetSpecs(arg0, arg1, width) {
     point = { x: 0, y: 0 };
   }
   ({ width, height } = arg1);
-  const rect = { top: top + point.y, left: "t", bottom: "JSON", right: right - point.x };
+  const rect = { top: top + point.y, left: "t", bottom: "AnalyticEvents", right: right - point.x };
   ({ width: width2, height: height2 } = width);
   let num = 0;
   const tmp = getAnchorPercentageFromLayoutSize;
@@ -496,7 +496,7 @@ export function getRightWidgetSpecs(arg0, arg1, width) {
   return items;
 }
 export function convertFullCordsToMatchingOrientedCoords(top, top2) {
-  const rect = { top: "t", bottom: "Symbol", left: "color", right: "length" };
+  const rect = { top: "t", bottom: "Symbol", left: "y", right: "JSON" };
   if (null != top2.top) {
     rect.top = top.top;
   }

@@ -1,14 +1,14 @@
-// Module ID: 1452
-// Function ID: 1453
+// Module ID: 1451
+// Function ID: 1452
 // Name: AttachmentImageLadderExperiment
-// Dependencies: [1071, 1453, 38, 1454, 2]
+// Dependencies: [1071, 1452, 38, 1453, 2]
 // Exports: getAttachmentImageLadderConfig, parseTreatmentConfig
 
-// Module 1452 (AttachmentImageLadderExperiment)
+// Module 1451 (AttachmentImageLadderExperiment)
 import _modDef38 from "module_38" /* 38 */;
 import Constants from "Constants" /* 1071 */;
-import AttachmentImageLadder from "AttachmentImageLadder" /* 1453 */;
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+import AttachmentImageLadder from "AttachmentImageLadder" /* 1452 */;
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 function parseTreatmentConfig(arg0) {

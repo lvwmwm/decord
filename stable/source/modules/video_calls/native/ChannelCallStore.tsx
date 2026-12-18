@@ -1,22 +1,22 @@
-// Module ID: 9852
-// Function ID: 9853
+// Module ID: 9925
+// Function ID: 9926
 // Name: ChannelCallStore
-// Dependencies: [19, 5036, 9853, 5396, 5032, 8909, 560, 1265, 5753, 12, 9854, 9855, 9856, 504, 2150, 9857, 2]
+// Dependencies: [19, 5092, 9926, 5447, 5087, 8983, 560, 1265, 5805, 12, 9927, 9928, 9929, 504, 2151, 9930, 2]
 // Exports: clearFocusTimer, resetChannelCallStore, resetFocus, resetFocusTimer, setFocus, setVoiceChatDrawerState, toggleFocus, useChannelCallOrientationHandlers, useIsVoiceChatFocused
 
-// Module 9852 (ChannelCallStore)
+// Module 9925 (ChannelCallStore)
 import react_native from "react-native" /* 1265 */;
-import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2150 */;
-import Timers from "Timers" /* 5032 */;
-import CallConstants from "CallConstants" /* 5396 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5753 */;
-import DeviceOrientation from "DeviceOrientation" /* 8909 */;
-import useIsPrivateAudioOnlyCallDefault from "useIsPrivateAudioOnlyCall" /* 9854 */;
-import useSelectedParticipantDefault from "useSelectedParticipant" /* 9855 */;
-import isOrientationLockSupportedDefault from "isOrientationLockSupported" /* 9857 */;
+import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2151 */;
+import Timers from "Timers" /* 5087 */;
+import CallConstants from "CallConstants" /* 5447 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5805 */;
+import DeviceOrientation from "DeviceOrientation" /* 8983 */;
+import useIsPrivateAudioOnlyCallDefault from "useIsPrivateAudioOnlyCall" /* 9927 */;
+import useSelectedParticipantDefault from "useSelectedParticipant" /* 9928 */;
+import isOrientationLockSupportedDefault from "isOrientationLockSupported" /* 9930 */;
 import react_mod from "react" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5036 */;
-import ChannelCallConstants from "ChannelCallConstants" /* 9853 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
+import ChannelCallConstants from "ChannelCallConstants" /* 9926 */;
 import module_560 from "module_560" /* 560 */;
 import module_12 from "module_12" /* 12 */;
 import size_mod from "module_2" /* 2 */;
@@ -27,7 +27,7 @@ let _require, dependencyMap, importDefault;
 let VoiceCallOverlayType;
 let VoiceChatDrawerState;
 let obj2;
-const f98112 = () => {
+const f99119 = () => {
   const obj = require("react-native");
   obj.batchUpdates(() => state.setState({ focus: false }));
 };
@@ -37,12 +37,10 @@ const ParticipantTypes = CallConstants.ParticipantTypes;
 const timeout = new Timers.Timeout();
 let obj = { focus: true, pipFocus: false, isGestureEnabled: true, voiceChatDrawerState: VoiceChatDrawerState.CLOSED, voiceCallOverlayLayoutStates: obj2 };
 obj2 = {};
-let size = { x: "t", y: "Symbol", width: "color", height: "length", screenOrientation: DeviceOrientation.OrientationType.PORTRAIT, hasUserInteractedSinceOrientationChange: "<string:171798692>", isInitialized: "<string:1069589463>", isVisible: "numpad ." };
-const VOICE_CONTROLS_TOGGLE_BUTTON = VoiceCallOverlayType.VOICE_CONTROLS_TOGGLE_BUTTON;
-obj2[VOICE_CONTROLS_TOGGLE_BUTTON] = size;
-const size1 = { x: "t", y: "Symbol", width: "color", height: "length", screenOrientation: DeviceOrientation.OrientationType.PORTRAIT, hasUserInteractedSinceOrientationChange: "<string:171798692>", isInitialized: "<string:1069589463>", isVisible: "numpad ." };
-const CAMERA_PREVIEW_PICTURE_IN_PICTURE = VoiceCallOverlayType.CAMERA_PREVIEW_PICTURE_IN_PICTURE;
-obj2[CAMERA_PREVIEW_PICTURE_IN_PICTURE] = size1;
+let size = { x: "t", y: "Symbol", width: "y", height: "JSON", screenOrientation: DeviceOrientation.OrientationType.PORTRAIT, hasUserInteractedSinceOrientationChange: true, isInitialized: null, isVisible: null };
+obj2[VoiceCallOverlayType.VOICE_CONTROLS_TOGGLE_BUTTON] = size;
+const size1 = { x: "t", y: "Symbol", width: "y", height: "JSON", screenOrientation: DeviceOrientation.OrientationType.PORTRAIT, hasUserInteractedSinceOrientationChange: true, isInitialized: null, isVisible: null };
+obj2[VoiceCallOverlayType.CAMERA_PREVIEW_PICTURE_IN_PICTURE] = size1;
 let closure_8 = freeze(obj);
 let obj3 = module_560.create(() => closure_8);
 const throttleResult = module_12.throttle(() => {
@@ -75,13 +73,13 @@ export function toggleFocus() {
 }
 export function resetFocusTimer() {
   timeout.stop();
-  timeout.start(5000, f98112);
+  timeout.start(5000, f99119);
 }
 export function resetFocus() {
   let state;
   if (obj3.getState().focus) {
     timeout.stop();
-    timeout.start(5000, f98112);
+    timeout.start(5000, f99119);
   } else {
     let obj = react_native;
     obj.batchUpdates(() => state.setState({ focus: true }));

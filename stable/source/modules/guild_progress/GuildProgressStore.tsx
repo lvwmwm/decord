@@ -1,16 +1,16 @@
-// Module ID: 13390
-// Function ID: 13391
+// Module ID: 13504
+// Function ID: 13505
 // Name: GuildProgressStore
-// Dependencies: [502, 5037, 5059, 13383, 11, 504, 572, 2]
+// Dependencies: [502, 5093, 5115, 13497, 11, 504, 572, 2]
 
-// Module 13390 (GuildProgressStore)
+// Module 13504 (GuildProgressStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildProgressConstants from "GuildProgressConstants" /* 13383 */;
+import GuildProgressConstants from "GuildProgressConstants" /* 13497 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5037 */;
-import GuildStore from "GuildStore" /* 5059 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import size from "module_2" /* 2 */;
 
 let closure_6, importDefault, set;
@@ -77,6 +77,7 @@ GuildProgressStore.displayName = "GuildProgressStore";
 GuildProgressStore.persistKey = "GuildProgressStore";
 let obj = {
   CONNECTION_OPEN: function handleConnectionOpen() {
+    let constants;
     const items = [];
     let obj = items(11);
     const keys = obj.keys(closure_6);

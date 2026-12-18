@@ -1,33 +1,33 @@
-// Module ID: 10863
-// Function ID: 10864
+// Module ID: 10957
+// Function ID: 10958
 // Name: InAppNotificationContainer
-// Dependencies: [32, 19, 17, 10864, 10849, 1071, 21, 1658, 5188, 10865, 10911, 10914, 10915, 10960, 10961, 11508, 11545, 11548, 11549, 1361, 11556, 10848, 504, 5719, 5736, 1711, 1258, 6969, 5721, 1188, 7570, 10894, 2]
+// Dependencies: [32, 19, 17, 10958, 10943, 1071, 21, 1659, 5244, 10959, 11005, 11008, 11009, 11054, 11055, 11607, 11644, 11647, 11648, 1361, 11655, 10942, 504, 5771, 5788, 1712, 1258, 7024, 5773, 1188, 7625, 10988, 2]
 // Exports: default
 
-// Module 10863 (InAppNotificationContainer)
+// Module 10957 (InAppNotificationContainer)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import _mod1711 from "module_1711" /* 1711 */;
-import timing_timing from "timing/timing" /* 5736 */;
-import InAppNotificationUtils from "InAppNotificationUtils" /* 10848 */;
-import MessageNotificationDefault from "MessageNotification" /* 10865 */;
-import MessageFailedToSendNotificationDefault from "MessageFailedToSendNotification" /* 10911 */;
-import ForumThreadCreatedNotificationDefault from "ForumThreadCreatedNotification" /* 10914 */;
-import BugReporterNotification from "BugReporterNotification" /* 10915 */;
-import AlertNotificationDefault from "AlertNotification" /* 10960 */;
-import ReactionNotificationDefault from "ReactionNotification" /* 10961 */;
-import ReminderNotificationDefault from "ReminderNotification" /* 11508 */;
-import RestrictedHoursWarningNotificationDefault from "RestrictedHoursWarningNotification" /* 11545 */;
-import MessageRequestNotificationDefault from "MessageRequestNotification" /* 11548 */;
-import StageSpeakInviteNotificationDefault from "StageSpeakInviteNotification" /* 11549 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import _mod1712 from "module_1712" /* 1712 */;
+import timing_timing from "timing/timing" /* 5788 */;
+import InAppNotificationUtils from "InAppNotificationUtils" /* 10942 */;
+import MessageNotificationDefault from "MessageNotification" /* 10959 */;
+import MessageFailedToSendNotificationDefault from "MessageFailedToSendNotification" /* 11005 */;
+import ForumThreadCreatedNotificationDefault from "ForumThreadCreatedNotification" /* 11008 */;
+import BugReporterNotification from "BugReporterNotification" /* 11009 */;
+import AlertNotificationDefault from "AlertNotification" /* 11054 */;
+import ReactionNotificationDefault from "ReactionNotification" /* 11055 */;
+import ReminderNotificationDefault from "ReminderNotification" /* 11607 */;
+import RestrictedHoursWarningNotificationDefault from "RestrictedHoursWarningNotification" /* 11644 */;
+import MessageRequestNotificationDefault from "MessageRequestNotification" /* 11647 */;
+import StageSpeakInviteNotificationDefault from "StageSpeakInviteNotification" /* 11648 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import NativeMenuStore from "NativeMenuStore" /* 10864 */;
-import InAppNotificationConstants from "InAppNotificationConstants" /* 10849 */;
+import NativeMenuStore from "NativeMenuStore" /* 10958 */;
+import InAppNotificationConstants from "InAppNotificationConstants" /* 10943 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles from "createStyles" /* 5188 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let set, set2;
@@ -77,8 +77,8 @@ const StyleSheet = react_native.StyleSheet;
 ({ DEFAULT_ANIMATION_TIMING: metroImportDefault, extrapolateConfig: metroImportAll, MIN_SWIPE_DISTANCE: c9, MIN_SWIPE_VELOCITY: c10, PAN_INPUT_RANGE: unpackModuleId, NOTIFICATION_CONTAINER_MARGIN } = InAppNotificationConstants);
 ({ InAppNotificationTypes: closure_12, AnalyticEvents: map1 } = Constants);
 const jsx = Fragment.jsx;
-let obj = { duration: 200, easing: Easing.in(_mod1658.Easing.ease) };
-Easing = _mod1658.Easing;
+let obj = { duration: 200, easing: Easing.in(_mod1659.Easing.ease) };
+Easing = _mod1659.Easing;
 let obj2 = { safeAreaContainer: { position: "absolute", left: 0, right: 0, backgroundColor: "transparent", marginTop: 8, top: 0, bottom: 0 }, animatedContainer: { marginLeft: NOTIFICATION_CONTAINER_MARGIN, marginRight: NOTIFICATION_CONTAINER_MARGIN } };
 let closure_16 = createStyles.createStyles(obj2);
 let closure_18 = { code: "(function InAppNotificationContainerTsx1(){let[scheduleOnRN,setInitialized]=this.__closure;return scheduleOnRN(setInitialized,true);})" };
@@ -194,7 +194,7 @@ export default function InAppNotificationContainer(notification) {
     set = sharedValue3.set;
     const withTiming = timing_timing.withTiming;
     timing_timing;
-    items[1] = _mod1711.scheduleOnRN;
+    items[1] = _mod1712.scheduleOnRN;
     items[2] = closure_9;
     let c0;
     let c1;

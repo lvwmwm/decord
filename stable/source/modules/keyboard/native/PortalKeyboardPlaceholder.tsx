@@ -1,23 +1,23 @@
-// Module ID: 13136
-// Function ID: 13137
+// Module ID: 13250
+// Function ID: 13251
 // Name: PortalKeyboardPlaceholder
-// Dependencies: [19, 17, 21, 5188, 1381, 575, 1631, 1633, 7271, 1499, 6649, 9031, 5777, 2026, 2]
+// Dependencies: [19, 17, 21, 5244, 1381, 575, 1632, 1634, 7326, 1500, 6704, 9105, 5829, 2027, 2]
 
-// Module 13136 (PortalKeyboardPlaceholder)
+// Module 13250 (PortalKeyboardPlaceholder)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
-import KeyboardTypes from "KeyboardTypes" /* 1631 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import useSystemKeyboardHeightDefault from "useSystemKeyboardHeight" /* 2026 */;
-import useKeyboardTypeDefault from "useKeyboardType" /* 5777 */;
-import useCustomKeyboardHeightDefault from "useCustomKeyboardHeight" /* 6649 */;
-import useIsWindowLargeDefault from "useIsWindowLarge" /* 7271 */;
-import ClientThemesOverrides from "ClientThemesOverrides" /* 9031 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
+import KeyboardTypes from "KeyboardTypes" /* 1632 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
+import useSystemKeyboardHeightDefault from "useSystemKeyboardHeight" /* 2027 */;
+import useKeyboardTypeDefault from "useKeyboardType" /* 5829 */;
+import useCustomKeyboardHeightDefault from "useCustomKeyboardHeight" /* 6704 */;
+import useIsWindowLargeDefault from "useIsWindowLarge" /* 7326 */;
+import ClientThemesOverrides from "ClientThemesOverrides" /* 9105 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import createStyles from "createStyles" /* 5188 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -65,7 +65,7 @@ let closure_6 = createStyles.createStyles((arg0, arg1, arg2, arg3) => {
   if (arg3) {
     hairlineWidth1 = tmp6.hairlineWidth;
   }
-  const APP_LAUNCHER = tmp(1631).KeyboardTypes.APP_LAUNCHER;
+  const APP_LAUNCHER = tmp(1632).KeyboardTypes.APP_LAUNCHER;
   const tmpResult = PlatformUtils;
   if (tmpResult.isIOS()) {
     tmp12 = arg1;

@@ -1,14 +1,14 @@
-// Module ID: 19840
-// Function ID: 19841
+// Module ID: 20059
+// Function ID: 20060
 // Name: useExternalPipEnabler
-// Dependencies: [5382, 502, 5398, 504, 19841, 2]
+// Dependencies: [5433, 502, 5449, 504, 20060, 2]
 // Exports: default
 
-// Module 19840 (useExternalPipEnabler)
-import ExternalPipEnablerState from "ExternalPipEnablerState" /* 19841 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5382 */;
+// Module 20059 (useExternalPipEnabler)
+import ExternalPipEnablerState from "ExternalPipEnablerState" /* 20060 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5433 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5398 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/external_pip/useExternalPipEnabler.android.tsx");

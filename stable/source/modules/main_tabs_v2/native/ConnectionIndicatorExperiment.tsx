@@ -1,14 +1,14 @@
-// Module ID: 15531
-// Function ID: 15532
+// Module ID: 15658
+// Function ID: 15659
 // Name: ConnectionIndicatorExperiment
-// Dependencies: [1454, 2]
+// Dependencies: [1453, 2]
 
-// Module 15531 (ConnectionIndicatorExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 15658 (ConnectionIndicatorExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
-const obj = { name: "2025-12-connection-indicator", kind: "user", defaultConfig: { timeoutMs: "JSON", hidden: null }, variations: obj2 };
+const obj = { name: "2025-12-connection-indicator", kind: "user", defaultConfig: { timeoutMs: "JSON", hidden: "JSON" }, variations: obj2 };
 obj2 = { 1: null, 2: { timeoutMs: 10000, hidden: false }, 3: { timeoutMs: 15000, hidden: false }, 4: { timeoutMs: 20000, hidden: false } };
 obj2[4] = { timeoutMs: 10000, hidden: true };
 const apexExperiment = ApexExperiment.createApexExperiment(obj);

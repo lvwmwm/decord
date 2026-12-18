@@ -1,14 +1,14 @@
-// Module ID: 5112
-// Function ID: 5113
+// Module ID: 5168
+// Function ID: 5169
 // Name: CreatorMonetizationRestrictionsUtils
-// Dependencies: [5113, 5059, 5114, 1071, 2]
+// Dependencies: [5169, 5115, 5170, 1071, 2]
 // Exports: isRestrictedFromMonetizationReapplication, isRestrictedFromShowingGuildPurchaseEntryPoints, isRestrictedFromUpdatingCreatorMonetizationSettings, shouldHideGuildPurchaseEntryPoints, shouldRestrictUpdatingCreatorMonetizationSettings
 
-// Module 5112 (CreatorMonetizationRestrictionsUtils)
+// Module 5168 (CreatorMonetizationRestrictionsUtils)
 import Constants from "Constants" /* 1071 */;
-import GuildRoleSubscriptionsStore2 from "GuildRoleSubscriptionsStore" /* 5113 */;
-import CreatorMonetizationReviewConstants from "CreatorMonetizationReviewConstants" /* 5114 */;
-import GuildStore from "GuildStore" /* 5059 */;
+import GuildRoleSubscriptionsStore2 from "GuildRoleSubscriptionsStore" /* 5169 */;
+import CreatorMonetizationReviewConstants from "CreatorMonetizationReviewConstants" /* 5170 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import size from "module_2" /* 2 */;
 
 const GuildRoleSubscriptionsStore = GuildRoleSubscriptionsStore2;

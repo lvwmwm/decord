@@ -1,47 +1,40 @@
-// Module ID: 20006
-// Function ID: 20007
+// Module ID: 20224
+// Function ID: 20225
 // Name: VoicePanelPIPPushToTalkOverlay
-// Dependencies: [32, 19, 17, 2136, 11587, 21, 1658, 6656, 1188, 5188, 575, 11575, 11597, 11586, 5721, 19847, 6969, 1711, 20007, 2]
+// Dependencies: [32, 19, 17, 2137, 11691, 21, 1659, 6711, 1188, 5244, 575, 11678, 11701, 11690, 20225, 1381, 5773, 20066, 7024, 1712, 1113, 20226, 2]
 // Exports: default
 
-// Module 20006 (VoicePanelPIPPushToTalkOverlay)
+// Module 20224 (VoicePanelPIPPushToTalkOverlay)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import _mod1711 from "module_1711" /* 1711 */;
-import spring_spring from "spring/spring" /* 5721 */;
-import NativeViewDefault from "NativeView" /* 6656 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11586 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11587 */;
-import VoicePanelPIPStateContext from "VoicePanelPIPStateContext" /* 11597 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import _mod1712 from "module_1712" /* 1712 */;
+import NativeViewDefault from "NativeView" /* 6711 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11691 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import MediaEngineStore from "MediaEngineStore" /* 2136 */;
+import MediaEngineStore from "MediaEngineStore" /* 2137 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import module_1659_mod from "module_1659" /* 1659 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
-const module_1658_mod = _mod1658;
-let flag, importDefault, tmp2, tmp3;
+let flag, importDefault, tmp3;
 
 let c9;
 let metroImportAll;
 let metroImportDefault;
 let obj2;
 let size;
-let tmp;
-let tmp4;
-const LegacyBaseButton = tmp(6969);
-const VoicePanelPIPUtils = tmp(19847);
-const AssetRegistryDefault = tmp4(20007);
 const StyleSheet = react_native.StyleSheet;
 const PUSH_TO_TALK_PIP_PHYSICS = VoicePanelConstants.PUSH_TO_TALK_PIP_PHYSICS;
 ({ jsx: metroImportDefault, Fragment: metroImportAll, jsxs: c9 } = Fragment);
-let module_1658 = module_1658_mod;
-const NativeView = module_1658.createAnimatedComponent(NativeViewDefault);
-module_1658 = module_1658_mod;
-let closure_11 = module_1658.createAnimatedComponent(native.Icon);
+let module_1659 = module_1659_mod;
+const NativeView = module_1659.createAnimatedComponent(NativeViewDefault);
+module_1659 = module_1659_mod;
+let closure_11 = module_1659.createAnimatedComponent(native.Icon);
 const hitSlop = { top: 6, bottom: 6, left: 6, right: 6 };
 let createStyles = createStyles_mod;
 let obj = { iconContainer: size, overlay: obj2 };
@@ -60,76 +53,114 @@ size = size_mod;
 let result = size.fileFinishedImporting("modules/voice_panel/native/pip/VoicePanelPIPPushToTalkOverlay.tsx");
 
 export default function VoicePanelPIPPushToTalkOverlay() {
+  let accessibilityActions;
+  let c1;
+  let callback1;
   let closure_0;
-  let items10;
-  let items11;
-  let items9;
+  let closure_1;
+  let intl;
+  let items13;
+  let items14;
+  let items15;
   let mediaEngine;
   let obj7;
   let obj8;
+  let onAccessibilityAction;
   let require;
   let tmp12;
   let tmp13;
-  let tmp14;
-  let tmp15;
-  let tmp16;
-  let tmp17;
-  let tmp18;
   let tmp21;
   let tmp22;
   let tmp23;
   let tmp24;
   let tmp25;
   let tmp26;
-  let tmp29;
+  let tmp27;
   let tmp30;
   let tmp31;
   let tmp32;
   let tmp33;
   let tmp34;
   let tmp35;
+  let tmp38;
+  let tmp39;
+  let tmp40;
+  let tmp41;
+  let tmp42;
+  let tmp43;
+  let tmp44;
   let tmp8;
-  let tmp9;
   let tmp = require;
-  let obj = VoicePanelPIPStateContext;
-  const obj2 = react;
+  const tmp2 = accessibilityActions;
+  let obj = require("VoicePanelPIPStateContext");
+  const obj2 = callback1;
   const pIPState = obj.usePIPState();
-  const isDockEnabled = react.useContext(VoicePanelStateContextDefault).isDockEnabled;
+  const tmp4 = importDefault;
+  const isDockEnabled = callback1.useContext(require("VoicePanelStateContext")).isDockEnabled;
   const tmp5 = closure_13();
-  const obj3 = _mod1658;
+  const obj3 = require("module_1659");
   const sharedValue = obj3.useSharedValue(false);
-  importDefault = react.useRef(false);
+  const tmp7 = onAccessibilityAction(callback1.useState(false), 2);
+  [tmp8, c1] = tmp7;
+  let closure_2 = callback1.useRef(false);
   let items = [sharedValue];
-  let items1 = [
-    sharedValue,
-    react.useCallback((current) => {
-      if (current !== ref.current) {
-        ref.current = current;
-        const obj = sharedValue(dependencyMap[11]);
-        obj.setPushToTalkState(mediaEngine.getMediaEngine(), current);
-        const result = sharedValue.set(current);
-      }
-    }, items)
-  ];
-  const tmp7 = _slicedToArray(items1, 2);
-  [tmp8, tmp9] = tmp7;
-  require = tmp9;
-  const WHITE = nativeDefault.unsafe_rawColors.WHITE;
-  const BLACK = nativeDefault.unsafe_rawColors.BLACK;
-  const tmp10 = _mod1658;
-  let items2 = [closure_14, tmp8, 48, 32, , , ];
-  const useAnimatedStyle = tmp10.useAnimatedStyle;
-  items2[4] = spring_spring.withSpring;
-  const tmp11 = PUSH_TO_TALK_PIP_PHYSICS;
-  items2[5] = PUSH_TO_TALK_PIP_PHYSICS;
-  items2[6] = WHITE;
+  const callback = callback1.useCallback((current) => {
+    if (current !== ref.current) {
+      ref.current = current;
+      const obj = sharedValue(accessibilityActions[11]);
+      obj.setPushToTalkState(mediaEngine.getMediaEngine(), current);
+      const result = sharedValue.set(current);
+      _undefined(current);
+    }
+  }, items);
+  let items1 = [callback];
+  const effect = callback1.useEffect(() => () => callback(false), items1);
+  let items2 = [sharedValue, tmp8, callback];
+  const tmp11 = onAccessibilityAction(items2, 3);
+  [tmp12, tmp13] = tmp11;
+  require = tmp13;
+  const tmp14 = tmp11[2];
+  importDefault = tmp14;
+  const tmp15 = require("usePushToTalkAccessibilityActions")(tmp13, tmp14);
+  accessibilityActions = tmp15.accessibilityActions;
+  onAccessibilityAction = tmp15.onAccessibilityAction;
+  let items3 = [tmp14, tmp13];
+  callback1 = callback1.useCallback(() => closure_1(!_require), items3);
+  let items4 = [accessibilityActions];
+  let items5 = [callback1, onAccessibilityAction];
+  const memo = callback1.useMemo(() => {
+    let items;
+    const obj = PlatformUtils;
+    if (obj.isIOS()) {
+      items = accessibilityActions;
+    } else {
+      items = [{ name: "activate" }];
+      HermesBuiltin.arraySpread(items, accessibilityActions, 1);
+    }
+    return items;
+  }, items4);
+  const callback2 = callback1.useCallback((nativeEvent) => {
+    if ("activate" !== nativeEvent.nativeEvent.actionName) {
+      onAccessibilityAction(nativeEvent);
+    } else {
+      callback1();
+    }
+  }, items5);
+  const WHITE = require("native").unsafe_rawColors.WHITE;
+  const BLACK = require("native").unsafe_rawColors.BLACK;
+  const items6 = [closure_14, tmp12, 48, 32, , , ];
+  const useAnimatedStyle = require("module_1659").useAnimatedStyle;
+  require("module_1659");
+  items6[4] = require("spring/spring").withSpring;
+  items6[5] = PUSH_TO_TALK_PIP_PHYSICS;
+  items6[6] = WHITE;
   let c0;
-  let c1;
+  c1 = undefined;
   let c2;
   let c3;
   let c4;
   let c5;
-  [tmp12, tmp13, tmp14, tmp15, tmp16, tmp17, tmp18] = items2;
+  [tmp21, tmp22, tmp23, tmp24, tmp25, tmp26, tmp27] = items6;
   class VoicePanelPIPPushToTalkOverlayTsx1 {
     constructor() {
       let items;
@@ -152,52 +183,52 @@ export default function VoicePanelPIPPushToTalkOverlay() {
       return rect;
     }
   }
-  let items3 = [tmp13, tmp14, tmp15, tmp16, tmp17, tmp18];
-  VoicePanelPIPPushToTalkOverlayTsx1.__closure = items3;
+  const items7 = [tmp22, tmp23, tmp24, tmp25, tmp26, tmp27];
+  VoicePanelPIPPushToTalkOverlayTsx1.__closure = items7;
   VoicePanelPIPPushToTalkOverlayTsx1.__workletHash = 2861747547438;
-  VoicePanelPIPPushToTalkOverlayTsx1.__initData = tmp12;
+  VoicePanelPIPPushToTalkOverlayTsx1.__initData = tmp21;
   const animatedStyle = useAnimatedStyle(VoicePanelPIPPushToTalkOverlayTsx1);
-  let items4 = [closure_15, , , , , ];
-  const useAnimatedStyle2 = _mod1658.useAnimatedStyle;
-  _mod1658;
-  items4[1] = spring_spring.withSpring;
-  items4[2] = tmp8;
-  items4[3] = BLACK;
-  items4[4] = WHITE;
-  items4[5] = tmp11;
+  const items8 = [closure_15, , , , , ];
+  const useAnimatedStyle2 = tmp(tmp2[6]).useAnimatedStyle;
+  tmp(tmp2[6]);
+  items8[1] = tmp(tmp2[16]).withSpring;
+  items8[2] = tmp12;
+  items8[3] = BLACK;
+  items8[4] = WHITE;
+  items8[5] = PUSH_TO_TALK_PIP_PHYSICS;
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
   c3 = undefined;
   c4 = undefined;
-  [tmp21, tmp22, tmp23, tmp24, tmp25, tmp26] = items4;
+  [tmp30, tmp31, tmp32, tmp33, tmp34, tmp35] = items8;
   class VoicePanelPIPPushToTalkOverlayTsx2 {
     constructor() {
       const obj = { tintColor: _undefined(_undefined.get() ? c2 : c3, c4) };
       return obj;
     }
   }
-  let items5 = [tmp22, tmp23, tmp24, tmp25, tmp26];
-  VoicePanelPIPPushToTalkOverlayTsx2.__closure = items5;
+  const items9 = [tmp31, tmp32, tmp33, tmp34, tmp35];
+  VoicePanelPIPPushToTalkOverlayTsx2.__closure = items9;
   VoicePanelPIPPushToTalkOverlayTsx2.__workletHash = 7041857478120;
-  VoicePanelPIPPushToTalkOverlayTsx2.__initData = tmp21;
+  VoicePanelPIPPushToTalkOverlayTsx2.__initData = tmp30;
   const animatedStyle2 = useAnimatedStyle2(VoicePanelPIPPushToTalkOverlayTsx2);
-  const items6 = [closure_16, , , , , , ];
-  const useAnimatedStyle3 = _mod1658.useAnimatedStyle;
-  _mod1658;
-  items6[1] = spring_spring.withSpring;
-  items6[2] = tmp8;
-  items6[3] = tmp11;
-  items6[4] = VoicePanelPIPUtils.getVoicePanelPIPBorderRadius;
-  items6[5] = pIPState;
-  items6[6] = isDockEnabled;
+  const items10 = [closure_16, , , , , , ];
+  const useAnimatedStyle3 = tmp(tmp2[6]).useAnimatedStyle;
+  tmp(tmp2[6]);
+  items10[1] = tmp(tmp2[16]).withSpring;
+  items10[2] = tmp12;
+  items10[3] = PUSH_TO_TALK_PIP_PHYSICS;
+  items10[4] = tmp(tmp2[17]).getVoicePanelPIPBorderRadius;
+  items10[5] = pIPState;
+  items10[6] = isDockEnabled;
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
   c3 = undefined;
   c4 = undefined;
   c5 = undefined;
-  [tmp29, tmp30, tmp31, tmp32, tmp33, tmp34, tmp35] = items6;
+  [tmp38, tmp39, tmp40, tmp41, tmp42, tmp43, tmp44] = items10;
   class VoicePanelPIPPushToTalkOverlayTsx3 {
     constructor() {
       let num = 0;
@@ -209,16 +240,16 @@ export default function VoicePanelPIPPushToTalkOverlay() {
       return obj;
     }
   }
-  const items7 = [tmp30, tmp31, tmp32, tmp33, tmp34, tmp35];
-  VoicePanelPIPPushToTalkOverlayTsx3.__closure = items7;
+  const items11 = [tmp39, tmp40, tmp41, tmp42, tmp43, tmp44];
+  VoicePanelPIPPushToTalkOverlayTsx3.__closure = items11;
   VoicePanelPIPPushToTalkOverlayTsx3.__workletHash = 566617135577;
-  VoicePanelPIPPushToTalkOverlayTsx3.__initData = tmp29;
-  const items8 = [tmp9];
+  VoicePanelPIPPushToTalkOverlayTsx3.__initData = tmp38;
+  const items12 = [tmp14];
   const animatedStyle3 = useAnimatedStyle3(VoicePanelPIPPushToTalkOverlayTsx3);
-  const obj5 = { pointerEvents: "none", style: items9 };
-  items9 = [tmp5.overlay, animatedStyle3];
-  const obj4 = { children: items10 };
-  const memo = obj2.useMemo(() => {
+  const obj5 = { pointerEvents: "none", style: items13 };
+  items13 = [tmp5.overlay, animatedStyle3];
+  const obj4 = { children: items14 };
+  const memo1 = obj2.useMemo(() => {
     let tmp10;
     let tmp11;
     let tmp12;
@@ -236,8 +267,8 @@ export default function VoicePanelPIPPushToTalkOverlay() {
     const items = [closure_17, , ];
     const onEnd = TapResult.maxDistance(30).onEnd;
     TapResult.maxDistance(30);
-    items[1] = _mod1711.scheduleOnRN;
-    items[2] = tmp9;
+    items[1] = _mod1712.scheduleOnRN;
+    items[2] = closure_1;
     let c0;
     let c1;
     [tmp5, tmp6, tmp7] = items;
@@ -264,8 +295,8 @@ export default function VoicePanelPIPPushToTalkOverlay() {
     const result = maxPointersResult.shouldCancelWhenOutside(false);
     const items2 = [closure_18, , ];
     const onBegin = result.onBegin;
-    items2[1] = _mod1711.scheduleOnRN;
-    items2[2] = tmp9;
+    items2[1] = _mod1712.scheduleOnRN;
+    items2[2] = closure_1;
     c0 = undefined;
     c1 = undefined;
     [tmp10, tmp11, tmp12] = items2;
@@ -282,8 +313,8 @@ export default function VoicePanelPIPPushToTalkOverlay() {
     const items4 = [closure_19, , ];
     const onFinalize = onBegin(VoicePanelPIPPushToTalkOverlayTsx5).onFinalize;
     onBegin(VoicePanelPIPPushToTalkOverlayTsx5);
-    items4[1] = _mod1711.scheduleOnRN;
-    items4[2] = tmp9;
+    items4[1] = _mod1712.scheduleOnRN;
+    items4[2] = closure_1;
     c0 = undefined;
     c1 = undefined;
     [tmp14, tmp15, tmp16] = items4;
@@ -298,13 +329,14 @@ export default function VoicePanelPIPPushToTalkOverlay() {
     VoicePanelPIPPushToTalkOverlayTsx6.__workletHash = 12119923250285;
     VoicePanelPIPPushToTalkOverlayTsx6.__initData = tmp14;
     return Exclusive(onEndResult, onFinalize(VoicePanelPIPPushToTalkOverlayTsx6));
-  }, items8);
-  items10 = [closure_7(NativeView, obj5), ];
-  const obj6 = { gesture: memo, children: closure_7(NativeView, obj7) };
-  obj7 = { style: items11, hitSlop, children: closure_7(closure_11, obj8) };
-  items11 = [tmp5.iconContainer, animatedStyle];
-  obj8 = { style: animatedStyle2, size: native.Icon.Sizes.SMALL_20, source: AssetRegistryDefault, disableColor: true };
-  const GestureDetector = LegacyBaseButton.GestureDetector;
-  items10[1] = closure_7(GestureDetector, obj6);
+  }, items12);
+  items14 = [closure_7(NativeView, obj5), ];
+  const obj6 = { gesture: memo1, children: closure_7(NativeView, obj7) };
+  obj7 = { style: items15, hitSlop, accessible: true, accessibilityLabel: intl.string(tmp(tmp2[20]).t.Q8gkVL), accessibilityRole: "togglebutton", accessibilityState: { checked: tmp13 }, accessibilityActions: memo, onAccessibilityAction: callback2, onAccessibilityTap: callback1, children: closure_7(closure_11, obj8) };
+  items15 = [tmp5.iconContainer, animatedStyle];
+  const GestureDetector = tmp(tmp2[18]).GestureDetector;
+  intl = tmp(tmp2[20]).intl;
+  obj8 = { style: animatedStyle2, size: tmp(tmp2[8]).Icon.Sizes.SMALL_20, source: tmp4(tmp2[21]), disableColor: true };
+  items14[1] = closure_7(GestureDetector, obj6);
   return closure_9(closure_8, obj4);
 };

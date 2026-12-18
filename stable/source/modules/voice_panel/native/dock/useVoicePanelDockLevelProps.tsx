@@ -1,17 +1,17 @@
-// Module ID: 13340
-// Function ID: 13341
+// Module ID: 13454
+// Function ID: 13455
 // Name: useVoicePanelDockLevelProps
-// Dependencies: [19, 5037, 2136, 5091, 6029, 13341, 1071, 12877, 504, 13342, 13343, 2]
+// Dependencies: [19, 5093, 2137, 5147, 6081, 13455, 1071, 11718, 504, 13456, 13457, 2]
 // Exports: useVoicePanelDockGlowLevelProps, useVoicePanelDockSpeakerLevelProps
 
-// Module 13340 (useVoicePanelDockLevelProps)
+// Module 13454 (useVoicePanelDockLevelProps)
 import Constants from "Constants" /* 1071 */;
-import MediaEngineStore2 from "MediaEngineStore" /* 2136 */;
-import VoicePanelDockSlotStore from "VoicePanelDockSlotStore" /* 13341 */;
+import MediaEngineStore2 from "MediaEngineStore" /* 2137 */;
+import VoicePanelDockSlotStore from "VoicePanelDockSlotStore" /* 13455 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5037 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5091 */;
-import SpeakingStore from "SpeakingStore" /* 6029 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
+import SpeakingStore from "SpeakingStore" /* 6081 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -26,6 +26,7 @@ const result = size.fileFinishedImporting("modules/voice_panel/native/dock/useVo
 
 export function useVoicePanelDockGlowLevelProps() {
   let channel;
+  let constants;
   let currentUserPTTActive;
   let floorDb;
   let num;
@@ -33,13 +34,13 @@ export function useVoicePanelDockGlowLevelProps() {
   let voiceChannelId;
   let obj = react;
   const context = react.useContext(closure_9);
-  const obj2 = num2(12877);
+  const obj2 = num2(11718);
   const shouldAnimateSpeakerLevels = obj2.useShouldAnimateSpeakerLevels("VoicePanelDock");
   const items = [SelectedChannelStore, ChannelStore];
   const obj3 = num2(504);
   const stateFromStores = obj3.useStateFromStores(items, () => channel.getChannel(voiceChannelId.getVoiceChannelId()));
-  const obj4 = num2(13342);
-  const mute = obj4.createMuteHandler(floorDb(13343)(stateFromStores)).mute;
+  const obj4 = num2(13456);
+  const mute = obj4.createMuteHandler(floorDb(13457)(stateFromStores)).mute;
   const items1 = [MediaEngineStore, SpeakingStore];
   const obj5 = num2(504);
   const stateFromStoresObject = obj5.useStateFromStoresObject(items1, () => {

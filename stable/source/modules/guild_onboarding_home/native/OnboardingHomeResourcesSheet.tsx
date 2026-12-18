@@ -1,16 +1,16 @@
-// Module ID: 18873
-// Function ID: 18874
+// Module ID: 19054
+// Function ID: 19055
 // Name: OnboardingHomeResourcesSheet
-// Dependencies: [19, 18871, 21, 5701, 575, 18872, 13160, 5619, 7653, 7655, 1416, 5906, 2]
+// Dependencies: [19, 19052, 21, 5753, 575, 19053, 13274, 5671, 7709, 7711, 1416, 5958, 1113, 2]
 // Exports: default
 
-// Module 18873 (OnboardingHomeResourcesSheet)
+// Module 19054 (OnboardingHomeResourcesSheet)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5619 */;
-import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13160 */;
-import OnboardingHomeConstants from "OnboardingHomeConstants" /* 18871 */;
-import useResourceChannelsDefault from "useResourceChannels" /* 18872 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13274 */;
+import OnboardingHomeConstants from "OnboardingHomeConstants" /* 19052 */;
+import useResourceChannelsDefault from "useResourceChannels" /* 19053 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -24,24 +24,29 @@ const result = size.fileFinishedImporting("modules/guild_onboarding_home/native/
 export default function OnboardingHomeResourcesSheet(guildId) {
   let closure_1;
   guildId = guildId.guildId;
-  let obj = guildId(5701);
+  let obj = guildId(5753);
   importDefault = obj.useToken(nativeDefault.modules.mobile.TABLE_ROW_ICON_SIZE);
   const arr = useResourceChannelsDefault(guildId);
-  const ActionSheet = guildId(7653).ActionSheet;
+  const ActionSheet = guildId(7709).ActionSheet;
   let obj3 = {
     hasIcons: true,
     children: arr.map((label) => {
+      let intl;
       let obj4;
+      let obj5;
       let obj = height(dependencyMap[10]);
       const resourceChannelIconURL = obj.getResourceChannelIconURL(label);
       let tmp4Result;
       const ActionSheetRow = guildId(tmp2[9]).ActionSheetRow;
       const tmp = height;
       if (null != resourceChannelIconURL) {
-        const obj3 = { style: size, source: obj4 };
+        const obj3 = { accessible: false, accessibilityLabel: intl.formatToPlainString(guildId(dependencyMap[12]).t.j0PnmZ, obj4), style: size, source: obj5 };
+        const tmpResult = tmp(dependencyMap[11]);
+        intl = tmp5(tmp2[12]).intl;
         size = { width: height, height };
-        obj4 = { uri: resourceChannelIconURL };
-        tmp4Result = tmp4(tmp(tmp2[11]), obj3);
+        obj4 = { name: label.title };
+        obj5 = { uri: resourceChannelIconURL };
+        tmp4Result = tmp4(tmpResult, obj3);
       }
       return <ActionSheetRow key={arg0.channelId} label={arg0.title} icon={tmp4Result} onPress={function onPress() {
         const channelId = label.channelId;
@@ -52,6 +57,6 @@ export default function OnboardingHomeResourcesSheet(guildId) {
       }} arrow />;
     })
   };
-  const Group = guildId(7655).ActionSheetRow.Group;
+  const Group = guildId(7711).ActionSheetRow.Group;
   return <ActionSheet>{null}</ActionSheet>;
 };

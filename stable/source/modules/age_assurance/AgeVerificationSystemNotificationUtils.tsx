@@ -1,14 +1,14 @@
-// Module ID: 12491
-// Function ID: 12492
+// Module ID: 12602
+// Function ID: 12603
 // Name: AgeVerificationSystemNotificationUtils
-// Dependencies: [11739, 6116, 1071, 8008, 2]
+// Dependencies: [11844, 6168, 1071, 8071, 2]
 // Exports: isAgeVerificationMessageWithConfirmAgeCta, isAgeVerificationMessageWithConnectToTeenCta, isAgeVerificationMessageWithManualReviewCta, isAgeVerificationMessageWithRetryCta
 
-// Module 12491 (AgeVerificationSystemNotificationUtils)
+// Module 12602 (AgeVerificationSystemNotificationUtils)
 import Constants from "Constants" /* 1071 */;
-import ManualAgeAssuranceFallbackExperiment from "ManualAgeAssuranceFallbackExperiment" /* 8008 */;
-import FamilyCenterPendingConnectionStore from "FamilyCenterPendingConnectionStore" /* 11739 */;
-import MessageStore from "MessageStore" /* 6116 */;
+import ManualAgeAssuranceFallbackExperiment from "ManualAgeAssuranceFallbackExperiment" /* 8071 */;
+import FamilyCenterPendingConnectionStore from "FamilyCenterPendingConnectionStore" /* 11844 */;
+import MessageStore from "MessageStore" /* 6168 */;
 import size from "module_2" /* 2 */;
 
 const MessageEmbedTypes = Constants.MessageEmbedTypes;
@@ -21,6 +21,7 @@ export const AgeVerificationSystemNotificationEmbedKeys = obj;
 export const AgeVerificationSystemNotificationCtaTypes = obj2;
 export const AgeVerificationSystemNotificationContentType = obj3;
 export function isAgeVerificationMessageWithRetryCta(channel_id, id) {
+  let constants;
   const message = MessageStore.getMessage(channel_id, id);
   if (null != message) {
     if (null != message.embeds) {
@@ -44,6 +45,7 @@ export function isAgeVerificationMessageWithRetryCta(channel_id, id) {
   return false;
 }
 export function isAgeVerificationMessageWithManualReviewCta(channel_id, id) {
+  let constants;
   const message = MessageStore.getMessage(channel_id, id);
   if (null != message) {
     if (null != message.embeds) {
@@ -72,6 +74,7 @@ export function isAgeVerificationMessageWithManualReviewCta(channel_id, id) {
   return false;
 }
 export function isAgeVerificationMessageWithConfirmAgeCta(channel_id, id) {
+  let constants;
   const message = MessageStore.getMessage(channel_id, id);
   if (null != message) {
     if (null != message.embeds) {
@@ -101,6 +104,7 @@ export function isAgeVerificationMessageWithConfirmAgeCta(channel_id, id) {
   return false;
 }
 export function isAgeVerificationMessageWithConnectToTeenCta(channel_id, id) {
+  let constants;
   if (null == FamilyCenterPendingConnectionStore.getPendingConnection()) {
     return false;
   } else {

@@ -1,19 +1,19 @@
-// Module ID: 16273
-// Function ID: 16274
+// Module ID: 16403
+// Function ID: 16404
 // Name: validateEmbeddedAppFrame
-// Dependencies: [15074, 1071, 7728, 5385, 7770, 14250, 2156, 7735, 7729, 2]
+// Dependencies: [15193, 1071, 7784, 5436, 7830, 14363, 2157, 7791, 7785, 2]
 // Exports: tryValidateEmbeddedAppFrame, validateEmbeddedAppFrameOnAnySurface
 
-// Module 16273 (validateEmbeddedAppFrame)
+// Module 16403 (validateEmbeddedAppFrame)
 import Constants from "Constants" /* 1071 */;
-import EmbeddedSurfaceUtils from "EmbeddedSurfaceUtils" /* 2156 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5385 */;
-import getSocketFrameDefault from "getSocketFrame" /* 7728 */;
-import isPostMessageSocketDefault from "isPostMessageSocket" /* 7729 */;
-import RPCErrorDefault from "RPCError" /* 7735 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7770 */;
-import RPCHelpers from "RPCHelpers" /* 14250 */;
-import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 15074 */;
+import EmbeddedSurfaceUtils from "EmbeddedSurfaceUtils" /* 2157 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5436 */;
+import getSocketFrameDefault from "getSocketFrame" /* 7784 */;
+import isPostMessageSocketDefault from "isPostMessageSocket" /* 7785 */;
+import RPCErrorDefault from "RPCError" /* 7791 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7830 */;
+import RPCHelpers from "RPCHelpers" /* 14363 */;
+import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 15193 */;
 import size from "module_2" /* 2 */;
 
 function validateEmbeddedAppFrame(socket) {
@@ -105,8 +105,8 @@ const RPCErrors = Constants.RPCErrors;
 let result = size.fileFinishedImporting("modules/rpc/helpers/validateEmbeddedAppFrame.tsx");
 
 export default validateEmbeddedAppFrame;
-export function validateEmbeddedAppFrameOnAnySurface(arg0) {
-  return validateFrame(arg0, true);
+export function validateEmbeddedAppFrameOnAnySurface(socket) {
+  return validateFrame(socket, true);
 }
 export function tryValidateEmbeddedAppFrame(socket) {
   try {

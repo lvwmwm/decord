@@ -1,45 +1,75 @@
-// Module ID: 16523
-// Function ID: 16524
+// Module ID: 16622
+// Function ID: 16623
 // Name: useOpenChangeAvatarActionSheet
-// Dependencies: [19, 2179, 8641, 16452, 5619, 16453, 2124, 16447, 16447, 8639, 8648, 2]
+// Dependencies: [19, 5156, 2180, 8716, 504, 16586, 5671, 16587, 2125, 16579, 16579, 8714, 8723, 2]
 // Exports: default
 
-// Module 16523 (useOpenChangeAvatarActionSheet)
-import asyncRequire from "asyncRequire" /* 2124 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5619 */;
-import react_mod from "react" /* 19 */;
+// Module 16622 (useOpenChangeAvatarActionSheet)
+import asyncRequire from "asyncRequire" /* 2125 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import react from "react" /* 19 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
 import size from "module_2" /* 2 */;
 
 let tmp3;
-const ProfileCustomizationUtils = tmp3(8648);
-let react = react_mod;
+const ProfileCustomizationUtils = tmp3(8723);
 let result = size.fileFinishedImporting("modules/user_profile/hooks/native/useOpenChangeAvatarActionSheet.tsx");
 
 export default function useOpenChangeAvatarActionSheet(user) {
   let pendingAvatarDecoration;
   let setPendingAvatar;
-  let showAnimatedAvatarUpsell;
   user = user.user;
+  const guildId = user.guildId;
   const analyticsLocations = user.analyticsLocations;
   const isTryItOut = user.isTryItOut;
   setPendingAvatar = undefined;
-  pendingAvatarDecoration = undefined;
+  let avatar;
+  let avatarDecoration;
   let handleUploadAvatarSelect;
-  let tmp2 = isTryItOut;
-  let obj = analyticsLocations(isTryItOut[1]);
+  const tmp = guildId;
+  let tmp2 = analyticsLocations;
+  let obj = guildId(analyticsLocations[2]);
   let tmp4 = !obj.canUseAnimatedAvatar(user) && !isTryItOut;
-  react = tmp4;
+  const showAnimatedAvatarUpsell = tmp4;
   obj.canUseAnimatedAvatar(user);
-  const tmp5 = analyticsLocations(tmp2[2])({ isTryItOut, analyticsLocations });
+  const tmp5 = tmp(tmp2[3])({ isTryItOut, analyticsLocations, guildId });
   const pendingAvatar = tmp5.pendingAvatar;
   ({ pendingAvatarDecoration, setPendingAvatar } = tmp5);
-  if (undefined === pendingAvatarDecoration) {
-    pendingAvatarDecoration = user.avatarDecoration;
+  let obj2 = user(tmp2[4]);
+  const items = [showAnimatedAvatarUpsell];
+  const items1 = [guildId, user.id];
+  const stateFromStores = obj2.useStateFromStores(items, () => {
+    let member = null;
+    if (null != guildId) {
+      member = GuildMemberStore.getMember(tmp, user.id);
+    }
+    return member;
+  }, items1);
+  if (null != guildId) {
+    let avatar1;
+    if (stateFromStores != null) {
+      avatar1 = stateFromStores.avatar;
+    }
+    avatar = avatar1;
+  } else {
+    avatar = user.avatar;
   }
-  const tmp6 = analyticsLocations(tmp2[3])({ isTryItOut, analyticsLocations });
-  handleUploadAvatarSelect = tmp6;
-  const items = [user, analyticsLocations, pendingAvatar, setPendingAvatar, tmp6, tmp4, pendingAvatarDecoration, isTryItOut];
-  return react.useCallback(() => {
+  if (null != guildId) {
+    let avatarDecoration1;
+    if (stateFromStores != null) {
+      avatarDecoration1 = stateFromStores.avatarDecoration;
+    }
+    avatarDecoration = avatarDecoration1;
+  } else {
+    avatarDecoration = user.avatarDecoration;
+  }
+  if (undefined !== pendingAvatarDecoration) {
+    avatarDecoration = pendingAvatarDecoration;
+  }
+  const tmp9 = tmp(tmp2[5])({ isTryItOut, analyticsLocations, guildId });
+  handleUploadAvatarSelect = tmp9;
+  const items2 = [user, guildId, analyticsLocations, pendingAvatar, avatar, setPendingAvatar, tmp9, tmp4, avatarDecoration, isTryItOut];
+  return isTryItOut.useCallback(() => {
     let currentAvatarDecoration;
     let editAvatarDecoration;
     let tmp3Result;
@@ -49,36 +79,37 @@ export default function useOpenChangeAvatarActionSheet(user) {
     let obj = {
       showAnimatedAvatarUpsell,
       handleRemoveAvatarSelect: function removeAvatar() {
-        const obj = analyticsLocations(isTryItOut[4]);
+        const obj = guildId(analyticsLocations[6]);
         obj.hideActionSheet();
         setPendingAvatar(null);
       },
       handleUploadAvatarSelect,
       handleUploadGIFAvatarSelect: function uploadAvatarGIF() {
         let GIFSelectionContext;
-        const obj = analyticsLocations(isTryItOut[4]);
+        const obj = guildId(analyticsLocations[6]);
         obj.hideActionSheet();
-        const openLazy = analyticsLocations(isTryItOut[4]).openLazy;
-        const obj2 = { profileAssetType: user(isTryItOut[8]).ProfileAssetType.AVATAR, selectionContext: closure_1_2 ? GIFSelectionContext.PROFILE_TRY_IT_OUT : GIFSelectionContext.PROFILE_EDIT };
-        analyticsLocations(isTryItOut[4]);
-        const tmp3 = user(isTryItOut[6])(isTryItOut[7], isTryItOut.paths);
-        GIFSelectionContext = user(isTryItOut[8]).GIFSelectionContext;
+        const openLazy = guildId(analyticsLocations[6]).openLazy;
+        const obj2 = { profileAssetType: user(analyticsLocations[10]).ProfileAssetType.AVATAR, selectionContext: isTryItOut ? GIFSelectionContext.PROFILE_TRY_IT_OUT : GIFSelectionContext.PROFILE_EDIT, guildId };
+        guildId(analyticsLocations[6]);
+        const tmp3 = user(analyticsLocations[8])(analyticsLocations[9], analyticsLocations.paths);
+        GIFSelectionContext = user(analyticsLocations[10]).GIFSelectionContext;
         openLazy(tmp3, "Select GIF Avatar", obj2);
       },
       handleEditAvatarDecorationSelect: editAvatarDecoration,
-      showRemoveAvatar: tmp3Result.showRemoveAvatar(pendingAvatar, user.avatar),
+      showRemoveAvatar: tmp3Result.showRemoveAvatar(pendingAvatar, avatar),
+      guildId,
       analyticsLocations
     };
     editAvatarDecoration = undefined;
-    const tmp4 = asyncRequire(16453, dependencyMap.paths);
+    const tmp4 = asyncRequire(16587, dependencyMap.paths);
     if (!isTryItOut) {
       editAvatarDecoration = function editAvatarDecoration() {
-        const obj = user(isTryItOut[9]);
-        const obj2 = { user, currentAvatarDecoration, analyticsLocations };
+        const obj = user(analyticsLocations[11]);
+        const obj2 = { user, guildId, currentAvatarDecoration, analyticsLocations };
         const result = obj.openAvatarDecorationActionSheet(obj2);
       };
     }
     tmp3Result = ProfileCustomizationUtils;
     openLazy(tmp4, "Change Avatar", obj);
-  }, items);
+  }, items2);
 };

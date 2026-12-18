@@ -1,17 +1,17 @@
-// Module ID: 18459
-// Function ID: 18460
+// Module ID: 18611
+// Function ID: 18612
 // Name: DiscoverServerCounts
-// Dependencies: [19, 17, 21, 5188, 575, 1113, 5710, 2684, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 1113, 5762, 2689, 2]
 // Exports: default
 
-// Module 18459 (DiscoverServerCounts)
+// Module 18611 (DiscoverServerCounts)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
-import _modDef2684 from "module_2684" /* 2684 */;
+import _modDef2689 from "module_2689" /* 2689 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -136,12 +136,12 @@ export default function DiscoverServerCounts(arg0) {
       ({ dot: arr2[0], onlineDot: arr2[1] } = tmp);
       items2 = [hasOwnProperty(View, obj5), ];
       const obj6 = { variant: "body-xs/medium", color: "text-subtle", lineClamp: 1, style: tmp.countText, children: formatToPlainStringResult1 };
-      const Text = tmp2(5710).Text;
+      const Text = tmp2(5762).Text;
       const tmp23 = hasOwnProperty;
       if (null != tmp12) {
         const intl3 = tmp2(1113).intl;
         const obj7 = { formattedCount: tmp12 };
-        formatToPlainStringResult1 = intl3.formatToPlainString(_modDef2684["1T9/af"], obj7);
+        formatToPlainStringResult1 = intl3.formatToPlainString(_modDef2689["1T9/af"], obj7);
       }
       items2[1] = tmp23(Text, obj6);
       tmp20Result = tmp20(tmp21, obj4);
@@ -155,12 +155,12 @@ export default function DiscoverServerCounts(arg0) {
       ({ dot: arr5[0], memberDot: arr5[1] } = tmp);
       items5 = [hasOwnProperty(View, obj9), ];
       const obj10 = { variant: "body-xs/medium", color: "text-subtle", lineClamp: 1, style: tmp.countText, children: formatToPlainStringResult };
-      const Text2 = tmp2(5710).Text;
+      const Text2 = tmp2(5762).Text;
       const tmp26 = hasOwnProperty;
       if (null != tmp7) {
         const intl4 = tmp2(1113).intl;
         const obj11 = { formattedCount: tmp7 };
-        formatToPlainStringResult = intl4.formatToPlainString(_modDef2684.zLb6Nu, obj11);
+        formatToPlainStringResult = intl4.formatToPlainString(_modDef2689.zLb6Nu, obj11);
       }
       items5[1] = tmp26(Text2, obj10);
       tmp20Result3 = tmp20(tmp21, obj8);

@@ -1,17 +1,17 @@
-// Module ID: 18749
-// Function ID: 18750
+// Module ID: 18929
+// Function ID: 18930
 // Name: ForYouLoadMore
-// Dependencies: [19, 17, 9021, 21, 5188, 563, 5724, 1113, 2]
+// Dependencies: [19, 17, 9095, 21, 5244, 563, 5776, 1113, 2]
 // Exports: ForYouLoadMore
 
-// Module 18749 (ForYouLoadMore)
+// Module 18929 (ForYouLoadMore)
 import Fragment from "Fragment" /* 21 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import intl2 from "intl" /* 1113 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import NotificationCenterItemsStore from "NotificationCenterItemsStore" /* 9021 */;
-import createStyles from "createStyles" /* 5188 */;
+import NotificationCenterItemsStore from "NotificationCenterItemsStore" /* 9095 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c2;
@@ -33,7 +33,7 @@ export function ForYouLoadMore(onPressLoad) {
     tmp4Result = tmp4(React2, {});
   } else {
     const obj3 = { variant: "secondary", grow: true, size: "md", text: intl.string(intl2.t["Q/LSXp"]), onPress: onPressLoad };
-    const Button = tmp2(5724).Button;
+    const Button = tmp2(5776).Button;
     intl = tmp2(1113).intl;
     tmp4Result = tmp4(Button, obj3);
   }

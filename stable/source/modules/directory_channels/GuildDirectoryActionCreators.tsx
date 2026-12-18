@@ -1,24 +1,25 @@
-// Module ID: 13191
-// Function ID: 13192
+// Module ID: 13305
+// Function ID: 13306
 // Name: GuildDirectoryActionCreators
-// Dependencies: [5, 13178, 13180, 1071, 551, 572, 1287, 5862, 1266, 2]
+// Dependencies: [5, 13292, 13294, 1071, 551, 572, 1287, 5914, 1266, 2]
 // Exports: addDirectoryGuildEntry, clearDirectorySearch, fetchGuildEntriesForIds, removeDirectoryGuildEntry, selectDirectoryCategory, updateDirectoryEntry
 
-// Module 13191 (GuildDirectoryActionCreators)
+// Module 13305 (GuildDirectoryActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5862 */;
-import GuildDirectoryConstants from "GuildDirectoryConstants" /* 13180 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5914 */;
+import GuildDirectoryConstants from "GuildDirectoryConstants" /* 13294 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildDirectorySearchStore from "GuildDirectorySearchStore" /* 13178 */;
+import GuildDirectorySearchStore from "GuildDirectorySearchStore" /* 13292 */;
 import debounce_mod from "debounce" /* 551 */;
 import size from "module_2" /* 2 */;
 
 let body, closure_2;
 
 let obj = function _addDirectoryGuildEntry() {
+  let constants;
   obj = _asyncToGenerator(async (arg0, guild_id, description) => {
     let closure_5;
     let closure_0 = arg0;
@@ -56,6 +57,7 @@ let obj = function _addDirectoryGuildEntry() {
   return obj(...arguments);
 };
 obj = function _updateDirectoryEntry() {
+  let constants;
   obj = _asyncToGenerator(async (channelId, arg1, description) => {
     let closure_5;
     let closure_1 = arg1;
@@ -104,7 +106,7 @@ obj = function _fetchGuildEntriesForIds() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -148,7 +150,7 @@ obj = function _fetchGuildEntriesForIds() {
               c5 = 0;
             }
             c7 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp13) {
           closure_4 = tmp13;
@@ -182,7 +184,7 @@ _asyncToGenerator(async (channelId, category_id) => {
       } else if (arg0 === 2) {
         return { value, done: true };
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -230,7 +232,7 @@ _asyncToGenerator(async (channelId, category_id) => {
             c5 = 0;
           }
           c7 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp17) {
         closure_4 = tmp17;
@@ -262,7 +264,7 @@ _asyncToGenerator(async (channelId) => {
       } else if (arg0 === 2) {
         return { value, done: true };
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -304,7 +306,7 @@ _asyncToGenerator(async (channelId) => {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp17) {
         closure_3 = tmp17;
@@ -338,7 +340,7 @@ let closure_0 = _asyncToGenerator(async (channelId, query) => {
       } else if (arg0 === 2) {
         return { value, done: true };
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -391,7 +393,7 @@ let closure_0 = _asyncToGenerator(async (channelId, query) => {
           c5 = 0;
         }
         c7 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp27) {
         if (0 === c5) {
           c7 = 3;

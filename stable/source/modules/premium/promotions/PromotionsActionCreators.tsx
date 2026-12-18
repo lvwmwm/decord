@@ -1,20 +1,20 @@
-// Module ID: 9624
-// Function ID: 9625
+// Module ID: 9698
+// Function ID: 9699
 // Name: PromotionsActionCreators
-// Dependencies: [5, 2195, 1389, 9561, 1391, 1071, 572, 9615, 1287, 8335, 5018, 1228, 9623, 2]
+// Dependencies: [5, 2196, 1389, 9634, 1391, 1071, 572, 9689, 1287, 8403, 5073, 1228, 9697, 2]
 // Exports: addClaimedOutboundPromotionCode, clearActivePromotions, dismissOutboundPromotionNotice, fetchClaimedOutboundPromotionCodes, maybeFetchActivePromotions
 
-// Module 9624 (PromotionsActionCreators)
+// Module 9698 (PromotionsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import wrappers from "wrappers" /* 1228 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import MarketingComponentPlatform from "MarketingComponentPlatform" /* 9615 */;
+import MarketingComponentPlatform from "MarketingComponentPlatform" /* 9689 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import LocaleStore from "LocaleStore" /* 2195 */;
+import LocaleStore from "LocaleStore" /* 2196 */;
 import UserStore from "UserStore" /* 1389 */;
-import PromotionsStore from "PromotionsStore" /* 9561 */;
+import PromotionsStore from "PromotionsStore" /* 9634 */;
 import size from "module_2" /* 2 */;
 
 let c3, c5, c6;
@@ -23,6 +23,7 @@ function fetchActivePromotions() {
   return obj(...arguments);
 }
 let obj = function _fetchActivePromotions() {
+  let constants;
   obj = _asyncToGenerator(async (arg0, value) => {
     let obj2;
     let obj8;
@@ -38,7 +39,7 @@ let obj = function _fetchActivePromotions() {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c4;
@@ -125,7 +126,7 @@ let obj = function _fetchActivePromotions() {
               c4 = 0;
             }
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp25) {
           let closure_3 = tmp25;
@@ -146,18 +147,19 @@ function dismissOutboundPromotionNotice() {
   obj.dispatch({ type: "OUTBOUND_PROMOTION_NOTICE_DISMISS" });
   const lastDismissedOutboundPromotionStartDate = PromotionsStore.lastDismissedOutboundPromotionStartDate;
   if (null != lastDismissedOutboundPromotionStartDate) {
-    const PreloadedUserSettingsActionCreators = lastDismissedOutboundPromotionStartDate(5018).PreloadedUserSettingsActionCreators;
+    const PreloadedUserSettingsActionCreators = lastDismissedOutboundPromotionStartDate(5073).PreloadedUserSettingsActionCreators;
     PreloadedUserSettingsActionCreators.updateAsync("userContent", async (arg0) => {
       const StringValue = wrappers.StringValue;
       obj = { value: lastDismissedOutboundPromotionStartDate };
       arg0.lastDismissedOutboundPromotionStartDate = StringValue.create(obj);
-    }, lastDismissedOutboundPromotionStartDate(5018).UserSettingsDelay.INFREQUENT_USER_ACTION);
+    }, lastDismissedOutboundPromotionStartDate(5073).UserSettingsDelay.INFREQUENT_USER_ACTION);
   }
 }
 function fetchClaimedOutboundPromotionCodes() {
   return obj(...arguments);
 }
 obj = function _fetchClaimedOutboundPromotionCodes() {
+  let constants;
   let locale;
   obj = _asyncToGenerator(async (arg0, value) => {
     let obj10;
@@ -172,7 +174,7 @@ obj = function _fetchClaimedOutboundPromotionCodes() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c2;

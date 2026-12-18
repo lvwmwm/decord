@@ -1,18 +1,18 @@
-// Module ID: 9480
-// Function ID: 9481
+// Module ID: 9554
+// Function ID: 9555
 // Name: useTargetedOfferPromotion
-// Dependencies: [1071, 8697, 7702, 8706, 8698, 2]
+// Dependencies: [1071, 8772, 7758, 8781, 8773, 2]
 // Exports: useEligibleCollectiblesTargetedOfferPromotion, useIsFiatExclusiveTargetedOfferPromotion, useTargetedOfferPromotionForCollectiblesProduct
 
-// Module 9480 (useTargetedOfferPromotion)
+// Module 9554 (useTargetedOfferPromotion)
 import Constants from "Constants" /* 1071 */;
-import StorefrontTypes from "StorefrontTypes" /* 7702 */;
-import usePromotionForApplicationDefault from "usePromotionForApplication" /* 8697 */;
-import CollectiblesPricingPromotionUtils from "CollectiblesPricingPromotionUtils" /* 8698 */;
+import StorefrontTypes from "StorefrontTypes" /* 7758 */;
+import usePromotionForApplicationDefault from "usePromotionForApplication" /* 8772 */;
+import CollectiblesPricingPromotionUtils from "CollectiblesPricingPromotionUtils" /* 8773 */;
 import size from "module_2" /* 2 */;
 
 let tmp4;
-const CollectiblesTargetedOfferPromotionUtils = tmp4(8706);
+const CollectiblesTargetedOfferPromotionUtils = tmp4(8781);
 let closure_3 = Constants.COLLECTIBLES_APPLICATION_ID;
 const result = size.fileFinishedImporting("modules/collectibles/hooks/useTargetedOfferPromotion.tsx");
 

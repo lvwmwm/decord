@@ -1,14 +1,14 @@
-// Module ID: 20889
-// Function ID: 20890
+// Module ID: 21107
+// Function ID: 21108
 // Name: PlayableProgressManager
-// Dependencies: [5, 17109, 3, 7565, 17244, 6057, 5901, 16970, 572, 2]
+// Dependencies: [5, 17236, 3, 7620, 17380, 6109, 5953, 17124, 572, 2]
 
-// Module 20889 (PlayableProgressManager)
+// Module 21107 (PlayableProgressManager)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import PlayableStore from "PlayableStore" /* 17109 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7565 */;
+import PlayableStore from "PlayableStore" /* 17236 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6, closure_3, playingPlayableId;
@@ -35,7 +35,7 @@ class PlayableProgressManager extends AutomaticLifecycleManager {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c4;
@@ -82,7 +82,7 @@ class PlayableProgressManager extends AutomaticLifecycleManager {
               c4 = 0;
             }
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp21) {
           closure_3 = tmp21;
@@ -99,7 +99,6 @@ class PlayableProgressManager extends AutomaticLifecycleManager {
       return closure_0(...arguments);
     };
     applyArgumentsResult.handlePlayableStoreChange = function handlePlayableStoreChange() {
-      let logger;
       let obj = playingPlayableId;
       playingPlayableId = playingPlayableId.getPlayingPlayableId();
       let timerState = null;

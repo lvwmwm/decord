@@ -1,11 +1,11 @@
-// Module ID: 16246
-// Function ID: 16247
+// Module ID: 16377
+// Function ID: 16378
 // Name: AccessibilityPreferencesSharedValue
-// Dependencies: [1365, 2, 15358]
+// Dependencies: [1365, 2, 15479]
 
-// Module 16246 (AccessibilityPreferencesSharedValue)
+// Module 16377 (AccessibilityPreferencesSharedValue)
 import AccessibilityConstants from "AccessibilityConstants" /* 1365 */;
-import native from "native" /* 15358 */;
+import native from "native" /* 15479 */;
 import size from "module_2" /* 2 */;
 
 const AccessibilityFeatureFlags = AccessibilityConstants.AccessibilityFeatureFlags;

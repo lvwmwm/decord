@@ -1,50 +1,52 @@
-// Module ID: 11602
-// Function ID: 11603
+// Module ID: 11706
+// Function ID: 11707
 // Name: SummaryStore
-// Dependencies: [32, 5608, 8956, 5037, 5059, 5381, 5091, 6048, 1389, 11603, 8957, 504, 11, 1088, 11604, 572, 11605, 12, 2]
+// Dependencies: [32, 5660, 9030, 5093, 5115, 5432, 5147, 6100, 1389, 11707, 9031, 504, 11, 1088, 11708, 572, 11709, 12, 2]
 
-// Module 11602 (SummaryStore)
+// Module 11706 (SummaryStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import _mod8957 from "module_8957" /* 8957 */;
-import SummaryConstants from "SummaryConstants" /* 11603 */;
-import ChannelSummariesExperiment from "ChannelSummariesExperiment" /* 11604 */;
-import Summary from "Summary" /* 11605 */;
+import _mod9031 from "module_9031" /* 9031 */;
+import SummaryConstants from "SummaryConstants" /* 11707 */;
+import ChannelSummariesExperiment from "ChannelSummariesExperiment" /* 11708 */;
+import Summary from "Summary" /* 11709 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ExperimentStore from "ExperimentStore" /* 5608 */;
-import QuickSwitcherStore from "QuickSwitcherStore" /* 8956 */;
-import ChannelStore from "ChannelStore" /* 5037 */;
-import GuildStore from "GuildStore" /* 5059 */;
-import ReadStateStore from "ReadStateStore" /* 5381 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5091 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6048 */;
+import ExperimentStore from "ExperimentStore" /* 5660 */;
+import QuickSwitcherStore from "QuickSwitcherStore" /* 9030 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import ReadStateStore from "ReadStateStore" /* 5432 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let dependencyMap, findIndexResult, flag, id, results, startId;
+let c5, dependencyMap, flag, id, results, startId;
 
 function handleQuickSwitcherUpdate() {
   results = QuickSwitcherStore.getProps().results;
   const found = results.filter((type) => {
-    const tmp = type.type === _mod8957.AutocompleterResultTypes.TEXT_CHANNEL && 0 === type.record.type;
+    const tmp = type.type === _mod9031.AutocompleterResultTypes.TEXT_CHANNEL && 0 === type.record.type;
     return tmp;
   });
-  closure_24 = found.map((record) => record.record.id);
+  closure_26 = found.map((record) => record.record.id);
 }
 const SUMMARY_POLL_INTERVAL = SummaryConstants.SUMMARY_POLL_INTERVAL;
 let obj = { FETCHING: "fetching", OK: "ok", ERROR: "error" };
 let closure_18 = {};
 let closure_19 = {};
-let closure_20 = {};
+let c20 = null;
+let channelId = null;
+const authStore5 = {};
 let items = [];
 let reduced = {};
 let obj2 = { status: obj.OK, lastRequest: null, lastResponse: null };
-let closure_24 = [];
-let closure_25 = [];
+let closure_26 = [];
+let closure_27 = [];
 const PersistedStore = get_initializedDefault.PersistedStore;
 class SummaryStore extends PersistedStore {
   getState() {
@@ -92,7 +94,7 @@ class SummaryStore extends PersistedStore {
   summaries(channelId) {
     let tmp = closure_18[channelId];
     if (tmp == null) {
-      tmp = closure_25;
+      tmp = closure_27;
     }
     return tmp;
   }
@@ -130,7 +132,7 @@ class SummaryStore extends PersistedStore {
   summaryFeedback(arg0) {
     let tmp = null;
     if (null != arg0) {
-      tmp = closure_20[arg0.id];
+      tmp = closure_22[arg0.id];
     }
     return tmp;
   }
@@ -232,7 +234,7 @@ class SummaryStore extends PersistedStore {
     items = [];
     let combined = items;
     if (withQuickSwitcher) {
-      combined = items.concat(closure_24);
+      combined = items.concat(closure_26);
     }
     let combined1 = combined;
     if (withChannelAffinities) {
@@ -254,7 +256,10 @@ class SummaryStore extends PersistedStore {
     return found1.slice(0, num);
   }
   visibleSummaryIndex() {
-    return findIndexResult;
+    return c5;
+  }
+  topVisibleMessage() {
+    return c20;
   }
 }
 const prototype = SummaryStore.prototype;
@@ -264,17 +269,28 @@ obj2 = {
     return false;
   },
   CHANNEL_SELECT(channelId) {
-    let channelId1;
     channelId = channelId.channelId;
+    let channelId1;
     if (obj != null) {
       channelId1 = obj.channelId;
+    }
+    let tmp4 = channelId;
+    const tmp3 = channelId;
+    if (channelId == null) {
+      tmp4 = null;
+    }
+    if (tmp3 !== tmp4) {
+      if (channelId == null) {
+        channelId = null;
+      }
+      c5 = null;
+      c20 = null;
     }
   },
   TOGGLE_TOPICS_BAR() {
 
   },
   RECEIVE_CHANNEL_SUMMARY(arg0) {
-    let channelId;
     let error;
     let receivedAt;
     let summary;
@@ -292,7 +308,7 @@ obj2 = {
         }
         const items1 = [];
         HermesBuiltin.arraySpread(items1, items, 0);
-        findIndexResult = items1.findIndex((id) => {
+        const findIndexResult = items1.findIndex((id) => {
           let id1;
           id = id.id;
           if (summaryFromServer != null) {
@@ -331,7 +347,6 @@ obj2 = {
     tmp[channelId] = obj2;
   },
   RECEIVE_CHANNEL_SUMMARIES(error) {
-    let channelId;
     let summaries;
     ({ summaries, channelId } = error);
     error = error.error;
@@ -428,8 +443,9 @@ obj2 = {
     if (null != tmp3) {
       if (obj.channelId === channelId.channelId) {
         if (null != obj.summaryId) {
+          let findIndexResult;
           if (closure_18[obj.channelId] != null) {
-            obj2.findIndex((id) => {
+            findIndexResult = obj2.findIndex((id) => {
               summaryId = undefined;
               id = id.id;
               if (summaryId != null) {
@@ -438,20 +454,24 @@ obj2 = {
               return id === summaryId;
             });
           }
+          c5 = findIndexResult;
         }
       }
     }
   },
-  UPDATE_VISIBLE_MESSAGES(arg0) {
+  UPDATE_VISIBLE_MESSAGES(channelId) {
     let findIndexResult1;
     let summaryId;
-    let closure_0 = arg0;
-    const channelId = SelectedChannelStore.getChannelId();
-    if (null != channelId) {
+    let closure_0 = channelId;
+    channelId = SelectedChannelStore.getChannelId();
+    if (channelId !== channelId.channelId) {
+      return false;
+    } else if (null != channelId) {
+      const topVisibleMessage = channelId.topVisibleMessage;
       if (null != obj) {
         if (obj.channelId === channelId) {
           if (null != obj.summaryId) {
-            findIndexResult = undefined;
+            let findIndexResult;
             if (closure_18[obj.channelId] != null) {
               findIndexResult = obj2.findIndex((id) => {
                 obj = undefined;
@@ -469,8 +489,7 @@ obj2 = {
       if (obj != null) {
         obj.findIndex((startId) => {
           let bottomVisibleMessage;
-          let topVisibleMessage;
-          ({ topVisibleMessage, bottomVisibleMessage } = closure_0);
+          ({ topVisibleMessage, bottomVisibleMessage } = channelId);
           let tmp = null == topVisibleMessage;
           startId = startId.startId;
           if (!tmp) {
@@ -521,9 +540,9 @@ obj2 = {
     let summary;
     ({ summary, rating } = arg0);
     if (null != rating) {
-      closure_20[summary.id] = rating;
+      closure_22[summary.id] = rating;
     } else {
-      delete closure_20[summary.id];
+      delete closure_22[summary.id];
     }
   },
   REQUEST_CHANNEL_AFFINITIES() {
@@ -675,7 +694,7 @@ obj2 = {
     closure_19 = {};
   },
   DELETE_SUMMARY(summary) {
-    const channelId = summary.summary.channelId;
+    channelId = summary.summary.channelId;
     items = closure_18[channelId];
     if (items == null) {
       items = [];

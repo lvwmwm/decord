@@ -1,47 +1,15 @@
-// Module ID: 19320
-// Function ID: 19321
+// Module ID: 19525
+// Function ID: 19526
 // Name: conjureCreateForm
 // Dependencies: [2]
-// Exports: createSubmissionBlocker, isConjureEligibleGuild, isCreateDisabled
+// Exports: isConjureEligibleGuild
 
-// Module 19320 (conjureCreateForm)
+// Module 19525 (conjureCreateForm)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/create/conjureCreateForm.tsx");
 
-export function createSubmissionBlocker(idea) {
-  let str2 = "submitting";
-  const str = idea.idea;
-  if (!idea.submitting) {
-    let str3 = "idea";
-    if ("" !== str.trim()) {
-      let str5 = null;
-      if (null == tmp) {
-        str5 = "scope";
-      }
-      str3 = str5;
-    }
-    str2 = str3;
-  }
-  return str2;
-}
-export function isCreateDisabled(idea) {
-  let str2 = "submitting";
-  const str = idea.idea;
-  if (!idea.submitting) {
-    let str3 = "idea";
-    if ("" !== str.trim()) {
-      let str5 = null;
-      if (null == tmp) {
-        str5 = "scope";
-      }
-      str3 = str5;
-    }
-    str2 = str3;
-  }
-  return "idea" === str2 || "submitting" === str2;
-}
-export function isConjureEligibleGuild(arr, guildId) {
+export function isConjureEligibleGuild(tmpResult12, guildId) {
   let closure_0 = guildId;
-  return arr.some((id) => id.id === guildId);
+  return tmpResult12.some((id) => id.id === guildId);
 }

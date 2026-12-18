@@ -1,9 +1,21 @@
 // Module ID: 10697
 // Function ID: 10698
-// Dependencies: [10698]
+// Dependencies: []
+// Exports: debounce
 
 // Module 10697
-import _mod10698 from "module_10698" /* 10698 */;
 
-
-export default _mod10698();
+export function debounce(arg0, arg1) {
+  let closure_0 = arg0;
+  let closure_1 = arg1;
+  return function() {
+    let closure_2;
+    let timeout;
+    const self = this;
+    closure_0 = [...arguments];
+    clearTimeout(timeout);
+    timeout = setTimeout(() => {
+      closure_0.apply(self, closure_0);
+    }, self);
+  };
+}

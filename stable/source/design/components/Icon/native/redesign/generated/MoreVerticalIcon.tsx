@@ -1,14 +1,14 @@
-// Module ID: 14672
-// Function ID: 14673
+// Module ID: 14789
+// Function ID: 14790
 // Name: MoreVerticalIcon
-// Dependencies: [19, 21, 575, 5905, 14673, 2]
+// Dependencies: [19, 21, 575, 5957, 14790, 2]
 // Exports: MoreVerticalIcon
 
-// Module 14672 (MoreVerticalIcon)
+// Module 14789 (MoreVerticalIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5905 */;
-import AssetRegistry from "AssetRegistry" /* 14673 */;
+import BaseIconImage2 from "BaseIconImage" /* 5957 */;
+import AssetRegistry from "AssetRegistry" /* 14790 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

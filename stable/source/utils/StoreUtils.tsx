@@ -1,21 +1,21 @@
-// Module ID: 5940
-// Function ID: 5941
+// Module ID: 5992
+// Function ID: 5993
 // Name: StoreUtils
-// Dependencies: [5, 502, 2180, 2181, 2184, 1071, 5601, 5503, 1451, 5941, 5404, 1287, 1381, 1113, 2]
+// Dependencies: [5, 502, 2181, 2182, 2185, 1071, 5653, 5556, 1450, 5993, 5455, 1287, 1381, 1113, 2]
 // Exports: getAssetURL, getPrimarySKUForApplication, httpGetWithCountryCodeQuery, nativePlatformTypeToSKUOperatingSystem, skuOperatingSystemToText
 
-// Module 5940 (StoreUtils)
+// Module 5992 (StoreUtils)
 import intl4 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import ImageLoaderUtils from "ImageLoaderUtils" /* 1451 */;
-import BrowserUtils from "BrowserUtils" /* 5503 */;
-import shared_PlatformUtils from "shared/PlatformUtils" /* 5601 */;
-import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5941 */;
+import ImageLoaderUtils from "ImageLoaderUtils" /* 1450 */;
+import BrowserUtils from "BrowserUtils" /* 5556 */;
+import shared_PlatformUtils from "shared/PlatformUtils" /* 5653 */;
+import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5993 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import BillingInfoStore from "BillingInfoStore" /* 2180 */;
-import PaymentSourceStore from "PaymentSourceStore" /* 2181 */;
-import SubscriptionStore from "SubscriptionStore" /* 2184 */;
+import BillingInfoStore from "BillingInfoStore" /* 2181 */;
+import PaymentSourceStore from "PaymentSourceStore" /* 2182 */;
+import SubscriptionStore from "SubscriptionStore" /* 2185 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -37,7 +37,7 @@ let obj = function _waitForSubscriptionsToBeFetched() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -88,7 +88,7 @@ let obj = function _waitForSubscriptionsToBeFetched() {
           return obj;
         }
         c2 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp13) {
         c2 = 3;
         throw tmp13;
@@ -134,7 +134,7 @@ obj = function _httpGetWithCountryCodeQuery() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

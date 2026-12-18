@@ -1,12 +1,12 @@
-// Module ID: 11072
-// Function ID: 11073
+// Module ID: 11168
+// Function ID: 11169
 // Name: useMaybeAddPollsMarketingEasterEggNote
-// Dependencies: [2195, 504, 1113, 2]
+// Dependencies: [2196, 504, 1113, 2]
 // Exports: default
 
-// Module 11072 (useMaybeAddPollsMarketingEasterEggNote)
+// Module 11168 (useMaybeAddPollsMarketingEasterEggNote)
 import get_initialized from "get initialized" /* 504 */;
-import LocaleStore from "LocaleStore" /* 2195 */;
+import LocaleStore from "LocaleStore" /* 2196 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/polls/useMaybeAddPollsMarketingEasterEggNote.tsx");

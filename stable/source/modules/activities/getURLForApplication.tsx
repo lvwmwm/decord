@@ -1,14 +1,14 @@
-// Module ID: 5387
-// Function ID: 5388
+// Module ID: 5438
+// Function ID: 5439
 // Name: getURLForApplication
-// Dependencies: [32, 5388, 5389, 1382, 2]
+// Dependencies: [32, 5439, 5440, 1382, 2]
 // Exports: default, getApplicationRouterOrigin, getNonTestModeUrlForApplication, isUsingDevShelfActivityUrlOverride
 
-// Module 5387 (getURLForApplication)
+// Module 5438 (getURLForApplication)
 import URLUtilsDefault from "URLUtils" /* 1382 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import TestModeStore from "TestModeStore" /* 5388 */;
-import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5389 */;
+import TestModeStore from "TestModeStore" /* 5439 */;
+import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5440 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activities/getURLForApplication.tsx");

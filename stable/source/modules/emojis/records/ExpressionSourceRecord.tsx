@@ -1,13 +1,13 @@
-// Module ID: 6654
-// Function ID: 6655
+// Module ID: 6709
+// Function ID: 6710
 // Name: ExpressionSourceRecord
-// Dependencies: [5, 1409, 1071, 1287, 1416, 5054, 5051, 2]
+// Dependencies: [5, 1409, 1071, 1287, 1416, 5110, 5107, 2]
 
-// Module 6654 (ExpressionSourceRecord)
+// Module 6709 (ExpressionSourceRecord)
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5051 */;
-import SetUtils from "SetUtils" /* 5054 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5107 */;
+import SetUtils from "SetUtils" /* 5110 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Record from "Record" /* 1409 */;
 import Constants from "Constants" /* 1071 */;

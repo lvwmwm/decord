@@ -1,20 +1,20 @@
-// Module ID: 16784
-// Function ID: 16785
+// Module ID: 16929
+// Function ID: 16930
 // Name: UseDataToCustomizeDiscordSetting
-// Dependencies: [5860, 8419, 1071, 16743, 504, 5617, 1113, 5742, 16782, 16783, 11778, 2]
+// Dependencies: [5912, 8486, 1071, 16888, 504, 5669, 1113, 5794, 16927, 16928, 11884, 2]
 
-// Module 16784 (UseDataToCustomizeDiscordSetting)
+// Module 16929 (UseDataToCustomizeDiscordSetting)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1113 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5617 */;
-import AlertDefault from "Alert" /* 5742 */;
-import SettingsConstants from "SettingsConstants" /* 8419 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 16743 */;
-import ConsentActionCreators from "ConsentActionCreators" /* 16782 */;
-import showDataPrivacyRateLimitAlert from "showDataPrivacyRateLimitAlert" /* 16783 */;
-import ConsentStore from "ConsentStore" /* 5860 */;
-import SettingBuilders from "SettingBuilders" /* 11778 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
+import AlertDefault from "Alert" /* 5794 */;
+import SettingsConstants from "SettingsConstants" /* 8486 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 16888 */;
+import ConsentActionCreators from "ConsentActionCreators" /* 16927 */;
+import showDataPrivacyRateLimitAlert from "showDataPrivacyRateLimitAlert" /* 16928 */;
+import ConsentStore from "ConsentStore" /* 5912 */;
+import SettingBuilders from "SettingBuilders" /* 11884 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;
@@ -26,11 +26,13 @@ let obj = {
   },
   parent: MobileUserSettings.DATA_AND_PRIVACY,
   useValue: function useDataToCustomizeDiscordSettingValue() {
+    let constants;
     const items = [ConsentStore];
     const obj = get_initialized;
     return obj.useStateFromStores(items, () => ConsentStore.hasConsented(constants.PERSONALIZATION));
   },
   onValueChange: function handlePersonalizationChange(arg0) {
+    let constants;
     let intl;
     let intl2;
     let intl3;

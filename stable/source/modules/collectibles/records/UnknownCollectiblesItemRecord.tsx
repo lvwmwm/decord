@@ -1,12 +1,12 @@
-// Module ID: 8292
-// Function ID: 8293
+// Module ID: 8360
+// Function ID: 8361
 // Name: UnknownCollectiblesItemRecord
-// Dependencies: [2116, 2117, 2]
+// Dependencies: [2117, 2118, 2]
 // Exports: isUnknownCollectiblesItemRecord
 
-// Module 8292 (UnknownCollectiblesItemRecord)
-import CollectiblesItemType from "CollectiblesItemType" /* 2117 */;
-import BaseCollectiblesItemRecord from "BaseCollectiblesItemRecord" /* 2116 */;
+// Module 8360 (UnknownCollectiblesItemRecord)
+import CollectiblesItemType from "CollectiblesItemType" /* 2118 */;
+import BaseCollectiblesItemRecord from "BaseCollectiblesItemRecord" /* 2117 */;
 import size from "module_2" /* 2 */;
 
 class UnknownCollectiblesItemRecord extends BaseCollectiblesItemRecord {

@@ -8,6 +8,8 @@ import _mod764 from "module_764" /* 764 */;
 import CLIENT_ADDRESS_ATTRIBUTE from "CLIENT_ADDRESS_ATTRIBUTE" /* 805 */;
 import extractTargetInfo2 from "extractTargetInfo" /* 807 */;
 
+let logger;
+
 function getNotificationAttributes(arg0, requestId, arg2) {
   const obj = {};
   if ("notifications/cancelled" === arg0) {
@@ -36,7 +38,7 @@ function getNotificationAttributes(arg0, requestId, arg2) {
       const _String5 = String;
       obj[CLIENT_ADDRESS_ATTRIBUTE.MCP_LOGGING_LEVEL_ATTRIBUTE] = String(requestId.level);
     }
-    let logger;
+    logger = undefined;
     if (requestId != null) {
       logger = requestId.logger;
     }

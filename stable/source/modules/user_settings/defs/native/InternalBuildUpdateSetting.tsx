@@ -1,16 +1,16 @@
-// Module ID: 17827
-// Function ID: 17828
+// Module ID: 17973
+// Function ID: 17974
 // Name: InternalBuildUpdateSetting
-// Dependencies: [16236, 21, 15264, 504, 2174, 16769, 5921, 13821, 11778, 2]
+// Dependencies: [16367, 21, 15384, 504, 2175, 16914, 5973, 13932, 11884, 2]
 
-// Module 17827 (InternalBuildUpdateSetting)
+// Module 17973 (InternalBuildUpdateSetting)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
-import _modDef2174 from "module_2174" /* 2174 */;
-import MobileNativeUpdateUtilsAll from "MobileNativeUpdateUtils" /* 15264 */;
-import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 16769 */;
-import MobileNativeUpdateStore from "MobileNativeUpdateStore" /* 16236 */;
-import SettingBuilders from "SettingBuilders" /* 11778 */;
+import _modDef2175 from "module_2175" /* 2175 */;
+import MobileNativeUpdateUtilsAll from "MobileNativeUpdateUtils" /* 15384 */;
+import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 16914 */;
+import MobileNativeUpdateStore from "MobileNativeUpdateStore" /* 16367 */;
+import SettingBuilders from "SettingBuilders" /* 11884 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -25,9 +25,9 @@ let obj = {
     const obj = get_initialized;
     const tmp3 = jsx;
     if (obj.useStateFromStores(items, () => null !== MobileNativeUpdateStore.latestFetchedBuild().newBuild)) {
-      RefreshIcon = tmp(5921).DownloadIcon;
+      RefreshIcon = tmp(5973).DownloadIcon;
     } else {
-      RefreshIcon = tmp(13821).RefreshIcon;
+      RefreshIcon = tmp(13932).RefreshIcon;
     }
     return tmp3(RefreshIcon, {});
   },
@@ -53,7 +53,7 @@ let obj = {
       str = "Never refreshed";
       if (null != stateFromStores1) {
         const _HermesInternal = HermesInternal;
-        const obj3 = _modDef2174(stateFromStores1);
+        const obj3 = _modDef2175(stateFromStores1);
         str = "Last refreshed " + obj3.fromNow();
       }
     }

@@ -1,15 +1,15 @@
-// Module ID: 7573
-// Function ID: 7574
+// Module ID: 7628
+// Function ID: 7629
 // Name: usePromptHelpText
-// Dependencies: [5037, 5094, 5120, 5130, 1389, 1071, 1113, 504, 5806, 2]
+// Dependencies: [5093, 5150, 5176, 5186, 1389, 1071, 1113, 504, 5858, 2]
 // Exports: default, useCustomizeCommunityPromptHelpText
 
-// Module 7573 (usePromptHelpText)
+// Module 7628 (usePromptHelpText)
 import Constants from "Constants" /* 1071 */;
-import ChannelStore from "ChannelStore" /* 5037 */;
-import GuildRoleStore from "GuildRoleStore" /* 5094 */;
-import PermissionStore from "PermissionStore" /* 5120 */;
-import RelationshipStore from "RelationshipStore" /* 5130 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildRoleStore from "GuildRoleStore" /* 5150 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
@@ -44,6 +44,7 @@ export default function usePromptHelpText(arg0) {
   const obj2 = selectedRoleIds(504);
   const stateFromStoresArray1 = obj2.useStateFromStoresArray(items2, () => {
     let channel;
+    let constants;
     const arr = Array.from(dependencyMap);
     const mapped = arr.map((item) => channel.getChannel(item));
     const found = mapped.filter((item) => {
@@ -139,6 +140,7 @@ export function useCustomizeCommunityPromptHelpText(arg0) {
   const obj2 = selectedRoleIds(504);
   const stateFromStoresArray1 = obj2.useStateFromStoresArray(items2, () => {
     let channel;
+    let constants;
     const arr = Array.from(dependencyMap);
     const mapped = arr.map((item) => channel.getChannel(item));
     const found = mapped.filter((item) => {

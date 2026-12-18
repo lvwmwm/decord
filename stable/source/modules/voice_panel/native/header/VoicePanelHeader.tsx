@@ -1,43 +1,43 @@
-// Module ID: 19925
-// Function ID: 19926
+// Module ID: 20144
+// Function ID: 20145
 // Name: VoicePanelHeader
-// Dependencies: [32, 19, 17, 5382, 5608, 14307, 502, 5037, 2136, 5130, 6029, 1389, 11587, 11590, 11585, 11611, 5396, 1082, 21, 5188, 575, 1658, 5721, 5727, 5695, 6656, 11586, 14436, 504, 14309, 11552, 19883, 1113, 14313, 8590, 14314, 5693, 18703, 19926, 5806, 1711, 5701, 11593, 5736, 1092, 18646, 18647, 19927, 6836, 19928, 5550, 9293, 9256, 5249, 18833, 19929, 12845, 19931, 14563, 19933, 19942, 10804, 19944, 19945, 2]
+// Dependencies: [32, 19, 17, 5433, 5660, 14420, 502, 5093, 2137, 5186, 6081, 1389, 11691, 11694, 11689, 11715, 5447, 1082, 21, 5244, 575, 1659, 5773, 5779, 5747, 6711, 11690, 14549, 504, 14422, 11651, 20102, 1113, 14426, 8664, 14427, 5745, 18883, 20145, 5858, 1712, 5753, 11697, 5788, 1092, 18802, 18803, 20146, 6891, 20147, 5602, 9367, 9330, 5304, 19013, 20148, 12956, 20150, 14678, 20152, 20160, 10898, 20162, 20163, 2]
 
-// Module 19925 (VoicePanelHeader)
+// Module 20144 (VoicePanelHeader)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import intl5 from "intl" /* 1113 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import CallConstants from "CallConstants" /* 5396 */;
-import VisualEffectViewAnimatedDefault from "VisualEffectViewAnimated" /* 5695 */;
-import useChannelName from "useChannelName" /* 5806 */;
-import NativeViewDefault from "NativeView" /* 6656 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11585 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11586 */;
-import VoicePanelCardConstants from "VoicePanelCardConstants" /* 11590 */;
-import VoicePanelDockConstants from "VoicePanelDockConstants" /* 11611 */;
-import StageMusicActionCreators from "StageMusicActionCreators" /* 14314 */;
-import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 18703 */;
-import MobileGoLiveEntrypointExperimentDefault from "MobileGoLiveEntrypointExperiment" /* 19926 */;
-import useStableParticipant from "useStableParticipant" /* 19928 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import CallConstants from "CallConstants" /* 5447 */;
+import VisualEffectViewAnimatedDefault from "VisualEffectViewAnimated" /* 5747 */;
+import useChannelName from "useChannelName" /* 5858 */;
+import NativeViewDefault from "NativeView" /* 6711 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11689 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11690 */;
+import VoicePanelCardConstants from "VoicePanelCardConstants" /* 11694 */;
+import VoicePanelDockConstants from "VoicePanelDockConstants" /* 11715 */;
+import StageMusicActionCreators from "StageMusicActionCreators" /* 14427 */;
+import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 18883 */;
+import MobileGoLiveEntrypointExperimentDefault from "MobileGoLiveEntrypointExperiment" /* 20145 */;
+import useStableParticipant from "useStableParticipant" /* 20147 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5382 */;
-import ExperimentStore from "ExperimentStore" /* 5608 */;
-import StageMusicStore from "StageMusicStore" /* 14307 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5433 */;
+import ExperimentStore from "ExperimentStore" /* 5660 */;
+import StageMusicStore from "StageMusicStore" /* 14420 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5037 */;
-import MediaEngineStore from "MediaEngineStore" /* 2136 */;
-import RelationshipStore from "RelationshipStore" /* 5130 */;
-import SpeakingStore from "SpeakingStore" /* 6029 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import MediaEngineStore from "MediaEngineStore" /* 2137 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
+import SpeakingStore from "SpeakingStore" /* 6081 */;
 import UserStore from "UserStore" /* 1389 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11587 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11691 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
-const _modDef1658 = _mod1658;
+const _modDef1659 = _mod1659;
 let dependencyMap, importDefault;
 
 let closure_16;
@@ -50,46 +50,46 @@ let obj3;
 let size;
 let size1;
 let tmp2;
-const spring_spring = tmp2(5721);
-const springPresets = tmp2(5727);
-const AssetRegistryDefault = tmp2(10804);
-const calculateVoicePanelHeaderSpecsDefault = tmp2(11593);
-const AssetRegistryDefault2 = tmp2(12845);
-const useMyCurrentStageChannelRoleDefault = tmp2(14436);
-const ThemedHeaderBackgroundGradientDefault = tmp2(18833);
-const VoicePanelIconButtonDefault = tmp2(19883);
-const useVoicePanelNavArrowPressedDefault = tmp2(19927);
-const useStableParticipantDefault = tmp2(19928);
-const VoicePanelHeaderUserStateDefault = tmp2(19929);
-const VoicePanelTitleButtonDefault = tmp2(19931);
-const VoicePanelHeaderSpeakerDefault = tmp2(19933);
-const VoiceChannelAppHeaderButtonsDefault = tmp2(19942);
-const AssetRegistryDefault3 = tmp2(19944);
-const VoicePanelHeaderChatButtonDefault = tmp2(19945);
+const spring_spring = tmp2(5773);
+const springPresets = tmp2(5779);
+const AssetRegistryDefault = tmp2(10898);
+const calculateVoicePanelHeaderSpecsDefault = tmp2(11697);
+const AssetRegistryDefault2 = tmp2(12956);
+const useMyCurrentStageChannelRoleDefault = tmp2(14549);
+const ThemedHeaderBackgroundGradientDefault = tmp2(19013);
+const VoicePanelIconButtonDefault = tmp2(20102);
+const useVoicePanelNavArrowPressedDefault = tmp2(20146);
+const useStableParticipantDefault = tmp2(20147);
+const VoicePanelHeaderUserStateDefault = tmp2(20148);
+const VoicePanelTitleButtonDefault = tmp2(20150);
+const VoicePanelHeaderSpeakerDefault = tmp2(20152);
+const VoiceChannelAppHeaderButtonsDefault = tmp2(20160);
+const AssetRegistryDefault3 = tmp2(20162);
+const VoicePanelHeaderChatButtonDefault = tmp2(20163);
 function MusicMuteButton(channelId) {
   let muted;
   let speaker;
   channelId = channelId.channelId;
   let stateFromStores;
-  const tmp3 = stateFromStores(14436)(channelId);
+  const tmp3 = stateFromStores(14549)(channelId);
   if (tmp3 != null) {
     speaker = tmp3.speaker;
   }
   let obj = channelId(504);
   const items = [StageMusicStore];
   stateFromStores = obj.useStateFromStores(items, () => muted.isMuted());
-  const obj2 = channelId(14309);
+  const obj2 = channelId(14422);
   const showStageMusicMuteButton = obj2.useShowStageMusicMuteButton(channelId);
   const items1 = [ChannelStore];
   const items2 = [channelId];
   const obj3 = channelId(504);
   const stateFromStores1 = obj3.useStateFromStores(items1, () => ChannelStore.getChannel(channelId), items2);
-  channelId(11552);
+  channelId(11651);
   let tmp11Result = null;
   if (showStageMusicMuteButton) {
     if (speaker) {
       let stringResult;
-      const tmpResult = stateFromStores(19883);
+      const tmpResult = stateFromStores(20102);
       const intl = tmp4(1113).intl;
       const string = intl.string;
       const t = tmp4(1113).t;
@@ -101,7 +101,7 @@ function MusicMuteButton(channelId) {
       }
       obj4 = {
         accessibilityLabel: stringResult,
-        icon: stateFromStores(stateFromStores ? 14313 : 8590),
+        icon: stateFromStores(stateFromStores ? 14426 : 8664),
         onPress() {
               const obj = StageMusicActionCreators;
               return obj.updateStageMusicMuted(!stateFromStores);
@@ -163,7 +163,7 @@ let closure_33 = react.memo(function HeaderBlur(arg0) {
   ({ isHeaderHidden, scrollPosition, focused } = arg0);
   let tmp = closure_27();
   let tmp2 = require;
-  let obj = _mod1658;
+  let obj = _mod1659;
   const items = [closure_30, isHeaderHidden, focused, scrollPosition];
   let c0;
   let c1;
@@ -193,8 +193,8 @@ let closure_33 = react.memo(function HeaderBlur(arg0) {
   VoicePanelHeaderTsx1.__initData = tmp4;
   const derivedValue = obj.useDerivedValue(VoicePanelHeaderTsx1);
   const items2 = [closure_31, , , ];
-  const useAnimatedProps = _mod1658.useAnimatedProps;
-  _mod1658;
+  const useAnimatedProps = _mod1659.useAnimatedProps;
+  _mod1659;
   items2[1] = spring_spring.withSpring;
   items2[2] = derivedValue;
   items2[3] = springPresets.Reanimated3DefaultSpringConfig;
@@ -219,8 +219,8 @@ let closure_33 = react.memo(function HeaderBlur(arg0) {
   VoicePanelHeaderTsx2.__initData = tmp10;
   const animatedProps = useAnimatedProps(VoicePanelHeaderTsx2);
   const items4 = [closure_32, , , ];
-  const useAnimatedStyle = _mod1658.useAnimatedStyle;
-  _mod1658;
+  const useAnimatedStyle = _mod1659.useAnimatedStyle;
+  _mod1659;
   items4[1] = spring_spring.withSpring;
   items4[2] = derivedValue;
   items4[3] = obj4;
@@ -246,7 +246,7 @@ let closure_33 = react.memo(function HeaderBlur(arg0) {
   const animatedStyle = useAnimatedStyle(VoicePanelHeaderTsx3);
   const obj2 = { style: items6, pointerEvents: "none", children: items7 };
   items6 = [StyleSheet.absoluteFill, animatedStyle];
-  const View = _modDef1658.View;
+  const View = _modDef1659.View;
   items7 = [, ];
   const obj3 = { style: tmp.blurStyles, blurStyle: "ultra-thin", blurTheme: "dark", animatedProps };
   items7[0] = closure_24(VisualEffectViewAnimatedDefault, obj3);
@@ -275,9 +275,9 @@ let closure_36 = react.memo(function FocusedSpeakingDot() {
   let tmp16;
   let tmp9;
   const id = AuthenticationStore.getId();
-  const context = react.useContext(sharedValue(11586));
+  const context = react.useContext(sharedValue(11690));
   ({ focused, controlsSpecs } = context);
-  const obj = id(1658);
+  const obj = id(1659);
   sharedValue = obj.useSharedValue(SpeakingStore.isSpeaking(id));
   const items = [id, sharedValue];
   const layoutEffect = react.useLayoutEffect(() => {
@@ -297,7 +297,7 @@ let closure_36 = react.memo(function FocusedSpeakingDot() {
   let c2;
   let c3;
   [tmp9, tmp10, tmp11, tmp12, tmp13] = items1;
-  const obj2 = id(1658);
+  const obj2 = id(1659);
   const tmp5 = id;
   class VoicePanelHeaderTsx4 {
     constructor() {
@@ -313,7 +313,7 @@ let closure_36 = react.memo(function FocusedSpeakingDot() {
   const items3 = [closure_35, derivedValue];
   c0 = undefined;
   [tmp15, tmp16] = items3;
-  const tmp5Result = tmp5(1658);
+  const tmp5Result = tmp5(1659);
   class VoicePanelHeaderTsx5 {
     constructor() {
       let opacity = 0;
@@ -328,9 +328,9 @@ let closure_36 = react.memo(function FocusedSpeakingDot() {
   VoicePanelHeaderTsx5.__workletHash = 8700465895227;
   VoicePanelHeaderTsx5.__initData = tmp15;
   const animatedStyle = tmp5Result.useAnimatedStyle(VoicePanelHeaderTsx5);
-  const obj3 = { style: items5, pointerEvents: "none", children: closure_24(sharedValue(6656), obj4) };
+  const obj3 = { style: items5, pointerEvents: "none", children: closure_24(sharedValue(6711), obj4) };
   items5 = [tmp8.focusedSpeakingDotWrapper, animatedStyle];
-  const View = tmp2(1658).View;
+  const View = tmp2(1659).View;
   obj4 = { style: tmp8.focusedSpeakingDot };
   return closure_24(View, obj3);
 });
@@ -459,7 +459,7 @@ const memoResult = react.memo(function VoicePanelHeader(layout) {
   ({ channelType, focused, mode, safeArea, connected, isDockEnabled } = context);
   let tmp5 = channelId;
   ({ guildId, controlsSpecs, scrollPosition, dockMinimizeProgress, dockHeight, wrapperDimensions } = context);
-  let obj2 = channelId(5693);
+  let obj2 = channelId(5745);
   const isScreenReaderEnabled = obj2.useIsScreenReaderEnabled();
   let obj3 = channelId(504);
   let items = [ChannelStore];
@@ -506,7 +506,7 @@ const memoResult = react.memo(function VoicePanelHeader(layout) {
   const items5 = [closure_38, focused];
   let c0;
   [tmp16, tmp17] = items5;
-  const tmp15 = channelId(1658);
+  const tmp15 = channelId(1659);
   class VoicePanelHeaderTsx6 {
     constructor() {
       const value = _undefined.get();
@@ -523,7 +523,7 @@ const memoResult = react.memo(function VoicePanelHeader(layout) {
   VoicePanelHeaderTsx6.__initData = tmp16;
   const items7 = [closure_39, , ];
   const useAnimatedReaction = tmp15.useAnimatedReaction;
-  items7[1] = tmp5(1711).scheduleOnRN;
+  items7[1] = tmp5(1712).scheduleOnRN;
   items7[2] = callback;
   c0 = undefined;
   importDefault = undefined;
@@ -540,11 +540,11 @@ const memoResult = react.memo(function VoicePanelHeader(layout) {
   VoicePanelHeaderTsx7.__workletHash = 10422398338840;
   VoicePanelHeaderTsx7.__initData = tmp18;
   const animatedReaction = useAnimatedReaction(VoicePanelHeaderTsx6, VoicePanelHeaderTsx7);
-  const tmp5Result = tmp5(5701);
+  const tmp5Result = tmp5(5753);
   const token = tmp5Result.useToken(nativeDefault.modules.mobile.VOICE_PANEL_GUTTER);
   const items9 = [closure_40, isDockEnabled, , , , , , , , ];
-  const useDerivedValue = tmp5(1658).useDerivedValue;
-  tmp5(1658);
+  const useDerivedValue = tmp5(1659).useDerivedValue;
+  tmp5(1659);
   items9[2] = calculateVoicePanelHeaderSpecsDefault;
   items9[3] = safeArea;
   items9[4] = token;
@@ -590,8 +590,8 @@ const memoResult = react.memo(function VoicePanelHeader(layout) {
   VoicePanelHeaderTsx8.__initData = tmp26;
   const derivedValue = useDerivedValue(VoicePanelHeaderTsx8);
   const items11 = [closure_41, , , , , , , , , , , , ];
-  const useDerivedValue2 = tmp5(1658).useDerivedValue;
-  tmp5(1658);
+  const useDerivedValue2 = tmp5(1659).useDerivedValue;
+  tmp5(1659);
   items11[1] = calculateVoicePanelHeaderSpecsDefault;
   items11[2] = safeArea;
   items11[3] = token;
@@ -601,9 +601,9 @@ const memoResult = react.memo(function VoicePanelHeader(layout) {
   items11[7] = wrapperDimensions;
   items11[8] = dockHeight;
   items11[9] = DOCK_PULL_SNAP_DISTANCE;
-  items11[10] = tmp5(1658).interpolate;
+  items11[10] = tmp5(1659).interpolate;
   items11[11] = dockMinimizeProgress;
-  items11[12] = tmp5(1658).Extrapolation;
+  items11[12] = tmp5(1659).Extrapolation;
   c0 = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -648,9 +648,9 @@ const memoResult = react.memo(function VoicePanelHeader(layout) {
   VoicePanelHeaderTsx9.__initData = tmp38;
   const derivedValue2 = useDerivedValue2(VoicePanelHeaderTsx9);
   const items13 = [closure_42, , ];
-  const useAnimatedStyle = tmp5(1658).useAnimatedStyle;
-  tmp5(1658);
-  items13[1] = tmp5(11593).BASE_VOICE_PANEL_HEADER_HEIGHT;
+  const useAnimatedStyle = tmp5(1659).useAnimatedStyle;
+  tmp5(1659);
+  items13[1] = tmp5(11697).BASE_VOICE_PANEL_HEADER_HEIGHT;
   items13[2] = derivedValue2;
   c0 = undefined;
   importDefault = undefined;
@@ -667,8 +667,8 @@ const memoResult = react.memo(function VoicePanelHeader(layout) {
   VoicePanelHeaderTsx10.__initData = tmp53;
   const animatedStyle = useAnimatedStyle(VoicePanelHeaderTsx10);
   const items15 = [closure_43, , , , , , , , , , , , , , , ];
-  const useAnimatedStyle2 = tmp5(1658).useAnimatedStyle;
-  tmp5(1658);
+  const useAnimatedStyle2 = tmp5(1659).useAnimatedStyle;
+  tmp5(1659);
   items15[1] = calculateVoicePanelHeaderSpecsDefault;
   items15[2] = safeArea;
   items15[3] = token;
@@ -677,9 +677,9 @@ const memoResult = react.memo(function VoicePanelHeader(layout) {
   items15[6] = tmp24;
   items15[7] = connected;
   items15[8] = derivedValue2;
-  items15[9] = tmp5(5736).withTiming;
+  items15[9] = tmp5(5788).withTiming;
   items15[10] = closure_26;
-  items15[11] = tmp5(5721).withSpring;
+  items15[11] = tmp5(5773).withSpring;
   items15[12] = derivedValue;
   items15[13] = wrapperOffset;
   items15[14] = closure_18;
@@ -756,7 +756,7 @@ const memoResult = react.memo(function VoicePanelHeader(layout) {
   importDefault = undefined;
   dependencyMap = undefined;
   [tmp76, tmp77, tmp78, tmp79] = items17;
-  const tmp5Result19 = tmp5(1658);
+  const tmp5Result19 = tmp5(1659);
   class VoicePanelHeaderTsx12 {
     constructor() {
       const tmp = _undefined.get().mode === _undefined2.HIDDEN && !c2;
@@ -769,15 +769,15 @@ const memoResult = react.memo(function VoicePanelHeader(layout) {
   VoicePanelHeaderTsx12.__initData = tmp76;
   const derivedValue1 = tmp5Result19.useDerivedValue(VoicePanelHeaderTsx12);
   const items19 = [closure_45, , , , , , , , ];
-  const useAnimatedStyle3 = tmp5(1658).useAnimatedStyle;
-  tmp5(1658);
+  const useAnimatedStyle3 = tmp5(1659).useAnimatedStyle;
+  tmp5(1659);
   items19[1] = calculateVoicePanelHeaderSpecsDefault;
   items19[2] = safeArea;
   items19[3] = token;
-  items19[4] = tmp5(5736).withTiming;
+  items19[4] = tmp5(5788).withTiming;
   items19[5] = derivedValue1;
   items19[6] = tmp58;
-  items19[7] = tmp5(5721).withSpring;
+  items19[7] = tmp5(5773).withSpring;
   items19[8] = MODE_CHANGE_PHYSICS;
   c0 = undefined;
   importDefault = undefined;
@@ -816,7 +816,7 @@ const memoResult = react.memo(function VoicePanelHeader(layout) {
   const items21 = [closure_46, derivedValue1];
   c0 = undefined;
   [tmp92, tmp93] = items21;
-  const tmp5Result21 = tmp5(1658);
+  const tmp5Result21 = tmp5(1659);
   class VoicePanelHeaderTsx14 {
     constructor() {
       let str2;
@@ -846,14 +846,14 @@ const memoResult = react.memo(function VoicePanelHeader(layout) {
     flag = false;
   }
   if (channelType !== tmp5(1092).ChannelTypes.GUILD_STAGE_VOICE) {
-    flag = treatment === tmp5(19926).MobileGoLiveEntrypointTreatment.SCREENSHARE_REPLACES_CHAT;
+    flag = treatment === tmp5(20145).MobileGoLiveEntrypointTreatment.SCREENSHARE_REPLACES_CHAT;
   }
-  const tmp5Result22 = tmp5(18646);
+  const tmp5Result22 = tmp5(18802);
   let canInviteMembers = tmp5Result22.useCanInviteMembers(channelId);
-  const tmp5Result23 = tmp5(18647);
+  const tmp5Result23 = tmp5(18803);
   const inviteMembersCallback = tmp5Result23.useInviteMembersCallback(channelId);
   const tmp98 = useVoicePanelNavArrowPressedDefault();
-  const tmp5Result24 = tmp5(6836);
+  const tmp5Result24 = tmp5(6891);
   tmp5Result24.useNavigatorBackPressHandler(tmp98);
   if (null != tmp13) {
     DOWN = constants.LEFT;
@@ -951,11 +951,11 @@ const memoResult = react.memo(function VoicePanelHeader(layout) {
     items = [{ rotateZ: str }];
     return obj;
   }, items25);
-  const tmp5Result26 = tmp5(9293);
+  const tmp5Result26 = tmp5(9367);
   const isSecureFramesUIEnabled = tmp5Result26.useIsSecureFramesUIEnabled({ channelId });
   let tmp111 = null;
-  const useIsUserSecureFramesVerified = tmp5(9256).useIsUserSecureFramesVerified;
-  tmp5(9256);
+  const useIsUserSecureFramesVerified = tmp5(9330).useIsUserSecureFramesVerified;
+  tmp5(9330);
   if (tmp13 === ParticipantTypes.USER) {
     tmp111 = null;
     if (null != tmp11) {
@@ -964,8 +964,8 @@ const memoResult = react.memo(function VoicePanelHeader(layout) {
   }
   const isUserSecureFramesVerified = useIsUserSecureFramesVerified({ userId: tmp111, channelId });
   let tmp114 = null;
-  const useIsStreamSecureFramesVerified = tmp5(9256).useIsStreamSecureFramesVerified;
-  tmp5(9256);
+  const useIsStreamSecureFramesVerified = tmp5(9330).useIsStreamSecureFramesVerified;
+  tmp5(9330);
   if (tmp13 === ParticipantTypes.STREAM) {
     tmp114 = null;
     if (null != tmp11) {
@@ -980,17 +980,17 @@ const memoResult = react.memo(function VoicePanelHeader(layout) {
     }
   }
   let ONYX;
-  const ThemeContextProvider = tmp5(5249).ThemeContextProvider;
+  const ThemeContextProvider = tmp5(5304).ThemeContextProvider;
   if (tmp115Result12) {
     ONYX = ThemeTypes.ONYX;
   }
   const obj6 = { theme: ONYX, children: closure_24(View, obj7) };
   obj7 = { style: items26, pointerEvents: "box-none", layout, children: closure_25(View2, obj8) };
   items26 = [tmp.headerWrapper, animatedStyle];
-  View = _modDef1658.View;
+  View = _modDef1659.View;
   obj8 = { style: items27, pointerEvents: "box-none", children: items28 };
   items27 = [tmp.headerSurface, animatedStyle2];
-  View2 = _modDef1658.View;
+  View2 = _modDef1659.View;
   items28 = [closure_24(closure_33, { isHeaderHidden: derivedValue1, scrollPosition, focused }), , ];
   let tmp115Result = null;
   if (tmp115Result12) {
@@ -1004,7 +1004,7 @@ const memoResult = react.memo(function VoicePanelHeader(layout) {
   items28[1] = tmp115Result;
   let tmp115Result7 = null;
   const obj10 = { style: tmp.headerContentWrapper, pointerEvents: "box-none", layout, children: items29 };
-  const View3 = _modDef1658.View;
+  const View3 = _modDef1659.View;
   if (tmp13 === ParticipantTypes.USER) {
     const obj11 = { isHeaderHidden: derivedValue1 };
     tmp115Result7 = tmp115(VoicePanelHeaderUserStateDefault, obj11);
@@ -1012,7 +1012,7 @@ const memoResult = react.memo(function VoicePanelHeader(layout) {
   items29 = [tmp115Result7, ];
   const obj12 = { style: items30, animatedProps, children: items33 };
   items30 = [tmp.headerOuter, animatedStyle3];
-  const View4 = _modDef1658.View;
+  const View4 = _modDef1659.View;
   const obj13 = { style: tmp.leftWrapper, pointerEvents: "box-none", children: items31 };
   const obj14 = { icon: AssetRegistryDefault2, accessibilityLabel: stringResult, onPress: tmp98, style: memo };
   const tmp2Result8 = NativeViewDefault;
@@ -1027,7 +1027,7 @@ const memoResult = react.memo(function VoicePanelHeader(layout) {
     tmp115Result8 = null;
     if (flag2) {
       const obj16 = { size: "xs", color: nativeDefault.colors.TEXT_SUBTLE, style: tmp.shieldIconMargin };
-      const ShieldLockIcon = tmp5(14563).ShieldLockIcon;
+      const ShieldLockIcon = tmp5(14678).ShieldLockIcon;
       tmp115Result8 = tmp115(ShieldLockIcon, obj16);
     }
   }
@@ -1035,7 +1035,7 @@ const memoResult = react.memo(function VoicePanelHeader(layout) {
   items31[1] = closure_25(tmp2Result10, obj15);
   items33 = [closure_25(tmp2Result8, obj13), ];
   const obj17 = { style: tmp.rightWrapper, layout, children: items34 };
-  const View5 = _modDef1658.View;
+  const View5 = _modDef1659.View;
   items34 = [closure_24(closure_36, {}), , , , , , ];
   let tmp115Result9 = channelType === tmp5(1092).ChannelTypes.GUILD_STAGE_VOICE;
   if (tmp115Result9) {

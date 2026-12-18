@@ -1,17 +1,17 @@
-// Module ID: 9713
-// Function ID: 9714
+// Module ID: 9786
+// Function ID: 9787
 // Name: ConnectionsHooks
-// Dependencies: [32, 19, 7421, 1389, 1071, 9714, 1088, 504, 9716, 12, 7423, 2]
+// Dependencies: [32, 19, 7476, 1389, 1071, 9787, 1088, 504, 9789, 12, 7478, 2]
 // Exports: useEmptyStatePlatforms, useLegacyPlatformType, usePlatformAllowed, usePlatforms
 
-// Module 9713 (ConnectionsHooks)
+// Module 9786 (ConnectionsHooks)
 import _modDef12 from "module_12" /* 12 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import PlatformsDefault from "Platforms" /* 7423 */;
-import KeyboardConstants from "KeyboardConstants" /* 9714 */;
+import PlatformsDefault from "Platforms" /* 7478 */;
+import KeyboardConstants from "KeyboardConstants" /* 9787 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7421 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7476 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -21,7 +21,7 @@ let set;
 
 let PlatformTypes;
 let metroImportDefault;
-const f97806 = () => currentUser.getCurrentUser();
+const f98813 = () => currentUser.getCurrentUser();
 ({ ACTIVITY_PLATFORM_TYPES: metroImportDefault, PlatformTypes } = Constants);
 const KeyboardKeysUpdated = KeyboardConstants.KeyboardKeysUpdated;
 let closure_10 = { [PlatformTypes.INSTAGRAM]: ["1036753656588017764"] };
@@ -49,7 +49,7 @@ export function usePlatformAllowed(forUserProfile) {
   let allowPlayStationStaging;
   const items = [UserStore];
   const obj = forUserProfile(allowPlayStationStaging[7]);
-  let closure_1 = obj.useStateFromStores(items, f97806);
+  let closure_1 = obj.useStateFromStores(items, f98813);
   const PlayStationVoiceExperiment = forUserProfile(allowPlayStationStaging[8]).PlayStationVoiceExperiment;
   allowPlayStationStaging = PlayStationVoiceExperiment.useConfig({ location: "f2f7ef_1" }).allowPlayStationStaging;
   return (dependencyMap) => {
@@ -87,7 +87,7 @@ export function usePlatforms() {
   let c0 = false;
   const items1 = [UserStore];
   const obj2 = stateFromStores(memo[7]);
-  let closure_1 = obj2.useStateFromStores(items1, f97806);
+  let closure_1 = obj2.useStateFromStores(items1, f98813);
   const PlayStationVoiceExperiment = stateFromStores(memo[8]).PlayStationVoiceExperiment;
   const allowPlayStationStaging = PlayStationVoiceExperiment.useConfig({ location: "f2f7ef_1" }).allowPlayStationStaging;
   const fn = (dependencyMap) => {
@@ -149,13 +149,14 @@ export function usePlatforms() {
   }, items3);
 }
 export function useEmptyStatePlatforms() {
+  let constants;
   let currentUser;
   let fn;
   let c0 = false;
   const obj = fn(504);
   let items = [UserStore];
-  let closure_1 = obj.useStateFromStores(items, f97806);
-  const PlayStationVoiceExperiment = fn(9716).PlayStationVoiceExperiment;
+  let closure_1 = obj.useStateFromStores(items, f98813);
+  const PlayStationVoiceExperiment = fn(9789).PlayStationVoiceExperiment;
   const allowPlayStationStaging = PlayStationVoiceExperiment.useConfig({ location: "f2f7ef_1" }).allowPlayStationStaging;
   fn = (dependencyMap) => {
     let tmp6;

@@ -1,13 +1,13 @@
-// Module ID: 18129
-// Function ID: 18130
+// Module ID: 18277
+// Function ID: 18278
 // Name: useAuthWebsocket
-// Dependencies: [5, 32, 19, 1071, 3, 18128, 559, 7290, 15462, 18130, 1108, 1287, 5858, 18132, 2]
+// Dependencies: [5, 32, 19, 1071, 3, 18276, 559, 7345, 15586, 18278, 1108, 1287, 5910, 18280, 2]
 // Exports: useAuthWebsocket
 
-// Module 18129 (useAuthWebsocket)
+// Module 18277 (useAuthWebsocket)
 import LoggerDefault from "Logger" /* 3 */;
-import typing from "typing" /* 18128 */;
-import RemoteAuthCryptoDefault from "RemoteAuthCrypto" /* 18130 */;
+import typing from "typing" /* 18276 */;
+import RemoteAuthCryptoDefault from "RemoteAuthCrypto" /* 18278 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -15,7 +15,7 @@ import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, c2, closure_1, closure_2, fingerprint, importDefault, nonce, user;
+let _require, c2, closure_1, closure_2, fingerprint, importDefault, logger, nonce, user;
 
 let metroImportDefault;
 let metroRequire;
@@ -46,7 +46,7 @@ export function useAuthWebsocket(callback, arg1) {
   const tmp6 = first1(react.useState(obj), 2);
   const state = tmp6[0];
   let closure_7 = tmp6[1];
-  const logger = react.useRef(null);
+  logger = react.useRef(null);
   const memo = react.useMemo(() => {
     const tmp = new closure_1(flag[6])(1500, 30000);
     return tmp;
@@ -115,6 +115,7 @@ export function useAuthWebsocket(callback, arg1) {
       return obj(...arguments);
     }
     let obj = function _onmessage() {
+      let constants;
       let constants2;
       obj = _asyncToGenerator(async (arg0) => {
         let data = arg0;
@@ -137,7 +138,7 @@ export function useAuthWebsocket(callback, arg1) {
               obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else {
             try {
@@ -226,7 +227,7 @@ export function useAuthWebsocket(callback, arg1) {
                               obj2 = { value, done: true };
                               return obj2;
                             } else {
-                              return { value: "JSON", done: null };
+                              return { value: "JSON", done: "JSON" };
                             }
                           } else {
                             try {
@@ -313,7 +314,7 @@ export function useAuthWebsocket(callback, arg1) {
                                 closure_0(closure_1);
                               }
                               c4 = 3;
-                              return { value: "JSON", done: null };
+                              return { value: "JSON", done: "JSON" };
                             } catch (tmp23) {
                               c4 = 3;
                               throw tmp23;
@@ -374,11 +375,11 @@ export function useAuthWebsocket(callback, arg1) {
                   } else if ("heartbeat_ack" === op) {
                     user = true;
                     c4 = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "JSON", done: "JSON" };
                   } else {
                     !warn("received unsupported message");
                     c4 = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "JSON", done: "JSON" };
                   }
                 }
               } else if (2 === tmp4) {
@@ -464,7 +465,7 @@ export function useAuthWebsocket(callback, arg1) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -537,7 +538,7 @@ export function useAuthWebsocket(callback, arg1) {
                   closure_129_2.send(JSON.stringify(obj12));
                   getKeyPair.current = current;
                   c3 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "JSON", done: "JSON" };
                 }
               }
             }

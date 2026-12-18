@@ -6,6 +6,6 @@
 // Module 5678 (react-native)
 import react_native from "react-native" /* 17 */;
 
-const Platform = react_native.Platform;
+const TurboModuleRegistry = react_native.TurboModuleRegistry;
 
-export const isIOS26OrHigher = false;
+export default TurboModuleRegistry.getEnforcing("RNHapticFeedback");

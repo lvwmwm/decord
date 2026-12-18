@@ -1,17 +1,17 @@
-// Module ID: 20824
-// Function ID: 20825
+// Module ID: 21043
+// Function ID: 21044
 // Name: GlobalDiscoveryServersFeaturedSearchManager
-// Dependencies: [5, 15553, 9179, 1071, 7565, 20825, 572, 1287, 1492, 20826, 8937, 2]
+// Dependencies: [5, 15680, 9253, 1071, 7620, 21044, 572, 1287, 1493, 21045, 9011, 2]
 
-// Module 20824 (GlobalDiscoveryServersFeaturedSearchManager)
+// Module 21043 (GlobalDiscoveryServersFeaturedSearchManager)
 import Constants from "Constants" /* 1071 */;
-import GlobalDiscoveryServersConstants from "GlobalDiscoveryServersConstants" /* 9179 */;
-import GlobalDiscoveryServersSearchResultsStoreDefault from "GlobalDiscoveryServersSearchResultsStore" /* 15553 */;
+import GlobalDiscoveryServersConstants from "GlobalDiscoveryServersConstants" /* 9253 */;
+import GlobalDiscoveryServersSearchResultsStoreDefault from "GlobalDiscoveryServersSearchResultsStore" /* 15680 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7565 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 import size from "module_2" /* 2 */;
 
-let categoryId, closure_1, closure_4, constants;
+let categoryId, closure_1, closure_4;
 
 GlobalDiscoveryServersSearchResultsStoreDefault;
 let closure_6 = GlobalDiscoveryServersConstants.DISCOVERY_ALL_CATEGORIES_ID;
@@ -55,7 +55,7 @@ class GlobalDiscoveryServersFeaturedSearchManager extends AutomaticLifecycleMana
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c5;
@@ -139,7 +139,7 @@ class GlobalDiscoveryServersFeaturedSearchManager extends AutomaticLifecycleMana
             c5 = 0;
           }
           constants = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp41) {
           closure_4 = tmp41;
           if (0 === c5) {
@@ -157,6 +157,7 @@ class GlobalDiscoveryServersFeaturedSearchManager extends AutomaticLifecycleMana
     let closure_0 = _asyncToGenerator(async (categoryId) => {
       let closure_2;
       let closure_3;
+      let constants;
       let c5 = 0;
       let c6 = 0;
       let c4 = 0;

@@ -1,17 +1,18 @@
-// Module ID: 19395
-// Function ID: 19396
+// Module ID: 19595
+// Function ID: 19596
 // Name: SearchScreenLayout
-// Dependencies: [19, 17, 13229, 21, 5188, 18827, 504, 19396, 19507, 2]
+// Dependencies: [19, 17, 13343, 21, 5244, 19007, 504, 19596, 19598, 19711, 2]
 
-// Module 19395 (SearchScreenLayout)
+// Module 19595 (SearchScreenLayout)
 import react_native from "react-native" /* 17 */;
-import AppFreezerDefault from "AppFreezer" /* 18827 */;
-import SearchTabsLayoutDefault from "SearchTabsLayout" /* 19396 */;
-import AutocompleteScreenDefault from "AutocompleteScreen" /* 19507 */;
+import AppFreezerDefault from "AppFreezer" /* 19007 */;
+import useSearchMessageResultsVisibilityDefault from "useSearchMessageResultsVisibility" /* 19596 */;
+import SearchTabsLayoutDefault from "SearchTabsLayout" /* 19598 */;
+import AutocompleteScreenDefault from "AutocompleteScreen" /* 19711 */;
 import react from "react" /* 19 */;
-import SearchQueryStore from "SearchQueryStore" /* 13229 */;
+import SearchQueryStore from "SearchQueryStore" /* 13343 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5188 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -43,6 +44,7 @@ const memoResult = react.memo(function SearchScreenLayout(searchContext) {
   const items1 = [searchContext];
   const obj = searchContext(504);
   const stateFromStores = obj.useStateFromStores(items, () => SearchQueryStore.isAutocompleteVisible(searchContext), items1);
+  useSearchMessageResultsVisibilityDefault(searchContext, !stateFromStores);
   const obj2 = { children: items2 };
   items2 = [, ];
   const obj3 = { visible: !stateFromStores, containerStyle, children: closure_5(SearchTabsLayoutDefault, { searchContext, width }) };

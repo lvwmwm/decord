@@ -1,10 +1,10 @@
-// Module ID: 5517
-// Function ID: 5518
+// Module ID: 5570
+// Function ID: 5571
 // Name: VoiceQualityScoringExperiment
-// Dependencies: [1454, 2]
+// Dependencies: [1453, 2]
 
-// Module 5517 (VoiceQualityScoringExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 5570 (VoiceQualityScoringExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

@@ -1,11 +1,11 @@
-// Module ID: 5365
-// Function ID: 5366
+// Module ID: 5416
+// Function ID: 5417
 // Name: RootNavigationRef
-// Dependencies: [1506, 2]
+// Dependencies: [1507, 2]
 // Exports: getRootNavigationRef, runWhenRootNavigationReady
 
-// Module 5365 (RootNavigationRef)
-import Link from "Link" /* 1506 */;
+// Module 5416 (RootNavigationRef)
+import Link from "Link" /* 1507 */;
 import size from "module_2" /* 2 */;
 
 let ready = Link.createNavigationContainerRef();

@@ -1,21 +1,22 @@
-// Module ID: 18454
-// Function ID: 18455
+// Module ID: 18606
+// Function ID: 18607
 // Name: InterestGuildActions
-// Dependencies: [5, 5222, 5039, 1071, 5224, 6582, 6586, 5900, 1113, 2684, 2]
+// Dependencies: [5, 5277, 5095, 1071, 5279, 6635, 6639, 5952, 1113, 2689, 2]
 // Exports: getInterestGuildJoinsInFlight, joinInterestGuild
 
-// Module 18454 (InterestGuildActions)
+// Module 18606 (InterestGuildActions)
 import Constants from "Constants" /* 1071 */;
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5224 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6582 */;
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5279 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6635 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5222 */;
-import GuildMembershipStore from "GuildMembershipStore" /* 5039 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5277 */;
+import GuildMembershipStore from "GuildMembershipStore" /* 5095 */;
 import size from "module_2" /* 2 */;
 
 let c7, c8, closure_5, request;
 
 let obj = function _joinInterestGuild() {
+  let constants;
   let member;
   obj = _asyncToGenerator(async (arg0, value, arg2) => {
     let obj2;
@@ -32,7 +33,7 @@ let obj = function _joinInterestGuild() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c6;
@@ -183,7 +184,7 @@ let obj = function _joinInterestGuild() {
           }
         }
         c8 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp110) {
         closure_5 = tmp110;
         if (0 === c6) {

@@ -1,10 +1,10 @@
-// Module ID: 6580
-// Function ID: 6581
+// Module ID: 6633
+// Function ID: 6634
 // Name: sortByMatchScore
 // Dependencies: [2]
 // Exports: default
 
-// Module 6580 (sortByMatchScore)
+// Module 6633 (sortByMatchScore)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/autocompleter/sortByMatchScore.tsx");

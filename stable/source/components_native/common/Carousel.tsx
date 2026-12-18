@@ -1,17 +1,17 @@
-// Module ID: 10057
-// Function ID: 10058
+// Module ID: 10127
+// Function ID: 10128
 // Name: Carousel
-// Dependencies: [19, 17, 21, 5188, 575, 5249, 1188, 6969, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 5304, 1188, 7024, 2]
 
-// Module 10057 (Carousel)
+// Module 10127 (Carousel)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import native2 from "native" /* 5249 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6969 */;
+import native2 from "native" /* 5304 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5188 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c2;

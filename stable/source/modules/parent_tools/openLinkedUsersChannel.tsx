@@ -1,14 +1,14 @@
-// Module ID: 10228
-// Function ID: 10229
+// Module ID: 10301
+// Function ID: 10302
 // Name: openLinkedUsersChannel
-// Dependencies: [5, 5037, 5750, 7955, 2]
+// Dependencies: [5, 5093, 5802, 8017, 2]
 // Exports: default
 
-// Module 10228 (openLinkedUsersChannel)
-import transitionToChannel from "transitionToChannel" /* 5750 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7955 */;
+// Module 10301 (openLinkedUsersChannel)
+import transitionToChannel from "transitionToChannel" /* 5802 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8017 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5037 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 import size from "module_2" /* 2 */;
 
 let c4, c6, onBeforeTransition, recipientIds, set, sortedPrivateChannels;
@@ -47,7 +47,7 @@ let obj = function _openLinkedUsersChannel() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c5;
@@ -100,7 +100,7 @@ let obj = function _openLinkedUsersChannel() {
             c5 = 0;
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp14) {
         if (0 === c5) {

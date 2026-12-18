@@ -1,24 +1,25 @@
-// Module ID: 15206
-// Function ID: 15207
+// Module ID: 15326
+// Function ID: 15327
 // Name: AddFriendById
-// Dependencies: [32, 19, 17, 1071, 21, 5188, 575, 1113, 5710, 6922, 7962, 7958, 5900, 1258, 5197, 7400, 5724, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5244, 575, 1113, 5762, 6977, 8025, 8020, 5952, 8024, 1258, 5253, 7455, 5776, 2]
 // Exports: default
 
-// Module 15206 (AddFriendById)
+// Module 15326 (AddFriendById)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5197 */;
-import Text_Text from "Text/Text" /* 5710 */;
-import ToastUtils from "ToastUtils" /* 5900 */;
-import TextField2 from "TextField" /* 6922 */;
-import FriendsUtils from "FriendsUtils" /* 7962 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5253 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import ToastUtils from "ToastUtils" /* 5952 */;
+import TextField2 from "TextField" /* 6977 */;
+import getRequestFailureMessageDefault from "getRequestFailureMessage" /* 8024 */;
+import FriendsUtils from "FriendsUtils" /* 8025 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -107,7 +108,7 @@ function AddFriendByIdInput(arg0) {
   ({ redesignInputAccessoryText: arr[0], inputHeaderText: arr[1] } = tmp3);
   items[2] = headerTextStyle;
   items1 = [React4(Text_Text.Text, obj2), , ];
-  const obj3 = { ref, value: textState.validatedText, accessibilityLabel: intl2.string(intl4.t.qRaqel), accessibilityHint: a11yMessage, placeholder: intl3.string(intl4.t.qRaqel), placeholderTextColor: tmp3.placeholderText.color, onChange: onChangeText, onSelectionChange, onKeyPress, onSubmitEditing, autoCapitalize: "none", returnKeyType: "send", keyboardType: "twitter", autoCorrect: false, blurOnSubmit: true, maxLength: 37, autoFocus, onFocus, status: str2 };
+  const obj3 = { ref, value: textState.validatedText, accessibilityLabel: intl2.string(intl4.t.qRaqel), accessibilityHint: a11yMessage, placeholder: intl3.string(intl4.t.qRaqel), placeholderTextColor: tmp3.placeholderText.color, onChange: onChangeText, onSelectionChange, onKeyPress, onSubmitEditing, autoCapitalize: "none", returnKeyType: "send", keyboardType: "twitter", autoCorrect: false, submitBehavior: "blurAndSubmit", maxLength: 37, autoFocus, onFocus, status: str2 };
   const TextField = TextField2.TextField;
   intl2 = intl4.intl;
   a11yMessage = undefined;
@@ -161,7 +162,7 @@ export default function _default(arg0) {
     if (trimmed.length <= 0) {
       let obj2 = { status: constants.ERROR, field: constants2.DISCORD_TAG, message: intl.string(sourcePage(closure_2[7]).t.mxnceg) };
       intl = sourcePage(closure_2[7]).intl;
-      const tmp22 = closure_6(obj2);
+      closure_6(obj2);
     } else {
       const hasItem = trimmed.includes("#");
       let tmp2 = trimmed;
@@ -180,9 +181,10 @@ export default function _default(arg0) {
       } else {
         let obj4 = { status: constants.LOADING };
         closure_6(obj4);
+        let tmp27 = ref;
+        const tmp29 = ref(closure_2[11]);
+        const sendRequest = tmp29.sendRequest;
         const obj5 = { discordTag: tmp2, context: { location: "Search - Add Friend Search" }, errorUxConfig: sourcePage(closure_2[11]).RelationshipErrorUXConfig.SHOW_ONLY_IF_ACTION_NEEDED, note: tmp9 };
-        const sendRequest = ref(closure_2[11]).sendRequest;
-        ref(closure_2[11]);
         tmp9 = undefined;
         if (trimmed1.length > 0) {
           tmp9 = trimmed1;
@@ -204,16 +206,10 @@ export default function _default(arg0) {
           const result = obj4.presentAddedFriendToast();
           metroRequire.dismiss();
         }, (body) => {
-          let humanizeAbortCode;
-          let humanizeAbortCodeForA11y;
+          let humanizeAbortCodeResult;
           let intl;
           let intl2;
-          let num;
-          let num2;
-          let obj2;
-          let tmp3;
           let note;
-          const tmp = closure_6;
           if (body != null) {
             body = body.body;
             if (body != null) {
@@ -224,36 +220,44 @@ export default function _default(arg0) {
             const obj = { status: constants.ERROR, field: constants2.MESSAGE, message: intl.string(intl4.t.ckHwck), a11yMessage: intl2.string(intl4.t.ckHwck) };
             intl = intl4.intl;
             intl2 = intl4.intl;
-            obj2 = obj;
+            closure_6(obj);
           } else {
-            obj2 = { status: constants.ERROR, field: constants2.DISCORD_TAG, message: humanizeAbortCode(num, trimmed), a11yMessage: humanizeAbortCodeForA11y(num2, tmp3) };
-            num = undefined;
-            humanizeAbortCode = FriendsUtils.humanizeAbortCode;
-            FriendsUtils;
-            if (body != null) {
-              const body2 = body.body;
-              if (body2 != null) {
-                num = body2.code;
+            let result = getRequestFailureMessageDefault(body);
+            const obj2 = { status: constants.ERROR, field: constants2.DISCORD_TAG, message: humanizeAbortCodeResult, a11yMessage: result };
+            humanizeAbortCodeResult = result;
+            const tmp27 = closure_6;
+            if (result == null) {
+              let num;
+              const humanizeAbortCode = FriendsUtils.humanizeAbortCode;
+              FriendsUtils;
+              if (body != null) {
+                const body2 = body.body;
+                if (body2 != null) {
+                  num = body2.code;
+                }
               }
-            }
-            if (num == null) {
-              num = -1;
-            }
-            num2 = undefined;
-            humanizeAbortCodeForA11y = FriendsUtils.humanizeAbortCodeForA11y;
-            FriendsUtils;
-            tmp3 = trimmed;
-            if (body != null) {
-              const body3 = body.body;
-              if (body3 != null) {
-                num2 = body3.code;
+              if (num == null) {
+                num = -1;
               }
+              humanizeAbortCodeResult = humanizeAbortCode(num, trimmed);
             }
-            if (num2 == null) {
-              num2 = -1;
+            if (result == null) {
+              let num2;
+              const humanizeAbortCodeForA11y = FriendsUtils.humanizeAbortCodeForA11y;
+              FriendsUtils;
+              if (body != null) {
+                const body3 = body.body;
+                if (body3 != null) {
+                  num2 = body3.code;
+                }
+              }
+              if (num2 == null) {
+                num2 = -1;
+              }
+              result = humanizeAbortCodeForA11y(num2, trimmed);
             }
+            tmp27(obj2);
           }
-          tmp(obj2);
         });
       }
     }
@@ -271,7 +275,7 @@ export default function _default(arg0) {
   textState = tmp2[0];
   react = tmp2[1];
   let obj = { status: constants2.NONE };
-  const tmp4 = constants2;
+  let tmp4 = constants2;
   const tmp5 = textState(react.useState(obj), 2);
   const first1 = tmp5[0];
   let closure_6 = tmp5[1];
@@ -369,16 +373,17 @@ export default function _default(arg0) {
   const length = str.trim().length;
   items5[0] = closure_9(AddFriendByIdInput, obj3);
   let obj4 = { style: tmp.friendMessageContainer, children: null };
+  const tmp17 = sourcePage;
   let obj5 = { style: items6, variant: "body-sm/semibold", color: "text-muted", children: intl.string(sourcePage(1113).t.Yi6Mpu) };
   items6 = [, , ];
   ({ messageLabel: arr7[0], inputHeaderText: arr7[1] } = tmp);
   items6[2] = headerTextStyle;
-  const Text = sourcePage(5710).Text;
+  const Text = sourcePage(5762).Text;
   intl = sourcePage(1113).intl;
   const items7 = [closure_9(Text, obj5), , ];
   const obj6 = { returnKeyType: "done", submitBehavior: "submit", value: first2, maxLength: 120, onSubmitEditing: handleSubmitEditing, onChange: callback1, status: str2 };
   str2 = undefined;
-  const TextArea = sourcePage(7400).TextArea;
+  const TextArea = sourcePage(7455).TextArea;
   const tmp19 = constants3;
   if (first1.field === constants3.MESSAGE) {
     if (first1.status === tmp4.ERROR) {
@@ -400,14 +405,14 @@ export default function _default(arg0) {
     items8 = [tmp13(tmp15, obj2), , ];
     const obj9 = { style: tmp.redesignGrow };
     items8[1] = tmp16(tmp15, obj9);
-    const obj10 = { size: "lg", text: intl3.string(sourcePage(1113).t["PMsq/b"]), disabled: length <= 0, onPress: handleSubmitEditing, loading: first1.status === tmp4.LOADING, grow: false };
-    const Button = tmp17(5724).Button;
+    const obj10 = { size: "lg", text: intl3.string(tmp17(1113).t["PMsq/b"]), disabled: length <= 0, onPress: handleSubmitEditing, loading: first1.status === tmp4.LOADING, grow: false };
+    const Button = tmp17(5776).Button;
     intl3 = tmp17(1113).intl;
     items8[2] = tmp16(Button, obj10);
     return tmp13(tmp14, obj8);
   }
-  const obj11 = { style: tmp.messageFooterText, variant: "body-xs/medium", color: "text-muted", children: intl2.string(sourcePage(1113).t.UtfQNw) };
-  const Text2 = tmp17(5710).Text;
+  const obj11 = { style: tmp.messageFooterText, variant: "body-xs/medium", color: "text-muted", children: intl2.string(tmp17(1113).t.UtfQNw) };
+  const Text2 = tmp17(5762).Text;
   intl2 = tmp17(1113).intl;
   tmp16Result = tmp16(Text2, obj11);
 };

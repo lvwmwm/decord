@@ -1,9 +1,9 @@
-// Module ID: 6792
-// Function ID: 6793
+// Module ID: 6847
+// Function ID: 6848
 // Name: ContentRatingRobloxRating
 // Dependencies: [2]
 
-// Module 6792 (ContentRatingRobloxRating)
+// Module 6847 (ContentRatingRobloxRating)
 import size from "module_2" /* 2 */;
 
 const obj = { ALL: new Set([1, 2, 3, 4, 5, 6, 7]), IS_ADULT_ONLY: new Set([]) };

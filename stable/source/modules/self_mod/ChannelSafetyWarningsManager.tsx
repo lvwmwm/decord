@@ -1,15 +1,15 @@
-// Module ID: 20144
-// Function ID: 20145
+// Module ID: 20358
+// Function ID: 20359
 // Name: ChannelSafetyWarningsManager
-// Dependencies: [5037, 5091, 11633, 11674, 20145, 7565, 2]
+// Dependencies: [5093, 5147, 11741, 11782, 20359, 7620, 2]
 
-// Module 20144 (ChannelSafetyWarningsManager)
-import SelfModInappropriateConversationExperiment from "SelfModInappropriateConversationExperiment" /* 11633 */;
-import InappropriateConversationUtils from "InappropriateConversationUtils" /* 11674 */;
-import showTakeoverModal2 from "showTakeoverModal" /* 20145 */;
-import ChannelStore from "ChannelStore" /* 5037 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5091 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7565 */;
+// Module 20358 (ChannelSafetyWarningsManager)
+import SelfModInappropriateConversationExperiment from "SelfModInappropriateConversationExperiment" /* 11741 */;
+import InappropriateConversationUtils from "InappropriateConversationUtils" /* 11782 */;
+import showTakeoverModal2 from "showTakeoverModal" /* 20359 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 import size from "module_2" /* 2 */;
 
 function handleChannelSelect(channelId) {

@@ -1,14 +1,14 @@
-// Module ID: 17927
-// Function ID: 17928
+// Module ID: 18075
+// Function ID: 18076
 // Name: useFeedBlockSkuIds
-// Dependencies: [19, 5860, 1071, 504, 17928, 2]
+// Dependencies: [19, 5912, 1071, 504, 18076, 2]
 // Exports: default
 
-// Module 17927 (useFeedBlockSkuIds)
+// Module 18075 (useFeedBlockSkuIds)
 import Constants from "Constants" /* 1071 */;
-import ShopHomeSortType from "ShopHomeSortType" /* 17928 */;
+import ShopHomeSortType from "ShopHomeSortType" /* 18076 */;
 import react from "react" /* 19 */;
-import ConsentStore from "ConsentStore" /* 5860 */;
+import ConsentStore from "ConsentStore" /* 5912 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -18,6 +18,7 @@ const Consents = Constants.Consents;
 const result = size.fileFinishedImporting("modules/collectibles/native/hooks/useFeedBlockSkuIds.tsx");
 
 export default function useFeedBlockSkuIds(sortedSkuIds) {
+  let constants;
   let stateFromStores;
   _require = sortedSkuIds;
   let obj = require("get initialized");

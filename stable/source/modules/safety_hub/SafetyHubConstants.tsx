@@ -1,9 +1,9 @@
-// Module ID: 7983
-// Function ID: 7984
+// Module ID: 8046
+// Function ID: 8047
 // Name: SafetyHubConstants
 // Dependencies: [1071, 1266, 2]
 
-// Module 7983 (SafetyHubConstants)
+// Module 8046 (SafetyHubConstants)
 import Constants from "Constants" /* 1071 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
 import size from "module_2" /* 2 */;
@@ -50,7 +50,6 @@ SafetySystemNotificationEmbedKeys.CLASSIFICATION_ID = "classification_id";
 
 export const SafetyHubView = obj;
 export const SafetyHubViewOrder = items;
-export const AGE_APPEAL_ACTION_SHEET_NAME = "AUTOMATED_UNDERAGE_APPEAL";
 export { SafetyHubLinks };
 export { SafetyHubPolicyNoticeKeys };
 export const SafetySystemNotificationCtaType = { POLICY_VIOLATION_DETAIL: "policy_violation_detail", LEARN_MORE_LINK: "learn_more_link" };

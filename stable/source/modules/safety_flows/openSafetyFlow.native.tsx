@@ -1,13 +1,13 @@
-// Module ID: 20860
-// Function ID: 20861
+// Module ID: 21079
+// Function ID: 21080
 // Name: openSafetyFlow
-// Dependencies: [5, 5031, 1071, 20861, 20268, 20358, 5757, 20299, 20862, 8159, 20863, 2124, 2]
+// Dependencies: [5, 5086, 1071, 21080, 20485, 20575, 5809, 20516, 21081, 8227, 21082, 2125, 2]
 // Exports: openSafetyFlow
 
-// Module 20860 (openSafetyFlow)
+// Module 21079 (openSafetyFlow)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserRequiredActionStore from "UserRequiredActionStore" /* 5031 */;
+import UserRequiredActionStore from "UserRequiredActionStore" /* 5086 */;
 import size from "module_2" /* 2 */;
 
 let c6;
@@ -22,9 +22,7 @@ let obj = function _openSafetyFlow() {
     let requiredAction;
     function getInitialScreenForTask(task_type) {
       let UPDATE_APP;
-      if (task_type.task_type === closure_1_0(task[3]).TaskType.AGE_VERIFICATION) {
-        UPDATE_APP = tmp(tmp2[3]).SafetyFlowScreens.AGE_VERIFICATION;
-      } else if (task_type.task_type === closure_1_0(task[3]).TaskType.PARENTAL_CONSENT_CONNECTION) {
+      if (task_type.task_type === closure_1_0(task[3]).TaskType.PARENTAL_CONSENT_CONNECTION) {
         UPDATE_APP = tmp(tmp2[3]).SafetyFlowScreens.PARENTAL_CONSENT_CONNECTION;
       } else if (task_type.task_type === closure_1_0(task[3]).TaskType.APP_STORE_PARENTAL_REVOCATION) {
         UPDATE_APP = tmp(tmp2[3]).SafetyFlowScreens.APP_STORE_PARENTAL_REVOCATION;
@@ -89,7 +87,7 @@ let obj = function _openSafetyFlow() {
       } else {
         c5 = 0;
         c7 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let task;
@@ -107,7 +105,7 @@ let obj = function _openSafetyFlow() {
           if (null == task) {
             c5 = 0;
             c7 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           } else {
             const obj20 = closure_131_0(closure_131_2[7]);
             if (!obj20.isAppStoreConsentReinstatementEnabledForSession()) {
@@ -150,7 +148,7 @@ let obj = function _openSafetyFlow() {
         if (null == value) {
           c5 = 0;
           c7 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       }
       let initialScreen = getInitialScreenForTask(task);

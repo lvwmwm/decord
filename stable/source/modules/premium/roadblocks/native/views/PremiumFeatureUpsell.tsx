@@ -1,27 +1,27 @@
-// Module ID: 11061
-// Function ID: 11062
+// Module ID: 11157
+// Function ID: 11158
 // Name: PremiumFeatureUpsell
-// Dependencies: [19, 17, 5398, 1391, 1071, 5991, 21, 9959, 2179, 1113, 5188, 575, 9922, 10022, 1258, 9956, 10003, 1188, 11062, 10005, 5710, 8690, 5737, 1091, 5721, 5727, 7612, 11063, 8848, 1658, 8687, 2]
+// Dependencies: [19, 17, 5449, 1391, 1071, 6043, 21, 10034, 2180, 1113, 5244, 575, 9995, 10095, 10139, 1258, 10031, 10076, 1188, 11158, 10078, 5762, 8765, 5789, 1091, 5773, 5779, 7667, 11159, 8923, 1659, 8762, 2]
 // Exports: default
 
-// Module 11061 (PremiumFeatureUpsell)
+// Module 11157 (PremiumFeatureUpsell)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import PremiumUtils from "PremiumUtils" /* 2179 */;
-import spring_spring from "spring/spring" /* 5721 */;
-import springPresets from "springPresets" /* 5727 */;
-import LinearGradientDefault from "LinearGradient" /* 5737 */;
-import ColorConstants from "ColorConstants" /* 5991 */;
-import openPremiumUpsellActionSheetDefault from "openPremiumUpsellActionSheet" /* 9956 */;
-import EntitlementFeatureNames from "EntitlementFeatureNames" /* 9959 */;
+import PremiumUtils from "PremiumUtils" /* 2180 */;
+import spring_spring from "spring/spring" /* 5773 */;
+import springPresets from "springPresets" /* 5779 */;
+import LinearGradientDefault from "LinearGradient" /* 5789 */;
+import ColorConstants from "ColorConstants" /* 6043 */;
+import openPremiumUpsellActionSheetDefault from "openPremiumUpsellActionSheet" /* 10031 */;
+import EntitlementFeatureNames from "EntitlementFeatureNames" /* 10034 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5398 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5188 */;
+import createStyles from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -42,9 +42,10 @@ function PremiumFeatureUpsellPill(featureName) {
   let formatResult;
   let items1;
   let items2;
+  let obj7;
   let showShadow;
   let stringResult;
-  let tmpResult3;
+  let tmpResult5;
   featureName = featureName.featureName;
   ({ analyticsLocation: importDefault, showShadow } = featureName);
   if (showShadow === undefined) {
@@ -66,7 +67,9 @@ function PremiumFeatureUpsellPill(featureName) {
   let obj2 = featureName(useTier0UpsellContent[13]);
   const result = obj2.isExpressionPickerUpsellFeature(featureName);
   let c4 = result;
-  const tmp8 = useTier0UpsellContent ? closure_8.TIER_0 : closure_8.TIER_2;
+  const tmp7 = useTier0UpsellContent && featureName === tmp(tmp2[7]).EntitlementFeatureNames.INCREASED_FILE_UPLOAD_SIZE;
+  let tmpResult = tmp(tmp2[14]);
+  const tmp10 = useTier0UpsellContent ? tmp9.TIER_0 : tmp9.TIER_2;
   const fn = () => {
     let tmp3 = featureName === EntitlementFeatureNames.EntitlementFeatureNames.STICKERS_EVERYWHERE;
     const tmp = featureName;
@@ -80,74 +83,72 @@ function PremiumFeatureUpsellPill(featureName) {
     }
     openPremiumUpsellActionSheetDefault(tmp);
   };
-  let tmpResult = tmp(tmp2[8]);
-  const premiumTypeDisplayName = tmpResult.getPremiumTypeDisplayName(tmp8);
+  const isEclairRaisedForViewer = tmpResult.useIsEclairRaisedForViewer("PremiumFeatureUpsell", { showEclairUploadLimit: tmp7 });
+  const tmpResult4 = tmp(tmp2[8]);
+  const premiumTypeDisplayName = tmpResult4.getPremiumTypeDisplayName(tmp10);
   if (tmp(tmp2[7]).EntitlementFeatureNames.SOUNDBOARD_EVERYWHERE === featureName) {
-    const intl5 = tmp(tmp2[9]).intl;
-    const obj3 = { nitroTierName: premiumTypeDisplayName, onClick: fn };
-    formatResult = intl5.format(tmp(tmp2[9]).t["tw/SSq"], obj3);
-  } else if (tmp(tmp2[7]).EntitlementFeatureNames.EMOJIS_EVERYWHERE === featureName) {
     const intl4 = tmp(tmp2[9]).intl;
-    const obj4 = { nitroTierName: premiumTypeDisplayName, onClick: fn };
-    formatResult = intl4.format(tmp(tmp2[9]).t.gMVjeS, obj4);
-  } else if (tmp(tmp2[7]).EntitlementFeatureNames.STICKERS_EVERYWHERE === featureName) {
+    const obj3 = { nitroTierName: premiumTypeDisplayName, onClick: fn };
+    formatResult = intl4.format(tmp(tmp2[9]).t["tw/SSq"], obj3);
+  } else if (tmp(tmp2[7]).EntitlementFeatureNames.EMOJIS_EVERYWHERE === featureName) {
     const intl3 = tmp(tmp2[9]).intl;
-    const obj5 = { nitroTierName: premiumTypeDisplayName, onClick: fn };
-    formatResult = intl3.format(tmp(tmp2[9]).t.eontIh, obj5);
-  } else if (tmp(tmp2[7]).EntitlementFeatureNames.INCREASED_FILE_UPLOAD_SIZE === featureName) {
+    const obj4 = { nitroTierName: premiumTypeDisplayName, onClick: fn };
+    formatResult = intl3.format(tmp(tmp2[9]).t.gMVjeS, obj4);
+  } else if (tmp(tmp2[7]).EntitlementFeatureNames.STICKERS_EVERYWHERE === featureName) {
     const intl2 = tmp(tmp2[9]).intl;
-    const format = intl2.format;
-    const obj6 = { maxFileSize: tmpResult3.getMaxFileSizeForPremiumType(tmp8), nitroTierName: premiumTypeDisplayName, onClick: fn };
+    const obj5 = { nitroTierName: premiumTypeDisplayName, onClick: fn };
+    formatResult = intl2.format(tmp(tmp2[9]).t.eontIh, obj5);
+  } else if (tmp(tmp2[7]).EntitlementFeatureNames.INCREASED_FILE_UPLOAD_SIZE === featureName) {
+    const intl = tmp(tmp2[9]).intl;
+    const format = intl.format;
+    const obj6 = { maxFileSize: tmpResult5.getMaxFileSizeForPremiumType(tmp10, obj7), nitroTierName: premiumTypeDisplayName, onClick: fn };
     const zzyLEK = tmp(tmp2[9]).t.zzyLEK;
-    tmpResult3 = tmp(tmp2[8]);
+    obj7 = { isEclairUploadLimitRaised: isEclairRaisedForViewer };
+    tmpResult5 = tmp(tmp2[8]);
     formatResult = format(zzyLEK, obj6);
   } else if (tmp(tmp2[7]).EntitlementFeatureNames.STREAM_HIGH_QUALITY === featureName) {
-    const intl = tmp(tmp2[9]).intl;
-    const obj7 = { nitroTierName: premiumTypeDisplayName, onClick: fn };
-    formatResult = intl.format(tmp(tmp2[9]).t.lyxfbj, obj7);
-  } else if (tmp(tmp2[7]).EntitlementFeatureNames.APP_ICONS === featureName) {
-    const intl7 = tmp(tmp2[9]).intl;
-    const obj8 = { onClick: fn };
-    formatResult = intl7.format(tmp(tmp2[9]).t.x2dQxN, obj8);
+    const intl6 = tmp(tmp2[9]).intl;
+    const obj8 = { nitroTierName: premiumTypeDisplayName, onClick: fn };
+    formatResult = intl6.format(tmp(tmp2[9]).t.lyxfbj, obj8);
   }
-  const tmp12 = require("usePremiumFeatureUpsellGetNitro");
-  const tmpResult4 = tmp(tmp2[13]);
-  const tmp12Result = tmp12(useTier0UpsellContent, onViewAllPerks, tmpResult4.getAnalyticsPage(featureName));
-  loading = tmp12Result.loading;
+  const tmp14 = require("usePremiumFeatureUpsellGetNitro");
+  const tmpResult6 = tmp(tmp2[13]);
+  const tmp14Result = tmp14(useTier0UpsellContent, onViewAllPerks, tmpResult6.getAnalyticsPage(featureName));
+  loading = tmp14Result.loading;
   let items = [tmp5.container, , ];
-  const onPress = tmp12Result.onPress;
-  const tmp11 = importDefault;
+  const onPress = tmp14Result.onPress;
+  const tmp13 = importDefault;
   if (showShadow) {
     showShadow = tmp5.containerShadow;
   }
   const obj9 = { style: items, children: items2 };
   items[1] = showShadow;
   items[2] = style;
-  let tmp17Result = !result;
+  let tmp19Result = !result;
   const obj10 = { style: tmp5.labelContainer, children: items1 };
-  if (tmp17Result) {
-    const obj11 = { source: tmp11(useTier0UpsellContent ? tmp2[18] : tmp2[19]), style: tmp5.nitroWheel, disableColor: true };
-    const Icon = tmp(tmp2[17]).Icon;
-    tmp17Result = closure_12(Icon, obj11);
+  if (tmp19Result) {
+    const obj11 = { source: tmp13(useTier0UpsellContent ? tmp2[19] : tmp2[20]), style: tmp5.nitroWheel, disableColor: true };
+    const Icon = tmp(tmp2[18]).Icon;
+    tmp19Result = closure_12(Icon, obj11);
   }
-  items1 = [tmp17Result, ];
+  items1 = [tmp19Result, ];
   const obj12 = { style: tmp5.text, variant: "body-sm/medium", children: formatResult };
-  items1[1] = closure_12(tmp(tmp2[20]).Text, obj12);
+  items1[1] = closure_12(tmp(tmp2[21]).Text, obj12);
   items2 = [closure_13(loading, obj10), ];
   const obj13 = {
     disabled: loading,
     shrink: true,
     style: tmp5.button,
-    size: tmp(tmp2[17]).ButtonSizes.XSMALL,
+    size: tmp(tmp2[18]).ButtonSizes.XSMALL,
     onPress,
     text: stringResult,
-    color: tmp(tmp2[17]).ButtonColors.GREEN,
+    color: tmp(tmp2[18]).ButtonColors.GREEN,
     renderIcon() {
       let items;
       let tmpResult;
       if (c4) {
         const obj2 = { size: "xxs", color: nativeDefault.colors.WHITE, style: items };
-        const NitroWheelIcon = tmp2(8690).NitroWheelIcon;
+        const NitroWheelIcon = tmp2(8765).NitroWheelIcon;
         items = [closure_3.nitroWheelIcon, loading && closure_3.nitroWheelDisabled];
         tmpResult = tmp(NitroWheelIcon, obj2);
       } else {
@@ -169,17 +170,17 @@ function PremiumFeatureUpsellPill(featureName) {
       return authStore2(tmp2, obj);
     }
   };
-  const ShinyButton = tmp(tmp2[17]).ShinyButton;
-  const intl6 = tmp(tmp2[9]).intl;
-  const string = intl6.string;
+  const ShinyButton = tmp(tmp2[18]).ShinyButton;
+  const intl5 = tmp(tmp2[9]).intl;
+  const string = intl5.string;
   const t = tmp(tmp2[9]).t;
-  const tmp18 = closure_12;
+  const tmp20 = closure_12;
   if (useTier0UpsellContent) {
     stringResult = string(t.cM8bbx);
   } else {
     stringResult = string(t["8x0jKT"]);
   }
-  items2[1] = tmp18(ShinyButton, obj13);
+  items2[1] = tmp20(ShinyButton, obj13);
   return closure_13(loading, obj9);
 }
 ({ StyleSheet: closure_4, View: hasOwnProperty } = react_native);
@@ -243,17 +244,17 @@ export default function PremiumFeatureUpsell(shouldShow) {
   let analyticsLocations;
   let _location;
   const ref = _location.useRef(false);
-  analyticsLocations = ref(analyticsLocations[26])().analyticsLocations;
-  let obj = merged(analyticsLocations[27]);
+  analyticsLocations = ref(analyticsLocations[27])().analyticsLocations;
+  let obj = merged(analyticsLocations[28]);
   _location = obj.useAnalyticsContext().location;
-  const tmp3 = ref(analyticsLocations[28])(shouldShow);
+  const tmp3 = ref(analyticsLocations[29])(shouldShow);
   let closure_4 = tmp3;
   const items = [ref, _location, analyticsLocations, tmp3, merged.featureName];
   const callback = _location.useCallback((arg0, style) => {
     let obj2;
     const obj = { style, children: closure_1_12(PremiumFeatureUpsellPill, obj2) };
     obj2 = {};
-    const View = ref(analyticsLocations[29]).View;
+    const View = ref(analyticsLocations[30]).View;
     merged = Object.assign(arg0);
     return closure_1_12(View, obj);
   }, []);
@@ -280,8 +281,6 @@ export default function PremiumFeatureUpsell(shouldShow) {
         STREAM_QUALITY_UPSELL = constants.STICKERS_EVERYWHERE_INLINE_UPSELL;
       } else if (EntitlementFeatureNames.EntitlementFeatureNames.INCREASED_FILE_UPLOAD_SIZE === featureName) {
         STREAM_QUALITY_UPSELL = constants.LARGER_FILE_UPLOAD_INLINE_UPSELL;
-      } else if (EntitlementFeatureNames.EntitlementFeatureNames.APP_ICONS === featureName) {
-        STREAM_QUALITY_UPSELL = constants.APP_ICON_INLINE_UPSELL;
       } else if (EntitlementFeatureNames.EntitlementFeatureNames.STREAM_HIGH_QUALITY === featureName) {
         STREAM_QUALITY_UPSELL = constants.STREAM_QUALITY_UPSELL;
       }
@@ -297,7 +296,7 @@ export default function PremiumFeatureUpsell(shouldShow) {
   }, items);
   let tmp8;
   const tmp6 = closure_12;
-  const tmp7 = ref(analyticsLocations[30]);
+  const tmp7 = ref(analyticsLocations[31]);
   if (tmp3) {
     tmp8 = merged;
   }

@@ -1,13 +1,13 @@
-// Module ID: 12230
-// Function ID: 12231
+// Module ID: 12350
+// Function ID: 12351
 // Name: gameOrganizationAccountLinkStatus
-// Dependencies: [2170, 7554, 7617, 504, 2]
+// Dependencies: [2171, 7609, 7672, 504, 2]
 // Exports: useGameOrganizationAccountLinkStatus
 
-// Module 12230 (gameOrganizationAccountLinkStatus)
-import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 7554 */;
-import useAuthorizationApp from "useAuthorizationApp" /* 7617 */;
-import ApplicationStore from "ApplicationStore" /* 2170 */;
+// Module 12350 (gameOrganizationAccountLinkStatus)
+import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 7609 */;
+import useAuthorizationApp from "useAuthorizationApp" /* 7672 */;
+import ApplicationStore from "ApplicationStore" /* 2171 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -59,14 +59,14 @@ const FetchState = AuthorizedAppsStore2.FetchState;
 const result = size.fileFinishedImporting("modules/game_organization_invites/gameOrganizationAccountLinkStatus.tsx");
 
 export { getGameOrganizationAccountLinkStatus };
-export function useGameOrganizationAccountLinkStatus(id) {
-  _require = id;
+export function useGameOrganizationAccountLinkStatus(id2) {
+  _require = id2;
   const items = [ApplicationStore, AuthorizedAppsStore];
-  const items1 = [id];
+  const items1 = [id2];
   const obj = require("get initialized");
   return obj.useStateFromStores(items, () => {
     let str = "loading";
-    if (null != id) {
+    if (null != id2) {
       str = getGameOrganizationAccountLinkStatus(tmp, ApplicationStore, AuthorizedAppsStore);
     }
     return str;

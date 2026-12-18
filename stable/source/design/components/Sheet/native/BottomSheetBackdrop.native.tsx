@@ -1,17 +1,17 @@
-// Module ID: 7604
-// Function ID: 7605
+// Module ID: 7659
+// Function ID: 7660
 // Name: Sheet/BottomSheetBackdrop
-// Dependencies: [19, 21, 5188, 6941, 6969, 1711, 1658, 5694, 2]
+// Dependencies: [19, 21, 5244, 6996, 7024, 1712, 1659, 5746, 2]
 
-// Module 7604 (Sheet/BottomSheetBackdrop)
+// Module 7659 (Sheet/BottomSheetBackdrop)
 import Fragment from "Fragment" /* 21 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import _mod1711 from "module_1711" /* 1711 */;
-import Backdrop from "Backdrop" /* 5694 */;
-import BottomSheetModal from "BottomSheetModal" /* 6941 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6969 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import _mod1712 from "module_1712" /* 1712 */;
+import Backdrop from "Backdrop" /* 5746 */;
+import BottomSheetModal from "BottomSheetModal" /* 6996 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5188 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -72,7 +72,7 @@ const memoResult = react.memo(function BottomSheetBackdropComponent(opacity) {
   let items1 = [closure_5, , ];
   const onEnd = Gesture.Tap().onEnd;
   Gesture.Tap();
-  items1[1] = _mod1711.scheduleOnRN;
+  items1[1] = _mod1712.scheduleOnRN;
   items1[2] = callback;
   let c0;
   let c1;
@@ -89,9 +89,9 @@ const memoResult = react.memo(function BottomSheetBackdropComponent(opacity) {
   BottomSheetBackdropNativeTsx1.__initData = tmp7;
   const items3 = [closure_6, , , , , ];
   const onEndResult = onEnd(BottomSheetBackdropNativeTsx1);
-  const useAnimatedStyle = _mod1658.useAnimatedStyle;
-  _mod1658;
-  items3[1] = _mod1658.interpolate;
+  const useAnimatedStyle = _mod1659.useAnimatedStyle;
+  _mod1659;
+  items3[1] = _mod1659.interpolate;
   items3[2] = animatedIndex;
   items3[3] = num3;
   items3[4] = num2;
@@ -127,7 +127,7 @@ const memoResult = react.memo(function BottomSheetBackdropComponent(opacity) {
   const tmp20 = jsx;
   if ("none" !== str) {
     const obj3 = { gesture: onEndResult, children: tmp21 };
-    tmp20Result = tmp20(tmp2(6969).GestureDetector, obj3);
+    tmp20Result = tmp20(tmp2(7024).GestureDetector, obj3);
   }
   return tmp20Result;
 });

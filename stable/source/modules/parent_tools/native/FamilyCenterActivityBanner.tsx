@@ -1,35 +1,37 @@
-// Module ID: 16805
-// Function ID: 16806
+// Module ID: 16952
+// Function ID: 16953
 // Name: FamilyCenterActivityBanner
-// Dependencies: [19, 17, 21, 5188, 8278, 12502, 16806, 575, 12501, 1113, 2876, 5906, 16813, 16814, 5710, 2]
+// Dependencies: [19, 17, 21, 16953, 16954, 16955, 16956, 5244, 8346, 12613, 16957, 575, 12612, 1113, 2881, 5958, 6957, 5762, 2]
 // Exports: default
 
-// Module 16805 (FamilyCenterActivityBanner)
+// Module 16952 (FamilyCenterActivityBanner)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
-import _modDef2876 from "module_2876" /* 2876 */;
-import Text_Text from "Text/Text" /* 5710 */;
-import FastImageDefault from "FastImage" /* 5906 */;
-import useUserLinks from "useUserLinks" /* 8278 */;
-import useAgeSpecificText3 from "useAgeSpecificText" /* 12501 */;
-import useIsParentExperienceDefault from "useIsParentExperience" /* 12502 */;
+import _modDef2881 from "module_2881" /* 2881 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import FastImageDefault from "FastImage" /* 5958 */;
+import react_native2 from "react-native" /* 6957 */;
+import useUserLinks from "useUserLinks" /* 8346 */;
+import useAgeSpecificText3 from "useAgeSpecificText" /* 12612 */;
+import useIsParentExperienceDefault from "useIsParentExperience" /* 12613 */;
+import _modDef16953 from "module_16953" /* 16953 */;
+import _modDef16954 from "module_16954" /* 16954 */;
+import _modDef16955 from "module_16955" /* 16955 */;
+import _modDef16956 from "module_16956" /* 16956 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5188 */;
-import size from "module_2" /* 2 */;
+import createStyles_mod from "createStyles" /* 5244 */;
+import size_mod from "module_2" /* 2 */;
 
 let closure_4;
 let hasOwnProperty;
-let obj2;
-let obj3;
-let obj4;
 let tmp2;
-const FamilyCenterBannerButton = tmp2(16806);
+const FamilyCenterBannerButton = tmp2(16957);
 function FamilyCenterActivityBannerButton() {
   let tmp2Result;
-  const tmp = closure_6();
-  const obj = useUserLinks;
+  const tmp = closure_8();
+  obj = useUserLinks;
   const hasActiveLinks = obj.useHasActiveLinks();
   const tmp5 = useIsParentExperienceDefault();
   let tmp7Result = null;
@@ -47,49 +49,74 @@ function FamilyCenterActivityBannerButton() {
 }
 const View = react_native.View;
 ({ jsx: closure_4, jsxs: hasOwnProperty } = Fragment);
+let obj = { 1: null, 2: null, 3: null };
+let obj2 = { uri: _modDef16953 };
+obj[1] = obj2;
+let obj3 = { uri: _modDef16953 };
+obj[2] = obj3;
+let obj4 = { uri: _modDef16954 };
+obj[3] = obj4;
+let obj5 = { 1: null, 2: { uri: _modDef16955 }, 3: null };
+({ uri: _modDef16955 });
+obj5[2] = { uri: _modDef16955 };
+({ uri: _modDef16955 });
+obj5[3] = { uri: _modDef16956 };
+({ uri: _modDef16956 });
 let createStyles = createStyles_mod;
-let closure_6 = createStyles.createStyles({ container: { width: "100%" } });
+let closure_8 = createStyles.createStyles({ container: { width: "100%" } });
 createStyles = createStyles_mod;
-let obj = { container: obj2, art: obj3, header: obj4, description: { textAlign: "center" } };
-obj2 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, marginTop: 16, padding: 24, alignItems: "center", borderRadius: nativeDefault.radii.md, elevation: 2 };
 createStyles = createStyles.createStyles;
-obj3 = { maxWidth: 243, maxHeight: 119, marginBottom: nativeDefault.space.PX_8 };
-obj4 = { marginBottom: nativeDefault.space.PX_8, textAlign: "center" };
-let closure_8 = createStyles(obj);
+const obj9 = { container: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, marginTop: 16, padding: 24, alignItems: "center", borderRadius: nativeDefault.radii.md, elevation: 2 }, art: { maxWidth: 243, maxHeight: 119, marginBottom: nativeDefault.space.PX_8 }, header: { marginBottom: nativeDefault.space.PX_8, textAlign: "center" }, description: { textAlign: "center" } };
+({ backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, marginTop: 16, padding: 24, alignItems: "center", borderRadius: nativeDefault.radii.md, elevation: 2 });
+({ maxWidth: 243, maxHeight: 119, marginBottom: nativeDefault.space.PX_8 });
+({ marginBottom: nativeDefault.space.PX_8, textAlign: "center" });
+let closure_10 = createStyles(obj9);
+let size = size_mod;
 const result = size.fileFinishedImporting("modules/parent_tools/native/FamilyCenterActivityBanner.tsx");
 
 export default function FamilyCenterActivityBanner() {
   let items;
-  const tmp3 = useIsParentExperienceDefault();
-  const tmp4 = closure_8();
-  const obj = useUserLinks;
+  let num;
+  let num2;
+  const tmp2 = useIsParentExperienceDefault();
+  const tmp3 = closure_10();
+  obj = useUserLinks;
   const hasMaxConnections = obj.useHasMaxConnections();
   const useAgeSpecificText = useAgeSpecificText3.useAgeSpecificText;
   useAgeSpecificText3;
   const intl = intl5.intl;
-  const stringResult = intl.string(_modDef2876["T7GyW+"]);
+  const stringResult = intl.string(_modDef2881["T7GyW+"]);
   const intl2 = intl5.intl;
-  const ageSpecificText = useAgeSpecificText(stringResult, intl2.string(_modDef2876.goKE2b));
+  const ageSpecificText = useAgeSpecificText(stringResult, intl2.string(_modDef2881.goKE2b));
   const useAgeSpecificText2 = useAgeSpecificText3.useAgeSpecificText;
   useAgeSpecificText3;
   const intl3 = intl5.intl;
-  const formatResult = intl3.format(_modDef2876.MXjDSv, { articleLink: "https://support.discord.com/hc/articles/14155060633623" });
+  const formatResult = intl3.format(_modDef2881.MXjDSv, { articleLink: "https://support.discord.com/hc/articles/14155060633623" });
   const intl4 = intl5.intl;
-  const obj2 = { style: tmp4.container, children: items };
-  const ageSpecificText2 = useAgeSpecificText2(formatResult, intl4.format(_modDef2876.EMCf6j, { articleLink: "https://support.discord.com/hc/articles/14155043715735" }));
-  const obj3 = { source: importDefault(tmp3 ? 16813 : 16814), style: tmp4.art };
-  const tmp16 = FastImageDefault;
-  items = [React3(tmp16, obj3), , , ];
-  const obj4 = { style: tmp4.header, variant: "heading-lg/semibold", children: ageSpecificText };
-  items[1] = React3(Text_Text.Text, obj4);
-  const obj5 = { style: tmp4.description, variant: "body-sm/medium", color: "text-muted", children: ageSpecificText2 };
-  items[2] = React3(Text_Text.Text, obj5);
-  let tmp15Result = null;
-  const tmp13 = hasOwnProperty;
-  const tmp14 = View;
-  if (!hasMaxConnections) {
-    tmp15Result = tmp15(FamilyCenterActivityBannerButton, {});
+  const obj2 = { style: tmp3.container, children: items };
+  const ageSpecificText2 = useAgeSpecificText2(formatResult, intl4.format(_modDef2881.EMCf6j, { articleLink: "https://support.discord.com/hc/articles/14155043715735" }));
+  const tmp15 = FastImageDefault;
+  const obj3 = react_native2;
+  size = { source: obj3.getAssetSource(tmp2 ? obj : obj5), style: tmp3.art, width: num, height: num2 };
+  num = 243;
+  const tmp12 = hasOwnProperty;
+  const tmp13 = View;
+  if (tmp2) {
+    num = 185;
   }
-  items[3] = tmp15Result;
-  return tmp13(tmp14, obj2);
+  num2 = 119;
+  if (tmp2) {
+    num2 = 125;
+  }
+  items = [React3(tmp15, size), , , ];
+  const obj4 = { style: tmp3.header, variant: "heading-lg/semibold", children: ageSpecificText };
+  items[1] = React3(Text_Text.Text, obj4);
+  obj5 = { style: tmp3.description, variant: "body-sm/medium", color: "text-muted", children: ageSpecificText2 };
+  items[2] = React3(Text_Text.Text, obj5);
+  let tmp14Result = null;
+  if (!hasMaxConnections) {
+    tmp14Result = tmp14(FamilyCenterActivityBannerButton, {});
+  }
+  items[3] = tmp14Result;
+  return tmp12(tmp13, obj2);
 };

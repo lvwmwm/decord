@@ -1,20 +1,20 @@
-// Module ID: 18245
-// Function ID: 18246
+// Module ID: 18393
+// Function ID: 18394
 // Name: HappeningNowCardUser
-// Dependencies: [19, 17, 5571, 1389, 17340, 1071, 21, 1188, 5188, 7612, 504, 1258, 5761, 2124, 5244, 9188, 17341, 8829, 2]
+// Dependencies: [19, 17, 5623, 1389, 17483, 1071, 21, 1188, 5244, 7667, 504, 1258, 5813, 2125, 5299, 9262, 17484, 8904, 2]
 
-// Module 18245 (HappeningNowCardUser)
+// Module 18393 (HappeningNowCardUser)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 1188 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import asyncRequire from "asyncRequire" /* 2124 */;
-import HappeningNowConstants from "HappeningNowConstants" /* 17340 */;
+import asyncRequire from "asyncRequire" /* 2125 */;
+import HappeningNowConstants from "HappeningNowConstants" /* 17483 */;
 import react from "react" /* 19 */;
-import PresenceStore from "PresenceStore" /* 5571 */;
+import PresenceStore from "PresenceStore" /* 5623 */;
 import UserStore from "UserStore" /* 1389 */;
-import createStyles from "createStyles" /* 5188 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;
@@ -25,6 +25,7 @@ const LARGE = native.AvatarSizes.LARGE;
 let closure_11 = createStyles.createStyles({ content: { flex: 1, display: "flex", alignItems: "center" } });
 const memoResult = react.memo(function HappeningNowCardUser(index) {
   let activities;
+  let constants;
   let isMobileOnline;
   let isVROnline;
   index = index.index;
@@ -54,7 +55,7 @@ const memoResult = react.memo(function HappeningNowCardUser(index) {
     obj.track(AnalyticEvents.ACTIVITY_CARD_CLICKED, obj2);
     const tmp = dependencyMap;
     if (null != stateFromStores) {
-      const promise = asyncRequire(5761, tmp.paths);
+      const promise = asyncRequire(5813, tmp.paths);
       promise.then((result) => {
         const obj = { userId: localUser.id, localUser, sourceAnalyticsLocations };
         return result.default(obj);

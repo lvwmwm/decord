@@ -1,11 +1,11 @@
-// Module ID: 16369
-// Function ID: 16370
+// Module ID: 16500
+// Function ID: 16501
 // Name: unsupported
-// Dependencies: [1071, 16287, 2]
+// Dependencies: [1071, 16418, 2]
 
-// Module 16369 (unsupported)
+// Module 16500 (unsupported)
 import Constants from "Constants" /* 1071 */;
-import unavailableCommand from "unavailableCommand" /* 16287 */;
+import unavailableCommand from "unavailableCommand" /* 16418 */;
 import size from "module_2" /* 2 */;
 
 let ACCEPT_ACTIVITY_INVITE;

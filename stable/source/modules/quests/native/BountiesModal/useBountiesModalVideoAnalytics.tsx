@@ -1,22 +1,22 @@
-// Module ID: 16972
-// Function ID: 16973
+// Module ID: 17126
+// Function ID: 17127
 // Name: useBountiesModalVideoAnalytics
-// Dependencies: [5, 32, 19, 5535, 1071, 9803, 1271, 9680, 9679, 6059, 16973, 9668, 6061, 9685, 1381, 9636, 9833, 16963, 16974, 5946, 5951, 2]
+// Dependencies: [5, 32, 19, 5588, 1071, 9876, 1271, 9753, 9752, 6111, 17127, 9741, 6113, 9758, 1381, 9710, 9906, 17116, 17128, 5998, 6003, 2]
 // Exports: useBountiesModalVideoAnalytics
 
-// Module 16972 (useBountiesModalVideoAnalytics)
+// Module 17126 (useBountiesModalVideoAnalytics)
 import Constants from "Constants" /* 1071 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 5946 */;
-import MetricEvents from "MetricEvents" /* 5951 */;
-import AdCreativeType from "AdCreativeType" /* 6061 */;
-import AnalyticsActions from "AnalyticsActions" /* 9668 */;
-import VideoQuestUtils from "VideoQuestUtils" /* 9833 */;
-import AdsVideoTypes from "AdsVideoTypes" /* 16963 */;
-import AdsVideoUtils from "AdsVideoUtils" /* 16974 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 5998 */;
+import MetricEvents from "MetricEvents" /* 6003 */;
+import AdCreativeType from "AdCreativeType" /* 6113 */;
+import AnalyticsActions from "AnalyticsActions" /* 9741 */;
+import VideoQuestUtils from "VideoQuestUtils" /* 9906 */;
+import AdsVideoTypes from "AdsVideoTypes" /* 17116 */;
+import AdsVideoUtils from "AdsVideoUtils" /* 17128 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import NetworkStore from "NetworkStore" /* 5535 */;
+import NetworkStore from "NetworkStore" /* 5588 */;
 import size_mod from "module_2" /* 2 */;
 
 let c5, c6, closure_3, set;
@@ -108,6 +108,7 @@ export function useBountiesModalVideoAnalytics(bountyId) {
   let closure_14 = tmp7[1];
   const items1 = [first];
   const layoutEffect1 = flag.useLayoutEffect(() => {
+    let constants;
     const tmp = bountyId(rewardDurationMs[10]);
     let obj = {
       getImpressionId() {
@@ -136,7 +137,7 @@ export function useBountiesModalVideoAnalytics(bountyId) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c4;
@@ -214,7 +215,7 @@ export function useBountiesModalVideoAnalytics(bountyId) {
               trackAdContentEvent(obj8);
               c4 = 0;
               c6 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           }
         } catch (tmp30) {

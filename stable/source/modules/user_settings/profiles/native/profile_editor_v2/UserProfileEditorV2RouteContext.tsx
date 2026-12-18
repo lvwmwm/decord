@@ -1,76 +1,102 @@
-// Module ID: 16458
-// Function ID: 16459
+// Module ID: 16593
+// Function ID: 16594
 // Name: UserProfileEditorV2RouteContext
-// Dependencies: [32, 19, 10372, 1081, 8716, 21, 5983, 14920, 7309, 16459, 2]
+// Dependencies: [32, 19, 10447, 1081, 8791, 21, 6035, 15039, 7364, 16594, 2180, 2]
 // Exports: UserProfileEditorV2RouteProvider
 
-// Module 16458 (UserProfileEditorV2RouteContext)
+// Module 16593 (UserProfileEditorV2RouteContext)
 import Fragment from "Fragment" /* 21 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
-import ContextUtilsDefault from "ContextUtils" /* 5983 */;
-import Constants from "Constants" /* 8716 */;
-import UserProfileEditorV2Route from "UserProfileEditorV2Route" /* 16459 */;
+import ContextUtilsDefault from "ContextUtils" /* 6035 */;
+import Constants from "Constants" /* 8791 */;
+import UserProfileEditorV2Route from "UserProfileEditorV2Route" /* 16594 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10372 */;
+import ProfileCustomizationNavigationStore_mod from "ProfileCustomizationNavigationStore" /* 10447 */;
 import size from "module_2" /* 2 */;
 
-let dependencyMap;
+const require = globalThis.__r;
+let importDefault, redux;
 
-let metroImportAll;
+let c9;
 let tmp4;
-let closure_5 = UserSettingsConstants.ProfileCustomizationSubsection;
-let UserProfileSections = Constants.UserProfileSections;
+let ProfileCustomizationNavigationStore = ProfileCustomizationNavigationStore_mod;
+let closure_6 = UserSettingsConstants.ProfileCustomizationSubsection;
+const UserProfileSections = Constants.UserProfileSections;
 const jsx = Fragment.jsx;
-[metroImportAll, tmp4] = ContextUtilsDefault();
+[c9, tmp4] = ContextUtilsDefault();
 _slicedToArray(ContextUtilsDefault(), 2);
-const result = size.fileFinishedImporting("modules/user_settings/profiles/native/profile_editor_v2/UserProfileEditorV2RouteContext.tsx");
+let result = size.fileFinishedImporting("modules/user_settings/profiles/native/profile_editor_v2/UserProfileEditorV2RouteContext.tsx");
 
 export const useUserProfileEditorV2Route = tmp4;
-export function UserProfileEditorV2RouteProvider(defaultSection) {
+export function UserProfileEditorV2RouteProvider(children) {
+  let canUseGuildStyles;
+  let currentUser;
+  let hasItem;
   let isGuildProfile;
   let navigate;
-  defaultSection = defaultSection.defaultSection;
+  ({ currentUser, defaultSection: require } = children);
+  let isMobileWidgetEditingEnabled;
   let memo;
+  ProfileCustomizationNavigationStore = undefined;
+  let result1;
+  let memo1;
   let route;
-  UserProfileSections = undefined;
-  const children = defaultSection.children;
-  const tmp = memo.useField("subsection") === route.GUILD;
-  dependencyMap = tmp;
-  let obj = defaultSection(14920);
-  const isMobileWidgetEditingEnabled = obj.useIsMobileWidgetEditingEnabled("ProfileCustomizationSettingScreenV2");
-  let obj2 = defaultSection(7309);
+  redux = undefined;
+  children = children.children;
+  const tmp = ProfileCustomizationNavigationStore.useField("subsection") === result1.GUILD;
+  importDefault = tmp;
+  let obj = require("MobileWidgetEditingExperiment");
+  isMobileWidgetEditingEnabled = obj.useIsMobileWidgetEditingEnabled("ProfileCustomizationSettingScreenV2");
+  let obj2 = require("useSettingNavigationRoute");
   const params = obj2.useSettingNavigationRoute().params;
   let initialTab;
   if (params != null) {
     initialTab = params.initialTab;
   }
   const items = [tmp, isMobileWidgetEditingEnabled];
-  memo = initialTab.useMemo(() => {
+  const obj3 = memo;
+  memo = memo.useMemo(() => {
     const obj = UserProfileEditorV2Route;
     const obj2 = { isGuildProfile, isWidgetEditingEnabled: isMobileWidgetEditingEnabled };
     return obj.getAvailableContentTabs(obj2);
   }, items);
-  const tmp4 = isMobileWidgetEditingEnabled(initialTab.useState(() => {
+  const obj5 = require("PremiumUtils");
+  const result = obj5.canUsePremiumGuildMemberProfile(currentUser);
+  ProfileCustomizationNavigationStore = result;
+  const obj6 = require("PremiumUtils");
+  result1 = obj6.canUsePremiumProfileCustomization(currentUser);
+  const items1 = [tmp, result, result1];
+  memo1 = memo.useMemo(() => {
+    const obj = UserProfileEditorV2Route;
+    const obj2 = { isGuildProfile, canUseGuildStyles, canUsePremiumProfileCustomization: result1 };
+    return obj.getUserProfileEditorNavModel(obj2);
+  }, items1);
+  const tmp8 = initialTab(memo.useState(() => {
     let obj;
     if (null != initialTab) {
       obj = { section: "content", tab: tmp };
       const obj2 = { section: "content", tab: tmp };
-    } else if ("styles" === defaultSection) {
+    } else if ("styles" === require) {
       obj = { section: "styles" };
     } else {
       obj = { section: "content", tab: UserProfileSections.MAIN };
     }
     return obj;
   }), 2);
-  route = tmp4[0];
-  UserProfileSections = tmp6;
-  const obj3 = initialTab;
-  const tmp7 = "content" !== route.section || memo.includes(route.tab);
-  if (!tmp7) {
-    const obj4 = { section: "content", tab: UserProfileSections.MAIN };
-    tmp4[1](obj4);
+  route = tmp8[0];
+  redux = tmp10;
+  if ("styles" === route.section) {
+    const sections = memo1.sections;
+    hasItem = sections.includes("styles");
+  } else {
+    hasItem = memo.includes(route.tab);
   }
-  const items1 = [route, memo];
-  return <redux.Provider value={obj3.useMemo(() => ({ route, availableTabs: memo, navigate }), items1)}>{children}</redux.Provider>;
+  if (!hasItem) {
+    const obj4 = { section: "content", tab: memo1.MAIN };
+    tmp8[1](obj4);
+  }
+  const items2 = [route, memo, memo1];
+  const obj7 = { value: obj3.useMemo(() => ({ route, availableTabs: memo, navModel: memo1, navigate }), items2), children };
+  return route(redux.Provider, obj7);
 }

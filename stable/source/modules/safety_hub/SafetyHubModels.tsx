@@ -1,9 +1,9 @@
-// Module ID: 7984
-// Function ID: 7985
+// Module ID: 8047
+// Function ID: 8048
 // Name: SafetyHubModels
 // Dependencies: [2]
 
-// Module 7984 (SafetyHubModels)
+// Module 8047 (SafetyHubModels)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/safety_hub/SafetyHubModels.tsx");

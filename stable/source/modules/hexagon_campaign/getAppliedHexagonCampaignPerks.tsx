@@ -1,14 +1,14 @@
-// Module ID: 17040
-// Function ID: 17041
+// Module ID: 19996
+// Function ID: 19997
 // Name: getAppliedHexagonCampaignPerks
-// Dependencies: [5212, 1193, 1389, 5213, 1196, 5216, 5247, 2]
+// Dependencies: [5268, 1193, 1389, 5269, 1196, 5272, 5302, 2]
 // Exports: getAppliedHexagonCampaignPerks, getHexagonCampaignClientThemeSystemThemes, isHexagonCampaignClientThemeApplied, isHexagonCampaignDisplayNameStyleApplied
 
-// Module 17040 (getAppliedHexagonCampaignPerks)
+// Module 19996 (getAppliedHexagonCampaignPerks)
 import ThemeConstants from "ThemeConstants" /* 1196 */;
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5213 */;
-import isPerModeThemingActive from "isPerModeThemingActive" /* 5247 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5212 */;
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5269 */;
+import isPerModeThemingActive from "isPerModeThemingActive" /* 5302 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5268 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
@@ -16,8 +16,8 @@ import size from "module_2" /* 2 */;
 let syncedClientTheme;
 
 let tmp;
-const HexagonCampaignUtils = tmp(5216);
-const f112704 = (item) => {
+const HexagonCampaignUtils = tmp(5272);
+const f121324 = (item) => {
   const isHexagonCampaignClientThemePreset = HexagonCampaignUtils.isHexagonCampaignClientThemePreset;
   HexagonCampaignUtils;
   syncedClientTheme = syncedClientTheme.getSyncedClientTheme(item);
@@ -34,7 +34,7 @@ const result = size.fileFinishedImporting("modules/hexagon_campaign/getAppliedHe
 export function getHexagonCampaignClientThemeSystemThemes() {
   const items = [, ];
   ({ LIGHT: arr[0], DARK: arr[1] } = SystemTheme);
-  return items.filter(f112704);
+  return items.filter(f121324);
 }
 export function isHexagonCampaignClientThemeApplied() {
   let tmp7;
@@ -42,7 +42,7 @@ export function isHexagonCampaignClientThemeApplied() {
   if (obj.isPerModeThemingActive()) {
     const items = [, ];
     ({ LIGHT: arr[0], DARK: arr[1] } = SystemTheme);
-    tmp7 = items.filter(f112704).length > 0;
+    tmp7 = items.filter(f121324).length > 0;
   } else {
     const gradientPreset = ClientThemesBackgroundStore.gradientPreset;
     let id;

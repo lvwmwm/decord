@@ -1,14 +1,14 @@
-// Module ID: 8402
-// Function ID: 8403
+// Module ID: 8469
+// Function ID: 8470
 // Name: EmojiColorUtils
-// Dependencies: [5185, 5186, 671, 5144, 2]
+// Dependencies: [5241, 5242, 671, 5200, 2]
 // Exports: buildEmojiColorPalette
 
-// Module 8402 (EmojiColorUtils)
+// Module 8469 (EmojiColorUtils)
 import _modDef671 from "module_671" /* 671 */;
-import EmojiUtilsPlatformedDefault from "EmojiUtilsPlatformed" /* 5144 */;
-import ColorUtils from "ColorUtils" /* 5185 */;
-import utils_ColorDefault from "utils/Color" /* 5186 */;
+import EmojiUtilsPlatformedDefault from "EmojiUtilsPlatformed" /* 5200 */;
+import ColorUtils from "ColorUtils" /* 5241 */;
+import utils_ColorDefault from "utils/Color" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 function buildPlatformedThemedEmojiColorPalette(shouldProcessMobileColors) {

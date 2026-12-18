@@ -1,18 +1,18 @@
-// Module ID: 7681
-// Function ID: 7682
+// Module ID: 7737
+// Function ID: 7738
 // Name: ConjureUtils
-// Dependencies: [2170, 5118, 5059, 5120, 5221, 1071, 5373, 5575, 7682, 2]
+// Dependencies: [2171, 5174, 5115, 5176, 5276, 1071, 5424, 5627, 7738, 2]
 // Exports: canAccessConjure, canStartConjureProject, conjureSettingChannels, conjureSettingsGuildId, eligibleConjureGuilds, findConjureChannelId, getConjureProjectAccessSettings, hasEligibleConjureGuild, isConjureChannelCandidate, isConjureGuildEligible, isConjureProjectInGuild, resolveConjureWorkspaceGuildId, useCanAccessConjure, useIsConjureChannelCandidate
 
-// Module 7681 (ConjureUtils)
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5373 */;
-import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5575 */;
-import useAppChannelApplication from "useAppChannelApplication" /* 7682 */;
-import ApplicationStore from "ApplicationStore" /* 2170 */;
-import GuildChannelStore_mod from "GuildChannelStore" /* 5118 */;
-import GuildStore from "GuildStore" /* 5059 */;
-import PermissionStore from "PermissionStore" /* 5120 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5221 */;
+// Module 7737 (ConjureUtils)
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5424 */;
+import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5627 */;
+import useAppChannelApplication from "useAppChannelApplication" /* 7738 */;
+import ApplicationStore from "ApplicationStore" /* 2171 */;
+import GuildChannelStore_mod from "GuildChannelStore" /* 5174 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -23,12 +23,12 @@ let ChannelTypes;
 let c3;
 let c9;
 let closure_4;
-const f92995 = (guildId) => {
+const f93969 = (guildId) => {
   const obj = ConjureGuildExperiment;
   const obj2 = { guildId: guildId.id, location: _location };
   return obj.isConjureGuildEnabled(obj2);
 };
-const f92996 = (id, id2) => {
+const f93970 = (id, id2) => {
   let num = -1;
   if (id.id >= id2.id) {
     let num2 = 0;
@@ -136,8 +136,8 @@ export function isConjureGuildEligible(guildId, location) {
 }
 export function eligibleConjureGuilds(arr, arg1) {
   let closure_0 = arg1;
-  const found = arr.filter(f92995);
-  return found.sort(f92996);
+  const found = arr.filter(f93969);
+  return found.sort(f93970);
 }
 export function hasEligibleConjureGuild(guildsArray, useIsOwnedConjureApplication) {
   const _location = useIsOwnedConjureApplication;
@@ -165,9 +165,9 @@ export function resolveConjureWorkspaceGuildId(ConjureChatStore) {
   }
   const guildsArray = GuildStore.getGuildsArray();
   _require = ConjureChatStore;
-  const found = guildsArray.filter(f92995);
+  const found = guildsArray.filter(f93969);
   id = undefined;
-  const first = found.sort(f92996)[0];
+  const first = found.sort(f93970)[0];
   if (first != null) {
     id = first.id;
   }

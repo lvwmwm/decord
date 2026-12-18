@@ -1,18 +1,18 @@
-// Module ID: 7963
-// Function ID: 7964
+// Module ID: 8026
+// Function ID: 8027
 // Name: QualtricsActionCreators
-// Dependencies: [32, 5, 7964, 7966, 7967, 7968, 1071, 1287, 572, 1244, 7969, 2]
+// Dependencies: [32, 5, 8027, 8029, 8030, 8031, 1071, 1287, 572, 1244, 8032, 2]
 // Exports: fetchSurveyDetails, fireSurveyAction, submitSurveyResponse
 
-// Module 7963 (QualtricsActionCreators)
+// Module 8026 (QualtricsActionCreators)
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import QualtricsResponseStore from "QualtricsResponseStore" /* 7966 */;
+import QualtricsResponseStore from "QualtricsResponseStore" /* 8029 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SurveyStore from "SurveyStore" /* 7964 */;
-import QualtricsStore from "QualtricsStore" /* 7967 */;
-import QualtricsConstants from "QualtricsConstants" /* 7968 */;
+import SurveyStore from "SurveyStore" /* 8027 */;
+import QualtricsStore from "QualtricsStore" /* 8030 */;
+import QualtricsConstants from "QualtricsConstants" /* 8031 */;
 import size from "module_2" /* 2 */;
 
 let closure_1, closure_2, closure_3, closure_4, closure_5, force_survey_id, state;
@@ -37,7 +37,7 @@ let obj = function _fetchSurveyDetails() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -112,13 +112,14 @@ obj = function _submitSurveyResponse() {
     let c9 = 0;
     let c6 = 0;
     return (async (arg0, value) => {
+      let constants;
       let constants2;
       let obj6;
       let survey;
       let tmp2;
       let tmp27;
-      function parseSurveyResponses(arg0, arg1, arr) {
-        survey = survey.getSurvey(arg0);
+      function parseSurveyResponses(id, arg1, arr) {
+        survey = survey.getSurvey(id);
         if (null == survey) {
           return null;
         } else {
@@ -213,7 +214,7 @@ obj = function _submitSurveyResponse() {
           } else if (arg0 === 2) {
             return { value, done: true };
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -330,6 +331,7 @@ function fireSurveyAction() {
 }
 obj = function _fireSurveyAction() {
   let actionTriggeredSurveyOverride;
+  let constants;
   obj = _asyncToGenerator(async (arg0, metadata) => {
     let body = arg0;
     let c6 = 0;
@@ -354,7 +356,7 @@ obj = function _fireSurveyAction() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -413,7 +415,7 @@ obj = function _fireSurveyAction() {
             c5 = 0;
           }
           c7 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp15) {
           if (0 === c5) {
             c7 = 3;

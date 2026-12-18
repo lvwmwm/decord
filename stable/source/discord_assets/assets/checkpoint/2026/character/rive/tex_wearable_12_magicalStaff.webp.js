@@ -1,8 +1,8 @@
-// Module ID: 12745
-// Function ID: 12746
+// Module ID: 12856
+// Function ID: 12857
 // Dependencies: [2]
 
-// Module 12745
+// Module 12856
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_wearable_12_magicalStaff.webp.js");

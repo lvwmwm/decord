@@ -1,16 +1,16 @@
-// Module ID: 11846
-// Function ID: 11847
+// Module ID: 11961
+// Function ID: 11962
 // Name: useBatchUpdateChannelSettings
-// Dependencies: [19, 7564, 6048, 1071, 572, 504, 7560, 11847, 11844, 2]
+// Dependencies: [19, 7619, 6100, 1071, 572, 504, 7615, 11962, 11959, 2]
 // Exports: default
 
-// Module 11846 (useBatchUpdateChannelSettings)
+// Module 11961 (useBatchUpdateChannelSettings)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7560 */;
+import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7615 */;
 import react from "react" /* 19 */;
-import CategoryCollapseStore from "CategoryCollapseStore" /* 7564 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6048 */;
+import CategoryCollapseStore from "CategoryCollapseStore" /* 7619 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -22,6 +22,7 @@ let result = size.fileFinishedImporting("modules/opt_in_channels/useBatchUpdateC
 export default function useBatchUpdateChannelSettings(guildId) {
   let channelOptedIn;
   let collapsed;
+  let constants;
   _require = guildId;
   let obj = require("get initialized");
   let items = [UserGuildSettingsStore];

@@ -1,22 +1,22 @@
-// Module ID: 14443
-// Function ID: 14444
+// Module ID: 14556
+// Function ID: 14557
 // Name: StageChannelAnimationUtils
-// Dependencies: [1658, 11550, 14288, 1633, 5736, 2]
+// Dependencies: [1659, 11649, 14401, 1634, 5788, 2]
 // Exports: useStageActionBarAnimation
 
-// Module 14443 (StageChannelAnimationUtils)
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import timing_timing from "timing/timing" /* 5736 */;
-import useIsInvitedToSpeakDefault from "useIsInvitedToSpeak" /* 11550 */;
-import StageChannelHeightHooks from "StageChannelHeightHooks" /* 14288 */;
+// Module 14556 (StageChannelAnimationUtils)
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import timing_timing from "timing/timing" /* 5788 */;
+import useIsInvitedToSpeakDefault from "useIsInvitedToSpeak" /* 11649 */;
+import StageChannelHeightHooks from "StageChannelHeightHooks" /* 14401 */;
 import size from "module_2" /* 2 */;
 
 let sum, tmp3, tmp4;
 
 let Easing;
 let obj = { duration: 250, easing: Easing.bezier(0.66, 0, 0.2, 1) };
-Easing = _mod1658.Easing;
+Easing = _mod1659.Easing;
 let closure_4 = { code: "(function StageChannelAnimationUtilsTsx1(){let[isInvited,actionBarHeight,ACTION_BAR_SAFE_AREA_PADDING,safeAreaTop,controlPadding]=this.__closure;return isInvited?actionBarHeight+ACTION_BAR_SAFE_AREA_PADDING+safeAreaTop:controlPadding;})" };
 let closure_5 = { code: "(function StageChannelAnimationUtilsTsx2(){let[withTiming,paddingTop,TIMING_CONFIG]=this.__closure;return{paddingTop:withTiming(paddingTop.get(),TIMING_CONFIG)};})" };
 const result = size.fileFinishedImporting("modules/stage_channels/native/components/StageChannelAnimationUtils.tsx");
@@ -44,7 +44,7 @@ export function useStageActionBarAnimation(channelId, arg1) {
   let c3;
   let c4;
   [tmp5, tmp6, tmp7, tmp8, tmp9, tmp10] = items;
-  const obj2 = _mod1658;
+  const obj2 = _mod1659;
   class StageChannelAnimationUtilsTsx1 {
     constructor() {
       tmp = closure_0;
@@ -65,8 +65,8 @@ export function useStageActionBarAnimation(channelId, arg1) {
   StageChannelAnimationUtilsTsx1.__initData = tmp5;
   const derivedValue = obj2.useDerivedValue(StageChannelAnimationUtilsTsx1);
   const items2 = [closure_5, , , ];
-  const useAnimatedStyle = tmp3(1658).useAnimatedStyle;
-  _mod1658;
+  const useAnimatedStyle = tmp3(1659).useAnimatedStyle;
+  _mod1659;
   items2[1] = timing_timing.withTiming;
   items2[2] = derivedValue;
   items2[3] = obj;

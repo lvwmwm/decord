@@ -1,14 +1,15 @@
-// Module ID: 11897
-// Function ID: 11898
+// Module ID: 12013
+// Function ID: 12014
 // Name: ConversationFocusScreen
-// Dependencies: [19, 11797, 21, 1508, 504, 11898, 2]
+// Dependencies: [19, 8440, 11908, 21, 1509, 504, 12014, 2]
 // Exports: default
 
-// Module 11897 (ConversationFocusScreen)
+// Module 12013 (ConversationFocusScreen)
 import Fragment from "Fragment" /* 21 */;
-import ConversationFocusViewDefault from "ConversationFocusView" /* 11898 */;
+import ConversationFocusViewDefault from "ConversationFocusView" /* 12014 */;
 import react from "react" /* 19 */;
-import SelectedConversationStore from "SelectedConversationStore" /* 11797 */;
+import ConversationStore from "ConversationStore" /* 8440 */;
+import SelectedConversationStore from "SelectedConversationStore" /* 11908 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -21,21 +22,21 @@ export default function ConversationFocusScreen() {
   let isFullFetchPending;
   let messageId;
   let startMessageId;
-  let obj = channelId(1508);
+  let obj = channelId(1509);
   const params = obj.useRoute().params;
   channelId = params.channelId;
   ({ conversationId, messageId } = params);
-  const items = [SelectedConversationStore];
+  const items = [SelectedConversationStore, ConversationStore];
   const items1 = [channelId];
   const obj2 = channelId(504);
-  const messages = obj2.useStateFromStores(items, () => SelectedConversationStore.getHydratedMessages(channelId), items1);
-  const items2 = [SelectedConversationStore];
+  const messages = obj2.useStateFromStores(items, () => ConversationStore.getHydratedMessages(SelectedConversationStore.getSelectedConversationId(channelId)), items1);
+  const items2 = [SelectedConversationStore, ConversationStore];
   const items3 = [channelId];
   const obj3 = channelId(504);
   const stateFromStoresObject = obj3.useStateFromStoresObject(items2, () => {
     let startMessageId;
-    const obj = { fullyHydrated: SelectedConversationStore.isFullyHydrated(channelId), isFullFetchPending: SelectedConversationStore.isConversationFetchPending(channelId, true), startMessageId };
-    const conversation = SelectedConversationStore.getConversation(channelId);
+    const obj = { fullyHydrated: ConversationStore.isFullyHydrated(SelectedConversationStore.getSelectedConversationId(channelId)), isFullFetchPending: ConversationStore.isConversationFetchPending(SelectedConversationStore.getSelectedConversationId(channelId), true), startMessageId };
+    const conversation = ConversationStore.getConversation(SelectedConversationStore.getSelectedConversationId(channelId));
     startMessageId = undefined;
     if (conversation != null) {
       startMessageId = conversation.startMessageId;

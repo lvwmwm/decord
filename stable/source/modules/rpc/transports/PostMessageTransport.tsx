@@ -1,20 +1,20 @@
-// Module ID: 14243
-// Function ID: 14244
+// Module ID: 14356
+// Function ID: 14357
 // Name: PostMessageTransport
-// Dependencies: [5, 32, 5036, 5383, 5868, 1071, 5384, 1088, 14244, 568, 1108, 1258, 5109, 7735, 7783, 7781, 5390, 14245, 7784, 5391, 7731, 2124, 14247, 14248, 2]
+// Dependencies: [5, 32, 5092, 5434, 5920, 1071, 5435, 1088, 14357, 568, 1108, 1258, 5165, 7791, 7843, 7841, 5441, 14358, 7844, 5442, 7787, 2125, 14360, 14361, 2]
 
-// Module 14243 (PostMessageTransport)
+// Module 14356 (PostMessageTransport)
 import _mod568 from "module_568" /* 568 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import FramesConstants from "FramesConstants" /* 5384 */;
-import RPCErrorDefault from "RPCError" /* 7735 */;
-import FrameLaunchTimingManager from "FrameLaunchTimingManager" /* 7783 */;
-import RPCOpcodesDefault from "RPCOpcodes" /* 14244 */;
+import FramesConstants from "FramesConstants" /* 5435 */;
+import RPCErrorDefault from "RPCError" /* 7791 */;
+import FrameLaunchTimingManager from "FrameLaunchTimingManager" /* 7843 */;
+import RPCOpcodesDefault from "RPCOpcodes" /* 14357 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5036 */;
-import FramesStore from "FramesStore" /* 5383 */;
-import Constants_mod from "Constants" /* 5868 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
+import FramesStore from "FramesStore" /* 5434 */;
+import Constants_mod from "Constants" /* 5920 */;
 import Constants_mod2 from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -129,7 +129,7 @@ class PostMessageTransport extends EventEmitter {
       }
     };
     tmp4.rejectOversizedMessage = function rejectOversizedMessage(iframeId, postMessageToWebView) {
-      const logger = closure_0.logger;
+      logger = closure_0.logger;
       logger.warn("Closing iframe " + iframeId.iframeId + ": message over " + metroImportDefault + " characters");
       const obj2 = { code: unpackModuleId.CLOSE_UNSUPPORTED, message: "Payload too large" };
       map1.delete(iframeId.iframeId);
@@ -193,7 +193,7 @@ class PostMessageTransport extends EventEmitter {
           } else if (arg0 === 2) {
             return { value, done: true };
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           let c7;
@@ -351,9 +351,9 @@ class PostMessageTransport extends EventEmitter {
               logger2.info("Socket Validated: " + user.id);
               c7 = 0;
               c9 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             } else {
-              const logger = closure_133_1.logger;
+              logger = closure_133_1.logger;
               const _HermesInternal = HermesInternal;
               logger.error("Iframe ID " + source.iframeId + " no longer exists");
               const _HermesInternal2 = HermesInternal;
@@ -399,7 +399,7 @@ class PostMessageTransport extends EventEmitter {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c5;
@@ -446,7 +446,7 @@ class PostMessageTransport extends EventEmitter {
               c5 = 0;
               closure_131_1.disconnectSocket(closure_0, closure_1);
               c7 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else {
             c5 = 0;
@@ -506,7 +506,7 @@ class PostMessageTransport extends EventEmitter {
         const tmp31 = require;
         if (frameLaunchTimingForIframe != null) {
           const event = frameLaunchTimingForIframe.event;
-          const obj2 = { step: tmp31(7781).LaunchStep.HANDSHAKE, sdkVersion: sdk_version };
+          const obj2 = { step: tmp31(7841).LaunchStep.HANDSHAKE, sdkVersion: sdk_version };
           event(obj2);
         }
         if (null != value) {
@@ -548,7 +548,7 @@ class PostMessageTransport extends EventEmitter {
         throw tmp12;
       }
     } else {
-      const logger = self.logger;
+      logger = self.logger;
       logger.warn("Protocol error: event data should be an Array!");
     }
   }
@@ -631,7 +631,7 @@ class PostMessageTransport extends EventEmitter {
                                     const obj2 = { value, done: true };
                                     return obj2;
                                   } else {
-                                    return { value: "JSON", done: null };
+                                    return { value: "JSON", done: "JSON" };
                                   }
                                 } else {
                                   let c3;
@@ -697,7 +697,7 @@ class PostMessageTransport extends EventEmitter {
                                           const pendingTicketRefreshes2 = tmp56.pendingTicketRefreshes;
                                           pendingTicketRefreshes2.delete(ticket.iframeId);
                                           c5 = 3;
-                                          return { value: "JSON", done: null };
+                                          return { value: "JSON", done: "JSON" };
                                         }
                                       } else if (arg0 === 1) {
                                         c5 = 3;
@@ -724,7 +724,7 @@ class PostMessageTransport extends EventEmitter {
                                       const pendingTicketRefreshes4 = tmp56.pendingTicketRefreshes;
                                       pendingTicketRefreshes4.delete(ticket.iframeId);
                                       c5 = 3;
-                                      return { value: "JSON", done: null };
+                                      return { value: "JSON", done: "JSON" };
                                     }
                                   } catch (tmp56) {
                                     if (0 === c3) {

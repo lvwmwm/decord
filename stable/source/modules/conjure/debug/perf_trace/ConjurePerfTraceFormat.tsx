@@ -1,13 +1,15 @@
-// Module ID: 19336
-// Function ID: 19337
+// Module ID: 19535
+// Function ID: 19536
 // Name: ConjurePerfTraceFormat
-// Dependencies: [32, 19337, 7822, 19338, 2]
+// Dependencies: [32, 19536, 1113, 4381, 7884, 19537, 2]
 // Exports: formatDuration, formatSpanCount, formatTokens, perfCategoryTotal, perfNodeSections, perfNodeTimeLabel, perfSmallerLabel, perfTickLabel, perfTraceDuration, perfTraceSummary
 
-// Module 19336 (ConjurePerfTraceFormat)
-import ConjurePerfTraceLayout from "ConjurePerfTraceLayout" /* 7822 */;
-import ConjurePerfTraceRounding from "ConjurePerfTraceRounding" /* 19337 */;
-import ConjureTimeFormat from "ConjureTimeFormat" /* 19338 */;
+// Module 19535 (ConjurePerfTraceFormat)
+import intl2 from "intl" /* 1113 */;
+import _modDef4381 from "module_4381" /* 4381 */;
+import ConjurePerfTraceLayout from "ConjurePerfTraceLayout" /* 7884 */;
+import ConjurePerfTraceRounding from "ConjurePerfTraceRounding" /* 19536 */;
+import ConjureTimeFormat from "ConjureTimeFormat" /* 19537 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
@@ -82,7 +84,7 @@ function formatUsd(toFixed) {
   }
   return "$" + toFixed(num);
 }
-let closure_5 = ["Arguments", "Result", "Usage", "Details"];
+let closure_6 = ["Arguments", "Result", "Usage", "Details"];
 let result = size.fileFinishedImporting("modules/conjure/debug/perf_trace/ConjurePerfTraceFormat.tsx");
 
 export const PERF_STATUS_LABELS = { running: "Running", ok: "Done", error: "Failed" };
@@ -120,16 +122,16 @@ export function formatTokens(reduced1) {
   }
 }
 export { formatPerfMs };
-export function formatSpanCount(dropped, arg1) {
+export function formatSpanCount(reduced, arg1) {
   let str = arg1;
   if (arg1 === undefined) {
     str = "span";
   }
   let str2 = "s";
-  if (1 === dropped) {
+  if (1 === reduced) {
     str2 = "";
   }
-  return "" + dropped + " " + str + str2;
+  return "" + reduced + " " + str + str2;
 }
 export { perfNodeDuration };
 export function perfNodeTimeLabel(marker) {
@@ -170,12 +172,9 @@ export function perfNodeTimeLabel(marker) {
   return combined1;
 }
 export function perfSmallerLabel(row) {
-  const count = row.count;
-  let str = "s";
-  if (1 === count) {
-    str = "";
-  }
-  return "" + count + " " + "smaller span" + str;
+  const intl = intl2.intl;
+  const obj = { count: row.count };
+  return intl.formatToPlainString(_modDef4381.nGUkob, obj);
 }
 export function perfTickLabel(totalMs) {
   let str = "0";
@@ -274,7 +273,7 @@ export function perfNodeSections(node) {
   }
   const items3 = [
     { title: null, rows: items },
-    ...closure_5.flatMap((title) => {
+    ...closure_6.flatMap((title) => {
       let items;
       const value = map.get(title);
       if (null == value) {

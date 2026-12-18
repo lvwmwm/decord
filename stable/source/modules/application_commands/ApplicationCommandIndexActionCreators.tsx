@@ -1,10 +1,10 @@
-// Module ID: 9902
-// Function ID: 9903
+// Module ID: 9975
+// Function ID: 9976
 // Name: ApplicationCommandIndexActionCreators
 // Dependencies: [5, 1071, 572, 1287, 1088, 1258, 1257, 2]
 // Exports: fetchApplicationCommandIndex, requestApplicationCommandIndex
 
-// Module 9902 (ApplicationCommandIndexActionCreators)
+// Module 9975 (ApplicationCommandIndexActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
@@ -19,6 +19,7 @@ let obj = function _fetchApplicationCommandIndex() {
     let c3 = 0;
     let c2 = 0;
     return (async (arg0, value) => {
+      let constants;
       let tmp2;
       if (c2 === 2) {
         c2 = 3;
@@ -30,7 +31,7 @@ let obj = function _fetchApplicationCommandIndex() {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -62,7 +63,7 @@ let obj = function _fetchApplicationCommandIndex() {
                       const obj2 = { value, done: true };
                       return obj2;
                     } else {
-                      return { value: "JSON", done: null };
+                      return { value: "JSON", done: "JSON" };
                     }
                   } else {
                     try {
@@ -217,7 +218,7 @@ let obj = function _fetchApplicationCommandIndex() {
             return obj;
           } else {
             c2 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp8) {
           c2 = 3;

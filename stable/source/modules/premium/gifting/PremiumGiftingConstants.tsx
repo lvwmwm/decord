@@ -1,11 +1,11 @@
-// Module ID: 13849
-// Function ID: 13850
+// Module ID: 13960
+// Function ID: 13961
 // Name: PremiumGiftingConstants
-// Dependencies: [1391, 2940, 2]
+// Dependencies: [1391, 2945, 2]
 
-// Module 13849 (PremiumGiftingConstants)
+// Module 13960 (PremiumGiftingConstants)
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import _modDef2940 from "module_2940" /* 2940 */;
+import _modDef2945 from "module_2945" /* 2945 */;
 import size from "module_2" /* 2 */;
 
 let BOX;
@@ -21,7 +21,7 @@ let SEASONAL_STANDARD_BOX;
 let SNOWGLOBE;
 let STANDARD_BOX;
 const PremiumGiftStyles = PremiumConstants.PremiumGiftStyles;
-const obj = { [SNOWGLOBE]: _modDef2940.M6cPwB, [BOX]: _modDef2940.B9XqQk, [CUP]: _modDef2940["6dCq/u"], [STANDARD_BOX]: _modDef2940.GzPel1, [CAKE]: _modDef2940.AJ4iir, [CHEST]: _modDef2940.P5keo3, [COFFEE]: _modDef2940.w84vET, [SEASONAL_STANDARD_BOX]: _modDef2940["vd1fu/"], [SEASONAL_CAKE]: _modDef2940.aubYGR, [SEASONAL_CHEST]: _modDef2940.vjxYqU, [SEASONAL_COFFEE]: _modDef2940.bHuJLa, [NITROWEEN_STANDARD]: _modDef2940["+HMF8k"] };
+const obj = { [SNOWGLOBE]: _modDef2945.M6cPwB, [BOX]: _modDef2945.B9XqQk, [CUP]: _modDef2945["6dCq/u"], [STANDARD_BOX]: _modDef2945.GzPel1, [CAKE]: _modDef2945.AJ4iir, [CHEST]: _modDef2945.P5keo3, [COFFEE]: _modDef2945.w84vET, [SEASONAL_STANDARD_BOX]: _modDef2945["vd1fu/"], [SEASONAL_CAKE]: _modDef2945.aubYGR, [SEASONAL_CHEST]: _modDef2945.vjxYqU, [SEASONAL_COFFEE]: _modDef2945.bHuJLa, [NITROWEEN_STANDARD]: _modDef2945["+HMF8k"] };
 ({ SNOWGLOBE, BOX, CUP, STANDARD_BOX, CAKE, CHEST, COFFEE, SEASONAL_STANDARD_BOX, SEASONAL_CAKE, SEASONAL_CHEST, SEASONAL_COFFEE, NITROWEEN_STANDARD } = PremiumGiftStyles);
 const result = size.fileFinishedImporting("modules/premium/gifting/PremiumGiftingConstants.tsx");
 

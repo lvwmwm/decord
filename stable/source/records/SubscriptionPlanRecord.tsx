@@ -1,10 +1,10 @@
-// Module ID: 2176
-// Function ID: 2177
+// Module ID: 2177
+// Function ID: 2178
 // Name: SubscriptionPlanRecord
 // Dependencies: [1409, 1391, 2]
 // Exports: getPriceFromServer, isNoneSubscription
 
-// Module 2176 (SubscriptionPlanRecord)
+// Module 2177 (SubscriptionPlanRecord)
 import Record from "Record" /* 1409 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import size from "module_2" /* 2 */;

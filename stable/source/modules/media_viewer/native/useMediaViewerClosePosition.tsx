@@ -1,12 +1,12 @@
-// Module ID: 14701
-// Function ID: 14702
+// Module ID: 14812
+// Function ID: 14813
 // Name: useMediaViewerClosePosition
-// Dependencies: [32, 19, 1071, 14697, 7290, 1658, 1711, 2]
+// Dependencies: [32, 19, 1071, 14813, 7345, 1659, 1712, 2]
 // Exports: default
 
-// Module 14701 (useMediaViewerClosePosition)
+// Module 14812 (useMediaViewerClosePosition)
 import Constants from "Constants" /* 1071 */;
-import getMediaViewerStateForScreenDefault from "getMediaViewerStateForScreen" /* 14697 */;
+import getMediaViewerStateForScreenDefault from "getMediaViewerStateForScreen" /* 14813 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;

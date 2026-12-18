@@ -1,25 +1,25 @@
-// Module ID: 15360
-// Function ID: 15361
+// Module ID: 15481
+// Function ID: 15482
 // Name: Menu
-// Dependencies: [32, 19, 17, 1071, 21, 15361, 5188, 575, 1658, 1711, 5202, 1633, 1499, 1381, 5197, 1113, 5703, 5736, 5704, 15362, 15363, 5721, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 15482, 5244, 575, 1659, 1712, 5258, 1634, 1500, 1381, 5253, 1113, 5755, 5788, 5756, 15483, 15484, 5773, 2]
 // Exports: Menu
 
-// Module 15360 (Menu)
+// Module 15481 (Menu)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import _mod1711 from "module_1711" /* 1711 */;
-import react_native from "react-native" /* 5703 */;
-import spring_spring from "spring/spring" /* 5721 */;
-import timing_timing from "timing/timing" /* 5736 */;
-import Easing_Easing from "Easing/Easing" /* 15361 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import _mod1712 from "module_1712" /* 1712 */;
+import react_native from "react-native" /* 5755 */;
+import spring_spring from "spring/spring" /* 5773 */;
+import timing_timing from "timing/timing" /* 5788 */;
+import Easing_Easing from "Easing/Easing" /* 15482 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -46,7 +46,7 @@ const merged = Object.assign(StyleSheet.absoluteFillObject);
 obj4 = { position: "absolute", backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, borderRadius: nativeDefault.radii.sm, width: 220 };
 let closure_10 = createStyles(obj2);
 const context = react.createContext({ menuClose: NOOP, menuDismiss: NOOP });
-let items = [{ code: "(function measureButtonRef_MenuTsx1(ref,setDimensions){let[measure,scheduleOnRN]=this.__closure;const measurements=measure(ref);if(measurements==null)return;scheduleOnRN(setDimensions,measurements);})" }, _mod1658.measure, _mod1711.scheduleOnRN];
+let items = [{ code: "(function measureButtonRef_MenuTsx1(ref,setDimensions){let[measure,scheduleOnRN]=this.__closure;const measurements=measure(ref);if(measurements==null)return;scheduleOnRN(setDimensions,measurements);})" }, _mod1659.measure, _mod1712.scheduleOnRN];
 let c0;
 let c1;
 [tmp6, tmp7, tmp8] = items;
@@ -124,7 +124,7 @@ export function Menu(toggleButtonRef) {
   function openMenuCallback() {
     obj = PlatformUtils;
     if (obj.isAndroid()) {
-      const AccessibilityAnnouncer = tmp(5197).AccessibilityAnnouncer;
+      const AccessibilityAnnouncer = tmp(5253).AccessibilityAnnouncer;
       const announce = AccessibilityAnnouncer.announce;
       const intl = tmp(1113).intl;
       announce(intl.string(intl2.t.ZqK0uI));
@@ -157,7 +157,7 @@ export function Menu(toggleButtonRef) {
     }
     const tmp3 = null != current && null == size2;
     if (tmp3) {
-      obj = _mod1711;
+      obj = _mod1712;
       obj.scheduleOnUI(measureButtonRef, toggleButtonRef, closure_3);
     }
   }, items);
@@ -173,7 +173,7 @@ export function Menu(toggleButtonRef) {
     set = sharedValue.set;
     const withTiming = timing_timing.withTiming;
     timing_timing;
-    items[1] = _mod1711.scheduleOnRN;
+    items[1] = _mod1712.scheduleOnRN;
     items[2] = onClose;
     let c0;
     let c1;
@@ -388,7 +388,7 @@ export function Menu(toggleButtonRef) {
       set = sharedValue.set;
       const withSpring = spring_spring.withSpring;
       spring_spring;
-      items[1] = _mod1711.scheduleOnRN;
+      items[1] = _mod1712.scheduleOnRN;
       items[2] = openMenuCallback;
       let c0;
       let c1;

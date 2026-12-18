@@ -1,12 +1,12 @@
-// Module ID: 20940
-// Function ID: 20941
+// Module ID: 21158
+// Function ID: 21159
 // Name: DirectReply
-// Dependencies: [5, 17, 5193, 3, 20934, 6011, 2]
+// Dependencies: [5, 17, 5249, 3, 21152, 6063, 2]
 
-// Module 20940 (DirectReply)
+// Module 21158 (DirectReply)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
-import MessageConstants from "MessageConstants" /* 5193 */;
+import MessageConstants from "MessageConstants" /* 5249 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -19,7 +19,6 @@ let closure_5 = tmp;
 let result = size.fileFinishedImporting("modules/headless_tasks/android/DirectReply.tsx");
 
 export default (arg0) => {
-  let logger;
   let closure_0 = arg0;
   const promise = new Promise((arg0) => {
     closure_0 = arg0;
@@ -28,6 +27,7 @@ export default (arg0) => {
     let result = PushNotificationAndroid.markNotificationAsDirectReply(closure_0.channelId);
     let obj = closure_0(dependencyMap[4]);
     obj.awaitStorage(() => {
+      let constants;
       function sendMessage(arg0) {
         return obj(...arguments);
       }
@@ -45,7 +45,7 @@ export default (arg0) => {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else {
             try {
@@ -91,7 +91,7 @@ export default (arg0) => {
                 }
                 closure_0(true);
                 c4 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             } catch (tmp19) {
               c4 = 3;

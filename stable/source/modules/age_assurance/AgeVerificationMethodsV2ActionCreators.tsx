@@ -1,13 +1,13 @@
-// Module ID: 8014
-// Function ID: 8015
+// Module ID: 8077
+// Function ID: 8078
 // Name: AgeVerificationMethodsV2ActionCreators
-// Dependencies: [5, 502, 1071, 1287, 7982, 572, 2]
+// Dependencies: [5, 502, 1071, 1287, 8045, 572, 2]
 // Exports: getAgeVerificationMethodsV2
 
-// Module 8014 (AgeVerificationMethodsV2ActionCreators)
+// Module 8077 (AgeVerificationMethodsV2ActionCreators)
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import SafetyHubUtils from "SafetyHubUtils" /* 7982 */;
+import SafetyHubUtils from "SafetyHubUtils" /* 8045 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
@@ -113,7 +113,7 @@ obj = function _getAgeVerificationMethodsV() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

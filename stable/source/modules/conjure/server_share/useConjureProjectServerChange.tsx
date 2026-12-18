@@ -1,18 +1,18 @@
-// Module ID: 19009
-// Function ID: 19010
+// Module ID: 19219
+// Function ID: 19220
 // Name: useConjureProjectServerChange
-// Dependencies: [5, 32, 19, 5059, 5372, 1071, 19010, 504, 5374, 7758, 12423, 19011, 10761, 1113, 4340, 10757, 2]
+// Dependencies: [5, 32, 19, 5115, 5423, 1071, 19220, 504, 5425, 7814, 12544, 19221, 10862, 1113, 4381, 10858, 2]
 // Exports: default, isConjureStaffOnlyServer, useConjureProjectServerCandidates
 
-// Module 19009 (useConjureProjectServerChange)
+// Module 19219 (useConjureProjectServerChange)
 import Constants from "Constants" /* 1071 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7758 */;
-import conjureChangeRows from "conjureChangeRows" /* 19011 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7814 */;
+import conjureChangeRows from "conjureChangeRows" /* 19221 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildStore_mod from "GuildStore" /* 5059 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5372 */;
+import GuildStore_mod from "GuildStore" /* 5115 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -167,7 +167,7 @@ export default function useConjureProjectServerChange(id) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c3;

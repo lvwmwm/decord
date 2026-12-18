@@ -1,18 +1,19 @@
-// Module ID: 10178
-// Function ID: 10179
+// Module ID: 10250
+// Function ID: 10251
 // Name: PremiumFeatureList
-// Dependencies: [19, 17, 1071, 21, 5188, 5794, 575, 8185, 2]
+// Dependencies: [19, 17, 1071, 21, 5244, 5846, 575, 10251, 8253, 2]
 // Exports: default
 
-// Module 10178 (PremiumFeatureList)
+// Module 10250 (PremiumFeatureList)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import _mod8185 from "module_8185" /* 8185 */;
+import _mod8253 from "module_8253" /* 8253 */;
+import UploadLimitBetaBadge from "UploadLimitBetaBadge" /* 10251 */;
 import react from "react" /* 19 */;
 import Fragment_mod from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5188 */;
-import TextStyles from "TextStyles" /* 5794 */;
+import createStyles_mod from "createStyles" /* 5244 */;
+import TextStyles from "TextStyles" /* 5846 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -46,6 +47,7 @@ export default function PremiumFeatureList(style) {
       let items2;
       let items3;
       let obj3;
+      let obj5;
       const obj = { style: items, children: items2 };
       items = [closure_4.item, View];
       const obj2 = { accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: React3(color.IconComponent, obj3) };
@@ -53,9 +55,11 @@ export default function PremiumFeatureList(style) {
       items1 = [closure_4.iconMargin, dependencyMap];
       const Fragment = react.Fragment;
       items2 = [React3(View, obj2), ];
-      const obj4 = { numberOfLines: 2, style: items3, text: color.label };
+      const obj4 = { showBadge: true === color.showBetaBadge, children: React3(_mod8253.FormRow.Label, obj5) };
+      const WithUploadLimitBetaBadge = UploadLimitBetaBadge.WithUploadLimitBetaBadge;
+      obj5 = { numberOfLines: 2, style: items3, text: color.label };
       items3 = [closure_4.label, react];
-      items2[1] = React3(_mod8185.FormRow.Label, obj4);
+      items2[1] = React3(WithUploadLimitBetaBadge, obj4);
       const children = [hasOwnProperty(View, obj, index), ];
       let tmp3 = null;
       const tmp = hasOwnProperty;

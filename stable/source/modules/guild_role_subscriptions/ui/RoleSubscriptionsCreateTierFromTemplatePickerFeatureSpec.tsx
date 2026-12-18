@@ -1,13 +1,13 @@
-// Module ID: 15246
-// Function ID: 15247
+// Module ID: 15366
+// Function ID: 15367
 // Name: RoleSubscriptionsCreateTierFromTemplatePickerFeatureSpec
-// Dependencies: [5608, 5120, 1071, 1113, 504, 15247, 2]
+// Dependencies: [5660, 5176, 1071, 1113, 504, 15367, 2]
 
-// Module 15246 (RoleSubscriptionsCreateTierFromTemplatePickerFeatureSpec)
+// Module 15366 (RoleSubscriptionsCreateTierFromTemplatePickerFeatureSpec)
 import get_initialized from "get initialized" /* 504 */;
 import intl2 from "intl" /* 1113 */;
-import ExperimentStore from "ExperimentStore" /* 5608 */;
-import PermissionStore from "PermissionStore" /* 5120 */;
+import ExperimentStore from "ExperimentStore" /* 5660 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -28,6 +28,7 @@ let obj = {
     let obj = get_initialized;
     const items = [ExperimentStore, PermissionStore];
     return obj.useStateFromStores(items, () => {
+      let constants;
       let constants2;
       return (features) => {
         features = features.features;

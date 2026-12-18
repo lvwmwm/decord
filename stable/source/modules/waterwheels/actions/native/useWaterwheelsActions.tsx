@@ -1,30 +1,30 @@
-// Module ID: 18435
-// Function ID: 18436
+// Module ID: 18587
+// Function ID: 18588
 // Name: useWaterwheelsActions
-// Dependencies: [5, 19, 2145, 5222, 502, 5059, 13306, 1071, 6529, 5901, 8927, 1113, 2684, 7918, 18436, 572, 9331, 9306, 9334, 9339, 7853, 6586, 6544, 13319, 5224, 8928, 1287, 8937, 6587, 18437, 6582, 6729, 18438, 8924, 5621, 2]
+// Dependencies: [5, 19, 2146, 5277, 502, 5115, 13420, 1071, 6582, 5953, 9001, 1113, 2689, 7980, 18588, 572, 9405, 9380, 9408, 9413, 7915, 6639, 6597, 13433, 5279, 9002, 1287, 9011, 6640, 18589, 6635, 6784, 18590, 8998, 5673, 2]
 // Exports: useWaterwheelsActions
 
-// Module 18435 (useWaterwheelsActions)
+// Module 18587 (useWaterwheelsActions)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5224 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5901 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 6529 */;
-import react_nativeDefault from "react-native" /* 6544 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6582 */;
-import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8927 */;
-import DiscoverRequestDeadline from "DiscoverRequestDeadline" /* 8928 */;
-import GuildDiscoveryUtils from "GuildDiscoveryUtils" /* 8937 */;
-import GameActionCreators from "GameActionCreators" /* 9306 */;
-import NotificationUtilsDefault from "NotificationUtils" /* 13319 */;
-import WaterwheelsDiscoverJoinAttribution from "WaterwheelsDiscoverJoinAttribution" /* 18436 */;
-import DiscoverJoiningState from "DiscoverJoiningState" /* 18437 */;
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5279 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 6582 */;
+import react_nativeDefault from "react-native" /* 6597 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6635 */;
+import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 9001 */;
+import DiscoverRequestDeadline from "DiscoverRequestDeadline" /* 9002 */;
+import GuildDiscoveryUtils from "GuildDiscoveryUtils" /* 9011 */;
+import GameActionCreators from "GameActionCreators" /* 9380 */;
+import NotificationUtilsDefault from "NotificationUtils" /* 13433 */;
+import WaterwheelsDiscoverJoinAttribution from "WaterwheelsDiscoverJoinAttribution" /* 18588 */;
+import DiscoverJoiningState from "DiscoverJoiningState" /* 18589 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import GameStore from "GameStore" /* 2145 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5222 */;
+import GameStore from "GameStore" /* 2146 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5277 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildStore from "GuildStore" /* 5059 */;
-import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13306 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13420 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -68,7 +68,7 @@ let obj = function _openWaterwheelsGame() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -120,7 +120,7 @@ let obj = function _openWaterwheelsGame() {
                 c5 = 0;
                 assert.dispose();
                 c7 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             }
           } else if (1 === c6) {
@@ -183,7 +183,7 @@ let obj = function _openWaterwheelsGame() {
           c5 = 0;
           assert.dispose();
           c7 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp96) {
           shouldOpenGameProfile = tmp96;
           if (0 === c5) {
@@ -213,6 +213,7 @@ function requestNotifications() {
 }
 obj = function _requestNotifications() {
   let authorizationStatus;
+  let constants;
   obj = _asyncToGenerator(async (arg0, value) => {
     let obj2;
     if (c0 === 2) {
@@ -225,7 +226,7 @@ obj = function _requestNotifications() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -256,7 +257,7 @@ obj = function _requestNotifications() {
           return obj;
         }
         c0 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp9) {
         c0 = 3;
         throw tmp9;
@@ -284,7 +285,7 @@ obj = function _fetchJoinRequest() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -417,7 +418,7 @@ obj = function _openWaterwheelsGuild() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -509,11 +510,11 @@ obj = function _openWaterwheelsGuild() {
               c4 = 0;
               disposeResult.dispose();
               c6 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp40) {
           closure_3 = tmp40;
           if (0 === c4) {
@@ -532,6 +533,7 @@ function joinWaterwheelsGuild() {
   return obj(...arguments);
 }
 obj = function _joinWaterwheelsGuild() {
+  let constants;
   let id;
   obj = _asyncToGenerator(async (arg0, guildId, arg2, arg3) => {
     let closure_8;
@@ -565,7 +567,7 @@ obj = function _joinWaterwheelsGuild() {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else {
             let c2;
@@ -607,7 +609,7 @@ obj = function _joinWaterwheelsGuild() {
                 return obj;
               }
               c0 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             } catch (tmp10) {
               if (0 === c2) {
                 c0 = 3;
@@ -645,7 +647,7 @@ obj = function _joinWaterwheelsGuild() {
           let obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c11;
@@ -730,7 +732,7 @@ obj = function _joinWaterwheelsGuild() {
                   }
                 }
                 c14 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               }
               break;
             }
@@ -1206,7 +1208,7 @@ obj = function _joinWaterwheelsGuild() {
                 return { value, done: true };
               } else {
                 c14 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               }
               break;
             }
@@ -1469,7 +1471,7 @@ obj = function _joinWaterwheelsGuild() {
                 return { value, done: true };
               } else {
                 c14 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               }
               break;
             }
@@ -1718,7 +1720,7 @@ obj = function _runGuarded() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c4;
@@ -1758,7 +1760,7 @@ obj = function _runGuarded() {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp13) {
         if (0 === c4) {

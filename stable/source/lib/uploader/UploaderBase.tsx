@@ -1,20 +1,20 @@
-// Module ID: 10981
-// Function ID: 10982
+// Module ID: 11075
+// Function ID: 11076
 // Name: UploaderBase
-// Dependencies: [5, 1071, 5193, 3, 568, 12, 6565, 6526, 6527, 2]
+// Dependencies: [5, 1071, 5249, 3, 568, 12, 6618, 6579, 6580, 2]
 
-// Module 10981 (UploaderBase)
+// Module 11075 (UploaderBase)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef12 from "module_12" /* 12 */;
 import _mod568 from "module_568" /* 568 */;
 import Constants from "Constants" /* 1071 */;
-import MessageConstants from "MessageConstants" /* 5193 */;
-import uploader_UploadUtils from "uploader/UploadUtils" /* 6526 */;
-import UploadTargets from "UploadTargets" /* 6565 */;
+import MessageConstants from "MessageConstants" /* 5249 */;
+import uploader_UploadUtils from "uploader/UploadUtils" /* 6579 */;
+import UploadTargets from "UploadTargets" /* 6618 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
-let c2, c8, c9, constants, id, logger;
+let c2, c8, c9, id, logger;
 
 const AbortCodes = Constants.AbortCodes;
 const FileUploadErrorTypes = MessageConstants.FileUploadErrorTypes;
@@ -90,7 +90,7 @@ class UploaderBase extends EventEmitter {
     };
     let obj = _modDef12;
     tmp3.id = obj.uniqueId("Uploader");
-    tmp3._file = { id: tmp3.id, currentSize: 0, totalPreCompressionSize: 0, compressionProgress: 0, progress: 0, rate: 0, hasImage: false, hasVideo: false, attachmentsCount: 0, items: "backgroundColor" };
+    tmp3._file = { id: tmp3.id, currentSize: 0, totalPreCompressionSize: 0, compressionProgress: 0, progress: 0, rate: 0, hasImage: false, hasVideo: false, attachmentsCount: 0, items: "round" };
     return tmp3;
   }
   _fileSize() {
@@ -127,12 +127,13 @@ class UploaderBase extends EventEmitter {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c7;
         try {
           let constants2;
+          let constants;
           let uploadTarget;
           let files2;
           let maxFileSize;
@@ -409,7 +410,7 @@ class UploaderBase extends EventEmitter {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -465,7 +466,7 @@ class UploaderBase extends EventEmitter {
             }
           }
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp28) {
           c3 = 3;
           throw tmp28;

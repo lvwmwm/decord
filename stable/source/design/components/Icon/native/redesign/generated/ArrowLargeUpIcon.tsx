@@ -1,14 +1,14 @@
-// Module ID: 11724
-// Function ID: 11725
+// Module ID: 11828
+// Function ID: 11829
 // Name: ArrowLargeUpIcon
-// Dependencies: [19, 21, 575, 5905, 11725, 2]
+// Dependencies: [19, 21, 575, 5957, 11829, 2]
 // Exports: ArrowLargeUpIcon
 
-// Module 11724 (ArrowLargeUpIcon)
+// Module 11828 (ArrowLargeUpIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5905 */;
-import AssetRegistry from "AssetRegistry" /* 11725 */;
+import BaseIconImage2 from "BaseIconImage" /* 5957 */;
+import AssetRegistry from "AssetRegistry" /* 11829 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

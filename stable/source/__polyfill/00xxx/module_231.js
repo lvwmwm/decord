@@ -7,8 +7,6 @@ import _createClassDefault from "_createClass" /* 42 */;
 import DialogManagerAndroid from "DialogManagerAndroid" /* 232 */;
 import _classCallCheck from "_classCallCheck" /* 41 */;
 
-let constants;
-
 class Alert {
   constructor() {
     _classCallCheck(this, Alert);
@@ -22,7 +20,7 @@ const entry = {
     if (_default) {
       let substr;
       let str = Alert;
-      constants = _default.getConstants();
+      const constants = _default.getConstants();
       if (!Alert) {
         str = "";
       }

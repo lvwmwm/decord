@@ -1,23 +1,23 @@
-// Module ID: 17593
-// Function ID: 17594
+// Module ID: 17738
+// Function ID: 17739
 // Name: SupportUtils
-// Dependencies: [5, 2195, 1380, 5145, 5898, 2194, 2]
+// Dependencies: [5, 2196, 1380, 5201, 5950, 2195, 2]
 // Exports: emailSupport
 
-// Module 17593 (SupportUtils)
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
-import LinkingDefault from "Linking" /* 5898 */;
+// Module 17738 (SupportUtils)
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
+import LinkingDefault from "Linking" /* 5950 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import LocaleStore from "LocaleStore" /* 2195 */;
+import LocaleStore from "LocaleStore" /* 2196 */;
 import size from "module_2" /* 2 */;
 
-let c2, c3, constants;
+let c2, c3;
 
 let obj = function _emailSupport() {
   obj = _asyncToGenerator(async (arg0, value) => {
     function getSessionInfo() {
       obj = closure_1_2(closure_1_3[2]);
-      constants = obj.getConstants();
+      const constants = obj.getConstants();
       let str2 = "N/A";
       const str = constants.Manifest;
       if (str.trim().length > 0) {
@@ -40,7 +40,7 @@ let obj = function _emailSupport() {
         let obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -74,7 +74,7 @@ let obj = function _emailSupport() {
         } else {
           openURL(value);
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp10) {
         c3 = 3;

@@ -1,12 +1,12 @@
-// Module ID: 15367
-// Function ID: 15368
+// Module ID: 15488
+// Function ID: 15489
 // Name: MenuPopout
-// Dependencies: [32, 19, 21, 9994, 1658, 11409, 15360, 15365, 15366, 2]
+// Dependencies: [32, 19, 21, 10055, 1659, 11510, 15481, 15486, 15487, 2]
 // Exports: MenuPopout
 
-// Module 15367 (MenuPopout)
-import NativeMenuActionCreatorsDefault from "NativeMenuActionCreators" /* 11409 */;
-import Menu2 from "Menu" /* 15360 */;
+// Module 15488 (MenuPopout)
+import NativeMenuActionCreatorsDefault from "NativeMenuActionCreators" /* 11510 */;
+import Menu2 from "Menu" /* 15481 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

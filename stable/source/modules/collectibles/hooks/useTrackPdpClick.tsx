@@ -1,13 +1,13 @@
-// Module ID: 8675
-// Function ID: 8676
+// Module ID: 8750
+// Function ID: 8751
 // Name: useTrackPdpClick
-// Dependencies: [19, 1071, 8676, 8660, 8296, 1258, 2]
+// Dependencies: [19, 1071, 8751, 8735, 8364, 1258, 2]
 // Exports: useTrackPdpClick
 
-// Module 8675 (useTrackPdpClick)
+// Module 8750 (useTrackPdpClick)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8296 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8364 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

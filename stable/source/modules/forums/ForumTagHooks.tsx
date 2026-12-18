@@ -1,16 +1,16 @@
-// Module ID: 10974
-// Function ID: 10975
+// Module ID: 11068
+// Function ID: 11069
 // Name: ForumTagHooks
-// Dependencies: [19, 5037, 5120, 1082, 504, 1257, 10975, 2]
+// Dependencies: [19, 5093, 5176, 1082, 504, 1257, 11069, 2]
 // Exports: useAppliedTags, useAvailableTags, useSomeAppliedTags, useVisibleAppliedForumTags, useVisibleForumTags
 
-// Module 10974 (ForumTagHooks)
+// Module 11068 (ForumTagHooks)
 import Constants from "Constants" /* 1082 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import ReportToModUtils from "ReportToModUtils" /* 10975 */;
+import ReportToModUtils from "ReportToModUtils" /* 11069 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5037 */;
-import PermissionStore from "PermissionStore" /* 5120 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -192,6 +192,7 @@ export function useVisibleForumTags(parentChannel) {
 }
 export function useVisibleAppliedForumTags(arg0, arg1) {
   let closure_1;
+  let constants;
   let memo;
   _require = arg0;
   dependencyMap = arg1;

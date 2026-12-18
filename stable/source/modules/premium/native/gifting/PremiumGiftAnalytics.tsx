@@ -1,16 +1,16 @@
-// Module ID: 13899
-// Function ID: 13900
+// Module ID: 14010
+// Function ID: 14011
 // Name: PremiumGiftAnalytics
-// Dependencies: [19, 1071, 10407, 10219, 1381, 1258, 1113, 10235, 2]
+// Dependencies: [19, 1071, 10481, 10292, 1381, 1258, 1113, 10307, 2]
 // Exports: default
 
-// Module 13899 (PremiumGiftAnalytics)
+// Module 14010 (PremiumGiftAnalytics)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 10219 */;
-import PaymentFlowStartedTriggerPoint from "PaymentFlowStartedTriggerPoint" /* 10235 */;
+import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 10292 */;
+import PaymentFlowStartedTriggerPoint from "PaymentFlowStartedTriggerPoint" /* 10307 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

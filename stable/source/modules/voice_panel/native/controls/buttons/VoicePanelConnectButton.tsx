@@ -1,145 +1,73 @@
-// Module ID: 20024
-// Function ID: 20025
+// Module ID: 20243
+// Function ID: 20244
 // Name: VoicePanelConnectButton
-// Dependencies: [19, 5037, 21, 5188, 575, 11586, 19940, 504, 1113, 5852, 5881, 7941, 6022, 5632, 20025, 20028, 20029, 15034, 20023, 5710, 2]
+// Dependencies: [32, 19, 5093, 5449, 21, 5244, 575, 11690, 504, 11717, 1113, 3535, 18843, 20242, 5762, 2]
 // Exports: default
 
-// Module 20024 (VoicePanelConnectButton)
+// Module 20243 (VoicePanelConnectButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import useAlertStore from "useAlertStore" /* 5632 */;
-import Text_Text from "Text/Text" /* 5710 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6022 */;
-import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 7941 */;
-import VoicePanelSpoilerAlert from "VoicePanelSpoilerAlert" /* 15034 */;
-import VoicePanelNoJoinPermissionsAlert from "VoicePanelNoJoinPermissionsAlert" /* 20025 */;
-import VoicePanelMaxCapacityAlert from "VoicePanelMaxCapacityAlert" /* 20028 */;
-import VoicePanelNsfwAlert from "VoicePanelNsfwAlert" /* 20029 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5037 */;
-import createStyles from "createStyles" /* 5188 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-const VoicePanelSpoilerAlertDefault = VoicePanelSpoilerAlert;
-const VoicePanelNoJoinPermissionsAlertDefault = VoicePanelNoJoinPermissionsAlert;
-const VoicePanelMaxCapacityAlertDefault = VoicePanelMaxCapacityAlert;
-const VoicePanelNsfwAlertDefault = VoicePanelNsfwAlert;
-let _require;
+let _require, dependencyMap;
 
 let obj2;
+let _slicedToArray = _slicedToArray_mod;
 const jsx = Fragment.jsx;
-let obj = { connectButton: obj2, connectText: { textAlign: "center" } };
+const obj = { connectButton: obj2, connectText: { textAlign: "center" } };
 obj2 = { backgroundColor: nativeDefault.unsafe_rawColors.GREEN_360, paddingLeft: nativeDefault.space.PX_8, paddingRight: nativeDefault.space.PX_8 };
-let closure_6 = createStyles.createStyles(obj);
+let closure_8 = createStyles.createStyles(obj);
 const result = size.fileFinishedImporting("modules/voice_panel/native/controls/buttons/VoicePanelConnectButton.tsx");
 
 export default function ConnectButton(props) {
+  let _undefined;
+  let c2;
   let children;
   let connectText;
-  let items3;
+  let stringResult;
+  let tmp7;
+  const f122019 = () => _undefined(true);
   let channelId;
-  let guildId;
-  let canConnect;
-  let stateFromStores;
-  let c6;
-  let closure_7;
-  let closure_8;
-  let onConnect;
+  dependencyMap = undefined;
+  _slicedToArray = undefined;
   props = props.props;
-  const tmp = c6();
+  const tmp = closure_8();
   _require = tmp;
-  const obj = canConnect;
-  let tmp3 = guildId;
-  let tmp2 = channelId;
-  const context = canConnect.useContext(channelId(guildId[5]));
-  channelId = context.channelId;
-  guildId = context.guildId;
-  const tmp5 = channelId(guildId[6])(channelId);
-  canConnect = tmp5.canConnect;
-  let isAtMaxCapacity = tmp5.isAtMaxCapacity;
-  let obj2 = require("get initialized");
-  const items = [stateFromStores];
-  stateFromStores = obj2.useStateFromStores(items, () => ChannelStore.getChannel(channelId));
-  if (isAtMaxCapacity) {
+  channelId = react.useContext(channelId(11690)).channelId;
+  const items = [ChannelStore];
+  const obj2 = require("get initialized");
+  const stateFromStores = obj2.useStateFromStores(items, () => ChannelStore.getChannel(channelId));
+  const obj4 = require("CallTransferDockedCall");
+  const isHeldElsewhere = obj4.useIsHeldElsewhere(channelId);
+  [tmp7, c2] = react.useState(false);
+  _slicedToArray(react.useState(false), 2);
+  const items1 = [RTCConnectionStore];
+  require("get initialized");
+  if (!isHeldElsewhere) {
+    if (tmp7) {
+      _slicedToArray = stringResult;
+      const tmp2Result = channelId(18843);
+      const items2 = [stringResult, tmp.connectText];
+      tmp2Result(channelId, react.useCallback(f122019, []));
+      channelId(20242);
+      return <tmp2Result2 onPress={tmp2Result(channelId, react.useCallback(f122019, []))} props={props} accessibilityLabel={stringResult} style={tmp.connectButton}>{react.useMemo(() => jsx(Text_Text.Text, { variant: "body-sm/semibold", color: "text-overlay-light", style: connectText.connectText, children }), items2)}</tmp2Result2>;
+    }
+    const intl = tmp4(1113).intl;
     let isGuildStageVoiceResult;
+    const string = intl.string;
     if (stateFromStores != null) {
       isGuildStageVoiceResult = stateFromStores.isGuildStageVoice();
     }
-    isAtMaxCapacity = !isGuildStageVoiceResult;
+    const t = tmp4(1113).t;
+    stringResult = string(isGuildStageVoiceResult ? t["7vb2cc"] : t["96ANUN"]);
   }
-  const intl = tmp6(tmp3[8]).intl;
-  let isGuildStageVoiceResult1;
-  const string = intl.string;
-  if (stateFromStores != null) {
-    isGuildStageVoiceResult1 = stateFromStores.isGuildStageVoice();
-  }
-  const t = tmp6(tmp3[8]).t;
-  const stringResult = string(isGuildStageVoiceResult1 ? t["7vb2cc"] : t["96ANUN"]);
-  c6 = stringResult;
-  const tmp6Result = require("AgeGateUtils");
-  const tmp11 = tmp6Result.useIsChannelContentGated(stateFromStores) && null != guildId && null != channelId;
-  closure_7 = tmp11;
-  const tmp6Result2 = require("SpoilerChannelUtils");
-  const tmp12 = tmp6Result2.useIsChannelSpoilerGated(stateFromStores) && null != guildId && null != channelId;
-  closure_8 = tmp12;
-  const items1 = [stateFromStores, channelId];
-  onConnect = obj.useCallback(() => {
-    let isGuildStageVoiceResult;
-    if (stateFromStores != null) {
-      isGuildStageVoiceResult = obj.isGuildStageVoice();
-    }
-    if (isGuildStageVoiceResult) {
-      const obj3 = StageChannelModalActionCreators;
-      obj3.connectAndOpen(stateFromStores);
-    } else {
-      const obj2 = SelectedChannelActionCreatorsDefault;
-      const voiceChannel = obj2.selectVoiceChannel(channelId);
-    }
-  }, items1);
-  const items2 = [canConnect, isAtMaxCapacity, channelId, tmp11, tmp12, guildId, onConnect];
-  const callback1 = obj.useCallback(() => {
-    if (canConnect) {
-      const tmp2 = isAtMaxCapacity;
-      if (!tmp2) {
-        const tmp3 = closure_7;
-        if (!tmp3) {
-          const tmp4 = closure_8;
-          if (!tmp4) {
-            onConnect();
-          }
-        }
-      }
-    }
-    if (canConnect) {
-      const tmp16 = isAtMaxCapacity;
-      if (tmp16) {
-        const openAlert4 = useAlertStore.openAlert;
-        useAlertStore;
-        openAlert4(VoicePanelMaxCapacityAlert.VOICE_PANEL_MAX_CAPACITY_KEY, jsx(VoicePanelMaxCapacityAlertDefault, { channelId }));
-      } else {
-        const tmp17 = closure_7;
-        if (tmp17) {
-          const openAlert3 = useAlertStore.openAlert;
-          useAlertStore;
-          openAlert3(VoicePanelNsfwAlert.VOICE_PANEL_NSFW_KEY, jsx(VoicePanelNsfwAlertDefault, { guildId, onConnect }));
-        } else {
-          const tmp18 = closure_8;
-          if (tmp18) {
-            const openAlert2 = useAlertStore.openAlert;
-            useAlertStore;
-            openAlert2(VoicePanelSpoilerAlert.VOICE_PANEL_SPOILER_KEY, jsx(VoicePanelSpoilerAlertDefault, { channelId, onConnect }));
-          }
-        }
-      }
-    } else {
-      const openAlert = useAlertStore.openAlert;
-      useAlertStore;
-      openAlert(VoicePanelNoJoinPermissionsAlert.VOICE_PANEL_NO_JOIN_PERMS_KEY, jsx(VoicePanelNoJoinPermissionsAlertDefault, {}));
-    }
-  }, items2);
-  const element = { onPress: callback1, props, accessibilityLabel: stringResult, style: tmp.connectButton, children: obj.useMemo(() => jsx(Text_Text.Text, { variant: "body-sm/semibold", color: "text-overlay-light", style: connectText.connectText, children }), items3) };
-  items3 = [stringResult, tmp.connectText];
-  const tmp2Result = tmp2(tmp3[18]);
-  return isAtMaxCapacity(tmp2Result, element);
+  const intl2 = tmp4(1113).intl;
+  stringResult = intl2.string(tmp2(3535)["4nIedb"]);
 };

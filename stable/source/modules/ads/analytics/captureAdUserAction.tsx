@@ -1,25 +1,25 @@
-// Module ID: 9667
-// Function ID: 9668
+// Module ID: 9740
+// Function ID: 9741
 // Name: captureAdUserAction
-// Dependencies: [5, 9628, 1071, 6061, 9668, 9673, 9679, 9766, 1258, 1271, 1381, 9685, 9767, 9680, 9636, 9768, 2]
+// Dependencies: [5, 9702, 1071, 6113, 9741, 9746, 9752, 9840, 1258, 1271, 1381, 9758, 9841, 9753, 9710, 9842, 2]
 // Exports: captureAdUserAction
 
-// Module 9667 (captureAdUserAction)
+// Module 9740 (captureAdUserAction)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import AdCreativeType from "AdCreativeType" /* 6061 */;
-import getQuestLogger from "getQuestLogger" /* 9636 */;
-import AnalyticsActions from "AnalyticsActions" /* 9668 */;
-import QuestDataUtils from "QuestDataUtils" /* 9673 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9679 */;
-import AdDataUtils from "AdDataUtils" /* 9680 */;
-import getDeviceMetadataDefault from "getDeviceMetadata" /* 9685 */;
-import QuestHomeSearchSession from "QuestHomeSearchSession" /* 9766 */;
-import BrandSafetyContext from "BrandSafetyContext" /* 9767 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9768 */;
+import AdCreativeType from "AdCreativeType" /* 6113 */;
+import getQuestLogger from "getQuestLogger" /* 9710 */;
+import AnalyticsActions from "AnalyticsActions" /* 9741 */;
+import QuestDataUtils from "QuestDataUtils" /* 9746 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9752 */;
+import AdDataUtils from "AdDataUtils" /* 9753 */;
+import getDeviceMetadataDefault from "getDeviceMetadata" /* 9758 */;
+import QuestHomeSearchSession from "QuestHomeSearchSession" /* 9840 */;
+import BrandSafetyContext from "BrandSafetyContext" /* 9841 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9842 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import QuestStore from "QuestStore" /* 9628 */;
+import QuestStore from "QuestStore" /* 9702 */;
 import size from "module_2" /* 2 */;
 
 let c2, c5, c7, c8, click_id;
@@ -55,7 +55,7 @@ let obj = function _emitClickEventWithCreative() {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -151,7 +151,7 @@ let obj = function _emitClickEventWithCreative() {
             trackQuestEvent(obj13);
           }
           c8 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp54) {
         c8 = 3;
@@ -162,6 +162,7 @@ let obj = function _emitClickEventWithCreative() {
   return obj(...arguments);
 };
 obj = function _handleClickInternalAction() {
+  let constants;
   obj = _asyncToGenerator(async (arg0) => {
     const adCreativeType = arg0;
     let c4 = 0;
@@ -180,7 +181,7 @@ obj = function _handleClickInternalAction() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -230,7 +231,7 @@ obj = function _handleClickInternalAction() {
             return { value, done: true };
           }
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp8) {
           c3 = 3;
           throw tmp8;
@@ -253,7 +254,7 @@ obj = function _handleClickExternalAdvertiserCtaAction() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -281,7 +282,7 @@ obj = function _handleClickExternalAdvertiserCtaAction() {
           return obj;
         } else {
           c1 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp6) {
         c1 = 3;
@@ -385,7 +386,7 @@ obj = function _handleViewInternalSurfaceImpressionAction() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -453,7 +454,7 @@ obj = function _handleViewInternalSurfaceImpressionAction() {
           track(QUEST_CONTENT_VIEWED, obj8);
         }
         c5 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp30) {
         c5 = 3;
         throw tmp30;
@@ -471,6 +472,7 @@ const AnalyticEvents = Constants.AnalyticEvents;
 const result = size.fileFinishedImporting("modules/ads/analytics/captureAdUserAction.tsx");
 
 export function captureAdUserAction(type) {
+  let constants;
   function handleEndContentLoadAction(adCreativeType) {
     let adMetadataSealed;
     let adTrafficMetadataSealed;

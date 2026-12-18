@@ -1,27 +1,27 @@
-// Module ID: 12770
-// Function ID: 12771
+// Module ID: 12881
+// Function ID: 12882
 // Name: CheckpointWelcomeScreen
-// Dependencies: [17, 1389, 6121, 21, 575, 5188, 1499, 504, 5244, 1113, 3528, 12771, 12761, 12772, 12783, 3560, 12784, 2]
+// Dependencies: [17, 1389, 6173, 21, 575, 5244, 1500, 504, 5299, 1113, 3567, 12882, 12872, 12883, 12894, 3599, 12895, 2]
 // Exports: default
 
-// Module 12770 (CheckpointWelcomeScreen)
+// Module 12881 (CheckpointWelcomeScreen)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
-import _modDef3528 from "module_3528" /* 3528 */;
-import _modDef3560 from "module_3560" /* 3560 */;
-import UserUtils from "UserUtils" /* 5244 */;
-import CheckpointScreen from "CheckpointScreen" /* 12761 */;
-import useIsCheckpointWideDefault from "useIsCheckpointWide" /* 12771 */;
-import CheckpointNavigationControls from "CheckpointNavigationControls" /* 12772 */;
-import TextWritingAnimation from "TextWritingAnimation" /* 12783 */;
-import CheckpointKnickKnacksDefault from "CheckpointKnickKnacks" /* 12784 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
+import _modDef3567 from "module_3567" /* 3567 */;
+import _modDef3599 from "module_3599" /* 3599 */;
+import UserUtils from "UserUtils" /* 5299 */;
+import CheckpointScreen from "CheckpointScreen" /* 12872 */;
+import useIsCheckpointWideDefault from "useIsCheckpointWide" /* 12882 */;
+import CheckpointNavigationControls from "CheckpointNavigationControls" /* 12883 */;
+import TextWritingAnimation from "TextWritingAnimation" /* 12894 */;
+import CheckpointKnickKnacksDefault from "CheckpointKnickKnacks" /* 12895 */;
 import UserStore from "UserStore" /* 1389 */;
-import CheckpointConstants from "CheckpointConstants" /* 6121 */;
+import CheckpointConstants from "CheckpointConstants" /* 6173 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const CheckpointScreenDefault = CheckpointScreen;
@@ -77,7 +77,7 @@ export default function CheckpointWelcomeScreen() {
   const obj2 = UserUtils;
   const name = obj2.useName(stateFromStores);
   const intl = intl4.intl;
-  const stringResult = intl.string(_modDef3528["CdU/PF"]);
+  const stringResult = intl.string(_modDef3567["CdU/PF"]);
   let str = "Check\u200Bpoint";
   if ("Checkpoint" !== stringResult) {
     str = stringResult;
@@ -99,7 +99,7 @@ export default function CheckpointWelcomeScreen() {
     ({ titleText: arr7[0], wideTitleText: arr7[1] } = tmp);
     items3 = [hasOwnProperty(TextWritingAnimationDefault, obj6), ];
     ({ wideSubtitle: obj19.style, wideSubtitleText: obj19.textStyle } = tmp);
-    const obj7 = { style: null, textStyle: null, text: intl3.formatToPlainString(_modDef3560.xhZ23b, obj8), delay: delay + TextWritingAnimation.DURATION, variant: "heading-xl/medium" };
+    const obj7 = { style: null, textStyle: null, text: intl3.formatToPlainString(_modDef3599.xhZ23b, obj8), delay: delay + TextWritingAnimation.DURATION, variant: "heading-xl/medium" };
     const tmp2Result4 = TextWritingAnimationDefault;
     intl3 = tmp5(1113).intl;
     obj8 = { username: name };
@@ -131,7 +131,7 @@ export default function CheckpointWelcomeScreen() {
     }
     obj15 = { children: hasOwnProperty(View, obj9) };
     items6 = [hasOwnProperty(tmp2Result5, obj14), , ];
-    const obj16 = { style: tmp.subtitle, text: intl2.formatToPlainString(_modDef3560.xhZ23b, obj17), delay: tmp17 + TextWritingAnimation.DURATION, variant: "heading-xl/medium" };
+    const obj16 = { style: tmp.subtitle, text: intl2.formatToPlainString(_modDef3599.xhZ23b, obj17), delay: tmp17 + TextWritingAnimation.DURATION, variant: "heading-xl/medium" };
     const tmp2Result6 = TextWritingAnimationDefault;
     intl2 = tmp5(1113).intl;
     obj17 = { username: name };

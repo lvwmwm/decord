@@ -1,18 +1,18 @@
-// Module ID: 10278
-// Function ID: 10279
+// Module ID: 10351
+// Function ID: 10352
 // Name: SubscriptionAccountHoldNotice
-// Dependencies: [19, 17, 1071, 21, 5188, 575, 1188, 10279, 5710, 1113, 2179, 5724, 2]
+// Dependencies: [19, 17, 1071, 21, 5244, 575, 1188, 10352, 5762, 1113, 2180, 5776, 2]
 // Exports: default
 
-// Module 10278 (SubscriptionAccountHoldNotice)
+// Module 10351 (SubscriptionAccountHoldNotice)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import PremiumUtils from "PremiumUtils" /* 2179 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10279 */;
+import PremiumUtils from "PremiumUtils" /* 2180 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10352 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5188 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -46,12 +46,12 @@ export default function SubscriptionAccountHoldNotice(subscription) {
     const Icon = subscription(1188).Icon;
     items = [closure_6(Icon, obj3), ];
     const obj4 = { style: tmp.text, variant: "body-sm/medium", children: format(v7I21Iz, obj5) };
-    const Text = subscription(5710).Text;
+    const Text = subscription(5762).Text;
     const intl = subscription(1113).intl;
     format = intl.format;
     obj5 = { endDate: subscription.currentPeriodEnd, planDescription: obj6.getDisplayName(subscription.planId) };
     v7I21Iz = subscription(1113).t["7I21Iz"];
-    obj6 = subscription(2179);
+    obj6 = subscription(2180);
     items[1] = closure_6(Text, obj4);
     items1 = [closure_7(closure_4, obj2), ];
     const obj7 = {
@@ -63,7 +63,7 @@ export default function SubscriptionAccountHoldNotice(subscription) {
           return c3(obj.getExternalSubscriptionMethodUrl(subscription.paymentGateway, "PAYMENT_SOURCE_MANAGEMENT"));
         }
     };
-    const Button = subscription(5724).Button;
+    const Button = subscription(5776).Button;
     intl2 = subscription(1113).intl;
     items1[1] = closure_6(Button, obj7);
     tmp2 = closure_7(closure_4, obj);

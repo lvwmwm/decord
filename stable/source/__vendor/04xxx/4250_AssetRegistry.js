@@ -7,4 +7,4 @@
 import AssetRegistry from "AssetRegistry" /* 1119 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9zcGF0aWFsX2F1ZGlv", scales: [1], hash: "af07d7dac221930bca28e21d75d1535b", name: "en-GB.messages.af07d7dac221930bca28e21d75d1535b.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/slayer_storefront/intl", scales: [1], hash: "9d794fff4ca119969357530d349bdaf5", name: "BlackFridayGameExitPromo.compiled.messages", type: "jsona" });

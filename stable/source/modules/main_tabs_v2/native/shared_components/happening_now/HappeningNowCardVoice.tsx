@@ -1,23 +1,23 @@
-// Module ID: 18242
-// Function ID: 18243
+// Module ID: 18390
+// Function ID: 18391
 // Name: HappeningNowCardVoice
-// Dependencies: [19, 17, 8564, 1389, 5394, 17340, 1071, 21, 5188, 1258, 12183, 2124, 18225, 17341, 6771, 15719, 18235, 8567, 504, 12, 1257, 5805, 1113, 2]
+// Dependencies: [19, 17, 8638, 1389, 5445, 17483, 1071, 21, 5244, 1258, 12304, 2125, 18373, 17484, 6826, 15850, 18383, 8641, 504, 12, 1257, 5857, 1113, 2]
 // Exports: useVoiceChannelUsers
 
-// Module 18242 (HappeningNowCardVoice)
+// Module 18390 (HappeningNowCardVoice)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import asyncRequire from "asyncRequire" /* 2124 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5805 */;
-import HappeningNowConstants from "HappeningNowConstants" /* 17340 */;
+import asyncRequire from "asyncRequire" /* 2125 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5857 */;
+import HappeningNowConstants from "HappeningNowConstants" /* 17483 */;
 import react from "react" /* 19 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8564 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8638 */;
 import UserStore from "UserStore" /* 1389 */;
-import VoiceStateStore from "VoiceStateStore" /* 5394 */;
+import VoiceStateStore from "VoiceStateStore" /* 5445 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5188 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -59,6 +59,7 @@ const AnalyticEvents = Constants.AnalyticEvents;
 ({ jsx: c10, jsxs: unpackModuleId } = Fragment);
 let closure_12 = createStyles.createStyles({ content: { flexShrink: 1 }, avatars: { marginRight: 12 } });
 const memoResult = react.memo(function VoiceChannelCard(guildId) {
+  let constants;
   let items3;
   let items4;
   let obj6;

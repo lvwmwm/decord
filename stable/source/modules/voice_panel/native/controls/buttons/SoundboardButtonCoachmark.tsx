@@ -1,19 +1,19 @@
-// Module ID: 20037
-// Function ID: 20038
+// Module ID: 20251
+// Function ID: 20252
 // Name: SoundboardButtonCoachmark
-// Dependencies: [19, 17, 5034, 21, 5188, 20038, 18682, 1113, 13445, 11460, 2]
+// Dependencies: [19, 17, 5090, 21, 5244, 20252, 18854, 1113, 13559, 11559, 2]
 // Exports: default
 
-// Module 20037 (SoundboardButtonCoachmark)
+// Module 20251 (SoundboardButtonCoachmark)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl4 from "intl" /* 1113 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5034 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13445 */;
-import soundboard_SoundboardActionCreators from "soundboard/SoundboardActionCreators" /* 18682 */;
-import SpeakerSpotIllustration from "SpeakerSpotIllustration" /* 20038 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13559 */;
+import soundboard_SoundboardActionCreators from "soundboard/SoundboardActionCreators" /* 18854 */;
+import SpeakerSpotIllustration from "SpeakerSpotIllustration" /* 20252 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5188 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 function SoundboardButtonCoachmarkImage() {
@@ -26,6 +26,7 @@ let closure_7 = createStyles.createStyles({ imageContainer: { alignItems: "cente
 let result = size.fileFinishedImporting("modules/voice_panel/native/controls/buttons/SoundboardButtonCoachmark.tsx");
 
 export default function SoundboardButtonCoachmark(isVisible) {
+  let constants;
   isVisible = isVisible.isVisible;
   const channel = isVisible.channel;
   const markAsDismissed = isVisible.markAsDismissed;

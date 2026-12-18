@@ -1,45 +1,68 @@
-// Module ID: 11789
-// Function ID: 11790
+// Module ID: 11895
+// Function ID: 11896
 // Name: UserProfileEmbedCard
-// Dependencies: [5130, 1389, 7789, 1089, 575, 5013, 8381, 8735, 5805, 8606, 2]
+// Dependencies: [5245, 8638, 5111, 5156, 5186, 6097, 1389, 7852, 1089, 575, 5068, 8796, 11896, 11897, 11898, 8448, 11899, 11900, 8475, 5299, 8810, 5857, 8680, 2]
 // Exports: userProfileEmbedCardKey
 
-// Module 11789 (UserProfileEmbedCard)
+// Module 11895 (UserProfileEmbedCard)
 import nativeDefault from "native" /* 575 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5805 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8381 */;
-import NativeChatCapabilities from "NativeChatCapabilities" /* 8606 */;
-import useDisplayProfile from "useDisplayProfile" /* 8735 */;
-import RelationshipStore from "RelationshipStore" /* 5130 */;
+import UserUtilsDefault from "UserUtils" /* 5299 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5857 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8448 */;
+import createDisplayNameStylesMobile from "createDisplayNameStylesMobile" /* 8475 */;
+import NativeChatCapabilities from "NativeChatCapabilities" /* 8680 */;
+import UserProfileGradientUtils from "UserProfileGradientUtils" /* 8796 */;
+import useDisplayProfile from "useDisplayProfile" /* 8810 */;
+import useIsUserProfileObfuscated from "useIsUserProfileObfuscated" /* 11896 */;
+import useShouldShowMutualInfo from "useShouldShowMutualInfo" /* 11897 */;
+import useUserProfileMutuals from "useUserProfileMutuals" /* 11898 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8638 */;
+import GuildRecord from "GuildRecord" /* 5111 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
+import SortedGuildStore from "SortedGuildStore" /* 6097 */;
 import UserStore from "UserStore" /* 1389 */;
-import UserProfileStore from "UserProfileStore" /* 7789 */;
-import ColorUtils from "utils/ColorUtils" /* 1089 */;
+import UserProfileStore from "UserProfileStore" /* 7852 */;
+import ColorUtils_mod from "utils/ColorUtils" /* 1089 */;
 import size from "module_2" /* 2 */;
 
+let guild;
+
+let hasOwnProperty;
+let metroRequire;
 function readUserProfileEmbedCard(code, guild_id, id) {
   let _private;
   let bannerURL;
+  let int2hslResult;
   let primaryColor;
   let str2;
-  let tmp14Result4;
-  const user = UserStore.getUser(code);
+  let str3;
+  let substr1;
+  let tmp21;
+  let tmp29;
+  let tmp32Result11;
+  let tmp32Result12;
+  let userTag;
+  let obj = UserStore;
+  let user = UserStore.getUser(code);
   if (null == user) {
     const isFetchingProfileResult = UserProfileStore.isFetchingProfile(code, guild_id);
-    const tmp13 = !isFetchingProfileResult && null != UserProfileStore.getUserProfile(code);
-    return tmp13 ? closure_7 : closure_6;
+    const tmp31 = !isFetchingProfileResult && null != UserProfileStore.getUserProfile(code);
+    return tmp31 ? closure_13 : closure_12;
   } else {
-    let tmp8;
-    let obj4;
-    const obj9 = useDisplayProfile;
-    const displayProfile = obj9.getDisplayProfile(code, guild_id);
+    let tmp7;
+    let obj7;
+    const obj18 = useDisplayProfile;
+    const displayProfile = obj18.getDisplayProfile(code, guild_id);
     let guildId = guild_id;
     if (null != displayProfile) {
       guildId = displayProfile.guildId;
     }
-    const obj2 = NicknameUtilsDefault;
-    const name = obj2.getName(guildId, id, user);
-    const tmp14Result = renderer_EmbedUtils;
-    const assetUriForEmbed = tmp14Result.getAssetUriForEmbed(user.getAvatarSource(guildId));
+    const obj3 = NicknameUtilsDefault;
+    const name = obj3.getName(guild_id, id, user);
+    const tmp32Result = renderer_EmbedUtils;
+    let assetUriForEmbed = tmp32Result.getAssetUriForEmbed(user.getAvatarSource(guildId));
     const isBlockedResult = RelationshipStore.isBlocked(code);
     const isIgnoredResult = RelationshipStore.isIgnored(code);
     if (isBlockedResult) {
@@ -48,39 +71,159 @@ function readUserProfileEmbedCard(code, guild_id, id) {
         if (isBlockedResult) {
           str = "block";
         }
-        tmp8 = str;
+        tmp7 = str;
       } else {
-        const IgnoreProfileSpeedbumpDisabled = tmp14(5013).IgnoreProfileSpeedbumpDisabled;
-        tmp8 = null;
+        const IgnoreProfileSpeedbumpDisabled = tmp32(5068).IgnoreProfileSpeedbumpDisabled;
+        tmp7 = null;
       }
     } else {
-      tmp8 = null;
+      tmp7 = null;
     }
-    if (null != tmp8) {
-      obj4 = { type: "restricted", speedBumpType: tmp8, displayName: name, avatarUri: assetUriForEmbed };
-      const obj = { type: "restricted", speedBumpType: tmp8, displayName: name, avatarUri: assetUriForEmbed };
+    if (null != tmp7) {
+      let obj2 = { type: "restricted", speedBumpType: tmp7, displayName: name, avatarUri: assetUriForEmbed };
+      obj7 = obj2;
     } else {
-      const tmp14Result3 = NativeChatCapabilities;
-      if (tmp14Result3.nativeChatSupportsUserProfileEmbed()) {
-        const obj3 = { type: "native_card", title: name, avatarUri: tmp14Result4.getAssetUriForEmbed(user.getAvatarSource(guild_id, false, 80)), bannerUri: bannerURL, bannerColor: primaryColor };
+      const tmp32Result10 = NativeChatCapabilities;
+      if (tmp32Result10.nativeChatSupportsUserProfileEmbed()) {
+        let member = null;
+        if (null != guild_id) {
+          member = GuildMemberStore.getMember(guild_id, user.id);
+        }
+        const obj4 = { type: "native_card", title: name, displayNameStyles: tmp32Result11.createDisplayNameStylesMobile(user, member), username: userTag, pronouns: str3, avatarUri: tmp32Result12.getAssetUriForEmbed(user.getAvatarSource(guild_id, false, 80)), bannerUri: bannerURL, viewProfileButtonColor: int2hslResult, bannerColor: primaryColor, mutuals: tmp21 };
+        userTag = null;
+        tmp32Result11 = createDisplayNameStylesMobile;
+        if (!user.isProvisional) {
+          const tmp2Result = UserUtilsDefault;
+          userTag = tmp2Result.getUserTag(user);
+        }
+        str3 = undefined;
+        if (displayProfile != null) {
+          str3 = displayProfile.pronouns;
+        }
+        if (str3 == null) {
+          str3 = "";
+        }
         bannerURL = undefined;
-        tmp14Result4 = renderer_EmbedUtils;
+        tmp32Result12 = renderer_EmbedUtils;
         if (displayProfile != null) {
           bannerURL = displayProfile.getBannerURL({ canAnimate: false, size: 600 });
         }
         if (bannerURL == null) {
           bannerURL = null;
         }
+        let canEditThemes;
+        if (displayProfile != null) {
+          canEditThemes = displayProfile.canEditThemes;
+        }
+        int2hslResult = null;
+        if (true === canEditThemes) {
+          const themeColors = displayProfile.themeColors;
+          let first;
+          const calculateButtonColor = UserProfileGradientUtils.calculateButtonColor;
+          UserProfileGradientUtils;
+          if (themeColors != null) {
+            first = themeColors[0];
+          }
+          if (first == null) {
+            first = closure_14;
+          }
+          let saturation = null;
+          const calculateButtonColorResult = calculateButtonColor(first);
+          const int2hsl = ColorUtils.int2hsl;
+          ColorUtils;
+          if (AccessibilityStore.desaturateUserColors) {
+            saturation = AccessibilityStore.saturation;
+          }
+          int2hslResult = int2hsl(calculateButtonColorResult, false, saturation);
+        }
         primaryColor = undefined;
         if (displayProfile != null) {
           primaryColor = displayProfile.primaryColor;
         }
         if (primaryColor == null) {
-          primaryColor = closure_8;
+          primaryColor = closure_15;
         }
-        obj4 = obj3;
+        tmp21 = null;
+        if (!user.isNonUserBot()) {
+          tmp21 = null;
+          if (!RelationshipStore.isBlocked(user.id)) {
+            tmp21 = null;
+            if (!RelationshipStore.isIgnored(user.id)) {
+              const tmp32Result15 = useIsUserProfileObfuscated;
+              const isUserProfileObfuscated = tmp32Result15.getIsUserProfileObfuscated(user, UserProfileStore.getUserProfile(user.id));
+              const getShouldShowMutualInfo = useShouldShowMutualInfo.getShouldShowMutualInfo;
+              useShouldShowMutualInfo;
+              const currentUser = obj.getCurrentUser();
+              id = undefined;
+              if (currentUser != null) {
+                id = currentUser.id;
+              }
+              tmp21 = null;
+              if (getShouldShowMutualInfo(user, id, isUserProfileObfuscated)) {
+                let items;
+                if (user.bot) {
+                  items = [];
+                } else {
+                  items = obj12.getMutualFriends(user.id);
+                }
+                const mutualGuilds = obj12.getMutualGuilds(user.id);
+                tmp21 = null;
+                if (null != items) {
+                  tmp21 = null;
+                  if (null != mutualGuilds) {
+                    if (0 !== items.length) {
+                      let items1;
+                      if (items.length > 0) {
+                        items1 = [];
+                      } else {
+                        const tmp32Result17 = useUserProfileMutuals;
+                        const sortMutualGuildsResult = tmp32Result17.sortMutualGuilds(mutualGuilds, SortedGuildStore.getFlattenedGuildIds());
+                        const substr = sortMutualGuildsResult.slice(0, 3);
+                        items1 = substr.map((guild) => {
+                          guild = guild.guild;
+                          let assetUriForEmbed = null;
+                          if (null != guild.icon) {
+                            const obj = renderer_EmbedUtils;
+                            assetUriForEmbed = obj.getAssetUriForEmbed(closure_1_6(guild, 16));
+                          }
+                          const obj2 = { iconUrl: assetUriForEmbed, acronym: closure_1_5(guild) };
+                          return obj2;
+                        });
+                      }
+                      let tmp27 = null;
+                      if (items.length > 0) {
+                        tmp27 = tmp2(11899)(items.length);
+                      }
+                      const obj6 = {
+                        mutualFriendsLabel: tmp27,
+                        mutualFriendAvatarUrls: substr1.map((user) => {
+                                              user = user.user;
+                                              const obj = renderer_EmbedUtils;
+                                              return obj.getAssetUriForEmbed(user.getAvatarSource(undefined, false, 16));
+                                            }),
+                        mutualGuildsLabel: tmp29,
+                        mutualGuildIcons: items1
+                      };
+                      const tmp32Result18 = useUserProfileMutuals;
+                      const sortMutualFriendsResult = tmp32Result18.sortMutualFriends(items, UserAffinitiesV2Store.getUserAffinitiesMap());
+                      substr1 = sortMutualFriendsResult.slice(0, 3);
+                      tmp29 = null;
+                      if (mutualGuilds.length > 0) {
+                        tmp29 = tmp2(11900)(mutualGuilds.length);
+                      }
+                      tmp21 = obj6;
+                    } else {
+                      tmp21 = null;
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+        obj7 = obj4;
       } else {
-        obj4 = { type: "card", title: name, username: user.username, pronouns: str2, avatarUri: assetUriForEmbed, isPrivate: true === _private };
+        obj7 = { type: "card", title: name, username: user.username, pronouns: str2, avatarUri: assetUriForEmbed, isPrivate: true === _private };
         str2 = undefined;
         if (displayProfile != null) {
           str2 = displayProfile.pronouns;
@@ -94,41 +237,70 @@ function readUserProfileEmbedCard(code, guild_id, id) {
         }
       }
     }
-    return obj4;
+    return obj7;
   }
 }
-let closure_6 = { type: "loading" };
-let closure_7 = { type: "hidden" };
-let closure_8 = ColorUtils.hex2int(nativeDefault.unsafe_rawColors.PRIMARY_800);
+({ getGuildAcronym: hasOwnProperty, getGuildIconSource: metroRequire } = GuildRecord);
+let closure_12 = { type: "loading" };
+let closure_13 = { type: "hidden" };
+let ColorUtils = ColorUtils_mod;
+let closure_14 = ColorUtils.hex2int(nativeDefault.unsafe_rawColors.PRIMARY_530);
+ColorUtils = ColorUtils_mod;
+let closure_15 = ColorUtils.hex2int(nativeDefault.unsafe_rawColors.PRIMARY_800);
 const result = size.fileFinishedImporting("modules/user_profile/native/UserProfileEmbedCard.tsx");
 
 export { readUserProfileEmbedCard };
 export function userProfileEmbedCardKey(nextResult, guild_id, id) {
   let bannerUri;
-  let type;
   const tmp = readUserProfileEmbedCard(nextResult, guild_id, id);
   if ("restricted" === tmp.type) {
     const items = [, , , ];
     ({ type: arr3[0], speedBumpType: arr3[1], displayName: arr3[2], avatarUri: arr3[3] } = tmp);
-    type = items.join("\0");
+    return items.join("\0");
   } else if ("native_card" === tmp.type) {
-    const items1 = [, , , , ];
-    ({ type: arr2[0], title: arr2[1], avatarUri: arr2[2], bannerUri } = tmp);
+    const displayNameStyles = tmp.displayNameStyles;
+    let str3;
+    const _String2 = String;
+    if (displayNameStyles != null) {
+      str3 = displayNameStyles.fontId;
+    }
+    if (str3 == null) {
+      str3 = "";
+    }
+    const items1 = [, , , , , , , , , ];
+    ({ type: arr2[0], title: arr2[1] } = tmp);
+    items1[2] = _String2(str3);
+    let str4 = tmp.username;
+    if (str4 == null) {
+      str4 = "";
+    }
+    items1[3] = str4;
+    ({ pronouns: arr2[4], avatarUri: arr2[5], bannerUri } = tmp);
     if (bannerUri == null) {
       bannerUri = "";
     }
-    items1[3] = bannerUri;
-    const _String2 = String;
-    items1[4] = String(tmp.bannerColor);
-    type = items1.join("\0");
-  } else if ("card" !== tmp.type) {
-    type = tmp.type;
+    items1[6] = bannerUri;
+    let str5 = tmp.viewProfileButtonColor;
+    if (str5 == null) {
+      str5 = "";
+    }
+    items1[7] = str5;
+    const _String3 = String;
+    items1[8] = String(tmp.bannerColor);
+    const _JSON = JSON;
+    items1[9] = JSON.stringify(tmp.mutuals);
+    return items1.join("\0");
   } else {
-    const items2 = [, , , , , ];
-    ({ type: arr[0], title: arr[1], username: arr[2], pronouns: arr[3], avatarUri: arr[4] } = tmp);
-    const _String = String;
-    items2[5] = String(tmp.isPrivate);
-    type = items2.join("\0");
+    let type;
+    if ("card" !== tmp.type) {
+      type = tmp.type;
+    } else {
+      const items2 = [, , , , , ];
+      ({ type: arr[0], title: arr[1], username: arr[2], pronouns: arr[3], avatarUri: arr[4] } = tmp);
+      const _String = String;
+      items2[5] = String(tmp.isPrivate);
+      type = items2.join("\0");
+    }
+    return type;
   }
-  return type;
 }

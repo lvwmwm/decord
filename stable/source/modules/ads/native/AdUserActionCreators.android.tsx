@@ -1,15 +1,15 @@
-// Module ID: 9683
-// Function ID: 9684
+// Module ID: 9756
+// Function ID: 9757
 // Name: AdUserActionCreators
-// Dependencies: [5, 9681, 1071, 1258, 572, 9684, 2]
+// Dependencies: [5, 9754, 1071, 1258, 572, 9757, 2]
 // Exports: fetchAdUser
 
-// Module 9683 (AdUserActionCreators)
+// Module 9756 (AdUserActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import react_nativeDefault from "react-native" /* 9684 */;
+import react_nativeDefault from "react-native" /* 9757 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import AdUserStore from "AdUserStore" /* 9681 */;
+import AdUserStore from "AdUserStore" /* 9754 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -18,6 +18,7 @@ let adUser, duration_ms, duration_ms2, googleAdvertisingId, message;
 let closure_4;
 let hasOwnProperty;
 let obj = function _fetchAdUser() {
+  let constants;
   obj = _asyncToGenerator(async (_location) => {
     let closure_2;
     let c5 = 0;
@@ -34,7 +35,7 @@ let obj = function _fetchAdUser() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c4;
@@ -126,7 +127,7 @@ let obj = function _fetchAdUser() {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp54) {
           duration_ms = tmp54;
           if (0 === c4) {

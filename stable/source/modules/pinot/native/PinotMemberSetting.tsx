@@ -1,23 +1,23 @@
-// Module ID: 17989
-// Function ID: 17990
+// Module ID: 18137
+// Function ID: 18138
 // Name: PinotMemberSetting
-// Dependencies: [17, 1071, 8419, 21, 5188, 575, 11778, 1113, 3628, 9157, 11699, 2194, 5710, 8038, 2]
+// Dependencies: [17, 1071, 8486, 21, 5244, 575, 11884, 1113, 3667, 9231, 11808, 2195, 5762, 8103, 2]
 // Exports: usePinotDataPrivacySections
 
-// Module 17989 (PinotMemberSetting)
+// Module 18137 (PinotMemberSetting)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1113 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
-import _modDef3628 from "module_3628" /* 3628 */;
-import Text_Text from "Text/Text" /* 5710 */;
-import SettingsConstants from "SettingsConstants" /* 8419 */;
-import PinotExperiment from "PinotExperiment" /* 9157 */;
-import PinotMemberSettingState from "PinotMemberSettingState" /* 11699 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
+import _modDef3667 from "module_3667" /* 3667 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import SettingsConstants from "SettingsConstants" /* 8486 */;
+import PinotExperiment from "PinotExperiment" /* 9231 */;
+import PinotMemberSettingState from "PinotMemberSettingState" /* 11808 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5188 */;
-import SettingBuilders from "SettingBuilders" /* 11778 */;
+import createStyles from "createStyles" /* 5244 */;
+import SettingBuilders from "SettingBuilders" /* 11884 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -34,7 +34,7 @@ function PinotMemberSettingFooter() {
   const obj2 = HelpdeskUtilsDefault;
   const articleURL = obj2.getArticleURL(HelpdeskArticles.DISCOVERABLE_CONTENT_ON_THE_WEB);
   const obj3 = { style: tmp.footer, children: items };
-  const obj4 = { variant: "body-xs/normal", color: "text-muted", children: intl.format(_modDef3628.V0EPTo, { learnMoreURL: articleURL }) };
+  const obj4 = { variant: "body-xs/normal", color: "text-muted", children: intl.format(_modDef3667.V0EPTo, { learnMoreURL: articleURL }) };
   const Text = Text_Text.Text;
   intl = intl3.intl;
   items = [metroRequire(Text, obj4), ];
@@ -43,8 +43,8 @@ function PinotMemberSettingFooter() {
   const tmp7 = View;
   const tmp8 = metroRequire;
   if (locked) {
-    const obj5 = { type: "info", message: intl2.format(_modDef3628.Z9bKIJ, obj6), role: "none" };
-    const InlineNotice = tmp2(8038).InlineNotice;
+    const obj5 = { type: "info", message: intl2.format(_modDef3667.Z9bKIJ, obj6), role: "none" };
+    const InlineNotice = tmp2(8103).InlineNotice;
     intl2 = tmp2(1113).intl;
     obj6 = { learnMoreURL: articleURL };
     tmp8Result = tmp8(InlineNotice, obj5);
@@ -63,7 +63,7 @@ let closure_9 = createStyles.createStyles(obj);
 let obj3 = {
   useTitle() {
     const intl = intl3.intl;
-    return intl.string(_modDef3628.M33rl6);
+    return intl.string(_modDef3667.M33rl6);
   },
   parent: MobileUserSettings.DATA_AND_PRIVACY,
   usePredicate() {

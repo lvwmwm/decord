@@ -1,10 +1,10 @@
-// Module ID: 13684
-// Function ID: 13685
+// Module ID: 13795
+// Function ID: 13796
 // Name: RoleSubscriptionsLinkingUtil
-// Dependencies: [5, 1071, 5044, 9539, 2124, 3, 9543, 2]
+// Dependencies: [5, 1071, 5100, 9612, 2125, 3, 9616, 2]
 
-// Module 13684 (RoleSubscriptionsLinkingUtil)
-import ChannelConstants from "ChannelConstants" /* 5044 */;
+// Module 13795 (RoleSubscriptionsLinkingUtil)
+import ChannelConstants from "ChannelConstants" /* 5100 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -18,6 +18,7 @@ function performRoleSubscriptionUpsellRedirect() {
   return obj(...arguments);
 }
 let obj = function _performRoleSubscriptionUpsellRedirect() {
+  let constants;
   let paths;
   obj = _asyncToGenerator(async function(arg0, value) {
     let closure_0 = arg0;
@@ -31,7 +32,7 @@ let obj = function _performRoleSubscriptionUpsellRedirect() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c4;
@@ -111,6 +112,7 @@ let obj = function _performRoleSubscriptionUpsellRedirect() {
   return obj(...arguments);
 };
 obj = function _performRoleSubscriptionTeamCreationRedirect() {
+  let constants;
   obj = _asyncToGenerator(async (arg0, value) => {
     if (c0 === 2) {
       c0 = 3;
@@ -122,7 +124,7 @@ obj = function _performRoleSubscriptionTeamCreationRedirect() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -150,7 +152,7 @@ obj = function _performRoleSubscriptionTeamCreationRedirect() {
           return obj;
         } else {
           c0 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp6) {
         c0 = 3;
@@ -173,7 +175,7 @@ obj = function _performRoleSubscriptionEditPayoutRedirect() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -201,7 +203,7 @@ obj = function _performRoleSubscriptionEditPayoutRedirect() {
           return obj;
         } else {
           c1 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp7) {
         c1 = 3;
@@ -228,7 +230,7 @@ obj = function _performDeveloperPortalRedirectWithTokenHandoff() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c4;

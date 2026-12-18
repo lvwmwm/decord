@@ -1,19 +1,19 @@
-// Module ID: 18600
-// Function ID: 18601
+// Module ID: 18751
+// Function ID: 18752
 // Name: usePrivateProfileCoachmarkProps
-// Dependencies: [19, 17, 1071, 5034, 21, 5188, 18601, 1197, 1113, 8277, 5013, 5021, 8206, 2]
+// Dependencies: [19, 17, 1071, 5090, 21, 5244, 18752, 1197, 1113, 8345, 5068, 5076, 8274, 2]
 // Exports: usePrivateProfileCoachmarkProps
 
-// Module 18600 (usePrivateProfileCoachmarkProps)
+// Module 18751 (usePrivateProfileCoachmarkProps)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1113 */;
-import dismissible_content from "dismissible_content" /* 5021 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5034 */;
-import PrivateProfileAbstractUI from "PrivateProfileAbstractUI" /* 18601 */;
+import dismissible_content from "dismissible_content" /* 5076 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
+import PrivateProfileAbstractUI from "PrivateProfileAbstractUI" /* 18752 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5188 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 function PrivateProfileCoachmarkImage() {
@@ -27,6 +27,7 @@ let closure_7 = createStyles.createStyles({ imageContainer: { alignItems: "cente
 const result = size.fileFinishedImporting("modules/user_profile/native/usePrivateProfileCoachmarkProps.tsx");
 
 export function usePrivateProfileCoachmarkProps(visibleContent) {
+  let constants;
   let constants2;
   visibleContent = visibleContent.visibleContent;
   const markAsDismissed = visibleContent.markAsDismissed;

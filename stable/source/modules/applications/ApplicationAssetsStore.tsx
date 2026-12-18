@@ -1,9 +1,9 @@
-// Module ID: 7744
-// Function ID: 7745
+// Module ID: 7800
+// Function ID: 7801
 // Name: ApplicationAssetsStore
 // Dependencies: [12, 504, 572, 2]
 
-// Module 7744 (ApplicationAssetsStore)
+// Module 7800 (ApplicationAssetsStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -38,6 +38,7 @@ class ApplicationAssetsStore extends Store {
     return NOT_FETCHED;
   }
   getFetchingIds() {
+    let constants;
     const entries = Object.entries(obj);
     const found = entries.filter((item) => {
       let tmp;

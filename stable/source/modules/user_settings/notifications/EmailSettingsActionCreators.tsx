@@ -1,22 +1,23 @@
-// Module ID: 17544
-// Function ID: 17545
+// Module ID: 17689
+// Function ID: 17690
 // Name: EmailSettingsActionCreators
-// Dependencies: [5, 15596, 17545, 1071, 572, 5862, 1266, 5049, 17546, 2]
+// Dependencies: [5, 15728, 17690, 1071, 572, 5914, 1266, 5105, 17691, 2]
 // Exports: fetchEmailSettings, updateEmailSetting, updateMarketingEmailSettings
 
-// Module 17544 (EmailSettingsActionCreators)
+// Module 17689 (EmailSettingsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5862 */;
-import EmailSettingsConstants from "EmailSettingsConstants" /* 17545 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5914 */;
+import EmailSettingsConstants from "EmailSettingsConstants" /* 17690 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import EmailSettingsStore from "EmailSettingsStore" /* 15596 */;
+import EmailSettingsStore from "EmailSettingsStore" /* 15728 */;
 import size from "module_2" /* 2 */;
 
 let c4, closure_3, closure_4;
 
 let obj = function _fetchEmailSettings() {
+  let constants;
   let isFetching;
   obj = _asyncToGenerator(async (arg0, value) => {
     let obj7;
@@ -30,7 +31,7 @@ let obj = function _fetchEmailSettings() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c2;
@@ -97,7 +98,7 @@ let obj = function _fetchEmailSettings() {
           return obj11;
         }
         c4 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp25) {
         if (0 === c2) {
           c4 = 3;
@@ -121,6 +122,7 @@ function getPreviousCategories(arg0) {
   return obj;
 }
 obj = function _updateEmailSetting() {
+  let constants;
   obj = _asyncToGenerator(async (arg0, value) => {
     let closure_0 = arg0;
     let c6 = 0;
@@ -143,7 +145,7 @@ obj = function _updateEmailSetting() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -206,7 +208,7 @@ obj = function _updateEmailSetting() {
               c5 = 0;
             }
             c7 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp21) {
           closure_4 = tmp21;
@@ -223,6 +225,7 @@ obj = function _updateEmailSetting() {
   return obj(...arguments);
 };
 obj = function _updateMarketingEmailSettings() {
+  let constants;
   obj = _asyncToGenerator(async (arg0, value) => {
     let obj6;
     let obj7;
@@ -237,7 +240,7 @@ obj = function _updateMarketingEmailSettings() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -299,7 +302,7 @@ obj = function _updateMarketingEmailSettings() {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp21) {
         let closure_2 = tmp21;

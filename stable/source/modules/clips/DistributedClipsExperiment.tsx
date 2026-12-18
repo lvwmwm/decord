@@ -1,10 +1,10 @@
-// Module ID: 15896
-// Function ID: 15897
+// Module ID: 16027
+// Function ID: 16028
 // Name: DistributedClipsExperiment
-// Dependencies: [1454, 2]
+// Dependencies: [1453, 2]
 
-// Module 15896 (DistributedClipsExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 16027 (DistributedClipsExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

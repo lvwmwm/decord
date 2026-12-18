@@ -1,14 +1,14 @@
-// Module ID: 16808
-// Function ID: 16809
+// Module ID: 16959
+// Function ID: 16960
 // Name: shareGuardianConnectLink
-// Dependencies: [8280, 8940, 1113, 2876, 2]
+// Dependencies: [8348, 9014, 1113, 2881, 2]
 // Exports: shareGuardianConnectLink
 
-// Module 16808 (shareGuardianConnectLink)
+// Module 16959 (shareGuardianConnectLink)
 import intl2 from "intl" /* 1113 */;
-import _modDef2876 from "module_2876" /* 2876 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8280 */;
-import showShareActionSheet2 from "showShareActionSheet" /* 8940 */;
+import _modDef2881 from "module_2881" /* 2881 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8348 */;
+import showShareActionSheet2 from "showShareActionSheet" /* 9014 */;
 import size from "module_2" /* 2 */;
 
 let closure_3 = FamilyCenterConstants.FAMILY_CENTER_REQUEST_QR_CODE_URL;
@@ -21,7 +21,7 @@ export function shareGuardianConnectLink(stateFromStores, linkCode) {
   if (username == null) {
     username = stateFromStores.username;
   }
-  const obj = { message: intl.formatToPlainString(_modDef2876.lVD5Nd, { username, url: tmp }) };
+  const obj = { message: intl.formatToPlainString(_modDef2881.lVD5Nd, { username, url: tmp }) };
   const showShareActionSheet = showShareActionSheet2.showShareActionSheet;
   showShareActionSheet2;
   intl = intl2.intl;

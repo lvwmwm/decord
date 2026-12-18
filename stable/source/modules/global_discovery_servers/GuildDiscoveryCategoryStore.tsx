@@ -1,16 +1,16 @@
-// Module ID: 18776
-// Function ID: 18777
+// Module ID: 18956
+// Function ID: 18957
 // Name: GuildDiscoveryCategoryStore
-// Dependencies: [9179, 12, 504, 1257, 1113, 572, 2]
+// Dependencies: [9253, 12, 504, 1257, 1113, 572, 2]
 // Exports: areDiscoveryCategoriesEqual
 
-// Module 18776 (GuildDiscoveryCategoryStore)
+// Module 18956 (GuildDiscoveryCategoryStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl2 from "intl" /* 1113 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import GlobalDiscoveryServersConstants from "GlobalDiscoveryServersConstants" /* 9179 */;
+import GlobalDiscoveryServersConstants from "GlobalDiscoveryServersConstants" /* 9253 */;
 import size from "module_2" /* 2 */;
 
 let c3;

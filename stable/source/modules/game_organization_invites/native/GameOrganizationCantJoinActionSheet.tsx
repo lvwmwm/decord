@@ -1,25 +1,26 @@
-// Module ID: 12236
-// Function ID: 12237
+// Module ID: 12356
+// Function ID: 12357
 // Name: GameOrganizationCantJoinActionSheet
-// Dependencies: [19, 5059, 11490, 21, 5619, 12237, 12238, 1266, 504, 8938, 2680, 10734, 7597, 1113, 5724, 2]
+// Dependencies: [19, 5115, 11589, 21, 5671, 12357, 12358, 12359, 1266, 504, 9012, 2685, 10808, 7652, 1113, 5776, 2]
 // Exports: default
 
-// Module 12236 (GameOrganizationCantJoinActionSheet)
+// Module 12356 (GameOrganizationCantJoinActionSheet)
 import Fragment from "Fragment" /* 21 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5619 */;
-import transitionToGuild from "transitionToGuild" /* 8938 */;
-import useResolvedGameOrganizationInviteDefault from "useResolvedGameOrganizationInvite" /* 12237 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import transitionToGuild from "transitionToGuild" /* 9012 */;
+import useResolvedGameOrganizationInviteDefault from "useResolvedGameOrganizationInvite" /* 12357 */;
+import useGameOrganizationApplicationConfigDefault from "useGameOrganizationApplicationConfig" /* 12358 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5059 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11490 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11589 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
 let metroImportDefault;
 let metroRequire;
 let tmp;
-const _modDef2680 = tmp(2680);
-const useTrackGameOrganizationInviteJoinImpressionDefault = tmp(12238);
+const _modDef2685 = tmp(2685);
+const useTrackGameOrganizationInviteJoinImpressionDefault = tmp(12359);
 function hideSheet() {
   const obj = ActionSheetActionCreatorsDefault;
   obj.hideActionSheet(hasOwnProperty);
@@ -33,15 +34,22 @@ export default function GameOrganizationCantJoinActionSheet(reason) {
   let intl3;
   let intl4;
   reason = reason.reason;
+  let guildId;
   const tmp = importDefault;
   let tmp2 = dependencyMap;
   const tmp3 = useResolvedGameOrganizationInviteDefault(reason.code);
-  let guildId;
+  let id;
+  const tmp4 = useGameOrganizationApplicationConfigDefault;
+  if (tmp3 != null) {
+    id = tmp3.application.id;
+  }
+  guildId = undefined;
+  const tmp4Result = tmp4(id);
   if (tmp3 != null) {
     guildId = tmp3.guildId;
   }
   let obj = { invite: tmp3, step: ERROR, type: guildId(1266).ImpressionTypes.HALFSHEET };
-  const tmp6 = constants;
+  const tmp9 = constants;
   const tmpResult = useTrackGameOrganizationInviteJoinImpressionDefault;
   if (reason === constants.NO_CHARACTERS) {
     ERROR = constants2.NO_CHARACTERS_AVAILABLE;
@@ -60,28 +68,25 @@ export default function GameOrganizationCantJoinActionSheet(reason) {
     return null;
   } else {
     let lXyJMS;
-    let str = tmp3.displayNoun;
-    if (str == null) {
-      str = "other";
-    }
-    if (reason === tmp6.NO_CHARACTERS) {
-      lXyJMS = _modDef2680.lXyJMS;
+    const displayNoun = tmp4Result.displayNoun;
+    if (reason === tmp9.NO_CHARACTERS) {
+      lXyJMS = _modDef2685.lXyJMS;
     } else {
-      lXyJMS = _modDef2680["IIR/NZ"];
+      lXyJMS = _modDef2685["IIR/NZ"];
     }
-    const PromoSheet = tmp9(10734).PromoSheet;
-    const intl = tmp9(1113).intl;
-    const obj4 = { displayNoun: str };
-    const intl2 = tmp9(1113).intl;
-    const obj5 = { displayNoun: str, guildName: tmp3.linkedGuild.name };
-    const Button = tmp9(5724).Button;
+    const PromoSheet = tmp12(10808).PromoSheet;
+    const intl = tmp12(1113).intl;
+    const obj4 = { displayNoun };
+    const intl2 = tmp12(1113).intl;
+    const obj5 = { displayNoun, guildName: tmp3.linkedGuild.name };
+    const Button = tmp12(5776).Button;
     if (stateFromStores) {
-      const obj6 = { text: intl4.string(_modDef2680.H1wMHV), size: "lg", onPress: tmp12 };
-      intl4 = tmp9(1113).intl;
+      const obj6 = { text: intl4.string(_modDef2685.H1wMHV), size: "lg", onPress: tmp15 };
+      intl4 = tmp12(1113).intl;
     } else {
       ({ text: intl3.string(guildId(1113).t.cpT0Cq), variant: "secondary", size: "lg", onPress: hideSheet });
-      intl3 = tmp9(1113).intl;
+      intl3 = tmp12(1113).intl;
     }
-    return <PromoSheet header={null} title={intl.formatToPlainString(_modDef2680.DinVUQ, obj4)} description={intl2.formatToPlainString(lXyJMS, obj5)} actions={null} />;
+    return <PromoSheet header={null} title={intl.formatToPlainString(_modDef2685.DinVUQ, obj4)} description={intl2.formatToPlainString(lXyJMS, obj5)} actions={null} />;
   }
 };

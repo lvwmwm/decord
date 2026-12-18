@@ -1,19 +1,19 @@
-// Module ID: 12478
-// Function ID: 12479
+// Module ID: 12589
+// Function ID: 12590
 // Name: AppealIngestionPolicySummary
-// Dependencies: [19, 17, 21, 5188, 575, 7982, 5185, 5710, 1113, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 8045, 5241, 5762, 1113, 2]
 // Exports: default
 
-// Module 12478 (AppealIngestionPolicySummary)
+// Module 12589 (AppealIngestionPolicySummary)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
-import ColorUtils from "ColorUtils" /* 5185 */;
-import Text_Text from "Text/Text" /* 5710 */;
-import SafetyHubUtils from "SafetyHubUtils" /* 7982 */;
+import ColorUtils from "ColorUtils" /* 5241 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import SafetyHubUtils from "SafetyHubUtils" /* 8045 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -47,7 +47,7 @@ export default function AppealIngestionPolicySummary(classification) {
   const tmp2Result = ColorUtils;
   const obj2 = { style: tmp.sectionTitle, variant: "body-sm/semibold", children: intl.string(intl2.t.xsdcxh) };
   const hexWithOpacityResult = tmp2Result.hexWithOpacity(tmp.borderColor.color, 0.08);
-  const Text = tmp2(5710).Text;
+  const Text = tmp2(5762).Text;
   intl = tmp2(1113).intl;
   items = [_false(Text, obj2), ];
   const obj3 = { style: items1, children: _false(Text_Text.Text, { variant: "body-md/semibold", children: capitalizeTextResult }) };

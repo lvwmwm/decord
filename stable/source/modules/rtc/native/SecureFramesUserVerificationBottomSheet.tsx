@@ -1,28 +1,28 @@
-// Module ID: 9292
-// Function ID: 9293
+// Module ID: 9366
+// Function ID: 9367
 // Name: SecureFramesUserVerificationBottomSheet
-// Dependencies: [32, 19, 17, 5398, 1389, 9276, 1071, 21, 5188, 575, 9281, 9293, 9256, 9284, 504, 9285, 7799, 5805, 9275, 9278, 8749, 9294, 5619, 5901, 1113, 7598, 7597, 7654, 5710, 9286, 5709, 5724, 2]
+// Dependencies: [32, 19, 17, 5449, 1389, 9350, 1071, 21, 5244, 575, 9355, 9367, 9330, 9358, 504, 9359, 7862, 5857, 9349, 9352, 8824, 9368, 5671, 5953, 1113, 7653, 7652, 7710, 5762, 9360, 5761, 5776, 2]
 // Exports: default
 
-// Module 9292 (SecureFramesUserVerificationBottomSheet)
+// Module 9366 (SecureFramesUserVerificationBottomSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1113 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5619 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5901 */;
-import UserActionCreators from "UserActionCreators" /* 7799 */;
-import CheckmarkLargeBoldIcon2 from "CheckmarkLargeBoldIcon" /* 8749 */;
-import SecureFramesUtils from "SecureFramesUtils" /* 9275 */;
-import SecureFramesTracking from "SecureFramesTracking" /* 9278 */;
-import XLargeBoldIcon2 from "XLargeBoldIcon" /* 9294 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
+import UserActionCreators from "UserActionCreators" /* 7862 */;
+import CheckmarkLargeBoldIcon2 from "CheckmarkLargeBoldIcon" /* 8824 */;
+import SecureFramesUtils from "SecureFramesUtils" /* 9349 */;
+import SecureFramesTracking from "SecureFramesTracking" /* 9352 */;
+import XLargeBoldIcon2 from "XLargeBoldIcon" /* 9368 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5398 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
 import UserStore from "UserStore" /* 1389 */;
-import SecureFramesConstants from "SecureFramesConstants" /* 9276 */;
+import SecureFramesConstants from "SecureFramesConstants" /* 9350 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5188 */;
+import createStyles from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let c10;
@@ -53,7 +53,7 @@ export default function SecureFramesUserVerificationBottomSheet(userId) {
   let obj11;
   let tmp17;
   let tmp18;
-  const f96679 = () => {
+  const f97691 = () => {
     const obj = SecureFramesUtils;
     return obj.getUserVerifyStateText(memo, name);
   };
@@ -137,8 +137,8 @@ export default function SecureFramesUserVerificationBottomSheet(userId) {
   const name = obj9.useName(guildId, channelId, stateFromStores2);
   const items5 = [memo, name];
   const items6 = [channelId, memo, userId];
-  [tmp17, tmp18] = _slicedToArray(fingerprintUserKey.useMemo(f96679, items5), 2);
-  const tmp16 = _slicedToArray(fingerprintUserKey.useMemo(f96679, items5), 2);
+  [tmp17, tmp18] = _slicedToArray(fingerprintUserKey.useMemo(f97691, items5), 2);
+  const tmp16 = _slicedToArray(fingerprintUserKey.useMemo(f97691, items5), 2);
   const effect1 = fingerprintUserKey.useEffect(() => {
     if (stateFromStores.OTHER_USER_ALREADY_VERIFIED !== memo) {
       if (stateFromStores.MATCH !== memo) {
@@ -193,7 +193,7 @@ export default function SecureFramesUserVerificationBottomSheet(userId) {
   if (!loading2) {
     obj13.children = memo1;
     const items9 = [name(isSecureFramesUIEnabled, obj13), , , , ];
-    const obj14 = { variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: tmp17 };
+    const obj14 = { accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: tmp17 };
     items9[1] = name(tmp2(fingerprint[28]).Text, obj14);
     const obj15 = { style: tmp.subtitle, variant: "body-md/medium", color: "text-default", children: tmp18 };
     items9[2] = name(tmp2(fingerprint[28]).Text, obj15);

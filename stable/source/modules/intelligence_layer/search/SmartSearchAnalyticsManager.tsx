@@ -1,14 +1,14 @@
-// Module ID: 13242
-// Function ID: 13243
+// Module ID: 13357
+// Function ID: 13358
 // Name: SmartSearchAnalyticsManager
-// Dependencies: [13215, 1071, 558, 13222, 5569, 2]
+// Dependencies: [13329, 1071, 558, 13336, 5621, 2]
 
-// Module 13242 (SmartSearchAnalyticsManager)
+// Module 13357 (SmartSearchAnalyticsManager)
 import shallowEqualDefault from "shallowEqual" /* 558 */;
 import Constants from "Constants" /* 1071 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5569 */;
-import SearchUtils from "SearchUtils" /* 13222 */;
-import SuggestedSearchStore from "SuggestedSearchStore" /* 13215 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5621 */;
+import SearchUtils from "SearchUtils" /* 13336 */;
+import SuggestedSearchStore from "SuggestedSearchStore" /* 13329 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -49,8 +49,8 @@ class SmartSearchAnalyticsManager {
     const obj = { isRowViewable: someResult };
     this.updateVisibility(obj, c2);
   }
-  setIsTabActive(isTabActive, c2) {
-    const obj = { isTabActive };
+  setIsTabActive(isFocused, c2) {
+    const obj = { isTabActive: isFocused };
     this.updateVisibility(obj, c2);
   }
   setIsNavigationFocused(isNavigationFocused, c2) {
@@ -116,25 +116,21 @@ class SmartSearchAnalyticsManager {
   }
   getContextualProperties(smartSearchQuery, c2) {
     let obj2;
-    let tmp2;
-    const obj = { search_session_id: c2.getSessionId(smartSearchQuery.searchContext), search_query_id: c2.getQueryId(smartSearchQuery.searchContext), search_location: c2.getLocation(smartSearchQuery.searchContext), guild_id: smartSearchQuery.guildId, channel_id: obj2.getChannelIdFromSearchContext(smartSearchQuery.searchContext), filter_channel_ids: smartSearchQuery.channelIds, num_filter_channels: smartSearchQuery.channelIds.length, parent_suggested_search_id: tmp2 };
+    const obj = { search_session_id: c2.getSessionId(smartSearchQuery.searchContext), search_query_id: c2.getQueryId(smartSearchQuery.searchContext), search_location: c2.getLocation(smartSearchQuery.searchContext), guild_id: smartSearchQuery.guildId, channel_id: obj2.getChannelIdFromSearchContext(smartSearchQuery.searchContext), filter_channel_ids: smartSearchQuery.channelIds, num_filter_channels: smartSearchQuery.channelIds.length, parent_suggested_search_id: this.getParentSuggestedSearchId(smartSearchQuery.queryText) };
+    obj2 = SearchUtils;
+    return obj;
+  }
+  getParentSuggestedSearchId(nonTokenQuery) {
     const parentSuggestedSearch = this.parentSuggestedSearch;
     let suggestedSearchText;
-    const queryText = smartSearchQuery.queryText;
-    obj2 = SearchUtils;
     if (parentSuggestedSearch != null) {
       suggestedSearchText = parentSuggestedSearch.suggestedSearchText;
     }
-    tmp2 = null;
-    if (queryText === suggestedSearchText) {
-      const parentSuggestedSearch2 = this.parentSuggestedSearch;
-      let suggestionId;
-      if (parentSuggestedSearch2 != null) {
-        suggestionId = parentSuggestedSearch2.suggestionId;
-      }
-      tmp2 = suggestionId;
+    let suggestionId = null;
+    if (nonTokenQuery === suggestedSearchText) {
+      suggestionId = this.parentSuggestedSearch.suggestionId;
     }
-    return obj;
+    return suggestionId;
   }
   trackSmartSearchAnswerReturned(arg0) {
     let answerText;
@@ -284,12 +280,15 @@ class SmartSearchAnalyticsManager {
     let contextualProperties;
     let dwellDurationMs;
     ({ contextualProperties, dwellDurationMs } = arg0);
-    const obj = { dwell_duration_ms: Math.round(dwellDurationMs) };
-    const trackWithMetadata = AppAnalyticsUtilsDefault.trackWithMetadata;
-    const SMART_SEARCH_ANSWER_DWELLED = AnalyticEvents.SMART_SEARCH_ANSWER_DWELLED;
-    AppAnalyticsUtilsDefault;
-    const merged = Object.assign(contextualProperties);
-    trackWithMetadata(SMART_SEARCH_ANSWER_DWELLED, obj);
+    if (dwellDurationMs >= 500) {
+      const obj = { dwell_duration_ms: Math.round(dwellDurationMs) };
+      const trackWithMetadata = AppAnalyticsUtilsDefault.trackWithMetadata;
+      const SMART_SEARCH_ANSWER_DWELLED = AnalyticEvents.SMART_SEARCH_ANSWER_DWELLED;
+      AppAnalyticsUtilsDefault;
+      const merged = Object.assign(contextualProperties);
+      const _Math = Math;
+      trackWithMetadata(SMART_SEARCH_ANSWER_DWELLED, obj);
+    }
   }
   trackSmartSearchFeedbackGiven(arg0, SearchSessionAnalyticsManager) {
     let hasPositiveFeedback;

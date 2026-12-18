@@ -1,14 +1,14 @@
-// Module ID: 17411
-// Function ID: 17412
+// Module ID: 17556
+// Function ID: 17557
 // Name: EmojiColdFaceIcon
-// Dependencies: [19, 21, 575, 5905, 17412, 2]
+// Dependencies: [19, 21, 575, 5957, 17557, 2]
 // Exports: EmojiColdFaceIcon
 
-// Module 17411 (EmojiColdFaceIcon)
+// Module 17556 (EmojiColdFaceIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5905 */;
-import AssetRegistry from "AssetRegistry" /* 17412 */;
+import BaseIconImage2 from "BaseIconImage" /* 5957 */;
+import AssetRegistry from "AssetRegistry" /* 17557 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,13 +1,13 @@
-// Module ID: 9539
-// Function ID: 9540
+// Module ID: 9612
+// Function ID: 9613
 // Name: MobileWebHandoffLinking
-// Dependencies: [5, 502, 1071, 5757, 9540, 9542, 1258, 1256, 9543, 1382, 5898, 2]
+// Dependencies: [5, 502, 1071, 5809, 9613, 9615, 1258, 1256, 9616, 1382, 5950, 2]
 
-// Module 9539 (MobileWebHandoffLinking)
+// Module 9612 (MobileWebHandoffLinking)
 import FingerprintUtils from "FingerprintUtils" /* 1256 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5757 */;
-import SimpleLoadingModal from "SimpleLoadingModal" /* 9540 */;
-import MobileWebHandoffUtilsDefault from "MobileWebHandoffUtils" /* 9542 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
+import SimpleLoadingModal from "SimpleLoadingModal" /* 9613 */;
+import MobileWebHandoffUtilsDefault from "MobileWebHandoffUtils" /* 9615 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Constants from "Constants" /* 1071 */;
@@ -141,7 +141,7 @@ obj = function _redirectDeveloperPortalWithHandoffToken() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -184,7 +184,7 @@ obj = function _redirectDeveloperPortalWithHandoffToken() {
             const obj5 = closure_131_1(closure_131_2[10]);
             obj5.performURLNavigation(uRL.href);
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp6) {
           c5 = 3;

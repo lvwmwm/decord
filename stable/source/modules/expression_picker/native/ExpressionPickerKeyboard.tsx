@@ -1,15 +1,15 @@
-// Module ID: 19077
-// Function ID: 19078
+// Module ID: 19272
+// Function ID: 19273
 // Name: ExpressionPickerKeyboard
-// Dependencies: [32, 19, 12913, 21, 1658, 5693, 13330, 2023, 1631, 5777, 11617, 5249, 12965, 11011, 2]
+// Dependencies: [32, 19, 13023, 21, 1659, 5745, 13444, 2024, 1632, 5829, 11725, 5304, 13075, 11105, 2]
 
-// Module 19077 (ExpressionPickerKeyboard)
+// Module 19272 (ExpressionPickerKeyboard)
 import Fragment from "Fragment" /* 21 */;
-import KeyboardTypes from "KeyboardTypes" /* 1631 */;
-import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2023 */;
-import native from "native" /* 5249 */;
-import PortalKeyboardConstants from "PortalKeyboardConstants" /* 12913 */;
-import getEmojiTextDefault from "getEmojiText" /* 13330 */;
+import KeyboardTypes from "KeyboardTypes" /* 1632 */;
+import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2024 */;
+import native from "native" /* 5304 */;
+import PortalKeyboardConstants from "PortalKeyboardConstants" /* 13023 */;
+import getEmojiTextDefault from "getEmojiText" /* 13444 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

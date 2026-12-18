@@ -1,15 +1,15 @@
-// Module ID: 12167
-// Function ID: 12168
+// Module ID: 12288
+// Function ID: 12289
 // Name: getCachedOrFetchActivityApplicationForLaunch
-// Dependencies: [5, 2170, 2147, 5037, 9890, 12168, 12169, 2]
+// Dependencies: [5, 2171, 2148, 5093, 9963, 12289, 12290, 2]
 // Exports: default
 
-// Module 12167 (getCachedOrFetchActivityApplicationForLaunch)
-import fetchShelf from "fetchShelf" /* 9890 */;
+// Module 12288 (getCachedOrFetchActivityApplicationForLaunch)
+import fetchShelf from "fetchShelf" /* 9963 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2170 */;
-import ApplicationRecord from "ApplicationRecord" /* 2147 */;
-import ChannelStore from "ChannelStore" /* 5037 */;
+import ApplicationStore from "ApplicationStore" /* 2171 */;
+import ApplicationRecord from "ApplicationRecord" /* 2148 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 import size from "module_2" /* 2 */;
 
 let application, channel, closure_2, closure_3;
@@ -31,7 +31,7 @@ let obj = function _getCachedOrFetchActivityApplicationForLaunch() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

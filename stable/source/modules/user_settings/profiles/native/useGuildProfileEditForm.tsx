@@ -1,20 +1,20 @@
-// Module ID: 16466
-// Function ID: 16467
+// Module ID: 16601
+// Function ID: 16602
 // Name: useGuildProfileEditForm
-// Dependencies: [109, 5, 19, 8642, 7789, 5100, 5059, 6045, 1389, 1071, 5213, 504, 12446, 5032, 10374, 16467, 10369, 5216, 7304, 16463, 6057, 16464, 5863, 1113, 8649, 2]
+// Dependencies: [109, 5, 19, 8717, 7852, 5156, 5115, 6097, 1389, 1071, 5269, 504, 12567, 5087, 10448, 16602, 10442, 5272, 7359, 16598, 6109, 16599, 5915, 1113, 8724, 2]
 // Exports: default
 
-// Module 16466 (useGuildProfileEditForm)
+// Module 16601 (useGuildProfileEditForm)
 import Constants from "Constants" /* 1071 */;
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5213 */;
-import UserProfileSettingsStore2 from "UserProfileSettingsStore" /* 8642 */;
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5269 */;
+import UserProfileSettingsStore2 from "UserProfileSettingsStore" /* 8717 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 7789 */;
-import GuildMemberStore from "GuildMemberStore" /* 5100 */;
-import GuildStore from "GuildStore" /* 5059 */;
-import SortedGuildStore from "SortedGuildStore" /* 6045 */;
+import UserProfileStore from "UserProfileStore" /* 7852 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import SortedGuildStore from "SortedGuildStore" /* 6097 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
@@ -27,6 +27,7 @@ const HexagonCampaignPerk = HexagonCampaignConstants.HexagonCampaignPerk;
 let result = size.fileFinishedImporting("modules/user_settings/profiles/native/useGuildProfileEditForm.tsx");
 
 export default function useGuildProfileEditForm() {
+  let constants;
   let memo;
   let pendingNameplate;
   let pendingNickname;
@@ -141,7 +142,7 @@ export default function useGuildProfileEditForm() {
         const obj = { value, done: true };
         return obj;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -240,7 +241,7 @@ export default function useGuildProfileEditForm() {
               }
             }
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else if (1 === tmp5) {
           if (arg0 === 1) {

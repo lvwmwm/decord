@@ -1,28 +1,28 @@
-// Module ID: 18472
-// Function ID: 18473
+// Module ID: 18623
+// Function ID: 18624
 // Name: WaterwheelsInterestPickerModal
-// Dependencies: [32, 19, 17, 8912, 5221, 8925, 18463, 18471, 1071, 21, 5188, 18473, 18474, 8922, 18465, 8924, 8921, 5757, 18475, 1258, 18477, 18478, 18479, 1113, 2684, 2]
+// Dependencies: [32, 19, 17, 8986, 5276, 8999, 18615, 18622, 1071, 21, 5244, 18624, 18625, 8996, 18617, 8998, 8995, 5809, 18626, 1258, 18628, 18629, 18630, 1113, 2689, 2]
 
-// Module 18472 (WaterwheelsInterestPickerModal)
+// Module 18623 (WaterwheelsInterestPickerModal)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5757 */;
-import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8924 */;
-import InterestGamePickerConstants from "InterestGamePickerConstants" /* 18463 */;
-import InterestPickerActionCreators from "InterestPickerActionCreators" /* 18465 */;
-import WaterwheelsInterestPickerModalConstants from "WaterwheelsInterestPickerModalConstants" /* 18471 */;
-import InterestPickerCatalogs from "InterestPickerCatalogs" /* 18474 */;
-import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 18475 */;
-import InterestPickerPerformance from "InterestPickerPerformance" /* 18477 */;
-import InterestPickerCompletion from "InterestPickerCompletion" /* 18478 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
+import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8998 */;
+import InterestGamePickerConstants from "InterestGamePickerConstants" /* 18615 */;
+import InterestPickerActionCreators from "InterestPickerActionCreators" /* 18617 */;
+import WaterwheelsInterestPickerModalConstants from "WaterwheelsInterestPickerModalConstants" /* 18622 */;
+import InterestPickerCatalogs from "InterestPickerCatalogs" /* 18625 */;
+import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 18626 */;
+import InterestPickerPerformance from "InterestPickerPerformance" /* 18628 */;
+import InterestPickerCompletion from "InterestPickerCompletion" /* 18629 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ICYMIStore from "ICYMIStore" /* 8912 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5221 */;
-import InterestPickerSessionStore from "InterestPickerSessionStore" /* 8925 */;
+import ICYMIStore from "ICYMIStore" /* 8986 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
+import InterestPickerSessionStore from "InterestPickerSessionStore" /* 8999 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles from "createStyles" /* 5188 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -141,7 +141,7 @@ class WaterwheelsInterestPickerModal {
               if (!tmp22) {
                 const _Date = Date;
                 const diff = Date.now() - discoverSnapshot.loadedAt;
-                tmp22 = diff >= tmp14(8921).DISCOVER_SNAPSHOT_MAX_AGE_MS;
+                tmp22 = diff >= tmp14(8995).DISCOVER_SNAPSHOT_MAX_AGE_MS;
               }
               tmp20 = tmp22;
             }
@@ -230,10 +230,13 @@ class WaterwheelsInterestPickerModal {
                       track(WATERWHEELS_INTEREST_PICKER_TILE_TOGGLE, obj);
                     }
                   },
-            onSearch(query_length, result_count) {
+            onSearch(arg0) {
+                    let query;
+                    let resultCount;
+                    ({ query, resultCount } = arg0);
                     const tmp = flag;
                     if (!tmp) {
-                      const obj = { query_length, result_count, no_results: 0 === result_count };
+                      const obj = { query, query_length: query.length, result_count: resultCount, no_results: 0 === resultCount };
                       const track = AnalyticsUtilsDefault.track;
                       const WATERWHEELS_INTEREST_PICKER_SEARCH = unpackModuleId.WATERWHEELS_INTEREST_PICKER_SEARCH;
                       AnalyticsUtilsDefault;

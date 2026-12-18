@@ -1,15 +1,13 @@
-// Module ID: 1630
-// Function ID: 1631
+// Module ID: 1631
+// Function ID: 1632
 // Name: MetaQuestUtils
 // Dependencies: [1358, 1380, 2]
 // Exports: isMetaQuest, isQuestRelease
 
-// Module 1630 (MetaQuestUtils)
+// Module 1631 (MetaQuestUtils)
 import react_nativeAll from "react-native" /* 1380 */;
 import react_native_mod from "react-native" /* 1358 */;
 import size from "module_2" /* 2 */;
-
-let constants;
 
 let react_native = react_native_mod;
 react_native = react_native.isMetaQuest();
@@ -21,7 +19,7 @@ export function isMetaQuest() {
 }
 export function isQuestRelease() {
   const obj = react_nativeAll;
-  constants = obj.getConstants();
+  const constants = obj.getConstants();
   let flag;
   if (constants != null) {
     const ReleaseChannel = constants.ReleaseChannel;

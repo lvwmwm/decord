@@ -1,19 +1,19 @@
-// Module ID: 14485
-// Function ID: 14486
+// Module ID: 14598
+// Function ID: 14599
 // Name: convertRouteToNavigation
-// Dependencies: [1071, 5044, 9040, 5367, 5364, 5365, 5226, 5239, 5575, 10763, 2]
+// Dependencies: [1071, 5100, 9114, 5418, 5415, 5416, 5281, 5294, 5627, 10864, 2]
 // Exports: convertRouteToNavigation
 
-// Module 14485 (convertRouteToNavigation)
+// Module 14598 (convertRouteToNavigation)
 import Constants from "Constants" /* 1071 */;
-import ChannelConstants from "ChannelConstants" /* 5044 */;
-import matchPathCompat from "matchPathCompat" /* 5226 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5364 */;
-import RootNavigationRef from "RootNavigationRef" /* 5365 */;
-import useChatLayout from "useChatLayout" /* 5367 */;
-import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5575 */;
-import openChannelSecondaryViewChat from "openChannelSecondaryViewChat" /* 9040 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10763 */;
+import ChannelConstants from "ChannelConstants" /* 5100 */;
+import matchPathCompat from "matchPathCompat" /* 5281 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5415 */;
+import RootNavigationRef from "RootNavigationRef" /* 5416 */;
+import useChatLayout from "useChatLayout" /* 5418 */;
+import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5627 */;
+import openChannelSecondaryViewChat from "openChannelSecondaryViewChat" /* 9114 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10864 */;
 import size from "module_2" /* 2 */;
 
 const Routes = Constants.Routes;
@@ -41,14 +41,14 @@ export function convertRouteToNavigation(pathname) {
         const matchPath = matchPathCompat.matchPath;
         const CHANNEL = Routes.CHANNEL;
         matchPathCompat;
-        const RouteParam = tmp(5239).RouteParam;
+        const RouteParam = tmp(5294).RouteParam;
         const guildIdResult = RouteParam.guildId();
-        const RouteParam2 = tmp(5239).RouteParam;
+        const RouteParam2 = tmp(5294).RouteParam;
         VOICE_CHAT_CHANNEL_PARTIAL = Routes.VOICE_CHAT_CHANNEL_PARTIAL;
         CHANNELResult = CHANNEL(guildIdResult, RouteParam2.channelId({ optional: true }));
-        const RouteParam3 = tmp(5239).RouteParam;
+        const RouteParam3 = tmp(5294).RouteParam;
         guildIdResult1 = RouteParam3.guildId({ name: "voiceGuildId" });
-        RouteParam4 = tmp(5239).RouteParam;
+        RouteParam4 = tmp(5294).RouteParam;
         const _HermesInternal = HermesInternal;
         const tmp4 = Routes;
         if (null != matchPath(pathname, obj2)) {
@@ -58,9 +58,9 @@ export function convertRouteToNavigation(pathname) {
           const matchPath2 = matchPathCompat.matchPath;
           CHANNEL2 = tmp4.CHANNEL;
           matchPathCompat;
-          const RouteParam5 = tmp(5239).RouteParam;
+          const RouteParam5 = tmp(5294).RouteParam;
           guildIdResult2 = RouteParam5.guildId();
-          RouteParam6 = tmp(5239).RouteParam;
+          RouteParam6 = tmp(5294).RouteParam;
           const matchPath2Result = matchPath2(pathname, obj3);
           if (null != matchPath2Result) {
             ({ channelId, guildId, messageId } = matchPath2Result.params);
@@ -127,7 +127,7 @@ export function convertRouteToNavigation(pathname) {
                 }
                 const tmp20 = null != channelId && true !== navigationReplace;
                 if (tmp20) {
-                  const obj10 = { channelId, guildId, messageId, subRouteId: tmp17, replaceChannelAndFixRoot: "getGuild" };
+                  const obj10 = { channelId, guildId, messageId, subRouteId: tmp17, replaceChannelAndFixRoot: "getId" };
                   const tmpResult27 = NavigationRouteUtils;
                   tmpResult27.navigateToChannel(obj10);
                 }

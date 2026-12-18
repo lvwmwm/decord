@@ -1,10 +1,10 @@
-// Module ID: 12201
-// Function ID: 12202
+// Module ID: 12321
+// Function ID: 12322
 // Name: MobileGoLiveUpsellExperiment
-// Dependencies: [1454, 2]
+// Dependencies: [1453, 2]
 
-// Module 12201 (MobileGoLiveUpsellExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 12321 (MobileGoLiveUpsellExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

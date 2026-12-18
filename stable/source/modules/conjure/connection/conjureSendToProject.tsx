@@ -1,11 +1,11 @@
-// Module ID: 10759
-// Function ID: 10760
+// Module ID: 10860
+// Function ID: 10861
 // Name: conjureSendToProject
-// Dependencies: [5, 7764, 10760, 2]
-// Exports: sendConjureMessageToProject
+// Dependencies: [5, 7824, 10861, 2]
+// Exports: publishConjureProjectOnSocket, sendConjureMessageToProject
 
-// Module 10759 (conjureSendToProject)
-import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7764 */;
+// Module 10860 (conjureSendToProject)
+import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7824 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -31,7 +31,7 @@ let obj = function _sendConjureMessageToProject() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c6;
@@ -155,7 +155,7 @@ let obj = function _sendConjureMessageToProject() {
           clearTimeout(c2);
           conjureWebSocket.close();
           c8 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp28) {
         url = tmp28;
@@ -170,8 +170,277 @@ let obj = function _sendConjureMessageToProject() {
   });
   return obj(...arguments);
 };
+obj = function _publishConjureProjectOnSocket() {
+  obj = _asyncToGenerator(async function(arg0, value) {
+    let obj5;
+    let tmp;
+    let closure_0 = arg0;
+    let closure_1 = value;
+    if (c7 === 2) {
+      c7 = 3;
+      const str = "Generator functions may not be called on executing generators";
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp3 === 3) {
+      if (arg0 === 1) {
+        throw value;
+      } else if (arg0 === 2) {
+        const obj2 = { value, done: true };
+        return obj2;
+      } else {
+        return { value: "JSON", done: "JSON" };
+      }
+    } else {
+      let c5;
+      try {
+        let c1;
+        let closure_2;
+        let conjureWebSocket;
+        c7 = 2;
+        const tmp4 = c6;
+        if (0 === c6) {
+          if (arg0 === 1) {
+            c7 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c7 = 3;
+            const obj3 = { value, done: true };
+            return obj3;
+          } else {
+            let closure_3 = tmp;
+            closure_0 = closure_1;
+            c1 = undefined;
+            closure_2 = undefined;
+            let ticket;
+            let baseUrl;
+            conjureWebSocket = undefined;
+            c6 = 1;
+            c7 = 1;
+            const obj4 = { value: obj5.mintWorkerTicket(closure_0), done: false };
+            obj5 = ConjureWorkerTickets;
+            return obj4;
+          }
+        } else if (1 === tmp4) {
+          if (arg0 === 1) {
+            c7 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c7 = 3;
+            const obj6 = { value, done: true };
+            return obj6;
+          } else {
+            closure_2 = value;
+            ticket = closure_2.ticket;
+            baseUrl = closure_2.baseUrl;
+            const self = this;
+            const self2 = this;
+            conjureWebSocket = new closure_131_0(closure_131_1[2]).ConjureWebSocket();
+            c5 = 2;
+            const self3 = this;
+            const self4 = this;
+            const promise = new Promise((arg0) => {
+              closure_0 = arg0;
+              function finish(arg0) {
+                const tmp = c1;
+                if (!tmp) {
+                  c1 = true;
+                  closure_0("failed");
+                }
+              }
+              function sendPublishOnce() {
+                const tmp = c2;
+                if (!tmp) {
+                  c2 = true;
+                  try {
+                    closure_2_5.sendPublish();
+                  } catch (err) {
+                    finish("failed");
+                  }
+                }
+              }
+              let c2 = false;
+              const timeout = setTimeout(() => {
+                const tmp = c1;
+                if (!tmp) {
+                  c1 = true;
+                  closure_0("failed");
+                }
+              }, 300000);
+              obj = {
+                url: sendPublishOnce,
+                ticket: finish,
+                onEvent(type) {
+                  if ("hello" === type.type) {
+                    if (null == closure_2_0) {
+                      sendPublishOnce();
+                    }
+                  }
+                  if ("history" === type.type) {
+                    if (null != closure_2_0) {
+                      const tmp25 = c2;
+                      if (!tmp25) {
+                        const messages = type.messages;
+                        let diff = messages.length - 1;
+                        let num4 = -1;
+                        const active_turn_id = type.active_turn_id;
+                        if (0 <= diff) {
+                          while (true) {
+                            let tmp6 = messages[diff];
+                            if ("user" !== tmp6.role) {
+                              diff = diff - 1;
+                              num4 = -1;
+                              if (0 > diff) {
+                                break;
+                              }
+                            } else {
+                              let str4 = tmp6.content;
+                              let trimmed = str4.trim();
+                              let _HermesInternal = HermesInternal;
+                              num4 = diff;
+                              if (trimmed.endsWith("(project " + tmp3 + ").")) {
+                                break;
+                              }
+                            }
+                            break;
+                          }
+                        }
+                        let str5 = "pending";
+                        let str6 = "pending";
+                        if (num4 >= 0) {
+                          let sum = num4 + 1;
+                          let flag2 = false;
+                          let flag3 = false;
+                          if (sum < messages.length) {
+                            while (true) {
+                              let tmp8 = messages[sum];
+                              let flag = flag2;
+                              if ("assistant" === tmp8.role) {
+                                flag = true;
+                                if (null != tmp8.source_sha) {
+                                  flag = true;
+                                  if (null == tmp8.clarification) {
+                                    flag = true;
+                                    str6 = "deployed";
+                                    if (null == tmp8.proposal) {
+                                      break;
+                                    }
+                                  }
+                                  break;
+                                }
+                              }
+                              sum = sum + 1;
+                              flag2 = flag;
+                              flag3 = flag;
+                              break;
+                            }
+                          }
+                          let tmp11 = str5;
+                          if (null == active_turn_id) {
+                            if (flag3) {
+                              str5 = "not_deployed";
+                            }
+                            tmp11 = str5;
+                          }
+                          str6 = tmp11;
+                        }
+                        if ("deployed" === str6) {
+                          sendPublishOnce();
+                        } else {
+                          const tmp12 = c1;
+                          if (!tmp12) {
+                            c1 = true;
+                            closure_0(str6);
+                          }
+                        }
+                      }
+                    }
+                  }
+                  const tmp17 = "step" === type.type && "publish_result" === type.kind;
+                  if (tmp17) {
+                    let str9 = "failed";
+                    if (true === type.ok) {
+                      str9 = "published";
+                    }
+                    const tmp18 = c1;
+                    if (!tmp18) {
+                      c1 = true;
+                      closure_0(str9);
+                    }
+                  }
+                },
+                onClose() {
+                  const tmp = c1;
+                  if (!tmp) {
+                    c1 = true;
+                    closure_0("failed");
+                  }
+                }
+              };
+              closure_5.open(obj);
+            });
+            c6 = 4;
+            c7 = 1;
+            const obj7 = { value: promise, done: false };
+            return obj7;
+          }
+        } else if (2 === tmp4) {
+          c5 = 0;
+          const _clearTimeout4 = clearTimeout;
+          clearTimeout(c1);
+          let tmp25 = conjureWebSocket;
+          conjureWebSocket.close();
+          throw closure_4;
+        } else if (3 === tmp4) {
+          c5 = 0;
+          const _clearTimeout3 = clearTimeout;
+          clearTimeout(c1);
+          let tmp18 = conjureWebSocket;
+          conjureWebSocket.close();
+          c7 = 3;
+          return { value: "failed", done: true };
+        } else if (arg0 === 1) {
+          let num4 = 3;
+          c7 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c5 = 0;
+          const _clearTimeout2 = clearTimeout;
+          let tmp11 = c1;
+          clearTimeout(c1);
+          conjureWebSocket.close();
+          c7 = 3;
+          const obj8 = { value, done: true };
+          return obj8;
+        } else {
+          c5 = 0;
+          const _clearTimeout = clearTimeout;
+          let tmp6 = c1;
+          clearTimeout(c1);
+          let tmp8 = conjureWebSocket;
+          conjureWebSocket.close();
+          c7 = 3;
+          obj = { value, done: true };
+          return obj;
+        }
+      } catch (tmp32) {
+        closure_4 = tmp32;
+        if (0 === c5) {
+          c7 = 3;
+          throw tmp32;
+        } else if (1 === tmp34) {
+          c6 = 2;
+        } else {
+          c6 = 3;
+        }
+      }
+    }
+  });
+  return obj(...arguments);
+};
 const result = size.fileFinishedImporting("modules/conjure/connection/conjureSendToProject.tsx");
 
 export function sendConjureMessageToProject() {
+  return obj(...arguments);
+}
+export function publishConjureProjectOnSocket() {
   return obj(...arguments);
 }

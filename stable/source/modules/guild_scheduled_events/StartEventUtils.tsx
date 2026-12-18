@@ -1,16 +1,16 @@
-// Module ID: 14573
-// Function ID: 14574
+// Module ID: 14688
+// Function ID: 14689
 // Name: StartEventUtils
-// Dependencies: [5, 5041, 5037, 5059, 5043, 1071, 9130, 38, 7975, 9084, 2]
+// Dependencies: [5, 5097, 5093, 5115, 5099, 1071, 9204, 38, 8038, 9158, 2]
 // Exports: preStartEventActions, setEventAsActive
 
-// Module 14573 (StartEventUtils)
+// Module 14688 (StartEventUtils)
 import Constants from "Constants" /* 1071 */;
-import ChannelRecord from "ChannelRecord" /* 5041 */;
+import ChannelRecord from "ChannelRecord" /* 5097 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5037 */;
-import GuildStore from "GuildStore" /* 5059 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5043 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5099 */;
 import size from "module_2" /* 2 */;
 
 let permissionOverwrites;
@@ -37,7 +37,7 @@ let obj = function _createStageChannelForEvent() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -133,6 +133,7 @@ function findOrCreateEventChannel(channel_id, arg1) {
   }
 }
 obj = function _preStartEventActions() {
+  let constants;
   obj = _asyncToGenerator(async (arg0, arg1) => {
     let entity_type = arg0;
     let closure_1 = arg1;
@@ -148,7 +149,7 @@ obj = function _preStartEventActions() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -182,7 +183,7 @@ obj = function _preStartEventActions() {
             closure_131_1(closure_131_2[7])(null != entity_type, "could not find or create channel");
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp16) {
           c5 = 3;
           throw tmp16;

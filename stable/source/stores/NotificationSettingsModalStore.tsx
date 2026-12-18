@@ -1,18 +1,18 @@
-// Module ID: 20357
-// Function ID: 20358
+// Module ID: 20574
+// Function ID: 20575
 // Name: NotificationSettingsModalStore
-// Dependencies: [5041, 7558, 5118, 5570, 5059, 6048, 1071, 504, 7559, 572, 2]
+// Dependencies: [5097, 7613, 5174, 5622, 5115, 6100, 1071, 504, 7614, 572, 2]
 
-// Module 20357 (NotificationSettingsModalStore)
+// Module 20574 (NotificationSettingsModalStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelRecord from "ChannelRecord" /* 5041 */;
-import getFlattedChannelListDefault from "getFlattedChannelList" /* 7559 */;
-import GuildCategoryStore from "GuildCategoryStore" /* 7558 */;
-import GuildChannelStore from "GuildChannelStore" /* 5118 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5570 */;
-import GuildStore from "GuildStore" /* 5059 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6048 */;
+import ChannelRecord from "ChannelRecord" /* 5097 */;
+import getFlattedChannelListDefault from "getFlattedChannelList" /* 7614 */;
+import GuildCategoryStore from "GuildCategoryStore" /* 7613 */;
+import GuildChannelStore from "GuildChannelStore" /* 5174 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5622 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -32,6 +32,7 @@ class NotificationSettingsModalStore extends Store {
     return CLOSED !== FormStates.CLOSED;
   }
   getProps() {
+    let constants;
     const categories = GuildCategoryStore.getCategories(guildId);
     const obj = {
       guildId,

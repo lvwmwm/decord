@@ -1,27 +1,27 @@
-// Module ID: 15817
-// Function ID: 15818
+// Module ID: 15947
+// Function ID: 15948
 // Name: UserProfilePrivacyNotice
-// Dependencies: [32, 19, 17, 1071, 5034, 21, 5188, 575, 1197, 1113, 8277, 5013, 5021, 9646, 5710, 8206, 5923, 6811, 6886, 2]
+// Dependencies: [32, 19, 17, 1071, 5090, 21, 5244, 575, 1197, 1113, 8345, 5068, 5076, 9720, 5762, 8274, 5975, 6866, 6941, 2]
 // Exports: default, useIsPrivacyNoticeVisible
 
-// Module 15817 (UserProfilePrivacyNotice)
+// Module 15947 (UserProfilePrivacyNotice)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1113 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
-import UserSettings from "UserSettings" /* 5013 */;
-import dismissible_content from "dismissible_content" /* 5021 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5034 */;
-import Text_Text from "Text/Text" /* 5710 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 5923 */;
-import XSmallIcon from "XSmallIcon" /* 6886 */;
-import useUserIsTeen from "useUserIsTeen" /* 8277 */;
-import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9646 */;
+import UserSettings from "UserSettings" /* 5068 */;
+import dismissible_content from "dismissible_content" /* 5076 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 5975 */;
+import XSmallIcon from "XSmallIcon" /* 6941 */;
+import useUserIsTeen from "useUserIsTeen" /* 8345 */;
+import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9720 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5188 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -55,7 +55,7 @@ export default function UserProfilePrivacyNotice() {
     if (tmp) {
       const tmp3 = require;
       if (setting !== preloaded_user_settings.ProfileVisibility.FRIENDS_AND_ALL_GUILDS) {
-        const items = [tmp3(5021).DismissibleContent.PRIVATE_PROFILE_INLINE_NOTICE];
+        const items = [tmp3(5076).DismissibleContent.PRIVATE_PROFILE_INLINE_NOTICE];
       }
       return [];
     }
@@ -66,6 +66,7 @@ export default function UserProfilePrivacyNotice() {
   const ProfileVisibility2 = UserSettings.ProfileVisibility;
   const setting1 = ProfileVisibility2.useSetting();
   const callback = react.useCallback((children, arg1) => {
+    let constants;
     let obj = {
       variant: "body-sm/normal",
       color: "text-link",
@@ -94,7 +95,7 @@ export default function UserProfilePrivacyNotice() {
     const obj4 = { style: tmp.icon, children: closure_7(CircleInformationIcon.CircleInformationIcon, { size: "xs", color: "icon-feedback-info" }) };
     items1 = [closure_7(View, obj4), , ];
     const obj5 = { style: tmp.text, variant: "body-sm/normal", color: "text-default", children: intl.format(dqQ7AN, obj6) };
-    const Text = tmp2(5710).Text;
+    const Text = tmp2(5762).Text;
     intl = tmp2(1113).intl;
     obj6 = { privacySettingsLink: callback };
     items1[1] = closure_7(Text, obj5);
@@ -107,7 +108,7 @@ export default function UserProfilePrivacyNotice() {
       style: tmp.closeButton,
       children: closure_7(XSmallIcon.XSmallIcon, { size: "xs", color: "icon-feedback-info" })
     };
-    const PressableOpacity = tmp2(6811).PressableOpacity;
+    const PressableOpacity = tmp2(6866).PressableOpacity;
     intl2 = tmp2(1113).intl;
     items1[2] = closure_7(PressableOpacity, obj7);
     return closure_8(View, obj3);
@@ -126,7 +127,7 @@ export function useIsPrivacyNoticeVisible() {
     if (tmp) {
       const tmp3 = require;
       if (setting !== preloaded_user_settings.ProfileVisibility.FRIENDS_AND_ALL_GUILDS) {
-        const items = [tmp3(5021).DismissibleContent.PRIVATE_PROFILE_INLINE_NOTICE];
+        const items = [tmp3(5076).DismissibleContent.PRIVATE_PROFILE_INLINE_NOTICE];
       }
       return [];
     }

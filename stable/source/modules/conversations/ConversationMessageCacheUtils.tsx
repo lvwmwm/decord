@@ -1,14 +1,14 @@
-// Module ID: 8373
-// Function ID: 8374
+// Module ID: 8441
+// Function ID: 8442
 // Name: ConversationMessageCacheUtils
-// Dependencies: [502, 5130, 6118, 5132, 2]
+// Dependencies: [502, 5186, 6170, 5188, 2]
 // Exports: applyHydratedMessages, applyReaction, applyRelationshipFlags, removeHydratedMessage, replaceHydratedMessage
 
-// Module 8373 (ConversationMessageCacheUtils)
-import ReactionUtils from "ReactionUtils" /* 5132 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6118 */;
+// Module 8441 (ConversationMessageCacheUtils)
+import ReactionUtils from "ReactionUtils" /* 5188 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6170 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import RelationshipStore from "RelationshipStore" /* 5130 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/conversations/ConversationMessageCacheUtils.tsx");
@@ -32,10 +32,9 @@ export function applyHydratedMessages(arg0) {
   }
   const items = [];
   for (const item10014 of messages) {
+    let push = items.push;
     let obj = MessageRecordUtils;
-    let messageRecord = obj.createMessageRecord(item10014);
-    let arr = items.push(messageRecord);
-    let upsertMessageResult = upsertMessage(messageRecord);
+    let arr = push(upsertMessage(obj.createMessageRecord(item10014)));
     continue;
   }
   meta.hydratedMessages = items;
@@ -47,47 +46,47 @@ export function applyHydratedMessages(arg0) {
   }
   return true;
 }
-export function replaceHydratedMessage(peekResult, messageId, addReactionBatchResult) {
+export function replaceHydratedMessage(hydratedMessages, messageId, arg2) {
   let closure_0 = messageId;
   let hydratedMessages1;
-  if (peekResult != null) {
-    hydratedMessages1 = peekResult.hydratedMessages;
+  if (hydratedMessages != null) {
+    hydratedMessages1 = hydratedMessages.hydratedMessages;
   }
   if (null != hydratedMessages1) {
-    const hydratedMessages = peekResult.hydratedMessages;
+    hydratedMessages = hydratedMessages.hydratedMessages;
     const findIndexResult = hydratedMessages.findIndex((id) => id.id === messageId);
     if (-1 !== findIndexResult) {
-      const hydratedMessages2 = peekResult.hydratedMessages;
+      const hydratedMessages2 = hydratedMessages.hydratedMessages;
       const substr = hydratedMessages2.slice();
-      substr[findIndexResult] = addReactionBatchResult;
-      peekResult.hydratedMessages = substr;
+      substr[findIndexResult] = arg2;
+      hydratedMessages.hydratedMessages = substr;
     }
   }
 }
-export function removeHydratedMessage(peekResult, id) {
+export function removeHydratedMessage(hydratedMessages, id) {
   let closure_0 = id;
-  let hydratedMessages;
-  if (peekResult != null) {
-    hydratedMessages = peekResult.hydratedMessages;
+  hydratedMessages = undefined;
+  if (hydratedMessages != null) {
+    hydratedMessages = hydratedMessages.hydratedMessages;
   }
   if (null != hydratedMessages) {
-    const hydratedMessages1 = peekResult.hydratedMessages;
-    peekResult.hydratedMessages = hydratedMessages1.filter((id) => id.id !== id);
+    const hydratedMessages1 = hydratedMessages.hydratedMessages;
+    hydratedMessages.hydratedMessages = hydratedMessages1.filter((id) => id.id !== id);
   }
 }
-export function applyRelationshipFlags(message) {
+export function applyRelationshipFlags(blocked) {
   let result1;
-  const isBlockedForMessageResult = RelationshipStore.isBlockedForMessage(message);
-  const isIgnoredForMessageResult = RelationshipStore.isIgnoredForMessage(message);
-  if (message.blocked !== isBlockedForMessageResult) {
-    const result = message.set("blocked", isBlockedForMessageResult);
+  const isBlockedForMessageResult = RelationshipStore.isBlockedForMessage(blocked);
+  const isIgnoredForMessageResult = RelationshipStore.isIgnoredForMessage(blocked);
+  if (blocked.blocked !== isBlockedForMessageResult) {
+    const result = blocked.set("blocked", isBlockedForMessageResult);
     result1 = result.set("ignored", isIgnoredForMessageResult);
   } else {
     result1 = null;
   }
   return result1;
 }
-export function applyReaction(userId, message) {
+export function applyReaction(userId, addReaction) {
   const obj = ReactionUtils;
   if (obj.shouldApplyReaction(userId)) {
     let addReactionResult;
@@ -95,9 +94,9 @@ export function applyReaction(userId, message) {
     if ("MESSAGE_REACTION_ADD" === userId.type) {
       const obj3 = { colors: null, reactionType: null };
       ({ colors: obj2.colors, reactionType: obj2.reactionType } = userId);
-      addReactionResult = message.addReaction(userId.emoji, tmp4, obj3);
+      addReactionResult = addReaction.addReaction(userId.emoji, tmp4, obj3);
     } else {
-      addReactionResult = message.removeReaction(userId.emoji, tmp4, userId.reactionType);
+      addReactionResult = addReaction.removeReaction(userId.emoji, tmp4, userId.reactionType);
     }
     return addReactionResult;
   } else {

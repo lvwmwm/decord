@@ -1,17 +1,17 @@
-// Module ID: 19859
-// Function ID: 19860
+// Module ID: 20078
+// Function ID: 20079
 // Name: ActivityPanelUtils
-// Dependencies: [5037, 5091, 5036, 5386, 5109, 11733, 1092, 504, 2]
+// Dependencies: [5093, 5147, 5092, 5437, 5165, 11837, 1092, 504, 2]
 // Exports: isActivityPanelFullscreen, isConnectedToActivityInText, useIsActivityPanelFullscreen, useIsConnectedToActivityInText
 
-// Module 19859 (ActivityPanelUtils)
+// Module 20078 (ActivityPanelUtils)
 import get_initialized from "get initialized" /* 504 */;
-import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5109 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5386 */;
-import isVoiceEmbeddedActivityDefault from "isVoiceEmbeddedActivity" /* 11733 */;
-import ChannelStore from "ChannelStore" /* 5037 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5091 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5036 */;
+import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5165 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5437 */;
+import isVoiceEmbeddedActivityDefault from "isVoiceEmbeddedActivity" /* 11837 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -55,6 +55,7 @@ export function isConnectedToActivityInText() {
   }
 }
 export function useIsActivityPanelFullscreen() {
+  let constants;
   let obj = get_initialized;
   const items = [EmbeddedActivitiesStore];
   return obj.useStateFromStores(items, () => {

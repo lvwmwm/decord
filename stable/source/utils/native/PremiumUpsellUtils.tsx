@@ -1,24 +1,30 @@
-// Module ID: 9922
-// Function ID: 9923
+// Module ID: 9995
+// Function ID: 9996
 // Name: PremiumUpsellUtils
-// Dependencies: [19, 1389, 1071, 1391, 21, 9923, 1113, 9924, 9952, 2179, 9953, 9954, 9955, 5618, 10026, 2124, 6002, 10058, 5775, 1258, 5619, 10179, 2]
+// Dependencies: [19, 1389, 1071, 1391, 21, 6606, 9996, 5921, 2180, 2114, 9997, 1113, 3017, 9998, 9999, 10027, 10028, 10029, 10030, 5670, 10099, 2125, 6054, 10129, 5827, 1258, 5671, 10252, 2]
 // Exports: getUpsellItems, usePremiumUpsellConfig
 
-// Module 9922 (PremiumUpsellUtils)
+// Module 9995 (PremiumUpsellUtils)
 import Fragment from "Fragment" /* 21 */;
-import intl20 from "intl" /* 1113 */;
+import intl18 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import asyncRequire from "asyncRequire" /* 2124 */;
-import PremiumUtils from "PremiumUtils" /* 2179 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5619 */;
-import ChatInputUtils from "ChatInputUtils" /* 5775 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9923 */;
-import PremiumUpsellAlertImages from "PremiumUpsellAlertImages" /* 9924 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 9952 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 9953 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 9954 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10058 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10179 */;
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2114 */;
+import asyncRequire from "asyncRequire" /* 2125 */;
+import PremiumUtils from "PremiumUtils" /* 2180 */;
+import _modDef3017 from "module_3017" /* 3017 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import ChatInputUtils from "ChatInputUtils" /* 5827 */;
+import FileSizeUtils from "FileSizeUtils" /* 5921 */;
+import UploadLimits from "UploadLimits" /* 6606 */;
+import PremiumFeatureUtils from "PremiumFeatureUtils" /* 9996 */;
+import EclairExperiment from "EclairExperiment" /* 9997 */;
+import AssetRegistryDefault from "AssetRegistry" /* 9998 */;
+import PremiumUpsellAlertImages from "PremiumUpsellAlertImages" /* 9999 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 10027 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 10028 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 10029 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10129 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10252 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
@@ -33,6 +39,30 @@ let hasOwnProperty;
 let metroImportAll;
 let metroImportDefault;
 let metroRequire;
+function getUploadUpsellDescription(stateFromStores) {
+  let effectiveUploadLimit;
+  let obj3;
+  let obj4;
+  const getEffectiveUploadLimit = UploadLimits.getEffectiveUploadLimit;
+  UploadLimits;
+  const obj2 = { maxUploadStandard: obj3.formatSize(effectiveUploadLimit / FileSizeUtils.BYTE_IN_KB, { useKibibytes: true, useSpace: true }), maxUploadPremium: obj4.getMaxFileSizeForPremiumType(React4.TIER_2) };
+  const obj = PremiumFeatureUtils;
+  effectiveUploadLimit = getEffectiveUploadLimit(obj.getUserMaxFileSize(stateFromStores));
+  obj3 = FileSizeUtils;
+  obj4 = PremiumUtils;
+  const obj5 = PremiumTypeUtils;
+  if (obj5.isPremiumExactly(stateFromStores, React4.TIER_0)) {
+    let formatResult;
+    const tmpResult = EclairExperiment;
+    if (tmpResult.getIsEclairEnabled("PremiumUpsellUploadDescription")) {
+      const intl2 = tmp(1113).intl;
+      formatResult = intl2.format(_modDef3017.zrDnxE, obj2);
+    }
+    return formatResult;
+  }
+  const intl = tmp(1113).intl;
+  formatResult = intl.format(tmp(1113).t.DUT5IC, obj2);
+}
 function usePremiumUpsellConfig(upsellType, analyticsLocations, analyticsLocation) {
   let _location;
   _require = upsellType;
@@ -132,21 +162,21 @@ function usePremiumUpsellConfig(upsellType, analyticsLocations, analyticsLocatio
           }
         }
         if (metroImportAll.TIER_0 === skuId) {
-          const intl4 = intl20.intl;
-          return intl4.string(intl20.t.hz78hE);
+          const intl4 = intl18.intl;
+          return intl4.string(intl18.t.hz78hE);
         } else if (tmp9.TIER_2 === skuId) {
-          const intl3 = intl20.intl;
-          return intl3.string(intl20.t["Gd/XHF"]);
+          const intl3 = intl18.intl;
+          return intl3.string(intl18.t["Gd/XHF"]);
         }
       } else {
         const tmp2 = closure_5;
         if (tmp2) {
-          const intl = intl20.intl;
-          return intl.string(intl20.t["9CM5v9"]);
+          const intl = intl18.intl;
+          return intl.string(intl18.t["9CM5v9"]);
         }
       }
-      const intl2 = intl20.intl;
-      return intl2.string(intl20.t.pj0XBN);
+      const intl2 = intl18.intl;
+      return intl2.string(intl18.t.pj0XBN);
     }, items3)
   };
   return obj2;
@@ -177,48 +207,48 @@ let obj = {
     let flag = false;
     if (null != currentUser) {
       if (constants3.UPLOAD === initialUpsellKey) {
-        const obj15 = analyticsLocation(analyticsLocations[9]);
+        const obj15 = analyticsLocation(analyticsLocations[8]);
         flag = !obj15.isPremiumExactly(currentUser, TIER_2.TIER_2);
       } else if (constants3.GLOBAL_EMOJI === initialUpsellKey) {
-        const obj14 = analyticsLocation(analyticsLocations[9]);
+        const obj14 = analyticsLocation(analyticsLocations[8]);
         flag = !obj14.canUseEmojisEverywhere(currentUser);
       } else if (constants3.ANIMATED_AVATAR === initialUpsellKey) {
-        const obj13 = analyticsLocation(analyticsLocations[9]);
+        const obj13 = analyticsLocation(analyticsLocations[8]);
         flag = !obj13.canUseAnimatedAvatar(currentUser);
       } else if (constants3.BADGE === initialUpsellKey) {
-        const obj12 = analyticsLocation(analyticsLocations[9]);
+        const obj12 = analyticsLocation(analyticsLocations[8]);
         flag = !obj12.canUseBadges(currentUser);
       } else if (constants3.ANIMATED_EMOJI === initialUpsellKey) {
-        const obj11 = analyticsLocation(analyticsLocations[9]);
+        const obj11 = analyticsLocation(analyticsLocations[8]);
         flag = !obj11.canUseAnimatedEmojis(currentUser);
       } else if (constants3.EMOJI_AUTOCOMPLETE === initialUpsellKey) {
-        const obj9 = analyticsLocation(analyticsLocations[9]);
+        const obj9 = analyticsLocation(analyticsLocations[8]);
         const canUseAnimatedEmojisResult = obj9.canUseAnimatedEmojis(currentUser);
         let tmp19 = !canUseAnimatedEmojisResult;
         const tmp16 = analyticsLocation;
         const tmp17 = analyticsLocations;
         if (canUseAnimatedEmojisResult) {
-          const tmp16Result = tmp16(tmp17[9]);
+          const tmp16Result = tmp16(tmp17[8]);
           tmp19 = !tmp16Result.canUseEmojisEverywhere(currentUser);
         }
         flag = tmp19;
       } else if (constants3.CUSTOM_PROFILES === initialUpsellKey) {
-        const obj8 = analyticsLocation(analyticsLocations[9]);
+        const obj8 = analyticsLocation(analyticsLocations[8]);
         flag = !obj8.canUsePremiumProfileCustomization(currentUser);
       } else if (constants3.APP_ICONS === initialUpsellKey) {
-        const obj7 = analyticsLocation(analyticsLocations[9]);
+        const obj7 = analyticsLocation(analyticsLocations[8]);
         flag = !obj7.canUsePremiumAppIcons(currentUser);
       } else if (constants3.GLOBAL_STICKER === initialUpsellKey) {
-        const obj6 = analyticsLocation(analyticsLocations[9]);
+        const obj6 = analyticsLocation(analyticsLocations[8]);
         flag = !obj6.canUseCustomStickersEverywhere(currentUser);
       } else if (constants3.PREMIUM_GUILD_PROFILE === initialUpsellKey) {
-        const obj5 = analyticsLocation(analyticsLocations[9]);
+        const obj5 = analyticsLocation(analyticsLocations[8]);
         flag = !obj5.canUsePremiumGuildMemberProfile(currentUser);
       } else if (constants3.LONGER_MESSAGE === initialUpsellKey) {
-        const obj4 = analyticsLocation(analyticsLocations[9]);
+        const obj4 = analyticsLocation(analyticsLocations[8]);
         flag = !obj4.canUseIncreasedMessageLength(currentUser);
       } else if (constants3.GUILD_CAP === initialUpsellKey) {
-        const obj3 = analyticsLocation(analyticsLocations[9]);
+        const obj3 = analyticsLocation(analyticsLocations[8]);
         flag = !obj3.canUseIncreasedGuildCap(currentUser);
       } else {
         flag = false;
@@ -230,12 +260,12 @@ let obj = {
     if (flag) {
       const tmp31 = analyticsLocation;
       const tmp32 = analyticsLocations;
-      if (!analyticsLocation(analyticsLocations[12])(initialUpsellKey)) {
+      if (!analyticsLocation(analyticsLocations[18])(initialUpsellKey)) {
         const obj = {
           importer() {
                 let imageSource;
                 let largestFileSize;
-                const promise = asyncRequire(10026, dependencyMap.paths);
+                const promise = asyncRequire(10099, dependencyMap.paths);
                 return promise.then((result) => {
                   let closure_0 = result.default;
                   return (arg0) => {
@@ -246,7 +276,7 @@ let obj = {
               },
           isDismissable: tmp
         };
-        const tmp31Result = tmp31(tmp32[13]);
+        const tmp31Result = tmp31(tmp32[19]);
         tmp31Result.openLazy(obj);
       }
     }
@@ -256,19 +286,17 @@ let obj = {
 const result = size.fileFinishedImporting("utils/native/PremiumUpsellUtils.tsx");
 
 export default obj;
-export function getUpsellItems() {
-  let DUT5IC;
-  let format;
+export { getUploadUpsellDescription };
+export function getUpsellItems(stateFromStores) {
   let intl;
   let intl10;
   let intl11;
+  let intl12;
   let intl13;
   let intl14;
   let intl15;
   let intl16;
   let intl17;
-  let intl18;
-  let intl19;
   let intl2;
   let intl3;
   let intl4;
@@ -277,43 +305,35 @@ export function getUpsellItems() {
   let intl7;
   let intl8;
   let intl9;
-  let obj5;
-  let obj6;
-  const obj = { key: metroImportDefault.GLOBAL_EMOJI, image: AssetRegistryDefault, activeTitle: intl.string(intl20.t.gKtr8N), passiveTitle: intl2.string(intl20.t.N8ZRNb), description: intl3.format(intl20.t.rf7Ixp, {}) };
-  intl = intl20.intl;
-  intl2 = intl20.intl;
-  intl3 = intl20.intl;
+  const obj = { key: metroImportDefault.GLOBAL_EMOJI, image: AssetRegistryDefault, activeTitle: intl.string(intl18.t.gKtr8N), passiveTitle: intl2.string(intl18.t.N8ZRNb), description: intl3.format(intl18.t.rf7Ixp, {}) };
+  intl = intl18.intl;
+  intl2 = intl18.intl;
+  intl3 = intl18.intl;
   const items = [obj, , , , , ];
-  const obj2 = { key: metroImportDefault.ANIMATED_EMOJI, image: PremiumUpsellAlertImages.ANIMATED_EMOJI_UPSELL_IMAGE, activeTitle: intl4.string(intl20.t.F6rmyq), passiveTitle: intl5.string(intl20.t.e4cKNt), description: intl6.format(intl20.t.JxTzzb, {}) };
-  intl4 = intl20.intl;
-  intl5 = intl20.intl;
-  intl6 = intl20.intl;
+  const obj2 = { key: metroImportDefault.ANIMATED_EMOJI, image: PremiumUpsellAlertImages.ANIMATED_EMOJI_UPSELL_IMAGE, activeTitle: intl4.string(intl18.t.F6rmyq), passiveTitle: intl5.string(intl18.t.e4cKNt), description: intl6.format(intl18.t.JxTzzb, {}) };
+  intl4 = intl18.intl;
+  intl5 = intl18.intl;
+  intl6 = intl18.intl;
   items[1] = obj2;
-  const obj3 = { key: metroImportDefault.ANIMATED_AVATAR, image: AssetRegistryDefault2, activeTitle: intl7.string(intl20.t["tQh+gF"]), passiveTitle: intl8.string(intl20.t.HGSXTM), description: intl9.format(intl20.t["Tso/Fn"], {}) };
-  intl7 = intl20.intl;
-  intl8 = intl20.intl;
-  intl9 = intl20.intl;
+  const obj3 = { key: metroImportDefault.ANIMATED_AVATAR, image: AssetRegistryDefault2, activeTitle: intl7.string(intl18.t["tQh+gF"]), passiveTitle: intl8.string(intl18.t.HGSXTM), description: intl9.format(intl18.t["Tso/Fn"], {}) };
+  intl7 = intl18.intl;
+  intl8 = intl18.intl;
+  intl9 = intl18.intl;
   items[2] = obj3;
-  const obj4 = { key: metroImportDefault.UPLOAD, image: PremiumUpsellAlertImages.FILE_UPLOAD_UPSELL_IMAGE, activeTitle: intl10.string(intl20.t["1EOZqw"]), passiveTitle: intl11.string(intl20.t.tB51W4), description: format(DUT5IC, obj5) };
-  intl10 = intl20.intl;
-  intl11 = intl20.intl;
-  const intl12 = intl20.intl;
-  format = intl12.format;
-  obj5 = { maxUploadStandard: intl13.string(intl20.t.Ll40SK), maxUploadPremium: obj6.getMaxFileSizeForPremiumType(React4.TIER_2) };
-  DUT5IC = intl20.t.DUT5IC;
-  intl13 = intl20.intl;
+  const obj4 = { key: metroImportDefault.UPLOAD, image: PremiumUpsellAlertImages.FILE_UPLOAD_UPSELL_IMAGE, activeTitle: intl10.string(intl18.t["1EOZqw"]), passiveTitle: intl11.string(intl18.t.tB51W4), description: getUploadUpsellDescription(stateFromStores) };
+  intl10 = intl18.intl;
+  intl11 = intl18.intl;
   items[3] = obj4;
-  obj6 = PremiumUtils;
-  const obj7 = { key: metroImportDefault.BADGE, image: AssetRegistryDefault3, activeTitle: intl14.string(intl20.t["602BK4"]), passiveTitle: intl15.string(intl20.t.j0TXTX), description: intl16.format(intl20.t["p7i+li"], {}) };
-  intl14 = intl20.intl;
-  intl15 = intl20.intl;
-  intl16 = intl20.intl;
-  items[4] = obj7;
-  const obj8 = { key: metroImportDefault.APP_ICONS, image: AssetRegistryDefault4, activeTitle: intl17.string(intl20.t["1B1Cyn"]), passiveTitle: intl18.string(intl20.t["1B1Cyn"]), description: intl19.string(intl20.t.VL5TYT) };
-  intl17 = intl20.intl;
-  intl18 = intl20.intl;
-  intl19 = intl20.intl;
-  items[5] = obj8;
+  const obj5 = { key: metroImportDefault.BADGE, image: AssetRegistryDefault3, activeTitle: intl12.string(intl18.t["602BK4"]), passiveTitle: intl13.string(intl18.t.j0TXTX), description: intl14.format(intl18.t["p7i+li"], {}) };
+  intl12 = intl18.intl;
+  intl13 = intl18.intl;
+  intl14 = intl18.intl;
+  items[4] = obj5;
+  const obj6 = { key: metroImportDefault.APP_ICONS, image: AssetRegistryDefault4, activeTitle: intl15.string(intl18.t["1B1Cyn"]), passiveTitle: intl16.string(intl18.t["1B1Cyn"]), description: intl17.string(intl18.t.VL5TYT) };
+  intl15 = intl18.intl;
+  intl16 = intl18.intl;
+  intl17 = intl18.intl;
+  items[5] = obj6;
   return items;
 }
 export { usePremiumUpsellConfig };

@@ -1,22 +1,22 @@
-// Module ID: 18241
-// Function ID: 18242
+// Module ID: 18389
+// Function ID: 18390
 // Name: HappeningNowCardEmbeddedActivity
-// Dependencies: [32, 19, 17, 1389, 17340, 1071, 21, 5188, 575, 563, 18242, 7618, 1258, 7639, 12183, 2124, 18214, 1658, 1711, 5717, 1266, 18225, 17341, 6776, 5906, 18238, 2]
+// Dependencies: [32, 19, 17, 1389, 17483, 1071, 21, 5244, 575, 563, 18390, 7673, 1258, 7694, 12304, 2125, 18362, 1659, 1712, 5769, 1266, 18373, 17484, 6831, 5958, 18386, 2]
 // Exports: default
 
-// Module 18241 (HappeningNowCardEmbeddedActivity)
+// Module 18389 (HappeningNowCardEmbeddedActivity)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import asyncRequire from "asyncRequire" /* 2124 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7639 */;
+import asyncRequire from "asyncRequire" /* 2125 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
-import HappeningNowConstants from "HappeningNowConstants" /* 17340 */;
+import HappeningNowConstants from "HappeningNowConstants" /* 17483 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5188 */;
+import createStyles from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let user;
@@ -137,7 +137,7 @@ export default function HappeningNowCardEmbeddedActivity(guildId) {
     }
     items1 = [userId];
     track(ACTIVITY_CARD_CLICKED, obj);
-    const promise = asyncRequire(12183, tmp.paths);
+    const promise = asyncRequire(12304, tmp.paths);
     promise.then((result) => {
       if (null != channelId) {
         tmp(tmp2, true);

@@ -1,20 +1,20 @@
-// Module ID: 16593
-// Function ID: 16594
+// Module ID: 16735
+// Function ID: 16736
 // Name: GuildProfileEmptyState
-// Dependencies: [5, 19, 17, 21, 5188, 16594, 5710, 1113, 5724, 13637, 2124, 2]
+// Dependencies: [5, 19, 17, 21, 5244, 16736, 5762, 1113, 5776, 13748, 2125, 2]
 // Exports: default
 
-// Module 16593 (GuildProfileEmptyState)
+// Module 16735 (GuildProfileEmptyState)
 import intl5 from "intl" /* 1113 */;
-import asyncRequire from "asyncRequire" /* 2124 */;
-import Text_Text from "Text/Text" /* 5710 */;
-import components_Button_Button from "components/Button/Button" /* 5724 */;
-import GuildProfileEmptyStateSvgDefault from "GuildProfileEmptyStateSvg" /* 16594 */;
+import asyncRequire from "asyncRequire" /* 2125 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import components_Button_Button from "components/Button/Button" /* 5776 */;
+import GuildProfileEmptyStateSvgDefault from "GuildProfileEmptyStateSvg" /* 16736 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5188 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c0, c1;
@@ -42,7 +42,7 @@ export default function GuildProfileEmptyState() {
   let obj2 = { style: tmp.image, children: metroRequire(GuildProfileEmptyStateSvgDefault, obj3) };
   obj3 = { style: tmp.image };
   items = [metroRequire(hasOwnProperty, obj2), , , , ];
-  let obj4 = { style: tmp.header, variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: intl.string(intl5.t.Z1OZCV) };
+  let obj4 = { style: tmp.header, variant: "heading-xl/semibold", color: "mobile-text-heading-primary", accessibilityRole: "header", children: intl.string(intl5.t.Z1OZCV) };
   const Text = Text_Text.Text;
   intl = intl5.intl;
   items[1] = metroRequire(Text, obj4);
@@ -64,7 +64,7 @@ export default function GuildProfileEmptyState() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -94,7 +94,7 @@ export default function GuildProfileEmptyState() {
             const _default = value.default;
             _default.openCreateGuildModal();
             c0 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp7) {
           c0 = 3;
@@ -120,7 +120,7 @@ export default function GuildProfileEmptyState() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -150,7 +150,7 @@ export default function GuildProfileEmptyState() {
             const _default = value.default;
             const result = _default.openGuildJoinServerScreen();
             c0 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp7) {
           c0 = 3;

@@ -1,22 +1,22 @@
-// Module ID: 19153
-// Function ID: 19154
+// Module ID: 19351
+// Function ID: 19352
 // Name: useConjureVoiceChannelPin
-// Dependencies: [5, 32, 19, 5037, 5118, 5120, 5130, 1389, 5372, 7817, 1071, 504, 5806, 10780, 2]
+// Dependencies: [5, 32, 19, 5093, 5174, 5176, 5186, 1389, 5423, 7878, 1071, 504, 5858, 10848, 2]
 // Exports: useConjureVoiceChannelPinForm, useConjureVoiceChannelPinOutcome
 
-// Module 19153 (useConjureVoiceChannelPin)
-import GuildChannelStore2 from "GuildChannelStore" /* 5118 */;
-import useChannelName from "useChannelName" /* 5806 */;
-import conjureVoiceChannelPin from "conjureVoiceChannelPin" /* 10780 */;
+// Module 19351 (useConjureVoiceChannelPin)
+import GuildChannelStore2 from "GuildChannelStore" /* 5174 */;
+import useChannelName from "useChannelName" /* 5858 */;
+import conjureVoiceChannelPin from "conjureVoiceChannelPin" /* 10848 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5037 */;
-import PermissionStore from "PermissionStore" /* 5120 */;
-import RelationshipStore from "RelationshipStore" /* 5130 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserStore from "UserStore" /* 1389 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5372 */;
-import ConjureVoiceChannelPinStore from "ConjureVoiceChannelPinStore" /* 7817 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
+import ConjureVoiceChannelPinStore from "ConjureVoiceChannelPinStore" /* 7878 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -82,6 +82,7 @@ export function useConjureVoiceChannelPinForm(projectId) {
   const items3 = [guild_id];
   const tmpResult = tmp(504);
   const channels = tmpResult.useStateFromStoresArray(items2, () => {
+    let constants;
     let constants2;
     let items;
     if (null == guild_id) {
@@ -125,7 +126,7 @@ export function useConjureVoiceChannelPinForm(projectId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -173,7 +174,7 @@ export function useConjureVoiceChannelPinForm(projectId) {
           }
         }
         c3 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp26) {
         c3 = 3;
         throw tmp26;

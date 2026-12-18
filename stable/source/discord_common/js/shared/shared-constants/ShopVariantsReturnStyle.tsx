@@ -1,9 +1,9 @@
-// Module ID: 8330
-// Function ID: 8331
+// Module ID: 8398
+// Function ID: 8399
 // Name: ShopVariantsReturnStyle
 // Dependencies: [2]
 
-// Module 8330 (ShopVariantsReturnStyle)
+// Module 8398 (ShopVariantsReturnStyle)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ShopVariantsReturnStyle.tsx");

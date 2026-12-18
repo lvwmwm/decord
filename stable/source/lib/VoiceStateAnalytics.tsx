@@ -1,13 +1,13 @@
-// Module ID: 15868
-// Function ID: 15869
+// Module ID: 15999
+// Function ID: 16000
 // Name: VoiceStateAnalytics
-// Dependencies: [5394, 5399, 5400, 12, 2]
+// Dependencies: [5445, 5450, 5451, 12, 2]
 
-// Module 15868 (VoiceStateAnalytics)
+// Module 15999 (VoiceStateAnalytics)
 import _mod12 from "module_12" /* 12 */;
-import Constants from "Constants" /* 5400 */;
-import VoiceStateStore from "VoiceStateStore" /* 5394 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5399 */;
+import Constants from "Constants" /* 5451 */;
+import VoiceStateStore from "VoiceStateStore" /* 5445 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5450 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -68,6 +68,7 @@ class VoiceStateAnalytics {
     return obj;
   }
   setSpeaking(userId, speaking) {
+    let constants;
     const self = this;
     if (speaking !== SpeakingFlags.NONE) {
       const voiceStateForChannel = VoiceStateStore.getVoiceStateForChannel(self.channelId, userId);

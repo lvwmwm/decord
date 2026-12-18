@@ -1,25 +1,25 @@
-// Module ID: 5710
-// Function ID: 5711
+// Module ID: 5762
+// Function ID: 5763
 // Name: Text/Text
-// Dependencies: [109, 19, 17, 1082, 21, 1658, 575, 12, 5711, 5712, 5188, 5714, 5715, 1361, 5716, 299, 2]
+// Dependencies: [109, 19, 17, 1082, 21, 1659, 575, 12, 5763, 5764, 5244, 5766, 5767, 1361, 5768, 299, 2]
 // Exports: Heading
 
-// Module 5710 (Text/Text)
+// Module 5762 (Text/Text)
 import _modDef12 from "module_12" /* 12 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
-import TextVariants from "TextVariants" /* 5711 */;
-import PlainTextExperimentContext from "PlainTextExperimentContext" /* 5714 */;
-import PlainTextEligibility from "PlainTextEligibility" /* 5715 */;
-import _modDef5716 from "module_5716" /* 5716 */;
+import TextVariants from "TextVariants" /* 5763 */;
+import PlainTextExperimentContext from "PlainTextExperimentContext" /* 5766 */;
+import PlainTextEligibility from "PlainTextEligibility" /* 5767 */;
+import _modDef5768 from "module_5768" /* 5768 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import module_1658 from "module_1658" /* 1658 */;
-import useManaTextMigrationHighlight from "useManaTextMigrationHighlight" /* 5712 */;
-import createStyles from "createStyles" /* 5188 */;
+import module_1659 from "module_1659" /* 1659 */;
+import useManaTextMigrationHighlight from "useManaTextMigrationHighlight" /* 5764 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 class Text {
@@ -92,7 +92,7 @@ class Text {
       StringResult = undefined;
       tmp20 = _objectWithoutProperties(plainTextEligibility, closure_3);
       const tmp21 = jsx;
-      const tmp23 = _modDef5716;
+      const tmp23 = _modDef5768;
       if (null != fontWeight) {
         const _String = String;
         StringResult = String(fontWeight);
@@ -132,7 +132,7 @@ const Text2 = react_native.Text;
 let closure_7 = react_native.unstable_TextAncestorContext;
 const Fonts = Constants.Fonts;
 const jsx = Fragment.jsx;
-let closure_9 = module_1658.createAnimatedComponent(Text2);
+let closure_9 = module_1659.createAnimatedComponent(Text2);
 let items = [{ includeFontPadding: true }];
 let closure_11 = [];
 const keys = Object.keys(nativeDefault.colors);
@@ -157,7 +157,7 @@ const fromEntries2 = Object.fromEntries;
 const TextVariantsFlat = TextVariants.TextVariantsFlat;
 const mapped = TextVariantsFlat.map((fontSize) => {
   let fontStack;
-  let obj4;
+  let obj3;
   let result;
   let str;
   let weight;
@@ -171,22 +171,19 @@ const mapped = TextVariantsFlat.map((fontSize) => {
   ({ fontStack, weight } = fontSize);
   const str1 = weight.toString();
   if (fontSize.italic) {
-    let obj3;
     let tmp6;
     if (closure_14[fontStack] != null) {
       tmp6 = tmp4[str1];
     }
-    if (null != tmp6) {
-      obj3 = { fontFamily: tmp6, fontStyle: "normal" };
-      const obj2 = { fontFamily: tmp6, fontStyle: "normal" };
-    } else {
-      obj3 = { fontFamily: closure_13[fontStack][str1], fontStyle: "italic" };
+    if (tmp6 == null) {
+      tmp6 = tmp2;
     }
-    obj4 = obj3;
+    obj3 = { fontFamily: tmp6, fontStyle: "italic" };
+    const obj2 = { fontFamily: tmp6, fontStyle: "italic" };
   } else {
-    obj4 = { fontFamily: closure_13[fontStack][str1] };
+    obj3 = { fontFamily: closure_13[fontStack][str1] };
   }
-  const merged = Object.assign(obj4);
+  const merged = Object.assign(obj3);
   result = undefined;
   if (null != letterSpacing) {
     result = letterSpacing / 10;

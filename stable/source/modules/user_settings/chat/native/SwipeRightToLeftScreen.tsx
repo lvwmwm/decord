@@ -1,14 +1,14 @@
-// Module ID: 17522
-// Function ID: 17523
+// Module ID: 17667
+// Function ID: 17668
 // Name: SwipeRightToLeftScreen
-// Dependencies: [19, 8419, 21, 11778, 16608, 2]
+// Dependencies: [19, 8486, 21, 11884, 16750, 2]
 // Exports: default
 
-// Module 17522 (SwipeRightToLeftScreen)
+// Module 17667 (SwipeRightToLeftScreen)
 import Fragment from "Fragment" /* 21 */;
-import SettingsConstants from "SettingsConstants" /* 8419 */;
-import SettingBuilders from "SettingBuilders" /* 11778 */;
-import SettingLayoutDefault from "SettingLayout" /* 16608 */;
+import SettingsConstants from "SettingsConstants" /* 8486 */;
+import SettingBuilders from "SettingBuilders" /* 11884 */;
+import SettingLayoutDefault from "SettingLayout" /* 16750 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -17,6 +17,7 @@ const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("modules/user_settings/chat/native/SwipeRightToLeftScreen.tsx");
 
 export default function UserSettingsSwipeRightToLeft() {
+  let constants;
   const node = react.useMemo(() => {
     let items;
     let items1;

@@ -1,24 +1,26 @@
-// Module ID: 7622
-// Function ID: 7623
+// Module ID: 7677
+// Function ID: 7678
 // Name: GameIcon
-// Dependencies: [19, 17, 1391, 21, 5188, 575, 7623, 7624, 7625, 7626, 5906, 2]
+// Dependencies: [19, 17, 1391, 21, 5244, 575, 7678, 7679, 7680, 2158, 7681, 5958, 2]
 
-// Module 7622 (GameIcon)
+// Module 7677 (GameIcon)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7623 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 7624 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 7625 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 7626 */;
+import getGameMediaRefURLDefault from "getGameMediaRefURL" /* 2158 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7678 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 7679 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 7680 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 7681 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let obj;
 
 let obj4;
+let obj5;
 let size;
 let size1;
 let size2;
@@ -53,11 +55,17 @@ class GameIcon {
     if (null != game) {
       tmp12 = tmp3;
       if (null == tmp3) {
-        const iconURL = game.getIconURL(obj2[size]);
+        let iconURL;
+        if ("getIconURL" in game) {
+          iconURL = game.getIconURL(obj2[size]);
+        } else {
+          obj2 = { size: obj2[size] };
+          iconURL = getGameMediaRefURLDefault(game.id, game.icon, obj2);
+        }
         tmp12 = tmp3;
         if (null != iconURL) {
-          obj2 = { uri: iconURL };
-          tmp12 = obj2;
+          tmp12 = { uri: iconURL };
+          const obj3 = { uri: iconURL };
         }
       }
     }
@@ -75,14 +83,14 @@ const jsx = Fragment.jsx;
 const GameIconSizes = { SIZE_24: "size_24", SMALL: "small", NORMAL: "normal", LARGE: "large" };
 let obj2 = { [GameIconSizes.SIZE_24]: 24, [GameIconSizes.SMALL]: 32, [GameIconSizes.NORMAL]: 48, [GameIconSizes.LARGE]: 80 };
 let createStyles = createStyles_mod;
-const obj3 = { gameIcon: { justifyContent: "center", alignItems: "center" }, size24: size, small: size1, normal: size2, large: size3, placeholder: obj4, entityWrapper: { borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, overflow: "hidden" } };
+let obj3 = { gameIcon: { justifyContent: "center", alignItems: "center" }, size24: size, small: size1, normal: size2, large: size3, placeholder: obj4, entityWrapper: obj5 };
 size = { width: obj2.size_24, height: obj2.size_24, borderRadius: nativeDefault.radii.sm };
 createStyles = createStyles.createStyles;
 size1 = { width: obj2.small, height: obj2.small, borderRadius: nativeDefault.radii.sm };
 size2 = { width: obj2.normal, height: obj2.normal, borderRadius: nativeDefault.radii.lg };
 size3 = { width: obj2.large, height: obj2.large, borderRadius: nativeDefault.radii.sm };
 obj4 = { borderRadius: nativeDefault.radii.none, tintColor: nativeDefault.colors.ICON_MUTED };
-({ borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, overflow: "hidden" });
+obj5 = { borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, overflow: "hidden" };
 const metroImportDefault = createStyles(obj3);
 GameIcon.Sizes = GameIconSizes;
 size = size_mod;

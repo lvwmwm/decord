@@ -1,10 +1,10 @@
-// Module ID: 9763
-// Function ID: 9764
+// Module ID: 9836
+// Function ID: 9837
 // Name: DidBackgroundAppNativeExperiment
-// Dependencies: [1454, 2]
+// Dependencies: [1453, 2]
 
-// Module 9763 (DidBackgroundAppNativeExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 9836 (DidBackgroundAppNativeExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 const obj = { kind: "user", name: "2026-11-mobile-did-background-app-native", defaultConfig: { useNative: false }, variations: { 0: { useNative: false }, 1: { useNative: true } } };

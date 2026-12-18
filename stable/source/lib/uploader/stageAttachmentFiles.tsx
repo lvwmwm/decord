@@ -1,15 +1,15 @@
-// Module ID: 10990
-// Function ID: 10991
+// Module ID: 11084
+// Function ID: 11085
 // Name: stageAttachmentFiles
-// Dependencies: [5, 1071, 6516, 2]
+// Dependencies: [5, 1071, 6568, 2]
 // Exports: default
 
-// Module 10990 (stageAttachmentFiles)
+// Module 11084 (stageAttachmentFiles)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
-let constants, item;
+let item;
 
 let obj = function _stageAttachmentFiles() {
   obj = _asyncToGenerator(async (arg0) => {
@@ -20,7 +20,7 @@ let obj = function _stageAttachmentFiles() {
     let tmp;
     let closure_0 = arg0;
     let closure_1 = arg1;
-    constants = closure_0.map((item) => {
+    let constants = closure_0.map((item) => {
       const promise = new Promise(function(fn, fn2) {
         item = fn;
         closure_1 = fn2;

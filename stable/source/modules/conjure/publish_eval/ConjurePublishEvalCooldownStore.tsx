@@ -1,9 +1,9 @@
-// Module ID: 10788
-// Function ID: 10789
+// Module ID: 10873
+// Function ID: 10874
 // Name: ConjurePublishEvalCooldownStore
 // Dependencies: [504, 572, 2]
 
-// Module 10788 (ConjurePublishEvalCooldownStore)
+// Module 10873 (ConjurePublishEvalCooldownStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

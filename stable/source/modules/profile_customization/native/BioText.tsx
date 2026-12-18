@@ -1,27 +1,28 @@
-// Module ID: 14732
-// Function ID: 14733
+// Module ID: 14847
+// Function ID: 14848
 // Name: BioText
-// Dependencies: [19, 17, 1071, 5090, 21, 5188, 5898, 1258, 5710, 13038, 1381, 5089, 1113, 2]
+// Dependencies: [19, 17, 1071, 5146, 21, 5244, 5950, 1258, 5762, 13150, 1381, 5145, 1113, 2]
 // Exports: default
 
-// Module 14732 (BioText)
+// Module 14847 (BioText)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import ChangelogConstants from "ChangelogConstants" /* 5090 */;
-import Text_Text from "Text/Text" /* 5710 */;
-import LinkingDefault from "Linking" /* 5898 */;
-import BioMarkupUtils from "BioMarkupUtils" /* 13038 */;
+import ChangelogConstants from "ChangelogConstants" /* 5146 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import LinkingDefault from "Linking" /* 5950 */;
+import BioMarkupUtils from "BioMarkupUtils" /* 13150 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5188 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c9;
 let metroImportAll;
 let metroImportDefault;
 function LinkButton(arg0) {
+  let constants;
   let items;
   let lineClamp;
   let obj2;

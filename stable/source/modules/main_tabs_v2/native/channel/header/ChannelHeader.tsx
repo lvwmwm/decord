@@ -1,24 +1,24 @@
-// Module ID: 14627
-// Function ID: 14628
+// Module ID: 14742
+// Function ID: 14743
 // Name: ChannelHeader
-// Dependencies: [19, 5037, 1071, 5044, 21, 1381, 5775, 11776, 1108, 5365, 563, 5852, 14628, 14629, 14630, 14635, 1113, 14636, 2]
+// Dependencies: [19, 5093, 1071, 5100, 21, 1381, 5827, 11882, 1108, 5416, 563, 5904, 14743, 14744, 14747, 14752, 1113, 14753, 2]
 // Exports: default, navigateToChannelDetails
 
-// Module 14627 (ChannelHeader)
+// Module 14742 (ChannelHeader)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import ChannelConstants from "ChannelConstants" /* 5044 */;
-import RootNavigationRef from "RootNavigationRef" /* 5365 */;
-import ChatInputUtils from "ChatInputUtils" /* 5775 */;
-import SwipeToMemberListUtils from "SwipeToMemberListUtils" /* 11776 */;
-import GuildRoleSubscriptionsChannelHeaderDefault from "GuildRoleSubscriptionsChannelHeader" /* 14628 */;
-import HomeChannelHeaderDefault from "HomeChannelHeader" /* 14629 */;
-import PrivateChannelHeaderDefault from "PrivateChannelHeader" /* 14630 */;
-import ForumChannelHeaderDefault from "ForumChannelHeader" /* 14635 */;
-import GuildChannelHeaderDefault from "GuildChannelHeader" /* 14636 */;
+import ChannelConstants from "ChannelConstants" /* 5100 */;
+import RootNavigationRef from "RootNavigationRef" /* 5416 */;
+import ChatInputUtils from "ChatInputUtils" /* 5827 */;
+import SwipeToMemberListUtils from "SwipeToMemberListUtils" /* 11882 */;
+import GuildRoleSubscriptionsChannelHeaderDefault from "GuildRoleSubscriptionsChannelHeader" /* 14743 */;
+import HomeChannelHeaderDefault from "HomeChannelHeader" /* 14744 */;
+import PrivateChannelHeaderDefault from "PrivateChannelHeader" /* 14747 */;
+import ForumChannelHeaderDefault from "ForumChannelHeader" /* 14752 */;
+import GuildChannelHeaderDefault from "GuildChannelHeader" /* 14753 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5037 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 import size from "module_2" /* 2 */;
 
 const ComponentActions = Constants.ComponentActions;
@@ -50,7 +50,7 @@ export default function ChannelHeader(channelId) {
   const items = [ChannelStore];
   const obj = channelId(563);
   const stateFromStores = obj.useStateFromStores(items, () => ChannelStore.getChannel(channelId));
-  const obj3 = channelId(5852);
+  const obj3 = channelId(5904);
   const isChannelContentGated = obj3.useIsChannelContentGated(stateFromStores);
   if (channelId === StaticChannelRoute.ROLE_SUBSCRIPTIONS) {
     tmp8Result = jsx(GuildRoleSubscriptionsChannelHeaderDefault, {});

@@ -1,15 +1,15 @@
-// Module ID: 17586
-// Function ID: 17587
+// Module ID: 17731
+// Function ID: 17732
 // Name: SettingsAdvancedScreen
-// Dependencies: [19, 8419, 1071, 21, 1113, 11778, 16608, 2]
+// Dependencies: [19, 8486, 1071, 21, 1113, 11884, 16750, 2]
 
-// Module 17586 (SettingsAdvancedScreen)
+// Module 17731 (SettingsAdvancedScreen)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1113 */;
-import SettingsConstants from "SettingsConstants" /* 8419 */;
-import SettingBuilders from "SettingBuilders" /* 11778 */;
-import SettingLayoutDefault from "SettingLayout" /* 16608 */;
+import SettingsConstants from "SettingsConstants" /* 8486 */;
+import SettingBuilders from "SettingBuilders" /* 11884 */;
+import SettingLayoutDefault from "SettingLayout" /* 16750 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -17,6 +17,7 @@ const MobileUserSettings = SettingsConstants.MobileUserSettings;
 const MarketingURLs = Constants.MarketingURLs;
 const jsx = Fragment.jsx;
 const memoResult = react.memo(function SettingsAdvancedScreen() {
+  let constants;
   let constants2;
   const node = react.useMemo(() => {
     let intl;

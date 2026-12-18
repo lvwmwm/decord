@@ -1,15 +1,15 @@
-// Module ID: 7981
-// Function ID: 7982
+// Module ID: 8044
+// Function ID: 8045
 // Name: AgeVerificationURLActionCreators
-// Dependencies: [5, 502, 5845, 1071, 7982, 1287, 572, 2]
+// Dependencies: [5, 502, 5897, 1071, 8045, 1287, 572, 2]
 // Exports: getAgeVerificationMethods, registerIncodeInterview, requestAgeVerificationV2, requestIncodeMethodSession, requestIncodeSessionBootstrap
 
-// Module 7981 (AgeVerificationURLActionCreators)
+// Module 8044 (AgeVerificationURLActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import AgeVerificationConstants from "AgeVerificationConstants" /* 5845 */;
-import SafetyHubUtils from "SafetyHubUtils" /* 7982 */;
+import AgeVerificationConstants from "AgeVerificationConstants" /* 5897 */;
+import SafetyHubUtils from "SafetyHubUtils" /* 8045 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
@@ -36,7 +36,7 @@ let obj = function _requestAgeVerification() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -112,6 +112,7 @@ let obj = function _requestAgeVerification() {
   return obj(...arguments);
 };
 obj = function _requestIncodeMethodSession() {
+  let constants;
   obj = _asyncToGenerator(async (method) => {
     let closure_2;
     let c3 = 0;
@@ -151,13 +152,14 @@ function initiateAgeVerification() {
   return obj(...arguments);
 }
 obj = function _initiateAgeVerification() {
+  let constants;
   obj = _asyncToGenerator(async (method, vendor) => {
     let c3 = 0;
     let c2 = 0;
     return (async (arg0, value) => {
       let obj4;
       const HTTP = HTTPUtils.HTTP;
-      const request = { url: constants.VERIFY_AGE, body: obj4, rejectWithError: true };
+      const request = { url: constants.VERIFY_AGE, body: obj4, rejectWithError: true, failImmediatelyWhenRateLimited: true };
       obj4 = { method, vendor };
       await HTTP.post(request);
       return value.body;
@@ -176,7 +178,7 @@ obj = function _initiateAgeVerificationV() {
     return (async (arg0, value) => {
       let obj4;
       const HTTP = HTTPUtils.HTTP;
-      const request = { url: VERIFY_AGE_V2.VERIFY_AGE_V2, body: obj4, rejectWithError: true };
+      const request = { url: VERIFY_AGE_V2.VERIFY_AGE_V2, body: obj4, rejectWithError: true, failImmediatelyWhenRateLimited: true };
       obj4 = { method, vendor };
       await HTTP.post(request);
       return value.body;
@@ -195,7 +197,7 @@ obj = function _initiateSuspendedUserAgeVerificationV() {
       let obj4;
       suspendedUserToken = suspendedUserToken.getSuspendedUserToken();
       const HTTP = HTTPUtils.HTTP;
-      const request = { url: Endpoints.SAFETY_HUB_REQUEST_SUSPENDED_AGE_VERIFICATION_V2, body: obj4, rejectWithError: true };
+      const request = { url: Endpoints.SAFETY_HUB_REQUEST_SUSPENDED_AGE_VERIFICATION_V2, body: obj4, rejectWithError: true, failImmediatelyWhenRateLimited: true };
       obj4 = { token: suspendedUserToken, method, vendor };
       await HTTP.post(request);
       return value.body;
@@ -217,7 +219,7 @@ obj = function _requestAgeVerificationV() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -294,7 +296,7 @@ obj = function _initiateSuspendedUserAgeVerification() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -326,7 +328,7 @@ obj = function _initiateSuspendedUserAgeVerification() {
             } else {
               token = closure_130_4.getSuspendedUserToken();
               const HTTP = closure_130_0(closure_130_2[5]).HTTP;
-              const request = { url: closure_130_6.SAFETY_HUB_REQUEST_SUSPENDED_AGE_VERIFICATION, body: obj5, rejectWithError: true };
+              const request = { url: closure_130_6.SAFETY_HUB_REQUEST_SUSPENDED_AGE_VERIFICATION, body: obj5, rejectWithError: true, failImmediatelyWhenRateLimited: true };
               c3 = 2;
               c4 = 1;
               obj5 = { token, from_classification_id, method };
@@ -355,6 +357,7 @@ obj = function _initiateSuspendedUserAgeVerification() {
   return obj(...arguments);
 };
 obj = function _registerIncodeInterview() {
+  let constants;
   obj = _asyncToGenerator(async (interview_id) => {
     let c2 = 0;
     let c1 = 0;
@@ -369,7 +372,7 @@ obj = function _registerIncodeInterview() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -398,7 +401,7 @@ obj = function _registerIncodeInterview() {
             return { value, done: true };
           } else {
             c1 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp8) {
           c1 = 3;
@@ -422,7 +425,7 @@ obj = function _requestIncodeSessionBootstrap() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

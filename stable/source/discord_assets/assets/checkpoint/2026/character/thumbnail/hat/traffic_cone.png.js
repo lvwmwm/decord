@@ -1,8 +1,8 @@
-// Module ID: 6427
-// Function ID: 6428
+// Module ID: 6479
+// Function ID: 6480
 // Dependencies: [2]
 
-// Module 6427
+// Module 6479
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/hat/traffic_cone.png.js");

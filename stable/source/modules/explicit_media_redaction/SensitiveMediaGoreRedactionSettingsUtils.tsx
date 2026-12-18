@@ -1,16 +1,16 @@
-// Module ID: 8276
-// Function ID: 8277
+// Module ID: 8344
+// Function ID: 8345
 // Name: SensitiveMediaGoreRedactionSettingsUtils
-// Dependencies: [19, 1389, 1071, 1197, 5849, 8273, 5836, 5013, 2]
+// Dependencies: [19, 1389, 1071, 1197, 5901, 8341, 5888, 5068, 2]
 // Exports: getGoreContentSettingOrDefault, resolveGoreSettingWithDefaultsForTeen, updateGoreContentSetting, useSensitiveContentFilterHelpArticle
 
-// Module 8276 (SensitiveMediaGoreRedactionSettingsUtils)
+// Module 8344 (SensitiveMediaGoreRedactionSettingsUtils)
 import Constants from "Constants" /* 1071 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
-import UserSettings from "UserSettings" /* 5013 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 5836 */;
-import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5849 */;
-import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8273 */;
+import UserSettings from "UserSettings" /* 5068 */;
+import AgeVerificationUtils from "AgeVerificationUtils" /* 5888 */;
+import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5901 */;
+import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8341 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
@@ -166,5 +166,6 @@ export function updateGoreContentSetting(arg0) {
   updateSetting(obj2);
 }
 export function useSensitiveContentFilterHelpArticle() {
+  let constants;
   return react.useMemo(() => constants.EXPLICIT_MEDIA_REDACTION, []);
 }

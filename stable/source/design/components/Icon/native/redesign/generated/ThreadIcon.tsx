@@ -1,14 +1,14 @@
-// Module ID: 6743
-// Function ID: 6744
+// Module ID: 6798
+// Function ID: 6799
 // Name: ThreadIcon
-// Dependencies: [19, 21, 575, 5905, 6702, 2]
+// Dependencies: [19, 21, 575, 5957, 6757, 2]
 // Exports: ThreadIcon
 
-// Module 6743 (ThreadIcon)
+// Module 6798 (ThreadIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5905 */;
-import AssetRegistry from "AssetRegistry" /* 6702 */;
+import BaseIconImage2 from "BaseIconImage" /* 5957 */;
+import AssetRegistry from "AssetRegistry" /* 6757 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

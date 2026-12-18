@@ -1,14 +1,14 @@
-// Module ID: 7415
-// Function ID: 7416
+// Module ID: 7470
+// Function ID: 7471
 // Name: GuildOnboardingPromptsConstants
-// Dependencies: [32, 109, 1071, 1346, 1113, 2158, 2]
+// Dependencies: [32, 109, 1071, 1346, 1113, 2159, 2]
 // Exports: clientPromptToServerPrompt, getConnectionIdentifier, getDefaultPrompt, getEmptyPrompt, isDefaultPrompt, isEmojiEmpty, parseConnectionIdentifier, serverApiResponseToClientState, validateOnboardingConnections
 
-// Module 7415 (GuildOnboardingPromptsConstants)
+// Module 7470 (GuildOnboardingPromptsConstants)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import _modDef1346 from "module_1346" /* 1346 */;
-import StringUtils from "StringUtils" /* 2158 */;
+import StringUtils from "StringUtils" /* 2159 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import size from "module_2" /* 2 */;
@@ -45,7 +45,7 @@ function validateOnboardingConnection(connection_type) {
     if (obj3.isNullOrEmpty(connection_type.application_id)) {
       items.push("Application ID is required for application connections");
     }
-    const tmp9Result = tmp9(2158);
+    const tmp9Result = tmp9(2159);
     if (!tmp9Result.isNullOrEmpty(connection_type.provider_id)) {
       items.push("Platform ID not allowed for application connections");
     }
@@ -57,7 +57,7 @@ function validateOnboardingConnection(connection_type) {
     } else if (!closure_11.includes(connection_type.provider_id)) {
       items.push("Invalid platform ID");
     }
-    const tmp3Result = tmp3(2158);
+    const tmp3Result = tmp3(2159);
     if (!tmp3Result.isNullOrEmpty(connection_type.application_id)) {
       items.push("Application ID not allowed for platform connections");
     }

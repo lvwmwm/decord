@@ -1,20 +1,14 @@
-// Module ID: 12065
-// Function ID: 12066
+// Module ID: 12184
+// Function ID: 12185
 // Name: GroupDMNitroCapExperiment
-// Dependencies: [1455, 2]
-// Exports: getGroupDMNitroCapConfig
+// Dependencies: [1454, 2]
 
-// Module 12065 (GroupDMNitroCapExperiment)
-import apex_ApexExperimentDefault from "apex/ApexExperiment" /* 1455 */;
+// Module 12184 (GroupDMNitroCapExperiment)
+import apex_ApexExperimentDefault from "apex/ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
-let obj = { kind: "user", name: "2026-06-nitro-gdm-cap-increase", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } };
+const obj = { kind: "user", name: "2026-06-nitro-gdm-cap-increase", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } };
 const tmp2 = apex_ApexExperimentDefault(obj);
-const config = tmp2;
 const result = size.fileFinishedImporting("modules/group_dm/GroupDMNitroCapExperiment.tsx");
 
 export default tmp2;
-export function getGroupDMNitroCapConfig(getGroupDMRecipientLimit) {
-  const obj = { location: getGroupDMRecipientLimit };
-  return config.getConfig(obj);
-}

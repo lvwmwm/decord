@@ -1,16 +1,16 @@
-// Module ID: 20320
-// Function ID: 20321
+// Module ID: 20537
+// Function ID: 20538
 // Name: RelationshipUtils
-// Dependencies: [1071, 17561, 1416, 1113, 20321, 7955, 2]
+// Dependencies: [1071, 17706, 1416, 1113, 20538, 8017, 2]
 // Exports: showAcceptedNotification, showPendingNotification
 
-// Module 20320 (RelationshipUtils)
+// Module 20537 (RelationshipUtils)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7955 */;
-import NotificationActionCreatorsDefault from "NotificationActionCreators" /* 17561 */;
-import FriendsActionCreatorsDefault from "FriendsActionCreators" /* 20321 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8017 */;
+import NotificationActionCreatorsDefault from "NotificationActionCreators" /* 17706 */;
+import FriendsActionCreatorsDefault from "FriendsActionCreators" /* 20538 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -20,6 +20,7 @@ const FriendsSections = Constants.FriendsSections;
 const result = size.fileFinishedImporting("utils/RelationshipUtils.tsx");
 
 export function showPendingNotification(user) {
+  let constants;
   const intl = intl2.intl;
   const stringResult = intl.string(intl2.t["t3+Af3"]);
   const showNotification = NotificationActionCreatorsDefault.showNotification;

@@ -1,14 +1,14 @@
-// Module ID: 8031
-// Function ID: 8032
+// Module ID: 8094
+// Function ID: 8095
 // Name: useAgeVerificationMethodsV2
-// Dependencies: [5, 32, 19, 5844, 8014, 2]
+// Dependencies: [5, 32, 19, 5896, 8077, 2]
 // Exports: useAgeVerificationMethodsV2
 
-// Module 8031 (useAgeVerificationMethodsV2)
+// Module 8094 (useAgeVerificationMethodsV2)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AgeVerificationStore from "AgeVerificationStore" /* 5844 */;
+import AgeVerificationStore from "AgeVerificationStore" /* 5896 */;
 import size from "module_2" /* 2 */;
 
 let c4, c6;
@@ -24,7 +24,7 @@ export function useAgeVerificationMethodsV2() {
   let tmp2;
   let tmp4;
   let tmp6;
-  const f93889 = () => closure_5.methodsV2OutageBannerMessage;
+  const f94886 = () => closure_5.methodsV2OutageBannerMessage;
   const tmp = _slicedToArray(react.useState(() => {
     let methodsV2 = closure_5.methodsV2;
     if (methodsV2 == null) {
@@ -35,8 +35,8 @@ export function useAgeVerificationMethodsV2() {
   [tmp2, require] = tmp;
   const tmp3 = _slicedToArray(react.useState(() => closure_5.methodsV2FooterMessage), 2);
   [tmp4, dependencyMap] = tmp3;
-  [tmp6, _asyncToGenerator] = _slicedToArray(react.useState(f93889), 2);
-  const tmp5 = _slicedToArray(react.useState(f93889), 2);
+  [tmp6, _asyncToGenerator] = _slicedToArray(react.useState(f94886), 2);
+  const tmp5 = _slicedToArray(react.useState(f94886), 2);
   [first, _slicedToArray] = react.useState(() => null == closure_5.methodsV2);
   [first1, react] = react.useState(false);
   let closure_5 = react.useRef(true);
@@ -56,7 +56,7 @@ export function useAgeVerificationMethodsV2() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -136,7 +136,7 @@ export function useAgeVerificationMethodsV2() {
             tmp53(false);
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp53) {
         if (0 === c4) {

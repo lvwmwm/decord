@@ -1,26 +1,26 @@
-// Module ID: 18207
-// Function ID: 18208
+// Module ID: 18355
+// Function ID: 18356
 // Name: ActivitiesTogetherSpotIllustration
-// Dependencies: [19, 21, 18208, 18209, 18210, 6902, 5906, 2]
+// Dependencies: [19, 21, 18356, 18357, 18358, 6957, 5958, 2]
 // Exports: ActivitiesTogetherSpotIllustration
 
-// Module 18207 (ActivitiesTogetherSpotIllustration)
+// Module 18355 (ActivitiesTogetherSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 6902 */;
-import _modDef18208 from "module_18208" /* 18208 */;
-import _modDef18209 from "module_18209" /* 18209 */;
-import _modDef18210 from "module_18210" /* 18210 */;
+import react_native from "react-native" /* 6957 */;
+import _modDef18356 from "module_18356" /* 18356 */;
+import _modDef18357 from "module_18357" /* 18357 */;
+import _modDef18358 from "module_18358" /* 18358 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef18208 };
+let obj2 = { uri: _modDef18356 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef18209 };
+let obj3 = { uri: _modDef18357 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef18210 };
-({ uri: _modDef18210 });
+obj[3] = { uri: _modDef18358 };
+({ uri: _modDef18358 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/ActivitiesTogetherSpotIllustration.native.tsx");
 

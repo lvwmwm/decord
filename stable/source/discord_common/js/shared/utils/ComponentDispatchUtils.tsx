@@ -7,6 +7,8 @@
 import _mod568 from "module_568" /* 568 */;
 import size from "module_2" /* 2 */;
 
+let logger;
+
 let result = size.fileFinishedImporting("../discord_common/js/shared/utils/ComponentDispatchUtils.tsx");
 class ComponentDispatcher {
   constructor(arg0) {
@@ -118,7 +120,7 @@ class ComponentDispatcher {
     const listenersResult = emitter.listeners(arg0);
     if (listenersResult.indexOf(arg1) >= 0) {
       if (self.options.logger) {
-        const logger = self.options.logger;
+        logger = self.options.logger;
         logger.warn("ComponentDispatch.subscribe: Attempting to add a duplicate listener", arg0);
       }
     } else {
@@ -144,7 +146,7 @@ class ComponentDispatcher {
       const emitter3 = self.emitter;
       emitter3.on(arg0, arg1);
     } else if (self.options.logger) {
-      const logger = self.options.logger;
+      logger = self.options.logger;
       logger.warn("ComponentDispatch.resubscribe: Resubscribe without existing subscription", arg0);
     }
     return self;

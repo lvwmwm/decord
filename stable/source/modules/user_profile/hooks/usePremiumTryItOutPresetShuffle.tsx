@@ -1,20 +1,20 @@
-// Module ID: 16495
-// Function ID: 16496
+// Module ID: 16658
+// Function ID: 16659
 // Name: usePremiumTryItOutPresetShuffle
-// Dependencies: [19, 8642, 1071, 5998, 5195, 16496, 8649, 16442, 7305, 1258, 1113, 2]
+// Dependencies: [19, 8717, 1071, 6050, 5251, 16659, 8724, 16574, 7360, 1258, 1113, 2]
 // Exports: default
 
-// Module 16495 (usePremiumTryItOutPresetShuffle)
+// Module 16658 (usePremiumTryItOutPresetShuffle)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import shared from "shared" /* 5195 */;
-import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7305 */;
-import UserProfileActionCreators from "UserProfileActionCreators" /* 8649 */;
-import ProfilePendingImageUtils from "ProfilePendingImageUtils" /* 16442 */;
-import TryItOutPresets from "TryItOutPresets" /* 16496 */;
+import shared from "shared" /* 5251 */;
+import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7360 */;
+import UserProfileActionCreators from "UserProfileActionCreators" /* 8724 */;
+import ProfilePendingImageUtils from "ProfilePendingImageUtils" /* 16574 */;
+import TryItOutPresets from "TryItOutPresets" /* 16659 */;
 import react from "react" /* 19 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8642 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8717 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;
@@ -22,7 +22,7 @@ const result = size.fileFinishedImporting("modules/user_profile/hooks/usePremium
 
 export default function usePremiumTryItOutPresetShuffle() {
   let callback;
-  const tmp = callback(5998)();
+  const tmp = callback(6050)();
   let obj = shared;
   const isThemeLightResult = obj.isThemeLight(tmp);
   require = isThemeLightResult;
@@ -38,7 +38,7 @@ export default function usePremiumTryItOutPresetShuffle() {
     UserProfileActionCreators;
     obj4 = ProfilePendingImageUtils;
     themeColors = tryItOutPresetConfig.themeColors;
-    obj3 = { assetOrigin: ProfilePendingImageTypes.AssetOriginTypes.NEW_ASSET, imageUri: tryItOutPresetConfig.getBannerSrc(false), staticImageUri: tryItOutPresetConfig.getBannerSrc(true), description: tryItOutPresetConfig.getBannerAltText(), originalAsset: "getGuild" };
+    obj3 = { assetOrigin: ProfilePendingImageTypes.AssetOriginTypes.NEW_ASSET, imageUri: tryItOutPresetConfig.getBannerSrc(false), staticImageUri: tryItOutPresetConfig.getBannerSrc(true), description: tryItOutPresetConfig.getBannerAltText(), originalAsset: "getId" };
     setTryItOutPreset(obj2);
   }, items);
   const items1 = [callback];

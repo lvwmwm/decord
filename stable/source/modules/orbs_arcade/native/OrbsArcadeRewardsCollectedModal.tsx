@@ -1,38 +1,38 @@
-// Module ID: 17086
-// Function ID: 17087
+// Module ID: 17213
+// Function ID: 17214
 // Name: OrbsArcadeRewardsCollectedModal
-// Dependencies: [32, 19, 17, 5189, 1071, 1391, 21, 5188, 575, 10361, 8803, 5710, 8660, 504, 11756, 8653, 8765, 17079, 1113, 10366, 5724, 8329, 9468, 17085, 8206, 5701, 5737, 1091, 7570, 8041, 10580, 17066, 6040, 2]
+// Dependencies: [32, 19, 17, 5245, 1071, 1391, 21, 5244, 575, 10434, 8878, 5762, 8735, 504, 11861, 8728, 8840, 17206, 1113, 10439, 5776, 8397, 9542, 17212, 8274, 5753, 5789, 1091, 7625, 8106, 10654, 17193, 6092, 2]
 // Exports: default
 
-// Module 17086 (OrbsArcadeRewardsCollectedModal)
+// Module 17213 (OrbsArcadeRewardsCollectedModal)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1113 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import Text_Text from "Text/Text" /* 5710 */;
-import components_Button_Button from "components/Button/Button" /* 5724 */;
-import LinearGradientDefault from "LinearGradient" /* 5737 */;
-import openUserSettings from "openUserSettings" /* 8206 */;
-import utils_CollectiblesUtils from "utils/CollectiblesUtils" /* 8329 */;
-import useShopProductItems from "useShopProductItems" /* 8653 */;
-import useCurrentUser from "useCurrentUser" /* 8660 */;
-import AvatarDecorationSampleV2Default from "AvatarDecorationSampleV2" /* 8765 */;
-import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8803 */;
-import FractionalNitroCoinIllustration from "FractionalNitroCoinIllustration" /* 9468 */;
-import useAvatarDecorationPreviewSizes from "useAvatarDecorationPreviewSizes" /* 10361 */;
-import useHandleUseNow from "useHandleUseNow" /* 10366 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10580 */;
-import useFetchCollectiblesProduct from "useFetchCollectiblesProduct" /* 11756 */;
-import OrbsArcadeTypes from "OrbsArcadeTypes" /* 17066 */;
-import OrbsArcadeRewardPreviewDefault from "OrbsArcadeRewardPreview" /* 17079 */;
-import openOrbsArcadeRewardsCollectedModal from "openOrbsArcadeRewardsCollectedModal" /* 17085 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import components_Button_Button from "components/Button/Button" /* 5776 */;
+import LinearGradientDefault from "LinearGradient" /* 5789 */;
+import openUserSettings from "openUserSettings" /* 8274 */;
+import utils_CollectiblesUtils from "utils/CollectiblesUtils" /* 8397 */;
+import useShopProductItems from "useShopProductItems" /* 8728 */;
+import useCurrentUser from "useCurrentUser" /* 8735 */;
+import AvatarDecorationSampleV2Default from "AvatarDecorationSampleV2" /* 8840 */;
+import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8878 */;
+import FractionalNitroCoinIllustration from "FractionalNitroCoinIllustration" /* 9542 */;
+import useAvatarDecorationPreviewSizes from "useAvatarDecorationPreviewSizes" /* 10434 */;
+import useHandleUseNow from "useHandleUseNow" /* 10439 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10654 */;
+import useFetchCollectiblesProduct from "useFetchCollectiblesProduct" /* 11861 */;
+import OrbsArcadeTypes from "OrbsArcadeTypes" /* 17193 */;
+import OrbsArcadeRewardPreviewDefault from "OrbsArcadeRewardPreview" /* 17206 */;
+import openOrbsArcadeRewardsCollectedModal from "openOrbsArcadeRewardsCollectedModal" /* 17212 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5189 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap, importDefault;
@@ -177,7 +177,7 @@ function CollectibleRewardPrimaryAction(reward) {
 
         }
     };
-    const Button = tmp(5724).Button;
+    const Button = tmp(5776).Button;
     intl = tmp(1113).intl;
     tmp4 = authStore(Button, obj3);
   }
@@ -225,7 +225,7 @@ function NitroCreditRewardPageContent(reward) {
 }
 function NitroCreditRewardPrimaryAction(consumed) {
   consumed = consumed.consumed;
-  const Button = consumed(5724).Button;
+  const Button = consumed(5776).Button;
   const intl = consumed(1113).intl;
   const string = intl.string;
   const t = consumed(1113).t;
@@ -301,11 +301,11 @@ export default function OrbsArcadeRewardsCollectedModal(arg0) {
   importDefault = tmp;
   let tmp2 = entitlements;
   let tmp3 = dependencyMap;
-  let obj = entitlements(5701);
+  let obj = entitlements(5753);
   const token = obj.useToken(nativeDefault.colors.BACKGROUND_BASE_LOW);
-  let obj2 = entitlements(5701);
+  let obj2 = entitlements(5753);
   const token1 = obj2.useToken(nativeDefault.colors.BACKGROUND_BASE_LOWER);
-  let obj3 = entitlements(5701);
+  let obj3 = entitlements(5753);
   const token2 = obj3.useToken(nativeDefault.colors.BACKGROUND_BASE_LOWEST);
   const items = [bound];
   const obj4 = entitlements(504);
@@ -342,9 +342,9 @@ export default function OrbsArcadeRewardsCollectedModal(arg0) {
     items3 = [closure_10(tmp4Result, obj7), ];
     const rect = { style: tmp.main, top: true, bottom: true, left: true, right: true, children: items4 };
     const obj8 = { style: tmp.header, children: closure_10(IconButton, obj9) };
-    const SafeAreaPaddingView = tmp2(7570).SafeAreaPaddingView;
-    obj9 = { variant: "tertiary", icon: AssetRegistryDefault, accessibilityLabel: intl3.string(tmp2(1113).t.cpT0Cq), onPress: tmp2(17085).closeOrbsArcadeRewardsCollectedModal };
-    IconButton = tmp2(8041).IconButton;
+    const SafeAreaPaddingView = tmp2(7625).SafeAreaPaddingView;
+    obj9 = { variant: "tertiary", icon: AssetRegistryDefault, accessibilityLabel: intl3.string(tmp2(1113).t.cpT0Cq), onPress: tmp2(17212).closeOrbsArcadeRewardsCollectedModal };
+    IconButton = tmp2(8106).IconButton;
     intl3 = tmp2(1113).intl;
     items4 = [closure_10(closure_6, obj8), , ];
     const obj10 = { style: tmp.pager, ref, onLayout, children: tmp27Result };
@@ -411,8 +411,8 @@ export default function OrbsArcadeRewardsCollectedModal(arg0) {
       tmp27Result4 = tmp27(tmp26, obj13);
     }
     items5 = [tmp27Result4, ];
-    const ButtonGroup = tmp2(6040).ButtonGroup;
-    if (rewards[bound].type === tmp2(17066).OrbsArcadeRewardType.COLLECTIBLE) {
+    const ButtonGroup = tmp2(6092).ButtonGroup;
+    if (rewards[bound].type === tmp2(17193).OrbsArcadeRewardType.COLLECTIBLE) {
       const obj16 = { reward: rewards[bound] };
       tmp27Result5 = tmp27(CollectibleRewardPrimaryAction, obj16, tmp14.id);
     } else {
@@ -432,7 +432,7 @@ export default function OrbsArcadeRewardsCollectedModal(arg0) {
     const items6 = [tmp27Result5, ];
     let tmp27Result6 = null;
     if (1 !== rewards.length) {
-      const Button = tmp2(5724).Button;
+      const Button = tmp2(5776).Button;
       const intl2 = tmp2(1113).intl;
       const string = intl2.string;
       const t = tmp2(1113).t;

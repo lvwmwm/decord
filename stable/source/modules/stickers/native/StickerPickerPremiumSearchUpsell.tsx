@@ -1,18 +1,18 @@
-// Module ID: 11161
-// Function ID: 11162
+// Module ID: 11257
+// Function ID: 11258
 // Name: StickerPickerPremiumSearchUpsell
-// Dependencies: [19, 1071, 1391, 21, 5188, 575, 7612, 9922, 10022, 9959, 10003, 1258, 2179, 11047, 1113, 8690, 2]
+// Dependencies: [19, 1071, 1391, 21, 5244, 575, 7667, 9995, 10095, 10034, 10076, 1258, 2180, 11143, 1113, 8765, 2]
 // Exports: default
 
-// Module 11161 (StickerPickerPremiumSearchUpsell)
+// Module 11257 (StickerPickerPremiumSearchUpsell)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import PremiumUtils from "PremiumUtils" /* 2179 */;
+import PremiumUtils from "PremiumUtils" /* 2180 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import createStyles from "createStyles" /* 5188 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

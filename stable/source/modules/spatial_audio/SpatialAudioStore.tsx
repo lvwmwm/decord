@@ -1,19 +1,19 @@
-// Module ID: 5551
-// Function ID: 5552
+// Module ID: 5603
+// Function ID: 5604
 // Name: SpatialAudioStore
-// Dependencies: [1248, 2136, 5398, 5552, 5400, 12, 510, 5553, 1244, 504, 5421, 572, 2]
+// Dependencies: [1248, 2137, 5449, 5604, 5451, 12, 510, 5605, 1244, 504, 5472, 572, 2]
 
-// Module 5551 (SpatialAudioStore)
+// Module 5603 (SpatialAudioStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
-import SpatialAudioForVoiceExperimentDefault from "SpatialAudioForVoiceExperiment" /* 5553 */;
+import SpatialAudioForVoiceExperimentDefault from "SpatialAudioForVoiceExperiment" /* 5605 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
-import MediaEngineStore from "MediaEngineStore" /* 2136 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5398 */;
-import SpatialAudioConstants from "SpatialAudioConstants" /* 5552 */;
-import Constants from "Constants" /* 5400 */;
+import MediaEngineStore from "MediaEngineStore" /* 2137 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
+import SpatialAudioConstants from "SpatialAudioConstants" /* 5604 */;
+import Constants from "Constants" /* 5451 */;
 import module_12 from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
 
@@ -128,7 +128,7 @@ class SpatialAudioStore extends DeviceSettingsStore {
     let items = [ApexExperimentStore];
     self.syncWith(items, handleExperimentChange);
     let mediaEngine = MediaEngineStore.getMediaEngine();
-    mediaEngine.on(self(5421).MediaEngineEvent.Connection, (setSpatialAudioEnabled) => {
+    mediaEngine.on(self(5472).MediaEngineEvent.Connection, (setSpatialAudioEnabled) => {
       const result = setSpatialAudioEnabled.setSpatialAudioEnabled(closure_1_15.isSpatial);
       isSpatial = closure_1_15.isSpatial;
       const setSpatialAudioActive = setSpatialAudioEnabled.setSpatialAudioActive;
@@ -137,7 +137,7 @@ class SpatialAudioStore extends DeviceSettingsStore {
       }
       const result1 = setSpatialAudioActive(isSpatial);
     });
-    mediaEngine.on(self(5421).MediaEngineEvent.SpatialAudioStatus, (arg0) => {
+    mediaEngine.on(self(5472).MediaEngineEvent.SpatialAudioStatus, (arg0) => {
       let items;
       let mediaEngine1;
       let obj2;
@@ -157,25 +157,24 @@ class SpatialAudioStore extends DeviceSettingsStore {
       }
       let flag2 = flag;
       if (flag2) {
-        if (arg0 !== SpatialAudioStatus.INIT_FAILED) {
-          if (arg0 !== SpatialAudioStatus.HRTF_FAILED) {
+        if (arg0 === SpatialAudioStatus.INIT_FAILED) {
+          flag2 = true;
+          const obj3 = set;
+          if (!set.has(arg0)) {
+            obj3.add(arg0);
+            const _HermesInternal = HermesInternal;
+            const captureMessage = SentryUtilsDefault.captureMessage;
+            obj = { tags: obj2, fingerprint: items, extra: obj4 };
+            items = ["spatial-audio-failed", SpatialAudioStatus[arg0]];
+            obj2 = { spatialAudioStatus: SpatialAudioStatus[arg0] };
+            obj4 = { spatialAudioVersion: mediaEngine1.getSpatialAudioVersion(), positioningModel: mergeResult.positioning.model };
+            SentryUtilsDefault;
+            const combined = "Spatial audio failed: " + tmp12;
+            mediaEngine1 = MediaEngineStore.getMediaEngine();
+            captureMessage(combined, obj);
             flag2 = true;
           }
-        }
-        flag2 = true;
-        const obj3 = set;
-        if (!set.has(arg0)) {
-          obj3.add(arg0);
-          const _HermesInternal = HermesInternal;
-          const captureMessage = SentryUtilsDefault.captureMessage;
-          obj = { tags: obj2, fingerprint: items, extra: obj4 };
-          items = ["spatial-audio-failed", SpatialAudioStatus[arg0]];
-          obj2 = { spatialAudioStatus: SpatialAudioStatus[arg0] };
-          obj4 = { spatialAudioVersion: mediaEngine1.getSpatialAudioVersion(), positioningModel: mergeResult.positioning.model };
-          SentryUtilsDefault;
-          const combined = "Spatial audio failed: " + tmp12;
-          mediaEngine1 = MediaEngineStore.getMediaEngine();
-          captureMessage(combined, obj);
+        } else {
           flag2 = true;
         }
       }

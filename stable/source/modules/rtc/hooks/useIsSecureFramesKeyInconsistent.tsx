@@ -1,13 +1,13 @@
-// Module ID: 9285
-// Function ID: 9286
+// Module ID: 9359
+// Function ID: 9360
 // Name: useIsSecureFramesKeyInconsistent
-// Dependencies: [19, 5398, 5766, 504, 9275, 2]
+// Dependencies: [19, 5449, 5818, 504, 9349, 2]
 // Exports: useAlertIfSecureFramesKeyInconsistent, useIsSecureFramesKeyInconsistent
 
-// Module 9285 (useIsSecureFramesKeyInconsistent)
+// Module 9359 (useIsSecureFramesKeyInconsistent)
 import react from "react" /* 19 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5398 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5766 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5818 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/rtc/hooks/useIsSecureFramesKeyInconsistent.tsx");

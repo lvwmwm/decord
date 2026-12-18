@@ -1,11 +1,11 @@
-// Module ID: 13230
-// Function ID: 13231
+// Module ID: 13344
+// Function ID: 13345
 // Name: SearchQueryTagManager
-// Dependencies: [9037, 9036, 2]
+// Dependencies: [9111, 9110, 2]
 
-// Module 13230 (SearchQueryTagManager)
-import TrackingConstants from "TrackingConstants" /* 9036 */;
-import SearchConstants from "SearchConstants" /* 9037 */;
+// Module 13344 (SearchQueryTagManager)
+import TrackingConstants from "TrackingConstants" /* 9110 */;
+import SearchConstants from "SearchConstants" /* 9111 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -46,7 +46,7 @@ class SearchQueryTagManager {
     let closure_1 = channelId;
     const tags = this.tags;
     const items = [];
-    items[HermesBuiltin.arraySpread(items, tags.filter((item) => item !== c0 && item !== c1), 0)] = { type: SearchQueryTagTypes.COMPLETE, text: "" + location.text + " " + channelId.text, location: location.location, searchTokenType: location.searchTokenType, channelId: channelId.channelId, userId: channelId.userId };
+    items[HermesBuiltin.arraySpread(items, tags.filter((item) => item !== closure_0 && item !== closure_1_1), 0)] = { type: SearchQueryTagTypes.COMPLETE, text: "" + location.text + " " + channelId.text, location: location.location, searchTokenType: location.searchTokenType, channelId: channelId.channelId, userId: channelId.userId };
     this.tags = items;
     ({ type: SearchQueryTagTypes.COMPLETE, text: "" + location.text + " " + channelId.text, location: location.location, searchTokenType: location.searchTokenType, channelId: channelId.channelId, userId: channelId.userId });
   }
@@ -90,6 +90,7 @@ class SearchQueryTagManager {
     return found.every((channelId) => null != channelId.channelId);
   }
   hasUserAddedTags() {
+    let constants;
     const tags = this.tags;
     const found = tags.filter(isComplete);
     return found.some((location) => location.location !== constants.CLIENT_AUTO_ADD);
@@ -162,6 +163,7 @@ class SearchQueryTagManager {
     }
   }
   removeAnyPrefixTags() {
+    let constants;
     const tags = this.tags;
     this.tags = tags.filter((type) => type.type !== constants.PREFIX);
     this.markChanged();

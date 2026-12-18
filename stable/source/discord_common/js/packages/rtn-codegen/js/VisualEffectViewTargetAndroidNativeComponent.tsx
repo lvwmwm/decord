@@ -1,12 +1,14 @@
-// Module ID: 19576
-// Function ID: 19577
+// Module ID: 19780
+// Function ID: 19781
 // Name: VisualEffectViewTargetAndroidNativeComponent
-// Dependencies: [65, 2]
+// Dependencies: [17, 65, 2]
 
-// Module 19576 (VisualEffectViewTargetAndroidNativeComponent)
+// Module 19780 (VisualEffectViewTargetAndroidNativeComponent)
+import react_native from "react-native" /* 17 */;
 import module_65 from "module_65" /* 65 */;
 import size from "module_2" /* 2 */;
 
+const codegenNativeComponent = react_native.codegenNativeComponent;
 const __INTERNAL_VIEW_CONFIG = { uiViewClassName: "DCDVisualEffectViewTarget", validAttributes: {} };
 const value = module_65.get("DCDVisualEffectViewTarget", () => obj);
 const result = size.fileFinishedImporting("../discord_common/js/packages/rtn-codegen/js/VisualEffectViewTargetAndroidNativeComponent.tsx");

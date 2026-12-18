@@ -1,33 +1,33 @@
-// Module ID: 14632
-// Function ID: 14633
+// Module ID: 14749
+// Function ID: 14750
 // Name: ChatLoadingIndicator
-// Dependencies: [32, 19, 17, 5189, 5764, 6116, 5091, 1389, 2123, 1071, 21, 5188, 575, 5618, 5742, 2124, 504, 5710, 14633, 1658, 5736, 1113, 6811, 2]
+// Dependencies: [32, 19, 17, 5245, 5816, 6168, 5147, 1389, 2124, 1071, 21, 5244, 575, 5670, 5794, 2125, 504, 5762, 14750, 1659, 5788, 1113, 6866, 2]
 // Exports: ChannelHeaderLoadingIndicator, useShouldChannelShowLoadingIndicator
 
-// Module 14632 (ChatLoadingIndicator)
+// Module 14749 (ChatLoadingIndicator)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5618 */;
-import Text_Text from "Text/Text" /* 5710 */;
-import timing_timing from "timing/timing" /* 5736 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5670 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import timing_timing from "timing/timing" /* 5788 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5189 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5764 */;
-import MessageStore from "MessageStore" /* 6116 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5091 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5816 */;
+import MessageStore from "MessageStore" /* 6168 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
 import UserStore from "UserStore" /* 1389 */;
-import AppStateStore from "AppStateStore" /* 2123 */;
+import AppStateStore from "AppStateStore" /* 2124 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5188 */;
+import createStyles from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-const _modDef1658 = _mod1658;
+const _modDef1659 = _mod1659;
 let _require;
 
 let closure_14;
@@ -117,13 +117,13 @@ let closure_18 = react.memo(function LoadingIndicatorDebugBody() {
   if (messagesCached !== false) {
     const obj3 = { variant: "body-md/normal", color: "text-muted", children: items2 };
     items2 = [" ", "(should be ", str3, " to hide loading indicator)"];
-    tmp4Result = tmp4(tmp(5710).Text, obj3);
+    tmp4Result = tmp4(tmp(5762).Text, obj3);
   }
   items1[4] = tmp4Result;
   const items3 = [gesture(closure_15, { children: items1 }), "\n", , , , , ];
   const items4 = ["messages.ready", ":", " ", , ];
   let str6 = str;
-  const Text3 = tmp(5710).Text;
+  const Text3 = tmp(5762).Text;
   if (messagesReady) {
     str6 = "text-feedback-positive";
   }
@@ -137,14 +137,14 @@ let closure_18 = react.memo(function LoadingIndicatorDebugBody() {
   if (messagesReady !== true) {
     const obj5 = { variant: "body-md/normal", color: "text-muted", children: items5 };
     items5 = [" ", "(should be ", "true", " to hide loading indicator)"];
-    tmp4Result3 = tmp4(tmp(5710).Text, obj5);
+    tmp4Result3 = tmp4(tmp(5762).Text, obj5);
   }
   items4[4] = tmp4Result3;
   items3[2] = gesture(closure_15, { children: items4 });
   items3[3] = "\n";
   const items6 = ["connected", ":", " ", , ];
   let str10 = str;
-  const Text4 = tmp(5710).Text;
+  const Text4 = tmp(5762).Text;
   if (connected) {
     str10 = "text-feedback-positive";
   }
@@ -158,7 +158,7 @@ let closure_18 = react.memo(function LoadingIndicatorDebugBody() {
   if (connected !== true) {
     const obj7 = { variant: "body-md/normal", color: "text-muted", children: items7 };
     items7 = [" ", "(should be ", "true", " to hide loading indicator)"];
-    tmp4Result4 = tmp4(tmp(5710).Text, obj7);
+    tmp4Result4 = tmp4(tmp(5762).Text, obj7);
   }
   items6[4] = tmp4Result4;
   items3[4] = gesture(closure_15, { children: items6 });
@@ -170,7 +170,7 @@ let closure_18 = react.memo(function LoadingIndicatorDebugBody() {
     messagesCached = !connected;
   }
   const items8 = ["should show chat indicator", ":", " ", , ];
-  const Text5 = tmp(5710).Text;
+  const Text5 = tmp(5762).Text;
   if (messagesCached) {
     str = "text-feedback-positive";
   }
@@ -272,11 +272,11 @@ export function ChannelHeaderLoadingIndicator() {
     return isStaffResult;
   });
   const items2 = [closure_19, stateFromStores, , , , ];
-  const useAnimatedStyle = _mod1658.useAnimatedStyle;
-  items2[2] = _mod1658.withRepeat;
-  items2[3] = _mod1658.withSequence;
+  const useAnimatedStyle = _mod1659.useAnimatedStyle;
+  items2[2] = _mod1659.withRepeat;
+  items2[3] = _mod1659.withSequence;
   items2[4] = timing_timing.withTiming;
-  items2[5] = _mod1658.Easing;
+  items2[5] = _mod1659.Easing;
   let c0;
   let c1;
   let c2;
@@ -314,9 +314,9 @@ export function ChannelHeaderLoadingIndicator() {
   const animatedStyle = useAnimatedStyle(ChatLoadingIndicatorTsx1);
   let obj4 = { style: items4 };
   items4 = [tmp.pulse, animatedStyle];
-  items5 = [map1(_modDef1658.View, obj4), ];
+  items5 = [map1(_modDef1659.View, obj4), ];
   const obj5 = { variant: "body-xs/medium", color: "text-muted", children: intl.string(intl2.t.JwIJMV) };
-  const Text = tmp2(5710).Text;
+  const Text = tmp2(5762).Text;
   intl = tmp2(1113).intl;
   items5[1] = map1(Text, obj5);
   const tmp15 = gesture(View, obj3);
@@ -324,7 +324,7 @@ export function ChannelHeaderLoadingIndicator() {
   const tmp14 = map1;
   if (stateFromStores1) {
     const obj6 = { onPress: openLoadingIndicatorDebugBody, children: tmp15 };
-    tmp14Result = tmp14(tmp2(6811).PressableOpacity, obj6);
+    tmp14Result = tmp14(tmp2(6866).PressableOpacity, obj6);
   }
   return tmp14Result;
 }

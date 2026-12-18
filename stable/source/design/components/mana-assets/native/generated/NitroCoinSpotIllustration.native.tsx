@@ -1,26 +1,26 @@
-// Module ID: 9469
-// Function ID: 9470
+// Module ID: 9543
+// Function ID: 9544
 // Name: NitroCoinSpotIllustration
-// Dependencies: [19, 21, 9470, 9471, 9472, 6902, 5906, 2]
+// Dependencies: [19, 21, 9544, 9545, 9546, 6957, 5958, 2]
 // Exports: NitroCoinSpotIllustration
 
-// Module 9469 (NitroCoinSpotIllustration)
+// Module 9543 (NitroCoinSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 6902 */;
-import _modDef9470 from "module_9470" /* 9470 */;
-import _modDef9471 from "module_9471" /* 9471 */;
-import _modDef9472 from "module_9472" /* 9472 */;
+import react_native from "react-native" /* 6957 */;
+import _modDef9544 from "module_9544" /* 9544 */;
+import _modDef9545 from "module_9545" /* 9545 */;
+import _modDef9546 from "module_9546" /* 9546 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef9470 };
+let obj2 = { uri: _modDef9544 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef9471 };
+let obj3 = { uri: _modDef9545 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef9472 };
-({ uri: _modDef9472 });
+obj[3] = { uri: _modDef9546 };
+({ uri: _modDef9546 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/NitroCoinSpotIllustration.native.tsx");
 

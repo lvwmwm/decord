@@ -1,14 +1,14 @@
-// Module ID: 7613
-// Function ID: 7614
+// Module ID: 7668
+// Function ID: 7669
 // Name: ApplicationActionCreators
-// Dependencies: [5, 7614, 2147, 2170, 1071, 572, 1287, 504, 2]
+// Dependencies: [5, 7669, 2148, 2171, 1071, 572, 1287, 504, 2]
 // Exports: useApplication, useApplicationWithLoggedOutContext
 
-// Module 7613 (ApplicationActionCreators)
+// Module 7668 (ApplicationActionCreators)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationDirectoryApplicationsStore from "ApplicationDirectoryApplicationsStore" /* 7614 */;
-import ApplicationRecord from "ApplicationRecord" /* 2147 */;
-import ApplicationStore from "ApplicationStore" /* 2170 */;
+import ApplicationDirectoryApplicationsStore from "ApplicationDirectoryApplicationsStore" /* 7669 */;
+import ApplicationRecord from "ApplicationRecord" /* 2148 */;
+import ApplicationStore from "ApplicationStore" /* 2171 */;
 import Constants from "Constants" /* 1071 */;
 import get_initialized_mod from "get initialized" /* 504 */;
 import Dispatcher_mod from "Dispatcher" /* 572 */;
@@ -20,7 +20,7 @@ let _require, c0, c1, c4, c5, c9, closure_3, constants;
 let QueryIds;
 let metroImportAll;
 let metroImportDefault;
-const f127483 = async function(arg0, value) {
+const f128805 = async function(arg0, value) {
   let closure_0;
   let closure_5;
   let obj5;
@@ -36,7 +36,7 @@ const f127483 = async function(arg0, value) {
       obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     while (true) {
@@ -148,7 +148,7 @@ const f127483 = async function(arg0, value) {
               let scheduleBatchResult2 = closure_133_0.scheduleBatch();
             }
             c9 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           } else {
             status = undefined;
             if (closure_18 != null) {
@@ -250,7 +250,7 @@ const f127483 = async function(arg0, value) {
                 let scheduleBatchResult4 = closure_133_0.scheduleBatch();
               }
               c9 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             } else {
               body = unsentIds.body;
               let _Set = Set;
@@ -287,7 +287,7 @@ const f127483 = async function(arg0, value) {
         }
       }
       c9 = 3;
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   }
 };
@@ -315,7 +315,7 @@ let obj = function _fetchApplication() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -473,7 +473,7 @@ obj = function _fetchApplicationOpportunistically() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -533,7 +533,7 @@ obj = function _fetchApplicationOpportunistically() {
           return obj;
         } else {
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp13) {
         c4 = 3;
@@ -674,7 +674,7 @@ obj = {
           obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c3;
@@ -763,7 +763,7 @@ obj = {
             obj11.dispatch(obj10);
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp26) {
           closure_2 = tmp26;
           if (0 === c3) {
@@ -836,7 +836,7 @@ class OpportunisticApplicationQueue {
     obj.isDispatchingOwnFetch = false;
     obj.sessionGeneration = 0;
     new Set();
-    obj.sendBatch = _asyncToGenerator(f127483);
+    obj.sendBatch = _asyncToGenerator(f128805);
     return obj;
   }
   isNotFound(application_id) {
@@ -902,7 +902,7 @@ class OpportunisticApplicationQueue {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c2;
@@ -944,7 +944,7 @@ class OpportunisticApplicationQueue {
               c2 = 0;
             }
             c0 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp8) {
           if (0 === c2) {
@@ -1048,7 +1048,7 @@ const set1 = new Set();
 obj3.otherFetchIds = set1;
 obj3.isDispatchingOwnFetch = false;
 obj3.sessionGeneration = 0;
-obj3.sendBatch = _asyncToGenerator(f127483);
+obj3.sendBatch = _asyncToGenerator(f128805);
 let Dispatcher = Dispatcher_mod;
 const subscription = Dispatcher.subscribe("APPLICATION_FETCH", (applicationId) => {
   const items = [applicationId.applicationId];

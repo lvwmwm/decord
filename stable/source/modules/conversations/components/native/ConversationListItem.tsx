@@ -1,22 +1,22 @@
-// Module ID: 11892
-// Function ID: 11893
+// Module ID: 12008
+// Function ID: 12009
 // Name: ConversationListItem
-// Dependencies: [19, 17, 8372, 5755, 1071, 21, 5188, 575, 1505, 504, 11876, 11884, 11879, 6804, 5710, 1113, 6870, 5737, 11893, 11894, 11895, 2]
+// Dependencies: [19, 17, 8440, 5807, 1071, 21, 5244, 575, 1506, 504, 11991, 12000, 11995, 6859, 5762, 1113, 6925, 5789, 12009, 12010, 12011, 2]
 
-// Module 11892 (ConversationListItem)
+// Module 12008 (ConversationListItem)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import ConversationConstants from "ConversationConstants" /* 5755 */;
-import ConversationsActionCreators from "ConversationsActionCreators" /* 11876 */;
-import ConversationsAnalytics2 from "ConversationsAnalytics" /* 11879 */;
-import ConversationNavigatorUtils from "ConversationNavigatorUtils" /* 11884 */;
-import ConversationPreviewBlockedMessageDefault from "ConversationPreviewBlockedMessage" /* 11894 */;
-import ConversationPreviewMessageDefault from "ConversationPreviewMessage" /* 11895 */;
+import ConversationConstants from "ConversationConstants" /* 5807 */;
+import ConversationsActionCreators from "ConversationsActionCreators" /* 11991 */;
+import ConversationsAnalytics2 from "ConversationsAnalytics" /* 11995 */;
+import ConversationNavigatorUtils from "ConversationNavigatorUtils" /* 12000 */;
+import ConversationPreviewBlockedMessageDefault from "ConversationPreviewBlockedMessage" /* 12010 */;
+import ConversationPreviewMessageDefault from "ConversationPreviewMessage" /* 12011 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelConversationsStore from "ChannelConversationsStore" /* 8372 */;
+import ConversationStore from "ConversationStore" /* 8440 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -46,11 +46,10 @@ function ConversationListItemBase(conversation) {
   let obj = conversation(stateFromStores[8]);
   navigation = obj.useNavigation();
   let obj2 = conversation(stateFromStores[9]);
-  const items = [ChannelConversationsStore];
-  const items1 = [, ];
-  ({ channelId: arr2[0], id: arr2[1] } = conversation);
+  const items = [ConversationStore];
+  const items1 = [conversation.id];
   const tmp2 = stateFromStores;
-  stateFromStores = obj2.useStateFromStores(items, () => ChannelConversationsStore.getHydratedMessages(conversation.channelId, conversation.id), items1);
+  stateFromStores = obj2.useStateFromStores(items, () => ConversationStore.getHydratedMessages(conversation.id), items1);
   const items2 = [stateFromStores];
   const memo = react.useMemo(() => {
     let substr;
@@ -140,13 +139,12 @@ obj6 = {};
 const merged = Object.assign(StyleSheet.absoluteFillObject);
 obj7 = { height: nativeDefault.space.PX_64 };
 let closure_12 = createStyles(obj);
-const memoResult = react.memo(function ConversationListItem(channelId) {
-  channelId = channelId.channelId;
-  const conversationId = channelId.conversationId;
-  const items = [ChannelConversationsStore];
-  const items1 = [channelId, conversationId];
-  const obj = channelId(504);
-  const stateFromStores = obj.useStateFromStores(items, () => ChannelConversationsStore.getConversation(channelId, conversationId), items1);
+const memoResult = react.memo(function ConversationListItem(conversationId) {
+  conversationId = conversationId.conversationId;
+  const items = [ConversationStore];
+  const items1 = [conversationId];
+  const obj = conversationId(504);
+  const stateFromStores = obj.useStateFromStores(items, () => ConversationStore.getConversation(conversationId), items1);
   let tmp2 = null;
   if (null != stateFromStores) {
     const obj2 = { conversation: stateFromStores };

@@ -1,15 +1,15 @@
-// Module ID: 17065
-// Function ID: 17066
+// Module ID: 17192
+// Function ID: 17193
 // Name: OrbsArcadeRewardUtils
-// Dependencies: [17066, 1113, 2]
+// Dependencies: [17193, 1113, 2]
 // Exports: getOrbsArcadeClaimableRewards, getOrbsArcadeFocusedReward, getOrbsArcadeRewardScoreLabel, hasOrbsArcadeUnclaimedRewards, hasOrbsArcadeUnlockedRewards, isOrbsArcadeEnrollmentOver, mustClaimOrbsArcadeRewardsToPlay
 
-// Module 17065 (OrbsArcadeRewardUtils)
+// Module 17192 (OrbsArcadeRewardUtils)
 import intl3 from "intl" /* 1113 */;
-import OrbsArcadeTypes from "OrbsArcadeTypes" /* 17066 */;
+import OrbsArcadeTypes from "OrbsArcadeTypes" /* 17193 */;
 import size from "module_2" /* 2 */;
 
-const f112728 = (pendingAt) => null != pendingAt.pendingAt && null == pendingAt.claimedAt;
+const f113805 = (pendingAt) => null != pendingAt.pendingAt && null == pendingAt.claimedAt;
 function getOrbsArcadeRewardStatus(reward, gameState, ownedRewardSkuIds) {
   let tmp;
   if (gameState != null) {
@@ -93,49 +93,49 @@ export function hasOrbsArcadeUnclaimedRewards(gameState) {
     rewardGrants = {};
   }
   const values2 = values(rewardGrants);
-  return values2.some(f112728);
+  return values2.some(f113805);
 }
-export function isOrbsArcadeEnrollmentOver(gameStateForGame) {
-  let tmp = null != gameStateForGame.expiresAt;
+export function isOrbsArcadeEnrollmentOver(gameState) {
+  let tmp = null != gameState.expiresAt;
   if (tmp) {
     const _Date = Date;
     const _Date2 = Date;
-    const parsed = Date.parse(gameStateForGame.expiresAt);
+    const parsed = Date.parse(gameState.expiresAt);
     tmp = parsed <= Date.now();
   }
   if (tmp) {
     let rewardGrants;
     const _Object = Object;
-    if (gameStateForGame != null) {
-      rewardGrants = gameStateForGame.rewardGrants;
+    if (gameState != null) {
+      rewardGrants = gameState.rewardGrants;
     }
     if (rewardGrants == null) {
       rewardGrants = {};
     }
     const values2 = values(rewardGrants);
-    tmp = !values2.some(f112728);
+    tmp = !values2.some(f113805);
   }
   return tmp;
 }
-export function mustClaimOrbsArcadeRewardsToPlay(gameStateForGame) {
-  let someResult = null != gameStateForGame.expiresAt;
+export function mustClaimOrbsArcadeRewardsToPlay(stateFromStores) {
+  let someResult = null != stateFromStores.expiresAt;
   if (someResult) {
     const _Date = Date;
     const _Date2 = Date;
-    const parsed = Date.parse(gameStateForGame.expiresAt);
+    const parsed = Date.parse(stateFromStores.expiresAt);
     someResult = parsed <= Date.now();
   }
   if (someResult) {
     let rewardGrants;
     const _Object = Object;
-    if (gameStateForGame != null) {
-      rewardGrants = gameStateForGame.rewardGrants;
+    if (stateFromStores != null) {
+      rewardGrants = stateFromStores.rewardGrants;
     }
     if (rewardGrants == null) {
       rewardGrants = {};
     }
     const values2 = values(rewardGrants);
-    someResult = values2.some(f112728);
+    someResult = values2.some(f113805);
   }
   return someResult;
 }

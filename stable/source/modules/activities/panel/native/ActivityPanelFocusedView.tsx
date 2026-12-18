@@ -1,26 +1,26 @@
-// Module ID: 19871
-// Function ID: 19872
+// Module ID: 20090
+// Function ID: 20091
 // Name: ActivityPanelFocusedView
-// Dependencies: [19, 17, 5189, 5037, 5036, 5386, 19717, 1071, 11587, 12160, 21, 5188, 575, 1633, 504, 1499, 19862, 18902, 1658, 5249, 1711, 5736, 5721, 5690, 5109, 19864, 19872, 9897, 14229, 2]
+// Dependencies: [19, 17, 5245, 5093, 5092, 5437, 19924, 1071, 11691, 12281, 21, 5244, 575, 1634, 504, 1500, 20081, 19084, 1659, 5304, 1712, 5788, 5773, 5742, 5165, 20083, 20091, 9970, 14342, 2]
 // Exports: useBaseActivityPanelFocusedView
 
-// Module 19871 (ActivityPanelFocusedView)
+// Module 20090 (ActivityPanelFocusedView)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11587 */;
-import Constants2 from "Constants" /* 12160 */;
-import EmbeddedActivityViewDefault from "EmbeddedActivityView" /* 14229 */;
-import ActivityPanelStateContextDefault from "ActivityPanelStateContext" /* 19864 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11691 */;
+import Constants2 from "Constants" /* 12281 */;
+import EmbeddedActivityViewDefault from "EmbeddedActivityView" /* 14342 */;
+import ActivityPanelStateContextDefault from "ActivityPanelStateContext" /* 20083 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5189 */;
-import ChannelStore from "ChannelStore" /* 5037 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5036 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5386 */;
-import ActivityPanelNativeConstants from "ActivityPanelNativeConstants" /* 19717 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5437 */;
+import ActivityPanelNativeConstants from "ActivityPanelNativeConstants" /* 19924 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -378,6 +378,7 @@ let closure_25 = { code: "(function ActivityPanelFocusedViewTsx2(){let[wrapperDi
 let closure_26 = { code: "(function ActivityPanelFocusedViewTsx3(){let[wrapperOffset,shown,windowDimensions,withSpring,ACTIVITY_LAYOUT_PHYSICS_DEFAULT]=this.__closure;const opacity=function(){if(!wrapperOffset.get().gestureActive){return shown.get()?1:0;}return 1-wrapperOffset.get().y/windowDimensions.height;}();return{opacity:withSpring(opacity,ACTIVITY_LAYOUT_PHYSICS_DEFAULT)};})" };
 let closure_27 = { code: "(function ActivityPanelFocusedViewTsx4(){let[IS_IOS,animatedKeyboardHeight,wrapperDimensions]=this.__closure;const keyboardHeight=IS_IOS?animatedKeyboardHeight.get():0;return{width:wrapperDimensions.width,height:wrapperDimensions.height-keyboardHeight};})" };
 const memoResult = react.memo(function ActivityPanelFocusedView(transitionState) {
+  let constants;
   transitionState = transitionState.transitionState;
   const transitionCleanUp = transitionState.transitionCleanUp;
   let channel;

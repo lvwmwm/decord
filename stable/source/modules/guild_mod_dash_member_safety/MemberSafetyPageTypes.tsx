@@ -1,10 +1,10 @@
-// Module ID: 18883
-// Function ID: 18884
+// Module ID: 19065
+// Function ID: 19066
 // Name: MemberSafetyPageTypes
-// Dependencies: [5224, 2]
+// Dependencies: [5279, 2]
 
-// Module 18883 (MemberSafetyPageTypes)
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5224 */;
+// Module 19065 (MemberSafetyPageTypes)
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5279 */;
 import size from "module_2" /* 2 */;
 
 let APPROVED;

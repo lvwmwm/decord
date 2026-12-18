@@ -1,18 +1,18 @@
-// Module ID: 11805
-// Function ID: 11806
+// Module ID: 11917
+// Function ID: 11918
 // Name: SocialLayerStorefrontEmbedStore
-// Dependencies: [32, 7789, 8723, 502, 6576, 11806, 558, 504, 572, 2]
+// Dependencies: [32, 7852, 8798, 502, 6629, 11918, 558, 504, 572, 2]
 
-// Module 11805 (SocialLayerStorefrontEmbedStore)
+// Module 11917 (SocialLayerStorefrontEmbedStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import shallowEqual from "shallowEqual" /* 558 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import socialLayerStorefrontEmbedPrice2 from "socialLayerStorefrontEmbedPrice" /* 11806 */;
+import socialLayerStorefrontEmbedPrice2 from "socialLayerStorefrontEmbedPrice" /* 11918 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import UserProfileStore from "UserProfileStore" /* 7789 */;
-import WishlistStore from "WishlistStore" /* 8723 */;
+import UserProfileStore from "UserProfileStore" /* 7852 */;
+import WishlistStore from "WishlistStore" /* 8798 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SKUStore from "SKUStore" /* 6576 */;
+import SKUStore from "SKUStore" /* 6629 */;
 import size from "module_2" /* 2 */;
 
 let c9, closure_10, closure_9, diff1, set;

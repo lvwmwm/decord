@@ -1,17 +1,18 @@
-// Module ID: 19894
-// Function ID: 19895
+// Module ID: 20113
+// Function ID: 20114
 // Name: VoicePanelContainer
-// Dependencies: [19, 5037, 7943, 21, 504, 19895, 19917, 5103, 5249, 2]
+// Dependencies: [19, 5093, 8005, 21, 504, 20114, 20136, 18830, 5159, 5304, 2]
 
-// Module 19894 (VoicePanelContainer)
+// Module 20113 (VoicePanelContainer)
 import Fragment from "Fragment" /* 21 */;
-import _slicedToArray from "_slicedToArray" /* 5103 */;
-import native from "native" /* 5249 */;
-import VoicePanelControllerDefault from "VoicePanelController" /* 19895 */;
-import VoicePanelUIDefault from "VoicePanelUI" /* 19917 */;
+import _slicedToArray from "_slicedToArray" /* 5159 */;
+import native from "native" /* 5304 */;
+import CallTransferDock from "CallTransferDock" /* 18830 */;
+import VoicePanelControllerDefault from "VoicePanelController" /* 20114 */;
+import VoicePanelUIDefault from "VoicePanelUI" /* 20136 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5037 */;
-import VoicePanelStore from "VoicePanelStore" /* 7943 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import VoicePanelStore from "VoicePanelStore" /* 8005 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -42,6 +43,8 @@ function renderVoicePanel(arg0, channelId, transitionState, transitionCleanUp) {
 }
 const jsx = Fragment.jsx;
 const memoResult = react.memo(function VoicePanelContainer() {
+  const obj = CallTransferDock;
+  const callTransferPanel = obj.useCallTransferPanel();
   return jsx(native.TransitionGroup, { items: VoicePanelStore((channels) => Array.from(channels.channels), _slicedToArray.shallow), getItemKey: getChannelKey, renderItem: renderVoicePanel });
 });
 const result = size.fileFinishedImporting("modules/voice_panel/native/VoicePanelContainer.tsx");

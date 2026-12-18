@@ -1,21 +1,21 @@
-// Module ID: 12016
-// Function ID: 12017
+// Module ID: 12131
+// Function ID: 12132
 // Name: EmojiReactionRowButton
-// Dependencies: [19, 17, 1392, 21, 5188, 575, 5195, 6811, 1113, 9454, 7578, 1416, 5137, 2]
+// Dependencies: [19, 17, 1392, 21, 5244, 575, 5251, 6866, 1113, 9528, 7633, 1416, 5193, 2]
 // Exports: EmojiPickerRowButton, EmojiReactionRowButton, getEmojiKey
 
-// Module 12016 (EmojiReactionRowButton)
+// Module 12131 (EmojiReactionRowButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import EmojiConstants from "EmojiConstants" /* 1392 */;
-import EmojiTypes from "EmojiTypes" /* 5137 */;
-import shared from "shared" /* 5195 */;
-import Pressables from "Pressables" /* 6811 */;
-import EmojiDefault from "Emoji" /* 7578 */;
+import EmojiTypes from "EmojiTypes" /* 5193 */;
+import shared from "shared" /* 5251 */;
+import Pressables from "Pressables" /* 6866 */;
+import EmojiDefault from "Emoji" /* 7633 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 const Platform = react_native.Platform;
@@ -48,10 +48,10 @@ export function EmojiPickerRowButton(iconSize) {
   const isThemeLightResult = obj2.isThemeLight(theme);
   const unsafe_rawColors = nativeDefault.unsafe_rawColors;
   const tmp5 = isThemeLightResult ? unsafe_rawColors.PRIMARY_500 : unsafe_rawColors.PRIMARY_300;
-  const PressableOpacity = tmp2(6811).PressableOpacity;
+  const PressableOpacity = tmp2(6866).PressableOpacity;
   const intl = tmp2(1113).intl;
   const items = [tmp.emojiContainer, styles];
-  const ReactionIcon = tmp2(9454).ReactionIcon;
+  const ReactionIcon = tmp2(9528).ReactionIcon;
   if (str == null) {
     str = "md";
   }

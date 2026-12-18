@@ -1,20 +1,20 @@
-// Module ID: 7566
-// Function ID: 7567
+// Module ID: 7621
+// Function ID: 7622
 // Name: NotificationSettingsModalActionCreators
-// Dependencies: [5, 6048, 1071, 5133, 1081, 572, 7561, 7563, 11, 5195, 1113, 1407, 1287, 2]
+// Dependencies: [5, 6100, 1071, 5189, 1081, 572, 7616, 7618, 5251, 1113, 11, 1407, 1287, 2]
 
-// Module 7566 (NotificationSettingsModalActionCreators)
+// Module 7621 (NotificationSettingsModalActionCreators)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import intl2 from "intl" /* 1113 */;
-import NotificationConstants from "NotificationConstants" /* 5133 */;
-import shared from "shared" /* 5195 */;
-import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7561 */;
-import UserGuildSettingsManagerDefault from "UserGuildSettingsManager" /* 7563 */;
+import NotificationConstants from "NotificationConstants" /* 5189 */;
+import shared from "shared" /* 5251 */;
+import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7616 */;
+import UserGuildSettingsManagerDefault from "UserGuildSettingsManager" /* 7618 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6048 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -34,15 +34,40 @@ let obj = {
     obj.dispatch({ type: "NOTIFICATION_SETTINGS_MODAL_CLOSE" });
   },
   updateGuildNotificationSettings(guildId, muteSettings, NotificationLabel, location) {
+    let tmp6;
     const obj = NotificationSettingsUtils;
     const currentGuildSettings = obj.getCurrentGuildSettings(guildId);
     const obj2 = UserGuildSettingsManagerDefault;
     const result = obj2.saveUserGuildSettings(guildId, muteSettings);
-    const obj3 = DispatcherDefault;
-    const obj4 = { type: "USER_GUILD_SETTINGS_GUILD_UPDATE", guildId, settings: muteSettings };
-    obj3.dispatch(obj4);
-    const obj5 = NotificationSettingsUtils;
-    const result1 = obj5.trackGuildNotificationSettingsUpdate(guildId, muteSettings, currentGuildSettings, NotificationLabel, location);
+    const obj3 = { type: "USER_GUILD_SETTINGS_GUILD_UPDATE", guildId, settings: tmp6 };
+    tmp6 = muteSettings;
+    const dispatch = DispatcherDefault.dispatch;
+    DispatcherDefault;
+    if (null != muteSettings.muted) {
+      tmp6 = muteSettings;
+      if (undefined === muteSettings.mute_config) {
+        const obj4 = { mute_config: null };
+        const merged = Object.assign(muteSettings);
+        tmp6 = obj4;
+      }
+    }
+    dispatch(obj3);
+    const isMutedResult = UserGuildSettingsStore.isMuted(guildId);
+    const muted = muteSettings.muted;
+    let tmp12 = typeof muted === "boolean";
+    if (typeof muted === "boolean") {
+      tmp12 = isMutedResult !== currentGuildSettings.guild_is_muted;
+    }
+    if (tmp12) {
+      const AccessibilityAnnouncer = tmp(5251).AccessibilityAnnouncer;
+      const announce = AccessibilityAnnouncer.announce;
+      const intl = tmp(1113).intl;
+      const string = intl.string;
+      const t = tmp(1113).t;
+      announce(string(isMutedResult ? t["0Q67BD"] : t.Vtxuz2), "polite");
+    }
+    const tmpResult = NotificationSettingsUtils;
+    const result1 = tmpResult.trackGuildNotificationSettingsUpdate(guildId, muteSettings, currentGuildSettings, NotificationLabel, location);
   },
   updateGuildAndChannelNotificationSettings(guildId, channel_overrides, OptedIn, location) {
     let closure_4;
@@ -184,7 +209,7 @@ let obj = {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -239,7 +264,7 @@ let obj = {
             return obj;
           } else {
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp10) {
           c3 = 3;

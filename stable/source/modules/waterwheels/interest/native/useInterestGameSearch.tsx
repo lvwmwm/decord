@@ -1,18 +1,18 @@
-// Module ID: 18480
-// Function ID: 18481
+// Module ID: 18631
+// Function ID: 18632
 // Name: useInterestGameSearch
-// Dependencies: [5, 32, 19, 6778, 8966, 6779, 8965, 9546, 8964, 2]
+// Dependencies: [5, 32, 19, 6833, 9040, 6834, 9039, 9619, 9038, 2]
 // Exports: default
 
-// Module 18480 (useInterestGameSearch)
-import GameAutocompleteUtils from "GameAutocompleteUtils" /* 6779 */;
-import GameSearchSession from "GameSearchSession" /* 8965 */;
-import GameSearchFilterGroup from "GameSearchFilterGroup" /* 8966 */;
-import GameSearchSurfaces from "GameSearchSurfaces" /* 9546 */;
+// Module 18631 (useInterestGameSearch)
+import GameAutocompleteUtils from "GameAutocompleteUtils" /* 6834 */;
+import GameSearchSession from "GameSearchSession" /* 9039 */;
+import GameSearchFilterGroup from "GameSearchFilterGroup" /* 9040 */;
+import GameSearchSurfaces from "GameSearchSurfaces" /* 9619 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GameAutocompleteStore from "GameAutocompleteStore" /* 6778 */;
+import GameAutocompleteStore from "GameAutocompleteStore" /* 6833 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6, closure_3, dependencyMap, results;
@@ -75,7 +75,7 @@ export default function useInterestGameSearch(arr3) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           let c4;
@@ -105,7 +105,7 @@ export default function useInterestGameSearch(arr3) {
                 } else if (query.signal.aborted) {
                   c4 = 0;
                   c6 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "JSON", done: "JSON" };
                 } else {
                   results = GameAutocompleteStore.getResults(query, DEFAULT);
                   query = results;
@@ -135,7 +135,7 @@ export default function useInterestGameSearch(arr3) {
               return obj;
             }
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           } catch (tmp39) {
             closure_3 = tmp39;
             if (0 === c4) {

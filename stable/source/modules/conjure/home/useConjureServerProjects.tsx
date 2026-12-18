@@ -1,12 +1,14 @@
-// Module ID: 19318
-// Function ID: 19319
+// Module ID: 19526
+// Function ID: 19527
 // Name: useConjureServerProjects
-// Dependencies: [5372, 14517, 5374, 504, 2]
-// Exports: default
+// Dependencies: [5423, 1113, 4381, 14632, 5425, 504, 2]
+// Exports: conjureHomeYourProjectsTitle, default
 
-// Module 19318 (useConjureServerProjects)
-import conjureServerProject from "conjureServerProject" /* 5374 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5372 */;
+// Module 19526 (useConjureServerProjects)
+import intl4 from "intl" /* 1113 */;
+import _modDef4381 from "module_4381" /* 4381 */;
+import conjureServerProject from "conjureServerProject" /* 5425 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -48,3 +50,21 @@ export default function useConjureServerProjects(arg0) {
   obj4 = require("get initialized");
   return obj;
 };
+export function conjureHomeYourProjectsTitle(guildId, stateFromStores) {
+  let stringResult;
+  if (null == guildId) {
+    const intl3 = intl4.intl;
+    stringResult = intl3.string(_modDef4381.w9wAEy);
+  } else {
+    if (null != stateFromStores) {
+      if ("" !== stateFromStores) {
+        const intl2 = intl4.intl;
+        const obj = { server: stateFromStores };
+        stringResult = intl2.formatToPlainString(_modDef4381["VwhCK/"], obj);
+      }
+    }
+    const intl = intl4.intl;
+    stringResult = intl.string(_modDef4381.edgGBJ);
+  }
+  return stringResult;
+}

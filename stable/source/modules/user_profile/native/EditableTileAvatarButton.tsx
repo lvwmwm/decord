@@ -1,86 +1,72 @@
-// Module ID: 16532
-// Function ID: 16533
+// Module ID: 16623
+// Function ID: 16624
 // Name: EditableTileAvatarButton
-// Dependencies: [19, 5189, 8642, 21, 504, 5013, 8651, 1188, 1416, 16531, 1113, 16526, 16454, 2]
-// Exports: TryItOutEditableTileAvatarButton
+// Dependencies: [19, 5245, 21, 1188, 504, 5068, 8726, 1416, 16618, 1113, 16588, 2]
+// Exports: default
 
-// Module 16532 (EditableTileAvatarButton)
+// Module 16623 (EditableTileAvatarButton)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import intl2 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
-import UserSettings from "UserSettings" /* 5013 */;
-import RecentAvatarUtils from "RecentAvatarUtils" /* 8651 */;
-import SpinAnimationDefault from "SpinAnimation" /* 16454 */;
-import UserProfileEditingAccessibilityUtils from "UserProfileEditingAccessibilityUtils" /* 16526 */;
-import UserProfileEditableTileBaseDefault from "UserProfileEditableTileBase" /* 16531 */;
+import UserSettings from "UserSettings" /* 5068 */;
+import RecentAvatarUtils from "RecentAvatarUtils" /* 8726 */;
+import SpinAnimationDefault from "SpinAnimation" /* 16588 */;
+import UserProfileEditableTileBaseDefault from "UserProfileEditableTileBase" /* 16618 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5189 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8642 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import size from "module_2" /* 2 */;
 
-class EditableTileAvatarButtonBase {
-  constructor(onPress) {
-    let avatarChange;
-    let defaultAvatarURL;
-    let enableSpinAnimation;
-    let tmpResult6;
-    let useReducedMotion;
-    let user;
-    ({ user, avatarChange, enableSpinAnimation } = onPress);
-    onPress = onPress.onPress;
-    if (enableSpinAnimation === undefined) {
-      enableSpinAnimation = false;
-    }
-    const items = [AccessibilityStore];
-    const obj = get_initialized;
-    const stateFromStores = obj.useStateFromStores(items, () => useReducedMotion.useReducedMotion);
-    const GifAutoPlay = UserSettings.GifAutoPlay;
-    let tmp4 = !stateFromStores && GifAutoPlay.useSetting();
-    const obj2 = { userId: user.id, image: avatarChange };
-    const tmpResult = RecentAvatarUtils;
-    const pendingAvatarSrc = tmpResult.getPendingAvatarSrc(obj2);
-    const AVATAR_SIZE_MAP = tmp(1188).AVATAR_SIZE_MAP;
-    if (null === avatarChange) {
-      const tmpResult4 = AvatarUtils;
-      defaultAvatarURL = tmpResult4.getDefaultAvatarURL(user.id, user.discriminator);
-    } else {
-      defaultAvatarURL = pendingAvatarSrc;
-      if (pendingAvatarSrc == null) {
-        defaultAvatarURL = tmp6;
-      }
-    }
-    UserProfileEditableTileBaseDefault;
-    const intl = tmp(1113).intl;
-    const tmpResult5 = UserProfileEditingAccessibilityUtils;
-    SpinAnimationDefault;
-    if (tmp4) {
-      tmp4 = enableSpinAnimation;
-    }
-    ({ source: tmpResult6.makeSource(defaultAvatarURL), size: native.AvatarSizes.XLARGE_72 });
-    const Avatar = tmp(1188).Avatar;
-    tmpResult6 = AvatarUtils;
-    return <tmp9 accessibilityLabel={intl.string(intl2.t.lqaIxI)} accessibilityValue={tmpResult5.getAvatarAccessibleValue(avatarChange, user.avatar)} onPress={onPress}>{null}</tmp9>;
-  }
-}
 const jsx = Fragment.jsx;
+const XLARGE_72 = native.AvatarSizes.XLARGE_72;
 const result = size.fileFinishedImporting("modules/user_profile/native/EditableTileAvatarButton.tsx");
 
-export default EditableTileAvatarButtonBase;
-export function TryItOutEditableTileAvatarButton(arg0) {
+export default function EditableTileAvatarButtonBase(disabled) {
+  let accessibilityValue;
+  let avatarChange;
+  let enableSpinAnimation;
+  let guildId;
   let onPress;
+  let tmpResult4;
+  let useReducedMotion;
   let user;
-  ({ user, onPress } = arg0);
-  const items = [UserProfileSettingsStore];
+  ({ user, guildId, avatarChange, enableSpinAnimation } = disabled);
+  ({ accessibilityValue, onPress } = disabled);
+  if (enableSpinAnimation === undefined) {
+    enableSpinAnimation = false;
+  }
+  disabled = disabled.disabled;
+  const items = [AccessibilityStore];
   const obj = get_initialized;
-  const stateFromStoresObject = obj.useStateFromStoresObject(items, () => {
-    const tryItOutAvatar = UserProfileSettingsStore.getTryItOutChanges().tryItOutAvatar;
-    let pendingAvatar = tryItOutAvatar;
-    if (tryItOutAvatar == null) {
-      pendingAvatar = UserProfileSettingsStore.getPendingChanges().pendingAvatar;
+  const stateFromStores = obj.useStateFromStores(items, () => useReducedMotion.useReducedMotion);
+  const GifAutoPlay = UserSettings.GifAutoPlay;
+  let tmp4 = !stateFromStores && GifAutoPlay.useSetting();
+  const tmp6 = native.AVATAR_SIZE_MAP[XLARGE_72];
+  const obj2 = { userId: user.id, image: avatarChange };
+  const tmpResult = RecentAvatarUtils;
+  let pendingAvatarSrc = tmpResult.getPendingAvatarSrc(obj2);
+  const tmp5 = XLARGE_72;
+  if (null == pendingAvatarSrc) {
+    if (null === avatarChange) {
+      let defaultAvatarURL;
+      if (null == guildId) {
+        const tmpResult3 = AvatarUtils;
+        defaultAvatarURL = tmpResult3.getDefaultAvatarURL(user.id, user.discriminator);
+      }
+      pendingAvatarSrc = defaultAvatarURL;
     }
-    return { avatarChange: pendingAvatar, enableSpinAnimation: null == tryItOutAvatar };
-  });
-  return <EditableTileAvatarButtonBase user={user} avatarChange={stateFromStoresObject.avatarChange} onPress={onPress} enableSpinAnimation={stateFromStoresObject.enableSpinAnimation} />;
-}
+    const getAvatarURL = user.getAvatarURL;
+    defaultAvatarURL = tmp8 ? getAvatarURL(undefined, tmp6, tmp4) : getAvatarURL(guildId, tmp6, tmp4);
+  }
+  UserProfileEditableTileBaseDefault;
+  const intl = tmp(1113).intl;
+  SpinAnimationDefault;
+  if (tmp4) {
+    tmp4 = enableSpinAnimation;
+  }
+  ({ source: tmpResult4.makeSource(pendingAvatarSrc), size: tmp5 });
+  const Avatar = tmp(1188).Avatar;
+  tmpResult4 = AvatarUtils;
+  return <tmp11 accessibilityLabel={intl.string(intl2.t.lqaIxI)} accessibilityValue={accessibilityValue} onPress={onPress} disabled={disabled}>{null}</tmp11>;
+};

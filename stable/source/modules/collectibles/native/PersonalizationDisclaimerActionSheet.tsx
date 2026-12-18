@@ -1,24 +1,24 @@
-// Module ID: 17956
-// Function ID: 17957
+// Module ID: 18104
+// Function ID: 18105
 // Name: PersonalizationDisclaimerActionSheet
-// Dependencies: [19, 1071, 21, 5188, 575, 5898, 2194, 7598, 5710, 1113, 6040, 5724, 12383, 5619, 2]
+// Dependencies: [19, 1071, 21, 5244, 575, 5950, 2195, 7653, 5762, 1113, 6092, 5776, 12504, 5671, 2]
 // Exports: default
 
-// Module 17956 (PersonalizationDisclaimerActionSheet)
+// Module 18104 (PersonalizationDisclaimerActionSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1113 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5619 */;
-import Text_Text from "Text/Text" /* 5710 */;
-import components_Button_Button from "components/Button/Button" /* 5724 */;
-import LinkingDefault from "Linking" /* 5898 */;
-import ButtonGroup2 from "ButtonGroup" /* 6040 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7598 */;
-import LinkExternalSmallIcon2 from "LinkExternalSmallIcon" /* 12383 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import components_Button_Button from "components/Button/Button" /* 5776 */;
+import LinkingDefault from "Linking" /* 5950 */;
+import ButtonGroup2 from "ButtonGroup" /* 6092 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7653 */;
+import LinkExternalSmallIcon2 from "LinkExternalSmallIcon" /* 12504 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -37,6 +37,7 @@ const result = size.fileFinishedImporting("modules/collectibles/native/Personali
 
 export default function PersonalizationDisclaimerActionSheet() {
   let LinkExternalSmallIcon;
+  let constants;
   let intl;
   let intl2;
   let intl3;

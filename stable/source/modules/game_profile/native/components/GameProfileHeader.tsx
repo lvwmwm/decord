@@ -1,25 +1,25 @@
-// Module ID: 9371
-// Function ID: 9372
+// Module ID: 9445
+// Function ID: 9446
 // Name: GameProfileHeader
-// Dependencies: [19, 17, 9369, 21, 5188, 575, 1658, 9372, 9373, 5906, 5737, 9374, 9376, 5710, 9378, 2]
+// Dependencies: [19, 17, 9443, 21, 5244, 575, 1659, 9446, 9447, 5958, 5789, 9448, 9450, 5762, 9452, 2]
 // Exports: default
 
-// Module 9371 (GameProfileHeader)
+// Module 9445 (GameProfileHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import LinearGradientDefault from "LinearGradient" /* 5737 */;
-import FastImageDefault from "FastImage" /* 5906 */;
-import useGameProfileHeroBackgroundURLDefault from "useGameProfileHeroBackgroundURL" /* 9373 */;
-import GameCoverArt from "GameCoverArt" /* 9374 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9378 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import LinearGradientDefault from "LinearGradient" /* 5789 */;
+import FastImageDefault from "FastImage" /* 5958 */;
+import useGameProfileHeroBackgroundURLDefault from "useGameProfileHeroBackgroundURL" /* 9447 */;
+import GameCoverArt from "GameCoverArt" /* 9448 */;
+import AssetRegistryDefault from "AssetRegistry" /* 9452 */;
 import react from "react" /* 19 */;
-import GameProfileConstants from "GameProfileConstants" /* 9369 */;
+import GameProfileConstants from "GameProfileConstants" /* 9443 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
-const _modDef1658 = _mod1658;
+const _modDef1659 = _mod1659;
 const GameCoverArtDefault = GameCoverArt;
 
 let MOBILE_GAME_PROFILE_MAX_WIDTH;
@@ -70,11 +70,11 @@ export default function GameProfileHeader(arg0) {
   let tmp7;
   ({ game, scrollY, onHeightMeasured } = arg0);
   const tmp = closure_8();
-  let obj = _mod1658;
+  let obj = _mod1659;
   const sharedValue = obj.useSharedValue(0);
   const items = [closure_9, ];
-  const useAnimatedStyle = _mod1658.useAnimatedStyle;
-  _mod1658;
+  const useAnimatedStyle = _mod1659.useAnimatedStyle;
+  _mod1659;
   if (scrollY == null) {
     scrollY = sharedValue;
   }
@@ -93,7 +93,7 @@ export default function GameProfileHeader(arg0) {
   const genres = game.genres;
   const animatedStyle = useAnimatedStyle(GameProfileHeaderTsx1);
   const name = game.name;
-  const mapped = genres.map(tmp2(9372).getGenreText);
+  const mapped = genres.map(tmp2(9446).getGenreText);
   const joined = mapped.join(", ");
   const l30Rank = game.l30Rank;
   const tmp11 = useGameProfileHeroBackgroundURLDefault(game, 1024);
@@ -110,11 +110,11 @@ export default function GameProfileHeader(arg0) {
     }, items2),
     children: items6
   };
-  View = _modDef1658.View;
+  View = _modDef1659.View;
   if (tmp14) {
     const obj4 = { source: obj5, style: tmp.artHeroImage };
     obj5 = { uri: tmp11 };
-    tmp14 = metroRequire(tmp10(5906), obj4);
+    tmp14 = metroRequire(tmp10(5958), obj4);
   }
   items4 = [tmp14, ];
   const obj6 = { colors: items5, style: tmp.artHeroGradient };
@@ -130,14 +130,14 @@ export default function GameProfileHeader(arg0) {
   const obj10 = { style: tmp.titleContainer, children: items8 };
   if (tmp16Result) {
     const obj11 = { rank: l30Rank };
-    tmp16Result = tmp16(tmp10(9376), obj11);
+    tmp16Result = tmp16(tmp10(9450), obj11);
   }
   items8 = [tmp16Result, , ];
   const obj13 = { variant: "heading-xxl/semibold", color: "text-overlay-light", lineClamp: 2, style: items9, children: name };
   items9 = [, ];
   const obj12 = { style: tmp.titleRow, children: items10 };
   ({ textShadow: arr11[0], title: arr11[1] } = tmp);
-  items10 = [metroRequire(tmp2(5710).Text, obj13), ];
+  items10 = [metroRequire(tmp2(5762).Text, obj13), ];
   let tmp16Result3 = game.id === hasOwnProperty;
   if (tmp16Result3) {
     const obj14 = { source: AssetRegistryDefault, style: tmp.wavingWumpus, accessible: false, importantForAccessibility: "no" };
@@ -151,7 +151,7 @@ export default function GameProfileHeader(arg0) {
     tmp16Result4 = null;
     if ("" !== joined) {
       const obj15 = { variant: "body-md/normal", color: "text-overlay-light", lineClamp: 2, style: tmp.textShadow, children: joined };
-      tmp16Result4 = tmp16(tmp2(5710).Text, obj15);
+      tmp16Result4 = tmp16(tmp2(5762).Text, obj15);
     }
   }
   items8[2] = tmp16Result4;

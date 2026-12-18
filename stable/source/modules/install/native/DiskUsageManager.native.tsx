@@ -1,17 +1,17 @@
-// Module ID: 17627
-// Function ID: 17628
+// Module ID: 17772
+// Function ID: 17773
 // Name: DiskUsageManager
-// Dependencies: [5, 1389, 1071, 3, 1359, 510, 10982, 1381, 17628, 1258, 9686, 7565, 10927, 10928, 2]
+// Dependencies: [5, 1389, 1071, 3, 1359, 510, 11076, 1381, 17773, 1258, 9759, 7620, 11021, 11022, 2]
 
-// Module 17627 (DiskUsageManager)
+// Module 17772 (DiskUsageManager)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 1359 */;
-import BackgroundTaskManagerDefault from "BackgroundTaskManager" /* 10982 */;
-import react_nativeDefault from "react-native" /* 17628 */;
+import BackgroundTaskManagerDefault from "BackgroundTaskManager" /* 11076 */;
+import react_nativeDefault from "react-native" /* 17773 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7565 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 import size_mod from "module_2" /* 2 */;
 
 let c2, c3, c5, c6, closure_3;
@@ -41,7 +41,7 @@ let obj = function _measureAndReportInstallSize() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c4;
@@ -147,7 +147,7 @@ let obj = function _measureAndReportInstallSize() {
             obj3.endBackgroundTask(caches_directory_bytes);
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp55) {
         closure_3 = tmp55;
@@ -199,7 +199,7 @@ class DiskUsageManager extends AutomaticLifecycleManager {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

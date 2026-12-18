@@ -1,47 +1,52 @@
-// Module ID: 13046
-// Function ID: 13047
+// Module ID: 13158
+// Function ID: 13159
 // Name: AppLauncherCommandViewScreen
-// Dependencies: [5, 32, 19, 17, 5189, 9898, 5094, 1504, 1071, 1629, 21, 1658, 5737, 5188, 575, 13047, 504, 5736, 6641, 1711, 5621, 5185, 5725, 1113, 5917, 12120, 5569, 7298, 13049, 8248, 5850, 12928, 1265, 12377, 13051, 2122, 12150, 12340, 12376, 1499, 11617, 6650, 11394, 12334, 11395, 6528, 2023, 6517, 13052, 12121, 6941, 5710, 13053, 13054, 13085, 1188, 38, 13014, 11176, 8246, 9903, 11177, 13086, 13087, 13000, 13001, 2]
+// Dependencies: [5, 32, 19, 17, 5245, 9971, 5150, 1505, 1071, 1630, 21, 6957, 13110, 13111, 13112, 13113, 13159, 13160, 13161, 13162, 1659, 5789, 5244, 575, 13163, 504, 5788, 6696, 1712, 5673, 5241, 5777, 1113, 5969, 12241, 5621, 7353, 13165, 8316, 5902, 13038, 1265, 12498, 13167, 2123, 12271, 12461, 12497, 1500, 11725, 6705, 11495, 12455, 11496, 6581, 2024, 6569, 13168, 12242, 6996, 5762, 13169, 13170, 13201, 1188, 38, 13126, 11273, 8314, 9976, 11274, 2]
 // Exports: default
 
-// Module 13046 (AppLauncherCommandViewScreen)
+// Module 13158 (AppLauncherCommandViewScreen)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
-import MediaKeyboardConstants from "MediaKeyboardConstants" /* 1629 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5569 */;
-import Text_Text from "Text/Text" /* 5710 */;
-import BaseTextButton2 from "BaseTextButton" /* 5725 */;
-import LinearGradientDefault from "LinearGradient" /* 5737 */;
-import utils_UploadUtils from "utils/UploadUtils" /* 6528 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8248 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11394 */;
-import showMediaKeyboardActionSheet from "showMediaKeyboardActionSheet" /* 11395 */;
-import AppLauncherContext from "AppLauncherContext" /* 12120 */;
-import AppLauncherTypes from "AppLauncherTypes" /* 12121 */;
-import AppLauncherUtils from "AppLauncherUtils" /* 12150 */;
-import ApplicationCommandOptionValueParser from "ApplicationCommandOptionValueParser" /* 12340 */;
-import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 12928 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13000 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 13001 */;
-import AppLauncherCommandViewHeader from "AppLauncherCommandViewHeader" /* 13047 */;
-import ApplicationCommandValidationUtils from "ApplicationCommandValidationUtils" /* 13049 */;
-import application_commands_ApplicationCommandValidationUtils from "application_commands/ApplicationCommandValidationUtils" /* 13051 */;
-import CommandOptionViewDefault from "CommandOptionView" /* 13053 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 13086 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 13087 */;
+import MediaKeyboardConstants from "MediaKeyboardConstants" /* 1630 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5621 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import BaseTextButton2 from "BaseTextButton" /* 5777 */;
+import LinearGradientDefault from "LinearGradient" /* 5789 */;
+import utils_UploadUtils from "utils/UploadUtils" /* 6581 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8316 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11495 */;
+import showMediaKeyboardActionSheet from "showMediaKeyboardActionSheet" /* 11496 */;
+import AppLauncherContext from "AppLauncherContext" /* 12241 */;
+import AppLauncherTypes from "AppLauncherTypes" /* 12242 */;
+import AppLauncherUtils from "AppLauncherUtils" /* 12271 */;
+import ApplicationCommandOptionValueParser from "ApplicationCommandOptionValueParser" /* 12461 */;
+import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 13038 */;
+import AppLauncherCommandViewHeader from "AppLauncherCommandViewHeader" /* 13163 */;
+import ApplicationCommandValidationUtils from "ApplicationCommandValidationUtils" /* 13165 */;
+import application_commands_ApplicationCommandValidationUtils from "application_commands/ApplicationCommandValidationUtils" /* 13167 */;
+import CommandOptionViewDefault from "CommandOptionView" /* 13169 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5189 */;
-import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 9898 */;
-import GuildRoleStore from "GuildRoleStore" /* 5094 */;
-import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1504 */;
+import react_native_mod from "react-native" /* 17 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 9971 */;
+import GuildRoleStore from "GuildRoleStore" /* 5150 */;
+import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1505 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import module_1658 from "module_1658" /* 1658 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import "module_13110";
+import metadata_mod from "module_13111" /* 13111 */;
+import react_native_mod2 from "react-native" /* 6957 */;
+import "module_13112";
+import metadata_mod2 from "module_13113" /* 13113 */;
+import "module_13159";
+import metadata_mod3 from "module_13160" /* 13160 */;
+import "module_13161";
+import metadata_mod4 from "module_13162" /* 13162 */;
+import module_1659 from "module_1659" /* 1659 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -60,13 +65,13 @@ let closure_21;
 let closure_22;
 let metroImportAll;
 let metroImportDefault;
-let obj2;
-let obj3;
-let obj4;
-let obj5;
+let obj10;
+let obj11;
+let obj12;
 let obj6;
 let obj7;
 let obj8;
+let obj9;
 let unpackModuleId;
 function AppLauncherCommandViewFooter(onHeightChange) {
   let SendMessageIcon;
@@ -106,7 +111,7 @@ function AppLauncherCommandViewFooter(onHeightChange) {
   onHeightChange = onHeightChange.onHeightChange;
   importDefault = undefined;
   ({ enableSubmit, onSubmit, animatedStyle, isSending, footerStickyInsetBottom } = onHeightChange);
-  let tmp = closure_24();
+  let tmp = closure_28();
   [first, importDefault] = react.useState(0);
   let tmp4 = onHeightChange;
   let obj = onHeightChange(504);
@@ -114,16 +119,16 @@ function AppLauncherCommandViewFooter(onHeightChange) {
   const stateFromStores = obj.useStateFromStores(items, () => useReducedMotion.useReducedMotion);
   [tmp8, c2] = _slicedToArray(react.useState(false), 2);
   const tmp7 = _slicedToArray(react.useState(false), 2);
-  let items1 = [closure_26, stateFromStores, tmp8, , , , , , , , ];
-  const useAnimatedStyle = onHeightChange(1658).useAnimatedStyle;
-  const tmp9 = onHeightChange(1658);
-  items1[3] = onHeightChange(1658).withDelay;
-  items1[4] = onHeightChange(5736).withTiming;
-  items1[5] = onHeightChange(6641).timingStandard;
-  items1[6] = closure_25;
-  items1[7] = onHeightChange(1711).scheduleOnRN;
-  items1[8] = onHeightChange(5621).triggerHapticFeedback;
-  items1[9] = onHeightChange(5621).HapticFeedbackTypes;
+  let items1 = [closure_30, stateFromStores, tmp8, , , , , , , , ];
+  const useAnimatedStyle = onHeightChange(1659).useAnimatedStyle;
+  const tmp9 = onHeightChange(1659);
+  items1[3] = onHeightChange(1659).withDelay;
+  items1[4] = onHeightChange(5788).withTiming;
+  items1[5] = onHeightChange(6696).timingStandard;
+  items1[6] = closure_29;
+  items1[7] = onHeightChange(1712).scheduleOnRN;
+  items1[8] = onHeightChange(5673).triggerHapticFeedback;
+  items1[9] = onHeightChange(5673).HapticFeedbackTypes;
   items1[10] = isSending;
   let c0;
   let c1;
@@ -194,10 +199,10 @@ function AppLauncherCommandViewFooter(onHeightChange) {
   AppLauncherCommandViewScreenTsx2.__workletHash = 1083775890910;
   AppLauncherCommandViewScreenTsx2.__initData = tmp10;
   const animatedStyle1 = useAnimatedStyle(AppLauncherCommandViewScreenTsx2);
-  let items3 = [closure_27, footerStickyInsetBottom];
+  let items3 = [closure_31, footerStickyInsetBottom];
   c0 = undefined;
   [tmp22, tmp23] = items3;
-  const tmp4Result = tmp4(1658);
+  const tmp4Result = tmp4(1659);
   class AppLauncherCommandViewScreenTsx3 {
     constructor() {
       const obj = { bottom: -_undefined.get() };
@@ -225,9 +230,9 @@ function AppLauncherCommandViewFooter(onHeightChange) {
   const rect = { width: "100%", top: -12, left: tmp.footerContainer.paddingHorizontal, position: "absolute" };
   items6 = [rect, animatedStyle2];
   point = { x: 0, y: 12 / (first + 12) };
-  const View = module_1658.View;
+  const View = module_1659.View;
   items7 = [, ];
-  const tmp4Result2 = tmp4(5185);
+  const tmp4Result2 = tmp4(5241);
   items7[0] = tmp4Result2.hexWithOpacity(tmp.linearGradient.backgroundColor, 0);
   items7[1] = tmp.linearGradient.backgroundColor;
   items8 = [closure_20(LinearGradient, obj3), ];
@@ -245,12 +250,12 @@ function AppLauncherCommandViewFooter(onHeightChange) {
     icon: closure_20(View2, obj5),
     iconPosition: "end"
   };
-  const BaseTextButton = tmp4(5725).BaseTextButton;
+  const BaseTextButton = tmp4(5777).BaseTextButton;
   intl = tmp4(1113).intl;
   obj5 = { style: animatedStyle1, children: closure_20(SendMessageIcon, obj6) };
-  View2 = module_1658.View;
+  View2 = module_1659.View;
   obj6 = { style: { marginLeft: 8 }, color: nativeDefault.unsafe_rawColors.WHITE, size: "sm" };
-  SendMessageIcon = tmp4(5917).SendMessageIcon;
+  SendMessageIcon = tmp4(5969).SendMessageIcon;
   items8[1] = closure_20(BaseTextButton, obj4);
   return closure_21(View, obj2);
 }
@@ -304,7 +309,7 @@ function AppLauncherCommandViewInner(command) {
   let closure_23;
   c24 = undefined;
   let first;
-  closure_26 = undefined;
+  let closure_26;
   let ref9;
   let first1;
   closure_29 = undefined;
@@ -338,13 +343,13 @@ function AppLauncherCommandViewInner(command) {
   let onDismiss;
   let closure_58;
   ({ section, loading, hasPermissions } = command);
-  let tmp = c24();
+  let tmp = first1();
   react = tmp;
   let tmp2 = ref4();
   let closure_7 = tmp2;
   let tmp3 = command;
   let tmp4 = sectionName;
-  let obj = command(sectionName[25]);
+  let obj = command(sectionName[34]);
   const requiredAppLauncherContext = obj.useRequiredAppLauncherContext();
   const keyboardCloseReasonRef = requiredAppLauncherContext.keyboardCloseReasonRef;
   const entrypoint = requiredAppLauncherContext.entrypoint;
@@ -378,7 +383,7 @@ function AppLauncherCommandViewInner(command) {
   prefilledOptions = tmp9;
   guild_id = context.channel.guild_id;
   let items = [ref2];
-  const tmp3Result = tmp3(tmp4[16]);
+  const tmp3Result = tmp3(tmp4[25]);
   stateFromStores = tmp3Result.useStateFromStores(items, () => GuildRoleStore.getRolesSnapshot(guild_id));
   ref6 = obj2.useRef(false);
   ref7 = obj2.useRef(Date.now());
@@ -458,16 +463,16 @@ function AppLauncherCommandViewInner(command) {
   const tmp30 = onCommandExecuted(obj2.useState(null), 2);
   first6 = tmp30[0];
   setFocusedOption = tmp30[1];
-  const bottom = context(tmp4[27])({ includeCustomKeyboardHeight: false, includeKeyboardHeight: true }).insets.bottom;
-  const insets = context(tmp4[27])({ includeCustomKeyboardHeight: false, includeKeyboardHeight: true }).insets;
+  const bottom = context(tmp4[36])({ includeCustomKeyboardHeight: false, includeKeyboardHeight: true }).insets.bottom;
+  const insets = context(tmp4[36])({ includeCustomKeyboardHeight: false, includeKeyboardHeight: true }).insets;
   const tmp33 = onCommandExecuted(obj2.useState(0), 2);
   let sum = insets.bottom + tmp33[0];
   const tmp34 = tmp33[1];
-  sum1 = sum + context(tmp4[14]).space.PX_16;
-  let sum2 = bottom + context(tmp4[14]).space.PX_16;
-  const tmp3Result6 = tmp3(tmp4[11]);
+  sum1 = sum + context(tmp4[23]).space.PX_16;
+  let sum2 = bottom + context(tmp4[23]).space.PX_16;
+  const tmp3Result6 = tmp3(tmp4[20]);
   sharedValue = tmp3Result6.useSharedValue(false);
-  const tmp3Result7 = tmp3(tmp4[11]);
+  const tmp3Result7 = tmp3(tmp4[20]);
   sharedValue1 = tmp3Result7.useSharedValue(0);
   const items3 = [first5, sum1, sharedValue1];
   callback1 = obj2.useCallback((required) => {
@@ -555,7 +560,7 @@ function AppLauncherCommandViewInner(command) {
     ref6.current = true;
     ref8.current = name.type;
   }, items4);
-  const tmp42 = context(tmp4[30])(command);
+  const tmp42 = context(tmp4[39])(command);
   id = tmp42;
   const items5 = [guild_id, command, , , , ];
   let id1;
@@ -624,7 +629,7 @@ function AppLauncherCommandViewInner(command) {
           });
         }
       }
-      let obj = command(sectionName[32]);
+      let obj = command(sectionName[41]);
       obj.batchUpdates(() => {
         closure_34(closure_3);
         c24(closure_2);
@@ -649,7 +654,7 @@ function AppLauncherCommandViewInner(command) {
       });
     }
   }, items5);
-  const tmp3Result8 = tmp3(tmp4[33]);
+  const tmp3Result8 = tmp3(tmp4[42]);
   commandContext = tmp3Result8.useCommandContext(context);
   const items6 = [callback1, chatInputRef, command, commandContext, sharedValue, keyboardCloseReasonRef, onCommandExecuted, first2, sectionName];
   callback3 = obj2.useCallback(function() {
@@ -679,7 +684,7 @@ function AppLauncherCommandViewInner(command) {
           id = rootCommand.id;
         }
         num = firstInvalidOption.type;
-        ApplicationCommandOptionType = tmp13(2122).ApplicationCommandOptionType;
+        ApplicationCommandOptionType = tmp13(2123).ApplicationCommandOptionType;
         if (num == null) {
           num = 3;
         }
@@ -694,10 +699,10 @@ function AppLauncherCommandViewInner(command) {
         tmp13Result4 = ApplicationCommandOptionValueParser;
         const result1 = executeAppLauncherCommand(obj3);
         const nextPromise = result1.then(() => {
-          const obj = command(sectionName[20]);
-          const result = obj.triggerHapticFeedback(command(sectionName[20]).HapticFeedbackTypes.IMPACT_MEDIUM);
+          const obj = command(sectionName[29]);
+          const result = obj.triggerHapticFeedback(command(sectionName[29]).HapticFeedbackTypes.IMPACT_MEDIUM);
           const timerId = setTimeout(() => {
-            closure_1_8.current = command(sectionName[25]).AppLauncherKeyboardCloseReason.COMMAND;
+            closure_1_8.current = command(sectionName[34]).AppLauncherKeyboardCloseReason.COMMAND;
             const current = ref.current;
             if (current != null) {
               current.closeCustomKeyboard();
@@ -731,7 +736,7 @@ function AppLauncherCommandViewInner(command) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -749,14 +754,14 @@ function AppLauncherCommandViewInner(command) {
             if (tmp14) {
               if (null == command) {
                 c2 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               } else {
                 const obj4 = { applicationId: command.applicationId, channel: context.channel, commandIntegrationTypes: command.integration_types, appLauncherContext: obj6 };
                 obj6 = { entrypoint, location: analyticsLocation, sectionName };
                 c1 = 1;
                 c2 = 1;
                 const obj7 = { value: obj5.installApplicationOnDemandIfNeeded(obj4), done: false };
-                obj5 = tmp(sectionName[38]);
+                obj5 = tmp(sectionName[47]);
                 return obj7;
               }
             }
@@ -770,29 +775,29 @@ function AppLauncherCommandViewInner(command) {
           return obj;
         } else if (!value.isAuthorized) {
           c2 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
         closure_128_49();
         c2 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp10) {
         c2 = 3;
         throw tmp10;
       }
     }
   }), items7);
-  const height = tmp32(tmp4[39])({ ignoreKeyboard: true }).height;
-  const maximum = tmp32(tmp4[40])().maximum;
-  const tmp3Result9 = tmp3(tmp4[25]);
+  const height = tmp32(tmp4[48])({ ignoreKeyboard: true }).height;
+  const maximum = tmp32(tmp4[49])().maximum;
+  const tmp3Result9 = tmp3(tmp4[34]);
   const bottomSheetPosition = tmp3Result9.useRequiredAppLauncherContext().bottomSheetPosition;
-  const tmp50 = context(tmp4[41])(sum2);
-  const items8 = [closure_29, bottomSheetPosition, height, maximum, tmp50];
+  const tmp50 = context(tmp4[50])(sum2);
+  const items8 = [first2, bottomSheetPosition, height, maximum, tmp50];
   let c0;
   let c1;
   let c2;
   let c3;
   [tmp51, tmp52, tmp53, tmp54, tmp55] = items8;
-  const tmp3Result10 = tmp3(tmp4[11]);
+  const tmp3Result10 = tmp3(tmp4[20]);
   class AppLauncherCommandViewScreenTsx4 {
     constructor() {
       let items;
@@ -853,19 +858,19 @@ function AppLauncherCommandViewInner(command) {
     let onRestoreKeyboard;
     let obj = { target: stateFromStores.APP_LAUNCHER, option };
     let tmp = command;
-    let obj2 = command(sectionName[42]);
+    let obj2 = command(sectionName[51]);
     const mediaKeyboardDraftType = obj2.getMediaKeyboardDraftType(obj.target);
     let fileTypes;
-    if (option.type === command(sectionName[35]).ApplicationCommandOptionType.ATTACHMENT) {
+    if (option.type === command(sectionName[44]).ApplicationCommandOptionType.ATTACHMENT) {
       fileTypes = option.fileTypes;
     }
-    let tmpResult = tmp(tmp2[43]);
+    let tmpResult = tmp(tmp2[52]);
     const fileTypeFiltering = tmpResult.getFileTypeFiltering(fileTypes);
     const allowedExtensions = fileTypeFiltering.allowedExtensions;
     ({ validateFilenames: analyticsLocation, showInvalidFileTypeAlert: onCommandExecuted } = fileTypeFiltering);
     const mediaFilesAllowed = fileTypeFiltering.mediaFilesAllowed;
     callback6(option);
-    const tmpResult4 = tmp(sectionName[46]);
+    const tmpResult4 = tmp(sectionName[55]);
     let result = tmpResult4.dismissGlobalKeyboard();
     if (mediaFilesAllowed) {
       const obj3 = {
@@ -877,15 +882,15 @@ function AppLauncherCommandViewInner(command) {
         includedUploadIds: items,
         onAttachPress() {
             obj = {};
-            const handleAttachFile = command(sectionName[42]).handleAttachFile;
-            command(sectionName[42]);
-            const FILE_ATTACHMENT = command(sectionName[47]).UploadOrigin.FILE_ATTACHMENT;
+            const handleAttachFile = command(sectionName[51]).handleAttachFile;
+            command(sectionName[51]);
+            const FILE_ATTACHMENT = command(sectionName[56]).UploadOrigin.FILE_ATTACHMENT;
             const obj2 = {
               channel: obj.channel,
               uploadLimit: 1,
               extensions: allowedExtensions,
               onDismissKeyboard() {
-                obj = IMAGE_PICKER(allowedExtensions[44]);
+                obj = IMAGE_PICKER(allowedExtensions[53]);
                 return obj.hideMediaKeyboardActionSheet();
               },
               onRestoreKeyboard: prefilledOptions,
@@ -906,15 +911,15 @@ function AppLauncherCommandViewInner(command) {
           },
         onPressCamera(previewType) {
             obj = { previewType };
-            const handleCameraDialog = command(sectionName[42]).handleCameraDialog;
-            command(sectionName[42]);
-            const IMAGE_PICKER = command(sectionName[47]).UploadOrigin.IMAGE_PICKER;
+            const handleCameraDialog = command(sectionName[51]).handleCameraDialog;
+            command(sectionName[51]);
+            const IMAGE_PICKER = command(sectionName[56]).UploadOrigin.IMAGE_PICKER;
             const obj2 = {
               channel: obj.channel,
               uploadLimit: 1,
               extensions: allowedExtensions,
               onDismissKeyboard() {
-                obj = IMAGE_PICKER(allowedExtensions[44]);
+                obj = IMAGE_PICKER(allowedExtensions[53]);
                 return obj.hideMediaKeyboardActionSheet();
               },
               onRestoreKeyboard: prefilledOptions,
@@ -949,19 +954,19 @@ function AppLauncherCommandViewInner(command) {
               }
             }
             const tmpResult2 = MediaKeyboardUtils;
-            const result2 = tmpResult2.addAttachmentForCommand(channelId, chatInputRef, result1, obj, tmp(6517).UploadOrigin.IMAGE_PICKER);
+            const result2 = tmpResult2.addAttachmentForCommand(channelId, chatInputRef, result1, obj, tmp(6569).UploadOrigin.IMAGE_PICKER);
           },
         onViewAll() {
             obj = { draftType: mediaKeyboardDraftType };
-            const handleViewAllDialog = command(sectionName[42]).handleViewAllDialog;
-            const tmp = command(sectionName[42]);
-            const IMAGE_PICKER = command(sectionName[47]).UploadOrigin.IMAGE_PICKER;
+            const handleViewAllDialog = command(sectionName[51]).handleViewAllDialog;
+            const tmp = command(sectionName[51]);
+            const IMAGE_PICKER = command(sectionName[56]).UploadOrigin.IMAGE_PICKER;
             let obj2 = {
               channel: obj.channel,
               uploadLimit: 1,
               extensions: allowedExtensions,
               onDismissKeyboard() {
-                obj = IMAGE_PICKER(allowedExtensions[44]);
+                obj = IMAGE_PICKER(allowedExtensions[53]);
                 return obj.hideMediaKeyboardActionSheet();
               },
               onRestoreKeyboard: prefilledOptions,
@@ -981,32 +986,32 @@ function AppLauncherCommandViewInner(command) {
             handleViewAllDialog(obj);
           },
         onManageLimited() {
-            obj = option(allowedExtensions[42]);
-            const obj2 = { onDismissKeyboard: option(allowedExtensions[44]).hideMediaKeyboardActionSheet, onRestoreKeyboard };
+            obj = option(allowedExtensions[51]);
+            const obj2 = { onDismissKeyboard: option(allowedExtensions[53]).hideMediaKeyboardActionSheet, onRestoreKeyboard };
             const result = obj.handleLimitedPickerDialog(obj2);
           },
         onClose() {
             callback5(option);
           },
         onBack() {
-            obj = option(allowedExtensions[44]);
+            obj = option(allowedExtensions[53]);
             const result = obj.hideMediaKeyboardActionSheet();
           }
       };
       items = [option.name];
-      const tmpResult5 = tmp(sectionName[44]);
+      const tmpResult5 = tmp(sectionName[53]);
       let result1 = tmpResult5.showMediaKeyboardActionSheet(obj3);
     } else {
       const obj4 = {};
-      let handleAttachFile = tmp(tmp2[42]).handleAttachFile;
-      tmp(sectionName[42]);
-      let FILE_ATTACHMENT = tmp(tmp2[47]).UploadOrigin.FILE_ATTACHMENT;
+      let handleAttachFile = tmp(tmp2[51]).handleAttachFile;
+      tmp(sectionName[51]);
+      let FILE_ATTACHMENT = tmp(tmp2[56]).UploadOrigin.FILE_ATTACHMENT;
       const obj5 = {
         channel: obj.channel,
         uploadLimit: 1,
         extensions: allowedExtensions,
         onDismissKeyboard() {
-            obj = IMAGE_PICKER(allowedExtensions[44]);
+            obj = IMAGE_PICKER(allowedExtensions[53]);
             return obj.hideMediaKeyboardActionSheet();
           },
         onRestoreKeyboard: prefilledOptions,
@@ -1026,7 +1031,7 @@ function AppLauncherCommandViewInner(command) {
       handleAttachFile(obj4);
     }
   }, items13);
-  const tmp60 = context(tmp4[48])(() => {
+  const tmp60 = context(tmp4[57])(() => {
     callback1(first6);
   });
   setLatch = tmp60.setLatch;
@@ -1157,9 +1162,9 @@ function AppLauncherCommandViewInner(command) {
       setFocusedOption(null);
     }
     let applicationId;
-    const trackWithMetadata = command(sectionName[26]).trackWithMetadata;
+    const trackWithMetadata = command(sectionName[35]).trackWithMetadata;
     const APPLICATION_COMMAND_OPTIONAL_OPTION_REMOVED = ref5.APPLICATION_COMMAND_OPTIONAL_OPTION_REMOVED;
-    command(sectionName[26]);
+    command(sectionName[35]);
     if (name != null) {
       applicationId = tmp14.applicationId;
     }
@@ -1186,26 +1191,26 @@ function AppLauncherCommandViewInner(command) {
     prefilledOptions1 = preSelectedCommand.prefilledOptions;
   }
   closure_58 = null != prefilledOptions1;
-  if (entrypoint === tmp3(tmp4[49]).AppLauncherEntrypoint.VOICE) {
+  if (entrypoint === tmp3(tmp4[58]).AppLauncherEntrypoint.VOICE) {
     BottomSheetScrollView = entrypoint;
   } else {
-    BottomSheetScrollView = tmp3(tmp4[50]).BottomSheetScrollView;
+    BottomSheetScrollView = tmp3(tmp4[59]).BottomSheetScrollView;
   }
   if (loading) {
-    tmp79Result2 = ref6(optionValues, {});
+    tmp79Result2 = ref6(first4, {});
     tmp76 = ref6;
   } else if (null == command) {
     let obj3 = { onPressBack: callback };
-    tmp79Result2 = ref6(first2, obj3);
+    tmp79Result2 = ref6(closure_37, obj3);
     tmp76 = ref6;
   } else if (hasPermissions) {
     let obj4 = { ref, contentContainerStyle: tmp.optionsContainer, scrollIndicatorInsets: obj5, scrollToOverflowEnabled: true, onContentSizeChange: callback10, preserveScrollMomentum: true, lockableScrollableContentOffsetY: sharedValue1, keyboardShouldPersistTaps: "handled", contentInsetAdjustmentBehavior: "never", automaticallyAdjustContentInsets: false, onLayout: callback9, automaticallyAdjustsScrollIndicatorInsets: false, children: items20 };
     obj5 = { bottom: sum1 };
     let obj6 = { style: tmp.commandNameContainer, children: items19 };
     let obj7 = { variant: "heading-lg/semibold", color: "text-default", children: command.displayName };
-    items19 = [ref6(tmp3(tmp4[51]).Text, obj7), ];
+    items19 = [ref6(tmp3(tmp4[60]).Text, obj7), ];
     const obj8 = { variant: "heading-xs/medium", color: "text-default", children: command.displayDescription };
-    items19[1] = ref6(tmp3(tmp4[51]).Text, obj8);
+    items19[1] = ref6(tmp3(tmp4[60]).Text, obj8);
     items20 = [ref7(closure_7, obj6), , , , , ];
     let tmp82Result = tmp72;
     if (tmp82Result) {
@@ -1245,26 +1250,26 @@ function AppLauncherCommandViewInner(command) {
     let tmp82Result3 = !tmp72 && tmp74;
     if (tmp82Result3) {
       const obj10 = { style: tmp.noRequiredOptionsCalloutContainer, children: ref6(Text, obj11) };
-      obj11 = { variant: "body-sm/medium", color: "text-strong", style: { textAlign: "center" }, children: intl.string(tmp3(tmp4[23]).t.HS2KtY) };
-      Text = tmp3(tmp4[51]).Text;
-      intl = tmp3(tmp4[23]).intl;
+      obj11 = { variant: "body-sm/medium", color: "text-strong", style: { textAlign: "center" }, children: intl.string(tmp3(tmp4[32]).t.HS2KtY) };
+      Text = tmp3(tmp4[60]).Text;
+      intl = tmp3(tmp4[32]).intl;
       tmp82Result3 = tmp82(tmp81, obj10);
     }
     items20[2] = tmp82Result3;
     let tmp82Result4 = !tmp74;
     if (tmp82Result4) {
       const obj12 = { style: tmp.noOptionCalloutContainer, children: ref6(Text2, obj13) };
-      obj13 = { variant: "body-sm/medium", color: "text-muted", style: { textAlign: "center" }, children: intl2.string(tmp3(tmp4[23]).t.G8lEFB) };
-      Text2 = tmp3(tmp4[51]).Text;
-      intl2 = tmp3(tmp4[23]).intl;
+      obj13 = { variant: "body-sm/medium", color: "text-muted", style: { textAlign: "center" }, children: intl2.string(tmp3(tmp4[32]).t.G8lEFB) };
+      Text2 = tmp3(tmp4[60]).Text;
+      intl2 = tmp3(tmp4[32]).intl;
       tmp82Result4 = tmp82(tmp81, obj12);
     }
     items20[3] = tmp82Result4;
     if (tmp79Result) {
       const obj14 = { children: items21 };
-      const obj15 = { style: tmp.optionalOptionsSectionTitle, variant: "body-md/normal", color: "text-default", children: intl3.string(tmp3(tmp4[23]).t["5C107K"]) };
-      const Text3 = tmp3(tmp4[51]).Text;
-      intl3 = tmp3(tmp4[23]).intl;
+      const obj15 = { style: tmp.optionalOptionsSectionTitle, variant: "body-md/normal", color: "text-default", children: intl3.string(tmp3(tmp4[32]).t["5C107K"]) };
+      const Text3 = tmp3(tmp4[60]).Text;
+      intl3 = tmp3(tmp4[32]).intl;
       items21 = [ref6(Text3, obj15), , ];
       const obj16 = {
         style: tmp.optionalOptionsContainer,
@@ -1290,8 +1295,8 @@ function AppLauncherCommandViewInner(command) {
             })
       };
       items21[1] = ref6(closure_7, obj16);
-      const obj17 = { layout: tmp3(tmp4[53]).LayoutAnimation, collapsable: false, children: ref6(context(tmp4[54]), obj18) };
-      const View = tmp32(tmp4[11]).View;
+      const obj17 = { layout: tmp3(tmp4[62]).LayoutAnimation, collapsable: false, children: ref6(context(tmp4[63]), obj18) };
+      const View = tmp32(tmp4[20]).View;
       obj18 = { style: tmp.optionalOptionList, options: tmp20, onSelectOption: callback21 };
       items21[2] = ref6(View, obj17);
       tmp79Result = tmp79(tmp80, obj14);
@@ -1299,19 +1304,19 @@ function AppLauncherCommandViewInner(command) {
     const obj19 = { children: items22 };
     items20[4] = tmp79Result;
     const obj20 = { size: sum1 };
-    items20[5] = ref6(tmp3(tmp4[55]).Spacer, obj20);
+    items20[5] = ref6(tmp3(tmp4[64]).Spacer, obj20);
     items22 = [ref7(BottomSheetScrollView, obj4), ];
     const obj21 = { enableSubmit: first3, onSubmit: callback4, animatedStyle, onHeightChange: tmp34, isSending: sharedValue, footerStickyInsetBottom: tmp50 };
-    items22[1] = ref6(first1, obj21);
+    items22[1] = ref6(optionValues, obj21);
     tmp79Result2 = tmp79(tmp80, obj19);
     tmp76 = tmp82;
   } else {
     tmp76 = ref6;
     const obj22 = { command, onPressBack: callback };
-    tmp79Result2 = ref6(closure_34, obj22);
+    tmp79Result2 = ref6(first5, obj22);
   }
   const obj23 = { style: tmp.container, children: items23 };
-  items23 = [tmp76(tmp3(tmp4[15]).AppLauncherCommandViewHeader, { command, onPressBack: callback, scrollOffsetY: sharedValue1, section }), tmp79Result2];
+  items23 = [tmp76(tmp3(tmp4[24]).AppLauncherCommandViewHeader, { command, onPressBack: callback, scrollOffsetY: sharedValue1, section }), tmp79Result2];
   return ref7(closure_7, obj23);
 }
 function AppLauncherCommandView(command) {
@@ -1338,8 +1343,8 @@ function AppLauncherCommandView(command) {
   let closure_5;
   let tmp = loading;
   ({ installOnDemand, onCommandExecuted } = command);
-  let tmp2 = expandBottomSheet(loading[56])(null != context.channel, "channel should not be null");
-  const tmp3 = expandBottomSheet(loading[57])();
+  let tmp2 = expandBottomSheet(loading[65])(null != context.channel, "channel should not be null");
+  const tmp3 = expandBottomSheet(loading[66])();
   importAll = tmp3;
   const channel = context.channel;
   let command2;
@@ -1401,17 +1406,17 @@ function AppLauncherCommandView(command) {
     }
     if (!current) {
       const obj = { command: tmp, triggerSection: obj2.getCommandTriggerSection(descriptor), location: analyticsLocation, sectionName };
-      const trackCommandSelected = command(loading[59]).trackCommandSelected;
-      command(loading[59]);
-      obj2 = command(loading[59]);
+      const trackCommandSelected = command(loading[68]).trackCommandSelected;
+      command(loading[68]);
+      obj2 = command(loading[68]);
       trackCommandSelected(obj);
       ref.current = true;
     }
   }, items);
-  const usePermissionContext = command(tmp[60]).usePermissionContext;
+  const usePermissionContext = command(tmp[69]).usePermissionContext;
   const items1 = [];
-  command(tmp[60]);
-  items1[0] = command(tmp[35]).ApplicationCommandType.CHAT;
+  command(tmp[69]);
+  items1[0] = command(tmp[44]).ApplicationCommandType.CHAT;
   const permissionContext = usePermissionContext(channel, items1);
   const tmp17 = command;
   if (null != tmp10) {
@@ -1425,7 +1430,7 @@ function AppLauncherCommandView(command) {
       }
       let allowedForUser = null;
       if (null != guild_id) {
-        const tmp4Result = tmp4(tmp[61]);
+        const tmp4Result = tmp4(tmp[70]);
         allowedForUser = tmp4Result.computeAllowedForUser(tmp10.permissions, context2.guild_id, userId, roleIds, isImpersonating);
       }
       let guild_id1;
@@ -1434,14 +1439,14 @@ function AppLauncherCommandView(command) {
       }
       let allowedForChannel = null;
       if (null != guild_id1) {
-        const tmp4Result3 = tmp4(tmp[61]);
+        const tmp4Result3 = tmp4(tmp[70]);
         allowedForChannel = tmp4Result3.computeAllowedForChannel(tmp10.permissions, context2, context2.guild_id);
       }
       let obj2 = { applicationAllowedForUser: allowedForUser, applicationAllowedForChannel: allowedForChannel, commandBotId: tmp10.botId, isGuildInstalled: tmp14 };
-      obj3 = { command: command2, sectionDescriptor: tmp10, hasPermission: hasAccessResult === tmp4(tmp[61]).HasAccessResult.ALLOWED && hasBaseAccessPermissions, loading: tmp9.fetchState.fetching || tmp8.fetchState.fetching };
-      const tmp4Result4 = tmp4(tmp[61]);
+      obj3 = { command: command2, sectionDescriptor: tmp10, hasPermission: hasAccessResult === tmp4(tmp[70]).HasAccessResult.ALLOWED && hasBaseAccessPermissions, loading: tmp9.fetchState.fetching || tmp8.fetchState.fetching };
+      const tmp4Result4 = tmp4(tmp[70]);
       hasAccessResult = tmp4Result4.hasAccess(command2, permissionContext, obj2);
-      hasAccessResult === tmp4(tmp[61]).HasAccessResult.ALLOWED && hasBaseAccessPermissions;
+      hasAccessResult === tmp4(tmp[70]).HasAccessResult.ALLOWED && hasBaseAccessPermissions;
     }
     loading = obj3.loading;
     let command3 = command;
@@ -1449,7 +1454,7 @@ function AppLauncherCommandView(command) {
     if (command == null) {
       command3 = obj3.command;
     }
-    const tmp17Result = tmp17(tmp[25]);
+    const tmp17Result = tmp17(tmp[34]);
     bottomSheetExpandReasonRef = tmp17Result.useRequiredAppLauncherContext().bottomSheetExpandReasonRef;
     let tmp31 = null != command3;
     if (tmp31) {
@@ -1504,11 +1509,11 @@ function NotFoundState(onPressBack) {
   let obj3;
   let obj4;
   onPressBack = onPressBack.onPressBack;
-  const tmp = closure_24();
+  const tmp = closure_28();
   const obj = AppLauncherNativeUtils;
   const logAppLauncherEmptyStateView = obj.useLogAppLauncherEmptyStateView(AppLauncherTypes.AppLauncherEmptyStateType.COMMAND_NOT_FOUND);
   const obj2 = { style: tmp.emptyStateContainer, children: closure_20(EmptyState, obj3) };
-  obj3 = { style: tmp.emptyState, lightSource: AssetRegistryDefault3, darkSource: AssetRegistryDefault4, title: intl.string(intl4.t["pX/qb9"]), body: intl2.string(intl4.t.exOQVY), children: closure_20(BaseTextButton, obj4) };
+  obj3 = { style: tmp.emptyState, imageStyle: tmp.emptyStateImage, lightSource: lightSource2, darkSource: darkSource2, title: intl.string(intl4.t["pX/qb9"]), body: intl2.string(intl4.t.exOQVY), children: closure_20(BaseTextButton, obj4) };
   EmptyState = native.EmptyState;
   intl = intl4.intl;
   intl2 = intl4.intl;
@@ -1527,7 +1532,7 @@ function NoPermsState(command) {
   let obj7;
   command = command.command;
   const onPressBack = command.onPressBack;
-  const tmp = closure_24();
+  const tmp = closure_28();
   const obj = AppLauncherNativeUtils;
   const logAppLauncherEmptyStateView = obj.useLogAppLauncherEmptyStateView(AppLauncherTypes.AppLauncherEmptyStateType.COMMAND_NO_PERMISSIONS);
   const obj3 = { style: tmp.commandNameContainer, children: items };
@@ -1538,7 +1543,7 @@ function NoPermsState(command) {
   const obj5 = { variant: "heading-xs/medium", color: "text-default", children: command.displayDescription };
   items[1] = closure_20(Text_Text.Text, obj5);
   items1 = [closure_21(metroImportDefault, obj3), ];
-  const obj6 = { style: tmp.emptyState, lightSource: AssetRegistryDefault, darkSource: AssetRegistryDefault2, title: intl.string(intl4.t.TzufcR), body: intl2.string(intl4.t["I/O+A1"]), children: closure_20(BaseTextButton, obj7) };
+  const obj6 = { style: tmp.emptyState, imageStyle: tmp.emptyStateImage, lightSource, darkSource, title: intl.string(intl4.t.TzufcR), body: intl2.string(intl4.t["I/O+A1"]), children: closure_20(BaseTextButton, obj7) };
   const EmptyState = native.EmptyState;
   intl = intl4.intl;
   intl2 = intl4.intl;
@@ -1549,28 +1554,49 @@ function NoPermsState(command) {
   return closure_21(metroImportDefault, obj2);
 }
 let react = react_mod;
+let react_native = react_native_mod2;
 ({ View: metroImportDefault, ActivityIndicator: metroImportAll, ScrollView: c9 } = react_native);
 ({ useContextIndexState: unpackModuleId, useUserIndexState: closure_12 } = ApplicationCommandIndexStore);
 ({ AppLauncherOptionAutoFocusType: closure_14, useAppLauncherNavigation: closure_15, DEFAULT_CONTENT_PADDING } = AppLauncherNativeConstants);
 ({ AnalyticEvents: closure_16, NOOP: closure_17, VerticalGradient: closure_18 } = Constants);
 const MediaKeyboardTarget = MediaKeyboardConstants.MediaKeyboardTarget;
 ({ jsx: closure_20, jsxs: closure_21, Fragment: closure_22 } = Fragment);
-const LinearGradient = module_1658.createAnimatedComponent(LinearGradientDefault);
+let metadata = metadata_mod2;
+react_native = react_native_mod2;
+let obj = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
+obj[3] = { uri: metadata };
+const darkSource = react_native.getAssetSource(obj);
+metadata = metadata_mod2;
+react_native = react_native_mod2;
+let obj2 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
+obj2[3] = { uri: metadata };
+const lightSource = react_native.getAssetSource(obj2);
+metadata = metadata_mod2;
+react_native = react_native_mod2;
+let obj3 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
+obj3[3] = { uri: metadata };
+const darkSource2 = react_native.getAssetSource(obj3);
+metadata = metadata_mod2;
+react_native = react_native_mod2;
+let obj4 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
+obj4[3] = { uri: metadata };
+const lightSource2 = react_native.getAssetSource(obj4);
+const LinearGradient = module_1659.createAnimatedComponent(LinearGradientDefault);
 let createStyles = createStyles_mod;
-let obj = { container: obj2, optionsContainer: obj3, requiredOptionsContainer: { marginTop: 24, gap: 24 }, optionalOptionsContainer: {}, optionalOptionsChild: { marginBottom: 24 }, optionalOptionsFirstChild: { marginTop: 12 }, optionalOptionsLastChild: { marginBottom: 12 }, footerContainer: { position: "absolute", left: 0, bottom: 0, right: 0, paddingHorizontal: DEFAULT_CONTENT_PADDING }, submitButton: { flex: 1, overflow: "hidden" }, optionalOptionsSectionTitle: { marginTop: 36 }, optionalOptionList: { marginTop: 12 }, noRequiredOptionsCalloutContainer: obj4, noOptionCalloutContainer: obj5, emptyState: { backgroundColor: "transparent", justifyContent: "flex-start", paddingTop: 30 }, emptyStateContainer: obj6, failureStateButtonWrapper: { marginTop: 24, alignSelf: "center" }, failureStateButtonPill: obj7, commandNameContainer: { alignItems: "center", justifyContent: "center", textAlign: "center" }, linearGradient: obj8 };
-obj2 = { height: "100%", backgroundColor: nativeDefault.colors.MOBILE_KEYBOARD_PANEL_BACKGROUND };
+let obj5 = { container: obj6, optionsContainer: obj7, requiredOptionsContainer: { marginTop: 24, gap: 24 }, optionalOptionsContainer: {}, optionalOptionsChild: { marginBottom: 24 }, optionalOptionsFirstChild: { marginTop: 12 }, optionalOptionsLastChild: { marginBottom: 12 }, footerContainer: { position: "absolute", left: 0, bottom: 0, right: 0, paddingHorizontal: DEFAULT_CONTENT_PADDING }, submitButton: { flex: 1, overflow: "hidden" }, optionalOptionsSectionTitle: { marginTop: 36 }, optionalOptionList: { marginTop: 12 }, noRequiredOptionsCalloutContainer: obj8, noOptionCalloutContainer: obj9, emptyState: { backgroundColor: "transparent", justifyContent: "flex-start", paddingTop: 30 }, emptyStateImage: { width: 128, height: 128 }, emptyStateContainer: obj10, failureStateButtonWrapper: { marginTop: 24, alignSelf: "center" }, failureStateButtonPill: obj11, commandNameContainer: { alignItems: "center", justifyContent: "center", textAlign: "center" }, linearGradient: obj12 };
+obj6 = { height: "100%", backgroundColor: nativeDefault.colors.MOBILE_KEYBOARD_PANEL_BACKGROUND };
 createStyles = createStyles.createStyles;
-obj3 = { paddingTop: AppLauncherCommandViewHeader.EXPANDED_HEADER_TOTAL_CONSUMED_SPACE_IN_PARENT + nativeDefault.space.PX_4, paddingHorizontal: DEFAULT_CONTENT_PADDING, paddingBottom: DEFAULT_CONTENT_PADDING, backgroundColor: nativeDefault.colors.MOBILE_KEYBOARD_PANEL_BACKGROUND };
-obj4 = { paddingVertical: 16, paddingHorizontal: 12, backgroundColor: nativeDefault.colors.BACKGROUND_APP_LAUNCHER_CARD_DEFAULT, marginTop: 24, borderRadius: nativeDefault.radii.lg };
-obj5 = { padding: 16, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, marginTop: 24, borderRadius: nativeDefault.radii.lg };
-obj6 = { paddingTop: AppLauncherCommandViewHeader.EXPANDED_HEADER_TOTAL_CONSUMED_SPACE_IN_PARENT + nativeDefault.space.PX_4, flex: 1 };
-obj7 = { borderRadius: nativeDefault.radii.xxl, paddingHorizontal: 12, paddingVertical: 8 };
-obj8 = { backgroundColor: nativeDefault.colors.MOBILE_KEYBOARD_PANEL_BACKGROUND };
-let closure_24 = createStyles(obj);
-let closure_25 = { code: "(function AppLauncherCommandViewScreenTsx1(){let[scheduleOnRN,triggerHapticFeedback,HapticFeedbackTypes]=this.__closure;return scheduleOnRN(triggerHapticFeedback,HapticFeedbackTypes.IMPACT_LIGHT);})" };
-let closure_26 = { code: "(function AppLauncherCommandViewScreenTsx2(){let[shouldReduceMotion,isPressedDown,withDelay,withTiming,timingStandard,_worklet_323925726197_init_data,scheduleOnRN,triggerHapticFeedback,HapticFeedbackTypes,isSending]=this.__closure;if(shouldReduceMotion)return{};if(isPressedDown){return{opacity:1,transform:[{translateX:withDelay(100,withTiming(-4,timingStandard,'respect-motion-settings',function AppLauncherCommandViewScreenTsx1Factory([_worklet_323925726197_init_data,scheduleOnRN,triggerHapticFeedback,HapticFeedbackTypes]){const AppLauncherCommandViewScreenTsx1=function(){return scheduleOnRN(triggerHapticFeedback,HapticFeedbackTypes.IMPACT_LIGHT);};AppLauncherCommandViewScreenTsx1.__closure=[scheduleOnRN,triggerHapticFeedback,HapticFeedbackTypes];AppLauncherCommandViewScreenTsx1.__workletHash=323925726197;AppLauncherCommandViewScreenTsx1.__initData=_worklet_323925726197_init_data;return AppLauncherCommandViewScreenTsx1;}([_worklet_323925726197_init_data,scheduleOnRN,triggerHapticFeedback,HapticFeedbackTypes])))}]};}return{opacity:withTiming(isSending.get()?0:1,timingStandard),transform:[{translateX:withTiming(isSending.get()?100:0,timingStandard)}]};})" };
-let closure_27 = { code: "(function AppLauncherCommandViewScreenTsx3(){let[footerStickyInsetBottom]=this.__closure;return{bottom:-footerStickyInsetBottom.get()};})" };
-let closure_29 = { code: "(function AppLauncherCommandViewScreenTsx4(){let[bottomSheetPosition,screenHeight,maxHeight,animatedFooterStickyInsetBottom]=this.__closure;const animatedSheetOffset=bottomSheetPosition.get()-screenHeight+maxHeight;return{transform:[{translateY:-animatedSheetOffset-animatedFooterStickyInsetBottom.get()}]};})" };
+obj7 = { paddingTop: AppLauncherCommandViewHeader.EXPANDED_HEADER_TOTAL_CONSUMED_SPACE_IN_PARENT + nativeDefault.space.PX_4, paddingHorizontal: DEFAULT_CONTENT_PADDING, paddingBottom: DEFAULT_CONTENT_PADDING, backgroundColor: nativeDefault.colors.MOBILE_KEYBOARD_PANEL_BACKGROUND };
+obj8 = { paddingVertical: 16, paddingHorizontal: 12, backgroundColor: nativeDefault.colors.BACKGROUND_APP_LAUNCHER_CARD_DEFAULT, marginTop: 24, borderRadius: nativeDefault.radii.lg };
+obj9 = { padding: 16, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, marginTop: 24, borderRadius: nativeDefault.radii.lg };
+obj10 = { paddingTop: AppLauncherCommandViewHeader.EXPANDED_HEADER_TOTAL_CONSUMED_SPACE_IN_PARENT + nativeDefault.space.PX_4, flex: 1 };
+obj11 = { borderRadius: nativeDefault.radii.xxl, paddingHorizontal: 12, paddingVertical: 8 };
+obj12 = { backgroundColor: nativeDefault.colors.MOBILE_KEYBOARD_PANEL_BACKGROUND };
+let closure_28 = createStyles(obj5);
+let closure_29 = { code: "(function AppLauncherCommandViewScreenTsx1(){let[scheduleOnRN,triggerHapticFeedback,HapticFeedbackTypes]=this.__closure;return scheduleOnRN(triggerHapticFeedback,HapticFeedbackTypes.IMPACT_LIGHT);})" };
+let closure_30 = { code: "(function AppLauncherCommandViewScreenTsx2(){let[shouldReduceMotion,isPressedDown,withDelay,withTiming,timingStandard,_worklet_323925726197_init_data,scheduleOnRN,triggerHapticFeedback,HapticFeedbackTypes,isSending]=this.__closure;if(shouldReduceMotion)return{};if(isPressedDown){return{opacity:1,transform:[{translateX:withDelay(100,withTiming(-4,timingStandard,'respect-motion-settings',function AppLauncherCommandViewScreenTsx1Factory([_worklet_323925726197_init_data,scheduleOnRN,triggerHapticFeedback,HapticFeedbackTypes]){const AppLauncherCommandViewScreenTsx1=function(){return scheduleOnRN(triggerHapticFeedback,HapticFeedbackTypes.IMPACT_LIGHT);};AppLauncherCommandViewScreenTsx1.__closure=[scheduleOnRN,triggerHapticFeedback,HapticFeedbackTypes];AppLauncherCommandViewScreenTsx1.__workletHash=323925726197;AppLauncherCommandViewScreenTsx1.__initData=_worklet_323925726197_init_data;return AppLauncherCommandViewScreenTsx1;}([_worklet_323925726197_init_data,scheduleOnRN,triggerHapticFeedback,HapticFeedbackTypes])))}]};}return{opacity:withTiming(isSending.get()?0:1,timingStandard),transform:[{translateX:withTiming(isSending.get()?100:0,timingStandard)}]};})" };
+let closure_31 = { code: "(function AppLauncherCommandViewScreenTsx3(){let[footerStickyInsetBottom]=this.__closure;return{bottom:-footerStickyInsetBottom.get()};})" };
+let closure_33 = { code: "(function AppLauncherCommandViewScreenTsx4(){let[bottomSheetPosition,screenHeight,maxHeight,animatedFooterStickyInsetBottom]=this.__closure;const animatedSheetOffset=bottomSheetPosition.get()-screenHeight+maxHeight;return{transform:[{translateY:-animatedSheetOffset-animatedFooterStickyInsetBottom.get()}]};})" };
 let result = size.fileFinishedImporting("modules/app_launcher/native/screens/command_view/AppLauncherCommandViewScreen.tsx");
 
 export default function AppLauncherCommandViewScreen(route) {

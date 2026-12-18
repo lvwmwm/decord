@@ -1,17 +1,17 @@
-// Module ID: 6054
-// Function ID: 6055
+// Module ID: 6106
+// Function ID: 6107
 // Name: QuestConstants
-// Dependencies: [6055, 1088, 6056, 1287, 1257, 6057, 6061, 6062, 12, 2, 6063]
+// Dependencies: [6107, 1088, 6108, 1287, 1257, 6109, 6113, 6114, 12, 2, 6115]
 // Exports: getQuestCdnUrlBase, getQuestHomeFilterOptionItem
 
-// Module 6054 (QuestConstants)
+// Module 6106 (QuestConstants)
 import DurationsDefault from "Durations" /* 1088 */;
-import QuestVariants from "QuestVariants" /* 6055 */;
-import Quests from "Quests" /* 6056 */;
-import QuestTypes from "QuestTypes" /* 6057 */;
-import AdCreativeType from "AdCreativeType" /* 6061 */;
-import FirstPartyQuestTaskTypes from "FirstPartyQuestTaskTypes" /* 6062 */;
-import DismissibleQuestContentFlags from "DismissibleQuestContentFlags" /* 6063 */;
+import QuestVariants from "QuestVariants" /* 6107 */;
+import Quests from "Quests" /* 6108 */;
+import QuestTypes from "QuestTypes" /* 6109 */;
+import AdCreativeType from "AdCreativeType" /* 6113 */;
+import FirstPartyQuestTaskTypes from "FirstPartyQuestTaskTypes" /* 6114 */;
+import DismissibleQuestContentFlags from "DismissibleQuestContentFlags" /* 6115 */;
 import HTTPUtils_mod from "HTTPUtils" /* 1287 */;
 import GlobalUtils_mod from "GlobalUtils" /* 1257 */;
 import module_12 from "module_12" /* 12 */;
@@ -150,7 +150,6 @@ export const DEFAULT_VIRTUAL_CURRENCY_QUEST_HOME_HERO_ID = "1496993616537587813"
 export const DEFAULT_GENERIC_QUEST_HOME_HERO_ID = "1496993616537587812";
 export const DEFAULT_PLACEHOLDER_ENTRYPOINT_BOUNTY_ID = "1514687533122982012";
 export const BOUNTY_ORB_AMOUNT = 50;
-export const PLAYABLE_REWARD_ORB_QUANTITY = 50;
 export const BOUNTY_CTA_TIMER_MILLISECONDS = 0;
 export const BILLABLE_PLACEMENTS = set1;
 export const NON_BILLABLE_CREATIVE_TYPES = set2;

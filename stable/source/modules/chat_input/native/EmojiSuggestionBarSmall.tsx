@@ -1,18 +1,18 @@
-// Module ID: 13346
-// Function ID: 13347
+// Module ID: 13460
+// Function ID: 13461
 // Name: EmojiSuggestionBarSmall
-// Dependencies: [19, 11024, 21, 575, 5188, 13327, 1658, 11042, 11064, 5249, 2]
+// Dependencies: [19, 11120, 21, 575, 5244, 13441, 1659, 11138, 11160, 5304, 2]
 // Exports: EmojiSuggestionBarSmall
 
-// Module 13346 (EmojiSuggestionBarSmall)
+// Module 13460 (EmojiSuggestionBarSmall)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef1658 from "module_1658" /* 1658 */;
-import EmojiPickerListConstants from "EmojiPickerListConstants" /* 11024 */;
-import EmojiPickerListRow from "EmojiPickerListRow" /* 11042 */;
-import EmojiSuggestionBarUtils from "EmojiSuggestionBarUtils" /* 13327 */;
+import _modDef1659 from "module_1659" /* 1659 */;
+import EmojiPickerListConstants from "EmojiPickerListConstants" /* 11120 */;
+import EmojiPickerListRow from "EmojiPickerListRow" /* 11138 */;
+import EmojiSuggestionBarUtils from "EmojiSuggestionBarUtils" /* 13441 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5188 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let locked;
@@ -31,12 +31,12 @@ function EmojiSuggestionBarSmallAnimated(displayEmojis) {
   ({ onOccupiedHeightChange, cleanUp } = displayEmojis);
   const tmp2 = dependencyMap;
   const tmp = closure_7(displayEmojis.anchorTop);
-  let obj = displayEmojis(13327);
+  let obj = displayEmojis(13441);
   const suggestionBarHeight = obj.useSuggestionBarHeight(transitionState, cleanUp, closure_6, onOccupiedHeightChange);
-  let tmp4 = displayEmojis(1658);
+  let tmp4 = displayEmojis(1659);
   let items = [closure_8, , , ];
   const useAnimatedStyle = tmp4.useAnimatedStyle;
-  items[1] = displayEmojis(1658).interpolate;
+  items[1] = displayEmojis(1659).interpolate;
   items[2] = suggestionBarHeight;
   items[3] = closure_6;
   let c0;
@@ -57,7 +57,7 @@ function EmojiSuggestionBarSmallAnimated(displayEmojis) {
   EmojiSuggestionBarSmallTsx1.__initData = tmp5;
   const animatedStyle = useAnimatedStyle(EmojiSuggestionBarSmallTsx1);
   const items2 = [tmp.containerSmall, animatedStyle];
-  const View = _modDef1658.View;
+  const View = _modDef1659.View;
   return <View style={items2}>{displayEmojis.map((locked, index) => {
     locked = locked.locked;
     const emoji = locked.emoji;
@@ -66,7 +66,7 @@ function EmojiSuggestionBarSmallAnimated(displayEmojis) {
     if (locked) {
       let openEmojiActionSheet = react;
     } else {
-      openEmojiActionSheet = tmp2(11064).openEmojiActionSheet;
+      openEmojiActionSheet = tmp2(11160).openEmojiActionSheet;
     }
     const tmp2Result = EmojiSuggestionBarUtils;
     return <EmojiEntranceAnimation key={tmp2Result.getEmojiEntranceKey(displayEmojis, arg1)} index={arg1} reducedMotion={importDefault}>{null}</EmojiEntranceAnimation>;

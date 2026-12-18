@@ -1,14 +1,14 @@
-// Module ID: 12109
-// Function ID: 12110
+// Module ID: 12230
+// Function ID: 12231
 // Name: NavigationSpanTracker
-// Dependencies: [109, 3, 12110, 1271, 12111, 12112, 2]
+// Dependencies: [109, 3, 12231, 1271, 12232, 12233, 2]
 
-// Module 12109 (NavigationSpanTracker)
+// Module 12230 (NavigationSpanTracker)
 import LoggerDefault from "Logger" /* 3 */;
 import v1 from "v1" /* 1271 */;
-import NavigationTTIAnalytics from "NavigationTTIAnalytics" /* 12110 */;
-import NavigationTTIDebugFreeze from "NavigationTTIDebugFreeze" /* 12111 */;
-import NavigationSpanTypes from "NavigationSpanTypes" /* 12112 */;
+import NavigationTTIAnalytics from "NavigationTTIAnalytics" /* 12231 */;
+import NavigationTTIDebugFreeze from "NavigationTTIDebugFreeze" /* 12232 */;
+import NavigationSpanTypes from "NavigationSpanTypes" /* 12233 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import size from "module_2" /* 2 */;
 

@@ -1,13 +1,13 @@
-// Module ID: 12008
-// Function ID: 12009
+// Module ID: 12123
+// Function ID: 12124
 // Name: useVoteReactors
-// Dependencies: [8389, 1071, 504, 8391, 1346, 2]
+// Dependencies: [8456, 1071, 504, 8458, 1346, 2]
 // Exports: default
 
-// Module 12008 (useVoteReactors)
+// Module 12123 (useVoteReactors)
 import Constants from "Constants" /* 1071 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 8391 */;
-import MessageReactionsStore from "MessageReactionsStore" /* 8389 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 8458 */;
+import MessageReactionsStore from "MessageReactionsStore" /* 8456 */;
 import size from "module_2" /* 2 */;
 
 let closure_4 = Constants.DEFAULT_NUM_REACTION_USERS;

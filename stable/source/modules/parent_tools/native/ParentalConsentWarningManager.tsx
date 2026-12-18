@@ -1,26 +1,26 @@
-// Module ID: 20300
-// Function ID: 20301
+// Module ID: 20517
+// Function ID: 20518
 // Name: ParentalConsentWarningManager
-// Dependencies: [5620, 8279, 16794, 8280, 1071, 16795, 5619, 20301, 2124, 7565, 20307, 2]
+// Dependencies: [5672, 8347, 16939, 8348, 1071, 16940, 5671, 20518, 2125, 7620, 20524, 2]
 
-// Module 20300 (ParentalConsentWarningManager)
+// Module 20517 (ParentalConsentWarningManager)
 import Constants from "Constants" /* 1071 */;
-import asyncRequire from "asyncRequire" /* 2124 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5619 */;
-import ParentalConsentWarningTypes from "ParentalConsentWarningTypes" /* 16795 */;
-import ParentalConsentWarningActionCreators from "ParentalConsentWarningActionCreators" /* 20307 */;
-import ActionSheetStore from "ActionSheetStore" /* 5620 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8279 */;
-import ParentalConsentWarningStore from "ParentalConsentWarningStore" /* 16794 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8280 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7565 */;
+import asyncRequire from "asyncRequire" /* 2125 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import ParentalConsentWarningTypes from "ParentalConsentWarningTypes" /* 16940 */;
+import ParentalConsentWarningActionCreators from "ParentalConsentWarningActionCreators" /* 20524 */;
+import ActionSheetStore from "ActionSheetStore" /* 5672 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8347 */;
+import ParentalConsentWarningStore from "ParentalConsentWarningStore" /* 16939 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8348 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 import size from "module_2" /* 2 */;
 
 let c3;
 
 let metroImportAll;
 let metroImportDefault;
-const f121388 = (link_status) => link_status.link_status === constants.ACTIVE && link_status.link_type === constants2.PARENT;
+const f122707 = (link_status) => link_status.link_status === constants.ACTIVE && link_status.link_type === constants2.PARENT;
 function maybePresentModal(daysRemaining) {
   daysRemaining = undefined;
   if (daysRemaining != null) {
@@ -37,7 +37,7 @@ function maybePresentModal(daysRemaining) {
   if (tmp5) {
     const _Object = Object;
     const values = Object.values(FamilyCenterStore.getLinkedUsers());
-    tmp5 = !values.some(f121388);
+    tmp5 = !values.some(f122707);
   }
   if (tmp5) {
     tmp5 = !ActionSheetStore.isOpen();
@@ -45,13 +45,14 @@ function maybePresentModal(daysRemaining) {
   if (tmp5) {
     const obj = { daysRemaining };
     const obj2 = ActionSheetActionCreatorsDefault;
-    obj2.openLazy(asyncRequire(20301, dependencyMap.paths), "ParentalConsentWarningModal", obj);
+    obj2.openLazy(asyncRequire(20518, dependencyMap.paths), "ParentalConsentWarningModal", obj);
   }
 }
 ({ UserLinkStatus: metroImportDefault, UserLinkType: metroImportAll } = FamilyCenterConstants);
 const AppStates = Constants.AppStates;
 class ParentalConsentWarningManager extends AutomaticLifecycleManager {
   constructor() {
+    let constants;
     let linkedUsers;
     const applyArgumentsResult = HermesBuiltin.applyArguments(this, new.target);
     applyArgumentsResult.actions = {
@@ -60,7 +61,7 @@ class ParentalConsentWarningManager extends AutomaticLifecycleManager {
       },
       POST_CONNECTION_OPEN() {
         const values = Object.values(linkedUsers.getLinkedUsers());
-        c3 = values.some(f121388);
+        c3 = values.some(f122707);
         const obj2 = ParentalConsentWarningActionCreators;
         obj2.maybeFetchWarning();
         const obj3 = ParentalConsentWarningStore;
@@ -83,7 +84,7 @@ class ParentalConsentWarningManager extends AutomaticLifecycleManager {
         user = user.user;
         if (undefined !== user.linked_users) {
           const linked_users = user.linked_users;
-          const someResult = linked_users.some(f121388);
+          const someResult = linked_users.some(f122707);
           c3 = someResult;
           const tmp = undefined !== c3 && c3 !== someResult;
           if (tmp) {

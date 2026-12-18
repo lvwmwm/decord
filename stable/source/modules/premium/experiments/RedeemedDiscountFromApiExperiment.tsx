@@ -1,10 +1,10 @@
-// Module ID: 10066
-// Function ID: 10067
+// Module ID: 10137
+// Function ID: 10138
 // Name: RedeemedDiscountFromApiExperiment
-// Dependencies: [1454, 2]
+// Dependencies: [1453, 2]
 
-// Module 10066 (RedeemedDiscountFromApiExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 10137 (RedeemedDiscountFromApiExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 const obj = { kind: "user", name: "2026-11-redeemed-discount-from-api", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } };

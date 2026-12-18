@@ -1,19 +1,19 @@
-// Module ID: 16491
-// Function ID: 16492
+// Module ID: 16654
+// Function ID: 16655
 // Name: UserProfileStickyTabs
-// Dependencies: [32, 19, 17, 21, 5188, 575, 5249, 8720, 14707, 1658, 8803, 5775, 15846, 9212, 13541, 2]
+// Dependencies: [32, 19, 17, 21, 5244, 575, 5304, 8795, 14822, 1659, 8878, 5827, 15977, 9286, 13652, 2]
 
-// Module 16491 (UserProfileStickyTabs)
+// Module 16654 (UserProfileStickyTabs)
 import nativeDefault from "native" /* 575 */;
-import _modDef1658 from "module_1658" /* 1658 */;
-import ChatInputUtils from "ChatInputUtils" /* 5775 */;
-import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8803 */;
-import UserProfileTabPagesDefault from "UserProfileTabPages" /* 15846 */;
+import _modDef1659 from "module_1659" /* 1659 */;
+import ChatInputUtils from "ChatInputUtils" /* 5827 */;
+import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8878 */;
+import UserProfileTabPagesDefault from "UserProfileTabPages" /* 15977 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5188 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -63,12 +63,12 @@ const memoResult = react.memo(function UserProfileStickyTabs(onPageChange) {
   const stickyTranslateY = onPageChange.stickyTranslateY;
   ({ items, initialIndex, hasCustomProfileTheme, scrollPosition, scrollViewRef, onStickyTabsLayout, style, visiblePageRange } = onPageChange);
   const tmp = closure_9();
-  let obj = onPageChange(5249);
+  let obj = onPageChange(5304);
   const themeContext = obj.useThemeContext();
   ({ primaryColor, secondaryColor, theme } = themeContext);
-  const obj2 = onPageChange(8720);
+  const obj2 = onPageChange(8795);
   const gradientFallbackBackground = obj2.useUserProfileColors({ theme, primaryColor, secondaryColor }).gradientFallbackBackground;
-  onPageChange(14707);
+  onPageChange(14822);
   let tmp8 = gradientFallbackBackground;
   const tmp6 = _slicedToArray;
   if (null != primaryColor) {
@@ -80,7 +80,7 @@ const memoResult = react.memo(function UserProfileStickyTabs(onPageChange) {
   const items1 = [closure_10, stickyTranslateY];
   let c0;
   [tmp9, tmp10] = items1;
-  const tmp2Result = onPageChange(1658);
+  const tmp2Result = onPageChange(1659);
   class UserProfileStickyTabsTsx1 {
     constructor() {
       let items;
@@ -98,7 +98,7 @@ const memoResult = react.memo(function UserProfileStickyTabs(onPageChange) {
   const items4 = [closure_11, stickyTranslateY];
   c0 = undefined;
   [tmp12, tmp13] = items4;
-  const tmp2Result5 = onPageChange(1658);
+  const tmp2Result5 = onPageChange(1659);
   class UserProfileStickyTabsTsx2 {
     constructor() {
       let opacity = 0;
@@ -127,15 +127,15 @@ const memoResult = react.memo(function UserProfileStickyTabs(onPageChange) {
     obj.dismissKeyboard();
     onPageChange(arg0);
   }, items6);
-  const tmp2Result6 = onPageChange(15846);
+  const tmp2Result6 = onPageChange(15977);
   const measuredTabItems = tmp2Result6.useMeasuredTabItems(items);
   ({ items: items2, pageHeights } = measuredTabItems);
-  const tmp2Result7 = onPageChange(9212);
+  const tmp2Result7 = onPageChange(9286);
   const segmentedControlState = tmp2Result7.useSegmentedControlState({ pageWidth: num, defaultIndex: first, items: items2, onPageChange: callback });
   const items7 = [closure_12, segmentedControlState];
   c0 = undefined;
   [tmp21, tmp22] = items7;
-  const tmp2Result8 = onPageChange(1658);
+  const tmp2Result8 = onPageChange(1659);
   class UserProfileStickyTabsTsx3 {
     constructor() {
       const visiblePageRange = _undefined.visiblePageRange;
@@ -167,13 +167,13 @@ const memoResult = react.memo(function UserProfileStickyTabs(onPageChange) {
   const obj4 = { style: items11, onLayout: onStickyTabsLayout, children: items13 };
   items11 = [tmp.stickyTabs, animatedStyle];
   const obj3 = { style, ref, onLayout, children: items14 };
-  const View = tmp15(1658).View;
+  const View = tmp15(1659).View;
   const obj5 = { pointerEvents: "none", style: items12 };
   items12 = [absoluteFill.absoluteFill, { backgroundColor: tmp8 }, animatedStyle1];
-  items13 = [closure_7(_modDef1658.View, obj5), ];
+  items13 = [closure_7(_modDef1659.View, obj5), ];
   const obj6 = { state: segmentedControlState, variant: str };
   str = undefined;
-  const Tabs = tmp2(13541).Tabs;
+  const Tabs = tmp2(13652).Tabs;
   const tmp27 = closure_6;
   if (hasCustomProfileTheme) {
     str = "overlay";

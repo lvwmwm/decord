@@ -1,15 +1,15 @@
-// Module ID: 20018
-// Function ID: 20019
+// Module ID: 20237
+// Function ID: 20238
 // Name: useControlsTranslation
-// Dependencies: [19, 11587, 11590, 11586, 1658, 5721, 2]
+// Dependencies: [19, 11691, 11694, 11690, 1659, 5773, 2]
 // Exports: default
 
-// Module 20018 (useControlsTranslation)
-import _mod1658 from "module_1658" /* 1658 */;
-import spring_spring from "spring/spring" /* 5721 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11586 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11587 */;
-import VoicePanelCardConstants from "VoicePanelCardConstants" /* 11590 */;
+// Module 20237 (useControlsTranslation)
+import _mod1659 from "module_1659" /* 1659 */;
+import spring_spring from "spring/spring" /* 5773 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11690 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11691 */;
+import VoicePanelCardConstants from "VoicePanelCardConstants" /* 11694 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -27,7 +27,7 @@ export default function useControlsTranslation(arg0, arg1, arg2) {
   let tmp7;
   let tmp8;
   const useReducedMotion = react.useContext(VoicePanelStateContextDefault).useReducedMotion;
-  let tmp = _mod1658;
+  let tmp = _mod1659;
   let items = [closure_6, , , , , , ];
   const useAnimatedStyle = tmp.useAnimatedStyle;
   items[1] = spring_spring.withSpring;

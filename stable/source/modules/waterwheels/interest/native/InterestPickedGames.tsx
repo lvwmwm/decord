@@ -1,18 +1,18 @@
-// Module ID: 20282
-// Function ID: 20283
+// Module ID: 20499
+// Function ID: 20500
 // Name: InterestPickedGames
-// Dependencies: [19, 17, 21, 575, 5188, 14881, 13547, 1113, 2684, 8768, 5906, 5710, 2]
+// Dependencies: [19, 17, 21, 575, 5244, 14999, 13658, 1113, 2689, 8843, 5958, 5762, 2]
 // Exports: default
 
-// Module 20282 (InterestPickedGames)
+// Module 20499 (InterestPickedGames)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5710 */;
-import FastImageDefault from "FastImage" /* 5906 */;
-import useGameRecordsDefault from "useGameRecords" /* 14881 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import FastImageDefault from "FastImage" /* 5958 */;
+import useGameRecordsDefault from "useGameRecords" /* 14999 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -76,7 +76,7 @@ export default function InterestPickedGames(gameIds) {
     const intl = require("intl").intl;
     formatToPlainString = intl.formatToPlainString;
     obj3 = { games: mapped.join(", ") };
-    z5uqej = tmp2(2684).z5uqej;
+    z5uqej = tmp2(2689).z5uqej;
     mapped = arr.map((name) => name.name);
     let tmp8 = PX_24;
     tmp4 = <View style={tmp.container}>{null}</View>;

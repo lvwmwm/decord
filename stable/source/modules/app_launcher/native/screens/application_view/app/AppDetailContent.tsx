@@ -1,34 +1,34 @@
-// Module ID: 13015
-// Function ID: 13016
+// Module ID: 13127
+// Function ID: 13128
 // Name: AppDetailContent
-// Dependencies: [5, 19, 17, 9898, 1504, 1071, 6675, 21, 5188, 13016, 575, 12931, 6802, 12120, 12992, 8246, 12376, 1113, 1633, 11176, 2122, 13024, 12150, 8248, 12928, 1381, 13026, 5710, 13028, 12989, 13030, 13037, 1188, 13040, 13042, 5619, 5569, 12292, 2]
+// Dependencies: [5, 19, 17, 9971, 1505, 1071, 6730, 21, 5244, 13128, 575, 13041, 6857, 12241, 13102, 8314, 12497, 1113, 1634, 11273, 2123, 13136, 12271, 8316, 13038, 1381, 13138, 5762, 13140, 13099, 13142, 13149, 1188, 13152, 13154, 5671, 5621, 12413, 2]
 // Exports: default
 
-// Module 13015 (AppDetailContent)
+// Module 13127 (AppDetailContent)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5569 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6675 */;
-import TableRow2 from "TableRow" /* 6802 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8246 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8248 */;
-import AppLauncherContext from "AppLauncherContext" /* 12120 */;
-import AppLauncherUtils from "AppLauncherUtils" /* 12150 */;
-import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 12928 */;
-import react2 from "react" /* 12931 */;
-import CommandRowButtonDefault from "CommandRowButton" /* 12992 */;
-import Header from "Header" /* 13016 */;
-import BillIcon from "BillIcon" /* 13026 */;
-import ShopIcon from "ShopIcon" /* 13028 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5621 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6730 */;
+import TableRow2 from "TableRow" /* 6857 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8314 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8316 */;
+import AppLauncherContext from "AppLauncherContext" /* 12241 */;
+import AppLauncherUtils from "AppLauncherUtils" /* 12271 */;
+import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 13038 */;
+import react2 from "react" /* 13041 */;
+import CommandRowButtonDefault from "CommandRowButton" /* 13102 */;
+import Header from "Header" /* 13128 */;
+import BillIcon from "BillIcon" /* 13138 */;
+import ShopIcon from "ShopIcon" /* 13140 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 9898 */;
-import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1504 */;
+import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 9971 */;
+import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1505 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3, navigation;
@@ -92,7 +92,7 @@ class CommandRow {
     let onPressSend;
     ({ isFirstRow, isLastRow, onExecuteCommand, installOnDemand, icon } = command);
     let tmp = command;
-    let obj = command(12120);
+    let obj = command(12241);
     const entrypoint = obj.useAppLauncherContext().entrypoint;
     const tmp3 = onPressSend(true, true);
     hasOptions(context, true, true);
@@ -112,8 +112,8 @@ class CommandRow {
       sectionName
     };
     fn = undefined;
-    const useCommandRowSend = command(12992).useCommandRowSend;
-    const tmp5 = command(12992);
+    const useCommandRowSend = command(13102).useCommandRowSend;
+    const tmp5 = command(13102);
     if (installOnDemand) {
       let closure_0 = _asyncToGenerator(async (arg0, value) => {
         let obj5;
@@ -129,7 +129,7 @@ class CommandRow {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -170,7 +170,7 @@ class CommandRow {
                 closure_0();
               }
               c3 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp12) {
             c3 = 3;
@@ -219,7 +219,7 @@ class CommandRow {
       onAccessibilityAction: callback,
       trailing: closure_13(CommandRowButtonDefault, { hasOptions, sending, onPressSend })
     };
-    const TableRow = tmp(6802).TableRow;
+    const TableRow = tmp(6857).TableRow;
     return closure_13(TableRow, obj3);
   }
 }
@@ -325,6 +325,7 @@ export default function AppDetailContent(context) {
   let items1 = [loading, commands, context.type];
   let items2 = [application.id, filterSection];
   const memo = onCommandExecuted.useMemo(() => {
+    let constants;
     let items;
     if ("channel" !== context.type) {
       items = [];
@@ -405,7 +406,7 @@ export default function AppDetailContent(context) {
       const obj2 = { style: closure_7.monetizationDisclosureStyle, children: items };
       items = [map1(BillIcon.BillIcon, { size: "sm", color: "icon-muted" }), ];
       const obj3 = { style: closure_7.monetizationDisclosureTextStyle, variant: "body-xs/normal", color: "text-subtle", lineClamp: 1, children: intl.string(intl3.t["5khEk8"]) };
-      const Text = tmp(5710).Text;
+      const Text = tmp(5762).Text;
       intl = tmp(1113).intl;
       items[1] = map1(Text, obj3);
       tmp6 = gesture(View, obj2);
@@ -415,7 +416,7 @@ export default function AppDetailContent(context) {
       const obj4 = { style: closure_7.monetizationDisclosureStyle, children: items1 };
       items1 = [map1(ShopIcon.ShopIcon, { size: "sm", color: "icon-muted" }), ];
       const obj5 = { style: closure_7.monetizationDisclosureTextStyle, variant: "body-xs/normal", color: "text-subtle", lineClamp: 1, children: intl2.string(intl3.t["8z5B2U"]) };
-      const Text2 = tmp(5710).Text;
+      const Text2 = tmp(5762).Text;
       intl2 = tmp(1113).intl;
       items1[1] = map1(Text2, obj5);
       tmp11 = gesture(View, obj4);

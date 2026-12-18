@@ -1,11 +1,11 @@
-// Module ID: 5427
-// Function ID: 5428
+// Module ID: 5478
+// Function ID: 5479
 // Name: DirectVideoStream
-// Dependencies: [2138, 2]
+// Dependencies: [2139, 2]
 // Exports: acquireDirectVideoStream, getDirectVideoStreamConsumerCount, supportsDirectVideoStreams
 
-// Module 5427 (DirectVideoStream)
-import inject from "inject" /* 2138 */;
+// Module 5478 (DirectVideoStream)
+import inject from "inject" /* 2139 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

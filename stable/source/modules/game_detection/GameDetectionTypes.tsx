@@ -1,10 +1,10 @@
-// Module ID: 2167
-// Function ID: 2168
+// Module ID: 2168
+// Function ID: 2169
 // Name: GameDetectionTypes
-// Dependencies: [1409, 2147, 2]
+// Dependencies: [1409, 2148, 2]
 
-// Module 2167 (GameDetectionTypes)
-import ApplicationRecord from "ApplicationRecord" /* 2147 */;
+// Module 2168 (GameDetectionTypes)
+import ApplicationRecord from "ApplicationRecord" /* 2148 */;
 import Record from "Record" /* 1409 */;
 import size from "module_2" /* 2 */;
 
@@ -24,7 +24,6 @@ class DetectableGameRecord extends Record {
     tmp3.overlay = aliases.overlay || false;
     tmp3.overlayWarn = aliases.overlayWarn || false;
     tmp3.overlayCompatibilityHook = aliases.overlayCompatibilityHook || false;
-    tmp3.hook = aliases.hook || false;
     tmp3.supportsOutOfProcessOverlay = aliases.supportsOutOfProcessOverlay || false;
     tmp3.thirdPartySkus = aliases.thirdPartySkus || [];
     tmp3.themes = aliases.themes || [];

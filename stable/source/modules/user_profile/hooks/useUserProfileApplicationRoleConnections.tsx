@@ -1,12 +1,12 @@
-// Module ID: 15824
-// Function ID: 15825
+// Module ID: 15954
+// Function ID: 15955
 // Name: useUserProfileApplicationRoleConnections
-// Dependencies: [19, 7789, 504, 2]
+// Dependencies: [19, 7852, 504, 2]
 // Exports: default
 
-// Module 15824 (useUserProfileApplicationRoleConnections)
+// Module 15954 (useUserProfileApplicationRoleConnections)
 import react from "react" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 7789 */;
+import UserProfileStore from "UserProfileStore" /* 7852 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

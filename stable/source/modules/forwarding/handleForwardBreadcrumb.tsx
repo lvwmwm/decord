@@ -1,14 +1,14 @@
-// Module ID: 12517
-// Function ID: 12518
+// Module ID: 12628
+// Function ID: 12629
 // Name: handleForwardBreadcrumb
-// Dependencies: [5, 5037, 5059, 1071, 8937, 6582, 6586, 1258, 7678, 2]
+// Dependencies: [5, 5093, 5115, 1071, 9011, 6635, 6639, 1258, 7734, 2]
 // Exports: default
 
-// Module 12517 (handleForwardBreadcrumb)
-import GuildDiscoveryUtils from "GuildDiscoveryUtils" /* 8937 */;
+// Module 12628 (handleForwardBreadcrumb)
+import GuildDiscoveryUtils from "GuildDiscoveryUtils" /* 9011 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5037 */;
-import GuildStore from "GuildStore" /* 5059 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -19,6 +19,7 @@ let metroImportDefault;
 let metroRequire;
 let obj = function _handleForwardBreadcrumb() {
   let channel;
+  let constants;
   obj = _asyncToGenerator(async (arg0, value) => {
     let obj2;
     let obj7;
@@ -33,7 +34,7 @@ let obj = function _handleForwardBreadcrumb() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c4;
@@ -85,7 +86,7 @@ let obj = function _handleForwardBreadcrumb() {
               }
             }
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else if (1 === did_lurk) {
           c4 = 0;

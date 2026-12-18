@@ -1,13 +1,13 @@
-// Module ID: 13556
-// Function ID: 13557
+// Module ID: 13667
+// Function ID: 13668
 // Name: UserProfileConfirmThreadRemove
-// Dependencies: [19, 21, 5244, 5636, 1113, 5636, 2]
+// Dependencies: [19, 21, 5299, 5688, 1113, 5688, 2]
 // Exports: default
 
-// Module 13556 (UserProfileConfirmThreadRemove)
+// Module 13667 (UserProfileConfirmThreadRemove)
 import intl5 from "intl" /* 1113 */;
-import UserUtilsDefault from "UserUtils" /* 5244 */;
-import AlertModal2 from "AlertModal" /* 5636 */;
+import UserUtilsDefault from "UserUtils" /* 5299 */;
+import AlertModal2 from "AlertModal" /* 5688 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -40,13 +40,13 @@ export default function UserProfileConfirmThreadRemove(isForumPost) {
   formatToPlainString = intl2.formatToPlainString;
   t2 = tmp4(1113).t;
   obj3 = { children: items };
-  AlertActions = tmp4(5636).AlertActions;
+  AlertActions = tmp4(5688).AlertActions;
   const obj4 = { variant: "destructive", text: intl3.string(intl5.t.N86XcP), onPress: onConfirm };
-  const AlertActionButton = tmp4(5636).AlertActionButton;
+  const AlertActionButton = tmp4(5688).AlertActionButton;
   intl3 = tmp4(1113).intl;
   items = [_false(AlertActionButton, obj4, "remove-user-from-thread"), ];
   const obj5 = { variant: "secondary", text: intl4.string(intl5.t.yNbnce) };
-  const AlertActionButton2 = tmp4(5636).AlertActionButton;
+  const AlertActionButton2 = tmp4(5688).AlertActionButton;
   intl4 = tmp4(1113).intl;
   items[1] = _false(AlertActionButton2, obj5, "cancel-remove-user-from-thread");
   return _false(AlertModal, obj2);

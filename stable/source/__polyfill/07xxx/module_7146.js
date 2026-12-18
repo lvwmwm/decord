@@ -1,113 +1,75 @@
 // Module ID: 7146
 // Function ID: 7147
-// Dependencies: [19, 21, 6946, 6969, 6953, 1658]
+// Dependencies: [7028, 7029]
 
 // Module 7146
-import Fragment from "Fragment" /* 21 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6969 */;
-import react_mod from "react" /* 19 */;
+import tagMessage from "tagMessage" /* 7028 */;
+import State from "State" /* 7029 */;
 
-let nativeGestureRef;
+let activate;
+let deactivate;
+let fail;
+let tmp10;
+let tmp11;
+let tmp12;
+let tmp2;
+let tmp3;
+let tmp4;
+let tmp5;
+let tmp6;
+let tmp7;
+let tmp8;
+let tmp9;
+const items = [{ code: "(function pnpm_gestureStateManagerTs1(handlerTag,state){let[tagMessage]=this.__closure;if(globalThis._setGestureStateSync){globalThis._setGestureStateSync(handlerTag,state);}else if(globalThis._setGestureStateAsync){globalThis._setGestureStateAsync(handlerTag,state);}else{throw new Error(tagMessage('Failed to set gesture state'));}})" }, tagMessage.tagMessage];
+[tmp2, tmp3] = items;
+function pnpm_gestureStateManagerTs1(arg0, arg1) {
+  const _globalThis = globalThis;
+  if (globalThis._setGestureStateSync) {
+    _globalThis._setGestureStateSync(arg0, arg1);
+  } else if (_globalThis._setGestureStateAsync) {
+    const _globalThis2 = globalThis;
+    const result = globalThis._setGestureStateAsync(arg0, arg1);
+  } else {
+    const _Error = Error;
+    const self = this;
+    const self2 = this;
+    const error = new Error(_undefined("Failed to set gesture state"));
+    throw error;
+  }
+}
+const items1 = [tmp3];
+pnpm_gestureStateManagerTs1.__closure = items1;
+pnpm_gestureStateManagerTs1.__workletHash = 7329582373210;
+pnpm_gestureStateManagerTs1.__initData = tmp2;
+const items2 = [{ code: "(function activate_Pnpm_gestureStateManagerTs2(handlerTag){let[setGestureState,State]=this.__closure;setGestureState(handlerTag,State.ACTIVE);})" }, pnpm_gestureStateManagerTs1, State.State];
+[tmp4, tmp5, tmp6] = items2;
+const obj = { activate, fail, deactivate };
+activate = function activate(arg0) {
+  _undefined(arg0, _undefined2.ACTIVE);
+};
+const items3 = [tmp5, tmp6];
+activate.__closure = items3;
+activate.__workletHash = 1857335023251;
+activate.__initData = tmp4;
+const items4 = [{ code: "(function fail_Pnpm_gestureStateManagerTs3(handlerTag){let[setGestureState,State]=this.__closure;setGestureState(handlerTag,State.FAILED);})" }, pnpm_gestureStateManagerTs1, State.State];
+[tmp7, tmp8, tmp9] = items4;
+fail = function fail(arg0) {
+  _undefined(arg0, _undefined2.FAILED);
+};
+const items5 = [tmp8, tmp9];
+fail.__closure = items5;
+fail.__workletHash = 2377190791686;
+fail.__initData = tmp7;
+const items6 = [{ code: "(function deactivate_Pnpm_gestureStateManagerTs4(handlerTag){let[setGestureState,State]=this.__closure;setGestureState(handlerTag,State.END);})" }, pnpm_gestureStateManagerTs1, State.State];
+let c0;
+let c1;
+[tmp10, tmp11, tmp12] = items6;
+deactivate = function deactivate(arg0) {
+  _undefined(arg0, _undefined2.END);
+};
+const items7 = [tmp11, tmp12];
+deactivate.__closure = items7;
+deactivate.__workletHash = 3880091307703;
+deactivate.__initData = tmp10;
 
-let c3;
-let memo;
-let react = react_mod;
-({ useMemo: c3, memo } = react);
-react = react_mod;
-const jsx = Fragment.jsx;
-const memoResult = memo((nativeGestureRef) => {
-  let Provider;
-  let View;
-  let children;
-  let obj4;
-  let obj5;
-  let style;
-  nativeGestureRef = nativeGestureRef.nativeGestureRef;
-  const refreshControlGestureRef = nativeGestureRef.refreshControlGestureRef;
-  ({ style, children } = nativeGestureRef);
-  const merged = Object.assign(nativeGestureRef, Object.assign({ nativeGestureRef: 0, refreshControlGestureRef: 0, style: 0, children: 0 }));
-  let enableContentPanningGesture;
-  const obj = nativeGestureRef(enableContentPanningGesture[2]);
-  const bottomSheetInternal = obj.useBottomSheetInternal();
-  enableContentPanningGesture = bottomSheetInternal.enableContentPanningGesture;
-  const simultaneousHandlers = bottomSheetInternal.simultaneousHandlers;
-  const waitFor = bottomSheetInternal.waitFor;
-  const activeOffsetX = bottomSheetInternal.activeOffsetX;
-  const activeOffsetY = bottomSheetInternal.activeOffsetY;
-  const failOffsetX = bottomSheetInternal.failOffsetX;
-  const failOffsetY = bottomSheetInternal.failOffsetY;
-  const obj2 = nativeGestureRef(enableContentPanningGesture[2]);
-  const contentPanGestureHandler = obj2.useBottomSheetGestureHandlers().contentPanGestureHandler;
-  let items = [simultaneousHandlers, nativeGestureRef, refreshControlGestureRef];
-  const tmp3 = simultaneousHandlers(() => {
-    const items = [];
-    if (nativeGestureRef) {
-      items.push(tmp2);
-    }
-    if (refreshControlGestureRef) {
-      items.push(tmp4);
-    }
-    if (simultaneousHandlers) {
-      const _Array = Array;
-      const push = items.push;
-      if (Array.isArray(simultaneousHandlers)) {
-        const items1 = [];
-        HermesBuiltin.arraySpread(items1, simultaneousHandlers, 0);
-        HermesBuiltin.apply(push, items1, items);
-      } else {
-        push(simultaneousHandlers);
-      }
-    }
-    return items;
-  }, items);
-  let closure_10 = tmp3;
-  let items1 = [activeOffsetX, activeOffsetY, enableContentPanningGesture, failOffsetX, failOffsetY, tmp3, waitFor, , , , ];
-  ({ handleOnChange: arr2[7], handleOnEnd: arr2[8], handleOnFinalize: arr2[9], handleOnStart: arr2[10] } = contentPanGestureHandler);
-  const tmp4 = simultaneousHandlers(() => {
-    const Gesture = LegacyBaseButton.Gesture;
-    const PanResult = Gesture.Pan();
-    const enabledResult = PanResult.enabled(enableContentPanningGesture);
-    const result = enabledResult.shouldCancelWhenOutside(false);
-    const runOnJSResult = result.runOnJS(false);
-    const onStartResult = runOnJSResult.onStart(contentPanGestureHandler.handleOnStart);
-    const onChangeResult = onStartResult.onChange(contentPanGestureHandler.handleOnChange);
-    const onEndResult = onChangeResult.onEnd(contentPanGestureHandler.handleOnEnd);
-    const onFinalizeResult = onEndResult.onFinalize(contentPanGestureHandler.handleOnFinalize);
-    let result1 = onFinalizeResult;
-    if (waitFor) {
-      result1 = onFinalizeResult.requireExternalGestureToFail(tmp);
-    }
-    let result2 = result1;
-    if (closure_10) {
-      result2 = result1.simultaneousWithExternalGesture(tmp2);
-    }
-    let activeOffsetXResult = result2;
-    if (activeOffsetX) {
-      activeOffsetXResult = result2.activeOffsetX(tmp3);
-    }
-    let activeOffsetYResult = activeOffsetXResult;
-    if (activeOffsetY) {
-      activeOffsetYResult = activeOffsetXResult.activeOffsetY(tmp4);
-    }
-    let failOffsetXResult = activeOffsetYResult;
-    if (failOffsetX) {
-      failOffsetXResult = activeOffsetYResult.failOffsetX(tmp5);
-    }
-    let failOffsetYResult = failOffsetXResult;
-    if (failOffsetY) {
-      failOffsetYResult = failOffsetXResult.failOffsetY(tmp6);
-    }
-    return failOffsetYResult;
-  }, items1);
-  const obj3 = { gesture: tmp4, children: waitFor(Provider, obj4) };
-  const GestureDetector = nativeGestureRef(enableContentPanningGesture[3]).GestureDetector;
-  obj4 = { value: tmp4, children: waitFor(View, obj5) };
-  Provider = nativeGestureRef(enableContentPanningGesture[4]).BottomSheetDraggableContext.Provider;
-  obj5 = { style, children };
-  View = refreshControlGestureRef(enableContentPanningGesture[5]).View;
-  const merged1 = Object.assign(merged);
-  return waitFor(GestureDetector, obj3);
-});
-memoResult.displayName = "BottomSheetDraggableView";
-
-export default memoResult;
+export const GestureStateManager = obj;

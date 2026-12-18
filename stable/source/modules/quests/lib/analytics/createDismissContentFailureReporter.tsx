@@ -1,17 +1,17 @@
-// Module ID: 9770
-// Function ID: 9771
+// Module ID: 9844
+// Function ID: 9845
 // Name: createDismissContentFailureReporter
-// Dependencies: [1071, 3, 6061, 9679, 9673, 9671, 1258, 9685, 6020, 2]
+// Dependencies: [1071, 3, 6113, 9752, 9746, 9744, 1258, 9758, 6072, 2]
 // Exports: createDismissContentFailureReporter
 
-// Module 9770 (createDismissContentFailureReporter)
+// Module 9844 (createDismissContentFailureReporter)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import SessionHeartbeatScheduler from "SessionHeartbeatScheduler" /* 6020 */;
-import SessionAdGenerator from "SessionAdGenerator" /* 9671 */;
-import QuestDataUtils from "QuestDataUtils" /* 9673 */;
-import getDeviceMetadataDefault from "getDeviceMetadata" /* 9685 */;
+import SessionHeartbeatScheduler from "SessionHeartbeatScheduler" /* 6072 */;
+import SessionAdGenerator from "SessionAdGenerator" /* 9744 */;
+import QuestDataUtils from "QuestDataUtils" /* 9746 */;
+import getDeviceMetadataDefault from "getDeviceMetadata" /* 9758 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -73,7 +73,6 @@ const result = size.fileFinishedImporting("modules/quests/lib/analytics/createDi
 export function createDismissContentFailureReporter(adCreativeId, QUEST, content_id, arg3) {
   let creative_type;
   let decisionData;
-  let logger;
   let metadata_sealed;
   let questPlacementFromQuestContent;
   let tmp2Result;
@@ -93,8 +92,8 @@ export function createDismissContentFailureReporter(adCreativeId, QUEST, content
   if (QUEST === require("AdCreativeType").AdCreativeType.QUEST) {
     tmp4 = adCreativeId;
   }
-  tmp2Result = tmp2(9679);
-  const tmp2Result2 = tmp2(9673);
+  tmp2Result = tmp2(9752);
+  const tmp2Result2 = tmp2(9746);
   questPlacementFromQuestContent = tmp2Result2.getQuestPlacementFromQuestContent(content_id);
   if (questPlacementFromQuestContent == null) {
     questPlacementFromQuestContent = null;

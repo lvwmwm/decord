@@ -1,16 +1,16 @@
-// Module ID: 15554
-// Function ID: 15555
+// Module ID: 15681
+// Function ID: 15682
 // Name: ActiveChannelsStore
-// Dependencies: [5037, 5221, 5044, 11, 12, 504, 572, 2]
+// Dependencies: [5093, 5276, 5100, 11, 12, 504, 572, 2]
 
-// Module 15554 (ActiveChannelsStore)
+// Module 15681 (ActiveChannelsStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelConstants from "ChannelConstants" /* 5044 */;
-import ChannelStore from "ChannelStore" /* 5037 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5221 */;
+import ChannelConstants from "ChannelConstants" /* 5100 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
 import size from "module_2" /* 2 */;
 
 let closure_6, closure_7, closure_9, importDefault, set;

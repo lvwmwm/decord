@@ -1,19 +1,17 @@
-// Module ID: 14185
-// Function ID: 14186
+// Module ID: 14298
+// Function ID: 14299
 // Name: ZoomLayout
-// Dependencies: [19, 17, 21, 14186, 2]
+// Dependencies: [19, 21, 14299, 2]
 // Exports: default
 
-// Module 14185 (ZoomLayout)
-import react_native from "react-native" /* 17 */;
+// Module 14298 (ZoomLayout)
 import Fragment from "Fragment" /* 21 */;
-import ZoomLayoutNativeComponentDefault from "ZoomLayoutNativeComponent" /* 14186 */;
+import ZoomLayoutNativeComponentDefault from "ZoomLayoutNativeComponent" /* 14299 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
-const PixelRatio = react_native.PixelRatio;
 const jsx = Fragment.jsx;
-let result = size.fileFinishedImporting("modules/zoom_layout/ZoomLayout.android.tsx");
+const result = size.fileFinishedImporting("modules/zoom_layout/ZoomLayout.android.tsx");
 
 export default function ZoomLayout(ref) {
   ref = ref.ref;
@@ -22,26 +20,6 @@ export default function ZoomLayout(ref) {
   const imperativeHandle = react.useImperativeHandle(ref, () => {
     let ref;
     let obj = {
-      zoomTo(scale) {
-        let x;
-        let y;
-        let num = scale.scale;
-        ({ x, y } = scale);
-        if (num === undefined) {
-          num = 2;
-        }
-        let flag = scale.animated;
-        if (flag === undefined) {
-          flag = true;
-        }
-        if (null != ref.current) {
-          const value = PixelRatio.get();
-          const result = x * value;
-          const result1 = y * value;
-          const Commands = ref1(dependencyMap[3]).Commands;
-          Commands.zoomTo(tmp.current, result / num - result, result1 / num - result1, num, flag);
-        }
-      },
       unzoom() {
         let obj = arg0;
         if (arg0 === undefined) {
@@ -52,7 +30,7 @@ export default function ZoomLayout(ref) {
           flag = true;
         }
         if (null != ref.current) {
-          const Commands = ref1(dependencyMap[3]).Commands;
+          const Commands = ref1(dependencyMap[2]).Commands;
           Commands.unzoom(tmp.current, flag);
         }
       }

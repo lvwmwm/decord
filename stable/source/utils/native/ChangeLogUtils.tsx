@@ -1,18 +1,19 @@
-// Module ID: 8510
-// Function ID: 8511
+// Module ID: 8583
+// Function ID: 8584
 // Name: utils/ChangeLogUtils
-// Dependencies: [19, 17, 21, 5188, 575, 6051, 5743, 5710, 8511, 6795, 8512, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 6103, 5795, 5762, 5258, 8584, 6850, 8585, 2]
 
-// Module 8510 (utils/ChangeLogUtils)
+// Module 8583 (utils/ChangeLogUtils)
 import react_native from "react-native" /* 17 */;
 import Fragment2 from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5710 */;
-import LegacyTokens from "LegacyTokens" /* 6051 */;
-import ChangelogInlineImageDefault from "ChangelogInlineImage" /* 8512 */;
-import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5188 */;
-import CustomMarkup from "CustomMarkup" /* 5743 */;
+import react2 from "react" /* 5258 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import LegacyTokens from "LegacyTokens" /* 6103 */;
+import ChangelogInlineImageDefault from "ChangelogInlineImage" /* 8585 */;
+import React from "react" /* 19 */;
+import createStyles_mod from "createStyles" /* 5244 */;
+import CustomMarkup from "CustomMarkup" /* 5795 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -21,7 +22,7 @@ let closure_4, dependencyMap, item, length;
 let obj2;
 let obj3;
 let tmp2;
-const MarkupRulesUtils = tmp2(6795);
+const MarkupRulesUtils = tmp2(6850);
 function ChangeLogLink(arg0) {
   let node;
   let output;
@@ -33,7 +34,7 @@ function ChangeLogLink(arg0) {
   const content = node.content;
   const obj2 = { inLink: true };
   const merged = Object.assign(state);
-  return <Link key={state.key} className={closure_6().link} target={node.target}>{output(content, obj2)}</Link>;
+  return <Link key={state.key} className={closure_6(React.useContext(react2.AccessibilityPreferencesContext).alwaysShowLinkDecorations).link} target={node.target}>{output(content, obj2)}</Link>;
 }
 function ChangeLogList(styling) {
   let state;
@@ -41,7 +42,7 @@ function ChangeLogList(styling) {
   styling = styling.styling;
   const node = styling.node;
   let List = styling.components.List;
-  const tmp = closure_6();
+  const tmp = closure_7();
   if (!List) {
     List = View;
   }
@@ -92,7 +93,7 @@ function ChangeLogParagraph(state) {
   ({ node, output } = state);
   state = state.state;
   const styling = state.styling;
-  const tmp = closure_6();
+  const tmp = closure_7();
   dependencyMap = tmp;
   const components = styling.components;
   let Paragraph;
@@ -100,15 +101,15 @@ function ChangeLogParagraph(state) {
     Paragraph = components.Paragraph;
   }
   if (Paragraph == null) {
-    Paragraph = output(5710).Text;
+    Paragraph = output(5762).Text;
   }
   let tmp6 = dependencyMap;
-  const obj = output(8511);
+  const obj = output(8584);
   const result = obj.splitParagraphAtImages(node.content);
   const tmp5 = output;
   if (true !== state.changelogImagesDisabled) {
     let tmp7;
-    const tmp5Result = tmp5(8511);
+    const tmp5Result = tmp5(8584);
     if (tmp5Result.hasImageSegment(result)) {
       tmp7 = <View key={state.key}>{result.map((type, index) => {
         let tmp6;
@@ -154,7 +155,7 @@ function ChangeLogBlockQuote(state) {
   let output;
   state = state.state;
   ({ node, output } = state);
-  const tmp = closure_6();
+  const tmp = closure_7();
   ({ variant: "body-sm/normal", style: tmp.text, children: output(content, obj3) });
   obj3 = { changelogImagesDisabled: true };
   const Text = Text_Text.Text;
@@ -165,13 +166,23 @@ function ChangeLogBlockQuote(state) {
 const View = react_native.View;
 const jsx = Fragment2.jsx;
 let createStyles = createStyles_mod;
-let obj = { link: obj2, list: { marginBottom: 10 }, container: obj3, text: { fontSize: 14, lineHeight: 18, marginBottom: 8, color: nativeDefault.colors.TEXT_MUTED } };
-obj2 = { color: nativeDefault.colors.TEXT_LINK };
+let closure_6 = createStyles.createStyles((arg0) => {
+  let str;
+  const link = { color: nativeDefault.colors.TEXT_LINK, textDecorationLine: str };
+  str = "none";
+  const tmp = arg0;
+  if (tmp) {
+    str = "underline";
+  }
+  return { link };
+});
+createStyles = createStyles_mod;
+let obj = { list: { marginBottom: 10 }, container: obj2, text: obj3 };
+obj2 = { borderLeftWidth: 2, paddingLeft: 8, marginBottom: 10, borderLeftColor: LegacyTokens.DARK_PRIMARY_500_LIGHT_PRIMARY_300 };
 createStyles = createStyles.createStyles;
-obj3 = { borderLeftWidth: 2, paddingLeft: 8, marginBottom: 10, borderLeftColor: LegacyTokens.DARK_PRIMARY_500_LIGHT_PRIMARY_300 };
-({ fontSize: 14, lineHeight: 18, marginBottom: 8, color: nativeDefault.colors.TEXT_MUTED });
-let closure_6 = createStyles(obj);
-const obj5 = {
+obj3 = { fontSize: 14, lineHeight: 18, marginBottom: 8, color: nativeDefault.colors.TEXT_MUTED };
+let closure_7 = createStyles(obj);
+const obj4 = {
   link(styling) {
     return {
       react(node, output, state) {
@@ -235,4 +246,4 @@ const rules = CustomMarkup.createRules({});
 let result = size.fileFinishedImporting("utils/native/ChangeLogUtils.tsx");
 
 export const baseRules = rules;
-export const customRules = obj5;
+export const customRules = obj4;

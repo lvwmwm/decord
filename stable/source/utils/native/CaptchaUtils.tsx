@@ -1,22 +1,22 @@
-// Module ID: 20097
-// Function ID: 20098
+// Module ID: 20311
+// Function ID: 20312
 // Name: CaptchaUtils
-// Dependencies: [19, 17, 2195, 1193, 1071, 21, 1258, 5946, 5951, 504, 1271, 1340, 20098, 5944, 20099, 5757, 20100, 2124, 2]
+// Dependencies: [19, 17, 2196, 1193, 1071, 21, 1258, 5998, 6003, 504, 1271, 1340, 20312, 5996, 20313, 5809, 20314, 2125, 2]
 // Exports: InlineHcaptcha
 
-// Module 20097 (CaptchaUtils)
+// Module 20311 (CaptchaUtils)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import V8APIError from "V8APIError" /* 1340 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5757 */;
-import SharedCaptchaUtils from "SharedCaptchaUtils" /* 5944 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 5946 */;
-import MetricEvents from "MetricEvents" /* 5951 */;
-import _modDef20098 from "module_20098" /* 20098 */;
-import react_nativeDefault from "react-native" /* 20099 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
+import SharedCaptchaUtils from "SharedCaptchaUtils" /* 5996 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 5998 */;
+import MetricEvents from "MetricEvents" /* 6003 */;
+import _modDef20312 from "module_20312" /* 20312 */;
+import react_nativeDefault from "react-native" /* 20313 */;
 import react_mod from "react" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2195 */;
+import LocaleStore from "LocaleStore" /* 2196 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -212,7 +212,7 @@ export function InlineHcaptcha(siteKey) {
     items = ["event_name:" + "initial-load", "captcha_service:" + HCAPTCHA];
     increment(obj3);
   }, items1);
-  _modDef20098;
+  _modDef20312;
   const merged1 = Object.assign(merged);
   return <tmp5 siteKey={siteKey} onMessage={function onMessage(nativeEvent) {
     let items;

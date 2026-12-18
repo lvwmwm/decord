@@ -1,15 +1,15 @@
-// Module ID: 13246
-// Function ID: 13247
+// Module ID: 13361
+// Function ID: 13362
 // Name: SearchMemberTabStore
-// Dependencies: [5037, 1071, 8957, 5125, 6581, 504, 572, 2]
+// Dependencies: [5093, 1071, 9031, 5181, 6634, 504, 572, 2]
 
-// Module 13246 (SearchMemberTabStore)
+// Module 13361 (SearchMemberTabStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import GuildUtilsDefault from "GuildUtils" /* 6581 */;
-import _modDef8957 from "module_8957" /* 8957 */;
-import ChannelStore from "ChannelStore" /* 5037 */;
+import GuildUtilsDefault from "GuildUtils" /* 6634 */;
+import _modDef9031 from "module_9031" /* 9031 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 import size from "module_2" /* 2 */;
 
 let results;
@@ -25,6 +25,7 @@ class GuildMemberSearchManager {
     obj.targetChannelId = null;
     obj.results = [];
     obj.onAutocompleterResultsChange = function onAutocompleterResultsChange(arr, arg1) {
+      let constants;
       let tmp = obj2;
       if (arg1 === obj2.searchQueryString) {
         tmp.isFetching = false;
@@ -49,8 +50,8 @@ class GuildMemberSearchManager {
       }
     };
     const items = [];
-    const tmp2 = _modDef8957;
-    items[0] = obj(8957).AutocompleterResultTypes.USER;
+    const tmp2 = _modDef9031;
+    items[0] = obj(9031).AutocompleterResultTypes.USER;
     obj.autocompleter = new tmp2(obj.onAutocompleterResultsChange, items, 50);
     const autocompleter = obj.autocompleter;
     new tmp2(obj.onAutocompleterResultsChange, items, 50);
@@ -150,6 +151,7 @@ let obj = {
         obj2.targetChannelId = null;
         obj2.results = [];
         obj2.onAutocompleterResultsChange = function onAutocompleterResultsChange(arr, arg1) {
+          let constants;
           let tmp = obj2;
           if (arg1 === obj2.searchQueryString) {
             tmp.isFetching = false;
@@ -174,8 +176,8 @@ let obj = {
           }
         };
         let tmp2 = importDefault;
-        const tmp4 = _modDef8957;
-        let items = [obj2(8957).AutocompleterResultTypes.USER];
+        const tmp4 = _modDef9031;
+        let items = [obj2(9031).AutocompleterResultTypes.USER];
         const self = this;
         const self2 = this;
         obj2.autocompleter = new tmp4(obj2.onAutocompleterResultsChange, items, 50);

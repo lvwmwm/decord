@@ -1,14 +1,14 @@
-// Module ID: 19519
-// Function ID: 19520
+// Module ID: 19723
+// Function ID: 19724
 // Name: useBackgroundConjureAppChannelIds
-// Dependencies: [16361, 7770, 5391, 504, 2]
+// Dependencies: [16492, 7830, 5442, 504, 2]
 // Exports: default
 
-// Module 19519 (useBackgroundConjureAppChannelIds)
+// Module 19723 (useBackgroundConjureAppChannelIds)
 import get_initialized from "get initialized" /* 504 */;
-import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5391 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7770 */;
-import conjureAppPictureInPictureFrames from "conjureAppPictureInPictureFrames" /* 16361 */;
+import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5442 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7830 */;
+import conjureAppPictureInPictureFrames from "conjureAppPictureInPictureFrames" /* 16492 */;
 import size from "module_2" /* 2 */;
 
 function getChannelIds() {

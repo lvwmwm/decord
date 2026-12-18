@@ -1,13 +1,13 @@
-// Module ID: 12573
-// Function ID: 12574
+// Module ID: 12684
+// Function ID: 12685
 // Name: useCheckpointMusic
-// Dependencies: [19, 17, 12528, 504, 10856, 12574, 2]
+// Dependencies: [19, 17, 12639, 504, 10950, 12685, 2]
 // Exports: default
 
-// Module 12573 (useCheckpointMusic)
+// Module 12684 (useCheckpointMusic)
 import react_native from "react-native" /* 17 */;
 import react from "react" /* 19 */;
-import CheckpointStore from "CheckpointStore" /* 12528 */;
+import CheckpointStore from "CheckpointStore" /* 12639 */;
 import size from "module_2" /* 2 */;
 
 let c3;

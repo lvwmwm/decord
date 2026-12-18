@@ -1,28 +1,29 @@
-// Module ID: 12164
-// Function ID: 12165
+// Module ID: 12285
+// Function ID: 12286
 // Name: tryJoinAsFrame
-// Dependencies: [5, 5036, 5382, 5037, 5571, 1071, 5384, 9301, 12149, 12161, 12165, 5109, 12180, 2156, 5385, 12186, 12188, 9840, 9862, 12189, 12190, 7955, 2]
+// Dependencies: [5, 5092, 5433, 5093, 5623, 1071, 5435, 9375, 12270, 12282, 12286, 5165, 12301, 2157, 5436, 12306, 12308, 9913, 9935, 12309, 12310, 8017, 2]
 // Exports: tryJoinAsFrame, tryStartAsEmbeddedApp
 
-// Module 12164 (tryJoinAsFrame)
+// Module 12285 (tryJoinAsFrame)
 import Constants from "Constants" /* 1071 */;
-import FramesConstants from "FramesConstants" /* 5384 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7955 */;
-import getFrameSurfaces from "getFrameSurfaces" /* 12149 */;
-import getOrFetchApplicationDefault from "getOrFetchApplication" /* 12161 */;
-import handleJoinEmbeddedActivityDefault from "handleJoinEmbeddedActivity" /* 12165 */;
-import handleUsePrimaryEntryPointAppCommandDefault from "handleUsePrimaryEntryPointAppCommand" /* 12190 */;
+import FramesConstants from "FramesConstants" /* 5435 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8017 */;
+import getFrameSurfaces from "getFrameSurfaces" /* 12270 */;
+import getOrFetchApplicationDefault from "getOrFetchApplication" /* 12282 */;
+import handleJoinEmbeddedActivityDefault from "handleJoinEmbeddedActivity" /* 12286 */;
+import handleUsePrimaryEntryPointAppCommandDefault from "handleUsePrimaryEntryPointAppCommand" /* 12310 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5036 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5382 */;
-import ChannelStore from "ChannelStore" /* 5037 */;
-import PresenceStore from "PresenceStore" /* 5571 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5433 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import PresenceStore from "PresenceStore" /* 5623 */;
 import size from "module_2" /* 2 */;
 
 let application, c8, c9, channelId2, customId, embeddedActivitiesForChannel, inviterUserId, referrerId, source, user;
 
 let obj = function _tryJoinAsFrame() {
   let applicationActivity;
+  let constants;
   obj = _asyncToGenerator(async (arg0, value) => {
     let activity;
     let analyticsLocations;
@@ -47,7 +48,7 @@ let obj = function _tryJoinAsFrame() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -194,7 +195,7 @@ obj = function _startFrame() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -348,7 +349,7 @@ obj = function _startActivity() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c4;

@@ -1,10 +1,10 @@
-// Module ID: 15818
-// Function ID: 15819
+// Module ID: 15948
+// Function ID: 15949
 // Name: AmpUpYourProfileNegativeTestExperiment
-// Dependencies: [1454, 2]
+// Dependencies: [1453, 2]
 
-// Module 15818 (AmpUpYourProfileNegativeTestExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 15948 (AmpUpYourProfileNegativeTestExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

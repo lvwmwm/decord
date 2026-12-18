@@ -1,20 +1,20 @@
-// Module ID: 18330
-// Function ID: 18331
+// Module ID: 18480
+// Function ID: 18481
 // Name: ChannelsUnreadBar
-// Dependencies: [32, 19, 17, 5747, 1071, 21, 1658, 5188, 575, 1381, 9032, 5731, 5748, 5569, 17120, 1711, 5721, 5727, 6760, 17833, 17831, 5710, 1113, 2]
+// Dependencies: [32, 19, 17, 5799, 1071, 21, 1659, 5244, 575, 1381, 9106, 5783, 5800, 5621, 17247, 1712, 5773, 5779, 6815, 17979, 17977, 5762, 1113, 2]
 
-// Module 18330 (ChannelsUnreadBar)
+// Module 18480 (ChannelsUnreadBar)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5569 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5621 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5747 */;
+import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5799 */;
 import Fragment from "Fragment" /* 21 */;
-import module_1658 from "module_1658" /* 1658 */;
-import createStyles from "createStyles" /* 5188 */;
+import module_1659 from "module_1659" /* 1659 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let bodyxssemibold;
@@ -27,7 +27,7 @@ const Pressable = react_native.Pressable;
 ({ getScaledSearchBarHeight: hasOwnProperty, VIEWABILITY_CONFIG: metroRequire } = RedesignChannelListConstants);
 const AnalyticEvents = Constants.AnalyticEvents;
 ({ jsx: metroImportAll, jsxs: c9 } = Fragment);
-let closure_10 = module_1658.createAnimatedComponent(Pressable);
+let closure_10 = module_1659.createAnimatedComponent(Pressable);
 let closure_11 = createStyles.createStyles((arg0, arg1) => {
   let RED_400;
   let num2;

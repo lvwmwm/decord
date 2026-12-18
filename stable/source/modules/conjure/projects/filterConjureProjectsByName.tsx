@@ -1,18 +1,18 @@
-// Module ID: 14528
-// Function ID: 14529
+// Module ID: 14643
+// Function ID: 14644
 // Name: filterConjureProjectsByName
 // Dependencies: [2]
 // Exports: filterConjureProjectsByName
 
-// Module 14528 (filterConjureProjectsByName)
+// Module 14643 (filterConjureProjectsByName)
 import size from "module_2" /* 2 */;
 
 let name;
 
 const result = size.fileFinishedImporting("modules/conjure/projects/filterConjureProjectsByName.tsx");
 
-export function filterConjureProjectsByName(conjureProjectsByActivity, str) {
-  const trimmed = str.trim();
+export function filterConjureProjectsByName(conjureProjectsByActivity, first1) {
+  const trimmed = first1.trim();
   let toLocaleLowerCaseResult = trimmed.toLocaleLowerCase();
   let found = conjureProjectsByActivity;
   if ("" !== toLocaleLowerCaseResult) {

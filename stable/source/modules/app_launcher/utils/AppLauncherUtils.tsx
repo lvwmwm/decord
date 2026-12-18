@@ -1,30 +1,30 @@
-// Module ID: 12150
-// Function ID: 12151
+// Module ID: 12271
+// Function ID: 12272
 // Name: AppLauncherUtils
-// Dependencies: [109, 5, 9898, 2147, 12151, 1071, 6675, 5193, 1113, 2156, 5385, 7844, 12152, 1381, 2122, 8248, 11170, 8576, 6011, 5617, 1416, 12121, 12153, 8246, 12154, 2]
+// Dependencies: [109, 5, 9971, 2148, 12272, 1071, 6730, 5249, 1113, 2157, 5436, 7906, 12273, 1381, 2123, 8316, 11266, 8650, 6063, 5669, 1416, 12242, 12274, 8314, 12275, 2]
 // Exports: appLauncherShowsRecommendations, ensureRecommendationSectionsOnlyContainActivities, executeAppLauncherCommand, formatPrimaryEntryPointCommandName, getApplicationDetails, getConjureProjectId, getEmbeddedActivityConfig, getInstallAppProps, getInstallAppPropsFromProfileApplication, getInstallableApplication, getSectionDescription, getSectionName, getShelfBadgeNameIfActive, isActivityApp, isAppAvailableInAppLauncher, isApplicationAdSupported, isApplicationMonetizedWithIAP, isConjureAppWithoutIcon, isPartnerApplication, isPromotedApplication, isRealApplication
 
-// Module 12150 (AppLauncherUtils)
+// Module 12271 (AppLauncherUtils)
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import Server from "Server" /* 2122 */;
-import EmbeddedSurfaceUtils from "EmbeddedSurfaceUtils" /* 2156 */;
-import MessageConstants from "MessageConstants" /* 5193 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5385 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6675 */;
-import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7844 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8246 */;
-import AppLauncherTypes from "AppLauncherTypes" /* 12121 */;
-import getPlatformDefault from "getPlatform" /* 12152 */;
-import ApplicationDirectoryCollectionItemType from "ApplicationDirectoryCollectionItemType" /* 12153 */;
-import ApplicationInstallUtils from "ApplicationInstallUtils" /* 12154 */;
+import Server from "Server" /* 2123 */;
+import EmbeddedSurfaceUtils from "EmbeddedSurfaceUtils" /* 2157 */;
+import MessageConstants from "MessageConstants" /* 5249 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5436 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6730 */;
+import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7906 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8314 */;
+import AppLauncherTypes from "AppLauncherTypes" /* 12242 */;
+import getPlatformDefault from "getPlatform" /* 12273 */;
+import ApplicationDirectoryCollectionItemType from "ApplicationDirectoryCollectionItemType" /* 12274 */;
+import ApplicationInstallUtils from "ApplicationInstallUtils" /* 12275 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 9898 */;
-import ApplicationRecord from "ApplicationRecord" /* 2147 */;
-import AppLauncherStore from "AppLauncherStore" /* 12151 */;
+import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 9971 */;
+import ApplicationRecord from "ApplicationRecord" /* 2148 */;
+import AppLauncherStore from "AppLauncherStore" /* 12272 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -201,7 +201,7 @@ export function executeAppLauncherCommand(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -277,7 +277,7 @@ export function executeAppLauncherCommand(arg0) {
           }
           maxSizeCallback = 0;
           commandOrigin = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp37) {
         commandTargetId = tmp37;
@@ -358,6 +358,7 @@ export function formatPrimaryEntryPointCommandName(displayName) {
   return str;
 }
 export function ensureRecommendationSectionsOnlyContainActivities(stateFromStores1) {
+  let constants;
   let tmp3;
   const items = [];
   const iter = stateFromStores1[Symbol.iterator]();

@@ -1,10 +1,10 @@
-// Module ID: 5362
-// Function ID: 5363
+// Module ID: 5413
+// Function ID: 5414
 // Name: CustomThemesRandomUtils
 // Dependencies: [671, 2]
 // Exports: generateRandomColorOptions
 
-// Module 5362 (CustomThemesRandomUtils)
+// Module 5413 (CustomThemesRandomUtils)
 import _modDef671 from "module_671" /* 671 */;
 import size from "module_2" /* 2 */;
 
@@ -21,6 +21,7 @@ export const COLOR_PALETTE = items;
 export { ColorType };
 export const GradientType = obj2;
 export function generateRandomColorOptions() {
+  let constants;
   let obj;
   function generateColorHarmony(items, items1) {
     function generateAnalogousColors(items, value3, value4, value) {

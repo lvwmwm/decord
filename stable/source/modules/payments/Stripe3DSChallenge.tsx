@@ -1,11 +1,11 @@
-// Module ID: 9491
-// Function ID: 9492
+// Module ID: 9564
+// Function ID: 9565
 // Name: Stripe3DSChallenge
-// Dependencies: [5, 5956, 2]
+// Dependencies: [5, 6008, 2]
 // Exports: authenticateStripePaymentIntent
 
-// Module 9491 (Stripe3DSChallenge)
-import StripeUtils from "StripeUtils" /* 5956 */;
+// Module 9564 (Stripe3DSChallenge)
+import StripeUtils from "StripeUtils" /* 6008 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -27,7 +27,7 @@ let obj = function _getLoadedStripe() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -103,7 +103,7 @@ obj = function _retrievePaymentIntent() {
   return obj(...arguments);
 };
 obj = function _confirmCardPayment() {
-  obj = _asyncToGenerator(async function(arg0, value, arg2) {
+  obj = _asyncToGenerator(async (arg0, value, arg2) => {
     let closure_0 = arg0;
     let closure_1 = value;
     let closure_2 = arg2;
@@ -117,7 +117,7 @@ obj = function _confirmCardPayment() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -149,20 +149,15 @@ obj = function _confirmCardPayment() {
         } else {
           error = value.error;
           if (null != error) {
-            const _Error = Error;
-            const _HermesInternal = HermesInternal;
-            const self = this;
-            const self2 = this;
-            error = new Error("Card authentication failed: " + error.message);
             throw error;
           } else {
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         }
-      } catch (tmp16) {
+      } catch (tmp13) {
         c5 = 3;
-        throw tmp16;
+        throw tmp13;
       }
     }
   });

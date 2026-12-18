@@ -1,31 +1,29 @@
-// Module ID: 19161
-// Function ID: 19162
+// Module ID: 19359
+// Function ID: 19360
 // Name: useConjureAutomodSettingsLink
-// Dependencies: [19, 5059, 5120, 5372, 7767, 1071, 21, 504, 5373, 1113, 4340, 9177, 2]
+// Dependencies: [19, 5115, 5176, 5423, 7827, 1071, 21, 504, 5424, 1113, 4381, 10831, 2]
 // Exports: ConjureAutomodSettingsLink, default
 
-// Module 19161 (useConjureAutomodSettingsLink)
-import _modDef4340 from "module_4340" /* 4340 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5373 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9177 */;
-import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5059 */;
-import PermissionStore from "PermissionStore" /* 5120 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5372 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7767 */;
+// Module 19359 (useConjureAutomodSettingsLink)
 import Constants from "Constants" /* 1071 */;
+import _modDef4381 from "module_4381" /* 4381 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5424 */;
+import openConjureDestination from "openConjureDestination" /* 10831 */;
+import react from "react" /* 19 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7827 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require;
 
-let c10;
 let c9;
 let metroImportAll;
-let metroImportDefault;
-({ GuildSettingsSections: metroImportDefault, Permissions: metroImportAll } = Constants);
-({ Fragment: c9, jsxs: c10 } = Fragment);
+const Permissions = Constants.Permissions;
+({ Fragment: metroImportAll, jsxs: c9 } = Fragment);
 const result = size.fileFinishedImporting("modules/conjure/publish/useConjureAutomodSettingsLink.tsx");
 
 export default function useConjureAutomodSettingsLink(arg0) {
@@ -57,7 +55,7 @@ export default function useConjureAutomodSettingsLink(arg0) {
           const guild = GuildStore.getGuild(project.guild_id);
           const obj = { automod: tmp6, guildId: guild_id };
           guild_id = null;
-          const canResult = null != guild && PermissionStore.can(metroImportAll.MANAGE_GUILD, guild);
+          const canResult = null != guild && PermissionStore.can(Permissions.MANAGE_GUILD, guild);
           if (tmp6) {
             guild_id = null;
             if (canResult) {
@@ -77,15 +75,15 @@ export function ConjureAutomodSettingsLink(guildId) {
   const update = guildId.update;
   const intl = guildId(1113).intl;
   const format = intl.format;
-  const tmp3 = _modDef4340;
+  const tmp3 = _modDef4381;
   let obj = { children: items };
-  items = [" "];
-  const obj2 = {
+  let obj2 = {
     onOpen() {
-      const obj = GuildSettingsActionCreatorsDefault;
-      return obj.open(guildId, metroImportDefault.GUILD_AUTOMOD);
+      const obj = openConjureDestination;
+      const obj2 = { type: "automod", guildId };
+      return obj.openConjureDestination(obj2);
     }
   };
-  items[1] = format(update ? tmp3.esEGL5 : tmp3["XrN+Bg"], obj2);
-  return closure_10(closure_9, obj);
+  items = [" ", format(update ? tmp3.esEGL5 : tmp3["XrN+Bg"], obj2)];
+  return closure_9(closure_8, obj);
 }

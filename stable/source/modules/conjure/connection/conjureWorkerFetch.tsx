@@ -1,10 +1,10 @@
-// Module ID: 15080
-// Function ID: 15081
+// Module ID: 15199
+// Function ID: 15200
 // Name: conjureWorkerFetch
-// Dependencies: [5, 15076, 2]
+// Dependencies: [5, 15195, 2]
 // Exports: fetchConjureWorker
 
-// Module 15080 (conjureWorkerFetch)
+// Module 15199 (conjureWorkerFetch)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -30,7 +30,7 @@ let obj = function _fetchConjureWorker() {
         let obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

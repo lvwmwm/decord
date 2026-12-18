@@ -1,20 +1,20 @@
-// Module ID: 19562
-// Function ID: 19563
+// Module ID: 19766
+// Function ID: 19767
 // Name: YouScreenContainer
-// Dependencies: [19, 17, 10367, 21, 5188, 575, 1633, 18167, 1499, 5367, 5145, 11882, 19563, 1361, 2]
+// Dependencies: [19, 17, 10440, 21, 5244, 575, 1634, 18315, 1500, 5418, 5201, 11998, 19767, 1361, 2]
 
-// Module 19562 (YouScreenContainer)
+// Module 19766 (YouScreenContainer)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import DeviceUtils from "DeviceUtils" /* 5145 */;
-import MainTabsConstants from "MainTabsConstants" /* 10367 */;
-import AppFrameContainerDefault from "AppFrameContainer" /* 11882 */;
-import TabsPerformanceTracker from "TabsPerformanceTracker" /* 18167 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
+import DeviceUtils from "DeviceUtils" /* 5201 */;
+import MainTabsConstants from "MainTabsConstants" /* 10440 */;
+import AppFrameContainerDefault from "AppFrameContainer" /* 11998 */;
+import TabsPerformanceTracker from "TabsPerformanceTracker" /* 18315 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5188 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -40,8 +40,8 @@ const memoResult = react.memo(function YouScreenContainer(route) {
       initialTab = params.initialTab;
     }
   }
-  const width = tmp2(1499)().width;
-  const isChatBesideChannelList = tmp2(5367)().isChatBesideChannelList;
+  const width = tmp2(1500)().width;
+  const isChatBesideChannelList = tmp2(5418)().isChatBesideChannelList;
   const tmp4Result = DeviceUtils;
   if (tmp4Result.isDuo()) {
     const obj2 = { children: null };
@@ -67,12 +67,12 @@ const memoResult = react.memo(function YouScreenContainer(route) {
       tmp6Result2 = tmp6(tmp8, obj6);
     } else {
       const obj9 = { initialTab };
-      tmp6Result2 = tmp6(tmp2(19563), obj9);
+      tmp6Result2 = tmp6(tmp2(19767), obj9);
     }
     tmp6Result = tmp6(tmp8, obj5);
   } else {
     const obj10 = { initialTab };
-    tmp6Result = tmp6(tmp2(19563), obj10);
+    tmp6Result = tmp6(tmp2(19767), obj10);
   }
   return tmp6Result;
 });

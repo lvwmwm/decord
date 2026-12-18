@@ -1,10 +1,10 @@
-// Module ID: 16894
-// Function ID: 16895
+// Module ID: 17047
+// Function ID: 17048
 // Name: AuthSessionsActionCreators
 // Dependencies: [5, 1071, 1287, 572, 2]
 // Exports: clearAuthSessions, fetchAuthSessions, logOutSessions
 
-// Module 16894 (AuthSessionsActionCreators)
+// Module 17047 (AuthSessionsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
@@ -14,6 +14,7 @@ import size from "module_2" /* 2 */;
 let length;
 
 let obj = function _fetchAuthSessions() {
+  let constants;
   obj = _asyncToGenerator(async () => {
     let c2;
     let c3;
@@ -36,6 +37,7 @@ let obj = function _fetchAuthSessions() {
   return obj(...arguments);
 };
 obj = function _logOutSessions() {
+  let constants;
   obj = _asyncToGenerator(async (arg0) => {
     let c3;
     let closure_0;
@@ -49,7 +51,7 @@ obj = function _logOutSessions() {
       items = arr2;
       if (0 === length.length) {
         let c4 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       items = [length];

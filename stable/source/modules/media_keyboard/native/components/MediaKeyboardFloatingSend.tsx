@@ -1,19 +1,19 @@
-// Module ID: 19075
-// Function ID: 19076
+// Module ID: 19270
+// Function ID: 19271
 // Name: MediaKeyboardFloatingSend
-// Dependencies: [32, 19, 17, 8221, 21, 5188, 575, 504, 1658, 1633, 5721, 5727, 671, 5737, 9101, 1113, 5917, 2]
+// Dependencies: [32, 19, 17, 8289, 21, 5244, 575, 504, 1659, 1634, 5773, 5779, 671, 5789, 9175, 1113, 5969, 2]
 
-// Module 19075 (MediaKeyboardFloatingSend)
+// Module 19270 (MediaKeyboardFloatingSend)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import LinearGradientDefault from "LinearGradient" /* 5737 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
+import LinearGradientDefault from "LinearGradient" /* 5789 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8221 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8289 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -82,9 +82,9 @@ const memoResult = react.memo(function MediaKeyboardFloatingSendInner(arg0) {
   let items = [UploadAttachmentStore];
   const items1 = [channelId, draftType];
   const stateFromStores = obj2.useStateFromStores(items, () => uploadCount.getUploadCount(channelId, draftType) > 0, items1);
-  const obj3 = require("module_1658");
+  const obj3 = require("module_1659");
   const sharedValue = obj3.useSharedValue(false);
-  let obj4 = require("module_1658");
+  let obj4 = require("module_1659");
   const items2 = [closure_9, animatedIndex, 0.7, stateFromStores];
   let c0;
   importDefault = undefined;
@@ -114,8 +114,8 @@ const memoResult = react.memo(function MediaKeyboardFloatingSendInner(arg0) {
   MediaKeyboardFloatingSendTsx2.__initData = tmp13;
   const animatedReaction = obj4.useAnimatedReaction(MediaKeyboardFloatingSendTsx1, MediaKeyboardFloatingSendTsx2);
   const items6 = [closure_11, bottom, , , , ];
-  const useAnimatedStyle = require("module_1658").useAnimatedStyle;
-  require("module_1658");
+  const useAnimatedStyle = require("module_1659").useAnimatedStyle;
+  require("module_1659");
   items6[2] = nativeDefault;
   items6[3] = require("spring/spring").withSpring;
   items6[4] = sharedValue;
@@ -147,7 +147,7 @@ const memoResult = react.memo(function MediaKeyboardFloatingSendInner(arg0) {
   const items8 = [closure_12, sharedValue];
   c0 = undefined;
   [tmp24, tmp25] = items8;
-  const tmp6Result2 = require("module_1658");
+  const tmp6Result2 = require("module_1659");
   class MediaKeyboardFloatingSendTsx4 {
     constructor() {
       let pointerEvents = "none";
@@ -177,13 +177,13 @@ const memoResult = react.memo(function MediaKeyboardFloatingSendInner(arg0) {
   const imperativeHandle = obj.useImperativeHandle(ref, () => ({ setInsetFab }));
   const obj5 = { style: items11, animatedProps, children: items12 };
   items11 = [animatedStyle, tmp.sendContainer];
-  const View = tmp2(1658).View;
+  const View = tmp2(1659).View;
   const obj6 = { style: tmp.gradient, pointerEvents: "none" };
   const tmp2Result = LinearGradientDefault;
   const merged = Object.assign(memo);
   items12 = [closure_6(tmp2Result, obj6), ];
   const obj7 = { accessibilityLabel: intl.string(require("intl").t.TXNS7S), icon: closure_6(require("SendMessageIcon").SendMessageIcon, {}), onPress: onSend, positionBottom: bottom };
-  const FloatingActionButton = tmp6(9101).FloatingActionButton;
+  const FloatingActionButton = tmp6(9175).FloatingActionButton;
   intl = tmp6(1113).intl;
   items12[1] = closure_6(FloatingActionButton, obj7);
   return closure_7(View, obj5);

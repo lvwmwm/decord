@@ -1,25 +1,25 @@
-// Module ID: 16849
-// Function ID: 16850
+// Module ID: 17002
+// Function ID: 17003
 // Name: FamilyCenterAcceptedLinks
-// Dependencies: [19, 17, 8280, 21, 5188, 575, 12502, 8278, 12501, 1113, 2876, 5710, 16850, 16851, 6811, 5757, 16854, 2124, 1188, 16856, 2]
+// Dependencies: [19, 17, 8348, 21, 5244, 575, 12613, 8346, 12612, 1113, 2881, 5762, 17003, 17004, 6866, 5809, 17007, 2125, 1188, 17009, 2]
 // Exports: default
 
-// Module 16849 (FamilyCenterAcceptedLinks)
+// Module 17002 (FamilyCenterAcceptedLinks)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import asyncRequire from "asyncRequire" /* 2124 */;
-import _modDef2876 from "module_2876" /* 2876 */;
-import Text_Text from "Text/Text" /* 5710 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5757 */;
-import useUserLinks from "useUserLinks" /* 8278 */;
-import useAgeSpecificText2 from "useAgeSpecificText" /* 12501 */;
-import useIsParentExperienceDefault from "useIsParentExperience" /* 12502 */;
-import FamilyCenterEmptyDefault from "FamilyCenterEmpty" /* 16850 */;
-import FamilyCenterLinkRowDefault from "FamilyCenterLinkRow" /* 16851 */;
+import asyncRequire from "asyncRequire" /* 2125 */;
+import _modDef2881 from "module_2881" /* 2881 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
+import useUserLinks from "useUserLinks" /* 8346 */;
+import useAgeSpecificText2 from "useAgeSpecificText" /* 12612 */;
+import useIsParentExperienceDefault from "useIsParentExperience" /* 12613 */;
+import FamilyCenterEmptyDefault from "FamilyCenterEmpty" /* 17003 */;
+import FamilyCenterLinkRowDefault from "FamilyCenterLinkRow" /* 17004 */;
 import react from "react" /* 19 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8280 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8348 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;
@@ -40,11 +40,11 @@ function FamilyCenterAcceptedLinkRow(otherUser) {
   if (undefined !== str) {
     let obj2 = { otherUser: str, status: constants.ACTIVE, actions: closure_7(PressableOpacity, obj) };
     const tmp7 = FamilyCenterLinkRowDefault;
-    PressableOpacity = str(6811).PressableOpacity;
+    PressableOpacity = str(6866).PressableOpacity;
     const intl = str(1113).intl;
     const formatToPlainString = intl.formatToPlainString;
     let str1;
-    const T7DUoU = _modDef2876.T7DUoU;
+    const T7DUoU = _modDef2881.T7DUoU;
     const tmp5 = importDefault;
     if (str != null) {
       str1 = str.toString();
@@ -55,13 +55,13 @@ function FamilyCenterAcceptedLinkRow(otherUser) {
       onPress: function handleDisconnect() {
           const obj = ModalActionCreatorsDefault;
           const obj2 = { otherUser: str };
-          obj.pushLazy(asyncRequire(16854, dependencyMap.paths), obj2);
+          obj.pushLazy(asyncRequire(17007, dependencyMap.paths), obj2);
         },
       style: tmp.actionButton,
       children: closure_7(Icon, obj4)
     };
     obj3 = { name: str1 };
-    obj4 = { size: str(1188).Icon.Sizes.SMALL, disableColor: true, source: tmp5(16856) };
+    obj4 = { size: str(1188).Icon.Sizes.SMALL, disableColor: true, source: tmp5(17009) };
     Icon = tmp9(1188).Icon;
     tmp4Result = tmp4(tmp7, obj2);
   }
@@ -95,10 +95,10 @@ export default function FamilyCenterAcceptedLinks() {
   const useAgeSpecificText = useAgeSpecificText2.useAgeSpecificText;
   useAgeSpecificText2;
   const intl = tmp5(1113).intl;
-  const formatToPlainStringResult = intl.formatToPlainString(_modDef2876["+tnO34"], obj2);
+  const formatToPlainStringResult = intl.formatToPlainString(_modDef2881["+tnO34"], obj2);
   const intl2 = tmp5(1113).intl;
   const obj3 = { style: tmp.container, children: items };
-  const ageSpecificText = useAgeSpecificText(formatToPlainStringResult, intl2.formatToPlainString(tmp2(2876)["pu6/U0"], obj2));
+  const ageSpecificText = useAgeSpecificText(formatToPlainStringResult, intl2.formatToPlainString(tmp2(2881)["pu6/U0"], obj2));
   items = [, ];
   const obj4 = { style: tmp.header, variant: "body-sm/medium", color: "text-default", children: ageSpecificText };
   items[0] = metroImportDefault(Text_Text.Text, obj4);
@@ -106,7 +106,7 @@ export default function FamilyCenterAcceptedLinks() {
   const tmp9 = metroImportAll;
   if (0 === activeLinkUsers.length) {
     const obj6 = { style: tmp.empty, children: metroImportDefault(tmp2Result, obj7) };
-    obj7 = { text: intl3.string(_modDef2876.C4ScLD) };
+    obj7 = { text: intl3.string(_modDef2881.C4ScLD) };
     tmp2Result = FamilyCenterEmptyDefault;
     intl3 = tmp5(1113).intl;
     mapped = tmp11(tmp10, obj6);

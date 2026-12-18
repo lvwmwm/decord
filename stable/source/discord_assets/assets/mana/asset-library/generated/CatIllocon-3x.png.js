@@ -1,8 +1,8 @@
-// Module ID: 19191
-// Function ID: 19192
+// Module ID: 19385
+// Function ID: 19386
 // Dependencies: [2]
 
-// Module 19191
+// Module 19385
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/CatIllocon-3x.png.js");

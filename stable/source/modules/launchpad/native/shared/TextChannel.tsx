@@ -1,21 +1,21 @@
-// Module ID: 19816
-// Function ID: 19817
+// Module ID: 20035
+// Function ID: 20036
 // Name: shared/TextChannel
-// Dependencies: [19, 17, 6112, 2195, 5037, 1192, 6049, 21, 5188, 19429, 575, 18571, 7719, 504, 5806, 9046, 17362, 5881, 5731, 19817, 6683, 12937, 10868, 9038, 19819, 12178, 18385, 19813, 6811, 19820, 19428, 19814, 19815, 2]
+// Dependencies: [19, 17, 6164, 2196, 5093, 1192, 6101, 21, 5244, 19626, 575, 18722, 7775, 504, 5858, 9120, 17505, 5933, 5783, 20036, 6738, 13047, 10962, 9112, 20038, 12299, 18535, 20032, 6866, 20039, 19625, 20033, 20034, 2]
 
-// Module 19816 (shared/TextChannel)
+// Module 20035 (shared/TextChannel)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import FormConstants from "FormConstants" /* 1192 */;
-import ReadStateConstants from "ReadStateConstants" /* 6049 */;
-import ChannelItemEmbeddedActivitiesDefault from "ChannelItemEmbeddedActivities" /* 18385 */;
-import getLayoutStylesDefault from "getLayoutStyles" /* 19429 */;
+import ReadStateConstants from "ReadStateConstants" /* 6101 */;
+import ChannelItemEmbeddedActivitiesDefault from "ChannelItemEmbeddedActivities" /* 18535 */;
+import getLayoutStylesDefault from "getLayoutStyles" /* 19626 */;
 import react from "react" /* 19 */;
-import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6112 */;
-import LocaleStore from "LocaleStore" /* 2195 */;
-import ChannelStore from "ChannelStore" /* 5037 */;
+import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6164 */;
+import LocaleStore from "LocaleStore" /* 2196 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5188 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -74,12 +74,12 @@ const memoResult = react.memo(function TextChannel(channel) {
   const id = channel.id;
   const isForumLikeChannelResult = channel.isForumLikeChannel();
   const guild_id = channel.guild_id;
-  let obj = channel(18571);
+  let obj = channel(18722);
   const channelUnreadBadgeState = obj.useChannelUnreadBadgeState(channel, flag);
   ({ newChannel, unread, resolvedUnreadSetting, mentionCount } = channelUnreadBadgeState);
   ({ optInEnabled, isMentionLowImportance } = channelUnreadBadgeState);
   const tmp5 = closure_12(flag, unread);
-  const obj2 = channel(7719);
+  const obj2 = channel(7775);
   const hasActiveThreads = obj2.useHasActiveThreads(channel).hasActiveThreads;
   const items = [ActiveJoinedThreadsStore];
   const obj3 = channel(504);
@@ -87,36 +87,36 @@ const memoResult = react.memo(function TextChannel(channel) {
   const items1 = [ChannelStore];
   const obj4 = channel(504);
   const stateFromStores1 = obj4.useStateFromStores(items1, () => ChannelStore.getChannel(channel.parent_id));
-  const tmp9 = arr4(5806)(stateFromStores1);
-  const tmp2Result = channel(9046);
+  const tmp9 = arr4(5858)(stateFromStores1);
+  const tmp2Result = channel(9120);
   const unreadThreadsCountForParent = tmp2Result.useUnreadThreadsCountForParent(channel.guild_id, channel.id);
   let tmp12 = unread;
-  const tmp8Result = arr4(17362);
+  const tmp8Result = arr4(17505);
   if (unread) {
     tmp12 = !flag;
   }
   const tmp8ResultResult = tmp8Result(channel, { unread: tmp12 });
-  const tmp2Result8 = channel(5881);
+  const tmp2Result8 = channel(5933);
   const isChannelSpoilerGated = tmp2Result8.useIsChannelSpoilerGated(channel);
-  const tmp2Result9 = channel(5731);
+  const tmp2Result9 = channel(5783);
   const fontScale = tmp2Result9.useFontScale();
   const items2 = [LocaleStore];
   const tmp2Result10 = channel(504);
   const stateFromStores2 = tmp2Result10.useStateFromStores(items2, () => locale.locale);
-  const tmp17 = arr4(19817)();
-  ({ isSubscriptionGated, needSubscriptionToAccess } = arr4(6683)(channel.id));
-  arr4(6683)(channel.id);
-  arr4 = tmp8(12937)(channel);
+  const tmp17 = arr4(20036)();
+  ({ isSubscriptionGated, needSubscriptionToAccess } = arr4(6738)(channel.id));
+  arr4(6738)(channel.id);
+  arr4 = tmp8(13047)(channel);
   if (null != tmp8ResultResult) {
     let result;
     if (!isChannelSpoilerGated) {
-      const obj5 = { channel, message: tmp8ResultResult, color: "text-muted", muted: flag, layout: channel(9038).ChannelListLayoutTypes.COMPACT };
-      const ChannelRowPreview = tmp2(10868).ChannelRowPreview;
+      const obj5 = { channel, message: tmp8ResultResult, color: "text-muted", muted: flag, layout: channel(9112).ChannelListLayoutTypes.COMPACT };
+      const ChannelRowPreview = tmp2(10962).ChannelRowPreview;
       result = closure_10(ChannelRowPreview, obj5);
     }
     dependencyMap = tmp22;
     const items3 = [arr4.length > 0, arr4];
-    const tmp2Result11 = channel(12178);
+    const tmp2Result11 = channel(12299);
     const isActivitiesInTextEnabled = tmp2Result11.useIsActivitiesInTextEnabled(channel.id);
     const memo = react.useMemo(() => {
       let tmp = null;
@@ -128,8 +128,8 @@ const memoResult = react.memo(function TextChannel(channel) {
     }, items3);
     const items4 = [tmp5.pressable, ];
     let rowSelected;
-    const tmp8Result4 = arr4(19813);
-    const PressableHighlight = tmp2(6811).PressableHighlight;
+    const tmp8Result4 = arr4(20032);
+    const PressableHighlight = tmp2(6866).PressableHighlight;
     const tmp26 = closure_11;
     if (selected) {
       rowSelected = tmp5.rowSelected;
@@ -137,20 +137,20 @@ const memoResult = react.memo(function TextChannel(channel) {
     items4[1] = rowSelected;
     const obj6 = { style: items4, underlayColor: tmp17, androidRippleConfig: getThemedRippleConfig(obj7), children: items5 };
     obj7 = { color: tmp17 };
-    const tmp2Result12 = channel(19820);
+    const tmp2Result12 = channel(20039);
     const merged = Object.assign(tmp2Result12.useTextChannelPressEvents(channel, flag2));
     const obj8 = { channel, unread, mentionCount };
-    const tmp2Result13 = channel(19428);
+    const tmp2Result13 = channel(19625);
     const merged1 = Object.assign(tmp2Result13.getChannelAccessibilityProps(obj8));
     if (selected) {
       const obj9 = { style: tmp5.selectedBorder, pointerEvents: "none" };
       selected = closure_10(View, obj9);
     }
     items5 = [selected, ];
-    const obj10 = { channel, channelCategoryName: tmp9, subtitle: result, hasActiveThreads, unreadBadge: closure_10(arr4(19814), obj11), mentionBadge: tmp8Result6(obj12), unread, resolvedUnreadSetting, mentionCount, muted: flag, channelName: arr4(5806)(channel), fontScale, isSubscriptionGated, needSubscriptionToAccess, showGuildBadgeIcon, end: tmp41 };
+    const obj10 = { channel, channelCategoryName: tmp9, subtitle: result, hasActiveThreads, unreadBadge: closure_10(arr4(20033), obj11), mentionBadge: tmp8Result6(obj12), unread, resolvedUnreadSetting, mentionCount, muted: flag, channelName: arr4(5858)(channel), fontScale, isSubscriptionGated, needSubscriptionToAccess, showGuildBadgeIcon, end: tmp41 };
     obj11 = { unread, resolvedUnreadSetting, muted: flag };
-    const tmp8Result5 = arr4(19428);
-    tmp8Result6 = arr4(19815);
+    const tmp8Result5 = arr4(19625);
+    tmp8Result6 = arr4(20034);
     if (newChannel) {
       newChannel = optInEnabled;
     }
@@ -180,7 +180,7 @@ const memoResult = react.memo(function TextChannel(channel) {
     items5[1] = tmp8Result5(obj10);
     return tmp8Result4(tmp26(PressableHighlight, obj6));
   }
-  const tmp2Result14 = channel(19819);
+  const tmp2Result14 = channel(20038);
   result = tmp2Result14.renderChannelSubtitle({ subtitle, muted: flag, channelId: id, guildId: guild_id });
 });
 let result = size.fileFinishedImporting("modules/launchpad/native/shared/TextChannel.tsx");

@@ -1,21 +1,18 @@
-// Module ID: 20353
-// Function ID: 20354
+// Module ID: 20570
+// Function ID: 20571
 // Name: UserOfferManager
-// Dependencies: [1389, 6005, 1082, 7565, 1381, 2113, 8556, 2]
+// Dependencies: [1389, 6057, 7620, 2114, 8630, 2]
 
-// Module 20353 (UserOfferManager)
-import Constants from "Constants" /* 1082 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2113 */;
-import UserOfferActionCreators from "UserOfferActionCreators" /* 8556 */;
+// Module 20570 (UserOfferManager)
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2114 */;
+import UserOfferActionCreators from "UserOfferActionCreators" /* 8630 */;
 import UserStore from "UserStore" /* 1389 */;
-import UserOfferStore from "UserOfferStore" /* 6005 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7565 */;
+import UserOfferStore from "UserOfferStore" /* 6057 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 import size from "module_2" /* 2 */;
 
 let currentUser;
 
-const PaymentGateways = Constants.PaymentGateways;
 class UserOfferManager extends AutomaticLifecycleManager {
   constructor() {
     let fetchingOffer;
@@ -27,23 +24,18 @@ class UserOfferManager extends AutomaticLifecycleManager {
       }
     };
     applyArgumentsResult.handlePostConnectionOpen = function handlePostConnectionOpen() {
-      let tmp4;
       currentUser = currentUser.getCurrentUser();
-      const obj = PlatformUtils;
-      if (obj.isIOS()) {
-        tmp4 = { offerId: "t", paymentGatewayOverride: constants.APPLE_ADVANCED_COMMERCE };
-      }
       let isPremiumResult = null == currentUser || !currentUser.verified;
       if (!isPremiumResult) {
-        const tmp2Result = PremiumTypeUtils;
-        isPremiumResult = tmp2Result.isPremium(currentUser);
+        const obj = PremiumTypeUtils;
+        isPremiumResult = obj.isPremium(currentUser);
       }
       if (!isPremiumResult) {
         isPremiumResult = fetchingOffer.isFetchingOffer();
       }
       if (!isPremiumResult) {
-        const tmp2Result2 = UserOfferActionCreators;
-        const userOffer = tmp2Result2.fetchUserOffer("MobilePremiumOfferManager", true, tmp4);
+        const obj2 = UserOfferActionCreators;
+        const userOffer = obj2.fetchUserOffer("MobilePremiumOfferManager");
       }
     };
     return applyArgumentsResult;

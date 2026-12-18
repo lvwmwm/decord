@@ -1,25 +1,25 @@
-// Module ID: 16723
-// Function ID: 16724
+// Module ID: 16865
+// Function ID: 16866
 // Name: BlockedUsersListV2
-// Dependencies: [19, 17, 5130, 21, 5188, 575, 7612, 7639, 1188, 16724, 1113, 7570, 5710, 6893, 16728, 504, 2]
+// Dependencies: [19, 17, 5186, 21, 5244, 575, 7667, 7694, 1188, 16866, 1113, 7625, 5762, 6948, 16873, 504, 2]
 // Exports: default
 
-// Module 16723 (BlockedUsersListV2)
+// Module 16865 (BlockedUsersListV2)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
-import Text_Text from "Text/Text" /* 5710 */;
-import TableRowGroup2 from "TableRowGroup" /* 6893 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7570 */;
-import useAnalyticsLocations from "useAnalyticsLocations" /* 7612 */;
-import Blocked from "Blocked" /* 16724 */;
-import BlockedUserRowV2Default from "BlockedUserRowV2" /* 16728 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import TableRowGroup2 from "TableRowGroup" /* 6948 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7625 */;
+import useAnalyticsLocations from "useAnalyticsLocations" /* 7667 */;
+import BlockedIllustration from "BlockedIllustration" /* 16866 */;
+import BlockedUserRowV2Default from "BlockedUserRowV2" /* 16873 */;
 import react from "react" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5130 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const useAnalyticsLocationsDefault = useAnalyticsLocations;
@@ -41,7 +41,7 @@ function BlockedUsersList(userIds) {
   const tmp = closure_7();
   useAnalyticsLocationsDefault;
   if (0 === userIds.length) {
-    let obj = { Illustration: Blocked.Blocked, body: intl.string(intl4.t.nnsFif) };
+    let obj = { Illustration: BlockedIllustration.BlockedIllustration, body: intl.string(intl4.t.nnsFif) };
     const EmptyState = native.EmptyState;
     intl = intl4.intl;
     tmp7 = hasOwnProperty(EmptyState, obj);

@@ -1,17 +1,17 @@
-// Module ID: 20662
-// Function ID: 20663
+// Module ID: 20880
+// Function ID: 20881
 // Name: EligibilityActionSheet
-// Dependencies: [19, 1071, 21, 5188, 5619, 9177, 8206, 20663, 7598, 5710, 1113, 20667, 2]
+// Dependencies: [19, 1071, 21, 5244, 5671, 9251, 8274, 20881, 7653, 5762, 1113, 20885, 2]
 // Exports: default
 
-// Module 20662 (EligibilityActionSheet)
+// Module 20880 (EligibilityActionSheet)
 import Constants from "Constants" /* 1071 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5619 */;
-import useCreatorMonetizationEligibilityItemsDefault from "useCreatorMonetizationEligibilityItems" /* 20663 */;
-import EligibilityChecklistDefault from "EligibilityChecklist" /* 20667 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import useCreatorMonetizationEligibilityItemsDefault from "useCreatorMonetizationEligibilityItems" /* 20881 */;
+import EligibilityChecklistDefault from "EligibilityChecklist" /* 20885 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5188 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -30,6 +30,7 @@ export default function EligibilityActionSheet(onRequireModeratorMFAClick) {
   const tmp = closure_8();
   const items = [onRequireModeratorMFAClick];
   const memo = react.useMemo(() => {
+    let constants;
     let obj = {
       actions: {
         onEnableMFAClick() {
@@ -53,9 +54,9 @@ export default function EligibilityActionSheet(onRequireModeratorMFAClick) {
   }, items);
   let obj = { startExpanded: true, children: items1 };
   const tmp3 = useCreatorMonetizationEligibilityItemsDefault(eligibility, memo);
-  const BottomSheet = onRequireModeratorMFAClick(7598).BottomSheet;
+  const BottomSheet = onRequireModeratorMFAClick(7653).BottomSheet;
   let obj2 = { style: tmp.title, variant: "heading-lg/semibold", color: "mobile-text-heading-primary", children: intl.string(onRequireModeratorMFAClick(1113).t["3s47iN"]) };
-  const Heading = onRequireModeratorMFAClick(5710).Heading;
+  const Heading = onRequireModeratorMFAClick(5762).Heading;
   intl = onRequireModeratorMFAClick(1113).intl;
   items1 = [closure_5(Heading, obj2), ];
   let obj3 = { style: tmp.container, items: tmp3 };

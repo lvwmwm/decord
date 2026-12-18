@@ -1,15 +1,16 @@
-// Module ID: 15783
-// Function ID: 15784
+// Module ID: 15913
+// Function ID: 15914
 // Name: AddWidgetButtonConfig
-// Dependencies: [2170, 7792, 7790, 15784, 1113, 2]
+// Dependencies: [2171, 7855, 7853, 15914, 1113, 2653, 2]
 // Exports: getAddWidgetAriaLabel, getAddWidgetPlaceholder, getAddWidgetTitle
 
-// Module 15783 (AddWidgetButtonConfig)
+// Module 15913 (AddWidgetButtonConfig)
 import intl2 from "intl" /* 1113 */;
-import WidgetType from "WidgetType" /* 7790 */;
-import UserProfileWidgetConstants from "UserProfileWidgetConstants" /* 7792 */;
-import SampleGameWidgetData from "SampleGameWidgetData" /* 15784 */;
-import ApplicationStore from "ApplicationStore" /* 2170 */;
+import _modDef2653 from "module_2653" /* 2653 */;
+import WidgetType from "WidgetType" /* 7853 */;
+import UserProfileWidgetConstants from "UserProfileWidgetConstants" /* 7855 */;
+import SampleGameWidgetData from "SampleGameWidgetData" /* 15914 */;
+import ApplicationStore from "ApplicationStore" /* 2171 */;
 import size from "module_2" /* 2 */;
 
 const WIDGET_TITLES_BY_TYPE = UserProfileWidgetConstants.WIDGET_TITLES_BY_TYPE;
@@ -82,23 +83,23 @@ const obj6 = {
   },
   getAriaLabel() {
     const intl = intl2.intl;
-    return intl.string(intl2.t["7AVpta"]);
+    return intl.string(_modDef2653["7AVpta"]);
   }
 };
-let closure_4 = { [WidgetType.WidgetType.FAVORITE_GAMES]: obj, [WidgetType.WidgetType.CURRENT_GAMES]: obj2, [WidgetType.WidgetType.PLAYED_GAMES]: obj3, [WidgetType.WidgetType.WANT_TO_PLAY_GAMES]: obj4, [WidgetType.WidgetType.APPLICATION]: obj5, [WidgetType.WidgetType.CLIPS_GALLERY]: obj6 };
+let closure_5 = { [WidgetType.WidgetType.FAVORITE_GAMES]: obj, [WidgetType.WidgetType.CURRENT_GAMES]: obj2, [WidgetType.WidgetType.PLAYED_GAMES]: obj3, [WidgetType.WidgetType.WANT_TO_PLAY_GAMES]: obj4, [WidgetType.WidgetType.APPLICATION]: obj5, [WidgetType.WidgetType.CLIPS_GALLERY]: obj6 };
 const result = size.fileFinishedImporting("modules/user_profile/AddWidgetButtonConfig.tsx");
 
 export function getAddWidgetPlaceholder(widget) {
-  const obj = closure_4[widget.type];
+  const obj = closure_5[widget.type];
   return obj.placeholder(widget);
 }
 export function getAddWidgetAriaLabel(widget) {
-  const obj = closure_4[widget.type];
+  const obj = closure_5[widget.type];
   return obj.getAriaLabel(widget);
 }
 export function getAddWidgetTitle(widget) {
   let title;
-  const getTitle = closure_4[widget.type].getTitle;
+  const getTitle = closure_5[widget.type].getTitle;
   if (null != getTitle) {
     title = getTitle(widget);
   } else {

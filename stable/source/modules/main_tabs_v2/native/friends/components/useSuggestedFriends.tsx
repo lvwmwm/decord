@@ -1,15 +1,15 @@
-// Module ID: 18199
-// Function ID: 18200
+// Module ID: 18347
+// Function ID: 18348
 // Name: useSuggestedFriends
-// Dependencies: [32, 19, 9750, 13628, 563, 12, 5244, 2]
+// Dependencies: [32, 19, 9823, 13739, 563, 12, 5299, 2]
 // Exports: default
 
-// Module 18199 (useSuggestedFriends)
+// Module 18347 (useSuggestedFriends)
 import _modDef12 from "module_12" /* 12 */;
-import FriendsScreenConstants from "FriendsScreenConstants" /* 13628 */;
+import FriendsScreenConstants from "FriendsScreenConstants" /* 13739 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import FriendSuggestionStore from "FriendSuggestionStore" /* 9750 */;
+import FriendSuggestionStore from "FriendSuggestionStore" /* 9823 */;
 import size from "module_2" /* 2 */;
 
 const SuggestedFriendSource = FriendsScreenConstants.SuggestedFriendSource;
@@ -35,6 +35,7 @@ export default function useSuggestedFriends(arg0) {
   }
   const items1 = [added, stateFromStoresArray, flag];
   const memo = obj3.useMemo(() => {
+    let constants;
     const tmp = flag;
     if (tmp) {
       const found = first.filter((source) => source.source === constants.USER_SUGGESTIONS);
