@@ -132,13 +132,6 @@
         "width": 24,
         "height": 24
     },
-    "app_icon_marketing": {
-        "file": "app/modules/app_icons/images/app_icon_marketing.png",
-        "hash": "b6b1b6176f7b7fe50aec94892b5609a1",
-        "scales": [],
-        "width": 259,
-        "height": 93
-    },
     "app_installed_check": {
         "file": "app/modules/user_settings/connections/native/two_way_link/images/app_installed_check.png",
         "hash": "84a5f82b0047a661ec45232254da9031",
@@ -8181,6 +8174,13 @@
         "scales": [],
         "width": 60,
         "height": 60
+    },
+    "test-image": {
+        "file": "app/modules/discord_labs/images/test-image.png",
+        "hash": "87bf42435ac4cda84a0fe2978b1b4e19",
+        "scales": [],
+        "width": 320,
+        "height": 180
     },
     "TextControllerIcon": {
         "file": "app/design/components/Icon/native/redesign/generated/images/TextControllerIcon.png",
