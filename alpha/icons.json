@@ -2106,6 +2106,13 @@
         "width": 216,
         "height": 216
     },
+    "ExperimentalBannerIcon": {
+        "file": "app/design/components/Icon/native/redesign/generated/images/ExperimentalBannerIcon.png",
+        "hash": "65074536bda6db46e4eaf3be2be50889",
+        "scales": [],
+        "width": 24,
+        "height": 24
+    },
     "ExperimentalBannerPlusIcon": {
         "file": "app/design/components/Icon/native/redesign/generated/images/ExperimentalBannerPlusIcon.png",
         "hash": "d9605a1498a06ca21ac974010c8a0307",
