@@ -15,7 +15,7 @@ import size from "module_2" /* 2 */;
 const require = globalThis.__r;
 let _require;
 
-const f119267 = (role) => "user" === role.role && "queued" === role.disposition;
+const f119274 = (role) => "user" === role.role && "queued" === role.disposition;
 const result = size.fileFinishedImporting("modules/conjure/chat/conjureQueuedMessage.tsx");
 
 export function queuedMessageActionHandler(projectId, message, stateFromStores) {
@@ -38,7 +38,7 @@ export function queuedUserMessages(arr) {
   if (arg1 === undefined) {
     items = [];
   }
-  const found = arr.filter(f119267);
+  const found = arr.filter(f119274);
   let tmp3 = found;
   if (0 !== items.length) {
     const items1 = [];
@@ -65,7 +65,7 @@ export function useConjureQueuedMessages(projectId) {
     if (stateFromStores1 === undefined) {
       items = [];
     }
-    const found = arr.filter(f119267);
+    const found = arr.filter(f119274);
     let tmp3 = found;
     if (0 !== items.length) {
       const items1 = [];

@@ -555,13 +555,13 @@ class GuildSettingsModalChannels extends PureComponent3 {
         let _setTimeout = setTimeout;
         tmp.focusTimer = setTimeout(() => {
           let retry;
-          const f146492 = () => {
+          const f146499 = () => {
             if (typeof retry === "function") {
               const diff = tmp - 1;
               if (retry.pendingFocusId === retry) {
                 if (0 < diff) {
                   const _setTimeout = setTimeout;
-                  retry.focusTimer = setTimeout(f146492, 100);
+                  retry.focusTimer = setTimeout(f146499, 100);
                 }
                 retry.revealPendingRow();
               }
@@ -579,7 +579,7 @@ class GuildSettingsModalChannels extends PureComponent3 {
             let c0 = 10;
             if (pendingFocusId.pendingFocusId === retry) {
               let _setTimeout = setTimeout;
-              pendingFocusId.focusTimer = setTimeout(f146492, 100);
+              pendingFocusId.focusTimer = setTimeout(f146499, 100);
               obj2.revealPendingRow();
             }
           }

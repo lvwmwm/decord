@@ -702,7 +702,7 @@ export default function useGuildsBarGesture() {
         const close = menu.requestClose(-1 === activeIndex.get());
       }
     }
-    setStateShallow({ dragSpecs: "t", overSpecs: "formatToPlainString" });
+    setStateShallow({ dragSpecs: "Fragment", overSpecs: "fileBytes" });
     const value = gestureState.get();
     if (null != value.mode) {
       const obj10 = { mode: null };

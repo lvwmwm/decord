@@ -14,10 +14,10 @@ import size from "module_2" /* 2 */;
 const require = globalThis.__r;
 let _require, dependencyMap;
 
-const f118817 = () => {
+const f118824 = () => {
 
 };
-const f118818 = () => set.delete(projectId);
+const f118825 = () => set.delete(projectId);
 let closure_5 = [];
 const set = new Set();
 let result = size.fileFinishedImporting("modules/conjure/chat/conjureStoredAttachments.tsx");
@@ -37,8 +37,8 @@ export function fetchConjureStoredAttachments(projectId) {
       attachmentId(closure_2_2[3]);
       dispatch(obj);
     });
-    const catchPromise = nextPromise.catch(f118817);
-    catchPromise.finally(f118818);
+    const catchPromise = nextPromise.catch(f118824);
+    catchPromise.finally(f118825);
   }
 }
 export function useConjureStoredAttachments(projectId) {
@@ -82,8 +82,8 @@ export function useConjureStoredAttachment(context, attachmentId) {
           attachmentId(closure_2_2[3]);
           dispatch(obj);
         });
-        const catchPromise = nextPromise.catch(f118817);
-        catchPromise.finally(f118818);
+        const catchPromise = nextPromise.catch(f118824);
+        catchPromise.finally(f118825);
       }
     }
   }, items2);

@@ -18,7 +18,7 @@ import size from "module_2" /* 2 */;
 const require = globalThis.__r;
 let _require;
 
-let closure_8 = { user: "Array", profile: "formatToPlainString", wishlistId: "default", wishlist: null, updatedAt: null, storedUpdatedAt: null, fetching: "0 0 48 9", error: "none" };
+let closure_8 = { user: "Array", profile: "formatToPlainString", wishlistId: "default", wishlist: null, updatedAt: null, storedUpdatedAt: null, fetching: "contain", error: true };
 const result = size.fileFinishedImporting("modules/slayer_storefront/native/useFetchSocialLayerStorefrontEmbedWishlist.tsx");
 
 export function useFetchSocialLayerStorefrontEmbedWishlist(arg0) {

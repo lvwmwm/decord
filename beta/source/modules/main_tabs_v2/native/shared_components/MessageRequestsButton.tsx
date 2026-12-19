@@ -22,17 +22,17 @@ const IconActionButtonDefault = IconActionButton;
 
 let metroImportAll;
 let metroImportDefault;
-const f116269 = () => messageRequestsCount.getMessageRequestsCount();
-const f116270 = () => spamChannelsCount.getSpamChannelsCount();
+const f116276 = () => messageRequestsCount.getMessageRequestsCount();
+const f116277 = () => spamChannelsCount.getSpamChannelsCount();
 function MessageRequestAnimation(color) {
   color = color.color;
   const ref = react.useRef(null);
   const items = [MessageRequestStore];
   const obj = get_initialized;
-  const stateFromStores = obj.useStateFromStores(items, f116269);
+  const stateFromStores = obj.useStateFromStores(items, f116276);
   const items1 = [SpamMessageRequestStore];
   const obj2 = get_initialized;
-  const stateFromStores1 = obj2.useStateFromStores(items1, f116270);
+  const stateFromStores1 = obj2.useStateFromStores(items1, f116277);
   const items2 = [stateFromStores];
   const effect = react.useEffect(() => {
     if (stateFromStores > 0) {
@@ -67,11 +67,11 @@ export default function MessageRequestsButton(alternateVariant) {
   const items = [MessageRequestStore];
   const tmp2 = closure_9();
   const obj = get_initialized;
-  const str = obj.useStateFromStores(items, f116269);
+  const str = obj.useStateFromStores(items, f116276);
   const items1 = [SpamMessageRequestStore];
   const obj2 = get_initialized;
   if (0 === str) {
-    if (0 === obj2.useStateFromStores(items1, f116270)) {
+    if (0 === obj2.useStateFromStores(items1, f116277)) {
       return null;
     }
   }

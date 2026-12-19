@@ -68,7 +68,7 @@ export default function HubEmailConnectionWaitlist(arg0) {
     let closure_1;
     let closure_2;
     let timeout;
-    const f143216 = () => {
+    const f143223 = () => {
       const obj = closure_0(closure_2[10]);
       const obj2 = { ref };
       return obj.setAccessibilityFocus(obj2);
@@ -79,7 +79,7 @@ export default function HubEmailConnectionWaitlist(arg0) {
         let timeout;
         if (null == timeout) {
           const _setTimeout = setTimeout;
-          timeout = setTimeout(f143216, 300);
+          timeout = setTimeout(f143223, 300);
         }
       }
       navigation = navigation.addListener("transitionEnd", (data) => {
@@ -87,7 +87,7 @@ export default function HubEmailConnectionWaitlist(arg0) {
         if (!data.data.closing) {
           if (null == timeout) {
             const _setTimeout = setTimeout;
-            timeout = setTimeout(f143216, 300);
+            timeout = setTimeout(f143223, 300);
           }
         }
       });

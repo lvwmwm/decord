@@ -39,7 +39,7 @@ let c10;
 let closure_12;
 let metroImportAll;
 let unpackModuleId;
-const f81689 = (body) => {
+const f81695 = (body) => {
   let assignments;
   let guild_experiments;
   body = body.body;
@@ -65,12 +65,12 @@ const f81689 = (body) => {
   const obj6 = awaitExperiments;
   obj6.onExperimentsLoaded();
 };
-const f81690 = () => {
+const f81696 = () => {
   c34 = null;
   const obj = Dispatcher;
   obj.dispatch({ type: "EXPERIMENTS_FETCH_FAILURE" });
 };
-const f81691 = () => {
+const f81697 = () => {
   const obj = router_utils;
   obj.transitionTo(constants.REGISTER);
 };
@@ -133,7 +133,7 @@ function fetchFingerprint(arg0) {
           fetchExperiments2;
           tmpResult4 = router_utils;
           const experiments = fetchExperiments(obj3);
-          nextPromise = experiments.then(f81689, f81690);
+          nextPromise = experiments.then(f81695, f81696);
           closure_34 = nextPromise;
         }
         return nextPromise;
@@ -475,7 +475,7 @@ let obj = {
         c27 = true;
         handleLogout();
         const obj4 = Dispatcher;
-        obj4.wait(f81691);
+        obj4.wait(f81697);
       } else {
         const obj3 = { user_id: Storage2.get(user_id_cache) };
         const track = AnalyticsUtilsDefault.track;
@@ -784,7 +784,7 @@ let obj = {
     const fetchExperiments = tmp5.fetchExperiments;
     obj5 = router_utils;
     const experiments = fetchExperiments(obj3);
-    closure_34 = experiments.then(f81689, f81690);
+    closure_34 = experiments.then(f81695, f81696);
   },
   CURRENT_USER_UPDATE: function handleUserUpdate(user) {
     user = user.user;
@@ -799,7 +799,7 @@ let obj = {
     c27 = true;
     handleLogout();
     const obj = Dispatcher;
-    obj.wait(f81691);
+    obj.wait(f81697);
   },
   CLOSE_SUSPENDED_USER: function handleSuspendedUserClosed() {
     c35 = null;

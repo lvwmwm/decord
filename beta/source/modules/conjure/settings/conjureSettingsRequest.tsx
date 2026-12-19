@@ -10,7 +10,7 @@ import size from "module_2" /* 2 */;
 
 let set;
 
-const f118785 = (item) => {
+const f118792 = (item) => {
   let obj2;
   closure_0 = item;
   const schema = closure_0.schema;
@@ -233,7 +233,7 @@ export function conjureSettingsRequestMissingKeys(items, arg1) {
     const _Set1 = new _Set(keys);
     const items1 = [];
     HermesBuiltin.arraySpread(items1, _Set1, 0);
-    items = items1.filter(f118785);
+    items = items1.filter(f118792);
   }
   return items;
 }
@@ -307,7 +307,7 @@ export function conjureSettingsRequestNeeded(request2, settings, saved) {
           const _Set1 = new _Set(keys1);
           const items2 = [];
           HermesBuiltin.arraySpread(items2, _Set1, 0);
-          items1 = items2.filter(f118785);
+          items1 = items2.filter(f118792);
         }
         num3 = 0;
         if (0 !== items1.length) {

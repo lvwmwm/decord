@@ -22,7 +22,7 @@ let frozen;
 let frozen1;
 let map1;
 let memo;
-const f107322 = (item) => {
+const f107329 = (item) => {
   function get() {
     return react_native[item];
   }
@@ -61,7 +61,7 @@ function get() {
   }
   return items;
 }
-const f107342 = () => {
+const f107349 = () => {
   const initialScrollSession = state4.initialScrollSession;
   let kind;
   const tmp = state4;
@@ -92,13 +92,13 @@ const f107342 = () => {
       if (bootstrap1) {
         if (undefined === bootstrap1.frameHandle) {
           const _requestAnimationFrame = requestAnimationFrame;
-          bootstrap1.frameHandle = requestAnimationFrame(f107342);
+          bootstrap1.frameHandle = requestAnimationFrame(f107349);
         }
       }
     }
   }
 };
-const f107343 = () => {
+const f107350 = () => {
   const preservedEndAnchorCorrection = state3.preservedEndAnchorCorrection;
   if (preservedEndAnchorCorrection === obj4) {
     const tmp10 = closure_2_83(closure_0);
@@ -125,7 +125,7 @@ const f107343 = () => {
         state = tmp9.state;
         state.preservedEndAnchorCorrection = obj4;
         const _requestAnimationFrame = requestAnimationFrame;
-        const animationFrame = requestAnimationFrame(f107343);
+        const animationFrame = requestAnimationFrame(f107350);
       }
     }
     state3.preservedEndAnchorCorrection = undefined;
@@ -236,7 +236,7 @@ function StateProvider(children) {
     if (typeof createAnimatedValue === "function") {
       const self = this;
       const self2 = this;
-      const obj = { animatedScrollY: value, columnWrapperStyle: "Date", containerLayoutTriggers: map, contextNum: +closure_18, listeners: map1, mapViewabilityAmountCallbacks: map2, mapViewabilityAmountValues: map3, mapViewabilityCallbacks: map4, mapViewabilityConfigStates: map5, mapViewabilityValues: map6, pendingContainerIds: null, positionListeners: map7, scrollAxisGap: "Position", state: null, values: map8, viewRefs: map9 };
+      const obj = { animatedScrollY: value, columnWrapperStyle: "Date", containerLayoutTriggers: map, contextNum: +closure_18, listeners: map1, mapViewabilityAmountCallbacks: map2, mapViewabilityAmountValues: map3, mapViewabilityCallbacks: map4, mapViewabilityConfigStates: map5, mapViewabilityValues: map6, pendingContainerIds: "Variants and icons", positionListeners: map7, scrollAxisGap: null, state: "your_nitro_plan", values: map8, viewRefs: map9 };
       value = new Animated.Animated.Value(0);
       const _Map = Map;
       const self3 = this;
@@ -3916,7 +3916,7 @@ function rearmBootstrapInitialScroll(context, scroll) {
   if (bootstrap1) {
     if (undefined === bootstrap1.frameHandle) {
       const _requestAnimationFrame = requestAnimationFrame;
-      bootstrap1.frameHandle = requestAnimationFrame(f107342);
+      bootstrap1.frameHandle = requestAnimationFrame(f107349);
     }
   }
   state2 = context.state;
@@ -4363,7 +4363,7 @@ function retargetActiveInitialScrollAtEnd(context) {
       const state2 = context.state;
       state2.preservedEndAnchorCorrection = preservedEndAnchorCorrection;
       const _requestAnimationFrame = requestAnimationFrame;
-      const animationFrame = requestAnimationFrame(f107343);
+      const animationFrame = requestAnimationFrame(f107350);
       flag = true;
     }
     tmp4 = flag;
@@ -6915,7 +6915,7 @@ function flushItemSizeUpdates(state, needsRecalculate) {
                   num17 = bound;
                 } while (num15 < tmp14);
               }
-              let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: true };
+              let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: -1 };
               const length = data.length;
               let _Math4 = Math;
               const bound1 = Math.max(0, tmp141);
@@ -8541,7 +8541,7 @@ function flushItemSizeUpdates(state, needsRecalculate) {
                   num17 = bound;
                 } while (num15 < tmp14);
               }
-              let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: true };
+              let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: -1 };
               const length = data.length;
               let _Math4 = Math;
               const bound1 = Math.max(0, tmp141);
@@ -11049,7 +11049,7 @@ function doInitialAllocateContainers(context) {
                           num17 = bound;
                         } while (num15 < tmp14);
                       }
-                      let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: true };
+                      let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: -1 };
                       const length = data.length;
                       let _Math4 = Math;
                       const bound1 = Math.max(0, tmp141);
@@ -12667,7 +12667,7 @@ function doInitialAllocateContainers(context) {
                         num17 = bound;
                       } while (num15 < tmp14);
                     }
-                    let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: true };
+                    let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: -1 };
                     const length = data.length;
                     let _Math4 = Math;
                     const bound1 = Math.max(0, tmp141);
@@ -13237,7 +13237,7 @@ if (!react) {
   if (react) {
     let _Object2 = Object;
     let keys = Object.keys(react);
-    let item = keys.forEach(f107322);
+    let item = keys.forEach(f107329);
   }
   obj.default = react;
   const _Object3 = Object;
@@ -13254,7 +13254,7 @@ if (!react_native) {
   if (react_native) {
     const _Object5 = Object;
     const keys1 = Object.keys(react_native);
-    const item1 = keys1.forEach(f107322);
+    const item1 = keys1.forEach(f107329);
   }
   obj2.default = react_native;
   const _Object6 = Object;
@@ -13332,12 +13332,12 @@ frozen.memo(function DebugView2() {
   const tmp12 = undefined !== tmp6[6] && tmp6[6];
   const obj3 = getContentSize(context);
   let closure_0 = tmp5(react.useReducer((arg0) => arg0 + 1, 0), 2)[1];
-  const f107389 = () => {
-    f107389();
+  const f107396 = () => {
+    f107396();
   };
   const items2 = [100];
   const effect = react.useEffect(() => {
-    const interval = setInterval(f107389, 100);
+    const interval = setInterval(f107396, 100);
     return () => clearInterval(closure_0);
   }, items2);
   ({ createElement, createElement: createElement2 } = frozen);
@@ -14128,7 +14128,7 @@ let closure_121 = memo(function Container2(id) {
     current = ref1.current;
     let closure_0 = id;
     let closure_1 = context;
-    let f143254;
+    let f143261;
     const itemKey = current.itemKey;
     current.didLayout = true;
     size = arg0;
@@ -14147,7 +14147,7 @@ let closure_121 = memo(function Container2(id) {
     }
     const sizesKnown = state.sizesKnown;
     const value = sizesKnown.get(itemKey);
-    f143254 = () => {
+    f143261 = () => {
 
     };
     const tmp7 = closure_2_27;
@@ -14161,7 +14161,7 @@ let closure_121 = memo(function Container2(id) {
         if (null != measure) {
           measure.call(current2, (arg0, arg1, width, height) => {
             size = { height, width };
-            if (typeof f143254 === "function") {
+            if (typeof f143261 === "function") {
               current.lastSize = size;
               const items = [{ containerId, itemKey, size }];
               const obj = { containerId, itemKey, size };
@@ -16363,7 +16363,7 @@ let items = [
                     num17 = bound;
                   } while (num15 < tmp14);
                 }
-                let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: true };
+                let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: -1 };
                 const length = data.length;
                 let _Math4 = Math;
                 const bound1 = Math.max(0, tmp141);
@@ -17138,7 +17138,7 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, ref) {
   let useWindowScroll;
   let viewOffset;
   let viewabilityConfig;
-  const f107362 = () => {
+  const f107369 = () => {
     fn = undefined && ((arg0, arg1, arg2) => {
       let tmp;
       if (undefined !== arg0) {
@@ -17687,7 +17687,7 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, ref) {
         const _Map = Map;
         let self = this;
         let self2 = this;
-        const obj17 = { averageSizes: {}, columnSpans: [], columns: [], containerItemGenerations: [], containerItemKeys: map, containerItemMetadata: map1, contentInsetOverride: "fileBytes", dataChangeEpoch: false, dataChangeNeedsScrollUpdate: false, didColumnsChange: false, didDataChange: false, didLoad: true, enableScrollForNextCalculateItemsInView: -1, endBuffered: -1, endNoBuffer: "fileBytes", endReachedSnapshot: 285736959, firstFullyOnScreenIndex: 7430402, hasHadNonEmptyData: data.length > 0, idCache: [], idsInView: [], indexByKey: map2, initialScroll: tmp58, initialScrollSession: tmp98, isEndReached: 113, isFirst: 39911680, isStartReached: 115, lastBatchingAction: Date.now(), lastLayout: 0, lastScrollDelta: 7409920, loadStartTime: Date.now(), minIndexSizeChanged: -142, nativeContentInset: -1, nativeMarginTop: 1627546111, pendingDataComparison: 28929, pendingNativeMVCPAdjust: 1096876032, positions: [], props: {}, queuedCalculateItemsInView: 574685185, queuedFullDrawDistancePrewarm: 16777963, refScroller: { current: null }, scroll: -1338425088, scrollAdjustHandler: tmp101, scrollForNextCalculateItemsInView: 89210, scrollHistory: [], scrollLength: tmp88, scrollPending: -1073741476, scrollPrev: 21320038, scrollPrevTime: 29855488, scrollProcessingEnabled: 30329344, scrollTime: 30100480, sizes: map3, sizesKnown: map4, startBuffered: 30350592, startNoBuffer: 30404352, startReachedSnapshot: 29911296, stickyContainerPool: set1, stickyContainers: map5, timeoutAdaptiveRender: 30375680, timeouts: set2, totalSize: 30407168, viewabilityConfigCallbackPairs: 29759488 };
+        const obj17 = { averageSizes: {}, columnSpans: [], columns: [], containerItemGenerations: [], containerItemKeys: map, containerItemMetadata: map1, contentInsetOverride: "fileBytes", dataChangeEpoch: false, dataChangeNeedsScrollUpdate: false, didColumnsChange: false, didDataChange: false, didLoad: true, enableScrollForNextCalculateItemsInView: -1, endBuffered: -1, endNoBuffer: "fileBytes", endReachedSnapshot: 285736959, firstFullyOnScreenIndex: 7430402, hasHadNonEmptyData: data.length > 0, idCache: [], idsInView: [], indexByKey: map2, initialScroll: tmp58, initialScrollSession: tmp98, isEndReached: 113, isFirst: 39911680, isStartReached: 115, lastBatchingAction: Date.now(), lastLayout: 0, lastScrollDelta: 7409920, loadStartTime: Date.now(), minIndexSizeChanged: -142, nativeContentInset: -1, nativeMarginTop: 1627546111, pendingDataComparison: 28929, pendingNativeMVCPAdjust: 1935736832, positions: [], props: {}, queuedCalculateItemsInView: 5, queuedFullDrawDistancePrewarm: 882, refScroller: { current: null }, scroll: 1383022848, scrollAdjustHandler: tmp101, scrollForNextCalculateItemsInView: 1224737040, scrollHistory: [], scrollLength: tmp88, scrollPending: 721420681, scrollPrev: -1862270420, scrollPrevTime: 1392509208, scrollProcessingEnabled: -1879833962, scrollTime: 2118221066, sizes: map3, sizesKnown: map4, startBuffered: 1879048530, startNoBuffer: 1358955069, startReachedSnapshot: -984776301, stickyContainerPool: set1, stickyContainers: map5, timeoutAdaptiveRender: 2063597878, timeouts: set2, totalSize: -1912602176, viewabilityConfigCallbackPairs: -570424851 };
         map = new Map();
         const _Map2 = Map;
         let self3 = this;
@@ -18848,7 +18848,7 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, ref) {
                       num17 = bound;
                     } while (num15 < tmp14);
                   }
-                  let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: true };
+                  let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: -1 };
                   const length = data.length;
                   let _Math4 = Math;
                   const bound1 = Math.max(0, tmp141);
@@ -19615,11 +19615,11 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, ref) {
       dataVersion,
       drawDistance: num,
       estimatedItemSize: num2,
-      getFixedItemSize: snapToIndices.useMemo(f107362, items3),
-      getItemType: snapToIndices.useMemo(f107362, items4),
+      getFixedItemSize: snapToIndices.useMemo(f107369, items3),
+      getItemType: snapToIndices.useMemo(f107369, items4),
       horizontal,
       itemsAreEqual,
-      keyExtractor: snapToIndices.useMemo(f107362, items5),
+      keyExtractor: snapToIndices.useMemo(f107369, items5),
       maintainScrollAtEnd: tmp39,
       maintainScrollAtEndThreshold: num3,
       maintainVisibleContentPosition: obj8,
@@ -19656,7 +19656,7 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, ref) {
       stylePaddingLeft: tmp37,
       stylePaddingRight: tmp38,
       stylePaddingTop: tmp35,
-      useWindowScroll: "mending_heart"
+      useWindowScroll: true
     };
     items3 = [getFixedItemSize];
     items4 = [getItemType];
@@ -19974,7 +19974,7 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, ref) {
               if (bootstrap2) {
                 if (undefined === bootstrap2.frameHandle) {
                   let _requestAnimationFrame = requestAnimationFrame;
-                  bootstrap2.frameHandle = requestAnimationFrame(f107342);
+                  bootstrap2.frameHandle = requestAnimationFrame(f107349);
                 }
               }
             }
@@ -21719,7 +21719,7 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, ref) {
                           num17 = bound;
                         } while (num15 < tmp14);
                       }
-                      let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: true };
+                      let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: -1 };
                       const length = data.length;
                       let _Math4 = Math;
                       const bound1 = Math.max(0, tmp141);
@@ -22357,7 +22357,7 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, ref) {
                             const state3 = tmp2.state;
                             state3.preservedEndAnchorCorrection = obj4;
                             let _requestAnimationFrame = requestAnimationFrame;
-                            let animationFrame = requestAnimationFrame(f107343);
+                            let animationFrame = requestAnimationFrame(f107350);
                           }
                         } else if (scrollingTo2) {
                           const value2 = closure_37.get(state2);
@@ -23627,7 +23627,7 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, ref) {
                     num17 = bound;
                   } while (num15 < tmp14);
                 }
-                let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: true };
+                let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: -1 };
                 const length = data.length;
                 let _Math4 = Math;
                 const bound1 = Math.max(0, tmp141);
@@ -24276,13 +24276,13 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, ref) {
         tmp10.scrollForNextCalculateItemsInView = undefined;
       }
     }, items22);
-    const f107435 = () => {
+    const f107442 = () => {
       const tmp = overrideItemLayout;
       if (!tmp) {
         doInitialAllocateContainers(context);
       }
     };
-    const state1 = obj22.useState(() => f107448());
+    const state1 = obj22.useState(() => f107455());
     const imperativeHandle = obj.useImperativeHandle(ref, () => {
       const t2 = function t() {
         return true;
@@ -24794,14 +24794,14 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, ref) {
         scrollIndexIntoView(arg0) {
           closure_0 = arg0;
           if (typeof runScrollWithPromise === "function") {
-            const f133559 = () => {
+            const f133566 = () => {
               let num;
               if (typeof scrollIndexIntoView === "function") {
                 let flag = false;
                 if (state) {
                   const index = tmp.index;
                   const startNoBuffer = tmp2.startNoBuffer;
-                  const tmp5 = closure_1_3(f133559, closure_1_6);
+                  const tmp5 = closure_1_3(f133566, closure_1_6);
                   if (index < startNoBuffer) {
                     const obj = { index, viewPosition: num };
                     const merged = Object.assign(tmp5);
@@ -24835,7 +24835,7 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, ref) {
                   pendingScrollResolve.call(pendingScrollResolve);
                 }
                 pendingScrollResolve.pendingScrollResolve = pendingScrollResolve;
-                runScrollRequest(sum, pendingScrollResolve, f133565, t);
+                runScrollRequest(sum, pendingScrollResolve, f133572, t);
               } else {
                 throw new TypeError("Trying to call a non-function");
               }
@@ -24850,10 +24850,10 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, ref) {
           item = item.item;
           closure_1 = Object.assign(item, Object.assign({ item: 0 }));
           if (typeof runScrollWithPromise === "function") {
-            const f133560 = () => {
+            const f133567 = () => {
               let num;
               data = props.props.data;
-              const index1 = data.indexOf(f133560);
+              const index1 = data.indexOf(f133567);
               let flag = -1 !== index1;
               if (flag) {
                 const obj = { index: index1 };
@@ -24898,7 +24898,7 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, ref) {
                   pendingScrollResolve.call(pendingScrollResolve);
                 }
                 pendingScrollResolve.pendingScrollResolve = pendingScrollResolve;
-                runScrollRequest(sum, pendingScrollResolve, f133565, t);
+                runScrollRequest(sum, pendingScrollResolve, f133572, t);
               } else {
                 throw new TypeError("Trying to call a non-function");
               }
@@ -24942,8 +24942,8 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, ref) {
             fn = () => isScrollToIndexReady(index.index);
           }
           if (typeof tmp === "function") {
-            const f133562 = () => {
-              closure_3_73(index, f133562);
+            const f133569 = () => {
+              closure_3_73(index, f133569);
               return true;
             };
             if (fn === undefined) {
@@ -24960,7 +24960,7 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, ref) {
                   pendingScrollResolve.call(pendingScrollResolve);
                 }
                 pendingScrollResolve.pendingScrollResolve = pendingScrollResolve;
-                runScrollRequest(sum, pendingScrollResolve, f133565, t);
+                runScrollRequest(sum, pendingScrollResolve, f133572, t);
               } else {
                 throw new TypeError("Trying to call a non-function");
               }
@@ -24975,9 +24975,9 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, ref) {
           item = item.item;
           closure_1 = Object.assign(item, Object.assign({ item: 0 }));
           if (typeof runScrollWithPromise === "function") {
-            const f133564 = () => {
+            const f133571 = () => {
               data = props.props.data;
-              const index = data.indexOf(f133564);
+              const index = data.indexOf(f133571);
               let flag = -1 !== index;
               if (flag) {
                 const obj = { index };
@@ -24999,7 +24999,7 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, ref) {
                   pendingScrollResolve.call(pendingScrollResolve);
                 }
                 pendingScrollResolve.pendingScrollResolve = pendingScrollResolve;
-                runScrollRequest(sum, pendingScrollResolve, f133565, t);
+                runScrollRequest(sum, pendingScrollResolve, f133572, t);
               } else {
                 throw new TypeError("Trying to call a non-function");
               }
@@ -25012,8 +25012,8 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, ref) {
         scrollToOffset(arg0) {
           closure_0 = arg0;
           if (typeof runScrollWithPromise === "function") {
-            const f133565 = () => {
-              closure_3_72(closure_0, f133565);
+            const f133572 = () => {
+              closure_3_72(closure_0, f133572);
               return true;
             };
             const t = t2;
@@ -25028,7 +25028,7 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, ref) {
                   pendingScrollResolve.call(pendingScrollResolve);
                 }
                 pendingScrollResolve.pendingScrollResolve = pendingScrollResolve;
-                runScrollRequest(sum, pendingScrollResolve, f133565, t);
+                runScrollRequest(sum, pendingScrollResolve, f133572, t);
               } else {
                 throw new TypeError("Trying to call a non-function");
               }
@@ -25827,7 +25827,7 @@ export function useViewability(arg0, arg1) {
   let closure_1 = arg1;
   const context = frozen.useContext(redux);
   const context1 = react.useContext(redux2);
-  const f107446 = () => {
+  const f107453 = () => {
     if (containerId) {
       let str = "";
       containerId = containerId.containerId;
@@ -25837,11 +25837,11 @@ export function useViewability(arg0, arg1) {
       mapViewabilityValues = mapViewabilityValues.mapViewabilityValues;
       const value = mapViewabilityValues.get(containerId + str);
       if (value) {
-        f107446(value);
+        f107453(value);
       }
     }
   };
-  const state = react.useState(() => f107448());
+  const state = react.useState(() => f107455());
   const items = [context, arg0, arg1, context1];
   const effect = react.useEffect(() => {
     if (context1) {
@@ -25865,16 +25865,16 @@ export function useViewabilityAmount(arg0) {
   let closure_0 = arg0;
   const context = frozen.useContext(redux);
   const context1 = react.useContext(redux2);
-  const f107448 = () => {
+  const f107455 = () => {
     if (containerId) {
       const mapViewabilityAmountValues = closure_1_1.mapViewabilityAmountValues;
       const value = mapViewabilityAmountValues.get(containerId.containerId);
       if (value) {
-        f107448(value);
+        f107455(value);
       }
     }
   };
-  const state = react.useState(() => f107448());
+  const state = react.useState(() => f107455());
   const items = [context, arg0, context1];
   const effect = react.useEffect(() => {
     if (context1) {

@@ -36,7 +36,7 @@ const result = size.fileFinishedImporting("modules/user_settings/account/native/
 export default function TwoFASetupModal(initialRouteName) {
   let constants;
   let intl;
-  const f113066 = () => {
+  const f113073 = () => {
     let obj4;
     let obj6;
     let totpSecret;
@@ -97,8 +97,8 @@ export default function TwoFASetupModal(initialRouteName) {
   if (LANDING === undefined) {
     LANDING = TwoFAModalSetupSections.LANDING;
   }
-  let obj = { initialRouteName: LANDING, screens: reactDefault(f113066), headerBackTitle: intl.string(intl3.t["13/7kX"]), headerTitleAlign: "center" };
-  reactDefault(f113066);
+  let obj = { initialRouteName: LANDING, screens: reactDefault(f113073), headerBackTitle: intl.string(intl3.t["13/7kX"]), headerTitleAlign: "center" };
+  reactDefault(f113073);
   const Navigator = Navigator2.Navigator;
   intl = intl3.intl;
   return metroRequire(Navigator, obj);

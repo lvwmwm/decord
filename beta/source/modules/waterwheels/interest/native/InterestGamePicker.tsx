@@ -154,8 +154,8 @@ export default function InterestGamePicker(catalog) {
   let tmp90;
   let tmp94;
   let tmp95;
-  const f117077 = (item, index) => item !== first4[index];
-  const f117102 = (arr, index) => {
+  const f117084 = (item, index) => item !== first4[index];
+  const f117109 = (arr, index) => {
     let items;
     let onPress;
     let radius;
@@ -623,8 +623,8 @@ export default function InterestGamePicker(catalog) {
     let tmp68 = memo6.length > 0;
     const tmp67 = tmpResult[1];
     if (tmp68) {
-      tmp68 = memo6.length !== first4.length || memo6.some(f117077);
-      memo6.length !== first4.length || memo6.some(f117077);
+      tmp68 = memo6.length !== first4.length || memo6.some(f117084);
+      memo6.length !== first4.length || memo6.some(f117084);
     }
     if (tmp68) {
       tmp67(memo6);
@@ -1246,14 +1246,14 @@ export default function InterestGamePicker(catalog) {
     items41[2] = tmp108Result4;
     let tmp110Result6 = !tmp55 && !tmp60 && memo3.length > 0 && roundToNearestPixel2Result > 0;
     if (tmp110Result6) {
-      const obj40 = { games: memo3, tileWidth: roundToNearestPixel2Result, columnGap: sum, radius: roundToNearestPixelResult, gridStyle: tmp11.grid, onRevealedChange: setGridRevealed, children: roundToNearestPixel2Result > 0 && memo5.map(f117102) };
+      const obj40 = { games: memo3, tileWidth: roundToNearestPixel2Result, columnGap: sum, radius: roundToNearestPixelResult, gridStyle: tmp11.grid, onRevealedChange: setGridRevealed, children: roundToNearestPixel2Result > 0 && memo5.map(f117109) };
       setGridRevealed = undefined;
       const tmp6Result2 = tmp6(tmp5[47]);
       if (!tmp46) {
         setGridRevealed = tmp6ResultResult.setGridRevealed;
       }
       let str = "browse";
-      roundToNearestPixel2Result > 0 && memo5.map(f117102);
+      roundToNearestPixel2Result > 0 && memo5.map(f117109);
       if (tmp46) {
         str = "search";
       }

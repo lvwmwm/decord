@@ -14,7 +14,7 @@ import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, closure_5, emojiId, emojiName, endMs, volume;
+let _require, closure_5;
 
 function showInvalidFileAlert() {
   let intl2;
@@ -345,6 +345,11 @@ obj = function _readLocalAudioAsDataUrl() {
 };
 obj = function _createSoundboardSound() {
   obj = _asyncToGenerator(async (guildId) => {
+    let emojiId;
+    let emojiName;
+    let endMs;
+    let name;
+    let volume;
     let c7 = 0;
     let c8 = 0;
     const iter = (async (arg0, value) => {
@@ -358,114 +363,69 @@ obj = function _createSoundboardSound() {
       let obj10;
       let obj7;
       let uploadSound;
-      if (c8 === 2) {
-        c8 = 3;
-        throw new TypeError("Generator functions may not be called on executing generators");
-      } else if (tmp3 === 3) {
+      let uri;
+      if (1 === c7) {
         if (arg0 === 1) {
+          c8 = 3;
           throw value;
         } else if (arg0 === 2) {
+          c8 = 3;
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
-        }
-      } else {
-        try {
-          let closure_8;
-          let uri;
-          c8 = 2;
-          if (0 === c7) {
-            if (arg0 === 1) {
-              c8 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c8 = 3;
-              return { value, done: true };
-            } else {
-              let closure_4 = tmp4;
-              closure_5 = tmp;
-              guildId = undefined;
-              name = undefined;
-              volume = undefined;
-              emojiId = undefined;
-              emojiName = undefined;
-              endMs = undefined;
-              ({ guildId: c0, name: c1, volume: c2, emojiId: c3, emojiName: c4, localSource: c5, durationMs: c6, trim: c7 } = closure_0);
-              closure_8 = undefined;
-              uri = undefined;
-              c7 = 1;
-              c8 = 1;
-              return { value: "formatToPlainString", done: null };
+          let obj5 = c7;
+          if (c7 == null) {
+            let tmp14 = null;
+            if (!tmp.isOgg) {
+              obj5 = { startMs: 0, endMs };
+              tmp14 = obj5;
             }
-          } else {
-            if (1 === c7) {
-              if (arg0 === 1) {
-                c8 = 3;
-                throw value;
-              } else if (arg0 === 2) {
-                c8 = 3;
-                return { value, done: true };
-              } else {
-                let obj5 = c7;
-                if (c7 == null) {
-                  let tmp14 = null;
-                  if (!tmp.isOgg) {
-                    obj5 = { startMs: 0, endMs };
-                    tmp14 = obj5;
-                  }
-                  obj5 = tmp14;
-                }
-                closure_8 = obj5;
-                if (null != closure_8) {
-                  c7 = 2;
-                  c8 = 1;
-                  const obj6 = { value: obj7.trimSoundboardAudio(tmp.uri, closure_8), done: false };
-                  obj7 = closure_132_0(closure_132_2[7]);
-                  return obj6;
-                } else {
-                  uri = tmp.uri;
-                }
-              }
-            } else if (2 === c7) {
-              if (arg0 === 1) {
-                c8 = 3;
-                throw value;
-              } else {
-                uri = value;
-                if (arg0 === 2) {
-                  c8 = 3;
-                  return { value, done: true };
-                }
-              }
-            } else if (arg0 === 1) {
-              c8 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c8 = 3;
-              return { value, done: true };
-            } else {
-              obj10.sound = value;
-              obj10.volume = volume;
-              obj10.emojiId = emojiId;
-              obj10.emojiName = emojiName;
-              c8 = 3;
-              obj = { value: uploadSound(obj10), done: true };
-              return obj;
-            }
-            const tmp24 = closure_132_0(closure_132_2[10]);
-            let closure_6 = tmp24;
-            uploadSound = tmp24.uploadSound;
-            obj10 = { guildId, name };
-            c7 = 3;
-            c8 = 1;
-            const obj11 = { value: closure_132_10(uri, "audio/ogg"), done: false };
-            return obj11;
+            obj5 = tmp14;
           }
-        } catch (tmp35) {
-          c8 = 3;
-          throw tmp35;
+          let closure_8 = obj5;
+          if (null != closure_8) {
+            c7 = 2;
+            c8 = 1;
+            const obj6 = { value: obj7.trimSoundboardAudio(tmp.uri, closure_8), done: false };
+            obj7 = closure_132_0(closure_132_2[7]);
+            return obj6;
+          } else {
+            uri = tmp.uri;
+          }
         }
+      } else if (2 === c7) {
+        if (arg0 === 1) {
+          c8 = 3;
+          throw value;
+        } else {
+          uri = value;
+          if (arg0 === 2) {
+            c8 = 3;
+            return { value, done: true };
+          }
+        }
+      } else if (arg0 === 1) {
+        c8 = 3;
+        throw value;
+      } else if (arg0 === 2) {
+        c8 = 3;
+        return { value, done: true };
+      } else {
+        obj10.sound = value;
+        obj10.volume = volume;
+        obj10.emojiId = emojiId;
+        obj10.emojiName = emojiName;
+        c8 = 3;
+        obj = { value: uploadSound(obj10), done: true };
+        return obj;
       }
+      const tmp24 = closure_132_0(closure_132_2[10]);
+      let closure_6 = tmp24;
+      uploadSound = tmp24.uploadSound;
+      obj10 = { guildId, name };
+      await closure_132_10(uri, "audio/ogg");
+      closure_5 = tmp;
+      ({ guildId: c0, name: c1, volume: c2, emojiId: c3, emojiName: c4, localSource: c5, durationMs: c6, trim: c7 } = closure_0);
+      return "formatToPlainString";
     })();
     iter.next();
     return iter;

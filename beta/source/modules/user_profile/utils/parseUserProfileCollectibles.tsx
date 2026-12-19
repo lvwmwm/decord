@@ -21,7 +21,7 @@ export default function parseUserProfileCollectibles(collectibles) {
     collectibles1 = collectibles.collectibles;
   }
   if (null == collectibles1) {
-    return { collectibles: "t", profileEffect: "code", profileFrame: "applicationId" };
+    return { collectibles: "guild", profileEffect: "round", profileFrame: "httpServerLocation" };
   } else {
     const items = [];
     collectibles = collectibles.collectibles;

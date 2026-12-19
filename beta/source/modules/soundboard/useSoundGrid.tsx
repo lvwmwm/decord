@@ -456,7 +456,7 @@ export default function useSoundGrid(guild_id) {
 };
 export function addNitroPremiumSoundsSection(arr, arr2, arg2) {
   let obj2;
-  const f117728 = (categoryInfo) => categoryInfo.categoryInfo.type === FAVORITES;
+  const f117735 = (categoryInfo) => categoryInfo.categoryInfo.type === FAVORITES;
   if (0 === arr2.length) {
     return arr;
   } else {
@@ -474,15 +474,15 @@ export function addNitroPremiumSoundsSection(arr, arr2, arg2) {
     const tmp16 = require;
     if (arg2) {
       const FREQUENTLY_USED = SoundboardSoundGridSectionType.FREQUENTLY_USED;
-      let found = arr.find(f117728);
+      let found = arr.find(f117735);
       if (found == null) {
         const FAVORITES = tmp16(6747).SoundboardSoundGridSectionType.FAVORITES;
-        found = arr.find(f117728);
+        found = arr.find(f117735);
       }
       found1 = found;
     } else {
       const DEFAULTS = SoundboardSoundGridSectionType.DEFAULTS;
-      found1 = arr.find(f117728);
+      found1 = arr.find(f117735);
     }
     if (null == found1) {
       let tmp11 = arr;

@@ -19,12 +19,12 @@ const require = globalThis.__r;
 
 let tmp;
 const CollectiblesUtils = tmp(8364);
-const f98078 = (variants) => {
+const f98085 = (variants) => {
   let everyResult;
   const obj = closure_1_0(closure_1_2[6]);
   if (obj.getIsVariantProduct(variants)) {
     variants = variants.variants;
-    everyResult = variants.every(f98078);
+    everyResult = variants.every(f98085);
   } else {
     const googleSkuIds = variants.googleSkuIds;
     let tmp5;
@@ -52,7 +52,7 @@ function hasAtLeastOneGPlaySynced(nextResult) {
     let obj = CollectiblesProductUtils;
     if (obj.getIsVariantProduct(variants)) {
       variants = variants.variants;
-      everyResult = variants.every(f98078);
+      everyResult = variants.every(f98085);
     } else {
       const tmp2 = importDefault;
       const tmp3 = require("IAPStore");
@@ -219,7 +219,7 @@ export function isGPlaySynced(variants) {
   const obj = CollectiblesProductUtils;
   if (obj.getIsVariantProduct(variants)) {
     variants = variants.variants;
-    return variants.every(f98078);
+    return variants.every(f98085);
   } else {
     const googleSkuIds = variants.googleSkuIds;
     let tmp5;

@@ -1377,15 +1377,15 @@ function generateCheck(write, varCounter, innerType, arg3, flag) {
     }
     return arg3;
   }
-  const f134285 = () => _zod._zod.def.defaultValue;
-  const f134286 = (write) => {
+  const f134292 = () => _zod._zod.def.defaultValue;
+  const f134293 = (write) => {
     write.write("" + text7 + " = " + closure_6 + "(" + closure_5 + "());");
   };
-  const f134287 = (write) => {
+  const f134294 = (write) => {
     const tmp = generateCheck(write, closure_0, def8.innerType, closure_2);
     write.write("" + text7 + " = " + tmp + " === undefined ? " + closure_6 + "(" + closure_5 + "()) : " + tmp + ";");
   };
-  const f134288 = (write) => {
+  const f134295 = (write) => {
     write.write("" + text7 + " = " + generateCheck(write, closure_0, def8.innerType, closure_2) + ";");
   };
   function generateDiscriminatedUnionCheck(write, varCounter, def7, arg3) {
@@ -1968,7 +1968,7 @@ function generateCheck(write, varCounter, innerType, arg3, flag) {
         let _Object = Object;
         ownPropertyDescriptor = Object.getOwnPropertyDescriptor(innerType._zod.def, "defaultValue");
         if (ownPropertyDescriptor) {
-          fn2 = f134285;
+          fn2 = f134292;
         }
         if ("prefault" === innerType._zod.def.type) {
           if (fn2) {
@@ -2007,10 +2007,10 @@ function generateCheck(write, varCounter, innerType, arg3, flag) {
             let _HermesInternal44 = HermesInternal;
             combined3 = "if (" + arg3 + " === undefined) {";
             write5(combined3);
-            fn4 = f134286;
+            fn4 = f134293;
             write.indented(fn4);
             write.write("} else {");
-            fn5 = f134287;
+            fn5 = f134294;
             write.indented(fn5);
             write.write("}");
             tmp243 = text7;
@@ -2023,7 +2023,7 @@ function generateCheck(write, varCounter, innerType, arg3, flag) {
             let _HermesInternal42 = HermesInternal;
             combined5 = "if (" + arg3 + " !== undefined) {";
             write3(combined5);
-            fn3 = f134288;
+            fn3 = f134295;
             write.indented(fn3);
             write.write("}");
             tmp243 = text7;
@@ -2041,7 +2041,7 @@ function generateCheck(write, varCounter, innerType, arg3, flag) {
         let _Object = Object;
         ownPropertyDescriptor = Object.getOwnPropertyDescriptor(innerType._zod.def, "defaultValue");
         if (ownPropertyDescriptor) {
-          fn2 = f134285;
+          fn2 = f134292;
         }
         if ("prefault" === innerType._zod.def.type) {
           if (fn2) {
@@ -2080,10 +2080,10 @@ function generateCheck(write, varCounter, innerType, arg3, flag) {
             let _HermesInternal44 = HermesInternal;
             combined3 = "if (" + arg3 + " === undefined) {";
             write5(combined3);
-            fn4 = f134286;
+            fn4 = f134293;
             write.indented(fn4);
             write.write("} else {");
-            fn5 = f134287;
+            fn5 = f134294;
             write.indented(fn5);
             write.write("}");
             tmp243 = text7;
@@ -2096,7 +2096,7 @@ function generateCheck(write, varCounter, innerType, arg3, flag) {
             let _HermesInternal42 = HermesInternal;
             combined5 = "if (" + arg3 + " !== undefined) {";
             write3(combined5);
-            fn3 = f134288;
+            fn3 = f134295;
             write.indented(fn3);
             write.write("}");
             tmp243 = text7;

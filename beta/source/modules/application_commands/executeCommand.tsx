@@ -142,7 +142,7 @@ let obj = function _executeCommand() {
               let closure_36;
               c15 = 1;
               c16 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "formatToPlainString", done: true };
             }
           } else {
             if (1 === tmp4) {

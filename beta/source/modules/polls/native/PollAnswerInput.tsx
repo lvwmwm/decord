@@ -239,13 +239,13 @@ export default function PollAnswerInput(answer) {
     submitBehavior: "submit",
     style: tmp.pollAnswerTextInput,
     selectionColor: "code",
-    textContentType: "BRAINTREE_POPUP_BRIDGE_CALLBACK",
+    textContentType: true,
     accessibilityLabel: intl2.formatToPlainString(answer(channelId[11]).t["3+V8G9"], obj6),
     accessibilityHint: formatToPlainStringResult,
     maxLength,
-    returnKeyType: null,
-    required: 8,
-    autoCorrect: 40,
+    returnKeyType: false,
+    required: false,
+    autoCorrect: false,
     "aria-invalid": error
   };
   const FormInput = tmp9(tmp10[22]).FormInput;

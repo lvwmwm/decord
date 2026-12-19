@@ -1259,7 +1259,7 @@ function createMessageContent(message) {
       }
       applicationIconSource = author.getAvatarSource(undefined);
     }
-    parseMessageMarkupResult = { content: "String", hasSpoilerEmbeds: "None", hasBailedAst: "none" };
+    parseMessageMarkupResult = { content: "String", hasSpoilerEmbeds: "people_holding_hands_tone1_tone2", hasBailedAst: "people_holding_hands_light_skin_tone_medium_light_skin_tone" };
   }
 }
 const processColor = react_native.processColor;

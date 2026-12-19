@@ -89,7 +89,7 @@ export default function SoundboardRecordSoundActionSheet(guildId) {
   let t2;
   let tmp29Result2;
   let tmp5;
-  const f123220 = () => {
+  const f123227 = () => {
     if ("idle" === first3.status) {
       first3.start();
     } else {
@@ -401,8 +401,8 @@ export default function SoundboardRecordSoundActionSheet(guildId) {
   let t = guildId(1113).t;
   const stringResult = string("idle" !== tmp5 ? t.hHBkuG : t["/VJ/Sp"]);
   let tmp27 = tmp26;
-  ({ accessibilityActions, onAccessibilityAction } = tmp2(9242)(f123220, stringResult));
-  tmp2(9242)(f123220, stringResult);
+  ({ accessibilityActions, onAccessibilityAction } = tmp2(9242)(f123227, stringResult));
+  tmp2(9242)(f123227, stringResult);
   if ("recording" === tmp5) {
     tmp27 = first2;
   }

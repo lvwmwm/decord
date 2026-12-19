@@ -18,7 +18,7 @@ let obj12;
 let obj13;
 let obj14;
 let tmp22;
-const f103694 = (arg0, arg1, str) => {
+const f103701 = (arg0, arg1, str) => {
   let tmp = arg1;
   if (!tmp) {
     let tmp7;
@@ -712,7 +712,7 @@ function unescapeMd(arr) {
 function unescapeAll(arr) {
   let replaced;
   if (arr.indexOf("\\") >= 0) {
-    replaced = arr.replace(regExp, f103694);
+    replaced = arr.replace(regExp, f103701);
   } else {
     replaced = arr;
   }
@@ -1296,7 +1296,7 @@ function parseLinkDestination(str, arg1, arg2) {
           let substr = str.slice(arg1 + 1, sum);
           let str3 = "\\";
           if (substr.indexOf("\\") >= 0) {
-            replaced = substr.replace(regExp, f103694);
+            replaced = substr.replace(regExp, f103701);
           } else {
             let str4 = "&";
             replaced = substr;
@@ -1394,7 +1394,7 @@ function parseLinkDestination(str, arg1, arg2) {
       let replaced1;
       const substr1 = str.slice(arg1, tmp2);
       if (substr1.indexOf("\\") >= 0) {
-        replaced1 = substr1.replace(regExp, f103694);
+        replaced1 = substr1.replace(regExp, f103701);
       } else {
         replaced1 = substr1;
       }
@@ -1455,7 +1455,7 @@ function parseLinkTitle(str, arg1, arg2, arg3) {
     const str3 = obj.str;
     const substr = str.slice(sum, sum3);
     if (substr.indexOf("\\") >= 0) {
-      replaced = substr.replace(regExp, f103694);
+      replaced = substr.replace(regExp, f103701);
     } else {
       replaced = substr;
     }
@@ -1466,7 +1466,7 @@ function parseLinkTitle(str, arg1, arg2, arg3) {
   str = obj.str;
   const substr1 = str.slice(sum, tmp4);
   if (substr1.indexOf("\\") >= 0) {
-    replaced1 = substr1.replace(regExp, f103694);
+    replaced1 = substr1.replace(regExp, f103701);
   } else {
     replaced1 = substr1;
   }
@@ -2521,7 +2521,7 @@ let closure_53 = {
       const info = obj.info;
       if (info.indexOf("\\") >= 0) {
         let tmp = regExp;
-        str4 = info.replace(regExp, f103694);
+        str4 = info.replace(regExp, f103701);
       } else {
         str4 = info;
       }

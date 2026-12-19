@@ -1,7 +1,7 @@
 // Module ID: 8329
 // Function ID: 8330
 // Name: in_app_reports/ReportUtils
-// Dependencies: [5, 19, 5765, 5449, 1071, 8010, 1287, 8328, 8026, 8033, 8015, 572, 8324, 38, 5621, 2]
+// Dependencies: [5, 19, 5765, 5449, 1071, 8010, 1287, 8328, 8026, 8033, 8015, 572, 8325, 38, 5621, 2]
 // Exports: areRequiredElementsUnfilled, fetchUrfCapabilities, getDsaExperiment, getModeratorReportEndpointSafely, getReportMenuForModeratorReport, getUnauthenticatedReportMenu, sendUnauthenticatedReportPincode, showInAppReportsFeedbackModal, submitHeadlessReport, submitReport, submitReportSecondLook, submitUnauthenticatedReport, trackCloseReportModalAnalytics, useTrackSettingsUpsellsAction, verifyUnauthenticatedReport
 
 // Module 8329 (in_app_reports/ReportUtils)
@@ -12,7 +12,7 @@ import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5621 */;
 import Constants2 from "Constants" /* 8010 */;
 import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8015 */;
 import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 8026 */;
-import MenuTypes from "MenuTypes" /* 8324 */;
+import MenuTypes from "MenuTypes" /* 8325 */;
 import ReportMenuType from "ReportMenuType" /* 8328 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -342,7 +342,7 @@ function genSubmitData(version, name, arr, email_token) {
   if (str == null) {
     str = "en";
   }
-  let obj2 = { channel_id: "color", message_id: "useRef", stage_instance_id: "colors", guild_id: "useSharedValue", guild_scheduled_event_id: "colors", user_id: "loadJsonAsset", email_token: "rejectWithError", application_id: "marginBottom", entrypoint: "container", widget_id: "paddingBottom" };
+  let obj2 = { channel_id: "color", message_id: "props", stage_instance_id: "colors", guild_id: "prototype", guild_scheduled_event_id: "colors", user_id: "channelId", email_token: "fork", application_id: "useState", entrypoint: "container", widget_id: "theme" };
   const tmp = require;
   let tmp2 = dependencyMap;
   if (name.name !== MenuTypes.ReportNames.MESSAGE) {
@@ -358,7 +358,7 @@ function genSubmitData(version, name, arr, email_token) {
           } else if (name.name === MenuTypes.ReportNames.VOICE_CALL) {
             const record = name.record;
             const id3 = record.id;
-            const obj6 = { name: name.name, channel_id: id3, guild_id: guild_id3, media_session_id: tmp64 };
+            const obj6 = { name: name.name, channel_id: id3, guild_id: guild_id3, media_session_id: tmp64, location: name.location };
             guild_id3 = record.guild_id;
             let merged2 = Object.assign(obj);
             const merged3 = Object.assign(obj2);
@@ -510,8 +510,8 @@ export function submitReport(language, name, arr) {
         str2 = "en";
       }
       let tmp14 = null;
-      if (name.name === tmp4(8324).ModeratorReportNames.MESSAGE) {
-        let obj2 = { channel_id: "t", message_id: "code", guild_id: "applicationId" };
+      if (name.name === tmp4(8325).ModeratorReportNames.MESSAGE) {
+        let obj2 = { channel_id: "guild", message_id: "round", guild_id: "httpServerLocation" };
         obj4 = { name: name.name, channel_id, message_id: id };
         ({ channel_id, id } = name.record);
         let merged = Object.assign(obj);
@@ -526,7 +526,7 @@ export function submitReport(language, name, arr) {
       const _HermesInternal2 = HermesInternal;
       const hasItem = REPORT_TO_MOD2.has(name.name);
       tmp22(hasItem, "Invalid report type " + name.name);
-      if (name.name === tmp4(8324).ModeratorReportNames.MESSAGE) {
+      if (name.name === tmp4(8325).ModeratorReportNames.MESSAGE) {
         const request = { url: closure_8.SUBMIT_MODERATOR_MESSAGE_REPORT(name.record.channel_id, name.record.id), body: tmp14, rejectWithError: false };
         const post2Result = post2(request);
         nextPromise = post2Result.then((result) => {
@@ -569,7 +569,7 @@ export function submitReport(language, name, arr) {
       SUBMIT_REPORT_MENU = closure_8.SUBMIT_REPORT_MENU;
       let _Object = Object;
       const tmp8 = _modDef38;
-      const values = Object.values(tmp4(8324).ReportNames);
+      const values = Object.values(tmp4(8325).ReportNames);
       const _HermesInternal = HermesInternal;
       const hasItem1 = values.includes(name);
       tmp8(hasItem1, "Invalid report type " + name.name);
@@ -652,11 +652,11 @@ export function getModeratorReportEndpointSafely(name) {
     throw error;
   }
 }
-export function trackCloseReportModalAnalytics(name, c14, report_id) {
+export function trackCloseReportModalAnalytics(name, c14, report_id, c8) {
   let id;
   let id1;
   let id3;
-  obj = { report_type: name.name, report_id, navigation_history: c14, message_id: id, stage_instance_id: id1, guild_scheduled_event_id: id3, guild_id: null, channel_id: null, application_id: null };
+  obj = { report_type: name.name, report_id, navigation_history: c14, message_id: id, stage_instance_id: id1, guild_scheduled_event_id: id3, guild_id: null, channel_id: null, application_id: null, media_session_id: null };
   const trackWithMetadata = AppAnalyticsUtilsDefault.trackWithMetadata;
   const IAR_MODAL_CLOSE = metroImportDefault.IAR_MODAL_CLOSE;
   AppAnalyticsUtilsDefault;
@@ -695,6 +695,7 @@ export function trackCloseReportModalAnalytics(name, c14, report_id) {
       id4 = name.record.id;
     }
     obj.application_id = id4;
+    obj.media_session_id = c8;
     trackWithMetadata(IAR_MODAL_CLOSE, obj);
   }
   id2 = name.record.id;

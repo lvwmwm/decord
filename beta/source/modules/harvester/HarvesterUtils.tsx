@@ -48,16 +48,16 @@ export function useRequestHarvestStatus() {
   let obj6;
   let ref;
   let tmp3;
-  const f113241 = () => Date.now();
+  const f113248 = () => Date.now();
   const items = [UserStore];
   const obj = get_initialized;
   const stateFromStores = obj.useStateFromStores(items, () => currentUser.getCurrentUser());
   const items1 = [DataHarvestStore];
   const obj3 = get_initialized;
   const stateFromStores1 = obj3.useStateFromStores(items1, () => harvestType.harvestType);
-  [tmp3, require] = react.useState(f113241);
+  [tmp3, require] = react.useState(f113248);
   let sum = tmp3;
-  _slicedToArray(react.useState(f113241), 2);
+  _slicedToArray(react.useState(f113248), 2);
   if (null != stateFromStores1) {
     const _Date = Date;
     const self = this;

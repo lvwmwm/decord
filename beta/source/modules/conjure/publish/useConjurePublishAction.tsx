@@ -32,7 +32,7 @@ let _require;
 
 let closure_12;
 let map1;
-const f100468 = () => {
+const f100475 = () => {
 
 };
 function approvalPending(projectId) {
@@ -553,7 +553,7 @@ obj = function _startPublish() {
                       closure_1_0(closure_1_2[26]);
                       const tmp2Result5 = closure_1_0(closure_1_2[14]);
                       const profile = fetchProfile(tmp2Result5.conjureProductionBotUserId(closure_4), { withMutualGuilds: true });
-                      profile.catch(f100468);
+                      profile.catch(f100475);
                     }
                     const tmp2Result6 = closure_1_0(closure_1_2[24]);
                     result = tmp2Result6.refreshPublishedProject(tmp6, { isPreview: false });
@@ -770,7 +770,7 @@ obj = function _runConjurePublishAction() {
               closure_9 = undefined;
               c10 = 1;
               c11 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "formatToPlainString", done: true };
             }
           } else {
             if (1 === c10) {
@@ -1003,15 +1003,15 @@ obj = function _continuePublish() {
             if (!projectPublishing.isProjectPublishing(closure_0)) {
               if ("consent_then_publish" === tmp53.intent) {
                 const requestConsent = platform.requestConsent;
-                let f142587 = requestConsent;
+                let f142594 = requestConsent;
                 if (requestConsent == null) {
-                  f142587 = (arg0) => closure_2_20(arg0, closure_1_4);
+                  f142594 = (arg0) => closure_2_20(arg0, closure_1_4);
                 }
                 set.add(closure_0);
                 c8 = 2;
                 c9 = 3;
                 c10 = 1;
-                const obj4 = { value: f142587(closure_0), done: false };
+                const obj4 = { value: f142594(closure_0), done: false };
                 return obj4;
               } else {
                 closure_7 = closure_134_19(closure_0, c4);
@@ -1392,7 +1392,7 @@ export default function useConjurePublishAction(arg0, arg1) {
       UserActionCreators;
       const obj2 = conjureAppInServer;
       const profile = fetchProfile(obj2.conjureProductionBotUserId(tmp), { withMutualGuilds: true });
-      profile.catch(f100468);
+      profile.catch(f100475);
     }
   }, items3);
   let application_id;

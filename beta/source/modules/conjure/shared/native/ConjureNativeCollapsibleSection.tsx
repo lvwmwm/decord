@@ -64,7 +64,7 @@ export default function ConjureNativeCollapsibleSection(showHeader) {
   let tmp26;
   let tmp27;
   let tmp28;
-  const f119545 = () => onToggleExpanded;
+  const f119552 = () => onToggleExpanded;
   let flag = showHeader.showHeader;
   ({ title, meta } = showHeader);
   if (flag === undefined) {
@@ -113,8 +113,8 @@ export default function ConjureNativeCollapsibleSection(showHeader) {
       closure_5(false);
     }
   }, []);
-  const first1 = sharedValue1(react.useState(f119545), 2)[0];
-  const tmp12 = sharedValue1(react.useState(f119545), 2);
+  const first1 = sharedValue1(react.useState(f119552), 2)[0];
+  const tmp12 = sharedValue1(react.useState(f119552), 2);
   if (first1 !== onToggleExpanded) {
     tmp14(() => onToggleExpanded);
     tmp10(false);

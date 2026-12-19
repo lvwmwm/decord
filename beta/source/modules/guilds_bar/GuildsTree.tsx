@@ -199,7 +199,7 @@ class GuildsTree {
   sortedGuildNodes() {
     let constants;
     let items1;
-    const f127980 = (type) => {
+    const f127987 = (type) => {
       let items1;
       if (type.type === constants.GUILD) {
         const items = [type];
@@ -208,7 +208,7 @@ class GuildsTree {
         items1 = [];
       } else {
         const children = type.children;
-        const mapped = children.map(f127980);
+        const mapped = children.map(f127987);
         items1 = mapped.flat();
       }
       return items1;
@@ -221,7 +221,7 @@ class GuildsTree {
       items1 = [];
     } else {
       let children = root.children;
-      let mapped = children.map(f127980);
+      let mapped = children.map(f127987);
       items1 = mapped.flat();
     }
     return items1;

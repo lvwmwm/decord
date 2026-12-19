@@ -57,7 +57,7 @@ export default function useDiscountOffer(arg0, arg1) {
   }
   const items2 = [null != arg0 && tmp5[0] === arg0, stateFromStores];
   const effect = obj3.useEffect(function() {
-    const f141939 = () => {
+    const f141946 = () => {
       const tmp = closure_3;
       if (!tmp) {
         const tmp2 = stateFromStores;
@@ -79,7 +79,7 @@ export default function useDiscountOffer(arg0, arg1) {
         }
         const obj2 = timeout;
         if (timeout != null) {
-          obj2.start(num, f141939);
+          obj2.start(num, f141946);
         }
       }
     };
@@ -105,7 +105,7 @@ export default function useDiscountOffer(arg0, arg1) {
           let time = expiresAt.getTime();
           num = time - Date.now();
         }
-        timeout.start(num, f141939);
+        timeout.start(num, f141946);
       }
       return () => timeout.stop();
     }

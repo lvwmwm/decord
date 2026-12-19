@@ -38,7 +38,7 @@ const tmp3 = new LoggerDefault("CallTransferManager");
 let closure_13 = tmp3;
 class CallTransferManager extends AutomaticLifecycleManager {
   constructor() {
-    const f139131 = async (arg0, value) => {
+    const f139138 = async (arg0, value) => {
       closure_0 = arg0;
       if (c6 === 2) {
         c6 = 3;
@@ -113,23 +113,23 @@ class CallTransferManager extends AutomaticLifecycleManager {
     applyArgumentsResult.watchedStreamCarryTimeout = timeout;
     applyArgumentsResult.askedDeviceInfoSessionIds = new Set();
     let obj = { POST_CONNECTION_OPEN, VOICE_STATE_UPDATES: POST_CONNECTION_OPEN, PASSIVE_UPDATE_V2: POST_CONNECTION_OPEN, REMOTE_COMMAND_RECEIVED: POST_CONNECTION_OPEN, CALL_TRANSFER_WATCHED_STREAM_REQUESTED: POST_CONNECTION_OPEN, RTC_CONNECTION_STATE: POST_CONNECTION_OPEN };
-    const f122442 = () => {
-      const askedDeviceInfoSessionIds = f122442.askedDeviceInfoSessionIds;
+    const f122449 = () => {
+      const askedDeviceInfoSessionIds = f122449.askedDeviceInfoSessionIds;
       askedDeviceInfoSessionIds.clear();
-      f122442.queryOtherDeviceInfo();
+      f122449.queryOtherDeviceInfo();
     };
     new Set();
-    _asyncToGenerator(f139131);
-    const f122443 = (arg0) => f122443.handleVoiceStateUpdates(arg0);
-    _asyncToGenerator(f139131);
-    const f122444 = (arg0) => f122444.handleVoiceStateUpdates(arg0);
-    _asyncToGenerator(f139131);
-    const f122445 = (payload) => f122445.handleRemoteCommandReceived(payload);
-    _asyncToGenerator(f139131);
-    const f122446 = (sessionId) => f122446.handleWatchedStreamRequested(sessionId);
-    _asyncToGenerator(f139131);
-    const f122447 = (arg0) => f122447.handleRTCConnectionState(arg0);
-    _asyncToGenerator(f139131);
+    _asyncToGenerator(f139138);
+    const f122450 = (arg0) => f122450.handleVoiceStateUpdates(arg0);
+    _asyncToGenerator(f139138);
+    const f122451 = (arg0) => f122451.handleVoiceStateUpdates(arg0);
+    _asyncToGenerator(f139138);
+    const f122452 = (payload) => f122452.handleRemoteCommandReceived(payload);
+    _asyncToGenerator(f139138);
+    const f122453 = (sessionId) => f122453.handleWatchedStreamRequested(sessionId);
+    _asyncToGenerator(f139138);
+    const f122454 = (arg0) => f122454.handleRTCConnectionState(arg0);
+    _asyncToGenerator(f139138);
     applyArgumentsResult.actions = obj;
     let closure_0 = _asyncToGenerator(async (arg0, value) => {
       let closure_4;
@@ -220,7 +220,7 @@ class CallTransferManager extends AutomaticLifecycleManager {
               stream_key = undefined;
               c6 = 1;
               c7 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === tmp4) {
             if (arg0 === 1) {
