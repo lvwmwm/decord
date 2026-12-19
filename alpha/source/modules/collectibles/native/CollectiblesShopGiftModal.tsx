@@ -1,31 +1,31 @@
-// Module ID: 14094
-// Function ID: 14095
+// Module ID: 14162
+// Function ID: 14163
 // Name: CollectiblesShopGiftModal
-// Dependencies: [19, 17, 8450, 1071, 1082, 21, 8836, 1382, 2195, 14095, 14093, 10680, 10670, 10684, 14096, 14099, 7464, 1114, 6980, 1189, 11678, 9012, 8892, 504, 9683, 7762, 7789, 2161, 8449, 10683, 2]
+// Dependencies: [19, 17, 8422, 1071, 1082, 21, 8808, 1382, 2195, 14163, 14161, 10653, 10643, 10657, 14164, 14167, 7436, 1114, 6952, 1189, 11832, 8984, 8864, 504, 9655, 7734, 7761, 2161, 8421, 10656, 2]
 // Exports: default
 
-// Module 14094 (CollectiblesShopGiftModal)
+// Module 14162 (CollectiblesShopGiftModal)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
 import intl2 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
 import StringUtils from "StringUtils" /* 2161 */;
-import NavigatorHeader from "NavigatorHeader" /* 6980 */;
-import Navigator2 from "Navigator" /* 7464 */;
-import NoResults from "NoResults" /* 11678 */;
-import openGiftModal from "openGiftModal" /* 14093 */;
-import CollectiblesShopCheckoutDetailsDefault from "CollectiblesShopCheckoutDetails" /* 14096 */;
-import CollectiblesShopGiftPurchaseSectionDefault from "CollectiblesShopGiftPurchaseSection" /* 14099 */;
+import NavigatorHeader from "NavigatorHeader" /* 6952 */;
+import Navigator2 from "Navigator" /* 7436 */;
+import NoResults from "NoResults" /* 11832 */;
+import openGiftModal from "openGiftModal" /* 14161 */;
+import CollectiblesShopCheckoutDetailsDefault from "CollectiblesShopCheckoutDetails" /* 14164 */;
+import CollectiblesShopGiftPurchaseSectionDefault from "CollectiblesShopGiftPurchaseSection" /* 14167 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8450 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8422 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
 let hasOwnProperty;
 let tmp;
-const CollectiblesActionCreators = tmp(8449);
+const CollectiblesActionCreators = tmp(8421);
 function CollectiblesShopGiftModalContent(product) {
   let GOOGLE;
   let analyticsLocations;
@@ -136,13 +136,13 @@ export default function CollectiblesShopGiftModal(skuId) {
   const items = [CollectiblesCategoryStore];
   const items1 = [skuId];
   const stateFromStores = obj.useStateFromStores(items, () => CollectiblesCategoryStore.getProduct(skuId), items1);
-  const obj2 = skuId(9683);
+  const obj2 = skuId(9655);
   const obj3 = { needsCategory: false, seedCategoryStore: true, shouldFetchProduct: null == stateFromStores };
   const state = obj2.useCollectiblesShopProduct(skuId, obj3).state;
   const items2 = [];
-  const tmp7 = skuId1(7762);
+  const tmp7 = skuId1(7734);
   const arraySpreadResult = HermesBuiltin.arraySpread(items2, analyticsLocations, 0);
-  items2[arraySpreadResult] = skuId1(7789).COLLECTIBLES_MOBILE_GIFT_MODAL;
+  items2[arraySpreadResult] = skuId1(7761).COLLECTIBLES_MOBILE_GIFT_MODAL;
   const tmp6 = skuId1;
   skuId1 = undefined;
   const analyticsLocations2 = tmp7(items2).analyticsLocations;
@@ -159,7 +159,7 @@ export default function CollectiblesShopGiftModal(skuId) {
       tmp16Result = tmp16(CollectiblesShopGiftModalContent, obj5);
     } else {
       const obj6 = { onDismiss: onGiftModalDismiss, title: intl.string(tmp3(1114).t["JCFN/y"]) };
-      const tmp6Result = tmp6(10683);
+      const tmp6Result = tmp6(10656);
       intl = tmp3(1114).intl;
       tmp16Result = tmp16(tmp6Result, obj6);
     }

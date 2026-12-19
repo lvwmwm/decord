@@ -1,17 +1,17 @@
-// Module ID: 10620
-// Function ID: 10621
+// Module ID: 10593
+// Function ID: 10594
 // Name: PremiumGiftCountdownBadge
-// Dependencies: [19, 17, 21, 5327, 575, 1382, 5855, 2]
+// Dependencies: [19, 17, 21, 5299, 575, 1382, 5827, 2]
 // Exports: default
 
-// Module 10620 (PremiumGiftCountdownBadge)
+// Module 10593 (PremiumGiftCountdownBadge)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import Text_Text from "Text/Text" /* 5855 */;
+import Text_Text from "Text/Text" /* 5827 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

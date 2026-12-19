@@ -1,33 +1,33 @@
-// Module ID: 12197
-// Function ID: 12198
+// Module ID: 12350
+// Function ID: 12351
 // Name: StreamActionCreators
-// Dependencies: [5, 5517, 12198, 12199, 5734, 5916, 502, 5179, 5191, 5231, 5519, 1071, 5913, 572, 5917, 38, 5943, 12200, 5899, 12226, 1288, 1088, 5702, 1267, 5733, 6169, 8119, 8121, 2]
+// Dependencies: [5, 5489, 12351, 12352, 5706, 5888, 502, 5151, 5163, 5203, 5491, 1071, 5885, 572, 5889, 38, 5915, 5871, 12353, 1288, 1088, 5674, 1267, 5705, 6141, 8091, 8093, 2]
 // Exports: changeStreamRegion, closeStream, fetchStreamPreview, joinPrivateChannelAndWatchStream, notifyStreamStart, setLayout, setStreamPaused, startStream, stopOwnStream, stopStream, toggleSelfStreamHidden, updateStreamSettings, watchStreamAndTransitionToStream
 
-// Module 12197 (StreamActionCreators)
+// Module 12350 (StreamActionCreators)
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5702 */;
-import StreamQualityUtils from "StreamQualityUtils" /* 5733 */;
-import Constants2 from "Constants" /* 5913 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5917 */;
-import ChannelUtils from "ChannelUtils" /* 5943 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6169 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8119 */;
-import CallActionCreatorsDefault from "CallActionCreators" /* 8121 */;
-import transitionToStreamDefault from "transitionToStream" /* 12226 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5674 */;
+import StreamQualityUtils from "StreamQualityUtils" /* 5705 */;
+import Constants2 from "Constants" /* 5885 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5889 */;
+import ChannelUtils from "ChannelUtils" /* 5915 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6141 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8091 */;
+import CallActionCreatorsDefault from "CallActionCreators" /* 8093 */;
+import transitionToStreamDefault from "transitionToStream" /* 12353 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GameConsoleStore from "GameConsoleStore" /* 5517 */;
-import PopoutWindowStore from "PopoutWindowStore" /* 12198 */;
-import ApplicationStreamPreviewStore from "ApplicationStreamPreviewStore" /* 12199 */;
-import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5734 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5916 */;
+import GameConsoleStore from "GameConsoleStore" /* 5489 */;
+import PopoutWindowStore from "PopoutWindowStore" /* 12351 */;
+import ApplicationStreamPreviewStore from "ApplicationStreamPreviewStore" /* 12352 */;
+import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5706 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5888 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import GuildStore from "GuildStore" /* 5191 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5231 */;
-import VoiceStateStore from "VoiceStateStore" /* 5519 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import GuildStore from "GuildStore" /* 5163 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
+import VoiceStateStore from "VoiceStateStore" /* 5491 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -39,16 +39,13 @@ let closure_15;
 let closure_16;
 function watchStream(streamForUser, forceMultiple) {
   let analyticsLocations;
-  let channelId;
-  let guildId;
   let id;
   if (null == GameConsoleStore.getRemoteSessionId()) {
-    ({ guildId, channelId } = streamForUser);
-    if (null == guildId) {
+    const channelId = streamForUser.channelId;
+    if (null == streamForUser.guildId) {
       const obj2 = StreamKeyUtils;
       const encodeStreamKeyResult = obj2.encodeStreamKey(streamForUser);
       forceMultiple = undefined;
-      const tmp12 = require;
       if (forceMultiple != null) {
         forceMultiple = forceMultiple.forceMultiple;
       }
@@ -65,16 +62,12 @@ function watchStream(streamForUser, forceMultiple) {
         analyticsLocations = forceMultiple.analyticsLocations;
       }
       dispatch(obj3);
-      if (null != guildId) {
-        const tmp12Result = tmp12(12200);
-        const result = tmp12Result.maybeSetGuildRoomVideoOverlay(true, guildId, channelId);
-      }
       let forceFocus;
       if (forceMultiple != null) {
         forceFocus = forceMultiple.forceFocus;
       }
-      let tmp24 = true !== forceFocus;
-      if (tmp24) {
+      let tmp23 = true !== forceFocus;
+      if (tmp23) {
         if (!forceMultiple) {
           let noFocus;
           if (forceMultiple != null) {
@@ -82,10 +75,10 @@ function watchStream(streamForUser, forceMultiple) {
           }
           forceMultiple = noFocus;
         }
-        tmp24 = forceMultiple;
+        tmp23 = forceMultiple;
       }
-      if (!tmp24) {
-        const tmp18Result = tmp18(5899);
+      if (!tmp23) {
+        const tmp18Result = tmp18(5871);
         const participant = tmp18Result.selectParticipant(streamForUser.channelId, encodeStreamKeyResult);
       }
     } else {
@@ -120,7 +113,7 @@ let obj = function _fetchStreamPreview() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -157,7 +150,7 @@ let obj = function _fetchStreamPreview() {
                 const obj7 = DispatcherDefault;
                 obj7.dispatch(obj6);
                 c6 = 1;
-                const HTTP = tmp28(dependencyMap[20]).HTTP;
+                const HTTP = tmp28(dependencyMap[19]).HTTP;
                 const request = { url: closure_2_14.STREAM_PREVIEW(encodeStreamKeyResult), query: obj8, oldFormErrors: true, rejectWithError: tmp28Result.rejectWithMigratedError() };
                 const get = HTTP.get;
                 const _Date = Date;
@@ -173,7 +166,7 @@ let obj = function _fetchStreamPreview() {
             c6 = 0;
             closure_3 = closure_5;
             if (429 === closure_3.status) {
-              retryAfter = closure_3.body.retry_after * closure_132_1(closure_132_2[21]).Millis.SECOND;
+              retryAfter = closure_3.body.retry_after * closure_132_1(closure_132_2[20]).Millis.SECOND;
             }
             const obj10 = { type: "STREAM_PREVIEW_FETCH_FAIL", streamKey, retryAfter };
             const obj4 = closure_132_1(closure_132_2[13]);
@@ -193,7 +186,7 @@ let obj = function _fetchStreamPreview() {
             c6 = 0;
           }
           c8 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         } catch (tmp40) {
           closure_5 = tmp40;
           if (0 === c6) {
@@ -222,7 +215,7 @@ obj = function _notifyStreamStart() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c4;
@@ -261,7 +254,7 @@ obj = function _notifyStreamStart() {
             c4 = 0;
           }
           c1 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp5) {
         let closure_3 = tmp5;
@@ -452,7 +445,7 @@ export function joinPrivateChannelAndWatchStream(arg0, streamKey) {
         watchStream(closure_1_1, undefined);
         windowOpen = windowOpen.getWindowOpen(constants.CHANNEL_CALL_POPOUT) && voiceChannelId.getVoiceChannelId() === channelId;
         if (!windowOpen) {
-          closure_1(dependencyMap[19])(closure_1_1);
+          closure_1(dependencyMap[18])(closure_1_1);
         }
       } else {
         channel = channel.getChannel(channelId);

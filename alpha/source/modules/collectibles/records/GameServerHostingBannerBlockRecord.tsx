@@ -1,10 +1,10 @@
-// Module ID: 8487
-// Function ID: 8488
+// Module ID: 8459
+// Function ID: 8460
 // Name: GameServerHostingBannerBlockRecord
-// Dependencies: [8480, 2]
+// Dependencies: [8452, 2]
 
-// Module 8487 (GameServerHostingBannerBlockRecord)
-import ShopBlockType from "ShopBlockType" /* 8480 */;
+// Module 8459 (GameServerHostingBannerBlockRecord)
+import ShopBlockType from "ShopBlockType" /* 8452 */;
 import size from "module_2" /* 2 */;
 
 class GameServerHostingBannerBlockRecord {

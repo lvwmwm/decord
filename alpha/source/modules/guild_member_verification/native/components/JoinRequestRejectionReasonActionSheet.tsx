@@ -1,14 +1,14 @@
-// Module ID: 13847
-// Function ID: 13848
+// Module ID: 13915
+// Function ID: 13916
 // Name: JoinRequestRejectionReasonActionSheet
-// Dependencies: [5, 32, 19, 21, 5327, 8827, 6750, 5700, 6046, 1114, 5764, 7748, 7720, 7550, 6187, 5869, 2]
+// Dependencies: [5, 32, 19, 21, 5299, 8799, 6722, 5672, 6018, 1114, 5736, 7720, 7692, 7522, 6159, 5841, 2]
 
-// Module 13847 (JoinRequestRejectionReasonActionSheet)
+// Module 13915 (JoinRequestRejectionReasonActionSheet)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let c4;
@@ -63,7 +63,7 @@ class JoinRequestRejectionReasonActionSheet {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         let c3;
@@ -116,7 +116,7 @@ class JoinRequestRejectionReasonActionSheet {
             c3 = 0;
             closure_128_5(false);
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp20) {
           guildId = tmp20;

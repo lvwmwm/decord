@@ -1,39 +1,39 @@
-// Module ID: 16750
-// Function ID: 16751
+// Module ID: 16808
+// Function ID: 16809
 // Name: crossPlatformRPCEventHandlers
-// Dependencies: [2173, 2147, 5197, 5916, 5179, 5240, 5191, 2139, 5523, 5231, 1391, 5519, 6013, 1071, 14512, 14515, 7889, 5998, 16660, 16655, 5972, 12, 16664, 16657, 7882, 6114, 16663, 1083, 558, 7887, 16751, 2]
+// Dependencies: [2173, 2147, 5169, 5888, 5151, 5212, 5163, 2139, 5495, 5203, 1391, 5491, 5985, 1071, 14581, 14584, 7861, 5970, 16718, 16712, 5944, 12, 16722, 16715, 7854, 6086, 16721, 1083, 558, 7859, 16809, 2]
 
-// Module 16750 (crossPlatformRPCEventHandlers)
+// Module 16808 (crossPlatformRPCEventHandlers)
 import _modDef12 from "module_12" /* 12 */;
 import shallowEqualDefault from "shallowEqual" /* 558 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import GuildRecord from "GuildRecord" /* 5197 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 5972 */;
-import frameDeepLinks from "frameDeepLinks" /* 6114 */;
-import getSocketFrameDefault from "getSocketFrame" /* 7882 */;
-import transformUserDefault from "transformUser" /* 7887 */;
-import RPCErrorDefault from "RPCError" /* 7889 */;
-import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14512 */;
-import RPCHelpers from "RPCHelpers" /* 14515 */;
-import ConjureVoiceSessionCoordinatorDefault from "ConjureVoiceSessionCoordinator" /* 16655 */;
-import validateConjureAppFrameDefault from "validateConjureAppFrame" /* 16657 */;
-import guildVoice from "guildVoice" /* 16660 */;
-import activityInstanceConnectedParticipants from "activityInstanceConnectedParticipants" /* 16663 */;
-import transformApplicationDefault from "transformApplication" /* 16751 */;
+import GuildRecord from "GuildRecord" /* 5169 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 5944 */;
+import frameDeepLinks from "frameDeepLinks" /* 6086 */;
+import getSocketFrameDefault from "getSocketFrame" /* 7854 */;
+import transformUserDefault from "transformUser" /* 7859 */;
+import RPCErrorDefault from "RPCError" /* 7861 */;
+import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14581 */;
+import RPCHelpers from "RPCHelpers" /* 14584 */;
+import ConjureVoiceSessionCoordinatorDefault from "ConjureVoiceSessionCoordinator" /* 16712 */;
+import validateConjureAppFrameDefault from "validateConjureAppFrame" /* 16715 */;
+import guildVoice from "guildVoice" /* 16718 */;
+import activityInstanceConnectedParticipants from "activityInstanceConnectedParticipants" /* 16721 */;
+import transformApplicationDefault from "transformApplication" /* 16809 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;
 import RunningGameStore from "RunningGameStore" /* 2147 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5916 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import GuildMemberStore from "GuildMemberStore" /* 5240 */;
-import GuildStore from "GuildStore" /* 5191 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5888 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import GuildMemberStore from "GuildMemberStore" /* 5212 */;
+import GuildStore from "GuildStore" /* 5163 */;
 import MediaEngineStore from "MediaEngineStore" /* 2139 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5523 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5231 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5495 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
 import UserStore from "UserStore" /* 1391 */;
-import VoiceStateStore from "VoiceStateStore" /* 5519 */;
-import Constants_mod from "Constants" /* 6013 */;
+import VoiceStateStore from "VoiceStateStore" /* 5491 */;
+import Constants_mod from "Constants" /* 5985 */;
 import Constants_mod2 from "Constants" /* 1071 */;
-import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16664 */;
+import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16722 */;
 import size from "module_2" /* 2 */;
 
 let application, gameForPID, streamerActiveStreamMetadata;
@@ -93,7 +93,7 @@ function messageEvents(args) {
     const obj4 = RPCHelpers;
     const tmp11 = require;
     if (obj4.hasMessageReadPermission(channel, socket.application.id, socket.authorization.scopes)) {
-      const tmp11Result = tmp11(5998);
+      const tmp11Result = tmp11(5970);
       if (tmp11Result.userCannotSeeNSFWContent(channel)) {
         const _HermesInternal = HermesInternal;
         const self = this;
@@ -214,10 +214,10 @@ let obj4 = {
   handler(args) {
     const channel_id = args.args.channel_id;
     const socket = args.socket;
-    let obj = channel_id(16660);
+    let obj = channel_id(16718);
     const tmp = channel_id;
     if (obj.isGuildVoiceSocket(socket)) {
-      const tmpResult = tmp(16660);
+      const tmpResult = tmp(16718);
       const guildVoiceChannel = tmpResult.getGuildVoiceChannel(channel_id);
     }
     if (null == ChannelStore.getChannel(channel_id)) {
@@ -275,10 +275,10 @@ const obj6 = {
   handler(args) {
     const channel_id = args.args.channel_id;
     const socket = args.socket;
-    let obj = channel_id(16660);
+    let obj = channel_id(16718);
     const tmp = channel_id;
     if (obj.isGuildVoiceSocket(socket)) {
-      const tmpResult = tmp(16660);
+      const tmpResult = tmp(16718);
       const guildVoiceChannel = tmpResult.getGuildVoiceChannel(channel_id);
     }
     if (null == ChannelStore.getChannel(channel_id)) {
@@ -326,10 +326,10 @@ const obj8 = {
   handler(args) {
     const channel_id = args.args.channel_id;
     const socket = args.socket;
-    let obj = channel_id(16660);
+    let obj = channel_id(16718);
     const tmp = channel_id;
     if (obj.isGuildVoiceSocket(socket)) {
-      const tmpResult = tmp(16660);
+      const tmpResult = tmp(16718);
       const guildVoiceChannel = tmpResult.getGuildVoiceChannel(channel_id);
     }
     if (null == ChannelStore.getChannel(channel_id)) {
@@ -445,7 +445,7 @@ obj2[RPCEvents.VOICE_SESSION_PARTICIPANTS_UPDATE] = {
   handler(args) {
     const session_id = args.args.session_id;
     const socket = args.socket;
-    let obj = socket(16655);
+    let obj = socket(16712);
     const result = obj.validateEventSubscription(socket, session_id);
     return (prevState) => {
       prevState = prevState.prevState;
@@ -595,7 +595,7 @@ const obj36 = {
         if (null != tmp7) {
           takeFrameDeepLinkResult = null;
           if (null != frameDeepLinkChannelId) {
-            const tmp8Result = tmp8(6114);
+            const tmp8Result = tmp8(6086);
             takeFrameDeepLinkResult = tmp8Result.takeFrameDeepLink(frameDeepLinkChannelId, tmp7.applicationId);
           }
         }

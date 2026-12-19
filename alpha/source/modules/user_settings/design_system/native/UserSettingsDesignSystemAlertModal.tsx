@@ -1,17 +1,17 @@
-// Module ID: 18244
-// Function ID: 18245
+// Module ID: 18301
+// Function ID: 18302
 // Name: UserSettingsDesignSystemAlertModal
-// Dependencies: [5, 19, 17, 21, 5781, 5777, 5327, 5869, 2]
+// Dependencies: [5, 19, 17, 21, 5753, 5749, 5299, 5841, 2]
 // Exports: default
 
-// Module 18244 (UserSettingsDesignSystemAlertModal)
+// Module 18301 (UserSettingsDesignSystemAlertModal)
 import Fragment from "Fragment" /* 21 */;
-import useAlertStore from "useAlertStore" /* 5777 */;
-import AlertModal2 from "AlertModal" /* 5781 */;
+import useAlertStore from "useAlertStore" /* 5749 */;
+import AlertModal2 from "AlertModal" /* 5753 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let c0, c1;
@@ -30,7 +30,7 @@ function DemoModal() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -61,7 +61,7 @@ function DemoModal() {
           return obj;
         } else {
           c0 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp7) {
         c0 = 3;

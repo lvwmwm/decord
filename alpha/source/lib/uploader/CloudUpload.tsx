@@ -1,24 +1,24 @@
-// Module ID: 6663
-// Function ID: 6664
+// Module ID: 6635
+// Function ID: 6636
 // Name: CloudUpload
-// Dependencies: [109, 5, 32, 5858, 1196, 5668, 1071, 3, 1288, 6664, 6665, 6674, 1088, 559, 6709, 12, 1484, 6676, 6711, 6696, 6712, 6713, 6717, 1245, 6675, 6666, 6718, 6719, 2127, 1259, 2]
+// Dependencies: [109, 5, 32, 5830, 1196, 5640, 1071, 3, 1288, 6636, 6637, 6646, 1088, 559, 6681, 12, 1484, 6648, 6683, 6668, 6684, 6685, 6689, 1245, 6647, 6638, 6690, 6691, 2127, 1259, 2]
 
-// Module 6663 (CloudUpload)
+// Module 6635 (CloudUpload)
 import LoggerDefault from "Logger" /* 3 */;
 import BackoffDefault from "Backoff" /* 559 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import UploadPlatform from "UploadPlatform" /* 6665 */;
-import InlineUploaderDefault from "InlineUploader" /* 6709 */;
+import UploadPlatform from "UploadPlatform" /* 6637 */;
+import InlineUploaderDefault from "InlineUploader" /* 6681 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import DevSettingsStore from "DevSettingsStore" /* 5858 */;
+import DevSettingsStore from "DevSettingsStore" /* 5830 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
-import NetworkStore from "NetworkStore" /* 5668 */;
+import NetworkStore from "NetworkStore" /* 5640 */;
 import Constants from "Constants" /* 1071 */;
-import Upload from "Upload" /* 6664 */;
+import Upload from "Upload" /* 6636 */;
 import size_mod from "module_2" /* 2 */;
 
 let c0, c5, c8, c9, createAttachmentURL;
@@ -233,13 +233,13 @@ class CloudUpload extends Upload {
         if (typeof obj.origin === "string") {
           origin = obj.origin;
         } else {
-          origin = tmp11(6664).UploadOrigin[obj.origin];
+          origin = tmp11(6636).UploadOrigin[obj.origin];
         }
         uploadAnalytics.origin = origin;
       }
       const self3 = this;
       const self4 = this;
-      const defaultHttpClient = new tmp11(6674).DefaultHttpClient();
+      const defaultHttpClient = new tmp11(6646).DefaultHttpClient();
       obj._uploadHttpClient = defaultHttpClient;
       obj._libdiscoreEnabled = false;
       return obj;
@@ -399,7 +399,7 @@ class CloudUpload extends Upload {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -491,7 +491,7 @@ class CloudUpload extends Upload {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -604,7 +604,7 @@ class CloudUpload extends Upload {
             let obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } else {
           let c6;
@@ -648,7 +648,7 @@ class CloudUpload extends Upload {
                       const obj2 = { value, done: true };
                       return obj2;
                     } else {
-                      return { value: "JSON", done: null };
+                      return { value: "JSON", done: "+95" };
                     }
                   } else {
                     try {
@@ -789,7 +789,7 @@ class CloudUpload extends Upload {
                             return obj;
                           } else {
                             c6 = 3;
-                            return { value: "JSON", done: null };
+                            return { value: "JSON", done: "+95" };
                           }
                           value = {};
                           num7 = request.startOrResumeUpload(closure_130_3, num7);
@@ -963,7 +963,7 @@ class CloudUpload extends Upload {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         let c3;
@@ -1048,7 +1048,7 @@ class CloudUpload extends Upload {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } else {
           let tmp221;
@@ -1179,7 +1179,7 @@ class CloudUpload extends Upload {
                     }
                   }
                   c9 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "JSON", done: "+95" };
                 }
                 break;
               }
@@ -1660,7 +1660,7 @@ class CloudUpload extends Upload {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -1698,7 +1698,7 @@ class CloudUpload extends Upload {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         let c3;
@@ -1894,7 +1894,7 @@ class CloudUpload extends Upload {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -1932,7 +1932,7 @@ class CloudUpload extends Upload {
             c2 = 0;
           }
           _self = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         } catch (tmp7) {
           if (0 === c2) {
             _self = 3;
@@ -1973,7 +1973,7 @@ class CloudUpload extends Upload {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         let c3;
@@ -2066,7 +2066,7 @@ class CloudUpload extends Upload {
             }
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         } catch (tmp35) {
           url = tmp35;
           if (0 === c3) {

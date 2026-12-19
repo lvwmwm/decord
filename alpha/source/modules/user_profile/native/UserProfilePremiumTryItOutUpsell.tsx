@@ -1,17 +1,17 @@
-// Module ID: 16983
-// Function ID: 16984
+// Module ID: 17039
+// Function ID: 17040
 // Name: UserProfilePremiumTryItOutUpsell
-// Dependencies: [19, 7814, 21, 5327, 16934, 16984, 1114, 2]
+// Dependencies: [19, 7786, 21, 5299, 16990, 17040, 1114, 2]
 // Exports: default
 
-// Module 16983 (UserProfilePremiumTryItOutUpsell)
+// Module 17039 (UserProfilePremiumTryItOutUpsell)
 import Fragment from "Fragment" /* 21 */;
 import intl3 from "intl" /* 1114 */;
-import Constants from "Constants" /* 7814 */;
-import UserProfileUpsellCardV2 from "UserProfileUpsellCardV2" /* 16934 */;
-import UserProfileAnimatedFloatingUpsellDefault from "UserProfileAnimatedFloatingUpsell" /* 16984 */;
+import Constants from "Constants" /* 7786 */;
+import UserProfileUpsellCardV2 from "UserProfileUpsellCardV2" /* 16990 */;
+import UserProfileAnimatedFloatingUpsellDefault from "UserProfileAnimatedFloatingUpsell" /* 17040 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 const UserProfileUpsellCardV2Default = UserProfileUpsellCardV2;

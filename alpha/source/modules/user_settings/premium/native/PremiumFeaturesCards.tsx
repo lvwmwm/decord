@@ -1,16 +1,16 @@
-// Module ID: 10236
-// Function ID: 10237
+// Module ID: 10208
+// Function ID: 10209
 // Name: PremiumFeaturesCards
-// Dependencies: [19, 17, 1393, 21, 5327, 10237, 2]
+// Dependencies: [19, 17, 1393, 21, 5299, 10209, 2]
 // Exports: default
 
-// Module 10236 (PremiumFeaturesCards)
+// Module 10208 (PremiumFeaturesCards)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import PremiumConstants from "PremiumConstants" /* 1393 */;
-import PremiumFeaturesCardDefault from "PremiumFeaturesCard" /* 10237 */;
+import PremiumFeaturesCardDefault from "PremiumFeaturesCard" /* 10209 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;
@@ -29,7 +29,7 @@ export default function PremiumFeaturesCards(style) {
   let onPaymentSuccess;
   let order;
   let tmp3;
-  const f100316 = (premiumType, index) => {
+  const f100215 = (premiumType, index) => {
     let tmp3;
     const tmp = jsx;
     const tmp2 = PremiumFeaturesCardDefault;
@@ -57,8 +57,8 @@ export default function PremiumFeaturesCards(style) {
     items1 = [, ];
     ({ TIER_0: arr[0], TIER_2: arr[1] } = onFirstCardLayout);
   }
-  obj = { style: items2, onLayout, children: items1.map(f100316) };
+  obj = { style: items2, onLayout, children: items1.map(f100215) };
   items2 = [tmp2.container, style];
-  return <View style={items2} onLayout={onLayout}>{items1.map(f100316)}</View>;
+  return <View style={items2} onLayout={onLayout}>{items1.map(f100215)}</View>;
 };
 export { PremiumFeatureCardOrder };

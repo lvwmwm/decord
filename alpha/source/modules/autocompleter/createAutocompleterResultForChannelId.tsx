@@ -1,15 +1,15 @@
-// Module ID: 9147
-// Function ID: 9148
+// Module ID: 9119
+// Function ID: 9120
 // Name: createAutocompleterResultForChannelId
-// Dependencies: [5179, 5269, 1391, 6725, 1071, 5952, 2]
+// Dependencies: [5151, 5241, 1391, 6697, 1071, 5924, 2]
 // Exports: default
 
-// Module 9147 (createAutocompleterResultForChannelId)
+// Module 9119 (createAutocompleterResultForChannelId)
 import Constants from "Constants" /* 1071 */;
-import useChannelName from "useChannelName" /* 5952 */;
-import autocompleter_AutocompleterConstants from "autocompleter/AutocompleterConstants" /* 6725 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import RelationshipStore from "RelationshipStore" /* 5269 */;
+import useChannelName from "useChannelName" /* 5924 */;
+import autocompleter_AutocompleterConstants from "autocompleter/AutocompleterConstants" /* 6697 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import RelationshipStore from "RelationshipStore" /* 5241 */;
 import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
 

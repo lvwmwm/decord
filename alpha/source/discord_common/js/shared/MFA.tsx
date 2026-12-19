@@ -1,10 +1,10 @@
-// Module ID: 18129
-// Function ID: 18130
+// Module ID: 18186
+// Function ID: 18187
 // Name: MFA
 // Dependencies: [5, 1288, 2]
 // Exports: trySubmit
 
-// Module 18129 (MFA)
+// Module 18186 (MFA)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -33,7 +33,7 @@ let obj = function _finishMFACheck() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {

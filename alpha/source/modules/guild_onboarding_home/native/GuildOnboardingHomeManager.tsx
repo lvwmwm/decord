@@ -1,25 +1,25 @@
-// Module ID: 20663
-// Function ID: 20664
+// Module ID: 20620
+// Function ID: 20621
 // Name: GuildOnboardingHomeManager
-// Dependencies: [32, 5, 5233, 502, 5179, 5240, 5191, 5697, 7863, 8396, 5246, 7715, 1409, 5903, 20664, 2127, 7864, 1091, 13494, 7862, 7865, 2]
+// Dependencies: [32, 5, 5205, 502, 5151, 5212, 5163, 5669, 7835, 8368, 5218, 7687, 1409, 5875, 20621, 2127, 7836, 1091, 13565, 7834, 7837, 2]
 
-// Module 20663 (GuildOnboardingHomeManager)
+// Module 20620 (GuildOnboardingHomeManager)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import FlagUtils from "FlagUtils" /* 1409 */;
 import asyncRequire from "asyncRequire" /* 2127 */;
-import GuildMemberConstants from "GuildMemberConstants" /* 5246 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5903 */;
+import GuildMemberConstants from "GuildMemberConstants" /* 5218 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5875 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ImpersonateStore from "ImpersonateStore" /* 5233 */;
+import ImpersonateStore from "ImpersonateStore" /* 5205 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import GuildMemberStore from "GuildMemberStore" /* 5240 */;
-import GuildStore from "GuildStore" /* 5191 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5697 */;
-import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7863 */;
-import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8396 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7715 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import GuildMemberStore from "GuildMemberStore" /* 5212 */;
+import GuildStore from "GuildStore" /* 5163 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5669 */;
+import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7835 */;
+import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8368 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3, c5;
@@ -105,9 +105,9 @@ class GuildOnboardingHomeManager extends AutomaticLifecycleManager {
             if (0 !== num) {
               const pushLazy = ModalActionCreatorsDefault.pushLazy;
               const obj = { initialPercent: (num - 1) / num, numActions: num };
-              const tmp11 = asyncRequire(20664, tmp2.paths);
+              const tmp11 = asyncRequire(20621, tmp2.paths);
               const obj2 = { animation: ConstantsIOS.ModalAnimation.FADE };
-              const NEW_MEMBER_ACTION_COMPLETE_MODAL_KEY = tmp(7864).NEW_MEMBER_ACTION_COMPLETE_MODAL_KEY;
+              const NEW_MEMBER_ACTION_COMPLETE_MODAL_KEY = tmp(7836).NEW_MEMBER_ACTION_COMPLETE_MODAL_KEY;
               pushLazy(tmp11, obj, NEW_MEMBER_ACTION_COMPLETE_MODAL_KEY, obj2);
             }
           }
@@ -242,7 +242,7 @@ class GuildOnboardingHomeManager extends AutomaticLifecycleManager {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -296,7 +296,7 @@ class GuildOnboardingHomeManager extends AutomaticLifecycleManager {
               const result = obj.completeNewMemberAction(closure_0, closure_1);
             }
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp30) {
           c5 = 3;
@@ -322,7 +322,7 @@ class GuildOnboardingHomeManager extends AutomaticLifecycleManager {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -402,7 +402,7 @@ class GuildOnboardingHomeManager extends AutomaticLifecycleManager {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -478,7 +478,7 @@ class GuildOnboardingHomeManager extends AutomaticLifecycleManager {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {

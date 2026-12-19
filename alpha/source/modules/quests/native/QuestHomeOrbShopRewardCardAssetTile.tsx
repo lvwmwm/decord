@@ -1,30 +1,30 @@
-// Module ID: 17435
-// Function ID: 17436
+// Module ID: 17491
+// Function ID: 17492
 // Name: QuestHomeOrbShopRewardCardAssetTile
-// Dependencies: [32, 19, 17, 1073, 21, 9640, 575, 5327, 8828, 2120, 8928, 6051, 9646, 1074, 9647, 8940, 8930, 8952, 8968, 9641, 8461, 5324, 5846, 2]
+// Dependencies: [32, 19, 17, 1073, 21, 9612, 575, 5299, 8800, 2120, 8900, 6023, 9618, 1074, 9619, 8912, 8902, 8924, 8940, 9613, 8433, 5296, 5818, 2]
 
-// Module 17435 (QuestHomeOrbShopRewardCardAssetTile)
+// Module 17491 (QuestHomeOrbShopRewardCardAssetTile)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2120 */;
-import ColorUtils from "ColorUtils" /* 5324 */;
-import useToken from "useToken" /* 5846 */;
-import FastImageDefault from "FastImage" /* 6051 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8461 */;
-import useShopProductItems from "useShopProductItems" /* 8828 */;
-import BundleSampleV2Default from "BundleSampleV2" /* 8928 */;
-import AvatarDecorationSampleV2Default from "AvatarDecorationSampleV2" /* 8940 */;
-import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 8952 */;
-import NameplateCardPreviewDefault from "NameplateCardPreview" /* 8968 */;
-import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 9640 */;
-import useDefaultVariantIndex from "useDefaultVariantIndex" /* 9641 */;
-import _modDef9646 from "module_9646" /* 9646 */;
-import FractionalNitroCoinIllustration2 from "FractionalNitroCoinIllustration" /* 9647 */;
+import ColorUtils from "ColorUtils" /* 5296 */;
+import useToken from "useToken" /* 5818 */;
+import FastImageDefault from "FastImage" /* 6023 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8433 */;
+import useShopProductItems from "useShopProductItems" /* 8800 */;
+import BundleSampleV2Default from "BundleSampleV2" /* 8900 */;
+import AvatarDecorationSampleV2Default from "AvatarDecorationSampleV2" /* 8912 */;
+import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 8924 */;
+import NameplateCardPreviewDefault from "NameplateCardPreview" /* 8940 */;
+import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 9612 */;
+import useDefaultVariantIndex from "useDefaultVariantIndex" /* 9613 */;
+import _modDef9618 from "module_9618" /* 9618 */;
+import FractionalNitroCoinIllustration2 from "FractionalNitroCoinIllustration" /* 9619 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -52,13 +52,13 @@ function ProductPreviewInner(cardHeight) {
   if (product.type === CollectiblesItemType.CollectiblesItemType.BUNDLE) {
     return jsx(BundleSampleV2Default, { deco: firstAvatarDecoration, pfx: firstProfileEffect, nameplate: firstNameplate, size: "small", previewAssets: product.previewAssets, disableStaticBackground: true, targetSize: memo });
   } else if (product.skuId === EXTERNAL_PRODUCT_SKU_IDS.ORB_PROFILE_BADGE) {
-    const obj4 = { uri: _modDef9646 };
+    const obj4 = { uri: _modDef9618 };
     FastImageDefault;
     return <tmp26 source={obj4} style={tmp.externalProductImage} />;
   } else {
     const ALL = tmp2(1074).FractionalPremiumSKUsSets.ALL;
     if (ALL.has(product.skuId)) {
-      const FractionalNitroCoinIllustration = tmp2(9647).FractionalNitroCoinIllustration;
+      const FractionalNitroCoinIllustration = tmp2(9619).FractionalNitroCoinIllustration;
       return <FractionalNitroCoinIllustration skuId={product.skuId} width={FractionalNitroCoinIllustration2.FRACTIONAL_NITRO_COIN_SIZE.CARD} height={FractionalNitroCoinIllustration2.FRACTIONAL_NITRO_COIN_SIZE.CARD} />;
     } else {
       const first = _slicedToArray(product.items, 1)[0];

@@ -1,9 +1,9 @@
-// Module ID: 15829
-// Function ID: 15830
+// Module ID: 15883
+// Function ID: 15884
 // Name: PassTheControllerExperiment
 // Dependencies: [1455, 2]
 
-// Module 15829 (PassTheControllerExperiment)
+// Module 15883 (PassTheControllerExperiment)
 import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 

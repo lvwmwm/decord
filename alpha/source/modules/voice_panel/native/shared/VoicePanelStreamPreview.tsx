@@ -1,21 +1,21 @@
-// Module ID: 16103
-// Function ID: 16104
+// Module ID: 16160
+// Function ID: 16161
 // Name: VoicePanelStreamPreview
-// Dependencies: [32, 19, 17, 5916, 502, 21, 1661, 5869, 5327, 575, 14733, 504, 5917, 5881, 14726, 6051, 5855, 1114, 2]
+// Dependencies: [32, 19, 17, 5888, 502, 21, 1661, 5841, 5299, 575, 14802, 504, 5889, 5853, 14795, 6023, 5827, 1114, 2]
 // Exports: VoicePanelStreamPreview
 
-// Module 16103 (VoicePanelStreamPreview)
+// Module 16160 (VoicePanelStreamPreview)
 import nativeDefault from "native" /* 575 */;
-import components_Button_Button from "components/Button/Button" /* 5869 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5917 */;
+import components_Button_Button from "components/Button/Button" /* 5841 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5889 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5916 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5888 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Fragment from "Fragment" /* 21 */;
 import module_1661_mod from "module_1661" /* 1661 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -79,7 +79,7 @@ export function VoicePanelStreamPreview(stream) {
   let tmp = closure_14();
   let tmp2 = previewUrl;
   let guildId;
-  const tmp4 = previewUrl(14733);
+  const tmp4 = previewUrl(14802);
   if (stream != null) {
     guildId = stream.guildId;
   }
@@ -120,7 +120,7 @@ export function VoicePanelStreamPreview(stream) {
   const items3 = [closure_15, mode, , ];
   const useAnimatedStyle = stream(1661).useAnimatedStyle;
   stream(1661);
-  items3[2] = stream(5881).withTiming;
+  items3[2] = stream(5853).withTiming;
   items3[3] = closure_13;
   let c0;
   let c1;
@@ -162,7 +162,7 @@ export function VoicePanelStreamPreview(stream) {
       if (!isLoading) {
         tmp23 = null;
         if (!stateFromStores) {
-          const obj4 = { style: closure_5.absoluteFill, children: closure_9(stream(14726).ExperimentalJoinStreamAbstractUI, { width: "100%", height: "100%", resizeMode: "cover" }) };
+          const obj4 = { style: closure_5.absoluteFill, children: closure_9(stream(14795).ExperimentalJoinStreamAbstractUI, { width: "100%", height: "100%", resizeMode: "cover" }) };
           tmp23 = closure_9(closure_6, obj4);
         }
       }
@@ -174,7 +174,7 @@ export function VoicePanelStreamPreview(stream) {
   let tmp27 = null;
   if (null != previewUrl) {
     if (!illustrated) {
-      const obj5 = { layout, style: tmp.streamPreviewImage, children: closure_9(tmp2(6051), obj6) };
+      const obj5 = { layout, style: tmp.streamPreviewImage, children: closure_9(tmp2(6023), obj6) };
       const View = tmp2(1661).View;
       obj6 = { source: obj7, style: closure_5.absoluteFill, resizeMode: "cover", onError: callback };
       obj7 = { uri: previewUrl };
@@ -191,7 +191,7 @@ export function VoicePanelStreamPreview(stream) {
   if (stateFromStores) {
     const obj10 = { style: tmp.ownStreamTextContainer, children: closure_9(Text, obj11) };
     obj11 = { variant: "body-sm/semibold", color: "text-overlay-light", style: tmp.ownStreamText, children: intl2.string(stream(1114).t["ro/HN8"]) };
-    Text = tmp12(5855).Text;
+    Text = tmp12(5827).Text;
     intl2 = tmp12(1114).intl;
     tmp30Result = tmp30(closure_6, obj10);
   } else {

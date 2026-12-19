@@ -1,17 +1,17 @@
-// Module ID: 5508
-// Function ID: 5509
+// Module ID: 5480
+// Function ID: 5481
 // Name: FramesStore
-// Dependencies: [5509, 5511, 1082, 5512, 1383, 504, 5515, 5516, 572, 2]
+// Dependencies: [5481, 5483, 1082, 5484, 1383, 504, 5487, 5488, 572, 2]
 
-// Module 5508 (FramesStore)
+// Module 5480 (FramesStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1082 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5511 */;
-import getURLForApplicationDefault from "getURLForApplication" /* 5512 */;
-import EmbeddedAppTypes from "EmbeddedAppTypes" /* 5515 */;
-import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5516 */;
-import FramesConstants from "FramesConstants" /* 5509 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5483 */;
+import getURLForApplicationDefault from "getURLForApplication" /* 5484 */;
+import EmbeddedAppTypes from "EmbeddedAppTypes" /* 5487 */;
+import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5488 */;
+import FramesConstants from "FramesConstants" /* 5481 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -175,7 +175,7 @@ let obj = {
           const obj2 = { id: value.id, applicationId, intent: null, surface: null, launchRequestId: null, state: "launched", data: obj4 };
           ({ intent: obj3.intent, surface: obj3.surface, launchRequestId: obj3.launchRequestId } = value);
           const _Date2 = Date;
-          obj4 = { url: tmp6, connectedSince: Date.now(), layoutMode: metroRequire.FOCUSED, activityPanelMode: ActivityPanelModes.PANEL, proxyTicket, proxyTicketRefreshing: false, proxyTicketForRefresh: tmp9, orientationLock: null, pipOrientationLock: null, runsInBackground: false, pictureInPictureInteractive: false, poolVisibility: "unpooled", muted, userMuted: false, iframeId: null, pageLoaded: false, hostWindowKey, launch, invite };
+          obj4 = { url: tmp6, connectedSince: Date.now(), layoutMode: metroRequire.FOCUSED, activityPanelMode: ActivityPanelModes.PANEL, proxyTicket, proxyTicketRefreshing: false, proxyTicketRequestId: null, proxyTicketForRefresh: tmp9, orientationLock: null, pipOrientationLock: null, runsInBackground: false, pictureInPictureInteractive: false, poolVisibility: "unpooled", muted, userMuted: false, iframeId: null, pageLoaded: false, hostWindowKey, launch, invite };
           set = map.set;
           const value2 = map1.get(applicationId);
           tmp9 = null != value2;
@@ -369,27 +369,35 @@ let obj = {
     return flag;
   },
   FRAME_SET_PROXY_TICKET_REFRESHING: function handleSetProxyTicketRefreshing(frameId) {
-    let obj2;
+    let tmp13;
     frameId = frameId.frameId;
     let flag = false;
     if (null != frameId) {
       const value = map.get(frameId);
-      let tmp6 = metroImportAll(value);
-      const tmp3 = map;
-      if (tmp6) {
-        let flag2 = tmp2(value.data);
+      let tmp7 = metroImportAll(value);
+      const tmp4 = map;
+      if (tmp7) {
+        let flag2 = tmp3(value.data);
         if (flag2) {
-          const obj = { data: obj2 };
-          set = tmp3.set;
+          const obj = { data: tmp13 };
+          set = tmp4.set;
           const merged = Object.assign(value);
-          obj2 = { proxyTicketRefreshing: tmp };
+          const obj2 = {};
           const merged1 = Object.assign(value.data);
+          if (tmp) {
+            obj2.proxyTicketRefreshing = true;
+            obj2.proxyTicketRequestId = tmp2;
+            tmp13 = obj2;
+          } else {
+            obj2.proxyTicketRefreshing = false;
+            tmp13 = obj2;
+          }
           const result = set(frameId, obj);
           flag2 = true;
         }
-        tmp6 = flag2;
+        tmp7 = flag2;
       }
-      flag = tmp6;
+      flag = tmp7;
     }
     return flag;
   },

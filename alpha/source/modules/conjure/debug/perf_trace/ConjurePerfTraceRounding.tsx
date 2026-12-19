@@ -1,10 +1,10 @@
-// Module ID: 19780
-// Function ID: 19781
+// Module ID: 19737
+// Function ID: 19738
 // Name: ConjurePerfTraceRounding
 // Dependencies: [2]
 // Exports: roundPerfMs
 
-// Module 19780 (ConjurePerfTraceRounding)
+// Module 19737 (ConjurePerfTraceRounding)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/debug/perf_trace/ConjurePerfTraceRounding.tsx");

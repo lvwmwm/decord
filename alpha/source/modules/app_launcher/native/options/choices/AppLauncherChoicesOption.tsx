@@ -1,18 +1,18 @@
-// Module ID: 13393
-// Function ID: 13394
+// Module ID: 13464
+// Function ID: 13465
 // Name: AppLauncherChoicesOption
-// Dependencies: [32, 19, 21, 5327, 575, 2026, 5764, 13394, 2127, 13398, 8348, 5855, 6965, 2]
+// Dependencies: [32, 19, 21, 5299, 575, 2026, 5736, 13465, 2127, 13469, 8320, 5827, 6937, 2]
 // Exports: default
 
-// Module 13393 (AppLauncherChoicesOption)
+// Module 13464 (AppLauncherChoicesOption)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2026 */;
 import asyncRequire from "asyncRequire" /* 2127 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -84,7 +84,7 @@ export default function AppLauncherChoicesOption(option) {
     };
     index = undefined;
     ActionSheetActionCreatorsDefault;
-    const tmp4 = asyncRequire(13394, dependencyMap.paths);
+    const tmp4 = asyncRequire(13465, dependencyMap.paths);
     if (first != null) {
       index = first.index;
     }

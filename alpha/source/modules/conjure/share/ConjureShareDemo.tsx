@@ -1,12 +1,12 @@
-// Module ID: 7948
-// Function ID: 7949
+// Module ID: 7920
+// Function ID: 7921
 // Name: ConjureShareDemo
-// Dependencies: [5, 7922, 5419, 2]
+// Dependencies: [5, 7894, 5391, 2]
 // Exports: prepareShareDemo
 
-// Module 7948 (ConjureShareDemo)
-import utils_FunctionUtils from "utils/FunctionUtils" /* 5419 */;
-import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7922 */;
+// Module 7920 (ConjureShareDemo)
+import utils_FunctionUtils from "utils/FunctionUtils" /* 5391 */;
+import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7894 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -26,7 +26,7 @@ let obj = function _requestDemo() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -85,7 +85,7 @@ let obj = function _requestDemo() {
           return obj;
         } else {
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp8) {
         c3 = 3;

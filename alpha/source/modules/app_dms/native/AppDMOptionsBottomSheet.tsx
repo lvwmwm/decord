@@ -1,20 +1,20 @@
-// Module ID: 14916
-// Function ID: 14917
+// Module ID: 14985
+// Function ID: 14986
 // Name: AppDMOptionsBottomSheet
-// Dependencies: [19, 17, 7704, 1071, 21, 5327, 575, 504, 5907, 5764, 8369, 7770, 7748, 7043, 6952, 1114, 2]
+// Dependencies: [19, 17, 7676, 1071, 21, 5299, 575, 504, 5879, 5736, 8341, 7742, 7720, 7015, 6924, 1114, 2]
 // Exports: default
 
-// Module 14916 (AppDMOptionsBottomSheet)
+// Module 14985 (AppDMOptionsBottomSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5907 */;
-import openUserSettings from "openUserSettings" /* 8369 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5879 */;
+import openUserSettings from "openUserSettings" /* 8341 */;
 import react from "react" /* 19 */;
-import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7704 */;
+import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7676 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;

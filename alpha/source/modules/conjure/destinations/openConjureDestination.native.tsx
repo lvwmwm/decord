@@ -1,15 +1,15 @@
-// Module ID: 10938
-// Function ID: 10939
+// Module ID: 10911
+// Function ID: 10912
 // Name: openConjureDestination
-// Dependencies: [502, 8891, 5907, 10939, 5764, 10943, 2127, 2]
-// Exports: canOpenConjureOverlay, canPinConjureAppToRail, openConjureDestination, openConjurePatchNotesEditor, openOwnProfileWidgets
+// Dependencies: [502, 8863, 5879, 10912, 5736, 10923, 2127, 10942, 2]
+// Exports: canOpenConjureOverlay, canPinConjureAppToRail, openConjureAppSettings, openConjureDestination, openConjurePatchNotesEditor, openOwnProfileWidgets
 
-// Module 10938 (openConjureDestination)
+// Module 10911 (openConjureDestination)
 import asyncRequire from "asyncRequire" /* 2127 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5907 */;
-import Constants from "Constants" /* 8891 */;
-import openConjureDestinationShared from "openConjureDestinationShared" /* 10939 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5879 */;
+import Constants from "Constants" /* 8863 */;
+import openConjureDestinationShared from "openConjureDestinationShared" /* 10912 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 
@@ -40,5 +40,10 @@ export function openConjureDestination(destination, transitionToGuildFirst) {
 }
 export function openConjurePatchNotesEditor(editorProps) {
   const obj = ActionSheetActionCreatorsDefault;
-  obj.openLazy(asyncRequire(10943, dependencyMap.paths), "ConjurePublishNotesSheet", editorProps);
+  obj.openLazy(asyncRequire(10923, dependencyMap.paths), "ConjurePublishNotesSheet", editorProps);
+}
+export function openConjureAppSettings(projectId, guildId) {
+  const obj = ActionSheetActionCreatorsDefault;
+  const obj2 = { projectId, guildId, initialTab: "app", isPreview: true };
+  obj.openLazy(asyncRequire(10942, dependencyMap.paths), "ConjureSettingsSheet", obj2);
 }

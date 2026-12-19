@@ -1,14 +1,14 @@
-// Module ID: 19310
-// Function ID: 19311
+// Module ID: 19367
+// Function ID: 19368
 // Name: useConjurePreviewMode
-// Dependencies: [32, 19, 502, 504, 19311, 10974, 7763, 13364, 7929, 7928, 5510, 7951, 2]
+// Dependencies: [32, 19, 502, 504, 19368, 10966, 7735, 13435, 7901, 7900, 5482, 7923, 2]
 // Exports: useConjurePreviewMode
 
-// Module 19310 (useConjurePreviewMode)
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5510 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7928 */;
-import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 7929 */;
-import leaveFrame from "leaveFrame" /* 7951 */;
+// Module 19367 (useConjurePreviewMode)
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5482 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7900 */;
+import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 7901 */;
+import leaveFrame from "leaveFrame" /* 7923 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

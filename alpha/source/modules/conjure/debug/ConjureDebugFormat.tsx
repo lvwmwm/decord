@@ -1,10 +1,10 @@
-// Module ID: 19794
-// Function ID: 19795
+// Module ID: 19751
+// Function ID: 19752
 // Name: ConjureDebugFormat
 // Dependencies: [2]
 // Exports: debugLogEnv, formatBytes, formatCount, formatMs, formatObservedAt, shortBuildLabel
 
-// Module 19794 (ConjureDebugFormat)
+// Module 19751 (ConjureDebugFormat)
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/conjure/debug/ConjureDebugFormat.tsx");

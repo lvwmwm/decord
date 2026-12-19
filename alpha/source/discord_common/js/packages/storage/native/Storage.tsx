@@ -30,7 +30,7 @@ let impl = function _deliverStorageValue() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -57,7 +57,7 @@ let impl = function _deliverStorageValue() {
           } else {
             closure_2(value);
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp7) {
           c4 = 3;

@@ -1,62 +1,65 @@
-// Module ID: 15505
-// Function ID: 15506
+// Module ID: 15565
+// Function ID: 15566
 // Name: SteamContactSyncSettings
-// Dependencies: [5, 502, 7571, 1071, 7785, 15504, 572, 2]
+// Dependencies: [5, 502, 7543, 1071, 3, 7757, 15564, 572, 2]
 // Exports: queueSteamContactSyncSave, saveSteamContactSyncSettings
 
-// Module 15505 (SteamContactSyncSettings)
+// Module 15565 (SteamContactSyncSettings)
+import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
-import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7785 */;
+import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7757 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7571 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7543 */;
 import size from "module_2" /* 2 */;
 
-let accounts, c5, c6, id;
+let accounts, c10, c9, id;
 
 let obj = function _saveSteamContactSyncSettings() {
   obj = _asyncToGenerator(async function(arg0, value, arg2) {
-    let closure_3;
-    let obj12;
-    let obj7;
+    let obj14;
+    let obj9;
     let closure_0 = arg0;
     let closure_1 = value;
     let closure_2 = arg2;
-    if (c6 === 2) {
-      c6 = 3;
+    if (c10 === 2) {
+      c10 = 3;
       throw new TypeError("Generator functions may not be called on executing generators");
     } else if (tmp3 === 3) {
       if (arg0 === 1) {
         throw value;
       } else if (arg0 === 2) {
-        const obj2 = { value, done: true };
-        return obj2;
+        const obj3 = { value, done: true };
+        return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
+      let c8;
       try {
         let user;
         let visibility;
         let friendSync;
-        let closure_8;
+        let status3;
+        let closure_9;
         let getConnection;
         let id2;
-        c6 = 2;
-        if (0 === c5) {
+        c10 = 2;
+        if (0 === c9) {
           if (arg0 === 1) {
-            c6 = 3;
+            c10 = 3;
             throw value;
           } else if (arg0 === 2) {
-            c6 = 3;
-            const obj3 = { value, done: true };
-            return obj3;
+            c10 = 3;
+            const obj4 = { value, done: true };
+            return obj4;
           } else {
-            let closure_4 = tmp4;
+            let closure_6 = tmp;
             user = undefined;
             visibility = undefined;
             friendSync = undefined;
-            closure_8 = undefined;
+            status3 = undefined;
+            closure_9 = undefined;
             getConnection = function getConnection() {
               let constants;
               accounts = accounts.getAccounts();
@@ -66,70 +69,95 @@ let obj = function _saveSteamContactSyncSettings() {
             if (closure_0()) {
               user = getConnection();
               if (null == user) {
-                c5 = 1;
-                c6 = 1;
-                const obj4 = { value: obj7.fetch(), done: false };
-                obj7 = ConnectedAccountsActionCreatorsDefault;
-                return obj4;
+                c9 = 1;
+                c10 = 1;
+                const obj5 = { value: obj9.fetch(), done: false };
+                obj9 = ConnectedAccountsActionCreatorsDefault;
+                return obj5;
               }
             } else {
-              c6 = 3;
+              c10 = 3;
               return { value: null, done: true };
             }
           }
-        } else if (1 === c5) {
+        } else if (1 === c9) {
           if (arg0 === 1) {
-            c6 = 3;
+            c10 = 3;
             throw value;
           } else if (arg0 === 2) {
-            c6 = 3;
-            const obj5 = { value, done: true };
-            return obj5;
+            c10 = 3;
+            const obj6 = { value, done: true };
+            return obj6;
           } else if (closure_0()) {
             user = getConnection();
           } else {
-            c6 = 3;
+            c10 = 3;
             return { value: null, done: true };
           }
+        } else if (2 === c9) {
+          c8 = 0;
+          const status4 = closure_7;
+          let status = status4.status;
+          const info = closure_134_7.info;
+          if (status == null) {
+            status = null;
+          }
+          const obj7 = { status };
+          info("Connection settings PATCH failed", obj7);
+          throw status4;
         } else if (arg0 === 1) {
-          c6 = 3;
+          c10 = 3;
           throw value;
         } else if (arg0 === 2) {
-          c6 = 3;
-          const obj6 = { value, done: true };
-          return obj6;
+          c8 = 0;
+          c10 = 3;
+          const obj8 = { value, done: true };
+          return obj8;
         } else {
+          status3 = value;
+          let status1;
+          const info2 = closure_134_7.info;
+          if (status3 != null) {
+            status1 = status3.status;
+          }
+          let status2 = status1;
+          if (status1 == null) {
+            status2 = null;
+          }
+          obj = { status: status2 };
+          info2("Connection settings PATCH completed", obj);
+          c8 = 0;
           if (null != id2) {
-            const obj11 = closure_132_0(closure_132_2[5]);
-            const result = obj11.setSteamContactSyncSettingsApplied(id2, closure_2);
-            closure_8 = getConnection();
-            let tmp9 = id2 === closure_132_4.getId();
-            if (tmp9) {
+            const obj13 = closure_134_0(closure_134_2[6]);
+            const result = obj13.setSteamContactSyncSettingsApplied(id2, closure_2);
+            closure_9 = getConnection();
+            let tmp14 = id2 === closure_134_4.getId();
+            if (tmp14) {
               id = undefined;
-              if (closure_8 != null) {
-                id = closure_8.id;
+              if (closure_9 != null) {
+                id = closure_9.id;
               }
-              tmp9 = id === user.id;
+              tmp14 = id === user.id;
             }
-            if (tmp9) {
-              tmp9 = closure_8.visibility === visibility;
+            if (tmp14) {
+              tmp14 = closure_9.visibility === visibility;
             }
-            if (tmp9) {
-              tmp9 = closure_8.friendSync === friendSync;
+            if (tmp14) {
+              tmp14 = closure_9.friendSync === friendSync;
             }
-            if (tmp9) {
-              const obj8 = { type: "USER_CONNECTION_UPDATE", platformType: closure_132_6.STEAM, id: user.id, visibility: 1, friendSync: true };
-              obj = closure_132_1(closure_132_2[6]);
-              obj.dispatch(obj8);
+            if (tmp14) {
+              const obj10 = { type: "USER_CONNECTION_UPDATE", platformType: closure_134_6.STEAM, id: user.id, visibility: 1, friendSync: true };
+              const obj2 = closure_134_1(closure_134_2[7]);
+              obj2.dispatch(obj10);
             }
           }
           if (closure_1 != null) {
-            tmp24();
+            closure_1();
           }
-          const tmp28 = closure_0() || null;
-          c6 = 3;
-          const obj9 = { value: tmp28, done: true };
-          return obj9;
+          const tmp32 = closure_0() || null;
+          c10 = 3;
+          const obj11 = { value: tmp32, done: true };
+          return obj11;
         }
         if (closure_0()) {
           if (null == user) {
@@ -141,26 +169,34 @@ let obj = function _saveSteamContactSyncSettings() {
           } else {
             visibility = user.visibility;
             friendSync = user.friendSync;
-            c5 = 2;
-            c6 = 1;
-            const obj10 = { value: obj12.update(closure_132_6.STEAM, user.id, { visibility: true, friend_sync: true }), done: false };
-            obj12 = closure_132_1(closure_132_2[4]);
-            return obj10;
+            c8 = 1;
+            c9 = 3;
+            c10 = 1;
+            const obj12 = { value: obj14.update(closure_134_6.STEAM, user.id, { visibility: true, friend_sync: true }), done: false };
+            obj14 = closure_134_1(closure_134_2[5]);
+            return obj12;
           }
         } else {
-          c6 = 3;
+          c10 = 3;
           return { value: null, done: true };
         }
-      } catch (tmp45) {
-        c6 = 3;
-        throw tmp45;
+      } catch (tmp56) {
+        closure_7 = tmp56;
+        if (0 === c8) {
+          c10 = 3;
+          throw tmp56;
+        } else {
+          c9 = 2;
+        }
       }
     }
   });
   return obj(...arguments);
 };
 const PlatformTypes = Constants.PlatformTypes;
-let closure_7 = Promise.resolve();
+const tmp2 = new LoggerDefault("SteamContactSync");
+let closure_7 = tmp2;
+let closure_8 = Promise.resolve();
 let result = size.fileFinishedImporting("modules/nuf/native/SteamContactSyncSettings.tsx");
 
 export function queueSteamContactSyncSave(save) {
@@ -196,7 +232,7 @@ export function queueSteamContactSyncSave(save) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         let c2;
@@ -232,7 +268,7 @@ export function queueSteamContactSyncSave(save) {
               c2 = 0;
             }
             c0 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp4) {
           if (0 === c2) {
@@ -246,10 +282,10 @@ export function queueSteamContactSyncSave(save) {
     });
     return obj(...arguments);
   };
-  let closure_1 = closure_7;
+  let closure_1 = closure_8;
   const tmp = run();
   let closure_3 = tmp;
-  closure_7 = settle();
+  closure_8 = settle();
   return tmp;
 }
 export function saveSteamContactSyncSettings(arg0, arg1, c0) {

@@ -1,10 +1,10 @@
-// Module ID: 19123
-// Function ID: 19124
+// Module ID: 19180
+// Function ID: 19181
 // Name: NotificationCenterStoreActions
 // Dependencies: [572, 2]
 // Exports: clearNotificationGuildMentions, refreshNotifications, setTab
 
-// Module 19123 (NotificationCenterStoreActions)
+// Module 19180 (NotificationCenterStoreActions)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

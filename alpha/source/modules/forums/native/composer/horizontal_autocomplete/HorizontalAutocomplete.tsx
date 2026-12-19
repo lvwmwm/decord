@@ -1,31 +1,31 @@
-// Module ID: 11589
-// Function ID: 11590
+// Module ID: 11743
+// Function ID: 11744
 // Name: HorizontalAutocomplete
-// Dependencies: [19, 17, 5328, 5234, 5191, 5269, 1391, 1071, 21, 5327, 5940, 575, 1661, 5864, 5881, 504, 1189, 5855, 5527, 7795, 7812, 8796, 6850, 5952, 6051, 2]
+// Dependencies: [19, 17, 5300, 5206, 5163, 5241, 1391, 1071, 21, 5299, 5912, 575, 1661, 5836, 5853, 504, 1189, 5827, 5499, 7767, 7784, 8768, 6822, 5924, 6023, 2]
 
-// Module 11589 (HorizontalAutocomplete)
+// Module 11743 (HorizontalAutocomplete)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import UserUtilsDefault from "UserUtils" /* 5527 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import useMountEffectDefault from "useMountEffect" /* 5864 */;
-import timing_timing from "timing/timing" /* 5881 */;
-import FastImageDefault from "FastImage" /* 6051 */;
-import RoleIconUtils from "RoleIconUtils" /* 7795 */;
-import RoleIconDefault from "RoleIcon" /* 7812 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8796 */;
+import UserUtilsDefault from "UserUtils" /* 5499 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import useMountEffectDefault from "useMountEffect" /* 5836 */;
+import timing_timing from "timing/timing" /* 5853 */;
+import FastImageDefault from "FastImage" /* 6023 */;
+import RoleIconUtils from "RoleIconUtils" /* 7767 */;
+import RoleIconDefault from "RoleIcon" /* 7784 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8768 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5328 */;
-import GuildRoleStore from "GuildRoleStore" /* 5234 */;
-import GuildStore from "GuildStore" /* 5191 */;
-import RelationshipStore from "RelationshipStore" /* 5269 */;
+import AccessibilityStore from "AccessibilityStore" /* 5300 */;
+import GuildRoleStore from "GuildRoleStore" /* 5206 */;
+import GuildStore from "GuildStore" /* 5163 */;
+import RelationshipStore from "RelationshipStore" /* 5241 */;
 import UserStore from "UserStore" /* 1391 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
-import TextStyles from "TextStyles" /* 5940 */;
+import createStyles_mod from "createStyles" /* 5299 */;
+import TextStyles from "TextStyles" /* 5912 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -184,16 +184,16 @@ let obj5 = {
     if (channel.type === constants.GUILD_CATEGORY) {
       channelIconWithGuild = AssetRegistryDefault;
     } else {
-      const tmp2Result = channel(6850);
+      const tmp2Result = channel(6822);
       channelIconWithGuild = tmp2Result.getChannelIconWithGuild(channel, tmp5);
     }
     const obj = { onPress, children: items };
     items = [closure_11(channel(1189).Icon, { source: channelIconWithGuild }), ];
     const tmp8 = closure_11(channel(1189).Icon, { source: channelIconWithGuild });
-    const tmp2Result2 = channel(5952);
+    const tmp2Result2 = channel(5924);
     const channelName = tmp2Result2.computeChannelName(channel, UserStore, RelationshipStore);
     const obj2 = { style: tmp.channelName, variant: "body-sm/semibold", children: channelName };
-    items[1] = closure_11(channel(5855).Text, obj2);
+    items[1] = closure_11(channel(5827).Text, obj2);
     return closure_12(HorizontalAutocompleteOption, obj);
   },
   Emoji(url) {

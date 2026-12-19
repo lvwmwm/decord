@@ -1,13 +1,13 @@
-// Module ID: 11263
-// Function ID: 11264
+// Module ID: 11428
+// Function ID: 11429
 // Name: EmojiPickerListComponent
-// Dependencies: [19, 11229, 21, 11240, 11252, 11264, 11260, 7722, 2]
+// Dependencies: [19, 11394, 21, 11405, 11417, 11429, 11425, 7694, 2]
 // Exports: default
 
-// Module 11263 (EmojiPickerListComponent)
+// Module 11428 (EmojiPickerListComponent)
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;
-import EmojiPickerListConstants from "EmojiPickerListConstants" /* 11229 */;
+import EmojiPickerListConstants from "EmojiPickerListConstants" /* 11394 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

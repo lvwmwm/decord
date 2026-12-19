@@ -1,20 +1,20 @@
-// Module ID: 13556
-// Function ID: 13557
+// Module ID: 13627
+// Function ID: 13628
 // Name: BaseChannelItem
-// Dependencies: [19, 17, 5892, 6196, 21, 5327, 575, 5855, 1362, 1189, 13557, 9273, 13558, 2]
+// Dependencies: [19, 17, 5864, 6168, 21, 5299, 575, 5827, 1362, 1189, 13628, 9245, 13629, 2]
 // Exports: BaseChannelIcon, BaseChannelName, default, getChannelSubtitleTextProps, useChannelNameTextProps
 
-// Module 13556 (BaseChannelItem)
+// Module 13627 (BaseChannelItem)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1362 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import ReadStateConstants from "ReadStateConstants" /* 6196 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import ReadStateConstants from "ReadStateConstants" /* 6168 */;
 import react from "react" /* 19 */;
-import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5892 */;
+import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5864 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -120,7 +120,7 @@ export default function BaseChannelItem(mode) {
   if (!hideIcon) {
     const obj2 = { style: tmp2.unreadIndicator, unread, resolvedUnreadSetting: ALL_MESSAGES };
     const tmp6 = closure_8;
-    const tmp9 = hideIcon(13557);
+    const tmp9 = hideIcon(13628);
     if (mode === obj.UNREAD_LESS_IMPORTANT) {
       ALL_MESSAGES = UnreadSetting.ONLY_MENTIONS;
     } else {
@@ -131,9 +131,9 @@ export default function BaseChannelItem(mode) {
   items1 = [tmp6Result, !hideIcon && icon, name, channelInfo];
   const tmp3Result = closure_9(tmp4, obj);
   if (flag) {
-    AnimatedPressableHighlight = hideIcon(13558);
+    AnimatedPressableHighlight = hideIcon(13629);
   } else {
-    AnimatedPressableHighlight = mode(9273).AnimatedPressableHighlight;
+    AnimatedPressableHighlight = mode(9245).AnimatedPressableHighlight;
   }
   const obj3 = { children: items2 };
   const merged1 = Object.assign(merged);

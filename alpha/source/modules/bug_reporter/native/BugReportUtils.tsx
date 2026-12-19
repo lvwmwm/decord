@@ -1,10 +1,10 @@
-// Module ID: 11122
-// Function ID: 11123
+// Module ID: 11288
+// Function ID: 11289
 // Name: BugReportUtils
-// Dependencies: [5, 3, 1272, 6676, 1245, 2]
+// Dependencies: [5, 3, 1272, 6648, 1245, 2]
 // Exports: getAttachments
 
-// Module 11122 (BugReportUtils)
+// Module 11288 (BugReportUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
@@ -40,7 +40,7 @@ let obj = function _getAttachments() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         while (true) {

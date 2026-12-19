@@ -1,14 +1,14 @@
-// Module ID: 19555
-// Function ID: 19556
+// Module ID: 19512
+// Function ID: 19513
 // Name: useConjureTips
-// Dependencies: [19, 19556, 19559, 19561, 19558, 19564, 19560, 2]
+// Dependencies: [19, 19513, 19516, 19518, 19515, 19521, 19517, 2]
 // Exports: default
 
-// Module 19555 (useConjureTips)
-import conjureIdeasIntroTip from "conjureIdeasIntroTip" /* 19556 */;
-import conjureTipDismissals from "conjureTipDismissals" /* 19558 */;
-import conjureLiveBehindTip from "conjureLiveBehindTip" /* 19559 */;
-import conjureTipImpressions from "conjureTipImpressions" /* 19560 */;
+// Module 19512 (useConjureTips)
+import conjureIdeasIntroTip from "conjureIdeasIntroTip" /* 19513 */;
+import conjureTipDismissals from "conjureTipDismissals" /* 19515 */;
+import conjureLiveBehindTip from "conjureLiveBehindTip" /* 19516 */;
+import conjureTipImpressions from "conjureTipImpressions" /* 19517 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

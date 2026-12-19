@@ -1,17 +1,17 @@
-// Module ID: 19124
-// Function ID: 19125
+// Module ID: 19181
+// Function ID: 19182
 // Name: ForYouMentionPlaceholder
-// Dependencies: [19, 17, 5328, 21, 5327, 575, 504, 1661, 5881, 2]
+// Dependencies: [19, 17, 5300, 21, 5299, 575, 504, 1661, 5853, 2]
 // Exports: ForYouMentionPlaceholder
 
-// Module 19124 (ForYouMentionPlaceholder)
+// Module 19181 (ForYouMentionPlaceholder)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef1661 from "module_1661" /* 1661 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5328 */;
+import AccessibilityStore from "AccessibilityStore" /* 5300 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

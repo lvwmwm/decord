@@ -1,10 +1,10 @@
 // Module ID: 11578
 // Function ID: 11579
-// Dependencies: [41, 42, 93, 95, 98, 11563, 11396, 11397, 11401]
+// Dependencies: [41, 42, 93, 95, 98, 11547, 11550, 11551, 11555]
 
 // Module 11578
-import AbstractParserWithWordBoundaryChecking from "AbstractParserWithWordBoundaryChecking" /* 11401 */;
-import _mod11563 from "module_11563" /* 11563 */;
+import _mod11547 from "module_11547" /* 11547 */;
+import AbstractParserWithWordBoundaryChecking from "AbstractParserWithWordBoundaryChecking" /* 11555 */;
 import _classCallCheck from "_classCallCheck" /* 41 */;
 import _createClass from "_createClass" /* 42 */;
 import c3 from "_possibleConstructorReturn" /* 93 */;
@@ -26,10 +26,15 @@ function _isNativeReflectConstruct() {
   } catch (err) {
   }
 }
-const regExp = new RegExp("(questo|ultimo|passato|prossimo|dopo|questa|ultima|passata|prossima|\\+|-)\\s*(" + _mod11563.TIME_UNITS_PATTERN + ")(?=\\W|$)", "i");
+const regExp = new RegExp("(this|last|past|next|after|\\+|-)\\s*(" + _mod11547.TIME_UNITS_PATTERN + ")(?=\\W|$)", "i");
+const regExp1 = new RegExp("(this|last|past|next|after|\\+|-)\\s*(" + _mod11547.TIME_UNITS_NO_ABBR_PATTERN + ")(?=\\W|$)", "i");
 class ENTimeUnitCasualRelativeFormatParser {
   constructor() {
     let constructResult;
+    let flag = arg0;
+    if (arg0 === undefined) {
+      flag = true;
+    }
     const self = this;
     _classCallCheck(this, ENTimeUnitCasualRelativeFormatParser);
     const obj = _getPrototypeOf(ENTimeUnitCasualRelativeFormatParser);
@@ -37,18 +42,20 @@ class ENTimeUnitCasualRelativeFormatParser {
     const tmp3 = c3;
     if (_isNativeReflectConstruct()) {
       const _Reflect = Reflect;
-      constructResult = Reflect.construct(obj, arguments, tmp2(self).constructor);
+      constructResult = Reflect.construct(obj, [], tmp2(self).constructor);
     } else {
-      constructResult = obj(...arguments);
+      constructResult = obj.apply(self, undefined);
     }
-    return tmp3(self, constructResult);
+    const tmp3Result = tmp3(self, constructResult);
+    tmp3Result.allowAbbreviations = flag;
+    return tmp3Result;
   }
 }
 _inherits(ENTimeUnitCasualRelativeFormatParser, AbstractParserWithWordBoundaryChecking.AbstractParserWithWordBoundaryChecking);
 const entry = {
   key: "innerPattern",
   value: function innerPattern() {
-    return regExp;
+    return this.allowAbbreviations ? regExp : regExp1;
   }
 };
 const items = [
@@ -58,16 +65,20 @@ const items = [
     value: function innerExtract(reference, arg1) {
       const str = arg1[1];
       const formatted = str.toLowerCase();
-      const parseDurationResult = _mod11563.parseDuration(arg1[2]);
-      if ("last" !== formatted) {
-        let reverseDurationResult;
-        if ("past" !== formatted) {
-          reverseDurationResult = parseDurationResult;
+      const parseDurationResult = _mod11547.parseDuration(arg1[2]);
+      if (parseDurationResult) {
+        if ("last" !== formatted) {
+          let reverseDurationResult;
+          if ("past" !== formatted) {
+            reverseDurationResult = parseDurationResult;
+          }
+          const ParsingComponents = tmp2(11551).ParsingComponents;
+          return ParsingComponents.createRelativeFromReference(reference.reference, reverseDurationResult);
         }
-        const ParsingComponents = tmp2(11397).ParsingComponents;
-        return ParsingComponents.createRelativeFromReference(reference.reference, reverseDurationResult);
+        reverseDurationResult = tmp2(11550).reverseDuration(parseDurationResult);
+      } else {
+        return null;
       }
-      reverseDurationResult = tmp2(11396).reverseDuration(parseDurationResult);
     }
   }
 ];

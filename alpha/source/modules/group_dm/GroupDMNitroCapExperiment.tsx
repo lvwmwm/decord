@@ -1,9 +1,9 @@
-// Module ID: 12356
-// Function ID: 12357
+// Module ID: 12483
+// Function ID: 12484
 // Name: GroupDMNitroCapExperiment
 // Dependencies: [1456, 2]
 
-// Module 12356 (GroupDMNitroCapExperiment)
+// Module 12483 (GroupDMNitroCapExperiment)
 import apex_ApexExperimentDefault from "apex/ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

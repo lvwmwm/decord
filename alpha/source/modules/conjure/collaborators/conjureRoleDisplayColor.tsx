@@ -1,10 +1,10 @@
-// Module ID: 19511
-// Function ID: 19512
+// Module ID: 19468
+// Function ID: 19469
 // Name: conjureRoleDisplayColor
 // Dependencies: [671, 2]
 // Exports: getConjureRoleDisplayColor, getRoleIconCircleColor
 
-// Module 19511 (conjureRoleDisplayColor)
+// Module 19468 (conjureRoleDisplayColor)
 import _modDef671 from "module_671" /* 671 */;
 import size from "module_2" /* 2 */;
 
@@ -21,7 +21,7 @@ export function getRoleIconCircleColor(accessibleForegroundColor, alphaResult) {
 export function getConjureRoleDisplayColor(ok, ok2, stateFromStores) {
   let closure_1;
   let tmp19;
-  const f120539 = (item) => {
+  const f120436 = (item) => {
     closure_0 = item;
     const tmp = closure_0(closure_1[0]);
     const tmpResult = tmp(closure_1.map((item) => Math.min(255, Math.max(0, Math.round(item + closure_0)))));
@@ -52,7 +52,7 @@ export function getConjureRoleDisplayColor(ok, ok2, stateFromStores) {
       const mixResult = tmpResult4.mix(alphaResult, tmpResult1Result, 0.16, "rgb");
       dependencyMap = mixResult.rgb(false);
       const items = [-1, 1];
-      if (items.every(f120539)) {
+      if (items.every(f120436)) {
         return result.hex();
       } else {
         let value = result.get("hsl.l");
@@ -76,7 +76,7 @@ export function getConjureRoleDisplayColor(ok, ok2, stateFromStores) {
           let items1 = [-1, 1];
           tmp19 = num6;
           let tmp21 = result1;
-          if (items1.every(f120539)) {
+          if (items1.every(f120436)) {
             tmp19 = result1;
             tmp21 = value;
           }

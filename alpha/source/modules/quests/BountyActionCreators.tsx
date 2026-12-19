@@ -1,24 +1,24 @@
-// Module ID: 14762
-// Function ID: 14763
+// Module ID: 14831
+// Function ID: 14832
 // Name: BountyActionCreators
-// Dependencies: [5, 9841, 5668, 9842, 9807, 6201, 1071, 1088, 3, 572, 6208, 9954, 9824, 6009, 6167, 9849, 1288, 6204, 9952, 9953, 9851, 9949, 2]
+// Dependencies: [5, 9813, 5640, 9814, 9779, 6173, 1071, 1088, 3, 572, 6180, 9926, 9796, 5981, 6139, 9821, 1288, 6176, 9924, 9925, 9823, 9921, 2]
 // Exports: claimBountyReward, dismissAdContent, fetchBountyPreview, fetchQuestBarCreativePreview, fetchQuestHomeBounties, resetCreativePreviewDeliveryState, resetPreviewDeliveryStateLookback, setBountyVideoProgress
 
-// Module 14762 (BountyActionCreators)
+// Module 14831 (BountyActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import SessionHeartbeatScheduler from "SessionHeartbeatScheduler" /* 6167 */;
-import SessionAdGenerator from "SessionAdGenerator" /* 9849 */;
-import QuestDataUtils from "QuestDataUtils" /* 9851 */;
+import SessionHeartbeatScheduler from "SessionHeartbeatScheduler" /* 6139 */;
+import SessionAdGenerator from "SessionAdGenerator" /* 9821 */;
+import QuestDataUtils from "QuestDataUtils" /* 9823 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import AdDeliveryStore from "AdDeliveryStore" /* 9841 */;
-import NetworkStore from "NetworkStore" /* 5668 */;
-import BountyStore from "BountyStore" /* 9842 */;
-import QuestStore from "QuestStore" /* 9807 */;
-import QuestConstants from "QuestConstants" /* 6201 */;
+import AdDeliveryStore from "AdDeliveryStore" /* 9813 */;
+import NetworkStore from "NetworkStore" /* 5640 */;
+import BountyStore from "BountyStore" /* 9814 */;
+import QuestStore from "QuestStore" /* 9779 */;
+import QuestConstants from "QuestConstants" /* 6173 */;
 import size from "module_2" /* 2 */;
 
 let bounties, closure_6, content_id, creative, creative_type, error, fetchedAt, fetchingAdToDeliverByPlacement, length, map, uuid2;
@@ -325,7 +325,7 @@ obj = function _fetchQuestBarCreativePreview() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -609,7 +609,7 @@ obj = function _claimBountyReward() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         let adMetadataSealed;
@@ -704,7 +704,7 @@ obj = function _claimBountyReward() {
             c5 = 0;
           }
           c7 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         } catch (tmp40) {
           adMetadataSealed = tmp40;
           if (0 === c5) {
@@ -739,7 +739,7 @@ obj = function _dismissAdContent() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -858,7 +858,7 @@ obj = function _dismissAdContent() {
             c5 = 0;
           }
           c7 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         } catch (tmp65) {
           closure_4 = tmp65;
           if (0 === c5) {
@@ -894,7 +894,7 @@ obj = function _resetCreativePreviewDeliveryState() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -934,7 +934,7 @@ obj = function _resetCreativePreviewDeliveryState() {
             obj = closure_131_1(closure_131_2[9]);
             obj.dispatch(obj7);
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp12) {
           c5 = 3;
@@ -961,7 +961,7 @@ obj = function _resetPreviewDeliveryStateLookback() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -993,7 +993,7 @@ obj = function _resetPreviewDeliveryStateLookback() {
             obj = closure_129_1(closure_129_2[9]);
             obj.dispatch({ type: "ADS_PREVIEW_DELIVERY_STATE_LOOKBACK_RESET" });
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp13) {
           c3 = 3;

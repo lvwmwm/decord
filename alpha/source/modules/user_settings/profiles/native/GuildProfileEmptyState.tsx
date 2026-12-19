@@ -1,20 +1,20 @@
-// Module ID: 16987
-// Function ID: 16988
+// Module ID: 17043
+// Function ID: 17044
 // Name: GuildProfileEmptyState
-// Dependencies: [5, 19, 17, 21, 5327, 16988, 5855, 1114, 5869, 13918, 2127, 2]
+// Dependencies: [5, 19, 17, 21, 5299, 17044, 5827, 1114, 5841, 13986, 2127, 2]
 // Exports: default
 
-// Module 16987 (GuildProfileEmptyState)
+// Module 17043 (GuildProfileEmptyState)
 import intl5 from "intl" /* 1114 */;
 import asyncRequire from "asyncRequire" /* 2127 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import components_Button_Button from "components/Button/Button" /* 5869 */;
-import GuildProfileEmptyStateSvgDefault from "GuildProfileEmptyStateSvg" /* 16988 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import components_Button_Button from "components/Button/Button" /* 5841 */;
+import GuildProfileEmptyStateSvgDefault from "GuildProfileEmptyStateSvg" /* 17044 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let c0, c1;
@@ -64,7 +64,7 @@ export default function GuildProfileEmptyState() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -94,7 +94,7 @@ export default function GuildProfileEmptyState() {
             const _default = value.default;
             _default.openCreateGuildModal();
             c0 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp7) {
           c0 = 3;
@@ -120,7 +120,7 @@ export default function GuildProfileEmptyState() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -150,7 +150,7 @@ export default function GuildProfileEmptyState() {
             const _default = value.default;
             const result = _default.openGuildJoinServerScreen();
             c0 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp7) {
           c0 = 3;

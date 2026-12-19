@@ -1,12 +1,12 @@
-// Module ID: 12449
-// Function ID: 12450
+// Module ID: 12566
+// Function ID: 12567
 // Name: getSupportsRemoteJoin
-// Dependencies: [1071, 9480, 2]
+// Dependencies: [1071, 9452, 2]
 // Exports: getSupportsRemoteJoin
 
-// Module 12449 (getSupportsRemoteJoin)
+// Module 12566 (getSupportsRemoteJoin)
 import Constants from "Constants" /* 1071 */;
-import hasFlagDefault from "hasFlag" /* 9480 */;
+import hasFlagDefault from "hasFlag" /* 9452 */;
 import size from "module_2" /* 2 */;
 
 const ActivityFlags = Constants.ActivityFlags;

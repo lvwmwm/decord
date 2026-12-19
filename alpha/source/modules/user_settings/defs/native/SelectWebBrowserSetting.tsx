@@ -1,15 +1,15 @@
-// Module ID: 17916
-// Function ID: 17917
+// Module ID: 17973
+// Function ID: 17974
 // Name: SelectWebBrowserSetting
-// Dependencies: [8586, 6075, 1114, 1091, 11993, 2]
+// Dependencies: [8558, 6047, 1114, 1091, 12146, 2]
 // Exports: useWebBrowserSettingOptions
 
-// Module 17916 (SelectWebBrowserSetting)
+// Module 17973 (SelectWebBrowserSetting)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import intl3 from "intl" /* 1114 */;
-import BrowserManager from "BrowserManager" /* 6075 */;
-import SettingsConstants from "SettingsConstants" /* 8586 */;
-import SettingBuilders from "SettingBuilders" /* 11993 */;
+import BrowserManager from "BrowserManager" /* 6047 */;
+import SettingsConstants from "SettingsConstants" /* 8558 */;
+import SettingBuilders from "SettingBuilders" /* 12146 */;
 import size from "module_2" /* 2 */;
 
 function useWebBrowserSettingOptions() {

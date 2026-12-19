@@ -1,15 +1,15 @@
-// Module ID: 19594
-// Function ID: 19595
+// Module ID: 19551
+// Function ID: 19552
 // Name: useConjureProjectEventLine
-// Dependencies: [19, 5191, 1391, 1114, 4462, 12047, 504, 5527, 19595, 2]
+// Dependencies: [19, 5163, 1391, 1114, 4434, 12199, 504, 5499, 19552, 2]
 // Exports: default, getRemixedEventBullets
 
-// Module 19594 (useConjureProjectEventLine)
+// Module 19551 (useConjureProjectEventLine)
 import intl15 from "intl" /* 1114 */;
-import _modDef4462 from "module_4462" /* 4462 */;
-import conjureMessageAuthors from "conjureMessageAuthors" /* 12047 */;
+import _modDef4434 from "module_4434" /* 4434 */;
+import conjureMessageAuthors from "conjureMessageAuthors" /* 12199 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5191 */;
+import GuildStore from "GuildStore" /* 5163 */;
 import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
 
@@ -194,10 +194,10 @@ export default function useConjureProjectEventLine(arg0, actor_user_id, arg2) {
   } else if ("remixed" === type) {
     const intl3 = tmp2(tmp3[3]).intl;
     const obj15 = { source: actor_user_id.source_name };
-    return intl3.format(require("module_4462").mHCXtm, obj15);
+    return intl3.format(require("module_4434").mHCXtm, obj15);
   } else if ("voice_channel_pin" === type) {
     const intl2 = tmp2(tmp3[3]).intl;
-    return intl2.string(require("module_4462").UGAfl9);
+    return intl2.string(require("module_4434").UGAfl9);
   } else {
     return "staff_notice" === type ? actor_user_id.message : undefined;
   }
@@ -206,19 +206,19 @@ export function getRemixedEventBullets(arg0) {
   let items1;
   const intl = intl15.intl;
   const format = intl.format;
-  const tmp4 = _modDef4462;
+  const tmp4 = _modDef4434;
   const tmp5 = arg0;
   if (tmp5) {
     const items = [format(tmp4.YNr0YO, {}), , ];
     const intl3 = tmp(1114).intl;
-    items[1] = intl3.format(_modDef4462["9BOi1s"], {});
+    items[1] = intl3.format(_modDef4434["9BOi1s"], {});
     const intl4 = tmp(1114).intl;
-    items[2] = intl4.format(_modDef4462.BjYCsY, {});
+    items[2] = intl4.format(_modDef4434.BjYCsY, {});
     items1 = items;
   } else {
     items1 = [format(tmp4.s8PIYh, {}), ];
     const intl2 = tmp(1114).intl;
-    items1[1] = intl2.format(_modDef4462.TQN0MY, {});
+    items1[1] = intl2.format(_modDef4434.TQN0MY, {});
   }
   return items1;
 }

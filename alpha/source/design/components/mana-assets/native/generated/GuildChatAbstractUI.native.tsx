@@ -1,51 +1,54 @@
-// Module ID: 12558
-// Function ID: 12559
+// Module ID: 12643
+// Function ID: 12644
 // Name: GuildChatAbstractUI
-// Dependencies: [19, 21, 12559, 12560, 12561, 7052, 6051, 2]
-// Exports: GuildChatAbstractUI
+// Dependencies: [19, 21, 12644, 12645, 12646, 7024, 6023, 2]
 
-// Module 12558 (GuildChatAbstractUI)
+// Module 12643 (GuildChatAbstractUI)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7052 */;
-import _modDef12559 from "module_12559" /* 12559 */;
-import _modDef12560 from "module_12560" /* 12560 */;
-import _modDef12561 from "module_12561" /* 12561 */;
+import react_native from "react-native" /* 7024 */;
+import _modDef12644 from "module_12644" /* 12644 */;
+import _modDef12645 from "module_12645" /* 12645 */;
+import _modDef12646 from "module_12646" /* 12646 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
+class GuildChatAbstractUI {
+  constructor(width) {
+    let accessibilityLabel;
+    let accessible;
+    let obj2;
+    let obj3;
+    let resizeMode;
+    width = width.width;
+    const height = width.height;
+    let num = width.scale;
+    ({ accessible, accessibilityLabel, resizeMode } = width);
+    if (num === undefined) {
+      num = 1;
+    }
+    const items = [width, height, num];
+    const memo = react.useMemo(() => {
+      size = { width, height, scale: num, intrinsicWidth: 288, intrinsicHeight: 192 };
+      obj = react_native;
+      return obj.getAssetSizeStyle(size);
+    }, items);
+    obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode: obj3.getAssetResizeMode(resizeMode) };
+    height(num[6]);
+    obj2 = width(num[5]);
+    obj3 = width(num[5]);
+    return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={obj3.getAssetResizeMode(resizeMode)} />;
+  }
+}
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef12559 };
+let obj2 = { uri: _modDef12644 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef12560 };
+let obj3 = { uri: _modDef12645 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef12561 };
-({ uri: _modDef12561 });
+obj[3] = { uri: _modDef12646 };
+GuildChatAbstractUI.asset = { kind: "illustration", width: 288, height: 192 };
+({ uri: _modDef12646 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/GuildChatAbstractUI.native.tsx");
 
-export function GuildChatAbstractUI(width) {
-  let accessibilityLabel;
-  let accessible;
-  let obj2;
-  let obj3;
-  let resizeMode;
-  width = width.width;
-  const height = width.height;
-  let num = width.scale;
-  ({ accessible, accessibilityLabel, resizeMode } = width);
-  if (num === undefined) {
-    num = 1;
-  }
-  const items = [width, height, num];
-  const memo = react.useMemo(() => {
-    size = { width, height, scale: num, intrinsicWidth: 288, intrinsicHeight: 192 };
-    obj = react_native;
-    return obj.getAssetSizeStyle(size);
-  }, items);
-  obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode: obj3.getAssetResizeMode(resizeMode) };
-  height(num[6]);
-  obj2 = width(num[5]);
-  obj3 = width(num[5]);
-  return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={obj3.getAssetResizeMode(resizeMode)} />;
-}
+export { GuildChatAbstractUI };

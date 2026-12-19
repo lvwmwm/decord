@@ -1,14 +1,14 @@
-// Module ID: 9207
-// Function ID: 9208
+// Module ID: 9179
+// Function ID: 9180
 // Name: shared_components/Badge
-// Dependencies: [19, 17, 21, 5327, 575, 2]
+// Dependencies: [19, 17, 21, 5299, 575, 2]
 
-// Module 9207 (shared_components/Badge)
+// Module 9179 (shared_components/Badge)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
 
 let obj2;

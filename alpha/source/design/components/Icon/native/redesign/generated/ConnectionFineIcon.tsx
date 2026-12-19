@@ -1,14 +1,14 @@
-// Module ID: 19012
-// Function ID: 19013
+// Module ID: 19069
+// Function ID: 19070
 // Name: ConnectionFineIcon
-// Dependencies: [19, 21, 575, 6050, 19013, 2]
+// Dependencies: [19, 21, 575, 6022, 19070, 2]
 // Exports: ConnectionFineIcon
 
-// Module 19012 (ConnectionFineIcon)
+// Module 19069 (ConnectionFineIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6050 */;
-import AssetRegistry from "AssetRegistry" /* 19013 */;
+import BaseIconImage2 from "BaseIconImage" /* 6022 */;
+import AssetRegistry from "AssetRegistry" /* 19070 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

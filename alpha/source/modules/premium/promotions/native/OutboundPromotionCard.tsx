@@ -1,25 +1,25 @@
-// Module ID: 14394
-// Function ID: 14395
+// Module ID: 14463
+// Function ID: 14464
 // Name: OutboundPromotionCard
-// Dependencies: [32, 19, 17, 1071, 21, 5327, 575, 6198, 7748, 7747, 1114, 5855, 6819, 6144, 9802, 14395, 5763, 14396, 2127, 9803, 6051, 5869, 5764, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5299, 575, 6170, 7720, 7719, 1114, 5827, 6791, 6116, 9774, 14464, 5735, 14465, 2127, 9775, 6023, 5841, 5736, 2]
 // Exports: default
 
-// Module 14394 (OutboundPromotionCard)
+// Module 14463 (OutboundPromotionCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1114 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5763 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import LegacyTokens from "LegacyTokens" /* 6198 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6819 */;
-import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7747 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7748 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5735 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import LegacyTokens from "LegacyTokens" /* 6170 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6791 */;
+import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7719 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7720 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
 
 let metroImportDefault;

@@ -1,21 +1,21 @@
-// Module ID: 16129
-// Function ID: 16130
+// Module ID: 16186
+// Function ID: 16187
 // Name: UserProfileGameFriendActionSheet
-// Dependencies: [5, 32, 19, 17, 5269, 1071, 21, 5327, 575, 13831, 7806, 7036, 1189, 5855, 16130, 7768, 5951, 8122, 6045, 5764, 7804, 7747, 1114, 2]
+// Dependencies: [5, 32, 19, 17, 5241, 1071, 21, 5299, 575, 13899, 7778, 7008, 1189, 5827, 16187, 7740, 5923, 8094, 6017, 5736, 7776, 7719, 1114, 2]
 // Exports: default
 
-// Module 16129 (UserProfileGameFriendActionSheet)
+// Module 16186 (UserProfileGameFriendActionSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
-import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13831 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
+import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13899 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import RelationshipStore from "RelationshipStore" /* 5269 */;
+import RelationshipStore from "RelationshipStore" /* 5241 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
 
 let _undefined;
@@ -135,7 +135,7 @@ export default function UserProfileGameFriendActionSheet(user) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c3;
@@ -185,7 +185,7 @@ export default function UserProfileGameFriendActionSheet(user) {
           c3 = 0;
           closure_128_5(false);
           _undefined = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp30) {
         memo = tmp30;

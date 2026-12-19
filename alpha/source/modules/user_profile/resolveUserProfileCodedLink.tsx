@@ -1,16 +1,16 @@
-// Module ID: 20700
-// Function ID: 20701
+// Module ID: 20656
+// Function ID: 20657
 // Name: resolveUserProfileCodedLink
-// Dependencies: [5, 5179, 7953, 1088, 559, 572, 8907, 1288, 12011, 5419, 12013, 2]
+// Dependencies: [5, 5151, 7925, 1088, 559, 572, 8879, 1288, 12163, 5391, 12165, 2]
 // Exports: default
 
-// Module 20700 (resolveUserProfileCodedLink)
+// Module 20656 (resolveUserProfileCodedLink)
 import BackoffDefault from "Backoff" /* 559 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import maybeFetchUserProfile from "maybeFetchUserProfile" /* 8907 */;
+import maybeFetchUserProfile from "maybeFetchUserProfile" /* 8879 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import UserProfileStore from "UserProfileStore" /* 7953 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import UserProfileStore from "UserProfileStore" /* 7925 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 
@@ -91,7 +91,7 @@ let obj = function _runLookup() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c6;
@@ -146,7 +146,7 @@ let obj = function _runLookup() {
           c6 = 0;
         }
         c7 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       } catch (tmp13) {
         closure_5 = tmp13;
         if (0 === c6) {
@@ -248,7 +248,7 @@ export default function resolveUserProfileCodedLink(id, arg1) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } else {
           let c3;
@@ -290,7 +290,7 @@ export default function resolveUserProfileCodedLink(id, arg1) {
               const pendingLookupKeys = closure_128_3.pendingLookupKeys;
               pendingLookupKeys.delete(closure_128_2);
               c4 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "+95" };
             }
           } catch (tmp22) {
             closure_2 = tmp22;

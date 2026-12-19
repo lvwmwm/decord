@@ -1,15 +1,15 @@
-// Module ID: 8987
-// Function ID: 8988
+// Module ID: 8959
+// Function ID: 8960
 // Name: userSettingToActivity
-// Dependencies: [19, 6213, 5278, 5273, 5717, 5155, 504, 2]
+// Dependencies: [19, 6185, 5250, 5245, 5689, 5127, 504, 2]
 // Exports: getActivityFromCustomStatus, useCustomStatusActivity
 
-// Module 8987 (userSettingToActivity)
+// Module 8959 (userSettingToActivity)
 import react from "react" /* 19 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5273 */;
-import ActivityTypes from "ActivityTypes" /* 5717 */;
-import EmojiStore from "EmojiStore" /* 6213 */;
-import EmojiPackStore from "EmojiPackStore" /* 5278 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5245 */;
+import ActivityTypes from "ActivityTypes" /* 5689 */;
+import EmojiStore from "EmojiStore" /* 6185 */;
+import EmojiPackStore from "EmojiPackStore" /* 5250 */;
 import size from "module_2" /* 2 */;
 
 function _activityFromSetting(emojiName, stateFromStores) {

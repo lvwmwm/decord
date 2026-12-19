@@ -1,14 +1,14 @@
-// Module ID: 16832
-// Function ID: 16833
+// Module ID: 16889
+// Function ID: 16890
 // Name: useProfileEditorBadges
-// Dependencies: [19, 9007, 8991, 16833, 504, 9012, 16197, 2]
+// Dependencies: [19, 8979, 8963, 16890, 504, 8984, 16254, 2]
 // Exports: default
 
-// Module 16832 (useProfileEditorBadges)
-import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 9012 */;
-import PendingBadgeSettings from "PendingBadgeSettings" /* 16197 */;
+// Module 16889 (useProfileEditorBadges)
+import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8984 */;
+import PendingBadgeSettings from "PendingBadgeSettings" /* 16254 */;
 import react from "react" /* 19 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9007 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8979 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

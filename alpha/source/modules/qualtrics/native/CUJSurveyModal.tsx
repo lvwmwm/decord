@@ -1,19 +1,19 @@
-// Module ID: 19020
-// Function ID: 19021
+// Module ID: 19077
+// Function ID: 19078
 // Name: CUJSurveyModal
-// Dependencies: [19, 17, 5695, 21, 5327, 19018, 19016, 1114, 2373, 5869, 7550, 19017, 5903, 504, 18175, 7464, 6980, 12335, 2]
+// Dependencies: [19, 17, 5667, 21, 5299, 19075, 19073, 1114, 2375, 5841, 7522, 19074, 5875, 504, 18232, 7436, 6952, 12462, 2]
 // Exports: default
 
-// Module 19020 (CUJSurveyModal)
+// Module 19077 (CUJSurveyModal)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl5 from "intl" /* 1114 */;
-import _modDef2373 from "module_2373" /* 2373 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5903 */;
-import NavigatorHeader from "NavigatorHeader" /* 6980 */;
+import _modDef2375 from "module_2375" /* 2375 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5875 */;
+import NavigatorHeader from "NavigatorHeader" /* 6952 */;
 import react from "react" /* 19 */;
-import SurveyStore from "SurveyStore" /* 5695 */;
-import createStyles from "createStyles" /* 5327 */;
+import SurveyStore from "SurveyStore" /* 5667 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 function CUJSurveyScreen(saveRatingOnCloseRef) {
@@ -87,7 +87,7 @@ function CUJSurveyScreen(saveRatingOnCloseRef) {
       getScoreLabel(number) {
           const intl = intl5.intl;
           const obj = { number, label: choices[number - 1].label };
-          return intl.formatToPlainString(_modDef2373.F7VzXA, obj);
+          return intl.formatToPlainString(_modDef2375.F7VzXA, obj);
         },
       scoreRows: items
     };

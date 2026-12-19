@@ -1,14 +1,14 @@
-// Module ID: 21200
-// Function ID: 21201
+// Module ID: 21159
+// Function ID: 21160
 // Name: RoleTierEditStore
-// Dependencies: [32, 5, 1266, 1261, 7840, 5243, 5864, 17639, 2]
+// Dependencies: [32, 5, 1266, 1261, 7812, 5215, 5836, 17696, 2]
 // Exports: resetImperatively, useCurrentTierEditScene, useGroupCoverState, useGroupDescriptionState, useGroupIsFullGateState, usePriceTiersAvailableInGuild, useResetTierEditState
 
-// Module 21200 (RoleTierEditStore)
+// Module 21159 (RoleTierEditStore)
 import react_native from "react-native" /* 1266 */;
-import _slicedToArray2 from "_slicedToArray" /* 5243 */;
-import GuildRoleSubscriptionsHttpApiAll from "GuildRoleSubscriptionsHttpApi" /* 7840 */;
-import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 17639 */;
+import _slicedToArray2 from "_slicedToArray" /* 5215 */;
+import GuildRoleSubscriptionsHttpApiAll from "GuildRoleSubscriptionsHttpApi" /* 7812 */;
+import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 17696 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import module_1261 from "module_1261" /* 1261 */;
@@ -28,7 +28,7 @@ function usePriceTiers(guildId) {
     return items;
   }, require("_slicedToArray").shallow);
   let closure_2 = tmp3;
-  tiers(5864)(() => {
+  tiers(5836)(() => {
     let tmp2 = null == first;
     const tmp = guildId;
     if (tmp2) {
@@ -91,7 +91,7 @@ const withEqualityFn = module_1261.createWithEqualityFn((arg0) => {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } else {
           let c2;
@@ -147,7 +147,7 @@ const withEqualityFn = module_1261.createWithEqualityFn((arg0) => {
                 c2 = 0;
               }
               c4 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "+95" };
             }
           } catch (tmp21) {
             if (0 === c2) {

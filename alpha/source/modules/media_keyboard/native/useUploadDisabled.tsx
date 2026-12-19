@@ -1,14 +1,14 @@
-// Module ID: 13450
-// Function ID: 13451
+// Module ID: 13521
+// Function ID: 13522
 // Name: useUploadDisabled
-// Dependencies: [8377, 5259, 8384, 1071, 504, 8560, 2]
+// Dependencies: [8349, 5231, 8356, 1071, 504, 8532, 2]
 // Exports: default
 
-// Module 13450 (useUploadDisabled)
-import DraftStore from "DraftStore" /* 8377 */;
-import FakePlaceholderPrivateChannel from "FakePlaceholderPrivateChannel" /* 8560 */;
-import PermissionStore from "PermissionStore" /* 5259 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8384 */;
+// Module 13521 (useUploadDisabled)
+import DraftStore from "DraftStore" /* 8349 */;
+import FakePlaceholderPrivateChannel from "FakePlaceholderPrivateChannel" /* 8532 */;
+import PermissionStore from "PermissionStore" /* 5231 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8356 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

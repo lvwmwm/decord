@@ -1,10 +1,10 @@
-// Module ID: 10588
-// Function ID: 10589
+// Module ID: 10561
+// Function ID: 10562
 // Name: NativeGiftContext
-// Dependencies: [5, 32, 19, 9007, 9739, 10589, 1391, 1071, 6135, 1393, 1082, 21, 3, 6129, 10590, 6130, 5143, 10591, 1114, 10592, 2182, 8721, 10593, 10603, 504, 10604, 9012, 8892, 5763, 1259, 7789, 10608, 572, 1382, 10399, 10602, 2]
+// Dependencies: [5, 32, 19, 8979, 9711, 10562, 1391, 1071, 6107, 1393, 1082, 21, 3, 6101, 10563, 6102, 5115, 10564, 1114, 10565, 2182, 8693, 10566, 10576, 504, 10577, 8984, 8864, 5735, 1259, 7761, 10581, 572, 1382, 10372, 10575, 2]
 // Exports: NativeGiftContextProvider
 
-// Module 10588 (NativeGiftContext)
+// Module 10561 (NativeGiftContext)
 import LoggerDefault from "Logger" /* 3 */;
 import Fragment from "Fragment" /* 21 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -12,18 +12,18 @@ import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
 import intl3 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5763 */;
-import ContextUtilsDefault from "ContextUtils" /* 6129 */;
-import Constants3 from "Constants" /* 6135 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7789 */;
-import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 10399 */;
-import PremiumGiftingIntentActionCreators from "PremiumGiftingIntentActionCreators" /* 10608 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5735 */;
+import ContextUtilsDefault from "ContextUtils" /* 6101 */;
+import Constants3 from "Constants" /* 6107 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7761 */;
+import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 10372 */;
+import PremiumGiftingIntentActionCreators from "PremiumGiftingIntentActionCreators" /* 10581 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9007 */;
-import PromotionsStore from "PromotionsStore" /* 9739 */;
-import GiftCodeRecord from "GiftCodeRecord" /* 10589 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8979 */;
+import PromotionsStore from "PromotionsStore" /* 9711 */;
+import GiftCodeRecord from "GiftCodeRecord" /* 10562 */;
 import UserStore from "UserStore" /* 1391 */;
 import PremiumConstants from "PremiumConstants" /* 1393 */;
 import size from "module_2" /* 2 */;
@@ -311,7 +311,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
     let closure_10 = tmp5;
     setCustomGiftMessage = tmp9;
     let closure_12 = tmp26;
-    let obj6 = { orderId: "Array", planId: "formatToPlainString", planSelection: obj7, giftInfo: "M4 12H1v1h3v-1Z" };
+    let obj6 = { orderId: "Array", planId: "formatToPlainString", planSelection: obj7, giftInfo: "2026-11-mobile-voice-message-playback-speed" };
     obj7 = { premiumType, planInterval: first1 };
     constants = obj.useRef(obj6);
     let closure_14 = obj.useRef(false);
@@ -428,7 +428,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
                         const obj2 = { value, done: true };
                         return obj2;
                       } else {
-                        return { value: "JSON", done: null };
+                        return { value: "JSON", done: "+95" };
                       }
                     } else {
                       try {
@@ -492,7 +492,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
                               if (ref.current.orderId !== closure_129_6) {
                                 needsPlanSync = 0;
                                 c5 = 3;
-                                return { value: "JSON", done: null };
+                                return { value: "JSON", done: "+95" };
                               } else {
                                 expectedRevision = revision.revision;
                                 needsPlanSync(revision);
@@ -513,7 +513,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
                                 if (ref.current.orderId !== closure_129_6) {
                                   needsPlanSync = 0;
                                   c5 = 3;
-                                  return { value: "JSON", done: null };
+                                  return { value: "JSON", done: "+95" };
                                 }
                               }
                             } else if (arg0 === 1) {
@@ -527,14 +527,14 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
                               expectedRevision = value;
                               if (ref.current.orderId !== closure_129_6) {
                                 c5 = 3;
-                                return { value: "JSON", done: null };
+                                return { value: "JSON", done: "+95" };
                               } else {
                                 ref.current.giftInfo = current;
                                 tmp67(expectedRevision);
                               }
                             }
                             c5 = 3;
-                            return { value: "JSON", done: null };
+                            return { value: "JSON", done: "+95" };
                           }
                           ref.current.planId = planId;
                           const obj15 = { premiumType, planInterval };
@@ -651,7 +651,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
           } else if (arg0 === 2) {
             return { value, done: true };
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } else {
           try {
@@ -704,7 +704,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
               c4 = 0;
             }
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           } catch (tmp28) {
             closure_3 = tmp28;
             if (0 === c4) {
@@ -745,7 +745,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -790,7 +790,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
               onClose = 0;
             }
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp20) {
           if (0 === onClose) {
@@ -826,7 +826,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } else {
           let c5;
@@ -902,7 +902,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
                     const tmp27 = closure_1_19(false);
                   }
                   c7 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "JSON", done: "+95" };
                 }
               } else if (2 === tmp4) {
                 c5 = 0;
@@ -950,7 +950,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
                         } else if (arg0 === 2) {
                           return { value, done: true };
                         } else {
-                          return { value: "JSON", done: null };
+                          return { value: "JSON", done: "+95" };
                         }
                       } else {
                         try {
@@ -983,7 +983,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
                                 }
                               }
                               c7 = 3;
-                              return { value: "JSON", done: null };
+                              return { value: "JSON", done: "+95" };
                             }
                           } else if (1 === c6) {
                             c4 = 0;

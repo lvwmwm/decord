@@ -1,15 +1,15 @@
-// Module ID: 14780
-// Function ID: 14781
+// Module ID: 14849
+// Function ID: 14850
 // Name: OrbsRewardBackground
-// Dependencies: [32, 19, 5328, 2126, 21, 504, 1091, 6051, 14781, 9054, 14782, 2]
+// Dependencies: [32, 19, 5300, 2126, 21, 504, 1091, 6023, 14850, 9026, 14851, 2]
 // Exports: OrbsRewardBackground
 
-// Module 14780 (OrbsRewardBackground)
-import FastImageDefault from "FastImage" /* 6051 */;
-import _modDef14781 from "module_14781" /* 14781 */;
+// Module 14849 (OrbsRewardBackground)
+import FastImageDefault from "FastImage" /* 6023 */;
+import _modDef14850 from "module_14850" /* 14850 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5328 */;
+import AccessibilityStore from "AccessibilityStore" /* 5300 */;
 import AppStateStore from "AppStateStore" /* 2126 */;
 import Fragment_mod from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -19,7 +19,7 @@ let dependencyMap, importDefault;
 let metroImportAll;
 let metroImportDefault;
 let tmp15;
-const _modDef14782 = tmp15(14782);
+const _modDef14851 = tmp15(14851);
 let _slicedToArray = _slicedToArray_mod;
 let react = react_mod;
 let Fragment = Fragment_mod;
@@ -72,7 +72,7 @@ export function OrbsRewardBackground(arg0) {
   }, items2);
   const Fragment = obj3.Fragment;
   const obj4 = { source: obj5, style, resizeMode: "cover", onLoad: callback };
-  obj5 = { uri: _modDef14781 };
+  obj5 = { uri: _modDef14850 };
   const tmp16 = FastImageDefault;
   const children = [closure_7(tmp16, obj4), ];
   let tmp14Result = !stateFromStores && stateFromStores1 === ACTIVE;
@@ -80,8 +80,8 @@ export function OrbsRewardBackground(arg0) {
   const tmp14 = closure_7;
   if (tmp14Result) {
     const obj6 = { source: obj7, style, resizeMode: "cover", onLoad: callback1, disableFocus: true, playInBackground: true, preventsDisplaySleepDuringVideoPlayback: false };
-    obj7 = { uri: _modDef14782 };
-    const VideoComponent = tmp(9054).VideoComponent;
+    obj7 = { uri: _modDef14851 };
+    const VideoComponent = tmp(9026).VideoComponent;
     tmp14Result = tmp14(VideoComponent, obj6);
   }
   children[1] = tmp14Result;

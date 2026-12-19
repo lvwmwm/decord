@@ -1,21 +1,21 @@
-// Module ID: 15539
-// Function ID: 15540
+// Module ID: 15599
+// Function ID: 15600
 // Name: TouchableUploadAvatar
-// Dependencies: [19, 17, 21, 5327, 575, 15489, 6961, 1114, 6051, 1189, 14029, 2]
+// Dependencies: [19, 17, 21, 5299, 575, 15549, 6933, 1114, 6023, 1189, 14097, 2]
 // Exports: default
 
-// Module 15539 (TouchableUploadAvatar)
+// Module 15599 (TouchableUploadAvatar)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
-import FastImageDefault from "FastImage" /* 6051 */;
-import Pressables from "Pressables" /* 6961 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14029 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 15489 */;
+import FastImageDefault from "FastImage" /* 6023 */;
+import Pressables from "Pressables" /* 6933 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14097 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 15549 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;

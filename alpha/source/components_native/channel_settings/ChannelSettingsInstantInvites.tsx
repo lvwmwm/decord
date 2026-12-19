@@ -1,24 +1,24 @@
-// Module ID: 20065
-// Function ID: 20066
+// Module ID: 20022
+// Function ID: 20023
 // Name: ChannelSettingsInstantInvites
-// Dependencies: [32, 19, 17, 8373, 5179, 1071, 21, 5327, 575, 1636, 504, 8372, 10818, 1189, 10905, 10906, 1114, 7504, 20066, 7521, 2]
+// Dependencies: [32, 19, 17, 8345, 5151, 1071, 21, 5299, 575, 1636, 504, 8344, 10791, 1189, 10878, 10879, 1114, 7476, 20023, 7493, 2]
 // Exports: default
 
-// Module 20065 (ChannelSettingsInstantInvites)
+// Module 20022 (ChannelSettingsInstantInvites)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
-import FastestListDefault from "FastestList" /* 7521 */;
-import InstantInvite from "InstantInvite" /* 10818 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10905 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 10906 */;
+import FastestListDefault from "FastestList" /* 7493 */;
+import InstantInvite from "InstantInvite" /* 10791 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10878 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 10879 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelSettingsStore from "ChannelSettingsStore" /* 8373 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
+import ChannelSettingsStore from "ChannelSettingsStore" /* 8345 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -147,14 +147,14 @@ export default function ConnectedChannelSettingsInstantInvites() {
     tmp21 = tmp17Result;
   }
   const obj7 = { style: tmp.content, children: items8 };
-  items8 = [closure_9(tmp7(7504).SceneLoadingIndicator, {}), ];
+  items8 = [closure_9(tmp7(7476).SceneLoadingIndicator, {}), ];
   let tmp19Result = null;
   const tmp17 = closure_10;
   const tmp18 = stateFromStoresArray;
   const tmp19 = closure_9;
   if (memo1.length > 0) {
     const obj8 = { item: memo1[0], onMeasured: callback };
-    tmp19Result = tmp19(tmp2(20066), obj8);
+    tmp19Result = tmp19(tmp2(20023), obj8);
   }
   items8[1] = tmp19Result;
   tmp17Result = tmp17(tmp18, obj7);

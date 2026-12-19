@@ -1,23 +1,23 @@
-// Module ID: 17940
-// Function ID: 17941
+// Module ID: 17997
+// Function ID: 17998
 // Name: AndroidMessageNotificationsSetting
-// Dependencies: [17921, 8586, 1382, 11993, 1114, 16644, 3360, 17927, 2]
+// Dependencies: [17978, 8558, 1382, 12146, 1114, 16701, 3330, 17984, 2]
 // Exports: useAndroidMessageNotificationsSettingValue, useHasAndroidMessageNotificationsSetting
 
-// Module 17940 (AndroidMessageNotificationsSetting)
+// Module 17997 (AndroidMessageNotificationsSetting)
 import intl2 from "intl" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import _modDef3360 from "module_3360" /* 3360 */;
-import SettingsConstants from "SettingsConstants" /* 8586 */;
-import MobileNotifSettings from "MobileNotifSettings" /* 17927 */;
-import AndroidNotificationSettingsStore from "AndroidNotificationSettingsStore" /* 17921 */;
-import SettingBuilders_mod from "SettingBuilders" /* 11993 */;
+import _modDef3330 from "module_3330" /* 3330 */;
+import SettingsConstants from "SettingsConstants" /* 8558 */;
+import MobileNotifSettings from "MobileNotifSettings" /* 17984 */;
+import AndroidNotificationSettingsStore from "AndroidNotificationSettingsStore" /* 17978 */;
+import SettingBuilders_mod from "SettingBuilders" /* 12146 */;
 import size from "module_2" /* 2 */;
 
 let c3;
 let setAndroidMessageNotificationsEnabled;
 let tmp2;
-const notifications_NotificationSettingsUtils = tmp2(16644);
+const notifications_NotificationSettingsUtils = tmp2(16701);
 function useAndroidMessageNotificationsSettingValue() {
   let flag = _false();
   if (flag == null) {
@@ -57,11 +57,11 @@ const createToggle2 = SettingBuilders.createToggle;
 const obj3 = {
   useTitle() {
     const intl = intl2.intl;
-    return intl.string(_modDef3360.odJXYJ);
+    return intl.string(_modDef3330.odJXYJ);
   },
   useDescription() {
     const intl = intl2.intl;
-    return intl.string(_modDef3360.Pe0mBc);
+    return intl.string(_modDef3330.Pe0mBc);
   },
   parent: MobileNotifSettings.MobileNotifSettings.NOTIFICATIONS_REDESIGN,
   usePredicate() {

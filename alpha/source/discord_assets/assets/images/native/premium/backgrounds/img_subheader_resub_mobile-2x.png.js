@@ -1,8 +1,8 @@
-// Module ID: 10302
-// Function ID: 10303
+// Module ID: 10275
+// Function ID: 10276
 // Dependencies: [2]
 
-// Module 10302
+// Module 10275
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/backgrounds/img_subheader_resub_mobile-2x.png.js");

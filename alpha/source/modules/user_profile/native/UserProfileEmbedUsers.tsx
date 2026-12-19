@@ -1,12 +1,12 @@
-// Module ID: 12003
-// Function ID: 12004
+// Module ID: 12155
+// Function ID: 12156
 // Name: UserProfileEmbedUsers
-// Dependencies: [32, 5957, 12004, 8910, 12010, 2]
+// Dependencies: [32, 5929, 12156, 8882, 12162, 2]
 // Exports: areUserProfileEmbedUsersEqual, collectUserProfileEmbedUserIds, getUnloadedUserProfileEmbedFrameSkuIds, getUserProfileEmbedUsers
 
-// Module 12003 (UserProfileEmbedUsers)
-import CodedLink from "CodedLink" /* 5957 */;
-import UserProfileEmbedCard from "UserProfileEmbedCard" /* 12004 */;
+// Module 12155 (UserProfileEmbedUsers)
+import CodedLink from "CodedLink" /* 5929 */;
+import UserProfileEmbedCard from "UserProfileEmbedCard" /* 12156 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
@@ -69,7 +69,7 @@ export function getUnloadedUserProfileEmbedFrameSkuIds(arg0, guildId) {
     let tmp2 = nextResult;
     let obj2 = UserProfileEmbedCard;
     if (!obj2.isUserProfileEmbedRestricted(nextResult)) {
-      let tmp3Result = tmp3(8910);
+      let tmp3Result = tmp3(8882);
       let displayProfile = tmp3Result.getDisplayProfile(tmp2, guildId);
       let skuId;
       if (displayProfile != null) {
@@ -81,7 +81,7 @@ export function getUnloadedUserProfileEmbedFrameSkuIds(arg0, guildId) {
       let tmp8 = skuId;
       let tmp9 = null != skuId;
       if (tmp9) {
-        let tmp3Result2 = tmp3(12010);
+        let tmp3Result2 = tmp3(12162);
         tmp9 = null == tmp3Result2.getUserProfileEmbedProfileFrame(tmp8);
       }
       if (tmp9) {

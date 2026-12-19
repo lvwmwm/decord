@@ -1,14 +1,14 @@
-// Module ID: 17261
-// Function ID: 17262
+// Module ID: 17317
+// Function ID: 17318
 // Name: useRefetchWhenSelectedTeenMissing
-// Dependencies: [5, 19, 8444, 4, 504, 8443, 8447, 2]
+// Dependencies: [5, 19, 8416, 4, 504, 8415, 8419, 2]
 // Exports: default
 
-// Module 17261 (useRefetchWhenSelectedTeenMissing)
+// Module 17317 (useRefetchWhenSelectedTeenMissing)
 import logger_Logger from "logger/Logger" /* 4 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8444 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8416 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5, closure_2;
@@ -50,7 +50,7 @@ export default function useRefetchWhenSelectedTeenMissing() {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } else {
           let c3;
@@ -91,7 +91,7 @@ export default function useRefetchWhenSelectedTeenMissing() {
                 c3 = 0;
               }
               c5 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "+95" };
             }
           } catch (tmp14) {
             closure_2 = tmp14;

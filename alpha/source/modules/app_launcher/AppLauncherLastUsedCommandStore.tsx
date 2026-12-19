@@ -1,9 +1,9 @@
-// Module ID: 13340
-// Function ID: 13341
+// Module ID: 13411
+// Function ID: 13412
 // Name: AppLauncherLastUsedCommandStore
 // Dependencies: [1088, 504, 572, 2]
 
-// Module 13340 (AppLauncherLastUsedCommandStore)
+// Module 13411 (AppLauncherLastUsedCommandStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;

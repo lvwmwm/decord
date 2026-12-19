@@ -1,25 +1,25 @@
-// Module ID: 16240
-// Function ID: 16241
+// Module ID: 16297
+// Function ID: 16298
 // Name: UserProfileContactButtons
-// Dependencies: [5, 19, 17, 5269, 1071, 21, 5327, 575, 5869, 7762, 9005, 16130, 504, 5527, 16241, 6054, 1114, 13831, 8122, 12416, 5764, 5903, 8119, 6045, 16243, 8201, 6891, 9220, 14898, 2]
+// Dependencies: [5, 19, 17, 5241, 1071, 21, 5299, 575, 5841, 7734, 8977, 16187, 504, 5499, 16298, 6026, 1114, 13899, 8094, 12542, 5736, 5875, 8091, 6017, 16300, 8173, 6863, 9192, 14967, 2]
 // Exports: default
 
-// Module 16240 (UserProfileContactButtons)
+// Module 16297 (UserProfileContactButtons)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
-import components_Button_Button from "components/Button/Button" /* 5869 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5903 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8122 */;
-import navigateToLastChannelDefault from "navigateToLastChannel" /* 12416 */;
-import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13831 */;
-import ConfirmStartCall from "ConfirmStartCall" /* 14898 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
+import components_Button_Button from "components/Button/Button" /* 5841 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5875 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8094 */;
+import navigateToLastChannelDefault from "navigateToLastChannel" /* 12542 */;
+import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13899 */;
+import ConfirmStartCall from "ConfirmStartCall" /* 14967 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5269 */;
+import RelationshipStore from "RelationshipStore" /* 5241 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -65,19 +65,19 @@ function FriendRequestButton(user) {
   let userDisplayName;
   ({ hasCustomProfileTheme, ButtonComponent } = user);
   const tmp = trackUserProfileAction;
-  const newestAnalyticsLocation = trackUserProfileAction(7762)().newestAnalyticsLocation;
-  let obj = user(9005);
+  const newestAnalyticsLocation = trackUserProfileAction(7734)().newestAnalyticsLocation;
+  let obj = user(8977);
   trackUserProfileAction = obj.useUserProfileAnalyticsContext().trackUserProfileAction;
   if (_location == null) {
     _location = newestAnalyticsLocation;
   }
   dependencyMap = { location: _location };
-  const tmp3Result = user(16130);
+  const tmp3Result = user(16187);
   const gameFriendsForUser = tmp3Result.useGameFriendsForUser(user.id);
   const items = [RelationshipStore];
   const tmp3Result2 = user(504);
   stateFromStores = tmp3Result2.useStateFromStores(items, () => RelationshipStore.getRelationshipType(user.id));
-  const tmpResult = tmp(5527);
+  const tmpResult = tmp(5499);
   userDisplayName = tmpResult.useName(user);
   if (stateFromStores !== RelationshipTypes.FRIEND) {
     if (stateFromStores !== RelationshipTypes.BLOCKED) {
@@ -90,9 +90,9 @@ function FriendRequestButton(user) {
         let stringResult;
         let string2Result;
         if (stateFromStores === RelationshipTypes.PENDING_OUTGOING) {
-          UserPlusIcon = tmp3(16241).UserClockIcon;
+          UserPlusIcon = tmp3(16298).UserClockIcon;
         } else {
-          UserPlusIcon = tmp3(6054).UserPlusIcon;
+          UserPlusIcon = tmp3(6026).UserPlusIcon;
         }
         const intl = tmp3(1114).intl;
         const string = intl.string;
@@ -217,7 +217,7 @@ export default function UserProfileContactButtons(user) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         let c3;
@@ -261,7 +261,7 @@ export default function UserProfileContactButtons(user) {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp13) {
           closure_2 = tmp13;

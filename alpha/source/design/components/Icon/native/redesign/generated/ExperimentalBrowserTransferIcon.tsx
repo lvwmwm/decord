@@ -1,14 +1,14 @@
-// Module ID: 19053
-// Function ID: 19054
+// Module ID: 19110
+// Function ID: 19111
 // Name: ExperimentalBrowserTransferIcon
-// Dependencies: [19, 21, 575, 6050, 19054, 2]
+// Dependencies: [19, 21, 575, 6022, 19111, 2]
 // Exports: ExperimentalBrowserTransferIcon
 
-// Module 19053 (ExperimentalBrowserTransferIcon)
+// Module 19110 (ExperimentalBrowserTransferIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6050 */;
-import AssetRegistry from "AssetRegistry" /* 19054 */;
+import BaseIconImage2 from "BaseIconImage" /* 6022 */;
+import AssetRegistry from "AssetRegistry" /* 19111 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

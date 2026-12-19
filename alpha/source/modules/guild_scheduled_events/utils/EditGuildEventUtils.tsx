@@ -1,14 +1,14 @@
-// Module ID: 9264
-// Function ID: 9265
+// Module ID: 9236
+// Function ID: 9237
 // Name: EditGuildEventUtils
-// Dependencies: [502, 5184, 9251, 9265, 2]
+// Dependencies: [502, 5156, 9223, 9237, 2]
 // Exports: convertToFakeGuildEvent, getInitialGuildEventData, isEditingEvent, isExistingGuildEvent, recurrenceRuleFromServer, recurrenceRuleToServer
 
-// Module 9264 (EditGuildEventUtils)
-import ScheduleUtils from "ScheduleUtils" /* 9251 */;
-import EntityUtils from "EntityUtils" /* 9265 */;
+// Module 9236 (EditGuildEventUtils)
+import ScheduleUtils from "ScheduleUtils" /* 9223 */;
+import EntityUtils from "EntityUtils" /* 9237 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5184 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5156 */;
 import size from "module_2" /* 2 */;
 
 let c3;

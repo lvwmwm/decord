@@ -1,22 +1,22 @@
-// Module ID: 18996
-// Function ID: 18997
+// Module ID: 19053
+// Function ID: 19054
 // Name: YouBarBackground
-// Dependencies: [19, 17, 17489, 21, 5327, 575, 7020, 5882, 671, 5846, 17587, 1661, 5866, 2]
+// Dependencies: [19, 17, 17545, 21, 5299, 575, 6992, 5854, 671, 5818, 17644, 1661, 5838, 2]
 
-// Module 18996 (YouBarBackground)
+// Module 19053 (YouBarBackground)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import _mod1661 from "module_1661" /* 1661 */;
-import useToken2 from "useToken" /* 5846 */;
-import spring_spring from "spring/spring" /* 5866 */;
-import LinearGradientDefault from "LinearGradient" /* 5882 */;
-import _modDef7020 from "module_7020" /* 7020 */;
-import useQuestDockAnimatedBorderRadiusDefault from "useQuestDockAnimatedBorderRadius" /* 17587 */;
+import useToken2 from "useToken" /* 5818 */;
+import spring_spring from "spring/spring" /* 5838 */;
+import LinearGradientDefault from "LinearGradient" /* 5854 */;
+import _modDef6992 from "module_6992" /* 6992 */;
+import useQuestDockAnimatedBorderRadiusDefault from "useQuestDockAnimatedBorderRadius" /* 17644 */;
 import react from "react" /* 19 */;
-import YouBarConstants from "YouBarConstants" /* 17489 */;
+import YouBarConstants from "YouBarConstants" /* 17545 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
 
 let obj1, tmp2;
@@ -46,7 +46,7 @@ function YouBarMaskedBackground(barWidth) {
   rect = { position: "absolute", top: 0, left: 0, right: 0, bottom: YOU_BAR_HEIGHT / 2 - 1, backgroundColor: "black" };
   items = [, , ];
   const tmp = closure_8();
-  const tmp3 = _modDef7020;
+  const tmp3 = _modDef6992;
   items[0] = metroRequire(View, obj3);
   const obj4 = { style: { position: "absolute", top: YOU_BAR_HEIGHT / 2, left: diff - 1, right: 0, bottom: 0, backgroundColor: "black" } };
   items[1] = metroRequire(View, obj4);

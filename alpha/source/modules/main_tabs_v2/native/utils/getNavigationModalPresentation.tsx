@@ -1,13 +1,13 @@
-// Module ID: 10811
-// Function ID: 10812
+// Module ID: 10784
+// Function ID: 10785
 // Name: getNavigationModalPresentation
-// Dependencies: [1382, 7421, 5284, 9084, 1502, 2]
+// Dependencies: [1382, 7393, 5256, 9056, 1502, 2]
 // Exports: default
 
-// Module 10811 (getNavigationModalPresentation)
-import DeviceUtils from "DeviceUtils" /* 5284 */;
-import useIsWindowLarge from "useIsWindowLarge" /* 7421 */;
-import DeviceOrientation from "DeviceOrientation" /* 9084 */;
+// Module 10784 (getNavigationModalPresentation)
+import DeviceUtils from "DeviceUtils" /* 5256 */;
+import useIsWindowLarge from "useIsWindowLarge" /* 7393 */;
+import DeviceOrientation from "DeviceOrientation" /* 9056 */;
 import PlatformUtils_mod from "PlatformUtils" /* 1382 */;
 import size_mod from "module_2" /* 2 */;
 

@@ -1,21 +1,21 @@
-// Module ID: 13290
-// Function ID: 13291
+// Module ID: 13361
+// Function ID: 13362
 // Name: ApplicationDirectoryActionCreators
-// Dependencies: [5, 5858, 2198, 1364, 7764, 13291, 13292, 13287, 13293, 13294, 1071, 572, 12013, 1288, 13288, 1382, 13295, 13296, 13297, 2]
+// Dependencies: [5, 5830, 2198, 1364, 7736, 13362, 13363, 13358, 13364, 13365, 1071, 572, 12165, 1288, 13359, 1382, 13366, 13367, 13368, 2]
 // Exports: fetchCollections, fetchIntegrationApplicationIdsForMyGuilds, getApplication, getCategories, getEmbedApplication, getSimilarApplications, search
 
-// Module 13290 (ApplicationDirectoryActionCreators)
+// Module 13361 (ApplicationDirectoryActionCreators)
 import Constants from "Constants" /* 1071 */;
-import ApplicationDirectoryApplicationsStore2 from "ApplicationDirectoryApplicationsStore" /* 7764 */;
-import ApplicationDirectorySearchStore2 from "ApplicationDirectorySearchStore" /* 13287 */;
-import ApplicationDirectoryCollectionsStore2 from "ApplicationDirectoryCollectionsStore" /* 13292 */;
-import ApplicationDirectorySimilarApplicationsStore2 from "ApplicationDirectorySimilarApplicationsStore" /* 13293 */;
-import MyGuildApplicationsStore2 from "MyGuildApplicationsStore" /* 13294 */;
+import ApplicationDirectoryApplicationsStore2 from "ApplicationDirectoryApplicationsStore" /* 7736 */;
+import ApplicationDirectorySearchStore2 from "ApplicationDirectorySearchStore" /* 13358 */;
+import ApplicationDirectoryCollectionsStore2 from "ApplicationDirectoryCollectionsStore" /* 13363 */;
+import ApplicationDirectorySimilarApplicationsStore2 from "ApplicationDirectorySimilarApplicationsStore" /* 13364 */;
+import MyGuildApplicationsStore2 from "MyGuildApplicationsStore" /* 13365 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
-import DevSettingsStore from "DevSettingsStore" /* 5858 */;
+import DevSettingsStore from "DevSettingsStore" /* 5830 */;
 import LocaleStore from "LocaleStore" /* 2198 */;
 import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1364 */;
-import ApplicationDirectoryCategoriesStore from "ApplicationDirectoryCategoriesStore" /* 13291 */;
+import ApplicationDirectoryCategoriesStore from "ApplicationDirectoryCategoriesStore" /* 13362 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 
@@ -117,7 +117,7 @@ obj = function _getCategories() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -161,7 +161,7 @@ obj = function _getCategories() {
           obj.dispatch(obj8);
         }
         c3 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       } catch (tmp17) {
         c3 = 3;
         throw tmp17;
@@ -458,7 +458,7 @@ obj = function _fetchIntegrationApplicationIdsForMyGuilds() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c3;
@@ -536,7 +536,7 @@ obj = function _fetchIntegrationApplicationIdsForMyGuilds() {
           c3 = 0;
         }
         c5 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       } catch (tmp32) {
         if (0 === c3) {
           c5 = 3;
@@ -567,7 +567,7 @@ let result = size.fileFinishedImporting("modules/global_discovery_apps/Applicati
 export function getEmbedApplication(applicationId) {
   let c1;
   let closure_3;
-  const f106351 = async (arg0, value) => {
+  const f106629 = async (arg0, value) => {
     let obj7;
     let tmp;
     let tmp2;
@@ -595,7 +595,7 @@ export function getEmbedApplication(applicationId) {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -649,7 +649,7 @@ export function getEmbedApplication(applicationId) {
             if (closure_129_3 !== closure_1_20) {
               let num5 = 3;
               c5 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "+95" };
             } else {
               status = undefined;
               if (tmp15 != null) {
@@ -704,7 +704,7 @@ export function getEmbedApplication(applicationId) {
               c3 = 0;
               let num2 = 3;
               c5 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "+95" };
             } else {
               let tmp9 = tmp;
               let tmp10 = isInvalidApplication;
@@ -717,7 +717,7 @@ export function getEmbedApplication(applicationId) {
           }
           let num6 = 3;
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         } catch (tmp42) {
           let tmp43 = tmp42;
           isInvalidApplication = tmp42;
@@ -751,7 +751,7 @@ export function getEmbedApplication(applicationId) {
         obj3.dispatch(obj4);
         _asyncToGenerator = closure_20;
         const obj5 = require("codedLinkQueue");
-        const result1 = obj5.queueMessageLinkFetch(_asyncToGenerator(f106351));
+        const result1 = obj5.queueMessageLinkFetch(_asyncToGenerator(f106629));
       }
     }
   }

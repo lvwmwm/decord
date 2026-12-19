@@ -1,21 +1,21 @@
-// Module ID: 20699
-// Function ID: 20700
+// Module ID: 20655
+// Function ID: 20656
 // Name: MessageCodedLinkManager
-// Dependencies: [32, 5, 6161, 8406, 6263, 5231, 1082, 5953, 5957, 12013, 8132, 20700, 8696, 20701, 12569, 20702, 20703, 7715, 20704, 20705, 2]
+// Dependencies: [32, 5, 6133, 8378, 6235, 5203, 1082, 5925, 5929, 12165, 8104, 20656, 8668, 20657, 12654, 20658, 20659, 7687, 20660, 20661, 2]
 
-// Module 20699 (MessageCodedLinkManager)
+// Module 20655 (MessageCodedLinkManager)
 import Constants from "Constants" /* 1082 */;
-import findCodedLinksDefault from "findCodedLinks" /* 5953 */;
-import CodedLink from "CodedLink" /* 5957 */;
-import resolveMessageInvite from "resolveMessageInvite" /* 20704 */;
-import setupLoadFromMessageManagerHandlersDefault from "setupLoadFromMessageManagerHandlers" /* 20705 */;
+import findCodedLinksDefault from "findCodedLinks" /* 5925 */;
+import CodedLink from "CodedLink" /* 5929 */;
+import resolveMessageInvite from "resolveMessageInvite" /* 20660 */;
+import setupLoadFromMessageManagerHandlersDefault from "setupLoadFromMessageManagerHandlers" /* 20661 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildTemplateStore from "GuildTemplateStore" /* 6161 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 8406 */;
-import MessageStore from "MessageStore" /* 6263 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5231 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7715 */;
+import GuildTemplateStore from "GuildTemplateStore" /* 6133 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 8378 */;
+import MessageStore from "MessageStore" /* 6235 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;
 import size from "module_2" /* 2 */;
 
 let c0, c1, c2;
@@ -53,7 +53,7 @@ function resolveMessageCodedLinks(content) {
                 const obj3 = { value, done: true };
                 return obj3;
               } else {
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "+95" };
               }
             } else {
               try {
@@ -85,7 +85,7 @@ function resolveMessageCodedLinks(content) {
                   return obj;
                 }
                 c0 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "+95" };
               } catch (tmp9) {
                 c0 = 3;
                 throw tmp9;
@@ -129,7 +129,7 @@ function resolveMessageCodedLinks(content) {
                                                       const obj2 = { value, done: true };
                                                       return obj2;
                                                     } else {
-                                                      return { value: "JSON", done: null };
+                                                      return { value: "JSON", done: "+95" };
                                                     }
                                                   } else {
                                                     try {
@@ -161,7 +161,7 @@ function resolveMessageCodedLinks(content) {
                                                         const promise = c1(c2[14])(closure_128_0);
                                                         promise.catch(closure_1_9);
                                                         c2 = 3;
-                                                        return { value: "JSON", done: null };
+                                                        return { value: "JSON", done: "+95" };
                                                       }
                                                     } catch (tmp13) {
                                                       c2 = 3;
@@ -237,7 +237,7 @@ function resolveMessageCodedLinks(content) {
                     const obj3 = { value, done: true };
                     return obj3;
                   } else {
-                    return { value: "JSON", done: null };
+                    return { value: "JSON", done: "+95" };
                   }
                 } else {
                   try {
@@ -269,7 +269,7 @@ function resolveMessageCodedLinks(content) {
                       return obj;
                     }
                     c0 = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "JSON", done: "+95" };
                   } catch (tmp9) {
                     c0 = 3;
                     throw tmp9;
@@ -313,7 +313,7 @@ function resolveMessageCodedLinks(content) {
                                                           const obj2 = { value, done: true };
                                                           return obj2;
                                                         } else {
-                                                          return { value: "JSON", done: null };
+                                                          return { value: "JSON", done: "+95" };
                                                         }
                                                       } else {
                                                         try {
@@ -345,7 +345,7 @@ function resolveMessageCodedLinks(content) {
                                                             const promise = c1(c2[14])(closure_128_0);
                                                             promise.catch(closure_1_9);
                                                             c2 = 3;
-                                                            return { value: "JSON", done: null };
+                                                            return { value: "JSON", done: "+95" };
                                                           }
                                                         } catch (tmp13) {
                                                           c2 = 3;
@@ -638,34 +638,34 @@ class MessageCodedLinkManager extends AutomaticLifecycleManager {
     }
   }
   setupInviteSubscriptions() {
-    const f123896 = (arg0) => {
+    const f123795 = (arg0) => {
       if (typeof updateMessageInvites === "function") {
         updateMessageInvites(arg0);
       } else if (updateMessageInvites != null) {
         updateMessageInvites.callback(arg0);
       }
-      f123904(arg0);
+      f123803(arg0);
     };
     const self = this;
     const MESSAGE_CREATE = this.actions.MESSAGE_CREATE;
-    const f123901 = (message) => MESSAGE_CREATE.updateMessageInvites(message.message);
-    const obj = { autoSubscribe: false, callback: f123896 };
+    const f123800 = (message) => MESSAGE_CREATE.updateMessageInvites(message.message);
+    const obj = { autoSubscribe: false, callback: f123795 };
     this.actions.MESSAGE_CREATE = obj;
     const MESSAGE_UPDATE = this.actions.MESSAGE_UPDATE;
-    const f123902 = (message) => MESSAGE_UPDATE.updateMessageInvites(message.message);
-    this.actions.MESSAGE_UPDATE = f123896;
+    const f123801 = (message) => MESSAGE_UPDATE.updateMessageInvites(message.message);
+    this.actions.MESSAGE_UPDATE = f123795;
     const LOAD_MESSAGES_SUCCESS = this.actions.LOAD_MESSAGES_SUCCESS;
-    const f123903 = (messages) => {
+    const f123802 = (messages) => {
       messages = messages.messages;
       return messages.forEach(LOAD_MESSAGES_SUCCESS.updateMessageInvites);
     };
-    this.actions.LOAD_MESSAGES_SUCCESS = f123896;
+    this.actions.LOAD_MESSAGES_SUCCESS = f123795;
     let closure_0 = this.actions.LOAD_MESSAGES_AROUND_SUCCESS;
-    const f123904 = (messages) => {
+    const f123803 = (messages) => {
       messages = messages.messages;
       return messages.forEach(updateMessageInvites.updateMessageInvites);
     };
-    this.actions.LOAD_MESSAGES_AROUND_SUCCESS = f123896;
+    this.actions.LOAD_MESSAGES_AROUND_SUCCESS = f123795;
     this.actions.LOCAL_MESSAGES_LOADED = {
       autoSubscribe: false,
       callback(messages) {

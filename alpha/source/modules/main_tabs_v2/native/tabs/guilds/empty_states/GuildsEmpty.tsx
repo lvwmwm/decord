@@ -1,27 +1,27 @@
-// Module ID: 18871
-// Function ID: 18872
+// Module ID: 18928
+// Function ID: 18929
 // Name: GuildsEmpty
-// Dependencies: [32, 19, 17, 5197, 502, 5191, 5697, 1071, 21, 5327, 575, 5855, 13918, 18872, 1114, 5854, 5869, 1509, 563, 5862, 1267, 5530, 5474, 10071, 17492, 2]
+// Dependencies: [32, 19, 17, 5169, 502, 5163, 5669, 1071, 21, 5299, 575, 5827, 13986, 18929, 1114, 5826, 5841, 1509, 563, 5834, 1267, 5502, 5446, 10043, 17548, 2]
 
-// Module 18871 (GuildsEmpty)
+// Module 18928 (GuildsEmpty)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
-import GuildRecord from "GuildRecord" /* 5197 */;
-import FavoritesUtils from "FavoritesUtils" /* 5530 */;
-import Stack_Stack from "Stack/Stack" /* 5854 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import components_Button_Button from "components/Button/Button" /* 5869 */;
-import CreateGuildModalActionCreatorsDefault from "CreateGuildModalActionCreators" /* 13918 */;
-import CheersSpotIllustration from "CheersSpotIllustration" /* 18872 */;
+import GuildRecord from "GuildRecord" /* 5169 */;
+import FavoritesUtils from "FavoritesUtils" /* 5502 */;
+import Stack_Stack from "Stack/Stack" /* 5826 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import components_Button_Button from "components/Button/Button" /* 5841 */;
+import CreateGuildModalActionCreatorsDefault from "CreateGuildModalActionCreators" /* 13986 */;
+import CheersSpotIllustration from "CheersSpotIllustration" /* 18929 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildStore from "GuildStore" /* 5191 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5697 */;
+import GuildStore from "GuildStore" /* 5163 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5669 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -139,7 +139,7 @@ const memoResult = react.memo(function GuildsEmpty(arg0) {
   }
   selectedGuildId = tmp6;
   let obj3 = { type: tmp2(1267).ImpressionTypes.VIEW, name: tmp2(1267).ImpressionNames.GUILDS_EMPTY_NUX };
-  const tmp7 = selectedGuildId(5862);
+  const tmp7 = selectedGuildId(5834);
   tmp7(obj3);
   const items1 = [tmp6, navigation];
   const effect = react.useEffect(() => {
@@ -191,7 +191,7 @@ const memoResult = react.memo(function GuildsEmpty(arg0) {
                 found = guildsArray.find((item) => !closure_1_7(item));
               }
               if (null != found) {
-                const tmp23Result = tmp23(5474);
+                const tmp23Result = tmp23(5446);
                 let closure_0 = _slicedToArray(tmp23Result.getInitialGuildState(found.id, undefined, false), 2)[1];
                 obj2.dispatch(() => {
                   const CommonActions = navigation(closure_2_2[17]).CommonActions;
@@ -204,9 +204,9 @@ const memoResult = react.memo(function GuildsEmpty(arg0) {
       }
     }
   }, items1);
-  const tmp2Result = navigation(10071);
+  const tmp2Result = navigation(10043);
   const isScreenLandscape = tmp2Result.useIsScreenLandscape();
-  navigation(17492);
+  navigation(17548);
   let tmp14Result = null;
   if (stateFromStores) {
     const obj4 = { style: items2, children: items3 };
@@ -215,7 +215,7 @@ const memoResult = react.memo(function GuildsEmpty(arg0) {
     let tmp15 = closure_5;
     obj6 = { style: tmp.headerInner, children: closure_13(Text, obj7) };
     obj7 = { color: "mobile-text-heading-primary", variant: "heading-lg/semibold", maxFontSizeMultiplier: 1.75, accessibilityRole: "header", children: intl.string(navigation(1114).t["7hB4kg"]) };
-    Text = tmp2(5855).Text;
+    Text = tmp2(5827).Text;
     intl = tmp2(1114).intl;
     items3 = [closure_13(closure_5, obj5), ];
     let tmp18;

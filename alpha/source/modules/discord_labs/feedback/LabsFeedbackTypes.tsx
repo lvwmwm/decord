@@ -1,0 +1,19 @@
+// Module ID: 15973
+// Function ID: 15974
+// Name: LabsFeedbackTypes
+// Dependencies: [2]
+// Exports: isActiveSurface
+
+// Module 15973 (LabsFeedbackTypes)
+import size from "module_2" /* 2 */;
+
+const obj = { POST_DISABLE: "post_disable", USAGE_TRIGGER: "usage_trigger", CHECK_IN: "check_in", LAB_ENDING: "lab_ending", TOOLBAR_ICON: "toolbar_icon", ROW_LINK: "row_link" };
+const items = [, , , ];
+({ POST_DISABLE: arr[0], USAGE_TRIGGER: arr[1], CHECK_IN: arr[2], LAB_ENDING: arr[3] } = obj);
+const result = size.fileFinishedImporting("modules/discord_labs/feedback/LabsFeedbackTypes.tsx");
+
+export const LabFeedbackSurface = obj;
+export const ACTIVE_SURFACES_BY_PRIORITY = items;
+export function isActiveSurface(surface) {
+  return items.includes(surface);
+}

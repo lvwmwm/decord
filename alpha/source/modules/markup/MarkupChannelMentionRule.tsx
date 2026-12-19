@@ -1,25 +1,25 @@
-// Module ID: 6832
-// Function ID: 6833
+// Module ID: 6804
+// Function ID: 6805
 // Name: MarkupChannelMentionRule
-// Dependencies: [5232, 5179, 5191, 5259, 5269, 1391, 1071, 2161, 1418, 1114, 6833, 5943, 5952, 6834, 5900, 6831, 2076, 2]
+// Dependencies: [5204, 5151, 5163, 5231, 5241, 1391, 1071, 2161, 1418, 1114, 6805, 5915, 5924, 6806, 5872, 6803, 2076, 2]
 // Exports: getGuildIdFromChannelId
 
-// Module 6832 (MarkupChannelMentionRule)
+// Module 6804 (MarkupChannelMentionRule)
 import intl3 from "intl" /* 1114 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
 import _modDef2076 from "module_2076" /* 2076 */;
 import StringUtils from "StringUtils" /* 2161 */;
-import LinkUtils from "LinkUtils" /* 5900 */;
-import ChannelUtils from "ChannelUtils" /* 5943 */;
-import useChannelName from "useChannelName" /* 5952 */;
-import MarkupTextRuleDefault from "MarkupTextRule" /* 6831 */;
-import useChannelRoleSubscriptionStatus from "useChannelRoleSubscriptionStatus" /* 6833 */;
-import markup_ChannelUtils from "markup/ChannelUtils" /* 6834 */;
-import GatedChannelStore from "GatedChannelStore" /* 5232 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import GuildStore from "GuildStore" /* 5191 */;
-import PermissionStore from "PermissionStore" /* 5259 */;
-import RelationshipStore from "RelationshipStore" /* 5269 */;
+import LinkUtils from "LinkUtils" /* 5872 */;
+import ChannelUtils from "ChannelUtils" /* 5915 */;
+import useChannelName from "useChannelName" /* 5924 */;
+import MarkupTextRuleDefault from "MarkupTextRule" /* 6803 */;
+import useChannelRoleSubscriptionStatus from "useChannelRoleSubscriptionStatus" /* 6805 */;
+import markup_ChannelUtils from "markup/ChannelUtils" /* 6806 */;
+import GatedChannelStore from "GatedChannelStore" /* 5204 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import GuildStore from "GuildStore" /* 5163 */;
+import PermissionStore from "PermissionStore" /* 5231 */;
+import RelationshipStore from "RelationshipStore" /* 5241 */;
 import UserStore from "UserStore" /* 1391 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

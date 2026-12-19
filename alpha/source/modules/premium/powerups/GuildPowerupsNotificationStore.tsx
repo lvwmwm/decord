@@ -1,15 +1,15 @@
-// Module ID: 13696
-// Function ID: 13697
+// Module ID: 13767
+// Function ID: 13768
 // Name: GuildPowerupsNotificationStore
-// Dependencies: [8622, 5191, 8625, 13697, 504, 572, 2]
+// Dependencies: [8594, 5163, 8597, 13768, 504, 572, 2]
 
-// Module 13696 (GuildPowerupsNotificationStore)
+// Module 13767 (GuildPowerupsNotificationStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import getExpiringGuildEntitlements2 from "getExpiringGuildEntitlements" /* 13697 */;
-import GameServerStore from "GameServerStore" /* 8622 */;
-import GuildStore from "GuildStore" /* 5191 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8625 */;
+import getExpiringGuildEntitlements2 from "getExpiringGuildEntitlements" /* 13768 */;
+import GameServerStore from "GameServerStore" /* 8594 */;
+import GuildStore from "GuildStore" /* 5163 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8597 */;
 import size from "module_2" /* 2 */;
 
 let closure_5;

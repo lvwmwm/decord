@@ -1,24 +1,24 @@
-// Module ID: 12634
-// Function ID: 12635
+// Module ID: 12712
+// Function ID: 12713
 // Name: ExperimentEmbed
-// Dependencies: [19, 17, 502, 5754, 5967, 21, 8546, 5959, 12021, 12022, 5349, 12635, 12636, 12637, 8548, 12638, 5961, 5764, 5757, 7748, 7747, 12639, 12020, 2]
+// Dependencies: [19, 17, 502, 5726, 5939, 21, 8518, 5931, 12173, 12174, 5321, 12713, 12714, 12715, 8520, 12716, 5933, 5736, 5729, 7720, 7719, 12717, 12172, 2]
 // Exports: createExperimentEmbed, default
 
-// Module 12634 (ExperimentEmbed)
+// Module 12712 (ExperimentEmbed)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import themes from "themes" /* 5349 */;
-import ExperimentConstants from "ExperimentConstants" /* 5754 */;
-import ExperimentEmbedUtils from "ExperimentEmbedUtils" /* 5959 */;
-import ExperimentDevToolsUtils from "ExperimentDevToolsUtils" /* 5961 */;
-import Constants from "Constants" /* 5967 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8546 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8548 */;
-import useCodedLinksExperimentEmbeds from "useCodedLinksExperimentEmbeds" /* 12020 */;
-import useLegacyExperiments from "useLegacyExperiments" /* 12021 */;
-import useApexExperiments from "useApexExperiments" /* 12022 */;
-import useExperimentAssignments from "useExperimentAssignments" /* 12637 */;
-import AssetRegistryDefault from "AssetRegistry" /* 12638 */;
+import themes from "themes" /* 5321 */;
+import ExperimentConstants from "ExperimentConstants" /* 5726 */;
+import ExperimentEmbedUtils from "ExperimentEmbedUtils" /* 5931 */;
+import ExperimentDevToolsUtils from "ExperimentDevToolsUtils" /* 5933 */;
+import Constants from "Constants" /* 5939 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8518 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8520 */;
+import useCodedLinksExperimentEmbeds from "useCodedLinksExperimentEmbeds" /* 12172 */;
+import useLegacyExperiments from "useLegacyExperiments" /* 12173 */;
+import useApexExperiments from "useApexExperiments" /* 12174 */;
+import useExperimentAssignments from "useExperimentAssignments" /* 12715 */;
+import AssetRegistryDefault from "AssetRegistry" /* 12716 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
@@ -239,9 +239,9 @@ export function createExperimentEmbed(url, arg1) {
   resolveAssetSource = Image.resolveAssetSource;
   const tmp4Result10 = themes;
   if (tmp4Result10.isThemeDark(arg1)) {
-    tmpResult = tmp(12635);
+    tmpResult = tmp(12713);
   } else {
-    tmpResult = tmp(12636);
+    tmpResult = tmp(12714);
   }
   return obj7;
 }

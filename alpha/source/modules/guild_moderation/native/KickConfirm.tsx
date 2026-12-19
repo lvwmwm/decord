@@ -1,18 +1,18 @@
-// Module ID: 12767
-// Function ID: 12768
+// Module ID: 12840
+// Function ID: 12841
 // Name: KickConfirm
-// Dependencies: [32, 19, 17, 5191, 1391, 21, 5327, 575, 7448, 11640, 504, 12768, 6730, 6051, 12769, 5855, 1114, 5527, 12770, 4462, 12771, 12772, 7550, 5869, 2]
+// Dependencies: [32, 19, 17, 5163, 1391, 21, 5299, 575, 7420, 11794, 504, 12841, 6702, 6023, 12842, 5827, 1114, 5499, 12843, 4434, 12844, 12845, 7522, 5841, 2]
 
-// Module 12767 (KickConfirm)
+// Module 12840 (KickConfirm)
 import nativeDefault from "native" /* 575 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6730 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6702 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildStore from "GuildStore" /* 5191 */;
+import GuildStore from "GuildStore" /* 5163 */;
 import UserStore from "UserStore" /* 1391 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -75,7 +75,7 @@ const memoResult = react.memo(function KickConfirm(guildId) {
   let tmp4Result9;
   let tmp7Result4;
   let v1Ie87p;
-  const f105654 = () => ({ kicking: false, kickError: false });
+  const f105939 = () => ({ kicking: false, kickError: false });
   guildId = guildId.guildId;
   const userId = guildId.userId;
   const onKick = guildId.onKick;
@@ -107,10 +107,10 @@ const memoResult = react.memo(function KickConfirm(guildId) {
   }
   const conjureServerApp = useConjureServerApp(guildId, result);
   ref = obj.useRef("");
-  [tmp16, c6] = stateFromStores(stateFromStores1.useState(f105654), 2);
+  [tmp16, c6] = stateFromStores(stateFromStores1.useState(f105939), 2);
   const items3 = [stateFromStores, onKick, stateFromStores1];
   let tmp19Result6 = null;
-  stateFromStores(stateFromStores1.useState(f105654), 2);
+  stateFromStores(stateFromStores1.useState(f105939), 2);
   if (null != stateFromStores1) {
     tmp19Result6 = null;
     if (null != stateFromStores) {

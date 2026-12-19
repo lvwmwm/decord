@@ -1,14 +1,14 @@
-// Module ID: 19758
-// Function ID: 19759
+// Module ID: 19715
+// Function ID: 19716
 // Name: createConjureProjectFromPrompt
-// Dependencies: [5, 7964, 19759, 7912, 1114, 4462, 7920, 2]
+// Dependencies: [5, 7936, 19716, 7884, 1114, 4434, 7892, 2]
 // Exports: default, describeConjurePromptCreateFailure
 
-// Module 19758 (createConjureProjectFromPrompt)
-import _modDef4462 from "module_4462" /* 4462 */;
-import ConjureCreateErrors from "ConjureCreateErrors" /* 7920 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7964 */;
-import createConjureProjectAndOpenDefault from "createConjureProjectAndOpen" /* 19759 */;
+// Module 19715 (createConjureProjectFromPrompt)
+import _modDef4434 from "module_4434" /* 4434 */;
+import ConjureCreateErrors from "ConjureCreateErrors" /* 7892 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7936 */;
+import createConjureProjectAndOpenDefault from "createConjureProjectAndOpen" /* 19716 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -45,7 +45,7 @@ export default function createConjureProjectFromPrompt(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c3;
@@ -109,7 +109,7 @@ export default function createConjureProjectFromPrompt(arg0) {
         }
         obj3 = c4(closure_0, closure_130_0, importDefault);
         c5 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       } catch (tmp19) {
         if (0 === c3) {
           c5 = 3;
@@ -128,7 +128,7 @@ export function describeConjurePromptCreateFailure(reason) {
   let stringResult;
   if (reason instanceof ConjurePromptUploadError) {
     const intl = tmp(1114).intl;
-    stringResult = intl.string(_modDef4462["903H7m"]);
+    stringResult = intl.string(_modDef4434["903H7m"]);
   } else {
     const tmpResult = ConjureCreateErrors;
     stringResult = tmpResult.getConjureCreateErrorMessage(reason);

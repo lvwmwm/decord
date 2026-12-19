@@ -1,18 +1,18 @@
-// Module ID: 12165
-// Function ID: 12166
+// Module ID: 12318
+// Function ID: 12319
 // Name: ChannelConversationsStore
-// Dependencies: [32, 5179, 5231, 12027, 8540, 12026, 5901, 1459, 11, 1258, 572, 2]
+// Dependencies: [32, 5151, 5203, 12179, 8512, 12178, 5873, 1459, 11, 1258, 572, 2]
 
-// Module 12165 (ChannelConversationsStore)
+// Module 12318 (ChannelConversationsStore)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import LRUCacheDefault from "LRUCache" /* 1459 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5231 */;
-import ConversationConsumerStore from "ConversationConsumerStore" /* 12027 */;
-import ConversationStore from "ConversationStore" /* 8540 */;
-import SelectedConversationStore from "SelectedConversationStore" /* 12026 */;
-import ConversationConstants from "ConversationConstants" /* 5901 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
+import ConversationConsumerStore from "ConversationConsumerStore" /* 12179 */;
+import ConversationStore from "ConversationStore" /* 8512 */;
+import SelectedConversationStore from "SelectedConversationStore" /* 12178 */;
+import ConversationConstants from "ConversationConstants" /* 5873 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

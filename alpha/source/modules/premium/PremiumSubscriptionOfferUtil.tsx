@@ -1,20 +1,20 @@
-// Module ID: 8726
-// Function ID: 8727
+// Module ID: 8698
+// Function ID: 8699
 // Name: PremiumSubscriptionOfferUtil
-// Dependencies: [32, 19, 2187, 1393, 6148, 8727, 8728, 504, 2177, 2182, 8729, 8730, 2125, 8732, 2]
+// Dependencies: [32, 19, 2187, 1393, 6120, 8699, 8700, 504, 2177, 2182, 8701, 8702, 2125, 8704, 2]
 // Exports: canUseApiDiscountInfo, getDiscountInfoFromApi, renewalInvoiceChurnDiscountInfo, useFetchChurnUserDiscountOffer, useIsInPremiumOfferExperience, useIsNUXEligible, useShouldFetchChurnOffer
 
-// Module 8726 (PremiumSubscriptionOfferUtil)
+// Module 8698 (PremiumSubscriptionOfferUtil)
 import get_initialized from "get initialized" /* 504 */;
 import Server from "Server" /* 2125 */;
 import _modDef2177 from "module_2177" /* 2177 */;
 import PremiumUtils from "PremiumUtils" /* 2182 */;
-import usePremiumTrialOffer from "usePremiumTrialOffer" /* 6148 */;
-import PremiumSubscriptionTrialUtil from "PremiumSubscriptionTrialUtil" /* 8727 */;
-import usePremiumDiscountOffer from "usePremiumDiscountOffer" /* 8728 */;
-import useDiscountOfferDefault from "useDiscountOffer" /* 8729 */;
-import UserOfferActionCreators from "UserOfferActionCreators" /* 8730 */;
-import ReverseTrialUtils from "ReverseTrialUtils" /* 8732 */;
+import usePremiumTrialOffer from "usePremiumTrialOffer" /* 6120 */;
+import PremiumSubscriptionTrialUtil from "PremiumSubscriptionTrialUtil" /* 8699 */;
+import usePremiumDiscountOffer from "usePremiumDiscountOffer" /* 8700 */;
+import useDiscountOfferDefault from "useDiscountOffer" /* 8701 */;
+import UserOfferActionCreators from "UserOfferActionCreators" /* 8702 */;
+import ReverseTrialUtils from "ReverseTrialUtils" /* 8704 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import SubscriptionStore from "SubscriptionStore" /* 2187 */;
@@ -37,7 +37,7 @@ let metroImportAll;
 let metroImportDefault;
 let metroRequire;
 let unpackModuleId;
-const f96774 = () => SubscriptionStore.getPremiumTypeSubscription();
+const f96671 = () => SubscriptionStore.getPremiumTypeSubscription();
 function getDiscountInfo(active_discount_id) {
   if (authStore !== active_discount_id) {
     if (authStore2 !== active_discount_id) {
@@ -80,7 +80,7 @@ function getDiscountInfo(active_discount_id) {
 function useHasDiscountApplied() {
   const items = [SubscriptionStore];
   const obj = get_initialized;
-  const stateFromStores = obj.useStateFromStores(items, f96774);
+  const stateFromStores = obj.useStateFromStores(items, f96671);
   let prop;
   if (stateFromStores != null) {
     const metadata = stateFromStores.metadata;
@@ -108,7 +108,7 @@ export function useIsInPremiumOfferExperience() {
   if (typeof useHasDiscountApplied === "function") {
     const items = [SubscriptionStore];
     const tmpResult = get_initialized;
-    const stateFromStores = tmpResult.useStateFromStores(items, f96774);
+    const stateFromStores = tmpResult.useStateFromStores(items, f96671);
     let prop;
     if (stateFromStores != null) {
       const metadata = stateFromStores.metadata;
@@ -226,7 +226,7 @@ export function useShouldFetchChurnOffer() {
   if (typeof useHasDiscountApplied === "function") {
     const items1 = [tmp3];
     const tmpResult = get_initialized;
-    const stateFromStores1 = tmpResult.useStateFromStores(items1, f96774);
+    const stateFromStores1 = tmpResult.useStateFromStores(items1, f96671);
     let prop;
     if (stateFromStores1 != null) {
       const metadata = stateFromStores1.metadata;

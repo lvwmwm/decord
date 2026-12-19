@@ -1,10 +1,10 @@
-// Module ID: 8604
-// Function ID: 8605
+// Module ID: 8576
+// Function ID: 8577
 // Name: ApplicationSubscriptionSystemMessageUtils
 // Dependencies: [1114, 2]
 // Exports: getApplicationSubscriptionSystemMessageASTContent
 
-// Module 8604 (ApplicationSubscriptionSystemMessageUtils)
+// Module 8576 (ApplicationSubscriptionSystemMessageUtils)
 import intl3 from "intl" /* 1114 */;
 import size from "module_2" /* 2 */;
 

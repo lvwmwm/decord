@@ -1,16 +1,16 @@
-// Module ID: 8511
-// Function ID: 8512
+// Module ID: 8483
+// Function ID: 8484
 // Name: FamilyCenterUtils
-// Dependencies: [8444, 8445, 1114, 2900, 2177, 8447, 2]
+// Dependencies: [8416, 8417, 1114, 2870, 2177, 8419, 2]
 // Exports: formatLinkTimestamp, formatTotalTime, formatUserActivityTimestamp, getActivityTypeTextConfigs, getActivityWindowTimestampFormatter, getEmptyActivityFormatter, getFailureCodeForAPIError, getOrFetchLinkedUsers, getSortedActivityTypeConfigs, getTopUserOrGuildDescription, hasActiveParentLinks, isGift, isGuildAction, isParentallyControlled, isPurchase, isUserAction
 
-// Module 8511 (FamilyCenterUtils)
+// Module 8483 (FamilyCenterUtils)
 import intl5 from "intl" /* 1114 */;
 import _modDef2177 from "module_2177" /* 2177 */;
-import _modDef2900 from "module_2900" /* 2900 */;
-import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8447 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8444 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8445 */;
+import _modDef2870 from "module_2870" /* 2870 */;
+import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8419 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8416 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8417 */;
 import size from "module_2" /* 2 */;
 
 let map;
@@ -21,7 +21,7 @@ let hasOwnProperty;
 let metroImportAll;
 let metroImportDefault;
 let metroRequire;
-const f96584 = (link_status) => link_status.link_status === constants.ACTIVE && link_status.link_type === constants2.PARENT;
+const f96481 = (link_status) => link_status.link_status === constants.ACTIVE && link_status.link_type === constants2.PARENT;
 ({ ACTION_TO_TEXT: closure_4, FAMILY_CENTER_ERROR_CODE_TO_FAILURE: hasOwnProperty, FamilyCenterFailureCode: metroRequire, TeenActionDisplayType: metroImportDefault, UserLinkStatus: metroImportAll, UserLinkType: c9 } = FamilyCenterConstants);
 let c10 = 86400;
 let c11 = 172800;
@@ -30,7 +30,7 @@ let result = size.fileFinishedImporting("modules/parent_tools/FamilyCenterUtils.
 export function getEmptyActivityFormatter() {
   let intl;
   let intl2;
-  const obj = { today: intl.string(_modDef2900.VjIAQQ), yesterday: intl2.string(_modDef2900["2a8xHY"]), days: _modDef2900.Xt6oND };
+  const obj = { today: intl.string(_modDef2870.VjIAQQ), yesterday: intl2.string(_modDef2870["2a8xHY"]), days: _modDef2870.Xt6oND };
   intl = intl5.intl;
   intl2 = intl5.intl;
   return obj;
@@ -40,19 +40,19 @@ export function getActivityWindowTimestampFormatter(arg0) {
   const obj = { today: null, yesterday: null, days: null };
   const intl = intl5.intl;
   const string = intl.string;
-  const tmp4 = _modDef2900;
+  const tmp4 = _modDef2870;
   const tmp5 = arg0;
   if (tmp5) {
     obj.today = string(tmp4["2AtcIs"]);
     const intl3 = tmp(1114).intl;
-    obj.yesterday = intl3.string(_modDef2900.stOECr);
-    obj.days = _modDef2900.n8n5Ba;
+    obj.yesterday = intl3.string(_modDef2870.stOECr);
+    obj.days = _modDef2870.n8n5Ba;
     tmp6 = obj;
   } else {
     obj.today = string(tmp4.g1ZX6m);
     const intl2 = tmp(1114).intl;
-    obj.yesterday = intl2.string(_modDef2900.s3qSVt);
-    obj.days = _modDef2900.f1UJiC;
+    obj.yesterday = intl2.string(_modDef2870.s3qSVt);
+    obj.days = _modDef2870.f1UJiC;
     tmp6 = obj;
   }
   return tmp6;
@@ -182,11 +182,11 @@ export function getOrFetchLinkedUsers() {
 }
 export function hasActiveParentLinks() {
   const values = Object.values(FamilyCenterStore.getLinkedUsers());
-  return values.some(f96584);
+  return values.some(f96481);
 }
 export function isParentallyControlled() {
   const values = Object.values(FamilyCenterStore.getLinkedUsers());
-  return values.some(f96584);
+  return values.some(f96481);
 }
 export function getTopUserOrGuildDescription(dms_sent, call_count) {
   let formatToPlainStringResult;
@@ -194,7 +194,7 @@ export function getTopUserOrGuildDescription(dms_sent, call_count) {
     if (0 === dms_sent) {
       const intl3 = intl5.intl;
       const obj2 = { callCount: call_count };
-      formatToPlainStringResult = intl3.formatToPlainString(_modDef2900["L/Cj7S"], obj2);
+      formatToPlainStringResult = intl3.formatToPlainString(_modDef2870["L/Cj7S"], obj2);
     }
     return formatToPlainStringResult;
   }
@@ -202,10 +202,10 @@ export function getTopUserOrGuildDescription(dms_sent, call_count) {
     if (0 === call_count) {
       const intl2 = intl5.intl;
       const obj3 = { messageCount: dms_sent };
-      formatToPlainStringResult = intl2.formatToPlainString(_modDef2900["6X1F0i"], obj3);
+      formatToPlainStringResult = intl2.formatToPlainString(_modDef2870["6X1F0i"], obj3);
     }
   }
   const intl = intl5.intl;
   const obj = { messageCount: dms_sent, callCount: call_count };
-  formatToPlainStringResult = intl.formatToPlainString(_modDef2900.IYqGMG, obj);
+  formatToPlainStringResult = intl.formatToPlainString(_modDef2870.IYqGMG, obj);
 }

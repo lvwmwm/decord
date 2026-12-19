@@ -1,23 +1,23 @@
-// Module ID: 17797
-// Function ID: 17798
+// Module ID: 17854
+// Function ID: 17855
 // Name: CustomTypingIndicatorEditScreen
-// Dependencies: [5, 32, 19, 17, 1391, 1071, 5176, 21, 5327, 575, 5163, 1509, 7762, 1508, 504, 7789, 12354, 17794, 9825, 5160, 1259, 13217, 1413, 1414, 5764, 17798, 2127, 17799, 1404, 8824, 8821, 7451, 6008, 16848, 1114, 13219, 10359, 13230, 5951, 5855, 4464, 17800, 7043, 6952, 2197, 5854, 5869, 8866, 11879, 17845, 10186, 2]
+// Dependencies: [5, 32, 19, 17, 1391, 1071, 5148, 21, 5299, 575, 5135, 1509, 7734, 1508, 504, 7761, 12481, 17851, 9797, 5132, 1259, 13288, 1413, 1414, 5736, 17855, 2127, 17856, 1404, 8796, 8793, 7423, 5980, 16904, 1114, 13290, 10332, 13301, 5923, 5827, 4436, 17857, 7015, 6924, 2197, 5826, 5841, 8838, 12033, 17902, 10158, 2]
 // Exports: default
 
-// Module 17797 (CustomTypingIndicatorEditScreen)
+// Module 17854 (CustomTypingIndicatorEditScreen)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import user from "user" /* 1404 */;
 import CustomTypingIndicatorTypes from "CustomTypingIndicatorTypes" /* 1413 */;
 import Link from "Link" /* 1509 */;
 import asyncRequire from "asyncRequire" /* 2127 */;
-import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5160 */;
-import dismissible_content from "dismissible_content" /* 5163 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5176 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
-import useAnalyticsLocations from "useAnalyticsLocations" /* 7762 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10359 */;
-import CustomTypingIndicatorUtils from "CustomTypingIndicatorUtils" /* 13217 */;
+import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5132 */;
+import dismissible_content from "dismissible_content" /* 5135 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5148 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
+import useAnalyticsLocations from "useAnalyticsLocations" /* 7734 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10332 */;
+import CustomTypingIndicatorUtils from "CustomTypingIndicatorUtils" /* 13288 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -25,7 +25,7 @@ import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1391 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let c3, c4, constants3;
@@ -178,7 +178,7 @@ function CustomTypingIndicatorEditScreenContent(mode) {
     const openLazy = ActionSheetActionCreatorsDefault.openLazy;
     const obj = { initialValue: first2, presets: obj2.getCustomTypingIndicatorSuggestionPresets(enabled), onChange, highlightedPresets: prop, onDismiss: tmp7 };
     ActionSheetActionCreatorsDefault;
-    const tmp4 = asyncRequire(17798, dependencyMap.paths);
+    const tmp4 = asyncRequire(17855, dependencyMap.paths);
     prop = undefined;
     obj2 = CustomTypingIndicatorUtils;
     if (closure_5) {
@@ -193,7 +193,7 @@ function CustomTypingIndicatorEditScreenContent(mode) {
   const callback3 = react.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
     const obj2 = { emojis: memo, initialAnimation: first3, onChange: onChange2 };
-    obj.openLazy(asyncRequire(17799, dependencyMap.paths), "CustomTypingIndicatorAnimationPickerSheet", obj2);
+    obj.openLazy(asyncRequire(17856, dependencyMap.paths), "CustomTypingIndicatorAnimationPickerSheet", obj2);
   }, items6);
   const ref = react.useRef(null);
   const items7 = [analyticsLocations, enabled];
@@ -240,7 +240,7 @@ function CustomTypingIndicatorEditScreenContent(mode) {
         const obj = { value, done: true };
         return obj;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -288,7 +288,7 @@ function CustomTypingIndicatorEditScreenContent(mode) {
               }
             }
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } else if (arg0 === 1) {
           c4 = 3;
@@ -487,7 +487,7 @@ export default function CustomTypingIndicatorEditScreen() {
   ({ analyticsLocations, mode } = params);
   const tmpResult = useAnalyticsLocations;
   const locationStackFromLocationContext = tmpResult.useLocationStackFromLocationContext();
-  const AnalyticsLocationProvider = tmp(7762).AnalyticsLocationProvider;
+  const AnalyticsLocationProvider = tmp(7734).AnalyticsLocationProvider;
   if (analyticsLocations == null) {
     analyticsLocations = locationStackFromLocationContext;
   }

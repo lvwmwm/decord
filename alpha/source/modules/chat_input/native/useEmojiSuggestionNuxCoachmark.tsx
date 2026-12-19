@@ -1,15 +1,15 @@
-// Module ID: 13621
-// Function ID: 13622
+// Module ID: 13692
+// Function ID: 13693
 // Name: useEmojiSuggestionNuxCoachmark
-// Dependencies: [32, 19, 5176, 21, 9825, 5163, 13618, 13215, 1114, 6968, 11668, 2]
+// Dependencies: [32, 19, 5148, 21, 9797, 5135, 13689, 13286, 1114, 6940, 11822, 2]
 // Exports: default
 
-// Module 13621 (useEmojiSuggestionNuxCoachmark)
+// Module 13692 (useEmojiSuggestionNuxCoachmark)
 import Fragment from "Fragment" /* 21 */;
 import intl4 from "intl" /* 1114 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5176 */;
-import MobileEmojiSuggestionsExperiment from "MobileEmojiSuggestionsExperiment" /* 13215 */;
-import useChatInputKeyboardOffsetDefault from "useChatInputKeyboardOffset" /* 13618 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5148 */;
+import MobileEmojiSuggestionsExperiment from "MobileEmojiSuggestionsExperiment" /* 13286 */;
+import useChatInputKeyboardOffsetDefault from "useChatInputKeyboardOffset" /* 13689 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

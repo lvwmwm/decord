@@ -1,23 +1,23 @@
-// Module ID: 5503
-// Function ID: 5504
+// Module ID: 5475
+// Function ID: 5476
 // Name: PrivateChannelSortStore
-// Dependencies: [5504, 5505, 5182, 5179, 5191, 5506, 6195, 1391, 5185, 11, 5255, 2177, 8560, 504, 572, 2]
+// Dependencies: [5476, 5477, 5154, 5151, 5163, 5478, 6167, 1391, 5157, 11, 5227, 2177, 8532, 504, 572, 2]
 
-// Module 5503 (PrivateChannelSortStore)
+// Module 5475 (PrivateChannelSortStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _modDef2177 from "module_2177" /* 2177 */;
-import ChannelRecord from "ChannelRecord" /* 5182 */;
-import ChannelConstants from "ChannelConstants" /* 5185 */;
-import SecondaryIndexMap from "SecondaryIndexMap" /* 5255 */;
-import FakePlaceholderPrivateChannel from "FakePlaceholderPrivateChannel" /* 8560 */;
-import MessageRequestStore from "MessageRequestStore" /* 5504 */;
-import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5505 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import GuildStore from "GuildStore" /* 5191 */;
-import ReadStateStore from "ReadStateStore" /* 5506 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6195 */;
+import ChannelRecord from "ChannelRecord" /* 5154 */;
+import ChannelConstants from "ChannelConstants" /* 5157 */;
+import SecondaryIndexMap from "SecondaryIndexMap" /* 5227 */;
+import FakePlaceholderPrivateChannel from "FakePlaceholderPrivateChannel" /* 8532 */;
+import MessageRequestStore from "MessageRequestStore" /* 5476 */;
+import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5477 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import GuildStore from "GuildStore" /* 5163 */;
+import ReadStateStore from "ReadStateStore" /* 5478 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6167 */;
 import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
 
@@ -84,7 +84,7 @@ const secondaryIndexMap = new SecondaryIndexMap.SecondaryIndexMap(function index
 let values = [];
 let values2 = [];
 let closure_18 = [];
-const f35595 = () => {
+const f35523 = () => {
 
 };
 const Store = get_initializedDefault.Store;
@@ -95,7 +95,7 @@ class PrivateChannelSortStore extends Store {
     this.syncWith(items, handleConnectionOpen);
   }
   getPrivateChannelIds() {
-    if (typeof f35595 === "function") {
+    if (typeof f35523 === "function") {
       values = secondaryIndexMap.values(constants.FAVORITE);
       values2 = secondaryIndexMap.values(constants.DEFAULT);
       const tmp4 = values === values && values2 === values2;

@@ -1,29 +1,17 @@
-// Module ID: 17179
-// Function ID: 17180
+// Module ID: 17235
+// Function ID: 17236
 // Name: ConsentActionCreators
-// Dependencies: [1071, 572, 1114, 1288, 2]
+// Dependencies: [5978, 1391, 1071, 572, 1114, 1288, 2]
 // Exports: fetchConsents, setConsents
 
-// Module 17179 (ConsentActionCreators)
+// Module 17235 (ConsentActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
-import HTTPUtils from "HTTPUtils" /* 1288 */;
+import ConsentStore from "ConsentStore" /* 5978 */;
+import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
 
-function handleRequestSuccess(body) {
-  let obj2;
-  const tmp = null != body && null != body.body;
-  if (tmp) {
-    const obj = { type: "UPDATE_CONSENTS", consents: obj2 };
-    obj2 = {};
-    const dispatch = DispatcherDefault.dispatch;
-    DispatcherDefault;
-    const merged = Object.assign(body.body);
-    dispatch(obj);
-  }
-  return body.body;
-}
 function handleRequestFailure(status) {
   let message;
   if (status.status >= 500) {
@@ -52,24 +40,82 @@ const result = size.fileFinishedImporting("actions/ConsentActionCreators.tsx");
 
 export function fetchConsents() {
   let obj2;
-  const HTTP = HTTPUtils.HTTP;
+  const currentUser = UserStore.getCurrentUser();
+  let id;
+  if (currentUser != null) {
+    id = currentUser.id;
+  }
+  const sessionVersion = ConsentStore.sessionVersion;
+  const HTTP = id(1288).HTTP;
   const get = HTTP.get;
   const obj = { url: Endpoints.SETTINGS_CONSENT, oldFormErrors: true, rejectWithError: obj2.rejectWithMigratedError() };
-  obj2 = HTTPUtils;
+  obj2 = id(1288);
   const value = get(obj);
-  return value.then(handleRequestSuccess, (body) => {
+  return value.then((body) => {
+    let obj2;
+    let tmp = null != body && null != body.body && null != id;
+    if (tmp) {
+      const currentUser = UserStore.getCurrentUser();
+      const tmp3 = id;
+      id = undefined;
+      if (currentUser != null) {
+        id = currentUser.id;
+      }
+      tmp = tmp3 === id;
+    }
+    if (tmp) {
+      tmp = sessionVersion === ConsentStore.sessionVersion;
+    }
+    if (tmp) {
+      const obj = { type: "UPDATE_CONSENTS", userId: id, consents: obj2 };
+      obj2 = {};
+      const dispatch = DispatcherDefault.dispatch;
+      DispatcherDefault;
+      const merged = Object.assign(body.body);
+      dispatch(obj);
+    }
+    return body.body;
+  }, (body) => {
     const error = new Error(body.body.message);
     return reject(error);
   });
 }
 export function setConsents(items, items2) {
-  let obj;
-  let obj3;
-  const HTTP = HTTPUtils.HTTP;
-  const request = { url: Endpoints.SETTINGS_CONSENT, body: obj, oldFormErrors: true, rejectWithError: obj3.rejectWithMigratedError() };
+  let obj2;
+  let currentUser = UserStore.getCurrentUser();
+  let id;
+  if (currentUser != null) {
+    id = currentUser.id;
+  }
+  const sessionVersion = ConsentStore.sessionVersion;
+  const HTTP = id(1288).HTTP;
+  const request = { url: Endpoints.SETTINGS_CONSENT, body: { grant: items, revoke: items2 }, oldFormErrors: true, rejectWithError: obj2.rejectWithMigratedError() };
   const post = HTTP.post;
-  obj = { grant: items, revoke: items2 };
-  obj3 = HTTPUtils;
+  obj2 = id(1288);
   const postResult = post(request);
-  return postResult.then(handleRequestSuccess, handleRequestFailure);
+  return postResult.then((body) => {
+    let obj2;
+    let tmp = null != body && null != body.body && null != id;
+    if (tmp) {
+      const currentUser = UserStore.getCurrentUser();
+      const tmp3 = id;
+      id = undefined;
+      if (currentUser != null) {
+        id = currentUser.id;
+      }
+      tmp = tmp3 === id;
+    }
+    if (tmp) {
+      tmp = sessionVersion === ConsentStore.sessionVersion;
+    }
+    if (tmp) {
+      const obj = { type: "UPDATE_CONSENTS", userId: id, consents: obj2 };
+      obj2 = {};
+      const dispatch = DispatcherDefault.dispatch;
+      DispatcherDefault;
+      const merged = Object.assign(body.body);
+      dispatch(obj);
+    }
+    return body.body;
+  }, handleRequestFailure);
 }

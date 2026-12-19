@@ -1,21 +1,23 @@
-// Module ID: 10020
-// Function ID: 10021
+// Module ID: 9992
+// Function ID: 9993
 // Name: launchFrame
-// Dependencies: [32, 5, 5508, 5509, 5511, 7932, 7933, 10021, 572, 5516, 5510, 7934, 7939, 10023, 10028, 7951, 2]
-// Exports: attachFrameHostWindow, attachFrameIframe, detachFrameHostWindow, detachFrameIframe, launchFrame, refreshProxyTicket, resetFrameGuestClaims, resetFrameLayoutModes, setFramePictureInPictureInteractive, setFrameRunsInBackground, setFrameUserMuted, updateFramePanelMode
+// Dependencies: [32, 5, 5480, 5481, 5483, 7904, 7915, 9993, 572, 5488, 5482, 7916, 7905, 9995, 10000, 7923, 2]
+// Exports: attachFrameHostWindow, attachFrameIframe, detachFrameHostWindow, detachFrameIframe, getPendingExplicitRefresh, launchFrame, refreshProxyTicket, resetFrameGuestClaims, resetFrameLayoutModes, setFramePictureInPictureInteractive, setFrameRunsInBackground, setFrameUserMuted, updateFramePanelMode
 
-// Module 10020 (launchFrame)
+// Module 9992 (launchFrame)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5511 */;
-import leaveFrame from "leaveFrame" /* 7951 */;
-import leaveCurrentEmbeddedActivity from "leaveCurrentEmbeddedActivity" /* 10021 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5483 */;
+import getChannelIdForEmbeddedSurface from "getChannelIdForEmbeddedSurface" /* 5488 */;
+import createProxyTicket2 from "createProxyTicket" /* 7916 */;
+import leaveFrame from "leaveFrame" /* 7923 */;
+import leaveCurrentEmbeddedActivity from "leaveCurrentEmbeddedActivity" /* 9993 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import FramesStore from "FramesStore" /* 5508 */;
-import FramesConstants from "FramesConstants" /* 5509 */;
+import FramesStore from "FramesStore" /* 5480 */;
+import FramesConstants from "FramesConstants" /* 5481 */;
 import size from "module_2" /* 2 */;
 
-let analyticsContext, closure_4, error, finish, hostWindowKey, intent, launch, launchRequestId, message, proxyTicket, span;
+let analyticsContext, closure_4, createProxyTicket, error, finish, hostWindowKey, intent, launch, launchRequestId, message, proxyTicket, requestId, span;
 
 let c10;
 let c9;
@@ -47,7 +49,7 @@ let obj = function _launchFrame() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -120,9 +122,9 @@ let obj = function _launchFrame() {
                 finish = finish.finish;
                 finish(obj7);
                 if (intent.intent === constants.MAIN) {
-                  closure_131_16(frameId);
+                  closure_131_18(frameId);
                   const obj11 = { frameId, layoutMode: constants2.FOCUSED };
-                  closure_131_17(obj11);
+                  closure_131_19(obj11);
                 }
                 c7 = 3;
                 return { value: frameId, done: true };
@@ -130,7 +132,7 @@ let obj = function _launchFrame() {
                 if (closure_131_8(surface) === constants.MAIN) {
                   const obj8 = closure_131_0(closure_131_2[7]);
                   const result = obj8.leaveCurrentEmbeddedActivity();
-                  closure_131_14();
+                  closure_131_16();
                 }
                 const obj9 = closure_131_0(closure_131_2[5]);
                 span = obj9.startLaunchTiming(closure_131_0(closure_131_2[6]).LaunchTrigger.LAUNCH_FRAME, frameId, applicationId, surface);
@@ -156,7 +158,7 @@ let obj = function _launchFrame() {
                         } else if (arg0 === 2) {
                           return { value, done: true };
                         } else {
-                          return { value: "JSON", done: null };
+                          return { value: "JSON", done: "+95" };
                         }
                       } else {
                         try {
@@ -350,7 +352,7 @@ function promoteFrame(frameId) {
     const tmp4 = require;
     if (null != mainFrame1) {
       if (mainFrame1.intent === metroRequire.MAIN) {
-        const tmp4Result = tmp4(7951);
+        const tmp4Result = tmp4(7923);
         tmp4Result.leaveFrame(mainFrame1.id);
       } else {
         demoteMainFrame(mainFrame1.id);
@@ -372,17 +374,136 @@ function updateFrameLayoutMode(frameId) {
   }
 }
 obj = function _refreshProxyTicket() {
-  obj = _asyncToGenerator(async (frameId) => {
-    let closure_2;
-    let closure_1 = arg1;
-    let c6 = 0;
+  obj = _asyncToGenerator(async (arg0, value) => {
+    let sum;
+    function requestProxyTicket() {
+      return closure_1_21(...arguments);
+    }
+    let closure_0 = arg0;
+    let closure_1 = value;
+    if (c7 === 2) {
+      c7 = 3;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp3 === 3) {
+      if (arg0 === 1) {
+        throw value;
+      } else if (arg0 === 2) {
+        const obj2 = { value, done: true };
+        return obj2;
+      } else {
+        return { value: "JSON", done: "+95" };
+      }
+    } else {
+      let c5;
+      try {
+        let surface;
+        let flag;
+        let c3;
+        c7 = 2;
+        if (0 === c6) {
+          if (arg0 === 1) {
+            c7 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c7 = 3;
+            const obj3 = { value, done: true };
+            return obj3;
+          } else {
+            let closure_3 = tmp;
+            surface = tmp4;
+            flag = undefined;
+            let obj4 = closure_1;
+            if (closure_1 === undefined) {
+              obj4 = {};
+            }
+            flag = obj4.refresh ?? false;
+            surface = undefined;
+            c3 = undefined;
+            value = undefined;
+            c6 = 1;
+            c7 = 1;
+            return { value: "formatToPlainString", done: true };
+          }
+        } else if (1 === c6) {
+          if (arg0 === 1) {
+            c7 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c7 = 3;
+            const obj5 = { value, done: true };
+            return obj5;
+          } else {
+            surface = frame.getFrame(closure_0);
+            if (null == surface) {
+              c7 = 3;
+              return { value: false, done: true };
+            } else if (surface.surface.type === closure_131_0(closure_131_2[10]).EmbeddedSurfaceType.DEMO) {
+              c7 = 3;
+              return { value: false, done: true };
+            } else {
+              sum = sum + 1;
+              c3 = sum;
+              value = requestProxyTicket(surface, c3, flag);
+              if (flag) {
+                const result = map.set(c3, value);
+                c5 = 1;
+                c6 = 3;
+                c7 = 1;
+                const obj6 = { value, done: false };
+                return obj6;
+              } else {
+                c7 = 3;
+                const obj7 = { value, done: true };
+                return obj7;
+              }
+            }
+          }
+        } else if (2 === c6) {
+          c5 = 0;
+          map.delete(c3);
+          throw value;
+        } else if (arg0 === 1) {
+          c7 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c5 = 0;
+          map.delete(c3);
+          c7 = 3;
+          const obj8 = { value, done: true };
+          return obj8;
+        } else {
+          c5 = 0;
+          map.delete(c3);
+          c7 = 3;
+          obj = { value, done: true };
+          return obj;
+        }
+      } catch (tmp29) {
+        value = tmp29;
+        if (0 === c5) {
+          c7 = 3;
+          throw tmp29;
+        } else {
+          c6 = 2;
+        }
+      }
+    }
+  });
+  return obj(...arguments);
+};
+obj = function _requestProxyTicket() {
+  obj = _asyncToGenerator(async (requestId, refresh, arg2) => {
+    let closure_2 = arg2;
     let c7 = 0;
-    let c5 = 0;
-    const iter = (async (arg0, value) => {
-      let obj13;
-      let obj7;
-      if (c7 === 2) {
-        c7 = 3;
+    let c8 = 0;
+    let c6 = 0;
+    return (async (arg0, value, arg2) => {
+      let id;
+      let obj14;
+      let obj8;
+      let surface;
+      if (c8 === 2) {
+        c8 = 3;
         throw new TypeError("Generator functions may not be called on executing generators");
       } else if (tmp3 === 3) {
         if (arg0 === 1) {
@@ -390,158 +511,148 @@ obj = function _refreshProxyTicket() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
-          let frame;
-          let flag;
           let applicationId;
-          let surface;
-          let invite;
-          c7 = 2;
-          if (0 === c6) {
+          c8 = 2;
+          if (0 === c7) {
             if (arg0 === 1) {
-              c7 = 3;
+              c8 = 3;
               throw value;
             } else if (arg0 === 2) {
-              c7 = 3;
+              c8 = 3;
               return { value, done: true };
             } else {
-              closure_3 = tmp;
-              frame = tmp4;
-              flag = undefined;
-              let obj5 = closure_1;
-              if (closure_1 === undefined) {
-                obj5 = {};
-              }
-              flag = obj5.refresh ?? false;
-              frame = undefined;
-              applicationId = undefined;
-              surface = undefined;
-              invite = undefined;
+              let invite;
+              requestId = refresh;
+              refresh = closure_2;
+              id = undefined;
               proxyTicket = undefined;
               message = undefined;
-              c6 = 1;
-              c7 = 1;
-              return { value: "formatToPlainString", done: true };
-            }
-          } else if (1 === c6) {
-            if (arg0 === 1) {
-              c7 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c7 = 3;
-              return { value, done: true };
-            } else {
-              frame = closure_131_5.getFrame(frameId);
-              if (null == frame) {
-                c7 = 3;
-                return { value: false, done: true };
+              applicationId = requestId.applicationId;
+              ({ surface, id } = requestId);
+              createProxyTicket = closure_2_9(requestId);
+              const tmp112 = refresh;
+              if (createProxyTicket) {
+                invite = tmp111.data.invite;
               } else {
-                applicationId = frame.applicationId;
-                surface = frame.surface;
-                if (surface.type === closure_131_0(closure_131_2[10]).EmbeddedSurfaceType.DEMO) {
-                  c7 = 3;
-                  return { value: false, done: true };
-                } else {
-                  if (closure_131_9(frame)) {
-                    invite = tmp110.data.invite;
-                  } else {
-                    invite = tmp110.invite;
-                  }
-                  const obj8 = { type: "FRAME_SET_PROXY_TICKET_REFRESHING", applicationId, frameId, refreshing: true };
-                  const obj11 = closure_131_1(closure_131_2[8]);
-                  obj11.dispatch(obj8);
-                  c5 = 2;
-                  const createProxyTicket = closure_131_0(closure_131_2[11]).createProxyTicket;
-                  c6 = 5;
-                  c7 = 1;
-                  const tmp47 = closure_131_0(closure_131_2[11]);
-                  const obj10 = { value: createProxyTicket(applicationId, obj13.getProxyTicketChannelId(surface), surface.type, invite), done: false };
-                  obj13 = closure_131_0(closure_131_2[9]);
-                  return obj10;
-                }
+                invite = tmp111.invite;
               }
+              const obj4 = { type: "FRAME_SET_PROXY_TICKET_REFRESHING", applicationId, frameId: id, refreshing: true, requestId: tmp112 };
+              const obj12 = DispatcherDefault;
+              obj12.dispatch(obj4);
+              c6 = 2;
+              createProxyTicket = createProxyTicket2.createProxyTicket;
+              c7 = 4;
+              c8 = 1;
+              const obj5 = { value: createProxyTicket(applicationId, obj14.getProxyTicketChannelId(surface), surface.type, invite), done: false };
+              obj14 = getChannelIdForEmbeddedSurface;
+              return obj5;
             }
-          } else if (2 === c6) {
-            c5 = 0;
-            const obj12 = { type: "FRAME_SET_PROXY_TICKET_REFRESHING", applicationId, frameId, refreshing: false };
-            const obj9 = closure_131_1(closure_131_2[8]);
-            obj9.dispatch(obj12);
-            throw closure_4;
-          } else if (3 === c6) {
-            c5 = 1;
-            let closure_8 = closure_4;
-            c6 = 4;
-            c7 = 1;
-            const obj14 = { value: obj7.getActivityLaunchErrorInfo(closure_8, applicationId), done: false };
-            obj7 = closure_131_0(closure_131_2[13]);
-            return obj14;
-          } else if (4 === c6) {
+          } else if (1 === c7) {
+            c6 = 0;
+            createProxyTicket = id;
+            const tmp68 = message;
+            if (closure_132_22(id, requestId)) {
+              const obj6 = { type: "FRAME_SET_PROXY_TICKET_REFRESHING", applicationId, frameId: id, refreshing: false, requestId };
+              const obj10 = closure_132_1(closure_132_2[8]);
+              obj10.dispatch(obj6);
+            }
+            throw tmp68;
+          } else if (2 === c7) {
+            c6 = 1;
+            let closure_6 = message;
+            c7 = 3;
+            c8 = 1;
+            const obj7 = { value: obj8.getActivityLaunchErrorInfo(closure_6, applicationId), done: false };
+            obj8 = closure_132_0(closure_132_2[13]);
+            return obj7;
+          } else if (3 === c7) {
             if (arg0 === 1) {
-              c7 = 3;
+              c8 = 3;
               throw value;
             } else if (arg0 === 2) {
-              c5 = 0;
-              const obj15 = { type: "FRAME_SET_PROXY_TICKET_REFRESHING", applicationId, frameId, refreshing: false };
-              const obj4 = closure_131_1(closure_131_2[8]);
-              obj4.dispatch(obj15);
-              c7 = 3;
+              c6 = 0;
+              createProxyTicket = closure_132_22;
+              if (closure_132_22(id, requestId)) {
+                createProxyTicket = closure_132_1(closure_132_2[8]);
+                const obj9 = { type: "FRAME_SET_PROXY_TICKET_REFRESHING", applicationId, frameId: id, refreshing: false, requestId };
+                createProxyTicket.dispatch(obj9);
+              }
+              c8 = 3;
               return { value, done: true };
             } else {
               message = value;
-              closure_131_1(closure_131_2[14])(message.message);
-              c5 = 0;
-              const obj17 = { type: "FRAME_SET_PROXY_TICKET_REFRESHING", applicationId, frameId, refreshing: false };
-              const obj23 = closure_131_1(closure_131_2[8]);
-              obj23.dispatch(obj17);
-              c7 = 3;
+              closure_132_1(closure_132_2[14])(message.message);
+              c6 = 0;
+              createProxyTicket = closure_132_22;
+              if (closure_132_22(id, requestId)) {
+                createProxyTicket = closure_132_1(closure_132_2[8]);
+                const obj13 = { type: "FRAME_SET_PROXY_TICKET_REFRESHING", applicationId, frameId: id, refreshing: false, requestId };
+                createProxyTicket.dispatch(obj13);
+              }
+              c8 = 3;
               return { value: false, done: true };
             }
           } else if (arg0 === 1) {
-            c7 = 3;
+            c8 = 3;
             throw value;
           } else if (arg0 === 2) {
-            c5 = 0;
-            const obj18 = { type: "FRAME_SET_PROXY_TICKET_REFRESHING", applicationId, frameId, refreshing: false };
-            obj = closure_131_1(closure_131_2[8]);
-            obj.dispatch(obj18);
-            c7 = 3;
+            c6 = 0;
+            createProxyTicket = closure_132_22;
+            if (closure_132_22(id, requestId)) {
+              createProxyTicket = closure_132_1(closure_132_2[8]);
+              const obj15 = { type: "FRAME_SET_PROXY_TICKET_REFRESHING", applicationId, frameId: id, refreshing: false, requestId };
+              createProxyTicket.dispatch(obj15);
+            }
+            c8 = 3;
             return { value, done: true };
           } else {
             proxyTicket = value;
-            const obj22 = { type: "FRAME_UPDATE_PROXY_TICKET", applicationId, frameId, proxyTicket, refresh: flag };
-            const obj19 = closure_131_1(closure_131_2[8]);
-            obj19.dispatch(obj22);
-            c5 = 0;
-            const obj24 = { type: "FRAME_SET_PROXY_TICKET_REFRESHING", applicationId, frameId, refreshing: false };
-            const obj21 = closure_131_1(closure_131_2[8]);
-            obj21.dispatch(obj24);
-            c7 = 3;
+            createProxyTicket = closure_132_22;
+            if (closure_132_22(id, requestId)) {
+              createProxyTicket = closure_132_1(closure_132_2[8]);
+              obj = { type: "FRAME_UPDATE_PROXY_TICKET", applicationId, frameId: id, proxyTicket, refresh };
+              createProxyTicket.dispatch(obj);
+            }
+            c6 = 0;
+            createProxyTicket = closure_132_22;
+            if (closure_132_22(id, requestId)) {
+              createProxyTicket = closure_132_1(closure_132_2[8]);
+              const obj17 = { type: "FRAME_SET_PROXY_TICKET_REFRESHING", applicationId, frameId: id, refreshing: false, requestId };
+              createProxyTicket.dispatch(obj17);
+            }
+            c8 = 3;
             return { value: true, done: true };
           }
-        } catch (tmp57) {
-          closure_4 = tmp57;
-          if (0 === c5) {
-            c7 = 3;
-            throw tmp57;
-          } else if (1 === tmp59) {
-            c6 = 2;
+        } catch (tmp91) {
+          message = tmp91;
+          if (0 === c6) {
+            c8 = 3;
+            throw tmp91;
+          } else if (1 === tmp93) {
+            c7 = 1;
           } else {
-            c6 = 3;
+            c7 = 2;
           }
         }
       }
     })();
-    iter.next();
-    return iter;
   });
   return obj(...arguments);
 };
+function isLatestProxyTicketRequest(arg0, arg1) {
+  const frame = FramesStore.getFrame(arg0);
+  const tmp2 = React4(frame) && frame.data.proxyTicketRequestId === arg1;
+  return tmp2;
+}
 ({ FrameIntent: metroRequire, FrameLayoutModes: metroImportDefault, getFrameIntentForSurface: metroImportAll, isLaunched: c9, makeFrameId: c10 } = FramesConstants);
 const ActivityPanelModes = ActivityPanelConstants.ActivityPanelModes;
 let c12 = 0;
+let c13 = 0;
+const map = new Map();
 let result = size.fileFinishedImporting("modules/frames/FramesActionCreators.shared.tsx");
 
 export function launchFrame() {
@@ -609,6 +720,19 @@ export function detachFrameHostWindow(frameId, windowKey) {
   const obj2 = { type: "FRAME_HOST_WINDOW_UNMOUNT", frameId, windowKey };
   obj.dispatch(obj2);
 }
+export function getPendingExplicitRefresh(arg0) {
+  const frame = FramesStore.getFrame(arg0);
+  let proxyTicketRequestId = null;
+  if (React4(frame)) {
+    proxyTicketRequestId = frame.data.proxyTicketRequestId;
+  }
+  let value;
+  if (null != proxyTicketRequestId) {
+    value = map.get(proxyTicketRequestId);
+  }
+  return value;
+}
 export function refreshProxyTicket() {
   return obj(...arguments);
 }
+export { isLatestProxyTicketRequest };

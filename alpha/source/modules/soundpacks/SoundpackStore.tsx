@@ -1,12 +1,12 @@
-// Module ID: 11061
-// Function ID: 11062
+// Module ID: 11229
+// Function ID: 11230
 // Name: SoundpackStore
-// Dependencies: [11062, 504, 572, 2]
+// Dependencies: [11230, 504, 572, 2]
 
-// Module 11061 (SoundpackStore)
+// Module 11229 (SoundpackStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import Constants from "Constants" /* 11062 */;
+import Constants from "Constants" /* 11230 */;
 import size from "module_2" /* 2 */;
 
 const Soundpacks = Constants.Soundpacks;

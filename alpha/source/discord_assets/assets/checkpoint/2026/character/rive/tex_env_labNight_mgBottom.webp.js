@@ -1,8 +1,8 @@
-// Module ID: 12960
-// Function ID: 12961
+// Module ID: 13032
+// Function ID: 13033
 // Dependencies: [2]
 
-// Module 12960
+// Module 13032
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_env_labNight_mgBottom.webp.js");

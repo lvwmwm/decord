@@ -1,10 +1,10 @@
-// Module ID: 10455
-// Function ID: 10456
+// Module ID: 10428
+// Function ID: 10429
 // Name: PremiumSubscriptionInvoice
-// Dependencies: [109, 32, 5, 19, 2191, 1071, 2182, 1288, 572, 6008, 38, 6085, 2]
+// Dependencies: [109, 32, 5, 19, 2191, 1071, 2182, 1288, 572, 5980, 38, 6057, 2]
 // Exports: getItemUnitPriceWithDiscount, useFetchGenericInvoicePreview, useFetchSubscriptionGiftInvoicePreview, useFetchSubscriptionInvoicePreview, useGetSubscriptionInvoice
 
-// Module 10455 (PremiumSubscriptionInvoice)
+// Module 10428 (PremiumSubscriptionInvoice)
 import Constants from "Constants" /* 1071 */;
 import _objectWithoutProperties_mod from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
@@ -47,7 +47,7 @@ let obj = function _createSubscriptionInvoicePreview() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c4;
@@ -203,7 +203,7 @@ obj = function _updateSubscriptionInvoicePreview() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let currency;
@@ -356,7 +356,7 @@ obj = function _createOneTimePurchaseInvoicePreview() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -469,7 +469,7 @@ obj = function _getSubscriptionInvoice() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -583,7 +583,7 @@ export function useFetchGenericInvoicePreview(preventFetch, arg1, arg2) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } else {
           try {
@@ -633,7 +633,7 @@ export function useFetchGenericInvoicePreview(preventFetch, arg1, arg2) {
                 c3 = 0;
               }
               c5 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "+95" };
             }
           } catch (tmp28) {
             if (0 === c3) {
@@ -718,7 +718,7 @@ export function useFetchSubscriptionGiftInvoicePreview(preventFetch, arg1) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } else {
           try {
@@ -768,7 +768,7 @@ export function useFetchSubscriptionGiftInvoicePreview(preventFetch, arg1) {
                 c3 = 0;
               }
               c5 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "+95" };
             }
           } catch (tmp28) {
             if (0 === c3) {
@@ -931,7 +931,7 @@ export function useFetchSubscriptionInvoicePreview(subscriptionId, arg1) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } else {
           try {
@@ -981,7 +981,7 @@ export function useFetchSubscriptionInvoicePreview(subscriptionId, arg1) {
                 c3 = 0;
               }
               c5 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "+95" };
             }
           } catch (tmp28) {
             if (0 === c3) {
@@ -1054,7 +1054,7 @@ export function useGetSubscriptionInvoice(preventFetch, arg1) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } else {
           try {
@@ -1104,7 +1104,7 @@ export function useGetSubscriptionInvoice(preventFetch, arg1) {
                 c3 = 0;
               }
               c5 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "+95" };
             }
           } catch (tmp28) {
             if (0 === c3) {

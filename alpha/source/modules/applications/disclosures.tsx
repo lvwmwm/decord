@@ -1,14 +1,14 @@
-// Module ID: 8004
-// Function ID: 8005
+// Module ID: 7976
+// Function ID: 7977
 // Name: disclosures
-// Dependencies: [5, 1071, 1288, 8005, 1114, 2]
+// Dependencies: [5, 1071, 1288, 7977, 1114, 2]
 // Exports: ackDisclosures, getDisclosures, getTextForDisclosure
 
-// Module 8004 (disclosures)
+// Module 7976 (disclosures)
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import applications from "applications" /* 8005 */;
+import applications from "applications" /* 7977 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -47,7 +47,7 @@ obj = function _ackDisclosures() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -79,7 +79,7 @@ obj = function _ackDisclosures() {
             return { value, done: true };
           } else {
             c2 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp4) {
           c2 = 3;

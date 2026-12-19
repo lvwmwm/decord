@@ -1,16 +1,16 @@
-// Module ID: 11185
-// Function ID: 11186
+// Module ID: 11351
+// Function ID: 11352
 // Name: UploaderBase
-// Dependencies: [5, 1071, 5332, 3, 568, 12, 6713, 6674, 6675, 2]
+// Dependencies: [5, 1071, 5304, 3, 568, 12, 6685, 6646, 6647, 2]
 
-// Module 11185 (UploaderBase)
+// Module 11351 (UploaderBase)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef12 from "module_12" /* 12 */;
 import _mod568 from "module_568" /* 568 */;
 import Constants from "Constants" /* 1071 */;
-import MessageConstants from "MessageConstants" /* 5332 */;
-import uploader_UploadUtils from "uploader/UploadUtils" /* 6674 */;
-import UploadTargets from "UploadTargets" /* 6713 */;
+import MessageConstants from "MessageConstants" /* 5304 */;
+import uploader_UploadUtils from "uploader/UploadUtils" /* 6646 */;
+import UploadTargets from "UploadTargets" /* 6685 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -127,7 +127,7 @@ class UploaderBase extends EventEmitter {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         let c7;
@@ -410,7 +410,7 @@ class UploaderBase extends EventEmitter {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -466,7 +466,7 @@ class UploaderBase extends EventEmitter {
             }
           }
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         } catch (tmp28) {
           c3 = 3;
           throw tmp28;

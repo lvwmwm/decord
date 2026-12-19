@@ -1,12 +1,12 @@
-// Module ID: 15189
-// Function ID: 15190
+// Module ID: 15252
+// Function ID: 15253
 // Name: useSortable
-// Dependencies: [19, 15190, 1661, 5866, 1114, 2275, 2]
+// Dependencies: [19, 15253, 1661, 5838, 1114, 2277, 2]
 // Exports: useSortable
 
-// Module 15189 (useSortable)
+// Module 15252 (useSortable)
 import intl4 from "intl" /* 1114 */;
-import _modDef2275 from "module_2275" /* 2275 */;
+import _modDef2277 from "module_2277" /* 2277 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -293,21 +293,21 @@ export function useSortable(id, accessibilityLabel) {
       tmp2 = false === value;
     }
     if (tmp2) {
-      tmp2 = _undefined.get() === c3;
+      tmp2 = _undefined2.get() === c3;
     }
     if (tmp2) {
-      targetOriginY = _undefined2(originY.targetOriginY, c5, "animate-always");
+      targetOriginY = _undefined3(originY.targetOriginY, c5, "animate-always");
     } else {
       targetOriginY = originY.targetOriginY;
     }
     size = { originY: targetOriginY, height: targetHeight, width: targetWidth };
     if (tmp2) {
-      targetHeight = _undefined2(originY.targetHeight, c5, "animate-always");
+      targetHeight = _undefined3(originY.targetHeight, c5, "animate-always");
     } else {
       targetHeight = originY.targetHeight;
     }
     if (tmp2) {
-      targetWidth = _undefined2(originY.targetWidth, c5, "animate-always");
+      targetWidth = _undefined3(originY.targetWidth, c5, "animate-always");
     } else {
       targetWidth = originY.targetWidth;
     }
@@ -336,7 +336,7 @@ export function useSortable(id, accessibilityLabel) {
       const tmp2 = dragDisabled;
       if (!tmp2) {
         obj = {
-          accessibilityHint: intl.string(_modDef2275.IdLbJn),
+          accessibilityHint: intl.string(_modDef2277.IdLbJn),
           accessibilityActions: items,
           onAccessibilityAction(nativeEvent) {
                 const actionName = nativeEvent.nativeEvent.actionName;
@@ -348,16 +348,16 @@ export function useSortable(id, accessibilityLabel) {
               }
         };
         intl = intl4.intl;
-        const obj2 = { name: "move-up", label: intl2.string(_modDef2275.mRmvIb) };
+        const obj2 = { name: "move-up", label: intl2.string(_modDef2277.mRmvIb) };
         intl2 = intl4.intl;
         items = [obj2, ];
-        const obj3 = { name: "move-down", label: intl3.string(_modDef2275.xjVHBb) };
+        const obj3 = { name: "move-down", label: intl3.string(_modDef2277.xjVHBb) };
         intl3 = intl4.intl;
         items[1] = obj3;
       }
       return obj;
     }
-    obj = { accessibilityHint: "t", accessibilityActions: "clearTimeout", onAccessibilityAction: "mode" };
+    obj = { accessibilityHint: "t", accessibilityActions: "clearTimeout", onAccessibilityAction: "slice" };
   }, items11);
   const accessibilityHint = memo1.accessibilityHint;
   const accessibilityActions = memo1.accessibilityActions;

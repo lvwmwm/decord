@@ -1,16 +1,16 @@
-// Module ID: 17201
-// Function ID: 17202
+// Module ID: 17257
+// Function ID: 17258
 // Name: FamilyCenterParentalConsentNotice
-// Dependencies: [19, 21, 5327, 575, 17189, 17190, 6043, 5855, 17202, 1114, 2900, 2]
+// Dependencies: [19, 21, 5299, 575, 17245, 17246, 6015, 5827, 17258, 1114, 2870, 2]
 // Exports: default
 
-// Module 17201 (FamilyCenterParentalConsentNotice)
+// Module 17257 (FamilyCenterParentalConsentNotice)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import FamilyCenterInlineWarningNoticeDefault from "FamilyCenterInlineWarningNotice" /* 17202 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import FamilyCenterInlineWarningNoticeDefault from "FamilyCenterInlineWarningNotice" /* 17258 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -56,11 +56,11 @@ export default function FamilyCenterParentalConsentNotice() {
         if (0 === daysRemaining) {
           const intl2 = tmp2(1114).intl;
           const obj4 = { learnMoreHook };
-          formatResult = intl2.format(tmp9(2900).S5kmfO, obj4);
+          formatResult = intl2.format(tmp9(2870).S5kmfO, obj4);
         } else {
           const intl = tmp2(1114).intl;
           const obj5 = { count: daysRemaining, learnMoreHook };
-          formatResult = intl.format(tmp9(2900)["5jm+T3"], obj5);
+          formatResult = intl.format(tmp9(2870)["5jm+T3"], obj5);
         }
         return tmp8(tmp10, obj3);
       }

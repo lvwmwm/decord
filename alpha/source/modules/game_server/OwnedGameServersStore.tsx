@@ -1,12 +1,12 @@
-// Module ID: 13687
-// Function ID: 13688
+// Module ID: 13758
+// Function ID: 13759
 // Name: OwnedGameServersStore
-// Dependencies: [8627, 504, 572, 2]
+// Dependencies: [8599, 504, 572, 2]
 
-// Module 13687 (OwnedGameServersStore)
+// Module 13758 (OwnedGameServersStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GameServerConstants from "GameServerConstants" /* 8627 */;
+import GameServerConstants from "GameServerConstants" /* 8599 */;
 import size from "module_2" /* 2 */;
 
 function handleGameServerUpsert(gameServer) {

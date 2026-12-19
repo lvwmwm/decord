@@ -1,15 +1,15 @@
-// Module ID: 13590
-// Function ID: 13591
+// Module ID: 13661
+// Function ID: 13662
 // Name: FloatingChatInputContainer
-// Dependencies: [32, 19, 21, 1661, 5846, 575, 1650, 5923, 1634, 5881, 6791, 2]
+// Dependencies: [32, 19, 21, 1661, 5818, 575, 1650, 5895, 1634, 5853, 6763, 2]
 // Exports: default
 
-// Module 13590 (FloatingChatInputContainer)
+// Module 13661 (FloatingChatInputContainer)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1661 from "module_1661" /* 1661 */;
-import timing_timing from "timing/timing" /* 5881 */;
-import useKeyboardTypeDefault from "useKeyboardType" /* 5923 */;
+import timing_timing from "timing/timing" /* 5853 */;
+import useKeyboardTypeDefault from "useKeyboardType" /* 5895 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -18,7 +18,7 @@ const _modDef1661 = _mod1661;
 let closure_2, dependencyMap, set;
 
 let tmp2;
-const timingPresets = tmp2(6791);
+const timingPresets = tmp2(6763);
 function useKeyboardOpenPaddingStyle() {
   let easing;
   let sharedValue;
@@ -27,7 +27,7 @@ function useKeyboardOpenPaddingStyle() {
   let tmp5;
   let token;
   let tmp2 = dependencyMap;
-  let obj = token(5846);
+  let obj = token(5818);
   token = obj.useToken(nativeDefault.modules.mobile.CHAT_INPUT_FLOATING_CONTENT_PADDING_VERTICAL);
   const tmp4 = sharedValue(react.useState(() => {
     const KeyboardController = token(closure_2[6]).KeyboardController;
@@ -58,7 +58,7 @@ function useKeyboardOpenPaddingStyle() {
       closure_3.remove();
     };
   }, []);
-  const obj3 = token(5923);
+  const obj3 = token(5895);
   const keyboardWillOpen = obj3.useKeyboardContextForType(token(1634).KeyboardTypes.SYSTEM).keyboardWillOpen;
   const tmp7 = useKeyboardTypeDefault();
   const SYSTEM = token(1634).KeyboardTypes.SYSTEM;

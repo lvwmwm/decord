@@ -1,12 +1,12 @@
-// Module ID: 10550
-// Function ID: 10551
+// Module ID: 10523
+// Function ID: 10524
 // Name: getCurrentUserProfile
-// Dependencies: [1391, 7953, 2]
+// Dependencies: [1391, 7925, 2]
 // Exports: default
 
-// Module 10550 (getCurrentUserProfile)
+// Module 10523 (getCurrentUserProfile)
 import UserStore from "UserStore" /* 1391 */;
-import UserProfileStore from "UserProfileStore" /* 7953 */;
+import UserProfileStore from "UserProfileStore" /* 7925 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_profile/utils/getCurrentUserProfile.tsx");

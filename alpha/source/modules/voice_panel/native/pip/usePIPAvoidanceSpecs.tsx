@@ -1,26 +1,26 @@
-// Module ID: 20372
-// Function ID: 20373
+// Module ID: 20329
+// Function ID: 20330
 // Name: usePIPAvoidanceSpecs
-// Dependencies: [11800, 11798, 11801, 1661, 19307, 20314, 5846, 575, 10059, 20177, 20315, 11806, 11804, 2]
+// Dependencies: [11954, 11952, 11955, 1661, 19364, 20271, 5818, 575, 10031, 20134, 20272, 11960, 11958, 2]
 // Exports: default
 
-// Module 20372 (usePIPAvoidanceSpecs)
+// Module 20329 (usePIPAvoidanceSpecs)
 import nativeDefault from "native" /* 575 */;
 import _mod1661 from "module_1661" /* 1661 */;
-import useToken from "useToken" /* 5846 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11798 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11800 */;
-import MorphablePanelConstants from "MorphablePanelConstants" /* 11801 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11804 */;
-import calculateVoicePanelHeaderSpecsDefault from "calculateVoicePanelHeaderSpecs" /* 11806 */;
-import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 19307 */;
-import getPIPBottomOffsetForPIPModeDefault from "getPIPBottomOffsetForPIPMode" /* 20177 */;
-import useScreenNameSharedValueDefault from "useScreenNameSharedValue" /* 20314 */;
-import getAdjustedBottomOffsetsDefault from "getAdjustedBottomOffsets" /* 20315 */;
+import useToken from "useToken" /* 5818 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11952 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11954 */;
+import MorphablePanelConstants from "MorphablePanelConstants" /* 11955 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11958 */;
+import calculateVoicePanelHeaderSpecsDefault from "calculateVoicePanelHeaderSpecs" /* 11960 */;
+import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 19364 */;
+import getPIPBottomOffsetForPIPModeDefault from "getPIPBottomOffsetForPIPMode" /* 20134 */;
+import useScreenNameSharedValueDefault from "useScreenNameSharedValue" /* 20271 */;
+import getAdjustedBottomOffsetsDefault from "getAdjustedBottomOffsets" /* 20272 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const cheapWorkletShallowEqual = tmp(10059);
+const cheapWorkletShallowEqual = tmp(10031);
 const VoicePanelModes = VoicePanelConstants.VoicePanelModes;
 const VoicePanelControlsModes = VoicePanelControlsConstants.VoicePanelControlsModes;
 const PIP_WINDOW_OFFSET = MorphablePanelConstants.PIP_WINDOW_OFFSET;

@@ -1,36 +1,36 @@
-// Module ID: 17139
-// Function ID: 17140
+// Module ID: 17195
+// Function ID: 17196
 // Name: AgeNoticeSettingsNotices
-// Dependencies: [19, 17, 1391, 6001, 8112, 21, 5327, 575, 17001, 17030, 8198, 1114, 3716, 5992, 17042, 8135, 17140, 6002, 5995, 5982, 17141, 8442, 2]
+// Dependencies: [19, 17, 1391, 5973, 8084, 21, 5299, 575, 17057, 17086, 8170, 1114, 3686, 5964, 17098, 8107, 17196, 5974, 5967, 5954, 17197, 8414, 2]
 // Exports: ContentFiltersTeenNotice, ContentFiltersUnconfirmedNotice, MessageRequestsNotice, ProfilePrivacyNotice, shouldShowTeenNotice, shouldShowUnconfirmedNotice, useIsEnabled, useMessageRequestsNoticeVariant
 
-// Module 17139 (AgeNoticeSettingsNotices)
+// Module 17195 (AgeNoticeSettingsNotices)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef3716 from "module_3716" /* 3716 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 5982 */;
-import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5995 */;
-import AgeNoticeConstants from "AgeNoticeConstants" /* 6001 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8135 */;
-import useUserIsTeen from "useUserIsTeen" /* 8442 */;
-import SafetySettingsUtils from "SafetySettingsUtils" /* 17001 */;
-import useAgeGroupPresentation from "useAgeGroupPresentation" /* 17030 */;
-import handleOpenUnconfirmedAgeGroupSupportArticle from "handleOpenUnconfirmedAgeGroupSupportArticle" /* 17042 */;
-import useProfilePrivacyLock from "useProfilePrivacyLock" /* 17140 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 17141 */;
+import _modDef3686 from "module_3686" /* 3686 */;
+import AgeVerificationUtils from "AgeVerificationUtils" /* 5954 */;
+import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5967 */;
+import AgeNoticeConstants from "AgeNoticeConstants" /* 5973 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8107 */;
+import useUserIsTeen from "useUserIsTeen" /* 8414 */;
+import SafetySettingsUtils from "SafetySettingsUtils" /* 17057 */;
+import useAgeGroupPresentation from "useAgeGroupPresentation" /* 17086 */;
+import handleOpenUnconfirmedAgeGroupSupportArticle from "handleOpenUnconfirmedAgeGroupSupportArticle" /* 17098 */;
+import useProfilePrivacyLock from "useProfilePrivacyLock" /* 17196 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 17197 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1391 */;
-import Constants from "Constants" /* 8112 */;
-import createStyles from "createStyles" /* 5327 */;
+import Constants from "Constants" /* 8084 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
 let metroImportDefault;
 let obj2;
 let tmp;
-const AgeVerificationAnalyticsUtils = tmp(5992);
-const AgeNoticeExperiment = tmp(6002);
+const AgeVerificationAnalyticsUtils = tmp(5964);
+const AgeNoticeExperiment = tmp(5974);
 function TeenNotice(noticeType) {
   let intl;
   noticeType = noticeType.noticeType;
@@ -49,13 +49,13 @@ function TeenNotice(noticeType) {
     const result1 = obj2.trackSafetySettingsNoticeAnalytics(noticeType, metroImportDefault.LEARN_MORE);
   }, items1);
   let obj2 = { type: "info", message: intl.format(message, { handleOnAgeGatedContentHook: callback }), role: "status" };
-  const InlineNotice = noticeType(8198).InlineNotice;
+  const InlineNotice = noticeType(8170).InlineNotice;
   intl = noticeType(1114).intl;
   return <View style={tmp.container}>{null}</View>;
 }
 class MessageRequestsTeenNotice {
   constructor() {
-    return <TeenNotice message={_modDef3716["5KHq55"]} noticeType={metroImportAll.CONTENT_AND_SOCIAL_NOTICE} />;
+    return <TeenNotice message={_modDef3686["5KHq55"]} noticeType={metroImportAll.CONTENT_AND_SOCIAL_NOTICE} />;
   }
 }
 function UnconfirmedNotice(noticeType) {
@@ -69,7 +69,7 @@ function UnconfirmedNotice(noticeType) {
   }
   let CONTENT_AND_SOCIAL_NOTICE = noticeType.entryPoint;
   if (CONTENT_AND_SOCIAL_NOTICE === undefined) {
-    CONTENT_AND_SOCIAL_NOTICE = AGE_CONFIRMATION_NOTICE(5992).AgeVerificationModalEntryPoint.CONTENT_AND_SOCIAL_NOTICE;
+    CONTENT_AND_SOCIAL_NOTICE = AGE_CONFIRMATION_NOTICE(5964).AgeVerificationModalEntryPoint.CONTENT_AND_SOCIAL_NOTICE;
   }
   const items = [AGE_CONFIRMATION_NOTICE];
   const tmp4 = closure_10();
@@ -93,7 +93,7 @@ function UnconfirmedNotice(noticeType) {
     const result1 = obj3.trackSafetySettingsNoticeAnalytics(AGE_CONFIRMATION_NOTICE, metroImportDefault.CONFIRM_AGE);
   }, items2);
   let obj2 = { type: "info", message: intl.format(message, { handleOnAgeGatedContentHook: callback }), role: "status", action: obj3 };
-  const InlineNotice = AGE_CONFIRMATION_NOTICE(8198).InlineNotice;
+  const InlineNotice = AGE_CONFIRMATION_NOTICE(8170).InlineNotice;
   intl = AGE_CONFIRMATION_NOTICE(1114).intl;
   obj3 = { text: intl2.string(AGE_CONFIRMATION_NOTICE(1114).t.FDSSia), onPress: callback1 };
   intl2 = AGE_CONFIRMATION_NOTICE(1114).intl;
@@ -101,7 +101,7 @@ function UnconfirmedNotice(noticeType) {
 }
 class MessageRequestsUnconfirmedNotice {
   constructor() {
-    return <UnconfirmedNotice message={_modDef3716.tGsCdS} />;
+    return <UnconfirmedNotice message={_modDef3686.tGsCdS} />;
   }
 }
 const View = react_native.View;
@@ -114,20 +114,20 @@ let closure_10 = createStyles.createStyles(obj);
 let result = size.fileFinishedImporting("modules/age_assurance/age_notice/native/AgeNoticeSettingsNotices.tsx");
 
 export function ContentFiltersTeenNotice() {
-  return <TeenNotice message={_modDef3716.HBnyJM} noticeType={metroImportAll.SENSITIVE_CONTENT_FILTER_TEEN_NOTICE} />;
+  return <TeenNotice message={_modDef3686.HBnyJM} noticeType={metroImportAll.SENSITIVE_CONTENT_FILTER_TEEN_NOTICE} />;
 }
 export { MessageRequestsTeenNotice };
 export function ContentFiltersUnconfirmedNotice() {
-  return <UnconfirmedNotice message={_modDef3716.HGJo1F} />;
+  return <UnconfirmedNotice message={_modDef3686.HGJo1F} />;
 }
 export { MessageRequestsUnconfirmedNotice };
 export function ProfilePrivacyNotice() {
   const obj = useProfilePrivacyLock;
   const profilePrivacyNoticeVariant = obj.useProfilePrivacyNoticeVariant();
   if ("unconfirmed" === profilePrivacyNoticeVariant) {
-    return <UnconfirmedNotice message={_modDef3716.HGJo1F} noticeType={metroImportAll.PROFILE_PRIVACY_NOTICE} entryPoint={AgeVerificationAnalyticsUtils.AgeVerificationModalEntryPoint.PROFILE_VISIBILITY_SETTINGS} />;
+    return <UnconfirmedNotice message={_modDef3686.HGJo1F} noticeType={metroImportAll.PROFILE_PRIVACY_NOTICE} entryPoint={AgeVerificationAnalyticsUtils.AgeVerificationModalEntryPoint.PROFILE_VISIBILITY_SETTINGS} />;
   } else if ("teen" === profilePrivacyNoticeVariant) {
-    return <TeenNotice message={_modDef3716.HBnyJM} noticeType={metroImportAll.PROFILE_PRIVACY_NOTICE} />;
+    return <TeenNotice message={_modDef3686.HBnyJM} noticeType={metroImportAll.PROFILE_PRIVACY_NOTICE} />;
   } else if (undefined === profilePrivacyNoticeVariant) {
     return null;
   }

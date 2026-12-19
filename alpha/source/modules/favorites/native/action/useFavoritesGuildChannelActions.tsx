@@ -1,15 +1,15 @@
-// Module ID: 11710
-// Function ID: 11711
+// Module ID: 11864
+// Function ID: 11865
 // Name: useFavoritesGuildChannelActions
-// Dependencies: [5, 19, 502, 5240, 5525, 7751, 5530, 504, 10911, 10910, 2127, 2]
+// Dependencies: [5, 19, 502, 5212, 5497, 7723, 5502, 504, 10884, 10883, 2127, 2]
 // Exports: default
 
-// Module 11710 (useFavoritesGuildChannelActions)
+// Module 11864 (useFavoritesGuildChannelActions)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 5240 */;
-import FavoriteStore from "FavoriteStore" /* 5525 */;
+import GuildMemberStore from "GuildMemberStore" /* 5212 */;
+import FavoriteStore from "FavoriteStore" /* 5497 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -23,7 +23,7 @@ export default function useFavoritesGuildChannelActions(channelId) {
   _require = channelId;
   let obj = react;
   const tmp = dependencyMap;
-  const context = react.useContext(waitForClose(7751));
+  const context = react.useContext(waitForClose(7723));
   waitForClose = undefined;
   if (context != null) {
     waitForClose = context.waitForClose;
@@ -56,7 +56,7 @@ export default function useFavoritesGuildChannelActions(channelId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c3;
@@ -139,7 +139,7 @@ export default function useFavoritesGuildChannelActions(channelId) {
           closure_129_2.current = false;
         }
         c5 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       } catch (tmp27) {
         if (0 === c3) {
           c5 = 3;

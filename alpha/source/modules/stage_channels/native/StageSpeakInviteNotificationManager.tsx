@@ -1,26 +1,26 @@
-// Module ID: 20763
-// Function ID: 20764
+// Module ID: 20719
+// Function ID: 20720
 // Name: StageSpeakInviteNotificationManager
-// Dependencies: [8107, 502, 5179, 5191, 5269, 5231, 1391, 5183, 1071, 13593, 1114, 5952, 11039, 11054, 11052, 7715, 5945, 11760, 2]
+// Dependencies: [8079, 502, 5151, 5163, 5241, 5203, 1391, 5155, 1071, 13664, 1114, 5924, 11207, 11222, 11220, 7687, 5917, 11914, 2]
 
-// Module 20763 (StageSpeakInviteNotificationManager)
+// Module 20719 (StageSpeakInviteNotificationManager)
 import Constants from "Constants" /* 1071 */;
-import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5945 */;
-import useChannelName from "useChannelName" /* 5952 */;
-import NotificationTextUtils from "NotificationTextUtils" /* 11039 */;
-import InAppNotificationUtils from "InAppNotificationUtils" /* 11052 */;
-import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 11054 */;
-import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 11760 */;
-import PushNotificationDefault from "PushNotification" /* 13593 */;
-import VoicePanelStore from "VoicePanelStore" /* 8107 */;
+import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5917 */;
+import useChannelName from "useChannelName" /* 5924 */;
+import NotificationTextUtils from "NotificationTextUtils" /* 11207 */;
+import InAppNotificationUtils from "InAppNotificationUtils" /* 11220 */;
+import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 11222 */;
+import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 11914 */;
+import PushNotificationDefault from "PushNotification" /* 13664 */;
+import VoicePanelStore from "VoicePanelStore" /* 8079 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import GuildStore from "GuildStore" /* 5191 */;
-import RelationshipStore from "RelationshipStore" /* 5269 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5231 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import GuildStore from "GuildStore" /* 5163 */;
+import RelationshipStore from "RelationshipStore" /* 5241 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
 import UserStore from "UserStore" /* 1391 */;
-import StageInstanceStore from "StageInstanceStore" /* 5183 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7715 */;
+import StageInstanceStore from "StageInstanceStore" /* 5155 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;
 import size from "module_2" /* 2 */;
 
 const InAppNotificationTypes = Constants.InAppNotificationTypes;
@@ -88,7 +88,7 @@ class StageSpeakInviteNotificationManager extends AutomaticLifecycleManager {
                         guild: GuildStore.getGuild(channel.guild_id),
                         inAppNotificationId: tmp2Result8.generateInAppNotificationId()
                       };
-                      const enqueueNotification = tmp7(11054).enqueueNotification;
+                      const enqueueNotification = tmp7(11222).enqueueNotification;
                       InAppNotificationActionCreatorsDefault;
                       tmp2Result7 = InAppNotificationUtils;
                       tmp2Result8 = InAppNotificationUtils;

@@ -1,11 +1,11 @@
-// Module ID: 5211
-// Function ID: 5212
+// Module ID: 5183
+// Function ID: 5184
 // Name: Table
-// Dependencies: [5, 5212, 5213, 2]
+// Dependencies: [5, 5184, 5185, 2]
 
-// Module 5211 (Table)
-import Key from "Key" /* 5212 */;
-import TableId from "TableId" /* 5213 */;
+// Module 5183 (Table)
+import Key from "Key" /* 5184 */;
+import TableId from "TableId" /* 5185 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -138,10 +138,10 @@ class TableTransaction {
     let prefix;
     let Replace = arg1;
     if (arg1 === undefined) {
-      Replace = prefix(5213).ConflictOptions.Replace;
+      Replace = prefix(5185).ConflictOptions.Replace;
     }
     const transaction = this.transaction;
-    const obj = { type: "kv.put_many", table: this.tableId, cells: mapped, overwrite: Replace === prefix(5213).ConflictOptions.Replace };
+    const obj = { type: "kv.put_many", table: this.tableId, cells: mapped, overwrite: Replace === prefix(5185).ConflictOptions.Replace };
     prefix = this.prefix;
     mapped = arr;
     const add = transaction.add;
@@ -355,10 +355,10 @@ class Table {
     if (arg1 === undefined) {
       const tmp = prefix;
       let tmp2 = dependencyMap;
-      Replace = prefix(5213).ConflictOptions.Replace;
+      Replace = prefix(5185).ConflictOptions.Replace;
     }
     const database = this.database;
-    let obj = { type: "kv.put_many", table: this.tableId, cells: mapped, overwrite: Replace === prefix(5213).ConflictOptions.Replace };
+    let obj = { type: "kv.put_many", table: this.tableId, cells: mapped, overwrite: Replace === prefix(5185).ConflictOptions.Replace };
     prefix = this.prefix;
     mapped = arr;
     const execute = database.execute;

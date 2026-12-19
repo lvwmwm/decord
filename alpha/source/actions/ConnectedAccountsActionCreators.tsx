@@ -1,18 +1,18 @@
-// Module ID: 7785
-// Function ID: 7786
+// Module ID: 7757
+// Function ID: 7758
 // Name: ConnectedAccountsActionCreators
-// Dependencies: [5, 7571, 1071, 3, 1288, 7702, 1259, 7786, 7703, 5702, 1267, 572, 2]
+// Dependencies: [5, 7543, 1071, 3, 1288, 7674, 1259, 7758, 7675, 5674, 1267, 572, 2]
 
-// Module 7785 (ConnectedAccountsActionCreators)
+// Module 7757 (ConnectedAccountsActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5702 */;
-import fetchConnectedAccounts from "fetchConnectedAccounts" /* 7702 */;
-import postConnectionCallback from "postConnectionCallback" /* 7703 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5674 */;
+import fetchConnectedAccounts from "fetchConnectedAccounts" /* 7674 */;
+import postConnectionCallback from "postConnectionCallback" /* 7675 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7571 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7543 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -216,7 +216,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         let c3;

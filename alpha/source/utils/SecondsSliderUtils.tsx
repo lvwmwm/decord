@@ -1,10 +1,10 @@
-// Module ID: 20048
-// Function ID: 20049
+// Module ID: 20005
+// Function ID: 20006
 // Name: SecondsSliderUtils
 // Dependencies: [1114, 2177, 2]
 // Exports: getSecondsSliderLabel
 
-// Module 20048 (SecondsSliderUtils)
+// Module 20005 (SecondsSliderUtils)
 import intl7 from "intl" /* 1114 */;
 import _modDef2177 from "module_2177" /* 2177 */;
 import size from "module_2" /* 2 */;

@@ -1,18 +1,18 @@
-// Module ID: 18544
-// Function ID: 18545
+// Module ID: 18601
+// Function ID: 18602
 // Name: useOrientationLock
-// Dependencies: [19, 5284, 1633, 7420, 9084, 2]
+// Dependencies: [19, 5256, 1633, 7392, 9056, 2]
 // Exports: default
 
-// Module 18544 (useOrientationLock)
-import DeviceUtils from "DeviceUtils" /* 5284 */;
-import useWideAuthViewDefault from "useWideAuthView" /* 7420 */;
+// Module 18601 (useOrientationLock)
+import DeviceUtils from "DeviceUtils" /* 5256 */;
+import useWideAuthViewDefault from "useWideAuthView" /* 7392 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
 const MetaQuestUtils = tmp(1633);
-const DeviceOrientation = tmp(9084);
+const DeviceOrientation = tmp(9056);
 let result = size.fileFinishedImporting("modules/auth/native/useOrientationLock.tsx");
 
 export default function usePortraitOrientationOnly() {

@@ -1,26 +1,27 @@
-// Module ID: 20317
-// Function ID: 20318
+// Module ID: 20274
+// Function ID: 20275
 // Name: ConjureAppPictureInPicture
-// Dependencies: [19, 17, 5508, 5191, 1071, 20172, 5509, 11801, 21, 5284, 5327, 575, 20316, 7893, 504, 6803, 5855, 14880, 13165, 6921, 7768, 14074, 20318, 16745, 1661, 14043, 5766, 7119, 1714, 5881, 5866, 1114, 4462, 5360, 12592, 12596, 2]
+// Dependencies: [19, 17, 5480, 5163, 1071, 20129, 5481, 11955, 21, 5256, 5299, 575, 20273, 7865, 504, 6775, 5827, 14949, 13237, 6893, 7740, 14142, 20275, 16803, 1661, 16798, 14111, 5738, 7091, 1714, 5853, 5838, 1114, 4434, 5332, 12676, 12680, 2]
 
-// Module 20317 (ConjureAppPictureInPicture)
+// Module 20274 (ConjureAppPictureInPicture)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7119 */;
-import getGuildIdForEmbeddedSurfaceDefault from "getGuildIdForEmbeddedSurface" /* 7893 */;
-import MorphablePanelConstants from "MorphablePanelConstants" /* 11801 */;
-import conjureFrameSound from "conjureFrameSound" /* 14880 */;
-import ActivityPanelNativeConstants from "ActivityPanelNativeConstants" /* 20172 */;
-import conjureAppPictureInPictureLayout from "conjureAppPictureInPictureLayout" /* 20316 */;
-import conjureAppPictureInPictureActions2 from "conjureAppPictureInPictureActions" /* 20318 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7091 */;
+import getGuildIdForEmbeddedSurfaceDefault from "getGuildIdForEmbeddedSurface" /* 7865 */;
+import MorphablePanelConstants from "MorphablePanelConstants" /* 11955 */;
+import conjureFrameSound from "conjureFrameSound" /* 14949 */;
+import conjureBackgroundFrames from "conjureBackgroundFrames" /* 16798 */;
+import ActivityPanelNativeConstants from "ActivityPanelNativeConstants" /* 20129 */;
+import conjureAppPictureInPictureLayout from "conjureAppPictureInPictureLayout" /* 20273 */;
+import conjureAppPictureInPictureActions2 from "conjureAppPictureInPictureActions" /* 20275 */;
 import react from "react" /* 19 */;
-import FramesStore from "FramesStore" /* 5508 */;
-import GuildStore from "GuildStore" /* 5191 */;
-import FramesConstants from "FramesConstants" /* 5509 */;
+import FramesStore from "FramesStore" /* 5480 */;
+import GuildStore from "GuildStore" /* 5163 */;
+import FramesConstants from "FramesConstants" /* 5481 */;
 import Fragment from "Fragment" /* 21 */;
-import DeviceUtils_mod from "DeviceUtils" /* 5284 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import DeviceUtils_mod from "DeviceUtils" /* 5256 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -40,7 +41,7 @@ let tmp;
 let tmp2;
 let unpackModuleId;
 const _mod1714 = tmp(1714);
-const GuildIconDefault = tmp2(6803);
+const GuildIconDefault = tmp2(6775);
 function StaticCard(arg0) {
   let appName;
   let closure_0;
@@ -74,9 +75,9 @@ function SoundBadge(frame) {
   if (obj.showsFrameSoundToggle(frame)) {
     let VoiceNormalIcon;
     if (frame.data.userMuted) {
-      VoiceNormalIcon = tmp2(13165).VoiceXIcon;
+      VoiceNormalIcon = tmp2(13237).VoiceXIcon;
     } else {
-      VoiceNormalIcon = tmp2(6921).VoiceNormalIcon;
+      VoiceNormalIcon = tmp2(6893).VoiceNormalIcon;
     }
     const obj2 = { style: tmp.soundBadge, pointerEvents: "none", children: authStore(VoiceNormalIcon, obj3) };
     obj3 = { size: "xs", color: nativeDefault.colors.ICON_STRONG };
@@ -269,8 +270,8 @@ const memoResult = react.memo(function ConjureAppPictureInPicture(frameId) {
   callback1 = obj4.useCallback(() => {
     const tmp = metroImportAll(FramesStore.getFrame(frameId));
     if (null != tmp) {
-      const obj = conjureAppPictureInPictureActions2;
-      const result = obj.openConjureAppPictureInPictureFrame(tmp);
+      const obj = conjureBackgroundFrames;
+      const result = obj.returnToConjureFrameSurface(tmp);
     }
   }, items7);
   let items8 = [frameId, str];
@@ -280,11 +281,11 @@ const memoResult = react.memo(function ConjureAppPictureInPicture(frameId) {
   }, items8);
   let items9 = [frameId];
   callback3 = obj4.useCallback(() => {
-    const timerId = setTimeout(() => stackOffset(size[25])(frameId), 180);
+    const timerId = setTimeout(() => stackOffset(size[26])(frameId), 180);
   }, items9);
   callback4 = obj4.useCallback(() => {
-    const obj = frameId(size[26]);
-    return obj.triggerHapticFeedback(frameId(size[26]).HapticFeedbackTypes.IMPACT_MEDIUM);
+    const obj = frameId(size[27]);
+    return obj.triggerHapticFeedback(frameId(size[27]).HapticFeedbackTypes.IMPACT_MEDIUM);
   }, []);
   const items10 = [avoidance, callback3, sharedValue5, sharedValue1, sharedValue3, callback, callback4, result, sharedValue2, callback1, sharedValue4, sharedValue, callback2, closeTargetCenter, closeTargetHovered, closeTargetShown];
   const memo1 = obj4.useMemo(() => {
@@ -531,9 +532,9 @@ const memoResult = react.memo(function ConjureAppPictureInPicture(frameId) {
   items11[11] = 0.4;
   items11[12] = sharedValue1;
   items11[13] = sharedValue2;
-  items11[14] = tmp2(size[29]).withTiming;
+  items11[14] = tmp2(size[30]).withTiming;
   items11[15] = 180;
-  items11[16] = tmp2(size[30]).withSpring;
+  items11[16] = tmp2(size[31]).withSpring;
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -632,13 +633,13 @@ const memoResult = react.memo(function ConjureAppPictureInPicture(frameId) {
   if (null == stateFromStores) {
     return null;
   } else {
-    let obj2 = { accessibilityRole: "button", accessibilityLabel: intl.formatToPlainString(stackOffset(tmp3[32]).dPf03z, obj3), accessibilityActions: memo2.map((name) => ({ name: name.name, label: name.label })), onAccessibilityAction: tmp50 };
-    intl = tmp2(tmp3[31]).intl;
+    let obj2 = { accessibilityRole: "button", accessibilityLabel: intl.formatToPlainString(stackOffset(tmp3[33]).dPf03z, obj3), accessibilityActions: memo2.map((name) => ({ name: name.name, label: name.label })), onAccessibilityAction: tmp50 };
+    intl = tmp2(tmp3[32]).intl;
     obj3 = { appName: str };
     let obj5 = { theme: stateFromStores.DARK, children: c10(GestureDetector2, obj6) };
-    const ThemeContextProvider = tmp2(tmp3[33]).ThemeContextProvider;
+    const ThemeContextProvider = tmp2(tmp3[34]).ThemeContextProvider;
     obj6 = { gesture: windowGesture, children: callback(View, obj7) };
-    GestureDetector2 = tmp2(tmp3[27]).GestureDetector;
+    GestureDetector2 = tmp2(tmp3[28]).GestureDetector;
     obj7 = { style: items14, accessible: !result, children: items15 };
     items14 = [tmp.window, animatedStyle];
     let obj8 = obj2;
@@ -653,7 +654,7 @@ const memoResult = react.memo(function ConjureAppPictureInPicture(frameId) {
     if (null != handleGesture) {
       const obj9 = { gesture: handleGesture, children: c10(closeTargetCenter, obj10) };
       obj10 = { style: tmp.handle, accessible: true, children: c10(closeTargetCenter, obj11) };
-      const GestureDetector = tmp2(tmp3[27]).GestureDetector;
+      const GestureDetector = tmp2(tmp3[28]).GestureDetector;
       const merged1 = Object.assign(obj2);
       obj11 = { style: tmp.grip };
       tmp67Result = tmp67(GestureDetector, obj9);
@@ -668,8 +669,8 @@ const memoResult = react.memo(function ConjureAppPictureInPicture(frameId) {
     if (result) {
       str2 = "auto";
     }
-    const obj14 = { frameId, level: tmp2(size[35]).FrameStackLevel.AboveAppContent, presentation: sharedValue3 };
-    const tmp66Result = tmp66(size[34]);
+    const obj14 = { frameId, level: tmp2(size[36]).FrameStackLevel.AboveAppContent, presentation: sharedValue3 };
+    const tmp66Result = tmp66(size[35]);
     items17 = [c10(tmp66Result, obj14), ];
     let tmp67Result2 = null;
     if (tmp9) {

@@ -1,23 +1,23 @@
-// Module ID: 9226
-// Function ID: 9227
+// Module ID: 9198
+// Function ID: 9199
 // Name: ForumActivePostStore
-// Dependencies: [6260, 8383, 502, 5179, 5506, 5231, 5187, 5189, 12, 8390, 11, 504, 5194, 572, 2]
+// Dependencies: [6232, 8355, 502, 5151, 5478, 5203, 5159, 5161, 12, 8362, 11, 504, 5166, 572, 2]
 // Exports: computeThreadIdsSnapshot
 
-// Module 9226 (ForumActivePostStore)
+// Module 9198 (ForumActivePostStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ThreadSortOrder from "ThreadSortOrder" /* 5187 */;
-import ThreadSearchTagSetting from "ThreadSearchTagSetting" /* 5189 */;
-import SetUtils from "SetUtils" /* 5194 */;
-import ForumUtils from "ForumUtils" /* 8390 */;
-import ActiveThreadsStore from "ActiveThreadsStore" /* 6260 */;
-import ThreadMessageStore from "ThreadMessageStore" /* 8383 */;
+import ThreadSortOrder from "ThreadSortOrder" /* 5159 */;
+import ThreadSearchTagSetting from "ThreadSearchTagSetting" /* 5161 */;
+import SetUtils from "SetUtils" /* 5166 */;
+import ForumUtils from "ForumUtils" /* 8362 */;
+import ActiveThreadsStore from "ActiveThreadsStore" /* 6232 */;
+import ThreadMessageStore from "ThreadMessageStore" /* 8355 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import ReadStateStore from "ReadStateStore" /* 5506 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5231 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import ReadStateStore from "ReadStateStore" /* 5478 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
 import module_12_mod from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
 
@@ -97,7 +97,7 @@ function rebuildState(refreshThreadIds) {
       const obj3 = module_12;
       const sort = obj3.chain(closure_19).sort;
       obj3.chain(closure_19);
-      LATEST_ACTIVITY = LATEST_ACTIVITY(5187).ThreadSortOrder.LATEST_ACTIVITY;
+      LATEST_ACTIVITY = LATEST_ACTIVITY(5159).ThreadSortOrder.LATEST_ACTIVITY;
       closure_21 = sort(function sortThreads(id, id2) {
         let num = -1;
         const obj = ForumUtils;
@@ -132,7 +132,7 @@ function rebuildState(refreshThreadIds) {
       const obj4 = module_12;
       const sort2 = obj4.chain(closure_19).sort;
       obj4.chain(closure_19);
-      const CREATION_DATE = LATEST_ACTIVITY(5187).ThreadSortOrder.CREATION_DATE;
+      const CREATION_DATE = LATEST_ACTIVITY(5159).ThreadSortOrder.CREATION_DATE;
       closure_20 = sort2(function sortThreads(id, id2) {
         let num = -1;
         const obj = ForumUtils;
@@ -165,7 +165,7 @@ function rebuildState(refreshThreadIds) {
         return num;
       });
     }
-    const iter = LATEST_ACTIVITY === LATEST_ACTIVITY(5187).ThreadSortOrder.LATEST_ACTIVITY ? closure_21 : closure_20;
+    const iter = LATEST_ACTIVITY === LATEST_ACTIVITY(5159).ThreadSortOrder.LATEST_ACTIVITY ? closure_21 : closure_20;
     const valueResult = iter.value();
     let found = valueResult;
     if (0 !== set.size) {

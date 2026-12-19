@@ -1,26 +1,26 @@
-// Module ID: 7792
-// Function ID: 7793
+// Module ID: 7764
+// Function ID: 7765
 // Name: UserProfileRolesCard
-// Dependencies: [19, 17, 5240, 5234, 1071, 21, 5327, 575, 7793, 1258, 5882, 7794, 5155, 7796, 6045, 1114, 7795, 7801, 7810, 5855, 7812, 6961, 504, 5238, 7813, 2]
+// Dependencies: [19, 17, 5212, 5206, 1071, 21, 5299, 575, 7765, 1258, 5854, 7766, 5127, 7768, 6017, 1114, 7767, 7773, 7782, 5827, 7784, 6933, 504, 5210, 7785, 2]
 // Exports: default
 
-// Module 7792 (UserProfileRolesCard)
+// Module 7764 (UserProfileRolesCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import GuildRoleUtils from "GuildRoleUtils" /* 5238 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import LinearGradientDefault from "LinearGradient" /* 5882 */;
-import ToastUtils from "ToastUtils" /* 6045 */;
-import useRoleGradient from "useRoleGradient" /* 7793 */;
-import ClipboardUtils from "ClipboardUtils" /* 7796 */;
-import VerifiedRoleIconDefault from "VerifiedRoleIcon" /* 7810 */;
-import RoleIconDefault from "RoleIcon" /* 7812 */;
+import GuildRoleUtils from "GuildRoleUtils" /* 5210 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import LinearGradientDefault from "LinearGradient" /* 5854 */;
+import ToastUtils from "ToastUtils" /* 6017 */;
+import useRoleGradient from "useRoleGradient" /* 7765 */;
+import ClipboardUtils from "ClipboardUtils" /* 7768 */;
+import VerifiedRoleIconDefault from "VerifiedRoleIcon" /* 7782 */;
+import RoleIconDefault from "RoleIcon" /* 7784 */;
 import react from "react" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5240 */;
-import GuildRoleStore from "GuildRoleStore" /* 5234 */;
+import GuildMemberStore from "GuildMemberStore" /* 5212 */;
+import GuildRoleStore from "GuildRoleStore" /* 5206 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
 
 let c10;
@@ -222,7 +222,7 @@ export default function UserProfileRolesCard(userId) {
   let tmp4 = null;
   if (0 !== roles.length) {
     const obj2 = { title: intl.string(userId(1114).t["LPJmL/"]), style, children: closure_9(RolesList, obj3) };
-    const tmp7 = guildId(7813);
+    const tmp7 = guildId(7785);
     intl = tmp(1114).intl;
     obj3 = { guildId, guildMemberRoleIds: roles, variant: constants.OUTLINED };
     tmp4 = closure_9(tmp7, obj2);

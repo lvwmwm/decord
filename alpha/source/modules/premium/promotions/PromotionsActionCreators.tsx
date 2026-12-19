@@ -1,20 +1,20 @@
-// Module ID: 9803
-// Function ID: 9804
+// Module ID: 9775
+// Function ID: 9776
 // Name: PromotionsActionCreators
-// Dependencies: [5, 2198, 1391, 9739, 1393, 1071, 572, 9794, 1288, 8501, 5160, 1229, 9802, 2]
+// Dependencies: [5, 2198, 1391, 9711, 1393, 1071, 572, 9766, 1288, 8473, 5132, 1229, 9774, 2]
 // Exports: addClaimedOutboundPromotionCode, clearActivePromotions, dismissOutboundPromotionNotice, fetchClaimedOutboundPromotionCodes, maybeFetchActivePromotions
 
-// Module 9803 (PromotionsActionCreators)
+// Module 9775 (PromotionsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import wrappers from "wrappers" /* 1229 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import PremiumConstants from "PremiumConstants" /* 1393 */;
-import MarketingComponentPlatform from "MarketingComponentPlatform" /* 9794 */;
+import MarketingComponentPlatform from "MarketingComponentPlatform" /* 9766 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import LocaleStore from "LocaleStore" /* 2198 */;
 import UserStore from "UserStore" /* 1391 */;
-import PromotionsStore from "PromotionsStore" /* 9739 */;
+import PromotionsStore from "PromotionsStore" /* 9711 */;
 import size from "module_2" /* 2 */;
 
 let c3, c5, c6;
@@ -39,7 +39,7 @@ let obj = function _fetchActivePromotions() {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         let c4;
@@ -126,7 +126,7 @@ let obj = function _fetchActivePromotions() {
               c4 = 0;
             }
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp25) {
           let closure_3 = tmp25;
@@ -147,12 +147,12 @@ function dismissOutboundPromotionNotice() {
   obj.dispatch({ type: "OUTBOUND_PROMOTION_NOTICE_DISMISS" });
   const lastDismissedOutboundPromotionStartDate = PromotionsStore.lastDismissedOutboundPromotionStartDate;
   if (null != lastDismissedOutboundPromotionStartDate) {
-    const PreloadedUserSettingsActionCreators = lastDismissedOutboundPromotionStartDate(5160).PreloadedUserSettingsActionCreators;
+    const PreloadedUserSettingsActionCreators = lastDismissedOutboundPromotionStartDate(5132).PreloadedUserSettingsActionCreators;
     PreloadedUserSettingsActionCreators.updateAsync("userContent", async (arg0) => {
       const StringValue = wrappers.StringValue;
       obj = { value: lastDismissedOutboundPromotionStartDate };
       arg0.lastDismissedOutboundPromotionStartDate = StringValue.create(obj);
-    }, lastDismissedOutboundPromotionStartDate(5160).UserSettingsDelay.INFREQUENT_USER_ACTION);
+    }, lastDismissedOutboundPromotionStartDate(5132).UserSettingsDelay.INFREQUENT_USER_ACTION);
   }
 }
 function fetchClaimedOutboundPromotionCodes() {
@@ -174,7 +174,7 @@ obj = function _fetchClaimedOutboundPromotionCodes() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c2;

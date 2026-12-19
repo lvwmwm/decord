@@ -1,13 +1,13 @@
-// Module ID: 9320
-// Function ID: 9321
+// Module ID: 9292
+// Function ID: 9293
 // Name: useGuildEmbeddedApplications
-// Dependencies: [5, 19, 2173, 1071, 504, 1088, 1258, 7763, 2]
+// Dependencies: [5, 19, 2173, 1071, 504, 1088, 1258, 7735, 2]
 // Exports: useGuildEmbeddedApplications
 
-// Module 9320 (useGuildEmbeddedApplications)
+// Module 9292 (useGuildEmbeddedApplications)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7763 */;
+import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7735 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;
@@ -61,7 +61,7 @@ let closure_3 = _asyncToGenerator(async (arg0, value, arg2) => {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -90,7 +90,7 @@ let closure_3 = _asyncToGenerator(async (arg0, value, arg2) => {
         return obj;
       }
       c3 = 3;
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     } catch (tmp10) {
       c3 = 3;
       throw tmp10;

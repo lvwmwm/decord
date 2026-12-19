@@ -1,12 +1,12 @@
-// Module ID: 15256
-// Function ID: 15257
+// Module ID: 15319
+// Function ID: 15320
 // Name: resolvedValuesFromUserApplicationIdentityProfile
-// Dependencies: [32, 15219, 15257, 2]
+// Dependencies: [32, 15282, 15320, 2]
 // Exports: default
 
-// Module 15256 (resolvedValuesFromUserApplicationIdentityProfile)
-import resolvedValues from "resolvedValues" /* 15219 */;
-import ProfileDataDynamicType from "ProfileDataDynamicType" /* 15257 */;
+// Module 15319 (resolvedValuesFromUserApplicationIdentityProfile)
+import resolvedValues from "resolvedValues" /* 15282 */;
+import ProfileDataDynamicType from "ProfileDataDynamicType" /* 15320 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -74,16 +74,16 @@ function resolvedValuesFromDynamic(data) {
       let iter = nextResult;
       let tmp5 = require;
       if (nextResult.type === ProfileDataDynamicType.ProfileDataDynamicType.STRING) {
-        let obj2 = { type: tmp5(15219).ResolvedValueType.STRING, value: iter.value };
+        let obj2 = { type: tmp5(15282).ResolvedValueType.STRING, value: iter.value };
         let name3 = iter.name;
         obj[name3] = obj2;
-      } else if (iter.type === tmp5(15257).ProfileDataDynamicType.NUMBER) {
-        let obj3 = { type: tmp5(15219).ResolvedValueType.NUMBER, value: iter.value };
+      } else if (iter.type === tmp5(15320).ProfileDataDynamicType.NUMBER) {
+        let obj3 = { type: tmp5(15282).ResolvedValueType.NUMBER, value: iter.value };
         let name2 = iter.name;
         obj[name2] = obj3;
-      } else if (iter.type === tmp5(15257).ProfileDataDynamicType.MEDIA) {
+      } else if (iter.type === tmp5(15320).ProfileDataDynamicType.MEDIA) {
         if (isVisualUnfurledMedia(iter.value)) {
-          let obj4 = { type: tmp5(15219).ResolvedValueType.MEDIA, media: size };
+          let obj4 = { type: tmp5(15282).ResolvedValueType.MEDIA, media: size };
           let name = iter.name;
           size = { url: iter.value.proxy_url, width: iter.value.width, height: iter.value.height };
           obj[name] = obj4;

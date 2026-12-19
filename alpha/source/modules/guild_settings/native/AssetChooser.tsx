@@ -1,21 +1,21 @@
-// Module ID: 20809
-// Function ID: 20810
+// Module ID: 20765
+// Function ID: 20766
 // Name: AssetChooser
-// Dependencies: [5, 19, 17, 1071, 21, 5327, 575, 5360, 6676, 6961, 1114, 6051, 20810, 20813, 1189, 2]
+// Dependencies: [5, 19, 17, 1071, 21, 5299, 575, 5332, 6648, 6933, 1114, 6023, 20766, 20769, 1189, 2]
 
-// Module 20809 (AssetChooser)
+// Module 20765 (AssetChooser)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
-import native from "native" /* 5360 */;
-import FastImageDefault from "FastImage" /* 6051 */;
-import Pressables from "Pressables" /* 6961 */;
-import AssetRegistryDefault from "AssetRegistry" /* 20813 */;
+import native from "native" /* 5332 */;
+import FastImageDefault from "FastImage" /* 6023 */;
+import Pressables from "Pressables" /* 6933 */;
+import AssetRegistryDefault from "AssetRegistry" /* 20769 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
 
 let c2, c3;
@@ -59,7 +59,7 @@ class AssetChooser extends PureComponent {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -110,7 +110,7 @@ class AssetChooser extends PureComponent {
               }
             }
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp15) {
           c3 = 3;
@@ -164,7 +164,7 @@ class AssetChooser extends PureComponent {
       tmp5Result = tmp5(FastImageDefault, obj3);
     } else {
       const obj4 = { style: tmp.assetImage };
-      tmp5Result = tmp5(tmp6(20810).AssetChooserGradientImage, obj4);
+      tmp5Result = tmp5(tmp6(20766).AssetChooserGradientImage, obj4);
     }
     items = [tmp5Result, ];
     let tmp5Result3 = null;

@@ -1,15 +1,15 @@
-// Module ID: 16167
-// Function ID: 16168
+// Module ID: 16224
+// Function ID: 16225
 // Name: AddWidgetButtonConfig
-// Dependencies: [2173, 7956, 7954, 16168, 1114, 2672, 2]
+// Dependencies: [2173, 7928, 7926, 16225, 1114, 2674, 2]
 // Exports: getAddWidgetAriaLabel, getAddWidgetPlaceholder, getAddWidgetTitle
 
-// Module 16167 (AddWidgetButtonConfig)
+// Module 16224 (AddWidgetButtonConfig)
 import intl2 from "intl" /* 1114 */;
-import _modDef2672 from "module_2672" /* 2672 */;
-import WidgetType from "WidgetType" /* 7954 */;
-import UserProfileWidgetConstants from "UserProfileWidgetConstants" /* 7956 */;
-import SampleGameWidgetData from "SampleGameWidgetData" /* 16168 */;
+import _modDef2674 from "module_2674" /* 2674 */;
+import WidgetType from "WidgetType" /* 7926 */;
+import UserProfileWidgetConstants from "UserProfileWidgetConstants" /* 7928 */;
+import SampleGameWidgetData from "SampleGameWidgetData" /* 16225 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;
 import size from "module_2" /* 2 */;
 
@@ -83,7 +83,7 @@ const obj6 = {
   },
   getAriaLabel() {
     const intl = intl2.intl;
-    return intl.string(_modDef2672["7AVpta"]);
+    return intl.string(_modDef2674["7AVpta"]);
   }
 };
 let closure_5 = { [WidgetType.WidgetType.FAVORITE_GAMES]: obj, [WidgetType.WidgetType.CURRENT_GAMES]: obj2, [WidgetType.WidgetType.PLAYED_GAMES]: obj3, [WidgetType.WidgetType.WANT_TO_PLAY_GAMES]: obj4, [WidgetType.WidgetType.APPLICATION]: obj5, [WidgetType.WidgetType.CLIPS_GALLERY]: obj6 };

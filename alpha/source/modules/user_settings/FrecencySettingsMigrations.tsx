@@ -1,9 +1,9 @@
-// Module ID: 16652
-// Function ID: 16653
+// Module ID: 16709
+// Function ID: 16710
 // Name: FrecencySettingsMigrations
 // Dependencies: [1081, 1071, 504, 1235, 12, 1236, 510, 11, 2]
 
-// Module 16652 (FrecencySettingsMigrations)
+// Module 16709 (FrecencySettingsMigrations)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage4 from "Storage" /* 510 */;

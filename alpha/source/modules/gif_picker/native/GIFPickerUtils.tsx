@@ -1,14 +1,14 @@
-// Module ID: 11316
-// Function ID: 11317
+// Module ID: 11481
+// Function ID: 11482
 // Name: gif_picker/GIFPickerUtils
-// Dependencies: [19, 1071, 1383, 9186, 11317, 1114, 2]
+// Dependencies: [19, 1071, 1383, 9158, 11482, 1114, 2]
 // Exports: useFavoriteGIFsMobile
 
-// Module 11316 (gif_picker/GIFPickerUtils)
+// Module 11481 (gif_picker/GIFPickerUtils)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import URLUtilsDefault from "URLUtils" /* 1383 */;
-import AttachmentUrlUtilsAll from "AttachmentUrlUtils" /* 9186 */;
+import AttachmentUrlUtilsAll from "AttachmentUrlUtils" /* 9158 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -40,7 +40,7 @@ function transformFavoriteGifUrl(url, arg1) {
       const result1 = searchParams2.set("animated", "true");
       return str.toString();
     } else {
-      tmp14(9186);
+      tmp14(9158);
     }
   }
   if (re6.test(arg1)) {
@@ -71,7 +71,7 @@ let result = size.fileFinishedImporting("modules/gif_picker/native/GIFPickerUtil
 export const GIF_HEADER_HEIGHT = 56;
 export function useFavoriteGIFsMobile() {
   let sortedFavoriteGIFs;
-  let obj = sortedFavoriteGIFs(11317);
+  let obj = sortedFavoriteGIFs(11482);
   sortedFavoriteGIFs = obj.useSortedFavoriteGIFs(transformFavoriteGifUrl);
   const items = [sortedFavoriteGIFs];
   const obj2 = {

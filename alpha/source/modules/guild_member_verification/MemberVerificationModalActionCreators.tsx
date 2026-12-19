@@ -1,10 +1,10 @@
-// Module ID: 6780
-// Function ID: 6781
+// Module ID: 6752
+// Function ID: 6753
 // Name: MemberVerificationModalActionCreators
-// Dependencies: [6781, 2]
+// Dependencies: [6753, 2]
 
-// Module 6780 (MemberVerificationModalActionCreators)
-import guild_member_verification_MemberVerificationModalActionCreators from "guild_member_verification/MemberVerificationModalActionCreators" /* 6781 */;
+// Module 6752 (MemberVerificationModalActionCreators)
+import guild_member_verification_MemberVerificationModalActionCreators from "guild_member_verification/MemberVerificationModalActionCreators" /* 6753 */;
 import size from "module_2" /* 2 */;
 
 const openMemberVerificationModal = guild_member_verification_MemberVerificationModalActionCreators.default.openMemberVerificationModal;

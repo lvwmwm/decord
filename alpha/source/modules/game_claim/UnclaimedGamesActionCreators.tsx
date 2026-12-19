@@ -1,16 +1,16 @@
-// Module ID: 18739
-// Function ID: 18740
+// Module ID: 18796
+// Function ID: 18797
 // Name: UnclaimedGamesActionCreators
-// Dependencies: [5, 18740, 1071, 1288, 572, 504, 1088, 559, 2]
+// Dependencies: [5, 18797, 1071, 1288, 572, 504, 1088, 559, 2]
 // Exports: useHasUnclaimedGames, useUnclaimedGameIdsForGuild
 
-// Module 18739 (UnclaimedGamesActionCreators)
+// Module 18796 (UnclaimedGamesActionCreators)
 import BackoffDefault from "Backoff" /* 559 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UnclaimedGamesStore from "UnclaimedGamesStore" /* 18740 */;
+import UnclaimedGamesStore from "UnclaimedGamesStore" /* 18797 */;
 import get_initialized from "get initialized" /* 504 */;
 import size from "module_2" /* 2 */;
 
@@ -32,7 +32,7 @@ let obj = function _fetchUnclaimedGames() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -70,7 +70,7 @@ let obj = function _fetchUnclaimedGames() {
           obj = closure_129_1(closure_129_2[4]);
           obj.dispatch(obj7);
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp14) {
         c3 = 3;

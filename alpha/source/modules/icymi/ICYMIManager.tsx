@@ -1,20 +1,20 @@
-// Module ID: 16781
-// Function ID: 16782
+// Module ID: 16838
+// Function ID: 16839
 // Name: ICYMIManager
-// Dependencies: [9097, 9099, 1088, 2129, 572, 9108, 2]
+// Dependencies: [9069, 9071, 1088, 2129, 572, 9080, 2]
 
-// Module 16781 (ICYMIManager)
+// Module 16838 (ICYMIManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9099 */;
-import ICYMIExperiment from "ICYMIExperiment" /* 9108 */;
+import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9071 */;
+import ICYMIExperiment from "ICYMIExperiment" /* 9080 */;
 import LifecycleManager from "LifecycleManager" /* 2129 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 
 let tmp;
-const WaterwheelsDiscoverExperiment = tmp(9097);
+const WaterwheelsDiscoverExperiment = tmp(9069);
 let closure_3 = null;
 class ICYMIManager extends LifecycleManager {
   _initialize() {
@@ -27,7 +27,7 @@ class ICYMIManager extends LifecycleManager {
   }
   handlePostConnectionOpen() {
     let timeout;
-    const f113782 = () => {
+    const f114016 = () => {
       let timeout;
       const obj = WaterwheelsDiscoverExperiment;
       if (!obj.getWaterwheelsDiscoverEnabled("ICYMIManager")) {
@@ -39,7 +39,7 @@ class ICYMIManager extends LifecycleManager {
         const _clearTimeout = clearTimeout;
         clearTimeout(timeout);
       }
-      timeout = setTimeout(f113782, 15 * require("Durations").Millis.MINUTE);
+      timeout = setTimeout(f114016, 15 * require("Durations").Millis.MINUTE);
     };
     const tmp = require;
     let obj = ICYMIExperiment;
@@ -55,7 +55,7 @@ class ICYMIManager extends LifecycleManager {
         clearTimeout(timeout);
       }
       const _setTimeout = setTimeout;
-      timeout = setTimeout(f113782, 15 * DurationsDefault.Millis.MINUTE);
+      timeout = setTimeout(f114016, 15 * DurationsDefault.Millis.MINUTE);
       const tmpResult2 = WaterwheelsDiscoverExperiment;
       if (!tmpResult2.getWaterwheelsDiscoverEnabled("ICYMIManager")) {
         const tmp11Result = ICYMIActionCreatorsDefault;

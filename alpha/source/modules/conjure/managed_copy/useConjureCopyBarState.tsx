@@ -1,13 +1,13 @@
-// Module ID: 19541
-// Function ID: 19542
+// Module ID: 19498
+// Function ID: 19499
 // Name: useConjureCopyBarState
-// Dependencies: [19, 7973, 1114, 504, 19402, 4462, 2]
+// Dependencies: [19, 7945, 1114, 504, 10975, 4434, 2]
 // Exports: default
 
-// Module 19541 (useConjureCopyBarState)
+// Module 19498 (useConjureCopyBarState)
 import intl20 from "intl" /* 1114 */;
-import _modDef4462 from "module_4462" /* 4462 */;
-import ConjureManagedCopyStore2 from "ConjureManagedCopyStore" /* 7973 */;
+import _modDef4434 from "module_4434" /* 4434 */;
+import ConjureManagedCopyStore2 from "ConjureManagedCopyStore" /* 7945 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -66,15 +66,15 @@ export default function useConjureCopyBarState(projectId) {
     if (null != stateFromStores) {
       const sourceName = tmp.sourceName;
       if (stateFromStores.updatesPaused) {
-        const obj2 = { tone: "neutral", title: intl16.string(_modDef4462.afXzZ1), subtitle: formatToPlainStringResult, action: null, onDismiss: null };
+        const obj2 = { tone: "neutral", title: intl16.string(_modDef4434.afXzZ1), subtitle: formatToPlainStringResult, action: null, onDismiss: null };
         intl16 = intl20.intl;
         if (null != sourceName) {
           const intl18 = intl20.intl;
           const obj3 = { name: sourceName };
-          formatToPlainStringResult = intl18.formatToPlainString(_modDef4462["+lAaTT"], obj3);
+          formatToPlainStringResult = intl18.formatToPlainString(_modDef4434["+lAaTT"], obj3);
         } else {
           const intl17 = intl20.intl;
-          formatToPlainStringResult = intl17.string(_modDef4462["O/blcf"]);
+          formatToPlainStringResult = intl17.string(_modDef4434["O/blcf"]);
         }
         return obj2;
       } else {
@@ -83,9 +83,9 @@ export default function useConjureCopyBarState(projectId) {
           status = tmp21.status;
         }
         if ("held" === status) {
-          const obj4 = { tone: "warning", title: intl13.string(_modDef4462["VzGvA/"]), subtitle: null, action: obj5, onDismiss: null };
+          const obj4 = { tone: "warning", title: intl13.string(_modDef4434["VzGvA/"]), subtitle: null, action: obj5, onDismiss: null };
           intl13 = intl20.intl;
-          obj5 = { label: intl14.string(_modDef4462.tIYcrF), prompt: intl15.string(_modDef4462.setC1f), emphasis: "secondary" };
+          obj5 = { label: intl14.string(_modDef4434.tIYcrF), prompt: intl15.string(_modDef4434.setC1f), emphasis: "secondary" };
           intl14 = intl20.intl;
           intl15 = intl20.intl;
           return obj4;
@@ -99,9 +99,9 @@ export default function useConjureCopyBarState(projectId) {
               status1 = tmp21.status;
             }
             if ("failed" === status1) {
-              const obj6 = { tone: "critical", title: intl10.string(_modDef4462.H6hbWW), subtitle: null, action: obj7, onDismiss: null };
+              const obj6 = { tone: "critical", title: intl10.string(_modDef4434.H6hbWW), subtitle: null, action: obj7, onDismiss: null };
               intl10 = intl20.intl;
-              obj7 = { label: intl11.string(_modDef4462.sQQL6V), prompt: intl12.string(_modDef4462.WpSU8x), emphasis: "secondary" };
+              obj7 = { label: intl11.string(_modDef4434.sQQL6V), prompt: intl12.string(_modDef4434.WpSU8x), emphasis: "secondary" };
               intl11 = intl20.intl;
               intl12 = intl20.intl;
               return obj6;
@@ -135,24 +135,24 @@ export default function useConjureCopyBarState(projectId) {
                 if ("updated" === status3) {
                   str4 = "positive";
                 }
-                const obj8 = { tone: str4, title: intl6.string(_modDef4462["5/M5Gm"]), subtitle: intl7.formatToPlainString(_modDef4462.c2b5Fe, obj9), action: obj10, onDismiss: null };
+                const obj8 = { tone: str4, title: intl6.string(_modDef4434["5/M5Gm"]), subtitle: intl7.formatToPlainString(_modDef4434.c2b5Fe, obj9), action: obj10, onDismiss: null };
                 intl6 = intl20.intl;
                 intl7 = intl20.intl;
                 obj9 = { time: toLocaleStringResult };
-                obj10 = { label: intl8.string(_modDef4462.j3UtB9), prompt: intl9.string(_modDef4462.gXV1cv), emphasis: "secondary" };
+                obj10 = { label: intl8.string(_modDef4434.j3UtB9), prompt: intl9.string(_modDef4434.gXV1cv), emphasis: "secondary" };
                 intl8 = intl20.intl;
                 intl9 = intl20.intl;
                 return obj8;
               } else {
-                const obj11 = { tone: "neutral", title: intl19.string(_modDef4462["5/M5Gm"]), subtitle: formatToPlainStringResult1, action: null, onDismiss: null };
+                const obj11 = { tone: "neutral", title: intl19.string(_modDef4434["5/M5Gm"]), subtitle: formatToPlainStringResult1, action: null, onDismiss: null };
                 intl19 = intl20.intl;
                 if (null != sourceName) {
                   const intl5 = intl20.intl;
                   const obj12 = { name: sourceName };
-                  formatToPlainStringResult1 = intl5.formatToPlainString(_modDef4462["F/Sm+O"], obj12);
+                  formatToPlainStringResult1 = intl5.formatToPlainString(_modDef4434["F/Sm+O"], obj12);
                 } else {
                   const intl4 = intl20.intl;
-                  formatToPlainStringResult1 = intl4.string(_modDef4462.uXeVun);
+                  formatToPlainStringResult1 = intl4.string(_modDef4434.uXeVun);
                 }
                 return obj11;
               }
@@ -163,7 +163,7 @@ export default function useConjureCopyBarState(projectId) {
     } else {
       let tmp20 = null;
       if (null != stateFromStores1) {
-        const obj = { tone: "info", title: intl.string(_modDef4462.UEv41P), subtitle: toLocaleStringResult1, action: obj13, onDismiss };
+        const obj = { tone: "info", title: intl.string(_modDef4434.UEv41P), subtitle: toLocaleStringResult1, action: obj13, onDismiss };
         intl = intl20.intl;
         toLocaleStringResult1 = null;
         if (null != stateFromStores1.updatedAtMs) {
@@ -173,7 +173,7 @@ export default function useConjureCopyBarState(projectId) {
           const date1 = new Date(stateFromStores1.updatedAtMs);
           toLocaleStringResult1 = date1.toLocaleString(intl20.intl.currentLocale, { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
         }
-        obj13 = { label: intl2.string(_modDef4462.aE9VFn), prompt: intl3.string(_modDef4462.D1ITKf), emphasis: "primary" };
+        obj13 = { label: intl2.string(_modDef4434.aE9VFn), prompt: intl3.string(_modDef4434.D1ITKf), emphasis: "primary" };
         intl2 = intl20.intl;
         intl3 = intl20.intl;
         tmp20 = obj;

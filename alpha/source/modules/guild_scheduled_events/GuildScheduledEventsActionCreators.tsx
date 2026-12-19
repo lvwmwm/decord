@@ -1,19 +1,19 @@
-// Module ID: 9263
-// Function ID: 9264
+// Module ID: 9235
+// Function ID: 9236
 // Name: GuildScheduledEventsActionCreators
-// Dependencies: [5, 502, 5966, 5184, 1071, 1288, 6169, 1100, 9264, 6085, 572, 9266, 9267, 9268, 11, 2]
+// Dependencies: [5, 502, 5938, 5156, 1071, 1288, 6141, 1100, 9236, 6057, 572, 9238, 9239, 5666, 5679, 9240, 11, 2]
 
-// Module 9263 (GuildScheduledEventsActionCreators)
+// Module 9235 (GuildScheduledEventsActionCreators)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import router_utils from "router_utils" /* 1100 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6169 */;
-import EditGuildEventUtils from "EditGuildEventUtils" /* 9264 */;
-import guildEventEmbedFetchQueue from "guildEventEmbedFetchQueue" /* 9267 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6141 */;
+import EditGuildEventUtils from "EditGuildEventUtils" /* 9236 */;
+import guildEventEmbedFetchQueue from "guildEventEmbedFetchQueue" /* 9239 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5966 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5184 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5938 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5156 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -213,7 +213,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -253,7 +253,7 @@ let obj = {
             const obj = tmp(c2[10]);
             obj.dispatch(obj7);
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp12) {
           c3 = 3;
@@ -269,12 +269,13 @@ let obj = {
     let closure_2 = arg2;
     _asyncToGenerator = arg3;
     return (async (arg0, value) => {
-      let guildId;
+      let dispatchResult1;
       let id;
-      let obj12;
+      let obj13;
       let obj6;
-      if (c5 === 2) {
-        c5 = 3;
+      let response;
+      if (rsvp === 2) {
+        rsvp = 3;
         throw new TypeError("Generator functions may not be called on executing generators");
       } else if (tmp3 === 3) {
         if (arg0 === 1) {
@@ -283,66 +284,80 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         let c3;
+        let guildId;
         try {
           let guildEventExceptionId;
-          c5 = 2;
+          rsvp = 2;
           if (0 === userId) {
             if (arg0 === 1) {
-              c5 = 3;
+              rsvp = 3;
               throw value;
             } else if (arg0 === 2) {
-              c5 = 3;
-              const obj4 = { value, done: true };
-              return obj4;
+              rsvp = 3;
+              const obj3 = { value, done: true };
+              return obj3;
             } else {
-              guildEventExceptionId = tmp;
-              const guildEventId = tmp4;
               userId = undefined;
+              guildEventExceptionId = undefined;
+              guildId = undefined;
               userId = userId.getId();
+              guildEventExceptionId = rsvp.getRsvp(guildEventId, guildEventExceptionId, userId);
               c3 = 1;
               const obj5 = { type: "GUILD_SCHEDULED_EVENT_USER_ADD", userId, guildId, guildEventId, guildEventExceptionId, response };
-              const obj8 = guildEventExceptionId(guildId[10]);
-              obj8.dispatch(obj5);
-              const HTTP = guildEventId(guildId[5]).HTTP;
-              const request = { url: closure_1_10.USER_GUILD_EVENT(guildId, guildEventId, guildEventExceptionId), body: obj6, rejectWithError: obj12.rejectWithMigratedError() };
+              const obj9 = guildEventExceptionId(guildId[10]);
+              obj9.dispatch(obj5);
+              const HTTP = dispatchResult1(guildId[5]).HTTP;
+              const request = { url: closure_1_10.USER_GUILD_EVENT(guildId, guildEventId, guildEventExceptionId), body: obj6, rejectWithError: obj13.rejectWithMigratedError() };
               const put = HTTP.put;
               obj6 = { response };
-              obj12 = guildEventId(guildId[5]);
+              obj13 = dispatchResult1(guildId[5]);
               userId = 2;
-              c5 = 1;
+              rsvp = 1;
               const obj7 = { value: put(request), done: false };
               return obj7;
             }
-          } else if (1 === userId) {
+          } else if (1 === tmp4) {
             c3 = 0;
-            guildEventExceptionId = guildId;
-            const obj9 = { type: "GUILD_SCHEDULED_EVENT_USER_REMOVE", userId, guildId: closure_129_2, guildEventId: closure_129_0, guildEventExceptionId: closure_129_1, response: closure_129_3 };
-            const obj3 = guildEventExceptionId(guildId[10]);
-            obj3.dispatch(obj9);
-            throw guildEventExceptionId;
+            response = guildId;
+            const obj8 = { type: "GUILD_SCHEDULED_EVENT_USER_REMOVE", userId, guildId: closure_129_2, guildEventId: closure_129_0, guildEventExceptionId: closure_129_1, response: closure_129_3 };
+            const obj4 = guildEventExceptionId(guildId[10]);
+            dispatchResult1 = obj4.dispatch(obj8);
+            throw response;
           } else if (arg0 === 1) {
-            c5 = 3;
+            rsvp = 3;
             throw value;
           } else if (arg0 === 2) {
             c3 = 0;
-            c5 = 3;
+            rsvp = 3;
             const obj10 = { value, done: true };
             return obj10;
           } else {
+            guildId = value;
+            dispatchResult1 = guildEventExceptionId == null;
+            response = undefined;
+            if (!dispatchResult1) {
+              response = guildEventExceptionId.response;
+            }
+            dispatchResult1 = closure_129_3;
+            if (response !== closure_129_3) {
+              const obj = dispatchResult1(guildId[13]);
+              obj.fireSurveyAction(dispatchResult1(guildId[14]).SurveyActionTypes.EVENT_RSVPED);
+            }
+            dispatchResult1 = guildId;
             c3 = 0;
-            c5 = 3;
-            const obj = { value, done: true };
-            return obj;
+            rsvp = 3;
+            const obj11 = { value: dispatchResult1, done: true };
+            return obj11;
           }
-        } catch (tmp18) {
-          guildId = tmp18;
+        } catch (tmp26) {
+          guildId = tmp26;
           if (0 === c3) {
-            c5 = 3;
-            throw tmp18;
+            rsvp = 3;
+            throw tmp26;
           } else {
             userId = 1;
           }
@@ -368,7 +383,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         let c3;
@@ -405,7 +420,7 @@ let obj = {
                 return obj9;
               } else {
                 rsvp = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "+95" };
               }
             }
           } else if (1 === userId) {
@@ -459,7 +474,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         let c3;
@@ -476,7 +491,7 @@ let obj = {
             } else {
               closure_1 = tmp;
               closure_0 = tmp4;
-              const obj7 = closure_0(closure_2[13]);
+              const obj7 = closure_0(closure_2[15]);
               if (null != obj7.getExistingRsvp(closure_0, closure_1)) {
                 c3 = 1;
                 c4 = 3;
@@ -534,7 +549,7 @@ let obj = {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp33) {
           closure_2 = tmp33;
@@ -574,7 +589,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {

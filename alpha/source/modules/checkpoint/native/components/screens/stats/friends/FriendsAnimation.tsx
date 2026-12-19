@@ -1,20 +1,20 @@
-// Module ID: 13159
-// Function ID: 13160
+// Module ID: 13231
+// Function ID: 13232
 // Name: FriendsAnimation
-// Dependencies: [17, 1391, 6268, 21, 1362, 5327, 1418, 504, 1502, 5527, 5436, 2]
+// Dependencies: [17, 1391, 6240, 21, 1362, 5299, 1418, 504, 1502, 5499, 5408, 2]
 // Exports: default
 
-// Module 13159 (FriendsAnimation)
+// Module 13231 (FriendsAnimation)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
-import UserUtils from "UserUtils" /* 5527 */;
-import CheckpointConstants from "CheckpointConstants" /* 6268 */;
+import UserUtils from "UserUtils" /* 5499 */;
+import CheckpointConstants from "CheckpointConstants" /* 6240 */;
 import UserStore from "UserStore" /* 1391 */;
 import PlatformUtils from "utils/PlatformUtils" /* 1362 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
 
 let obj2;
@@ -91,7 +91,7 @@ export default function FriendsAnimation(animationState) {
     }
   }
   let str6;
-  const CheckpointFriendsRive = tmp2(5436).CheckpointFriendsRive;
+  const CheckpointFriendsRive = tmp2(5408).CheckpointFriendsRive;
   if (null != artboardFrame) {
     str6 = "layout";
   }

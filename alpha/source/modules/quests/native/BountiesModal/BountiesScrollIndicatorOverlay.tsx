@@ -1,20 +1,20 @@
-// Module ID: 17391
-// Function ID: 17392
+// Module ID: 17447
+// Function ID: 17448
 // Name: BountiesScrollIndicatorOverlay
-// Dependencies: [32, 19, 17, 21, 6791, 5327, 575, 1661, 5881, 1714, 5882, 17392, 5855, 1114, 2]
+// Dependencies: [32, 19, 17, 21, 6763, 5299, 575, 1661, 5853, 1714, 5854, 17448, 5827, 1114, 2]
 // Exports: default
 
-// Module 17391 (BountiesScrollIndicatorOverlay)
+// Module 17447 (BountiesScrollIndicatorOverlay)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef1661 from "module_1661" /* 1661 */;
-import LinearGradientDefault from "LinearGradient" /* 5882 */;
-import timingPresets from "timingPresets" /* 6791 */;
-import BountiesScrollIndicatorAnimationDefault from "BountiesScrollIndicatorAnimation" /* 17392 */;
+import LinearGradientDefault from "LinearGradient" /* 5854 */;
+import timingPresets from "timingPresets" /* 6763 */;
+import BountiesScrollIndicatorAnimationDefault from "BountiesScrollIndicatorAnimation" /* 17448 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -90,7 +90,7 @@ export default function BountiesScrollIndicatorOverlay(enabled) {
   let items = [enabled];
   const effect = obj.useEffect(() => {
     let timeout;
-    const f148065 = () => {
+    const f147995 = () => {
       importDefault(closure_0);
       closure_0 = !closure_0;
       let num = 5000;
@@ -98,13 +98,13 @@ export default function BountiesScrollIndicatorOverlay(enabled) {
       if (closure_0) {
         num = closure_2_9;
       }
-      enabled = _setTimeout(f148065, num);
+      enabled = _setTimeout(f147995, num);
     };
     const tmp = timeout;
     if (tmp) {
       let c0 = false;
       let _setTimeout = setTimeout;
-      timeout = setTimeout(f148065, closure_1_9);
+      timeout = setTimeout(f147995, closure_1_9);
       return () => clearTimeout(closure_0);
     }
   }, items);
@@ -263,7 +263,7 @@ export default function BountiesScrollIndicatorOverlay(enabled) {
   const View3 = _modDef1661.View;
   items12 = [closure_6(BountiesScrollIndicatorAnimationDefault, { visible: enabled && first, isFadingInContent: first1 }), ];
   const obj6 = { variant: "body-sm/semibold", color: "text-default", style: tmp.scrollIndicatorText, children: intl.string(require("intl").t.eafsh4) };
-  const Text = tmp18(5855).Text;
+  const Text = tmp18(5827).Text;
   intl = tmp18(1114).intl;
   items12[1] = closure_6(Text, obj6);
   items9[1] = closure_7(View3, obj5);

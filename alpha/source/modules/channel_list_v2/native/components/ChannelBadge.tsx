@@ -1,16 +1,16 @@
-// Module ID: 13501
-// Function ID: 13502
+// Module ID: 13572
+// Function ID: 13573
 // Name: ChannelBadge
-// Dependencies: [19, 21, 1189, 13500, 5855, 1114, 2033, 2]
+// Dependencies: [19, 21, 1189, 13571, 5827, 1114, 2033, 2]
 // Exports: renderChannelBadge
 
-// Module 13501 (ChannelBadge)
+// Module 13572 (ChannelBadge)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
 import NumberUtils from "NumberUtils" /* 2033 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import _mod13500 from "module_13500" /* 13500 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import _mod13571 from "module_13571" /* 13571 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -40,7 +40,7 @@ export function renderChannelBadge(newChannel) {
     return tmp2;
   }
   if (flag) {
-    tmp2 = jsx(_mod13500.NewBadge, {});
+    tmp2 = jsx(_mod13571.NewBadge, {});
   } else {
     if (null != newPostCount) {
       if (newPostCount > 0) {

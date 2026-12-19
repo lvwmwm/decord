@@ -1,16 +1,16 @@
-// Module ID: 12347
-// Function ID: 12348
+// Module ID: 12474
+// Function ID: 12475
 // Name: GameOrganizationInviteActionCreators
-// Dependencies: [5, 11701, 12348, 11697, 11698, 1071, 11951, 5190, 572, 1288, 6009, 5702, 1267, 2]
+// Dependencies: [5, 11855, 12475, 11851, 11852, 1071, 12104, 5162, 572, 1288, 5981, 5674, 1267, 2]
 
-// Module 12347 (GameOrganizationInviteActionCreators)
+// Module 12474 (GameOrganizationInviteActionCreators)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 11701 */;
-import GameOrganizationCharacterEligibilityStore from "GameOrganizationCharacterEligibilityStore" /* 12348 */;
-import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11697 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11698 */;
-import GameOrganizationGameStore from "GameOrganizationGameStore" /* 11951 */;
+import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 11855 */;
+import GameOrganizationCharacterEligibilityStore from "GameOrganizationCharacterEligibilityStore" /* 12475 */;
+import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11851 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11852 */;
+import GameOrganizationGameStore from "GameOrganizationGameStore" /* 12104 */;
 import size from "module_2" /* 2 */;
 
 let c2, c4, c5, characters, closure_2, invite;
@@ -38,7 +38,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         let c3;
@@ -117,7 +117,7 @@ let obj = {
             obj.dispatch(obj15);
             c3 = 0;
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp40) {
           closure_2 = tmp40;
@@ -146,7 +146,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -184,7 +184,7 @@ let obj = {
             obj = tmp(c2[8]);
             obj.dispatch(obj7);
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp12) {
           c3 = 3;
@@ -207,7 +207,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -244,7 +244,7 @@ let obj = {
             obj = tmp(c2[8]);
             obj.dispatch(obj7);
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp16) {
           c3 = 3;
@@ -270,7 +270,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         let c3;

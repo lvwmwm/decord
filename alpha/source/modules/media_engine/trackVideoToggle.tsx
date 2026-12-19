@@ -1,13 +1,13 @@
-// Module ID: 16254
-// Function ID: 16255
+// Module ID: 16311
+// Function ID: 16312
 // Name: trackVideoToggle
-// Dependencies: [1071, 5745, 1259, 2]
+// Dependencies: [1071, 5717, 1259, 2]
 // Exports: default, setVideoToggleAnalyticsParams
 
-// Module 16254 (trackVideoToggle)
+// Module 16311 (trackVideoToggle)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import VideoHealthManager from "VideoHealthManager" /* 5745 */;
+import VideoHealthManager from "VideoHealthManager" /* 5717 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

@@ -1,16 +1,16 @@
-// Module ID: 8077
-// Function ID: 8078
+// Module ID: 8049
+// Function ID: 8050
 // Name: CrunchyrollLinkError
-// Dependencies: [19, 8066, 21, 1508, 8049, 8050, 1114, 2]
+// Dependencies: [19, 8038, 21, 1508, 8021, 8022, 1114, 2]
 // Exports: default
 
-// Module 8077 (CrunchyrollLinkError)
+// Module 8049 (CrunchyrollLinkError)
 import Fragment from "Fragment" /* 21 */;
 import intl3 from "intl" /* 1114 */;
 import useNavigation from "useNavigation" /* 1508 */;
-import react2 from "react" /* 8049 */;
-import TwoWayLinkError2 from "TwoWayLinkError" /* 8050 */;
-import CrunchyrollLinkConstants from "CrunchyrollLinkConstants" /* 8066 */;
+import react2 from "react" /* 8021 */;
+import TwoWayLinkError2 from "TwoWayLinkError" /* 8022 */;
+import CrunchyrollLinkConstants from "CrunchyrollLinkConstants" /* 8038 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,20 +1,20 @@
-// Module ID: 20964
-// Function ID: 20965
+// Module ID: 20920
+// Function ID: 20921
 // Name: useIntegrationPermissionMemberSearch
-// Dependencies: [32, 19, 5235, 5240, 5234, 5191, 5259, 1391, 1071, 504, 38, 5264, 20963, 2]
+// Dependencies: [32, 19, 5207, 5212, 5206, 5163, 5231, 1391, 1071, 504, 38, 5236, 20919, 2]
 // Exports: useIntegrationPermissionMemberSearch
 
-// Module 20964 (useIntegrationPermissionMemberSearch)
+// Module 20920 (useIntegrationPermissionMemberSearch)
 import Constants from "Constants" /* 1071 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5264 */;
-import fuzzysearch from "fuzzysearch" /* 20963 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5236 */;
+import fuzzysearch from "fuzzysearch" /* 20919 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildRoleRecord from "GuildRoleRecord" /* 5235 */;
-import GuildMemberStore from "GuildMemberStore" /* 5240 */;
-import GuildRoleStore from "GuildRoleStore" /* 5234 */;
-import GuildStore from "GuildStore" /* 5191 */;
-import PermissionStore from "PermissionStore" /* 5259 */;
+import GuildRoleRecord from "GuildRoleRecord" /* 5207 */;
+import GuildMemberStore from "GuildMemberStore" /* 5212 */;
+import GuildRoleStore from "GuildRoleStore" /* 5206 */;
+import GuildStore from "GuildStore" /* 5163 */;
+import PermissionStore from "PermissionStore" /* 5231 */;
 import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
 

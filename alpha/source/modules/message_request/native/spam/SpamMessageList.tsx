@@ -1,21 +1,21 @@
-// Module ID: 20142
-// Function ID: 20143
+// Module ID: 20099
+// Function ID: 20100
 // Name: SpamMessageList
-// Dependencies: [19, 17, 1071, 21, 5327, 575, 1114, 13650, 6046, 5895, 5903, 13642, 1259, 6961, 20124, 1189, 15099, 17256, 8348, 1636, 20133, 20143, 20131, 5864, 6091, 6096, 20134, 7722, 1382, 5855, 2]
+// Dependencies: [19, 17, 1071, 21, 5299, 575, 1114, 13721, 6018, 5867, 5875, 13713, 1259, 6933, 20081, 1189, 15168, 17312, 8320, 1636, 20090, 20100, 20088, 5836, 6063, 6068, 20091, 7694, 1382, 5827, 2]
 // Exports: default
 
-// Module 20142 (SpamMessageList)
+// Module 20099 (SpamMessageList)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import transitionToChannel from "transitionToChannel" /* 5895 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5903 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 6091 */;
-import MetricEvents from "MetricEvents" /* 6096 */;
+import transitionToChannel from "transitionToChannel" /* 5867 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5875 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 6063 */;
+import MetricEvents from "MetricEvents" /* 6068 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

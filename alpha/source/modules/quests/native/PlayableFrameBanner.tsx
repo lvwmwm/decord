@@ -1,23 +1,23 @@
-// Module ID: 20164
-// Function ID: 20165
+// Module ID: 20121
+// Function ID: 20122
 // Name: PlayableFrameBanner
-// Dependencies: [5, 32, 19, 17481, 1071, 21, 3, 575, 5327, 1636, 504, 9981, 6075, 1109, 572, 9970, 9983, 6208, 9857, 6204, 17395, 17394, 2]
+// Dependencies: [5, 32, 19, 17537, 1071, 21, 3, 575, 5299, 1636, 504, 9953, 6047, 1109, 572, 9942, 9955, 6180, 9829, 6176, 17451, 17450, 2]
 // Exports: default
 
-// Module 20164 (PlayableFrameBanner)
+// Module 20121 (PlayableFrameBanner)
 import LoggerDefault from "Logger" /* 3 */;
 import Fragment from "Fragment" /* 21 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
-import QuestTypes from "QuestTypes" /* 6204 */;
-import PlayableTypes from "PlayableTypes" /* 9970 */;
+import QuestTypes from "QuestTypes" /* 6176 */;
+import PlayableTypes from "PlayableTypes" /* 9942 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import PlayableStore from "PlayableStore" /* 17481 */;
-import createStyles from "createStyles" /* 5327 */;
+import PlayableStore from "PlayableStore" /* 17537 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let ref2;
@@ -112,7 +112,7 @@ export default function PlayableFrameBanner(frameId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -180,7 +180,7 @@ export default function PlayableFrameBanner(frameId) {
           ref2.current = false;
         }
         ref2 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       } catch (tmp35) {
         if (0 === c4) {
           ref2 = 3;

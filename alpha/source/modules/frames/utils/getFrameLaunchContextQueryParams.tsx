@@ -1,10 +1,10 @@
-// Module ID: 20300
-// Function ID: 20301
+// Module ID: 20257
+// Function ID: 20258
 // Name: getFrameLaunchContextQueryParams
 // Dependencies: [2]
 // Exports: default
 
-// Module 20300 (getFrameLaunchContextQueryParams)
+// Module 20257 (getFrameLaunchContextQueryParams)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/frames/utils/getFrameLaunchContextQueryParams.tsx");

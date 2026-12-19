@@ -1,12 +1,12 @@
-// Module ID: 18225
-// Function ID: 18226
+// Module ID: 18282
+// Function ID: 18283
 // Name: useDesignSystemsSettingPredicate
-// Dependencies: [14191, 14060, 2]
+// Dependencies: [14259, 14128, 2]
 // Exports: useDesignSystemsSettingPredicate
 
-// Module 18225 (useDesignSystemsSettingPredicate)
-import PlaygroundAccessExperiment from "PlaygroundAccessExperiment" /* 14060 */;
-import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 14191 */;
+// Module 18282 (useDesignSystemsSettingPredicate)
+import PlaygroundAccessExperiment from "PlaygroundAccessExperiment" /* 14128 */;
+import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 14259 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_settings/design_system/native/useDesignSystemsSettingPredicate.tsx");

@@ -1,32 +1,32 @@
-// Module ID: 8122
-// Function ID: 8123
+// Module ID: 8094
+// Function ID: 8095
 // Name: RelationshipActionCreators
-// Dependencies: [32, 5, 7571, 5269, 1391, 1071, 8123, 8112, 6761, 5762, 6732, 1114, 8124, 8125, 8126, 8127, 5694, 5707, 1288, 8128, 5527, 5334, 8118, 572, 8117, 2]
+// Dependencies: [32, 5, 7543, 5241, 1391, 1071, 8095, 8084, 6733, 5734, 6704, 1114, 8096, 8097, 8098, 8099, 5666, 5679, 1288, 8100, 5499, 5306, 8090, 572, 8089, 2]
 
-// Module 8122 (RelationshipActionCreators)
+// Module 8094 (RelationshipActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl14 from "intl" /* 1114 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import shared from "shared" /* 5334 */;
-import UserUtilsDefault from "UserUtils" /* 5527 */;
-import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 5694 */;
-import SurveyActionTypes from "SurveyActionTypes" /* 5707 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5762 */;
-import openQuarantineModeInfoModalDefault from "openQuarantineModeInfoModal" /* 6732 */;
-import ContextMenuActionCreators from "ContextMenuActionCreators" /* 6761 */;
-import Constants2 from "Constants" /* 8112 */;
-import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8117 */;
-import SafetyToastsUtils from "SafetyToastsUtils" /* 8118 */;
-import RelationshipConstants from "RelationshipConstants" /* 8123 */;
-import ClaimAccountModalActionCreatorsAll from "ClaimAccountModalActionCreators" /* 8124 */;
-import UserLimitedAccessUtils from "UserLimitedAccessUtils" /* 8125 */;
-import FriendsUtils from "FriendsUtils" /* 8126 */;
-import getRequestFailureMessageDefault from "getRequestFailureMessage" /* 8127 */;
-import getSteamFriendRequestNoteDefault from "getSteamFriendRequestNote" /* 8128 */;
+import shared from "shared" /* 5306 */;
+import UserUtilsDefault from "UserUtils" /* 5499 */;
+import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 5666 */;
+import SurveyActionTypes from "SurveyActionTypes" /* 5679 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5734 */;
+import openQuarantineModeInfoModalDefault from "openQuarantineModeInfoModal" /* 6704 */;
+import ContextMenuActionCreators from "ContextMenuActionCreators" /* 6733 */;
+import Constants2 from "Constants" /* 8084 */;
+import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8089 */;
+import SafetyToastsUtils from "SafetyToastsUtils" /* 8090 */;
+import RelationshipConstants from "RelationshipConstants" /* 8095 */;
+import ClaimAccountModalActionCreatorsAll from "ClaimAccountModalActionCreators" /* 8096 */;
+import UserLimitedAccessUtils from "UserLimitedAccessUtils" /* 8097 */;
+import FriendsUtils from "FriendsUtils" /* 8098 */;
+import getRequestFailureMessageDefault from "getRequestFailureMessage" /* 8099 */;
+import getSteamFriendRequestNoteDefault from "getSteamFriendRequestNote" /* 8100 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7571 */;
-import RelationshipStore from "RelationshipStore" /* 5269 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7543 */;
+import RelationshipStore from "RelationshipStore" /* 5241 */;
 import UserStore from "UserStore" /* 1391 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -70,7 +70,7 @@ function handleRelationshipAddError(error, SHOW_ALWAYS, userTag, type) {
         tmp25 = tmp35;
         tmp26 = obj2;
       }
-      const tmp25Result = tmp25(6761);
+      const tmp25Result = tmp25(6733);
       tmp25Result.closeContextMenu();
       const obj9 = AlertActionCreatorsDefault;
       obj9.show(tmp26);
@@ -147,7 +147,7 @@ function handleRelationshipAddError(error, SHOW_ALWAYS, userTag, type) {
             intl5 = tmp30(1114).intl;
             const tmp30Result2 = ContextMenuActionCreators;
             tmp30Result2.closeContextMenu();
-            const tmp8Result = tmp8(5762);
+            const tmp8Result = tmp8(5734);
             tmp8Result.show(obj);
           }
         }
@@ -200,7 +200,7 @@ let obj2 = {
           obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {

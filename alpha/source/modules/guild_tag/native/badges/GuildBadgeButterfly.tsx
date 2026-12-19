@@ -1,12 +1,12 @@
-// Module ID: 15685
-// Function ID: 15686
+// Module ID: 15745
+// Function ID: 15746
 // Name: GuildBadgeButterfly
-// Dependencies: [19, 21, 15648, 8204, 2]
+// Dependencies: [19, 21, 15708, 8176, 2]
 // Exports: GuildBadgeButterfly
 
-// Module 15685 (GuildBadgeButterfly)
-import inlineStyles from "inlineStyles" /* 8204 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 15648 */;
+// Module 15745 (GuildBadgeButterfly)
+import inlineStyles from "inlineStyles" /* 8176 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 15708 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

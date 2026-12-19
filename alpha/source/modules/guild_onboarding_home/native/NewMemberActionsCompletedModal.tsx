@@ -1,16 +1,16 @@
-// Module ID: 20664
-// Function ID: 20665
+// Module ID: 20621
+// Function ID: 20622
 // Name: NewMemberActionsCompletedModal
-// Dependencies: [19, 17, 21, 5327, 575, 1661, 5881, 5903, 7864, 5855, 1114, 2]
+// Dependencies: [19, 17, 21, 5299, 575, 1661, 5853, 5875, 7836, 5827, 1114, 2]
 // Exports: default
 
-// Module 20664 (NewMemberActionsCompletedModal)
+// Module 20621 (NewMemberActionsCompletedModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef1661 from "module_1661" /* 1661 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -55,7 +55,7 @@ export default function NewMemberActionsCompleted(arg0) {
   const useAnimatedStyle = sharedValue(1661).useAnimatedStyle;
   sharedValue(1661);
   items1[1] = sharedValue(1661).withDelay;
-  items1[2] = sharedValue(5881).withTiming;
+  items1[2] = sharedValue(5853).withTiming;
   items1[3] = sharedValue;
   let c0;
   let c1;
@@ -81,7 +81,7 @@ export default function NewMemberActionsCompleted(arg0) {
   }, []);
   const obj3 = { style: tmp.screen, children: items3 };
   const obj4 = { style: tmp.text, variant: "heading-xl/semibold", color: "text-overlay-light", children: intl.format(sharedValue(1114).t.pGj5u2, { count: numActions }) };
-  const Text = tmp2(5855).Text;
+  const Text = tmp2(5827).Text;
   intl = tmp2(1114).intl;
   items3 = [closure_5(Text, obj4), ];
   const obj5 = { style: tmp.progressBackground, children: closure_5(_modDef1661.View, obj6) };

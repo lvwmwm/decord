@@ -1,12 +1,12 @@
-// Module ID: 6778
-// Function ID: 6779
+// Module ID: 6750
+// Function ID: 6751
 // Name: CopyRefreshV3Split
-// Dependencies: [1114, 6779, 2]
+// Dependencies: [1114, 6751, 2]
 // Exports: enableCopyRefreshV3Splits, getCopyRefreshV3SplitOverride, pickCopyRefreshV3Split
 
-// Module 6778 (CopyRefreshV3Split)
+// Module 6750 (CopyRefreshV3Split)
 import intl from "intl" /* 1114 */;
-import CopyRefreshV2Locale from "CopyRefreshV2Locale" /* 6779 */;
+import CopyRefreshV2Locale from "CopyRefreshV2Locale" /* 6751 */;
 import size from "module_2" /* 2 */;
 
 let c2 = false;

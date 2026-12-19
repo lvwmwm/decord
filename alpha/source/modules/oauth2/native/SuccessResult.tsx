@@ -1,25 +1,25 @@
-// Module ID: 12643
-// Function ID: 12644
+// Module ID: 12721
+// Function ID: 12722
 // Name: SuccessResultModal
-// Dependencies: [19, 17, 5179, 5259, 5231, 1071, 1507, 21, 5327, 575, 9084, 1114, 5903, 9116, 1259, 504, 5764, 5921, 1634, 7720, 6051, 12644, 5855, 5869, 2]
+// Dependencies: [19, 17, 5151, 5231, 5203, 1071, 1507, 21, 5299, 575, 9056, 1114, 5875, 9088, 1259, 504, 5736, 5893, 1634, 7692, 6023, 12722, 5827, 5841, 2]
 // Exports: default
 
-// Module 12643 (SuccessResultModal)
+// Module 12721 (SuccessResultModal)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1507 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5903 */;
-import transitionToGuild2 from "transitionToGuild" /* 9116 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5875 */;
+import transitionToGuild2 from "transitionToGuild" /* 9088 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import PermissionStore from "PermissionStore" /* 5259 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5231 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import PermissionStore from "PermissionStore" /* 5231 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let c10;

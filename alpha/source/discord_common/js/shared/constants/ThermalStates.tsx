@@ -1,9 +1,9 @@
-// Module ID: 16662
-// Function ID: 16663
+// Module ID: 16720
+// Function ID: 16721
 // Name: ThermalStates
 // Dependencies: [2]
 
-// Module 16662 (ThermalStates)
+// Module 16720 (ThermalStates)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/constants/ThermalStates.tsx");

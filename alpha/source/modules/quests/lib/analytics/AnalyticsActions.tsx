@@ -1,29 +1,29 @@
-// Module ID: 9846
-// Function ID: 9847
+// Module ID: 9818
+// Function ID: 9819
 // Name: AnalyticsActions
-// Dependencies: [5, 9847, 1364, 9807, 1071, 6167, 9849, 9851, 9852, 9854, 9857, 6208, 5715, 1259, 9858, 9863, 1382, 1272, 9945, 6204, 2]
+// Dependencies: [5, 9819, 1364, 9779, 1071, 6139, 9821, 9823, 9824, 9826, 9829, 6180, 5687, 1259, 9830, 9835, 1382, 1272, 9917, 6176, 2]
 // Exports: createAppStoreOverlayCarouselScrollTracker, getAdSessionProperties, getAppStoreOverlayStoreAppIds, trackAdContentAppStoreOverlayEvent, trackAdContentClicked, trackAdContentQuestBarOrDockModeChange, trackAdContentRenderingFailure, trackAppStoreOverlayCarouselScroll, trackAppStoreOverlayEvent, trackBountyCarouselEmptyStateViewed, trackBountyVerticalScroll, trackQuestContentClicked, trackQuestContentQuestBarOrDockModeChange, trackQuestContentRenderingFailure, trackQuestEmbedFallbackViewed, trackQuestHomeCarouselScroll, trackQuestHomeOrbShopCarouselScroll, trackQuestHomeOrbShopCarouselViewed, trackQuestHomeSearchClosed, trackQuestHomeSearchEntered, trackQuestHomeSearchQuerySubmitted
 
-// Module 9846 (AnalyticsActions)
+// Module 9818 (AnalyticsActions)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5715 */;
-import QuestTypes from "QuestTypes" /* 6204 */;
-import SessionAdGenerator from "SessionAdGenerator" /* 9849 */;
-import QuestDataUtils from "QuestDataUtils" /* 9851 */;
-import utils_QuestUtils from "utils/QuestUtils" /* 9852 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9854 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9857 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5687 */;
+import QuestTypes from "QuestTypes" /* 6176 */;
+import SessionAdGenerator from "SessionAdGenerator" /* 9821 */;
+import QuestDataUtils from "QuestDataUtils" /* 9823 */;
+import utils_QuestUtils from "utils/QuestUtils" /* 9824 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9826 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9829 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9847 */;
+import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9819 */;
 import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1364 */;
-import QuestStore from "QuestStore" /* 9807 */;
+import QuestStore from "QuestStore" /* 9779 */;
 import size from "module_2" /* 2 */;
 
 let _null, _null2, _null3;
 
 let tmp;
-const SessionHeartbeatScheduler = tmp(6167);
+const SessionHeartbeatScheduler = tmp(6139);
 function getCommonProperties(adContentId, sourceQuestContent, QUEST, shouldExtendSession) {
   let creative_type;
   obj = SessionAdGenerator;
@@ -85,7 +85,7 @@ function trackQuestEvent(sourceQuestContent) {
     obj = {};
     const id = value.id;
     tmp21Result = AnalyticsTypes;
-    const merged = Object.assign(getCommonProperties(id, sourceQuestContent, tmp21(6208).AdCreativeType.QUEST, shouldExtendSession));
+    const merged = Object.assign(getCommonProperties(id, sourceQuestContent, tmp21(6180).AdCreativeType.QUEST, shouldExtendSession));
     const merged1 = Object.assign(obj2);
     const merged2 = Object.assign(properties);
     const preview = value.preview;
@@ -218,7 +218,7 @@ let obj = function _getCommonClickEventProperties() {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {

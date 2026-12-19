@@ -1,21 +1,21 @@
-// Module ID: 17754
-// Function ID: 17755
+// Module ID: 17811
+// Function ID: 17812
 // Name: MessagePreviewManager
-// Dependencies: [32, 5, 5910, 5182, 502, 5179, 15959, 1071, 3, 7715, 12, 5206, 572, 1288, 17755, 2]
+// Dependencies: [32, 5, 5882, 5154, 502, 5151, 16017, 1071, 3, 7687, 12, 5178, 572, 1288, 17812, 2]
 
-// Module 17754 (MessagePreviewManager)
+// Module 17811 (MessagePreviewManager)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef12 from "module_12" /* 12 */;
 import Constants from "Constants" /* 1071 */;
-import ChannelRecord from "ChannelRecord" /* 5182 */;
-import RemoteFetchData from "RemoteFetchData" /* 17755 */;
+import ChannelRecord from "ChannelRecord" /* 5154 */;
+import RemoteFetchData from "RemoteFetchData" /* 17812 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5910 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5882 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import MessagePreviewStore from "message_previews/MessagePreviewStore" /* 15959 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7715 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import MessagePreviewStore from "message_previews/MessagePreviewStore" /* 16017 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;
 import size from "module_2" /* 2 */;
 
 let c2, c4, c5, c7, c8, closure_2, importDefault, set;
@@ -82,7 +82,7 @@ class MessagePreviewManager extends AutomaticLifecycleManager {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         while (true) {
@@ -190,7 +190,7 @@ class MessagePreviewManager extends AutomaticLifecycleManager {
               c6 = 1;
             }
             c8 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         }
       }
@@ -229,7 +229,7 @@ class MessagePreviewManager extends AutomaticLifecycleManager {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         let c3;
@@ -322,7 +322,7 @@ class MessagePreviewManager extends AutomaticLifecycleManager {
             mostRecents(closure_129_0);
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         } catch (tmp51) {
           closure_2 = tmp51;
           if (0 === c3) {
@@ -377,7 +377,7 @@ class MessagePreviewManager extends AutomaticLifecycleManager {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } else {
           try {
@@ -416,7 +416,7 @@ class MessagePreviewManager extends AutomaticLifecycleManager {
               const obj = tmp4(c2[12]);
               obj.dispatch(obj7);
               c3 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "+95" };
             }
           } catch (tmp11) {
             c3 = 3;

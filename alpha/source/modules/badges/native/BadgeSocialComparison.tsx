@@ -1,25 +1,27 @@
-// Module ID: 14184
-// Function ID: 14185
+// Module ID: 14252
+// Function ID: 14253
 // Name: BadgeSocialComparison
-// Dependencies: [19, 17, 1391, 9007, 21, 5327, 575, 8892, 14185, 1114, 2161, 14158, 5855, 6051, 14186, 1661, 504, 14159, 2]
+// Dependencies: [19, 17, 1391, 8979, 21, 5299, 575, 8864, 14253, 1114, 2161, 14226, 5827, 6023, 14254, 1661, 504, 14227, 2]
 // Exports: default
 
-// Module 14184 (BadgeSocialComparison)
+// Module 14252 (BadgeSocialComparison)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef1661 from "module_1661" /* 1661 */;
 import StringUtils from "StringUtils" /* 2161 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import FastImageDefault from "FastImage" /* 6051 */;
-import BadgeId from "BadgeId" /* 8892 */;
-import BadgeArtImageDefault from "BadgeArtImage" /* 14158 */;
-import BadgeUtils from "BadgeUtils" /* 14159 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import FastImageDefault from "FastImage" /* 6023 */;
+import BadgeId from "BadgeId" /* 8864 */;
+import BadgeArtImageDefault from "BadgeArtImage" /* 14226 */;
+import BadgeUtils from "BadgeUtils" /* 14227 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1391 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9007 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8979 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
+
+const require = globalThis.__r;
 
 let metroImportDefault;
 let metroRequire;
@@ -33,9 +35,9 @@ function getActivityStatCount(badge) {
   const tmp3 = badge_id === BadgeId.BadgeId.GAME_VARIETY || badge_id === BadgeId.BadgeId.STREAMING || badge_id === BadgeId.BadgeId.GAME_TIME;
   if (tmp3) {
     if (badge.badge_id === BadgeId.BadgeId.GAME_VARIETY) {
-      let HOURS = tmp(14185).BadgeUnit.GAMES;
+      let HOURS = tmp(14253).BadgeUnit.GAMES;
     } else {
-      HOURS = tmp(14185).BadgeUnit.HOURS;
+      HOURS = tmp(14253).BadgeUnit.HOURS;
     }
     const stats = badge.stats;
     let value;
@@ -81,7 +83,7 @@ function EligibleBadgeSocialComparison(arg0) {
   ({ contentOpacity, viewerTier, displayedTier } = arg0);
   const tmp = closure_8();
   let tmp3 = dependencyMap;
-  let obj = displayedUserId(14186);
+  let obj = displayedUserId(14254);
   const badgeSocialComparisonMobileEnabled = obj.useBadgeSocialComparisonMobileEnabled({ location: "BadgeSocialComparisonMobile" });
   const items = [closure_11, contentOpacity];
   let c0;
@@ -113,7 +115,7 @@ function EligibleBadgeSocialComparison(arg0) {
     tmp13Result = null;
     if (tmp9) {
       const badge_id = badge.badge_id;
-      const tmp11 = badge_id === displayedUserId(8892).BadgeId.GAME_VARIETY || badge_id === displayedUserId(8892).BadgeId.STREAMING || badge_id === displayedUserId(8892).BadgeId.GAME_TIME;
+      const tmp11 = badge_id === displayedUserId(8864).BadgeId.GAME_VARIETY || badge_id === displayedUserId(8864).BadgeId.STREAMING || badge_id === displayedUserId(8864).BadgeId.GAME_TIME;
       if (!tmp11) {
         const obj3 = { style: items6, pointerEvents: str, "aria-hidden": !isContentShown, children: tmp15(tmp16, obj4) };
         items6 = [tmp.wrapper, animatedStyle];
@@ -180,11 +182,10 @@ let closure_8 = createStyles(obj);
 let closure_10 = react.memo(function ComparisonCard(arg0) {
   let avatarUrl;
   let badge;
-  let formatToPlainStringResult1;
   let items;
   let items1;
   let items2;
-  let obj12;
+  let obj13;
   let tier;
   let username;
   ({ badge, tier, avatarUrl, username } = arg0);
@@ -202,126 +203,143 @@ let closure_10 = react.memo(function ComparisonCard(arg0) {
   if (complex_icon_static_url == null) {
     complex_icon_static_url = badge.complex_icon_static_url;
   }
-  if (badge.badge_id === BadgeId.BadgeId.PREMIUM_TENURE) {
-    if (null != badge.obtained_at) {
-      const _Date = Date;
-      const self = this;
-      const self2 = this;
-      const date = new Date(badge.obtained_at);
-      const _Number = Number;
-      const tmp6 = date;
-      if (!Number.isNaN(date.getTime())) {
-        const _Date2 = Date;
-        const self3 = this;
-        const self4 = this;
-        const date1 = new Date();
-        const uTCFullYear = date1.getUTCFullYear();
-        const result = 12 * (uTCFullYear - date.getUTCFullYear());
-        const sum = result + date1.getUTCMonth();
-        const diff = sum - date.getUTCMonth();
-        const _Date3 = Date;
-        const self5 = this;
-        const self6 = this;
-        const date2 = new Date(tmp6);
-        date2.setUTCDate(1);
-        date2.setUTCMonth(date.getUTCMonth() + diff);
-        const _Date4 = Date;
-        const _Date5 = Date;
-        const uTCFullYear1 = date2.getUTCFullYear();
-        const self7 = this;
-        const self8 = this;
-        const _Math = Math;
-        const date3 = new Date(UTC(uTCFullYear1, date2.getUTCMonth() + 1, 0));
-        const uTCDate = date3.getUTCDate();
-        date2.setUTCDate(Math.min(date.getUTCDate(), uTCDate));
-        let diff1 = diff;
-        if (date1 < date2) {
-          diff1 = diff - 1;
-        }
-        if (diff1 >= 0) {
-          let formatToPlainStringResult;
-          const _Math2 = Math;
-          const rounded = Math.floor(diff1 / 12);
-          const result1 = diff1 % 12;
-          if (rounded > 0) {
-            if (0 < result1) {
-              const intl4 = tmp2(1114).intl;
-              const obj = { years: rounded, months: result1 };
-              formatToPlainStringResult = intl4.formatToPlainString(tmp2(1114).t.X3Qd8c, obj);
+  let formatToPlainStringResult;
+  if (badge.badge_id === BadgeId.BadgeId.ORB_VOID) {
+    const stats = badge.stats;
+    let value;
+    if (stats != null) {
+      const iter = stats.find((unit) => unit.unit === require("BadgeUnit").BadgeUnit.BURNT_ORBS);
+      if (iter != null) {
+        value = iter.value;
+      }
+    }
+    if (null != value) {
+      const intl = tmp2(1114).intl;
+      const obj = { count: value };
+      formatToPlainStringResult = intl.formatToPlainString(tmp2(1114).t.IMO6EL, obj);
+    }
+  }
+  if (null == formatToPlainStringResult) {
+    if (badge.badge_id === BadgeId.BadgeId.PREMIUM_TENURE) {
+      if (null != badge.obtained_at) {
+        const _Date = Date;
+        const self = this;
+        const self2 = this;
+        const date = new Date(badge.obtained_at);
+        const _Number = Number;
+        const tmp8 = date;
+        if (!Number.isNaN(date.getTime())) {
+          const _Date2 = Date;
+          const self3 = this;
+          const self4 = this;
+          const date1 = new Date();
+          const uTCFullYear = date1.getUTCFullYear();
+          const result = 12 * (uTCFullYear - date.getUTCFullYear());
+          const sum = result + date1.getUTCMonth();
+          const diff = sum - date.getUTCMonth();
+          const _Date3 = Date;
+          const self5 = this;
+          const self6 = this;
+          const date2 = new Date(tmp8);
+          date2.setUTCDate(1);
+          date2.setUTCMonth(date.getUTCMonth() + diff);
+          const _Date4 = Date;
+          const _Date5 = Date;
+          const uTCFullYear1 = date2.getUTCFullYear();
+          const self7 = this;
+          const self8 = this;
+          const _Math = Math;
+          const date3 = new Date(UTC(uTCFullYear1, date2.getUTCMonth() + 1, 0));
+          const uTCDate = date3.getUTCDate();
+          date2.setUTCDate(Math.min(date.getUTCDate(), uTCDate));
+          let diff1 = diff;
+          if (date1 < date2) {
+            diff1 = diff - 1;
+          }
+          if (diff1 >= 0) {
+            const _Math2 = Math;
+            const rounded = Math.floor(diff1 / 12);
+            const result1 = diff1 % 12;
+            if (rounded > 0) {
+              if (0 < result1) {
+                const intl5 = tmp2(1114).intl;
+                const obj2 = { years: rounded, months: result1 };
+                intl5.formatToPlainString(tmp2(1114).t.X3Qd8c, obj2);
+              }
             }
-            formatToPlainStringResult1 = formatToPlainStringResult;
-          }
-          if (rounded > 0) {
-            const intl3 = tmp2(1114).intl;
-            const obj2 = { years: rounded };
-            formatToPlainStringResult = intl3.formatToPlainString(tmp2(1114).t.PClsrw, obj2);
-          } else if (0 < result1) {
-            const intl2 = tmp2(1114).intl;
-            const obj3 = { months: result1 };
-            formatToPlainStringResult = intl2.formatToPlainString(tmp2(1114).t.kridzK, obj3);
-          } else {
-            const intl = tmp2(1114).intl;
-            formatToPlainStringResult = intl.string(tmp2(1114).t["0GsO43"]);
+            if (rounded > 0) {
+              const intl4 = tmp2(1114).intl;
+              const obj3 = { years: rounded };
+              intl4.formatToPlainString(tmp2(1114).t.PClsrw, obj3);
+            } else if (0 < result1) {
+              const intl3 = tmp2(1114).intl;
+              const obj4 = { months: result1 };
+              intl3.formatToPlainString(tmp2(1114).t.kridzK, obj4);
+            } else {
+              const intl2 = tmp2(1114).intl;
+              intl2.string(tmp2(1114).t["0GsO43"]);
+            }
           }
         }
       }
     }
-  }
-  if (null == formatToPlainStringResult1) {
-    const tmp33 = getActivityStatCount(badge);
-    if (null == tmp33) {
-      let info_label;
-      const tmp2Result = StringUtils;
-      if (tmp2Result.isNullOrEmpty(badge.info_label)) {
-        let name = tier.milestone_text;
-        if (name == null) {
-          name = tier.name;
+    formatToPlainStringResult = tmp6;
+    if (null == tmp6) {
+      const tmp35 = getActivityStatCount(badge);
+      if (null == tmp35) {
+        let info_label;
+        const tmp2Result = StringUtils;
+        if (tmp2Result.isNullOrEmpty(badge.info_label)) {
+          let name = tier.milestone_text;
+          if (name == null) {
+            name = tier.name;
+          }
+          if (name == null) {
+            name = badge.name;
+          }
+          info_label = name;
+        } else {
+          info_label = badge.info_label;
         }
-        if (name == null) {
-          name = badge.name;
+        formatToPlainStringResult = info_label;
+      } else {
+        const badge_id = badge.badge_id;
+        if (BadgeId.BadgeId.GAME_VARIETY === badge_id) {
+          const intl7 = tmp2(1114).intl;
+          const obj5 = { count: tmp35 };
+          formatToPlainStringResult = intl7.formatToPlainString(tmp2(1114).t["r/EUap"], obj5);
+        } else {
+          const intl6 = tmp2(1114).intl;
+          const obj6 = { hours: tmp35 };
+          formatToPlainStringResult = intl6.formatToPlainString(tmp2(1114).t.xCjYxK, obj6);
         }
-        info_label = name;
-      } else {
-        info_label = badge.info_label;
-      }
-      formatToPlainStringResult1 = info_label;
-    } else {
-      const badge_id = badge.badge_id;
-      if (BadgeId.BadgeId.GAME_VARIETY === badge_id) {
-        const intl6 = tmp2(1114).intl;
-        const obj4 = { count: tmp33 };
-        formatToPlainStringResult1 = intl6.formatToPlainString(tmp2(1114).t["r/EUap"], obj4);
-      } else {
-        const intl5 = tmp2(1114).intl;
-        const obj5 = { hours: tmp33 };
-        formatToPlainStringResult1 = intl5.formatToPlainString(tmp2(1114).t.xCjYxK, obj5);
       }
     }
   }
-  let tmp24 = null != complex_icon_static_url;
-  const obj6 = { style: tmp.card, accessible: true, accessibilityLabel: "" + username + ", " + formatToPlainStringResult1, children: items };
-  if (tmp24) {
-    const obj7 = { url: complex_icon_static_url, height: 40 };
-    tmp24 = metroRequire(BadgeArtImageDefault, obj7);
+  let tmp26 = null != complex_icon_static_url;
+  const obj7 = { style: tmp.card, accessible: true, accessibilityLabel: "" + username + ", " + formatToPlainStringResult, children: items };
+  if (tmp26) {
+    const obj8 = { url: complex_icon_static_url, height: 40 };
+    tmp26 = metroRequire(BadgeArtImageDefault, obj8);
   }
-  items = [tmp24, ];
-  const obj8 = { style: tmp.label, children: items1 };
+  items = [tmp26, ];
+  const obj9 = { style: tmp.label, children: items1 };
   items1 = [, ];
-  const obj9 = { variant: "body-sm/medium", color: "text-default", lineClamp: 2, style: tmp.metric, children: formatToPlainStringResult1 };
-  items1[0] = metroRequire(Text_Text.Text, obj9);
-  let tmp27Result = null != avatarUrl;
-  const obj10 = { style: tmp.user, children: items2 };
-  if (tmp27Result) {
-    const obj11 = { source: obj12, style: tmp.avatar, accessible: false, enableAnimation: false };
-    obj12 = { uri: avatarUrl };
-    tmp27Result = tmp27(FastImageDefault, obj11);
+  const obj10 = { variant: "body-sm/medium", color: "text-default", lineClamp: 2, style: tmp.metric, children: formatToPlainStringResult };
+  items1[0] = metroRequire(Text_Text.Text, obj10);
+  let tmp29Result = null != avatarUrl;
+  const obj11 = { style: tmp.user, children: items2 };
+  if (tmp29Result) {
+    const obj12 = { source: obj13, style: tmp.avatar, accessible: false, enableAnimation: false };
+    obj13 = { uri: avatarUrl };
+    tmp29Result = tmp29(FastImageDefault, obj12);
   }
-  items2 = [tmp27Result, ];
-  const obj13 = { variant: "body-sm/medium", color: "text-subtle", lineClamp: 1, style: tmp.username, children: username };
-  items2[1] = metroRequire(Text_Text.Text, obj13);
-  items1[1] = metroImportDefault(View, obj10);
-  items[1] = metroImportDefault(View, obj8);
-  return metroImportDefault(View, obj6);
+  items2 = [tmp29Result, ];
+  const obj14 = { variant: "body-sm/medium", color: "text-subtle", lineClamp: 1, style: tmp.username, children: username };
+  items2[1] = metroRequire(Text_Text.Text, obj14);
+  items1[1] = metroImportDefault(View, obj11);
+  items[1] = metroImportDefault(View, obj9);
+  return metroImportDefault(View, obj7);
 });
 let closure_11 = { code: "(function BadgeSocialComparisonTsx1(){let[contentOpacity]=this.__closure;return{opacity:contentOpacity.get()};})" };
 size = size_mod;

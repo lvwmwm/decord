@@ -1,17 +1,17 @@
-// Module ID: 14148
-// Function ID: 14149
+// Module ID: 14216
+// Function ID: 14217
 // Name: useFetchCollectiblesProducts
-// Dependencies: [32, 19, 6724, 8450, 1071, 563, 2120, 8449, 2]
+// Dependencies: [32, 19, 6696, 8422, 1071, 563, 2120, 8421, 2]
 // Exports: useFetchCollectiblesProducts
 
-// Module 14148 (useFetchCollectiblesProducts)
+// Module 14216 (useFetchCollectiblesProducts)
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2120 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8449 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8421 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import SKUStore from "SKUStore" /* 6724 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8450 */;
+import SKUStore from "SKUStore" /* 6696 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8422 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

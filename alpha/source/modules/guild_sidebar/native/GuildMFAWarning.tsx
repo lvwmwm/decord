@@ -1,23 +1,23 @@
-// Module ID: 18746
-// Function ID: 18747
+// Module ID: 18803
+// Function ID: 18804
 // Name: GuildMFAWarning
-// Dependencies: [5, 19, 1071, 21, 5327, 575, 5893, 2197, 2127, 6043, 6961, 6051, 18747, 5855, 1114, 1189, 2]
+// Dependencies: [5, 19, 1071, 21, 5299, 575, 5865, 2197, 2127, 6015, 6933, 6023, 18804, 5827, 1114, 1189, 2]
 // Exports: default, getScaledGuildMFAWarningHeight
 
-// Module 18746 (GuildMFAWarning)
+// Module 18803 (GuildMFAWarning)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5893 */;
-import FastImageDefault from "FastImage" /* 6051 */;
-import Pressables from "Pressables" /* 6961 */;
-import AssetRegistryDefault from "AssetRegistry" /* 18747 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5865 */;
+import FastImageDefault from "FastImage" /* 6023 */;
+import Pressables from "Pressables" /* 6933 */;
+import AssetRegistryDefault from "AssetRegistry" /* 18804 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -45,7 +45,7 @@ let obj = function _handlePress() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -79,7 +79,7 @@ let obj = function _handlePress() {
           obj = closure_129_1(closure_129_2[9]);
           obj.openURL(articleURL.getArticleURL(closure_129_4.SETTING_UP_TWO_FACTOR));
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp16) {
         c3 = 3;

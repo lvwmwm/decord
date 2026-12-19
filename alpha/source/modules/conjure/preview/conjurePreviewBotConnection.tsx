@@ -1,12 +1,12 @@
-// Module ID: 15365
-// Function ID: 15366
+// Module ID: 15424
+// Function ID: 15425
 // Name: conjurePreviewBotConnection
-// Dependencies: [5, 7921, 7912, 2]
+// Dependencies: [5, 7893, 7884, 2]
 // Exports: refreshAfterConjurePreviewBotReady, requestConjurePreviewBot
 
-// Module 15365 (conjurePreviewBotConnection)
-import ConjureActionCreators from "ConjureActionCreators" /* 7912 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7921 */;
+// Module 15424 (conjurePreviewBotConnection)
+import ConjureActionCreators from "ConjureActionCreators" /* 7884 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7893 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -38,7 +38,7 @@ let obj = function _refreshAfterConjurePreviewBotReady() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c3;
@@ -78,7 +78,7 @@ let obj = function _refreshAfterConjurePreviewBotReady() {
           }
           closure_130_4(closure_0);
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp13) {
         if (0 === c3) {

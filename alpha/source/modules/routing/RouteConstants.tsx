@@ -17,7 +17,7 @@ const CollectibleShopTab = CollectiblesShopConstants.CollectibleShopTab;
 const CONFERENCE_MODE_ENABLED = ConferenceModeConstants.CONFERENCE_MODE_ENABLED;
 ({ ApplicationDirectoryProfileSections: map, GlobalDiscoveryAppsSections: c2 } = GlobalDiscoveryAppsConstants);
 let c3 = "@me";
-const items = ["@me", "@favorites", "@guilds-empty-nux", "@inbox", "@guild-upsell-list", "@waterwheels"];
+const items = ["@me", "@favorites", "@cap", "@guilds-empty-nux", "@inbox", "@guild-upsell-list", "@waterwheels"];
 const obj = {
   INDEX: "/",
   APP: "/app",

@@ -1,17 +1,17 @@
-// Module ID: 8874
-// Function ID: 8875
+// Module ID: 8846
+// Function ID: 8847
 // Name: CollectiblesPromoPriceUtils
-// Dependencies: [32, 19, 7852, 8841, 8842, 1071, 1088, 7853, 8875, 504, 2]
+// Dependencies: [32, 19, 7824, 8813, 8814, 1071, 1088, 7825, 8847, 504, 2]
 // Exports: areStorefrontPricingPromotionsActive, getCollectiblesPremiumPromoPrice, getCollectiblesPromoPrice, isCollectiblesPromotionPricingFresh, isStorefrontPromotionActive, useCollectiblesStorefrontPrices
 
-// Module 8874 (CollectiblesPromoPriceUtils)
+// Module 8846 (CollectiblesPromoPriceUtils)
 import DurationsDefault from "Durations" /* 1088 */;
-import StorefrontTypes from "StorefrontTypes" /* 7853 */;
-import StorefrontPromotionRecord from "StorefrontPromotionRecord" /* 8842 */;
+import StorefrontTypes from "StorefrontTypes" /* 7825 */;
+import StorefrontPromotionRecord from "StorefrontPromotionRecord" /* 8814 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import SKUPricesStore from "SKUPricesStore" /* 7852 */;
-import StorefrontPromotionStore from "StorefrontPromotionStore" /* 8841 */;
+import SKUPricesStore from "SKUPricesStore" /* 7824 */;
+import StorefrontPromotionStore from "StorefrontPromotionStore" /* 8813 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -21,7 +21,7 @@ let _require, dependencyMap;
 let c9;
 let metroImportAll;
 let metroImportDefault;
-const f97017 = (startsAt) => {
+const f96914 = (startsAt) => {
   let tmp3 = null != startsAt;
   const tmp = closure_0;
   if (tmp3) {
@@ -158,7 +158,7 @@ export function getCollectiblesPremiumPromoPrice(arg0) {
     const tmp = require;
     if (tmp3 != null) {
       if (tmp3.prices[PREMIUM_TIER_2.PREMIUM_TIER_2] != null) {
-        arr = tmp3.prices[PREMIUM_TIER_2.PREMIUM_TIER_2][tmp(undefined, 7853).StorefrontPriceVariant.DISCOUNTED];
+        arr = tmp3.prices[PREMIUM_TIER_2.PREMIUM_TIER_2][tmp(undefined, 7825).StorefrontPriceVariant.DISCOUNTED];
       }
     }
   }
@@ -233,7 +233,7 @@ export function areStorefrontPricingPromotionsActive(arg0) {
     }
     return found;
   });
-  const tmp = mapped.length > 0 && mapped.every(f97017);
+  const tmp = mapped.length > 0 && mapped.every(f96914);
   return tmp;
 }
 export { getNextStorefrontPromotionBoundary };
@@ -303,7 +303,7 @@ export function useCollectiblesStorefrontPrices(skuId, collectibles_pricing_prom
     return found;
   });
   let tmp9;
-  const tmp8 = mapped.length > 0 && mapped.every(f97017);
+  const tmp8 = mapped.length > 0 && mapped.every(f96914);
   if (tmp8) {
     tmp9 = stateFromStores;
   }

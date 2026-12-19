@@ -1,16 +1,16 @@
-// Module ID: 8405
-// Function ID: 8406
+// Module ID: 8377
+// Function ID: 8378
 // Name: ApplicationCommandStore
-// Dependencies: [32, 8406, 5231, 8411, 12, 504, 572, 2]
+// Dependencies: [32, 8378, 5203, 8383, 12, 504, 572, 2]
 
-// Module 8405 (ApplicationCommandStore)
+// Module 8377 (ApplicationCommandStore)
 import _mod12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8411 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8383 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 8406 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5231 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 8378 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
 import size from "module_2" /* 2 */;
 
 let closure_5, currentSidebarChannelId;

@@ -1,51 +1,54 @@
-// Module ID: 21156
-// Function ID: 21157
+// Module ID: 21115
+// Function ID: 21116
 // Name: AvatarLokyExample
-// Dependencies: [19, 21, 21157, 21158, 21159, 7052, 6051, 2]
-// Exports: AvatarLokyExample
+// Dependencies: [19, 21, 21116, 21117, 21118, 7024, 6023, 2]
 
-// Module 21156 (AvatarLokyExample)
+// Module 21115 (AvatarLokyExample)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7052 */;
-import _modDef21157 from "module_21157" /* 21157 */;
-import _modDef21158 from "module_21158" /* 21158 */;
-import _modDef21159 from "module_21159" /* 21159 */;
+import react_native from "react-native" /* 7024 */;
+import _modDef21116 from "module_21116" /* 21116 */;
+import _modDef21117 from "module_21117" /* 21117 */;
+import _modDef21118 from "module_21118" /* 21118 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
+class AvatarLokyExample {
+  constructor(width) {
+    let accessibilityLabel;
+    let accessible;
+    let obj2;
+    let obj3;
+    let resizeMode;
+    width = width.width;
+    const height = width.height;
+    let num = width.scale;
+    ({ accessible, accessibilityLabel, resizeMode } = width);
+    if (num === undefined) {
+      num = 1;
+    }
+    const items = [width, height, num];
+    const memo = react.useMemo(() => {
+      size = { width, height, scale: num, intrinsicWidth: 100, intrinsicHeight: 100 };
+      obj = react_native;
+      return obj.getAssetSizeStyle(size);
+    }, items);
+    obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode: obj3.getAssetResizeMode(resizeMode) };
+    height(num[6]);
+    obj2 = width(num[5]);
+    obj3 = width(num[5]);
+    return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={obj3.getAssetResizeMode(resizeMode)} />;
+  }
+}
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef21157 };
+let obj2 = { uri: _modDef21116 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef21158 };
+let obj3 = { uri: _modDef21117 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef21159 };
-({ uri: _modDef21159 });
+obj[3] = { uri: _modDef21118 };
+AvatarLokyExample.asset = { kind: "illustration", width: 100, height: 100 };
+({ uri: _modDef21118 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/AvatarLokyExample.native.tsx");
 
-export function AvatarLokyExample(width) {
-  let accessibilityLabel;
-  let accessible;
-  let obj2;
-  let obj3;
-  let resizeMode;
-  width = width.width;
-  const height = width.height;
-  let num = width.scale;
-  ({ accessible, accessibilityLabel, resizeMode } = width);
-  if (num === undefined) {
-    num = 1;
-  }
-  const items = [width, height, num];
-  const memo = react.useMemo(() => {
-    size = { width, height, scale: num, intrinsicWidth: 100, intrinsicHeight: 100 };
-    obj = react_native;
-    return obj.getAssetSizeStyle(size);
-  }, items);
-  obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode: obj3.getAssetResizeMode(resizeMode) };
-  height(num[6]);
-  obj2 = width(num[5]);
-  obj3 = width(num[5]);
-  return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={obj3.getAssetResizeMode(resizeMode)} />;
-}
+export { AvatarLokyExample };

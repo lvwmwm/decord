@@ -1,21 +1,21 @@
-// Module ID: 18916
-// Function ID: 18917
+// Module ID: 18973
+// Function ID: 18974
 // Name: HomeDrawerDirectMessagesRow
-// Dependencies: [19, 17, 5716, 5269, 1071, 21, 5327, 575, 504, 5855, 1114, 18912, 16261, 5476, 2]
+// Dependencies: [19, 17, 5688, 5241, 1071, 21, 5299, 575, 504, 5827, 1114, 18969, 16318, 5448, 2]
 // Exports: default
 
-// Module 18916 (HomeDrawerDirectMessagesRow)
+// Module 18973 (HomeDrawerDirectMessagesRow)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
-import HomeDrawerExperiment from "HomeDrawerExperiment" /* 16261 */;
+import HomeDrawerExperiment from "HomeDrawerExperiment" /* 16318 */;
 import react from "react" /* 19 */;
-import PresenceStore from "PresenceStore" /* 5716 */;
-import RelationshipStore from "RelationshipStore" /* 5269 */;
+import PresenceStore from "PresenceStore" /* 5688 */;
+import RelationshipStore from "RelationshipStore" /* 5241 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
 
 let friendIDs;
@@ -45,16 +45,16 @@ function HomeDrawerDMsRow() {
     const obj3 = { style: tmp.onlineDot };
     items1 = [metroImportDefault(View, obj3), ];
     const obj4 = { variant: "body-xs/medium", color: "text-muted", lineClamp: 1, children: intl.format(intl3.t.N5UIKr, obj5) };
-    const Text = tmp2(5855).Text;
+    const Text = tmp2(5827).Text;
     intl = tmp2(1114).intl;
     obj5 = { numFriends: stateFromStores };
     items1[1] = metroImportDefault(Text, obj4);
     tmp5 = metroImportAll(View, obj2);
   }
   const obj6 = { title: metroImportDefault(Text2, obj7), subtitle: tmp5 };
-  const HomeDrawerSharedItem = tmp2(18912).HomeDrawerSharedItem;
+  const HomeDrawerSharedItem = tmp2(18969).HomeDrawerSharedItem;
   obj7 = { variant: "body-md/medium", color: "text-default", lineClamp: 1, children: intl2.string(intl3.t.YUU0RF) };
-  Text2 = tmp2(5855).Text;
+  Text2 = tmp2(5827).Text;
   intl2 = tmp2(1114).intl;
   return metroImportDefault(HomeDrawerSharedItem, obj6);
 }

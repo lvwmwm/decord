@@ -1,39 +1,39 @@
-// Module ID: 17479
-// Function ID: 17480
+// Module ID: 17535
+// Function ID: 17536
 // Name: QuestCard
-// Dependencies: [5, 32, 19, 17, 1391, 9807, 6201, 1082, 21, 575, 5327, 5335, 5324, 6204, 9815, 17432, 9840, 1509, 1502, 9956, 17480, 7722, 6091, 6096, 9857, 504, 9961, 9854, 9814, 9851, 9966, 6144, 11970, 5846, 17514, 9981, 9845, 9947, 6208, 9983, 5764, 17516, 2127, 14769, 8460, 9979, 1114, 9837, 10012, 17522, 9843, 9963, 9964, 5876, 5893, 9518, 1382, 8869, 5855, 17523, 6954, 17565, 6051, 5882, 1091, 5854, 17547, 6808, 17529, 14765, 17566, 5869, 17569, 8201, 11117, 17548, 2]
+// Dependencies: [5, 32, 19, 17, 1391, 9779, 6173, 1082, 21, 575, 5299, 5307, 5296, 6176, 9787, 17488, 9812, 1509, 1502, 9928, 17536, 7694, 6063, 6068, 9829, 504, 9933, 9826, 9786, 9823, 9938, 6116, 12123, 5818, 17570, 9953, 9817, 9919, 6180, 9955, 5736, 17572, 2127, 14838, 8432, 9951, 1114, 9809, 9984, 17579, 9815, 9935, 9936, 5848, 5865, 9490, 1382, 8841, 5827, 17580, 6926, 17622, 6023, 5854, 1091, 5826, 17604, 6780, 17586, 14834, 17623, 5841, 17626, 8173, 11283, 17605, 2]
 
-// Module 17479 (QuestCard)
+// Module 17535 (QuestCard)
 import nativeDefault from "native" /* 575 */;
 import intl16 from "intl" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import asyncRequire from "asyncRequire" /* 2127 */;
-import ColorUtils from "ColorUtils" /* 5324 */;
-import design_shared from "design/shared" /* 5335 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 6091 */;
-import MetricEvents from "MetricEvents" /* 6096 */;
-import QuestConstants from "QuestConstants" /* 6201 */;
-import AdCreativeType from "AdCreativeType" /* 6208 */;
-import OrbsIcon from "OrbsIcon" /* 8869 */;
-import QuestUtils from "QuestUtils" /* 9837 */;
-import captureAdUserAction from "captureAdUserAction" /* 9845 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9857 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9947 */;
-import AssetUtils from "AssetUtils" /* 9956 */;
-import QuestPlatformUtils from "QuestPlatformUtils" /* 9983 */;
-import openQuestAccessSuspendedBottomSheetDefault from "openQuestAccessSuspendedBottomSheet" /* 17514 */;
-import openVideoQuestModalDefault from "openVideoQuestModal" /* 17522 */;
-import VideoQuestModal from "VideoQuestModal" /* 17523 */;
+import ColorUtils from "ColorUtils" /* 5296 */;
+import design_shared from "design/shared" /* 5307 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 6063 */;
+import MetricEvents from "MetricEvents" /* 6068 */;
+import QuestConstants from "QuestConstants" /* 6173 */;
+import AdCreativeType from "AdCreativeType" /* 6180 */;
+import OrbsIcon from "OrbsIcon" /* 8841 */;
+import QuestUtils from "QuestUtils" /* 9809 */;
+import captureAdUserAction from "captureAdUserAction" /* 9817 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9829 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9919 */;
+import AssetUtils from "AssetUtils" /* 9928 */;
+import QuestPlatformUtils from "QuestPlatformUtils" /* 9955 */;
+import openQuestAccessSuspendedBottomSheetDefault from "openQuestAccessSuspendedBottomSheet" /* 17570 */;
+import openVideoQuestModalDefault from "openVideoQuestModal" /* 17579 */;
+import VideoQuestModal from "VideoQuestModal" /* 17580 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1391 */;
-import QuestStore_mod from "QuestStore" /* 9807 */;
+import QuestStore_mod from "QuestStore" /* 9779 */;
 import Constants from "Constants" /* 1082 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -189,7 +189,7 @@ const memoResult = react.memo(function QuestCard(questContent) {
   function showQuestBottomSheet() {
     const obj = ActionSheetActionCreatorsDefault;
     const obj2 = { questId: quest.id, questContentPosition: _asyncToGenerator, sourceQuestContent };
-    obj.openLazy(asyncRequire(17516, dependencyMap.paths), "QuestBottomSheet", obj2);
+    obj.openLazy(asyncRequire(17572, dependencyMap.paths), "QuestBottomSheet", obj2);
   }
   function handleViewRequirements() {
     const VIEW_REQUIREMENTS = AnalyticsTypes.QuestContentCTA.VIEW_REQUIREMENTS;
@@ -198,7 +198,7 @@ const memoResult = react.memo(function QuestCard(questContent) {
     obj.captureAdUserAction(obj2);
     const obj3 = ActionSheetActionCreatorsDefault;
     const obj4 = { questId: quest.id, questContentPosition: _asyncToGenerator, sourceQuestContent };
-    obj3.openLazy(asyncRequire(17516, dependencyMap.paths), "QuestBottomSheet", obj4);
+    obj3.openLazy(asyncRequire(17572, dependencyMap.paths), "QuestBottomSheet", obj4);
   }
   ({ onLayout: require, quest } = questContent);
   let QUEST_HOME_MOBILE = questContent.questContent;
@@ -545,7 +545,7 @@ const memoResult = react.memo(function QuestCard(questContent) {
                       } else {
                         const obj5 = { questId: quest.id, questContentPosition: _asyncToGenerator, sourceQuestContent };
                         const obj3 = ActionSheetActionCreatorsDefault;
-                        obj3.openLazy(asyncRequire(17516, dependencyMap.paths), "QuestBottomSheet", obj5);
+                        obj3.openLazy(asyncRequire(17572, dependencyMap.paths), "QuestBottomSheet", obj5);
                       }
                     }
           };
@@ -629,7 +629,7 @@ const memoResult = react.memo(function QuestCard(questContent) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } else {
           try {
@@ -678,7 +678,7 @@ const memoResult = react.memo(function QuestCard(questContent) {
                   quest(QUEST_HOME_MOBILE[49])(obj);
                 }
                 questContent = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "+95" };
               }
               const tmp6 = isMobileActivityQuest;
               if (tmp6) {
@@ -771,7 +771,7 @@ const memoResult = react.memo(function QuestCard(questContent) {
         obj6 = { width: result };
         items1[1] = unpackModuleId(metroRequire, obj5);
         const obj7 = { children: format2(prop, obj8) };
-        const Text5 = tmp2(5855).Text;
+        const Text5 = tmp2(5827).Text;
         const merged = Object.assign(obj2);
         const intl4 = tmp2(1114).intl;
         format2 = intl4.format;
@@ -791,7 +791,7 @@ const memoResult = react.memo(function QuestCard(questContent) {
     }
     if (closure_16) {
       const obj9 = { children: defaultRewardName };
-      const Text4 = tmp2(5855).Text;
+      const Text4 = tmp2(5827).Text;
       const merged1 = Object.assign(obj2);
       tmp15Result = unpackModuleId(Text4, obj9);
     } else {
@@ -799,7 +799,7 @@ const memoResult = react.memo(function QuestCard(questContent) {
       if (tmp9) {
         const obj10 = { style: authStore.rewardSubtitleRow, children: items2 };
         const obj11 = { children: intl2.format(intl16.t["0IUT4Y"], obj12) };
-        const Text2 = tmp2(5855).Text;
+        const Text2 = tmp2(5827).Text;
         const merged2 = Object.assign(obj2);
         intl2 = tmp2(1114).intl;
         obj12 = {
@@ -815,7 +815,7 @@ const memoResult = react.memo(function QuestCard(questContent) {
         obj16 = { width: result };
         items3[1] = unpackModuleId(metroRequire, obj15);
         const obj17 = { children: format(prop1, obj18) };
-        const Text3 = tmp2(5855).Text;
+        const Text3 = tmp2(5827).Text;
         const merged3 = Object.assign(obj2);
         const intl3 = tmp2(1114).intl;
         format = intl3.format;
@@ -831,7 +831,7 @@ const memoResult = react.memo(function QuestCard(questContent) {
         tmp15Result = tmp15(tmp16, obj10);
       } else {
         const obj19 = { children: intl.format(intl16.t["0IUT4Y"], obj20) };
-        const Text = tmp2(5855).Text;
+        const Text = tmp2(5827).Text;
         const merged4 = Object.assign(obj2);
         intl = tmp2(1114).intl;
         obj20 = {
@@ -874,7 +874,7 @@ const memoResult = react.memo(function QuestCard(questContent) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -904,7 +904,7 @@ const memoResult = react.memo(function QuestCard(questContent) {
           return obj;
         } else {
           c0 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp8) {
         c0 = 3;
@@ -1027,7 +1027,7 @@ const memoResult = react.memo(function QuestCard(questContent) {
       onPress: function showQuestEnrollmentBlockedBottomSheet() {
           const obj = ActionSheetActionCreatorsDefault;
           const obj2 = { questId: quest.id, questEnrollmentBlockedUntil, sourceQuestContent };
-          obj.openLazy(asyncRequire(17569, dependencyMap.paths), "QuestEnrollmentBlockedBottomSheet", obj2);
+          obj.openLazy(asyncRequire(17626, dependencyMap.paths), "QuestEnrollmentBlockedBottomSheet", obj2);
         },
       variant: "tertiary",
       text: intl13.string(tmp4(tmp5[46]).t.vY9GgG)

@@ -1,23 +1,23 @@
-// Module ID: 18427
-// Function ID: 18428
+// Module ID: 18484
+// Function ID: 18485
 // Name: DoubleTapEmojiSetting
-// Dependencies: [5, 19, 8586, 1071, 1394, 21, 5327, 575, 5155, 8580, 1418, 7728, 11662, 1259, 7789, 11665, 11993, 1114, 2]
+// Dependencies: [5, 19, 8558, 1071, 1394, 21, 5299, 575, 5127, 8552, 1418, 7700, 11816, 1259, 7761, 11819, 12146, 1114, 2]
 
-// Module 18427 (DoubleTapEmojiSetting)
+// Module 18484 (DoubleTapEmojiSetting)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import EmojiConstants from "EmojiConstants" /* 1394 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
-import UserSettings from "UserSettings" /* 5155 */;
-import EmojiDefault from "Emoji" /* 7728 */;
-import DoubleTapToReactUtils from "DoubleTapToReactUtils" /* 8580 */;
-import SettingsConstants from "SettingsConstants" /* 8586 */;
+import UserSettings from "UserSettings" /* 5127 */;
+import EmojiDefault from "Emoji" /* 7700 */;
+import DoubleTapToReactUtils from "DoubleTapToReactUtils" /* 8552 */;
+import SettingsConstants from "SettingsConstants" /* 8558 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5327 */;
-import SettingBuilders from "SettingBuilders" /* 11993 */;
+import createStyles from "createStyles" /* 5299 */;
+import SettingBuilders from "SettingBuilders" /* 12146 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -102,7 +102,7 @@ let obj3 = {
           } else if (arg0 === 2) {
             return { value, done: true };
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } else {
           try {
@@ -141,7 +141,7 @@ let obj3 = {
               const obj = emoji(closure_2[15]);
               const result = obj.showDoubleTapEmojiUpdatedToast(obj16);
               constants = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "+95" };
             }
           } catch (tmp11) {
             constants = 3;

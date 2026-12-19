@@ -1,11 +1,11 @@
-// Module ID: 6770
-// Function ID: 6771
+// Module ID: 6742
+// Function ID: 6743
 // Name: RunningGameDetectionTransforms
-// Dependencies: [32, 6654, 2]
+// Dependencies: [32, 6626, 2]
 // Exports: assignNativeProcessObserverIds, buildObservableGames, buildObservedApplicationIndex, filterNativeRunningGames, normalizeRunningGame
 
-// Module 6770 (RunningGameDetectionTransforms)
-import flow_Client from "flow/Client" /* 6654 */;
+// Module 6742 (RunningGameDetectionTransforms)
+import flow_Client from "flow/Client" /* 6626 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

@@ -1,19 +1,19 @@
-// Module ID: 17396
-// Function ID: 17397
+// Module ID: 17452
+// Function ID: 17453
 // Name: BountiesModalTimer
-// Dependencies: [19, 17, 21, 5874, 1661, 8204, 5327, 575, 1382, 5881, 5855, 9407, 2]
+// Dependencies: [19, 17, 21, 5846, 1661, 8176, 5299, 575, 1382, 5853, 5827, 9379, 2]
 // Exports: default
 
-// Module 17396 (BountiesModalTimer)
+// Module 17452 (BountiesModalTimer)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1661 from "module_1661" /* 1661 */;
-import ButtonConstants from "ButtonConstants" /* 5874 */;
-import timing_timing from "timing/timing" /* 5881 */;
-import inlineStyles from "inlineStyles" /* 8204 */;
+import ButtonConstants from "ButtonConstants" /* 5846 */;
+import timing_timing from "timing/timing" /* 5853 */;
+import inlineStyles from "inlineStyles" /* 8176 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import size_mod from "module_2" /* 2 */;
 

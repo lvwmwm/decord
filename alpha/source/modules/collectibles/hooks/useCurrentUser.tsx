@@ -1,10 +1,10 @@
-// Module ID: 8835
-// Function ID: 8836
+// Module ID: 8807
+// Function ID: 8808
 // Name: useCurrentUser
 // Dependencies: [1391, 504, 38, 2]
 // Exports: useCurrentUser, useCurrentUserIfAvailable
 
-// Module 8835 (useCurrentUser)
+// Module 8807 (useCurrentUser)
 import _modDef38 from "module_38" /* 38 */;
 import get_initialized from "get initialized" /* 504 */;
 import UserStore from "UserStore" /* 1391 */;

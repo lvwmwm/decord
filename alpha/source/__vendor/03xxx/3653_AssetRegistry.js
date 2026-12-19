@@ -7,4 +7,4 @@
 import AssetRegistry from "AssetRegistry" /* 1120 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9jaGVja3BvaW50", scales: [1], hash: "4d48a8e24392537d775769a80ea76151", name: "el.messages.4d48a8e24392537d775769a80ea76151.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/checkpoint/testing", scales: [1], hash: "d7387c0ba0ce4784aa9a08d9e2298c9b", name: "CheckpointTesting.compiled.messages", type: "jsona" });

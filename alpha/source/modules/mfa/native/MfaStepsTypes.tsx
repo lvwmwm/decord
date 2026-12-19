@@ -1,9 +1,9 @@
-// Module ID: 18121
-// Function ID: 18122
+// Module ID: 18178
+// Function ID: 18179
 // Name: MfaStepsTypes
 // Dependencies: [2]
 
-// Module 18121 (MfaStepsTypes)
+// Module 18178 (MfaStepsTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/mfa/native/MfaStepsTypes.tsx");

@@ -1,18 +1,18 @@
-// Module ID: 12710
-// Function ID: 12711
+// Module ID: 12784
+// Function ID: 12785
 // Name: ForumPostGridFooter
-// Dependencies: [19, 17, 1071, 21, 5327, 575, 12711, 12713, 12714, 11936, 2]
+// Dependencies: [19, 17, 1071, 21, 5299, 575, 12785, 12787, 12788, 12090, 2]
 // Exports: default
 
-// Module 12710 (ForumPostGridFooter)
+// Module 12784 (ForumPostGridFooter)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import useTypingUsersIds from "useTypingUsersIds" /* 12711 */;
-import ForumPostMessageCountDefault from "ForumPostMessageCount" /* 12713 */;
+import useTypingUsersIds from "useTypingUsersIds" /* 12785 */;
+import ForumPostMessageCountDefault from "ForumPostMessageCount" /* 12787 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -21,8 +21,8 @@ let metroRequire;
 let size;
 let tmp2;
 let tmp8;
-const ForumPostReactions = tmp2(11936);
-const ForumPostTypingUsersDefault = tmp8(12714);
+const ForumPostReactions = tmp2(12090);
+const ForumPostTypingUsersDefault = tmp8(12788);
 const View = react_native.View;
 const AnalyticsObjects = Constants.AnalyticsObjects;
 ({ jsx: hasOwnProperty, Fragment: metroRequire, jsxs: metroImportDefault } = Fragment);

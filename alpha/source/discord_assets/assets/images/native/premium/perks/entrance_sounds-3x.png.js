@@ -1,8 +1,8 @@
-// Module ID: 10499
-// Function ID: 10500
+// Module ID: 10472
+// Function ID: 10473
 // Dependencies: [2]
 
-// Module 10499
+// Module 10472
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/perks/entrance_sounds-3x.png.js");

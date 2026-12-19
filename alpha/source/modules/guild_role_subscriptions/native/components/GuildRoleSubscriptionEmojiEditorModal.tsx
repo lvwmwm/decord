@@ -1,21 +1,21 @@
-// Module ID: 21227
-// Function ID: 21228
+// Module ID: 21186
+// Function ID: 21187
 // Name: GuildRoleSubscriptionEmojiEditorModal
-// Dependencies: [5, 32, 19, 17, 5282, 21, 5327, 575, 21219, 504, 6051, 1418, 21225, 1114, 5762, 5887, 6951, 21215, 5855, 2]
+// Dependencies: [5, 32, 19, 17, 5254, 21, 5299, 575, 21178, 504, 6023, 1418, 21184, 1114, 5734, 5859, 6923, 21174, 5827, 2]
 // Exports: default
 
-// Module 21227 (GuildRoleSubscriptionEmojiEditorModal)
+// Module 21186 (GuildRoleSubscriptionEmojiEditorModal)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5762 */;
-import AlertDefault from "Alert" /* 5887 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5734 */;
+import AlertDefault from "Alert" /* 5859 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import SubscriptionRoleStore from "SubscriptionRoleStore" /* 5282 */;
+import SubscriptionRoleStore from "SubscriptionRoleStore" /* 5254 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let c1, c4, roles, set;
@@ -71,7 +71,7 @@ export default function GuildRoleSubscriptionEmojiEditorModal(guildId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         let c3;
@@ -109,7 +109,7 @@ export default function GuildRoleSubscriptionEmojiEditorModal(guildId) {
               c3 = 0;
             }
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp11) {
           let closure_2 = tmp11;

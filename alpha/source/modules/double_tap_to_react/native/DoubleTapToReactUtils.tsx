@@ -1,19 +1,19 @@
-// Module ID: 8580
-// Function ID: 8581
+// Module ID: 8552
+// Function ID: 8553
 // Name: DoubleTapToReactUtils
-// Dependencies: [19, 5171, 6213, 8581, 5176, 1394, 21, 5273, 5155, 8582, 5271, 5766, 8557, 8584, 5277, 8585, 2127, 5777, 7858, 5163, 2]
+// Dependencies: [19, 5143, 6185, 8553, 5148, 1394, 21, 5245, 5127, 8554, 5243, 5738, 8529, 8556, 5249, 8557, 2127, 5749, 7830, 5135, 2]
 // Exports: areEmojisEqual, disambiguatedEmojiFromSettingsValue, getFallbackDoubleTapDisambiguatedEmoji, handleAddDefaultDoubleTapReaction, reactionEmojiFromSettingsValue
 
-// Module 8580 (DoubleTapToReactUtils)
+// Module 8552 (DoubleTapToReactUtils)
 import Fragment from "Fragment" /* 21 */;
-import DismissibleContentShownStateStore from "DismissibleContentShownStateStore" /* 5171 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5176 */;
-import ReactionUtils from "ReactionUtils" /* 5271 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5273 */;
-import EmojiUtilsDefault from "EmojiUtils" /* 5277 */;
-import DoubleTapToRaectConstants from "DoubleTapToRaectConstants" /* 8581 */;
+import DismissibleContentShownStateStore from "DismissibleContentShownStateStore" /* 5143 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5148 */;
+import ReactionUtils from "ReactionUtils" /* 5243 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5245 */;
+import EmojiUtilsDefault from "EmojiUtils" /* 5249 */;
+import DoubleTapToRaectConstants from "DoubleTapToRaectConstants" /* 8553 */;
 import react from "react" /* 19 */;
-import EmojiStore from "EmojiStore" /* 6213 */;
+import EmojiStore from "EmojiStore" /* 6185 */;
 import EmojiConstants from "EmojiConstants" /* 1394 */;
 import size from "module_2" /* 2 */;
 
@@ -98,14 +98,14 @@ export function handleAddDefaultDoubleTapReaction(message, channel) {
   let obj5;
   let paths;
   let tmp = obj5;
-  const DoubleTapReactionEmoji = obj5(5155).DoubleTapReactionEmoji;
+  const DoubleTapReactionEmoji = obj5(5127).DoubleTapReactionEmoji;
   const setting = DoubleTapReactionEmoji.getSetting();
   let disableDoubleTap;
   if (setting != null) {
     disableDoubleTap = setting.disableDoubleTap;
   }
   if (true !== disableDoubleTap) {
-    const tmpResult = tmp(8582);
+    const tmpResult = tmp(8554);
     if (tmpResult.canReactToMessage(message, channel)) {
       let flag;
       let tmp8;
@@ -166,11 +166,11 @@ export function handleAddDefaultDoubleTapReaction(message, channel) {
         const tmp = obj.emojiEquals(emoji.emoji, obj5) && emoji.me;
         return tmp;
       })) {
-        const tmpResult10 = tmp(5766);
-        const result2 = tmpResult10.triggerHapticFeedback(tmp(5766).HapticFeedbackTypes.IMPACT_LIGHT);
-        const obj6 = { channelId: channel.id, messageId: message.id, emoji: tmp8, location: tmp(8557).ReactionLocations.DOUBLE_TAP };
-        const removeReaction = tmp(8557).removeReaction;
-        tmp(8557);
+        const tmpResult10 = tmp(5738);
+        const result2 = tmpResult10.triggerHapticFeedback(tmp(5738).HapticFeedbackTypes.IMPACT_LIGHT);
+        const obj6 = { channelId: channel.id, messageId: message.id, emoji: tmp8, location: tmp(8529).ReactionLocations.DOUBLE_TAP };
+        const removeReaction = tmp(8529).removeReaction;
+        tmp(8529);
         removeReaction(obj6);
       } else {
         let customEmojiById;
@@ -213,32 +213,32 @@ export function handleAddDefaultDoubleTapReaction(message, channel) {
             const emojiUnavailableReason = obj11.getEmojiUnavailableReason(obj10);
             if (emojiUnavailableReason === constants.PREMIUM_LOCKED) {
               react.lazy(() => obj5(paths[16])(paths[15], paths.paths));
-              const tmpResult12 = tmp(5777);
+              const tmpResult12 = tmp(5749);
               tmpResult12.openAlert(NITRO_UPSELL_ALERT_KEY, <lazyResult emojiName={customEmojiById.name} />);
             } else if (null != emojiUnavailableReason) {
               const obj13 = { emojiName: customEmojiById.name, reason: emojiUnavailableReason };
-              const tmpResult13 = tmp(8584);
+              const tmpResult13 = tmp(8556);
               const result3 = tmpResult13.showDoubleTapErrorToast(obj13);
             }
           }
-          const tmpResult14 = tmp(5766);
-          const result4 = tmpResult14.triggerHapticFeedback(tmp(5766).HapticFeedbackTypes.IMPACT_LIGHT);
+          const tmpResult14 = tmp(5738);
+          const result4 = tmpResult14.triggerHapticFeedback(tmp(5738).HapticFeedbackTypes.IMPACT_LIGHT);
           const id = channel.id;
-          const tmpResult15 = tmp(8557);
-          tmpResult15.addReaction(id, message.id, tmp8, tmp(8557).ReactionLocations.DOUBLE_TAP);
+          const tmpResult15 = tmp(8529);
+          tmpResult15.addReaction(id, message.id, tmp8, tmp(8529).ReactionLocations.DOUBLE_TAP);
           const obj14 = { dismissAction: ContentDismissActionType.INDIRECT_ACTION };
-          const tmpResult16 = tmp(7858);
-          const result5 = tmpResult16.UNSAFE_markDismissibleContentAsDismissed(tmp(5163).DismissibleContent.DOUBLE_TAP_TO_REACT_REMINDER, obj14);
+          const tmpResult16 = tmp(7830);
+          const result5 = tmpResult16.UNSAFE_markDismissibleContentAsDismissed(tmp(5135).DismissibleContent.DOUBLE_TAP_TO_REACT_REMINDER, obj14);
           const tmp32 = ContentDismissActionType;
-          if (isContentShown(tmp(5163).DismissibleContent.DOUBLE_TAP_TO_REACT_EXPANDED_UPSELL)) {
+          if (isContentShown(tmp(5135).DismissibleContent.DOUBLE_TAP_TO_REACT_EXPANDED_UPSELL)) {
             const obj15 = { dismissAction: tmp32.INDIRECT_ACTION, forceTrack: true };
-            const tmpResult17 = tmp(7858);
-            const result6 = tmpResult17.UNSAFE_markDismissibleContentAsDismissed(tmp(5163).DismissibleContent.DOUBLE_TAP_TO_REACT_EXPANDED_UPSELL, obj15);
+            const tmpResult17 = tmp(7830);
+            const result6 = tmpResult17.UNSAFE_markDismissibleContentAsDismissed(tmp(5135).DismissibleContent.DOUBLE_TAP_TO_REACT_EXPANDED_UPSELL, obj15);
           }
         } else if (!flag) {
           let emojiName1;
-          const showDoubleTapErrorToast = tmp(8584).showDoubleTapErrorToast;
-          tmp(8584);
+          const showDoubleTapErrorToast = tmp(8556).showDoubleTapErrorToast;
+          tmp(8556);
           if (setting != null) {
             emojiName1 = setting.emojiName;
           }

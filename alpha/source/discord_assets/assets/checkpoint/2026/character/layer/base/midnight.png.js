@@ -1,8 +1,8 @@
-// Module ID: 6327
-// Function ID: 6328
+// Module ID: 6299
+// Function ID: 6300
 // Dependencies: [2]
 
-// Module 6327
+// Module 6299
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/layer/base/midnight.png.js");

@@ -1,17 +1,17 @@
-// Module ID: 13626
-// Function ID: 13627
+// Module ID: 13697
+// Function ID: 13698
 // Name: useVoicePanelDockLevelProps
-// Dependencies: [19, 5179, 2139, 5231, 6176, 13627, 1071, 11827, 504, 13628, 13629, 2]
+// Dependencies: [19, 5151, 2139, 5203, 6148, 13698, 1071, 11981, 504, 13699, 13700, 2]
 // Exports: useVoicePanelDockGlowLevelProps, useVoicePanelDockSpeakerLevelProps
 
-// Module 13626 (useVoicePanelDockLevelProps)
+// Module 13697 (useVoicePanelDockLevelProps)
 import Constants from "Constants" /* 1071 */;
 import MediaEngineStore2 from "MediaEngineStore" /* 2139 */;
-import VoicePanelDockSlotStore from "VoicePanelDockSlotStore" /* 13627 */;
+import VoicePanelDockSlotStore from "VoicePanelDockSlotStore" /* 13698 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5231 */;
-import SpeakingStore from "SpeakingStore" /* 6176 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
+import SpeakingStore from "SpeakingStore" /* 6148 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -34,13 +34,13 @@ export function useVoicePanelDockGlowLevelProps() {
   let voiceChannelId;
   let obj = react;
   const context = react.useContext(closure_9);
-  const obj2 = num2(11827);
+  const obj2 = num2(11981);
   const shouldAnimateSpeakerLevels = obj2.useShouldAnimateSpeakerLevels("VoicePanelDock");
   const items = [SelectedChannelStore, ChannelStore];
   const obj3 = num2(504);
   const stateFromStores = obj3.useStateFromStores(items, () => channel.getChannel(voiceChannelId.getVoiceChannelId()));
-  const obj4 = num2(13628);
-  const mute = obj4.createMuteHandler(floorDb(13629)(stateFromStores)).mute;
+  const obj4 = num2(13699);
+  const mute = obj4.createMuteHandler(floorDb(13700)(stateFromStores)).mute;
   const items1 = [MediaEngineStore, SpeakingStore];
   const obj5 = num2(504);
   const stateFromStoresObject = obj5.useStateFromStoresObject(items1, () => {

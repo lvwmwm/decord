@@ -1,12 +1,12 @@
-// Module ID: 7882
-// Function ID: 7883
+// Module ID: 7854
+// Function ID: 7855
 // Name: getSocketFrame
-// Dependencies: [5508, 7883, 2]
+// Dependencies: [5480, 7855, 2]
 // Exports: default
 
-// Module 7882 (getSocketFrame)
-import isPostMessageSocketDefault from "isPostMessageSocket" /* 7883 */;
-import FramesStore from "FramesStore" /* 5508 */;
+// Module 7854 (getSocketFrame)
+import isPostMessageSocketDefault from "isPostMessageSocket" /* 7855 */;
+import FramesStore from "FramesStore" /* 5480 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/rpc/helpers/getSocketFrame.tsx");

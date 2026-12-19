@@ -1,16 +1,16 @@
-// Module ID: 17929
-// Function ID: 17930
+// Module ID: 17986
+// Function ID: 17987
 // Name: ReactionNotificationsSettings
-// Dependencies: [8586, 5271, 5155, 1114, 1198, 11993, 2]
+// Dependencies: [8558, 5243, 5127, 1114, 1198, 12146, 2]
 // Exports: onChange
 
-// Module 17929 (ReactionNotificationsSettings)
+// Module 17986 (ReactionNotificationsSettings)
 import intl4 from "intl" /* 1114 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
-import UserSettings from "UserSettings" /* 5155 */;
-import ReactionUtils from "ReactionUtils" /* 5271 */;
-import SettingsConstants from "SettingsConstants" /* 8586 */;
-import SettingBuilders from "SettingBuilders" /* 11993 */;
+import UserSettings from "UserSettings" /* 5127 */;
+import ReactionUtils from "ReactionUtils" /* 5243 */;
+import SettingsConstants from "SettingsConstants" /* 8558 */;
+import SettingBuilders from "SettingBuilders" /* 12146 */;
 import size from "module_2" /* 2 */;
 
 function onChange(arg0) {

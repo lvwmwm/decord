@@ -1,27 +1,27 @@
-// Module ID: 18805
-// Function ID: 18806
+// Module ID: 18862
+// Function ID: 18863
 // Name: GuildRoleSubscriptionTierTemplateUpsellActionSheet
-// Dependencies: [32, 19, 17, 5328, 1071, 5176, 21, 5327, 575, 10071, 563, 7748, 1114, 9054, 5855, 5854, 5869, 9356, 5764, 2]
+// Dependencies: [32, 19, 17, 5300, 1071, 5148, 21, 5299, 575, 10043, 563, 7720, 1114, 9026, 5827, 5826, 5841, 9328, 5736, 2]
 // Exports: default
 
-// Module 18805 (GuildRoleSubscriptionTierTemplateUpsellActionSheet)
+// Module 18862 (GuildRoleSubscriptionTierTemplateUpsellActionSheet)
 import react_native from "react-native" /* 17 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1114 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5176 */;
-import Stack_Stack from "Stack/Stack" /* 5854 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import components_Button_Button from "components/Button/Button" /* 5869 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7748 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9356 */;
-import useIsScreenLandscape from "useIsScreenLandscape" /* 10071 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5148 */;
+import Stack_Stack from "Stack/Stack" /* 5826 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import components_Button_Button from "components/Button/Button" /* 5841 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7720 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9328 */;
+import useIsScreenLandscape from "useIsScreenLandscape" /* 10043 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5328 */;
+import AccessibilityStore from "AccessibilityStore" /* 5300 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -98,7 +98,7 @@ export default function GuildRoleSubscriptionTierTemplateUpsellActionSheet(arg0)
     },
     children: items2
   };
-  const obj5 = { accessibilityRole: "image", accessibilityLabel: intl.string(intl6.t.gCgirr), children: closure_10(markAsDismissed(9054), size) };
+  const obj5 = { accessibilityRole: "image", accessibilityLabel: intl.string(intl6.t.gCgirr), children: closure_10(markAsDismissed(9026), size) };
   const BottomSheet = Sheet_BottomSheet.BottomSheet;
   intl = intl6.intl;
   size = { style: tmp.videoContainer, src, width: tmp3, height: tmp3 / 1.7289156626506024, muted: true, paused: stateFromStores, ariaHidden: true };

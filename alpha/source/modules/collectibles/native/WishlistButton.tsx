@@ -1,20 +1,20 @@
-// Module ID: 8884
-// Function ID: 8885
+// Module ID: 8856
+// Function ID: 8857
 // Name: WishlistButton
-// Dependencies: [5, 32, 19, 17, 502, 1391, 1073, 1082, 21, 1661, 5874, 5327, 575, 5360, 7084, 5334, 5341, 6046, 1114, 5881, 1714, 5866, 5872, 8885, 8887, 504, 8889, 8971, 8972, 8974, 2]
+// Dependencies: [5, 32, 19, 17, 502, 1391, 1073, 1082, 21, 1661, 5846, 5299, 575, 5332, 7056, 5306, 5313, 6018, 1114, 5853, 1714, 5838, 5844, 8857, 8859, 504, 8861, 8943, 8944, 8946, 2]
 // Exports: default
 
-// Module 8884 (WishlistButton)
+// Module 8856 (WishlistButton)
 import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import Constants from "Constants" /* 1082 */;
 import intl3 from "intl" /* 1114 */;
 import _mod1661 from "module_1661" /* 1661 */;
-import native from "native" /* 5360 */;
-import ButtonConstants from "ButtonConstants" /* 5874 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6046 */;
-import useProductPurchaseState from "useProductPurchaseState" /* 8972 */;
-import CollectiblesWishlistUtils from "CollectiblesWishlistUtils" /* 8974 */;
+import native from "native" /* 5332 */;
+import ButtonConstants from "ButtonConstants" /* 5846 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6018 */;
+import useProductPurchaseState from "useProductPurchaseState" /* 8944 */;
+import CollectiblesWishlistUtils from "CollectiblesWishlistUtils" /* 8946 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -22,7 +22,7 @@ import react_native from "react-native" /* 17 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import UserStore from "UserStore" /* 1391 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
 
 let set;

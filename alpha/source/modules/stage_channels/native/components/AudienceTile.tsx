@@ -1,18 +1,18 @@
-// Module ID: 14741
-// Function ID: 14742
+// Module ID: 14810
+// Function ID: 14811
 // Name: AudienceTile
-// Dependencies: [19, 17, 5240, 21, 5327, 575, 5945, 1189, 14605, 1502, 504, 6179, 5951, 7119, 1114, 8105, 14718, 5334, 14742, 2]
+// Dependencies: [19, 17, 5212, 21, 5299, 575, 5917, 1189, 14674, 1502, 504, 6151, 5923, 7091, 1114, 8077, 14787, 5306, 14811, 2]
 // Exports: getTileWidthStyle
 
-// Module 14741 (AudienceTile)
+// Module 14810 (AudienceTile)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5945 */;
-import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 8105 */;
+import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5917 */;
+import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 8077 */;
 import react from "react" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5240 */;
+import GuildMemberStore from "GuildMemberStore" /* 5212 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -45,7 +45,7 @@ function RaisedHandIcon(rtsState) {
   }
   items[1] = activeBackground;
   const obj = { style: items, children: hasOwnProperty(Icon, obj2) };
-  obj2 = { style: tmp.raisedHand, source: tmp5(14605), color: PRIMARY_800 };
+  obj2 = { style: tmp.raisedHand, source: tmp5(14674), color: PRIMARY_800 };
   Icon = native.Icon;
   return hasOwnProperty(tmp7, obj);
 }

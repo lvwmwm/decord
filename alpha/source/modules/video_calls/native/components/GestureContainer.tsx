@@ -1,10 +1,10 @@
-// Module ID: 14693
-// Function ID: 14694
+// Module ID: 14762
+// Function ID: 14763
 // Name: GestureContainer
-// Dependencies: [19, 17, 10030, 10037, 21, 5327, 575, 1502, 1661, 5903, 7119, 1714, 5881, 1189, 2]
+// Dependencies: [19, 17, 10002, 10009, 21, 5299, 575, 1502, 1661, 5875, 7091, 1714, 5853, 1189, 2]
 // Exports: default
 
-// Module 14693 (GestureContainer)
+// Module 14762 (GestureContainer)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -12,13 +12,13 @@ import native from "native" /* 1189 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
 import _mod1661 from "module_1661" /* 1661 */;
 import _mod1714 from "module_1714" /* 1714 */;
-import timing_timing from "timing/timing" /* 5881 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5903 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7119 */;
-import ChannelCallStore from "ChannelCallStore" /* 10030 */;
+import timing_timing from "timing/timing" /* 5853 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5875 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7091 */;
+import ChannelCallStore from "ChannelCallStore" /* 10002 */;
 import react from "react" /* 19 */;
-import Constants from "Constants" /* 10037 */;
-import createStyles from "createStyles" /* 5327 */;
+import Constants from "Constants" /* 10009 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -138,6 +138,6 @@ export default function GestureContainer(children) {
   GestureContainerTsx3.__initData = tmp20;
   const animatedStyle = useAnimatedStyle(GestureContainerTsx3);
   const obj3 = { gesture: failOffsetXResult, children: null };
-  const GestureDetector = tmp5(7119).GestureDetector;
+  const GestureDetector = tmp5(7091).GestureDetector;
   return <View style={tmp.background}>{null}</View>;
 };

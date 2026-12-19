@@ -1,25 +1,25 @@
-// Module ID: 9136
-// Function ID: 9137
+// Module ID: 9108
+// Function ID: 9109
 // Name: Autocompleter
-// Dependencies: [7874, 9137, 5258, 5269, 1391, 6725, 6199, 9138, 5160, 6729, 9140, 9144, 2161, 5953, 5957, 2076, 1383, 12, 6728, 2]
+// Dependencies: [7846, 9109, 5230, 5241, 1391, 6697, 6171, 9110, 5132, 6701, 9112, 9116, 2161, 5925, 5929, 2076, 1383, 12, 6700, 2]
 
-// Module 9136 (Autocompleter)
+// Module 9108 (Autocompleter)
 import _modDef12 from "module_12" /* 12 */;
 import URLUtilsDefault from "URLUtils" /* 1383 */;
 import _modDef2076 from "module_2076" /* 2076 */;
 import StringUtils from "StringUtils" /* 2161 */;
-import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5160 */;
-import GuildChannelStore from "GuildChannelStore" /* 5258 */;
-import findCodedLinks from "findCodedLinks" /* 5953 */;
-import CodedLink from "CodedLink" /* 5957 */;
-import AutocompleteUtils from "AutocompleteUtils" /* 6199 */;
-import autocompleter_AutocompleterConstants from "autocompleter/AutocompleterConstants" /* 6725 */;
-import sortByMatchScoreDefault from "sortByMatchScore" /* 6728 */;
-import GuildUtilsDefault from "GuildUtils" /* 6729 */;
-import UserSearchManagerDefault from "UserSearchManager" /* 9138 */;
-import ThreadMemberListStore from "ThreadMemberListStore" /* 7874 */;
-import LinkRecord from "LinkRecord" /* 9137 */;
-import RelationshipStore from "RelationshipStore" /* 5269 */;
+import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5132 */;
+import GuildChannelStore from "GuildChannelStore" /* 5230 */;
+import findCodedLinks from "findCodedLinks" /* 5925 */;
+import CodedLink from "CodedLink" /* 5929 */;
+import AutocompleteUtils from "AutocompleteUtils" /* 6171 */;
+import autocompleter_AutocompleterConstants from "autocompleter/AutocompleterConstants" /* 6697 */;
+import sortByMatchScoreDefault from "sortByMatchScore" /* 6700 */;
+import GuildUtilsDefault from "GuildUtils" /* 6701 */;
+import UserSearchManagerDefault from "UserSearchManager" /* 9110 */;
+import ThreadMemberListStore from "ThreadMemberListStore" /* 7846 */;
+import LinkRecord from "LinkRecord" /* 9109 */;
+import RelationshipStore from "RelationshipStore" /* 5241 */;
 import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
 

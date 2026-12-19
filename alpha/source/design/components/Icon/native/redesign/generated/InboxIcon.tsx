@@ -1,14 +1,14 @@
-// Module ID: 11013
-// Function ID: 11014
+// Module ID: 11181
+// Function ID: 11182
 // Name: InboxIcon
-// Dependencies: [19, 21, 575, 6050, 11014, 2]
+// Dependencies: [19, 21, 575, 6022, 11182, 2]
 // Exports: InboxIcon
 
-// Module 11013 (InboxIcon)
+// Module 11181 (InboxIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6050 */;
-import AssetRegistry from "AssetRegistry" /* 11014 */;
+import BaseIconImage2 from "BaseIconImage" /* 6022 */;
+import AssetRegistry from "AssetRegistry" /* 11182 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

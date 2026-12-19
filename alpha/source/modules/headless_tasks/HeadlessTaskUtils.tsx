@@ -1,9 +1,9 @@
-// Module ID: 21406
-// Function ID: 21407
+// Module ID: 21368
+// Function ID: 21369
 // Name: HeadlessTaskUtils
 // Dependencies: [1071, 510, 2]
 
-// Module 21406 (HeadlessTaskUtils)
+// Module 21368 (HeadlessTaskUtils)
 import Storage2 from "Storage" /* 510 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

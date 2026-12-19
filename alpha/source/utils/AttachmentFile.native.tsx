@@ -1,14 +1,14 @@
-// Module ID: 6675
-// Function ID: 6676
+// Module ID: 6647
+// Function ID: 6648
 // Name: AttachmentFile
-// Dependencies: [5, 3, 38, 6665, 6676, 6666, 2]
+// Dependencies: [5, 3, 38, 6637, 6648, 6638, 2]
 // Exports: cancelGetAttachmentFile, fileIsInAppDir, getAttachmentFile
 
-// Module 6675 (AttachmentFile)
+// Module 6647 (AttachmentFile)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef38 from "module_38" /* 38 */;
-import UploadPlatform from "UploadPlatform" /* 6665 */;
-import utils_UploadUtils from "utils/UploadUtils" /* 6676 */;
+import UploadPlatform from "UploadPlatform" /* 6637 */;
+import utils_UploadUtils from "utils/UploadUtils" /* 6648 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -33,7 +33,7 @@ let obj = function _getAttachmentFile() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -136,7 +136,7 @@ obj = function _cancelGetAttachmentFile() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -165,7 +165,7 @@ obj = function _cancelGetAttachmentFile() {
           return obj;
         } else {
           c1 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp7) {
         c1 = 3;
@@ -193,7 +193,7 @@ export function fileIsInAppDir(uri) {
     const tmp2 = require;
     if (startsWithResult) {
       const startsWith = replaced.startsWith;
-      const tmp2Result = tmp2(6676);
+      const tmp2Result = tmp2(6648);
       startsWithResult = startsWith(tmp2Result.getAppDir());
     }
     return startsWithResult;

@@ -1,15 +1,15 @@
-// Module ID: 10074
-// Function ID: 10075
+// Module ID: 10046
+// Function ID: 10047
 // Name: IgnoreThermalStateAlert
-// Dependencies: [19, 21, 5327, 5887, 1114, 10075, 5855, 2]
+// Dependencies: [19, 21, 5299, 5859, 1114, 10047, 5827, 2]
 // Exports: IgnoreThermalStateAlert
 
-// Module 10074 (IgnoreThermalStateAlert)
-import AlertDefault from "Alert" /* 5887 */;
-import EmbeddedActivitiesActionCreators from "EmbeddedActivitiesActionCreators" /* 10075 */;
+// Module 10046 (IgnoreThermalStateAlert)
+import AlertDefault from "Alert" /* 5859 */;
+import EmbeddedActivitiesActionCreators from "EmbeddedActivitiesActionCreators" /* 10047 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -44,11 +44,11 @@ export function IgnoreThermalStateAlert(onConfirm) {
   intl = onConfirm(1114).intl;
   intl2 = onConfirm(1114).intl;
   const obj2 = { style: tmp2.header, variant: "heading-lg/semibold", color: "mobile-text-heading-primary", children: intl3.string(onConfirm(1114).t.v5X4fZ) };
-  const Text = onConfirm(5855).Text;
+  const Text = onConfirm(5827).Text;
   intl3 = onConfirm(1114).intl;
   items = [closure_3(Text, obj2), ];
   const obj3 = { style: tmp2.text, variant: "body-md/medium", children: intl4.string(onConfirm(1114).t.VOgTjy) };
-  const Text2 = onConfirm(5855).Text;
+  const Text2 = onConfirm(5827).Text;
   intl4 = onConfirm(1114).intl;
   items[1] = closure_3(Text2, obj3);
   return closure_4(tmp3, obj);

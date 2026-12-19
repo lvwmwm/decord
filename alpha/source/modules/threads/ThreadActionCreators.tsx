@@ -1,25 +1,25 @@
-// Module ID: 8374
-// Function ID: 8375
+// Module ID: 8346
+// Function ID: 8347
 // Name: ThreadActionCreators
-// Dependencies: [5, 5182, 502, 5179, 5259, 8375, 5261, 8401, 1071, 5185, 1288, 572, 5762, 1114, 5715, 8402, 8403, 8414, 8416, 8417, 1258, 5189, 2]
+// Dependencies: [5, 5154, 502, 5151, 5231, 8347, 5233, 8373, 1071, 5157, 1288, 572, 5734, 1114, 5687, 8374, 8375, 8386, 8388, 8389, 1258, 5161, 2]
 
-// Module 8374 (ThreadActionCreators)
+// Module 8346 (ThreadActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl11 from "intl" /* 1114 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import ChannelRecord from "ChannelRecord" /* 5182 */;
-import ChannelConstants from "ChannelConstants" /* 5185 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5715 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5762 */;
-import ArchivedThreadsStore2 from "ArchivedThreadsStore" /* 8375 */;
-import DraftActionCreatorsDefault from "DraftActionCreators" /* 8402 */;
+import ChannelRecord from "ChannelRecord" /* 5154 */;
+import ChannelConstants from "ChannelConstants" /* 5157 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5687 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5734 */;
+import ArchivedThreadsStore2 from "ArchivedThreadsStore" /* 8347 */;
+import DraftActionCreatorsDefault from "DraftActionCreators" /* 8374 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import PermissionStore from "PermissionStore" /* 5259 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5261 */;
-import ThreadSummaryStore from "ThreadSummaryStore" /* 8401 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import PermissionStore from "PermissionStore" /* 5231 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5233 */;
+import ThreadSummaryStore from "ThreadSummaryStore" /* 8373 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -32,8 +32,8 @@ let closure_14;
 let closure_15;
 let map1;
 let tmp;
-const ApplicationCommandActionCreators = tmp(8403);
-const f96202 = (body) => {
+const ApplicationCommandActionCreators = tmp(8375);
+const f96099 = (body) => {
   const obj = DispatcherDefault;
   const obj2 = { type: "THREAD_UPDATE", channel: closure_4(body.body) };
   obj.dispatch(obj2);
@@ -56,7 +56,7 @@ function patchThread(id, body) {
   const patch = HTTP.patch;
   obj2 = require("HTTPUtils");
   const patchResult = patch(request);
-  return patchResult.then(f96202);
+  return patchResult.then(f96099);
 }
 function dispatchThreadMemberLocalUpdate(id, isJoining) {
   const obj = DispatcherDefault;
@@ -82,7 +82,7 @@ let obj = {
     const patch = HTTP.patch;
     obj3 = require("HTTPUtils");
     const patchResult = patch(request);
-    return patchResult.then(f96202);
+    return patchResult.then(f96099);
   },
   lockThread(channel) {
     let closure_0 = channel;
@@ -98,7 +98,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -157,7 +157,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -219,7 +219,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         let c3;
@@ -383,7 +383,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -427,7 +427,7 @@ let obj = {
             return obj;
           }
           c0 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         } catch (tmp8) {
           c0 = 3;
           throw tmp8;
@@ -445,7 +445,7 @@ let obj = {
     const patch = HTTP.patch;
     obj3 = require("HTTPUtils");
     const patchResult = patch(request);
-    return patchResult.then(f96202);
+    return patchResult.then(f96099);
   },
   joinThread(channel, arg1) {
     let closure_0 = channel;
@@ -634,7 +634,7 @@ let obj = {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -684,7 +684,7 @@ let obj = {
               c2 = 0;
             }
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp14) {
           if (0 === c2) {
@@ -797,7 +797,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         let c3;

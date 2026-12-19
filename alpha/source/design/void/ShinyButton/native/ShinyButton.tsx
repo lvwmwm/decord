@@ -1,17 +1,17 @@
-// Module ID: 16366
-// Function ID: 16367
+// Module ID: 16423
+// Function ID: 16424
 // Name: ShinyButton
-// Dependencies: [32, 19, 17, 5328, 21, 5327, 504, 1661, 5881, 1192, 2]
+// Dependencies: [32, 19, 17, 5300, 21, 5299, 504, 1661, 5853, 1192, 2]
 // Exports: default
 
-// Module 16366 (ShinyButton)
+// Module 16423 (ShinyButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import _modDef1661 from "module_1661" /* 1661 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5328 */;
-import createStyles from "createStyles" /* 5327 */;
+import AccessibilityStore from "AccessibilityStore" /* 5300 */;
+import createStyles from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,18 +1,18 @@
-// Module ID: 17368
-// Function ID: 17369
+// Module ID: 17424
+// Function ID: 17425
 // Name: useBountyPauseAppStoreSheet
-// Dependencies: [19, 6201, 1071, 17366, 9981, 17365, 1109, 6206, 9857, 9983, 9846, 6208, 10006, 17362, 2]
+// Dependencies: [19, 6173, 1071, 17422, 9953, 17421, 1109, 6178, 9829, 9955, 9818, 6180, 9978, 17418, 2]
 // Exports: useBountyPauseAppStoreSheet
 
-// Module 17368 (useBountyPauseAppStoreSheet)
+// Module 17424 (useBountyPauseAppStoreSheet)
 import Constants from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
-import QuestConstants from "QuestConstants" /* 6201 */;
-import AdCreativeType from "AdCreativeType" /* 6208 */;
-import AnalyticsActions from "AnalyticsActions" /* 9846 */;
-import trackAppStoreOverlaySurfaceClicked from "trackAppStoreOverlaySurfaceClicked" /* 10006 */;
-import AdsVideoTypes from "AdsVideoTypes" /* 17362 */;
-import QuestCustomAppStoreOverlayUtils from "QuestCustomAppStoreOverlayUtils" /* 17365 */;
+import QuestConstants from "QuestConstants" /* 6173 */;
+import AdCreativeType from "AdCreativeType" /* 6180 */;
+import AnalyticsActions from "AnalyticsActions" /* 9818 */;
+import trackAppStoreOverlaySurfaceClicked from "trackAppStoreOverlaySurfaceClicked" /* 9978 */;
+import AdsVideoTypes from "AdsVideoTypes" /* 17418 */;
+import QuestCustomAppStoreOverlayUtils from "QuestCustomAppStoreOverlayUtils" /* 17421 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -137,7 +137,7 @@ export function useBountyPauseAppStoreSheet(bounty) {
         const tmp3 = require;
         if (arg0 === AdsVideoTypes.PlaybackTriggerSource.USER_INTERACTION) {
           if (null != c5) {
-            if (tmp5 === tmp3(17366).BountiesMobileQuestBarCtrVariant.FIRST_TAP_APP_STORE_OVERLAY) {
+            if (tmp5 === tmp3(17422).BountiesMobileQuestBarCtrVariant.FIRST_TAP_APP_STORE_OVERLAY) {
               if (!ref.current) {
                 tmp9.current = true;
                 const promise = callback1();

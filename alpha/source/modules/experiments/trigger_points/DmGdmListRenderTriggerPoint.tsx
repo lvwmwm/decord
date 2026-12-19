@@ -1,11 +1,11 @@
-// Module ID: 18601
-// Function ID: 18602
+// Module ID: 18658
+// Function ID: 18659
 // Name: DmGdmListRenderTriggerPoint
-// Dependencies: [5754, 10415, 2]
+// Dependencies: [5726, 10388, 2]
 
-// Module 18601 (DmGdmListRenderTriggerPoint)
-import ExperimentConstants from "ExperimentConstants" /* 5754 */;
-import Helpers from "Helpers" /* 10415 */;
+// Module 18658 (DmGdmListRenderTriggerPoint)
+import ExperimentConstants from "ExperimentConstants" /* 5726 */;
+import Helpers from "Helpers" /* 10388 */;
 import size from "module_2" /* 2 */;
 
 const commonTriggerPointConfiguration = new Helpers.CommonTriggerPointConfiguration([], ExperimentConstants.CommonTriggerPoints.DM_GDM_LIST_RENDER, { location: "dm/gdm list rendered" });

@@ -1,51 +1,54 @@
-// Module ID: 20497
-// Function ID: 20498
+// Module ID: 20454
+// Function ID: 20455
 // Name: SpeakerSpotIllustration
-// Dependencies: [19, 21, 20498, 20499, 20500, 7052, 6051, 2]
-// Exports: SpeakerSpotIllustration
+// Dependencies: [19, 21, 20455, 20456, 20457, 7024, 6023, 2]
 
-// Module 20497 (SpeakerSpotIllustration)
+// Module 20454 (SpeakerSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7052 */;
-import _modDef20498 from "module_20498" /* 20498 */;
-import _modDef20499 from "module_20499" /* 20499 */;
-import _modDef20500 from "module_20500" /* 20500 */;
+import react_native from "react-native" /* 7024 */;
+import _modDef20455 from "module_20455" /* 20455 */;
+import _modDef20456 from "module_20456" /* 20456 */;
+import _modDef20457 from "module_20457" /* 20457 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
+class SpeakerSpotIllustration {
+  constructor(width) {
+    let accessibilityLabel;
+    let accessible;
+    let obj2;
+    let obj3;
+    let resizeMode;
+    width = width.width;
+    const height = width.height;
+    let num = width.scale;
+    ({ accessible, accessibilityLabel, resizeMode } = width);
+    if (num === undefined) {
+      num = 1;
+    }
+    const items = [width, height, num];
+    const memo = react.useMemo(() => {
+      size = { width, height, scale: num, intrinsicWidth: 288, intrinsicHeight: 192 };
+      obj = react_native;
+      return obj.getAssetSizeStyle(size);
+    }, items);
+    obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode: obj3.getAssetResizeMode(resizeMode) };
+    height(num[6]);
+    obj2 = width(num[5]);
+    obj3 = width(num[5]);
+    return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={obj3.getAssetResizeMode(resizeMode)} />;
+  }
+}
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef20498 };
+let obj2 = { uri: _modDef20455 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef20499 };
+let obj3 = { uri: _modDef20456 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef20500 };
-({ uri: _modDef20500 });
+obj[3] = { uri: _modDef20457 };
+SpeakerSpotIllustration.asset = { kind: "illustration", width: 288, height: 192 };
+({ uri: _modDef20457 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/SpeakerSpotIllustration.native.tsx");
 
-export function SpeakerSpotIllustration(width) {
-  let accessibilityLabel;
-  let accessible;
-  let obj2;
-  let obj3;
-  let resizeMode;
-  width = width.width;
-  const height = width.height;
-  let num = width.scale;
-  ({ accessible, accessibilityLabel, resizeMode } = width);
-  if (num === undefined) {
-    num = 1;
-  }
-  const items = [width, height, num];
-  const memo = react.useMemo(() => {
-    size = { width, height, scale: num, intrinsicWidth: 288, intrinsicHeight: 192 };
-    obj = react_native;
-    return obj.getAssetSizeStyle(size);
-  }, items);
-  obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode: obj3.getAssetResizeMode(resizeMode) };
-  height(num[6]);
-  obj2 = width(num[5]);
-  obj3 = width(num[5]);
-  return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={obj3.getAssetResizeMode(resizeMode)} />;
-}
+export { SpeakerSpotIllustration };

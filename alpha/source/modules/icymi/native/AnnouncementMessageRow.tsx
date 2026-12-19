@@ -1,26 +1,26 @@
-// Module ID: 19198
-// Function ID: 19199
+// Module ID: 19255
+// Function ID: 19256
 // Name: AnnouncementMessageRow
-// Dependencies: [19, 17, 5179, 5191, 5269, 6195, 1391, 19199, 21, 19161, 575, 504, 6730, 9099, 10789, 12261, 19200, 19192, 19202, 1114, 11, 6961, 9367, 19204, 19208, 2]
+// Dependencies: [19, 17, 5151, 5163, 5241, 6167, 1391, 19256, 21, 19218, 575, 504, 6702, 9071, 10762, 12388, 19257, 19249, 19259, 1114, 11, 6933, 9339, 19261, 19265, 2]
 // Exports: default
 
-// Module 19198 (AnnouncementMessageRow)
+// Module 19255 (AnnouncementMessageRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6730 */;
-import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9099 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10789 */;
-import showLongPressMessageActionSheet from "showLongPressMessageActionSheet" /* 12261 */;
-import DesignConstants from "DesignConstants" /* 19199 */;
-import ICYMIShared from "ICYMIShared" /* 19200 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6702 */;
+import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9071 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10762 */;
+import showLongPressMessageActionSheet from "showLongPressMessageActionSheet" /* 12388 */;
+import DesignConstants from "DesignConstants" /* 19256 */;
+import ICYMIShared from "ICYMIShared" /* 19257 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import GuildStore from "GuildStore" /* 5191 */;
-import RelationshipStore from "RelationshipStore" /* 5269 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6195 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import GuildStore from "GuildStore" /* 5163 */;
+import RelationshipStore from "RelationshipStore" /* 5241 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6167 */;
 import UserStore from "UserStore" /* 1391 */;
 import Fragment from "Fragment" /* 21 */;
-import createICYMIStyles from "createICYMIStyles" /* 19161 */;
+import createICYMIStyles from "createICYMIStyles" /* 19218 */;
 import size from "module_2" /* 2 */;
 
 let closure_12;
@@ -104,7 +104,7 @@ let closure_14 = react.memo(function ChannelRow(message) {
     if (null != message) {
       const _Date = Date;
       const obj4 = { id: message.id, timestamp: Date.now() };
-      const ackGravityItems = tmp(9099).ackGravityItems;
+      const ackGravityItems = tmp(9071).ackGravityItems;
       ICYMIActionCreatorsDefault;
       const items = [obj4];
       ackGravityItems(items);

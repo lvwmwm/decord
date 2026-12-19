@@ -1,23 +1,23 @@
-// Module ID: 5564
-// Function ID: 5565
+// Module ID: 5536
+// Function ID: 5537
 // Name: Connection
-// Dependencies: [32, 5, 5531, 5554, 5565, 2141, 4, 5569, 5613, 5614, 5615, 5563, 1414, 5566, 5617, 5570, 5618, 5621, 2145, 2]
+// Dependencies: [32, 5, 5503, 5526, 5537, 2141, 4, 5541, 5585, 5586, 5587, 5535, 1414, 5538, 5589, 5542, 5590, 5593, 2145, 2]
 
-// Module 5564 (Connection)
+// Module 5536 (Connection)
 import isEqualDefault from "isEqual" /* 1414 */;
 import inject from "inject" /* 2141 */;
 import RosterUpdate from "RosterUpdate" /* 2145 */;
-import VideoQualityManager from "VideoQualityManager" /* 5566 */;
-import discord_common_BaseConnectionEvent from "discord_common/BaseConnectionEvent" /* 5569 */;
-import cloneDeepDefault from "cloneDeep" /* 5570 */;
-import VideoCodecUtils from "VideoCodecUtils" /* 5613 */;
-import discord_common_VoiceEngine from "discord_common/VoiceEngine" /* 5617 */;
-import reduceDefault from "reduce" /* 5618 */;
+import VideoQualityManager from "VideoQualityManager" /* 5538 */;
+import discord_common_BaseConnectionEvent from "discord_common/BaseConnectionEvent" /* 5541 */;
+import cloneDeepDefault from "cloneDeep" /* 5542 */;
+import VideoCodecUtils from "VideoCodecUtils" /* 5585 */;
+import discord_common_VoiceEngine from "discord_common/VoiceEngine" /* 5589 */;
+import reduceDefault from "reduce" /* 5590 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import Constants_mod from "Constants" /* 5531 */;
-import Constants_mod2 from "Constants" /* 5554 */;
-import BaseConnection from "BaseConnection" /* 5565 */;
+import Constants_mod from "Constants" /* 5503 */;
+import Constants_mod2 from "Constants" /* 5526 */;
+import BaseConnection from "BaseConnection" /* 5537 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -153,7 +153,7 @@ class Connection extends BaseConnection {
           tmp11 = false === obj.soundshareSentSpeakingEvent;
         }
         if (tmp11) {
-          closure_0.emit(tmp3(5569).BaseConnectionEvent.SoundshareSpeaking);
+          closure_0.emit(tmp3(5541).BaseConnectionEvent.SoundshareSpeaking);
           closure_0.soundshareSentSpeakingEvent = true;
         }
       }
@@ -406,7 +406,7 @@ class Connection extends BaseConnection {
               if (diff1 >= 0) {
                 let num = 1;
                 let num2 = 100;
-                const tmp6 = tmp24(5621)(diff1 / (diff + diff1), 0, 1);
+                const tmp6 = tmp24(5593)(diff1 / (diff + diff1), 0, 1);
                 closure_0.emit(discord_common_BaseConnectionEvent.BaseConnectionEvent.OutboundLossRate, 100 * tmp6);
               }
             }
@@ -877,7 +877,7 @@ class Connection extends BaseConnection {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         let c3;
@@ -1718,7 +1718,7 @@ class Connection extends BaseConnection {
           FIXED = constants7.FIXED;
         }
         const emit = self.emit;
-        const Video = tmp8(5569).BaseConnectionEvent.Video;
+        const Video = tmp8(5541).BaseConnectionEvent.Video;
         ({ userId, audioSSRC } = self);
         const ssrc = self.videoStreamParameters[num5].ssrc;
         const ssrc2 = self.videoStreamParameters[num5].ssrc;

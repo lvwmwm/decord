@@ -1,21 +1,21 @@
-// Module ID: 8034
-// Function ID: 8035
+// Module ID: 8006
+// Function ID: 8007
 // Name: TwoWayLinkPreConnect
-// Dependencies: [32, 5, 19, 17, 1071, 21, 3, 5327, 7785, 8035, 8030, 1509, 1259, 6043, 1382, 7786, 38, 5865, 572, 6051, 5855, 1114, 7720, 5869, 2]
+// Dependencies: [32, 5, 19, 17, 1071, 21, 3, 5299, 7757, 8007, 8002, 1509, 1259, 6015, 1382, 7758, 38, 5837, 572, 6023, 5827, 1114, 7692, 5841, 2]
 // Exports: TwoWayLinkPreConnect
 
-// Module 8034 (TwoWayLinkPreConnect)
+// Module 8006 (TwoWayLinkPreConnect)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7785 */;
-import TwoWayLinkType from "TwoWayLinkType" /* 8035 */;
+import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7757 */;
+import TwoWayLinkType from "TwoWayLinkType" /* 8007 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let _undefined, c5, callbackState;
@@ -110,7 +110,7 @@ export function TwoWayLinkPreConnect(platformType) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c3;
@@ -159,7 +159,7 @@ export function TwoWayLinkPreConnect(platformType) {
             return obj7;
           } else {
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } else if (arg0 === 1) {
           c5 = 3;
@@ -191,7 +191,7 @@ export function TwoWayLinkPreConnect(platformType) {
             closure_129_6.current = state;
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp55) {
         if (0 === c3) {

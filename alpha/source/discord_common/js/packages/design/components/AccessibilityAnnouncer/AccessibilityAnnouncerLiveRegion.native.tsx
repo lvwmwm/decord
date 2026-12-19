@@ -1,21 +1,21 @@
-// Module ID: 5337
-// Function ID: 5338
+// Module ID: 5309
+// Function ID: 5310
 // Name: AccessibilityAnnouncerLiveRegion
-// Dependencies: [19, 17, 21, 5338, 2]
+// Dependencies: [19, 17, 21, 5310, 2]
 // Exports: updateAccessibilityAnnouncerLiveRegionMessage
 
-// Module 5337 (AccessibilityAnnouncerLiveRegion)
+// Module 5309 (AccessibilityAnnouncerLiveRegion)
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import module_5338 from "module_5338" /* 5338 */;
+import module_5310 from "module_5310" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let StyleSheet;
 let _window;
 ({ StyleSheet, Text: _window } = react_native);
 const jsx = Fragment.jsx;
-const state = module_5338.create(() => ({ message: "fileBytes", version: false }));
+const state = module_5310.create(() => ({ message: "fileBytes", version: false }));
 const liveRegion = StyleSheet.create({ liveRegion: { position: "absolute", top: 0, left: 0, width: 1, height: 1, opacity: 0 } });
 const memoResult = react.memo(function AccessibilityAnnouncerLiveRegion() {
   const tmp = state();

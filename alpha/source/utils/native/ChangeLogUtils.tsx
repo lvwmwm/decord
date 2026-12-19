@@ -1,19 +1,19 @@
-// Module ID: 8683
-// Function ID: 8684
+// Module ID: 8655
+// Function ID: 8656
 // Name: utils/ChangeLogUtils
-// Dependencies: [19, 17, 21, 5327, 575, 6198, 5888, 5855, 5341, 8684, 6945, 8685, 2]
+// Dependencies: [19, 17, 21, 5299, 575, 6170, 5860, 5827, 5313, 8656, 6917, 8657, 2]
 
-// Module 8683 (utils/ChangeLogUtils)
+// Module 8655 (utils/ChangeLogUtils)
 import react_native from "react-native" /* 17 */;
 import Fragment2 from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import react2 from "react" /* 5341 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import LegacyTokens from "LegacyTokens" /* 6198 */;
-import ChangelogInlineImageDefault from "ChangelogInlineImage" /* 8685 */;
+import react2 from "react" /* 5313 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import LegacyTokens from "LegacyTokens" /* 6170 */;
+import ChangelogInlineImageDefault from "ChangelogInlineImage" /* 8657 */;
 import React from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5327 */;
-import CustomMarkup from "CustomMarkup" /* 5888 */;
+import createStyles_mod from "createStyles" /* 5299 */;
+import CustomMarkup from "CustomMarkup" /* 5860 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -22,7 +22,7 @@ let closure_4, dependencyMap, item, length;
 let obj2;
 let obj3;
 let tmp2;
-const MarkupRulesUtils = tmp2(6945);
+const MarkupRulesUtils = tmp2(6917);
 function ChangeLogLink(arg0) {
   let node;
   let output;
@@ -101,15 +101,15 @@ function ChangeLogParagraph(state) {
     Paragraph = components.Paragraph;
   }
   if (Paragraph == null) {
-    Paragraph = output(5855).Text;
+    Paragraph = output(5827).Text;
   }
   let tmp6 = dependencyMap;
-  const obj = output(8684);
+  const obj = output(8656);
   const result = obj.splitParagraphAtImages(node.content);
   const tmp5 = output;
   if (true !== state.changelogImagesDisabled) {
     let tmp7;
-    const tmp5Result = tmp5(8684);
+    const tmp5Result = tmp5(8656);
     if (tmp5Result.hasImageSegment(result)) {
       tmp7 = <View key={state.key}>{result.map((type, index) => {
         let tmp6;

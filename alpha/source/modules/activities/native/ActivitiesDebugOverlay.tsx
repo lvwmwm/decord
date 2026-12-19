@@ -1,20 +1,20 @@
-// Module ID: 20428
-// Function ID: 20429
+// Module ID: 20385
+// Function ID: 20386
 // Name: ActivitiesDebugOverlay
-// Dependencies: [19, 17, 21, 5327, 5324, 575, 16661, 16662, 1114, 1636, 5855, 2]
+// Dependencies: [19, 17, 21, 5299, 5296, 575, 16719, 16720, 1114, 1636, 5827, 2]
 // Exports: default
 
-// Module 20428 (ActivitiesDebugOverlay)
+// Module 20385 (ActivitiesDebugOverlay)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1114 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import useThermalStateDefault from "useThermalState" /* 16661 */;
-import ThermalStates from "ThermalStates" /* 16662 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import useThermalStateDefault from "useThermalState" /* 16719 */;
+import ThermalStates from "ThermalStates" /* 16720 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
-import ColorUtils_mod from "ColorUtils" /* 5324 */;
+import createStyles_mod from "createStyles" /* 5299 */;
+import ColorUtils_mod from "ColorUtils" /* 5296 */;
 import size from "module_2" /* 2 */;
 
 let ColorUtils;
@@ -68,7 +68,7 @@ export default function ActivitiesDebugOverlay() {
   items[1] = obj2;
   obj3 = { style: tmp.row, children: items2 };
   const obj4 = { variant: "body-md/normal", color: "text-overlay-light", children: items1 };
-  const Text = tmp5(5855).Text;
+  const Text = tmp5(5827).Text;
   const intl4 = tmp5(1114).intl;
   items1 = [intl4.string(intl6.t.bguoEH), " "];
   items2 = [React3(Text, obj4), hasOwnProperty(Text_Text.Text, { variant: "body-md/normal", color: str, children: str2 })];

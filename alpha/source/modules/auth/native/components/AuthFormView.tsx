@@ -1,18 +1,18 @@
-// Module ID: 7442
-// Function ID: 7443
+// Module ID: 7414
+// Function ID: 7415
 // Name: AuthFormView
-// Dependencies: [19, 17, 21, 5327, 575, 7420, 7443, 7444, 6792, 7445, 2]
+// Dependencies: [19, 17, 21, 5299, 575, 7392, 7415, 7416, 6764, 7417, 2]
 // Exports: default
 
-// Module 7442 (AuthFormView)
+// Module 7414 (AuthFormView)
 import nativeDefault from "native" /* 575 */;
-import useWideAuthViewDefault from "useWideAuthView" /* 7420 */;
-import react2 from "react" /* 7443 */;
-import AuthNavbarPlaceholderDefault from "AuthNavbarPlaceholder" /* 7445 */;
+import useWideAuthViewDefault from "useWideAuthView" /* 7392 */;
+import react2 from "react" /* 7415 */;
+import AuthNavbarPlaceholderDefault from "AuthNavbarPlaceholder" /* 7417 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -93,7 +93,7 @@ export default function AuthFormView(arg0) {
     const tmp14 = hasOwnProperty;
     if (null != headerText) {
       const obj3 = { children: headerText };
-      tmp16 = metroRequire(tmp(7444), obj3);
+      tmp16 = metroRequire(tmp(7416), obj3);
     }
     items1 = [tmp16, , ];
     let tmp18 = null;
@@ -110,7 +110,7 @@ export default function AuthFormView(arg0) {
     ({ container: arr[0], flex: arr[1] } = tmp4);
     if (background == null) {
       const obj5 = { backgroundImageSource, backgroundImageCover };
-      background = metroRequire(tmp(6792), obj5);
+      background = metroRequire(tmp(6764), obj5);
     }
     items3 = [background, metroRequire(AuthNavbarPlaceholderDefault, {}), ];
     const obj6 = { contentInset: { top: 0 }, automaticallyAdjustContentInsets: false, keyboardShouldPersistTaps: "handled", alwaysBounceVertical: false, style: tmp4.flex, contentContainerStyle: items4, children: items5 };
@@ -121,7 +121,7 @@ export default function AuthFormView(arg0) {
     const tmp10 = hasOwnProperty;
     if (null != headerText) {
       const obj7 = { children: headerText };
-      tmp9Result = tmp9(tmp(7444), obj7);
+      tmp9Result = tmp9(tmp(7416), obj7);
     }
     items5 = [tmp9Result, , ];
     let tmp9Result2 = null;

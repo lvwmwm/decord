@@ -1,10 +1,10 @@
-// Module ID: 11843
-// Function ID: 11844
+// Module ID: 11997
+// Function ID: 11998
 // Name: Constants
 // Dependencies: [1114, 2]
 // Exports: getInappropriateConversationsSafetyTips, getSafetyToolsActionSheetKey, getStrangerDangerSafetyTips
 
-// Module 11843 (Constants)
+// Module 11997 (Constants)
 import intl4 from "intl" /* 1114 */;
 import size from "module_2" /* 2 */;
 

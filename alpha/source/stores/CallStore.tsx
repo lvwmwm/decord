@@ -1,17 +1,17 @@
-// Module ID: 8130
-// Function ID: 8131
+// Module ID: 8102
+// Function ID: 8103
 // Name: CallStore
-// Dependencies: [5179, 5231, 5697, 1071, 572, 1288, 12, 504, 2]
+// Dependencies: [5151, 5203, 5669, 1071, 572, 1288, 12, 504, 2]
 
-// Module 8130 (CallStore)
+// Module 8102 (CallStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5231 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5697 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5669 */;
 import size from "module_2" /* 2 */;
 
 function callConnect() {

@@ -1,8 +1,8 @@
-// Module ID: 16930
-// Function ID: 16931
+// Module ID: 16986
+// Function ID: 16987
 // Dependencies: [2]
 
-// Module 16930
+// Module 16986
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/user_profile/try_it_out/neon_space_banner.png.js");

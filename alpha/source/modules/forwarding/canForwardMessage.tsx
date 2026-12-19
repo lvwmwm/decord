@@ -1,15 +1,15 @@
-// Module ID: 12264
-// Function ID: 12265
+// Module ID: 12391
+// Function ID: 12392
 // Name: canForwardMessage
-// Dependencies: [5232, 5179, 5191, 5259, 1071, 1409, 504, 2]
+// Dependencies: [5204, 5151, 5163, 5231, 1071, 1409, 504, 2]
 // Exports: useCanForwardMessage
 
-// Module 12264 (canForwardMessage)
+// Module 12391 (canForwardMessage)
 import FlagUtils from "FlagUtils" /* 1409 */;
-import GatedChannelStore from "GatedChannelStore" /* 5232 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import GuildStore from "GuildStore" /* 5191 */;
-import PermissionStore from "PermissionStore" /* 5259 */;
+import GatedChannelStore from "GatedChannelStore" /* 5204 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import GuildStore from "GuildStore" /* 5163 */;
+import PermissionStore from "PermissionStore" /* 5231 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

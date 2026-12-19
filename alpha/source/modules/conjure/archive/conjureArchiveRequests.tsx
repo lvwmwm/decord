@@ -1,13 +1,13 @@
-// Module ID: 19382
-// Function ID: 19383
+// Module ID: 19401
+// Function ID: 19402
 // Name: conjureArchiveRequests
-// Dependencies: [5, 15356, 10965, 1114, 4462, 2]
+// Dependencies: [5, 11008, 11160, 1114, 4434, 2]
 // Exports: describeImportFailure, exportProjectArchive, importProjectArchive
 
-// Module 19382 (conjureArchiveRequests)
+// Module 19401 (conjureArchiveRequests)
 import intl4 from "intl" /* 1114 */;
-import _modDef4462 from "module_4462" /* 4462 */;
-import conjureWorkerFetch from "conjureWorkerFetch" /* 15356 */;
+import _modDef4434 from "module_4434" /* 4434 */;
+import conjureWorkerFetch from "conjureWorkerFetch" /* 11008 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -30,7 +30,7 @@ let obj = function _exportProjectArchive() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -108,7 +108,7 @@ obj = function _importProjectArchive() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -167,7 +167,7 @@ obj = function _importProjectArchive() {
           return obj;
         } else {
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp17) {
         c6 = 3;
@@ -209,13 +209,13 @@ export function describeImportFailure(importError) {
   }
   if (409 === status) {
     const intl3 = intl4.intl;
-    stringResult = intl3.string(_modDef4462.I94Q7H);
+    stringResult = intl3.string(_modDef4434.I94Q7H);
   } else if (400 === status) {
     const intl2 = intl4.intl;
-    stringResult = intl2.string(_modDef4462.ZXWxwN);
+    stringResult = intl2.string(_modDef4434.ZXWxwN);
   } else {
     const intl = intl4.intl;
-    stringResult = intl.string(_modDef4462["Q+l4Hv"]);
+    stringResult = intl.string(_modDef4434["Q+l4Hv"]);
   }
   return stringResult;
 }

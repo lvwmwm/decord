@@ -1,13 +1,13 @@
-// Module ID: 20672
-// Function ID: 20673
+// Module ID: 20628
+// Function ID: 20629
 // Name: HolidayEventsConfig
-// Dependencies: [11062, 20673, 1114, 5163, 2]
+// Dependencies: [11230, 20629, 1114, 5135, 2]
 
-// Module 20672 (HolidayEventsConfig)
+// Module 20628 (HolidayEventsConfig)
 import intl from "intl" /* 1114 */;
-import dismissible_content from "dismissible_content" /* 5163 */;
-import Constants from "Constants" /* 11062 */;
-import HolidayRingtoneExperimentDefault from "HolidayRingtoneExperiment" /* 20673 */;
+import dismissible_content from "dismissible_content" /* 5135 */;
+import Constants from "Constants" /* 11230 */;
+import HolidayRingtoneExperimentDefault from "HolidayRingtoneExperiment" /* 20629 */;
 import size from "module_2" /* 2 */;
 
 let Soundpacks;

@@ -1,13 +1,13 @@
-// Module ID: 17768
-// Function ID: 17769
+// Module ID: 17825
+// Function ID: 17826
 // Name: DisplayNameStylesRouteSetting
-// Dependencies: [1071, 11993, 1114, 3456, 17769, 2]
+// Dependencies: [1071, 12146, 1114, 3426, 17826, 2]
 
-// Module 17768 (DisplayNameStylesRouteSetting)
+// Module 17825 (DisplayNameStylesRouteSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
-import _modDef3456 from "module_3456" /* 3456 */;
-import SettingBuilders from "SettingBuilders" /* 11993 */;
+import _modDef3426 from "module_3426" /* 3426 */;
+import SettingBuilders from "SettingBuilders" /* 12146 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -16,7 +16,7 @@ const UserSettingsSections = Constants.UserSettingsSections;
 const obj = {
   useTitle() {
     const intl = intl2.intl;
-    return intl.string(_modDef3456.ZPMAlX);
+    return intl.string(_modDef3426.ZPMAlX);
   },
   parent: null,
   unsearchable: true,

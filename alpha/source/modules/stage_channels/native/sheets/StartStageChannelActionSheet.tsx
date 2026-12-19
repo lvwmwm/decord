@@ -1,22 +1,22 @@
-// Module ID: 8110
-// Function ID: 8111
+// Module ID: 8082
+// Function ID: 8083
 // Name: StartStageChannelActionSheet
-// Dependencies: [5, 32, 19, 17, 5183, 6172, 1071, 5184, 21, 5327, 575, 504, 6178, 5864, 1259, 2026, 8111, 5764, 6008, 5855, 1114, 7748, 7720, 7065, 8134, 5869, 2]
+// Dependencies: [5, 32, 19, 17, 5155, 6144, 1071, 5156, 21, 5299, 575, 504, 6150, 5836, 1259, 2026, 8083, 5736, 5980, 5827, 1114, 7720, 7692, 7037, 8106, 5841, 2]
 // Exports: default
 
-// Module 8110 (StartStageChannelActionSheet)
+// Module 8082 (StartStageChannelActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5184 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5156 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import StageInstanceStore from "StageInstanceStore" /* 5183 */;
-import StageChannelsConstants from "StageChannelsConstants" /* 6172 */;
+import StageInstanceStore from "StageInstanceStore" /* 5155 */;
+import StageChannelsConstants from "StageChannelsConstants" /* 6144 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let c5, dependencyMap;
@@ -77,7 +77,7 @@ export default function StartStageChannelEventActionSheet(channel) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -152,7 +152,7 @@ export default function StartStageChannelEventActionSheet(channel) {
             }
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         } catch (tmp40) {
           if (0 === c3) {
             c5 = 3;
@@ -186,9 +186,9 @@ export default function StartStageChannelEventActionSheet(channel) {
   const tmp8 = obj(obj2.useState(false), 2);
   [obj3, c4] = obj(obj2.useState(null), 2);
   const tmp10 = obj(obj2.useState(null), 2);
-  const tmp2Result = channel(6178);
+  const tmp2Result = channel(6150);
   const shouldAgeVerifyToSpeakForCurrentUser = tmp2Result.useShouldAgeVerifyToSpeakForCurrentUser(channel.id);
-  stateFromStores(5864)(() => {
+  stateFromStores(5836)(() => {
     let id;
     const track = AnalyticsUtilsDefault.track;
     const START_STAGE_OPENED = unpackModuleId.START_STAGE_OPENED;
@@ -201,7 +201,7 @@ export default function StartStageChannelEventActionSheet(channel) {
   });
   let obj4 = { style: tmp.header, children: items1 };
   let obj5 = { style: tmp.headerTitle, accessibilityRole: "header", variant: "heading-lg/semibold", color: "mobile-text-heading-primary", children: stringResult };
-  const Text = tmp2(5855).Text;
+  const Text = tmp2(5827).Text;
   const tmp12 = stateFromStores;
   if (null == stateFromStores) {
     const intl2 = tmp2(1114).intl;
@@ -212,7 +212,7 @@ export default function StartStageChannelEventActionSheet(channel) {
   }
   items1 = [tmp16(Text, obj5), ];
   let obj6 = { style: tmp.headerSubtitle, variant: "body-sm/medium", color: "text-default", children: stringResult1 };
-  const Text2 = tmp2(5855).Text;
+  const Text2 = tmp2(5827).Text;
   if (null == stateFromStores) {
     const intl4 = tmp2(1114).intl;
     stringResult1 = intl4.string(tmp2(1114).t.bqQIwa);
@@ -230,12 +230,12 @@ export default function StartStageChannelEventActionSheet(channel) {
   function handleSave() {
     return obj(...arguments);
   }
-  const BottomSheet = tmp2(7748).BottomSheet;
+  const BottomSheet = tmp2(7720).BottomSheet;
   let obj7 = { bottom: true, style: tmp.container, children: items2 };
   items2 = [tmp14Result, , , , , ];
-  const SafeAreaPaddingView = tmp2(7720).SafeAreaPaddingView;
+  const SafeAreaPaddingView = tmp2(7692).SafeAreaPaddingView;
   let obj8 = { label: intl6.string(tmp2(1114).t["5FPBOB"]), maxLength, value, placeholder: intl7.string(tmp2(1114).t.ZwWruY), onChange: tmp7, autoFocus: true, returnKeyType: "done", clearable: true, onSubmitEditing: handleSave };
-  const TextInput = tmp2(7065).TextInput;
+  const TextInput = tmp2(7037).TextInput;
   intl6 = tmp2(1114).intl;
   intl7 = tmp2(1114).intl;
   items2[1] = closure_13(TextInput, obj8);
@@ -247,16 +247,16 @@ export default function StartStageChannelEventActionSheet(channel) {
     style: tmp.ageVerificationNotice,
     channelId: channel.id
   };
-  items2[2] = closure_13(tmp12(8134), obj9);
+  items2[2] = closure_13(tmp12(8106), obj9);
   let tmp16Result = null;
   if (null != obj3) {
     const obj10 = { style: tmp.error, variant: "body-xs/medium", color: "text-feedback-critical", children: obj3.getAnyErrorMessage() };
-    const Text3 = tmp2(5855).Text;
+    const Text3 = tmp2(5827).Text;
     tmp16Result = tmp16(Text3, obj10);
   }
   items2[3] = tmp16Result;
   const obj11 = { style: tmp.startButton, children: closure_13(Button, obj12) };
-  Button = tmp2(5869).Button;
+  Button = tmp2(5841).Button;
   if (null == stateFromStores) {
     const intl9 = tmp2(1114).intl;
     stringResult3 = intl9.string(tmp2(1114).t.s8mM8A);
@@ -269,7 +269,7 @@ export default function StartStageChannelEventActionSheet(channel) {
   let tmp16Result2 = null != stringResult2 && !shouldAgeVerifyToSpeakForCurrentUser;
   if (tmp16Result2) {
     const obj13 = { accessible: false, style: tmp.buttonSubtitle, variant: "body-xs/medium", color: "text-default", children: intl10.string(channel(1114).t.gR66jX) };
-    const Text4 = tmp2(5855).Text;
+    const Text4 = tmp2(5827).Text;
     intl10 = tmp2(1114).intl;
     tmp16Result2 = tmp16(Text4, obj13);
   }

@@ -1,19 +1,19 @@
-// Module ID: 9018
-// Function ID: 9019
+// Module ID: 8990
+// Function ID: 8991
 // Name: useVideoControls
-// Dependencies: [32, 19, 5328, 21, 560, 1266, 9019, 5327, 504, 9020, 5996, 9021, 9016, 9028, 2]
+// Dependencies: [32, 19, 5300, 21, 560, 1266, 8991, 5299, 504, 8992, 5968, 8993, 8988, 9000, 2]
 // Exports: default, initVideoStateStore, setMuted, setPausedState, setVideoStateControls, toggleMuted, tryPauseCurrentVideo, unpauseCurrentVideoIfNeeded
 
-// Module 9018 (useVideoControls)
+// Module 8990 (useVideoControls)
 import Fragment from "Fragment" /* 21 */;
 import react_native from "react-native" /* 1266 */;
-import useMediaViewerSources from "useMediaViewerSources" /* 9016 */;
-import MediaPlayerMuteManager from "MediaPlayerMuteManager" /* 9019 */;
+import useMediaViewerSources from "useMediaViewerSources" /* 8988 */;
+import MediaPlayerMuteManager from "MediaPlayerMuteManager" /* 8991 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5328 */;
+import AccessibilityStore from "AccessibilityStore" /* 5300 */;
 import module_560 from "module_560" /* 560 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,18 +1,18 @@
-// Module ID: 15263
-// Function ID: 15264
+// Module ID: 15326
+// Function ID: 15327
 // Name: UserProfileApplicationWidgetTopContainedLayout
-// Dependencies: [19, 17, 21, 5327, 575, 15216, 15258, 6051, 15259, 2]
+// Dependencies: [19, 17, 21, 5299, 575, 15279, 15321, 6023, 15322, 2]
 // Exports: default
 
-// Module 15263 (UserProfileApplicationWidgetTopContainedLayout)
+// Module 15326 (UserProfileApplicationWidgetTopContainedLayout)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import FastImageDefault from "FastImage" /* 6051 */;
-import _mod15216 from "module_15216" /* 15216 */;
-import UserProfileApplicationWidgetFieldUtils from "UserProfileApplicationWidgetFieldUtils" /* 15258 */;
+import FastImageDefault from "FastImage" /* 6023 */;
+import _mod15279 from "module_15279" /* 15279 */;
+import UserProfileApplicationWidgetFieldUtils from "UserProfileApplicationWidgetFieldUtils" /* 15321 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;
@@ -54,20 +54,20 @@ export default function UserProfileApplicationWidgetTopContainedLayout(header) {
     flag = false;
   }
   const tmp = closure_6();
-  const obj = _mod15216;
+  const obj = _mod15279;
   const textComponentValues = obj.resolveTextComponentValues(topConfig.components.title, resolveFieldValue, numberFormat, true);
-  const obj2 = _mod15216;
+  const obj2 = _mod15279;
   const textComponentValues1 = obj2.resolveTextComponentValues(topConfig.components.subtitle_1, resolveFieldValue, numberFormat);
-  const obj3 = _mod15216;
+  const obj3 = _mod15279;
   const textComponentValues2 = obj3.resolveTextComponentValues(topConfig.components.subtitle_2, resolveFieldValue, numberFormat);
   const contained_image = topConfig.components.contained_image;
   let image;
-  const obj4 = _mod15216;
+  const obj4 = _mod15279;
   const textComponentValues3 = obj4.resolveTextComponentValues(topConfig.components.subtitle_3, resolveFieldValue, numberFormat);
   if (contained_image != null) {
     image = contained_image.fields.image;
   }
-  const items = [_mod15216.ResolvedValueType.MEDIA];
+  const items = [_mod15279.ResolvedValueType.MEDIA];
   const fieldValue = resolveFieldValue(image, items);
   const items1 = [header, ];
   const obj5 = { style: tmp.contentRow, children: items3 };
@@ -87,7 +87,7 @@ export default function UserProfileApplicationWidgetTopContainedLayout(header) {
   } else {
     const items5 = [tmp.imageSkeleton, ];
     let compactImage = compact;
-    const ImageSkeleton = tmp2(15259).ImageSkeleton;
+    const ImageSkeleton = tmp2(15322).ImageSkeleton;
     if (compact) {
       compactImage = tmp.compactImage;
     }

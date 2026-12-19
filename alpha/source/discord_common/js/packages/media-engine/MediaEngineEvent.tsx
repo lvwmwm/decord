@@ -1,9 +1,9 @@
-// Module ID: 5561
-// Function ID: 5562
+// Module ID: 5533
+// Function ID: 5534
 // Name: MediaEngineEvent
 // Dependencies: [2]
 
-// Module 5561 (MediaEngineEvent)
+// Module 5533 (MediaEngineEvent)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/media-engine/MediaEngineEvent.tsx");

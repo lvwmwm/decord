@@ -1,21 +1,21 @@
-// Module ID: 20852
-// Function ID: 20853
+// Module ID: 20808
+// Function ID: 20809
 // Name: ExemptChannelsActionSheet
-// Dependencies: [19, 7708, 5191, 5269, 1391, 21, 504, 7709, 5952, 6850, 6952, 20851, 1114, 2]
+// Dependencies: [19, 7680, 5163, 5241, 1391, 21, 504, 7681, 5924, 6822, 6924, 20807, 1114, 2]
 // Exports: default
 
-// Module 20852 (ExemptChannelsActionSheet)
+// Module 20808 (ExemptChannelsActionSheet)
 import Fragment from "Fragment" /* 21 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6850 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6822 */;
 import react from "react" /* 19 */;
-import GuildCategoryStore from "GuildCategoryStore" /* 7708 */;
-import GuildStore from "GuildStore" /* 5191 */;
-import RelationshipStore from "RelationshipStore" /* 5269 */;
+import GuildCategoryStore from "GuildCategoryStore" /* 7680 */;
+import GuildStore from "GuildStore" /* 5163 */;
+import RelationshipStore from "RelationshipStore" /* 5241 */;
 import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const TableRow = tmp(6952);
+const TableRow = tmp(6924);
 function getChannelOptionId(channel) {
   return channel.channel.id;
 }
@@ -64,7 +64,7 @@ export default function ExemptChannelsActionSheet(guildId) {
     }
     return tmp4;
   }, items5);
-  stateFromStores(20851);
+  stateFromStores(20807);
   const intl = guildId(1114).intl;
   const intl2 = guildId(1114).intl;
   return <tmp5 title={intl.string(guildId(1114).t.OGiMXJ)} searchPlaceholder={intl2.string(guildId(1114).t.vephiL)} listId="automod-exempt-channels" items={memo} initialSelected={exemptChannels} getId={getChannelOptionId} getSearchText={getChannelOptionName} renderLabel={getChannelOptionName} renderIcon={callback} onSave={onSave} />;

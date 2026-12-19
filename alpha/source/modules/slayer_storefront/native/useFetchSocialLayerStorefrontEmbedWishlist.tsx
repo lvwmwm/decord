@@ -1,16 +1,16 @@
-// Module ID: 12039
-// Function ID: 12040
+// Module ID: 12191
+// Function ID: 12192
 // Name: useFetchSocialLayerStorefrontEmbedWishlist
-// Dependencies: [19, 7953, 8898, 502, 1391, 504, 8907, 8905, 8904, 2]
+// Dependencies: [19, 7925, 8870, 502, 1391, 504, 8879, 8877, 8876, 2]
 // Exports: useFetchSocialLayerStorefrontEmbedWishlist
 
-// Module 12039 (useFetchSocialLayerStorefrontEmbedWishlist)
-import WishlistFetchSource from "WishlistFetchSource" /* 8904 */;
-import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8905 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8907 */;
+// Module 12191 (useFetchSocialLayerStorefrontEmbedWishlist)
+import WishlistFetchSource from "WishlistFetchSource" /* 8876 */;
+import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8877 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8879 */;
 import react from "react" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 7953 */;
-import WishlistStore from "WishlistStore" /* 8898 */;
+import UserProfileStore from "UserProfileStore" /* 7925 */;
+import WishlistStore from "WishlistStore" /* 8870 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
@@ -18,7 +18,7 @@ import size from "module_2" /* 2 */;
 const require = globalThis.__r;
 let _require;
 
-let closure_8 = { user: "Array", profile: "formatToPlainString", wishlistId: "default", wishlist: "M4 12H1v1h3v-1Z", updatedAt: null, storedUpdatedAt: "body-xs/medium", fetching: "interactive-text-default", error: 2 };
+let closure_8 = { user: "Array", profile: "formatToPlainString", wishlistId: "default", wishlist: "2026-11-mobile-voice-message-playback-speed", updatedAt: "user", storedUpdatedAt: null, fetching: null, error: "voice-chat" };
 const result = size.fileFinishedImporting("modules/slayer_storefront/native/useFetchSocialLayerStorefrontEmbedWishlist.tsx");
 
 export function useFetchSocialLayerStorefrontEmbedWishlist(arg0) {

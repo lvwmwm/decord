@@ -1,29 +1,29 @@
-// Module ID: 19492
-// Function ID: 19493
+// Module ID: 19449
+// Function ID: 19450
 // Name: MediaKeyboard
-// Dependencies: [19, 8377, 8384, 1632, 1071, 1507, 13253, 21, 1259, 1661, 5923, 1634, 19493, 5846, 575, 12471, 19494, 12682, 11604, 6676, 5921, 6664, 1382, 6663, 11598, 11603, 13424, 1114, 6926, 6893, 11607, 10171, 6907, 11609, 19495, 19496, 11611, 19497, 11612, 2]
+// Dependencies: [19, 8349, 8356, 1632, 1071, 1507, 13324, 21, 1259, 1661, 5895, 1634, 19450, 5818, 575, 11074, 19451, 12756, 11758, 6648, 5893, 6636, 1382, 6635, 11752, 11757, 13495, 1114, 6898, 6865, 11761, 10143, 6879, 11763, 19452, 19453, 11765, 19454, 11766, 2]
 
-// Module 19492 (MediaKeyboard)
+// Module 19449 (MediaKeyboard)
 import intl6 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1507 */;
-import ChatInputUtils from "ChatInputUtils" /* 5921 */;
-import Upload from "Upload" /* 6664 */;
-import ThreadIcon from "ThreadIcon" /* 6893 */;
-import ImageIcon from "ImageIcon" /* 6907 */;
-import AppsIcon from "AppsIcon" /* 6926 */;
-import DraftStore from "DraftStore" /* 8377 */;
-import AttachmentIcon from "AttachmentIcon" /* 10171 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11604 */;
-import PollsIcon from "PollsIcon" /* 11607 */;
-import MediaKeyboardBottomSheetHeaderSimpleDefault from "MediaKeyboardBottomSheetHeaderSimple" /* 11609 */;
-import MediaKeyboardBottomSheetActionsDefault from "MediaKeyboardBottomSheetActions" /* 11611 */;
-import PortalKeyboardConstants from "PortalKeyboardConstants" /* 13253 */;
-import PollCreationModalActionCreators from "PollCreationModalActionCreators" /* 13424 */;
-import MediaKeyboardAccessoriesContainerDefault from "MediaKeyboardAccessoriesContainer" /* 19495 */;
-import MediaKeyboardFloatingSendDefault from "MediaKeyboardFloatingSend" /* 19496 */;
+import ChatInputUtils from "ChatInputUtils" /* 5893 */;
+import Upload from "Upload" /* 6636 */;
+import ThreadIcon from "ThreadIcon" /* 6865 */;
+import ImageIcon from "ImageIcon" /* 6879 */;
+import AppsIcon from "AppsIcon" /* 6898 */;
+import DraftStore from "DraftStore" /* 8349 */;
+import AttachmentIcon from "AttachmentIcon" /* 10143 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11758 */;
+import PollsIcon from "PollsIcon" /* 11761 */;
+import MediaKeyboardBottomSheetHeaderSimpleDefault from "MediaKeyboardBottomSheetHeaderSimple" /* 11763 */;
+import MediaKeyboardBottomSheetActionsDefault from "MediaKeyboardBottomSheetActions" /* 11765 */;
+import PortalKeyboardConstants from "PortalKeyboardConstants" /* 13324 */;
+import PollCreationModalActionCreators from "PollCreationModalActionCreators" /* 13495 */;
+import MediaKeyboardAccessoriesContainerDefault from "MediaKeyboardAccessoriesContainer" /* 19452 */;
+import MediaKeyboardFloatingSendDefault from "MediaKeyboardFloatingSend" /* 19453 */;
 import react from "react" /* 19 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8384 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8356 */;
 import MediaKeyboardConstants from "MediaKeyboardConstants" /* 1632 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;

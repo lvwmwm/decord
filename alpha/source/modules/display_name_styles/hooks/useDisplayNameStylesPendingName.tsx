@@ -1,13 +1,13 @@
-// Module ID: 16966
-// Function ID: 16967
+// Module ID: 17022
+// Function ID: 17023
 // Name: useDisplayNameStylesPendingName
-// Dependencies: [8817, 5240, 5527, 504, 2]
+// Dependencies: [8789, 5212, 5499, 504, 2]
 // Exports: useDisplayNameStylesPendingName
 
-// Module 16966 (useDisplayNameStylesPendingName)
-import UserUtilsDefault from "UserUtils" /* 5527 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8817 */;
-import GuildMemberStore from "GuildMemberStore" /* 5240 */;
+// Module 17022 (useDisplayNameStylesPendingName)
+import UserUtilsDefault from "UserUtils" /* 5499 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8789 */;
+import GuildMemberStore from "GuildMemberStore" /* 5212 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

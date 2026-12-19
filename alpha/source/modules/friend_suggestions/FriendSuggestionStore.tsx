@@ -1,28 +1,28 @@
-// Module ID: 9929
-// Function ID: 9930
+// Module ID: 9901
+// Function ID: 9902
 // Name: FriendSuggestionStore
-// Dependencies: [1410, 1391, 1071, 12, 9930, 9931, 504, 572, 2]
+// Dependencies: [1410, 1391, 1071, 12, 9902, 9903, 504, 572, 2]
 // Exports: transformFriendSuggestions
 
-// Module 9929 (FriendSuggestionStore)
+// Module 9901 (FriendSuggestionStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import FriendSuggestionActionCreatorsDefault from "FriendSuggestionActionCreators" /* 9930 */;
-import maybeDispatchDevOnlyDummyFriendSuggestionsDefault from "maybeDispatchDevOnlyDummyFriendSuggestions" /* 9931 */;
+import FriendSuggestionActionCreatorsDefault from "FriendSuggestionActionCreators" /* 9902 */;
+import maybeDispatchDevOnlyDummyFriendSuggestionsDefault from "maybeDispatchDevOnlyDummyFriendSuggestions" /* 9903 */;
 import UserRecord from "UserRecord" /* 1410 */;
 import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
 
 let closure_5;
 
-const f99907 = (reasons) => {
+const f99805 = (reasons) => {
   let constants;
   reasons = reasons.reasons;
   return reasons.some((platform_type) => platform_type.platform_type === constants.STEAM);
 };
-const f99908 = function(contact_names) {
+const f99806 = function(contact_names) {
   let name;
   let tmp7;
   if (null != contact_names.contact_names) {
@@ -43,7 +43,7 @@ const f99908 = function(contact_names) {
     return obj;
   }
 };
-const f99909 = (key) => key.key;
+const f99807 = (key) => key.key;
 const PlatformTypes = Constants.PlatformTypes;
 const hasOwnProperty = {};
 let length = 0;
@@ -177,7 +177,7 @@ let obj2 = {
       closure_5 = obj3;
       const _Object = Object;
       const values = Object.values(closure_5);
-      closure_12 = values.filter(f99907);
+      closure_12 = values.filter(f99805);
     }
   },
   FRIEND_SUGGESTION_DELETE: function handleFriendSuggestionDelete(arg0) {
@@ -185,7 +185,7 @@ let obj2 = {
     length = Math.max(0, diff);
     delete closure_5[arg0.suggestedUserId];
     const values = Object.values(closure_5);
-    closure_12 = values.filter(f99907);
+    closure_12 = values.filter(f99805);
   },
   LOAD_FRIEND_SUGGESTIONS_SUCCESS: function handleLoadFriendSuggestionsSuccess(requestId) {
     if (null != requestId.requestId) {
@@ -201,11 +201,11 @@ let obj2 = {
     const suggestions = requestId.suggestions;
     obj = _modDef12;
     const chainResult = obj.chain(suggestions);
-    const mapped = chainResult.map(f99908);
-    const iter = mapped.keyBy(f99909);
+    const mapped = chainResult.map(f99806);
+    const iter = mapped.keyBy(f99807);
     closure_5 = iter.value();
     const values = Object.values(closure_5);
-    closure_12 = values.filter(f99907);
+    closure_12 = values.filter(f99805);
     const obj3 = _modDef12;
     obj3.keys(closure_5).length;
   },
@@ -228,7 +228,7 @@ export default friendSuggestionStore;
 export function transformFriendSuggestions(arg0) {
   obj = _modDef12;
   const chainResult = obj.chain(arg0);
-  const mapped = chainResult.map(f99908);
-  const iter = mapped.keyBy(f99909);
+  const mapped = chainResult.map(f99806);
+  const iter = mapped.keyBy(f99807);
   return iter.value();
 }

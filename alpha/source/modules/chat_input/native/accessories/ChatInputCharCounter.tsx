@@ -1,21 +1,21 @@
-// Module ID: 13623
-// Function ID: 13624
+// Module ID: 13694
+// Function ID: 13695
 // Name: ChatInputCharCounter
-// Dependencies: [32, 19, 1391, 1071, 1393, 21, 5327, 575, 504, 2182, 10089, 12689, 5766, 10102, 6046, 1114, 6961, 5855, 8865, 2]
+// Dependencies: [32, 19, 1391, 1071, 1393, 21, 5299, 575, 504, 2182, 10061, 12763, 5738, 10074, 6018, 1114, 6933, 5827, 8837, 2]
 
-// Module 13623 (ChatInputCharCounter)
+// Module 13694 (ChatInputCharCounter)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import PremiumConstants from "PremiumConstants" /* 1393 */;
-import HapticUtils from "HapticUtils" /* 5766 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6046 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10102 */;
+import HapticUtils from "HapticUtils" /* 5738 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6018 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10074 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import UserStore from "UserStore" /* 1391 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let start;

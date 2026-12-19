@@ -1,14 +1,14 @@
-// Module ID: 6040
-// Function ID: 6041
+// Module ID: 6012
+// Function ID: 6013
 // Name: handleURL
-// Dependencies: [5, 17, 5765, 1071, 3, 6041, 6042, 6043, 6044, 2076, 6045, 1114, 6075, 1382, 5764, 6078, 1385, 6079, 6114, 6115, 2]
+// Dependencies: [5, 17, 5737, 1071, 3, 6013, 6014, 6015, 6016, 2076, 6017, 1114, 6047, 1382, 5736, 6050, 1385, 6051, 6086, 6087, 2]
 // Exports: default
 
-// Module 6040 (handleURL)
+// Module 6012 (handleURL)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ActionSheetStore from "ActionSheetStore" /* 5765 */;
+import ActionSheetStore from "ActionSheetStore" /* 5737 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -164,7 +164,7 @@ let obj = function _handleURL() {
             }
             openInBrowser();
             c8 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           } else {
             tryHandleUniversalLink = closure_132_1(closure_132_2[15])(tryHandleUniversalLink);
             const obj6 = /^https?:/i;
@@ -218,7 +218,7 @@ let obj = function _handleURL() {
       } else if (2 === tmp4) {
         c6 = 0;
         c8 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       } else if (3 === tmp4) {
         if (arg0 === 1) {
           c8 = 3;

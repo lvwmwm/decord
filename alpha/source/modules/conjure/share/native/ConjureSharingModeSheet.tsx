@@ -1,18 +1,18 @@
-// Module ID: 12619
-// Function ID: 12620
+// Module ID: 10976
+// Function ID: 10977
 // Name: ConjureSharingModeSheet
-// Dependencies: [19, 21, 6915, 6060, 9330, 5764, 7804, 7747, 1114, 4462, 7041, 7044, 6964, 2]
+// Dependencies: [19, 21, 6887, 6032, 9302, 5736, 7776, 7719, 1114, 4434, 7013, 7016, 6936, 2]
 // Exports: default
 
-// Module 12619 (ConjureSharingModeSheet)
+// Module 10976 (ConjureSharingModeSheet)
 import Fragment from "Fragment" /* 21 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
-import LinkIcon from "LinkIcon" /* 6060 */;
-import LockIcon from "LockIcon" /* 6915 */;
-import TableRadioRow2 from "TableRadioRow" /* 7044 */;
-import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7747 */;
-import ActionSheet2 from "ActionSheet" /* 7804 */;
-import GlobeEarthIcon from "GlobeEarthIcon" /* 9330 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
+import LinkIcon from "LinkIcon" /* 6032 */;
+import LockIcon from "LockIcon" /* 6887 */;
+import TableRadioRow2 from "TableRadioRow" /* 7016 */;
+import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7719 */;
+import ActionSheet2 from "ActionSheet" /* 7776 */;
+import GlobeEarthIcon from "GlobeEarthIcon" /* 9302 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -42,10 +42,10 @@ export default function ConjureSharingModeSheet(onChange) {
   const BottomSheetTitleHeader = BottomSheetTitleHeader2.BottomSheetTitleHeader;
   if (title == null) {
     const intl = tmp3(1114).intl;
-    title = intl.string(onChange(4462).SOmT0e);
+    title = intl.string(onChange(4434).SOmT0e);
   }
   obj = { header: tmp2(BottomSheetTitleHeader, { title }), children: tmp2(TableRadioGroup, obj2) };
-  TableRadioGroup = tmp3(7041).TableRadioGroup;
+  TableRadioGroup = tmp3(7013).TableRadioGroup;
   obj2 = {
     value,
     onChange: callback,

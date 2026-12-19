@@ -1,23 +1,23 @@
-// Module ID: 8576
-// Function ID: 8577
+// Module ID: 8548
+// Function ID: 8549
 // Name: createCommonMessage
-// Dependencies: [5179, 5327, 5334, 5324, 575, 5152, 8548, 8577, 8578, 8579, 2]
+// Dependencies: [5151, 5299, 5306, 5296, 575, 5124, 8520, 8549, 8550, 8551, 2]
 // Exports: default
 
-// Module 8576 (createCommonMessage)
+// Module 8548 (createCommonMessage)
 import nativeDefault from "native" /* 575 */;
-import DateUtils from "DateUtils" /* 5152 */;
-import shared from "shared" /* 5334 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8548 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8577 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 8578 */;
-import MessageAccessibilityActions from "MessageAccessibilityActions" /* 8579 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import DateUtils from "DateUtils" /* 5124 */;
+import shared from "shared" /* 5306 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8520 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8549 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 8550 */;
+import MessageAccessibilityActions from "MessageAccessibilityActions" /* 8551 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const ColorUtils = tmp(5324);
+const ColorUtils = tmp(5296);
 let createStyles = createStyles_mod;
 const result = createStyles.experimental_createToken((theme) => {
   theme = theme.theme;

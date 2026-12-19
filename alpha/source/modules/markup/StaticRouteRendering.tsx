@@ -1,10 +1,10 @@
-// Module ID: 6830
-// Function ID: 6831
+// Module ID: 6802
+// Function ID: 6803
 // Name: StaticRouteRendering
 // Dependencies: [1114, 2]
 // Exports: staticRouteToItemString, staticRouteToTranslation
 
-// Module 6830 (StaticRouteRendering)
+// Module 6802 (StaticRouteRendering)
 import intl5 from "intl" /* 1114 */;
 import size from "module_2" /* 2 */;
 

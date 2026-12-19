@@ -1,9 +1,9 @@
-// Module ID: 8061
-// Function ID: 8062
+// Module ID: 8033
+// Function ID: 8034
 // Name: ConsoleAuthorizationRedirectURIs
 // Dependencies: [2]
 
-// Module 8061 (ConsoleAuthorizationRedirectURIs)
+// Module 8033 (ConsoleAuthorizationRedirectURIs)
 import size from "module_2" /* 2 */;
 
 const obj = { ALL: new Set(["https://discord.com/connections/playstation-stg/link", "https://discord.com/connections/playstation/link"]) };

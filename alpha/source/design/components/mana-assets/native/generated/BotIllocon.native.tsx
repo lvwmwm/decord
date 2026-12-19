@@ -1,48 +1,51 @@
-// Module ID: 19650
-// Function ID: 19651
+// Module ID: 19607
+// Function ID: 19608
 // Name: BotIllocon
-// Dependencies: [19, 21, 19651, 19652, 19653, 7052, 6051, 2]
-// Exports: BotIllocon
+// Dependencies: [19, 21, 19608, 19609, 19610, 7024, 6023, 2]
 
-// Module 19650 (BotIllocon)
+// Module 19607 (BotIllocon)
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 6051 */;
-import react_native from "react-native" /* 7052 */;
-import _modDef19651 from "module_19651" /* 19651 */;
-import _modDef19652 from "module_19652" /* 19652 */;
-import _modDef19653 from "module_19653" /* 19653 */;
+import FastImageDefault from "FastImage" /* 6023 */;
+import react_native from "react-native" /* 7024 */;
+import _modDef19608 from "module_19608" /* 19608 */;
+import _modDef19609 from "module_19609" /* 19609 */;
+import _modDef19610 from "module_19610" /* 19610 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
+class BotIllocon {
+  constructor(size) {
+    let accessibilityLabel;
+    let accessible;
+    let obj2;
+    let resizeMode;
+    let num = size.size;
+    ({ accessible, accessibilityLabel, resizeMode } = size);
+    if (num === undefined) {
+      num = 64;
+    }
+    const items = [num];
+    const memo = react.useMemo(() => {
+      size = { width: num, height: num, intrinsicWidth: 64, intrinsicHeight: 64 };
+      obj = react_native;
+      return obj.getAssetSizeStyle(size);
+    }, items);
+    obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode };
+    FastImageDefault;
+    obj2 = num(7024);
+    return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={resizeMode} />;
+  }
+}
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef19651 };
+let obj2 = { uri: _modDef19608 };
 obj[1] = obj2;
-obj[2] = { uri: _modDef19652 };
-({ uri: _modDef19652 });
-obj[3] = { uri: _modDef19653 };
-({ uri: _modDef19653 });
+obj[2] = { uri: _modDef19609 };
+({ uri: _modDef19609 });
+obj[3] = { uri: _modDef19610 };
+BotIllocon.asset = { kind: "illocon", width: 64, height: 64 };
+({ uri: _modDef19610 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/BotIllocon.native.tsx");
 
-export function BotIllocon(size) {
-  let accessibilityLabel;
-  let accessible;
-  let obj2;
-  let resizeMode;
-  let num = size.size;
-  ({ accessible, accessibilityLabel, resizeMode } = size);
-  if (num === undefined) {
-    num = 64;
-  }
-  const items = [num];
-  const memo = react.useMemo(() => {
-    size = { width: num, height: num, intrinsicWidth: 64, intrinsicHeight: 64 };
-    obj = react_native;
-    return obj.getAssetSizeStyle(size);
-  }, items);
-  obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode };
-  FastImageDefault;
-  obj2 = num(7052);
-  return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={resizeMode} />;
-}
+export { BotIllocon };

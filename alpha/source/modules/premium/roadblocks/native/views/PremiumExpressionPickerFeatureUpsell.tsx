@@ -1,19 +1,19 @@
-// Module ID: 11265
-// Function ID: 11266
+// Module ID: 11430
+// Function ID: 11431
 // Name: PremiumExpressionPickerFeatureUpsell
-// Dependencies: [19, 17, 21, 5327, 575, 1636, 7089, 1091, 1661, 11266, 2]
+// Dependencies: [19, 17, 21, 5299, 575, 1636, 7061, 1091, 1661, 11431, 2]
 // Exports: default
 
-// Module 11265 (PremiumExpressionPickerFeatureUpsell)
+// Module 11430 (PremiumExpressionPickerFeatureUpsell)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
 import _mod1661 from "module_1661" /* 1661 */;
-import useKeyboardIsOpenDefault from "useKeyboardIsOpen" /* 7089 */;
+import useKeyboardIsOpenDefault from "useKeyboardIsOpen" /* 7061 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let num, num2, tmp, tmp2, value;

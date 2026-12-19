@@ -1,18 +1,18 @@
-// Module ID: 18789
-// Function ID: 18790
+// Module ID: 18846
+// Function ID: 18847
 // Name: InlineCustomEmojiLayout
-// Dependencies: [17, 1503, 5855, 5894, 5876, 2]
+// Dependencies: [17, 1503, 5827, 5866, 5848, 2]
 // Exports: useInlineCustomEmojiLayout
 
-// Module 18789 (InlineCustomEmojiLayout)
+// Module 18846 (InlineCustomEmojiLayout)
 import react_native from "react-native" /* 17 */;
-import useFontScale from "useFontScale" /* 5876 */;
-import react_nativeDefault from "react-native" /* 5894 */;
+import useFontScale from "useFontScale" /* 5848 */;
+import react_nativeDefault from "react-native" /* 5866 */;
 import DimensionsStore from "DimensionsStore" /* 1503 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const Text_Text = tmp(5855);
+const Text_Text = tmp(5827);
 function getPixelRatio() {
   return PixelRatio.get();
 }

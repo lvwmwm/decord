@@ -1,15 +1,15 @@
-// Module ID: 9152
-// Function ID: 9153
+// Module ID: 9124
+// Function ID: 9125
 // Name: SlowmodeUtils
-// Dependencies: [5259, 1071, 504, 1114, 1088, 2177, 2]
+// Dependencies: [5231, 1071, 504, 1114, 1088, 2177, 2]
 // Exports: canBypassSlowmode, canBypassSlowmodeHelper, getSlowmodeDescription, getSlowmodeIndicatorText, getSlowmodeTooltipLabel, useCanBypassSlowmode
 
-// Module 9152 (SlowmodeUtils)
+// Module 9124 (SlowmodeUtils)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import intl4 from "intl" /* 1114 */;
 import _modDef2177 from "module_2177" /* 2177 */;
-import PermissionStore from "PermissionStore" /* 5259 */;
+import PermissionStore from "PermissionStore" /* 5231 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

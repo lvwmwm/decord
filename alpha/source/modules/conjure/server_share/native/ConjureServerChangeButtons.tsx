@@ -1,12 +1,12 @@
-// Module ID: 19713
-// Function ID: 19714
+// Module ID: 19670
+// Function ID: 19671
 // Name: ConjureServerChangeButtons
-// Dependencies: [19, 21, 19714, 5854, 5869, 19715, 19718, 5855, 2]
+// Dependencies: [19, 21, 19671, 5826, 5841, 19672, 19675, 5827, 2]
 // Exports: default
 
-// Module 19713 (ConjureServerChangeButtons)
-import openConjureMakePersonalAlertDefault from "openConjureMakePersonalAlert" /* 19715 */;
-import showConjureProjectServerSheetDefault from "showConjureProjectServerSheet" /* 19718 */;
+// Module 19670 (ConjureServerChangeButtons)
+import openConjureMakePersonalAlertDefault from "openConjureMakePersonalAlert" /* 19672 */;
+import showConjureProjectServerSheetDefault from "showConjureProjectServerSheet" /* 19675 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -30,7 +30,7 @@ export default function ConjureServerChangeButtons(projectId) {
   dependencyMap = undefined;
   action = undefined;
   const tmp = dependencyMap;
-  const iter = onReply(19714)(projectId, change);
+  const iter = onReply(19671)(projectId, change);
   ({ project: c2, action } = iter);
   let done = iter.done;
   const keep_label = change.keep_label;
@@ -52,7 +52,7 @@ export default function ConjureServerChangeButtons(projectId) {
   }
   if (null != done) {
     let tmp8 = null;
-    const Stack = projectId(5854).Stack;
+    const Stack = projectId(5826).Stack;
     const tmp6 = keep_label;
     if (tmp2) {
       let obj = {
@@ -76,7 +76,7 @@ export default function ConjureServerChangeButtons(projectId) {
             }
       };
       ({ label: obj.text, disabled: obj.disabled } = action);
-      tmp8 = action(tmp7(5869).Button, obj);
+      tmp8 = action(tmp7(5841).Button, obj);
     }
     const items = [tmp8, , ];
     let tmp10 = null;
@@ -94,7 +94,7 @@ export default function ConjureServerChangeButtons(projectId) {
                           return onReply(keep_label);
                         }
             };
-            tmp10 = action(tmp7(5869).Button, obj2);
+            tmp10 = action(tmp7(5841).Button, obj2);
           }
         }
       }
@@ -103,7 +103,7 @@ export default function ConjureServerChangeButtons(projectId) {
     let tmp12 = null;
     if (null != done) {
       const obj3 = { variant: "body-sm/normal", color: "text-muted", children: done };
-      tmp12 = action(tmp7(5855).Text, obj3);
+      tmp12 = action(tmp7(5827).Text, obj3);
     }
     const obj4 = { direction: "vertical", spacing: 8, children: items };
     items[2] = tmp12;

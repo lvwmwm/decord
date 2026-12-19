@@ -1,12 +1,12 @@
-// Module ID: 13091
-// Function ID: 13092
+// Module ID: 13163
+// Function ID: 13164
 // Name: useCheckpointCharacterPreloadedTextureNames
-// Dependencies: [32, 19, 6638, 13092, 2]
+// Dependencies: [32, 19, 6610, 13164, 2]
 // Exports: useCheckpointCharacterPreloadedTextureNames
 
-// Module 13091 (useCheckpointCharacterPreloadedTextureNames)
-import CheckpointNavigation from "CheckpointNavigation" /* 6638 */;
-import useCheckpointCharacterReferencedAssets from "useCheckpointCharacterReferencedAssets" /* 13092 */;
+// Module 13163 (useCheckpointCharacterPreloadedTextureNames)
+import CheckpointNavigation from "CheckpointNavigation" /* 6610 */;
+import useCheckpointCharacterReferencedAssets from "useCheckpointCharacterReferencedAssets" /* 13164 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

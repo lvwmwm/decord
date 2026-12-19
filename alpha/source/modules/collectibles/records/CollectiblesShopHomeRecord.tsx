@@ -1,15 +1,15 @@
-// Module ID: 8478
-// Function ID: 8479
+// Module ID: 8450
+// Function ID: 8451
 // Name: CollectiblesShopHomeRecord
-// Dependencies: [8451, 8479, 8480, 8481, 2]
+// Dependencies: [8423, 8451, 8452, 8453, 2]
 
-// Module 8478 (CollectiblesShopHomeRecord)
-import HeroBlockRecord2 from "HeroBlockRecord" /* 8479 */;
-import ShopBlockType from "ShopBlockType" /* 8480 */;
-import CollectiblesCategoryRecord from "CollectiblesCategoryRecord" /* 8451 */;
+// Module 8450 (CollectiblesShopHomeRecord)
+import HeroBlockRecord2 from "HeroBlockRecord" /* 8451 */;
+import ShopBlockType from "ShopBlockType" /* 8452 */;
+import CollectiblesCategoryRecord from "CollectiblesCategoryRecord" /* 8423 */;
 import size from "module_2" /* 2 */;
 
-const f96557 = (type) => {
+const f96454 = (type) => {
   let fromServerResult;
   const tmp = require;
   const tmp2 = dependencyMap;
@@ -21,17 +21,17 @@ const f96557 = (type) => {
   }
   return fromServerResult;
 };
-const f96558 = (item) => undefined !== item;
-const f96559 = (item) => CollectiblesCategoryRecord.fromServer(item);
+const f96455 = (item) => undefined !== item;
+const f96456 = (item) => CollectiblesCategoryRecord.fromServer(item);
 const HeroBlockRecord = HeroBlockRecord2.HeroBlockRecord;
 class CollectiblesShopHomeRecord {
   constructor(shop_blocks) {
     const obj = Object.create(new.target.prototype);
     shop_blocks = shop_blocks.shop_blocks;
-    const mapped = shop_blocks.map(f96557);
-    obj.shopBlocks = mapped.filter(f96558);
+    const mapped = shop_blocks.map(f96454);
+    obj.shopBlocks = mapped.filter(f96455);
     const categories = shop_blocks.categories;
-    obj.categories = categories.map(f96559);
+    obj.categories = categories.map(f96456);
     return obj;
   }
   static fromServer(shop_blocks) {
@@ -40,10 +40,10 @@ class CollectiblesShopHomeRecord {
       let tmp2 = shop_blocks;
       const obj = Object.create(tmp.prototype);
       shop_blocks = shop_blocks.shop_blocks;
-      const mapped = shop_blocks.map(f96557);
-      obj.shopBlocks = mapped.filter(f96558);
+      const mapped = shop_blocks.map(f96454);
+      obj.shopBlocks = mapped.filter(f96455);
       const categories = shop_blocks.categories;
-      obj.categories = categories.map(f96559);
+      obj.categories = categories.map(f96456);
       return obj;
     } else {
       throw new TypeError("Trying to call a non-function");

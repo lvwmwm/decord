@@ -1,26 +1,26 @@
-// Module ID: 20791
-// Function ID: 20792
+// Module ID: 20747
+// Function ID: 20748
 // Name: NewTermsModal
-// Dependencies: [5, 32, 19, 17, 5173, 1071, 21, 5327, 575, 7801, 1114, 6004, 1636, 6986, 5849, 7963, 5862, 1267, 5855, 5869, 12804, 9399, 2]
+// Dependencies: [5, 32, 19, 17, 5145, 1071, 21, 5299, 575, 7773, 1114, 5976, 1636, 6958, 5821, 7935, 5834, 1267, 5827, 5841, 12876, 9371, 2]
 // Exports: default
 
-// Module 20791 (NewTermsModal)
+// Module 20747 (NewTermsModal)
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1114 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
-import useTrackImpressionDefault from "useTrackImpression" /* 5862 */;
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 6004 */;
-import showSimpleActionSheet2 from "showSimpleActionSheet" /* 7801 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9399 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 12804 */;
+import useTrackImpressionDefault from "useTrackImpression" /* 5834 */;
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5976 */;
+import showSimpleActionSheet2 from "showSimpleActionSheet" /* 7773 */;
+import AssetRegistryDefault from "AssetRegistry" /* 9371 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 12876 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UserRequiredActionStore from "UserRequiredActionStore" /* 5173 */;
+import UserRequiredActionStore from "UserRequiredActionStore" /* 5145 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3, dependencyMap;
@@ -106,8 +106,8 @@ export default function NewTermsModal() {
   const bottom = rect.bottom;
   const memo = react.useMemo(() => action.getAction(), []);
   [first, importDefault] = react.useState(false);
-  let obj = memo(6986);
-  obj.useNavigatorBackPressHandler(memo(5849).BackPressHandler.minimize);
+  let obj = memo(6958);
+  obj.useNavigatorBackPressHandler(memo(5821).BackPressHandler.minimize);
   dependencyMap = react.useCallback(_asyncToGenerator(async (arg0, value) => {
     let closure_0;
     if (c3 === 2) {
@@ -120,7 +120,7 @@ export default function NewTermsModal() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -154,7 +154,7 @@ export default function NewTermsModal() {
           tmp = value;
           closure_129_1(tmp);
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp14) {
         c3 = 3;
@@ -175,36 +175,36 @@ export default function NewTermsModal() {
     const obj6 = { style: null, contentContainerStyle: null, onTouchStart: handleTouch, children: items1 };
     ({ scrollView: obj5.style, contentContainer: obj5.contentContainerStyle } = tmp);
     const obj7 = { maxFontSizeMultiplier: 2, variant: "heading-xxl/semibold", children: intl.string(memo(1114).t["7glvXu"]) };
-    const Text = tmp7(5855).Text;
+    const Text = tmp7(5827).Text;
     intl = tmp7(1114).intl;
     items1 = [closure_12(Text, obj7), , , , , , ];
     const obj8 = { variant: "body-md/normal", style: tmp.description, children: intl2.format(memo(1114).t.CN0Hvb, obj9) };
-    const Text2 = tmp7(5855).Text;
+    const Text2 = tmp7(5827).Text;
     intl2 = tmp7(1114).intl;
     obj9 = { url: constants.TERMS_SUMMARY };
     items1[1] = closure_12(Text2, obj8);
     const obj10 = { variant: "body-md/normal", children: intl3.format(memo(1114).t.iw0hFi, obj11) };
-    const Text3 = tmp7(5855).Text;
+    const Text3 = tmp7(5827).Text;
     intl3 = tmp7(1114).intl;
     obj11 = { url: constants.TERMS };
     items1[2] = closure_12(Text3, obj10);
     const obj12 = { variant: "body-md/normal", children: intl4.format(memo(1114).t["36klnD"], obj13) };
-    const Text4 = tmp7(5855).Text;
+    const Text4 = tmp7(5827).Text;
     intl4 = tmp7(1114).intl;
     obj13 = { url: constants.PAID_TERMS };
     items1[3] = closure_12(Text4, obj12);
     const obj14 = { variant: "body-md/normal", children: intl5.format(memo(1114).t.TquFBF, obj15) };
-    const Text5 = tmp7(5855).Text;
+    const Text5 = tmp7(5827).Text;
     intl5 = tmp7(1114).intl;
     obj15 = { url: constants.PRIVACY };
     items1[4] = closure_12(Text5, obj14);
     const obj16 = { variant: "body-md/normal", children: intl6.format(memo(1114).t.ia96Tb, obj17) };
-    const Text6 = tmp7(5855).Text;
+    const Text6 = tmp7(5827).Text;
     intl6 = tmp7(1114).intl;
     obj17 = { url: constants.GUIDELINES };
     items1[5] = closure_12(Text6, obj16);
     const obj18 = { variant: "body-md/normal", style: tmp.agreementDescription, children: intl7.string(memo(1114).t["+USXQE"]) };
-    const Text7 = tmp7(5855).Text;
+    const Text7 = tmp7(5827).Text;
     intl7 = tmp7(1114).intl;
     items1[6] = closure_12(Text7, obj18);
     items2 = [closure_13(closure_8, obj6), , ];
@@ -218,7 +218,7 @@ export default function NewTermsModal() {
         },
       text: intl8.string(memo(1114).t["+TBKL1"])
     };
-    Button = tmp7(5869).Button;
+    Button = tmp7(5841).Button;
     intl8 = tmp7(1114).intl;
     items2[1] = closure_12(closure_6, obj19);
     const obj21 = { style: items3, source: AssetRegistryDefault, color: tmp.navbarRight.tintColor, onPress: handleMoreActions, accessibilityRole: "button", accessibilityLabel: intl9.string(memo(1114).t["UKOtz+"]) };

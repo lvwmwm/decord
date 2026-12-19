@@ -1,14 +1,14 @@
-// Module ID: 12904
-// Function ID: 12905
+// Module ID: 12976
+// Function ID: 12977
 // Name: useIsChangingCustomizationRoute
-// Dependencies: [32, 19, 5328, 12879, 504, 6638, 2]
+// Dependencies: [32, 19, 5300, 12951, 504, 6610, 2]
 // Exports: default
 
-// Module 12904 (useIsChangingCustomizationRoute)
-import CheckpointTransitionConstants from "CheckpointTransitionConstants" /* 12879 */;
+// Module 12976 (useIsChangingCustomizationRoute)
+import CheckpointTransitionConstants from "CheckpointTransitionConstants" /* 12951 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5328 */;
+import AccessibilityStore from "AccessibilityStore" /* 5300 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -33,9 +33,9 @@ export default function useIsChangingCustomizationRoute(stepName) {
   dependencyMap = tmp9;
   const obj2 = react;
   if (stepName !== first) {
-    const tmpResult = tmp(6638);
+    const tmpResult = tmp(6610);
     const result = tmpResult.isCheckpointCustomizationRoute(first);
-    const tmpResult2 = tmp(6638);
+    const tmpResult2 = tmp(6610);
     const result1 = tmpResult2.isCheckpointCustomizationRoute(stepName);
     tmp6(stepName);
     const tmp13 = !stateFromStores && result && result1;

@@ -1,19 +1,19 @@
-// Module ID: 16161
-// Function ID: 16162
+// Module ID: 16218
+// Function ID: 16219
 // Name: conjureServerWidgetConsent
-// Dependencies: [5, 7953, 15157, 1391, 10941, 16162, 7957, 15162, 15165, 1114, 15164, 4462, 1245, 15272, 5972, 7998, 1383, 2]
+// Dependencies: [5, 7925, 10913, 1391, 10920, 16219, 7929, 10914, 10917, 1114, 10916, 4434, 1245, 15335, 5944, 7970, 1383, 2]
 // Exports: addOwnConjureWidgetToProfile, getConjureServerWidgetConsentRequest, isLoadedProfile, isTurningOnConjureServerWidget
 
-// Module 16161 (conjureServerWidgetConsent)
+// Module 16218 (conjureServerWidgetConsent)
 import intl2 from "intl" /* 1114 */;
 import URLUtilsDefault from "URLUtils" /* 1383 */;
-import UserWidgetLimits from "UserWidgetLimits" /* 15164 */;
-import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 15165 */;
+import UserWidgetLimits from "UserWidgetLimits" /* 10916 */;
+import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 10917 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserProfileStore from "UserProfileStore" /* 7953 */;
-import WidgetStore from "WidgetStore" /* 15157 */;
+import UserProfileStore from "UserProfileStore" /* 7925 */;
+import WidgetStore from "WidgetStore" /* 10913 */;
 import UserStore from "UserStore" /* 1391 */;
-import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 10941 */;
+import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 10920 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -34,7 +34,7 @@ let obj = function _exchangeConsentCode() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -71,7 +71,7 @@ let obj = function _exchangeConsentCode() {
             project_id = value;
             if (project_id.ok) {
               c4 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "+95" };
             } else {
               const _Error = Error;
               const _HermesInternal = HermesInternal;
@@ -120,7 +120,7 @@ obj = function _addConjureWidgetToProfile() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -233,7 +233,7 @@ obj = function _addOwnConjureWidgetToProfile() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -315,7 +315,7 @@ obj = function _exchangeAndAdd() {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c7;
@@ -402,7 +402,7 @@ obj = function _exchangeAndAdd() {
               } else {
                 closure_133_12(c4);
                 c9 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "+95" };
               }
             }
           } else if (5 === c8) {
@@ -457,7 +457,7 @@ obj = function _finishTurnOn() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c7;
@@ -502,7 +502,7 @@ obj = function _finishTurnOn() {
           closure_133_9.delete(closure_0);
         }
         c9 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       } catch (tmp28) {
         closure_6 = tmp28;
         if (0 === c7) {

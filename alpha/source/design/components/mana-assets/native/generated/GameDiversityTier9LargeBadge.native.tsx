@@ -1,51 +1,54 @@
-// Module ID: 16139
-// Function ID: 16140
+// Module ID: 16196
+// Function ID: 16197
 // Name: GameDiversityTier9LargeBadge
-// Dependencies: [19, 21, 16140, 16141, 16142, 7052, 6051, 2]
-// Exports: GameDiversityTier9LargeBadge
+// Dependencies: [19, 21, 16197, 16198, 16199, 7024, 6023, 2]
 
-// Module 16139 (GameDiversityTier9LargeBadge)
+// Module 16196 (GameDiversityTier9LargeBadge)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7052 */;
-import _modDef16140 from "module_16140" /* 16140 */;
-import _modDef16141 from "module_16141" /* 16141 */;
-import _modDef16142 from "module_16142" /* 16142 */;
+import react_native from "react-native" /* 7024 */;
+import _modDef16197 from "module_16197" /* 16197 */;
+import _modDef16198 from "module_16198" /* 16198 */;
+import _modDef16199 from "module_16199" /* 16199 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
+class GameDiversityTier9LargeBadge {
+  constructor(width) {
+    let accessibilityLabel;
+    let accessible;
+    let obj2;
+    let obj3;
+    let resizeMode;
+    width = width.width;
+    const height = width.height;
+    let num = width.scale;
+    ({ accessible, accessibilityLabel, resizeMode } = width);
+    if (num === undefined) {
+      num = 1;
+    }
+    const items = [width, height, num];
+    const memo = react.useMemo(() => {
+      size = { width, height, scale: num, intrinsicWidth: 156, intrinsicHeight: 100 };
+      obj = react_native;
+      return obj.getAssetSizeStyle(size);
+    }, items);
+    obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode: obj3.getAssetResizeMode(resizeMode) };
+    height(num[6]);
+    obj2 = width(num[5]);
+    obj3 = width(num[5]);
+    return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={obj3.getAssetResizeMode(resizeMode)} />;
+  }
+}
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef16140 };
+let obj2 = { uri: _modDef16197 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef16141 };
+let obj3 = { uri: _modDef16198 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef16142 };
-({ uri: _modDef16142 });
+obj[3] = { uri: _modDef16199 };
+GameDiversityTier9LargeBadge.asset = { kind: "illustration", width: 156, height: 100 };
+({ uri: _modDef16199 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/GameDiversityTier9LargeBadge.native.tsx");
 
-export function GameDiversityTier9LargeBadge(width) {
-  let accessibilityLabel;
-  let accessible;
-  let obj2;
-  let obj3;
-  let resizeMode;
-  width = width.width;
-  const height = width.height;
-  let num = width.scale;
-  ({ accessible, accessibilityLabel, resizeMode } = width);
-  if (num === undefined) {
-    num = 1;
-  }
-  const items = [width, height, num];
-  const memo = react.useMemo(() => {
-    size = { width, height, scale: num, intrinsicWidth: 156, intrinsicHeight: 100 };
-    obj = react_native;
-    return obj.getAssetSizeStyle(size);
-  }, items);
-  obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode: obj3.getAssetResizeMode(resizeMode) };
-  height(num[6]);
-  obj2 = width(num[5]);
-  obj3 = width(num[5]);
-  return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={obj3.getAssetResizeMode(resizeMode)} />;
-}
+export { GameDiversityTier9LargeBadge };

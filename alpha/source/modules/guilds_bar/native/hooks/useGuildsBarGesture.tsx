@@ -1,27 +1,27 @@
-// Module ID: 18890
-// Function ID: 18891
+// Module ID: 18947
+// Function ID: 18948
 // Name: useGuildsBarGesture
-// Dependencies: [5, 19, 17, 5191, 6192, 18891, 18888, 1661, 551, 5766, 5334, 12, 1245, 1114, 7538, 18574, 5846, 575, 5243, 13303, 1266, 6730, 5723, 10161, 1382, 1636, 5838, 18892, 18893, 10161, 17490, 7119, 1714, 2]
+// Dependencies: [5, 19, 17, 5163, 6164, 18948, 18945, 1661, 551, 5738, 5306, 12, 1245, 1114, 7510, 18631, 5818, 575, 5215, 13374, 1266, 6702, 5695, 10133, 1382, 1636, 5810, 18949, 18950, 10133, 17546, 7091, 1714, 2]
 // Exports: default
 
-// Module 18890 (useGuildsBarGesture)
+// Module 18947 (useGuildsBarGesture)
 import react_native from "react-native" /* 17 */;
 import intl15 from "intl" /* 1114 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import react_native2 from "react-native" /* 1266 */;
 import _mod1714 from "module_1714" /* 1714 */;
-import shared from "shared" /* 5334 */;
-import HapticUtils from "HapticUtils" /* 5766 */;
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5838 */;
-import SortedGuildStore2 from "SortedGuildStore" /* 6192 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7119 */;
-import FastList from "FastList" /* 7538 */;
-import ContextMenuState from "ContextMenuState" /* 10161 */;
+import shared from "shared" /* 5306 */;
+import HapticUtils from "HapticUtils" /* 5738 */;
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5810 */;
+import SortedGuildStore2 from "SortedGuildStore" /* 6164 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7091 */;
+import FastList from "FastList" /* 7510 */;
+import ContextMenuState from "ContextMenuState" /* 10133 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5191 */;
-import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18891 */;
-import GuildsBarConstants from "GuildsBarConstants" /* 18888 */;
+import GuildStore from "GuildStore" /* 5163 */;
+import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18948 */;
+import GuildsBarConstants from "GuildsBarConstants" /* 18945 */;
 import "module_1661";
 import module_1661_mod from "module_1661" /* 1661 */;
 import debounce from "debounce" /* 551 */;
@@ -285,7 +285,7 @@ function getItemAndNodeFromTouchEvent(arg0, arg1, fastListRef, map) {
             if (null != element) {
               tmp7 = element;
             }
-          } else if (tmp10(7538).FastListItemTypes.ITEM === type) {
+          } else if (tmp10(7510).FastListItemTypes.ITEM === type) {
             if (element.type !== GuildsNodeType.ROOT) {
               let tmp13 = element;
               if (element.type !== GuildsNodeType.FOLDER) {
@@ -594,7 +594,7 @@ export default function useGuildsBarGesture() {
                             const obj3 = { value, done: true };
                             return obj3;
                           } else {
-                            return { value: "JSON", done: null };
+                            return { value: "JSON", done: "+95" };
                           }
                         } else {
                           let c3;
@@ -631,7 +631,7 @@ export default function useGuildsBarGesture() {
                                 c3 = 0;
                               }
                               c0 = 3;
-                              return { value: "JSON", done: null };
+                              return { value: "JSON", done: "+95" };
                             }
                           } catch (tmp8) {
                             closure_2 = tmp8;
@@ -702,7 +702,7 @@ export default function useGuildsBarGesture() {
         const close = menu.requestClose(-1 === activeIndex.get());
       }
     }
-    setStateShallow({ dragSpecs: "resolve", overSpecs: "unicodeVersion" });
+    setStateShallow({ dragSpecs: "t", overSpecs: "formatToPlainString" });
     const value = gestureState.get();
     if (null != value.mode) {
       const obj10 = { mode: null };
@@ -904,7 +904,7 @@ export default function useGuildsBarGesture() {
         id1 = node.id;
       }
       if (id !== id1) {
-        const ContextMenuStore = tmp66(10161).ContextMenuStore;
+        const ContextMenuStore = tmp66(10133).ContextMenuStore;
         if (null != ContextMenuStore.getState().menu) {
           const tmp66Result = ContextMenuState;
           tmp66Result.hideContextMenu();

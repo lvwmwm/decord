@@ -1,15 +1,15 @@
-// Module ID: 9981
-// Function ID: 9982
+// Module ID: 9953
+// Function ID: 9954
 // Name: ContentImpressionTrackerHooks
-// Dependencies: [19, 9807, 6208, 504, 9857, 5996, 9982, 2]
+// Dependencies: [19, 9779, 6180, 504, 9829, 5968, 9954, 2]
 // Exports: useAdContentImpressionTrackerProps, useGetOptionalQuestImpressionId, useGetQuestImpressionId, useQuestImpression, useQuestImpressionId, useQuestImpressionRef, useQuestStatusChanged
 
-// Module 9981 (ContentImpressionTrackerHooks)
-import AdCreativeType from "AdCreativeType" /* 6208 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9857 */;
-import react2 from "react" /* 9982 */;
+// Module 9953 (ContentImpressionTrackerHooks)
+import AdCreativeType from "AdCreativeType" /* 6180 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9829 */;
+import react2 from "react" /* 9954 */;
 import react from "react" /* 19 */;
-import QuestStore from "QuestStore" /* 9807 */;
+import QuestStore from "QuestStore" /* 9779 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

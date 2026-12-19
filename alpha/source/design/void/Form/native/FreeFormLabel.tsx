@@ -1,12 +1,12 @@
-// Module ID: 7414
-// Function ID: 7415
+// Module ID: 7386
+// Function ID: 7387
 // Name: FreeFormLabel
-// Dependencies: [19, 21, 5855, 2]
+// Dependencies: [19, 21, 5827, 2]
 // Exports: default
 
-// Module 7414 (FreeFormLabel)
+// Module 7386 (FreeFormLabel)
 import Fragment from "Fragment" /* 21 */;
-import Text_Text from "Text/Text" /* 5855 */;
+import Text_Text from "Text/Text" /* 5827 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

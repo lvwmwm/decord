@@ -1,13 +1,13 @@
-// Module ID: 14192
-// Function ID: 14193
+// Module ID: 14260
+// Function ID: 14261
 // Name: PhoenixLaunchState
-// Dependencies: [5, 19, 3, 1261, 14193, 14194, 1266, 14195, 2]
+// Dependencies: [5, 19, 3, 1261, 14261, 14262, 1266, 14263, 2]
 // Exports: getPhoenixInstallState, resetPhoenixRollout, setShouldLaunchPhoenix, storePhoenixRollout, useIsPhoenixInstalled, useIsPhoenixRolloutForced, useShouldLaunchPhoenix
 
-// Module 14192 (PhoenixLaunchState)
+// Module 14260 (PhoenixLaunchState)
 import LoggerDefault from "Logger" /* 3 */;
-import react_nativeDefault from "react-native" /* 14193 */;
-import LaunchClient2 from "LaunchClient" /* 14194 */;
+import react_nativeDefault from "react-native" /* 14261 */;
+import LaunchClient2 from "LaunchClient" /* 14262 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import module_1261 from "module_1261" /* 1261 */;
@@ -45,7 +45,7 @@ let obj = function _getPhoenixLaunchNativeState() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -183,7 +183,7 @@ obj = function _readPhoenixLaunchState() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c3;
@@ -225,7 +225,7 @@ obj = function _readPhoenixLaunchState() {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp13) {
         closure_2 = tmp13;
@@ -277,7 +277,7 @@ obj = function _storeLaunchClient() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -352,7 +352,7 @@ obj = function _storePhoenixRollout() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -485,7 +485,7 @@ obj = function _resetPhoenixRollout() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -554,7 +554,7 @@ obj = function _setShouldLaunchPhoenix() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c4;
@@ -602,7 +602,7 @@ obj = function _setShouldLaunchPhoenix() {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp16) {
         closure_3 = tmp16;

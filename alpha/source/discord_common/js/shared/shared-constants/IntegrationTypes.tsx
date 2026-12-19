@@ -1,9 +1,9 @@
-// Module ID: 20843
-// Function ID: 20844
+// Module ID: 20799
+// Function ID: 20800
 // Name: IntegrationTypes
 // Dependencies: [2]
 
-// Module 20843 (IntegrationTypes)
+// Module 20799 (IntegrationTypes)
 import size from "module_2" /* 2 */;
 
 const obj = { SYNCABLE: new Set(["twitch", "youtube"]) };

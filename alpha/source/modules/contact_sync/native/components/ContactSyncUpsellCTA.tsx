@@ -1,18 +1,18 @@
-// Module ID: 15484
-// Function ID: 15485
+// Module ID: 15544
+// Function ID: 15545
 // Name: ContactSyncUpsellCTA
-// Dependencies: [19, 13888, 1071, 21, 5327, 575, 8348, 1259, 13885, 7801, 1114, 15485, 2]
+// Dependencies: [19, 13956, 1071, 21, 5299, 575, 8320, 1259, 13953, 7773, 1114, 15545, 2]
 
-// Module 15484 (ContactSyncUpsellCTA)
+// Module 15544 (ContactSyncUpsellCTA)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 13885 */;
-import ContactSyncPersistedStore from "ContactSyncPersistedStore" /* 13888 */;
-import AssetRegistryDefault from "AssetRegistry" /* 15485 */;
+import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 13953 */;
+import ContactSyncPersistedStore from "ContactSyncPersistedStore" /* 13956 */;
+import AssetRegistryDefault from "AssetRegistry" /* 15545 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -29,7 +29,7 @@ const memoResult = react.memo(function ContactSyncUpsellCTA(location) {
   const style = location.style;
   let tmp = closure_7();
   let items = [tmp.container, style];
-  const FormCTA = location(8348).FormCTA;
+  const FormCTA = location(8320).FormCTA;
   let intl = location(1114).intl;
   const intl2 = location(1114).intl;
   return <FormCTA onPress={function handleOpen() {

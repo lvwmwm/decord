@@ -1,18 +1,18 @@
-// Module ID: 21051
-// Function ID: 21052
+// Module ID: 21010
+// Function ID: 21011
 // Name: GameOrganizationCard
-// Dependencies: [19, 21, 575, 5327, 12381, 6954, 5854, 12384, 5855, 6051, 7776, 6909, 1114, 2704, 2]
+// Dependencies: [19, 21, 575, 5299, 12508, 6926, 5826, 12511, 5827, 6023, 7748, 6881, 1114, 2706, 2]
 // Exports: default
 
-// Module 21051 (GameOrganizationCard)
+// Module 21010 (GameOrganizationCard)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import FastImageDefault from "FastImage" /* 6051 */;
-import getGameOrganizationGameDisplay from "getGameOrganizationGameDisplay" /* 12381 */;
-import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12384 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import FastImageDefault from "FastImage" /* 6023 */;
+import getGameOrganizationGameDisplay from "getGameOrganizationGameDisplay" /* 12508 */;
+import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12511 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
 
 let c3;
@@ -61,14 +61,14 @@ export default function GameOrganizationCard(trailing) {
     iconURL = null;
   }
   const gameOrganizationGameIconURL = getGameOrganizationGameIconURL({ iconUrl: iconURL }, game, PX_16);
-  const Card = tmp4(6954).Card;
+  const Card = tmp4(6926).Card;
   const obj = { direction: "horizontal", align: "center", spacing: nativeDefault.space.PX_16, children: items };
-  const Stack = tmp4(5854).Stack;
+  const Stack = tmp4(5826).Stack;
   const obj2 = { iconUrl: gameOrganization.iconUrl, size: 64, borderRadius: nativeDefault.radii.md, fallback: "guild" };
   const tmp13 = GameOrganizationIconDefault;
   items = [_false(tmp13, obj2), , ];
   const obj3 = { spacing: nativeDefault.space.PX_4, style: tmp.details, children: items1 };
-  const Stack2 = tmp4(5854).Stack;
+  const Stack2 = tmp4(5826).Stack;
   items1 = [, , ];
   const obj4 = { variant: "body-md/semibold", color: "text-strong", children: gameOrganization.name };
   items1[0] = _false(Text_Text.Text, obj4);
@@ -76,13 +76,13 @@ export default function GameOrganizationCard(trailing) {
   if (null != name) {
     let tmp12Result2;
     const obj5 = { direction: "horizontal", align: "center", spacing: nativeDefault.space.PX_4, children: items2 };
-    const Stack3 = tmp4(5854).Stack;
+    const Stack3 = tmp4(5826).Stack;
     const tmp12Result = FastImageDefault;
     if (null != gameOrganizationGameIconURL) {
       tmp12Result2 = { uri: gameOrganizationGameIconURL };
       const obj6 = { uri: gameOrganizationGameIconURL };
     } else {
-      tmp12Result2 = tmp12(7776);
+      tmp12Result2 = tmp12(7748);
     }
     const obj7 = { source: tmp12Result2, style: tmp.gameIcon };
     items2 = [_false(tmp12Result, obj7), ];
@@ -94,16 +94,16 @@ export default function GameOrganizationCard(trailing) {
   let tmp11Result2 = null;
   if (null != memberCount) {
     const obj9 = { direction: "horizontal", align: "center", spacing: nativeDefault.space.PX_4, children: items3 };
-    const Stack4 = tmp4(5854).Stack;
+    const Stack4 = tmp4(5826).Stack;
     const obj10 = { size: "xxs", color: nativeDefault.colors.ICON_MUTED };
-    const GroupIcon = tmp4(6909).GroupIcon;
+    const GroupIcon = tmp4(6881).GroupIcon;
     items3 = [_false(GroupIcon, obj10), ];
     let formatToPlainStringResult = memberCount;
-    const Text = tmp4(5855).Text;
+    const Text = tmp4(5827).Text;
     if (null != maxMembers) {
       const intl = tmp4(1114).intl;
       const obj11 = { count: memberCount, max: maxMembers };
-      formatToPlainStringResult = intl.formatToPlainString(tmp12(2704).VuENGl, obj11);
+      formatToPlainStringResult = intl.formatToPlainString(tmp12(2706).VuENGl, obj11);
     }
     const obj12 = { variant: "body-sm/medium", color: "text-subtle", children: formatToPlainStringResult };
     items3[1] = _false(Text, obj12);

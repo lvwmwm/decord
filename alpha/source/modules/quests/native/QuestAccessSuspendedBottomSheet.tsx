@@ -1,36 +1,56 @@
-// Module ID: 17515
-// Function ID: 17516
+// Module ID: 17571
+// Function ID: 17572
 // Name: QuestAccessSuspendedBottomSheet
-// Dependencies: [19, 21, 5764, 17514, 12827, 10916, 1114, 5869, 2]
+// Dependencies: [19, 21, 5736, 17570, 12899, 10889, 1114, 5841, 2]
 // Exports: default
 
-// Module 17515 (QuestAccessSuspendedBottomSheet)
+// Module 17571 (QuestAccessSuspendedBottomSheet)
 import Fragment from "Fragment" /* 21 */;
-import intl4 from "intl" /* 1114 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
-import components_Button_Button from "components/Button/Button" /* 5869 */;
-import PromoSheet2 from "PromoSheet" /* 10916 */;
-import openAccountStanding from "openAccountStanding" /* 12827 */;
-import openQuestAccessSuspendedBottomSheet from "openQuestAccessSuspendedBottomSheet" /* 17514 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
+import openQuestAccessSuspendedBottomSheet from "openQuestAccessSuspendedBottomSheet" /* 17570 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
+let dependencyMap;
+
+let tmp2;
+const openAccountStanding = tmp2(12899);
 const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("modules/quests/native/QuestAccessSuspendedBottomSheet.tsx");
 
-export default function QuestAccessSuspendedBottomSheet() {
+export default function QuestAccessSuspendedBottomSheet(onClose) {
+  let closure_2;
   let intl3;
+  onClose = onClose.onClose;
+  const onNavigateAway = onClose.onNavigateAway;
+  dependencyMap = react.useRef(false);
+  const items = [onClose];
+  const effect = react.useEffect(() => {
+    let ref;
+    return () => {
+      if (!ref.current) {
+        if (onClose != null) {
+          tmp();
+        }
+      }
+    };
+  }, items);
+  const items1 = [onNavigateAway];
   const callback = react.useCallback(() => {
+    closure_2.current = true;
     const obj = ActionSheetActionCreatorsDefault;
     obj.hideActionSheet(openQuestAccessSuspendedBottomSheet.ACTION_SHEET_KEY);
-    const obj2 = openAccountStanding;
-    obj2.openAccountStanding();
-  }, []);
-  const PromoSheet = PromoSheet2.PromoSheet;
-  const intl = intl4.intl;
-  const intl2 = intl4.intl;
-  let obj2 = { grow: true, size: "lg", variant: "primary", text: intl3.string(intl4.t.hvVgAZ), onPress: callback };
-  const Button = components_Button_Button.Button;
-  intl3 = intl4.intl;
-  return <PromoSheet title={intl.string(intl4.t.WfwodX)} description={intl2.string(intl4.t.I27WXW)} actions={null} />;
+    if (onNavigateAway != null) {
+      onNavigateAway();
+    }
+    const tmp2Result = openAccountStanding;
+    tmp2Result.openAccountStanding();
+  }, items1);
+  const PromoSheet = onClose(10889).PromoSheet;
+  const intl = onClose(1114).intl;
+  const intl2 = onClose(1114).intl;
+  ({ grow: true, size: "lg", variant: "primary", text: intl3.string(onClose(1114).t.hvVgAZ), onPress: callback });
+  const Button = onClose(5841).Button;
+  intl3 = onClose(1114).intl;
+  return <PromoSheet title={intl.string(onClose(1114).t.WfwodX)} description={intl2.string(onClose(1114).t.I27WXW)} actions={null} />;
 };

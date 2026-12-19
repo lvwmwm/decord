@@ -1,40 +1,40 @@
-// Module ID: 16745
-// Function ID: 16746
+// Module ID: 16803
+// Function ID: 16804
 // Name: conjureAppPictureInPictureFrames
-// Dependencies: [2173, 5508, 1196, 15350, 5481, 5509, 16744, 7928, 16741, 16746, 7950, 504, 14043, 6046, 1114, 4462, 10018, 2]
+// Dependencies: [2173, 5480, 1196, 15415, 5453, 5481, 16802, 7900, 16799, 16804, 7922, 504, 14111, 6018, 1114, 4434, 9990, 2]
 // Exports: enterConjureAppPictureInPicture, exitConjureAppPictureInPicture, getFloatableFrames, getStrandedFloatingFrames, isConjureAppPictureInPictureInteractive, useConjureAppPictureInPictureFrameIds
 
-// Module 16745 (conjureAppPictureInPictureFrames)
+// Module 16803 (conjureAppPictureInPictureFrames)
 import get_initialized from "get initialized" /* 504 */;
 import intl2 from "intl" /* 1114 */;
-import _modDef4462 from "module_4462" /* 4462 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6046 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7928 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 10018 */;
-import closeFrameDefault from "closeFrame" /* 14043 */;
-import conjureBackgroundFrameRules from "conjureBackgroundFrameRules" /* 16741 */;
-import isConjureAppChannelFrameDefault from "isConjureAppChannelFrame" /* 16744 */;
+import _modDef4434 from "module_4434" /* 4434 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6018 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7900 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 9990 */;
+import closeFrameDefault from "closeFrame" /* 14111 */;
+import conjureBackgroundFrameRules from "conjureBackgroundFrameRules" /* 16799 */;
+import isConjureAppChannelFrameDefault from "isConjureAppChannelFrame" /* 16802 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;
-import FramesStore from "FramesStore" /* 5508 */;
+import FramesStore from "FramesStore" /* 5480 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
-import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 15350 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5481 */;
-import FramesConstants from "FramesConstants" /* 5509 */;
+import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 15415 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5453 */;
+import FramesConstants from "FramesConstants" /* 5481 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
 let metroRequire;
-const f113681 = (id) => id.id;
+const f113915 = (id) => id.id;
 function canFloat(id) {
   let tmp3;
   if (isConjureAppChannelFrameDefault(id)) {
     const obj = conjureBackgroundFrameRules;
     tmp3 = !obj.isBuilderPreviewFrame(id);
   } else {
-    tmp3 = tmp(16746)(id);
+    tmp3 = tmp(16804)(id);
   }
   if (tmp3) {
-    tmp3 = tmp(7950)(id, UnsyncedUserSettingsStore);
+    tmp3 = tmp(7922)(id, UnsyncedUserSettingsStore);
   }
   if (tmp3) {
     const mainFrame = FramesStore.getMainFrame();
@@ -52,10 +52,10 @@ function isConjureAppPictureInPictureFrame(frame) {
     const obj = conjureBackgroundFrameRules;
     tmp3 = !obj.isBuilderPreviewFrame(frame);
   } else {
-    tmp3 = tmp(16746)(frame);
+    tmp3 = tmp(16804)(frame);
   }
   if (tmp3) {
-    tmp3 = tmp(7950)(frame, UnsyncedUserSettingsStore);
+    tmp3 = tmp(7922)(frame, UnsyncedUserSettingsStore);
   }
   if (tmp3) {
     const mainFrame = FramesStore.getMainFrame();
@@ -78,7 +78,7 @@ function isConjureAppPictureInPictureFrame(frame) {
 function getConjureAppPictureInPictureFrameIds() {
   const allFrames = FramesStore.getAllFrames();
   const found = allFrames.filter(isConjureAppPictureInPictureFrame);
-  return found.map(f113681);
+  return found.map(f113915);
 }
 function closeToMakeRoom(arg0) {
   let intl;
@@ -99,7 +99,7 @@ function closeToMakeRoom(arg0) {
   }
   closeFrameDefault(arg0);
   if (null != tmp3) {
-    const obj = { text: intl.formatToPlainString(_modDef4462.jmMirO, obj2) };
+    const obj = { text: intl.formatToPlainString(_modDef4434.jmMirO, obj2) };
     const open = ToastActionCreatorsDefault.open;
     ToastActionCreatorsDefault;
     intl = intl2.intl;
@@ -182,10 +182,10 @@ export function enterConjureAppPictureInPicture(id) {
       const obj2 = conjureBackgroundFrameRules;
       tmp2 = !obj2.isBuilderPreviewFrame(frame);
     } else {
-      tmp2 = tmp13(16746)(frame);
+      tmp2 = tmp13(16804)(frame);
     }
     if (tmp2) {
-      tmp2 = tmp13(7950)(frame, UnsyncedUserSettingsStore);
+      tmp2 = tmp13(7922)(frame, UnsyncedUserSettingsStore);
     }
     if (tmp2) {
       const mainFrame = obj.getMainFrame();
@@ -200,7 +200,7 @@ export function enterConjureAppPictureInPicture(id) {
       if (!isConjureAppPictureInPictureFrame(frame)) {
         const allFrames = obj.getAllFrames();
         const found = allFrames.filter(tmp7);
-        const mapped = found.map(f113681);
+        const mapped = found.map(f113915);
         const _Math = Math;
         const substr = mapped.slice(0, Math.max(0, mapped.length - 2 + 1));
         const item = substr.forEach(closeToMakeRoom);

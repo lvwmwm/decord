@@ -1,12 +1,12 @@
-// Module ID: 9667
-// Function ID: 9668
+// Module ID: 9639
+// Function ID: 9640
 // Name: useOrderSigning
-// Dependencies: [5, 32, 19, 6081, 6088, 6010, 6131, 9668, 1114, 6132, 2]
+// Dependencies: [5, 32, 19, 6053, 6060, 5982, 6103, 9640, 1114, 6104, 2]
 // Exports: useOrderSigning
 
-// Module 9667 (useOrderSigning)
-import PaymentConstants from "PaymentConstants" /* 6081 */;
-import ClientBillingError2 from "ClientBillingError" /* 6088 */;
+// Module 9639 (useOrderSigning)
+import PaymentConstants from "PaymentConstants" /* 6053 */;
+import ClientBillingError2 from "ClientBillingError" /* 6060 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -90,7 +90,7 @@ export function useOrderSigning(order) {
           } else if (arg0 === 2) {
             return { value, done: true };
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } else {
           try {

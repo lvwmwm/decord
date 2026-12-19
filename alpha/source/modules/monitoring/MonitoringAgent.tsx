@@ -1,15 +1,15 @@
-// Module ID: 6091
-// Function ID: 6092
+// Module ID: 6063
+// Function ID: 6064
 // Name: MonitoringAgent
-// Dependencies: [1071, 1382, 6092, 6093, 17, 6094, 6095, 1288, 2]
+// Dependencies: [1071, 1382, 6064, 6065, 17, 6066, 6067, 1288, 2]
 
-// Module 6091 (MonitoringAgent)
+// Module 6063 (MonitoringAgent)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import react_native2 from "react-native" /* 6094 */;
-import MonitoringAgentUtils from "MonitoringAgentUtils" /* 6095 */;
+import react_native2 from "react-native" /* 6066 */;
+import MonitoringAgentUtils from "MonitoringAgentUtils" /* 6067 */;
 import size from "module_2" /* 2 */;
 
 let obj;
@@ -57,10 +57,10 @@ class MonitoringAgent {
       const _HermesInternal = HermesInternal;
       tags1.push("platform:" + str);
     }
-    const CurrentReleaseChannel = tmp(6092).CurrentReleaseChannel;
+    const CurrentReleaseChannel = tmp(6064).CurrentReleaseChannel;
     let tmp9 = null;
     if (null != CurrentReleaseChannel) {
-      const ALL = tmp(6093).ReleaseChannelsSets.ALL;
+      const ALL = tmp(6065).ReleaseChannelsSets.ALL;
       tmp9 = null;
       if (ALL.has(CurrentReleaseChannel)) {
         tmp9 = CurrentReleaseChannel;
@@ -113,7 +113,7 @@ class MonitoringAgent {
       HermesBuiltin.arraySpread(items, self._metrics, 0);
       const HTTP = HTTPUtils.HTTP;
       const request = { url: Endpoints.METRICS_V2, body, retries: 1, rejectWithError: true };
-      body = { metrics: items, client_info: { built_at: "1797607372649", build_number: "36020700000000" } };
+      body = { metrics: items, client_info: { built_at: "1797661533806", build_number: "36020800000000" } };
       const postResult = HTTP.post(request);
       postResult.catch(() => {
         if (self._metrics.length + items.length < 100) {

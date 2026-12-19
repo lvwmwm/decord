@@ -1,14 +1,14 @@
-// Module ID: 18904
-// Function ID: 18905
+// Module ID: 18961
+// Function ID: 18962
 // Name: computeGuildsBarCutout
-// Dependencies: [17, 18888, 1189, 8943, 2]
+// Dependencies: [17, 18945, 1189, 8915, 2]
 // Exports: default
 
-// Module 18904 (computeGuildsBarCutout)
+// Module 18961 (computeGuildsBarCutout)
 import react_native from "react-native" /* 17 */;
 import native from "native" /* 1189 */;
-import ClipView from "ClipView" /* 8943 */;
-import GuildsBarConstants from "GuildsBarConstants" /* 18888 */;
+import ClipView from "ClipView" /* 8915 */;
+import GuildsBarConstants from "GuildsBarConstants" /* 18945 */;
 import size_mod from "module_2" /* 2 */;
 
 const PixelRatio = react_native.PixelRatio;

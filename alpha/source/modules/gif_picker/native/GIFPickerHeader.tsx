@@ -1,22 +1,22 @@
-// Module ID: 11321
-// Function ID: 11322
+// Module ID: 11486
+// Function ID: 11487
 // Name: GIFPickerHeader
-// Dependencies: [32, 19, 17, 1071, 21, 5327, 575, 11316, 7086, 1661, 5881, 6791, 8201, 7518, 1114, 7516, 11312, 6961, 11322, 5855, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5299, 575, 11481, 7058, 1661, 5853, 6763, 8173, 7490, 1114, 7488, 11477, 6933, 11487, 5827, 2]
 
-// Module 11321 (GIFPickerHeader)
+// Module 11486 (GIFPickerHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl6 from "intl" /* 1114 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import timing_timing from "timing/timing" /* 5881 */;
-import InputTypes from "InputTypes" /* 7086 */;
-import GifProvider from "GifProvider" /* 11312 */;
-import gif_picker_GIFPickerUtils from "gif_picker/GIFPickerUtils" /* 11316 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import timing_timing from "timing/timing" /* 5853 */;
+import InputTypes from "InputTypes" /* 7058 */;
+import GifProvider from "GifProvider" /* 11477 */;
+import gif_picker_GIFPickerUtils from "gif_picker/GIFPickerUtils" /* 11481 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -28,7 +28,7 @@ let obj2;
 let obj3;
 let obj4;
 let tmp2;
-const timingPresets = tmp2(6791);
+const timingPresets = tmp2(6763);
 function FavoritesSearch(onQueryChange) {
   let IconButton;
   let accessibilityElementsHidden;
@@ -206,11 +206,11 @@ const memoResult = react.memo(function GIFPickerHeader(arg0) {
   const obj2 = { style: tmp.container, children: tmp12Result };
   if (categoryType === GIFPickerResultTypes.SEARCH) {
     const obj3 = { size: "md", onChange: onQueryChange, placeholder: searchPlaceholder, onClear: onQueryClear, ref: searchInputRef, round: true };
-    tmp12Result = tmp7(tmp2(7516).SearchBar, obj3);
+    tmp12Result = tmp7(tmp2(7488).SearchBar, obj3);
   } else {
     const obj4 = { style: tmp.headerContainer, children: items1 };
     const obj5 = { style: tmp.header, accessibilityRole: "button", onPress: onQueryClear, accessibilityLabel: "" + stringResult + ", " + formatToPlainString(UTypEu, obj6), children: items };
-    const PressableOpacity = tmp2(6961).PressableOpacity;
+    const PressableOpacity = tmp2(6933).PressableOpacity;
     const intl4 = tmp2(1114).intl;
     formatToPlainString = intl4.formatToPlainString;
     obj6 = { destination: intl5.string(intl6.t.ffgJrs) };
@@ -218,7 +218,7 @@ const memoResult = react.memo(function GIFPickerHeader(arg0) {
     intl5 = tmp2(1114).intl;
     const _HermesInternal = HermesInternal;
     const obj7 = { color: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE, size: "sm" };
-    const ChevronLargeLeftIcon = tmp2(11322).ChevronLargeLeftIcon;
+    const ChevronLargeLeftIcon = tmp2(11487).ChevronLargeLeftIcon;
     items = [metroImportDefault(ChevronLargeLeftIcon, obj7), ];
     const obj8 = { variant: "body-sm/semibold", color: "text-default", maxFontSizeMultiplier: 2, children: stringResult };
     items[1] = metroImportDefault(Text_Text.Text, obj8);

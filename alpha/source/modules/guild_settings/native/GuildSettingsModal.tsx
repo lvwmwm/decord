@@ -1,21 +1,21 @@
-// Module ID: 20792
-// Function ID: 20793
+// Module ID: 20748
+// Function ID: 20749
 // Name: GuildSettingsModal
-// Dependencies: [32, 19, 5191, 9357, 1071, 21, 18694, 9356, 1267, 1114, 6980, 20793, 20805, 20814, 20815, 20834, 20853, 20858, 20871, 20885, 20900, 20913, 20928, 20930, 20085, 20097, 20938, 20942, 20943, 20974, 20975, 20976, 20099, 18695, 20977, 20978, 20998, 21019, 2706, 21023, 21061, 21064, 21067, 12753, 12767, 12774, 21068, 21076, 21077, 21102, 21124, 21190, 21191, 21205, 21242, 21245, 21246, 21249, 21257, 21258, 1636, 6814, 504, 7464, 2]
+// Dependencies: [32, 19, 5163, 9329, 1071, 21, 18751, 9328, 1267, 1114, 6952, 20749, 20761, 20770, 20771, 20790, 20809, 20814, 20827, 20841, 20856, 20869, 20884, 20886, 20042, 20054, 20894, 20898, 20899, 20930, 20931, 20932, 20056, 18752, 20933, 20934, 20957, 20978, 2708, 20982, 21020, 21023, 21026, 12827, 12840, 12846, 21027, 21035, 21036, 21061, 21083, 21149, 21150, 21164, 21201, 21204, 21205, 21208, 21216, 21217, 1636, 6786, 504, 7436, 2]
 // Exports: default
 
-// Module 20792 (GuildSettingsModal)
+// Module 20748 (GuildSettingsModal)
 import Fragment from "Fragment" /* 21 */;
 import intl47 from "intl" /* 1114 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
-import _modDef2706 from "module_2706" /* 2706 */;
-import NavigatorHeader from "NavigatorHeader" /* 6980 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9356 */;
-import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 18694 */;
+import _modDef2708 from "module_2708" /* 2708 */;
+import NavigatorHeader from "NavigatorHeader" /* 6952 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9328 */;
+import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 18751 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5191 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9357 */;
+import GuildStore from "GuildStore" /* 5163 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9329 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -476,7 +476,7 @@ export default function GuildSettingsModal() {
       const LINKED_GAME_ORGANIZATION = metroImportDefault.LINKED_GAME_ORGANIZATION;
       const obj33 = {
         impressionName: discord_common_AnalyticsUtils.ImpressionNames.GUILD_SETTINGS_LINKED_GAME_ORGANIZATION,
-        title: intl29.string(_modDef2706["81y3Y1"]),
+        title: intl29.string(_modDef2708["81y3Y1"]),
         render() {
             obj = {};
             const tmp = closure_2_1(stateFromStores[39]);

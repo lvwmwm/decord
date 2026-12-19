@@ -1,20 +1,20 @@
-// Module ID: 14151
-// Function ID: 14152
+// Module ID: 14219
+// Function ID: 14220
 // Name: PremiumGiftDMPurchaseSuccess
-// Dependencies: [19, 17, 21, 5327, 575, 10588, 1508, 10586, 5869, 1114, 2964, 10688, 5855, 2]
+// Dependencies: [19, 17, 21, 5299, 575, 10561, 1508, 10559, 5841, 1114, 2934, 10661, 5827, 2]
 // Exports: PremiumGiftDMSuccessActions, default
 
-// Module 14151 (PremiumGiftDMPurchaseSuccess)
+// Module 14219 (PremiumGiftDMPurchaseSuccess)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import PremiumGiftModal from "PremiumGiftModal" /* 10586 */;
-import NativeGiftContext from "NativeGiftContext" /* 10588 */;
-import PremiumGiftBackgroundAnimationDefault from "PremiumGiftBackgroundAnimation" /* 10688 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import PremiumGiftModal from "PremiumGiftModal" /* 10559 */;
+import NativeGiftContext from "NativeGiftContext" /* 10561 */;
+import PremiumGiftBackgroundAnimationDefault from "PremiumGiftBackgroundAnimation" /* 10661 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let navigation;

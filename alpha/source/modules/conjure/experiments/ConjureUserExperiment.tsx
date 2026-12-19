@@ -1,10 +1,10 @@
-// Module ID: 5721
-// Function ID: 5722
+// Module ID: 5693
+// Function ID: 5694
 // Name: ConjureUserExperiment
 // Dependencies: [1455, 2]
 // Exports: isConjureUserEnabled
 
-// Module 5721 (ConjureUserExperiment)
+// Module 5693 (ConjureUserExperiment)
 import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 

@@ -1,9 +1,9 @@
-// Module ID: 6847
-// Function ID: 6848
+// Module ID: 6819
+// Function ID: 6820
 // Name: MarkupListRule
 // Dependencies: [2076, 38, 2]
 
-// Module 6847 (MarkupListRule)
+// Module 6819 (MarkupListRule)
 import _modDef38 from "module_38" /* 38 */;
 import _modDef2076 from "module_2076" /* 2076 */;
 import size from "module_2" /* 2 */;

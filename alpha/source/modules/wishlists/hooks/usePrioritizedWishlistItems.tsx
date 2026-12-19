@@ -1,16 +1,16 @@
-// Module ID: 16219
-// Function ID: 16220
+// Module ID: 16276
+// Function ID: 16277
 // Name: usePrioritizedWishlistItems
-// Dependencies: [32, 19, 8922, 2]
+// Dependencies: [32, 19, 8894, 2]
 // Exports: default, doesWishlistReorderChangePreview, prioritizeSoonToUnpublishWishlistItems
 
-// Module 16219 (usePrioritizedWishlistItems)
-import WishlistShopUnpublishUtils from "WishlistShopUnpublishUtils" /* 8922 */;
+// Module 16276 (usePrioritizedWishlistItems)
+import WishlistShopUnpublishUtils from "WishlistShopUnpublishUtils" /* 8894 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
-const f112915 = (deadline, deadline2) => {
+const f113149 = (deadline, deadline2) => {
   let diff = deadline.deadline - deadline2.deadline;
   if (0 === diff) {
     diff = deadline.index - deadline2.index;
@@ -182,7 +182,7 @@ export default function usePrioritizedWishlistItems(arg0, arg1) {
         }
         items1.push(shopUnpublishedAt);
       });
-      const sorted = items.sort(f112915);
+      const sorted = items.sort(f113149);
       const items2 = [];
       let tmp7 = items2;
       let tmp8 = items2;
@@ -236,7 +236,7 @@ export function prioritizeSoonToUnpublishWishlistItems(arr) {
     }
     items1.push(shopUnpublishedAt);
   });
-  const sorted = items.sort(f112915);
+  const sorted = items.sort(f113149);
   const items2 = [...items1];
   return items2;
 }

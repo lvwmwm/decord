@@ -1,9 +1,9 @@
-// Module ID: 6689
-// Function ID: 6690
+// Module ID: 6661
+// Function ID: 6662
 // Name: NativePermissionActionCreators
 // Dependencies: [572, 2]
 
-// Module 6689 (NativePermissionActionCreators)
+// Module 6661 (NativePermissionActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

@@ -1,13 +1,13 @@
-// Module ID: 16748
-// Function ID: 16749
+// Module ID: 16806
+// Function ID: 16807
 // Name: userPopout
-// Dependencies: [6013, 1071, 16664, 16716, 2]
+// Dependencies: [5985, 1071, 16722, 16774, 2]
 
-// Module 16748 (userPopout)
+// Module 16806 (userPopout)
 import Constants from "Constants" /* 1071 */;
-import Constants2 from "Constants" /* 6013 */;
-import commands_userProfile from "commands/userProfile" /* 16716 */;
-import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16664 */;
+import Constants2 from "Constants" /* 5985 */;
+import commands_userProfile from "commands/userProfile" /* 16774 */;
+import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16722 */;
 import size from "module_2" /* 2 */;
 
 const RPC_EMBEDDED_APP_SCOPE = Constants2.RPC_EMBEDDED_APP_SCOPE;

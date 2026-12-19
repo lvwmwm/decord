@@ -1,12 +1,12 @@
-// Module ID: 19448
-// Function ID: 19449
+// Module ID: 11153
+// Function ID: 11154
 // Name: ConjureEffortTiers
-// Dependencies: [109, 19449, 1114, 4462, 2]
+// Dependencies: [109, 11154, 1114, 4434, 2]
 // Exports: conjureCanPickModel, conjureCeilingSupportsFast, conjureNormalizeFast, conjurePickTierModel, conjureTierDescription, conjureTierLabel, conjureTierModel, conjureWithTier
 
-// Module 19448 (ConjureEffortTiers)
-import _modDef4462 from "module_4462" /* 4462 */;
-import ConjureModelLabels from "ConjureModelLabels" /* 19449 */;
+// Module 11153 (ConjureEffortTiers)
+import _modDef4434 from "module_4434" /* 4434 */;
+import ConjureModelLabels from "ConjureModelLabels" /* 11154 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import size from "module_2" /* 2 */;
 
@@ -14,7 +14,7 @@ let tmp2;
 const intl2 = tmp2(1114);
 let closure_2 = ["thinking"];
 let closure_3 = ["fast"];
-let obj = { simple: _modDef4462.Mqb8mc, balanced: _modDef4462.zCZfA6, complex: _modDef4462["8l2atm"] };
+let obj = { simple: _modDef4434.Mqb8mc, balanced: _modDef4434.zCZfA6, complex: _modDef4434["8l2atm"] };
 const result = size.fileFinishedImporting("modules/conjure/model_settings/ConjureEffortTiers.tsx");
 
 export function conjureTierLabel(value) {

@@ -1,17 +1,17 @@
-// Module ID: 8693
-// Function ID: 8694
+// Module ID: 8665
+// Function ID: 8666
 // Name: renderMessageMarkup
-// Dependencies: [8694, 6819, 2]
+// Dependencies: [8666, 6791, 2]
 // Exports: default, getInitialParserStateFromMessage, renderAutomodMessageMarkup, renderAutomodMessageMarkupToAST, renderMessageContentMarkup, renderMessageMarkupToAST, renderMessageMarkupToASTWithParser, renderMessageMarkupWithParser
 
-// Module 8693 (renderMessageMarkup)
-import MarkupUtilsDefault from "MarkupUtils" /* 6819 */;
-import MarkupPostProcessors from "MarkupPostProcessors" /* 8694 */;
+// Module 8665 (renderMessageMarkup)
+import MarkupUtilsDefault from "MarkupUtils" /* 6791 */;
+import MarkupPostProcessors from "MarkupPostProcessors" /* 8666 */;
 import size from "module_2" /* 2 */;
 
 let hasSpoilerEmbeds;
 
-const f96757 = (arg0) => {
+const f96654 = (arg0) => {
   let tmp = arg0;
   if (!Array.isArray(arg0)) {
     const items = [arg0];
@@ -157,9 +157,9 @@ export function renderMessageContentMarkup(notifCenterV2MessagePreviewParser, gu
 }
 export function renderAutomodMessageMarkup(arg0, highlightWord, channelId) {
   const obj = { allowLinks: false, allowDevLinks: false, allowEmojiLinks: false, allowGameMentions: false, mentionChannels: [], soundboardSounds: [], formatInline: false, noStyleAndInteraction: false, allowHeading: false, allowList: false, disableAutoBlockNewlines: true, highlightWord, disableAnimatedEmoji: false, channelId, muted: false };
-  return MarkupUtilsDefault.parseAutoModerationSystemMessage(arg0, true, obj, f96757);
+  return MarkupUtilsDefault.parseAutoModerationSystemMessage(arg0, true, obj, f96654);
 }
 export function renderAutomodMessageMarkupToAST(arg0, highlightWord, channelId) {
   const obj = { allowLinks: false, allowDevLinks: false, allowEmojiLinks: false, allowGameMentions: false, mentionChannels: [], soundboardSounds: [], formatInline: false, noStyleAndInteraction: false, allowHeading: false, allowList: false, disableAutoBlockNewlines: true, highlightWord, disableAnimatedEmoji: false, channelId, muted: false };
-  return MarkupUtilsDefault.parseAutoModerationSystemMessageToAST(arg0, true, obj, f96757);
+  return MarkupUtilsDefault.parseAutoModerationSystemMessageToAST(arg0, true, obj, f96654);
 }

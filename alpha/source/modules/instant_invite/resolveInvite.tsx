@@ -1,21 +1,21 @@
-// Module ID: 15310
-// Function ID: 15311
+// Module ID: 15373
+// Function ID: 15374
 // Name: resolveInvite
-// Dependencies: [502, 5191, 5967, 1071, 5968, 5965, 5955, 1259, 15311, 5702, 1267, 5190, 13972, 1288, 2]
+// Dependencies: [502, 5163, 5939, 1071, 5940, 5937, 5927, 1259, 15374, 5674, 1267, 5162, 14040, 1288, 2]
 // Exports: default
 
-// Module 15310 (resolveInvite)
+// Module 15373 (resolveInvite)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import TypeUtils from "TypeUtils" /* 5190 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5702 */;
-import InviteTypeUtils from "InviteTypeUtils" /* 5965 */;
-import Constants2 from "Constants" /* 5967 */;
-import InviteTargetTypes from "InviteTargetTypes" /* 5968 */;
-import InviteErrorUtils from "InviteErrorUtils" /* 13972 */;
-import inviteLookupCooldown from "inviteLookupCooldown" /* 15311 */;
+import TypeUtils from "TypeUtils" /* 5162 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5674 */;
+import InviteTypeUtils from "InviteTypeUtils" /* 5937 */;
+import Constants2 from "Constants" /* 5939 */;
+import InviteTargetTypes from "InviteTargetTypes" /* 5940 */;
+import InviteErrorUtils from "InviteErrorUtils" /* 14040 */;
+import inviteLookupCooldown from "inviteLookupCooldown" /* 15374 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildStore from "GuildStore" /* 5191 */;
+import GuildStore from "GuildStore" /* 5163 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -90,7 +90,7 @@ export default function resolveInvite(code, _location, inviteInstanceId) {
     if (true === prop) {
       const _Date = Date;
       const timestamp = Date.now();
-      tmp(15311);
+      tmp(15374);
     }
     const value = map.get(code);
     const obj4 = map;
@@ -187,7 +187,7 @@ export default function resolveInvite(code, _location, inviteInstanceId) {
         trackedActionData: obj8,
         rejectWithError: false
       };
-      const get = tmp4(5702).get;
+      const get = tmp4(5674).get;
       TrackedHTTPUtilsDefault;
       prop1 = undefined;
       if (inviteInstanceId != null) {

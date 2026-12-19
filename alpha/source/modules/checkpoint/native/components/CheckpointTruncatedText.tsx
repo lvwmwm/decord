@@ -1,12 +1,12 @@
-// Module ID: 13142
-// Function ID: 13143
+// Module ID: 13214
+// Function ID: 13215
 // Name: CheckpointTruncatedText
-// Dependencies: [32, 19, 17, 21, 6046, 5855, 2]
+// Dependencies: [32, 19, 17, 21, 6018, 5827, 2]
 // Exports: default
 
-// Module 13142 (CheckpointTruncatedText)
-import Text_Text from "Text/Text" /* 5855 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6046 */;
+// Module 13214 (CheckpointTruncatedText)
+import Text_Text from "Text/Text" /* 5827 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6018 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

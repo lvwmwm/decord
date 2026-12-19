@@ -1,12 +1,12 @@
-// Module ID: 6698
-// Function ID: 6699
+// Module ID: 6670
+// Function ID: 6671
 // Name: ImageConversionDecision
-// Dependencies: [1382, 6699, 2]
+// Dependencies: [1382, 6671, 2]
 // Exports: isHeicUTI, isPhotoKitAsset, shouldConvertToJPG, shouldForceConvertToJPG
 
-// Module 6698 (ImageConversionDecision)
+// Module 6670 (ImageConversionDecision)
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import IosImageTypesManagerDefault from "IosImageTypesManager" /* 6699 */;
+import IosImageTypesManagerDefault from "IosImageTypesManager" /* 6671 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/media_uploads/native/ImageConversionDecision.tsx");
@@ -91,7 +91,7 @@ export function shouldConvertToJPG(c0, c1, c2, c4, c7) {
             if (obj2.isExtensionAnimated(formatted)) {
               return false;
             } else {
-              const tmp14Result = tmp14(6699);
+              const tmp14Result = tmp14(6671);
               const supportedExtensions = tmp14Result.getSupportedExtensions();
               if (null !== supportedExtensions) {
                 if (supportedExtensions.has(formatted)) {

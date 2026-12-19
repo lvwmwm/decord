@@ -1,10 +1,10 @@
-// Module ID: 13562
-// Function ID: 13563
+// Module ID: 13633
+// Function ID: 13634
 // Name: DiceRollUtils
 // Dependencies: [1114, 2]
 // Exports: getBarText
 
-// Module 13562 (DiceRollUtils)
+// Module 13633 (DiceRollUtils)
 import intl3 from "intl" /* 1114 */;
 import size from "module_2" /* 2 */;
 

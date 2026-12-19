@@ -1,11 +1,11 @@
-// Module ID: 8508
-// Function ID: 8509
+// Module ID: 8480
+// Function ID: 8481
 // Name: useSubscriptionParentalConsentEnabled
-// Dependencies: [8509, 2]
+// Dependencies: [8481, 2]
 // Exports: default
 
-// Module 8508 (useSubscriptionParentalConsentEnabled)
-import SubscriptionParentalConsentExperimentDefault from "SubscriptionParentalConsentExperiment" /* 8509 */;
+// Module 8480 (useSubscriptionParentalConsentEnabled)
+import SubscriptionParentalConsentExperimentDefault from "SubscriptionParentalConsentExperiment" /* 8481 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/parent_tools/hooks/useSubscriptionParentalConsentEnabled.tsx");

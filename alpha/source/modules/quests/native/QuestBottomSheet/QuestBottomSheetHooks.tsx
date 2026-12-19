@@ -1,17 +1,17 @@
-// Module ID: 17521
-// Function ID: 17522
+// Module ID: 17578
+// Function ID: 17579
 // Name: QuestBottomSheetHooks
-// Dependencies: [5, 19, 6201, 17490, 17516, 5764, 9981, 17522, 9845, 9947, 6208, 9857, 6204, 2]
+// Dependencies: [5, 19, 6173, 17546, 17572, 5736, 9953, 17579, 9817, 9919, 6180, 9829, 6176, 2]
 // Exports: useMobileActivityPressHandler, useWatchTaskPressHandler
 
-// Module 17521 (QuestBottomSheetHooks)
-import QuestConstants from "QuestConstants" /* 6201 */;
-import QuestTypes from "QuestTypes" /* 6204 */;
-import AdCreativeType from "AdCreativeType" /* 6208 */;
-import captureAdUserAction2 from "captureAdUserAction" /* 9845 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9857 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9947 */;
-import openVideoQuestModalDefault from "openVideoQuestModal" /* 17522 */;
+// Module 17578 (QuestBottomSheetHooks)
+import QuestConstants from "QuestConstants" /* 6173 */;
+import QuestTypes from "QuestTypes" /* 6176 */;
+import AdCreativeType from "AdCreativeType" /* 6180 */;
+import captureAdUserAction2 from "captureAdUserAction" /* 9817 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9829 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9919 */;
+import openVideoQuestModalDefault from "openVideoQuestModal" /* 17579 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -103,7 +103,7 @@ export function useMobileActivityPressHandler(questId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -146,7 +146,7 @@ export function useMobileActivityPressHandler(questId) {
           }
           captureAdUserAction(obj6);
           launchMobileActivity = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp11) {
         launchMobileActivity = 3;

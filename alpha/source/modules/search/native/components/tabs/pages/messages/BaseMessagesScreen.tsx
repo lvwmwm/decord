@@ -1,20 +1,20 @@
-// Module ID: 19927
-// Function ID: 19928
+// Module ID: 19884
+// Function ID: 19885
 // Name: BaseMessagesScreen
-// Dependencies: [19, 8407, 12086, 9216, 9215, 21, 12093, 504, 12079, 19916, 12076, 19928, 12094, 19929, 12071, 19930, 19931, 19914, 19858, 2]
+// Dependencies: [19, 8379, 12239, 9188, 9187, 21, 12246, 504, 12232, 19873, 12229, 19885, 12247, 19886, 12224, 19887, 19888, 19871, 19815, 2]
 // Exports: default, trackMessageItemPress
 
-// Module 19927 (BaseMessagesScreen)
+// Module 19884 (BaseMessagesScreen)
 import Fragment from "Fragment" /* 21 */;
-import TrackingConstants from "TrackingConstants" /* 9215 */;
-import SearchConstants from "SearchConstants" /* 9216 */;
-import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 12071 */;
-import SearchUtils from "SearchUtils" /* 12079 */;
-import TrackingDefault from "Tracking" /* 12093 */;
-import SearchHistoricalIndexingHeaderDefault from "SearchHistoricalIndexingHeader" /* 19930 */;
+import TrackingConstants from "TrackingConstants" /* 9187 */;
+import SearchConstants from "SearchConstants" /* 9188 */;
+import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 12224 */;
+import SearchUtils from "SearchUtils" /* 12232 */;
+import TrackingDefault from "Tracking" /* 12246 */;
+import SearchHistoricalIndexingHeaderDefault from "SearchHistoricalIndexingHeader" /* 19887 */;
 import react from "react" /* 19 */;
-import SearchMessageStore from "SearchMessageStore" /* 8407 */;
-import SearchQueryStore from "SearchQueryStore" /* 12086 */;
+import SearchMessageStore from "SearchMessageStore" /* 8379 */;
+import SearchQueryStore from "SearchQueryStore" /* 12239 */;
 import size from "module_2" /* 2 */;
 
 const SearchTabs = SearchConstants.SearchTabs;

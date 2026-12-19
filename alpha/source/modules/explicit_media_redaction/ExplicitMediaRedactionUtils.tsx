@@ -1,31 +1,31 @@
-// Module ID: 8773
-// Function ID: 8774
+// Module ID: 8745
+// Function ID: 8746
 // Name: ExplicitMediaRedactionUtils
-// Dependencies: [5858, 5179, 8768, 6658, 1071, 1198, 1114, 1259, 8774, 6091, 6096, 5995, 5994, 5982, 8771, 2]
+// Dependencies: [5830, 5151, 8740, 6630, 1071, 1198, 1114, 1259, 8746, 6063, 6068, 5967, 5966, 5954, 8743, 2]
 // Exports: hasMessageSnapshotsWithAttachmentsOrEmbeds, isObscuredMediaBelowConstraints, isPendingScanVersion, redactionSettingToRenderedString, shouldAgeVerifyForExplicitMedia, trackExplicitMediaRedactableMessagedLoaded, trackExplicitMediaScanComplete, trackMediaRedactionAction, trackRedactableMessageLoaded, trackScanTiming, trackScanningTimedOut, trackToggleMediaObscurityV2, useShouldAgeVerifyForExplicitMedia, useShouldAgeVerifyForReason
 
-// Module 8773 (ExplicitMediaRedactionUtils)
+// Module 8745 (ExplicitMediaRedactionUtils)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 5982 */;
-import AgeGatedFeature from "AgeGatedFeature" /* 5994 */;
-import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5995 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 6091 */;
-import MetricEvents from "MetricEvents" /* 6096 */;
-import SelfModUtils from "SelfModUtils" /* 8774 */;
-import DevSettingsStore from "DevSettingsStore" /* 5858 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import ExplicitMediaStore from "ExplicitMediaStore" /* 8768 */;
-import ExplicitMediaRedactionConstants from "ExplicitMediaRedactionConstants" /* 6658 */;
+import AgeVerificationUtils from "AgeVerificationUtils" /* 5954 */;
+import AgeGatedFeature from "AgeGatedFeature" /* 5966 */;
+import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5967 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 6063 */;
+import MetricEvents from "MetricEvents" /* 6068 */;
+import SelfModUtils from "SelfModUtils" /* 8746 */;
+import DevSettingsStore from "DevSettingsStore" /* 5830 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import ExplicitMediaStore from "ExplicitMediaStore" /* 8740 */;
+import ExplicitMediaRedactionConstants from "ExplicitMediaRedactionConstants" /* 6630 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
 let metroImportDefault;
 let metroRequire;
 let tmp;
-const ObscureMediaModels = tmp(8771);
+const ObscureMediaModels = tmp(8743);
 ({ EXPLICIT_MEDIA_MIN_HEIGHT: metroRequire, EXPLICIT_MEDIA_MIN_WIDTH: metroImportDefault, MESSAGE_SCAN_TIMEOUT: metroImportAll } = ExplicitMediaRedactionConstants);
 const AnalyticEvents = Constants.AnalyticEvents;
 const result = size.fileFinishedImporting("modules/explicit_media_redaction/ExplicitMediaRedactionUtils.tsx");
@@ -178,7 +178,7 @@ export function trackExplicitMediaRedactableMessagedLoaded(arg0) {
     const sum = numOfAttachmentsPendingScan + numOfEmbedsPendingScan;
     if (sum > 0) {
       const obj = { name: MetricEvents.MetricEvents.EXPLICIT_MEDIA_PENDING_MESSAGE_LOADED_V2 };
-      const distribution = tmp11(6091).distribution;
+      const distribution = tmp11(6063).distribution;
       MonitoringAgentDefault;
       distribution(obj, sum);
     }

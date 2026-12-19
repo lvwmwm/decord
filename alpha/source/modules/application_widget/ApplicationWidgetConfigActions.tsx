@@ -1,15 +1,15 @@
-// Module ID: 7945
-// Function ID: 7946
+// Module ID: 7917
+// Function ID: 7918
 // Name: ApplicationWidgetConfigActions
-// Dependencies: [5, 7913, 1071, 5419, 559, 1088, 572, 1288, 1245, 2]
+// Dependencies: [5, 7885, 1071, 5391, 559, 1088, 572, 1288, 1245, 2]
 // Exports: fetchDeveloperWidgetConfigs, fetchFeaturedWidgetConfigs, fetchWidgetConfigs
 
-// Module 7945 (ApplicationWidgetConfigActions)
+// Module 7917 (ApplicationWidgetConfigActions)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import utils_FunctionUtils from "utils/FunctionUtils" /* 5419 */;
-import ApplicationWidgetConfigStore2 from "ApplicationWidgetConfigStore" /* 7913 */;
+import utils_FunctionUtils from "utils/FunctionUtils" /* 5391 */;
+import ApplicationWidgetConfigStore2 from "ApplicationWidgetConfigStore" /* 7885 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Backoff from "Backoff" /* 559 */;
 import Dispatcher from "Dispatcher" /* 572 */;
@@ -47,7 +47,7 @@ let obj = function _fetchFeaturedWidgetConfigsFromApi() {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c3;
@@ -108,7 +108,7 @@ let obj = function _fetchFeaturedWidgetConfigsFromApi() {
           closure_129_9.succeed();
           c3 = 0;
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp24) {
         closure_2 = tmp24;
@@ -139,7 +139,7 @@ obj = function _fetchDeveloperWidgetConfigsFromApi() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c3;
@@ -191,7 +191,7 @@ obj = function _fetchDeveloperWidgetConfigsFromApi() {
           obj.dispatch(obj10);
           c3 = 0;
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp24) {
         closure_2 = tmp24;
@@ -221,7 +221,7 @@ obj = function _fetchWidgetConfigsFromApi() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -274,7 +274,7 @@ obj = function _fetchWidgetConfigsFromApi() {
             dispatch(obj);
             c4 = 0;
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp28) {
           closure_3 = tmp28;
@@ -333,8 +333,8 @@ export function fetchDeveloperWidgetConfigs() {
   }
   resolved = promiseDeduper3.one(undefined, fetchDeveloperWidgetConfigsFromApi, { force: flag });
 }
-export function fetchWidgetConfigs(applicationId, arg1) {
-  let closure_0 = applicationId;
+export function fetchWidgetConfigs(application_id, arg1) {
+  let closure_0 = application_id;
   obj = arg1;
   if (arg1 === undefined) {
     obj = {};
@@ -350,10 +350,10 @@ export function fetchWidgetConfigs(applicationId, arg1) {
     }
     return resolved;
   }
-  resolved = promiseDeduper4.one(applicationId, () => {
+  resolved = promiseDeduper4.one(application_id, () => {
     function fetchWidgetConfigsFromApi() {
       return closure_1_15(...arguments);
     }
-    return fetchWidgetConfigsFromApi(applicationId);
+    return fetchWidgetConfigsFromApi(application_id);
   }, { force: flag });
 }

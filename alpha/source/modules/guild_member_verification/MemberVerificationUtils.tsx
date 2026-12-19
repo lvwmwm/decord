@@ -1,14 +1,14 @@
-// Module ID: 6815
-// Function ID: 6816
+// Module ID: 6787
+// Function ID: 6788
 // Name: MemberVerificationUtils
-// Dependencies: [6782, 1071, 5700, 1258, 2]
+// Dependencies: [6754, 1071, 5672, 1258, 2]
 // Exports: guildHasVerificationGate, isAutomaticApprovalFormField, isManualApprovalFormField, isValidFormResponse, removeInternalFields
 
-// Module 6815 (MemberVerificationUtils)
+// Module 6787 (MemberVerificationUtils)
 import Constants from "Constants" /* 1071 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5700 */;
-import MemberVerificationConstants from "MemberVerificationConstants" /* 6782 */;
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5672 */;
+import MemberVerificationConstants from "MemberVerificationConstants" /* 6754 */;
 import size from "module_2" /* 2 */;
 
 let has;

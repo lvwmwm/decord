@@ -1,22 +1,22 @@
-// Module ID: 12582
-// Function ID: 12583
+// Module ID: 12667
+// Function ID: 12668
 // Name: ConjureSharedProjectTypeTags
-// Dependencies: [19, 17, 21, 6926, 12583, 10793, 12315, 11005, 5327, 575, 5855, 12044, 2]
+// Dependencies: [19, 17, 21, 6898, 12668, 10766, 12442, 11173, 5299, 575, 5827, 12196, 2]
 // Exports: default
 
-// Module 12582 (ConjureSharedProjectTypeTags)
+// Module 12667 (ConjureSharedProjectTypeTags)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import AppsIcon from "AppsIcon" /* 6926 */;
-import UserCircleIcon from "UserCircleIcon" /* 10793 */;
-import ShieldIcon from "ShieldIcon" /* 11005 */;
-import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 12044 */;
-import RobotIcon from "RobotIcon" /* 12315 */;
-import WindowTopIcon from "WindowTopIcon" /* 12583 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import AppsIcon from "AppsIcon" /* 6898 */;
+import UserCircleIcon from "UserCircleIcon" /* 10766 */;
+import ShieldIcon from "ShieldIcon" /* 11173 */;
+import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 12196 */;
+import RobotIcon from "RobotIcon" /* 12442 */;
+import WindowTopIcon from "WindowTopIcon" /* 12668 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

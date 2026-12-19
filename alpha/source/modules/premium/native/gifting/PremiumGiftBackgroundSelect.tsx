@@ -1,21 +1,21 @@
-// Module ID: 10687
-// Function ID: 10688
+// Module ID: 10660
+// Function ID: 10661
 // Name: PremiumGiftBackgroundSelect
-// Dependencies: [32, 19, 17, 21, 1661, 5327, 575, 1502, 1189, 5881, 10688, 10588, 2]
+// Dependencies: [32, 19, 17, 21, 1661, 5299, 575, 1502, 1189, 5853, 10661, 10561, 2]
 // Exports: default
 
-// Module 10687 (PremiumGiftBackgroundSelect)
+// Module 10660 (PremiumGiftBackgroundSelect)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
 import _mod1661 from "module_1661" /* 1661 */;
-import timing_timing from "timing/timing" /* 5881 */;
-import NativeGiftContext from "NativeGiftContext" /* 10588 */;
+import timing_timing from "timing/timing" /* 5853 */;
+import NativeGiftContext from "NativeGiftContext" /* 10561 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 const module_1661 = _mod1661;
@@ -25,7 +25,7 @@ let metroImportDefault;
 let metroRequire;
 let obj2;
 let tmp2;
-const PremiumGiftBackgroundAnimationDefault = tmp2(10688);
+const PremiumGiftBackgroundAnimationDefault = tmp2(10661);
 class GiftBackgroundSelect {
   constructor(withConsistentHeight) {
     let closure_1;

@@ -1,12 +1,12 @@
-// Module ID: 11221
-// Function ID: 11222
+// Module ID: 11386
+// Function ID: 11387
 // Name: useTopAndNewlyAddedEmojis
-// Dependencies: [6213, 1394, 563, 2]
+// Dependencies: [6185, 1394, 563, 2]
 // Exports: default, getTopAndNewlyAddedEmojis
 
-// Module 11221 (useTopAndNewlyAddedEmojis)
+// Module 11386 (useTopAndNewlyAddedEmojis)
 import EmojiConstants from "EmojiConstants" /* 1394 */;
-import EmojiStore from "EmojiStore" /* 6213 */;
+import EmojiStore from "EmojiStore" /* 6185 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

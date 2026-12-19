@@ -1,11 +1,11 @@
-// Module ID: 5323
-// Function ID: 5324
+// Module ID: 5295
+// Function ID: 5296
 // Name: BurstReactionEffectUtils
-// Dependencies: [5324, 12, 2]
+// Dependencies: [5296, 12, 2]
 // Exports: replaceAnimationColors
 
-// Module 5323 (BurstReactionEffectUtils)
-import ColorUtils from "ColorUtils" /* 5324 */;
+// Module 5295 (BurstReactionEffectUtils)
+import ColorUtils from "ColorUtils" /* 5296 */;
 import module_12 from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
 

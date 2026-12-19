@@ -1,8 +1,8 @@
-// Module ID: 6551
-// Function ID: 6552
+// Module ID: 6523
+// Function ID: 6524
 // Dependencies: [2]
 
-// Module 6551
+// Module 6523
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/layer/hat/elven_headpiece.png.js");

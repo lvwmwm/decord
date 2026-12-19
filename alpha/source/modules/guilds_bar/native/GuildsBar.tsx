@@ -1,25 +1,25 @@
-// Module ID: 18889
-// Function ID: 18890
+// Module ID: 18946
+// Function ID: 18947
 // Name: GuildsBar
-// Dependencies: [19, 21, 5327, 18890, 18898, 18727, 18966, 12049, 7119, 6806, 7538, 18967, 2]
+// Dependencies: [19, 21, 5299, 18947, 18955, 18784, 19023, 12201, 7091, 6778, 7510, 19024, 2]
 
-// Module 18889 (GuildsBar)
-import NativeViewDefault from "NativeView" /* 6806 */;
-import FastListDefault from "FastList" /* 7538 */;
-import StartupProfilerDefault from "StartupProfiler" /* 12049 */;
-import registerSidebarVisibilityMethods from "registerSidebarVisibilityMethods" /* 18727 */;
-import useGuildsBarGestureDefault from "useGuildsBarGesture" /* 18890 */;
-import useGuildsBarPropsDefault from "useGuildsBarProps" /* 18898 */;
-import reactDefault from "react" /* 18966 */;
+// Module 18946 (GuildsBar)
+import NativeViewDefault from "NativeView" /* 6778 */;
+import FastListDefault from "FastList" /* 7510 */;
+import StartupProfilerDefault from "StartupProfiler" /* 12201 */;
+import registerSidebarVisibilityMethods from "registerSidebarVisibilityMethods" /* 18784 */;
+import useGuildsBarGestureDefault from "useGuildsBarGesture" /* 18947 */;
+import useGuildsBarPropsDefault from "useGuildsBarProps" /* 18955 */;
+import reactDefault from "react" /* 19023 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
 let hasOwnProperty;
 let tmp2;
-const GuildsBarDragPreviewDefault = tmp2(18967);
+const GuildsBarDragPreviewDefault = tmp2(19024);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = Fragment);
 let closure_6 = createStyles.createStyles({ wrapper: { position: "relative", overflow: "visible", flex: 1 } });
 const memoResult = react.memo(function GuildsBar(enableHome) {
@@ -53,10 +53,10 @@ const memoResult = react.memo(function GuildsBar(enableHome) {
     const result = obj.registerGuildVisibilityMethod(fastListRef);
   }, items);
   reactDefault(listProps.chunkBase, fastListRef);
-  let obj = { profile: fastListRef(12049).Profiles.Guilds, children: closure_4(GestureDetector, obj2) };
+  let obj = { profile: fastListRef(12201).Profiles.Guilds, children: closure_4(GestureDetector, obj2) };
   const tmp9 = StartupProfilerDefault;
   obj2 = { gesture, children: tmp10(tmp11, obj3) };
-  GestureDetector = fastListRef(7119).GestureDetector;
+  GestureDetector = fastListRef(7091).GestureDetector;
   obj3 = { style: tmp.wrapper, collapsable: false, nativeID: "guilds-bar-view", children: items1 };
   const obj4 = { ref: fastListRef, manualRef: scrollerRef, disableContentWrappers: true, onScroll: onFastListScroll, onScrollWorklet: onFastListScrollWorklet, scrollPosValue: scrollPosition, stickySectionsVariant: "sticky-mount", optimizeListItemRender: true, persistantKeys, disableRecyclingOnFullCompute: true, style: obj5, nativeID: "guilds-bar-fast-list" };
   tmp11 = NativeViewDefault;

@@ -1,27 +1,27 @@
-// Module ID: 19202
-// Function ID: 19203
+// Module ID: 19259
+// Function ID: 19260
 // Name: ICYMICardInCard
-// Dependencies: [19, 17, 5179, 5240, 5191, 1071, 21, 19161, 575, 8943, 6803, 1189, 5876, 504, 6642, 9476, 5951, 5855, 5952, 19203, 1114, 6900, 19201, 6961, 9202, 8015, 2]
+// Dependencies: [19, 17, 5151, 5212, 5163, 1071, 21, 19218, 575, 8915, 6775, 1189, 5848, 504, 6614, 9448, 5923, 5827, 5924, 19260, 1114, 6872, 19258, 6933, 9174, 7987, 2]
 // Exports: default
 
-// Module 19202 (ICYMICardInCard)
+// Module 19259 (ICYMICardInCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import GuildIcon from "GuildIcon" /* 6803 */;
-import TextIcon2 from "TextIcon" /* 6900 */;
-import ClipView from "ClipView" /* 8943 */;
-import openDetailsActionSheet from "openDetailsActionSheet" /* 19201 */;
-import getIconForChannel from "getIconForChannel" /* 19203 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import GuildIcon from "GuildIcon" /* 6775 */;
+import TextIcon2 from "TextIcon" /* 6872 */;
+import ClipView from "ClipView" /* 8915 */;
+import openDetailsActionSheet from "openDetailsActionSheet" /* 19258 */;
+import getIconForChannel from "getIconForChannel" /* 19260 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import GuildMemberStore from "GuildMemberStore" /* 5240 */;
-import GuildStore from "GuildStore" /* 5191 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import GuildMemberStore from "GuildMemberStore" /* 5212 */;
+import GuildStore from "GuildStore" /* 5163 */;
 import Fragment from "Fragment" /* 21 */;
-import createICYMIStyles from "createICYMIStyles" /* 19161 */;
+import createICYMIStyles from "createICYMIStyles" /* 19218 */;
 import size_mod from "module_2" /* 2 */;
 
 const GuildIconDefault = GuildIcon;

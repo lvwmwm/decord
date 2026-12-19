@@ -1,11 +1,11 @@
-// Module ID: 12610
-// Function ID: 12611
+// Module ID: 10950
+// Function ID: 10951
 // Name: useConjureShareLinksEnabled
-// Dependencies: [32, 5, 19, 7912, 2]
+// Dependencies: [32, 5, 19, 7884, 2]
 // Exports: default
 
-// Module 12610 (useConjureShareLinksEnabled)
-import ConjureActionCreators from "ConjureActionCreators" /* 7912 */;
+// Module 10950 (useConjureShareLinksEnabled)
+import ConjureActionCreators from "ConjureActionCreators" /* 7884 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
@@ -31,7 +31,7 @@ let obj = function _readShareLinksEnabled() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c4;
@@ -139,7 +139,7 @@ export default function useConjureShareLinksEnabled(arg0) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } else {
           try {
@@ -179,7 +179,7 @@ export default function useConjureShareLinksEnabled(arg0) {
                 }
               }
               c3 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "+95" };
             }
           } catch (tmp24) {
             c3 = 3;
@@ -217,7 +217,7 @@ export default function useConjureShareLinksEnabled(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -261,7 +261,7 @@ export default function useConjureShareLinksEnabled(arg0) {
               }
             }
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp26) {
           c3 = 3;

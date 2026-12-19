@@ -1,23 +1,23 @@
-// Module ID: 19880
-// Function ID: 19881
+// Module ID: 19837
+// Function ID: 19838
 // Name: SearchListCard
-// Dependencies: [19, 17, 21, 5327, 575, 1189, 5855, 5527, 5952, 10165, 6908, 1114, 6850, 6954, 2]
+// Dependencies: [19, 17, 21, 5299, 575, 1189, 5827, 5499, 5924, 10137, 6880, 1114, 6822, 6926, 2]
 // Exports: SearchListCardContainer, SearchListCardContent, SearchListCardFooter, SearchListCardThumbnail
 
-// Module 19880 (SearchListCard)
+// Module 19837 (SearchListCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
-import UserUtilsDefault from "UserUtils" /* 5527 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import useChannelNameDefault from "useChannelName" /* 5952 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6850 */;
-import ForumIcon from "ForumIcon" /* 6908 */;
-import Card_Card from "Card/Card" /* 6954 */;
+import UserUtilsDefault from "UserUtils" /* 5499 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import useChannelNameDefault from "useChannelName" /* 5924 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6822 */;
+import ForumIcon from "ForumIcon" /* 6880 */;
+import Card_Card from "Card/Card" /* 6926 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -26,7 +26,7 @@ let obj2;
 let obj3;
 let obj4;
 let tmp2;
-const GroupDMAvatarDefault = tmp2(10165);
+const GroupDMAvatarDefault = tmp2(10137);
 class SearchListContentAuthor {
   constructor(author) {
     let items;

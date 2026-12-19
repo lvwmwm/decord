@@ -1,29 +1,29 @@
-// Module ID: 13589
-// Function ID: 13590
+// Module ID: 13660
+// Function ID: 13661
 // Name: ApplicationCommandManager
-// Dependencies: [32, 8377, 8405, 1071, 6826, 1632, 12686, 12687, 8403, 5766, 5336, 1114, 8411, 11382, 8413, 11377, 2125, 10093, 5923, 1634, 13385, 12, 12727, 13244, 5902, 13387, 12688, 5715, 11201, 2]
+// Dependencies: [32, 8349, 8377, 1071, 6798, 1632, 12760, 12761, 8375, 5738, 5308, 1114, 8383, 11052, 8385, 11047, 2125, 10065, 5895, 1634, 13456, 12, 12801, 13315, 5874, 13458, 12762, 5687, 11366, 2]
 
-// Module 13589 (ApplicationCommandManager)
+// Module 13660 (ApplicationCommandManager)
 import _modDef12 from "module_12" /* 12 */;
 import MediaKeyboardConstants from "MediaKeyboardConstants" /* 1632 */;
 import Server from "Server" /* 2125 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5715 */;
-import HapticUtils from "HapticUtils" /* 5766 */;
-import DraftStore2 from "DraftStore" /* 8377 */;
-import ApplicationCommandActionCreators from "ApplicationCommandActionCreators" /* 8403 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8411 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8413 */;
-import autocompleter_AutocompleteUtils from "autocompleter/AutocompleteUtils" /* 11201 */;
-import ApplicationCommandOptionUtils from "ApplicationCommandOptionUtils" /* 11377 */;
-import ApplicationCommandQueryApiAll from "ApplicationCommandQueryApi" /* 11382 */;
-import ChatInputCommandOptionParser from "ChatInputCommandOptionParser" /* 12686 */;
-import ChatInputParser from "ChatInputParser" /* 12687 */;
-import ApplicationCommandOptionValueParser from "ApplicationCommandOptionValueParser" /* 12688 */;
-import application_commands_ApplicationCommandValidationUtils from "application_commands/ApplicationCommandValidationUtils" /* 13387 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5687 */;
+import HapticUtils from "HapticUtils" /* 5738 */;
+import DraftStore2 from "DraftStore" /* 8349 */;
+import ApplicationCommandActionCreators from "ApplicationCommandActionCreators" /* 8375 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8383 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8385 */;
+import ApplicationCommandOptionUtils from "ApplicationCommandOptionUtils" /* 11047 */;
+import ApplicationCommandQueryApiAll from "ApplicationCommandQueryApi" /* 11052 */;
+import autocompleter_AutocompleteUtils from "autocompleter/AutocompleteUtils" /* 11366 */;
+import ChatInputCommandOptionParser from "ChatInputCommandOptionParser" /* 12760 */;
+import ChatInputParser from "ChatInputParser" /* 12761 */;
+import ApplicationCommandOptionValueParser from "ApplicationCommandOptionValueParser" /* 12762 */;
+import application_commands_ApplicationCommandValidationUtils from "application_commands/ApplicationCommandValidationUtils" /* 13458 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
-import ApplicationCommandStore from "ApplicationCommandStore" /* 8405 */;
+import ApplicationCommandStore from "ApplicationCommandStore" /* 8377 */;
 import Constants from "Constants" /* 1071 */;
-import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6826 */;
+import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6798 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -38,13 +38,13 @@ let closure_12;
 let map1;
 let metroImportAll;
 let unpackModuleId;
-const f107103 = (location, location2) => location.location - location2.location;
+const f107381 = (location, location2) => location.location - location2.location;
 function getMentionInputNodes(text) {
   const items = [...ChatInputCommandOptionParser.getTimestampMentionInputNodes(text)];
   ChatInputCommandOptionParser;
   const obj2 = ChatInputCommandOptionParser;
   HermesBuiltin.arraySpread(items, obj2.getGameMentionInputNodes(text), tmp2);
-  return items.sort(f107103);
+  return items.sort(f107381);
 }
 let _slicedToArray = _slicedToArray_mod;
 let DraftType = DraftStore2.DraftType;
@@ -604,7 +604,7 @@ class ApplicationCommandManager {
               return null;
             } else {
               let obj3 = { channel, type: "channel" };
-              const tmp3Result = tmp3(12727);
+              const tmp3Result = tmp3(12801);
               const commandContext = tmp3Result.getCommandContext(obj3);
               let preferredCommandType;
               if (preferredCommand != null) {
@@ -627,7 +627,7 @@ class ApplicationCommandManager {
                   return tmp20;
                 }
               } else {
-                const tmp3Result2 = tmp3(13244);
+                const tmp3Result2 = tmp3(13315);
                 const draftCommand = tmp3Result2.resolveDraftCommand(channel, text, DraftStore.getDraftCommand(channel.id, DraftType.ChannelMessage));
                 if (null != draftCommand) {
                   const obj8 = { command: obj9, section: draftCommand.section };
@@ -1145,7 +1145,7 @@ class ApplicationCommandManager {
     ChatInputCommandOptionParser;
     const obj2 = ChatInputCommandOptionParser;
     HermesBuiltin.arraySpread(items, obj2.getGameMentionInputNodes(text), tmp4);
-    const sorted = items.sort(f107103);
+    const sorted = items.sort(f107381);
     [arr3, tmp7] = sorted;
     _slicedToArray(sorted, 2);
     if (null == arr3) {
@@ -1167,9 +1167,9 @@ class ApplicationCommandManager {
       const current = self.ref.current;
       current.setSelectedRange(bound, 0);
       const tmp2Result = HapticUtils;
-      const result1 = tmp2Result.triggerHapticFeedback(tmp2(5766).HapticFeedbackTypes.NOTIFICATION_ERROR);
+      const result1 = tmp2Result.triggerHapticFeedback(tmp2(5738).HapticFeedbackTypes.NOTIFICATION_ERROR);
       const startsWithResult = text.startsWith(authStore2, arr3.location);
-      const AccessibilityAnnouncer = tmp2(5336).AccessibilityAnnouncer;
+      const AccessibilityAnnouncer = tmp2(5308).AccessibilityAnnouncer;
       const announce = AccessibilityAnnouncer.announce;
       const intl = tmp2(1114).intl;
       const string = intl.string;
@@ -1784,14 +1784,14 @@ class ApplicationCommandManager {
           const result = optionsToNodes.set(type.data.option.name, type);
         }
       }
-      let tmp5 = type.type === tmp(12687).ChatInputNodeType.COMMAND_OPTION_WITH_VALUE;
+      let tmp5 = type.type === tmp(12761).ChatInputNodeType.COMMAND_OPTION_WITH_VALUE;
       if (tmp5) {
         const data2 = type.data;
         let type1;
         if (data2 != null) {
           type1 = data2.type;
         }
-        tmp5 = type1 === tmp(12687).ChatInputParseResultDataType.COMMAND_OPTION;
+        tmp5 = type1 === tmp(12761).ChatInputParseResultDataType.COMMAND_OPTION;
       }
       if (tmp5) {
         const optionValueNodes = self.optionValueNodes;

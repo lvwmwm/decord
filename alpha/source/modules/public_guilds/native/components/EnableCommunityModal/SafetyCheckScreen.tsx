@@ -1,15 +1,15 @@
-// Module ID: 21088
-// Function ID: 21089
+// Module ID: 21047
+// Function ID: 21048
 // Name: SafetyCheckScreen
-// Dependencies: [32, 19, 17, 9357, 1071, 21, 5846, 575, 21089, 504, 21090, 21087, 5855, 1114, 6051, 5854, 7043, 21099, 7807, 9356, 2]
+// Dependencies: [32, 19, 17, 9329, 1071, 21, 5818, 575, 21048, 504, 21049, 21046, 5827, 1114, 6023, 5826, 7015, 21058, 7779, 9328, 2]
 // Exports: default
 
-// Module 21088 (SafetyCheckScreen)
+// Module 21047 (SafetyCheckScreen)
 import react_native from "react-native" /* 17 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9356 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9328 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9357 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9329 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

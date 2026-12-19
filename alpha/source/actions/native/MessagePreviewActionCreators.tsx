@@ -1,9 +1,9 @@
-// Module ID: 19850
-// Function ID: 19851
+// Module ID: 19807
+// Function ID: 19808
 // Name: MessagePreviewActionCreators
 // Dependencies: [1071, 1288, 572, 2]
 
-// Module 19850 (MessagePreviewActionCreators)
+// Module 19807 (MessagePreviewActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

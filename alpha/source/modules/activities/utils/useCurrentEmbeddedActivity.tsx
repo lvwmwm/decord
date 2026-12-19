@@ -1,12 +1,12 @@
-// Module ID: 13278
-// Function ID: 13279
+// Module ID: 13349
+// Function ID: 13350
 // Name: useCurrentEmbeddedActivity
-// Dependencies: [5178, 504, 2]
+// Dependencies: [5150, 504, 2]
 // Exports: default
 
-// Module 13278 (useCurrentEmbeddedActivity)
+// Module 13349 (useCurrentEmbeddedActivity)
 import get_initialized from "get initialized" /* 504 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5178 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5150 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activities/utils/useCurrentEmbeddedActivity.tsx");

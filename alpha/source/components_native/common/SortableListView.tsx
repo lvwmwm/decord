@@ -1,10 +1,10 @@
-// Module ID: 18990
-// Function ID: 18991
+// Module ID: 19047
+// Function ID: 19048
 // Name: SortableListView
-// Dependencies: [19, 17, 21, 7722, 2]
+// Dependencies: [19, 17, 21, 7694, 2]
 
-// Module 18990 (SortableListView)
-import defaultMVCPConfig from "defaultMVCPConfig" /* 7722 */;
+// Module 19047 (SortableListView)
+import defaultMVCPConfig from "defaultMVCPConfig" /* 7694 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

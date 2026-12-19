@@ -1,18 +1,18 @@
-// Module ID: 20736
-// Function ID: 20737
+// Module ID: 20692
+// Function ID: 20693
 // Name: PhoenixRolloutManager
-// Dependencies: [5, 13600, 502, 3, 14194, 14192, 20737, 14195, 20738, 7715, 2]
+// Dependencies: [5, 13671, 502, 3, 14262, 14260, 20693, 14263, 20694, 7687, 2]
 
-// Module 20736 (PhoenixRolloutManager)
+// Module 20692 (PhoenixRolloutManager)
 import LoggerDefault from "Logger" /* 3 */;
-import PhoenixLaunchState from "PhoenixLaunchState" /* 14192 */;
-import LaunchClient from "LaunchClient" /* 14194 */;
-import PhoenixInstallRollout from "PhoenixInstallRollout" /* 14195 */;
-import PhoenixRolloutExperiment from "PhoenixRolloutExperiment" /* 20737 */;
+import PhoenixLaunchState from "PhoenixLaunchState" /* 14260 */;
+import LaunchClient from "LaunchClient" /* 14262 */;
+import PhoenixInstallRollout from "PhoenixInstallRollout" /* 14263 */;
+import PhoenixRolloutExperiment from "PhoenixRolloutExperiment" /* 20693 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import MultiAccountStore from "MultiAccountStore" /* 13600 */;
+import MultiAccountStore from "MultiAccountStore" /* 13671 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7715 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;
 import size from "module_2" /* 2 */;
 
 const PhoenixRolloutExperimentDefault = PhoenixRolloutExperiment;
@@ -34,7 +34,7 @@ let obj = function _withTimeout() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c5;
@@ -121,7 +121,7 @@ obj = function _refreshAfterFailure() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c3;
@@ -163,7 +163,7 @@ obj = function _refreshAfterFailure() {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp15) {
         closure_2 = tmp15;
@@ -222,7 +222,7 @@ obj = function _applyReevaluation() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -422,7 +422,7 @@ obj = function _applyAfter() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -484,7 +484,7 @@ obj = function _applyAfter() {
               c5 = 0;
             }
             c7 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp17) {
           closure_4 = tmp17;

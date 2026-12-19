@@ -1,9 +1,9 @@
-// Module ID: 8706
-// Function ID: 8707
+// Module ID: 8678
+// Function ID: 8679
 // Name: StaticMentionRoutes
 // Dependencies: [2]
 
-// Module 8706 (StaticMentionRoutes)
+// Module 8678 (StaticMentionRoutes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/markup_v2/StaticMentionRoutes.tsx");

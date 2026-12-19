@@ -1,9 +1,9 @@
-// Module ID: 8581
-// Function ID: 8582
+// Module ID: 8553
+// Function ID: 8554
 // Name: DoubleTapToRaectConstants
 // Dependencies: [2]
 
-// Module 8581 (DoubleTapToRaectConstants)
+// Module 8553 (DoubleTapToRaectConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/double_tap_to_react/DoubleTapToRaectConstants.tsx");

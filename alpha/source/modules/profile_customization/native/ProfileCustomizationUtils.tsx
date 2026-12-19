@@ -1,13 +1,13 @@
-// Module ID: 8993
-// Function ID: 8994
+// Module ID: 8965
+// Function ID: 8966
 // Name: profile_customization/ProfileCustomizationUtils
-// Dependencies: [8994, 1089, 1418, 2]
+// Dependencies: [8966, 1089, 1418, 2]
 // Exports: getAvatarSource, getProfileAvatarURL, getUserProfileBannerColor, useUserProfileBannerColor
 
-// Module 8993 (profile_customization/ProfileCustomizationUtils)
+// Module 8965 (profile_customization/ProfileCustomizationUtils)
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import AvatarUtils from "AvatarUtils" /* 1418 */;
-import VideoBackground from "VideoBackground" /* 8994 */;
+import VideoBackground from "VideoBackground" /* 8966 */;
 import size from "module_2" /* 2 */;
 
 function useUserProfileBannerBackgroundColor(arg0) {

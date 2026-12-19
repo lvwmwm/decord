@@ -1,11 +1,11 @@
-// Module ID: 10992
-// Function ID: 10993
+// Module ID: 11168
+// Function ID: 11169
 // Name: pickPrimaryRemixDestination
-// Dependencies: [5482, 7952, 2]
+// Dependencies: [5454, 7924, 2]
 // Exports: pickPrimaryRemixDestination
 
-// Module 10992 (pickPrimaryRemixDestination)
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5482 */;
+// Module 11168 (pickPrimaryRemixDestination)
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5454 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/destinations/pickPrimaryRemixDestination.tsx");
@@ -57,7 +57,7 @@ export function pickPrimaryRemixDestination(canOpenOverlay) {
     if (supported_surfaces.includes(ConjureProjectTypes.ConjureSupportedSurface.BOT)) {
       const obj6 = { type: "bot_dm", botUserId: tmp3Result.conjureProductionBotUserId(project) };
       obj = obj6;
-      tmp3Result = tmp3(7952);
+      tmp3Result = tmp3(7924);
     }
   }
   if (null != guildId) {

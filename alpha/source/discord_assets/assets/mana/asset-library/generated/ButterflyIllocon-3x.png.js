@@ -1,8 +1,8 @@
-// Module ID: 19637
-// Function ID: 19638
+// Module ID: 19594
+// Function ID: 19595
 // Dependencies: [2]
 
-// Module 19637
+// Module 19594
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/ButterflyIllocon-3x.png.js");

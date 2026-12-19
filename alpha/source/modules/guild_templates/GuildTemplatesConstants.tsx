@@ -1,9 +1,9 @@
-// Module ID: 6162
-// Function ID: 6163
+// Module ID: 6134
+// Function ID: 6135
 // Name: GuildTemplatesConstants
 // Dependencies: [2]
 
-// Module 6162 (GuildTemplatesConstants)
+// Module 6134 (GuildTemplatesConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_templates/GuildTemplatesConstants.tsx");

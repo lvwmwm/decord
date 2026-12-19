@@ -1,14 +1,14 @@
-// Module ID: 18590
-// Function ID: 18591
+// Module ID: 18647
+// Function ID: 18648
 // Name: usePrivateChannelWaveEligible
-// Dependencies: [6263, 5269, 5185, 1071, 504, 11, 5152, 2177, 11844, 2]
+// Dependencies: [6235, 5241, 5157, 1071, 504, 11, 5124, 2177, 11998, 2]
 // Exports: usePrivateChannelWaveEligible
 
-// Module 18590 (usePrivateChannelWaveEligible)
+// Module 18647 (usePrivateChannelWaveEligible)
 import Constants from "Constants" /* 1071 */;
-import ChannelConstants from "ChannelConstants" /* 5185 */;
-import MessageStore from "MessageStore" /* 6263 */;
-import RelationshipStore from "RelationshipStore" /* 5269 */;
+import ChannelConstants from "ChannelConstants" /* 5157 */;
+import MessageStore from "MessageStore" /* 6235 */;
+import RelationshipStore from "RelationshipStore" /* 5241 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

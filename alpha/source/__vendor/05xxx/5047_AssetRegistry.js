@@ -7,4 +7,4 @@
 import AssetRegistry from "AssetRegistry" /* 1120 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wcmVtaXVtL2Fubm91bmNlbWVudA==", scales: [1], hash: "7044a91831417ffae1054cb9988358a1", name: "fi.messages.7044a91831417ffae1054cb9988358a1.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/people", scales: [1], hash: "f8db8623d09279d0055d9a20707efbfd", name: "SteamFriendRequestNote.compiled.messages", type: "jsona" });

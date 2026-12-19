@@ -1,8 +1,8 @@
-// Module ID: 13129
-// Function ID: 13130
+// Module ID: 13201
+// Function ID: 13202
 // Dependencies: [2]
 
-// Module 13129
+// Module 13201
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/voice_bg_halfres_static.png.js");

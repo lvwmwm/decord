@@ -1,10 +1,10 @@
-// Module ID: 5198
-// Function ID: 5199
+// Module ID: 5170
+// Function ID: 5171
 // Name: ServerNSFWLevelExperiment
 // Dependencies: [1455, 2]
 // Exports: isServerNSFWLevelEnabled
 
-// Module 5198 (ServerNSFWLevelExperiment)
+// Module 5170 (ServerNSFWLevelExperiment)
 import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 

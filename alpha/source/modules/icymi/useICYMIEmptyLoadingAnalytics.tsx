@@ -1,11 +1,11 @@
-// Module ID: 19197
-// Function ID: 19198
+// Module ID: 19254
+// Function ID: 19255
 // Name: useICYMIEmptyLoadingAnalytics
-// Dependencies: [19, 16626, 2]
+// Dependencies: [19, 16683, 2]
 // Exports: useICYMIEmptyLoadingAnalytics
 
-// Module 19197 (useICYMIEmptyLoadingAnalytics)
-import ICYMIAnalytics3 from "ICYMIAnalytics" /* 16626 */;
+// Module 19254 (useICYMIEmptyLoadingAnalytics)
+import ICYMIAnalytics3 from "ICYMIAnalytics" /* 16683 */;
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

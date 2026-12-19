@@ -1,25 +1,25 @@
-// Module ID: 19473
-// Function ID: 19474
+// Module ID: 19430
+// Function ID: 19431
 // Name: ConjureAddToServerIncludes
-// Dependencies: [32, 19, 17, 6950, 5179, 21, 575, 5327, 5855, 1114, 4462, 9344, 7927, 7043, 6926, 6952, 504, 5952, 12600, 2]
+// Dependencies: [32, 19, 17, 6922, 5151, 21, 575, 5299, 5827, 1114, 4434, 9316, 7899, 7015, 6898, 6924, 504, 5924, 12684, 2]
 // Exports: default
 
-// Module 19473 (ConjureAddToServerIncludes)
+// Module 19430 (ConjureAddToServerIncludes)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
-import _modDef4462 from "module_4462" /* 4462 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import useChannelNameDefault from "useChannelName" /* 5952 */;
-import AppsIcon2 from "AppsIcon" /* 6926 */;
-import TableRowConstants from "TableRowConstants" /* 6950 */;
-import TableRow2 from "TableRow" /* 6952 */;
-import ConjureViewsTypes from "ConjureViewsTypes" /* 7927 */;
+import _modDef4434 from "module_4434" /* 4434 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import useChannelNameDefault from "useChannelName" /* 5924 */;
+import AppsIcon2 from "AppsIcon" /* 6898 */;
+import TableRowConstants from "TableRowConstants" /* 6922 */;
+import TableRow2 from "TableRow" /* 6924 */;
+import ConjureViewsTypes from "ConjureViewsTypes" /* 7899 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -44,7 +44,7 @@ function ChannelName(placement) {
   [tmp3, c2] = react.useState(null);
   _slicedToArray(react.useState(null), 2);
   const intl = intl3.intl;
-  const stringResult = intl.string(_modDef4462.RXXA5n);
+  const stringResult = intl.string(_modDef4434.RXXA5n);
   const channelErrorResult = placement.channelError(channel.key);
   if ("" !== channel.name) {
     name = channel.name;
@@ -69,14 +69,14 @@ function ChannelName(placement) {
       return _undefined(null);
     }
   };
-  const BottomSheetTextInput = tmp4(9344).BottomSheetTextInput;
+  const BottomSheetTextInput = tmp4(9316).BottomSheetTextInput;
   const children = [metroImportDefault(BottomSheetTextInput, obj), ];
   let tmp10Result = null;
   const tmp8 = React4;
   const tmp9 = metroImportAll;
   if (null != channelErrorResult) {
     const obj2 = { variant: "body-sm/normal", color: "text-feedback-critical", accessibilityRole: "alert", children: channelErrorResult };
-    tmp10Result = tmp10(tmp4(5855).Text, obj2);
+    tmp10Result = tmp10(tmp4(5827).Text, obj2);
   }
   children[1] = tmp10Result;
   return tmp8(tmp9, { children });
@@ -197,8 +197,8 @@ export default function ConjureAddToServerIncludes(review) {
     let obj = { style: tmp.section, children: items };
     let tmp5 = closure_7;
     let tmp6 = review;
-    let obj2 = { variant: "body-sm/medium", color: "text-subtle", accessibilityRole: "header", children: intl.string(placement(4462).qXebuS) };
-    let Text = review(5855).Text;
+    let obj2 = { variant: "body-sm/medium", color: "text-subtle", accessibilityRole: "header", children: intl.string(placement(4434).qXebuS) };
+    let Text = review(5827).Text;
     intl = review(1114).intl;
     const tmp8 = placement;
     items = [closure_7(Text, obj2), , , ];
@@ -312,7 +312,7 @@ export default function ConjureAddToServerIncludes(review) {
     let tmp5Result = null;
     if (null != prop) {
       let obj4 = { variant: "body-sm/normal", color: "text-feedback-warning", children: placement.appChannelsLimitCaption };
-      tmp5Result = tmp5(tmp6(5855).Text, obj4);
+      tmp5Result = tmp5(tmp6(5827).Text, obj4);
     }
     items[2] = tmp5Result;
     let missingNotice;
@@ -322,12 +322,12 @@ export default function ConjureAddToServerIncludes(review) {
     let tmp5Result2 = null;
     if (null != missingNotice) {
       let obj5 = { variant: "body-sm/normal", color: "text-feedback-critical", accessibilityRole: "alert", children: formatToPlainString(Z36A4Q, obj6) };
-      const Text2 = tmp6(5855).Text;
+      const Text2 = tmp6(5827).Text;
       let intl2 = tmp6(1114).intl;
       formatToPlainString = intl2.formatToPlainString;
       obj6 = { views: mapped1.join(", ") };
       const rows1 = placement.rows;
-      Z36A4Q = tmp8(4462).Z36A4Q;
+      Z36A4Q = tmp8(4434).Z36A4Q;
       let found = rows1.filter((missing) => missing.missing);
       mapped1 = found.map((name) => name.name);
       const str = ", ";

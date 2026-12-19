@@ -1,28 +1,28 @@
-// Module ID: 10788
-// Function ID: 10789
+// Module ID: 10761
+// Function ID: 10762
 // Name: ChannelRow
-// Dependencies: [19, 17, 5179, 5191, 5506, 5269, 1391, 9132, 6196, 21, 5327, 575, 504, 5952, 10789, 14046, 6908, 6900, 5855, 5152, 2177, 9367, 5462, 6951, 6952, 2]
+// Dependencies: [19, 17, 5151, 5163, 5478, 5241, 1391, 9104, 6168, 21, 5299, 575, 504, 5924, 10762, 14114, 6880, 6872, 5827, 5124, 2177, 9339, 5434, 6923, 6924, 2]
 
-// Module 10788 (ChannelRow)
+// Module 10761 (ChannelRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import DateUtils from "DateUtils" /* 5152 */;
-import getNodeText from "getNodeText" /* 5462 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import useChannelName from "useChannelName" /* 5952 */;
-import ReadStateConstants from "ReadStateConstants" /* 6196 */;
-import UserRowConstants from "UserRowConstants" /* 9132 */;
-import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9367 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10789 */;
-import GuildIconWithChannelType2 from "GuildIconWithChannelType" /* 14046 */;
+import DateUtils from "DateUtils" /* 5124 */;
+import getNodeText from "getNodeText" /* 5434 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import useChannelName from "useChannelName" /* 5924 */;
+import ReadStateConstants from "ReadStateConstants" /* 6168 */;
+import UserRowConstants from "UserRowConstants" /* 9104 */;
+import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9339 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10762 */;
+import GuildIconWithChannelType2 from "GuildIconWithChannelType" /* 14114 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import GuildStore from "GuildStore" /* 5191 */;
-import ReadStateStore from "ReadStateStore" /* 5506 */;
-import RelationshipStore from "RelationshipStore" /* 5269 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import GuildStore from "GuildStore" /* 5163 */;
+import ReadStateStore from "ReadStateStore" /* 5478 */;
+import RelationshipStore from "RelationshipStore" /* 5241 */;
 import UserStore from "UserStore" /* 1391 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let closure_12;
@@ -147,9 +147,9 @@ const memoResult = react.memo(function ChannelRow(channel) {
         }
       }
       if (channel.isForumPost()) {
-        TextIcon = tmp3(6908).ForumIcon;
+        TextIcon = tmp3(6880).ForumIcon;
       } else {
-        TextIcon = tmp3(6900).TextIcon;
+        TextIcon = tmp3(6872).TextIcon;
       }
       const obj = { style: closure_8.subLabel, children: items };
       const obj2 = { color: nativeDefault.colors.TEXT_SUBTLE, style: closure_8.subLabelIcon };

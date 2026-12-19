@@ -1,16 +1,16 @@
-// Module ID: 21058
-// Function ID: 21059
+// Module ID: 21017
+// Function ID: 21018
 // Name: useLinkedGameOrganizationManagement
-// Dependencies: [19, 5258, 5234, 5259, 5269, 1391, 1071, 7768, 12380, 21059, 504, 20801, 5952, 2]
+// Dependencies: [19, 5230, 5206, 5231, 5241, 1391, 1071, 7740, 12507, 21018, 504, 20757, 20954, 5924, 2]
 // Exports: default
 
-// Module 21058 (useLinkedGameOrganizationManagement)
+// Module 21017 (useLinkedGameOrganizationManagement)
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
-import GuildChannelStore from "GuildChannelStore" /* 5258 */;
-import GuildRoleStore from "GuildRoleStore" /* 5234 */;
-import PermissionStore from "PermissionStore" /* 5259 */;
-import RelationshipStore from "RelationshipStore" /* 5269 */;
+import GuildChannelStore from "GuildChannelStore" /* 5230 */;
+import GuildRoleStore from "GuildRoleStore" /* 5206 */;
+import PermissionStore from "PermissionStore" /* 5231 */;
+import RelationshipStore from "RelationshipStore" /* 5241 */;
 import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
 
@@ -43,7 +43,11 @@ export default function useLinkedGameOrganizationManagement(id, id2) {
   const obj4 = require("get initialized");
   const stateFromStoresArray = obj4.useStateFromStoresArray(items2, () => {
     const sortedRoles = GuildRoleStore.getSortedRoles(id);
-    return sortedRoles.filter((tags) => tags.tags.game_organization_id === id2 && tags.tags.game_organization_application_id === applicationId);
+    return sortedRoles.filter((item) => {
+      const obj = closure_0(id2[12]);
+      const obj2 = { id, applicationId };
+      return obj.isRoleFromGameOrganization(item, obj2);
+    });
   }, items3);
   const items4 = [stateFromStoresArray1];
   const items5 = [id, id2, applicationId];
@@ -73,7 +77,7 @@ export default function useLinkedGameOrganizationManagement(id, id2) {
       const obj = { id: id.id, channelName: obj2.computeChannelName(id, closure_1_8, closure_1_7), chatName: lobby_name };
       const linkedLobby = id.linkedLobby;
       lobby_name = undefined;
-      obj2 = id(id2[12]);
+      obj2 = id(id2[13]);
       if (linkedLobby != null) {
         lobby_name = linkedLobby.lobby_name;
       }

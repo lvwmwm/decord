@@ -1,15 +1,15 @@
-// Module ID: 5472
-// Function ID: 5473
+// Module ID: 5444
+// Function ID: 5445
 // Name: NavigationRouteUtils
-// Dependencies: [32, 19, 5473, 1509, 1272, 5474, 9937, 5905, 5921, 2]
+// Dependencies: [32, 19, 5445, 1509, 1272, 5446, 9909, 5877, 5893, 2]
 // Exports: coerceChannelSecondaryViewChatRoute, coerceICYMIRoute, coerceModalRoute, coerceSidebarRoute, getCurrentNavigationRouteName, getCurrentRouteParents, getICYMIRouteIfActive, getOpenModalKey, getSelectedChannelFromRoute, getSelectedGuildFromRoute, getTabsRouteIfActive, isGuildsOnTopOfTabs, navigateToChannel, navigateToContextMenuCommands, navigateToCreateThread, navigateToNewGroupDM, navigateToRootTab, popAllModals, popModalsAboveKey, popScreens, pushModal, resetToAuthRoute, routesBelowFirstRemoved, setHomeDrawerState, useCurrentNavigationRouteName, useIsModalOpen, useOpenModalKey
 
-// Module 5472 (NavigationRouteUtils)
+// Module 5444 (NavigationRouteUtils)
 import v1 from "v1" /* 1272 */;
 import Link from "Link" /* 1509 */;
-import RootNavigationRef from "RootNavigationRef" /* 5473 */;
-import ChatInputUtils from "ChatInputUtils" /* 5921 */;
-import react_nativeDefault from "react-native" /* 9937 */;
+import RootNavigationRef from "RootNavigationRef" /* 5445 */;
+import ChatInputUtils from "ChatInputUtils" /* 5893 */;
+import react_nativeDefault from "react-native" /* 9909 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -20,7 +20,7 @@ let _require;
 let closure_4;
 let hasOwnProperty;
 let tmp;
-const Types = tmp(5905);
+const Types = tmp(5877);
 function modalRoutesAboveMain(routes) {
   const items = [];
   const substr = routes.slice(1);
@@ -369,7 +369,7 @@ export function navigateToRootTab(drawerOpen) {
   let obj3;
   let screen;
   let tmp2Result4;
-  let obj = icymiScreen(5473);
+  let obj = icymiScreen(5445);
   const rootNavigationRef = obj.getRootNavigationRef();
   ({ screen, forceNavigate } = drawerOpen);
   if (null != rootNavigationRef) {
@@ -388,35 +388,37 @@ export function navigateToRootTab(drawerOpen) {
           if (forceNavigate) {
             let obj2 = { screen, params: obj3 };
             obj3 = { guildId, channelId, drawerOpen: drawerOpen.drawerOpen };
-            const tmp2Result = icymiScreen(5473);
+            const tmp2Result = icymiScreen(5445);
             const rootNavigationRef1 = tmp2Result.getRootNavigationRef();
             if (null != rootNavigationRef1) {
               if (rootNavigationRef1.isReady()) {
                 if (tmp4) {
                   const rootState = rootNavigationRef1.getRootState();
                   const obj4 = { name: "tabs", key: "tabs-" + tmp2Result4.v4(), params: obj2 };
-                  const wrapRouteForRootNavigator = icymiScreen(5474).wrapRouteForRootNavigator;
-                  icymiScreen(5474);
+                  const wrapRouteForRootNavigator = icymiScreen(5446).wrapRouteForRootNavigator;
+                  icymiScreen(5446);
                   const _HermesInternal = HermesInternal;
                   const items = [obj4];
                   const items1 = [];
                   tmp2Result4 = icymiScreen(1272);
                   const arraySpreadResult = HermesBuiltin.arraySpread(items1, wrapRouteForRootNavigator(items), 0);
                   HermesBuiltin.arraySpread(items1, modalRoutesAboveMain(rootState.routes), arraySpreadResult);
-                  const dispatch = rootNavigationRef1.dispatch;
-                  let CommonActions = tmp2(1509).CommonActions;
-                  const reset = CommonActions.reset;
+                  const dispatch2 = rootNavigationRef1.dispatch;
+                  const CommonActions2 = tmp2(1509).CommonActions;
+                  const reset = CommonActions2.reset;
                   const obj5 = { routes: items1, index: items1.length - 1 };
                   const merged = Object.assign(rootState);
-                  dispatch(reset(obj5));
+                  dispatch2(reset(obj5));
                 } else {
                   rootNavigationRef1.navigate("tabs", obj2, { pop: true });
                 }
               }
             }
           } else {
+            const dispatch = rootNavigationRef.dispatch;
+            let CommonActions = tmp2(1509).CommonActions;
             const obj6 = { guildId, channelId, drawerOpen: drawerOpen.drawerOpen };
-            rootNavigationRef.setParams(obj6);
+            dispatch(CommonActions.setParams(obj6));
           }
         } else if ("notifications" === screen) {
           if (forceNavigate) {
@@ -468,7 +470,7 @@ export function pushModal(trigger) {
   let tmp4 = null == rootNavigationRef || !rootNavigationRef.isReady();
   if (!tmp4) {
     if (runningTTIAutomationResult) {
-      runningTTIAutomationResult = trigger.trigger !== tmp(5905).ModalOpenTrigger.USER_INTERACTION;
+      runningTTIAutomationResult = trigger.trigger !== tmp(5877).ModalOpenTrigger.USER_INTERACTION;
     }
     tmp4 = runningTTIAutomationResult;
   }
@@ -1150,19 +1152,21 @@ export function setHomeDrawerState(drawerOpen) {
     if (rootNavigationRef != null) {
       currentRoute = rootNavigationRef.getCurrentRoute();
     }
-    let tmp2 = null != currentRoute;
-    if (tmp2) {
-      let tmp3;
+    let tmp4 = null != currentRoute;
+    if (tmp4) {
+      let tmp5;
       if (null != currentRoute) {
         if ("guilds" === currentRoute.name) {
-          tmp3 = currentRoute;
+          tmp5 = currentRoute;
         }
       }
-      tmp2 = null != tmp3;
+      tmp4 = null != tmp5;
     }
-    if (tmp2) {
+    if (tmp4) {
+      const dispatch = rootNavigationRef.dispatch;
+      const CommonActions = Link.CommonActions;
       const obj2 = { drawerOpen };
-      rootNavigationRef.setParams(obj2);
+      dispatch(CommonActions.setParams(obj2));
     }
   }
 }

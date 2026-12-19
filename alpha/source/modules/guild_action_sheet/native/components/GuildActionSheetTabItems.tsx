@@ -1,22 +1,22 @@
-// Module ID: 15714
-// Function ID: 15715
+// Module ID: 15774
+// Function ID: 15775
 // Name: GuildActionSheetTabItems
-// Dependencies: [19, 5179, 5258, 5231, 1071, 21, 15692, 8621, 504, 10838, 10835, 6187, 8201, 1114, 10251, 575, 5715, 15715, 15716, 5764, 6188, 11008, 8551, 7716, 10858, 9356, 15717, 2]
+// Dependencies: [19, 5151, 5230, 5203, 1071, 21, 15752, 8593, 504, 10811, 10808, 6159, 8173, 1114, 10224, 575, 5687, 15775, 15776, 5736, 6160, 11176, 8523, 7688, 10831, 9328, 15777, 2]
 // Exports: default
 
-// Module 15714 (GuildActionSheetTabItems)
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5715 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
-import BoostingActionCreatorsAll from "BoostingActionCreators" /* 6188 */;
-import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7716 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9356 */;
-import utils_InstantInviteUtils from "utils/InstantInviteUtils" /* 10838 */;
-import GuildActionSheetAnalyticsUtils from "GuildActionSheetAnalyticsUtils" /* 15715 */;
-import GuildActionSheetTypes from "GuildActionSheetTypes" /* 15716 */;
+// Module 15774 (GuildActionSheetTabItems)
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5687 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
+import BoostingActionCreatorsAll from "BoostingActionCreators" /* 6160 */;
+import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7688 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9328 */;
+import utils_InstantInviteUtils from "utils/InstantInviteUtils" /* 10811 */;
+import GuildActionSheetAnalyticsUtils from "GuildActionSheetAnalyticsUtils" /* 15775 */;
+import GuildActionSheetTypes from "GuildActionSheetTypes" /* 15776 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import GuildChannelStore from "GuildChannelStore" /* 5258 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5231 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import GuildChannelStore from "GuildChannelStore" /* 5230 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -30,7 +30,7 @@ let map1;
 let metroImportAll;
 let tmp3;
 let unpackModuleId;
-const instant_invite_InstantInviteUtils = tmp3(10835);
+const instant_invite_InstantInviteUtils = tmp3(10808);
 ({ AnalyticEvents: metroImportAll, AnalyticsObjects: c9, AnalyticsSections: c10, InstantInviteSources: unpackModuleId } = Constants);
 ({ jsx: closure_12, jsxs: map1 } = Fragment);
 let result = size.fileFinishedImporting("modules/guild_action_sheet/native/components/GuildActionSheetTabItems.tsx");
@@ -46,14 +46,14 @@ export default function GuildActionSheetTabItems(guild) {
   let obj7;
   guild = guild.guild;
   const tmp = guild;
-  let obj = guild(15692);
+  let obj = guild(15752);
   let canAccessSettings = obj.useGuildActionSheetPermissions(guild).canAccessSettings;
   let tmp3 = canAccessSettings;
-  const total = canAccessSettings(8621)(guild.id).total;
+  const total = canAccessSettings(8593)(guild.id).total;
   let obj2 = guild(504);
   const items = [GuildChannelStore];
   const stateFromStores = obj2.useStateFromStores(items, () => GuildChannelStore.getChannels(guild.id));
-  let obj3 = guild(10838);
+  let obj3 = guild(10811);
   let shouldRenderInviteResult = obj3.shouldRenderInvite(stateFromStores, guild);
   const items1 = [stateFromStores, guild];
   dependencyMap = react.useCallback(() => {
@@ -69,8 +69,8 @@ export default function GuildActionSheetTabItems(guild) {
     }
   }, items1);
   let obj4 = { direction: "horizontal", style: { flexWrap: "wrap" }, children: items2 };
-  const ButtonGroup = guild(6187).ButtonGroup;
-  const IconButton = guild(8201).IconButton;
+  const ButtonGroup = guild(6159).ButtonGroup;
+  const IconButton = guild(8173).IconButton;
   const tmp6 = closure_13;
   if (total > 0) {
     const intl2 = tmp(1114).intl;
@@ -101,13 +101,13 @@ export default function GuildActionSheetTabItems(guild) {
     }
   };
   obj7 = { color: tmp3(575).unsafe_rawColors.GUILD_BOOSTING_PINK };
-  BoostGemIcon = tmp(10251).BoostGemIcon;
+  BoostGemIcon = tmp(10224).BoostGemIcon;
   items2 = [tmp7(IconButton, obj6), , , , ];
   if (shouldRenderInviteResult) {
     const obj8 = {
       variant: "secondary",
       label: intl3.string(tmp(1114).t.VINpSK),
-      icon: tmp3(11008),
+      icon: tmp3(11176),
       grow: true,
       onPress() {
           const obj = GuildActionSheetAnalyticsUtils;
@@ -118,7 +118,7 @@ export default function GuildActionSheetTabItems(guild) {
           closure_3();
         }
     };
-    const IconButton2 = tmp(8201).IconButton;
+    const IconButton2 = tmp(8173).IconButton;
     intl3 = tmp(1114).intl;
     shouldRenderInviteResult = tmp7(IconButton2, obj8);
   }
@@ -126,7 +126,7 @@ export default function GuildActionSheetTabItems(guild) {
   const obj9 = {
     variant: "secondary",
     label: intl4.string(tmp(1114).t.HcoRu0),
-    icon: tmp3(8551),
+    icon: tmp3(8523),
     grow: true,
     onPress() {
       const obj = GuildActionSheetAnalyticsUtils;
@@ -138,14 +138,14 @@ export default function GuildActionSheetTabItems(guild) {
       obj4.open(guild.id);
     }
   };
-  const IconButton3 = tmp(8201).IconButton;
+  const IconButton3 = tmp(8173).IconButton;
   intl4 = tmp(1114).intl;
   items2[2] = closure_12(IconButton3, obj9);
   if (canAccessSettings) {
     const obj10 = {
       variant: "secondary",
       label: intl5.string(tmp(1114).t["3D5yo/"]),
-      icon: tmp3(10858),
+      icon: tmp3(10831),
       grow: true,
       onPress() {
           const obj = GuildActionSheetAnalyticsUtils;
@@ -157,11 +157,11 @@ export default function GuildActionSheetTabItems(guild) {
           obj4.open(guild.id);
         }
     };
-    const IconButton4 = tmp(8201).IconButton;
+    const IconButton4 = tmp(8173).IconButton;
     intl5 = tmp(1114).intl;
     canAccessSettings = tmp7(IconButton4, obj10);
   }
   items2[3] = canAccessSettings;
-  items2[4] = closure_12(tmp3(15717), { guild });
+  items2[4] = closure_12(tmp3(15777), { guild });
   return tmp6(ButtonGroup, obj4);
 };

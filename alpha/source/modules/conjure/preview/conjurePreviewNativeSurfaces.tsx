@@ -1,13 +1,13 @@
-// Module ID: 15348
-// Function ID: 15349
+// Module ID: 15413
+// Function ID: 15414
 // Name: conjurePreviewNativeSurfaces
-// Dependencies: [5508, 1071, 15349, 10949, 10947, 7894, 2]
+// Dependencies: [5480, 1071, 15414, 10929, 10927, 7866, 2]
 // Exports: beginNativeSurfaceSessionForFrame, holdPreviewGameCaptureAnswers
 
-// Module 15348 (conjurePreviewNativeSurfaces)
+// Module 15413 (conjurePreviewNativeSurfaces)
 import Constants from "Constants" /* 1071 */;
-import RpcCommandInterception from "RpcCommandInterception" /* 7894 */;
-import FramesStore from "FramesStore" /* 5508 */;
+import RpcCommandInterception from "RpcCommandInterception" /* 7866 */;
+import FramesStore from "FramesStore" /* 5480 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -96,7 +96,7 @@ function answerFor(cmd) {
                       return conjureDevicePermissionStatus;
                     })
           };
-          prop = tmp9(10949).CONJURE_DEVICE_PERMISSION_NAMES;
+          prop = tmp9(10929).CONJURE_DEVICE_PERMISSION_NAMES;
         }
         tmp8 = obj3;
       }
@@ -215,15 +215,15 @@ let obj = {
   },
   [RPCCommands.REQUEST_DEVICE_PERMISSIONS]: (args) => {
     let found;
-    const f110967 = (permission) => ({ permission, state: "denied" });
+    const f111207 = (permission) => ({ permission, state: "denied" });
     if (Array.isArray(args.args.permissions)) {
       const permissions = args.args.permissions;
       found = permissions.filter((item) => typeof item === "string");
     } else {
       found = [];
     }
-    obj = { result: { permissions: found.map(f110967) }, answered: "denied; an agent may not grant device access", options: found };
-    ({ permissions: found.map(f110967) });
+    obj = { result: { permissions: found.map(f111207) }, answered: "denied; an agent may not grant device access", options: found };
+    ({ permissions: found.map(f111207) });
     return obj;
   },
   [RPCCommands.CAPTURE_SCREEN]: () => ({ result: { status: "permission_denied" }, answered: "denied; an agent may not capture the screen" }),
@@ -232,6 +232,7 @@ let obj = {
   [RPCCommands.READ_LOCAL_CLIP_VIDEO]: () => ({ result: { status: "permission_denied" }, answered: "denied; an agent may not read local clips" }),
   [RPCCommands.CREATE_LOCAL_CLIP]: () => ({ result: { status: "permission_denied" }, answered: "denied; an agent may not save a clip for the user" }),
   [RPCCommands.END_LOCAL_CLIPS_SESSION]: () => ({ result: { status: "permission_denied" }, answered: "denied; an agent may not end a Clips session for the user" }),
+  [RPCCommands.SAVE_LOCAL_CLIP_EXPORT]: () => ({ result: { status: "permission_denied" }, answered: "denied; an agent may not save local clips for the user" }),
   [RPCCommands.SELECT_VOICE_CHANNEL]: (args) => {
     const channel_id = args.args.channel_id;
     let subject;
@@ -249,8 +250,8 @@ let obj = {
   [RPCCommands.HIDE_TOOLTIP]: () => ({ result: { hidden: true }, answered: "hidden" }),
   [RPCCommands.OPEN_MEDIA_VIEWER]: () => ({ result: { opened: true }, answered: "opened" }),
   [RPCCommands.SHOW_TOAST]: () => ({ result: { shown: true }, answered: "shown" }),
-  [RPCCommands.OPEN_INVITE_DIALOG]: () => ({ result: "clearTimeout", answered: "<string:1880642270>" }),
-  [RPCCommands.OPEN_SHARE_MOMENT_DIALOG]: () => ({ result: "clearTimeout", answered: "<string:1880642270>" })
+  [RPCCommands.OPEN_INVITE_DIALOG]: () => ({ result: "clearTimeout", answered: -1671986978 }),
+  [RPCCommands.OPEN_SHARE_MOMENT_DIALOG]: () => ({ result: "clearTimeout", answered: -1671986978 })
 };
 let closure_7 = {
   drain() {
@@ -286,8 +287,8 @@ export function beginNativeSurfaceSessionForFrame(iframeId, beneathBatches) {
       arr = closure_8;
     }
     let tmp7 = dependencyMap;
-    let setRpcCommandInterceptor = obj2(7894).setRpcCommandInterceptor;
-    obj2(7894);
+    let setRpcCommandInterceptor = obj2(7866).setRpcCommandInterceptor;
+    obj2(7866);
     if (arr.length > 0) {
       tmp10 = answerFor;
     } else {

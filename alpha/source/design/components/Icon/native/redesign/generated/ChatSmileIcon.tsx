@@ -1,14 +1,14 @@
-// Module ID: 15333
-// Function ID: 15334
+// Module ID: 15398
+// Function ID: 15399
 // Name: ChatSmileIcon
-// Dependencies: [19, 21, 575, 6050, 15334, 2]
+// Dependencies: [19, 21, 575, 6022, 15399, 2]
 // Exports: ChatSmileIcon
 
-// Module 15333 (ChatSmileIcon)
+// Module 15398 (ChatSmileIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6050 */;
-import AssetRegistry from "AssetRegistry" /* 15334 */;
+import BaseIconImage2 from "BaseIconImage" /* 6022 */;
+import AssetRegistry from "AssetRegistry" /* 15399 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

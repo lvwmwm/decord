@@ -1,30 +1,30 @@
-// Module ID: 19991
-// Function ID: 19992
+// Module ID: 19948
+// Function ID: 19949
 // Name: AddFriendsScreen
-// Dependencies: [32, 5, 19, 17, 9927, 5269, 1391, 13909, 1071, 13887, 21, 5327, 575, 13885, 8090, 6045, 1114, 10834, 13889, 1382, 7762, 7789, 7515, 19992, 5864, 1259, 5907, 563, 12, 5527, 18597, 7768, 10728, 10859, 6797, 10725, 6952, 6049, 6910, 19993, 19994, 19996, 19997, 2]
+// Dependencies: [32, 5, 19, 17, 9899, 5241, 1391, 13977, 1071, 13955, 21, 5299, 575, 13953, 8062, 6017, 1114, 10807, 13957, 1382, 7734, 7761, 7487, 19949, 5836, 1259, 5879, 563, 12, 5499, 18654, 7740, 10701, 10832, 6769, 10698, 6924, 6021, 6882, 19950, 19951, 19953, 19954, 2]
 // Exports: default
 
-// Module 19991 (AddFriendsScreen)
+// Module 19948 (AddFriendsScreen)
 import _modDef12 from "module_12" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5907 */;
-import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 8090 */;
-import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 13885 */;
-import ContactSyncConstants from "ContactSyncConstants" /* 13887 */;
-import FriendsScreenConstants from "FriendsScreenConstants" /* 13909 */;
-import IncomingRequestRow from "IncomingRequestRow" /* 19994 */;
-import ContactSuggestionRow2 from "ContactSuggestionRow" /* 19996 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5879 */;
+import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 8062 */;
+import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 13953 */;
+import ContactSyncConstants from "ContactSyncConstants" /* 13955 */;
+import FriendsScreenConstants from "FriendsScreenConstants" /* 13977 */;
+import IncomingRequestRow from "IncomingRequestRow" /* 19951 */;
+import ContactSuggestionRow2 from "ContactSuggestionRow" /* 19953 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GameRelationshipStore from "GameRelationshipStore" /* 9927 */;
-import RelationshipStore from "RelationshipStore" /* 5269 */;
+import GameRelationshipStore from "GameRelationshipStore" /* 9899 */;
+import RelationshipStore from "RelationshipStore" /* 5241 */;
 import UserStore from "UserStore" /* 1391 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let c5, constants;
@@ -65,7 +65,7 @@ let props = function _handleShare() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c4;
@@ -118,7 +118,7 @@ let props = function _handleShare() {
           PJf9P9 = closure_130_0(closure_130_2[16]).t.PJf9P9;
           closure_0(obj7);
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp19) {
         let closure_3 = tmp19;
@@ -134,12 +134,12 @@ let props = function _handleShare() {
   return obj(...arguments);
 };
 function areHydratedGameFriendRequestRowStatesEqual(arr, arg1) {
-  const f121923 = (user, index) => user.user === closure_0[index].user && user.applicationId === closure_0[index].applicationId;
+  const f121823 = (user, index) => user.user === closure_0[index].user && user.applicationId === closure_0[index].applicationId;
   let closure_0 = arg1;
   let tmp = arr === arg1;
   if (!tmp) {
-    tmp = arr.length === arg1.length && arr.every(f121923);
-    const tmp2 = arr.length === arg1.length && arr.every(f121923);
+    tmp = arr.length === arg1.length && arr.every(f121823);
+    const tmp2 = arr.length === arg1.length && arr.every(f121823);
   }
   return tmp;
 }

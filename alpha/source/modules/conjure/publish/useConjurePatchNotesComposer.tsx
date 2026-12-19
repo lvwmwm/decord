@@ -1,14 +1,14 @@
-// Module ID: 10944
-// Function ID: 10945
+// Module ID: 10924
+// Function ID: 10925
 // Name: useConjurePatchNotesComposer
-// Dependencies: [5, 32, 19, 5258, 5332, 504, 7832, 10089, 10945, 10946, 8750, 6158, 2]
+// Dependencies: [5, 32, 19, 5230, 5304, 504, 7804, 10061, 10925, 10926, 8722, 6130, 2]
 // Exports: default
 
-// Module 10944 (useConjurePatchNotesComposer)
-import GuildChannelStore2 from "GuildChannelStore" /* 5258 */;
-import MessageConstants from "MessageConstants" /* 5332 */;
-import ConjureUtils from "ConjureUtils" /* 7832 */;
-import ConjurePatchNotesChannel from "ConjurePatchNotesChannel" /* 10945 */;
+// Module 10924 (useConjurePatchNotesComposer)
+import GuildChannelStore2 from "GuildChannelStore" /* 5230 */;
+import MessageConstants from "MessageConstants" /* 5304 */;
+import ConjureUtils from "ConjureUtils" /* 7804 */;
+import ConjurePatchNotesChannel from "ConjurePatchNotesChannel" /* 10925 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -119,7 +119,7 @@ export default function useConjurePatchNotesComposer(projectId) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } else {
           let c2;
@@ -147,7 +147,7 @@ export default function useConjurePatchNotesComposer(projectId) {
               c2 = 0;
               if (closure_129_0.cancelled) {
                 c4 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "+95" };
               } else {
                 closure_1_10(false);
                 closure_1_11(true);
@@ -180,7 +180,7 @@ export default function useConjurePatchNotesComposer(projectId) {
                 }
               }
               c4 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "+95" };
             }
           } catch (tmp38) {
             if (0 === c2) {
@@ -235,7 +235,7 @@ export default function useConjurePatchNotesComposer(projectId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {

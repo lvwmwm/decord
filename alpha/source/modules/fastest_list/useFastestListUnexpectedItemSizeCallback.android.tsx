@@ -1,11 +1,11 @@
-// Module ID: 7524
-// Function ID: 7525
+// Module ID: 7496
+// Function ID: 7497
 // Name: useFastestListUnexpectedItemSizeCallback
-// Dependencies: [19, 7525, 2]
+// Dependencies: [19, 7497, 2]
 // Exports: default
 
-// Module 7524 (useFastestListUnexpectedItemSizeCallback)
-import FastestListLogger from "FastestListLogger" /* 7525 */;
+// Module 7496 (useFastestListUnexpectedItemSizeCallback)
+import FastestListLogger from "FastestListLogger" /* 7497 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

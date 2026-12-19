@@ -1,13 +1,13 @@
-// Module ID: 21403
-// Function ID: 21404
+// Module ID: 21365
+// Function ID: 21366
 // Name: BackgroundSync
-// Dependencies: [5910, 502, 2126, 3, 5223, 20592, 2]
+// Dependencies: [5882, 502, 2126, 3, 5195, 20549, 2]
 
-// Module 21403 (BackgroundSync)
+// Module 21365 (BackgroundSync)
 import LoggerDefault from "Logger" /* 3 */;
-import DatabaseManagerDefault from "DatabaseManager" /* 5223 */;
-import background_sync_BackgroundSync from "background_sync/BackgroundSync" /* 20592 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5910 */;
+import DatabaseManagerDefault from "DatabaseManager" /* 5195 */;
+import background_sync_BackgroundSync from "background_sync/BackgroundSync" /* 20549 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5882 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import AppStateStore from "AppStateStore" /* 2126 */;
 import size from "module_2" /* 2 */;

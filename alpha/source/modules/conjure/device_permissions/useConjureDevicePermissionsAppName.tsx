@@ -1,13 +1,13 @@
-// Module ID: 14884
-// Function ID: 14885
+// Module ID: 14953
+// Function ID: 14954
 // Name: useConjureDevicePermissionsAppName
-// Dependencies: [2173, 5481, 504, 12448, 2]
+// Dependencies: [2173, 5453, 504, 11059, 2]
 // Exports: default
 
-// Module 14884 (useConjureDevicePermissionsAppName)
-import isConjureApplicationDefault from "isConjureApplication" /* 12448 */;
+// Module 14953 (useConjureDevicePermissionsAppName)
+import isConjureApplicationDefault from "isConjureApplication" /* 11059 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5481 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5453 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

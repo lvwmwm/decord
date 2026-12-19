@@ -1,51 +1,54 @@
-// Module ID: 14242
-// Function ID: 14243
+// Module ID: 14310
+// Function ID: 14311
 // Name: FistBumpSpotIllustration
-// Dependencies: [19, 21, 14243, 14244, 14245, 7052, 6051, 2]
-// Exports: FistBumpSpotIllustration
+// Dependencies: [19, 21, 14311, 14312, 14313, 7024, 6023, 2]
 
-// Module 14242 (FistBumpSpotIllustration)
+// Module 14310 (FistBumpSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7052 */;
-import _modDef14243 from "module_14243" /* 14243 */;
-import _modDef14244 from "module_14244" /* 14244 */;
-import _modDef14245 from "module_14245" /* 14245 */;
+import react_native from "react-native" /* 7024 */;
+import _modDef14311 from "module_14311" /* 14311 */;
+import _modDef14312 from "module_14312" /* 14312 */;
+import _modDef14313 from "module_14313" /* 14313 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
+class FistBumpSpotIllustration {
+  constructor(width) {
+    let accessibilityLabel;
+    let accessible;
+    let obj2;
+    let obj3;
+    let resizeMode;
+    width = width.width;
+    const height = width.height;
+    let num = width.scale;
+    ({ accessible, accessibilityLabel, resizeMode } = width);
+    if (num === undefined) {
+      num = 1;
+    }
+    const items = [width, height, num];
+    const memo = react.useMemo(() => {
+      size = { width, height, scale: num, intrinsicWidth: 288, intrinsicHeight: 162 };
+      obj = react_native;
+      return obj.getAssetSizeStyle(size);
+    }, items);
+    obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode: obj3.getAssetResizeMode(resizeMode) };
+    height(num[6]);
+    obj2 = width(num[5]);
+    obj3 = width(num[5]);
+    return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={obj3.getAssetResizeMode(resizeMode)} />;
+  }
+}
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef14243 };
+let obj2 = { uri: _modDef14311 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef14244 };
+let obj3 = { uri: _modDef14312 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef14245 };
-({ uri: _modDef14245 });
+obj[3] = { uri: _modDef14313 };
+FistBumpSpotIllustration.asset = { kind: "illustration", width: 288, height: 162 };
+({ uri: _modDef14313 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/FistBumpSpotIllustration.native.tsx");
 
-export function FistBumpSpotIllustration(width) {
-  let accessibilityLabel;
-  let accessible;
-  let obj2;
-  let obj3;
-  let resizeMode;
-  width = width.width;
-  const height = width.height;
-  let num = width.scale;
-  ({ accessible, accessibilityLabel, resizeMode } = width);
-  if (num === undefined) {
-    num = 1;
-  }
-  const items = [width, height, num];
-  const memo = react.useMemo(() => {
-    size = { width, height, scale: num, intrinsicWidth: 288, intrinsicHeight: 162 };
-    obj = react_native;
-    return obj.getAssetSizeStyle(size);
-  }, items);
-  obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode: obj3.getAssetResizeMode(resizeMode) };
-  height(num[6]);
-  obj2 = width(num[5]);
-  obj3 = width(num[5]);
-  return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={obj3.getAssetResizeMode(resizeMode)} />;
-}
+export { FistBumpSpotIllustration };

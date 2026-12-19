@@ -1,10 +1,10 @@
-// Module ID: 5722
-// Function ID: 5723
+// Module ID: 5694
+// Function ID: 5695
 // Name: AppAnalyticsUtilsAdditional
 // Dependencies: [2]
 // Exports: getVoiceAnalyticsMetadataAdditional
 
-// Module 5722 (AppAnalyticsUtilsAdditional)
+// Module 5694 (AppAnalyticsUtilsAdditional)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/app_analytics/AppAnalyticsUtilsAdditional.native.tsx");

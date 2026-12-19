@@ -1,14 +1,14 @@
-// Module ID: 21295
-// Function ID: 21296
+// Module ID: 21254
+// Function ID: 21255
 // Name: GlobalDiscoveryServersFeaturedSearchManager
-// Dependencies: [5, 15933, 9358, 1071, 7715, 21296, 572, 1288, 1495, 21297, 9115, 2]
+// Dependencies: [5, 15991, 9330, 1071, 7687, 21255, 572, 1288, 1495, 21256, 9087, 2]
 
-// Module 21295 (GlobalDiscoveryServersFeaturedSearchManager)
+// Module 21254 (GlobalDiscoveryServersFeaturedSearchManager)
 import Constants from "Constants" /* 1071 */;
-import GlobalDiscoveryServersConstants from "GlobalDiscoveryServersConstants" /* 9358 */;
-import GlobalDiscoveryServersSearchResultsStoreDefault from "GlobalDiscoveryServersSearchResultsStore" /* 15933 */;
+import GlobalDiscoveryServersConstants from "GlobalDiscoveryServersConstants" /* 9330 */;
+import GlobalDiscoveryServersSearchResultsStoreDefault from "GlobalDiscoveryServersSearchResultsStore" /* 15991 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7715 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;
 import size from "module_2" /* 2 */;
 
 let categoryId, closure_1, closure_4;
@@ -55,7 +55,7 @@ class GlobalDiscoveryServersFeaturedSearchManager extends AutomaticLifecycleMana
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         let c5;
@@ -139,7 +139,7 @@ class GlobalDiscoveryServersFeaturedSearchManager extends AutomaticLifecycleMana
             c5 = 0;
           }
           constants = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         } catch (tmp41) {
           closure_4 = tmp41;
           if (0 === c5) {

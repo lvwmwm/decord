@@ -1,26 +1,26 @@
-// Module ID: 12620
-// Function ID: 12621
+// Module ID: 12699
+// Function ID: 12700
 // Name: ConjurePrivateLinkSection
-// Dependencies: [5, 19, 17, 21, 5327, 575, 6046, 1114, 4462, 12621, 5764, 12623, 2127, 12616, 5777, 5781, 7796, 6045, 9118, 7043, 6952, 6964, 6073, 12624, 6060, 12626, 5855, 2]
+// Dependencies: [5, 19, 17, 21, 5299, 575, 6018, 1114, 4434, 12700, 5736, 12702, 2127, 12696, 5749, 5753, 7768, 6017, 9090, 7015, 6924, 6936, 6045, 12703, 6032, 12705, 5827, 2]
 // Exports: default
 
-// Module 12620 (ConjurePrivateLinkSection)
+// Module 12699 (ConjurePrivateLinkSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl8 from "intl" /* 1114 */;
 import asyncRequire from "asyncRequire" /* 2127 */;
-import _modDef4462 from "module_4462" /* 4462 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
-import useAlertStore from "useAlertStore" /* 5777 */;
-import AlertModal2 from "AlertModal" /* 5781 */;
-import ToastUtils from "ToastUtils" /* 6045 */;
-import ClipboardUtils from "ClipboardUtils" /* 7796 */;
-import showShareActionSheet from "showShareActionSheet" /* 9118 */;
-import conjureShareLinkMaxAges from "conjureShareLinkMaxAges" /* 12616 */;
+import _modDef4434 from "module_4434" /* 4434 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
+import useAlertStore from "useAlertStore" /* 5749 */;
+import AlertModal2 from "AlertModal" /* 5753 */;
+import ToastUtils from "ToastUtils" /* 6017 */;
+import ClipboardUtils from "ClipboardUtils" /* 7768 */;
+import showShareActionSheet from "showShareActionSheet" /* 9090 */;
+import conjureShareLinkMaxAges from "conjureShareLinkMaxAges" /* 12696 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let c0, c1;
@@ -101,7 +101,7 @@ export default function ConjurePrivateLinkSection(isOwner) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -129,7 +129,7 @@ export default function ConjurePrivateLinkSection(isOwner) {
           return obj;
         } else {
           c0 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp5) {
         c0 = 3;
@@ -154,7 +154,7 @@ export default function ConjurePrivateLinkSection(isOwner) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -193,7 +193,7 @@ export default function ConjurePrivateLinkSection(isOwner) {
             open("CONJURE_PRIVATE_LINK_RESET", obj);
           }
           setMaxAge = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp19) {
         setMaxAge = 3;
@@ -209,7 +209,7 @@ export default function ConjurePrivateLinkSection(isOwner) {
     const openLazy = ActionSheetActionCreatorsDefault.openLazy;
     ActionSheetActionCreatorsDefault;
     let obj = {
-      title: intl.string(_modDef4462.eMlOXz),
+      title: intl.string(_modDef4434.eMlOXz),
       options: prop.map((value) => {
         let obj2;
         const obj = { value, label: obj2.conjureShareLinkMaxAgeLabel(value) };
@@ -221,7 +221,7 @@ export default function ConjurePrivateLinkSection(isOwner) {
         return setMaxAge(arg0);
       }
     };
-    const tmp2 = asyncRequire(12623, dependencyMap.paths);
+    const tmp2 = asyncRequire(12702, dependencyMap.paths);
     intl = intl8.intl;
     prop = conjureShareLinkMaxAges.CONJURE_SHARE_LINK_MAX_AGES;
     openLazy(tmp2, "ConjurePrivateLinkMaxAge", obj, "stack");
@@ -235,13 +235,13 @@ export default function ConjurePrivateLinkSection(isOwner) {
     let items;
     let obj2;
     const openAlert = useAlertStore.openAlert;
-    const obj = { title: intl.string(_modDef4462.rg38hP), content: intl2.string(_modDef4462.LNDHxq), actions: metroImportAll(metroImportDefault, obj2) };
+    const obj = { title: intl.string(_modDef4434.rg38hP), content: intl2.string(_modDef4434.LNDHxq), actions: metroImportAll(metroImportDefault, obj2) };
     useAlertStore;
     const AlertModal = AlertModal2.AlertModal;
     intl = intl8.intl;
     intl2 = intl8.intl;
     obj2 = { children: items };
-    const obj3 = { variant: "destructive", text: intl3.string(_modDef4462.Zl16qn), onPress: callback1 };
+    const obj3 = { variant: "destructive", text: intl3.string(_modDef4434.Zl16qn), onPress: callback1 };
     const AlertActionButton = AlertModal2.AlertActionButton;
     intl3 = intl8.intl;
     items = [metroRequire(AlertActionButton, obj3), ];

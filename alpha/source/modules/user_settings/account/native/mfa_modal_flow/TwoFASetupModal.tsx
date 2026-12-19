@@ -1,22 +1,22 @@
-// Module ID: 17072
-// Function ID: 17073
+// Module ID: 17128
+// Function ID: 17129
 // Name: TwoFASetupModal
-// Dependencies: [19, 17, 17073, 21, 5327, 575, 1508, 1509, 17071, 7720, 5869, 1114, 17074, 6980, 17075, 17078, 17079, 17082, 6814, 7427, 7464, 2]
+// Dependencies: [19, 17, 17129, 21, 5299, 575, 1508, 1509, 17127, 7692, 5841, 1114, 17130, 6952, 17131, 17134, 17135, 17138, 6786, 7399, 7436, 2]
 // Exports: TwoFASetupModalScreen, default
 
-// Module 17072 (TwoFASetupModal)
+// Module 17128 (TwoFASetupModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
-import reactDefault from "react" /* 6814 */;
-import Navigator2 from "Navigator" /* 7464 */;
-import TwoFASetupModalActionCreatorsDefault from "TwoFASetupModalActionCreators" /* 17071 */;
-import TwoFAConstants from "TwoFAConstants" /* 17073 */;
-import TwoFASetupScanDefault from "TwoFASetupScan" /* 17078 */;
-import TwoFASetupEnterCodeDefault from "TwoFASetupEnterCode" /* 17079 */;
+import reactDefault from "react" /* 6786 */;
+import Navigator2 from "Navigator" /* 7436 */;
+import TwoFASetupModalActionCreatorsDefault from "TwoFASetupModalActionCreators" /* 17127 */;
+import TwoFAConstants from "TwoFAConstants" /* 17129 */;
+import TwoFASetupScanDefault from "TwoFASetupScan" /* 17134 */;
+import TwoFASetupEnterCodeDefault from "TwoFASetupEnterCode" /* 17135 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -36,7 +36,7 @@ const result = size.fileFinishedImporting("modules/user_settings/account/native/
 export default function TwoFASetupModal(initialRouteName) {
   let constants;
   let intl;
-  const f114395 = () => {
+  const f114629 = () => {
     let obj4;
     let obj6;
     let totpSecret;
@@ -97,8 +97,8 @@ export default function TwoFASetupModal(initialRouteName) {
   if (LANDING === undefined) {
     LANDING = TwoFAModalSetupSections.LANDING;
   }
-  let obj = { initialRouteName: LANDING, screens: reactDefault(f114395), headerBackTitle: intl.string(intl3.t["13/7kX"]), headerTitleAlign: "center" };
-  reactDefault(f114395);
+  let obj = { initialRouteName: LANDING, screens: reactDefault(f114629), headerBackTitle: intl.string(intl3.t["13/7kX"]), headerTitleAlign: "center" };
+  reactDefault(f114629);
   const Navigator = Navigator2.Navigator;
   intl = intl3.intl;
   return metroRequire(Navigator, obj);
@@ -124,9 +124,9 @@ export function TwoFASetupModalScreen(children) {
   const tmp9 = View;
   if (tmp10Result) {
     const obj4 = { bottom: true, style: tmp.floatingButton, children: closure_6(Button, obj5) };
-    const SafeAreaPaddingView = tmp2(7720).SafeAreaPaddingView;
+    const SafeAreaPaddingView = tmp2(7692).SafeAreaPaddingView;
     obj5 = { onPress: tmp7, text: stringResult };
-    Button = tmp2(5869).Button;
+    Button = tmp2(5841).Button;
     if (name === tmp5.SUCCESS) {
       const intl2 = tmp2(1114).intl;
       stringResult = intl2.string(tmp2(1114).t.i4jeWR);

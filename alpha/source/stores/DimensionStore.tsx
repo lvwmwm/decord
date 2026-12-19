@@ -1,9 +1,9 @@
-// Module ID: 6651
-// Function ID: 6652
+// Module ID: 6623
+// Function ID: 6624
 // Name: DimensionStore
 // Dependencies: [558, 504, 572, 2]
 
-// Module 6651 (DimensionStore)
+// Module 6623 (DimensionStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import shallowEqualDefault from "shallowEqual" /* 558 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

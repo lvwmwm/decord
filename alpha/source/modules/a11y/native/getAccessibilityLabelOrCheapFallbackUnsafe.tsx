@@ -1,11 +1,11 @@
-// Module ID: 8553
-// Function ID: 8554
+// Module ID: 8525
+// Function ID: 8526
 // Name: getAccessibilityLabelOrCheapFallbackUnsafe
-// Dependencies: [8554, 2]
+// Dependencies: [8526, 2]
 // Exports: getAccessibilityLabelOrCheapFallbackUnsafe
 
-// Module 8553 (getAccessibilityLabelOrCheapFallbackUnsafe)
-import useIsAccessibilityServiceEnabled from "useIsAccessibilityServiceEnabled" /* 8554 */;
+// Module 8525 (getAccessibilityLabelOrCheapFallbackUnsafe)
+import useIsAccessibilityServiceEnabled from "useIsAccessibilityServiceEnabled" /* 8526 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/a11y/native/getAccessibilityLabelOrCheapFallbackUnsafe.tsx");

@@ -1,17 +1,17 @@
-// Module ID: 21032
-// Function ID: 21033
+// Module ID: 20991
+// Function ID: 20992
 // Name: SelectOrganizationStep
-// Dependencies: [19, 21024, 21, 1508, 12530, 8143, 8145, 5854, 575, 21029, 1114, 2706, 21033, 12538, 5869, 21036, 2]
+// Dependencies: [19, 20983, 21, 1508, 12615, 8115, 8117, 5826, 575, 20988, 1114, 2708, 20992, 12623, 5841, 20995, 2]
 // Exports: SelectOrganizationStep
 
-// Module 21032 (SelectOrganizationStep)
+// Module 20991 (SelectOrganizationStep)
 import nativeDefault from "native" /* 575 */;
-import _modDef2706 from "module_2706" /* 2706 */;
-import useGameOrganizationApplicationConfigDefault from "useGameOrganizationApplicationConfig" /* 12530 */;
-import GameOrganizationsConstants from "GameOrganizationsConstants" /* 21024 */;
-import LinkGameOrganizationStepHeaderDefault from "LinkGameOrganizationStepHeader" /* 21029 */;
-import LinkableGameOrganizationListDefault from "LinkableGameOrganizationList" /* 21033 */;
-import getLinkGameOrganizationSteps from "getLinkGameOrganizationSteps" /* 21036 */;
+import _modDef2708 from "module_2708" /* 2708 */;
+import useGameOrganizationApplicationConfigDefault from "useGameOrganizationApplicationConfig" /* 12615 */;
+import GameOrganizationsConstants from "GameOrganizationsConstants" /* 20983 */;
+import LinkGameOrganizationStepHeaderDefault from "LinkGameOrganizationStepHeader" /* 20988 */;
+import LinkableGameOrganizationListDefault from "LinkableGameOrganizationList" /* 20992 */;
+import getLinkGameOrganizationSteps from "getLinkGameOrganizationSteps" /* 20995 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -45,11 +45,11 @@ export function SelectOrganizationStep(arg0) {
   importDefault = obj.useNavigation();
   const tmp3 = useGameOrganizationApplicationConfigDefault;
   const displayNoun = tmp3(game.getOfficialApplicationId()).displayNoun;
-  const ModalScreen = selectedGameOrganization(8143).ModalScreen;
-  const ModalContent = selectedGameOrganization(8145).ModalContent;
+  const ModalScreen = selectedGameOrganization(8115).ModalScreen;
+  const ModalContent = selectedGameOrganization(8117).ModalContent;
   const obj2 = { spacing: nativeDefault.space.PX_32, children: items };
-  const Stack = selectedGameOrganization(5854).Stack;
-  const obj3 = { title: intl.formatToPlainString(_modDef2706.GdDUCS, { displayNoun }), subtitle: intl2.formatToPlainString(_modDef2706.mI9ID5, obj4) };
+  const Stack = selectedGameOrganization(5826).Stack;
+  const obj3 = { title: intl.formatToPlainString(_modDef2708.GdDUCS, { displayNoun }), subtitle: intl2.formatToPlainString(_modDef2708.mI9ID5, obj4) };
   const tmp6 = LinkGameOrganizationStepHeaderDefault;
   intl = selectedGameOrganization(1114).intl;
   intl2 = selectedGameOrganization(1114).intl;
@@ -69,7 +69,7 @@ export function SelectOrganizationStep(arg0) {
   items[1] = closure_4(tmp7, obj5);
   items1 = [tmp5(ModalContent, obj7), ];
   const obj8 = { children: closure_4(Button, obj9) };
-  const ModalFooter = tmp(12538).ModalFooter;
+  const ModalFooter = tmp(12623).ModalFooter;
   obj9 = {
     text: intl3.string(tmp(1114).t["3PatSz"]),
     size: "lg",
@@ -86,7 +86,7 @@ export function SelectOrganizationStep(arg0) {
       }
     }
   };
-  Button = tmp(5869).Button;
+  Button = tmp(5841).Button;
   intl3 = tmp(1114).intl;
   items1[1] = closure_4(ModalFooter, obj8);
   return closure_5(ModalScreen, obj6);

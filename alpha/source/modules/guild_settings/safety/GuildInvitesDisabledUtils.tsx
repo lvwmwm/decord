@@ -1,12 +1,12 @@
-// Module ID: 13548
-// Function ID: 13549
+// Module ID: 13619
+// Function ID: 13620
 // Name: GuildInvitesDisabledUtils
-// Dependencies: [11034, 5259, 1071, 504, 2]
+// Dependencies: [11202, 5231, 1071, 504, 2]
 // Exports: useInvitesDisabled, useInvitesDisabledPermission, useShouldShowInvitesDisabledNotif
 
-// Module 13548 (GuildInvitesDisabledUtils)
-import GuildIncidentsStore from "GuildIncidentsStore" /* 11034 */;
-import PermissionStore from "PermissionStore" /* 5259 */;
+// Module 13619 (GuildInvitesDisabledUtils)
+import GuildIncidentsStore from "GuildIncidentsStore" /* 11202 */;
+import PermissionStore from "PermissionStore" /* 5231 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -15,11 +15,11 @@ let _require, guildIncident;
 
 let closure_4;
 let hasOwnProperty;
-const f106963 = () => {
+const f107241 = () => {
   const canResult = null != guild && PermissionStore.can(hasOwnProperty.MANAGE_GUILD, tmp);
   return canResult;
 };
-const f106964 = () => {
+const f107242 = () => {
   guildIncident = null;
   if (null != closure_0) {
     guildIncident = guildIncident.getGuildIncident(tmp.id);
@@ -34,13 +34,13 @@ export function useInvitesDisabledPermission(guild) {
   const items = [PermissionStore];
   const items1 = [guild];
   const obj = require("get initialized");
-  return obj.useStateFromStores(items, f106963, items1);
+  return obj.useStateFromStores(items, f107241, items1);
 }
 export function useInvitesDisabled(features) {
   _require = features;
   const items = [GuildIncidentsStore];
   const obj = require("get initialized");
-  const stateFromStores = obj.useStateFromStores(items, f106964);
+  const stateFromStores = obj.useStateFromStores(items, f107242);
   let hasItem;
   if (features != null) {
     features = features.features;
@@ -72,11 +72,11 @@ export function useShouldShowInvitesDisabledNotif(guild) {
   const items = [PermissionStore];
   const items1 = [guild];
   const obj = require("get initialized");
-  let stateFromStores = obj.useStateFromStores(items, f106963, items1);
+  let stateFromStores = obj.useStateFromStores(items, f107241, items1);
   _require = guild;
   const items2 = [GuildIncidentsStore];
   const obj2 = require("get initialized");
-  const stateFromStores1 = obj2.useStateFromStores(items2, f106964);
+  const stateFromStores1 = obj2.useStateFromStores(items2, f107242);
   let hasItem;
   if (guild != null) {
     const features = guild.features;

@@ -1,13 +1,13 @@
-// Module ID: 18861
-// Function ID: 18862
+// Module ID: 18918
+// Function ID: 18919
 // Name: WaterwheelsDiscoverAnalytics
-// Dependencies: [1071, 9103, 1259, 2]
+// Dependencies: [1071, 9075, 1259, 2]
 // Exports: getDiscoverActionParameters
 
-// Module 18861 (WaterwheelsDiscoverAnalytics)
+// Module 18918 (WaterwheelsDiscoverAnalytics)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 9103 */;
+import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 9075 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;
@@ -120,9 +120,7 @@ export function getDiscoverActionParameters(type, arg1) {
     str = "item_header";
   }
   type = type.type;
-  if ("expand_announcement" === type) {
-    return { actionType: "expand_announcement", gestureType: "press", targetElement: str, intentType: "open", destinationType: "none", guildId: type.guildId };
-  } else if ("add_game" === type) {
+  if ("add_game" === type) {
     return { actionType: "add_game", gestureType: "press", targetElement: str, intentType: "configure", destinationType: "none", guildId: null, gameId: type.gameId };
   } else if ("guild_profile" === type) {
     return { actionType: "press_guild_profile", gestureType: "press", targetElement: str, intentType: "navigate", destinationType: "guild_profile", guildId: type.guildId };

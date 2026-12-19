@@ -1,14 +1,14 @@
-// Module ID: 12023
-// Function ID: 12024
+// Module ID: 12175
+// Function ID: 12176
 // Name: ApexActionCreators
-// Dependencies: [109, 5, 502, 1249, 1071, 1288, 572, 1458, 5962, 504, 2]
+// Dependencies: [109, 5, 502, 1249, 1071, 1288, 572, 1458, 5934, 504, 2]
 // Exports: fetchApexExperimentsMetadata, fetchInstallationExperiments, fetchUserExperimentAssignments
 
-// Module 12023 (ApexActionCreators)
+// Module 12175 (ApexActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import experiment from "experiment" /* 5962 */;
+import experiment from "experiment" /* 5934 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -32,7 +32,7 @@ let obj = function _fetchApexExperimentsMetadata() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c4;
@@ -87,7 +87,7 @@ let obj = function _fetchApexExperimentsMetadata() {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp16) {
         closure_3 = tmp16;
@@ -116,7 +116,7 @@ obj = function _fetchUserExperimentAssignments() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -151,7 +151,7 @@ obj = function _fetchUserExperimentAssignments() {
           return obj;
         }
         c1 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       } catch (tmp7) {
         c1 = 3;
         throw tmp7;
@@ -233,7 +233,7 @@ obj = function _fetchAppExperimentAssignments() {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         let tmp39;
@@ -333,7 +333,7 @@ obj = function _fetchAppExperimentAssignments() {
                 } else {
                   c4 = 0;
                   c6 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "JSON", done: "+95" };
                 }
               } else {
                 const tmp6 = request;
@@ -344,7 +344,7 @@ obj = function _fetchAppExperimentAssignments() {
               c4 = 0;
             }
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp39) {
           if (0 === c4) {

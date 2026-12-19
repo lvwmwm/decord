@@ -1,21 +1,21 @@
-// Module ID: 11345
-// Function ID: 11346
+// Module ID: 11510
+// Function ID: 11511
 // Name: StickerPackHeader
-// Dependencies: [19, 17, 11212, 21, 5327, 575, 5855, 6650, 1189, 11346, 11347, 1114, 11348, 6961, 2]
+// Dependencies: [19, 17, 11377, 21, 5299, 575, 5827, 6622, 1189, 11511, 11512, 1114, 11513, 6933, 2]
 
-// Module 11345 (StickerPackHeader)
+// Module 11510 (StickerPackHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import StickersUtils from "StickersUtils" /* 6650 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11346 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 11347 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import StickersUtils from "StickersUtils" /* 6622 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11511 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 11512 */;
 import react from "react" /* 19 */;
-import StickerPickerConstants from "StickerPickerConstants" /* 11212 */;
+import StickerPickerConstants from "StickerPickerConstants" /* 11377 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
 
 let PADDING_HORIZONTAL;
@@ -27,7 +27,7 @@ let obj2;
 let obj3;
 let size;
 let tmp10;
-const StickerPackBannerDefault = tmp10(11348);
+const StickerPackBannerDefault = tmp10(11513);
 const View = react_native.View;
 ({ PADDING_VERTICAL, PADDING_HORIZONTAL } = StickerPickerConstants);
 ({ jsx: closure_4, jsxs: hasOwnProperty, Fragment: metroRequire } = Fragment);
@@ -88,12 +88,12 @@ const memoResult = react.memo(function StickerPackHeader(withDescription) {
   }
   if (flag) {
     const obj9 = { variant: "body-sm/medium", children: stickerPack.description };
-    flag = tmp4(tmp6(5855).Text, obj9);
+    flag = tmp4(tmp6(5827).Text, obj9);
   }
   const obj10 = { children: items1 };
   items1[1] = flag;
   const obj11 = { lineClamp: 1, variant: "body-xs/medium", color: "text-default", children: intl.format(intl2.t["0S3JpO"], obj12) };
-  const Text = tmp6(5855).Text;
+  const Text = tmp6(5827).Text;
   intl = tmp6(1114).intl;
   obj12 = { numStickers: stickerPack.stickers.length };
   items1[2] = React3(Text, obj11);
@@ -107,7 +107,7 @@ const memoResult = react.memo(function StickerPackHeader(withDescription) {
   if (null != onPress) {
     const obj15 = { style: items3, onPress, accessibilityRole: "header", children: tmp2Result };
     items3 = [tmp.section, style];
-    tmp4Result = tmp4(tmp6(6961).PressableOpacity, obj15);
+    tmp4Result = tmp4(tmp6(6933).PressableOpacity, obj15);
   } else {
     const obj28 = { style: items4, children: tmp2Result };
     items4 = [tmp.section, style];

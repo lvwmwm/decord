@@ -1,16 +1,16 @@
-// Module ID: 11060
-// Function ID: 11061
+// Module ID: 11228
+// Function ID: 11229
 // Name: SoundUtils
-// Dependencies: [11061, 5528, 5688, 3, 11063, 11064, 2]
+// Dependencies: [11229, 5500, 5660, 3, 11231, 11232, 2]
 // Exports: createSound, createSoundForPack, playSound
 
-// Module 11060 (SoundUtils)
+// Module 11228 (SoundUtils)
 import LoggerDefault from "Logger" /* 3 */;
-import Constants from "Constants" /* 5688 */;
-import getSoundsForPackDefault from "getSoundsForPack" /* 11063 */;
-import sound_playback_SoundUtils from "sound_playback/SoundUtils" /* 11064 */;
-import SoundpackStore from "SoundpackStore" /* 11061 */;
-import StreamerModeStore from "StreamerModeStore" /* 5528 */;
+import Constants from "Constants" /* 5660 */;
+import getSoundsForPackDefault from "getSoundsForPack" /* 11231 */;
+import sound_playback_SoundUtils from "sound_playback/SoundUtils" /* 11232 */;
+import SoundpackStore from "SoundpackStore" /* 11229 */;
+import StreamerModeStore from "StreamerModeStore" /* 5500 */;
 import size from "module_2" /* 2 */;
 
 const SoundOutputChannel = Constants.SoundOutputChannel;

@@ -1,11 +1,11 @@
-// Module ID: 20637
-// Function ID: 20638
+// Module ID: 20594
+// Function ID: 20595
 // Name: ExplicitMediaManagerUtils
-// Dependencies: [8382, 2]
+// Dependencies: [8354, 2]
 // Exports: hasAttachmentsEmbedsComponentsOrSnapshots, shouldJitterMessageScan
 
-// Module 20637 (ExplicitMediaManagerUtils)
-import ThreadMembersStore from "ThreadMembersStore" /* 8382 */;
+// Module 20594 (ExplicitMediaManagerUtils)
+import ThreadMembersStore from "ThreadMembersStore" /* 8354 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/explicit_media_redaction/ExplicitMediaManagerUtils.tsx");

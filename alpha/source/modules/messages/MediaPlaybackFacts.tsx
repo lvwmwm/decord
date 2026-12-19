@@ -1,10 +1,10 @@
-// Module ID: 11695
-// Function ID: 11696
+// Module ID: 11849
+// Function ID: 11850
 // Name: MediaPlaybackFacts
 // Dependencies: [2]
 // Exports: clearMediaPlaybackFactsForTest, getMediaPlaybackFacts, mediaItemIdFromSource, rememberMediaPlaybackFacts, resolveReportedMediaFacts
 
-// Module 11695 (MediaPlaybackFacts)
+// Module 11849 (MediaPlaybackFacts)
 import size_mod from "module_2" /* 2 */;
 
 let set;
@@ -16,6 +16,7 @@ let result = size.fileFinishedImporting("modules/messages/MediaPlaybackFacts.tsx
 
 export function rememberMediaPlaybackFacts(id) {
   let duration_secs;
+  let flags;
   id = id.id;
   if (null != id) {
     if ("" !== id) {
@@ -33,10 +34,14 @@ export function rememberMediaPlaybackFacts(id) {
       if (size == null) {
         size = null;
       }
-      const obj = { fileSize: size, fileDurationSec: duration_secs };
+      const obj = { fileSize: size, fileDurationSec: duration_secs, flags };
       duration_secs = id.duration_secs;
       if (duration_secs == null) {
         duration_secs = null;
+      }
+      flags = id.flags;
+      if (flags == null) {
+        flags = null;
       }
       const result = set(id, obj);
     }
@@ -85,6 +90,8 @@ export function getMediaPlaybackFacts(arg0) {
   return tmp5;
 }
 export function resolveReportedMediaFacts(mediaSource, fileDurationSec) {
+  let flags;
+  let tmp11;
   let tmp = null;
   if (null != mediaSource) {
     tmp = null;
@@ -122,13 +129,24 @@ export function resolveReportedMediaFacts(mediaSource, fileDurationSec) {
   if (fileSize == null) {
     fileSize = null;
   }
-  const obj = { fileSize, fileDurationSec };
+  const obj = { fileSize, fileDurationSec, attachmentId: tmp11, attachmentFlags: flags };
   fileDurationSec = undefined;
   if (tmp5 != null) {
     fileDurationSec = tmp5.fileDurationSec;
   }
   if (fileDurationSec == null) {
     fileDurationSec = tmp8;
+  }
+  tmp11 = null;
+  if (null != tmp5) {
+    tmp11 = tmp;
+  }
+  flags = undefined;
+  if (tmp5 != null) {
+    flags = tmp5.flags;
+  }
+  if (flags == null) {
+    flags = null;
   }
   return obj;
 }

@@ -1,17 +1,17 @@
-// Module ID: 12458
-// Function ID: 12459
+// Module ID: 11060
+// Function ID: 11061
 // Name: handleJoinEmbeddedActivity
-// Dependencies: [5, 2173, 5179, 5231, 1391, 5178, 2152, 12459, 5249, 10029, 12460, 12463, 11946, 12470, 12471, 12472, 10075, 2]
+// Dependencies: [5, 2173, 5151, 5203, 1391, 5150, 2152, 11061, 5221, 10001, 11062, 11065, 11072, 11073, 11074, 11075, 10047, 2]
 // Exports: default
 
-// Module 12458 (handleJoinEmbeddedActivity)
+// Module 11060 (handleJoinEmbeddedActivity)
 import Constants from "Constants" /* 2152 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5231 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
 import UserStore from "UserStore" /* 1391 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5178 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5150 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -43,7 +43,7 @@ let obj = function _handleJoinEmbeddedActivityInternal() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {

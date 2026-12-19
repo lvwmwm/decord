@@ -1,9 +1,9 @@
-// Module ID: 8409
-// Function ID: 8410
+// Module ID: 8381
+// Function ID: 8382
 // Name: FriendsSidebarExperiment
 // Dependencies: [1455, 2]
 
-// Module 8409 (FriendsSidebarExperiment)
+// Module 8381 (FriendsSidebarExperiment)
 import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 

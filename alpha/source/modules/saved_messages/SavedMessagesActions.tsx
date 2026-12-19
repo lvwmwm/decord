@@ -1,14 +1,14 @@
-// Module ID: 11725
-// Function ID: 11726
+// Module ID: 11879
+// Function ID: 11880
 // Name: SavedMessagesActions
-// Dependencies: [5, 11722, 1071, 1288, 11718, 572, 2]
+// Dependencies: [5, 11876, 1071, 1288, 11872, 572, 2]
 // Exports: deleteSavedMessage, fetchAndUpdateSavedMessages, fetchBookmarks, upsertSavedMessage
 
-// Module 11725 (SavedMessagesActions)
+// Module 11879 (SavedMessagesActions)
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 11722 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 11876 */;
 import size from "module_2" /* 2 */;
 
 let bookmarksFetchState, c3, c4, c8, results;
@@ -28,7 +28,7 @@ let obj = function _upsertSavedMessage() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -110,7 +110,7 @@ obj = function _fetchSavedMessages() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c2;
@@ -169,7 +169,7 @@ obj = function _fetchSavedMessages() {
             return obj10;
           } else {
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } else if (arg0 === 1) {
           c4 = 3;

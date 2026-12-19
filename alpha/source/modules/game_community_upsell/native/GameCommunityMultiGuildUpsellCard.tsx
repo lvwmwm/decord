@@ -1,27 +1,27 @@
-// Module ID: 18836
-// Function ID: 18837
+// Module ID: 18893
+// Function ID: 18894
 // Name: GameCommunityMultiGuildUpsellCard
-// Dependencies: [5, 32, 19, 17, 5328, 5260, 5191, 1071, 21, 5327, 575, 504, 1418, 1452, 1502, 9116, 9115, 6730, 6734, 1114, 8943, 6051, 9499, 1189, 5855, 5869, 10159, 8201, 8015, 2]
+// Dependencies: [5, 32, 19, 17, 5300, 5232, 5163, 1071, 21, 5299, 575, 504, 1418, 1452, 1502, 9088, 9087, 6702, 6706, 1114, 8915, 6023, 9471, 1189, 5827, 5841, 10131, 8173, 7987, 2]
 // Exports: default
 
-// Module 18836 (GameCommunityMultiGuildUpsellCard)
+// Module 18893 (GameCommunityMultiGuildUpsellCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1114 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
 import ImageLoaderUtils from "ImageLoaderUtils" /* 1452 */;
-import MoreHorizontalIcon from "MoreHorizontalIcon" /* 8015 */;
-import IconButton2 from "IconButton" /* 8201 */;
-import transitionToGuild from "transitionToGuild" /* 9116 */;
+import MoreHorizontalIcon from "MoreHorizontalIcon" /* 7987 */;
+import IconButton2 from "IconButton" /* 8173 */;
+import transitionToGuild from "transitionToGuild" /* 9088 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5328 */;
-import LurkingStore from "LurkingStore" /* 5260 */;
-import GuildStore from "GuildStore" /* 5191 */;
+import AccessibilityStore from "AccessibilityStore" /* 5300 */;
+import LurkingStore from "LurkingStore" /* 5232 */;
+import GuildStore from "GuildStore" /* 5163 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
 
 let c4, c5;
@@ -191,7 +191,7 @@ export default function GameCommunityMultiGuildUpsellCard(guild) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c3;
@@ -262,7 +262,7 @@ export default function GameCommunityMultiGuildUpsellCard(guild) {
           closure_129_4(false);
         }
         c5 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       } catch (tmp37) {
         onDismiss = tmp37;
         if (0 === c3) {

@@ -1,14 +1,14 @@
-// Module ID: 8068
-// Function ID: 8069
+// Module ID: 8040
+// Function ID: 8041
 // Name: PlayIcon
-// Dependencies: [19, 21, 575, 6050, 8069, 2]
+// Dependencies: [19, 21, 575, 6022, 8041, 2]
 // Exports: PlayIcon
 
-// Module 8068 (PlayIcon)
+// Module 8040 (PlayIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6050 */;
-import AssetRegistry from "AssetRegistry" /* 8069 */;
+import BaseIconImage2 from "BaseIconImage" /* 6022 */;
+import AssetRegistry from "AssetRegistry" /* 8041 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

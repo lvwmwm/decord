@@ -1,0 +1,15 @@
+// Module ID: 7084
+// Function ID: 7085
+// Dependencies: []
+// Exports: enableLogging, print
+
+// Module 7084
+function print() {
+
+}
+const frozen = Object.freeze(print);
+
+export { print };
+export const enableLogging = (arg0) => {
+  console.warn("[BottomSheet] could not enable logging on production!");
+};

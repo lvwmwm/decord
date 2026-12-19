@@ -1,16 +1,16 @@
-// Module ID: 12784
-// Function ID: 12785
+// Module ID: 12856
+// Function ID: 12857
 // Name: MemberRolesList
-// Dependencies: [19, 17, 5234, 21, 5327, 504, 10903, 2]
+// Dependencies: [19, 17, 5206, 21, 5299, 504, 10876, 2]
 // Exports: default
 
-// Module 12784 (MemberRolesList)
+// Module 12856 (MemberRolesList)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import RolePillDefault from "RolePill" /* 10903 */;
+import RolePillDefault from "RolePill" /* 10876 */;
 import react from "react" /* 19 */;
-import GuildRoleStore from "GuildRoleStore" /* 5234 */;
-import createStyles from "createStyles" /* 5327 */;
+import GuildRoleStore from "GuildRoleStore" /* 5206 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;

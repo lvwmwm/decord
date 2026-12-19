@@ -1,9 +1,9 @@
-// Module ID: 14518
-// Function ID: 14519
+// Module ID: 14587
+// Function ID: 14588
 // Name: LeakyBucket
 // Dependencies: [2]
 
-// Module 14518 (LeakyBucket)
+// Module 14587 (LeakyBucket)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/leaky-bucket/LeakyBucket.tsx");

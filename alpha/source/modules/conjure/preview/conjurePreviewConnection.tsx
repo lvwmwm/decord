@@ -1,23 +1,23 @@
-// Module ID: 7993
-// Function ID: 7994
+// Module ID: 7965
+// Function ID: 7966
 // Name: conjurePreviewConnection
-// Dependencies: [5, 1391, 5481, 7994, 7996, 15355, 15347, 572, 10956, 7924, 7981, 7912, 7946, 7921, 15352, 15356, 15357, 2]
+// Dependencies: [5, 1391, 5453, 7966, 7968, 15419, 15412, 572, 10936, 7896, 7953, 7884, 7918, 7893, 11009, 11008, 15420, 2]
 // Exports: getOverlayBackgroundUrl, getPreviewScreenshotUrl, requestConjureCoverCapture, resetOverlayBackground, sendOverlayBackgroundBlur, uploadOverlayBackground
 
-// Module 7993 (conjurePreviewConnection)
+// Module 7965 (conjurePreviewConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7912 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7921 */;
-import UserApplicationIdentityActionCreatorsDefault from "UserApplicationIdentityActionCreators" /* 7946 */;
-import conjureChatConnection from "conjureChatConnection" /* 7981 */;
-import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7994 */;
-import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 7996 */;
-import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 10956 */;
-import conjurePreviewControlLease from "conjurePreviewControlLease" /* 15347 */;
-import conjurePreviewClaims from "conjurePreviewClaims" /* 15355 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7884 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7893 */;
+import UserApplicationIdentityActionCreatorsDefault from "UserApplicationIdentityActionCreators" /* 7918 */;
+import conjureChatConnection from "conjureChatConnection" /* 7953 */;
+import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7966 */;
+import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 7968 */;
+import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 10936 */;
+import conjurePreviewControlLease from "conjurePreviewControlLease" /* 15412 */;
+import conjurePreviewClaims from "conjurePreviewClaims" /* 15419 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserStore from "UserStore" /* 1391 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5481 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5453 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -36,7 +36,7 @@ let obj = function _refetchWidgetData() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c2;
@@ -79,7 +79,7 @@ let obj = function _refetchWidgetData() {
           c2 = 0;
         }
         c0 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       } catch (tmp9) {
         if (0 === c2) {
           c0 = 3;
@@ -117,7 +117,7 @@ obj = function _getPreviewScreenshotUrl() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -192,7 +192,7 @@ obj = function _uploadOverlayBackground() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -224,7 +224,7 @@ obj = function _uploadOverlayBackground() {
             closure_0 = value;
             if (closure_0.ok) {
               c4 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "+95" };
             } else {
               const _Error = Error;
               const _HermesInternal = HermesInternal;
@@ -257,7 +257,7 @@ obj = function _resetOverlayBackground() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -290,7 +290,7 @@ obj = function _resetOverlayBackground() {
           closure_0 = value;
           if (closure_0.ok) {
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           } else {
             const _Error = Error;
             const _HermesInternal = HermesInternal;
@@ -325,7 +325,7 @@ obj = function _getOverlayBackgroundUrl() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -397,7 +397,7 @@ obj = function _relayCaptureRequest() {
           const obj4 = { value, done: true };
           return obj4;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         let c6;
@@ -481,7 +481,7 @@ obj = function _relayCaptureRequest() {
             resolveUploadUrl = closure_1;
             const sendCaptureAckResult = closure_1.sendCaptureAck(closure_2.id, resolveUploadUrl.status, resolveUploadUrl.code, resolveUploadUrl.message);
             c7 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp23) {
           let closure_5 = tmp23;
@@ -518,7 +518,7 @@ obj = function _relayControlRequest() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -577,7 +577,7 @@ obj = function _relayControlRequest() {
               c6 = 0;
             }
             c7 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp27) {
           closure_5 = tmp27;
@@ -607,7 +607,7 @@ obj = function _getClientCaptureUploadUrl() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -789,7 +789,7 @@ let obj2 = {
       });
       const tmp4 = require;
       if (true === has_activity.has_activity) {
-        const tmp4Result = tmp4(7924);
+        const tmp4Result = tmp4(7896);
         const result1 = tmp4Result.prefetchConjurePreviewFrame(projectId, { known: true });
       }
     }

@@ -1,37 +1,47 @@
-// Module ID: 15543
-// Function ID: 15544
+// Module ID: 15603
+// Function ID: 15604
 // Name: SteamContactSyncStep
-// Dependencies: [32, 19, 17, 5269, 1071, 5967, 21, 575, 5327, 5360, 5349, 7606, 7607, 15544, 15545, 5846, 15546, 1114, 2207, 504, 6952, 6051, 7605, 5855, 1418, 10676, 10901, 5869, 1636, 15547, 5838, 7517, 6915, 6073, 9526, 12621, 7075, 1509, 5848, 1382, 5336, 7043, 2]
+// Dependencies: [32, 19, 17, 5241, 1071, 5939, 21, 575, 5299, 5332, 5321, 7578, 7579, 15604, 15605, 5818, 15606, 1114, 2207, 504, 6023, 7577, 5827, 1418, 10649, 6923, 6924, 10874, 5841, 15576, 1636, 15607, 5810, 13974, 7489, 6887, 6045, 9498, 12700, 7047, 1509, 5820, 1382, 5308, 7015, 2]
 // Exports: default
 
-// Module 15543 (SteamContactSyncStep)
+// Module 15603 (SteamContactSyncStep)
+import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl18 from "intl" /* 1114 */;
+import intl19 from "intl" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5336 */;
-import themes from "themes" /* 5349 */;
-import native from "native" /* 5360 */;
-import Constants2 from "Constants" /* 5967 */;
-import LocalSvgDefault from "LocalSvg" /* 15544 */;
-import AssetRegistry from "AssetRegistry" /* 15545 */;
-import SteamContactSyncUtils from "SteamContactSyncUtils" /* 15546 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5308 */;
+import themes from "themes" /* 5321 */;
+import native from "native" /* 5332 */;
+import useToken from "useToken" /* 5818 */;
+import Constants2 from "Constants" /* 5939 */;
+import FastImageDefault from "FastImage" /* 6023 */;
+import AssetRegistry from "AssetRegistry" /* 7577 */;
+import SteamFriendMatchingExperimentDefault from "SteamFriendMatchingExperiment" /* 15576 */;
+import LocalSvgDefault from "LocalSvg" /* 15604 */;
+import AssetRegistry2 from "AssetRegistry" /* 15605 */;
+import SteamContactSyncUtils from "SteamContactSyncUtils" /* 15606 */;
+import useSteamContactSyncDefault from "useSteamContactSync" /* 15607 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import react from "react" /* 19 */;
+import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import RelationshipStore from "RelationshipStore" /* 5269 */;
+import RelationshipStore from "RelationshipStore" /* 5241 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, dependencyMap, importDefault;
+let dependencyMap, importDefault;
 
 let c10;
 let closure_12;
 let hasOwnProperty;
 let metroRequire;
+let tmp;
 let unpackModuleId;
+const _modDef2207 = tmp(2207);
 function SteamHeroMark() {
   let result;
   let tmp2Result;
@@ -40,30 +50,35 @@ function SteamHeroMark() {
   const theme = obj.useThemeContext().theme;
   const obj2 = themes;
   if (obj2.isThemeLight(theme)) {
-    tmp2Result = tmp2(7606);
+    tmp2Result = tmp2(7578);
   } else {
-    tmp2Result = tmp2(7607);
+    tmp2Result = tmp2(7579);
   }
   const obj3 = { style: tmp.steamMark, accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: authStore(LocalSvgDefault, size) };
   size = { asset: tmp2Result, width: result, height: result };
   result = 6 * closure_14 / 5;
   return authStore(metroRequire, obj3);
 }
-function EclipseHero() {
+function EclipseHero(landing) {
   let items;
   let obj2;
-  let tmp2;
+  let tmp4;
+  let flag = landing.landing;
+  if (flag === undefined) {
+    flag = false;
+  }
   const tmp = closure_15(0);
-  const obj = { style: tmp.hero, accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: unpackModuleId(metroRequire, obj2) };
+  const obj = { style: flag ? tmp.introHero : tmp.hero, accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: unpackModuleId(metroRequire, obj2) };
   obj2 = { style: tmp.eclipse, children: items };
-  const obj3 = { style: tmp.discordMark, children: authStore(tmp2, size) };
-  size = { asset: AssetRegistry, width: map1, height: map1 };
-  tmp2 = LocalSvgDefault;
+  const obj3 = { style: tmp.discordMark, children: authStore(tmp4, size) };
+  size = { asset: AssetRegistry2, width: map1, height: map1 };
+  tmp4 = LocalSvgDefault;
   items = [authStore(metroRequire, obj3), ];
   const obj4 = { style: tmp.steamMask, children: authStore(SteamHeroMark, {}) };
   items[1] = authStore(metroRequire, obj4);
   return authStore(metroRequire, obj);
 }
+let react = react_mod;
 ({ ScrollView: hasOwnProperty, View: metroRequire } = react_native);
 const RelationshipTypes = Constants.RelationshipTypes;
 const InviteSendStates = Constants2.InviteSendStates;
@@ -85,9 +100,10 @@ let closure_15 = createStyles.createStyles((arg0) => {
   if (arg1 === undefined) {
     num = 0;
   }
-  const obj = { container: { flex: 1, paddingTop: num, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, content: { flexGrow: 1, padding: nativeDefault.space.PX_24, gap: nativeDefault.space.PX_24 }, header: { gap: nativeDefault.space.PX_12 }, hero: { alignItems: "center", paddingVertical: nativeDefault.space.PX_8 }, eclipse: size, discordMark: size1, steamMask: size2, steamMark: size3, state: { flex: 1, alignItems: "center", justifyContent: "center", gap: nativeDefault.space.PX_20, paddingVertical: nativeDefault.space.PX_24 }, stateIcon: size4, centered: { textAlign: "center" }, stateSteps: { padding: nativeDefault.space.PX_16, borderRadius: nativeDefault.radii.md, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH }, avatar: size5, steamNameIcon: size6, stackedInfo: { gap: nativeDefault.space.PX_16 }, steamAvatarPlaceholder: { alignItems: "center", justifyContent: "center", backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE }, discordIdentity: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12 }, discordText: { flex: 1 }, avatarContainer: size7, platformBadge: size8, platformBadgeIcon: size9, connected: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 }, footer: { flexShrink: 0, padding: nativeDefault.space.PX_16, paddingBottom: arg0 + nativeDefault.space.PX_16, gap: nativeDefault.space.PX_12 } };
+  const obj = { container: { flex: 1, paddingTop: num, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, content: { flexGrow: 1, padding: nativeDefault.space.PX_24, gap: nativeDefault.space.PX_24 }, introContent: { justifyContent: "center" }, introHeader: { gap: nativeDefault.space.PX_8 }, introHero: { alignItems: "center" }, header: { gap: nativeDefault.space.PX_12 }, hero: { alignItems: "center", paddingVertical: nativeDefault.space.PX_8 }, eclipse: size, discordMark: size1, steamMask: size2, steamMark: size3, state: { flex: 1, alignItems: "center", justifyContent: "center", gap: nativeDefault.space.PX_20, paddingVertical: nativeDefault.space.PX_24 }, stateIcon: size4, centered: { textAlign: "center" }, stateSteps: { padding: nativeDefault.space.PX_16, borderRadius: nativeDefault.radii.md, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH }, avatar: size5, steamNameIcon: size6, stackedInfo: { gap: nativeDefault.space.PX_16 }, steamAvatarPlaceholder: { alignItems: "center", justifyContent: "center", backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE }, discordIdentity: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12 }, discordText: { flex: 1 }, avatarContainer: size7, platformBadge: size8, platformBadgeIcon: size9, connected: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 }, selection: { flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: nativeDefault.space.PX_8 }, footer: { flexShrink: 0, padding: nativeDefault.space.PX_16, paddingBottom: arg0 + nativeDefault.space.PX_16, gap: nativeDefault.space.PX_12 } };
   ({ flex: 1, paddingTop: num, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW });
   ({ flexGrow: 1, padding: nativeDefault.space.PX_24, gap: nativeDefault.space.PX_24 });
+  ({ gap: nativeDefault.space.PX_8 });
   ({ gap: nativeDefault.space.PX_12 });
   size = { width: 13 * map1 / 8, height: 5 * map1 / 4 };
   ({ alignItems: "center", paddingVertical: nativeDefault.space.PX_8 });
@@ -106,13 +122,16 @@ let closure_15 = createStyles.createStyles((arg0) => {
   size8 = { position: "absolute", bottom: -nativeDefault.space.PX_4, right: -nativeDefault.space.PX_4, width: nativeDefault.space.PX_20, height: nativeDefault.space.PX_20, borderRadius: nativeDefault.space.PX_10, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, alignItems: "center", justifyContent: "center" };
   size9 = { width: nativeDefault.space.PX_16, height: nativeDefault.space.PX_16, tintColor: nativeDefault.colors.TEXT_MUTED };
   ({ flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 });
+  ({ flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: nativeDefault.space.PX_8 });
   ({ flexShrink: 0, padding: nativeDefault.space.PX_16, paddingBottom: arg0 + nativeDefault.space.PX_16, gap: nativeDefault.space.PX_12 });
   return obj;
 });
 let closure_18 = react.memo(function MatchRow(arg0) {
   let ClydeIcon;
   let _undefined;
-  let c1;
+  let batch;
+  let c2;
+  let checked;
   let disabled;
   let end;
   let items2;
@@ -123,34 +142,35 @@ let closure_18 = react.memo(function MatchRow(arg0) {
   let items7;
   let items8;
   let items9;
+  let joined;
   let match;
   let obj10;
   let obj14;
   let obj16;
   let obj18;
   let obj26;
-  let require;
   let sent;
   let start;
   let suggestion;
-  let tmp21Result12;
+  let tmp17;
+  let tmp34Result6;
   let tmp4Result;
   let tmp4Result4;
   let tmp4Result6;
   let tmp8;
-  ({ sent, disabled, onAdd: require } = arg0);
-  importDefault = undefined;
+  ({ sent, disabled, onAdd: require, batch, checked, onSelect: importDefault } = arg0);
+  dependencyMap = undefined;
   let steamMatchIdentity;
   let suggested_user;
   ({ suggestion, match, start, end } = arg0);
   const tmp = closure_15(0);
-  const obj = require("useToken");
-  const token = obj.useToken(require("native").modules.mobile.TABLE_ROW_LABEL_TEXT_STYLE);
-  const obj2 = require("useToken");
-  const token1 = obj2.useToken(require("native").modules.mobile.TABLE_ROW_LABEL_COLOR);
-  [tmp8, c1] = suggested_user(react.useState(null), 2);
-  suggested_user(react.useState(null), 2);
-  const obj3 = require("SteamContactSyncUtils");
+  const obj = useToken;
+  const token = obj.useToken(nativeDefault.modules.mobile.TABLE_ROW_LABEL_TEXT_STYLE);
+  const obj2 = useToken;
+  const token1 = obj2.useToken(nativeDefault.modules.mobile.TABLE_ROW_LABEL_COLOR);
+  [tmp8, c2] = steamMatchIdentity(suggested_user.useState(null), 2);
+  steamMatchIdentity(suggested_user.useState(null), 2);
+  const obj3 = SteamContactSyncUtils;
   steamMatchIdentity = obj3.getSteamMatchIdentity(match, tmp8);
   let username = steamMatchIdentity.displayName;
   if (username == null) {
@@ -158,9 +178,9 @@ let closure_18 = react.memo(function MatchRow(arg0) {
   }
   let formatToPlainStringResult = null;
   if (null != steamMatchIdentity.friendSince) {
-    const intl = tmp2(tmp3[17]).intl;
+    const intl = tmp2(1114).intl;
     const obj4 = { date: steamMatchIdentity.friendSince };
-    formatToPlainStringResult = intl.formatToPlainString(tmp4(tmp3[18])["7B2V7j"], obj4);
+    formatToPlainStringResult = intl.formatToPlainString(tmp4(2207)["7B2V7j"], obj4);
   }
   let username2 = formatToPlainStringResult;
   if (null != steamMatchIdentity.displayName) {
@@ -168,7 +188,7 @@ let closure_18 = react.memo(function MatchRow(arg0) {
   }
   suggested_user = suggestion.suggested_user;
   const items = [RelationshipStore];
-  const tmp2Result = require("get initialized");
+  const tmp2Result = get_initialized;
   const stateFromStores = tmp2Result.useStateFromStores(items, () => RelationshipStore.getRelationshipType(suggested_user.id));
   if (!sent) {
     sent = stateFromStores === RelationshipTypes.PENDING_OUTGOING;
@@ -179,62 +199,56 @@ let closure_18 = react.memo(function MatchRow(arg0) {
   if (!disabled) {
     disabled = stateFromStores !== RelationshipTypes.NONE;
   }
-  const intl2 = tmp2(tmp3[17]).intl;
+  const intl2 = tmp2(1114).intl;
   const string = intl2.string;
-  const t = tmp2(tmp3[17]).t;
+  const t = tmp2(1114).t;
   const stringResult = string(sent ? t.dVT149 : t.OYkgVk);
-  const tmp2Result2 = require("SteamContactSyncUtils");
+  const tmp2Result2 = SteamContactSyncUtils;
   const discordMatchIdentity = tmp2Result2.getDiscordMatchIdentity(suggested_user);
   const name = discordMatchIdentity.name;
   let formatToPlainStringResult1 = null;
   if (null != discordMatchIdentity.username) {
-    const intl3 = tmp2(tmp3[17]).intl;
+    const intl3 = tmp2(1114).intl;
     const obj5 = { username: discordMatchIdentity.username };
-    formatToPlainStringResult1 = intl3.formatToPlainString(tmp4(tmp3[18])["TNHE/d"], obj5);
+    formatToPlainStringResult1 = intl3.formatToPlainString(tmp4(2207)["TNHE/d"], obj5);
   }
-  const items1 = [stringResult, , , , , ];
+  if (!batch) {
+    tmp17 = stringResult;
+  } else {
+    tmp17 = null;
+  }
+  const items1 = [tmp17, , , , , ];
   let formatToPlainStringResult2 = null;
   if (null != steamMatchIdentity.displayName) {
-    const intl4 = tmp2(tmp3[17]).intl;
+    const intl4 = tmp2(1114).intl;
     const obj6 = { name: steamMatchIdentity.displayName };
-    formatToPlainStringResult2 = intl4.formatToPlainString(tmp4(tmp3[18]).MYCqlY, obj6);
+    formatToPlainStringResult2 = intl4.formatToPlainString(tmp4(2207).MYCqlY, obj6);
   }
   items1[1] = formatToPlainStringResult2;
   let formatToPlainStringResult3 = null;
   if (null != steamMatchIdentity.username) {
-    const intl5 = tmp2(tmp3[17]).intl;
+    const intl5 = tmp2(1114).intl;
     const obj7 = { username: steamMatchIdentity.username };
-    formatToPlainStringResult3 = intl5.formatToPlainString(tmp4(tmp3[18]).oGho4N, obj7);
+    formatToPlainStringResult3 = intl5.formatToPlainString(tmp4(2207).oGho4N, obj7);
   }
   items1[2] = formatToPlainStringResult3;
   items1[3] = formatToPlainStringResult;
   let formatToPlainStringResult4 = null;
   if (null != name) {
-    const intl6 = tmp2(tmp3[17]).intl;
+    const intl6 = tmp2(1114).intl;
     const obj8 = { name };
-    formatToPlainStringResult4 = intl6.formatToPlainString(tmp4(tmp3[18]).cu1gOC, obj8);
+    formatToPlainStringResult4 = intl6.formatToPlainString(tmp4(2207).cu1gOC, obj8);
   }
   items1[4] = formatToPlainStringResult4;
   items1[5] = formatToPlainStringResult1;
   const found = items1.filter(Boolean);
-  const joined = found.join(", ");
-  const obj9 = {
-    start,
-    end,
-    label: closure_11(closure_6, obj10),
-    labelLineClamp: 1,
-    disabled,
-    accessibilityLabel: joined,
-    trailing: tmp21Result12,
-    onPress() {
-      return _require(suggested_user.id);
-    }
-  };
+  const obj9 = { start, end, label: closure_11(closure_6, obj10), labelLineClamp: 1, disabled, accessibilityLabel: joined };
   let tmp22Result = null;
   obj10 = { style: tmp.stackedInfo, children: items6 };
-  const TableRow = tmp2(tmp3[20]).TableRow;
+  joined = found.join(", ");
   if (steamMatchIdentity.hasIdentity) {
-    let tmp21Result;
+    let tmp28;
+    let tmp27;
     const obj11 = { style: tmp.discordIdentity, children: items4 };
     const obj12 = { style: tmp.avatarContainer, accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: items3 };
     if (null != steamMatchIdentity.avatarURL) {
@@ -250,38 +264,40 @@ let closure_18 = react.memo(function MatchRow(arg0) {
         importantForAccessibility: "no-hide-descendants"
       };
       obj14 = { uri: steamMatchIdentity.avatarURL };
-      tmp21Result = tmp21(tmp4(tmp3[21]), obj13);
+      tmp28 = closure_10(tmp4(6023), obj13);
+      tmp27 = closure_10;
     } else {
       const obj15 = { style: items2, children: closure_10(tmp4Result, obj16) };
       items2 = [, ];
       ({ avatar: arr3[0], steamAvatarPlaceholder: arr3[1] } = tmp);
-      obj16 = { source: require("AssetRegistry"), style: tmp.steamNameIcon, resizeMode: "contain", accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants" };
-      tmp4Result = require("FastImage");
-      tmp21Result = tmp21(tmp23, obj15);
+      obj16 = { source: AssetRegistry, style: tmp.steamNameIcon, resizeMode: "contain", accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants" };
+      tmp27 = closure_10;
+      tmp4Result = FastImageDefault;
+      tmp28 = closure_10(tmp23, obj15);
     }
-    items3 = [tmp21Result, ];
-    let tmp21Result7 = null;
+    items3 = [tmp28, ];
+    let tmp27Result = null;
     if (null != steamMatchIdentity.avatarURL) {
-      const obj17 = { style: tmp.platformBadge, children: closure_10(tmp4Result4, obj18) };
-      obj18 = { source: require("AssetRegistry"), style: tmp.platformBadgeIcon, resizeMode: "contain", accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants" };
-      tmp4Result4 = require("FastImage");
-      tmp21Result7 = tmp21(tmp23, obj17);
+      const obj17 = { style: tmp.platformBadge, children: tmp27(tmp4Result4, obj18) };
+      obj18 = { source: AssetRegistry, style: tmp.platformBadgeIcon, resizeMode: "contain", accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants" };
+      tmp4Result4 = FastImageDefault;
+      tmp27Result = tmp27(tmp23, obj17);
     }
-    items3[1] = tmp21Result7;
+    items3[1] = tmp27Result;
     items4 = [closure_11(closure_6, obj12), ];
-    let tmp21Result8 = null;
+    let tmp27Result3 = null;
     const obj19 = { style: tmp.discordText, children: items5 };
     if (null != username) {
       const obj20 = { variant: token, color: token1, lineClamp: 1, includeFontPadding: true, children: username };
-      tmp21Result8 = tmp21(tmp2(tmp3[23]).Text, obj20);
+      tmp27Result3 = tmp27(tmp2(5827).Text, obj20);
     }
-    items5 = [tmp21Result8, ];
-    let tmp21Result9 = null;
+    items5 = [tmp27Result3, ];
+    let tmp27Result4 = null;
     if (null != username2) {
       const obj21 = { variant: "body-sm/normal", color: "text-muted", lineClamp: 1, children: username2 };
-      tmp21Result9 = tmp21(tmp2(tmp3[23]).Text, obj21);
+      tmp27Result4 = tmp27(tmp2(5827).Text, obj21);
     }
-    items5[1] = tmp21Result9;
+    items5[1] = tmp27Result4;
     items4[1] = closure_11(closure_6, obj19);
     tmp22Result = tmp22(tmp23, obj11);
   }
@@ -289,64 +305,95 @@ let closure_18 = react.memo(function MatchRow(arg0) {
   const obj22 = { style: tmp.discordIdentity, children: items8 };
   const obj23 = { style: tmp.avatarContainer, accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: items7 };
   const obj24 = { source: tmp4Result6.getUserAvatarSource(suggested_user, false, 40), style: tmp.avatar, accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants" };
-  const tmp4Result5 = require("FastImage");
-  tmp4Result6 = require("AvatarUtils");
+  const tmp4Result5 = FastImageDefault;
+  tmp4Result6 = AvatarUtilsDefault;
   items7 = [closure_10(tmp4Result5, obj24), ];
   const obj25 = { style: tmp.platformBadge, children: closure_10(ClydeIcon, obj26) };
-  obj26 = { size: "xxs", color: require("native").colors.TEXT_MUTED, accessible: false };
-  ClydeIcon = tmp2(tmp3[25]).ClydeIcon;
+  obj26 = { size: "xxs", color: nativeDefault.colors.TEXT_MUTED, accessible: false };
+  ClydeIcon = tmp2(10649).ClydeIcon;
   items7[1] = closure_10(closure_6, obj25);
   items8 = [closure_11(closure_6, obj23), ];
-  let tmp21Result10 = null;
+  let tmp34Result = null;
   const obj27 = { style: tmp.discordText, children: items9 };
   if (null != name) {
     const obj28 = { variant: token, color: token1, lineClamp: 1, includeFontPadding: true, children: name };
-    tmp21Result10 = tmp21(tmp2(tmp3[23]).Text, obj28);
+    tmp34Result = tmp34(tmp2(5827).Text, obj28);
   }
-  items9 = [tmp21Result10, ];
-  let tmp21Result11 = null;
+  items9 = [tmp34Result, ];
+  let tmp34Result4 = null;
   if (null != formatToPlainStringResult1) {
     const obj29 = { variant: "body-sm/normal", color: "text-muted", lineClamp: 1, children: formatToPlainStringResult1 };
-    tmp21Result11 = tmp21(tmp2(tmp3[23]).Text, obj29);
+    tmp34Result4 = tmp34(tmp2(5827).Text, obj29);
   }
-  items9[1] = tmp21Result11;
+  items9[1] = tmp34Result4;
   items8[1] = closure_11(closure_6, obj27);
   items6[1] = closure_11(closure_6, obj22);
+  if (batch) {
+    let tmp34Result5;
+    if (!sent) {
+      const obj30 = {
+        checked,
+        onPress(arg0) {
+              return importDefault(suggested_user.id, arg0);
+            }
+      };
+      const TableCheckboxRow = tmp2(6923).TableCheckboxRow;
+      const merged = Object.assign(obj9);
+      if (checked) {
+        checked = stateFromStores === RelationshipTypes.NONE;
+      }
+      tmp34Result5 = tmp34(TableCheckboxRow, obj30);
+    }
+    return tmp34Result5;
+  }
+  const obj31 = {
+    trailing: tmp34Result6,
+    onPress() {
+      return require(suggested_user.id);
+    }
+  };
+  const TableRow = tmp2(6924).TableRow;
+  const merged1 = Object.assign(obj9);
   if (sent) {
-    const obj30 = {
+    const obj32 = {
       sendState: InviteSendStates.SENT,
       onPressSend() {
-          return _require(suggested_user.id);
+          return require(suggested_user.id);
         }
     };
-    tmp21Result12 = tmp21(tmp4(tmp3[26]), obj30);
+    tmp34Result6 = tmp34(tmp4(10874), obj32);
   } else {
-    const obj31 = {
+    const obj33 = {
       accessibilityRole: "none",
       text: stringResult,
       variant: "secondary",
       size: "sm",
       disabled,
       onPress() {
-          return _require(suggested_user.id);
+          return require(suggested_user.id);
         }
     };
-    tmp21Result12 = tmp21(tmp2(tmp3[27]).Button, obj31);
+    tmp34Result6 = tmp34(tmp2(5841).Button, obj33);
   }
-  return closure_10(TableRow, obj9);
+  tmp34Result5 = tmp34(TableRow, obj31);
 });
 let size = size_mod;
 let result = size.fileFinishedImporting("modules/nuf/native/components/SteamContactSyncStep.tsx");
 
-export default function SteamContactSyncStep(route) {
+export default function SteamContactSyncStep(navigation) {
   let Text;
   let _undefined;
-  let closure_0;
+  let batch;
+  let bottom;
+  let centered;
+  let centered1;
+  let closure_2;
+  let intl12;
   let intl13;
   let intl14;
   let intl15;
   let intl16;
-  let intl17;
+  let intl18;
   let intl5;
   let intl6;
   let intl7;
@@ -357,135 +404,185 @@ export default function SteamContactSyncStep(route) {
   let items12;
   let items13;
   let items14;
+  let items15;
+  let items16;
+  let items17;
   let items18;
-  let items20;
-  let items21;
-  let items22;
-  let items24;
-  let items3;
-  let items4;
-  let items5;
-  let items6;
+  let items23;
+  let items25;
+  let items28;
+  let items29;
+  let items30;
+  let items31;
   let items7;
   let items8;
   let items9;
-  let obj15;
-  let obj19;
-  let obj7;
+  let obj16;
+  let obj20;
+  let obj33;
+  let obj8;
   let string2Result;
   let stringResult;
-  let tmp47;
-  let tmp48;
-  let status;
+  let tmp68;
+  let top;
+  navigation = navigation.navigation;
+  importDefault = undefined;
   dependencyMap = undefined;
-  let ref1;
-  let friend_suggestions;
-  let hasItem;
+  let ref2;
+  let closure_10;
+  let closure_11;
+  let result1;
+  let continueOnboarding;
+  let callback;
+  let disabled;
   let stringResult1;
-  let tmp = status;
+  let tmp = importDefault;
   let tmp2 = dependencyMap;
-  route = route.route;
-  const rect = status(1636)();
-  let tmp3 = closure_15(rect.bottom, rect.top);
-  let tmp4 = status(15547)(route.params.onComplete);
-  _require = tmp4;
-  let tmp5 = _require;
-  let obj = require("get initialized");
-  const items = [friend_suggestions];
+  const route = navigation.route;
+  let obj = SteamFriendMatchingExperimentDefault;
+  let tmp3 = "batch" === obj.useConfig({ location: "mobile_nuf_steam_contact_sync" }).selectionStyle;
+  importDefault = tmp3;
+  let tmp4 = useSafeAreaInsetsDefault();
+  ({ bottom, top } = tmp4);
+  const tmp5 = useSteamContactSyncDefault(route.params.onComplete);
+  dependencyMap = tmp5;
+  let tmp6 = navigation;
+  let obj2 = navigation(504);
+  let items = [ref2];
   const items1 = [, ];
-  ({ selected: arr2[0], sent: arr2[1] } = tmp4);
-  const stateFromStores = obj.useStateFromStores(items, () => {
+  ({ selected: arr2[0], sent: arr2[1] } = tmp5);
+  const stateFromStores = obj2.useStateFromStores(items, () => {
     let relationshipType;
     const obj = SteamContactSyncUtils;
-    return obj.countSteamContactSyncAddableFriends(closure_0.selected, closure_0.sent, (arg0) => relationshipType.getRelationshipType(arg0));
+    return obj.countSteamContactSyncAddableFriends(closure_2.selected, closure_2.sent, (arg0) => relationshipType.getRelationshipType(arg0));
   }, items1);
-  status = tmp4.status;
-  const result = tmp4.result;
-  dependencyMap = result;
-  let obj2 = ref1;
-  let ref = ref1.useRef(null);
-  ref1 = ref1.useRef(null);
-  const ref2 = ref1.useRef(null);
-  const obj3 = require("useIsScreenReaderEnabled");
-  const isScreenReaderEnabled = obj3.useIsScreenReaderEnabled();
-  friend_suggestions = undefined;
+  const status = tmp5.status;
+  const result = tmp5.result;
+  react = result;
+  let ref = react.useRef(null);
+  const ref1 = react.useRef(null);
+  const tmp7 = ref2;
+  ref2 = react.useRef(null);
+  const obj4 = navigation(5810);
+  const isScreenReaderEnabled = obj4.useIsScreenReaderEnabled();
+  let friend_suggestions;
   if (result != null) {
     friend_suggestions = result.friend_suggestions;
   }
   if (friend_suggestions == null) {
     friend_suggestions = [];
   }
-  const items2 = ["ok", "sending", "send_failed"];
-  hasItem = items2.includes(status);
-  if (hasItem) {
-    hasItem = friend_suggestions.length > 0;
+  const items2 = [tmp7];
+  const items3 = [friend_suggestions, tmp5.sent];
+  const tmp6Result = tmp6(504);
+  const stateFromStores1 = tmp6Result.useStateFromStores(items2, () => {
+    let relationshipType;
+    const countSteamContactSyncAddableFriends = SteamContactSyncUtils.countSteamContactSyncAddableFriends;
+    SteamContactSyncUtils;
+    set = new Set(friend_suggestions.map((suggested_user) => suggested_user.suggested_user.id));
+    return countSteamContactSyncAddableFriends(set, closure_2.sent, (arg0) => relationshipType.getRelationshipType(arg0));
+  }, items3);
+  closure_10 = tmp14;
+  const items4 = ["ok", "sending", "send_failed"];
+  const tmp15 = items4.includes(status) && friend_suggestions.length > 0;
+  closure_11 = tmp15;
+  const tmp6Result3 = tmp6(15606);
+  result1 = tmp6Result3.shouldShowSteamContactSyncHeaderSkip(status, tmp15);
+  let num = 0;
+  const tmp17 = disabled;
+  if (!result1) {
+    num = top;
   }
-  let tmp12 = "intro" === status;
-  if (!tmp12) {
-    tmp12 = "not_connected" === status;
+  const tmp17Result = tmp17(bottom, num);
+  continueOnboarding = tmp5.continueOnboarding;
+  const items5 = [continueOnboarding];
+  callback = obj3.useCallback(() => continueOnboarding("skip"), items5);
+  const items6 = [navigation, result1, callback, status];
+  const layoutEffect = obj3.useLayoutEffect(() => {
+    let onPress;
+    let obj = {
+      headerShown: result1,
+      headerRight(arg0) {
+        let tmp = null;
+        if (result1) {
+          const obj = { disabled: "sending" === status, onPress };
+          const tmp6 = batch(closure_2[33]);
+          const merged = Object.assign(arg0);
+          tmp = closure_10(tmp6, obj);
+        }
+        return tmp;
+      }
+    };
+    navigation.setOptions(obj);
+  }, items6);
+  let tmp22 = tmp21;
+  if (!tmp22) {
+    tmp22 = "not_connected" === status;
   }
-  let str2 = "exhausted";
-  let tmp13 = "exhausted" === status;
-  if (!tmp13) {
-    tmp13 = "failed" === status && !tmp4.canRetry;
+  let tmp24 = tmp23 || "saving_settings" === status || "searching" === status || "sending" === status;
+  disabled = tmp24;
+  let str5 = "exhausted";
+  let tmp25 = "exhausted" === status;
+  if (!tmp25) {
+    tmp25 = "failed" === status && !tmp5.canRetry;
   }
-  const obj4 = { linking: items3, saving_settings: items4, searching: items5, ok: items6, private: items7, rate_limited: items8, failed: items9, settings_failed: items10, exhausted: items11, synced: items12, send_failed: items13, sending: items14 };
-  items3 = [tmp(2207).mHSHxr, tmp(2207).HjYonM];
-  items4 = [tmp(2207).xqdwvV, tmp(2207).LhrX2c];
-  items5 = [tmp(2207)["SH0Ox/"], tmp(2207).C09pN7];
-  items6 = [tmp(2207)["+xCooa"], ];
+  const obj5 = { linking: items7, saving_settings: items8, searching: items9, ok: items10, private: items11, rate_limited: items12, failed: items13, settings_failed: items14, exhausted: items15, synced: items16, send_failed: items17, sending: items18 };
+  items7 = [_modDef2207.mHSHxr, _modDef2207.HjYonM];
+  items8 = [_modDef2207.xqdwvV, _modDef2207.LhrX2c];
+  items9 = [_modDef2207["SH0Ox/"], _modDef2207.C09pN7];
+  items10 = [_modDef2207["+xCooa"], ];
   let allMatchesFiltered;
   if (result != null) {
     allMatchesFiltered = result.allMatchesFiltered;
   }
-  const tmpResult = tmp(2207);
-  items6[1] = allMatchesFiltered ? tmpResult.qx6Ati : tmpResult["1wIT4G"];
-  items7 = [tmp(2207)["3UcyRs"], tmp(2207).ATnSMN];
-  items8 = [tmp(2207).huOqGt, tmp(2207).mkAWL4];
-  items9 = [tmp(2207)["H/iW7+"], tmp(2207).ypQt8y];
-  items10 = [tmp(2207)["H/iW7+"], tmp(2207)["5vL4AB"]];
-  items11 = [tmp(2207).Ib33Zx, tmp(2207).ujkMbv];
-  items12 = [tmp(2207).P1RWr3, tmp(2207).exvUoJ];
-  items13 = [tmp(2207)["H/iW7+"], tmp(2207).wz4TgF];
-  items14 = [tmp(2207).zWzOIQ, tmp(2207).lVEcDQ];
-  let intl = tmp5(1114).intl;
-  if (tmp12) {
-    stringResult = intl.string(tmp(2207)["YDd/RG"]);
-  } else if (hasItem) {
-    const obj5 = { count: friend_suggestions.length };
-    stringResult = intl.formatToPlainString(tmp(2207).QWWdRE, obj5);
+  const tmpResult = _modDef2207;
+  items10[1] = allMatchesFiltered ? tmpResult.qx6Ati : tmpResult["1wIT4G"];
+  items11 = [_modDef2207["3UcyRs"], _modDef2207.ATnSMN];
+  items12 = [_modDef2207.huOqGt, _modDef2207.mkAWL4];
+  items13 = [_modDef2207["H/iW7+"], _modDef2207.ypQt8y];
+  items14 = [_modDef2207["H/iW7+"], _modDef2207["5vL4AB"]];
+  items15 = [_modDef2207.Ib33Zx, _modDef2207.ujkMbv];
+  items16 = [_modDef2207.P1RWr3, _modDef2207.exvUoJ];
+  items17 = [_modDef2207["H/iW7+"], _modDef2207.wz4TgF];
+  items18 = [_modDef2207.zWzOIQ, _modDef2207.lVEcDQ];
+  let intl = tmp6(1114).intl;
+  if (tmp22) {
+    stringResult = intl.string(_modDef2207["YDd/RG"]);
+  } else if (tmp15) {
+    const obj6 = { count: friend_suggestions.length };
+    stringResult = intl.formatToPlainString(_modDef2207.QWWdRE, obj6);
   } else {
-    let tmp17 = str2;
+    let tmp29 = str5;
     const string = intl.string;
-    if (!tmp13) {
-      tmp17 = status;
+    if (!tmp25) {
+      tmp29 = status;
     }
-    stringResult = string(obj4[tmp17][0]);
+    stringResult = string(obj5[tmp29][0]);
   }
-  const intl2 = tmp5(1114).intl;
+  const intl2 = tmp6(1114).intl;
   const string2 = intl2.string;
-  if (tmp12) {
-    string2Result = string2(tmp(2207).KANwqr);
-  } else if (hasItem) {
+  if (tmp22) {
+    string2Result = string2(_modDef2207.KANwqr);
+  } else if (tmp15) {
     let truncated;
     if (result != null) {
       truncated = result.truncated;
     }
-    const tmpResult2 = tmp(2207);
-    string2Result = string2(truncated ? tmpResult2["5CIkdG"] : tmpResult2.lVEcDQ);
+    const tmpResult3 = _modDef2207;
+    string2Result = string2(truncated ? tmpResult3["5CIkdG"] : tmpResult3.lVEcDQ);
   } else {
-    if (!tmp13) {
-      str2 = status;
+    if (!tmp25) {
+      str5 = status;
     }
-    string2Result = string2(obj4[str2][1]);
+    string2Result = string2(obj5[str5][1]);
   }
   if ("send_failed" === status) {
-    const intl4 = tmp5(1114).intl;
-    stringResult1 = intl4.string(tmp(2207).wz4TgF);
+    const intl4 = tmp6(1114).intl;
+    stringResult1 = intl4.string(_modDef2207.wz4TgF);
   } else if ("not_connected" === status) {
-    const intl3 = tmp5(1114).intl;
+    const intl3 = tmp6(1114).intl;
     const _HermesInternal2 = HermesInternal;
-    stringResult1 = "" + stringResult + ". " + string2Result + " " + intl3.string(tmp(2207)["3ZLAT/"]);
+    stringResult1 = "" + stringResult + ". " + string2Result + " " + intl3.string(_modDef2207["3ZLAT/"]);
   } else {
     const _HermesInternal = HermesInternal;
     stringResult1 = "" + stringResult + ". " + string2Result;
@@ -495,278 +592,342 @@ export default function SteamContactSyncStep(route) {
       let MagnifyingGlassIcon;
       if ("sending" !== status) {
         if ("private" === status) {
-          MagnifyingGlassIcon = tmp5(6915).LockIcon;
+          MagnifyingGlassIcon = tmp6(6887).LockIcon;
         } else if ("rate_limited" === status) {
-          MagnifyingGlassIcon = tmp5(6073).ClockIcon;
+          MagnifyingGlassIcon = tmp6(6045).ClockIcon;
         } else if ("ok" === status) {
-          MagnifyingGlassIcon = tmp5(9526).SteamNeutralIcon;
+          MagnifyingGlassIcon = tmp6(9498).SteamNeutralIcon;
         } else {
           if ("synced" !== status) {
             if ("saving_settings" !== status) {
-              MagnifyingGlassIcon = tmp5(7075).CircleXIcon;
+              MagnifyingGlassIcon = tmp6(7047).CircleXIcon;
             }
           }
-          MagnifyingGlassIcon = tmp5(12621).RefreshIcon;
+          MagnifyingGlassIcon = tmp6(12700).RefreshIcon;
         }
       }
-      const items15 = [isScreenReaderEnabled];
-      const tmp5Result = tmp5(1509);
-      const focusEffect = tmp5Result.useFocusEffect(obj2.useCallback(() => {
+      const items19 = [isScreenReaderEnabled];
+      const tmp6Result4 = tmp6(1509);
+      const focusEffect = tmp6Result4.useFocusEffect(obj3.useCallback(() => {
+        let closure_0;
         if (isScreenReaderEnabled) {
           const _setTimeout = setTimeout;
           const timeout = setTimeout(() => {
-            const obj = closure_0(c2[38]);
+            const obj = navigation(closure_2[41]);
             const obj2 = { ref };
             return obj.setAccessibilityFocus(obj2);
           }, 300);
           return () => clearTimeout(closure_0);
         }
-      }, items15));
-      const items16 = [hasItem, isScreenReaderEnabled, status, stringResult1, tmp4.sent.size];
-      const effect = obj2.useEffect(() => {
-        let steamContactSyncFocusRef;
+      }, items19));
+      const items20 = [tmp15, isScreenReaderEnabled, status, stringResult1, tmp5.sent.size];
+      const effect = obj3.useEffect(() => {
         const tmp = isScreenReaderEnabled;
         if (tmp) {
           let obj = SteamContactSyncUtils;
           const tmp4 = status;
-          if (obj.shouldAnnounceSteamContactSyncStatus(status, hasItem, steamContactSyncFocusRef.sent.size)) {
+          if (obj.shouldAnnounceSteamContactSyncStatus(status, closure_11, closure_2.sent.size)) {
             const tmp2Result = PlatformUtils;
             if (tmp2Result.isAndroid()) {
               const tmp2Result2 = SteamContactSyncUtils;
-              steamContactSyncFocusRef = tmp2Result2.getSteamContactSyncFocusRef(tmp4, ref1, ref2);
+              const steamContactSyncFocusRef = tmp2Result2.getSteamContactSyncFocusRef(tmp4, ref1, ref2);
               const _setTimeout = setTimeout;
               const timeout = setTimeout(() => {
-                const obj = closure_2_0(_undefined[38]);
+                const obj = navigation(closure_2_2[41]);
                 const obj2 = { ref };
                 return obj.setAccessibilityFocus(obj2);
               }, 400);
               return () => clearTimeout(closure_1);
             } else {
-              const AccessibilityAnnouncer = tmp2(5336).AccessibilityAnnouncer;
+              const AccessibilityAnnouncer = tmp2(5308).AccessibilityAnnouncer;
               AccessibilityAnnouncer.announce(stringResult1, "polite");
             }
           }
         }
-      }, items16);
-      ref = obj2.useRef(0);
-      const items17 = [isScreenReaderEnabled, status, tmp4.sent.size];
-      const effect1 = obj2.useEffect(() => {
+      }, items20);
+      ref = obj3.useRef(0);
+      const items21 = [isScreenReaderEnabled, status, tmp5.sent.size];
+      const effect1 = obj3.useEffect(() => {
         if ("sending" !== status) {
-          const tmp3 = isScreenReaderEnabled && closure_0.sent.size > ref.current;
+          const tmp3 = isScreenReaderEnabled && closure_2.sent.size > ref.current;
           if (tmp3) {
             const AccessibilityAnnouncer = AccessibilityAnnouncer2.AccessibilityAnnouncer;
             const announce = AccessibilityAnnouncer.announce;
-            const intl = intl18.intl;
-            announce(intl.string(intl18.t.H0Ql7N), "polite");
+            const intl = intl19.intl;
+            announce(intl.string(intl19.t.H0Ql7N), "polite");
           }
-          ref.current = closure_0.sent.size;
+          ref.current = closure_2.sent.size;
         }
-      }, items17);
-      if (!tmp12) {
-        let obj10;
+      }, items21);
+      if (!tmp22) {
+        let obj11;
         if ("linking" !== status) {
-          if (hasItem) {
+          if (tmp15) {
             if (stateFromStores > 0) {
-              const obj6 = { text: intl8.formatToPlainString(tmp(2207).QavLSs, obj7), onPress: tmp4.addFriends };
-              intl8 = tmp5(1114).intl;
-              obj10 = obj6;
-              obj7 = { count: stateFromStores };
+              const obj7 = { text: intl8.formatToPlainString(_modDef2207.QavLSs, obj8), onPress: tmp5.addFriends };
+              intl8 = tmp6(1114).intl;
+              obj11 = obj7;
+              obj8 = { count: stateFromStores };
             }
           }
           if ("synced" === status) {
-            const obj8 = { text: intl7.string(tmp(2207).SrECX3), onPress: tmp4.retry };
-            intl7 = tmp5(1114).intl;
-            obj10 = obj8;
+            const obj9 = { text: intl7.string(_modDef2207.SrECX3), onPress: tmp5.retry };
+            intl7 = tmp6(1114).intl;
+            obj11 = obj9;
           } else {
             if ("private" !== status) {
-              const obj9 = {
-                text: intl6.string(tmp(2207)["7BaW5X"]),
+              const obj10 = {
+                text: intl6.string(_modDef2207["7BaW5X"]),
                 onPress() {
-                              return closure_0.continueOnboarding();
+                              return closure_2.continueOnboarding("continue");
                             }
               };
-              intl6 = tmp5(1114).intl;
-              obj10 = obj9;
+              intl6 = tmp6(1114).intl;
+              obj11 = obj10;
             }
-            if (tmp4.canRetry) {
-              obj10 = { text: intl5.string(tmp(2207).FlyRVl), onPress: tmp4.retry };
-              intl5 = tmp5(1114).intl;
+            if (tmp5.canRetry) {
+              obj11 = { text: intl5.string(_modDef2207.FlyRVl), onPress: tmp5.retry };
+              intl5 = tmp6(1114).intl;
             }
           }
         }
-        if (!tmp12) {
-          let string3Result;
-          let tmp34Result10;
+        let tmp43 = null;
+        if (!tmp22) {
+          tmp43 = null;
           if ("linking" !== status) {
-            if (hasItem) {
+            let string3Result;
+            if (tmp15) {
               if (stateFromStores > 0) {
                 let G7eYNa;
-                const intl11 = tmp5(1114).intl;
+                const intl11 = tmp6(1114).intl;
                 const string3 = intl11.string;
-                if (tmp4.sent.size > 0) {
-                  G7eYNa = tmp(2207)["7BaW5X"];
+                if (tmp5.sent.size > 0) {
+                  G7eYNa = _modDef2207["7BaW5X"];
                 } else {
-                  G7eYNa = tmp(2207).G7eYNa;
+                  G7eYNa = _modDef2207.G7eYNa;
                 }
                 string3Result = string3(G7eYNa);
               }
+              tmp43 = string3Result;
             }
             if ("private" !== status) {
               if ("failed" !== status) {
-                const intl10 = tmp5(1114).intl;
-                string3Result = intl10.string(tmp(2207)["7BaW5X"]);
+                const intl10 = tmp6(1114).intl;
+                string3Result = intl10.string(_modDef2207["7BaW5X"]);
               }
               string3Result = null;
             }
           }
-          const obj11 = { style: tmp3.container, children: null };
-          const obj12 = { contentContainerStyle: tmp3.content, children: null };
-          if (!tmp12) {
-            let tmp32Result;
-            if (!hasItem) {
-              let tmp34Result;
-              const obj13 = { style: tmp3.state, children: items18 };
-              if ("linking" === status) {
-                tmp34Result = tmp34(SteamHeroMark, {});
-              } else {
-                const obj14 = { accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: ref(MagnifyingGlassIcon, obj15) };
-                obj15 = { size: "custom", style: tmp3.stateIcon, color: tmp(575).colors.ICON_MUTED, accessible: false };
-                tmp34Result = tmp34(tmp33, obj14);
-              }
-              items18 = [tmp34Result, , , ];
-              const obj16 = { ref, variant: "heading-xxl/semibold", color: "text-strong", style: tmp3.centered, children: stringResult };
-              items18[1] = ref(tmp5(5855).Heading, obj16);
-              const obj17 = { ref: ref1, variant: "body-md/normal", color: "text-subtle", style: tmp3.centered, children: string2Result };
-              items18[2] = ref(tmp5(5855).Text, obj17);
-              let tmp34Result6 = null;
-              if ("private" === status) {
-                const obj18 = { style: tmp3.stateSteps, children: ref(Text, obj19) };
-                obj19 = { variant: "body-sm/normal", color: "text-subtle", children: intl13.string(tmp(2207).ruXIIJ) };
-                Text = tmp5(5855).Text;
-                intl13 = tmp5(1114).intl;
-                tmp34Result6 = tmp34(tmp33, obj18);
-              }
-              items18[3] = tmp34Result6;
-              tmp32Result = tmp32(tmp33, obj13);
-            }
-            obj12.children = tmp32Result;
-            const items19 = [ref(tmp35, obj12), ];
-            const obj20 = { style: tmp3.footer, children: items20 };
-            const obj21 = { variant: "primary", size: "lg", text: null, onPress: null, disabled: tmp47, loading: tmp48 };
-            ({ text: obj34.text, onPress: obj34.onPress } = obj10);
-            tmp47 = tmp46;
-            const Button = tmp5(5869).Button;
-            if ("sending" !== status) {
-              tmp47 = "linking" === status;
-            }
-            tmp48 = tmp46 || "linking" === status;
-            items20 = [ref(Button, obj21), ];
-            let tmp34Result7 = null;
-            if (null != string3Result) {
-              const obj22 = {
-                variant: "secondary",
-                size: "lg",
-                text: string3Result,
-                disabled: "sending" === status,
-                onPress() {
-                              return closure_0.continueOnboarding();
-                            }
-              };
-              tmp34Result7 = tmp34(tmp5(5869).Button, obj22);
-            }
-            items20[1] = tmp34Result7;
-            items19[1] = closure_11(isScreenReaderEnabled, obj20);
-            obj11.children = items19;
-            return closure_11(isScreenReaderEnabled, obj11);
-          }
-          let tmp32Result2 = null;
-          const obj23 = { style: tmp3.header, children: items22 };
-          if (hasItem) {
-            const obj24 = { style: tmp3.connected, children: items21 };
-            items21 = [ref(tmp5(9526).SteamNeutralIcon, { size: "sm", accessible: false }), ];
-            const obj25 = { variant: "body-sm/medium", color: "text-muted", children: intl14.string(tmp(2207).zRaFky) };
-            const Text2 = tmp5(5855).Text;
-            intl14 = tmp5(1114).intl;
-            items21[1] = ref(Text2, obj25);
-            tmp32Result2 = tmp32(tmp33, obj24);
-          }
-          items22 = [tmp32Result2, , , , ];
-          const obj26 = { ref, variant: "heading-xxl/semibold", color: "text-strong", children: stringResult };
-          items22[1] = ref(tmp5(5855).Heading, obj26);
-          const obj27 = { ref: ref1, variant: "body-md/normal", color: "text-subtle", children: string2Result };
-          items22[2] = ref(tmp5(5855).Text, obj27);
-          let tmp34Result8 = null;
-          if ("not_connected" === status) {
-            const obj28 = { ref: ref2, variant: "body-sm/normal", color: "text-feedback-critical", children: intl15.string(tmp(2207)["3ZLAT/"]) };
-            const Text3 = tmp5(5855).Text;
-            intl15 = tmp5(1114).intl;
-            tmp34Result8 = tmp34(Text3, obj28);
-          }
-          items22[3] = tmp34Result8;
-          let tmp34Result9 = null;
-          if ("send_failed" === status) {
-            const obj29 = { ref: ref2, variant: "body-sm/normal", color: "text-feedback-critical", children: intl16.string(tmp(2207).wz4TgF) };
-            const Text4 = tmp5(5855).Text;
-            intl16 = tmp5(1114).intl;
-            tmp34Result9 = tmp34(Text4, obj29);
-          }
-          items22[4] = tmp34Result9;
-          const items23 = [closure_11(isScreenReaderEnabled, obj23), ];
-          if (tmp12) {
-            tmp34Result10 = tmp34(EclipseHero, {});
-          } else {
-            const obj30 = { children: items24 };
-            const obj31 = {
-              hasIcons: false,
-              children: friend_suggestions.map((suggestion, index) => {
-                          let findSteamMatch;
-                          let sent;
-                          let steam_matches;
-                          let tmp5;
-                          let tmp7;
-                          const obj = { suggestion, match: findSteamMatch(steam_matches, suggestion.suggested_user.id), start: 0 === index, end: index === friend_suggestions.length - 1, sent: sent.has(suggestion.suggested_user.id), disabled: tmp7, onAdd: tmp5.addFriend };
-                          steam_matches = undefined;
-                          findSteamMatch = SteamContactSyncUtils.findSteamMatch;
-                          SteamContactSyncUtils;
-                          const tmp = authStore;
-                          const tmp2 = closure_18;
-                          if (_undefined != null) {
-                            steam_matches = _undefined.steam_matches;
-                          }
-                          sent = closure_0.sent;
-                          tmp7 = "linking" === status;
-                          tmp5 = closure_0;
-                          if (!tmp7) {
-                            tmp7 = "saving_settings" === tmp6;
-                          }
-                          if (!tmp7) {
-                            tmp7 = "searching" === tmp6;
-                          }
-                          if (!tmp7) {
-                            tmp7 = "sending" === tmp6;
-                          }
-                          return tmp(tmp2, obj, suggestion.suggested_user.id);
-                        })
-            };
-            const TableRowGroup = tmp5(7043).TableRowGroup;
-            items24 = [ref(TableRowGroup, obj31), ];
-            const obj32 = { variant: "body-xs/normal", color: "text-muted", children: intl17.string(tmp(2207)["e1L+ui"]) };
-            const Text5 = tmp5(5855).Text;
-            intl17 = tmp5(1114).intl;
-            items24[1] = ref(Text5, obj32);
-            tmp34Result10 = tmp32(tmp40, obj30);
-          }
-          const obj33 = { children: items23 };
-          items23[1] = tmp34Result10;
-          tmp32Result = tmp32(tmp40, obj33);
         }
-        const intl12 = tmp5(1114).intl;
-        string3Result = intl12.string(tmp(2207).X14dsP);
+        const obj12 = { style: tmp17Result.container, children: null };
+        const items22 = [tmp17Result.content, ];
+        let introContent = tmp21;
+        const tmp48 = ref;
+        if ("intro" === status) {
+          introContent = tmp17Result.introContent;
+        }
+        const obj13 = { contentContainerStyle: items22, children: null };
+        items22[1] = introContent;
+        if (!tmp22) {
+          let tmp45Result;
+          if (!tmp15) {
+            let tmp47Result;
+            const obj14 = { style: tmp17Result.state, children: items23 };
+            if ("linking" === status) {
+              tmp47Result = tmp47(stringResult1, {});
+            } else {
+              const obj15 = { accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: closure_10(MagnifyingGlassIcon, obj16) };
+              obj16 = { size: "custom", style: tmp17Result.stateIcon, color: nativeDefault.colors.ICON_MUTED, accessible: false };
+              tmp47Result = tmp47(tmp46, obj15);
+            }
+            items23 = [tmp47Result, , , ];
+            const obj17 = { ref, variant: "heading-xxl/semibold", color: "text-strong", style: tmp17Result.centered, children: stringResult };
+            items23[1] = closure_10(tmp6(5827).Heading, obj17);
+            const obj18 = { ref: ref1, variant: "body-md/normal", color: "text-subtle", style: tmp17Result.centered, children: string2Result };
+            items23[2] = closure_10(tmp6(5827).Text, obj18);
+            let tmp47Result7 = null;
+            if ("private" === status) {
+              const obj19 = { style: tmp17Result.stateSteps, children: closure_10(Text, obj20) };
+              obj20 = { variant: "body-sm/normal", color: "text-subtle", children: intl12.string(_modDef2207.ruXIIJ) };
+              Text = tmp6(5827).Text;
+              intl12 = tmp6(1114).intl;
+              tmp47Result7 = tmp47(tmp46, obj19);
+            }
+            items23[3] = tmp47Result7;
+            tmp45Result = tmp45(tmp46, obj14);
+          }
+          obj13.children = tmp45Result;
+          const items24 = [closure_10(tmp48, obj13), ];
+          const obj21 = { style: tmp17Result.footer, children: items25 };
+          const obj22 = { variant: "primary", size: "lg", text: null, onPress: null, disabled: tmp68, loading: "sending" === status || "linking" === status };
+          ({ text: obj41.text, onPress: obj41.onPress } = obj11);
+          tmp68 = tmp67;
+          const Button2 = tmp6(5841).Button;
+          if ("sending" !== status) {
+            tmp68 = tmp23;
+          }
+          items25 = [closure_10(Button2, obj22), ];
+          let tmp47Result8 = null;
+          if (null != tmp43) {
+            const obj23 = {
+              variant: "secondary",
+              size: "lg",
+              text: tmp43,
+              disabled: "sending" === status,
+              onPress() {
+                          continueOnboarding = closure_2.continueOnboarding;
+                          const obj = SteamContactSyncUtils;
+                          return continueOnboarding(obj.getSteamContactSyncSecondaryCompletionReason(status, closure_2.sent.size));
+                        }
+            };
+            tmp47Result8 = tmp47(tmp6(5841).Button, obj23);
+          }
+          items25[1] = tmp47Result8;
+          items24[1] = closure_11(ref1, obj21);
+          obj12.children = items24;
+          return closure_11(ref1, obj12);
+        }
+        let tmp47Result9 = null;
+        if ("intro" === status) {
+          tmp47Result9 = tmp47(ref, { landing: true });
+        }
+        const items26 = [tmp47Result9, , , ];
+        const items27 = [tmp17Result.header, ];
+        const obj24 = { style: items27, children: items29 };
+        const tmp56 = "intro" === status && tmp17Result.introHeader;
+        items27[1] = tmp56;
+        let tmp45Result4 = null;
+        if (tmp15) {
+          const obj25 = { style: tmp17Result.connected, children: items28 };
+          items28 = [closure_10(tmp6(9498).SteamNeutralIcon, { size: "sm", accessible: false }), ];
+          const obj26 = { variant: "body-sm/medium", color: "text-muted", children: intl13.string(_modDef2207.zRaFky) };
+          const Text2 = tmp6(5827).Text;
+          intl13 = tmp6(1114).intl;
+          items28[1] = closure_10(Text2, obj26);
+          tmp45Result4 = tmp45(tmp46, obj25);
+        }
+        items29 = [tmp45Result4, , , , ];
+        const obj27 = { ref, variant: "heading-xxl/semibold", color: "text-strong", style: centered, children: stringResult };
+        centered = undefined;
+        const Heading = tmp6(5827).Heading;
+        if ("intro" === status) {
+          centered = tmp17Result.centered;
+        }
+        items29[1] = closure_10(Heading, obj27);
+        const obj28 = { ref: ref1, variant: "body-md/normal", color: "text-subtle", style: centered1, children: string2Result };
+        centered1 = undefined;
+        const Text3 = tmp6(5827).Text;
+        if ("intro" === status) {
+          centered1 = tmp17Result.centered;
+        }
+        items29[2] = closure_10(Text3, obj28);
+        let tmp47Result10 = null;
+        if ("not_connected" === status) {
+          const obj29 = { ref: ref2, variant: "body-sm/normal", color: "text-feedback-critical", children: intl14.string(_modDef2207["3ZLAT/"]) };
+          const Text4 = tmp6(5827).Text;
+          intl14 = tmp6(1114).intl;
+          tmp47Result10 = tmp47(Text4, obj29);
+        }
+        items29[3] = tmp47Result10;
+        let tmp47Result11 = null;
+        if ("send_failed" === status) {
+          const obj30 = { ref: ref2, variant: "body-sm/normal", color: "text-feedback-critical", children: intl15.string(_modDef2207.wz4TgF) };
+          const Text5 = tmp6(5827).Text;
+          intl15 = tmp6(1114).intl;
+          tmp47Result11 = tmp47(Text5, obj30);
+        }
+        items29[4] = tmp47Result11;
+        items26[1] = closure_11(ref1, obj24);
+        let tmp47Result12 = null;
+        if (tmp22) {
+          tmp47Result12 = null;
+          if ("intro" !== status) {
+            tmp47Result12 = tmp47(ref, {});
+          }
+        }
+        items26[2] = tmp47Result12;
+        let tmp45Result6 = null;
+        if (!tmp22) {
+          let tmp45Result5 = null;
+          if (tmp3) {
+            const obj31 = { style: tmp17Result.selection, children: items30 };
+            const obj32 = { variant: "body-sm/normal", color: "text-muted", children: intl16.formatToPlainString(_modDef2207.MKzgz6, obj33) };
+            const Text6 = tmp6(5827).Text;
+            intl16 = tmp6(1114).intl;
+            obj33 = { count: stateFromStores };
+            items30 = [closure_10(Text6, obj32), ];
+            const Button = tmp6(5841).Button;
+            const intl17 = tmp6(1114).intl;
+            const string4 = intl17.string;
+            const tmpResult4 = _modDef2207;
+            const obj34 = {
+              size: "sm",
+              variant: "tertiary",
+              text: string4(stateFromStores1 > 0 && stateFromStores === stateFromStores1 ? tmpResult4["/nlKCk"] : tmpResult4.NiHVFX),
+              disabled: tmp24,
+              onPress() {
+                          return closure_2.selectFriends(friend_suggestions.map((suggested_user) => suggested_user.suggested_user.id), !closure_10);
+                        }
+            };
+            if (!tmp24) {
+              tmp24 = 0 === stateFromStores1;
+            }
+            items30[1] = closure_10(Button, obj34);
+            tmp45Result5 = tmp45(tmp46, obj31);
+          }
+          const obj35 = { children: items31 };
+          items31 = [tmp45Result5, , ];
+          const obj36 = {
+            hasIcons: false,
+            children: friend_suggestions.map((suggestion, index) => {
+                      let findSteamMatch;
+                      let selected;
+                      let sent;
+                      let steam_matches;
+                      const obj = {
+                        suggestion,
+                        match: findSteamMatch(steam_matches, suggestion.suggested_user.id),
+                        start: 0 === index,
+                        end: index === friend_suggestions.length - 1,
+                        sent: sent.has(suggestion.suggested_user.id),
+                        disabled,
+                        onAdd: closure_2.addFriend,
+                        batch,
+                        checked: selected.has(suggestion.suggested_user.id),
+                        onSelect(arg0, arg1) {
+                          const items = [arg0];
+                          return closure_1_2.selectFriends(items, arg1);
+                        }
+                      };
+                      steam_matches = undefined;
+                      findSteamMatch = SteamContactSyncUtils.findSteamMatch;
+                      SteamContactSyncUtils;
+                      const tmp = authStore;
+                      const tmp2 = closure_18;
+                      if (_undefined != null) {
+                        steam_matches = _undefined.steam_matches;
+                      }
+                      sent = closure_2.sent;
+                      selected = closure_2.selected;
+                      return tmp(tmp2, obj, suggestion.suggested_user.id);
+                    })
+          };
+          const TableRowGroup = tmp6(7015).TableRowGroup;
+          items31[1] = closure_10(TableRowGroup, obj36);
+          const obj37 = { variant: "body-xs/normal", color: "text-muted", children: intl18.string(_modDef2207["e1L+ui"]) };
+          const Text7 = tmp6(5827).Text;
+          intl18 = tmp6(1114).intl;
+          items31[2] = closure_10(Text7, obj37);
+          tmp45Result6 = tmp45(tmp53, obj35);
+        }
+        const obj38 = { children: items26 };
+        items26[3] = tmp45Result6;
+        tmp45Result = tmp45(tmp53, obj38);
       }
-      const obj35 = { text: intl9.string(tmp(2207).SlVYOX), onPress: tmp4.connect };
-      intl9 = tmp5(1114).intl;
-      obj10 = obj35;
+      const obj39 = { text: intl9.string(_modDef2207.SlVYOX), onPress: tmp5.connect };
+      intl9 = tmp6(1114).intl;
+      obj11 = obj39;
     }
   }
-  MagnifyingGlassIcon = tmp5(7517).MagnifyingGlassIcon;
+  MagnifyingGlassIcon = tmp6(7489).MagnifyingGlassIcon;
 };

@@ -1,9 +1,9 @@
-// Module ID: 6207
-// Function ID: 6208
+// Module ID: 6179
+// Function ID: 6180
 // Name: AdPlacement
 // Dependencies: [2]
 
-// Module 6207 (AdPlacement)
+// Module 6179 (AdPlacement)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/AdPlacement.tsx");

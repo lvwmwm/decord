@@ -1,11 +1,11 @@
-// Module ID: 8672
-// Function ID: 8673
+// Module ID: 8644
+// Function ID: 8645
 // Name: useLabFeature
-// Dependencies: [8670, 504, 2]
+// Dependencies: [8642, 504, 2]
 // Exports: default
 
-// Module 8672 (useLabFeature)
-import LabFeatureStore from "LabFeatureStore" /* 8670 */;
+// Module 8644 (useLabFeature)
+import LabFeatureStore from "LabFeatureStore" /* 8642 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,13 +1,13 @@
-// Module ID: 8128
-// Function ID: 8129
+// Module ID: 8100
+// Function ID: 8101
 // Name: getSteamFriendRequestNote
-// Dependencies: [32, 1071, 8123, 1114, 5074, 2]
+// Dependencies: [32, 1071, 8095, 1114, 5046, 2]
 // Exports: default
 
-// Module 8128 (getSteamFriendRequestNote)
+// Module 8100 (getSteamFriendRequestNote)
 import intl2 from "intl" /* 1114 */;
-import _modDef5074 from "module_5074" /* 5074 */;
-import RelationshipConstants from "RelationshipConstants" /* 8123 */;
+import _modDef5046 from "module_5046" /* 5046 */;
+import RelationshipConstants from "RelationshipConstants" /* 8095 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -41,7 +41,7 @@ export default function getSteamFriendRequestNote(arg0) {
                   const trimmed = str6.trim();
                   const intl = intl2.intl;
                   const obj = { name: trimmed };
-                  const formatToPlainStringResult = intl.formatToPlainString(_modDef5074.WP1h68, obj);
+                  const formatToPlainStringResult = intl.formatToPlainString(_modDef5046.WP1h68, obj);
                   let tmp3;
                   if (formatToPlainStringResult.length <= MAX_NOTE_LENGTH) {
                     tmp3 = formatToPlainStringResult;

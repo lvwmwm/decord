@@ -1,11 +1,11 @@
-// Module ID: 6252
-// Function ID: 6253
+// Module ID: 6224
+// Function ID: 6225
 // Name: getSystemVersion
-// Dependencies: [5284, 2]
+// Dependencies: [5256, 2]
 // Exports: getSystemVersion
 
-// Module 6252 (getSystemVersion)
-import DeviceUtils from "DeviceUtils" /* 5284 */;
+// Module 6224 (getSystemVersion)
+import DeviceUtils from "DeviceUtils" /* 5256 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_role_subscriptions/feature_gating/getSystemVersion.native.tsx");

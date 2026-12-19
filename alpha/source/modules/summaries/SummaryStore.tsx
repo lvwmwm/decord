@@ -1,26 +1,26 @@
-// Module ID: 11815
-// Function ID: 11816
+// Module ID: 11969
+// Function ID: 11970
 // Name: SummaryStore
-// Dependencies: [32, 5753, 9134, 5179, 5191, 5506, 5231, 6195, 1391, 11816, 9135, 504, 11, 1088, 11817, 572, 11818, 12, 2]
+// Dependencies: [32, 5725, 9106, 5151, 5163, 5478, 5203, 6167, 1391, 11970, 9107, 504, 11, 1088, 11971, 572, 11972, 12, 2]
 
-// Module 11815 (SummaryStore)
+// Module 11969 (SummaryStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import _mod9135 from "module_9135" /* 9135 */;
-import SummaryConstants from "SummaryConstants" /* 11816 */;
-import ChannelSummariesExperiment from "ChannelSummariesExperiment" /* 11817 */;
-import Summary from "Summary" /* 11818 */;
+import _mod9107 from "module_9107" /* 9107 */;
+import SummaryConstants from "SummaryConstants" /* 11970 */;
+import ChannelSummariesExperiment from "ChannelSummariesExperiment" /* 11971 */;
+import Summary from "Summary" /* 11972 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ExperimentStore from "ExperimentStore" /* 5753 */;
-import QuickSwitcherStore from "QuickSwitcherStore" /* 9134 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import GuildStore from "GuildStore" /* 5191 */;
-import ReadStateStore from "ReadStateStore" /* 5506 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5231 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6195 */;
+import ExperimentStore from "ExperimentStore" /* 5725 */;
+import QuickSwitcherStore from "QuickSwitcherStore" /* 9106 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import GuildStore from "GuildStore" /* 5163 */;
+import ReadStateStore from "ReadStateStore" /* 5478 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6167 */;
 import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
 
@@ -30,7 +30,7 @@ let c5, dependencyMap, flag, id, results, startId;
 function handleQuickSwitcherUpdate() {
   results = QuickSwitcherStore.getProps().results;
   const found = results.filter((type) => {
-    const tmp = type.type === _mod9135.AutocompleterResultTypes.TEXT_CHANNEL && 0 === type.record.type;
+    const tmp = type.type === _mod9107.AutocompleterResultTypes.TEXT_CHANNEL && 0 === type.record.type;
     return tmp;
   });
   closure_26 = found.map((record) => record.record.id);

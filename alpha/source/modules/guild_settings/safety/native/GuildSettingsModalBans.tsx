@@ -1,25 +1,25 @@
-// Module ID: 21068
-// Function ID: 21069
+// Module ID: 21027
+// Function ID: 21028
 // Name: GuildSettingsModalBans
-// Dependencies: [32, 19, 17, 5191, 5259, 1391, 9357, 1071, 21, 5327, 575, 504, 5155, 5846, 5893, 6727, 6730, 9356, 6952, 1189, 6965, 1114, 7796, 6045, 7801, 7504, 21069, 7516, 11678, 7521, 7505, 2]
+// Dependencies: [32, 19, 17, 5163, 5231, 1391, 9329, 1071, 21, 5299, 575, 504, 5127, 5818, 5865, 6699, 6702, 9328, 6924, 1189, 6937, 1114, 7768, 6017, 7773, 7476, 21028, 7488, 11832, 7493, 7477, 2]
 // Exports: default
 
-// Module 21068 (GuildSettingsModalBans)
+// Module 21027 (GuildSettingsModalBans)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1114 */;
-import fuzzysearchDefault from "fuzzysearch" /* 6727 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6730 */;
-import showSimpleActionSheet2 from "showSimpleActionSheet" /* 7801 */;
+import fuzzysearchDefault from "fuzzysearch" /* 6699 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6702 */;
+import showSimpleActionSheet2 from "showSimpleActionSheet" /* 7773 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildStore from "GuildStore" /* 5191 */;
-import PermissionStore from "PermissionStore" /* 5259 */;
+import GuildStore from "GuildStore" /* 5163 */;
+import PermissionStore from "PermissionStore" /* 5231 */;
 import UserStore from "UserStore" /* 1391 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9357 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9329 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let bans, bansVersion, props;

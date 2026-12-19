@@ -1,14 +1,14 @@
-// Module ID: 19583
-// Function ID: 19584
+// Module ID: 19540
+// Function ID: 19541
 // Name: DoubleChevronSmallRightIcon
-// Dependencies: [19, 21, 575, 6050, 19584, 2]
+// Dependencies: [19, 21, 575, 6022, 19541, 2]
 // Exports: DoubleChevronSmallRightIcon
 
-// Module 19583 (DoubleChevronSmallRightIcon)
+// Module 19540 (DoubleChevronSmallRightIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6050 */;
-import AssetRegistry from "AssetRegistry" /* 19584 */;
+import BaseIconImage2 from "BaseIconImage" /* 6022 */;
+import AssetRegistry from "AssetRegistry" /* 19541 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

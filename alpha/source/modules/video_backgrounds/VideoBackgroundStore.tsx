@@ -1,16 +1,16 @@
-// Module ID: 5709
-// Function ID: 5710
+// Module ID: 5681
+// Function ID: 5682
 // Name: VideoBackgroundStore
-// Dependencies: [1196, 1234, 2139, 5231, 1391, 5552, 504, 572, 2]
+// Dependencies: [1196, 1234, 2139, 5203, 1391, 5524, 504, 572, 2]
 
-// Module 5709 (VideoBackgroundStore)
+// Module 5681 (VideoBackgroundStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5552 */;
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5524 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import MediaEngineStore from "MediaEngineStore" /* 2139 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5231 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
 import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
 
@@ -133,7 +133,7 @@ let obj = {
       if (tmp3 != null) {
         graph = tmp3.graph;
       }
-      c10 = graph !== tmp(5552).FilterSettingsGraph.NONE;
+      c10 = graph !== tmp(5524).FilterSettingsGraph.NONE;
     }
     if (BaseConnectionEvent.FilterSettingsKey.CAMERA_BACKGROUND_PREVIEW in settings) {
       c13 = false;

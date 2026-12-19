@@ -1,21 +1,21 @@
-// Module ID: 19601
-// Function ID: 19602
+// Module ID: 19558
+// Function ID: 19559
 // Name: ConjureSecretsSheet
-// Dependencies: [5, 32, 19, 17, 7964, 7978, 21, 5327, 575, 8978, 504, 7796, 19419, 19602, 1114, 4462, 6047, 19429, 7804, 7747, 7805, 5855, 7720, 5869, 19421, 19430, 2]
+// Dependencies: [5, 32, 19, 17, 7936, 7950, 21, 5299, 575, 8950, 504, 7768, 11006, 19559, 1114, 4434, 6019, 11095, 7776, 7719, 7777, 5827, 7692, 5841, 11012, 11096, 2]
 // Exports: default
 
-// Module 19601 (ConjureSecretsSheet)
+// Module 19558 (ConjureSecretsSheet)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7964 */;
-import conjureSetupForm from "conjureSetupForm" /* 19419 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7936 */;
+import conjureSetupForm from "conjureSetupForm" /* 11006 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ConjureSettingsStore from "ConjureSettingsStore" /* 7978 */;
+import ConjureSettingsStore from "ConjureSettingsStore" /* 7950 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let c4, closure_2, dependencyMap;
@@ -61,7 +61,6 @@ export default function ConjureSecretsSheet(arg0) {
   let intl3;
   let intl4;
   let intl5;
-  let intl7;
   let items1;
   let items2;
   let items3;
@@ -96,11 +95,10 @@ export default function ConjureSecretsSheet(arg0) {
   let c18;
   let closure_19;
   let obj = function _handleSubmit() {
-    let request_id;
     obj = _asyncToGenerator(async (arg0, value) => {
       let closure_1;
       let intl;
-      let obj10;
+      let obj11;
       if (c5 === 2) {
         c5 = 3;
         let str = "Generator functions may not be called on executing generators";
@@ -112,7 +110,7 @@ export default function ConjureSecretsSheet(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         let c3;
@@ -129,15 +127,15 @@ export default function ConjureSecretsSheet(arg0) {
               return obj3;
             } else {
               closure_0 = tmp4;
-              const tmp81 = closure_2_17;
-              if (tmp81) {
-                const tmp44 = first;
-                if (!tmp44) {
-                  let obj6;
+              const tmp88 = closure_2_17;
+              if (tmp88) {
+                const tmp50 = first;
+                if (!tmp50) {
+                  let obj7;
                   closure_2_10(true);
-                  _undefined4(false);
+                  _undefined4(null);
                   c3 = 1;
-                  const obj4 = {
+                  const obj5 = {
                     secrets: Object.fromEntries(found.map((item) => {
                                   const items = [item, ];
                                   const str = closure_1_5[item];
@@ -147,19 +145,19 @@ export default function ConjureSecretsSheet(arg0) {
                   };
                   const _Object = Object;
                   const submitProjectSecrets = closure_0(closure_2[13]).submitProjectSecrets;
-                  const tmp51 = closure_0(closure_2[13]);
-                  const tmp52 = require;
-                  if (null != request_id.request_id) {
-                    const obj5 = { request_id: tmp54.request_id };
-                    obj6 = obj5;
+                  const tmp57 = closure_0(closure_2[13]);
+                  const tmp58 = require;
+                  if (null != request.request_id) {
+                    const obj6 = { request_id: request.request_id };
+                    obj7 = obj6;
                   } else {
-                    obj6 = {};
+                    obj7 = {};
                   }
-                  const merged = Object.assign(obj6);
+                  const merged = Object.assign(obj7);
                   c4 = 2;
                   c5 = 1;
-                  const obj7 = { value: submitProjectSecrets(tmp52, obj4), done: false };
-                  return obj7;
+                  const obj8 = { value: submitProjectSecrets(tmp58, obj5), done: false };
+                  return obj8;
                 }
               }
             }
@@ -175,19 +173,20 @@ export default function ConjureSecretsSheet(arg0) {
                 current2.closeActionSheet();
               }
             } else {
-              closure_129_11(true);
+              const obj4 = closure_0(closure_2[13]);
+              closure_129_11(obj4.conjureSecretsSaveErrorMessage(closure_0, closure_129_1.fields));
             }
             c5 = 3;
-            const obj8 = { value: tmp33, done: true };
-            return obj8;
+            const obj9 = { value: tmp38, done: true };
+            return obj9;
           } else if (arg0 === 1) {
             c5 = 3;
             throw value;
           } else if (arg0 === 2) {
             c3 = 0;
             c5 = 3;
-            const obj9 = { value, done: true };
-            return obj9;
+            const obj10 = { value, done: true };
+            return obj10;
           } else {
             let UGqnoV;
             c3 = 0;
@@ -195,21 +194,21 @@ export default function ConjureSecretsSheet(arg0) {
             closure_129_8({});
             const intl3 = closure_0(closure_2[14]).intl;
             const string = intl3.string;
-            const tmp79 = tmp(closure_2[15]);
-            const tmp71 = _undefined3;
+            const tmp86 = tmp(closure_2[15]);
+            const tmp78 = _undefined3;
             if (closure_129_19) {
-              UGqnoV = tmp79.sMQt5O;
+              UGqnoV = tmp86.sMQt5O;
             } else {
-              UGqnoV = tmp79.UGqnoV;
+              UGqnoV = tmp86.UGqnoV;
             }
-            tmp71(closure_129_0, string(UGqnoV), undefined, { queueBehindTurn: true });
+            tmp78(closure_129_0, string(UGqnoV), undefined, { queueBehindTurn: true });
             const tmp8 = closure_129_19;
             if (tmp8) {
-              obj = { text: intl.formatToPlainString(tmp(closure_2[15])["xfz7+k"], obj10), variant: "success" };
+              obj = { text: intl.formatToPlainString(tmp(closure_2[15])["xfz7+k"], obj11), variant: "success" };
               const showToast = closure_0(closure_2[16]).showToast;
               const tmp12 = closure_0(closure_2[16]);
               intl = closure_0(closure_2[14]).intl;
-              obj10 = { items: closure_129_18 };
+              obj11 = { items: closure_129_18 };
               showToast(obj);
             }
             const current = closure_129_4.current;
@@ -218,12 +217,12 @@ export default function ConjureSecretsSheet(arg0) {
             }
           }
           c5 = 3;
-          return { value: "JSON", done: null };
-        } catch (tmp58) {
-          closure_2 = tmp58;
+          return { value: "JSON", done: "+95" };
+        } catch (tmp65) {
+          closure_2 = tmp65;
           if (0 === c3) {
             c5 = 3;
-            throw tmp58;
+            throw tmp65;
           } else {
             c4 = 1;
           }
@@ -234,7 +233,7 @@ export default function ConjureSecretsSheet(arg0) {
   };
   let tmp = request;
   let tmp2 = dependencyMap;
-  let tmp3 = request(8978)();
+  let tmp3 = request(8950)();
   const height = tmp3.height;
   let num = 0;
   ({ ref, onLayout } = tmp3);
@@ -255,7 +254,7 @@ export default function ConjureSecretsSheet(arg0) {
   const tmp10 = ref1(react.useState(false), 2);
   loading = tmp10[0];
   closure_10 = tmp10[1];
-  let tmp12 = ref1(react.useState(false), 2);
+  let tmp12 = ref1(react.useState(null), 2);
   [tmp13, c11] = tmp12;
   [c12, c13] = ref1(react.useState(null), 2);
   const tmp14 = ref1(react.useState(null), 2);
@@ -268,7 +267,7 @@ export default function ConjureSecretsSheet(arg0) {
   closure_15 = react.useCallback((arg0, arg1) => {
     let closure_0 = arg0;
     let closure_1 = arg1;
-    _undefined4(false);
+    _undefined4(null);
     _undefined2((arg0) => {
       obj = {};
       const merged = Object.assign(arg0);
@@ -377,9 +376,9 @@ export default function ConjureSecretsSheet(arg0) {
     return { key: key.name, label: key.label, filled: hasItem, needed: !hasItem };
   }));
   let obj2 = { ref: ref1, startExpanded: true, keyboardShouldPersistTaps: "always", header: loading(BottomSheetTitleHeader, obj3), footer: tmp21(tmp22, obj6), children: tmp21(tmp22, obj10) };
-  const ActionSheet = tmp6(7804).ActionSheet;
-  obj3 = { title: intl.string(tmp(4462).TuMGZp), subtitle: intl2.formatToPlainString(tmp(4462).hoevP8, obj4), trailing: loading(tmp6(7805).ActionSheetCloseButton, obj5) };
-  BottomSheetTitleHeader = tmp6(7747).BottomSheetTitleHeader;
+  const ActionSheet = tmp6(7776).ActionSheet;
+  obj3 = { title: intl.string(tmp(4434).TuMGZp), subtitle: intl2.formatToPlainString(tmp(4434).hoevP8, obj4), trailing: loading(tmp6(7777).ActionSheetCloseButton, obj5) };
+  BottomSheetTitleHeader = tmp6(7719).BottomSheetTitleHeader;
   intl = tmp6(1114).intl;
   intl2 = tmp6(1114).intl;
   obj4 = { filled: length, total: request.fields.length };
@@ -396,15 +395,15 @@ export default function ConjureSecretsSheet(arg0) {
   obj6 = { style: tmp4Result.footer, ref, onLayout, children: items1 };
   let tmp20Result = null;
   if (null != result1) {
-    let obj7 = { variant: "body-xs/normal", color: "text-muted", lineClamp: tmp6(19419).SETUP_STATUS_MAX_LINES, accessibilityLabel: result1, accessibilityLiveRegion: "polite", children: result1 };
-    const Text = tmp6(5855).Text;
+    let obj7 = { variant: "body-xs/normal", color: "text-muted", lineClamp: tmp6(11006).SETUP_STATUS_MAX_LINES, accessibilityLabel: result1, accessibilityLiveRegion: "polite", children: result1 };
+    const Text = tmp6(5827).Text;
     tmp20Result = tmp20(Text, obj7);
   }
   items1 = [tmp20Result, ];
   let obj8 = { bottom: true, children: tmp20(Button, obj9) };
-  const SafeAreaPaddingView = tmp6(7720).SafeAreaPaddingView;
+  const SafeAreaPaddingView = tmp6(7692).SafeAreaPaddingView;
   obj9 = {
-    text: intl3.string(tmp(4462).DUdtms),
+    text: intl3.string(tmp(4434).DUdtms),
     variant: "primary",
     loading,
     disabled: !tmp15,
@@ -412,7 +411,7 @@ export default function ConjureSecretsSheet(arg0) {
       return obj(...arguments);
     }
   };
-  Button = tmp6(5869).Button;
+  Button = tmp6(5841).Button;
   intl3 = tmp6(1114).intl;
   items1[1] = loading(SafeAreaPaddingView, obj8);
   obj10 = { style: tmp4Result.container, children: items2 };
@@ -420,8 +419,8 @@ export default function ConjureSecretsSheet(arg0) {
   if (null != request.note) {
     tmp20Result3 = null;
     if ("" !== request.note) {
-      const obj11 = { text: request.note, variant: "body-sm/normal", color: "text-default", shortLinks: true };
-      tmp20Result3 = tmp20(tmp(19421), obj11);
+      let obj11 = { text: request.note, variant: "body-sm/normal", color: "text-default", shortLinks: true };
+      tmp20Result3 = tmp20(tmp(11012), obj11);
     }
   }
   items2 = [tmp20Result3, , , ];
@@ -429,12 +428,12 @@ export default function ConjureSecretsSheet(arg0) {
   if (copy_values.length > 0) {
     const obj12 = { style: tmp4Result.step, children: items4 };
     const obj13 = { style: tmp4Result.stepHeader, children: items3 };
-    const obj14 = { variant: "heading-sm/semibold", children: intl4.string(tmp(4462)["6sN6pA"]) };
-    const Heading = tmp6(5855).Heading;
+    const obj14 = { variant: "heading-sm/semibold", children: intl4.string(tmp(4434)["6sN6pA"]) };
+    const Heading = tmp6(5827).Heading;
     intl4 = tmp6(1114).intl;
     items3 = [tmp20(Heading, obj14), ];
-    const obj15 = { variant: "body-xs/normal", color: "text-muted", children: intl5.string(tmp(4462).u0vpJw) };
-    const Text2 = tmp6(5855).Text;
+    const obj15 = { variant: "body-xs/normal", color: "text-muted", children: intl5.string(tmp(4434).u0vpJw) };
+    const Text2 = tmp6(5827).Text;
     intl5 = tmp6(1114).intl;
     items3[1] = loading(Text2, obj15);
     items4 = [
@@ -477,22 +476,20 @@ export default function ConjureSecretsSheet(arg0) {
     tmp21Result = tmp21(tmp22, obj12);
   }
   items2[1] = tmp21Result;
-  const tmpResult = tmp(19430);
+  const tmpResult = tmp(11096);
   const intl6 = tmp6(1114).intl;
   let string = intl6.string;
   if (copy_values.length > 0) {
-    ekefN9 = tmp(4462).ekefN9;
+    ekefN9 = tmp(4434).ekefN9;
   } else {
-    ekefN9 = tmp(4462)["xEfQj/"];
+    ekefN9 = tmp(4434)["xEfQj/"];
   }
   const obj16 = { title: string(ekefN9), children: mapped1 };
   items2[2] = loading(tmpResult, obj16);
   let tmp20Result4 = null;
-  if (tmp13) {
-    const obj17 = { variant: "body-xs/normal", color: "text-feedback-critical", children: intl7.string(tmp(4462).IrMuew) };
-    const Text3 = tmp6(5855).Text;
-    intl7 = tmp6(1114).intl;
-    tmp20Result4 = tmp20(Text3, obj17);
+  if (null != tmp13) {
+    const obj17 = { variant: "body-xs/normal", color: "text-feedback-critical", children: tmp13 };
+    tmp20Result4 = tmp20(tmp6(5827).Text, obj17);
   }
   items2[3] = tmp20Result4;
   return loading(ActionSheet, obj2);

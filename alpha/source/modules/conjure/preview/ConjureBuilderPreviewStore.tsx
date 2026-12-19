@@ -1,14 +1,14 @@
-// Module ID: 15350
-// Function ID: 15351
+// Module ID: 15415
+// Function ID: 15416
 // Name: ConjureBuilderPreviewStore
-// Dependencies: [5508, 5509, 2153, 504, 572, 2]
+// Dependencies: [5480, 5481, 2153, 504, 572, 2]
 
-// Module 15350 (ConjureBuilderPreviewStore)
+// Module 15415 (ConjureBuilderPreviewStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2153 */;
-import FramesConstants from "FramesConstants" /* 5509 */;
-import FramesStore from "FramesStore" /* 5508 */;
+import FramesConstants from "FramesConstants" /* 5481 */;
+import FramesStore from "FramesStore" /* 5480 */;
 import size from "module_2" /* 2 */;
 
 const isLaunched = FramesConstants.isLaunched;

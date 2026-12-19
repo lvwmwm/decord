@@ -1,10 +1,10 @@
-// Module ID: 16218
-// Function ID: 16219
+// Module ID: 16275
+// Function ID: 16276
 // Name: WishlistCountdownExperiment
 // Dependencies: [1249, 502, 1455, 504, 2]
 // Exports: WishlistCountdownExposure, useWishlistCountdownConfigPeek
 
-// Module 16218 (WishlistCountdownExperiment)
+// Module 16275 (WishlistCountdownExperiment)
 import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ApexExperiment from "ApexExperiment" /* 1455 */;

@@ -1,15 +1,15 @@
-// Module ID: 8705
-// Function ID: 8706
+// Module ID: 8677
+// Function ID: 8678
 // Name: transformNativeMarkupMention
-// Dependencies: [6849, 6824, 5889, 6832, 8706, 2]
+// Dependencies: [6821, 6796, 5861, 6804, 8678, 2]
 // Exports: applyChannelMentionIcons, transformNativeMention
 
-// Module 8705 (transformNativeMarkupMention)
-import MarkupTypes from "MarkupTypes" /* 5889 */;
-import MarkupRules from "MarkupRules" /* 6824 */;
-import MarkupChannelMentionRule from "MarkupChannelMentionRule" /* 6832 */;
-import PlatformMarkupRules from "PlatformMarkupRules" /* 6849 */;
-import StaticMentionRoutes from "StaticMentionRoutes" /* 8706 */;
+// Module 8677 (transformNativeMarkupMention)
+import MarkupTypes from "MarkupTypes" /* 5861 */;
+import MarkupRules from "MarkupRules" /* 6796 */;
+import MarkupChannelMentionRule from "MarkupChannelMentionRule" /* 6804 */;
+import PlatformMarkupRules from "PlatformMarkupRules" /* 6821 */;
+import StaticMentionRoutes from "StaticMentionRoutes" /* 8678 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/markup_v2/native/transformNativeMarkupMention.tsx");
@@ -37,10 +37,10 @@ export function transformNativeMention(value, allowGameMentions) {
     return hydrateUserMention(obj5, allowGameMentions);
   } else if ("everyone" === type) {
     const obj15 = MarkupRules;
-    return obj15.hydrateUserMention({ fullMatch: "@everyone", id: "apply", everyoneOrHere: true }, allowGameMentions);
+    return obj15.hydrateUserMention({ fullMatch: "@everyone", id: "apply", everyoneOrHere: 0.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000245647015541939 }, allowGameMentions);
   } else if ("here" === type) {
     const obj14 = MarkupRules;
-    return obj14.hydrateUserMention({ fullMatch: "@here", id: "apply", everyoneOrHere: true }, allowGameMentions);
+    return obj14.hydrateUserMention({ fullMatch: "@here", id: "apply", everyoneOrHere: 0.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001501147650326824 }, allowGameMentions);
   } else if ("role" === type) {
     const obj13 = MarkupRules;
     const str8 = value.value;

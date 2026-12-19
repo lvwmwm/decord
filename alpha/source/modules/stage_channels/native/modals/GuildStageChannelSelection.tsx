@@ -1,20 +1,20 @@
-// Module ID: 14851
-// Function ID: 14852
+// Module ID: 14920
+// Function ID: 14921
 // Name: GuildStageChannelSelection
-// Dependencies: [19, 5269, 1391, 21, 5327, 9285, 5952, 2026, 5764, 9283, 2127, 1114, 5855, 2]
+// Dependencies: [19, 5241, 1391, 21, 5299, 9257, 5924, 2026, 5736, 9255, 2127, 1114, 5827, 2]
 // Exports: default
 
-// Module 14851 (GuildStageChannelSelection)
+// Module 14920 (GuildStageChannelSelection)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
 import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2026 */;
 import asyncRequire from "asyncRequire" /* 2127 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
-import Text_Text from "Text/Text" /* 5855 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
+import Text_Text from "Text/Text" /* 5827 */;
 import react from "react" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5269 */;
+import RelationshipStore from "RelationshipStore" /* 5241 */;
 import UserStore from "UserStore" /* 1391 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -52,7 +52,7 @@ export default function GuildStageChannelSelection(channel) {
       selectedItem: id,
       hasIcons: false
     };
-    const tmp4 = asyncRequire(9283, dependencyMap.paths);
+    const tmp4 = asyncRequire(9255, dependencyMap.paths);
     intl = intl2.intl;
     id = undefined;
     if (channel != null) {

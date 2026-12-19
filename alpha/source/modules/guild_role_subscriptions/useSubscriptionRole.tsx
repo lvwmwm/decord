@@ -1,11 +1,11 @@
-// Module ID: 17655
-// Function ID: 17656
+// Module ID: 17712
+// Function ID: 17713
 // Name: useSubscriptionRole
-// Dependencies: [5234, 17639, 504, 2]
+// Dependencies: [5206, 17696, 504, 2]
 // Exports: default
 
-// Module 17655 (useSubscriptionRole)
-import GuildRoleStore from "GuildRoleStore" /* 5234 */;
+// Module 17712 (useSubscriptionRole)
+import GuildRoleStore from "GuildRoleStore" /* 5206 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

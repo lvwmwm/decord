@@ -1,26 +1,26 @@
-// Module ID: 13997
-// Function ID: 13998
+// Module ID: 14065
+// Function ID: 14066
 // Name: HubEmailConnectionGuildSelectSearch
-// Dependencies: [5, 32, 19, 17, 13969, 21, 5327, 575, 6051, 13998, 5855, 1114, 1508, 6727, 1636, 13985, 6008, 6980, 13546, 7722, 1189, 13993, 2]
+// Dependencies: [5, 32, 19, 17, 14037, 21, 5299, 575, 6023, 14066, 5827, 1114, 1508, 6699, 1636, 14053, 5980, 6952, 13617, 7694, 1189, 14061, 2]
 // Exports: default
 
-// Module 13997 (HubEmailConnectionGuildSelectSearch)
+// Module 14065 (HubEmailConnectionGuildSelectSearch)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
 import useNavigation from "useNavigation" /* 1508 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import FastImageDefault from "FastImage" /* 6051 */;
-import fuzzysearchDefault from "fuzzysearch" /* 6727 */;
-import HubConstants from "HubConstants" /* 13969 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13998 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import FastImageDefault from "FastImage" /* 6023 */;
+import fuzzysearchDefault from "fuzzysearch" /* 6699 */;
+import HubConstants from "HubConstants" /* 14037 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14066 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -33,9 +33,9 @@ let obj2;
 let obj3;
 let tmp2;
 let tmp9;
-const NavigatorHeader = tmp2(6980);
-const defaultMVCPConfig = tmp2(7722);
-const SearchBarNavDefault = tmp9(13546);
+const NavigatorHeader = tmp2(6952);
+const defaultMVCPConfig = tmp2(7694);
+const SearchBarNavDefault = tmp9(13617);
 function EmptyState() {
   let intl;
   let items;
@@ -149,7 +149,7 @@ export default function HubEmailConnectionGuildSelectSearch(arg0) {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "+95" };
             }
           } else {
             let c3;
@@ -206,7 +206,7 @@ export default function HubEmailConnectionGuildSelectSearch(arg0) {
                 c3 = 0;
                 constants(false);
                 c5 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "+95" };
               }
             } catch (tmp42) {
               closure_2 = tmp42;

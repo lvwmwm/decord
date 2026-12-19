@@ -1,18 +1,18 @@
-// Module ID: 12428
-// Function ID: 12429
+// Module ID: 12554
+// Function ID: 12555
 // Name: UserActivitySpotify
-// Dependencies: [5, 19, 17, 7877, 21, 1381, 1288, 6043, 12429, 5869, 8810, 1114, 1189, 2]
+// Dependencies: [5, 19, 17, 7849, 21, 1381, 1288, 6015, 11083, 5841, 8782, 1114, 1189, 2]
 // Exports: SpotifyPlayButton
 
-// Module 12428 (UserActivitySpotify)
+// Module 12554 (UserActivitySpotify)
 import native from "native" /* 1189 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import react_nativeAll from "react-native" /* 1381 */;
-import SpotifyUtils from "SpotifyUtils" /* 12429 */;
+import SpotifyUtils from "SpotifyUtils" /* 11083 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import SpotifyConstants from "SpotifyConstants" /* 7877 */;
+import SpotifyConstants from "SpotifyConstants" /* 7849 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -39,7 +39,7 @@ let obj = function _attributeInstall() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c2;
@@ -80,7 +80,7 @@ let obj = function _attributeInstall() {
             c2 = 0;
           }
           c0 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp4) {
         if (0 === c2) {
@@ -112,7 +112,7 @@ obj = function _openUrl() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c5;
@@ -210,7 +210,7 @@ obj = function _openTrack() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -243,7 +243,7 @@ obj = function _openTrack() {
               c3 = 0;
             }
             c1 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp7) {
           if (0 === c3) {
@@ -277,7 +277,7 @@ obj = function _openArtist() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c5;
@@ -334,7 +334,7 @@ obj = function _openArtist() {
             c5 = 0;
           }
           c7 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp16) {
         if (0 === c5) {
@@ -366,7 +366,7 @@ obj = function _openAlbum() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c4;
@@ -423,7 +423,7 @@ obj = function _openAlbum() {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp14) {
         if (0 === c4) {
@@ -562,7 +562,7 @@ export function SpotifyPlayButton(activity) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         let c2;
@@ -604,7 +604,7 @@ export function SpotifyPlayButton(activity) {
               c2 = 0;
             }
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp16) {
           if (0 === c2) {
@@ -630,9 +630,9 @@ export function SpotifyPlayButton(activity) {
     },
     grow: true
   };
-  Button = activity(5869).Button;
-  obj3 = { source: obj(8810) };
-  Icon = activity(5869).Button.Icon;
+  Button = activity(5841).Button;
+  obj3 = { source: obj(8782) };
+  Icon = activity(5841).Button.Icon;
   intl = activity(1114).intl;
   obj4 = { platform: activity.name };
   return closure_9(closure_6, obj);

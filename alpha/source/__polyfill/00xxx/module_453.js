@@ -80,7 +80,7 @@ export function setColorScheme(arg0) {
     obj.appearance = obj4;
   }
 }
-export function addChangeListener(onChange) {
+export function addChangeListener(check) {
   if (null == obj) {
     const self3 = this;
     const self4 = this;
@@ -103,5 +103,5 @@ export function addChangeListener(onChange) {
     }
   }
   const eventEmitter = obj.eventEmitter;
-  return eventEmitter.addListener("change", onChange);
+  return eventEmitter.addListener("change", check);
 }

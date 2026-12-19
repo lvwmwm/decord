@@ -1,9 +1,9 @@
-// Module ID: 5617
-// Function ID: 5618
+// Module ID: 5589
+// Function ID: 5590
 // Name: discord_common/VoiceEngine
 // Dependencies: [2]
 
-// Module 5617 (discord_common/VoiceEngine)
+// Module 5589 (discord_common/VoiceEngine)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/media-engine/native/VoiceEngine.tsx");

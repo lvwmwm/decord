@@ -1,12 +1,12 @@
-// Module ID: 16403
-// Function ID: 16404
+// Module ID: 16460
+// Function ID: 16461
 // Name: Atoms
-// Dependencies: [17, 2, 8365, 5855]
+// Dependencies: [17, 2, 8337, 5827]
 
-// Module 16403 (Atoms)
+// Module 16460 (Atoms)
 import react_native from "react-native" /* 17 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import LegacyText_LegacyTextDefault from "LegacyText/LegacyText" /* 8365 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import LegacyText_LegacyTextDefault from "LegacyText/LegacyText" /* 8337 */;
 import size from "module_2" /* 2 */;
 
 const TextInput = react_native.TextInput;

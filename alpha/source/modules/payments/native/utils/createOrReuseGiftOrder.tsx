@@ -1,14 +1,14 @@
-// Module ID: 10603
-// Function ID: 10604
+// Module ID: 10576
+// Function ID: 10577
 // Name: createOrReuseGiftOrder
-// Dependencies: [5, 19, 6081, 1393, 1082, 3, 1382, 8836, 10239, 6130, 2177, 5143, 2]
+// Dependencies: [5, 19, 6053, 1393, 1082, 3, 1382, 10211, 6102, 2177, 5115, 2]
 // Exports: useCreateOrReuseGiftOrder
 
-// Module 10603 (createOrReuseGiftOrder)
+// Module 10576 (createOrReuseGiftOrder)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1082 */;
 import PremiumConstants from "PremiumConstants" /* 1393 */;
-import PaymentConstants from "PaymentConstants" /* 6081 */;
+import PaymentConstants from "PaymentConstants" /* 6053 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -18,13 +18,13 @@ let c5, c6;
 const ItemPurchaseType = PaymentConstants.ItemPurchaseType;
 const SubscriptionPlanInfo = PremiumConstants.SubscriptionPlanInfo;
 const PaymentGateways = Constants.PaymentGateways;
-const tmp2 = new LoggerDefault("createOrReuseGiftOrder");
+let tmp2 = new LoggerDefault("createOrReuseGiftOrder");
 let closure_8 = tmp2;
 let result = size.fileFinishedImporting("modules/payments/native/utils/createOrReuseGiftOrder.tsx");
 
 export function useCreateOrReuseGiftOrder(GiftPurchaseButton) {
   let mobileStoreFront;
-  let obj = mobileStoreFront(10239);
+  let obj = mobileStoreFront(10211);
   mobileStoreFront = obj.useMobileStoreFront();
   const useCallback = react.useCallback;
   let closure_0 = _asyncToGenerator(async function(arg0, value) {
@@ -34,22 +34,19 @@ export function useCreateOrReuseGiftOrder(GiftPurchaseButton) {
     let items;
     let obj12;
     let subtractResult;
+    let tmp;
     function getGiftPaymentGateway() {
-      let APPLE;
+      let GOOGLE;
       const obj = closure_1_0(external_product_id[6]);
+      const tmp = closure_1_0;
+      const tmp2 = external_product_id;
       if (obj.isAndroid()) {
-        APPLE = constants.GOOGLE;
+        GOOGLE = constants.GOOGLE;
       } else {
-        const tmpResult = closure_1_0(external_product_id[6]);
-        if (tmpResult.isIOS()) {
-          const NitroGiftACOMExperiment = tmp(tmp2[7]).NitroGiftACOMExperiment;
-          if (NitroGiftACOMExperiment.getConfig({ location: "useCreateOrReuseGiftOrder" }).enabled) {
-            APPLE = constants.APPLE_ADVANCED_COMMERCE;
-          }
-        }
-        APPLE = constants.APPLE;
+        const tmpResult = tmp(tmp2[6]);
+        GOOGLE = tmpResult.isIOS() ? tmp3.APPLE_ADVANCED_COMMERCE : tmp3.APPLE;
       }
-      return APPLE;
+      return GOOGLE;
     }
     if (c6 === 2) {
       c6 = 3;
@@ -61,7 +58,7 @@ export function useCreateOrReuseGiftOrder(GiftPurchaseButton) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c4;
@@ -142,11 +139,11 @@ export function useCreateOrReuseGiftOrder(GiftPurchaseButton) {
                   }
                 }
                 const obj7 = { skuId, paymentGateway, recipientUserId, purchaseType: constants.ONE_TIME, isGift: true, createdAfter: subtractResult.toISOString(), subscriptionPlanId, externalGatewayFacet: obj5, countryCode: country };
-                const getOrCreateOrder = location(dependencyMap[9]).getOrCreateOrder;
-                const tmp37 = location(dependencyMap[9]);
-                const obj9 = mobileStoreFront(dependencyMap[10])();
+                const getOrCreateOrder = location(dependencyMap[8]).getOrCreateOrder;
+                const tmp37 = location(dependencyMap[8]);
+                const obj9 = mobileStoreFront(dependencyMap[9])();
                 const utcResult = obj9.utc();
-                subtractResult = utcResult.subtract(location(dependencyMap[9]).DRAFT_ORDER_LOOKBACK_DAYS, "days");
+                subtractResult = utcResult.subtract(location(dependencyMap[8]).DRAFT_ORDER_LOOKBACK_DAYS, "days");
                 c5 = 3;
                 c6 = 1;
                 const obj8 = { value: getOrCreateOrder(obj7), done: false };
@@ -161,8 +158,8 @@ export function useCreateOrReuseGiftOrder(GiftPurchaseButton) {
             const obj11 = { tags: obj12 };
             obj12 = { skuId, source: "" + location + "_createOrder" };
             const _HermesInternal = HermesInternal;
-            const captureBillingException = location(dependencyMap[11]).captureBillingException;
-            const tmp16 = location(dependencyMap[11]);
+            const captureBillingException = location(dependencyMap[10]).captureBillingException;
+            const tmp16 = location(dependencyMap[10]);
             const result = captureBillingException(error, obj11);
             throw error;
           } else if (arg0 === 1) {

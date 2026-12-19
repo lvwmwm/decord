@@ -1,17 +1,17 @@
-// Module ID: 12123
-// Function ID: 12124
+// Module ID: 12276
+// Function ID: 12277
 // Name: handleMessagesTapChannel
-// Dependencies: [5, 5182, 5197, 5179, 5191, 5259, 1071, 9115, 6734, 8087, 6945, 12124, 7829, 6079, 12162, 5900, 9234, 6169, 2]
+// Dependencies: [5, 5154, 5169, 5151, 5163, 5231, 1071, 9087, 6706, 8059, 6917, 12277, 7801, 6051, 12315, 5872, 9206, 6141, 2]
 // Exports: handleMessagesTapChannel
 
-// Module 12123 (handleMessagesTapChannel)
-import ChannelRecord from "ChannelRecord" /* 5182 */;
-import GuildRecord from "GuildRecord" /* 5197 */;
-import GuildDiscoveryUtilsAll from "GuildDiscoveryUtils" /* 9115 */;
+// Module 12276 (handleMessagesTapChannel)
+import ChannelRecord from "ChannelRecord" /* 5154 */;
+import GuildRecord from "GuildRecord" /* 5169 */;
+import GuildDiscoveryUtilsAll from "GuildDiscoveryUtils" /* 9087 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import GuildStore from "GuildStore" /* 5191 */;
-import PermissionStore from "PermissionStore" /* 5259 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import GuildStore from "GuildStore" /* 5163 */;
+import PermissionStore from "PermissionStore" /* 5231 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -41,7 +41,7 @@ let obj = function _maybeStartLurking() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c7;
@@ -121,7 +121,7 @@ obj = function _handleMessagesTapChannel() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -193,7 +193,7 @@ obj = function _handleMessagesTapChannel() {
                     closure_130_1(closure_130_3[11])(obj6);
                   }
                   c4 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "JSON", done: "+95" };
                 }
               }
               if (null != messageId) {
@@ -215,7 +215,7 @@ obj = function _handleMessagesTapChannel() {
                         if (channel.type === closure_130_10.GUILD_STAGE_VOICE) {
                           if (!closure_130_9.can(closure_130_12.CONNECT, channel)) {
                             c4 = 3;
-                            return { value: "JSON", done: null };
+                            return { value: "JSON", done: "+95" };
                           }
                         }
                         if (v3 != null) {
@@ -282,7 +282,7 @@ obj = function _handleMessagesTapChannel() {
               return obj17;
             } else if (value) {
               c4 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "+95" };
             }
           } else if (3 === v3) {
             if (arg0 === 1) {
@@ -321,7 +321,7 @@ obj = function _handleMessagesTapChannel() {
               return obj20;
             } else if (value) {
               c4 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "+95" };
             }
           } else if (arg0 === 1) {
             c4 = 3;
@@ -332,7 +332,7 @@ obj = function _handleMessagesTapChannel() {
             return obj21;
           } else if (value) {
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           } else {
             if (tmp != null) {
               tmp6();

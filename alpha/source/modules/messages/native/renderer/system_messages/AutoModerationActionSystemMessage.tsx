@@ -1,24 +1,24 @@
-// Module ID: 8637
-// Function ID: 8638
+// Module ID: 8609
+// Function ID: 8610
 // Name: AutoModerationActionSystemMessage
-// Dependencies: [17, 5179, 5240, 5259, 5269, 1391, 1071, 12, 5334, 575, 8520, 8524, 6641, 1114, 8600, 2177, 8638, 8639, 1418, 8642, 7071, 1420, 8643, 8644, 8576, 5952, 5247, 5152, 8645, 8646, 2]
+// Dependencies: [17, 5151, 5212, 5231, 5241, 1391, 1071, 12, 5306, 575, 8492, 8496, 6613, 1114, 8572, 2177, 8610, 8611, 1418, 8614, 7043, 1420, 8615, 8616, 8548, 5924, 5219, 5124, 8617, 8618, 2]
 // Exports: createAutoModerationActionSystemMessage
 
-// Module 8637 (AutoModerationActionSystemMessage)
+// Module 8609 (AutoModerationActionSystemMessage)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import _modDef2177 from "module_2177" /* 2177 */;
-import shared from "shared" /* 5334 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7071 */;
-import react_native from "react-native" /* 8520 */;
-import AutomodMessageUtils from "AutomodMessageUtils" /* 8524 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8576 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 8643 */;
+import shared from "shared" /* 5306 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7043 */;
+import react_native from "react-native" /* 8492 */;
+import AutomodMessageUtils from "AutomodMessageUtils" /* 8496 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8548 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 8615 */;
 import react_native2 from "react-native" /* 17 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import GuildMemberStore from "GuildMemberStore" /* 5240 */;
-import PermissionStore from "PermissionStore" /* 5259 */;
-import RelationshipStore from "RelationshipStore" /* 5269 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import GuildMemberStore from "GuildMemberStore" /* 5212 */;
+import PermissionStore from "PermissionStore" /* 5231 */;
+import RelationshipStore from "RelationshipStore" /* 5241 */;
 import UserStore from "UserStore" /* 1391 */;
 import module_12 from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
@@ -29,14 +29,14 @@ let tmp;
 const intl21 = tmp(1114);
 const AvatarUtils = tmp(1418);
 const utils_AvatarUtils = tmp(1420);
-const DateUtils = tmp(5152);
-const CommunicationDisabledUtils = tmp(5247);
-const useChannelName = tmp(5952);
-const useMessageAuthor = tmp(6641);
-const AutomodNotificationEmbedTypeKeys = tmp(8600);
-const AutomodRaidAlertTypes = tmp(8638);
-const GuildAntiRaidUtils = tmp(8639);
-const getRoleIcon = tmp(8644);
+const DateUtils = tmp(5124);
+const CommunicationDisabledUtils = tmp(5219);
+const useChannelName = tmp(5924);
+const useMessageAuthor = tmp(6613);
+const AutomodNotificationEmbedTypeKeys = tmp(8572);
+const AutomodRaidAlertTypes = tmp(8610);
+const GuildAntiRaidUtils = tmp(8611);
+const getRoleIcon = tmp(8616);
 ({ processColor: c3, Image: closure_4 } = react_native2);
 const Permissions = Constants.Permissions;
 let closure_11 = module_12.memoize((arg0) => {
@@ -316,7 +316,7 @@ export function createAutoModerationActionSystemMessage(message) {
         const obj8 = { joinCount: result2.joinAttempts };
         formatToPlainStringResult = formatToPlainString(t["4ylIiu"], obj8);
       }
-      const obj9 = { subtitleLeft: formatToPlainStringResult, severity: formatToPlainStringResult, subtitleRight: fromNowResult1, startTime: fromNowResult1, header: stringResult1, headerColor: processColorOrThrow7(internal7.resolveSemanticColor(theme, nativeDefault.colors.TEXT_FEEDBACK_CRITICAL)), headerIconURL: resolveAssetSource4(tmpResult55.makeSource(importDefault(raidType === DM_RAID ? 8642 : 7071))).uri, headerIconColor: processColorOrThrow8(internal8.resolveSemanticColor(theme, nativeDefault.colors.TEXT_FEEDBACK_CRITICAL)), body: intl11.formatToPlainString(intl21.t["4QIIZl"], obj10), shouldShowActions: true };
+      const obj9 = { subtitleLeft: formatToPlainStringResult, severity: formatToPlainStringResult, subtitleRight: fromNowResult1, startTime: fromNowResult1, header: stringResult1, headerColor: processColorOrThrow7(internal7.resolveSemanticColor(theme, nativeDefault.colors.TEXT_FEEDBACK_CRITICAL)), headerIconURL: resolveAssetSource4(tmpResult55.makeSource(importDefault(raidType === DM_RAID ? 8614 : 7043))).uri, headerIconColor: processColorOrThrow8(internal8.resolveSemanticColor(theme, nativeDefault.colors.TEXT_FEEDBACK_CRITICAL)), body: intl11.formatToPlainString(intl21.t["4QIIZl"], obj10), shouldShowActions: true };
       const intl10 = intl21.intl;
       const string = intl10.string;
       const t2 = intl21.t;
@@ -375,7 +375,7 @@ export function createAutoModerationActionSystemMessage(message) {
     makeSource = AvatarUtils.makeSource;
     AvatarUtils;
     tmpResult63 = utils_AvatarUtils;
-    obj14 = { headerText: str, headerBadgeText: intl14.string(intl21.t["70CJbT"]), keywordDisplayText: str3, message: obj18, notification: tmp14, ruleDisplayText: intl16.formatToPlainString(intl21.t.ZoOyKB, obj19), reasonDisplayText: formatToPlainString2Result, actionsIconURL: resolveAssetSource5(tmpResult68.makeSource(importDefault(result1 ? 8645 : 8646))).uri, actionsText: string2Result, feedbackText: raidAlertResolveCTAText };
+    obj14 = { headerText: str, headerBadgeText: intl14.string(intl21.t["70CJbT"]), keywordDisplayText: str3, message: obj18, notification: tmp14, ruleDisplayText: intl16.formatToPlainString(intl21.t.ZoOyKB, obj19), reasonDisplayText: formatToPlainString2Result, actionsIconURL: resolveAssetSource5(tmpResult68.makeSource(importDefault(result1 ? 8617 : 8618))).uri, actionsText: string2Result, feedbackText: raidAlertResolveCTAText };
     intl14 = intl21.intl;
     str3 = "";
     tmp70 = colorString;

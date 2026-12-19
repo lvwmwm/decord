@@ -1,18 +1,18 @@
-// Module ID: 11799
-// Function ID: 11800
+// Module ID: 11953
+// Function ID: 11954
 // Name: VoicePanelStateContext
-// Dependencies: [19, 11800, 11798, 11801, 7539, 11802, 1638, 11808, 2]
+// Dependencies: [19, 11954, 11952, 11955, 7511, 11956, 1638, 11962, 2]
 
-// Module 11799 (VoicePanelStateContext)
+// Module 11953 (VoicePanelStateContext)
 import SafeAreaConstants from "SafeAreaConstants" /* 1638 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11800 */;
-import MorphablePanelConstants from "MorphablePanelConstants" /* 11801 */;
-import VoicePanelCardLayoutManagerDefault from "VoicePanelCardLayoutManager" /* 11802 */;
-import VoicePanelPIPHandoffDefault from "VoicePanelPIPHandoff" /* 11808 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11954 */;
+import MorphablePanelConstants from "MorphablePanelConstants" /* 11955 */;
+import VoicePanelCardLayoutManagerDefault from "VoicePanelCardLayoutManager" /* 11956 */;
+import VoicePanelPIPHandoffDefault from "VoicePanelPIPHandoff" /* 11962 */;
 import react from "react" /* 19 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11798 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11952 */;
 import "ReanimatedHelperTypes";
-import ReanimatedHelperTypes_mod from "ReanimatedHelperTypes" /* 7539 */;
+import ReanimatedHelperTypes_mod from "ReanimatedHelperTypes" /* 7511 */;
 import size from "module_2" /* 2 */;
 
 let CONTROLS_HEIGHT;
@@ -25,7 +25,7 @@ const VoicePanelModes = VoicePanelConstants.VoicePanelModes;
 ({ CONTROLS_HEIGHT, VoicePanelControlsModes } = VoicePanelControlsConstants);
 const obj = {
   channelId: "context-not-initialized",
-  channelType: "getCurrentUser",
+  channelType: "getGuild",
   connected: ReanimatedHelperTypes.createFakeSharedValue(false),
   contentDimensions: ReanimatedHelperTypes.createFakeSharedValue({ width: 0, height: 0 }),
   controlsSpecs: ReanimatedHelperTypes.createFakeSharedValue(obj2),

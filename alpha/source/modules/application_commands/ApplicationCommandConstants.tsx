@@ -1,10 +1,10 @@
-// Module ID: 6825
-// Function ID: 6826
+// Module ID: 6797
+// Function ID: 6798
 // Name: ApplicationCommandConstants
 // Dependencies: [1114, 2125, 2]
 // Exports: getValidationErrorText
 
-// Module 6825 (ApplicationCommandConstants)
+// Module 6797 (ApplicationCommandConstants)
 import intl10 from "intl" /* 1114 */;
 import Server from "Server" /* 2125 */;
 import size from "module_2" /* 2 */;

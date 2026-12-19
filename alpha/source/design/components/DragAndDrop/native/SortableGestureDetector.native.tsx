@@ -1,14 +1,14 @@
-// Module ID: 15198
-// Function ID: 15199
+// Module ID: 15261
+// Function ID: 15262
 // Name: SortableGestureDetector
-// Dependencies: [32, 19, 21, 1661, 15190, 15199, 13303, 15200, 7119, 1714, 6806, 15201, 2]
+// Dependencies: [32, 19, 21, 1661, 15253, 15262, 13374, 15263, 7091, 1714, 6778, 15264, 2]
 // Exports: SortableGestureDetector
 
-// Module 15198 (SortableGestureDetector)
+// Module 15261 (SortableGestureDetector)
 import _mod1714 from "module_1714" /* 1714 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7119 */;
-import SortableAnnouncements from "SortableAnnouncements" /* 15199 */;
-import SortableHaptics from "SortableHaptics" /* 15200 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7091 */;
+import SortableAnnouncements from "SortableAnnouncements" /* 15262 */;
+import SortableHaptics from "SortableHaptics" /* 15263 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -591,7 +591,7 @@ export function SortableGestureDetector(simultaneousWith) {
                   const tmp26 = require;
                   if (tmp30 !== ref2.current) {
                     ref2.current = tmp30;
-                    const tmp26Result = tmp26(15199);
+                    const tmp26Result = tmp26(15262);
                     tmp26Result.announceMove(callback3(tmp13.id), str);
                   }
                 } else {

@@ -1,14 +1,14 @@
-// Module ID: 8727
-// Function ID: 8728
+// Module ID: 8699
+// Function ID: 8700
 // Name: PremiumSubscriptionTrialUtil
-// Dependencies: [1391, 2187, 6151, 1393, 504, 2]
+// Dependencies: [1391, 2187, 6123, 1393, 504, 2]
 // Exports: getPremiumTrialOffer, hasActiveTrial, isEligibleTrialSub, useCurrentPremiumTrialTier, useHasActiveTrial
 
-// Module 8727 (PremiumSubscriptionTrialUtil)
+// Module 8699 (PremiumSubscriptionTrialUtil)
 import get_initialized from "get initialized" /* 504 */;
 import UserStore from "UserStore" /* 1391 */;
 import SubscriptionStore from "SubscriptionStore" /* 2187 */;
-import UserOfferStore from "UserOfferStore" /* 6151 */;
+import UserOfferStore from "UserOfferStore" /* 6123 */;
 import PremiumConstants from "PremiumConstants" /* 1393 */;
 import size from "module_2" /* 2 */;
 

@@ -1,21 +1,21 @@
-// Module ID: 15950
-// Function ID: 15951
+// Module ID: 16008
+// Function ID: 16009
 // Name: LocalAppDetectionStore
-// Dependencies: [32, 6006, 1071, 504, 572, 15951, 15952, 2]
+// Dependencies: [32, 5978, 1071, 504, 572, 16009, 16010, 2]
 
-// Module 15950 (LocalAppDetectionStore)
+// Module 16008 (LocalAppDetectionStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import LocalAppDetectionTypes from "LocalAppDetectionTypes" /* 15951 */;
-import LocalAppDetectionUtils from "LocalAppDetectionUtils" /* 15952 */;
+import LocalAppDetectionTypes from "LocalAppDetectionTypes" /* 16009 */;
+import LocalAppDetectionUtils from "LocalAppDetectionUtils" /* 16010 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ConsentStore from "ConsentStore" /* 6006 */;
+import ConsentStore from "ConsentStore" /* 5978 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
 const Consents = Constants.Consents;
-let closure_6 = { detected: false, lastScannedAt: "Array" };
+let closure_6 = { detected: false, lastScannedAt: "isArray" };
 let closure_7 = { apps: {} };
 const DeviceSettingsStore = get_initializedDefault.DeviceSettingsStore;
 class LocalAppDetectionStore extends DeviceSettingsStore {

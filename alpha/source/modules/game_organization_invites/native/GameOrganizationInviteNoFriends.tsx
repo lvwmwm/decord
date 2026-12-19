@@ -1,21 +1,21 @@
-// Module ID: 15700
-// Function ID: 15701
+// Module ID: 15760
+// Function ID: 15761
 // Name: GameOrganizationInviteNoFriends
-// Dependencies: [19, 21, 5327, 575, 5764, 5473, 5854, 5855, 1114, 2704, 5869, 2]
+// Dependencies: [19, 21, 5299, 575, 5736, 5445, 5826, 5827, 1114, 2706, 5841, 2]
 // Exports: default
 
-// Module 15700 (GameOrganizationInviteNoFriends)
+// Module 15760 (GameOrganizationInviteNoFriends)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
-import _modDef2704 from "module_2704" /* 2704 */;
-import RootNavigationRef from "RootNavigationRef" /* 5473 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
-import Stack_Stack from "Stack/Stack" /* 5854 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import components_Button_Button from "components/Button/Button" /* 5869 */;
+import _modDef2706 from "module_2706" /* 2706 */;
+import RootNavigationRef from "RootNavigationRef" /* 5445 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
+import Stack_Stack from "Stack/Stack" /* 5826 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import components_Button_Button from "components/Button/Button" /* 5841 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -49,16 +49,16 @@ export default function GameOrganizationInviteNoFriends(displayNoun) {
   const Stack = Stack_Stack.Stack;
   const obj2 = { spacing: nativeDefault.space.PX_8, children: items };
   const Stack2 = Stack_Stack.Stack;
-  const obj3 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", style: tmp.centeredText, children: intl.string(_modDef2704["3qrm/9"]) };
+  const obj3 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", style: tmp.centeredText, children: intl.string(_modDef2706["3qrm/9"]) };
   const Heading = Text_Text.Heading;
   intl = intl4.intl;
   items = [_false(Heading, obj3), ];
-  const obj4 = { variant: "body-md/medium", color: "text-muted", style: tmp.centeredText, children: intl2.formatToPlainString(_modDef2704["NyR+6P"], { displayNoun }) };
+  const obj4 = { variant: "body-md/medium", color: "text-muted", style: tmp.centeredText, children: intl2.formatToPlainString(_modDef2706["NyR+6P"], { displayNoun }) };
   const Text = Text_Text.Text;
   intl2 = intl4.intl;
   items[1] = _false(Text, obj4);
   items1 = [React3(Stack2, obj2), ];
-  const obj5 = { text: intl3.string(_modDef2704.kdLF2T), onPress: handleAddFriends };
+  const obj5 = { text: intl3.string(_modDef2706.kdLF2T), onPress: handleAddFriends };
   const Button = components_Button_Button.Button;
   intl3 = intl4.intl;
   items1[1] = _false(Button, obj5);

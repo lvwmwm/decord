@@ -1,28 +1,28 @@
-// Module ID: 20485
-// Function ID: 20486
+// Module ID: 20442
+// Function ID: 20443
 // Name: VoicePanelMicButton
-// Dependencies: [32, 19, 5517, 5233, 502, 5179, 2139, 5259, 1391, 5519, 21, 3, 5327, 504, 13629, 13628, 14690, 11799, 1661, 20381, 5766, 11787, 19105, 20470, 7440, 7119, 1714, 20486, 20487, 1114, 12893, 5855, 9429, 14661, 2]
+// Dependencies: [32, 19, 5489, 5205, 502, 5151, 2139, 5231, 1391, 5491, 21, 3, 5299, 504, 13700, 13699, 14759, 11953, 1661, 20338, 5738, 11941, 19162, 20427, 7412, 7091, 1714, 20443, 20444, 1114, 12965, 5827, 9401, 14730, 2]
 // Exports: MicButton, PTTButton
 
-// Module 20485 (VoicePanelMicButton)
+// Module 20442 (VoicePanelMicButton)
 import LoggerDefault from "Logger" /* 3 */;
 import _mod1714 from "module_1714" /* 1714 */;
-import HapticUtils from "HapticUtils" /* 5766 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7119 */;
-import MediaEngineActionCreators from "MediaEngineActionCreators" /* 11787 */;
-import VoiceActionUtils from "VoiceActionUtils" /* 13628 */;
+import HapticUtils from "HapticUtils" /* 5738 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7091 */;
+import MediaEngineActionCreators from "MediaEngineActionCreators" /* 11941 */;
+import VoiceActionUtils from "VoiceActionUtils" /* 13699 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import GameConsoleStore from "GameConsoleStore" /* 5517 */;
-import ImpersonateStore from "ImpersonateStore" /* 5233 */;
+import GameConsoleStore from "GameConsoleStore" /* 5489 */;
+import ImpersonateStore from "ImpersonateStore" /* 5205 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
 import MediaEngineStore from "MediaEngineStore" /* 2139 */;
-import PermissionStore from "PermissionStore" /* 5259 */;
+import PermissionStore from "PermissionStore" /* 5231 */;
 import UserStore from "UserStore" /* 1391 */;
-import VoiceStateStore from "VoiceStateStore" /* 5519 */;
+import VoiceStateStore from "VoiceStateStore" /* 5491 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -355,10 +355,10 @@ export function MicButton(arg0) {
     let tmp3Result;
     if (dominantMuteState === VoiceActionUtils.DominantMuteState.SERVER_MUTE) {
       const obj2 = { color: voicePanelButtonStyles.iconFillRed.color };
-      tmp3Result = map1(tmp(9429).MicrophoneDenyIcon, obj2);
+      tmp3Result = map1(tmp(9401).MicrophoneDenyIcon, obj2);
     } else {
       let color;
-      const VoicePanelRiveMicButton = tmp(14661).VoicePanelRiveMicButton;
+      const VoicePanelRiveMicButton = tmp(14730).VoicePanelRiveMicButton;
       const tmp3 = map1;
       if (mute) {
         color = tmp5.iconFillRed.color;

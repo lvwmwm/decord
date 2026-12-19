@@ -1,14 +1,14 @@
-// Module ID: 11728
-// Function ID: 11729
+// Module ID: 11882
+// Function ID: 11883
 // Name: SavedMessageHelpers
-// Dependencies: [5, 11722, 1071, 11729, 11725, 5762, 1114, 11717, 11718, 6046, 6073, 11730, 5336, 1382, 2]
+// Dependencies: [5, 11876, 1071, 11883, 11879, 5734, 1114, 11871, 11872, 6018, 6045, 11884, 5308, 1382, 2]
 // Exports: addOrUpdateSavedMessage, removeSavedMessage
 
-// Module 11728 (SavedMessageHelpers)
+// Module 11882 (SavedMessageHelpers)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 11722 */;
-import SavedMessagesConstants from "SavedMessagesConstants" /* 11729 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 11876 */;
+import SavedMessagesConstants from "SavedMessagesConstants" /* 11883 */;
 import size from "module_2" /* 2 */;
 
 let text;
@@ -34,7 +34,7 @@ let obj = function _addOrUpdateSavedMessage() {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -181,7 +181,7 @@ let obj = function _addOrUpdateSavedMessage() {
               }
             }
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp43) {
           c4 = 3;
@@ -210,7 +210,7 @@ obj = function _removeSavedMessage() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -317,7 +317,7 @@ obj = function _removeSavedMessage() {
             stringResult = intl2.string(closure_130_0(closure_130_2[6]).t.D0tS02);
           }
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp51) {
         c4 = 3;

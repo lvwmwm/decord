@@ -1,11 +1,11 @@
-// Module ID: 9211
-// Function ID: 9212
+// Module ID: 9183
+// Function ID: 9184
 // Name: useIsUsingClientTheme
-// Dependencies: [9212, 2]
+// Dependencies: [9184, 2]
 // Exports: default
 
-// Module 9211 (useIsUsingClientTheme)
-import useActiveTheme from "useActiveTheme" /* 9212 */;
+// Module 9183 (useIsUsingClientTheme)
+import useActiveTheme from "useActiveTheme" /* 9184 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/client_themes/native/useIsUsingClientTheme.tsx");

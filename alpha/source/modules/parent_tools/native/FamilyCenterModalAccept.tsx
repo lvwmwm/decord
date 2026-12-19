@@ -1,17 +1,17 @@
-// Module ID: 17258
-// Function ID: 17259
+// Module ID: 17314
+// Function ID: 17315
 // Name: FamilyCenterModalAccept
-// Dependencies: [19, 17, 21, 5327, 575, 5903, 6045, 1114, 12838, 8143, 8145, 17255, 6061, 5855, 2900, 17220, 12840, 12538, 6187, 5869, 6980, 12335, 2]
+// Dependencies: [19, 17, 21, 5299, 575, 5875, 6017, 1114, 12910, 8115, 8117, 17311, 6033, 5827, 2870, 17276, 12912, 12623, 6159, 5841, 6952, 12462, 2]
 // Exports: default
 
-// Module 17258 (FamilyCenterModalAccept)
+// Module 17314 (FamilyCenterModalAccept)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5903 */;
-import NavigatorHeader from "NavigatorHeader" /* 6980 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5875 */;
+import NavigatorHeader from "NavigatorHeader" /* 6952 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -45,7 +45,7 @@ function FamilyCenterModalAcceptScreen(otherUser) {
     const intl = otherUser(dependencyMap[7]).intl;
     presentFailedToast(intl.string(otherUser(dependencyMap[7]).t.R0RpRX));
   }, []);
-  const obj = otherUser(12838);
+  const obj = otherUser(12910);
   const familyCenterActions = obj.useFamilyCenterActions({ onSuccess: callback, onError: callback1 });
   const acceptLinkRequest = familyCenterActions.acceptLinkRequest;
   const isAcceptLoading = familyCenterActions.isAcceptLoading;
@@ -54,35 +54,35 @@ function FamilyCenterModalAcceptScreen(otherUser) {
     acceptLinkRequest(otherUser.id);
   }, items);
   const obj2 = { children: items3 };
-  const ModalScreen = otherUser(8143).ModalScreen;
+  const ModalScreen = otherUser(8115).ModalScreen;
   const obj3 = { children: items2 };
   const obj4 = { style: tmp.header, children: items1 };
-  const ModalContent = otherUser(8145).ModalContent;
-  const obj5 = { otherUser, iconSrc: acceptLinkRequest(6061), iconStyles: tmp.icon };
-  const tmp6 = acceptLinkRequest(17255);
+  const ModalContent = otherUser(8117).ModalContent;
+  const obj5 = { otherUser, iconSrc: acceptLinkRequest(6033), iconStyles: tmp.icon };
+  const tmp6 = acceptLinkRequest(17311);
   items1 = [closure_5(tmp6, obj5), , ];
-  const obj6 = { style: tmp.headerText, variant: "body-lg/semibold", children: intl.string(acceptLinkRequest(2900).rlNJwZ) };
-  const Text = otherUser(5855).Text;
+  const obj6 = { style: tmp.headerText, variant: "body-lg/semibold", children: intl.string(acceptLinkRequest(2870).rlNJwZ) };
+  const Text = otherUser(5827).Text;
   intl = otherUser(1114).intl;
   items1[1] = closure_5(Text, obj6);
-  items1[2] = closure_5(acceptLinkRequest(17220), { user: otherUser });
-  items2 = [closure_6(View, obj4), closure_5(acceptLinkRequest(12840), {}), ];
-  const obj7 = { style: tmp.disclaimer, variant: "body-xs/normal", color: "text-default", children: intl2.format(acceptLinkRequest(2900).snlFqR, obj8) };
-  const Text2 = otherUser(5855).Text;
+  items1[2] = closure_5(acceptLinkRequest(17276), { user: otherUser });
+  items2 = [closure_6(View, obj4), closure_5(acceptLinkRequest(12912), {}), ];
+  const obj7 = { style: tmp.disclaimer, variant: "body-xs/normal", color: "text-default", children: intl2.format(acceptLinkRequest(2870).snlFqR, obj8) };
+  const Text2 = otherUser(5827).Text;
   intl2 = otherUser(1114).intl;
   obj8 = { username: otherUser.username };
   items2[2] = closure_5(Text2, obj7);
   items3 = [closure_6(ModalContent, obj3), ];
   const obj9 = { children: closure_6(ButtonGroup, obj10) };
-  const ModalFooter = otherUser(12538).ModalFooter;
+  const ModalFooter = otherUser(12623).ModalFooter;
   obj10 = { children: items4 };
-  ButtonGroup = otherUser(6187).ButtonGroup;
-  const obj11 = { variant: "primary", disabled: isAcceptLoading, loading: isAcceptLoading, text: intl3.string(acceptLinkRequest(2900)["wI/jo3"]), onPress: callback2 };
-  const Button = otherUser(5869).Button;
+  ButtonGroup = otherUser(6159).ButtonGroup;
+  const obj11 = { variant: "primary", disabled: isAcceptLoading, loading: isAcceptLoading, text: intl3.string(acceptLinkRequest(2870)["wI/jo3"]), onPress: callback2 };
+  const Button = otherUser(5841).Button;
   intl3 = otherUser(1114).intl;
   items4 = [closure_5(Button, obj11), ];
-  const obj12 = { variant: "tertiary", text: intl4.string(otherUser(1114).t["ETE/oC"]), onPress: acceptLinkRequest(5903).pop };
-  const Button2 = otherUser(5869).Button;
+  const obj12 = { variant: "tertiary", text: intl4.string(otherUser(1114).t["ETE/oC"]), onPress: acceptLinkRequest(5875).pop };
+  const Button2 = otherUser(5841).Button;
   intl4 = otherUser(1114).intl;
   items4[1] = closure_5(Button2, obj12);
   items3[1] = closure_5(ModalFooter, obj9);
@@ -125,7 +125,7 @@ export default function FamilyCenterModalAccept(otherUser) {
     return obj;
   }, items);
   let obj = { initialRouteName: "ACCEPT", screens: memo, headerBackTitle: intl.string(otherUser(1114).t["13/7kX"]) };
-  const Modal = otherUser(12335).Modal;
+  const Modal = otherUser(12462).Modal;
   intl = otherUser(1114).intl;
   return closure_5(Modal, obj);
 };

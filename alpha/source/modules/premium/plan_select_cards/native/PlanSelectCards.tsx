@@ -1,26 +1,27 @@
-// Module ID: 14280
-// Function ID: 14281
+// Module ID: 14349
+// Function ID: 14350
 // Name: PlanSelectCards
-// Dependencies: [19, 17, 1393, 1071, 21, 5327, 575, 10238, 5855, 1114, 10245, 5854, 10358, 7762, 5360, 5349, 8144, 14281, 5869, 8865, 6117, 10236, 2]
+// Dependencies: [19, 17, 1393, 1071, 21, 5299, 575, 10210, 5827, 1114, 10218, 5826, 10331, 7734, 7761, 5332, 5321, 8116, 14350, 5841, 8837, 6089, 10208, 2]
 // Exports: default
 
-// Module 14280 (PlanSelectCards)
+// Module 14349 (PlanSelectCards)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
-import Stack_Stack from "Stack/Stack" /* 5854 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 6117 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7762 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10236 */;
-import usePremiumPlanPriceDefault from "usePremiumPlanPrice" /* 10238 */;
-import usePremiumFeaturesDefault from "usePremiumFeatures" /* 10245 */;
-import UploadLimitBetaBadge from "UploadLimitBetaBadge" /* 10358 */;
+import Stack_Stack from "Stack/Stack" /* 5826 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 6089 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7734 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7761 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10208 */;
+import usePremiumPlanPriceDefault from "usePremiumPlanPrice" /* 10210 */;
+import usePremiumFeaturesDefault from "usePremiumFeatures" /* 10218 */;
+import UploadLimitBetaBadge from "UploadLimitBetaBadge" /* 10331 */;
 import react from "react" /* 19 */;
 import PremiumConstants from "PremiumConstants" /* 1393 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -59,9 +60,9 @@ function PlanSelectCardPrices(arg0) {
   const intl = tmp7(1114).intl;
   items[1] = "/" + intl.string(intl3.t.FPybU7);
   const items1 = [metroImportDefault(Text, obj), ];
-  const Text3 = tmp7(5855).Text;
+  const Text3 = tmp7(5827).Text;
   let priceString1;
-  const Text4 = tmp7(5855).Text;
+  const Text4 = tmp7(5827).Text;
   if (tmp4 != null) {
     priceString1 = tmp4.priceString;
   }
@@ -122,37 +123,38 @@ function PlanSelectCard(premiumType) {
   ({ applicationId: importDefault, onPaymentSuccess: dependencyMap, onPaymentDismiss: View } = premiumType);
   const onLayout = premiumType.onLayout;
   const tmp = closure_11();
-  const analyticsLocations = useAnalyticsLocationsDefault().analyticsLocations;
-  let obj = premiumType(5360);
+  const tmp4 = useAnalyticsLocationsDefault;
+  const analyticsLocations = tmp4(AnalyticsLocationDefault.PREMIUM_MARKETING_TIER_CARD).analyticsLocations;
+  let obj = premiumType(5332);
   const theme = obj.useThemeContext().theme;
-  premiumType(5349);
+  premiumType(5321);
   if (premiumType === PremiumTypes.TIER_2) {
     obj4 = { variant: "expressive", iconColor: nativeDefault.colors.CONTROL_EXPRESSIVE_TEXT_DEFAULT };
     const obj2 = { variant: "expressive", iconColor: nativeDefault.colors.CONTROL_EXPRESSIVE_TEXT_DEFAULT };
-  } else if (tmp7) {
+  } else if (tmp8) {
     obj4 = { variant: "primary", iconColor: nativeDefault.colors.CONTROL_PRIMARY_TEXT_DEFAULT };
     const obj3 = { variant: "primary", iconColor: nativeDefault.colors.CONTROL_PRIMARY_TEXT_DEFAULT };
   } else {
     obj4 = { variant: "primary-overlay", iconColor: nativeDefault.colors.CONTROL_OVERLAY_PRIMARY_TEXT_DEFAULT };
   }
-  let tmp8Result = null;
+  let tmp9Result = null;
   const obj5 = { style: tmp.card, onLayout, children: items1 };
   if (premiumType === PremiumTypes.TIER_2) {
     const obj6 = { children: items };
     const obj7 = { color: "nitro-pink", backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, style: tmp.gradient };
-    const ExpressiveGradient = tmp4(8144).ExpressiveGradient;
+    const ExpressiveGradient = tmp5(8116).ExpressiveGradient;
     items = [closure_6(ExpressiveGradient, obj7), ];
-    const obj8 = { style: tmp.wumpus, pointerEvents: "none", children: closure_6(premiumType(14281).NitroWumpusFlightLeft3dIllustration, { accessible: false, width: 320 }) };
+    const obj8 = { style: tmp.wumpus, pointerEvents: "none", children: closure_6(premiumType(14350).NitroWumpusFlightLeft3dIllustration, { accessible: false, width: 320 }) };
     items[1] = closure_6(View, obj8);
-    tmp8Result = tmp8(closure_8, obj6);
+    tmp9Result = tmp9(closure_8, obj6);
   }
-  items1 = [tmp8Result, , , , ];
+  items1 = [tmp9Result, , , , ];
   const obj9 = { spacing: nativeDefault.space.PX_4, children: items2 };
-  const Stack = tmp4(5854).Stack;
-  const Heading = tmp4(5855).Heading;
-  const intl = tmp4(1114).intl;
+  const Stack = tmp5(5826).Stack;
+  const Heading = tmp5(5827).Heading;
+  const intl = tmp5(1114).intl;
   const string = intl.string;
-  const t = tmp4(1114).t;
+  const t = tmp5(1114).t;
   items2 = [, ];
   const obj10 = { variant: "nitro-md", color: "text-strong", children: string(premiumType === PremiumTypes.TIER_2 ? t.lG6a5x : t["t9uG/o"]) };
   items2[0] = closure_6(Heading, obj10);
@@ -162,13 +164,13 @@ function PlanSelectCard(premiumType) {
   items1[2] = closure_6(View, obj11);
   items1[3] = closure_6(PlanSelectCardPerks, { premiumType });
   const obj12 = { style: tmp.cta, children: closure_6(Button, obj13) };
-  Button = tmp4(5869).Button;
-  const intl2 = tmp4(1114).intl;
+  Button = tmp5(5841).Button;
+  const intl2 = tmp5(1114).intl;
   const string2 = intl2.string;
-  const t2 = tmp4(1114).t;
+  const t2 = tmp5(1114).t;
   obj13 = {
     text: string2(premiumType === PremiumTypes.TIER_2 ? t2["8x0jKT"] : t2.cM8bbx),
-    icon: closure_6(premiumType(8865).NitroWheelIcon, obj14),
+    icon: closure_6(premiumType(8837).NitroWheelIcon, obj14),
     variant: obj4.variant,
     size: "lg",
     grow: true,

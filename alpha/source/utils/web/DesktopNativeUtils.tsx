@@ -1,17 +1,17 @@
-// Module ID: 6768
-// Function ID: 6769
+// Module ID: 6740
+// Function ID: 6741
 // Name: DesktopNativeUtils
-// Dependencies: [32, 5, 1071, 38, 1382, 510, 6769, 6770, 6771, 4, 6772, 6773, 1383, 1288, 6654, 5532, 2]
+// Dependencies: [32, 5, 1071, 38, 1382, 510, 6741, 6742, 6743, 4, 6744, 6745, 1383, 1288, 6626, 5504, 2]
 
-// Module 6768 (DesktopNativeUtils)
+// Module 6740 (DesktopNativeUtils)
 import logger_Logger from "logger/Logger" /* 4 */;
 import Storage3 from "Storage" /* 510 */;
 import Constants from "Constants" /* 1071 */;
-import discord_common_DiscordNative from "discord_common/DiscordNative" /* 5532 */;
-import flow_Client from "flow/Client" /* 6654 */;
-import DomainMigrationUtils from "DomainMigrationUtils" /* 6769 */;
-import GameDetectionDebugLevel from "GameDetectionDebugLevel" /* 6771 */;
-import IPCEvents from "IPCEvents" /* 6772 */;
+import discord_common_DiscordNative from "discord_common/DiscordNative" /* 5504 */;
+import flow_Client from "flow/Client" /* 6626 */;
+import DomainMigrationUtils from "DomainMigrationUtils" /* 6741 */;
+import GameDetectionDebugLevel from "GameDetectionDebugLevel" /* 6743 */;
+import IPCEvents from "IPCEvents" /* 6744 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
@@ -20,7 +20,7 @@ const require = globalThis.__r;
 let _require, c10, c9, closeResult;
 
 let tmp2;
-const FileExtensionUtils = tmp2(6773);
+const FileExtensionUtils = tmp2(6745);
 function sanitizeFilename(str) {
   try {
     const _decodeURIComponent = decodeURIComponent;
@@ -76,7 +76,7 @@ obj = function _transcodeImageToPng() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -674,7 +674,7 @@ let obj2 = {
               obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "+95" };
             }
           } else {
             try {
@@ -708,7 +708,7 @@ let obj2 = {
                 const dock = closure_129_0.dock;
                 dock.cancelBounce(closure_0);
                 c3 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "+95" };
               }
             } catch (tmp10) {
               c3 = 3;
@@ -734,7 +734,7 @@ let obj2 = {
           obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -763,7 +763,7 @@ let obj2 = {
             return obj;
           }
           c0 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         } catch (tmp8) {
           c0 = 3;
           throw tmp8;
@@ -789,7 +789,7 @@ let obj2 = {
           obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -896,7 +896,7 @@ let obj2 = {
             return obj;
           } else {
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp39) {
           c4 = 3;
@@ -920,7 +920,7 @@ let obj2 = {
           obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -968,7 +968,7 @@ let obj2 = {
             return obj;
           } else {
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp12) {
           c3 = 3;
@@ -981,7 +981,7 @@ let obj2 = {
     if (null != uri) {
       const tmp = require;
       if (require("PlatformUtils").isPlatformEmbedded) {
-        const tmpResult = tmp(6773);
+        const tmpResult = tmp(6745);
         const decideFileExtensionResult = tmpResult.decideFileExtension(uri, contentType);
         const hasItem = null == decideFileExtensionResult || set2.has(decideFileExtensionResult);
         return hasItem;
@@ -1006,7 +1006,7 @@ let obj2 = {
           obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         let c8;
@@ -1496,7 +1496,7 @@ let obj2 = {
           obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -1645,7 +1645,7 @@ let obj2 = {
           obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -1888,7 +1888,7 @@ let obj2 = {
           obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {

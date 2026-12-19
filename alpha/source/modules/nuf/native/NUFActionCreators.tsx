@@ -1,22 +1,22 @@
-// Module ID: 13914
-// Function ID: 13915
+// Module ID: 13982
+// Function ID: 13983
 // Name: NUFActionCreators
-// Dependencies: [5, 13886, 7571, 1391, 13915, 1071, 7447, 572, 5903, 13916, 2127, 13999, 14002, 14003, 1091, 13889, 13893, 2]
+// Dependencies: [5, 13954, 7543, 1391, 13983, 1071, 7419, 572, 5875, 13984, 2127, 14067, 14070, 14071, 1091, 13957, 13961, 2]
 // Exports: closeDiscoverabilityModal, nextOnboardingStep, openDiscoverabilityModal, previousOnboardingStep, startContactSyncForDiscoverability, startOnboarding, toggleDiscoverabilityForUser, transitionToHubEmailConnectionModal, transitionToNUFGuildTemplatesModal
 
-// Module 13914 (NUFActionCreators)
+// Module 13982 (NUFActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5903 */;
-import CreateGuildConstants from "CreateGuildConstants" /* 7447 */;
-import ContactSyncUtils from "ContactSyncUtils" /* 13889 */;
-import ContactSyncActionCreatorsDefault from "ContactSyncActionCreators" /* 13893 */;
-import NUFConstants from "NUFConstants" /* 13915 */;
-import HubEmailConnectionModalActionCreatorsDefault from "HubEmailConnectionModalActionCreators" /* 13999 */;
-import nuf_NUFActionCreators from "nuf/NUFActionCreators" /* 14002 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5875 */;
+import CreateGuildConstants from "CreateGuildConstants" /* 7419 */;
+import ContactSyncUtils from "ContactSyncUtils" /* 13957 */;
+import ContactSyncActionCreatorsDefault from "ContactSyncActionCreators" /* 13961 */;
+import NUFConstants from "NUFConstants" /* 13983 */;
+import HubEmailConnectionModalActionCreatorsDefault from "HubEmailConnectionModalActionCreators" /* 14067 */;
+import nuf_NUFActionCreators from "nuf/NUFActionCreators" /* 14070 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ContactSyncModalStore from "ContactSyncModalStore" /* 13886 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7571 */;
+import ContactSyncModalStore from "ContactSyncModalStore" /* 13954 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7543 */;
 import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
 
@@ -44,7 +44,7 @@ let modalConfig = function _startContactSyncForDiscoverability() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -106,7 +106,7 @@ let modalConfig = function _startContactSyncForDiscoverability() {
           return obj;
         } else {
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp22) {
         c3 = 3;

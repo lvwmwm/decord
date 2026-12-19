@@ -1,11 +1,11 @@
-// Module ID: 13180
-// Function ID: 13181
+// Module ID: 13252
+// Function ID: 13253
 // Name: useLastMoreTabOption
-// Dependencies: [32, 19, 6636, 2]
+// Dependencies: [32, 19, 6608, 2]
 // Exports: default
 
-// Module 13180 (useLastMoreTabOption)
-import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6636 */;
+// Module 13252 (useLastMoreTabOption)
+import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6608 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

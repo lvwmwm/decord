@@ -1,8 +1,8 @@
-// Module ID: 6591
-// Function ID: 6592
+// Module ID: 6563
+// Function ID: 6564
 // Dependencies: [2]
 
-// Module 6591
+// Module 6563
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/wearable/pixel_wrench.png.js");

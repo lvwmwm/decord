@@ -1,31 +1,31 @@
-// Module ID: 16698
-// Function ID: 16699
+// Module ID: 16756
+// Function ID: 16757
 // Name: ActivityShareLinkModal
-// Dependencies: [5, 32, 19, 17, 5179, 1391, 5178, 9132, 5332, 21, 5327, 575, 504, 9133, 13353, 16697, 7768, 1258, 16699, 6158, 8750, 6046, 1114, 7796, 6045, 1502, 1382, 9193, 8021, 6060, 10728, 14053, 14063, 2]
+// Dependencies: [5, 32, 19, 17, 5151, 1391, 5150, 9104, 5304, 21, 5299, 575, 504, 9105, 13424, 16755, 7740, 1258, 16757, 6130, 8722, 6018, 1114, 7768, 6017, 1502, 1382, 9165, 7993, 6032, 10701, 14121, 14131, 2]
 // Exports: default
 
-// Module 16698 (ActivityShareLinkModal)
+// Module 16756 (ActivityShareLinkModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import MessageConstants from "MessageConstants" /* 5332 */;
-import ToastUtils from "ToastUtils" /* 6045 */;
-import LinkIcon from "LinkIcon" /* 6060 */;
-import ClipboardUtils from "ClipboardUtils" /* 7796 */;
-import HeaderActionButton2 from "HeaderActionButton" /* 8021 */;
-import UserRowConstants from "UserRowConstants" /* 9132 */;
-import formatResults from "formatResults" /* 9133 */;
-import getApplicationInstallURL from "getApplicationInstallURL" /* 13353 */;
-import openActivityShareLinkModal from "openActivityShareLinkModal" /* 16697 */;
+import MessageConstants from "MessageConstants" /* 5304 */;
+import ToastUtils from "ToastUtils" /* 6017 */;
+import LinkIcon from "LinkIcon" /* 6032 */;
+import ClipboardUtils from "ClipboardUtils" /* 7768 */;
+import HeaderActionButton2 from "HeaderActionButton" /* 7993 */;
+import UserRowConstants from "UserRowConstants" /* 9104 */;
+import formatResults from "formatResults" /* 9105 */;
+import getApplicationInstallURL from "getApplicationInstallURL" /* 13424 */;
+import openActivityShareLinkModal from "openActivityShareLinkModal" /* 16755 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
 import UserStore from "UserStore" /* 1391 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5178 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5150 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2, c3, channel, closure_0;
@@ -132,7 +132,7 @@ export default function ActivityShareLinkModal(applicationId) {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -186,7 +186,7 @@ export default function ActivityShareLinkModal(applicationId) {
                     const obj3 = { value, done: true };
                     return obj3;
                   } else {
-                    return { value: "JSON", done: null };
+                    return { value: "JSON", done: "+95" };
                   }
                 } else {
                   try {
@@ -221,7 +221,7 @@ export default function ActivityShareLinkModal(applicationId) {
                       return obj;
                     }
                     c1 = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "JSON", done: "+95" };
                   } catch (tmp12) {
                     c1 = 3;
                     throw tmp12;
@@ -243,7 +243,7 @@ export default function ActivityShareLinkModal(applicationId) {
             const result = obj8.closeActivityShareLinkModal();
           }
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         } catch (tmp10) {
           c3 = 3;
           throw tmp10;

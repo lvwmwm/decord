@@ -1,16 +1,15 @@
-// Module ID: 8836
-// Function ID: 8837
+// Module ID: 8808
+// Function ID: 8809
 // Name: ACOMExperiments
 // Dependencies: [1455, 2]
 
-// Module 8836 (ACOMExperiments)
+// Module 8808 (ACOMExperiments)
 import ApexExperiment_mod from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
 let obj4;
 let obj6;
-let obj8;
 let ApexExperiment = ApexExperiment_mod;
 const obj = { name: "2026-06-otp-acom-order", kind: "user", defaultConfig: { enabled: false }, variations: obj2 };
 obj2 = { 1: null };
@@ -26,14 +25,8 @@ const obj5 = { name: "2026-10-ios-iap-transaction-apply", kind: "user", defaultC
 obj6 = { 1: null };
 obj6[1] = { enabled: true };
 const apexExperiment2 = ApexExperiment.createApexExperiment(obj5);
-ApexExperiment = ApexExperiment_mod;
-const obj7 = { name: "2026-10-nitro-gift-acom", kind: "user", defaultConfig: { enabled: false }, variations: obj8 };
-obj8 = { 1: null };
-obj8[1] = { enabled: true };
-const apexExperiment3 = ApexExperiment.createApexExperiment(obj7);
 const result = size.fileFinishedImporting("modules/billing/native/ACOMExperiments.tsx");
 
 export const OTPACOMOrderExperiment = apexExperiment;
 export const GiftACOMOrderExperiment = apexExperiment1;
 export const IAPTransactionApplyExperiment = apexExperiment2;
-export const NitroGiftACOMExperiment = apexExperiment3;

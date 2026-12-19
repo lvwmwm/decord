@@ -1,17 +1,17 @@
-// Module ID: 17364
-// Function ID: 17365
+// Module ID: 17420
+// Function ID: 17421
 // Name: useBountyVideoEndAppStoreOverlay
-// Dependencies: [19, 6201, 21, 17365, 17366, 9981, 17367, 6206, 9857, 9846, 6208, 10006, 9984, 2]
+// Dependencies: [19, 6173, 21, 17421, 17422, 9953, 17423, 6178, 9829, 9818, 6180, 9978, 9956, 2]
 // Exports: BountyVideoEndAppStoreProvider, canUseBountyVideoEndAppStoreOverlay, useBountyVideoEndAppStoreContext, useBountyVideoEndAppStoreOverlay
 
-// Module 17364 (useBountyVideoEndAppStoreOverlay)
+// Module 17420 (useBountyVideoEndAppStoreOverlay)
 import Fragment from "Fragment" /* 21 */;
-import QuestConstants from "QuestConstants" /* 6201 */;
-import QuestContent from "QuestContent" /* 6206 */;
-import AnalyticsActions from "AnalyticsActions" /* 9846 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9857 */;
-import QuestCustomAppStoreOverlayUtils from "QuestCustomAppStoreOverlayUtils" /* 17365 */;
-import BountiesMobileQuestBarExperiment2 from "BountiesMobileQuestBarExperiment" /* 17366 */;
+import QuestConstants from "QuestConstants" /* 6173 */;
+import QuestContent from "QuestContent" /* 6178 */;
+import AnalyticsActions from "AnalyticsActions" /* 9818 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9829 */;
+import QuestCustomAppStoreOverlayUtils from "QuestCustomAppStoreOverlayUtils" /* 17421 */;
+import BountiesMobileQuestBarExperiment2 from "BountiesMobileQuestBarExperiment" /* 17422 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -31,7 +31,7 @@ export function useBountyVideoEndAppStoreContext() {
 export function canUseBountyVideoEndAppStoreOverlay(cta) {
   const obj = QuestCustomAppStoreOverlayUtils;
   if (obj.canOpenCustomAppStoreOverlayFromCta(cta.cta)) {
-    const BountiesMobileQuestBarExperiment = tmp(17366).BountiesMobileQuestBarExperiment;
+    const BountiesMobileQuestBarExperiment = tmp(17422).BountiesMobileQuestBarExperiment;
     const obj2 = { location: QuestsExperimentLocations.VIDEO_MODAL_MOBILE };
     const config = BountiesMobileQuestBarExperiment.getConfig(obj2);
     const tmp5 = config.enabled && tmp6 === BountiesMobileQuestBarExperiment2.BountiesMobileQuestBarCtrVariant.LOOP_SQUEEZED_BACK_APP_STORE_OVERLAY;

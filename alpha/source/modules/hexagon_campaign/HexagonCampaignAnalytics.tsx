@@ -1,19 +1,19 @@
-// Module ID: 16847
-// Function ID: 16848
+// Module ID: 16903
+// Function ID: 16904
 // Name: HexagonCampaignAnalytics
-// Dependencies: [5, 19, 5352, 1071, 9846, 6208, 9857, 9863, 1259, 2]
+// Dependencies: [5, 19, 5324, 1071, 9818, 6180, 9829, 9835, 1259, 2]
 // Exports: trackHexagonCampaignContentClicked, trackHexagonCampaignContentViewed, trackHexagonCampaignPerkAction, useTrackHexagonCampaignContentViewed
 
-// Module 16847 (HexagonCampaignAnalytics)
+// Module 16903 (HexagonCampaignAnalytics)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import AdCreativeType from "AdCreativeType" /* 6208 */;
-import AnalyticsActions from "AnalyticsActions" /* 9846 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9857 */;
-import getDeviceMetadataDefault from "getDeviceMetadata" /* 9863 */;
+import AdCreativeType from "AdCreativeType" /* 6180 */;
+import AnalyticsActions from "AnalyticsActions" /* 9818 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9829 */;
+import getDeviceMetadataDefault from "getDeviceMetadata" /* 9835 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5352 */;
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5324 */;
 import size from "module_2" /* 2 */;
 
 let closure_3, closure_4, closure_5, questContentCTA;
@@ -38,7 +38,7 @@ let obj = function _trackHexagonCampaignContentClicked() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -97,7 +97,7 @@ let obj = function _trackHexagonCampaignContentClicked() {
               obj5.sourceQuestContent = sourceQuestContent;
               trackAdContentEvent(obj5);
               c7 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "+95" };
             }
           }
         } catch (tmp12) {

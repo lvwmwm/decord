@@ -1,15 +1,15 @@
-// Module ID: 20872
-// Function ID: 20873
+// Module ID: 20828
+// Function ID: 20829
 // Name: ApplicationSubscriptionsStore
-// Dependencies: [2174, 6724, 5255, 504, 38, 572, 2]
+// Dependencies: [2174, 6696, 5227, 504, 38, 572, 2]
 
-// Module 20872 (ApplicationSubscriptionsStore)
+// Module 20828 (ApplicationSubscriptionsStore)
 import _modDef38 from "module_38" /* 38 */;
 import get_initializedAll from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SecondaryIndexMap from "SecondaryIndexMap" /* 5255 */;
+import SecondaryIndexMap from "SecondaryIndexMap" /* 5227 */;
 import EntitlementRecord from "EntitlementRecord" /* 2174 */;
-import SKUStore from "SKUStore" /* 6724 */;
+import SKUStore from "SKUStore" /* 6696 */;
 import size from "module_2" /* 2 */;
 
 let closure_10, closure_9;

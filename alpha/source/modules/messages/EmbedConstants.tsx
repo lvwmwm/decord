@@ -1,9 +1,9 @@
-// Module ID: 6649
-// Function ID: 6650
+// Module ID: 6621
+// Function ID: 6622
 // Name: EmbedConstants
 // Dependencies: [1071, 2]
 
-// Module 6649 (EmbedConstants)
+// Module 6621 (EmbedConstants)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

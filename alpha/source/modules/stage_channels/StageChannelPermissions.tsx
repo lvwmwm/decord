@@ -1,9 +1,9 @@
-// Module ID: 5186
-// Function ID: 5187
+// Module ID: 5158
+// Function ID: 5159
 // Name: StageChannelPermissions
 // Dependencies: [1071, 1083, 2]
 
-// Module 5186 (StageChannelPermissions)
+// Module 5158 (StageChannelPermissions)
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtils_mod from "BigFlagUtils" /* 1083 */;
 import size from "module_2" /* 2 */;

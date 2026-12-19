@@ -1,13 +1,13 @@
-// Module ID: 19469
-// Function ID: 19470
+// Module ID: 19426
+// Function ID: 19427
 // Name: requestConjureAppIcon
-// Dependencies: [7964, 1114, 4462, 2]
+// Dependencies: [7936, 1114, 4434, 2]
 // Exports: default
 
-// Module 19469 (requestConjureAppIcon)
+// Module 19426 (requestConjureAppIcon)
 import intl2 from "intl" /* 1114 */;
-import _modDef4462 from "module_4462" /* 4462 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7964 */;
+import _modDef4434 from "module_4434" /* 4434 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7936 */;
 import size from "module_2" /* 2 */;
 
 const sendUserMessage = ConjureConnectionStore.sendUserMessage;
@@ -15,5 +15,5 @@ const result = size.fileFinishedImporting("modules/conjure/identity/requestConju
 
 export default function requestConjureAppIcon(arg0) {
   const intl = intl2.intl;
-  return sendUserMessage(arg0, intl.string(_modDef4462["hOg/Uu"]));
+  return sendUserMessage(arg0, intl.string(_modDef4434["hOg/Uu"]));
 };

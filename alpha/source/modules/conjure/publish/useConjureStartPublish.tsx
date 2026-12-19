@@ -1,17 +1,17 @@
-// Module ID: 19457
-// Function ID: 19458
+// Module ID: 19414
+// Function ID: 19415
 // Name: useConjureStartPublish
-// Dependencies: [5, 19, 5191, 5481, 19458, 7925, 10979, 7952, 12599, 19460, 19459, 19461, 2]
+// Dependencies: [5, 19, 5163, 5453, 19415, 7897, 10955, 7924, 12683, 19417, 19416, 19418, 2]
 // Exports: default
 
-// Module 19457 (useConjureStartPublish)
-import useConjurePublishAction from "useConjurePublishAction" /* 10979 */;
+// Module 19414 (useConjureStartPublish)
+import useConjurePublishAction from "useConjurePublishAction" /* 10955 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5191 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5481 */;
-import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 19458 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7925 */;
+import GuildStore from "GuildStore" /* 5163 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5453 */;
+import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 19415 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7897 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -44,7 +44,7 @@ let obj = function _publishNow() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c6;
@@ -81,7 +81,7 @@ let obj = function _publishNow() {
             c6 = 0;
           }
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp10) {
         let closure_5 = tmp10;
@@ -175,7 +175,7 @@ obj = function _startConjurePublish() {
           let obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -225,7 +225,7 @@ obj = function _startConjurePublish() {
             }
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         } catch (tmp24) {
           c6 = 3;
           throw tmp24;

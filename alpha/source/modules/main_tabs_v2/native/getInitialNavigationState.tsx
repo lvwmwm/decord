@@ -1,22 +1,22 @@
-// Module ID: 5474
-// Function ID: 5475
+// Module ID: 5446
+// Function ID: 5447
 // Name: getInitialNavigationState
-// Dependencies: [32, 502, 5475, 5231, 1071, 5185, 3, 5476, 5479, 6169, 1100, 5486, 5499, 16261, 2]
+// Dependencies: [32, 502, 5447, 5203, 1071, 5157, 3, 5448, 5451, 6141, 1100, 5458, 5471, 16318, 2]
 // Exports: computeInitialNavigationState, default, getInitialAuthState, selectInitialPrivateChannel, wrapRouteForRootNavigator
 
-// Module 5474 (getInitialNavigationState)
+// Module 5446 (getInitialNavigationState)
 import LoggerDefault from "Logger" /* 3 */;
 import router_utils from "router_utils" /* 1100 */;
-import ChannelConstants from "ChannelConstants" /* 5185 */;
-import useChatLayout from "useChatLayout" /* 5476 */;
-import matchPathCompat from "matchPathCompat" /* 5486 */;
-import RouteUtils from "RouteUtils" /* 5499 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6169 */;
-import HomeDrawerExperiment from "HomeDrawerExperiment" /* 16261 */;
+import ChannelConstants from "ChannelConstants" /* 5157 */;
+import useChatLayout from "useChatLayout" /* 5448 */;
+import matchPathCompat from "matchPathCompat" /* 5458 */;
+import RouteUtils from "RouteUtils" /* 5471 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6141 */;
+import HomeDrawerExperiment from "HomeDrawerExperiment" /* 16318 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import DefaultRouteStore from "DefaultRouteStore" /* 5475 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5231 */;
+import DefaultRouteStore from "DefaultRouteStore" /* 5447 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -25,7 +25,7 @@ let routes;
 let metroImportAll;
 let metroImportDefault;
 let tmp2;
-const getGuildTransitionRoute = tmp2(5479);
+const getGuildTransitionRoute = tmp2(5451);
 function getInitialGuildState(guildId, channelId, flag, flag2) {
   let items1;
   let items3;
@@ -135,9 +135,9 @@ function computeInitialNavigationStateWithoutLogging() {
       const lastNonVoiceRoute = DefaultRouteStore.lastNonVoiceRoute;
       CHANNEL2 = tmp4.CHANNEL;
       matchPathCompat;
-      const RouteParam3 = tmp(5499).RouteParam;
+      const RouteParam3 = tmp(5471).RouteParam;
       guildIdResult1 = RouteParam3.guildId();
-      RouteParam4 = tmp(5499).RouteParam;
+      RouteParam4 = tmp(5471).RouteParam;
       matchPath2Result = matchPath2(lastNonVoiceRoute, obj4);
       flag = false;
     } else {

@@ -1,32 +1,32 @@
-// Module ID: 20514
-// Function ID: 20515
+// Module ID: 20471
+// Function ID: 20472
 // Name: VoicePanelVoiceControls
-// Dependencies: [19, 17, 5179, 11798, 21, 5327, 575, 1661, 11799, 20509, 13193, 5155, 20389, 14624, 14867, 11760, 19027, 14608, 5854, 20515, 7043, 20525, 1114, 14646, 504, 13323, 5838, 7119, 1633, 6806, 7720, 13491, 2]
+// Dependencies: [19, 17, 5151, 11952, 21, 5299, 575, 1661, 11953, 20466, 13265, 5127, 20346, 14693, 14936, 11914, 19084, 14677, 5826, 20472, 7015, 20482, 1114, 14715, 504, 13394, 5810, 7091, 1633, 6778, 7692, 13562, 2]
 
-// Module 20514 (VoicePanelVoiceControls)
+// Module 20471 (VoicePanelVoiceControls)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1633 */;
-import UserSettings from "UserSettings" /* 5155 */;
-import Stack_Stack from "Stack/Stack" /* 5854 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7119 */;
-import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 11760 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11798 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11799 */;
-import getEmbeddedActivityLaunchability from "getEmbeddedActivityLaunchability" /* 13193 */;
-import useIsVoiceChannelFullDefault from "useIsVoiceChannelFull" /* 14608 */;
-import MobileAudioOutputExperimentDefault from "MobileAudioOutputExperiment" /* 14624 */;
-import UserSettingsVoiceProcessing from "UserSettingsVoiceProcessing" /* 14646 */;
-import useSelectedActiveStreamDefault from "useSelectedActiveStream" /* 14867 */;
-import useCanInviteMembers from "useCanInviteMembers" /* 19027 */;
-import MobileGoLiveEntrypointExperiment from "MobileGoLiveEntrypointExperiment" /* 20389 */;
-import useShowConnectedControlsDefault from "useShowConnectedControls" /* 20509 */;
-import VoicePanelVoiceControlsButtons from "VoicePanelVoiceControlsButtons" /* 20515 */;
+import UserSettings from "UserSettings" /* 5127 */;
+import Stack_Stack from "Stack/Stack" /* 5826 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7091 */;
+import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 11914 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11952 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11953 */;
+import getEmbeddedActivityLaunchability from "getEmbeddedActivityLaunchability" /* 13265 */;
+import useIsVoiceChannelFullDefault from "useIsVoiceChannelFull" /* 14677 */;
+import MobileAudioOutputExperimentDefault from "MobileAudioOutputExperiment" /* 14693 */;
+import UserSettingsVoiceProcessing from "UserSettingsVoiceProcessing" /* 14715 */;
+import useSelectedActiveStreamDefault from "useSelectedActiveStream" /* 14936 */;
+import useCanInviteMembers from "useCanInviteMembers" /* 19084 */;
+import MobileGoLiveEntrypointExperiment from "MobileGoLiveEntrypointExperiment" /* 20346 */;
+import useShowConnectedControlsDefault from "useShowConnectedControls" /* 20466 */;
+import VoicePanelVoiceControlsButtons from "VoicePanelVoiceControlsButtons" /* 20472 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import module_1661 from "module_1661" /* 1661 */;
 import size from "module_2" /* 2 */;
 
@@ -38,7 +38,7 @@ let metroRequire;
 let obj2;
 let obj3;
 let tmp;
-const StreamVolumeMovedNoticeDefault = tmp(20525);
+const StreamVolumeMovedNoticeDefault = tmp(20482);
 function NOOP() {
 
 }
@@ -84,24 +84,24 @@ let closure_10 = react.memo(function ListItems(arg0) {
   }
   if (tmp12) {
     const obj6 = { channel, openTab };
-    tmp12 = hasOwnProperty(tmp4(20515).StageButtons, obj6);
+    tmp12 = hasOwnProperty(tmp4(20472).StageButtons, obj6);
   }
   const children = [tmp12, , , , , , , ];
   let tmp11Result = tmp3 && !isStageUnifiedCall;
   if (tmp11Result) {
     let tmp15Result;
-    const TableRowGroup = tmp4(7043).TableRowGroup;
+    const TableRowGroup = tmp4(7015).TableRowGroup;
     const obj7 = { openTab };
     const items1 = [hasOwnProperty(VoicePanelVoiceControlsButtons.ActivitiesButton, obj7), ];
     if (MobileGoLiveEntrypointExperiment.MobileGoLiveEntrypointTreatment.SCREENSHARE_REPLACES_CHAT === treatment) {
       const obj8 = { openTab };
-      tmp15Result = tmp15(tmp4(20515).ChatButton, obj8);
+      tmp15Result = tmp15(tmp4(20472).ChatButton, obj8);
     } else if (MobileGoLiveEntrypointExperiment.MobileGoLiveEntrypointTreatment.SCREENSHARE_REPLACES_SOUNDBOARD === treatment) {
       const obj9 = { channel };
-      tmp15Result = tmp15(tmp4(20515).SoundboardButton, obj9);
+      tmp15Result = tmp15(tmp4(20472).SoundboardButton, obj9);
     } else {
       const obj10 = { channel };
-      tmp15Result = tmp15(tmp4(20515).ScreenshareButton, obj10);
+      tmp15Result = tmp15(tmp4(20472).ScreenshareButton, obj10);
     }
     const obj11 = { hasIcons: true, children: items1 };
     items1[1] = tmp15Result;
@@ -111,42 +111,42 @@ let closure_10 = react.memo(function ListItems(arg0) {
   let tmp17 = !isStageUnifiedCall;
   if (tmp17) {
     const obj12 = { channel, connected: tmp3 };
-    tmp17 = hasOwnProperty(tmp4(20515).GameConsoles, obj12);
+    tmp17 = hasOwnProperty(tmp4(20472).GameConsoles, obj12);
   }
   children[2] = tmp17;
   if (nonContextualStreamOutputPresent) {
-    StreamVolumeItem = tmp4(20515).StreamVolumeItem;
+    StreamVolumeItem = tmp4(20472).StreamVolumeItem;
   } else {
     StreamVolumeItem = StreamVolumeMovedNoticeDefault;
   }
   children[3] = hasOwnProperty(StreamVolumeItem, {});
   const obj13 = { title: intl.string(intl3.t.dsXapM), hasIcons: true, children: items2 };
-  const TableRowGroup2 = tmp4(7043).TableRowGroup;
+  const TableRowGroup2 = tmp4(7015).TableRowGroup;
   intl = tmp4(1114).intl;
   items2 = [hasOwnProperty(VoicePanelVoiceControlsButtons.DeafenSwitch, {}), hasOwnProperty(VoicePanelVoiceControlsButtons.AudioRouteButton, { channel, connected: tmp3 }), , , ];
   let tmp19Result = !isStageUnifiedCall;
   if (tmp19Result) {
     const obj14 = { channelId };
-    tmp19Result = tmp19(tmp4(20515).HideNonVideoParticipants, obj14);
+    tmp19Result = tmp19(tmp4(20472).HideNonVideoParticipants, obj14);
   }
   items2[2] = tmp19Result;
   items2[3] = hasOwnProperty(VoicePanelVoiceControlsButtons.HideSelfVideo, {});
   let tmp19Result3 = tmp3 && canInviteMembers && !tmp10;
   if (tmp19Result3) {
     const obj15 = { channel, connected: tmp3 };
-    tmp19Result3 = tmp19(tmp4(20515).InviteButton, obj15);
+    tmp19Result3 = tmp19(tmp4(20472).InviteButton, obj15);
   }
   items2[4] = tmp19Result3;
   children[4] = metroRequire(TableRowGroup2, obj13);
   children[5] = hasOwnProperty(UserSettingsVoiceProcessing.VoiceProcessingOptions, {});
-  const TableRowGroup3 = tmp4(7043).TableRowGroup;
+  const TableRowGroup3 = tmp4(7015).TableRowGroup;
   const items3 = [, ];
   const obj16 = { guildId: channel.guild_id };
   items3[0] = hasOwnProperty(VoicePanelVoiceControlsButtons.VoiceSettingsButton, obj16);
   let tmp19Result4 = null != tmp7;
   if (tmp19Result4) {
     const obj17 = { stream: tmp7 };
-    tmp19Result4 = tmp19(tmp4(20515).ReportStreamIssueButton, obj17);
+    tmp19Result4 = tmp19(tmp4(20472).ReportStreamIssueButton, obj17);
   }
   items3[1] = tmp19Result4;
   children[6] = metroRequire(TableRowGroup3, { hasIcons: true, children: items3 });
@@ -157,7 +157,7 @@ let closure_10 = react.memo(function ListItems(arg0) {
       tmp11Result2 = null;
       if (embeddedActivityLaunchability === getEmbeddedActivityLaunchability.EmbeddedActivityLaunchability.CAN_LAUNCH) {
         const obj18 = { title: intl2.string(intl3.t.J6rqB7), hasIcons: true, children: items4 };
-        const TableRowGroup4 = tmp4(7043).TableRowGroup;
+        const TableRowGroup4 = tmp4(7015).TableRowGroup;
         intl2 = tmp4(1114).intl;
         items4 = [hasOwnProperty(VoicePanelVoiceControlsButtons.LeaveActivitiesButton, {}), hasOwnProperty(VoicePanelVoiceControlsButtons.ShareActivityLogsButton, {}), hasOwnProperty(VoicePanelVoiceControlsButtons.ToggleShowActivitiesDebugOverlay, {})];
         tmp11Result2 = tmp11(TableRowGroup4, obj18);

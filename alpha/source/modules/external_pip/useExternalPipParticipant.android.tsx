@@ -1,20 +1,20 @@
-// Module ID: 20309
-// Function ID: 20310
+// Module ID: 20266
+// Function ID: 20267
 // Name: useExternalPipParticipant
-// Dependencies: [19, 5507, 15985, 5916, 502, 2139, 5523, 5521, 11800, 20310, 11805, 504, 2]
+// Dependencies: [19, 5479, 16043, 5888, 502, 2139, 5495, 5493, 11954, 20267, 11959, 504, 2]
 // Exports: default
 
-// Module 20309 (useExternalPipParticipant)
-import CallConstants from "CallConstants" /* 5521 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11800 */;
-import VoicePanelPIPUtils from "VoicePanelPIPUtils" /* 20310 */;
+// Module 20266 (useExternalPipParticipant)
+import CallConstants from "CallConstants" /* 5493 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11954 */;
+import VoicePanelPIPUtils from "VoicePanelPIPUtils" /* 20267 */;
 import react from "react" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5507 */;
-import PIPSpeakerStore from "PIPSpeakerStore" /* 15985 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5916 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5479 */;
+import PIPSpeakerStore from "PIPSpeakerStore" /* 16043 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5888 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2139 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5523 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5495 */;
 import size from "module_2" /* 2 */;
 
 let mediaEngine;
@@ -41,7 +41,7 @@ function getExternalPipSelectedParticipant(batchedStoreListener, selectedPartici
         obj = { participantType: null, selectedParticipantId: null, selectedParticipantSpeaking: participant.type === tmp12.USER && participant.speaking, selectedParticipantStreamId: tmp3, selectedParticipantUserId: participant.user.id };
         ({ type: obj.participantType, id: obj.selectedParticipantId } = participant);
         tmp3 = undefined;
-        const tmp7Result = tmp7(11805);
+        const tmp7Result = tmp7(11959);
         if (tmp7Result.canRenderParticipantVideo(participant)) {
           const streamId = participant.streamId;
           tmp3 = streamId;
@@ -54,7 +54,7 @@ function getExternalPipSelectedParticipant(batchedStoreListener, selectedPartici
 }
 const ParticipantTypes = CallConstants.ParticipantTypes;
 const VoicePanelModes = VoicePanelConstants.VoicePanelModes;
-let closure_9 = { participantType: "formatToPlainString", selectedParticipantId: "defineProperty", selectedParticipantSpeaking: 0, selectedParticipantStreamId: null, selectedParticipantUserId: "u5272" };
+let closure_9 = { participantType: "formatToPlainString", selectedParticipantId: "defineProperty", selectedParticipantSpeaking: 0, selectedParticipantStreamId: null, selectedParticipantUserId: "two_hearts" };
 let items = [ChannelRTCStore, ApplicationStreamingStore, AuthenticationStore, MediaEngineStore];
 const result = size.fileFinishedImporting("modules/external_pip/useExternalPipParticipant.android.tsx");
 

@@ -1,12 +1,12 @@
-// Module ID: 7046
-// Function ID: 7047
+// Module ID: 7018
+// Function ID: 7019
 // Name: ChangeEmailUtils
-// Dependencies: [7040, 1114, 2]
+// Dependencies: [7012, 1114, 2]
 // Exports: getChangeEmailReasonDisplayText
 
-// Module 7046 (ChangeEmailUtils)
+// Module 7018 (ChangeEmailUtils)
 import intl2 from "intl" /* 1114 */;
-import VerificationConstants from "VerificationConstants" /* 7040 */;
+import VerificationConstants from "VerificationConstants" /* 7012 */;
 import size from "module_2" /* 2 */;
 
 const ChangeEmailReasons = VerificationConstants.ChangeEmailReasons;

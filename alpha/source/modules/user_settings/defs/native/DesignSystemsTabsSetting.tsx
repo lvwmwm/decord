@@ -1,12 +1,12 @@
-// Module ID: 18249
-// Function ID: 18250
+// Module ID: 18306
+// Function ID: 18307
 // Name: DesignSystemsTabsSetting
-// Dependencies: [8586, 1071, 11993, 18250, 2]
+// Dependencies: [8558, 1071, 12146, 18307, 2]
 
-// Module 18249 (DesignSystemsTabsSetting)
+// Module 18306 (DesignSystemsTabsSetting)
 import Constants from "Constants" /* 1071 */;
-import SettingsConstants from "SettingsConstants" /* 8586 */;
-import SettingBuilders from "SettingBuilders" /* 11993 */;
+import SettingsConstants from "SettingsConstants" /* 8558 */;
+import SettingBuilders from "SettingBuilders" /* 12146 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

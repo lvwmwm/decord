@@ -1,21 +1,21 @@
-// Module ID: 8357
-// Function ID: 8358
+// Module ID: 8329
+// Function ID: 8330
 // Name: FormSection
-// Dependencies: [19, 17, 1193, 21, 5327, 575, 7042, 7735, 8354, 7043, 8358, 1382, 2]
+// Dependencies: [19, 17, 1193, 21, 5299, 575, 7014, 7707, 8326, 7015, 8330, 1382, 2]
 // Exports: default
 
-// Module 8357 (FormSection)
+// Module 8329 (FormSection)
 import nativeDefault from "native" /* 575 */;
 import FormConstants from "FormConstants" /* 1193 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import RedesignCompat from "RedesignCompat" /* 7042 */;
-import FormRowDefault from "FormRow" /* 7735 */;
-import FormDividerDefault from "FormDivider" /* 8354 */;
-import FormTitleDefault from "FormTitle" /* 8358 */;
+import RedesignCompat from "RedesignCompat" /* 7014 */;
+import FormRowDefault from "FormRow" /* 7707 */;
+import FormDividerDefault from "FormDivider" /* 8326 */;
+import FormTitleDefault from "FormTitle" /* 8330 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let Platform;
@@ -86,7 +86,7 @@ export default function FormSection(arg0) {
     const obj2 = { style: { marginBottom: 24 }, children: items };
     const obj3 = { style: { paddingHorizontal: 12 }, children: metroRequire(TableRowGroup, obj4) };
     obj4 = { title, hasIcons, hasTrailingText: flag, children: found };
-    TableRowGroup = tmp3(7043).TableRowGroup;
+    TableRowGroup = tmp3(7015).TableRowGroup;
     const tmp18 = metroImportDefault;
     if (hasIcons == null) {
       hasIcons = tmp17;

@@ -1,10 +1,10 @@
-// Module ID: 19423
-// Function ID: 19424
+// Module ID: 11031
+// Function ID: 11032
 // Name: conjureShortLinks
 // Dependencies: [2]
 // Exports: shortenConjureLinks
 
-// Module 19423 (conjureShortLinks)
+// Module 11031 (conjureShortLinks)
 import size from "module_2" /* 2 */;
 
 const re0 = /(`[^`]*`|\[[^\]]*\]\((?:[^()]|\([^()]*\))*\)|<[^>\s]+>)/g;

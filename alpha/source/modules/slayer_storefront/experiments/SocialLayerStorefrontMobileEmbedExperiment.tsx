@@ -1,10 +1,10 @@
-// Module ID: 12037
-// Function ID: 12038
+// Module ID: 12189
+// Function ID: 12190
 // Name: SocialLayerStorefrontMobileEmbedExperiment
 // Dependencies: [1455, 2]
 // Exports: getIsEligibleForSocialLayerStorefrontMobileEmbed
 
-// Module 12037 (SocialLayerStorefrontMobileEmbedExperiment)
+// Module 12189 (SocialLayerStorefrontMobileEmbedExperiment)
 import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 

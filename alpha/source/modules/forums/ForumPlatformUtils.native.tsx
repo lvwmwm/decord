@@ -1,9 +1,9 @@
-// Module ID: 8115
-// Function ID: 8116
+// Module ID: 8087
+// Function ID: 8088
 // Name: ForumPlatformUtils
 // Dependencies: [1114, 2]
 
-// Module 8115 (ForumPlatformUtils)
+// Module 8087 (ForumPlatformUtils)
 import intl2 from "intl" /* 1114 */;
 import size from "module_2" /* 2 */;
 

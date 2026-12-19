@@ -1,14 +1,14 @@
-// Module ID: 21062
-// Function ID: 21063
+// Module ID: 21021
+// Function ID: 21022
 // Name: InviteEmpty
-// Dependencies: [19, 21, 9349, 10906, 21063, 10905, 5334, 6051, 2]
+// Dependencies: [19, 21, 9321, 10879, 21022, 10878, 5306, 6023, 2]
 // Exports: InviteEmpty, getInviteEmptySource, useInviteEmptySource
 
-// Module 21062 (InviteEmpty)
+// Module 21021 (InviteEmpty)
 import Fragment from "Fragment" /* 21 */;
-import shared from "shared" /* 5334 */;
-import FastImageDefault from "FastImage" /* 6051 */;
-import _mod9349 from "module_9349" /* 9349 */;
+import shared from "shared" /* 5306 */;
+import FastImageDefault from "FastImage" /* 6023 */;
+import _mod9321 from "module_9321" /* 9321 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -27,21 +27,21 @@ const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("design/components/Illustration/native/redesign/generated/InviteEmpty.tsx");
 
 export function getInviteEmptySource(theme) {
-  const obj = _mod9349;
+  const obj = _mod9321;
   const obj2 = { dark, darker, light };
   return obj.getIllustrationSource(theme, obj2);
 }
 export function useInviteEmptySource() {
   const obj = shared;
   const theme = obj.useThemeContext().theme;
-  const obj2 = _mod9349;
+  const obj2 = _mod9321;
   const obj3 = { dark, darker, light };
   return obj2.getIllustrationSource(theme, obj3);
 }
 export function InviteEmpty(arg0) {
   const obj = shared;
   const theme = obj.useThemeContext().theme;
-  const obj2 = _mod9349;
+  const obj2 = _mod9321;
   const obj3 = { dark, darker, light };
   const illustrationSource = obj2.getIllustrationSource(theme, obj3);
   FastImageDefault;

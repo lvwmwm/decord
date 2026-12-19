@@ -1,20 +1,20 @@
-// Module ID: 20919
-// Function ID: 20920
+// Module ID: 20875
+// Function ID: 20876
 // Name: SoundboardSoundEditModalRootScreen
-// Dependencies: [5, 32, 19, 17, 6840, 1394, 21, 5327, 575, 20920, 20921, 8995, 5864, 1150, 8957, 1508, 7440, 20914, 11972, 6009, 6045, 6980, 8021, 1114, 20922, 7065, 5855, 6961, 11662, 7728, 1418, 9633, 14631, 5869, 2]
+// Dependencies: [5, 32, 19, 17, 6812, 1394, 21, 5299, 575, 20876, 20877, 8967, 5836, 1150, 8929, 1508, 7412, 20870, 12125, 5981, 6017, 6952, 7993, 1114, 20878, 7037, 5827, 6933, 11816, 7700, 1418, 9605, 14700, 5841, 2]
 // Exports: default
 
-// Module 20919 (SoundboardSoundEditModalRootScreen)
+// Module 20875 (SoundboardSoundEditModalRootScreen)
 import nativeDefault from "native" /* 575 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11662 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11816 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import SoundboardConstants from "SoundboardConstants" /* 6840 */;
+import SoundboardConstants from "SoundboardConstants" /* 6812 */;
 import EmojiConstants from "EmojiConstants" /* 1394 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -164,7 +164,7 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } else {
           while (true) {
@@ -240,7 +240,7 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
                 c6 = 0;
                 closure_1.return();
                 c8 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "+95" };
               }
               let _decodeURI = decodeURI;
               decodeURI(closure_0.replace(/^file:\/\//, ""));
@@ -273,7 +273,7 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
                 }
               }
               c8 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "+95" };
             }
           }
         }
@@ -302,7 +302,7 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c5;
@@ -423,7 +423,7 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
           }
         }
         c7 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       } catch (tmp83) {
         closure_4 = tmp83;
         if (0 === c5) {

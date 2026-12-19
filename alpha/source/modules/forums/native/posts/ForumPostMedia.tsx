@@ -1,25 +1,25 @@
-// Module ID: 12702
-// Function ID: 12703
+// Module ID: 12776
+// Function ID: 12777
 // Name: ForumPostMedia
-// Dependencies: [32, 19, 17, 1194, 1193, 21, 5327, 575, 6051, 5841, 12703, 8773, 12704, 1382, 8771, 6961, 8135, 5992, 12705, 5334, 5155, 11167, 1498, 1501, 2]
+// Dependencies: [32, 19, 17, 1194, 1193, 21, 5299, 575, 6023, 5813, 12777, 8745, 12778, 1382, 8743, 6933, 8107, 5964, 12779, 5306, 5127, 11333, 1498, 1501, 2]
 // Exports: ForumPostGridMedia, ForumPostMediaThumbnail, useSharedMediaProps
 
-// Module 12702 (ForumPostMedia)
+// Module 12776 (ForumPostMedia)
 import nativeDefault from "native" /* 575 */;
 import FormConstants from "FormConstants" /* 1193 */;
 import MediaAnimationUtils from "MediaAnimationUtils" /* 1498 */;
 import utils_ImageUtils from "utils/ImageUtils" /* 1501 */;
-import shared from "shared" /* 5334 */;
-import VisualEffectViewDefault from "VisualEffectView" /* 5841 */;
-import FastImageDefault from "FastImage" /* 6051 */;
-import SpoilerIconDefault from "SpoilerIcon" /* 12703 */;
-import MessageAttachmentUtils from "MessageAttachmentUtils" /* 12705 */;
+import shared from "shared" /* 5306 */;
+import VisualEffectViewDefault from "VisualEffectView" /* 5813 */;
+import FastImageDefault from "FastImage" /* 6023 */;
+import SpoilerIconDefault from "SpoilerIcon" /* 12777 */;
+import MessageAttachmentUtils from "MessageAttachmentUtils" /* 12779 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -34,7 +34,7 @@ let obj2;
 let obj3;
 let tmp;
 let unpackModuleId;
-const UserSettings = tmp(5155);
+const UserSettings = tmp(5127);
 function ForumPostMediaAndroid(arg0) {
   let androidStyle;
   let blurTheme;
@@ -109,7 +109,7 @@ function ForumPostMedia(obscureReason) {
   const shouldAgeVerifyForReason = obj.useShouldAgeVerifyForReason(obscureReason.obscureReason);
   if (obscureReason.isMediaPost) {
     let obj2 = {};
-    const tmp19 = ref(12704);
+    const tmp19 = ref(12778);
     const merged = Object.assign(obscureReason);
     tmp6Result = closure_9(tmp19, obj2);
     tmp12 = closure_9;
@@ -128,7 +128,7 @@ function ForumPostMedia(obscureReason) {
     }
   }
   if (null != obscureReason.obscureReason) {
-    const AGE_VERIFICATION_OBSCURABLE_REASONS = tmp3(8771).AGE_VERIFICATION_OBSCURABLE_REASONS;
+    const AGE_VERIFICATION_OBSCURABLE_REASONS = tmp3(8743).AGE_VERIFICATION_OBSCURABLE_REASONS;
     if (AGE_VERIFICATION_OBSCURABLE_REASONS.has(obscureReason.obscureReason)) {
       if (shouldAgeVerifyForReason) {
         const obj5 = { style: items, ref, children: tmp12(require("Pressables").PressableOpacity, obj6) };

@@ -1,10 +1,10 @@
-// Module ID: 5923
-// Function ID: 5924
+// Module ID: 5895
+// Function ID: 5896
 // Name: useKeyboardType
 // Dependencies: [19, 1505, 1506, 1661, 1634, 2]
 // Exports: default, getKeyboardContextForType, getKeyboardType, getKeyboardTypePrevious, useKeyboardContextForType, useKeyboardTypePrevious, useKeyboardTypeSharedValue, useKeyboardWillOpenSharedValue
 
-// Module 5923 (useKeyboardType)
+// Module 5895 (useKeyboardType)
 import AppEntryKeyContext from "AppEntryKeyContext" /* 1505 */;
 import KeyboardUIStore from "KeyboardUIStore" /* 1506 */;
 import react from "react" /* 19 */;

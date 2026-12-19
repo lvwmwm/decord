@@ -1,15 +1,15 @@
-// Module ID: 17189
-// Function ID: 17190
+// Module ID: 17245
+// Function ID: 17246
 // Name: useIsParentalConsentBannerActive
-// Dependencies: [17190, 17192, 2]
+// Dependencies: [17246, 17248, 2]
 // Exports: useIsParentalConsentBannerActive
 
-// Module 17189 (useIsParentalConsentBannerActive)
-import useParentalConsentWarning from "useParentalConsentWarning" /* 17190 */;
+// Module 17245 (useIsParentalConsentBannerActive)
+import useParentalConsentWarning from "useParentalConsentWarning" /* 17246 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const ParentalConsentWarningTypes = tmp(17192);
+const ParentalConsentWarningTypes = tmp(17248);
 const result = size.fileFinishedImporting("modules/parent_tools/useIsParentalConsentBannerActive.tsx");
 
 export function useIsParentalConsentBannerActive() {

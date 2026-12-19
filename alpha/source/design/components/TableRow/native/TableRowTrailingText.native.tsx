@@ -1,12 +1,12 @@
-// Module ID: 6967
-// Function ID: 6968
+// Module ID: 6939
+// Function ID: 6940
 // Name: TableRowTrailingText
-// Dependencies: [19, 21, 5855, 2]
+// Dependencies: [19, 21, 5827, 2]
 // Exports: TableRowTrailingText
 
-// Module 6967 (TableRowTrailingText)
+// Module 6939 (TableRowTrailingText)
 import Fragment from "Fragment" /* 21 */;
-import Text_Text from "Text/Text" /* 5855 */;
+import Text_Text from "Text/Text" /* 5827 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

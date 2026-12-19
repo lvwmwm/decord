@@ -1,20 +1,20 @@
-// Module ID: 13772
-// Function ID: 13773
+// Module ID: 13843
+// Function ID: 13844
 // Name: GuildPowerupsPerksSection
-// Dependencies: [17, 21, 5327, 575, 13755, 1114, 2932, 13773, 13775, 13777, 2]
+// Dependencies: [17, 21, 5299, 575, 13826, 1114, 2902, 13844, 13846, 13848, 2]
 // Exports: default
 
-// Module 13772 (GuildPowerupsPerksSection)
+// Module 13843 (GuildPowerupsPerksSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
-import _modDef2932 from "module_2932" /* 2932 */;
-import GuildPowerupsSectionHeaderDefault from "GuildPowerupsSectionHeader" /* 13755 */;
-import GuildPowerupsSinglePerkCardDefault from "GuildPowerupsSinglePerkCard" /* 13773 */;
-import GuildPowerupsMultiPerkCardDefault from "GuildPowerupsMultiPerkCard" /* 13775 */;
-import GuildPowerupsGameServerCardDefault from "GuildPowerupsGameServerCard" /* 13777 */;
+import _modDef2902 from "module_2902" /* 2902 */;
+import GuildPowerupsSectionHeaderDefault from "GuildPowerupsSectionHeader" /* 13826 */;
+import GuildPowerupsSinglePerkCardDefault from "GuildPowerupsSinglePerkCard" /* 13844 */;
+import GuildPowerupsMultiPerkCardDefault from "GuildPowerupsMultiPerkCard" /* 13846 */;
+import GuildPowerupsGameServerCardDefault from "GuildPowerupsGameServerCard" /* 13848 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let type;
@@ -39,7 +39,7 @@ export default function GuildPowerupPerksSection(arg0) {
   ({ guildId: require, listings } = arg0);
   let obj = { children: items };
   const tmp = closure_7();
-  let obj2 = { title: intl.string(_modDef2932.TV3Vm8), description: intl2.string(_modDef2932.STx9hp) };
+  let obj2 = { title: intl.string(_modDef2902.TV3Vm8), description: intl2.string(_modDef2902.STx9hp) };
   const tmp2 = GuildPowerupsSectionHeaderDefault;
   intl = intl3.intl;
   intl2 = intl3.intl;

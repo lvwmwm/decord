@@ -1,14 +1,14 @@
-// Module ID: 20908
-// Function ID: 20909
+// Module ID: 20864
+// Function ID: 20865
 // Name: StickerPlusIcon
-// Dependencies: [19, 21, 575, 6050, 20909, 2]
+// Dependencies: [19, 21, 575, 6022, 20865, 2]
 // Exports: StickerPlusIcon
 
-// Module 20908 (StickerPlusIcon)
+// Module 20864 (StickerPlusIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6050 */;
-import AssetRegistry from "AssetRegistry" /* 20909 */;
+import BaseIconImage2 from "BaseIconImage" /* 6022 */;
+import AssetRegistry from "AssetRegistry" /* 20865 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

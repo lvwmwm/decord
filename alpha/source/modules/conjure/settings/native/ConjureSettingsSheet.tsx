@@ -1,26 +1,26 @@
-// Module ID: 19392
-// Function ID: 19393
+// Module ID: 10942
+// Function ID: 10943
 // Name: ConjureSettingsSheet
-// Dependencies: [5, 32, 19, 17, 7964, 7974, 5481, 21, 4462, 5327, 575, 5764, 8978, 504, 12588, 19393, 19415, 19432, 19434, 19435, 12630, 10971, 19332, 2127, 19332, 5869, 1114, 7804, 7747, 19419, 7805, 5855, 7720, 5854, 19437, 19440, 19442, 19444, 19445, 6797, 9391, 13822, 9392, 2]
+// Dependencies: [5, 32, 19, 17, 7936, 7946, 5453, 21, 4434, 5299, 575, 5736, 8950, 504, 10943, 10944, 11001, 11101, 11103, 11104, 11106, 11107, 11108, 2127, 11108, 5841, 1114, 7776, 7719, 11006, 7777, 5827, 7692, 5826, 11134, 11139, 11147, 11149, 11150, 6769, 9363, 11111, 9364, 2]
 // Exports: openConjureProjectSettings
 
-// Module 19392 (ConjureSettingsSheet)
+// Module 10942 (ConjureSettingsSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import asyncRequire from "asyncRequire" /* 2127 */;
-import _modDef4462 from "module_4462" /* 4462 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5764 */;
-import openConjureProject from "openConjureProject" /* 12630 */;
-import ConjureHistorySheet from "ConjureHistorySheet" /* 19332 */;
-import askConjureToConnectAppDefault from "askConjureToConnectApp" /* 19435 */;
+import _modDef4434 from "module_4434" /* 4434 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5736 */;
+import askConjureToConnectAppDefault from "askConjureToConnectApp" /* 11104 */;
+import openConjureProject from "openConjureProject" /* 11106 */;
+import ConjureHistorySheet from "ConjureHistorySheet" /* 11108 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7964 */;
-import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7974 */;
-import ConjureProjectStore_mod from "ConjureProjectStore" /* 5481 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7936 */;
+import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7946 */;
+import ConjureProjectStore_mod from "ConjureProjectStore" /* 5453 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -32,7 +32,7 @@ let c9;
 let closure_12;
 let map1;
 let tmp;
-const openConjureHomeScreenDefault = tmp(10971);
+const openConjureHomeScreenDefault = tmp(11107);
 function openLinkedAppSettings(projectId) {
   let obj3;
   obj = ActionSheetActionCreatorsDefault;
@@ -62,7 +62,7 @@ class ConjureSettingsSheet {
     let items13;
     let note;
     let notifyAgent;
-    let obj14;
+    let obj15;
     let obj8;
     let obj9;
     let onLayout;
@@ -70,8 +70,8 @@ class ConjureSettingsSheet {
     let ref;
     let scopeKeys;
     let tmp45Result;
-    let tmp49;
-    let tmp57;
+    let tmp50;
+    let tmp58;
     projectId = projectId.projectId;
     let onOpenChat = projectId.onOpenChat;
     let ref1;
@@ -144,7 +144,7 @@ class ConjureSettingsSheet {
     let obj5 = { readOnly: !tmp11 };
     const tmpResult1Result = tmpResult4(projectId, guild_id, obj5);
     closure_7 = tmpResult1Result;
-    const tmp20 = tmp(tmp2[16])({ projectId, scopeKeys, note, notifyAgent, onSaved, isPreview });
+    const tmp20 = tmp(tmp2[16])({ projectId, scopeKeys, note, notifyAgent, onSaved, isPreview, inlineSaveErrorWhenScoped: false });
     closure_8 = tmp20;
     const tmp21 = tmp(tmp2[17])(projectId, tmp13);
     const tmp22 = tmp(tmp2[18])(projectId);
@@ -229,7 +229,7 @@ class ConjureSettingsSheet {
       const openLazy = ActionSheetActionCreatorsDefault.openLazy;
       ActionSheetActionCreatorsDefault;
       const obj2 = { projectId, initialTab: "database" };
-      const tmp3 = asyncRequire(19332, dependencyMap.paths);
+      const tmp3 = asyncRequire(11108, dependencyMap.paths);
       openLazy(tmp3, ConjureHistorySheet.CONJURE_HISTORY_SHEET_KEY, obj2);
     }, items8);
     const tmp30 = stateFromStores1(obj.useState(null), 2);
@@ -271,7 +271,7 @@ class ConjureSettingsSheet {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -365,7 +365,7 @@ class ConjureSettingsSheet {
             }
           }
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         } catch (tmp31) {
           c3 = 3;
           throw tmp31;
@@ -382,7 +382,7 @@ class ConjureSettingsSheet {
     }
     const obj6 = { text: string(A7dQd9), variant: "primary", loading: tmp11 && tmpResult1Result.saving || tmp20.saving, disabled: !canSave, onPress: callback2 };
     const tmp37Result = loaded(Button, obj6);
-    const obj7 = { ref: ref1, startExpanded: true, keyboardShouldPersistTaps: "always", dismissAccessibilityLabel: intl2.string(tmp(tmp2[8]).bA4VU5), header: loaded(BottomSheetTitleHeader, obj8), footer: tmp45Result, children: closure_13(tmp49, obj14) };
+    const obj7 = { ref: ref1, startExpanded: true, keyboardShouldPersistTaps: "always", dismissAccessibilityLabel: intl2.string(tmp(tmp2[8]).bA4VU5), header: loaded(BottomSheetTitleHeader, obj8), footer: tmp45Result, children: closure_13(tmp50, obj15) };
     const ActionSheet = tmp7(tmp2[27]).ActionSheet;
     intl2 = tmp7(tmp2[26]).intl;
     BottomSheetTitleHeader = tmp7(tmp2[28]).BottomSheetTitleHeader;
@@ -416,77 +416,83 @@ class ConjureSettingsSheet {
       }
     };
     if (isScoped) {
-      let tmp37Result8 = null;
+      let tmp37Result9 = null;
       let tmp46 = closure_6;
       const obj10 = { style: tmp4Result.footer, ref, onLayout, children: items11 };
       const tmp45 = closure_13;
+      if (null != tmp20.saveError) {
+        const obj11 = { variant: "body-xs/normal", color: "text-feedback-critical", accessibilityLiveRegion: "polite", children: tmp20.saveError };
+        tmp37Result9 = tmp37(tmp7(tmp2[31]).Text, obj11);
+      }
+      items11 = [tmp37Result9, , ];
+      let tmp37Result10 = null;
       if (null != tmp20.status) {
         let str3 = "text-muted";
         const Text = tmp7(tmp2[31]).Text;
         if (tmp20.statusIsError) {
           str3 = "text-feedback-critical";
         }
-        ({ status: obj11.accessibilityLabel, status: obj11.children } = tmp20);
-        const obj12 = { variant: "body-xs/normal", color: str3, lineClamp: projectId(tmp2[29]).SETUP_STATUS_MAX_LINES, accessibilityLabel: null, accessibilityLiveRegion: "polite", children: null };
-        tmp37Result8 = tmp37(Text, obj12);
+        ({ status: obj12.accessibilityLabel, status: obj12.children } = tmp20);
+        const obj13 = { variant: "body-xs/normal", color: str3, lineClamp: projectId(tmp2[29]).SETUP_STATUS_MAX_LINES, accessibilityLabel: null, accessibilityLiveRegion: "polite", children: null };
+        tmp37Result10 = tmp37(Text, obj13);
       }
-      items11 = [tmp37Result8, ];
-      const obj13 = { bottom: true, children: tmp37Result };
-      items11[1] = loaded(projectId(tmp2[32]).SafeAreaPaddingView, obj13);
+      items11[1] = tmp37Result10;
+      const obj14 = { bottom: true, children: tmp37Result };
+      items11[2] = loaded(projectId(tmp2[32]).SafeAreaPaddingView, obj14);
       tmp45Result = tmp45(tmp46, obj10);
     }
-    let tmp37Result9 = null;
-    obj14 = { style: tmp4Result.container, children: items12 };
-    tmp49 = closure_6;
+    let tmp37Result11 = null;
+    obj15 = { style: tmp4Result.container, children: items12 };
+    tmp50 = closure_6;
     if (!isScoped) {
-      tmp37Result9 = null;
+      tmp37Result11 = null;
       if (memo.length > 1) {
-        tmp37Result9 = null;
+        tmp37Result11 = null;
         if (null != found) {
-          const obj15 = { tabs: memo, selected: found, onSelect: tmp31 };
-          tmp37Result9 = tmp37(SettingsTabStrip, obj15, memo.join(","));
+          const obj16 = { tabs: memo, selected: found, onSelect: tmp31 };
+          tmp37Result11 = tmp37(SettingsTabStrip, obj16, memo.join(","));
         }
       }
     }
-    items12 = [tmp37Result9, , , , , , , , , , ];
+    items12 = [tmp37Result11, , , , , , , , , , ];
     if (isScoped) {
       fields = tmp20.fields;
     } else {
       fields = null;
     }
     items12[1] = fields;
-    let tmp48Result = null;
+    let tmp49Result = null;
     if (!isScoped) {
-      tmp48Result = null;
+      tmp49Result = null;
       if ("project" === found) {
-        const obj16 = { spacing: tmp(tmp2[10]).space.PX_24, children: items13 };
+        const obj17 = { spacing: tmp(tmp2[10]).space.PX_24, children: items13 };
         const Stack = tmp7(tmp2[33]).Stack;
         items13 = [tmpResult1Result.fields, ];
-        const obj17 = { projectId, canEdit: tmp13 };
-        items13[1] = loaded(tmp(tmp2[34]), obj17, projectId);
-        tmp48Result = tmp48(Stack, obj16);
+        const obj18 = { projectId, canEdit: tmp13 };
+        items13[1] = loaded(tmp(tmp2[34]), obj18, projectId);
+        tmp49Result = tmp49(Stack, obj17);
       }
     }
-    items12[2] = tmp48Result;
-    let tmp37Result10 = null;
+    items12[2] = tmp49Result;
+    let tmp37Result12 = null;
     if (!isScoped) {
-      tmp37Result10 = null;
+      tmp37Result12 = null;
       if ("linked" === found) {
-        const obj18 = { linkedApps: tmp21, onOpenSettings, onConnectApp: tmp57 };
-        tmp57 = undefined;
+        const obj19 = { linkedApps: tmp21, onOpenSettings, onConnectApp: tmp58 };
+        tmp58 = undefined;
         const tmpResult5 = tmp(tmp2[35]);
         if (tmp13) {
-          tmp57 = callback;
+          tmp58 = callback;
         }
-        tmp37Result10 = tmp37(tmpResult5, obj18);
+        tmp37Result12 = tmp37(tmpResult5, obj19);
       }
     }
-    items12[3] = tmp37Result10;
-    let tmp37Result11 = null;
+    items12[3] = tmp37Result12;
+    let tmp37Result13 = null;
     if (!isScoped) {
-      tmp37Result11 = null;
+      tmp37Result13 = null;
       if ("database" === found) {
-        const obj19 = {
+        const obj20 = {
           projectId,
           hasPreview: tmp21.hasPreview,
           isLive: live,
@@ -500,10 +506,10 @@ class ConjureSettingsSheet {
         if (!live) {
           live = tmp21.live;
         }
-        tmp37Result11 = tmp37(tmpResult6, obj19);
+        tmp37Result13 = tmp37(tmpResult6, obj20);
       }
     }
-    items12[4] = tmp37Result11;
+    items12[4] = tmp37Result13;
     let experimentalFields = null;
     if (!isScoped) {
       experimentalFields = null;
@@ -520,55 +526,55 @@ class ConjureSettingsSheet {
       }
     }
     items12[6] = secretFields;
-    let tmp37Result12 = null;
+    let tmp37Result14 = null;
     if (!isScoped) {
-      tmp37Result12 = null;
+      tmp37Result14 = null;
       if ("permissions" === found) {
-        tmp37Result12 = null;
+        tmp37Result14 = null;
         if (null != tmp22) {
-          const obj20 = { permissions: tmp22 };
-          tmp37Result12 = tmp37(tmp(tmp2[37]), obj20);
+          const obj21 = { permissions: tmp22 };
+          tmp37Result14 = tmp37(tmp(tmp2[37]), obj21);
         }
       }
     }
-    items12[7] = tmp37Result12;
-    let tmp37Result13 = null;
+    items12[7] = tmp37Result14;
+    let tmp37Result15 = null;
     if (!isScoped) {
-      tmp37Result13 = null;
+      tmp37Result15 = null;
       if ("model" === found) {
-        const obj21 = { projectId };
-        tmp37Result13 = tmp37(tmp7(tmp2[38]).ConjureModelSettingsContent, obj21);
+        const obj22 = { projectId };
+        tmp37Result15 = tmp37(tmp7(tmp2[38]).ConjureModelSettingsContent, obj22);
       }
     }
-    items12[8] = tmp37Result13;
-    let tmp64 = null;
+    items12[8] = tmp37Result15;
+    let tmp65 = null;
     if (!isScoped) {
-      tmp64 = null;
+      tmp65 = null;
       if (null == found) {
-        let tmp37Result14;
+        let tmp37Result16;
         if (stateFromStores2) {
-          const obj38 = { variant: "body-sm/normal", color: "text-muted", children: intl5.string(tmp(tmp2[8]).lJJayk) };
+          const obj40 = { variant: "body-sm/normal", color: "text-muted", children: intl5.string(tmp(tmp2[8]).lJJayk) };
           const Text2 = tmp7(tmp2[31]).Text;
           intl5 = tmp7(tmp2[26]).intl;
-          tmp37Result14 = tmp37(Text2, obj38);
+          tmp37Result16 = tmp37(Text2, obj40);
         } else {
-          tmp37Result14 = tmp37(tmp7(tmp2[39]).ActivityIndicator, {});
+          tmp37Result16 = tmp37(tmp7(tmp2[39]).ActivityIndicator, {});
         }
-        tmp64 = tmp37Result14;
+        tmp65 = tmp37Result16;
       }
     }
-    items12[9] = tmp64;
-    let tmp66 = null;
+    items12[9] = tmp65;
+    let tmp67 = null;
     if (!isScoped) {
-      tmp66 = null;
+      tmp67 = null;
       if (hasItem) {
         if ("linked" !== found) {
-          tmp66 = tmp37Result;
+          tmp67 = tmp37Result;
         }
-        tmp66 = null;
+        tmp67 = null;
       }
     }
-    items12[10] = tmp66;
+    items12[10] = tmp67;
     return loaded(ActionSheet, obj7);
   }
 }
@@ -635,7 +641,7 @@ let ConjureProjectStore = ConjureProjectStore_mod;
 ConjureProjectStore = ConjureProjectStore_mod;
 ({ jsx: closure_12, jsxs: map1 } = Fragment);
 const ConjureSettingsSheet_str = "ConjureSettingsSheet";
-let obj = { project: _modDef4462.W0eQfN, app: _modDef4462.lFaJYF, secrets: _modDef4462.vDpCPU, permissions: _modDef4462.mfJiDj, model: _modDef4462.Rs3qc9, linked: _modDef4462.fBEHdq, database: _modDef4462["8sBs86"], experimental: _modDef4462["0Pe9uw"] };
+let obj = { project: _modDef4434.W0eQfN, app: _modDef4434.lFaJYF, secrets: _modDef4434.vDpCPU, permissions: _modDef4434.mfJiDj, model: _modDef4434.Rs3qc9, linked: _modDef4434.fBEHdq, database: _modDef4434["8sBs86"], experimental: _modDef4434["0Pe9uw"] };
 let closure_16 = createStyles.createStyles((paddingBottom) => {
   obj = { container: { gap: nativeDefault.space.PX_16, paddingBottom }, footer: { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGHEST, borderTopWidth: 1, borderTopColor: nativeDefault.colors.BORDER_SUBTLE, paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_12, gap: nativeDefault.space.PX_8 } };
   ({ gap: nativeDefault.space.PX_16, paddingBottom });

@@ -1,16 +1,16 @@
-// Module ID: 8811
-// Function ID: 8812
+// Module ID: 8783
+// Function ID: 8784
 // Name: createMessageFailedEmbed
-// Dependencies: [8517, 1071, 8548, 8812, 1114, 8813, 6672, 2]
+// Dependencies: [8489, 1071, 8520, 8784, 1114, 8785, 6644, 2]
 // Exports: createAutomodBlockedMessageEmbed, default
 
-// Module 8811 (createMessageFailedEmbed)
+// Module 8783 (createMessageFailedEmbed)
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1114 */;
-import RowGeneratorConstants from "RowGeneratorConstants" /* 8517 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8548 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8812 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 8813 */;
+import RowGeneratorConstants from "RowGeneratorConstants" /* 8489 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8520 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8784 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 8785 */;
 import size from "module_2" /* 2 */;
 
 const MessageFailureState = RowGeneratorConstants.MessageFailureState;
@@ -43,7 +43,7 @@ export default function createMessageFailedEmbed(useAttachmentUploadPreview) {
       const tmp6 = require;
       if (0 !== uploaderFile.currentSize) {
         const _HermesInternal = HermesInternal;
-        const tmp6Result = tmp6(6672);
+        const tmp6Result = tmp6(6644);
         str = " (" + tmp6Result.sizeString(uploaderFile.currentSize) + ")";
       }
     }

@@ -1,25 +1,25 @@
-// Module ID: 21026
-// Function ID: 21027
+// Module ID: 20985
+// Function ID: 20986
 // Name: LinkGameOrganizationModal
-// Dependencies: [32, 19, 21024, 21027, 21, 7464, 6980, 21028, 12335, 21030, 21031, 21032, 21037, 21044, 12566, 21036, 1114, 2]
+// Dependencies: [32, 19, 20983, 20986, 21, 7436, 6952, 20987, 12462, 20989, 20990, 20991, 20996, 21003, 12651, 20995, 1114, 2]
 // Exports: default
 
-// Module 21026 (LinkGameOrganizationModal)
+// Module 20985 (LinkGameOrganizationModal)
 import Fragment from "Fragment" /* 21 */;
-import NavigatorHeader from "NavigatorHeader" /* 6980 */;
-import GameOrganizationsConstants from "GameOrganizationsConstants" /* 21024 */;
-import NoLinkableGameOrganizationsScreenDefault from "NoLinkableGameOrganizationsScreen" /* 21028 */;
-import getInitialChannelLinkChoicesDefault from "getInitialChannelLinkChoices" /* 21031 */;
+import NavigatorHeader from "NavigatorHeader" /* 6952 */;
+import GameOrganizationsConstants from "GameOrganizationsConstants" /* 20983 */;
+import NoLinkableGameOrganizationsScreenDefault from "NoLinkableGameOrganizationsScreen" /* 20987 */;
+import getInitialChannelLinkChoicesDefault from "getInitialChannelLinkChoices" /* 20990 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import LinkGameOrganizationModalConstants from "LinkGameOrganizationModalConstants" /* 21027 */;
+import LinkGameOrganizationModalConstants from "LinkGameOrganizationModalConstants" /* 20986 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
 let metroRequire;
 function NoLinkableGameOrganizationsModal(game) {
   game = game.game;
-  let obj = game(7464);
+  let obj = game(7436);
   const items = [game];
   const navigatorScreens = obj.useNavigatorScreens(() => {
     let obj3;
@@ -38,7 +38,7 @@ function NoLinkableGameOrganizationsModal(game) {
     obj3 = NavigatorHeader;
     return obj;
   }, items);
-  return jsx(game(12335).Modal, { screens: navigatorScreens, initialRouteName: constants.NO_ORGANIZATIONS });
+  return jsx(game(12462).Modal, { screens: navigatorScreens, initialRouteName: constants.NO_ORGANIZATIONS });
 }
 function LinkGameOrganizationStepModal(game) {
   let closure_3;

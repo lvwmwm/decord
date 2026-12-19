@@ -1,12 +1,12 @@
-// Module ID: 15028
-// Function ID: 15029
+// Module ID: 15097
+// Function ID: 15098
 // Name: useShopGiftIconTrinketAnimationUrl
-// Dependencies: [10527, 9743, 2161, 2]
+// Dependencies: [10500, 9715, 2161, 2]
 // Exports: useShopGiftIconTrinketAnimationUrl
 
-// Module 15028 (useShopGiftIconTrinketAnimationUrl)
-import MarketingSurfaceType from "MarketingSurfaceType" /* 9743 */;
-import usePromotionMarketingSurface from "usePromotionMarketingSurface" /* 10527 */;
+// Module 15097 (useShopGiftIconTrinketAnimationUrl)
+import MarketingSurfaceType from "MarketingSurfaceType" /* 9715 */;
+import usePromotionMarketingSurface from "usePromotionMarketingSurface" /* 10500 */;
 import size from "module_2" /* 2 */;
 
 let tmp;

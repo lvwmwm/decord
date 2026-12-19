@@ -1,14 +1,14 @@
-// Module ID: 19461
-// Function ID: 19462
+// Module ID: 19418
+// Function ID: 19419
 // Name: openConjurePublishReview
-// Dependencies: [5481, 7925, 12599, 19462, 2]
+// Dependencies: [5453, 7897, 12683, 19419, 2]
 // Exports: openConjurePublishChanges, openConjurePublishReview
 
-// Module 19461 (openConjurePublishReview)
-import conjurePublishReview from "conjurePublishReview" /* 12599 */;
-import showConjurePublishSheetDefault from "showConjurePublishSheet" /* 19462 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5481 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7925 */;
+// Module 19418 (openConjurePublishReview)
+import conjurePublishReview from "conjurePublishReview" /* 12683 */;
+import showConjurePublishSheetDefault from "showConjurePublishSheet" /* 19419 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5453 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7897 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/publish/openConjurePublishReview.native.tsx");

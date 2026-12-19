@@ -1,16 +1,16 @@
-// Module ID: 20337
-// Function ID: 20338
+// Module ID: 20294
+// Function ID: 20295
 // Name: InviteActivityButton
-// Dependencies: [19, 7901, 7900, 21, 5764, 20338, 2127, 504, 12441, 5869, 11008, 1114, 2]
+// Dependencies: [19, 7873, 7872, 21, 5736, 20295, 2127, 504, 12565, 5841, 11176, 1114, 2]
 
-// Module 20337 (InviteActivityButton)
+// Module 20294 (InviteActivityButton)
 import Fragment from "Fragment" /* 21 */;
 import asyncRequire from "asyncRequire" /* 2127 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
-import getCurrentUserPresenceActivityDefault from "getCurrentUserPresenceActivity" /* 12441 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
+import getCurrentUserPresenceActivityDefault from "getCurrentUserPresenceActivity" /* 12565 */;
 import react from "react" /* 19 */;
-import LocalActivityStore from "LocalActivityStore" /* 7901 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7900 */;
+import LocalActivityStore from "LocalActivityStore" /* 7873 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7872 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -24,16 +24,16 @@ const memoResult = react.memo(function InviteActivityButton(applicationId) {
   const stateFromStores = obj.useStateFromStores(items, () => getCurrentUserPresenceActivityDefault(LocalActivityStore, SelfPresenceStore, applicationId), items1);
   let tmp4 = null;
   if (null != stateFromStores) {
-    const Button = tmp(5869).Button;
+    const Button = tmp(5841).Button;
     const intl = tmp(1114).intl;
     const intl2 = tmp(1114).intl;
     tmp4 = <Button onPress={function onPress() {
       const openLazy = ActionSheetActionCreatorsDefault.openLazy;
       ActionSheetActionCreatorsDefault;
       const obj = { activity: stateFromStores };
-      const tmp2 = asyncRequire(20338, dependencyMap.paths);
+      const tmp2 = asyncRequire(20295, dependencyMap.paths);
       openLazy(tmp2, "ActivityInviteSheet-" + stateFromStores.session_id, obj);
-    }} icon={stateFromStores(11008)} text={intl.string(tmp(1114).t["OzOM/q"])} accessibilityLabel={intl2.string(tmp(1114).t["OzOM/q"])} variant="secondary-overlay" size="sm" shrink maxFontSizeMultiplier={1} />;
+    }} icon={stateFromStores(11176)} text={intl.string(tmp(1114).t["OzOM/q"])} accessibilityLabel={intl2.string(tmp(1114).t["OzOM/q"])} variant="secondary-overlay" size="sm" shrink maxFontSizeMultiplier={1} />;
   }
   return tmp4;
 });

@@ -1,19 +1,18 @@
-// Module ID: 21324
-// Function ID: 21325
+// Module ID: 21283
+// Function ID: 21284
 // Name: RequestToStreamManager
-// Dependencies: [5916, 6263, 16061, 16093, 1071, 7715, 16088, 11, 16090, 12197, 2]
+// Dependencies: [5888, 6235, 16119, 16150, 1071, 7687, 11, 16147, 12350, 2]
 
-// Module 21324 (RequestToStreamManager)
+// Module 21283 (RequestToStreamManager)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import Constants from "Constants" /* 1071 */;
-import StreamActionCreatorsAll from "StreamActionCreators" /* 12197 */;
-import MobileRequestToStreamExperiment2 from "MobileRequestToStreamExperiment" /* 16088 */;
-import useStreamRequestActivities from "useStreamRequestActivities" /* 16090 */;
-import RequestToStreamConstants from "RequestToStreamConstants" /* 16093 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5916 */;
-import MessageStore from "MessageStore" /* 6263 */;
-import RequestToStreamStore from "RequestToStreamStore" /* 16061 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7715 */;
+import StreamActionCreatorsAll from "StreamActionCreators" /* 12350 */;
+import useStreamRequestActivities from "useStreamRequestActivities" /* 16147 */;
+import RequestToStreamConstants from "RequestToStreamConstants" /* 16150 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5888 */;
+import MessageStore from "MessageStore" /* 6235 */;
+import RequestToStreamStore from "RequestToStreamStore" /* 16119 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;
 import size from "module_2" /* 2 */;
 
 let closure_7 = RequestToStreamConstants.STREAM_REQUEST_AUTO_WATCH_MAX_AGE;
@@ -33,13 +32,6 @@ class RequestToStreamManager extends AutomaticLifecycleManager {
           if (null == pendingRequestForUser) {
             return 0;
           } else {
-            if (null != channelId.guildId) {
-              const MobileRequestToStreamExperiment = MobileRequestToStreamExperiment2.MobileRequestToStreamExperiment;
-              const obj = { guildId: channelId.guildId, location: "RequestToStreamManager" };
-              if (!MobileRequestToStreamExperiment.getConfig(obj, { autoTrackExposure: false }).enabled) {
-                return 0;
-              }
-            }
             const message = MessageStore.getMessage(tmp.channelId, pendingRequestForUser);
             let type;
             if (message != null) {
@@ -52,8 +44,8 @@ class RequestToStreamManager extends AutomaticLifecycleManager {
               return 0;
             } else {
               const _Date = Date;
-              const obj4 = SnowflakeUtilsDefault;
-              const extractTimestampResult = obj4.extractTimestamp(pendingRequestForUser);
+              const obj3 = SnowflakeUtilsDefault;
+              const extractTimestampResult = obj3.extractTimestamp(pendingRequestForUser);
               if (extractTimestampResult < Date.now() - closure_7) {
                 return 0;
               } else {
@@ -63,8 +55,8 @@ class RequestToStreamManager extends AutomaticLifecycleManager {
                   id = application.id;
                 }
                 if (null != id) {
-                  const obj2 = useStreamRequestActivities;
-                  const streamRequestActivities = obj2.getStreamRequestActivities(tmp.userId, tmp.guildId);
+                  const obj = useStreamRequestActivities;
+                  const streamRequestActivities = obj.getStreamRequestActivities(tmp.userId, tmp.guildId);
                   if (null == streamRequestActivities.find((application_id) => application_id.application_id === id)) {
                     return 0;
                   }
@@ -73,8 +65,8 @@ class RequestToStreamManager extends AutomaticLifecycleManager {
                 if (null == streamForUser) {
                   return 0;
                 } else {
-                  const obj3 = StreamActionCreatorsAll;
-                  obj3.watchStream(streamForUser, { forceMultiple: true, noFocus: true });
+                  const obj2 = StreamActionCreatorsAll;
+                  obj2.watchStream(streamForUser, { forceMultiple: true, noFocus: true });
                 }
               }
             }

@@ -1,23 +1,23 @@
-// Module ID: 12516
-// Function ID: 12517
+// Module ID: 12601
+// Function ID: 12602
 // Name: build_overrides/BuildOverrideUtils
-// Dependencies: [5, 11949, 1382, 8127, 5763, 12517, 12518, 11133, 1379, 2]
+// Dependencies: [5, 12102, 1382, 8099, 5735, 12602, 12603, 11299, 1379, 2]
 // Exports: refreshBuildOverride, setBuildOverrideFromLink, toggleOverride
 
-// Module 12516 (build_overrides/BuildOverrideUtils)
+// Module 12601 (build_overrides/BuildOverrideUtils)
 import BuildOverrideUtils from "BuildOverrideUtils" /* 1379 */;
-import getRequestFailureMessageDefault from "getRequestFailureMessage" /* 8127 */;
-import BundleUpdaterDefault from "BundleUpdater" /* 11133 */;
-import ApplyBuildOverrideUtils from "ApplyBuildOverrideUtils" /* 12517 */;
+import getRequestFailureMessageDefault from "getRequestFailureMessage" /* 8099 */;
+import BundleUpdaterDefault from "BundleUpdater" /* 11299 */;
+import ApplyBuildOverrideUtils from "ApplyBuildOverrideUtils" /* 12602 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import BuildOverrideStore from "BuildOverrideStore" /* 11949 */;
+import BuildOverrideStore from "BuildOverrideStore" /* 12102 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5;
 
 let tmp;
-const actions_AlertActionCreatorsDefault = tmp(5763);
+const actions_AlertActionCreatorsDefault = tmp(5735);
 function showRequestFailure(title, arg1) {
   const tmp3 = getRequestFailureMessageDefault(arg1);
   let flag = null != tmp3;
@@ -51,7 +51,7 @@ let obj = function _setBuildOverride() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -100,7 +100,7 @@ let obj = function _setBuildOverride() {
             }
           }
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp33) {
         c4 = 3;
@@ -126,7 +126,7 @@ obj = function _clearBuildOverride() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c3;
@@ -177,7 +177,7 @@ obj = function _clearBuildOverride() {
             obj.show(obj8);
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp24) {
         closure_2 = tmp24;
@@ -207,7 +207,7 @@ obj = function _toggleOverride() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -252,7 +252,7 @@ obj = function _toggleOverride() {
                 if (null != id1) {
                   setBuildOverrideForBranch(id1);
                   c4 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "JSON", done: "+95" };
                 }
               }
               c3 = 1;
@@ -273,7 +273,7 @@ obj = function _toggleOverride() {
           closure_0 = value;
           if (closure_130_6("Override Error", closure_0)) {
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           } else if (400 !== closure_0.status) {
             const obj3 = closure_130_1(closure_130_2[7]);
             const result = obj3.checkForUpdateAndReload();
@@ -284,7 +284,7 @@ obj = function _toggleOverride() {
           }
         }
         c4 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       } catch (tmp29) {
         c4 = 3;
         throw tmp29;
@@ -308,7 +308,7 @@ obj = function _setBuildOverrideFromLink() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -366,7 +366,7 @@ obj = function _setBuildOverrideFromLink() {
           closure_0 = value;
           if (closure_130_6("Override Error", closure_0)) {
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           } else if (400 !== closure_0.status) {
             const obj3 = closure_130_1(closure_130_2[7]);
             const result = obj3.checkForUpdateAndReload();
@@ -377,7 +377,7 @@ obj = function _setBuildOverrideFromLink() {
           }
         }
         c4 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       } catch (tmp28) {
         c4 = 3;
         throw tmp28;

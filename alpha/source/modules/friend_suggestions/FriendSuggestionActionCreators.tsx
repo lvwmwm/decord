@@ -1,9 +1,9 @@
-// Module ID: 9930
-// Function ID: 9931
+// Module ID: 9902
+// Function ID: 9903
 // Name: FriendSuggestionActionCreators
 // Dependencies: [5, 1391, 1071, 572, 1288, 2]
 
-// Module 9930 (FriendSuggestionActionCreators)
+// Module 9902 (FriendSuggestionActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
@@ -33,7 +33,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         let c3;
@@ -105,7 +105,7 @@ let obj = {
               }
             }
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           } else if (3 === c4) {
             if (arg0 === 1) {
               c5 = 3;
@@ -136,7 +136,7 @@ let obj = {
               }
               c3 = 0;
               c5 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "+95" };
             }
           } else {
             if (4 === c4) {
@@ -160,7 +160,7 @@ let obj = {
               return obj;
             }
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp32) {
           body = tmp32;

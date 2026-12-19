@@ -1,34 +1,34 @@
-// Module ID: 16224
-// Function ID: 16225
+// Module ID: 16281
+// Function ID: 16282
 // Name: EditWishlistActionSheet
-// Dependencies: [5, 32, 19, 17, 5328, 8898, 8899, 1391, 7953, 8891, 7749, 21, 5327, 575, 1661, 5881, 1114, 504, 1636, 7762, 7789, 16042, 16194, 16127, 8905, 9006, 5336, 6046, 14119, 7119, 6956, 8201, 8887, 5855, 15204, 13812, 7091, 7043, 7807, 6071, 2]
+// Dependencies: [5, 32, 19, 17, 5300, 8870, 8871, 1391, 7925, 8863, 7721, 21, 5299, 575, 1661, 5853, 1114, 504, 1636, 7734, 7761, 16100, 16251, 16184, 8877, 8978, 5308, 6018, 14187, 7091, 6928, 8173, 8859, 5827, 15267, 13883, 7063, 7015, 7779, 6043, 2]
 // Exports: default
 
-// Module 16224 (EditWishlistActionSheet)
+// Module 16281 (EditWishlistActionSheet)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
 import _mod1661 from "module_1661" /* 1661 */;
-import timing_timing from "timing/timing" /* 5881 */;
-import DragHandle from "DragHandle" /* 6956 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7119 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 7749 */;
-import Constants from "Constants" /* 8891 */;
-import WishlistRecord from "WishlistRecord" /* 8899 */;
-import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8905 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 9006 */;
-import WishlistItemCardDefault from "WishlistItemCard" /* 14119 */;
-import WishlistUtils from "WishlistUtils" /* 16127 */;
-import WishlistVisibility2 from "WishlistVisibility" /* 16194 */;
+import timing_timing from "timing/timing" /* 5853 */;
+import DragHandle from "DragHandle" /* 6928 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7091 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 7721 */;
+import Constants from "Constants" /* 8863 */;
+import WishlistRecord from "WishlistRecord" /* 8871 */;
+import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8877 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8978 */;
+import WishlistItemCardDefault from "WishlistItemCard" /* 14187 */;
+import WishlistUtils from "WishlistUtils" /* 16184 */;
+import WishlistVisibility2 from "WishlistVisibility" /* 16251 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5328 */;
-import WishlistStore from "WishlistStore" /* 8898 */;
+import AccessibilityStore from "AccessibilityStore" /* 5300 */;
+import WishlistStore from "WishlistStore" /* 8870 */;
 import UserStore from "UserStore" /* 1391 */;
-import UserProfileStore from "UserProfileStore" /* 7953 */;
+import UserProfileStore from "UserProfileStore" /* 7925 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let c2, c4, map;
@@ -253,7 +253,7 @@ export default function EditWishlistActionSheet(wishlistId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c3;
@@ -303,7 +303,7 @@ export default function EditWishlistActionSheet(wishlistId) {
             c3 = 0;
           }
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp26) {
         if (0 === c3) {

@@ -1,17 +1,17 @@
-// Module ID: 20288
-// Function ID: 20289
+// Module ID: 20245
+// Function ID: 20246
 // Name: LaunchPadMembers
-// Dependencies: [19, 17, 5179, 5231, 21, 5327, 563, 13415, 19919, 12337, 5855, 1114, 2]
+// Dependencies: [19, 17, 5151, 5203, 21, 5299, 563, 13486, 19876, 12464, 5827, 1114, 2]
 
-// Module 20288 (LaunchPadMembers)
+// Module 20245 (LaunchPadMembers)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import intl2 from "intl" /* 1114 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5231 */;
-import createStyles from "createStyles" /* 5327 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let channel, currentlySelectedChannelId;
@@ -45,7 +45,7 @@ const memoResult = react.memo(function LaunchPadMembers() {
         }
       }
     }
-    return { channelId: "clearTimeout", type: -1353645150 };
+    return { channelId: "clearTimeout", type: true };
   });
   if ("private" === stateFromStoresObject.type) {
     tmp8 = <View style={tmp.wrapper}>{null}</View>;
@@ -57,7 +57,7 @@ const memoResult = react.memo(function LaunchPadMembers() {
     tmp8 = <View style={tmp.wrapper}>{null}</View>;
   } else {
     ({ style: tmp.emptyText, variant: "body-md/semibold", children: intl.string(intl2.t["+7wtJq"]) });
-    const Text = tmp2(5855).Text;
+    const Text = tmp2(5827).Text;
     intl = tmp2(1114).intl;
     tmp8 = <View style={tmp.emptyWrapper}>{null}</View>;
   }

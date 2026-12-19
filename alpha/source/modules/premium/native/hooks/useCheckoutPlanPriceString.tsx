@@ -1,20 +1,20 @@
-// Module ID: 14384
-// Function ID: 14385
+// Module ID: 14453
+// Function ID: 14454
 // Name: useCheckoutPlanPriceString
-// Dependencies: [19, 6119, 1382, 10255, 2]
+// Dependencies: [19, 6091, 1382, 10228, 2]
 // Exports: useCheckoutPlan, useCheckoutPlanDiscountPrices, useCheckoutPlanPriceString
 
-// Module 14384 (useCheckoutPlanPriceString)
-import NativeCheckoutStore from "NativeCheckoutStore" /* 6119 */;
-import PremiumBundledPlansUtils from "PremiumBundledPlansUtils" /* 10255 */;
+// Module 14453 (useCheckoutPlanPriceString)
+import NativeCheckoutStore from "NativeCheckoutStore" /* 6091 */;
+import PremiumBundledPlansUtils from "PremiumBundledPlansUtils" /* 10228 */;
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, dependencyMap;
 
-const f108898 = (orderRequired) => orderRequired.orderRequired;
-const f108899 = (getCheckoutContextRecord) => getCheckoutContextRecord.getCheckoutContextRecord();
+const f109174 = (orderRequired) => orderRequired.orderRequired;
+const f109175 = (getCheckoutContextRecord) => getCheckoutContextRecord.getCheckoutContextRecord();
 let react = react_mod;
 const useNativeCheckoutStore = NativeCheckoutStore.useNativeCheckoutStore;
 const result = size.fileFinishedImporting("modules/premium/native/hooks/useCheckoutPlanPriceString.tsx");
@@ -25,8 +25,8 @@ export function useCheckoutPlan(arg0) {
   let closure_2;
   let items;
   _require = arg0;
-  const tmp = useNativeCheckoutStore(f108898);
-  const tmp2 = useNativeCheckoutStore(f108899);
+  const tmp = useNativeCheckoutStore(f109174);
+  const tmp2 = useNativeCheckoutStore(f109175);
   dependencyMap = tmp2;
   const obj = require("PlatformUtils");
   const tmp3 = obj.isIOS() && tmp;
@@ -57,8 +57,8 @@ export function useCheckoutPlanDiscountPrices(productId, discountedPriceString) 
   let closure_1;
   let closure_2;
   _require = productId;
-  let tmp = useNativeCheckoutStore(f108898);
-  const tmp2 = useNativeCheckoutStore(f108899);
+  let tmp = useNativeCheckoutStore(f109174);
+  const tmp2 = useNativeCheckoutStore(f109175);
   let obj = require("PlatformUtils");
   const tmp3 = obj.isIOS() && tmp;
   react = tmp3;
@@ -121,8 +121,8 @@ export function useCheckoutPlanPriceString(productId, stateFromStores) {
     priceString = null;
   }
   _require = productId;
-  let tmp2 = useNativeCheckoutStore(f108898);
-  const tmp3 = useNativeCheckoutStore(f108899);
+  let tmp2 = useNativeCheckoutStore(f109174);
+  const tmp3 = useNativeCheckoutStore(f109175);
   dependencyMap = tmp3;
   let obj = require("PlatformUtils");
   const tmp4 = obj.isIOS() && tmp2;

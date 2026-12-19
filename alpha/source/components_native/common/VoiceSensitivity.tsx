@@ -1,26 +1,26 @@
-// Module ID: 14628
-// Function ID: 14629
+// Module ID: 14697
+// Function ID: 14698
 // Name: VoiceSensitivity
-// Dependencies: [5, 32, 19, 17, 2139, 6176, 2126, 1071, 6677, 21, 5327, 575, 5324, 1502, 504, 6684, 5552, 5336, 1114, 1189, 8348, 9033, 1382, 2]
+// Dependencies: [5, 32, 19, 17, 2139, 6148, 2126, 1071, 6649, 21, 5299, 575, 5296, 1502, 504, 6656, 5524, 5308, 1114, 1189, 8320, 9005, 1382, 2]
 // Exports: default
 
-// Module 14628 (VoiceSensitivity)
+// Module 14697 (VoiceSensitivity)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1114 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5336 */;
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5552 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 6677 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5308 */;
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5524 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 6649 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import MediaEngineStore from "MediaEngineStore" /* 2139 */;
-import SpeakingStore from "SpeakingStore" /* 6176 */;
+import SpeakingStore from "SpeakingStore" /* 6148 */;
 import AppStateStore from "AppStateStore" /* 2126 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
-import ColorUtils_mod from "ColorUtils" /* 5324 */;
+import createStyles_mod from "createStyles" /* 5299 */;
+import ColorUtils_mod from "ColorUtils" /* 5296 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2;
@@ -141,7 +141,7 @@ export default function VoiceSensitivity(auto) {
             obj = { value, done: true };
             return obj;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } else {
           try {
@@ -176,7 +176,7 @@ export default function VoiceSensitivity(auto) {
                 mediaEngine.on(_true(first[16]).MediaEngineEvent.VoiceActivity, closure_1_12);
               }
               c2 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "+95" };
             }
           } catch (tmp16) {
             c2 = 3;

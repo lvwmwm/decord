@@ -1,10 +1,10 @@
-// Module ID: 8754
-// Function ID: 8755
+// Module ID: 8726
+// Function ID: 8727
 // Name: IsolateString
 // Dependencies: [2]
 // Exports: isolate
 
-// Module 8754 (IsolateString)
+// Module 8726 (IsolateString)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/bidi/IsolateString.tsx");

@@ -1,14 +1,14 @@
-// Module ID: 10857
-// Function ID: 10858
+// Module ID: 10830
+// Function ID: 10831
 // Name: SettingsIcon
-// Dependencies: [19, 21, 575, 6050, 10858, 2]
+// Dependencies: [19, 21, 575, 6022, 10831, 2]
 // Exports: SettingsIcon
 
-// Module 10857 (SettingsIcon)
+// Module 10830 (SettingsIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6050 */;
-import AssetRegistry from "AssetRegistry" /* 10858 */;
+import BaseIconImage2 from "BaseIconImage" /* 6022 */;
+import AssetRegistry from "AssetRegistry" /* 10831 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

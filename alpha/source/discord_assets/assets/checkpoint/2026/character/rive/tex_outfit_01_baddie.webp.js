@@ -1,8 +1,8 @@
-// Module ID: 12988
-// Function ID: 12989
+// Module ID: 13060
+// Function ID: 13061
 // Dependencies: [2]
 
-// Module 12988
+// Module 13060
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_outfit_01_baddie.webp.js");

@@ -1,15 +1,15 @@
-// Module ID: 9848
-// Function ID: 9849
+// Module ID: 9820
+// Function ID: 9821
 // Name: DeveloperExperimentStore
-// Dependencies: [5191, 1391, 5754, 1408, 1407, 504, 572, 2]
+// Dependencies: [5163, 1391, 5726, 1408, 1407, 504, 572, 2]
 
-// Module 9848 (DeveloperExperimentStore)
+// Module 9820 (DeveloperExperimentStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import UserStoreUtils from "UserStoreUtils" /* 1407 */;
 import UserStoreConstants from "UserStoreConstants" /* 1408 */;
-import ExperimentConstants from "ExperimentConstants" /* 5754 */;
-import GuildStore from "GuildStore" /* 5191 */;
+import ExperimentConstants from "ExperimentConstants" /* 5726 */;
+import GuildStore from "GuildStore" /* 5163 */;
 import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
 

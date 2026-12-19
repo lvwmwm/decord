@@ -1,12 +1,12 @@
-// Module ID: 8173
-// Function ID: 8174
+// Module ID: 8145
+// Function ID: 8146
 // Name: AgeVerificationMethodAvailability
-// Dependencies: [5, 32, 19, 1404, 1382, 8174, 8175, 2]
+// Dependencies: [5, 32, 19, 1404, 1382, 8146, 8147, 2]
 // Exports: getAvailableMethodsV2, useAvailableMethodsV2
 
-// Module 8173 (AgeVerificationMethodAvailability)
+// Module 8145 (AgeVerificationMethodAvailability)
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import GoogleWalletActionCreators from "GoogleWalletActionCreators" /* 8175 */;
+import GoogleWalletActionCreators from "GoogleWalletActionCreators" /* 8147 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -15,7 +15,7 @@ import size from "module_2" /* 2 */;
 let c5, c6, method;
 
 let tmp;
-const AppStoreAgeSignalSupport = tmp(8174);
+const AppStoreAgeSignalSupport = tmp(8146);
 function filterByAvailability(arr, arg1) {
   ({ googleWallet: require, appStoreSignal: dependencyMap } = arg1);
   return arr.filter((method) => {
@@ -54,7 +54,7 @@ let obj = function _getAvailableMethodsV() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {

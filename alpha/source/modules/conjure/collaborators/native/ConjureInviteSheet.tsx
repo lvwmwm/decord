@@ -1,25 +1,25 @@
-// Module ID: 19508
-// Function ID: 19509
+// Module ID: 19465
+// Function ID: 19466
 // Name: ConjureInviteSheet
-// Dependencies: [19, 17, 1391, 21, 5327, 575, 19509, 19403, 7804, 7747, 1114, 4462, 7043, 7807, 5855, 6952, 6964, 9676, 8201, 7036, 504, 5951, 5527, 1189, 10763, 5846, 19510, 9340, 2]
+// Dependencies: [19, 17, 1391, 21, 5299, 575, 19466, 10977, 7776, 7719, 1114, 4434, 7015, 7779, 5827, 6924, 6936, 9648, 8173, 7008, 504, 5923, 5499, 1189, 10736, 5818, 19467, 9312, 2]
 // Exports: default
 
-// Module 19508 (ConjureInviteSheet)
+// Module 19465 (ConjureInviteSheet)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import _modDef4462 from "module_4462" /* 4462 */;
-import UserUtils from "UserUtils" /* 5527 */;
-import useToken from "useToken" /* 5846 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import NicknameUtils from "NicknameUtils" /* 5951 */;
-import ConjureCollaboratorRolesSheetDefault from "ConjureCollaboratorRolesSheet" /* 19403 */;
-import useConjureRoleIconColorsDefault from "useConjureRoleIconColors" /* 19510 */;
+import _modDef4434 from "module_4434" /* 4434 */;
+import UserUtils from "UserUtils" /* 5499 */;
+import useToken from "useToken" /* 5818 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import NicknameUtils from "NicknameUtils" /* 5923 */;
+import ConjureCollaboratorRolesSheetDefault from "ConjureCollaboratorRolesSheet" /* 10977 */;
+import useConjureRoleIconColorsDefault from "useConjureRoleIconColors" /* 19467 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1391 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -33,7 +33,7 @@ let obj3;
 let obj4;
 let size;
 let tmp2;
-const ShieldUserIcon2 = tmp2(9340);
+const ShieldUserIcon2 = tmp2(9312);
 function OwnerRow(guildId) {
   let currentUser;
   let items1;
@@ -54,11 +54,11 @@ function OwnerRow(guildId) {
   } else {
     const intl = tmp2(1114).intl;
     const obj4 = { name };
-    const formatToPlainStringResult = intl.formatToPlainString(_modDef4462.yKH2Ha, obj4);
+    const formatToPlainStringResult = intl.formatToPlainString(_modDef4434.yKH2Ha, obj4);
     const obj5 = { style: tmp.row, accessible: true, accessibilityLabel: items1.join(", "), children: items2 };
     items1 = [formatToPlainStringResult, , ];
     const intl2 = tmp2(1114).intl;
-    items1[1] = intl2.string(_modDef4462.pOV8et);
+    items1[1] = intl2.string(_modDef4434.pOV8et);
     items1[2] = userTag;
     const obj6 = { size: native.AvatarSizes.REFRESH_MEDIUM_32, user: stateFromStores, guildId, animate: false };
     const Avatar = tmp2(1189).Avatar;
@@ -68,7 +68,7 @@ function OwnerRow(guildId) {
     const obj9 = { variant: "body-md/medium", color: "text-strong", lineClamp: 1, children: formatToPlainStringResult };
     items3 = [metroRequire(Text_Text.Text, obj9), ];
     const obj10 = { size: "xxs", color: nativeDefault.colors.ICON_FEEDBACK_WARNING };
-    const CrownIcon = tmp2(10763).CrownIcon;
+    const CrownIcon = tmp2(10736).CrownIcon;
     items3[1] = metroRequire(CrownIcon, obj10);
     items4 = [metroImportDefault(View, obj8), ];
     const obj11 = { variant: "body-sm/normal", color: "text-subtle", lineClamp: 1, children: userTag };
@@ -164,14 +164,14 @@ export default function ConjureInviteSheet(guildId) {
   }, items);
   let obj = { header: closure_6(BottomSheetTitleHeader, obj2), children: closure_7(setRoleIds, obj3) };
   const ActionSheet = guildId(roleIds[8]).ActionSheet;
-  obj2 = { title: intl.string(require("module_4462").zUcO9c), subtitle: intl2.string(require("module_4462").OFOZdo) };
+  obj2 = { title: intl.string(require("module_4434").zUcO9c), subtitle: intl2.string(require("module_4434").OFOZdo) };
   BottomSheetTitleHeader = guildId(roleIds[9]).BottomSheetTitleHeader;
   intl = guildId(roleIds[10]).intl;
   intl2 = guildId(roleIds[10]).intl;
   obj3 = { style: tmp.body, children: items1 };
   let obj4 = { hasIcons: false, children: closure_6(TableSwitchRow, obj5) };
   const TableRowGroup = guildId(roleIds[12]).TableRowGroup;
-  obj5 = { label: intl3.string(require("module_4462").hu9tJJ), value: collaborationEnabled, onValueChange: setCollaborationEnabled };
+  obj5 = { label: intl3.string(require("module_4434").hu9tJJ), value: collaborationEnabled, onValueChange: setCollaborationEnabled };
   TableSwitchRow = guildId(roleIds[13]).TableSwitchRow;
   intl3 = guildId(roleIds[10]).intl;
   items1 = [closure_6(TableRowGroup, obj4), , ];
@@ -187,13 +187,13 @@ export default function ConjureInviteSheet(guildId) {
     let mapped;
     const obj8 = { hasIcons: true, children: closure_6(TableRow, obj9) };
     const TableRowGroup2 = tmp7(tmp3[12]).TableRowGroup;
-    obj9 = { icon: closure_6(TableRowIcon, obj10), label: intl4.string(require("module_4462").hNgDMY), arrow: true, disabled: saving, onPress: callback };
+    obj9 = { icon: closure_6(TableRowIcon, obj10), label: intl4.string(require("module_4434").hNgDMY), arrow: true, disabled: saving, onPress: callback };
     TableRow = tmp7(tmp3[15]).TableRow;
     obj10 = { IconComponent: guildId(roleIds[17]).PlusSmallIcon };
     TableRowIcon = tmp7(tmp3[16]).TableRowIcon;
     intl4 = tmp7(tmp3[10]).intl;
     const items2 = [closure_6(TableRowGroup2, obj8), ];
-    const obj11 = { title: intl5.string(require("module_4462").TWZLHf) };
+    const obj11 = { title: intl5.string(require("module_4434").TWZLHf) };
     const TableRowGroupTitle = tmp7(tmp3[12]).TableRowGroupTitle;
     intl5 = tmp7(tmp3[10]).intl;
     const items3 = [closure_6(TableRowGroupTitle, obj11), , ];
@@ -203,7 +203,7 @@ export default function ConjureInviteSheet(guildId) {
     if (showsManageServerDefault) {
       const obj13 = { style: tmp.row, children: items4 };
       items4 = [closure_6(RoleIcon, { color: null }), ];
-      const obj14 = { variant: "body-md/medium", color: "text-strong", lineClamp: 1, style: tmp.rowText, children: intl6.string(require("module_4462").Ukbq9W) };
+      const obj14 = { variant: "body-md/medium", color: "text-strong", lineClamp: 1, style: tmp.rowText, children: intl6.string(require("module_4434").Ukbq9W) };
       const Text = tmp7(tmp3[14]).Text;
       intl6 = tmp7(tmp3[10]).intl;
       items4[1] = closure_6(Text, obj14);

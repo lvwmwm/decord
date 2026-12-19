@@ -1,20 +1,20 @@
-// Module ID: 9409
-// Function ID: 9410
+// Module ID: 9381
+// Function ID: 9382
 // Name: EndEventActionSheet
-// Dependencies: [19, 17, 5184, 1071, 21, 5327, 575, 9248, 5764, 9410, 14840, 1189, 1114, 5855, 5869, 9263, 2]
+// Dependencies: [19, 17, 5156, 1071, 21, 5299, 575, 9220, 5736, 9382, 14909, 1189, 1114, 5827, 5841, 9235, 2]
 // Exports: default
 
-// Module 9409 (EndEventActionSheet)
+// Module 9381 (EndEventActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5184 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
-import GuildScheduledEventsActionCreatorsDefault from "GuildScheduledEventsActionCreators" /* 9263 */;
-import CallsUtils from "CallsUtils" /* 9410 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5156 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
+import GuildScheduledEventsActionCreatorsDefault from "GuildScheduledEventsActionCreators" /* 9235 */;
+import CallsUtils from "CallsUtils" /* 9382 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -42,7 +42,7 @@ export default function EndEventActionSheet(channel) {
   let obj9;
   channel = channel.channel;
   const tmp = closure_7();
-  let obj = channel(9248);
+  let obj = channel(9220);
   const activeEvent = obj.useActiveEvent(channel.id);
   if (null == activeEvent) {
     return null;
@@ -55,18 +55,18 @@ export default function EndEventActionSheet(channel) {
     }
     let obj2 = { children: closure_6(View, obj3) };
     obj3 = { style: tmp.container, children: items };
-    const tmp7 = activeEvent(14840);
+    const tmp7 = activeEvent(14909);
     const obj4 = { style: tmp.title, accessibilityRole: "header", children: intl.string(channel(1114).t["4Ao8LC"]) };
     const LegacyText = tmp2(1189).LegacyText;
     intl = tmp2(1114).intl;
     items = [closure_5(LegacyText, obj4), , , ];
     const obj5 = { style: tmp.subtitle, variant: "body-md/medium", color: "text-default", children: intl2.string(channel(1114).t["0I0B8f"]) };
-    const Text = tmp2(5855).Text;
+    const Text = tmp2(5827).Text;
     intl2 = tmp2(1114).intl;
     items[1] = closure_5(Text, obj5);
     const obj6 = { style: tmp.cancelButtonContainer, children: closure_5(Button, obj7) };
     obj7 = { text: intl3.string(channel(1114).t.P60OAX), grow: true, onPress: handleClose };
-    Button = tmp2(5869).Button;
+    Button = tmp2(5841).Button;
     intl3 = tmp2(1114).intl;
     items[2] = closure_5(View, obj6);
     const obj8 = { style: tmp.confirmButtonContainer, children: closure_5(Button2, obj9) };
@@ -85,7 +85,7 @@ export default function EndEventActionSheet(channel) {
           }
         }
     };
-    Button2 = tmp2(5869).Button;
+    Button2 = tmp2(5841).Button;
     intl4 = tmp2(1114).intl;
     items[3] = closure_5(View, obj8);
     return closure_5(tmp7, obj2);

@@ -1,22 +1,22 @@
-// Module ID: 13724
-// Function ID: 13725
+// Module ID: 13795
+// Function ID: 13796
 // Name: GuildPowerupsCardFooter
-// Dependencies: [17, 21, 5327, 7778, 575, 5855, 7069, 1114, 2932, 13725, 13701, 10251, 2]
+// Dependencies: [17, 21, 5299, 7750, 575, 5827, 7041, 1114, 2902, 13796, 13772, 10224, 2]
 // Exports: GuildPowerupsCardFooter
 
-// Module 13724 (GuildPowerupsCardFooter)
+// Module 13795 (GuildPowerupsCardFooter)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
-import _modDef2932 from "module_2932" /* 2932 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import CircleErrorIcon2 from "CircleErrorIcon" /* 7069 */;
-import CircleCheckIcon2 from "CircleCheckIcon" /* 7778 */;
-import BoostGemIcon2 from "BoostGemIcon" /* 10251 */;
-import getGuildPowerupFormattedDateStringDefault from "getGuildPowerupFormattedDateString" /* 13701 */;
-import entitlementExpirationDateToStringDefault from "entitlementExpirationDateToString" /* 13725 */;
+import _modDef2902 from "module_2902" /* 2902 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import CircleErrorIcon2 from "CircleErrorIcon" /* 7041 */;
+import CircleCheckIcon2 from "CircleCheckIcon" /* 7750 */;
+import BoostGemIcon2 from "BoostGemIcon" /* 10224 */;
+import getGuildPowerupFormattedDateStringDefault from "getGuildPowerupFormattedDateString" /* 13772 */;
+import entitlementExpirationDateToStringDefault from "entitlementExpirationDateToString" /* 13796 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -48,7 +48,7 @@ class GuildPowerupCardFooterExpiring {
     const intl = intl2.intl;
     formatToMarkdownString = intl.formatToMarkdownString;
     obj4 = { dateString: entitlementExpirationDateToStringDefault(dateString) };
-    prop = _modDef2932["ol/ao/"];
+    prop = _modDef2902["ol/ao/"];
     items[1] = React3(Text, obj3);
     return hasOwnProperty(View, obj);
   }
@@ -69,7 +69,7 @@ class GuildPowerupCardFooterRemoving {
     const intl = intl2.intl;
     formatToPlainString = intl.formatToPlainString;
     obj4 = { dateString: getGuildPowerupFormattedDateStringDefault(removingAt) };
-    v6e2ry1 = _modDef2932["6e2ry1"];
+    v6e2ry1 = _modDef2902["6e2ry1"];
     items[1] = React3(Text, obj3);
     return hasOwnProperty(View, obj);
   }

@@ -1,10 +1,10 @@
-// Module ID: 19487
-// Function ID: 19488
+// Module ID: 19444
+// Function ID: 19445
 // Name: useConjureAuthorizePreviewWidget
-// Dependencies: [5, 32, 19, 7912, 15273, 15272, 2]
+// Dependencies: [5, 32, 19, 7884, 15336, 15335, 2]
 // Exports: default
 
-// Module 19487 (useConjureAuthorizePreviewWidget)
+// Module 19444 (useConjureAuthorizePreviewWidget)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -50,7 +50,7 @@ export default function useConjureAuthorizePreviewWidget(arg0, arg1) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -117,7 +117,7 @@ export default function useConjureAuthorizePreviewWidget(arg0, arg1) {
             return obj9;
           }
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         } catch (tmp33) {
           if (0 === pending) {
             c4 = 3;

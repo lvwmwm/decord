@@ -1,9 +1,9 @@
-// Module ID: 5518
-// Function ID: 5519
+// Module ID: 5490
+// Function ID: 5491
 // Name: SessionsStore
 // Dependencies: [502, 504, 12, 572, 2]
 
-// Module 5518 (SessionsStore)
+// Module 5490 (SessionsStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

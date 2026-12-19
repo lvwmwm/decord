@@ -1,26 +1,26 @@
-// Module ID: 8557
-// Function ID: 8558
+// Module ID: 8529
+// Function ID: 8530
 // Name: ReactionActionCreators
-// Dependencies: [5, 502, 5179, 6263, 1071, 1088, 5762, 1114, 1109, 572, 8558, 1288, 8374, 1259, 5715, 5334, 5283, 5277, 2]
+// Dependencies: [5, 502, 5151, 6235, 1071, 1088, 5734, 1114, 1109, 572, 8530, 1288, 8346, 5666, 5679, 1259, 5687, 5306, 5255, 5249, 2]
 // Exports: getReactors, playBurstReaction
 
-// Module 8557 (ReactionActionCreators)
+// Module 8529 (ReactionActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import intl4 from "intl" /* 1114 */;
-import EmojiUtils from "EmojiUtils" /* 5277 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5762 */;
-import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8374 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 8558 */;
+import EmojiUtils from "EmojiUtils" /* 5249 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5734 */;
+import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8346 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 8530 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import MessageStore from "MessageStore" /* 6263 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import MessageStore from "MessageStore" /* 6235 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
-let after, limit, me, url;
+let after, constants, getReaction, limit, me, url;
 
 let c10;
 let c9;
@@ -146,7 +146,7 @@ let obj = function _getReactors() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -249,9 +249,10 @@ obj = function _addReaction() {
       let intl2;
       let intl3;
       let nextPromise;
-      let obj11;
       let obj12;
-      let obj15;
+      let obj13;
+      let obj16;
+      let tmp;
       if (c8 === 2) {
         c8 = 3;
         throw new TypeError("Generator functions may not be called on executing generators");
@@ -262,7 +263,7 @@ obj = function _addReaction() {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -271,7 +272,6 @@ obj = function _addReaction() {
           let id;
           let MESSAGE;
           c8 = 2;
-          const tmp5 = c7;
           if (0 === c7) {
             if (arg0 === 1) {
               c8 = 3;
@@ -290,12 +290,14 @@ obj = function _addReaction() {
               }
               burst = undefined;
               isRetry = undefined;
+              getReaction = undefined;
+              constants = undefined;
               colors = undefined;
               c7 = 1;
               c8 = 1;
               return { value: "formatToPlainString", done: true };
             }
-          } else if (1 === tmp5) {
+          } else if (1 === c7) {
             if (arg0 === 1) {
               c8 = 3;
               throw value;
@@ -304,6 +306,7 @@ obj = function _addReaction() {
               let obj4 = { value, done: true };
               return obj4;
             } else {
+              let tmp51;
               burst = null != id;
               if (burst) {
                 const tmp10 = burst;
@@ -317,23 +320,40 @@ obj = function _addReaction() {
               const tmp19 = isRetry;
               if (!tmp19) {
                 if (closure_134_26(channelId, messageId, emoji, burst)) {
+                  const tmp29 = closure_134_1(closure_134_2[6]);
                   let obj5 = { title: intl.string(closure_134_0(closure_134_2[7]).t["uaUU/g"]), body: intl2.string(closure_134_0(closure_134_2[7]).t.psMorl), confirmText: intl3.string(closure_134_0(closure_134_2[7]).t["NX+WJN"]) };
-                  const show = closure_134_1(closure_134_2[6]).show;
-                  closure_134_1(closure_134_2[6]);
+                  const show = tmp29.show;
                   intl = closure_134_0(closure_134_2[7]).intl;
                   intl2 = closure_134_0(closure_134_2[7]).intl;
                   intl3 = closure_134_0(closure_134_2[7]).intl;
                   show(obj5);
                   c8 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "JSON", done: "+95" };
                 }
               }
+              getReaction = closure_134_6.getMessage(channelId, messageId);
+              if (isRetry) {
+                let isNewReaction;
+                if (id != null) {
+                  isNewReaction = id.isNewReaction;
+                }
+                tmp51 = true === isNewReaction;
+              } else {
+                tmp51 = null != getReaction;
+                if (tmp51) {
+                  let obj6 = { animated: false };
+                  getReaction = getReaction.getReaction;
+                  let merged = Object.assign(emoji);
+                  tmp51 = null == getReaction(obj6);
+                }
+              }
+              constants = tmp51;
               c7 = 2;
               c8 = 1;
-              let obj6 = { value: closure_134_24(emoji, burst), done: false };
-              return obj6;
+              let obj7 = { value: closure_134_24(emoji, burst), done: false };
+              return obj7;
             }
-          } else if (2 === tmp5) {
+          } else if (2 === c7) {
             if (arg0 === 1) {
               c8 = 3;
               throw value;
@@ -342,13 +362,13 @@ obj = function _addReaction() {
               return { value, done: true };
             } else {
               colors = value;
-              const obj8 = { burst, colors };
-              closure_134_13("MESSAGE_REACTION_ADD", channelId, messageId, emoji, obj8);
+              const obj9 = { burst, colors };
+              closure_134_13("MESSAGE_REACTION_ADD", channelId, messageId, emoji, obj9);
               c7 = 3;
               c8 = 1;
-              const obj9 = { value: obj15.unarchiveThreadIfNecessary(channelId), done: false };
-              obj15 = closure_134_1(closure_134_2[12]);
-              return obj9;
+              const obj10 = { value: obj16.unarchiveThreadIfNecessary(channelId), done: false };
+              obj16 = closure_134_1(closure_134_2[12]);
+              return obj10;
             }
           } else if (arg0 === 1) {
             c8 = 3;
@@ -358,10 +378,10 @@ obj = function _addReaction() {
             return { value, done: true };
           } else {
             const HTTP = closure_134_0(closure_134_2[11]).HTTP;
-            const request = { url: closure_134_14(obj11), query: obj12, oldFormErrors: true, rejectWithError: obj.rejectWithMigratedError() };
+            const request = { url: closure_134_14(obj12), query: obj13, oldFormErrors: true, rejectWithError: obj.rejectWithMigratedError() };
             const put = HTTP.put;
-            obj11 = { channelId, messageId, emoji, userId: "@me" };
-            obj12 = { location: MESSAGE, type: NORMAL };
+            obj12 = { channelId, messageId, emoji, userId: "@me" };
+            obj13 = { location: MESSAGE, type: NORMAL };
             let ReactionTypes = closure_134_0(closure_134_2[10]).ReactionTypes;
             if (burst) {
               NORMAL = ReactionTypes.BURST;
@@ -372,13 +392,14 @@ obj = function _addReaction() {
             obj = closure_134_0(closure_134_2[11]);
             c8 = 3;
             const putResult = put(request);
-            const obj13 = {
+            const obj14 = {
               value: nextPromise.catch((error) => {
                       let NORMAL;
+                      let isNewReaction;
                       let userId;
                       obj = { isRetry };
                       if (closure_2_12(error, () => {
-                        obj = { burst, isRetry: true };
+                        obj = { burst, isRetry: true, isNewReaction };
                         return closure_2_16(closure_1_0, closure_1_1, user, closure_1_3, obj);
                       }, obj)) {
                         let tmp11;
@@ -404,7 +425,7 @@ obj = function _addReaction() {
                           tmp11 = tmp10;
                         }
                         dispatch(obj3);
-                        const AccessibilityAnnouncer = tmp11(tmp6[15]).AccessibilityAnnouncer;
+                        const AccessibilityAnnouncer = tmp11(tmp6[17]).AccessibilityAnnouncer;
                         const announce = AccessibilityAnnouncer.announce;
                         const intl = tmp11(tmp6[7]).intl;
                         const formatToPlainString = intl.formatToPlainString;
@@ -423,14 +444,19 @@ obj = function _addReaction() {
             nextPromise = putResult.then(() => {
               let guild_id;
               let name;
-              let obj5;
+              let obj6;
+              const tmp = closure_1_8;
+              if (tmp) {
+                obj = closure_0(user[13]);
+                obj.fireSurveyAction(closure_0(user[14]).SurveyActionTypes.REACTION_ADDED);
+              }
               if ("Message Shortcut" === closure_1_3) {
                 const channel = burst.getChannel(channelId);
-                const obj2 = { channel_id: channelId, guild_id, original_message_id: messageId, emoji_id: name, action: "react" };
+                const obj3 = { channel_id: channelId, guild_id, original_message_id: messageId, emoji_id: name, action: "react" };
                 guild_id = undefined;
-                const track = closure_1(user[13]).track;
+                const track = closure_1(user[15]).track;
                 const MESSAGE_SHORTCUT_ACTION_SENT = constants.MESSAGE_SHORTCUT_ACTION_SENT;
-                closure_1(user[13]);
+                closure_1(user[15]);
                 if (channel != null) {
                   guild_id = channel.guild_id;
                 }
@@ -439,40 +465,40 @@ obj = function _addReaction() {
                   name = user.name;
                 }
                 let guild_id1;
-                const collectGuildAnalyticsMetadata = closure_0(user[14]).collectGuildAnalyticsMetadata;
-                closure_0(user[14]);
+                const collectGuildAnalyticsMetadata = closure_0(user[16]).collectGuildAnalyticsMetadata;
+                closure_0(user[16]);
                 if (channel != null) {
                   guild_id1 = channel.guild_id;
                 }
                 const merged = Object.assign(collectGuildAnalyticsMetadata(guild_id1));
-                obj = closure_0(user[14]);
-                const merged1 = Object.assign(obj.collectChannelAnalyticsMetadata(channel));
-                track(MESSAGE_SHORTCUT_ACTION_SENT, obj2);
+                const obj2 = closure_0(user[16]);
+                const merged1 = Object.assign(obj2.collectChannelAnalyticsMetadata(channel));
+                track(MESSAGE_SHORTCUT_ACTION_SENT, obj3);
               }
-              const AccessibilityAnnouncer = closure_0(user[15]).AccessibilityAnnouncer;
+              const AccessibilityAnnouncer = closure_0(user[17]).AccessibilityAnnouncer;
               const announce = AccessibilityAnnouncer.announce;
               const intl = closure_0(user[7]).intl;
               const formatToPlainString = intl.formatToPlainString;
               const t = closure_0(user[7]).t;
               if (closure_1_5) {
-                const obj3 = { name: user.name };
-                announce(formatToPlainString(t["RJlG+R"], obj3));
-                const obj4 = { channelId, messageId, emoji: obj5 };
-                obj5 = { animated: false };
-                const triggerFullscreenAnimation = closure_1(user[16]).triggerFullscreenAnimation;
-                closure_1(user[16]);
+                const obj4 = { name: user.name };
+                announce(formatToPlainString(t["RJlG+R"], obj4));
+                const obj5 = { channelId, messageId, emoji: obj6 };
+                obj6 = { animated: false };
+                const triggerFullscreenAnimation = closure_1(user[18]).triggerFullscreenAnimation;
+                closure_1(user[18]);
                 const merged2 = Object.assign(user);
-                const result = triggerFullscreenAnimation(obj4);
+                const result = triggerFullscreenAnimation(obj5);
               } else {
-                const obj6 = { name: user.name };
-                announce(formatToPlainString(t.ol4acF, obj6));
+                const obj7 = { name: user.name };
+                announce(formatToPlainString(t.ol4acF, obj7));
               }
             });
-            return obj13;
+            return obj14;
           }
-        } catch (tmp53) {
+        } catch (tmp65) {
           c8 = 3;
-          throw tmp53;
+          throw tmp65;
         }
       }
     })();
@@ -503,7 +529,7 @@ obj = function _removeAllReactions() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -548,7 +574,7 @@ obj = function _removeAllReactions() {
               closure_2_12(error, () => closure_2_18(closure_1_0, closure_1_1, { isRetry: true }), obj);
             });
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp8) {
           c6 = 3;
@@ -582,7 +608,7 @@ obj = function _removeEmojiReactions() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -634,7 +660,7 @@ obj = function _removeEmojiReactions() {
               closure_2_12(error, () => closure_2_20(closure_1_0, closure_1_1, closure_1_2, { isRetry: true }), obj);
             });
             c7 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp24) {
           c7 = 3;
@@ -691,7 +717,7 @@ obj = function _removeReaction() {
         if (burst != null) {
           burst = burst.burst;
         }
-        const AccessibilityAnnouncer = channelId(user[15]).AccessibilityAnnouncer;
+        const AccessibilityAnnouncer = channelId(user[17]).AccessibilityAnnouncer;
         const announce = AccessibilityAnnouncer.announce;
         const intl = channelId(user[7]).intl;
         const formatToPlainString = intl.formatToPlainString;
@@ -723,7 +749,7 @@ obj = function _removeReaction() {
                 let obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "+95" };
               }
             } else {
               try {
@@ -767,7 +793,7 @@ obj = function _removeReaction() {
                   if (burst != null) {
                     burst = burst.burst;
                   }
-                  const AccessibilityAnnouncer = colors(closure_2_2[15]).AccessibilityAnnouncer;
+                  const AccessibilityAnnouncer = colors(closure_2_2[17]).AccessibilityAnnouncer;
                   const announce = AccessibilityAnnouncer.announce;
                   const intl = colors(closure_2_2[7]).intl;
                   const formatToPlainString = intl.formatToPlainString;
@@ -781,7 +807,7 @@ obj = function _removeReaction() {
                   }
                 }
                 userId = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "+95" };
               } catch (tmp21) {
                 userId = 3;
                 throw tmp21;
@@ -833,7 +859,7 @@ obj = function _getOptimisticEmojiColors() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {

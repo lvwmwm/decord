@@ -1,10 +1,10 @@
-// Module ID: 5255
-// Function ID: 5256
+// Module ID: 5227
+// Function ID: 5228
 // Name: SecondaryIndexMap
-// Dependencies: [32, 5256, 2]
+// Dependencies: [32, 5228, 2]
 
-// Module 5255 (SecondaryIndexMap)
-import sortedIndexByDefault from "sortedIndexBy" /* 5256 */;
+// Module 5227 (SecondaryIndexMap)
+import sortedIndexByDefault from "sortedIndexBy" /* 5228 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

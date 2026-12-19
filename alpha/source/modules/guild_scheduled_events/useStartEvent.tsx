@@ -1,10 +1,10 @@
-// Module ID: 14845
-// Function ID: 14846
+// Module ID: 14914
+// Function ID: 14915
 // Name: useStartEvent
-// Dependencies: [5, 32, 19, 14846, 14847, 6008, 2]
+// Dependencies: [5, 32, 19, 14915, 14916, 5980, 2]
 // Exports: default
 
-// Module 14845 (useStartEvent)
+// Module 14914 (useStartEvent)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -42,7 +42,7 @@ export default function useStartEvent() {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -161,7 +161,7 @@ export default function useStartEvent() {
             }
             closure_132_0(false);
             c8 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp55) {
           closure_5 = tmp55;

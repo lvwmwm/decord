@@ -1,10 +1,10 @@
-// Module ID: 9090
-// Function ID: 9091
+// Module ID: 9062
+// Function ID: 9063
 // Name: GuildAffinitiesActionCreators
 // Dependencies: [1071, 1288, 572, 2]
 // Exports: fetchGuildAffinities
 
-// Module 9090 (GuildAffinitiesActionCreators)
+// Module 9062 (GuildAffinitiesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;

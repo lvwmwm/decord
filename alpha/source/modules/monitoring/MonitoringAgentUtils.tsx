@@ -1,10 +1,10 @@
-// Module ID: 6095
-// Function ID: 6096
+// Module ID: 6067
+// Function ID: 6068
 // Name: MonitoringAgentUtils
 // Dependencies: [1361, 2]
 // Exports: addGlobalTag, getGlobalTagsArray
 
-// Module 6095 (MonitoringAgentUtils)
+// Module 6067 (MonitoringAgentUtils)
 import DesignIds from "DesignIds" /* 1361 */;
 import size from "module_2" /* 2 */;
 

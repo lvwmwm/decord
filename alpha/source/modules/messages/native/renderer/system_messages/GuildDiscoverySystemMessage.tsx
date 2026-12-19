@@ -1,14 +1,14 @@
-// Module ID: 8632
-// Function ID: 8633
+// Module ID: 8604
+// Function ID: 8605
 // Name: GuildDiscoverySystemMessage
-// Dependencies: [5179, 5191, 1114, 8576, 2]
+// Dependencies: [5151, 5163, 1114, 8548, 2]
 // Exports: createGuildDiscoveryDisqualifiedSystemMessage, createGuildDiscoveryGracePeriodFinalWarningSystemMessage, createGuildDiscoveryGracePeriodInitialWarningSystemMessage, createGuildDiscoveryRequalifiedSystemMessage
 
-// Module 8632 (GuildDiscoverySystemMessage)
+// Module 8604 (GuildDiscoverySystemMessage)
 import intl3 from "intl" /* 1114 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8576 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import GuildStore from "GuildStore" /* 5191 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8548 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import GuildStore from "GuildStore" /* 5163 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/GuildDiscoverySystemMessage.tsx");

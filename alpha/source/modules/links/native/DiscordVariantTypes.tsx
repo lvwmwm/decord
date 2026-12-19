@@ -1,9 +1,9 @@
-// Module ID: 18995
-// Function ID: 18996
+// Module ID: 19052
+// Function ID: 19053
 // Name: DiscordVariantTypes
 // Dependencies: [575, 2]
 
-// Module 18995 (DiscordVariantTypes)
+// Module 19052 (DiscordVariantTypes)
 import nativeDefault from "native" /* 575 */;
 import size from "module_2" /* 2 */;
 

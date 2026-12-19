@@ -1,13 +1,13 @@
-// Module ID: 20583
-// Function ID: 20584
+// Module ID: 20540
+// Function ID: 20541
 // Name: AutomodRemovedContentManager
-// Dependencies: [6263, 5231, 20584, 7715, 2]
+// Dependencies: [6235, 5203, 20541, 7687, 2]
 
-// Module 20583 (AutomodRemovedContentManager)
-import AutomodRemovedContentActionCreators from "AutomodRemovedContentActionCreators" /* 20584 */;
-import MessageStore from "MessageStore" /* 6263 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5231 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7715 */;
+// Module 20540 (AutomodRemovedContentManager)
+import AutomodRemovedContentActionCreators from "AutomodRemovedContentActionCreators" /* 20541 */;
+import MessageStore from "MessageStore" /* 6235 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;
 import size from "module_2" /* 2 */;
 
 function handleAutomodContentDeleted(message) {

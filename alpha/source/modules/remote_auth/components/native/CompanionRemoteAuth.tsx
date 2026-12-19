@@ -1,17 +1,17 @@
-// Module ID: 18532
-// Function ID: 18533
+// Module ID: 18589
+// Function ID: 18590
 // Name: CompanionRemoteAuth
-// Dependencies: [19, 17, 1071, 21, 5327, 18533, 6797, 5855, 1114, 5869, 1189, 5527, 1508, 6645, 1259, 18534, 18538, 5763, 7442, 2]
+// Dependencies: [19, 17, 1071, 21, 5299, 18590, 6769, 5827, 1114, 5841, 1189, 5499, 1508, 6617, 1259, 18591, 18595, 5735, 7414, 2]
 // Exports: CompanionRemoteAuth
 
-// Module 18532 (CompanionRemoteAuth)
+// Module 18589 (CompanionRemoteAuth)
 import react_native from "react-native" /* 17 */;
 import intl7 from "intl" /* 1114 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5763 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5735 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let navigation;

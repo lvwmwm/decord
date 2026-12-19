@@ -1,9 +1,9 @@
-// Module ID: 13214
-// Function ID: 13215
+// Module ID: 13285
+// Function ID: 13286
 // Name: ChatInputConstants
 // Dependencies: [1189, 2]
 
-// Module 13214 (ChatInputConstants)
+// Module 13285 (ChatInputConstants)
 import native from "native" /* 1189 */;
 import size from "module_2" /* 2 */;
 

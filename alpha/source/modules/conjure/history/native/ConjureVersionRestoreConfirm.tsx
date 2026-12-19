@@ -1,14 +1,14 @@
-// Module ID: 19333
-// Function ID: 19334
+// Module ID: 11110
+// Function ID: 11111
 // Name: ConjureVersionRestoreConfirm
-// Dependencies: [32, 19, 21, 5781, 1114, 4462, 7043, 6951, 5777, 2]
+// Dependencies: [32, 19, 21, 5753, 1114, 4434, 7015, 6923, 5749, 2]
 // Exports: confirmRestoreVersion
 
-// Module 19333 (ConjureVersionRestoreConfirm)
+// Module 11110 (ConjureVersionRestoreConfirm)
 import intl7 from "intl" /* 1114 */;
-import _modDef4462 from "module_4462" /* 4462 */;
-import useAlertStore from "useAlertStore" /* 5777 */;
-import AlertModal2 from "AlertModal" /* 5781 */;
+import _modDef4434 from "module_4434" /* 4434 */;
+import useAlertStore from "useAlertStore" /* 5749 */;
+import AlertModal2 from "AlertModal" /* 5753 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -35,16 +35,16 @@ function ConjureVersionRestoreAlert(matchingBackup) {
   const onConfirm = matchingBackup.onConfirm;
   first = undefined;
   [first, tmp3] = react.useState(false);
-  const obj = { title: intl.string(_modDef4462.NDY6Zv), content: intl2.string(_modDef4462.z2x5zj), extraContent: tmp4Result, actions: metroImportDefault(metroRequire, obj4) };
+  const obj = { title: intl.string(_modDef4434.NDY6Zv), content: intl2.string(_modDef4434.z2x5zj), extraContent: tmp4Result, actions: metroImportDefault(metroRequire, obj4) };
   const AlertModal = AlertModal2.AlertModal;
   intl = intl7.intl;
   intl2 = intl7.intl;
   tmp4Result = undefined;
   if (null != matchingBackup) {
     const obj2 = { hasIcons: false, children: hasOwnProperty(TableCheckboxRow, obj3) };
-    const TableRowGroup = tmp5(7043).TableRowGroup;
-    obj3 = { label: intl3.string(_modDef4462["+/pFME"]), subLabel: intl4.string(_modDef4462["+I112y"]), checked: first, onPress: tmp3 };
-    TableCheckboxRow = tmp5(6951).TableCheckboxRow;
+    const TableRowGroup = tmp5(7015).TableRowGroup;
+    obj3 = { label: intl3.string(_modDef4434["+/pFME"]), subLabel: intl4.string(_modDef4434["+I112y"]), checked: first, onPress: tmp3 };
+    TableCheckboxRow = tmp5(6923).TableCheckboxRow;
     intl3 = tmp5(1114).intl;
     intl4 = tmp5(1114).intl;
     tmp4Result = tmp4(TableRowGroup, obj2);
@@ -52,7 +52,7 @@ function ConjureVersionRestoreAlert(matchingBackup) {
   obj4 = { children: items };
   const obj5 = {
     variant: "primary",
-    text: intl5.string(_modDef4462.K3Q49G),
+    text: intl5.string(_modDef4434.K3Q49G),
     onPress() {
       let tmp2 = null;
       const tmp = onConfirm;
@@ -65,11 +65,11 @@ function ConjureVersionRestoreAlert(matchingBackup) {
       return tmp(tmp2);
     }
   };
-  const AlertActionButton = tmp5(5781).AlertActionButton;
+  const AlertActionButton = tmp5(5753).AlertActionButton;
   intl5 = tmp5(1114).intl;
   items = [hasOwnProperty(AlertActionButton, obj5), ];
   const obj6 = { variant: "secondary", text: intl6.string(intl7.t["ETE/oC"]) };
-  const AlertActionButton2 = tmp5(5781).AlertActionButton;
+  const AlertActionButton2 = tmp5(5753).AlertActionButton;
   intl6 = tmp5(1114).intl;
   items[1] = hasOwnProperty(AlertActionButton2, obj6);
   return hasOwnProperty(AlertModal, obj);

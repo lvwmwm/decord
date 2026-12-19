@@ -1,9 +1,9 @@
-// Module ID: 9357
-// Function ID: 9358
+// Module ID: 9329
+// Function ID: 9330
 // Name: GuildSettingsStore
-// Dependencies: [5192, 9326, 5182, 5197, 8092, 1410, 5191, 1391, 1071, 9358, 8660, 11, 9359, 1288, 572, 9360, 5200, 9361, 2177, 9362, 504, 12, 510, 2]
+// Dependencies: [5164, 9298, 5154, 5169, 8064, 1410, 5163, 1391, 1071, 9330, 8632, 11, 9331, 1288, 572, 9332, 5172, 9333, 2177, 9334, 504, 12, 510, 2]
 
-// Module 9357 (GuildSettingsStore)
+// Module 9329 (GuildSettingsStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
@@ -11,22 +11,22 @@ import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import _modDef2177 from "module_2177" /* 2177 */;
-import ChannelRecord from "ChannelRecord" /* 5182 */;
-import PlainRecord from "PlainRecord" /* 5192 */;
-import GuildRecord from "GuildRecord" /* 5197 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5200 */;
-import GlobalDiscoveryServersConstants from "GlobalDiscoveryServersConstants" /* 9358 */;
-import GuildSettingsServerTagUtils from "GuildSettingsServerTagUtils" /* 9359 */;
-import GuildSettingsVanityURLActionCreators from "GuildSettingsVanityURLActionCreators" /* 9360 */;
-import getDefaultGuildSettingsSection from "getDefaultGuildSettingsSection" /* 9361 */;
-import GuildSettingsFetchActionCreators from "GuildSettingsFetchActionCreators" /* 9362 */;
-import GuildProfileStore from "GuildProfileStore" /* 9326 */;
-import InviteRecord from "InviteRecord" /* 8092 */;
+import ChannelRecord from "ChannelRecord" /* 5154 */;
+import PlainRecord from "PlainRecord" /* 5164 */;
+import GuildRecord from "GuildRecord" /* 5169 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5172 */;
+import GlobalDiscoveryServersConstants from "GlobalDiscoveryServersConstants" /* 9330 */;
+import GuildSettingsServerTagUtils from "GuildSettingsServerTagUtils" /* 9331 */;
+import GuildSettingsVanityURLActionCreators from "GuildSettingsVanityURLActionCreators" /* 9332 */;
+import getDefaultGuildSettingsSection from "getDefaultGuildSettingsSection" /* 9333 */;
+import GuildSettingsFetchActionCreators from "GuildSettingsFetchActionCreators" /* 9334 */;
+import GuildProfileStore from "GuildProfileStore" /* 9298 */;
+import InviteRecord from "InviteRecord" /* 8064 */;
 import UserRecord from "UserRecord" /* 1410 */;
-import GuildStore from "GuildStore" /* 5191 */;
+import GuildStore from "GuildStore" /* 5163 */;
 import UserStore from "UserStore" /* 1391 */;
 import Constants from "Constants" /* 1071 */;
-import PublicGuildsConstants from "PublicGuildsConstants" /* 8660 */;
+import PublicGuildsConstants from "PublicGuildsConstants" /* 8632 */;
 import size from "module_2" /* 2 */;
 
 let c11, c12, closure_56, closure_9, defaultGuildSettingsSection, map;

@@ -1,15 +1,15 @@
-// Module ID: 10017
-// Function ID: 10018
+// Module ID: 9989
+// Function ID: 9990
 // Name: useRefocusOrLaunchActivity
-// Dependencies: [5, 19, 5508, 5178, 5509, 7763, 504, 10018, 10029, 12452, 2]
+// Dependencies: [5, 19, 5480, 5150, 5481, 7735, 504, 9990, 10001, 11034, 2]
 // Exports: default
 
-// Module 10017 (useRefocusOrLaunchActivity)
-import FramesConstants from "FramesConstants" /* 5509 */;
+// Module 9989 (useRefocusOrLaunchActivity)
+import FramesConstants from "FramesConstants" /* 5481 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import FramesStore from "FramesStore" /* 5508 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5178 */;
+import FramesStore from "FramesStore" /* 5480 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5150 */;
 import size from "module_2" /* 2 */;
 
 let c4;
@@ -45,7 +45,7 @@ export default function useRefocusOrLaunchActivity(applicationId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c3;
@@ -113,7 +113,7 @@ export default function useRefocusOrLaunchActivity(applicationId) {
           }
         }
         c4 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       } catch (tmp22) {
         runBeforeLaunchAttempt = tmp22;
         if (0 === c3) {

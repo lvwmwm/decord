@@ -1,17 +1,17 @@
-// Module ID: 21132
-// Function ID: 21133
+// Module ID: 21091
+// Function ID: 21092
 // Name: EligibilityActionSheet
-// Dependencies: [19, 1071, 21, 5327, 5764, 9356, 8369, 21133, 7748, 5855, 1114, 21137, 2]
+// Dependencies: [19, 1071, 21, 5299, 5736, 9328, 8341, 21092, 7720, 5827, 1114, 21096, 2]
 // Exports: default
 
-// Module 21132 (EligibilityActionSheet)
+// Module 21091 (EligibilityActionSheet)
 import Constants from "Constants" /* 1071 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
-import useCreatorMonetizationEligibilityItemsDefault from "useCreatorMonetizationEligibilityItems" /* 21133 */;
-import EligibilityChecklistDefault from "EligibilityChecklist" /* 21137 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
+import useCreatorMonetizationEligibilityItemsDefault from "useCreatorMonetizationEligibilityItems" /* 21092 */;
+import EligibilityChecklistDefault from "EligibilityChecklist" /* 21096 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -54,9 +54,9 @@ export default function EligibilityActionSheet(onRequireModeratorMFAClick) {
   }, items);
   let obj = { startExpanded: true, children: items1 };
   const tmp3 = useCreatorMonetizationEligibilityItemsDefault(eligibility, memo);
-  const BottomSheet = onRequireModeratorMFAClick(7748).BottomSheet;
+  const BottomSheet = onRequireModeratorMFAClick(7720).BottomSheet;
   let obj2 = { style: tmp.title, variant: "heading-lg/semibold", color: "mobile-text-heading-primary", children: intl.string(onRequireModeratorMFAClick(1114).t["3s47iN"]) };
-  const Heading = onRequireModeratorMFAClick(5855).Heading;
+  const Heading = onRequireModeratorMFAClick(5827).Heading;
   intl = onRequireModeratorMFAClick(1114).intl;
   items1 = [closure_5(Heading, obj2), ];
   let obj3 = { style: tmp.container, items: tmp3 };

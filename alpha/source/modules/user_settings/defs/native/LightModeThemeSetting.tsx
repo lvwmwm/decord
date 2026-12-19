@@ -1,17 +1,17 @@
-// Module ID: 17739
-// Function ID: 17740
+// Module ID: 17796
+// Function ID: 17797
 // Name: LightModeThemeSetting
-// Dependencies: [1194, 1197, 8586, 1071, 504, 11993, 1114, 17740, 17741, 2]
+// Dependencies: [1194, 1197, 8558, 1071, 504, 12146, 1114, 17797, 17798, 2]
 
-// Module 17739 (LightModeThemeSetting)
+// Module 17796 (LightModeThemeSetting)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import ThemeConstants from "ThemeConstants" /* 1197 */;
-import SettingsConstants from "SettingsConstants" /* 8586 */;
-import useSyncedModeThemeName from "useSyncedModeThemeName" /* 17740 */;
+import SettingsConstants from "SettingsConstants" /* 8558 */;
+import useSyncedModeThemeName from "useSyncedModeThemeName" /* 17797 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
-import SettingBuilders from "SettingBuilders" /* 11993 */;
+import SettingBuilders from "SettingBuilders" /* 12146 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

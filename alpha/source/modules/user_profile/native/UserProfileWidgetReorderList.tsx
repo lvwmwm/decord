@@ -1,14 +1,14 @@
-// Module ID: 15193
-// Function ID: 15194
+// Module ID: 15256
+// Function ID: 15257
 // Name: UserProfileWidgetReorderList
-// Dependencies: [19, 17, 21, 5327, 15194, 1661, 5881, 6791, 7119, 7440, 15195, 2]
+// Dependencies: [19, 17, 21, 5299, 15257, 1661, 5853, 6763, 7091, 7412, 15258, 2]
 // Exports: default
 
-// Module 15193 (UserProfileWidgetReorderList)
+// Module 15256 (UserProfileWidgetReorderList)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let closure_0, everyResult, merged, obj1, value1;
@@ -175,7 +175,7 @@ let closure_15 = react.memo(function ReorderableListItem(id) {
   const items5 = [id, gap, heights];
   const callback = react.useCallback(UserProfileWidgetReorderListTsx3, items2);
   const callback1 = obj.useCallback(UserProfileWidgetReorderListTsx4, items5);
-  const tmp15 = heights(15194)({ id, index, count, axes: "y", liftScale: 1.03, orderShared, isAnyDragActive, scrollRef, scrollOffset, autoScrollSpeed, getOffsetForSlot: callback, getSlotForPosition: callback1, getMovedAnnouncement, onMove });
+  const tmp15 = heights(15257)({ id, index, count, axes: "y", liftScale: 1.03, orderShared, isAnyDragActive, scrollRef, scrollOffset, autoScrollSpeed, getOffsetForSlot: callback, getSlotForPosition: callback1, getMovedAnnouncement, onMove });
   ({ isDragging, isDropping, positionY } = tmp15);
   ({ holdGesture, handleGesture, scale, accessibilityActions, onAccessibilityAction } = tmp15);
   const items6 = [closure_11, orderShared, id, tmp2, heights, gap];
@@ -205,8 +205,8 @@ let closure_15 = react.memo(function ReorderableListItem(id) {
   UserProfileWidgetReorderListTsx5.__initData = tmp18;
   const items8 = [closure_12, isDragging, positionY, isDropping, , ];
   const useAnimatedReaction = tmp17.useAnimatedReaction;
-  items8[4] = id(5881).withTiming;
-  items8[5] = id(6791).timingStandard;
+  items8[4] = id(5853).withTiming;
+  items8[5] = id(6763).timingStandard;
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -299,7 +299,7 @@ let closure_15 = react.memo(function ReorderableListItem(id) {
     UserProfileWidgetReorderListTsx8.__initData = tmp;
     heights.modify(UserProfileWidgetReorderListTsx8);
   }, items12);
-  const GestureDetector = tmp16(7119).GestureDetector;
+  const GestureDetector = tmp16(7091).GestureDetector;
   const obj3 = { accessible: true, accessibilityActions, onAccessibilityAction, style: items13, children: null };
   items13 = [tmp.item, animatedStyle];
   ({ onLayout: callback2, children: renderItem(id, handleGesture) });

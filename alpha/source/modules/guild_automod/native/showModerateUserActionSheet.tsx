@@ -1,17 +1,17 @@
-// Module ID: 12749
-// Function ID: 12750
+// Module ID: 12823
+// Function ID: 12824
 // Name: showModerateUserActionSheet
-// Dependencies: [5764, 12750, 2127, 2]
+// Dependencies: [5736, 12824, 2127, 2]
 // Exports: default
 
-// Module 12749 (showModerateUserActionSheet)
+// Module 12823 (showModerateUserActionSheet)
 import asyncRequire from "asyncRequire" /* 2127 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_automod/native/showModerateUserActionSheet.tsx");
 
 export default function showModerateUserActionSheet(arg0) {
   const obj = ActionSheetActionCreatorsDefault;
-  obj.openLazy(asyncRequire(12750, dependencyMap.paths), "ModerateUserActionSheet", arg0);
+  obj.openLazy(asyncRequire(12824, dependencyMap.paths), "ModerateUserActionSheet", arg0);
 };

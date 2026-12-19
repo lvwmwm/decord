@@ -1,12 +1,12 @@
-// Module ID: 5513
-// Function ID: 5514
+// Module ID: 5485
+// Function ID: 5486
 // Name: TestModeStore
-// Dependencies: [1195, 1234, 2171, 504, 5155, 572, 2]
+// Dependencies: [1195, 1234, 2171, 504, 5127, 572, 2]
 
-// Module 5513 (TestModeStore)
+// Module 5485 (TestModeStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import UserSettings from "UserSettings" /* 5155 */;
+import UserSettings from "UserSettings" /* 5127 */;
 import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1195 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import LibraryApplicationStore from "LibraryApplicationStore" /* 2171 */;

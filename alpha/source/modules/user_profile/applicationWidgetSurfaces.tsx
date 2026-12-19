@@ -1,12 +1,12 @@
-// Module ID: 10976
-// Function ID: 10977
+// Module ID: 10968
+// Function ID: 10969
 // Name: applicationWidgetSurfaces
-// Dependencies: [10977, 10978, 2]
+// Dependencies: [10969, 10970, 2]
 // Exports: hasApplicationWidgetCard, isConjureContent
 
-// Module 10976 (applicationWidgetSurfaces)
-import ApplicationWidgetLayoutName from "ApplicationWidgetLayoutName" /* 10977 */;
-import ApplicationWidgetConfigSurface from "ApplicationWidgetConfigSurface" /* 10978 */;
+// Module 10968 (applicationWidgetSurfaces)
+import ApplicationWidgetLayoutName from "ApplicationWidgetLayoutName" /* 10969 */;
+import ApplicationWidgetConfigSurface from "ApplicationWidgetConfigSurface" /* 10970 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_profile/applicationWidgetSurfaces.tsx");

@@ -1,15 +1,15 @@
-// Module ID: 20903
-// Function ID: 20904
+// Module ID: 20859
+// Function ID: 20860
 // Name: useLoadGuildStickerWithCreator
-// Dependencies: [5, 32, 19, 1391, 6255, 504, 11335, 2]
+// Dependencies: [5, 32, 19, 1391, 6227, 504, 11500, 2]
 // Exports: default
 
-// Module 20903 (useLoadGuildStickerWithCreator)
+// Module 20859 (useLoadGuildStickerWithCreator)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1391 */;
-import GuildStickersStore from "GuildStickersStore" /* 6255 */;
+import GuildStickersStore from "GuildStickersStore" /* 6227 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -45,7 +45,7 @@ export default function useLoadGuildStickersWithCreator(arg0) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } else {
           let c3;
@@ -87,7 +87,7 @@ export default function useLoadGuildStickersWithCreator(arg0) {
                 c3 = 0;
               }
               c4 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "+95" };
             }
           } catch (tmp16) {
             let closure_2 = tmp16;

@@ -1,13 +1,13 @@
-// Module ID: 17298
-// Function ID: 17299
+// Module ID: 17354
+// Function ID: 17355
 // Name: ConnectionsSetting
-// Dependencies: [1071, 11993, 1114, 6060, 17272, 2]
+// Dependencies: [1071, 12146, 1114, 6032, 17328, 2]
 
-// Module 17298 (ConnectionsSetting)
+// Module 17354 (ConnectionsSetting)
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
-import LinkIcon from "LinkIcon" /* 6060 */;
-import SettingBuilders from "SettingBuilders" /* 11993 */;
+import LinkIcon from "LinkIcon" /* 6032 */;
+import SettingBuilders from "SettingBuilders" /* 12146 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

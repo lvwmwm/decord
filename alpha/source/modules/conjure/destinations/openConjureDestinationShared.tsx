@@ -1,60 +1,84 @@
-// Module ID: 10939
-// Function ID: 10940
+// Module ID: 10912
+// Function ID: 10913
 // Name: openConjureDestinationShared
-// Dependencies: [1071, 10940, 5419, 7945, 1100, 9116, 8119, 10942, 9356, 2]
-// Exports: openSharedConjureDestination, prepareConjureProfileWidgetOffer
+// Dependencies: [10913, 1071, 10914, 7929, 10919, 10921, 5391, 7917, 1100, 9088, 8091, 10922, 9328, 2]
+// Exports: openSharedConjureDestination
 
-// Module 10939 (openConjureDestinationShared)
+// Module 10912 (openConjureDestinationShared)
 import router_utils from "router_utils" /* 1100 */;
-import utils_FunctionUtils from "utils/FunctionUtils" /* 5419 */;
-import ApplicationWidgetConfigActions from "ApplicationWidgetConfigActions" /* 7945 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8119 */;
-import transitionToGuild from "transitionToGuild" /* 9116 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9356 */;
-import ConjureServerWidgetActionCreators from "ConjureServerWidgetActionCreators" /* 10940 */;
-import openFrameDefault from "openFrame" /* 10942 */;
+import utils_FunctionUtils from "utils/FunctionUtils" /* 5391 */;
+import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 7929 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8091 */;
+import transitionToGuild from "transitionToGuild" /* 9088 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9328 */;
+import openFrameDefault from "openFrame" /* 10922 */;
+import WidgetStore from "WidgetStore" /* 10913 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
-let c3;
-let closure_4;
-({ GuildSettingsSections: c3, Routes: closure_4 } = Constants);
-const result = size.fileFinishedImporting("modules/conjure/destinations/openConjureDestinationShared.tsx");
+const require = globalThis.__r;
+let _require;
 
-export function prepareConjureProfileWidgetOffer(arg0, applicationId) {
-  if (null == arg0) {
+let closure_4;
+let hasOwnProperty;
+function prepareConjureProfileWidgetOffer(guildId, applicationId) {
+  if (null == guildId) {
     if (null != applicationId) {
-      const ignoreErrors = utils_FunctionUtils.ignoreErrors;
-      utils_FunctionUtils;
-      const obj2 = ApplicationWidgetConfigActions;
-      ignoreErrors(obj2.fetchWidgetConfigs(applicationId, { force: true }));
+      let savedWidgets;
+      _require = applicationId;
+      const obj6 = WidgetStore;
+      if (WidgetStore.hasPendingChanges()) {
+        let pendingWidgets = obj6.getPendingWidgets();
+        if (pendingWidgets == null) {
+          pendingWidgets = [];
+        }
+        savedWidgets = pendingWidgets;
+      } else {
+        const obj2 = require("WidgetUtils");
+        savedWidgets = obj2.getSavedWidgets();
+      }
+      if (!savedWidgets.some((item) => {
+        const obj = UserProfileApplicationWidgetTypes;
+        return obj.isApplicationWidgetWithId(item, applicationId);
+      })) {
+        const obj4 = require("conjureCopyWidgetOffer");
+        const result = obj4.setConjureCopyWidgetOffered(applicationId, true);
+      }
+      const ignoreErrors = require("utils/FunctionUtils").ignoreErrors;
+      require("utils/FunctionUtils");
+      const obj5 = require("ApplicationWidgetConfigActions");
+      ignoreErrors(obj5.fetchWidgetConfigs(applicationId, { force: true }));
     }
   } else {
-    const obj = ConjureServerWidgetActionCreators;
+    let obj = require("ConjureServerWidgetActionCreators");
     const conjureServerProfileWidgets = obj.fetchConjureServerProfileWidgets();
   }
 }
+({ GuildSettingsSections: closure_4, Routes: hasOwnProperty } = Constants);
+let result = size.fileFinishedImporting("modules/conjure/destinations/openConjureDestinationShared.tsx");
+
+export { prepareConjureProfileWidgetOffer };
 export function openSharedConjureDestination(type, transitionToGuildFirst) {
   type = type.type;
   if ("app_channel" !== type) {
     if ("voice_channel" !== type) {
       if ("server" === type) {
-        const obj9 = transitionToGuild;
-        obj9.transitionToGuild(type.guildId);
+        const obj7 = transitionToGuild;
+        obj7.transitionToGuild(type.guildId);
         return true;
       } else if ("bot_dm" === type) {
-        const obj6 = { recipientIds: type.botUserId };
-        const obj7 = ChannelActionCreatorsDefault;
-        obj7.openPrivateChannel(obj6);
+        const obj4 = { recipientIds: type.botUserId };
+        const obj5 = ChannelActionCreatorsDefault;
+        obj5.openPrivateChannel(obj4);
         return true;
       } else if ("activity" === type) {
-        const obj8 = { applicationId: type.applicationId, channel: null };
-        const obj5 = utils_FunctionUtils;
-        obj5.ignoreErrors(openFrameDefault(obj8).launched);
+        const obj6 = { applicationId: type.applicationId, channel: null };
+        const obj3 = utils_FunctionUtils;
+        obj3.ignoreErrors(openFrameDefault(obj6).launched);
         return true;
       } else if ("automod" === type) {
-        const obj4 = GuildSettingsActionCreatorsDefault;
-        obj4.open(type.guildId, constants.GUILD_AUTOMOD);
+        const obj2 = GuildSettingsActionCreatorsDefault;
+        obj2.open(type.guildId, constants.GUILD_AUTOMOD);
         return true;
       } else if ("profile_widget" === type) {
         let prop;
@@ -66,25 +90,14 @@ export function openSharedConjureDestination(type, transitionToGuildFirst) {
           const obj = transitionToGuild;
           obj.transitionToGuild(type.guildId);
         }
-        const applicationId = type.applicationId;
-        if (null == type.guildId) {
-          if (null != applicationId) {
-            const ignoreErrors = utils_FunctionUtils.ignoreErrors;
-            utils_FunctionUtils;
-            const obj3 = ApplicationWidgetConfigActions;
-            ignoreErrors(obj3.fetchWidgetConfigs(applicationId, { force: true }));
-          }
-        } else {
-          const obj2 = ConjureServerWidgetActionCreators;
-          const conjureServerProfileWidgets = obj2.fetchConjureServerProfileWidgets();
-        }
+        prepareConjureProfileWidgetOffer(type.guildId, type.applicationId);
         return false;
       } else {
         return false;
       }
     }
   }
-  const obj10 = router_utils;
-  obj10.transitionTo(React3.CHANNEL(type.guildId, type.channelId));
+  const obj8 = router_utils;
+  obj8.transitionTo(hasOwnProperty.CHANNEL(type.guildId, type.channelId));
   return true;
 }

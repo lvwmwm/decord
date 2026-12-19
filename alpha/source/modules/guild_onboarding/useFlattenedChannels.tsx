@@ -1,13 +1,13 @@
-// Module ID: 7706
-// Function ID: 7707
+// Module ID: 7678
+// Function ID: 7679
 // Name: useFlattenedChannels
-// Dependencies: [5179, 12, 1258, 504, 2]
+// Dependencies: [5151, 12, 1258, 504, 2]
 // Exports: useFlattenedChannels
 
-// Module 7706 (useFlattenedChannels)
+// Module 7678 (useFlattenedChannels)
 import _modDef12 from "module_12" /* 12 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import ChannelStore_mod from "ChannelStore" /* 5179 */;
+import ChannelStore_mod from "ChannelStore" /* 5151 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

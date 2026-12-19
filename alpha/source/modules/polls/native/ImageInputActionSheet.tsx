@@ -1,17 +1,17 @@
-// Module ID: 13440
-// Function ID: 13441
+// Module ID: 13511
+// Function ID: 13512
 // Name: ImageInputActionSheet
-// Dependencies: [19, 17, 8559, 21, 5327, 575, 13439, 5921, 5764, 7804, 5855, 1189, 7806, 1114, 13441, 2]
+// Dependencies: [19, 17, 8531, 21, 5299, 575, 13510, 5893, 5736, 7776, 5827, 1189, 7778, 1114, 13512, 2]
 // Exports: default
 
-// Module 13440 (ImageInputActionSheet)
+// Module 13511 (ImageInputActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import PollsConstants from "PollsConstants" /* 8559 */;
-import EditPollCreationImageAltTextModalActionCreators from "EditPollCreationImageAltTextModalActionCreators" /* 13441 */;
+import PollsConstants from "PollsConstants" /* 8531 */;
+import EditPollCreationImageAltTextModalActionCreators from "EditPollCreationImageAltTextModalActionCreators" /* 13512 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,22 +1,22 @@
-// Module ID: 13902
-// Function ID: 13903
+// Module ID: 13970
+// Function ID: 13971
 // Name: ContactSyncLandingOnboardingRedesign
-// Dependencies: [5, 19, 17, 6677, 21, 5327, 575, 7038, 6684, 6051, 13903, 5855, 1114, 5869, 13904, 13895, 2]
+// Dependencies: [5, 19, 17, 6649, 21, 5299, 575, 7010, 6656, 6023, 13971, 5827, 1114, 5841, 13972, 13963, 2]
 // Exports: default
 
-// Module 13902 (ContactSyncLandingOnboardingRedesign)
+// Module 13970 (ContactSyncLandingOnboardingRedesign)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import FastImageDefault from "FastImage" /* 6051 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 6677 */;
-import NavigatorConstants from "NavigatorConstants" /* 7038 */;
-import RedesignContactSyncDiscoverabilityFooterDefault from "RedesignContactSyncDiscoverabilityFooter" /* 13895 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13903 */;
-import ContactSyncErrorDefault from "ContactSyncError" /* 13904 */;
+import FastImageDefault from "FastImage" /* 6023 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 6649 */;
+import NavigatorConstants from "NavigatorConstants" /* 7010 */;
+import RedesignContactSyncDiscoverabilityFooterDefault from "RedesignContactSyncDiscoverabilityFooter" /* 13963 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13971 */;
+import ContactSyncErrorDefault from "ContactSyncError" /* 13972 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
 
 let c1, c2;
@@ -78,7 +78,7 @@ export default function ContactSyncLandingOnboardingRedesign(onNext) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -111,7 +111,7 @@ export default function ContactSyncLandingOnboardingRedesign(onNext) {
             closure_128_0();
           }
           c2 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp10) {
         c2 = 3;
@@ -123,16 +123,16 @@ export default function ContactSyncLandingOnboardingRedesign(onNext) {
   const tmp3 = FastImageDefault;
   items1 = [closure_7(tmp3, obj3), , , , ];
   let obj4 = { style: tmp.title, variant: "heading-xl/semibold", accessibilityRole: "header", children: intl.string(onNext(1114).t["/G+nci"]) };
-  const Text = onNext(5855).Text;
+  const Text = onNext(5827).Text;
   intl = onNext(1114).intl;
   items1[1] = closure_7(Text, obj4);
   let obj5 = { style: tmp.subtitle, variant: "body-sm/medium", children: intl2.string(onNext(1114).t.G8zcHt) };
-  const Text2 = onNext(5855).Text;
+  const Text2 = onNext(5827).Text;
   intl2 = onNext(1114).intl;
   items1[2] = closure_7(Text2, obj5);
   const obj6 = { style: tmp.buttonContainer, children: closure_7(Button, obj7) };
   obj7 = { variant: "primary", size: "lg", text: intl3.string(onNext(1114).t.LhlgY9), onPress: callback, loading };
-  Button = onNext(5869).Button;
+  Button = onNext(5841).Button;
   intl3 = onNext(1114).intl;
   items1[3] = closure_7(View, obj6);
   items1[4] = closure_7(ContactSyncErrorDefault, { error });

@@ -1,17 +1,17 @@
-// Module ID: 12600
-// Function ID: 12601
+// Module ID: 12684
+// Function ID: 12685
 // Name: conjurePublishIncludeIcons
-// Dependencies: [6926, 5482, 12315, 12601, 6921, 12603, 11005, 12583, 2]
+// Dependencies: [6898, 5454, 12442, 12685, 6893, 12687, 11173, 12668, 2]
 
-// Module 12600 (conjurePublishIncludeIcons)
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5482 */;
-import VoiceNormalIcon from "VoiceNormalIcon" /* 6921 */;
-import AppsIcon from "AppsIcon" /* 6926 */;
-import ShieldIcon from "ShieldIcon" /* 11005 */;
-import RobotIcon from "RobotIcon" /* 12315 */;
-import WindowTopIcon from "WindowTopIcon" /* 12583 */;
-import ActivitiesIcon from "ActivitiesIcon" /* 12601 */;
-import BadgeIcon from "BadgeIcon" /* 12603 */;
+// Module 12684 (conjurePublishIncludeIcons)
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5454 */;
+import VoiceNormalIcon from "VoiceNormalIcon" /* 6893 */;
+import AppsIcon from "AppsIcon" /* 6898 */;
+import ShieldIcon from "ShieldIcon" /* 11173 */;
+import RobotIcon from "RobotIcon" /* 12442 */;
+import WindowTopIcon from "WindowTopIcon" /* 12668 */;
+import ActivitiesIcon from "ActivitiesIcon" /* 12685 */;
+import BadgeIcon from "BadgeIcon" /* 12687 */;
 import size from "module_2" /* 2 */;
 
 const obj = { app_channel: AppsIcon.AppsIcon };

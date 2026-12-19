@@ -1,16 +1,16 @@
-// Module ID: 19442
-// Function ID: 19443
+// Module ID: 11147
+// Function ID: 11148
 // Name: ConjureDatabaseTab
-// Dependencies: [19, 21, 5854, 575, 5855, 1114, 4462, 19443, 7043, 6952, 5869, 2]
+// Dependencies: [19, 21, 5826, 575, 5827, 1114, 4434, 11148, 7015, 6924, 5841, 2]
 // Exports: default
 
-// Module 19442 (ConjureDatabaseTab)
+// Module 11147 (ConjureDatabaseTab)
 import nativeDefault from "native" /* 575 */;
 import intl12 from "intl" /* 1114 */;
-import _modDef4462 from "module_4462" /* 4462 */;
-import Stack_Stack from "Stack/Stack" /* 5854 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import useConjureDatabaseLastBackupsDefault from "useConjureDatabaseLastBackups" /* 19443 */;
+import _modDef4434 from "module_4434" /* 4434 */;
+import Stack_Stack from "Stack/Stack" /* 5826 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import useConjureDatabaseLastBackupsDefault from "useConjureDatabaseLastBackups" /* 11148 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -27,7 +27,7 @@ function databaseSubLabel(children, relative) {
     const Stack = Stack_Stack.Stack;
     const obj2 = { variant: "body-sm/normal", color: "text-subtle", children };
     items = [_false(Text_Text.Text, obj2), ];
-    const obj3 = { variant: "body-xs/normal", color: "text-muted", children: intl.formatToPlainString(_modDef4462.YQtn5L, obj4) };
+    const obj3 = { variant: "body-xs/normal", color: "text-muted", children: intl.formatToPlainString(_modDef4434.YQtn5L, obj4) };
     const Text = Text_Text.Text;
     intl = intl12.intl;
     obj4 = { time: relative.relative };
@@ -67,30 +67,30 @@ export default function ConjureDatabaseTab(projectId) {
   const Text = Text_Text.Text;
   const intl = intl12.intl;
   const string = intl.string;
-  const tmp7 = _modDef4462;
+  const tmp7 = _modDef4434;
   items = [, , , ];
   const obj2 = { variant: "body-sm/normal", color: "text-subtle", children: string(hasPreview ? tmp7.rOjt5M : tmp7.wRcCY8) };
   items[0] = _false(Text, obj2);
-  const TableRowGroup = tmp5(7043).TableRowGroup;
+  const TableRowGroup = tmp5(7015).TableRowGroup;
   const obj3 = { label: null, subLabel: null };
-  const TableRow = tmp5(6952).TableRow;
+  const TableRow = tmp5(6924).TableRow;
   const intl2 = tmp5(1114).intl;
   const string2 = intl2.string;
-  const tmpResult = _modDef4462;
+  const tmpResult = _modDef4434;
   if (hasPreview) {
     obj3.label = string2(tmpResult.cjJdqL);
     const intl4 = tmp5(1114).intl;
-    const stringResult = intl4.string(_modDef4462.NBIzSZ);
+    const stringResult = intl4.string(_modDef4434.NBIzSZ);
     const preview = tmp3.preview;
     let tmp4Result = stringResult;
     const tmp14 = databaseSubLabel;
     if (null != preview) {
       const obj4 = { spacing: nativeDefault.space.PX_4, children: items1 };
-      const Stack4 = tmp5(5854).Stack;
+      const Stack4 = tmp5(5826).Stack;
       const obj5 = { variant: "body-sm/normal", color: "text-subtle", children: stringResult };
       items1 = [_false(Text_Text.Text, obj5), ];
-      const obj6 = { variant: "body-xs/normal", color: "text-muted", children: intl11.formatToPlainString(_modDef4462.YQtn5L, obj7) };
-      const Text4 = tmp5(5855).Text;
+      const obj6 = { variant: "body-xs/normal", color: "text-muted", children: intl11.formatToPlainString(_modDef4434.YQtn5L, obj7) };
+      const Text4 = tmp5(5827).Text;
       intl11 = tmp5(1114).intl;
       obj7 = { time: preview.relative };
       items1[1] = _false(Text4, obj6);
@@ -103,16 +103,16 @@ export default function ConjureDatabaseTab(projectId) {
     obj3.label = string2(tmpResult.h3WBgO);
     tmp9 = databaseSubLabel;
     const intl3 = tmp5(1114).intl;
-    const stringResult1 = intl3.string(_modDef4462.sk1otB);
+    const stringResult1 = intl3.string(_modDef4434.sk1otB);
     const live = tmp3.live;
     let tmp4Result2 = stringResult1;
     if (null != live) {
       const obj8 = { spacing: nativeDefault.space.PX_4, children: items2 };
-      const Stack3 = tmp5(5854).Stack;
+      const Stack3 = tmp5(5826).Stack;
       const obj9 = { variant: "body-sm/normal", color: "text-subtle", children: stringResult1 };
       items2 = [_false(Text_Text.Text, obj9), ];
-      const obj10 = { variant: "body-xs/normal", color: "text-muted", children: intl10.formatToPlainString(_modDef4462.YQtn5L, obj11) };
-      const Text3 = tmp5(5855).Text;
+      const obj10 = { variant: "body-xs/normal", color: "text-muted", children: intl10.formatToPlainString(_modDef4434.YQtn5L, obj11) };
+      const Text3 = tmp5(5827).Text;
       intl10 = tmp5(1114).intl;
       obj11 = { time: live.relative };
       items2[1] = _false(Text3, obj10);
@@ -126,8 +126,8 @@ export default function ConjureDatabaseTab(projectId) {
   if (hasPreview) {
     tmp6Result = null;
     if (isLive) {
-      const obj12 = { label: intl5.string(_modDef4462.yLsAhA), subLabel: tmp9(intl6.string(_modDef4462.zhnA45), tmp3.live) };
-      const TableRow2 = tmp5(6952).TableRow;
+      const obj12 = { label: intl5.string(_modDef4434.yLsAhA), subLabel: tmp9(intl6.string(_modDef4434.zhnA45), tmp3.live) };
+      const TableRow2 = tmp5(6924).TableRow;
       intl5 = tmp5(1114).intl;
       intl6 = tmp5(1114).intl;
       tmp6Result = tmp6(TableRow2, obj12);
@@ -137,18 +137,18 @@ export default function ConjureDatabaseTab(projectId) {
   items[1] = React3(TableRowGroup, { hasIcons: false, children: items3 });
   let tmp6Result4 = null;
   if (hasConnectedApps) {
-    const obj13 = { variant: "body-sm/normal", color: "text-muted", children: intl7.string(_modDef4462.ktShzF) };
-    const Text2 = tmp5(5855).Text;
+    const obj13 = { variant: "body-sm/normal", color: "text-muted", children: intl7.string(_modDef4434.ktShzF) };
+    const Text2 = tmp5(5827).Text;
     intl7 = tmp5(1114).intl;
     tmp6Result4 = tmp6(Text2, obj13);
   }
   items[2] = tmp6Result4;
   const obj14 = { spacing: nativeDefault.space.PX_8, children: items4 };
-  const Stack2 = tmp5(5854).Stack;
+  const Stack2 = tmp5(5826).Stack;
   let tmp6Result5 = null;
   if (null != onManageBackups) {
-    const obj15 = { size: "sm", variant: "secondary", text: intl8.string(_modDef4462.DwC4Rm), onPress: onManageBackups };
-    const Button = tmp5(5869).Button;
+    const obj15 = { size: "sm", variant: "secondary", text: intl8.string(_modDef4434.DwC4Rm), onPress: onManageBackups };
+    const Button = tmp5(5841).Button;
     intl8 = tmp5(1114).intl;
     tmp6Result5 = tmp6(Button, obj15);
   }
@@ -157,8 +157,8 @@ export default function ConjureDatabaseTab(projectId) {
   if (hasConnectedApps) {
     tmp6Result6 = null;
     if (null != onOpenConnectedApps) {
-      const obj16 = { size: "sm", variant: "secondary", text: intl9.string(_modDef4462.ApimDg), onPress: onOpenConnectedApps };
-      const Button2 = tmp5(5869).Button;
+      const obj16 = { size: "sm", variant: "secondary", text: intl9.string(_modDef4434.ApimDg), onPress: onOpenConnectedApps };
+      const Button2 = tmp5(5841).Button;
       intl9 = tmp5(1114).intl;
       tmp6Result6 = tmp6(Button2, obj16);
     }

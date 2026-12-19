@@ -1,14 +1,14 @@
-// Module ID: 8865
-// Function ID: 8866
+// Module ID: 8837
+// Function ID: 8838
 // Name: NitroWheelIcon
-// Dependencies: [19, 21, 575, 6050, 8718, 2]
+// Dependencies: [19, 21, 575, 6022, 8690, 2]
 // Exports: NitroWheelIcon
 
-// Module 8865 (NitroWheelIcon)
+// Module 8837 (NitroWheelIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6050 */;
-import AssetRegistry from "AssetRegistry" /* 8718 */;
+import BaseIconImage2 from "BaseIconImage" /* 6022 */;
+import AssetRegistry from "AssetRegistry" /* 8690 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

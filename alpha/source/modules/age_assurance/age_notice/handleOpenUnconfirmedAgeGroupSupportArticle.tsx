@@ -1,14 +1,14 @@
-// Module ID: 17042
-// Function ID: 17043
+// Module ID: 17098
+// Function ID: 17099
 // Name: handleOpenUnconfirmedAgeGroupSupportArticle
-// Dependencies: [10024, 6001, 8135, 2197, 2]
+// Dependencies: [9996, 5973, 8107, 2197, 2]
 // Exports: handleOpenUnconfirmedAgeGroupSupportArticle
 
-// Module 17042 (handleOpenUnconfirmedAgeGroupSupportArticle)
+// Module 17098 (handleOpenUnconfirmedAgeGroupSupportArticle)
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2197 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8135 */;
-import LocationMetadataStore from "LocationMetadataStore" /* 10024 */;
-import AgeNoticeConstants from "AgeNoticeConstants" /* 6001 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8107 */;
+import LocationMetadataStore from "LocationMetadataStore" /* 9996 */;
+import AgeNoticeConstants from "AgeNoticeConstants" /* 5973 */;
 import size from "module_2" /* 2 */;
 
 let c3;

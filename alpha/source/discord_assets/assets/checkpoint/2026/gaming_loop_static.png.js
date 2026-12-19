@@ -1,8 +1,8 @@
-// Module ID: 13153
-// Function ID: 13154
+// Module ID: 13225
+// Function ID: 13226
 // Dependencies: [2]
 
-// Module 13153
+// Module 13225
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/gaming_loop_static.png.js");

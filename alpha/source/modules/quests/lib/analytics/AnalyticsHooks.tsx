@@ -1,20 +1,20 @@
-// Module ID: 17432
-// Function ID: 17433
+// Module ID: 17488
+// Function ID: 17489
 // Name: AnalyticsHooks
-// Dependencies: [19, 1071, 9981, 9846, 9851, 9858, 9857, 9863, 1272, 1382, 9945, 6204, 6208, 1259, 2]
+// Dependencies: [19, 1071, 9953, 9818, 9823, 9830, 9829, 9835, 1272, 1382, 9917, 6176, 6180, 1259, 2]
 // Exports: useBountyCarouselEmptyStateAnalytics, useQuestHomeEntrypointAnalyticsEvents, useQuestsEmbedFallbackAnalytics, useTrackAdContentClickedWithImpression, useTrackAdContentEventWithImpression, useTrackQuestContentClickedWithImpression, useTrackQuestEventWithImpression
 
-// Module 17432 (AnalyticsHooks)
+// Module 17488 (AnalyticsHooks)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import v1 from "v1" /* 1272 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import AdCreativeType from "AdCreativeType" /* 6208 */;
-import AnalyticsActions from "AnalyticsActions" /* 9846 */;
-import QuestDataUtils from "QuestDataUtils" /* 9851 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9857 */;
-import getDeviceMetadataDefault from "getDeviceMetadata" /* 9863 */;
-import QuestHomeSearchSession from "QuestHomeSearchSession" /* 9945 */;
+import AdCreativeType from "AdCreativeType" /* 6180 */;
+import AnalyticsActions from "AnalyticsActions" /* 9818 */;
+import QuestDataUtils from "QuestDataUtils" /* 9823 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9829 */;
+import getDeviceMetadataDefault from "getDeviceMetadata" /* 9835 */;
+import QuestHomeSearchSession from "QuestHomeSearchSession" /* 9917 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -25,7 +25,7 @@ let result = size.fileFinishedImporting("modules/quests/lib/analytics/AnalyticsH
 
 export function useTrackQuestEventWithImpression() {
   let getQuestImpressionId;
-  const obj = getQuestImpressionId(9981);
+  const obj = getQuestImpressionId(9953);
   getQuestImpressionId = obj.useGetQuestImpressionId();
   const items = [getQuestImpressionId];
   return react.useCallback((properties) => {
@@ -41,7 +41,7 @@ export function useTrackQuestEventWithImpression() {
 }
 export function useTrackQuestContentClickedWithImpression() {
   let callback;
-  let obj = callback(9981);
+  let obj = callback(9953);
   const getQuestImpressionId = obj.useGetQuestImpressionId();
   const items = [getQuestImpressionId];
   callback = react.useCallback((properties) => {
@@ -133,7 +133,7 @@ export function useTrackQuestContentClickedWithImpression() {
 }
 export function useTrackAdContentEventWithImpression() {
   let getQuestImpressionId;
-  const obj = getQuestImpressionId(9981);
+  const obj = getQuestImpressionId(9953);
   getQuestImpressionId = obj.useGetQuestImpressionId();
   const items = [getQuestImpressionId];
   return react.useCallback((properties) => {
@@ -149,7 +149,7 @@ export function useTrackAdContentEventWithImpression() {
 }
 export function useTrackAdContentClickedWithImpression() {
   let adContentId;
-  let obj = adContentId(9981);
+  let obj = adContentId(9953);
   const getQuestImpressionId = obj.useGetQuestImpressionId();
   const items = [getQuestImpressionId];
   adContentId = react.useCallback((properties) => {
@@ -253,7 +253,7 @@ export function useQuestHomeEntrypointAnalyticsEvents(questHomeHero) {
   questHomeHero = questHomeHero.questHomeHero;
   const shouldShowQuestHomeHeroContent = questHomeHero.shouldShowQuestHomeHeroContent;
   let memo;
-  const QuestContent = questHomeHero(6204).QuestContent;
+  const QuestContent = questHomeHero(6176).QuestContent;
   const tmp = shouldShowQuestHomeHeroContent ? QuestContent.QUEST_HOME_ENTRYPOINT_THEMED : QuestContent.QUEST_HOME_ENTRYPOINT;
   dependencyMap = tmp;
   const items = [tmp];

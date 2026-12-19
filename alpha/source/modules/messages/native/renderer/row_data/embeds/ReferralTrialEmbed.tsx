@@ -1,10 +1,10 @@
-// Module ID: 8733
-// Function ID: 8734
+// Module ID: 8705
+// Function ID: 8706
 // Name: ReferralTrialEmbed
-// Dependencies: [5179, 1391, 2187, 6151, 6134, 1071, 1393, 5327, 575, 8721, 8548, 8734, 1114, 8735, 5527, 2182, 8723, 2197, 1633, 8718, 2]
+// Dependencies: [5151, 1391, 2187, 6123, 6106, 1071, 1393, 5299, 575, 8693, 8520, 8706, 1114, 8707, 5499, 2182, 8695, 2197, 1633, 8690, 2]
 // Exports: createReferralTrialEmbedRedeemable
 
-// Module 8733 (ReferralTrialEmbed)
+// Module 8705 (ReferralTrialEmbed)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl12 from "intl" /* 1114 */;
@@ -12,18 +12,18 @@ import PremiumConstants from "PremiumConstants" /* 1393 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1633 */;
 import PremiumUtils from "PremiumUtils" /* 2182 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2197 */;
-import createStyles from "createStyles" /* 5327 */;
-import UserUtilsDefault from "UserUtils" /* 5527 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8548 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8718 */;
-import ReferralProgramUtils from "ReferralProgramUtils" /* 8723 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 8734 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 8735 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
+import createStyles from "createStyles" /* 5299 */;
+import UserUtilsDefault from "UserUtils" /* 5499 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8520 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8690 */;
+import ReferralProgramUtils from "ReferralProgramUtils" /* 8695 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 8706 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 8707 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
 import UserStore from "UserStore" /* 1391 */;
 import SubscriptionStore from "SubscriptionStore" /* 2187 */;
-import UserOfferStore from "UserOfferStore" /* 6151 */;
-import IAPStore from "IAPStore" /* 6134 */;
+import UserOfferStore from "UserOfferStore" /* 6123 */;
+import IAPStore from "IAPStore" /* 6106 */;
 import size from "module_2" /* 2 */;
 
 const PremiumUtilsDefault = PremiumUtils;
@@ -105,7 +105,7 @@ export function createReferralTrialEmbedRedeemable(message, theme, id, relevantU
               const userTrialOffer = UserOfferStore.getUserTrialOffer(closure_9);
               const offerIds = IAPStore.getOfferIds();
               const _Object = Object;
-              const values = Object.values(tmp45(8721).TrialIdToProductOfferId[closure_9]);
+              const values = Object.values(tmp45(8693).TrialIdToProductOfferId[closure_9]);
               let id1;
               const id2 = relevantUserTrialOffer.id;
               const everyResult = values.every((item) => set.has(item));

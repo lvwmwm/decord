@@ -1,12 +1,12 @@
-// Module ID: 11961
-// Function ID: 11962
+// Module ID: 12114
+// Function ID: 12115
 // Name: actions/GiftCodeActionCreators
-// Dependencies: [5, 1071, 10365, 10394, 572, 1288, 1259, 6008, 5903, 11962, 2127, 2]
+// Dependencies: [5, 1071, 10338, 10367, 572, 1288, 1259, 5980, 5875, 12115, 2127, 2]
 // Exports: openGiftCodeRedeemModal, redeemGiftCode
 
-// Module 11961 (actions/GiftCodeActionCreators)
+// Module 12114 (actions/GiftCodeActionCreators)
 import asyncRequire from "asyncRequire" /* 2127 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5903 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5875 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -36,7 +36,7 @@ let value = function _redeemGiftCode() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         let c4;
@@ -87,7 +87,7 @@ let value = function _redeemGiftCode() {
               if (obj18.getIsPaymentsBlocked()) {
                 closure_130_1(closure_130_2[3])();
                 c6 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "+95" };
               } else {
                 channelId = options.channelId;
                 let tmp31 = null;
@@ -172,7 +172,7 @@ let value = function _redeemGiftCode() {
 function openGiftCodeRedeemModal(c0, fromServer) {
   const obj = ModalActionCreatorsDefault;
   const obj2 = { code: c0, giftCodeDebugOverride: fromServer };
-  obj.pushLazy(asyncRequire(11962, dependencyMap.paths), obj2, "GIFT_CODE_REDEEM_MODAL_KEY");
+  obj.pushLazy(asyncRequire(12115, dependencyMap.paths), obj2, "GIFT_CODE_REDEEM_MODAL_KEY");
 }
 ({ Endpoints: closure_4, AnalyticEvents: hasOwnProperty } = Constants);
 let closure_6 = Object.freeze({});

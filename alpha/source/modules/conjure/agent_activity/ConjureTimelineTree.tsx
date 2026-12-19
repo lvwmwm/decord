@@ -1,12 +1,12 @@
-// Module ID: 19516
-// Function ID: 19517
+// Module ID: 19473
+// Function ID: 19474
 // Name: ConjureTimelineTree
-// Dependencies: [32, 4462, 1114, 2]
+// Dependencies: [32, 4434, 1114, 2]
 // Exports: currentStepLine, describeNode, endsWithStreamedMessage, latestTodos, streamedContent, streamedMessages, turnLifecycle, turnSegments
 
-// Module 19516 (ConjureTimelineTree)
+// Module 19473 (ConjureTimelineTree)
 import intl2 from "intl" /* 1114 */;
-import _modDef4462 from "module_4462" /* 4462 */;
+import _modDef4434 from "module_4434" /* 4434 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
@@ -617,7 +617,7 @@ function isTurnWorkFrame(task_id) {
   }
   return tmp;
 }
-let obj = { healthcheck_failed: _modDef4462.iwOTgo, preview_ready: _modDef4462.okkgSB, working: _modDef4462.t8skVB, error: _modDef4462.avt0ax, error_service_unavailable: _modDef4462.yreXyD, error_rate_limited: _modDef4462.d8lNBq, error_timeout: _modDef4462.t1R7Rt, error_usage_limit: _modDef4462["9zBM8L"], error_internal_error: _modDef4462.ZnbiGS };
+let obj = { healthcheck_failed: _modDef4434.iwOTgo, preview_ready: _modDef4434.okkgSB, working: _modDef4434.t8skVB, error: _modDef4434.avt0ax, error_service_unavailable: _modDef4434.yreXyD, error_rate_limited: _modDef4434.d8lNBq, error_timeout: _modDef4434.t1R7Rt, error_usage_limit: _modDef4434["9zBM8L"], error_internal_error: _modDef4434.ZnbiGS };
 const weakMap = new WeakMap();
 const weakMap1 = new WeakMap();
 let result = size.fileFinishedImporting("modules/conjure/agent_activity/ConjureTimelineTree.tsx");
@@ -642,7 +642,7 @@ export function describeNode(currentStepResult) {
   const intl = intl2.intl;
   const string = intl.string;
   if (t8skVB == null) {
-    t8skVB = _modDef4462.t8skVB;
+    t8skVB = _modDef4434.t8skVB;
   }
   return string(t8skVB);
 }
@@ -690,7 +690,7 @@ export function currentStepLine(steps) {
     const intl = intl2.intl;
     const string = intl.string;
     if (t8skVB == null) {
-      t8skVB = _modDef4462.t8skVB;
+      t8skVB = _modDef4434.t8skVB;
     }
     labelText = string(t8skVB);
   } else {

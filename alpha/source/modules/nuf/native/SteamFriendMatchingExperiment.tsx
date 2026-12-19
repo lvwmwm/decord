@@ -1,15 +1,15 @@
-// Module ID: 15516
-// Function ID: 15517
+// Module ID: 15576
+// Function ID: 15577
 // Name: SteamFriendMatchingExperiment
-// Dependencies: [1455, 5982, 2]
+// Dependencies: [1455, 5954, 2]
 // Exports: isSteamFriendMatchingEnabled
 
-// Module 15516 (SteamFriendMatchingExperiment)
-import AgeVerificationUtils from "AgeVerificationUtils" /* 5982 */;
+// Module 15576 (SteamFriendMatchingExperiment)
+import AgeVerificationUtils from "AgeVerificationUtils" /* 5954 */;
 import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
-let obj = { name: "2026-12-steam-friend-matching", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } };
+let obj = { name: "2026-12-steam-friend-matching", kind: "user", defaultConfig: { enabled: false, selectionStyle: "individual" }, variations: { 0: { enabled: false, selectionStyle: "individual" }, 1: { enabled: true, selectionStyle: "individual" }, 2: { enabled: true, selectionStyle: "batch" } } };
 const apexExperiment = ApexExperiment.createApexExperiment(obj);
 const result = size.fileFinishedImporting("modules/nuf/native/SteamFriendMatchingExperiment.tsx");
 

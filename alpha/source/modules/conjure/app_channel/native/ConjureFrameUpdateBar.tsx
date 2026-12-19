@@ -1,48 +1,52 @@
-// Module ID: 19819
-// Function ID: 19820
+// Module ID: 19776
+// Function ID: 19777
 // Name: ConjureFrameUpdateBar
-// Dependencies: [19, 17, 5508, 19815, 21, 5327, 575, 6961, 5855, 1114, 4462, 12621, 14886, 2]
+// Dependencies: [19, 17, 5480, 19772, 21, 5299, 575, 6933, 5827, 1114, 4434, 12700, 14955, 2]
 // Exports: default
 
-// Module 19819 (ConjureFrameUpdateBar)
+// Module 19776 (ConjureFrameUpdateBar)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
-import _modDef4462 from "module_4462" /* 4462 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import Pressables from "Pressables" /* 6961 */;
-import RefreshIcon2 from "RefreshIcon" /* 12621 */;
-import restartFrames from "restartFrames" /* 14886 */;
-import ConjureFrameUpdateStore from "ConjureFrameUpdateStore" /* 19815 */;
+import _modDef4434 from "module_4434" /* 4434 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import Pressables from "Pressables" /* 6933 */;
+import RefreshIcon2 from "RefreshIcon" /* 12700 */;
+import restartFrames from "restartFrames" /* 14955 */;
+import ConjureFrameUpdateStore from "ConjureFrameUpdateStore" /* 19772 */;
 import react from "react" /* 19 */;
-import FramesStore from "FramesStore" /* 5508 */;
+import FramesStore from "FramesStore" /* 5480 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
 let metroImportDefault;
 let rect;
 class ConjureFrameUpdateBarContent {
-  constructor(onReload) {
+  constructor(arg0) {
     let intl;
     let intl2;
     let items;
-    onReload = onReload.onReload;
+    let items1;
+    let onReload;
+    let style;
+    ({ onReload, style } = arg0);
     const tmp = closure_9();
-    const obj = { accessibilityRole: "button", style: tmp.bar, onPress: onReload, children: items };
+    const obj = { accessibilityRole: "button", style: items, onPress: onReload, children: items1 };
+    items = [tmp.bar, style];
     const PressableOpacity = Pressables.PressableOpacity;
-    const obj2 = { variant: "body-sm/semibold", color: "text-overlay-light", style: tmp.text, children: intl.string(_modDef4462["93nLLM"]) };
+    const obj2 = { variant: "body-sm/semibold", color: "text-overlay-light", style: tmp.text, children: intl.string(_modDef4434["93nLLM"]) };
     const Text = Text_Text.Text;
     intl = intl3.intl;
-    items = [metroImportDefault(Text, obj2), , ];
-    const obj3 = { variant: "body-sm/semibold", color: "text-overlay-light", children: intl2.string(_modDef4462["9091U0"]) };
+    items1 = [metroImportDefault(Text, obj2), , ];
+    const obj3 = { variant: "body-sm/semibold", color: "text-overlay-light", children: intl2.string(_modDef4434["9091U0"]) };
     const Text2 = Text_Text.Text;
     intl2 = intl3.intl;
-    items[1] = metroImportDefault(Text2, obj3);
+    items1[1] = metroImportDefault(Text2, obj3);
     const obj4 = { size: "sm", color: nativeDefault.colors.WHITE };
     const RefreshIcon = RefreshIcon2.RefreshIcon;
-    items[2] = metroImportDefault(RefreshIcon, obj4);
+    items1[2] = metroImportDefault(RefreshIcon, obj4);
     return metroImportAll(PressableOpacity, obj);
   }
 }
@@ -55,9 +59,11 @@ const React4 = createStyles.createStyles(obj);
 const result = size.fileFinishedImporting("modules/conjure/app_channel/native/ConjureFrameUpdateBar.tsx");
 
 export default function ConjureFrameUpdateBar(frameId) {
+  let barStyle;
+  let children;
   let items;
   frameId = frameId.frameId;
-  const children = frameId.children;
+  ({ barStyle, children } = frameId);
   [][0] = frameId;
   const tmp = closure_9();
   let obj = { style: tmp.container, children: items };
@@ -67,7 +73,7 @@ export default function ConjureFrameUpdateBar(frameId) {
   const tmp4 = closure_8;
   const tmp5 = View;
   if (tmp2) {
-    const obj2 = { onReload: tmp3 };
+    const obj2 = { onReload: tmp3, style: barStyle };
     tmp6 = closure_7(ConjureFrameUpdateBarContent, obj2);
   }
   items[1] = tmp6;

@@ -1,17 +1,17 @@
-// Module ID: 6154
-// Function ID: 6155
+// Module ID: 6126
+// Function ID: 6127
 // Name: ReferralTrialActionCreators
-// Dependencies: [5, 6155, 1410, 5231, 1071, 1288, 559, 1088, 572, 1245, 6158, 2]
+// Dependencies: [5, 6127, 1410, 5203, 1071, 1288, 559, 1088, 572, 1245, 6130, 2]
 // Exports: createReferralTrial, createReferralTrials, fetchReferralEligibleUsers, fetchReferralsRemaining, maybeFetchRecipientEligibility, resolveReferralTrialOffer
 
-// Module 6154 (ReferralTrialActionCreators)
+// Module 6126 (ReferralTrialActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6155 */;
+import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6127 */;
 import UserRecord from "UserRecord" /* 1410 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5231 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
 import Constants from "Constants" /* 1071 */;
 import Backoff from "Backoff" /* 559 */;
 import size from "module_2" /* 2 */;
@@ -80,7 +80,7 @@ obj = function _maybeFetchRecipientEligibility() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -137,7 +137,7 @@ obj = function _maybeFetchRecipientEligibility() {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         } catch (tmp23) {
           if (0 === c3) {
             c5 = 3;
@@ -167,7 +167,7 @@ obj = function _createReferralTrials() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         while (true) {

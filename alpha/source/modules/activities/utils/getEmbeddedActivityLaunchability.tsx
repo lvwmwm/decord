@@ -1,19 +1,19 @@
-// Module ID: 13193
-// Function ID: 13194
+// Module ID: 13265
+// Function ID: 13266
 // Name: getEmbeddedActivityLaunchability
-// Dependencies: [5179, 5191, 5259, 5519, 2152, 1071, 10066, 5998, 504, 1114, 2]
+// Dependencies: [5151, 5163, 5231, 5491, 2152, 1071, 10038, 5970, 504, 1114, 2]
 // Exports: getEmbeddedActivityLaunchabilityForChannel, getEmbeddedActivityLaunchabilityLabel, useEmbeddedActivityLaunchability
 
-// Module 13193 (getEmbeddedActivityLaunchability)
+// Module 13265 (getEmbeddedActivityLaunchability)
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1114 */;
 import Constants2 from "Constants" /* 2152 */;
-import AgeGateUtils from "AgeGateUtils" /* 5998 */;
-import useIsActivitiesEnabledForCurrentPlatform from "useIsActivitiesEnabledForCurrentPlatform" /* 10066 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import GuildStore from "GuildStore" /* 5191 */;
-import PermissionStore from "PermissionStore" /* 5259 */;
-import VoiceStateStore from "VoiceStateStore" /* 5519 */;
+import AgeGateUtils from "AgeGateUtils" /* 5970 */;
+import useIsActivitiesEnabledForCurrentPlatform from "useIsActivitiesEnabledForCurrentPlatform" /* 10038 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import GuildStore from "GuildStore" /* 5163 */;
+import PermissionStore from "PermissionStore" /* 5231 */;
+import VoiceStateStore from "VoiceStateStore" /* 5491 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

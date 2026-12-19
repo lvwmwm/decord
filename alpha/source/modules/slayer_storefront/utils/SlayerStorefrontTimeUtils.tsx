@@ -1,15 +1,15 @@
-// Module ID: 10618
-// Function ID: 10619
+// Module ID: 10591
+// Function ID: 10592
 // Name: SlayerStorefrontTimeUtils
-// Dependencies: [32, 19, 2177, 1088, 6146, 1114, 4332, 2]
+// Dependencies: [32, 19, 2177, 1088, 6118, 1114, 4304, 2]
 // Exports: useIsLimitedOfferExpired, useTickingFormattedLimitedOfferTimeLeft
 
-// Module 10618 (SlayerStorefrontTimeUtils)
+// Module 10591 (SlayerStorefrontTimeUtils)
 import DurationsDefault from "Durations" /* 1088 */;
 import intl4 from "intl" /* 1114 */;
 import _modDef2177 from "module_2177" /* 2177 */;
-import _modDef4332 from "module_4332" /* 4332 */;
-import useIntervalDefault from "useInterval" /* 6146 */;
+import _modDef4304 from "module_4304" /* 4304 */;
+import useIntervalDefault from "useInterval" /* 6118 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -57,13 +57,13 @@ function formatLimitedOfferTimeLeft(stateFromStores) {
     } else if (hours > 0) {
       const intl2 = intl4.intl;
       const obj3 = { hours };
-      formatToPlainStringResult = intl2.formatToPlainString(_modDef4332.PPaJSw, obj3);
+      formatToPlainStringResult = intl2.formatToPlainString(_modDef4304.PPaJSw, obj3);
     } else {
       const intl = intl4.intl;
       const formatToPlainString = intl.formatToPlainString;
       const _Math = Math;
       const obj = { minutes: Math.max(tmp13, 1) };
-      const prop = _modDef4332["7Z+aIf"];
+      const prop = _modDef4304["7Z+aIf"];
       formatToPlainStringResult = formatToPlainString(prop, obj);
     }
     return formatToPlainStringResult;

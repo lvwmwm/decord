@@ -1,22 +1,22 @@
-// Module ID: 14318
-// Function ID: 14319
+// Module ID: 14387
+// Function ID: 14388
 // Name: PremiumMarketingFloatingSubscribeButton
-// Dependencies: [19, 17, 5328, 1071, 21, 5327, 575, 1636, 504, 14316, 7789, 671, 1661, 5881, 5882, 10186, 2]
+// Dependencies: [19, 17, 5300, 1071, 21, 5299, 575, 1636, 504, 14385, 7761, 671, 1661, 5853, 5854, 10158, 2]
 // Exports: default
 
-// Module 14318 (PremiumMarketingFloatingSubscribeButton)
+// Module 14387 (PremiumMarketingFloatingSubscribeButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import Constants from "Constants" /* 1071 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7789 */;
-import NitroUpsellButtonDefault from "NitroUpsellButton" /* 10186 */;
-import useOpenPremiumMarketingPaymentDefault from "useOpenPremiumMarketingPayment" /* 14316 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7761 */;
+import NitroUpsellButtonDefault from "NitroUpsellButton" /* 10158 */;
+import useOpenPremiumMarketingPaymentDefault from "useOpenPremiumMarketingPayment" /* 14385 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5328 */;
+import AccessibilityStore from "AccessibilityStore" /* 5300 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -72,7 +72,7 @@ export default function PremiumMarketingFloatingSubscribeButton(style) {
   const items2 = [closure_10, , , , , ];
   const useAnimatedStyle = backgroundColor(1661).useAnimatedStyle;
   backgroundColor(1661);
-  items2[1] = backgroundColor(5881).withTiming;
+  items2[1] = backgroundColor(5853).withTiming;
   items2[2] = isVisible;
   items2[3] = stateFromStores;
   items2[4] = 150;
@@ -143,7 +143,7 @@ export default function PremiumMarketingFloatingSubscribeButton(style) {
   items6 = [tmp.container, animatedStyle];
   View = tmp2(1661).View;
   const obj3 = { pointerEvents: "none", style: tmp.gradient, colors: memo, locations: [0, 0.75, 1], start: VerticalGradient.START, end: VerticalGradient.END };
-  items7 = [closure_7(tmp2(5882), obj3), ];
+  items7 = [closure_7(tmp2(5854), obj3), ];
   const obj4 = { style: items8, children: closure_7(NitroUpsellButtonDefault, { onPress: openPayment, text: buttonText }) };
   items8 = [tmp.buttonContainer, { paddingBottom: Math.max(bottom, tmp2(575).space.PX_16) }, style];
   ({ paddingBottom: Math.max(bottom, nativeDefault.space.PX_16) });

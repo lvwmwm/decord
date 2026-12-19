@@ -1,10 +1,10 @@
-// Module ID: 6078
-// Function ID: 6079
+// Module ID: 6050
+// Function ID: 6051
 // Name: normalizeURLScheme
 // Dependencies: [2]
 // Exports: default
 
-// Module 6078 (normalizeURLScheme)
+// Module 6050 (normalizeURLScheme)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/links/native/normalizeURLScheme.tsx");

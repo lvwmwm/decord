@@ -1,17 +1,17 @@
-// Module ID: 10917
-// Function ID: 10918
+// Module ID: 10890
+// Function ID: 10891
 // Name: Graphic
-// Dependencies: [19, 17, 21, 5327, 6051, 5360, 5458, 2]
+// Dependencies: [19, 17, 21, 5299, 6023, 5332, 5430, 2]
 // Exports: Graphic
 
-// Module 10917 (Graphic)
+// Module 10890 (Graphic)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import native from "native" /* 5360 */;
-import GraphicTypes from "GraphicTypes" /* 5458 */;
-import FastImageDefault from "FastImage" /* 6051 */;
+import native from "native" /* 5332 */;
+import GraphicTypes from "GraphicTypes" /* 5430 */;
+import FastImageDefault from "FastImage" /* 6023 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
 
 function ImageGraphic(src) {
@@ -113,7 +113,7 @@ export function Graphic(aspectRatio) {
     return tmp4;
   }, items);
   if (null == str) {
-    obj = merged(5360);
+    obj = merged(5332);
     graphicOwnAspectRatio = obj.getGraphicOwnAspectRatio(merged);
   }
   if (graphicOwnAspectRatio == null) {

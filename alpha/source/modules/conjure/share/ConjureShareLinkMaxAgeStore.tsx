@@ -1,12 +1,12 @@
-// Module ID: 12615
-// Function ID: 12616
+// Module ID: 12695
+// Function ID: 12696
 // Name: ConjureShareLinkMaxAgeStore
-// Dependencies: [504, 12616, 572, 2]
+// Dependencies: [504, 12696, 572, 2]
 
-// Module 12615 (ConjureShareLinkMaxAgeStore)
+// Module 12695 (ConjureShareLinkMaxAgeStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureShareLinkMaxAges from "conjureShareLinkMaxAges" /* 12616 */;
+import conjureShareLinkMaxAges from "conjureShareLinkMaxAges" /* 12696 */;
 import size from "module_2" /* 2 */;
 
 let obj = { maxAgeByProjectId: {} };

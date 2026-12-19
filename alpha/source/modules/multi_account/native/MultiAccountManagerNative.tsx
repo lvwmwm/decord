@@ -1,21 +1,21 @@
-// Module ID: 20708
-// Function ID: 20709
+// Module ID: 20664
+// Function ID: 20665
 // Name: MultiAccountManagerNative
-// Dependencies: [13601, 1071, 3, 1088, 5903, 20709, 2127, 5473, 1109, 20710, 15, 13604, 9116, 16261, 5472, 6046, 1114, 20711, 2]
+// Dependencies: [13672, 1071, 3, 1088, 5875, 20665, 2127, 5445, 1109, 20666, 15, 13675, 9088, 16318, 5444, 6018, 1114, 20667, 2]
 
-// Module 20708 (MultiAccountManagerNative)
+// Module 20664 (MultiAccountManagerNative)
 import LoggerDefault from "Logger" /* 3 */;
 import fast_connect from "fast_connect" /* 15 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import intl2 from "intl" /* 1114 */;
 import asyncRequire from "asyncRequire" /* 2127 */;
-import RootNavigationRef from "RootNavigationRef" /* 5473 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5903 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6046 */;
-import Constants2 from "Constants" /* 13601 */;
-import ArrowsLeftRightIcon from "ArrowsLeftRightIcon" /* 20711 */;
+import RootNavigationRef from "RootNavigationRef" /* 5445 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5875 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6018 */;
+import Constants2 from "Constants" /* 13672 */;
+import ArrowsLeftRightIcon from "ArrowsLeftRightIcon" /* 20667 */;
 import Constants from "Constants" /* 1071 */;
-import MultiAccountManager from "MultiAccountManager" /* 20710 */;
+import MultiAccountManager from "MultiAccountManager" /* 20666 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -27,7 +27,7 @@ let tmp;
 const ComponentDispatchUtils = tmp(1109);
 function push() {
   obj = ModalActionCreatorsDefault;
-  obj.pushLazy(asyncRequire(20709, dependencyMap.paths), {}, c7);
+  obj.pushLazy(asyncRequire(20665, dependencyMap.paths), {}, c7);
   const tmp3 = c7;
   if (obj.cancelled) {
     const tmpResult = ModalActionCreatorsDefault;
@@ -108,7 +108,7 @@ class MultiAccountManagerNative extends MultiAccountManager {
       const MobileHomeDrawerExperiment = require("HomeDrawerExperiment").MobileHomeDrawerExperiment;
       const tmp6 = _require;
       if (MobileHomeDrawerExperiment.getConfig({ location: "multi-account" }).enableHome) {
-        const tmp6Result = tmp6(5472);
+        const tmp6Result = tmp6(5444);
         tmp6Result.setHomeDrawerState(false);
       }
     }

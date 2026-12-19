@@ -1,25 +1,25 @@
-// Module ID: 14113
-// Function ID: 14114
+// Module ID: 14181
+// Function ID: 14182
 // Name: CollectiblesShopGiftBadgePostPurchaseModal
-// Dependencies: [19, 17, 21, 5327, 575, 1636, 5903, 8449, 7789, 8143, 1114, 7036, 5855, 2996, 14114, 2]
+// Dependencies: [19, 17, 21, 5299, 575, 1636, 5875, 8421, 7761, 8115, 1114, 7008, 5827, 2966, 14182, 2]
 // Exports: default
 
-// Module 14113 (CollectiblesShopGiftBadgePostPurchaseModal)
+// Module 14181 (CollectiblesShopGiftBadgePostPurchaseModal)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
-import _modDef2996 from "module_2996" /* 2996 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5903 */;
-import XSmallIcon from "XSmallIcon" /* 7036 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7789 */;
-import ModalScreen2 from "ModalScreen" /* 8143 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8449 */;
-import GiftBadgePostPurchaseDefault from "GiftBadgePostPurchase" /* 14114 */;
+import _modDef2966 from "module_2966" /* 2966 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5875 */;
+import XSmallIcon from "XSmallIcon" /* 7008 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7761 */;
+import ModalScreen2 from "ModalScreen" /* 8115 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8421 */;
+import GiftBadgePostPurchaseDefault from "GiftBadgePostPurchase" /* 14182 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -67,7 +67,7 @@ export default function CollectiblesShopGiftBadgePostPurchaseModal(giftBadgeProg
   intl = intl3.intl;
   obj4 = { size: "md", style: tmp.closeIcon };
   items = [metroRequire(React3, obj3), ];
-  const obj5 = { accessibilityRole: "header", "aria-level": "1", lineClamp: 1, variant: "heading-md/semibold", color: "mobile-text-heading-primary", children: intl2.string(_modDef2996.roVAey) };
+  const obj5 = { accessibilityRole: "header", "aria-level": "1", lineClamp: 1, variant: "heading-md/semibold", color: "mobile-text-heading-primary", children: intl2.string(_modDef2966.roVAey) };
   const Text = Text_Text.Text;
   intl2 = intl3.intl;
   items[1] = metroRequire(Text, obj5);

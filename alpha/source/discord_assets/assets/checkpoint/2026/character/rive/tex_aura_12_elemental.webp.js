@@ -1,8 +1,8 @@
-// Module ID: 12936
-// Function ID: 12937
+// Module ID: 13008
+// Function ID: 13009
 // Dependencies: [2]
 
-// Module 12936
+// Module 13008
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_aura_12_elemental.webp.js");

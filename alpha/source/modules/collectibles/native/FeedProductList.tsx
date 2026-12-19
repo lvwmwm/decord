@@ -1,17 +1,17 @@
-// Module ID: 18339
-// Function ID: 18340
+// Module ID: 18396
+// Function ID: 18397
 // Name: FeedProductList
-// Dependencies: [19, 17, 21, 5327, 9640, 18340, 9681, 18341, 2]
+// Dependencies: [19, 17, 21, 5299, 9612, 18397, 9653, 18398, 2]
 // Exports: default
 
-// Module 18339 (FeedProductList)
+// Module 18396 (FeedProductList)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 9640 */;
-import SkeletonCardDefault from "SkeletonCard" /* 9681 */;
-import CollectiblesShopCardsGridDefault from "CollectiblesShopCardsGrid" /* 18341 */;
+import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 9612 */;
+import SkeletonCardDefault from "SkeletonCard" /* 9653 */;
+import CollectiblesShopCardsGridDefault from "CollectiblesShopCardsGrid" /* 18398 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

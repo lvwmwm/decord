@@ -1,13 +1,13 @@
-// Module ID: 20016
-// Function ID: 20017
+// Module ID: 19973
+// Function ID: 19974
 // Name: ConsoleConnectionCoachmarkExperiment
-// Dependencies: [7571, 6006, 1071, 1455, 504, 2]
+// Dependencies: [7543, 5978, 1071, 1455, 504, 2]
 // Exports: useIsConsoleConnectionCoachmarkEligible
 
-// Module 20016 (ConsoleConnectionCoachmarkExperiment)
+// Module 19973 (ConsoleConnectionCoachmarkExperiment)
 import get_initialized from "get initialized" /* 504 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7571 */;
-import ConsentStore from "ConsentStore" /* 6006 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7543 */;
+import ConsentStore from "ConsentStore" /* 5978 */;
 import Constants from "Constants" /* 1071 */;
 import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;

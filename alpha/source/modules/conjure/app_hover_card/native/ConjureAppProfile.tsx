@@ -1,21 +1,21 @@
-// Module ID: 12580
-// Function ID: 12581
+// Module ID: 12665
+// Function ID: 12666
 // Name: ConjureAppProfile
-// Dependencies: [19, 17, 21, 575, 5327, 6051, 7753, 12581, 5854, 5855, 12582, 2]
+// Dependencies: [19, 17, 21, 575, 5299, 6023, 7725, 12666, 5826, 5827, 12667, 2]
 // Exports: default
 
-// Module 12580 (ConjureAppProfile)
+// Module 12665 (ConjureAppProfile)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Stack_Stack from "Stack/Stack" /* 5854 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import FastImageDefault from "FastImage" /* 6051 */;
-import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7753 */;
-import ConjureAppSheetIconDefault from "ConjureAppSheetIcon" /* 12581 */;
-import ConjureSharedProjectTypeTagsDefault from "ConjureSharedProjectTypeTags" /* 12582 */;
+import Stack_Stack from "Stack/Stack" /* 5826 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import FastImageDefault from "FastImage" /* 6023 */;
+import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7725 */;
+import ConjureAppSheetIconDefault from "ConjureAppSheetIcon" /* 12666 */;
+import ConjureSharedProjectTypeTagsDefault from "ConjureSharedProjectTypeTags" /* 12667 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;

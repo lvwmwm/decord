@@ -1,16 +1,16 @@
-// Module ID: 8190
-// Function ID: 8191
+// Module ID: 8162
+// Function ID: 8163
 // Name: useInitiateAgeVerification
-// Dependencies: [5, 32, 19, 1391, 1071, 8112, 8117, 8191, 504, 572, 8135, 8192, 8139, 2]
+// Dependencies: [5, 32, 19, 1391, 1071, 8084, 8089, 8163, 504, 572, 8107, 8164, 8111, 2]
 // Exports: useInitiateAgeVerification, useInitiateAgeVerificationV2
 
-// Module 8190 (useInitiateAgeVerification)
+// Module 8162 (useInitiateAgeVerification)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import Constants2 from "Constants" /* 8112 */;
-import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8117 */;
-import AgeVerificationURLActionCreators from "AgeVerificationURLActionCreators" /* 8139 */;
-import AgeVerificationRateLimit from "AgeVerificationRateLimit" /* 8191 */;
+import Constants2 from "Constants" /* 8084 */;
+import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8089 */;
+import AgeVerificationURLActionCreators from "AgeVerificationURLActionCreators" /* 8111 */;
+import AgeVerificationRateLimit from "AgeVerificationRateLimit" /* 8163 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -75,7 +75,7 @@ function useAgeVerificationRunner(onComplete) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -176,7 +176,7 @@ function useAgeVerificationRunner(onComplete) {
             tmp80(false);
           }
           c7 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         } catch (tmp80) {
           if (0 === c5) {
             c7 = 3;

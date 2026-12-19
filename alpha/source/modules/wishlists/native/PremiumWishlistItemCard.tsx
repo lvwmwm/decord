@@ -1,13 +1,13 @@
-// Module ID: 14122
-// Function ID: 14123
+// Module ID: 14190
+// Function ID: 14191
 // Name: PremiumWishlistItemCard
-// Dependencies: [19, 21, 8893, 8894, 2]
+// Dependencies: [19, 21, 8865, 8866, 2]
 // Exports: default
 
-// Module 14122 (PremiumWishlistItemCard)
+// Module 14190 (PremiumWishlistItemCard)
 import Fragment from "Fragment" /* 21 */;
-import SKUPreview from "SKUPreview" /* 8893 */;
-import WishlistItemCardBaseDefault from "WishlistItemCardBase" /* 8894 */;
+import SKUPreview from "SKUPreview" /* 8865 */;
+import WishlistItemCardBaseDefault from "WishlistItemCardBase" /* 8866 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 

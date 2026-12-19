@@ -1,10 +1,10 @@
-// Module ID: 8133
-// Function ID: 8134
+// Module ID: 8105
+// Function ID: 8106
 // Name: StageInstanceActionCreators
 // Dependencies: [5, 1071, 1288, 2]
 // Exports: endStageInstance, startStageInstance, updateStageInstance
 
-// Module 8133 (StageInstanceActionCreators)
+// Module 8105 (StageInstanceActionCreators)
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;

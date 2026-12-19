@@ -1,12 +1,12 @@
-// Module ID: 12167
-// Function ID: 12168
+// Module ID: 12320
+// Function ID: 12321
 // Name: ConversationsAnalytics
-// Dependencies: [5179, 1071, 1259, 2]
+// Dependencies: [5151, 1071, 1259, 2]
 
-// Module 12167 (ConversationsAnalytics)
+// Module 12320 (ConversationsAnalytics)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

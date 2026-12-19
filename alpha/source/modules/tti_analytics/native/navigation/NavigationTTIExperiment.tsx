@@ -1,9 +1,9 @@
-// Module ID: 19240
-// Function ID: 19241
+// Module ID: 19297
+// Function ID: 19298
 // Name: NavigationTTIExperiment
 // Dependencies: [1455, 2]
 
-// Module 19240 (NavigationTTIExperiment)
+// Module 19297 (NavigationTTIExperiment)
 import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 

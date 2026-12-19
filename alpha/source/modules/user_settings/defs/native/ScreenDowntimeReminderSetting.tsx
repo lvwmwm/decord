@@ -1,18 +1,18 @@
-// Module ID: 17952
-// Function ID: 17953
+// Module ID: 18009
+// Function ID: 18010
 // Name: ScreenDowntimeReminderSetting
-// Dependencies: [11035, 8586, 17242, 8443, 11993, 1114, 504, 17953, 17927, 2]
+// Dependencies: [11203, 8558, 17298, 8415, 12146, 1114, 504, 18010, 17984, 2]
 
-// Module 17952 (ScreenDowntimeReminderSetting)
+// Module 18009 (ScreenDowntimeReminderSetting)
 import get_initialized from "get initialized" /* 504 */;
 import intl2 from "intl" /* 1114 */;
-import useUserLinks from "useUserLinks" /* 8443 */;
-import SettingsConstants from "SettingsConstants" /* 8586 */;
-import useUserIsTeenAgeGroupDefault from "useUserIsTeenAgeGroup" /* 17242 */;
-import MobileNotifSettings from "MobileNotifSettings" /* 17927 */;
-import NotificationActionCreatorsDefault from "NotificationActionCreators" /* 17953 */;
-import NotificationSettingsStore from "NotificationSettingsStore" /* 11035 */;
-import SettingBuilders_mod from "SettingBuilders" /* 11993 */;
+import useUserLinks from "useUserLinks" /* 8415 */;
+import SettingsConstants from "SettingsConstants" /* 8558 */;
+import useUserIsTeenAgeGroupDefault from "useUserIsTeenAgeGroup" /* 17298 */;
+import MobileNotifSettings from "MobileNotifSettings" /* 17984 */;
+import NotificationActionCreatorsDefault from "NotificationActionCreators" /* 18010 */;
+import NotificationSettingsStore from "NotificationSettingsStore" /* 11203 */;
+import SettingBuilders_mod from "SettingBuilders" /* 12146 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

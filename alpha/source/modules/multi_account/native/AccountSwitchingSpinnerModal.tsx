@@ -1,17 +1,17 @@
-// Module ID: 20709
-// Function ID: 20710
+// Module ID: 20665
+// Function ID: 20666
 // Name: AccountSwitchingSpinnerModal
-// Dependencies: [19, 17, 21, 5327, 575, 12171, 1114, 6797, 1091, 2]
+// Dependencies: [19, 17, 21, 5299, 575, 12324, 1114, 6769, 1091, 2]
 
-// Module 20709 (AccountSwitchingSpinnerModal)
+// Module 20665 (AccountSwitchingSpinnerModal)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import intl2 from "intl" /* 1114 */;
-import useAppFrameDefault from "useAppFrame" /* 12171 */;
+import useAppFrameDefault from "useAppFrame" /* 12324 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 class AccountSwitchingSpinnerModal {

@@ -1,11 +1,11 @@
-// Module ID: 18537
-// Function ID: 18538
+// Module ID: 18594
+// Function ID: 18595
 // Name: RemoteAuthUtils
-// Dependencies: [32, 5, 1410, 18535, 2]
+// Dependencies: [32, 5, 1410, 18592, 2]
 // Exports: decodeEncodedUserRecord
 
-// Module 18537 (RemoteAuthUtils)
-import RemoteAuthCryptoDefault from "RemoteAuthCrypto" /* 18535 */;
+// Module 18594 (RemoteAuthUtils)
+import RemoteAuthCryptoDefault from "RemoteAuthCrypto" /* 18592 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserRecord from "UserRecord" /* 1410 */;
@@ -29,7 +29,7 @@ let obj = function _decodeEncodedUserRecord() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {

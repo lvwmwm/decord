@@ -1,18 +1,18 @@
-// Module ID: 5970
-// Function ID: 5971
+// Module ID: 5942
+// Function ID: 5943
 // Name: Authorize
-// Dependencies: [5179, 5697, 1071, 5971, 5972, 5973, 5264, 1083, 5956, 2]
+// Dependencies: [5151, 5669, 1071, 5943, 5944, 5945, 5236, 1083, 5928, 2]
 // Exports: filterScopes, parseOAuth2AuthorizeProps
 
-// Module 5970 (Authorize)
+// Module 5942 (Authorize)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5264 */;
-import QueryStringUtils from "QueryStringUtils" /* 5956 */;
-import scopes from "scopes" /* 5971 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 5972 */;
-import _mod5973 from "module_5973" /* 5973 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5697 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5236 */;
+import QueryStringUtils from "QueryStringUtils" /* 5928 */;
+import scopes from "scopes" /* 5943 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 5944 */;
+import _mod5945 from "module_5945" /* 5945 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5669 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -27,7 +27,7 @@ export function filterScopes(items) {
     const RemovedScopes = scopes.RemovedScopes;
     return !RemovedScopes.includes(item);
   });
-  const hasItem = found.includes(OAuth2Scopes.OAuth2Scopes.BOT) && !found.includes(tmp(5972).OAuth2Scopes.APPLICATIONS_COMMANDS);
+  const hasItem = found.includes(OAuth2Scopes.OAuth2Scopes.BOT) && !found.includes(tmp(5944).OAuth2Scopes.APPLICATIONS_COMMANDS);
   if (hasItem) {
     found.push(OAuth2Scopes.OAuth2Scopes.APPLICATIONS_COMMANDS);
   }
@@ -43,7 +43,7 @@ export function parseOAuth2AuthorizeProps(query) {
       return guild_id;
     }
   }
-  const obj = _mod5973;
+  const obj = _mod5945;
   const parsed = obj.parse(query, { arrayFormat: "bracket" });
   let NONE = PermissionUtilsAll.NONE;
   try {
@@ -73,7 +73,7 @@ export function parseOAuth2AuthorizeProps(query) {
   }
   const scope = parsed.scope;
   const tmp11 = sanitizeOAuthGuild(guild_id);
-  const getFirstQueryStringValue = tmp(5956).getFirstQueryStringValue;
+  const getFirstQueryStringValue = tmp(5928).getFirstQueryStringValue;
   QueryStringUtils;
   let str4 = getFirstQueryStringValue(scope);
   if (str4 == null) {

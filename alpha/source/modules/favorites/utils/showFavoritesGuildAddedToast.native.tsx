@@ -1,13 +1,13 @@
-// Module ID: 10923
-// Function ID: 10924
+// Module ID: 10896
+// Function ID: 10897
 // Name: showFavoritesGuildAddedToast
-// Dependencies: [6046, 1114, 9996, 2]
+// Dependencies: [6018, 1114, 9968, 2]
 // Exports: default
 
-// Module 10923 (showFavoritesGuildAddedToast)
+// Module 10896 (showFavoritesGuildAddedToast)
 import intl2 from "intl" /* 1114 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6046 */;
-import StarIcon from "StarIcon" /* 9996 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6018 */;
+import StarIcon from "StarIcon" /* 9968 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/favorites/utils/showFavoritesGuildAddedToast.native.tsx");

@@ -1,10 +1,10 @@
-// Module ID: 8875
-// Function ID: 8876
+// Module ID: 8847
+// Function ID: 8848
 // Name: CollectiblesStorefrontPricingIntegrationExperiment
 // Dependencies: [1455, 2]
 // Exports: getCollectiblesStorefrontPricingFetchOnShopButtonPrefetch, useCollectiblesStorefrontPricingIntegrationEnabled
 
-// Module 8875 (CollectiblesStorefrontPricingIntegrationExperiment)
+// Module 8847 (CollectiblesStorefrontPricingIntegrationExperiment)
 import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 

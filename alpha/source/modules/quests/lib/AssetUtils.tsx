@@ -1,22 +1,22 @@
-// Module ID: 9956
-// Function ID: 9957
+// Module ID: 9928
+// Function ID: 9929
 // Name: AssetUtils
-// Dependencies: [6201, 1071, 9957, 9958, 9959, 9960, 9961, 9812, 9968, 9969, 6209, 1383, 2030, 2]
+// Dependencies: [6173, 1071, 9929, 9930, 9931, 9932, 9933, 9784, 9940, 9941, 6181, 1383, 2030, 2]
 // Exports: buildUrl, getDevicePixelScaledDimensions, getQuestAsset, getScaledFirstFrameImageUrl, getScaledImageUrl, resolveAdCreativeCdnUrl, resolveOptionalAdCreativeCdnUrl
 
-// Module 9956 (AssetUtils)
+// Module 9928 (AssetUtils)
 import URLUtilsDefault from "URLUtils" /* 1383 */;
 import react_nativeDefault from "react-native" /* 2030 */;
-import FirstPartyQuestTaskTypes2 from "FirstPartyQuestTaskTypes" /* 6209 */;
-import QuestRewardTypes from "QuestRewardTypes" /* 9812 */;
-import _modDef9957 from "module_9957" /* 9957 */;
-import _modDef9958 from "module_9958" /* 9958 */;
-import _modDef9959 from "module_9959" /* 9959 */;
-import _modDef9960 from "module_9960" /* 9960 */;
-import QuestRewardUtils from "QuestRewardUtils" /* 9961 */;
-import _modDef9968 from "module_9968" /* 9968 */;
-import _modDef9969 from "module_9969" /* 9969 */;
-import QuestConstants from "QuestConstants" /* 6201 */;
+import FirstPartyQuestTaskTypes2 from "FirstPartyQuestTaskTypes" /* 6181 */;
+import QuestRewardTypes from "QuestRewardTypes" /* 9784 */;
+import _modDef9929 from "module_9929" /* 9929 */;
+import _modDef9930 from "module_9930" /* 9930 */;
+import _modDef9931 from "module_9931" /* 9931 */;
+import _modDef9932 from "module_9932" /* 9932 */;
+import QuestRewardUtils from "QuestRewardUtils" /* 9933 */;
+import _modDef9940 from "module_9940" /* 9940 */;
+import _modDef9941 from "module_9941" /* 9941 */;
+import QuestConstants from "QuestConstants" /* 6173 */;
 import Constants from "Constants" /* 1071 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -226,7 +226,7 @@ let obj3 = { VIDEO: "url", THUMBNAIL: "thumbnail", CAPTION: "caption", TRANSCRIP
 let obj4 = { TIER_1: 1, [1]: "TIER_1", TIER_2: 2, [2]: "TIER_2", TIER_3: 3, [3]: "TIER_3", TIER_4: 4, [4]: "TIER_4" };
 let obj5 = { variant: obj2.VIDEO, property: obj3.VIDEO };
 let closure_11 = { [QuestAssetType.VIDEO_PLAYER_VIDEO]: obj5, [QuestAssetType.VIDEO_PLAYER_VIDEO_LOW_RES]: { variant: obj2.VIDEO_LOW_RES, property: obj3.VIDEO }, [QuestAssetType.VIDEO_PLAYER_VIDEO_HLS]: { variant: obj2.VIDEO_HLS, property: obj3.VIDEO }, [QuestAssetType.VIDEO_PLAYER_THUMBNAIL]: { variant: obj2.VIDEO, property: obj3.THUMBNAIL }, [QuestAssetType.VIDEO_PLAYER_CAPTION]: { variant: obj2.VIDEO, property: obj3.CAPTION }, [QuestAssetType.VIDEO_PLAYER_TRANSCRIPT]: { variant: obj2.VIDEO, property: obj3.TRANSCRIPT } };
-const obj11 = { [TIER_1]: _modDef9957, [TIER_2]: _modDef9958, [TIER_3]: _modDef9959, [TIER_4]: _modDef9960 };
+const obj11 = { [TIER_1]: _modDef9929, [TIER_2]: _modDef9930, [TIER_3]: _modDef9931, [TIER_4]: _modDef9932 };
 ({ TIER_1, TIER_2, TIER_3, TIER_4 } = obj4);
 let size = size_mod;
 let result = size.fileFinishedImporting("modules/quests/lib/AssetUtils.tsx");
@@ -289,10 +289,10 @@ export function getQuestAsset(quest, GAME_TILE, DARK, flag, arg4) {
         obj5 = { url: tmp29, mimetype: "video/webm", isAnimated: true };
         const obj3 = { url: tmp29, mimetype: "video/webm", isAnimated: true };
       } else if (flag) {
-        obj5 = { url: _modDef9968, mimetype: "video/mp4", isAnimated: true };
-        const obj4 = { url: _modDef9968, mimetype: "video/mp4", isAnimated: true };
+        obj5 = { url: _modDef9940, mimetype: "video/mp4", isAnimated: true };
+        const obj4 = { url: _modDef9940, mimetype: "video/mp4", isAnimated: true };
       } else {
-        obj5 = { url: _modDef9969, mimetype: "video/webm", isAnimated: true };
+        obj5 = { url: _modDef9941, mimetype: "video/webm", isAnimated: true };
       }
       return obj5;
     } else {

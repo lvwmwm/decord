@@ -1,15 +1,15 @@
-// Module ID: 6075
-// Function ID: 6076
+// Module ID: 6047
+// Function ID: 6048
 // Name: BrowserManager
-// Dependencies: [5, 17, 1382, 6076, 6077, 560, 1091, 6043, 1258, 2]
+// Dependencies: [5, 17, 1382, 6048, 6049, 560, 1091, 6015, 1258, 2]
 // Exports: browserManagerClearWebsiteData, browserManagerCloseBrowser, browserManagerOpenUrl, browserManagerSelectBrowser, getBrowserManagerSelectedBrowser, getIsInAppBrowserOpen, openPlayStoreInlineInstall, subscribeToIsInAppBrowserOpen, useBrowserManagerSelectedBrowser, useBrowserManagerSupportsInAppBrowser, useIsInAppBrowserOpen
 
-// Module 6075 (BrowserManager)
+// Module 6047 (BrowserManager)
 import react_native from "react-native" /* 17 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import LinkingDefault from "Linking" /* 6043 */;
-import react_native2 from "react-native" /* 6076 */;
-import react_nativeDefault2 from "react-native" /* 6077 */;
+import LinkingDefault from "Linking" /* 6015 */;
+import react_native2 from "react-native" /* 6048 */;
+import react_nativeDefault2 from "react-native" /* 6049 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import module_560 from "module_560" /* 560 */;
@@ -35,7 +35,7 @@ let obj = function _browserManagerClearWebsiteData() {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -68,7 +68,7 @@ let obj = function _browserManagerClearWebsiteData() {
           return obj;
         }
         c0 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       } catch (tmp7) {
         c0 = 3;
         throw tmp7;

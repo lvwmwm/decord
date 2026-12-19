@@ -1,18 +1,18 @@
-// Module ID: 10458
-// Function ID: 10459
+// Module ID: 10431
+// Function ID: 10432
 // Name: SubscriptionAccountHoldNotice
-// Dependencies: [19, 17, 1071, 21, 5327, 575, 1189, 10459, 5855, 1114, 2182, 5869, 2]
+// Dependencies: [19, 17, 1071, 21, 5299, 575, 1189, 10432, 5827, 1114, 2182, 5841, 2]
 // Exports: default
 
-// Module 10458 (SubscriptionAccountHoldNotice)
+// Module 10431 (SubscriptionAccountHoldNotice)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import PremiumUtils from "PremiumUtils" /* 2182 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10459 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10432 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -46,7 +46,7 @@ export default function SubscriptionAccountHoldNotice(subscription) {
     const Icon = subscription(1189).Icon;
     items = [closure_6(Icon, obj3), ];
     const obj4 = { style: tmp.text, variant: "body-sm/medium", children: format(v7I21Iz, obj5) };
-    const Text = subscription(5855).Text;
+    const Text = subscription(5827).Text;
     const intl = subscription(1114).intl;
     format = intl.format;
     obj5 = { endDate: subscription.currentPeriodEnd, planDescription: obj6.getDisplayName(subscription.planId) };
@@ -63,7 +63,7 @@ export default function SubscriptionAccountHoldNotice(subscription) {
           return c3(obj.getExternalSubscriptionMethodUrl(subscription.paymentGateway, "PAYMENT_SOURCE_MANAGEMENT"));
         }
     };
-    const Button = subscription(5869).Button;
+    const Button = subscription(5841).Button;
     intl2 = subscription(1114).intl;
     items1[1] = closure_6(Button, obj7);
     tmp2 = closure_7(closure_4, obj);

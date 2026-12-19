@@ -1,9 +1,9 @@
-// Module ID: 8628
-// Function ID: 8629
+// Module ID: 8600
+// Function ID: 8601
 // Name: GameServerProviderType
 // Dependencies: [2]
 
-// Module 8628 (GameServerProviderType)
+// Module 8600 (GameServerProviderType)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/GameServerProviderType.tsx");

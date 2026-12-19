@@ -1,17 +1,17 @@
-// Module ID: 12586
-// Function ID: 12587
+// Module ID: 12671
+// Function ID: 12672
 // Name: useConjureRecipientFrame
-// Dependencies: [5, 32, 19, 5508, 5509, 12587, 5510, 504, 10020, 1288, 7951, 2]
+// Dependencies: [5, 32, 19, 5480, 5481, 12672, 5482, 504, 9992, 1288, 7923, 2]
 // Exports: default
 
-// Module 12586 (useConjureRecipientFrame)
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5510 */;
-import leaveFrame from "leaveFrame" /* 7951 */;
+// Module 12671 (useConjureRecipientFrame)
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5482 */;
+import leaveFrame from "leaveFrame" /* 7923 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import FramesStore from "FramesStore" /* 5508 */;
-import FramesConstants from "FramesConstants" /* 5509 */;
+import FramesStore from "FramesStore" /* 5480 */;
+import FramesConstants from "FramesConstants" /* 5481 */;
 import size from "module_2" /* 2 */;
 
 let applicationId, c5;
@@ -128,7 +128,7 @@ export default function useConjureRecipientFrame(channelId) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } else {
           let c4;
@@ -175,7 +175,7 @@ export default function useConjureRecipientFrame(channelId) {
                 const tmp14 = closure_130_0;
                 if (tmp14) {
                   applicationId = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "JSON", done: "+95" };
                 } else {
                   const tmp15 = closure_1_14;
                   if (!tmp15) {
@@ -206,7 +206,7 @@ export default function useConjureRecipientFrame(channelId) {
                 c4 = 0;
               }
               applicationId = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "+95" };
             }
           } catch (tmp37) {
             if (0 === c4) {

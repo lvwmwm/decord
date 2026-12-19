@@ -1,27 +1,27 @@
-// Module ID: 11663
-// Function ID: 11664
+// Module ID: 11817
+// Function ID: 11818
 // Name: EmojiPickerActionSheet
-// Dependencies: [32, 19, 17, 1391, 11229, 1071, 1394, 21, 5327, 575, 8558, 1661, 11225, 7448, 1636, 1382, 7762, 7789, 11227, 5764, 11662, 11664, 5855, 1114, 7516, 11666, 2182, 11651, 2127, 5766, 5767, 11214, 7748, 5928, 11228, 11269, 11288, 2]
+// Dependencies: [32, 19, 17, 1391, 11394, 1071, 1394, 21, 5299, 575, 8530, 1661, 11390, 7420, 1636, 1382, 7734, 7761, 11392, 5736, 11816, 11818, 5827, 1114, 7488, 11820, 2182, 11805, 2127, 5738, 5739, 11379, 7720, 5900, 11393, 11434, 11453, 2]
 // Exports: default
 
-// Module 11663 (EmojiPickerActionSheet)
+// Module 11817 (EmojiPickerActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
 import EmojiConstants from "EmojiConstants" /* 1394 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import SearchBar2 from "SearchBar" /* 7516 */;
-import EmojiPickerUtils from "EmojiPickerUtils" /* 11225 */;
-import EmojiPickerListConstants from "EmojiPickerListConstants" /* 11229 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11662 */;
-import BurstReactionToggleDefault from "BurstReactionToggle" /* 11666 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import SearchBar2 from "SearchBar" /* 7488 */;
+import EmojiPickerUtils from "EmojiPickerUtils" /* 11390 */;
+import EmojiPickerListConstants from "EmojiPickerListConstants" /* 11394 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11816 */;
+import BurstReactionToggleDefault from "BurstReactionToggle" /* 11820 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import UserStore from "UserStore" /* 1391 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -33,7 +33,7 @@ let obj6;
 let obj7;
 let tmp5;
 let unpackModuleId;
-const DoubleTapReminderToast = tmp5(11664);
+const DoubleTapReminderToast = tmp5(11818);
 let react = react_mod;
 const View = react_native.View;
 const EmojiPickerSource = EmojiPickerListConstants.EmojiPickerSource;

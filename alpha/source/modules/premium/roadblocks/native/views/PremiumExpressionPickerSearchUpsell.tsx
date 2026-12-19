@@ -1,17 +1,17 @@
-// Module ID: 11252
-// Function ID: 11253
+// Module ID: 11417
+// Function ID: 11418
 // Name: PremiumExpressionPickerSearchUpsell
-// Dependencies: [19, 17, 21, 575, 5327, 6961, 5855, 2]
+// Dependencies: [19, 17, 21, 575, 5299, 6933, 5827, 2]
 // Exports: default
 
-// Module 11252 (PremiumExpressionPickerSearchUpsell)
+// Module 11417 (PremiumExpressionPickerSearchUpsell)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import Pressables from "Pressables" /* 6961 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import Pressables from "Pressables" /* 6933 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let c3;

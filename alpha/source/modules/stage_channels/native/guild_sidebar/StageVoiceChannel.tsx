@@ -1,32 +1,32 @@
-// Module ID: 18790
-// Function ID: 18791
+// Module ID: 18847
+// Function ID: 18848
 // Name: StageVoiceChannel
-// Dependencies: [19, 17, 9901, 5259, 5506, 6195, 5524, 5183, 1071, 5892, 21, 1114, 5327, 575, 504, 6174, 18791, 6185, 6179, 6879, 6780, 2026, 9234, 10789, 5952, 10034, 18668, 18779, 18673, 2]
+// Dependencies: [19, 17, 9873, 5231, 5478, 6167, 5496, 5155, 1071, 5864, 21, 1114, 5299, 575, 504, 6146, 18848, 6157, 6151, 6851, 6752, 2026, 9206, 10762, 5924, 10006, 18725, 18836, 18730, 2]
 
-// Module 18790 (StageVoiceChannel)
+// Module 18847 (StageVoiceChannel)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2026 */;
-import SortedVoiceStateStore2 from "SortedVoiceStateStore" /* 5524 */;
-import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5892 */;
-import useChannelNameDefault from "useChannelName" /* 5952 */;
-import StageMediaHooks from "StageMediaHooks" /* 6174 */;
-import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6780 */;
-import useShowMemberVerificationGate from "useShowMemberVerificationGate" /* 6879 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9234 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10789 */;
-import ChannelItemDefault from "ChannelItem" /* 18668 */;
-import ChannelInfoDefault from "ChannelInfo" /* 18779 */;
-import useStageChannelSpeakerVoiceStatesDefault from "useStageChannelSpeakerVoiceStates" /* 18791 */;
+import SortedVoiceStateStore2 from "SortedVoiceStateStore" /* 5496 */;
+import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5864 */;
+import useChannelNameDefault from "useChannelName" /* 5924 */;
+import StageMediaHooks from "StageMediaHooks" /* 6146 */;
+import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6752 */;
+import useShowMemberVerificationGate from "useShowMemberVerificationGate" /* 6851 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9206 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10762 */;
+import ChannelItemDefault from "ChannelItem" /* 18725 */;
+import ChannelInfoDefault from "ChannelInfo" /* 18836 */;
+import useStageChannelSpeakerVoiceStatesDefault from "useStageChannelSpeakerVoiceStates" /* 18848 */;
 import react from "react" /* 19 */;
-import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9901 */;
-import PermissionStore from "PermissionStore" /* 5259 */;
-import ReadStateStore from "ReadStateStore" /* 5506 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6195 */;
-import StageInstanceStore from "StageInstanceStore" /* 5183 */;
+import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9873 */;
+import PermissionStore from "PermissionStore" /* 5231 */;
+import ReadStateStore from "ReadStateStore" /* 5478 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6167 */;
+import StageInstanceStore from "StageInstanceStore" /* 5155 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 const SortedVoiceStateStore = SortedVoiceStateStore2;
@@ -71,8 +71,8 @@ const memoResult = react.memo(function StageVoiceChannel(channel) {
   if (arr3 == null) {
     arr3 = NO_VOICE_STATES;
   }
-  const tmp2Result = channel(6185);
-  const stageParticipantsCount = tmp2Result.useStageParticipantsCount(channel.id, tmp2(6179).StageChannelParticipantNamedIndex.AUDIENCE);
+  const tmp2Result = channel(6157);
+  const stageParticipantsCount = tmp2Result.useStageParticipantsCount(channel.id, tmp2(6151).StageChannelParticipantNamedIndex.AUDIENCE);
   const sum = stageParticipantsCount + arr3.length;
   const items2 = [channel];
   const items3 = [channel.id];
@@ -96,7 +96,7 @@ const memoResult = react.memo(function StageVoiceChannel(channel) {
     const result = obj.openChannelLongPressActionSheet(channel.id);
   }, items3);
   const tmp10 = useChannelNameDefault(channel, false);
-  const tmp2Result2 = channel(10034);
+  const tmp2Result2 = channel(10006);
   const isConnectedToVoiceChannel = tmp2Result2.useIsConnectedToVoiceChannel(channel);
   if (stageInstance != null) {
     topic = stageInstance.topic;

@@ -1,25 +1,25 @@
-// Module ID: 14554
-// Function ID: 14555
+// Module ID: 14623
+// Function ID: 14624
 // Name: FocusedControls
-// Dependencies: [19, 17, 1071, 21, 5327, 1189, 1661, 11758, 5881, 7720, 1502, 8204, 14555, 14559, 10038, 5838, 7762, 7789, 13278, 14563, 1259, 2]
+// Dependencies: [19, 17, 1071, 21, 5299, 1189, 1661, 11912, 5853, 7692, 1502, 8176, 14624, 14628, 10010, 5810, 7734, 7761, 13349, 14632, 1259, 2]
 
-// Module 14554 (FocusedControls)
+// Module 14623 (FocusedControls)
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 1189 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
 import _mod1661 from "module_1661" /* 1661 */;
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5838 */;
-import timing_timing from "timing/timing" /* 5881 */;
-import inlineStyles from "inlineStyles" /* 8204 */;
-import RevealProvider from "RevealProvider" /* 10038 */;
-import useIsInvitedToSpeakDefault from "useIsInvitedToSpeak" /* 11758 */;
-import useGlobalStatusIndicatorState from "useGlobalStatusIndicatorState" /* 14555 */;
-import GlobalStatusIndicator from "GlobalStatusIndicator" /* 14559 */;
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5810 */;
+import timing_timing from "timing/timing" /* 5853 */;
+import inlineStyles from "inlineStyles" /* 8176 */;
+import RevealProvider from "RevealProvider" /* 10010 */;
+import useIsInvitedToSpeakDefault from "useIsInvitedToSpeak" /* 11912 */;
+import useGlobalStatusIndicatorState from "useGlobalStatusIndicatorState" /* 14624 */;
+import GlobalStatusIndicator from "GlobalStatusIndicator" /* 14628 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap, obj1;
@@ -96,7 +96,7 @@ function FocusedControlsHeader(arg0) {
   const View = _modDef1661.View;
   rect = { top: !tmp9, left: isTouchingLeftScreenEdge, right: true, children: metroImportDefault(hasOwnProperty, obj3) };
   obj3 = { style: tmp.headerContainer, children: header };
-  SafeAreaPaddingView = tmp2(7720).SafeAreaPaddingView;
+  SafeAreaPaddingView = tmp2(7692).SafeAreaPaddingView;
   return metroImportDefault(View, obj2);
 }
 function FocusedControlsHeaderGradient() {
@@ -174,7 +174,7 @@ const memoResult = react.memo(function FocusedControlsRevamped(disableGradient) 
   const globalStatusIndicatorState = obj.useGlobalStatusIndicatorState();
   const obj2 = GlobalStatusIndicator;
   const globalStatusIndicatorHeightSharedValue = obj2.useGlobalStatusIndicatorHeightSharedValue(globalStatusIndicatorState);
-  const tmp6 = analyticsLocations(11758)();
+  const tmp6 = analyticsLocations(11912)();
   let reveal = react.useContext(RevealProvider.RevealContext).reveal;
   const obj3 = useIsScreenReaderEnabled;
   const isScreenReaderEnabled = obj3.useIsScreenReaderEnabled();
@@ -244,9 +244,9 @@ const memoResult = react.memo(function FocusedControlsRevamped(disableGradient) 
   FocusedControlsTsx5.__workletHash = 13660104452358;
   FocusedControlsTsx5.__initData = tmp16;
   const animatedStyle = useAnimatedStyle(FocusedControlsTsx5);
-  const tmp5Result = analyticsLocations(7762);
-  analyticsLocations = tmp5Result(tmp5(7789).FOCUSED_VOICE_CONTROLS).analyticsLocations;
-  dependencyMap = tmp5(13278)();
+  const tmp5Result = analyticsLocations(7734);
+  analyticsLocations = tmp5Result(tmp5(7761).FOCUSED_VOICE_CONTROLS).analyticsLocations;
+  dependencyMap = tmp5(13349)();
   const View = tmp5(1661).View;
   const tmp23 = closure_8;
   if (containerStyle == null) {
@@ -294,7 +294,7 @@ const memoResult = react.memo(function FocusedControlsRevamped(disableGradient) 
         reveal,
         children
       };
-      tmp28Result = tmp28(tmp5(14563), obj5);
+      tmp28Result = tmp28(tmp5(14632), obj5);
     }
   }
   items7[2] = tmp28Result;

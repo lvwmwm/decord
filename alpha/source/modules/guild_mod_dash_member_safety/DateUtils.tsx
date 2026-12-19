@@ -1,12 +1,12 @@
-// Module ID: 9888
-// Function ID: 9889
+// Module ID: 9860
+// Function ID: 9861
 // Name: guild_mod_dash_member_safety/DateUtils
-// Dependencies: [1114, 8415, 2]
+// Dependencies: [1114, 8387, 2]
 // Exports: formatDateRelativeTime, getJoinedAtTimestamp, getMembersTableTimestampFormatter
 
-// Module 9888 (guild_mod_dash_member_safety/DateUtils)
+// Module 9860 (guild_mod_dash_member_safety/DateUtils)
 import intl from "intl" /* 1114 */;
-import getTimestampStringDefault from "getTimestampString" /* 8415 */;
+import getTimestampStringDefault from "getTimestampString" /* 8387 */;
 import size from "module_2" /* 2 */;
 
 function getJoinedAtDateFormatter() {

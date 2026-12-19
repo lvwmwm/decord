@@ -1,11 +1,11 @@
-// Module ID: 9232
-// Function ID: 9233
+// Module ID: 9204
+// Function ID: 9205
 // Name: useIsWindowSmall
-// Dependencies: [5477, 2]
+// Dependencies: [5449, 2]
 // Exports: default, useIsWindowSmall
 
-// Module 9232 (useIsWindowSmall)
-import useWindowSizeClassifier from "useWindowSizeClassifier" /* 5477 */;
+// Module 9204 (useIsWindowSmall)
+import useWindowSizeClassifier from "useWindowSizeClassifier" /* 5449 */;
 import size from "module_2" /* 2 */;
 
 const useWindowSizeClassifierDefault = useWindowSizeClassifier;

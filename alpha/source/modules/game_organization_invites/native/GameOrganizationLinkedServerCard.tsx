@@ -1,21 +1,21 @@
-// Module ID: 12550
-// Function ID: 12551
+// Module ID: 12635
+// Function ID: 12636
 // Name: GameOrganizationLinkedServerCard
-// Dependencies: [19, 17, 21, 6803, 5327, 575, 1418, 6954, 5854, 5855, 1114, 2]
+// Dependencies: [19, 17, 21, 6775, 5299, 575, 1418, 6926, 5826, 5827, 1114, 2]
 // Exports: default
 
-// Module 12550 (GameOrganizationLinkedServerCard)
+// Module 12635 (GameOrganizationLinkedServerCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
-import Stack_Stack from "Stack/Stack" /* 5854 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import GuildIcon from "GuildIcon" /* 6803 */;
-import Card_Card from "Card/Card" /* 6954 */;
+import Stack_Stack from "Stack/Stack" /* 5826 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import GuildIcon from "GuildIcon" /* 6775 */;
+import Card_Card from "Card/Card" /* 6926 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
 
 const GuildIconDefault = GuildIcon;
@@ -83,13 +83,13 @@ export default function GameOrganizationLinkedServerCard(linkedGuild) {
   let tmp7Result = null;
   if (null != presenceCount) {
     const obj8 = { direction: "horizontal", align: "center", spacing: nativeDefault.space.PX_6, style: tmp.autoWidth, children: items3 };
-    const Stack4 = tmp4(5854).Stack;
+    const Stack4 = tmp4(5826).Stack;
     const obj9 = { style: items2 };
     items2 = [, ];
     ({ dot: arr3[0], onlineDot: arr3[1] } = tmp);
     items3 = [React3(View, obj9), ];
     const obj10 = { variant: "body-sm/medium", color: "text-subtle", children: intl.formatToPlainString(intl3.t["LC+S+m"], obj11) };
-    const Text = tmp4(5855).Text;
+    const Text = tmp4(5827).Text;
     intl = tmp4(1114).intl;
     obj11 = { membersOnline: presenceCount };
     items3[1] = React3(Text, obj10);
@@ -99,13 +99,13 @@ export default function GameOrganizationLinkedServerCard(linkedGuild) {
   let tmp7Result2 = null;
   if (null != memberCount) {
     const obj12 = { direction: "horizontal", align: "center", spacing: nativeDefault.space.PX_6, style: tmp.autoWidth, children: items6 };
-    const Stack5 = tmp4(5854).Stack;
+    const Stack5 = tmp4(5826).Stack;
     const obj13 = { style: items5 };
     items5 = [, ];
     ({ dot: arr6[0], membersDot: arr6[1] } = tmp);
     items6 = [React3(View, obj13), ];
     const obj14 = { variant: "body-sm/medium", color: "text-subtle", children: intl2.formatToPlainString(intl3.t.zRl6XR, obj15) };
-    const Text2 = tmp4(5855).Text;
+    const Text2 = tmp4(5827).Text;
     intl2 = tmp4(1114).intl;
     obj15 = { count: memberCount };
     items6[1] = React3(Text2, obj14);

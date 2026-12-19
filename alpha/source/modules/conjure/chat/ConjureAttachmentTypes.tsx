@@ -1,11 +1,11 @@
-// Module ID: 19357
-// Function ID: 19358
+// Module ID: 10983
+// Function ID: 10984
 // Name: ConjureAttachmentTypes
-// Dependencies: [6014, 2]
-// Exports: conjureAttachmentLimit, formatConjureAttachmentLimit, isConjureAttachmentWithinLimit
+// Dependencies: [5986, 2]
+// Exports: conjureAttachmentLimit, formatConjureAttachmentLimit, isConjureAttachmentWithinLimit, isViewableConjureImage
 
-// Module 19357 (ConjureAttachmentTypes)
-import FileSizeUtils from "FileSizeUtils" /* 6014 */;
+// Module 10983 (ConjureAttachmentTypes)
+import FileSizeUtils from "FileSizeUtils" /* 5986 */;
 import size from "module_2" /* 2 */;
 
 const set = new Set(["image/png", "image/jpeg", "image/gif", "image/webp"]);
@@ -14,6 +14,10 @@ let c4 = 52428800;
 const result = size.fileFinishedImporting("modules/conjure/chat/ConjureAttachmentTypes.tsx");
 
 export const CONJURE_VIEWABLE_IMAGE_TYPES = set;
+export function isViewableConjureImage(id) {
+  const hasItem = null != id.id && set.has(id.content_type);
+  return hasItem;
+}
 export const CONJURE_MAX_IMAGE_ATTACHMENT_BYTES = 5242880;
 export const CONJURE_MAX_ATTACHMENT_BYTES = 52428800;
 export const CONJURE_MAX_ATTACHMENTS_PER_MESSAGE = 10;

@@ -1,13 +1,13 @@
-// Module ID: 13316
-// Function ID: 13317
+// Module ID: 13387
+// Function ID: 13388
 // Name: TrackSectionHeader
-// Dependencies: [12444, 5862, 1267, 2]
+// Dependencies: [11042, 5834, 1267, 2]
 // Exports: default
 
-// Module 13316 (TrackSectionHeader)
+// Module 13387 (TrackSectionHeader)
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
-import useTrackImpressionDefault from "useTrackImpression" /* 5862 */;
-import AppLauncherStore from "AppLauncherStore" /* 12444 */;
+import useTrackImpressionDefault from "useTrackImpression" /* 5834 */;
+import AppLauncherStore from "AppLauncherStore" /* 11042 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/app_launcher/native/screens/home/TrackSectionHeader.tsx");

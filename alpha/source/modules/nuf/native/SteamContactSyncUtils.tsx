@@ -1,10 +1,10 @@
-// Module ID: 15546
-// Function ID: 15547
+// Module ID: 15606
+// Function ID: 15607
 // Name: SteamContactSyncUtils
 // Dependencies: [1071, 2177, 2]
-// Exports: countSteamContactSyncAddableFriends, findSteamMatch, getDiscordMatchIdentity, getSteamContactSyncFocusRef, getSteamMatchIdentity, shouldAnnounceSteamContactSyncStatus
+// Exports: countSteamContactSyncAddableFriends, findSteamMatch, getDiscordMatchIdentity, getSteamContactSyncFocusRef, getSteamContactSyncSecondaryCompletionReason, getSteamMatchIdentity, shouldAnnounceSteamContactSyncStatus, shouldShowSteamContactSyncHeaderSkip
 
-// Module 15546 (SteamContactSyncUtils)
+// Module 15606 (SteamContactSyncUtils)
 import Constants from "Constants" /* 1071 */;
 import _modDef2177 from "module_2177" /* 2177 */;
 import size from "module_2" /* 2 */;
@@ -12,13 +12,44 @@ import size from "module_2" /* 2 */;
 const RelationshipTypes = Constants.RelationshipTypes;
 const result = size.fileFinishedImporting("modules/nuf/native/SteamContactSyncUtils.tsx");
 
-export function countSteamContactSyncAddableFriends(first4, first3, fn) {
+export function shouldShowSteamContactSyncHeaderSkip(status, arg1) {
+  let tmp = arg1;
+  if (!tmp) {
+    tmp = "ok" !== status && "synced" !== status;
+    const tmp3 = "ok" !== status && "synced" !== status;
+  }
+  return tmp;
+}
+export function getSteamContactSyncSecondaryCompletionReason(status, size) {
+  if ("intro" !== status) {
+    if ("not_connected" !== status) {
+      if ("linking" !== status) {
+        if ("private" !== status) {
+          if ("failed" !== status) {
+            if ("settings_failed" !== status) {
+              if ("synced" !== status) {
+                let str7 = "continue_without_adding";
+                if (size > 0) {
+                  str7 = "continue";
+                }
+                return str7;
+              }
+            }
+          }
+        }
+        return "continue_from_error";
+      }
+    }
+  }
+  return "skip";
+}
+export function countSteamContactSyncAddableFriends(first4, sent, fn) {
   let num = 0;
   const iter = first4[Symbol.iterator]();
   const nextResult = iter.next();
   while (iter !== undefined) {
     let tmp2 = nextResult;
-    let hasItem = first3.has(nextResult);
+    let hasItem = sent.has(nextResult);
     if (!hasItem) {
       hasItem = fn(tmp2) !== RelationshipTypes.NONE;
     }
@@ -213,10 +244,10 @@ export function getSteamContactSyncFocusRef(status, ref1, ref2) {
   }
   return tmp;
 }
-export function shouldAnnounceSteamContactSyncStatus(status, hasItem, size) {
+export function shouldAnnounceSteamContactSyncStatus(status, arg1, size) {
   let tmp = "intro" !== status;
   if (tmp) {
-    let tmp2 = hasItem;
+    let tmp2 = arg1;
     if (tmp2) {
       let tmp3 = "sending" === status;
       if (!tmp3) {

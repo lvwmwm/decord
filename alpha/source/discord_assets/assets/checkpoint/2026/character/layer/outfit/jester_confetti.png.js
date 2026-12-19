@@ -1,8 +1,8 @@
-// Module ID: 6469
-// Function ID: 6470
+// Module ID: 6441
+// Function ID: 6442
 // Dependencies: [2]
 
-// Module 6469
+// Module 6441
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/layer/outfit/jester_confetti.png.js");

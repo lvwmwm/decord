@@ -1,17 +1,17 @@
-// Module ID: 7829
-// Function ID: 7830
+// Module ID: 7801
+// Function ID: 7802
 // Name: safeTransitionTo
-// Dependencies: [5, 5191, 1071, 5900, 7830, 1100, 7831, 5763, 1114, 11179, 3166, 13965, 6114, 2]
+// Dependencies: [5, 5163, 1071, 5872, 7802, 1100, 7803, 5735, 1114, 11345, 3136, 14033, 6086, 2]
 // Exports: safeTransitionToForDirectNavigation
 
-// Module 7829 (safeTransitionTo)
+// Module 7801 (safeTransitionTo)
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1100 */;
-import LinkUtils from "LinkUtils" /* 5900 */;
-import DiceRollActionCreators from "DiceRollActionCreators" /* 7830 */;
-import isAccessibleChannelOrThreadPathDefault from "isAccessibleChannelOrThreadPath" /* 7831 */;
+import LinkUtils from "LinkUtils" /* 5872 */;
+import DiceRollActionCreators from "DiceRollActionCreators" /* 7802 */;
+import isAccessibleChannelOrThreadPathDefault from "isAccessibleChannelOrThreadPath" /* 7803 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildStore from "GuildStore" /* 5191 */;
+import GuildStore from "GuildStore" /* 5163 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6;
@@ -43,7 +43,7 @@ let obj = function _safeTransitionTo() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -142,7 +142,7 @@ let obj = function _safeTransitionTo() {
             obj2.transitionTo(closure_0, closure_1);
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
         if (null != c2) {
           if (null != c2.guildId) {

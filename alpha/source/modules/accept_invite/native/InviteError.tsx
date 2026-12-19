@@ -1,29 +1,29 @@
-// Module ID: 13971
-// Function ID: 13972
+// Module ID: 14039
+// Function ID: 14040
 // Name: InviteError
-// Dependencies: [19, 17, 1071, 21, 5327, 575, 1114, 13972, 5336, 5854, 5855, 5869, 5334, 6144, 13973, 13974, 6051, 1418, 1189, 13975, 6803, 2197, 2]
+// Dependencies: [19, 17, 1071, 21, 5299, 575, 1114, 14040, 5308, 5826, 5827, 5841, 5306, 6116, 14041, 14042, 6023, 1418, 1189, 14043, 6775, 2197, 2]
 // Exports: RetryableInviteError, default
 
-// Module 13971 (InviteError)
+// Module 14039 (InviteError)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2197 */;
-import shared from "shared" /* 5334 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5336 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import components_Button_Button from "components/Button/Button" /* 5869 */;
-import FastImageDefault from "FastImage" /* 6051 */;
-import useThemeDefault from "useTheme" /* 6144 */;
-import GuildIcon from "GuildIcon" /* 6803 */;
-import InviteErrorUtils from "InviteErrorUtils" /* 13972 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13975 */;
+import shared from "shared" /* 5306 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5308 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import components_Button_Button from "components/Button/Button" /* 5841 */;
+import FastImageDefault from "FastImage" /* 6023 */;
+import useThemeDefault from "useTheme" /* 6116 */;
+import GuildIcon from "GuildIcon" /* 6775 */;
+import InviteErrorUtils from "InviteErrorUtils" /* 14040 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14043 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -49,7 +49,7 @@ function InviteErrorBase(invite) {
   const tmp = closure_11();
   const obj = shared;
   let code;
-  const tmp4Result = importDefault(obj.isThemeDark(useThemeDefault()) ? 13973 : 13974);
+  const tmp4Result = importDefault(obj.isThemeDark(useThemeDefault()) ? 14041 : 14042);
   const getDescriptiveInviteError = InviteErrorUtils.getDescriptiveInviteError;
   InviteErrorUtils;
   if (inviteError != null) {
@@ -74,7 +74,7 @@ function InviteErrorBase(invite) {
   items[0] = metroImportAll(FastImageDefault, obj2);
   const obj3 = { style: tmp.expiredTitle, variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: title };
   title = undefined;
-  const Text = tmp2(5855).Text;
+  const Text = tmp2(5827).Text;
   const tmp10 = React4;
   const tmp11 = authStore;
   if (descriptiveInviteError != null) {
@@ -92,7 +92,7 @@ function InviteErrorBase(invite) {
   const obj5 = { style: tmp.expiredBody, variant: "body-sm/medium", color: "text-default", children: stringResult };
   items[2] = metroImportAll(Text_Text.Text, obj5);
   const obj6 = { variant: "primary", size: "lg", text: intl4.string(intl5.t.wcqOoF), onPress: handlePressClose };
-  const Button = tmp2(5869).Button;
+  const Button = tmp2(5841).Button;
   intl4 = tmp2(1114).intl;
   items[3] = metroImportAll(Button, obj6);
   return tmp10(tmp11, obj4);

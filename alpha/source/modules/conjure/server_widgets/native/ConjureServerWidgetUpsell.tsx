@@ -1,27 +1,27 @@
-// Module ID: 16152
-// Function ID: 16153
+// Module ID: 16209
+// Function ID: 16210
 // Name: ConjureServerWidgetUpsell
-// Dependencies: [19, 17, 7814, 21, 5327, 575, 5855, 8201, 10760, 1114, 4462, 16153, 6047, 15214, 16163, 16164, 7768, 5869, 2]
+// Dependencies: [19, 17, 7786, 21, 5299, 575, 5827, 8173, 10733, 1114, 4434, 16210, 6019, 15277, 16220, 16221, 7740, 5841, 2]
 // Exports: ConjureCopyWidgetUpsell, default
 
-// Module 16152 (ConjureServerWidgetUpsell)
+// Module 16209 (ConjureServerWidgetUpsell)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
-import _modDef4462 from "module_4462" /* 4462 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import toastUtils from "toastUtils" /* 6047 */;
-import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7768 */;
-import Constants from "Constants" /* 7814 */;
-import IconButton2 from "IconButton" /* 8201 */;
-import XLargeIcon2 from "XLargeIcon" /* 10760 */;
-import UserProfileApplicationWidgetCardDefault from "UserProfileApplicationWidgetCard" /* 15214 */;
-import useConjureServerWidgetUpsell from "useConjureServerWidgetUpsell" /* 16153 */;
-import AvailableWidgetFooterDefault from "AvailableWidgetFooter" /* 16163 */;
-import turnOnConjureServerWidgetDefault from "turnOnConjureServerWidget" /* 16164 */;
+import _modDef4434 from "module_4434" /* 4434 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import toastUtils from "toastUtils" /* 6019 */;
+import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7740 */;
+import Constants from "Constants" /* 7786 */;
+import IconButton2 from "IconButton" /* 8173 */;
+import XLargeIcon2 from "XLargeIcon" /* 10733 */;
+import UserProfileApplicationWidgetCardDefault from "UserProfileApplicationWidgetCard" /* 15277 */;
+import useConjureServerWidgetUpsell from "useConjureServerWidgetUpsell" /* 16210 */;
+import AvailableWidgetFooterDefault from "AvailableWidgetFooter" /* 16220 */;
+import turnOnConjureServerWidgetDefault from "turnOnConjureServerWidget" /* 16221 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -33,7 +33,7 @@ let obj3;
 let obj4;
 let obj5;
 let tmp2;
-const components_Button_Button = tmp2(5869);
+const components_Button_Button = tmp2(5841);
 function PreviewHeader(title) {
   let XLargeIcon;
   let intl;
@@ -46,7 +46,7 @@ function PreviewHeader(title) {
   items = [, ];
   const obj2 = { variant: "body-sm/medium", color: "text-subtle", lineClamp: 1, style: tmp.title, children: title };
   items[0] = React3(Text_Text.Heading, obj2);
-  const obj3 = { size: "sm", variant: "tertiary", icon: React3(XLargeIcon, obj4), accessibilityLabel: intl.formatToPlainString(_modDef4462.HQDNpU, { applicationName: title }), onPress: onDismiss };
+  const obj3 = { size: "sm", variant: "tertiary", icon: React3(XLargeIcon, obj4), accessibilityLabel: intl.formatToPlainString(_modDef4434.HQDNpU, { applicationName: title }), onPress: onDismiss };
   const IconButton = IconButton2.IconButton;
   obj4 = { size: "xs", color: nativeDefault.colors.ICON_SUBTLE };
   XLargeIcon = XLargeIcon2.XLargeIcon;
@@ -83,9 +83,9 @@ function CopyWidgetUpsellCard(cardStyle) {
     }
     obj5 = { variant: "copy", onAdd: null, adding: null, disabled: null, children: items1 };
     ({ add: obj4.onAdd, adding: obj4.adding, disabled: obj4.disabled } = conjureCopyWidgetUpsellCard);
-    const obj6 = { variant: "heading-xs/medium", color: "text-default", children: intl.string(_modDef4462["7VC+3O"]) };
+    const obj6 = { variant: "heading-xs/medium", color: "text-default", children: intl.string(_modDef4434["7VC+3O"]) };
     tmp7Result = AvailableWidgetFooterDefault;
-    const Heading = tmp2(5855).Heading;
+    const Heading = tmp2(5827).Heading;
     intl = tmp2(1114).intl;
     items1 = [React3(Heading, obj6), ];
     const obj11 = { variant: "body-xs/normal", color: "text-subtle", children: conjureCopyWidgetUpsellCard.description };
@@ -110,7 +110,7 @@ function ServerWidgetUpsellCard(arg0) {
   ({ userId, widget } = arg0);
   let onDismiss;
   ({ guildId, cardStyle } = arg0);
-  let obj = widget(16153);
+  let obj = widget(16210);
   const conjureServerWidgetUpsellDetails = obj.useConjureServerWidgetUpsellDetails(userId, widget, guildId);
   const tmp = widget;
   if (null == conjureServerWidgetUpsellDetails) {
@@ -123,16 +123,16 @@ function ServerWidgetUpsellCard(arg0) {
     ({ guild, application, creator, rendererProps } = conjureServerWidgetUpsellDetails);
     const obj2 = { userId, widget, cardStyle, rendererProps, previewHeader: closure_4(PreviewHeader, obj3), footer: closure_4(tmp8, obj4) };
     obj3 = { title: application.name, onDismiss };
-    const tmp6 = onDismiss(15214);
+    const tmp6 = onDismiss(15277);
     obj4 = {
       variant: "server",
       onAdd() {
           return turnOnConjureServerWidgetDefault(widget.applicationId, onDismiss);
         },
-      children: closure_4(tmp(16163).ServerWidgetAttribution, obj5)
+      children: closure_4(tmp(16220).ServerWidgetAttribution, obj5)
     };
     obj5 = { guild, creator };
-    tmp8 = onDismiss(16163);
+    tmp8 = onDismiss(16220);
     return closure_4(tmp6, obj2);
   }
 }
@@ -169,14 +169,14 @@ export default function ConjureServerWidgetUpsell(arg0) {
   if (0 !== found.length) {
     const obj2 = { style: tmp.available, children: items1 };
     const obj3 = { style: tmp.sectionHeader, children: items };
-    const obj4 = { variant: "body-md/medium", color: "text-default", style: tmp.title, children: intl.string(_modDef4462.oHPXDU) };
+    const obj4 = { variant: "body-md/medium", color: "text-default", style: tmp.title, children: intl.string(_modDef4434.oHPXDU) };
     const Heading = Text_Text.Heading;
     intl = intl3.intl;
     items = [closure_4(Heading, obj4), ];
     const obj5 = {
       variant: "secondary",
       size: "sm",
-      text: intl2.string(_modDef4462["6qX6RH"]),
+      text: intl2.string(_modDef4434["6qX6RH"]),
       onPress: function dismissAll() {
           for (const item10005 of found) {
             let widget = item10005.widget;

@@ -1,10 +1,10 @@
-// Module ID: 5231
-// Function ID: 5232
+// Module ID: 5203
+// Function ID: 5204
 // Name: SelectedChannelStore
-// Dependencies: [5232, 5182, 502, 5179, 5258, 5191, 2139, 5259, 5697, 1071, 5185, 510, 12, 1258, 1083, 5472, 1100, 15378, 504, 572, 2]
+// Dependencies: [5204, 5154, 502, 5151, 5230, 5163, 2139, 5231, 5669, 1071, 5157, 510, 12, 1258, 1083, 5444, 1100, 15437, 504, 572, 2]
 // Exports: findFirstVoiceChannelId, handleConnectionOpen
 
-// Module 5231 (SelectedChannelStore)
+// Module 5203 (SelectedChannelStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage3 from "Storage" /* 510 */;
@@ -12,18 +12,18 @@ import DispatcherDefault from "Dispatcher" /* 572 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import router_utils from "router_utils" /* 1100 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import ChannelConstants from "ChannelConstants" /* 5185 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5472 */;
-import isAccessibleNonStaticChannelPathDefault from "isAccessibleNonStaticChannelPath" /* 15378 */;
-import GatedChannelStore from "GatedChannelStore" /* 5232 */;
-import ChannelRecord from "ChannelRecord" /* 5182 */;
+import ChannelConstants from "ChannelConstants" /* 5157 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5444 */;
+import isAccessibleNonStaticChannelPathDefault from "isAccessibleNonStaticChannelPath" /* 15437 */;
+import GatedChannelStore from "GatedChannelStore" /* 5204 */;
+import ChannelRecord from "ChannelRecord" /* 5154 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import GuildChannelStore from "GuildChannelStore" /* 5258 */;
-import GuildStore from "GuildStore" /* 5191 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import GuildChannelStore from "GuildChannelStore" /* 5230 */;
+import GuildStore from "GuildStore" /* 5163 */;
 import MediaEngineStore from "MediaEngineStore" /* 2139 */;
-import PermissionStore from "PermissionStore" /* 5259 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5697 */;
+import PermissionStore from "PermissionStore" /* 5231 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5669 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

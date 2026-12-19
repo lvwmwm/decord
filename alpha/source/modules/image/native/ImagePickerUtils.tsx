@@ -1,10 +1,10 @@
-// Module ID: 6679
-// Function ID: 6680
+// Module ID: 6651
+// Function ID: 6652
 // Name: ImagePickerUtils
 // Dependencies: [1633, 2]
 // Exports: isActionPickSupported, isImageCaptureIntentSupported
 
-// Module 6679 (ImagePickerUtils)
+// Module 6651 (ImagePickerUtils)
 import MetaQuestUtils from "MetaQuestUtils" /* 1633 */;
 import size from "module_2" /* 2 */;
 

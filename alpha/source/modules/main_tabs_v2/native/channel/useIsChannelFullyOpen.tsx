@@ -1,10 +1,10 @@
-// Module ID: 11835
-// Function ID: 11836
+// Module ID: 11989
+// Function ID: 11990
 // Name: useIsChannelFullyOpen
-// Dependencies: [32, 19, 11830, 1661, 1714, 2]
+// Dependencies: [32, 19, 11984, 1661, 1714, 2]
 // Exports: default
 
-// Module 11835 (useIsChannelFullyOpen)
+// Module 11989 (useIsChannelFullyOpen)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

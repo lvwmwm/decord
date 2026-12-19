@@ -1,9 +1,9 @@
-// Module ID: 13649
-// Function ID: 13650
+// Module ID: 13720
+// Function ID: 13721
 // Name: ChatInputGuardSpamMessageRequest
-// Dependencies: [19, 1391, 21, 1508, 504, 13650, 13642, 6046, 1114, 13648, 5895, 2]
+// Dependencies: [19, 1391, 21, 1508, 504, 13721, 13713, 6018, 1114, 13719, 5867, 2]
 
-// Module 13649 (ChatInputGuardSpamMessageRequest)
+// Module 13720 (ChatInputGuardSpamMessageRequest)
 import Fragment from "Fragment" /* 21 */;
 import react_mod from "react" /* 19 */;
 import UserStore from "UserStore" /* 1391 */;
@@ -35,13 +35,13 @@ const memoResult = react.memo(function ChatInputGuardSpamMessageRequest(channel)
   const items = [c4];
   const obj2 = channel(504);
   const stateFromStores = obj2.useStateFromStores(items, () => UserStore.getUser(channel.getRecipientId()));
-  const obj3 = channel(13650);
+  const obj3 = channel(13721);
   dependencyMap = obj3.useLongestChannelMessageBeforeReply(channel.id, channel.getRecipientId());
   const items1 = [navigation];
   const callback = react.useCallback(() => {
     navigation.pop();
   }, items1);
-  const obj4 = channel(13642);
+  const obj4 = channel(13713);
   const obj5 = {
     user: stateFromStores,
     onError: function handleRequestError() {
@@ -80,7 +80,7 @@ const memoResult = react.memo(function ChatInputGuardSpamMessageRequest(channel)
     buttonSecondaryDisabled: isRejectLoading || isUserProfileLoading || isOptimisticRejected,
     buttonSecondaryLoading: isUserProfileLoading
   };
-  const tmp9 = navigation(13648);
+  const tmp9 = navigation(13719);
   intl = tmp(1114).intl;
   intl2 = tmp(1114).intl;
   intl3 = tmp(1114).intl;

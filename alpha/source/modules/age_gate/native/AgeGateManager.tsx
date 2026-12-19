@@ -1,18 +1,18 @@
-// Module ID: 20571
-// Function ID: 20572
+// Module ID: 20528
+// Function ID: 20529
 // Name: AgeGateManager
-// Dependencies: [5, 5179, 5231, 5697, 1096, 1071, 7715, 5998, 5903, 20572, 2127, 20576, 1091, 2]
+// Dependencies: [5, 5151, 5203, 5669, 1096, 1071, 7687, 5970, 5875, 20529, 2127, 20533, 1091, 2]
 
-// Module 20571 (AgeGateManager)
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5903 */;
-import AgeGateUtils from "AgeGateUtils" /* 5998 */;
+// Module 20528 (AgeGateManager)
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5875 */;
+import AgeGateUtils from "AgeGateUtils" /* 5970 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5231 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5697 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5669 */;
 import AgeGateConstants from "AgeGateConstants" /* 1096 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7715 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3, closure_1, importDefault;
@@ -57,7 +57,7 @@ class AgeGateManager extends AutomaticLifecycleManager {
   handleAgeGateModalOpen(source) {
     source = source.source;
     const channelId = source.channelId;
-    let obj = source(5998);
+    let obj = source(5970);
     importDefault = obj.getAgeGateType(source);
     let obj2 = ModalActionCreatorsDefault;
     obj2.pushLazy(_asyncToGenerator(async (arg0, value) => {
@@ -71,7 +71,7 @@ class AgeGateManager extends AutomaticLifecycleManager {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {

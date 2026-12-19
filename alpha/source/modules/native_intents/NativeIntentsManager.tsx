@@ -1,24 +1,24 @@
-// Module ID: 21326
-// Function ID: 21327
+// Module ID: 21285
+// Function ID: 21286
 // Name: NativeIntentsManager
-// Dependencies: [32, 5179, 5191, 5259, 5269, 5231, 1391, 1071, 21327, 21328, 5952, 15096, 1418, 1258, 5527, 7715, 2]
+// Dependencies: [32, 5151, 5163, 5231, 5241, 5203, 1391, 1071, 21286, 21287, 5924, 15165, 1418, 1258, 5499, 7687, 2]
 
-// Module 21326 (NativeIntentsManager)
+// Module 21285 (NativeIntentsManager)
 import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
-import UserUtilsDefault from "UserUtils" /* 5527 */;
-import useChannelName from "useChannelName" /* 5952 */;
-import getChannelIcon from "getChannelIcon" /* 15096 */;
-import NativeIntentsExperimentDefault from "NativeIntentsExperiment" /* 21327 */;
-import IntentsBindingsDefault from "IntentsBindings" /* 21328 */;
+import UserUtilsDefault from "UserUtils" /* 5499 */;
+import useChannelName from "useChannelName" /* 5924 */;
+import getChannelIcon from "getChannelIcon" /* 15165 */;
+import NativeIntentsExperimentDefault from "NativeIntentsExperiment" /* 21286 */;
+import IntentsBindingsDefault from "IntentsBindings" /* 21287 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import GuildStore from "GuildStore" /* 5191 */;
-import PermissionStore from "PermissionStore" /* 5259 */;
-import RelationshipStore from "RelationshipStore" /* 5269 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5231 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import GuildStore from "GuildStore" /* 5163 */;
+import PermissionStore from "PermissionStore" /* 5231 */;
+import RelationshipStore from "RelationshipStore" /* 5241 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
 import UserStore from "UserStore" /* 1391 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7715 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;
 import size from "module_2" /* 2 */;
 
 let id;

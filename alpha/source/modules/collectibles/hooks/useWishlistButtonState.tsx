@@ -1,14 +1,14 @@
-// Module ID: 8971
-// Function ID: 8972
+// Module ID: 8943
+// Function ID: 8944
 // Name: useWishlistButtonState
-// Dependencies: [5, 32, 19, 7953, 7762, 2161, 504, 8897, 8905, 5334, 1114, 2]
+// Dependencies: [5, 32, 19, 7925, 7734, 2161, 504, 8869, 8877, 5306, 1114, 2]
 // Exports: useWishlistButtonState
 
-// Module 8971 (useWishlistButtonState)
+// Module 8943 (useWishlistButtonState)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 7953 */;
+import UserProfileStore from "UserProfileStore" /* 7925 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -84,7 +84,7 @@ export function useWishlistButtonState(onRemoveSuccess) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         let c3;
@@ -200,7 +200,7 @@ export function useWishlistButtonState(onRemoveSuccess) {
             closure_129_10(false);
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         } catch (tmp89) {
           onAddSuccess = tmp89;
           if (0 === c3) {

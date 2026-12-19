@@ -1,17 +1,17 @@
-// Module ID: 10766
-// Function ID: 10767
+// Module ID: 10739
+// Function ID: 10740
 // Name: LeaderboardWinnerBadge
-// Dependencies: [19, 17, 5191, 21, 5327, 504, 10767, 10770, 10771, 10773, 10777, 10781, 2]
+// Dependencies: [19, 17, 5163, 21, 5299, 504, 10740, 10743, 10744, 10746, 10750, 10754, 2]
 // Exports: default
 
-// Module 10766 (LeaderboardWinnerBadge)
+// Module 10739 (LeaderboardWinnerBadge)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import canUseGuildSpace from "canUseGuildSpace" /* 10767 */;
-import useActiveLeaderboardWinnerDataDefault from "useActiveLeaderboardWinnerData" /* 10770 */;
+import canUseGuildSpace from "canUseGuildSpace" /* 10740 */;
+import useActiveLeaderboardWinnerDataDefault from "useActiveLeaderboardWinnerData" /* 10743 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5191 */;
-import createStyles from "createStyles" /* 5327 */;
+import GuildStore from "GuildStore" /* 5163 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;
@@ -36,14 +36,14 @@ export default function LeaderboardWinnerBadge(guildId) {
     return result;
   }, items1);
   const tmp5 = useActiveLeaderboardWinnerDataDefault(guildId, userId);
-  const obj2 = guildId(10770);
+  const obj2 = guildId(10743);
   const activeLeaderboardLeaderData = obj2.useActiveLeaderboardLeaderData(guildId, userId);
   if (stateFromStores) {
     if (null == tmp5) {
       let tmp9 = null;
       if (null != activeLeaderboardLeaderData) {
-        tmp9 = <View style={tmp.container} accessible accessibilityLabel={guildId(10771).getLeaderboardLeaderBadgeText(activeLeaderboardLeaderData)}>{null}</View>;
-        const tmp2Result = guildId(10771);
+        tmp9 = <View style={tmp.container} accessible accessibilityLabel={guildId(10744).getLeaderboardLeaderBadgeText(activeLeaderboardLeaderData)}>{null}</View>;
+        const tmp2Result = guildId(10744);
       }
       return tmp9;
     } else {
@@ -52,11 +52,11 @@ export default function LeaderboardWinnerBadge(guildId) {
         num = 0;
       }
       if (num > 1) {
-        let WinnerTrophyBadge = tmp2(10777).StreakTrophyBadge;
+        let WinnerTrophyBadge = tmp2(10750).StreakTrophyBadge;
       } else {
-        WinnerTrophyBadge = tmp2(10781).WinnerTrophyBadge;
+        WinnerTrophyBadge = tmp2(10754).WinnerTrophyBadge;
       }
-      const tmp2Result2 = guildId(10771);
+      const tmp2Result2 = guildId(10744);
       return <View style={tmp.container} accessible accessibilityLabel={tmp2Result2.getLeaderboardWinnerBadgeText(tmp5)}>{null}</View>;
     }
   } else {

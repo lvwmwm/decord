@@ -1,29 +1,29 @@
-// Module ID: 20044
-// Function ID: 20045
+// Module ID: 20001
+// Function ID: 20002
 // Name: ChannelSettingsModal
-// Dependencies: [19, 17, 1071, 9216, 21, 5327, 575, 20045, 1114, 11100, 19946, 20064, 20065, 20067, 20074, 20075, 20082, 20085, 20097, 20099, 20100, 20101, 20102, 20103, 2]
+// Dependencies: [19, 17, 1071, 9188, 21, 5299, 575, 20002, 1114, 11266, 19903, 20021, 20022, 20024, 20031, 20032, 20039, 20042, 20054, 20056, 20057, 20058, 20059, 20060, 2]
 // Exports: getChannelSettingsScreens
 
-// Module 20044 (ChannelSettingsModal)
+// Module 20001 (ChannelSettingsModal)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import SearchConstants from "SearchConstants" /* 9216 */;
-import ChannelSettingsNotificationsDefault from "ChannelSettingsNotifications" /* 11100 */;
-import ChannelSettingsOverviewDefault from "ChannelSettingsOverview" /* 20045 */;
-import MessagePreviewDefault from "MessagePreview" /* 20064 */;
-import EasyChannelPermissionSettingsDefault from "EasyChannelPermissionSettings" /* 20067 */;
-import ChannelSettingsPermissionsListDefault from "ChannelSettingsPermissionsList" /* 20074 */;
-import ChannelSettingsPermissionsOverridesDefault from "ChannelSettingsPermissionsOverrides" /* 20075 */;
-import ChannelSettingsIntegrationsOverviewDefault from "ChannelSettingsIntegrationsOverview" /* 20082 */;
-import IntegrationsSettingsWebhooksOverviewDefault from "IntegrationsSettingsWebhooksOverview" /* 20085 */;
-import ChannelSettingsChangeCategoryDefault from "ChannelSettingsChangeCategory" /* 20100 */;
-import ChannelSettingsChangeRTCRegionDefault from "ChannelSettingsChangeRTCRegion" /* 20101 */;
-import ChannelSettingsEditForumTagDefault from "ChannelSettingsEditForumTag" /* 20102 */;
-import ChannelSettingsChangeDefaultForumLayoutDefault from "ChannelSettingsChangeDefaultForumLayout" /* 20103 */;
+import SearchConstants from "SearchConstants" /* 9188 */;
+import ChannelSettingsNotificationsDefault from "ChannelSettingsNotifications" /* 11266 */;
+import ChannelSettingsOverviewDefault from "ChannelSettingsOverview" /* 20002 */;
+import MessagePreviewDefault from "MessagePreview" /* 20021 */;
+import EasyChannelPermissionSettingsDefault from "EasyChannelPermissionSettings" /* 20024 */;
+import ChannelSettingsPermissionsListDefault from "ChannelSettingsPermissionsList" /* 20031 */;
+import ChannelSettingsPermissionsOverridesDefault from "ChannelSettingsPermissionsOverrides" /* 20032 */;
+import ChannelSettingsIntegrationsOverviewDefault from "ChannelSettingsIntegrationsOverview" /* 20039 */;
+import IntegrationsSettingsWebhooksOverviewDefault from "IntegrationsSettingsWebhooksOverview" /* 20042 */;
+import ChannelSettingsChangeCategoryDefault from "ChannelSettingsChangeCategory" /* 20057 */;
+import ChannelSettingsChangeRTCRegionDefault from "ChannelSettingsChangeRTCRegion" /* 20058 */;
+import ChannelSettingsEditForumTagDefault from "ChannelSettingsEditForumTag" /* 20059 */;
+import ChannelSettingsChangeDefaultForumLayoutDefault from "ChannelSettingsChangeDefaultForumLayout" /* 20060 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

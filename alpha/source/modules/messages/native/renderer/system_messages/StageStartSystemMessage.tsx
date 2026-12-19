@@ -1,14 +1,14 @@
-// Module ID: 8650
-// Function ID: 8651
+// Module ID: 8622
+// Function ID: 8623
 // Name: StageStartSystemMessage
-// Dependencies: [8572, 1114, 8574, 8576, 2]
+// Dependencies: [8544, 1114, 8546, 8548, 2]
 // Exports: createStageStartSystemMessage
 
-// Module 8650 (StageStartSystemMessage)
+// Module 8622 (StageStartSystemMessage)
 import intl2 from "intl" /* 1114 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8572 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8574 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8576 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8544 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8546 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8548 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/StageStartSystemMessage.tsx");

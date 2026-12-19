@@ -1,25 +1,30 @@
-// Module ID: 16656
-// Function ID: 16657
+// Module ID: 16713
+// Function ID: 16714
 // Name: validateEmbeddedAppFrame
-// Dependencies: [15350, 1071, 7882, 5510, 7928, 14515, 2159, 7889, 7883, 2]
-// Exports: tryValidateEmbeddedAppFrame, validateEmbeddedAppFrameOnAnySurface
+// Dependencies: [15415, 1071, 7854, 5482, 7900, 16714, 11059, 14584, 2159, 7861, 7855, 2]
+// Exports: tryValidateEmbeddedAppFrame, validateEmbeddedAppFeedbackFrame, validateEmbeddedAppFrameOnAnySurface
 
-// Module 16656 (validateEmbeddedAppFrame)
+// Module 16713 (validateEmbeddedAppFrame)
 import Constants from "Constants" /* 1071 */;
 import EmbeddedSurfaceUtils from "EmbeddedSurfaceUtils" /* 2159 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5510 */;
-import getSocketFrameDefault from "getSocketFrame" /* 7882 */;
-import isPostMessageSocketDefault from "isPostMessageSocket" /* 7883 */;
-import RPCErrorDefault from "RPCError" /* 7889 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7928 */;
-import RPCHelpers from "RPCHelpers" /* 14515 */;
-import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 15350 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5482 */;
+import getSocketFrameDefault from "getSocketFrame" /* 7854 */;
+import isPostMessageSocketDefault from "isPostMessageSocket" /* 7855 */;
+import RPCErrorDefault from "RPCError" /* 7861 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7900 */;
+import RPCHelpers from "RPCHelpers" /* 14584 */;
+import isShareSurfaceDefault from "isShareSurface" /* 16714 */;
+import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 15415 */;
 import size from "module_2" /* 2 */;
 
 function validateEmbeddedAppFrame(socket) {
-  return validateFrame(socket, false);
+  return validateFrame(socket, { anySurface: false, allowConjureMain: false });
 }
 function validateFrame(transport, arg1) {
+  let allowConjureMain;
+  let anySurface;
+  let tmp18;
+  ({ anySurface, allowConjureMain } = arg1);
   const obj = RPCHelpers;
   const result = obj.validatePostMessageTransport(transport.transport);
   const obj2 = RPCHelpers;
@@ -27,67 +32,69 @@ function validateFrame(transport, arg1) {
   const obj3 = EmbeddedSurfaceUtils;
   if (obj3.isEmbeddedApplication(transport.application)) {
     if (isPostMessageSocketDefault(transport)) {
-      let tmp17;
-      const tmp15 = getSocketFrameDefault(transport);
-      if (arg1) {
-        let tmp22 = null;
-        if (null != tmp15) {
-          tmp22 = null;
-          if (tmp15.applicationId === transport.application.id) {
-            tmp22 = tmp15;
+      let tmp16;
+      const tmp14 = getSocketFrameDefault(transport);
+      if (anySurface) {
+        let tmp21 = null;
+        if (null != tmp14) {
+          tmp21 = null;
+          if (tmp14.applicationId === transport.application.id) {
+            tmp21 = tmp14;
           }
         }
-        tmp17 = tmp22;
+        tmp16 = tmp21;
       } else {
-        tmp17 = null;
-        if (null != tmp15) {
-          tmp17 = null;
-          if (tmp15.applicationId === transport.application.id) {
-            const tmp18 = tmp15.applicationId === ConjureBuilderPreviewStore.getBuilderPreviewApplicationId() || tmp15.data.runsInBackground;
-            const type = tmp15.surface.type;
+        tmp16 = null;
+        if (null != tmp14) {
+          tmp16 = null;
+          if (tmp14.applicationId === transport.application.id) {
+            const type = tmp14.surface.type;
+            const tmp17 = tmp14.applicationId === ConjureBuilderPreviewStore.getBuilderPreviewApplicationId() || tmp14.data.runsInBackground;
             if (EmbeddedSurfaceType.EmbeddedSurfaceType.APP_CHANNEL !== type) {
               if (EmbeddedSurfaceType.EmbeddedSurfaceType.VOICE_CHANNEL !== type) {
-                tmp17 = tmp15;
+                tmp16 = tmp14;
                 if (EmbeddedSurfaceType.EmbeddedSurfaceType.OVERLAY !== type) {
                   if (EmbeddedSurfaceType.EmbeddedSurfaceType.MAIN === type) {
-                    let tmp19 = null;
-                    if (tmp18) {
-                      tmp19 = tmp15;
+                    if (allowConjureMain) {
+                      if (!isShareSurfaceDefault(tmp14.surface)) {
+                        tmp16 = tmp18;
+                      }
+                      tmp18 = tmp14;
                     }
-                    tmp17 = tmp19;
+                    tmp18 = null;
                   } else {
-                    tmp17 = null;
+                    tmp16 = null;
                     if (EmbeddedSurfaceType.EmbeddedSurfaceType.DEMO !== type) {
-                      tmp17 = null;
+                      tmp16 = null;
                       if (EmbeddedSurfaceType.EmbeddedSurfaceType.INTERACTION_MODAL !== type) {
-                        const surface = tmp15.surface;
-                        tmp17 = null;
+                        const surface = tmp14.surface;
+                        tmp16 = null;
                       }
                     }
                   }
                 }
               }
             }
-            let tmp20 = tmp15;
-            if (tmp15.surface.channelId === conjurePreviewSurface.CONJURE_UNKNOWN_CHANNEL) {
-              let tmp21 = null;
-              if (tmp18) {
-                tmp21 = tmp15;
+            let tmp19 = tmp14;
+            if (tmp14.surface.channelId === conjurePreviewSurface.CONJURE_UNKNOWN_CHANNEL) {
+              let tmp20 = null;
+              if (tmp17) {
+                tmp20 = tmp14;
               }
-              tmp20 = tmp21;
+              tmp19 = tmp20;
             }
-            tmp17 = tmp20;
+            tmp16 = tmp19;
           }
         }
       }
-      if (null == tmp17) {
+      if (null == tmp16) {
         const self5 = this;
         const self6 = this;
         const obj4 = { errorCode: RPCErrors.UNAUTHORIZED_FOR_APPLICATION };
-        const tmp25 = new RPCErrorDefault(obj4, "Command not available for this application");
-        throw tmp25;
+        const tmp24 = new RPCErrorDefault(obj4, "Command not available for this application");
+        throw tmp24;
       } else {
-        return { frame: tmp17, iframeId: transport.source.iframeId };
+        return { frame: tmp16, iframeId: transport.source.iframeId };
       }
     } else {
       const self3 = this;
@@ -108,8 +115,11 @@ const RPCErrors = Constants.RPCErrors;
 let result = size.fileFinishedImporting("modules/rpc/helpers/validateEmbeddedAppFrame.tsx");
 
 export default validateEmbeddedAppFrame;
+export function validateEmbeddedAppFeedbackFrame(socket) {
+  return validateFrame(socket, { anySurface: false, allowConjureMain: true });
+}
 export function validateEmbeddedAppFrameOnAnySurface(socket) {
-  return validateFrame(socket, true);
+  return validateFrame(socket, { anySurface: true, allowConjureMain: false });
 }
 export function tryValidateEmbeddedAppFrame(socket) {
   try {

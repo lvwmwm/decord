@@ -1,21 +1,21 @@
-// Module ID: 20166
-// Function ID: 20167
+// Module ID: 20123
+// Function ID: 20124
 // Name: PlayableCompletionGlow
-// Dependencies: [32, 19, 17, 5328, 21, 5327, 1382, 6051, 20167, 20163, 504, 2031, 2]
+// Dependencies: [32, 19, 17, 5300, 21, 5299, 1382, 6023, 20124, 20120, 504, 2031, 2]
 // Exports: default
 
-// Module 20166 (PlayableCompletionGlow)
+// Module 20123 (PlayableCompletionGlow)
 import Fragment from "Fragment" /* 21 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import react_nativeDefault from "react-native" /* 2031 */;
-import FastImageDefault from "FastImage" /* 6051 */;
-import usePlayableRewardProgressDefault from "usePlayableRewardProgress" /* 20163 */;
-import _modDef20167 from "module_20167" /* 20167 */;
+import FastImageDefault from "FastImage" /* 6023 */;
+import usePlayableRewardProgressDefault from "usePlayableRewardProgress" /* 20120 */;
+import _modDef20124 from "module_20124" /* 20124 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5328 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import AccessibilityStore from "AccessibilityStore" /* 5300 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -41,7 +41,7 @@ function PlayableEdgeGlow(onFinished) {
   }, items);
   const obj2 = PlatformUtils;
   const obj3 = PlatformUtils;
-  const obj5 = { uri: _modDef20167 };
+  const obj5 = { uri: _modDef20124 };
   FastImageDefault;
   return <View style={tmp.glow} pointerEvents="none" needsOffscreenAlphaCompositing={obj2.isAndroid()} renderToHardwareTextureAndroid={obj3.isAndroid()}>{null}</View>;
 }
@@ -83,7 +83,7 @@ export default function PlayableCompletionGlow(playable) {
   const effect = obj.useEffect(() => {
     const tmp = closure_1;
     if (tmp) {
-      const obj = { uri: _modDef20167 };
+      const obj = { uri: _modDef20124 };
       const preload = react_nativeDefault.preload;
       react_nativeDefault;
       preload(obj);

@@ -1,27 +1,27 @@
-// Module ID: 17790
-// Function ID: 17791
+// Module ID: 17847
+// Function ID: 17848
 // Name: DisplayNameStylesColorPickerSheet
-// Dependencies: [32, 19, 17, 17779, 1071, 21, 5327, 575, 8827, 10581, 17780, 1114, 1089, 5766, 5764, 12736, 1259, 7748, 17775, 3456, 5869, 17784, 2]
+// Dependencies: [32, 19, 17, 17836, 1071, 21, 5299, 575, 8799, 10554, 17837, 1114, 1089, 5738, 5736, 12810, 1259, 7720, 17832, 3426, 5841, 17841, 2]
 // Exports: default
 
-// Module 17790 (DisplayNameStylesColorPickerSheet)
+// Module 17847 (DisplayNameStylesColorPickerSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import _modDef3456 from "module_3456" /* 3456 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
-import HapticUtils from "HapticUtils" /* 5766 */;
-import useDisplayNameStylesEffectDefaultColorsDefault from "useDisplayNameStylesEffectDefaultColors" /* 10581 */;
-import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 12736 */;
-import DisplayNameStylesSheetHeaderDefault from "DisplayNameStylesSheetHeader" /* 17775 */;
-import DisplayNameStylesColorPickerConstants from "DisplayNameStylesColorPickerConstants" /* 17779 */;
-import useColorPresetsWithA11yLabelsDefault from "useColorPresetsWithA11yLabels" /* 17780 */;
-import DisplayNameStylesCustomColorButtonDefault from "DisplayNameStylesCustomColorButton" /* 17784 */;
+import _modDef3426 from "module_3426" /* 3426 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
+import HapticUtils from "HapticUtils" /* 5738 */;
+import useDisplayNameStylesEffectDefaultColorsDefault from "useDisplayNameStylesEffectDefaultColors" /* 10554 */;
+import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 12810 */;
+import DisplayNameStylesSheetHeaderDefault from "DisplayNameStylesSheetHeader" /* 17832 */;
+import DisplayNameStylesColorPickerConstants from "DisplayNameStylesColorPickerConstants" /* 17836 */;
+import useColorPresetsWithA11yLabelsDefault from "useColorPresetsWithA11yLabels" /* 17837 */;
+import DisplayNameStylesCustomColorButtonDefault from "DisplayNameStylesCustomColorButton" /* 17841 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap, importDefault;
@@ -79,7 +79,7 @@ export default function DisplayNameStylesColorPickerSheet(arg0) {
   const tmp = closure_10();
   importDefault = tmp;
   let tmp3 = dependencyMap;
-  let obj = onSelectColor(8827);
+  let obj = onSelectColor(8799);
   const bottomSheetRef = obj.useBottomSheetRef().bottomSheetRef;
   const tmp5 = useDisplayNameStylesEffectDefaultColorsDefault()[selectedEffectId];
   dependencyMap = tmp5;
@@ -136,12 +136,12 @@ export default function DisplayNameStylesColorPickerSheet(arg0) {
     obj4.hideActionSheet();
   }, items3);
   let obj4 = { backgroundStyles: tmp.sheetBackground, ref: bottomSheetRef, header: closure_8(tmp4Result, obj5), children: closure_8(closure_5, obj7) };
-  const BottomSheet = tmp2(7748).BottomSheet;
-  obj5 = { title: intl2.string(_modDef3456["6OxgN7"]), trailing: closure_8(Button, obj6) };
+  const BottomSheet = tmp2(7720).BottomSheet;
+  obj5 = { title: intl2.string(_modDef3426["6OxgN7"]), trailing: closure_8(Button, obj6) };
   tmp4Result = DisplayNameStylesSheetHeaderDefault;
   intl2 = tmp2(1114).intl;
   obj6 = { text: intl3.string(onSelectColor(1114).t.XqMe3N), onPress: callback2, variant: "primary", size: "sm" };
-  Button = tmp2(5869).Button;
+  Button = tmp2(5841).Button;
   intl3 = tmp2(1114).intl;
   obj7 = { style: tmp.container, children: closure_9(closure_5, obj8) };
   let tmp19;
@@ -173,7 +173,7 @@ export default function DisplayNameStylesColorPickerSheet(arg0) {
   ];
   items6 = [closure_9(closure_5, obj9), ];
   const obj10 = { text: intl4.string(onSelectColor(1114).t.yBZMsQ), onPress, variant: "secondary", size: "md", grow: true };
-  const Button2 = tmp2(5869).Button;
+  const Button2 = tmp2(5841).Button;
   intl4 = tmp2(1114).intl;
   items6[1] = closure_8(Button2, obj10);
   return closure_8(BottomSheet, obj4);

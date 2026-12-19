@@ -1,9 +1,9 @@
-// Module ID: 15512
-// Function ID: 15513
+// Module ID: 15572
+// Function ID: 15573
 // Name: ParentalConsentStore
 // Dependencies: [504, 572, 2]
 
-// Module 15512 (ParentalConsentStore)
+// Module 15572 (ParentalConsentStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

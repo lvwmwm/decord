@@ -1,10 +1,10 @@
-// Module ID: 20677
-// Function ID: 20678
+// Module ID: 20633
+// Function ID: 20634
 // Name: IAPManager
-// Dependencies: [7715, 2]
+// Dependencies: [7687, 2]
 
-// Module 20677 (IAPManager)
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7715 */;
+// Module 20633 (IAPManager)
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;
 import size from "module_2" /* 2 */;
 
 class IAPManager extends AutomaticLifecycleManager {

@@ -1,27 +1,27 @@
-// Module ID: 11716
-// Function ID: 11717
+// Module ID: 11870
+// Function ID: 11871
 // Name: ReminderNotification
-// Dependencies: [19, 17, 5179, 5191, 11053, 1071, 21, 5327, 1189, 6073, 575, 11052, 11112, 504, 1092, 11110, 11070, 11072, 9217, 38, 1114, 11098, 5903, 11717, 11718, 1259, 11108, 2]
+// Dependencies: [19, 17, 5151, 5163, 11221, 1071, 21, 5299, 1189, 6045, 575, 11220, 11278, 504, 1092, 11276, 11238, 11240, 9189, 38, 1114, 11264, 5875, 11871, 11872, 1259, 11274, 2]
 
-// Module 11716 (ReminderNotification)
+// Module 11870 (ReminderNotification)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 1189 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5903 */;
-import ClockIcon2 from "ClockIcon" /* 6073 */;
-import InAppNotificationUtils from "InAppNotificationUtils" /* 11052 */;
-import MessagePreviewTextDefault from "MessagePreviewText" /* 11070 */;
-import MessageNotificationHeaderDefault from "MessageNotificationHeader" /* 11110 */;
-import showForLaterModal from "showForLaterModal" /* 11717 */;
-import SavedMessagesTypes from "SavedMessagesTypes" /* 11718 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5875 */;
+import ClockIcon2 from "ClockIcon" /* 6045 */;
+import InAppNotificationUtils from "InAppNotificationUtils" /* 11220 */;
+import MessagePreviewTextDefault from "MessagePreviewText" /* 11238 */;
+import MessageNotificationHeaderDefault from "MessageNotificationHeader" /* 11276 */;
+import showForLaterModal from "showForLaterModal" /* 11871 */;
+import SavedMessagesTypes from "SavedMessagesTypes" /* 11872 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import GuildStore from "GuildStore" /* 5191 */;
-import InAppNotificationConstants from "InAppNotificationConstants" /* 11053 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import GuildStore from "GuildStore" /* 5163 */;
+import InAppNotificationConstants from "InAppNotificationConstants" /* 11221 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let RIGHT_ACCESSORY_LEFT_MARGIN;
@@ -31,7 +31,7 @@ let metroImportAll;
 let metroImportDefault;
 let tmp2;
 let unpackModuleId;
-const MediaPreviewRightAccessory = tmp2(11112);
+const MediaPreviewRightAccessory = tmp2(11278);
 function NotificationAvatar(arg0) {
   let ClockIcon;
   let guildId;
@@ -59,7 +59,7 @@ function NotificationBody(channel) {
   const items1 = [ChannelStore];
   obj2 = channel(504);
   const stateFromStores1 = obj2.useStateFromStores(items1, () => ChannelStore.getChannel(channel.parent_id));
-  const obj3 = channel(11052);
+  const obj3 = channel(11220);
   const hasPreviewableMedia = obj3.useHasPreviewableMedia(message);
   const tmp6 = channel.type === channel(1092).ChannelTypes.DM;
   let num = 1;
@@ -67,7 +67,7 @@ function NotificationBody(channel) {
     num = closure_8;
   }
   let tmp10 = null;
-  const tmpResult = channel(11052);
+  const tmpResult = channel(11220);
   const messagePreviewTextVariant = tmpResult.getMessagePreviewTextVariant();
   const tmp8 = closure_11;
   const tmp9 = closure_12;
@@ -79,8 +79,8 @@ function NotificationBody(channel) {
   if (!hasPreviewableMedia) {
     let tmp14;
     if (null == message.poll) {
-      const obj5 = { channel, message, color: "text-default", layout: channel(9217).ChannelListLayoutTypes.COZY, variant: messagePreviewTextVariant, muted: false, lineClamp: num };
-      const ChannelRowPreview = tmp(11072).ChannelRowPreview;
+      const obj5 = { channel, message, color: "text-default", layout: channel(9189).ChannelListLayoutTypes.COZY, variant: messagePreviewTextVariant, muted: false, lineClamp: num };
+      const ChannelRowPreview = tmp(11240).ChannelRowPreview;
       tmp14 = closure_10(ChannelRowPreview, obj5);
     }
     const obj6 = { children: items2 };
@@ -125,7 +125,7 @@ const memoResult = react.memo(function ReminderNotification(notification) {
     intl = notification(dependencyMap[20]).intl;
     return obj;
   }, []);
-  obj2 = notification(11098);
+  obj2 = notification(11264);
   handleDismissNotification = obj2.useInAppNotificationContext().handleDismissNotification;
   const items = [handleDismissNotification, notification];
   const callback = react.useCallback(() => {
@@ -142,7 +142,7 @@ const memoResult = react.memo(function ReminderNotification(notification) {
     obj3.track(AnalyticEvents.FOR_LATER_REMINDER_NOTIFICATION_CLICKED, obj4);
   }, items);
   let obj3 = { icon: tmp2, header: memo, onPress: callback, notification, rightAccessory: closure_10(closure_16, { message }), children: closure_10(NotificationBody, { channel, message }) };
-  const NotificationPressable = notification(11108).NotificationPressable;
+  const NotificationPressable = notification(11274).NotificationPressable;
   return closure_10(NotificationPressable, obj3);
 });
 const result = size.fileFinishedImporting("modules/in_app_notifications/native/ReminderNotification.tsx");

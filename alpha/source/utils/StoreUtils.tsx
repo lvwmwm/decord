@@ -1,16 +1,16 @@
-// Module ID: 6085
-// Function ID: 6086
+// Module ID: 6057
+// Function ID: 6058
 // Name: StoreUtils
-// Dependencies: [5, 502, 2183, 2184, 2187, 1071, 5746, 5636, 1452, 6086, 5535, 1288, 1382, 1114, 2]
+// Dependencies: [5, 502, 2183, 2184, 2187, 1071, 5718, 5608, 1452, 6058, 5507, 1288, 1382, 1114, 2]
 // Exports: getAssetURL, getPrimarySKUForApplication, httpGetWithCountryCodeQuery, nativePlatformTypeToSKUOperatingSystem, skuOperatingSystemToText
 
-// Module 6085 (StoreUtils)
+// Module 6057 (StoreUtils)
 import intl4 from "intl" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import ImageLoaderUtils from "ImageLoaderUtils" /* 1452 */;
-import BrowserUtils from "BrowserUtils" /* 5636 */;
-import shared_PlatformUtils from "shared/PlatformUtils" /* 5746 */;
-import actions_BillingActionCreators from "actions/BillingActionCreators" /* 6086 */;
+import BrowserUtils from "BrowserUtils" /* 5608 */;
+import shared_PlatformUtils from "shared/PlatformUtils" /* 5718 */;
+import actions_BillingActionCreators from "actions/BillingActionCreators" /* 6058 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import BillingInfoStore from "BillingInfoStore" /* 2183 */;
@@ -37,7 +37,7 @@ let obj = function _waitForSubscriptionsToBeFetched() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -88,7 +88,7 @@ let obj = function _waitForSubscriptionsToBeFetched() {
           return obj;
         }
         c2 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       } catch (tmp13) {
         c2 = 3;
         throw tmp13;
@@ -134,7 +134,7 @@ obj = function _httpGetWithCountryCodeQuery() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {

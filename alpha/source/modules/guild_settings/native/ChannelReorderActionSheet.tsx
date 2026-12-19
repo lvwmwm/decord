@@ -1,24 +1,24 @@
-// Module ID: 18697
-// Function ID: 18698
+// Module ID: 18754
+// Function ID: 18755
 // Name: ChannelReorderActionSheet
-// Dependencies: [19, 5765, 21, 5327, 575, 5864, 5838, 5848, 7804, 1114, 5072, 5855, 7043, 6952, 5764, 2]
+// Dependencies: [19, 5737, 21, 5299, 575, 5836, 5810, 5820, 7776, 1114, 5044, 5827, 7015, 6924, 5736, 2]
 // Exports: default
 
-// Module 18697 (ChannelReorderActionSheet)
+// Module 18754 (ChannelReorderActionSheet)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
-import _modDef5072 from "module_5072" /* 5072 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5838 */;
-import react_native from "react-native" /* 5848 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import useMountEffect from "useMountEffect" /* 5864 */;
-import TableRow from "TableRow" /* 6952 */;
-import ActionSheet2 from "ActionSheet" /* 7804 */;
+import _modDef5044 from "module_5044" /* 5044 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5810 */;
+import react_native from "react-native" /* 5820 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import useMountEffect from "useMountEffect" /* 5836 */;
+import TableRow from "TableRow" /* 6924 */;
+import ActionSheet2 from "ActionSheet" /* 7776 */;
 import react from "react" /* 19 */;
-import ActionSheetStore from "ActionSheetStore" /* 5765 */;
+import ActionSheetStore from "ActionSheetStore" /* 5737 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let action;
@@ -27,7 +27,7 @@ let closure_4;
 let hasOwnProperty;
 let obj2;
 let tmp2;
-const TableRowGroup2 = tmp2(7043);
+const TableRowGroup2 = tmp2(7015);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = Fragment);
 let obj = { heading: obj2 };
 obj2 = { textAlign: "center", paddingVertical: nativeDefault.space.PX_16 };
@@ -62,7 +62,7 @@ export default function ChannelReorderActionSheet(arg0) {
     }
   });
   const tmp5 = closure_5;
-  let obj2 = { dismissAccessibilityLabel: intl.formatToPlainString(_modDef5072.E7pYdc, { name }), children: items };
+  let obj2 = { dismissAccessibilityLabel: intl.formatToPlainString(_modDef5044.E7pYdc, { name }), children: items };
   const ActionSheet = ActionSheet2.ActionSheet;
   intl = intl2.intl;
   let obj3 = { variant: "heading-lg/semibold", style: tmp.heading, children: title };

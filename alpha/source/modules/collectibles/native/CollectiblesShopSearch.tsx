@@ -1,22 +1,22 @@
-// Module ID: 18355
-// Function ID: 18356
+// Module ID: 18412
+// Function ID: 18413
 // Name: CollectiblesShopSearch
-// Dependencies: [19, 17, 1073, 1071, 21, 5327, 575, 1259, 18356, 18358, 5848, 18359, 8201, 1114, 2604, 17347, 1508, 1636, 18361, 18362, 1272, 6984, 7516, 18363, 6814, 8851, 2]
+// Dependencies: [19, 17, 1073, 1071, 21, 5299, 575, 1259, 18413, 18415, 5820, 18416, 8173, 1114, 2606, 17403, 1508, 1636, 18418, 18419, 1272, 6956, 7488, 18420, 6786, 8823, 2]
 // Exports: default
 
-// Module 18355 (CollectiblesShopSearch)
+// Module 18412 (CollectiblesShopSearch)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import v1 from "v1" /* 1272 */;
-import react_native2 from "react-native" /* 5848 */;
-import reactDefault from "react" /* 6814 */;
-import openCollectiblesShopSearchFilterSheet from "openCollectiblesShopSearchFilterSheet" /* 18359 */;
+import react_native2 from "react-native" /* 5820 */;
+import reactDefault from "react" /* 6786 */;
+import openCollectiblesShopSearchFilterSheet from "openCollectiblesShopSearchFilterSheet" /* 18416 */;
 import react_mod from "react" /* 19 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -26,7 +26,7 @@ let metroImportDefault;
 let metroRequire;
 let tmp3;
 let unpackModuleId;
-const CollectiblesAnalyticsContext = tmp3(8851);
+const CollectiblesAnalyticsContext = tmp3(8823);
 function CollectiblesShopSearchFilterButton(sessionId) {
   let FiltersHorizontalIcon;
   let str;

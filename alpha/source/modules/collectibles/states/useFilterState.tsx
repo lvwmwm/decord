@@ -1,17 +1,17 @@
-// Module ID: 18356
-// Function ID: 18357
+// Module ID: 18413
+// Function ID: 18414
 // Name: useFilterState
-// Dependencies: [5, 19, 1073, 1076, 1077, 560, 5926, 1341, 18357, 17422, 2]
+// Dependencies: [5, 19, 1073, 1076, 1077, 560, 5898, 1341, 18414, 17478, 2]
 // Exports: useFilterStateSubscription
 
-// Module 18356 (useFilterState)
+// Module 18413 (useFilterState)
 import CollectibleSearchSortType from "CollectibleSearchSortType" /* 1076 */;
 import CollectibleSearchSortDirection from "CollectibleSearchSortDirection" /* 1077 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import module_560 from "module_560" /* 560 */;
-import combine from "combine" /* 5926 */;
+import combine from "combine" /* 5898 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -410,7 +410,7 @@ export function useFilterStateSubscription(arg0) {
             obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } else {
           let c5;
@@ -499,7 +499,7 @@ export function useFilterStateSubscription(arg0) {
               c5 = 0;
               tmp37(false);
               c7 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "+95" };
             }
           } catch (tmp37) {
             if (0 === c5) {
@@ -547,7 +547,7 @@ export function useFilterStateSubscription(arg0) {
               obj3 = { value, done: true };
               return obj3;
             } else {
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "+95" };
             }
           } else {
             let c5;
@@ -636,7 +636,7 @@ export function useFilterStateSubscription(arg0) {
                 c5 = 0;
                 tmp37(false);
                 c7 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "+95" };
               }
             } catch (tmp37) {
               if (0 === c5) {

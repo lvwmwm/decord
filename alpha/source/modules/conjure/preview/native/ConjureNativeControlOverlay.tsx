@@ -1,21 +1,21 @@
-// Module ID: 19482
-// Function ID: 19483
+// Module ID: 19439
+// Function ID: 19440
 // Name: ConjureNativeControlOverlay
-// Dependencies: [19, 17, 5328, 21, 5327, 575, 19483, 15347, 504, 1661, 5866, 5872, 5881, 1114, 4462, 15738, 18272, 5855, 5869, 2]
+// Dependencies: [19, 17, 5300, 21, 5299, 575, 19440, 15412, 504, 1661, 5838, 5844, 5853, 1114, 4434, 15798, 18329, 5827, 5841, 2]
 // Exports: default
 
-// Module 19482 (ConjureNativeControlOverlay)
+// Module 19439 (ConjureNativeControlOverlay)
 import nativeDefault from "native" /* 575 */;
 import _mod1661 from "module_1661" /* 1661 */;
-import spring_spring from "spring/spring" /* 5866 */;
-import springPresets from "springPresets" /* 5872 */;
-import timing_timing from "timing/timing" /* 5881 */;
-import useConjureControlBar from "useConjureControlBar" /* 19483 */;
+import spring_spring from "spring/spring" /* 5838 */;
+import springPresets from "springPresets" /* 5844 */;
+import timing_timing from "timing/timing" /* 5853 */;
+import useConjureControlBar from "useConjureControlBar" /* 19440 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5328 */;
+import AccessibilityStore from "AccessibilityStore" /* 5300 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, set, set2;
@@ -89,12 +89,12 @@ export default function ConjureNativeControlOverlay(arg0) {
   ({ active, children } = arg0);
   let tmp = closure_9();
   let tmp2 = conjureControlPhase;
-  let obj = conjureControlPhase(19483);
+  let obj = conjureControlPhase(19440);
   conjureControlPhase = obj.useConjureControlPhase(active);
-  let obj2 = conjureControlPhase(19483);
+  let obj2 = conjureControlPhase(19440);
   const conjureControlStop = obj2.useConjureControlStop(projectId);
   ({ stop, stopping } = conjureControlStop);
-  const obj3 = conjureControlPhase(15347);
+  const obj3 = conjureControlPhase(15412);
   const conjureControlTuning = obj3.useConjureControlTuning(projectId);
   let items = [sharedValue2];
   const obj4 = conjureControlPhase(504);
@@ -223,7 +223,7 @@ export default function ConjureNativeControlOverlay(arg0) {
   const animatedStyle2 = tmp2Result10.useAnimatedStyle(ConjureNativeControlOverlayTsx3);
   const intl = tmp2(1114).intl;
   const string = intl.string;
-  const tmp26 = stateFromStores(4462);
+  const tmp26 = stateFromStores(4434);
   if (tmp8) {
     let prop;
     let tmp30;
@@ -261,20 +261,20 @@ export default function ConjureNativeControlOverlay(arg0) {
       items10 = [tmp.bar, animatedStyle1];
       View2 = tmp28(1661).View;
       if (tmp8) {
-        tmp44Result = tmp44(tmp2(15738).AILoader, { size: 12, color: "text-overlay-light" });
+        tmp44Result = tmp44(tmp2(15798).AILoader, { size: 12, color: "text-overlay-light" });
       } else {
         const obj8 = { size: "sm", color: tmp28(575).colors.TEXT_OVERLAY_LIGHT };
-        const SparklesIcon = tmp2(18272).SparklesIcon;
+        const SparklesIcon = tmp2(18329).SparklesIcon;
         tmp44Result = tmp44(SparklesIcon, obj8);
       }
       items11 = [tmp44Result, , ];
       const obj9 = { variant: "body-sm/semibold", color: "text-overlay-light", lineClamp: 1, style: tmp.title, accessibilityLabel: combined, children: stringResult };
       combined = stringResult;
-      const Text = tmp2(5855).Text;
+      const Text = tmp2(5827).Text;
       if (tmp8) {
         const intl2 = tmp2(1114).intl;
         const _HermesInternal = HermesInternal;
-        combined = "" + stringResult + ". " + intl2.string(tmp28(4462).fg1sor);
+        combined = "" + stringResult + ". " + intl2.string(tmp28(4434).fg1sor);
       }
       items11[1] = closure_6(Text, obj9);
       let tmp44Result3 = null;
@@ -282,8 +282,8 @@ export default function ConjureNativeControlOverlay(arg0) {
         tmp44Result3 = null;
         if (null != stop) {
           const obj10 = { style: tmp.actions, children: closure_6(Button, obj11) };
-          obj11 = { variant: "primary-overlay", size: "sm", text: intl3.string(tmp28(4462).oU59sU), loading: stopping, onPress: stop };
-          Button = tmp2(5869).Button;
+          obj11 = { variant: "primary-overlay", size: "sm", text: intl3.string(tmp28(4434).oU59sU), loading: stopping, onPress: stop };
+          Button = tmp2(5841).Button;
           intl3 = tmp2(1114).intl;
           tmp44Result3 = tmp44(tmp33, obj10);
         }

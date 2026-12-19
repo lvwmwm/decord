@@ -1,8 +1,8 @@
-// Module ID: 6282
-// Function ID: 6283
+// Module ID: 6254
+// Function ID: 6255
 // Dependencies: [2]
 
-// Module 6282
+// Module 6254
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/card-capybara.png.js");

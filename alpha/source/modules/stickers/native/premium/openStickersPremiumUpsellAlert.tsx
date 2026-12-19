@@ -1,14 +1,14 @@
-// Module ID: 11356
-// Function ID: 11357
+// Module ID: 11521
+// Function ID: 11522
 // Name: openStickersPremiumUpsellAlert
-// Dependencies: [5, 19, 1071, 21, 1259, 7841, 6086, 5763, 11357, 2127, 2]
+// Dependencies: [5, 19, 1071, 21, 1259, 7813, 6058, 5735, 11522, 2127, 2]
 // Exports: default
 
-// Module 11356 (openStickersPremiumUpsellAlert)
+// Module 11521 (openStickersPremiumUpsellAlert)
 import Fragment from "Fragment" /* 21 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import actions_BillingActionCreators from "actions/BillingActionCreators" /* 6086 */;
-import SubscriptionPlanActionCreators from "SubscriptionPlanActionCreators" /* 7841 */;
+import actions_BillingActionCreators from "actions/BillingActionCreators" /* 6058 */;
+import SubscriptionPlanActionCreators from "SubscriptionPlanActionCreators" /* 7813 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
@@ -34,7 +34,7 @@ let obj = function _openStickersPremiumUpsellAlert() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -86,7 +86,7 @@ let obj = function _openStickersPremiumUpsellAlert() {
             };
             obj.openLazy(obj8);
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp10) {
           c4 = 3;

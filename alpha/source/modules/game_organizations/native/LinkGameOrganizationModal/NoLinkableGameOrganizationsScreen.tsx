@@ -1,19 +1,19 @@
-// Module ID: 21028
-// Function ID: 21029
+// Module ID: 20987
+// Function ID: 20988
 // Name: NoLinkableGameOrganizationsScreen
-// Dependencies: [19, 21027, 21, 12530, 8143, 8145, 21029, 1114, 2706, 12538, 5869, 2]
+// Dependencies: [19, 20986, 21, 12615, 8115, 8117, 20988, 1114, 2708, 12623, 5841, 2]
 // Exports: default
 
-// Module 21028 (NoLinkableGameOrganizationsScreen)
+// Module 20987 (NoLinkableGameOrganizationsScreen)
 import intl4 from "intl" /* 1114 */;
-import _modDef2706 from "module_2706" /* 2706 */;
-import components_Button_Button from "components/Button/Button" /* 5869 */;
-import ModalScreen2 from "ModalScreen" /* 8143 */;
-import ModalContent2 from "ModalContent" /* 8145 */;
-import useGameOrganizationApplicationConfigDefault from "useGameOrganizationApplicationConfig" /* 12530 */;
-import ModalFooter2 from "ModalFooter" /* 12538 */;
-import LinkGameOrganizationModalConstants from "LinkGameOrganizationModalConstants" /* 21027 */;
-import LinkGameOrganizationStepHeaderDefault from "LinkGameOrganizationStepHeader" /* 21029 */;
+import _modDef2708 from "module_2708" /* 2708 */;
+import components_Button_Button from "components/Button/Button" /* 5841 */;
+import ModalScreen2 from "ModalScreen" /* 8115 */;
+import ModalContent2 from "ModalContent" /* 8117 */;
+import useGameOrganizationApplicationConfigDefault from "useGameOrganizationApplicationConfig" /* 12615 */;
+import ModalFooter2 from "ModalFooter" /* 12623 */;
+import LinkGameOrganizationModalConstants from "LinkGameOrganizationModalConstants" /* 20986 */;
+import LinkGameOrganizationStepHeaderDefault from "LinkGameOrganizationStepHeader" /* 20988 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -41,7 +41,7 @@ export default function NoLinkableGameOrganizationsScreen(game) {
   const ModalScreen = ModalScreen2.ModalScreen;
   const obj2 = { children: React3(tmp2, obj3) };
   const ModalContent = ModalContent2.ModalContent;
-  obj3 = { title: intl.formatToPlainString(_modDef2706.Jua0d6, { displayNoun }), subtitle: intl2.formatToPlainString(_modDef2706["uJQ/fg"], obj4) };
+  obj3 = { title: intl.formatToPlainString(_modDef2708.Jua0d6, { displayNoun }), subtitle: intl2.formatToPlainString(_modDef2708["uJQ/fg"], obj4) };
   tmp2 = LinkGameOrganizationStepHeaderDefault;
   intl = intl4.intl;
   intl2 = intl4.intl;

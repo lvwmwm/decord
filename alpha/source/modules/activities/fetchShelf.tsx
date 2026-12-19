@@ -1,15 +1,15 @@
-// Module ID: 10068
-// Function ID: 10069
+// Module ID: 10040
+// Function ID: 10041
 // Name: fetchShelf
-// Dependencies: [5, 2173, 2150, 5178, 1071, 1258, 572, 5702, 1267, 2]
+// Dependencies: [5, 2173, 2150, 5150, 1071, 1258, 572, 5674, 1267, 2]
 // Exports: fetchShelf
 
-// Module 10068 (fetchShelf)
+// Module 10040 (fetchShelf)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;
 import ApplicationRecord from "ApplicationRecord" /* 2150 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5178 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5150 */;
 import size from "module_2" /* 2 */;
 
 let c8, c9, closure_4;
@@ -41,7 +41,7 @@ let obj = function _fetchShelf() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c7;

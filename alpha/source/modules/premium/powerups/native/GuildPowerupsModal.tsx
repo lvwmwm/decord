@@ -1,20 +1,20 @@
-// Module ID: 13684
-// Function ID: 13685
+// Module ID: 13755
+// Function ID: 13756
 // Name: GuildPowerupsModal
-// Dependencies: [19, 17, 8626, 21, 5327, 575, 7870, 13685, 13695, 13709, 1636, 7762, 13714, 13715, 13749, 5903, 8621, 6987, 1114, 2932, 9194, 6980, 13756, 13758, 13766, 13772, 13782, 13790, 2]
+// Dependencies: [19, 17, 8598, 21, 5299, 575, 7842, 13756, 13766, 13780, 1636, 7734, 13785, 13786, 13820, 5875, 8593, 6959, 1114, 2902, 9166, 6952, 13827, 13829, 13837, 13843, 13853, 13861, 2]
 // Exports: default
 
-// Module 13684 (GuildPowerupsModal)
+// Module 13755 (GuildPowerupsModal)
 import nativeDefault from "native" /* 575 */;
-import openGuildPowerupsBottomSheetDefault from "openGuildPowerupsBottomSheet" /* 13715 */;
-import openGuildPowerupsMultiPerkBottomSheetDefault from "openGuildPowerupsMultiPerkBottomSheet" /* 13749 */;
-import GuildPowerupsLevelsSectionDefault from "GuildPowerupsLevelsSection" /* 13766 */;
-import GuildPowerupsPerksSectionDefault from "GuildPowerupsPerksSection" /* 13772 */;
+import openGuildPowerupsBottomSheetDefault from "openGuildPowerupsBottomSheet" /* 13786 */;
+import openGuildPowerupsMultiPerkBottomSheetDefault from "openGuildPowerupsMultiPerkBottomSheet" /* 13820 */;
+import GuildPowerupsLevelsSectionDefault from "GuildPowerupsLevelsSection" /* 13837 */;
+import GuildPowerupsPerksSectionDefault from "GuildPowerupsPerksSection" /* 13843 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8626 */;
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8598 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
 
 let type;

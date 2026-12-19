@@ -1,19 +1,19 @@
-// Module ID: 15791
-// Function ID: 15792
+// Module ID: 15846
+// Function ID: 15847
 // Name: Toast
-// Dependencies: [19, 17, 1082, 21, 575, 7778, 7069, 5327, 15792, 15793, 15794, 5855, 2]
+// Dependencies: [19, 17, 1082, 21, 575, 7750, 7041, 5299, 15847, 15848, 15849, 5827, 2]
 // Exports: Toast
 
-// Module 15791 (Toast)
+// Module 15846 (Toast)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
-import CircleErrorIcon from "CircleErrorIcon" /* 7069 */;
-import CircleCheckIcon from "CircleCheckIcon" /* 7778 */;
-import _mod15792 from "module_15792" /* 15792 */;
+import CircleErrorIcon from "CircleErrorIcon" /* 7041 */;
+import CircleCheckIcon from "CircleCheckIcon" /* 7750 */;
+import _mod15847 from "module_15847" /* 15847 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -70,12 +70,12 @@ export function Toast(variant) {
   const memo = secondaryIconColor.useMemo(() => {
     let obj;
     if (null == obj[str]) {
-      obj = _mod15792;
+      obj = _mod15847;
       const tmp2 = require;
       const tmp4 = icon;
       if (obj.isToastEntity(icon)) {
         const obj3 = { entity: tmp4 };
-        return metroRequire(tmp2(15793).ToastEntity, obj3);
+        return metroRequire(tmp2(15848).ToastEntity, obj3);
       }
     }
     icon = undefined;
@@ -84,7 +84,7 @@ export function Toast(variant) {
     }
     if (icon == null) {
       let tmp9;
-      const obj2 = _mod15792;
+      const obj2 = _mod15847;
       const tmp8 = icon;
       if (!obj2.isToastEntity(icon)) {
         tmp9 = tmp8;

@@ -1,10 +1,10 @@
-// Module ID: 9308
-// Function ID: 9309
+// Module ID: 9280
+// Function ID: 9281
 // Name: useCreateChannelSubmit
-// Dependencies: [5, 32, 19, 1071, 2125, 1083, 9309, 5334, 1114, 2]
+// Dependencies: [5, 32, 19, 1071, 2125, 1083, 9281, 5306, 1114, 2]
 // Exports: default
 
-// Module 9308 (useCreateChannelSubmit)
+// Module 9280 (useCreateChannelSubmit)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -52,7 +52,7 @@ export default function useCreateChannelSubmit(arg0) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -172,7 +172,7 @@ export default function useCreateChannelSubmit(arg0) {
             type = 0;
             bitrate(false);
             applicationId = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp62) {
           closure_5 = tmp62;

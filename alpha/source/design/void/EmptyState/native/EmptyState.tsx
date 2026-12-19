@@ -1,17 +1,17 @@
-// Module ID: 16402
-// Function ID: 16403
+// Module ID: 16459
+// Function ID: 16460
 // Name: EmptyState
-// Dependencies: [19, 17, 21, 5327, 575, 5334, 6051, 5855, 2]
+// Dependencies: [19, 17, 21, 5299, 575, 5306, 6023, 5827, 2]
 // Exports: default
 
-// Module 16402 (EmptyState)
+// Module 16459 (EmptyState)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import shared from "shared" /* 5334 */;
-import FastImageDefault from "FastImage" /* 6051 */;
+import shared from "shared" /* 5306 */;
+import FastImageDefault from "FastImage" /* 6023 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -69,14 +69,14 @@ export default function EmptyState(Illustration) {
     if (null != title) {
       const obj5 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", maxFontSizeMultiplier: 2, style: items4, children: title };
       items4 = [tmp.emptyTitle, tmp19];
-      tmp23 = React3(tmp2(5855).Text, obj5);
+      tmp23 = React3(tmp2(5827).Text, obj5);
     }
     items5 = [tmp23, ];
     let tmp25 = null;
     if (null != body) {
       const obj6 = { variant: "body-md/medium", color: "text-muted", maxFontSizeMultiplier: 2, style: items6, children: body };
       items6 = [tmp.emptyBody, tmp18];
-      tmp25 = React3(tmp2(5855).Text, obj6);
+      tmp25 = React3(tmp2(5827).Text, obj6);
     }
     items5[1] = tmp25;
     tmp20Result = tmp20(tmp21, obj4);

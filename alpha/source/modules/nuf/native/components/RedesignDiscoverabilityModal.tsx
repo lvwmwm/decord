@@ -1,22 +1,22 @@
-// Module ID: 15581
-// Function ID: 15582
+// Module ID: 15641
+// Function ID: 15642
 // Name: RedesignDiscoverabilityModal
-// Dependencies: [19, 17, 13886, 1391, 1071, 21, 5327, 575, 7038, 1508, 504, 13893, 1091, 15582, 13914, 13907, 1267, 13906, 7464, 1114, 2]
+// Dependencies: [19, 17, 13954, 1391, 1071, 21, 5299, 575, 7010, 1508, 504, 13961, 1091, 15642, 13982, 13975, 1267, 13974, 7436, 1114, 2]
 
-// Module 15581 (RedesignDiscoverabilityModal)
+// Module 15641 (RedesignDiscoverabilityModal)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
-import NavigatorConstants from "NavigatorConstants" /* 7038 */;
-import ContactSyncModalStore from "ContactSyncModalStore" /* 13886 */;
-import ContactSyncActionCreatorsDefault from "ContactSyncActionCreators" /* 13893 */;
-import NUFActionCreators from "NUFActionCreators" /* 13914 */;
+import NavigatorConstants from "NavigatorConstants" /* 7010 */;
+import ContactSyncModalStore from "ContactSyncModalStore" /* 13954 */;
+import ContactSyncActionCreatorsDefault from "ContactSyncActionCreators" /* 13961 */;
+import NUFActionCreators from "NUFActionCreators" /* 13982 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1391 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -87,7 +87,7 @@ function DiscoverabilityNameScene(onComplete) {
     const result = obj.startContactSyncForDiscoverability(arg0);
     onComplete();
   }, items1);
-  allowPhone(13907);
+  allowPhone(13975);
   if (name == null) {
     name = "";
   }
@@ -98,7 +98,7 @@ class RedesignDiscoverabilityModal {
     const onComplete = route.route.params.onComplete;
     let tmp = closure_8();
     const items = [onComplete];
-    const Navigator = onComplete(7464).Navigator;
+    const Navigator = onComplete(7436).Navigator;
     const intl = onComplete(1114).intl;
     return <Navigator headerStyle={tmp.header} screens={react.useMemo(() => {
       if (null == onComplete) {

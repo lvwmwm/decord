@@ -1,31 +1,31 @@
-// Module ID: 11788
-// Function ID: 11789
+// Module ID: 11942
+// Function ID: 11943
 // Name: ChatView
-// Dependencies: [19, 17, 5910, 5182, 5179, 6263, 1071, 21, 5327, 575, 5921, 504, 1114, 11789, 6814, 11811, 11812, 9864, 10925, 11814, 7707, 11819, 11842, 11948, 13210, 13668, 1382, 13850, 13851, 13485, 13855, 13858, 12049, 13863, 10728, 9, 1189, 13877, 14017, 2]
+// Dependencies: [19, 17, 5882, 5154, 5151, 6235, 1071, 21, 5299, 575, 5893, 504, 1114, 11943, 6786, 11965, 11966, 9836, 10898, 11968, 7679, 11973, 11996, 12101, 13281, 13739, 1382, 13918, 13919, 13556, 13923, 13926, 12201, 13931, 10701, 9, 1189, 13945, 14085, 2]
 
-// Module 11788 (ChatView)
+// Module 11942 (ChatView)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import ChannelRecord from "ChannelRecord" /* 5182 */;
-import ChatInputUtils from "ChatInputUtils" /* 5921 */;
-import LazyLoadedThreadManagerDefault from "LazyLoadedThreadManager" /* 10925 */;
-import SummaryActionCreators from "SummaryActionCreators" /* 11814 */;
-import ChatViewWrapperDefault from "ChatViewWrapper" /* 11819 */;
-import ChatViewStickyHeaderDefault from "ChatViewStickyHeader" /* 11842 */;
-import MessagesDefault from "Messages" /* 11948 */;
-import ChatInputDefault from "ChatInput" /* 13210 */;
-import ChatBeginningRowDefault from "ChatBeginningRow" /* 13668 */;
-import ChannelSafeAreaBottomDefault from "ChannelSafeAreaBottom" /* 13855 */;
-import VoiceMessageOverlayDefault from "VoiceMessageOverlay" /* 13858 */;
+import ChannelRecord from "ChannelRecord" /* 5154 */;
+import ChatInputUtils from "ChatInputUtils" /* 5893 */;
+import LazyLoadedThreadManagerDefault from "LazyLoadedThreadManager" /* 10898 */;
+import SummaryActionCreators from "SummaryActionCreators" /* 11968 */;
+import ChatViewWrapperDefault from "ChatViewWrapper" /* 11973 */;
+import ChatViewStickyHeaderDefault from "ChatViewStickyHeader" /* 11996 */;
+import MessagesDefault from "Messages" /* 12101 */;
+import ChatInputDefault from "ChatInput" /* 13281 */;
+import ChatBeginningRowDefault from "ChatBeginningRow" /* 13739 */;
+import ChannelSafeAreaBottomDefault from "ChannelSafeAreaBottom" /* 13923 */;
+import VoiceMessageOverlayDefault from "VoiceMessageOverlay" /* 13926 */;
 import react from "react" /* 19 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5910 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import MessageStore from "MessageStore" /* 6263 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5882 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import MessageStore from "MessageStore" /* 6235 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -110,7 +110,7 @@ const memoResult = react.memo(function ChatView(alwaysRespectKeyboard) {
     return { channel: tmp2, channelIsLoading: null == tmp };
   }, items2);
   ({ channelIsLoading, channel } = memo);
-  const tmp7 = flag(11789);
+  const tmp7 = flag(11943);
   const useChannelContentGate = tmp7.useChannelContentGate;
   if (stateFromStores == null) {
     stateFromStores = null;
@@ -119,11 +119,11 @@ const memoResult = react.memo(function ChatView(alwaysRespectKeyboard) {
   closure_11 = obj.useRef(channelId);
   obj.useRef(null);
   ref = obj.useRef(null);
-  visibleMessagesWindowHandler = channelId(6814)(() => {
+  visibleMessagesWindowHandler = channelId(6786)(() => {
     const tmp = new channelId(dependencyMap[15])();
     return tmp;
   });
-  let tmp11 = channelId(11812)(channelId);
+  let tmp11 = channelId(11966)(channelId);
   isResourceChannel = tmp11;
   const items3 = [MessageStore];
   const items4 = [channelId, tmp11];
@@ -184,17 +184,17 @@ const memoResult = react.memo(function ChatView(alwaysRespectKeyboard) {
     const obj = flag(dependencyMap[20]);
     const result = obj.clearOldestUnreadMessageId(ref.current);
   }, []);
-  let obj3 = { profile: tmp3(12049).Profiles.ChatView, children: items10 };
-  const tmp18 = channelId(12049);
-  items10 = [stateFromStores(channelId(13863), { channelId, guildId }), , ];
+  let obj3 = { profile: tmp3(12201).Profiles.ChatView, children: items10 };
+  const tmp18 = channelId(12201);
+  items10 = [stateFromStores(channelId(13931), { channelId, guildId }), , ];
   let tmp19Result = null;
   const tmp17 = channel;
   if (!flag2) {
-    tmp19Result = tmp19(tmp10(10728), { absolute: true });
+    tmp19Result = tmp19(tmp10(10701), { absolute: true });
   }
   items10[1] = tmp19Result;
   if (null != channelContentGate) {
-    const tmp3Result2 = tmp3(11789);
+    const tmp3Result2 = tmp3(11943);
     result = tmp3Result2.renderChannelContentGate(channelContentGate);
     const kind = channelContentGate.kind;
     const tmp10Result = channelId(9);
@@ -226,20 +226,20 @@ const memoResult = react.memo(function ChatView(alwaysRespectKeyboard) {
       const tmp8 = channel;
       if (!obj6.isAndroid()) {
         const obj7 = { channelId: tmp8.id, messagesRef: tmp11 };
-        tmp7Result = tmp7(tmp3(13850), obj7);
+        tmp7Result = tmp7(tmp3(13918), obj7);
       }
       items1[1] = tmp7Result;
       let tmp7Result3 = null;
       if (c16) {
         const obj8 = { screenIndex: createChannelRecord };
-        tmp7Result3 = tmp7(tmp3(13851), obj8);
+        tmp7Result3 = tmp7(tmp3(13919), obj8);
       }
       items1[2] = tmp7Result3;
       let tmp7Result4 = null;
       const tmp14Result = PlatformUtils;
       if (tmp14Result.isAndroid()) {
         const obj9 = { channelId, screenIndex: createChannelRecord, onJumpToPresent: tmp12 };
-        tmp7Result4 = tmp7(tmp3(13485), obj9);
+        tmp7Result4 = tmp7(tmp3(13556), obj9);
       }
       const obj10 = { children: items2 };
       items1[3] = tmp7Result4;
@@ -261,12 +261,12 @@ const memoResult = react.memo(function ChatView(alwaysRespectKeyboard) {
       tmp10Result4.setInterstitial("EmptyState");
     } else if (channel.isDirectory()) {
       let obj5 = { channel, guildId };
-      tmp19Result2 = tmp19(tmp10(13877), obj5);
+      tmp19Result2 = tmp19(tmp10(13945), obj5);
       const tmp10Result5 = channelId(9);
       tmp10Result5.setInterstitial("GuildDirectory");
     } else if (channel.isForumLikeChannel()) {
       let obj6 = { channel };
-      tmp19Result2 = tmp19(tmp10(14017), obj6);
+      tmp19Result2 = tmp19(tmp10(14085), obj6);
       const tmp10Result6 = channelId(9);
       tmp10Result6.setInterstitial("ForumChannel");
     } else {

@@ -1,23 +1,23 @@
-// Module ID: 21078
-// Function ID: 21079
+// Module ID: 21037
+// Function ID: 21038
 // Name: IntroHeaderIllustration
-// Dependencies: [19, 1071, 21, 7052, 21079, 21080, 21081, 21082, 21083, 21084, 5360, 6051, 9349, 2]
+// Dependencies: [19, 1071, 21, 7024, 21038, 21039, 21040, 21041, 21042, 21043, 5332, 6023, 9321, 2]
 // Exports: IntroHeaderIllustration
 
-// Module 21078 (IntroHeaderIllustration)
+// Module 21037 (IntroHeaderIllustration)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import native from "native" /* 5360 */;
-import FastImageDefault from "FastImage" /* 6051 */;
-import react_native from "react-native" /* 7052 */;
-import _mod9349 from "module_9349" /* 9349 */;
+import native from "native" /* 5332 */;
+import FastImageDefault from "FastImage" /* 6023 */;
+import react_native from "react-native" /* 7024 */;
+import _mod9321 from "module_9321" /* 9321 */;
 import react from "react" /* 19 */;
-import "module_21079";
-import "module_21080";
-import "module_21081";
-import "module_21082";
-import "module_21083";
-import metadata from "module_21084" /* 21084 */;
+import "module_21038";
+import "module_21039";
+import "module_21040";
+import "module_21041";
+import "module_21042";
+import metadata from "module_21043" /* 21043 */;
 import size from "module_2" /* 2 */;
 
 const dark = () => {
@@ -45,7 +45,7 @@ export function IntroHeaderIllustration(arg0) {
   const merged = Object.assign(arg0);
   num = 212;
   const tmp4 = jsx;
-  tmpResult = _mod9349;
+  tmpResult = _mod9321;
   if (tmp3) {
     num = 180;
   }

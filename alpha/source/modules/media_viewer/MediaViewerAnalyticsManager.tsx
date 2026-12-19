@@ -1,12 +1,12 @@
-// Module ID: 9017
-// Function ID: 9018
+// Module ID: 8989
+// Function ID: 8990
 // Name: MediaViewerAnalyticsManager
-// Dependencies: [5179, 5668, 1071, 560, 1259, 2]
+// Dependencies: [5151, 5640, 1071, 560, 1259, 2]
 
-// Module 9017 (MediaViewerAnalyticsManager)
+// Module 8989 (MediaViewerAnalyticsManager)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import NetworkStore from "NetworkStore" /* 5668 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import NetworkStore from "NetworkStore" /* 5640 */;
 import Constants from "Constants" /* 1071 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
@@ -23,7 +23,7 @@ let obj2 = {
   channelType: "AnalyticEvents",
   numMediaItems: "t",
   hasMediaOptions: "clearTimeout",
-  source: null,
+  source: "LATEST_SNAPSHOT_VERSION",
   incrementableActions: fromEntries(values.map((item) => {
     const items = [item, 0];
     return items;

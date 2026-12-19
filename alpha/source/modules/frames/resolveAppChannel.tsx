@@ -1,13 +1,13 @@
-// Module ID: 12474
-// Function ID: 12475
+// Module ID: 11077
+// Function ID: 11078
 // Name: resolveAppChannel
-// Dependencies: [5, 5179, 5259, 1071, 7912, 2]
+// Dependencies: [5, 5151, 5231, 1071, 7884, 2]
 // Exports: default
 
-// Module 12474 (resolveAppChannel)
+// Module 11077 (resolveAppChannel)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import PermissionStore from "PermissionStore" /* 5259 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import PermissionStore from "PermissionStore" /* 5231 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -32,7 +32,7 @@ let obj = function _resolveAppChannel() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {

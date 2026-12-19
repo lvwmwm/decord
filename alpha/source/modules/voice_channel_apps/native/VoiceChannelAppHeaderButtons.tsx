@@ -1,14 +1,14 @@
-// Module ID: 20404
-// Function ID: 20405
+// Module ID: 20361
+// Function ID: 20362
 // Name: VoiceChannelAppHeaderButtons
-// Dependencies: [19, 21, 20405, 20346, 18253, 6855, 1114, 4560, 14045, 14042, 2]
+// Dependencies: [19, 21, 20362, 20303, 18310, 6827, 1114, 4532, 14113, 14110, 2]
 // Exports: default
 
-// Module 20404 (VoiceChannelAppHeaderButtons)
-import _modDef4560 from "module_4560" /* 4560 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14042 */;
-import VoiceChannelAppActionCreators from "VoiceChannelAppActionCreators" /* 14045 */;
-import VoicePanelIconButtonDefault from "VoicePanelIconButton" /* 20346 */;
+// Module 20361 (VoiceChannelAppHeaderButtons)
+import _modDef4532 from "module_4532" /* 4532 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14110 */;
+import VoiceChannelAppActionCreators from "VoiceChannelAppActionCreators" /* 14113 */;
+import VoicePanelIconButtonDefault from "VoicePanelIconButton" /* 20303 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -27,17 +27,17 @@ export default function VoiceChannelAppHeaderButtons(arg0) {
   let string;
   ({ channel, inCall } = arg0);
   let id;
-  let obj = id(20405);
+  let obj = id(20362);
   const voiceChannelAppAvailable = obj.useVoiceChannelAppAvailable(channel, inCall);
-  const obj2 = id(20405);
+  const obj2 = id(20362);
   const voiceChannelAppOpen = obj2.useVoiceChannelAppOpen(channel, inCall);
-  const obj3 = id(20405);
+  const obj3 = id(20362);
   const voiceChannelAppVisible = obj3.useVoiceChannelAppVisible(channel);
   id = channel.id;
   let tmp7Result = null;
   if (voiceChannelAppAvailable) {
     const obj4 = {
-      icon: importDefault(voiceChannelAppVisible ? 18253 : 6855),
+      icon: importDefault(voiceChannelAppVisible ? 18310 : 6827),
       accessibilityLabel: string(ZtYyOx),
       onPress() {
           const obj = VoiceChannelAppActionCreators;
@@ -52,14 +52,14 @@ export default function VoiceChannelAppHeaderButtons(arg0) {
     if (voiceChannelAppVisible) {
       ZtYyOx = tmp(1114).t["3jrUBj"];
     } else {
-      ZtYyOx = tmp10(4560).ZtYyOx;
+      ZtYyOx = tmp10(4532).ZtYyOx;
     }
     const items = [closure_3(tmp11, obj4), ];
     let tmp9Result = null;
     if (voiceChannelAppOpen) {
       const obj5 = {
         icon: AssetRegistryDefault,
-        accessibilityLabel: intl2.string(_modDef4560["D+wwh8"]),
+        accessibilityLabel: intl2.string(_modDef4532["D+wwh8"]),
         onPress() {
               const obj = VoiceChannelAppActionCreators;
               return obj.closeVoiceChannelApp(id);

@@ -1,16 +1,16 @@
-// Module ID: 19538
-// Function ID: 19539
+// Module ID: 19495
+// Function ID: 19496
 // Name: conjureAttachmentDrafts
-// Dependencies: [109, 5925, 7964, 19355, 1114, 4462, 19357, 572, 2]
+// Dependencies: [109, 5897, 7936, 11024, 1114, 4434, 10983, 572, 2]
 // Exports: addConjureAttachmentDrafts, clearConjureAttachmentDrafts, conjureAttachmentTooLargeText, removeConjureAttachmentDraft, sendConjureCardReply, uploadConjureAttachment, useConjureAttachmentDraftList
 
-// Module 19538 (conjureAttachmentDrafts)
+// Module 19495 (conjureAttachmentDrafts)
 import intl2 from "intl" /* 1114 */;
-import _modDef4462 from "module_4462" /* 4462 */;
-import ZustandStore from "ZustandStore" /* 5925 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7964 */;
-import conjureAttachmentRequests from "conjureAttachmentRequests" /* 19355 */;
-import ConjureAttachmentTypes from "ConjureAttachmentTypes" /* 19357 */;
+import _modDef4434 from "module_4434" /* 4434 */;
+import ZustandStore from "ZustandStore" /* 5897 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7936 */;
+import ConjureAttachmentTypes from "ConjureAttachmentTypes" /* 10983 */;
+import conjureAttachmentRequests from "conjureAttachmentRequests" /* 11024 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import Dispatcher_mod from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
@@ -18,7 +18,7 @@ import size from "module_2" /* 2 */;
 const require = globalThis.__r;
 let _require, closure_8;
 
-const f120691 = () => {
+const f120588 = () => {
 
 };
 function _toPropertyKey(obj) {
@@ -82,7 +82,7 @@ function discardDraft(projectId, item10010) {
     const id = item10010.ref.id;
     const obj = conjureAttachmentRequests;
     const result = obj.deleteStagedAttachment(projectId, id);
-    result.catch(f120691);
+    result.catch(f120588);
   }
 }
 function discardProject(projectId, deleteFromWorker) {
@@ -170,7 +170,7 @@ export function conjureAttachmentTooLargeText(contentType) {
   const intl = intl2.intl;
   const formatToPlainString = intl.formatToPlainString;
   const obj = { size: formatConjureAttachmentLimit(obj2.conjureAttachmentLimit(contentType)) };
-  const JZ59Bo = _modDef4462.JZ59Bo;
+  const JZ59Bo = _modDef4434.JZ59Bo;
   formatConjureAttachmentLimit = ConjureAttachmentTypes.formatConjureAttachmentLimit;
   ConjureAttachmentTypes;
   obj2 = ConjureAttachmentTypes;
@@ -187,7 +187,7 @@ export function uploadConjureAttachment(arg0, size, name, contentType) {
   const tmp = _require;
   let obj = require("ConjureAttachmentTypes");
   if (obj.isConjureAttachmentWithinLimit(size.size, contentType)) {
-    const tmpResult = tmp(19355);
+    const tmpResult = tmp(11024);
     const result = tmpResult.uploadAttachmentBytes(arg0, size, name, contentType);
     catchPromise = result.catch((error) => {
       let JZ59Bo;
@@ -200,7 +200,7 @@ export function uploadConjureAttachment(arg0, size, name, contentType) {
         const intl = tmp(1114).intl;
         formatToPlainString = intl.formatToPlainString;
         obj2 = { size: formatConjureAttachmentLimit(tmpResult2.conjureAttachmentLimit(contentType)) };
-        JZ59Bo = _modDef4462.JZ59Bo;
+        JZ59Bo = _modDef4434.JZ59Bo;
         formatConjureAttachmentLimit = ConjureAttachmentTypes.formatConjureAttachmentLimit;
         ConjureAttachmentTypes;
         tmpResult2 = ConjureAttachmentTypes;
@@ -214,10 +214,10 @@ export function uploadConjureAttachment(arg0, size, name, contentType) {
     let intl = tmp(1114).intl;
     formatToPlainString = intl.formatToPlainString;
     obj3 = { size: formatConjureAttachmentLimit(tmpResult4.conjureAttachmentLimit(contentType)) };
-    JZ59Bo = _modDef4462.JZ59Bo;
-    formatConjureAttachmentLimit = tmp(19357).formatConjureAttachmentLimit;
-    tmp(19357);
-    tmpResult4 = tmp(19357);
+    JZ59Bo = _modDef4434.JZ59Bo;
+    formatConjureAttachmentLimit = tmp(10983).formatConjureAttachmentLimit;
+    tmp(10983);
+    tmpResult4 = tmp(10983);
     catchPromise = resolve(obj2);
   }
   return catchPromise;
@@ -286,7 +286,7 @@ export function removeConjureAttachmentDraft(projectId, chat, arg2) {
       const id = found.ref.id;
       const obj2 = conjureAttachmentRequests;
       const result = obj2.deleteStagedAttachment(projectId, id);
-      result.catch(f120691);
+      result.catch(f120588);
     }
     const found1 = tmp2.filter((localId) => localId.localId !== closure_0);
     const draftsByProject = obj.getState().draftsByProject;

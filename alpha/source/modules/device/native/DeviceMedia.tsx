@@ -1,12 +1,12 @@
-// Module ID: 11613
-// Function ID: 11614
+// Module ID: 11767
+// Function ID: 11768
 // Name: DeviceMedia
-// Dependencies: [1071, 560, 1259, 1266, 11614, 1382, 2]
+// Dependencies: [1071, 560, 1259, 1266, 11768, 1382, 2]
 
-// Module 11613 (DeviceMedia)
+// Module 11767 (DeviceMedia)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import getDeviceMediaPhotosDefault from "getDeviceMediaPhotos" /* 11614 */;
+import getDeviceMediaPhotosDefault from "getDeviceMediaPhotos" /* 11768 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 
@@ -110,7 +110,7 @@ let obj = {
                     obj3.track(constants.MEDIA_PICKER_INFINITE_SCROLL_PAGED, obj2);
                   }
           };
-          lastAssetIndex(11614)(obj2);
+          lastAssetIndex(11768)(obj2);
         }
       }
     }

@@ -1,9 +1,9 @@
-// Module ID: 9543
-// Function ID: 9544
+// Module ID: 9515
+// Function ID: 9516
 // Name: GameProfileNavTypes
 // Dependencies: [2]
 
-// Module 9543 (GameProfileNavTypes)
+// Module 9515 (GameProfileNavTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/game_profile/GameProfileNavTypes.tsx");

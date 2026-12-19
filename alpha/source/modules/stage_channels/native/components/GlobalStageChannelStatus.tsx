@@ -1,27 +1,27 @@
-// Module ID: 14561
-// Function ID: 14562
+// Module ID: 14630
+// Function ID: 14631
 // Name: GlobalStageChannelStatus
-// Dependencies: [5, 32, 19, 17, 5765, 5183, 1071, 21, 5327, 575, 5952, 1114, 504, 5864, 13593, 8346, 14553, 6178, 8135, 5992, 8111, 8106, 1189, 5855, 14562, 5870, 5869, 11758, 10070, 6144, 5349, 10045, 6850, 2]
+// Dependencies: [5, 32, 19, 17, 5737, 5155, 1071, 21, 5299, 575, 5924, 1114, 504, 5836, 13664, 8318, 14622, 6150, 8107, 5964, 8083, 8078, 1189, 5827, 14631, 5842, 5841, 11912, 10042, 6116, 5321, 10017, 6822, 2]
 // Exports: default
 
-// Module 14561 (GlobalStageChannelStatus)
+// Module 14630 (GlobalStageChannelStatus)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1114 */;
-import useMountEffectDefault from "useMountEffect" /* 5864 */;
-import useChannelNameDefault from "useChannelName" /* 5952 */;
-import StageChannelActionCreators from "StageChannelActionCreators" /* 8111 */;
-import StatusBarDefault from "StatusBar" /* 10045 */;
-import useIsInvitedToSpeakDefault from "useIsInvitedToSpeak" /* 11758 */;
-import PushNotificationDefault from "PushNotification" /* 13593 */;
+import useMountEffectDefault from "useMountEffect" /* 5836 */;
+import useChannelNameDefault from "useChannelName" /* 5924 */;
+import StageChannelActionCreators from "StageChannelActionCreators" /* 8083 */;
+import StatusBarDefault from "StatusBar" /* 10017 */;
+import useIsInvitedToSpeakDefault from "useIsInvitedToSpeak" /* 11912 */;
+import PushNotificationDefault from "PushNotification" /* 13664 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ActionSheetStore from "ActionSheetStore" /* 5765 */;
-import StageInstanceStore from "StageInstanceStore" /* 5183 */;
+import ActionSheetStore from "ActionSheetStore" /* 5737 */;
+import StageInstanceStore from "StageInstanceStore" /* 5155 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let c1, c4, dependencyMap, importDefault;
@@ -80,7 +80,7 @@ class StageChannelRaiseHandAck {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } else {
           try {
@@ -132,7 +132,7 @@ class StageChannelRaiseHandAck {
               }
             }
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           } catch (tmp27) {
             if (0 === c3) {
               c4 = 3;
@@ -175,20 +175,20 @@ class StageChannelRaiseHandAck {
     [tmp10, c3] = _slicedToArray(react.useState(false), 2);
     const tmp9 = _slicedToArray(react.useState(false), 2);
     let id1;
-    const useStageBlockedUsersCount = channel(8346).useStageBlockedUsersCount;
-    const tmp11 = channel(8346);
+    const useStageBlockedUsersCount = channel(8318).useStageBlockedUsersCount;
+    const tmp11 = channel(8318);
     if (channel != null) {
       id1 = channel.id;
     }
     const stageBlockedUsersCount = useStageBlockedUsersCount(id1);
     let id2;
-    const useStageIgnoredUsersCount = tmp6(8346).useStageIgnoredUsersCount;
-    channel(8346);
+    const useStageIgnoredUsersCount = tmp6(8318).useStageIgnoredUsersCount;
+    channel(8318);
     if (channel != null) {
       id2 = channel.id;
     }
     const stageIgnoredUsersCount = useStageIgnoredUsersCount(id2);
-    channel(14553);
+    channel(14622);
     if (channel != null) {
       const id = channel.id;
     }
@@ -206,8 +206,8 @@ class StageChannelRaiseHandAck {
       items3 = [closure_10(View, obj4), , ];
       if (stageBlockedUsersCount > 0) {
         const obj6 = { style: tmp.row, children: closure_10(Text, obj7) };
-        obj7 = { variant: "body-xs/medium", color: "text-overlay-light", children: tmp2(14562)(stageBlockedUsersCount, stageIgnoredUsersCount) };
-        Text = tmp6(5855).Text;
+        obj7 = { variant: "body-xs/medium", color: "text-overlay-light", children: tmp2(14631)(stageBlockedUsersCount, stageIgnoredUsersCount) };
+        Text = tmp6(5827).Text;
         tmp22Result = tmp22(tmp21, obj6);
       } else {
         tmp22Result = null;
@@ -228,7 +228,7 @@ class StageChannelRaiseHandAck {
         text: intl3.string(channel(1114).t["1YDv7a"]),
         grow: true
       };
-      BaseTextButton = tmp6(5870).BaseTextButton;
+      BaseTextButton = tmp6(5842).BaseTextButton;
       intl3 = tmp6(1114).intl;
       items4 = [tmp22(tmp21, obj9), ];
       const obj11 = { style: tmp.buttonWrapper, children: closure_10(Button, obj12) };
@@ -243,7 +243,7 @@ class StageChannelRaiseHandAck {
         disabled: tmp10,
         grow: true
       };
-      Button = tmp6(5869).Button;
+      Button = tmp6(5841).Button;
       intl4 = tmp6(1114).intl;
       items4[1] = closure_10(View, obj11);
       items3[2] = closure_11(View, obj8);
@@ -291,7 +291,7 @@ export default function GlobalStageChannelStatus(arg0) {
     stringResult = intl.string(id(1114).t["/YzI63"]);
   }
   const tmp7 = useIsInvitedToSpeakDefault();
-  let invitedHeaderText = tmp3(10070)(id);
+  let invitedHeaderText = tmp3(10042)(id);
   const items = [StageInstanceStore];
   const items1 = [id];
   const obj = id(504);
@@ -305,7 +305,7 @@ export default function GlobalStageChannelStatus(arg0) {
     let str;
     if (!tmp7) {
       str = "dark-content";
-      id(5349);
+      id(5321);
     }
     if (null != channel) {
       if (null != guild) {
@@ -329,7 +329,7 @@ export default function GlobalStageChannelStatus(arg0) {
           items2 = [closure_10(StatusBarDefault, obj4), , ];
           const obj5 = { style: activeSpeakerIcon, size: id(1189).Icon.Sizes.REFRESH_SMALL_16, source: tmp8Result2.getChannelIconWithGuild(channel, guild) };
           const Icon = tmp8(1189).Icon;
-          tmp8Result2 = id(6850);
+          tmp8Result2 = id(6822);
           items2[1] = closure_10(Icon, obj5);
           let tmp13Result = "" !== str2;
           const LegacyText = tmp8(1189).LegacyText;

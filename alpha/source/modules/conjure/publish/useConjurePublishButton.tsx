@@ -1,22 +1,19 @@
-// Module ID: 19325
-// Function ID: 19326
+// Module ID: 19382
+// Function ID: 19383
 // Name: useConjurePublishButton
-// Dependencies: [19, 10979, 1114, 4462, 2]
+// Dependencies: [19, 10955, 1114, 4434, 2]
 // Exports: default
 
-// Module 19325 (useConjurePublishButton)
-import intl4 from "intl" /* 1114 */;
-import useConjurePublishActionDefault from "useConjurePublishAction" /* 10979 */;
+// Module 19382 (useConjurePublishButton)
+import intl5 from "intl" /* 1114 */;
+import useConjurePublishActionDefault from "useConjurePublishAction" /* 10955 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/publish/useConjurePublishButton.tsx");
 
 export default function useConjurePublishButton(arg0, arg1, arg2, arg3) {
-  let failure;
-  let str3;
-  let stringResult;
-  let tmp12;
+  let str4;
   let closure_0 = arg1;
   let closure_1 = arg2;
   let closure_2 = arg3;
@@ -30,48 +27,67 @@ export default function useConjurePublishButton(arg0, arg1, arg2, arg3) {
   if (str == null) {
     str = "hidden";
   }
-  const obj = { publishOptions: memo, publish: tmp4, state: str, variant: str3, text: stringResult, hint: failure, pendingChanges: tmp12 };
-  str3 = "primary";
-  if ("up_to_date" === str || "auto_synced" === str) {
-    str3 = "secondary";
-  }
-  if ("up_to_date" === str || "auto_synced" === str) {
-    const intl2 = intl4.intl;
-    stringResult = intl2.string(tmp2(4462).kAfbEN);
-  } else {
-    stringResult = undefined;
-    if (tmp4 != null) {
-      stringResult = tmp4.label;
-    }
-    if (stringResult == null) {
-      const intl = intl4.intl;
-      stringResult = intl.string(tmp2(4462)["120EFN"]);
-    }
-  }
-  failure = undefined;
+  let safetyHold;
   if (tmp4 != null) {
-    failure = tmp4.failure;
-  }
-  if (failure == null) {
-    let stringResult1 = null;
-    if ("auto_synced" === str) {
-      const intl3 = intl4.intl;
-      stringResult1 = intl3.string(tmp2(4462).W4LzCY);
+    const status = tmp4.status;
+    if (status != null) {
+      safetyHold = status.safetyHold;
     }
-    failure = stringResult1;
   }
-  tmp12 = null != tmp4;
-  if (tmp12) {
-    let isUpdate = tmp4.isUpdate;
-    if (!isUpdate) {
-      const status = tmp4.status;
-      let publishState;
-      if (status != null) {
-        publishState = status.publishState;
+  const obj = { publishOptions: memo, publish: tmp4, state: str, variant: str4, text: null, hint: null, pendingChanges: null };
+  str4 = "primary";
+  if (tmp6 || "up_to_date" === str || "auto_synced" === str) {
+    str4 = "secondary";
+  }
+  if (tmp6 || "up_to_date" === str || "auto_synced" === str) {
+    let stringResult;
+    if (true !== safetyHold) {
+      const intl = intl5.intl;
+      stringResult = intl.string(tmp2(4434).kAfbEN);
+    }
+    obj.text = stringResult;
+    let failure;
+    if (tmp4 != null) {
+      failure = tmp4.failure;
+    }
+    if (failure == null) {
+      let stringResult1;
+      if (true === safetyHold) {
+        const intl4 = intl5.intl;
+        stringResult1 = intl4.string(tmp2(4434).ebqlWe);
+      } else {
+        stringResult1 = null;
+        if ("auto_synced" === str) {
+          const intl3 = intl5.intl;
+          stringResult1 = intl3.string(tmp2(4434).W4LzCY);
+        }
       }
-      isUpdate = "not_live" === publishState;
+      failure = stringResult1;
     }
-    tmp12 = isUpdate;
+    obj.hint = failure;
+    let tmp16 = null != tmp4;
+    if (tmp16) {
+      let isUpdate = tmp4.isUpdate;
+      if (!isUpdate) {
+        const status2 = tmp4.status;
+        let publishState;
+        if (status2 != null) {
+          publishState = status2.publishState;
+        }
+        isUpdate = "not_live" === publishState;
+      }
+      tmp16 = isUpdate;
+    }
+    obj.pendingChanges = tmp16;
+    return obj;
   }
-  return obj;
+  let label;
+  if (tmp4 != null) {
+    label = tmp4.label;
+  }
+  if (label == null) {
+    const intl2 = intl5.intl;
+    label = intl2.string(tmp2(4434)["120EFN"]);
+  }
+  stringResult = label;
 };

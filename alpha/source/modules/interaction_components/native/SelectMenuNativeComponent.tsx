@@ -1,12 +1,12 @@
-// Module ID: 12670
-// Function ID: 12671
+// Module ID: 12744
+// Function ID: 12745
 // Name: SelectMenuNativeComponent
-// Dependencies: [19, 21, 12671, 2]
+// Dependencies: [19, 21, 12745, 2]
 // Exports: default
 
-// Module 12670 (SelectMenuNativeComponent)
+// Module 12744 (SelectMenuNativeComponent)
 import Fragment from "Fragment" /* 21 */;
-import SelectActionComponentViewNativeComponentDefault from "SelectActionComponentViewNativeComponent" /* 12671 */;
+import SelectActionComponentViewNativeComponentDefault from "SelectActionComponentViewNativeComponent" /* 12745 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

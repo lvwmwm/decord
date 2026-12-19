@@ -1,27 +1,27 @@
-// Module ID: 17406
-// Function ID: 17407
+// Module ID: 17462
+// Function ID: 17463
 // Name: BountyVideoEndAppStorePanel
-// Dependencies: [19, 17, 1194, 7749, 21, 5327, 575, 9990, 5864, 1661, 9846, 6039, 9985, 7119, 1714, 5881, 6791, 7753, 504, 5360, 2]
+// Dependencies: [19, 17, 1194, 7721, 21, 5299, 575, 9962, 5836, 1661, 9818, 6011, 9957, 7091, 1714, 5853, 6763, 7725, 504, 5332, 2]
 // Exports: default
 
-// Module 17406 (BountyVideoEndAppStorePanel)
+// Module 17462 (BountyVideoEndAppStorePanel)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1714 from "module_1714" /* 1714 */;
-import native from "native" /* 5360 */;
-import timing_timing from "timing/timing" /* 5881 */;
-import openURLDefault from "openURL" /* 6039 */;
-import timingPresets from "timingPresets" /* 6791 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7119 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 7749 */;
-import AnalyticsActions from "AnalyticsActions" /* 9846 */;
-import AppStoreOverlayContent from "AppStoreOverlayContent" /* 9985 */;
-import AppStoreOverlayBody from "AppStoreOverlayBody" /* 9990 */;
+import native from "native" /* 5332 */;
+import timing_timing from "timing/timing" /* 5853 */;
+import openURLDefault from "openURL" /* 6011 */;
+import timingPresets from "timingPresets" /* 6763 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7091 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 7721 */;
+import AnalyticsActions from "AnalyticsActions" /* 9818 */;
+import AppStoreOverlayContent from "AppStoreOverlayContent" /* 9957 */;
+import AppStoreOverlayBody from "AppStoreOverlayBody" /* 9962 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let num, tmp2;

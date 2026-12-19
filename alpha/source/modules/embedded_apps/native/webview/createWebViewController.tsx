@@ -1,18 +1,18 @@
-// Module ID: 14500
-// Function ID: 14501
+// Module ID: 14569
+// Function ID: 14570
 // Name: createWebViewController
-// Dependencies: [5, 14501, 1071, 6013, 8151, 14502, 1245, 14503, 14506, 14505, 1109, 2]
+// Dependencies: [5, 14570, 1071, 5985, 8123, 14571, 1245, 14572, 14575, 14574, 1109, 2]
 // Exports: default
 
-// Module 14500 (createWebViewController)
+// Module 14569 (createWebViewController)
 import Constants2 from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
-import bridgeProtocol from "bridgeProtocol" /* 14505 */;
-import WebViewPostMessageTransportDefault from "WebViewPostMessageTransport" /* 14506 */;
+import bridgeProtocol from "bridgeProtocol" /* 14574 */;
+import WebViewPostMessageTransportDefault from "WebViewPostMessageTransport" /* 14575 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import EmbeddedAppConstants from "EmbeddedAppConstants" /* 14501 */;
-import Constants from "Constants" /* 6013 */;
+import EmbeddedAppConstants from "EmbeddedAppConstants" /* 14570 */;
+import Constants from "Constants" /* 5985 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -48,7 +48,7 @@ export default function createWebViewController(id, contextSource) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         let c5;
@@ -90,7 +90,7 @@ export default function createWebViewController(id, contextSource) {
               c5 = 0;
             }
             c7 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp18) {
           closure_4 = tmp18;
@@ -122,7 +122,7 @@ export default function createWebViewController(id, contextSource) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c4;
@@ -163,7 +163,7 @@ export default function createWebViewController(id, contextSource) {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp15) {
         closure_3 = tmp15;

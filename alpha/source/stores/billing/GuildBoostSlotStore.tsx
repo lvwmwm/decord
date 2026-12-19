@@ -1,9 +1,9 @@
-// Module ID: 8616
-// Function ID: 8617
+// Module ID: 8588
+// Function ID: 8589
 // Name: GuildBoostSlotStore
 // Dependencies: [2187, 504, 572, 2]
 
-// Module 8616 (GuildBoostSlotStore)
+// Module 8588 (GuildBoostSlotStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import SubscriptionStore from "SubscriptionStore" /* 2187 */;

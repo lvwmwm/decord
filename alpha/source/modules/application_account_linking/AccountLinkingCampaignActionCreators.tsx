@@ -1,17 +1,17 @@
-// Module ID: 20232
-// Function ID: 20233
+// Module ID: 20189
+// Function ID: 20190
 // Name: AccountLinkingCampaignActionCreators
-// Dependencies: [5, 1391, 20227, 7766, 15951, 1288, 572, 2]
+// Dependencies: [5, 1391, 20184, 7738, 16009, 1288, 572, 2]
 // Exports: dismissAccountLinkingCampaign, fetchAccountLinkingCampaignDetectableApps, fetchAccountLinkingCampaigns
 
-// Module 20232 (AccountLinkingCampaignActionCreators)
+// Module 20189 (AccountLinkingCampaignActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import ApplicationAccountLinkingConstants from "ApplicationAccountLinkingConstants" /* 7766 */;
-import LocalAppDetectionTypes from "LocalAppDetectionTypes" /* 15951 */;
+import ApplicationAccountLinkingConstants from "ApplicationAccountLinkingConstants" /* 7738 */;
+import LocalAppDetectionTypes from "LocalAppDetectionTypes" /* 16009 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserStore from "UserStore" /* 1391 */;
-import AccountLinkingCampaignStore from "AccountLinkingCampaignStore" /* 20227 */;
+import AccountLinkingCampaignStore from "AccountLinkingCampaignStore" /* 20184 */;
 import size from "module_2" /* 2 */;
 
 let c7, c8, closure_4;
@@ -77,7 +77,7 @@ let obj = function _fetchAccountLinkingCampaignDetectableApps() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c5;
@@ -169,7 +169,7 @@ obj = function _fetchAccountLinkingCampaigns() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let tmp33;

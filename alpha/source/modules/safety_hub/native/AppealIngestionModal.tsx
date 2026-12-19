@@ -1,23 +1,23 @@
-// Module ID: 12810
-// Function ID: 12811
+// Module ID: 12882
+// Function ID: 12883
 // Name: AppealIngestionModal
-// Dependencies: [5, 32, 19, 17, 8167, 8141, 21, 5327, 575, 5855, 504, 12805, 1508, 8142, 12809, 12806, 8140, 7720, 1114, 5869, 6980, 12811, 1267, 12820, 12822, 12824, 12826, 6814, 7464, 2]
+// Dependencies: [5, 32, 19, 17, 8139, 8113, 21, 5299, 575, 5827, 504, 12877, 1508, 8114, 12881, 12878, 8112, 7692, 1114, 5841, 6952, 12883, 1267, 12892, 12894, 12896, 12898, 6786, 7436, 2]
 // Exports: AppealIngestionModalHeader, AppealIngestionModalScreen, default
 
-// Module 12810 (AppealIngestionModal)
+// Module 12882 (AppealIngestionModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import NavigatorHeader from "NavigatorHeader" /* 6980 */;
-import AppealIngestionModalActionCreatorsDefault from "AppealIngestionModalActionCreators" /* 12809 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import NavigatorHeader from "NavigatorHeader" /* 6952 */;
+import AppealIngestionModalActionCreatorsDefault from "AppealIngestionModalActionCreators" /* 12881 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import SafetyHubStore from "SafetyHubStore" /* 8167 */;
-import SafetyHubConstants from "SafetyHubConstants" /* 8141 */;
+import SafetyHubStore from "SafetyHubStore" /* 8139 */;
+import SafetyHubConstants from "SafetyHubConstants" /* 8113 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -47,7 +47,7 @@ export default function AppealIngestionModal(classificationId) {
   let c0;
   let classification;
   let intl;
-  const f105780 = () => {
+  const f106058 = () => {
     let obj11;
     let obj3;
     let obj5;
@@ -152,9 +152,9 @@ export default function AppealIngestionModal(classificationId) {
   if (!flag2) {
     flag2 = false;
   }
-  let obj2 = { initialRouteName: constants.SPEED_BUMP, screens: flag(6814)(f105780), headerBackTitle: intl.string(require("intl").t["13/7kX"]), headerTitleAlign: "center" };
-  flag(6814)(f105780);
-  const Navigator = tmp(7464).Navigator;
+  let obj2 = { initialRouteName: constants.SPEED_BUMP, screens: flag(6786)(f106058), headerBackTitle: intl.string(require("intl").t["13/7kX"]), headerTitleAlign: "center" };
+  flag(6786)(f106058);
+  const Navigator = tmp(7436).Navigator;
   intl = tmp(1114).intl;
   return closure_11(Navigator, obj2);
 };
@@ -282,7 +282,7 @@ export function AppealIngestionModalScreen(children) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -333,7 +333,7 @@ export function AppealIngestionModalScreen(children) {
           navigation = 0;
         }
         c5 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       } catch (tmp25) {
         if (0 === navigation) {
           c5 = 3;

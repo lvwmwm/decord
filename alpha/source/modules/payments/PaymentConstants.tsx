@@ -1,9 +1,9 @@
-// Module ID: 6081
-// Function ID: 6082
+// Module ID: 6053
+// Function ID: 6054
 // Name: PaymentConstants
 // Dependencies: [2]
 
-// Module 6081 (PaymentConstants)
+// Module 6053 (PaymentConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/payments/PaymentConstants.tsx");

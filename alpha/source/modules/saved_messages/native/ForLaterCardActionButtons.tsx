@@ -1,21 +1,21 @@
-// Module ID: 11734
-// Function ID: 11735
+// Module ID: 11888
+// Function ID: 11889
 // Name: ForLaterCardActionButtons
-// Dependencies: [19, 17, 21, 5327, 5764, 11735, 2127, 11728, 11737, 1114, 11738, 7036, 11740, 10158, 10159, 8201, 8016, 2]
+// Dependencies: [19, 17, 21, 5299, 5736, 11889, 2127, 11882, 11891, 1114, 11892, 7008, 11894, 10130, 10131, 8173, 7988, 2]
 // Exports: default, useForLaterCardMenuItems
 
-// Module 11734 (ForLaterCardActionButtons)
+// Module 11888 (ForLaterCardActionButtons)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl4 from "intl" /* 1114 */;
 import asyncRequire from "asyncRequire" /* 2127 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8016 */;
-import IconButton2 from "IconButton" /* 8201 */;
-import ContextMenu from "ContextMenu" /* 10159 */;
-import SavedMessageHelpers from "SavedMessageHelpers" /* 11728 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7988 */;
+import IconButton2 from "IconButton" /* 8173 */;
+import ContextMenu from "ContextMenu" /* 10131 */;
+import SavedMessageHelpers from "SavedMessageHelpers" /* 11882 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;
@@ -51,7 +51,7 @@ export function useForLaterCardMenuItems(savedMessage) {
   const throttledNow = savedMessage.throttledNow;
   let obj = {
     label: intl.string(savedMessage(1114).t["+TSRGD"]),
-    IconComponent: savedMessage(11738).ChatArrowRightIcon,
+    IconComponent: savedMessage(11892).ChatArrowRightIcon,
     action() {
       return jumpToMessage();
     }
@@ -74,7 +74,7 @@ export function useForLaterCardMenuItems(savedMessage) {
       channelId: savedMessage.saveData.channelId,
       messageId: savedMessage.saveData.messageId
     };
-    return obj.openLazy(asyncRequire(11735, dependencyMap.paths), "MessageReminderDurationActionSheet", obj2);
+    return obj.openLazy(asyncRequire(11889, dependencyMap.paths), "MessageReminderDurationActionSheet", obj2);
   }, items);
   intl = savedMessage(1114).intl;
   const items1 = [obj, ];
@@ -87,7 +87,7 @@ export function useForLaterCardMenuItems(savedMessage) {
   }
   let obj2 = {
     label: string(SvXS1Z),
-    IconComponent: tmp2(7036).XSmallIcon,
+    IconComponent: tmp2(7008).XSmallIcon,
     action() {
       const obj = SavedMessageHelpers;
       return obj.removeSavedMessage(savedMessage.saveData);
@@ -102,9 +102,9 @@ export function useForLaterCardMenuItems(savedMessage) {
     const t = tmp2(1114).t;
     const obj3 = { label: string2(throttledNow > savedMessage.saveData.dueAt ? t.GtBCnz : t.vrbqs1), IconComponent: PencilIcon, action: callback };
     if (throttledNow > savedMessage.saveData.dueAt) {
-      PencilIcon = tmp2(11740).BellZIcon;
+      PencilIcon = tmp2(11894).BellZIcon;
     } else {
-      PencilIcon = tmp2(10158).PencilIcon;
+      PencilIcon = tmp2(10130).PencilIcon;
     }
     unshift(obj3);
   }

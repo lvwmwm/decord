@@ -1,36 +1,36 @@
-// Module ID: 19972
-// Function ID: 19973
+// Module ID: 19929
+// Function ID: 19930
 // Name: AutoAnalytics
-// Dependencies: [19, 5507, 5910, 5966, 5183, 5179, 5240, 5191, 2139, 5668, 5523, 5231, 5697, 7900, 6195, 1391, 1071, 5185, 21, 8393, 8397, 5715, 19973, 19974, 5530, 19975, 1259, 1258, 19976, 504, 5717, 19977, 19978, 2]
+// Dependencies: [19, 5479, 5882, 5938, 5155, 5151, 5212, 5163, 2139, 5640, 5495, 5203, 5669, 7872, 6167, 1391, 1071, 5157, 21, 8365, 8369, 5687, 19930, 19931, 5502, 19932, 1259, 1258, 19933, 504, 5689, 19934, 19935, 2]
 // Exports: default
 
-// Module 19972 (AutoAnalytics)
+// Module 19929 (AutoAnalytics)
 import Fragment from "Fragment" /* 21 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import ChannelConstants from "ChannelConstants" /* 5185 */;
-import FavoritesUtils from "FavoritesUtils" /* 5530 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5715 */;
-import getChannelOpenedMetadata from "getChannelOpenedMetadata" /* 8393 */;
-import trackChannelOpenedClickstreamDefault from "trackChannelOpenedClickstream" /* 8397 */;
-import GuildThemeAnalyticsUtils from "GuildThemeAnalyticsUtils" /* 19973 */;
-import trackGuildViewedClickstreamDefault from "trackGuildViewedClickstream" /* 19974 */;
-import getChannelOpenedRouteTrackingProps from "getChannelOpenedRouteTrackingProps" /* 19976 */;
+import ChannelConstants from "ChannelConstants" /* 5157 */;
+import FavoritesUtils from "FavoritesUtils" /* 5502 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5687 */;
+import getChannelOpenedMetadata from "getChannelOpenedMetadata" /* 8365 */;
+import trackChannelOpenedClickstreamDefault from "trackChannelOpenedClickstream" /* 8369 */;
+import GuildThemeAnalyticsUtils from "GuildThemeAnalyticsUtils" /* 19930 */;
+import trackGuildViewedClickstreamDefault from "trackGuildViewedClickstream" /* 19931 */;
+import getChannelOpenedRouteTrackingProps from "getChannelOpenedRouteTrackingProps" /* 19933 */;
 import react from "react" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5507 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5910 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5966 */;
-import StageInstanceStore from "StageInstanceStore" /* 5183 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import GuildMemberStore from "GuildMemberStore" /* 5240 */;
-import GuildStore from "GuildStore" /* 5191 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5479 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5882 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5938 */;
+import StageInstanceStore from "StageInstanceStore" /* 5155 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import GuildMemberStore from "GuildMemberStore" /* 5212 */;
+import GuildStore from "GuildStore" /* 5163 */;
 import MediaEngineStore from "MediaEngineStore" /* 2139 */;
-import NetworkStore from "NetworkStore" /* 5668 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5523 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5231 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5697 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7900 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6195 */;
+import NetworkStore from "NetworkStore" /* 5640 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5495 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5669 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7872 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6167 */;
 import UserStore from "UserStore" /* 1391 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -65,7 +65,7 @@ class AutoAnalytics extends PureComponent {
       const tmp18 = require;
       if (tmp) {
         const obj3 = { channel_is_nsfw: tmp2 };
-        const tmp18Result = tmp18(5715);
+        const tmp18Result = tmp18(5687);
         tmp18Result.trackWithMetadata(tmp17.TEXT_IN_VOICE_OPENED, obj3);
       }
     }
@@ -89,7 +89,7 @@ class AutoAnalytics extends PureComponent {
       const obj8 = FavoritesUtils;
       const tmp14 = importDefault;
       if (obj8.isFavoritesGuildId(selectedGuildId)) {
-        tmp14(19975)();
+        tmp14(19932)();
       }
     }
   }
@@ -215,7 +215,7 @@ class AutoAnalytics extends PureComponent {
         const VIDEO_INPUT_TOGGLED = constants.VIDEO_INPUT_TOGGLED;
         AnalyticsUtilsDefault;
         const merged5 = Object.assign(self.getGameMetadata());
-        const tmp32Result = tmp32(5715);
+        const tmp32Result = tmp32(5687);
         const merged6 = Object.assign(tmp32Result.collectVoiceAnalyticsMetadata(voiceChannelId));
         track2(VIDEO_INPUT_TOGGLED, obj5);
       }
@@ -239,7 +239,7 @@ class AutoAnalytics extends PureComponent {
       const tmp46 = require;
       if (isTextInVoice) {
         const obj10 = { channel_is_nsfw: isNSFWChannel };
-        const tmp46Result = tmp46(5715);
+        const tmp46Result = tmp46(5687);
         tmp46Result.trackWithMetadata(tmp45.TEXT_IN_VOICE_OPENED, obj10);
       }
     }
@@ -272,7 +272,7 @@ class AutoAnalytics extends PureComponent {
         const obj19 = FavoritesUtils;
         const tmp70 = importDefault;
         if (obj19.isFavoritesGuildId(selectedGuildId)) {
-          tmp70(19975)();
+          tmp70(19932)();
         }
       }
     }

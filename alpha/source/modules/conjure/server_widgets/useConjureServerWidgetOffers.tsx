@@ -1,20 +1,20 @@
-// Module ID: 16154
-// Function ID: 16155
+// Module ID: 16211
+// Function ID: 16212
 // Name: useConjureServerWidgetOffers
-// Dependencies: [5, 19, 7913, 5191, 1391, 10941, 559, 16155, 16156, 7945, 1288, 504, 1455, 5720, 10940, 15158, 7957, 2]
+// Dependencies: [5, 19, 7885, 5163, 1391, 10920, 559, 16212, 16213, 7917, 1288, 504, 1455, 5692, 10919, 15225, 7929, 2]
 // Exports: default
 
-// Module 16154 (useConjureServerWidgetOffers)
+// Module 16211 (useConjureServerWidgetOffers)
 import BackoffDefault from "Backoff" /* 559 */;
-import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 7957 */;
-import ApplicationWidgetConfigStatus from "ApplicationWidgetConfigStatus" /* 16155 */;
-import useAddableWidgets from "useAddableWidgets" /* 16156 */;
+import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 7929 */;
+import ApplicationWidgetConfigStatus from "ApplicationWidgetConfigStatus" /* 16212 */;
+import useAddableWidgets from "useAddableWidgets" /* 16213 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7913 */;
-import GuildStore from "GuildStore" /* 5191 */;
+import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7885 */;
+import GuildStore from "GuildStore" /* 5163 */;
 import UserStore from "UserStore" /* 1391 */;
-import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 10941 */;
+import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 10920 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -46,7 +46,7 @@ let obj = function _loadWidgetConfigs() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c9;
@@ -85,7 +85,7 @@ let obj = function _loadWidgetConfigs() {
                   const obj3 = { value, done: true };
                   return obj3;
                 } else {
-                  return { value: "JSON", done: null };
+                  return { value: "JSON", done: "+95" };
                 }
               } else {
                 try {
@@ -183,7 +183,7 @@ let obj = function _loadWidgetConfigs() {
                       c4 = 0;
                     }
                     c6 = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "JSON", done: "+95" };
                   }
                 } catch (tmp30) {
                   closure_3 = tmp30;
@@ -202,7 +202,7 @@ let obj = function _loadWidgetConfigs() {
             closure_2 = closure_0[Symbol.iterator]();
             if (closure_2 === undefined) {
               c12 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "+95" };
             } else {
               c9 = 1;
               c3 = tmp29;

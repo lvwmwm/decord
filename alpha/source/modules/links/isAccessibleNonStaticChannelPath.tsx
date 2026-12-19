@@ -1,12 +1,12 @@
-// Module ID: 15378
-// Function ID: 15379
+// Module ID: 15437
+// Function ID: 15438
 // Name: isAccessibleNonStaticChannelPath
-// Dependencies: [5232, 5900, 2]
+// Dependencies: [5204, 5872, 2]
 // Exports: default
 
-// Module 15378 (isAccessibleNonStaticChannelPath)
-import LinkUtils from "LinkUtils" /* 5900 */;
-import GatedChannelStore from "GatedChannelStore" /* 5232 */;
+// Module 15437 (isAccessibleNonStaticChannelPath)
+import LinkUtils from "LinkUtils" /* 5872 */;
+import GatedChannelStore from "GatedChannelStore" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/links/isAccessibleNonStaticChannelPath.tsx");

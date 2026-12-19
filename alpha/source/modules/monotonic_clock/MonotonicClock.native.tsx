@@ -1,10 +1,10 @@
-// Module ID: 15448
-// Function ID: 15449
+// Module ID: 15507
+// Function ID: 15508
 // Name: MonotonicClock
 // Dependencies: [1371, 2]
 // Exports: monotonicNowMs
 
-// Module 15448 (MonotonicClock)
+// Module 15507 (MonotonicClock)
 import clock from "clock" /* 1371 */;
 import size from "module_2" /* 2 */;
 

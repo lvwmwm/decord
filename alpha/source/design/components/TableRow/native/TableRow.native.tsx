@@ -1,23 +1,23 @@
-// Module ID: 6952
-// Function ID: 6953
+// Module ID: 6924
+// Function ID: 6925
 // Name: TableRow
-// Dependencies: [19, 17, 21, 5327, 575, 6953, 5846, 6954, 6949, 6964, 6965, 6967, 5876, 1382, 6968, 6970, 5855, 2]
+// Dependencies: [19, 17, 21, 5299, 575, 6925, 5818, 6926, 6921, 6936, 6937, 6939, 5848, 1382, 6940, 6942, 5827, 2]
 
-// Module 6952 (TableRow)
+// Module 6924 (TableRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import useToken from "useToken" /* 5846 */;
-import useFontScale from "useFontScale" /* 5876 */;
-import TableRowDivider from "TableRowDivider" /* 6949 */;
-import react2 from "react" /* 6953 */;
-import TableRowIcon from "TableRowIcon" /* 6964 */;
-import TableRowArrow from "TableRowArrow" /* 6965 */;
-import TableRowTrailingText from "TableRowTrailingText" /* 6967 */;
-import TableRowBadge from "TableRowBadge" /* 6970 */;
+import useToken from "useToken" /* 5818 */;
+import useFontScale from "useFontScale" /* 5848 */;
+import TableRowDivider from "TableRowDivider" /* 6921 */;
+import react2 from "react" /* 6925 */;
+import TableRowIcon from "TableRowIcon" /* 6936 */;
+import TableRowArrow from "TableRowArrow" /* 6937 */;
+import TableRowTrailingText from "TableRowTrailingText" /* 6939 */;
+import TableRowBadge from "TableRowBadge" /* 6942 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -57,7 +57,7 @@ class TableRow {
     const token = tmp2Result.useToken(nativeDefault.modules.mobile.TABLE_ROW_BORDER_RADIUS);
     const obj = { radius: token, shadow: "none", border: "none", padding: "none", variant: "muted", start: tmp8, end: !context && true === end, onPress, disabled, draggable, children: hasOwnProperty(TableRowInner, { height, label, subLabel, icon, trailing, badge, arrow, disabled, labelLineClamp, subLabelLineClamp, variant, draggable }) };
     tmp8 = !context;
-    const InternalCard = tmp2(6954).InternalCard;
+    const InternalCard = tmp2(6926).InternalCard;
     if (!context) {
       tmp8 = true === start;
     }
@@ -129,7 +129,7 @@ class TableRowInner {
     let tmp9 = null;
     if (null != badge) {
       const obj4 = {};
-      const Badge = tmp4(6968).Badge;
+      const Badge = tmp4(6940).Badge;
       const tmp4Result = TableRowBadge;
       const merged = Object.assign(tmp4Result.resolveTableRowBadgeProps(badge));
       tmp9 = hasOwnProperty(Badge, obj4);
@@ -156,7 +156,7 @@ class TableRowInner {
     if (!react.isValidElement(label)) {
       const obj9 = { variant: token, color: str2, lineClamp: labelLineClamp, includeFontPadding: true, children: label };
       str2 = "text-feedback-critical";
-      const Text = tmp4(5855).Text;
+      const Text = tmp4(5827).Text;
       const tmp20 = hasOwnProperty;
       if ("danger" !== variant) {
         str2 = token1;
@@ -169,7 +169,7 @@ class TableRowInner {
       let tmp23Result = subLabel;
       if (!react.isValidElement(subLabel)) {
         let str4 = "text-subtle";
-        const Text2 = tmp4(5855).Text;
+        const Text2 = tmp4(5827).Text;
         const tmp23 = hasOwnProperty;
         if ("danger" === variant) {
           str4 = "text-feedback-critical";
@@ -222,7 +222,7 @@ class TableRowInner {
     }
     items1[3] = tmp31Result;
     if (arrow) {
-      arrow = hasOwnProperty(tmp4(6965).TableRowArrow, {});
+      arrow = hasOwnProperty(tmp4(6937).TableRowArrow, {});
     }
     items1[4] = arrow;
     return metroImportDefault(View, obj5);

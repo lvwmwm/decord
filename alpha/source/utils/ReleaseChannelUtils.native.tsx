@@ -1,9 +1,9 @@
-// Module ID: 6092
-// Function ID: 6093
+// Module ID: 6064
+// Function ID: 6065
 // Name: ReleaseChannelUtils
 // Dependencies: [1381, 1382, 2]
 
-// Module 6092 (ReleaseChannelUtils)
+// Module 6064 (ReleaseChannelUtils)
 import react_native from "react-native" /* 1381 */;
 import PlatformUtils_mod from "PlatformUtils" /* 1382 */;
 import size from "module_2" /* 2 */;

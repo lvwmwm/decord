@@ -1,21 +1,21 @@
-// Module ID: 14935
-// Function ID: 14936
+// Module ID: 15004
+// Function ID: 15005
 // Name: ShareChatInput
-// Dependencies: [32, 19, 17, 1071, 21, 5327, 575, 1382, 10089, 8356, 1114, 6961, 9633, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5299, 575, 1382, 10061, 8328, 1114, 6933, 9605, 2]
 // Exports: default
 
-// Module 14935 (ShareChatInput)
+// Module 15004 (ShareChatInput)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1114 */;
-import Pressables from "Pressables" /* 6961 */;
-import ReactionIcon from "ReactionIcon" /* 9633 */;
-import useMessageMaxLengthDefault from "useMessageMaxLength" /* 10089 */;
+import Pressables from "Pressables" /* 6933 */;
+import ReactionIcon from "ReactionIcon" /* 9605 */;
+import useMessageMaxLengthDefault from "useMessageMaxLength" /* 10061 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import size from "module_2" /* 2 */;
 
@@ -27,7 +27,7 @@ let obj2;
 let obj3;
 let obj4;
 let tmp2;
-const FormInputDefault = tmp2(8356);
+const FormInputDefault = tmp2(8328);
 const View = react_native.View;
 const Fonts = Constants.Fonts;
 ({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);

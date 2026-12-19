@@ -1,16 +1,16 @@
-// Module ID: 10567
-// Function ID: 10568
+// Module ID: 10540
+// Function ID: 10541
 // Name: BalanceWidgetPillButton
-// Dependencies: [19, 17, 21, 5327, 5869, 8870, 1114, 8926, 2]
+// Dependencies: [19, 17, 21, 5299, 5841, 8842, 1114, 8898, 2]
 
-// Module 10567 (BalanceWidgetPillButton)
+// Module 10540 (BalanceWidgetPillButton)
 import react_native from "react-native" /* 17 */;
-import components_Button_Button from "components/Button/Button" /* 5869 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8870 */;
-import IndicatorDot from "IndicatorDot" /* 8926 */;
+import components_Button_Button from "components/Button/Button" /* 5841 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8842 */;
+import IndicatorDot from "IndicatorDot" /* 8898 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

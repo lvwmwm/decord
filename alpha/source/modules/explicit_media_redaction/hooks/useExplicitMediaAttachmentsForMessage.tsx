@@ -1,21 +1,21 @@
-// Module ID: 12280
-// Function ID: 12281
+// Module ID: 12407
+// Function ID: 12408
 // Name: useExplicitMediaAttachmentsForMessage
-// Dependencies: [6263, 563, 11113, 8767, 8772, 2]
+// Dependencies: [6235, 563, 11279, 8739, 8744, 2]
 // Exports: useHasReportableMediaForMessage, useRedactableComponentMediaForMessage, useRedactableMediaAttachmentsForMessage, useRedactableMediaEmbedsForMessage
 
-// Module 12280 (useExplicitMediaAttachmentsForMessage)
-import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8767 */;
-import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8772 */;
-import MessageStore from "MessageStore" /* 6263 */;
+// Module 12407 (useExplicitMediaAttachmentsForMessage)
+import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8739 */;
+import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8744 */;
+import MessageStore from "MessageStore" /* 6235 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, dependencyMap;
 
-const f104699 = () => MessageStore.getMessage(closure_0, closure_1);
-const f104702 = () => MessageStore.getMessage(closure_0, closure_1);
-const f104705 = () => MessageStore.getMessage(closure_0, closure_1);
+const f105053 = () => MessageStore.getMessage(closure_0, closure_1);
+const f105056 = () => MessageStore.getMessage(closure_0, closure_1);
+const f105059 = () => MessageStore.getMessage(closure_0, closure_1);
 let result = size.fileFinishedImporting("modules/explicit_media_redaction/hooks/useExplicitMediaAttachmentsForMessage.tsx");
 
 export function useRedactableMediaAttachmentsForMessage(channelId, messageId, attachmentId) {
@@ -24,7 +24,7 @@ export function useRedactableMediaAttachmentsForMessage(channelId, messageId, at
   let closure_2 = attachmentId;
   const items = [closure_2];
   const obj = require("useStateFromStores");
-  const stateFromStores = obj.useStateFromStores(items, f104699);
+  const stateFromStores = obj.useStateFromStores(items, f105053);
   const obj2 = require("useContentHarmTypes");
   let closure_3 = obj2.useEnabledHarmTypesBitmaskForMessage(stateFromStores);
   if (null == stateFromStores) {
@@ -49,7 +49,7 @@ export function useRedactableMediaEmbedsForMessage(channelId, messageId, embedId
   let closure_2 = embedId;
   const items = [closure_2];
   const obj = require("useStateFromStores");
-  const stateFromStores = obj.useStateFromStores(items, f104702);
+  const stateFromStores = obj.useStateFromStores(items, f105056);
   const obj2 = require("useContentHarmTypes");
   let closure_3 = obj2.useEnabledHarmTypesBitmaskForMessage(stateFromStores);
   if (null == stateFromStores) {
@@ -76,7 +76,7 @@ export function useRedactableComponentMediaForMessage(arg0, arg1, arg2) {
   let closure_2 = arg2;
   const items = [closure_2];
   const obj = require("useStateFromStores");
-  const stateFromStores = obj.useStateFromStores(items, f104705);
+  const stateFromStores = obj.useStateFromStores(items, f105059);
   const obj2 = require("useContentHarmTypes");
   let closure_3 = obj2.useEnabledHarmTypesBitmaskForMessage(stateFromStores);
   const tmp = _require;
@@ -88,10 +88,10 @@ export function useRedactableComponentMediaForMessage(arg0, arg1, arg2) {
       const obj2 = { type: closure_0(closure_1[4]).ObscuredMediaTypes.GenericMedia, media };
       return obj.isMediaObscuredForHarmTypes(obj2, closure_3);
     });
-    const tmpResult = tmp(8767);
+    const tmpResult = tmp(8739);
     const result = tmpResult.findMessageComponentMedia(stateFromStores);
     return result.filter((attachmentId) => {
-      const tmp = null != attachmentId.attachmentId && f104707(attachmentId);
+      const tmp = null != attachmentId.attachmentId && f105061(attachmentId);
       return tmp;
     });
   }
@@ -107,7 +107,7 @@ export function useHasReportableMediaForMessage(arg0, arg1) {
   let tmp = _require;
   let obj = require("useStateFromStores");
   const items = [MessageStore];
-  const stateFromStores = obj.useStateFromStores(items, f104699);
+  const stateFromStores = obj.useStateFromStores(items, f105053);
   let obj2 = require("useContentHarmTypes");
   let closure_3 = obj2.useEnabledHarmTypesBitmaskForMessage(stateFromStores);
   if (null == stateFromStores) {
@@ -132,8 +132,8 @@ export function useHasReportableMediaForMessage(arg0, arg1) {
   dependencyMap = arg1;
   const items2 = [MessageStore];
   const tmpResult = tmp(563);
-  const stateFromStores1 = tmpResult.useStateFromStores(items2, f104702);
-  const tmpResult5 = tmp(11113);
+  const stateFromStores1 = tmpResult.useStateFromStores(items2, f105056);
+  const tmpResult5 = tmp(11279);
   closure_3 = tmpResult5.useEnabledHarmTypesBitmaskForMessage(stateFromStores1);
   if (null == stateFromStores1) {
     items3 = [];
@@ -157,21 +157,21 @@ export function useHasReportableMediaForMessage(arg0, arg1) {
   dependencyMap = arg1;
   const items4 = [MessageStore];
   const tmpResult6 = tmp(563);
-  const stateFromStores2 = tmpResult6.useStateFromStores(items4, f104705);
-  const tmpResult7 = tmp(11113);
+  const stateFromStores2 = tmpResult6.useStateFromStores(items4, f105059);
+  const tmpResult7 = tmp(11279);
   closure_3 = tmpResult7.useEnabledHarmTypesBitmaskForMessage(stateFromStores2);
   if (null == stateFromStores2) {
     items5 = [];
   } else {
-    const f104707 = (media) => {
+    const f105061 = (media) => {
       const obj = closure_0(closure_1[3]);
       const obj2 = { type: closure_0(closure_1[4]).ObscuredMediaTypes.GenericMedia, media };
       return obj.isMediaObscuredForHarmTypes(obj2, closure_3);
     };
-    const tmpResult8 = tmp(8767);
+    const tmpResult8 = tmp(8739);
     const result = tmpResult8.findMessageComponentMedia(stateFromStores2);
     items5 = result.filter((attachmentId) => {
-      const tmp = null != attachmentId.attachmentId && f104707(attachmentId);
+      const tmp = null != attachmentId.attachmentId && f105061(attachmentId);
       return tmp;
     });
   }

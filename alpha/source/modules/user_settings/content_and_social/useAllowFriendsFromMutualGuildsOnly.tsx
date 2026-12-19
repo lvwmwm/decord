@@ -1,11 +1,11 @@
-// Module ID: 18415
-// Function ID: 18416
+// Module ID: 18472
+// Function ID: 18473
 // Name: useAllowFriendsFromMutualGuildsOnly
-// Dependencies: [19, 5155, 7460, 2]
+// Dependencies: [19, 5127, 7432, 2]
 // Exports: useAllowFriendsFromMutualGuildsOnly
 
-// Module 18415 (useAllowFriendsFromMutualGuildsOnly)
-import UserSettingsUtils from "UserSettingsUtils" /* 7460 */;
+// Module 18472 (useAllowFriendsFromMutualGuildsOnly)
+import UserSettingsUtils from "UserSettingsUtils" /* 7432 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -13,7 +13,7 @@ const result = size.fileFinishedImporting("modules/user_settings/content_and_soc
 
 export function useAllowFriendsFromMutualGuildsOnly() {
   let setting;
-  const FriendSourceFlagsSetting = setting(5155).FriendSourceFlagsSetting;
+  const FriendSourceFlagsSetting = setting(5127).FriendSourceFlagsSetting;
   setting = FriendSourceFlagsSetting.useSetting();
   const items = [setting];
   const memo = react.useMemo(() => {

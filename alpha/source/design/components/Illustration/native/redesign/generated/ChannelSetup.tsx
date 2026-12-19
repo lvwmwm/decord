@@ -1,14 +1,14 @@
-// Module ID: 21093
-// Function ID: 21094
+// Module ID: 21052
+// Function ID: 21053
 // Name: ChannelSetup
-// Dependencies: [19, 21, 9349, 21094, 21095, 21096, 5334, 6051, 2]
+// Dependencies: [19, 21, 9321, 21053, 21054, 21055, 5306, 6023, 2]
 // Exports: ChannelSetup, getChannelSetupSource, useChannelSetupSource
 
-// Module 21093 (ChannelSetup)
+// Module 21052 (ChannelSetup)
 import Fragment from "Fragment" /* 21 */;
-import shared from "shared" /* 5334 */;
-import FastImageDefault from "FastImage" /* 6051 */;
-import _mod9349 from "module_9349" /* 9349 */;
+import shared from "shared" /* 5306 */;
+import FastImageDefault from "FastImage" /* 6023 */;
+import _mod9321 from "module_9321" /* 9321 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -27,21 +27,21 @@ const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("design/components/Illustration/native/redesign/generated/ChannelSetup.tsx");
 
 export function getChannelSetupSource(theme) {
-  const obj = _mod9349;
+  const obj = _mod9321;
   const obj2 = { dark, darker, light };
   return obj.getIllustrationSource(theme, obj2);
 }
 export function useChannelSetupSource() {
   const obj = shared;
   const theme = obj.useThemeContext().theme;
-  const obj2 = _mod9349;
+  const obj2 = _mod9321;
   const obj3 = { dark, darker, light };
   return obj2.getIllustrationSource(theme, obj3);
 }
 export function ChannelSetup(arg0) {
   const obj = shared;
   const theme = obj.useThemeContext().theme;
-  const obj2 = _mod9349;
+  const obj2 = _mod9321;
   const obj3 = { dark, darker, light };
   const illustrationSource = obj2.getIllustrationSource(theme, obj3);
   FastImageDefault;

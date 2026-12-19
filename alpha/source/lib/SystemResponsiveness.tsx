@@ -1,11 +1,11 @@
-// Module ID: 5673
-// Function ID: 5674
+// Module ID: 5645
+// Function ID: 5646
 // Name: SystemResponsiveness
-// Dependencies: [5661, 5552, 12, 2]
+// Dependencies: [5633, 5524, 12, 2]
 
-// Module 5673 (SystemResponsiveness)
+// Module 5645 (SystemResponsiveness)
 import _modDef12 from "module_12" /* 12 */;
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5552 */;
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5524 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("lib/SystemResponsiveness.tsx");
@@ -32,7 +32,7 @@ class SystemResponsiveness {
       }
     };
     obj.connection = connection;
-    const histogram = new obj(5661).Histogram();
+    const histogram = new obj(5633).Histogram();
     obj.pttQueueLatencyHistogram = histogram;
     return obj;
   }

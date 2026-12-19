@@ -1,15 +1,15 @@
-// Module ID: 12614
-// Function ID: 12615
+// Module ID: 12694
+// Function ID: 12695
 // Name: useConjureShareLink
-// Dependencies: [5, 32, 19, 12615, 504, 572, 12617, 12618, 2]
+// Dependencies: [5, 32, 19, 12695, 504, 572, 12697, 12698, 2]
 // Exports: default
 
-// Module 12614 (useConjureShareLink)
+// Module 12694 (useConjureShareLink)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ConjureShareLinkMaxAgeStore from "ConjureShareLinkMaxAgeStore" /* 12615 */;
+import ConjureShareLinkMaxAgeStore from "ConjureShareLinkMaxAgeStore" /* 12695 */;
 import size from "module_2" /* 2 */;
 
 let c4;
@@ -88,7 +88,7 @@ export default function useConjureShareLink(id, mode) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -204,7 +204,7 @@ export default function useConjureShareLink(id, mode) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } else {
           let c2;
@@ -239,7 +239,7 @@ export default function useConjureShareLink(id, mode) {
                   }
                 }
                 c4 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "+95" };
               } else if (arg0 === 1) {
                 c4 = 3;
                 throw value;
@@ -259,10 +259,10 @@ export default function useConjureShareLink(id, mode) {
                 }
                 c2 = 0;
                 c4 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "+95" };
               }
               c4 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "+95" };
             }
           } catch (tmp27) {
             if (0 === c2) {

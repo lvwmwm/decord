@@ -1,13 +1,13 @@
-// Module ID: 8565
-// Function ID: 8566
+// Module ID: 8537
+// Function ID: 8538
 // Name: resolveMessageContentColors
-// Dependencies: [5327, 5334, 575, 2]
+// Dependencies: [5299, 5306, 575, 2]
 // Exports: default
 
-// Module 8565 (resolveMessageContentColors)
+// Module 8537 (resolveMessageContentColors)
 import nativeDefault from "native" /* 575 */;
-import shared from "shared" /* 5334 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import shared from "shared" /* 5306 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let theme;

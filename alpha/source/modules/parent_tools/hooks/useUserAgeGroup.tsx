@@ -1,12 +1,12 @@
-// Module ID: 17194
-// Function ID: 17195
+// Module ID: 17250
+// Function ID: 17251
 // Name: useUserAgeGroup
-// Dependencies: [8444, 504, 2]
+// Dependencies: [8416, 504, 2]
 // Exports: default
 
-// Module 17194 (useUserAgeGroup)
+// Module 17250 (useUserAgeGroup)
 import get_initialized from "get initialized" /* 504 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8444 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8416 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/parent_tools/hooks/useUserAgeGroup.tsx");

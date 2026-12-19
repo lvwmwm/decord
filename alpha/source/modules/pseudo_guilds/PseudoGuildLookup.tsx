@@ -1,10 +1,10 @@
-// Module ID: 5199
-// Function ID: 5200
+// Module ID: 5171
+// Function ID: 5172
 // Name: PseudoGuildLookup
 // Dependencies: [2]
 // Exports: getGuildDisplayName, getPseudoGuild, getPseudoGuildAvailabilityStores, getPseudoGuildStores, getPseudoGuilds, getReservedPseudoGuild, isPseudoGuildViewId, setPseudoGuildLoader
 
-// Module 5199 (PseudoGuildLookup)
+// Module 5171 (PseudoGuildLookup)
 import size from "module_2" /* 2 */;
 
 let map;

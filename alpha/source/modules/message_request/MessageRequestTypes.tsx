@@ -1,9 +1,9 @@
-// Module ID: 11016
-// Function ID: 11017
+// Module ID: 11184
+// Function ID: 11185
 // Name: MessageRequestTypes
 // Dependencies: [2]
 
-// Module 11016 (MessageRequestTypes)
+// Module 11184 (MessageRequestTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/message_request/MessageRequestTypes.tsx");

@@ -1,27 +1,27 @@
-// Module ID: 18449
-// Function ID: 18450
+// Module ID: 18506
+// Function ID: 18507
 // Name: NotifyFriendsOnCustomStatusUpdateSetting
-// Dependencies: [8586, 11993, 1114, 3200, 5155, 18450, 18451, 2]
+// Dependencies: [8558, 12146, 1114, 3170, 5127, 18507, 18508, 2]
 
-// Module 18449 (NotifyFriendsOnCustomStatusUpdateSetting)
+// Module 18506 (NotifyFriendsOnCustomStatusUpdateSetting)
 import intl2 from "intl" /* 1114 */;
-import _modDef3200 from "module_3200" /* 3200 */;
-import UserSettings from "UserSettings" /* 5155 */;
-import SettingsConstants from "SettingsConstants" /* 8586 */;
-import NotifyFriendsOnCustomStatusUpdateUtils from "NotifyFriendsOnCustomStatusUpdateUtils" /* 18450 */;
-import NotifyFriendsOnCustomStatusUpdateExperiment from "NotifyFriendsOnCustomStatusUpdateExperiment" /* 18451 */;
-import SettingBuilders from "SettingBuilders" /* 11993 */;
+import _modDef3170 from "module_3170" /* 3170 */;
+import UserSettings from "UserSettings" /* 5127 */;
+import SettingsConstants from "SettingsConstants" /* 8558 */;
+import NotifyFriendsOnCustomStatusUpdateUtils from "NotifyFriendsOnCustomStatusUpdateUtils" /* 18507 */;
+import NotifyFriendsOnCustomStatusUpdateExperiment from "NotifyFriendsOnCustomStatusUpdateExperiment" /* 18508 */;
+import SettingBuilders from "SettingBuilders" /* 12146 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;
 let obj = {
   useTitle() {
     const intl = intl2.intl;
-    return intl.string(_modDef3200.AOUyrx);
+    return intl.string(_modDef3170.AOUyrx);
   },
   useDescription() {
     const intl = intl2.intl;
-    return intl.string(_modDef3200.bZ094C);
+    return intl.string(_modDef3170.bZ094C);
   },
   parent: MobileUserSettings.CONTENT_AND_SOCIAL_DISCORD,
   useValue: UserSettings.NotifyFriendsOnCustomStatusUpdate.useSetting,

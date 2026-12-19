@@ -1,14 +1,14 @@
-// Module ID: 8087
-// Function ID: 8088
+// Module ID: 8059
+// Function ID: 8060
 // Name: LinkAnalyticsUtils
-// Dependencies: [1071, 8088, 1383, 5900, 1259, 2]
+// Dependencies: [1071, 8060, 1383, 5872, 1259, 2]
 
-// Module 8087 (LinkAnalyticsUtils)
+// Module 8059 (LinkAnalyticsUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import URLUtilsDefault from "URLUtils" /* 1383 */;
-import LinkUtils from "LinkUtils" /* 5900 */;
-import ValidationUtilsDefault from "ValidationUtils" /* 8088 */;
+import LinkUtils from "LinkUtils" /* 5872 */;
+import ValidationUtilsDefault from "ValidationUtils" /* 8060 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

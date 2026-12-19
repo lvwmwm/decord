@@ -1,21 +1,21 @@
-// Module ID: 16828
-// Function ID: 16829
+// Module ID: 16885
+// Function ID: 16886
 // Name: ProfileGIFSelectActionSheet
-// Dependencies: [32, 5, 19, 17, 21, 5327, 575, 16823, 6696, 15538, 8826, 8824, 8821, 8823, 7455, 5764, 7748, 7747, 1114, 8865, 11309, 2]
+// Dependencies: [32, 5, 19, 17, 21, 5299, 575, 16880, 6668, 15598, 8798, 8796, 8793, 8795, 7427, 5736, 7720, 7719, 1114, 8837, 11474, 2]
 // Exports: default
 
-// Module 16828 (ProfileGIFSelectActionSheet)
+// Module 16885 (ProfileGIFSelectActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7747 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7748 */;
-import GIFPickerDefault from "GIFPicker" /* 11309 */;
-import ProfileEditSheetNitroUpdatesExperiment from "ProfileEditSheetNitroUpdatesExperiment" /* 16823 */;
+import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7719 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7720 */;
+import GIFPickerDefault from "GIFPicker" /* 11474 */;
+import ProfileEditSheetNitroUpdatesExperiment from "ProfileEditSheetNitroUpdatesExperiment" /* 16880 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5;
@@ -25,7 +25,7 @@ let metroImportDefault;
 let obj2;
 let tmp2;
 const intl3 = tmp2(1114);
-const NitroWheelIcon = tmp2(8865);
+const NitroWheelIcon = tmp2(8837);
 const View = react_native.View;
 ({ jsx: metroImportDefault, jsxs: metroImportAll } = Fragment);
 let obj = { titleWrapper: { flex: 0 }, titleContainer: { justifyContent: "flex-start" }, gifPicker: obj2 };
@@ -56,7 +56,7 @@ export default function ProfileGIFSelectActionSheet(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -198,7 +198,7 @@ export default function ProfileGIFSelectActionSheet(arg0) {
             const obj10 = src(closure_2[15]);
             obj10.hideActionSheet();
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp53) {
           c5 = 3;

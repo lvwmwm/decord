@@ -1,27 +1,27 @@
-// Module ID: 11174
-// Function ID: 11175
+// Module ID: 11340
+// Function ID: 11341
 // Name: ForumComposerModal
-// Dependencies: [19, 17, 11068, 5179, 8377, 8384, 8379, 21, 5327, 575, 8402, 10093, 7762, 504, 11175, 11173, 1506, 1634, 11, 11176, 8376, 6986, 11177, 2]
+// Dependencies: [19, 17, 11236, 5151, 8349, 8356, 8351, 21, 5299, 575, 8374, 10065, 7734, 504, 11341, 11339, 1506, 1634, 11, 11342, 8348, 6958, 11343, 2]
 // Exports: default
 
-// Module 11174 (ForumComposerModal)
+// Module 11340 (ForumComposerModal)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import KeyboardUIStore from "KeyboardUIStore" /* 1506 */;
 import KeyboardTypes from "KeyboardTypes" /* 1634 */;
-import DraftStore2 from "DraftStore" /* 8377 */;
-import DraftActionCreatorsDefault from "DraftActionCreators" /* 8402 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10093 */;
-import ForumComposerModalActionCreators from "ForumComposerModalActionCreators" /* 11173 */;
-import showForumComposerCloseAlertDefault from "showForumComposerCloseAlert" /* 11176 */;
+import DraftStore2 from "DraftStore" /* 8349 */;
+import DraftActionCreatorsDefault from "DraftActionCreators" /* 8374 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10065 */;
+import ForumComposerModalActionCreators from "ForumComposerModalActionCreators" /* 11339 */;
+import showForumComposerCloseAlertDefault from "showForumComposerCloseAlert" /* 11342 */;
 import react from "react" /* 19 */;
-import NativeMenuStore from "NativeMenuStore" /* 11068 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8384 */;
-import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8379 */;
-import createStyles from "createStyles" /* 5327 */;
+import NativeMenuStore from "NativeMenuStore" /* 11236 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8356 */;
+import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8351 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 const DraftStore = DraftStore2;
@@ -119,7 +119,7 @@ export default function ForumComposerModal(parentChannelId) {
   }
   const analyticsLocations = parentChannelId.analyticsLocations;
   const tmp = closure_11();
-  const analyticsLocations2 = threadId(7762)(analyticsLocations).analyticsLocations;
+  const analyticsLocations2 = threadId(7734)(analyticsLocations).analyticsLocations;
   let obj = parentChannelId(504);
   const items = [handleClose];
   const items1 = [parentChannelId];
@@ -128,7 +128,7 @@ export default function ForumComposerModal(parentChannelId) {
   const items2 = [handleClose];
   const items3 = [threadId];
   const stateFromStores1 = obj3.useStateFromStores(items2, () => ChannelStore.getChannel(threadId), items3);
-  const tmp6 = threadId(11175)(parentChannelId);
+  const tmp6 = threadId(11341)(parentChannelId);
   let obj4 = parentChannelId(504);
   const items4 = [ForumPostMessagesStore];
   const stateFromStores2 = obj4.useStateFromStores(items4, () => {
@@ -144,7 +144,7 @@ export default function ForumComposerModal(parentChannelId) {
   let obj5 = parentChannelId(504);
   const items5 = [stateFromStores];
   const stateFromStores3 = obj5.useStateFromStores(items5, () => stateFromStores.isOpen());
-  let obj6 = parentChannelId(6986);
+  let obj6 = parentChannelId(6958);
   obj6.useNavigatorBackPressHandler(() => {
     handleClose(false);
     return true;
@@ -158,9 +158,9 @@ export default function ForumComposerModal(parentChannelId) {
       if (isEdit) {
         if (!isEdit) {
           let obj2 = { value: analyticsLocations2, children: tmp11(tmp12, obj7) };
-          obj7 = { style: tmp.container, importantForAccessibility: str, children: tmp11(tmp2(11177), obj8) };
+          obj7 = { style: tmp.container, importantForAccessibility: str, children: tmp11(tmp2(11343), obj8) };
           str = undefined;
-          const AnalyticsLocationProvider = tmp4(7762).AnalyticsLocationProvider;
+          const AnalyticsLocationProvider = tmp4(7734).AnalyticsLocationProvider;
           tmp12 = isEdit;
           if (stateFromStores3) {
             str = "no-hide-descendants";

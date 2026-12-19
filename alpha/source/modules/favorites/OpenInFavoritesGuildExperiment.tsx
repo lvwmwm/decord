@@ -1,9 +1,9 @@
-// Module ID: 5897
-// Function ID: 5898
+// Module ID: 5869
+// Function ID: 5870
 // Name: OpenInFavoritesGuildExperiment
 // Dependencies: [1455, 2]
 
-// Module 5897 (OpenInFavoritesGuildExperiment)
+// Module 5869 (OpenInFavoritesGuildExperiment)
 import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 

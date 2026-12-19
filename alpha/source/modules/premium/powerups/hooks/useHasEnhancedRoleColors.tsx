@@ -1,12 +1,12 @@
-// Module ID: 6829
-// Function ID: 6830
+// Module ID: 6801
+// Function ID: 6802
 // Name: useHasEnhancedRoleColors
-// Dependencies: [5191, 1071, 504, 2]
+// Dependencies: [5163, 1071, 504, 2]
 // Exports: default, getHasEnhancedRoleColors, getHasEnhancedRoleColorsForRole, useHasEnhancedRoleColorsForRole
 
-// Module 6829 (useHasEnhancedRoleColors)
+// Module 6801 (useHasEnhancedRoleColors)
 import Constants from "Constants" /* 1071 */;
-import GuildStore from "GuildStore" /* 5191 */;
+import GuildStore from "GuildStore" /* 5163 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

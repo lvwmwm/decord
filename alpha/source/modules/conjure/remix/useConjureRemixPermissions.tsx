@@ -1,17 +1,17 @@
-// Module ID: 10936
-// Function ID: 10937
+// Module ID: 10909
+// Function ID: 10910
 // Name: useConjureRemixPermissions
-// Dependencies: [5, 32, 19, 2173, 5481, 504, 10937, 7763, 7912, 7915, 2]
+// Dependencies: [5, 32, 19, 2173, 5453, 504, 10910, 7735, 7884, 7887, 2]
 // Exports: default
 
-// Module 10936 (useConjureRemixPermissions)
-import conjureBotPermissions from "conjureBotPermissions" /* 7915 */;
-import conjureRemixApprovablePermissions from "conjureRemixApprovablePermissions" /* 10937 */;
+// Module 10909 (useConjureRemixPermissions)
+import conjureBotPermissions from "conjureBotPermissions" /* 7887 */;
+import conjureRemixApprovablePermissions from "conjureRemixApprovablePermissions" /* 10910 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5481 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5453 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -58,7 +58,7 @@ export default function useConjureRemixPermissions(arg0) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } else {
           let c3;
@@ -102,7 +102,7 @@ export default function useConjureRemixPermissions(arg0) {
                 c3 = 0;
               }
               c5 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "+95" };
             }
           } catch (tmp14) {
             if (0 === c3) {
@@ -160,7 +160,7 @@ export default function useConjureRemixPermissions(arg0) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } else {
           let c2;
@@ -202,7 +202,7 @@ export default function useConjureRemixPermissions(arg0) {
                 c2 = 0;
               }
               c3 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "+95" };
             }
           } catch (tmp13) {
             if (0 === c2) {

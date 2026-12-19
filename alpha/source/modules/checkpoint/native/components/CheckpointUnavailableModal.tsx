@@ -1,18 +1,18 @@
-// Module ID: 13187
-// Function ID: 13188
+// Module ID: 13259
+// Function ID: 13260
 // Name: CheckpointUnavailableModal
-// Dependencies: [21, 12897, 12913, 12899, 12901, 13186, 1114, 3680, 2]
+// Dependencies: [21, 12969, 12985, 12971, 12973, 13258, 1114, 3650, 2]
 // Exports: default
 
-// Module 13187 (CheckpointUnavailableModal)
+// Module 13259 (CheckpointUnavailableModal)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
-import _modDef3680 from "module_3680" /* 3680 */;
-import useCheckpointStartedAnalyticsDefault from "useCheckpointStartedAnalytics" /* 12897 */;
-import useCheckpointStepAnalytics from "useCheckpointStepAnalytics" /* 12899 */;
-import useCheckpointForegroundTrackingDefault from "useCheckpointForegroundTracking" /* 12901 */;
-import useCheckpointMusicDefault from "useCheckpointMusic" /* 12913 */;
-import CheckpointMessageModalDefault from "CheckpointMessageModal" /* 13186 */;
+import _modDef3650 from "module_3650" /* 3650 */;
+import useCheckpointStartedAnalyticsDefault from "useCheckpointStartedAnalytics" /* 12969 */;
+import useCheckpointStepAnalytics from "useCheckpointStepAnalytics" /* 12971 */;
+import useCheckpointForegroundTrackingDefault from "useCheckpointForegroundTracking" /* 12973 */;
+import useCheckpointMusicDefault from "useCheckpointMusic" /* 12985 */;
+import CheckpointMessageModalDefault from "CheckpointMessageModal" /* 13258 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -26,5 +26,5 @@ export default function CheckpointUnavailableModal(source) {
   useCheckpointForegroundTrackingDefault();
   CheckpointMessageModalDefault;
   const intl = intl2.intl;
-  return <tmp5 message={intl.string(_modDef3680.IaTl5H)} />;
+  return <tmp5 message={intl.string(_modDef3650.IaTl5H)} />;
 };

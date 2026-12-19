@@ -1,18 +1,18 @@
-// Module ID: 13342
-// Function ID: 13343
+// Module ID: 13413
+// Function ID: 13414
 // Name: getPrimaryAppCommand
-// Dependencies: [5, 19, 5179, 10076, 2125, 10082, 10080, 7998, 2]
+// Dependencies: [5, 19, 5151, 10048, 2125, 10054, 10052, 7970, 2]
 // Exports: default, isPrimaryAppCommandUsableInAppDM, useGetPrimaryAppCommand, useIsPrimaryAppCommandUsableInAppDM, useQueryForPrimaryAppCommand
 
-// Module 13342 (getPrimaryAppCommand)
+// Module 13413 (getPrimaryAppCommand)
 import Server from "Server" /* 2125 */;
-import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7998 */;
-import ApplicationCommandIndexActionCreators from "ApplicationCommandIndexActionCreators" /* 10080 */;
-import ApplicationCommandQueryTypes from "ApplicationCommandQueryTypes" /* 10082 */;
+import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7970 */;
+import ApplicationCommandIndexActionCreators from "ApplicationCommandIndexActionCreators" /* 10052 */;
+import ApplicationCommandQueryTypes from "ApplicationCommandQueryTypes" /* 10054 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import ApplicationCommandIndexStore_mod from "ApplicationCommandIndexStore" /* 10076 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import ApplicationCommandIndexStore_mod from "ApplicationCommandIndexStore" /* 10048 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -35,7 +35,7 @@ let obj = function _getPrimaryAppCommand() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {

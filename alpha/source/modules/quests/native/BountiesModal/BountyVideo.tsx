@@ -1,26 +1,26 @@
-// Module ID: 17375
-// Function ID: 17376
+// Module ID: 17431
+// Function ID: 17432
 // Name: BountyVideo
-// Dependencies: [32, 19, 17, 17354, 21, 1362, 9956, 575, 1661, 5882, 671, 5327, 17376, 17377, 5846, 5881, 6791, 17364, 17378, 17390, 6051, 1114, 17391, 17393, 17396, 10557, 2]
+// Dependencies: [32, 19, 17, 17410, 21, 1362, 9928, 575, 1661, 5854, 671, 5299, 17432, 17433, 5818, 5853, 6763, 17420, 17434, 17446, 6023, 1114, 17447, 17449, 17452, 10530, 2]
 // Exports: BountyVideo
 
-// Module 17375 (BountyVideo)
+// Module 17431 (BountyVideo)
 import nativeDefault from "native" /* 575 */;
-import timing_timing from "timing/timing" /* 5881 */;
-import LinearGradientDefault from "LinearGradient" /* 5882 */;
-import timingPresets from "timingPresets" /* 6791 */;
-import AssetUtils from "AssetUtils" /* 9956 */;
-import BountiesModalProgress from "BountiesModalProgress" /* 17376 */;
-import pickBountyVideoRendition from "pickBountyVideoRendition" /* 17377 */;
+import timing_timing from "timing/timing" /* 5853 */;
+import LinearGradientDefault from "LinearGradient" /* 5854 */;
+import timingPresets from "timingPresets" /* 6763 */;
+import AssetUtils from "AssetUtils" /* 9928 */;
+import BountiesModalProgress from "BountiesModalProgress" /* 17432 */;
+import pickBountyVideoRendition from "pickBountyVideoRendition" /* 17433 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import BountiesModalConstants from "BountiesModalConstants" /* 17354 */;
+import BountiesModalConstants from "BountiesModalConstants" /* 17410 */;
 import Fragment from "Fragment" /* 21 */;
 import PlatformUtils from "utils/PlatformUtils" /* 1362 */;
 import module_1661 from "module_1661" /* 1661 */;
 import module_671_mod from "module_671" /* 671 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
 
 let borderRadius, set;

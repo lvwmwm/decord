@@ -1,13 +1,13 @@
-// Module ID: 16006
-// Function ID: 16007
+// Module ID: 16064
+// Function ID: 16065
 // Name: removeBlockedOrIgnoredRing
-// Dependencies: [109, 502, 5269, 2]
+// Dependencies: [109, 502, 5241, 2]
 // Exports: removeBlockedOrIgnoredRing
 
-// Module 16006 (removeBlockedOrIgnoredRing)
+// Module 16064 (removeBlockedOrIgnoredRing)
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import RelationshipStore from "RelationshipStore" /* 5269 */;
+import RelationshipStore from "RelationshipStore" /* 5241 */;
 import size from "module_2" /* 2 */;
 
 function _toPropertyKey(obj) {

@@ -1,11 +1,11 @@
-// Module ID: 19384
-// Function ID: 19385
+// Module ID: 10996
+// Function ID: 10997
 // Name: openConjureUnpublishUserAppAlert
-// Dependencies: [5, 32, 19, 2173, 21, 504, 10956, 1114, 4462, 6046, 5781, 12773, 5855, 5777, 2]
+// Dependencies: [5, 32, 19, 2173, 21, 504, 10936, 1114, 4434, 6018, 5753, 10997, 5827, 5749, 2]
 // Exports: default
 
-// Module 19384 (openConjureUnpublishUserAppAlert)
-import useAlertStore from "useAlertStore" /* 5777 */;
+// Module 10996 (openConjureUnpublishUserAppAlert)
+import useAlertStore from "useAlertStore" /* 5749 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -49,7 +49,7 @@ function ConjureUnpublishUserAppAlert(project) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -87,7 +87,7 @@ function ConjureUnpublishUserAppAlert(project) {
             obj7 = { app: closure_129_2 };
             open("CONJURE_USER_APP_UNPUBLISHED", obj);
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           } else {
             const intl = tmp(c2[7]).intl;
             tmp = intl.string(tmp4(c2[8])["rE/0SD"]);
@@ -126,7 +126,7 @@ function ConjureUnpublishUserAppAlert(project) {
     }
     return name;
   }, items1);
-  let obj2 = { title: intl.formatToPlainString(require("module_4462").m8KWic, { app: stateFromStores }), content: obj3.conjureUnpublishAppBody(project), extraContent: tmp6Result, actions: closure_9(closure_8, obj5) };
+  let obj2 = { title: intl.formatToPlainString(require("module_4434").m8KWic, { app: stateFromStores }), content: obj3.conjureUnpublishAppBody(project), extraContent: tmp6Result, actions: closure_9(closure_8, obj5) };
   const AlertModal = project(stateFromStores[10]).AlertModal;
   intl = project(stateFromStores[7]).intl;
   obj3 = project(stateFromStores[11]);

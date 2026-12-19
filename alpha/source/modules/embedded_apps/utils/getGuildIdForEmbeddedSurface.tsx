@@ -1,11 +1,11 @@
-// Module ID: 7893
-// Function ID: 7894
+// Module ID: 7865
+// Function ID: 7866
 // Name: getGuildIdForEmbeddedSurface
-// Dependencies: [5510, 2]
+// Dependencies: [5482, 2]
 // Exports: default
 
-// Module 7893 (getGuildIdForEmbeddedSurface)
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5510 */;
+// Module 7865 (getGuildIdForEmbeddedSurface)
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5482 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/embedded_apps/utils/getGuildIdForEmbeddedSurface.tsx");
@@ -18,7 +18,7 @@ export default function getGuildIdForEmbeddedSurface(type) {
         if (EmbeddedSurfaceType.EmbeddedSurfaceType.VOICE_CHANNEL !== type) {
           if (EmbeddedSurfaceType.EmbeddedSurfaceType.INTERACTION_MODAL !== type) {
             if (EmbeddedSurfaceType.EmbeddedSurfaceType.DEMO !== type) {
-              const OVERLAY = tmp(5510).EmbeddedSurfaceType.OVERLAY;
+              const OVERLAY = tmp(5482).EmbeddedSurfaceType.OVERLAY;
             }
           }
         }

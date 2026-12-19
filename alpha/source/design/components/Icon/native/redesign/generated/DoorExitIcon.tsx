@@ -1,14 +1,14 @@
-// Module ID: 14041
-// Function ID: 14042
+// Module ID: 14109
+// Function ID: 14110
 // Name: DoorExitIcon
-// Dependencies: [19, 21, 575, 6050, 14042, 2]
+// Dependencies: [19, 21, 575, 6022, 14110, 2]
 // Exports: DoorExitIcon
 
-// Module 14041 (DoorExitIcon)
+// Module 14109 (DoorExitIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6050 */;
-import AssetRegistry from "AssetRegistry" /* 14042 */;
+import BaseIconImage2 from "BaseIconImage" /* 6022 */;
+import AssetRegistry from "AssetRegistry" /* 14110 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

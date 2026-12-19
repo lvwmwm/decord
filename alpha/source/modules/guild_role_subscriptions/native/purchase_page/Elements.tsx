@@ -1,26 +1,26 @@
-// Module ID: 19258
-// Function ID: 19259
+// Module ID: 19315
+// Function ID: 19316
 // Name: Elements
-// Dependencies: [32, 19, 17, 2186, 1071, 21, 5327, 575, 5855, 1114, 6961, 1189, 19259, 10239, 17653, 563, 10242, 6123, 2]
+// Dependencies: [32, 19, 17, 2186, 1071, 21, 5299, 575, 5827, 1114, 6933, 1189, 19316, 10211, 17710, 563, 10215, 6095, 2]
 // Exports: ArrowButton, TruncatedText, useFormattedSubscriptionPlan
 
-// Module 19258 (Elements)
+// Module 19315 (Elements)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import Pressables from "Pressables" /* 6961 */;
-import NativePaymentHooksDefault from "NativePaymentHooks" /* 10239 */;
-import useStoreFrontPriceDefault from "useStoreFrontPrice" /* 10242 */;
-import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17653 */;
-import AssetRegistryDefault from "AssetRegistry" /* 19259 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import Pressables from "Pressables" /* 6933 */;
+import NativePaymentHooksDefault from "NativePaymentHooks" /* 10211 */;
+import useStoreFrontPriceDefault from "useStoreFrontPrice" /* 10215 */;
+import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17710 */;
+import AssetRegistryDefault from "AssetRegistry" /* 19316 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2186 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -151,7 +151,7 @@ export function useFormattedSubscriptionPlan(listingId) {
   const tmp3 = _require;
   if (null != price) {
     const _HermesInternal = HermesInternal;
-    const tmp3Result = tmp3(6123);
+    const tmp3Result = tmp3(6095);
     str = "" + tmp3Result.formatPrice(price.amount, price.currency) + "/mo.";
   }
   return str;

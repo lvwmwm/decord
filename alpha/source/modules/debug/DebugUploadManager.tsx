@@ -1,15 +1,15 @@
-// Module ID: 11124
-// Function ID: 11125
+// Module ID: 11290
+// Function ID: 11291
 // Name: DebugUploadManager
-// Dependencies: [5, 5179, 3, 17, 6008, 5741, 11125, 7, 11126, 11128, 1368, 9937, 11129, 11130, 11131, 11132, 2]
+// Dependencies: [5, 5151, 3, 17, 5980, 5713, 11291, 7, 11292, 11294, 1368, 9909, 11295, 11296, 11297, 11298, 2]
 // Exports: uploadDebugLogFiles
 
-// Module 11124 (DebugUploadManager)
+// Module 11290 (DebugUploadManager)
 import LoggerDefault from "Logger" /* 3 */;
 import LogAggregatorAll from "LogAggregator" /* 7 */;
 import react_native from "react-native" /* 17 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
 import size from "module_2" /* 2 */;
 
 let appFirstVisibleTimestamp, body, message;
@@ -45,7 +45,7 @@ let obj = function _uploadDebugLogFiles() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -104,7 +104,7 @@ let obj = function _uploadDebugLogFiles() {
           } else {
             c5 = 0;
             c7 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp33) {
           closure_4 = tmp33;
@@ -149,7 +149,7 @@ obj = function _uploadAppLogFiles() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         let tmp80;
@@ -308,7 +308,7 @@ obj = function _uploadAppLogFiles() {
               return obj13;
             }
             c7 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
           c5 = 3;
           appFirstVisibleTimestamp = closure_131_8;

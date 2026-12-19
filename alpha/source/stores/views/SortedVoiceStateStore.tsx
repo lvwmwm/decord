@@ -1,32 +1,32 @@
-// Module ID: 5524
-// Function ID: 5525
+// Module ID: 5496
+// Function ID: 5497
 // Name: SortedVoiceStateStore
-// Dependencies: [32, 5525, 1410, 502, 5179, 5240, 1391, 5519, 1071, 5527, 5255, 11, 1198, 12, 504, 5530, 572, 2]
+// Dependencies: [32, 5497, 1410, 502, 5151, 5212, 1391, 5491, 1071, 5499, 5227, 11, 1198, 12, 504, 5502, 572, 2]
 // Exports: getComparator, makeMemberAndComparator
 
-// Module 5524 (SortedVoiceStateStore)
+// Module 5496 (SortedVoiceStateStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
-import SecondaryIndexMap from "SecondaryIndexMap" /* 5255 */;
-import UserUtilsDefault from "UserUtils" /* 5527 */;
-import FavoritesUtils from "FavoritesUtils" /* 5530 */;
+import SecondaryIndexMap from "SecondaryIndexMap" /* 5227 */;
+import UserUtilsDefault from "UserUtils" /* 5499 */;
+import FavoritesUtils from "FavoritesUtils" /* 5502 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import FavoriteStore from "FavoriteStore" /* 5525 */;
+import FavoriteStore from "FavoriteStore" /* 5497 */;
 import UserRecord from "UserRecord" /* 1410 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import GuildMemberStore from "GuildMemberStore" /* 5240 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import GuildMemberStore from "GuildMemberStore" /* 5212 */;
 import UserStore from "UserStore" /* 1391 */;
-import VoiceStateStore from "VoiceStateStore" /* 5519 */;
+import VoiceStateStore from "VoiceStateStore" /* 5491 */;
 import size from "module_2" /* 2 */;
 
 let favoriteChannels, map, set, unknownChannels;
 
-const f91204 = (voiceState) => {
+const f91100 = (voiceState) => {
   let items1;
   const channelId = voiceState.voiceState.channelId;
   if (null != channelId) {
@@ -37,7 +37,7 @@ const f91204 = (voiceState) => {
   }
   return items1;
 };
-const f91205 = (comparator) => comparator.comparator;
+const f91101 = (comparator) => comparator.comparator;
 function getVoiceStatesForGuild(guildId) {
   let tmp = closure_13[guildId];
   if (null == tmp) {
@@ -51,7 +51,7 @@ function getVoiceStatesForGuild(guildId) {
       const self3 = this;
       const self4 = this;
       set = new Set();
-      const secondaryIndexMap = new SecondaryIndexMap.SecondaryIndexMap(f91204, f91205);
+      const secondaryIndexMap = new SecondaryIndexMap.SecondaryIndexMap(f91100, f91101);
       merged[1] = secondaryIndexMap;
       merged.guildId = guildId;
       closure_13[guildId] = merged;
@@ -137,7 +137,7 @@ class SortedVoiceStates {
     const merged = Object.assign({ _pending: null, _voiceStates: null });
     merged[0] = new Set();
     new Set();
-    const secondaryIndexMap = new SecondaryIndexMap.SecondaryIndexMap(f91204, f91205);
+    const secondaryIndexMap = new SecondaryIndexMap.SecondaryIndexMap(f91100, f91101);
     merged[1] = secondaryIndexMap;
     merged.guildId = guildId;
     return merged;
@@ -346,7 +346,7 @@ class SortedVoiceStateStore extends Store {
             const self3 = this;
             const self4 = this;
             set = new Set();
-            const secondaryIndexMap = new allVoiceStates(closure_2_2[10]).SecondaryIndexMap(f91204, f91205);
+            const secondaryIndexMap = new allVoiceStates(closure_2_2[10]).SecondaryIndexMap(f91100, f91101);
             merged[1] = secondaryIndexMap;
             merged.guildId = tmp;
             closure_2_13[tmp] = merged;
@@ -467,7 +467,7 @@ class SortedVoiceStateStore extends Store {
           merged[0] = set;
           const self3 = this;
           const self4 = this;
-          const secondaryIndexMap = new SecondaryIndexMap.SecondaryIndexMap(f91204, f91205);
+          const secondaryIndexMap = new SecondaryIndexMap.SecondaryIndexMap(f91100, f91101);
           let tmp11 = secondaryIndexMap;
           merged[1] = secondaryIndexMap;
           merged.guildId = tmp4;
@@ -503,7 +503,7 @@ class SortedVoiceStateStore extends Store {
         const self3 = this;
         const self4 = this;
         set = new Set();
-        const secondaryIndexMap = new SecondaryIndexMap.SecondaryIndexMap(f91204, f91205);
+        const secondaryIndexMap = new SecondaryIndexMap.SecondaryIndexMap(f91100, f91101);
         merged[1] = secondaryIndexMap;
         merged.guildId = guildId;
         closure_13[guildId] = merged;
@@ -531,7 +531,7 @@ class SortedVoiceStateStore extends Store {
         const self3 = this;
         const self4 = this;
         set = new Set();
-        const secondaryIndexMap = new SecondaryIndexMap.SecondaryIndexMap(f91204, f91205);
+        const secondaryIndexMap = new SecondaryIndexMap.SecondaryIndexMap(f91100, f91101);
         merged[1] = secondaryIndexMap;
         merged.guildId = tmp;
         closure_13[tmp] = merged;
@@ -562,7 +562,7 @@ class SortedVoiceStateStore extends Store {
           const self3 = this;
           const self4 = this;
           set = new Set();
-          const secondaryIndexMap = new SecondaryIndexMap.SecondaryIndexMap(f91204, f91205);
+          const secondaryIndexMap = new SecondaryIndexMap.SecondaryIndexMap(f91100, f91101);
           merged[1] = secondaryIndexMap;
           merged.guildId = guildId;
           closure_13[guildId] = merged;
@@ -592,7 +592,7 @@ class SortedVoiceStateStore extends Store {
         const self3 = this;
         const self4 = this;
         set = new Set();
-        const secondaryIndexMap = new SecondaryIndexMap.SecondaryIndexMap(f91204, f91205);
+        const secondaryIndexMap = new SecondaryIndexMap.SecondaryIndexMap(f91100, f91101);
         merged[1] = secondaryIndexMap;
         merged.guildId = tmp;
         closure_13[tmp] = merged;
@@ -637,7 +637,7 @@ let obj = {
             const self3 = this;
             const self4 = this;
             set = new Set();
-            const secondaryIndexMap = new allVoiceStates(closure_2_2[10]).SecondaryIndexMap(f91204, f91205);
+            const secondaryIndexMap = new allVoiceStates(closure_2_2[10]).SecondaryIndexMap(f91100, f91101);
             merged[1] = secondaryIndexMap;
             merged.guildId = tmp;
             closure_2_13[tmp] = merged;
@@ -670,7 +670,7 @@ let obj = {
           const self3 = this;
           const self4 = this;
           set = new Set();
-          const secondaryIndexMap = new SecondaryIndexMap.SecondaryIndexMap(f91204, f91205);
+          const secondaryIndexMap = new SecondaryIndexMap.SecondaryIndexMap(f91100, f91101);
           merged[1] = secondaryIndexMap;
           merged.guildId = guildId;
           closure_13[guildId] = merged;
@@ -703,7 +703,7 @@ let obj = {
           const self3 = this;
           const self4 = this;
           set = new Set();
-          const secondaryIndexMap = new SecondaryIndexMap.SecondaryIndexMap(f91204, f91205);
+          const secondaryIndexMap = new SecondaryIndexMap.SecondaryIndexMap(f91100, f91101);
           merged[1] = secondaryIndexMap;
           merged.guildId = guildId;
           closure_1_13[guildId] = merged;
@@ -731,7 +731,7 @@ let obj = {
         const self3 = this;
         const self4 = this;
         set = new Set();
-        const secondaryIndexMap = new SecondaryIndexMap.SecondaryIndexMap(f91204, f91205);
+        const secondaryIndexMap = new SecondaryIndexMap.SecondaryIndexMap(f91100, f91101);
         merged[1] = secondaryIndexMap;
         merged.guildId = guildId;
         closure_13[guildId] = merged;

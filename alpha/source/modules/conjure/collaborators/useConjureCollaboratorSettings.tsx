@@ -1,22 +1,22 @@
-// Module ID: 19509
-// Function ID: 19510
+// Module ID: 19466
+// Function ID: 19467
 // Name: useConjureCollaboratorSettings
-// Dependencies: [32, 5, 19, 5234, 5481, 5482, 19399, 7912, 19394, 19404, 10957, 1114, 4462, 2]
+// Dependencies: [32, 5, 19, 5206, 5453, 5454, 10954, 7884, 10945, 10978, 10937, 1114, 4434, 2]
 // Exports: default
 
-// Module 19509 (useConjureCollaboratorSettings)
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5482 */;
+// Module 19466 (useConjureCollaboratorSettings)
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5454 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import GuildRoleStore from "GuildRoleStore" /* 5234 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5481 */;
+import GuildRoleStore from "GuildRoleStore" /* 5206 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5453 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, c1, c5, closure_3, closure_5, closure_6, closure_7, importDefault, map;
 
-const f120527 = (id) => id.id;
+const f120424 = (id) => id.id;
 function existingRoleIds(arr, arr2) {
   if (0 === arr2.length) {
     return arr;
@@ -24,7 +24,7 @@ function existingRoleIds(arr, arr2) {
     const _Set = Set;
     const self = this;
     const self2 = this;
-    new Set(arr2.map(f120527));
+    new Set(arr2.map(f120424));
     let found = arr.filter((item) => set.has(item));
     if (found.length === arr.length) {
       found = arr;
@@ -51,7 +51,7 @@ let obj = function _saveRoleChange() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -197,7 +197,7 @@ export default function useConjureCollaboratorSettings(arg0, guildId) {
       const _Set = Set;
       const self = this;
       const self2 = this;
-      set = new Set(arr2.map(f120527));
+      set = new Set(arr2.map(f120424));
       let found = arr.filter((item) => set.has(item));
       if (found.length === selectedRoleIds.length) {
         found = arr;
@@ -272,7 +272,7 @@ export default function useConjureCollaboratorSettings(arg0, guildId) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } else {
           let c3;
@@ -318,7 +318,7 @@ export default function useConjureCollaboratorSettings(arg0, guildId) {
               set.delete(closure_0);
               closure_1_18(false);
               c4 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "+95" };
             }
           } catch (tmp32) {
             closure_2 = tmp32;
@@ -380,7 +380,7 @@ export default function useConjureCollaboratorSettings(arg0, guildId) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } else {
           let c4;
@@ -450,7 +450,7 @@ export default function useConjureCollaboratorSettings(arg0, guildId) {
             set.delete(closure_0);
             closure_1_18(false);
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           } catch (tmp46) {
             closure_3 = tmp46;
             if (0 === c4) {

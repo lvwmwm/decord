@@ -1,34 +1,35 @@
-// Module ID: 17483
-// Function ID: 17484
+// Module ID: 17539
+// Function ID: 17540
 // Name: QuestDockHooks
-// Dependencies: [32, 19, 17484, 6201, 17486, 504, 17487, 17490, 11831, 17488, 17492, 1661, 10059, 1714, 17485, 1088, 6204, 9981, 9845, 9947, 17494, 9857, 5764, 17495, 2127, 1502, 9956, 9210, 5846, 575, 2]
-// Exports: useActionSheetPressHandler, useBountyPreviewImageUrl, useIsQuestDockExpanded, useQuestDockAppThemedBackgroundColor, useQuestDockDismissalReset, useQuestDockExpandHandler, useQuestDockExternalOffset, useQuestDockModeAnimatedReaction
+// Dependencies: [32, 19, 17540, 6173, 17542, 504, 17543, 17546, 11985, 17544, 17548, 1661, 10031, 1714, 17541, 1088, 6176, 9953, 9817, 9919, 17550, 9829, 5736, 17551, 2127, 5820, 1502, 9928, 9182, 5818, 575, 2]
+// Exports: useActionSheetPressHandlerWithFocus, useBountyPreviewImageUrl, useIsQuestDockExpanded, useQuestDockAppThemedBackgroundColor, useQuestDockDismissalReset, useQuestDockExpandHandler, useQuestDockExternalOffset, useQuestDockModeAnimatedReaction
 
-// Module 17483 (QuestDockHooks)
+// Module 17539 (QuestDockHooks)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
 import _mod1661 from "module_1661" /* 1661 */;
 import asyncRequire from "asyncRequire" /* 2127 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
-import useToken from "useToken" /* 5846 */;
-import QuestTypes from "QuestTypes" /* 6204 */;
-import ClientThemesOverrides from "ClientThemesOverrides" /* 9210 */;
-import captureAdUserAction2 from "captureAdUserAction" /* 9845 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9857 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9947 */;
-import AssetUtils from "AssetUtils" /* 9956 */;
-import useSafeAreaInsetsSharedValueDefault from "useSafeAreaInsetsSharedValue" /* 11831 */;
-import QuestDockGestureContext from "QuestDockGestureContext" /* 17487 */;
-import useYouBarMargins from "useYouBarMargins" /* 17488 */;
-import QuestDockExternalCoordinationContext from "QuestDockExternalCoordinationContext" /* 17490 */;
-import useYouBarTotalHeight from "useYouBarTotalHeight" /* 17492 */;
-import AdCreativeUtils from "AdCreativeUtils" /* 17494 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
+import useToken from "useToken" /* 5818 */;
+import react_native from "react-native" /* 5820 */;
+import QuestTypes from "QuestTypes" /* 6176 */;
+import ClientThemesOverrides from "ClientThemesOverrides" /* 9182 */;
+import captureAdUserAction2 from "captureAdUserAction" /* 9817 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9829 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9919 */;
+import AssetUtils from "AssetUtils" /* 9928 */;
+import useSafeAreaInsetsSharedValueDefault from "useSafeAreaInsetsSharedValue" /* 11985 */;
+import QuestDockGestureContext from "QuestDockGestureContext" /* 17543 */;
+import useYouBarMargins from "useYouBarMargins" /* 17544 */;
+import QuestDockExternalCoordinationContext from "QuestDockExternalCoordinationContext" /* 17546 */;
+import useYouBarTotalHeight from "useYouBarTotalHeight" /* 17548 */;
+import AdCreativeUtils from "AdCreativeUtils" /* 17550 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import QuestDockStore from "QuestDockStore" /* 17484 */;
-import QuestConstants from "QuestConstants" /* 6201 */;
-import QuestDockConstants from "QuestDockConstants" /* 17486 */;
+import QuestDockStore from "QuestDockStore" /* 17540 */;
+import QuestConstants from "QuestConstants" /* 6173 */;
+import QuestDockConstants from "QuestDockConstants" /* 17542 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -44,8 +45,42 @@ let metroRequire;
 let tmp;
 let unpackModuleId;
 const _mod1714 = tmp(1714);
-const cheapWorkletShallowEqual = tmp(10059);
-const QuestDockUtils = tmp(17485);
+const cheapWorkletShallowEqual = tmp(10031);
+const QuestDockUtils = tmp(17541);
+function useActionSheetPressHandler(bountyCreative, stack, arg2) {
+  let creative;
+  _require = bountyCreative;
+  let closure_1 = stack;
+  let obj = arg2;
+  if (arg2 === undefined) {
+    obj = {};
+  }
+  let QUEST_BAR_MOBILE = obj.surfaceId;
+  if (QUEST_BAR_MOBILE === undefined) {
+    let tmp = _require;
+    QUEST_BAR_MOBILE = require("QuestTypes").QuestContent.QUEST_BAR_MOBILE;
+  }
+  let QUEST_BAR_MOBILE2 = obj.sourceQuestContent;
+  if (QUEST_BAR_MOBILE2 === undefined) {
+    QUEST_BAR_MOBILE2 = require("QuestTypes").QuestContent.QUEST_BAR_MOBILE;
+  }
+  const onClose = obj.onClose;
+  const onNavigateAway = obj.onNavigateAway;
+  let obj2 = require("ContentImpressionTrackerHooks");
+  const questImpressionId = obj2.useQuestImpressionId();
+  const items = [bountyCreative, questImpressionId, stack, QUEST_BAR_MOBILE, QUEST_BAR_MOBILE2, onClose, onNavigateAway];
+  return onClose.useCallback(() => {
+    const tmp = captureAdUserAction2;
+    const captureAdUserAction = tmp.captureAdUserAction;
+    const obj = { type: captureAdUserActionTypes.AdUserActionType.CLICK_INTERNAL, questContentCTA: AnalyticsTypes.QuestContentCTA.OPEN_CONTEXT_MENU, surfaceId: QUEST_BAR_MOBILE, sourceQuestContent: QUEST_BAR_MOBILE2, impressionId: questImpressionId };
+    const obj2 = AdCreativeUtils;
+    const merged = Object.assign(obj2.getCreativeAnalyticsParams(creative));
+    captureAdUserAction(obj);
+    const obj3 = ActionSheetActionCreatorsDefault;
+    const obj4 = { creative, impressionId: questImpressionId, onClose, onNavigateAway };
+    obj3.openLazy(asyncRequire(17551, dependencyMap.paths), "QuestDockContextMenuActionSheet", obj4, stack);
+  }, items);
+}
 ({ DEFAULT_PORTRAIT_ASPECT_RATIO: metroRequire, QuestDockMode: metroImportDefault } = QuestConstants);
 ({ QUEST_DOCK_CLOSED_HEIGHT: metroImportAll, QUEST_DOCK_COLLAPSED_HEIGHT: c9, QUEST_DOCK_EXTERNAL_OFFSET_CLOSED: c10, QUEST_DOCK_EXTERNAL_OFFSET_COLLAPSED_WITH_YOU_BAR: unpackModuleId, QUEST_DOCK_EXTERNAL_OFFSET_EXPANDED_WITH_YOU_BAR: closure_12, QUEST_DOCK_VERTICAL_EDGE_GUTTER_EXPANDED: map1 } = QuestDockConstants);
 let closure_14 = { code: "(function QuestDockHooksTsx1(){let[restingQuestDockMode,minExpandedContentHeight,windowDimensions,safeArea,youBarHorizontalMargin]=this.__closure;return{restingQuestDockMode:restingQuestDockMode.get(),minExpandedContentHeight:minExpandedContentHeight.get(),windowWidth:windowDimensions.get().width,windowHeight:windowDimensions.get().height,safeArea:safeArea.get(),youBarHorizontalMargin:youBarHorizontalMargin};})" };
@@ -334,37 +369,24 @@ export function useQuestDockDismissalReset(autoCloseEnabled) {
     };
   }, items);
 }
-export function useActionSheetPressHandler(questCreative, stack, arg2) {
-  let creative;
-  _require = questCreative;
-  let closure_1 = stack;
+export { useActionSheetPressHandler };
+export function useActionSheetPressHandlerWithFocus(questCreative, stack, arg2) {
+  let obj3;
   let obj = arg2;
   if (arg2 === undefined) {
     obj = {};
   }
-  let QUEST_BAR_MOBILE = obj.surfaceId;
-  if (QUEST_BAR_MOBILE === undefined) {
-    let tmp = _require;
-    QUEST_BAR_MOBILE = require("QuestTypes").QuestContent.QUEST_BAR_MOBILE;
-  }
-  let QUEST_BAR_MOBILE2 = obj.sourceQuestContent;
-  if (QUEST_BAR_MOBILE2 === undefined) {
-    QUEST_BAR_MOBILE2 = require("QuestTypes").QuestContent.QUEST_BAR_MOBILE;
-  }
-  let obj2 = require("ContentImpressionTrackerHooks");
-  const questImpressionId = obj2.useQuestImpressionId();
-  const items = [questCreative, questImpressionId, stack, QUEST_BAR_MOBILE, QUEST_BAR_MOBILE2];
-  return questImpressionId.useCallback(() => {
-    const tmp = captureAdUserAction2;
-    const captureAdUserAction = tmp.captureAdUserAction;
-    const obj = { type: captureAdUserActionTypes.AdUserActionType.CLICK_INTERNAL, questContentCTA: AnalyticsTypes.QuestContentCTA.OPEN_CONTEXT_MENU, surfaceId: QUEST_BAR_MOBILE, sourceQuestContent: QUEST_BAR_MOBILE2, impressionId: questImpressionId };
-    const obj2 = AdCreativeUtils;
-    const merged = Object.assign(obj2.getCreativeAnalyticsParams(creative));
-    captureAdUserAction(obj);
-    const obj3 = ActionSheetActionCreatorsDefault;
-    const obj4 = { creative, impressionId: questImpressionId };
-    obj3.openLazy(asyncRequire(17495, dependencyMap.paths), "QuestDockContextMenuActionSheet", obj4, stack);
-  }, items);
+  const ref = react.useRef(null);
+  let obj2 = { onPress: useActionSheetPressHandler(questCreative, stack, obj3), menuButtonRef: ref };
+  obj3 = {
+    onClose: react.useCallback(() => {
+      const obj = react_native;
+      const obj2 = { ref, delay: 300 };
+      const result = obj.setAccessibilityFocus(obj2);
+    }, [])
+  };
+  const merged = Object.assign(obj);
+  return obj2;
 }
 export function useQuestDockExpandHandler(questDockCreative) {
   _require = questDockCreative;

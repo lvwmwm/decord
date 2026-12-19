@@ -1,22 +1,22 @@
-// Module ID: 10956
-// Function ID: 10957
+// Module ID: 10936
+// Function ID: 10937
 // Name: ConjurePublishActionCreators
-// Dependencies: [5, 7913, 5508, 1391, 5481, 7925, 1071, 7982, 1288, 7912, 572, 7963, 5419, 10957, 5482, 7948, 7945, 10958, 7994, 7946, 2]
+// Dependencies: [5, 7885, 5480, 1391, 5453, 7897, 1071, 7954, 1288, 7884, 572, 7935, 5391, 10937, 5454, 7920, 7917, 10938, 7966, 7918, 2]
 // Exports: refreshPreviewApplication, refreshPublishedProject, trackPublishFailed, unpublishLiveApp
 
-// Module 10956 (ConjurePublishActionCreators)
+// Module 10936 (ConjurePublishActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7912 */;
-import ApplicationWidgetConfigActions from "ApplicationWidgetConfigActions" /* 7945 */;
-import UserApplicationIdentityActionCreatorsDefault from "UserApplicationIdentityActionCreators" /* 7946 */;
-import ConjureAnalytics from "ConjureAnalytics" /* 7982 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7884 */;
+import ApplicationWidgetConfigActions from "ApplicationWidgetConfigActions" /* 7917 */;
+import UserApplicationIdentityActionCreatorsDefault from "UserApplicationIdentityActionCreators" /* 7918 */;
+import ConjureAnalytics from "ConjureAnalytics" /* 7954 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7913 */;
-import FramesStore from "FramesStore" /* 5508 */;
+import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7885 */;
+import FramesStore from "FramesStore" /* 5480 */;
 import UserStore from "UserStore" /* 1391 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5481 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7925 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5453 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7897 */;
 import size from "module_2" /* 2 */;
 
 let also_remove_preview_bot, closure_4, delete_channels;
@@ -44,7 +44,7 @@ let obj = function _unpublishProject() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -138,7 +138,7 @@ obj = function _unpublishLiveApp() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -243,7 +243,7 @@ obj = function _refreshPublishedProject() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -419,7 +419,7 @@ obj = function _refreshPublishedProject() {
               return obj;
             }
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp95) {
           c6 = 3;
@@ -454,7 +454,7 @@ obj = function _refreshPublishedApplication() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -514,7 +514,7 @@ obj = function _refreshPublishedApplication() {
               refreshUserApplicationIdentities(id);
             }
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp28) {
           c6 = 3;
@@ -539,7 +539,7 @@ obj = function _refreshUserApplicationIdentities() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c3;
@@ -576,7 +576,7 @@ obj = function _refreshUserApplicationIdentities() {
             c3 = 0;
           }
           c1 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp7) {
         if (0 === c3) {

@@ -1,10 +1,10 @@
-// Module ID: 7767
-// Function ID: 7768
+// Module ID: 7739
+// Function ID: 7740
 // Name: useAuthorizationApp
-// Dependencies: [19, 2173, 2150, 1367, 2125, 7768, 2]
+// Dependencies: [19, 2173, 2150, 1367, 2125, 7740, 2]
 // Exports: getAuthorizationApp, useAuthorizationApp
 
-// Module 7767 (useAuthorizationApp)
+// Module 7739 (useAuthorizationApp)
 import ApplicationConstants from "ApplicationConstants" /* 1367 */;
 import react from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;

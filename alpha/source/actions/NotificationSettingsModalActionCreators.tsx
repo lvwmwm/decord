@@ -1,20 +1,20 @@
-// Module ID: 7716
-// Function ID: 7717
+// Module ID: 7688
+// Function ID: 7689
 // Name: NotificationSettingsModalActionCreators
-// Dependencies: [5, 6195, 1071, 5272, 1081, 572, 7711, 7713, 5334, 1114, 11, 1409, 1288, 2]
+// Dependencies: [5, 6167, 1071, 5244, 1081, 572, 7683, 7685, 5306, 1114, 11, 1409, 1288, 2]
 
-// Module 7716 (NotificationSettingsModalActionCreators)
+// Module 7688 (NotificationSettingsModalActionCreators)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import intl2 from "intl" /* 1114 */;
-import NotificationConstants from "NotificationConstants" /* 5272 */;
-import shared from "shared" /* 5334 */;
-import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7711 */;
-import UserGuildSettingsManagerDefault from "UserGuildSettingsManager" /* 7713 */;
+import NotificationConstants from "NotificationConstants" /* 5244 */;
+import shared from "shared" /* 5306 */;
+import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7683 */;
+import UserGuildSettingsManagerDefault from "UserGuildSettingsManager" /* 7685 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6195 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6167 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -59,7 +59,7 @@ let obj = {
       tmp12 = isMutedResult !== currentGuildSettings.guild_is_muted;
     }
     if (tmp12) {
-      const AccessibilityAnnouncer = tmp(5334).AccessibilityAnnouncer;
+      const AccessibilityAnnouncer = tmp(5306).AccessibilityAnnouncer;
       const announce = AccessibilityAnnouncer.announce;
       const intl = tmp(1114).intl;
       const string = intl.string;
@@ -209,7 +209,7 @@ let obj = {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -264,7 +264,7 @@ let obj = {
             return obj;
           } else {
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp10) {
           c3 = 3;

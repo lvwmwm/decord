@@ -1,9 +1,9 @@
-// Module ID: 7969
-// Function ID: 7970
+// Module ID: 7941
+// Function ID: 7942
 // Name: ConjureActiveUsersStore
 // Dependencies: [504, 572, 2]
 
-// Module 7969 (ConjureActiveUsersStore)
+// Module 7941 (ConjureActiveUsersStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

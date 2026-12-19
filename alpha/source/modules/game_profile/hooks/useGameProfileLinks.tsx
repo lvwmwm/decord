@@ -1,12 +1,12 @@
-// Module ID: 9701
-// Function ID: 9702
+// Module ID: 9673
+// Function ID: 9674
 // Name: useGameProfileLinks
-// Dependencies: [19, 9521, 9571, 1258, 2]
+// Dependencies: [19, 9493, 9543, 1258, 2]
 // Exports: useGameProfileLinks
 
-// Module 9701 (useGameProfileLinks)
+// Module 9673 (useGameProfileLinks)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import GameProfileMobileStoreLinkUtils from "GameProfileMobileStoreLinkUtils" /* 9571 */;
+import GameProfileMobileStoreLinkUtils from "GameProfileMobileStoreLinkUtils" /* 9543 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

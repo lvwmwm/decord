@@ -1,12 +1,12 @@
-// Module ID: 5874
-// Function ID: 5875
+// Module ID: 5846
+// Function ID: 5847
 // Name: ButtonConstants
-// Dependencies: [5871, 575, 2]
+// Dependencies: [5843, 575, 2]
 // Exports: getButtonBorderRadius, getButtonDefaultTextVariant, getButtonPadding
 
-// Module 5874 (ButtonConstants)
+// Module 5846 (ButtonConstants)
 import nativeDefault from "native" /* 575 */;
-import Icon_mod from "Icon" /* 5871 */;
+import Icon_mod from "Icon" /* 5843 */;
 import size from "module_2" /* 2 */;
 
 let Icon;

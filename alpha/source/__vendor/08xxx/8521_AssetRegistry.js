@@ -1,0 +1,10 @@
+// Module ID: 8521
+// Function ID: 8522
+// Name: AssetRegistry
+// Dependencies: [1120]
+
+// Module 8521 (AssetRegistry)
+import AssetRegistry from "AssetRegistry" /* 1120 */;
+
+
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/icons", width: 16, height: 16, scales: [2, 3], hash: "445749ea99157bd052a776485d7013c1", name: "ic_archived_thread_embed_16px", type: "png" });

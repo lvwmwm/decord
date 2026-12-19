@@ -1,17 +1,17 @@
-// Module ID: 10932
-// Function ID: 10933
+// Module ID: 10905
+// Function ID: 10906
 // Name: ConjureRemix
-// Dependencies: [5, 5191, 7964, 5482, 7832, 572, 1114, 4462, 10933, 7922, 10934, 7912, 7920, 2]
+// Dependencies: [5, 5163, 7936, 5454, 7804, 572, 1114, 4434, 10906, 7894, 10907, 7884, 7892, 2]
 // Exports: conjureCopyChangesType, createConjureRemix, isConjureRemixCreating, isValidCopyName
 
-// Module 10932 (ConjureRemix)
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5482 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7912 */;
-import ConjureCreateErrors from "ConjureCreateErrors" /* 7920 */;
-import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7922 */;
+// Module 10905 (ConjureRemix)
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5454 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7884 */;
+import ConjureCreateErrors from "ConjureCreateErrors" /* 7892 */;
+import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7894 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildStore from "GuildStore" /* 5191 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7964 */;
+import GuildStore from "GuildStore" /* 5163 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7936 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 
@@ -135,7 +135,7 @@ function startRemix(id, guildId, arg2, onReserved) {
   };
   let tmp = _require;
   const intl = require("intl").intl;
-  const stringResult = intl.string(copy(4462).Cn8H0Y);
+  const stringResult = intl.string(copy(4434).Cn8H0Y);
   let c6 = stringResult;
   map = stringResult;
   let c8 = null;
@@ -148,7 +148,7 @@ function startRemix(id, guildId, arg2, onReserved) {
     const guild = onReserved.getGuild(guildId);
     let tmp7 = null;
     if (null != guild) {
-      let tmpResult = tmp(7832);
+      let tmpResult = tmp(7804);
       tmp7 = null;
       if (tmpResult.canStartConjureProject(guild, "ConjureRemix")) {
         tmp7 = guildId;
@@ -157,7 +157,7 @@ function startRemix(id, guildId, arg2, onReserved) {
     tmp4 = tmp7;
   }
   closure_12 = tmp4;
-  const tmpResult3 = tmp(10934);
+  const tmpResult3 = tmp(10907);
   nonce = tmpResult3.createNonce();
   let result = map.set(nonce, (projectId, ws_ticket) => {
     map.delete(nonce);
@@ -180,8 +180,8 @@ function startRemix(id, guildId, arg2, onReserved) {
     }
   });
   value = { name, remix_source_project_id: id.id, remix_share_ticket: shareTicket, remix_copy: copy, nonce };
-  const createRemix = tmp(7912).createRemix;
-  tmp(7912);
+  const createRemix = tmp(7884).createRemix;
+  tmp(7884);
   if (null != tmp4) {
     let obj2 = { guild_id: tmp4 };
     obj3 = obj2;
@@ -304,7 +304,7 @@ export function createConjureRemix(project, arg1, shareTicket) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         let c6;

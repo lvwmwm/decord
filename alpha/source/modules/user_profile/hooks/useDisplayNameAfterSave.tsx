@@ -1,14 +1,14 @@
-// Module ID: 16875
-// Function ID: 16876
+// Module ID: 16931
+// Function ID: 16932
 // Name: useDisplayNameAfterSave
-// Dependencies: [19, 5240, 8817, 5527, 504, 2]
+// Dependencies: [19, 5212, 8789, 5499, 504, 2]
 // Exports: useDisplayNameAfterSave
 
-// Module 16875 (useDisplayNameAfterSave)
-import UserUtilsDefault from "UserUtils" /* 5527 */;
+// Module 16931 (useDisplayNameAfterSave)
+import UserUtilsDefault from "UserUtils" /* 5499 */;
 import react from "react" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5240 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8817 */;
+import GuildMemberStore from "GuildMemberStore" /* 5212 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8789 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

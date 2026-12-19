@@ -1,14 +1,14 @@
-// Module ID: 11009
-// Function ID: 11010
+// Module ID: 11177
+// Function ID: 11178
 // Name: PinIcon
-// Dependencies: [19, 21, 575, 6050, 11010, 2]
+// Dependencies: [19, 21, 575, 6022, 11178, 2]
 // Exports: PinIcon
 
-// Module 11009 (PinIcon)
+// Module 11177 (PinIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6050 */;
-import AssetRegistry from "AssetRegistry" /* 11010 */;
+import BaseIconImage2 from "BaseIconImage" /* 6022 */;
+import AssetRegistry from "AssetRegistry" /* 11178 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

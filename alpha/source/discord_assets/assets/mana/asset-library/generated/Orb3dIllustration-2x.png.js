@@ -1,8 +1,8 @@
-// Module ID: 14234
-// Function ID: 14235
+// Module ID: 14302
+// Function ID: 14303
 // Dependencies: [2]
 
-// Module 14234
+// Module 14302
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/Orb3dIllustration-2x.png.js");

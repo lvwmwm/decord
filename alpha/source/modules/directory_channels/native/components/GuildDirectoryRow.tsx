@@ -1,22 +1,22 @@
-// Module ID: 13543
-// Function ID: 13544
+// Module ID: 13614
+// Function ID: 13615
 // Name: GuildDirectoryRow
-// Dependencies: [5, 32, 19, 17, 5179, 5191, 1071, 21, 5327, 575, 504, 7722, 9116, 6730, 10845, 1198, 6734, 1418, 1114, 6954, 6803, 5200, 5855, 13521, 5869, 2]
+// Dependencies: [5, 32, 19, 17, 5151, 5163, 1071, 21, 5299, 575, 504, 7694, 9088, 6702, 10818, 1198, 6706, 1418, 1114, 6926, 6775, 5172, 5827, 13592, 5841, 2]
 
-// Module 13543 (GuildDirectoryRow)
+// Module 13614 (GuildDirectoryRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
-import GuildIconDefault from "GuildIcon" /* 6803 */;
-import GuildDirectoryMoreMenuDefault from "GuildDirectoryMoreMenu" /* 13521 */;
+import GuildIconDefault from "GuildIcon" /* 6775 */;
+import GuildDirectoryMoreMenuDefault from "GuildDirectoryMoreMenu" /* 13592 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import GuildStore from "GuildStore" /* 5191 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import GuildStore from "GuildStore" /* 5163 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
 
 let c4, c5, dependencyMap, importDefault, ref;
@@ -72,7 +72,7 @@ const memoResult = react.memo(function GuildDirectoryRow(entry) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         let c3;
@@ -148,7 +148,7 @@ const memoResult = react.memo(function GuildDirectoryRow(entry) {
                   closure_129_3(false);
                 }
                 c5 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "+95" };
               } else {
                 let guildId;
                 const setHubProgressActionComplete = closure_0(ref[14]).setHubProgressActionComplete;
@@ -166,7 +166,7 @@ const memoResult = react.memo(function GuildDirectoryRow(entry) {
               closure_129_3(false);
             }
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp64) {
           ref = tmp64;
@@ -192,7 +192,7 @@ const memoResult = react.memo(function GuildDirectoryRow(entry) {
   const tmp4 = null != obj.useStateFromStores(items, () => GuildStore.getGuild(entry.guildId));
   importDefault = tmp4;
   dependencyMap = react.useRef(0);
-  let obj2 = entry(7722);
+  let obj2 = entry(7694);
   const items1 = [entry.guildId];
   const tmp5 = obj(obj2.useRecyclingState(false, items1, () => {
     ref.current = ref.current + 1;
@@ -212,17 +212,17 @@ const memoResult = react.memo(function GuildDirectoryRow(entry) {
   obj6 = { style: tmp.guildWrapper, children: items8 };
   let obj7 = { style: tmp.headerContainer, children: items7 };
   let obj8 = { style: tmp.titleContainer, children: items2 };
-  const Card = tmp2(6954).Card;
+  const Card = tmp2(6926).Card;
   let obj9 = { style: tmp.guildIcon, icon: guildIconURL, guild: result, selected: false };
   result = undefined;
   const tmp7Result = GuildIconDefault;
   if (null == guildIconURL) {
-    const tmp2Result = entry(5200);
+    const tmp2Result = entry(5172);
     result = tmp2Result.fromGuildDirectoryEntry(entry);
   }
   items2 = [closure_10(tmp7Result, obj9), ];
   let obj10 = { style: tmp.guildInfoContainer, children: items3 };
-  items3 = [closure_10(tmp2(5855).Text, { variant: "body-md/semibold", color: "mobile-text-heading-primary", lineClamp: 1, children: name }), ];
+  items3 = [closure_10(tmp2(5827).Text, { variant: "body-md/semibold", color: "mobile-text-heading-primary", lineClamp: 1, children: name }), ];
   let tmp11Result = null;
   const obj11 = { style: tmp.memberInfo, children: items5 };
   if (null != approximatePresenceCount) {
@@ -230,7 +230,7 @@ const memoResult = react.memo(function GuildDirectoryRow(entry) {
     const obj13 = { style: tmp.dotOnline };
     items4 = [closure_10(tmp12, obj13), ];
     const obj14 = { variant: "body-xs/medium", color: "text-default", children: intl3.format(entry(1114).t["LC+S+m"], obj15) };
-    const Text = tmp2(5855).Text;
+    const Text = tmp2(5827).Text;
     intl3 = tmp2(1114).intl;
     obj15 = { membersOnline: approximatePresenceCount };
     items4[1] = closure_10(Text, obj14);
@@ -243,7 +243,7 @@ const memoResult = react.memo(function GuildDirectoryRow(entry) {
     const obj17 = { style: tmp.dotOffline };
     items6 = [closure_10(tmp12, obj17), ];
     const obj18 = { variant: "body-xs/medium", color: "text-default", children: intl4.format(entry(1114).t.zRl6XR, obj19) };
-    const Text2 = tmp2(5855).Text;
+    const Text2 = tmp2(5827).Text;
     intl4 = tmp2(1114).intl;
     obj19 = { count: approximateMemberCount };
     items6[1] = closure_10(Text2, obj18);
@@ -262,7 +262,7 @@ const memoResult = react.memo(function GuildDirectoryRow(entry) {
   }
   if (tmp10Result) {
     const obj21 = { lineClamp: 3, style: tmp.guildDescription, variant: "body-sm/medium", color: "text-default", children: description };
-    tmp10Result = tmp10(tmp2(5855).Text, obj21);
+    tmp10Result = tmp10(tmp2(5827).Text, obj21);
   }
   items8[1] = tmp10Result;
   const obj22 = { style: tmp.flex };
@@ -276,7 +276,7 @@ const memoResult = react.memo(function GuildDirectoryRow(entry) {
     text: stringResult
   };
   str2 = "active";
-  const Button = tmp2(5869).Button;
+  const Button = tmp2(5841).Button;
   if (tmp4) {
     str2 = "secondary";
   }

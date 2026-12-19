@@ -1,11 +1,11 @@
-// Module ID: 13094
-// Function ID: 13095
+// Module ID: 13166
+// Function ID: 13167
 // Name: useCheckpointCharacterTextureManager
-// Dependencies: [5, 19, 5369, 2]
+// Dependencies: [5, 19, 5341, 2]
 // Exports: useCheckpointCharacterTextureManager
 
-// Module 13094 (useCheckpointCharacterTextureManager)
-import DataBindByName from "DataBindByName" /* 5369 */;
+// Module 13166 (useCheckpointCharacterTextureManager)
+import DataBindByName from "DataBindByName" /* 5341 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

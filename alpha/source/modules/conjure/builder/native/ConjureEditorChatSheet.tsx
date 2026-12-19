@@ -1,26 +1,26 @@
-// Module ID: 19503
-// Function ID: 19504
+// Module ID: 19460
+// Function ID: 19461
 // Name: ConjureEditorChatSheet
-// Dependencies: [32, 19, 17, 21, 5327, 575, 7089, 5921, 9211, 1636, 1502, 5846, 1661, 5866, 7119, 1714, 5872, 10728, 5855, 1114, 4462, 19504, 19506, 7753, 2]
+// Dependencies: [32, 19, 17, 21, 5299, 575, 7061, 5893, 9183, 1636, 1502, 5818, 1661, 5838, 7091, 1714, 5844, 10701, 5827, 1114, 4434, 19461, 19463, 7725, 2]
 // Exports: default
 
-// Module 19503 (ConjureEditorChatSheet)
+// Module 19460 (ConjureEditorChatSheet)
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
 import _mod1661 from "module_1661" /* 1661 */;
 import _mod1714 from "module_1714" /* 1714 */;
-import useToken from "useToken" /* 5846 */;
-import spring_spring from "spring/spring" /* 5866 */;
-import useKeyboardIsOpen from "useKeyboardIsOpen" /* 7089 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7119 */;
-import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7753 */;
-import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9211 */;
+import useToken from "useToken" /* 5818 */;
+import spring_spring from "spring/spring" /* 5838 */;
+import useKeyboardIsOpen from "useKeyboardIsOpen" /* 7061 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7091 */;
+import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7725 */;
+import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9183 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -35,11 +35,11 @@ let rect;
 let tmp;
 let tmp2;
 const _modDef1661 = tmp2(1661);
-const _modDef4462 = tmp2(4462);
-const ChatInputUtils = tmp(5921);
-const ThemedGradientDefault = tmp2(10728);
-const ConjureActiveUsersFacepileDefault = tmp2(19504);
-const ConjureInviteButtonDefault = tmp2(19506);
+const _modDef4434 = tmp2(4434);
+const ChatInputUtils = tmp(5893);
+const ThemedGradientDefault = tmp2(10701);
+const ConjureActiveUsersFacepileDefault = tmp2(19461);
+const ConjureInviteButtonDefault = tmp2(19463);
 function dismissKeyboardIfOpen() {
   const obj = useKeyboardIsOpen;
   if (obj.getKeyboardIsOpen()) {
@@ -593,7 +593,7 @@ export default function ConjureEditorChatSheet(onRestingHeightChange) {
   ConjureEditorChatSheetTsx14.__closure = items28;
   ConjureEditorChatSheetTsx14.__workletHash = 10431620919230;
   ConjureEditorChatSheetTsx14.__initData = tmp99;
-  const items29 = [closure_28, sharedValue, 800, progress, 0.2, tmp14(5866).withSpring, tmp14(5872).springStandard, tmp14(1714).scheduleOnRN, onOpen, onClose];
+  const items29 = [closure_28, sharedValue, 800, progress, 0.2, tmp14(5838).withSpring, tmp14(5844).springStandard, tmp14(1714).scheduleOnRN, onOpen, onClose];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -679,7 +679,7 @@ export default function ConjureEditorChatSheet(onRestingHeightChange) {
   if (!docked) {
     const obj9 = { gesture: panGesture, children: React4(View, obj10) };
     obj10 = { style: tmp.overlay, children: items37 };
-    const GestureDetector = tmp14(7119).GestureDetector;
+    const GestureDetector = tmp14(7091).GestureDetector;
     const obj11 = { style: animatedStyle5 };
     items37 = [metroImportAll(_modDef1661.View, obj11), , ];
     const obj12 = { style: items38, children: items40 };
@@ -709,8 +709,8 @@ export default function ConjureEditorChatSheet(onRestingHeightChange) {
       str7 = "auto";
     }
     obj15 = { style: tmp.header, children: items42 };
-    const obj16 = { variant: "body-md/semibold", color: "text-default", accessibilityRole: "header", style: tmp.title, children: intl.string(_modDef4462.ottGOH) };
-    const Text = tmp14(5855).Text;
+    const obj16 = { variant: "body-md/semibold", color: "text-default", accessibilityRole: "header", style: tmp.title, children: intl.string(_modDef4434.ottGOH) };
+    const Text = tmp14(5827).Text;
     intl = tmp14(1114).intl;
     items42 = [metroImportAll(Text, obj16), , ];
     const obj17 = { projectId, guildId };

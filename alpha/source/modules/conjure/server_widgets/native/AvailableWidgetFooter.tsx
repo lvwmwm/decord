@@ -1,26 +1,26 @@
-// Module ID: 16163
-// Function ID: 16164
+// Module ID: 16220
+// Function ID: 16221
 // Name: AvailableWidgetFooter
-// Dependencies: [19, 17, 5328, 5258, 5240, 7814, 21, 5327, 575, 504, 8573, 5855, 5907, 1114, 4462, 5527, 6051, 1418, 9116, 5764, 5869, 2]
+// Dependencies: [19, 17, 5300, 5230, 5212, 7786, 21, 5299, 575, 504, 8545, 5827, 5879, 1114, 4434, 5499, 6023, 1418, 9088, 5736, 5841, 2]
 // Exports: ServerWidgetAttribution, default
 
-// Module 16163 (AvailableWidgetFooter)
+// Module 16220 (AvailableWidgetFooter)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
-import _modDef4462 from "module_4462" /* 4462 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import components_Button_Button from "components/Button/Button" /* 5869 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5907 */;
-import Constants from "Constants" /* 7814 */;
-import transitionToGuild from "transitionToGuild" /* 9116 */;
+import _modDef4434 from "module_4434" /* 4434 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import components_Button_Button from "components/Button/Button" /* 5841 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5879 */;
+import Constants from "Constants" /* 7786 */;
+import transitionToGuild from "transitionToGuild" /* 9088 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5328 */;
-import GuildChannelStore from "GuildChannelStore" /* 5258 */;
-import GuildMemberStore from "GuildMemberStore" /* 5240 */;
+import AccessibilityStore from "AccessibilityStore" /* 5300 */;
+import GuildChannelStore from "GuildChannelStore" /* 5230 */;
+import GuildMemberStore from "GuildMemberStore" /* 5212 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -62,13 +62,13 @@ function CreatorLine(creator) {
   }
   dependencyMap = tmp4(tmp5);
   let colorStrings;
-  const useProcessColorStringsArray = tmp(8573).useProcessColorStringsArray;
-  const tmpResult = tmp(8573);
+  const useProcessColorStringsArray = tmp(8545).useProcessColorStringsArray;
+  const tmpResult = tmp(8545);
   if (member != null) {
     colorStrings = member.colorStrings;
   }
   processColorStringsArray = useProcessColorStringsArray(colorStrings);
-  const tmpResult3 = tmp(8573);
+  const tmpResult3 = tmp(8545);
   roleStyle = tmpResult3.useIsRoleStyleAndRoleColorsEligibleForERC(guildId, creator.id, stateFromStores, processColorStringsArray);
   const obj2 = {
     variant: "body-sm/normal",
@@ -89,17 +89,17 @@ function CreatorLine(creator) {
     },
     children: format(v9Gdk53, obj3)
   };
-  let Text = tmp(5855).Text;
+  let Text = tmp(5827).Text;
   const intl = tmp(1114).intl;
   format = intl.format;
   let nick;
-  v9Gdk53 = guildId(4462)["9Gdk53"];
+  v9Gdk53 = guildId(4434)["9Gdk53"];
   const tmp10 = closure_7;
   if (member != null) {
     nick = member.nick;
   }
   if (nick == null) {
-    const tmpResult4 = tmp(5527);
+    const tmpResult4 = tmp(5499);
     nick = tmpResult4.getName(creator);
   }
   obj3 = {
@@ -157,7 +157,7 @@ export default function AvailableWidgetFooter(arg0) {
   items1 = [, ];
   const obj2 = { style: tmp.lines, children };
   items1[0] = metroImportDefault(View, obj2);
-  const obj3 = { variant: "primary", size: "sm", text: intl.string(_modDef4462.j6ztO0), loading: adding, disabled, onPress: onAdd };
+  const obj3 = { variant: "primary", size: "sm", text: intl.string(_modDef4434.j6ztO0), loading: adding, disabled, onPress: onAdd };
   const Button = components_Button_Button.Button;
   intl = intl2.intl;
   items1[1] = metroImportDefault(Button, obj3);
@@ -190,7 +190,7 @@ export function ServerWidgetAttribution(guild) {
   if (tmp9Result) {
     let guildMemberAvatarSource;
     let avatar;
-    const tmp11 = id(6051);
+    const tmp11 = id(6023);
     const tmp9 = closure_7;
     if (stateFromStores != null) {
       avatar = stateFromStores.avatar;
@@ -224,9 +224,9 @@ export function ServerWidgetAttribution(guild) {
       const obj2 = ActionSheetActionCreatorsDefault;
       obj2.hideAllActionSheets();
     },
-    children: intl.formatToPlainString(id(4462).CbSGXO, obj7)
+    children: intl.formatToPlainString(id(4434).CbSGXO, obj7)
   };
-  const Text = tmp3(5855).Text;
+  const Text = tmp3(5827).Text;
   intl = tmp3(1114).intl;
   obj7 = {
     guildName: guild.name,

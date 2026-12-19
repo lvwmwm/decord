@@ -1,9 +1,9 @@
-// Module ID: 19730
-// Function ID: 19731
+// Module ID: 19687
+// Function ID: 19688
 // Name: conjurePublishRatings
 // Dependencies: [2]
 
-// Module 19730 (conjurePublishRatings)
+// Module 19687 (conjurePublishRatings)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/publish/conjurePublishRatings.tsx");

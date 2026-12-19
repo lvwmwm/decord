@@ -1,51 +1,54 @@
-// Module ID: 12848
-// Function ID: 12849
+// Module ID: 12920
+// Function ID: 12921
 // Name: EnvelopeSpotIllustration
-// Dependencies: [19, 21, 12849, 12850, 12851, 7052, 6051, 2]
-// Exports: EnvelopeSpotIllustration
+// Dependencies: [19, 21, 12921, 12922, 12923, 7024, 6023, 2]
 
-// Module 12848 (EnvelopeSpotIllustration)
+// Module 12920 (EnvelopeSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7052 */;
-import _modDef12849 from "module_12849" /* 12849 */;
-import _modDef12850 from "module_12850" /* 12850 */;
-import _modDef12851 from "module_12851" /* 12851 */;
+import react_native from "react-native" /* 7024 */;
+import _modDef12921 from "module_12921" /* 12921 */;
+import _modDef12922 from "module_12922" /* 12922 */;
+import _modDef12923 from "module_12923" /* 12923 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
+class EnvelopeSpotIllustration {
+  constructor(width) {
+    let accessibilityLabel;
+    let accessible;
+    let obj2;
+    let obj3;
+    let resizeMode;
+    width = width.width;
+    const height = width.height;
+    let num = width.scale;
+    ({ accessible, accessibilityLabel, resizeMode } = width);
+    if (num === undefined) {
+      num = 1;
+    }
+    const items = [width, height, num];
+    const memo = react.useMemo(() => {
+      size = { width, height, scale: num, intrinsicWidth: 288, intrinsicHeight: 162 };
+      obj = react_native;
+      return obj.getAssetSizeStyle(size);
+    }, items);
+    obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode: obj3.getAssetResizeMode(resizeMode) };
+    height(num[6]);
+    obj2 = width(num[5]);
+    obj3 = width(num[5]);
+    return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={obj3.getAssetResizeMode(resizeMode)} />;
+  }
+}
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef12849 };
+let obj2 = { uri: _modDef12921 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef12850 };
+let obj3 = { uri: _modDef12922 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef12851 };
-({ uri: _modDef12851 });
+obj[3] = { uri: _modDef12923 };
+EnvelopeSpotIllustration.asset = { kind: "illustration", width: 288, height: 162 };
+({ uri: _modDef12923 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/EnvelopeSpotIllustration.native.tsx");
 
-export function EnvelopeSpotIllustration(width) {
-  let accessibilityLabel;
-  let accessible;
-  let obj2;
-  let obj3;
-  let resizeMode;
-  width = width.width;
-  const height = width.height;
-  let num = width.scale;
-  ({ accessible, accessibilityLabel, resizeMode } = width);
-  if (num === undefined) {
-    num = 1;
-  }
-  const items = [width, height, num];
-  const memo = react.useMemo(() => {
-    size = { width, height, scale: num, intrinsicWidth: 288, intrinsicHeight: 162 };
-    obj = react_native;
-    return obj.getAssetSizeStyle(size);
-  }, items);
-  obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode: obj3.getAssetResizeMode(resizeMode) };
-  height(num[6]);
-  obj2 = width(num[5]);
-  obj3 = width(num[5]);
-  return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={obj3.getAssetResizeMode(resizeMode)} />;
-}
+export { EnvelopeSpotIllustration };

@@ -1,25 +1,25 @@
-// Module ID: 19724
-// Function ID: 19725
+// Module ID: 19681
+// Function ID: 19682
 // Name: ConjureNativeStatusStrip
-// Dependencies: [32, 19, 17, 7925, 15739, 21, 5327, 575, 19517, 15738, 5855, 15742, 504, 10959, 19515, 4462, 5764, 19725, 19726, 6961, 1114, 19727, 6068, 2]
+// Dependencies: [32, 19, 17, 7897, 15799, 21, 5299, 575, 19474, 15798, 5827, 15802, 504, 10939, 19472, 4434, 5736, 19682, 19683, 6933, 1114, 19684, 6040, 2]
 // Exports: default
 
-// Module 19724 (ConjureNativeStatusStrip)
+// Module 19681 (ConjureNativeStatusStrip)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef4462 from "module_4462" /* 4462 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5764 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 10959 */;
-import AILoaderConstants from "AILoaderConstants" /* 15739 */;
-import useConjureRetryCountdownDefault from "useConjureRetryCountdown" /* 19515 */;
-import ConjureStatusLabels from "ConjureStatusLabels" /* 19517 */;
-import ConjureUsageSheet from "ConjureUsageSheet" /* 19725 */;
-import ConjureQueuedSheet from "ConjureQueuedSheet" /* 19726 */;
+import _modDef4434 from "module_4434" /* 4434 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5736 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 10939 */;
+import AILoaderConstants from "AILoaderConstants" /* 15799 */;
+import useConjureRetryCountdownDefault from "useConjureRetryCountdown" /* 19472 */;
+import ConjureStatusLabels from "ConjureStatusLabels" /* 19474 */;
+import ConjureUsageSheet from "ConjureUsageSheet" /* 19682 */;
+import ConjureQueuedSheet from "ConjureQueuedSheet" /* 19683 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7925 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7897 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 const ConjureUsageSheetDefault = ConjureUsageSheet;
@@ -247,20 +247,20 @@ export default function ConjureNativeStatusStrip(projectId) {
   }
   const obj3 = { activity, compacting, retry, saving: flag, remixing: null != remixStartedAt, recalling: flag2, controlling, publishPending: tmp10, publishing: stateFromStores, publishAdds: stateFromStores1 };
   tmp10 = stateFromStores;
-  const thinkingLabel = projectId(19517).thinkingLabel;
-  projectId(19517);
+  const thinkingLabel = projectId(19474).thinkingLabel;
+  projectId(19474);
   if (stateFromStores) {
     tmp10 = tmp8;
   }
   const thinkingLabelResult = thinkingLabel(obj3);
   const tmp13 = useConjureRetryCountdownDefault(retry);
-  const tmp2Result4 = projectId(19517);
+  const tmp2Result4 = projectId(19474);
   const thinkingLabelTextResult = tmp2Result4.thinkingLabelText(thinkingLabelResult, retry, tmp13);
-  const first = tmp2(19517).RECALLING_LINES[0];
+  const first = tmp2(19474).RECALLING_LINES[0];
   let runesUsedLabelsResult = null;
-  const rOmyii = _modDef4462.rOmyii;
+  const rOmyii = _modDef4434.rOmyii;
   if (null != projectUsage) {
-    const tmp2Result5 = projectId(19517);
+    const tmp2Result5 = projectId(19474);
     runesUsedLabelsResult = tmp2Result5.runesUsedLabels(projectUsage);
   }
   let tmp17 = null != activity && "" !== activity.text;
@@ -293,7 +293,7 @@ export default function ConjureNativeStatusStrip(projectId) {
       let tmp22Result = null;
       if (null != remixStartedAt) {
         const obj7 = { startedAt: remixStartedAt, variant: "body-xs/medium" };
-        tmp22Result = tmp22(tmp12(19727), obj7);
+        tmp22Result = tmp22(tmp12(19684), obj7);
       }
       items5[1] = tmp22Result;
       obj5.children = items5;
@@ -301,7 +301,7 @@ export default function ConjureNativeStatusStrip(projectId) {
       let tmp22Result4 = null;
       if (null != connLabel) {
         let str3 = "text-muted";
-        const Text = tmp2(5855).Text;
+        const Text = tmp2(5827).Text;
         if (connFailed) {
           str3 = "text-feedback-critical";
         }
@@ -314,9 +314,9 @@ export default function ConjureNativeStatusStrip(projectId) {
         const obj9 = { accessibilityRole: "button", hitSlop: 8, style: items7, onPress: tmp19, children: items8 };
         items7 = [, ];
         ({ chip: arr8[0], queuedChip: arr8[1] } = tmp);
-        const PressableOpacity2 = tmp2(6961).PressableOpacity;
-        const obj10 = { variant: "body-xs/medium", color: "text-muted", children: intl2.formatToPlainString(_modDef4462.REnNUn, obj11) };
-        const Text2 = tmp2(5855).Text;
+        const PressableOpacity2 = tmp2(6933).PressableOpacity;
+        const obj10 = { variant: "body-xs/medium", color: "text-muted", children: intl2.formatToPlainString(_modDef4434.REnNUn, obj11) };
+        const Text2 = tmp2(5827).Text;
         intl2 = tmp2(1114).intl;
         obj11 = { count: queuedCount };
         items8 = [closure_8(Text2, obj10), ];
@@ -325,7 +325,7 @@ export default function ConjureNativeStatusStrip(projectId) {
           tmp22Result5 = null;
           if ("" !== queuedPreview) {
             const obj12 = { variant: "body-xs/normal", color: "text-default", lineClamp: 1, style: tmp.queuedPreview, children: queuedPreview };
-            tmp22Result5 = tmp22(tmp2(5855).Text, obj12);
+            tmp22Result5 = tmp22(tmp2(5827).Text, obj12);
           }
         }
         items8[1] = tmp22Result5;
@@ -335,11 +335,11 @@ export default function ConjureNativeStatusStrip(projectId) {
       let tmp20Result2 = null;
       if (null != runesUsedLabelsResult) {
         const obj13 = { accessibilityRole: "button", accessibilityLabel: runesUsedLabelsResult.aria, hitSlop: 8, style: tmp.chip, onPress: callback, children: items9 };
-        const PressableOpacity3 = tmp2(6961).PressableOpacity;
+        const PressableOpacity3 = tmp2(6933).PressableOpacity;
         const obj14 = { variant: "body-xs/medium", color: "text-muted", children: runesUsedLabelsResult.text };
-        items9 = [closure_8(projectId(5855).Text, obj14), ];
+        items9 = [closure_8(projectId(5827).Text, obj14), ];
         const obj15 = { size: "xxs", color: nativeDefault.colors.TEXT_MUTED };
-        const CircleInformationIcon = tmp2(6068).CircleInformationIcon;
+        const CircleInformationIcon = tmp2(6040).CircleInformationIcon;
         items9[1] = closure_8(CircleInformationIcon, obj15);
         tmp20Result2 = tmp20(PressableOpacity3, obj13);
       }
@@ -349,7 +349,7 @@ export default function ConjureNativeStatusStrip(projectId) {
     }
   }
   let tmp25 = thinking;
-  const PressableOpacity = tmp2(6961).PressableOpacity;
+  const PressableOpacity = tmp2(6933).PressableOpacity;
   if (!thinking) {
     tmp25 = tmp24;
   }
@@ -368,14 +368,14 @@ export default function ConjureNativeStatusStrip(projectId) {
   }
   if (thinkingLabelResult === rOmyii) {
     if (null != retry) {
-      const tmp2Result6 = projectId(19517);
+      const tmp2Result6 = projectId(19474);
       retrySpokenLineResult = tmp2Result6.retrySpokenLine(retry);
     }
     obj16.accessibilityLabel = retrySpokenLineResult;
     let stringResult;
     if (thinking) {
       const intl = tmp2(1114).intl;
-      stringResult = intl.string(tmp12(4462)["0Kemnh"]);
+      stringResult = intl.string(tmp12(4434)["0Kemnh"]);
     }
     obj16.accessibilityHint = stringResult;
     obj16.disabled = !thinking;

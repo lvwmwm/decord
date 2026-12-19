@@ -1,16 +1,16 @@
-// Module ID: 9125
-// Function ID: 9126
+// Module ID: 9097
+// Function ID: 9098
 // Name: MediaModalOverlayHeaderWrapper
-// Dependencies: [19, 17, 21, 5327, 7038, 1636, 2]
+// Dependencies: [19, 17, 21, 5299, 7010, 1636, 2]
 // Exports: MediaModalOverlayHeaderWrapper
 
-// Module 9125 (MediaModalOverlayHeaderWrapper)
+// Module 9097 (MediaModalOverlayHeaderWrapper)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
-import NavigatorConstants from "NavigatorConstants" /* 7038 */;
+import NavigatorConstants from "NavigatorConstants" /* 7010 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;

@@ -1,18 +1,18 @@
-// Module ID: 16395
-// Function ID: 16396
+// Module ID: 16452
+// Function ID: 16453
 // Name: SpeakerPulse
-// Dependencies: [19, 17, 5328, 21, 5327, 575, 504, 1661, 5881, 2]
+// Dependencies: [19, 17, 5300, 21, 5299, 575, 504, 1661, 5853, 2]
 // Exports: default
 
-// Module 16395 (SpeakerPulse)
+// Module 16452 (SpeakerPulse)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1661 from "module_1661" /* 1661 */;
-import timing_timing from "timing/timing" /* 5881 */;
+import timing_timing from "timing/timing" /* 5853 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5328 */;
+import AccessibilityStore from "AccessibilityStore" /* 5300 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;

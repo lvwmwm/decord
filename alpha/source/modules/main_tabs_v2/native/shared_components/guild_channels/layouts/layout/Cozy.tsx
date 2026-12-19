@@ -1,15 +1,15 @@
-// Module ID: 11081
-// Function ID: 11082
+// Module ID: 11249
+// Function ID: 11250
 // Name: Cozy
-// Dependencies: [11079, 11080, 575, 1189, 6803, 7772, 2]
+// Dependencies: [11247, 11248, 575, 1189, 6775, 7744, 2]
 
-// Module 11081 (Cozy)
+// Module 11249 (Cozy)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import GuildIcon from "GuildIcon" /* 6803 */;
-import GameIcon from "GameIcon" /* 7772 */;
-import Compact from "Compact" /* 11080 */;
-import deepmerge from "deepmerge" /* 11079 */;
+import GuildIcon from "GuildIcon" /* 6775 */;
+import GameIcon from "GameIcon" /* 7744 */;
+import Compact from "Compact" /* 11248 */;
+import deepmerge from "deepmerge" /* 11247 */;
 import size from "module_2" /* 2 */;
 
 let items;

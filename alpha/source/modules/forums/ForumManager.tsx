@@ -1,13 +1,13 @@
-// Module ID: 20658
-// Function ID: 20659
+// Module ID: 20615
+// Function ID: 20616
 // Name: ForumManager
-// Dependencies: [5179, 5185, 7715, 11709, 2]
+// Dependencies: [5151, 5157, 7687, 11863, 2]
 
-// Module 20658 (ForumManager)
-import ChannelConstants from "ChannelConstants" /* 5185 */;
-import ForumPostDataLoader from "ForumPostDataLoader" /* 11709 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7715 */;
+// Module 20615 (ForumManager)
+import ChannelConstants from "ChannelConstants" /* 5157 */;
+import ForumPostDataLoader from "ForumPostDataLoader" /* 11863 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;
 import size from "module_2" /* 2 */;
 
 const isStaticChannelRoute = ChannelConstants.isStaticChannelRoute;

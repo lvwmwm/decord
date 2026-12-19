@@ -1,12 +1,12 @@
-// Module ID: 17358
-// Function ID: 17359
+// Module ID: 17414
+// Function ID: 17415
 // Name: useBountyRecurringSwipeUpNux
-// Dependencies: [32, 9825, 5163, 2]
+// Dependencies: [32, 9797, 5135, 2]
 // Exports: useBountyRecurringSwipeUpNux
 
-// Module 17358 (useBountyRecurringSwipeUpNux)
-import dismissible_content from "dismissible_content" /* 5163 */;
-import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9825 */;
+// Module 17414 (useBountyRecurringSwipeUpNux)
+import dismissible_content from "dismissible_content" /* 5135 */;
+import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9797 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
@@ -20,7 +20,7 @@ export function useBountyRecurringSwipeUpNux(isEligible) {
   const useSelectedTimeRecurringDismissibleContent = useSelectedDismissibleContent.useSelectedTimeRecurringDismissibleContent;
   useSelectedDismissibleContent;
   if (isEligible) {
-    prop = tmp(5163).DismissibleContent.BOUNTIES_RECURRING_SWIPE_UP_NUX;
+    prop = tmp(5135).DismissibleContent.BOUNTIES_RECURRING_SWIPE_UP_NUX;
   }
   const tmp5 = _slicedToArray(useSelectedTimeRecurringDismissibleContent(prop, { cooldownDurationMs: 86400000 }), 2);
   const obj = { hasRecurringSwipeUpNux: tmp6 === dismissible_content.DismissibleContent.BOUNTIES_RECURRING_SWIPE_UP_NUX, dismissRecurringSwipeUpNux: tmp7 };

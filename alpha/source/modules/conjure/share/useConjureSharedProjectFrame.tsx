@@ -1,17 +1,17 @@
-// Module ID: 12587
-// Function ID: 12588
+// Module ID: 12672
+// Function ID: 12673
 // Name: useConjureSharedProjectFrame
-// Dependencies: [5197, 5179, 5191, 5259, 12588, 504, 12442, 5482, 5510, 12589, 10942, 5419, 2]
+// Dependencies: [5169, 5151, 5163, 5231, 10943, 504, 11040, 5454, 5482, 12673, 10922, 5391, 2]
 // Exports: default
 
-// Module 12587 (useConjureSharedProjectFrame)
-import GuildRecord from "GuildRecord" /* 5197 */;
-import utils_FunctionUtils from "utils/FunctionUtils" /* 5419 */;
-import openFrameDefault from "openFrame" /* 10942 */;
-import findLoadedAppChannelDefault from "findLoadedAppChannel" /* 12589 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import GuildStore from "GuildStore" /* 5191 */;
-import PermissionStore from "PermissionStore" /* 5259 */;
+// Module 12672 (useConjureSharedProjectFrame)
+import GuildRecord from "GuildRecord" /* 5169 */;
+import utils_FunctionUtils from "utils/FunctionUtils" /* 5391 */;
+import openFrameDefault from "openFrame" /* 10922 */;
+import findLoadedAppChannelDefault from "findLoadedAppChannel" /* 12673 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import GuildStore from "GuildStore" /* 5163 */;
+import PermissionStore from "PermissionStore" /* 5231 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

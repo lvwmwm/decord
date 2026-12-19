@@ -1,10 +1,10 @@
-// Module ID: 13529
-// Function ID: 13530
+// Module ID: 13600
+// Function ID: 13601
 // Name: directory_channels/GuildDirectoryUtils
-// Dependencies: [5, 19, 21, 13524, 5763, 13530, 2127, 2]
+// Dependencies: [5, 19, 21, 13595, 5735, 13601, 2127, 2]
 // Exports: onAddDirectoryGuildEntry
 
-// Module 13529 (directory_channels/GuildDirectoryUtils)
+// Module 13600 (directory_channels/GuildDirectoryUtils)
 import Fragment from "Fragment" /* 21 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;

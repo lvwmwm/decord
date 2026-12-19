@@ -1,13 +1,13 @@
-// Module ID: 7965
-// Function ID: 7966
+// Module ID: 7937
+// Function ID: 7938
 // Name: ConjureDebugStore
-// Dependencies: [504, 7966, 7967, 572, 2]
+// Dependencies: [504, 7938, 7939, 572, 2]
 
-// Module 7965 (ConjureDebugStore)
+// Module 7937 (ConjureDebugStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjurePerfTraceBatches from "ConjurePerfTraceBatches" /* 7966 */;
-import ConjureUsageTypes from "ConjureUsageTypes" /* 7967 */;
+import ConjurePerfTraceBatches from "ConjurePerfTraceBatches" /* 7938 */;
+import ConjureUsageTypes from "ConjureUsageTypes" /* 7939 */;
 import size from "module_2" /* 2 */;
 
 let set, set2, set3, set4;

@@ -1,13 +1,13 @@
-// Module ID: 8421
-// Function ID: 8422
+// Module ID: 8393
+// Function ID: 8394
 // Name: VoiceCallReportStore
-// Dependencies: [5523, 572, 504, 2]
+// Dependencies: [5495, 572, 504, 2]
 // Exports: getVoiceCallMediaSessionId, markVoiceCallReported
 
-// Module 8421 (VoiceCallReportStore)
+// Module 8393 (VoiceCallReportStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5523 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5495 */;
 import size from "module_2" /* 2 */;
 
 function isFresh(reportedAt) {

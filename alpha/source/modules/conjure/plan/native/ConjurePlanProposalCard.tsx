@@ -1,32 +1,32 @@
-// Module ID: 19660
-// Function ID: 19661
+// Module ID: 19617
+// Function ID: 19618
 // Name: ConjurePlanProposalCard
-// Dependencies: [5, 32, 19, 17, 5481, 21, 5327, 575, 19661, 19666, 19667, 6051, 19358, 19359, 1114, 4462, 19668, 5855, 19663, 6819, 19341, 19669, 19672, 19675, 504, 19677, 19676, 19413, 19659, 19678, 19685, 19686, 19687, 19689, 5869, 19691, 2]
+// Dependencies: [5, 32, 19, 17, 5453, 21, 5299, 575, 19618, 19623, 19624, 6023, 11028, 11029, 1114, 4434, 19625, 5827, 19620, 6791, 11125, 19626, 19629, 19632, 504, 19634, 19633, 10999, 19616, 19635, 19642, 19643, 19644, 19646, 5841, 19648, 2]
 // Exports: default
 
-// Module 19660 (ConjurePlanProposalCard)
+// Module 19617 (ConjurePlanProposalCard)
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1114 */;
-import _modDef4462 from "module_4462" /* 4462 */;
-import FastImageDefault from "FastImage" /* 6051 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6819 */;
-import ConjureNativeMarkdown from "ConjureNativeMarkdown" /* 19341 */;
-import useConjureAttachmentImage from "useConjureAttachmentImage" /* 19358 */;
-import openConjureNativeImages from "openConjureNativeImages" /* 19359 */;
-import conjurePlanOverlayDesign from "conjurePlanOverlayDesign" /* 19661 */;
-import conjurePlanDesign from "conjurePlanDesign" /* 19663 */;
-import useConjureOverlayBackgroundDefault from "useConjureOverlayBackground" /* 19666 */;
-import AssetRegistryDefault from "AssetRegistry" /* 19667 */;
-import ConjurePlanWidgetDefault from "ConjurePlanWidget" /* 19686 */;
-import ConjurePlanAutomodExamplesDefault from "ConjurePlanAutomodExamples" /* 19687 */;
-import ConjurePlanBotPreviewDefault from "ConjurePlanBotPreview" /* 19689 */;
+import _modDef4434 from "module_4434" /* 4434 */;
+import FastImageDefault from "FastImage" /* 6023 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6791 */;
+import useConjureAttachmentImage from "useConjureAttachmentImage" /* 11028 */;
+import openConjureNativeImages from "openConjureNativeImages" /* 11029 */;
+import ConjureNativeMarkdown from "ConjureNativeMarkdown" /* 11125 */;
+import conjurePlanOverlayDesign from "conjurePlanOverlayDesign" /* 19618 */;
+import conjurePlanDesign from "conjurePlanDesign" /* 19620 */;
+import useConjureOverlayBackgroundDefault from "useConjureOverlayBackground" /* 19623 */;
+import AssetRegistryDefault from "AssetRegistry" /* 19624 */;
+import ConjurePlanWidgetDefault from "ConjurePlanWidget" /* 19643 */;
+import ConjurePlanAutomodExamplesDefault from "ConjurePlanAutomodExamples" /* 19644 */;
+import ConjurePlanBotPreviewDefault from "ConjurePlanBotPreview" /* 19646 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5481 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5453 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap, importDefault, stack;
@@ -164,10 +164,10 @@ function PlanOverlayDesign(projectId) {
   dependencyMap = tmp;
   let tmp2 = projectId;
   const tmp3 = dependencyMap;
-  let obj = projectId(19358);
+  let obj = projectId(11028);
   const conjureAttachmentImage = obj.useConjureAttachmentImage(projectId, design.id);
   ({ src, handleError, gone } = conjureAttachmentImage);
-  let obj2 = projectId(19668);
+  let obj2 = projectId(19625);
   const obj3 = { ready: null != src };
   const conjurePlanOverlaySlides = obj2.useConjurePlanOverlaySlides(obj3);
   const slide = conjurePlanOverlaySlides.slide;
@@ -176,10 +176,10 @@ function PlanOverlayDesign(projectId) {
     return null;
   } else {
     const intl = tmp2(1114).intl;
-    const stringResult = intl.string(design(4462).mjryK4);
+    const stringResult = intl.string(design(4434).mjryK4);
     c5 = stringResult;
     const intl2 = tmp2(1114).intl;
-    const stringResult1 = intl2.string(design(4462)["rPpf5/"]);
+    const stringResult1 = intl2.string(design(4434)["rPpf5/"]);
     const obj4 = { style: tmp.stack, children: items2 };
     const obj5 = {
       onPressIn: tmp6,
@@ -192,7 +192,7 @@ function PlanOverlayDesign(projectId) {
         },
       accessibilityRole: "imagebutton",
       accessibilityLabel: tmp15,
-      accessibilityHint: intl3.string(design(4462).TvAPIm),
+      accessibilityHint: intl3.string(design(4434).TvAPIm),
       children: tmp12Result
     };
     tmp15 = stringResult1;
@@ -208,7 +208,7 @@ function PlanOverlayDesign(projectId) {
       ({ overlayDesign: arr2[0], overlayWidgetSlide: arr2[1] } = tmp);
       tmp12Result = tmp12(tmp11, obj6);
     } else if (0 === slide) {
-      const obj7 = { style: items1, children: closure_11(design(6051), obj8) };
+      const obj7 = { style: items1, children: closure_11(design(6023), obj8) };
       items1 = [, ];
       ({ overlayDesign: arr[0], overlayWidgetSlide: arr[1] } = tmp);
       obj8 = { source: obj9, style: tmp.overlayFullWidget, resizeMode: "contain", onError: handleError };
@@ -222,7 +222,7 @@ function PlanOverlayDesign(projectId) {
     const obj11 = {
       style: tmp.slidePicker,
       accessibilityRole: "tablist",
-      accessibilityLabel: intl4.string(design(4462).EH36X6),
+      accessibilityLabel: intl4.string(design(4434).EH36X6),
       children: labels.map((children, index) => {
           let Text;
           let obj2;
@@ -324,14 +324,14 @@ function PlanReferences(projectId) {
   projectId = projectId.projectId;
   const proposal = projectId.proposal;
   const tmp = closure_14();
-  let obj = projectId(19663);
+  let obj = projectId(19620);
   const result = obj.conjurePlanReferenceImages(proposal);
   importDefault = result;
   let tmp4 = null;
   if (0 !== result.length) {
     const obj2 = { style: tmp.stack, children: items };
-    const obj3 = { variant: "body-xs/medium", color: "text-muted", children: intl.string(_modDef4462.ubBJcy) };
-    const Text = tmp2(5855).Text;
+    const obj3 = { variant: "body-xs/medium", color: "text-muted", children: intl.string(_modDef4434.ubBJcy) };
+    const Text = tmp2(5827).Text;
     intl = tmp2(1114).intl;
     items = [closure_11(Text, obj3), ];
     const obj4 = {
@@ -441,15 +441,15 @@ export default function ConjurePlanProposalCard(projectId) {
     const obj = MarkupUtilsDefault;
     return obj.parse(trimmed, true, ConjureNativeMarkdown.CONJURE_MARKUP_OPTIONS);
   }, items);
-  let obj = projectId(19669);
+  let obj = projectId(19626);
   const conjurePlanSlashCommandNames = obj.useConjurePlanSlashCommandNames(proposal.commands);
-  let obj2 = projectId(19672);
+  let obj2 = projectId(19629);
   _slicedToArray = obj2.useConjurePlanWidget(projectId, proposal);
-  let obj3 = projectId(19675);
+  let obj3 = projectId(19632);
   botExchanges = obj3.useConjurePlanBotExchanges(proposal).botExchanges;
-  let obj4 = projectId(19675);
+  let obj4 = projectId(19632);
   conjurePlanCommandExchanges = obj4.useConjurePlanCommandExchanges(proposal);
-  let obj5 = projectId(19661);
+  let obj5 = projectId(19618);
   ui = obj5.conjurePlanDesignPreviews(proposal);
   let obj6 = projectId(504);
   let items1 = [closure_10];
@@ -474,7 +474,7 @@ export default function ConjurePlanProposalCard(projectId) {
     }
     return "guild" === install_scope;
   }, items4);
-  const tmp11 = proposal(19677)(projectId);
+  const tmp11 = proposal(19634)(projectId);
   [tmp13, c8] = _slicedToArray(botExchanges.useState(false), 2);
   const tmp12 = _slicedToArray(botExchanges.useState(false), 2);
   closure_9 = botExchanges.useRef(false);
@@ -527,24 +527,24 @@ export default function ConjurePlanProposalCard(projectId) {
   let tmp19 = closure_12;
   const obj8 = { style: tmp.surface, children: null };
   const obj9 = { style: tmp.content, children: null };
-  const tmp20 = proposal(19413);
+  const tmp20 = proposal(10999);
   if (superseded) {
     let formatToPlainStringResult;
     if (null != version) {
       const intl2 = tmp4(1114).intl;
       const obj10 = { version };
-      formatToPlainStringResult = intl2.formatToPlainString(tmp10(4462).YZ3qJs, obj10);
+      formatToPlainStringResult = intl2.formatToPlainString(tmp10(4434).YZ3qJs, obj10);
     }
     const obj11 = { title: formatToPlainStringResult, meta: tmp21Result, superseded, expanded: flag, onToggleExpanded, children: closure_11(tmp10Result, obj13) };
     tmp21Result = null;
     if (superseded) {
-      const obj12 = { children: intl3.string(tmp10(4462).hF2c41) };
-      const ConjureNativeCollapsibleMeta = tmp4(19659).ConjureNativeCollapsibleMeta;
+      const obj12 = { children: intl3.string(tmp10(4434).hF2c41) };
+      const ConjureNativeCollapsibleMeta = tmp4(19616).ConjureNativeCollapsibleMeta;
       intl3 = tmp4(1114).intl;
       tmp21Result = tmp21(ConjureNativeCollapsibleMeta, obj12);
     }
     let str4 = stateFromStores;
-    tmp10Result = tmp10(19678);
+    tmp10Result = tmp10(19635);
     if (stateFromStores == null) {
       let experiences = proposal.experiences;
       let name;
@@ -645,8 +645,8 @@ export default function ConjurePlanProposalCard(projectId) {
     };
     tmp29 = ref;
     if ("" !== trimmed) {
-      const obj14 = { variant: "body-md/normal", color: "text-default", children: closure_11(tmp4(19685).ConjurePlanCommandMarkup, obj15) };
-      const Text = tmp4(5855).Text;
+      const obj14 = { variant: "body-md/normal", color: "text-default", children: closure_11(tmp4(19642).ConjurePlanCommandMarkup, obj15) };
+      const Text = tmp4(5827).Text;
       obj15 = { markup: memo, commandNames: conjurePlanSlashCommandNames, size: "body-md" };
       tmp21Result2 = tmp21(Text, obj14);
     }
@@ -657,12 +657,12 @@ export default function ConjurePlanProposalCard(projectId) {
     let tmp19Result = null;
     if ("" !== str3) {
       const obj17 = { style: tmp.whatChanged, children: items9 };
-      const obj18 = { variant: "body-xs/medium", color: "text-muted", children: intl6.string(tmp10(4462).iNS4dl) };
-      const Text3 = tmp4(5855).Text;
+      const obj18 = { variant: "body-xs/medium", color: "text-muted", children: intl6.string(tmp10(4434).iNS4dl) };
+      const Text3 = tmp4(5827).Text;
       intl6 = tmp4(1114).intl;
       items9 = [tmp21(Text3, obj18), ];
-      const obj19 = { variant: "body-md/normal", color: "text-default", children: closure_11(tmp4(19685).ConjurePlanCommandText, obj20) };
-      const Text4 = tmp4(5855).Text;
+      const obj19 = { variant: "body-md/normal", color: "text-default", children: closure_11(tmp4(19642).ConjurePlanCommandText, obj20) };
+      const Text4 = tmp4(5827).Text;
       obj20 = { text: str3, commandNames: conjurePlanSlashCommandNames, size: "body-md" };
       items9[1] = closure_11(Text4, obj19);
       tmp19Result = tmp19(tmp22, obj17);
@@ -677,7 +677,7 @@ export default function ConjurePlanProposalCard(projectId) {
       if (!superseded) {
         const obj22 = { style: tmp.footer, children: items11 };
         const obj23 = {
-          text: intl4.string(tmp10(4462)["6S+wRM"]),
+          text: intl4.string(tmp10(4434)["6S+wRM"]),
           variant: "primary",
           size: "sm",
           disabled: tmp13,
@@ -694,7 +694,7 @@ export default function ConjurePlanProposalCard(projectId) {
                       const obj2 = { value, done: true };
                       return obj2;
                     } else {
-                      return { value: "JSON", done: null };
+                      return { value: "JSON", done: "+95" };
                     }
                   } else {
                     let c3;
@@ -797,10 +797,10 @@ export default function ConjurePlanProposalCard(projectId) {
                           }
                         }
                         c5 = 3;
-                        return { value: "JSON", done: null };
+                        return { value: "JSON", done: "+95" };
                       }
                       c5 = 3;
-                      return { value: "JSON", done: null };
+                      return { value: "JSON", done: "+95" };
                     } catch (tmp90) {
                       stack = tmp90;
                       if (0 === c3) {
@@ -813,12 +813,12 @@ export default function ConjurePlanProposalCard(projectId) {
                   }
                 })
         };
-        const Button = tmp4(5869).Button;
+        const Button = tmp4(5841).Button;
         intl4 = tmp4(1114).intl;
         let tmp34 = trimmed;
         items11 = [tmp21(Button, obj23), ];
-        const obj24 = { variant: "body-sm/normal", color: "text-subtle", style: tmp.replyHint, children: intl5.string(tmp10(4462).IZoqbR) };
-        const Text2 = tmp4(5855).Text;
+        const obj24 = { variant: "body-sm/normal", color: "text-subtle", style: tmp.replyHint, children: intl5.string(tmp10(4434).IZoqbR) };
+        const Text2 = tmp4(5827).Text;
         intl5 = tmp4(1114).intl;
         items11[1] = closure_11(Text2, obj24);
         tmp19Result2 = tmp19(tmp22, obj22);
@@ -829,5 +829,5 @@ export default function ConjurePlanProposalCard(projectId) {
     return tmp19(tmp20, obj8);
   }
   let intl = tmp4(1114).intl;
-  formatToPlainStringResult = intl.string(tmp10(4462)["3b6e7o"]);
+  formatToPlainStringResult = intl.string(tmp10(4434)["3b6e7o"]);
 };

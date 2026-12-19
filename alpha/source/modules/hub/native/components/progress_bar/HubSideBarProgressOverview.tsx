@@ -1,15 +1,15 @@
-// Module ID: 18760
-// Function ID: 18761
+// Module ID: 18817
+// Function ID: 18818
 // Name: HubSideBarProgressOverview
-// Dependencies: [19, 10846, 21, 13878, 1114, 13675, 15720, 5764, 13882, 2127, 2]
+// Dependencies: [19, 10819, 21, 13946, 1114, 13746, 15780, 5736, 13950, 2127, 2]
 // Exports: default
 
-// Module 18760 (HubSideBarProgressOverview)
+// Module 18817 (HubSideBarProgressOverview)
 import Fragment from "Fragment" /* 21 */;
 import asyncRequire from "asyncRequire" /* 2127 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
 import react from "react" /* 19 */;
-import HubProgressBarConstants from "HubProgressBarConstants" /* 10846 */;
+import HubProgressBarConstants from "HubProgressBarConstants" /* 10819 */;
 import size_mod from "module_2" /* 2 */;
 
 let c3;
@@ -21,16 +21,16 @@ const result = size.fileFinishedImporting("modules/hub/native/components/progres
 
 export default function HubSidebarProgressOverview(guild) {
   guild = guild.guild;
-  let obj = guild(13878);
+  let obj = guild(13946);
   const hubProgressBarCompletedSteps = obj.useHubProgressBarCompletedSteps(guild);
-  let obj2 = guild(13878);
+  let obj2 = guild(13946);
   const nextHubProgressStep = obj2.getNextHubProgressStep(hubProgressBarCompletedSteps);
   if (null == nextHubProgressStep) {
     return null;
   } else {
     let formatToPlainStringResult;
     size = hubProgressBarCompletedSteps.size;
-    const tmpResult = guild(13878);
+    const tmpResult = guild(13946);
     const hubProgressTitleForStep = tmpResult.getHubProgressTitleForStep(nextHubProgressStep);
     if (size < total) {
       const intl2 = tmp(1114).intl;
@@ -44,12 +44,12 @@ export default function HubSidebarProgressOverview(guild) {
       formatToPlainStringResult = intl.string(tmp(1114).t["+Gyklt"]);
     }
     const _Math = Math;
-    const bound = Math.max(tmp(13675).MIN_PROGRESS_PERCENT, 100 * size / tmp12);
-    return jsx(guild(15720).GuildProgressOverviewView, {
+    const bound = Math.max(tmp(13746).MIN_PROGRESS_PERCENT, 100 * size / tmp12);
+    return jsx(guild(15780).GuildProgressOverviewView, {
       onPress: function handlePress() {
           const obj = ActionSheetActionCreatorsDefault;
           const obj2 = { guild, analyticsSource: "Channels Sidebar" };
-          obj.openLazy(asyncRequire(13882, dependencyMap.paths), _false, obj2);
+          obj.openLazy(asyncRequire(13950, dependencyMap.paths), _false, obj2);
         },
       title: hubProgressTitleForStep,
       subtitle: formatToPlainStringResult,

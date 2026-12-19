@@ -1,15 +1,15 @@
-// Module ID: 14673
-// Function ID: 14674
+// Module ID: 14742
+// Function ID: 14743
 // Name: GameConsoleAlert
-// Dependencies: [19, 17, 5517, 21, 5327, 504, 5855, 2]
+// Dependencies: [19, 17, 5489, 21, 5299, 504, 5827, 2]
 // Exports: SelfDismissibleAlertBody
 
-// Module 14673 (GameConsoleAlert)
+// Module 14742 (GameConsoleAlert)
 import react_native from "react-native" /* 17 */;
 import react from "react" /* 19 */;
-import GameConsoleStore from "GameConsoleStore" /* 5517 */;
+import GameConsoleStore from "GameConsoleStore" /* 5489 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;

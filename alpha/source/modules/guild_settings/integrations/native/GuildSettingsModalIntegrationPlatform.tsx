@@ -1,23 +1,23 @@
-// Module ID: 20942
-// Function ID: 20943
+// Module ID: 20898
+// Function ID: 20899
 // Name: GuildSettingsModalIntegrationPlatform
-// Dependencies: [19, 17, 9357, 1071, 21, 5327, 575, 20871, 20843, 7573, 6051, 1418, 5334, 7043, 6952, 7807, 1114, 9356, 5763, 5887, 5846, 1508, 504, 6144, 8369, 2197, 8348, 5854, 5855, 7505, 2]
+// Dependencies: [19, 17, 9329, 1071, 21, 5299, 575, 20827, 20799, 7545, 6023, 1418, 5306, 7015, 6924, 7779, 1114, 9328, 5735, 5859, 5818, 1508, 504, 6116, 8341, 2197, 8320, 5826, 5827, 7477, 2]
 // Exports: default
 
-// Module 20942 (GuildSettingsModalIntegrationPlatform)
+// Module 20898 (GuildSettingsModalIntegrationPlatform)
 import nativeDefault from "native" /* 575 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5763 */;
-import AlertDefault from "Alert" /* 5887 */;
-import PlatformsDefault from "Platforms" /* 7573 */;
-import openUserSettings from "openUserSettings" /* 8369 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9356 */;
-import GuildSettingsModalIntegrations from "GuildSettingsModalIntegrations" /* 20871 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5735 */;
+import AlertDefault from "Alert" /* 5859 */;
+import PlatformsDefault from "Platforms" /* 7545 */;
+import openUserSettings from "openUserSettings" /* 8341 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9328 */;
+import GuildSettingsModalIntegrations from "GuildSettingsModalIntegrations" /* 20827 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9357 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9329 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, navigation;
@@ -35,11 +35,11 @@ let tmp;
 let unpackModuleId;
 const intl6 = tmp(1114);
 const AvatarUtils = tmp(1418);
-const shared = tmp(5334);
-const TableRow2 = tmp(6952);
-const TableRowGroup2 = tmp(7043);
-const TableSwitchRow2 = tmp(7807);
-const IntegrationTypes = tmp(20843);
+const shared = tmp(5306);
+const TableRow2 = tmp(6924);
+const TableRowGroup2 = tmp(7015);
+const TableSwitchRow2 = tmp(7779);
+const IntegrationTypes = tmp(20799);
 ({ ActivityIndicator: closure_4, View: hasOwnProperty } = react_native);
 ({ GuildSettingsSections: metroImportDefault, HelpdeskArticles: metroImportAll, PlatformTypes: c9, UserSettingsSections: c10 } = Constants);
 ({ jsx: unpackModuleId, jsxs: closure_12, Fragment: map1 } = Fragment);
@@ -155,7 +155,7 @@ class IntegrationItem extends Component {
       let tmp12Result = null;
       const tmp8 = importDefault;
       if (null != value) {
-        const tmp8Result = tmp8(6051);
+        const tmp8Result = tmp8(6023);
         const makeSource = AvatarUtils.makeSource;
         AvatarUtils;
         const icon = value.icon;
@@ -222,7 +222,7 @@ export default function GuildSettingsModalIntegrationPlatform(platformType) {
   platformType = platformType.platformType;
   const closeGuildSettings = platformType.closeGuildSettings;
   const contentContainerStyle = platformType.contentContainerStyle;
-  let obj = platformType(5846);
+  let obj = platformType(5818);
   const token = obj.useToken(closeGuildSettings(575).modules.mobile.TABLE_ROW_PADDING);
   const tmp5 = closure_14();
   dependencyMap = tmp5;
@@ -231,7 +231,7 @@ export default function GuildSettingsModalIntegrationPlatform(platformType) {
   const items = [GuildSettingsStore];
   const obj3 = platformType(504);
   const stateFromStores = obj3.useStateFromStores(items, () => GuildSettingsStore.getGuild(), []);
-  const theme = closeGuildSettings(6144)();
+  const theme = closeGuildSettings(6116)();
   const items1 = [GuildSettingsStore];
   const obj4 = platformType(504);
   const stateFromStores1 = obj4.useStateFromStores(items1, () => GuildSettingsStore.getProps().integrations);
@@ -275,10 +275,10 @@ export default function GuildSettingsModalIntegrationPlatform(platformType) {
       formatResult = format2(ro1jEN, obj6);
     }
     const obj7 = { style: tmp5.form, contentContainerStyle, children: closure_12(Stack, obj8) };
-    const Form = tmp(8348).Form;
+    const Form = tmp(8320).Form;
     obj8 = { style: obj9, spacing: closeGuildSettings(575).space.PX_24, children: items3 };
     obj9 = { paddingHorizontal: token };
-    Stack = tmp(5854).Stack;
+    Stack = tmp(5826).Stack;
     let mapped;
     const tmp13 = closure_13;
     if (found != null) {
@@ -299,8 +299,8 @@ export default function GuildSettingsModalIntegrationPlatform(platformType) {
     items3 = [mapped, ];
     const obj10 = { children: items4 };
     const obj11 = { variant: "body-sm/medium", color: "text-muted", children: formatResult };
-    items3[1] = closure_11(platformType(5855).Text, obj11);
-    items4 = [closure_11(Form, obj7), closure_11(tmp(7505).NavScrim, {})];
+    items3[1] = closure_11(platformType(5827).Text, obj11);
+    items4 = [closure_11(Form, obj7), closure_11(tmp(7477).NavScrim, {})];
     return closure_12(tmp13, obj10);
   }
 };

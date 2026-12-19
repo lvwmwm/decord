@@ -1,9 +1,9 @@
-// Module ID: 7971
-// Function ID: 7972
+// Module ID: 7943
+// Function ID: 7944
 // Name: ConjureSequencedBuffer
 // Dependencies: [2]
 
-// Module 7971 (ConjureSequencedBuffer)
+// Module 7943 (ConjureSequencedBuffer)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/debug/ConjureSequencedBuffer.tsx");

@@ -1,10 +1,10 @@
-// Module ID: 9021
-// Function ID: 9022
+// Module ID: 8993
+// Function ID: 8994
 // Name: MediaSourceUtil
-// Dependencies: [19, 5179, 1071, 5948, 1409, 8767, 8772, 1501, 9022, 6026, 1498, 8693, 6648, 8548, 6267, 2125, 8782, 8798, 6275, 1258, 9023, 1091, 6045, 9017, 5763, 1114, 1447, 9024, 1383, 2]
+// Dependencies: [19, 5151, 1071, 5920, 1409, 8739, 8744, 1501, 8994, 5998, 1498, 8665, 6620, 8520, 6239, 2125, 8754, 8770, 6247, 1258, 8995, 1091, 6017, 8989, 5735, 1114, 1447, 8996, 1383, 2]
 // Exports: downloadMediaAssetWithContentType, extractMediaFromMessageComponents, extractMediaSourcesFromComponent, extractMediaSourcesFromEmbed, extractMediaSourcesFromMessage, extractThumbnailMediaFromEmbed, flattenSource, getAttachmentUrl, getEmbedMedia, getEmbedUrl, getSelectedMediaSource, getVideoSourceType, getYoutubeClipVideoIdFromURI, getYoutubeVideoIdFromURI, isAnimatedImageSource, isGIFSource, isThumbnailAttachment, isValidImageEmbed, isValidVideoAttachment, isValidVideoEmbed, setMediaSourcePortal, supportOverlayVideoControls, useSelectedMediaSource
 
-// Module 9021 (MediaSourceUtil)
+// Module 8993 (MediaSourceUtil)
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import intl3 from "intl" /* 1114 */;
@@ -14,24 +14,24 @@ import react_nativeDefault from "react-native" /* 1447 */;
 import MediaAnimationUtils from "MediaAnimationUtils" /* 1498 */;
 import utils_ImageUtilsDefault from "utils/ImageUtils" /* 1501 */;
 import Server from "Server" /* 2125 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5763 */;
-import MediaFormatTesters from "MediaFormatTesters" /* 5948 */;
-import SpoilerChannelUtils from "SpoilerChannelUtils" /* 6026 */;
-import ToastUtils from "ToastUtils" /* 6045 */;
-import InteractionComponentUtils from "InteractionComponentUtils" /* 6267 */;
-import MediaTypes from "MediaTypes" /* 6275 */;
-import EmbedUtils from "EmbedUtils" /* 6648 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8548 */;
-import renderMessageMarkupDefault from "renderMessageMarkup" /* 8693 */;
-import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8767 */;
-import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8772 */;
-import transformMessageComponents from "transformMessageComponents" /* 8782 */;
-import RowGeneratorTypes from "RowGeneratorTypes" /* 8798 */;
-import getDisplayFilenameDefault from "getDisplayFilename" /* 9022 */;
-import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 9023 */;
-import MediaModalPortal from "MediaModalPortal" /* 9024 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5735 */;
+import MediaFormatTesters from "MediaFormatTesters" /* 5920 */;
+import SpoilerChannelUtils from "SpoilerChannelUtils" /* 5998 */;
+import ToastUtils from "ToastUtils" /* 6017 */;
+import InteractionComponentUtils from "InteractionComponentUtils" /* 6239 */;
+import MediaTypes from "MediaTypes" /* 6247 */;
+import EmbedUtils from "EmbedUtils" /* 6620 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8520 */;
+import renderMessageMarkupDefault from "renderMessageMarkup" /* 8665 */;
+import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8739 */;
+import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8744 */;
+import transformMessageComponents from "transformMessageComponents" /* 8754 */;
+import RowGeneratorTypes from "RowGeneratorTypes" /* 8770 */;
+import getDisplayFilenameDefault from "getDisplayFilename" /* 8994 */;
+import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8995 */;
+import MediaModalPortal from "MediaModalPortal" /* 8996 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -72,7 +72,7 @@ function isValidImageAttachment(filename) {
     return tmp;
   }
 }
-function extractMediaFromAttachment(found, message2, mediaIndex, guildIdFromSearchContext, mediaViewIndex) {
+function extractMediaFromAttachment(found, sourceMessage, mediaIndex, guildIdFromSearchContext, mediaViewIndex) {
   let hasFlag2Result;
   let hasFlagResult;
   let height;
@@ -82,7 +82,7 @@ function extractMediaFromAttachment(found, message2, mediaIndex, guildIdFromSear
       if (null != found.height) {
         if (found.height > 0) {
           const obj8 = ObscuredMediaUtils;
-          const enabledHarmTypesForMessage = obj8.getEnabledHarmTypesForMessage(message2);
+          const enabledHarmTypesForMessage = obj8.getEnabledHarmTypesForMessage(sourceMessage);
           const obj3 = { type: ExplicitMediaRedactionModels.ObscuredMediaTypes.Attachment, media: found };
           const isMediaObscuredForHarmTypes = ObscuredMediaUtils.isMediaObscuredForHarmTypes;
           ObscuredMediaUtils;
@@ -110,7 +110,7 @@ function extractMediaFromAttachment(found, message2, mediaIndex, guildIdFromSear
             const obj = { animated: !isVideoFileResult, srcIsAnimated: hasFlag3Result };
             const mobileOptimizedSrc = getMobileOptimizedSrc(url, width, height, str2, obj);
             if (isVideoFileResult) {
-              size = { uri: mobileOptimizedSrc, messageId: message2.id, guildId: guildIdFromSearchContext, channelId: message2.channel_id, videoURI: url, filename: getDisplayFilenameDefault(found), size: found.size, mediaIndex, width: null, height: null, sourceURI: url, contentType: null, description: null, accessoryType: "attachment", spoiler: hasFlag2Result, flags: found.flags, obscure: result, placeholder: null, contentScanVersion: null, mediaViewIndex, attachmentId: found.id, shareURI: url };
+              size = { uri: mobileOptimizedSrc, messageId: sourceMessage.id, guildId: guildIdFromSearchContext, channelId: sourceMessage.channel_id, videoURI: url, filename: getDisplayFilenameDefault(found), size: found.size, mediaIndex, width: null, height: null, sourceURI: url, contentType: null, description: null, accessoryType: "attachment", spoiler: hasFlag2Result, flags: found.flags, obscure: result, placeholder: null, contentScanVersion: null, mediaViewIndex, attachmentId: found.id, shareURI: url };
               ({ width: obj6.width, height: obj6.height } = found);
               ({ content_type: obj6.contentType, description: obj6.description } = found);
               let num3 = found.flags;
@@ -122,12 +122,12 @@ function extractMediaFromAttachment(found, message2, mediaIndex, guildIdFromSear
               hasFlag2Result = hasFlag2(num3, tmp.IS_SPOILER);
               if (!hasFlag2Result) {
                 const tmp30Result5 = SpoilerChannelUtils;
-                hasFlag2Result = tmp30Result5.isChannelSpoilerGated(ChannelStore.getChannel(message2.channel_id));
+                hasFlag2Result = tmp30Result5.isChannelSpoilerGated(ChannelStore.getChannel(sourceMessage.channel_id));
               }
               ({ placeholder: obj6.placeholder, content_scan_version: obj6.contentScanVersion } = found);
               return size;
             } else {
-              const size1 = { uri: mobileOptimizedSrc, messageId: message2.id, guildId: guildIdFromSearchContext, channelId: message2.channel_id, filename: getDisplayFilenameDefault(found), size: found.size, mediaIndex, width: null, height: null, sourceURI: null, contentType: null, description: null, accessoryType: "attachment", spoiler: hasFlagResult, flags: found.flags, obscure: result, placeholder: null, contentScanVersion: null, mediaViewIndex, attachmentId: null, shareURI: null };
+              const size1 = { uri: mobileOptimizedSrc, messageId: sourceMessage.id, guildId: guildIdFromSearchContext, channelId: sourceMessage.channel_id, filename: getDisplayFilenameDefault(found), size: found.size, mediaIndex, width: null, height: null, sourceURI: null, contentType: null, description: null, accessoryType: "attachment", spoiler: hasFlagResult, flags: found.flags, obscure: result, placeholder: null, contentScanVersion: null, mediaViewIndex, attachmentId: null, shareURI: null };
               ({ width: obj2.width, height: obj2.height, url: obj2.sourceURI, content_type: obj2.contentType, description: obj2.description } = found);
               let num2 = found.flags;
               const hasFlag = FlagUtils.hasFlag;
@@ -138,12 +138,12 @@ function extractMediaFromAttachment(found, message2, mediaIndex, guildIdFromSear
               hasFlagResult = hasFlag(num2, tmp.IS_SPOILER);
               if (!hasFlagResult) {
                 const tmp30Result7 = SpoilerChannelUtils;
-                hasFlagResult = tmp30Result7.isChannelSpoilerGated(ChannelStore.getChannel(message2.channel_id));
+                hasFlagResult = tmp30Result7.isChannelSpoilerGated(ChannelStore.getChannel(sourceMessage.channel_id));
               }
               ({ placeholder: obj2.placeholder, content_scan_version: obj2.contentScanVersion } = found);
               ({ id: obj2.attachmentId, url: obj2.shareURI } = found);
               const tmp30Result8 = MediaAnimationUtils;
-              const animatedMediaUrl = tmp30Result8.getAnimatedMediaUrl(url, tmp3(9022)(found), hasFlag3Result, true);
+              const animatedMediaUrl = tmp30Result8.getAnimatedMediaUrl(url, tmp3(8994)(found), hasFlag3Result, true);
               const obj4 = { uri: animatedMediaUrl };
               const merged = Object.assign(size1);
               let tmp25 = obj4;
@@ -422,7 +422,7 @@ function toMediaSourceFromUnfurledMedia(id, guildId, media, description, spoiler
   if (unfurledMediaItemType === RowGeneratorTypes.MediaGalleryItemType.VISUAL_PLACEHOLDER) {
     return null;
   } else {
-    const VIDEO = tmp(8798).MediaGalleryItemType.VIDEO;
+    const VIDEO = tmp(8770).MediaGalleryItemType.VIDEO;
     const tmpResult = FlagUtils;
     const hasFlagResult = tmpResult.hasFlag(media.flags, MediaTypes.UnfurledMediaItemFlags.IS_ANIMATED);
     ({ proxyUrl, width } = media);
@@ -495,15 +495,15 @@ const VideoSourceType = { PORTAL: 0, [0]: "PORTAL", TIKTOK_IFRAME: 1, [1]: "TIKT
 let size = size_mod;
 let result = size.fileFinishedImporting("modules/media_viewer/native/MediaSourceUtil.tsx");
 
-export function flattenSource(found2, arg1) {
-  let tmp = found2;
-  if (Array.isArray(found2)) {
+export function flattenSource(found1, arg1) {
+  let tmp = found1;
+  if (Array.isArray(found1)) {
     let first;
     const tmp2 = arg1;
     if (tmp2) {
-      first = found2[found2.length - 1];
+      first = found1[found1.length - 1];
     } else {
-      first = found2[0];
+      first = found1[0];
     }
     tmp = first;
   }
@@ -584,15 +584,15 @@ export function getEmbedMedia(image) {
   return thumbnail;
 }
 export { extractMediaFromEmbed };
-export function extractThumbnailMediaFromEmbed(thumbnail, message2, message1, embedIndex, guild_id) {
+export function extractThumbnailMediaFromEmbed(thumbnail, sourceMessage, contentMessage, embedIndex, guild_id) {
   let isMediaObscuredForHarmTypes;
   let obj2;
   let obj3;
   let obj4;
   thumbnail = thumbnail.thumbnail;
   if (null != thumbnail) {
-    const obj = { embed: thumbnail, media: thumbnail, message: message2, embedIndex, guildId: guild_id, spoiler: renderMessageMarkupDefault(message2, obj2).hasSpoilerEmbeds, obscure: isMediaObscuredForHarmTypes(obj3, obj4.getEnabledHarmTypesForMessage(message2)), noCarousel: true };
-    obj2 = { contentMessage: message1 };
+    const obj = { embed: thumbnail, media: thumbnail, message: sourceMessage, embedIndex, guildId: guild_id, spoiler: renderMessageMarkupDefault(sourceMessage, obj2).hasSpoilerEmbeds, obscure: isMediaObscuredForHarmTypes(obj3, obj4.getEnabledHarmTypesForMessage(sourceMessage)), noCarousel: true };
+    obj2 = { contentMessage };
     obj3 = { type: ExplicitMediaRedactionModels.ObscuredMediaTypes.Embed, media: thumbnail };
     isMediaObscuredForHarmTypes = ObscuredMediaUtils.isMediaObscuredForHarmTypes;
     ObscuredMediaUtils;
@@ -638,13 +638,13 @@ export function extractMediaFromMessageComponents(getContentMessage, contentMess
     return items1;
   }
 }
-export function extractMediaSourcesFromEmbed(message2, message1, images, index, guild_id) {
+export function extractMediaSourcesFromEmbed(sourceMessage, contentMessage, images, index, guild_id) {
   let mediaIndex;
   importDefault = images;
   dependencyMap = index;
   const guildId = guild_id;
-  let obj = { contentMessage: message1 };
-  const hasSpoilerEmbeds = renderMessageMarkupDefault(message2, obj).hasSpoilerEmbeds;
+  let obj = { contentMessage };
+  const hasSpoilerEmbeds = renderMessageMarkupDefault(sourceMessage, obj).hasSpoilerEmbeds;
   images = images.images;
   if (images == null) {
     let items = [images.image];
@@ -676,23 +676,23 @@ export function extractMediaSourcesFromEmbed(message2, message1, images, index, 
       content_scan_version = tmp14.content_scan_version;
     }
     const obj2 = ObscuredMediaUtils;
-    const enabledHarmTypesForMessage = obj2.getEnabledHarmTypesForMessage(message2);
+    const enabledHarmTypesForMessage = obj2.getEnabledHarmTypesForMessage(sourceMessage);
     const obj3 = ObscuredMediaUtils;
     const obj4 = { type: ExplicitMediaRedactionModels.ObscuredMediaTypes.Embed, media: images };
     const tmp16 = obj3.getMediaObscuredReasonFromBitmask(obj4, enabledHarmTypesForMessage).length > 0;
-    size = { uri: mobileOptimizedSrc, messageId: message2.id, guildId, channelId: message2.channel_id, mediaIndex, width: width.width, height: width.height, sourceURI: width.url, accessoryType: "embed", noCarousel: false, spoiler: hasSpoilerEmbeds, flags: tmp14.flags, obscure: tmp16, contentScanVersion: content_scan_version, contentType: width.contentType, shareURI: width.url };
-    const items = [size, { uri: animatedMediaUrl, messageId: message2.id, guildId, channelId: message2.channel_id, mediaIndex, width: width.width, height: width.height, sourceURI: width.url, accessoryType: "embed", noCarousel: false, spoiler: hasSpoilerEmbeds, contentType: width.contentType, flags: images.flags, obscure: tmp16, contentScanVersion: content_scan_version, shareURI: width.url }];
+    size = { uri: mobileOptimizedSrc, messageId: sourceMessage.id, guildId, channelId: sourceMessage.channel_id, mediaIndex, width: width.width, height: width.height, sourceURI: width.url, accessoryType: "embed", noCarousel: false, spoiler: hasSpoilerEmbeds, flags: tmp14.flags, obscure: tmp16, contentScanVersion: content_scan_version, contentType: width.contentType, shareURI: width.url };
+    const items = [size, { uri: animatedMediaUrl, messageId: sourceMessage.id, guildId, channelId: sourceMessage.channel_id, mediaIndex, width: width.width, height: width.height, sourceURI: width.url, accessoryType: "embed", noCarousel: false, spoiler: hasSpoilerEmbeds, contentType: width.contentType, flags: images.flags, obscure: tmp16, contentScanVersion: content_scan_version, shareURI: width.url }];
     return items;
   });
 }
-export function extractMediaSourcesFromComponent(message2, components, guild_id, tmp10Result14, componentMediaIndex) {
+export function extractMediaSourcesFromComponent(sourceMessage, renderedComponents, guild_id, tmp6Result16, componentMediaIndex) {
   let items1;
-  _require = message2;
+  _require = sourceMessage;
   let closure_1 = guild_id;
   let tmp = _require;
   const obj = require("InteractionComponentUtils");
-  const flattenComponentsResult = obj.flattenComponents(components);
-  const value = flattenComponentsResult.get(tmp10Result14);
+  const flattenComponentsResult = obj.flattenComponents(renderedComponents);
+  const value = flattenComponentsResult.get(tmp6Result16);
   if (null == value) {
     return null;
   } else {
@@ -708,7 +708,7 @@ export function extractMediaSourcesFromComponent(message2, components, guild_id,
       dependencyMap = num2;
       const items = value.items;
       const mapped = items.map((media, index) => {
-        let tmp = toMediaSourceFromUnfurledMedia(message2, guild_id, media.media, media.description, media.spoiler);
+        let tmp = toMediaSourceFromUnfurledMedia(sourceMessage, guild_id, media.media, media.description, media.spoiler);
         if (null == tmp) {
           tmp = null;
           if (index < closure_2) {
@@ -721,7 +721,7 @@ export function extractMediaSourcesFromComponent(message2, components, guild_id,
       const obj2 = { initialIndex: dependencyMap, sources: mapped.filter(tmp(1258).isNotNullish) };
       return obj2;
     } else if (tmp(2125).ComponentType.THUMBNAIL === type) {
-      const tmp7 = toMediaSourceFromUnfurledMedia(message2, guild_id, value.media, value.description, value.spoiler);
+      const tmp7 = toMediaSourceFromUnfurledMedia(sourceMessage, guild_id, value.media, value.description, value.spoiler);
       let tmp8 = null;
       if (null != tmp7) {
         const obj3 = { initialIndex: 0, sources: items1 };
@@ -874,7 +874,7 @@ export function downloadMediaAssetWithContentType(uri) {
       const tmpResult4 = ToastUtils;
       tmpResult4.presentVideoSaved();
     }
-    const MediaViewerAnalytics = tmp(9017).MediaViewerAnalytics;
+    const MediaViewerAnalytics = tmp(8989).MediaViewerAnalytics;
     const result = MediaViewerAnalytics.trackMediaViewerDownloadButtonTapped({ fileSize, mimeType: contentType });
   }, handleDownloadError);
 }

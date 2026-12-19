@@ -1,10 +1,10 @@
-// Module ID: 9716
-// Function ID: 9717
+// Module ID: 9688
+// Function ID: 9689
 // Name: GameProfileGameClaimCta
-// Dependencies: [5, 19, 1071, 21, 9518, 9717, 9721, 2125, 5869, 1114, 2]
+// Dependencies: [5, 19, 1071, 21, 9490, 9689, 9693, 2125, 5841, 1114, 2]
 // Exports: default
 
-// Module 9716 (GameProfileGameClaimCta)
+// Module 9688 (GameProfileGameClaimCta)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -38,7 +38,7 @@ export default function GameProfileGameClaimCta(trackAction) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -68,7 +68,7 @@ export default function GameProfileGameClaimCta(trackAction) {
           return obj;
         } else {
           trackAction = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp4) {
         trackAction = 3;
@@ -87,7 +87,7 @@ export default function GameProfileGameClaimCta(trackAction) {
     tmp2 = null;
     if (!flag) {
       const tmp4 = trackAction;
-      const Button = trackAction(5869).Button;
+      const Button = trackAction(5841).Button;
       const intl = trackAction(1114).intl;
       tmp2 = <Button variant="secondary" size="md" text={intl.string(trackAction(1114).t["mqg+to"])} onPress={callback} />;
     }

@@ -1,10 +1,10 @@
-// Module ID: 10240
-// Function ID: 10241
+// Module ID: 10212
+// Function ID: 10213
 // Name: GPlayActionCreators
-// Dependencies: [109, 5, 17, 10241, 502, 6134, 1071, 6135, 1393, 1082, 3, 8721, 7841, 5986, 572, 2195, 559, 1484, 1382, 1259, 5762, 1114, 1288, 5143, 2]
+// Dependencies: [109, 5, 17, 10213, 502, 6106, 1071, 6107, 1393, 1082, 3, 8693, 7813, 5958, 572, 2195, 559, 1484, 1382, 1259, 5734, 1114, 1288, 10214, 5115, 2]
 // Exports: downgradeSubscription, ensureSkusLoaded, loadUserCountry, purchase, retainInAppSkus, sendPaymentCompleteAnalytics, subscribe, updatePendingDowngrade, verifyPurchase
 
-// Module 10240 (GPlayActionCreators)
+// Module 10212 (GPlayActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
 import BackoffDefault from "Backoff" /* 559 */;
@@ -14,15 +14,15 @@ import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import NetworkUtilsDefault from "NetworkUtils" /* 1484 */;
 import BillingPlatformUtils from "BillingPlatformUtils" /* 2195 */;
-import BillingUtils from "BillingUtils" /* 5143 */;
-import ProductIds from "ProductIds" /* 8721 */;
+import BillingUtils from "BillingUtils" /* 5115 */;
+import ProductIds from "ProductIds" /* 8693 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GPlayAnalyticsStore from "GPlayAnalyticsStore" /* 10241 */;
+import GPlayAnalyticsStore from "GPlayAnalyticsStore" /* 10213 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import IAPStore from "IAPStore" /* 6134 */;
+import IAPStore from "IAPStore" /* 6106 */;
 import Constants_mod from "Constants" /* 1071 */;
-import Constants_mod2 from "Constants" /* 6135 */;
+import Constants_mod2 from "Constants" /* 6107 */;
 import PremiumConstants from "PremiumConstants" /* 1393 */;
 import size from "module_2" /* 2 */;
 
@@ -36,8 +36,8 @@ let closure_15;
 let closure_18;
 let closure_19;
 let map1;
-const f100340 = (item) => map.set(item, closure_1);
-const f100346 = async () => {
+const f100239 = (item) => map.set(item, closure_1);
+const f100245 = async () => {
   closure_0 = [...arguments];
   let c5 = 0;
   let c6 = 0;
@@ -52,7 +52,7 @@ const f100346 = async () => {
       } else if (arg0 === 2) {
         return { value, done: true };
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -113,7 +113,7 @@ const f100346 = async () => {
             throw closure_2;
           } else {
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } else if (arg0 === 1) {
           c6 = 3;
@@ -183,7 +183,7 @@ let obj = function _fetchDesktopSubscriptionSkus() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       while (true) {
@@ -485,7 +485,7 @@ obj = function _resumeInAppSkuRetry() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -522,7 +522,7 @@ obj = function _resumeInAppSkuRetry() {
           }
         }
         c2 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       } catch (tmp15) {
         c2 = 3;
         throw tmp15;
@@ -678,7 +678,7 @@ function retryFailedInAppSkus() {
           }
         }
       });
-      const item2 = found.forEach(f100340);
+      const item2 = found.forEach(f100239);
     } else {
       const tmp6 = c40;
       if (!tmp6) {
@@ -702,7 +702,7 @@ obj = function _loadUserCountry() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -737,7 +737,7 @@ obj = function _loadUserCountry() {
           obj = closure_129_1(closure_129_2[14]);
           obj.dispatch(obj6);
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp12) {
         c3 = 3;
@@ -768,7 +768,7 @@ obj = function _subscribe() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -824,7 +824,7 @@ obj = function _subscribe() {
               c9 = 0;
             }
             c11 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp37) {
           closure_8 = tmp37;
@@ -844,7 +844,8 @@ obj = function _verifyPurchase() {
   obj = _asyncToGenerator(async (arg0, value) => {
     let closure_1;
     let load_id;
-    let obj7;
+    let obj5;
+    let obj9;
     let closure_0 = arg0;
     gift_info_options = value;
     if (c8 === 2) {
@@ -857,13 +858,13 @@ obj = function _verifyPurchase() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c6;
       try {
         let closure_2;
-        let productId;
+        let body;
         c8 = 2;
         if (0 === c7) {
           if (arg0 === 1) {
@@ -874,70 +875,69 @@ obj = function _verifyPurchase() {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            let tmp46;
-            let tmp47;
+            let tmp59;
+            let tmp60;
             closure_4 = undefined;
             closure_5 = undefined;
-            const tmp69 = state.getState().analyticsByProductId[closure_0.productId];
-            gift_info_options = tmp69;
+            const tmp84 = state.getState().analyticsByProductId[closure_0.productId];
+            gift_info_options = tmp84;
             id = id.getId();
             const SubscriptionProductIds = require("ProductIds").SubscriptionProductIds;
             const hasItem = SubscriptionProductIds.includes(closure_0.productId);
-            let tmp48 = !hasItem;
-            closure_2 = tmp48;
-            productId = closure_0.productId;
-            const tmp72 = _require;
+            let tmp61 = !hasItem;
+            closure_2 = tmp61;
+            body = closure_0.productId;
             if (hasItem) {
-              tmp46 = null;
-              tmp47 = productId;
+              tmp59 = null;
+              tmp60 = body;
             } else {
-              tmp46 = productId;
-              tmp47 = null;
+              tmp59 = body;
+              tmp60 = null;
             }
             if (!hasItem) {
-              tmp48 = null != tmp67;
+              tmp61 = null != tmp82;
             }
-            if (tmp48) {
-              tmp48 = null == tmp67.gift_style;
+            if (tmp61) {
+              tmp61 = null == tmp82.gift_style;
             }
-            if (tmp48) {
+            if (tmp61) {
               const obj4 = { source: "verifyPurchase", sku_id: closure_0.productId };
-              const obj8 = AnalyticsUtilsDefault;
-              obj8.track(constants.GIFT_INFO_OPTIONS_MISSING, obj4);
+              const obj7 = AnalyticsUtilsDefault;
+              obj7.track(constants.GIFT_INFO_OPTIONS_MISSING, obj4);
             }
             c6 = 1;
-            const HTTP = tmp72(dependencyMap[22]).HTTP;
-            const request = { url: constants2.VERIFY_PURCHASE, body: productId, rejectWithError: false };
-            productId = { purchase_token: closure_0.purchaseToken, user_id: id, package_name: closure_0.packageName, subscription_sku_id: tmp47, one_time_purchase_sku_id: tmp46, gift_info_options, one_time_purchase_options: { consume_on_validate: true }, load_id };
+            body = require("HTTPUtils").HTTP;
+            const request = { url: constants2.VERIFY_PURCHASE, body: obj5, rejectWithError: false };
+            obj5 = { purchase_token: closure_0.purchaseToken, user_id: id, package_name: closure_0.packageName, subscription_sku_id: tmp60, one_time_purchase_sku_id: tmp59, gift_info_options, one_time_purchase_options: { consume_on_validate: true }, load_id };
             load_id = undefined;
-            const post = HTTP.post;
-            if (tmp69 != null) {
-              load_id = tmp69.load_id;
+            const post = body.post;
+            if (tmp84 != null) {
+              load_id = tmp84.load_id;
             }
             if (load_id == null) {
               load_id = null;
             }
             c7 = 2;
             c8 = 1;
-            const obj5 = { value: post(request), done: false };
-            return obj5;
+            const obj6 = { value: post(request), done: false };
+            return obj6;
           }
         } else if (1 === tmp4) {
           c6 = 0;
           closure_6 = closure_5;
-          productId = closure_132_53;
-          const obj6 = { tags: obj7 };
-          obj7 = { productId: closure_0.productId };
-          closure_132_53(closure_6, obj6);
+          body = closure_6;
+          const obj8 = { tags: obj9 };
+          obj9 = { productId: closure_0.productId };
+          closure_132_53(closure_6, obj8);
           if (null != gift_info_options) {
             const succeededOnlyFields2 = gift_info_options.succeededOnlyFields;
             closure_5 = closure_132_7(gift_info_options, closure_132_6);
-            productId = closure_132_1(closure_132_2[19]);
-            const obj9 = { payment_gateway: closure_132_20.GOOGLE };
-            const track = productId.track;
+            body = closure_132_1(closure_132_2[19]).track;
+            const obj10 = { payment_gateway: closure_132_20.GOOGLE };
             const PAYMENT_FLOW_FAILED = closure_132_13.PAYMENT_FLOW_FAILED;
+            const tmp50 = closure_132_1(closure_132_2[19]);
             const merged = Object.assign(closure_5);
-            track(PAYMENT_FLOW_FAILED, obj9);
+            body(PAYMENT_FLOW_FAILED, obj10);
           }
           throw closure_6;
         } else if (arg0 === 1) {
@@ -946,30 +946,44 @@ obj = function _verifyPurchase() {
         } else if (arg0 === 2) {
           c6 = 0;
           c8 = 3;
-          const obj10 = { value, done: true };
-          return obj10;
+          const obj11 = { value, done: true };
+          return obj11;
         } else {
-          productId = value;
+          body = value;
+          let isActive = null != gift_info_options && closure_0.isActive;
+          if (isActive) {
+            body = body.body;
+            let verified_sku_id;
+            if (body != null) {
+              verified_sku_id = body.verified_sku_id;
+            }
+            isActive = null != verified_sku_id;
+          }
+          if (isActive) {
+            body = closure_132_0(closure_132_2[23]);
+            const _HermesInternal = HermesInternal;
+            const result = body.fireCheckoutSucceededSurvey("google:" + closure_0.purchaseToken);
+          }
           if (null != gift_info_options) {
-            const tmp6 = closure_2;
-            if (!tmp6) {
+            const tmp19 = closure_2;
+            if (!tmp19) {
               const succeededOnlyFields = gift_info_options.succeededOnlyFields;
               closure_4 = closure_132_7(gift_info_options, closure_132_5);
               obj = closure_132_1(closure_132_2[19]);
-              obj.track(closure_132_13.PAYMENT_FLOW_COMPLETED, closure_4);
+              body = obj.track(closure_132_13.PAYMENT_FLOW_COMPLETED, closure_4);
               closure_132_9(closure_0.productId);
             }
           }
           c6 = 0;
           c8 = 3;
-          const obj11 = { value: productId.body, done: true };
-          return obj11;
+          const obj12 = { value: body.body, done: true };
+          return obj12;
         }
-      } catch (tmp57) {
-        closure_5 = tmp57;
+      } catch (tmp71) {
+        closure_5 = tmp71;
         if (0 === c6) {
           c8 = 3;
-          throw tmp57;
+          throw tmp71;
         } else {
           c7 = 1;
         }
@@ -1096,7 +1110,7 @@ _asyncToGenerator(async (arg0, value) => {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     let c4;
@@ -1205,7 +1219,7 @@ _asyncToGenerator(async (arg0, value) => {
   }
 });
 const loadSubscriptionSkus = "loadSubscriptionSkus";
-const importDefaultResultResult = _asyncToGenerator(f100346);
+const importDefaultResultResult = _asyncToGenerator(f100245);
 _asyncToGenerator(async () => {
   let closure_0 = arg0;
   let c5 = 0;
@@ -1243,7 +1257,7 @@ _asyncToGenerator(async () => {
       } else if (arg0 === 2) {
         return { value, done: true };
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -1348,7 +1362,7 @@ _asyncToGenerator(async () => {
   return iter;
 });
 const loadInAppSkus = "loadInAppSkus";
-const importDefaultResultResult1 = _asyncToGenerator(f100346);
+const importDefaultResultResult1 = _asyncToGenerator(f100245);
 _asyncToGenerator(async (arg0, value) => {
   if (c0 === 2) {
     c0 = 3;
@@ -1360,7 +1374,7 @@ _asyncToGenerator(async (arg0, value) => {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -1389,7 +1403,7 @@ _asyncToGenerator(async (arg0, value) => {
         return obj;
       } else {
         c0 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } catch (tmp7) {
       c0 = 3;
@@ -1398,7 +1412,7 @@ _asyncToGenerator(async (arg0, value) => {
   }
 });
 const loadSkus = "loadSkus";
-const importDefaultResultResult2 = _asyncToGenerator(f100346);
+const importDefaultResultResult2 = _asyncToGenerator(f100245);
 let tmp11 = new BackoffDefault(5000, 300000, true);
 let closure_29 = tmp11;
 let c30 = 0;
@@ -1433,7 +1447,7 @@ _asyncToGenerator(async (arg0, offer_id, arg2) => {
       } else if (arg0 === 2) {
         return { value, done: true };
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -1486,7 +1500,7 @@ _asyncToGenerator(async (arg0, offer_id, arg2) => {
         } else {
           v0 = 0;
           c9 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp32) {
         closure_6 = tmp32;
@@ -1512,7 +1526,7 @@ let _require = _asyncToGenerator(async (arg0, value) => {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     let c3;
@@ -1568,7 +1582,7 @@ let _require = _asyncToGenerator(async (arg0, value) => {
             }
             if (true !== hasItem1) {
               const obj6 = { tags: { source: "getUserCountry" } };
-              const obj3 = closure_129_0(closure_129_2[23]);
+              const obj3 = closure_129_0(closure_129_2[24]);
               const result = obj3.captureBillingException(_require, obj6);
             }
             c5 = 3;
@@ -1609,7 +1623,7 @@ let _require = _asyncToGenerator(async (arg0, value) => {
 });
 let c1 = true;
 const getUserCountry = "getUserCountry";
-const importDefaultResultResult3 = _asyncToGenerator(f100346);
+const importDefaultResultResult3 = _asyncToGenerator(f100245);
 let items1 = [, , , , ];
 ({ SERVICE_DISCONNECTED: arr2[0], SERVICE_TIMEOUT: arr2[1], BILLING_UNAVAILABLE: arr2[2], BILLING_CLIENT_NOT_READY: arr2[3], DEVELOPER_ERROR: arr2[4] } = Constants.GPlayBillingResult);
 const set3 = new Set(items1.map(String));
@@ -1657,7 +1671,7 @@ export function ensureSkusLoaded(items) {
         }
         if (isOnlineResult) {
           const tmp13 = (async (arg0, value) => {
-            const f143984 = (item) => null != product.getProduct(item);
+            const f143896 = (item) => null != product.getProduct(item);
             if (c5 === 2) {
               c5 = 3;
               throw new TypeError("Generator functions may not be called on executing generators");
@@ -1668,7 +1682,7 @@ export function ensureSkusLoaded(items) {
                 const obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "+95" };
               }
             } else {
               let c3;
@@ -1695,7 +1709,7 @@ export function ensureSkusLoaded(items) {
                   c3 = 0;
                   c31 = null;
                   const tmp19 = closure_2;
-                  if (closure_129_0.every(f143984)) {
+                  if (closure_129_0.every(f143896)) {
                     closure_1_29.succeed();
                     let closure_30 = 0;
                   } else {
@@ -1710,7 +1724,7 @@ export function ensureSkusLoaded(items) {
                 } else if (arg0 === 2) {
                   c3 = 0;
                   c31 = null;
-                  if (closure_129_0.every(f143984)) {
+                  if (closure_129_0.every(f143896)) {
                     closure_1_29.succeed();
                     closure_30 = 0;
                   } else {
@@ -1724,7 +1738,7 @@ export function ensureSkusLoaded(items) {
                 } else {
                   c3 = 0;
                   c31 = null;
-                  if (closure_129_0.every(f143984)) {
+                  if (closure_129_0.every(f143896)) {
                     closure_1_29.succeed();
                     closure_30 = 0;
                   } else {
@@ -1733,7 +1747,7 @@ export function ensureSkusLoaded(items) {
                     closure_30 = timestamp2 + closure_1_29.fail();
                   }
                   c5 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "JSON", done: "+95" };
                 }
               } catch (tmp28) {
                 closure_2 = tmp28;
@@ -1871,7 +1885,7 @@ export function retainInAppSkus(c0) {
         }
       }
     });
-    const item2 = found.forEach(f100340);
+    const item2 = found.forEach(f100239);
   }
   const items1 = [...set1];
   if (items1.some(hasInAppSkuRetries)) {
@@ -1914,7 +1928,7 @@ export function retainInAppSkus(c0) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -1978,7 +1992,7 @@ export function retainInAppSkus(c0) {
             }
           });
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp9) {
         c3 = 3;

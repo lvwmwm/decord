@@ -1,9 +1,9 @@
-// Module ID: 17184
-// Function ID: 17185
+// Module ID: 17240
+// Function ID: 17241
 // Name: HarvesterConstants
 // Dependencies: [2]
 
-// Module 17184 (HarvesterConstants)
+// Module 17240 (HarvesterConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/harvester/HarvesterConstants.tsx");

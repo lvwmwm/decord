@@ -1,9 +1,9 @@
-// Module ID: 14274
-// Function ID: 14275
+// Module ID: 14342
+// Function ID: 14343
 // Name: PremiumMarketingFloatingSubscribeExperiment
 // Dependencies: [1455, 2]
 
-// Module 14274 (PremiumMarketingFloatingSubscribeExperiment)
+// Module 14342 (PremiumMarketingFloatingSubscribeExperiment)
 import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 

@@ -1,13 +1,13 @@
-// Module ID: 13780
-// Function ID: 13781
+// Module ID: 13851
+// Function ID: 13852
 // Name: useGameServerFeaturedGameNames
-// Dependencies: [8627, 9484, 1114, 3520, 2]
+// Dependencies: [8599, 9456, 1114, 3490, 2]
 // Exports: default
 
-// Module 13780 (useGameServerFeaturedGameNames)
-import _modDef3520 from "module_3520" /* 3520 */;
-import useGame from "useGame" /* 9484 */;
-import GameServerConstants from "GameServerConstants" /* 8627 */;
+// Module 13851 (useGameServerFeaturedGameNames)
+import _modDef3490 from "module_3490" /* 3490 */;
+import useGame from "useGame" /* 9456 */;
+import GameServerConstants from "GameServerConstants" /* 8599 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -27,7 +27,7 @@ export default function useGameServerFeaturedGameNames() {
   }
   if (name == null) {
     const intl = tmp(1114).intl;
-    name = intl.string(_modDef3520["1Ar+xX"]);
+    name = intl.string(_modDef3490["1Ar+xX"]);
   }
   const obj3 = { gameName: name, gameName2: name1 };
   name1 = undefined;
@@ -36,7 +36,7 @@ export default function useGameServerFeaturedGameNames() {
   }
   if (name1 == null) {
     const intl2 = tmp(1114).intl;
-    name1 = intl2.string(_modDef3520.GpNuPI);
+    name1 = intl2.string(_modDef3490.GpNuPI);
   }
   return obj3;
 };

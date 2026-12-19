@@ -1,26 +1,26 @@
-// Module ID: 16891
-// Function ID: 16892
+// Module ID: 16947
+// Function ID: 16948
 // Name: UserPrimaryGuildListBottomSheet
-// Dependencies: [32, 19, 17, 8544, 21, 5327, 1382, 575, 8822, 5361, 6952, 5764, 1114, 6803, 11879, 9487, 7045, 14828, 12, 5336, 14831, 14832, 7789, 7804, 7747, 5869, 7516, 7748, 5855, 7722, 8348, 2]
+// Dependencies: [32, 19, 17, 8516, 21, 5299, 1382, 575, 8794, 5333, 6924, 5736, 1114, 6775, 12033, 9459, 7017, 14897, 12, 5308, 14900, 14901, 7761, 7776, 7719, 5841, 7488, 7720, 5827, 7694, 8320, 2]
 // Exports: default
 
-// Module 16891 (UserPrimaryGuildListBottomSheet)
+// Module 16947 (UserPrimaryGuildListBottomSheet)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl9 from "intl" /* 1114 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5336 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
-import GuildIconDefault from "GuildIcon" /* 6803 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7789 */;
-import _mod8348 from "module_8348" /* 8348 */;
-import GuildTagConstants from "GuildTagConstants" /* 8544 */;
-import GuildTagAnalytics from "GuildTagAnalytics" /* 14831 */;
-import openGuildTagCreateFlowDefault from "openGuildTagCreateFlow" /* 14832 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5308 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
+import GuildIconDefault from "GuildIcon" /* 6775 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7761 */;
+import _mod8320 from "module_8320" /* 8320 */;
+import GuildTagConstants from "GuildTagConstants" /* 8516 */;
+import GuildTagAnalytics from "GuildTagAnalytics" /* 14900 */;
+import openGuildTagCreateFlowDefault from "openGuildTagCreateFlow" /* 14901 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import size from "module_2" /* 2 */;
 
@@ -67,15 +67,15 @@ let closure_11 = react.memo(function Item(item) {
   let guildTagBadgeUrl = null != item;
   if (guildTagBadgeUrl) {
     let badge;
-    const getGuildTagBadgeUrl = item(8822).getGuildTagBadgeUrl;
+    const getGuildTagBadgeUrl = item(8794).getGuildTagBadgeUrl;
     let id = item.id;
-    item(8822);
+    item(8794);
     if (profile != null) {
       badge = profile.badge;
     }
     guildTagBadgeUrl = getGuildTagBadgeUrl(id, badge, GuildTagBadgeSize.SIZE_24);
   }
-  let obj = item(5361);
+  let obj = item(5333);
   const radioA11yNative = obj.useRadioA11yNative({ selected });
   ({ accessibilityRole, accessibilityState } = radioA11yNative);
   const obj2 = {
@@ -100,7 +100,7 @@ let closure_11 = react.memo(function Item(item) {
     accessibilityState,
     trailing: tmp15(tmp16, obj5)
   };
-  const TableRow = item(6952).TableRow;
+  const TableRow = item(6924).TableRow;
   if (null != item) {
     name = item.name;
   } else {
@@ -108,14 +108,14 @@ let closure_11 = react.memo(function Item(item) {
     name = intl.string(tmp8(1114).t.PoWNfe);
   }
   if (null != item) {
-    const obj3 = { style: tmp.guildIcon, guild: item, size: item(6803).GuildIconSizes.SMALL_32 };
+    const obj3 = { style: tmp.guildIcon, guild: item, size: item(6775).GuildIconSizes.SMALL_32 };
     const tmp14 = GuildIconDefault;
     tmp11Result = tmp11(tmp14, obj3);
   } else {
     tmp11Result = null;
     if (showNoneIcon) {
-      const obj4 = { IconComponent: item(11879).DenyIcon };
-      const Icon = tmp8(6952).TableRow.Icon;
+      const obj4 = { IconComponent: item(12033).DenyIcon };
+      const Icon = tmp8(6924).TableRow.Icon;
       tmp11Result = tmp11(Icon, obj4);
     }
   }
@@ -130,10 +130,10 @@ let closure_11 = react.memo(function Item(item) {
     const obj11 = { containerStyles: null, textStyle: null, guildTag: tag, guildBadge: guildTagBadgeUrl, badgeSize: GuildTagBadgeSize.SIZE_16, textVariant: "heading-sm/semibold", textColor: "text-strong" };
     ({ tag: obj6.containerStyles, tagStyles: obj6.textStyle } = tmp);
     tag = profile.tag;
-    const BaseGuildTagChiplet = tmp8(9487).BaseGuildTagChiplet;
+    const BaseGuildTagChiplet = tmp8(9459).BaseGuildTagChiplet;
     tmp11Result2 = tmp11(BaseGuildTagChiplet, obj11);
   }
-  items = [tmp11Result2, closure_7(item(7045).FormRadio, { selected })];
+  items = [tmp11Result2, closure_7(item(7017).FormRadio, { selected })];
   return closure_7(TableRow, obj2);
 });
 const UserPrimaryGuildListBottomSheet_str = "UserPrimaryGuildListBottomSheet";
@@ -202,7 +202,7 @@ export default function UserPrimaryGuildListBottomSheet(availableGuilds) {
   first = tmp7[0];
   const tmp9 = tmp7[1];
   ref = react.useRef(null);
-  const tmp6Result = tmp6(14828);
+  const tmp6Result = tmp6(14897);
   const guildTagCreationUpsell = tmp6Result.useGuildTagCreationUpsell(UserPrimaryGuildListBottomSheet_str);
   ({ creatableGuilds: c7, isUpsellVisible } = guildTagCreationUpsell);
   let items = [availableGuilds];
@@ -268,14 +268,14 @@ export default function UserPrimaryGuildListBottomSheet(availableGuilds) {
     if (null == selectedGuildId) {
       if (isUpsellVisible) {
         let obj = { children: items4 };
-        const ActionSheet = tmp6(7804).ActionSheet;
+        const ActionSheet = tmp6(7776).ActionSheet;
         let obj2 = { title: stringResult, subtitle: intl7.string(tmp6(1114).t["NV+MBV"]) };
-        const BottomSheetTitleHeader = tmp6(7747).BottomSheetTitleHeader;
+        const BottomSheetTitleHeader = tmp6(7719).BottomSheetTitleHeader;
         intl7 = tmp6(1114).intl;
         items4 = [c7(BottomSheetTitleHeader, obj2), ];
         const obj3 = { style: tmp.emptyState, children: c7(Button2, obj4) };
         obj4 = { text: intl8.string(tmp6(1114).t["65zBhE"]), onPress: handleCreateGuildTag };
-        Button2 = tmp6(5869).Button;
+        Button2 = tmp6(5841).Button;
         intl8 = tmp6(1114).intl;
         items4[1] = c7(first, obj3);
         return memo(ActionSheet, obj);
@@ -283,13 +283,13 @@ export default function UserPrimaryGuildListBottomSheet(availableGuilds) {
     }
   }
   const obj5 = { placeholder: intl2.string(tmp6(1114).t.uohsSv), accessibilityLabel: intl3.string(tmp6(1114).t.uohsSv), onChange: tmp9 };
-  const SearchBar = tmp6(7516).SearchBar;
+  const SearchBar = tmp6(7488).SearchBar;
   intl2 = tmp6(1114).intl;
   intl3 = tmp6(1114).intl;
   const tmp17 = c7(SearchBar, obj5);
   const obj6 = { scrollable: true, startExpanded: !isUserProfileEditingRefresh, header: memo(tmp19, obj12), children: c7(BottomSheetFlashList, obj13) };
-  const obj7 = { style: tmp.titleContainer, children: c7(tmp6(5855).Text, { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", accessibilityRole: "header", children: stringResult }) };
-  const BottomSheet = tmp6(7748).BottomSheet;
+  const obj7 = { style: tmp.titleContainer, children: c7(tmp6(5827).Text, { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", accessibilityRole: "header", children: stringResult }) };
+  const BottomSheet = tmp6(7720).BottomSheet;
   const items5 = [c7(first, obj7), ];
   const obj8 = { style: tmp.searchContainer, children: tmp18Result };
   tmp18Result = tmp17;
@@ -299,7 +299,7 @@ export default function UserPrimaryGuildListBottomSheet(availableGuilds) {
     const obj9 = { style: tmp.searchRow, children: items6 };
     items6 = [c7(first, obj10), ];
     const obj11 = { text: intl4.string(tmp6(1114).t.CumH4u), accessibilityLabel: intl5.string(tmp6(1114).t.xO5QzM), variant: "secondary", size: "lg", onPress: handleCreateGuildTag };
-    const Button = tmp6(5869).Button;
+    const Button = tmp6(5841).Button;
     intl4 = tmp6(1114).intl;
     intl5 = tmp6(1114).intl;
     items6[1] = c7(Button, obj11);
@@ -316,7 +316,7 @@ export default function UserPrimaryGuildListBottomSheet(availableGuilds) {
     ListEmptyComponent: c7(Text, obj14),
     ItemSeparatorComponent() {
       const obj = { iconPush: true, style: divider.divider };
-      return metroImportDefault(_mod8348.FormDivider, obj);
+      return metroImportDefault(_mod8320.FormDivider, obj);
     },
     data: memo1,
     contentContainerStyle: { padding: 16 },
@@ -350,9 +350,9 @@ export default function UserPrimaryGuildListBottomSheet(availableGuilds) {
       return tmp(tmp2, obj);
     }
   };
-  BottomSheetFlashList = tmp6(7722).BottomSheetFlashList;
+  BottomSheetFlashList = tmp6(7694).BottomSheetFlashList;
   obj14 = { variant: "body-md/normal", color: "text-muted", style: tmp.noResults, children: intl6.formatToPlainString(tmp6(1114).t.ZGVL3g, { count: 0 }) };
-  Text = tmp6(5855).Text;
+  Text = tmp6(5827).Text;
   intl6 = tmp6(1114).intl;
   return c7(BottomSheet, obj6);
 };

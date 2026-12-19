@@ -1,25 +1,25 @@
-// Module ID: 6151
-// Function ID: 6152
+// Module ID: 6123
+// Function ID: 6124
 // Name: UserOfferStore
-// Dependencies: [6152, 6153, 8731, 6155, 1391, 8498, 2187, 1393, 1082, 15469, 6157, 12, 504, 1455, 15470, 2182, 15471, 572, 2]
+// Dependencies: [6124, 6125, 8703, 6127, 1391, 8470, 2187, 1393, 1082, 15529, 6129, 12, 504, 1455, 15530, 2182, 15531, 572, 2]
 
-// Module 6151 (UserOfferStore)
+// Module 6123 (UserOfferStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1082 */;
 import ApexExperiment from "ApexExperiment" /* 1455 */;
 import PremiumUtils from "PremiumUtils" /* 2182 */;
-import OfferDateUtils from "OfferDateUtils" /* 6157 */;
-import ClearFetchingOfferCacheExperimentDefault from "ClearFetchingOfferCacheExperiment" /* 15469 */;
-import PremiumOfferReminderExperiment from "PremiumOfferReminderExperiment" /* 15470 */;
-import shouldIncludeGenericTrialOffers from "shouldIncludeGenericTrialOffers" /* 15471 */;
-import DiscountRecord from "DiscountRecord" /* 6152 */;
-import ReferralTrialStore from "ReferralTrialStore" /* 6153 */;
-import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8731 */;
-import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6155 */;
+import OfferDateUtils from "OfferDateUtils" /* 6129 */;
+import ClearFetchingOfferCacheExperimentDefault from "ClearFetchingOfferCacheExperiment" /* 15529 */;
+import PremiumOfferReminderExperiment from "PremiumOfferReminderExperiment" /* 15530 */;
+import shouldIncludeGenericTrialOffers from "shouldIncludeGenericTrialOffers" /* 15531 */;
+import DiscountRecord from "DiscountRecord" /* 6124 */;
+import ReferralTrialStore from "ReferralTrialStore" /* 6125 */;
+import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8703 */;
+import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6127 */;
 import UserStore from "UserStore" /* 1391 */;
-import EntitlementStore from "EntitlementStore" /* 8498 */;
+import EntitlementStore from "EntitlementStore" /* 8470 */;
 import SubscriptionStore from "SubscriptionStore" /* 2187 */;
 import PremiumConstants from "PremiumConstants" /* 1393 */;
 import size from "module_2" /* 2 */;

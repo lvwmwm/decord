@@ -1,63 +1,98 @@
 // Module ID: 5374
 // Function ID: 5375
-// Dependencies: [17, 5375, 5376]
-// Exports: isRuntimeAlive
+// Dependencies: [32, 19, 5363]
+// Exports: useRive
 
 // Module 5374
-import react_native from "react-native" /* 17 */;
-import _mod5375 from "module_5375" /* 5375 */;
-import ModuleNotFoundError from "ModuleNotFoundError" /* 5376 */;
+import react2 from "react" /* 5363 */;
+import _slicedToArray from "_slicedToArray" /* 32 */;
+import react from "react" /* 19 */;
 
-let installedNitro1;
-function getInstalledNitro() {
-  return global.NitroModulesProxy;
-}
-const TurboModuleRegistry = react_native.TurboModuleRegistry;
-const installedNitro = getInstalledNitro();
-if (null != installedNitro) {
-  installedNitro1 = installedNitro;
-  if (installedNitro.version !== _mod5375.version) {
-    const _Error2 = Error;
-    const version = installedNitro.version;
-    const _HermesInternal2 = HermesInternal;
-    const self5 = this;
-    const self6 = this;
-    const error = new Error("Nitro was installed twice: once with native version " + version + " and once with JS version " + _mod5375.version + ". This usually means react-native-nitro-modules exists multiple times in node_modules (e.g. in monorepos or double-linked setups).");
-    throw error;
-  }
-} else {
-  try {
-    const enforcing = TurboModuleRegistry.getEnforcing("NitroModules");
-    const installResult = enforcing.install();
-    if (null != installResult) {
-      const _Error = Error;
-      const _HermesInternal = HermesInternal;
-      const self = this;
-      const self2 = this;
-      const error1 = new Error("Failed to install Nitro: " + installResult);
-      throw error1;
-    } else {
-      installedNitro1 = getInstalledNitro();
-      if (null == installedNitro1) {
-        const _Error3 = Error;
-        const self7 = this;
-        const self8 = this;
-        const error2 = new Error("NitroModules was installed, but `global.NitroModulesProxy` was null!");
-        const self9 = this;
-        const self10 = this;
-        const moduleNotFoundError = new ModuleNotFoundError.ModuleNotFoundError(error2);
-        throw moduleNotFoundError;
+let ref;
+
+let c3;
+let closure_4;
+let useCallback;
+({ useRef: c3, useCallback, useState: closure_4 } = react);
+
+export function useRive() {
+  let closure_129_1;
+  let first;
+  let tmp4;
+  let tmp6;
+  let tmp7;
+  const obj = react2;
+  const cResult = obj.c(4);
+  const tmp2 = _false(null);
+  let closure_0 = tmp2;
+  const tmp3 = _slicedToArray(React3(null), 2);
+  [tmp4, closure_129_1] = tmp3;
+  let closure_2 = _false(null);
+  if (cResult[0] === Symbol.for("react.memo_cache_sentinel")) {
+    const fn = function t(current) {
+      ref = current;
+      if (ref.current !== current) {
+        ref.current = current;
+        if (ref2.current) {
+          let _clearTimeout = clearTimeout;
+          clearTimeout(tmp9.current);
+        }
+        const self = this;
+        const self2 = this;
+        const promise = new Promise((arg0, arg1) => {
+          let closure_0 = arg1;
+          ref.current = setTimeout(() => {
+            const error = new Error("Rive view ready timeout");
+            closure_0(error);
+          }, 5000);
+        });
+        let awaitViewReadyResult;
+        if (current != null) {
+          awaitViewReadyResult = current.awaitViewReady();
+        }
+        const items = [awaitViewReadyResult, promise];
+        const raceResult = race(items);
+        const nextPromise = raceResult.then((result) => {
+          if (true === result) {
+            closure_2_1(current);
+          } else {
+            const _console = console;
+            console.warn("Rive view ready check returned false");
+            closure_2_1(null);
+          }
+        });
+        const catchPromise = nextPromise.catch((error) => {
+          console.warn("Failed to initialize Rive view:", error);
+          closure_1_1(null);
+        });
+        catchPromise.finally(() => {
+          if (ref.current) {
+            const _clearTimeout = clearTimeout;
+            clearTimeout(ref.current);
+            ref.current = null;
+          }
+        });
       }
-    }
-  } catch (tmp8) {
-    const self3 = this;
-    const self4 = this;
-    const moduleNotFoundError1 = new ModuleNotFoundError.ModuleNotFoundError(tmp8);
-    throw moduleNotFoundError1;
+    };
+    cResult[0] = fn;
+    first = fn;
+  } else {
+    first = cResult[0];
   }
-}
-
-export const NitroModules = installedNitro1;
-export function isRuntimeAlive() {
-  return null != globalThis.__nitroJsiCache && null != globalThis.__nitroDispatcher;
+  if (cResult[1] === Symbol.for("react.memo_cache_sentinel")) {
+    const obj2 = { f: first };
+    cResult[1] = obj2;
+    tmp6 = obj2;
+  } else {
+    tmp6 = cResult[1];
+  }
+  if (cResult[2] !== tmp4) {
+    const obj3 = { riveRef: tmp2, riveViewRef: tmp4, setHybridRef: tmp6 };
+    cResult[2] = tmp4;
+    cResult[3] = obj3;
+    tmp7 = obj3;
+  } else {
+    tmp7 = cResult[3];
+  }
+  return tmp7;
 }

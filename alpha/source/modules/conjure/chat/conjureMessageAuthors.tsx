@@ -1,11 +1,11 @@
-// Module ID: 12047
-// Function ID: 12048
+// Module ID: 12199
+// Function ID: 12200
 // Name: conjureMessageAuthors
-// Dependencies: [5, 19, 1391, 7963, 504, 2]
+// Dependencies: [5, 19, 1391, 7935, 504, 2]
 // Exports: requestMessageAuthor, resolveMessageAuthor, useMessageAuthorUser
 
-// Module 12047 (conjureMessageAuthors)
-import UserActionCreatorsAll from "UserActionCreators" /* 7963 */;
+// Module 12199 (conjureMessageAuthors)
+import UserActionCreatorsAll from "UserActionCreators" /* 7935 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1391 */;
@@ -32,7 +32,7 @@ let obj = function _settle() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -64,7 +64,7 @@ let obj = function _settle() {
               c3 = 0;
             }
             c1 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp4) {
           if (0 === c3) {

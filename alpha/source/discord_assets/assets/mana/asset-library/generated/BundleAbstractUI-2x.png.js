@@ -1,8 +1,8 @@
-// Module ID: 20245
-// Function ID: 20246
+// Module ID: 20202
+// Function ID: 20203
 // Dependencies: [2]
 
-// Module 20245
+// Module 20202
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/BundleAbstractUI-2x.png.js");

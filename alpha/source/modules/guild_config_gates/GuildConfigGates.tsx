@@ -1,14 +1,14 @@
-// Module ID: 21016
-// Function ID: 21017
+// Module ID: 20975
+// Function ID: 20976
 // Name: GuildConfigGates
-// Dependencies: [5, 21017, 1071, 504, 1288, 572, 2]
+// Dependencies: [5, 20976, 1071, 504, 1288, 572, 2]
 // Exports: useApplicationIdentityLinkedRolesEnabled, useGuildVerificationRoleEnabled
 
-// Module 21016 (GuildConfigGates)
+// Module 20975 (GuildConfigGates)
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildConfigGatesStore from "GuildConfigGatesStore" /* 21017 */;
+import GuildConfigGatesStore from "GuildConfigGatesStore" /* 20976 */;
 import get_initialized from "get initialized" /* 504 */;
 import size from "module_2" /* 2 */;
 
@@ -53,7 +53,7 @@ let closure_3 = _asyncToGenerator(async (guildId) => {
       } else if (arg0 === 2) {
         return { value, done: true };
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -102,7 +102,7 @@ let closure_3 = _asyncToGenerator(async (guildId) => {
           dispatch(obj5);
         }
         c6 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       } catch (tmp13) {
         c6 = 3;
         throw tmp13;

@@ -1,21 +1,21 @@
-// Module ID: 14595
-// Function ID: 14596
+// Module ID: 14664
+// Function ID: 14665
 // Name: ChannelCallNavigatorIcon
-// Dependencies: [19, 17, 10030, 1071, 21, 5327, 575, 6961, 5334, 5841, 1189, 2]
+// Dependencies: [19, 17, 10002, 1071, 21, 5299, 575, 6933, 5306, 5813, 1189, 2]
 // Exports: default
 
-// Module 14595 (ChannelCallNavigatorIcon)
+// Module 14664 (ChannelCallNavigatorIcon)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import shared from "shared" /* 5334 */;
-import VisualEffectViewDefault from "VisualEffectView" /* 5841 */;
-import Pressables from "Pressables" /* 6961 */;
-import ChannelCallStore from "ChannelCallStore" /* 10030 */;
+import shared from "shared" /* 5306 */;
+import VisualEffectViewDefault from "VisualEffectView" /* 5813 */;
+import Pressables from "Pressables" /* 6933 */;
+import ChannelCallStore from "ChannelCallStore" /* 10002 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

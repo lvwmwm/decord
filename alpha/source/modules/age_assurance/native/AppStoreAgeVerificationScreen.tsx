@@ -1,14 +1,14 @@
-// Module ID: 8321
-// Function ID: 8322
+// Module ID: 8293
+// Function ID: 8294
 // Name: AppStoreAgeVerificationScreen
-// Dependencies: [5, 32, 19, 17, 21, 6091, 6096, 1508, 5982, 8322, 8339, 8143, 8145, 5854, 5855, 1114, 3684, 6187, 5869, 5992, 2]
+// Dependencies: [5, 32, 19, 17, 21, 6063, 6068, 1508, 5954, 8294, 8311, 8115, 8117, 5826, 5827, 1114, 3654, 6159, 5841, 5964, 2]
 // Exports: default
 
-// Module 8321 (AppStoreAgeVerificationScreen)
+// Module 8293 (AppStoreAgeVerificationScreen)
 import react_native from "react-native" /* 17 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5992 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 6091 */;
-import MetricEvents from "MetricEvents" /* 6096 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5964 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 6063 */;
+import MetricEvents from "MetricEvents" /* 6068 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -56,7 +56,7 @@ export default function AppStoreAgeVerificationScreen(modalSessionId) {
   navigation = obj.useNavigation();
   const tmp4 = callback1(react.useState({ type: "loading" }), 2);
   [tmp5, c2] = tmp4;
-  let obj2 = modalSessionId(5982);
+  let obj2 = modalSessionId(5954);
   const watchAgeVerificationStatusChange = obj2.useWatchAgeVerificationStatusChange(onClose);
   const items = [navigation];
   const callback = react.useCallback(() => {
@@ -76,7 +76,7 @@ export default function AppStoreAgeVerificationScreen(modalSessionId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c4;
@@ -138,7 +138,7 @@ export default function AppStoreAgeVerificationScreen(modalSessionId) {
             } else if ("accepted" === unknown_str.result) {
               c4 = 0;
               c6 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "+95" };
             } else {
               const reason = unknown_str.reason;
               unknown_str = reason;
@@ -152,7 +152,7 @@ export default function AppStoreAgeVerificationScreen(modalSessionId) {
             }
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp32) {
         status = tmp32;
@@ -192,29 +192,29 @@ export default function AppStoreAgeVerificationScreen(modalSessionId) {
       clearTimeout(closure_1);
     };
   }, items2);
-  const ModalScreen = modalSessionId(8143).ModalScreen;
-  const ModalContent = modalSessionId(8145).ModalContent;
-  const Stack = modalSessionId(5854).Stack;
+  const ModalScreen = modalSessionId(8115).ModalScreen;
+  const ModalContent = modalSessionId(8117).ModalContent;
+  const Stack = modalSessionId(5826).Stack;
   if ("loading" === tmp5.type) {
     let obj3 = { children: items3 };
     items3 = [tmp10(ActivityIndicator, { size: "large" }), ];
-    let obj4 = { variant: "body-md/medium", color: "text-strong", children: intl.string(navigation(3684).MN6I4Y) };
-    const Text = tmp(5855).Text;
+    let obj4 = { variant: "body-md/medium", color: "text-strong", children: intl.string(navigation(3654).MN6I4Y) };
+    const Text = tmp(5827).Text;
     intl = tmp(1114).intl;
     items3[1] = closure_7(Text, obj4);
     tmp15 = closure_9(closure_8, obj3);
   } else {
     let obj5 = { children: items4 };
-    let obj6 = { variant: "body-md/medium", color: "text-strong", accessibilityRole: "alert", children: intl2.string(navigation(3684).tBwanH) };
-    const Text2 = tmp(5855).Text;
+    let obj6 = { variant: "body-md/medium", color: "text-strong", accessibilityRole: "alert", children: intl2.string(navigation(3654).tBwanH) };
+    const Text2 = tmp(5827).Text;
     intl2 = tmp(1114).intl;
     items4 = [tmp10(Text2, obj6), ];
     const obj7 = { children: closure_7(Button, obj8) };
-    const ButtonGroup = tmp(6187).ButtonGroup;
+    const ButtonGroup = tmp(6159).ButtonGroup;
     obj8 = {
       variant: "primary",
       size: "lg",
-      text: intl3.string(navigation(3684)["Jx33+I"]),
+      text: intl3.string(navigation(3654)["Jx33+I"]),
       onPress() {
           const trackAgeVerificationModalClicked = AgeVerificationAnalyticsUtils.trackAgeVerificationModalClicked;
           AgeVerificationAnalyticsUtils;
@@ -222,7 +222,7 @@ export default function AppStoreAgeVerificationScreen(modalSessionId) {
           callback();
         }
     };
-    Button = tmp(5869).Button;
+    Button = tmp(5841).Button;
     intl3 = tmp(1114).intl;
     items4[1] = closure_7(ButtonGroup, obj7);
     tmp15 = closure_9(closure_8, obj5);

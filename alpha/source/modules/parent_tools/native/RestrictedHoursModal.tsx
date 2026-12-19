@@ -1,25 +1,25 @@
-// Module ID: 20562
-// Function ID: 20563
+// Module ID: 20519
+// Function ID: 20520
 // Name: RestrictedHoursModal
-// Dependencies: [32, 19, 17, 1391, 21, 5327, 575, 6797, 1636, 20563, 504, 1661, 5881, 1114, 2900, 8143, 6051, 20564, 5454, 5855, 7464, 20565, 6004, 20561, 5849, 12335, 2]
+// Dependencies: [32, 19, 17, 1391, 21, 5299, 575, 6769, 1636, 20520, 504, 1661, 5853, 1114, 2870, 8115, 6023, 20521, 5426, 5827, 7436, 20522, 5976, 20518, 5821, 12462, 2]
 // Exports: default
 
-// Module 20562 (RestrictedHoursModal)
+// Module 20519 (RestrictedHoursModal)
 import nativeDefault from "native" /* 575 */;
 import _mod1661 from "module_1661" /* 1661 */;
-import useBackPressHandlerDefault from "useBackPressHandler" /* 5849 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import timing_timing from "timing/timing" /* 5881 */;
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 6004 */;
-import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6797 */;
-import RestrictedHoursActionCreators from "RestrictedHoursActionCreators" /* 20561 */;
-import useIsInRestrictedHoursDefault from "useIsInRestrictedHours" /* 20565 */;
+import useBackPressHandlerDefault from "useBackPressHandler" /* 5821 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import timing_timing from "timing/timing" /* 5853 */;
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5976 */;
+import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6769 */;
+import RestrictedHoursActionCreators from "RestrictedHoursActionCreators" /* 20518 */;
+import useIsInRestrictedHoursDefault from "useIsInRestrictedHours" /* 20522 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1391 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

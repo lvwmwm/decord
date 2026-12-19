@@ -1,18 +1,18 @@
-// Module ID: 13632
-// Function ID: 13633
+// Module ID: 13703
+// Function ID: 13704
 // Name: EmojiSuggestionBarSmall
-// Dependencies: [19, 11229, 21, 575, 5327, 13613, 1661, 11247, 11269, 5360, 2]
+// Dependencies: [19, 11394, 21, 575, 5299, 13684, 1661, 11412, 11434, 5332, 2]
 // Exports: EmojiSuggestionBarSmall
 
-// Module 13632 (EmojiSuggestionBarSmall)
+// Module 13703 (EmojiSuggestionBarSmall)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef1661 from "module_1661" /* 1661 */;
-import EmojiPickerListConstants from "EmojiPickerListConstants" /* 11229 */;
-import EmojiPickerListRow from "EmojiPickerListRow" /* 11247 */;
-import EmojiSuggestionBarUtils from "EmojiSuggestionBarUtils" /* 13613 */;
+import EmojiPickerListConstants from "EmojiPickerListConstants" /* 11394 */;
+import EmojiPickerListRow from "EmojiPickerListRow" /* 11412 */;
+import EmojiSuggestionBarUtils from "EmojiSuggestionBarUtils" /* 13684 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let locked;
@@ -31,7 +31,7 @@ function EmojiSuggestionBarSmallAnimated(displayEmojis) {
   ({ onOccupiedHeightChange, cleanUp } = displayEmojis);
   const tmp2 = dependencyMap;
   const tmp = closure_7(displayEmojis.anchorTop);
-  let obj = displayEmojis(13613);
+  let obj = displayEmojis(13684);
   const suggestionBarHeight = obj.useSuggestionBarHeight(transitionState, cleanUp, closure_6, onOccupiedHeightChange);
   let tmp4 = displayEmojis(1661);
   let items = [closure_8, , , ];
@@ -66,7 +66,7 @@ function EmojiSuggestionBarSmallAnimated(displayEmojis) {
     if (locked) {
       let openEmojiActionSheet = react;
     } else {
-      openEmojiActionSheet = tmp2(11269).openEmojiActionSheet;
+      openEmojiActionSheet = tmp2(11434).openEmojiActionSheet;
     }
     const tmp2Result = EmojiSuggestionBarUtils;
     return <EmojiEntranceAnimation key={tmp2Result.getEmojiEntranceKey(displayEmojis, arg1)} index={arg1} reducedMotion={importDefault}>{null}</EmojiEntranceAnimation>;

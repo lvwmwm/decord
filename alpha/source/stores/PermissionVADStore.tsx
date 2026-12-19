@@ -1,17 +1,17 @@
-// Module ID: 16623
-// Function ID: 16624
+// Module ID: 16680
+// Function ID: 16681
 // Name: PermissionVADStore
-// Dependencies: [502, 5179, 2139, 5259, 5523, 5519, 1071, 572, 504, 2]
+// Dependencies: [502, 5151, 2139, 5231, 5495, 5491, 1071, 572, 504, 2]
 
-// Module 16623 (PermissionVADStore)
+// Module 16680 (PermissionVADStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
 import MediaEngineStore from "MediaEngineStore" /* 2139 */;
-import PermissionStore from "PermissionStore" /* 5259 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5523 */;
-import VoiceStateStore from "VoiceStateStore" /* 5519 */;
+import PermissionStore from "PermissionStore" /* 5231 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5495 */;
+import VoiceStateStore from "VoiceStateStore" /* 5491 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

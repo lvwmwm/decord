@@ -1,16 +1,16 @@
-// Module ID: 19352
-// Function ID: 19353
+// Module ID: 11021
+// Function ID: 11022
 // Name: ConjureFileMention
-// Dependencies: [5, 19, 17, 21, 5327, 575, 19348, 19353, 19356, 5855, 1114, 4462, 19357, 19359, 2127, 2]
+// Dependencies: [5, 19, 17, 21, 5299, 575, 11017, 11022, 11025, 5827, 1114, 4434, 10983, 11029, 2127, 2]
 // Exports: default
 
-// Module 19352 (ConjureFileMention)
+// Module 11021 (ConjureFileMention)
 import nativeDefault from "native" /* 575 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
 
 let c3, paths;
@@ -50,16 +50,16 @@ export default function ConjureFileMention(variant) {
   let context;
   const tmp = closure_9();
   const tmp3 = dependencyMap;
-  context = react.useContext(context(19348).ConjureFileMentionProjectContext);
-  let obj = context(19353);
+  context = react.useContext(context(11017).ConjureFileMentionProjectContext);
+  let obj = context(11022);
   const conjureStoredAttachment = obj.useConjureStoredAttachment(context, attachmentId);
   const obj2 = { style: tmp.chip, children: items };
   let obj3 = { projectId: context, file: conjureStoredAttachment, style: tmp.thumbnail, iconColor: conjureStoredAttachment(575).colors.MENTION_FOREGROUND };
-  const tmp10 = conjureStoredAttachment(19356);
+  const tmp10 = conjureStoredAttachment(11025);
   items = [closure_7(tmp10, obj3), ];
   let obj4 = { variant: str, style: tmp.name, children: name };
   name = undefined;
-  const Text = context(5855).Text;
+  const Text = context(5827).Text;
   const tmp6 = closure_8;
   const tmp7 = closure_6;
   if (conjureStoredAttachment != null) {
@@ -67,7 +67,7 @@ export default function ConjureFileMention(variant) {
   }
   if (name == null) {
     const intl = tmp2(1114).intl;
-    name = intl.string(tmp9(4462).ff9Q4C);
+    name = intl.string(tmp9(4434).ff9Q4C);
   }
   items[1] = closure_7(Text, obj4);
   const tmp6Result = tmp6(tmp7, obj2);
@@ -75,7 +75,7 @@ export default function ConjureFileMention(variant) {
   if (null != context) {
     tmp8Result = tmp6Result;
     if (null != conjureStoredAttachment) {
-      const CONJURE_VIEWABLE_IMAGE_TYPES = tmp2(19357).CONJURE_VIEWABLE_IMAGE_TYPES;
+      const CONJURE_VIEWABLE_IMAGE_TYPES = tmp2(10983).CONJURE_VIEWABLE_IMAGE_TYPES;
       tmp8Result = tmp6Result;
       if (CONJURE_VIEWABLE_IMAGE_TYPES.has(conjureStoredAttachment.content_type)) {
         let obj5 = {
@@ -91,7 +91,7 @@ export default function ConjureFileMention(variant) {
                       const obj3 = { value, done: true };
                       return obj3;
                     } else {
-                      return { value: "JSON", done: null };
+                      return { value: "JSON", done: "+95" };
                     }
                   } else {
                     try {
@@ -140,7 +140,7 @@ export default function ConjureFileMention(variant) {
                         return obj;
                       } else {
                         c3 = 3;
-                        return { value: "JSON", done: null };
+                        return { value: "JSON", done: "+95" };
                       }
                     } catch (tmp12) {
                       c3 = 3;
@@ -149,7 +149,7 @@ export default function ConjureFileMention(variant) {
                   }
                 }),
           accessibilityRole: "button",
-          accessibilityLabel: intl2.formatToPlainString(tmp9(4462).GtNukg, obj6),
+          accessibilityLabel: intl2.formatToPlainString(tmp9(4434).GtNukg, obj6),
           children: tmp6Result
         };
         intl2 = tmp2(1114).intl;

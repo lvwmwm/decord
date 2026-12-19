@@ -1,20 +1,20 @@
-// Module ID: 10466
-// Function ID: 10467
+// Module ID: 10439
+// Function ID: 10440
 // Name: PremiumAccountCredit
-// Dependencies: [19, 17, 8498, 1071, 21, 5327, 575, 7772, 2182, 1114, 3876, 10251, 5855, 504, 12, 2]
+// Dependencies: [19, 17, 8470, 1071, 21, 5299, 575, 7744, 2182, 1114, 3846, 10224, 5827, 504, 12, 2]
 // Exports: default
 
-// Module 10466 (PremiumAccountCredit)
+// Module 10439 (PremiumAccountCredit)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl6 from "intl" /* 1114 */;
 import PremiumUtils from "PremiumUtils" /* 2182 */;
-import GameIcon from "GameIcon" /* 7772 */;
+import GameIcon from "GameIcon" /* 7744 */;
 import react from "react" /* 19 */;
-import EntitlementStore from "EntitlementStore" /* 8498 */;
+import EntitlementStore from "EntitlementStore" /* 8470 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
 
 const PremiumUtilsDefault = PremiumUtils;
@@ -60,7 +60,7 @@ function AccountCreditTier(arg0) {
   }
   if (hasPremiumGroup) {
     const intl3 = tmp2(1114).intl;
-    stringResult = intl3.string(tmp5(3876)["5asczk"]);
+    stringResult = intl3.string(tmp5(3846)["5asczk"]);
   } else {
     if (null != currentSubscription) {
       if (currentSubscription.planId === planId) {
@@ -107,7 +107,7 @@ function AccountCreditTier(arg0) {
   if (result1) {
     const obj7 = { style: tmp.boostIcon, children: metroRequire(BoostGemIcon, obj8) };
     obj8 = { size: "md", color: nativeDefault.unsafe_rawColors.GUILD_BOOSTING_PINK };
-    BoostGemIcon = tmp2(10251).BoostGemIcon;
+    BoostGemIcon = tmp2(10224).BoostGemIcon;
     tmp22Result = tmp22(tmp20, obj7);
     tmp25 = tmp22;
   } else {
@@ -119,18 +119,18 @@ function AccountCreditTier(arg0) {
   items1 = [tmp22Result, , ];
   const obj10 = { style: tmp.textContainer, children: items2 };
   const obj11 = { style: tmp.headerText, variant: "body-md/semibold", color: "mobile-text-heading-primary", children: intl4.format(intl6.t.LzobT9, { planName: displayName }) };
-  const Text = tmp2(5855).Text;
+  const Text = tmp2(5827).Text;
   intl4 = tmp2(1114).intl;
   items2 = [tmp25(Text, obj11), ];
   let tmp25Result = !tmp16;
   if (tmp25Result) {
     const obj12 = { style: tmp.subText, variant: "body-xs/medium", color: "text-default", children: stringResult };
-    tmp25Result = tmp25(tmp2(5855).Text, obj12);
+    tmp25Result = tmp25(tmp2(5827).Text, obj12);
   }
   items2[1] = tmp25Result;
   items1[1] = metroImportDefault(View, obj10);
   const obj13 = { style: tmp.timeText, variant: "body-md/medium", color: "text-default", children: intl5.format(intl6.t["ess/xl"], { count: months }) };
-  const Text2 = tmp2(5855).Text;
+  const Text2 = tmp2(5827).Text;
   intl5 = tmp2(1114).intl;
   items1[2] = tmp25(Text2, obj13);
   return metroImportDefault(View, obj6);
@@ -193,7 +193,7 @@ export default function PremiumAccountCredit(currentSubscription) {
       c3 = valueResult;
       const obj2 = { style, children: items1 };
       const obj3 = { style: tmp.title, accessibilityRole: "header", variant: "body-sm/medium", color: "text-default", children: intl.string(currentSubscription(1114).t["2GKrvn"]) };
-      const Text = tmp2(5855).Text;
+      const Text = tmp2(5827).Text;
       intl = tmp2(1114).intl;
       items1 = [closure_6(Text, obj3), , , ];
       const obj4 = {
@@ -209,7 +209,7 @@ export default function PremiumAccountCredit(currentSubscription) {
       keys = Object.keys(valueResult);
       items1[1] = closure_6(c3, obj4);
       const obj5 = { style: tmp.creditDescription, variant: "body-sm/medium", children: intl2.string(currentSubscription(1114).t.Z5b2Gf) };
-      const Text2 = tmp2(5855).Text;
+      const Text2 = tmp2(5827).Text;
       intl2 = tmp2(1114).intl;
       items1[2] = closure_6(Text2, obj5);
       let tmp9Result = null;
@@ -220,7 +220,7 @@ export default function PremiumAccountCredit(currentSubscription) {
         tmp9Result = null;
         if (currentSubscription.isPurchasedExternally) {
           const obj6 = { style: tmp.creditDescription, variant: "body-sm/medium", children: intl3.string(currentSubscription(1114).t.azRP0E) };
-          const Text3 = tmp2(5855).Text;
+          const Text3 = tmp2(5827).Text;
           intl3 = tmp2(1114).intl;
           tmp9Result = tmp9(Text3, obj6);
         }

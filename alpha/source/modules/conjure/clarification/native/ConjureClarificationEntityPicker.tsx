@@ -1,26 +1,26 @@
-// Module ID: 19698
-// Function ID: 19699
+// Module ID: 19655
+// Function ID: 19656
 // Name: ConjureClarificationEntityPicker
-// Dependencies: [19, 5258, 5191, 5259, 21, 19388, 7043, 6952, 19527, 6803, 5764, 10994, 19544, 19699, 19416, 19700, 504, 7832, 10960, 1114, 4462, 19431, 2]
+// Dependencies: [19, 5230, 5163, 5231, 21, 19406, 7015, 6924, 19484, 6775, 5736, 11170, 19501, 19656, 11002, 19657, 504, 7804, 10940, 1114, 4434, 11097, 2]
 // Exports: default
 
-// Module 19698 (ConjureClarificationEntityPicker)
+// Module 19655 (ConjureClarificationEntityPicker)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
-import _modDef4462 from "module_4462" /* 4462 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5764 */;
-import TableRow2 from "TableRow" /* 6952 */;
-import TableRowGroup2 from "TableRowGroup" /* 7043 */;
-import ConjureUtils from "ConjureUtils" /* 7832 */;
-import ChannelPickerActionSheetDefault from "ChannelPickerActionSheet" /* 10960 */;
-import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 10994 */;
-import ConjureGuildPickerSheetDefault from "ConjureGuildPickerSheet" /* 19431 */;
-import ConjureClarification from "ConjureClarification" /* 19527 */;
-import useConjureProjectPickerOptionsDefault from "useConjureProjectPickerOptions" /* 19544 */;
+import _modDef4434 from "module_4434" /* 4434 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5736 */;
+import TableRow2 from "TableRow" /* 6924 */;
+import TableRowGroup2 from "TableRowGroup" /* 7015 */;
+import ConjureUtils from "ConjureUtils" /* 7804 */;
+import ChannelPickerActionSheetDefault from "ChannelPickerActionSheet" /* 10940 */;
+import ConjureGuildPickerSheetDefault from "ConjureGuildPickerSheet" /* 11097 */;
+import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 11170 */;
+import ConjureClarification from "ConjureClarification" /* 19484 */;
+import useConjureProjectPickerOptionsDefault from "useConjureProjectPickerOptions" /* 19501 */;
 import react from "react" /* 19 */;
-import GuildChannelStore from "GuildChannelStore" /* 5258 */;
-import GuildStore from "GuildStore" /* 5191 */;
-import PermissionStore from "PermissionStore" /* 5259 */;
+import GuildChannelStore from "GuildChannelStore" /* 5230 */;
+import GuildStore from "GuildStore" /* 5163 */;
+import PermissionStore from "PermissionStore" /* 5231 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -91,7 +91,7 @@ function ProjectPicker(arg0) {
       name = first.name;
     }
     if (name == null) {
-      const tmp4Result = tmp4(19527);
+      const tmp4Result = tmp4(19484);
       name = tmp4Result.clarificationPickerPlaceholder("project", false);
     }
     let obj = { hasIcons: false, children: null };
@@ -235,9 +235,9 @@ function GuildEntityPicker(value) {
                                     const intl = intl2.intl;
                                     string = intl.string;
                                     if ("category" === tmp31.channel_filter) {
-                                      v6wd6aa = _modDef4462["6wd6aa"];
+                                      v6wd6aa = _modDef4434["6wd6aa"];
                                     } else {
-                                      v6wd6aa = _modDef4462["jtBVV+"];
+                                      v6wd6aa = _modDef4434["jtBVV+"];
                                     }
                                     let obj = { content: tmp35(tmp38, obj3), key: ConjureClarificationPickerSheet, stackingBehavior: "stack" };
                                     showActionSheet2(obj);

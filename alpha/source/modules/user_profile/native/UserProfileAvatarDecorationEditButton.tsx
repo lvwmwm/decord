@@ -1,19 +1,19 @@
-// Module ID: 16972
-// Function ID: 16973
+// Module ID: 17028
+// Function ID: 17029
 // Name: UserProfileAvatarDecorationEditButton
-// Dependencies: [19, 17, 5240, 7814, 1082, 21, 5327, 575, 504, 9003, 8823, 11970, 8814, 1114, 16893, 8942, 1189, 15056, 2]
+// Dependencies: [19, 17, 5212, 7786, 1082, 21, 5299, 575, 504, 8975, 8795, 12123, 8786, 1114, 16949, 8914, 1189, 15125, 2]
 // Exports: default
 
-// Module 16972 (UserProfileAvatarDecorationEditButton)
+// Module 17028 (UserProfileAvatarDecorationEditButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
-import Constants2 from "Constants" /* 7814 */;
-import avatar_decorations_AvatarDecorationUtils from "avatar_decorations/AvatarDecorationUtils" /* 8814 */;
+import Constants2 from "Constants" /* 7786 */;
+import avatar_decorations_AvatarDecorationUtils from "avatar_decorations/AvatarDecorationUtils" /* 8786 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildMemberStore from "GuildMemberStore" /* 5240 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import GuildMemberStore from "GuildMemberStore" /* 5212 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;

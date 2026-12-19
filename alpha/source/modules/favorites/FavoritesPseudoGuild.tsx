@@ -1,16 +1,16 @@
-// Module ID: 21364
-// Function ID: 21365
+// Module ID: 21323
+// Function ID: 21324
 // Name: FavoritesPseudoGuild
-// Dependencies: [5525, 18878, 5526, 1071, 1072, 18877, 1114, 2]
+// Dependencies: [5497, 18935, 5498, 1071, 1072, 18934, 1114, 2]
 
-// Module 21364 (FavoritesPseudoGuild)
+// Module 21323 (FavoritesPseudoGuild)
 import Constants from "Constants" /* 1071 */;
 import RouteConstants from "RouteConstants" /* 1072 */;
 import intl2 from "intl" /* 1114 */;
-import FavoritesGuildChannelList from "FavoritesGuildChannelList" /* 18877 */;
-import createFavoritesGuildChannelRecord from "createFavoritesGuildChannelRecord" /* 18878 */;
-import FavoriteStore from "FavoriteStore" /* 5525 */;
-import FavoritesConstants from "FavoritesConstants" /* 5526 */;
+import FavoritesGuildChannelList from "FavoritesGuildChannelList" /* 18934 */;
+import createFavoritesGuildChannelRecord from "createFavoritesGuildChannelRecord" /* 18935 */;
+import FavoriteStore from "FavoriteStore" /* 5497 */;
+import FavoritesConstants from "FavoritesConstants" /* 5498 */;
 import size from "module_2" /* 2 */;
 
 let FAVORITES_RAW_GUILD_ID;
@@ -54,8 +54,8 @@ obj2 = {
 items = [FAVORITES_RAW_GUILD_ID];
 obj3 = {
   stores: items1,
-  containsChannel(channel) {
-    return FavoriteStore.isChannelOrParentFavorited(channel);
+  containsChannel(id) {
+    return FavoriteStore.isChannelOrParentFavorited(id);
   },
   getChannelList: function getFavoritesChannelList() {
     const obj = FavoritesGuildChannelList;

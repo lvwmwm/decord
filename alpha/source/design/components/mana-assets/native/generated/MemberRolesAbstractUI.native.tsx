@@ -1,51 +1,54 @@
-// Module ID: 20993
-// Function ID: 20994
+// Module ID: 20949
+// Function ID: 20950
 // Name: MemberRolesAbstractUI
-// Dependencies: [19, 21, 20994, 20995, 20996, 7052, 6051, 2]
-// Exports: MemberRolesAbstractUI
+// Dependencies: [19, 21, 20950, 20951, 20952, 7024, 6023, 2]
 
-// Module 20993 (MemberRolesAbstractUI)
+// Module 20949 (MemberRolesAbstractUI)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7052 */;
-import _modDef20994 from "module_20994" /* 20994 */;
-import _modDef20995 from "module_20995" /* 20995 */;
-import _modDef20996 from "module_20996" /* 20996 */;
+import react_native from "react-native" /* 7024 */;
+import _modDef20950 from "module_20950" /* 20950 */;
+import _modDef20951 from "module_20951" /* 20951 */;
+import _modDef20952 from "module_20952" /* 20952 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
+class MemberRolesAbstractUI {
+  constructor(width) {
+    let accessibilityLabel;
+    let accessible;
+    let obj2;
+    let obj3;
+    let resizeMode;
+    width = width.width;
+    const height = width.height;
+    let num = width.scale;
+    ({ accessible, accessibilityLabel, resizeMode } = width);
+    if (num === undefined) {
+      num = 1;
+    }
+    const items = [width, height, num];
+    const memo = react.useMemo(() => {
+      size = { width, height, scale: num, intrinsicWidth: 288, intrinsicHeight: 192 };
+      obj = react_native;
+      return obj.getAssetSizeStyle(size);
+    }, items);
+    obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode: obj3.getAssetResizeMode(resizeMode) };
+    height(num[6]);
+    obj2 = width(num[5]);
+    obj3 = width(num[5]);
+    return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={obj3.getAssetResizeMode(resizeMode)} />;
+  }
+}
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef20994 };
+let obj2 = { uri: _modDef20950 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef20995 };
+let obj3 = { uri: _modDef20951 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef20996 };
-({ uri: _modDef20996 });
+obj[3] = { uri: _modDef20952 };
+MemberRolesAbstractUI.asset = { kind: "illustration", width: 288, height: 192 };
+({ uri: _modDef20952 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/MemberRolesAbstractUI.native.tsx");
 
-export function MemberRolesAbstractUI(width) {
-  let accessibilityLabel;
-  let accessible;
-  let obj2;
-  let obj3;
-  let resizeMode;
-  width = width.width;
-  const height = width.height;
-  let num = width.scale;
-  ({ accessible, accessibilityLabel, resizeMode } = width);
-  if (num === undefined) {
-    num = 1;
-  }
-  const items = [width, height, num];
-  const memo = react.useMemo(() => {
-    size = { width, height, scale: num, intrinsicWidth: 288, intrinsicHeight: 192 };
-    obj = react_native;
-    return obj.getAssetSizeStyle(size);
-  }, items);
-  obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode: obj3.getAssetResizeMode(resizeMode) };
-  height(num[6]);
-  obj2 = width(num[5]);
-  obj3 = width(num[5]);
-  return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={obj3.getAssetResizeMode(resizeMode)} />;
-}
+export { MemberRolesAbstractUI };

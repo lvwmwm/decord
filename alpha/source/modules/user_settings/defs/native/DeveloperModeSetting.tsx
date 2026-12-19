@@ -1,13 +1,13 @@
-// Module ID: 17979
-// Function ID: 17980
+// Module ID: 18036
+// Function ID: 18037
 // Name: DeveloperModeSetting
-// Dependencies: [8586, 11993, 1114, 5155, 2]
+// Dependencies: [8558, 12146, 1114, 5127, 2]
 
-// Module 17979 (DeveloperModeSetting)
+// Module 18036 (DeveloperModeSetting)
 import intl2 from "intl" /* 1114 */;
-import UserSettings from "UserSettings" /* 5155 */;
-import SettingsConstants from "SettingsConstants" /* 8586 */;
-import SettingBuilders from "SettingBuilders" /* 11993 */;
+import UserSettings from "UserSettings" /* 5127 */;
+import SettingsConstants from "SettingsConstants" /* 8558 */;
+import SettingBuilders from "SettingBuilders" /* 12146 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

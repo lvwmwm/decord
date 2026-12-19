@@ -1,17 +1,17 @@
-// Module ID: 20827
-// Function ID: 20828
+// Module ID: 20783
+// Function ID: 20784
 // Name: BaseActionInfo
-// Dependencies: [5179, 5269, 1391, 12787, 5242, 1114, 5952, 2]
+// Dependencies: [5151, 5241, 1391, 12859, 5214, 1114, 5924, 2]
 // Exports: getBaseActionInfo
 
-// Module 20827 (BaseActionInfo)
+// Module 20783 (BaseActionInfo)
 import intl13 from "intl" /* 1114 */;
-import GuildDisableCommunicationConstants from "GuildDisableCommunicationConstants" /* 5242 */;
-import useChannelName from "useChannelName" /* 5952 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import RelationshipStore from "RelationshipStore" /* 5269 */;
+import GuildDisableCommunicationConstants from "GuildDisableCommunicationConstants" /* 5214 */;
+import useChannelName from "useChannelName" /* 5924 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import RelationshipStore from "RelationshipStore" /* 5241 */;
 import UserStore from "UserStore" /* 1391 */;
-import Constants from "Constants" /* 12787 */;
+import Constants from "Constants" /* 12859 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;

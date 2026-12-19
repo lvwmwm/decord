@@ -1,9 +1,9 @@
-// Module ID: 9307
-// Function ID: 9308
+// Module ID: 9279
+// Function ID: 9280
 // Name: AppChannelExperiment
 // Dependencies: [1455, 2]
 
-// Module 9307 (AppChannelExperiment)
+// Module 9279 (AppChannelExperiment)
 import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 

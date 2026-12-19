@@ -1,20 +1,20 @@
-// Module ID: 13491
-// Function ID: 13492
+// Module ID: 13562
+// Function ID: 13563
 // Name: VoicePanelHeaderGlassBlur
-// Dependencies: [19, 17, 21, 5327, 1382, 1661, 5866, 5872, 6144, 5840, 5334, 6806, 2]
+// Dependencies: [19, 17, 21, 5299, 1382, 1661, 5838, 5844, 6116, 5812, 5306, 6778, 2]
 
-// Module 13491 (VoicePanelHeaderGlassBlur)
+// Module 13562 (VoicePanelHeaderGlassBlur)
 import react_native from "react-native" /* 17 */;
 import _mod1661 from "module_1661" /* 1661 */;
-import shared from "shared" /* 5334 */;
-import VisualEffectViewAnimatedDefault from "VisualEffectViewAnimated" /* 5840 */;
-import spring_spring from "spring/spring" /* 5866 */;
-import springPresets from "springPresets" /* 5872 */;
-import useThemeDefault from "useTheme" /* 6144 */;
-import NativeViewDefault from "NativeView" /* 6806 */;
+import shared from "shared" /* 5306 */;
+import VisualEffectViewAnimatedDefault from "VisualEffectViewAnimated" /* 5812 */;
+import spring_spring from "spring/spring" /* 5838 */;
+import springPresets from "springPresets" /* 5844 */;
+import useThemeDefault from "useTheme" /* 6116 */;
+import NativeViewDefault from "NativeView" /* 6778 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import size from "module_2" /* 2 */;
 

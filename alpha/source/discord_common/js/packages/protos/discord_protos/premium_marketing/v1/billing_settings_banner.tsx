@@ -1,14 +1,14 @@
-// Module ID: 9767
-// Function ID: 9768
+// Module ID: 9739
+// Function ID: 9740
 // Name: billing_settings_banner
-// Dependencies: [32, 1199, 9750, 9748, 9746, 9747, 2]
+// Dependencies: [32, 1199, 9722, 9720, 9718, 9719, 2]
 
-// Module 9767 (billing_settings_banner)
+// Module 9739 (billing_settings_banner)
 import _mod1199 from "module_1199" /* 1199 */;
-import localized_string from "localized_string" /* 9746 */;
-import help_article from "help_article" /* 9747 */;
-import cta_button from "cta_button" /* 9748 */;
-import theme_aware_asset from "theme_aware_asset" /* 9750 */;
+import localized_string from "localized_string" /* 9718 */;
+import help_article from "help_article" /* 9719 */;
+import cta_button from "cta_button" /* 9720 */;
+import theme_aware_asset from "theme_aware_asset" /* 9722 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

@@ -1,18 +1,18 @@
-// Module ID: 16853
-// Function ID: 16854
+// Module ID: 16909
+// Function ID: 16910
 // Name: useProfileEditorExitHandling
-// Dependencies: [5, 32, 19, 10554, 10547, 7451, 15165, 5473, 1509, 1508, 14990, 2]
+// Dependencies: [5, 32, 19, 10527, 10520, 7423, 10917, 5445, 1509, 1508, 5666, 5679, 15059, 2]
 // Exports: default
 
-// Module 16853 (useProfileEditorExitHandling)
-import UserSettingsAccountActionCreators from "UserSettingsAccountActionCreators" /* 7451 */;
-import MainTabsConstants from "MainTabsConstants" /* 10547 */;
-import maybeShowUnsavedChangesAlertDefault from "maybeShowUnsavedChangesAlert" /* 14990 */;
-import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 15165 */;
+// Module 16909 (useProfileEditorExitHandling)
+import UserSettingsAccountActionCreators from "UserSettingsAccountActionCreators" /* 7423 */;
+import MainTabsConstants from "MainTabsConstants" /* 10520 */;
+import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 10917 */;
+import maybeShowUnsavedChangesAlertDefault from "maybeShowUnsavedChangesAlert" /* 15059 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10554 */;
+import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10527 */;
 import size from "module_2" /* 2 */;
 
 function discardPendingChanges() {
@@ -26,7 +26,6 @@ let result = size.fileFinishedImporting("modules/user_settings/profiles/native/u
 
 export default function useProfileEditorExitHandling(hasUnsavedChanges) {
   let isSubmitting;
-  let onReset;
   let shouldBlockExit;
   hasUnsavedChanges = hasUnsavedChanges.hasUnsavedChanges;
   ({ isSubmitting, shouldBlockExit } = hasUnsavedChanges);
@@ -46,8 +45,20 @@ export default function useProfileEditorExitHandling(hasUnsavedChanges) {
     const obj2 = shouldBlockExit(getReturnSection[6]);
     obj2.clearPendingWidgets();
   }, []);
-  const items = [onSave, getReturnSection];
+  const items = [onSave];
   onSave = first.useCallback(onSave(function*() {
+    let c2;
+    let c3;
+    let closure_1;
+    const value = yield onSave();
+    if (true === value) {
+      const obj = value(getReturnSection[10]);
+      obj.fireSurveyAction(value(getReturnSection[11]).SurveyActionTypes.PROFILE_SAVED);
+    }
+    return value;
+  }), items);
+  const items1 = [onSave, getReturnSection];
+  const callback1 = first.useCallback(onSave(function*() {
     let c2;
     function selectYouScreenTab(initialTab) {
       let constants;
@@ -71,38 +82,38 @@ export default function useProfileEditorExitHandling(hasUnsavedChanges) {
       }
     }
     let closure_0 = getReturnSection();
-    yield onSave();
+    yield callback();
     const value = arg1;
     const tmp7 = true === value && null != closure_0;
     if (tmp7) {
       selectYouScreenTab(closure_0);
     }
     return value;
-  }), items);
-  const items1 = [onSave];
-  const items2 = [hasUnsavedChanges, onSave];
+  }), items1);
+  const items2 = [callback1];
+  const items3 = [hasUnsavedChanges, onSave];
   const saveAndClose = first.useCallback(onSave(function*() {
     let c2;
     let c3;
     let closure_1;
-    const value = yield callback();
+    const value = yield callback1();
     if (false !== value) {
       closure_129_6(true);
     }
     return value;
-  }), items1);
+  }), items2);
   const guardUnsavedChanges = first.useCallback((onContinue) => {
     const obj = { hasUnsavedChanges, onReset: discardPendingChanges, onContinue, onSave };
     maybeShowUnsavedChangesAlertDefault(obj);
-  }, items2);
+  }, items3);
   const usePreventRemove = hasUnsavedChanges(getReturnSection[8]).usePreventRemove;
-  const tmp8 = hasUnsavedChanges(getReturnSection[8]);
+  const tmp9 = hasUnsavedChanges(getReturnSection[8]);
   if (hasUnsavedChanges) {
-    let tmp9 = !isSubmitting;
+    let tmp10 = !isSubmitting;
     if (isSubmitting) {
-      tmp9 = shouldBlockExit;
+      tmp10 = shouldBlockExit;
     }
-    hasUnsavedChanges = tmp9;
+    hasUnsavedChanges = tmp10;
   }
   if (hasUnsavedChanges) {
     hasUnsavedChanges = !first;
@@ -113,21 +124,21 @@ export default function useProfileEditorExitHandling(hasUnsavedChanges) {
     if (!tmp) {
       const obj = {
         hasUnsavedChanges: action,
-        onReset,
+        onReset: callback1,
         onContinue() {
             return nativeStackNavigation.dispatch(action);
           },
-        onSave
+        onSave: callback1
       };
-      shouldBlockExit(getReturnSection[10])(obj);
+      shouldBlockExit(getReturnSection[12])(obj);
     }
   });
-  const items3 = [first, nativeStackNavigation];
+  const items4 = [first, nativeStackNavigation];
   const effect1 = obj2.useEffect(() => {
     const tmp = first;
     if (tmp) {
       nativeStackNavigation.goBack();
     }
-  }, items3);
+  }, items4);
   return { saveAndClose, guardUnsavedChanges };
 };

@@ -1,12 +1,12 @@
-// Module ID: 17983
-// Function ID: 17984
+// Module ID: 18040
+// Function ID: 18041
 // Name: LabFeatureActions
-// Dependencies: [8670, 572, 2]
+// Dependencies: [8642, 572, 2]
 // Exports: toggleLabFeature
 
-// Module 17983 (LabFeatureActions)
+// Module 18040 (LabFeatureActions)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import LabFeatureStore from "LabFeatureStore" /* 8670 */;
+import LabFeatureStore from "LabFeatureStore" /* 8642 */;
 import size from "module_2" /* 2 */;
 
 let closure_3 = {};

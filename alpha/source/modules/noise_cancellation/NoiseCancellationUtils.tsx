@@ -1,12 +1,12 @@
-// Module ID: 14648
-// Function ID: 14649
+// Module ID: 14717
+// Function ID: 14718
 // Name: NoiseCancellationUtils
-// Dependencies: [2139, 14649, 504, 2]
+// Dependencies: [2139, 14718, 504, 2]
 // Exports: getNoiseCancellationDeferredToSystem, useNoiseCancellationDeferredToSystem
 
-// Module 14648 (NoiseCancellationUtils)
+// Module 14717 (NoiseCancellationUtils)
 import get_initialized from "get initialized" /* 504 */;
-import getEffectiveNoiseCancellationDefault from "getEffectiveNoiseCancellation" /* 14649 */;
+import getEffectiveNoiseCancellationDefault from "getEffectiveNoiseCancellation" /* 14718 */;
 import MediaEngineStore from "MediaEngineStore" /* 2139 */;
 import size from "module_2" /* 2 */;
 

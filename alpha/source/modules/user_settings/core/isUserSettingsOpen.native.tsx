@@ -1,18 +1,18 @@
-// Module ID: 16007
-// Function ID: 16008
+// Module ID: 16065
+// Function ID: 16066
 // Name: isUserSettingsOpen
-// Dependencies: [32, 19, 5473, 2]
+// Dependencies: [32, 19, 5445, 2]
 // Exports: useIsUserSettingsOpen
 
-// Module 16007 (isUserSettingsOpen)
-import RootNavigationRef from "RootNavigationRef" /* 5473 */;
+// Module 16065 (isUserSettingsOpen)
+import RootNavigationRef from "RootNavigationRef" /* 5445 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 
-const f112390 = (name) => {
+const f112624 = (name) => {
   let tmp = "settings" === name.name;
   if (!tmp) {
     const state = name.state;
@@ -23,7 +23,7 @@ const f112390 = (name) => {
     let someResult = null != routes1;
     if (someResult) {
       const routes = state.routes;
-      someResult = routes.some(f112390);
+      someResult = routes.some(f112624);
     }
     tmp = someResult;
   }
@@ -43,7 +43,7 @@ function isUserSettingsOpen() {
     let someResult = null != routes1;
     if (someResult) {
       const routes = rootState.routes;
-      someResult = routes.some(f112390);
+      someResult = routes.some(f112624);
     }
     tmp2 = someResult;
   }
@@ -68,7 +68,7 @@ export function useIsUserSettingsOpen() {
         let someResult = null != routes1;
         if (someResult) {
           let routes = rootState.routes;
-          someResult = routes.some(f112390);
+          someResult = routes.some(f112624);
         }
         require(someResult);
       }

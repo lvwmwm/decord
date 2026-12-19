@@ -1,10 +1,10 @@
-// Module ID: 9023
-// Function ID: 9024
+// Module ID: 8995
+// Function ID: 8996
 // Name: useStateFromSharedValue
 // Dependencies: [32, 19, 1266, 1714, 2]
 // Exports: default, useDerivedStateFromSharedValue
 
-// Module 9023 (useStateFromSharedValue)
+// Module 8995 (useStateFromSharedValue)
 import _mod1714 from "module_1714" /* 1714 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

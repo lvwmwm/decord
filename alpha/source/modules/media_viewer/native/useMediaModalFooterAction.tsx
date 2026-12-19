@@ -1,10 +1,10 @@
-// Module ID: 10001
-// Function ID: 10002
+// Module ID: 9973
+// Function ID: 9974
 // Name: useMediaModalFooterAction
 // Dependencies: [560, 1266, 2]
 // Exports: clearMediaModalFooterAction, setMediaModalFooterAction
 
-// Module 10001 (useMediaModalFooterAction)
+// Module 9973 (useMediaModalFooterAction)
 import react_native from "react-native" /* 1266 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;

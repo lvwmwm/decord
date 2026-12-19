@@ -1,9 +1,9 @@
-// Module ID: 11224
-// Function ID: 11225
+// Module ID: 11389
+// Function ID: 11390
 // Name: EmojiPicker
-// Dependencies: [19, 17, 1071, 1394, 21, 5327, 575, 1259, 1661, 11225, 7762, 7789, 11227, 11223, 7516, 1114, 11228, 11269, 5882, 5324, 11288, 2]
+// Dependencies: [19, 17, 1071, 1394, 21, 5299, 575, 1259, 1661, 11390, 7734, 7761, 11392, 11388, 7488, 1114, 11393, 11434, 5854, 5296, 11453, 2]
 
-// Module 11224 (EmojiPicker)
+// Module 11389 (EmojiPicker)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import EmojiConstants from "EmojiConstants" /* 1394 */;
@@ -11,7 +11,7 @@ import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let StyleSheet;

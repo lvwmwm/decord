@@ -1,9 +1,9 @@
-// Module ID: 5157
-// Function ID: 5158
+// Module ID: 5129
+// Function ID: 5130
 // Name: DMSafetyConstants
 // Dependencies: [1198, 2]
 
-// Module 5157 (DMSafetyConstants)
+// Module 5129 (DMSafetyConstants)
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
 import size from "module_2" /* 2 */;
 

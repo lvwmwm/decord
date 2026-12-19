@@ -1,15 +1,17 @@
-// Module ID: 15912
-// Function ID: 15913
+// Module ID: 15966
+// Function ID: 15967
 // Name: DiscordLabsDefinitions
-// Dependencies: [1391, 15913, 2]
-// Exports: isDefinedLab
+// Dependencies: [1391, 15967, 15970, 2]
+// Exports: getLabFeedbackPrompt, isDefinedLab
 
-// Module 15912 (DiscordLabsDefinitions)
-import TestLabs from "TestLabs" /* 15913 */;
+// Module 15966 (DiscordLabsDefinitions)
+import TestLabs from "TestLabs" /* 15967 */;
 import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
 
-const TEST_LABS = TestLabs.TEST_LABS;
+let tmp;
+const LabsFeedbackPrompts = tmp(15970);
+let TEST_LABS = TestLabs.TEST_LABS;
 const set = new Set(TEST_LABS.map((labId) => labId.labId));
 const TEST_LABS1 = TestLabs.TEST_LABS;
 const set1 = new Set(TEST_LABS1.map((labId) => labId.labId));
@@ -38,3 +40,16 @@ export function isDefinedLab(arg0) {
   return hasItem1;
 }
 export const RETIRED_LAB_IDS = set2;
+export function getLabFeedbackPrompt(arg0) {
+  let closure_0 = arg0;
+  const TEST_LABS = TestLabs.TEST_LABS;
+  const found = TEST_LABS.find((labId) => labId.labId === closure_0);
+  let feedbackPrompt;
+  if (found != null) {
+    feedbackPrompt = found.feedbackPrompt;
+  }
+  if (feedbackPrompt == null) {
+    feedbackPrompt = LabsFeedbackPrompts.GENERIC_FEEDBACK_PROMPT;
+  }
+  return feedbackPrompt;
+}

@@ -1,51 +1,54 @@
-// Module ID: 17508
-// Function ID: 17509
+// Module ID: 17564
+// Function ID: 17565
 // Name: WumpusCouchSpotIllustration
-// Dependencies: [19, 21, 17509, 17510, 17511, 7052, 6051, 2]
-// Exports: WumpusCouchSpotIllustration
+// Dependencies: [19, 21, 17565, 17566, 17567, 7024, 6023, 2]
 
-// Module 17508 (WumpusCouchSpotIllustration)
+// Module 17564 (WumpusCouchSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7052 */;
-import _modDef17509 from "module_17509" /* 17509 */;
-import _modDef17510 from "module_17510" /* 17510 */;
-import _modDef17511 from "module_17511" /* 17511 */;
+import react_native from "react-native" /* 7024 */;
+import _modDef17565 from "module_17565" /* 17565 */;
+import _modDef17566 from "module_17566" /* 17566 */;
+import _modDef17567 from "module_17567" /* 17567 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
+class WumpusCouchSpotIllustration {
+  constructor(width) {
+    let accessibilityLabel;
+    let accessible;
+    let obj2;
+    let obj3;
+    let resizeMode;
+    width = width.width;
+    const height = width.height;
+    let num = width.scale;
+    ({ accessible, accessibilityLabel, resizeMode } = width);
+    if (num === undefined) {
+      num = 1;
+    }
+    const items = [width, height, num];
+    const memo = react.useMemo(() => {
+      size = { width, height, scale: num, intrinsicWidth: 288, intrinsicHeight: 162 };
+      obj = react_native;
+      return obj.getAssetSizeStyle(size);
+    }, items);
+    obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode: obj3.getAssetResizeMode(resizeMode) };
+    height(num[6]);
+    obj2 = width(num[5]);
+    obj3 = width(num[5]);
+    return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={obj3.getAssetResizeMode(resizeMode)} />;
+  }
+}
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef17509 };
+let obj2 = { uri: _modDef17565 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef17510 };
+let obj3 = { uri: _modDef17566 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef17511 };
-({ uri: _modDef17511 });
+obj[3] = { uri: _modDef17567 };
+WumpusCouchSpotIllustration.asset = { kind: "illustration", width: 288, height: 162 };
+({ uri: _modDef17567 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/WumpusCouchSpotIllustration.native.tsx");
 
-export function WumpusCouchSpotIllustration(width) {
-  let accessibilityLabel;
-  let accessible;
-  let obj2;
-  let obj3;
-  let resizeMode;
-  width = width.width;
-  const height = width.height;
-  let num = width.scale;
-  ({ accessible, accessibilityLabel, resizeMode } = width);
-  if (num === undefined) {
-    num = 1;
-  }
-  const items = [width, height, num];
-  const memo = react.useMemo(() => {
-    size = { width, height, scale: num, intrinsicWidth: 288, intrinsicHeight: 162 };
-    obj = react_native;
-    return obj.getAssetSizeStyle(size);
-  }, items);
-  obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode: obj3.getAssetResizeMode(resizeMode) };
-  height(num[6]);
-  obj2 = width(num[5]);
-  obj3 = width(num[5]);
-  return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={obj3.getAssetResizeMode(resizeMode)} />;
-}
+export { WumpusCouchSpotIllustration };

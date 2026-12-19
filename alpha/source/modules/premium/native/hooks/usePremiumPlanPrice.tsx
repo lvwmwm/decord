@@ -1,16 +1,16 @@
-// Module ID: 10238
-// Function ID: 10239
+// Module ID: 10210
+// Function ID: 10211
 // Name: usePremiumPlanPrice
-// Dependencies: [19, 2186, 6134, 1071, 1082, 8836, 10239, 504, 10242, 8721, 1382, 6814, 559, 7841, 6123, 2]
+// Dependencies: [19, 2186, 6106, 1071, 1082, 10211, 504, 10215, 8693, 1382, 6786, 559, 7813, 6095, 2]
 // Exports: default
 
-// Module 10238 (usePremiumPlanPrice)
+// Module 10210 (usePremiumPlanPrice)
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
-import SubscriptionPlanActionCreators from "SubscriptionPlanActionCreators" /* 7841 */;
+import SubscriptionPlanActionCreators from "SubscriptionPlanActionCreators" /* 7813 */;
 import react from "react" /* 19 */;
 import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2186 */;
-import IAPStore from "IAPStore" /* 6134 */;
+import IAPStore from "IAPStore" /* 6106 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -28,7 +28,7 @@ export default function usePremiumPlanPrice(arg0) {
   let country1;
   let price;
   let priceState;
-  let tmpResult6;
+  let tmp4Result6;
   _require = arg0;
   let obj = arg1;
   if (arg1 === undefined) {
@@ -42,13 +42,11 @@ export default function usePremiumPlanPrice(arg0) {
   priceState = undefined;
   let c4;
   let closure_5;
-  let tmp = _require;
   const tmp2 = priceState;
-  const NitroGiftACOMExperiment = require("ACOMExperiments").NitroGiftACOMExperiment;
-  const enabled = NitroGiftACOMExperiment.useConfig({ location: "usePremiumPlanPrice" }).enabled;
-  const tmp3 = mobileStoreFront;
-  const obj2 = mobileStoreFront(priceState[6]);
+  let tmp = mobileStoreFront;
+  const obj2 = mobileStoreFront(priceState[5]);
   mobileStoreFront = obj2.useMobileStoreFront();
+  const tmp4 = _require;
   const items = [c4];
   const items1 = [arg0];
   const obj3 = require("get initialized");
@@ -60,51 +58,44 @@ export default function usePremiumPlanPrice(arg0) {
     return value;
   }, items1);
   const tmp6 = closure_6;
-  const tmp7 = mobileStoreFront(priceState[8])(stateFromStores, mobileStoreFront, flag ? tmp6.MOBILE_GIFT : tmp6.MOBILE);
+  const tmp7 = mobileStoreFront(priceState[7])(stateFromStores, mobileStoreFront, flag ? tmp6.MOBILE_GIFT : tmp6.MOBILE);
   ({ price, priceState } = tmp7);
   let productIdForGift = null;
   let tmp8 = null;
   if (null != arg0) {
-    const tmpResult = tmp(tmp2[9]);
+    const tmp4Result = tmp4(tmp2[8]);
     if (flag) {
-      productIdForGift = tmpResult.getProductIdForGift(arg0);
+      productIdForGift = tmp4Result.getProductIdForGift(arg0);
     } else {
-      productIdForGift = tmpResult.BasePlanIdToProductId[arg0];
+      productIdForGift = tmp4Result.BasePlanIdToProductId[arg0];
     }
     tmp8 = productIdForGift;
   }
   const items2 = [closure_5];
   const items3 = [tmp8];
-  const tmpResult4 = tmp(tmp2[7]);
-  const stateFromStores1 = tmpResult4.useStateFromStores(items2, () => {
+  const tmp4Result4 = tmp4(tmp2[6]);
+  const stateFromStores1 = tmp4Result4.useStateFromStores(items2, () => {
     let product = null;
     if (null != productIdForGift) {
       product = IAPStore.getProduct(tmp);
     }
     return product;
   }, items3);
-  const tmpResult5 = tmp(tmp2[10]);
-  let isIOSResult = tmpResult5.isIOS();
-  if (isIOSResult) {
-    let tmp12 = !flag;
-    if (flag) {
-      tmp12 = enabled;
-    }
-    isIOSResult = tmp12;
-  }
+  const tmp4Result5 = tmp4(tmp2[9]);
+  const isIOSResult = tmp4Result5.isIOS();
   c4 = isIOSResult;
-  const tmp13 = tmp3(tmp2[11])(() => {
-    const tmp = new mobileStoreFront(priceState[12])(500, 10000);
+  const tmp12 = tmp(tmp2[10])(() => {
+    const tmp = new mobileStoreFront(priceState[11])(500, 10000);
     return tmp;
   });
-  closure_5 = tmp13;
-  const items4 = [isIOSResult, arg0, priceState, mobileStoreFront, tmp13];
+  closure_5 = tmp12;
+  const items4 = [isIOSResult, arg0, priceState, mobileStoreFront, tmp12];
   const effect = productIdForGift.useEffect(() => {
     let country2;
     const tmp = _undefined;
     if (tmp) {
       if (null != country2) {
-        if (priceState !== closure_0(priceState[8]).PriceStates.PRICE_AVAILABLE) {
+        if (priceState !== closure_0(priceState[7]).PriceStates.PRICE_AVAILABLE) {
           let country;
           if (mobileStoreFront != null) {
             country = tmp6.country;
@@ -137,27 +128,27 @@ export default function usePremiumPlanPrice(arg0) {
       }
     }
   }, items4);
-  let tmp15 = null;
+  let tmp14 = null;
   if (null != arg0) {
-    let tmp16;
+    let tmp15;
     if (isIOSResult) {
-      let tmp19 = null;
-      if (priceState === tmp(tmp2[8]).PriceStates.PRICE_AVAILABLE) {
-        tmp19 = null;
+      let tmp18 = null;
+      if (priceState === tmp4(tmp2[7]).PriceStates.PRICE_AVAILABLE) {
+        tmp18 = null;
         if (null != price) {
           ({ amount: obj8.price, currency: obj8.currency } = price);
-          const obj4 = { price: null, currency: null, countryCode: country, priceString: tmpResult6.formatPrice(price.amount, price.currency), source: obj.API };
+          const obj4 = { price: null, currency: null, countryCode: country, priceString: tmp4Result6.formatPrice(price.amount, price.currency), source: obj.API };
           country = undefined;
           if (mobileStoreFront != null) {
             country = mobileStoreFront.country;
           }
-          tmp19 = obj4;
-          tmpResult6 = tmp(tmp2[14]);
+          tmp18 = obj4;
+          tmp4Result6 = tmp4(tmp2[13]);
         }
       }
-      tmp16 = tmp19;
+      tmp15 = tmp18;
     } else {
-      tmp16 = null;
+      tmp15 = null;
       if (null != stateFromStores1) {
         const obj5 = { price: null, currency: null, countryCode: country1, priceString: stateFromStores1.priceString, source: obj.IAP };
         ({ price: obj7.price, currencyCode: obj7.currency } = stateFromStores1);
@@ -168,11 +159,11 @@ export default function usePremiumPlanPrice(arg0) {
         if (country1 == null) {
           country1 = stateFromStores1.countryCode;
         }
-        tmp16 = obj5;
+        tmp15 = obj5;
       }
     }
-    tmp15 = tmp16;
+    tmp14 = tmp15;
   }
-  return tmp15;
+  return tmp14;
 };
 export { PremiumPlanPriceSource };

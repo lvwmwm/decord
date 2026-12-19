@@ -1,19 +1,19 @@
-// Module ID: 13541
-// Function ID: 13542
+// Module ID: 13612
+// Function ID: 13613
 // Name: CreateGuildContainer
-// Dependencies: [5, 32, 19, 5258, 1391, 1071, 21, 5327, 7038, 6729, 6676, 13528, 6730, 5200, 10850, 7720, 13542, 2]
+// Dependencies: [5, 32, 19, 5230, 1391, 1071, 21, 5299, 7010, 6701, 6648, 13599, 6702, 5172, 10823, 7692, 13613, 2]
 // Exports: default
 
-// Module 13541 (CreateGuildContainer)
+// Module 13612 (CreateGuildContainer)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import NavigatorConstants from "NavigatorConstants" /* 7038 */;
+import NavigatorConstants from "NavigatorConstants" /* 7010 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildChannelStore from "GuildChannelStore" /* 5258 */;
+import GuildChannelStore from "GuildChannelStore" /* 5230 */;
 import UserStore from "UserStore" /* 1391 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5, currentUser, set;
@@ -86,7 +86,7 @@ export default function CreateGuildContainer(onCreate) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -123,7 +123,7 @@ export default function CreateGuildContainer(onCreate) {
             closure_129_6(base64);
           }
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp16) {
         c3 = 3;
@@ -146,7 +146,7 @@ export default function CreateGuildContainer(onCreate) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c3;
@@ -258,7 +258,7 @@ export default function CreateGuildContainer(onCreate) {
         }
         closure_129_7(false);
         c5 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       } catch (tmp36) {
         channel = tmp36;
         if (0 === c3) {

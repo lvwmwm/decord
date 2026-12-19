@@ -1,17 +1,17 @@
-// Module ID: 19018
-// Function ID: 19019
+// Module ID: 19075
+// Function ID: 19076
 // Name: CUJSurveyCardHooks
-// Dependencies: [32, 5, 19, 5704, 504, 19019, 5694, 18175, 1245, 2]
+// Dependencies: [32, 5, 19, 5676, 504, 19076, 5666, 18232, 1245, 2]
 // Exports: useCUJSurveyCardController, useCUJSurveyCardDelivery
 
-// Module 19018 (CUJSurveyCardHooks)
-import QualtricsActionCreators from "QualtricsActionCreators" /* 5694 */;
-import SurveyActionCreators from "SurveyActionCreators" /* 18175 */;
-import CUJSurveyCardUtils from "CUJSurveyCardUtils" /* 19019 */;
+// Module 19075 (CUJSurveyCardHooks)
+import QualtricsActionCreators from "QualtricsActionCreators" /* 5666 */;
+import SurveyActionCreators from "SurveyActionCreators" /* 18232 */;
+import CUJSurveyCardUtils from "CUJSurveyCardUtils" /* 19076 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import QualtricsStore from "QualtricsStore" /* 5704 */;
+import QualtricsStore from "QualtricsStore" /* 5676 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -36,7 +36,7 @@ export function useCUJSurveyCardDelivery(survey) {
           const obj4 = { value, done: true };
           return obj4;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         let c3;
@@ -77,7 +77,7 @@ export function useCUJSurveyCardDelivery(survey) {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp16) {
           closure_2 = tmp16;
@@ -161,7 +161,7 @@ export function useCUJSurveyCardController(surveyId, template) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } else {
           let c2;
@@ -212,7 +212,7 @@ export function useCUJSurveyCardController(surveyId, template) {
                 c2 = 0;
               }
               c4 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "+95" };
             }
           } catch (tmp24) {
             if (0 === c2) {

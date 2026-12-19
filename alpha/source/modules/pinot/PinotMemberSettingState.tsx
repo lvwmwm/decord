@@ -1,14 +1,14 @@
-// Module ID: 11917
-// Function ID: 11918
+// Module ID: 12071
+// Function ID: 12072
 // Name: PinotMemberSettingState
-// Dependencies: [11918, 5159, 1229, 504, 2]
+// Dependencies: [12072, 5131, 1229, 504, 2]
 // Exports: usePinotMemberSettingState
 
-// Module 11917 (PinotMemberSettingState)
+// Module 12071 (PinotMemberSettingState)
 import get_initialized from "get initialized" /* 504 */;
 import wrappers from "wrappers" /* 1229 */;
-import PinotMemberSettingStore from "PinotMemberSettingStore" /* 11918 */;
-import UserSettingDefinitions from "UserSettingDefinitions" /* 5159 */;
+import PinotMemberSettingStore from "PinotMemberSettingStore" /* 12072 */;
+import UserSettingDefinitions from "UserSettingDefinitions" /* 5131 */;
 import size from "module_2" /* 2 */;
 
 const defineProtoSettingResult = UserSettingDefinitions.defineProtoSetting("privacy", "swpMessagePromotionOptedOut", (value) => {

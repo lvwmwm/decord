@@ -1,15 +1,15 @@
-// Module ID: 16210
-// Function ID: 16211
+// Module ID: 16267
+// Function ID: 16268
 // Name: CheckpointProfileEntrypoint
-// Dependencies: [21, 5764, 16211, 2127, 6640, 6952, 1114, 3680, 14933, 12873, 2]
+// Dependencies: [21, 5736, 16268, 2127, 6612, 6924, 1114, 3650, 15002, 12945, 2]
 // Exports: default
 
-// Module 16210 (CheckpointProfileEntrypoint)
+// Module 16267 (CheckpointProfileEntrypoint)
 import Fragment from "Fragment" /* 21 */;
 import asyncRequire from "asyncRequire" /* 2127 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
-import CheckpointExperiments from "CheckpointExperiments" /* 6640 */;
-import openCheckpoint from "openCheckpoint" /* 12873 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
+import CheckpointExperiments from "CheckpointExperiments" /* 6612 */;
+import openCheckpoint from "openCheckpoint" /* 12945 */;
 import size from "module_2" /* 2 */;
 
 function CheckpointProfileEntrypointRow(source) {
@@ -17,11 +17,11 @@ function CheckpointProfileEntrypointRow(source) {
   let intl;
   let intl2;
   source = source.source;
-  let obj = source(6640);
+  let obj = source(6612);
   const checkpointQAMode = obj.useCheckpointQAMode("CheckpointProfileEntrypoint");
   let obj2 = {
-    label: intl.string(checkpointQAMode(3680)["8hclXY"]),
-    subLabel: intl2.string(checkpointQAMode(3680).BFc4lY),
+    label: intl.string(checkpointQAMode(3650)["8hclXY"]),
+    subLabel: intl2.string(checkpointQAMode(3650).BFc4lY),
     icon: null,
     onPress() {
       const obj = openCheckpoint;
@@ -32,18 +32,18 @@ function CheckpointProfileEntrypointRow(source) {
     start: true,
     end: true
   };
-  const TableRow = source(6952).TableRow;
+  const TableRow = source(6924).TableRow;
   intl = source(1114).intl;
   intl2 = source(1114).intl;
-  ({ IconComponent: source(14933).ExperimentalCheckpointIcon });
-  const Icon = source(6952).TableRow.Icon;
+  ({ IconComponent: source(15002).ExperimentalCheckpointIcon });
+  const Icon = source(6924).TableRow.Icon;
   fn = undefined;
   const tmp2 = jsx;
   if ("off" !== checkpointQAMode) {
     fn = () => {
       const obj = ActionSheetActionCreatorsDefault;
       const obj2 = { mode: checkpointQAMode };
-      obj.openLazy(asyncRequire(16211, dependencyMap.paths), "CheckpointTestingActionSheet", obj2);
+      obj.openLazy(asyncRequire(16268, dependencyMap.paths), "CheckpointTestingActionSheet", obj2);
     };
   }
   return tmp2(TableRow, obj2);

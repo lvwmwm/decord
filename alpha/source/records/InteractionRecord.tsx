@@ -1,9 +1,9 @@
-// Module ID: 6266
-// Function ID: 6267
+// Module ID: 6238
+// Function ID: 6239
 // Name: InteractionRecord
 // Dependencies: [1411, 1410, 2]
 
-// Module 6266 (InteractionRecord)
+// Module 6238 (InteractionRecord)
 import Record from "Record" /* 1411 */;
 import UserRecord from "UserRecord" /* 1410 */;
 import size from "module_2" /* 2 */;

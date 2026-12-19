@@ -1,9 +1,9 @@
-// Module ID: 5868
-// Function ID: 5869
+// Module ID: 5840
+// Function ID: 5841
 // Name: reanimated/AccessibilityPreferencesSharedValue
 // Dependencies: [1661, 2]
 
-// Module 5868 (reanimated/AccessibilityPreferencesSharedValue)
+// Module 5840 (reanimated/AccessibilityPreferencesSharedValue)
 import module_1661 from "module_1661" /* 1661 */;
 import size from "module_2" /* 2 */;
 

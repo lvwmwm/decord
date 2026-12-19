@@ -1,14 +1,14 @@
-// Module ID: 8369
-// Function ID: 8370
+// Module ID: 8341
+// Function ID: 8342
 // Name: openUserSettings
-// Dependencies: [8370, 1071, 5473, 572, 2]
+// Dependencies: [8342, 1071, 5445, 572, 2]
 // Exports: openUserSettings
 
-// Module 8369 (openUserSettings)
+// Module 8341 (openUserSettings)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import RootNavigationRef from "RootNavigationRef" /* 5473 */;
-import UserSettingsAccountStore from "UserSettingsAccountStore" /* 8370 */;
+import RootNavigationRef from "RootNavigationRef" /* 5445 */;
+import UserSettingsAccountStore from "UserSettingsAccountStore" /* 8342 */;
 import size from "module_2" /* 2 */;
 
 const UserSettingsSections = Constants.UserSettingsSections;

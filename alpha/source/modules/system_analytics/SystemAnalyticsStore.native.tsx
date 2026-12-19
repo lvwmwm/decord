@@ -1,10 +1,10 @@
-// Module ID: 5546
-// Function ID: 5547
+// Module ID: 5518
+// Function ID: 5519
 // Name: SystemAnalyticsStore
 // Dependencies: [2]
 // Exports: getSystemAnalyticsInfo
 
-// Module 5546 (SystemAnalyticsStore)
+// Module 5518 (SystemAnalyticsStore)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/system_analytics/SystemAnalyticsStore.native.tsx");

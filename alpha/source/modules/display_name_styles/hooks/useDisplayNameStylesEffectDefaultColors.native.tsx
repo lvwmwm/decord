@@ -1,14 +1,14 @@
-// Module ID: 10581
-// Function ID: 10582
+// Module ID: 10554
+// Function ID: 10555
 // Name: useDisplayNameStylesEffectDefaultColors
-// Dependencies: [19, 1400, 1089, 5846, 575, 1402, 2]
+// Dependencies: [19, 1400, 1089, 5818, 575, 1402, 2]
 // Exports: default
 
-// Module 10581 (useDisplayNameStylesEffectDefaultColors)
+// Module 10554 (useDisplayNameStylesEffectDefaultColors)
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import DisplayNameEffect from "DisplayNameEffect" /* 1402 */;
-import useToken from "useToken" /* 5846 */;
+import useToken from "useToken" /* 5818 */;
 import react from "react" /* 19 */;
 import DisplayNameStylesConstants from "DisplayNameStylesConstants" /* 1400 */;
 import size from "module_2" /* 2 */;

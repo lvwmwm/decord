@@ -1,15 +1,15 @@
-// Module ID: 21325
-// Function ID: 21326
+// Module ID: 21284
+// Function ID: 21285
 // Name: LibdiscoreExperimentManager
-// Dependencies: [1249, 1368, 5203, 558, 1455, 7715, 2]
+// Dependencies: [1249, 1368, 5175, 558, 1455, 7687, 2]
 
-// Module 21325 (LibdiscoreExperimentManager)
+// Module 21284 (LibdiscoreExperimentManager)
 import shallowEqualDefault from "shallowEqual" /* 558 */;
 import shim from "shim" /* 1368 */;
 import ApexExperiment from "ApexExperiment" /* 1455 */;
-import libdiscoreExperiments from "libdiscoreExperiments" /* 5203 */;
+import libdiscoreExperiments from "libdiscoreExperiments" /* 5175 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7715 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;
 import size from "module_2" /* 2 */;
 
 let map, treatmentId;
@@ -20,7 +20,7 @@ function experimentStoreUpdateHandler() {
     const tmpResult = libdiscoreExperiments;
     if (!tmpResult.isExperimentSyncDisabled()) {
       obj2 = {};
-      const ALL_LIBDISCORE_EXPERIMENTS = tmp(5203).ALL_LIBDISCORE_EXPERIMENTS;
+      const ALL_LIBDISCORE_EXPERIMENTS = tmp(5175).ALL_LIBDISCORE_EXPERIMENTS;
       for (const item10018 of ALL_LIBDISCORE_EXPERIMENTS) {
         let currentConfig = item10018.getCurrentConfig({ autoTrackExposure: false });
         obj2[item10018.id] = currentConfig;

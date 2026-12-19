@@ -1,12 +1,12 @@
-// Module ID: 14986
-// Function ID: 14987
+// Module ID: 15055
+// Function ID: 15056
 // Name: computeInitialClearAfter
-// Dependencies: [14984, 5155, 2]
+// Dependencies: [15053, 5127, 2]
 // Exports: default
 
-// Module 14986 (computeInitialClearAfter)
-import UserSettings from "UserSettings" /* 5155 */;
-import Constants from "Constants" /* 14984 */;
+// Module 15055 (computeInitialClearAfter)
+import UserSettings from "UserSettings" /* 5127 */;
+import Constants from "Constants" /* 15053 */;
 import size from "module_2" /* 2 */;
 
 const ClearAfterValues = Constants.ClearAfterValues;

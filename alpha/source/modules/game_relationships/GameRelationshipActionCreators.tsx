@@ -1,13 +1,13 @@
-// Module ID: 10734
-// Function ID: 10735
+// Module ID: 10707
+// Function ID: 10708
 // Name: GameRelationshipActionCreators
-// Dependencies: [5, 1071, 6008, 5762, 1114, 1288, 5334, 2]
+// Dependencies: [5, 1071, 5980, 5734, 1114, 1288, 5306, 2]
 
-// Module 10734 (GameRelationshipActionCreators)
+// Module 10707 (GameRelationshipActionCreators)
 import intl3 from "intl" /* 1114 */;
-import shared from "shared" /* 5334 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5762 */;
-import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 6008 */;
+import shared from "shared" /* 5306 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5734 */;
+import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5980 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

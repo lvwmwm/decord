@@ -1,26 +1,26 @@
-// Module ID: 12691
-// Function ID: 12692
+// Module ID: 12765
+// Function ID: 12766
 // Name: AddMediaToOriginalForumPostActionSheet
-// Dependencies: [32, 5, 19, 17, 5179, 8377, 5191, 6263, 1071, 21, 5327, 575, 11184, 6672, 6701, 5764, 10097, 10093, 11, 6666, 10096, 8374, 1288, 12692, 6158, 8773, 5763, 1114, 504, 7762, 8376, 6676, 7748, 12693, 5855, 5870, 2]
+// Dependencies: [32, 5, 19, 17, 5151, 8349, 5163, 6235, 1071, 21, 5299, 575, 11350, 6644, 6673, 5736, 10069, 10065, 11, 6638, 10068, 8346, 1288, 12766, 6130, 8745, 5735, 1114, 504, 7734, 8348, 6648, 7720, 12767, 5827, 5842, 2]
 // Exports: default
 
-// Module 12691 (AddMediaToOriginalForumPostActionSheet)
+// Module 12765 (AddMediaToOriginalForumPostActionSheet)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
-import utils_UploadUtils from "utils/UploadUtils" /* 6676 */;
-import Tracking from "Tracking" /* 8376 */;
-import DraftStore from "DraftStore" /* 8377 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
+import utils_UploadUtils from "utils/UploadUtils" /* 6648 */;
+import Tracking from "Tracking" /* 8348 */;
+import DraftStore from "DraftStore" /* 8349 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import GuildStore from "GuildStore" /* 5191 */;
-import MessageStore from "MessageStore" /* 6263 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import GuildStore from "GuildStore" /* 5163 */;
+import MessageStore from "MessageStore" /* 6235 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
 
 let c9, closure_6;
@@ -57,7 +57,7 @@ let obj = function _upload2() {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         let c7;
@@ -261,7 +261,7 @@ let obj = function _upload2() {
               c7 = 0;
             }
             c9 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp72) {
           closure_6 = tmp72;

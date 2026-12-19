@@ -1,48 +1,51 @@
-// Module ID: 19622
-// Function ID: 19623
+// Module ID: 19579
+// Function ID: 19580
 // Name: BunnyIllocon
-// Dependencies: [19, 21, 19623, 19624, 19625, 7052, 6051, 2]
-// Exports: BunnyIllocon
+// Dependencies: [19, 21, 19580, 19581, 19582, 7024, 6023, 2]
 
-// Module 19622 (BunnyIllocon)
+// Module 19579 (BunnyIllocon)
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 6051 */;
-import react_native from "react-native" /* 7052 */;
-import _modDef19623 from "module_19623" /* 19623 */;
-import _modDef19624 from "module_19624" /* 19624 */;
-import _modDef19625 from "module_19625" /* 19625 */;
+import FastImageDefault from "FastImage" /* 6023 */;
+import react_native from "react-native" /* 7024 */;
+import _modDef19580 from "module_19580" /* 19580 */;
+import _modDef19581 from "module_19581" /* 19581 */;
+import _modDef19582 from "module_19582" /* 19582 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
+class BunnyIllocon {
+  constructor(size) {
+    let accessibilityLabel;
+    let accessible;
+    let obj2;
+    let resizeMode;
+    let num = size.size;
+    ({ accessible, accessibilityLabel, resizeMode } = size);
+    if (num === undefined) {
+      num = 64;
+    }
+    const items = [num];
+    const memo = react.useMemo(() => {
+      size = { width: num, height: num, intrinsicWidth: 64, intrinsicHeight: 64 };
+      obj = react_native;
+      return obj.getAssetSizeStyle(size);
+    }, items);
+    obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode };
+    FastImageDefault;
+    obj2 = num(7024);
+    return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={resizeMode} />;
+  }
+}
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef19623 };
+let obj2 = { uri: _modDef19580 };
 obj[1] = obj2;
-obj[2] = { uri: _modDef19624 };
-({ uri: _modDef19624 });
-obj[3] = { uri: _modDef19625 };
-({ uri: _modDef19625 });
+obj[2] = { uri: _modDef19581 };
+({ uri: _modDef19581 });
+obj[3] = { uri: _modDef19582 };
+BunnyIllocon.asset = { kind: "illocon", width: 64, height: 64 };
+({ uri: _modDef19582 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/BunnyIllocon.native.tsx");
 
-export function BunnyIllocon(size) {
-  let accessibilityLabel;
-  let accessible;
-  let obj2;
-  let resizeMode;
-  let num = size.size;
-  ({ accessible, accessibilityLabel, resizeMode } = size);
-  if (num === undefined) {
-    num = 64;
-  }
-  const items = [num];
-  const memo = react.useMemo(() => {
-    size = { width: num, height: num, intrinsicWidth: 64, intrinsicHeight: 64 };
-    obj = react_native;
-    return obj.getAssetSizeStyle(size);
-  }, items);
-  obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode };
-  FastImageDefault;
-  obj2 = num(7052);
-  return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={resizeMode} />;
-}
+export { BunnyIllocon };

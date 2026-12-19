@@ -1,13 +1,13 @@
-// Module ID: 17131
-// Function ID: 17132
+// Module ID: 17187
+// Function ID: 17188
 // Name: handleDisableAccount
-// Dependencies: [5, 5191, 1391, 17132, 1114, 7451, 5762, 17088, 2]
+// Dependencies: [5, 5163, 1391, 17188, 1114, 7423, 5734, 17144, 2]
 // Exports: default
 
-// Module 17131 (handleDisableAccount)
-import TeamActionCreatorsDefault from "TeamActionCreators" /* 17132 */;
+// Module 17187 (handleDisableAccount)
+import TeamActionCreatorsDefault from "TeamActionCreators" /* 17188 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildStore from "GuildStore" /* 5191 */;
+import GuildStore from "GuildStore" /* 5163 */;
 import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
 
@@ -28,7 +28,7 @@ let obj = function _hasOwnedTeams() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c2;
@@ -159,7 +159,7 @@ obj = function _showAccountRemovalAlert() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -231,7 +231,7 @@ obj = function _showAccountRemovalAlert() {
             return obj;
           }
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp42) {
         c4 = 3;

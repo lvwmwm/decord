@@ -1,12 +1,12 @@
-// Module ID: 17514
-// Function ID: 17515
+// Module ID: 17570
+// Function ID: 17571
 // Name: openQuestAccessSuspendedBottomSheet
-// Dependencies: [5764, 17515, 2127, 2]
-// Exports: default
+// Dependencies: [5736, 17571, 2127, 2]
+// Exports: default, openQuestAccessSuspendedBottomSheetWithOptions
 
-// Module 17514 (openQuestAccessSuspendedBottomSheet)
+// Module 17570 (openQuestAccessSuspendedBottomSheet)
 import asyncRequire from "asyncRequire" /* 2127 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
 import size from "module_2" /* 2 */;
 
 const QuestAccessSuspendedBottomSheet = "QuestAccessSuspendedBottomSheet";
@@ -14,6 +14,10 @@ const result = size.fileFinishedImporting("modules/quests/native/openQuestAccess
 
 export default function openQuestAccessSuspendedBottomSheet() {
   const obj = ActionSheetActionCreatorsDefault;
-  obj.openLazy(asyncRequire(17515, dependencyMap.paths), QuestAccessSuspendedBottomSheet, {});
+  obj.openLazy(asyncRequire(17571, dependencyMap.paths), QuestAccessSuspendedBottomSheet, {});
 };
 export const ACTION_SHEET_KEY = "QuestAccessSuspendedBottomSheet";
+export function openQuestAccessSuspendedBottomSheetWithOptions(arg0) {
+  const obj = ActionSheetActionCreatorsDefault;
+  obj.openLazy(asyncRequire(17571, dependencyMap.paths), QuestAccessSuspendedBottomSheet, arg0);
+}

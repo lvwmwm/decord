@@ -1,16 +1,16 @@
-// Module ID: 9966
-// Function ID: 9967
+// Module ID: 9938
+// Function ID: 9939
 // Name: QuestCopyUtils
-// Dependencies: [6201, 1114, 6208, 9845, 9947, 7796, 2]
+// Dependencies: [6173, 1114, 6180, 9817, 9919, 7768, 2]
 // Exports: copyShareLink, getContextualEntrypointHeading, getCtaLink, getDefaultReward, getDisclosureText, getExternalCtaLabel, getFilterGroupHeadingText, getFilterTypeText, getQuestUrl, getSortMethodText
 
-// Module 9966 (QuestCopyUtils)
+// Module 9938 (QuestCopyUtils)
 import intl7 from "intl" /* 1114 */;
-import AdCreativeType from "AdCreativeType" /* 6208 */;
-import ClipboardUtils from "ClipboardUtils" /* 7796 */;
-import captureAdUserAction from "captureAdUserAction" /* 9845 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9947 */;
-import QuestConstants from "QuestConstants" /* 6201 */;
+import AdCreativeType from "AdCreativeType" /* 6180 */;
+import ClipboardUtils from "ClipboardUtils" /* 7768 */;
+import captureAdUserAction from "captureAdUserAction" /* 9817 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9919 */;
+import QuestConstants from "QuestConstants" /* 6173 */;
 import size from "module_2" /* 2 */;
 
 let c2;

@@ -1,9 +1,9 @@
-// Module ID: 5873
-// Function ID: 5874
+// Module ID: 5845
+// Function ID: 5846
 // Name: SMOOTH_FAST_SPRING
 // Dependencies: [2]
 
-// Module 5873 (SMOOTH_FAST_SPRING)
+// Module 5845 (SMOOTH_FAST_SPRING)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/tokens/motion/generated/generated-definitions.tsx");

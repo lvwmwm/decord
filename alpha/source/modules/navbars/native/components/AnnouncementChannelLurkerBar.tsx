@@ -1,15 +1,15 @@
-// Module ID: 11766
-// Function ID: 11767
+// Module ID: 11920
+// Function ID: 11921
 // Name: AnnouncementChannelLurkerBar
-// Dependencies: [19, 17, 21, 5327, 575, 5855, 1114, 5869, 11767, 2]
+// Dependencies: [19, 17, 21, 5299, 575, 5827, 1114, 5841, 11921, 2]
 
-// Module 11766 (AnnouncementChannelLurkerBar)
+// Module 11920 (AnnouncementChannelLurkerBar)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import showChannelFollowingActionSheet from "showChannelFollowingActionSheet" /* 11767 */;
+import showChannelFollowingActionSheet from "showChannelFollowingActionSheet" /* 11921 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -24,7 +24,7 @@ class AnnouncementChannelLurkerBar {
     const tmp = closure_5();
     let obj = { style: tmp.wrapper, children: items };
     const obj2 = { style: tmp.text, variant: "body-sm/medium", color: "mobile-text-heading-primary", children: intl.string(channel(1114).t.Hl0Mqh) };
-    const Text = channel(5855).Text;
+    const Text = channel(5827).Text;
     intl = channel(1114).intl;
     items = [closure_3(Text, obj2), ];
     const obj3 = {
@@ -41,7 +41,7 @@ class AnnouncementChannelLurkerBar {
       variant: "secondary",
       grow: true
     };
-    const Button = channel(5869).Button;
+    const Button = channel(5841).Button;
     intl2 = channel(1114).intl;
     items[1] = closure_3(Button, obj3);
     return closure_4(View, obj);

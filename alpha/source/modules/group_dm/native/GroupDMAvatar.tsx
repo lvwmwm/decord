@@ -1,18 +1,18 @@
-// Module ID: 10165
-// Function ID: 10166
+// Module ID: 10137
+// Function ID: 10138
 // Name: GroupDMAvatar
-// Dependencies: [19, 17, 1391, 21, 1189, 5327, 8943, 504, 1258, 2]
+// Dependencies: [19, 17, 1391, 21, 1189, 5299, 8915, 504, 1258, 2]
 // Exports: default
 
-// Module 10165 (GroupDMAvatar)
+// Module 10137 (GroupDMAvatar)
 import react_native from "react-native" /* 17 */;
 import native from "native" /* 1189 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import ClipView from "ClipView" /* 8943 */;
+import ClipView from "ClipView" /* 8915 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1391 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

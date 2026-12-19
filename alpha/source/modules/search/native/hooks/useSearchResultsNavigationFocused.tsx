@@ -1,14 +1,14 @@
-// Module ID: 19842
-// Function ID: 19843
+// Module ID: 19799
+// Function ID: 19800
 // Name: useSearchResultsNavigationFocused
-// Dependencies: [19, 5472, 13622, 1509, 5476, 2]
+// Dependencies: [19, 5444, 13693, 1509, 5448, 2]
 // Exports: default
 
-// Module 19842 (useSearchResultsNavigationFocused)
+// Module 19799 (useSearchResultsNavigationFocused)
 import Link from "Link" /* 1509 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5472 */;
-import useChatLayoutDefault from "useChatLayout" /* 5476 */;
-import react2 from "react" /* 13622 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5444 */;
+import useChatLayoutDefault from "useChatLayout" /* 5448 */;
+import react2 from "react" /* 13693 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

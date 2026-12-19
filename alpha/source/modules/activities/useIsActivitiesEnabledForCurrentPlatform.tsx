@@ -1,11 +1,11 @@
-// Module ID: 10066
-// Function ID: 10067
+// Module ID: 10038
+// Function ID: 10039
 // Name: useIsActivitiesEnabledForCurrentPlatform
-// Dependencies: [5746, 2]
+// Dependencies: [5718, 2]
 // Exports: getIsActivitiesEnabledForCurrentPlatform, useIsActivitiesEnabledForCurrentPlatform
 
-// Module 10066 (useIsActivitiesEnabledForCurrentPlatform)
-import shared_PlatformUtils from "shared/PlatformUtils" /* 5746 */;
+// Module 10038 (useIsActivitiesEnabledForCurrentPlatform)
+import shared_PlatformUtils from "shared/PlatformUtils" /* 5718 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activities/useIsActivitiesEnabledForCurrentPlatform.tsx");

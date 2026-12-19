@@ -1,31 +1,33 @@
-// Module ID: 19416
-// Function ID: 19417
+// Module ID: 11002
+// Function ID: 11003
 // Name: useConjureSettingPickerOptions
-// Dependencies: [19, 2173, 5179, 5258, 5240, 5234, 5191, 5259, 5269, 5528, 1391, 5481, 1071, 1083, 504, 7832, 5264, 6730, 19404, 5952, 5951, 2]
-// Exports: conjureSettingPickedIds, default, useConjureChannelBotAccessWarning, useConjureSettingsGuildId, withPickCap, withSavedPicks
+// Dependencies: [19, 2173, 5151, 5230, 5212, 5206, 5163, 5231, 5241, 5500, 1391, 5453, 1071, 1083, 504, 7804, 5236, 1114, 4434, 6702, 10978, 5924, 5923, 2]
+// Exports: conjureChannelBotAccessWarningText, conjureSettingPickedIds, default, useConjureChannelBotAccessWarning, useConjureSettingsGuildId, withPickCap, withSavedPicks
 
-// Module 19416 (useConjureSettingPickerOptions)
-import PermissionUtilsAll from "PermissionUtils" /* 5264 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6730 */;
-import ConjureUtils from "ConjureUtils" /* 7832 */;
+// Module 11002 (useConjureSettingPickerOptions)
+import intl3 from "intl" /* 1114 */;
+import _modDef4434 from "module_4434" /* 4434 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5236 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6702 */;
+import ConjureUtils from "ConjureUtils" /* 7804 */;
 import react from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import GuildChannelStore from "GuildChannelStore" /* 5258 */;
-import GuildMemberStore from "GuildMemberStore" /* 5240 */;
-import GuildRoleStore from "GuildRoleStore" /* 5234 */;
-import GuildStore from "GuildStore" /* 5191 */;
-import PermissionStore from "PermissionStore" /* 5259 */;
-import RelationshipStore from "RelationshipStore" /* 5269 */;
-import StreamerModeStore from "StreamerModeStore" /* 5528 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import GuildChannelStore from "GuildChannelStore" /* 5230 */;
+import GuildMemberStore from "GuildMemberStore" /* 5212 */;
+import GuildRoleStore from "GuildRoleStore" /* 5206 */;
+import GuildStore from "GuildStore" /* 5163 */;
+import PermissionStore from "PermissionStore" /* 5231 */;
+import RelationshipStore from "RelationshipStore" /* 5241 */;
+import StreamerModeStore from "StreamerModeStore" /* 5500 */;
 import UserStore from "UserStore" /* 1391 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5481 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5453 */;
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtils from "BigFlagUtils" /* 1083 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, closure_5, dependencyMap, guild, sortedRoles;
+let _require, closure_5, dependencyMap, guild, importDefault, sortedRoles;
 
 let Permissions;
 let closure_16;
@@ -104,8 +106,8 @@ export default function useConjureSettingPickerOptions(guildId, type) {
   }
   const conjureGuildRoles = useConjureGuildRoles(tmp6);
   let tmp9 = null;
-  const useConjureGuildMemberUsers = tmp(tmp2[18]).useConjureGuildMemberUsers;
-  tmp(stateFromStores1[18]);
+  const useConjureGuildMemberUsers = tmp(tmp2[20]).useConjureGuildMemberUsers;
+  tmp(stateFromStores1[20]);
   if ("user" === type.type) {
     tmp9 = guildId;
   }
@@ -133,7 +135,7 @@ export default function useConjureSettingPickerOptions(guildId, type) {
           mapped = result.map((id) => {
             let obj2;
             const obj = { id: id.id, label: obj2.computeChannelName(id, closure_1_14, closure_1_12) };
-            obj2 = guildId(stateFromStores1[19]);
+            obj2 = guildId(stateFromStores1[21]);
             return obj;
           });
         }
@@ -144,10 +146,10 @@ export default function useConjureSettingPickerOptions(guildId, type) {
         return conjureGuildMemberUsers.map((id) => {
           let obj3;
           let obj4;
-          const obj = closure_0(stateFromStores1[18]);
+          const obj = closure_0(stateFromStores1[20]);
           const result = obj.conjureMemberUsername(id, stateFromStores2);
           const obj2 = { id: id.id, label: obj3.getName(closure_1_0, null, id) };
-          obj3 = closure_0(stateFromStores1[20]);
+          obj3 = closure_0(stateFromStores1[22]);
           if ("" === result) {
             obj4 = {};
           } else {
@@ -243,13 +245,32 @@ export function useConjureSettingsGuildId(projectId, flag) {
   }, items1);
 }
 export { conjureBotCanAccessChannel };
-export function useConjureChannelBotAccessWarning(projectId, guildId, isPreview, arg3) {
-  let length;
+export function conjureChannelBotAccessWarningText(str) {
+  let trimmed;
+  if (str != null) {
+    trimmed = str.trim();
+  }
+  if (null != trimmed) {
+    let formatToPlainStringResult;
+    if ("" !== trimmed) {
+      const intl2 = intl3.intl;
+      const obj = { botName: trimmed };
+      formatToPlainStringResult = intl2.formatToPlainString(_modDef4434["6u+3yl"], obj);
+    }
+    return formatToPlainStringResult;
+  }
+  const intl = intl3.intl;
+  formatToPlainStringResult = intl.string(_modDef4434.BudgU2);
+}
+export function useConjureChannelBotAccessWarning(projectId, guildId, isPreview, memo) {
   let member;
+  let stateFromStores1;
   _require = projectId;
-  let closure_1 = guildId;
+  importDefault = guildId;
   let closure_2 = isPreview;
-  dependencyMap = arg3;
+  dependencyMap = memo;
+  let tmp = _require;
+  let tmp2 = dependencyMap;
   let obj = require("get initialized");
   let items = [ConjureProjectStore, closure_5];
   const items1 = [isPreview, projectId];
@@ -279,9 +300,9 @@ export function useConjureChannelBotAccessWarning(projectId, guildId, isPreview,
       return id;
     }
   }, items1);
-  let tmp2 = arg3.length > 0;
-  closure_5 = tmp2;
-  const items2 = [stateFromStores, guildId, tmp2];
+  const tmp4 = memo.length > 0;
+  closure_5 = tmp4;
+  const items2 = [stateFromStores, guildId, tmp4];
   const effect = stateFromStores.useEffect(() => {
     const tmp = closure_5 && null != guildId && null != stateFromStores && !GuildMemberStore.isMember(guildId, stateFromStores);
     if (tmp) {
@@ -290,13 +311,13 @@ export function useConjureChannelBotAccessWarning(projectId, guildId, isPreview,
       const membersById = obj.requestMembersById(guildId, items);
     }
   }, items2);
-  const items3 = [ChannelStore, GuildMemberStore, GuildRoleStore, GuildStore];
-  const items4 = [stateFromStores, arg3, guildId];
+  const items3 = [stateFromStores1, GuildMemberStore, GuildRoleStore, GuildStore];
+  const items4 = [stateFromStores, memo, guildId];
   const obj2 = require("get initialized");
-  return obj2.useStateFromStores(items3, () => {
+  stateFromStores1 = obj2.useStateFromStores(items3, () => {
     if (null != closure_1) {
-      const obj = length;
-      if (0 !== length.length) {
+      const obj = memo;
+      if (0 !== memo.length) {
         let tmp2 = guild;
         guild = guild.getGuild(tmp);
         sortedRoles = sortedRoles.getSortedRoles(tmp);
@@ -311,4 +332,91 @@ export function useConjureChannelBotAccessWarning(projectId, guildId, isPreview,
     }
     return false;
   }, items4);
+  const items5 = [ConjureProjectStore, closure_5, UserStore];
+  const items6 = [stateFromStores, isPreview, stateFromStores1, projectId];
+  const obj3 = require("get initialized");
+  let str = obj3.useStateFromStores(items5, () => {
+    const tmp = stateFromStores1;
+    if (tmp) {
+      const project = ConjureProjectStore.getProject(projectId);
+      if (null == project) {
+        return null;
+      } else {
+        let prop = null;
+        if (isPreview) {
+          prop = project.preview_application_id;
+        }
+        let application_id = prop;
+        if (prop == null) {
+          application_id = project.application_id;
+        }
+        const application = ApplicationStore.getApplication(application_id);
+        let user = null;
+        if (null != stateFromStores) {
+          user = UserStore.getUser(tmp10);
+        }
+        const str = project.name;
+        const trimmed = str.trim();
+        let tmp14 = null;
+        if ("" !== trimmed) {
+          let combined = trimmed;
+          if (null != prop) {
+            combined = trimmed;
+            if (prop !== project.application_id) {
+              const _HermesInternal = HermesInternal;
+              combined = "" + trimmed + " (Preview)";
+            }
+          }
+          tmp14 = combined;
+        }
+        let username;
+        if (user != null) {
+          username = user.username;
+        }
+        if (username == null) {
+          let username1;
+          if (application != null) {
+            const bot = application.bot;
+            if (bot != null) {
+              username1 = bot.username;
+            }
+          }
+          username = username1;
+        }
+        if (username == null) {
+          let name;
+          if (application != null) {
+            name = application.name;
+          }
+          username = name;
+        }
+        if (username == null) {
+          username = tmp14;
+        }
+        return username;
+      }
+    } else {
+      return null;
+    }
+  }, items6);
+  let tmp7;
+  if (stateFromStores1) {
+    let trimmed;
+    if (str != null) {
+      trimmed = str.trim();
+    }
+    if (null != trimmed) {
+      let formatToPlainStringResult;
+      if ("" !== trimmed) {
+        const intl2 = tmp(1114).intl;
+        const obj4 = { botName: trimmed };
+        formatToPlainStringResult = intl2.formatToPlainString(_modDef4434["6u+3yl"], obj4);
+      }
+      tmp7 = formatToPlainStringResult;
+    }
+    const intl = tmp(1114).intl;
+    const tmp10 = importDefault;
+    formatToPlainStringResult = intl.string(_modDef4434.BudgU2);
+  }
+  return tmp7;
 }

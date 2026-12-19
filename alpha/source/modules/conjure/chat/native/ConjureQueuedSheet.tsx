@@ -1,22 +1,22 @@
-// Module ID: 19726
-// Function ID: 19727
+// Module ID: 19683
+// Function ID: 19684
 // Name: ConjureQueuedSheet
-// Dependencies: [32, 19, 17, 1391, 21, 5327, 575, 19525, 504, 5764, 7804, 7747, 1114, 4462, 5855, 5869, 2]
+// Dependencies: [32, 19, 17, 1391, 21, 5299, 575, 19482, 504, 5736, 7776, 7719, 1114, 4434, 5827, 5841, 2]
 // Exports: default
 
-// Module 19726 (ConjureQueuedSheet)
+// Module 19683 (ConjureQueuedSheet)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
-import _modDef4462 from "module_4462" /* 4462 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5764 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import conjureQueuedMessage from "conjureQueuedMessage" /* 19525 */;
+import _modDef4434 from "module_4434" /* 4434 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import conjureQueuedMessage from "conjureQueuedMessage" /* 19482 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1391 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let currentUser, dependencyMap, importDefault;
@@ -68,14 +68,14 @@ function ConjureQueuedRow(arg0) {
     const tmp9 = metroImportAll;
     if ("" === content) {
       const intl = intl5.intl;
-      stringResult = intl.string(_modDef4462["07XimM"]);
+      stringResult = intl.string(_modDef4434["07XimM"]);
     }
     const obj = { message: stringResult, steerable, onAction };
     tmp9Result = tmp9(tmp10, obj);
   }
   if ("" === content) {
     const obj2 = { style: tmp7, children: items1 };
-    const obj3 = { variant: "body-sm/normal", color: "text-muted", children: intl3.string(_modDef4462["07XimM"]) };
+    const obj3 = { variant: "body-sm/normal", color: "text-muted", children: intl3.string(_modDef4434["07XimM"]) };
     const Text = Text_Text.Text;
     intl3 = intl5.intl;
     items1 = [metroImportAll(Text, obj3), tmp9Result];
@@ -91,10 +91,10 @@ function ConjureQueuedRow(arg0) {
     items3 = [React4(metroRequire, obj5), , ];
     let tmp24Result = null;
     if (tmp5) {
-      const Button = tmp25(5869).Button;
+      const Button = tmp25(5841).Button;
       const intl2 = tmp25(1114).intl;
       const string = intl2.string;
-      const tmp19 = _modDef4462;
+      const tmp19 = _modDef4434;
       const obj8 = {
         variant: "tertiary",
         size: "sm",
@@ -121,9 +121,9 @@ function ConjureQueuedRowActions(steerable) {
   steerable = steerable.steerable;
   const tmp = closure_11();
   const intl = intl5.intl;
-  const stringResult = intl.string(_modDef4462.CXtLD2);
+  const stringResult = intl.string(_modDef4434.CXtLD2);
   const intl2 = intl5.intl;
-  const stringResult1 = intl2.string(_modDef4462.urZwpN);
+  const stringResult1 = intl2.string(_modDef4434.urZwpN);
   let tmp9 = null;
   const obj = { style: tmp.actions, children: items };
   const tmp7 = React4;
@@ -133,12 +133,12 @@ function ConjureQueuedRowActions(steerable) {
       variant: "secondary",
       size: "sm",
       text: stringResult,
-      accessibilityLabel: intl3.formatToPlainString(_modDef4462["/te74h"], obj3),
+      accessibilityLabel: intl3.formatToPlainString(_modDef4434["/te74h"], obj3),
       onPress() {
           return closure_1_0("steer");
         }
     };
-    const Button = tmp2(5869).Button;
+    const Button = tmp2(5841).Button;
     intl3 = tmp2(1114).intl;
     obj3 = { action: stringResult, message };
     tmp9 = metroImportAll(Button, obj2);
@@ -148,12 +148,12 @@ function ConjureQueuedRowActions(steerable) {
     variant: "tertiary",
     size: "sm",
     text: stringResult1,
-    accessibilityLabel: intl4.formatToPlainString(_modDef4462["/te74h"], { action: stringResult1, message }),
+    accessibilityLabel: intl4.formatToPlainString(_modDef4434["/te74h"], { action: stringResult1, message }),
     onPress() {
       return closure_1_0("cancel");
     }
   };
-  const Button2 = tmp2(5869).Button;
+  const Button2 = tmp2(5841).Button;
   intl4 = tmp2(1114).intl;
   items[1] = metroImportAll(Button2, obj4);
   return tmp7(tmp8, obj);
@@ -179,7 +179,7 @@ export default function ConjureQueuedSheet(projectId) {
   let steerable;
   projectId = projectId.projectId;
   let tmp = closure_11();
-  let obj = projectId(19525);
+  let obj = projectId(19482);
   const conjureQueuedMessages = obj.useConjureQueuedMessages(projectId);
   let obj2 = projectId(504);
   const items = [UserStore];
@@ -191,7 +191,7 @@ export default function ConjureQueuedSheet(projectId) {
     }
     return id;
   });
-  const obj3 = projectId(19525);
+  const obj3 = projectId(19482);
   dependencyMap = obj3.useConjureQueuedSteerable(projectId);
   let closure_3 = tmp4;
   const items1 = [tmp4];
@@ -205,9 +205,9 @@ export default function ConjureQueuedSheet(projectId) {
   let tmp6 = null;
   if (0 !== conjureQueuedMessages.length) {
     const obj4 = { header: closure_8(BottomSheetTitleHeader, obj5), children: closure_8(closure_5, obj6) };
-    const ActionSheet = tmp2(7804).ActionSheet;
-    obj5 = { title: intl.string(_modDef4462.hzgPbZ) };
-    BottomSheetTitleHeader = tmp2(7747).BottomSheetTitleHeader;
+    const ActionSheet = tmp2(7776).ActionSheet;
+    obj5 = { title: intl.string(_modDef4434.hzgPbZ) };
+    BottomSheetTitleHeader = tmp2(7719).BottomSheetTitleHeader;
     intl = tmp2(1114).intl;
     obj6 = {
       style: tmp.scroller,

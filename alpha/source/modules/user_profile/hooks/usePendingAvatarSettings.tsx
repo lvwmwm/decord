@@ -1,14 +1,14 @@
-// Module ID: 8816
-// Function ID: 8817
+// Module ID: 8788
+// Function ID: 8789
 // Name: usePendingAvatarSettings
-// Dependencies: [19, 8817, 8820, 563, 8821, 8823, 8824, 2]
+// Dependencies: [19, 8789, 8792, 563, 8793, 8795, 8796, 2]
 // Exports: default
 
-// Module 8816 (usePendingAvatarSettings)
+// Module 8788 (usePendingAvatarSettings)
 import react from "react" /* 19 */;
-import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8821 */;
-import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 8823 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8817 */;
+import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8793 */;
+import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 8795 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8789 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -23,7 +23,7 @@ export default function usePendingAvatarSettings(isTryItOut) {
   let pendingErrors;
   isTryItOut = isTryItOut.isTryItOut;
   const guildId = isTryItOut.guildId;
-  const tmp2 = guildId(8820)(isTryItOut.analyticsLocations);
+  const tmp2 = guildId(8792)(isTryItOut.analyticsLocations);
   dependencyMap = tmp2;
   let obj = isTryItOut(563);
   const items = [UserProfileSettingsStore];
@@ -71,10 +71,10 @@ export default function usePendingAvatarSettings(isTryItOut) {
   }, items2);
   let obj2 = { pendingAvatar, pendingAvatarDecoration, pendingErrors, setPendingAvatar: setTryItOutAvatar, setPendingAvatarDecoration: setTryItOutAvatarDecoration };
   if (isTryItOut) {
-    setTryItOutAvatar = tmp3(8824).setTryItOutAvatar;
+    setTryItOutAvatar = tmp3(8796).setTryItOutAvatar;
   }
   if (isTryItOut) {
-    setTryItOutAvatarDecoration = tmp3(8824).setTryItOutAvatarDecoration;
+    setTryItOutAvatarDecoration = tmp3(8796).setTryItOutAvatarDecoration;
   }
   return obj2;
 };

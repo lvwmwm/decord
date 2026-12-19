@@ -1,24 +1,24 @@
-// Module ID: 19287
-// Function ID: 19288
+// Module ID: 19344
+// Function ID: 19345
 // Name: GuildSettingsModalMembersWithTabs
-// Dependencies: [19, 17, 5191, 5259, 1391, 21, 5327, 575, 8978, 18762, 504, 7867, 1114, 19288, 19289, 19296, 5700, 1508, 10159, 19291, 8021, 9399, 9391, 13822, 13825, 2]
+// Dependencies: [19, 17, 5163, 5231, 1391, 21, 5299, 575, 8950, 18819, 504, 7839, 1114, 19345, 19346, 19353, 5672, 1508, 10131, 19348, 7993, 9371, 9363, 11111, 13893, 2]
 
-// Module 19287 (GuildSettingsModalMembersWithTabs)
+// Module 19344 (GuildSettingsModalMembersWithTabs)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5700 */;
-import MemberSafetyPermissionsUtils from "MemberSafetyPermissionsUtils" /* 7867 */;
-import ContextMenu2 from "ContextMenu" /* 10159 */;
-import MemberSafetyPageTypes from "MemberSafetyPageTypes" /* 19288 */;
-import GuildSettingsModalMembersDefault from "GuildSettingsModalMembers" /* 19289 */;
-import GuildSettingsModalMemberApplicationsDefault from "GuildSettingsModalMemberApplications" /* 19296 */;
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5672 */;
+import MemberSafetyPermissionsUtils from "MemberSafetyPermissionsUtils" /* 7839 */;
+import ContextMenu2 from "ContextMenu" /* 10131 */;
+import MemberSafetyPageTypes from "MemberSafetyPageTypes" /* 19345 */;
+import GuildSettingsModalMembersDefault from "GuildSettingsModalMembers" /* 19346 */;
+import GuildSettingsModalMemberApplicationsDefault from "GuildSettingsModalMemberApplications" /* 19353 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5191 */;
-import PermissionStore from "PermissionStore" /* 5259 */;
+import GuildStore from "GuildStore" /* 5163 */;
+import PermissionStore from "PermissionStore" /* 5231 */;
 import UserStore from "UserStore" /* 1391 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -27,7 +27,7 @@ let c9;
 let metroImportAll;
 let obj2;
 let tmp2;
-const showMembersManagementActionSheet = tmp2(19291);
+const showMembersManagementActionSheet = tmp2(19348);
 const View = react_native.View;
 ({ jsx: metroImportAll, jsxs: c9 } = Fragment);
 let obj = { container: obj2, content: { flex: 1 }, tabContainer: { marginTop: 12, minHeight: 32 } };

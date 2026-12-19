@@ -1,11 +1,14 @@
 // Module ID: 8233
 // Function ID: 8234
 // Name: react-native
-// Dependencies: [17]
+// Dependencies: [17, 65]
 
 // Module 8233 (react-native)
 import react_native from "react-native" /* 17 */;
+import module_65 from "module_65" /* 65 */;
 
-const TurboModuleRegistry = react_native.TurboModuleRegistry;
+const codegenNativeComponent = react_native.codegenNativeComponent;
+const __INTERNAL_VIEW_CONFIG = { uiViewClassName: "RNSVGFeFlood", validAttributes: { x: true, y: true, width: true, height: true, result: true, floodColor: true, floodOpacity: true } };
 
-export default TurboModuleRegistry.getEnforcing("RNSVGSoundModule");
+export default module_65.get("RNSVGFeFlood", () => obj);
+export { __INTERNAL_VIEW_CONFIG };

@@ -1,22 +1,22 @@
-// Module ID: 11099
-// Function ID: 11100
+// Module ID: 11265
+// Function ID: 11266
 // Name: InAppNotificationSettingsModal
-// Dependencies: [19, 5182, 5179, 5269, 6195, 1391, 1071, 21, 7716, 7711, 5952, 8348, 1114, 11100, 8369, 504, 6980, 7464, 2]
+// Dependencies: [19, 5154, 5151, 5241, 6167, 1391, 1071, 21, 7688, 7683, 5924, 8320, 1114, 11266, 8341, 504, 6952, 7436, 2]
 
-// Module 11099 (InAppNotificationSettingsModal)
+// Module 11265 (InAppNotificationSettingsModal)
 import intl4 from "intl" /* 1114 */;
-import ChannelRecord from "ChannelRecord" /* 5182 */;
-import useChannelName from "useChannelName" /* 5952 */;
-import NavigatorHeader2 from "NavigatorHeader" /* 6980 */;
-import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7711 */;
-import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7716 */;
-import _mod8348 from "module_8348" /* 8348 */;
-import openUserSettings from "openUserSettings" /* 8369 */;
-import ChannelSettingsNotificationsDefault from "ChannelSettingsNotifications" /* 11100 */;
+import ChannelRecord from "ChannelRecord" /* 5154 */;
+import useChannelName from "useChannelName" /* 5924 */;
+import NavigatorHeader2 from "NavigatorHeader" /* 6952 */;
+import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7683 */;
+import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7688 */;
+import _mod8320 from "module_8320" /* 8320 */;
+import openUserSettings from "openUserSettings" /* 8341 */;
+import ChannelSettingsNotificationsDefault from "ChannelSettingsNotifications" /* 11266 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import RelationshipStore from "RelationshipStore" /* 5269 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6195 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import RelationshipStore from "RelationshipStore" /* 5241 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6167 */;
 import UserStore from "UserStore" /* 1391 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
@@ -86,9 +86,9 @@ class InAppNotificationSettingsScreen extends PureComponent {
       const obj = useChannelName;
       const channelName = obj.computeChannelName(channel, UserStore, RelationshipStore);
       const obj2 = { children: unpackModuleId(FormSwitchRow, obj3) };
-      const FormSection = _mod8348.FormSection;
+      const FormSection = _mod8320.FormSection;
       obj3 = { label: intl.format(intl4.t["u/rEuc"], obj4), value: tmp2, onValueChange: tmp.handleGroupDMMute };
-      FormSwitchRow = _mod8348.FormSwitchRow;
+      FormSwitchRow = _mod8320.FormSwitchRow;
       intl = intl4.intl;
       obj4 = { name: channelName };
       return unpackModuleId(FormSection, obj2);
@@ -132,17 +132,17 @@ class InAppNotificationSettingsScreen extends PureComponent {
     let items;
     let obj3;
     const obj = { children: items };
-    const Form = _mod8348.Form;
+    const Form = _mod8320.Form;
     items = [this.renderChannelNotificationSettings(), , ];
     const obj2 = { title: intl.string(intl4.t.clE4PU), children: unpackModuleId(FormRow, obj3) };
-    const FormSection = _mod8348.FormSection;
+    const FormSection = _mod8320.FormSection;
     intl = intl4.intl;
-    obj3 = { label: intl2.string(intl4.t.cHMaba), onPress: this.handleOpenUserSettings, trailing: unpackModuleId(_mod8348.FormRow.Arrow, {}) };
-    FormRow = _mod8348.FormRow;
+    obj3 = { label: intl2.string(intl4.t.cHMaba), onPress: this.handleOpenUserSettings, trailing: unpackModuleId(_mod8320.FormRow.Arrow, {}) };
+    FormRow = _mod8320.FormRow;
     intl2 = intl4.intl;
     items[1] = unpackModuleId(FormSection, obj2);
     const obj4 = { children: intl3.string(intl4.t.avgbp1) };
-    const FormHint = _mod8348.FormHint;
+    const FormHint = _mod8320.FormHint;
     intl3 = intl4.intl;
     items[2] = unpackModuleId(FormHint, obj4);
     return authStore2(Form, obj);
@@ -184,7 +184,7 @@ const memoResult = react.memo(function InAppNotificationSettingsModal(channelId)
     obj3 = NavigatorHeader2;
     return obj;
   }, items);
-  return closure_11(channelId(7464).Navigator, { screens, initialRouteName: "IN_APP_NOTIFICATION_SETTINGS" });
+  return closure_11(channelId(7436).Navigator, { screens, initialRouteName: "IN_APP_NOTIFICATION_SETTINGS" });
 });
 let result = size.fileFinishedImporting("components_native/InAppNotificationSettingsModal.tsx");
 

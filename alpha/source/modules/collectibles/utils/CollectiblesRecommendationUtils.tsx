@@ -1,10 +1,10 @@
-// Module ID: 15051
-// Function ID: 15052
+// Module ID: 15120
+// Function ID: 15121
 // Name: CollectiblesRecommendationUtils
 // Dependencies: [2]
 // Exports: reorderCollectiblesByRecommendation
 
-// Module 15051 (CollectiblesRecommendationUtils)
+// Module 15120 (CollectiblesRecommendationUtils)
 import size from "module_2" /* 2 */;
 
 let map;

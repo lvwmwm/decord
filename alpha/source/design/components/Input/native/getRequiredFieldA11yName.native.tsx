@@ -1,10 +1,10 @@
-// Module ID: 7067
-// Function ID: 7068
+// Module ID: 7039
+// Function ID: 7040
 // Name: getRequiredFieldA11yName
 // Dependencies: [1114, 2]
 // Exports: getRequiredFieldA11yName
 
-// Module 7067 (getRequiredFieldA11yName)
+// Module 7039 (getRequiredFieldA11yName)
 import intl2 from "intl" /* 1114 */;
 import size from "module_2" /* 2 */;
 

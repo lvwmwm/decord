@@ -1,9 +1,9 @@
-// Module ID: 18119
-// Function ID: 18120
+// Module ID: 18176
+// Function ID: 18177
 // Name: MFAConstants
 // Dependencies: [1114, 2]
 
-// Module 18119 (MFAConstants)
+// Module 18176 (MFAConstants)
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

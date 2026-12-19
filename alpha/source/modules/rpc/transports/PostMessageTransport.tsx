@@ -1,22 +1,22 @@
-// Module ID: 14508
-// Function ID: 14509
+// Module ID: 14577
+// Function ID: 14578
 // Name: PostMessageTransport
-// Dependencies: [32, 5, 5178, 5508, 6013, 1071, 5509, 1088, 14509, 568, 1109, 1259, 5249, 7889, 5510, 572, 7932, 7933, 5515, 14510, 7934, 5516, 7885, 2127, 14512, 14513, 2]
+// Dependencies: [32, 5, 5150, 5480, 5985, 1071, 5481, 1088, 14578, 568, 1109, 1259, 5221, 7861, 5482, 572, 7904, 7915, 5487, 14579, 7916, 5488, 7857, 2127, 14581, 14582, 2]
 
-// Module 14508 (PostMessageTransport)
+// Module 14577 (PostMessageTransport)
 import _mod568 from "module_568" /* 568 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import FramesConstants from "FramesConstants" /* 5509 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5510 */;
-import RPCErrorDefault from "RPCError" /* 7889 */;
-import FrameLaunchTimingManager from "FrameLaunchTimingManager" /* 7932 */;
-import RPCOpcodesDefault from "RPCOpcodes" /* 14509 */;
+import FramesConstants from "FramesConstants" /* 5481 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5482 */;
+import RPCErrorDefault from "RPCError" /* 7861 */;
+import FrameLaunchTimingManager from "FrameLaunchTimingManager" /* 7904 */;
+import RPCOpcodesDefault from "RPCOpcodes" /* 14578 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5178 */;
-import FramesStore from "FramesStore" /* 5508 */;
-import Constants_mod from "Constants" /* 6013 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5150 */;
+import FramesStore from "FramesStore" /* 5480 */;
+import Constants_mod from "Constants" /* 5985 */;
 import Constants_mod2 from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -195,7 +195,7 @@ class PostMessageTransport extends EventEmitter {
           } else if (arg0 === 2) {
             return { value, done: true };
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } else {
           try {
@@ -394,7 +394,7 @@ class PostMessageTransport extends EventEmitter {
                   }
                 }
                 user = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "+95" };
               } else if (arg0 === 1) {
                 user = 3;
                 throw value;
@@ -441,10 +441,10 @@ class PostMessageTransport extends EventEmitter {
                 }
                 c7 = 0;
                 user = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "+95" };
               }
               user = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "+95" };
             }
           } catch (tmp197) {
             closure_6 = tmp197;
@@ -481,7 +481,7 @@ class PostMessageTransport extends EventEmitter {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         let c5;
@@ -530,7 +530,7 @@ class PostMessageTransport extends EventEmitter {
                 closure_131_1.disconnectSocket(closure_0, closure_1);
               }
               c7 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "+95" };
             }
           } else {
             c5 = 0;
@@ -624,7 +624,7 @@ class PostMessageTransport extends EventEmitter {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         let c3;
@@ -664,7 +664,7 @@ class PostMessageTransport extends EventEmitter {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp16) {
           closure_2 = tmp16;
@@ -737,7 +737,7 @@ class PostMessageTransport extends EventEmitter {
         const tmp41 = require;
         if (frameLaunchTimingForIframe != null) {
           const event = frameLaunchTimingForIframe.event;
-          const obj3 = { step: tmp41(7933).LaunchStep.HANDSHAKE, sdkVersion: sdk_version };
+          const obj3 = { step: tmp41(7915).LaunchStep.HANDSHAKE, sdkVersion: sdk_version };
           event(obj3);
         }
         return self.handleHandshake(iframeId, arr, postMessageToWebView);
@@ -859,7 +859,7 @@ class PostMessageTransport extends EventEmitter {
                                       const obj2 = { value, done: true };
                                       return obj2;
                                     } else {
-                                      return { value: "JSON", done: null };
+                                      return { value: "JSON", done: "+95" };
                                     }
                                   } else {
                                     let c3;
@@ -925,7 +925,7 @@ class PostMessageTransport extends EventEmitter {
                                             const pendingTicketRefreshes2 = tmp56.pendingTicketRefreshes;
                                             pendingTicketRefreshes2.delete(ticket.iframeId);
                                             c5 = 3;
-                                            return { value: "JSON", done: null };
+                                            return { value: "JSON", done: "+95" };
                                           }
                                         } else if (arg0 === 1) {
                                           c5 = 3;
@@ -952,7 +952,7 @@ class PostMessageTransport extends EventEmitter {
                                         const pendingTicketRefreshes4 = tmp56.pendingTicketRefreshes;
                                         pendingTicketRefreshes4.delete(ticket.iframeId);
                                         c5 = 3;
-                                        return { value: "JSON", done: null };
+                                        return { value: "JSON", done: "+95" };
                                       }
                                     } catch (tmp56) {
                                       if (0 === c3) {

@@ -1,27 +1,27 @@
-// Module ID: 10084
-// Function ID: 10085
+// Module ID: 10056
+// Function ID: 10057
 // Name: ApplicationCommandBuiltIns
-// Dependencies: [5, 5179, 5259, 1391, 6825, 1071, 10085, 5242, 5332, 8413, 1114, 10086, 2125, 5155, 10088, 10089, 7873, 10090, 1092, 10092, 6158, 8750, 6730, 5527, 1088, 12752, 2177, 8119, 38, 7830, 14426, 2]
+// Dependencies: [5, 5151, 5231, 1391, 6797, 1071, 10057, 5214, 5304, 8385, 1114, 10058, 2125, 5127, 10060, 10061, 7845, 10062, 1092, 10064, 6130, 8722, 6702, 5499, 1088, 12826, 2177, 8091, 38, 7802, 14495, 2]
 // Exports: getBuiltInCommands
 
-// Module 10084 (ApplicationCommandBuiltIns)
+// Module 10056 (ApplicationCommandBuiltIns)
 import Server from "Server" /* 2125 */;
-import UserSettings from "UserSettings" /* 5155 */;
-import GuildDisableCommunicationConstants from "GuildDisableCommunicationConstants" /* 5242 */;
-import MessageConstants from "MessageConstants" /* 5332 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6158 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6825 */;
-import DiceRollActionCreators from "DiceRollActionCreators" /* 7830 */;
-import ThreadHooks from "ThreadHooks" /* 7873 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8413 */;
-import application_commands_ApplicationCommandBuiltIns from "application_commands/ApplicationCommandBuiltIns" /* 10086 */;
-import ChangeNicknameActionCreatorsDefault from "ChangeNicknameActionCreators" /* 10088 */;
+import UserSettings from "UserSettings" /* 5127 */;
+import GuildDisableCommunicationConstants from "GuildDisableCommunicationConstants" /* 5214 */;
+import MessageConstants from "MessageConstants" /* 5304 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6130 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6797 */;
+import DiceRollActionCreators from "DiceRollActionCreators" /* 7802 */;
+import ThreadHooks from "ThreadHooks" /* 7845 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8385 */;
+import application_commands_ApplicationCommandBuiltIns from "application_commands/ApplicationCommandBuiltIns" /* 10058 */;
+import ChangeNicknameActionCreatorsDefault from "ChangeNicknameActionCreators" /* 10060 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5179 */;
-import PermissionStore from "PermissionStore" /* 5259 */;
+import ChannelStore from "ChannelStore" /* 5151 */;
+import PermissionStore from "PermissionStore" /* 5231 */;
 import UserStore from "UserStore" /* 1391 */;
 import Constants from "Constants" /* 1071 */;
-import DiceRollConstants from "DiceRollConstants" /* 10085 */;
+import DiceRollConstants from "DiceRollConstants" /* 10057 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -592,7 +592,7 @@ let closure_14 = _asyncToGenerator(async (arg0, arg1) => {
       } else if (arg0 === 2) {
         return { value, done: true };
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -661,7 +661,7 @@ let closure_14 = _asyncToGenerator(async (arg0, arg1) => {
           const obj7 = closure_133_1(closure_133_2[21]);
           sendMessage(id, obj7.parse(id, closure_3), true, obj8);
           c7 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp27) {
         c7 = 3;
@@ -707,7 +707,7 @@ const obj21 = {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } else {
           try {
@@ -772,7 +772,7 @@ const obj21 = {
               sendBotMessage(id2, formatToPlainString(v9wzHDV, obj5));
             }
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           } catch (tmp20) {
             c4 = 3;
             throw tmp20;
@@ -894,7 +894,7 @@ const obj24 = {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } else {
           try {
@@ -971,7 +971,7 @@ const obj24 = {
               sendBotMessage(id, formatToPlainString(YflWdM, obj7));
             }
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           } catch (tmp29) {
             c5 = 3;
             throw tmp29;
@@ -1159,7 +1159,7 @@ const obj28 = {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } else {
           try {
@@ -1237,7 +1237,7 @@ const obj28 = {
               sendBotMessage(id, formatToPlainString(BbRV6o, obj7));
             }
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           } catch (tmp19) {
             c5 = 3;
             throw tmp19;
@@ -1383,7 +1383,7 @@ const obj32 = {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } else {
           try {
@@ -1426,7 +1426,7 @@ const obj32 = {
               const obj7 = tmp(c2[21]);
               sendMessage(id, obj7.parse(tmp, closure_129_2), true, obj8);
               c3 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "+95" };
             }
           } catch (tmp8) {
             c3 = 3;

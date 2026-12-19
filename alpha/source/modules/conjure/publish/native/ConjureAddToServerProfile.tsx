@@ -1,23 +1,23 @@
-// Module ID: 19472
-// Function ID: 19473
+// Module ID: 19429
+// Function ID: 19430
 // Name: ConjureAddToServerProfile
-// Dependencies: [19, 17, 21, 5327, 575, 5855, 6046, 19407, 1114, 4462, 6051, 10159, 6954, 19413, 19408, 9344, 5482, 2]
+// Dependencies: [19, 17, 21, 5299, 575, 5827, 6018, 10982, 1114, 4434, 6023, 10131, 6926, 10999, 10987, 9316, 5454, 2]
 // Exports: default
 
-// Module 19472 (ConjureAddToServerProfile)
+// Module 19429 (ConjureAddToServerProfile)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
-import _modDef4462 from "module_4462" /* 4462 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5482 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6046 */;
-import FastImageDefault from "FastImage" /* 6051 */;
-import Card_Card from "Card/Card" /* 6954 */;
-import ConjureNativeCardSurface from "ConjureNativeCardSurface" /* 19413 */;
+import _modDef4434 from "module_4434" /* 4434 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5454 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6018 */;
+import FastImageDefault from "FastImage" /* 6023 */;
+import Card_Card from "Card/Card" /* 6926 */;
+import ConjureNativeCardSurface from "ConjureNativeCardSurface" /* 10999 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;
@@ -94,7 +94,7 @@ function ProfileImage(cover) {
             tmpResult = tmp(FastImageDefault, obj3);
           } else {
             const obj5 = { size: "md", color: nativeDefault.colors.ICON_MUTED };
-            const ImagePlusIcon = tmp4(19408).ImagePlusIcon;
+            const ImagePlusIcon = tmp4(10987).ImagePlusIcon;
             tmpResult = tmp(ImagePlusIcon, obj5);
           }
           items = [tmpResult, ];
@@ -179,8 +179,8 @@ export default function ConjureAddToServerProfile(arg0) {
   const obj5 = { children: null };
   const obj4 = { style: tmp.text, children: hasOwnProperty(metroRequire, tmp9) };
   if (editable) {
-    const obj6 = { style: tmp.name, accessibilityLabel: intl.string(_modDef4462.knevPu), placeholder: intl2.string(_modDef4462["BC/eIO"]), value: null, onChangeText: null, autoCorrect: false, spellCheck: false, maxLength: ConjureProjectTypes.MAX_PROJECT_NAME_LENGTH, editable: !saving };
-    const BottomSheetTextInput = tmp6(9344).BottomSheetTextInput;
+    const obj6 = { style: tmp.name, accessibilityLabel: intl.string(_modDef4434.knevPu), placeholder: intl2.string(_modDef4434["BC/eIO"]), value: null, onChangeText: null, autoCorrect: false, spellCheck: false, maxLength: ConjureProjectTypes.MAX_PROJECT_NAME_LENGTH, editable: !saving };
+    const BottomSheetTextInput = tmp6(9316).BottomSheetTextInput;
     intl = tmp6(1114).intl;
     intl2 = tmp6(1114).intl;
     ({ name: obj8.value, setName: obj8.onChangeText } = review);
@@ -188,13 +188,13 @@ export default function ConjureAddToServerProfile(arg0) {
     let tmp4Result = null;
     if (null != review.nameError) {
       const obj7 = { variant: "body-sm/normal", color: "text-feedback-critical", accessibilityRole: "alert", children: review.nameError };
-      tmp4Result = tmp4(tmp6(5855).Text, obj7);
+      tmp4Result = tmp4(tmp6(5827).Text, obj7);
     }
     items2[1] = tmp4Result;
     const obj9 = {
       style: tmp.description,
-      accessibilityLabel: intl3.string(_modDef4462.ynaGa1),
-      placeholder: intl4.string(_modDef4462["I+3UTL"]),
+      accessibilityLabel: intl3.string(_modDef4434.ynaGa1),
+      placeholder: intl4.string(_modDef4434["I+3UTL"]),
       value: null,
       onChangeText: null,
       onSelectionChange(nativeEvent) {
@@ -209,7 +209,7 @@ export default function ConjureAddToServerProfile(arg0) {
       scrollEnabled: false,
       editable: !saving
     };
-    const BottomSheetTextInput2 = tmp6(9344).BottomSheetTextInput;
+    const BottomSheetTextInput2 = tmp6(9316).BottomSheetTextInput;
     intl3 = tmp6(1114).intl;
     intl4 = tmp6(1114).intl;
     ({ description: obj10.value, setDescription: obj10.onChangeText } = identity);
@@ -222,7 +222,7 @@ export default function ConjureAddToServerProfile(arg0) {
     let tmp4Result2 = null;
     if ("" !== identity.description) {
       const obj21 = { variant: "body-sm/normal", color: "text-subtle", children: identity.description };
-      tmp4Result2 = tmp4(tmp6(5855).Text, obj21);
+      tmp4Result2 = tmp4(tmp6(5827).Text, obj21);
     }
     items3[1] = tmp4Result2;
     obj5.children = items3;

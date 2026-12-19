@@ -1,35 +1,14 @@
 // Module ID: 5798
 // Function ID: 5799
 // Name: react-native
-// Dependencies: [17]
-// Exports: parseAndroidIconToNativeProps
+// Dependencies: [17, 65]
 
 // Module 5798 (react-native)
 import react_native from "react-native" /* 17 */;
+import module_65 from "module_65" /* 65 */;
 
-const Image = react_native.Image;
+const codegenNativeComponent = react_native.codegenNativeComponent;
+const __INTERNAL_VIEW_CONFIG = { uiViewClassName: "RNSScreenContentWrapper", validAttributes: {} };
 
-export function parseAndroidIconToNativeProps(icon) {
-  const tmp = icon;
-  if (tmp) {
-    if ("imageSource" === icon.type) {
-      const assetSource = Image.resolveAssetSource(icon.imageSource);
-      if (!assetSource) {
-        const _console = console;
-        console.error("[RNScreens] Failed to resolve an asset.");
-      }
-      const obj2 = { imageIconResource: tmp9 };
-      return obj2;
-    } else if ("drawableResource" === icon.type) {
-      return { drawableIconResourceName: icon.name };
-    } else {
-      const _Error = Error;
-      const self = this;
-      const self2 = this;
-      const error = new Error("[RNScreens] Incorrect icon format for Android. You must provide `imageSource` or `drawableResource`.");
-      throw error;
-    }
-  } else {
-    return {};
-  }
-}
+export default module_65.get("RNSScreenContentWrapper", () => obj);
+export { __INTERNAL_VIEW_CONFIG };

@@ -1,28 +1,28 @@
-// Module ID: 12487
-// Function ID: 12488
+// Module ID: 12572
+// Function ID: 12573
 // Name: useScreenshareUtils
-// Dependencies: [19, 17, 5916, 2139, 1071, 5531, 5284, 11187, 2141, 9410, 12197, 5917, 5682, 5741, 12488, 12486, 1633, 12498, 12499, 12500, 12501, 504, 12493, 7762, 1114, 2]
+// Dependencies: [19, 17, 5888, 2139, 1071, 5503, 5256, 11353, 2141, 9382, 12350, 5889, 5654, 5713, 12573, 12571, 1633, 12583, 12584, 12585, 12586, 504, 12578, 7734, 1114, 2]
 // Exports: default, getOSRequirement, getStreamPressHandler, handleCloseScreenshare, tryStartScreenShare
 
-// Module 12487 (useScreenshareUtils)
+// Module 12572 (useScreenshareUtils)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1633 */;
 import inject from "inject" /* 2141 */;
-import Constants2 from "Constants" /* 5531 */;
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5682 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5917 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7762 */;
-import CallsUtils from "CallsUtils" /* 9410 */;
-import ForegroundServiceManagerDefault from "ForegroundServiceManager" /* 11187 */;
-import StreamActionCreators from "StreamActionCreators" /* 12197 */;
-import useHasVideoPermission from "useHasVideoPermission" /* 12486 */;
-import MobileGoLiveUpsellExperimentDefault from "MobileGoLiveUpsellExperiment" /* 12493 */;
+import Constants2 from "Constants" /* 5503 */;
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 5654 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5889 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7734 */;
+import CallsUtils from "CallsUtils" /* 9382 */;
+import ForegroundServiceManagerDefault from "ForegroundServiceManager" /* 11353 */;
+import StreamActionCreators from "StreamActionCreators" /* 12350 */;
+import useHasVideoPermission from "useHasVideoPermission" /* 12571 */;
+import MobileGoLiveUpsellExperimentDefault from "MobileGoLiveUpsellExperiment" /* 12578 */;
 import react from "react" /* 19 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5916 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5888 */;
 import MediaEngineStore from "MediaEngineStore" /* 2139 */;
-import DeviceUtils from "DeviceUtils" /* 5284 */;
+import DeviceUtils from "DeviceUtils" /* 5256 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -36,7 +36,7 @@ function l() {
   const obj3 = closure_2_0(closure_2_2[9]);
   const result = obj3.showMinOSScreenshareRequirementAlert();
 }
-const f133579 = (arg0) => {
+const f133688 = (arg0) => {
   const tmp3 = arg0;
   if (tmp3) {
     const tmpResult = require("inject");
@@ -65,7 +65,7 @@ function startStream() {
   const obj = inject;
   if ("android" === obj.getVoiceEngine().platform) {
     const obj2 = ForegroundServiceManagerDefault;
-    const result = obj2.isForegroundServiceRunning(f133579);
+    const result = obj2.isForegroundServiceRunning(f133688);
   } else {
     BroadcastUploadManager.showPicker();
   }
@@ -137,13 +137,13 @@ export default function useScreenshareUtils(arg0) {
       obj.onPress = fn;
       let obj2 = MetaQuestUtils;
       if (obj2.isMetaQuest()) {
-        tmp19Result = tmp19(tmp ? 12498 : 12499);
+        tmp19Result = tmp19(tmp ? 12583 : 12584);
       } else {
         let tmp20;
         if (showMobileGoLiveUpsell) {
-          tmp20 = 12500;
+          tmp20 = 12585;
         } else {
-          tmp20 = tmp ? 12501 : 12500;
+          tmp20 = tmp ? 12586 : 12585;
         }
         tmp19Result = tmp19(tmp20);
       }
@@ -215,7 +215,7 @@ export function tryStartScreenShare(channel) {
     const obj2 = inject;
     if ("android" === obj2.getVoiceEngine().platform) {
       const obj3 = ForegroundServiceManagerDefault;
-      let result = obj3.isForegroundServiceRunning(f133579);
+      let result = obj3.isForegroundServiceRunning(f133688);
     } else {
       BroadcastUploadManager.showPicker();
     }

@@ -1,15 +1,15 @@
-// Module ID: 9228
-// Function ID: 9229
+// Module ID: 9200
+// Function ID: 9201
 // Name: ForumActionCreators
-// Dependencies: [5, 1071, 5762, 1114, 572, 1288, 8374, 9229, 9230, 9231, 8376, 2]
+// Dependencies: [5, 1071, 5734, 1114, 572, 1288, 8346, 9201, 9202, 9203, 8348, 2]
 
-// Module 9228 (ForumActionCreators)
+// Module 9200 (ForumActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl3 from "intl" /* 1114 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
-import AnalyticsFeedItemSeenActionCreators from "AnalyticsFeedItemSeenActionCreators" /* 9229 */;
-import ForumChannelSeenManager from "ForumChannelSeenManager" /* 9230 */;
-import AnalyticsFeedItemSeenManager from "AnalyticsFeedItemSeenManager" /* 9231 */;
+import AnalyticsFeedItemSeenActionCreators from "AnalyticsFeedItemSeenActionCreators" /* 9201 */;
+import ForumChannelSeenManager from "ForumChannelSeenManager" /* 9202 */;
+import AnalyticsFeedItemSeenManager from "AnalyticsFeedItemSeenManager" /* 9203 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -190,7 +190,7 @@ body = {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -243,7 +243,7 @@ body = {
               c2 = 0;
             }
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp10) {
           if (0 === c2) {

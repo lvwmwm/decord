@@ -1,13 +1,13 @@
-// Module ID: 19550
-// Function ID: 19551
+// Module ID: 19507
+// Function ID: 19508
 // Name: confirmManagedCopyEdit
-// Dependencies: [5781, 1114, 4462, 2]
+// Dependencies: [5753, 1114, 4434, 2]
 // Exports: default
 
-// Module 19550 (confirmManagedCopyEdit)
+// Module 19507 (confirmManagedCopyEdit)
 import intl5 from "intl" /* 1114 */;
-import _modDef4462 from "module_4462" /* 4462 */;
-import AlertModal from "AlertModal" /* 5781 */;
+import _modDef4434 from "module_4434" /* 4434 */;
+import AlertModal from "AlertModal" /* 5753 */;
 import size from "module_2" /* 2 */;
 
 let c3 = false;
@@ -23,9 +23,9 @@ export default function confirmManagedCopyEdit(onConfirm) {
     c3 = true;
     const obj = {
       key: "conjure-managed-copy-edit-confirm",
-      title: intl.string(_modDef4462["5+rrdk"]),
-      content: intl2.string(_modDef4462.vroUpo),
-      confirmText: intl3.string(_modDef4462.m6iDSK),
+      title: intl.string(_modDef4434["5+rrdk"]),
+      content: intl2.string(_modDef4434.vroUpo),
+      confirmText: intl3.string(_modDef4434.m6iDSK),
       cancelText: intl4.string(intl5.t["ETE/oC"]),
       variant: "primary",
       onConfirm,

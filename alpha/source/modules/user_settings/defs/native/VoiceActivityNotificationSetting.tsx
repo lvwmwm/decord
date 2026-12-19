@@ -1,16 +1,16 @@
-// Module ID: 17956
-// Function ID: 17957
+// Module ID: 18013
+// Function ID: 18014
 // Name: VoiceActivityNotificationSetting
-// Dependencies: [8586, 1071, 5272, 11993, 1114, 5155, 1259, 2]
+// Dependencies: [8558, 1071, 5244, 12146, 1114, 5127, 1259, 2]
 
-// Module 17956 (VoiceActivityNotificationSetting)
+// Module 18013 (VoiceActivityNotificationSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import UserSettings from "UserSettings" /* 5155 */;
-import NotificationConstants from "NotificationConstants" /* 5272 */;
-import SettingsConstants from "SettingsConstants" /* 8586 */;
-import SettingBuilders from "SettingBuilders" /* 11993 */;
+import UserSettings from "UserSettings" /* 5127 */;
+import NotificationConstants from "NotificationConstants" /* 5244 */;
+import SettingsConstants from "SettingsConstants" /* 8558 */;
+import SettingBuilders from "SettingBuilders" /* 12146 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

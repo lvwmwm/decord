@@ -1,10 +1,10 @@
-// Module ID: 14090
-// Function ID: 14091
+// Module ID: 14158
+// Function ID: 14159
 // Name: SocialLayerStorefrontGiftPurchaseSection
-// Dependencies: [5, 32, 19, 17, 6119, 1391, 1071, 1393, 21, 5327, 575, 7448, 7768, 504, 1259, 14091, 10673, 1382, 572, 10662, 1114, 10678, 5855, 5869, 2]
+// Dependencies: [5, 32, 19, 17, 6091, 1391, 1071, 1393, 21, 5299, 575, 7420, 7740, 504, 1259, 14159, 10646, 1382, 572, 10635, 1114, 10651, 5827, 5841, 2]
 // Exports: default
 
-// Module 14090 (SocialLayerStorefrontGiftPurchaseSection)
+// Module 14158 (SocialLayerStorefrontGiftPurchaseSection)
 import react_native from "react-native" /* 17 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
@@ -12,14 +12,14 @@ import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import PremiumConstants from "PremiumConstants" /* 1393 */;
-import NativeCheckoutStore from "NativeCheckoutStore" /* 6119 */;
-import SocialLayerStorefrontNativeActionCreators from "SocialLayerStorefrontNativeActionCreators" /* 10662 */;
+import NativeCheckoutStore from "NativeCheckoutStore" /* 6091 */;
+import SocialLayerStorefrontNativeActionCreators from "SocialLayerStorefrontNativeActionCreators" /* 10635 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import UserStore from "UserStore" /* 1391 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2;
@@ -187,7 +187,7 @@ export default function SocialLayerStorefrontGiftPurchaseSection(skuId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -224,7 +224,7 @@ export default function SocialLayerStorefrontGiftPurchaseSection(skuId) {
               closure_128_10();
             }
             c2 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp14) {
           c2 = 3;

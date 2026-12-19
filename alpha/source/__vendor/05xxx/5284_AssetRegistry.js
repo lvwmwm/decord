@@ -1,0 +1,10 @@
+// Module ID: 5284
+// Function ID: 5285
+// Name: AssetRegistry
+// Dependencies: [1120]
+
+// Module 5284 (AssetRegistry)
+import AssetRegistry from "AssetRegistry" /* 1120 */;
+
+
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/burst_reactions/mobile", scales: [1], hash: "156a84930e211bb8839f1c384d247ccc", name: "SuperReactions_Mobile_PowerUp_v1", type: "lottiejson" });

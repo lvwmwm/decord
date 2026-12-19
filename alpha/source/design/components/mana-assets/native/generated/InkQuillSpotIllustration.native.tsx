@@ -1,51 +1,54 @@
-// Module ID: 13986
-// Function ID: 13987
+// Module ID: 14054
+// Function ID: 14055
 // Name: InkQuillSpotIllustration
-// Dependencies: [19, 21, 13987, 13988, 13989, 7052, 6051, 2]
-// Exports: InkQuillSpotIllustration
+// Dependencies: [19, 21, 14055, 14056, 14057, 7024, 6023, 2]
 
-// Module 13986 (InkQuillSpotIllustration)
+// Module 14054 (InkQuillSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7052 */;
-import _modDef13987 from "module_13987" /* 13987 */;
-import _modDef13988 from "module_13988" /* 13988 */;
-import _modDef13989 from "module_13989" /* 13989 */;
+import react_native from "react-native" /* 7024 */;
+import _modDef14055 from "module_14055" /* 14055 */;
+import _modDef14056 from "module_14056" /* 14056 */;
+import _modDef14057 from "module_14057" /* 14057 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
+class InkQuillSpotIllustration {
+  constructor(width) {
+    let accessibilityLabel;
+    let accessible;
+    let obj2;
+    let obj3;
+    let resizeMode;
+    width = width.width;
+    const height = width.height;
+    let num = width.scale;
+    ({ accessible, accessibilityLabel, resizeMode } = width);
+    if (num === undefined) {
+      num = 1;
+    }
+    const items = [width, height, num];
+    const memo = react.useMemo(() => {
+      size = { width, height, scale: num, intrinsicWidth: 288, intrinsicHeight: 162 };
+      obj = react_native;
+      return obj.getAssetSizeStyle(size);
+    }, items);
+    obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode: obj3.getAssetResizeMode(resizeMode) };
+    height(num[6]);
+    obj2 = width(num[5]);
+    obj3 = width(num[5]);
+    return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={obj3.getAssetResizeMode(resizeMode)} />;
+  }
+}
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef13987 };
+let obj2 = { uri: _modDef14055 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef13988 };
+let obj3 = { uri: _modDef14056 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef13989 };
-({ uri: _modDef13989 });
+obj[3] = { uri: _modDef14057 };
+InkQuillSpotIllustration.asset = { kind: "illustration", width: 288, height: 162 };
+({ uri: _modDef14057 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/InkQuillSpotIllustration.native.tsx");
 
-export function InkQuillSpotIllustration(width) {
-  let accessibilityLabel;
-  let accessible;
-  let obj2;
-  let obj3;
-  let resizeMode;
-  width = width.width;
-  const height = width.height;
-  let num = width.scale;
-  ({ accessible, accessibilityLabel, resizeMode } = width);
-  if (num === undefined) {
-    num = 1;
-  }
-  const items = [width, height, num];
-  const memo = react.useMemo(() => {
-    size = { width, height, scale: num, intrinsicWidth: 288, intrinsicHeight: 162 };
-    obj = react_native;
-    return obj.getAssetSizeStyle(size);
-  }, items);
-  obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode: obj3.getAssetResizeMode(resizeMode) };
-  height(num[6]);
-  obj2 = width(num[5]);
-  obj3 = width(num[5]);
-  return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={obj3.getAssetResizeMode(resizeMode)} />;
-}
+export { InkQuillSpotIllustration };

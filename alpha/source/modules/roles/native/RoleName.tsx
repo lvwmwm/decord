@@ -1,18 +1,18 @@
-// Module ID: 12755
-// Function ID: 12756
+// Module ID: 10979
+// Function ID: 10980
 // Name: RoleName
-// Dependencies: [19, 17, 5328, 21, 5327, 575, 504, 8573, 1189, 5855, 2]
+// Dependencies: [19, 17, 5300, 21, 5299, 575, 504, 8545, 1189, 5827, 2]
 // Exports: default
 
-// Module 12755 (RoleName)
+// Module 10979 (RoleName)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8573 */;
+import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8545 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5328 */;
+import AccessibilityStore from "AccessibilityStore" /* 5300 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -68,7 +68,7 @@ export default function RoleName(children) {
   const obj6 = { variant: textVariant, style: items2, lineClamp: 1, gradientColors: tmp15, children };
   items2 = [tmp.name, ];
   let tmp13;
-  const Text = tmp2(5855).Text;
+  const Text = tmp2(5827).Text;
   const tmp12 = React3;
   if ("username" === stateFromStores) {
     if (null != colorString) {

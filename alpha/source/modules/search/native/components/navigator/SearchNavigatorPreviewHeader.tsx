@@ -1,14 +1,14 @@
-// Module ID: 20107
-// Function ID: 20108
+// Module ID: 20064
+// Function ID: 20065
 // Name: SearchNavigatorPreviewHeader
-// Dependencies: [19, 17, 21, 5327, 14900, 2]
+// Dependencies: [19, 17, 21, 5299, 14969, 2]
 
-// Module 20107 (SearchNavigatorPreviewHeader)
+// Module 20064 (SearchNavigatorPreviewHeader)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import ChannelHeaderDefault from "ChannelHeader" /* 14900 */;
+import ChannelHeaderDefault from "ChannelHeader" /* 14969 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;

@@ -1,8 +1,8 @@
-// Module ID: 16926
-// Function ID: 16927
+// Module ID: 16982
+// Function ID: 16983
 // Dependencies: [2]
 
-// Module 16926
+// Module 16982
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/user_profile/try_it_out/starlit_dream_banner.png.js");

@@ -1,17 +1,17 @@
-// Module ID: 5351
-// Function ID: 5352
+// Module ID: 5323
+// Function ID: 5324
 // Name: ClientThemesBackgroundStore
-// Dependencies: [1195, 1194, 1196, 1234, 1391, 1243, 5352, 1197, 5355, 5356, 5155, 2182, 5358, 5359, 504, 1242, 572, 2]
+// Dependencies: [1195, 1194, 1196, 1234, 1391, 1243, 5324, 1197, 5327, 5328, 5127, 2182, 5330, 5331, 504, 1242, 572, 2]
 
-// Module 5351 (ClientThemesBackgroundStore)
+// Module 5323 (ClientThemesBackgroundStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ThemeConstants from "ThemeConstants" /* 1197 */;
 import ClientThemesUtils from "ClientThemesUtils" /* 1242 */;
 import ClientThemesConstants from "ClientThemesConstants" /* 1243 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2182 */;
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5352 */;
-import ThemeActionCreators from "ThemeActionCreators" /* 5359 */;
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5324 */;
+import ThemeActionCreators from "ThemeActionCreators" /* 5331 */;
 import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1195 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
@@ -72,7 +72,7 @@ function handleUserStoreChange() {
         tmp6 = null == UserStore.getCurrentUser();
       }
       if (!tmp6) {
-        const tmp3Result = tmp3(5356);
+        const tmp3Result = tmp3(5328);
         tmp6 = !tmp3Result.isHexagonCampaignPerkExpiredForCurrentUser(HexagonCampaignPerk.CLIENT_THEME);
       }
       if (!tmp6) {
@@ -227,7 +227,7 @@ class ClientThemesBackgroundStore extends PersistedStore {
             tmp7 = null == UserStore.getCurrentUser();
           }
           if (!tmp7) {
-            const tmp4Result = tmp4(5356);
+            const tmp4Result = tmp4(5328);
             tmp7 = !tmp4Result.isHexagonCampaignPerkExpiredForCurrentUser(HexagonCampaignPerk.CLIENT_THEME);
           }
           if (tmp7) {
@@ -391,7 +391,7 @@ let obj = {
       let result = obj.isHexagonCampaignClientThemePreset(presetId);
       const tmp3 = require;
       if (result) {
-        const tmp3Result = tmp3(5356);
+        const tmp3Result = tmp3(5328);
         result = !tmp3Result.isHexagonCampaignPerkExpiredForCurrentUser(HexagonCampaignPerk.CLIENT_THEME);
       }
       tmp = !result;

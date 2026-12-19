@@ -1,22 +1,22 @@
-// Module ID: 13782
-// Function ID: 13783
+// Module ID: 13853
+// Function ID: 13854
 // Name: GuildPowerupsRecentActivitySection
-// Dependencies: [17, 5328, 21, 5327, 575, 13783, 5152, 504, 8573, 10251, 13785, 13787, 1189, 5855, 13789, 1114, 2]
+// Dependencies: [17, 5300, 21, 5299, 575, 13854, 5124, 504, 8545, 10224, 13856, 13858, 1189, 5827, 13860, 1114, 2]
 // Exports: default
 
-// Module 13782 (GuildPowerupsRecentActivitySection)
+// Module 13853 (GuildPowerupsRecentActivitySection)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
-import DateUtils from "DateUtils" /* 5152 */;
-import Text_Text from "Text/Text" /* 5855 */;
-import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8573 */;
-import useMaybeGetSortedBoosts from "useMaybeGetSortedBoosts" /* 13783 */;
-import getBoostRowMessageTextDefault from "getBoostRowMessageText" /* 13789 */;
-import AccessibilityStore from "AccessibilityStore" /* 5328 */;
+import DateUtils from "DateUtils" /* 5124 */;
+import Text_Text from "Text/Text" /* 5827 */;
+import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8545 */;
+import useMaybeGetSortedBoosts from "useMaybeGetSortedBoosts" /* 13854 */;
+import getBoostRowMessageTextDefault from "getBoostRowMessageText" /* 13860 */;
+import AccessibilityStore from "AccessibilityStore" /* 5300 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5327 */;
+import createStyles_mod from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 const useMaybeGetSortedBoostsDefault = useMaybeGetSortedBoosts;
@@ -58,11 +58,11 @@ function GuildPowerupsRecentActivityRow(row) {
     const tmp2Result2 = enhanced_role_colors_EnhancedRoleColorUtils;
     const isRoleStyleAndRoleColorsEligibleForERC = tmp2Result2.useIsRoleStyleAndRoleColorsEligibleForERC(boost.guildId, boost.userId, stateFromStores, processColorStringsArray);
     if ("gave" === phase) {
-      BoostGemSlashIcon = tmp2(10251).BoostGemIcon;
+      BoostGemSlashIcon = tmp2(10224).BoostGemIcon;
     } else if ("expiring" === phase) {
-      BoostGemSlashIcon = tmp2(13785).BoostTier1Icon;
+      BoostGemSlashIcon = tmp2(13856).BoostTier1Icon;
     } else {
-      BoostGemSlashIcon = tmp2(13787).BoostGemSlashIcon;
+      BoostGemSlashIcon = tmp2(13858).BoostGemSlashIcon;
     }
     const obj4 = { style: tmp.boostRowContainer, children: items1 };
     if ("gave" === phase) {
@@ -82,14 +82,14 @@ function GuildPowerupsRecentActivityRow(row) {
     const obj9 = { variant: "body-md/medium", color: "interactive-text-active", lineClamp: 1, style: items3, gradientColors: tmp23, children: username };
     items3 = [tmp.username, {}];
     tmp23 = undefined;
-    const Text = tmp2(5855).Text;
+    const Text = tmp2(5827).Text;
     if (isRoleStyleAndRoleColorsEligibleForERC) {
       tmp23 = processColorStringsArray;
     }
     items2[1] = hasOwnProperty(Text, obj9);
     items2[2] = hasOwnProperty(Text_Text.Text, { variant: "body-md/medium", color: "interactive-text-active", children: " " });
     const obj10 = { variant: "body-md/medium", lineClamp: 1, style: tmp.messageText, children: getBoostRowMessageTextDefault(row) };
-    const Text2 = tmp2(5855).Text;
+    const Text2 = tmp2(5827).Text;
     items2[3] = hasOwnProperty(Text2, obj10);
     items1[1] = metroRequire(View, obj7);
     const obj11 = { variant: "body-xs/medium", color: "text-subtle", style: tmp.timestamp, children: calendarFormatResult };

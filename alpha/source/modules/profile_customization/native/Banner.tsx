@@ -1,17 +1,17 @@
-// Module ID: 9000
-// Function ID: 9001
+// Module ID: 8972
+// Function ID: 8973
 // Name: Banner
-// Dependencies: [19, 17, 1071, 21, 5327, 1089, 6051, 2]
+// Dependencies: [19, 17, 1071, 21, 5299, 1089, 6023, 2]
 // Exports: default
 
-// Module 9000 (Banner)
+// Module 8972 (Banner)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import FastImageDefault from "FastImage" /* 6051 */;
+import FastImageDefault from "FastImage" /* 6023 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5327 */;
+import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;
