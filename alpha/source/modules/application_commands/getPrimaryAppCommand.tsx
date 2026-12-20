@@ -1,10 +1,10 @@
-// Module ID: 13413
-// Function ID: 13414
+// Module ID: 13414
+// Function ID: 13415
 // Name: getPrimaryAppCommand
 // Dependencies: [5, 19, 5151, 10048, 2125, 10054, 10052, 7970, 2]
 // Exports: default, isPrimaryAppCommandUsableInAppDM, useGetPrimaryAppCommand, useIsPrimaryAppCommandUsableInAppDM, useQueryForPrimaryAppCommand
 
-// Module 13413 (getPrimaryAppCommand)
+// Module 13414 (getPrimaryAppCommand)
 import Server from "Server" /* 2125 */;
 import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7970 */;
 import ApplicationCommandIndexActionCreators from "ApplicationCommandIndexActionCreators" /* 10052 */;
@@ -35,7 +35,7 @@ let obj = function _getPrimaryAppCommand() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

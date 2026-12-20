@@ -1,10 +1,10 @@
-// Module ID: 13369
-// Function ID: 13370
+// Module ID: 13370
+// Function ID: 13371
 // Name: PortalKeyboardBottomSheet
-// Dependencies: [32, 19, 17, 11236, 21, 1382, 5299, 575, 9245, 5810, 1661, 13370, 5332, 7724, 13371, 504, 1502, 7063, 5738, 11211, 1714, 2026, 5836, 5818, 1636, 5900, 5440, 5807, 11379, 7477, 2]
+// Dependencies: [32, 19, 17, 11236, 21, 1382, 5299, 575, 9245, 5810, 1661, 13371, 5332, 7724, 13372, 504, 1502, 7063, 5738, 11211, 1714, 2026, 5836, 5818, 1636, 5900, 5440, 5807, 11379, 7477, 2]
 // Exports: default
 
-// Module 13369 (PortalKeyboardBottomSheet)
+// Module 13370 (PortalKeyboardBottomSheet)
 import nativeDefault from "native" /* 575 */;
 import _modDef1661 from "module_1661" /* 1661 */;
 import HapticUtils from "HapticUtils" /* 5738 */;

@@ -1,14 +1,14 @@
-// Module ID: 14077
-// Function ID: 14078
+// Module ID: 14078
+// Function ID: 14079
 // Name: PlusMediumIcon
-// Dependencies: [19, 21, 575, 6022, 13497, 2]
+// Dependencies: [19, 21, 575, 6022, 13498, 2]
 // Exports: PlusMediumIcon
 
-// Module 14077 (PlusMediumIcon)
+// Module 14078 (PlusMediumIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6022 */;
-import AssetRegistry from "AssetRegistry" /* 13497 */;
+import AssetRegistry from "AssetRegistry" /* 13498 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

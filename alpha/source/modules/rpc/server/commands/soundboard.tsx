@@ -1,12 +1,12 @@
-// Module ID: 16780
-// Function ID: 16781
+// Module ID: 16783
+// Function ID: 16784
 // Name: soundboard
-// Dependencies: [5, 5494, 1391, 5985, 1082, 5944, 12125, 6814, 14581, 14709, 14704, 7861, 14711, 7761, 2]
+// Dependencies: [5, 5494, 1391, 5985, 1082, 5944, 12127, 6814, 14582, 14710, 14705, 7861, 14712, 7761, 2]
 
-// Module 16780 (soundboard)
+// Module 16783 (soundboard)
 import OAuth2Scopes from "OAuth2Scopes" /* 5944 */;
-import SoundboardActionCreators from "SoundboardActionCreators" /* 12125 */;
-import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14581 */;
+import SoundboardActionCreators from "SoundboardActionCreators" /* 12127 */;
+import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14582 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import SoundboardStore from "SoundboardStore" /* 5494 */;
 import UserStore from "UserStore" /* 1391 */;
@@ -43,7 +43,7 @@ let obj2 = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -122,7 +122,7 @@ let obj4 = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -180,7 +180,7 @@ let obj4 = {
                   playSound(tmp4, id, items);
                 }
                 c3 = 3;
-                return { value: "JSON", done: "+95" };
+                return { value: "JSON", done: null };
               } else {
                 const obj8 = { errorCode: constants.INVALID_PERMISSIONS };
                 const self3 = this;

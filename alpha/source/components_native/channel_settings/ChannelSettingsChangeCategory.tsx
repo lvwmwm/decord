@@ -1,10 +1,10 @@
-// Module ID: 20057
-// Function ID: 20058
+// Module ID: 20059
+// Function ID: 20060
 // Name: ChannelSettingsChangeCategory
-// Dependencies: [32, 717, 19, 5151, 7680, 5163, 5231, 5241, 1391, 1071, 21, 5299, 575, 5332, 7681, 13674, 5236, 6702, 5734, 1114, 5924, 6924, 7015, 8320, 5826, 5827, 504, 1508, 12501, 38, 2]
+// Dependencies: [32, 717, 19, 5151, 7680, 5163, 5231, 5241, 1391, 1071, 21, 5299, 575, 5332, 7681, 13675, 5236, 6702, 5734, 1114, 5924, 6924, 7015, 8320, 5826, 5827, 504, 1508, 12503, 38, 2]
 // Exports: default
 
-// Module 20057 (ChannelSettingsChangeCategory)
+// Module 20059 (ChannelSettingsChangeCategory)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -79,7 +79,7 @@ class ChannelSettingsChangeCategory extends Component {
   handleSetCategory(id) {
     let obj7;
     let parent_id;
-    const f139818 = () => closure_1_2.pop();
+    const f139847 = () => closure_1_2.pop();
     let self = this;
     _require = id;
     function saveUpdates() {
@@ -92,7 +92,7 @@ class ChannelSettingsChangeCategory extends Component {
       } else {
         const obj = GuildActionCreatorsDefault;
         const batchChannelUpdateResult = obj.batchChannelUpdate(tmp, GuildCategoryStore);
-        return batchChannelUpdateResult.then(f139818);
+        return batchChannelUpdateResult.then(f139847);
       }
     }
     const props = this.props;
@@ -209,7 +209,7 @@ class ChannelSettingsChangeCategory extends Component {
                           } else {
                             const obj = channel(channel1[17]);
                             const batchChannelUpdateResult = obj.batchChannelUpdate(tmp, closure_1_7);
-                            batchChannelUpdateResult.then(f139818);
+                            batchChannelUpdateResult.then(f139847);
                           }
                         },
                   onCancel: saveUpdates,
@@ -239,7 +239,7 @@ class ChannelSettingsChangeCategory extends Component {
           } else {
             const obj5 = GuildActionCreatorsDefault;
             let batchChannelUpdateResult = obj5.batchChannelUpdate(tmp26, GuildCategoryStore);
-            batchChannelUpdateResult.then(f139818);
+            batchChannelUpdateResult.then(f139847);
           }
         });
       }
@@ -339,7 +339,7 @@ export default function ConnectedChannelSettingsChangeCategory(channelId) {
   const channel = obj.useStateFromStores(items, () => ChannelStore.getChannel(channelId));
   const obj2 = channelId(1508);
   navigation = obj2.useNavigation();
-  const obj3 = channelId(12501);
+  const obj3 = channelId(12503);
   const appChannelBotUserId = obj3.useAppChannelBotUserId(channel);
   _modDef38(null != channel, "ConnectedChannelSettingsChangeCategory: channel cannot be undefined");
   return closure_13(ChannelSettingsChangeCategory, { channel, navigation, appChannelBotUserId });

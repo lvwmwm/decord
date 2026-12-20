@@ -1,15 +1,15 @@
-// Module ID: 21161
-// Function ID: 21162
+// Module ID: 21163
+// Function ID: 21164
 // Name: FormImagePicker
-// Dependencies: [5, 19, 17, 21, 5299, 575, 6648, 1452, 12876, 1114, 6023, 10987, 10130, 5827, 5841, 2]
+// Dependencies: [5, 19, 17, 21, 5299, 575, 6648, 1452, 12877, 1114, 6023, 10987, 10130, 5827, 5841, 2]
 // Exports: default
 
-// Module 21161 (FormImagePicker)
+// Module 21163 (FormImagePicker)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ImageLoaderUtils from "ImageLoaderUtils" /* 1452 */;
 import utils_UploadUtilsDefault from "utils/UploadUtils" /* 6648 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 12876 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 12877 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -46,7 +46,7 @@ let obj = function _pickImage() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -83,7 +83,7 @@ let obj = function _pickImage() {
               size(obj);
             }
             c4 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp16) {
           c4 = 3;

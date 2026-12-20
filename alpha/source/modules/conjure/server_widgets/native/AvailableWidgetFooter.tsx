@@ -1,10 +1,10 @@
-// Module ID: 16220
-// Function ID: 16221
+// Module ID: 16223
+// Function ID: 16224
 // Name: AvailableWidgetFooter
 // Dependencies: [19, 17, 5300, 5230, 5212, 7786, 21, 5299, 575, 504, 8545, 5827, 5879, 1114, 4434, 5499, 6023, 1418, 9088, 5736, 5841, 2]
 // Exports: ServerWidgetAttribution, default
 
-// Module 16220 (AvailableWidgetFooter)
+// Module 16223 (AvailableWidgetFooter)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;

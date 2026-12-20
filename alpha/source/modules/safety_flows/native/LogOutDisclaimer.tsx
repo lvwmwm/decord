@@ -1,16 +1,16 @@
-// Module ID: 21297
-// Function ID: 21298
+// Module ID: 21299
+// Function ID: 21300
 // Name: LogOutDisclaimer
-// Dependencies: [21, 15857, 5827, 1114, 3298, 5976, 2]
+// Dependencies: [21, 15860, 5827, 1114, 3298, 5976, 2]
 // Exports: default
 
-// Module 21297 (LogOutDisclaimer)
+// Module 21299 (LogOutDisclaimer)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
 import _modDef3298 from "module_3298" /* 3298 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5976 */;
-import ModalDisclaimer2 from "ModalDisclaimer" /* 15857 */;
+import ModalDisclaimer2 from "ModalDisclaimer" /* 15860 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;

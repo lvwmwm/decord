@@ -1,7 +1,7 @@
 // Module ID: 5610
 // Function ID: 5611
 // Name: WindowVisibilityVideoManager
-// Dependencies: [5527, 5146, 3, 1088, 572, 5611, 5614, 5615, 2]
+// Dependencies: [5527, 5147, 3, 1088, 572, 5611, 5614, 5615, 2]
 
 // Module 5610 (WindowVisibilityVideoManager)
 import LoggerDefault from "Logger" /* 3 */;

@@ -18,7 +18,7 @@ export function debug(message, attributes) {
   }
   const scope = obj.scope;
   const obj2 = _INTERNAL_captureLog;
-  const obj3 = { level: "debug", message, attributes, severityNumber: "apply" };
+  const obj3 = { level: "debug", message, attributes, severityNumber: "JSON" };
   obj2._INTERNAL_captureLog(obj3, scope);
 }
 export function error(message, attributes) {
@@ -28,7 +28,7 @@ export function error(message, attributes) {
   }
   const scope = obj.scope;
   const obj2 = _INTERNAL_captureLog;
-  const obj3 = { level: "error", message, attributes, severityNumber: "JSON" };
+  const obj3 = { level: "error", message, attributes, severityNumber: "Date" };
   obj2._INTERNAL_captureLog(obj3, scope);
 }
 export function fatal(message, attributes) {
@@ -38,7 +38,7 @@ export function fatal(message, attributes) {
   }
   const scope = obj.scope;
   const obj2 = _INTERNAL_captureLog;
-  const obj3 = { level: "fatal", message, attributes, severityNumber: "Date" };
+  const obj3 = { level: "fatal", message, attributes, severityNumber: "apply" };
   obj2._INTERNAL_captureLog(obj3, scope);
 }
 export function info(message, attributes) {
@@ -58,7 +58,7 @@ export function trace(message, attributes) {
   }
   const scope = obj.scope;
   const obj2 = _INTERNAL_captureLog;
-  const obj3 = { level: "trace", message, attributes, severityNumber: "apply" };
+  const obj3 = { level: "trace", message, attributes, severityNumber: "clearTimeout" };
   obj2._INTERNAL_captureLog(obj3, scope);
 }
 export function warn(message, attributes) {
@@ -68,6 +68,6 @@ export function warn(message, attributes) {
   }
   const scope = obj.scope;
   const obj2 = _INTERNAL_captureLog;
-  const obj3 = { level: "warn", message, attributes, severityNumber: "colors" };
+  const obj3 = { level: "warn", message, attributes, severityNumber: "construct" };
   obj2._INTERNAL_captureLog(obj3, scope);
 }

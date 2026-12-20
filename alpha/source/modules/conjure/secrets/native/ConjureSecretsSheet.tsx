@@ -1,10 +1,10 @@
-// Module ID: 19558
-// Function ID: 19559
+// Module ID: 19560
+// Function ID: 19561
 // Name: ConjureSecretsSheet
-// Dependencies: [5, 32, 19, 17, 7936, 7950, 21, 5299, 575, 8950, 504, 7768, 11006, 19559, 1114, 4434, 6019, 11095, 7776, 7719, 7777, 5827, 7692, 5841, 11012, 11096, 2]
+// Dependencies: [5, 32, 19, 17, 7936, 7950, 21, 5299, 575, 8950, 504, 7768, 11006, 19561, 1114, 4434, 6019, 11095, 7776, 7719, 7777, 5827, 7692, 5841, 11012, 11096, 2]
 // Exports: default
 
-// Module 19558 (ConjureSecretsSheet)
+// Module 19560 (ConjureSecretsSheet)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -110,7 +110,7 @@ export default function ConjureSecretsSheet(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -217,7 +217,7 @@ export default function ConjureSecretsSheet(arg0) {
             }
           }
           c5 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         } catch (tmp65) {
           closure_2 = tmp65;
           if (0 === c3) {

@@ -1,36 +1,10 @@
 // Module ID: 16562
 // Function ID: 16563
-// Dependencies: [16483, 16563]
-// Exports: getSupportedCalendars
+// Dependencies: [16563, 16564]
 
 // Module 16562
 const require = globalThis.__r;
-let _require;
 
 
-export function getSupportedCalendars(locale) {
-  _require = locale;
-  const calendars = require("module_16563").calendars;
-  return calendars.filter((item) => {
-    function isSupportedCalendar(item, arg1) {
-      let str = arg1;
-      if (undefined === arg1) {
-        str = "en";
-      }
-      try {
-        const concat = "".concat;
-        const createMemoizedDateTimeFormat = locale(closure_1_1[0]).createMemoizedDateTimeFormat;
-        const combined = "".concat(str, "-u-ca-");
-        const memoizedDateTimeFormat = createMemoizedDateTimeFormat(combined.concat(item));
-        if ("gregory" === item) {
-          if ("gregory" === memoizedDateTimeFormat.resolvedOptions().calendar) {
-            return false;
-          }
-        }
-        return true;
-      } catch (err) {
-      }
-    }
-    return isSupportedCalendar(item, locale);
-  });
-}
+export const shouldPolyfill = require("module_16563").shouldPolyfill;
+export const supportedValuesOf = require("supportedValuesOf").supportedValuesOf;

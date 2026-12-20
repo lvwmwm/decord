@@ -1,10 +1,10 @@
-// Module ID: 13449
-// Function ID: 13450
+// Module ID: 13450
+// Function ID: 13451
 // Name: AppLauncherCommandViewScreen
-// Dependencies: [5, 32, 19, 17, 5300, 10048, 5206, 1507, 1071, 1632, 21, 7024, 13404, 13405, 13406, 13407, 13450, 13451, 13452, 13453, 1661, 5854, 5299, 575, 13454, 504, 5738, 5853, 6763, 1714, 5296, 5842, 1114, 6034, 12540, 5687, 7420, 13456, 8385, 5968, 13339, 1266, 12801, 13458, 2125, 11041, 12762, 12800, 1502, 11988, 6772, 11758, 12756, 11759, 6648, 2026, 6636, 13459, 11043, 7063, 5827, 13460, 13461, 13492, 1189, 38, 13420, 11052, 8383, 10053, 11053, 2]
+// Dependencies: [5, 32, 19, 17, 5300, 10048, 5206, 1507, 1071, 1632, 21, 7024, 13405, 13406, 13407, 13408, 13451, 13452, 13453, 13454, 1661, 5854, 5299, 575, 13455, 504, 5738, 5853, 6763, 1714, 5296, 5842, 1114, 6034, 12542, 5687, 7420, 13457, 8385, 5968, 13340, 1266, 12802, 13459, 2125, 11041, 12763, 12801, 1502, 11988, 6772, 11758, 12757, 11759, 6648, 2026, 6636, 13460, 11043, 7063, 5827, 13461, 13462, 13493, 1189, 38, 13421, 11052, 8383, 10053, 11053, 2]
 // Exports: default
 
-// Module 13449 (AppLauncherCommandViewScreen)
+// Module 13450 (AppLauncherCommandViewScreen)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -19,13 +19,13 @@ import AppLauncherUtils from "AppLauncherUtils" /* 11041 */;
 import AppLauncherTypes from "AppLauncherTypes" /* 11043 */;
 import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11758 */;
 import showMediaKeyboardActionSheet from "showMediaKeyboardActionSheet" /* 11759 */;
-import AppLauncherContext from "AppLauncherContext" /* 12540 */;
-import ApplicationCommandOptionValueParser from "ApplicationCommandOptionValueParser" /* 12762 */;
-import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 13339 */;
-import AppLauncherCommandViewHeader from "AppLauncherCommandViewHeader" /* 13454 */;
-import ApplicationCommandValidationUtils from "ApplicationCommandValidationUtils" /* 13456 */;
-import application_commands_ApplicationCommandValidationUtils from "application_commands/ApplicationCommandValidationUtils" /* 13458 */;
-import CommandOptionViewDefault from "CommandOptionView" /* 13460 */;
+import AppLauncherContext from "AppLauncherContext" /* 12542 */;
+import ApplicationCommandOptionValueParser from "ApplicationCommandOptionValueParser" /* 12763 */;
+import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 13340 */;
+import AppLauncherCommandViewHeader from "AppLauncherCommandViewHeader" /* 13455 */;
+import ApplicationCommandValidationUtils from "ApplicationCommandValidationUtils" /* 13457 */;
+import application_commands_ApplicationCommandValidationUtils from "application_commands/ApplicationCommandValidationUtils" /* 13459 */;
+import CommandOptionViewDefault from "CommandOptionView" /* 13461 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -36,15 +36,15 @@ import GuildRoleStore from "GuildRoleStore" /* 5206 */;
 import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1507 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import "module_13404";
-import metadata_mod from "module_13405" /* 13405 */;
+import "module_13405";
+import metadata_mod from "module_13406" /* 13406 */;
 import react_native_mod2 from "react-native" /* 7024 */;
-import "module_13406";
-import metadata_mod2 from "module_13407" /* 13407 */;
-import "module_13450";
-import metadata_mod3 from "module_13451" /* 13451 */;
-import "module_13452";
-import metadata_mod4 from "module_13453" /* 13453 */;
+import "module_13407";
+import metadata_mod2 from "module_13408" /* 13408 */;
+import "module_13451";
+import metadata_mod3 from "module_13452" /* 13452 */;
+import "module_13453";
+import metadata_mod4 from "module_13454" /* 13454 */;
 import module_1661 from "module_1661" /* 1661 */;
 import createStyles_mod from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
@@ -737,7 +737,7 @@ function AppLauncherCommandViewInner(command) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -755,7 +755,7 @@ function AppLauncherCommandViewInner(command) {
             if (tmp14) {
               if (null == command) {
                 c2 = 3;
-                return { value: "JSON", done: "+95" };
+                return { value: "JSON", done: null };
               } else {
                 const obj4 = { applicationId: command.applicationId, channel: context.channel, commandIntegrationTypes: command.integration_types, appLauncherContext: obj6 };
                 obj6 = { entrypoint, location: analyticsLocation, sectionName };
@@ -776,11 +776,11 @@ function AppLauncherCommandViewInner(command) {
           return obj;
         } else if (!value.isAuthorized) {
           c2 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
         closure_128_49();
         c2 = 3;
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       } catch (tmp10) {
         c2 = 3;
         throw tmp10;

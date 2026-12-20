@@ -1,10 +1,10 @@
-// Module ID: 20348
-// Function ID: 20349
+// Module ID: 20350
+// Function ID: 20351
 // Name: useStableParticipant
 // Dependencies: [5479, 502, 2139, 1391, 5493, 558, 504, 5923, 10016, 11959, 2]
 // Exports: default, isStableActivityParticipant, isStableParticipantWithUser, isStableStreamParticipant, isStableUserParticipant, stableParticipantHasVideo
 
-// Module 20348 (useStableParticipant)
+// Module 20350 (useStableParticipant)
 import shallowEqualDefault from "shallowEqual" /* 558 */;
 import CallConstants from "CallConstants" /* 5493 */;
 import NicknameUtils from "NicknameUtils" /* 5923 */;
@@ -57,7 +57,7 @@ export default function useStableParticipant(id, arg1, arg2) {
         const user = UserStore.getUser(tmp);
         if (null != user) {
           const id3 = user.id;
-          const obj3 = { type: ParticipantTypes.USER, id, user, selfVideo: false, canRenderVideo: false, userNick: obj5.getName(closure_2, tmp3, user), userAvatarDecoration: obj6.getAvatarDecoration(user, closure_2), streamId: "String", ringing: null, hasVideo: 0, isSelf: id3 === id1 };
+          const obj3 = { type: ParticipantTypes.USER, id, user, selfVideo: false, canRenderVideo: false, userNick: obj5.getName(closure_2, tmp3, user), userAvatarDecoration: obj6.getAvatarDecoration(user, closure_2), streamId: "String", ringing: null, hasVideo: "beverage_box", isSelf: id3 === id1 };
           id1 = AuthenticationStore.getId();
           obj5 = NicknameUtils;
           obj6 = useAvatarDecoration;

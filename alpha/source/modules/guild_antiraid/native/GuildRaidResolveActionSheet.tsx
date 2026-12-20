@@ -1,10 +1,10 @@
-// Module ID: 12857
-// Function ID: 12858
+// Module ID: 12858
+// Function ID: 12859
 // Name: GuildRaidResolveActionSheet
-// Dependencies: [5, 32, 19, 17, 1071, 8084, 21, 5299, 575, 1114, 8506, 5736, 5687, 12821, 8089, 7776, 6770, 5827, 8320, 1189, 5841, 2]
+// Dependencies: [5, 32, 19, 17, 1071, 8084, 21, 5299, 575, 1114, 8506, 5736, 5687, 12822, 8089, 7776, 6770, 5827, 8320, 1189, 5841, 2]
 // Exports: default
 
-// Module 12857 (GuildRaidResolveActionSheet)
+// Module 12858 (GuildRaidResolveActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -93,7 +93,7 @@ export default function GuildRaidResolveActionSheet(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -152,7 +152,7 @@ export default function GuildRaidResolveActionSheet(arg0) {
             closure_128_8(false);
           }
           c4 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         } catch (tmp41) {
           closure_2 = tmp41;
           if (0 === c3) {

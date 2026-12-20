@@ -95,7 +95,7 @@ export default function useConjureDatabaseLastBackups(projectId, arg1, arg2) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -154,7 +154,7 @@ export default function useConjureDatabaseLastBackups(projectId, arg1, arg2) {
                 live(obj);
               }
               live = 3;
-              return { value: "JSON", done: "+95" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp21) {
             live = 3;

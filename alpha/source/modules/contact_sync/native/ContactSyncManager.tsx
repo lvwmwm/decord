@@ -1,18 +1,18 @@
-// Module ID: 13958
-// Function ID: 13959
+// Module ID: 13959
+// Function ID: 13960
 // Name: ContactSyncManager
-// Dependencies: [5, 7543, 1391, 13956, 13955, 1071, 510, 13957, 7687, 7475, 2]
+// Dependencies: [5, 7543, 1391, 13957, 13956, 1071, 510, 13958, 7687, 7475, 2]
 // Exports: removeLastUserContactsUpload
 
-// Module 13958 (ContactSyncManager)
+// Module 13959 (ContactSyncManager)
 import Storage3 from "Storage" /* 510 */;
 import Constants from "Constants" /* 1071 */;
-import ContactSyncConstants from "ContactSyncConstants" /* 13955 */;
-import ContactSyncUtils from "ContactSyncUtils" /* 13957 */;
+import ContactSyncConstants from "ContactSyncConstants" /* 13956 */;
+import ContactSyncUtils from "ContactSyncUtils" /* 13958 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7543 */;
 import UserStore from "UserStore" /* 1391 */;
-import ContactSyncPersistedStore from "ContactSyncPersistedStore" /* 13956 */;
+import ContactSyncPersistedStore from "ContactSyncPersistedStore" /* 13957 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;
 import size from "module_2" /* 2 */;
 
@@ -34,7 +34,7 @@ let obj = function _requestAndSyncContacts() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -75,7 +75,7 @@ let obj = function _requestAndSyncContacts() {
               if (null == phone) {
                 c4 = 0;
                 c6 = 3;
-                return { value: "JSON", done: "+95" };
+                return { value: "JSON", done: null };
               } else {
                 set = ContactSyncUtils;
                 c5 = 2;
@@ -128,7 +128,7 @@ let obj = function _requestAndSyncContacts() {
           const result = set(closure_130_10, timestamp);
         }
         c6 = 3;
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       } catch (tmp29) {
         let closure_3 = tmp29;
         if (0 === c4) {

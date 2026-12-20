@@ -1,9 +1,9 @@
-// Module ID: 20719
-// Function ID: 20720
+// Module ID: 20721
+// Function ID: 20722
 // Name: StageSpeakInviteNotificationManager
-// Dependencies: [8079, 502, 5151, 5163, 5241, 5203, 1391, 5155, 1071, 13664, 1114, 5924, 11207, 11222, 11220, 7687, 5917, 11914, 2]
+// Dependencies: [8079, 502, 5151, 5163, 5241, 5203, 1391, 5155, 1071, 13665, 1114, 5924, 11207, 11222, 11220, 7687, 5917, 11914, 2]
 
-// Module 20719 (StageSpeakInviteNotificationManager)
+// Module 20721 (StageSpeakInviteNotificationManager)
 import Constants from "Constants" /* 1071 */;
 import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5917 */;
 import useChannelName from "useChannelName" /* 5924 */;
@@ -11,7 +11,7 @@ import NotificationTextUtils from "NotificationTextUtils" /* 11207 */;
 import InAppNotificationUtils from "InAppNotificationUtils" /* 11220 */;
 import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 11222 */;
 import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 11914 */;
-import PushNotificationDefault from "PushNotification" /* 13664 */;
+import PushNotificationDefault from "PushNotification" /* 13665 */;
 import VoicePanelStore from "VoicePanelStore" /* 8079 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5151 */;

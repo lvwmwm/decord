@@ -1,9 +1,9 @@
-// Module ID: 21087
-// Function ID: 21088
+// Module ID: 21089
+// Function ID: 21090
 // Name: CreatorMonetizationEligibilityConstants
 // Dependencies: [2]
 
-// Module 21087 (CreatorMonetizationEligibilityConstants)
+// Module 21089 (CreatorMonetizationEligibilityConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/creator_monetization_eligibility/CreatorMonetizationEligibilityConstants.tsx");

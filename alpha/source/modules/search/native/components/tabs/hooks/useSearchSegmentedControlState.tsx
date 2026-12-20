@@ -1,10 +1,10 @@
-// Module ID: 19904
-// Function ID: 19905
+// Module ID: 19906
+// Function ID: 19907
 // Name: useSearchSegmentedControlState
 // Dependencies: [19, 1661, 9363, 1714, 2]
 // Exports: useSearchSegmentedControlState
 
-// Module 19904 (useSearchSegmentedControlState)
+// Module 19906 (useSearchSegmentedControlState)
 import _mod1661 from "module_1661" /* 1661 */;
 import _mod1714 from "module_1714" /* 1714 */;
 import SegmentedControlState from "SegmentedControlState" /* 9363 */;

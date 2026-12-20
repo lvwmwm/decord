@@ -1,10 +1,10 @@
-// Module ID: 16725
-// Function ID: 16726
+// Module ID: 16728
+// Function ID: 16729
 // Name: discord_common/helpers
 // Dependencies: [1082, 2]
 // Exports: joiReqObj
 
-// Module 16725 (discord_common/helpers)
+// Module 16728 (discord_common/helpers)
 import Constants from "Constants" /* 1082 */;
 import size from "module_2" /* 2 */;
 

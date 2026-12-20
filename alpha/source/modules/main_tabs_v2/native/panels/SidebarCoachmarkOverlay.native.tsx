@@ -1,10 +1,10 @@
-// Module ID: 18619
-// Function ID: 18620
+// Module ID: 18622
+// Function ID: 18623
 // Name: SidebarCoachmarkOverlay
 // Dependencies: [32, 19, 17, 1071, 21, 6786, 7729, 2]
 // Exports: SidebarCoachmarkOverlay
 
-// Module 18619 (SidebarCoachmarkOverlay)
+// Module 18622 (SidebarCoachmarkOverlay)
 import Constants from "Constants" /* 1071 */;
 import reactDefault from "react" /* 6786 */;
 import LayerContext from "LayerContext" /* 7729 */;

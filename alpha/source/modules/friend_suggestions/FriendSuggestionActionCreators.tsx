@@ -33,7 +33,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -105,7 +105,7 @@ let obj = {
               }
             }
             c5 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           } else if (3 === c4) {
             if (arg0 === 1) {
               c5 = 3;
@@ -136,7 +136,7 @@ let obj = {
               }
               c3 = 0;
               c5 = 3;
-              return { value: "JSON", done: "+95" };
+              return { value: "JSON", done: null };
             }
           } else {
             if (4 === c4) {
@@ -160,7 +160,7 @@ let obj = {
               return obj;
             }
             c5 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp32) {
           body = tmp32;

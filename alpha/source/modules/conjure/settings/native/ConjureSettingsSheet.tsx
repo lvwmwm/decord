@@ -271,7 +271,7 @@ class ConjureSettingsSheet {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -365,7 +365,7 @@ class ConjureSettingsSheet {
             }
           }
           c3 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         } catch (tmp31) {
           c3 = 3;
           throw tmp31;

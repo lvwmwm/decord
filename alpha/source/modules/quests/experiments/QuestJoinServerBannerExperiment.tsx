@@ -1,9 +1,9 @@
-// Module ID: 17615
-// Function ID: 17616
+// Module ID: 17618
+// Function ID: 17619
 // Name: QuestJoinServerBannerExperiment
 // Dependencies: [1455, 2]
 
-// Module 17615 (QuestJoinServerBannerExperiment)
+// Module 17618 (QuestJoinServerBannerExperiment)
 import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 

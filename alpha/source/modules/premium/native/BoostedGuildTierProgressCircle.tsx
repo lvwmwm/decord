@@ -1,17 +1,17 @@
-// Module ID: 14402
-// Function ID: 14403
+// Module ID: 14403
+// Function ID: 14404
 // Name: BoostedGuildTierProgressCircle
-// Dependencies: [19, 17, 1071, 21, 5299, 575, 14403, 14407, 14408, 14409, 8593, 6023, 8587, 13868, 5827, 2]
+// Dependencies: [19, 17, 1071, 21, 5299, 575, 14404, 14408, 14409, 14410, 8593, 6023, 8587, 13869, 5827, 2]
 // Exports: default
 
-// Module 14402 (BoostedGuildTierProgressCircle)
+// Module 14403 (BoostedGuildTierProgressCircle)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import FastImageDefault from "FastImage" /* 6023 */;
 import GuildBoostingUtils from "GuildBoostingUtils" /* 8587 */;
 import useGuildPowerupsBoostCountDefault from "useGuildPowerupsBoostCount" /* 8593 */;
-import ProgressCircleDefault from "ProgressCircle" /* 13868 */;
-import Tier048Px from "Tier048Px" /* 14403 */;
+import ProgressCircleDefault from "ProgressCircle" /* 13869 */;
+import Tier048Px from "Tier048Px" /* 14404 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
@@ -75,11 +75,11 @@ export default function BoostedGuildTierProgressCircle(arg0) {
       if (guild.premiumTier !== hasOwnProperty.NONE) {
         const premiumTier = guild.premiumTier;
         if (hasOwnProperty.TIER_1 === premiumTier) {
-          tmp2Result4 = tmp2(14407);
-        } else if (hasOwnProperty.TIER_2 === premiumTier) {
           tmp2Result4 = tmp2(14408);
-        } else if (hasOwnProperty.TIER_3 === premiumTier) {
+        } else if (hasOwnProperty.TIER_2 === premiumTier) {
           tmp2Result4 = tmp2(14409);
+        } else if (hasOwnProperty.TIER_3 === premiumTier) {
+          tmp2Result4 = tmp2(14410);
         }
       }
       const obj5 = { source: tmp2Result4, style: tmp.guildTierIcon, accessibilityElementsHidden: true, importantForAccessibility: "no" };

@@ -1,7 +1,7 @@
 // Module ID: 7973
 // Function ID: 7974
 // Name: useOAuth2AuthorizeForm
-// Dependencies: [5, 32, 19, 17, 5246, 5300, 2150, 7543, 1391, 7974, 1071, 21, 5299, 5236, 504, 5810, 1661, 5853, 7735, 5942, 5943, 1083, 7975, 1288, 1272, 7976, 7978, 7981, 7970, 7742, 1245, 7982, 7983, 5687, 7888, 5821, 7984, 5841, 1114, 6769, 7545, 7986, 15396, 5944, 7979, 15397, 15401, 15400, 15402, 15403, 15404, 15405, 15408, 7700, 2]
+// Dependencies: [5, 32, 19, 17, 5246, 5300, 2150, 7543, 1391, 7974, 1071, 21, 5299, 5236, 504, 5810, 1661, 5853, 7735, 5942, 5943, 1083, 7975, 1288, 1272, 7976, 7978, 7981, 7970, 7742, 1245, 7982, 7983, 5687, 7888, 5821, 7984, 5841, 1114, 6769, 7545, 7986, 15399, 5944, 7979, 15400, 15404, 15403, 15405, 15406, 15407, 15408, 15411, 7700, 2]
 // Exports: default
 
 // Module 7973 (useOAuth2AuthorizeForm)
@@ -456,7 +456,7 @@ export default function useOAuth2AuthorizeForm(clientId) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else {
           let c3;
@@ -530,7 +530,7 @@ export default function useOAuth2AuthorizeForm(clientId) {
               c3 = 0;
               closure_1_48.current = false;
               c5 = 3;
-              return { value: "JSON", done: "+95" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp42) {
             body = tmp42;
@@ -819,7 +819,7 @@ export default function useOAuth2AuthorizeForm(clientId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -909,7 +909,7 @@ export default function useOAuth2AuthorizeForm(clientId) {
           closure_130_56.current = false;
         }
         c6 = 3;
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       } catch (tmp57) {
         body = tmp57;
         if (0 === c4) {

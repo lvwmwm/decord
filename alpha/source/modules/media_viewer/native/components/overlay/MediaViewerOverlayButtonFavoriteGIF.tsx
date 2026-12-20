@@ -1,9 +1,9 @@
-// Module ID: 15015
-// Function ID: 15016
+// Module ID: 15018
+// Function ID: 15019
 // Name: MediaViewerOverlayButtonFavoriteGIF
 // Dependencies: [19, 21, 11482, 11476, 6018, 1114, 11493, 11478, 1235, 8993, 9098, 9968, 575, 9966, 2]
 
-// Module 15015 (MediaViewerOverlayButtonFavoriteGIF)
+// Module 15018 (MediaViewerOverlayButtonFavoriteGIF)
 import Fragment from "Fragment" /* 21 */;
 import intl3 from "intl" /* 1114 */;
 import frecency_user_settings from "frecency_user_settings" /* 1235 */;

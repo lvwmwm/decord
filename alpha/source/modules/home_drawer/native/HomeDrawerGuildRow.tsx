@@ -1,20 +1,20 @@
-// Module ID: 18978
-// Function ID: 18979
+// Module ID: 18981
+// Function ID: 18982
 // Name: HomeDrawerGuildRow
-// Dependencies: [19, 17, 5233, 5154, 5151, 5230, 9169, 5163, 5478, 5241, 6167, 1391, 1071, 6168, 21, 5299, 504, 16318, 5448, 11894, 11190, 5827, 18979, 18980, 5924, 11, 18981, 18982, 12789, 18983, 18984, 18985, 18987, 18988, 18969, 2]
+// Dependencies: [19, 17, 5233, 5154, 5151, 5230, 9169, 5163, 5478, 5241, 6167, 1391, 1071, 6168, 21, 5299, 504, 16321, 5448, 11894, 11190, 5827, 18982, 18983, 5924, 11, 18984, 18985, 12790, 18986, 18987, 18988, 18990, 18991, 18972, 2]
 // Exports: default
 
-// Module 18978 (HomeDrawerGuildRow)
+// Module 18981 (HomeDrawerGuildRow)
 import react_native from "react-native" /* 17 */;
 import ChannelRecord from "ChannelRecord" /* 5154 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import useChannelName from "useChannelName" /* 5924 */;
 import ReadStateConstants from "ReadStateConstants" /* 6168 */;
-import StreamingSubtitleDefault from "StreamingSubtitle" /* 18983 */;
-import VoiceSubtitleDefault from "VoiceSubtitle" /* 18984 */;
-import MentionSubtitleDefault from "MentionSubtitle" /* 18985 */;
-import TypingSubtitleDefault from "TypingSubtitle" /* 18987 */;
-import UnreadSubtitleDefault from "UnreadSubtitle" /* 18988 */;
+import StreamingSubtitleDefault from "StreamingSubtitle" /* 18986 */;
+import VoiceSubtitleDefault from "VoiceSubtitle" /* 18987 */;
+import MentionSubtitleDefault from "MentionSubtitle" /* 18988 */;
+import TypingSubtitleDefault from "TypingSubtitle" /* 18990 */;
+import UnreadSubtitleDefault from "UnreadSubtitle" /* 18991 */;
 import react_mod from "react" /* 19 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5233 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
@@ -348,7 +348,7 @@ export default function HomeDrawerGuildRow(guildId) {
   const items = [GuildStore];
   const obj = guildId(504);
   const stateFromStores = obj.useStateFromStores(items, () => GuildStore.getGuild(guildId));
-  const MobileHomeDrawerExperiment = guildId(16318).MobileHomeDrawerExperiment;
+  const MobileHomeDrawerExperiment = guildId(16321).MobileHomeDrawerExperiment;
   const enableHome = MobileHomeDrawerExperiment.useConfig({ location: "guild-row" }).enableHome;
   let tmp3 = null;
   if (null != stateFromStores) {

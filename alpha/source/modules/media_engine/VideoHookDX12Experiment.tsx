@@ -1,9 +1,9 @@
-// Module ID: 16347
-// Function ID: 16348
+// Module ID: 16350
+// Function ID: 16351
 // Name: VideoHookDX12Experiment
 // Dependencies: [1455, 2]
 
-// Module 16347 (VideoHookDX12Experiment)
+// Module 16350 (VideoHookDX12Experiment)
 import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 

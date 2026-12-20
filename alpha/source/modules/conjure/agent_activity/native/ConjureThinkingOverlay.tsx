@@ -1,14 +1,14 @@
-// Module ID: 19678
-// Function ID: 19679
+// Module ID: 19680
+// Function ID: 19681
 // Name: ConjureThinkingOverlay
-// Dependencies: [19, 17, 7877, 21, 5299, 575, 19679, 11125, 504, 11131, 6926, 11456, 5827, 1114, 4434, 2]
+// Dependencies: [19, 17, 7877, 21, 5299, 575, 19681, 11125, 504, 11131, 6926, 11456, 5827, 1114, 4434, 2]
 // Exports: default
 
-// Module 19678 (ConjureThinkingOverlay)
+// Module 19680 (ConjureThinkingOverlay)
 import nativeDefault from "native" /* 575 */;
 import _modDef4434 from "module_4434" /* 4434 */;
 import ConjureNativeMarkdownDefault from "ConjureNativeMarkdown" /* 11125 */;
-import conjureThinkingTail from "conjureThinkingTail" /* 19679 */;
+import conjureThinkingTail from "conjureThinkingTail" /* 19681 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ConjureChatStore from "ConjureChatStore" /* 7877 */;

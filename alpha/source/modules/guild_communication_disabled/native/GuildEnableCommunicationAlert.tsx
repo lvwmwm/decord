@@ -1,10 +1,10 @@
-// Module ID: 12834
-// Function ID: 12835
+// Module ID: 12835
+// Function ID: 12836
 // Name: GuildEnableCommunicationAlert
-// Dependencies: [5, 32, 19, 17, 1391, 5214, 1071, 21, 5299, 8560, 5836, 1259, 12833, 6018, 1114, 5859, 5827, 5923, 10789, 2]
+// Dependencies: [5, 32, 19, 17, 1391, 5214, 1071, 21, 5299, 8560, 5836, 1259, 12834, 6018, 1114, 5859, 5827, 5923, 10789, 2]
 // Exports: default
 
-// Module 12834 (GuildEnableCommunicationAlert)
+// Module 12835 (GuildEnableCommunicationAlert)
 import react_native from "react-native" /* 17 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import CountDownDefault from "CountDown" /* 10789 */;

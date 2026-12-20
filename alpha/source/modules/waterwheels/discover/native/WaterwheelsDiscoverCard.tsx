@@ -1,10 +1,10 @@
-// Module ID: 18895
-// Function ID: 18896
+// Module ID: 18898
+// Function ID: 18899
 // Name: WaterwheelsDiscoverCard
-// Dependencies: [32, 19, 17, 5670, 5163, 18896, 1071, 21, 575, 5299, 5172, 504, 9075, 18897, 18898, 1114, 2710, 5841, 7694, 18899, 5865, 5818, 1382, 2165, 6023, 5827, 9471, 10880, 5854, 671, 18900, 18901, 18903, 18906, 12452, 1245, 2]
+// Dependencies: [32, 19, 17, 5670, 5163, 18899, 1071, 21, 575, 5299, 5172, 504, 9075, 18900, 18901, 1114, 2710, 5841, 7694, 18902, 5865, 5818, 1382, 2165, 6023, 5827, 9471, 10880, 5854, 671, 18903, 18904, 18906, 18909, 12454, 1245, 2]
 // Exports: default
 
-// Module 18895 (WaterwheelsDiscoverCard)
+// Module 18898 (WaterwheelsDiscoverCard)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import Constants from "Constants" /* 1071 */;
@@ -18,9 +18,9 @@ import Text_Text from "Text/Text" /* 5827 */;
 import LinearGradientDefault from "LinearGradient" /* 5854 */;
 import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5865 */;
 import defaultMVCPConfig from "defaultMVCPConfig" /* 7694 */;
-import WaterwheelsDiscoverArtConstants from "WaterwheelsDiscoverArtConstants" /* 18896 */;
-import DiscoverShortWindowLayout from "DiscoverShortWindowLayout" /* 18899 */;
-import DiscoverServerCountsDefault from "DiscoverServerCounts" /* 18900 */;
+import WaterwheelsDiscoverArtConstants from "WaterwheelsDiscoverArtConstants" /* 18899 */;
+import DiscoverShortWindowLayout from "DiscoverShortWindowLayout" /* 18902 */;
+import DiscoverServerCountsDefault from "DiscoverServerCounts" /* 18903 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -199,11 +199,11 @@ function ServerRowCard(server) {
   }
   let num2 = 140;
   if (num <= 1) {
-    num2 = tmp11(18899).SERVER_IMAGE_HEIGHT;
+    num2 = tmp11(18902).SERVER_IMAGE_HEIGHT;
   }
   let DISCOVER_SHORT_WINDOW_ART_HEIGHT = num2;
   if (discoverShortWindow) {
-    DISCOVER_SHORT_WINDOW_ART_HEIGHT = tmp11(18899).DISCOVER_SHORT_WINDOW_ART_HEIGHT;
+    DISCOVER_SHORT_WINDOW_ART_HEIGHT = tmp11(18902).DISCOVER_SHORT_WINDOW_ART_HEIGHT;
   }
   const diff = tmp19(575).space.PX_192 + (scaledTextLineHeight - 18) * num + scaledTextLineHeight1 - 16;
   let tmp24 = items[Math.max(Math, 0, num - 1)];
@@ -429,7 +429,7 @@ function WaterwheelsDiscoverCardContent(entry) {
           return dependencyMap(entry, arg0);
         }
     };
-    return closure_12(onAction(18901), obj2);
+    return closure_12(onAction(18904), obj2);
   } else if ("server_row" === type) {
     const obj3 = { server: card.layout, onAction, onProfileOpen: tmp3 };
     return closure_12(ServerRowCard, obj3);
@@ -437,7 +437,7 @@ function WaterwheelsDiscoverCardContent(entry) {
     if ("connection" === card.type) {
       const actions = card.actions;
       value = actions.find((type) => type.type === entry(dependencyMap[12]).WaterwheelsActionType.OPEN_CONNECTION);
-      const obj4 = { style: items2, children: closure_12(onAction(18903), obj5) };
+      const obj4 = { style: items2, children: closure_12(onAction(18906), obj5) };
       items2 = [, ];
       ({ row: arr4[0], connectionRow: arr4[1] } = tmp);
       obj5 = {
@@ -453,7 +453,7 @@ function WaterwheelsDiscoverCardContent(entry) {
       };
       return closure_12(closure_7, obj4);
     } else {
-      const obj = { style: tmp.row, children: closure_12(onAction(18906), obj6) };
+      const obj = { style: tmp.row, children: closure_12(onAction(18909), obj6) };
       obj6 = {
         post: card.layout,
         discoverSectionLabel: true,
@@ -519,7 +519,7 @@ export default function WaterwheelsDiscoverCard(entry) {
   };
   items = [entry.entry.key];
   obj2 = {};
-  const ErrorBoundary = require("module_12452").ErrorBoundary;
+  const ErrorBoundary = require("module_12454").ErrorBoundary;
   const merged = Object.assign(entry);
   return closure_12(ErrorBoundary, obj);
 };

@@ -1,17 +1,17 @@
-// Module ID: 20158
-// Function ID: 20159
+// Module ID: 20160
+// Function ID: 20161
 // Name: DisplayNameStylesFlywheelMobileActionSheet
-// Dependencies: [19, 17, 1391, 1071, 5148, 21, 5313, 5306, 6116, 504, 2182, 15532, 1114, 3426, 7830, 5135, 16964, 8341, 7475, 7720, 7692, 7725, 20159, 6023, 20163, 5827, 5841, 5299, 575, 2]
+// Dependencies: [19, 17, 1391, 1071, 5146, 21, 5313, 5306, 6116, 504, 2182, 15535, 1114, 3426, 7830, 5135, 16967, 8341, 7475, 7720, 7692, 7725, 20161, 6023, 20165, 5827, 5841, 5299, 575, 2]
 // Exports: default
 
-// Module 20158 (DisplayNameStylesFlywheelMobileActionSheet)
+// Module 20160 (DisplayNameStylesFlywheelMobileActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import dismissible_content from "dismissible_content" /* 5135 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5148 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5146 */;
 import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7830 */;
 import openUserSettings from "openUserSettings" /* 8341 */;
-import openPremiumTryItOutModal from "openPremiumTryItOutModal" /* 16964 */;
+import openPremiumTryItOutModal from "openPremiumTryItOutModal" /* 16967 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1391 */;
 import Constants from "Constants" /* 1071 */;
@@ -70,7 +70,7 @@ export default function DisplayNameStylesFlywheelMobileActionSheet(markAsDismiss
   let obj4 = ref(2182);
   let result = obj4.canUsePremiumProfileCustomization(stateFromStores);
   dependencyMap = result;
-  const obj5 = markAsDismissed(15532);
+  const obj5 = markAsDismissed(15535);
   enabled2 = obj5.useTryItOutMobileRefreshConfig("DisplayNameStylesFlywheelMobileActionSheet").enabled;
   const intl = markAsDismissed(1114).intl;
   const string = intl.string;
@@ -134,12 +134,12 @@ export default function DisplayNameStylesFlywheelMobileActionSheet(markAsDismiss
   };
   items4[0] = closure_9(tmp2(7725).ActionSheetHeaderBar, obj8);
   const obj9 = { style: tmp6.imageContainer, children: items5 };
-  items5 = [enabled && tmp14(tmp2(20159).DisplayNameStylesV2AbstractUI, { resizeMode: "contain" }), ];
+  items5 = [enabled && tmp14(tmp2(20161).DisplayNameStylesV2AbstractUI, { resizeMode: "contain" }), ];
   let tmp14Result = !enabled;
-  enabled && closure_9(tmp2(20159).DisplayNameStylesV2AbstractUI, { resizeMode: "contain" });
+  enabled && closure_9(tmp2(20161).DisplayNameStylesV2AbstractUI, { resizeMode: "contain" });
   if (tmp14Result) {
     const obj10 = { source: obj11, style: tmp6.image, resizeMode: "contain" };
-    obj11 = { uri: ref(20163) };
+    obj11 = { uri: ref(20165) };
     const tmp4Result = ref(6023);
     tmp14Result = tmp14(tmp4Result, obj10);
   }

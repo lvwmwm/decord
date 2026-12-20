@@ -14,7 +14,7 @@ import size from "module_2" /* 2 */;
 
 let closure_3 = ["_state", "_version"];
 const Store = Store2.Store;
-let closure_6 = { _state: "t", _version: "formatToPlainString" };
+let closure_6 = { _state: "fill", _version: "AnalyticEvents" };
 let c7 = null;
 const logger = new logger_Logger.Logger("PersistedStore");
 let c9 = false;
@@ -108,7 +108,7 @@ class PersistedStore extends Store {
       const self2 = this;
       const promise = new Promise((arg0) => {
         closure_0 = arg0;
-        requestIdleCallback(() => {
+        const fn = () => {
           PersistedStore.clearPersistQueue(closure_0);
           const allPersistKeys = PersistedStore.allPersistKeys;
           const item = allPersistKeys.forEach((item) => {
@@ -131,7 +131,13 @@ class PersistedStore extends Store {
           });
           PersistedStore._clearAllPromise = null;
           closure_0();
-        }, { timeout: 500 });
+        };
+        if (typeof requestIdleCallback === "function") {
+          requestIdleCallback(fn, { timeout: 500 });
+        } else {
+          const _setTimeout = setTimeout;
+          const timerId = setTimeout(fn, 0);
+        }
       });
       PersistedStore._clearAllPromise = promise;
     }
@@ -170,7 +176,12 @@ class PersistedStore extends Store {
         _writePromises.delete(index);
         const _writeResolvers = tmp3._writeResolvers;
         _writeResolvers.delete(index);
-        cancelIdleCallback(tmp2);
+        if (typeof cancelIdleCallback === "function") {
+          cancelIdleCallback(tmp2);
+        } else {
+          const _clearTimeout = clearTimeout;
+          clearTimeout(tmp2);
+        }
         tmp(false);
       }
     });
@@ -318,22 +329,32 @@ class PersistedStore extends Store {
     const getClassResult = this.getClass();
     const persistKey = getClassResult.persistKey;
     const throttleDelay = getClassResult.throttleDelay;
+    let tmp2 = PersistedStore;
     if (!PersistedStore.disableWrites) {
       if (!getClassResult.disableWrite) {
-        const _writePromises = PersistedStore._writePromises;
+        const _writePromises = tmp2._writePromises;
         let value = _writePromises.get(persistKey);
         if (null == value) {
           self = this;
           const self2 = this;
           const promise = new Promise((arg0) => {
+            let idleCallback;
             let closure_0 = arg0;
+            const tmp = closure_0 > 0 ? (() => self.throttledCallback(closure_0)) : (() => self.callback(closure_0));
             _writeResolvers = _writeResolvers._writeResolvers;
             const items = [arg0, ];
             set = _writeResolvers.set;
-            items[1] = requestIdleCallback(closure_0 > 0 ? (() => self.throttledCallback(closure_0)) : (() => self.callback(closure_0)), { timeout: 500 });
-            const result = set(persistKey, items);
+            const tmp2 = persistKey;
+            if (typeof requestIdleCallback === "function") {
+              idleCallback = requestIdleCallback(tmp, { timeout: 500 });
+            } else {
+              const _setTimeout = setTimeout;
+              idleCallback = setTimeout(tmp, 0);
+            }
+            items[1] = idleCallback;
+            const result = set(tmp2, items);
           });
-          const _writePromises2 = PersistedStore._writePromises;
+          const _writePromises2 = tmp2._writePromises;
           let result = _writePromises2.set(persistKey, promise);
           value = promise;
         }

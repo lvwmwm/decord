@@ -1,12 +1,12 @@
-// Module ID: 12268
-// Function ID: 12269
+// Module ID: 12270
+// Function ID: 12271
 // Name: SearchActionCreators
-// Dependencies: [12232, 12269, 572, 12, 8389, 12272, 5132, 2]
+// Dependencies: [12234, 12271, 572, 12, 8389, 12274, 5132, 2]
 
-// Module 12268 (SearchActionCreators)
+// Module 12270 (SearchActionCreators)
 import _modDef12 from "module_12" /* 12 */;
 import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5132 */;
-import SearchTabsFetchManagerDefault from "SearchTabsFetchManager" /* 12269 */;
+import SearchTabsFetchManagerDefault from "SearchTabsFetchManager" /* 12271 */;
 import size from "module_2" /* 2 */;
 
 let body;
@@ -36,31 +36,31 @@ let obj = {
     let mapped;
     const tmp = searchContext;
     const tmp2 = dependencyMap;
-    let obj = searchContext(12232);
+    let obj = searchContext(12234);
     const tokenizeQueryResult = obj.tokenizeQuery(searchQueryString);
-    let obj2 = searchContext(12232);
+    let obj2 = searchContext(12234);
     const searchQueryFromTokens = obj2.getSearchQueryFromTokens(tokenizeQueryResult);
     if (Array.isArray(searchQueryFromTokens.pinned)) {
       const pinned = searchQueryFromTokens.pinned;
       searchQueryFromTokens.pinned = pinned.some((item) => true === item);
     }
-    const tmpResult = tmp(12232);
+    const tmpResult = tmp(12234);
     const result = tmpResult.searchModeToSearchQueryParams(searchMode);
     let obj3 = {};
     const merged = Object.assign(searchQueryFromTokens);
     const merged1 = Object.assign(result);
     const merged2 = Object.assign(searchAnalyticsIds);
     const merged3 = Object.assign(searchQueryOverrides);
-    const tmpResult4 = tmp(12232);
+    const tmpResult4 = tmp(12234);
     guildIdFromSearchContext = tmpResult4.getGuildIdFromSearchContext(searchContext);
     if (null != guildIdFromSearchContext) {
-      const tmpResult5 = tmp(12232);
+      const tmpResult5 = tmp(12234);
       tmpResult5.setIncludeNSFW(obj3, guildIdFromSearchContext);
     }
     const create = SearchTabsFetchManagerDefault.create;
     SearchTabsFetchManagerDefault;
     if (fetcherId == null) {
-      const tmpResult6 = tmp(12232);
+      const tmpResult6 = tmp(12234);
       fetcherId = tmpResult6.getSearchContextId(searchContext);
     }
     const obj4 = create({ id: fetcherId, searchContext, searchQuery: obj3, searchTabs, getLimit, pagination, trackExactTotalHits });
@@ -142,27 +142,27 @@ let obj = {
     let searchContextId;
     const tmp = guildIdFromSearchContext;
     ({ pagination, searchMode, searchEverywhere } = arg0);
-    let obj = guildIdFromSearchContext(12232);
+    let obj = guildIdFromSearchContext(12234);
     let obj2 = { offset: pagination.offset };
     const tokenizeQueryResult = obj.tokenizeQuery(searchQueryString);
-    const obj3 = guildIdFromSearchContext(12232);
+    const obj3 = guildIdFromSearchContext(12234);
     const merged = Object.assign(obj3.getSearchQueryFromTokens(tokenizeQueryResult));
-    const obj4 = guildIdFromSearchContext(12232);
+    const obj4 = guildIdFromSearchContext(12234);
     const merged1 = Object.assign(obj4.searchModeToSearchQueryParams(searchMode));
     const merged2 = Object.assign(searchAnalyticsIds);
-    const obj5 = guildIdFromSearchContext(12232);
+    const obj5 = guildIdFromSearchContext(12234);
     guildIdFromSearchContext = obj5.getGuildIdFromSearchContext(searchContext);
     if (null != guildIdFromSearchContext) {
-      const tmpResult = tmp(12232);
+      const tmpResult = tmp(12234);
       tmpResult.setIncludeNSFW(obj2, guildIdFromSearchContext);
     }
     if (searchEverywhere) {
       obj2.search_everywhere = true;
     }
-    const tmpResult2 = tmp(12232);
+    const tmpResult2 = tmp(12234);
     searchContextId = tmpResult2.getSearchContextId(searchContext);
     const obj6 = { id: searchContextId, searchType: searchContext.type, searchQuery: obj2 };
-    const obj8 = searchContextId(12272);
+    const obj8 = searchContextId(12274);
     const obj7 = obj8.create(obj6);
     const tmp10 = searchContextId;
     if (onFetchStart != null) {

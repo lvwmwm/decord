@@ -1,13 +1,13 @@
-// Module ID: 14213
-// Function ID: 14214
+// Module ID: 14214
+// Function ID: 14215
 // Name: useGiftingPostPurchaseBadge
-// Dependencies: [19, 8979, 14183, 504, 8864, 14185, 8984, 1114, 2972, 2966, 10585, 2]
+// Dependencies: [19, 8979, 14184, 504, 8864, 14186, 8984, 1114, 2972, 2966, 10585, 2]
 // Exports: useGiftingPostPurchaseBadge
 
-// Module 14213 (useGiftingPostPurchaseBadge)
+// Module 14214 (useGiftingPostPurchaseBadge)
 import BadgeDirectoryStore2 from "BadgeDirectoryStore" /* 8979 */;
 import react_mod from "react" /* 19 */;
-import GiftingBadgeConstants from "GiftingBadgeConstants" /* 14183 */;
+import GiftingBadgeConstants from "GiftingBadgeConstants" /* 14184 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -98,7 +98,7 @@ export function useGiftingPostPurchaseBadge(badgeProgress) {
       return true === has_updates && badgeById.current_tier === tmp;
     }
   }, items3);
-  const tmpResult3 = tmp(14185);
+  const tmpResult3 = tmp(14186);
   const tmp16 = stateFromStores1 && tmpResult3.useIsBadgeUnreadStateEnabled({ location: "GiftingPostPurchaseModal", hasUnread: stateFromStores1 });
   let closure_1 = tmp16;
   const items4 = [tmp16];

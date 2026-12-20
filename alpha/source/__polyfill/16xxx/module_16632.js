@@ -1,18 +1,18 @@
 // Module ID: 16632
 // Function ID: 16633
-// Dependencies: [16605]
+// Dependencies: [16633]
 
 // Module 16632
-import _mod16605 from "module_16605" /* 16605 */;
+import _mod16633 from "module_16633" /* 16633 */;
 
 
-export default function(arg0) {
-  if (_mod16605(arg0)) {
-    return arg0;
-  } else {
-    const self = this;
-    const self2 = this;
-    const tmp3 = new TypeError(String(arg0) + " is not an object");
-    throw tmp3;
+export default (arg0) => {
+  let num = 0;
+  {
+    num = 0;
+    if (0 !== +arg0) {
+      num = _mod16633(tmp);
+    }
   }
+  return num;
 };

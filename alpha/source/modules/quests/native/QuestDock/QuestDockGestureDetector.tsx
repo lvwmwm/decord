@@ -1,17 +1,17 @@
-// Module ID: 17645
-// Function ID: 17646
+// Module ID: 17648
+// Function ID: 17649
 // Name: QuestDockGestureDetector
-// Dependencies: [19, 6173, 17542, 21, 17576, 17550, 17539, 17543, 11985, 17546, 17642, 1661, 5818, 575, 17548, 17544, 7091, 17541, 1714, 5738, 2]
+// Dependencies: [19, 6173, 17545, 21, 17579, 17553, 17542, 17546, 11985, 17549, 17645, 1661, 5818, 575, 17551, 17547, 7091, 17544, 1714, 5738, 2]
 
-// Module 17645 (QuestDockGestureDetector)
+// Module 17648 (QuestDockGestureDetector)
 import Fragment from "Fragment" /* 21 */;
 import _mod1714 from "module_1714" /* 1714 */;
 import HapticUtils from "HapticUtils" /* 5738 */;
 import QuestConstants from "QuestConstants" /* 6173 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7091 */;
-import QuestDockUtils from "QuestDockUtils" /* 17541 */;
+import QuestDockUtils from "QuestDockUtils" /* 17544 */;
 import react from "react" /* 19 */;
-import QuestDockConstants from "QuestDockConstants" /* 17542 */;
+import QuestDockConstants from "QuestDockConstants" /* 17545 */;
 import size from "module_2" /* 2 */;
 
 let EXPANDED, SOFT_DISMISSED, _Math, _Math2, _Math3, _Math4, _Math5, absolute, absoluteX, absoluteY2, bound, bound1, diff, diff1, failResult, first, flag, flag2, height, left, left2, merged, merged1, merged2, merged3, merged4, num, num2, num3, num4, num5, num6, num7, num8, obj1, obj13, result1, result2, result3, result4, result5, result6, right, right2, set, set2, set2Result, set3, set3Result, set4, set4Result, set5, set5Result, set6, set6Result, tmp14, tmp15, tmp30, tmp5, tmp69, tmp70, tmp71, tmp73, tmp74, tmp75, tmp76, tmp78, tmp79, value, value1, velocityY, width, width2, width3;

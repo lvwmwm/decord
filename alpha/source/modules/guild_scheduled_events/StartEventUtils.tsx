@@ -1,10 +1,10 @@
-// Module ID: 14915
-// Function ID: 14916
+// Module ID: 14916
+// Function ID: 14917
 // Name: StartEventUtils
 // Dependencies: [5, 5154, 5151, 5163, 5156, 1071, 9281, 38, 8105, 9235, 2]
 // Exports: preStartEventActions, setEventAsActive
 
-// Module 14915 (StartEventUtils)
+// Module 14916 (StartEventUtils)
 import Constants from "Constants" /* 1071 */;
 import ChannelRecord from "ChannelRecord" /* 5154 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -37,7 +37,7 @@ let obj = function _createStageChannelForEvent() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -149,7 +149,7 @@ obj = function _preStartEventActions() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -183,7 +183,7 @@ obj = function _preStartEventActions() {
             closure_131_1(closure_131_2[7])(null != entity_type, "could not find or create channel");
           }
           c5 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         } catch (tmp16) {
           c5 = 3;
           throw tmp16;

@@ -1,10 +1,10 @@
-// Module ID: 14651
-// Function ID: 14652
+// Module ID: 14652
+// Function ID: 14653
 // Name: RequestToSpeakActionSheet
-// Dependencies: [32, 19, 17, 502, 5151, 6144, 21, 5299, 575, 504, 5917, 1114, 14652, 14654, 6924, 6150, 8107, 5964, 5736, 8083, 1189, 14656, 5818, 7734, 7761, 6157, 6151, 7720, 7063, 5826, 7015, 14657, 5827, 14662, 2]
+// Dependencies: [32, 19, 17, 502, 5151, 6144, 21, 5299, 575, 504, 5917, 1114, 14653, 14655, 6924, 6150, 8107, 5964, 5736, 8083, 1189, 14657, 5818, 7734, 7761, 6157, 6151, 7720, 7063, 5826, 7015, 14658, 5827, 14663, 2]
 // Exports: default
 
-// Module 14651 (RequestToSpeakActionSheet)
+// Module 14652 (RequestToSpeakActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
@@ -28,7 +28,7 @@ let c10;
 let c9;
 let obj2;
 let tmp4;
-const AssetRegistryDefault = tmp4(14656);
+const AssetRegistryDefault = tmp4(14657);
 function ManageSelfSpeakerRow(channel) {
   let Icon;
   let MicrophoneArrowRightIcon;
@@ -58,9 +58,9 @@ function ManageSelfSpeakerRow(channel) {
     stringResult = string(t["8Joh+p"]);
   }
   if (tmp8) {
-    MicrophoneArrowRightIcon = tmp(14652).GroupArrowDownIcon;
+    MicrophoneArrowRightIcon = tmp(14653).GroupArrowDownIcon;
   } else {
-    MicrophoneArrowRightIcon = tmp(14654).MicrophoneArrowRightIcon;
+    MicrophoneArrowRightIcon = tmp(14655).MicrophoneArrowRightIcon;
   }
   let obj2 = {
     onPress: function handleSetSelfSpeaker() {
@@ -176,7 +176,7 @@ export default function RequestToSpeakActionSheet(channelId) {
     const obj9 = { hasIcons: true, children: items2 };
     const TableRowGroup = tmp2(7015).TableRowGroup;
     const obj10 = { channel: stateFromStores };
-    items2 = [closure_9(tmp2(14657).RequestToSpeakSwitchRow, obj10), ];
+    items2 = [closure_9(tmp2(14658).RequestToSpeakSwitchRow, obj10), ];
     const obj11 = { channel: stateFromStores };
     items2[1] = closure_9(ManageSelfSpeakerRow, obj11);
     items3 = [closure_10(TableRowGroup, obj9), ];
@@ -193,7 +193,7 @@ export default function RequestToSpeakActionSheet(channelId) {
     items4 = [closure_10(Stack2, obj8), ];
     const _Math = Math;
     const obj16 = { channel: stateFromStores, height: Math.max(first1 - first - 8, 0) };
-    const tmp4Result = tmp4(14662);
+    const tmp4Result = tmp4(14663);
     items4[1] = closure_9(tmp4Result, obj16);
     tmp15 = closure_9(AnalyticsLocationProvider, obj4);
   }

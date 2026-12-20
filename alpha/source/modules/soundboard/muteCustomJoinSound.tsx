@@ -1,10 +1,10 @@
-// Module ID: 16068
-// Function ID: 16069
+// Module ID: 16071
+// Function ID: 16072
 // Name: muteCustomJoinSound
 // Dependencies: [572, 2]
 // Exports: default
 
-// Module 16068 (muteCustomJoinSound)
+// Module 16071 (muteCustomJoinSound)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

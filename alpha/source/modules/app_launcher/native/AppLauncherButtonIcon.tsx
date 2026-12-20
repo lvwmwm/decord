@@ -1,10 +1,10 @@
-// Module ID: 13529
-// Function ID: 13530
+// Module ID: 13530
+// Function ID: 13531
 // Name: AppLauncherButtonIcon
 // Dependencies: [19, 17, 21, 5895, 1634, 10153, 6898, 2]
 // Exports: AppLauncherButtonIcon
 
-// Module 13529 (AppLauncherButtonIcon)
+// Module 13530 (AppLauncherButtonIcon)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import KeyboardTypes from "KeyboardTypes" /* 1634 */;

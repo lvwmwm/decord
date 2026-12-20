@@ -1,9 +1,9 @@
-// Module ID: 14963
-// Function ID: 14964
+// Module ID: 14964
+// Function ID: 14965
 // Name: ForumChannelSearch
-// Dependencies: [19, 17, 5151, 8352, 21, 5299, 1509, 12088, 9166, 5841, 1114, 9200, 504, 7488, 8348, 2]
+// Dependencies: [19, 17, 5151, 8352, 21, 5299, 1509, 12090, 9166, 5841, 1114, 9200, 504, 7488, 8348, 2]
 
-// Module 14963 (ForumChannelSearch)
+// Module 14964 (ForumChannelSearch)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Tracking from "Tracking" /* 8348 */;
@@ -65,7 +65,7 @@ const memoResult1 = react.memo(function SearchInput(channelId) {
   ({ guildId: importDefault, placeholder } = channelId);
   let tmp2 = channelId;
   let tmp = closure_8();
-  let obj = channelId(12088);
+  let obj = channelId(12090);
   const canSearchForumPostsByChannelId = obj.useCanSearchForumPostsByChannelId(channelId);
   let obj2 = channelId(504);
   const items = [ForumSearchStore];

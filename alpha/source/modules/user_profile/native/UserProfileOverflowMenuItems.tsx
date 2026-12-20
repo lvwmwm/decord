@@ -1,10 +1,10 @@
-// Module ID: 16107
-// Function ID: 16108
+// Module ID: 16110
+// Function ID: 16111
 // Name: UserProfileOverflowMenuItems
-// Dependencies: [1071, 12027, 1114, 8094, 5736, 12031, 2127, 1267, 8089, 12028, 16108, 16108, 8392, 1382, 13899, 1259, 7768, 5499, 6017, 7774, 2]
+// Dependencies: [1071, 12027, 1114, 8094, 5736, 12031, 2127, 1267, 8089, 12028, 16111, 16111, 8392, 1382, 13900, 1259, 7768, 5499, 6017, 7774, 2]
 // Exports: getBlockMenuItem, getDeveloperCopyMenuItem, getIgnoreMenuItem, getReportMenuItem
 
-// Module 16107 (UserProfileOverflowMenuItems)
+// Module 16110 (UserProfileOverflowMenuItems)
 import intl6 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
@@ -17,8 +17,8 @@ import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7774 */
 import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8089 */;
 import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8094 */;
 import ReportModals from "ReportModals" /* 8392 */;
-import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13899 */;
-import BotReportChooser from "BotReportChooser" /* 16108 */;
+import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13900 */;
+import BotReportChooser from "BotReportChooser" /* 16111 */;
 import Constants from "Constants" /* 1071 */;
 import RestrictionConfirmationConstants from "RestrictionConfirmationConstants" /* 12027 */;
 import size from "module_2" /* 2 */;
@@ -180,7 +180,7 @@ export function getReportMenuItem(user, isInIarUserReportingExperiment) {
           if (user.bot) {
             const openLazy = ActionSheetActionCreatorsDefault.openLazy;
             const obj4 = { user, entrypoint, contextualGuildId: tmp3, contextualChannelId: importDefault };
-            const tmp19 = asyncRequire(16108, dependencyMap.paths);
+            const tmp19 = asyncRequire(16111, dependencyMap.paths);
             openLazy(tmp19, BotReportChooser.BOT_REPORT_CHOOSER_KEY, obj4, "replaceAll");
           } else {
             const obj2 = ReportModals;

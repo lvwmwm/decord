@@ -1,16 +1,16 @@
-// Module ID: 13253
-// Function ID: 13254
+// Module ID: 13254
+// Function ID: 13255
 // Name: FinalizeTraitTabs
-// Dependencies: [19, 17, 5300, 6240, 21, 575, 5736, 13254, 2127, 5299, 1382, 1114, 13188, 5827, 6608, 504, 5818, 13193, 3650, 13255, 2]
+// Dependencies: [19, 17, 5300, 6240, 21, 575, 5736, 13255, 2127, 5299, 1382, 1114, 13189, 5827, 6608, 504, 5818, 13194, 3650, 13256, 2]
 // Exports: FinalizeTraitTabs
 
-// Module 13253 (FinalizeTraitTabs)
+// Module 13254 (FinalizeTraitTabs)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import asyncRequire from "asyncRequire" /* 2127 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import CheckpointPressable from "CheckpointPressable" /* 13188 */;
-import showNitroLockedToastDefault from "showNitroLockedToast" /* 13193 */;
+import CheckpointPressable from "CheckpointPressable" /* 13189 */;
+import showNitroLockedToastDefault from "showNitroLockedToast" /* 13194 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5300 */;
@@ -358,7 +358,7 @@ export function FinalizeTraitTabs(activeCustomizationOption) {
           if (tmp3) {
             const obj = { selectedOption: activeCustomizationOption, onSelectOption: dependencyMap };
             const obj2 = ActionSheetActionCreatorsDefault;
-            obj2.openLazy(asyncRequire(13254, dependencyMap.paths), "CheckpointFinalizeTraitPicker", obj);
+            obj2.openLazy(asyncRequire(13255, dependencyMap.paths), "CheckpointFinalizeTraitPicker", obj);
           } else if (null != moreTabOption) {
             dependencyMap(tmp4);
           }
@@ -368,7 +368,7 @@ export function FinalizeTraitTabs(activeCustomizationOption) {
     onLayout(nativeEvent) {
       handleTabLayout("more", nativeEvent);
     },
-    trailing: str(tmp2(13255).ChevronSmallDownIcon, { color: token, size: "xs" })
+    trailing: str(tmp2(13256).ChevronSmallDownIcon, { color: token, size: "xs" })
   };
   const tmp20 = ref2;
   if (null != customizationOptionName) {

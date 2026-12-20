@@ -1,9 +1,9 @@
-// Module ID: 19923
-// Function ID: 19924
+// Module ID: 19925
+// Function ID: 19926
 // Name: ChannelDetailsTopic
-// Dependencies: [32, 19, 17, 1391, 10765, 1071, 21, 5299, 1382, 19924, 1661, 5838, 6791, 6920, 6933, 5827, 1114, 5854, 504, 5499, 5915, 2]
+// Dependencies: [32, 19, 17, 1391, 10765, 1071, 21, 5299, 1382, 19926, 1661, 5838, 6791, 6920, 6933, 5827, 1114, 5854, 504, 5499, 5915, 2]
 
-// Module 19923 (ChannelDetailsTopic)
+// Module 19925 (ChannelDetailsTopic)
 import Constants from "Constants" /* 1071 */;
 import UserUtilsDefault from "UserUtils" /* 5499 */;
 import ChannelUtils from "ChannelUtils" /* 5915 */;

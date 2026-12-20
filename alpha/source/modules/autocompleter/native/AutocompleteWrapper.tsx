@@ -1,9 +1,9 @@
-// Module ID: 13634
-// Function ID: 13635
+// Module ID: 13635
+// Function ID: 13636
 // Name: AutocompleteWrapper
-// Dependencies: [32, 19, 17, 8377, 6185, 5882, 6226, 1071, 6797, 11367, 6798, 11539, 1394, 21, 6901, 7475, 11540, 5299, 1382, 575, 13635, 1502, 7420, 7010, 504, 5818, 5865, 13641, 13642, 5127, 7014, 11538, 13643, 11366, 6698, 11440, 13644, 8383, 12760, 2125, 8723, 1634, 11740, 13645, 5687, 9115, 9696, 9116, 13646, 13647, 10074, 6817, 13516, 1661, 13648, 8385, 13655, 5827, 1114, 7694, 8326, 13656, 13657, 2]
+// Dependencies: [32, 19, 17, 8377, 6185, 5882, 6226, 1071, 6797, 11367, 6798, 11539, 1394, 21, 6901, 7475, 11540, 5299, 1382, 575, 13636, 1502, 7420, 7010, 504, 5818, 5865, 13642, 13643, 5127, 7014, 11538, 13644, 11366, 6698, 11440, 13645, 8383, 12761, 2125, 8723, 1634, 11740, 13646, 5687, 9115, 9696, 9116, 13647, 13648, 10074, 6817, 13517, 1661, 13649, 8385, 13656, 5827, 1114, 7694, 8326, 13657, 13658, 2]
 
-// Module 13634 (AutocompleteWrapper)
+// Module 13635 (AutocompleteWrapper)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import EmojiConstants from "EmojiConstants" /* 1394 */;
@@ -21,8 +21,8 @@ import autocompleter_AutocompleteUtils from "autocompleter/AutocompleteUtils" /*
 import AutocompleteOptions from "AutocompleteOptions" /* 11538 */;
 import channel_text_area_ChannelAutocompleteConstants from "channel_text_area/ChannelAutocompleteConstants" /* 11539 */;
 import TimestampSuggestionUtils from "TimestampSuggestionUtils" /* 11540 */;
-import Autocomplete from "Autocomplete" /* 13635 */;
-import ChannelAutocompleteAnalytics from "ChannelAutocompleteAnalytics" /* 13646 */;
+import Autocomplete from "Autocomplete" /* 13636 */;
+import ChannelAutocompleteAnalytics from "ChannelAutocompleteAnalytics" /* 13647 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -58,7 +58,7 @@ let map1;
 let metroRequire;
 let tmp;
 let unpackModuleId;
-const application_commands_ApplicationCommandUtils = tmp(13516);
+const application_commands_ApplicationCommandUtils = tmp(13517);
 function getItemKey(type, arg1) {
   type = type.type;
   if (unpackModuleId.USER === type) {
@@ -176,7 +176,7 @@ class ACWrapper {
     let tmp46;
     let tmp4Result3;
     let tmp4Result4;
-    const f107276 = (arg0) => {
+    const f107303 = (arg0) => {
       closure_0 = arg0;
       if (arg0 > 0) {
         let tmp = commandsDisabled;
@@ -618,7 +618,7 @@ class ACWrapper {
       let tmp35 = tmp34[1](autocompleteType);
       tmp33(null);
     }
-    const items7 = [first2, obj5.useCallback(f107276, [])];
+    const items7 = [first2, obj5.useCallback(f107303, [])];
     [tmp38, c42] = keyboardType(items7, 2);
     keyboardType(items7, 2);
     const tmp11Result9 = keyboardType(obj5.useState(null), 2);
@@ -630,7 +630,7 @@ class ACWrapper {
       tmp11Result10[1](autocompleteType);
       tmp41(null);
     }
-    const items8 = [first3, obj5.useCallback(f107276, [])];
+    const items8 = [first3, obj5.useCallback(f107303, [])];
     [tmp46, c43] = keyboardType(items8, 2);
     keyboardType(items8, 2);
     const tmp11Result12 = keyboardType(obj5.useState(null), 2);
@@ -642,7 +642,7 @@ class ACWrapper {
       let tmp51 = tmp11Result13[1](autocompleteType);
       tmp49(null);
     }
-    const items9 = [first4, obj5.useCallback(f107276, [])];
+    const items9 = [first4, obj5.useCallback(f107303, [])];
     const tmp11Result14 = keyboardType(items9, 2);
     first5 = tmp11Result14[0];
     closure_45 = tmp11Result14[1];

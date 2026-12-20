@@ -1,10 +1,10 @@
-// Module ID: 19390
-// Function ID: 19391
+// Module ID: 19393
+// Function ID: 19394
 // Name: conjureExternalConnectionRequests
-// Dependencies: [5, 11008, 19389, 2]
+// Dependencies: [5, 11008, 19392, 2]
 // Exports: requestExternalAuthorizeUrl
 
-// Module 19390 (conjureExternalConnectionRequests)
+// Module 19393 (conjureExternalConnectionRequests)
 import conjureWorkerFetch from "conjureWorkerFetch" /* 11008 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
@@ -30,7 +30,7 @@ let value = function _requestExternalAuthorizeUrl() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

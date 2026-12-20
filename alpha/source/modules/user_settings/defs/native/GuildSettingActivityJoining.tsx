@@ -1,15 +1,15 @@
-// Module ID: 18477
-// Function ID: 18478
+// Module ID: 18480
+// Function ID: 18481
 // Name: GuildSettingActivityJoining
-// Dependencies: [18463, 8558, 5127, 7432, 12146, 1114, 2]
+// Dependencies: [18466, 8558, 5127, 7432, 12148, 1114, 2]
 
-// Module 18477 (GuildSettingActivityJoining)
+// Module 18480 (GuildSettingActivityJoining)
 import intl2 from "intl" /* 1114 */;
 import UserSettings from "UserSettings" /* 5127 */;
 import UserSettingsUtils from "UserSettingsUtils" /* 7432 */;
 import SettingsConstants from "SettingsConstants" /* 8558 */;
-import UserSettingsSafetySelectedGuildStore from "UserSettingsSafetySelectedGuildStore" /* 18463 */;
-import SettingBuilders from "SettingBuilders" /* 12146 */;
+import UserSettingsSafetySelectedGuildStore from "UserSettingsSafetySelectedGuildStore" /* 18466 */;
+import SettingBuilders from "SettingBuilders" /* 12148 */;
 import size from "module_2" /* 2 */;
 
 let c2;

@@ -1,13 +1,13 @@
-// Module ID: 14258
-// Function ID: 14259
+// Module ID: 14259
+// Function ID: 14260
 // Name: PhoenixEntrypoint
-// Dependencies: [5, 9820, 14259, 14260, 14264, 2]
+// Dependencies: [5, 9820, 14260, 14261, 14265, 2]
 // Exports: getIsPhoenixEntrypointVisible, useIsPhoenixEntrypointVisible
 
-// Module 14258 (PhoenixEntrypoint)
-import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 14259 */;
-import PhoenixLaunchState from "PhoenixLaunchState" /* 14260 */;
-import PhoenixSwitchEntrypointExperimentDefault from "PhoenixSwitchEntrypointExperiment" /* 14264 */;
+// Module 14259 (PhoenixEntrypoint)
+import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 14260 */;
+import PhoenixLaunchState from "PhoenixLaunchState" /* 14261 */;
+import PhoenixSwitchEntrypointExperimentDefault from "PhoenixSwitchEntrypointExperiment" /* 14265 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import DeveloperExperimentStore from "DeveloperExperimentStore" /* 9820 */;
 import size from "module_2" /* 2 */;
@@ -41,7 +41,7 @@ let obj = function _getIsPhoenixEntrypointVisible() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

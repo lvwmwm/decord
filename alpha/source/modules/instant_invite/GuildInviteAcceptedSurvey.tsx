@@ -1,10 +1,10 @@
-// Module ID: 15377
-// Function ID: 15378
+// Module ID: 15380
+// Function ID: 15381
 // Name: GuildInviteAcceptedSurvey
 // Dependencies: [5, 5212, 1391, 1071, 1409, 8076, 6702, 5666, 5679, 2]
 // Exports: fireGuildInviteAcceptedSurvey
 
-// Module 15377 (GuildInviteAcceptedSurvey)
+// Module 15380 (GuildInviteAcceptedSurvey)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import GuildMemberStore from "GuildMemberStore" /* 5212 */;
@@ -112,7 +112,7 @@ let obj = function _fireGuildInviteAcceptedSurvey() {
             const _clearTimeout = clearTimeout;
             clearTimeout(c4);
             c7 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else if (arg0 === 1) {
           c7 = 3;

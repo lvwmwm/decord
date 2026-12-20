@@ -1,10 +1,10 @@
-// Module ID: 19367
-// Function ID: 19368
+// Module ID: 19371
+// Function ID: 19372
 // Name: useConjurePreviewMode
-// Dependencies: [32, 19, 502, 504, 19368, 10966, 7735, 13435, 7901, 7900, 5482, 7923, 2]
+// Dependencies: [32, 19, 502, 504, 19372, 10966, 7735, 13436, 7901, 7900, 5482, 7923, 2]
 // Exports: useConjurePreviewMode
 
-// Module 19367 (useConjurePreviewMode)
+// Module 19371 (useConjurePreviewMode)
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5482 */;
 import conjurePreviewSurface from "conjurePreviewSurface" /* 7900 */;
 import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 7901 */;

@@ -1,13 +1,9 @@
 // Module ID: 16612
 // Function ID: 16613
-// Dependencies: []
+// Dependencies: [16590]
 
 // Module 16612
+import _mod16590 from "module_16590" /* 16590 */;
 
-export default (arg0) => {
-  try {
-    return String(arg0);
-  } catch (err) {
-    return "Object";
-  }
-};
+
+export default _mod16590({}.isPrototypeOf);

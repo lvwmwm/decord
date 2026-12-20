@@ -1,18 +1,18 @@
-// Module ID: 17297
-// Function ID: 17298
+// Module ID: 17300
+// Function ID: 17301
 // Name: SubscriptionPurchasesRow
-// Dependencies: [19, 8417, 21, 17198, 17277, 17202, 7779, 1114, 2870, 5827, 5753, 5499, 2]
+// Dependencies: [19, 8417, 21, 17201, 17280, 17205, 7779, 1114, 2870, 5827, 5753, 5499, 2]
 // Exports: default, useShowSubscriptionPurchasesRow
 
-// Module 17297 (SubscriptionPurchasesRow)
+// Module 17300 (SubscriptionPurchasesRow)
 import Fragment from "Fragment" /* 21 */;
 import intl5 from "intl" /* 1114 */;
 import _modDef2870 from "module_2870" /* 2870 */;
 import UserUtilsDefault from "UserUtils" /* 5499 */;
 import AlertModal from "AlertModal" /* 5753 */;
 import FamilyCenterConstants from "FamilyCenterConstants" /* 8417 */;
-import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 17198 */;
-import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 17202 */;
+import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 17201 */;
+import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 17205 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -27,9 +27,9 @@ export default function SubscriptionPurchasesRow(teenId) {
   let intl2;
   teenId = teenId.teenId;
   let tmp = teenId;
-  let ParentalControlledSubscriptionPurchasesAllowed = teenId(17198).ParentalControlledSubscriptionPurchasesAllowed;
+  let ParentalControlledSubscriptionPurchasesAllowed = teenId(17201).ParentalControlledSubscriptionPurchasesAllowed;
   const controlledSetting = ParentalControlledSubscriptionPurchasesAllowed.useControlledSetting(teenId);
-  let obj = teenId(17277);
+  let obj = teenId(17280);
   importDefault = obj.useSelectedTeenUser();
   let tmp4 = null;
   if (null != controlledSetting) {

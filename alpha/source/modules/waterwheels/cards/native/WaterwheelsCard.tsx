@@ -1,21 +1,21 @@
-// Module ID: 18912
-// Function ID: 18913
+// Module ID: 18915
+// Function ID: 18916
 // Name: WaterwheelsCard
-// Dependencies: [19, 17, 7543, 13663, 1071, 6649, 21, 5299, 575, 9075, 504, 18913, 6023, 5827, 18906, 5841, 6779, 1114, 7787, 2]
+// Dependencies: [19, 17, 7543, 13664, 1071, 6649, 21, 5299, 575, 9075, 504, 18916, 6023, 5827, 18909, 5841, 6779, 1114, 7787, 2]
 // Exports: WaterwheelsCard, useWaterwheelsCardEligible
 
-// Module 18912 (WaterwheelsCard)
+// Module 18915 (WaterwheelsCard)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import FastImageDefault from "FastImage" /* 6023 */;
 import NativePermissionConstants from "NativePermissionConstants" /* 6649 */;
 import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 9075 */;
-import entry_data_ErrorBoundary from "entry_data/ErrorBoundary" /* 18913 */;
+import entry_data_ErrorBoundary from "entry_data/ErrorBoundary" /* 18916 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7543 */;
-import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13663 */;
+import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13664 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
@@ -164,7 +164,7 @@ function WaterwheelsCardContent(card) {
         type = action.type;
       }
       if (type === tmp2(9075).WaterwheelsActionType.OPEN_CONNECTION) {
-        const obj12 = { style: tmp.card, children: closure_10(onAction(18906), obj13) };
+        const obj12 = { style: tmp.card, children: closure_10(onAction(18909), obj13) };
         obj13 = { post: layout, action, onAction: handleAction };
         tmp26Result = closure_10(closure_5, obj12);
       } else {

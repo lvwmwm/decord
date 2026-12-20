@@ -1,7 +1,7 @@
 // Module ID: 6003
 // Function ID: 6004
 // Name: VideoStreamStats
-// Dependencies: [5706, 1071, 5146, 5507, 2]
+// Dependencies: [5706, 1071, 5147, 5507, 2]
 
 // Module 6003 (VideoStreamStats)
 import Constants from "Constants" /* 1071 */;
@@ -33,7 +33,7 @@ class VideoStreamStats {
       obj._streamSettingsChanged = state.resolution !== obj._targetResolution || tmp2 !== obj._targetFPS;
     };
     obj._isSender = _isSender;
-    const interval = new obj(5146).Interval();
+    const interval = new obj(5147).Interval();
     obj._statInterval = interval;
     obj._lastLayout = _lastLayout;
     obj._layoutBuckets = {};

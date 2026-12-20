@@ -1,10 +1,10 @@
-// Module ID: 15926
-// Function ID: 15927
+// Module ID: 15929
+// Function ID: 15930
 // Name: isRearchVoiceEndpoint
 // Dependencies: [2]
 // Exports: isRearchVoiceEndpoint
 
-// Module 15926 (isRearchVoiceEndpoint)
+// Module 15929 (isRearchVoiceEndpoint)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/stream_drawing/isRearchVoiceEndpoint.tsx");

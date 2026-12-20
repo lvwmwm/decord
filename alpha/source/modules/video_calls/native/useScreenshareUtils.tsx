@@ -1,10 +1,10 @@
-// Module ID: 12572
-// Function ID: 12573
+// Module ID: 12574
+// Function ID: 12575
 // Name: useScreenshareUtils
-// Dependencies: [19, 17, 5888, 2139, 1071, 5503, 5256, 11353, 2141, 9382, 12350, 5889, 5654, 5713, 12573, 12571, 1633, 12583, 12584, 12585, 12586, 504, 12578, 7734, 1114, 2]
+// Dependencies: [19, 17, 5888, 2139, 1071, 5503, 5256, 11353, 2141, 9382, 12352, 5889, 5654, 5713, 12575, 12573, 1633, 12585, 12586, 12587, 12588, 504, 12580, 7734, 1114, 2]
 // Exports: default, getOSRequirement, getStreamPressHandler, handleCloseScreenshare, tryStartScreenShare
 
-// Module 12572 (useScreenshareUtils)
+// Module 12574 (useScreenshareUtils)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
@@ -16,9 +16,9 @@ import StreamKeyUtils from "StreamKeyUtils" /* 5889 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7734 */;
 import CallsUtils from "CallsUtils" /* 9382 */;
 import ForegroundServiceManagerDefault from "ForegroundServiceManager" /* 11353 */;
-import StreamActionCreators from "StreamActionCreators" /* 12350 */;
-import useHasVideoPermission from "useHasVideoPermission" /* 12571 */;
-import MobileGoLiveUpsellExperimentDefault from "MobileGoLiveUpsellExperiment" /* 12578 */;
+import StreamActionCreators from "StreamActionCreators" /* 12352 */;
+import useHasVideoPermission from "useHasVideoPermission" /* 12573 */;
+import MobileGoLiveUpsellExperimentDefault from "MobileGoLiveUpsellExperiment" /* 12580 */;
 import react from "react" /* 19 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5888 */;
 import MediaEngineStore from "MediaEngineStore" /* 2139 */;
@@ -36,7 +36,7 @@ function l() {
   const obj3 = closure_2_0(closure_2_2[9]);
   const result = obj3.showMinOSScreenshareRequirementAlert();
 }
-const f133688 = (arg0) => {
+const f133717 = (arg0) => {
   const tmp3 = arg0;
   if (tmp3) {
     const tmpResult = require("inject");
@@ -65,7 +65,7 @@ function startStream() {
   const obj = inject;
   if ("android" === obj.getVoiceEngine().platform) {
     const obj2 = ForegroundServiceManagerDefault;
-    const result = obj2.isForegroundServiceRunning(f133688);
+    const result = obj2.isForegroundServiceRunning(f133717);
   } else {
     BroadcastUploadManager.showPicker();
   }
@@ -137,13 +137,13 @@ export default function useScreenshareUtils(arg0) {
       obj.onPress = fn;
       let obj2 = MetaQuestUtils;
       if (obj2.isMetaQuest()) {
-        tmp19Result = tmp19(tmp ? 12583 : 12584);
+        tmp19Result = tmp19(tmp ? 12585 : 12586);
       } else {
         let tmp20;
         if (showMobileGoLiveUpsell) {
-          tmp20 = 12585;
+          tmp20 = 12587;
         } else {
-          tmp20 = tmp ? 12586 : 12585;
+          tmp20 = tmp ? 12588 : 12587;
         }
         tmp19Result = tmp19(tmp20);
       }
@@ -215,7 +215,7 @@ export function tryStartScreenShare(channel) {
     const obj2 = inject;
     if ("android" === obj2.getVoiceEngine().platform) {
       const obj3 = ForegroundServiceManagerDefault;
-      let result = obj3.isForegroundServiceRunning(f133688);
+      let result = obj3.isForegroundServiceRunning(f133717);
     } else {
       BroadcastUploadManager.showPicker();
     }

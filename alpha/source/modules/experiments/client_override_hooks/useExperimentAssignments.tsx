@@ -1,10 +1,10 @@
-// Module ID: 12715
-// Function ID: 12716
+// Module ID: 12716
+// Function ID: 12717
 // Name: useExperimentAssignments
 // Dependencies: [32, 5725, 1249, 504, 5729, 2]
 // Exports: getExperimentServerAssignment, useExperimentAssignment, useExperimentServerAssignment
 
-// Module 12715 (useExperimentAssignments)
+// Module 12716 (useExperimentAssignments)
 import ExperimentManager from "ExperimentManager" /* 5729 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import ExperimentStore from "ExperimentStore" /* 5725 */;

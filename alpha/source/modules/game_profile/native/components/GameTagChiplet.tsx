@@ -1,9 +1,9 @@
-// Module ID: 20398
-// Function ID: 20399
+// Module ID: 20400
+// Function ID: 20401
 // Name: GameTagChiplet
 // Dependencies: [19, 21, 5299, 9481, 9490, 9459, 6023, 2]
 
-// Module 20398 (GameTagChiplet)
+// Module 20400 (GameTagChiplet)
 import Fragment from "Fragment" /* 21 */;
 import GuildTag from "GuildTag" /* 9459 */;
 import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9481 */;

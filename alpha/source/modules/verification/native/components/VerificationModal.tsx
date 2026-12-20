@@ -1,17 +1,17 @@
-// Module ID: 20739
-// Function ID: 20740
+// Module ID: 20741
+// Function ID: 20742
 // Name: VerificationModal
-// Dependencies: [5, 19, 17, 20740, 5145, 1391, 1071, 21, 5299, 1189, 20741, 1114, 5841, 1509, 1267, 6952, 7993, 9371, 7773, 5976, 20745, 7025, 7034, 7031, 7421, 7482, 7483, 7026, 20746, 7515, 7430, 504, 5736, 5893, 7436, 2]
+// Dependencies: [5, 19, 17, 20742, 5145, 1391, 1071, 21, 5299, 1189, 20743, 1114, 5841, 1509, 1267, 6952, 7993, 9371, 7773, 5976, 20747, 7025, 7034, 7031, 7421, 7482, 7483, 7026, 20748, 7515, 7430, 504, 5736, 5893, 7436, 2]
 // Exports: default
 
-// Module 20739 (VerificationModal)
+// Module 20741 (VerificationModal)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Link from "Link" /* 1509 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import PhoneVerificationStore from "PhoneVerificationStore" /* 20740 */;
+import PhoneVerificationStore from "PhoneVerificationStore" /* 20742 */;
 import UserRequiredActionStore from "UserRequiredActionStore" /* 5145 */;
 import UserStore from "UserStore" /* 1391 */;
 import Constants from "Constants" /* 1071 */;
@@ -50,7 +50,7 @@ function PhoneThenEmailInterstitial(navigation) {
   });
   const Button = navigation(5841).Button;
   intl3 = navigation(1114).intl;
-  return <EmptyState Illustration={navigation(20741).VerifyPhone} title={intl.string(navigation(1114).t.KLnLIP)} body={intl2.string(navigation(1114).t.XGbCq3)}>{null}</EmptyState>;
+  return <EmptyState Illustration={navigation(20743).VerifyPhone} title={intl.string(navigation(1114).t.KLnLIP)} body={intl2.string(navigation(1114).t.XGbCq3)}>{null}</EmptyState>;
 }
 const View = react_native.View;
 ({ UserRequiredActions: c9, VerificationModalScenes: c10 } = Constants);
@@ -267,7 +267,7 @@ export default function VerificationModal() {
                       const obj2 = { value, done: true };
                       return obj2;
                     } else {
-                      return { value: "JSON", done: "+95" };
+                      return { value: "JSON", done: null };
                     }
                   } else {
                     let c4;
@@ -353,7 +353,7 @@ export default function VerificationModal() {
                       const obj3 = { value, done: true };
                       return obj3;
                     } else {
-                      return { value: "JSON", done: "+95" };
+                      return { value: "JSON", done: null };
                     }
                   } else {
                     try {
@@ -388,7 +388,7 @@ export default function VerificationModal() {
                           closure_0.push(constants2.OVERVIEW);
                         }
                         c2 = 3;
-                        return { value: "JSON", done: "+95" };
+                        return { value: "JSON", done: null };
                       }
                     } catch (tmp14) {
                       c2 = 3;

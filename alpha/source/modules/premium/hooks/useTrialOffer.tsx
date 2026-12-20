@@ -1,7 +1,7 @@
 // Module ID: 6122
 // Function ID: 6123
 // Name: useTrialOffer
-// Dependencies: [32, 19, 1391, 6123, 1071, 504, 2182, 5146, 2]
+// Dependencies: [32, 19, 1391, 6123, 1071, 504, 2182, 5147, 2]
 // Exports: useTrialOffer
 
 // Module 6122 (useTrialOffer)
@@ -58,7 +58,7 @@ export function useTrialOffer(arg0) {
   }
   const items2 = [null != arg0 && tmp6[0] === arg0, stateFromStores];
   const effect = obj3.useEffect(function() {
-    const f142648 = () => {
+    const f142679 = () => {
       if (stateFromStores.hasExpired) {
         closure_2(stateFromStores.trialId);
       } else if (null != stateFromStores) {
@@ -72,7 +72,7 @@ export function useTrialOffer(arg0) {
         const obj = timeout;
         if (timeout != null) {
           const _Math = Math;
-          obj.start(Math.min(num, MAX_TIMEOUT_MS), f142648);
+          obj.start(Math.min(num, MAX_TIMEOUT_MS), f142679);
         }
       }
     };
@@ -92,7 +92,7 @@ export function useTrialOffer(arg0) {
               num = time - Date.now();
             }
             let _Math = Math;
-            timeout.start(Math.min(num, MAX_TIMEOUT_MS), f142648);
+            timeout.start(Math.min(num, MAX_TIMEOUT_MS), f142679);
           }
           return () => timeout.stop();
         }

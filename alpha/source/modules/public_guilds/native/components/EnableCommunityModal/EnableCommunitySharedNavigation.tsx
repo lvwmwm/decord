@@ -1,12 +1,12 @@
-// Module ID: 21046
-// Function ID: 21047
+// Module ID: 21048
+// Function ID: 21049
 // Name: EnableCommunitySharedNavigation
-// Dependencies: [19, 17, 9329, 1071, 21, 5299, 504, 1508, 5810, 5820, 21044, 7476, 7692, 5841, 1114, 2]
+// Dependencies: [19, 17, 9329, 1071, 21, 5299, 504, 1508, 5810, 5820, 21046, 7476, 7692, 5841, 1114, 2]
 // Exports: EnableCommunityModalScreen
 
-// Module 21046 (EnableCommunitySharedNavigation)
+// Module 21048 (EnableCommunitySharedNavigation)
 import Constants from "Constants" /* 1071 */;
-import EnableCommunityModalActionCreatorsDefault from "EnableCommunityModalActionCreators" /* 21044 */;
+import EnableCommunityModalActionCreatorsDefault from "EnableCommunityModalActionCreators" /* 21046 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import GuildSettingsStore from "GuildSettingsStore" /* 9329 */;

@@ -1,10 +1,10 @@
-// Module ID: 12625
-// Function ID: 12626
+// Module ID: 12627
+// Function ID: 12628
 // Name: openGameOrganizationJoinOutcomeModal
-// Dependencies: [11852, 5875, 12626, 2127, 2]
+// Dependencies: [11852, 5875, 12628, 2127, 2]
 // Exports: default
 
-// Module 12625 (openGameOrganizationJoinOutcomeModal)
+// Module 12627 (openGameOrganizationJoinOutcomeModal)
 import asyncRequire from "asyncRequire" /* 2127 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5875 */;
 import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11852 */;
@@ -16,5 +16,5 @@ const result = size.fileFinishedImporting("modules/game_organization_invites/nat
 export default function openGameOrganizationJoinOutcomeModal(code, result) {
   const obj = ModalActionCreatorsDefault;
   const obj2 = { code, result };
-  obj.pushLazy(asyncRequire(12626, dependencyMap.paths), obj2, closure_3);
+  obj.pushLazy(asyncRequire(12628, dependencyMap.paths), obj2, closure_3);
 };

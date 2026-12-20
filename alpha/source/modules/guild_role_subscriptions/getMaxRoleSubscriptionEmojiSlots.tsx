@@ -1,10 +1,10 @@
-// Module ID: 21206
-// Function ID: 21207
+// Module ID: 21208
+// Function ID: 21209
 // Name: getMaxRoleSubscriptionEmojiSlots
 // Dependencies: [2]
 // Exports: default
 
-// Module 21206 (getMaxRoleSubscriptionEmojiSlots)
+// Module 21208 (getMaxRoleSubscriptionEmojiSlots)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_role_subscriptions/getMaxRoleSubscriptionEmojiSlots.tsx");

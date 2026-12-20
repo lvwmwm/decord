@@ -1,14 +1,14 @@
 // Module ID: 7847
 // Function ID: 7848
 // Name: GuildSubscriptionsStore
-// Dependencies: [32, 5725, 5232, 7848, 502, 7871, 8378, 5151, 6166, 5212, 5163, 5495, 5241, 5203, 5669, 1071, 15434, 572, 5171, 12, 504, 2]
+// Dependencies: [32, 5725, 5232, 7848, 502, 7871, 8378, 5151, 6166, 5212, 5163, 5495, 5241, 5203, 5669, 1071, 15437, 572, 5171, 12, 504, 2]
 
 // Module 7847 (GuildSubscriptionsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import PseudoGuildLookup from "PseudoGuildLookup" /* 5171 */;
 import ChannelMemberStore from "ChannelMemberStore" /* 7871 */;
-import GuildSubscriptionsDefault from "GuildSubscriptions" /* 15434 */;
+import GuildSubscriptionsDefault from "GuildSubscriptions" /* 15437 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import ExperimentStore from "ExperimentStore" /* 5725 */;
 import LurkingStore from "LurkingStore" /* 5232 */;

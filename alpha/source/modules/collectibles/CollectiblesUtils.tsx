@@ -31,7 +31,7 @@ let c10;
 let c9;
 let metroImportAll;
 let unpackModuleId;
-const f96434 = (arr, type) => {
+const f96449 = (arr, type) => {
   let closure_0 = type;
   if (null != type) {
     const tmp = _require;
@@ -102,7 +102,7 @@ function getItemRecordsFromCategories(arr, PROFILE_EFFECT) {
   items = [...arr.values()];
   const flatMapResult = obj.flatMap(items, "products");
   obj2 = _mod12;
-  const uniqByResult = obj2.uniqBy(flatMapResult.reduce(f96434, []), "storeListingId");
+  const uniqByResult = obj2.uniqBy(flatMapResult.reduce(f96449, []), "storeListingId");
   if (PROFILE_EFFECT === CollectiblesItemType.CollectiblesItemType.AVATAR_DECORATION) {
     let tmpResult = _mod12;
     const flatMapResult1 = tmpResult.flatMap(uniqByResult, "items");
@@ -541,7 +541,7 @@ export function isFreeCollectiblesProduct(product) {
   return 0 === amount;
 }
 export function extendVariantsProducts(items) {
-  return items.reduce(f96434, []);
+  return items.reduce(f96449, []);
 }
 export function getProductsFromCategories(arr, arg1) {
   items = [...arr.values()];
@@ -551,7 +551,7 @@ export function getProductsFromCategories(arr, arg1) {
   const uniqBy = _mod12.uniqBy;
   _mod12;
   if (arg1) {
-    reduced = flatMapResult.reduce(f96434, []);
+    reduced = flatMapResult.reduce(f96449, []);
   }
   return uniqBy(reduced, "storeListingId");
 }

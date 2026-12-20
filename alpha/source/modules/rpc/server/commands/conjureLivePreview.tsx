@@ -1,14 +1,14 @@
-// Module ID: 16782
-// Function ID: 16783
+// Module ID: 16785
+// Function ID: 16786
 // Name: conjureLivePreview
-// Dependencies: [5985, 1071, 16722, 16715, 10938, 2]
+// Dependencies: [5985, 1071, 16725, 16718, 10938, 2]
 
-// Module 16782 (conjureLivePreview)
+// Module 16785 (conjureLivePreview)
 import Constants2 from "Constants" /* 1071 */;
 import conjureLiveRelaunch from "conjureLiveRelaunch" /* 10938 */;
-import validateConjureAppFrameDefault from "validateConjureAppFrame" /* 16715 */;
+import validateConjureAppFrameDefault from "validateConjureAppFrame" /* 16718 */;
 import Constants from "Constants" /* 5985 */;
-import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16722 */;
+import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16725 */;
 import size from "module_2" /* 2 */;
 
 let RPC_AUTHENTICATED_SCOPE;

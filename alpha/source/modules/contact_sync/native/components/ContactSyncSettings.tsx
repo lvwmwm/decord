@@ -1,18 +1,18 @@
-// Module ID: 17224
-// Function ID: 17225
+// Module ID: 17227
+// Function ID: 17228
 // Name: ContactSyncSettings
-// Dependencies: [5, 19, 1391, 13956, 1071, 21, 13957, 6018, 1114, 13961, 1259, 13953, 504, 5127, 1409, 8320, 5875, 17225, 2127, 2]
+// Dependencies: [5, 19, 1391, 13957, 1071, 21, 13958, 6018, 1114, 13962, 1259, 13954, 504, 5127, 1409, 8320, 5875, 17228, 2127, 2]
 // Exports: default, handleSyncContacts
 
-// Module 17224 (ContactSyncSettings)
+// Module 17227 (ContactSyncSettings)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 13953 */;
-import ContactSyncUtils from "ContactSyncUtils" /* 13957 */;
-import ContactSyncActionCreatorsDefault from "ContactSyncActionCreators" /* 13961 */;
+import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 13954 */;
+import ContactSyncUtils from "ContactSyncUtils" /* 13958 */;
+import ContactSyncActionCreatorsDefault from "ContactSyncActionCreators" /* 13962 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1391 */;
-import ContactSyncPersistedStore from "ContactSyncPersistedStore" /* 13956 */;
+import ContactSyncPersistedStore from "ContactSyncPersistedStore" /* 13957 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -47,7 +47,7 @@ let obj = function _syncContacts() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c6;
@@ -127,7 +127,7 @@ let obj = function _syncContacts() {
           c6 = 0;
         }
         c8 = 3;
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       } catch (tmp22) {
         closure_5 = tmp22;
         if (0 === c6) {
@@ -160,7 +160,7 @@ obj = function _updateFriendSync() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c6;
@@ -223,7 +223,7 @@ obj = function _updateFriendSync() {
           c6 = 0;
         }
         c8 = 3;
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       } catch (tmp22) {
         let closure_5 = tmp22;
         if (0 === c6) {
@@ -265,7 +265,7 @@ export default function ContactSyncSettings() {
   let obj9;
   const tmp = contactSyncAccount;
   const tmp2 = dependencyMap;
-  obj = contactSyncAccount(13957);
+  obj = contactSyncAccount(13958);
   contactSyncAccount = obj.useContactSyncAccount();
   let obj2 = contactSyncAccount(504);
   const items = [UserStore];
@@ -278,7 +278,7 @@ export default function ContactSyncSettings() {
   if (stateFromStores != null) {
     isStaffResult = stateFromStores.isStaff();
   }
-  const tmpResult = tmp(13957);
+  const tmpResult = tmp(13958);
   const isContactSyncEnabledResult = tmpResult.isContactSyncEnabled(contactSyncAccount);
   const FriendDiscoverySettings = tmp(5127).FriendDiscoverySettings;
   const setting = FriendDiscoverySettings.useSetting();
@@ -293,7 +293,7 @@ export default function ContactSyncSettings() {
   let tmp10Result = null;
   if (isStaffResult) {
     const obj4 = { children: items1 };
-    const obj5 = { label: "STAFF ONLY - Find your friends deletion", value: true, onValueChange: tmp(13957).adminDeleteContactSync };
+    const obj5 = { label: "STAFF ONLY - Find your friends deletion", value: true, onValueChange: tmp(13958).adminDeleteContactSync };
     const FormSwitchRow = tmp(8320).FormSwitchRow;
     items1 = [closure_10(FormSwitchRow, obj5), closure_10(tmp(8320).FormDivider, {})];
     tmp10Result = tmp10(tmp11, obj4);
@@ -344,7 +344,7 @@ export default function ContactSyncSettings() {
   const FormHint = tmp(8320).FormHint;
   const intl4 = tmp(1114).intl;
   format = intl4.format;
-  obj12 = { onClick: tmp(13957).handleOpenLearnMoreLink };
+  obj12 = { onClick: tmp(13958).handleOpenLearnMoreLink };
   BoR0dO = tmp(1114).t.BoR0dO;
   items4[1] = closure_10(FormHint, obj11);
   const obj13 = { children: intl5.string(tmp(1114).t.cW1nr9) };

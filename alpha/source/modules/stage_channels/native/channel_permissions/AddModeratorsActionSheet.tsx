@@ -1,10 +1,10 @@
-// Module ID: 20027
-// Function ID: 20028
+// Module ID: 20029
+// Function ID: 20030
 // Name: AddModeratorsActionSheet
 // Dependencies: [5, 32, 19, 17, 5163, 8086, 21, 5299, 575, 504, 5924, 6145, 2125, 9283, 6017, 5736, 7720, 7719, 1114, 5841, 9325, 5158, 2]
 // Exports: default
 
-// Module 20027 (AddModeratorsActionSheet)
+// Module 20029 (AddModeratorsActionSheet)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -52,7 +52,7 @@ export default function AddModeratorsActionSheet(channel) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -116,7 +116,7 @@ export default function AddModeratorsActionSheet(channel) {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp16) {
           closure_2 = tmp16;

@@ -1,10 +1,10 @@
-// Module ID: 20434
-// Function ID: 20435
+// Module ID: 20436
+// Function ID: 20437
 // Name: getConsoleConnectingText
 // Dependencies: [1071, 1114, 2]
 // Exports: getConsoleConnectingText
 
-// Module 20434 (getConsoleConnectingText)
+// Module 20436 (getConsoleConnectingText)
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1114 */;
 import size from "module_2" /* 2 */;

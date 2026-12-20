@@ -1,10 +1,10 @@
-// Module ID: 17456
-// Function ID: 17457
+// Module ID: 17459
+// Function ID: 17460
 // Name: BountiesModalEndedCtaButtons
-// Dependencies: [21, 5299, 575, 9953, 1661, 5853, 6763, 17450, 5841, 9955, 6180, 6178, 9829, 1114, 2]
+// Dependencies: [21, 5299, 575, 9953, 1661, 5853, 6763, 17453, 5841, 9955, 6180, 6178, 9829, 1114, 2]
 // Exports: default
 
-// Module 17456 (BountiesModalEndedCtaButtons)
+// Module 17459 (BountiesModalEndedCtaButtons)
 import nativeDefault from "native" /* 575 */;
 import _modDef1661 from "module_1661" /* 1661 */;
 import QuestContent from "QuestContent" /* 6178 */;
@@ -79,7 +79,7 @@ export default function BountiesModalEndedCtaButtons(bounty) {
   BountiesModalEndedCtaButtonsTsx1.__workletHash = 17030874897727;
   BountiesModalEndedCtaButtonsTsx1.__initData = tmp5;
   const animatedStyle = useAnimatedStyle(BountiesModalEndedCtaButtonsTsx1);
-  bounty(17450);
+  bounty(17453);
   if (visible) {
     let obj2 = { style: items2, children: items3 };
     items2 = [tmp.container, animatedStyle];

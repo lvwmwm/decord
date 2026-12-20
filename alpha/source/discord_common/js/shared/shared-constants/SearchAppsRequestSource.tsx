@@ -1,9 +1,9 @@
-// Module ID: 13359
-// Function ID: 13360
+// Module ID: 13360
+// Function ID: 13361
 // Name: SearchAppsRequestSource
 // Dependencies: [2]
 
-// Module 13359 (SearchAppsRequestSource)
+// Module 13360 (SearchAppsRequestSource)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/SearchAppsRequestSource.tsx");

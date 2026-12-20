@@ -1,10 +1,10 @@
-// Module ID: 18072
-// Function ID: 18073
+// Module ID: 18075
+// Function ID: 18076
 // Name: UserSettingsStartupTimings
-// Dependencies: [5, 32, 19, 17, 1364, 1071, 21, 5299, 575, 5827, 9909, 1636, 11295, 504, 9, 9836, 9090, 7694, 5826, 7015, 6923, 1365, 6924, 12705, 2]
+// Dependencies: [5, 32, 19, 17, 1364, 1071, 21, 5299, 575, 5827, 9909, 1636, 11295, 504, 9, 9836, 9090, 7694, 5826, 7015, 6923, 1365, 6924, 12706, 2]
 // Exports: default
 
-// Module 18072 (UserSettingsStartupTimings)
+// Module 18075 (UserSettingsStartupTimings)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -14,7 +14,7 @@ import TableCheckboxRow from "TableCheckboxRow" /* 6923 */;
 import TableRow4 from "TableRow" /* 6924 */;
 import TableRowGroup6 from "TableRowGroup" /* 7015 */;
 import serializeAppStartLogsDefault from "serializeAppStartLogs" /* 11295 */;
-import ShareIcon from "ShareIcon" /* 12705 */;
+import ShareIcon from "ShareIcon" /* 12706 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -109,7 +109,7 @@ export default function UserSettingsStartupTimings() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -147,7 +147,7 @@ export default function UserSettingsStartupTimings() {
           const obj = tmp(c2[16]);
           obj.showShareActionSheet(obj7, "Startup Timing");
           c3 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp16) {
         c3 = 3;

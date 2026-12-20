@@ -1,10 +1,10 @@
-// Module ID: 18879
-// Function ID: 18880
+// Module ID: 18882
+// Function ID: 18883
 // Name: useGameClaimCoachmark
-// Dependencies: [5231, 1071, 18880, 504, 18796, 2]
+// Dependencies: [5231, 1071, 18883, 504, 18799, 2]
 // Exports: useCanShowGameClaimCoachmark
 
-// Module 18879 (useGameClaimCoachmark)
+// Module 18882 (useGameClaimCoachmark)
 import Constants from "Constants" /* 1071 */;
 import PermissionStore from "PermissionStore" /* 5231 */;
 import size from "module_2" /* 2 */;
@@ -30,7 +30,7 @@ export function useCanShowGameClaimCoachmark(id) {
       return PermissionStore.canWithPartialContext(Permissions.ADMINISTRATOR, obj);
     }, items1);
   }
-  const tmpResult = tmp(18796);
+  const tmpResult = tmp(18799);
   if (gameClaimCoachmarkEnabled) {
     gameClaimCoachmarkEnabled = tmpResult.useHasUnclaimedGames(id, gameClaimCoachmarkEnabled);
   }

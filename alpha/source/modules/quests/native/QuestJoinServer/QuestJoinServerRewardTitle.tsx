@@ -1,10 +1,10 @@
-// Module ID: 17613
-// Function ID: 17614
+// Module ID: 17616
+// Function ID: 17617
 // Name: QuestJoinServerRewardTitle
 // Dependencies: [32, 19, 17, 1391, 21, 5299, 575, 5827, 504, 5848, 9933, 8841, 1114, 2]
 // Exports: default
 
-// Module 17613 (QuestJoinServerRewardTitle)
+// Module 17616 (QuestJoinServerRewardTitle)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;

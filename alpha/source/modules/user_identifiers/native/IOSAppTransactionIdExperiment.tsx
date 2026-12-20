@@ -1,10 +1,10 @@
-// Module ID: 20641
-// Function ID: 20642
+// Module ID: 20643
+// Function ID: 20644
 // Name: IOSAppTransactionIdExperiment
 // Dependencies: [1455, 2]
 // Exports: isIOSAppTransactionIdTrackingEnabled
 
-// Module 20641 (IOSAppTransactionIdExperiment)
+// Module 20643 (IOSAppTransactionIdExperiment)
 import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 

@@ -1,7 +1,7 @@
 // Module ID: 11343
 // Function ID: 11344
 // Name: ForumComposer
-// Dependencies: [5, 32, 19, 17, 5300, 1194, 8349, 5212, 5231, 5203, 10063, 8356, 1391, 1071, 5157, 5148, 1230, 1113, 1082, 21, 5299, 575, 7734, 504, 5306, 5895, 10061, 5924, 9197, 8722, 11344, 5499, 7420, 1661, 8374, 5867, 6130, 12, 9200, 8344, 11349, 11360, 5735, 1114, 11361, 11363, 1382, 11364, 11365, 11368, 5135, 11369, 2127, 11370, 11371, 8320, 1189, 9289, 1634, 1506, 7389, 5879, 11374, 5827, 11375, 11536, 11744, 11745, 8947, 11746, 11750, 7993, 11797, 6879, 11758, 8348, 5736, 11799, 9605, 5841, 6863, 2]
+// Dependencies: [5, 32, 19, 17, 5300, 1194, 8349, 5212, 5231, 5203, 10063, 8356, 1391, 1071, 5157, 5146, 1230, 1113, 1082, 21, 5299, 575, 7734, 504, 5306, 5895, 10061, 5924, 9197, 8722, 11344, 5499, 7420, 1661, 8374, 5867, 6130, 12, 9200, 8344, 11349, 11360, 5735, 1114, 11361, 11363, 1382, 11364, 11365, 11368, 5135, 11369, 2127, 11370, 11371, 8320, 1189, 9289, 1634, 1506, 7389, 5879, 11374, 5827, 11375, 11536, 11744, 11745, 8947, 11746, 11750, 7993, 11797, 6879, 11758, 8348, 5736, 11799, 9605, 5841, 6863, 2]
 // Exports: default
 
 // Module 11343 (ForumComposer)
@@ -14,7 +14,7 @@ import KeyboardUIStore from "KeyboardUIStore" /* 1506 */;
 import KeyboardTypes from "KeyboardTypes" /* 1634 */;
 import asyncRequire from "asyncRequire" /* 2127 */;
 import dismissible_content from "dismissible_content" /* 5135 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5148 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5146 */;
 import ChannelConstants from "ChannelConstants" /* 5157 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
 import transitionToChannel from "transitionToChannel" /* 5867 */;
@@ -635,7 +635,7 @@ export default function ForumComposer(parentChannel) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -670,7 +670,7 @@ export default function ForumComposer(parentChannel) {
               }
             }
             c3 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else {
           if (1 === tmp4) {

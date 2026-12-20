@@ -1,10 +1,10 @@
-// Module ID: 19243
-// Function ID: 19244
+// Module ID: 19246
+// Function ID: 19247
 // Name: GuildSettingsDiscoveryConstants
 // Dependencies: [1114, 2]
 // Exports: calculateLocaleOptions
 
-// Module 19243 (GuildSettingsDiscoveryConstants)
+// Module 19246 (GuildSettingsDiscoveryConstants)
 import intl2 from "intl" /* 1114 */;
 import size from "module_2" /* 2 */;
 

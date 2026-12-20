@@ -1,18 +1,18 @@
-// Module ID: 20674
-// Function ID: 20675
+// Module ID: 20676
+// Function ID: 20677
 // Name: NotificationReactivationActionSheet
-// Dependencies: [19, 13668, 1071, 21, 5299, 575, 1259, 13669, 5736, 10889, 6023, 20675, 1114, 6159, 5841, 2]
+// Dependencies: [19, 13669, 1071, 21, 5299, 575, 1259, 13670, 5736, 10889, 6023, 20677, 1114, 6159, 5841, 2]
 // Exports: default
 
-// Module 20674 (NotificationReactivationActionSheet)
+// Module 20676 (NotificationReactivationActionSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
 import FastImageDefault from "FastImage" /* 6023 */;
-import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13668 */;
-import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13669 */;
-import AssetRegistryDefault from "AssetRegistry" /* 20675 */;
+import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13669 */;
+import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13670 */;
+import AssetRegistryDefault from "AssetRegistry" /* 20677 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5299 */;
@@ -53,7 +53,7 @@ export default function NotificationReactivationActionSheet(location) {
   const callback1 = react.useCallback(() => {
     const SKIP_STEP = EventActionType.SKIP_STEP;
     const obj = AnalyticsUtilsDefault;
-    const obj2 = { action_type: SKIP_STEP, action_location: _location, permission_granted: "t" };
+    const obj2 = { action_type: SKIP_STEP, action_location: _location, permission_granted: "apply" };
     obj.track(AnalyticEvents.NOTIFICATION_PERMISSION_PREPROMPT_ACKED, obj2);
     const obj3 = ActionSheetActionCreatorsDefault;
     obj3.hideActionSheet();

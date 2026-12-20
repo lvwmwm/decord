@@ -1,9 +1,9 @@
-// Module ID: 20366
-// Function ID: 20367
+// Module ID: 20368
+// Function ID: 20369
 // Name: VoicePanelCardView
-// Dependencies: [32, 19, 17, 5479, 5495, 11954, 11952, 20268, 11957, 5493, 21, 20367, 1661, 10031, 1714, 11953, 504, 5818, 575, 11960, 13374, 5838, 11990, 11964, 11963, 6777, 5778, 20328, 20375, 12, 5308, 1114, 5332, 2]
+// Dependencies: [32, 19, 17, 5479, 5495, 11954, 11952, 20270, 11957, 5493, 21, 20369, 1661, 10031, 1714, 11953, 504, 5818, 575, 11960, 13375, 5838, 11990, 11964, 11963, 6777, 5778, 20330, 20377, 12, 5308, 1114, 5332, 2]
 
-// Module 20366 (VoicePanelCardView)
+// Module 20368 (VoicePanelCardView)
 import _modDef12 from "module_12" /* 12 */;
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
@@ -13,8 +13,8 @@ import CallConstants from "CallConstants" /* 5493 */;
 import react2 from "react" /* 5778 */;
 import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11952 */;
 import VoicePanelCardConstants from "VoicePanelCardConstants" /* 11957 */;
-import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 20268 */;
-import VoicePanelCardDefault from "VoicePanelCard" /* 20367 */;
+import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 20270 */;
+import VoicePanelCardDefault from "VoicePanelCard" /* 20369 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

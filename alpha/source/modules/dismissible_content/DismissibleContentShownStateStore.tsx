@@ -1,7 +1,7 @@
 // Module ID: 5143
 // Function ID: 5144
 // Name: DismissibleContentShownStateStore
-// Dependencies: [5, 5144, 5145, 5138, 1071, 559, 1261, 5139, 1288, 5146, 1266, 504, 5147, 572, 2]
+// Dependencies: [5, 32, 5144, 5145, 5138, 5146, 1071, 559, 1261, 5139, 1288, 5147, 1266, 504, 5148, 572, 2]
 // Exports: addCandidateContent, default, getCurrentFatigableWinner, getCurrentlyShownCounts, getLastShownDismissibleContent, isAnyContentShown, isContentShown, isPostConnectionOpen, isStateInCooldown, removeCandidateContent, reset, resetFatigueCooldown, useIsAnyContentShown, useIsContentShown
 
 // Module 5143 (DismissibleContentShownStateStore)
@@ -10,9 +10,11 @@ import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import react_native from "react-native" /* 1266 */;
 import DismissibleContentFatigueConfig from "DismissibleContentFatigueConfig" /* 5139 */;
-import Timers from "Timers" /* 5146 */;
-import isActionRequiredDefault from "isActionRequired" /* 5147 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5146 */;
+import Timers from "Timers" /* 5147 */;
+import isActionRequiredDefault from "isActionRequired" /* 5148 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
+import _slicedToArray from "_slicedToArray" /* 32 */;
 import LoginRequiredActionStore from "LoginRequiredActionStore" /* 5144 */;
 import UserRequiredActionStore from "UserRequiredActionStore" /* 5145 */;
 import DismissibleContentFrameworkStore from "DismissibleContentFrameworkStore" /* 5138 */;
@@ -23,18 +25,19 @@ import size from "module_2" /* 2 */;
 const require = globalThis.__r;
 let body, closure_3, closure_4, context, dependencyMap;
 
-let metroImportAll;
-let metroImportDefault;
-const f90410 = (item) => {
+let c10;
+let c9;
+const f90425 = (item) => {
   content = undefined;
   if (content != null) {
     content = content.content;
   }
   return item !== content;
 };
-const f90412 = () => {
+const f90427 = () => {
   state.setState(() => {
-    obj = { candidates: new Map(), shownFatigableCandidate: null, prevFatigableCandidate: null, recentlyShown: [], currentlyShown: new Set(), currentlyShownGroup: new Set(), lastWinnerTime: 0, postConnectionOpen: true };
+    obj = { candidates: new Map(), deferredExclusiveCandidates: new Map(), shownFatigableCandidate: null, prevFatigableCandidate: null, recentlyShown: [], currentlyShown: new Set(), currentlyShownGroup: new Set(), lastWinnerTime: 0, postConnectionOpen: true };
+    new Map();
     new Map();
     new Set();
     new Set();
@@ -132,7 +135,7 @@ let obj = function _arbitrateCandidates() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -149,7 +152,7 @@ let obj = function _arbitrateCandidates() {
               body = undefined;
               found = context.filter(require("DismissibleContentFatigueConfig").isServerArbitrated);
               const tmp28 = addWeightsToClientCandidates(context.filter((item) => {
-                obj = context(candidates[7]);
+                obj = context(candidates[9]);
                 return !obj.isServerArbitrated(item);
               }));
               candidates = tmp28;
@@ -166,7 +169,7 @@ let obj = function _arbitrateCandidates() {
                   return { value: { context, candidates: tmp28, outcome: "server-backoff" }, done: true };
                 } else {
                   c4 = 1;
-                  HTTP = tmp26(tmp27[8]).HTTP;
+                  HTTP = tmp26(tmp27[10]).HTTP;
                   const request = { url: constants.DISMISSIBLE_CONTENT_ARBITRATE, body: obj8, oldFormErrors: true, rejectWithError: true };
                   const post = HTTP.post;
                   c3 = 2;
@@ -214,126 +217,129 @@ let obj = function _arbitrateCandidates() {
   return obj(...arguments);
 };
 function withUpdateWinner(candidates, arg1) {
-  let items;
-  let items2;
+  let items1;
   let items3;
-  let obj8;
-  if (0 === candidates.candidates.size) {
-    return { state: candidates, arbitration: { type: "settled" } };
-  } else {
-    let tmp14;
-    let tmp23;
-    const _Date2 = Date;
-    const self3 = this;
-    let self2 = this;
-    let hasItem = null != candidates.prevFatigableCandidate;
-    const date = new Date();
-    const diff = date.getTime() - candidates.lastWinnerTime;
-    if (hasItem) {
-      candidates = candidates.candidates;
-      hasItem = candidates.has(candidates.prevFatigableCandidate.content);
-    }
-    if (hasItem) {
-      hasItem = null == candidates.shownFatigableCandidate;
-    }
-    if (hasItem) {
-      if (diff <= 300000) {
-        obj = { state: null, arbitration: null };
-        if (batchInvocationManager.isInvoking()) {
-          let obj4;
-          obj.state = candidates;
-          if (null != arg1) {
-            const obj3 = { type: "request", candidates: items };
-            items = [arg1];
-            obj4 = obj3;
+  let items4;
+  let obj7;
+  if (0 !== candidates.candidates.size) {
+    const items = [];
+    HermesBuiltin.arraySpread(items, candidates.currentlyShown, 0);
+    if (!items.some(DismissibleContentFatigueConfig.isExclusiveBypassFatigue)) {
+      let tmp19;
+      let tmp28;
+      const _Date = Date;
+      const self = this;
+      let self2 = this;
+      let hasItem = null != candidates.prevFatigableCandidate;
+      const date = new Date();
+      const diff = date.getTime() - candidates.lastWinnerTime;
+      if (hasItem) {
+        candidates = candidates.candidates;
+        hasItem = candidates.has(candidates.prevFatigableCandidate.content);
+      }
+      if (hasItem) {
+        hasItem = null == candidates.shownFatigableCandidate;
+      }
+      if (hasItem) {
+        if (diff <= 300000) {
+          obj = { state: null, arbitration: null };
+          if (batchInvocationManager.isInvoking()) {
+            let obj3;
+            obj.state = candidates;
+            if (null != arg1) {
+              const obj2 = { type: "request", candidates: items1 };
+              items1 = [arg1];
+              obj3 = obj2;
+            } else {
+              obj3 = { type: "unchanged" };
+            }
+            obj.arbitration = obj3;
+            tmp19 = obj;
           } else {
-            obj4 = { type: "unchanged" };
+            let value;
+            if (null != candidates.prevFatigableCandidate) {
+              const candidates2 = candidates.candidates;
+              value = candidates2.get(candidates.prevFatigableCandidate.content);
+            }
+            const candidates3 = candidates.candidates;
+            const items2 = [];
+            HermesBuiltin.arraySpread(items2, candidates3.keys(), 0);
+            const shownFatigableCandidate = candidates.shownFatigableCandidate;
+            const found = items2.filter(f90425);
+            const tmp14 = withContent;
+            if (null != shownFatigableCandidate) {
+              if (null != shownFatigableCandidate.content) {
+                const currentlyShown = candidates.currentlyShown;
+                currentlyShown.delete(shownFatigableCandidate.content);
+              }
+              if (null != shownFatigableCandidate.groupName) {
+                const currentlyShownGroup = candidates.currentlyShownGroup;
+                currentlyShownGroup.delete(shownFatigableCandidate.groupName);
+              }
+              const shownFatigableCandidate2 = candidates.shownFatigableCandidate;
+              let content;
+              if (shownFatigableCandidate2 != null) {
+                content = shownFatigableCandidate2.content;
+              }
+              if (content === shownFatigableCandidate.content) {
+                candidates.shownFatigableCandidate = null;
+              }
+            }
+            tmp14(candidates, value, found);
+            obj.state = candidates;
+            obj.arbitration = { type: "settled" };
+            tmp19 = obj;
           }
-          obj.arbitration = obj4;
-          tmp14 = obj;
+        }
+        return tmp19;
+      }
+      if (null != candidates.shownFatigableCandidate) {
+        let obj4;
+        if (diff <= 300000) {
+          obj4 = { state: candidates, arbitration: { type: "settled" } };
+        }
+        tmp19 = obj4;
+      }
+      if (batchInvocationManager.isPending()) {
+        const obj5 = { state: candidates, arbitration: obj7 };
+        if (null != arg1) {
+          const obj6 = { type: "request", candidates: items3 };
+          items3 = [arg1];
+          obj7 = obj6;
         } else {
-          let value;
-          if (null != candidates.prevFatigableCandidate) {
-            const candidates2 = candidates.candidates;
-            value = candidates2.get(candidates.prevFatigableCandidate.content);
+          obj7 = { type: "unchanged" };
+        }
+        tmp28 = obj5;
+      } else {
+        let flag = false;
+        if (!DismissibleContentFrameworkStore.upsellBackoffOverridden) {
+          const _Date2 = Date;
+          const self3 = this;
+          self2 = this;
+          let tmp25 = null == candidates.shownFatigableCandidate;
+          new Date();
+          if (tmp25) {
+            tmp25 = tmp24 - candidates.lastWinnerTime < 3600000;
           }
-          const candidates3 = candidates.candidates;
-          const items1 = [];
-          HermesBuiltin.arraySpread(items1, candidates3.keys(), 0);
-          const shownFatigableCandidate = candidates.shownFatigableCandidate;
-          const found = items1.filter(f90410);
-          const tmp9 = withContent;
-          if (null != shownFatigableCandidate) {
-            if (null != shownFatigableCandidate.content) {
-              const currentlyShown = candidates.currentlyShown;
-              currentlyShown.delete(shownFatigableCandidate.content);
-            }
-            if (null != shownFatigableCandidate.groupName) {
-              const currentlyShownGroup = candidates.currentlyShownGroup;
-              currentlyShownGroup.delete(shownFatigableCandidate.groupName);
-            }
-            const shownFatigableCandidate2 = candidates.shownFatigableCandidate;
-            let content;
-            if (shownFatigableCandidate2 != null) {
-              content = shownFatigableCandidate2.content;
-            }
-            if (content === shownFatigableCandidate.content) {
-              candidates.shownFatigableCandidate = null;
-            }
-          }
-          tmp9(candidates, value, found);
-          obj.state = candidates;
-          obj.arbitration = { type: "settled" };
-          tmp14 = obj;
+          flag = tmp25;
+        }
+        const obj8 = { state: candidates, arbitration: null };
+        if (flag) {
+          obj8.arbitration = { type: "unchanged" };
+          tmp28 = obj8;
+        } else {
+          const candidates4 = candidates.candidates;
+          const obj9 = { type: "request", candidates: items4 };
+          items4 = [];
+          HermesBuiltin.arraySpread(items4, candidates4.keys(), 0);
+          obj8.arbitration = obj9;
+          tmp28 = obj8;
         }
       }
-      return tmp14;
+      obj4 = tmp28;
     }
-    if (null != candidates.shownFatigableCandidate) {
-      let obj5;
-      if (diff <= 300000) {
-        obj5 = { state: candidates, arbitration: { type: "settled" } };
-      }
-      tmp14 = obj5;
-    }
-    if (batchInvocationManager.isPending()) {
-      const obj6 = { state: candidates, arbitration: obj8 };
-      if (null != arg1) {
-        const obj7 = { type: "request", candidates: items2 };
-        items2 = [arg1];
-        obj8 = obj7;
-      } else {
-        obj8 = { type: "unchanged" };
-      }
-      tmp23 = obj6;
-    } else {
-      let flag = false;
-      if (!DismissibleContentFrameworkStore.upsellBackoffOverridden) {
-        const _Date = Date;
-        const self = this;
-        self2 = this;
-        let tmp20 = null == candidates.shownFatigableCandidate;
-        new Date();
-        if (tmp20) {
-          tmp20 = tmp19 - candidates.lastWinnerTime < 3600000;
-        }
-        flag = tmp20;
-      }
-      const obj9 = { state: candidates, arbitration: null };
-      if (flag) {
-        obj9.arbitration = { type: "unchanged" };
-        tmp23 = obj9;
-      } else {
-        const candidates4 = candidates.candidates;
-        const obj10 = { type: "request", candidates: items3 };
-        items3 = [];
-        HermesBuiltin.arraySpread(items3, candidates4.keys(), 0);
-        obj9.arbitration = obj10;
-        tmp23 = obj9;
-      }
-    }
-    obj5 = tmp23;
   }
+  return { state: candidates, arbitration: { type: "settled" } };
 }
 function applyWinnerUpdateResult(c2, c3) {
   let flag = c3;
@@ -341,37 +347,37 @@ function applyWinnerUpdateResult(c2, c3) {
     flag = false;
   }
   if ("settled" === c2.arbitration.type) {
-    closure_10 = {};
-    c11 = null;
-    closure_9.succeed();
+    closure_12 = {};
+    c13 = null;
+    closure_11.succeed();
     batchInvocationManager.reset();
   } else if (flag) {
-    closure_9.succeed();
+    closure_11.succeed();
   }
   if ("request" === c2.arbitration.type) {
     const isPendingResult = batchInvocationManager.isPending();
-    const tmp8 = !isPendingResult && !obj2.isInvoking() && closure_9.fails >= 3;
+    const tmp8 = !isPendingResult && !obj2.isInvoking() && closure_11.fails >= 3;
     if (tmp8) {
-      closure_9.succeed();
+      closure_11.succeed();
     }
-    if (closure_10 === closure_10) {
+    if (closure_12 === closure_12) {
       if (!batchInvocationManager.isPending()) {
-        c11 = { epoch: tmp13, source: "candidate" };
+        c13 = { epoch: tmp13, source: "candidate" };
         obj = { epoch: tmp13, source: "candidate" };
       }
       const queueResult = batchInvocationManager.queue(tmp12);
-      queueResult.catch(metroImportAll);
+      queueResult.catch(authStore);
     }
   }
 }
 function invalidateArbitration() {
-  closure_10 = {};
-  c11 = null;
-  closure_9.succeed();
+  closure_12 = {};
+  c13 = null;
+  closure_11.succeed();
   batchInvocationManager.reset();
 }
 function isInCooldown() {
-  const state = closure_12.getState();
+  const state = closure_14.getState();
   let flag = false;
   if (!DismissibleContentFrameworkStore.upsellBackoffOverridden) {
     const _Date = Date;
@@ -386,34 +392,36 @@ function isInCooldown() {
   }
   return flag;
 }
-({ Endpoints: metroImportDefault, NOOP: metroImportAll } = Constants);
+let closure_8 = DismissibleContentConstants.DismissibleContentGroupName;
+({ Endpoints: c9, NOOP: c10 } = Constants);
 const tmp4 = new BackoffDefault(1000, 60000);
-let closure_9 = tmp4;
-let closure_10 = {};
-let c11 = null;
-let closure_12 = module_1261.createWithEqualityFn(function initState() {
-  obj = { candidates: new Map(), shownFatigableCandidate: null, prevFatigableCandidate: null, recentlyShown: [], currentlyShown: new Set(), currentlyShownGroup: new Set(), lastWinnerTime: 0, postConnectionOpen: false };
+let closure_11 = tmp4;
+let closure_12 = {};
+let c13 = null;
+let closure_14 = module_1261.createWithEqualityFn(function initState() {
+  obj = { candidates: new Map(), deferredExclusiveCandidates: new Map(), shownFatigableCandidate: null, prevFatigableCandidate: null, recentlyShown: [], currentlyShown: new Set(), currentlyShownGroup: new Set(), lastWinnerTime: 0, postConnectionOpen: false };
+  new Map();
   new Map();
   new Set();
   new Set();
   return obj;
 });
-let closure_13 = false;
+let closure_15 = false;
 const BatchInvocationManager = Timers.BatchInvocationManager;
 let _require = _asyncToGenerator(async (arg0, value) => {
   let tmp;
   function arbitrateCandidates() {
-    return closure_1_15(...arguments);
+    return closure_1_17(...arguments);
   }
   function applyArbitrateCandidatesResult(outcome) {
     const tmp = "client-only" !== outcome.outcome && "server-success" !== outcome.outcome;
     if (!tmp) {
-      closure_9.succeed();
+      closure_11.succeed();
     }
     if ("server-failure" === outcome.outcome) {
       state = state.getState();
       let flag = false;
-      if (!closure_6.upsellBackoffOverridden) {
+      if (!closure_7.upsellBackoffOverridden) {
         const _Date = Date;
         const self = this;
         const self2 = this;
@@ -424,7 +432,7 @@ let _require = _asyncToGenerator(async (arg0, value) => {
         }
         flag = tmp9;
       }
-      obj = closure_9;
+      obj = closure_11;
       if (flag) {
         obj.succeed();
       } else if (obj.fails >= 3) {
@@ -435,12 +443,12 @@ let _require = _asyncToGenerator(async (arg0, value) => {
           const items = [...candidates.keys()];
           let epoch = outcome.context.epoch;
           if (epoch === undefined) {
-            epoch = closure_2_10;
+            epoch = closure_2_12;
           }
-          if (epoch === closure_2_10) {
+          if (epoch === closure_2_12) {
             obj = pending;
             const queueResult = obj.queue(items);
-            queueResult.catch(closure_2_8);
+            queueResult.catch(closure_2_10);
           }
         });
       }
@@ -457,7 +465,7 @@ let _require = _asyncToGenerator(async (arg0, value) => {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -479,18 +487,18 @@ let _require = _asyncToGenerator(async (arg0, value) => {
           closure_1 = tmp;
           closure_0 = undefined;
           c1 = undefined;
-          c11 = null;
-          if (null != c11) {
-            if (c11.epoch === closure_1_10) {
+          c13 = null;
+          if (null != c13) {
+            if (c13.epoch === closure_1_12) {
               const str = "retry";
-              if ("retry" === c11.source) {
+              if ("retry" === c13.source) {
                 if (isInCooldown()) {
-                  const succeedResult = closure_1_9.succeed();
+                  const succeedResult = closure_1_11.succeed();
                 }
               }
               c3 = 1;
               c4 = 1;
-              const obj4 = { value: arbitrateCandidates(tmp35, c11), done: false };
+              const obj4 = { value: arbitrateCandidates(tmp35, c13), done: false };
               return obj4;
             }
           }
@@ -504,12 +512,11 @@ let _require = _asyncToGenerator(async (arg0, value) => {
         return obj5;
       } else {
         closure_0 = value;
-        if (closure_0.context.epoch === closure_1_10) {
+        if (closure_0.context.epoch === closure_1_12) {
           if ("retry" === closure_0.context.source) {
-            let tmp5 = closure_2;
             let tmp6 = isInCooldown;
             if (isInCooldown()) {
-              const succeedResult1 = closure_1_9.succeed();
+              const succeedResult1 = closure_1_11.succeed();
             }
           }
           let tmp7 = closure_1;
@@ -517,10 +524,9 @@ let _require = _asyncToGenerator(async (arg0, value) => {
           let tmp10 = applyArbitrateCandidatesResult(closure_0);
           let flag = false;
           c1 = false;
-          let tmp11 = closure_0;
-          obj = closure_0(closure_2[10]);
+          obj = closure_0(closure_2[12]);
           obj.batchUpdates(() => {
-            state.setState((candidates) => {
+            state.setState(function(candidates) {
               function nextFatigableContent(prevFatigableCandidate, candidates) {
                 const found = candidates.filter((weight) => {
                   candidates = prevFatigableCandidate.candidates;
@@ -566,45 +572,67 @@ let _require = _asyncToGenerator(async (arg0, value) => {
                   }
                 }
               }
-              obj = { candidates: new Map(candidates.candidates), currentlyShown: new Set(candidates.currentlyShown), currentlyShownGroup: new Set(candidates.currentlyShownGroup) };
+              obj = { candidates: new Map(candidates.candidates), deferredExclusiveCandidates: new Map(candidates.deferredExclusiveCandidates), currentlyShown: new Set(candidates.currentlyShown), currentlyShownGroup: new Set(candidates.currentlyShownGroup) };
               const merged = Object.assign(candidates);
               new Map(candidates.candidates);
+              new Map(candidates.deferredExclusiveCandidates);
+              const self = this;
               new Set(candidates.currentlyShown);
+              const items = [...obj.currentlyShown];
+              let tmp6 = closure_2_0;
+              let tmp7 = closure_2_2;
               new Set(candidates.currentlyShownGroup);
-              const tmp5 = nextFatigableContent(obj, candidates.candidates);
-              if (!closure_2_9.pending) {
-                let tmp7 = null;
-                closure_1 = null != tmp5;
-                closure_0 = tmp5;
-                candidates = obj.candidates;
-                const items = [];
-                HermesBuiltin.arraySpread(items, candidates.keys(), 0);
-                const shownFatigableCandidate = obj.shownFatigableCandidate;
-                let found = items.filter(f90410);
-                const tmp11 = closure_2_14;
-                if (null != shownFatigableCandidate) {
-                  if (null != shownFatigableCandidate.content) {
-                    const currentlyShown = obj.currentlyShown;
-                    currentlyShown.delete(shownFatigableCandidate.content);
+              if (items.some(closure_2_0(closure_2_2[9]).isExclusiveBypassFatigue)) {
+                return obj;
+              } else {
+                const tmp9 = nextFatigableContent(obj, candidates.candidates);
+                let tmp10 = closure_2_11;
+                if (!closure_2_11.pending) {
+                  closure_1 = null != tmp9;
+                  closure_0 = tmp9;
+                  candidates = obj.candidates;
+                  const items1 = [];
+                  HermesBuiltin.arraySpread(items1, candidates.keys(), 0);
+                  const shownFatigableCandidate = obj.shownFatigableCandidate;
+                  let found = items1.filter(f90425);
+                  if (null != shownFatigableCandidate) {
+                    if (null != shownFatigableCandidate.content) {
+                      const currentlyShown = obj.currentlyShown;
+                      currentlyShown.delete(shownFatigableCandidate.content);
+                    }
+                    if (null != shownFatigableCandidate.groupName) {
+                      const currentlyShownGroup = obj.currentlyShownGroup;
+                      currentlyShownGroup.delete(shownFatigableCandidate.groupName);
+                    }
+                    const shownFatigableCandidate2 = obj.shownFatigableCandidate;
+                    let content;
+                    if (shownFatigableCandidate2 != null) {
+                      content = shownFatigableCandidate2.content;
+                    }
+                    if (content === shownFatigableCandidate.content) {
+                      obj.shownFatigableCandidate = null;
+                    }
                   }
-                  if (null != shownFatigableCandidate.groupName) {
-                    const currentlyShownGroup = obj.currentlyShownGroup;
-                    currentlyShownGroup.delete(shownFatigableCandidate.groupName);
-                  }
-                  const shownFatigableCandidate2 = obj.shownFatigableCandidate;
-                  let content;
-                  if (shownFatigableCandidate2 != null) {
-                    content = shownFatigableCandidate2.content;
-                  }
-                  if (content === shownFatigableCandidate.content) {
-                    obj.shownFatigableCandidate = null;
+                  closure_2_16(obj, tmp9, found);
+                  const deferredExclusiveCandidates = obj.deferredExclusiveCandidates;
+                  const first = closure_2_4(deferredExclusiveCandidates.values(), 1)[0];
+                  if (null != first) {
+                    const shownFatigableCandidate3 = obj.shownFatigableCandidate;
+                    let someResult = null != shownFatigableCandidate3 && shownFatigableCandidate3.groupName !== constants.NOTICE_BAR;
+                    if (!someResult) {
+                      const items2 = [];
+                      HermesBuiltin.arraySpread(items2, obj.currentlyShown, 0);
+                      someResult = items2.some(tmp6(tmp7[9]).isExclusiveBypassFatigue);
+                    }
+                    if (!someResult) {
+                      const deferredExclusiveCandidates2 = obj.deferredExclusiveCandidates;
+                      deferredExclusiveCandidates2.delete(first.content);
+                      closure_2_16(obj, first);
+                    }
                   }
                 }
-                tmp11(obj, tmp5, found);
-              } else {
-                let tmp6 = null;
+                return obj;
               }
-              return obj;
             });
           });
           const tmp14 = c1;
@@ -614,7 +642,7 @@ let _require = _asyncToGenerator(async (arg0, value) => {
         }
       }
       c4 = 3;
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     } catch (tmp25) {
       c4 = 3;
       throw tmp25;
@@ -633,7 +661,7 @@ class DismissibleContentShownStateStore extends Store {
     this.syncWith(items, () => self.setHasRequiredAction());
   }
   setHasRequiredAction() {
-    closure_13 = isActionRequiredDefault(LoginRequiredActionStore, UserRequiredActionStore);
+    closure_15 = isActionRequiredDefault(LoginRequiredActionStore, UserRequiredActionStore);
   }
 }
 const prototype = DismissibleContentShownStateStore.prototype;
@@ -641,19 +669,19 @@ DismissibleContentShownStateStore.displayName = "DismissibleContentShownStateSto
 obj = {
   CONNECTION_OPEN() {
     obj = react_native;
-    obj.batchUpdates(f90412);
-    closure_10 = {};
-    c11 = null;
-    closure_9.succeed();
+    obj.batchUpdates(f90427);
+    closure_12 = {};
+    c13 = null;
+    closure_11.succeed();
     batchInvocationManager.reset();
   },
   LOGOUT() {
     let state;
     obj = react_native;
-    obj.batchUpdates(f90412);
-    closure_10 = {};
-    c11 = null;
-    closure_9.succeed();
+    obj.batchUpdates(f90427);
+    closure_12 = {};
+    c13 = null;
+    closure_11.succeed();
     batchInvocationManager.reset();
   }
 };
@@ -661,7 +689,7 @@ const dismissibleContentShownStateStore = new DismissibleContentShownStateStore(
 let result = size.fileFinishedImporting("modules/dismissible_content/DismissibleContentShownStateStore.tsx");
 
 export default function useDismissibleContentShownStateStore(arg0, arg1) {
-  return closure_12(arg0, arg1);
+  return closure_14(arg0, arg1);
 };
 export { isInCooldown };
 export function isStateInCooldown(shownFatigableCandidate) {
@@ -681,34 +709,53 @@ export function isStateInCooldown(shownFatigableCandidate) {
 }
 export function addCandidateContent(content) {
   let c2;
+  let constants;
   _require = content;
   obj = require("DismissibleContentFatigueConfig");
   let closure_1 = obj.bypassesFatigue(content.content);
   dependencyMap = null;
-  const obj2 = require("react-native");
+  let obj2 = require("react-native");
   obj2.batchUpdates(() => {
     state.setState((candidates) => {
-      obj = { candidates: new Map(candidates.candidates), currentlyShown: new Set(candidates.currentlyShown), currentlyShownGroup: new Set(candidates.currentlyShownGroup) };
+      obj = { candidates: new Map(candidates.candidates), deferredExclusiveCandidates: new Map(candidates.deferredExclusiveCandidates), currentlyShown: new Set(candidates.currentlyShown), currentlyShownGroup: new Set(candidates.currentlyShownGroup) };
       const merged = Object.assign(candidates);
       new Map(candidates.candidates);
+      new Map(candidates.deferredExclusiveCandidates);
       new Set(candidates.currentlyShown);
-      let tmp5 = obj;
+      let tmp6 = obj;
       new Set(candidates.currentlyShownGroup);
-      if (!closure_2_13) {
-        const tmp6 = closure_1_1;
-        if (tmp6) {
-          withContent(obj, content);
+      if (!closure_2_15) {
+        const tmp7 = closure_1_1;
+        if (tmp7) {
+          const obj2 = closure_0(c2[9]);
+          const tmp12 = closure_0;
+          const tmp13 = c2;
+          if (obj2.isExclusiveBypassFatigue(closure_1_0.content)) {
+            const shownFatigableCandidate = obj.shownFatigableCandidate;
+            let someResult = null != shownFatigableCandidate && shownFatigableCandidate.groupName !== constants.NOTICE_BAR;
+            if (!someResult) {
+              const items = [];
+              HermesBuiltin.arraySpread(items, obj.currentlyShown, 0);
+              someResult = items.some(tmp12(tmp13[9]).isExclusiveBypassFatigue);
+            }
+            if (someResult) {
+              const deferredExclusiveCandidates = obj.deferredExclusiveCandidates;
+              const result = deferredExclusiveCandidates.set(tmp14.content, tmp14);
+              state = obj;
+            }
+          }
+          withContent(obj, closure_1_0);
           state = obj;
         } else {
           candidates = obj.candidates;
-          const result = candidates.set(content.content, content);
-          const tmp10 = withUpdateWinner(obj, content.content);
-          closure_2 = tmp10;
-          state = tmp10.state;
+          const result1 = candidates.set(closure_1_0.content, closure_1_0);
+          const tmp11 = withUpdateWinner(obj, closure_1_0.content);
+          closure_2 = tmp11;
+          state = tmp11.state;
         }
-        tmp5 = state;
+        tmp6 = state;
       }
-      return tmp5;
+      return tmp6;
     });
   });
   if (null != dependencyMap) {
@@ -718,7 +765,7 @@ export function addCandidateContent(content) {
 export function removeCandidateContent(arg0, arg1) {
   let c2;
   let closure_0;
-  let state;
+  let constants;
   _require = arg0;
   let closure_1 = arg1;
   dependencyMap = null;
@@ -727,35 +774,48 @@ export function removeCandidateContent(arg0, arg1) {
   obj = require("react-native");
   obj.batchUpdates(() => {
     state.setState((candidates) => {
-      obj = { candidates: new Map(candidates.candidates), currentlyShown: new Set(candidates.currentlyShown), currentlyShownGroup: new Set(candidates.currentlyShownGroup) };
+      obj = { candidates: new Map(candidates.candidates), deferredExclusiveCandidates: new Map(candidates.deferredExclusiveCandidates), currentlyShown: new Set(candidates.currentlyShown), currentlyShownGroup: new Set(candidates.currentlyShownGroup) };
       const merged = Object.assign(candidates);
       new Map(candidates.candidates);
+      new Map(candidates.deferredExclusiveCandidates);
       new Set(candidates.currentlyShown);
+      const deferredExclusiveCandidates = obj.deferredExclusiveCandidates;
       new Set(candidates.currentlyShownGroup);
+      deferredExclusiveCandidates.delete(closure_1_0.content);
+      const obj2 = closure_0(c2[9]);
+      let result = obj2.isExclusiveBypassFatigue(closure_1_0.content);
+      const tmp8 = closure_0;
+      const tmp9 = c2;
+      if (result) {
+        const currentlyShown = obj.currentlyShown;
+        result = currentlyShown.has(tmp6.content);
+      }
       if (closure_1_1) {
         candidates = obj.candidates;
         if (!candidates.has(closure_1_0.content)) {
-          const candidates2 = obj.candidates;
-          candidates2.delete(closure_1_0.content);
-          if (null != closure_1_0) {
-            if (null != closure_1_0.content) {
-              const currentlyShown = obj.currentlyShown;
-              currentlyShown.delete(closure_1_0.content);
+          if (!result) {
+            const candidates2 = obj.candidates;
+            candidates2.delete(closure_1_0.content);
+            if (null != closure_1_0) {
+              if (null != closure_1_0.content) {
+                const currentlyShown2 = obj.currentlyShown;
+                currentlyShown2.delete(closure_1_0.content);
+              }
+              if (null != closure_1_0.groupName) {
+                const currentlyShownGroup = obj.currentlyShownGroup;
+                currentlyShownGroup.delete(closure_1_0.groupName);
+              }
+              const shownFatigableCandidate = obj.shownFatigableCandidate;
+              let content;
+              if (shownFatigableCandidate != null) {
+                content = shownFatigableCandidate.content;
+              }
+              if (content === closure_1_0.content) {
+                obj.shownFatigableCandidate = null;
+              }
             }
-            if (null != closure_1_0.groupName) {
-              const currentlyShownGroup = obj.currentlyShownGroup;
-              currentlyShownGroup.delete(closure_1_0.groupName);
-            }
-            const shownFatigableCandidate = obj.shownFatigableCandidate;
-            let content;
-            if (shownFatigableCandidate != null) {
-              content = shownFatigableCandidate.content;
-            }
-            if (content === closure_1_0.content) {
-              obj.shownFatigableCandidate = null;
-            }
+            return obj;
           }
-          return obj;
         }
       }
       const shownFatigableCandidate2 = obj.shownFatigableCandidate;
@@ -763,79 +823,78 @@ export function removeCandidateContent(arg0, arg1) {
       if (shownFatigableCandidate2 != null) {
         content1 = shownFatigableCandidate2.content;
       }
-      closure_3 = content1 === closure_1_0.content;
-      if (closure_1_1) {
-        const candidates4 = obj.candidates;
-        candidates4.delete(closure_1_0.content);
-        const tmp19 = withUpdateWinner;
-        if (null != closure_1_0) {
-          if (null != closure_1_0.content) {
-            const currentlyShown3 = obj.currentlyShown;
-            currentlyShown3.delete(closure_1_0.content);
-          }
-          if (null != closure_1_0.groupName) {
-            const currentlyShownGroup3 = obj.currentlyShownGroup;
-            currentlyShownGroup3.delete(closure_1_0.groupName);
-          }
-          const shownFatigableCandidate4 = obj.shownFatigableCandidate;
-          let content2;
-          if (shownFatigableCandidate4 != null) {
-            content2 = shownFatigableCandidate4.content;
-          }
-          if (content2 === closure_1_0.content) {
-            obj.shownFatigableCandidate = null;
-          }
+      closure_3 = content1 === tmp6.content;
+      const candidates3 = obj.candidates;
+      candidates3.delete(closure_1_0.content);
+      if (null != closure_1_0) {
+        if (null != closure_1_0.content) {
+          const currentlyShown3 = obj.currentlyShown;
+          currentlyShown3.delete(closure_1_0.content);
         }
-        const tmp19Result = tmp19(obj, null);
-        closure_2 = tmp19Result;
-        return tmp19Result.state;
-      } else {
-        const candidates3 = obj.candidates;
-        candidates3.delete(closure_1_0.content);
-        if (null != closure_1_0) {
-          if (null != closure_1_0.content) {
-            const currentlyShown2 = obj.currentlyShown;
-            currentlyShown2.delete(closure_1_0.content);
-          }
-          if (null != closure_1_0.groupName) {
-            const currentlyShownGroup2 = obj.currentlyShownGroup;
-            currentlyShownGroup2.delete(closure_1_0.groupName);
-          }
-          const shownFatigableCandidate3 = obj.shownFatigableCandidate;
-          let content3;
-          if (shownFatigableCandidate3 != null) {
-            content3 = shownFatigableCandidate3.content;
-          }
-          if (content3 === closure_1_0.content) {
-            obj.shownFatigableCandidate = null;
-          }
+        if (null != closure_1_0.groupName) {
+          const currentlyShownGroup2 = obj.currentlyShownGroup;
+          currentlyShownGroup2.delete(closure_1_0.groupName);
         }
-        closure_4 = closure_3 || 0 === obj.candidates.size;
-        return obj;
+        const shownFatigableCandidate3 = obj.shownFatigableCandidate;
+        let content2;
+        if (shownFatigableCandidate3 != null) {
+          content2 = shownFatigableCandidate3.content;
+        }
+        if (content2 === closure_1_0.content) {
+          obj.shownFatigableCandidate = null;
+        }
       }
+      const deferredExclusiveCandidates2 = obj.deferredExclusiveCandidates;
+      const first = c4(deferredExclusiveCandidates2.values(), 1)[0];
+      if (null != first) {
+        const shownFatigableCandidate4 = obj.shownFatigableCandidate;
+        let someResult = null != shownFatigableCandidate4 && shownFatigableCandidate4.groupName !== constants.NOTICE_BAR;
+        if (!someResult) {
+          const items = [];
+          HermesBuiltin.arraySpread(items, obj.currentlyShown, 0);
+          someResult = items.some(tmp8(tmp9[9]).isExclusiveBypassFatigue);
+        }
+        if (!someResult) {
+          const deferredExclusiveCandidates3 = obj.deferredExclusiveCandidates;
+          deferredExclusiveCandidates3.delete(first.content);
+          withContent(obj, first);
+        }
+      }
+      if (closure_1_1) {
+        const tmp32 = withUpdateWinner(obj, null);
+        closure_2 = tmp32;
+        state = tmp32.state;
+      } else {
+        closure_4 = closure_3 || 0 === obj.candidates.size;
+        state = obj;
+        const tmp30 = closure_3 || 0 === obj.candidates.size;
+      }
+      return state;
     });
   });
   if (null != dependencyMap) {
+    let tmp8 = dependencyMap;
+    let tmp9 = c3;
     applyWinnerUpdateResult(dependencyMap, c3);
   } else {
     const tmp2 = c4;
     if (tmp2) {
-      closure_10 = {};
-      c11 = null;
-      closure_9.succeed();
+      closure_12 = {};
+      c13 = null;
+      closure_11.succeed();
       batchInvocationManager.reset();
     }
   }
 }
 export function getLastShownDismissibleContent() {
-  let first = closure_12.getState().recentlyShown[0];
+  let first = closure_14.getState().recentlyShown[0];
   if (first == null) {
     first = null;
   }
   return first;
 }
 export function getCurrentFatigableWinner() {
-  const shownFatigableCandidate = closure_12.getState().shownFatigableCandidate;
+  const shownFatigableCandidate = closure_14.getState().shownFatigableCandidate;
   let content;
   if (shownFatigableCandidate != null) {
     content = shownFatigableCandidate.content;
@@ -846,19 +905,19 @@ export function getCurrentFatigableWinner() {
   return content;
 }
 export function isContentShown(DOUBLE_TAP_TO_REACT_EXPANDED_UPSELL) {
-  const currentlyShown = closure_12.getState().currentlyShown;
+  const currentlyShown = closure_14.getState().currentlyShown;
   return currentlyShown.has(DOUBLE_TAP_TO_REACT_EXPANDED_UPSELL);
 }
 export function useIsContentShown(USER_PROFILE_PREMIUM_AND_SHOP_ENTRY_POINTS) {
   let closure_0 = USER_PROFILE_PREMIUM_AND_SHOP_ENTRY_POINTS;
-  return closure_12((currentlyShown) => {
+  return closure_14((currentlyShown) => {
     currentlyShown = currentlyShown.currentlyShown;
     return currentlyShown.has(closure_0);
   });
 }
 export function useIsAnyContentShown(arg0) {
   let closure_0 = arg0;
-  return closure_12((arg0) => {
+  return closure_14((arg0) => {
     closure_0 = arg0;
     return closure_0.some((item) => {
       currentlyShown = currentlyShown.currentlyShown;
@@ -867,26 +926,26 @@ export function useIsAnyContentShown(arg0) {
   });
 }
 export function isAnyContentShown(arr) {
-  const currentlyShown = closure_12.getState().currentlyShown;
+  const currentlyShown = closure_14.getState().currentlyShown;
   return arr.find((item) => currentlyShown.has(item));
 }
 export function getCurrentlyShownCounts() {
-  const items = [...closure_12.getState().currentlyShown];
+  const items = [...closure_14.getState().currentlyShown];
   const items1 = [, ];
   const length = items.filter((item) => {
     obj = require("DismissibleContentFatigueConfig");
     return !obj.bypassesFatigue(item);
   }).length;
-  items1[0] = closure_12.getState().currentlyShown.size;
+  items1[0] = closure_14.getState().currentlyShown.size;
   items1[1] = length;
   return items1;
 }
 export function reset() {
   obj = react_native;
-  obj.batchUpdates(f90412);
-  closure_10 = {};
-  c11 = null;
-  closure_9.succeed();
+  obj.batchUpdates(f90427);
+  closure_12 = {};
+  c13 = null;
+  closure_11.succeed();
   batchInvocationManager.reset();
 }
 export function resetFatigueCooldown() {
@@ -894,9 +953,10 @@ export function resetFatigueCooldown() {
   obj = react_native;
   obj.batchUpdates(() => {
     state.setState((candidates) => {
-      obj = { candidates: new Map(candidates.candidates), currentlyShown: new Set(candidates.currentlyShown), currentlyShownGroup: new Set(candidates.currentlyShownGroup), prevFatigableCandidate: null, lastWinnerTime: 0 };
+      obj = { candidates: new Map(candidates.candidates), deferredExclusiveCandidates: new Map(candidates.deferredExclusiveCandidates), currentlyShown: new Set(candidates.currentlyShown), currentlyShownGroup: new Set(candidates.currentlyShownGroup), prevFatigableCandidate: null, lastWinnerTime: 0 };
       const merged = Object.assign(candidates);
       new Map(candidates.candidates);
+      new Map(candidates.deferredExclusiveCandidates);
       new Set(candidates.currentlyShown);
       new Set(candidates.currentlyShownGroup);
       return obj;
@@ -904,6 +964,6 @@ export function resetFatigueCooldown() {
   });
 }
 export function isPostConnectionOpen() {
-  return closure_12.getState().postConnectionOpen;
+  return closure_14.getState().postConnectionOpen;
 }
 export { dismissibleContentShownStateStore };

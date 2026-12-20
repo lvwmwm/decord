@@ -1,10 +1,10 @@
-// Module ID: 13475
-// Function ID: 13476
+// Module ID: 13476
+// Function ID: 13477
 // Name: AppLauncherAttachmentOption
-// Dependencies: [19, 17, 8349, 8356, 21, 5299, 575, 11312, 11026, 2125, 12756, 504, 10065, 13476, 1114, 6637, 11785, 2]
+// Dependencies: [19, 17, 8349, 8356, 21, 5299, 575, 11312, 11026, 2125, 12757, 504, 10065, 13477, 1114, 6637, 11785, 2]
 // Exports: default
 
-// Module 13475 (AppLauncherAttachmentOption)
+// Module 13476 (AppLauncherAttachmentOption)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

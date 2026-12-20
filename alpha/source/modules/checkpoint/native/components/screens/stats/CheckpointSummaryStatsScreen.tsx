@@ -1,10 +1,10 @@
-// Module ID: 13234
-// Function ID: 13235
+// Module ID: 13235
+// Function ID: 13236
 // Name: CheckpointSummaryStatsScreen
-// Dependencies: [19, 17, 5300, 12940, 6240, 21, 575, 5299, 1362, 13183, 504, 13173, 6265, 8950, 13235, 13175, 1114, 3650, 1502, 1418, 8290, 3618, 6775, 5827, 6611, 11466, 13210, 5245, 7700, 6023, 13204, 13174, 2]
+// Dependencies: [19, 17, 5300, 12941, 6240, 21, 575, 5299, 1362, 13184, 504, 13174, 6265, 8950, 13236, 13176, 1114, 3650, 1502, 1418, 8290, 3618, 6775, 5827, 6611, 11466, 13211, 5245, 7700, 6023, 13205, 13175, 2]
 // Exports: default
 
-// Module 13234 (CheckpointSummaryStatsScreen)
+// Module 13235 (CheckpointSummaryStatsScreen)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -18,16 +18,16 @@ import GuildIcon from "GuildIcon" /* 6775 */;
 import EmojiDefault from "Emoji" /* 7700 */;
 import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8950 */;
 import FlagIcon from "FlagIcon" /* 11466 */;
-import CheckpointScreen from "CheckpointScreen" /* 13173 */;
-import CheckpointStatNumberDefault from "CheckpointStatNumber" /* 13174 */;
-import CheckpointTextDefault from "CheckpointText" /* 13175 */;
-import useIsCheckpointWideDefault from "useIsCheckpointWide" /* 13183 */;
-import CheckpointNumberUtils from "CheckpointNumberUtils" /* 13204 */;
-import CheckpointDisplayTextDefault from "CheckpointDisplayText" /* 13210 */;
-import CheckpointRecapCard from "CheckpointRecapCard" /* 13235 */;
+import CheckpointScreen from "CheckpointScreen" /* 13174 */;
+import CheckpointStatNumberDefault from "CheckpointStatNumber" /* 13175 */;
+import CheckpointTextDefault from "CheckpointText" /* 13176 */;
+import useIsCheckpointWideDefault from "useIsCheckpointWide" /* 13184 */;
+import CheckpointNumberUtils from "CheckpointNumberUtils" /* 13205 */;
+import CheckpointDisplayTextDefault from "CheckpointDisplayText" /* 13211 */;
+import CheckpointRecapCard from "CheckpointRecapCard" /* 13236 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5300 */;
-import CheckpointStore from "CheckpointStore" /* 12940 */;
+import CheckpointStore from "CheckpointStore" /* 12941 */;
 import CheckpointConstants from "CheckpointConstants" /* 6240 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5299 */;
@@ -202,14 +202,14 @@ function UserSummaryStats(stats) {
     let num2 = 240;
     const _Math = Math;
     if (1 < num) {
-      num2 = tmp5(13235).CARD_HEIGHT * num;
+      num2 = tmp5(13236).CARD_HEIGHT * num;
     }
     minResult = min(num2, checkpointScreenContentHeight);
   }
   if (null != diff) {
     const _Math2 = Math;
     const _Math3 = Math;
-    map1 = PX_24 + Math.min(Math.max(diff - tmp5(13235).CARD_HEIGHT * num, 0), PX_48 - PX_24);
+    map1 = PX_24 + Math.min(Math.max(diff - tmp5(13236).CARD_HEIGHT * num, 0), PX_48 - PX_24);
   } else {
     map1 = PX_24;
   }
@@ -305,9 +305,9 @@ function UserSummaryStats(stats) {
     let tmp39 = tmp4;
     if (tmp39) {
       let CARD_HEIGHT = minResult;
-      const CARD_WIDTH = tmp5(13235).CARD_WIDTH;
+      const CARD_WIDTH = tmp5(13236).CARD_WIDTH;
       if (minResult == null) {
-        CARD_HEIGHT = tmp5(13235).CARD_HEIGHT;
+        CARD_HEIGHT = tmp5(13236).CARD_HEIGHT;
       }
       const obj12 = { width: result / CheckpointRecapCard.CARD_HEIGHT };
       result = CARD_WIDTH * CARD_HEIGHT;

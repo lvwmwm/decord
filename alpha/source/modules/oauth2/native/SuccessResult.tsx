@@ -1,10 +1,10 @@
-// Module ID: 12721
-// Function ID: 12722
+// Module ID: 12722
+// Function ID: 12723
 // Name: SuccessResultModal
-// Dependencies: [19, 17, 5151, 5231, 5203, 1071, 1507, 21, 5299, 575, 9056, 1114, 5875, 9088, 1259, 504, 5736, 5893, 1634, 7692, 6023, 12722, 5827, 5841, 2]
+// Dependencies: [19, 17, 5151, 5231, 5203, 1071, 1507, 21, 5299, 575, 9056, 1114, 5875, 9088, 1259, 504, 5736, 5893, 1634, 7692, 6023, 12723, 5827, 5841, 2]
 // Exports: default
 
-// Module 12721 (SuccessResultModal)
+// Module 12722 (SuccessResultModal)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;

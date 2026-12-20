@@ -1,20 +1,20 @@
-// Module ID: 17505
-// Function ID: 17506
+// Module ID: 17508
+// Function ID: 17509
 // Name: OrbsArcadeRewardChain
-// Dependencies: [19, 17, 17493, 21, 575, 5299, 17506, 1661, 5306, 504, 17494, 17495, 17510, 671, 5854, 17511, 5827, 2]
+// Dependencies: [19, 17, 17496, 21, 575, 5299, 17509, 1661, 5306, 504, 17497, 17498, 17513, 671, 5854, 17514, 5827, 2]
 // Exports: default
 
-// Module 17505 (OrbsArcadeRewardChain)
+// Module 17508 (OrbsArcadeRewardChain)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import _modDef1661 from "module_1661" /* 1661 */;
 import Text_Text from "Text/Text" /* 5827 */;
-import OrbsArcadeRewardUtils from "OrbsArcadeRewardUtils" /* 17494 */;
-import OrbsArcadeTypes from "OrbsArcadeTypes" /* 17495 */;
-import OrbsArcadeRewardChainCell from "OrbsArcadeRewardChainCell" /* 17506 */;
+import OrbsArcadeRewardUtils from "OrbsArcadeRewardUtils" /* 17497 */;
+import OrbsArcadeTypes from "OrbsArcadeTypes" /* 17498 */;
+import OrbsArcadeRewardChainCell from "OrbsArcadeRewardChainCell" /* 17509 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import OrbsArcadeStore from "OrbsArcadeStore" /* 17493 */;
+import OrbsArcadeStore from "OrbsArcadeStore" /* 17496 */;
 import Fragment_mod from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
@@ -31,7 +31,7 @@ let obj3;
 let obj4;
 let obj5;
 let tmp17;
-const OrbsArcadeRewardStatusLabelDefault = tmp17(17511);
+const OrbsArcadeRewardStatusLabelDefault = tmp17(17514);
 function OrbsArcadeRewardChainRow(arg0) {
   let children;
   let focusRingAtMs;
@@ -113,19 +113,19 @@ export default function OrbsArcadeRewardChain(game) {
     first = memo[0];
   }
   let tmp7 = gameState;
-  const tmp8 = gameState(17510)(first);
+  const tmp8 = gameState(17513)(first);
   closure_7 = tmp8;
   let type;
   if (first != null) {
     type = first.type;
   }
   NITRO_GLOW_COLOR = tmp8;
-  if (type === game(17495).OrbsArcadeRewardType.FRACTIONAL_PREMIUM) {
-    NITRO_GLOW_COLOR = tmp2(17510).NITRO_GLOW_COLOR;
+  if (type === game(17498).OrbsArcadeRewardType.FRACTIONAL_PREMIUM) {
+    NITRO_GLOW_COLOR = tmp2(17513).NITRO_GLOW_COLOR;
   }
   let obj4 = { grantedRewardIds: mapped.reverse(), focusedRewardId: id, grantAnimatedOnOpenRewardIds };
-  const useOrbsArcadeRewardChainTimeline = tmp2(17506).useOrbsArcadeRewardChainTimeline;
-  game(17506);
+  const useOrbsArcadeRewardChainTimeline = tmp2(17509).useOrbsArcadeRewardChainTimeline;
+  game(17509);
   const found = memo.filter((item, index) => closure_5[index] !== OrbsArcadeTypes.OrbsArcadeRewardStatus.LOCKED);
   mapped = found.map((id) => id.id);
   id = undefined;
@@ -209,7 +209,7 @@ export default function OrbsArcadeRewardChain(game) {
         }
       }
       const obj4 = { children: items };
-      tmp20 = index > 0 && tmp[index - 1] !== tmp3(17495).OrbsArcadeRewardStatus.LOCKED;
+      tmp20 = index > 0 && tmp[index - 1] !== tmp3(17498).OrbsArcadeRewardStatus.LOCKED;
       items1 = [metroImportDefault(tmp18, obj3), ];
       const obj5 = { style: closure_2.rewardCopy, children: items2 };
       items2 = [, , ];

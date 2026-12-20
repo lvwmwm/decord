@@ -1,10 +1,10 @@
-// Module ID: 19548
-// Function ID: 19549
+// Module ID: 19550
+// Function ID: 19551
 // Name: ConjureAttachmentPills
 // Dependencies: [19, 17, 21, 5299, 575, 10983, 11029, 11024, 6015, 6926, 1114, 4434, 5827, 2]
 // Exports: default
 
-// Module 19548 (ConjureAttachmentPills)
+// Module 19550 (ConjureAttachmentPills)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

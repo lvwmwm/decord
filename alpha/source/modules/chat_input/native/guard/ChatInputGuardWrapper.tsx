@@ -1,10 +1,10 @@
-// Module ID: 13705
-// Function ID: 13706
+// Module ID: 13706
+// Function ID: 13707
 // Name: ChatInputGuardWrapper
-// Dependencies: [19, 5232, 5154, 5212, 5163, 6143, 5241, 1391, 13285, 1071, 7481, 21, 504, 6787, 5219, 5237, 13706, 13707, 12000, 11999, 13708, 13709, 5687, 8094, 5875, 7480, 2127, 7483, 6949, 12300, 11784, 13711, 13720, 13719, 6040, 1114, 13722, 13725, 13726, 13727, 13731, 13732, 13735, 13736, 9355, 13738, 2]
+// Dependencies: [19, 5232, 5154, 5212, 5163, 6143, 5241, 1391, 13286, 1071, 7481, 21, 504, 6787, 5219, 5237, 13707, 13708, 12000, 11999, 13709, 13710, 5687, 8094, 5875, 7480, 2127, 7483, 6949, 12302, 11784, 13712, 13721, 13720, 6040, 1114, 13723, 13726, 13727, 13728, 13732, 13733, 13736, 13737, 9355, 13739, 2]
 // Exports: default
 
-// Module 13705 (ChatInputGuardWrapper)
+// Module 13706 (ChatInputGuardWrapper)
 import Fragment from "Fragment" /* 21 */;
 import ChannelRecord from "ChannelRecord" /* 5154 */;
 import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5219 */;
@@ -13,8 +13,8 @@ import MemberVerificationUtils from "MemberVerificationUtils" /* 6787 */;
 import PhoneConstants from "PhoneConstants" /* 7481 */;
 import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8094 */;
 import navigateToThreadCreation from "navigateToThreadCreation" /* 11784 */;
-import GuildRoleConnectionsModalActionCreators from "GuildRoleConnectionsModalActionCreators" /* 12300 */;
-import ChatInputConstants from "ChatInputConstants" /* 13285 */;
+import GuildRoleConnectionsModalActionCreators from "GuildRoleConnectionsModalActionCreators" /* 12302 */;
+import ChatInputConstants from "ChatInputConstants" /* 13286 */;
 import react from "react" /* 19 */;
 import LurkingStore from "LurkingStore" /* 5232 */;
 import GuildMemberStore from "GuildMemberStore" /* 5212 */;

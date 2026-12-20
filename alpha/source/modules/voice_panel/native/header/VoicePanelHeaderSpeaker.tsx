@@ -1,9 +1,9 @@
-// Module ID: 20353
-// Function ID: 20354
+// Module ID: 20355
+// Function ID: 20356
 // Name: VoicePanelHeaderSpeaker
-// Dependencies: [109, 19, 17, 20354, 5489, 5519, 20355, 5151, 5490, 1071, 21, 20356, 20338, 9382, 14688, 14626, 563, 14908, 14733, 19123, 1382, 9389, 5520, 1114, 9386, 9388, 20360, 14907, 7830, 5135, 6778, 20303, 15797, 2]
+// Dependencies: [109, 19, 17, 20356, 5489, 5519, 20357, 5151, 5490, 1071, 21, 20358, 20340, 9382, 14689, 14627, 563, 14909, 14734, 19126, 1382, 9389, 5520, 1114, 9386, 9388, 20362, 14908, 7830, 5135, 6778, 20305, 15800, 2]
 
-// Module 20353 (VoicePanelHeaderSpeaker)
+// Module 20355 (VoicePanelHeaderSpeaker)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1114 */;
@@ -11,15 +11,15 @@ import PlatformUtils from "PlatformUtils" /* 1382 */;
 import dismissible_content from "dismissible_content" /* 5135 */;
 import NativeViewDefault from "NativeView" /* 6778 */;
 import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7830 */;
-import getConsoleIconDefault from "getConsoleIcon" /* 14908 */;
-import VoicePanelIconButtonDefault from "VoicePanelIconButton" /* 20303 */;
-import ConsoleVoiceUpsellStore from "ConsoleVoiceUpsellStore" /* 20354 */;
-import useSpeakerTooltipsDefault from "useSpeakerTooltips" /* 20356 */;
+import getConsoleIconDefault from "getConsoleIcon" /* 14909 */;
+import VoicePanelIconButtonDefault from "VoicePanelIconButton" /* 20305 */;
+import ConsoleVoiceUpsellStore from "ConsoleVoiceUpsellStore" /* 20356 */;
+import useSpeakerTooltipsDefault from "useSpeakerTooltips" /* 20358 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react_mod from "react" /* 19 */;
 import GameConsoleStore from "GameConsoleStore" /* 5489 */;
 import AudioRouteStore from "AudioRouteStore" /* 5519 */;
-import AudioRouteSwitchingStore from "AudioRouteSwitchingStore" /* 20355 */;
+import AudioRouteSwitchingStore from "AudioRouteSwitchingStore" /* 20357 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import SessionsStore from "SessionsStore" /* 5490 */;
 import Fragment from "Fragment" /* 21 */;

@@ -1,11 +1,11 @@
-// Module ID: 18422
-// Function ID: 18423
+// Module ID: 18425
+// Function ID: 18426
 // Name: useCollectiblesShopSearchPaging
-// Dependencies: [5, 32, 19, 18413, 18418, 18414, 18423, 17478, 2]
+// Dependencies: [5, 32, 19, 18416, 18421, 18417, 18426, 17481, 2]
 // Exports: useCollectiblesShopSearchPaging
 
-// Module 18422 (useCollectiblesShopSearchPaging)
-import appendSearchPageSkus from "appendSearchPageSkus" /* 18423 */;
+// Module 18425 (useCollectiblesShopSearchPaging)
+import appendSearchPageSkus from "appendSearchPageSkus" /* 18426 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -100,7 +100,7 @@ export function useCollectiblesShopSearchPaging(firstPageSkus) {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c4;
@@ -189,7 +189,7 @@ export function useCollectiblesShopSearchPaging(firstPageSkus) {
               ref.current = null;
             }
             c6 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp30) {
           if (0 === c4) {

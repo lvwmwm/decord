@@ -1,10 +1,10 @@
-// Module ID: 16087
-// Function ID: 16088
+// Module ID: 16090
+// Function ID: 16091
 // Name: GuildInviteActionSheet
-// Dependencies: [32, 19, 17, 21, 5299, 575, 1189, 1114, 16088, 16089, 16085, 5827, 7420, 13883, 16090, 7719, 7720, 7488, 10810, 2]
+// Dependencies: [32, 19, 17, 21, 5299, 575, 1189, 1114, 16091, 16092, 16088, 5827, 7420, 13884, 16093, 7719, 7720, 7488, 10810, 2]
 // Exports: default
 
-// Module 16087 (GuildInviteActionSheet)
+// Module 16090 (GuildInviteActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
@@ -14,9 +14,9 @@ import SearchBar2 from "SearchBar" /* 7488 */;
 import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7719 */;
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7720 */;
 import InstantInviteUtilsDefault from "InstantInviteUtils" /* 10810 */;
-import AssetRegistryDefault from "AssetRegistry" /* 16088 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 16089 */;
-import GuildInviteRowDefault from "GuildInviteRow" /* 16090 */;
+import AssetRegistryDefault from "AssetRegistry" /* 16091 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 16092 */;
+import GuildInviteRowDefault from "GuildInviteRow" /* 16093 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -55,7 +55,7 @@ function GuildList(recipientId) {
   dependencyMap = closure_8();
   let tmp = recipientId;
   let tmp2 = dependencyMap;
-  let obj = recipientId(16085);
+  let obj = recipientId(16088);
   [arr, arr2] = _slicedToArray(obj.useServerInviteRows(recipientId, query), 2);
   const tmp3 = _slicedToArray(obj.useServerInviteRows(recipientId, query), 2);
   if (0 === arr.length) {
@@ -100,7 +100,7 @@ function GuildList(recipientId) {
         },
       ListEmptyComponent: EmptyGuildList
     };
-    const UserProfileStackedActionSheetSectionList = tmp(13883).UserProfileStackedActionSheetSectionList;
+    const UserProfileStackedActionSheetSectionList = tmp(13884).UserProfileStackedActionSheetSectionList;
     const tmp6 = closure_6;
     if (tmp5) {
       num = 24;

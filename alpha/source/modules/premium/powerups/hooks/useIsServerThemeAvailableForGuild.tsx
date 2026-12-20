@@ -1,11 +1,11 @@
-// Module ID: 15698
-// Function ID: 15699
+// Module ID: 15701
+// Function ID: 15702
 // Name: useIsServerThemeAvailableForGuild
-// Dependencies: [15699, 2]
+// Dependencies: [15702, 2]
 // Exports: default
 
-// Module 15698 (useIsServerThemeAvailableForGuild)
-import GuildThemeResolver from "GuildThemeResolver" /* 15699 */;
+// Module 15701 (useIsServerThemeAvailableForGuild)
+import GuildThemeResolver from "GuildThemeResolver" /* 15702 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/powerups/hooks/useIsServerThemeAvailableForGuild.tsx");

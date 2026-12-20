@@ -1,9 +1,15 @@
 // Module ID: 16604
 // Function ID: 16605
-// Dependencies: [16590]
+// Dependencies: [16583]
 
 // Module 16604
-import _mod16590 from "module_16590" /* 16590 */;
+import _mod16583 from "module_16583" /* 16583 */;
 
+const tmp = _mod16583.navigator && _mod16583.navigator.userAgent;
+let str = "";
+if (tmp) {
+  const _String = String;
+  str = String(tmp);
+}
 
-export default (arg0) => Object(_mod16590(arg0));
+export default str;

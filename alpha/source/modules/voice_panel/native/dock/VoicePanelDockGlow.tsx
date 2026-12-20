@@ -1,10 +1,10 @@
-// Module ID: 19080
-// Function ID: 19081
+// Module ID: 19083
+// Function ID: 19084
 // Name: VoicePanelDockGlow
-// Dependencies: [32, 19, 17, 11978, 21, 11953, 1661, 5853, 5818, 575, 19081, 8176, 8995, 13697, 13696, 13701, 5296, 11990, 5854, 2]
+// Dependencies: [32, 19, 17, 11978, 21, 11953, 1661, 5853, 5818, 575, 19084, 8176, 8995, 13698, 13697, 13702, 5296, 11990, 5854, 2]
 // Exports: VoicePanelDockBottomLine, VoicePanelDockGlow
 
-// Module 19080 (VoicePanelDockGlow)
+// Module 19083 (VoicePanelDockGlow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1661 from "module_1661" /* 1661 */;
@@ -14,9 +14,9 @@ import inlineStyles from "inlineStyles" /* 8176 */;
 import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8995 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11953 */;
 import VoicePanelDockConstants from "VoicePanelDockConstants" /* 11978 */;
-import VoicePanelDockRimLight from "VoicePanelDockRimLight" /* 13696 */;
-import useVoicePanelDockLevelProps from "useVoicePanelDockLevelProps" /* 13697 */;
-import LiveVoiceLevelViewDefault from "LiveVoiceLevelView" /* 13701 */;
+import VoicePanelDockRimLight from "VoicePanelDockRimLight" /* 13697 */;
+import useVoicePanelDockLevelProps from "useVoicePanelDockLevelProps" /* 13698 */;
+import LiveVoiceLevelViewDefault from "LiveVoiceLevelView" /* 13702 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -341,7 +341,7 @@ export function VoicePanelDockBottomLine(micLive) {
     items[2] = obj2.hexWithOpacity(token, 0);
     return items;
   }, items);
-  let obj2 = token(13697);
+  let obj2 = token(13698);
   const voicePanelDockGlowLevelProps = obj2.useVoicePanelDockGlowLevelProps();
   const items1 = [closure_21, getDockInset, dockPressProgress, isDockConnected, wrapperDimensions, , , , , , , ];
   const useAnimatedStyle = token(1661).useAnimatedStyle;

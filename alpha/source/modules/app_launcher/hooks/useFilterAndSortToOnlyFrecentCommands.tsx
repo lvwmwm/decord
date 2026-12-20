@@ -1,10 +1,10 @@
-// Module ID: 13444
-// Function ID: 13445
+// Module ID: 13445
+// Function ID: 13446
 // Name: useFilterAndSortToOnlyFrecentCommands
-// Dependencies: [19, 10050, 12801, 10055, 2]
+// Dependencies: [19, 10050, 12802, 10055, 2]
 // Exports: default
 
-// Module 13444 (useFilterAndSortToOnlyFrecentCommands)
+// Module 13445 (useFilterAndSortToOnlyFrecentCommands)
 import react from "react" /* 19 */;
 import ApplicationCommandFrecencyStore from "ApplicationCommandFrecencyStore" /* 10050 */;
 import size from "module_2" /* 2 */;

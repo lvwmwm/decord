@@ -1,20 +1,20 @@
-// Module ID: 19681
-// Function ID: 19682
+// Module ID: 19683
+// Function ID: 19684
 // Name: ConjureNativeStatusStrip
-// Dependencies: [32, 19, 17, 7897, 15799, 21, 5299, 575, 19474, 15798, 5827, 15802, 504, 10939, 19472, 4434, 5736, 19682, 19683, 6933, 1114, 19684, 6040, 2]
+// Dependencies: [32, 19, 17, 7897, 15802, 21, 5299, 575, 19476, 15801, 5827, 15805, 504, 10939, 19474, 4434, 5736, 19684, 19685, 6933, 1114, 19686, 6040, 2]
 // Exports: default
 
-// Module 19681 (ConjureNativeStatusStrip)
+// Module 19683 (ConjureNativeStatusStrip)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef4434 from "module_4434" /* 4434 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5736 */;
 import ConjurePublishTypes from "ConjurePublishTypes" /* 10939 */;
-import AILoaderConstants from "AILoaderConstants" /* 15799 */;
-import useConjureRetryCountdownDefault from "useConjureRetryCountdown" /* 19472 */;
-import ConjureStatusLabels from "ConjureStatusLabels" /* 19474 */;
-import ConjureUsageSheet from "ConjureUsageSheet" /* 19682 */;
-import ConjureQueuedSheet from "ConjureQueuedSheet" /* 19683 */;
+import AILoaderConstants from "AILoaderConstants" /* 15802 */;
+import useConjureRetryCountdownDefault from "useConjureRetryCountdown" /* 19474 */;
+import ConjureStatusLabels from "ConjureStatusLabels" /* 19476 */;
+import ConjureUsageSheet from "ConjureUsageSheet" /* 19684 */;
+import ConjureQueuedSheet from "ConjureQueuedSheet" /* 19685 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7897 */;
@@ -247,20 +247,20 @@ export default function ConjureNativeStatusStrip(projectId) {
   }
   const obj3 = { activity, compacting, retry, saving: flag, remixing: null != remixStartedAt, recalling: flag2, controlling, publishPending: tmp10, publishing: stateFromStores, publishAdds: stateFromStores1 };
   tmp10 = stateFromStores;
-  const thinkingLabel = projectId(19474).thinkingLabel;
-  projectId(19474);
+  const thinkingLabel = projectId(19476).thinkingLabel;
+  projectId(19476);
   if (stateFromStores) {
     tmp10 = tmp8;
   }
   const thinkingLabelResult = thinkingLabel(obj3);
   const tmp13 = useConjureRetryCountdownDefault(retry);
-  const tmp2Result4 = projectId(19474);
+  const tmp2Result4 = projectId(19476);
   const thinkingLabelTextResult = tmp2Result4.thinkingLabelText(thinkingLabelResult, retry, tmp13);
-  const first = tmp2(19474).RECALLING_LINES[0];
+  const first = tmp2(19476).RECALLING_LINES[0];
   let runesUsedLabelsResult = null;
   const rOmyii = _modDef4434.rOmyii;
   if (null != projectUsage) {
-    const tmp2Result5 = projectId(19474);
+    const tmp2Result5 = projectId(19476);
     runesUsedLabelsResult = tmp2Result5.runesUsedLabels(projectUsage);
   }
   let tmp17 = null != activity && "" !== activity.text;
@@ -293,7 +293,7 @@ export default function ConjureNativeStatusStrip(projectId) {
       let tmp22Result = null;
       if (null != remixStartedAt) {
         const obj7 = { startedAt: remixStartedAt, variant: "body-xs/medium" };
-        tmp22Result = tmp22(tmp12(19684), obj7);
+        tmp22Result = tmp22(tmp12(19686), obj7);
       }
       items5[1] = tmp22Result;
       obj5.children = items5;
@@ -368,7 +368,7 @@ export default function ConjureNativeStatusStrip(projectId) {
   }
   if (thinkingLabelResult === rOmyii) {
     if (null != retry) {
-      const tmp2Result6 = projectId(19474);
+      const tmp2Result6 = projectId(19476);
       retrySpokenLineResult = tmp2Result6.retrySpokenLine(retry);
     }
     obj16.accessibilityLabel = retrySpokenLineResult;

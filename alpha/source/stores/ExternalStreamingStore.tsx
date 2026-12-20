@@ -1,9 +1,9 @@
-// Module ID: 15430
-// Function ID: 15431
+// Module ID: 15433
+// Function ID: 15434
 // Name: ExternalStreamingStore
 // Dependencies: [5, 7543, 5500, 1071, 1088, 1288, 7757, 572, 7869, 7545, 1347, 504, 2]
 
-// Module 15430 (ExternalStreamingStore)
+// Module 15433 (ExternalStreamingStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
@@ -126,7 +126,7 @@ class StreamingPoller {
           obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c6;
@@ -315,7 +315,7 @@ class StreamingPoller {
           obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c4;

@@ -1,9 +1,9 @@
-// Module ID: 17593
-// Function ID: 17594
+// Module ID: 17596
+// Function ID: 17597
 // Name: MuxIntegration
 // Dependencies: [2]
 
-// Module 17593 (MuxIntegration)
+// Module 17596 (MuxIntegration)
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/video-qoe/integrations/MuxIntegration.tsx");
@@ -39,7 +39,7 @@ class MuxIntegration {
     return obj;
   }
   static getAppVersion() {
-    return "36020800000000";
+    return "36020900000000";
   }
   static getBuildChannel() {
     try {

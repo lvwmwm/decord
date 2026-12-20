@@ -1,18 +1,18 @@
-// Module ID: 17041
-// Function ID: 17042
+// Module ID: 17044
+// Function ID: 17045
 // Name: UserProfilePremiumUpsellCard
-// Dependencies: [19, 1071, 21, 7761, 16954, 5827, 1508, 7428, 1114, 6119, 7734, 10332, 10208, 17040, 2]
+// Dependencies: [19, 1071, 21, 7761, 16957, 5827, 1508, 7428, 1114, 6119, 7734, 10332, 10208, 17043, 2]
 // Exports: UserProfilePremiumUpsellCard
 
-// Module 17041 (UserProfilePremiumUpsellCard)
+// Module 17044 (UserProfilePremiumUpsellCard)
 import Fragment from "Fragment" /* 21 */;
 import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7428 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7734 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7761 */;
 import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10208 */;
 import openPremiumModalDefault from "openPremiumModal" /* 10332 */;
-import UserProfileUpsellCardDefault from "UserProfileUpsellCard" /* 16954 */;
-import UserProfileAnimatedFloatingUpsellDefault from "UserProfileAnimatedFloatingUpsell" /* 17040 */;
+import UserProfileUpsellCardDefault from "UserProfileUpsellCard" /* 16957 */;
+import UserProfileAnimatedFloatingUpsellDefault from "UserProfileAnimatedFloatingUpsell" /* 17043 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

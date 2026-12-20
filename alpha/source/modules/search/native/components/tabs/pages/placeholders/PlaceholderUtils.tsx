@@ -1,10 +1,10 @@
-// Module ID: 19889
-// Function ID: 19890
+// Module ID: 19891
+// Function ID: 19892
 // Name: PlaceholderUtils
 // Dependencies: [2]
 // Exports: getAdjustedPlaceholderCount
 
-// Module 19889 (PlaceholderUtils)
+// Module 19891 (PlaceholderUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/search/native/components/tabs/pages/placeholders/PlaceholderUtils.tsx");

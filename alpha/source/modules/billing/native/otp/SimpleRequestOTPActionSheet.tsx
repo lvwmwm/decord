@@ -1,10 +1,10 @@
-// Module ID: 18212
-// Function ID: 18213
+// Module ID: 18215
+// Function ID: 18216
 // Name: SimpleRequestOTPActionSheet
-// Dependencies: [5, 32, 19, 17, 1391, 6696, 1071, 1393, 21, 3, 1636, 10561, 504, 12123, 8421, 2116, 10212, 14168, 5736, 5735, 8434, 5826, 5827, 6926, 5841, 10660, 1272, 10372, 7720, 10653, 2]
+// Dependencies: [5, 32, 19, 17, 1391, 6696, 1071, 1393, 21, 3, 1636, 10561, 504, 12125, 8421, 2116, 10212, 14169, 5736, 5735, 8434, 5826, 5827, 6926, 5841, 10660, 1272, 10372, 7720, 10653, 2]
 // Exports: default
 
-// Module 18212 (SimpleRequestOTPActionSheet)
+// Module 18215 (SimpleRequestOTPActionSheet)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
@@ -41,7 +41,7 @@ function GiftPurchaseSKUView(selectedSkuId) {
   let obj7;
   let tmp16;
   let tmp17;
-  const f116873 = () => {
+  const f116902 = () => {
     let items;
     if (null == c5) {
       items = ["Loading...", "Loading..."];
@@ -129,7 +129,7 @@ function GiftPurchaseSKUView(selectedSkuId) {
   let obj3 = selectedSkuId(504);
   let items = [closure_8];
   const stateFromStores = obj3.useStateFromStores(items, () => SKUStore.get(selectedSkuId));
-  let obj4 = selectedSkuId(12123);
+  let obj4 = selectedSkuId(12125);
   const fetchCollectiblesProduct = obj4.useFetchCollectiblesProduct(selectedSkuId);
   const product = fetchCollectiblesProduct.product;
   react = product;
@@ -190,7 +190,7 @@ function GiftPurchaseSKUView(selectedSkuId) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else {
           let c3;
@@ -244,7 +244,7 @@ function GiftPurchaseSKUView(selectedSkuId) {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           } catch (tmp30) {
             if (0 === c3) {
               c5 = 3;
@@ -279,10 +279,10 @@ function GiftPurchaseSKUView(selectedSkuId) {
     giftParams: obj7
   };
   obj7 = { isGift: true, options: { recipient_id: giftRecipientId, custom_message: giftMessage, gift_style: giftStyle } };
-  closure_8 = tmp(14168)(obj6);
+  closure_8 = tmp(14169)(obj6);
   const items5 = [product];
-  [tmp16, tmp17] = tmp3(obj.useMemo(f116873, items5), 2);
-  tmp3(obj.useMemo(f116873, items5), 2);
+  [tmp16, tmp17] = tmp3(obj.useMemo(f116902, items5), 2);
+  tmp3(obj.useMemo(f116902, items5), 2);
   if (!isFetching) {
     isFetching = first;
   }

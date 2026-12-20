@@ -1,10 +1,10 @@
-// Module ID: 20375
-// Function ID: 20376
+// Module ID: 20377
+// Function ID: 20378
 // Name: VoicePanelGridAlignmentSentry
 // Dependencies: [717, 5, 32, 19, 5479, 5495, 11954, 5493, 11953, 11956, 1661, 1714, 11959, 1245, 2]
 // Exports: useVoicePanelGridAlignmentCardRef, useVoicePanelGridAlignmentSentry
 
-// Module 20375 (VoicePanelGridAlignmentSentry)
+// Module 20377 (VoicePanelGridAlignmentSentry)
 import CallConstants from "CallConstants" /* 5493 */;
 import VoicePanelConstants from "VoicePanelConstants" /* 11954 */;
 import _toArray from "_toArray" /* 717 */;
@@ -157,7 +157,7 @@ export function useVoicePanelGridAlignmentSentry(chunkedParticipants) {
             let obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -347,7 +347,7 @@ export function useVoicePanelGridAlignmentSentry(chunkedParticipants) {
               }
             }
             participants = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           } catch (tmp26) {
             participants = 3;
             throw tmp26;

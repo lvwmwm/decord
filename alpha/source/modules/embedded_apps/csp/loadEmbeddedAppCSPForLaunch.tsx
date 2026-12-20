@@ -29,7 +29,7 @@ let obj = function _readForHover() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -77,7 +77,7 @@ let obj = function _readForHover() {
           c4 = 0;
           closure_130_7.delete(closure_0);
           c6 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp32) {
         closure_3 = tmp32;
@@ -110,7 +110,7 @@ obj = function _loadEmbeddedAppCSPForLaunch() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c5;
@@ -263,7 +263,7 @@ obj = function _readPolicyForLaunch() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -304,7 +304,7 @@ obj = function _readPolicyForLaunch() {
         } else {
           c3 = 0;
           c4 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp15) {
         if (0 === c3) {

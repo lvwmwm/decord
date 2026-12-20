@@ -1,17 +1,17 @@
-// Module ID: 13881
-// Function ID: 13882
+// Module ID: 13882
+// Function ID: 13883
 // Name: useIsEmptyMessageRequestChat
 // Dependencies: [6235, 504, 12000, 2]
 // Exports: isEmptyLoadedChat, useIsEmptyChat, useIsEmptyMessageRequestChat
 
-// Module 13881 (useIsEmptyMessageRequestChat)
+// Module 13882 (useIsEmptyMessageRequestChat)
 import MessageStore from "MessageStore" /* 6235 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require;
 
-const f107908 = () => {
+const f107935 = () => {
   const messages = MessageStore.getMessages(id);
   const ready = messages.ready && 0 === messages.length && !messages.hasMoreBefore && !messages.hasMoreAfter;
   return ready;
@@ -28,7 +28,7 @@ export function useIsEmptyChat(arg0) {
   const items = [MessageStore];
   const items1 = [arg0];
   const obj = require("get initialized");
-  return obj.useStateFromStores(items, f107908, items1);
+  return obj.useStateFromStores(items, f107935, items1);
 }
 export function useIsEmptyMessageRequestChat(id) {
   const obj = require("useIsMessageRequest");
@@ -38,7 +38,7 @@ export function useIsEmptyMessageRequestChat(id) {
   const items1 = [id];
   const obj2 = require("get initialized");
   if (isEitherTypeOfMessageRequest) {
-    isEitherTypeOfMessageRequest = obj2.useStateFromStores(items, f107908, items1);
+    isEitherTypeOfMessageRequest = obj2.useStateFromStores(items, f107935, items1);
   }
   return isEitherTypeOfMessageRequest;
 }

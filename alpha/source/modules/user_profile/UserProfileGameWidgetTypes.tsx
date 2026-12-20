@@ -51,7 +51,7 @@ class BaseGameWidget {
     return tmp;
   }
   isEqual(type) {
-    const f130296 = (gameId, index) => {
+    const f130325 = (gameId, index) => {
       let c0;
       let flag = false;
       if (gameId.gameId === games1[index].gameId) {
@@ -128,8 +128,8 @@ class BaseGameWidget {
         const games = self.games;
         const games1 = type.games;
         type = self.type;
-        tmp2 = games.length === games1.length && games.every(f130296);
-        const tmp3 = games.length === games1.length && games.every(f130296);
+        tmp2 = games.length === games1.length && games.every(f130325);
+        const tmp3 = games.length === games1.length && games.every(f130325);
       }
       tmp = tmp2;
     }

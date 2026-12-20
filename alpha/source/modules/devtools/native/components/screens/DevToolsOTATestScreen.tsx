@@ -1,10 +1,10 @@
-// Module ID: 18164
-// Function ID: 18165
+// Module ID: 18167
+// Function ID: 18168
 // Name: DevToolsOTATestScreen
-// Dependencies: [5, 32, 19, 17, 1082, 21, 5299, 575, 7720, 7719, 5827, 11299, 18165, 5736, 5826, 7015, 6924, 18067, 7768, 1114, 14945, 6038, 18166, 2]
+// Dependencies: [5, 32, 19, 17, 1082, 21, 5299, 575, 7720, 7719, 5827, 11299, 18168, 5736, 5826, 7015, 6924, 18070, 7768, 1114, 14946, 6038, 18169, 2]
 // Exports: default
 
-// Module 18164 (DevToolsOTATestScreen)
+// Module 18167 (DevToolsOTATestScreen)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import Text_Text from "Text/Text" /* 5827 */;
@@ -149,7 +149,7 @@ export default function DevToolsOTATestScreen() {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -187,7 +187,7 @@ export default function DevToolsOTATestScreen() {
             const obj6 = tmp4(c2[13]);
             obj6.openLazy(Promise.resolve(obj7), "OtaVerificationActionSheet", obj8);
             c3 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp9) {
           c3 = 3;
@@ -226,7 +226,7 @@ export default function DevToolsOTATestScreen() {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -261,7 +261,7 @@ export default function DevToolsOTATestScreen() {
               metrics = value.metrics;
               closure_1_5(closure_2_1(closure_2_2[12])(metrics));
               c3 = 3;
-              return { value: "JSON", done: "+95" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp14) {
             c3 = 3;
@@ -288,7 +288,7 @@ export default function DevToolsOTATestScreen() {
   obj = { style: tmp.wrap, contentContainerStyle: tmp.contentContainer, children: tmp17(Stack, obj11) };
   Stack = subLabel(5826).Stack;
   const TableRowGroup = subLabel(7015).TableRowGroup;
-  let obj2 = { label: "Status", subLabel: tmp9, icon: closure_8(subLabel(18067).WrenchIcon, {}) };
+  let obj2 = { label: "Status", subLabel: tmp9, icon: closure_8(subLabel(18070).WrenchIcon, {}) };
   const TableRow = subLabel(6924).TableRow;
   const items = [closure_8(TableRow, obj2), , ];
   let obj3 = {
@@ -319,9 +319,9 @@ export default function DevToolsOTATestScreen() {
   if (str == null) {
     str = "Unknown";
   }
-  let obj5 = { label: "Manifest Source", subLabel: str, icon: tmp15(tmp18(18067).WrenchIcon, {}) };
+  let obj5 = { label: "Manifest Source", subLabel: str, icon: tmp15(tmp18(18070).WrenchIcon, {}) };
   const items2 = [tmp15(TableRow3, obj5), ];
-  let obj6 = { icon: tmp15(tmp18(14945).PaperIcon, {}), label: str2 };
+  let obj6 = { icon: tmp15(tmp18(14946).PaperIcon, {}), label: str2 };
   const TableRow4 = tmp18(6924).TableRow;
   str2 = "{}";
   if (null != tmp5) {
@@ -336,7 +336,7 @@ export default function DevToolsOTATestScreen() {
   items2[1] = closure_8(TableRow4, obj6);
   items1[1] = closure_9(TableRowGroup2, obj7);
   const TableRowGroup3 = tmp18(7015).TableRowGroup;
-  let obj8 = { icon: tmp15(tmp18(18067).WrenchIcon, {}), label: "Is cookie set?", subLabel: str3 };
+  let obj8 = { icon: tmp15(tmp18(18070).WrenchIcon, {}), label: "Is cookie set?", subLabel: str3 };
   const TableRow5 = tmp18(6924).TableRow;
   str3 = "Yes";
   if (null == tmp7) {
@@ -345,7 +345,7 @@ export default function DevToolsOTATestScreen() {
   const items3 = [tmp15(TableRow5, obj8), ];
   let tmp15Result2 = null != tmp7;
   if (tmp15Result2) {
-    const obj9 = { icon: closure_8(subLabel(18067).WrenchIcon, {}), label: JSON.stringify(tmp7, null, 2) };
+    const obj9 = { icon: closure_8(subLabel(18070).WrenchIcon, {}), label: JSON.stringify(tmp7, null, 2) };
     const TableRow6 = tmp18(6924).TableRow;
     const _JSON2 = JSON;
     tmp15Result2 = tmp15(TableRow6, obj9);
@@ -366,7 +366,7 @@ export default function DevToolsOTATestScreen() {
   const obj13 = {
     label: "Verify OTA Files",
     subLabel: str4,
-    icon: closure_8(subLabel(18166).ClipboardCheckIcon, {}),
+    icon: closure_8(subLabel(18169).ClipboardCheckIcon, {}),
     onPress: function verifyFiles() {
       return obj(...arguments);
     },

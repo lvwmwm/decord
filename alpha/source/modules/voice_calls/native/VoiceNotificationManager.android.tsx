@@ -1,9 +1,9 @@
-// Module ID: 16705
-// Function ID: 16706
+// Module ID: 16708
+// Function ID: 16709
 // Name: VoiceNotificationManager
-// Dependencies: [32, 17, 5150, 2173, 5169, 5888, 5151, 5163, 2139, 5495, 5241, 1391, 1071, 575, 11356, 11353, 14777, 10726, 5924, 1114, 16706, 15165, 2129, 2]
+// Dependencies: [32, 17, 5150, 2173, 5169, 5888, 5151, 5163, 2139, 5495, 5241, 1391, 1071, 575, 11356, 11353, 14778, 10726, 5924, 1114, 16709, 15168, 2129, 2]
 
-// Module 16705 (VoiceNotificationManager)
+// Module 16708 (VoiceNotificationManager)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1114 */;
@@ -11,9 +11,9 @@ import useChannelName from "useChannelName" /* 5924 */;
 import getChannelCopyForEmbeddedActivityDefault from "getChannelCopyForEmbeddedActivity" /* 10726 */;
 import ForegroundServiceManagerDefault from "ForegroundServiceManager" /* 11353 */;
 import ForegroundServiceManagerTypes from "ForegroundServiceManagerTypes" /* 11356 */;
-import RTCConnectionUtilsDefault from "RTCConnectionUtils" /* 14777 */;
-import getChannelIcon from "getChannelIcon" /* 15165 */;
-import AndroidCallWifiLockExperiment from "AndroidCallWifiLockExperiment" /* 16706 */;
+import RTCConnectionUtilsDefault from "RTCConnectionUtils" /* 14778 */;
+import getChannelIcon from "getChannelIcon" /* 15168 */;
+import AndroidCallWifiLockExperiment from "AndroidCallWifiLockExperiment" /* 16709 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_native from "react-native" /* 17 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5150 */;

@@ -1,16 +1,16 @@
-// Module ID: 21316
-// Function ID: 21317
+// Module ID: 21318
+// Function ID: 21319
 // Name: RestrictedHoursManager
-// Dependencies: [11203, 1391, 8416, 1114, 2870, 1416, 11205, 572, 20518, 7687, 2]
+// Dependencies: [11203, 1391, 8416, 1114, 2870, 1416, 11205, 572, 20520, 7687, 2]
 // Exports: getCurrentRestrictedHoursState
 
-// Module 21316 (RestrictedHoursManager)
+// Module 21318 (RestrictedHoursManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl2 from "intl" /* 1114 */;
 import FamilyCenterModels from "FamilyCenterModels" /* 1416 */;
 import _modDef2870 from "module_2870" /* 2870 */;
 import FamilyCenterRestrictedHoursUtils from "FamilyCenterRestrictedHoursUtils" /* 11205 */;
-import RestrictedHoursActionCreators from "RestrictedHoursActionCreators" /* 20518 */;
+import RestrictedHoursActionCreators from "RestrictedHoursActionCreators" /* 20520 */;
 import NotificationSettingsStore from "NotificationSettingsStore" /* 11203 */;
 import UserStore from "UserStore" /* 1391 */;
 import FamilyCenterStore from "FamilyCenterStore" /* 8416 */;

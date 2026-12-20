@@ -1,10 +1,10 @@
-// Module ID: 18873
-// Function ID: 18874
+// Module ID: 18876
+// Function ID: 18877
 // Name: useShouldRenderChannelList
 // Dependencies: [32, 19, 9837, 5882, 1071, 5444, 5445, 1109, 2]
 // Exports: useShouldRenderChannelList
 
-// Module 18873 (useShouldRenderChannelList)
+// Module 18876 (useShouldRenderChannelList)
 import Constants from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import RootNavigationRef from "RootNavigationRef" /* 5445 */;

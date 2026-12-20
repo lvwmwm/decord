@@ -1,17 +1,17 @@
-// Module ID: 20488
-// Function ID: 20489
+// Module ID: 20490
+// Function ID: 20491
 // Name: MediaPlaybackPip
-// Dependencies: [32, 19, 17, 5151, 6235, 5241, 1391, 1071, 20268, 21, 20489, 5299, 575, 5818, 504, 5924, 8994, 5827, 20492, 5854, 6130, 7801, 1661, 5853, 1114, 9245, 6956, 10733, 1259, 16829, 5217, 12206, 20486, 9003, 8040, 2]
+// Dependencies: [32, 19, 17, 5151, 6235, 5241, 1391, 1071, 20270, 21, 20491, 5299, 575, 5818, 504, 5924, 8994, 5827, 20494, 5854, 6130, 7801, 1661, 5853, 1114, 9245, 6956, 10733, 1259, 16832, 5217, 12208, 20488, 9003, 8040, 2]
 // Exports: default
 
-// Module 20488 (MediaPlaybackPip)
+// Module 20490 (MediaPlaybackPip)
 import nativeDefault from "native" /* 575 */;
 import _modDef1661 from "module_1661" /* 1661 */;
 import useChannelName from "useChannelName" /* 5924 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6130 */;
-import MediaPlayerManagerDefault from "MediaPlayerManager" /* 16829 */;
-import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 20268 */;
-import CircularProgress from "CircularProgress" /* 20489 */;
+import MediaPlayerManagerDefault from "MediaPlayerManager" /* 16832 */;
+import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 20270 */;
+import CircularProgress from "CircularProgress" /* 20491 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -152,7 +152,7 @@ function MediaInfo(message) {
         if (memo) {
           const obj6 = { style: { flex: 1 }, children: items3 };
           const obj7 = { spacing: 20, speed: 0.2, children: tmp14 };
-          items3 = [closure_15(message(20492).Marquee, obj7), ];
+          items3 = [closure_15(message(20494).Marquee, obj7), ];
           const obj8 = { start: { x: 0, y: 0 }, end: { x: 1, y: 0 }, locations: [0, 0.1, 0.2, 0.8, 0.9, 1], colors: items4, style: tmp.infoContainerGradient };
           items4 = [token, `${tmp5}CC`, `${tmp5}00`, `${tmp5}00`, `${tmp5}CC`, token];
           items3[1] = closure_15(first(5854), obj8);

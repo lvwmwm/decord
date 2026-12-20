@@ -1,7 +1,7 @@
 // Module ID: 9185
 // Function ID: 9186
 // Name: ChannelActions
-// Dependencies: [19, 17, 6232, 5154, 5151, 5491, 9186, 1071, 9187, 21, 5299, 9190, 6863, 9191, 1114, 9192, 575, 9194, 6893, 9196, 9197, 9204, 504, 7845, 9205, 14944, 12793, 14947, 14950, 9206, 14961, 7489, 13579, 9200, 1382, 5893, 12223, 12246, 12144, 1109, 5445, 12552, 6865, 11194, 14962, 14951, 5970, 14963, 14964, 2]
+// Dependencies: [19, 17, 6232, 5154, 5151, 5491, 9186, 1071, 9187, 21, 5299, 9190, 6863, 9191, 1114, 9192, 575, 9194, 6893, 9196, 9197, 9204, 504, 7845, 9205, 14945, 12794, 14948, 14951, 9206, 14962, 7489, 13580, 9200, 1382, 5893, 12225, 12248, 12146, 1109, 5445, 12554, 6865, 11194, 14963, 14952, 5970, 14964, 14965, 2]
 // Exports: default
 
 // Module 9185 (ChannelActions)
@@ -19,13 +19,13 @@ import PhoneHangUpIcon2 from "PhoneHangUpIcon" /* 9194 */;
 import ForumActionCreatorsDefault from "ForumActionCreators" /* 9200 */;
 import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9206 */;
 import showThreadBrowserModalDefault from "showThreadBrowserModal" /* 11194 */;
-import SwipeToMemberListUtils from "SwipeToMemberListUtils" /* 12144 */;
-import useSearchContext from "useSearchContext" /* 12223 */;
-import TrackingDefault from "Tracking" /* 12246 */;
-import GuildDirectorySearchModalActionCreatorsDefault from "GuildDirectorySearchModalActionCreators" /* 13579 */;
-import IconActionButtonDefault from "IconActionButton" /* 14951 */;
-import ConversationCoachmark from "ConversationCoachmark" /* 14962 */;
-import PrivateChannelButtonsDefault from "PrivateChannelButtons" /* 14964 */;
+import SwipeToMemberListUtils from "SwipeToMemberListUtils" /* 12146 */;
+import useSearchContext from "useSearchContext" /* 12225 */;
+import TrackingDefault from "Tracking" /* 12248 */;
+import GuildDirectorySearchModalActionCreatorsDefault from "GuildDirectorySearchModalActionCreators" /* 13580 */;
+import IconActionButtonDefault from "IconActionButton" /* 14952 */;
+import ConversationCoachmark from "ConversationCoachmark" /* 14963 */;
+import PrivateChannelButtonsDefault from "PrivateChannelButtons" /* 14965 */;
 import ActiveThreadsStore from "ActiveThreadsStore" /* 6232 */;
 import ChannelRecord from "ChannelRecord" /* 5154 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
@@ -123,6 +123,7 @@ function ChannelActionButtons(channel) {
     }
     const obj9 = {
       IconComponent: channel(tmp3[12]).ChatIcon,
+      iconSize: "md",
       onPress() {
           screenIndex(items1[13])(channel.guild_id, channel.id);
         },
@@ -435,7 +436,7 @@ export default function ChannelActions(channelId) {
   const tmp5 = View;
   if (obj2.useHasForumSearchQuery(channelId)) {
     const obj4 = { channelId };
-    tmp4Result = tmp4(tmp(14963).ForumChannelCloseSearchButton, obj4);
+    tmp4Result = tmp4(tmp(14964).ForumChannelCloseSearchButton, obj4);
   } else {
     if (!isDM) {
       if (!isMultiUserDM) {

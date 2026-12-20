@@ -1,10 +1,10 @@
-// Module ID: 18687
-// Function ID: 18688
+// Module ID: 18690
+// Function ID: 18691
 // Name: HappeningNowCustomStatus
-// Dependencies: [5, 32, 19, 17, 5688, 17787, 1082, 21, 5299, 575, 563, 6614, 9448, 18688, 18689, 10715, 9339, 17788, 1382, 6023, 10731, 1189, 5827, 2]
+// Dependencies: [5, 32, 19, 17, 5688, 17790, 1082, 21, 5299, 575, 563, 6614, 9448, 18691, 18692, 10715, 9339, 17791, 1382, 6023, 10731, 1189, 5827, 2]
 // Exports: CustomStatusActivityCard
 
-// Module 18687 (HappeningNowCustomStatus)
+// Module 18690 (HappeningNowCustomStatus)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
@@ -15,7 +15,7 @@ import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import PresenceStore from "PresenceStore" /* 5688 */;
-import HappeningNowConstants from "HappeningNowConstants" /* 17787 */;
+import HappeningNowConstants from "HappeningNowConstants" /* 17790 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
@@ -150,7 +150,7 @@ export function CustomStatusActivityCard(user) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -213,7 +213,7 @@ export function CustomStatusActivityCard(user) {
               closure_1_5(emojiSource);
             }
             c3 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           } catch (tmp27) {
             c3 = 3;
             throw tmp27;
@@ -236,7 +236,7 @@ export function CustomStatusActivityCard(user) {
   const joined = items2.join(", ");
   let obj4 = { onPress, width: str, style: tmp.cardContainer, accessibilityLabel: joined, panelVariant, children: tmp15(tmp17, obj5) };
   str = "stretchy";
-  const tmp9Result = activity(17788);
+  const tmp9Result = activity(17791);
   if (fullwidth) {
     str = "full";
   }
@@ -286,7 +286,7 @@ export function CustomStatusActivityCard(user) {
     const Avatar = tmp6(1189).Avatar;
     items6 = [tmp15(Avatar, obj11), , ];
     const obj12 = { noMargin: true, displayNameFont: displayNameStylesFont, children: userTitle };
-    items6[1] = closure_11(user(17788).HappeningNowCardHeader, obj12);
+    items6[1] = closure_11(user(17791).HappeningNowCardHeader, obj12);
     const state = activity.state;
     let num2;
     if (state != null) {
@@ -312,7 +312,7 @@ export function CustomStatusActivityCard(user) {
     items7 = [tmp15(Avatar2, obj16), ];
     const obj17 = { style: tmp.customStatusContextContainer, children: items8 };
     const obj18 = { noMargin: true, displayNameFont: displayNameStylesFont, children: userTitle };
-    items8 = [tmp15(tmp6(17788).HappeningNowCardHeader, obj18), ];
+    items8 = [tmp15(tmp6(17791).HappeningNowCardHeader, obj18), ];
     const obj19 = { ellipsizeMode: "tail", variant: "body-xs/medium", color: "text-default", lineClamp: num, maxFontSizeMultiplier: 2, children: gameMentionsAsPlainText };
     items8[1] = closure_11(user(5827).Text, obj19);
     items7[1] = closure_12(View, obj17);

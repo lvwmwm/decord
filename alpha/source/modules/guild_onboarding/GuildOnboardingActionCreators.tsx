@@ -309,7 +309,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -354,7 +354,7 @@ let obj = {
             return obj;
           }
           c1 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         } catch (tmp13) {
           c1 = 3;
           throw tmp13;

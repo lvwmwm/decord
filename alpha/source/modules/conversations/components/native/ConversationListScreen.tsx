@@ -1,21 +1,21 @@
-// Module ID: 12332
-// Function ID: 12333
+// Module ID: 12334
+// Function ID: 12335
 // Name: ConversationListScreen
-// Dependencies: [5, 32, 19, 17, 12318, 5873, 21, 5299, 575, 12333, 5827, 1114, 1511, 1636, 12337, 504, 11, 12317, 12320, 7694, 2]
+// Dependencies: [5, 32, 19, 17, 12320, 5873, 21, 5299, 575, 12335, 5827, 1114, 1511, 1636, 12339, 504, 11, 12319, 12322, 7694, 2]
 // Exports: default
 
-// Module 12332 (ConversationListScreen)
+// Module 12334 (ConversationListScreen)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import Text_Text from "Text/Text" /* 5827 */;
-import ConversationsAnalytics2 from "ConversationsAnalytics" /* 12320 */;
-import ConversationListItemDefault from "ConversationListItem" /* 12333 */;
+import ConversationsAnalytics2 from "ConversationsAnalytics" /* 12322 */;
+import ConversationListItemDefault from "ConversationListItem" /* 12335 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelConversationsStore from "ChannelConversationsStore" /* 12318 */;
+import ChannelConversationsStore from "ChannelConversationsStore" /* 12320 */;
 import ConversationConstants from "ConversationConstants" /* 5873 */;
 import createStyles_mod from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
@@ -79,7 +79,7 @@ export default function ConversationListScreen() {
   const bottom = guildId(1636)().bottom;
   let tmp3 = closure_14(bottom);
   dependencyMap = tmp3;
-  let obj2 = channelId(12337);
+  let obj2 = channelId(12339);
   const conversationBackoffRef = obj2.useConversationBackoffRef();
   let obj3 = react;
   const tmp5 = first(react.useState(false), 2);
@@ -129,7 +129,7 @@ export default function ConversationListScreen() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c2;
@@ -187,7 +187,7 @@ export default function ConversationListScreen() {
         current2.succeed();
         closure_1_5(false);
         ref = 3;
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       } catch (tmp22) {
         if (0 === c2) {
           ref = 3;

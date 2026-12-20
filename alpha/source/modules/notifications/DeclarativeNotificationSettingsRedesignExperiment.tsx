@@ -1,10 +1,10 @@
-// Module ID: 15945
-// Function ID: 15946
+// Module ID: 15948
+// Function ID: 15949
 // Name: DeclarativeNotificationSettingsRedesignExperiment
 // Dependencies: [1455, 2]
 // Exports: isDeclarativeNotificationSettingsRedesignEnabled, useIsDeclarativeNotificationSettingsRedesignEnabled
 
-// Module 15945 (DeclarativeNotificationSettingsRedesignExperiment)
+// Module 15948 (DeclarativeNotificationSettingsRedesignExperiment)
 import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 

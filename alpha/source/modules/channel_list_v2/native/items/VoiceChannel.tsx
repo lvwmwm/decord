@@ -1,16 +1,16 @@
-// Module ID: 18843
-// Function ID: 18844
+// Module ID: 18846
+// Function ID: 18847
 // Name: VoiceChannel
-// Dependencies: [5, 19, 17, 9873, 5231, 5478, 6167, 5496, 5864, 1071, 21, 575, 6851, 6752, 2127, 9206, 9220, 18842, 18844, 10006, 504, 18835, 10715, 18846, 6791, 8525, 9339, 1259, 18836, 18725, 10762, 1114, 5915, 18736, 18730, 13348, 2]
+// Dependencies: [5, 19, 17, 9873, 5231, 5478, 6167, 5496, 5864, 1071, 21, 575, 6851, 6752, 2127, 9206, 9220, 18845, 18847, 10006, 504, 18838, 10715, 18849, 6791, 8525, 9339, 1259, 18839, 18728, 10762, 1114, 5915, 18739, 18733, 13349, 2]
 
-// Module 18843 (VoiceChannel)
+// Module 18846 (VoiceChannel)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import SortedVoiceStateStore2 from "SortedVoiceStateStore" /* 5496 */;
 import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9339 */;
 import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10762 */;
-import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 13348 */;
+import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 13349 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
 import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9873 */;

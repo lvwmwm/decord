@@ -49,7 +49,7 @@ let obj = function _launchFrame() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -158,7 +158,7 @@ let obj = function _launchFrame() {
                         } else if (arg0 === 2) {
                           return { value, done: true };
                         } else {
-                          return { value: "JSON", done: "+95" };
+                          return { value: "JSON", done: null };
                         }
                       } else {
                         try {
@@ -391,7 +391,7 @@ obj = function _refreshProxyTicket() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c5;
@@ -511,7 +511,7 @@ obj = function _requestProxyTicket() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -677,9 +677,9 @@ export function resetFrameGuestClaims(frameId) {
   const obj2 = { type: "FRAME_SET_PICTURE_IN_PICTURE_INTERACTIVE", frameId, enabled: false };
   obj.dispatch(obj2);
 }
-export function setFrameUserMuted(id, muted) {
+export function setFrameUserMuted(frameId, muted) {
   obj = DispatcherDefault;
-  const obj2 = { type: "FRAME_SET_USER_MUTED", frameId: id, muted };
+  const obj2 = { type: "FRAME_SET_USER_MUTED", frameId, muted };
   obj.dispatch(obj2);
 }
 export function updateFramePanelMode(id, PIP) {

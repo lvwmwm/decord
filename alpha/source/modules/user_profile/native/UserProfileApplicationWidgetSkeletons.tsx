@@ -1,10 +1,10 @@
-// Module ID: 15322
-// Function ID: 15323
+// Module ID: 15325
+// Function ID: 15326
 // Name: UserProfileApplicationWidgetSkeletons
 // Dependencies: [19, 17, 21, 5299, 575, 5827, 2]
 // Exports: ImageSkeleton, TextSkeleton
 
-// Module 15322 (UserProfileApplicationWidgetSkeletons)
+// Module 15325 (UserProfileApplicationWidgetSkeletons)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

@@ -1,10 +1,10 @@
-// Module ID: 12095
-// Function ID: 12096
+// Module ID: 12097
+// Function ID: 12098
 // Name: updateChannelUnreadSettings
 // Dependencies: [6167, 1071, 6168, 1081, 7688, 11267, 7683, 2]
 // Exports: default
 
-// Module 12095 (updateChannelUnreadSettings)
+// Module 12097 (updateChannelUnreadSettings)
 import Constants from "Constants" /* 1071 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import ReadStateConstants from "ReadStateConstants" /* 6168 */;

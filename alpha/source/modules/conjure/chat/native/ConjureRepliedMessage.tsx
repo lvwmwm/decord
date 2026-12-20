@@ -1,14 +1,14 @@
-// Module ID: 19536
-// Function ID: 19537
+// Module ID: 19538
+// Function ID: 19539
 // Name: ConjureRepliedMessage
-// Dependencies: [19, 17, 21, 19528, 5299, 575, 12199, 5499, 19443, 19457, 1114, 4434, 19537, 1189, 5827, 19543, 2]
+// Dependencies: [19, 17, 21, 19530, 5299, 575, 12201, 5499, 19445, 19459, 11014, 1114, 4434, 19539, 1189, 5827, 19545, 2]
 // Exports: default
 
-// Module 19536 (ConjureRepliedMessage)
+// Module 19538 (ConjureRepliedMessage)
 import nativeDefault from "native" /* 575 */;
 import _modDef4434 from "module_4434" /* 4434 */;
-import ConjureDesignFeedback from "ConjureDesignFeedback" /* 19443 */;
-import ConjureNativeStatusLine from "ConjureNativeStatusLine" /* 19528 */;
+import ConjureDesignFeedback from "ConjureDesignFeedback" /* 19445 */;
+import ConjureNativeStatusLine from "ConjureNativeStatusLine" /* 19530 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -21,8 +21,8 @@ let metroImportDefault;
 let metroRequire;
 let obj2;
 let rect;
-let tmp11;
-const ConjureSelectedMentionDefault = tmp11(19543);
+let tmp12;
+const ConjureSelectedMentionDefault = tmp12(19545);
 ({ Pressable: closure_4, View: hasOwnProperty } = react_native);
 ({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
 const diff = ConjureNativeStatusLine.MESSAGE_EDGE_INSET + ConjureNativeStatusLine.MESSAGE_AVATAR_SIZE / 2 - 1;
@@ -44,7 +44,7 @@ export default function ConjureRepliedMessage(replied) {
   replied = replied.replied;
   const onJump = replied.onJump;
   const tmp = closure_8();
-  let obj = replied(12199);
+  let obj = replied(12201);
   const messageAuthorUser = obj.useMessageAuthorUser(replied.userId);
   const obj2 = replied(5499);
   let str = obj2.useName(messageAuthorUser);
@@ -56,52 +56,55 @@ export default function ConjureRepliedMessage(replied) {
     const obj = ConjureDesignFeedback;
     return obj.parseConjureDesignRemark(replied.content);
   }, items);
+  const useConjureMentionNames = replied(19459).useConjureMentionNames;
+  replied(19459);
   let body;
-  const useConjureMentionNames = replied(19457).useConjureMentionNames;
-  replied(19457);
+  const stripConjureDeepLinks = replied(11014).stripConjureDeepLinks;
+  replied(11014);
   if (memo != null) {
     body = memo.body;
   }
   if (body == null) {
     body = replied.content;
   }
-  const str2 = body.replace(/\s+/g, " ");
-  const conjureMentionNames = useConjureMentionNames(str2.trim());
+  const str2 = stripConjureDeepLinks(body);
+  const str3 = str2.replace(/\s+/g, " ");
+  const conjureMentionNames = useConjureMentionNames(str3.trim());
   const obj3 = { style: tmp.root, onPress: onJump, disabled: null == onJump, accessibilityRole: "button", accessibilityLabel: intl.formatToPlainString(_modDef4434.K0046m, { name: str, content: conjureMentionNames }), children: items1 };
   intl = tmp2(1114).intl;
   items1 = [, , , ];
   const obj4 = { style: tmp.spine };
   items1[0] = closure_6(closure_5, obj4);
-  let tmp12Result = null;
-  const tmp10 = closure_4;
-  const tmp13 = closure_5;
+  let tmp13Result = null;
+  const tmp11 = closure_4;
+  const tmp14 = closure_5;
   if (null != messageAuthorUser) {
     const obj5 = { style: tmp.avatar, children: closure_6(ConjureUserAvatar, obj6) };
     obj6 = { userId: replied.userId, size: replied(1189).AvatarSizes.SIZE_16 };
-    ConjureUserAvatar = tmp2(19537).ConjureUserAvatar;
-    tmp12Result = tmp12(tmp13, obj5);
+    ConjureUserAvatar = tmp2(19539).ConjureUserAvatar;
+    tmp13Result = tmp13(tmp14, obj5);
   }
-  items1[1] = tmp12Result;
+  items1[1] = tmp13Result;
   const obj7 = { variant: "body-xs/semibold", color: "text-default", style: tmp.name, lineClamp: 1, children: str };
   items1[2] = closure_6(replied(5827).Text, obj7);
-  let tmp12Result2 = null;
+  let tmp13Result2 = null;
   const obj8 = { variant: "body-xs/medium", color: "interactive-text-default", style: tmp.content, lineClamp: 1, children: items2 };
   const Text = tmp2(5827).Text;
   if (null != memo) {
     const obj9 = { label: memo.label, variant: "body-xs/medium" };
-    tmp12Result2 = tmp12(ConjureSelectedMentionDefault, obj9);
+    tmp13Result2 = tmp13(ConjureSelectedMentionDefault, obj9);
   }
-  items2 = [tmp12Result2, , ];
-  let str3 = null;
+  items2 = [tmp13Result2, , ];
+  let str4 = null;
   if (null != memo) {
-    str3 = null;
+    str4 = null;
     if ("" !== conjureMentionNames) {
-      str3 = " ";
+      str4 = " ";
     }
   }
-  items2[1] = str3;
+  items2[1] = str4;
   items2[2] = conjureMentionNames;
   items1[3] = closure_7(Text, obj8);
-  return closure_7(tmp10, obj3);
+  return closure_7(tmp11, obj3);
 };
 export const REPLY_PREVIEW_HEIGHT = 20;

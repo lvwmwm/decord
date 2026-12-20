@@ -1,10 +1,10 @@
-// Module ID: 12873
-// Function ID: 12874
+// Module ID: 12874
+// Function ID: 12875
 // Name: useUserIsConsideredAdult
 // Dependencies: [1391, 504, 2]
 // Exports: default
 
-// Module 12873 (useUserIsConsideredAdult)
+// Module 12874 (useUserIsConsideredAdult)
 import get_initialized from "get initialized" /* 504 */;
 import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;

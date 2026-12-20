@@ -1,10 +1,10 @@
-// Module ID: 16129
-// Function ID: 16130
+// Module ID: 16132
+// Function ID: 16133
 // Name: UserProfileActivityBadges
-// Dependencies: [19, 17, 21, 5299, 15339, 9451, 5690, 6898, 5689, 10718, 10723, 7998, 16130, 16131, 575, 16132, 8778, 6881, 5827, 12549, 2]
+// Dependencies: [19, 17, 21, 5299, 15342, 9451, 5690, 6898, 5689, 10718, 10723, 7998, 16133, 16134, 575, 16135, 8778, 6881, 5827, 12551, 2]
 // Exports: EpisodeBadge, PartyBadge, TimestampBadge
 
-// Module 16129 (UserProfileActivityBadges)
+// Module 16132 (UserProfileActivityBadges)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ActivityTypes from "ActivityTypes" /* 5689 */;
@@ -12,9 +12,9 @@ import conjurePresenceActivity from "conjurePresenceActivity" /* 5690 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import utils from "utils" /* 8778 */;
 import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 9451 */;
-import useTimestampTickedNow from "useTimestampTickedNow" /* 16130 */;
-import shouldShowActivityTimeBarDefault from "shouldShowActivityTimeBar" /* 16131 */;
-import Badges from "Badges" /* 16132 */;
+import useTimestampTickedNow from "useTimestampTickedNow" /* 16133 */;
+import shouldShowActivityTimeBarDefault from "shouldShowActivityTimeBar" /* 16134 */;
+import Badges from "Badges" /* 16135 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5299 */;
@@ -63,7 +63,7 @@ export function TimestampBadge(activity) {
         flag2 = false;
       }
       if (flag2) {
-        AppsIcon = tmp2(15339).HourglassIcon;
+        AppsIcon = tmp2(15342).HourglassIcon;
       } else {
         if (!isEmbeddedActivityDefault(activity)) {
           const tmp2Result = conjurePresenceActivity;
@@ -129,7 +129,7 @@ export function EpisodeBadge(activity) {
   if (null != episodeBadgeText) {
     const obj = { style: tmp.container, children: items };
     const obj2 = { size: "xxs", color: nativeDefault.colors.TEXT_MUTED };
-    const TopicsIcon = tmp2(12549).TopicsIcon;
+    const TopicsIcon = tmp2(12551).TopicsIcon;
     items = [React3(TopicsIcon, obj2), ];
     const obj3 = { variant: "body-sm/medium", color: "text-muted", children: episodeBadgeText };
     items[1] = React3(Text_Text.Text, obj3);

@@ -51,7 +51,7 @@ let obj = function _listMyProjects() {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c2;
@@ -111,7 +111,7 @@ let obj = function _listMyProjects() {
           }
         }
         c4 = 3;
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       } catch (tmp21) {
         if (0 === c2) {
           c4 = 3;
@@ -142,7 +142,7 @@ obj = function _listGuildProjects() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -196,7 +196,7 @@ obj = function _listGuildProjects() {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         } catch (tmp28) {
           if (0 === c3) {
             c5 = 3;
@@ -233,7 +233,7 @@ obj = function _forgetMissingProjects() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       while (true) {
@@ -285,7 +285,7 @@ obj = function _forgetMissingProjects() {
               }
             }
             c7 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else if (1 === tmp5) {
           c5 = 0;
@@ -314,7 +314,7 @@ obj = function _forgetMissingProjects() {
             c5 = 0;
             closure_0.return();
             c7 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else {
           if (3 === tmp5) {
@@ -351,7 +351,7 @@ obj = function _forgetMissingProjects() {
             c5 = 0;
             closure_0.return();
             c7 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         }
         c5 = 0;
@@ -491,7 +491,7 @@ obj = function _fetchMissingConjureProjectNow() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -537,7 +537,7 @@ obj = function _fetchMissingConjureProjectNow() {
             dispatch(obj);
           }
           c4 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         } catch (tmp24) {
           c4 = 3;
           throw tmp24;
@@ -563,7 +563,7 @@ obj = function _drainMissingProjects() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       while (true) {
@@ -604,7 +604,7 @@ obj = function _drainMissingProjects() {
                 let succeedResult = closure_132_27.succeed();
               }
               c8 = 3;
-              return { value: "JSON", done: "+95" };
+              return { value: "JSON", done: null };
             } else {
               let c6 = 1;
               c1 = tmp12;
@@ -663,7 +663,7 @@ obj = function _requestProjectLimit() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -723,7 +723,7 @@ obj = function _requestProjectLimit() {
             obj2.dispatch(obj7);
           }
           c5 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp26) {
         if (0 === c3) {
@@ -760,7 +760,7 @@ obj = function _getProject() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -950,7 +950,7 @@ obj = function _postProject() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -1061,7 +1061,7 @@ obj = function _fetchConjureApplication() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -1100,7 +1100,7 @@ obj = function _fetchConjureApplication() {
             obj.dispatch(obj7);
           }
           c4 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp17) {
         c4 = 3;
@@ -1127,7 +1127,7 @@ obj = function _refreshPreviewWidgetBranding() {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -1179,7 +1179,7 @@ obj = function _refreshPreviewWidgetBranding() {
           return obj;
         }
         c2 = 3;
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       } catch (tmp16) {
         c2 = 3;
         throw tmp16;
@@ -1201,7 +1201,7 @@ obj = function _refreshPreviewApplication() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -1237,7 +1237,7 @@ obj = function _refreshPreviewApplication() {
           return obj;
         }
         c1 = 3;
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       } catch (tmp8) {
         c1 = 3;
         throw tmp8;
@@ -1287,18 +1287,18 @@ obj = function _updateProjectSettings() {
       }
       const preview_application_id = value.body.preview_application_id;
       closure_131_66(project2, value.body);
-      let tmp39 = null == preview_application_id;
-      if (!tmp39) {
-        tmp39 = null == user.name && null == user.icon && null == user.description && !("cover_image" in user);
-        const tmp42 = null == user.name && null == user.icon && null == user.description && !("cover_image" in user);
+      let tmp39 = null != preview_application_id;
+      if (tmp39) {
+        tmp39 = null != user.name || "icon" in user || null != user.description || "cover_image" in user;
+        const tmp42 = null != user.name || "icon" in user || null != user.description || "cover_image" in user;
       }
-      if (!tmp39) {
+      if (tmp39) {
         const promise = closure_131_54(preview_application_id);
         promise.catch(() => {
 
         });
-        const tmp55 = null == user.name && null == user.icon;
-        if (!tmp55) {
+        const tmp55 = null != user.name || "icon" in user;
+        if (tmp55) {
           const obj4 = closure_131_0(closure_131_3[26]);
           obj4.ignoreErrors(closure_131_56(preview_application_id));
         }
@@ -1326,7 +1326,7 @@ obj = function _setConjureProjectServer() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -1364,7 +1364,7 @@ obj = function _setConjureProjectServer() {
           }
           closure_131_71(closure_0);
           c5 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp25) {
         c5 = 3;
@@ -1387,7 +1387,7 @@ obj = function _fetchApplicationChannels() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -1460,7 +1460,7 @@ obj = function _deleteProject() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -1540,7 +1540,7 @@ obj = function _makeConjureProjectPersonal() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -1577,7 +1577,7 @@ obj = function _makeConjureProjectPersonal() {
         } else {
           closure_2(closure_1, value.body);
           c4 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp7) {
         c4 = 3;
@@ -1621,7 +1621,7 @@ obj = function _grantConjureDiscordAccess() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -1658,7 +1658,7 @@ obj = function _grantConjureDiscordAccess() {
         } else {
           closure_2(closure_1, value.body);
           c4 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp7) {
         c4 = 3;
@@ -1681,7 +1681,7 @@ obj = function _installConjureProjectForCollaborator() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -1718,7 +1718,7 @@ obj = function _installConjureProjectForCollaborator() {
         } else {
           closure_2(closure_1, value.body);
           c4 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp7) {
         c4 = 3;

@@ -1,14 +1,14 @@
-// Module ID: 19155
-// Function ID: 19156
+// Module ID: 19158
+// Function ID: 19159
 // Name: useSoundboardConfig
-// Dependencies: [19, 5151, 2139, 5148, 504, 19156, 19133, 7830, 5135, 14711, 1114, 2]
+// Dependencies: [19, 5151, 2139, 5146, 504, 19159, 19136, 7830, 5135, 14712, 1114, 2]
 // Exports: default
 
-// Module 19155 (useSoundboardConfig)
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5148 */;
+// Module 19158 (useSoundboardConfig)
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5146 */;
 import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7830 */;
-import canChannelUseSoundboardDefault from "canChannelUseSoundboard" /* 14711 */;
-import soundboard_SoundboardActionCreators from "soundboard/SoundboardActionCreators" /* 19133 */;
+import canChannelUseSoundboardDefault from "canChannelUseSoundboard" /* 14712 */;
+import soundboard_SoundboardActionCreators from "soundboard/SoundboardActionCreators" /* 19136 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import MediaEngineStore from "MediaEngineStore" /* 2139 */;

@@ -1,10 +1,10 @@
-// Module ID: 14195
-// Function ID: 14196
+// Module ID: 14196
+// Function ID: 14197
 // Name: GiftingSKUCardsGrid
-// Dependencies: [19, 17, 8427, 2118, 8428, 8429, 1071, 8901, 21, 575, 5299, 8807, 8940, 8912, 6023, 8939, 8904, 8924, 5818, 5296, 5854, 8896, 5333, 12123, 6933, 5827, 1114, 1502, 12, 2]
+// Dependencies: [19, 17, 8427, 2118, 8428, 8429, 1071, 8901, 21, 575, 5299, 8807, 8940, 8912, 6023, 8939, 8904, 8924, 5818, 5296, 5854, 8896, 5333, 12125, 6933, 5827, 1114, 1502, 12, 2]
 // Exports: default
 
-// Module 14195 (GiftingSKUCardsGrid)
+// Module 14196 (GiftingSKUCardsGrid)
 import _modDef12 from "module_12" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -20,7 +20,7 @@ import ProfileEffectRecord from "ProfileEffectRecord" /* 8428 */;
 import ProfileFrameRecord from "ProfileFrameRecord" /* 8429 */;
 import CheckmarkLargeBoldIcon from "CheckmarkLargeBoldIcon" /* 8896 */;
 import CollectiblesPreviewConstants from "CollectiblesPreviewConstants" /* 8901 */;
-import useFetchCollectiblesProduct from "useFetchCollectiblesProduct" /* 12123 */;
+import useFetchCollectiblesProduct from "useFetchCollectiblesProduct" /* 12125 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

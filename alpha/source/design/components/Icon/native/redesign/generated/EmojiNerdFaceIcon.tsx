@@ -1,14 +1,14 @@
-// Module ID: 17878
-// Function ID: 17879
+// Module ID: 17881
+// Function ID: 17882
 // Name: EmojiNerdFaceIcon
-// Dependencies: [19, 21, 575, 6022, 17879, 2]
+// Dependencies: [19, 21, 575, 6022, 17882, 2]
 // Exports: EmojiNerdFaceIcon
 
-// Module 17878 (EmojiNerdFaceIcon)
+// Module 17881 (EmojiNerdFaceIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6022 */;
-import AssetRegistry from "AssetRegistry" /* 17879 */;
+import AssetRegistry from "AssetRegistry" /* 17882 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

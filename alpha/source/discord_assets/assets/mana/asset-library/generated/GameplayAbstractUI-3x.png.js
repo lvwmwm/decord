@@ -1,8 +1,8 @@
-// Module ID: 20127
-// Function ID: 20128
+// Module ID: 20129
+// Function ID: 20130
 // Dependencies: [2]
 
-// Module 20127
+// Module 20129
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/GameplayAbstractUI-3x.png.js");

@@ -1,16 +1,16 @@
-// Module ID: 12907
-// Function ID: 12908
+// Module ID: 12908
+// Function ID: 12909
 // Name: FamilyCenterNativeUtils
-// Dependencies: [12106, 8417, 1071, 1259, 8419, 5875, 12908, 2127, 2]
+// Dependencies: [12108, 8417, 1071, 1259, 8419, 5875, 12909, 2127, 2]
 // Exports: handleFamilyCenterQRCodeScan, resumeFamilyCenterConnection
 
-// Module 12907 (FamilyCenterNativeUtils)
+// Module 12908 (FamilyCenterNativeUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import asyncRequire from "asyncRequire" /* 2127 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5875 */;
 import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8419 */;
-import FamilyCenterPendingConnectionStore from "FamilyCenterPendingConnectionStore" /* 12106 */;
+import FamilyCenterPendingConnectionStore from "FamilyCenterPendingConnectionStore" /* 12108 */;
 import FamilyCenterConstants from "FamilyCenterConstants" /* 8417 */;
 import size from "module_2" /* 2 */;
 
@@ -34,7 +34,7 @@ export function handleFamilyCenterQRCodeScan(pathname, FamilyCenterQRCodeScan) {
     obj3.setPendingConnection(match[1], match[2]);
     const obj5 = { userId: match[1], linkCode: match[2] };
     const obj4 = ModalActionCreatorsDefault;
-    obj4.pushLazy(asyncRequire(12908, dependencyMap.paths), obj5, c7);
+    obj4.pushLazy(asyncRequire(12909, dependencyMap.paths), obj5, c7);
   }
 }
 export function resumeFamilyCenterConnection() {
@@ -46,7 +46,7 @@ export function resumeFamilyCenterConnection() {
     const obj4 = { userId: null, linkCode: null };
     ({ teenId: obj3.userId, linkCode: obj3.linkCode } = pendingConnection);
     const obj2 = ModalActionCreatorsDefault;
-    obj2.pushLazy(asyncRequire(12908, dependencyMap.paths), obj4, c7);
+    obj2.pushLazy(asyncRequire(12909, dependencyMap.paths), obj4, c7);
     flag = true;
   }
   return flag;

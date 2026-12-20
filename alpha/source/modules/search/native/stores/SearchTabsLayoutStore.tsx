@@ -1,20 +1,20 @@
-// Module ID: 12256
-// Function ID: 12257
+// Module ID: 12258
+// Function ID: 12259
 // Name: SearchTabsLayoutStore
-// Dependencies: [12228, 5151, 8379, 12257, 12258, 12259, 12239, 9188, 558, 12232, 12227, 12229, 504, 572, 2]
+// Dependencies: [12230, 5151, 8379, 12259, 12260, 12261, 12241, 9188, 558, 12234, 12229, 12231, 504, 572, 2]
 
-// Module 12256 (SearchTabsLayoutStore)
+// Module 12258 (SearchTabsLayoutStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SmartSearchUtils from "SmartSearchUtils" /* 12227 */;
-import SearchUtils from "SearchUtils" /* 12232 */;
-import SmartSearchResultsStore from "SmartSearchResultsStore" /* 12228 */;
+import SmartSearchUtils from "SmartSearchUtils" /* 12229 */;
+import SearchUtils from "SearchUtils" /* 12234 */;
+import SmartSearchResultsStore from "SmartSearchResultsStore" /* 12230 */;
 import ChannelStore_mod from "ChannelStore" /* 5151 */;
 import SearchMessageStore_mod from "SearchMessageStore" /* 8379 */;
-import SearchGuildChannelTabStore from "SearchGuildChannelTabStore" /* 12257 */;
-import SearchMemberTabStore from "SearchMemberTabStore" /* 12258 */;
-import SearchPeopleTabStore from "SearchPeopleTabStore" /* 12259 */;
-import SearchQueryStore from "SearchQueryStore" /* 12239 */;
+import SearchGuildChannelTabStore from "SearchGuildChannelTabStore" /* 12259 */;
+import SearchMemberTabStore from "SearchMemberTabStore" /* 12260 */;
+import SearchPeopleTabStore from "SearchPeopleTabStore" /* 12261 */;
+import SearchQueryStore from "SearchQueryStore" /* 12241 */;
 import SearchConstants from "SearchConstants" /* 9188 */;
 import size from "module_2" /* 2 */;
 
@@ -118,7 +118,7 @@ function computeLayoutForState(value) {
         const tmp11 = searchResultsQuery;
         const tmp8 = require;
         if (null != totalCount2) {
-          const tmp8Result = tmp8(12227);
+          const tmp8Result = tmp8(12229);
           sum = totalCount2 + tmp8Result.getSmartSearchCitationsCount(tmp10, tmp11, totalCount2 > 0);
         }
         acc[item] = sum;
@@ -157,7 +157,7 @@ function computeLayoutForState(value) {
               if (tmp8) {
                 const tmp4Result = SmartSearchUtils;
                 const smartSearchStatus = tmp4Result.getSmartSearchStatus(smartSearchQuery);
-                tmp8 = smartSearchStatus === tmp4(12229).SmartSearchStatus.LOADING;
+                tmp8 = smartSearchStatus === tmp4(12231).SmartSearchStatus.LOADING;
               }
               flag = tmp8;
             }

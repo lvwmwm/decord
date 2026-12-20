@@ -1,14 +1,14 @@
-// Module ID: 12563
-// Function ID: 12564
+// Module ID: 12565
+// Function ID: 12566
 // Name: getRemoteJoinableActivityPlatform
-// Dependencies: [7677, 5490, 1071, 1362, 8010, 1409, 12564, 2]
+// Dependencies: [7677, 5490, 1071, 1362, 8010, 1409, 12566, 2]
 // Exports: getRemoteJoinableActivityPlatform
 
-// Module 12563 (getRemoteJoinableActivityPlatform)
+// Module 12565 (getRemoteJoinableActivityPlatform)
 import Constants from "Constants" /* 1071 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1362 */;
 import FlagUtils from "FlagUtils" /* 1409 */;
-import ActivityFlagUtils from "ActivityFlagUtils" /* 12564 */;
+import ActivityFlagUtils from "ActivityFlagUtils" /* 12566 */;
 import ConnectedAppsStore from "ConnectedAppsStore" /* 7677 */;
 import SessionsStore from "SessionsStore" /* 5490 */;
 import size from "module_2" /* 2 */;

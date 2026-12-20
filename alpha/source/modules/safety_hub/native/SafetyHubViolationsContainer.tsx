@@ -1,10 +1,10 @@
-// Module ID: 17119
-// Function ID: 17120
+// Module ID: 17122
+// Function ID: 17123
 // Name: SafetyHubViolationsContainer
-// Dependencies: [32, 19, 17, 8139, 8113, 1071, 21, 5299, 575, 12876, 8171, 5827, 1114, 14207, 13255, 8112, 11, 17120, 8114, 5875, 12874, 2127, 12879, 504, 1259, 12877, 2]
+// Dependencies: [32, 19, 17, 8139, 8113, 1071, 21, 5299, 575, 12877, 8171, 5827, 1114, 14208, 13256, 8112, 11, 17123, 8114, 5875, 12875, 2127, 12880, 504, 1259, 12878, 2]
 // Exports: ConnectedSafetyHubViolationsContainer
 
-// Module 17119 (SafetyHubViolationsContainer)
+// Module 17122 (SafetyHubViolationsContainer)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1114 */;
@@ -15,8 +15,8 @@ import ModalActionCreatorsDefault from "ModalActionCreators" /* 5875 */;
 import SafetyHubUtils from "SafetyHubUtils" /* 8112 */;
 import SafetyHubModels from "SafetyHubModels" /* 8114 */;
 import WarningIcon2 from "WarningIcon" /* 8171 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 12876 */;
-import useSafetyHubClassifications from "useSafetyHubClassifications" /* 12877 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 12877 */;
+import useSafetyHubClassifications from "useSafetyHubClassifications" /* 12878 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -96,9 +96,9 @@ function SafetyHubViolationsHeader(arg0) {
   items1[1] = unpackModuleId(Text2, { variant: "footnote/normal", color: "text-muted", children: stringResult });
   items[1] = authStore2(metroRequire, obj4);
   if (opened) {
-    ChevronSmallDownIcon = tmp7(14207).ChevronSmallUpIcon;
+    ChevronSmallDownIcon = tmp7(14208).ChevronSmallUpIcon;
   } else {
-    ChevronSmallDownIcon = tmp7(13255).ChevronSmallDownIcon;
+    ChevronSmallDownIcon = tmp7(13256).ChevronSmallDownIcon;
   }
   const obj7 = { size: "md", style: tmp.chevron };
   items[2] = unpackModuleId(ChevronSmallDownIcon, obj7);
@@ -229,7 +229,7 @@ function ClassificationDetail(classification) {
     onPress() {
       const obj = ModalActionCreatorsDefault;
       const obj2 = { classificationId: id, source: metroImportAll.StandingTab };
-      obj.pushLazy(asyncRequire(12874, dependencyMap.paths), obj2);
+      obj.pushLazy(asyncRequire(12875, dependencyMap.paths), obj2);
     },
     children: tmp12(closure_6, obj5)
   };
@@ -258,7 +258,7 @@ class SafetyHubViolationsContainer {
     let obj11;
     let obj9;
     let status;
-    const f114619 = (classification) => {
+    const f114648 = (classification) => {
       const obj = { classification };
       return closure_1_11(ClassificationDetail, obj, classification.id);
     };
@@ -273,7 +273,7 @@ class SafetyHubViolationsContainer {
     const tmp4 = first1(react.useState(3), 2);
     first1 = tmp4[0];
     react = tmp4[1];
-    let obj = classifications(12879);
+    let obj = classifications(12880);
     const safetyHubAccountStanding = obj.useSafetyHubAccountStanding();
     const items = [memo];
     const obj2 = classifications(504);
@@ -308,9 +308,9 @@ class SafetyHubViolationsContainer {
     items3[0] = closure_11(SafetyHubViolationsHeader, obj4);
     if (opened) {
       const obj5 = { style: tmp.separator };
-      const items4 = [closure_11(stateFromStores, obj5), memo.length > 0 && memo.map(f114619), , , ];
+      const items4 = [closure_11(stateFromStores, obj5), memo.length > 0 && memo.map(f114648), , , ];
       let tmp11Result = memo.length < classifications.length;
-      memo.length > 0 && memo.map(f114619);
+      memo.length > 0 && memo.map(f114648);
       if (tmp11Result) {
         const obj6 = { children: items5 };
         const obj7 = { style: tmp.separator };

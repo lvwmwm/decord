@@ -1,10 +1,10 @@
-// Module ID: 15703
-// Function ID: 15704
+// Module ID: 15706
+// Function ID: 15707
 // Name: GuildSettingsServerTagPreview
-// Dependencies: [5, 32, 19, 17, 1391, 8516, 21, 5299, 575, 504, 5923, 1418, 15704, 5827, 1114, 5826, 6023, 15705, 9459, 15706, 15750, 5841, 6926, 2]
+// Dependencies: [5, 32, 19, 17, 1391, 8516, 21, 5299, 575, 504, 5923, 1418, 15707, 5827, 1114, 5826, 6023, 15708, 9459, 15709, 15753, 5841, 6926, 2]
 // Exports: default
 
-// Module 15703 (GuildSettingsServerTagPreview)
+// Module 15706 (GuildSettingsServerTagPreview)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import GuildTagConstants from "GuildTagConstants" /* 8516 */;
@@ -123,7 +123,7 @@ export default function GuildSettingsServerTagPreview(guildId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -163,7 +163,7 @@ export default function GuildSettingsServerTagPreview(guildId) {
             }
           }
           c3 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp18) {
         c3 = 3;
@@ -188,7 +188,7 @@ export default function GuildSettingsServerTagPreview(guildId) {
   let obj5 = { style: items3, children: items4 };
   items3 = [, ];
   ({ message: arr4[0], unfocused: arr4[1] } = tmp);
-  const obj6 = { source: tmp4(15705), style: tmp.avatar, importantForAccessibility: "no" };
+  const obj6 = { source: tmp4(15708), style: tmp.avatar, importantForAccessibility: "no" };
   const tmp4Result = tmp4(6023);
   items4 = [tmp17(tmp4Result, obj6), ];
   const obj7 = { style: tmp.messageBody, children: items5 };
@@ -216,7 +216,7 @@ export default function GuildSettingsServerTagPreview(guildId) {
     const BaseGuildTagChiplet = tmp2(9459).BaseGuildTagChiplet;
     if (null != badge) {
       size = { badge, primaryTintColor: primaryColor, secondaryTintColor: secondaryColor, width: null, height: null };
-      const GuildBadge = tmp2(15706).GuildBadge;
+      const GuildBadge = tmp2(15709).GuildBadge;
       ({ SIZE_12: obj15.width, SIZE_12: obj15.height } = GuildTagBadgeSize);
       tmp17Result = tmp17(GuildBadge, size);
     }
@@ -233,7 +233,7 @@ export default function GuildSettingsServerTagPreview(guildId) {
   const obj16 = { style: items10, children: items11 };
   items10 = [, ];
   ({ message: arr11[0], unfocused: arr11[1] } = tmp);
-  const obj17 = { source: tmp4(15750), style: tmp.avatar, importantForAccessibility: "no" };
+  const obj17 = { source: tmp4(15753), style: tmp.avatar, importantForAccessibility: "no" };
   const tmp4Result2 = tmp4(6023);
   items11 = [tmp17(tmp4Result2, obj17), ];
   const obj18 = { style: tmp.messageBody, children: items12 };

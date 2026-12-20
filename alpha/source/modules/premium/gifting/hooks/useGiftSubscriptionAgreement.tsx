@@ -1,10 +1,10 @@
-// Module ID: 12117
-// Function ID: 12118
+// Module ID: 12119
+// Function ID: 12120
 // Name: useGiftSubscriptionAgreement
-// Dependencies: [5, 32, 19, 6081, 12112, 2]
+// Dependencies: [5, 32, 19, 6081, 12114, 2]
 // Exports: default
 
-// Module 12117 (useGiftSubscriptionAgreement)
+// Module 12119 (useGiftSubscriptionAgreement)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -43,7 +43,7 @@ export default function useGiftSubscriptionAgreement(code) {
             const obj4 = { value, done: true };
             return obj4;
           } else {
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else {
           let c4;
@@ -85,7 +85,7 @@ export default function useGiftSubscriptionAgreement(code) {
               }
               tmp(true);
               c6 = 3;
-              return { value: "JSON", done: "+95" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp19) {
             closure_3 = tmp19;

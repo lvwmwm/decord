@@ -1,10 +1,10 @@
-// Module ID: 18309
-// Function ID: 18310
+// Module ID: 18312
+// Function ID: 18313
 // Name: UserSettingsDesignSystemContextMenu
-// Dependencies: [19, 17, 21, 14097, 7531, 8550, 12299, 6046, 18310, 18311, 12294, 5299, 575, 12, 10131, 5841, 6926, 5827, 2]
+// Dependencies: [19, 17, 21, 14098, 7531, 8550, 12301, 6046, 18313, 18314, 12296, 5299, 575, 12, 10131, 5841, 6926, 5827, 2]
 // Exports: default
 
-// Module 18309 (UserSettingsDesignSystemContextMenu)
+// Module 18312 (UserSettingsDesignSystemContextMenu)
 import _mod12 from "module_12" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5827 */;
@@ -13,11 +13,11 @@ import AssetRegistryDefault from "AssetRegistry" /* 6046 */;
 import Card_Card from "Card/Card" /* 6926 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 7531 */;
 import AssetRegistryDefault3 from "AssetRegistry" /* 8550 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 12294 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 12299 */;
-import AssetRegistryDefault6 from "AssetRegistry" /* 14097 */;
-import AssetRegistryDefault7 from "AssetRegistry" /* 18310 */;
-import AssetRegistryDefault8 from "AssetRegistry" /* 18311 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 12296 */;
+import AssetRegistryDefault5 from "AssetRegistry" /* 12301 */;
+import AssetRegistryDefault6 from "AssetRegistry" /* 14098 */;
+import AssetRegistryDefault7 from "AssetRegistry" /* 18313 */;
+import AssetRegistryDefault8 from "AssetRegistry" /* 18314 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

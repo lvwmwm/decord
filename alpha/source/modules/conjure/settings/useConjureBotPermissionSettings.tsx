@@ -135,7 +135,7 @@ export default function useConjureBotPermissionSettings(arg0) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else {
           let c2;
@@ -172,7 +172,7 @@ export default function useConjureBotPermissionSettings(arg0) {
                 c2 = 0;
               }
               c0 = 3;
-              return { value: "JSON", done: "+95" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp7) {
             if (0 === c2) {
@@ -259,7 +259,7 @@ export default function useConjureBotPermissionSettings(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c5;
@@ -316,7 +316,7 @@ export default function useConjureBotPermissionSettings(arg0) {
           c5 = 0;
           closure_1_7(null);
           c6 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp19) {
         closure_4 = tmp19;

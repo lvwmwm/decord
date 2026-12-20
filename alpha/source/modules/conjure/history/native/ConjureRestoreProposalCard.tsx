@@ -1,10 +1,10 @@
-// Module ID: 19667
-// Function ID: 19668
+// Module ID: 19669
+// Function ID: 19670
 // Name: ConjureRestoreProposalCard
 // Dependencies: [19, 21, 11109, 10999, 5826, 5827, 1114, 4434, 5841, 2]
 // Exports: default
 
-// Module 19667 (ConjureRestoreProposalCard)
+// Module 19669 (ConjureRestoreProposalCard)
 import intl3 from "intl" /* 1114 */;
 import _modDef4434 from "module_4434" /* 4434 */;
 import Stack_Stack from "Stack/Stack" /* 5826 */;

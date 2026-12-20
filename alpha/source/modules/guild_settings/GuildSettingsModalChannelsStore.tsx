@@ -1,9 +1,9 @@
-// Module ID: 18750
-// Function ID: 18751
+// Module ID: 18753
+// Function ID: 18754
 // Name: GuildSettingsModalChannelsStore
 // Dependencies: [109, 5154, 5230, 5231, 1071, 5502, 7681, 12, 504, 572, 2]
 
-// Module 18750 (GuildSettingsModalChannelsStore)
+// Module 18753 (GuildSettingsModalChannelsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import getFlattedChannelListDefault from "getFlattedChannelList" /* 7681 */;
@@ -25,7 +25,7 @@ let map1;
 let metroImportAll;
 let metroImportDefault;
 let metroRequire;
-const f118215 = (channel) => channel.channel.id;
+const f118244 = (channel) => channel.channel.id;
 function sortCategoryList(channel, channel2) {
   let num;
   channel = channel.channel;
@@ -126,7 +126,7 @@ function buildSortedChannels() {
       }
       return tmp;
     });
-    closure_15 = arr4.map(f118215);
+    closure_15 = arr4.map(f118244);
   }
 }
 let closure_3 = ["lock_permissions", "id"];
@@ -273,7 +273,7 @@ let obj = {
           }
           return tmp;
         });
-        closure_15 = arr.map(f118215);
+        closure_15 = arr.map(f118244);
       }
     }
   },
@@ -290,7 +290,7 @@ let obj = {
         }
         return tmp;
       });
-      closure_15 = arr.map(f118215);
+      closure_15 = arr.map(f118244);
     }
   },
   GUILD_SETTINGS_MODAL_LOCAL_SORT_CHANGE: function handleLocalSortChange(updates) {

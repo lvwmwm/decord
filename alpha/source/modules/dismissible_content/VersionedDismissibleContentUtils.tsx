@@ -1,7 +1,7 @@
 // Module ID: 5149
 // Function ID: 5150
 // Name: VersionedDismissibleContentUtils
-// Dependencies: [5150, 8437, 1393, 5135, 14886, 16325, 2125, 16326, 5162, 2]
+// Dependencies: [5150, 8437, 1393, 5135, 14887, 16328, 2125, 16329, 5162, 2]
 // Exports: getVersionedDismissibleContentCurrentVersion
 
 // Module 5149 (VersionedDismissibleContentUtils)
@@ -9,8 +9,8 @@ import PremiumConstants from "PremiumConstants" /* 1393 */;
 import Server from "Server" /* 2125 */;
 import dismissible_content from "dismissible_content" /* 5135 */;
 import TypeUtils from "TypeUtils" /* 5162 */;
-import AppLauncherBadgeUtils from "AppLauncherBadgeUtils" /* 16325 */;
-import WideBannerDismissibleContentVersion from "WideBannerDismissibleContentVersion" /* 16326 */;
+import AppLauncherBadgeUtils from "AppLauncherBadgeUtils" /* 16328 */;
+import WideBannerDismissibleContentVersion from "WideBannerDismissibleContentVersion" /* 16329 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5150 */;
 import CollectiblesMarketingsStore from "CollectiblesMarketingsStore" /* 8437 */;
 import size from "module_2" /* 2 */;
@@ -59,7 +59,7 @@ export function getVersionedDismissibleContentCurrentVersion(id) {
       }
     }
   }
-  const marketingBySurface = CollectiblesMarketingsStore.getMarketingBySurface(tmp(14886).CollectiblesMarketingSurface.MOBILE_SHOP_BUTTON);
+  const marketingBySurface = CollectiblesMarketingsStore.getMarketingBySurface(tmp(14887).CollectiblesMarketingSurface.MOBILE_SHOP_BUTTON);
   let num5;
   if (marketingBySurface != null) {
     num5 = marketingBySurface.version;

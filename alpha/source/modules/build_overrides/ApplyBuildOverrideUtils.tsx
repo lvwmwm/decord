@@ -1,10 +1,10 @@
-// Module ID: 12602
-// Function ID: 12603
+// Module ID: 12604
+// Function ID: 12605
 // Name: ApplyBuildOverrideUtils
 // Dependencies: [5, 502, 11299, 1288, 1379, 8099, 2]
 // Exports: applyPublicBuildOverride, applyStaffBuildOverride, clearBuildOverride, getPublicBuildOverrideLink
 
-// Module 12602 (ApplyBuildOverrideUtils)
+// Module 12604 (ApplyBuildOverrideUtils)
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import BuildOverrideUtils from "BuildOverrideUtils" /* 1379 */;
 import getRequestFailureMessageDefault from "getRequestFailureMessage" /* 8099 */;
@@ -30,7 +30,7 @@ let obj = function _applyStaffBuildOverride() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c5;
@@ -128,7 +128,7 @@ obj = function _applyPublicBuildOverride() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -233,7 +233,7 @@ let closure_0 = _asyncToGenerator(async (arg0, value) => {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -262,7 +262,7 @@ let closure_0 = _asyncToGenerator(async (arg0, value) => {
         return obj;
       } else {
         c1 = 3;
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } catch (tmp7) {
       c1 = 3;

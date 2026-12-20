@@ -1,18 +1,14 @@
 // Module ID: 16606
 // Function ID: 16607
-// Dependencies: []
+// Dependencies: [16590, 16607]
 
 // Module 16606
-let all = typeof document === "object";
-if (typeof document === "object") {
-  const _document = document;
-  all = document.all;
-}
-if (undefined === all) {
-  let fn;
-  if (undefined !== all) {
-    fn = (fn) => typeof fn === "function" || fn === all;
-  }
-  module.exports = fn;
-}
-fn = (fn) => typeof fn === "function";
+import _mod16590 from "module_16590" /* 16590 */;
+import _mod16607 from "module_16607" /* 16607 */;
+
+let closure_2 = _mod16590({}.hasOwnProperty);
+const tmp = Object.hasOwn || (function hasOwn(arg0, arg1) {
+  return closure_2(_mod16607(arg0), arg1);
+});
+
+export default tmp;

@@ -1,7 +1,7 @@
 // Module ID: 11942
 // Function ID: 11943
 // Name: ChatView
-// Dependencies: [19, 17, 5882, 5154, 5151, 6235, 1071, 21, 5299, 575, 5893, 504, 1114, 11943, 6786, 11965, 11966, 9836, 10898, 11968, 7679, 11973, 11996, 12101, 13281, 13739, 1382, 13918, 13919, 13556, 13923, 13926, 12201, 13931, 10701, 9, 1189, 13945, 14085, 2]
+// Dependencies: [19, 17, 5882, 5154, 5151, 6235, 1071, 21, 5299, 575, 5893, 504, 1114, 11943, 6786, 11965, 11966, 9836, 10898, 11968, 7679, 11973, 11996, 12103, 13282, 13740, 1382, 13919, 13920, 13557, 13924, 13927, 12203, 13932, 10701, 9, 1189, 13946, 14086, 2]
 
 // Module 11942 (ChatView)
 import react_native from "react-native" /* 17 */;
@@ -15,11 +15,11 @@ import LazyLoadedThreadManagerDefault from "LazyLoadedThreadManager" /* 10898 */
 import SummaryActionCreators from "SummaryActionCreators" /* 11968 */;
 import ChatViewWrapperDefault from "ChatViewWrapper" /* 11973 */;
 import ChatViewStickyHeaderDefault from "ChatViewStickyHeader" /* 11996 */;
-import MessagesDefault from "Messages" /* 12101 */;
-import ChatInputDefault from "ChatInput" /* 13281 */;
-import ChatBeginningRowDefault from "ChatBeginningRow" /* 13739 */;
-import ChannelSafeAreaBottomDefault from "ChannelSafeAreaBottom" /* 13923 */;
-import VoiceMessageOverlayDefault from "VoiceMessageOverlay" /* 13926 */;
+import MessagesDefault from "Messages" /* 12103 */;
+import ChatInputDefault from "ChatInput" /* 13282 */;
+import ChatBeginningRowDefault from "ChatBeginningRow" /* 13740 */;
+import ChannelSafeAreaBottomDefault from "ChannelSafeAreaBottom" /* 13924 */;
+import VoiceMessageOverlayDefault from "VoiceMessageOverlay" /* 13927 */;
 import react from "react" /* 19 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5882 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
@@ -184,9 +184,9 @@ const memoResult = react.memo(function ChatView(alwaysRespectKeyboard) {
     const obj = flag(dependencyMap[20]);
     const result = obj.clearOldestUnreadMessageId(ref.current);
   }, []);
-  let obj3 = { profile: tmp3(12201).Profiles.ChatView, children: items10 };
-  const tmp18 = channelId(12201);
-  items10 = [stateFromStores(channelId(13931), { channelId, guildId }), , ];
+  let obj3 = { profile: tmp3(12203).Profiles.ChatView, children: items10 };
+  const tmp18 = channelId(12203);
+  items10 = [stateFromStores(channelId(13932), { channelId, guildId }), , ];
   let tmp19Result = null;
   const tmp17 = channel;
   if (!flag2) {
@@ -226,20 +226,20 @@ const memoResult = react.memo(function ChatView(alwaysRespectKeyboard) {
       const tmp8 = channel;
       if (!obj6.isAndroid()) {
         const obj7 = { channelId: tmp8.id, messagesRef: tmp11 };
-        tmp7Result = tmp7(tmp3(13918), obj7);
+        tmp7Result = tmp7(tmp3(13919), obj7);
       }
       items1[1] = tmp7Result;
       let tmp7Result3 = null;
       if (c16) {
         const obj8 = { screenIndex: createChannelRecord };
-        tmp7Result3 = tmp7(tmp3(13919), obj8);
+        tmp7Result3 = tmp7(tmp3(13920), obj8);
       }
       items1[2] = tmp7Result3;
       let tmp7Result4 = null;
       const tmp14Result = PlatformUtils;
       if (tmp14Result.isAndroid()) {
         const obj9 = { channelId, screenIndex: createChannelRecord, onJumpToPresent: tmp12 };
-        tmp7Result4 = tmp7(tmp3(13556), obj9);
+        tmp7Result4 = tmp7(tmp3(13557), obj9);
       }
       const obj10 = { children: items2 };
       items1[3] = tmp7Result4;
@@ -261,12 +261,12 @@ const memoResult = react.memo(function ChatView(alwaysRespectKeyboard) {
       tmp10Result4.setInterstitial("EmptyState");
     } else if (channel.isDirectory()) {
       let obj5 = { channel, guildId };
-      tmp19Result2 = tmp19(tmp10(13945), obj5);
+      tmp19Result2 = tmp19(tmp10(13946), obj5);
       const tmp10Result5 = channelId(9);
       tmp10Result5.setInterstitial("GuildDirectory");
     } else if (channel.isForumLikeChannel()) {
       let obj6 = { channel };
-      tmp19Result2 = tmp19(tmp10(14085), obj6);
+      tmp19Result2 = tmp19(tmp10(14086), obj6);
       const tmp10Result6 = channelId(9);
       tmp10Result6.setInterstitial("ForumChannel");
     } else {

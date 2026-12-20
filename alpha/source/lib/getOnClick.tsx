@@ -1,7 +1,7 @@
 // Module ID: 8061
 // Function ID: 8062
 // Name: getOnClick
-// Dependencies: [32, 5, 2173, 5938, 7820, 502, 5212, 5163, 5926, 6235, 5203, 5669, 6164, 1071, 1073, 7821, 572, 5927, 8062, 9235, 2127, 6702, 7801, 9360, 15384, 5925, 5929, 5948, 6011, 1259, 13264, 11040, 15155, 11034, 13267, 15385, 5949, 10635, 9804, 1383, 9809, 6178, 5692, 15386, 5950, 6054, 8421, 5687, 5872, 8771, 12448, 2]
+// Dependencies: [32, 5, 2173, 5938, 7820, 502, 5212, 5163, 5926, 6235, 5203, 5669, 6164, 1071, 1073, 7821, 572, 5927, 8062, 9235, 2127, 6702, 7801, 9360, 15387, 5925, 5929, 5948, 6011, 1259, 13265, 11040, 15158, 11034, 13268, 15388, 5949, 10635, 9804, 1383, 9809, 6178, 5692, 15389, 5950, 6054, 8421, 5687, 5872, 8771, 12450, 2]
 // Exports: default
 
 // Module 8061 (getOnClick)
@@ -20,9 +20,9 @@ import SocialLayerStorefrontConstants from "SocialLayerStorefrontConstants" /* 7
 import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 8062 */;
 import QuestUtils from "QuestUtils" /* 9809 */;
 import GamesActionCreatorsDefault from "GamesActionCreators" /* 11034 */;
-import SuspiciousDownloadModalActionCreatorsDefault from "SuspiciousDownloadModalActionCreators" /* 12448 */;
-import activityBookmarkUtils from "activityBookmarkUtils" /* 13267 */;
-import openConjureProjectLinkSheet from "openConjureProjectLinkSheet" /* 15386 */;
+import SuspiciousDownloadModalActionCreatorsDefault from "SuspiciousDownloadModalActionCreators" /* 12450 */;
+import activityBookmarkUtils from "activityBookmarkUtils" /* 13268 */;
+import openConjureProjectLinkSheet from "openConjureProjectLinkSheet" /* 15389 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;
@@ -73,7 +73,7 @@ let obj = function _openInviteModal() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -88,7 +88,7 @@ let obj = function _openInviteModal() {
             } else {
               c3 = 1;
               c2 = 1;
-              const obj5 = { type: "DISPLAYED_INVITE_SHOW", code, username: "t", deeplinkAttemptId: "JSON", invite_instance_id };
+              const obj5 = { type: "DISPLAYED_INVITE_SHOW", code, username: "t", deeplinkAttemptId: "apply", invite_instance_id };
               const obj6 = { value: obj2.dispatch(obj5), done: false };
               obj2 = DispatcherDefault;
               return obj6;
@@ -101,7 +101,7 @@ let obj = function _openInviteModal() {
             return { value, done: true };
           } else {
             c2 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp8) {
           c2 = 3;
@@ -131,7 +131,7 @@ obj = function _handleInviteCodedLink() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -257,7 +257,7 @@ obj = function _handleInviteCodedLink() {
             return { value, done: true };
           }
           c7 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         } catch (tmp69) {
           c7 = 3;
           throw tmp69;
@@ -325,7 +325,7 @@ export default function getOnClick(url) {
           const tmp3Result = _slicedToArray2;
           result = tmp3Result.parseStorefrontSkuCodedLink(code);
           if (result == null) {
-            result = { applicationId: "t", skuId: "formatToPlainString" };
+            result = { applicationId: "fill", skuId: "AnalyticEvents" };
           }
         }
         ({ applicationId, skuId } = result);
@@ -417,7 +417,7 @@ export default function getOnClick(url) {
         }
         [closure_129_0, closure_129_1] = _undefined.code.split("-");
         _slicedToArray(_undefined.code.split("-"), 2);
-        const promise = asyncRequire(15385, dependencyMap.paths);
+        const promise = asyncRequire(15388, dependencyMap.paths);
         promise.then((openGuildProductLink) => {
           openGuildProductLink.openGuildProductLink(closure_1_0, closure_1_1);
         });

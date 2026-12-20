@@ -1,10 +1,10 @@
-// Module ID: 16814
-// Function ID: 16815
+// Module ID: 16817
+// Function ID: 16818
 // Name: VoiceSettingsEventsFactory
 // Dependencies: [5985, 1071, 5944, 12, 2]
 // Exports: default
 
-// Module 16814 (VoiceSettingsEventsFactory)
+// Module 16817 (VoiceSettingsEventsFactory)
 import _modDef12 from "module_12" /* 12 */;
 import Constants2 from "Constants" /* 1071 */;
 import Constants from "Constants" /* 5985 */;

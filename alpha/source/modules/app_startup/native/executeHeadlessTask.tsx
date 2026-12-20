@@ -1,10 +1,10 @@
-// Module ID: 21364
-// Function ID: 21365
+// Module ID: 21366
+// Function ID: 21367
 // Name: executeHeadlessTask
-// Dependencies: [5, 17, 502, 20494, 1071, 3, 1245, 11354, 15, 9, 15918, 1259, 1267, 20597, 5146, 2]
+// Dependencies: [5, 17, 502, 20496, 1071, 3, 1245, 11354, 15, 9, 15921, 1259, 1267, 20599, 5147, 2]
 // Exports: default
 
-// Module 21364 (executeHeadlessTask)
+// Module 21366 (executeHeadlessTask)
 import LoggerDefault from "Logger" /* 3 */;
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import fast_connect from "fast_connect" /* 15 */;
@@ -13,10 +13,10 @@ import Constants from "Constants" /* 1071 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import RequestGatewaySocketAll from "RequestGatewaySocket" /* 11354 */;
-import PauseGatewaySocketAll from "PauseGatewaySocket" /* 15918 */;
+import PauseGatewaySocketAll from "PauseGatewaySocket" /* 15921 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import NativeAppStartup from "NativeAppStartup" /* 20494 */;
+import NativeAppStartup from "NativeAppStartup" /* 20496 */;
 import size from "module_2" /* 2 */;
 
 let closure_10, closure_7, closure_8, duration_ms, value2;
@@ -48,7 +48,7 @@ let obj = function _executeHeadlessTask() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -360,7 +360,7 @@ let obj = function _executeHeadlessTask() {
               closure_8 = closure_10;
               value.warn("Failed to submit analytics", closure_8);
               c12 = 3;
-              return { value: "JSON", done: "+95" };
+              return { value: "JSON", done: null };
             }
             case 13:
             {

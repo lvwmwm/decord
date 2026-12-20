@@ -1,10 +1,10 @@
-// Module ID: 15565
-// Function ID: 15566
+// Module ID: 15568
+// Function ID: 15569
 // Name: SteamContactSyncSettings
-// Dependencies: [5, 502, 7543, 1071, 3, 7757, 15564, 572, 2]
+// Dependencies: [5, 502, 7543, 1071, 3, 7757, 15567, 572, 2]
 // Exports: queueSteamContactSyncSave, saveSteamContactSyncSettings
 
-// Module 15565 (SteamContactSyncSettings)
+// Module 15568 (SteamContactSyncSettings)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7757 */;
@@ -32,7 +32,7 @@ let obj = function _saveSteamContactSyncSettings() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c8;
@@ -232,7 +232,7 @@ export function queueSteamContactSyncSave(save) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c2;
@@ -268,7 +268,7 @@ export function queueSteamContactSyncSave(save) {
               c2 = 0;
             }
             c0 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp4) {
           if (0 === c2) {

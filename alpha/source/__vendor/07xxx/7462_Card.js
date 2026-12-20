@@ -156,7 +156,7 @@ export function Card(shadowEnabled) {
     }
   });
   let tmp7 = num(1530)((closing) => {
-    const f142871 = () => {
+    const f142902 = () => {
       closure_1_37();
     };
     closing = closing.closing;
@@ -215,7 +215,7 @@ export function Card(shadowEnabled) {
                 defaultOverlay();
               }
               const _requestAnimationFrame = requestAnimationFrame;
-              ref4.current = requestAnimationFrame(f142871);
+              ref4.current = requestAnimationFrame(f142902);
             } else {
               throw new TypeError("Trying to call a non-function");
             }
@@ -228,7 +228,7 @@ export function Card(shadowEnabled) {
           closure_13();
         }
         let _requestAnimationFrame = requestAnimationFrame;
-        ref4.current = requestAnimationFrame(f142871);
+        ref4.current = requestAnimationFrame(f142902);
       }
     } else {
       throw new TypeError("Trying to call a non-function");

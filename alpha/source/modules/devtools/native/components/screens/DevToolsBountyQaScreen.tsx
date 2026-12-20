@@ -1,10 +1,10 @@
-// Module ID: 18173
-// Function ID: 18174
+// Module ID: 18176
+// Function ID: 18177
 // Name: DevToolsBountyQaScreen
-// Dependencies: [5, 32, 19, 17, 9813, 21, 5299, 575, 6018, 1636, 504, 6176, 9796, 14831, 9815, 5827, 7013, 7016, 7015, 6924, 17557, 17555, 7053, 6180, 2]
+// Dependencies: [5, 32, 19, 17, 9813, 21, 5299, 575, 6018, 1636, 504, 6176, 9796, 14832, 9815, 5827, 7013, 7016, 7015, 6924, 17560, 17558, 7053, 6180, 2]
 // Exports: default
 
-// Module 18173 (DevToolsBountyQaScreen)
+// Module 18176 (DevToolsBountyQaScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6018 */;
@@ -63,7 +63,7 @@ export default function DevToolsBountyQaScreen() {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c2;
@@ -84,7 +84,7 @@ export default function DevToolsBountyQaScreen() {
                   closure_1_12("No dock bounty in memory. Pick a lookback window.", "bounty-qa-missing-id");
                   c2 = 0;
                   c3 = 3;
-                  return { value: "JSON", done: "+95" };
+                  return { value: "JSON", done: null };
                 } else {
                   c1 = 3;
                   c3 = 1;
@@ -132,7 +132,7 @@ export default function DevToolsBountyQaScreen() {
               c2 = 0;
             }
             c3 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp26) {
           if (0 === c2) {

@@ -1,10 +1,10 @@
-// Module ID: 18550
-// Function ID: 18551
+// Module ID: 18553
+// Function ID: 18554
 // Name: Welcome
-// Dependencies: [19, 17, 18551, 5725, 6133, 1410, 5926, 9596, 1071, 6134, 5939, 21, 5299, 575, 13942, 1114, 38, 1189, 5499, 5827, 6023, 15174, 7393, 15549, 1508, 1636, 504, 18552, 5836, 9836, 1259, 510, 5976, 6786, 18553, 18547, 1509, 6159, 5841, 5332, 7010, 12534, 2]
+// Dependencies: [19, 17, 18554, 5725, 6133, 1410, 5926, 9596, 1071, 6134, 5939, 21, 5299, 575, 13943, 1114, 38, 1189, 5499, 5827, 6023, 15177, 7393, 15552, 1508, 1636, 504, 18555, 5836, 9836, 1259, 510, 5976, 6786, 18556, 18550, 1509, 6159, 5841, 5332, 7010, 12536, 2]
 // Exports: default
 
-// Module 18550 (Welcome)
+// Module 18553 (Welcome)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
@@ -18,13 +18,13 @@ import FastImageDefault from "FastImage" /* 6023 */;
 import GuildTemplatesConstants from "GuildTemplatesConstants" /* 6134 */;
 import useIsWindowLargeDefault from "useIsWindowLarge" /* 7393 */;
 import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9836 */;
-import GuildInviteIconDefault from "GuildInviteIcon" /* 13942 */;
-import AssetRegistryDefault from "AssetRegistry" /* 15174 */;
-import AssetRegistry from "AssetRegistry" /* 15549 */;
-import RegistrationStepsUtils from "RegistrationStepsUtils" /* 18547 */;
+import GuildInviteIconDefault from "GuildInviteIcon" /* 13943 */;
+import AssetRegistryDefault from "AssetRegistry" /* 15177 */;
+import AssetRegistry from "AssetRegistry" /* 15552 */;
+import RegistrationStepsUtils from "RegistrationStepsUtils" /* 18550 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AgeGateStore from "AgeGateStore" /* 18551 */;
+import AgeGateStore from "AgeGateStore" /* 18554 */;
 import ExperimentStore from "ExperimentStore" /* 5725 */;
 import GuildTemplateStore from "GuildTemplateStore" /* 6133 */;
 import UserRecord from "UserRecord" /* 1410 */;

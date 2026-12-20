@@ -1,10 +1,10 @@
-// Module ID: 17380
-// Function ID: 17381
+// Module ID: 17383
+// Function ID: 17384
 // Name: useQuestHomeHeader
-// Dependencies: [19, 17, 6173, 1071, 1073, 21, 5299, 575, 14882, 5827, 1114, 9634, 17381, 1259, 7761, 5736, 8421, 10529, 17402, 2127, 6929, 17403, 1508, 6054, 2]
+// Dependencies: [19, 17, 6173, 1071, 1073, 21, 5299, 575, 14883, 5827, 1114, 9634, 17384, 1259, 7761, 5736, 8421, 10529, 17405, 2127, 6929, 17406, 1508, 6054, 2]
 // Exports: default
 
-// Module 17380 (useQuestHomeHeader)
+// Module 17383 (useQuestHomeHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
@@ -14,7 +14,7 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736
 import Text_Text from "Text/Text" /* 5827 */;
 import QuestConstants from "QuestConstants" /* 6173 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7761 */;
-import QuestsIcon from "QuestsIcon" /* 14882 */;
+import QuestsIcon from "QuestsIcon" /* 14883 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
@@ -51,7 +51,7 @@ function QuestHomeHeaderRight(isVirtualCurrencyEnabled) {
   const tmp2 = closure_11();
   let obj = balance(9634);
   balance = obj.useFetchVirtualCurrencyBalance().balance;
-  let obj2 = balance(17381);
+  let obj2 = balance(17384);
   const orbBalanceEntrypoint = obj2.useOrbBalanceEntrypoint({ location: "MobileQuestHomeHeader" });
   const openBalanceWidgetActionSheet = orbBalanceEntrypoint.openBalanceWidgetActionSheet;
   let items = [balance, openBalanceWidgetActionSheet];
@@ -93,7 +93,7 @@ function FiltersButton(setSelectedSortMethod) {
   const callback = selectedSortMethod.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
     const obj2 = { onSortMethodChange: setSelectedSortMethod, onFiltersChange: setSelectedFilters, initialSortMethod: selectedSortMethod, initialFilters: selectedFilters };
-    obj.openLazy(asyncRequire(17402, dependencyMap.paths), "QuestHomeSortingFilteringBottomSheet", obj2);
+    obj.openLazy(asyncRequire(17405, dependencyMap.paths), "QuestHomeSortingFilteringBottomSheet", obj2);
   }, items);
   let obj = { icon: closure_9(setSelectedSortMethod(tmp3[21]).FiltersHorizontalIcon, { size: "sm", color: INTERACTIVE_TEXT_DEFAULT }), size: "sm", variant: str, onPress: callback, accessibilityLabel: intl.string(setSelectedSortMethod(tmp3[10]).t.UdhTtk), scaleAmountInPx: 4 };
   const BaseIconButton = setSelectedSortMethod(tmp3[20]).BaseIconButton;

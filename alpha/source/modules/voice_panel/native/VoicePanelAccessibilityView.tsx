@@ -1,17 +1,17 @@
-// Module ID: 20407
-// Function ID: 20408
+// Module ID: 20409
+// Function ID: 20410
 // Name: VoicePanelAccessibilityView
-// Dependencies: [19, 11954, 20268, 21, 5807, 11964, 11953, 8995, 2]
+// Dependencies: [19, 11954, 20270, 21, 5807, 11964, 11953, 8995, 2]
 // Exports: default
 
-// Module 20407 (VoicePanelAccessibilityView)
+// Module 20409 (VoicePanelAccessibilityView)
 import Fragment from "Fragment" /* 21 */;
 import AccessibilityView from "AccessibilityView" /* 5807 */;
 import useStateFromSharedValue from "useStateFromSharedValue" /* 8995 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11953 */;
 import VoicePanelConstants from "VoicePanelConstants" /* 11954 */;
 import VoicePanelPIPStateContext from "VoicePanelPIPStateContext" /* 11964 */;
-import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 20268 */;
+import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 20270 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

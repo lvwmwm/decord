@@ -1,19 +1,19 @@
-// Module ID: 15757
-// Function ID: 15758
+// Module ID: 15760
+// Function ID: 15761
 // Name: GameOrganizationInviteActionSheet
-// Dependencies: [19, 17, 5163, 11852, 21, 5299, 575, 10817, 15758, 15759, 504, 5834, 1267, 15753, 15756, 1114, 2706, 7776, 5826, 5827, 7488, 15760, 15761, 2]
+// Dependencies: [19, 17, 5163, 11852, 21, 5299, 575, 10817, 15761, 15762, 504, 5834, 1267, 15756, 15759, 1114, 2706, 7776, 5826, 5827, 7488, 15763, 15764, 2]
 // Exports: default
 
-// Module 15757 (GameOrganizationInviteActionSheet)
+// Module 15760 (GameOrganizationInviteActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef2706 from "module_2706" /* 2706 */;
 import useTrackImpressionDefault from "useTrackImpression" /* 5834 */;
 import UserPlaceholderRowDefault from "UserPlaceholderRow" /* 10817 */;
 import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11852 */;
-import useLinkedGameOrganizationDisplayNounDefault from "useLinkedGameOrganizationDisplayNoun" /* 15756 */;
-import useGameOrganizationInviteSuggestionsDefault from "useGameOrganizationInviteSuggestions" /* 15758 */;
-import useLinkedGameOrganizationInviteSenderDefault from "useLinkedGameOrganizationInviteSender" /* 15759 */;
+import useLinkedGameOrganizationDisplayNounDefault from "useLinkedGameOrganizationDisplayNoun" /* 15759 */;
+import useGameOrganizationInviteSuggestionsDefault from "useGameOrganizationInviteSuggestions" /* 15761 */;
+import useLinkedGameOrganizationInviteSenderDefault from "useLinkedGameOrganizationInviteSender" /* 15762 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5163 */;
 import Fragment from "Fragment" /* 21 */;
@@ -97,7 +97,7 @@ export default function GameOrganizationInviteActionSheet(guildId) {
     gameOrganizationId = stateFromStores.gameOrganizationId;
   }
   tmp8(obj2);
-  const tmp6Result = guildId(15753);
+  const tmp6Result = guildId(15756);
   const data = tmp6Result.useLinkedGameOrganization(guildId).data;
   const tmp12 = useLinkedGameOrganizationDisplayNounDefault(guildId);
   if (null != data) {
@@ -146,10 +146,10 @@ export default function GameOrganizationInviteActionSheet(guildId) {
     tmp14Result2 = tmp14(Loading, {});
   } else if (hasNoFriends) {
     const obj15 = { displayNoun: tmp12 };
-    tmp14Result2 = tmp14(tmp2(15760), obj15);
+    tmp14Result2 = tmp14(tmp2(15763), obj15);
   } else {
     const obj16 = { users, getSendState, onInvite: handleInvite };
-    tmp14Result2 = tmp14(tmp2(15761), obj16);
+    tmp14Result2 = tmp14(tmp2(15764), obj16);
   }
   return closure_6(ActionSheet, obj6);
 };

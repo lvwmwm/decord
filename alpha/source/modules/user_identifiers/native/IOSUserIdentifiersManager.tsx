@@ -1,9 +1,9 @@
-// Module ID: 20640
-// Function ID: 20641
+// Module ID: 20642
+// Function ID: 20643
 // Name: IOSUserIdentifiersManager
-// Dependencies: [5, 17, 1391, 1071, 7687, 1382, 20641, 1288, 1245, 1259, 2]
+// Dependencies: [5, 17, 1391, 1071, 7687, 1382, 20643, 1288, 1245, 1259, 2]
 
-// Module 20640 (IOSUserIdentifiersManager)
+// Module 20642 (IOSUserIdentifiersManager)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
@@ -45,7 +45,7 @@ class IOSUserIdentifiersManager extends AutomaticLifecycleManager {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -89,7 +89,7 @@ class IOSUserIdentifiersManager extends AutomaticLifecycleManager {
             return obj;
           }
           _self = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         } catch (tmp8) {
           _self = 3;
           throw tmp8;

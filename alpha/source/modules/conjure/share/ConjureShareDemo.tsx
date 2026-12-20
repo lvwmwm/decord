@@ -26,7 +26,7 @@ let obj = function _requestDemo() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -85,7 +85,7 @@ let obj = function _requestDemo() {
           return obj;
         } else {
           c3 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp8) {
         c3 = 3;

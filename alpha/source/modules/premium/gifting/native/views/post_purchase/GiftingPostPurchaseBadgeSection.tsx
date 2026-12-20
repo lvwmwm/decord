@@ -1,18 +1,18 @@
-// Module ID: 14212
-// Function ID: 14213
+// Module ID: 14213
+// Function ID: 14214
 // Name: GiftingPostPurchaseBadgeSection
-// Dependencies: [32, 19, 17, 8979, 21, 5299, 575, 14213, 1114, 2966, 10586, 5827, 2972, 14206, 5841, 8727, 2]
+// Dependencies: [32, 19, 17, 8979, 21, 5299, 575, 14214, 1114, 2966, 10586, 5827, 2972, 14207, 5841, 8727, 2]
 // Exports: default
 
-// Module 14212 (GiftingPostPurchaseBadgeSection)
+// Module 14213 (GiftingPostPurchaseBadgeSection)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import _modDef2966 from "module_2966" /* 2966 */;
 import _modDef2972 from "module_2972" /* 2972 */;
 import AssetRegistryDefault from "AssetRegistry" /* 8727 */;
 import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8979 */;
-import GiftingPostPurchaseSection from "GiftingPostPurchaseSection" /* 14206 */;
-import useGiftingPostPurchaseBadge from "useGiftingPostPurchaseBadge" /* 14213 */;
+import GiftingPostPurchaseSection from "GiftingPostPurchaseSection" /* 14207 */;
+import useGiftingPostPurchaseBadge from "useGiftingPostPurchaseBadge" /* 14214 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

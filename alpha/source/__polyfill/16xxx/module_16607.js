@@ -1,21 +1,9 @@
 // Module ID: 16607
 // Function ID: 16608
-// Dependencies: [16598, 16608, 16606, 16609]
+// Dependencies: [16593]
 
 // Module 16607
-import _mod16598 from "module_16598" /* 16598 */;
-import _mod16606 from "module_16606" /* 16606 */;
-import _mod16608 from "module_16608" /* 16608 */;
+import _mod16593 from "module_16593" /* 16593 */;
 
-let tmp;
-const _mod16609 = tmp(16609);
 
-export default _mod16598 ? ((arg0) => typeof arg0 === "symbol") : ((arg0) => {
-  const tmp3 = _mod16608("Symbol");
-  let tmpResultResult = _mod16606(tmp3);
-  if (tmpResultResult) {
-    const tmpResult = _mod16609;
-    tmpResultResult = tmpResult(tmp3.prototype, Object(arg0));
-  }
-  return tmpResultResult;
-});
+export default (arg0) => Object(_mod16593(arg0));

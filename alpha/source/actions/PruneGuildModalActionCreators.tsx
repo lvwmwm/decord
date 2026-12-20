@@ -1,9 +1,9 @@
-// Module ID: 19352
-// Function ID: 19353
+// Module ID: 19355
+// Function ID: 19356
 // Name: PruneGuildModalActionCreators
 // Dependencies: [5, 1071, 1288, 2]
 
-// Module 19352 (PruneGuildModalActionCreators)
+// Module 19355 (PruneGuildModalActionCreators)
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
@@ -50,7 +50,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -83,7 +83,7 @@ let obj = {
             return obj;
           } else {
             id = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp4) {
           id = 3;

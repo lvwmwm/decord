@@ -1,13 +1,13 @@
-// Module ID: 13393
-// Function ID: 13394
+// Module ID: 13394
+// Function ID: 13395
 // Name: AppLauncherFlashList
-// Dependencies: [19, 17, 21, 7091, 13394, 12540, 11043, 7694, 2]
+// Dependencies: [19, 17, 21, 7091, 13395, 12542, 11043, 7694, 2]
 // Exports: useAppLauncherFlashListProps
 
-// Module 13393 (AppLauncherFlashList)
+// Module 13394 (AppLauncherFlashList)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import useAnimatedScrollLock from "useAnimatedScrollLock" /* 13394 */;
+import useAnimatedScrollLock from "useAnimatedScrollLock" /* 13395 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -17,7 +17,7 @@ class AppLauncherFlashList {
     let tmp6;
     ref = ref.ref;
     let merged = Object.assign(ref, Object.assign({ ref: 0 }));
-    const obj = simultaneousHandlers(12540);
+    const obj = simultaneousHandlers(12542);
     simultaneousHandlers = merged.simultaneousHandlers;
     const items = [simultaneousHandlers];
     const entrypoint = obj.useAppLauncherContext().entrypoint;

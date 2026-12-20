@@ -1,10 +1,10 @@
-// Module ID: 17827
-// Function ID: 17828
+// Module ID: 17830
+// Function ID: 17831
 // Name: useDisplayNameStylesHandleApply
-// Dependencies: [5, 32, 19, 1391, 1071, 5324, 1399, 16902, 5327, 7423, 16903, 6176, 8796, 8793, 1259, 1401, 1402, 2]
+// Dependencies: [5, 32, 19, 1391, 1071, 5324, 1399, 16905, 5327, 7423, 16906, 6176, 8796, 8793, 1259, 1401, 1402, 2]
 // Exports: useDisplayNameStylesHandleApply
 
-// Module 17827 (useDisplayNameStylesHandleApply)
+// Module 17830 (useDisplayNameStylesHandleApply)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
@@ -61,7 +61,7 @@ export function useDisplayNameStylesHandleApply(hasChanges) {
             let obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -99,7 +99,7 @@ export function useDisplayNameStylesHandleApply(hasChanges) {
                         const obj2 = { value, done: true };
                         return obj2;
                       } else {
-                        return { value: "JSON", done: "+95" };
+                        return { value: "JSON", done: null };
                       }
                     } else {
                       try {
@@ -225,7 +225,7 @@ export function useDisplayNameStylesHandleApply(hasChanges) {
                           closure_1_8();
                         }
                         c5 = 3;
-                        return { value: "JSON", done: "+95" };
+                        return { value: "JSON", done: null };
                       } catch (tmp74) {
                         closure_2 = tmp74;
                         if (0 === c3) {
@@ -323,7 +323,7 @@ export function useDisplayNameStylesHandleApply(hasChanges) {
               return obj;
             }
             c4 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           } catch (tmp34) {
             if (0 === selectedFontId) {
               c4 = 3;

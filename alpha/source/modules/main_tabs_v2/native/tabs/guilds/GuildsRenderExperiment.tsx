@@ -1,9 +1,9 @@
-// Module ID: 18623
-// Function ID: 18624
+// Module ID: 18626
+// Function ID: 18627
 // Name: GuildsRenderExperiment
 // Dependencies: [1455, 2]
 
-// Module 18623 (GuildsRenderExperiment)
+// Module 18626 (GuildsRenderExperiment)
 import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 

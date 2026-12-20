@@ -1,17 +1,17 @@
-// Module ID: 21045
-// Function ID: 21046
+// Module ID: 21047
+// Function ID: 21048
 // Name: EnableCommunityModal
-// Dependencies: [19, 21, 21044, 6958, 6952, 1114, 7993, 7994, 21046, 21047, 21059, 21060, 7436, 2]
+// Dependencies: [19, 21, 21046, 6958, 6952, 1114, 7993, 7994, 21048, 21049, 21061, 21062, 7436, 2]
 // Exports: default
 
-// Module 21045 (EnableCommunityModal)
+// Module 21047 (EnableCommunityModal)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
 import NavigatorHeader from "NavigatorHeader" /* 6952 */;
 import useNavigatorBackPressHandler from "useNavigatorBackPressHandler" /* 6958 */;
 import Navigator2 from "Navigator" /* 7436 */;
-import EnableCommunityModalActionCreatorsDefault from "EnableCommunityModalActionCreators" /* 21044 */;
-import EnableCommunitySharedNavigation from "EnableCommunitySharedNavigation" /* 21046 */;
+import EnableCommunityModalActionCreatorsDefault from "EnableCommunityModalActionCreators" /* 21046 */;
+import EnableCommunitySharedNavigation from "EnableCommunitySharedNavigation" /* 21048 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

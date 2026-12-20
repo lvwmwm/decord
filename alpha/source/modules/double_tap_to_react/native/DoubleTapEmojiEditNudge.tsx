@@ -1,10 +1,10 @@
-// Module ID: 12431
-// Function ID: 12432
+// Module ID: 12433
+// Function ID: 12434
 // Name: DoubleTapEmojiEditNudge
 // Dependencies: [5, 19, 17, 5300, 1503, 1071, 1394, 21, 5299, 575, 5127, 8552, 1505, 504, 1418, 11816, 1259, 11819, 5827, 1114, 7700, 6933, 2]
 // Exports: DoubleTapEmojiEditNudge
 
-// Module 12431 (DoubleTapEmojiEditNudge)
+// Module 12433 (DoubleTapEmojiEditNudge)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -85,7 +85,7 @@ function DoubleTapEmojiEditNudgeInner(location) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -125,7 +125,7 @@ function DoubleTapEmojiEditNudgeInner(location) {
             const obj = emoji(closure_2_2[17]);
             const result = obj.showDoubleTapEmojiUpdatedToast(obj17);
             c4 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp11) {
           c4 = 3;

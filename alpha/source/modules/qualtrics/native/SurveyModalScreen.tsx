@@ -1,16 +1,16 @@
-// Module ID: 19073
-// Function ID: 19074
+// Module ID: 19076
+// Function ID: 19077
 // Name: SurveyModalScreen
-// Dependencies: [19, 17, 7721, 21, 5299, 575, 6952, 18166, 7420, 5820, 7703, 5827, 1114, 5841, 2209, 5826, 2]
+// Dependencies: [19, 17, 7721, 21, 5299, 575, 6952, 18169, 7420, 5820, 7703, 5827, 1114, 5841, 2209, 5826, 2]
 // Exports: SurveyModalHeader, default
 
-// Module 19073 (SurveyModalScreen)
+// Module 19076 (SurveyModalScreen)
 import nativeDefault from "native" /* 575 */;
 import react_native from "react-native" /* 5820 */;
 import NavigatorHeader2 from "NavigatorHeader" /* 6952 */;
 import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7420 */;
 import ActionSheetConstants from "ActionSheetConstants" /* 7721 */;
-import ClipboardCheckIcon2 from "ClipboardCheckIcon" /* 18166 */;
+import ClipboardCheckIcon2 from "ClipboardCheckIcon" /* 18169 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

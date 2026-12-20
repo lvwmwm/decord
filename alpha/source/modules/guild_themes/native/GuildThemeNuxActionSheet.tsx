@@ -1,14 +1,14 @@
-// Module ID: 18765
-// Function ID: 18766
+// Module ID: 18768
+// Function ID: 18769
 // Name: GuildThemeNuxActionSheet
-// Dependencies: [5, 32, 19, 17, 5669, 9883, 5148, 21, 3, 5299, 575, 18766, 6626, 504, 5736, 1114, 7720, 18767, 5827, 7013, 7016, 8170, 5841, 2]
+// Dependencies: [5, 32, 19, 17, 5669, 9883, 5146, 21, 3, 5299, 575, 18769, 6626, 504, 5736, 1114, 7720, 18770, 5827, 7013, 7016, 8170, 5841, 2]
 // Exports: default
 
-// Module 18765 (GuildThemeNuxActionSheet)
+// Module 18768 (GuildThemeNuxActionSheet)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5148 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5146 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
@@ -87,7 +87,7 @@ export default function GuildThemeNuxActionSheet(guildId) {
   const tmp = closure_14();
   let tmp2 = guildId;
   const tmp3 = dependencyMap;
-  const tmp4 = _slicedToArray(react.useState(guildId(18766).getInitialGuildThemeNuxSelection), 2);
+  const tmp4 = _slicedToArray(react.useState(guildId(18769).getInitialGuildThemeNuxSelection), 2);
   [tmp5, c2] = tmp4;
   [tmp7, c3] = _slicedToArray(react.useState(null), 2);
   const tmp6 = _slicedToArray(react.useState(null), 2);
@@ -153,7 +153,7 @@ export default function GuildThemeNuxActionSheet(guildId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -205,7 +205,7 @@ export default function GuildThemeNuxActionSheet(guildId) {
           obj.hideActionSheet(GuildThemeNuxActionSheet_str);
         }
         c5 = 3;
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       } catch (tmp36) {
         closure_2 = tmp36;
         if (0 === v0) {
@@ -231,7 +231,7 @@ export default function GuildThemeNuxActionSheet(guildId) {
   let obj3 = { startExpanded: true, dismissAccessibilityLabel: intl2.string(tmp2(1114).t.cpT0Cq), onDismiss: callback3, contentStyles: tmp.container, children: items7 };
   const BottomSheet = tmp2(7720).BottomSheet;
   intl2 = tmp2(1114).intl;
-  items7 = [closure_10(markAsDismissed(18767), { themeSettings: stateFromStores1, isPersonal: tmp10 }), , , , , , ];
+  items7 = [closure_10(markAsDismissed(18770), { themeSettings: stateFromStores1, isPersonal: tmp10 }), , , , , , ];
   let obj4 = { accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", style: tmp.title, children: intl3.string(tmp2(1114).t.Q9zFy9) };
   const Text = tmp2(5827).Text;
   intl3 = tmp2(1114).intl;

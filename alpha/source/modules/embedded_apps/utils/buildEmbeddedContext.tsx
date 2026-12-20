@@ -1,15 +1,15 @@
-// Module ID: 14579
-// Function ID: 14580
+// Module ID: 14580
+// Function ID: 14581
 // Name: buildEmbeddedContext
-// Dependencies: [5150, 5480, 8508, 5151, 5481, 14580, 5487, 5482, 5221, 2]
+// Dependencies: [5150, 5480, 8508, 5151, 5481, 14581, 5487, 5482, 5221, 2]
 // Exports: default
 
-// Module 14579 (buildEmbeddedContext)
+// Module 14580 (buildEmbeddedContext)
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5221 */;
 import FramesConstants from "FramesConstants" /* 5481 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5482 */;
 import EmbeddedAppTypes from "EmbeddedAppTypes" /* 5487 */;
-import ActivityPlatform from "ActivityPlatform" /* 14580 */;
+import ActivityPlatform from "ActivityPlatform" /* 14581 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5150 */;
 import FramesStore from "FramesStore" /* 5480 */;
 import InteractionStore from "InteractionStore" /* 8508 */;

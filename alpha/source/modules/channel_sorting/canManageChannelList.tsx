@@ -1,10 +1,10 @@
-// Module ID: 14137
-// Function ID: 14138
+// Module ID: 14138
+// Function ID: 14139
 // Name: canManageChannelList
 // Dependencies: [5151, 5231, 1071, 2]
 // Exports: canViewChannelList, default, getContainingCategory
 
-// Module 14137 (canManageChannelList)
+// Module 14138 (canManageChannelList)
 import Constants from "Constants" /* 1071 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import PermissionStore from "PermissionStore" /* 5231 */;

@@ -1,15 +1,15 @@
-// Module ID: 19378
-// Function ID: 19379
+// Module ID: 19381
+// Function ID: 19382
 // Name: ConjureSafetyHoldSheet
-// Dependencies: [19, 17, 21, 5299, 575, 19379, 7776, 7719, 5827, 5841, 1114, 4434, 10926, 5736, 2]
+// Dependencies: [19, 17, 21, 5299, 575, 19382, 7776, 7719, 5827, 5841, 1114, 4434, 10926, 5736, 2]
 // Exports: default
 
-// Module 19378 (ConjureSafetyHoldSheet)
+// Module 19381 (ConjureSafetyHoldSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5736 */;
 import conjurePublishConnection from "conjurePublishConnection" /* 10926 */;
-import useConjureSafetyRecheckDefault from "useConjureSafetyRecheck" /* 19379 */;
+import useConjureSafetyRecheckDefault from "useConjureSafetyRecheck" /* 19382 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5299 */;
@@ -35,9 +35,9 @@ function ConjureSafetyHoldSheet(projectId) {
   projectId = projectId.projectId;
   const tmp = closure_8();
   const tmp4 = useConjureSafetyRecheckDefault(projectId);
-  let obj = projectId(19379);
+  let obj = projectId(19382);
   const conjureSafetyRecheckNotice = obj.getConjureSafetyRecheckNotice(tmp4);
-  const obj2 = projectId(19379);
+  const obj2 = projectId(19382);
   const conjureSafetyHoldCopy = obj2.getConjureSafetyHoldCopy(tmp4);
   let status;
   if (tmp4 != null) {

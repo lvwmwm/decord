@@ -1,17 +1,17 @@
-// Module ID: 20712
-// Function ID: 20713
+// Module ID: 20714
+// Function ID: 20715
 // Name: SharedSpacesWarningManager
-// Dependencies: [5151, 5495, 5241, 16033, 16031, 20713, 1091, 16034, 7687, 2]
+// Dependencies: [5151, 5495, 5241, 16036, 16034, 20715, 1091, 16037, 7687, 2]
 
-// Module 20712 (SharedSpacesWarningManager)
+// Module 20714 (SharedSpacesWarningManager)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import showVoiceChannelBlockedUserWarning2 from "showVoiceChannelBlockedUserWarning" /* 16034 */;
-import showGdmBlockedUserModal from "showGdmBlockedUserModal" /* 20713 */;
+import showVoiceChannelBlockedUserWarning2 from "showVoiceChannelBlockedUserWarning" /* 16037 */;
+import showGdmBlockedUserModal from "showGdmBlockedUserModal" /* 20715 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5495 */;
 import RelationshipStore from "RelationshipStore" /* 5241 */;
-import SharedSpacesWarningStore from "SharedSpacesWarningStore" /* 16033 */;
-import VoiceChannelBlockedUserStore from "VoiceChannelBlockedUserStore" /* 16031 */;
+import SharedSpacesWarningStore from "SharedSpacesWarningStore" /* 16036 */;
+import VoiceChannelBlockedUserStore from "VoiceChannelBlockedUserStore" /* 16034 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;
 import size from "module_2" /* 2 */;
 
@@ -60,7 +60,7 @@ function handleAppStateChanged(state) {
           set = new Set(items);
           if (!metroImportAll(set)) {
             const items1 = [];
-            const showVoiceChannelBlockedUserWarning = tmp2(16034).showVoiceChannelBlockedUserWarning;
+            const showVoiceChannelBlockedUserWarning = tmp2(16037).showVoiceChannelBlockedUserWarning;
             showVoiceChannelBlockedUserWarning2;
             HermesBuiltin.arraySpread(items1, ignoredUsersForVoiceChannel, HermesBuiltin.arraySpread(items1, blockedUsersForVoiceChannel, 0));
             const result = showVoiceChannelBlockedUserWarning(channelId, items1[0]);

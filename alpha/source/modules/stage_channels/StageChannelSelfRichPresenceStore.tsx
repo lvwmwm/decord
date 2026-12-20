@@ -1,9 +1,9 @@
-// Module ID: 15429
-// Function ID: 15430
+// Module ID: 15432
+// Function ID: 15433
 // Name: StageChannelSelfRichPresenceStore
 // Dependencies: [5151, 5163, 5495, 5241, 5203, 1391, 6147, 5155, 6144, 1071, 5236, 10728, 6151, 5924, 6146, 5689, 1347, 504, 572, 2]
 
-// Module 15429 (StageChannelSelfRichPresenceStore)
+// Module 15432 (StageChannelSelfRichPresenceStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _modDef1347 from "module_1347" /* 1347 */;

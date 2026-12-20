@@ -1,10 +1,10 @@
-// Module ID: 18918
-// Function ID: 18919
+// Module ID: 18921
+// Function ID: 18922
 // Name: WaterwheelsDiscoverAnalytics
 // Dependencies: [1071, 9075, 1259, 2]
 // Exports: getDiscoverActionParameters
 
-// Module 18918 (WaterwheelsDiscoverAnalytics)
+// Module 18921 (WaterwheelsDiscoverAnalytics)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 9075 */;

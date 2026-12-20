@@ -1,9 +1,9 @@
-// Module ID: 17377
-// Function ID: 17378
+// Module ID: 17380
+// Function ID: 17381
 // Name: PremiumGiftingSetting
-// Dependencies: [19, 1071, 21, 10338, 10367, 9710, 1189, 12146, 1114, 12917, 2195, 14457, 2]
+// Dependencies: [19, 1071, 21, 10338, 10367, 9710, 1189, 12148, 1114, 12918, 2195, 14458, 2]
 
-// Module 17377 (PremiumGiftingSetting)
+// Module 17380 (PremiumGiftingSetting)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
@@ -11,9 +11,9 @@ import native from "native" /* 1189 */;
 import BillingPlatformUtils from "BillingPlatformUtils" /* 2195 */;
 import PromotionsHooks from "PromotionsHooks" /* 9710 */;
 import BlockedPaymentsCountryExperiment from "BlockedPaymentsCountryExperiment" /* 10338 */;
-import GiftIcon from "GiftIcon" /* 12917 */;
+import GiftIcon from "GiftIcon" /* 12918 */;
 import react from "react" /* 19 */;
-import SettingBuilders from "SettingBuilders" /* 12146 */;
+import SettingBuilders from "SettingBuilders" /* 12148 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

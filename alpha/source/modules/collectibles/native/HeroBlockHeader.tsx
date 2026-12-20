@@ -1,10 +1,10 @@
-// Module ID: 18384
-// Function ID: 18385
+// Module ID: 18387
+// Function ID: 18388
 // Name: HeroBlockHeader
-// Dependencies: [19, 17, 1071, 21, 9612, 5299, 575, 9809, 6178, 1508, 8823, 6116, 5818, 5296, 9804, 5306, 18385, 18386, 5854, 6023, 5827, 5841, 1114, 6933, 1259, 7787, 2]
+// Dependencies: [19, 17, 1071, 21, 9612, 5299, 575, 9809, 6178, 1508, 8823, 6116, 5818, 5296, 9804, 5306, 18388, 18389, 5854, 6023, 5827, 5841, 1114, 6933, 1259, 7787, 2]
 // Exports: default
 
-// Module 18384 (HeroBlockHeader)
+// Module 18387 (HeroBlockHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -98,9 +98,9 @@ export default function HeroBlockHeader(heroBlock) {
     let tmp3Result;
     const tmpResult = tmp(5306);
     if (tmpResult.isThemeDark(tmp4)) {
-      tmp3Result = tmp3(18385);
+      tmp3Result = tmp3(18388);
     } else {
-      tmp3Result = tmp3(18386);
+      tmp3Result = tmp3(18389);
     }
     heroBannerUrl = tmp3Result;
   }

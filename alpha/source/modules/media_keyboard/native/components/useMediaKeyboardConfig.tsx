@@ -1,13 +1,13 @@
-// Module ID: 19451
-// Function ID: 19452
+// Module ID: 19453
+// Function ID: 19454
 // Name: useMediaKeyboardConfig
-// Dependencies: [19, 1632, 1071, 8527, 13521, 7845, 11074, 11758, 2125, 2]
+// Dependencies: [19, 1632, 1071, 8527, 13522, 7845, 11074, 11758, 2125, 2]
 // Exports: default
 
-// Module 19451 (useMediaKeyboardConfig)
+// Module 19453 (useMediaKeyboardConfig)
 import MediaKeyboardConstants from "MediaKeyboardConstants" /* 1632 */;
 import Server from "Server" /* 2125 */;
-import useUploadDisabledDefault from "useUploadDisabled" /* 13521 */;
+import useUploadDisabledDefault from "useUploadDisabled" /* 13522 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

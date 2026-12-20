@@ -1,15 +1,15 @@
-// Module ID: 13862
-// Function ID: 13863
+// Module ID: 13863
+// Function ID: 13864
 // Name: GuildBoostingSubscribeButton
-// Dependencies: [5, 19, 17, 8588, 6162, 1071, 1393, 21, 13812, 5875, 6160, 13863, 1508, 7734, 563, 1404, 13811, 5841, 1114, 6887, 2]
+// Dependencies: [5, 19, 17, 8588, 6162, 1071, 1393, 21, 13813, 5875, 6160, 13864, 1508, 7734, 563, 1404, 13812, 5841, 1114, 6887, 2]
 // Exports: default
 
-// Module 13862 (GuildBoostingSubscribeButton)
+// Module 13863 (GuildBoostingSubscribeButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import PremiumConstants from "PremiumConstants" /* 1393 */;
 import PremiumGuildSubscribeConstants from "PremiumGuildSubscribeConstants" /* 6162 */;
-import GuildBoostPurchasingUtils from "GuildBoostPurchasingUtils" /* 13812 */;
+import GuildBoostPurchasingUtils from "GuildBoostPurchasingUtils" /* 13813 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8588 */;
@@ -38,7 +38,7 @@ let location = function _handleBoostPress() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -78,7 +78,7 @@ let location = function _handleBoostPress() {
             const obj = closure_131_0(closure_131_2[10]);
             obj.closeApplyBoostModal();
             c5 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp9) {
           c5 = 3;

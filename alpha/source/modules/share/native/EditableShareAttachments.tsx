@@ -1,15 +1,15 @@
-// Module ID: 15682
-// Function ID: 15683
+// Module ID: 15685
+// Function ID: 15686
 // Name: EditableShareAttachments
-// Dependencies: [5, 19, 21, 5299, 6636, 15683, 10067, 7761, 6648, 11752, 11757, 5736, 11750, 2]
+// Dependencies: [5, 19, 21, 5299, 6636, 15686, 10067, 7761, 6648, 11752, 11757, 5736, 11750, 2]
 // Exports: default
 
-// Module 15682 (EditableShareAttachments)
+// Module 15685 (EditableShareAttachments)
 import Fragment from "Fragment" /* 21 */;
 import UploadDefault from "Upload" /* 6636 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7761 */;
 import MediaDraftAnalytics from "MediaDraftAnalytics" /* 10067 */;
-import ShareUtils from "ShareUtils" /* 15683 */;
+import ShareUtils from "ShareUtils" /* 15686 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5299 */;
@@ -90,7 +90,7 @@ function EditableShareAttachmentTile(attachment) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -185,7 +185,7 @@ function EditableShareAttachmentTile(attachment) {
           }
         }
         c4 = 3;
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       } catch (tmp29) {
         c4 = 3;
         throw tmp29;

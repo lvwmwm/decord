@@ -1,10 +1,10 @@
-// Module ID: 12152
-// Function ID: 12153
+// Module ID: 12154
+// Function ID: 12155
 // Name: ChannelInfoActionCreators
 // Dependencies: [5882, 9875, 572, 2]
 // Exports: fetchChannelInfo
 
-// Module 12152 (ChannelInfoActionCreators)
+// Module 12154 (ChannelInfoActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5882 */;
 import ChannelStatusStore from "ChannelStatusStore" /* 9875 */;

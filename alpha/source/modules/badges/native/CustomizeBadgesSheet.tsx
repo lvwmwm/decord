@@ -1,10 +1,10 @@
-// Module ID: 16952
-// Function ID: 16953
+// Module ID: 16955
+// Function ID: 16956
 // Name: CustomizeBadgesSheet
-// Dependencies: [19, 17, 8789, 1391, 8979, 1071, 7721, 1393, 21, 5299, 575, 5738, 10132, 16953, 10131, 1114, 7053, 7051, 6040, 6926, 14225, 5827, 14227, 9245, 7412, 1661, 5853, 6763, 16254, 1714, 10133, 15258, 7091, 5308, 1636, 504, 2182, 7734, 7761, 7723, 10332, 10208, 8978, 1259, 8984, 6018, 7720, 16954, 6769, 7719, 7063, 2]
+// Dependencies: [19, 17, 8789, 1391, 8979, 1071, 7721, 1393, 21, 5299, 575, 5738, 10132, 16956, 10131, 1114, 7053, 7051, 6040, 6926, 14226, 5827, 14228, 9245, 7412, 1661, 5853, 6763, 16257, 1714, 10133, 15261, 7091, 5308, 1636, 504, 2182, 7734, 7761, 7723, 10332, 10208, 8978, 1259, 8984, 6018, 7720, 16957, 6769, 7719, 7063, 2]
 // Exports: default
 
-// Module 16952 (CustomizeBadgesSheet)
+// Module 16955 (CustomizeBadgesSheet)
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -29,11 +29,11 @@ import ContextMenuConstants from "ContextMenuConstants" /* 10132 */;
 import ContextMenuState from "ContextMenuState" /* 10133 */;
 import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10208 */;
 import openPremiumModalDefault from "openPremiumModal" /* 10332 */;
-import BadgeCatalogIconDefault from "BadgeCatalogIcon" /* 14225 */;
-import BadgeUtils from "BadgeUtils" /* 14227 */;
-import useReorderAutoScroll from "useReorderAutoScroll" /* 15258 */;
-import PendingBadgeSettings from "PendingBadgeSettings" /* 16254 */;
-import BadgeGrid from "BadgeGrid" /* 16953 */;
+import BadgeCatalogIconDefault from "BadgeCatalogIcon" /* 14226 */;
+import BadgeUtils from "BadgeUtils" /* 14228 */;
+import useReorderAutoScroll from "useReorderAutoScroll" /* 15261 */;
+import PendingBadgeSettings from "PendingBadgeSettings" /* 16257 */;
+import BadgeGrid from "BadgeGrid" /* 16956 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8789 */;
@@ -99,7 +99,7 @@ function BadgeVisibilityMenu(badge) {
   }
   const obj2 = { items, align: str, disableGesture: true, triggerOnLongPress: true, children };
   items = [obj];
-  const result = index % tmp2(16953).BADGE_GRID_COLUMNS;
+  const result = index % tmp2(16956).BADGE_GRID_COLUMNS;
   str = "right";
   if (0 !== result) {
     let str2 = "above";

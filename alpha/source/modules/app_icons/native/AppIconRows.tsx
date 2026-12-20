@@ -1,10 +1,10 @@
-// Module ID: 18031
-// Function ID: 18032
+// Module ID: 18034
+// Function ID: 18035
 // Name: AppIconRows
-// Dependencies: [32, 19, 17, 1391, 21, 5299, 5325, 7015, 1114, 18032, 14322, 504, 2116, 5327, 18033, 2]
+// Dependencies: [32, 19, 17, 1391, 21, 5299, 5325, 7015, 1114, 18035, 14323, 504, 2116, 5327, 18036, 2]
 // Exports: default
 
-// Module 18031 (AppIconRows)
+// Module 18034 (AppIconRows)
 import react_native from "react-native" /* 17 */;
 import react2 from "react" /* 19 */;
 import get_initialized from "get initialized" /* 504 */;
@@ -12,9 +12,9 @@ import intl4 from "intl" /* 1114 */;
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2116 */;
 import AppIconTypes from "AppIconTypes" /* 5325 */;
 import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5327 */;
-import AppIconUtils from "AppIconUtils" /* 14322 */;
-import AppIconRowDefault from "AppIconRow" /* 18032 */;
-import HexagonCampaignAppIconSectionDefault from "HexagonCampaignAppIconSection" /* 18033 */;
+import AppIconUtils from "AppIconUtils" /* 14323 */;
+import AppIconRowDefault from "AppIconRow" /* 18035 */;
+import HexagonCampaignAppIconSectionDefault from "HexagonCampaignAppIconSection" /* 18036 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import UserStore from "UserStore" /* 1391 */;
 import Fragment from "Fragment" /* 21 */;

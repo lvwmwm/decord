@@ -1,10 +1,10 @@
-// Module ID: 16931
-// Function ID: 16932
+// Module ID: 16934
+// Function ID: 16935
 // Name: useDisplayNameAfterSave
 // Dependencies: [19, 5212, 8789, 5499, 504, 2]
 // Exports: useDisplayNameAfterSave
 
-// Module 16931 (useDisplayNameAfterSave)
+// Module 16934 (useDisplayNameAfterSave)
 import UserUtilsDefault from "UserUtils" /* 5499 */;
 import react from "react" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5212 */;

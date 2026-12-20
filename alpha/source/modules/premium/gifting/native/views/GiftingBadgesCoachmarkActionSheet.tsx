@@ -1,15 +1,15 @@
-// Module ID: 20164
-// Function ID: 20165
+// Module ID: 20166
+// Function ID: 20167
 // Name: GiftingBadgesCoachmarkActionSheet
-// Dependencies: [19, 17, 8979, 5148, 21, 5299, 575, 10585, 5736, 5445, 7720, 10586, 5827, 1114, 2966, 5841, 10558, 7761, 6023, 20165, 12917, 504, 8864, 2]
+// Dependencies: [19, 17, 8979, 5146, 21, 5299, 575, 10585, 5736, 5445, 7720, 10586, 5827, 1114, 2966, 5841, 10558, 7761, 6023, 20167, 12918, 504, 8864, 2]
 // Exports: default
 
-// Module 20164 (GiftingBadgesCoachmarkActionSheet)
+// Module 20166 (GiftingBadgesCoachmarkActionSheet)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef2966 from "module_2966" /* 2966 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5148 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5146 */;
 import RootNavigationRef from "RootNavigationRef" /* 5445 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
 import FastImageDefault from "FastImage" /* 6023 */;
@@ -17,7 +17,7 @@ import AnalyticsLocationDefault from "AnalyticsLocation" /* 7761 */;
 import BadgeId from "BadgeId" /* 8864 */;
 import utils_openGiftModal from "utils/openGiftModal" /* 10558 */;
 import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10586 */;
-import _modDef20165 from "module_20165" /* 20165 */;
+import _modDef20167 from "module_20167" /* 20167 */;
 import react from "react" /* 19 */;
 import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8979 */;
 import Fragment from "Fragment" /* 21 */;
@@ -140,7 +140,7 @@ function NewBadgeCoachmark(markAsDismissed) {
   const obj3 = { style: tmp.graphicContainer, children: closure_7(tmp4, obj4) };
   const BottomSheet = markAsDismissed(7720).BottomSheet;
   obj4 = { source: obj5, style: tmp.newBadgeImage };
-  obj5 = { uri: _modDef20165 };
+  obj5 = { uri: _modDef20167 };
   tmp4 = FastImageDefault;
   items2 = [closure_7(View, obj3), , ];
   const obj6 = { style: tmp.textContainer, children: items3 };
@@ -158,7 +158,7 @@ function NewBadgeCoachmark(markAsDismissed) {
   Button = markAsDismissed(5841).Button;
   intl3 = markAsDismissed(1114).intl;
   obj11 = { size: "sm", color: nativeDefault.colors.CONTROL_PRIMARY_TEXT_DEFAULT };
-  GiftIcon = markAsDismissed(12917).GiftIcon;
+  GiftIcon = markAsDismissed(12918).GiftIcon;
   items2[2] = closure_7(View, obj9);
   return closure_7(BottomSheet, obj);
 }

@@ -1,14 +1,14 @@
-// Module ID: 13876
-// Function ID: 13877
+// Module ID: 13877
+// Function ID: 13878
 // Name: UserSettingsAuthedAppDeleteWarningModal
-// Dependencies: [21, 13877, 1114, 13878, 12131, 5753, 2]
+// Dependencies: [21, 13878, 1114, 13879, 12133, 5753, 2]
 // Exports: default
 
-// Module 13876 (UserSettingsAuthedAppDeleteWarningModal)
+// Module 13877 (UserSettingsAuthedAppDeleteWarningModal)
 import intl7 from "intl" /* 1114 */;
-import InfoBox from "InfoBox" /* 12131 */;
-import isSocialLayerApplication from "isSocialLayerApplication" /* 13877 */;
-import shouldWarnAuthorizedAppTwoWayDefault from "shouldWarnAuthorizedAppTwoWay" /* 13878 */;
+import InfoBox from "InfoBox" /* 12133 */;
+import isSocialLayerApplication from "isSocialLayerApplication" /* 13878 */;
+import shouldWarnAuthorizedAppTwoWayDefault from "shouldWarnAuthorizedAppTwoWay" /* 13879 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 

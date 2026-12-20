@@ -56,7 +56,7 @@ export default function useFavoritesGuildChannelActions(channelId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -139,7 +139,7 @@ export default function useFavoritesGuildChannelActions(channelId) {
           closure_129_2.current = false;
         }
         c5 = 3;
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       } catch (tmp27) {
         if (0 === c3) {
           c5 = 3;

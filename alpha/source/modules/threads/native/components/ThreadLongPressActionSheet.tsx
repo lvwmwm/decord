@@ -1,10 +1,10 @@
-// Module ID: 18724
-// Function ID: 18725
+// Module ID: 18727
+// Function ID: 18728
 // Name: ThreadLongPressActionSheet
 // Dependencies: [19, 5151, 5163, 5478, 5491, 5233, 1071, 21, 11185, 1114, 11186, 11188, 7053, 7679, 10900, 6030, 8346, 11175, 9192, 6045, 10733, 11337, 6887, 10130, 8344, 6032, 11179, 11190, 5736, 11268, 2127, 9346, 11192, 11861, 504, 7845, 12, 9205, 5924, 5127, 11864, 6775, 1189, 7776, 11865, 7778, 11748, 7768, 6017, 2]
 // Exports: default
 
-// Module 18724 (ThreadLongPressActionSheet)
+// Module 18727 (ThreadLongPressActionSheet)
 import _modDef12 from "module_12" /* 12 */;
 import ToastUtils from "ToastUtils" /* 6017 */;
 import ClipboardUtils from "ClipboardUtils" /* 7768 */;

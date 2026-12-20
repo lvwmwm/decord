@@ -1,10 +1,10 @@
-// Module ID: 16155
-// Function ID: 16156
+// Module ID: 16158
+// Function ID: 16159
 // Name: UserProfileActivityButtons
-// Dependencies: [5, 19, 5150, 5151, 7543, 5668, 5163, 7873, 5231, 5241, 5203, 7872, 5491, 1071, 7849, 21, 5299, 575, 7734, 5221, 563, 16156, 5970, 16157, 9451, 5841, 1114, 6898, 5736, 5875, 11034, 10727, 1189, 8782, 12554, 6015, 16158, 8976, 5445, 8077, 9206, 7545, 1418, 7989, 8341, 8890, 11082, 1383, 8054, 2]
+// Dependencies: [5, 19, 5150, 5151, 7543, 5668, 5163, 7873, 5231, 5241, 5203, 7872, 5491, 1071, 7849, 21, 5299, 575, 7734, 5221, 563, 16159, 5970, 16160, 9451, 5841, 1114, 6898, 5736, 5875, 11034, 10727, 1189, 8782, 12556, 6015, 16161, 8976, 5445, 8077, 9206, 7545, 1418, 7989, 8341, 8890, 11082, 1383, 8054, 2]
 // Exports: ConnectPlatformButton, CustomActivityButton, JoinActivityButton, JoinGameActivityButton, PlayOnSpotifyButton, VoiceChannelButtons, WatchActivityButton
 
-// Module 16155 (UserProfileActivityButtons)
+// Module 16158 (UserProfileActivityButtons)
 import Fragment from "Fragment" /* 21 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
@@ -22,9 +22,9 @@ import StageChannelModalActionCreators from "StageChannelModalActionCreators" /*
 import isStreamingDefault from "isStreaming" /* 8976 */;
 import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9206 */;
 import GamesActionCreatorsDefault from "GamesActionCreators" /* 11034 */;
-import getActivityChannelIdDefault from "getActivityChannelId" /* 16156 */;
-import getActivityJoinability from "getActivityJoinability" /* 16157 */;
-import getStreamURLDefault from "getStreamURL" /* 16158 */;
+import getActivityChannelIdDefault from "getActivityChannelId" /* 16159 */;
+import getActivityJoinability from "getActivityJoinability" /* 16160 */;
+import getStreamURLDefault from "getStreamURL" /* 16161 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5150 */;
@@ -429,7 +429,7 @@ export function CustomActivityButton(index) {
                   const obj3 = { value, done: true };
                   return obj3;
                 } else {
-                  return { value: "JSON", done: "+95" };
+                  return { value: "JSON", done: null };
                 }
               } else {
                 let tmp17;
@@ -475,13 +475,13 @@ export function CustomActivityButton(index) {
                       if (id.button_urls.length <= closure_129_2) {
                         c3 = 0;
                         c5 = 3;
-                        return { value: "JSON", done: "+95" };
+                        return { value: "JSON", done: null };
                       } else {
                         tmp = id.button_urls[closure_129_2];
                         if (typeof tmp !== "string") {
                           c3 = 0;
                           c5 = 3;
-                          return { value: "JSON", done: "+95" };
+                          return { value: "JSON", done: null };
                         } else {
                           const obj8 = tmp(tmp17[47]);
                           tmp17 = obj8.safeParseWithQuery(tmp);
@@ -512,12 +512,12 @@ export function CustomActivityButton(index) {
                           }
                           c3 = 0;
                           c5 = 3;
-                          return { value: "JSON", done: "+95" };
+                          return { value: "JSON", done: null };
                         }
                       }
                     }
                     c5 = 3;
-                    return { value: "JSON", done: "+95" };
+                    return { value: "JSON", done: null };
                   }
                 } catch (tmp17) {
                   if (0 === c3) {

@@ -1,10 +1,10 @@
-// Module ID: 13277
-// Function ID: 13278
+// Module ID: 13278
+// Function ID: 13279
 // Name: createConversationHeader
 // Dependencies: [8489, 8520, 11130, 1114, 4306, 11845, 2]
 // Exports: default, findConversationHeaderRowIndex
 
-// Module 13277 (createConversationHeader)
+// Module 13278 (createConversationHeader)
 import intl2 from "intl" /* 1114 */;
 import _modDef4306 from "module_4306" /* 4306 */;
 import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8520 */;

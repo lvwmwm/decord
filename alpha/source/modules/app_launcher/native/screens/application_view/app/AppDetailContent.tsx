@@ -1,10 +1,10 @@
-// Module ID: 13421
-// Function ID: 13422
+// Module ID: 13422
+// Function ID: 13423
 // Name: AppDetailContent
-// Dependencies: [5, 19, 17, 10048, 1507, 1071, 6797, 21, 5299, 13422, 575, 13342, 6924, 12540, 13396, 8383, 12800, 1114, 1636, 11052, 2125, 13427, 11041, 8385, 13339, 1382, 13429, 5827, 13431, 13393, 13433, 13440, 1189, 13443, 13445, 5736, 5687, 12719, 2]
+// Dependencies: [5, 19, 17, 10048, 1507, 1071, 6797, 21, 5299, 13423, 575, 13343, 6924, 12542, 13397, 8383, 12801, 1114, 1636, 11052, 2125, 13428, 11041, 8385, 13340, 1382, 13430, 5827, 13432, 13394, 13434, 13441, 1189, 13444, 13446, 5736, 5687, 12720, 2]
 // Exports: default
 
-// Module 13421 (AppDetailContent)
+// Module 13422 (AppDetailContent)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -16,13 +16,13 @@ import TableRow2 from "TableRow" /* 6924 */;
 import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8383 */;
 import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8385 */;
 import AppLauncherUtils from "AppLauncherUtils" /* 11041 */;
-import AppLauncherContext from "AppLauncherContext" /* 12540 */;
-import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 13339 */;
-import react2 from "react" /* 13342 */;
-import CommandRowButtonDefault from "CommandRowButton" /* 13396 */;
-import Header from "Header" /* 13422 */;
-import BillIcon from "BillIcon" /* 13429 */;
-import ShopIcon from "ShopIcon" /* 13431 */;
+import AppLauncherContext from "AppLauncherContext" /* 12542 */;
+import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 13340 */;
+import react2 from "react" /* 13343 */;
+import CommandRowButtonDefault from "CommandRowButton" /* 13397 */;
+import Header from "Header" /* 13423 */;
+import BillIcon from "BillIcon" /* 13430 */;
+import ShopIcon from "ShopIcon" /* 13432 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10048 */;
@@ -92,7 +92,7 @@ class CommandRow {
     let onPressSend;
     ({ isFirstRow, isLastRow, onExecuteCommand, installOnDemand, icon } = command);
     let tmp = command;
-    let obj = command(12540);
+    let obj = command(12542);
     const entrypoint = obj.useAppLauncherContext().entrypoint;
     const tmp3 = onPressSend(true, true);
     hasOptions(context, true, true);
@@ -112,8 +112,8 @@ class CommandRow {
       sectionName
     };
     fn = undefined;
-    const useCommandRowSend = command(13396).useCommandRowSend;
-    const tmp5 = command(13396);
+    const useCommandRowSend = command(13397).useCommandRowSend;
+    const tmp5 = command(13397);
     if (installOnDemand) {
       let closure_0 = _asyncToGenerator(async (arg0, value) => {
         let obj5;
@@ -129,7 +129,7 @@ class CommandRow {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -170,7 +170,7 @@ class CommandRow {
                 closure_0();
               }
               c3 = 3;
-              return { value: "JSON", done: "+95" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp12) {
             c3 = 3;

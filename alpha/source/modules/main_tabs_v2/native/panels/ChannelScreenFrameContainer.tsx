@@ -1,15 +1,15 @@
-// Module ID: 19300
-// Function ID: 19301
+// Module ID: 19303
+// Function ID: 19304
 // Name: ChannelScreenFrameContainer
-// Dependencies: [19, 17, 21, 5299, 575, 12324, 5818, 1661, 5256, 2]
+// Dependencies: [19, 17, 21, 5299, 575, 12326, 5818, 1661, 5256, 2]
 // Exports: ChannelScreenFrameTopBorder, default
 
-// Module 19300 (ChannelScreenFrameContainer)
+// Module 19303 (ChannelScreenFrameContainer)
 import nativeDefault from "native" /* 575 */;
 import _mod1661 from "module_1661" /* 1661 */;
 import DeviceUtils from "DeviceUtils" /* 5256 */;
 import useToken from "useToken" /* 5818 */;
-import useAppFrameDefault from "useAppFrame" /* 12324 */;
+import useAppFrameDefault from "useAppFrame" /* 12326 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

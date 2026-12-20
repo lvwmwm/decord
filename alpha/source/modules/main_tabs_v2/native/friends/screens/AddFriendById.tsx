@@ -1,10 +1,10 @@
-// Module ID: 15543
-// Function ID: 15544
+// Module ID: 15546
+// Function ID: 15547
 // Name: AddFriendById
 // Dependencies: [32, 19, 17, 1071, 21, 5299, 575, 1114, 5827, 7044, 8098, 8094, 6017, 8099, 1259, 5308, 7522, 5841, 2]
 // Exports: default
 
-// Module 15543 (AddFriendById)
+// Module 15546 (AddFriendById)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;

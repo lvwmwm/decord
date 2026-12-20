@@ -1,10 +1,10 @@
-// Module ID: 12670
-// Function ID: 12671
+// Module ID: 12671
+// Function ID: 12672
 // Name: ConjureRecipientFrame
-// Dependencies: [19, 17, 5481, 21, 5299, 575, 1502, 12671, 12674, 12676, 12680, 6769, 5826, 5827, 1114, 4434, 5841, 12682, 12684, 2]
+// Dependencies: [19, 17, 5481, 21, 5299, 575, 1502, 12672, 12675, 12677, 12681, 6769, 5826, 5827, 1114, 4434, 5841, 12683, 12685, 2]
 // Exports: ConjureShareIncludes, default
 
-// Module 12670 (ConjureRecipientFrame)
+// Module 12671 (ConjureRecipientFrame)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
@@ -14,12 +14,12 @@ import FramesConstants from "FramesConstants" /* 5481 */;
 import Stack_Stack from "Stack/Stack" /* 5826 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6769 */;
-import useConjureRecipientFrameDefault from "useConjureRecipientFrame" /* 12671 */;
-import useInlineFrameOAuthNavigationDefault from "useInlineFrameOAuthNavigation" /* 12674 */;
-import FrameRenderTargetDefault from "FrameRenderTarget" /* 12676 */;
-import FrameStackLevel from "FrameStackLevel" /* 12680 */;
-import conjureShareIncludesDefault from "conjureShareIncludes" /* 12682 */;
-import conjurePublishIncludeIcons from "conjurePublishIncludeIcons" /* 12684 */;
+import useConjureRecipientFrameDefault from "useConjureRecipientFrame" /* 12672 */;
+import useInlineFrameOAuthNavigationDefault from "useInlineFrameOAuthNavigation" /* 12675 */;
+import FrameRenderTargetDefault from "FrameRenderTarget" /* 12677 */;
+import FrameStackLevel from "FrameStackLevel" /* 12681 */;
+import conjureShareIncludesDefault from "conjureShareIncludes" /* 12683 */;
+import conjurePublishIncludeIcons from "conjurePublishIncludeIcons" /* 12685 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5299 */;

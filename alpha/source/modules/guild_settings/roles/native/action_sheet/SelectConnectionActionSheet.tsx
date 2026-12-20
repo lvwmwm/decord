@@ -1,10 +1,10 @@
-// Module ID: 20974
-// Function ID: 20975
+// Module ID: 20976
+// Function ID: 20977
 // Name: SelectConnectionActionSheet
-// Dependencies: [32, 19, 17, 21, 12293, 6924, 1189, 6116, 7719, 1114, 9864, 1418, 5306, 5736, 9363, 7776, 9364, 7063, 7692, 7015, 2]
+// Dependencies: [32, 19, 17, 21, 12295, 6924, 1189, 6116, 7719, 1114, 9864, 1418, 5306, 5736, 9363, 7776, 9364, 7063, 7692, 7015, 2]
 // Exports: default
 
-// Module 20974 (SelectConnectionActionSheet)
+// Module 20976 (SelectConnectionActionSheet)
 import react_native from "react-native" /* 17 */;
 import intl5 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -14,7 +14,7 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736
 import useThemeDefault from "useTheme" /* 6116 */;
 import TableRow2 from "TableRow" /* 6924 */;
 import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7719 */;
-import useGetOrFetchApplicationBatched from "useGetOrFetchApplicationBatched" /* 12293 */;
+import useGetOrFetchApplicationBatched from "useGetOrFetchApplicationBatched" /* 12295 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -47,7 +47,7 @@ function IdentityApplicationRow(arg0) {
     let tmp6Result = null;
     const TableRow = tmp(6924).TableRow;
     if (null != bot) {
-      const obj2 = { user: bot, size: native.AvatarSizes.XSMALL, guildId: "t" };
+      const obj2 = { user: bot, size: native.AvatarSizes.XSMALL, guildId: "apply" };
       const Avatar = tmp(1189).Avatar;
       tmp6Result = tmp6(Avatar, obj2);
     }
@@ -147,7 +147,7 @@ export default function SelectConnectionActionSheet(arg0) {
             }
         };
         const TableRow = TableRow2.TableRow;
-        obj2 = { user: application.bot, size: native.AvatarSizes.XSMALL, guildId: "t" };
+        obj2 = { user: application.bot, size: native.AvatarSizes.XSMALL, guildId: "apply" };
         Avatar = native.Avatar;
         description = undefined;
         const tmp2 = closure_1_6;

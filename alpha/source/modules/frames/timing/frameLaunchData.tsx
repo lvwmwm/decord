@@ -14,7 +14,7 @@ import size from "module_2" /* 2 */;
 const require = globalThis.__r;
 let _require, c1, c2, closure_0, closure_2, type;
 
-const f130272 = async (arg0) => {
+const f130301 = async (arg0) => {
   const status = arg0;
   let c3 = 0;
   let c4 = 0;
@@ -28,7 +28,7 @@ const f130272 = async (arg0) => {
       } else if (arg0 === 2) {
         return { value, done: true };
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -58,7 +58,7 @@ const f130272 = async (arg0) => {
           closure_1 = value;
           status.setStatus(closure_2_5[closure_1]);
           c4 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp16) {
         c4 = 3;
@@ -67,7 +67,7 @@ const f130272 = async (arg0) => {
     }
   })();
 };
-const f130273 = function() {
+const f130302 = function() {
   return closure_0(...arguments);
 };
 let obj = {};
@@ -84,8 +84,8 @@ export function loadLaunchCSP(span, c0, arg2) {
   span = span.span;
   _require = undefined;
   const CSP = require("FrameLaunchTimingTypes").LaunchStep.CSP;
-  _require = _asyncToGenerator(f130272);
-  return span(CSP, f130273);
+  _require = _asyncToGenerator(f130301);
+  return span(CSP, f130302);
 }
 export function prefetchLaunchTicket(NOOP_FRAME_LAUNCH_TIMING, applicationId, conjurePreviewSurface) {
   let closure_1 = conjurePreviewSurface;
@@ -107,7 +107,7 @@ export function prefetchLaunchTicket(NOOP_FRAME_LAUNCH_TIMING, applicationId, co
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -140,7 +140,7 @@ export function prefetchLaunchTicket(NOOP_FRAME_LAUNCH_TIMING, applicationId, co
               status.setStatus(status(closure_2_2[3]).StepStatus.PREFETCHED);
             }
             c4 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp11) {
           c4 = 3;
@@ -160,10 +160,10 @@ export function prefetchFrameLaunchData(applicationId, NOOP_FRAME_LAUNCH_TIMING,
   const span = NOOP_FRAME_LAUNCH_TIMING.span;
   _require = undefined;
   const CSP = require("FrameLaunchTimingTypes").LaunchStep.CSP;
-  _asyncToGenerator(f130272);
+  _asyncToGenerator(f130301);
   const span2 = NOOP_FRAME_LAUNCH_TIMING.span;
   _require = undefined;
-  const spanResult = span(CSP, f130273);
+  const spanResult = span(CSP, f130302);
   const APPLICATION = require("FrameLaunchTimingTypes").LaunchStep.APPLICATION;
   _require = _asyncToGenerator(async (arg0, value) => {
     closure_0 = arg0;
@@ -177,7 +177,7 @@ export function prefetchFrameLaunchData(applicationId, NOOP_FRAME_LAUNCH_TIMING,
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -212,7 +212,7 @@ export function prefetchFrameLaunchData(applicationId, NOOP_FRAME_LAUNCH_TIMING,
           return obj;
         } else {
           c1 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp9) {
         c1 = 3;

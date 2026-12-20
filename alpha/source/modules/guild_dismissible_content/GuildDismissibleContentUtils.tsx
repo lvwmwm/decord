@@ -1,15 +1,15 @@
-// Module ID: 13769
-// Function ID: 13770
+// Module ID: 13770
+// Function ID: 13771
 // Name: GuildDismissibleContentUtils
-// Dependencies: [1234, 1071, 5148, 1081, 5134, 504, 5132, 1259, 5135, 2]
+// Dependencies: [1234, 1071, 5146, 1081, 5134, 504, 5132, 1259, 5135, 2]
 // Exports: isContentDismissed, markContentAsDismissed, unmarkContentAsDismissed, useIsContentDismissed
 
-// Module 13769 (GuildDismissibleContentUtils)
+// Module 13770 (GuildDismissibleContentUtils)
 import Constants from "Constants" /* 1071 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import Uint8ArrayUtils from "Uint8ArrayUtils" /* 5134 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5148 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5146 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import size from "module_2" /* 2 */;
 

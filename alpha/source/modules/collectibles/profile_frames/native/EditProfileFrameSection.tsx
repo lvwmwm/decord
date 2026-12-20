@@ -1,18 +1,18 @@
-// Module ID: 17033
-// Function ID: 17034
+// Module ID: 17036
+// Function ID: 17037
 // Name: EditProfileFrameSection
-// Dependencies: [19, 17, 8429, 8936, 21, 575, 5299, 15123, 17032, 15124, 7761, 8924, 2]
+// Dependencies: [19, 17, 8429, 8936, 21, 575, 5299, 15126, 17035, 15127, 7761, 8924, 2]
 
-// Module 17033 (EditProfileFrameSection)
+// Module 17036 (EditProfileFrameSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7761 */;
 import ProfileFrameRecord from "ProfileFrameRecord" /* 8429 */;
 import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 8924 */;
 import ProfileFrameConstants from "ProfileFrameConstants" /* 8936 */;
-import useCollectibleListLayout from "useCollectibleListLayout" /* 15123 */;
-import CollectiblesEditUserProfileListItems from "CollectiblesEditUserProfileListItems" /* 15124 */;
-import useProfileFrameSections from "useProfileFrameSections" /* 17032 */;
+import useCollectibleListLayout from "useCollectibleListLayout" /* 15126 */;
+import CollectiblesEditUserProfileListItems from "CollectiblesEditUserProfileListItems" /* 15127 */;
+import useProfileFrameSections from "useProfileFrameSections" /* 17035 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5299 */;
@@ -57,7 +57,7 @@ const memoResult = react.memo((arg0) => {
         return metroImportDefault(CollectiblesEditUserProfileListItems.EditCollectiblesListItemNone, obj2, "none");
       } else if (profileFrame === useProfileFrameSections.SHOP_ITEM) {
         const obj3 = { size: width, analyticsSource: AnalyticsLocationDefault.EDIT_PROFILE_FRAME_SHEET };
-        const EditCollectiblesListItemShop = tmp(15124).EditCollectiblesListItemShop;
+        const EditCollectiblesListItemShop = tmp(15127).EditCollectiblesListItemShop;
         return metroImportDefault(EditCollectiblesListItemShop, obj3, "shop");
       } else if (isProfileFrameRecord(profileFrame)) {
         const obj4 = { profileFrame, isSelected: require === profileFrame.skuId, setSelectedProfileFrame, size: width };

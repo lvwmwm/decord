@@ -1,10 +1,10 @@
-// Module ID: 20110
-// Function ID: 20111
+// Module ID: 20112
+// Function ID: 20113
 // Name: Settings
-// Dependencies: [19, 17, 21, 5299, 575, 19970, 1636, 7393, 5256, 20111, 12323, 2]
+// Dependencies: [19, 17, 21, 5299, 575, 19972, 1636, 7393, 5256, 20113, 12325, 2]
 // Exports: default
 
-// Module 20110 (Settings)
+// Module 20112 (Settings)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

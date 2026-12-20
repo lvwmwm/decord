@@ -1,7 +1,7 @@
 // Module ID: 8077
 // Function ID: 8078
 // Name: StageChannelModalActionCreators
-// Dependencies: [5, 5888, 5151, 5163, 5231, 5203, 5158, 8078, 15369, 6702, 15370, 6141, 5889, 12350, 15371, 2]
+// Dependencies: [5, 5888, 5151, 5163, 5231, 5203, 5158, 8078, 15372, 6702, 15373, 6141, 5889, 12352, 15374, 2]
 // Exports: connectOrLurkStage, navigateToStage, showUserProfile
 
 // Module 8077 (StageChannelModalActionCreators)
@@ -51,7 +51,7 @@ let obj = function _connectOrLurkStage() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

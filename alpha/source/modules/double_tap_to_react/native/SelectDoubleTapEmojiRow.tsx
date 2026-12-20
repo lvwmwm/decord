@@ -1,9 +1,9 @@
-// Module ID: 13631
-// Function ID: 13632
+// Module ID: 13632
+// Function ID: 13633
 // Name: SelectDoubleTapEmojiRow
 // Dependencies: [19, 17, 5300, 7721, 1394, 21, 5299, 1382, 575, 504, 6933, 7700, 1418, 11390, 1502, 5249, 8552, 11816, 8530, 9605, 2]
 
-// Module 13631 (SelectDoubleTapEmojiRow)
+// Module 13632 (SelectDoubleTapEmojiRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;

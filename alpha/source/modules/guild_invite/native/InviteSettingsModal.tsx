@@ -1,10 +1,10 @@
-// Module ID: 21220
-// Function ID: 21221
+// Module ID: 21222
+// Function ID: 21223
 // Name: InviteSettingsModal
-// Dependencies: [32, 19, 5151, 10809, 5163, 5231, 1071, 21, 5299, 575, 1508, 504, 38, 12, 21221, 10814, 5734, 1114, 5836, 7993, 8320, 21222, 10810, 1267, 6952, 7436, 2]
+// Dependencies: [32, 19, 5151, 10809, 5163, 5231, 1071, 21, 5299, 575, 1508, 504, 38, 12, 21223, 10814, 5734, 1114, 5836, 7993, 8320, 21224, 10810, 1267, 6952, 7436, 2]
 // Exports: default
 
-// Module 21220 (InviteSettingsModal)
+// Module 21222 (InviteSettingsModal)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
@@ -13,7 +13,7 @@ import AlertActionCreatorsDefault from "AlertActionCreators" /* 5734 */;
 import NavigatorHeader from "NavigatorHeader" /* 6952 */;
 import Navigator from "Navigator" /* 7436 */;
 import CreateInviteModalActionCreatorsDefault from "CreateInviteModalActionCreators" /* 10814 */;
-import CreateInstantInviteUtils from "CreateInstantInviteUtils" /* 21221 */;
+import CreateInstantInviteUtils from "CreateInstantInviteUtils" /* 21223 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
@@ -164,7 +164,7 @@ function AdvancedInstantInviteScreen() {
   }, []);
   const Form = tmp2(8320).Form;
   ({ style: tmp.formContent, channel: first, guild, maxAge: settings.maxAge, maxUses: settings.maxUses, maxUsesOptions: channel(10810).getMaxUsesOptions, temporary: null, flags: null, roleIds: null, onChangeMaxAge: callback2, onChangeMaxUses: callback1, onChangeTemporary: callback3, onChangeFlags: callback4, onChangeRoleIds: callback5 });
-  channel(21222);
+  channel(21224);
   ({ temporary: obj7.temporary, flags: obj7.flags, roleIds: obj7.roleIds } = settings);
   return <Form contentContainerStyle={tmp.formContainer}>{null}</Form>;
 }

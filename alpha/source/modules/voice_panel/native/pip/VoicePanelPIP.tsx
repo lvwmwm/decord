@@ -1,10 +1,10 @@
-// Module ID: 20420
-// Function ID: 20421
+// Module ID: 20422
+// Function ID: 20423
 // Name: VoicePanelPIP
-// Dependencies: [19, 17, 5150, 5480, 8079, 11954, 11952, 20268, 5483, 5481, 21, 5299, 11953, 11964, 11962, 20331, 1661, 20267, 11958, 5838, 5853, 1189, 7091, 1714, 20339, 5611, 504, 5221, 9990, 10047, 8995, 1114, 20421, 6778, 20425, 20426, 5332, 2]
+// Dependencies: [19, 17, 5150, 5480, 8079, 11954, 11952, 20270, 5483, 5481, 21, 5299, 11953, 11964, 11962, 20333, 1661, 20269, 11958, 5838, 5853, 1189, 7091, 1714, 20341, 5611, 504, 5221, 9990, 10047, 8995, 1114, 20423, 6778, 20427, 20428, 5332, 2]
 // Exports: usePIPTileHandoff
 
-// Module 20420 (VoicePanelPIP)
+// Module 20422 (VoicePanelPIP)
 import intl2 from "intl" /* 1114 */;
 import native from "native" /* 5332 */;
 import FramesConstants from "FramesConstants" /* 5481 */;
@@ -21,7 +21,7 @@ import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5150 */;
 import FramesStore from "FramesStore" /* 5480 */;
 import VoicePanelStore from "VoicePanelStore" /* 8079 */;
 import VoicePanelConstants from "VoicePanelConstants" /* 11954 */;
-import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 20268 */;
+import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 20270 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
@@ -592,7 +592,7 @@ class VoicePanelPIPTiles {
         constructor(arg0) {
           closure_0 = arg0;
           allTouches = arg0.allTouches;
-          found = allTouches.filter(function() { /* body not rendered: F148788 */ });
+          found = allTouches.filter(function() { /* body not rendered: F148821 */ });
           if (0 !== found.length) {
             tmp4 = closure_2;
             tmp5 = closure_2(found);

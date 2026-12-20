@@ -1,7 +1,7 @@
 // Module ID: 9102
 // Function ID: 9103
 // Name: ForwardModal
-// Dependencies: [5, 32, 19, 17, 8512, 9059, 5151, 6235, 9089, 9103, 9104, 21, 5299, 575, 1502, 9105, 504, 9100, 9099, 6958, 9122, 6018, 1114, 1258, 9125, 5749, 9126, 9127, 5867, 9161, 9162, 5915, 5738, 5739, 6017, 7768, 1382, 9165, 7993, 6032, 10701, 14121, 14991, 14131, 2]
+// Dependencies: [5, 32, 19, 17, 8512, 9059, 5151, 6235, 9089, 9103, 9104, 21, 5299, 575, 1502, 9105, 504, 9100, 9099, 6958, 9122, 6018, 1114, 1258, 9125, 5749, 9126, 9127, 5867, 9161, 9162, 5915, 5738, 5739, 6017, 7768, 1382, 9165, 7993, 6032, 10701, 14122, 14994, 14132, 2]
 // Exports: default
 
 // Module 9102 (ForwardModal)
@@ -205,7 +205,7 @@ export default function ForwardModal(message) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -362,7 +362,7 @@ export default function ForwardModal(message) {
             }
           }
           c4 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         } catch (tmp94) {
           c4 = 3;
           throw tmp94;

@@ -1,10 +1,10 @@
-// Module ID: 12164
-// Function ID: 12165
+// Module ID: 12166
+// Function ID: 12167
 // Name: UserProfileEmbedFrameFetches
-// Dependencies: [5, 8422, 12165, 12162, 8421, 2]
+// Dependencies: [5, 8422, 12167, 12164, 8421, 2]
 
-// Module 12164 (UserProfileEmbedFrameFetches)
-import getUserProfileEmbedProfileFrame from "getUserProfileEmbedProfileFrame" /* 12162 */;
+// Module 12166 (UserProfileEmbedFrameFetches)
+import getUserProfileEmbedProfileFrame from "getUserProfileEmbedProfileFrame" /* 12164 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8422 */;
 import size from "module_2" /* 2 */;
@@ -26,7 +26,7 @@ let obj = function _fetchUnloadedFrame() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -64,7 +64,7 @@ let obj = function _fetchUnloadedFrame() {
           return obj;
         }
         c1 = 3;
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       } catch (tmp6) {
         c1 = 3;
         throw tmp6;
@@ -121,7 +121,7 @@ class UserProfileEmbedFrameFetches {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -184,7 +184,7 @@ class UserProfileEmbedFrameFetches {
             const queuedSkuIds2 = closure_128_1.queuedSkuIds;
             queuedSkuIds2.delete(closure_128_0);
             c4 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp22) {
           closure_2 = tmp22;

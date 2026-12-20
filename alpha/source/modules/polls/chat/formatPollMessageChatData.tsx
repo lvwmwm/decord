@@ -1,10 +1,10 @@
-// Module ID: 12416
-// Function ID: 12417
+// Module ID: 12418
+// Function ID: 12419
 // Name: formatPollMessageChatData
-// Dependencies: [5300, 6185, 5151, 5212, 6235, 1391, 12107, 1071, 1082, 6080, 5245, 5249, 1418, 9601, 5237, 5219, 12417, 1114, 8527, 12419, 1382, 12420, 12421, 2]
+// Dependencies: [5300, 6185, 5151, 5212, 6235, 1391, 12109, 1071, 1082, 6080, 5245, 5249, 1418, 9601, 5237, 5219, 12419, 1114, 8527, 12421, 1382, 12422, 12423, 2]
 // Exports: default, isPollMessageDirectlyInteractive
 
-// Module 12416 (formatPollMessageChatData)
+// Module 12418 (formatPollMessageChatData)
 import Constants2 from "Constants" /* 1082 */;
 import intl5 from "intl" /* 1114 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
@@ -14,8 +14,8 @@ import UnicodeEmojisDefault from "UnicodeEmojis" /* 5245 */;
 import EmojiUtilsDefault from "EmojiUtils" /* 5249 */;
 import merged5 from "merged5" /* 6080 */;
 import useFormattedExpirationLabel from "useFormattedExpirationLabel" /* 9601 */;
-import PollsInteractionStore from "PollsInteractionStore" /* 12107 */;
-import PollLayoutTypes from "PollLayoutTypes" /* 12419 */;
+import PollsInteractionStore from "PollsInteractionStore" /* 12109 */;
+import PollLayoutTypes from "PollLayoutTypes" /* 12421 */;
 import AccessibilityStore from "AccessibilityStore" /* 5300 */;
 import EmojiStore from "EmojiStore" /* 6185 */;
 import ChannelStore from "ChannelStore" /* 5151 */;

@@ -1,10 +1,10 @@
-// Module ID: 13553
-// Function ID: 13554
+// Module ID: 13554
+// Function ID: 13555
 // Name: DMMessageStickerGreeting
-// Dependencies: [5, 32, 19, 17, 6226, 6235, 1391, 21, 5299, 575, 5438, 5818, 5296, 6018, 13554, 6130, 1114, 504, 1087, 5499, 13555, 11500, 1661, 5853, 1189, 11499, 5854, 6933, 11280, 5827, 5841, 2]
+// Dependencies: [5, 32, 19, 17, 6226, 6235, 1391, 21, 5299, 575, 5438, 5818, 5296, 6018, 13555, 6130, 1114, 504, 1087, 5499, 13556, 11500, 1661, 5853, 1189, 11499, 5854, 6933, 11280, 5827, 5841, 2]
 // Exports: default
 
-// Module 13553 (DMMessageStickerGreeting)
+// Module 13554 (DMMessageStickerGreeting)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import client_themes_ClientThemesUtils from "client_themes/ClientThemesUtils" /* 5438 */;
@@ -84,7 +84,7 @@ export default function DMMessageStickerGreeting(channel) {
   }
   const intl2 = tmp(1114).intl;
   const formatToPlainStringResult = intl2.formatToPlainString(tmp(1114).t.m0zYbV, { username: name });
-  const tmpResult = tmp(13555);
+  const tmpResult = tmp(13556);
   showConvoStarterInDM = tmpResult.useShowConvoStarterInDM(channel);
   const items2 = [StickersStore];
   const items3 = [showConvoStarterInDM];
@@ -130,7 +130,7 @@ export default function DMMessageStickerGreeting(channel) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -162,7 +162,7 @@ export default function DMMessageStickerGreeting(channel) {
                 v1(false);
                 showErrorToast(tmp24);
                 c5 = 3;
-                return { value: "JSON", done: "+95" };
+                return { value: "JSON", done: null };
               } else {
                 c3 = 1;
                 const obj4 = { channelId: channel.id, source: "In-channel greet" };
@@ -199,7 +199,7 @@ export default function DMMessageStickerGreeting(channel) {
           closure_129_4(false);
         }
         c5 = 3;
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       } catch (tmp28) {
         closure_2 = tmp28;
         if (0 === c3) {

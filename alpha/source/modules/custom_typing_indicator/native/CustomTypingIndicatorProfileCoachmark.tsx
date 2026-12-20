@@ -1,10 +1,10 @@
-// Module ID: 19980
-// Function ID: 19981
+// Module ID: 19982
+// Function ID: 19983
 // Name: CustomTypingIndicatorProfileCoachmark
-// Dependencies: [19, 17, 1071, 5148, 21, 5299, 575, 1114, 4436, 7734, 7761, 8341, 11822, 13293, 1404, 13296, 13297, 2]
+// Dependencies: [19, 17, 1071, 5146, 21, 5299, 575, 1114, 4436, 7734, 7761, 8341, 11822, 13294, 1404, 13297, 13298, 2]
 // Exports: default
 
-// Module 19980 (CustomTypingIndicatorProfileCoachmark)
+// Module 19982 (CustomTypingIndicatorProfileCoachmark)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -12,10 +12,10 @@ import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
 import user from "user" /* 1404 */;
 import _modDef4436 from "module_4436" /* 4436 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5148 */;
-import CustomTypingIndicatorDynamicAssetDefault from "CustomTypingIndicatorDynamicAsset" /* 13293 */;
-import _modDef13296 from "module_13296" /* 13296 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5146 */;
+import CustomTypingIndicatorDynamicAssetDefault from "CustomTypingIndicatorDynamicAsset" /* 13294 */;
 import _modDef13297 from "module_13297" /* 13297 */;
+import _modDef13298 from "module_13298" /* 13298 */;
 import react_mod from "react" /* 19 */;
 import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
@@ -28,7 +28,7 @@ function CoachmarkPreview() {
   ({ name: intl.string(_modDef4436.B2ps3O), suggestion: user.TypingSuggestion.YAPPING, emojiSize: 16, spacing: 8, emojiGap: 4, textVariant: "body-xs/medium", textColor: "text-subtle", textStyle: tmp.typingText, emojiSource: items });
   CustomTypingIndicatorDynamicAssetDefault;
   intl = intl3.intl;
-  items = [_modDef13296, _modDef13297, _modDef13296];
+  items = [_modDef13297, _modDef13298, _modDef13297];
   return <View style={tmp.coachmarkImageContainer}>{null}</View>;
 }
 let react = react_mod;

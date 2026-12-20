@@ -1,9 +1,9 @@
-// Module ID: 17731
-// Function ID: 17732
+// Module ID: 17734
+// Function ID: 17735
 // Name: UntouchableAlert
 // Dependencies: [19, 17, 21, 5299, 5332, 6769, 2]
 
-// Module 17731 (UntouchableAlert)
+// Module 17734 (UntouchableAlert)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import native from "native" /* 5332 */;

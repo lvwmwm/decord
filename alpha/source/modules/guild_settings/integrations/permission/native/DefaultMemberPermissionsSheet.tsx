@@ -1,10 +1,10 @@
-// Module ID: 20921
-// Function ID: 20922
+// Module ID: 20923
+// Function ID: 20924
 // Name: DefaultMemberPermissionsSheet
-// Dependencies: [19, 5163, 21, 504, 7776, 7719, 1114, 20922, 8384, 2]
+// Dependencies: [19, 5163, 21, 504, 7776, 7719, 1114, 20924, 8384, 2]
 // Exports: default
 
-// Module 20921 (DefaultMemberPermissionsSheet)
+// Module 20923 (DefaultMemberPermissionsSheet)
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5163 */;
@@ -29,7 +29,7 @@ export default function DefaultMemberPermissionsSheet(guildId) {
     const BottomSheetTitleHeader = tmp(7719).BottomSheetTitleHeader;
     intl = tmp(1114).intl;
     ({ guild: stateFromStores, permissions: tmpResult.getRequiredPermissions(defaultMemberPermissions), granted: true });
-    const PermissionItems = tmp(20922).PermissionItems;
+    const PermissionItems = tmp(20924).PermissionItems;
     tmp4 = <ActionSheet header={null}>{null}</ActionSheet>;
     tmpResult = guildId(8384);
   }

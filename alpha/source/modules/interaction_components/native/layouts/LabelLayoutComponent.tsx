@@ -1,10 +1,10 @@
-// Module ID: 12752
-// Function ID: 12753
+// Module ID: 12753
+// Function ID: 12754
 // Name: LabelLayoutComponent
 // Dependencies: [19, 17, 21, 8756, 2125, 7038, 2]
 // Exports: default
 
-// Module 12752 (LabelLayoutComponent)
+// Module 12753 (LabelLayoutComponent)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Server from "Server" /* 2125 */;

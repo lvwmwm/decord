@@ -1,10 +1,10 @@
-// Module ID: 13425
-// Function ID: 13426
+// Module ID: 13426
+// Function ID: 13427
 // Name: AppDetailsOverflowMenu
-// Dependencies: [19, 21, 11041, 13426, 1114, 12265, 5127, 7768, 6017, 11748, 10131, 8173, 7988, 2]
+// Dependencies: [19, 21, 11041, 13427, 1114, 12267, 5127, 7768, 6017, 11748, 10131, 8173, 7988, 2]
 // Exports: default
 
-// Module 13425 (AppDetailsOverflowMenu)
+// Module 13426 (AppDetailsOverflowMenu)
 import Fragment from "Fragment" /* 21 */;
 import ToastUtils from "ToastUtils" /* 6017 */;
 import ClipboardUtils from "ClipboardUtils" /* 7768 */;
@@ -24,7 +24,7 @@ export default function AppDetailsOverflowMenu(application) {
   const onAddAppMenuClick = application.onAddAppMenuClick;
   let obj = application(11041);
   dependencyMap = obj.getInstallAppProps(application);
-  const tmp3 = onAddAppMenuClick(13426);
+  const tmp3 = onAddAppMenuClick(13427);
   let obj2 = application(11041);
   const items = [];
   const tmp3Result = tmp3(obj2.getInstallableApplication(application)) && null != onAddAppMenuClick;
@@ -36,7 +36,7 @@ export default function AppDetailsOverflowMenu(application) {
           const obj = { installAppProps };
           return onAddAppMenuClick(obj);
         },
-      IconComponent: application(12265).CirclePlusIcon
+      IconComponent: application(12267).CirclePlusIcon
     };
     intl = tmp(1114).intl;
     push(obj3);

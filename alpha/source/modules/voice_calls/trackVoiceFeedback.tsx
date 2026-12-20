@@ -1,10 +1,10 @@
-// Module ID: 20610
-// Function ID: 20611
+// Module ID: 20612
+// Function ID: 20613
 // Name: trackVoiceFeedback
 // Dependencies: [109, 5, 2139, 5630, 1259, 5661, 2]
 // Exports: default
 
-// Module 20610 (trackVoiceFeedback)
+// Module 20612 (trackVoiceFeedback)
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import MediaEngineStore from "MediaEngineStore" /* 2139 */;
@@ -39,7 +39,7 @@ let obj = function _trackVoiceFeedback() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -173,7 +173,7 @@ let obj = function _trackVoiceFeedback() {
           const merged = Object.assign(closure_21);
           track(tmp15, obj);
           c7 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp60) {
         c7 = 3;

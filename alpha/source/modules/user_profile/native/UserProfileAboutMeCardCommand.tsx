@@ -1,9 +1,9 @@
-// Module ID: 15079
-// Function ID: 15080
+// Module ID: 15082
+// Function ID: 15083
 // Name: UserProfileAboutMeCardCommand
-// Dependencies: [19, 1071, 21, 5299, 575, 5827, 5893, 12537, 1259, 5687, 5736, 12542, 8383, 8385, 2]
+// Dependencies: [19, 1071, 21, 5299, 575, 5827, 5893, 12539, 1259, 5687, 5736, 12544, 8383, 8385, 2]
 
-// Module 15079 (UserProfileAboutMeCardCommand)
+// Module 15082 (UserProfileAboutMeCardCommand)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -12,8 +12,8 @@ import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5687 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
 import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8383 */;
 import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8385 */;
-import MarkupReactCommandRule from "MarkupReactCommandRule" /* 12537 */;
-import navigateToLastChannelDefault from "navigateToLastChannel" /* 12542 */;
+import MarkupReactCommandRule from "MarkupReactCommandRule" /* 12539 */;
+import navigateToLastChannelDefault from "navigateToLastChannel" /* 12544 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;

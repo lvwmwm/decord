@@ -1,17 +1,17 @@
-// Module ID: 12660
-// Function ID: 12661
+// Module ID: 12662
+// Function ID: 12663
 // Name: handleTapConjureProjectEmbed
-// Dependencies: [5, 5453, 12193, 12200, 12661, 9807, 12707, 12706, 2127, 2]
+// Dependencies: [5, 5453, 12195, 12202, 12663, 9807, 12708, 12707, 2127, 2]
 // Exports: default
 
-// Module 12660 (handleTapConjureProjectEmbed)
+// Module 12662 (handleTapConjureProjectEmbed)
 import ConjureProjectStore2 from "ConjureProjectStore" /* 5453 */;
 import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9807 */;
-import conjureProjectLinkExpansion from "conjureProjectLinkExpansion" /* 12200 */;
-import openConjureAppProfileSheetDefault from "openConjureAppProfileSheet" /* 12661 */;
-import openConjureMakeYourOwnDefault from "openConjureMakeYourOwn" /* 12707 */;
+import conjureProjectLinkExpansion from "conjureProjectLinkExpansion" /* 12202 */;
+import openConjureAppProfileSheetDefault from "openConjureAppProfileSheet" /* 12663 */;
+import openConjureMakeYourOwnDefault from "openConjureMakeYourOwn" /* 12708 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12193 */;
+import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12195 */;
 import size from "module_2" /* 2 */;
 
 let closure_5, project, status;
@@ -35,7 +35,7 @@ let obj = function _handleTapConjureProjectEmbed() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -99,7 +99,7 @@ let obj = function _handleTapConjureProjectEmbed() {
             value.default(project, guildId.guildId, closure_0);
           }
           c7 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         } catch (tmp29) {
           c7 = 3;
           throw tmp29;

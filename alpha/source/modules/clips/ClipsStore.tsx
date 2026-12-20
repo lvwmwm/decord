@@ -1,17 +1,17 @@
 // Module ID: 2146
 // Function ID: 2147
 // Name: ClipsStore
-// Dependencies: [32, 5, 2147, 502, 6641, 1071, 5598, 16334, 5113, 16335, 1409, 16336, 16338, 16339, 504, 572, 2]
+// Dependencies: [32, 5, 2147, 502, 6641, 1071, 5598, 16337, 5113, 16338, 1409, 16339, 16341, 16342, 504, 572, 2]
 
 // Module 2146 (ClipsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import FlagUtils from "FlagUtils" /* 1409 */;
 import DiscordNativeDefault from "DiscordNative" /* 5113 */;
-import ClipsDefaultSettingsUtils from "ClipsDefaultSettingsUtils" /* 16334 */;
-import clipPOVOverlap from "clipPOVOverlap" /* 16336 */;
-import DistributedClipsExperimentDefault from "DistributedClipsExperiment" /* 16338 */;
-import AutoclippingDefaultOverrideExperiment2 from "AutoclippingDefaultOverrideExperiment" /* 16339 */;
+import ClipsDefaultSettingsUtils from "ClipsDefaultSettingsUtils" /* 16337 */;
+import clipPOVOverlap from "clipPOVOverlap" /* 16339 */;
+import DistributedClipsExperimentDefault from "DistributedClipsExperiment" /* 16341 */;
+import AutoclippingDefaultOverrideExperiment2 from "AutoclippingDefaultOverrideExperiment" /* 16342 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import RunningGameStore from "RunningGameStore" /* 2147 */;
@@ -51,7 +51,7 @@ let obj = function _migrateDefaultStorage() {
         obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -121,7 +121,7 @@ let obj = function _migrateDefaultStorage() {
           closure_129_55.emitChange();
         }
         c5 = 3;
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       } catch (tmp33) {
         closure_2 = tmp33;
         if (0 === c3) {

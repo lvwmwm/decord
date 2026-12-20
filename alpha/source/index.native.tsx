@@ -1,16 +1,16 @@
 // Module ID: 0
 // Function ID: 1
 // Name: Discord
-// Dependencies: [1, 15, 16479, 16, 9, 1245, 16673, 16674, 17, 16676, 20493, 21362, 21364, 21365, 21366, 21367, 21369, 21370, 21371, 21372, 21373, 21374, 21375, 21376, 2]
+// Dependencies: [1, 15, 16482, 16, 9, 1245, 16676, 16677, 17, 16679, 20495, 21364, 21366, 21367, 21368, 21369, 21371, 21372, 21373, 21374, 21375, 21376, 21377, 21378, 2]
 
 // Module 0 (Discord)
 import TTITracker from "TTITracker" /* 9 */;
 import react_native from "react-native" /* 17 */;
-import isTTITest from "isTTITest" /* 16673 */;
-import installSystrace from "installSystrace" /* 16674 */;
+import isTTITest from "isTTITest" /* 16676 */;
+import installSystrace from "installSystrace" /* 16677 */;
 import logAppStart from "logAppStart" /* 1 */;
 import fast_connect from "fast_connect" /* 15 */;
-import polyfills from "polyfills" /* 16479 */;
+import polyfills from "polyfills" /* 16482 */;
 import checkEnv from "checkEnv" /* 16 */;
 import SentryUtils from "SentryUtils" /* 1245 */;
 import size from "module_2" /* 2 */;
@@ -18,9 +18,9 @@ import size from "module_2" /* 2 */;
 const require = globalThis.__r;
 let _require;
 
-const f80711 = () => {
-  let closure_0 = GenerateInvite(f21422[12]).default;
-  return (arg0) => closure_0(GenerateInvite, f21422, arg0);
+const f80726 = () => {
+  let closure_0 = GenerateInvite(f21424[12]).default;
+  return (arg0) => closure_0(GenerateInvite, f21424, arg0);
 };
 const polyfillsEnd = TTITracker.default.imports.polyfillsEnd;
 polyfillsEnd.record();
@@ -47,38 +47,38 @@ AppRegistry.registerRunnable("Share", () => {
   return require("executeRunnable").default("Share", () => closure_3(...closure_0));
 });
 const BackgroundSync = "BackgroundSync";
-const f21412 = () => BackgroundSync(f21412[13]);
-AppRegistry.registerHeadlessTask("BackgroundSync", f80711);
+const f21414 = () => BackgroundSync(f21414[13]);
+AppRegistry.registerHeadlessTask("BackgroundSync", f80726);
 if (isTTITest.isTTITest) {
   const TTITestAction = "TTITestAction";
-  const f21413 = () => TTITestAction(f21413[14]);
-  AppRegistry.registerHeadlessTask("TTITestAction", f80711);
+  const f21415 = () => TTITestAction(f21415[14]);
+  AppRegistry.registerHeadlessTask("TTITestAction", f80726);
 }
 const Disconnect = "Disconnect";
-const f21414 = () => Disconnect(f21414[15]);
-AppRegistry.registerHeadlessTask("Disconnect", f80711);
+const f21416 = () => Disconnect(f21416[15]);
+AppRegistry.registerHeadlessTask("Disconnect", f80726);
 const MarkAsRead = "MarkAsRead";
-const f21415 = () => MarkAsRead(f21415[16]);
-AppRegistry.registerHeadlessTask("MarkAsRead", f80711);
+const f21417 = () => MarkAsRead(f21417[16]);
+AppRegistry.registerHeadlessTask("MarkAsRead", f80726);
 const MuteAction = "MuteAction";
-const f21416 = () => MuteAction(f21416[17]);
-AppRegistry.registerHeadlessTask("MuteAction", f80711);
+const f21418 = () => MuteAction(f21418[17]);
+AppRegistry.registerHeadlessTask("MuteAction", f80726);
 const ToggleDeafen = "ToggleDeafen";
-const f21417 = () => ToggleDeafen(f21417[18]);
-AppRegistry.registerHeadlessTask("ToggleDeafen", f80711);
+const f21419 = () => ToggleDeafen(f21419[18]);
+AppRegistry.registerHeadlessTask("ToggleDeafen", f80726);
 const ToggleSelfMute = "ToggleSelfMute";
-const f21418 = () => ToggleSelfMute(f21418[19]);
-AppRegistry.registerHeadlessTask("ToggleSelfMute", f80711);
+const f21420 = () => ToggleSelfMute(f21420[19]);
+AppRegistry.registerHeadlessTask("ToggleSelfMute", f80726);
 const DismissCallAction = "DismissCallAction";
-const f21419 = () => DismissCallAction(f21419[20]);
-AppRegistry.registerHeadlessTask("DismissCallAction", f80711);
+const f21421 = () => DismissCallAction(f21421[20]);
+AppRegistry.registerHeadlessTask("DismissCallAction", f80726);
 const DirectReply = "DirectReply";
-const f21420 = () => DirectReply(f21420[21]);
-AppRegistry.registerHeadlessTask("DirectReply", f80711);
+const f21422 = () => DirectReply(f21422[21]);
+AppRegistry.registerHeadlessTask("DirectReply", f80726);
 const SelectVoiceChannel = "SelectVoiceChannel";
-const f21421 = () => SelectVoiceChannel(f21421[22]);
-AppRegistry.registerHeadlessTask("SelectVoiceChannel", f80711);
+const f21423 = () => SelectVoiceChannel(f21423[22]);
+AppRegistry.registerHeadlessTask("SelectVoiceChannel", f80726);
 const GenerateInvite = "GenerateInvite";
-const f21422 = () => GenerateInvite(f21422[23]);
-AppRegistry.registerHeadlessTask("GenerateInvite", f80711);
+const f21424 = () => GenerateInvite(f21424[23]);
+AppRegistry.registerHeadlessTask("GenerateInvite", f80726);
 const result = size.fileFinishedImporting("index.native.tsx");

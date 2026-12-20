@@ -1,10 +1,10 @@
-// Module ID: 14157
-// Function ID: 14158
+// Module ID: 14158
+// Function ID: 14159
 // Name: SocialLayerStorefrontGiftProductDetails
 // Dependencies: [19, 17, 1071, 21, 5299, 575, 7740, 10639, 1418, 8941, 6023, 5827, 2]
 // Exports: default
 
-// Module 14157 (SocialLayerStorefrontGiftProductDetails)
+// Module 14158 (SocialLayerStorefrontGiftProductDetails)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

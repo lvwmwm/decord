@@ -1,10 +1,10 @@
-// Module ID: 18745
-// Function ID: 18746
+// Module ID: 18748
+// Function ID: 18749
 // Name: useFavoritesGuildResetAction
 // Dependencies: [19, 5669, 1071, 5127, 5502, 1100, 10883, 1114, 4012, 2]
 // Exports: default
 
-// Module 18745 (useFavoritesGuildResetAction)
+// Module 18748 (useFavoritesGuildResetAction)
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1100 */;
 import intl3 from "intl" /* 1114 */;

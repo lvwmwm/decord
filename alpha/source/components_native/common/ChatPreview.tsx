@@ -1,10 +1,10 @@
-// Module ID: 12340
-// Function ID: 12341
+// Module ID: 12342
+// Function ID: 12343
 // Name: ChatPreview
-// Dependencies: [19, 17, 5300, 5737, 5151, 1391, 8489, 21, 5299, 575, 5332, 12209, 8488, 11803, 11846, 12341, 5124, 1114, 11845, 12, 12317, 5867, 12342, 12386, 12275, 6248, 2026, 12388, 8555, 11804, 8529, 12219, 12276, 12444, 12445, 11949, 11951, 12526, 1382, 7692, 6933, 5827, 5127, 504, 1502, 5998, 5970, 2]
+// Dependencies: [19, 17, 5300, 5737, 5151, 1391, 8489, 21, 5299, 575, 5332, 12211, 8488, 11803, 11846, 12343, 5124, 1114, 11845, 12, 12319, 5867, 12344, 12388, 12277, 6248, 2026, 12390, 8555, 11804, 8529, 12221, 12278, 12446, 12447, 11949, 11951, 12528, 1382, 7692, 6933, 5827, 5127, 504, 1502, 5998, 5970, 2]
 // Exports: ChatPreview
 
-// Module 12340 (ChatPreview)
+// Module 12342 (ChatPreview)
 import _modDef12 from "module_12" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
@@ -22,15 +22,15 @@ import computeScrollDataDefault from "computeScrollData" /* 11845 */;
 import NativeChatUtils from "NativeChatUtils" /* 11846 */;
 import GuildNSFWDefault from "GuildNSFW" /* 11949 */;
 import ChannelSpoilerDefault from "ChannelSpoiler" /* 11951 */;
-import ChatManagerDefault from "ChatManager" /* 12209 */;
-import handleMessagesTapImage from "handleMessagesTapImage" /* 12219 */;
-import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 12275 */;
-import handleMessagesTapChannel from "handleMessagesTapChannel" /* 12276 */;
-import handleMessagesTapLink2 from "handleMessagesTapLink" /* 12342 */;
-import showLongPressURLActionSheetDefault from "showLongPressURLActionSheet" /* 12386 */;
-import showLongPressMessageActionSheet2 from "showLongPressMessageActionSheet" /* 12388 */;
-import contentHandlers2 from "contentHandlers" /* 12445 */;
-import ChatDefault from "Chat" /* 12526 */;
+import ChatManagerDefault from "ChatManager" /* 12211 */;
+import handleMessagesTapImage from "handleMessagesTapImage" /* 12221 */;
+import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 12277 */;
+import handleMessagesTapChannel from "handleMessagesTapChannel" /* 12278 */;
+import handleMessagesTapLink2 from "handleMessagesTapLink" /* 12344 */;
+import showLongPressURLActionSheetDefault from "showLongPressURLActionSheet" /* 12388 */;
+import showLongPressMessageActionSheet2 from "showLongPressMessageActionSheet" /* 12390 */;
+import contentHandlers2 from "contentHandlers" /* 12447 */;
+import ChatDefault from "Chat" /* 12528 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5300 */;
@@ -56,7 +56,7 @@ let obj3;
 let obj4;
 let tmp;
 let unpackModuleId;
-const handleMessagesLongPressChannel = tmp(12444);
+const handleMessagesLongPressChannel = tmp(12446);
 ({ View: hasOwnProperty, StyleSheet } = react_native);
 ({ Changeset: c10, RowType: unpackModuleId, SeparatorType: closure_12 } = RowGeneratorConstants);
 ({ jsx: map1, jsxs: closure_14 } = Fragment);
@@ -157,7 +157,7 @@ class ChatPreviewBase extends PureComponent {
         let item1 = items.forEach((arr, index) => {
           let c1;
           let obj8;
-          const f147749 = (message) => {
+          const f147782 = (message) => {
             const content = obj3.content;
             const obj = { rowType: constants2.MESSAGE, changeType: constants.NOOP, roleStyle, message, isFirst: message === closure_0 };
             content.unshift(obj);
@@ -195,7 +195,7 @@ class ChatPreviewBase extends PureComponent {
               tmp8 = obj3;
             }
             obj3 = tmp8;
-            const item = arr.forEach(f147749);
+            const item = arr.forEach(f147782);
             tmp8.revealed = arr[arr.length - 1].id === messages.revealedMessageId;
             tmp8.context = arr[arr.length - 1].id;
             const intl2 = _undefined(changeType[17]).intl;
@@ -211,7 +211,7 @@ class ChatPreviewBase extends PureComponent {
               tmp14 = obj5;
             }
             obj5 = tmp14;
-            const item1 = arr.forEach(f147749);
+            const item1 = arr.forEach(f147782);
             tmp14.revealed = arr[arr.length - 1].id === messages.revealedMessageId;
             tmp14.context = arr[arr.length - 1].id;
             const intl = _undefined(changeType[17]).intl;
@@ -257,7 +257,7 @@ class ChatPreviewBase extends PureComponent {
         const chatManager4 = require.chatManager;
         const jumpTargetId = tmp3.jumpTargetId;
         const previousRows = chatManager4.getPreviousRows();
-        let obj3 = { rows: previousRows, scrollToMessageId: jumpTargetId, jumpTargetId, jumpType: "String", shouldInitialScroll: "t", animated: "2026-06-quest-home-layout-visual-tweaks", scrollPosition: "user", focusTargetId: null };
+        let obj3 = { rows: previousRows, scrollToMessageId: jumpTargetId, jumpTargetId, jumpType: "String", shouldInitialScroll: "t", animated: "row", scrollPosition: "center", focusTargetId: "wrap" };
         require.scrollData = computeScrollDataDefault(obj3);
         if (!tmp7) {
           if (obj.didPositionInitialScroll) {
@@ -336,7 +336,7 @@ class ChatPreviewBase extends PureComponent {
         },
         message: require.getMessage(data.messageId),
         messageChannel: channel,
-        selectedChannelId: 170,
+        selectedChannelId: "absolute",
         tapLinkData: nativeEvent
       };
       const handleMessagesTapLink = handleMessagesTapLink2.handleMessagesTapLink;

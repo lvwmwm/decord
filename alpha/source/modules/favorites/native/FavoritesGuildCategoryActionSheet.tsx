@@ -1,13 +1,13 @@
-// Module ID: 18719
-// Function ID: 18720
+// Module ID: 18722
+// Function ID: 18723
 // Name: FavoritesGuildCategoryActionSheet
-// Dependencies: [19, 5497, 21, 5924, 14116, 5127, 7776, 7719, 7778, 10153, 1114, 10830, 18720, 11748, 7768, 6017, 504, 2]
+// Dependencies: [19, 5497, 21, 5924, 14117, 5127, 7776, 7719, 7778, 10153, 1114, 10830, 18723, 11748, 7768, 6017, 504, 2]
 // Exports: default
 
-// Module 18719 (FavoritesGuildCategoryActionSheet)
+// Module 18722 (FavoritesGuildCategoryActionSheet)
 import ToastUtils from "ToastUtils" /* 6017 */;
 import ClipboardUtils from "ClipboardUtils" /* 7768 */;
-import openFavoritesGuildCategorySettingsModalDefault from "openFavoritesGuildCategorySettingsModal" /* 18720 */;
+import openFavoritesGuildCategorySettingsModalDefault from "openFavoritesGuildCategorySettingsModal" /* 18723 */;
 import react from "react" /* 19 */;
 import FavoriteStore from "FavoriteStore" /* 5497 */;
 import Fragment from "Fragment" /* 21 */;
@@ -37,7 +37,7 @@ function FavoritesGuildCategoryActionSheetConnected(category) {
   category = category.category;
   const onClose = category.onClose;
   const tmp2 = onClose(5924)(category, true);
-  const tmp3 = onClose(14116)(category);
+  const tmp3 = onClose(14117)(category);
   dependencyMap = tmp3;
   const DeveloperMode = category(5127).DeveloperMode;
   const setting = DeveloperMode.useSetting();

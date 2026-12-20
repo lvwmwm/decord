@@ -1,11 +1,11 @@
-// Module ID: 12252
-// Function ID: 12253
+// Module ID: 12254
+// Function ID: 12255
 // Name: getSearchQueryContentCounts
-// Dependencies: [12230, 2]
+// Dependencies: [12232, 2]
 // Exports: getSearchQueryContentCounts
 
-// Module 12252 (getSearchQueryContentCounts)
-import QueryTokenizer from "QueryTokenizer" /* 12230 */;
+// Module 12254 (getSearchQueryContentCounts)
+import QueryTokenizer from "QueryTokenizer" /* 12232 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/search/tracking/getSearchQueryContentCounts.tsx");

@@ -1,10 +1,10 @@
-// Module ID: 18788
-// Function ID: 18789
+// Module ID: 18791
+// Function ID: 18792
 // Name: useGuildHasLiveChannelNotice
-// Dependencies: [19, 6147, 5155, 5888, 5151, 5231, 5496, 18789, 5156, 1082, 18790, 504, 9220, 18791, 6157, 6151, 2]
+// Dependencies: [19, 6147, 5155, 5888, 5151, 5231, 5496, 18792, 5156, 1082, 18793, 504, 9220, 18794, 6157, 6151, 2]
 // Exports: useGuildHasLiveChannelNotice, useGuildLiveChannelNoticeInfo
 
-// Module 18788 (useGuildHasLiveChannelNotice)
+// Module 18791 (useGuildHasLiveChannelNotice)
 import Constants from "Constants" /* 1082 */;
 import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5156 */;
 import StageChannelParticipants from "StageChannelParticipants" /* 6151 */;
@@ -15,7 +15,7 @@ import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5888 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import PermissionStore from "PermissionStore" /* 5231 */;
 import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5496 */;
-import LiveChannelNoticesStore from "LiveChannelNoticesStore" /* 18789 */;
+import LiveChannelNoticesStore from "LiveChannelNoticesStore" /* 18792 */;
 import size from "module_2" /* 2 */;
 
 let closure_11 = GuildScheduledEventsConstants.GuildScheduledEventEntityTypes;

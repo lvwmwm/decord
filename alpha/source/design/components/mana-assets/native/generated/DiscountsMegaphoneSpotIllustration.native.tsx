@@ -1,14 +1,14 @@
-// Module ID: 15091
-// Function ID: 15092
+// Module ID: 15094
+// Function ID: 15095
 // Name: DiscountsMegaphoneSpotIllustration
-// Dependencies: [19, 21, 15092, 15093, 15094, 7024, 6023, 2]
+// Dependencies: [19, 21, 15095, 15096, 15097, 7024, 6023, 2]
 
-// Module 15091 (DiscountsMegaphoneSpotIllustration)
+// Module 15094 (DiscountsMegaphoneSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
 import react_native from "react-native" /* 7024 */;
-import _modDef15092 from "module_15092" /* 15092 */;
-import _modDef15093 from "module_15093" /* 15093 */;
-import _modDef15094 from "module_15094" /* 15094 */;
+import _modDef15095 from "module_15095" /* 15095 */;
+import _modDef15096 from "module_15096" /* 15096 */;
+import _modDef15097 from "module_15097" /* 15097 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -41,13 +41,13 @@ class DiscountsMegaphoneSpotIllustration {
 }
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef15092 };
+let obj2 = { uri: _modDef15095 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef15093 };
+let obj3 = { uri: _modDef15096 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef15094 };
+obj[3] = { uri: _modDef15097 };
 DiscountsMegaphoneSpotIllustration.asset = { kind: "illustration", width: 288, height: 192 };
-({ uri: _modDef15094 });
+({ uri: _modDef15097 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/DiscountsMegaphoneSpotIllustration.native.tsx");
 

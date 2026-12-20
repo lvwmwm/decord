@@ -1,9 +1,9 @@
-// Module ID: 21229
-// Function ID: 21230
+// Module ID: 21231
+// Function ID: 21232
 // Name: clips/ClipsManager
-// Dependencies: [32, 5, 5518, 1234, 502, 5151, 2139, 5495, 5884, 1391, 2146, 6641, 1071, 5885, 5503, 21230, 7687, 15868, 5524, 5889, 1259, 5127, 572, 21231, 21232, 21233, 15867, 2]
+// Dependencies: [32, 5, 5518, 1234, 502, 5151, 2139, 5495, 5884, 1391, 2146, 6641, 1071, 5885, 5503, 21232, 7687, 15871, 5524, 5889, 1259, 5127, 572, 21233, 21234, 21235, 15870, 2]
 
-// Module 21229 (clips/ClipsManager)
+// Module 21231 (clips/ClipsManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import UserSettings from "UserSettings" /* 5127 */;
@@ -12,8 +12,8 @@ import SystemAnalyticsStore from "SystemAnalyticsStore" /* 5518 */;
 import BaseConnectionEvent from "BaseConnectionEvent" /* 5524 */;
 import Constants3 from "Constants" /* 5885 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 5889 */;
-import ClipsExperiment from "ClipsExperiment" /* 15868 */;
-import AutoclipsExperimentDefault from "AutoclipsExperiment" /* 21231 */;
+import ClipsExperiment from "ClipsExperiment" /* 15871 */;
+import AutoclipsExperimentDefault from "AutoclipsExperiment" /* 21233 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
@@ -40,8 +40,8 @@ let closure_19;
 let closure_20;
 let closure_21;
 let tmp;
-const isClipsEnabled = tmp(15867);
-const isVoiceRecordingAllowedForUser = tmp(21233);
+const isClipsEnabled = tmp(15870);
+const isVoiceRecordingAllowedForUser = tmp(21235);
 function getCodecSurvey() {
   return obj(...arguments);
 }
@@ -58,7 +58,7 @@ let obj = function _getCodecSurvey() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -370,7 +370,7 @@ class ClipsManager extends AutomaticLifecycleManager {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -436,7 +436,7 @@ class ClipsManager extends AutomaticLifecycleManager {
               track(CLIPS_DEFAULT_SETTINGS_APPLIED, obj);
             }
             was_hardware_classified = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp42) {
           was_hardware_classified = 3;
@@ -459,7 +459,7 @@ class ClipsManager extends AutomaticLifecycleManager {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -490,7 +490,7 @@ class ClipsManager extends AutomaticLifecycleManager {
             obj = c1(dependencyMap[22]);
             obj.dispatch({ type: "CLIPS_ALLOW_VOICE_RECORDING_UPDATE" });
             c2 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp11) {
           c2 = 3;
@@ -521,7 +521,7 @@ class ClipsManager extends AutomaticLifecycleManager {
           let tmp7 = tmp6 && classification === tmp.MEETS_AUTO_ENABLE;
           let allowDefaultOn = null;
           if (true === nsfwAllowed) {
-            const tmp2Result = tmp2(21232);
+            const tmp2Result = tmp2(21234);
             allowDefaultOn = tmp2Result.getConfig({ location: "getClipsDefaultSettingsDecision" }).allowDefaultOn;
           }
           const obj2 = { clipsEnabled: tmp7, enableAutoclipping: tmp7, allowVoiceRecording: true === allowDefaultOn, nsfwAllowed, geoAllowed: allowDefaultOn };
@@ -580,7 +580,7 @@ class ClipsManager extends AutomaticLifecycleManager {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -649,7 +649,7 @@ class ClipsManager extends AutomaticLifecycleManager {
             const obj2 = tmp(c3[22]);
             obj2.dispatch({ type: "CLIPS_APPLY_DEFAULT_SETTINGS_COMPLETE" });
             c5 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp33) {
           closure_2 = tmp33;
@@ -676,7 +676,7 @@ class ClipsManager extends AutomaticLifecycleManager {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -717,7 +717,7 @@ class ClipsManager extends AutomaticLifecycleManager {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp13) {
           closure_2 = tmp13;
@@ -748,7 +748,7 @@ class ClipsManager extends AutomaticLifecycleManager {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -818,7 +818,7 @@ class ClipsManager extends AutomaticLifecycleManager {
               return obj;
             }
             c3 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp34) {
           c3 = 3;

@@ -1,14 +1,14 @@
-// Module ID: 12154
-// Function ID: 12155
+// Module ID: 12156
+// Function ID: 12157
 // Name: useUserProfileEmbedUsers
-// Dependencies: [19, 5300, 8422, 8438, 8710, 1234, 5151, 5212, 5241, 6164, 5500, 1391, 7925, 12155, 504, 1455, 8752, 12163, 12164, 2]
+// Dependencies: [19, 5300, 8422, 8438, 8710, 1234, 5151, 5212, 5241, 6164, 5500, 1391, 7925, 12157, 504, 1455, 8752, 12165, 12166, 2]
 // Exports: default
 
-// Module 12154 (useUserProfileEmbedUsers)
+// Module 12156 (useUserProfileEmbedUsers)
 import NativeChatCapabilities from "NativeChatCapabilities" /* 8752 */;
-import UserProfileEmbedUsers from "UserProfileEmbedUsers" /* 12155 */;
-import UserProfileEmbedRenderingMobileExperiment from "UserProfileEmbedRenderingMobileExperiment" /* 12163 */;
-import UserProfileEmbedFrameFetchesDefault from "UserProfileEmbedFrameFetches" /* 12164 */;
+import UserProfileEmbedUsers from "UserProfileEmbedUsers" /* 12157 */;
+import UserProfileEmbedRenderingMobileExperiment from "UserProfileEmbedRenderingMobileExperiment" /* 12165 */;
+import UserProfileEmbedFrameFetchesDefault from "UserProfileEmbedFrameFetches" /* 12166 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5300 */;
 import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8422 */;

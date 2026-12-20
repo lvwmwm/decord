@@ -1,14 +1,14 @@
-// Module ID: 19489
-// Function ID: 19490
+// Module ID: 19491
+// Function ID: 19492
 // Name: conjureSettingsAsks
-// Dependencies: [19, 5151, 7877, 7950, 19490, 7878, 1114, 4434, 11003, 504, 19491, 2]
+// Dependencies: [19, 5151, 7877, 7950, 19492, 7878, 1114, 4434, 11003, 504, 19493, 2]
 // Exports: conjureSettingsRequestDone, conjureSettingsRequestSaved, markSettingsRequestSaved, useConjureSettingsAskSource, useSavedSettingsRequests
 
-// Module 19489 (conjureSettingsAsks)
+// Module 19491 (conjureSettingsAsks)
 import intl2 from "intl" /* 1114 */;
 import conjureSettingsRequest from "conjureSettingsRequest" /* 11003 */;
-import conjureRemixSettingsRequest from "conjureRemixSettingsRequest" /* 19490 */;
-import conjureSettingsSummary from "conjureSettingsSummary" /* 19491 */;
+import conjureRemixSettingsRequest from "conjureRemixSettingsRequest" /* 19492 */;
+import conjureSettingsSummary from "conjureSettingsSummary" /* 19493 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import ConjureChatStore from "ConjureChatStore" /* 7877 */;
@@ -18,7 +18,7 @@ import size from "module_2" /* 2 */;
 const require = globalThis.__r;
 let _require, channel, dependencyMap;
 
-const f120577 = () => set;
+const f120604 = () => set;
 function subscribe(arg0) {
   let closure_0 = arg0;
   set1.add(arg0);
@@ -174,7 +174,7 @@ export function markSettingsRequestSaved(askId) {
   }
 }
 export function useSavedSettingsRequests() {
-  return react.useSyncExternalStore(subscribe, f120577);
+  return react.useSyncExternalStore(subscribe, f120604);
 }
 export { messageSettingsRequest };
 export { supersededSettingsRequests };
@@ -219,7 +219,7 @@ export function useConjureSettingsAskSource(projectId, memo, askId) {
   _require = projectId;
   let closure_1 = memo;
   dependencyMap = askId;
-  syncExternalStore = syncExternalStore.useSyncExternalStore(subscribe, f120577);
+  syncExternalStore = syncExternalStore.useSyncExternalStore(subscribe, f120604);
   let obj = {
     saved: obj2.useStateFromStores(items, () => {
       let tmp2 = null != askId;

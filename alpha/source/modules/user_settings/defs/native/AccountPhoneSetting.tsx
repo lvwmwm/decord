@@ -1,9 +1,9 @@
-// Module ID: 17084
-// Function ID: 17085
+// Module ID: 17087
+// Function ID: 17088
 // Name: AccountPhoneSetting
-// Dependencies: [1391, 8558, 7481, 504, 5875, 7480, 2127, 7483, 12146, 1114, 2]
+// Dependencies: [1391, 8558, 7481, 504, 5875, 7480, 2127, 7483, 12148, 1114, 2]
 
-// Module 17084 (AccountPhoneSetting)
+// Module 17087 (AccountPhoneSetting)
 import get_initialized from "get initialized" /* 504 */;
 import intl2 from "intl" /* 1114 */;
 import asyncRequire from "asyncRequire" /* 2127 */;
@@ -12,7 +12,7 @@ import PhoneConstants from "PhoneConstants" /* 7481 */;
 import PhoneActionCreators from "PhoneActionCreators" /* 7483 */;
 import SettingsConstants from "SettingsConstants" /* 8558 */;
 import UserStore from "UserStore" /* 1391 */;
-import SettingBuilders from "SettingBuilders" /* 12146 */;
+import SettingBuilders from "SettingBuilders" /* 12148 */;
 import size from "module_2" /* 2 */;
 
 let currentUser;

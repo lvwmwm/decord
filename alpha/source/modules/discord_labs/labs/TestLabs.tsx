@@ -1,12 +1,12 @@
-// Module ID: 15967
-// Function ID: 15968
+// Module ID: 15970
+// Function ID: 15971
 // Name: TestLabs
-// Dependencies: [15968, 1455, 2205, 15969, 2]
+// Dependencies: [15971, 1455, 2205, 15972, 2]
 
-// Module 15967 (TestLabs)
+// Module 15970 (TestLabs)
 import _modDef2205 from "module_2205" /* 2205 */;
-import AssetRegistryDefault from "AssetRegistry" /* 15969 */;
-import createLab_mod from "createLab" /* 15968 */;
+import AssetRegistryDefault from "AssetRegistry" /* 15972 */;
+import createLab_mod from "createLab" /* 15971 */;
 import ApexExperiment_mod from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 

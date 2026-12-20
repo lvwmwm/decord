@@ -1,25 +1,25 @@
-// Module ID: 17770
-// Function ID: 17771
+// Module ID: 17773
+// Function ID: 17774
 // Name: SettingsAppearanceDummyData
-// Dependencies: [1071, 1114, 17771, 17772, 17773, 17774, 17775, 17776, 17777, 17778, 17779, 17780, 15750, 15705, 17781, 2]
+// Dependencies: [1071, 1114, 17774, 17775, 17776, 17777, 17778, 17779, 17780, 17781, 17782, 17783, 15753, 15708, 17784, 2]
 // Exports: default
 
-// Module 17770 (SettingsAppearanceDummyData)
+// Module 17773 (SettingsAppearanceDummyData)
 import Constants from "Constants" /* 1071 */;
 import intl32 from "intl" /* 1114 */;
-import AssetRegistryDefault from "AssetRegistry" /* 15705 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 15750 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 17771 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 17772 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 17773 */;
-import AssetRegistryDefault6 from "AssetRegistry" /* 17774 */;
-import AssetRegistryDefault7 from "AssetRegistry" /* 17775 */;
-import AssetRegistryDefault8 from "AssetRegistry" /* 17776 */;
-import AssetRegistryDefault9 from "AssetRegistry" /* 17777 */;
-import AssetRegistryDefault10 from "AssetRegistry" /* 17778 */;
-import AssetRegistryDefault11 from "AssetRegistry" /* 17779 */;
-import AssetRegistryDefault12 from "AssetRegistry" /* 17780 */;
-import AssetRegistryDefault13 from "AssetRegistry" /* 17781 */;
+import AssetRegistryDefault from "AssetRegistry" /* 15708 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 15753 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 17774 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 17775 */;
+import AssetRegistryDefault5 from "AssetRegistry" /* 17776 */;
+import AssetRegistryDefault6 from "AssetRegistry" /* 17777 */;
+import AssetRegistryDefault7 from "AssetRegistry" /* 17778 */;
+import AssetRegistryDefault8 from "AssetRegistry" /* 17779 */;
+import AssetRegistryDefault9 from "AssetRegistry" /* 17780 */;
+import AssetRegistryDefault10 from "AssetRegistry" /* 17781 */;
+import AssetRegistryDefault11 from "AssetRegistry" /* 17782 */;
+import AssetRegistryDefault12 from "AssetRegistry" /* 17783 */;
+import AssetRegistryDefault13 from "AssetRegistry" /* 17784 */;
 import size from "module_2" /* 2 */;
 
 const StatusTypes = Constants.StatusTypes;

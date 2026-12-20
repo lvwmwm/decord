@@ -1,10 +1,10 @@
-// Module ID: 12570
-// Function ID: 12571
+// Module ID: 12572
+// Function ID: 12573
 // Name: useCanFulfillStreamRequest
-// Dependencies: [2147, 5888, 502, 5151, 5163, 5231, 5688, 5495, 12571, 8010, 1382, 12557, 5689, 504, 2]
+// Dependencies: [2147, 5888, 502, 5151, 5163, 5231, 5688, 5495, 12573, 8010, 1382, 12559, 5689, 504, 2]
 // Exports: default
 
-// Module 12570 (useCanFulfillStreamRequest)
+// Module 12572 (useCanFulfillStreamRequest)
 import ActivityTypes from "ActivityTypes" /* 5689 */;
 import RunningGameStore from "RunningGameStore" /* 2147 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5888 */;
@@ -53,7 +53,7 @@ function canFulfillStreamRequest(channel_id, flag, ApplicationStreamingStore, Ch
     const application = channel_id.application;
     id = undefined;
     const tmp16 = null != obj.getCurrentUserActiveStream();
-    const obj8 = flag(12571);
+    const obj8 = flag(12573);
     const videoPermission = obj8.getVideoPermission(channel);
     if (application != null) {
       id = application.id;
@@ -65,7 +65,7 @@ function canFulfillStreamRequest(channel_id, flag, ApplicationStreamingStore, Ch
     dependencyMap = isAndroidResult ? ActivityGamePlatforms.ANDROID : ActivityGamePlatforms.IOS;
     let tmp4 = id;
     const obj5 = { guildId: channel.guild_id, location: "canFulfillStreamRequest" };
-    const obj6 = id(12557);
+    const obj6 = id(12559);
     const tmp5 = obj6.getConfig(obj5).enabled && null == id;
     if (null == id) {
       if (!tmp5) {

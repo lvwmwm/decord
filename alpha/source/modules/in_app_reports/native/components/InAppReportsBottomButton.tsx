@@ -1,10 +1,10 @@
-// Module ID: 15367
-// Function ID: 15368
+// Module ID: 15370
+// Function ID: 15371
 // Name: InAppReportsBottomButton
 // Dependencies: [19, 17, 1082, 21, 5299, 575, 1114, 3136, 5827, 5841, 1189, 2]
 // Exports: default
 
-// Module 15367 (InAppReportsBottomButton)
+// Module 15370 (InAppReportsBottomButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;

@@ -1,7 +1,7 @@
 // Module ID: 9460
 // Function ID: 9461
 // Name: GuildProfileActionSheet
-// Dependencies: [19, 17, 1071, 21, 5299, 575, 6116, 5818, 8799, 671, 9461, 14903, 14896, 7720, 5854, 7063, 7725, 2]
+// Dependencies: [19, 17, 1071, 21, 5299, 575, 6116, 5818, 8799, 671, 9461, 14904, 14897, 7720, 5854, 7063, 7725, 2]
 // Exports: default
 
 // Module 9460 (GuildProfileActionSheet)
@@ -15,7 +15,7 @@ import BottomSheetModal from "BottomSheetModal" /* 7063 */;
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7720 */;
 import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7725 */;
 import GuildProfileSheetBodyDefault from "GuildProfileSheetBody" /* 9461 */;
-import GuildProfileCTADefault from "GuildProfileCTA" /* 14903 */;
+import GuildProfileCTADefault from "GuildProfileCTA" /* 14904 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5299 */;
@@ -25,7 +25,7 @@ let metroImportDefault;
 let metroRequire;
 let obj2;
 let tmp4;
-const GuildProfileCreateTagUpsellDefault = tmp4(14896);
+const GuildProfileCreateTagUpsellDefault = tmp4(14897);
 let react = react_mod;
 const View = react_native.View;
 const VerticalGradient = Constants.VerticalGradient;

@@ -1,10 +1,10 @@
-// Module ID: 14036
-// Function ID: 14037
+// Module ID: 14037
+// Function ID: 14038
 // Name: InviteDetails
-// Dependencies: [32, 19, 17, 13671, 1410, 1391, 1071, 14037, 21, 5299, 575, 6170, 5937, 1189, 13942, 5499, 1114, 6779, 5827, 1418, 6023, 1259, 504, 14038, 9341, 5841, 6159, 2]
+// Dependencies: [32, 19, 17, 13672, 1410, 1391, 1071, 14038, 21, 5299, 575, 6170, 5937, 1189, 13943, 5499, 1114, 6779, 5827, 1418, 6023, 1259, 504, 14039, 9341, 5841, 6159, 2]
 // Exports: default
 
-// Module 14036 (InviteDetails)
+// Module 14037 (InviteDetails)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl8 from "intl" /* 1114 */;
@@ -15,12 +15,12 @@ import Text_Text from "Text/Text" /* 5827 */;
 import InviteTypeUtils from "InviteTypeUtils" /* 5937 */;
 import LegacyTokens from "LegacyTokens" /* 6170 */;
 import GuildBadgeDefault from "GuildBadge" /* 6779 */;
-import GuildInviteIconDefault from "GuildInviteIcon" /* 13942 */;
-import HubConstants from "HubConstants" /* 14037 */;
-import InviteRolesListDefault from "InviteRolesList" /* 14038 */;
+import GuildInviteIconDefault from "GuildInviteIcon" /* 13943 */;
+import HubConstants from "HubConstants" /* 14038 */;
+import InviteRolesListDefault from "InviteRolesList" /* 14039 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import MultiAccountStore from "MultiAccountStore" /* 13671 */;
+import MultiAccountStore from "MultiAccountStore" /* 13672 */;
 import UserRecord from "UserRecord" /* 1410 */;
 import UserStore from "UserStore" /* 1391 */;
 import Constants from "Constants" /* 1071 */;

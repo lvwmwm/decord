@@ -1,10 +1,10 @@
-// Module ID: 20536
-// Function ID: 20537
+// Module ID: 20538
+// Function ID: 20539
 // Name: ExistingUserAgeGateConfirm
 // Dependencies: [5, 32, 19, 17, 1071, 21, 5299, 1508, 7692, 5827, 1114, 2197, 5841, 2]
 // Exports: default
 
-// Module 20536 (ExistingUserAgeGateConfirm)
+// Module 20538 (ExistingUserAgeGateConfirm)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2197 */;
@@ -53,7 +53,7 @@ export default function ExistingUserAgeGateConfirm(onConfirm) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -96,7 +96,7 @@ export default function ExistingUserAgeGateConfirm(onConfirm) {
             }
             closure_128_2(false);
             c4 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp18) {
           let closure_2 = tmp18;

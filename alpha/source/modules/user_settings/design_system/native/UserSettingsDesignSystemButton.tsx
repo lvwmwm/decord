@@ -1,10 +1,10 @@
-// Module ID: 18286
-// Function ID: 18287
+// Module ID: 18289
+// Function ID: 18290
 // Name: UserSettingsDesignSystemButton
-// Dependencies: [32, 19, 17, 1071, 1243, 21, 18287, 5841, 18288, 8173, 10831, 10868, 15838, 8523, 15840, 11191, 15839, 9404, 5299, 575, 1508, 5736, 18289, 2127, 5826, 5827, 11775, 10858, 10864, 10866, 10865, 10863, 10862, 6159, 5332, 1089, 5854, 6926, 10701, 9252, 2]
+// Dependencies: [32, 19, 17, 1071, 1243, 21, 18290, 5841, 18291, 8173, 10831, 10868, 15841, 8523, 15843, 11191, 15842, 9404, 5299, 575, 1508, 5736, 18292, 2127, 5826, 5827, 11775, 10858, 10864, 10866, 10865, 10863, 10862, 6159, 5332, 1089, 5854, 6926, 10701, 9252, 2]
 // Exports: default
 
-// Module 18286 (UserSettingsDesignSystemButton)
+// Module 18289 (UserSettingsDesignSystemButton)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import components_Button_Button from "components/Button/Button" /* 5841 */;
@@ -21,10 +21,10 @@ import AssetRegistryDefault9 from "AssetRegistry" /* 10866 */;
 import ImageButton2 from "ImageButton" /* 10868 */;
 import AssetRegistryDefault10 from "AssetRegistry" /* 11191 */;
 import AssetRegistryDefault11 from "AssetRegistry" /* 11775 */;
-import ToggleButton2 from "ToggleButton" /* 15838 */;
-import useToggleButtonProps from "useToggleButtonProps" /* 15839 */;
-import ToggleIconButton2 from "ToggleIconButton" /* 15840 */;
-import useDesignSystemSettingsStateDefault from "useDesignSystemSettingsState" /* 18287 */;
+import ToggleButton2 from "ToggleButton" /* 15841 */;
+import useToggleButtonProps from "useToggleButtonProps" /* 15842 */;
+import ToggleIconButton2 from "ToggleIconButton" /* 15843 */;
+import useDesignSystemSettingsStateDefault from "useDesignSystemSettingsState" /* 18290 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -49,7 +49,7 @@ let obj5;
 let tmp;
 let unpackModuleId;
 const AssetRegistryDefault3 = tmp(10831);
-const AssetRegistryDefault12 = tmp(18288);
+const AssetRegistryDefault12 = tmp(18291);
 function ExampleButton(arg0) {
   let buttonScale;
   let buttonSize;

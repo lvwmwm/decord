@@ -1,10 +1,10 @@
-// Module ID: 16117
-// Function ID: 16118
+// Module ID: 16120
+// Function ID: 16121
 // Name: AddOrOpenAppButton
-// Dependencies: [5, 32, 19, 10048, 1071, 1507, 21, 13439, 12719, 5736, 7768, 13424, 6017, 1383, 12807, 9648, 1114, 5841, 575, 7735, 8091, 5893, 1634, 1259, 2]
+// Dependencies: [5, 32, 19, 10048, 1071, 1507, 21, 13440, 12720, 5736, 7768, 13425, 6017, 1383, 12808, 9648, 1114, 5841, 575, 7735, 8091, 5893, 1634, 1259, 2]
 // Exports: default
 
-// Module 16117 (AddOrOpenAppButton)
+// Module 16120 (AddOrOpenAppButton)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1507 */;
@@ -12,9 +12,9 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736
 import ToastUtils from "ToastUtils" /* 6017 */;
 import ClipboardUtils from "ClipboardUtils" /* 7768 */;
 import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10048 */;
-import ApplicationUtils from "ApplicationUtils" /* 12719 */;
-import getApplicationInstallURL from "getApplicationInstallURL" /* 13424 */;
-import useIsAppDMDefault from "useIsAppDM" /* 13439 */;
+import ApplicationUtils from "ApplicationUtils" /* 12720 */;
+import getApplicationInstallURL from "getApplicationInstallURL" /* 13425 */;
+import useIsAppDMDefault from "useIsAppDM" /* 13440 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -42,7 +42,7 @@ function AddAppButton(application) {
     let tmp6;
     let obj2 = guildId(1383);
     if (!obj2.isDiscordUrl(customInstallUrl)) {
-      let PlusSmallIcon = application(12807).LinkExternalSmallIcon;
+      let PlusSmallIcon = application(12808).LinkExternalSmallIcon;
       tmp6 = application;
     }
     const items1 = [application];
@@ -96,7 +96,7 @@ function OpenAppButton(profileApplication) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -179,7 +179,7 @@ function OpenAppButton(profileApplication) {
             obj.track(constants.APP_PROFILE_OPEN_APP_BUTTON_CLICKED, obj11);
           }
           c4 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
         tmp = application1;
         closure_130_3(false);

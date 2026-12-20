@@ -1,10 +1,10 @@
-// Module ID: 20946
-// Function ID: 20947
+// Module ID: 20948
+// Function ID: 20949
 // Name: AddMembersActionSheet
-// Dependencies: [32, 19, 17, 20940, 21, 5299, 575, 5333, 10803, 6943, 7420, 5874, 1189, 5308, 1114, 7694, 9315, 6701, 20945, 11, 9320, 12794, 7720, 7719, 5841, 9328, 5736, 5827, 2]
+// Dependencies: [32, 19, 17, 20942, 21, 5299, 575, 5333, 10803, 6943, 7420, 5874, 1189, 5308, 1114, 7694, 9315, 6701, 20947, 11, 9320, 12795, 7720, 7719, 5841, 9328, 5736, 5827, 2]
 // Exports: default
 
-// Module 20946 (AddMembersActionSheet)
+// Module 20948 (AddMembersActionSheet)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -17,8 +17,8 @@ import GuildUtilsDefault from "GuildUtils" /* 6701 */;
 import FormCheckbox from "FormCheckbox" /* 6943 */;
 import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9328 */;
 import DetailedGuildIdentityUserRowDefault from "DetailedGuildIdentityUserRow" /* 10803 */;
-import GuildSettingsRoleConstants from "GuildSettingsRoleConstants" /* 20940 */;
-import GuildSettingsRolesUtils from "GuildSettingsRolesUtils" /* 20945 */;
+import GuildSettingsRoleConstants from "GuildSettingsRoleConstants" /* 20942 */;
+import GuildSettingsRolesUtils from "GuildSettingsRolesUtils" /* 20947 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

@@ -1,7 +1,7 @@
 // Module ID: 10763
 // Function ID: 10764
 // Name: ChannelLongPressActionSheet
-// Dependencies: [5, 19, 10764, 5999, 5155, 6232, 5154, 7686, 5151, 9873, 5212, 5206, 5163, 5231, 5478, 5241, 5203, 6167, 1391, 1071, 10765, 21, 8077, 2127, 9206, 1114, 10766, 5879, 6030, 8091, 5924, 10059, 10130, 10768, 6032, 5875, 10790, 4012, 10880, 1100, 10153, 6866, 10882, 10900, 4434, 10901, 5736, 10903, 11107, 10984, 11175, 10808, 11177, 7682, 5445, 7008, 11179, 8171, 11180, 11181, 11183, 11185, 11186, 11188, 7053, 7679, 11190, 9346, 7688, 7683, 11192, 8344, 6865, 11194, 11195, 6889, 6863, 11196, 14106, 5871, 8078, 11466, 8392, 14107, 14108, 14109, 14111, 7051, 6702, 10830, 6036, 9285, 11748, 7768, 6017, 7734, 7761, 10884, 504, 5158, 9175, 9196, 5127, 6822, 9339, 14114, 1189, 14115, 11864, 14116, 14134, 7804, 14139, 14140, 1455, 14142, 14143, 9807, 14150, 7776, 1633, 11865, 7778, 2]
+// Dependencies: [5, 19, 10764, 5999, 5155, 6232, 5154, 7686, 5151, 9873, 5212, 5206, 5163, 5231, 5478, 5241, 5203, 6167, 1391, 1071, 10765, 21, 8077, 2127, 9206, 1114, 10766, 5879, 6030, 8091, 5924, 10059, 10130, 10768, 6032, 5875, 10790, 4012, 10880, 1100, 10153, 6866, 10882, 10900, 4434, 10901, 5736, 10903, 11107, 10984, 11175, 10808, 11177, 7682, 5445, 7008, 11179, 8171, 11180, 11181, 11183, 11185, 11186, 11188, 7053, 7679, 11190, 9346, 7688, 7683, 11192, 8344, 6865, 11194, 11195, 6889, 6863, 11196, 14107, 5871, 8078, 11466, 8392, 14108, 14109, 14110, 14112, 7051, 6702, 10830, 6036, 9285, 11748, 7768, 6017, 7734, 7761, 10884, 504, 5158, 9175, 9196, 5127, 6822, 9339, 14115, 1189, 14116, 11864, 14117, 14135, 7804, 14140, 14141, 1455, 14143, 14144, 9807, 14151, 7776, 1633, 11865, 7778, 2]
 // Exports: default
 
 // Module 10763 (ChannelLongPressActionSheet)
@@ -13,7 +13,7 @@ import ActionSheetRow2 from "ActionSheetRow" /* 7778 */;
 import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9339 */;
 import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10764 */;
 import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10765 */;
-import EmbeddedAppShimExperiment from "EmbeddedAppShimExperiment" /* 14142 */;
+import EmbeddedAppShimExperiment from "EmbeddedAppShimExperiment" /* 14143 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import ChannelSpoilerAgreeStore from "ChannelSpoilerAgreeStore" /* 5999 */;
@@ -69,7 +69,7 @@ let obj = function _handleVoiceOrStageChannelConnectPress() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -118,7 +118,7 @@ let obj = function _handleVoiceOrStageChannelConnectPress() {
               value.connectAndOpen(guildStageVoice);
             }
             c3 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp11) {
           c3 = 3;
@@ -992,7 +992,7 @@ function ChannelLongPressActionSheetConnected(channel) {
                     const obj2 = { value, done: true };
                     return obj2;
                   } else {
-                    return { value: "JSON", done: "+95" };
+                    return { value: "JSON", done: null };
                   }
                 } else {
                   try {
@@ -1021,7 +1021,7 @@ function ChannelLongPressActionSheetConnected(channel) {
                     } else {
                       value.openEndStageModal(closure_128_0);
                       paths = 3;
-                      return { value: "JSON", done: "+95" };
+                      return { value: "JSON", done: null };
                     }
                   } catch (tmp9) {
                     paths = 3;

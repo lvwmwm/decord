@@ -1,14 +1,14 @@
-// Module ID: 12647
-// Function ID: 12648
+// Module ID: 12649
+// Function ID: 12650
 // Name: GuildInviteAbstractUI
-// Dependencies: [19, 21, 12648, 12649, 12650, 7024, 6023, 2]
+// Dependencies: [19, 21, 12650, 12651, 12652, 7024, 6023, 2]
 
-// Module 12647 (GuildInviteAbstractUI)
+// Module 12649 (GuildInviteAbstractUI)
 import Fragment from "Fragment" /* 21 */;
 import react_native from "react-native" /* 7024 */;
-import _modDef12648 from "module_12648" /* 12648 */;
-import _modDef12649 from "module_12649" /* 12649 */;
 import _modDef12650 from "module_12650" /* 12650 */;
+import _modDef12651 from "module_12651" /* 12651 */;
+import _modDef12652 from "module_12652" /* 12652 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -41,13 +41,13 @@ class GuildInviteAbstractUI {
 }
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef12648 };
+let obj2 = { uri: _modDef12650 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef12649 };
+let obj3 = { uri: _modDef12651 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef12650 };
+obj[3] = { uri: _modDef12652 };
 GuildInviteAbstractUI.asset = { kind: "illustration", width: 288, height: 192 };
-({ uri: _modDef12650 });
+({ uri: _modDef12652 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/GuildInviteAbstractUI.native.tsx");
 

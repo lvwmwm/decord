@@ -1,8 +1,8 @@
-// Module ID: 13994
-// Function ID: 13995
+// Module ID: 13995
+// Function ID: 13996
 // Dependencies: [2]
 
-// Module 13994
+// Module 13995
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/ControllerIllocon-1x.png.js");

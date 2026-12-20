@@ -1,13 +1,13 @@
 // Module ID: 8552
 // Function ID: 8553
 // Name: DoubleTapToReactUtils
-// Dependencies: [19, 5143, 6185, 8553, 5148, 1394, 21, 5245, 5127, 8554, 5243, 5738, 8529, 8556, 5249, 8557, 2127, 5749, 7830, 5135, 2]
+// Dependencies: [19, 5143, 6185, 8553, 5146, 1394, 21, 5245, 5127, 8554, 5243, 5738, 8529, 8556, 5249, 8557, 2127, 5749, 7830, 5135, 2]
 // Exports: areEmojisEqual, disambiguatedEmojiFromSettingsValue, getFallbackDoubleTapDisambiguatedEmoji, handleAddDefaultDoubleTapReaction, reactionEmojiFromSettingsValue
 
 // Module 8552 (DoubleTapToReactUtils)
 import Fragment from "Fragment" /* 21 */;
 import DismissibleContentShownStateStore from "DismissibleContentShownStateStore" /* 5143 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5148 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5146 */;
 import ReactionUtils from "ReactionUtils" /* 5243 */;
 import UnicodeEmojisDefault from "UnicodeEmojis" /* 5245 */;
 import EmojiUtilsDefault from "EmojiUtils" /* 5249 */;

@@ -1,10 +1,10 @@
-// Module ID: 17322
-// Function ID: 17323
+// Module ID: 17325
+// Function ID: 17326
 // Name: FamilyCenterParentalControlsScreenTime
-// Dependencies: [17, 1071, 21, 5299, 575, 11205, 6924, 5827, 1114, 2870, 17277, 1508, 7015, 2]
+// Dependencies: [17, 1071, 21, 5299, 575, 11205, 6924, 5827, 1114, 2870, 17280, 1508, 7015, 2]
 // Exports: default
 
-// Module 17322 (FamilyCenterParentalControlsScreenTime)
+// Module 17325 (FamilyCenterParentalControlsScreenTime)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

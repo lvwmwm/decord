@@ -1,14 +1,14 @@
-// Module ID: 20393
-// Function ID: 20394
+// Module ID: 20395
+// Function ID: 20396
 // Name: StageModeratorIcon
-// Dependencies: [19, 21, 575, 6022, 20394, 2]
+// Dependencies: [19, 21, 575, 6022, 20396, 2]
 // Exports: StageModeratorIcon
 
-// Module 20393 (StageModeratorIcon)
+// Module 20395 (StageModeratorIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6022 */;
-import AssetRegistry from "AssetRegistry" /* 20394 */;
+import AssetRegistry from "AssetRegistry" /* 20396 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

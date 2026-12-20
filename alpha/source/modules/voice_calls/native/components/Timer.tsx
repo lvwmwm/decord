@@ -1,9 +1,9 @@
-// Module ID: 14941
-// Function ID: 14942
+// Module ID: 14942
+// Function ID: 14943
 // Name: Timer
 // Dependencies: [19, 21, 12, 1189, 2]
 
-// Module 14941 (Timer)
+// Module 14942 (Timer)
 import _modDef12 from "module_12" /* 12 */;
 import Fragment from "Fragment" /* 21 */;
 import native from "native" /* 1189 */;

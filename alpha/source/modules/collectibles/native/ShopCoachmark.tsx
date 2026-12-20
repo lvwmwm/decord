@@ -1,15 +1,15 @@
-// Module ID: 19979
-// Function ID: 19980
+// Module ID: 19981
+// Function ID: 19982
 // Name: ShopCoachmark
-// Dependencies: [19, 5148, 21, 5299, 1189, 575, 1114, 11822, 2]
+// Dependencies: [19, 5146, 21, 5299, 1189, 575, 1114, 11822, 2]
 // Exports: default
 
-// Module 19979 (ShopCoachmark)
+// Module 19981 (ShopCoachmark)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5148 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5146 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;

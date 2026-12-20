@@ -1,10 +1,10 @@
-// Module ID: 18297
-// Function ID: 18298
+// Module ID: 18300
+// Function ID: 18301
 // Name: UserSettingsDesignSystemExperimentalButtons
 // Dependencies: [19, 17, 1071, 21, 5818, 575, 9245, 5826, 7015, 6938, 7490, 6037, 5841, 5827, 5332, 5854, 8322, 10831, 2]
 // Exports: default
 
-// Module 18297 (UserSettingsDesignSystemExperimentalButtons)
+// Module 18300 (UserSettingsDesignSystemExperimentalButtons)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 5332 */;

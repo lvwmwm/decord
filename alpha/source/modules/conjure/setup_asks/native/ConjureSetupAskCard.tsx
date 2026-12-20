@@ -1,15 +1,15 @@
-// Module ID: 19555
-// Function ID: 19556
+// Module ID: 19557
+// Function ID: 19558
 // Name: ConjureSetupAskCard
-// Dependencies: [5, 19, 17, 5300, 21, 5299, 575, 19556, 504, 1661, 5838, 5844, 10990, 7406, 10999, 5827, 7750, 5841, 1114, 19557, 11000, 11012, 11001, 4434, 2]
+// Dependencies: [5, 19, 17, 5300, 21, 5299, 575, 19558, 504, 1661, 5838, 5844, 10990, 7406, 10999, 5827, 7750, 5841, 1114, 19559, 11000, 11012, 11001, 4434, 2]
 // Exports: default
 
-// Module 19555 (ConjureSetupAskCard)
+// Module 19557 (ConjureSetupAskCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import spring_spring from "spring/spring" /* 5838 */;
 import springPresets from "springPresets" /* 5844 */;
-import openConjureSetupAskFormDefault from "openConjureSetupAskForm" /* 19557 */;
+import openConjureSetupAskFormDefault from "openConjureSetupAskForm" /* 19559 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5300 */;
@@ -44,7 +44,7 @@ function InlineSettingsForm(projectId) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -75,7 +75,7 @@ function InlineSettingsForm(projectId) {
             return obj;
           }
           c0 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         } catch (tmp4) {
           c0 = 3;
           throw tmp4;

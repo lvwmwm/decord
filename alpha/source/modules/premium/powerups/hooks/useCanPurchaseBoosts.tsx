@@ -1,10 +1,10 @@
-// Module ID: 13778
-// Function ID: 13779
+// Module ID: 13779
+// Function ID: 13780
 // Name: useCanPurchaseBoosts
 // Dependencies: [1391, 1393, 8469, 504, 2]
 // Exports: default
 
-// Module 13778 (useCanPurchaseBoosts)
+// Module 13779 (useCanPurchaseBoosts)
 import get_initialized from "get initialized" /* 504 */;
 import PremiumConstants from "PremiumConstants" /* 1393 */;
 import useFractionalPremiumInfoDefault from "useFractionalPremiumInfo" /* 8469 */;

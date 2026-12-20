@@ -1,13 +1,13 @@
-// Module ID: 14233
-// Function ID: 14234
+// Module ID: 14234
+// Function ID: 14235
 // Name: useShowBadgeProgress
-// Dependencies: [5978, 1071, 504, 14227, 2]
+// Dependencies: [5978, 1071, 504, 14228, 2]
 // Exports: default
 
-// Module 14233 (useShowBadgeProgress)
+// Module 14234 (useShowBadgeProgress)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
-import BadgeUtils from "BadgeUtils" /* 14227 */;
+import BadgeUtils from "BadgeUtils" /* 14228 */;
 import ConsentStore from "ConsentStore" /* 5978 */;
 import size from "module_2" /* 2 */;
 

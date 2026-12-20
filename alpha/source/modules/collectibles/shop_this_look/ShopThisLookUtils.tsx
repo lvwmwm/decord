@@ -1,12 +1,12 @@
-// Module ID: 16097
-// Function ID: 16098
+// Module ID: 16100
+// Function ID: 16101
 // Name: ShopThisLookUtils
-// Dependencies: [1245, 16098, 2]
+// Dependencies: [1245, 16101, 2]
 // Exports: isShoppableCollectibleSku
 
-// Module 16097 (ShopThisLookUtils)
+// Module 16100 (ShopThisLookUtils)
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
-import CollectiblesSKUSourceType from "CollectiblesSKUSourceType" /* 16098 */;
+import CollectiblesSKUSourceType from "CollectiblesSKUSourceType" /* 16101 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/collectibles/shop_this_look/ShopThisLookUtils.tsx");

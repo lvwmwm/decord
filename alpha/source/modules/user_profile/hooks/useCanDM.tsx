@@ -1,10 +1,10 @@
-// Module ID: 13230
-// Function ID: 13231
+// Module ID: 13231
+// Function ID: 13232
 // Name: useCanDM
 // Dependencies: [9899, 5232, 502, 5212, 5241, 5127, 504, 2]
 // Exports: canDm, default
 
-// Module 13230 (useCanDM)
+// Module 13231 (useCanDM)
 import UserSettings from "UserSettings" /* 5127 */;
 import GameRelationshipStore from "GameRelationshipStore" /* 9899 */;
 import LurkingStore from "LurkingStore" /* 5232 */;

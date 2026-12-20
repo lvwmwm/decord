@@ -178,10 +178,10 @@ function rebuild(arr, arg1, arg2, arg3) {
   const items = [];
   const item = arr.forEach((content) => {
     let regex;
-    function handleEmoji(emojiContext, type, f130777) {
-      if (null != f130777) {
+    function handleEmoji(emojiContext, type, f130806) {
+      if (null != f130806) {
         if ("customEmoticon" === type.type) {
-          f130777(type.emoji, false);
+          f130806(type.emoji, false);
         }
         if ("emoticon" === type.type) {
           const obj = closure_1_1(closure_1_2[20]);
@@ -198,7 +198,7 @@ function rebuild(arr, arg1, arg2, arg3) {
                   }
                   if (byId) {
                     let tmp11 = type.isShortcut || false;
-                    let tmp12 = f130777(byId, tmp11);
+                    let tmp12 = f130806(byId, tmp11);
                   }
                   match = regex.exec(result);
                   if (null === match) {
@@ -213,8 +213,8 @@ function rebuild(arr, arg1, arg2, arg3) {
         }
       }
     }
-    handleEmoji(isNotification, content, f130777);
-    const tmp2 = f130777;
+    handleEmoji(isNotification, content, f130806);
+    const tmp2 = f130806;
     if (typeof content.content === "string") {
       const type = content.type;
       if ("emoji" === type) {
@@ -416,10 +416,10 @@ function unparseWithMeta(content1, id, isNotification) {
   const arr = obj4.parserFor(omitResult)(content1, obj);
   const item = arr.forEach((content) => {
     let regex;
-    function handleEmoji(emojiContext, type, f130777) {
-      if (null != f130777) {
+    function handleEmoji(emojiContext, type, f130806) {
+      if (null != f130806) {
         if ("customEmoticon" === type.type) {
-          f130777(type.emoji, false);
+          f130806(type.emoji, false);
         }
         if ("emoticon" === type.type) {
           const obj = closure_1_1(closure_1_2[20]);
@@ -436,7 +436,7 @@ function unparseWithMeta(content1, id, isNotification) {
                   }
                   if (byId) {
                     let tmp11 = type.isShortcut || false;
-                    let tmp12 = f130777(byId, tmp11);
+                    let tmp12 = f130806(byId, tmp11);
                   }
                   match = regex.exec(result);
                   if (null === match) {
@@ -451,8 +451,8 @@ function unparseWithMeta(content1, id, isNotification) {
         }
       }
     }
-    handleEmoji(isNotification, content, f130777);
-    const tmp2 = f130777;
+    handleEmoji(isNotification, content, f130806);
+    const tmp2 = f130806;
     if (typeof content.content === "string") {
       const type = content.type;
       if ("emoji" === type) {
@@ -1048,7 +1048,7 @@ const obj19 = {
     closure_0 = tmp;
     const arr = closure_23(obj.content, tmp);
     let closure_1 = obj(5245).translateInlineEmojiToSurrogates;
-    const f96735 = (emoji, arg1) => {
+    const f96750 = (emoji, arg1) => {
       obj = obj(dependencyMap[31]);
       const obj2 = { emoji, channel, intention: constants.CHAT };
       if (obj.isEmojiPremiumLocked(obj2)) {
@@ -1066,10 +1066,10 @@ const obj19 = {
     let closure_4 = [];
     const item = arr.forEach((content) => {
       let regex;
-      function handleEmoji(emojiContext, type, f130777) {
-        if (null != f130777) {
+      function handleEmoji(emojiContext, type, f130806) {
+        if (null != f130806) {
           if ("customEmoticon" === type.type) {
-            f130777(type.emoji, false);
+            f130806(type.emoji, false);
           }
           if ("emoticon" === type.type) {
             const obj = closure_1_1(closure_1_2[20]);
@@ -1086,7 +1086,7 @@ const obj19 = {
                     }
                     if (byId) {
                       let tmp11 = type.isShortcut || false;
-                      let tmp12 = f130777(byId, tmp11);
+                      let tmp12 = f130806(byId, tmp11);
                     }
                     match = regex.exec(result);
                     if (null === match) {
@@ -1101,8 +1101,8 @@ const obj19 = {
           }
         }
       }
-      handleEmoji(isNotification, content, f130777);
-      const tmp2 = f130777;
+      handleEmoji(isNotification, content, f130806);
+      const tmp2 = f130806;
       if (typeof content.content === "string") {
         const type = content.type;
         if ("emoji" === type) {
@@ -1175,10 +1175,10 @@ export function parseAndRebuild(arg0, arg1, arg2) {
   let closure_4 = [];
   const item = arr.forEach((content) => {
     let regex;
-    function handleEmoji(emojiContext, type, f130777) {
-      if (null != f130777) {
+    function handleEmoji(emojiContext, type, f130806) {
+      if (null != f130806) {
         if ("customEmoticon" === type.type) {
-          f130777(type.emoji, false);
+          f130806(type.emoji, false);
         }
         if ("emoticon" === type.type) {
           const obj = closure_1_1(closure_1_2[20]);
@@ -1195,7 +1195,7 @@ export function parseAndRebuild(arg0, arg1, arg2) {
                   }
                   if (byId) {
                     let tmp11 = type.isShortcut || false;
-                    let tmp12 = f130777(byId, tmp11);
+                    let tmp12 = f130806(byId, tmp11);
                   }
                   match = regex.exec(result);
                   if (null === match) {
@@ -1210,8 +1210,8 @@ export function parseAndRebuild(arg0, arg1, arg2) {
         }
       }
     }
-    handleEmoji(isNotification, content, f130777);
-    const tmp2 = f130777;
+    handleEmoji(isNotification, content, f130806);
+    const tmp2 = f130806;
     if (typeof content.content === "string") {
       const type = content.type;
       if ("emoji" === type) {
@@ -1424,17 +1424,17 @@ export function parseMessageContentSegments(result1, parserState) {
       let obj = { source: source.source, sourceOffsets: items.slice(closure_2, closure_2 + 1), content };
       items = [source];
       let closure_1 = UnicodeEmojisDefault.translateInlineEmojiToSurrogates;
-      const f130777 = () => {
+      const f130806 = () => {
 
       };
       content = "";
       let closure_4 = [];
       const item = items.forEach((content) => {
         let regex;
-        function handleEmoji(emojiContext, type, f130777) {
-          if (null != f130777) {
+        function handleEmoji(emojiContext, type, f130806) {
+          if (null != f130806) {
             if ("customEmoticon" === type.type) {
-              f130777(type.emoji, false);
+              f130806(type.emoji, false);
             }
             if ("emoticon" === type.type) {
               const obj = closure_1_1(closure_1_2[20]);
@@ -1451,7 +1451,7 @@ export function parseMessageContentSegments(result1, parserState) {
                       }
                       if (byId) {
                         let tmp11 = type.isShortcut || false;
-                        let tmp12 = f130777(byId, tmp11);
+                        let tmp12 = f130806(byId, tmp11);
                       }
                       match = regex.exec(result);
                       if (null === match) {
@@ -1466,8 +1466,8 @@ export function parseMessageContentSegments(result1, parserState) {
             }
           }
         }
-        handleEmoji(isNotification, content, f130777);
-        const tmp2 = f130777;
+        handleEmoji(isNotification, content, f130806);
+        const tmp2 = f130806;
         if (typeof content.content === "string") {
           const type = content.type;
           if ("emoji" === type) {

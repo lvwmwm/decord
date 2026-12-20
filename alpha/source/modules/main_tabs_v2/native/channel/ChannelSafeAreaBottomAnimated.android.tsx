@@ -1,9 +1,9 @@
-// Module ID: 13925
-// Function ID: 13926
+// Module ID: 13926
+// Function ID: 13927
 // Name: ChannelSafeAreaBottomAnimated
 // Dependencies: [19, 17, 21, 11976, 1661, 11991, 11989, 11981, 2]
 
-// Module 13925 (ChannelSafeAreaBottomAnimated)
+// Module 13926 (ChannelSafeAreaBottomAnimated)
 import Fragment from "Fragment" /* 21 */;
 import _mod1661 from "module_1661" /* 1661 */;
 import useChannelSafeAreaHeightSharedValue from "useChannelSafeAreaHeightSharedValue" /* 11976 */;

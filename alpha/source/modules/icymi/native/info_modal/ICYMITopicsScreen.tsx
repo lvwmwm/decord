@@ -1,10 +1,10 @@
-// Module ID: 19242
-// Function ID: 19243
+// Module ID: 19245
+// Function ID: 19246
 // Name: ICYMITopicsScreen
-// Dependencies: [5, 32, 19, 17, 19236, 19243, 21, 7998, 10718, 6880, 19244, 10723, 6867, 17748, 12918, 12442, 12728, 11460, 19245, 11462, 11789, 5299, 575, 5333, 5841, 1636, 1508, 19247, 2127, 9071, 6018, 1114, 504, 16683, 5827, 2]
+// Dependencies: [5, 32, 19, 17, 19239, 19246, 21, 7998, 10718, 6880, 19247, 10723, 6867, 17751, 12919, 12444, 12729, 11460, 19248, 11462, 11789, 5299, 575, 5333, 5841, 1636, 1508, 19250, 2127, 9071, 6018, 1114, 504, 16686, 5827, 2]
 // Exports: default
 
-// Module 19242 (ICYMITopicsScreen)
+// Module 19245 (ICYMITopicsScreen)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
 import react_native from "react-native" /* 5333 */;
@@ -16,19 +16,19 @@ import MusicIcon from "MusicIcon" /* 10723 */;
 import FoodIcon from "FoodIcon" /* 11460 */;
 import BicycleIcon from "BicycleIcon" /* 11462 */;
 import PencilSparkleIcon from "PencilSparkleIcon" /* 11789 */;
-import RobotIcon from "RobotIcon" /* 12442 */;
-import MedalIcon from "MedalIcon" /* 12728 */;
-import PiggyBankIcon from "PiggyBankIcon" /* 12918 */;
-import ICYMIAnalytics2 from "ICYMIAnalytics" /* 16683 */;
-import PaintPaletteIcon from "PaintPaletteIcon" /* 17748 */;
-import GuildSettingsDiscoveryConstants from "GuildSettingsDiscoveryConstants" /* 19243 */;
-import ScienceIcon from "ScienceIcon" /* 19244 */;
-import PaintbrushThinIcon from "PaintbrushThinIcon" /* 19245 */;
+import RobotIcon from "RobotIcon" /* 12444 */;
+import MedalIcon from "MedalIcon" /* 12729 */;
+import PiggyBankIcon from "PiggyBankIcon" /* 12919 */;
+import ICYMIAnalytics2 from "ICYMIAnalytics" /* 16686 */;
+import PaintPaletteIcon from "PaintPaletteIcon" /* 17751 */;
+import GuildSettingsDiscoveryConstants from "GuildSettingsDiscoveryConstants" /* 19246 */;
+import ScienceIcon from "ScienceIcon" /* 19247 */;
+import PaintbrushThinIcon from "PaintbrushThinIcon" /* 19248 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
-import GuildDiscoveryCategoryStore from "GuildDiscoveryCategoryStore" /* 19236 */;
+import GuildDiscoveryCategoryStore from "GuildDiscoveryCategoryStore" /* 19239 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
@@ -167,7 +167,7 @@ export default function ICYMITopicsScreen() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -225,7 +225,7 @@ export default function ICYMITopicsScreen() {
           const _setTimeout = setTimeout;
           const timerId = setTimeout(() => v2(false), 500);
           c3 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp28) {
         c3 = 3;

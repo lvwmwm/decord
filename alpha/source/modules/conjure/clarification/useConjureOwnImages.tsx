@@ -1,10 +1,10 @@
-// Module ID: 19652
-// Function ID: 19653
+// Module ID: 19654
+// Function ID: 19655
 // Name: useConjureOwnImages
 // Dependencies: [109, 32, 19, 1114, 4434, 11024, 2]
 // Exports: inertOwnImageControls, useConjureOwnImages
 
-// Module 19652 (useConjureOwnImages)
+// Module 19654 (useConjureOwnImages)
 import _modDef4434 from "module_4434" /* 4434 */;
 import conjureAttachmentRequests from "conjureAttachmentRequests" /* 11024 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
@@ -131,7 +131,7 @@ export function useConjureOwnImages(projectId, arg1, arg2) {
       let busy;
       let closure_3;
       let error;
-      const f145921 = (arg0) => {
+      const f145952 = (arg0) => {
         obj = {};
         const merged = Object.assign(arg0);
         obj[obj] = true;
@@ -264,7 +264,7 @@ export function useConjureOwnImages(projectId, arg1, arg2) {
                   });
                   const tmp5 = closure_1;
                   if (tmp5) {
-                    closure_1_8(f145921);
+                    closure_1_8(f145952);
                   } else {
                     _null((arg0) => {
                       let tmp2 = arg0;
@@ -327,7 +327,7 @@ export function useConjureOwnImages(projectId, arg1, arg2) {
                 });
                 const tmp3 = closure_1;
                 if (tmp3) {
-                  closure_1_8(f145921);
+                  closure_1_8(f145952);
                 } else {
                   _null((arg0) => {
                     let tmp2 = arg0;

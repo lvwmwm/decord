@@ -1,10 +1,10 @@
-// Module ID: 16829
-// Function ID: 16830
+// Module ID: 16832
+// Function ID: 16833
 // Name: MediaPlayerManager
-// Dependencies: [17, 5150, 8079, 5151, 6235, 5231, 2126, 1071, 5483, 16830, 1082, 3, 560, 1266, 2129, 5445, 572, 1382, 558, 6130, 11211, 2]
+// Dependencies: [17, 5150, 8079, 5151, 6235, 5231, 2126, 1071, 5483, 16833, 1082, 3, 560, 1266, 2129, 5445, 572, 1382, 558, 6130, 11211, 2]
 // Exports: isPlaybackComplete
 
-// Module 16829 (MediaPlayerManager)
+// Module 16832 (MediaPlayerManager)
 import LoggerDefault from "Logger" /* 3 */;
 import shallowEqualDefault from "shallowEqual" /* 558 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -21,7 +21,7 @@ import ChannelStore from "ChannelStore" /* 5151 */;
 import MessageStore from "MessageStore" /* 6235 */;
 import PermissionStore from "PermissionStore" /* 5231 */;
 import AppStateStore from "AppStateStore" /* 2126 */;
-import MediaPlaybackPanelConstants from "MediaPlaybackPanelConstants" /* 16830 */;
+import MediaPlaybackPanelConstants from "MediaPlaybackPanelConstants" /* 16833 */;
 import module_560 from "module_560" /* 560 */;
 import LifecycleManager from "LifecycleManager" /* 2129 */;
 import size from "module_2" /* 2 */;
@@ -53,13 +53,13 @@ const useMediaPlayerManagerStore = module_560.create((arg0) => {
     wasPipClosedByUser: null,
     progress: null,
     rate: "formatToPlainString",
-    showPip: "renderLottieView",
+    showPip: "Control Bucket",
     closePip() {
       const obj = react_native;
       obj.batchUpdates(() => closure_1_0({ showPip: false }));
     },
     displayedMediaItemIdsPerChannel: {},
-    currentlyDisplayedChannelId: 6
+    currentlyDisplayedChannelId: true
   };
   return obj;
 });
@@ -321,7 +321,7 @@ class MediaPlayerManager extends LifecycleManager {
       const tmp8 = source;
       if (!tmp7(activeMediaPlayerSource, tmp8)) {
         const setState = tmp.setState;
-        obj = { activeMediaPlayerSource: source, mediaSourceMessage: orFetchMediaSourceMessage, progress: "fileBytes", rate: false, isPlaying: false, wasPipClosedByUser: "KeyboardBackgroundView" };
+        obj = { activeMediaPlayerSource: source, mediaSourceMessage: orFetchMediaSourceMessage, progress: "fileBytes", rate: false, isPlaying: false, wasPipClosedByUser: "captureException" };
         orFetchMediaSourceMessage = undefined;
         if (null != source) {
           orFetchMediaSourceMessage = self.getOrFetchMediaSourceMessage(tmp4);

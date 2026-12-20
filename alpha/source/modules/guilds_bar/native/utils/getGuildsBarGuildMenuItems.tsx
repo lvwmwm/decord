@@ -1,13 +1,13 @@
-// Module ID: 18949
-// Function ID: 18950
+// Module ID: 18952
+// Function ID: 18953
 // Name: getGuildsBarGuildMenuItems
-// Dependencies: [5, 5163, 1071, 7518, 1114, 15751, 2127, 9346, 7688, 10830, 15694, 2]
+// Dependencies: [5, 5163, 1071, 7518, 1114, 15754, 2127, 9346, 7688, 10830, 15697, 2]
 // Exports: default
 
-// Module 18949 (getGuildsBarGuildMenuItems)
+// Module 18952 (getGuildsBarGuildMenuItems)
 import Constants from "Constants" /* 1071 */;
 import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7688 */;
-import openGuildActionSheetDefault from "openGuildActionSheet" /* 15694 */;
+import openGuildActionSheetDefault from "openGuildActionSheet" /* 15697 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import GuildStore from "GuildStore" /* 5163 */;
 import size from "module_2" /* 2 */;
@@ -39,7 +39,7 @@ export default function getGuildsBarGuildMenuItems(arg0) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -69,7 +69,7 @@ export default function getGuildsBarGuildMenuItems(arg0) {
               const items = [closure_128_0];
               value.default(items, constants.GUILD_LIST);
               paths = 3;
-              return { value: "JSON", done: "+95" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp10) {
             paths = 3;

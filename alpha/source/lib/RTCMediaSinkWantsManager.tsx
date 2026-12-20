@@ -1,7 +1,7 @@
 // Module ID: 5607
 // Function ID: 5608
 // Name: RTCMediaSinkWantsManager
-// Dependencies: [32, 502, 1071, 5503, 1088, 5608, 1382, 5527, 5539, 5146, 5610, 11, 12, 558, 5524, 2]
+// Dependencies: [32, 502, 1071, 5503, 1088, 5608, 1382, 5527, 5539, 5147, 5610, 11, 12, 558, 5524, 2]
 
 // Module 5607 (RTCMediaSinkWantsManager)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
@@ -367,9 +367,9 @@ class RTCMediaSinkWantsManager extends TypedEventEmitter {
     tmp9.supportsSeamless = supportsSeamless;
     tmp9.ladder = mediaSinkWantsLadder;
     new Set();
-    let delayedCall = new tmp11(5146).DelayedCall(100, tmp9.update);
+    let delayedCall = new tmp11(5147).DelayedCall(100, tmp9.update);
     tmp9.delayedCall = delayedCall;
-    const timeout = new tmp11(5146).Timeout();
+    const timeout = new tmp11(5147).Timeout();
     tmp9.offscreenTimeout = timeout;
     const WindowVisibilityVideoManager = tmp11(5610).WindowVisibilityVideoManager;
     WindowVisibilityVideoManager.on(tmp11(5610).WindowVisibilityEvent.IncomingVideoEnabledChanged, tmp9.incomingVideoEnabledChanged);

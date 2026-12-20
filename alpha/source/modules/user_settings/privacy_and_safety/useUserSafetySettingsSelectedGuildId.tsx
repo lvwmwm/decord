@@ -1,13 +1,13 @@
-// Module ID: 18467
-// Function ID: 18468
+// Module ID: 18470
+// Function ID: 18471
 // Name: useUserSafetySettingsSelectedGuildId
-// Dependencies: [5163, 18463, 1071, 504, 2]
+// Dependencies: [5163, 18466, 1071, 504, 2]
 // Exports: useAllServersOptionSelected, useIsSelectedGuildAHub, useUserSafetySettingsSelectedGuildId
 
-// Module 18467 (useUserSafetySettingsSelectedGuildId)
+// Module 18470 (useUserSafetySettingsSelectedGuildId)
 import Constants from "Constants" /* 1071 */;
 import GuildStore from "GuildStore" /* 5163 */;
-import UserSettingsSafetySelectedGuildStore from "UserSettingsSafetySelectedGuildStore" /* 18463 */;
+import UserSettingsSafetySelectedGuildStore from "UserSettingsSafetySelectedGuildStore" /* 18466 */;
 import size from "module_2" /* 2 */;
 
 let c3;

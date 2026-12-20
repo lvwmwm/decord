@@ -1,10 +1,10 @@
-// Module ID: 20059
-// Function ID: 20060
+// Module ID: 20061
+// Function ID: 20062
 // Name: ChannelSettingsEditForumTag
 // Dependencies: [32, 19, 17, 6185, 5151, 1394, 21, 5299, 575, 1508, 504, 5827, 1114, 9200, 7993, 5826, 7015, 6924, 6933, 11816, 7700, 1418, 9605, 1189, 7047, 7779, 5735, 2]
 // Exports: default
 
-// Module 20059 (ChannelSettingsEditForumTag)
+// Module 20061 (ChannelSettingsEditForumTag)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;

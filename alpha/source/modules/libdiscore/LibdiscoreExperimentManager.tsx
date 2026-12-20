@@ -1,9 +1,9 @@
-// Module ID: 21284
-// Function ID: 21285
+// Module ID: 21286
+// Function ID: 21287
 // Name: LibdiscoreExperimentManager
 // Dependencies: [1249, 1368, 5175, 558, 1455, 7687, 2]
 
-// Module 21284 (LibdiscoreExperimentManager)
+// Module 21286 (LibdiscoreExperimentManager)
 import shallowEqualDefault from "shallowEqual" /* 558 */;
 import shim from "shim" /* 1368 */;
 import ApexExperiment from "ApexExperiment" /* 1455 */;

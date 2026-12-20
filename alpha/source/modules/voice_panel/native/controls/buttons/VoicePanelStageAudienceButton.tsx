@@ -1,15 +1,15 @@
-// Module ID: 20463
-// Function ID: 20464
+// Module ID: 20465
+// Function ID: 20466
 // Name: VoicePanelStageAudienceButton
-// Dependencies: [19, 1191, 21, 5299, 11953, 20443, 6145, 6157, 6151, 20444, 20464, 1114, 4564, 20447, 6778, 6881, 1189, 2]
+// Dependencies: [19, 1191, 21, 5299, 11953, 20445, 6145, 6157, 6151, 20446, 20466, 1114, 4564, 20449, 6778, 6881, 1189, 2]
 // Exports: default
 
-// Module 20463 (VoicePanelStageAudienceButton)
+// Module 20465 (VoicePanelStageAudienceButton)
 import NativeViewDefault from "NativeView" /* 6778 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11953 */;
-import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 20444 */;
-import CircleWithCutoutDefault from "CircleWithCutout" /* 20447 */;
-import openStageAudienceSheetDefault from "openStageAudienceSheet" /* 20464 */;
+import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 20446 */;
+import CircleWithCutoutDefault from "CircleWithCutout" /* 20449 */;
+import openStageAudienceSheetDefault from "openStageAudienceSheet" /* 20466 */;
 import react from "react" /* 19 */;
 import BadgeConstants from "BadgeConstants" /* 1191 */;
 import Fragment from "Fragment" /* 21 */;
@@ -36,7 +36,7 @@ export default function StageAudienceButton(props) {
   const wrapperSpecs = props.wrapperSpecs;
   const channelId = react.useContext(VoicePanelStateContextDefault).channelId;
   const tmp3 = closure_8();
-  const obj = channelId(20443);
+  const obj = channelId(20445);
   const voicePanelButtonStyles = obj.useVoicePanelButtonStyles(wrapperSpecs);
   const obj2 = channelId(6145);
   const canModerateRequestToSpeak = obj2.useCanModerateRequestToSpeak(channelId);

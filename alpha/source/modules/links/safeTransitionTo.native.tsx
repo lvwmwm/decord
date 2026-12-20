@@ -1,7 +1,7 @@
 // Module ID: 7801
 // Function ID: 7802
 // Name: safeTransitionTo
-// Dependencies: [5, 5163, 1071, 5872, 7802, 1100, 7803, 5735, 1114, 11345, 3136, 14033, 6086, 2]
+// Dependencies: [5, 5163, 1071, 5872, 7802, 1100, 7803, 5735, 1114, 11345, 3136, 14034, 6086, 2]
 // Exports: safeTransitionToForDirectNavigation
 
 // Module 7801 (safeTransitionTo)
@@ -43,7 +43,7 @@ let obj = function _safeTransitionTo() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -142,7 +142,7 @@ let obj = function _safeTransitionTo() {
             obj2.transitionTo(closure_0, closure_1);
           }
           c6 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
         if (null != c2) {
           if (null != c2.guildId) {

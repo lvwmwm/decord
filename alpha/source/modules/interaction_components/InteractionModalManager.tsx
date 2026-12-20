@@ -1,13 +1,13 @@
-// Module ID: 20634
-// Function ID: 20635
+// Module ID: 20636
+// Function ID: 20637
 // Name: InteractionModalManager
-// Dependencies: [5, 8508, 1071, 20635, 2127, 1259, 20636, 16828, 5482, 20639, 7687, 2]
+// Dependencies: [5, 8508, 1071, 20637, 2127, 1259, 20638, 16831, 5482, 20641, 7687, 2]
 
-// Module 20634 (InteractionModalManager)
+// Module 20636 (InteractionModalManager)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import isPostMessageDisconnectDefault from "isPostMessageDisconnect" /* 16828 */;
-import openInteractionIframeModalDefault from "openInteractionIframeModal" /* 20636 */;
+import isPostMessageDisconnectDefault from "isPostMessageDisconnect" /* 16831 */;
+import openInteractionIframeModalDefault from "openInteractionIframeModal" /* 20638 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import InteractionStore from "InteractionStore" /* 8508 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;
@@ -31,7 +31,7 @@ let obj = function _handleInteractionModalCreate() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -63,7 +63,7 @@ let obj = function _handleInteractionModalCreate() {
             obj = closure_130_1(closure_130_2[5]);
             obj.track(closure_130_5.OPEN_MODAL, obj6);
             c4 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp19) {
           c4 = 3;

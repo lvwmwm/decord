@@ -1,16 +1,16 @@
-// Module ID: 20235
-// Function ID: 20236
+// Module ID: 20237
+// Function ID: 20238
 // Name: renderChannelBadge
-// Dependencies: [19, 21, 1189, 13576, 5827, 1114, 2033, 2]
+// Dependencies: [19, 21, 1189, 13577, 5827, 1114, 2033, 2]
 // Exports: default
 
-// Module 20235 (renderChannelBadge)
+// Module 20237 (renderChannelBadge)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
 import NumberUtils from "NumberUtils" /* 2033 */;
 import Text_Text from "Text/Text" /* 5827 */;
-import NewBadgeDefault from "NewBadge" /* 13576 */;
+import NewBadgeDefault from "NewBadge" /* 13577 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

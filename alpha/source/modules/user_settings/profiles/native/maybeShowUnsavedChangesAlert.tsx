@@ -1,10 +1,10 @@
-// Module ID: 15059
-// Function ID: 15060
+// Module ID: 15062
+// Function ID: 15063
 // Name: maybeShowUnsavedChangesAlert
 // Dependencies: [5, 32, 19, 21, 5749, 5753, 1114, 5893, 5736, 5735, 2]
 // Exports: default
 
-// Module 15059 (maybeShowUnsavedChangesAlert)
+// Module 15062 (maybeShowUnsavedChangesAlert)
 import intl5 from "intl" /* 1114 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5735 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
@@ -47,7 +47,7 @@ function UnsavedChangesSavePromptAlert(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -98,7 +98,7 @@ function UnsavedChangesSavePromptAlert(arg0) {
             c3 = 0;
             closure_129_3(false);
             c5 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp24) {
           closure_2 = tmp24;

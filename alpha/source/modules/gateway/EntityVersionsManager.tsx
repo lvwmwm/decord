@@ -1,9 +1,9 @@
-// Module ID: 20592
-// Function ID: 20593
+// Module ID: 20594
+// Function ID: 20595
 // Name: EntityVersionsManager
 // Dependencies: [6185, 6226, 5151, 5206, 5163, 5882, 3, 7687, 572, 504, 9892, 1254, 11, 2]
 
-// Module 20592 (EntityVersionsManager)
+// Module 20594 (EntityVersionsManager)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
@@ -44,7 +44,7 @@ function handleDeletedEntityIds(guild_id) {
         let obj3;
         if (!set.has(id)) {
           const obj2 = { type: "CHANNEL_DELETE", channel: obj3 };
-          obj3 = { guild_id: guild_id2, id, parent_id: "t" };
+          obj3 = { guild_id: guild_id2, id, parent_id: "apply" };
           const obj = guild_id(closure_2_1[8]);
           obj.dispatch(obj2);
         }

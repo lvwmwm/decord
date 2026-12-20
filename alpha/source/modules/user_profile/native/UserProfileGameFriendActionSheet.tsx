@@ -1,14 +1,14 @@
-// Module ID: 16186
-// Function ID: 16187
+// Module ID: 16189
+// Function ID: 16190
 // Name: UserProfileGameFriendActionSheet
-// Dependencies: [5, 32, 19, 17, 5241, 1071, 21, 5299, 575, 13899, 7778, 7008, 1189, 5827, 16187, 7740, 5923, 8094, 6017, 5736, 7776, 7719, 1114, 2]
+// Dependencies: [5, 32, 19, 17, 5241, 1071, 21, 5299, 575, 13900, 7778, 7008, 1189, 5827, 16190, 7740, 5923, 8094, 6017, 5736, 7776, 7719, 1114, 2]
 // Exports: default
 
-// Module 16186 (UserProfileGameFriendActionSheet)
+// Module 16189 (UserProfileGameFriendActionSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13899 */;
+import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13900 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -135,7 +135,7 @@ export default function UserProfileGameFriendActionSheet(user) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -185,7 +185,7 @@ export default function UserProfileGameFriendActionSheet(user) {
           c3 = 0;
           closure_128_5(false);
           _undefined = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp30) {
         memo = tmp30;

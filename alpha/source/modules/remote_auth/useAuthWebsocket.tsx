@@ -1,13 +1,13 @@
-// Module ID: 18591
-// Function ID: 18592
+// Module ID: 18594
+// Function ID: 18595
 // Name: useAuthWebsocket
-// Dependencies: [5, 32, 19, 1071, 3, 18590, 559, 7412, 15889, 18592, 1109, 1288, 5976, 18594, 2]
+// Dependencies: [5, 32, 19, 1071, 3, 18593, 559, 7412, 15892, 18595, 1109, 1288, 5976, 18597, 2]
 // Exports: useAuthWebsocket
 
-// Module 18591 (useAuthWebsocket)
+// Module 18594 (useAuthWebsocket)
 import LoggerDefault from "Logger" /* 3 */;
-import typing from "typing" /* 18590 */;
-import RemoteAuthCryptoDefault from "RemoteAuthCrypto" /* 18592 */;
+import typing from "typing" /* 18593 */;
+import RemoteAuthCryptoDefault from "RemoteAuthCrypto" /* 18595 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -138,7 +138,7 @@ export function useAuthWebsocket(callback, arg1) {
               obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: "+95" };
+              return { value: "JSON", done: null };
             }
           } else {
             try {
@@ -227,7 +227,7 @@ export function useAuthWebsocket(callback, arg1) {
                               obj2 = { value, done: true };
                               return obj2;
                             } else {
-                              return { value: "JSON", done: "+95" };
+                              return { value: "JSON", done: null };
                             }
                           } else {
                             try {
@@ -314,7 +314,7 @@ export function useAuthWebsocket(callback, arg1) {
                                 closure_0(closure_1);
                               }
                               c4 = 3;
-                              return { value: "JSON", done: "+95" };
+                              return { value: "JSON", done: null };
                             } catch (tmp23) {
                               c4 = 3;
                               throw tmp23;
@@ -375,11 +375,11 @@ export function useAuthWebsocket(callback, arg1) {
                   } else if ("heartbeat_ack" === op) {
                     user = true;
                     c4 = 3;
-                    return { value: "JSON", done: "+95" };
+                    return { value: "JSON", done: null };
                   } else {
                     !warn("received unsupported message");
                     c4 = 3;
-                    return { value: "JSON", done: "+95" };
+                    return { value: "JSON", done: null };
                   }
                 }
               } else if (2 === tmp4) {
@@ -465,7 +465,7 @@ export function useAuthWebsocket(callback, arg1) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -538,7 +538,7 @@ export function useAuthWebsocket(callback, arg1) {
                   closure_129_2.send(JSON.stringify(obj12));
                   getKeyPair.current = current;
                   c3 = 3;
-                  return { value: "JSON", done: "+95" };
+                  return { value: "JSON", done: null };
                 }
               }
             }

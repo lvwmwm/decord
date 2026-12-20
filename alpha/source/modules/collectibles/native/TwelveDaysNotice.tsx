@@ -1,16 +1,16 @@
-// Module ID: 18430
-// Function ID: 18431
+// Module ID: 18433
+// Function ID: 18434
 // Name: TwelveDaysNotice
-// Dependencies: [32, 19, 17, 1071, 5148, 21, 5828, 5299, 575, 5135, 8823, 7734, 5834, 1267, 5854, 1091, 1508, 18431, 9797, 6933, 1114, 8947, 5827, 8173, 7008, 2]
+// Dependencies: [32, 19, 17, 1071, 5146, 21, 5828, 5299, 575, 5135, 8823, 7734, 5834, 1267, 5854, 1091, 1508, 18434, 9797, 6933, 1114, 8947, 5827, 8173, 7008, 2]
 // Exports: TwelveDaysHomeNagbar, TwelveDaysIndexNotice
 
-// Module 18430 (TwelveDaysNotice)
+// Module 18433 (TwelveDaysNotice)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import dismissible_content from "dismissible_content" /* 5135 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5148 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5146 */;
 import TextVariants from "TextVariants" /* 5828 */;
 import useTrackImpression from "useTrackImpression" /* 5834 */;
 import LinearGradientDefault from "LinearGradient" /* 5854 */;

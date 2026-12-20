@@ -1,10 +1,10 @@
-// Module ID: 19248
-// Function ID: 19249
+// Module ID: 19251
+// Function ID: 19252
 // Name: ICYMIJoinGuildsScreen
-// Dependencies: [5, 32, 19, 17, 5300, 5163, 19247, 1071, 21, 19218, 575, 6775, 10880, 1661, 5853, 7493, 504, 1418, 8915, 6023, 6933, 5827, 5841, 7750, 1114, 1636, 16683, 9071, 6018, 5875, 19233, 7694, 2]
+// Dependencies: [5, 32, 19, 17, 5300, 5163, 19250, 1071, 21, 19221, 575, 6775, 10880, 1661, 5853, 7493, 504, 1418, 8915, 6023, 6933, 5827, 5841, 7750, 1114, 1636, 16686, 9071, 6018, 5875, 19236, 7694, 2]
 // Exports: default
 
-// Module 19248 (ICYMIJoinGuildsScreen)
+// Module 19251 (ICYMIJoinGuildsScreen)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
@@ -12,17 +12,17 @@ import GuildIcon from "GuildIcon" /* 6775 */;
 import ClipViewDefault from "ClipView" /* 8915 */;
 import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9071 */;
 import ServerIcon2 from "ServerIcon" /* 10880 */;
-import ICYMIAnalytics2 from "ICYMIAnalytics" /* 16683 */;
-import ICYMIInfoModalTypes from "ICYMIInfoModalTypes" /* 19233 */;
+import ICYMIAnalytics2 from "ICYMIAnalytics" /* 16686 */;
+import ICYMIInfoModalTypes from "ICYMIInfoModalTypes" /* 19236 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5300 */;
 import GuildStore from "GuildStore" /* 5163 */;
-import ICYMIPopularGuildsStore from "ICYMIPopularGuildsStore" /* 19247 */;
+import ICYMIPopularGuildsStore from "ICYMIPopularGuildsStore" /* 19250 */;
 import Fragment from "Fragment" /* 21 */;
-import createICYMIStyles from "createICYMIStyles" /* 19218 */;
+import createICYMIStyles from "createICYMIStyles" /* 19221 */;
 import size_mod from "module_2" /* 2 */;
 
 const GuildIconDefault = GuildIcon;
@@ -388,7 +388,7 @@ export default function ICYMIJoinGuildsScreen() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -473,7 +473,7 @@ export default function ICYMIJoinGuildsScreen() {
           const obj20 = stateFromStoresArray1(stateFromStores[29]);
           obj20.popWithKey(stateFromStoresArray(stateFromStores[30]).ICYMI_INFO_MODAL_KEY);
           stateFromStores = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp33) {
         stateFromStores = 3;

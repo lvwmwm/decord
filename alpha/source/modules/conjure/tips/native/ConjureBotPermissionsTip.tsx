@@ -1,12 +1,12 @@
-// Module ID: 19523
-// Function ID: 19524
+// Module ID: 19525
+// Function ID: 19526
 // Name: ConjureBotPermissionsTip
-// Dependencies: [5, 19, 21, 7887, 19524, 6018, 1114, 4434, 19525, 19526, 11173, 19514, 2]
+// Dependencies: [5, 19, 21, 7887, 19526, 6018, 1114, 4434, 19527, 19528, 11173, 19516, 2]
 
-// Module 19523 (ConjureBotPermissionsTip)
+// Module 19525 (ConjureBotPermissionsTip)
 import Fragment from "Fragment" /* 21 */;
-import conjureBotPermissionsTip from "conjureBotPermissionsTip" /* 19514 */;
-import askConjureToRemoveBotPermissionsDefault from "askConjureToRemoveBotPermissions" /* 19525 */;
+import conjureBotPermissionsTip from "conjureBotPermissionsTip" /* 19516 */;
+import askConjureToRemoveBotPermissionsDefault from "askConjureToRemoveBotPermissions" /* 19527 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -49,7 +49,7 @@ function BotPermissionsHint(allowableBotPermissions) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -100,7 +100,7 @@ function BotPermissionsHint(allowableBotPermissions) {
               ref.current = false;
             }
             c4 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           } catch (tmp28) {
             closure_2 = tmp28;
             if (0 === ref) {

@@ -1,17 +1,17 @@
-// Module ID: 19014
-// Function ID: 19015
+// Module ID: 19017
+// Function ID: 19018
 // Name: GuildsBarCreateJoinButton
-// Dependencies: [5, 19, 17, 5669, 1071, 1393, 21, 5299, 11484, 2127, 13986, 7790, 10074, 7761, 18957, 504, 18972, 15578, 1114, 19015, 12265, 575, 2]
+// Dependencies: [5, 19, 17, 5669, 1071, 1393, 21, 5299, 11484, 2127, 13987, 7790, 10074, 7761, 18960, 504, 18975, 15581, 1114, 19018, 12267, 575, 2]
 
-// Module 19014 (GuildsBarCreateJoinButton)
+// Module 19017 (GuildsBarCreateJoinButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import PremiumConstants from "PremiumConstants" /* 1393 */;
-import CirclePlusIcon2 from "CirclePlusIcon" /* 12265 */;
-import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 18957 */;
+import CirclePlusIcon2 from "CirclePlusIcon" /* 12267 */;
+import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 18960 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5669 */;
@@ -44,7 +44,7 @@ let obj = function _handleCreateJoinGuildPress() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -106,7 +106,7 @@ let obj = function _handleCreateJoinGuildPress() {
             closure_1.openCreateGuildModal();
           }
           c3 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp27) {
         c3 = 3;

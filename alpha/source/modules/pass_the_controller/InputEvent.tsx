@@ -1,9 +1,9 @@
-// Module ID: 15879
-// Function ID: 15880
+// Module ID: 15882
+// Function ID: 15883
 // Name: InputEvent
 // Dependencies: [2]
 
-// Module 15879 (InputEvent)
+// Module 15882 (InputEvent)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/pass_the_controller/InputEvent.tsx");

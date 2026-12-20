@@ -1,10 +1,10 @@
-// Module ID: 13183
-// Function ID: 13184
+// Module ID: 13184
+// Function ID: 13185
 // Name: useIsCheckpointWide
 // Dependencies: [1502, 2]
 // Exports: default
 
-// Module 13183 (useIsCheckpointWide)
+// Module 13184 (useIsCheckpointWide)
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
 import size_mod from "module_2" /* 2 */;
 

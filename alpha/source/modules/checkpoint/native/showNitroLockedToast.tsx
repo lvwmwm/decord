@@ -1,10 +1,10 @@
-// Module ID: 13193
-// Function ID: 13194
+// Module ID: 13194
+// Function ID: 13195
 // Name: showNitroLockedToast
 // Dependencies: [6608, 6017, 2]
 // Exports: default
 
-// Module 13193 (showNitroLockedToast)
+// Module 13194 (showNitroLockedToast)
 import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6608 */;
 import size from "module_2" /* 2 */;
 

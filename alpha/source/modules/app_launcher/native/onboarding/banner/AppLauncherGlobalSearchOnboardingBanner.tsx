@@ -1,15 +1,15 @@
-// Module ID: 13408
-// Function ID: 13409
+// Module ID: 13409
+// Function ID: 13410
 // Name: AppLauncherGlobalSearchOnboardingBanner
-// Dependencies: [19, 17, 1507, 5148, 21, 5299, 575, 6898, 11824, 1114, 2]
+// Dependencies: [19, 17, 1507, 5146, 21, 5299, 575, 6898, 11824, 1114, 2]
 // Exports: default
 
-// Module 13408 (AppLauncherGlobalSearchOnboardingBanner)
+// Module 13409 (AppLauncherGlobalSearchOnboardingBanner)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1507 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5148 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5146 */;
 import AppsIcon2 from "AppsIcon" /* 6898 */;
 import react from "react" /* 19 */;
 import createStyles_mod from "createStyles" /* 5299 */;

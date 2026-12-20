@@ -1,10 +1,10 @@
-// Module ID: 18983
-// Function ID: 18984
+// Module ID: 18986
+// Function ID: 18987
 // Name: StreamingSubtitle
 // Dependencies: [19, 21, 5827, 1114, 5923, 2]
 // Exports: default
 
-// Module 18983 (StreamingSubtitle)
+// Module 18986 (StreamingSubtitle)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
 import Text_Text from "Text/Text" /* 5827 */;

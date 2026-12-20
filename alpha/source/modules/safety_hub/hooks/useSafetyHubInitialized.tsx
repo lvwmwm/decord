@@ -1,10 +1,10 @@
-// Module ID: 12900
-// Function ID: 12901
+// Module ID: 12901
+// Function ID: 12902
 // Name: useSafetyHubInitialized
 // Dependencies: [8139, 504, 2]
 // Exports: useSafetyHubInitialized
 
-// Module 12900 (useSafetyHubInitialized)
+// Module 12901 (useSafetyHubInitialized)
 import get_initialized from "get initialized" /* 504 */;
 import SafetyHubStore from "SafetyHubStore" /* 8139 */;
 import size from "module_2" /* 2 */;

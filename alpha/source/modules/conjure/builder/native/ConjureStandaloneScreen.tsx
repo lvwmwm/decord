@@ -1,10 +1,10 @@
-// Module ID: 19361
-// Function ID: 19362
+// Module ID: 19364
+// Function ID: 19365
 // Name: ConjureStandaloneScreen
-// Dependencies: [32, 19, 17, 5212, 5163, 5231, 5453, 1071, 21, 5299, 575, 9168, 504, 5456, 19362, 1508, 19370, 19363, 12324, 19375, 5692, 9807, 7884, 6952, 1114, 4434, 19696, 19722, 19731, 19732, 19436, 7436, 2]
+// Dependencies: [32, 19, 17, 5212, 5163, 5231, 5453, 1071, 21, 5299, 575, 9168, 504, 5456, 19365, 1508, 19374, 19367, 12326, 19379, 5692, 9807, 7884, 6952, 1114, 4434, 19698, 19724, 19733, 19734, 19438, 7436, 2]
 // Exports: default
 
-// Module 19361 (ConjureStandaloneScreen)
+// Module 19364 (ConjureStandaloneScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -14,10 +14,10 @@ import ConjureActivity from "ConjureActivity" /* 5456 */;
 import NavigatorHeader2 from "NavigatorHeader" /* 6952 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7884 */;
 import PressableNavigatorBackIcon from "PressableNavigatorBackIcon" /* 9168 */;
-import ConjureChatSceneDefault from "ConjureChatScene" /* 19362 */;
-import conjureStandaloneScenes from "conjureStandaloneScenes" /* 19370 */;
-import ConjureAddToServerSceneDefault from "ConjureAddToServerScene" /* 19731 */;
-import ConjureDebugSceneDefault from "ConjureDebugScene" /* 19732 */;
+import ConjureChatSceneDefault from "ConjureChatScene" /* 19365 */;
+import conjureStandaloneScenes from "conjureStandaloneScenes" /* 19374 */;
+import ConjureAddToServerSceneDefault from "ConjureAddToServerScene" /* 19733 */;
+import ConjureDebugSceneDefault from "ConjureDebugScene" /* 19734 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5212 */;
@@ -60,7 +60,7 @@ function GlobalChatScene(projectId) {
     }
     return result;
   }, items1);
-  return closure_11(fallbackGuildId(19362), { guildId, projectId, entryPoint, onExit });
+  return closure_11(fallbackGuildId(19365), { guildId, projectId, entryPoint, onExit });
 }
 function RoutedProjectOpener(request) {
   request = request.request;
@@ -255,10 +255,10 @@ export default function ConjureStandaloneScreen(guildId) {
       const children = [tmp4, ];
       if (closure_5) {
         const obj2 = { focusRequest };
-        tmp9Result = tmp9(tmp10(19696), obj2);
+        tmp9Result = tmp9(tmp10(19698), obj2);
       } else {
         const obj3 = { guildId };
-        tmp9Result = tmp9(tmp10(19722), obj3);
+        tmp9Result = tmp9(tmp10(19724), obj3);
       }
       children[1] = tmp9Result;
       return tmp(tmp2, { children });

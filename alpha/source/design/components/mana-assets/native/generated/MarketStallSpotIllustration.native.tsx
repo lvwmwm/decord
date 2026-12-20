@@ -1,14 +1,14 @@
-// Module ID: 21145
-// Function ID: 21146
+// Module ID: 21147
+// Function ID: 21148
 // Name: MarketStallSpotIllustration
-// Dependencies: [19, 21, 21146, 21147, 21148, 7024, 6023, 2]
+// Dependencies: [19, 21, 21148, 21149, 21150, 7024, 6023, 2]
 
-// Module 21145 (MarketStallSpotIllustration)
+// Module 21147 (MarketStallSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
 import react_native from "react-native" /* 7024 */;
-import _modDef21146 from "module_21146" /* 21146 */;
-import _modDef21147 from "module_21147" /* 21147 */;
 import _modDef21148 from "module_21148" /* 21148 */;
+import _modDef21149 from "module_21149" /* 21149 */;
+import _modDef21150 from "module_21150" /* 21150 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -41,13 +41,13 @@ class MarketStallSpotIllustration {
 }
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef21146 };
+let obj2 = { uri: _modDef21148 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef21147 };
+let obj3 = { uri: _modDef21149 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef21148 };
+obj[3] = { uri: _modDef21150 };
 MarketStallSpotIllustration.asset = { kind: "illustration", width: 288, height: 192 };
-({ uri: _modDef21148 });
+({ uri: _modDef21150 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/MarketStallSpotIllustration.native.tsx");
 

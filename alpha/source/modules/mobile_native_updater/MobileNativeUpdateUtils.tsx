@@ -1,10 +1,10 @@
-// Module ID: 15693
-// Function ID: 15694
+// Module ID: 15696
+// Function ID: 15697
 // Name: MobileNativeUpdateUtils
 // Dependencies: [5, 6052, 3, 1288, 6015, 1382, 1091, 2]
 // Exports: checkForNewerBuild, openBuildInstaller
 
-// Module 15693 (MobileNativeUpdateUtils)
+// Module 15696 (MobileNativeUpdateUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
@@ -30,7 +30,7 @@ let obj = function _checkForNewerBuild() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

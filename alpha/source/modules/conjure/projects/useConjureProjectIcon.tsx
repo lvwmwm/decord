@@ -41,7 +41,7 @@ export default function useConjureProjectIcon(preview_application_id, size) {
   const merged = Object.assign(obj5);
   return obj4;
 };
-export function conjureProjectIconMetrics(size) {
-  const obj = { glyphSize: Math.round(0.6 * size), radius: size / 4 };
+export function conjureProjectIconMetrics(PROJECT_TITLE_ICON_SIZE) {
+  const obj = { glyphSize: Math.round(0.6 * PROJECT_TITLE_ICON_SIZE), radius: PROJECT_TITLE_ICON_SIZE / 4 };
   return obj;
 }

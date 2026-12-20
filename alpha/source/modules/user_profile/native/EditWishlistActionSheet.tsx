@@ -1,10 +1,10 @@
-// Module ID: 16281
-// Function ID: 16282
+// Module ID: 16284
+// Function ID: 16285
 // Name: EditWishlistActionSheet
-// Dependencies: [5, 32, 19, 17, 5300, 8870, 8871, 1391, 7925, 8863, 7721, 21, 5299, 575, 1661, 5853, 1114, 504, 1636, 7734, 7761, 16100, 16251, 16184, 8877, 8978, 5308, 6018, 14187, 7091, 6928, 8173, 8859, 5827, 15267, 13883, 7063, 7015, 7779, 6043, 2]
+// Dependencies: [5, 32, 19, 17, 5300, 8870, 8871, 1391, 7925, 8863, 7721, 21, 5299, 575, 1661, 5853, 1114, 504, 1636, 7734, 7761, 16103, 16254, 16187, 8877, 8978, 5308, 6018, 14188, 7091, 6928, 8173, 8859, 5827, 15270, 13884, 7063, 7015, 7779, 6043, 2]
 // Exports: default
 
-// Module 16281 (EditWishlistActionSheet)
+// Module 16284 (EditWishlistActionSheet)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
 import _mod1661 from "module_1661" /* 1661 */;
@@ -16,9 +16,9 @@ import Constants from "Constants" /* 8863 */;
 import WishlistRecord from "WishlistRecord" /* 8871 */;
 import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8877 */;
 import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8978 */;
-import WishlistItemCardDefault from "WishlistItemCard" /* 14187 */;
-import WishlistUtils from "WishlistUtils" /* 16184 */;
-import WishlistVisibility2 from "WishlistVisibility" /* 16251 */;
+import WishlistItemCardDefault from "WishlistItemCard" /* 14188 */;
+import WishlistUtils from "WishlistUtils" /* 16187 */;
+import WishlistVisibility2 from "WishlistVisibility" /* 16254 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -253,7 +253,7 @@ export default function EditWishlistActionSheet(wishlistId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -303,7 +303,7 @@ export default function EditWishlistActionSheet(wishlistId) {
             c3 = 0;
           }
           c4 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp26) {
         if (0 === c3) {

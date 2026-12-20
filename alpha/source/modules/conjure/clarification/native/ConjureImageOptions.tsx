@@ -1,17 +1,17 @@
-// Module ID: 19653
-// Function ID: 19654
+// Module ID: 19655
+// Function ID: 19656
 // Name: ConjureImageOptions
-// Dependencies: [5, 32, 19, 17, 21, 5299, 575, 11028, 6873, 5827, 1114, 4434, 6023, 5333, 6926, 6943, 7017, 19651, 8173, 6043, 11129, 8950, 11024, 8987, 19654, 5841, 10987, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5299, 575, 11028, 6873, 5827, 1114, 4434, 6023, 5333, 6926, 6943, 7017, 19653, 8173, 6043, 11129, 8950, 11024, 8987, 19656, 5841, 10987, 2]
 // Exports: default
 
-// Module 19653 (ConjureImageOptions)
+// Module 19655 (ConjureImageOptions)
 import nativeDefault from "native" /* 575 */;
 import _modDef4434 from "module_4434" /* 4434 */;
 import react_native from "react-native" /* 5333 */;
 import FastImageDefault from "FastImage" /* 6023 */;
 import openMediaModal from "openMediaModal" /* 8987 */;
 import useConjureAttachmentImage from "useConjureAttachmentImage" /* 11028 */;
-import ConjureImageOptions2 from "ConjureImageOptions" /* 19651 */;
+import ConjureImageOptions2 from "ConjureImageOptions" /* 19653 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -498,7 +498,7 @@ export default function ConjureImageOptions(projectId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -538,7 +538,7 @@ export default function ConjureImageOptions(projectId) {
             onUpload(obj.uploadConjurePickedFile(closure_129_0, closure_1));
           }
           c3 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp15) {
         c3 = 3;

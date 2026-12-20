@@ -1,7 +1,0 @@
-// Module ID: 16625
-// Function ID: 16626
-// Dependencies: []
-
-// Module 16625
-
-export default {};

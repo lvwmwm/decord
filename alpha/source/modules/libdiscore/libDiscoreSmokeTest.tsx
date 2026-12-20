@@ -1,10 +1,10 @@
-// Module ID: 21359
-// Function ID: 21360
+// Module ID: 21361
+// Function ID: 21362
 // Name: libDiscoreSmokeTest
 // Dependencies: [5, 1071, 3, 1372, 1368, 5175, 1259, 2]
 // Exports: default, formatErrorMessage, libDiscoreSmokeTest
 
-// Module 21359 (libDiscoreSmokeTest)
+// Module 21361 (libDiscoreSmokeTest)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -31,7 +31,7 @@ let obj = function _libDiscoreSmokeTest() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -81,7 +81,7 @@ let obj = function _libDiscoreSmokeTest() {
           c6 = true;
         }
         c5 = 3;
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       } catch (tmp23) {
         closure_2 = tmp23;
         if (0 === c3) {

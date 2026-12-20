@@ -1,13 +1,13 @@
-// Module ID: 12509
-// Function ID: 12510
+// Module ID: 12511
+// Function ID: 12512
 // Name: GameOrganizationInvitePickerRow
-// Dependencies: [19, 10872, 5939, 21, 12510, 5818, 575, 6924, 12511, 5826, 6881, 5827, 1114, 2706, 10874, 2]
+// Dependencies: [19, 10872, 5939, 21, 12512, 5818, 575, 6924, 12513, 5826, 6881, 5827, 1114, 2706, 10874, 2]
 
-// Module 12509 (GameOrganizationInvitePickerRow)
+// Module 12511 (GameOrganizationInvitePickerRow)
 import useToken from "useToken" /* 5818 */;
 import Constants from "Constants" /* 5939 */;
 import InstantInviteSendStateStore from "InstantInviteSendStateStore" /* 10872 */;
-import getGameOrganizationInviteSendStateKey from "getGameOrganizationInviteSendStateKey" /* 12510 */;
+import getGameOrganizationInviteSendStateKey from "getGameOrganizationInviteSendStateKey" /* 12512 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -20,7 +20,7 @@ let tmp;
 const nativeDefault = tmp(575);
 const _modDef2706 = tmp(2706);
 const InviteButtonDefault = tmp(10874);
-const GameOrganizationIconDefault = tmp(12511);
+const GameOrganizationIconDefault = tmp(12513);
 let closure_4 = InstantInviteSendStateStore.useInstantInviteSendStates;
 const InviteSendStates = Constants.InviteSendStates;
 ({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);

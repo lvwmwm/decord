@@ -1,22 +1,22 @@
-// Module ID: 18944
-// Function ID: 18945
+// Module ID: 18947
+// Function ID: 18948
 // Name: HomePanelContent
-// Dependencies: [19, 17, 18625, 1071, 18945, 21, 5299, 18631, 18946, 1502, 1661, 13374, 10701, 18634, 9184, 5818, 575, 1362, 5820, 19025, 2]
+// Dependencies: [19, 17, 18628, 1071, 18948, 21, 5299, 18634, 18949, 1502, 1661, 13375, 10701, 18637, 9184, 5818, 575, 1362, 5820, 19028, 2]
 
-// Module 18944 (HomePanelContent)
+// Module 18947 (HomePanelContent)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1362 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
 import _mod1661 from "module_1661" /* 1661 */;
 import ThemedGradientDefault from "ThemedGradient" /* 10701 */;
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 13374 */;
-import useHomeDrawerGesture from "useHomeDrawerGesture" /* 18631 */;
-import GuildsBarConstants from "GuildsBarConstants" /* 18945 */;
-import GuildsBarDefault from "GuildsBar" /* 18946 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 13375 */;
+import useHomeDrawerGesture from "useHomeDrawerGesture" /* 18634 */;
+import GuildsBarConstants from "GuildsBarConstants" /* 18948 */;
+import GuildsBarDefault from "GuildsBar" /* 18949 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
-import HomeDrawerStore from "HomeDrawerStore" /* 18625 */;
+import HomeDrawerStore from "HomeDrawerStore" /* 18628 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
@@ -104,13 +104,13 @@ function HomeDrawerPanelContent() {
   let tmp = GUILD_LIST_WIDTH;
   let tmp2 = closure_11();
   const tmp3 = ref;
-  let obj = ref(18634);
+  let obj = ref(18637);
   const drawerOpen = obj.useDrawerOpen();
-  let obj2 = ref(18631);
+  let obj2 = ref(18634);
   let obj3 = react;
   const doesLandOnHomeDrawer = obj2.useDoesLandOnHomeDrawer();
   ref = react.useRef(null);
-  const obj4 = ref(18631);
+  const obj4 = ref(18634);
   const homeDrawerState = obj4.useHomeDrawerState();
   const panelTranslateX = homeDrawerState.panelTranslateX;
   const guildsBarDrawerStyle = homeDrawerState.guildsBarDrawerStyle;
@@ -177,7 +177,7 @@ function HomeDrawerPanelContent() {
   tmp3(1661);
   items3[1] = tmp3(1661).interpolate;
   items3[2] = panelTranslateX;
-  items3[3] = tmp3(18631).INITIAL_OPEN_WIDTH;
+  items3[3] = tmp3(18634).INITIAL_OPEN_WIDTH;
   items3[4] = CLAMP;
   items3[5] = isClientThemeOrCustomThemeActive;
   items3[6] = tmp3(1661).interpolateColor;
@@ -238,7 +238,7 @@ function HomeDrawerPanelContent() {
   items7[1] = closure_9(View3, obj10);
   let tmp36Result2 = null;
   if (doesLandOnHomeDrawer) {
-    tmp36Result2 = tmp36(tmp11(19025), {});
+    tmp36Result2 = tmp36(tmp11(19028), {});
   }
   items7[2] = tmp36Result2;
   return closure_9(View, obj8);

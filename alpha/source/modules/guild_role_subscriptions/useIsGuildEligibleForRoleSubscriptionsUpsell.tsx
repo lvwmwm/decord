@@ -1,10 +1,10 @@
-// Module ID: 18864
-// Function ID: 18865
+// Module ID: 18867
+// Function ID: 18868
 // Name: useIsGuildEligibleForRoleSubscriptionsUpsell
 // Dependencies: [5169, 5163, 1391, 1071, 504, 7817, 2]
 // Exports: default
 
-// Module 18864 (useIsGuildEligibleForRoleSubscriptionsUpsell)
+// Module 18867 (useIsGuildEligibleForRoleSubscriptionsUpsell)
 import Constants from "Constants" /* 1071 */;
 import GuildRecord from "GuildRecord" /* 5169 */;
 import GuildStore from "GuildStore" /* 5163 */;

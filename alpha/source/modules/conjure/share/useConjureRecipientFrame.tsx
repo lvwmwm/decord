@@ -1,10 +1,10 @@
-// Module ID: 12671
-// Function ID: 12672
+// Module ID: 12672
+// Function ID: 12673
 // Name: useConjureRecipientFrame
-// Dependencies: [5, 32, 19, 5480, 5481, 12672, 5482, 504, 9992, 1288, 7923, 2]
+// Dependencies: [5, 32, 19, 5480, 5481, 12673, 5482, 504, 9992, 1288, 7923, 2]
 // Exports: default
 
-// Module 12671 (useConjureRecipientFrame)
+// Module 12672 (useConjureRecipientFrame)
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5482 */;
 import leaveFrame from "leaveFrame" /* 7923 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -128,7 +128,7 @@ export default function useConjureRecipientFrame(channelId) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else {
           let c4;
@@ -175,7 +175,7 @@ export default function useConjureRecipientFrame(channelId) {
                 const tmp14 = closure_130_0;
                 if (tmp14) {
                   applicationId = 3;
-                  return { value: "JSON", done: "+95" };
+                  return { value: "JSON", done: null };
                 } else {
                   const tmp15 = closure_1_14;
                   if (!tmp15) {
@@ -206,7 +206,7 @@ export default function useConjureRecipientFrame(channelId) {
                 c4 = 0;
               }
               applicationId = 3;
-              return { value: "JSON", done: "+95" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp37) {
             if (0 === c4) {

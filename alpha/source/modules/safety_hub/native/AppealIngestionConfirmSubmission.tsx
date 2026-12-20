@@ -1,18 +1,18 @@
-// Module ID: 12894
-// Function ID: 12895
+// Module ID: 12895
+// Function ID: 12896
 // Name: AppealIngestionConfirmSubmission
-// Dependencies: [19, 17, 8139, 21, 5299, 504, 12877, 1114, 12882, 12895, 8112, 5827, 5736, 12893, 2127, 572, 12885, 12890, 2]
+// Dependencies: [19, 17, 8139, 21, 5299, 504, 12878, 1114, 12883, 12896, 8112, 5827, 5736, 12894, 2127, 572, 12886, 12891, 2]
 // Exports: default
 
-// Module 12894 (AppealIngestionConfirmSubmission)
+// Module 12895 (AppealIngestionConfirmSubmission)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import intl5 from "intl" /* 1114 */;
 import SafetyHubUtils from "SafetyHubUtils" /* 8112 */;
-import useSafetyHubClassifications from "useSafetyHubClassifications" /* 12877 */;
-import AppealIngestionModal from "AppealIngestionModal" /* 12882 */;
-import AppealIngestionPolicySummaryDefault from "AppealIngestionPolicySummary" /* 12890 */;
-import AppealIngestionBreadcrumbsDefault from "AppealIngestionBreadcrumbs" /* 12895 */;
+import useSafetyHubClassifications from "useSafetyHubClassifications" /* 12878 */;
+import AppealIngestionModal from "AppealIngestionModal" /* 12883 */;
+import AppealIngestionPolicySummaryDefault from "AppealIngestionPolicySummary" /* 12891 */;
+import AppealIngestionBreadcrumbsDefault from "AppealIngestionBreadcrumbs" /* 12896 */;
 import react from "react" /* 19 */;
 import SafetyHubStore from "SafetyHubStore" /* 8139 */;
 import Fragment from "Fragment" /* 21 */;
@@ -58,7 +58,7 @@ export default function AppealIngestionConfirmSubmission(isDsaEligible) {
   const stringResult = intl.string(intl5.t["C5q+pW"]);
   const intl2 = tmp2(1114).intl;
   const stringResult1 = intl2.string(intl5.t["G2g/g5"]);
-  const AppealIngestionModalScreen = tmp2(12882).AppealIngestionModalScreen;
+  const AppealIngestionModalScreen = tmp2(12883).AppealIngestionModalScreen;
   const items3 = [hasOwnProperty(AppealIngestionModal.AppealIngestionModalHeader, { headerText: stringResult, subHeaderText: stringResult1 }), ];
   const obj5 = { style: tmp.container, children: items5 };
   const obj6 = { reasons: items4.filter((item) => item.length > 0) };
@@ -107,7 +107,7 @@ export default function AppealIngestionConfirmSubmission(isDsaEligible) {
   let tmp10Result = flagged_content.length > 0;
   if (tmp10Result) {
     const obj8 = { flaggedContent: flagged_content };
-    tmp10Result = tmp10(tmp12(12885), obj8);
+    tmp10Result = tmp10(tmp12(12886), obj8);
   }
   const obj9 = { children: items3 };
   items5[2] = tmp10Result;

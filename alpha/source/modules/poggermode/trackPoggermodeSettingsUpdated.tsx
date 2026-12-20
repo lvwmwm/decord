@@ -1,12 +1,12 @@
-// Module ID: 15526
-// Function ID: 15527
+// Module ID: 15529
+// Function ID: 15530
 // Name: trackPoggermodeSettingsUpdated
-// Dependencies: [15513, 1071, 12, 1259, 2]
+// Dependencies: [15516, 1071, 12, 1259, 2]
 
-// Module 15526 (trackPoggermodeSettingsUpdated)
+// Module 15529 (trackPoggermodeSettingsUpdated)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import PoggermodeConstants from "PoggermodeConstants" /* 15513 */;
+import PoggermodeConstants from "PoggermodeConstants" /* 15516 */;
 import module_12 from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
 
@@ -47,12 +47,12 @@ const throttleResult = module_12.throttle((arg0) => {
   let screenshakeEnabled;
   let screenshakeEnabledLocations;
   let shakeIntensity;
-  const f111334 = (item) => {
+  const f111363 = (item) => {
     let tmp;
     [, tmp] = item;
     return tmp;
   };
-  const f111335 = (item) => {
+  const f111364 = (item) => {
     let tmp;
     [tmp] = item;
     return closure_0(Number.parseInt(tmp));
@@ -61,12 +61,12 @@ const throttleResult = module_12.throttle((arg0) => {
   const tmp = AnalyticsUtilsDefault;
   const track = tmp.track;
   const POGGERMODE_SETTINGS_UPDATED = AnalyticEvents.POGGERMODE_SETTINGS_UPDATED;
-  const obj = { enabled, combos_enabled: combosEnabled, combos_required_count: combosRequiredCount, screenshake_enabled: screenshakeEnabled, shake_intensity: shakeIntensity, screenshake_enabled_locations: found.map(f111335), confetti_enabled: confettiEnabled, confetti_size: confettiSize, confetti_count: confettiCount, confetti_enabled_locations: found1.map(f111335) };
+  const obj = { enabled, combos_enabled: combosEnabled, combos_required_count: combosRequiredCount, screenshake_enabled: screenshakeEnabled, shake_intensity: shakeIntensity, screenshake_enabled_locations: found.map(f111364), confetti_enabled: confettiEnabled, confetti_size: confettiSize, confetti_count: confettiCount, confetti_enabled_locations: found1.map(f111364) };
   const entries = Object.entries(screenshakeEnabledLocations);
-  found = entries.filter(f111334);
+  found = entries.filter(f111363);
   let closure_0 = getConfettiLocationName;
   const entries1 = Object.entries(confettiEnabledLocations);
-  found1 = entries1.filter(f111334);
+  found1 = entries1.filter(f111363);
   track(POGGERMODE_SETTINGS_UPDATED, obj);
 }, 5000);
 const result = size.fileFinishedImporting("modules/poggermode/trackPoggermodeSettingsUpdated.tsx");

@@ -1,15 +1,15 @@
-// Module ID: 14005
-// Function ID: 14006
+// Module ID: 14006
+// Function ID: 14007
 // Name: BookIllocon
-// Dependencies: [19, 21, 14006, 14007, 14008, 7024, 6023, 2]
+// Dependencies: [19, 21, 14007, 14008, 14009, 7024, 6023, 2]
 
-// Module 14005 (BookIllocon)
+// Module 14006 (BookIllocon)
 import Fragment from "Fragment" /* 21 */;
 import FastImageDefault from "FastImage" /* 6023 */;
 import react_native from "react-native" /* 7024 */;
-import _modDef14006 from "module_14006" /* 14006 */;
 import _modDef14007 from "module_14007" /* 14007 */;
 import _modDef14008 from "module_14008" /* 14008 */;
+import _modDef14009 from "module_14009" /* 14009 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -38,13 +38,13 @@ class BookIllocon {
 }
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef14006 };
+let obj2 = { uri: _modDef14007 };
 obj[1] = obj2;
-obj[2] = { uri: _modDef14007 };
-({ uri: _modDef14007 });
-obj[3] = { uri: _modDef14008 };
-BookIllocon.asset = { kind: "illocon", width: 64, height: 64 };
+obj[2] = { uri: _modDef14008 };
 ({ uri: _modDef14008 });
+obj[3] = { uri: _modDef14009 };
+BookIllocon.asset = { kind: "illocon", width: 64, height: 64 };
+({ uri: _modDef14009 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/BookIllocon.native.tsx");
 

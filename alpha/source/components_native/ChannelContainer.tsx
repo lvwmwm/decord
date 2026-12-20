@@ -1,7 +1,7 @@
 // Module ID: 11199
 // Function ID: 11200
 // Name: ChannelContainer
-// Dependencies: [19, 17, 5232, 5151, 5203, 1071, 5148, 21, 5299, 5448, 11200, 504, 10042, 5968, 7830, 5135, 11919, 11920, 11940, 2]
+// Dependencies: [19, 17, 5232, 5151, 5203, 1071, 5146, 21, 5299, 5448, 11200, 504, 10042, 5968, 7830, 5135, 11919, 11920, 11940, 2]
 // Exports: ChannelContainer
 
 // Module 11199 (ChannelContainer)
@@ -9,7 +9,7 @@ import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import dismissible_content from "dismissible_content" /* 5135 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5148 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5146 */;
 import useChatLayoutDefault from "useChatLayout" /* 5448 */;
 import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7830 */;
 import react_mod from "react" /* 19 */;

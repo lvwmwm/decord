@@ -1,9 +1,9 @@
-// Module ID: 12523
-// Function ID: 12524
+// Module ID: 12525
+// Function ID: 12526
 // Name: GameOrganizationInviteSendActionCreators
-// Dependencies: [5, 1071, 5304, 5674, 1267, 5162, 5981, 8091, 6130, 12524, 2]
+// Dependencies: [5, 1071, 5304, 5674, 1267, 5162, 5981, 8091, 6130, 12526, 2]
 
-// Module 12523 (GameOrganizationInviteSendActionCreators)
+// Module 12525 (GameOrganizationInviteSendActionCreators)
 import Constants from "Constants" /* 1071 */;
 import MessageConstants from "MessageConstants" /* 5304 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -33,7 +33,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -130,7 +130,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -180,7 +180,7 @@ let obj = {
             return obj;
           } else {
             c3 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp8) {
           c3 = 3;

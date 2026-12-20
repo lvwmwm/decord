@@ -1,9 +1,9 @@
-// Module ID: 19906
-// Function ID: 19907
+// Module ID: 19908
+// Function ID: 19909
 // Name: SmartSearchEmptyScreen
-// Dependencies: [19, 17, 21, 5299, 575, 7420, 5308, 1114, 19865, 5827, 4658, 2]
+// Dependencies: [19, 17, 21, 5299, 575, 7420, 5308, 1114, 19867, 5827, 4658, 2]
 
-// Module 19906 (SmartSearchEmptyScreen)
+// Module 19908 (SmartSearchEmptyScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
@@ -11,7 +11,7 @@ import _modDef4658 from "module_4658" /* 4658 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5308 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7420 */;
-import SuggestedSearchListDefault from "SuggestedSearchList" /* 19865 */;
+import SuggestedSearchListDefault from "SuggestedSearchList" /* 19867 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5299 */;

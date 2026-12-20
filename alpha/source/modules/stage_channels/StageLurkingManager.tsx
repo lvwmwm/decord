@@ -1,12 +1,12 @@
-// Module ID: 15370
-// Function ID: 15371
+// Module ID: 15373
+// Function ID: 15374
 // Name: StageLurkingManager
-// Dependencies: [5151, 5669, 2129, 572, 15369, 1258, 2]
+// Dependencies: [5151, 5669, 2129, 572, 15372, 1258, 2]
 
-// Module 15370 (StageLurkingManager)
+// Module 15373 (StageLurkingManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import LurkerActionCreators from "LurkerActionCreators" /* 15369 */;
+import LurkerActionCreators from "LurkerActionCreators" /* 15372 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5669 */;
 import LifecycleManager from "LifecycleManager" /* 2129 */;

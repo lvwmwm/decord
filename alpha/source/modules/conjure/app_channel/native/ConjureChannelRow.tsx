@@ -1,10 +1,10 @@
-// Module ID: 18820
-// Function ID: 18821
+// Module ID: 18823
+// Function ID: 18824
 // Name: ConjureChannelRow
-// Dependencies: [19, 17, 1071, 5157, 5864, 21, 5299, 575, 1100, 18821, 13627, 1114, 4434, 10984, 18822, 2]
+// Dependencies: [19, 17, 1071, 5157, 5864, 21, 5299, 575, 1100, 18824, 13628, 1114, 4434, 10984, 18825, 2]
 // Exports: default
 
-// Module 18820 (ConjureChannelRow)
+// Module 18823 (ConjureChannelRow)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -13,8 +13,8 @@ import router_utils from "router_utils" /* 1100 */;
 import _modDef4434 from "module_4434" /* 4434 */;
 import ChannelConstants from "ChannelConstants" /* 5157 */;
 import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5864 */;
-import BaseChannelItemDefault from "BaseChannelItem" /* 13627 */;
-import useConjureGuildUnreadSummaryDefault from "useConjureGuildUnreadSummary" /* 18821 */;
+import BaseChannelItemDefault from "BaseChannelItem" /* 13628 */;
+import useConjureGuildUnreadSummaryDefault from "useConjureGuildUnreadSummary" /* 18824 */;
 import react from "react" /* 19 */;
 import createStyles_mod from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
@@ -52,10 +52,10 @@ export default function ConjureChannelRow(selected) {
   ({ hasUnread, badgeCount } = useConjureGuildUnreadSummaryDefault(id));
   useConjureGuildUnreadSummaryDefault(id);
   if (true === selected) {
-    DEFAULT = id(13627).ChannelModes.SELECTED;
+    DEFAULT = id(13628).ChannelModes.SELECTED;
     tmp7 = id;
   } else {
-    const ChannelModes = id(13627).ChannelModes;
+    const ChannelModes = id(13628).ChannelModes;
     if (hasUnread) {
       DEFAULT = ChannelModes.UNREAD_IMPORTANT;
       tmp7 = tmp6;
@@ -67,10 +67,10 @@ export default function ConjureChannelRow(selected) {
   BaseChannelItemDefault;
   const intl = tmp7(1114).intl;
   ({ name: intl2.string(_modDef4434.uk6jhJ), mode: DEFAULT });
-  const BaseChannelName = tmp7(13627).BaseChannelName;
+  const BaseChannelName = tmp7(13628).BaseChannelName;
   intl2 = tmp7(1114).intl;
   ({ mode: DEFAULT, IconComponent: tmp7(10984).MagicWandIcon });
-  const BaseChannelIcon = tmp7(13627).BaseChannelIcon;
+  const BaseChannelIcon = tmp7(13628).BaseChannelIcon;
   let tmp9Result = null;
   if (badgeCount > 0) {
     const obj4 = { style: tmp.badge, children: null };

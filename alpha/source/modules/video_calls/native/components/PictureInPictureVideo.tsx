@@ -1,9 +1,9 @@
-// Module ID: 14500
-// Function ID: 14501
+// Module ID: 14501
+// Function ID: 14502
 // Name: PictureInPictureVideo
-// Dependencies: [32, 19, 17, 5150, 5479, 502, 2139, 5203, 6148, 10022, 10002, 5493, 21, 5299, 1189, 575, 11198, 12, 10011, 14501, 504, 5871, 14502, 14505, 14513, 11959, 14526, 14558, 10001, 14610, 5818, 8775, 12820, 10029, 10025, 10028, 1502, 1382, 9056, 2]
+// Dependencies: [32, 19, 17, 5150, 5479, 502, 2139, 5203, 6148, 10022, 10002, 5493, 21, 5299, 1189, 575, 11198, 12, 10011, 14502, 504, 5871, 14503, 14506, 14514, 11959, 14527, 14559, 10001, 14611, 5818, 8775, 12821, 10029, 10025, 10028, 1502, 1382, 9056, 2]
 
-// Module 14500 (PictureInPictureVideo)
+// Module 14501 (PictureInPictureVideo)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
@@ -227,11 +227,11 @@ let closure_22 = react.memo(function ActivityPictureInPictureVideo(arg0) {
   let tmp5;
   let tmp6;
   let tmp9;
-  const f109251 = () => {
+  const f109278 = () => {
     const items = [ChannelCallLifecycleStore.consumedRequestToRespondToSeriousThermalState(), ChannelCallLifecycleStore.isReactingToThermalState()];
     return items;
   };
-  const f135217 = () => {
+  const f135246 = () => {
     const items = [ChannelRTCStore.getParticipants(id), ChannelRTCStore.getVideoParticipants(id), ChannelRTCStore.getParticipantsVersion(id)];
     return items;
   };
@@ -242,16 +242,16 @@ let closure_22 = react.memo(function ActivityPictureInPictureVideo(arg0) {
   const obj = id(leadingEdgeDebounce[20]);
   id = channel.id;
   leadingEdgeDebounce = undefined;
-  [tmp5, tmp6] = obj.useStateFromStoresArray(items, f109251);
-  _slicedToArray(obj.useStateFromStoresArray(items, f109251), 2);
+  [tmp5, tmp6] = obj.useStateFromStoresArray(items, f109278);
+  _slicedToArray(obj.useStateFromStoresArray(items, f109278), 2);
   const items1 = [ChannelCallLifecycleStore];
   const obj2 = id(leadingEdgeDebounce[20]);
   const stateFromStores = obj2.useStateFromStores(items1, () => ChannelCallLifecycleStore.isReactingToThermalState());
   const items2 = [ChannelRTCStore];
   const items3 = [id];
   const obj3 = id(leadingEdgeDebounce[20]);
-  [arr5, tmp9] = obj3.useStateFromStores(items2, f135217, items3, areParticipantsEqual);
-  _slicedToArray(obj3.useStateFromStores(items2, f135217, items3, areParticipantsEqual), 2);
+  [arr5, tmp9] = obj3.useStateFromStores(items2, f135246, items3, areParticipantsEqual);
+  _slicedToArray(obj3.useStateFromStores(items2, f135246, items3, areParticipantsEqual), 2);
   const items4 = [SpeakingStore];
   const items5 = [selfParticipant];
   const obj4 = id(leadingEdgeDebounce[20]);

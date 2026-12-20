@@ -1,10 +1,10 @@
-// Module ID: 17365
-// Function ID: 17366
+// Module ID: 17368
+// Function ID: 17369
 // Name: PremiumTabBadge
-// Dependencies: [32, 19, 17, 2187, 1393, 6109, 21, 5299, 575, 5306, 6116, 5827, 5834, 1267, 1189, 17366, 6120, 8700, 2182, 7830, 5135, 504, 9797, 8696, 8695, 10500, 9715, 17367, 1114, 5854, 1091, 1382, 2]
+// Dependencies: [32, 19, 17, 2187, 1393, 6109, 21, 5299, 575, 5306, 6116, 5827, 5834, 1267, 1189, 17369, 6120, 8700, 2182, 7830, 5135, 504, 9797, 8696, 8695, 10500, 9715, 17370, 1114, 5854, 1091, 1382, 2]
 // Exports: default
 
-// Module 17365 (PremiumTabBadge)
+// Module 17368 (PremiumTabBadge)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -29,7 +29,7 @@ import useIsEligibleSenderForReferralProgram from "useIsEligibleSenderForReferra
 import usePremiumDiscountOffer from "usePremiumDiscountOffer" /* 8700 */;
 import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9797 */;
 import usePromotionMarketingSurface from "usePromotionMarketingSurface" /* 10500 */;
-import PremiumTabBadgeCopy from "PremiumTabBadgeCopy" /* 17367 */;
+import PremiumTabBadgeCopy from "PremiumTabBadgeCopy" /* 17370 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import SubscriptionStore from "SubscriptionStore" /* 2187 */;
@@ -48,7 +48,7 @@ let obj7;
 let obj8;
 let obj9;
 let tmp2;
-const AssetRegistryDefault = tmp2(17366);
+const AssetRegistryDefault = tmp2(17369);
 function ThemedTabBadge(label) {
   let Text;
   let items1;

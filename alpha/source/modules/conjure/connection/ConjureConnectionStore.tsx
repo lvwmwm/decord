@@ -1,7 +1,7 @@
 // Module ID: 7936
 // Function ID: 7937
 // Name: ConjureConnectionStore
-// Dependencies: [32, 5, 1391, 7877, 7937, 5453, 7940, 7941, 7942, 7944, 7945, 7946, 7947, 7948, 7897, 7949, 7950, 7951, 7952, 572, 7953, 7955, 7956, 7957, 7960, 7962, 7963, 7964, 7965, 10926, 10964, 11136, 10906, 11007, 15421, 15422, 15423, 15424, 7954, 15425, 15419, 7894, 11163, 559, 15426, 7893, 15427, 7968, 15428, 10907, 11009, 504, 2]
+// Dependencies: [32, 5, 1391, 7877, 7937, 5453, 7940, 7941, 7942, 7944, 7945, 7946, 7947, 7948, 7897, 7949, 7950, 7951, 7952, 572, 7953, 7955, 7956, 7957, 7960, 7962, 7963, 7964, 7965, 10926, 10964, 11136, 10906, 11007, 15424, 15425, 15426, 15427, 7954, 15428, 15422, 7894, 11163, 559, 15429, 7893, 15430, 7968, 15431, 10907, 11009, 504, 2]
 // Exports: closeConnection, interruptTurn, loadOlderHistory, openConjureBuilder, optimisticMessageId, resetHistoryPaging, sendUserMessage, showUserMessage, stageModelSettings, subscribeDebugBacklog, withdrawUserMessage
 
 // Module 7936 (ConjureConnectionStore)
@@ -26,12 +26,12 @@ import conjurePublishEvalConnection from "conjurePublishEvalConnection" /* 10964
 import conjureSettingsConnection from "conjureSettingsConnection" /* 11007 */;
 import conjureMediaTickets from "conjureMediaTickets" /* 11009 */;
 import conjurePublishScheduleRequests from "conjurePublishScheduleRequests" /* 11136 */;
-import conjurePreviewClaims from "conjurePreviewClaims" /* 15419 */;
-import conjureAppBuildRequestConnection from "conjureAppBuildRequestConnection" /* 15421 */;
-import conjureProjectConnection from "conjureProjectConnection" /* 15422 */;
-import conjureUsageConnection from "conjureUsageConnection" /* 15423 */;
-import conjurePreviewBotConnection from "conjurePreviewBotConnection" /* 15424 */;
-import conjureLinkEmbeds from "conjureLinkEmbeds" /* 15428 */;
+import conjurePreviewClaims from "conjurePreviewClaims" /* 15422 */;
+import conjureAppBuildRequestConnection from "conjureAppBuildRequestConnection" /* 15424 */;
+import conjureProjectConnection from "conjureProjectConnection" /* 15425 */;
+import conjureUsageConnection from "conjureUsageConnection" /* 15426 */;
+import conjurePreviewBotConnection from "conjurePreviewBotConnection" /* 15427 */;
+import conjureLinkEmbeds from "conjureLinkEmbeds" /* 15431 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserStore from "UserStore" /* 1391 */;
@@ -455,7 +455,7 @@ let obj = function _openWithFreshTicket() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -507,7 +507,7 @@ let obj = function _openWithFreshTicket() {
               let closure_7 = closure_5;
               if (closure_1.disposed) {
                 c8 = 3;
-                return { value: "JSON", done: "+95" };
+                return { value: "JSON", done: null };
               } else {
                 mintWorkerTicketResult = undefined;
                 if (closure_7 != null) {
@@ -576,7 +576,7 @@ let obj = function _openWithFreshTicket() {
               if (closure_1.disposed) {
                 c6 = 0;
                 c8 = 3;
-                return { value: "JSON", done: "+95" };
+                return { value: "JSON", done: null };
               } else {
                 const ws = closure_1.ws;
                 obj = {
@@ -604,7 +604,7 @@ let obj = function _openWithFreshTicket() {
               }
             }
             c8 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp83) {
           closure_5 = tmp83;
@@ -647,7 +647,7 @@ function connect(projectId) {
     const self3 = this;
     const self4 = this;
     tmp7 = new conjureWebSocket(559)(1000, 30000);
-    conjureSocketHeartbeat = new tmp22(15426).ConjureSocketHeartbeat(() => conjureWebSocket.sendPing(), () => {
+    conjureSocketHeartbeat = new tmp22(15429).ConjureSocketHeartbeat(() => conjureWebSocket.sendPing(), () => {
       const value = map.get(projectId);
       const tmp = projectId;
       if (null != value) {

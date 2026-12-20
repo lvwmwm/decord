@@ -1,17 +1,11 @@
 // Module ID: 16592
 // Function ID: 16593
-// Dependencies: [16593, 16607]
+// Dependencies: [16590]
 
 // Module 16592
-import _mod16593 from "module_16593" /* 16593 */;
-import _mod16607 from "module_16607" /* 16607 */;
+import _mod16590 from "module_16590" /* 16590 */;
 
+let closure_0 = _mod16590({}.toString);
+let closure_1 = _mod16590("".slice);
 
-export default (arg0) => {
-  const tmp = _mod16593(arg0, "string");
-  let text = tmp;
-  if (!_mod16607(tmp)) {
-    text = `${tmp}`;
-  }
-  return text;
-};
+export default (arg0) => closure_1(closure_0(arg0), 8, -1);

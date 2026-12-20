@@ -1,9 +1,9 @@
-// Module ID: 16045
-// Function ID: 16046
+// Module ID: 16048
+// Function ID: 16049
 // Name: ActivityTrackingStore
-// Dependencies: [2147, 1234, 502, 2167, 2171, 5495, 5203, 1071, 1088, 510, 8471, 11080, 5146, 6005, 504, 572, 2]
+// Dependencies: [2147, 1234, 502, 2167, 2171, 5495, 5203, 1071, 1088, 510, 8471, 11080, 5147, 6005, 504, 572, 2]
 
-// Module 16045 (ActivityTrackingStore)
+// Module 16048 (ActivityTrackingStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -73,7 +73,7 @@ function updateActivity(applicationId) {
     applicationId = applicationId.applicationId;
     const self = this;
     const self2 = this;
-    const interval = new tmp3(5146).Interval();
+    const interval = new tmp3(5147).Interval();
     tmp12[applicationId] = interval;
     interval.start(tmp2, () => {
       updateActivity(applicationId);

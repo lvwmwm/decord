@@ -1,18 +1,18 @@
-// Module ID: 16788
-// Function ID: 16789
+// Module ID: 16791
+// Function ID: 16792
 // Name: commands/activities
-// Dependencies: [5, 5985, 1071, 6649, 16722, 5944, 16749, 7861, 10808, 16740, 7855, 5488, 7900, 6650, 6656, 10047, 5981, 2]
+// Dependencies: [5, 5985, 1071, 6649, 16725, 5944, 16752, 7861, 10808, 16743, 7855, 5488, 7900, 6650, 6656, 10047, 5981, 2]
 
-// Module 16788 (commands/activities)
+// Module 16791 (commands/activities)
 import OAuth2Scopes from "OAuth2Scopes" /* 5944 */;
 import NativePermissionConstants from "NativePermissionConstants" /* 6649 */;
 import RPCErrorDefault from "RPCError" /* 7861 */;
 import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10808 */;
-import validateOpenInviteDialog from "validateOpenInviteDialog" /* 16749 */;
+import validateOpenInviteDialog from "validateOpenInviteDialog" /* 16752 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants_mod from "Constants" /* 5985 */;
 import Constants_mod2 from "Constants" /* 1071 */;
-import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16722 */;
+import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16725 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3, c4;
@@ -84,7 +84,7 @@ let obj4 = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

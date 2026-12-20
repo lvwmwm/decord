@@ -1,10 +1,10 @@
-// Module ID: 19625
-// Function ID: 19626
+// Module ID: 19627
+// Function ID: 19628
 // Name: useConjurePlanOverlaySlides
 // Dependencies: [32, 19, 5300, 4434, 504, 1114, 2]
 // Exports: useConjurePlanOverlaySlides
 
-// Module 19625 (useConjurePlanOverlaySlides)
+// Module 19627 (useConjurePlanOverlaySlides)
 import _modDef4434 from "module_4434" /* 4434 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

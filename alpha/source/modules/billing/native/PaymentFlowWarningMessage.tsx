@@ -1,10 +1,10 @@
-// Module ID: 15533
-// Function ID: 15534
+// Module ID: 15536
+// Function ID: 15537
 // Name: PaymentFlowWarningMessage
 // Dependencies: [19, 17, 21, 5299, 575, 6170, 1189, 5827, 2]
 // Exports: default
 
-// Module 15533 (PaymentFlowWarningMessage)
+// Module 15536 (PaymentFlowWarningMessage)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;

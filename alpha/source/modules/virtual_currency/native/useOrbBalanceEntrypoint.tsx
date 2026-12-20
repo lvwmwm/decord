@@ -1,16 +1,16 @@
-// Module ID: 17381
-// Function ID: 17382
+// Module ID: 17384
+// Function ID: 17385
 // Name: useOrbBalanceEntrypoint
-// Dependencies: [5, 19, 17382, 17383, 7761, 5736, 17384, 2127, 10541, 6054, 17401, 17386, 2]
+// Dependencies: [5, 19, 17385, 17386, 7761, 5736, 17387, 2127, 10541, 6054, 17404, 17389, 2]
 // Exports: openBalanceWidgetActionSheet, useIsOrbWalletEntrypointEnabled, useOrbBalanceEntrypoint
 
-// Module 17381 (useOrbBalanceEntrypoint)
+// Module 17384 (useOrbBalanceEntrypoint)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
 import useVirtualCurrencyMobileEnabled from "useVirtualCurrencyMobileEnabled" /* 6054 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7761 */;
-import OrbWalletConstants from "OrbWalletConstants" /* 17382 */;
-import VirtualCurrencyAnalyticsUtil from "VirtualCurrencyAnalyticsUtil" /* 17383 */;
-import OrbchievementsExperiment from "OrbchievementsExperiment" /* 17401 */;
+import OrbWalletConstants from "OrbWalletConstants" /* 17385 */;
+import VirtualCurrencyAnalyticsUtil from "VirtualCurrencyAnalyticsUtil" /* 17386 */;
+import OrbchievementsExperiment from "OrbchievementsExperiment" /* 17404 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -44,7 +44,7 @@ export function openBalanceWidgetActionSheet(isOrbWalletEntrypointEnabled, analy
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -130,7 +130,7 @@ export function useOrbBalanceEntrypoint(location) {
   let obj2 = require("OrbchievementsExperiment");
   let tmp3 = obj2.useIsOrbchievementsMobileEnabled({ location: _location }) && enabled;
   _require = tmp3;
-  const tmpResult = tmp(17386);
+  const tmpResult = tmp(17389);
   const orbChallengeUnreadState = tmpResult.useOrbChallengeUnreadState({ enabled: tmp3 });
   const items = [tmp3];
   ({ hasUnreadUpdate, notificationType } = orbChallengeUnreadState);
@@ -161,7 +161,7 @@ export function useOrbBalanceEntrypoint(location) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {

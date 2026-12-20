@@ -1,15 +1,15 @@
-// Module ID: 13997
-// Function ID: 13998
+// Module ID: 13998
+// Function ID: 13999
 // Name: HeartIllocon
-// Dependencies: [19, 21, 13998, 13999, 14000, 7024, 6023, 2]
+// Dependencies: [19, 21, 13999, 14000, 14001, 7024, 6023, 2]
 
-// Module 13997 (HeartIllocon)
+// Module 13998 (HeartIllocon)
 import Fragment from "Fragment" /* 21 */;
 import FastImageDefault from "FastImage" /* 6023 */;
 import react_native from "react-native" /* 7024 */;
-import _modDef13998 from "module_13998" /* 13998 */;
 import _modDef13999 from "module_13999" /* 13999 */;
 import _modDef14000 from "module_14000" /* 14000 */;
+import _modDef14001 from "module_14001" /* 14001 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -38,13 +38,13 @@ class HeartIllocon {
 }
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef13998 };
+let obj2 = { uri: _modDef13999 };
 obj[1] = obj2;
-obj[2] = { uri: _modDef13999 };
-({ uri: _modDef13999 });
-obj[3] = { uri: _modDef14000 };
-HeartIllocon.asset = { kind: "illocon", width: 64, height: 64 };
+obj[2] = { uri: _modDef14000 };
 ({ uri: _modDef14000 });
+obj[3] = { uri: _modDef14001 };
+HeartIllocon.asset = { kind: "illocon", width: 64, height: 64 };
+({ uri: _modDef14001 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/HeartIllocon.native.tsx");
 

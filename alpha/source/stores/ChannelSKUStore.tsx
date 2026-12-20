@@ -1,9 +1,9 @@
-// Module ID: 16047
-// Function ID: 16048
+// Module ID: 16050
+// Function ID: 16051
 // Name: ChannelSKUStore
 // Dependencies: [504, 572, 2]
 
-// Module 16047 (ChannelSKUStore)
+// Module 16050 (ChannelSKUStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

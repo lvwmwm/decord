@@ -1,10 +1,10 @@
-// Module ID: 19276
-// Function ID: 19277
+// Module ID: 19279
+// Function ID: 19280
 // Name: SeparatorDot
 // Dependencies: [19, 17, 21, 5299, 575, 2]
 // Exports: default
 
-// Module 19276 (SeparatorDot)
+// Module 19279 (SeparatorDot)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

@@ -1,9 +1,9 @@
-// Module ID: 16279
-// Function ID: 16280
+// Module ID: 16282
+// Function ID: 16283
 // Name: ProfileReadStateEndpoints
 // Dependencies: [2]
 
-// Module 16279 (ProfileReadStateEndpoints)
+// Module 16282 (ProfileReadStateEndpoints)
 import size from "module_2" /* 2 */;
 
 const obj = {

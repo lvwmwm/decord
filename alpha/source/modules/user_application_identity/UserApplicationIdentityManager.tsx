@@ -1,9 +1,9 @@
-// Module ID: 21314
-// Function ID: 21315
+// Module ID: 21316
+// Function ID: 21317
 // Name: UserApplicationIdentityManager
 // Dependencies: [7918, 7687, 2]
 
-// Module 21314 (UserApplicationIdentityManager)
+// Module 21316 (UserApplicationIdentityManager)
 import UserApplicationIdentityActionCreators from "UserApplicationIdentityActionCreators" /* 7918 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;
 import size from "module_2" /* 2 */;

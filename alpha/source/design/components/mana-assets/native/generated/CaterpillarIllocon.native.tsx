@@ -1,15 +1,15 @@
-// Module ID: 19587
-// Function ID: 19588
+// Module ID: 19589
+// Function ID: 19590
 // Name: CaterpillarIllocon
-// Dependencies: [19, 21, 19588, 19589, 19590, 7024, 6023, 2]
+// Dependencies: [19, 21, 19590, 19591, 19592, 7024, 6023, 2]
 
-// Module 19587 (CaterpillarIllocon)
+// Module 19589 (CaterpillarIllocon)
 import Fragment from "Fragment" /* 21 */;
 import FastImageDefault from "FastImage" /* 6023 */;
 import react_native from "react-native" /* 7024 */;
-import _modDef19588 from "module_19588" /* 19588 */;
-import _modDef19589 from "module_19589" /* 19589 */;
 import _modDef19590 from "module_19590" /* 19590 */;
+import _modDef19591 from "module_19591" /* 19591 */;
+import _modDef19592 from "module_19592" /* 19592 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -38,13 +38,13 @@ class CaterpillarIllocon {
 }
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef19588 };
+let obj2 = { uri: _modDef19590 };
 obj[1] = obj2;
-obj[2] = { uri: _modDef19589 };
-({ uri: _modDef19589 });
-obj[3] = { uri: _modDef19590 };
+obj[2] = { uri: _modDef19591 };
+({ uri: _modDef19591 });
+obj[3] = { uri: _modDef19592 };
 CaterpillarIllocon.asset = { kind: "illocon", width: 64, height: 64 };
-({ uri: _modDef19590 });
+({ uri: _modDef19592 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/CaterpillarIllocon.native.tsx");
 

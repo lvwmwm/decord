@@ -1,10 +1,10 @@
-// Module ID: 18968
-// Function ID: 18969
+// Module ID: 18971
+// Function ID: 18972
 // Name: HomeDrawerFolderRow
-// Dependencies: [19, 17, 9169, 5163, 6164, 6167, 5491, 1071, 21, 5299, 504, 11190, 5827, 1114, 18969, 16318, 5448, 2]
+// Dependencies: [19, 17, 9169, 5163, 6164, 6167, 5491, 1071, 21, 5299, 504, 11190, 5827, 1114, 18972, 16321, 5448, 2]
 // Exports: default
 
-// Module 18968 (HomeDrawerFolderRow)
+// Module 18971 (HomeDrawerFolderRow)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1114 */;
@@ -258,7 +258,7 @@ export default function HomeDrawerFolderExpandedChildren(folderId) {
     }
     return guildFolderById;
   });
-  const MobileHomeDrawerExperiment = folderId(16318).MobileHomeDrawerExperiment;
+  const MobileHomeDrawerExperiment = folderId(16321).MobileHomeDrawerExperiment;
   const enableHome = MobileHomeDrawerExperiment.useConfig({ location: "folder-expanded-children" }).enableHome;
   let tmp3 = null;
   if (null != stateFromStores) {

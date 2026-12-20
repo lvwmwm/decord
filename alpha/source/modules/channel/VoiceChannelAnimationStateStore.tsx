@@ -1,9 +1,9 @@
-// Module ID: 15950
-// Function ID: 15951
+// Module ID: 15953
+// Function ID: 15954
 // Name: VoiceChannelAnimationStateStore
 // Dependencies: [32, 5669, 5491, 504, 572, 2]
 
-// Module 15950 (VoiceChannelAnimationStateStore)
+// Module 15953 (VoiceChannelAnimationStateStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
@@ -30,7 +30,7 @@ function updateChannelAnimationState(arg0, arg1) {
   let constants;
   let flag;
   let obj;
-  const f112431 = () => {
+  const f112460 = () => {
     if (null != closure_2_4[closure_0]) {
       const obj = { style: constants.GENTLE_AMBIENT };
       const merged = Object.assign(tmp2);
@@ -59,7 +59,7 @@ function updateChannelAnimationState(arg0, arg1) {
         delete closure_5[arg0];
       }
       const _setTimeout2 = setTimeout;
-      closure_5[arg0] = setTimeout(f112431, 2000);
+      closure_5[arg0] = setTimeout(f112460, 2000);
       flag = true;
     }
     return flag;
@@ -75,7 +75,7 @@ function updateChannelAnimationState(arg0, arg1) {
         delete closure_5[arg0];
       }
       const _setTimeout = setTimeout;
-      closure_5[arg0] = setTimeout(f112431, 2000);
+      closure_5[arg0] = setTimeout(f112460, 2000);
       flag = true;
     }
   }

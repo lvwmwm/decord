@@ -1,10 +1,10 @@
-// Module ID: 14219
-// Function ID: 14220
+// Module ID: 14220
+// Function ID: 14221
 // Name: PremiumGiftDMPurchaseSuccess
 // Dependencies: [19, 17, 21, 5299, 575, 10561, 1508, 10559, 5841, 1114, 2934, 10661, 5827, 2]
 // Exports: PremiumGiftDMSuccessActions, default
 
-// Module 14219 (PremiumGiftDMPurchaseSuccess)
+// Module 14220 (PremiumGiftDMPurchaseSuccess)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;

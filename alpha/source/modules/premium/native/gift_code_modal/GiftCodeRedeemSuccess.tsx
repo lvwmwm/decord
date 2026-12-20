@@ -1,16 +1,16 @@
-// Module ID: 12136
-// Function ID: 12137
+// Module ID: 12138
+// Function ID: 12139
 // Name: GiftCodeRedeemSuccess
-// Dependencies: [32, 19, 17, 6696, 21, 5299, 575, 504, 12119, 7740, 12123, 8434, 2120, 8800, 10519, 7692, 7818, 8941, 7744, 8900, 6080, 1189, 8954, 10548, 10549, 12132, 5827, 1114, 6081, 2934, 6055, 5841, 5875, 2]
+// Dependencies: [32, 19, 17, 6696, 21, 5299, 575, 504, 12121, 7740, 12125, 8434, 2120, 8800, 10519, 7692, 7818, 8941, 7744, 8900, 6080, 1189, 8954, 10548, 10549, 12134, 5827, 1114, 6081, 2934, 6055, 5841, 5875, 2]
 // Exports: default
 
-// Module 12136 (GiftCodeRedeemSuccess)
+// Module 12138 (GiftCodeRedeemSuccess)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import ProfileEffectUserPreviewDefault from "ProfileEffectUserPreview" /* 8954 */;
 import ProfileFrameUserPreviewDefault from "ProfileFrameUserPreview" /* 10548 */;
 import NameplatePreview from "NameplatePreview" /* 10549 */;
-import GiftBoxAnimationDefault from "GiftBoxAnimation" /* 12132 */;
+import GiftBoxAnimationDefault from "GiftBoxAnimation" /* 12134 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -76,12 +76,12 @@ export default function GiftCodeRedeemSuccess(giftCode) {
   let obj = giftCode(504);
   const items = [SKUStore];
   const stateFromStores = obj.useStateFromStores(items, () => SKUStore.get(giftCode.skuId));
-  let obj2 = giftCode(12119);
+  let obj2 = giftCode(12121);
   const getOrFetchSubscriptionPlan = obj2.useGetOrFetchSubscriptionPlan(giftCode.subscriptionPlanId);
   const obj3 = giftCode(7740);
   const getOrFetchApplication = obj3.useGetOrFetchApplication(giftCode.applicationId);
-  const useFetchCollectiblesProduct = giftCode(12123).useFetchCollectiblesProduct;
-  giftCode(12123);
+  const useFetchCollectiblesProduct = giftCode(12125).useFetchCollectiblesProduct;
+  giftCode(12125);
   let skuId = null;
   const obj4 = giftCode(8434);
   if (obj4.isCollectiblesGiftCode(giftCode)) {

@@ -1,17 +1,17 @@
-// Module ID: 20771
-// Function ID: 20772
+// Module ID: 20773
+// Function ID: 20774
 // Name: GuildSettingsAutoModeration
-// Dependencies: [32, 19, 20772, 20774, 1071, 21, 5299, 575, 20776, 1114, 1508, 20781, 20789, 8320, 5826, 5827, 2197, 6769, 7015, 7477, 2]
+// Dependencies: [32, 19, 20774, 20776, 1071, 21, 5299, 575, 20778, 1114, 1508, 20783, 20791, 8320, 5826, 5827, 2197, 6769, 7015, 7477, 2]
 // Exports: default
 
-// Module 20771 (GuildSettingsAutoModeration)
+// Module 20773 (GuildSettingsAutoModeration)
 import nativeDefault from "native" /* 575 */;
 import TableRowGroup2 from "TableRowGroup" /* 7015 */;
-import GuildSettingsAutomodRuleStore from "GuildSettingsAutomodRuleStore" /* 20774 */;
-import AutomodTriggerConfigs from "AutomodTriggerConfigs" /* 20776 */;
+import GuildSettingsAutomodRuleStore from "GuildSettingsAutomodRuleStore" /* 20776 */;
+import AutomodTriggerConfigs from "AutomodTriggerConfigs" /* 20778 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AutomodStore from "AutomodStore" /* 20772 */;
+import AutomodStore from "AutomodStore" /* 20774 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5299 */;

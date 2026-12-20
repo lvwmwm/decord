@@ -1,12 +1,60 @@
 // Module ID: 16366
 // Function ID: 16367
-// Dependencies: [16354]
+// Dependencies: [16356]
 
 // Module 16366
-import _mod16354 from "module_16354" /* 16354 */;
+import _mod16356 from "module_16356" /* 16356 */;
 
 
 export default (arg0, arg1) => {
-  const tmp = new _mod16354(arg0, arg1);
-  return tmp.patch;
+  const obj = _mod16356(arg0, null, true);
+  const tmp = _mod16356(arg1, null, true);
+  const compareResult = obj.compare(tmp);
+  if (0 === compareResult) {
+    return null;
+  } else {
+    let str5;
+    let tmp3 = tmp;
+    if (compareResult > 0) {
+      tmp3 = obj;
+    }
+    let tmp4 = obj;
+    if (compareResult > 0) {
+      tmp4 = tmp;
+    }
+    if (tmp4.prerelease.length) {
+      if (!tmp3.prerelease.length) {
+        let str;
+        if (tmp4.patch) {
+          let str2 = "patch";
+          if (!tmp3.patch) {
+            let str3 = "major";
+            if (tmp3.minor) {
+              str3 = "minor";
+            }
+            str2 = str3;
+          }
+          str = str2;
+        } else {
+          str = "major";
+        }
+        return str;
+      }
+    }
+    let str4 = "";
+    if (tmp3.prerelease.length) {
+      str4 = "pre";
+    }
+    if (obj.major !== tmp.major) {
+      str5 = `${str4}major`;
+    } else if (obj.minor !== tmp.minor) {
+      str5 = `${str4}minor`;
+    } else {
+      str5 = "prerelease";
+      if (obj.patch !== tmp.patch) {
+        str5 = `${str4}patch`;
+      }
+    }
+    return str5;
+  }
 };

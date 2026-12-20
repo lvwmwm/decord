@@ -1,11 +1,11 @@
-// Module ID: 21000
-// Function ID: 21001
+// Module ID: 21002
+// Function ID: 21003
 // Name: getSelectableChannelsForLobby
-// Dependencies: [32, 20983, 2]
+// Dependencies: [32, 20985, 2]
 // Exports: default
 
-// Module 21000 (getSelectableChannelsForLobby)
-import GameOrganizationsConstants from "GameOrganizationsConstants" /* 20983 */;
+// Module 21002 (getSelectableChannelsForLobby)
+import GameOrganizationsConstants from "GameOrganizationsConstants" /* 20985 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

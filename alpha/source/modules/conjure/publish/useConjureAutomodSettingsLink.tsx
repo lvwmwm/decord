@@ -1,10 +1,10 @@
-// Module ID: 19562
-// Function ID: 19563
+// Module ID: 19564
+// Function ID: 19565
 // Name: useConjureAutomodSettingsLink
 // Dependencies: [19, 5163, 5231, 5453, 7897, 1071, 21, 504, 5454, 1114, 4434, 10911, 2]
 // Exports: ConjureAutomodSettingsLink, default
 
-// Module 19562 (useConjureAutomodSettingsLink)
+// Module 19564 (useConjureAutomodSettingsLink)
 import Constants from "Constants" /* 1071 */;
 import _modDef4434 from "module_4434" /* 4434 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5454 */;

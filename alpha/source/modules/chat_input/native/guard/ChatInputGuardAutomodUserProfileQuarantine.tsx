@@ -1,14 +1,14 @@
-// Module ID: 13735
-// Function ID: 13736
+// Module ID: 13736
+// Function ID: 13737
 // Name: ChatInputGuardAutomodUserProfileQuarantine
-// Dependencies: [19, 502, 5212, 5218, 21, 504, 5237, 12858, 1114, 13719, 13736, 2]
+// Dependencies: [19, 502, 5212, 5218, 21, 504, 5237, 12859, 1114, 13720, 13737, 2]
 
-// Module 13735 (ChatInputGuardAutomodUserProfileQuarantine)
+// Module 13736 (ChatInputGuardAutomodUserProfileQuarantine)
 import Fragment from "Fragment" /* 21 */;
 import GuildMemberConstants from "GuildMemberConstants" /* 5218 */;
 import AutomodPermissionUtils from "AutomodPermissionUtils" /* 5237 */;
-import GuildAutomodActionActionCreators from "GuildAutomodActionActionCreators" /* 12858 */;
-import ChatInputGuardDefault from "ChatInputGuard" /* 13719 */;
+import GuildAutomodActionActionCreators from "GuildAutomodActionActionCreators" /* 12859 */;
+import ChatInputGuardDefault from "ChatInputGuard" /* 13720 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildMemberStore from "GuildMemberStore" /* 5212 */;

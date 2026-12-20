@@ -1,10 +1,10 @@
-// Module ID: 20774
-// Function ID: 20775
+// Module ID: 20776
+// Function ID: 20777
 // Name: GuildSettingsAutomodRuleStore
-// Dependencies: [5, 1071, 1114, 1261, 12, 1258, 1266, 20775, 20780, 20776, 8495, 20773, 12864, 5980, 5215, 2]
+// Dependencies: [5, 1071, 1114, 1261, 12, 1258, 1266, 20777, 20782, 20778, 8495, 20775, 12865, 5980, 5215, 2]
 // Exports: useAutomodEditingRuleActions, useAutomodEditingRuleState
 
-// Module 20774 (GuildSettingsAutomodRuleStore)
+// Module 20776 (GuildSettingsAutomodRuleStore)
 import Constants from "Constants" /* 1071 */;
 import react_native from "react-native" /* 1266 */;
 import _slicedToArray from "_slicedToArray" /* 5215 */;
@@ -92,7 +92,7 @@ let closure_6 = module_1261.createWithEqualityFn((arg0, arg1) => {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c8;

@@ -1,10 +1,10 @@
-// Module ID: 17747
-// Function ID: 17748
+// Module ID: 17750
+// Function ID: 17751
 // Name: AppearanceSetting
-// Dependencies: [5323, 1197, 1071, 6116, 504, 1242, 9184, 1114, 3234, 12146, 17748, 17750, 2]
+// Dependencies: [5323, 1197, 1071, 6116, 504, 1242, 9184, 1114, 3234, 12148, 17751, 17753, 2]
 // Exports: useAppearanceSettingTrailing
 
-// Module 17747 (AppearanceSetting)
+// Module 17750 (AppearanceSetting)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
@@ -12,9 +12,9 @@ import ThemeConstants from "ThemeConstants" /* 1197 */;
 import ClientThemesUtils from "ClientThemesUtils" /* 1242 */;
 import useThemeDefault from "useTheme" /* 6116 */;
 import useActiveTheme from "useActiveTheme" /* 9184 */;
-import PaintPaletteIcon from "PaintPaletteIcon" /* 17748 */;
+import PaintPaletteIcon from "PaintPaletteIcon" /* 17751 */;
 import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5323 */;
-import SettingBuilders from "SettingBuilders" /* 12146 */;
+import SettingBuilders from "SettingBuilders" /* 12148 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,9 +1,9 @@
-// Module ID: 19928
-// Function ID: 19929
+// Module ID: 19930
+// Function ID: 19931
 // Name: AccountSwitcherRail
-// Dependencies: [19, 17, 1410, 5500, 1391, 13671, 15681, 13672, 1071, 21, 575, 5299, 5333, 5499, 1114, 6023, 1418, 7703, 6040, 1636, 5818, 15685, 504, 19044, 1259, 7761, 13675, 6026, 10830, 10131, 2]
+// Dependencies: [19, 17, 1410, 5500, 1391, 13672, 15684, 13673, 1071, 21, 575, 5299, 5333, 5499, 1114, 6023, 1418, 7703, 6040, 1636, 5818, 15688, 504, 19047, 1259, 7761, 13676, 6026, 10830, 10131, 2]
 
-// Module 19928 (AccountSwitcherRail)
+// Module 19930 (AccountSwitcherRail)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
@@ -12,16 +12,16 @@ import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
 import FastImageDefault from "FastImage" /* 6023 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7761 */;
 import SettingsIcon2 from "SettingsIcon" /* 10830 */;
-import MultiAccountStore2 from "MultiAccountStore" /* 13671 */;
-import MultiAccountActionCreatorsAll from "MultiAccountActionCreators" /* 13675 */;
-import openManageAccountsModalDefault from "openManageAccountsModal" /* 19044 */;
+import MultiAccountStore2 from "MultiAccountStore" /* 13672 */;
+import MultiAccountActionCreatorsAll from "MultiAccountActionCreators" /* 13676 */;
+import openManageAccountsModalDefault from "openManageAccountsModal" /* 19047 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserRecord from "UserRecord" /* 1410 */;
 import StreamerModeStore from "StreamerModeStore" /* 5500 */;
 import UserStore from "UserStore" /* 1391 */;
-import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15681 */;
-import Constants_mod from "Constants" /* 13672 */;
+import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15684 */;
+import Constants_mod from "Constants" /* 13673 */;
 import Constants_mod2 from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5299 */;

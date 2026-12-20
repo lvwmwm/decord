@@ -1,10 +1,10 @@
-// Module ID: 17477
-// Function ID: 17478
+// Module ID: 17480
+// Function ID: 17481
 // Name: useRecentOrbShopProducts
-// Dependencies: [5, 32, 19, 1073, 1088, 17478, 17479, 1076, 1077, 9655, 17480, 2]
+// Dependencies: [5, 32, 19, 1073, 1088, 17481, 17482, 1076, 1077, 9655, 17483, 2]
 // Exports: useRecentOrbShopProducts
 
-// Module 17477 (useRecentOrbShopProducts)
+// Module 17480 (useRecentOrbShopProducts)
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -57,7 +57,7 @@ export function useRecentOrbShopProducts(enabled) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else {
           let c4;
@@ -130,7 +130,7 @@ export function useRecentOrbShopProducts(enabled) {
                 c4(true);
               }
               c6 = 3;
-              return { value: "JSON", done: "+95" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp30) {
             closure_3 = tmp30;

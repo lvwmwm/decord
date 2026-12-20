@@ -1,9 +1,9 @@
-// Module ID: 20421
-// Function ID: 20422
+// Module ID: 20423
+// Function ID: 20424
 // Name: VoicePanelPIPContent
-// Dependencies: [32, 19, 17, 5150, 5479, 10022, 5888, 502, 5151, 1391, 11954, 20268, 1071, 5493, 11035, 21, 5299, 575, 1661, 5854, 11953, 20327, 14522, 1109, 5332, 11964, 6778, 20267, 563, 2153, 1502, 1714, 14563, 20264, 5627, 11959, 1189, 8942, 12820, 11956, 20265, 5611, 20422, 5613, 2]
+// Dependencies: [32, 19, 17, 5150, 5479, 10022, 5888, 502, 5151, 1391, 11954, 20270, 1071, 5493, 11035, 21, 5299, 575, 1661, 5854, 11953, 20329, 14523, 1109, 5332, 11964, 6778, 20269, 563, 2153, 1502, 1714, 14564, 20266, 5627, 11959, 1189, 8942, 12821, 11956, 20267, 5611, 20424, 5613, 2]
 
-// Module 20421 (VoicePanelPIPContent)
+// Module 20423 (VoicePanelPIPContent)
 import nativeDefault from "native" /* 575 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import useWindowDimensions from "useWindowDimensions" /* 1502 */;
@@ -17,13 +17,13 @@ import Constants2 from "Constants" /* 11035 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11953 */;
 import VoicePanelConstants from "VoicePanelConstants" /* 11954 */;
 import VoicePanelCardLayoutManager from "VoicePanelCardLayoutManager" /* 11956 */;
-import AssetRegistryDefault from "AssetRegistry" /* 12820 */;
-import VideoRendererNativeComponentDefault from "VideoRendererNativeComponent" /* 14522 */;
-import useUserTileBackgroundDefault from "useUserTileBackground" /* 20264 */;
-import VideoActionCreators from "VideoActionCreators" /* 20265 */;
-import VoicePanelPIPUtils from "VoicePanelPIPUtils" /* 20267 */;
-import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 20268 */;
-import VoicePanelStreamOutputSinkStack from "VoicePanelStreamOutputSinkStack" /* 20327 */;
+import AssetRegistryDefault from "AssetRegistry" /* 12821 */;
+import VideoRendererNativeComponentDefault from "VideoRendererNativeComponent" /* 14523 */;
+import useUserTileBackgroundDefault from "useUserTileBackground" /* 20266 */;
+import VideoActionCreators from "VideoActionCreators" /* 20267 */;
+import VoicePanelPIPUtils from "VoicePanelPIPUtils" /* 20269 */;
+import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 20270 */;
+import VoicePanelStreamOutputSinkStack from "VoicePanelStreamOutputSinkStack" /* 20329 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -811,7 +811,7 @@ function Stream(participantId) {
   }, items7);
   if (stateFromStores === constants.ENDED) {
     const obj3 = { style: tmp.streamEmptyImage, resizeMode: "contain" };
-    tmp22 = closure_21(tmp2(20422).StreamEnded, obj3);
+    tmp22 = closure_21(tmp2(20424).StreamEnded, obj3);
   } else {
     tmp22 = null;
     if (stateFromStores !== tmp17.FAILED) {

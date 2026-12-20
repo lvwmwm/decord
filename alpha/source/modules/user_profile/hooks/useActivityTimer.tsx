@@ -1,7 +1,7 @@
 // Module ID: 9002
 // Function ID: 9003
 // Name: useActivityTimer
-// Dependencies: [32, 19, 1088, 8778, 5146, 2]
+// Dependencies: [32, 19, 1088, 8778, 5147, 2]
 // Exports: default, formatTime, formatTimeForA11yLabel
 
 // Module 9002 (useActivityTimer)
@@ -25,7 +25,7 @@ export default function useActivityTimer(start) {
   let first;
   importDefault = undefined;
   const end = start.end;
-  const interval = new first(5146).Interval();
+  const interval = new first(5147).Interval();
   first = _slicedToArray(closure_5(interval), 1)[0];
   [first1, importDefault] = closure_5(() => Date.now());
   const items = [first];

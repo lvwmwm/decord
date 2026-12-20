@@ -1,10 +1,10 @@
-// Module ID: 14916
-// Function ID: 14917
+// Module ID: 14917
+// Function ID: 14918
 // Name: StartEventPlatformUtils
 // Dependencies: [5, 5151, 5495, 5669, 5156, 1071, 38, 8077, 8083, 6141, 1100, 2]
 // Exports: navigateToEvent, postStartActions
 
-// Module 14916 (StartEventPlatformUtils)
+// Module 14917 (StartEventPlatformUtils)
 import _modDef38 from "module_38" /* 38 */;
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1100 */;
@@ -39,7 +39,7 @@ let obj = function _navigateToEvent() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -93,7 +93,7 @@ let obj = function _navigateToEvent() {
                 }
               }
               c5 = 3;
-              return { value: "JSON", done: "+95" };
+              return { value: "JSON", done: null };
             }
           }
         } else if (1 === c4) {

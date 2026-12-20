@@ -1,10 +1,10 @@
-// Module ID: 13173
-// Function ID: 13174
+// Module ID: 13174
+// Function ID: 13175
 // Name: CheckpointScreen
 // Dependencies: [19, 17, 6240, 21, 575, 5299, 1502, 1636, 1382, 1661, 1650, 2]
 // Exports: default, useCheckpointScreenContentHeight, useCheckpointScreenFrame
 
-// Module 13173 (CheckpointScreen)
+// Module 13174 (CheckpointScreen)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;

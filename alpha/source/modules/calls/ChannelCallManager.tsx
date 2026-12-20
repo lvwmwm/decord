@@ -1,9 +1,9 @@
-// Module ID: 20558
-// Function ID: 20559
+// Module ID: 20560
+// Function ID: 20561
 // Name: ChannelCallManager
 // Dependencies: [11229, 8102, 11203, 5500, 5491, 5496, 11228, 7687, 2]
 
-// Module 20558 (ChannelCallManager)
+// Module 20560 (ChannelCallManager)
 import SoundpackStore from "SoundpackStore" /* 11229 */;
 import CallStore from "CallStore" /* 8102 */;
 import NotificationSettingsStore from "NotificationSettingsStore" /* 11203 */;

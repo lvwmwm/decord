@@ -1,25 +1,25 @@
-// Module ID: 19060
-// Function ID: 19061
+// Module ID: 19063
+// Function ID: 19064
 // Name: ConjureYouBarButton
-// Dependencies: [19, 17545, 21, 5299, 575, 14856, 1509, 18972, 7761, 14867, 14872, 19061, 14865, 10984, 2]
+// Dependencies: [19, 17548, 21, 5299, 575, 14857, 1509, 18975, 7761, 14868, 14873, 19064, 14866, 10984, 2]
 
-// Module 19060 (ConjureYouBarButton)
+// Module 19063 (ConjureYouBarButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7761 */;
-import useConjureWandStatusDefault from "useConjureWandStatus" /* 14856 */;
-import openConjureProjectsSheetDefault from "openConjureProjectsSheet" /* 14867 */;
-import confirmConjureYouBarPinDefault from "confirmConjureYouBarPin" /* 14872 */;
-import YouBarConstants from "YouBarConstants" /* 17545 */;
-import trackNavButtonClickedDefault from "trackNavButtonClicked" /* 18972 */;
-import YouBarButtonDefault from "YouBarButton" /* 19061 */;
+import useConjureWandStatusDefault from "useConjureWandStatus" /* 14857 */;
+import openConjureProjectsSheetDefault from "openConjureProjectsSheet" /* 14868 */;
+import confirmConjureYouBarPinDefault from "confirmConjureYouBarPin" /* 14873 */;
+import YouBarConstants from "YouBarConstants" /* 17548 */;
+import trackNavButtonClickedDefault from "trackNavButtonClicked" /* 18975 */;
+import YouBarButtonDefault from "YouBarButton" /* 19064 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
 let tmp2;
-const ConjureWorkingWandDefault = tmp2(14865);
+const ConjureWorkingWandDefault = tmp2(14866);
 const YOU_BAR_BUTTON_ICON_SIZE = YouBarConstants.YOU_BAR_BUTTON_ICON_SIZE;
 const jsx = Fragment.jsx;
 let obj = { icon: { width: YOU_BAR_BUTTON_ICON_SIZE, height: YOU_BAR_BUTTON_ICON_SIZE }, badge: obj2 };

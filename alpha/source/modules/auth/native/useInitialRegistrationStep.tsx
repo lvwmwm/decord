@@ -1,13 +1,13 @@
-// Module ID: 18562
-// Function ID: 18563
+// Module ID: 18565
+// Function ID: 18566
 // Name: useInitialRegistrationStep
-// Dependencies: [19, 502, 5978, 18548, 18547, 504, 5976, 2]
+// Dependencies: [19, 502, 5978, 18551, 18550, 504, 5976, 2]
 // Exports: default
 
-// Module 18562 (useInitialRegistrationStep)
+// Module 18565 (useInitialRegistrationStep)
 import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5976 */;
-import RegistrationStepsUtils from "RegistrationStepsUtils" /* 18547 */;
-import RegistrationUIStore from "RegistrationUIStore" /* 18548 */;
+import RegistrationStepsUtils from "RegistrationStepsUtils" /* 18550 */;
+import RegistrationUIStore from "RegistrationUIStore" /* 18551 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ConsentStore from "ConsentStore" /* 5978 */;

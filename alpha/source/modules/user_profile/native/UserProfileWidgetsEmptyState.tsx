@@ -1,20 +1,20 @@
-// Module ID: 16222
-// Function ID: 16223
+// Module ID: 16225
+// Function ID: 16226
 // Name: UserProfileWidgetsEmptyState
-// Dependencies: [32, 19, 17, 502, 8863, 7786, 21, 575, 5299, 16223, 504, 16213, 16227, 16230, 16232, 16233, 9807, 5827, 1114, 16234, 5841, 8978, 5736, 16236, 2127, 2]
+// Dependencies: [32, 19, 17, 502, 8863, 7786, 21, 575, 5299, 16226, 504, 16216, 16230, 16233, 16235, 16236, 9807, 5827, 1114, 16237, 5841, 8978, 5736, 16239, 2127, 2]
 // Exports: default
 
-// Module 16222 (UserProfileWidgetsEmptyState)
+// Module 16225 (UserProfileWidgetsEmptyState)
 import nativeDefault from "native" /* 575 */;
 import asyncRequire from "asyncRequire" /* 2127 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
 import Constants from "Constants" /* 7786 */;
 import Constants2 from "Constants" /* 8863 */;
 import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8978 */;
-import useAddableWidgetsDefault from "useAddableWidgets" /* 16213 */;
-import UserProfileWidgetOptionAddButton from "UserProfileWidgetOptionAddButton" /* 16223 */;
-import useApplicationWidgetAffinityDataDefault from "useApplicationWidgetAffinityData" /* 16227 */;
-import WidgetEmptyStateSuggestionUtils from "WidgetEmptyStateSuggestionUtils" /* 16230 */;
+import useAddableWidgetsDefault from "useAddableWidgets" /* 16216 */;
+import UserProfileWidgetOptionAddButton from "UserProfileWidgetOptionAddButton" /* 16226 */;
+import useApplicationWidgetAffinityDataDefault from "useApplicationWidgetAffinityData" /* 16230 */;
+import WidgetEmptyStateSuggestionUtils from "WidgetEmptyStateSuggestionUtils" /* 16233 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -97,7 +97,7 @@ export default function UserProfileWidgetsEmptyState() {
   const callback = obj2.useCallback((nativeEvent) => {
     _slicedToArray(nativeEvent.nativeEvent.layout.width);
   }, []);
-  id = tmp4(16232)();
+  id = tmp4(16235)();
   const tmp2Result = require("ConjureCustomWidget");
   const canConjureCustomWidget = tmp2Result.useCanConjureCustomWidget(UserProfileWidgetsEmptyState_str);
   const tmp2Result2 = require("ConjureMobileExperiment");
@@ -140,7 +140,7 @@ export default function UserProfileWidgetsEmptyState() {
     const tmp20 = compact;
     if (isConjureMobileEnabled) {
       const obj8 = { width: result, padding: PX_16 };
-      isConjureMobileEnabled = tmp18(tmp4(16234), obj8);
+      isConjureMobileEnabled = tmp18(tmp4(16237), obj8);
     }
     items4[1] = isConjureMobileEnabled;
     tmp16Result = tmp16(tmp20, obj7);
@@ -154,7 +154,7 @@ export default function UserProfileWidgetsEmptyState() {
       const obj2 = { userId, action: constants.PRESS_ADD_WIDGET };
       const result = obj.trackUserProfileEditAction(obj2);
       const obj3 = ActionSheetActionCreatorsDefault;
-      obj3.openLazy(asyncRequire(16236, dependencyMap.paths), "UserProfileWidgetAddActionSheet");
+      obj3.openLazy(asyncRequire(16239, dependencyMap.paths), "UserProfileWidgetAddActionSheet");
     }
   };
   const Button = tmp2(5841).Button;

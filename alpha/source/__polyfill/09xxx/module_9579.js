@@ -18,7 +18,7 @@ export function getFeed(children) {
   let elements;
   let elements1;
   let str2;
-  const f98804 = (attribs) => {
+  const f98819 = (attribs) => {
     let num;
     let num2;
     attribs = attribs.attribs;
@@ -55,7 +55,7 @@ export function getFeed(children) {
         items: elements.map(function(children) {
               let elements;
               children = children.children;
-              const obj = { media: elements.map(f98804) };
+              const obj = { media: elements.map(f98819) };
               elements = testElement.getElementsByTagName("media:content", children);
               const str = _mod9567.textContent(testElement.getElementsByTagName("id", children, false, 1));
               const trimmed = str.trim();
@@ -159,7 +159,7 @@ export function getFeed(children) {
               let length;
               let length2;
               children = children.children;
-              let obj = { media: elements.map(f98804) };
+              let obj = { media: elements.map(f98819) };
               let tmp = require;
               let tmp2 = dependencyMap;
               elements = testElement.getElementsByTagName("media:content", children);

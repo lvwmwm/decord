@@ -1,10 +1,10 @@
-// Module ID: 16213
-// Function ID: 16214
+// Module ID: 16216
+// Function ID: 16217
 // Name: useAddableWidgets
-// Dependencies: [19, 7885, 1391, 7928, 10968, 10970, 5127, 563, 15225, 15868, 16214, 7761, 7917, 7929, 16215, 7926, 1258, 7930, 7927, 2]
+// Dependencies: [19, 7885, 1391, 7928, 10968, 10970, 5127, 563, 15228, 15871, 16217, 7761, 7917, 7929, 16218, 7926, 1258, 7930, 7927, 2]
 // Exports: default
 
-// Module 16213 (useAddableWidgets)
+// Module 16216 (useAddableWidgets)
 import ApplicationWidgetConfigActions from "ApplicationWidgetConfigActions" /* 7917 */;
 import UserProfileWidgetConstants from "UserProfileWidgetConstants" /* 7928 */;
 import applicationWidgetSurfaces from "applicationWidgetSurfaces" /* 10968 */;

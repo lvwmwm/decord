@@ -26,18 +26,19 @@ let hasOwnProperty;
 let metroRequire;
 ({ StyleSheet: c3, View: closure_4 } = react_native);
 ({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);
-let closure_7 = { header: 20, title: 24, list: 32, card: 40, dialog: 48 };
+let obj = { header: 20, title: 24, list: 32, card: 40, progress: 44, dialog: 48 };
+const title = obj.title;
 let createStyles = createStyles_mod;
 let closure_8 = createStyles.createStyles((width, borderRadius, width2) => {
   let obj2;
-  const obj = { frame: { width, height: width, borderRadius, overflow: "hidden", alignItems: "center", justifyContent: "center" }, image: { width, height: width }, border: obj2, glyph: { width: width2, height: width2 } };
+  obj = { frame: { width, height: width, borderRadius, overflow: "hidden", alignItems: "center", justifyContent: "center" }, image: { width, height: width }, border: obj2, glyph: { width: width2, height: width2 } };
   obj2 = { borderRadius, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE };
   const merged = Object.assign(absoluteFillObject.absoluteFillObject);
   return obj;
 });
 createStyles = createStyles_mod;
 let closure_9 = createStyles.createStyles((backgroundColor) => {
-  const obj = { tile: obj2 };
+  obj = { tile: obj2 };
   return obj;
 });
 let result = size.fileFinishedImporting("modules/conjure/projects/native/ConjureProjectIcon.tsx");
@@ -48,10 +49,10 @@ export default function ConjureProjectIcon(project) {
   let tmp10;
   let tmp9;
   project = project.project;
-  const tmp4 = useConjureProjectIconDefault(project, closure_7[project.size]);
+  const tmp4 = useConjureProjectIconDefault(project, obj[project.size]);
   const url = tmp4.url;
-  const tmp5 = closure_8(closure_7[project.size], tmp4.radius, tmp4.glyphSize);
-  const obj = { style: tmp5.frame, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: items };
+  const tmp5 = closure_8(obj[project.size], tmp4.radius, tmp4.glyphSize);
+  obj = { style: tmp5.frame, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: items };
   const tmp6 = metroRequire;
   if (null != url) {
     const obj3 = { source: obj4.makeSource(url), style: tmp5.image };
@@ -60,7 +61,7 @@ export default function ConjureProjectIcon(project) {
     tmp10 = hasOwnProperty(tmp2Result, obj3);
     tmp9 = hasOwnProperty;
   } else {
-    const obj5 = { applicationId: null, name: null, size: closure_7[project.size] };
+    const obj5 = { applicationId: null, name: null, size: obj[project.size] };
     ({ application_id: obj2.applicationId, name: obj2.name } = project);
     tmp9 = hasOwnProperty;
     tmp10 = hasOwnProperty(tmp2(11144), obj5);
@@ -70,13 +71,14 @@ export default function ConjureProjectIcon(project) {
   items[1] = tmp9(React3, obj8);
   return tmp6(React3, obj);
 };
+export const PROJECT_TITLE_ICON_SIZE = title;
 export function ConjureNewProjectIcon(arg0) {
   let MagicWandIcon;
   let items;
   let obj5;
-  const obj = useConjureProjectIcon;
+  obj = useConjureProjectIcon;
   const result = obj.conjureProjectIconMetrics(tmp);
-  const tmp3 = closure_8(closure_7[arg0.size], result.radius, result.glyphSize);
+  const tmp3 = closure_8(obj[arg0.size], result.radius, result.glyphSize);
   const obj2 = useToken;
   const token = obj2.useToken(nativeDefault.colors.BACKGROUND_BRAND);
   const obj3 = _modDef671(token);

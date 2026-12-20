@@ -1,14 +1,14 @@
-// Module ID: 16909
-// Function ID: 16910
+// Module ID: 16912
+// Function ID: 16913
 // Name: useProfileEditorExitHandling
-// Dependencies: [5, 32, 19, 10527, 10520, 7423, 10917, 5445, 1509, 1508, 5666, 5679, 15059, 2]
+// Dependencies: [5, 32, 19, 10527, 10520, 7423, 10917, 5445, 1509, 1508, 5666, 5679, 15062, 2]
 // Exports: default
 
-// Module 16909 (useProfileEditorExitHandling)
+// Module 16912 (useProfileEditorExitHandling)
 import UserSettingsAccountActionCreators from "UserSettingsAccountActionCreators" /* 7423 */;
 import MainTabsConstants from "MainTabsConstants" /* 10520 */;
 import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 10917 */;
-import maybeShowUnsavedChangesAlertDefault from "maybeShowUnsavedChangesAlert" /* 15059 */;
+import maybeShowUnsavedChangesAlertDefault from "maybeShowUnsavedChangesAlert" /* 15062 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

@@ -1,9 +1,9 @@
-// Module ID: 19712
-// Function ID: 19713
+// Module ID: 19714
+// Function ID: 19715
 // Name: conjureTarget
 // Dependencies: [2]
 
-// Module 19712 (conjureTarget)
+// Module 19714 (conjureTarget)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/create/conjureTarget.tsx");

@@ -1,15 +1,15 @@
-// Module ID: 19158
-// Function ID: 19159
+// Module ID: 19161
+// Function ID: 19162
 // Name: SoundboardNewIcon
-// Dependencies: [19, 17, 21, 575, 6022, 19159, 19160, 2]
+// Dependencies: [19, 17, 21, 575, 6022, 19162, 19163, 2]
 // Exports: SoundboardNewIcon
 
-// Module 19158 (SoundboardNewIcon)
+// Module 19161 (SoundboardNewIcon)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage3 from "BaseIconImage" /* 6022 */;
-import AssetRegistry from "AssetRegistry" /* 19159 */;
-import AssetRegistry2 from "AssetRegistry" /* 19160 */;
+import AssetRegistry from "AssetRegistry" /* 19162 */;
+import AssetRegistry2 from "AssetRegistry" /* 19163 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

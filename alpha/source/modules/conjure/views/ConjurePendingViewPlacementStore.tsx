@@ -1,9 +1,9 @@
-// Module ID: 19415
-// Function ID: 19416
+// Module ID: 19417
+// Function ID: 19418
 // Name: ConjurePendingViewPlacementStore
-// Dependencies: [109, 504, 10939, 19416, 572, 2]
+// Dependencies: [109, 504, 10939, 19418, 572, 2]
 
-// Module 19415 (ConjurePendingViewPlacementStore)
+// Module 19417 (ConjurePendingViewPlacementStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ConjurePublishTypes from "ConjurePublishTypes" /* 10939 */;
@@ -94,7 +94,7 @@ let obj2 = {
   CONJURE_PROJECT_PUBLISH_STATUS_UPDATE: function handlePublishStatus(arg0) {
     let projectId;
     let views;
-    const f139025 = (id) => id.id === voiceChannel;
+    const f139054 = (id) => id.id === voiceChannel;
     ({ projectId, views } = arg0);
     if (null != obj3.byProject[projectId]) {
       if (null != views) {
@@ -102,7 +102,7 @@ let obj2 = {
         let tmp3 = null != activity;
         if (tmp3) {
           const views2 = views.views;
-          tmp3 = !views2.some(f139025);
+          tmp3 = !views2.some(f139054);
         }
         if (!tmp3) {
           let isConjureLiveResult;
@@ -110,14 +110,14 @@ let obj2 = {
           let tmp4 = null != voiceChannel;
           if (tmp4) {
             const views3 = views.views;
-            tmp4 = !views3.some(f139025);
+            tmp4 = !views3.some(f139054);
           }
           if (!tmp4) {
             obj = ConjurePublishTypes;
             isConjureLiveResult = obj.isConjureLive(tmp);
             const tmp5 = require;
             if (isConjureLiveResult) {
-              const tmp5Result = tmp5(19416);
+              const tmp5Result = tmp5(19418);
               const result = tmp5Result.conjurePendingViewPlacementDiffers(views, tmp2);
               let tmp9 = !result;
               if (tmp9) {

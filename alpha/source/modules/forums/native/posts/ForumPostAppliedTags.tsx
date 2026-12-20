@@ -1,10 +1,10 @@
-// Module ID: 12780
-// Function ID: 12781
+// Module ID: 12781
+// Function ID: 12782
 // Name: ForumPostAppliedTags
 // Dependencies: [19, 17, 21, 5299, 575, 11746, 2]
 // Exports: ForumPostAppliedTagPills, ForumPostAppliedTags
 
-// Module 12780 (ForumPostAppliedTags)
+// Module 12781 (ForumPostAppliedTags)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AppliedForumTag2 from "AppliedForumTag" /* 11746 */;

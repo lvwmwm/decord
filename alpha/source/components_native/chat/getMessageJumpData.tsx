@@ -1,10 +1,10 @@
-// Module ID: 12176
-// Function ID: 12177
+// Module ID: 12178
+// Function ID: 12179
 // Name: getMessageJumpData
 // Dependencies: [32, 19, 1504, 1391, 1382, 2029, 6626, 11, 2]
 // Exports: default, useMessageJumpAndroidKeyboardHeight
 
-// Module 12176 (getMessageJumpData)
+// Module 12178 (getMessageJumpData)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import flow_Client from "flow/Client" /* 6626 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

@@ -1,10 +1,10 @@
-// Module ID: 14700
-// Function ID: 14701
+// Module ID: 14701
+// Function ID: 14702
 // Name: Slider
-// Dependencies: [32, 19, 17, 21, 5299, 575, 5332, 9005, 5738, 5739, 5433, 14701, 14702, 1382, 2]
+// Dependencies: [32, 19, 17, 21, 5299, 575, 5332, 9005, 5738, 5739, 5433, 14702, 14703, 1382, 2]
 // Exports: Slider, useLatestSliderValue
 
-// Module 14700 (Slider)
+// Module 14701 (Slider)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import HapticUtils from "HapticUtils" /* 5738 */;
@@ -188,9 +188,9 @@ export function Slider(maxValue) {
   }
   const tmp2Result = tmp2(5433);
   if (tmp2Result.isThemeDark(theme)) {
-    tmp2Result3 = tmp2(14701);
-  } else {
     tmp2Result3 = tmp2(14702);
+  } else {
+    tmp2Result3 = tmp2(14703);
   }
   tmp26 = undefined;
   if (null != formatValue) {

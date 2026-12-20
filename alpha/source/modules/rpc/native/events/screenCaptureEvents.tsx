@@ -1,11 +1,11 @@
-// Module ID: 16812
-// Function ID: 16813
+// Module ID: 16815
+// Function ID: 16816
 // Name: screenCaptureEvents
-// Dependencies: [5985, 1071, 16715, 2]
+// Dependencies: [5985, 1071, 16718, 2]
 
-// Module 16812 (screenCaptureEvents)
+// Module 16815 (screenCaptureEvents)
 import Constants2 from "Constants" /* 1071 */;
-import validateConjureAppFrameDefault from "validateConjureAppFrame" /* 16715 */;
+import validateConjureAppFrameDefault from "validateConjureAppFrame" /* 16718 */;
 import Constants from "Constants" /* 5985 */;
 import size from "module_2" /* 2 */;
 

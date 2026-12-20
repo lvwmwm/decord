@@ -1,17 +1,17 @@
-// Module ID: 13719
-// Function ID: 13720
+// Module ID: 13720
+// Function ID: 13721
 // Name: ChatInputGuard
-// Dependencies: [19, 17, 10021, 21, 5299, 575, 669, 9183, 13551, 13550, 10701, 1382, 13556, 6924, 8173, 10794, 10789, 5827, 5841, 6159, 9245, 2]
+// Dependencies: [19, 17, 10021, 21, 5299, 575, 669, 9183, 13552, 13551, 10701, 1382, 13557, 6924, 8173, 10794, 10789, 5827, 5841, 6159, 9245, 2]
 // Exports: ChatInputGuardContainer, default
 
-// Module 13719 (ChatInputGuard)
+// Module 13720 (ChatInputGuard)
 import nativeDefault from "native" /* 575 */;
 import Radius from "Radius" /* 669 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import components_Button_Button from "components/Button/Button" /* 5841 */;
 import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9183 */;
 import useChatBottomManagerUIStore from "useChatBottomManagerUIStore" /* 10021 */;
-import getChatInputPositionStyleDefault from "getChatInputPositionStyle" /* 13550 */;
+import getChatInputPositionStyleDefault from "getChatInputPositionStyle" /* 13551 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -166,7 +166,7 @@ export function ChatInputGuardContainer(screenIndex) {
   const channelId = screenIndex.channelId;
   ({ onJumpToPresent, children } = screenIndex);
   const tmp3 = useIsUsingClientThemeDefault();
-  const obj = screenIndex(13551);
+  const obj = screenIndex(13552);
   const chatInputFloatingOverlayStyle = obj.useChatInputFloatingOverlayStyle();
   const tmp6 = closure_9(tmp3);
   const items = [screenIndex];
@@ -175,7 +175,7 @@ export function ChatInputGuardContainer(screenIndex) {
     closure_6(screenIndex, nativeEvent.nativeEvent.layout.height);
   }, items);
   items1 = [getChatInputPositionStyleDefault({ isCreatingThread: false }), chatInputFloatingOverlayStyle];
-  items2 = [closure_7(screenIndex(13551).ChatInputScrimGradient, {}), ];
+  items2 = [closure_7(screenIndex(13552).ChatInputScrimGradient, {}), ];
   let tmp10Result = null;
   const obj3 = { style: tmp6.container, children: items3 };
   const tmp4 = screenIndex;
@@ -197,7 +197,7 @@ export function ChatInputGuardContainer(screenIndex) {
     tmp10Result4 = null;
     if (null != channelId) {
       const obj6 = { channelId, screenIndex, onJumpToPresent };
-      tmp10Result4 = tmp10(tmp(13556), obj6);
+      tmp10Result4 = tmp10(tmp(13557), obj6);
     }
   }
   items3[2] = tmp10Result4;

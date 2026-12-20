@@ -1,10 +1,10 @@
-// Module ID: 14231
-// Function ID: 14232
+// Module ID: 14232
+// Function ID: 14233
 // Name: BadgeDetailsSheet
-// Dependencies: [5, 32, 19, 17, 5300, 1391, 14229, 8979, 1071, 7721, 21, 5299, 575, 6040, 5827, 1661, 14227, 504, 14232, 14233, 14234, 1714, 14235, 2161, 1395, 14236, 14245, 14246, 5736, 14230, 14222, 8341, 1114, 6940, 14247, 14226, 14252, 14255, 5841, 14256, 8984, 5853, 1636, 14228, 14185, 8799, 7723, 7720, 7063, 7725, 2]
+// Dependencies: [5, 32, 19, 17, 5300, 1391, 14230, 8979, 1071, 7721, 21, 5299, 575, 6040, 5827, 1661, 14228, 504, 14233, 14234, 14235, 1714, 14236, 2161, 1395, 14237, 14246, 14247, 5736, 14231, 14223, 8341, 1114, 6940, 14248, 14227, 14253, 14256, 5841, 14257, 8984, 5853, 1636, 14229, 14186, 8799, 7723, 7720, 7063, 7725, 2]
 // Exports: default
 
-// Module 14231 (BadgeDetailsSheet)
+// Module 14232 (BadgeDetailsSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import _mod1661 from "module_1661" /* 1661 */;
@@ -14,17 +14,17 @@ import timing_timing from "timing/timing" /* 5853 */;
 import CircleInformationIcon2 from "CircleInformationIcon" /* 6040 */;
 import ActionSheetConstants from "ActionSheetConstants" /* 7721 */;
 import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8984 */;
-import BadgeUtils from "BadgeUtils" /* 14227 */;
-import useBadgeDirectoryBadgeIndicators from "useBadgeDirectoryBadgeIndicators" /* 14228 */;
-import openBadgeDetailsSheet from "openBadgeDetailsSheet" /* 14230 */;
-import trackBadgeDirectoryActionDefault from "trackBadgeDirectoryAction" /* 14246 */;
+import BadgeUtils from "BadgeUtils" /* 14228 */;
+import useBadgeDirectoryBadgeIndicators from "useBadgeDirectoryBadgeIndicators" /* 14229 */;
+import openBadgeDetailsSheet from "openBadgeDetailsSheet" /* 14231 */;
+import trackBadgeDirectoryActionDefault from "trackBadgeDirectoryAction" /* 14247 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5300 */;
 import UserStore from "UserStore" /* 1391 */;
-import BadgeDirectorySeenStore from "BadgeDirectorySeenStore" /* 14229 */;
+import BadgeDirectorySeenStore from "BadgeDirectorySeenStore" /* 14230 */;
 import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8979 */;
 import Fragment_mod from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5299 */;
@@ -876,7 +876,7 @@ export default function BadgeDetailsSheet(badgeId) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -907,7 +907,7 @@ export default function BadgeDetailsSheet(badgeId) {
             } else {
               closure_1_6(true);
               c2 = 3;
-              return { value: "JSON", done: "+95" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp10) {
             c2 = 3;

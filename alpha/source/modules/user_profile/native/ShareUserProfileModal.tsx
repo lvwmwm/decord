@@ -1,10 +1,10 @@
-// Module ID: 16103
-// Function ID: 16104
+// Module ID: 16106
+// Function ID: 16107
 // Name: ShareUserProfileModal
-// Dependencies: [5, 32, 19, 17, 9103, 9104, 21, 5299, 575, 15006, 2127, 5749, 1114, 16102, 16104, 16105, 1258, 9127, 5867, 6018, 9162, 5738, 5739, 7768, 6017, 1502, 1382, 9165, 7993, 6032, 10701, 14121, 14131, 2]
+// Dependencies: [5, 32, 19, 17, 9103, 9104, 21, 5299, 575, 15009, 2127, 5749, 1114, 16105, 16107, 16108, 1258, 9127, 5867, 6018, 9162, 5738, 5739, 7768, 6017, 1502, 1382, 9165, 7993, 6032, 10701, 14122, 14132, 2]
 // Exports: default
 
-// Module 16103 (ShareUserProfileModal)
+// Module 16106 (ShareUserProfileModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
@@ -17,7 +17,7 @@ import ClipboardUtils from "ClipboardUtils" /* 7768 */;
 import HeaderActionButton2 from "HeaderActionButton" /* 7993 */;
 import ForwardConstants from "ForwardConstants" /* 9103 */;
 import UserRowConstants from "UserRowConstants" /* 9104 */;
-import getUserProfileLinkDefault from "getUserProfileLink" /* 16104 */;
+import getUserProfileLinkDefault from "getUserProfileLink" /* 16107 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -108,7 +108,7 @@ export default function ShareUserProfileModal(userId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -189,7 +189,7 @@ export default function ShareUserProfileModal(userId) {
               open("SHARE_USER_PROFILE_SUCCESS", obj12);
             }
             c3 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
           _undefined = 3;
           c3 = 1;
@@ -232,7 +232,7 @@ export default function ShareUserProfileModal(userId) {
       intl = intl5.intl;
       return React4(HeaderActionButton, obj);
     },
-    onClose: tmp16(16102).closeShareUserProfileModal
+    onClose: tmp16(16105).closeShareUserProfileModal
   };
   const tmp15 = memo(9165);
   intl = userId(1114).intl;
@@ -247,10 +247,10 @@ export default function ShareUserProfileModal(userId) {
   let obj4 = { style: tmp.container, children: items5 };
   items5 = [tmp14(tmp10(10701), { absolute: true }), , ];
   let obj5 = { disableGradient: true, disableStickySections: true, initialSelectedDestinations, insetEnd: 0, onSelectedDestinationChange: tmp6, rowMode: UserRowModes.TOGGLE, disableSelection: tmp8 };
-  items5[1] = closure_9(memo(14121), obj5);
+  items5[1] = closure_9(memo(14122), obj5);
   let obj6 = { disabled: tmp4, floatingBackgroundColor: tmp.container.backgroundColor, isVisible: length > 0, loading: tmp4, onPress: tmp18, text: stringResult };
   tmp18 = undefined;
-  const ModalFloatingAction = tmp16(14131).ModalFloatingAction;
+  const ModalFloatingAction = tmp16(14132).ModalFloatingAction;
   if (!tmp4) {
     tmp18 = callback;
   }

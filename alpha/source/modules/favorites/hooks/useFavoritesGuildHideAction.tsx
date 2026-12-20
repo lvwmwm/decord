@@ -1,10 +1,10 @@
-// Module ID: 18744
-// Function ID: 18745
+// Module ID: 18747
+// Function ID: 18748
 // Name: useFavoritesGuildHideAction
 // Dependencies: [19, 5669, 1071, 10883, 5502, 1100, 1114, 4012, 2]
 // Exports: default
 
-// Module 18744 (useFavoritesGuildHideAction)
+// Module 18747 (useFavoritesGuildHideAction)
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
 import _modDef4012 from "module_4012" /* 4012 */;

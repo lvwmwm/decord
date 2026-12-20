@@ -1,17 +1,17 @@
-// Module ID: 18661
-// Function ID: 18662
+// Module ID: 18664
+// Function ID: 18665
 // Name: MessagesEmptyState
-// Dependencies: [19, 17, 21, 5299, 1508, 5834, 1267, 10043, 17548, 18662, 5827, 1114, 5841, 2]
+// Dependencies: [19, 17, 21, 5299, 1508, 5834, 1267, 10043, 17551, 18665, 5827, 1114, 5841, 2]
 // Exports: default
 
-// Module 18661 (MessagesEmptyState)
+// Module 18664 (MessagesEmptyState)
 import intl4 from "intl" /* 1114 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import useNavigation from "useNavigation" /* 1508 */;
 import useTrackImpressionDefault from "useTrackImpression" /* 5834 */;
 import useIsScreenLandscape from "useIsScreenLandscape" /* 10043 */;
-import useYouBarTotalHeight from "useYouBarTotalHeight" /* 17548 */;
-import ActivitiesTogetherSpotIllustration from "ActivitiesTogetherSpotIllustration" /* 18662 */;
+import useYouBarTotalHeight from "useYouBarTotalHeight" /* 17551 */;
+import ActivitiesTogetherSpotIllustration from "ActivitiesTogetherSpotIllustration" /* 18665 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

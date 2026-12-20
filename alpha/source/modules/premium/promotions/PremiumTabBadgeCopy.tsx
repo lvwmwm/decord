@@ -1,10 +1,10 @@
-// Module ID: 17367
-// Function ID: 17368
+// Module ID: 17370
+// Function ID: 17371
 // Name: PremiumTabBadgeCopy
 // Dependencies: [1114, 9770, 2]
 // Exports: getPremiumTabBadgeCopy, hasVisiblePremiumTabBadgeCopy
 
-// Module 17367 (PremiumTabBadgeCopy)
+// Module 17370 (PremiumTabBadgeCopy)
 import intl from "intl" /* 1114 */;
 import MarketingStringFormat from "MarketingStringFormat" /* 9770 */;
 import size from "module_2" /* 2 */;

@@ -1,9 +1,9 @@
-// Module ID: 16437
-// Function ID: 16438
+// Module ID: 16440
+// Function ID: 16441
 // Name: LocalImageThumbnailNativeComponent
 // Dependencies: [17, 65, 2]
 
-// Module 16437 (LocalImageThumbnailNativeComponent)
+// Module 16440 (LocalImageThumbnailNativeComponent)
 import react_native from "react-native" /* 17 */;
 import module_65 from "module_65" /* 65 */;
 import size from "module_2" /* 2 */;

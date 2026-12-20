@@ -1,10 +1,10 @@
-// Module ID: 19166
-// Function ID: 19167
+// Module ID: 19169
+// Function ID: 19170
 // Name: useVoicePanelDockMicLive
-// Dependencies: [19, 5151, 504, 11980, 13699, 13700, 1661, 5853, 2]
+// Dependencies: [19, 5151, 504, 11980, 13700, 13701, 1661, 5853, 2]
 // Exports: default
 
-// Module 19166 (useVoicePanelDockMicLive)
+// Module 19169 (useVoicePanelDockMicLive)
 import timing_timing from "timing/timing" /* 5853 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5151 */;

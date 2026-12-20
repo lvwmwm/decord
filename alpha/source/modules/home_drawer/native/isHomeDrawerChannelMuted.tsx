@@ -1,10 +1,10 @@
-// Module ID: 18979
-// Function ID: 18980
+// Module ID: 18982
+// Function ID: 18983
 // Name: isHomeDrawerChannelMuted
 // Dependencies: [5233, 5154, 6167, 504, 2]
 // Exports: useIsHomeDrawerChannelMuted
 
-// Module 18979 (isHomeDrawerChannelMuted)
+// Module 18982 (isHomeDrawerChannelMuted)
 import get_initialized from "get initialized" /* 504 */;
 import ChannelRecord from "ChannelRecord" /* 5154 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5233 */;

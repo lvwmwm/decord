@@ -1,14 +1,14 @@
-// Module ID: 14562
-// Function ID: 14563
+// Module ID: 14563
+// Function ID: 14564
 // Name: handlePressJoinActivity
-// Dependencies: [5, 2150, 5151, 5163, 5231, 1391, 5491, 5150, 14559, 14498, 5734, 1114, 7735, 5970, 10038, 11060, 2]
+// Dependencies: [5, 2150, 5151, 5163, 5231, 1391, 5491, 5150, 14560, 14499, 5734, 1114, 7735, 5970, 10038, 11060, 2]
 // Exports: maybeJoinEmbeddedActivity
 
-// Module 14562 (handlePressJoinActivity)
+// Module 14563 (handlePressJoinActivity)
 import intl11 from "intl" /* 1114 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5734 */;
-import showActivitiesInvalidPermissionsAlert from "showActivitiesInvalidPermissionsAlert" /* 14498 */;
-import getEmbeddedActivityJoinability from "getEmbeddedActivityJoinability" /* 14559 */;
+import showActivitiesInvalidPermissionsAlert from "showActivitiesInvalidPermissionsAlert" /* 14499 */;
+import getEmbeddedActivityJoinability from "getEmbeddedActivityJoinability" /* 14560 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationRecord from "ApplicationRecord" /* 2150 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
@@ -182,7 +182,7 @@ let obj = function _maybeJoinEmbeddedActivity() {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: "+95" };
+              return { value: "JSON", done: null };
             }
           } else {
             try {
@@ -211,7 +211,7 @@ let obj = function _maybeJoinEmbeddedActivity() {
                 return obj;
               }
               c0 = 3;
-              return { value: "JSON", done: "+95" };
+              return { value: "JSON", done: null };
             } catch (tmp12) {
               c0 = 3;
               throw tmp12;

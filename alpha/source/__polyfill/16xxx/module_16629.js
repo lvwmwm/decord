@@ -1,18 +1,55 @@
 // Module ID: 16629
 // Function ID: 16630
-// Dependencies: [16630]
+// Dependencies: [16588, 16630, 16634]
 
 // Module 16629
+import _mod16588 from "module_16588" /* 16588 */;
 import _mod16630 from "module_16630" /* 16630 */;
 
-
-export default (arg0) => {
-  let num = 0;
-  {
-    num = 0;
-    if (0 !== +arg0) {
-      num = _mod16630(tmp);
+let tmp;
+const _mod16634 = tmp(16634);
+const f113586 = (arg0, arg1, arg2) => {
+  const tmp3 = _mod16588(arg0);
+  const tmp4 = _mod16630(tmp3);
+  if (0 === tmp4) {
+    return !c0 && -1;
+  } else {
+    let sum = _mod16634(arg2, tmp4);
+    const tmp16 = c0;
+    if (tmp16) {
+      if (arg1 != arg1) {
+        if (tmp4 > sum) {
+          while (tmp3[+sum] == tmp3[+sum]) {
+            sum = tmp7 + 1;
+          }
+          return true;
+        }
+      }
+      return !c0 && -1;
+    }
+    let sum1 = sum;
+    if (tmp4 > sum) {
+      let num;
+      while (true) {
+        num = c0;
+        if (c0) {
+          if (tmp3[sum1] === arg1) {
+            break;
+          }
+        }
+        sum1 = sum1 + 1;
+      }
+      if (!num) {
+        num = sum1;
+      }
+      if (!num) {
+        num = 0;
+      }
+      return num;
     }
   }
-  return num;
 };
+let c0 = false;
+const obj = { includes: f113586, indexOf: f113586 };
+
+export default obj;

@@ -1,10 +1,10 @@
-// Module ID: 19524
-// Function ID: 19525
+// Module ID: 19526
+// Function ID: 19527
 // Name: allowConjureBotPermissions
 // Dependencies: [5, 7936, 7887, 7884, 1114, 4434, 2]
 // Exports: default
 
-// Module 19524 (allowConjureBotPermissions)
+// Module 19526 (allowConjureBotPermissions)
 import ConjureActionCreators from "ConjureActionCreators" /* 7884 */;
 import conjureBotPermissions from "conjureBotPermissions" /* 7887 */;
 import ConjureConnectionStore from "ConjureConnectionStore" /* 7936 */;
@@ -29,7 +29,7 @@ let obj = function _allowConjureBotPermissions() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -89,7 +89,7 @@ let obj = function _allowConjureBotPermissions() {
             closure_132_4(closure_0, formatToPlainString(vdTDw0, obj7));
           }
           c7 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp29) {
         c7 = 3;

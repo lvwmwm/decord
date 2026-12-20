@@ -1,11 +1,11 @@
-// Module ID: 17187
-// Function ID: 17188
+// Module ID: 17190
+// Function ID: 17191
 // Name: handleDisableAccount
-// Dependencies: [5, 5163, 1391, 17188, 1114, 7423, 5734, 17144, 2]
+// Dependencies: [5, 5163, 1391, 17191, 1114, 7423, 5734, 17147, 2]
 // Exports: default
 
-// Module 17187 (handleDisableAccount)
-import TeamActionCreatorsDefault from "TeamActionCreators" /* 17188 */;
+// Module 17190 (handleDisableAccount)
+import TeamActionCreatorsDefault from "TeamActionCreators" /* 17191 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import GuildStore from "GuildStore" /* 5163 */;
 import UserStore from "UserStore" /* 1391 */;
@@ -28,7 +28,7 @@ let obj = function _hasOwnedTeams() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c2;
@@ -159,7 +159,7 @@ obj = function _showAccountRemovalAlert() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -231,7 +231,7 @@ obj = function _showAccountRemovalAlert() {
             return obj;
           }
           c4 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp42) {
         c4 = 3;

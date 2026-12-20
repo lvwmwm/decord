@@ -1,17 +1,17 @@
-// Module ID: 19331
-// Function ID: 19332
+// Module ID: 19334
+// Function ID: 19335
 // Name: ResourcesRow
-// Dependencies: [19, 17, 19332, 21, 5299, 575, 19333, 13565, 5736, 19334, 2127, 6933, 5827, 1114, 2]
+// Dependencies: [19, 17, 19335, 21, 5299, 575, 19336, 13566, 5736, 19337, 2127, 6933, 5827, 1114, 2]
 // Exports: default
 
-// Module 19331 (ResourcesRow)
+// Module 19334 (ResourcesRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import asyncRequire from "asyncRequire" /* 2127 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13565 */;
-import OnboardingHomeConstants from "OnboardingHomeConstants" /* 19332 */;
-import useResourceChannelsDefault from "useResourceChannels" /* 19333 */;
+import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13566 */;
+import OnboardingHomeConstants from "OnboardingHomeConstants" /* 19335 */;
+import useResourceChannelsDefault from "useResourceChannels" /* 19336 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5299 */;
@@ -73,7 +73,7 @@ export default function ResourcesRow(guildId) {
       onPress() {
           const obj = ActionSheetActionCreatorsDefault;
           const obj2 = { guildId };
-          obj.openLazy(asyncRequire(19334, dependencyMap.paths), closure_4, obj2);
+          obj.openLazy(asyncRequire(19337, dependencyMap.paths), closure_4, obj2);
         },
       children: closure_5(Text, obj3)
     };

@@ -1,10 +1,10 @@
-// Module ID: 15598
-// Function ID: 15599
+// Module ID: 15601
+// Function ID: 15602
 // Name: ProfilePendingImageUtils
 // Dependencies: [7427, 1258, 2]
 // Exports: createPendingImage
 
-// Module 15598 (ProfilePendingImageUtils)
+// Module 15601 (ProfilePendingImageUtils)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7427 */;
 import size from "module_2" /* 2 */;

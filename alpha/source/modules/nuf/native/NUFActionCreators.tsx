@@ -1,21 +1,21 @@
-// Module ID: 13982
-// Function ID: 13983
+// Module ID: 13983
+// Function ID: 13984
 // Name: NUFActionCreators
-// Dependencies: [5, 13954, 7543, 1391, 13983, 1071, 7419, 572, 5875, 13984, 2127, 14067, 14070, 14071, 1091, 13957, 13961, 2]
+// Dependencies: [5, 13955, 7543, 1391, 13984, 1071, 7419, 572, 5875, 13985, 2127, 14068, 14071, 14072, 1091, 13958, 13962, 2]
 // Exports: closeDiscoverabilityModal, nextOnboardingStep, openDiscoverabilityModal, previousOnboardingStep, startContactSyncForDiscoverability, startOnboarding, toggleDiscoverabilityForUser, transitionToHubEmailConnectionModal, transitionToNUFGuildTemplatesModal
 
-// Module 13982 (NUFActionCreators)
+// Module 13983 (NUFActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5875 */;
 import CreateGuildConstants from "CreateGuildConstants" /* 7419 */;
-import ContactSyncUtils from "ContactSyncUtils" /* 13957 */;
-import ContactSyncActionCreatorsDefault from "ContactSyncActionCreators" /* 13961 */;
-import NUFConstants from "NUFConstants" /* 13983 */;
-import HubEmailConnectionModalActionCreatorsDefault from "HubEmailConnectionModalActionCreators" /* 14067 */;
-import nuf_NUFActionCreators from "nuf/NUFActionCreators" /* 14070 */;
+import ContactSyncUtils from "ContactSyncUtils" /* 13958 */;
+import ContactSyncActionCreatorsDefault from "ContactSyncActionCreators" /* 13962 */;
+import NUFConstants from "NUFConstants" /* 13984 */;
+import HubEmailConnectionModalActionCreatorsDefault from "HubEmailConnectionModalActionCreators" /* 14068 */;
+import nuf_NUFActionCreators from "nuf/NUFActionCreators" /* 14071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ContactSyncModalStore from "ContactSyncModalStore" /* 13954 */;
+import ContactSyncModalStore from "ContactSyncModalStore" /* 13955 */;
 import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7543 */;
 import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
@@ -44,7 +44,7 @@ let modalConfig = function _startContactSyncForDiscoverability() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -106,7 +106,7 @@ let modalConfig = function _startContactSyncForDiscoverability() {
           return obj;
         } else {
           c3 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp22) {
         c3 = 3;

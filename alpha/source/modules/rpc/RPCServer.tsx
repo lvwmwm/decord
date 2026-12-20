@@ -1,7 +1,7 @@
 // Module ID: 7858
 // Function ID: 7859
 // Name: RPCServer
-// Dependencies: [5, 5985, 1071, 12, 7859, 7861, 7863, 1259, 38, 7864, 7866, 5146, 1088, 2]
+// Dependencies: [5, 5985, 1071, 12, 7859, 7861, 7863, 1259, 38, 7864, 7866, 5147, 1088, 2]
 
 // Module 7858 (RPCServer)
 import _modDef12 from "module_12" /* 12 */;
@@ -87,7 +87,7 @@ class RPCServer {
     this.onDisconnect(abortController, arg1);
   }
   handleRequest(socket, arg1) {
-    const f130215 = function() {
+    const f130244 = function() {
       return closure_0(...arguments);
     };
     let closure_2 = arg1;
@@ -148,7 +148,7 @@ class RPCServer {
           } else if (arg0 === 2) {
             return { value, done: true };
           } else {
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -221,8 +221,8 @@ class RPCServer {
         }
       })();
     });
-    const then2 = then(f130215).then;
-    then(f130215);
+    const then2 = then(f130244).then;
+    then(f130244);
     let closure_0 = self((command) => {
       let closure_1;
       let c3 = 0;

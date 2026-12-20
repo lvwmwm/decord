@@ -1,10 +1,10 @@
-// Module ID: 18225
-// Function ID: 18226
+// Module ID: 18228
+// Function ID: 18229
 // Name: DevToolsCampaignsScreen
-// Dependencies: [5, 32, 19, 17, 21, 5299, 575, 18226, 9762, 7776, 7037, 6769, 5827, 5826, 5841, 5736, 7015, 6924, 18228, 18229, 18230, 2127, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5299, 575, 18229, 9762, 7776, 7037, 6769, 5827, 5826, 5841, 5736, 7015, 6924, 18231, 18232, 18233, 2127, 2]
 // Exports: default
 
-// Module 18225 (DevToolsCampaignsScreen)
+// Module 18228 (DevToolsCampaignsScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
@@ -12,8 +12,8 @@ import TableRowGroup3 from "TableRowGroup" /* 7015 */;
 import TextInput_TextInput from "TextInput/TextInput" /* 7037 */;
 import ActionSheet2 from "ActionSheet" /* 7776 */;
 import CampaignDevToolsUtils from "CampaignDevToolsUtils" /* 9762 */;
-import useCampaignDevTools from "useCampaignDevTools" /* 18226 */;
-import MobileBottomSheetCopy from "MobileBottomSheetCopy" /* 18229 */;
+import useCampaignDevTools from "useCampaignDevTools" /* 18229 */;
+import MobileBottomSheetCopy from "MobileBottomSheetCopy" /* 18232 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -44,7 +44,7 @@ function CampaignPicker() {
   let require;
   let selectedId;
   let tmp5;
-  const tmp2 = loading(18226)();
+  const tmp2 = loading(18229)();
   ({ select: require, error, loading } = tmp2);
   ({ campaignsLoading, componentsLoading } = tmp2);
   ({ campaigns, selectedId, reload } = tmp2);
@@ -113,7 +113,7 @@ function CampaignPicker() {
                 const obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "JSON", done: "+95" };
+                return { value: "JSON", done: null };
               }
             } else {
               try {
@@ -145,7 +145,7 @@ function CampaignPicker() {
                     obj.hideActionSheet();
                   }
                   c2 = 3;
-                  return { value: "JSON", done: "+95" };
+                  return { value: "JSON", done: null };
                 }
               } catch (tmp10) {
                 c2 = 3;

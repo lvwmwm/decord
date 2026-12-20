@@ -1,10 +1,10 @@
-// Module ID: 18730
-// Function ID: 18731
+// Module ID: 18733
+// Function ID: 18734
 // Name: VoiceUsers
-// Dependencies: [19, 17, 5212, 21, 5299, 575, 11245, 9183, 9395, 504, 18731, 5865, 1114, 13801, 5827, 17627, 12794, 18735, 2]
+// Dependencies: [19, 17, 5212, 21, 5299, 575, 11245, 9183, 9395, 504, 18734, 5865, 1114, 13802, 5827, 17630, 12795, 18738, 2]
 // Exports: default, getAudienceItemHeight
 
-// Module 18730 (VoiceUsers)
+// Module 18733 (VoiceUsers)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
@@ -12,7 +12,7 @@ import Text_Text from "Text/Text" /* 5827 */;
 import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5865 */;
 import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9183 */;
 import ChannelListLayout from "ChannelListLayout" /* 11245 */;
-import HeadphonesIcon from "HeadphonesIcon" /* 13801 */;
+import HeadphonesIcon from "HeadphonesIcon" /* 13802 */;
 import react_mod from "react" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5212 */;
 import Fragment from "Fragment" /* 21 */;
@@ -106,7 +106,7 @@ let closure_12 = react.memo(function VoiceStateUserItem(voiceState) {
   }
   const obj3 = { style: userCollapsedOverlap, children: closure_6(tmpResult, obj6, user.id) };
   obj6 = { user, member, mute: null, deaf: null, selfVideo: null, selfMute: null, selfDeaf: null, suppress: null, collapsed, sessionId: result.sessionId, channel, isGuest };
-  tmpResult = tmp(18731);
+  tmpResult = tmp(18734);
   if (member == null) {
     member = storeMember;
   }

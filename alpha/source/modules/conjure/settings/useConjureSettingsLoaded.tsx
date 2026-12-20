@@ -1,10 +1,10 @@
-// Module ID: 19546
-// Function ID: 19547
+// Module ID: 19548
+// Function ID: 19549
 // Name: useConjureSettingsLoaded
 // Dependencies: [7950, 504, 2]
 // Exports: default
 
-// Module 19546 (useConjureSettingsLoaded)
+// Module 19548 (useConjureSettingsLoaded)
 import ConjureSettingsStore from "ConjureSettingsStore" /* 7950 */;
 import size from "module_2" /* 2 */;
 

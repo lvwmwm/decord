@@ -1,10 +1,10 @@
-// Module ID: 17704
-// Function ID: 17705
+// Module ID: 17707
+// Function ID: 17708
 // Name: openRoleSubscriptionsPurchasePage
 // Dependencies: [1071, 5157, 1100, 2]
 // Exports: default
 
-// Module 17704 (openRoleSubscriptionsPurchasePage)
+// Module 17707 (openRoleSubscriptionsPurchasePage)
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1100 */;
 import ChannelConstants from "ChannelConstants" /* 5157 */;

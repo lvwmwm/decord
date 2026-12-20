@@ -1,10 +1,10 @@
-// Module ID: 13597
-// Function ID: 13598
+// Module ID: 13598
+// Function ID: 13599
 // Name: useAvailableAndAddedGuilds
-// Dependencies: [5, 32, 19, 5163, 5231, 6164, 13591, 1071, 504, 5836, 13595, 2]
+// Dependencies: [5, 32, 19, 5163, 5231, 6164, 13592, 1071, 504, 5836, 13596, 2]
 // Exports: default
 
-// Module 13597 (useAvailableAndAddedGuilds)
+// Module 13598 (useAvailableAndAddedGuilds)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
@@ -12,7 +12,7 @@ import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5163 */;
 import PermissionStore from "PermissionStore" /* 5231 */;
 import SortedGuildStore from "SortedGuildStore" /* 6164 */;
-import GuildDirectoryStore from "GuildDirectoryStore" /* 13591 */;
+import GuildDirectoryStore from "GuildDirectoryStore" /* 13592 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -62,7 +62,7 @@ export default function useAvailableAndAddedGuilds(arg0, arg1) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -94,7 +94,7 @@ export default function useAvailableAndAddedGuilds(arg0, arg1) {
           } else {
             closure_128_2(false);
             c2 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp14) {
           c2 = 3;

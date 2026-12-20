@@ -1,13 +1,13 @@
-// Module ID: 14735
-// Function ID: 14736
+// Module ID: 14736
+// Function ID: 14737
 // Name: beginConsoleTransfer
-// Dependencies: [5, 1071, 14736, 14738, 5736, 14745, 2127, 1267, 14748, 2]
+// Dependencies: [5, 1071, 14737, 14739, 5736, 14746, 2127, 1267, 14749, 2]
 // Exports: beginConsoleTransfer
 
-// Module 14735 (beginConsoleTransfer)
+// Module 14736 (beginConsoleTransfer)
 import Constants from "Constants" /* 1071 */;
-import GameConsoleActionCreators from "GameConsoleActionCreators" /* 14736 */;
-import transferToXboxDefault from "transferToXbox" /* 14748 */;
+import GameConsoleActionCreators from "GameConsoleActionCreators" /* 14737 */;
+import transferToXboxDefault from "transferToXbox" /* 14749 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -29,7 +29,7 @@ let obj = function _beginConsoleTransfer() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -92,7 +92,7 @@ let obj = function _beginConsoleTransfer() {
             return { value, done: true };
           }
           c5 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         } catch (tmp35) {
           c5 = 3;
           throw tmp35;

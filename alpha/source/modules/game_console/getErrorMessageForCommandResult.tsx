@@ -1,9 +1,9 @@
-// Module ID: 20618
-// Function ID: 20619
+// Module ID: 20620
+// Function ID: 20621
 // Dependencies: [8009, 1114, 2197, 2]
 // Exports: default
 
-// Module 20618
+// Module 20620
 import intl14 from "intl" /* 1114 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2197 */;
 import GameConsoleConstants from "GameConsoleConstants" /* 8009 */;

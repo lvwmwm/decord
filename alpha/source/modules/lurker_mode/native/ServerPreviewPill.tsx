@@ -1,10 +1,10 @@
-// Module ID: 18782
-// Function ID: 18783
+// Module ID: 18785
+// Function ID: 18786
 // Name: ServerPreviewPill
 // Dependencies: [19, 17, 21, 5299, 575, 5827, 1114, 2]
 // Exports: default
 
-// Module 18782 (ServerPreviewPill)
+// Module 18785 (ServerPreviewPill)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

@@ -1,10 +1,10 @@
-// Module ID: 16891
-// Function ID: 16892
+// Module ID: 16894
+// Function ID: 16895
 // Name: EditUserProfileAvatar
-// Dependencies: [19, 17, 5300, 5212, 21, 5299, 7734, 7761, 2182, 8788, 8798, 504, 16892, 5736, 16893, 2127, 16885, 16885, 8786, 8795, 5127, 8974, 16894, 16887, 1114, 6933, 10986, 1189, 2]
+// Dependencies: [19, 17, 5300, 5212, 21, 5299, 7734, 7761, 2182, 8788, 8798, 504, 16895, 5736, 16896, 2127, 16888, 16888, 8786, 8795, 5127, 8974, 16897, 16890, 1114, 6933, 10986, 1189, 2]
 // Exports: default
 
-// Module 16891 (EditUserProfileAvatar)
+// Module 16894 (EditUserProfileAvatar)
 import react_native from "react-native" /* 17 */;
 import asyncRequire from "asyncRequire" /* 2127 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
@@ -155,7 +155,7 @@ export default function EditUserProfileAvatar(user) {
       guildId: tmp8,
       analyticsLocations
     };
-    const tmp4 = asyncRequire(16893, dependencyMap.paths);
+    const tmp4 = asyncRequire(16896, dependencyMap.paths);
     if (!flag) {
       editAvatarDecoration = function editAvatarDecoration() {
         const obj = user(flag[18]);

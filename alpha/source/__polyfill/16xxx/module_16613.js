@@ -1,17 +1,17 @@
 // Module ID: 16613
 // Function ID: 16614
-// Dependencies: [16588]
+// Dependencies: [16594, 16614]
 
 // Module 16613
-import _mod16588 from "module_16588" /* 16588 */;
+import _mod16594 from "module_16594" /* 16594 */;
 
-let fn;
-if (_mod16588) {
-  fn = call.bind(call);
-} else {
-  fn = function() {
-    return call(...arguments);
-  };
-}
+let tmp2;
+const _mod16614 = tmp2(16614);
 
-export default fn;
+export default (arg0, arg1) => {
+  let tmp4;
+  if (!_mod16594(arg0[arg1])) {
+    tmp4 = _mod16614(tmp);
+  }
+  return tmp4;
+};

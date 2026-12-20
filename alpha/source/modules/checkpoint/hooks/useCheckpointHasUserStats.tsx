@@ -1,12 +1,12 @@
-// Module ID: 13172
-// Function ID: 13173
+// Module ID: 13173
+// Function ID: 13174
 // Name: useCheckpointHasUserStats
-// Dependencies: [12940, 504, 2]
+// Dependencies: [12941, 504, 2]
 // Exports: default
 
-// Module 13172 (useCheckpointHasUserStats)
+// Module 13173 (useCheckpointHasUserStats)
 import get_initialized from "get initialized" /* 504 */;
-import CheckpointStore2 from "CheckpointStore" /* 12940 */;
+import CheckpointStore2 from "CheckpointStore" /* 12941 */;
 import size from "module_2" /* 2 */;
 
 const CheckpointStore = CheckpointStore2;

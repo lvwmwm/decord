@@ -1,10 +1,10 @@
-// Module ID: 13944
-// Function ID: 13945
+// Module ID: 13945
+// Function ID: 13946
 // Name: GuildDirectoryNicknameUpsellModal
-// Dependencies: [5, 32, 19, 17, 5163, 13934, 21, 5299, 7010, 575, 504, 7420, 7689, 5980, 6775, 5827, 1114, 7036, 1189, 5841, 13935, 13943, 6952, 7436, 6786, 2]
+// Dependencies: [5, 32, 19, 17, 5163, 13935, 21, 5299, 7010, 575, 504, 7420, 7689, 5980, 6775, 5827, 1114, 7036, 1189, 5841, 13936, 13944, 6952, 7436, 6786, 2]
 // Exports: default
 
-// Module 13944 (GuildDirectoryNicknameUpsellModal)
+// Module 13945 (GuildDirectoryNicknameUpsellModal)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1114 */;
@@ -15,7 +15,7 @@ import reactDefault from "react" /* 6786 */;
 import NavigatorHeader from "NavigatorHeader" /* 6952 */;
 import NavigatorConstants from "NavigatorConstants" /* 7010 */;
 import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7420 */;
-import Constants from "Constants" /* 13934 */;
+import Constants from "Constants" /* 13935 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -74,7 +74,7 @@ function GuildDirectoryNicknameUpsell(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -122,7 +122,7 @@ function GuildDirectoryNicknameUpsell(arg0) {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp25) {
           closure_2 = tmp25;

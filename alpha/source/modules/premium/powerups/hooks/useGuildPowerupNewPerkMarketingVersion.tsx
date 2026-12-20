@@ -1,10 +1,10 @@
-// Module ID: 13776
-// Function ID: 13777
+// Module ID: 13777
+// Function ID: 13778
 // Name: useGuildPowerupNewPerkMarketingVersion
 // Dependencies: [19, 5163, 5231, 8598, 1071, 7842, 504, 8517, 9331, 2]
 // Exports: default
 
-// Module 13776 (useGuildPowerupNewPerkMarketingVersion)
+// Module 13777 (useGuildPowerupNewPerkMarketingVersion)
 import Powerups from "Powerups" /* 8517 */;
 import GuildSettingsServerTagUtils from "GuildSettingsServerTagUtils" /* 9331 */;
 import react from "react" /* 19 */;

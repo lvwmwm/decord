@@ -1,10 +1,10 @@
-// Module ID: 15225
-// Function ID: 15226
+// Module ID: 15228
+// Function ID: 15229
 // Name: useUserProfileWidgets
 // Dependencies: [502, 7925, 10913, 504, 2]
 // Exports: default
 
-// Module 15225 (useUserProfileWidgets)
+// Module 15228 (useUserProfileWidgets)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import UserProfileStore from "UserProfileStore" /* 7925 */;
 import WidgetStore from "WidgetStore" /* 10913 */;

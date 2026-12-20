@@ -1,10 +1,10 @@
-// Module ID: 16262
-// Function ID: 16263
+// Module ID: 16265
+// Function ID: 16266
 // Name: UserProfileConnections
-// Dependencies: [19, 17, 2198, 5500, 7786, 1071, 7759, 21, 1189, 5299, 575, 12307, 5818, 5306, 12312, 12313, 8977, 7758, 7545, 1418, 8054, 5687, 6015, 5738, 7768, 6017, 1114, 5827, 6924, 6022, 12807, 5332, 504, 16263, 7785, 7015, 16266, 2]
+// Dependencies: [19, 17, 2198, 5500, 7786, 1071, 7759, 21, 1189, 5299, 575, 12309, 5818, 5306, 12314, 12315, 8977, 7758, 7545, 1418, 8054, 5687, 6015, 5738, 7768, 6017, 1114, 5827, 6924, 6022, 12808, 5332, 504, 16266, 7785, 7015, 16269, 2]
 // Exports: UserProfileAccountConnectionsCard, UserProfileApplicationRoleConnectionsCard
 
-// Module 16262 (UserProfileConnections)
+// Module 16265 (UserProfileConnections)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -18,10 +18,10 @@ import TableRowGroup from "TableRowGroup" /* 7015 */;
 import Constants2 from "Constants" /* 7759 */;
 import ClipboardUtils from "ClipboardUtils" /* 7768 */;
 import MaskedLinkUtils from "MaskedLinkUtils" /* 8054 */;
-import ConnectionMetadataVanityItems from "ConnectionMetadataVanityItems" /* 12307 */;
-import AssetRegistryDefault from "AssetRegistry" /* 12312 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 12313 */;
-import useUserProfileApplicationRoleConnectionsDefault from "useUserProfileApplicationRoleConnections" /* 16266 */;
+import ConnectionMetadataVanityItems from "ConnectionMetadataVanityItems" /* 12309 */;
+import AssetRegistryDefault from "AssetRegistry" /* 12314 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 12315 */;
+import useUserProfileApplicationRoleConnectionsDefault from "useUserProfileApplicationRoleConnections" /* 16269 */;
 import react from "react" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2198 */;
 import StreamerModeStore from "StreamerModeStore" /* 5500 */;
@@ -468,8 +468,8 @@ export function UserProfileAccountConnectionsCard(userId) {
   const items1 = [StreamerModeStore];
   const obj3 = userId(504);
   const stateFromStores = obj3.useStateFromStores(items1, () => StreamerModeStore.hidePersonalInformation);
-  ({ connections, appIdentities } = theme(16263)(userId));
-  theme(16263)(userId);
+  ({ connections, appIdentities } = theme(16266)(userId));
+  theme(16266)(userId);
   const tmp6 = theme;
   if (!stateFromStores) {
     const items2 = [];

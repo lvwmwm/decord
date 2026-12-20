@@ -1,16 +1,16 @@
-// Module ID: 19434
-// Function ID: 19435
+// Module ID: 19436
+// Function ID: 19437
 // Name: conjurePublishChanges
-// Dependencies: [5, 19, 2173, 5151, 5206, 5163, 5231, 5241, 1391, 5453, 19415, 7897, 1071, 5454, 12683, 1114, 4434, 19416, 19417, 7887, 10939, 7884, 7924, 5924, 504, 12, 7899, 2]
+// Dependencies: [5, 19, 2173, 5151, 5206, 5163, 5231, 5241, 1391, 5453, 19417, 7897, 1071, 5454, 12684, 1114, 4434, 19418, 19419, 7887, 10939, 7884, 7924, 5924, 504, 12, 7899, 2]
 // Exports: conjurePublishChangesListed, conjurePublishIdentityKnown, readConjureRemovedAppChannels, useConjurePublishChanges
 
-// Module 19434 (conjurePublishChanges)
+// Module 19436 (conjurePublishChanges)
 import Constants from "Constants" /* 1071 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5454 */;
 import conjureAppInServer from "conjureAppInServer" /* 7924 */;
 import ConjurePublishTypes from "ConjurePublishTypes" /* 10939 */;
-import conjurePendingViewPlacement from "conjurePendingViewPlacement" /* 19416 */;
-import conjureViewPlacement from "conjureViewPlacement" /* 19417 */;
+import conjurePendingViewPlacement from "conjurePendingViewPlacement" /* 19418 */;
+import conjureViewPlacement from "conjureViewPlacement" /* 19419 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;
@@ -21,7 +21,7 @@ import PermissionStore from "PermissionStore" /* 5231 */;
 import RelationshipStore from "RelationshipStore" /* 5241 */;
 import UserStore from "UserStore" /* 1391 */;
 import ConjureProjectStore_mod from "ConjureProjectStore" /* 5453 */;
-import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 19415 */;
+import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 19417 */;
 import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7897 */;
 import size from "module_2" /* 2 */;
 
@@ -564,7 +564,7 @@ let obj = function _loadApplication() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -610,7 +610,7 @@ let obj = function _loadApplication() {
           c4 = 0;
           closure_130_20.delete(closure_0);
           c6 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp25) {
         closure_3 = tmp25;
@@ -662,7 +662,7 @@ obj = function _hydrateConjurePublishApplications() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -699,7 +699,7 @@ obj = function _hydrateConjurePublishApplications() {
           return obj;
         }
         c1 = 3;
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       } catch (tmp9) {
         c1 = 3;
         throw tmp9;
@@ -958,7 +958,7 @@ export function useConjurePublishChanges(id) {
   const stateFromStoresObject = obj.useStateFromStoresObject(items, () => {
     obj = readConjurePublishChangesInput(id);
     if (obj == null) {
-      obj = { project: null, status: null, liveApplication: null, previewApplication: null, pendingBotPermissions: null, liveCoverImage: "t", previewCoverImage: "AnalyticEvents", removedBotPermissions: "BG" };
+      obj = { project: null, status: null, liveApplication: null, previewApplication: null, pendingBotPermissions: null, liveCoverImage: "t", previewCoverImage: "clearTimeout", removedBotPermissions: "__bundleData" };
     }
     return obj;
   }, items1);

@@ -1,10 +1,10 @@
-// Module ID: 20226
-// Function ID: 20227
+// Module ID: 20228
+// Function ID: 20229
 // Name: SimpleGuild
-// Dependencies: [19, 17, 5169, 9169, 5163, 1071, 21, 5299, 6775, 20227, 504, 20228, 20230, 1114, 18992, 6863, 575, 20229, 2]
+// Dependencies: [19, 17, 5169, 9169, 5163, 1071, 21, 5299, 6775, 20229, 504, 20230, 20232, 1114, 18995, 6863, 575, 20231, 2]
 // Exports: default
 
-// Module 20226 (SimpleGuild)
+// Module 20228 (SimpleGuild)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;

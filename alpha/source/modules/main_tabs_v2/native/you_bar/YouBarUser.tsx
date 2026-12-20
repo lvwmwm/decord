@@ -1,15 +1,15 @@
-// Module ID: 19055
-// Function ID: 19056
+// Module ID: 19058
+// Function ID: 19059
 // Name: YouBarUser
-// Dependencies: [19, 17, 1391, 17545, 21, 5299, 575, 504, 1661, 5838, 5499, 19056, 19057, 19058, 2]
+// Dependencies: [19, 17, 1391, 17548, 21, 5299, 575, 504, 1661, 5838, 5499, 19059, 19060, 19061, 2]
 
-// Module 19055 (YouBarUser)
+// Module 19058 (YouBarUser)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import spring_spring from "spring/spring" /* 5838 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1391 */;
-import YouBarConstants from "YouBarConstants" /* 17545 */;
+import YouBarConstants from "YouBarConstants" /* 17548 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
@@ -86,8 +86,8 @@ const memoResult = react.memo(function YouBarUser(isCondensed) {
     if (null != name) {
       obj3 = { style: tmp.youButton, children: items4 };
       const obj5 = { isLargeAvatar: !isCondensed, onPress: onAvatarPress, coachmarkAnchorRef: avatarCoachmarkAnchorRef };
-      items4 = [closure_9(sharedValue(19057), obj5), ];
-      const obj6 = { style: items5, children: closure_9(sharedValue(19058), obj7) };
+      items4 = [closure_9(sharedValue(19060), obj5), ];
+      const obj6 = { style: items5, children: closure_9(sharedValue(19061), obj7) };
       items5 = [tmp.userText, animatedStyle, { flexShrink: 1 }];
       const View2 = tmp11(1661).View;
       obj7 = { userId: stateFromStores.id, username: name };
@@ -96,7 +96,7 @@ const memoResult = react.memo(function YouBarUser(isCondensed) {
     return tmp13(View, obj3);
   }
   const obj8 = { style: tmp.youButton, children: items6 };
-  items6 = [closure_9(sharedValue(19056), { isLarge: !isCondensed }), ];
+  items6 = [closure_9(sharedValue(19059), { isLarge: !isCondensed }), ];
   const obj9 = { style: items7, children: closure_9(View, obj10) };
   items7 = [tmp.userText, animatedStyle, { flexShrink: 1 }];
   obj10 = { style: tmp.placeholder };

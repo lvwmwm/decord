@@ -1,10 +1,10 @@
-// Module ID: 18250
-// Function ID: 18251
+// Module ID: 18253
+// Function ID: 18254
 // Name: DevToolsDisplayNameEffectsBenchmarkScreen
-// Dependencies: [32, 19, 17, 1391, 1400, 21, 1402, 10557, 1114, 10553, 3426, 5299, 575, 5826, 5827, 5841, 10550, 10551, 504, 18251, 7015, 6924, 12805, 6616, 2]
+// Dependencies: [32, 19, 17, 1391, 1400, 21, 1402, 10557, 1114, 10553, 3426, 5299, 575, 5826, 5827, 5841, 10550, 10551, 504, 18254, 7015, 6924, 12806, 6616, 2]
 // Exports: default
 
-// Module 18250 (DevToolsDisplayNameEffectsBenchmarkScreen)
+// Module 18253 (DevToolsDisplayNameEffectsBenchmarkScreen)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import DisplayNameStylesConstants from "DisplayNameStylesConstants" /* 1400 */;

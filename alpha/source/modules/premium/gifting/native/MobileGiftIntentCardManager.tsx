@@ -1,11 +1,11 @@
-// Module ID: 20690
-// Function ID: 20691
+// Module ID: 20692
+// Function ID: 20693
 // Name: MobileGiftIntentCardManager
-// Dependencies: [8710, 5151, 6235, 5203, 8718, 1393, 20691, 1092, 5127, 10581, 5834, 1267, 5146, 10693, 2]
+// Dependencies: [8710, 5151, 6235, 5203, 8718, 1393, 20693, 1092, 5127, 10581, 5834, 1267, 5147, 10693, 2]
 
-// Module 20690 (MobileGiftIntentCardManager)
+// Module 20692 (MobileGiftIntentCardManager)
 import ChannelTypes from "ChannelTypes" /* 1092 */;
-import Timers from "Timers" /* 5146 */;
+import Timers from "Timers" /* 5147 */;
 import UserAffinitiesActionCreators from "UserAffinitiesActionCreators" /* 10693 */;
 import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8710 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
@@ -13,7 +13,7 @@ import MessageStore from "MessageStore" /* 6235 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
 import PremiumGiftingIntentStore from "PremiumGiftingIntentStore" /* 8718 */;
 import PremiumConstants from "PremiumConstants" /* 1393 */;
-import GiftIntentReconcilingManager from "GiftIntentReconcilingManager" /* 20691 */;
+import GiftIntentReconcilingManager from "GiftIntentReconcilingManager" /* 20693 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

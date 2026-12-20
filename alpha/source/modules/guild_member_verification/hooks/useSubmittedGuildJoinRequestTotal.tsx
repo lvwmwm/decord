@@ -1,10 +1,10 @@
-// Module ID: 18819
-// Function ID: 18820
+// Module ID: 18822
+// Function ID: 18823
 // Name: useSubmittedGuildJoinRequestTotal
 // Dependencies: [6132, 504, 2]
 // Exports: useSubmittedGuildJoinRequestTotal
 
-// Module 18819 (useSubmittedGuildJoinRequestTotal)
+// Module 18822 (useSubmittedGuildJoinRequestTotal)
 import GuildJoinRequestStore from "GuildJoinRequestStore" /* 6132 */;
 import size from "module_2" /* 2 */;
 

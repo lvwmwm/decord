@@ -1,10 +1,10 @@
-// Module ID: 18221
-// Function ID: 18222
+// Module ID: 18224
+// Function ID: 18225
 // Name: DevToolsGuildPowerupsScreen
-// Dependencies: [5, 19, 17, 1234, 13836, 5163, 5669, 18222, 1071, 21, 5299, 575, 1288, 2177, 8590, 13763, 18123, 7779, 13769, 5132, 5135, 1636, 504, 5827, 7015, 6924, 2]
+// Dependencies: [5, 19, 17, 1234, 13837, 5163, 5669, 18225, 1071, 21, 5299, 575, 1288, 2177, 8590, 13764, 18126, 7779, 13770, 5132, 5135, 1636, 504, 5827, 7015, 6924, 2]
 // Exports: default
 
-// Module 18221 (DevToolsGuildPowerupsScreen)
+// Module 18224 (DevToolsGuildPowerupsScreen)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
@@ -13,16 +13,16 @@ import _modDef2177 from "module_2177" /* 2177 */;
 import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5132 */;
 import dismissible_content from "dismissible_content" /* 5135 */;
 import TableSwitchRow2 from "TableSwitchRow" /* 7779 */;
-import GuildDismissibleContentUtils from "GuildDismissibleContentUtils" /* 13769 */;
-import toggleDismissibleContentDismissStateDefault from "toggleDismissibleContentDismissState" /* 18123 */;
+import GuildDismissibleContentUtils from "GuildDismissibleContentUtils" /* 13770 */;
+import toggleDismissibleContentDismissStateDefault from "toggleDismissibleContentDismissState" /* 18126 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
-import AppliedGuildBoostStore from "AppliedGuildBoostStore" /* 13836 */;
+import AppliedGuildBoostStore from "AppliedGuildBoostStore" /* 13837 */;
 import GuildStore from "GuildStore" /* 5163 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5669 */;
-import DevToolsGuildPowerupsConstants from "DevToolsGuildPowerupsConstants" /* 18222 */;
+import DevToolsGuildPowerupsConstants from "DevToolsGuildPowerupsConstants" /* 18225 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
@@ -62,7 +62,7 @@ let obj = function _setWarningBoosts() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -105,7 +105,7 @@ let obj = function _setWarningBoosts() {
           const obj2 = closure_132_0(closure_132_2[15]);
           const guildBoostEntitlements = obj2.fetchGuildBoostEntitlements(closure_0, true);
           c6 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp19) {
         c6 = 3;
@@ -128,7 +128,7 @@ obj = function _sendPowerupsSystemMessage() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -159,7 +159,7 @@ obj = function _sendPowerupsSystemMessage() {
           return obj;
         } else {
           c1 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp8) {
         c1 = 3;

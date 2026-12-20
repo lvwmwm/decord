@@ -1,13 +1,13 @@
-// Module ID: 15971
-// Function ID: 15972
+// Module ID: 15974
+// Function ID: 15975
 // Name: LabsFeedbackStore
-// Dependencies: [1391, 15972, 15973, 504, 572, 2]
+// Dependencies: [1391, 15975, 15976, 504, 572, 2]
 
-// Module 15971 (LabsFeedbackStore)
+// Module 15974 (LabsFeedbackStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import LabsFeedbackGate from "LabsFeedbackGate" /* 15972 */;
-import LabsFeedbackTypes from "LabsFeedbackTypes" /* 15973 */;
+import LabsFeedbackGate from "LabsFeedbackGate" /* 15975 */;
+import LabsFeedbackTypes from "LabsFeedbackTypes" /* 15976 */;
 import UserStore from "UserStore" /* 1391 */;
 import size from "module_2" /* 2 */;
 

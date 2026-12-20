@@ -1,15 +1,15 @@
-// Module ID: 18495
-// Function ID: 18496
+// Module ID: 18498
+// Function ID: 18499
 // Name: ParentalControlsGoreMediaFiltersFriendsDMsSetting
-// Dependencies: [8416, 8558, 17197, 8745, 17201, 17207, 1114, 1198, 12146, 2]
+// Dependencies: [8416, 8558, 17200, 8745, 17204, 17210, 1114, 1198, 12148, 2]
 
-// Module 18495 (ParentalControlsGoreMediaFiltersFriendsDMsSetting)
+// Module 18498 (ParentalControlsGoreMediaFiltersFriendsDMsSetting)
 import intl3 from "intl" /* 1114 */;
 import SettingsConstants from "SettingsConstants" /* 8558 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 17197 */;
-import FamilyCenterControlledSettingsUtils from "FamilyCenterControlledSettingsUtils" /* 17201 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 17200 */;
+import FamilyCenterControlledSettingsUtils from "FamilyCenterControlledSettingsUtils" /* 17204 */;
 import FamilyCenterStore from "FamilyCenterStore" /* 8416 */;
-import SettingBuilders from "SettingBuilders" /* 12146 */;
+import SettingBuilders from "SettingBuilders" /* 12148 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
@@ -41,7 +41,7 @@ let obj = {
     let items;
     const selectedTeenId = FamilyCenterStore.getSelectedTeenId();
     if (null != selectedTeenId) {
-      let obj = selectedTeenId(17201);
+      let obj = selectedTeenId(17204);
       const goreContentFriendDm = obj.getGoreContentSettingOrDefault(selectedTeenId).goreContentFriendDm;
       let obj2 = {
         title: intl.string(selectedTeenId(1114).t["16/3Bi"]),
@@ -54,8 +54,8 @@ let obj = {
         currentValue: goreContentFriendDm,
         excluded: items
       };
-      const handleSensitiveMediaFilterPress = selectedTeenId(17207).handleSensitiveMediaFilterPress;
-      selectedTeenId(17207);
+      const handleSensitiveMediaFilterPress = selectedTeenId(17210).handleSensitiveMediaFilterPress;
+      selectedTeenId(17210);
       intl = selectedTeenId(1114).intl;
       intl2 = selectedTeenId(1114).intl;
       items = [selectedTeenId(1198).ExplicitContentRedaction.SHOW];

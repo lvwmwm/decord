@@ -1,10 +1,10 @@
-// Module ID: 14689
-// Function ID: 14690
+// Module ID: 14690
+// Function ID: 14691
 // Name: ChannelCallConnectingScreen
-// Dependencies: [19, 17, 5489, 2139, 5231, 5490, 10002, 1071, 1082, 21, 5299, 10032, 5736, 7720, 1633, 7063, 14690, 5924, 14677, 10808, 14727, 14728, 1114, 2026, 5654, 6141, 6116, 14729, 14626, 504, 14733, 13700, 14734, 14735, 14751, 575, 14554, 14752, 2]
+// Dependencies: [19, 17, 5489, 2139, 5231, 5490, 10002, 1071, 1082, 21, 5299, 10032, 5736, 7720, 1633, 7063, 14691, 5924, 14678, 10808, 14728, 14729, 1114, 2026, 5654, 6141, 6116, 14730, 14627, 504, 14734, 13701, 14735, 14736, 14752, 575, 14555, 14753, 2]
 // Exports: CallConnectingActionBar, ChannelCallConnectingHeader, showVoiceSettingsActionSheet
 
-// Module 14689 (ChannelCallConnectingScreen)
+// Module 14690 (ChannelCallConnectingScreen)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
@@ -20,12 +20,12 @@ import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7720 */;
 import ChannelCallStore from "ChannelCallStore" /* 10002 */;
 import useActionBarHeight from "useActionBarHeight" /* 10032 */;
 import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10808 */;
-import UserSettingsVoiceDefault from "UserSettingsVoice" /* 14690 */;
-import VoiceChatHeaderIconDefault from "VoiceChatHeaderIcon" /* 14727 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14728 */;
-import ChannelCallMicButton from "ChannelCallMicButton" /* 14729 */;
-import coercePlatformTypeToConsoleType from "coercePlatformTypeToConsoleType" /* 14734 */;
-import beginConsoleTransfer from "beginConsoleTransfer" /* 14735 */;
+import UserSettingsVoiceDefault from "UserSettingsVoice" /* 14691 */;
+import VoiceChatHeaderIconDefault from "VoiceChatHeaderIcon" /* 14728 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14729 */;
+import ChannelCallMicButton from "ChannelCallMicButton" /* 14730 */;
+import coercePlatformTypeToConsoleType from "coercePlatformTypeToConsoleType" /* 14735 */;
+import beginConsoleTransfer from "beginConsoleTransfer" /* 14736 */;
 import react_mod from "react" /* 19 */;
 import GameConsoleStore from "GameConsoleStore" /* 5489 */;
 import MediaEngineStore from "MediaEngineStore" /* 2139 */;
@@ -169,7 +169,7 @@ export function ChannelCallConnectingHeader(channel) {
   channel = channel.channel;
   const tmp = closure_15();
   const tmp4 = useChannelNameDefault(channel);
-  let obj = channel(14677);
+  let obj = channel(14678);
   const isVoiceChannelLocked = obj.useIsVoiceChannelLocked(channel);
   let fn = null;
   if (PermissionStore.can(Permissions.CREATE_INSTANT_INVITE, channel)) {

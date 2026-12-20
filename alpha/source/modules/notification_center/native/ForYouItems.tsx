@@ -1,9 +1,9 @@
-// Module ID: 19182
-// Function ID: 19183
+// Module ID: 19185
+// Function ID: 19186
 // Name: ForYouItems
-// Dependencies: [5, 32, 19, 17, 5300, 2173, 5151, 5163, 1391, 19176, 1071, 5979, 21, 5299, 5827, 575, 5860, 19181, 1114, 1409, 8681, 8527, 11796, 11535, 8317, 504, 8665, 1189, 13908, 19183, 1508, 6051, 6087, 9173, 1259, 15141, 11456, 12360, 6018, 12383, 2127, 5736, 19184, 6043, 19178, 5308, 7773, 19185, 19186, 11, 6933, 1382, 19187, 9174, 16293, 1509, 5127, 9189, 19197, 19198, 19199, 19200, 19201, 19207, 674, 19208, 19209, 1258, 19180, 8950, 11977, 7694, 19210, 2]
+// Dependencies: [5, 32, 19, 17, 5300, 2173, 5151, 5163, 1391, 19179, 1071, 5979, 21, 5299, 5827, 575, 5860, 19184, 1114, 1409, 8681, 8527, 11796, 11535, 8317, 504, 8665, 1189, 13909, 19186, 1508, 6051, 6087, 9173, 1259, 15144, 11456, 12362, 6018, 12385, 2127, 5736, 19187, 6043, 19181, 5308, 7773, 19188, 19189, 11, 6933, 1382, 19190, 9174, 16296, 1509, 5127, 9189, 19200, 19201, 19202, 19203, 19204, 19210, 674, 19211, 19212, 1258, 19183, 8950, 11977, 7694, 19213, 2]
 
-// Module 19182 (ForYouItems)
+// Module 19185 (ForYouItems)
 import nativeDefault from "native" /* 575 */;
 import _mod674 from "module_674" /* 674 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
@@ -15,17 +15,17 @@ import PushNotificationConstants from "PushNotificationConstants" /* 5979 */;
 import parseURLDefault from "parseURL" /* 6051 */;
 import handleSupportedURLDefault from "handleSupportedURL" /* 6087 */;
 import NotificationCenterItemsTypes from "NotificationCenterItemsTypes" /* 9173 */;
-import ApplicationIconAndNameDefault from "ApplicationIconAndName" /* 13908 */;
-import NotificationCenterStoreActions from "NotificationCenterStoreActions" /* 19180 */;
-import ForYouMentionPlaceholder from "ForYouMentionPlaceholder" /* 19181 */;
-import ForYouReadSectionHeader from "ForYouReadSectionHeader" /* 19197 */;
-import ForYouRecentActivitySectionHeader from "ForYouRecentActivitySectionHeader" /* 19198 */;
-import ForYouHoistedItemsHeader from "ForYouHoistedItemsHeader" /* 19199 */;
-import ForYouSuggestedFriendsSectionHeaderDefault from "ForYouSuggestedFriendsSectionHeader" /* 19200 */;
-import ForYouSuggestedFriendRowDefault from "ForYouSuggestedFriendRow" /* 19201 */;
-import ForYouShowAllRow from "ForYouShowAllRow" /* 19207 */;
-import ForYouUnreadClearedState from "ForYouUnreadClearedState" /* 19208 */;
-import ForYouLoadMore from "ForYouLoadMore" /* 19209 */;
+import ApplicationIconAndNameDefault from "ApplicationIconAndName" /* 13909 */;
+import NotificationCenterStoreActions from "NotificationCenterStoreActions" /* 19183 */;
+import ForYouMentionPlaceholder from "ForYouMentionPlaceholder" /* 19184 */;
+import ForYouReadSectionHeader from "ForYouReadSectionHeader" /* 19200 */;
+import ForYouRecentActivitySectionHeader from "ForYouRecentActivitySectionHeader" /* 19201 */;
+import ForYouHoistedItemsHeader from "ForYouHoistedItemsHeader" /* 19202 */;
+import ForYouSuggestedFriendsSectionHeaderDefault from "ForYouSuggestedFriendsSectionHeader" /* 19203 */;
+import ForYouSuggestedFriendRowDefault from "ForYouSuggestedFriendRow" /* 19204 */;
+import ForYouShowAllRow from "ForYouShowAllRow" /* 19210 */;
+import ForYouUnreadClearedState from "ForYouUnreadClearedState" /* 19211 */;
+import ForYouLoadMore from "ForYouLoadMore" /* 19212 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -35,7 +35,7 @@ import ApplicationStore from "ApplicationStore" /* 2173 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import GuildStore from "GuildStore" /* 5163 */;
 import UserStore from "UserStore" /* 1391 */;
-import NotificationCenterStore from "NotificationCenterStore" /* 19176 */;
+import NotificationCenterStore from "NotificationCenterStore" /* 19179 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5299 */;
@@ -574,7 +574,7 @@ let closure_37 = react.memo(function ForYouRowWrapped(item) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else {
           let c3;
@@ -620,7 +620,7 @@ let closure_37 = react.memo(function ForYouRowWrapped(item) {
                 c3 = 0;
               }
               c4 = 3;
-              return { value: "JSON", done: "+95" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp26) {
             let closure_2 = tmp26;

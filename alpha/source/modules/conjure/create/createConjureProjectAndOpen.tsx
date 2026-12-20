@@ -1,10 +1,10 @@
-// Module ID: 19716
-// Function ID: 19717
+// Module ID: 19718
+// Function ID: 19719
 // Name: createConjureProjectAndOpen
-// Dependencies: [5, 19717, 2]
+// Dependencies: [5, 19719, 2]
 // Exports: default
 
-// Module 19716 (createConjureProjectAndOpen)
+// Module 19718 (createConjureProjectAndOpen)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -25,7 +25,7 @@ let obj = function _createConjureProjectAndOpen() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

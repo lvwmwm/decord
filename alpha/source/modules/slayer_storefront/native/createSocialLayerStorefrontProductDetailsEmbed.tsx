@@ -1,10 +1,10 @@
-// Module ID: 15181
-// Function ID: 15182
+// Module ID: 15184
+// Function ID: 15185
 // Name: createSocialLayerStorefrontProductDetailsEmbed
-// Dependencies: [17, 2173, 7925, 8870, 502, 1391, 6696, 5939, 13261, 1393, 8518, 1114, 13877, 7823, 7818, 4304, 15179, 12188, 2182, 7827, 8842, 15180, 8860, 8858, 12189, 2]
+// Dependencies: [17, 2173, 7925, 8870, 502, 1391, 6696, 5939, 13262, 1393, 8518, 1114, 13878, 7823, 7818, 4304, 15182, 12190, 2182, 7827, 8842, 15183, 8860, 8858, 12191, 2]
 // Exports: createSocialLayerStorefrontProductDetailsEmbed
 
-// Module 15181 (createSocialLayerStorefrontProductDetailsEmbed)
+// Module 15184 (createSocialLayerStorefrontProductDetailsEmbed)
 import react_native from "react-native" /* 17 */;
 import intl6 from "intl" /* 1114 */;
 import PremiumConstants from "PremiumConstants" /* 1393 */;
@@ -14,12 +14,12 @@ import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7818 */;
 import StorefrontUtils from "StorefrontUtils" /* 7823 */;
 import OrbCheckoutUtils from "OrbCheckoutUtils" /* 7827 */;
 import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8518 */;
-import socialLayerStorefrontEmbedPrice2 from "socialLayerStorefrontEmbedPrice" /* 12188 */;
-import SocialLayerStorefrontMobileEmbedExperiment from "SocialLayerStorefrontMobileEmbedExperiment" /* 12189 */;
-import CodedLinksConstants from "CodedLinksConstants" /* 13261 */;
-import isSocialLayerApplicationDefault from "isSocialLayerApplication" /* 13877 */;
-import getSocialLayerStorefrontSkuEmbedDetails from "getSocialLayerStorefrontSkuEmbedDetails" /* 15179 */;
-import socialLayerStorefrontEmbedColors from "socialLayerStorefrontEmbedColors" /* 15180 */;
+import socialLayerStorefrontEmbedPrice2 from "socialLayerStorefrontEmbedPrice" /* 12190 */;
+import SocialLayerStorefrontMobileEmbedExperiment from "SocialLayerStorefrontMobileEmbedExperiment" /* 12191 */;
+import CodedLinksConstants from "CodedLinksConstants" /* 13262 */;
+import isSocialLayerApplicationDefault from "isSocialLayerApplication" /* 13878 */;
+import getSocialLayerStorefrontSkuEmbedDetails from "getSocialLayerStorefrontSkuEmbedDetails" /* 15182 */;
+import socialLayerStorefrontEmbedColors from "socialLayerStorefrontEmbedColors" /* 15183 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;
 import UserProfileStore from "UserProfileStore" /* 7925 */;
 import WishlistStore from "WishlistStore" /* 8870 */;

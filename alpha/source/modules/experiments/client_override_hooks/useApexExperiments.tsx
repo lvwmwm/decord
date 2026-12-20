@@ -1,10 +1,10 @@
-// Module ID: 12174
-// Function ID: 12175
+// Module ID: 12176
+// Function ID: 12177
 // Name: useApexExperiments
-// Dependencies: [32, 19, 1249, 5934, 5729, 1458, 12175, 504, 2]
+// Dependencies: [32, 19, 1249, 5934, 5729, 1458, 12177, 504, 2]
 // Exports: getApexExperiments, useApexExperiments
 
-// Module 12174 (useApexExperiments)
+// Module 12176 (useApexExperiments)
 import apex_ApexTypes from "apex/ApexTypes" /* 1458 */;
 import ExperimentManager from "ExperimentManager" /* 5729 */;
 import experiment from "experiment" /* 5934 */;

@@ -1,10 +1,10 @@
-// Module ID: 12615
-// Function ID: 12616
+// Module ID: 12617
+// Function ID: 12618
 // Name: useGameOrganizationApplicationConfig
 // Dependencies: [11855, 504, 2]
 // Exports: default
 
-// Module 12615 (useGameOrganizationApplicationConfig)
+// Module 12617 (useGameOrganizationApplicationConfig)
 import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 11855 */;
 import size from "module_2" /* 2 */;
 

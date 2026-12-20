@@ -1,9 +1,9 @@
-// Module ID: 12110
-// Function ID: 12111
+// Module ID: 12112
+// Function ID: 12113
 // Name: EditMessageStore
 // Dependencies: [6235, 5127, 8722, 11051, 504, 572, 2]
 
-// Module 12110 (EditMessageStore)
+// Module 12112 (EditMessageStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import UserSettings from "UserSettings" /* 5127 */;

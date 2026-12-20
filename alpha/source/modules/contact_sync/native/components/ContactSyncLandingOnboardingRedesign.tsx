@@ -1,18 +1,18 @@
-// Module ID: 13970
-// Function ID: 13971
+// Module ID: 13971
+// Function ID: 13972
 // Name: ContactSyncLandingOnboardingRedesign
-// Dependencies: [5, 19, 17, 6649, 21, 5299, 575, 7010, 6656, 6023, 13971, 5827, 1114, 5841, 13972, 13963, 2]
+// Dependencies: [5, 19, 17, 6649, 21, 5299, 575, 7010, 6656, 6023, 13972, 5827, 1114, 5841, 13973, 13964, 2]
 // Exports: default
 
-// Module 13970 (ContactSyncLandingOnboardingRedesign)
+// Module 13971 (ContactSyncLandingOnboardingRedesign)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import FastImageDefault from "FastImage" /* 6023 */;
 import NativePermissionConstants from "NativePermissionConstants" /* 6649 */;
 import NavigatorConstants from "NavigatorConstants" /* 7010 */;
-import RedesignContactSyncDiscoverabilityFooterDefault from "RedesignContactSyncDiscoverabilityFooter" /* 13963 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13971 */;
-import ContactSyncErrorDefault from "ContactSyncError" /* 13972 */;
+import RedesignContactSyncDiscoverabilityFooterDefault from "RedesignContactSyncDiscoverabilityFooter" /* 13964 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13972 */;
+import ContactSyncErrorDefault from "ContactSyncError" /* 13973 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -78,7 +78,7 @@ export default function ContactSyncLandingOnboardingRedesign(onNext) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -111,7 +111,7 @@ export default function ContactSyncLandingOnboardingRedesign(onNext) {
             closure_128_0();
           }
           c2 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp10) {
         c2 = 3;

@@ -1,7 +1,7 @@
 // Module ID: 10062
 // Function ID: 10063
 // Name: ThreadCreationHooks
-// Dependencies: [32, 5, 19, 9198, 502, 5151, 8349, 6235, 10063, 1113, 1071, 5304, 7845, 8722, 9289, 1114, 10064, 11, 1288, 8374, 5666, 5679, 10065, 8724, 1409, 6638, 10068, 8348, 5687, 6130, 5734, 572, 5306, 1088, 10907, 14493, 2]
+// Dependencies: [32, 5, 19, 9198, 502, 5151, 8349, 6235, 10063, 1113, 1071, 5304, 7845, 8722, 9289, 1114, 10064, 11, 1288, 8374, 5666, 5679, 10065, 8724, 1409, 6638, 10068, 8348, 5687, 6130, 5734, 572, 5306, 1088, 10907, 14494, 2]
 // Exports: createThread, useCreateForumPostCommon, useCreateThreadCommon, usePrivateThreadMode
 
 // Module 10062 (ThreadCreationHooks)
@@ -174,7 +174,7 @@ let obj = function _createThread_() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -596,7 +596,7 @@ export function useCreateThreadCommon(parentChannel) {
           let obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -704,7 +704,7 @@ export function useCreateThreadCommon(parentChannel) {
             let obj2 = parentMessageId(threadSettings[22]);
             obj2.clearAll(user.id, closure_2_9.FirstThreadMessage);
             c7 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp50) {
           c7 = 3;
@@ -789,7 +789,7 @@ export function useCreateForumPostCommon(parentChannel) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         let tmp90;

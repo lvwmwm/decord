@@ -1,11 +1,11 @@
-// Module ID: 15054
-// Function ID: 15055
+// Module ID: 15057
+// Function ID: 15058
 // Name: getRandomCustomStatusPrompt
-// Dependencies: [15053, 1114, 2]
+// Dependencies: [15056, 1114, 2]
 // Exports: default
 
-// Module 15054 (getRandomCustomStatusPrompt)
-import Constants from "Constants" /* 15053 */;
+// Module 15057 (getRandomCustomStatusPrompt)
+import Constants from "Constants" /* 15056 */;
 import size_mod from "module_2" /* 2 */;
 
 let c2;

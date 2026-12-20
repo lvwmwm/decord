@@ -1,10 +1,10 @@
-// Module ID: 19132
-// Function ID: 19133
+// Module ID: 19135
+// Function ID: 19136
 // Name: CallTransferRemoteControls
-// Dependencies: [19, 17, 502, 5151, 5491, 15948, 1071, 21, 5299, 575, 11982, 504, 19084, 14677, 19085, 1114, 6026, 9399, 13801, 5738, 19124, 6863, 1109, 19089, 14711, 13799, 19133, 19155, 9194, 16162, 19118, 9382, 10131, 8173, 3586, 9401, 9403, 12966, 10132, 2]
+// Dependencies: [19, 17, 502, 5151, 5491, 15951, 1071, 21, 5299, 575, 11982, 504, 19087, 14678, 19088, 1114, 6026, 9399, 13802, 5738, 19127, 6863, 1109, 19092, 14712, 13800, 19136, 19158, 9194, 16165, 19121, 9382, 10131, 8173, 3586, 9401, 9403, 12967, 10132, 2]
 // Exports: CallTransferRemoteControls
 
-// Module 19132 (CallTransferRemoteControls)
+// Module 19135 (CallTransferRemoteControls)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -12,13 +12,13 @@ import Constants from "Constants" /* 1071 */;
 import HapticUtils from "HapticUtils" /* 5738 */;
 import CallsUtils from "CallsUtils" /* 9382 */;
 import ContextMenuConstants from "ContextMenuConstants" /* 10132 */;
-import useDockBoxShadowDefault from "useDockBoxShadow" /* 16162 */;
-import CallTransferActionCreators from "CallTransferActionCreators" /* 19124 */;
+import useDockBoxShadowDefault from "useDockBoxShadow" /* 16165 */;
+import CallTransferActionCreators from "CallTransferActionCreators" /* 19127 */;
 import react_mod from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import VoiceStateStore from "VoiceStateStore" /* 5491 */;
-import CallTransferStore from "CallTransferStore" /* 15948 */;
+import CallTransferStore from "CallTransferStore" /* 15951 */;
 import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
@@ -27,7 +27,7 @@ let dependencyMap;
 
 let obj2;
 let tmp;
-const useIsVoiceChannelFullDefault = tmp(14677);
+const useIsVoiceChannelFullDefault = tmp(14678);
 function CallTransferRemoteMuteButton(arg0) {
   let boxShadow;
   let button;
@@ -95,14 +95,14 @@ function CallTransferRemoteMuteButton(arg0) {
   const selfMute = stateFromStoresObject.selfMute;
   ({ selfDeaf, serverMute } = stateFromStoresObject);
   let checked = selfMute || serverMute;
-  const tmp4Result = tmp4(19118);
+  const tmp4Result = tmp4(19121);
   name = tmp4Result.useTransferDevice(sessionId).name;
   const id = channel.id;
-  const tmp4Result3 = tmp4(19084);
+  const tmp4Result3 = tmp4(19087);
   const canInviteMembers = tmp4Result3.useCanInviteMembers(id);
   let tmp7 = useIsVoiceChannelFullDefault(channel);
   checked = tmp7;
-  const tmp4Result4 = tmp4(19085);
+  const tmp4Result4 = tmp4(19088);
   const inviteMembersCallback = tmp4Result4.useInviteMembersCallback(id);
   let items2 = [canInviteMembers, channel, onExpand, tmp7, inviteMembersCallback, selfDeaf, selfMute, sessionId];
   const memo = react.useMemo(() => {

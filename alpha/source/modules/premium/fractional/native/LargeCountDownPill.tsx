@@ -1,10 +1,10 @@
-// Module ID: 14339
-// Function ID: 14340
+// Module ID: 14340
+// Function ID: 14341
 // Name: LargeCountDownPill
 // Dependencies: [17, 21, 5299, 575, 6018, 1114, 6040, 5827, 2]
 // Exports: default
 
-// Module 14339 (LargeCountDownPill)
+// Module 14340 (LargeCountDownPill)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import Text_Text from "Text/Text" /* 5827 */;

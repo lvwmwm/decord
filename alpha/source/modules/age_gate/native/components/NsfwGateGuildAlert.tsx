@@ -1,10 +1,10 @@
-// Module ID: 12346
-// Function ID: 12347
+// Module ID: 12348
+// Function ID: 12349
 // Name: NsfwGateGuildAlert
 // Dependencies: [19, 5212, 1391, 7797, 1071, 21, 1259, 7798, 5753, 1114, 6015, 2197, 5749, 2]
 // Exports: showNsfwGateGuildAlert
 
-// Module 12346 (NsfwGateGuildAlert)
+// Module 12348 (NsfwGateGuildAlert)
 import Fragment from "Fragment" /* 21 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import useAlertStore from "useAlertStore" /* 5749 */;

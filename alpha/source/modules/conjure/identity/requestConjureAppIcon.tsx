@@ -1,10 +1,10 @@
-// Module ID: 19426
-// Function ID: 19427
+// Module ID: 19428
+// Function ID: 19429
 // Name: requestConjureAppIcon
 // Dependencies: [7936, 1114, 4434, 2]
 // Exports: default
 
-// Module 19426 (requestConjureAppIcon)
+// Module 19428 (requestConjureAppIcon)
 import intl2 from "intl" /* 1114 */;
 import _modDef4434 from "module_4434" /* 4434 */;
 import ConjureConnectionStore from "ConjureConnectionStore" /* 7936 */;

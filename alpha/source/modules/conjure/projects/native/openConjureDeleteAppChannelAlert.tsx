@@ -1,10 +1,10 @@
-// Module ID: 20007
-// Function ID: 20008
+// Module ID: 20009
+// Function ID: 20010
 // Name: openConjureDeleteAppChannelAlert
-// Dependencies: [5, 32, 19, 21, 12841, 20008, 1114, 4434, 5753, 12843, 5826, 5827, 5749, 2]
+// Dependencies: [5, 32, 19, 21, 12842, 20010, 1114, 4434, 5753, 12844, 5826, 5827, 5749, 2]
 // Exports: default
 
-// Module 20007 (openConjureDeleteAppChannelAlert)
+// Module 20009 (openConjureDeleteAppChannelAlert)
 import useAlertStore from "useAlertStore" /* 5749 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
@@ -52,7 +52,7 @@ function ConjureDeleteAppChannelAlert(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -100,7 +100,7 @@ function ConjureDeleteAppChannelAlert(arg0) {
             throw error;
           }
           c3 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         } catch (tmp31) {
           c3 = 3;
           throw tmp31;

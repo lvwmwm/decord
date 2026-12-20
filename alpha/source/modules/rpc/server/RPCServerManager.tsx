@@ -1,9 +1,9 @@
-// Module ID: 16711
-// Function ID: 16712
+// Module ID: 16714
+// Function ID: 16715
 // Name: RPCServerManager
-// Dependencies: [32, 9779, 5151, 5212, 5163, 2139, 5688, 5495, 5241, 5203, 1391, 5491, 5985, 1071, 5481, 11035, 5503, 1382, 572, 1259, 16712, 504, 1258, 14585, 16718, 14586, 7854, 6086, 16719, 16721, 7859, 14584, 9826, 2]
+// Dependencies: [32, 9779, 5151, 5212, 5163, 2139, 5688, 5495, 5241, 5203, 1391, 5491, 5985, 1071, 5481, 11035, 5503, 1382, 572, 1259, 16715, 504, 1258, 14586, 16721, 14587, 7854, 6086, 16722, 16724, 7859, 14585, 9826, 2]
 
-// Module 16711 (RPCServerManager)
+// Module 16714 (RPCServerManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -15,12 +15,12 @@ import frameDeepLinks from "frameDeepLinks" /* 6086 */;
 import transformUserDefault from "transformUser" /* 7859 */;
 import QuestTaskUtils from "QuestTaskUtils" /* 9826 */;
 import Constants4 from "Constants" /* 11035 */;
-import RPCHelpers from "RPCHelpers" /* 14584 */;
-import transformMessage from "transformMessage" /* 14585 */;
-import getRemoteIconURLDefault from "getRemoteIconURL" /* 14586 */;
-import ConjureVoiceSessionCoordinatorDefault from "ConjureVoiceSessionCoordinator" /* 16712 */;
-import useThermalState from "useThermalState" /* 16719 */;
-import activityInstanceConnectedParticipants from "activityInstanceConnectedParticipants" /* 16721 */;
+import RPCHelpers from "RPCHelpers" /* 14585 */;
+import transformMessage from "transformMessage" /* 14586 */;
+import getRemoteIconURLDefault from "getRemoteIconURL" /* 14587 */;
+import ConjureVoiceSessionCoordinatorDefault from "ConjureVoiceSessionCoordinator" /* 16715 */;
+import useThermalState from "useThermalState" /* 16722 */;
+import activityInstanceConnectedParticipants from "activityInstanceConnectedParticipants" /* 16724 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import QuestStore from "QuestStore" /* 9779 */;
 import ChannelStore from "ChannelStore" /* 5151 */;

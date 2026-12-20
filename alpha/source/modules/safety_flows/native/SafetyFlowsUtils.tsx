@@ -1,17 +1,17 @@
-// Module ID: 21296
-// Function ID: 21297
+// Module ID: 21298
+// Function ID: 21299
 // Name: SafetyFlowsUtils
-// Dependencies: [5, 19, 1391, 21291, 21292, 5875, 20738, 6018, 1114, 3298, 1508, 21295, 2]
+// Dependencies: [5, 19, 1391, 21293, 21294, 5875, 20740, 6018, 1114, 3298, 1508, 21297, 2]
 // Exports: getScreensForTaskType, useOnTaskComplete
 
-// Module 21296 (SafetyFlowsUtils)
+// Module 21298 (SafetyFlowsUtils)
 import intl2 from "intl" /* 1114 */;
 import _modDef3298 from "module_3298" /* 3298 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5875 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6018 */;
-import constants from "constants" /* 20738 */;
-import types from "types" /* 21291 */;
-import SafetyFlowsActionCreators from "SafetyFlowsActionCreators" /* 21292 */;
+import constants from "constants" /* 20740 */;
+import types from "types" /* 21293 */;
+import SafetyFlowsActionCreators from "SafetyFlowsActionCreators" /* 21294 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1391 */;
@@ -36,7 +36,7 @@ let obj = function _fetchAndUpdateTask() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -165,7 +165,7 @@ export function useOnTaskComplete() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -211,7 +211,7 @@ export function useOnTaskComplete() {
             data = value;
             closure_2_8(data, data);
             c4 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp14) {
           c4 = 3;

@@ -1,10 +1,10 @@
-// Module ID: 19669
-// Function ID: 19670
+// Module ID: 19671
+// Function ID: 19672
 // Name: useConjurePublishScheduleProposal
 // Dependencies: [5, 32, 19, 5453, 504, 11136, 11137, 1114, 4434, 11138, 2]
 // Exports: default
 
-// Module 19669 (useConjurePublishScheduleProposal)
+// Module 19671 (useConjurePublishScheduleProposal)
 import _modDef4434 from "module_4434" /* 4434 */;
 import ConjureProjectStore2 from "ConjureProjectStore" /* 5453 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -56,7 +56,7 @@ export default function useConjurePublishScheduleProposal(arg0, trigger, arg2) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -108,7 +108,7 @@ export default function useConjurePublishScheduleProposal(arg0, trigger, arg2) {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp35) {
         dependencyMap = tmp35;

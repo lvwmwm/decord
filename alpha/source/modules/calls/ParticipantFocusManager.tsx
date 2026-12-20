@@ -1,9 +1,9 @@
-// Module ID: 20689
-// Function ID: 20690
+// Module ID: 20691
+// Function ID: 20692
 // Name: ParticipantFocusManager
 // Dependencies: [5495, 5479, 7687, 2]
 
-// Module 20689 (ParticipantFocusManager)
+// Module 20691 (ParticipantFocusManager)
 import RTCConnectionStore from "RTCConnectionStore" /* 5495 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5479 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;

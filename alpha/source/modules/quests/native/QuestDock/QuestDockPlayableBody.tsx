@@ -1,9 +1,9 @@
-// Module ID: 17682
-// Function ID: 17683
+// Module ID: 17685
+// Function ID: 17686
 // Name: QuestDockPlayableBody
-// Dependencies: [5, 19, 6173, 21, 17642, 17576, 17539, 17546, 9953, 7734, 9817, 9919, 6180, 9829, 6176, 17683, 9955, 17666, 9940, 17679, 1114, 8173, 15366, 2]
+// Dependencies: [5, 19, 6173, 21, 17645, 17579, 17542, 17549, 9953, 7734, 9817, 9919, 6180, 9829, 6176, 17686, 9955, 17669, 9940, 17682, 1114, 8173, 15369, 2]
 
-// Module 17682 (QuestDockPlayableBody)
+// Module 17685 (QuestDockPlayableBody)
 import Fragment from "Fragment" /* 21 */;
 import QuestConstants from "QuestConstants" /* 6173 */;
 import QuestTypes from "QuestTypes" /* 6176 */;
@@ -54,7 +54,7 @@ const memoResult = react.memo(function QuestDockPlayableBody() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -88,7 +88,7 @@ const memoResult = react.memo(function QuestDockPlayableBody() {
           return obj;
         } else {
           questDockPlayable = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp4) {
         questDockPlayable = 3;

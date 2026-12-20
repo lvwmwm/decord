@@ -1,10 +1,10 @@
-// Module ID: 21028
-// Function ID: 21029
+// Module ID: 21030
+// Function ID: 21031
 // Name: BansEmptyIllustration
-// Dependencies: [19, 1071, 21, 7024, 21029, 21030, 21031, 21032, 21033, 21034, 5332, 6023, 9321, 2]
+// Dependencies: [19, 1071, 21, 7024, 21031, 21032, 21033, 21034, 21035, 21036, 5332, 6023, 9321, 2]
 // Exports: BansEmptyIllustration
 
-// Module 21028 (BansEmptyIllustration)
+// Module 21030 (BansEmptyIllustration)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 5332 */;
@@ -12,12 +12,12 @@ import FastImageDefault from "FastImage" /* 6023 */;
 import react_native from "react-native" /* 7024 */;
 import _mod9321 from "module_9321" /* 9321 */;
 import react from "react" /* 19 */;
-import "module_21029";
-import "module_21030";
 import "module_21031";
 import "module_21032";
 import "module_21033";
-import metadata from "module_21034" /* 21034 */;
+import "module_21034";
+import "module_21035";
+import metadata from "module_21036" /* 21036 */;
 import size from "module_2" /* 2 */;
 
 const dark = () => {

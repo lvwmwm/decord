@@ -1,15 +1,15 @@
-// Module ID: 13614
-// Function ID: 13615
+// Module ID: 13615
+// Function ID: 13616
 // Name: GuildDirectoryRow
-// Dependencies: [5, 32, 19, 17, 5151, 5163, 1071, 21, 5299, 575, 504, 7694, 9088, 6702, 10818, 1198, 6706, 1418, 1114, 6926, 6775, 5172, 5827, 13592, 5841, 2]
+// Dependencies: [5, 32, 19, 17, 5151, 5163, 1071, 21, 5299, 575, 504, 7694, 9088, 6702, 10818, 1198, 6706, 1418, 1114, 6926, 6775, 5172, 5827, 13593, 5841, 2]
 
-// Module 13614 (GuildDirectoryRow)
+// Module 13615 (GuildDirectoryRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
 import GuildIconDefault from "GuildIcon" /* 6775 */;
-import GuildDirectoryMoreMenuDefault from "GuildDirectoryMoreMenu" /* 13592 */;
+import GuildDirectoryMoreMenuDefault from "GuildDirectoryMoreMenu" /* 13593 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -72,7 +72,7 @@ const memoResult = react.memo(function GuildDirectoryRow(entry) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -148,7 +148,7 @@ const memoResult = react.memo(function GuildDirectoryRow(entry) {
                   closure_129_3(false);
                 }
                 c5 = 3;
-                return { value: "JSON", done: "+95" };
+                return { value: "JSON", done: null };
               } else {
                 let guildId;
                 const setHubProgressActionComplete = closure_0(ref[14]).setHubProgressActionComplete;
@@ -166,7 +166,7 @@ const memoResult = react.memo(function GuildDirectoryRow(entry) {
               closure_129_3(false);
             }
             c5 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp64) {
           ref = tmp64;

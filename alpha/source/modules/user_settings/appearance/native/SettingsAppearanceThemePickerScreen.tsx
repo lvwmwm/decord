@@ -1,10 +1,10 @@
-// Module ID: 17754
-// Function ID: 17755
+// Module ID: 17757
+// Function ID: 17758
 // Name: SettingsAppearanceThemePickerScreen
-// Dependencies: [5, 32, 19, 17, 5323, 1241, 1391, 1195, 1194, 1196, 1197, 5324, 1082, 21, 5299, 575, 1382, 1114, 17755, 11908, 17757, 1502, 563, 16319, 1198, 1244, 5321, 6786, 17637, 5327, 1509, 7734, 7761, 6959, 8950, 9363, 1661, 1714, 5296, 5438, 5853, 6763, 17759, 16902, 16903, 6176, 6018, 5332, 9180, 5827, 6769, 6933, 6958, 17638, 17760, 9364, 17770, 17782, 17791, 7692, 10017, 2]
+// Dependencies: [5, 32, 19, 17, 5323, 1241, 1391, 1195, 1194, 1196, 1197, 5324, 1082, 21, 5299, 575, 1382, 1114, 17758, 11908, 17760, 1502, 563, 16322, 1198, 1244, 5321, 6786, 17640, 5327, 1509, 7734, 7761, 6959, 8950, 9363, 1661, 1714, 5296, 5438, 5853, 6763, 17762, 16905, 16906, 6176, 6018, 5332, 9180, 5827, 6769, 6933, 6958, 17641, 17763, 9364, 17773, 17785, 17794, 7692, 10017, 2]
 // Exports: default
 
-// Module 17754 (SettingsAppearanceThemePickerScreen)
+// Module 17757 (SettingsAppearanceThemePickerScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
@@ -14,14 +14,14 @@ import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5324 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import QuestTypes from "QuestTypes" /* 6176 */;
 import ThemeDarkIcon from "ThemeDarkIcon" /* 11908 */;
-import MobileThemesUtils from "MobileThemesUtils" /* 16319 */;
-import HexagonActionCreators from "HexagonActionCreators" /* 16902 */;
-import HexagonCampaignAnalytics from "HexagonCampaignAnalytics" /* 16903 */;
-import UserSettingsAppearanceThemeUtils from "UserSettingsAppearanceThemeUtils" /* 17637 */;
-import ClientThemesBackgroundActionCreators from "ClientThemesBackgroundActionCreators" /* 17638 */;
-import ThemeLightIcon from "ThemeLightIcon" /* 17755 */;
-import ThemeMidnightIcon from "ThemeMidnightIcon" /* 17757 */;
-import HexagonCampaignPreviousPerkValues from "HexagonCampaignPreviousPerkValues" /* 17759 */;
+import MobileThemesUtils from "MobileThemesUtils" /* 16322 */;
+import HexagonActionCreators from "HexagonActionCreators" /* 16905 */;
+import HexagonCampaignAnalytics from "HexagonCampaignAnalytics" /* 16906 */;
+import UserSettingsAppearanceThemeUtils from "UserSettingsAppearanceThemeUtils" /* 17640 */;
+import ClientThemesBackgroundActionCreators from "ClientThemesBackgroundActionCreators" /* 17641 */;
+import ThemeLightIcon from "ThemeLightIcon" /* 17758 */;
+import ThemeMidnightIcon from "ThemeMidnightIcon" /* 17760 */;
+import HexagonCampaignPreviousPerkValues from "HexagonCampaignPreviousPerkValues" /* 17762 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -420,7 +420,7 @@ function ThemePicker(defaultIndex) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -517,7 +517,7 @@ function ThemePicker(defaultIndex) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -556,7 +556,7 @@ function ThemePicker(defaultIndex) {
                 callback(tmp11);
                 close();
                 c2 = 3;
-                return { value: "JSON", done: "+95" };
+                return { value: "JSON", done: null };
               }
             }
           }
@@ -571,7 +571,7 @@ function ThemePicker(defaultIndex) {
           close();
         }
         c2 = 3;
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       } catch (tmp18) {
         c2 = 3;
         throw tmp18;
@@ -626,7 +626,7 @@ function ThemePicker(defaultIndex) {
           } else if (arg0 === 2) {
             return { value, done: true };
           } else {
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -670,7 +670,7 @@ function ThemePicker(defaultIndex) {
               closure_1_9.dispatch(data.data.action);
             }
             c4 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           } catch (tmp21) {
             c4 = 3;
             throw tmp21;

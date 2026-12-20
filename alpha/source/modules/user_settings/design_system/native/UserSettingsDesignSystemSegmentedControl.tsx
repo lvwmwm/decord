@@ -1,10 +1,10 @@
-// Module ID: 18305
-// Function ID: 18306
+// Module ID: 18308
+// Function ID: 18309
 // Name: UserSettingsDesignSystemSegmentedControl
-// Dependencies: [32, 19, 17, 21, 5299, 575, 5827, 8950, 9363, 5826, 9364, 13893, 5841, 5308, 2]
+// Dependencies: [32, 19, 17, 21, 5299, 575, 5827, 8950, 9363, 5826, 9364, 13894, 5841, 5308, 2]
 // Exports: default
 
-// Module 18305 (UserSettingsDesignSystemSegmentedControl)
+// Module 18308 (UserSettingsDesignSystemSegmentedControl)
 import nativeDefault from "native" /* 575 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5308 */;
 import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8950 */;
@@ -80,7 +80,7 @@ export default function UserSettingsDesignSystemSegmentedControl() {
   obj3 = { style: tmp5.container, ref, onLayout, children: closure_7(Stack, obj4) };
   obj4 = { spacing: 24, children: items1 };
   Stack = first(5826).Stack;
-  items1 = [closure_8(first(9364).SegmentedControl, { state: segmentedControlState }), closure_8(first(13893).SegmentedControlPages, { state: segmentedControlState }), ];
+  items1 = [closure_8(first(9364).SegmentedControl, { state: segmentedControlState }), closure_8(first(13894).SegmentedControlPages, { state: segmentedControlState }), ];
   const obj5 = { spacing: 8, direction: "horizontal", children: items2 };
   const Stack2 = first(5826).Stack;
   items2 = [, ];

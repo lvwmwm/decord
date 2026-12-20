@@ -1,15 +1,15 @@
-// Module ID: 12413
-// Function ID: 12414
+// Module ID: 12415
+// Function ID: 12416
 // Name: PollsActionCreators
-// Dependencies: [5, 5232, 8511, 502, 5151, 8349, 6143, 6235, 8356, 12107, 1071, 38, 5734, 1114, 6702, 6706, 12414, 12416, 5687, 12, 504, 572, 8530, 12425, 5306, 12419, 6130, 10068, 5980, 2]
+// Dependencies: [5, 5232, 8511, 502, 5151, 8349, 6143, 6235, 8356, 12109, 1071, 38, 5734, 1114, 6702, 6706, 12416, 12418, 5687, 12, 504, 572, 8530, 12427, 5306, 12421, 6130, 10068, 5980, 2]
 
-// Module 12413 (PollsActionCreators)
+// Module 12415 (PollsActionCreators)
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5687 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5734 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6702 */;
 import JoinGuildRefusedError from "JoinGuildRefusedError" /* 6706 */;
 import DraftStore from "DraftStore" /* 8349 */;
-import PollInteractionUtilsAll from "PollInteractionUtils" /* 12414 */;
+import PollInteractionUtilsAll from "PollInteractionUtils" /* 12416 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import LurkingStore from "LurkingStore" /* 5232 */;
 import ReferencedMessageStore from "ReferencedMessageStore" /* 8511 */;
@@ -18,7 +18,7 @@ import ChannelStore from "ChannelStore" /* 5151 */;
 import GuildVerificationStore from "GuildVerificationStore" /* 6143 */;
 import MessageStore from "MessageStore" /* 6235 */;
 import UploadAttachmentStore from "UploadAttachmentStore" /* 8356 */;
-import PollsInteractionStore from "PollsInteractionStore" /* 12107 */;
+import PollsInteractionStore from "PollsInteractionStore" /* 12109 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -426,7 +426,7 @@ obj = function _handleClearPollVote() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -485,7 +485,7 @@ obj = function _handleClearPollVote() {
                 }
               }
               c4 = 3;
-              return { value: "JSON", done: "+95" };
+              return { value: "JSON", done: null };
             }
           } else if (arg0 === 1) {
             c4 = 3;
@@ -653,7 +653,7 @@ obj = function _createPoll() {
             let obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -786,7 +786,7 @@ obj = function _createPoll() {
                 duration = 0;
               }
               c6 = 3;
-              return { value: "JSON", done: "+95" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp33) {
             closure_3 = tmp33;

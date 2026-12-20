@@ -1,9 +1,9 @@
-// Module ID: 13593
-// Function ID: 13594
+// Module ID: 13594
+// Function ID: 13595
 // Name: GuildDirectoryEditDescriptionModalActionCreators
-// Dependencies: [5875, 13594, 2127, 2]
+// Dependencies: [5875, 13595, 2127, 2]
 
-// Module 13593 (GuildDirectoryEditDescriptionModalActionCreators)
+// Module 13594 (GuildDirectoryEditDescriptionModalActionCreators)
 import asyncRequire from "asyncRequire" /* 2127 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5875 */;
 import size from "module_2" /* 2 */;
@@ -12,7 +12,7 @@ const GUILD_DIRECTORY_EDIT_DESCRIPTION_MODAL_KEY = "GUILD_DIRECTORY_EDIT_DESCRIP
 let obj = {
   open(merged) {
     const obj = ModalActionCreatorsDefault;
-    obj.pushLazy(asyncRequire(13594, dependencyMap.paths), merged, GUILD_DIRECTORY_EDIT_DESCRIPTION_MODAL_KEY);
+    obj.pushLazy(asyncRequire(13595, dependencyMap.paths), merged, GUILD_DIRECTORY_EDIT_DESCRIPTION_MODAL_KEY);
   },
   close() {
     const obj = ModalActionCreatorsDefault;

@@ -1,10 +1,10 @@
-// Module ID: 19484
-// Function ID: 19485
+// Module ID: 19486
+// Function ID: 19487
 // Name: ConjureClarification
-// Dependencies: [5151, 5241, 1391, 1071, 7878, 1114, 4434, 5924, 19485, 2]
+// Dependencies: [5151, 5241, 1391, 1071, 7878, 1114, 4434, 5924, 19487, 2]
 // Exports: clarificationAnswerAttachments, clarificationAnswersPayload, clarificationChannelEntities, clarificationChannelType, clarificationDraftAnswer, clarificationDraftPlaceholder, clarificationEntities, clarificationPickerPlaceholder, clarificationShowsOtherAnswer, entityAnswer, followingClarificationStep, formatClarificationAnswers, isClarificationComplete, isTypedClarificationQuestion, liveClarification, nextClarificationStep, skippedClarificationAnswers, submitClarificationAnswers, toggleClarificationOption, uploadNoteAnswer
 
-// Module 19484 (ConjureClarification)
+// Module 19486 (ConjureClarification)
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
 import _modDef4434 from "module_4434" /* 4434 */;
@@ -22,7 +22,7 @@ let items1;
 let items2;
 let items3;
 let items4;
-const f120547 = (answer) => {
+const f120574 = (answer) => {
   let tmp = null != answer.answer;
   if (tmp) {
     const str = answer.answer.text;
@@ -30,7 +30,7 @@ const f120547 = (answer) => {
   }
   return tmp;
 };
-const f120548 = (answer) => {
+const f120575 = (answer) => {
   const sum = answer.index + 1;
   const str = answer.answer.text;
   return "" + sum + ". " + answer.question.question + " \u2192 " + str.trim();
@@ -284,8 +284,8 @@ export function skippedClarificationAnswers(clarification, arg1, bound) {
     } else {
       const questions1 = clarification.questions;
       const mapped = questions1.map((question, index) => ({ question, index, answer: closure_0[question.id] }));
-      const found = mapped.filter(f120547);
-      const mapped1 = found.map(f120548);
+      const found = mapped.filter(f120574);
+      const mapped1 = found.map(f120575);
       tmp10 = null;
     }
     return tmp10;
@@ -295,8 +295,8 @@ export function formatClarificationAnswers(questions, arg1) {
   let closure_0 = arg1;
   questions = questions.questions;
   const mapped = questions.map((question, index) => ({ question, index, answer: closure_0[question.id] }));
-  const found = mapped.filter(f120547);
-  const mapped1 = found.map(f120548);
+  const found = mapped.filter(f120574);
+  const mapped1 = found.map(f120575);
   return mapped1.join("\n");
 }
 export function toggleClarificationOption(options, arr, id) {
@@ -393,7 +393,7 @@ export function clarificationEntities(project, items, arg2, arg3) {
     let tmp;
     let closure_0 = id;
     obj = { id, name: tmp };
-    tmp = f120559(id);
+    tmp = f120586(id);
     if (tmp == null) {
       const found = closure_2.find((id) => id.id === closure_0);
       let name;
@@ -450,7 +450,7 @@ export function clarificationChannelEntities(stateFromStores1, arg1) {
   let closure_0 = stateFromStores1;
   const items = [stateFromStores1.id];
   let channel = "channel";
-  const f120559 = () => {
+  const f120586 = () => {
     obj = channel(dependencyMap[7]);
     return obj.computeChannelName(channel, user, RelationshipStore);
   };
@@ -461,7 +461,7 @@ export function clarificationChannelEntities(stateFromStores1, arg1) {
     let tmp;
     let closure_0 = id;
     obj = { id, name: tmp };
-    tmp = f120559(id);
+    tmp = f120586(id);
     if (tmp == null) {
       const found = closure_2.find((id) => id.id === closure_0);
       let name;
@@ -686,8 +686,8 @@ export function submitClarificationAnswers(projectId, clarification, arg2, build
   _require = arg2;
   let questions = clarification.questions;
   const mapped = questions.map((question, index) => ({ question, index, answer: closure_0[question.id] }));
-  const found = mapped.filter(f120547);
-  const mapped1 = found.map(f120548);
+  const found = mapped.filter(f120574);
+  const mapped1 = found.map(f120575);
   const joined = mapped1.join("\n");
   if ("" !== joined) {
     let tmp2 = projectId;

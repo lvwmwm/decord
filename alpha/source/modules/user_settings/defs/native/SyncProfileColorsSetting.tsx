@@ -1,15 +1,15 @@
-// Module ID: 17911
-// Function ID: 17912
+// Module ID: 17914
+// Function ID: 17915
 // Name: SyncProfileColorsSetting
-// Dependencies: [5300, 8558, 504, 12146, 1114, 16688, 2]
+// Dependencies: [5300, 8558, 504, 12148, 1114, 16691, 2]
 
-// Module 17911 (SyncProfileColorsSetting)
+// Module 17914 (SyncProfileColorsSetting)
 import get_initialized from "get initialized" /* 504 */;
 import intl2 from "intl" /* 1114 */;
 import SettingsConstants from "SettingsConstants" /* 8558 */;
-import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16688 */;
+import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16691 */;
 import AccessibilityStore from "AccessibilityStore" /* 5300 */;
-import SettingBuilders from "SettingBuilders" /* 12146 */;
+import SettingBuilders from "SettingBuilders" /* 12148 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

@@ -1,10 +1,10 @@
-// Module ID: 12215
-// Function ID: 12216
+// Module ID: 12217
+// Function ID: 12218
 // Name: useRelativeTimestampUpdates
 // Dependencies: [19, 8489, 5861, 7412, 6817, 11257, 1088, 2]
 // Exports: default
 
-// Module 12215 (useRelativeTimestampUpdates)
+// Module 12217 (useRelativeTimestampUpdates)
 import DurationsDefault from "Durations" /* 1088 */;
 import MarkupTypes from "MarkupTypes" /* 5861 */;
 import TimestampUtils from "TimestampUtils" /* 6817 */;

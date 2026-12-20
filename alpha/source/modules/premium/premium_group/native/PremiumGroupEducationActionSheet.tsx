@@ -1,10 +1,10 @@
-// Module ID: 14411
-// Function ID: 14412
+// Module ID: 14412
+// Function ID: 14413
 // Name: PremiumGroupEducationActionSheet
 // Dependencies: [17, 2196, 21, 5299, 575, 7720, 7041, 5827, 1114, 3846, 2]
 // Exports: default
 
-// Module 14411 (PremiumGroupEducationActionSheet)
+// Module 14412 (PremiumGroupEducationActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;

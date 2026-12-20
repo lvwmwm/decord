@@ -1,10 +1,10 @@
-// Module ID: 12875
-// Function ID: 12876
+// Module ID: 12876
+// Function ID: 12877
 // Name: ClassificationDetail
-// Dependencies: [19, 17, 2198, 8139, 8113, 1071, 21, 5299, 575, 5827, 8114, 1114, 504, 3750, 12876, 6015, 11173, 6924, 5841, 12877, 12879, 1259, 12880, 6063, 6068, 12881, 7692, 12886, 8112, 2]
+// Dependencies: [19, 17, 2198, 8139, 8113, 1071, 21, 5299, 575, 5827, 8114, 1114, 504, 3750, 12877, 6015, 11173, 6924, 5841, 12878, 12880, 1259, 12881, 6063, 6068, 12882, 7692, 12887, 8112, 2]
 // Exports: default
 
-// Module 12875 (ClassificationDetail)
+// Module 12876 (ClassificationDetail)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1114 */;
@@ -17,9 +17,9 @@ import MonitoringAgentDefault from "MonitoringAgent" /* 6063 */;
 import MetricEvents from "MetricEvents" /* 6068 */;
 import TableRow2 from "TableRow" /* 6924 */;
 import SafetyHubModels from "SafetyHubModels" /* 8114 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 12876 */;
-import AutomatedUnderageAppealModalActionCreatorsDefault from "AutomatedUnderageAppealModalActionCreators" /* 12880 */;
-import AppealIngestionModalActionCreatorsDefault from "AppealIngestionModalActionCreators" /* 12881 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 12877 */;
+import AutomatedUnderageAppealModalActionCreatorsDefault from "AutomatedUnderageAppealModalActionCreators" /* 12881 */;
+import AppealIngestionModalActionCreatorsDefault from "AppealIngestionModalActionCreators" /* 12882 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import LocaleStore from "LocaleStore" /* 2198 */;

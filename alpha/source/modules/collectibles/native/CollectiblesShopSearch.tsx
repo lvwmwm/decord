@@ -1,10 +1,10 @@
-// Module ID: 18412
-// Function ID: 18413
+// Module ID: 18415
+// Function ID: 18416
 // Name: CollectiblesShopSearch
-// Dependencies: [19, 17, 1073, 1071, 21, 5299, 575, 1259, 18413, 18415, 5820, 18416, 8173, 1114, 2606, 17403, 1508, 1636, 18418, 18419, 1272, 6956, 7488, 18420, 6786, 8823, 2]
+// Dependencies: [19, 17, 1073, 1071, 21, 5299, 575, 1259, 18416, 18418, 5820, 18419, 8173, 1114, 2606, 17406, 1508, 1636, 18421, 18422, 1272, 6956, 7488, 18423, 6786, 8823, 2]
 // Exports: default
 
-// Module 18412 (CollectiblesShopSearch)
+// Module 18415 (CollectiblesShopSearch)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -12,7 +12,7 @@ import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import v1 from "v1" /* 1272 */;
 import react_native2 from "react-native" /* 5820 */;
 import reactDefault from "react" /* 6786 */;
-import openCollectiblesShopSearchFilterSheet from "openCollectiblesShopSearchFilterSheet" /* 18416 */;
+import openCollectiblesShopSearchFilterSheet from "openCollectiblesShopSearchFilterSheet" /* 18419 */;
 import react_mod from "react" /* 19 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import Fragment from "Fragment" /* 21 */;

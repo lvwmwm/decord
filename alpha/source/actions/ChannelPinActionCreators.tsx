@@ -1,11 +1,11 @@
-// Module ID: 12403
-// Function ID: 12404
+// Module ID: 12405
+// Function ID: 12406
 // Name: ChannelPinActionCreators
-// Dependencies: [5, 12404, 1071, 8346, 1288, 5980, 1114, 5734, 572, 2]
+// Dependencies: [5, 12406, 1071, 8346, 1288, 5980, 1114, 5734, 572, 2]
 
-// Module 12403 (ChannelPinActionCreators)
+// Module 12405 (ChannelPinActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelPinsStore2 from "ChannelPinsStore" /* 12404 */;
+import ChannelPinsStore2 from "ChannelPinsStore" /* 12406 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -40,7 +40,7 @@ let obj = {
           let obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -146,7 +146,7 @@ let obj = {
               show(obj3);
             });
             c3 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp9) {
           c3 = 3;
@@ -169,7 +169,7 @@ let obj = {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -219,7 +219,7 @@ let obj = {
               return show(obj);
             });
             c3 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp7) {
           c3 = 3;

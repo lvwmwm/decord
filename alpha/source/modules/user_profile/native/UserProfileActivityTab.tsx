@@ -1,15 +1,15 @@
-// Module ID: 16241
-// Function ID: 16242
+// Module ID: 16244
+// Function ID: 16245
 // Name: UserProfileActivityTab
-// Dependencies: [19, 17, 1071, 21, 5299, 575, 5827, 1114, 8054, 2197, 16242, 16245, 16118, 16246, 2]
+// Dependencies: [19, 17, 1071, 21, 5299, 575, 5827, 1114, 8054, 2197, 16245, 16248, 16121, 16249, 2]
 // Exports: default
 
-// Module 16241 (UserProfileActivityTab)
+// Module 16244 (UserProfileActivityTab)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import Text_Text from "Text/Text" /* 5827 */;
-import UserProfileRecentActivityCardDefault from "UserProfileRecentActivityCard" /* 16246 */;
+import UserProfileRecentActivityCardDefault from "UserProfileRecentActivityCard" /* 16249 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5299 */;
@@ -130,8 +130,8 @@ export default function UserProfileActivityTab(user) {
   ({ currentUser, guildId, cardStyle } = user);
   const channelId = user.channelId;
   let obj = { userId: user.id, currentUserId: currentUser.id, guildId };
-  ({ recent, isCurrentUser, hasCurrentActivity, hasRecentActivity } = cardStyle(16242)(obj));
-  cardStyle(16242)(obj);
+  ({ recent, isCurrentUser, hasCurrentActivity, hasRecentActivity } = cardStyle(16245)(obj));
+  cardStyle(16245)(obj);
   const tmp = cardStyle;
   if (!hasCurrentActivity) {
     let tmp10Result;
@@ -139,7 +139,7 @@ export default function UserProfileActivityTab(user) {
       if (tmp4) {
         tmp10Result = tmp5(UserProfileActivityTabSkeleton, {});
       } else {
-        const tmp7 = user(16245);
+        const tmp7 = user(16248);
         if (isCurrentUser) {
           tmp10Result = tmp5(tmp7.UserProfileActivityEmptyCurrentUser, {});
         } else {
@@ -153,7 +153,7 @@ export default function UserProfileActivityTab(user) {
   const tmp10 = closure_6;
   const tmp11 = closure_7;
   if (hasCurrentActivity) {
-    const obj3 = { heading: intl.string(user(1114).t.J6STd9), children: closure_5(tmp(16118), obj4) };
+    const obj3 = { heading: intl.string(user(1114).t.J6STd9), children: closure_5(tmp(16121), obj4) };
     intl = user(1114).intl;
     obj4 = { user, currentUser, guildId, style: cardStyle };
     hasCurrentActivity = closure_5(Section, obj3);

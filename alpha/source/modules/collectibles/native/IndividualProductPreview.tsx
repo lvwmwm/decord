@@ -1,7 +1,7 @@
 // Module ID: 8953
 // Function ID: 8954
 // Name: IndividualProductPreview
-// Dependencies: [19, 17, 1073, 21, 5299, 575, 5854, 8807, 8954, 10548, 15080, 15081, 2120, 1074, 15082, 15085, 2]
+// Dependencies: [19, 17, 1073, 21, 5299, 575, 5854, 8807, 8954, 10548, 15083, 15084, 2120, 1074, 15085, 15088, 2]
 // Exports: IndividualProductPreview
 
 // Module 8953 (IndividualProductPreview)
@@ -11,8 +11,8 @@ import LinearGradientDefault from "LinearGradient" /* 5854 */;
 import useCurrentUser from "useCurrentUser" /* 8807 */;
 import ProfileEffectUserPreviewDefault from "ProfileEffectUserPreview" /* 8954 */;
 import ProfileFrameUserPreviewDefault from "ProfileFrameUserPreview" /* 10548 */;
-import AvatarDecorationProductPreviewDefault from "AvatarDecorationProductPreview" /* 15080 */;
-import NameplateProductPreviewDefault from "NameplateProductPreview" /* 15081 */;
+import AvatarDecorationProductPreviewDefault from "AvatarDecorationProductPreview" /* 15083 */;
+import NameplateProductPreviewDefault from "NameplateProductPreview" /* 15084 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
@@ -151,11 +151,11 @@ export function IndividualProductPreview(arg0) {
     let tmp5;
     const ALL = tmp(1074).FractionalPremiumSKUsSets.ALL;
     if (ALL.has(product.skuId)) {
-      tmp5 = metroImportDefault(tmp(15082).FractionalNitroPreview, {});
+      tmp5 = metroImportDefault(tmp(15085).FractionalNitroPreview, {});
     } else {
       tmp5 = null;
       if (product.skuId === hasOwnProperty.ORB_PROFILE_BADGE) {
-        tmp5 = metroImportDefault(tmp(15085).OrbBadgePreview, {});
+        tmp5 = metroImportDefault(tmp(15088).OrbBadgePreview, {});
       }
     }
     return tmp5;

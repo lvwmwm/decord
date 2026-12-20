@@ -1,10 +1,10 @@
-// Module ID: 16828
-// Function ID: 16829
+// Module ID: 16831
+// Function ID: 16832
 // Name: isPostMessageDisconnect
 // Dependencies: [5985, 2]
 // Exports: default
 
-// Module 16828 (isPostMessageDisconnect)
+// Module 16831 (isPostMessageDisconnect)
 import Constants from "Constants" /* 5985 */;
 import size from "module_2" /* 2 */;
 

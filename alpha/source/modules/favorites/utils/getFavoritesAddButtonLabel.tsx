@@ -1,10 +1,10 @@
-// Module ID: 14133
-// Function ID: 14134
+// Module ID: 14134
+// Function ID: 14135
 // Name: getFavoritesAddButtonLabel
 // Dependencies: [1114, 4012, 2]
 // Exports: getFavoritesAddButtonLabel
 
-// Module 14133 (getFavoritesAddButtonLabel)
+// Module 14134 (getFavoritesAddButtonLabel)
 import intl3 from "intl" /* 1114 */;
 import _modDef4012 from "module_4012" /* 4012 */;
 import size from "module_2" /* 2 */;

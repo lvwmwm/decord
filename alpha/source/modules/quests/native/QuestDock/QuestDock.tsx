@@ -1,9 +1,9 @@
-// Module ID: 17643
-// Function ID: 17644
+// Module ID: 17646
+// Function ID: 17647
 // Name: QuestDock
-// Dependencies: [5, 32, 109, 19, 17, 1391, 17540, 6173, 17542, 1071, 1082, 21, 5299, 575, 1382, 17576, 17550, 17539, 17543, 17546, 17642, 17547, 5810, 1661, 8995, 9815, 1636, 17548, 5818, 17644, 5838, 17541, 5844, 17645, 5807, 1114, 17646, 17647, 17648, 5811, 9812, 6176, 17649, 6063, 6068, 6180, 9829, 504, 9804, 5332, 14814, 9933, 17650, 17536, 9928, 1259, 17651, 17652, 17662, 17663, 17668, 14841, 17672, 17677, 17678, 17680, 17681, 17682, 17685, 17686, 7393, 17687, 2]
+// Dependencies: [5, 32, 109, 19, 17, 1391, 17543, 6173, 17545, 1071, 1082, 21, 5299, 575, 1382, 17579, 17553, 17542, 17546, 17549, 17645, 17550, 5810, 1661, 8995, 9815, 1636, 17551, 5818, 17647, 5838, 17544, 5844, 17648, 5807, 1114, 17649, 17650, 17651, 5811, 9812, 6176, 17652, 6063, 6068, 6180, 9829, 504, 9804, 5332, 14815, 9933, 17653, 17539, 9928, 1259, 17654, 17655, 17665, 17666, 17671, 14842, 17675, 17680, 17681, 17683, 17684, 17685, 17688, 17689, 7393, 17690, 2]
 
-// Module 17643 (QuestDock)
+// Module 17646 (QuestDock)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -18,25 +18,25 @@ import AdCreativeType from "AdCreativeType" /* 6180 */;
 import hooks_QuestHooks from "hooks/QuestHooks" /* 9812 */;
 import QuestActionCreators from "QuestActionCreators" /* 9815 */;
 import QuestRewardUtils from "QuestRewardUtils" /* 9933 */;
-import ThemeContextProvider_RootThemeContextProvider from "ThemeContextProvider/RootThemeContextProvider" /* 14814 */;
-import QuestContentImpressionTracker from "QuestContentImpressionTracker" /* 14841 */;
-import QuestDockGestureContext from "QuestDockGestureContext" /* 17543 */;
-import QuestBarExpandRateV1Experiment from "QuestBarExpandRateV1Experiment" /* 17650 */;
-import QuestDockBountyHeaderDefault from "QuestDockBountyHeader" /* 17677 */;
-import QuestDockBountyBodyDefault from "QuestDockBountyBody" /* 17678 */;
-import QuestDockBountyBackgroundDefault from "QuestDockBountyBackground" /* 17680 */;
-import QuestDockPlayableHeaderDefault from "QuestDockPlayableHeader" /* 17681 */;
-import QuestDockPlayableBodyDefault from "QuestDockPlayableBody" /* 17682 */;
-import QuestDockPlayableBackgroundDefault from "QuestDockPlayableBackground" /* 17685 */;
+import ThemeContextProvider_RootThemeContextProvider from "ThemeContextProvider/RootThemeContextProvider" /* 14815 */;
+import QuestContentImpressionTracker from "QuestContentImpressionTracker" /* 14842 */;
+import QuestDockGestureContext from "QuestDockGestureContext" /* 17546 */;
+import QuestBarExpandRateV1Experiment from "QuestBarExpandRateV1Experiment" /* 17653 */;
+import QuestDockBountyHeaderDefault from "QuestDockBountyHeader" /* 17680 */;
+import QuestDockBountyBodyDefault from "QuestDockBountyBody" /* 17681 */;
+import QuestDockBountyBackgroundDefault from "QuestDockBountyBackground" /* 17683 */;
+import QuestDockPlayableHeaderDefault from "QuestDockPlayableHeader" /* 17684 */;
+import QuestDockPlayableBodyDefault from "QuestDockPlayableBody" /* 17685 */;
+import QuestDockPlayableBackgroundDefault from "QuestDockPlayableBackground" /* 17688 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1391 */;
-import QuestDockStore from "QuestDockStore" /* 17540 */;
+import QuestDockStore from "QuestDockStore" /* 17543 */;
 import QuestConstants from "QuestConstants" /* 6173 */;
-import QuestDockConstants from "QuestDockConstants" /* 17542 */;
+import QuestDockConstants from "QuestDockConstants" /* 17545 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
@@ -711,7 +711,7 @@ function QuestDockWithEntranceAnimation(adCreativeType) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else {
           let c4;
@@ -778,7 +778,7 @@ function QuestDockWithEntranceAnimation(adCreativeType) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -825,7 +825,7 @@ function QuestDockWithEntranceAnimation(adCreativeType) {
               }
               tmp7(FAILED);
               c3 = 3;
-              return { value: "JSON", done: "+95" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp18) {
             c3 = 3;
@@ -976,13 +976,13 @@ function QuestDockQuestContentWithAssets(quest) {
   const orbCount = quest.orbCount;
   let obj = quest(9812);
   const onImpression = obj.useQuestBarImpressionSurvey(quest);
-  let obj2 = quest(17539);
+  let obj2 = quest(17542);
   const questDockAppThemedBackgroundColor = obj2.useQuestDockAppThemedBackgroundColor();
-  const obj3 = quest(17536);
+  const obj3 = quest(17539);
   const staticUrl = obj3.useQuestDockHeroAsset(quest).staticUrl;
   const userStatus = quest.userStatus;
   let enrolledAt;
-  const obj4 = quest(17536);
+  const obj4 = quest(17539);
   const questGameLogotypeAssetUrl = obj4.useQuestGameLogotypeAssetUrl(quest);
   if (userStatus != null) {
     enrolledAt = userStatus.enrolledAt;
@@ -1012,7 +1012,7 @@ function QuestDockQuestContentWithAssets(quest) {
     backgroundColor: questDockAppThemedBackgroundColor,
     expandedHeight,
     collapsedContent: tmp10Result,
-    expandedContent: closure_24(tmp14(null != enrolledAt ? 17662 : 17663), {}),
+    expandedContent: closure_24(tmp14(null != enrolledAt ? 17665 : 17666), {}),
     backgroundContent: tmp10Result2,
     renderImpressionTracker(arg0) {
       let children;
@@ -1027,34 +1027,34 @@ function QuestDockQuestContentWithAssets(quest) {
       return closure_24(QuestDockModeChangeTracker, obj);
     }
   };
-  const QuestDockQuestProvider = tmp(17576).QuestDockQuestProvider;
+  const QuestDockQuestProvider = tmp(17579).QuestDockQuestProvider;
   str3 = "insetHeader";
   tmp11 = QuestDockWithEntranceAnimation;
   if (null != enrolledAt) {
     str3 = "flush";
   }
   if (null != enrolledAt) {
-    tmp10Result = tmp10(tmp12(17651), {});
+    tmp10Result = tmp10(tmp12(17654), {});
     tmp14 = tmp12;
   } else {
     const obj7 = { squareAsset: str, rewardMessage: str2, orbCount };
-    tmp10Result = tmp10(tmp12(17652), obj7);
+    tmp10Result = tmp10(tmp12(17655), obj7);
     tmp14 = tmp12;
   }
   tmp10Result2 = null;
   if (null == enrolledAt) {
-    tmp10Result2 = tmp10(tmp14(17668), {});
+    tmp10Result2 = tmp10(tmp14(17671), {});
   }
   return closure_24(QuestDockQuestProvider, obj5);
 }
 function QuestDockBountyContent(bounty) {
   let obj5;
   bounty = bounty.bounty;
-  let obj = bounty(17539);
+  let obj = bounty(17542);
   const bountyPreviewImageUrl = obj.useBountyPreviewImageUrl(bounty);
-  let obj2 = bounty(17539);
+  let obj2 = bounty(17542);
   const questDockAppThemedBackgroundColor = obj2.useQuestDockAppThemedBackgroundColor();
-  const obj3 = bounty(17672);
+  const obj3 = bounty(17675);
   const questDockBountySmokeCollapsedPlaceholderUrl = obj3.getQuestDockBountySmokeCollapsedPlaceholderUrl();
   const obj4 = { bounty, children: closure_24(QuestDockWithEntranceAnimation, obj5) };
   obj5 = {
@@ -1088,17 +1088,17 @@ function QuestDockBountyContent(bounty) {
       return closure_24(QuestDockModeChangeTracker, obj);
     }
   };
-  const QuestDockBountyProvider = bounty(17576).QuestDockBountyProvider;
+  const QuestDockBountyProvider = bounty(17579).QuestDockBountyProvider;
   return closure_24(QuestDockBountyProvider, obj4);
 }
 function QuestDockPlayableContent(playable) {
   let obj5;
   playable = playable.playable;
-  let obj = playable(17539);
+  let obj = playable(17542);
   const bountyPreviewImageUrl = obj.useBountyPreviewImageUrl(playable);
-  let obj2 = playable(17539);
+  let obj2 = playable(17542);
   const questDockAppThemedBackgroundColor = obj2.useQuestDockAppThemedBackgroundColor();
-  const obj3 = playable(17672);
+  const obj3 = playable(17675);
   const questDockBountySmokeCollapsedPlaceholderUrl = obj3.getQuestDockBountySmokeCollapsedPlaceholderUrl();
   const obj4 = { playable, children: closure_24(QuestDockWithEntranceAnimation, obj5) };
   obj5 = {
@@ -1132,7 +1132,7 @@ function QuestDockPlayableContent(playable) {
       return closure_24(QuestDockModeChangeTracker, obj);
     }
   };
-  const QuestDockPlayableProvider = playable(17576).QuestDockPlayableProvider;
+  const QuestDockPlayableProvider = playable(17579).QuestDockPlayableProvider;
   return closure_24(QuestDockPlayableProvider, obj4);
 }
 const styles = ["mode"];

@@ -1,16 +1,16 @@
-// Module ID: 15277
-// Function ID: 15278
+// Module ID: 15280
+// Function ID: 15281
 // Name: UserProfileApplicationWidgetCard
-// Dependencies: [19, 17, 2198, 502, 21, 5299, 575, 10969, 15278, 15326, 15327, 15328, 15329, 5848, 504, 15279, 7740, 9456, 9481, 9490, 15330, 7737, 7734, 7761, 8977, 13872, 15334, 10970, 15338, 5944, 7788, 15234, 7785, 5827, 1114, 5841, 15339, 6933, 11282, 2]
+// Dependencies: [19, 17, 2198, 502, 21, 5299, 575, 10969, 15281, 15329, 15330, 15331, 15332, 5848, 504, 15282, 7740, 9456, 9481, 9490, 15333, 7737, 7734, 7761, 8977, 13873, 15337, 10970, 15341, 5944, 7788, 15237, 7785, 5827, 1114, 5841, 15342, 6933, 11282, 2]
 // Exports: default, renderTopLayout
 
-// Module 15277 (UserProfileApplicationWidgetCard)
+// Module 15280 (UserProfileApplicationWidgetCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ApplicationWidgetLayoutName from "ApplicationWidgetLayoutName" /* 10969 */;
-import UserProfileApplicationWidgetTopHeroLayoutDefault from "UserProfileApplicationWidgetTopHeroLayout" /* 15278 */;
-import _mod15279 from "module_15279" /* 15279 */;
-import UserProfileApplicationWidgetTopContainedLayoutDefault from "UserProfileApplicationWidgetTopContainedLayout" /* 15326 */;
+import UserProfileApplicationWidgetTopHeroLayoutDefault from "UserProfileApplicationWidgetTopHeroLayout" /* 15281 */;
+import _mod15282 from "module_15282" /* 15282 */;
+import UserProfileApplicationWidgetTopContainedLayoutDefault from "UserProfileApplicationWidgetTopContainedLayout" /* 15329 */;
 import react from "react" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2198 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -97,7 +97,7 @@ export default function UserProfileApplicationWidgetCard(userId) {
   stateFromStores = obj2.useStateFromStores(items, () => token.locale);
   const items1 = [stateFromStores];
   const memo = hasAlreadyLinked.useMemo(() => {
-    const obj = _mod15279;
+    const obj = _mod15282;
     return obj.createCompactNumberFormat(stateFromStores);
   }, items1);
   const items2 = [analyticsLocations];

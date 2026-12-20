@@ -1,10 +1,10 @@
-// Module ID: 15413
-// Function ID: 15414
+// Module ID: 15416
+// Function ID: 15417
 // Name: conjurePreviewNativeSurfaces
-// Dependencies: [5480, 1071, 15414, 10929, 10927, 7866, 2]
+// Dependencies: [5480, 1071, 15417, 10929, 10927, 7866, 2]
 // Exports: beginNativeSurfaceSessionForFrame, holdPreviewGameCaptureAnswers
 
-// Module 15413 (conjurePreviewNativeSurfaces)
+// Module 15416 (conjurePreviewNativeSurfaces)
 import Constants from "Constants" /* 1071 */;
 import RpcCommandInterception from "RpcCommandInterception" /* 7866 */;
 import FramesStore from "FramesStore" /* 5480 */;
@@ -215,15 +215,15 @@ let obj = {
   },
   [RPCCommands.REQUEST_DEVICE_PERMISSIONS]: (args) => {
     let found;
-    const f111207 = (permission) => ({ permission, state: "denied" });
+    const f111236 = (permission) => ({ permission, state: "denied" });
     if (Array.isArray(args.args.permissions)) {
       const permissions = args.args.permissions;
       found = permissions.filter((item) => typeof item === "string");
     } else {
       found = [];
     }
-    obj = { result: { permissions: found.map(f111207) }, answered: "denied; an agent may not grant device access", options: found };
-    ({ permissions: found.map(f111207) });
+    obj = { result: { permissions: found.map(f111236) }, answered: "denied; an agent may not grant device access", options: found };
+    ({ permissions: found.map(f111236) });
     return obj;
   },
   [RPCCommands.CAPTURE_SCREEN]: () => ({ result: { status: "permission_denied" }, answered: "denied; an agent may not capture the screen" }),
@@ -250,8 +250,8 @@ let obj = {
   [RPCCommands.HIDE_TOOLTIP]: () => ({ result: { hidden: true }, answered: "hidden" }),
   [RPCCommands.OPEN_MEDIA_VIEWER]: () => ({ result: { opened: true }, answered: "opened" }),
   [RPCCommands.SHOW_TOAST]: () => ({ result: { shown: true }, answered: "shown" }),
-  [RPCCommands.OPEN_INVITE_DIALOG]: () => ({ result: "clearTimeout", answered: -1671986978 }),
-  [RPCCommands.OPEN_SHARE_MOMENT_DIALOG]: () => ({ result: "clearTimeout", answered: -1671986978 })
+  [RPCCommands.OPEN_INVITE_DIALOG]: () => ({ result: "clearTimeout", answered: "absolute" }),
+  [RPCCommands.OPEN_SHARE_MOMENT_DIALOG]: () => ({ result: "clearTimeout", answered: "absolute" })
 };
 let closure_7 = {
   drain() {

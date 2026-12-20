@@ -1,9 +1,9 @@
-// Module ID: 15859
-// Function ID: 15860
+// Module ID: 15862
+// Function ID: 15863
 // Name: CutoutableAvatarImage
-// Dependencies: [19, 17, 15860, 21, 3, 1418, 15165, 15861, 8915, 6023, 1661, 5838, 1272, 8176, 558, 2]
+// Dependencies: [19, 17, 15863, 21, 3, 1418, 15168, 15864, 8915, 6023, 1661, 5838, 1272, 8176, 558, 2]
 
-// Module 15859 (CutoutableAvatarImage)
+// Module 15862 (CutoutableAvatarImage)
 import LoggerDefault from "Logger" /* 3 */;
 import shallowEqualDefault from "shallowEqual" /* 558 */;
 import v1 from "v1" /* 1272 */;
@@ -11,9 +11,9 @@ import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
 import FastImageDefault from "FastImage" /* 6023 */;
 import inlineStyles from "inlineStyles" /* 8176 */;
 import ClipView from "ClipView" /* 8915 */;
-import getChannelIcon from "getChannelIcon" /* 15165 */;
-import ChannelAnimationConstants from "ChannelAnimationConstants" /* 15860 */;
-import getReactNativeSVGImageSourceDefault from "getReactNativeSVGImageSource" /* 15861 */;
+import getChannelIcon from "getChannelIcon" /* 15168 */;
+import ChannelAnimationConstants from "ChannelAnimationConstants" /* 15863 */;
+import getReactNativeSVGImageSourceDefault from "getReactNativeSVGImageSource" /* 15864 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

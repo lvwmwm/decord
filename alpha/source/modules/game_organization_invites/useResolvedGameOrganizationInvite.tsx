@@ -1,10 +1,10 @@
-// Module ID: 12614
-// Function ID: 12615
+// Module ID: 12616
+// Function ID: 12617
 // Name: useResolvedGameOrganizationInvite
 // Dependencies: [11851, 11852, 504, 2]
 // Exports: default
 
-// Module 12614 (useResolvedGameOrganizationInvite)
+// Module 12616 (useResolvedGameOrganizationInvite)
 import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11852 */;
 import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11851 */;
 import size from "module_2" /* 2 */;

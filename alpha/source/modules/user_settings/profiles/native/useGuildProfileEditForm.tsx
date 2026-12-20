@@ -1,10 +1,10 @@
-// Module ID: 16906
-// Function ID: 16907
+// Module ID: 16909
+// Function ID: 16910
 // Name: useGuildProfileEditForm
-// Dependencies: [109, 5, 19, 8789, 7925, 5212, 5163, 6164, 1391, 1071, 5324, 504, 12868, 5146, 10528, 16907, 10522, 5327, 7426, 16903, 6176, 16904, 5980, 1114, 8796, 2]
+// Dependencies: [109, 5, 19, 8789, 7925, 5212, 5163, 6164, 1391, 1071, 5324, 504, 12869, 5147, 10528, 16910, 10522, 5327, 7426, 16906, 6176, 16907, 5980, 1114, 8796, 2]
 // Exports: default
 
-// Module 16906 (useGuildProfileEditForm)
+// Module 16909 (useGuildProfileEditForm)
 import Constants from "Constants" /* 1071 */;
 import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5324 */;
 import UserProfileSettingsStore2 from "UserProfileSettingsStore" /* 8789 */;
@@ -142,7 +142,7 @@ export default function useGuildProfileEditForm() {
         const obj = { value, done: true };
         return obj;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -241,7 +241,7 @@ export default function useGuildProfileEditForm() {
               }
             }
             c6 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else if (1 === tmp5) {
           if (arg0 === 1) {

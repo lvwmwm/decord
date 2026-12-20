@@ -1,9 +1,9 @@
-// Module ID: 19154
-// Function ID: 19155
+// Module ID: 19157
+// Function ID: 19158
 // Name: SoundboardSoundPickerCategories
-// Dependencies: [19, 17, 1391, 1071, 21, 8915, 5299, 575, 6814, 6775, 1114, 11505, 6045, 19152, 9528, 6933, 1189, 6887, 8898, 7091, 504, 2182, 10174, 1636, 5900, 10857, 7694, 2]
+// Dependencies: [19, 17, 1391, 1071, 21, 8915, 5299, 575, 6814, 6775, 1114, 11505, 6045, 19155, 9528, 6933, 1189, 6887, 8898, 7091, 504, 2182, 10174, 1636, 5900, 10857, 7694, 2]
 
-// Module 19154 (SoundboardSoundPickerCategories)
+// Module 19157 (SoundboardSoundPickerCategories)
 import nativeDefault from "native" /* 575 */;
 import GuildIconDefault from "GuildIcon" /* 6775 */;
 import SoundboardTypes from "SoundboardTypes" /* 6814 */;
@@ -13,7 +13,7 @@ import IndicatorDot from "IndicatorDot" /* 8898 */;
 import ClipView from "ClipView" /* 8915 */;
 import PremiumFeatureUpsellUtils from "PremiumFeatureUpsellUtils" /* 10174 */;
 import AssetRegistryDefault from "AssetRegistry" /* 11505 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 19152 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 19155 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1391 */;

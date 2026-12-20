@@ -1,10 +1,10 @@
-// Module ID: 19974
-// Function ID: 19975
+// Module ID: 19976
+// Function ID: 19977
 // Name: ConsoleConnectionActionSheet
-// Dependencies: [19, 19975, 1071, 21, 5736, 8025, 7990, 1114, 7776, 7719, 7015, 6924, 7545, 9669, 9512, 2]
+// Dependencies: [19, 19977, 1071, 21, 5736, 8025, 7990, 1114, 7776, 7719, 7015, 6924, 7545, 9669, 9512, 2]
 // Exports: default
 
-// Module 19974 (ConsoleConnectionActionSheet)
+// Module 19976 (ConsoleConnectionActionSheet)
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
@@ -17,7 +17,7 @@ import XboxLinkModalActionCreatorsDefault from "XboxLinkModalActionCreators" /* 
 import PlayStationLinkModalActionCreatorsDefault from "PlayStationLinkModalActionCreators" /* 8025 */;
 import XboxNeutralIcon from "XboxNeutralIcon" /* 9512 */;
 import PlaystationNeutralIcon from "PlaystationNeutralIcon" /* 9669 */;
-import ConsoleConnectionCoachmarkConstants from "ConsoleConnectionCoachmarkConstants" /* 19975 */;
+import ConsoleConnectionCoachmarkConstants from "ConsoleConnectionCoachmarkConstants" /* 19977 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

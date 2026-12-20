@@ -1,9 +1,9 @@
-// Module ID: 17649
-// Function ID: 17650
+// Module ID: 17652
+// Function ID: 17653
 // Name: QuestBarRenderedTriggerPoint
 // Dependencies: [5726, 10388, 2]
 
-// Module 17649 (QuestBarRenderedTriggerPoint)
+// Module 17652 (QuestBarRenderedTriggerPoint)
 import ExperimentConstants from "ExperimentConstants" /* 5726 */;
 import Helpers from "Helpers" /* 10388 */;
 import size from "module_2" /* 2 */;

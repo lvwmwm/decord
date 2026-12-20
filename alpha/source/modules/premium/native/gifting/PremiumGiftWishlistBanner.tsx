@@ -1,7 +1,7 @@
 // Module ID: 10629
 // Function ID: 10630
 // Name: PremiumGiftWishlistBanner
-// Dependencies: [5, 19, 17, 7819, 1393, 1071, 1073, 8863, 21, 575, 5299, 9612, 8869, 10630, 10634, 7734, 7761, 1259, 5879, 10582, 10635, 5445, 6018, 1114, 8421, 14161, 5499, 5827, 14187, 14192, 2]
+// Dependencies: [5, 19, 17, 7819, 1393, 1071, 1073, 8863, 21, 575, 5299, 9612, 8869, 10630, 10634, 7734, 7761, 1259, 5879, 10582, 10635, 5445, 6018, 1114, 8421, 14162, 5499, 5827, 14188, 14193, 2]
 // Exports: PremiumGiftWishlistBanner
 
 // Module 10629 (PremiumGiftWishlistBanner)
@@ -155,7 +155,7 @@ export function PremiumGiftWishlistBanner(giftRecipient) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -230,7 +230,7 @@ export function PremiumGiftWishlistBanner(giftRecipient) {
             return { value, done: true };
           }
           c2 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         } catch (tmp23) {
           c2 = 3;
           throw tmp23;

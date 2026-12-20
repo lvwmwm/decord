@@ -1,14 +1,14 @@
-// Module ID: 12255
-// Function ID: 12256
+// Module ID: 12257
+// Function ID: 12258
 // Name: SearchPlatformActionCreators
-// Dependencies: [1071, 12256, 12239, 12232, 572, 2]
+// Dependencies: [1071, 12258, 12241, 12234, 572, 2]
 
-// Module 12255 (SearchPlatformActionCreators)
+// Module 12257 (SearchPlatformActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import SearchUtils from "SearchUtils" /* 12232 */;
-import SearchTabsLayoutStore from "SearchTabsLayoutStore" /* 12256 */;
-import SearchQueryStore from "SearchQueryStore" /* 12239 */;
+import SearchUtils from "SearchUtils" /* 12234 */;
+import SearchTabsLayoutStore from "SearchTabsLayoutStore" /* 12258 */;
+import SearchQueryStore from "SearchQueryStore" /* 12241 */;
 import size from "module_2" /* 2 */;
 
 const SearchTypes = Constants.SearchTypes;

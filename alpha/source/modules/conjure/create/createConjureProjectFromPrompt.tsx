@@ -1,14 +1,14 @@
-// Module ID: 19715
-// Function ID: 19716
+// Module ID: 19717
+// Function ID: 19718
 // Name: createConjureProjectFromPrompt
-// Dependencies: [5, 7936, 19716, 7884, 1114, 4434, 7892, 2]
+// Dependencies: [5, 7936, 19718, 7884, 1114, 4434, 7892, 2]
 // Exports: default, describeConjurePromptCreateFailure
 
-// Module 19715 (createConjureProjectFromPrompt)
+// Module 19717 (createConjureProjectFromPrompt)
 import _modDef4434 from "module_4434" /* 4434 */;
 import ConjureCreateErrors from "ConjureCreateErrors" /* 7892 */;
 import ConjureConnectionStore from "ConjureConnectionStore" /* 7936 */;
-import createConjureProjectAndOpenDefault from "createConjureProjectAndOpen" /* 19716 */;
+import createConjureProjectAndOpenDefault from "createConjureProjectAndOpen" /* 19718 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -45,7 +45,7 @@ export default function createConjureProjectFromPrompt(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -109,7 +109,7 @@ export default function createConjureProjectFromPrompt(arg0) {
         }
         obj3 = c4(closure_0, closure_130_0, importDefault);
         c5 = 3;
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       } catch (tmp19) {
         if (0 === c3) {
           c5 = 3;

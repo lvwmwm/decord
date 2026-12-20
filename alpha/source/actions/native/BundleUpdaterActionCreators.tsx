@@ -1,9 +1,9 @@
-// Module ID: 21334
-// Function ID: 21335
+// Module ID: 21336
+// Function ID: 21337
 // Name: BundleUpdaterActionCreators
 // Dependencies: [17, 5734, 1114, 2]
 
-// Module 21334 (BundleUpdaterActionCreators)
+// Module 21336 (BundleUpdaterActionCreators)
 import react_native from "react-native" /* 17 */;
 import intl5 from "intl" /* 1114 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5734 */;

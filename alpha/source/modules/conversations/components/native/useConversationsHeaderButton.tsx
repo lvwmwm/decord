@@ -1,16 +1,16 @@
-// Module ID: 14944
-// Function ID: 14945
+// Module ID: 14945
+// Function ID: 14946
 // Name: useConversationsHeaderButton
-// Dependencies: [5, 19, 12318, 5873, 12251, 1092, 12337, 12317, 504, 14945, 12320, 12322, 1114, 2]
+// Dependencies: [5, 19, 12320, 5873, 12253, 1092, 12339, 12319, 504, 14946, 12322, 12324, 1114, 2]
 // Exports: useConversationsHeaderButton
 
-// Module 14944 (useConversationsHeaderButton)
+// Module 14945 (useConversationsHeaderButton)
 import intl2 from "intl" /* 1114 */;
-import ConversationsActionCreators from "ConversationsActionCreators" /* 12317 */;
-import PaperIcon from "PaperIcon" /* 14945 */;
+import ConversationsActionCreators from "ConversationsActionCreators" /* 12319 */;
+import PaperIcon from "PaperIcon" /* 14946 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ChannelConversationsStore from "ChannelConversationsStore" /* 12318 */;
+import ChannelConversationsStore from "ChannelConversationsStore" /* 12320 */;
 import ConversationConstants from "ConversationConstants" /* 5873 */;
 import size from "module_2" /* 2 */;
 
@@ -53,7 +53,7 @@ export function useConversationsHeaderButton(channel) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -98,7 +98,7 @@ export function useConversationsHeaderButton(channel) {
           ref = 0;
         }
         c3 = 3;
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       } catch (tmp17) {
         if (0 === ref) {
           c3 = 3;

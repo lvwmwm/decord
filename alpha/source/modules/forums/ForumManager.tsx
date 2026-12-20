@@ -1,9 +1,9 @@
-// Module ID: 20615
-// Function ID: 20616
+// Module ID: 20617
+// Function ID: 20618
 // Name: ForumManager
 // Dependencies: [5151, 5157, 7687, 11863, 2]
 
-// Module 20615 (ForumManager)
+// Module 20617 (ForumManager)
 import ChannelConstants from "ChannelConstants" /* 5157 */;
 import ForumPostDataLoader from "ForumPostDataLoader" /* 11863 */;
 import ChannelStore from "ChannelStore" /* 5151 */;

@@ -1,15 +1,15 @@
-// Module ID: 12809
-// Function ID: 12810
+// Module ID: 12810
+// Function ID: 12811
 // Name: ColorPickerActionComponent
-// Dependencies: [19, 17, 21, 575, 1661, 5299, 8756, 38, 2125, 1089, 1114, 5853, 2026, 12810, 5827, 8173, 7008, 6937, 2]
+// Dependencies: [19, 17, 21, 575, 1661, 5299, 8756, 38, 2125, 1089, 1114, 5853, 2026, 12811, 5827, 8173, 7008, 6937, 2]
 
-// Module 12809 (ColorPickerActionComponent)
+// Module 12810 (ColorPickerActionComponent)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1661 from "module_1661" /* 1661 */;
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2026 */;
 import timing_timing from "timing/timing" /* 5853 */;
-import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 12810 */;
+import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 12811 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

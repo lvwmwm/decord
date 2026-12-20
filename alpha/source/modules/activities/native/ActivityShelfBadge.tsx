@@ -1,10 +1,10 @@
-// Module ID: 13377
-// Function ID: 13378
+// Module ID: 13378
+// Function ID: 13379
 // Name: ActivityShelfBadge
 // Dependencies: [19, 17, 1071, 21, 5299, 575, 1189, 2125, 5827, 1114, 2]
 // Exports: default
 
-// Module 13377 (ActivityShelfBadge)
+// Module 13378 (ActivityShelfBadge)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

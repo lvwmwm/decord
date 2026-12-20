@@ -1,9 +1,9 @@
-// Module ID: 13573
-// Function ID: 13574
+// Module ID: 13574
+// Function ID: 13575
 // Name: VocalChannelJoinButton
-// Dependencies: [19, 17, 5231, 5491, 1071, 21, 5299, 575, 1382, 9183, 6116, 5306, 10006, 563, 6157, 6151, 6146, 13574, 5827, 1114, 5841, 6889, 6893, 2]
+// Dependencies: [19, 17, 5231, 5491, 1071, 21, 5299, 575, 1382, 9183, 6116, 5306, 10006, 563, 6157, 6151, 6146, 13575, 5827, 1114, 5841, 6889, 6893, 2]
 
-// Module 13573 (VocalChannelJoinButton)
+// Module 13574 (VocalChannelJoinButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
@@ -92,9 +92,9 @@ const memoResult = react.memo(function VocalChannelJoinButton(channel) {
     }
     return null != found;
   }, items2);
-  const tmp4Result3 = channel(13574);
+  const tmp4Result3 = channel(13575);
   const connectedUserLimit = tmp4Result3.useConnectedUserLimit({ channel, video: tmp14 });
-  const tmp4Result4 = channel(13574);
+  const tmp4Result4 = channel(13575);
   let connectedUserLimitFormatted = tmp4Result4.useConnectedUserLimitFormatted({ channel, video: tmp14, userCount: sum });
   let tmp19 = null;
   const tmp17 = !stateFromStores && !isConnectedToVoiceChannel && null != connectedUserLimitFormatted && sum > 0 && sum >= connectedUserLimit / 2 + 1;

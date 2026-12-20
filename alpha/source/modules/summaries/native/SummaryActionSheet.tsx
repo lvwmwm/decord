@@ -1,10 +1,10 @@
-// Module ID: 12548
-// Function ID: 12549
+// Module ID: 12550
+// Function ID: 12551
 // Name: SummaryActionSheet
-// Dependencies: [19, 17, 5151, 6235, 11969, 1071, 21, 5736, 12548, 2127, 5299, 575, 7845, 12362, 6017, 1114, 5915, 9090, 8346, 8374, 5444, 11, 1100, 7720, 7692, 12549, 5827, 12551, 10834, 12552, 8523, 2]
+// Dependencies: [19, 17, 5151, 6235, 11969, 1071, 21, 5736, 12550, 2127, 5299, 575, 7845, 12364, 6017, 1114, 5915, 9090, 8346, 8374, 5444, 11, 1100, 7720, 7692, 12551, 5827, 12553, 10834, 12554, 8523, 2]
 // Exports: default, openSummaryDividerActionSheet
 
-// Module 12548 (SummaryActionSheet)
+// Module 12550 (SummaryActionSheet)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -97,7 +97,7 @@ export default function SummaryActionSheet(summary) {
       const openLazy = tmp(5736).openLazy;
       let guild_id1;
       ActionSheetActionCreatorsDefault;
-      const tmp8 = asyncRequire(12362, tmp2.paths);
+      const tmp8 = asyncRequire(12364, tmp2.paths);
       if (channel != null) {
         guild_id1 = tmp4.guild_id;
       }
@@ -222,7 +222,7 @@ export function openSummaryDividerActionSheet(channelId, summaryId) {
     const _HermesInternal = HermesInternal;
     ActionSheetActionCreatorsDefault;
     const obj = { summary: findSummaryResult };
-    const tmp6 = asyncRequire(12548, dependencyMap.paths);
+    const tmp6 = asyncRequire(12550, dependencyMap.paths);
     openLazy(tmp6, "SummaryDivider" + summaryId, obj);
   }
 }

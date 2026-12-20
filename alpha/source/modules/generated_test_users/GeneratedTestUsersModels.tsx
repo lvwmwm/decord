@@ -1,9 +1,9 @@
-// Module ID: 18119
-// Function ID: 18120
+// Module ID: 18122
+// Function ID: 18123
 // Name: GeneratedTestUsersModels
 // Dependencies: [1411, 2]
 
-// Module 18119 (GeneratedTestUsersModels)
+// Module 18122 (GeneratedTestUsersModels)
 import Record from "Record" /* 1411 */;
 import size from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
-// Module ID: 13387
-// Function ID: 13388
+// Module ID: 13388
+// Function ID: 13389
 // Name: TrackSectionHeader
 // Dependencies: [11042, 5834, 1267, 2]
 // Exports: default
 
-// Module 13387 (TrackSectionHeader)
+// Module 13388 (TrackSectionHeader)
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import useTrackImpressionDefault from "useTrackImpression" /* 5834 */;
 import AppLauncherStore from "AppLauncherStore" /* 11042 */;

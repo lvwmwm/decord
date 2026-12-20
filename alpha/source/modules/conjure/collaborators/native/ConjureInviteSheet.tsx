@@ -1,10 +1,10 @@
-// Module ID: 19465
-// Function ID: 19466
+// Module ID: 19467
+// Function ID: 19468
 // Name: ConjureInviteSheet
-// Dependencies: [19, 17, 1391, 21, 5299, 575, 19466, 10977, 7776, 7719, 1114, 4434, 7015, 7779, 5827, 6924, 6936, 9648, 8173, 7008, 504, 5923, 5499, 1189, 10736, 5818, 19467, 9312, 2]
+// Dependencies: [19, 17, 1391, 21, 5299, 575, 19468, 10977, 7776, 7719, 1114, 4434, 7015, 7779, 5827, 6924, 6936, 9648, 8173, 7008, 504, 5923, 5499, 1189, 10736, 5818, 19469, 9312, 2]
 // Exports: default
 
-// Module 19465 (ConjureInviteSheet)
+// Module 19467 (ConjureInviteSheet)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -15,7 +15,7 @@ import useToken from "useToken" /* 5818 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import NicknameUtils from "NicknameUtils" /* 5923 */;
 import ConjureCollaboratorRolesSheetDefault from "ConjureCollaboratorRolesSheet" /* 10977 */;
-import useConjureRoleIconColorsDefault from "useConjureRoleIconColors" /* 19467 */;
+import useConjureRoleIconColorsDefault from "useConjureRoleIconColors" /* 19469 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1391 */;
 import Fragment from "Fragment" /* 21 */;

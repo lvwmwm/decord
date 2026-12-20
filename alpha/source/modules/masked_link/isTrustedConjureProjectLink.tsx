@@ -1,10 +1,10 @@
-// Module ID: 15392
-// Function ID: 15393
+// Module ID: 15395
+// Function ID: 15396
 // Name: isTrustedConjureProjectLink
 // Dependencies: [5950, 2]
 // Exports: default
 
-// Module 15392 (isTrustedConjureProjectLink)
+// Module 15395 (isTrustedConjureProjectLink)
 import conjureProjectLink from "conjureProjectLink" /* 5950 */;
 import size from "module_2" /* 2 */;
 

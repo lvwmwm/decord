@@ -1,14 +1,14 @@
-// Module ID: 16181
-// Function ID: 16182
+// Module ID: 16184
+// Function ID: 16185
 // Name: UserProfileEditNote
-// Dependencies: [5, 32, 19, 17, 1071, 21, 5299, 1508, 16178, 6952, 15059, 7993, 1114, 5827, 7522, 16182, 6017, 2]
+// Dependencies: [5, 32, 19, 17, 1071, 21, 5299, 1508, 16181, 6952, 15062, 7993, 1114, 5827, 7522, 16185, 6017, 2]
 // Exports: default
 
-// Module 16181 (UserProfileEditNote)
+// Module 16184 (UserProfileEditNote)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import NavigatorHeader from "NavigatorHeader" /* 6952 */;
-import NoteActionCreatorsDefault from "NoteActionCreators" /* 16182 */;
+import NoteActionCreatorsDefault from "NoteActionCreators" /* 16185 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -35,7 +35,7 @@ let obj = function _updateNoteOrToast() {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -75,7 +75,7 @@ let obj = function _updateNoteOrToast() {
             c4 = 0;
           }
           c5 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp13) {
         if (0 === c4) {

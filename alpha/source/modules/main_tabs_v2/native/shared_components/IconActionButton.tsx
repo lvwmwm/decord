@@ -1,10 +1,10 @@
-// Module ID: 14951
-// Function ID: 14952
+// Module ID: 14952
+// Function ID: 14953
 // Name: IconActionButton
 // Dependencies: [19, 21, 5299, 575, 1382, 1189, 5848, 6933, 5827, 9179, 2]
 // Exports: default
 
-// Module 14951 (IconActionButton)
+// Module 14952 (IconActionButton)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
@@ -49,18 +49,22 @@ const metroRequire = createStyles.createStyles(() => {
   ({ position: "relative", marginLeft: nativeDefault.space.PX_8 });
   return obj;
 });
-let closure_7 = react.memo(function IconComponent(color) {
+let closure_7 = react.memo(function IconComponent(source) {
   let IconComponent;
   let actionIcon;
-  let source;
+  let iconSize;
   let tmp2Result;
-  ({ IconComponent, source } = color);
-  color = color.color;
+  ({ IconComponent, iconSize } = source);
+  if (iconSize === undefined) {
+    iconSize = "sm";
+  }
+  source = source.source;
+  const color = source.color;
   const tmp = closure_6();
   dependencyMap = tmp;
   const items = [tmp, color, source];
   if (null != IconComponent) {
-    let obj = { size: "sm", color: color(575).colors.ICON_SUBTLE };
+    let obj = { size: iconSize, color: color(575).colors.ICON_SUBTLE };
     tmp2Result = closure_4(IconComponent, obj);
   } else {
     tmp2Result = tmp2();
@@ -80,6 +84,7 @@ export default function IconActionButton(variant) {
   let color;
   let disabled;
   let hitSlop;
+  let iconSize;
   let items;
   let items1;
   let noMargin;
@@ -90,7 +95,7 @@ export default function IconActionButton(variant) {
   let source;
   let style;
   let str = variant.variant;
-  ({ source, IconComponent } = variant);
+  ({ source, IconComponent, iconSize } = variant);
   if (str === undefined) {
     str = "filled";
   }
@@ -121,7 +126,7 @@ export default function IconActionButton(variant) {
   }
   items[3] = withoutMargin;
   items[4] = style;
-  items1 = [React3(closure_7, { IconComponent, color, source }), , , ];
+  items1 = [React3(closure_7, { IconComponent, iconSize, color, source }), , , ];
   if (tmp10Result) {
     const obj2 = { variant: "body-sm/semibold", color: buttonTextColor, style: tmp.actionText, children: buttonText };
     tmp10Result = tmp10(tmp2(5827).Text, obj2);

@@ -1,15 +1,15 @@
-// Module ID: 21281
-// Function ID: 21282
+// Module ID: 21283
+// Function ID: 21284
 // Name: go_live/ApplicationStreamingManager
-// Dependencies: [5888, 502, 5151, 5668, 5597, 5203, 5884, 1391, 5885, 1071, 12, 12350, 1088, 572, 5889, 5146, 7687, 5713, 21261, 2]
+// Dependencies: [5888, 502, 5151, 5668, 5597, 5203, 5884, 1391, 5885, 1071, 12, 12352, 1088, 572, 5889, 5147, 7687, 5713, 21263, 2]
 
-// Module 21281 (go_live/ApplicationStreamingManager)
+// Module 21283 (go_live/ApplicationStreamingManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import AVError from "AVError" /* 5713 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 5889 */;
-import StreamActionCreators from "StreamActionCreators" /* 12350 */;
-import AVErrorContext from "AVErrorContext" /* 21261 */;
+import StreamActionCreators from "StreamActionCreators" /* 12352 */;
+import AVErrorContext from "AVErrorContext" /* 21263 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5888 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
@@ -31,7 +31,7 @@ let STREAM_NOTIFY_GUILD_MAX_SIZE;
 let c10;
 let tmp;
 let unpackModuleId;
-const Timers = tmp(5146);
+const Timers = tmp(5147);
 function updateRegion(encodeStreamKeyResult, preferredRegion) {
   if (preferredRegion == null) {
     preferredRegion = RTCRegionStore.getPreferredRegion();
@@ -56,7 +56,7 @@ let c17 = null;
 const set = new Set();
 class BaseApplicationStreamingManager extends AutomaticLifecycleManager {
   constructor() {
-    const f125408 = (item) => {
+    const f125437 = (item) => {
       if (!streamMarkedFull.isStreamMarkedFull(item)) {
         set.delete(item);
       }
@@ -151,7 +151,7 @@ class BaseApplicationStreamingManager extends AutomaticLifecycleManager {
         closure_1_13[streamKey].stop();
       }
       delete tmp[streamKey];
-      const item = set.forEach(f125408);
+      const item = set.forEach(f125437);
       const obj2 = StreamKeyUtils;
       const decodeStreamKeyResult = obj2.decodeStreamKey(streamKey);
       memberCount = memberCount.getMemberCount(decodeStreamKeyResult.guildId);
@@ -165,7 +165,7 @@ class BaseApplicationStreamingManager extends AutomaticLifecycleManager {
         closure_1_13[streamKey].stop();
       }
       delete tmp[streamKey];
-      const item = set.forEach(f125408);
+      const item = set.forEach(f125437);
       if (!paused) {
         const rTCConnection = StreamRTCConnectionStore.getRTCConnection(streamKey);
         let mediaEngineConnectionId;
@@ -221,7 +221,7 @@ class BaseApplicationStreamingManager extends AutomaticLifecycleManager {
       channelId = channelId.channelId;
       if (null != channelId) {
         c17 = null;
-        const item = set.forEach(f125408);
+        const item = set.forEach(f125437);
         const allApplicationStreamsForChannel = authStore.getAllApplicationStreamsForChannel(channelId);
         const found = allApplicationStreamsForChannel.find((ownerId) => {
           let tmp = ownerId.ownerId !== id.getId();
@@ -280,7 +280,7 @@ class BaseApplicationStreamingManager extends AutomaticLifecycleManager {
             tmp3 = set.size > 0;
           }
           if (tmp3) {
-            item = set.forEach(f125408);
+            item = set.forEach(f125437);
           }
           if (null != channelId) {
             if (selfStream) {

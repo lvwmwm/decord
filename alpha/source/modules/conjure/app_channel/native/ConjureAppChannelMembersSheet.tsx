@@ -1,11 +1,11 @@
-// Module ID: 14983
-// Function ID: 14984
+// Module ID: 14985
+// Function ID: 14986
 // Name: ConjureAppChannelMembersSheet
-// Dependencies: [19, 5151, 10699, 21, 5299, 504, 14982, 7720, 12464, 2]
+// Dependencies: [19, 5151, 10699, 21, 5299, 504, 14984, 7720, 12466, 2]
 
-// Module 14983 (ConjureAppChannelMembersSheet)
+// Module 14985 (ConjureAppChannelMembersSheet)
 import Fragment from "Fragment" /* 21 */;
-import openConjureAppChannelSheet from "openConjureAppChannelSheet" /* 14982 */;
+import openConjureAppChannelSheet from "openConjureAppChannelSheet" /* 14984 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import UsersFastListConstants from "UsersFastListConstants" /* 10699 */;

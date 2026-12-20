@@ -1,12 +1,12 @@
-// Module ID: 15232
-// Function ID: 15233
+// Module ID: 15235
+// Function ID: 15236
 // Name: useShouldShowSuggestedGames
-// Dependencies: [32, 19, 15233, 10914, 2]
+// Dependencies: [32, 19, 15236, 10914, 2]
 // Exports: useShouldShowSuggestedGames
 
-// Module 15232 (useShouldShowSuggestedGames)
+// Module 15235 (useShouldShowSuggestedGames)
 import WidgetUtils from "WidgetUtils" /* 10914 */;
-import useHasSavedWidget from "useHasSavedWidget" /* 15233 */;
+import useHasSavedWidget from "useHasSavedWidget" /* 15236 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

@@ -1,13 +1,13 @@
-// Module ID: 20152
-// Function ID: 20153
+// Module ID: 20154
+// Function ID: 20155
 // Name: GiftingPromotionCoachmark
-// Dependencies: [19, 17, 5300, 9711, 1071, 5148, 21, 5299, 575, 504, 10590, 10580, 10591, 5968, 5736, 7734, 7761, 10558, 14265, 6015, 7720, 6023, 10593, 5827, 5841, 12917, 1114, 2]
+// Dependencies: [19, 17, 5300, 9711, 1071, 5146, 21, 5299, 575, 504, 10590, 10580, 10591, 5968, 5736, 7734, 7761, 10558, 14266, 6015, 7720, 6023, 10593, 5827, 5841, 12918, 1114, 2]
 // Exports: default
 
-// Module 20152 (GiftingPromotionCoachmark)
+// Module 20154 (GiftingPromotionCoachmark)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5148 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5146 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
 import usePreviousDefault from "usePrevious" /* 5968 */;
 import LinkingDefault from "Linking" /* 6015 */;
@@ -133,8 +133,8 @@ export default function GiftingPromotionCoachmarkActionSheet(arg0) {
     obj2.openGiftModal(obj3);
   }, items3);
   let helpArticle;
-  const getHelpArticleLinkProps = tmp2(14265).getHelpArticleLinkProps;
-  tmp2(14265);
+  const getHelpArticleLinkProps = tmp2(14266).getHelpArticleLinkProps;
+  tmp2(14266);
   if (null != coachmarkComponent) {
     if ("helpArticle" in coachmarkComponent) {
       helpArticle = coachmarkComponent.helpArticle;
@@ -191,7 +191,7 @@ export default function GiftingPromotionCoachmarkActionSheet(arg0) {
     const obj12 = { grow: true, icon: closure_11(GiftIcon, obj13), text: intl.string(tmp2(1114).t.Ve9Ge6), onPress: callback };
     const Button = tmp2(5841).Button;
     obj13 = { size: "sm", color: nativeDefault.colors.WHITE };
-    GiftIcon = tmp2(12917).GiftIcon;
+    GiftIcon = tmp2(12918).GiftIcon;
     intl = tmp2(1114).intl;
     items4[3] = closure_11(Button, obj12);
     tmp26Result2 = tmp26(BottomSheet, obj2);

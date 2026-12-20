@@ -1,16 +1,16 @@
-// Module ID: 12882
-// Function ID: 12883
+// Module ID: 12883
+// Function ID: 12884
 // Name: AppealIngestionModal
-// Dependencies: [5, 32, 19, 17, 8139, 8113, 21, 5299, 575, 5827, 504, 12877, 1508, 8114, 12881, 12878, 8112, 7692, 1114, 5841, 6952, 12883, 1267, 12892, 12894, 12896, 12898, 6786, 7436, 2]
+// Dependencies: [5, 32, 19, 17, 8139, 8113, 21, 5299, 575, 5827, 504, 12878, 1508, 8114, 12882, 12879, 8112, 7692, 1114, 5841, 6952, 12884, 1267, 12893, 12895, 12897, 12899, 6786, 7436, 2]
 // Exports: AppealIngestionModalHeader, AppealIngestionModalScreen, default
 
-// Module 12882 (AppealIngestionModal)
+// Module 12883 (AppealIngestionModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import NavigatorHeader from "NavigatorHeader" /* 6952 */;
-import AppealIngestionModalActionCreatorsDefault from "AppealIngestionModalActionCreators" /* 12881 */;
+import AppealIngestionModalActionCreatorsDefault from "AppealIngestionModalActionCreators" /* 12882 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -47,7 +47,7 @@ export default function AppealIngestionModal(classificationId) {
   let c0;
   let classification;
   let intl;
-  const f106058 = () => {
+  const f106085 = () => {
     let obj11;
     let obj3;
     let obj5;
@@ -152,8 +152,8 @@ export default function AppealIngestionModal(classificationId) {
   if (!flag2) {
     flag2 = false;
   }
-  let obj2 = { initialRouteName: constants.SPEED_BUMP, screens: flag(6786)(f106058), headerBackTitle: intl.string(require("intl").t["13/7kX"]), headerTitleAlign: "center" };
-  flag(6786)(f106058);
+  let obj2 = { initialRouteName: constants.SPEED_BUMP, screens: flag(6786)(f106085), headerBackTitle: intl.string(require("intl").t["13/7kX"]), headerTitleAlign: "center" };
+  flag(6786)(f106085);
   const Navigator = tmp(7436).Navigator;
   intl = tmp(1114).intl;
   return closure_11(Navigator, obj2);
@@ -282,7 +282,7 @@ export function AppealIngestionModalScreen(children) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -333,7 +333,7 @@ export function AppealIngestionModalScreen(children) {
           navigation = 0;
         }
         c5 = 3;
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       } catch (tmp25) {
         if (0 === navigation) {
           c5 = 3;

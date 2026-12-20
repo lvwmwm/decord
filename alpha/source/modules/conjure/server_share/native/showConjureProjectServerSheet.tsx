@@ -1,10 +1,10 @@
-// Module ID: 19675
-// Function ID: 19676
+// Module ID: 19677
+// Function ID: 19678
 // Name: showConjureProjectServerSheet
-// Dependencies: [5, 19, 17, 21, 5299, 575, 19405, 5736, 6018, 7776, 7719, 1114, 4434, 7013, 7016, 19674, 5827, 5841, 2]
+// Dependencies: [5, 19, 17, 21, 5299, 575, 19408, 5736, 6018, 7776, 7719, 1114, 4434, 7013, 7016, 19676, 5827, 5841, 2]
 // Exports: default
 
-// Module 19675 (showConjureProjectServerSheet)
+// Module 19677 (showConjureProjectServerSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5736 */;
@@ -49,7 +49,7 @@ function ConjureProjectServerSheet(projectId) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -87,7 +87,7 @@ function ConjureProjectServerSheet(projectId) {
               obj2.open(closure_1_7, obj7);
             }
             c3 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp14) {
           c3 = 3;

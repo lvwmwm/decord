@@ -1,19 +1,19 @@
-// Module ID: 19174
-// Function ID: 19175
+// Module ID: 19177
+// Function ID: 19178
 // Name: NotificationCenterPermissionNudge
-// Dependencies: [32, 19, 17, 1071, 5148, 13668, 21, 5299, 575, 1259, 11190, 5827, 1114, 5841, 13669, 6933, 7008, 17979, 9797, 5135, 2]
+// Dependencies: [32, 19, 17, 1071, 5146, 13669, 21, 5299, 575, 1259, 11190, 5827, 1114, 5841, 13670, 6933, 7008, 17982, 9797, 5135, 2]
 // Exports: default
 
-// Module 19174 (NotificationCenterPermissionNudge)
+// Module 19177 (NotificationCenterPermissionNudge)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5148 */;
-import ContextualOptInNudgeHoldoutExperimentDefault from "ContextualOptInNudgeHoldoutExperiment" /* 17979 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5146 */;
+import ContextualOptInNudgeHoldoutExperimentDefault from "ContextualOptInNudgeHoldoutExperiment" /* 17982 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
-import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13668 */;
+import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13669 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;

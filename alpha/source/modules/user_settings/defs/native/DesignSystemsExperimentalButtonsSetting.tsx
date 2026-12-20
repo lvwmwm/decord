@@ -1,12 +1,12 @@
-// Module ID: 18296
-// Function ID: 18297
+// Module ID: 18299
+// Function ID: 18300
 // Name: DesignSystemsExperimentalButtonsSetting
-// Dependencies: [8558, 1071, 12146, 18297, 2]
+// Dependencies: [8558, 1071, 12148, 18300, 2]
 
-// Module 18296 (DesignSystemsExperimentalButtonsSetting)
+// Module 18299 (DesignSystemsExperimentalButtonsSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 8558 */;
-import SettingBuilders from "SettingBuilders" /* 12146 */;
+import SettingBuilders from "SettingBuilders" /* 12148 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

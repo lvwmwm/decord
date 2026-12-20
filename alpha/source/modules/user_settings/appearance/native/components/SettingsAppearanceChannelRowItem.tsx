@@ -1,10 +1,10 @@
-// Module ID: 17783
-// Function ID: 17784
+// Module ID: 17786
+// Function ID: 17787
 // Name: SettingsAppearanceChannelRowItem
 // Dependencies: [19, 17, 1071, 21, 5299, 575, 1189, 10137, 5827, 2]
 // Exports: default
 
-// Module 17783 (SettingsAppearanceChannelRowItem)
+// Module 17786 (SettingsAppearanceChannelRowItem)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

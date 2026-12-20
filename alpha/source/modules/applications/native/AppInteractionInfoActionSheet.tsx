@@ -1,10 +1,10 @@
-// Module ID: 12426
-// Function ID: 12427
+// Module ID: 12428
+// Function ID: 12429
 // Name: AppInteractionInfoActionSheet
 // Dependencies: [19, 1410, 5163, 1391, 21, 5299, 575, 7719, 1114, 6933, 6956, 7970, 504, 7935, 6924, 6775, 1189, 5879, 7720, 7015, 2]
 // Exports: default
 
-// Module 12426 (AppInteractionInfoActionSheet)
+// Module 12428 (AppInteractionInfoActionSheet)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5879 */;

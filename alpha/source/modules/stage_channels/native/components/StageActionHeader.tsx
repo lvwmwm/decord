@@ -1,10 +1,10 @@
-// Module ID: 14768
-// Function ID: 14769
+// Module ID: 14769
+// Function ID: 14770
 // Name: StageActionHeader
-// Dependencies: [19, 17, 5479, 5151, 9169, 5163, 5155, 14641, 1071, 21, 575, 5299, 5296, 7010, 1259, 5687, 10017, 5875, 9206, 504, 14664, 14769, 1114, 5871, 1189, 6157, 6151, 4564, 8317, 5827, 14770, 1636, 5924, 5854, 8339, 14771, 8078, 9220, 11176, 11175, 10808, 14643, 14644, 14645, 14648, 14772, 14773, 2]
+// Dependencies: [19, 17, 5479, 5151, 9169, 5163, 5155, 14642, 1071, 21, 575, 5299, 5296, 7010, 1259, 5687, 10017, 5875, 9206, 504, 14665, 14770, 1114, 5871, 1189, 6157, 6151, 4564, 8317, 5827, 14771, 1636, 5924, 5854, 8339, 14772, 8078, 9220, 11176, 11175, 10808, 14644, 14645, 14646, 14649, 14773, 14774, 2]
 // Exports: closeStageModal
 
-// Module 14768 (StageActionHeader)
+// Module 14769 (StageActionHeader)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -26,13 +26,13 @@ import AssetRegistryDefault2 from "AssetRegistry" /* 8339 */;
 import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9206 */;
 import StatusBarDefault from "StatusBar" /* 10017 */;
 import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10808 */;
-import StageMusicActionCreators from "StageMusicActionCreators" /* 14648 */;
-import ChannelCallNavigatorIconDefault from "ChannelCallNavigatorIcon" /* 14664 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 14769 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 14770 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 14771 */;
-import useMyCurrentStageChannelRoleDefault from "useMyCurrentStageChannelRole" /* 14772 */;
-import ChannelCallHeaderButtons from "ChannelCallHeaderButtons" /* 14773 */;
+import StageMusicActionCreators from "StageMusicActionCreators" /* 14649 */;
+import ChannelCallNavigatorIconDefault from "ChannelCallNavigatorIcon" /* 14665 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 14770 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 14771 */;
+import AssetRegistryDefault5 from "AssetRegistry" /* 14772 */;
+import useMyCurrentStageChannelRoleDefault from "useMyCurrentStageChannelRole" /* 14773 */;
+import ChannelCallHeaderButtons from "ChannelCallHeaderButtons" /* 14774 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5479 */;
@@ -40,7 +40,7 @@ import ChannelStore from "ChannelStore" /* 5151 */;
 import GuildReadStateStore from "GuildReadStateStore" /* 9169 */;
 import GuildStore from "GuildStore" /* 5163 */;
 import StageInstanceStore from "StageInstanceStore" /* 5155 */;
-import StageMusicStore from "StageMusicStore" /* 14641 */;
+import StageMusicStore from "StageMusicStore" /* 14642 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5299 */;
@@ -290,7 +290,7 @@ class MusicMuteButton {
     items = [StageMusicStore];
     stateFromStores = obj.useStateFromStores(items, () => muted.isMuted());
     let tmp6Result = null;
-    const obj2 = stateFromStores(14643);
+    const obj2 = stateFromStores(14644);
     if (obj2.useShowStageMusicMuteButton(channelId)) {
       let stringResult;
       const tmp8 = ChannelCallNavigatorIconDefault;
@@ -307,7 +307,7 @@ class MusicMuteButton {
       const obj3 = {
         accessibilityLabel: stringResult,
         containerStyle: tmp.iconBackground,
-        source: tmp7(stateFromStores ? 14644 : 14645),
+        source: tmp7(stateFromStores ? 14645 : 14646),
         onPress() {
             const obj = StageMusicActionCreators;
             return obj.updateStageMusicMuted(!stateFromStores);

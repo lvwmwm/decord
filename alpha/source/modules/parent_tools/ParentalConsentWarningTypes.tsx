@@ -1,9 +1,9 @@
-// Module ID: 17248
-// Function ID: 17249
+// Module ID: 17251
+// Function ID: 17252
 // Name: ParentalConsentWarningTypes
 // Dependencies: [2]
 
-// Module 17248 (ParentalConsentWarningTypes)
+// Module 17251 (ParentalConsentWarningTypes)
 import size from "module_2" /* 2 */;
 
 const frozen = Object.freeze({ BANNER: "banner", MODAL: "modal" });

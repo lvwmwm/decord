@@ -1,10 +1,10 @@
-// Module ID: 19686
-// Function ID: 19687
+// Module ID: 19688
+// Function ID: 19689
 // Name: ConjurePublishEvalCard
-// Dependencies: [19, 17, 21, 5299, 575, 5333, 9968, 9966, 10958, 5827, 19687, 1661, 5853, 1114, 4434, 7522, 10961, 5841, 8173, 7008, 2]
+// Dependencies: [19, 17, 21, 5299, 575, 5333, 9968, 9966, 10958, 5827, 19689, 1661, 5853, 1114, 4434, 7522, 10961, 5841, 8173, 7008, 2]
 // Exports: default
 
-// Module 19686 (ConjurePublishEvalCard)
+// Module 19688 (ConjurePublishEvalCard)
 import nativeDefault from "native" /* 575 */;
 import _mod1661 from "module_1661" /* 1661 */;
 import react_native from "react-native" /* 5333 */;
@@ -85,7 +85,7 @@ function ScoreRow(dimension) {
       return metroRequire(ScoreStar, obj, score);
     })
   };
-  prop = dimension(19687).CONJURE_PUBLISH_RATINGS;
+  prop = dimension(19689).CONJURE_PUBLISH_RATINGS;
   items[1] = closure_6(closure_5, obj3);
   return closure_7(closure_5, obj2);
 }

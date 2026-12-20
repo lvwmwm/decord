@@ -1,10 +1,10 @@
-// Module ID: 13816
-// Function ID: 13817
+// Module ID: 13817
+// Function ID: 13818
 // Name: useDeactivateWarningText
 // Dependencies: [19, 5668, 5206, 5163, 504, 7697, 8517, 1114, 2902, 2]
 // Exports: default
 
-// Module 13816 (useDeactivateWarningText)
+// Module 13817 (useDeactivateWarningText)
 import _modDef2902 from "module_2902" /* 2902 */;
 import Powerups from "Powerups" /* 8517 */;
 import react_mod from "react" /* 19 */;

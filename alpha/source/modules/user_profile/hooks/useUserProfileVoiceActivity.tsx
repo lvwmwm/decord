@@ -1,10 +1,10 @@
-// Module ID: 16165
-// Function ID: 16166
+// Module ID: 16168
+// Function ID: 16169
 // Name: useUserProfileVoiceActivity
 // Dependencies: [5688, 5491, 9451, 10714, 504, 2]
 // Exports: default, isUserProfileVoiceActivityForChannel
 
-// Module 16165 (useUserProfileVoiceActivity)
+// Module 16168 (useUserProfileVoiceActivity)
 import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 9451 */;
 import PresenceStore from "PresenceStore" /* 5688 */;
 import VoiceStateStore from "VoiceStateStore" /* 5491 */;

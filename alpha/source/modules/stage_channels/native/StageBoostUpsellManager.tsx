@@ -1,9 +1,9 @@
-// Module ID: 20716
-// Function ID: 20717
+// Module ID: 20718
+// Function ID: 20719
 // Name: StageBoostUpsellManager
 // Dependencies: [5737, 5151, 5231, 5203, 6144, 7687, 5736, 6146, 9385, 5158, 6156, 2127, 2]
 
-// Module 20716 (StageBoostUpsellManager)
+// Module 20718 (StageBoostUpsellManager)
 import asyncRequire from "asyncRequire" /* 2127 */;
 import StageChannelPermissions from "StageChannelPermissions" /* 5158 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;

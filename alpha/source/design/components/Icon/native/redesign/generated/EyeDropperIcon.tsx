@@ -1,14 +1,14 @@
-// Module ID: 17843
-// Function ID: 17844
+// Module ID: 17846
+// Function ID: 17847
 // Name: EyeDropperIcon
-// Dependencies: [19, 21, 575, 6022, 17844, 2]
+// Dependencies: [19, 21, 575, 6022, 17847, 2]
 // Exports: EyeDropperIcon
 
-// Module 17843 (EyeDropperIcon)
+// Module 17846 (EyeDropperIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6022 */;
-import AssetRegistry from "AssetRegistry" /* 17844 */;
+import AssetRegistry from "AssetRegistry" /* 17847 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

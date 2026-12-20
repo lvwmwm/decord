@@ -1,10 +1,10 @@
-// Module ID: 20315
-// Function ID: 20316
+// Module ID: 20317
+// Function ID: 20318
 // Name: VoicePanelController
-// Dependencies: [32, 19, 17, 5300, 5150, 5479, 5205, 9017, 14615, 10022, 502, 5151, 2139, 5231, 5495, 5203, 5491, 8079, 11954, 11952, 1071, 5483, 5493, 11955, 21, 20316, 1661, 10031, 1714, 1088, 504, 20317, 13700, 6018, 1114, 9403, 16172, 20318, 5654, 10047, 20319, 1502, 1636, 20323, 11962, 11980, 20324, 11956, 11958, 12, 1272, 1109, 1266, 11986, 13322, 6064, 1259, 11914, 2153, 9056, 10012, 20281, 5332, 20326, 5871, 5893, 5687, 7475, 20327, 20328, 11981, 5221, 20329, 20330, 20335, 20336, 20283, 11964, 11953, 14105, 19109, 2]
+// Dependencies: [32, 19, 17, 5300, 5150, 5479, 5205, 9017, 14616, 10022, 502, 5151, 2139, 5231, 5495, 5203, 5491, 8079, 11954, 11952, 1071, 5483, 5493, 11955, 21, 20318, 1661, 10031, 1714, 1088, 504, 20319, 13701, 6018, 1114, 9403, 16175, 20320, 5654, 10047, 20321, 1502, 1636, 20325, 11962, 11980, 20326, 11956, 11958, 12, 1272, 1109, 1266, 11986, 13323, 6064, 1259, 11914, 2153, 9056, 10012, 20283, 5332, 20328, 5871, 5893, 5687, 7475, 20329, 20330, 11981, 5221, 20331, 20332, 20337, 20338, 20285, 11964, 11953, 14106, 19112, 2]
 // Exports: default
 
-// Module 20315 (VoicePanelController)
+// Module 20317 (VoicePanelController)
 import react_native from "react-native" /* 17 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5221 */;
@@ -20,7 +20,7 @@ import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5150 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5479 */;
 import ImpersonateStore from "ImpersonateStore" /* 5205 */;
 import AppFreezeStore from "AppFreezeStore" /* 9017 */;
-import SafeAreaDisabledStore from "SafeAreaDisabledStore" /* 14615 */;
+import SafeAreaDisabledStore from "SafeAreaDisabledStore" /* 14616 */;
 import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 10022 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5151 */;

@@ -1,48 +1,112 @@
 // Module ID: 16644
 // Function ID: 16645
-// Dependencies: [16587, 16584, 16583, 16645, 16604, 16633, 16618, 16586, 16613]
+// Dependencies: [16608, 16583, 16645, 16599, 16646, 16628, 16606, 16639]
 
 // Module 16644
 import _mod16583 from "module_16583" /* 16583 */;
-import _mod16584 from "module_16584" /* 16584 */;
-import _mod16586 from "module_16586" /* 16586 */;
-import _mod16587 from "module_16587" /* 16587 */;
-import _mod16604 from "module_16604" /* 16604 */;
-import _mod16633 from "module_16633" /* 16633 */;
+import _mod16599 from "module_16599" /* 16599 */;
+import _mod16608 from "module_16608" /* 16608 */;
+import _mod16628 from "module_16628" /* 16628 */;
+import _mod16639 from "module_16639" /* 16639 */;
+import _mod16645 from "module_16645" /* 16645 */;
+import _mod16646 from "module_16646" /* 16646 */;
 
-let closure_4 = _mod16587([].concat);
-if (!assign) {
-  assign = function assign(arg0, arg1) {
-    let num;
-    const tmp = _mod16604(arg0);
-    const length = arguments.length;
-    const f = _mod16633.f;
-    for (let num = 1; length > num; num = num + 1) {
-      let arr;
-      let num2;
-      let tmp3 = require;
-      let tmp5 = _mod16586(arguments[num]);
-      if (f) {
-        let tmp8 = tmp3(16645)(tmp5);
-        arr = closure_4(tmp8, f(tmp5));
+const require = globalThis.__r;
+
+let fn4;
+let fn5;
+let fn6;
+if (!_mod16645) {
+  let fn;
+  let fn2;
+  let fn3;
+  if (!_mod16599.state) {
+    let tmp = _mod16646("state");
+    let closure_6 = tmp;
+    _mod16628[tmp] = true;
+    fn = function t(facade, arg1) {
+      const tmp3 = closure_6;
+      if (require("module_16606")(facade, closure_6)) {
+        const self = this;
+        const self2 = this;
+        const typeError = new tmp(16583).TypeError("Object already initialized");
+        throw typeError;
       } else {
-        arr = tmp3(16645)(tmp5);
+        arg1.facade = facade;
+        _mod16639(facade, tmp3, arg1);
+        return arg1;
       }
-      let length2 = arr.length;
-      for (let num2 = 0; length2 > num2; num2 = num2 + 1) {
-        let tmp9 = arr[num2];
-        let tmp10 = require;
-        let tmp12 = _mod16583;
-        if (tmp12) {
-          tmp12 = !tmp10(16613)(tmp2, tmp5, tmp9);
+    };
+    fn4 = fn;
+    fn2 = function n(arg0) {
+      return require("module_16606")(arg0, closure_6) ? arg0[closure_6] : {};
+    };
+    fn5 = fn2;
+    fn3 = function u(arg0) {
+      return require("module_16606")(arg0, closure_6);
+    };
+    fn6 = fn3;
+  }
+  let obj = {
+    set: fn,
+    get: fn2,
+    has: fn3,
+    enforce(toString) {
+        let tmp2;
+        if (fn6(toString)) {
+          tmp2 = fn5(toString);
+        } else {
+          tmp2 = fn4(toString, {});
         }
-        if (!tmp12) {
-          tmp[tmp9] = tmp5[tmp9];
-        }
+        return tmp2;
+      },
+    getterFor(arg0) {
+        let closure_0 = arg0;
+        return (arg0) => {
+          if (_mod16608(arg0)) {
+            const tmp4 = fn5(arg0);
+            if (tmp4.type === closure_0) {
+              return tmp4;
+            }
+          }
+          const typeError = new _mod16583.TypeError("Incompatible receiver, " + closure_0 + " required");
+          throw typeError;
+        };
       }
-    }
-    return tmp;
   };
+  module.exports = obj;
 }
-
-export default assign;
+let state = _mod16599.state;
+if (!state) {
+  const _module = _mod16599;
+  let self = this;
+  let self2 = this;
+  const weakMap = new _mod16583.WeakMap();
+  let tmp4 = weakMap;
+  _module.state = weakMap;
+  state = weakMap;
+}
+({ get: state.get, has: state.has, set: state.set } = state);
+fn4 = function t(facade, arg1) {
+  const obj = state;
+  if (state.has(facade)) {
+    const self = this;
+    const self2 = this;
+    const typeError = new _mod16583.TypeError("Object already initialized");
+    throw typeError;
+  } else {
+    arg1.facade = facade;
+    const result = obj.set(facade, arg1);
+    return arg1;
+  }
+};
+fn5 = function n(arg0) {
+  const tmp = state.get(arg0) || {};
+  return tmp;
+};
+fn6 = function u(arg0) {
+  return state.has(arg0);
+};
+fn3 = fn6;
+fn2 = fn5;
+fn = fn4;

@@ -1,10 +1,10 @@
-// Module ID: 20901
-// Function ID: 20902
+// Module ID: 20903
+// Function ID: 20904
 // Name: useCanRemoveIntegrationApp
 // Dependencies: [5231, 1071, 504, 2]
 // Exports: default
 
-// Module 20901 (useCanRemoveIntegrationApp)
+// Module 20903 (useCanRemoveIntegrationApp)
 import Constants from "Constants" /* 1071 */;
 import PermissionStore from "PermissionStore" /* 5231 */;
 import size from "module_2" /* 2 */;

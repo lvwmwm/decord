@@ -1,9 +1,9 @@
-// Module ID: 20553
-// Function ID: 20554
+// Module ID: 20555
+// Function ID: 20556
 // Name: CacheManager
-// Dependencies: [5882, 9837, 3, 1088, 7687, 9895, 18079, 1382, 1091, 2]
+// Dependencies: [5882, 9837, 3, 1088, 7687, 9895, 18082, 1382, 1091, 2]
 
-// Module 20553 (CacheManager)
+// Module 20555 (CacheManager)
 import LoggerDefault from "Logger" /* 3 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
@@ -15,7 +15,7 @@ import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const CacheActionCreators = tmp(18079);
+const CacheActionCreators = tmp(18082);
 const hasOwnProperty = new LoggerDefault("CacheStore");
 const tmp2 = new LoggerDefault("CacheStore");
 let closure_6 = 15 * DurationsDefault.Millis.MINUTE;

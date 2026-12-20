@@ -1,10 +1,10 @@
-// Module ID: 18062
-// Function ID: 18063
+// Module ID: 18065
+// Function ID: 18066
 // Name: CopyClientInfoSetting
-// Dependencies: [12102, 21, 1381, 5736, 12601, 7768, 6017, 1114, 9914, 7778, 7776, 7719, 1382, 6036, 5256, 12146, 6719, 5127, 2]
+// Dependencies: [12104, 21, 1381, 5736, 12603, 7768, 6017, 1114, 9914, 7778, 7776, 7719, 1382, 6036, 5256, 12148, 6719, 5127, 2]
 // Exports: getClientInfoString
 
-// Module 18062 (CopyClientInfoSetting)
+// Module 18065 (CopyClientInfoSetting)
 import intl8 from "intl" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import UserSettings from "UserSettings" /* 5127 */;
@@ -18,11 +18,11 @@ import ClipboardUtils from "ClipboardUtils" /* 7768 */;
 import ActionSheet2 from "ActionSheet" /* 7776 */;
 import ActionSheetRow7 from "ActionSheetRow" /* 7778 */;
 import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 9914 */;
-import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12601 */;
-import BuildOverrideStore from "BuildOverrideStore" /* 12102 */;
+import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12603 */;
+import BuildOverrideStore from "BuildOverrideStore" /* 12104 */;
 import Fragment from "Fragment" /* 21 */;
 import react_native from "react-native" /* 1381 */;
-import SettingBuilders from "SettingBuilders" /* 12146 */;
+import SettingBuilders from "SettingBuilders" /* 12148 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

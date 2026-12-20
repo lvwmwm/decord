@@ -1,10 +1,10 @@
-// Module ID: 14343
-// Function ID: 14344
+// Module ID: 14344
+// Function ID: 14345
 // Name: usePremiumMarketingSectionImpression
 // Dependencies: [19, 7734, 5834, 1267, 2]
 // Exports: default
 
-// Module 14343 (usePremiumMarketingSectionImpression)
+// Module 14344 (usePremiumMarketingSectionImpression)
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import useTrackImpression from "useTrackImpression" /* 5834 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7734 */;

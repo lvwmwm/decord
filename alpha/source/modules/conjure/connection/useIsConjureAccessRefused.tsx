@@ -1,10 +1,10 @@
-// Module ID: 19383
-// Function ID: 19384
+// Module ID: 19386
+// Function ID: 19387
 // Name: useIsConjureAccessRefused
 // Dependencies: [502, 7936, 504, 2]
 // Exports: default
 
-// Module 19383 (useIsConjureAccessRefused)
+// Module 19386 (useIsConjureAccessRefused)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ConjureConnectionStore from "ConjureConnectionStore" /* 7936 */;
 import size from "module_2" /* 2 */;

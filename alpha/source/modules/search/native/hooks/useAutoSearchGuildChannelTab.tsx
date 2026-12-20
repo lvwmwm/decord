@@ -1,15 +1,15 @@
-// Module ID: 19909
-// Function ID: 19910
+// Module ID: 19911
+// Function ID: 19912
 // Name: useAutoSearchGuildChannelTab
-// Dependencies: [19, 12241, 12232, 12255, 12, 12224, 2]
+// Dependencies: [19, 12243, 12234, 12257, 12, 12226, 2]
 // Exports: useAutoSearchGuildChannelTab
 
-// Module 19909 (useAutoSearchGuildChannelTab)
+// Module 19911 (useAutoSearchGuildChannelTab)
 import _mod12 from "module_12" /* 12 */;
-import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 12224 */;
-import SearchUtils from "SearchUtils" /* 12232 */;
-import SearchPlatformConstants from "SearchPlatformConstants" /* 12241 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 12255 */;
+import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 12226 */;
+import SearchUtils from "SearchUtils" /* 12234 */;
+import SearchPlatformConstants from "SearchPlatformConstants" /* 12243 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 12257 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

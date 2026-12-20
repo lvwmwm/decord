@@ -1,9 +1,9 @@
-// Module ID: 18640
-// Function ID: 18641
+// Module ID: 18643
+// Function ID: 18644
 // Name: MessagesItemChannelBase
-// Dependencies: [19, 17, 5688, 5478, 5241, 5203, 6167, 1391, 21, 5299, 575, 504, 18641, 10735, 1382, 8091, 5867, 10762, 6933, 9339, 1114, 8920, 18642, 9189, 8916, 18643, 8976, 18644, 5689, 2]
+// Dependencies: [19, 17, 5688, 5478, 5241, 5203, 6167, 1391, 21, 5299, 575, 504, 18644, 10735, 1382, 8091, 5867, 10762, 6933, 9339, 1114, 8920, 18645, 9189, 8916, 18646, 8976, 18647, 5689, 2]
 
-// Module 18640 (MessagesItemChannelBase)
+// Module 18643 (MessagesItemChannelBase)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
@@ -99,7 +99,7 @@ const memoResult = react.memo(function MessagesItemChannelBase(channel) {
       obj3 = { status: PresenceStore.getStatus(channel.getRecipientId()), activities };
       const obj2 = { status: PresenceStore.getStatus(channel.getRecipientId()), activities };
     } else {
-      obj3 = { status: "t", activities: "formatToPlainString" };
+      obj3 = { status: "fill", activities: "AnalyticEvents" };
     }
     return obj3;
   });

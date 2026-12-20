@@ -1,13 +1,13 @@
-// Module ID: 14225
-// Function ID: 14226
+// Module ID: 14226
+// Function ID: 14227
 // Name: BadgeCatalogIcon
-// Dependencies: [32, 19, 17, 21, 6023, 14226, 2]
+// Dependencies: [32, 19, 17, 21, 6023, 14227, 2]
 // Exports: default
 
-// Module 14225 (BadgeCatalogIcon)
+// Module 14226 (BadgeCatalogIcon)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import BadgeArtImageDefault from "BadgeArtImage" /* 14226 */;
+import BadgeArtImageDefault from "BadgeArtImage" /* 14227 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

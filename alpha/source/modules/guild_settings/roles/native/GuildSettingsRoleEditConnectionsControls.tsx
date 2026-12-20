@@ -1,10 +1,10 @@
-// Module ID: 20971
-// Function ID: 20972
+// Module ID: 20973
+// Function ID: 20974
 // Name: GuildSettingsRoleEditConnectionsControls
-// Dependencies: [19, 17, 7698, 20941, 1071, 7759, 21, 5299, 7758, 12, 8170, 1114, 5826, 5827, 6933, 2197, 7013, 7016, 575, 20972, 5841, 12265, 5736, 20974, 2127, 20975, 20977, 504, 8320, 20958, 2]
+// Dependencies: [19, 17, 7698, 20943, 1071, 7759, 21, 5299, 7758, 12, 8170, 1114, 5826, 5827, 6933, 2197, 7013, 7016, 575, 20974, 5841, 12267, 5736, 20976, 2127, 20977, 20979, 504, 8320, 20960, 2]
 // Exports: default
 
-// Module 20971 (GuildSettingsRoleEditConnectionsControls)
+// Module 20973 (GuildSettingsRoleEditConnectionsControls)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -18,12 +18,12 @@ import Text_Text from "Text/Text" /* 5827 */;
 import components_Button_Button from "components/Button/Button" /* 5841 */;
 import ConnectionsUtils from "ConnectionsUtils" /* 7758 */;
 import InlineNotice2 from "InlineNotice" /* 8170 */;
-import CirclePlusIcon from "CirclePlusIcon" /* 12265 */;
-import GuildSettingsRolesActionCreators from "GuildSettingsRolesActionCreators" /* 20958 */;
-import GuildSettingsRoleEditConnectionConfigurationDefault from "GuildSettingsRoleEditConnectionConfiguration" /* 20972 */;
+import CirclePlusIcon from "CirclePlusIcon" /* 12267 */;
+import GuildSettingsRolesActionCreators from "GuildSettingsRolesActionCreators" /* 20960 */;
+import GuildSettingsRoleEditConnectionConfigurationDefault from "GuildSettingsRoleEditConnectionConfiguration" /* 20974 */;
 import react from "react" /* 19 */;
 import GuildRoleMemberCountStore from "GuildRoleMemberCountStore" /* 7698 */;
-import GuildSettingsRolesStore from "GuildSettingsRolesStore" /* 20941 */;
+import GuildSettingsRolesStore from "GuildSettingsRolesStore" /* 20943 */;
 import Constants from "Constants" /* 7759 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5299 */;
@@ -37,7 +37,7 @@ let c9;
 let closure_12;
 let metroImportAll;
 let unpackModuleId;
-const f124807 = (connectionType) => "" + connectionType.connectionType + ":" + connectionType.applicationId;
+const f124836 = (connectionType) => "" + connectionType.connectionType + ":" + connectionType.applicationId;
 function HeaderSection(arg0) {
   let Text2;
   let clearConnections;
@@ -121,7 +121,7 @@ function AndOrRadios(setPendingRoleConfigurations) {
   } else {
     const _Object = Object;
     const obj = _modDef12;
-    values2 = values(obj.groupBy(roleConnectionConfigurations, f124807));
+    values2 = values(obj.groupBy(roleConnectionConfigurations, f124836));
   }
   const obj2 = {
     title: intl.string(intl5.t.Xs7PHX),
@@ -271,7 +271,7 @@ function AddConnectionButton(locked) {
         }
       };
       tmp4 = GuildRoleMemberCountStore;
-      const tmp2 = asyncRequire(20974, dependencyMap.paths);
+      const tmp2 = asyncRequire(20976, dependencyMap.paths);
       const combined = "SelectConnectionActionSheet-" + react;
       if (GuildRoleMemberCountStore == null) {
         tmp4 = null;
@@ -411,7 +411,7 @@ export default function GuildSettingsRolesEditConnectionsControls(guild) {
           } else {
             const _Object = Object;
             const obj = _modDef12;
-            values2 = values(obj.groupBy(arg0, f124807));
+            values2 = values(obj.groupBy(arg0, f124836));
           }
           const result = updateRoleConnectionConfigurations(id, values2);
         }
@@ -440,7 +440,7 @@ export default function GuildSettingsRolesEditConnectionsControls(guild) {
       } else {
         const _Object = Object;
         const obj = _modDef12;
-        values2 = values(obj.groupBy(arg0, f124807));
+        values2 = values(obj.groupBy(arg0, f124836));
       }
       const result = updateRoleConnectionConfigurations(id, values2);
     }, locked, 0, integrations);
@@ -450,7 +450,7 @@ export default function GuildSettingsRolesEditConnectionsControls(guild) {
     handleConnectionTapped(connectionType, applicationId) {
       let values2;
       const items = [...memo];
-      const obj = { connectionType, connectionMetadataField: "t", applicationId, operator: "apply", value: "<string:1358955056>" };
+      const obj = { connectionType, connectionMetadataField: "t", applicationId, operator: "dispatch", value: 204255029726257150000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 };
       items.push(obj);
       const updateRoleConnectionConfigurations = GuildSettingsRolesActionCreators.updateRoleConnectionConfigurations;
       const id = role.id;
@@ -468,7 +468,7 @@ export default function GuildSettingsRolesEditConnectionsControls(guild) {
       } else {
         const _Object = Object;
         const obj2 = _modDef12;
-        values2 = values(obj2.groupBy(items, f124807));
+        values2 = values(obj2.groupBy(items, f124836));
       }
       const result = updateRoleConnectionConfigurations(id, values2);
     },

@@ -1,9 +1,9 @@
-// Module ID: 20410
-// Function ID: 20411
+// Module ID: 20412
+// Function ID: 20413
 // Name: VoicePanelDockPIP
-// Dependencies: [32, 19, 5479, 1391, 11954, 20268, 11978, 5493, 5503, 21, 11964, 11953, 20325, 504, 10031, 20267, 1382, 14758, 5524, 20411, 5820, 1114, 3554, 5664, 20413, 5810, 20412, 12350, 6019, 9667, 5923, 20416, 20418, 20419, 20420, 5332, 1661, 5853, 1714, 2]
+// Dependencies: [32, 19, 5479, 1391, 11954, 20270, 11978, 5493, 5503, 21, 11964, 11953, 20327, 504, 10031, 20269, 1382, 14759, 5524, 20413, 5820, 1114, 3554, 5664, 20415, 5810, 20414, 12352, 6019, 9667, 5923, 20418, 20420, 20421, 20422, 5332, 1661, 5853, 1714, 2]
 
-// Module 20410 (VoicePanelDockPIP)
+// Module 20412 (VoicePanelDockPIP)
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import _mod1661 from "module_1661" /* 1661 */;
 import _mod1714 from "module_1714" /* 1714 */;
@@ -16,7 +16,7 @@ import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5479 */;
 import UserStore from "UserStore" /* 1391 */;
-import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 20268 */;
+import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 20270 */;
 import Fragment from "Fragment" /* 21 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -57,7 +57,7 @@ function useVoicePanelDockPIPState(streamKey, arg1, tmp4Result, isWatching, stat
   [tmp3, c3] = tmp2;
   const items = [layoutManager, streamKey];
   const effect = react.useEffect(() => {
-    const f146253 = (safeAreaState) => {
+    const f146286 = (safeAreaState) => {
       let targetDimensions = closure_1_2.getTargetDimensions(closure_1_0);
       if (targetDimensions === closure_1_2.getDefaultTargetDimensions()) {
         targetDimensions = closure_2_16;
@@ -68,9 +68,9 @@ function useVoicePanelDockPIPState(streamKey, arg1, tmp4Result, isWatching, stat
       }
       return targetDimensions;
     };
-    _undefined(f146253);
+    _undefined(f146286);
     return layoutManager.subscribeFromItem(function updateTargetDimensions() {
-      _undefined(f146253);
+      _undefined(f146286);
     });
   }, items);
   let tmp6 = tmp4Result.mode !== containerHeight.IN_PANEL;
@@ -243,9 +243,9 @@ let closure_23 = react.memo(function VoicePanelDockPIP(transitionCleanUp) {
   const dockContentSwap = context.dockContentSwap;
   let obj2 = transitionCleanUp(11964);
   const pIPState = obj2.usePIPState();
-  const tmp6 = panelLayoutCommitted(20416)(channelId);
-  let tmp7 = panelLayoutCommitted(20418)(channelId);
-  const tmp8 = panelLayoutCommitted(20419)(tmp6);
+  const tmp6 = panelLayoutCommitted(20418)(channelId);
+  let tmp7 = panelLayoutCommitted(20420)(channelId);
+  const tmp8 = panelLayoutCommitted(20421)(tmp6);
   const showStream = tmp8.showStream;
   let c9;
   let CONTROLS;
@@ -289,7 +289,7 @@ let closure_23 = react.memo(function VoicePanelDockPIP(transitionCleanUp) {
       }
     }, items1);
   }
-  let tmp16 = sharedValue(obj.useState(tmp4(20413).VoicePanelDockPIPOverlayModes.HIDDEN), 2);
+  let tmp16 = sharedValue(obj.useState(tmp4(20415).VoicePanelDockPIPOverlayModes.HIDDEN), 2);
   [HIDDEN, tmp17] = tmp16;
   c9 = tmp17;
   let tmp18 = null;
@@ -299,15 +299,15 @@ let closure_23 = react.memo(function VoicePanelDockPIP(transitionCleanUp) {
   const tmp15Result = sharedValue(obj.useState(tmp18), 2);
   if (tmp15Result[0] !== tmp18) {
     const tmp20 = tmp15Result[1](tmp18);
-    tmp17(tmp4(20413).VoicePanelDockPIPOverlayModes.HIDDEN);
+    tmp17(tmp4(20415).VoicePanelDockPIPOverlayModes.HIDDEN);
   }
   if (!(null == streamKey && tmp7 || showStream)) {
-    HIDDEN = tmp4(20413).VoicePanelDockPIPOverlayModes.HIDDEN;
+    HIDDEN = tmp4(20415).VoicePanelDockPIPOverlayModes.HIDDEN;
   }
   CONTROLS = HIDDEN;
-  const tmp22 = null == streamKey && tmp7 && HIDDEN === tmp4(20413).VoicePanelDockPIPOverlayModes.VOLUME;
+  const tmp22 = null == streamKey && tmp7 && HIDDEN === tmp4(20415).VoicePanelDockPIPOverlayModes.VOLUME;
   if (tmp22) {
-    CONTROLS = tmp4(20413).VoicePanelDockPIPOverlayModes.CONTROLS;
+    CONTROLS = tmp4(20415).VoicePanelDockPIPOverlayModes.CONTROLS;
     HIDDEN = CONTROLS;
   }
   const tmp4Result11 = tmp4(5810);
@@ -433,7 +433,7 @@ let closure_23 = react.memo(function VoicePanelDockPIP(transitionCleanUp) {
   importDefault = tmp48;
   let tmp51;
   const tmp49 = isConnecting || isWatching;
-  const tmpResult6 = tmp(14758);
+  const tmpResult6 = tmp(14759);
   if (!(null == streamKey && tmp7)) {
     tmp51 = ownerId;
   }
@@ -441,8 +441,8 @@ let closure_23 = react.memo(function VoicePanelDockPIP(transitionCleanUp) {
   const effectiveVolume = tmpResult2Result.effectiveVolume;
   const handleVolumeChange = tmpResult2Result.handleVolumeChange;
   let tmp54;
-  const useVoicePanelDockWatchPromptActions = tmp4(20411).useVoicePanelDockWatchPromptActions;
-  tmp4(20411);
+  const useVoicePanelDockWatchPromptActions = tmp4(20413).useVoicePanelDockWatchPromptActions;
+  tmp4(20413);
   if (tmp48) {
     tmp54 = ownerId;
   }
@@ -562,7 +562,7 @@ let closure_23 = react.memo(function VoicePanelDockPIP(transitionCleanUp) {
   if (!(null == streamKey && tmp7)) {
     tmp58 = null != ownerId;
   }
-  let obj5 = { hasTile: tmp58, showContent: tmp11 || isWatching, mainTileAccessibilityProps: memo, mainTileRef: ref, dragEnabled: HIDDEN !== tmp4(20413).VoicePanelDockPIPOverlayModes.VOLUME, resizeEnabled: tmp12, onMainTileTap: callback2, onStreamReady, showPushToTalk: false, onGesturePressedChange: tmp29, controlsOverlay: tmp59(tmp60, obj7) };
+  let obj5 = { hasTile: tmp58, showContent: tmp11 || isWatching, mainTileAccessibilityProps: memo, mainTileRef: ref, dragEnabled: HIDDEN !== tmp4(20415).VoicePanelDockPIPOverlayModes.VOLUME, resizeEnabled: tmp12, onMainTileTap: callback2, onStreamReady, showPushToTalk: false, onGesturePressedChange: tmp29, controlsOverlay: tmp59(tmp60, obj7) };
   let tmp62Result = null;
   tmp59 = closure_15;
   tmp60 = closure_14;
@@ -573,7 +573,7 @@ let closure_23 = react.memo(function VoicePanelDockPIP(transitionCleanUp) {
       if (null != ownerId) {
         let obj6 = { ownerId, streamKey, isConnecting, hideContent: isWatching, visible: !showStream };
         const tmp62 = closure_13;
-        const tmpResult7 = tmp(20411);
+        const tmpResult7 = tmp(20413);
         if (!isConnecting) {
           isConnecting = isWatching;
         }
@@ -583,7 +583,7 @@ let closure_23 = react.memo(function VoicePanelDockPIP(transitionCleanUp) {
   }
   const items11 = [tmp62Result, ];
   let str = "stream";
-  const tmpResult8 = tmp(20413);
+  const tmpResult8 = tmp(20415);
   if (null == streamKey && tmp7) {
     str = "video";
   }
@@ -594,7 +594,7 @@ let closure_23 = react.memo(function VoicePanelDockPIP(transitionCleanUp) {
   let id = pIPState2.id;
   const mode = pIPState2.mode;
   const channelId3 = obj.useContext(tmp(11953)).channelId;
-  let tmp67 = tmp(20325)();
+  let tmp67 = tmp(20327)();
   const items12 = [tmp13];
   const items13 = [channelId3, id];
   const tmp4Result15 = tmp4(504);
@@ -623,7 +623,7 @@ let closure_23 = react.memo(function VoicePanelDockPIP(transitionCleanUp) {
     }
     tmp70 = stateFromStores2;
   }
-  const tmp4Result16 = tmp4(20420);
+  const tmp4Result16 = tmp4(20422);
   panelLayoutCommitted = tmp4Result16.usePIPTileHandoff().panelLayoutCommitted;
   const tmp71 = transitionState === tmp4(5332).TransitionStates.YEETED;
   dependencyMap = tmp71;
@@ -777,7 +777,7 @@ let closure_23 = react.memo(function VoicePanelDockPIP(transitionCleanUp) {
   let obj8 = { value: tmp83Result, children: closure_13(VoicePanelPIPTiles, obj9) };
   const Provider = tmp4(11964).VoicePanelPIPStateContext.Provider;
   let tmp107;
-  VoicePanelPIPTiles = tmp4(20420).VoicePanelPIPTiles;
+  VoicePanelPIPTiles = tmp4(20422).VoicePanelPIPTiles;
   if (tmp83Result.mode !== constants.IN_PANEL) {
     if (!first2) {
       tmp107 = obj5;
@@ -794,8 +794,8 @@ const memoResult = react.memo(function VoicePanelDockPIPProvider() {
   let tmp12;
   const tmp = dependencyMap;
   const channelId = react.useContext(channelId2(11953)).channelId;
-  let tmp2 = channelId2(20416)(channelId);
-  const tmp3 = channelId2(20418)(channelId);
+  let tmp2 = channelId2(20418)(channelId);
+  const tmp3 = channelId2(20420)(channelId);
   let id;
   channelId2 = undefined;
   const obj = id(11964);
@@ -803,7 +803,7 @@ const memoResult = react.memo(function VoicePanelDockPIPProvider() {
   id = pIPState.id;
   const mode = pIPState.mode;
   channelId2 = react.useContext(channelId2(11953)).channelId;
-  let tmp6 = channelId2(20325)();
+  let tmp6 = channelId2(20327)();
   const items = [ChannelRTCStore];
   const items1 = [channelId2, id];
   const obj2 = id(504);

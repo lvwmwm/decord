@@ -1,10 +1,10 @@
-// Module ID: 14952
-// Function ID: 14953
+// Module ID: 14953
+// Function ID: 14954
 // Name: useAppChannelOverflowMenuItems
-// Dependencies: [19, 5481, 5482, 14948, 7805, 14953, 14954, 14955, 14111, 14956, 5879, 14959, 1114, 12700, 14109, 4434, 11173, 6040, 11466, 2]
+// Dependencies: [19, 5481, 5482, 14949, 7805, 14954, 14955, 14956, 14112, 14957, 5879, 14960, 1114, 12701, 14110, 4434, 11173, 6040, 11466, 2]
 // Exports: default
 
-// Module 14952 (useAppChannelOverflowMenuItems)
+// Module 14953 (useAppChannelOverflowMenuItems)
 import intl6 from "intl" /* 1114 */;
 import _modDef4434 from "module_4434" /* 4434 */;
 import FramesConstants from "FramesConstants" /* 5481 */;
@@ -12,10 +12,10 @@ import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5482 */;
 import CircleInformationIcon from "CircleInformationIcon" /* 6040 */;
 import ShieldIcon from "ShieldIcon" /* 11173 */;
 import FlagIcon from "FlagIcon" /* 11466 */;
-import RefreshIcon from "RefreshIcon" /* 12700 */;
-import DoorExitIcon from "DoorExitIcon" /* 14109 */;
-import closeFrameDefault from "closeFrame" /* 14111 */;
-import restartFrames from "restartFrames" /* 14955 */;
+import RefreshIcon from "RefreshIcon" /* 12701 */;
+import DoorExitIcon from "DoorExitIcon" /* 14110 */;
+import closeFrameDefault from "closeFrame" /* 14112 */;
+import restartFrames from "restartFrames" /* 14956 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -38,7 +38,7 @@ function useAppChannelAppActions(channel) {
     const obj = { type: EmbeddedSurfaceType.EmbeddedSurfaceType.APP_CHANNEL, channelId: channel.id, guildId: channel.guild_id };
     return obj;
   }, items);
-  const tmp5 = application_id(14948)(application_id, memo);
+  const tmp5 = application_id(14949)(application_id, memo);
   dependencyMap = tmp5;
   const obj2 = require("useAppChannelApplication");
   const appChannelApplication = obj2.useAppChannelApplication(channel);
@@ -46,9 +46,9 @@ function useAppChannelAppActions(channel) {
   if (appChannelApplication != null) {
     bot = appChannelApplication.bot;
   }
-  const tmp8 = application_id(14953)(application_id);
+  const tmp8 = application_id(14954)(application_id);
   let closure_4 = tmp8;
-  const tmp9 = application_id(14954)(application_id).length > 0;
+  const tmp9 = application_id(14955)(application_id).length > 0;
   let closure_5 = tmp9;
   const items1 = [application_id, bot, channel, tmp8, tmp5, tmp9];
   return obj.useMemo(() => {

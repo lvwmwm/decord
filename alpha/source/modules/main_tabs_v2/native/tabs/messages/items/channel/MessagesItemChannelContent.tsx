@@ -1,9 +1,9 @@
-// Module ID: 18644
-// Function ID: 18645
+// Module ID: 18647
+// Function ID: 18648
 // Name: MessagesItemChannelContent
-// Dependencies: [19, 17, 5478, 6168, 21, 5299, 575, 1189, 12030, 7052, 11271, 11178, 5321, 6116, 504, 17809, 2177, 8058, 18645, 11, 5924, 18646, 5818, 10550, 10551, 5827, 9459, 9378, 11240, 9189, 10711, 1114, 18648, 2]
+// Dependencies: [19, 17, 5478, 6168, 21, 5299, 575, 1189, 12030, 7052, 11271, 11178, 5321, 6116, 504, 17812, 2177, 8058, 18648, 11, 5924, 18649, 5818, 10550, 10551, 5827, 9459, 9378, 11240, 9189, 10711, 1114, 18651, 2]
 
-// Module 18644 (MessagesItemChannelContent)
+// Module 18647 (MessagesItemChannelContent)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -20,8 +20,8 @@ import ActivityStatusDefault from "ActivityStatus" /* 10711 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 11178 */;
 import AssetRegistryDefault3 from "AssetRegistry" /* 11271 */;
 import AssetRegistryDefault4 from "AssetRegistry" /* 12030 */;
-import useMessagePreviewsDefault from "useMessagePreviews" /* 17809 */;
-import usePrivateChannelWaveDefault from "usePrivateChannelWave" /* 18646 */;
+import useMessagePreviewsDefault from "useMessagePreviews" /* 17812 */;
+import usePrivateChannelWaveDefault from "usePrivateChannelWave" /* 18649 */;
 import react from "react" /* 19 */;
 import ReadStateStore from "ReadStateStore" /* 5478 */;
 import Fragment from "Fragment" /* 21 */;
@@ -171,8 +171,8 @@ const memoResult = react.memo(function MessagesItemChannelContent(channel) {
   if (tmp12) {
     tmp12 = !tmp3(8058)(channel.id);
   }
-  const useRelativeTimestamp = channel(18645).useRelativeTimestamp;
-  channel(18645);
+  const useRelativeTimestamp = channel(18648).useRelativeTimestamp;
+  channel(18648);
   let id = stateFromStores;
   const extractTimestamp = SnowflakeUtilsDefault.extractTimestamp;
   SnowflakeUtilsDefault;
@@ -318,7 +318,7 @@ const memoResult = react.memo(function MessagesItemChannelContent(channel) {
       const tmp43 = closure_8;
       if (waveShouldShow) {
         const obj23 = { wavePressed, hasNameplate };
-        tmp22Result8 = tmp22(tmp3(18648), obj23);
+        tmp22Result8 = tmp22(tmp3(18651), obj23);
       }
       const obj24 = { children: items9 };
       items9[1] = tmp22Result8;

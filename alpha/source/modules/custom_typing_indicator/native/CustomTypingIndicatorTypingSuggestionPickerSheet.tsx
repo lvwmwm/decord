@@ -1,10 +1,10 @@
-// Module ID: 17855
-// Function ID: 17856
+// Module ID: 17858
+// Function ID: 17859
 // Name: CustomTypingIndicatorTypingSuggestionPickerSheet
-// Dependencies: [32, 19, 21, 5299, 575, 7776, 7719, 1114, 4436, 7013, 7016, 13288, 2]
+// Dependencies: [32, 19, 21, 5299, 575, 7776, 7719, 1114, 4436, 7013, 7016, 13289, 2]
 // Exports: default
 
-// Module 17855 (CustomTypingIndicatorTypingSuggestionPickerSheet)
+// Module 17858 (CustomTypingIndicatorTypingSuggestionPickerSheet)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
@@ -13,7 +13,7 @@ import TableRadioGroup2 from "TableRadioGroup" /* 7013 */;
 import TableRadioRow2 from "TableRadioRow" /* 7016 */;
 import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7719 */;
 import ActionSheet2 from "ActionSheet" /* 7776 */;
-import CustomTypingIndicatorUtils from "CustomTypingIndicatorUtils" /* 13288 */;
+import CustomTypingIndicatorUtils from "CustomTypingIndicatorUtils" /* 13289 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5299 */;

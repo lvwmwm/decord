@@ -1,10 +1,10 @@
-// Module ID: 12342
-// Function ID: 12343
+// Module ID: 12344
+// Function ID: 12345
 // Name: handleMessagesTapLink
-// Dependencies: [5, 10048, 2173, 8494, 11969, 1410, 5151, 5926, 6235, 1391, 1071, 1507, 5157, 5979, 1113, 12343, 6051, 5937, 12344, 9490, 9485, 8054, 12217, 5879, 5736, 9460, 2127, 6141, 12350, 12354, 10768, 12355, 6130, 7761, 12356, 1634, 12357, 6613, 1100, 8573, 12360, 12383, 6017, 2]
+// Dependencies: [5, 10048, 2173, 8494, 11969, 1410, 5151, 5926, 6235, 1391, 1071, 1507, 5157, 5979, 1113, 12345, 6051, 5937, 12346, 9490, 9485, 8054, 12219, 5879, 5736, 9460, 2127, 6141, 12352, 12356, 10768, 12357, 6130, 7761, 12358, 1634, 12359, 6613, 1100, 8573, 12362, 12385, 6017, 2]
 // Exports: handleMessagesTapLink
 
-// Module 12342 (handleMessagesTapLink)
+// Module 12344 (handleMessagesTapLink)
 import router_utils from "router_utils" /* 1100 */;
 import ThreadConstants from "ThreadConstants" /* 1113 */;
 import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1507 */;
@@ -25,14 +25,14 @@ import GameProfileActionCreators from "GameProfileActionCreators" /* 9485 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9490 */;
 import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10048 */;
 import showChatGDMCustomizeActionSheetDefault from "showChatGDMCustomizeActionSheet" /* 10768 */;
-import isAlertOrActionSheetOpen from "isAlertOrActionSheetOpen" /* 12217 */;
-import MarkupReactLinkUtils from "MarkupReactLinkUtils" /* 12343 */;
-import StreamActionCreators from "StreamActionCreators" /* 12350 */;
-import openPinnedMessagesDefault from "openPinnedMessages" /* 12354 */;
-import GuildAutomodMessageActionCreators from "GuildAutomodMessageActionCreators" /* 12355 */;
-import ApplicationInteractionInfoUtils from "ApplicationInteractionInfoUtils" /* 12356 */;
-import showExecutedApplicationCommandPopoutDefault from "showExecutedApplicationCommandPopout" /* 12357 */;
-import GuildHighlightsNotificationsActionCreators from "GuildHighlightsNotificationsActionCreators" /* 12360 */;
+import isAlertOrActionSheetOpen from "isAlertOrActionSheetOpen" /* 12219 */;
+import MarkupReactLinkUtils from "MarkupReactLinkUtils" /* 12345 */;
+import StreamActionCreators from "StreamActionCreators" /* 12352 */;
+import openPinnedMessagesDefault from "openPinnedMessages" /* 12356 */;
+import GuildAutomodMessageActionCreators from "GuildAutomodMessageActionCreators" /* 12357 */;
+import ApplicationInteractionInfoUtils from "ApplicationInteractionInfoUtils" /* 12358 */;
+import showExecutedApplicationCommandPopoutDefault from "showExecutedApplicationCommandPopout" /* 12359 */;
+import GuildHighlightsNotificationsActionCreators from "GuildHighlightsNotificationsActionCreators" /* 12362 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;
 import GuildAutomodMessageStore from "GuildAutomodMessageStore" /* 8494 */;
@@ -75,7 +75,7 @@ function handleMessagesTapURLLink(data, channelId) {
               num = !tmp2Result.isGuildScheduledEventInviteEmbed(invite);
             }
             if (!num) {
-              tmp4(12344)(invite);
+              tmp4(12346)(invite);
               num = 0;
             }
             flag2 = !num;
@@ -116,7 +116,7 @@ function handleMessagesTapURLLink(data, channelId) {
       MaskedLinkUtils;
       const tmp19 = require;
       if (isLinkTrustedResult) {
-        const tmp19Result = tmp19(12343);
+        const tmp19Result = tmp19(12345);
         isLinkTrustedResult = tmp19Result.isLinkTrusted(data.node);
       }
       handleClick(obj4);
@@ -140,7 +140,7 @@ let obj = function _jumpToMessageOrToast() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -173,7 +173,7 @@ let obj = function _jumpToMessageOrToast() {
               const result = obj.presentMessageJumpLoadFailed();
             }
             c5 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp13) {
           c5 = 3;
@@ -451,7 +451,7 @@ export function handleMessagesTapLink(tapLinkData) {
               } else {
                 const obj41 = { location: map1.MESSAGE_EMBED, messageId: data.message.id, notificationType: TOP_MESSAGE_PUSH };
                 TOP_MESSAGE_PUSH = data.notificationType;
-                const tmp105 = asyncRequire(12383, dependencyMap.paths);
+                const tmp105 = asyncRequire(12385, dependencyMap.paths);
                 const openLazy2 = ActionSheetActionCreatorsDefault.openLazy;
                 ActionSheetActionCreatorsDefault;
                 if (TOP_MESSAGE_PUSH == null) {

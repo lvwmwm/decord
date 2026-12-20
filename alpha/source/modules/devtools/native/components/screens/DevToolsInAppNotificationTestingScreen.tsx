@@ -1,10 +1,10 @@
-// Module ID: 18249
-// Function ID: 18250
+// Module ID: 18252
+// Function ID: 18253
 // Name: DevToolsInAppNotificationTestingScreen
-// Dependencies: [19, 17, 6226, 5154, 5242, 5151, 5163, 5203, 1391, 1071, 21, 5299, 575, 6018, 11220, 11222, 6228, 11, 1636, 1189, 7015, 6924, 18090, 6937, 2]
+// Dependencies: [19, 17, 6226, 5154, 5242, 5151, 5163, 5203, 1391, 1071, 21, 5299, 575, 6018, 11220, 11222, 6228, 11, 1636, 1189, 7015, 6924, 18093, 6937, 2]
 // Exports: default
 
-// Module 18249 (DevToolsInAppNotificationTestingScreen)
+// Module 18252 (DevToolsInAppNotificationTestingScreen)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;

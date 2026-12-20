@@ -1,8 +1,8 @@
-// Module ID: 19609
-// Function ID: 19610
+// Module ID: 19611
+// Function ID: 19612
 // Dependencies: [2]
 
-// Module 19609
+// Module 19611
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/BotIllocon-2x.png.js");

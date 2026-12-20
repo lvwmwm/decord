@@ -1,14 +1,14 @@
-// Module ID: 17065
-// Function ID: 17066
+// Module ID: 17068
+// Function ID: 17069
 // Name: SettingListItemHighlight
-// Dependencies: [19, 17, 17060, 21, 5299, 575, 1661, 5853, 1714, 2]
+// Dependencies: [19, 17, 17063, 21, 5299, 575, 1661, 5853, 1714, 2]
 
-// Module 17065 (SettingListItemHighlight)
+// Module 17068 (SettingListItemHighlight)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;
-import UserSettingSearchStore from "UserSettingSearchStore" /* 17060 */;
+import UserSettingSearchStore from "UserSettingSearchStore" /* 17063 */;
 import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 

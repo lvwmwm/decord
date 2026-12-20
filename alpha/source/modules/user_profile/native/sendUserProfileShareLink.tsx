@@ -1,10 +1,10 @@
-// Module ID: 16105
-// Function ID: 16106
+// Module ID: 16108
+// Function ID: 16109
 // Name: sendUserProfileShareLink
 // Dependencies: [5, 5151, 5304, 9105, 6130, 8722, 2]
 // Exports: default, resolveUserProfileShareDestinations
 
-// Module 16105 (sendUserProfileShareLink)
+// Module 16108 (sendUserProfileShareLink)
 import MessageConstants from "MessageConstants" /* 5304 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6130 */;
 import MessageParserDefault from "MessageParser" /* 8722 */;
@@ -54,7 +54,7 @@ obj = function _sendToChannel() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

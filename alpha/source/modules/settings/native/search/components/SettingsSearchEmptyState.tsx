@@ -1,9 +1,9 @@
-// Module ID: 17071
-// Function ID: 17072
+// Module ID: 17074
+// Function ID: 17075
 // Name: SettingsSearchEmptyState
 // Dependencies: [19, 17, 21, 5299, 5308, 1114, 9320, 5826, 5827, 2]
 
-// Module 17071 (SettingsSearchEmptyState)
+// Module 17074 (SettingsSearchEmptyState)
 import react_native from "react-native" /* 17 */;
 import intl3 from "intl" /* 1114 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5308 */;

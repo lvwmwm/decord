@@ -1,14 +1,16 @@
 // Module ID: 16645
 // Function ID: 16646
-// Dependencies: [16624, 16623]
+// Dependencies: [16609, 16583]
 
 // Module 16645
-import _mod16623 from "module_16623" /* 16623 */;
-import _mod16624 from "module_16624" /* 16624 */;
+import _mod16583 from "module_16583" /* 16583 */;
+import module_16609 from "module_16609" /* 16609 */;
 
-let tmp = Object.keys || (function keys(arg0) {
-  const tmp = _mod16624;
-  return tmp(arg0, _mod16623);
-});
+let _moduleResult = module_16609(_mod16583.WeakMap);
+if (_moduleResult) {
+  const _String = String;
+  const obj = /native code/;
+  _moduleResult = obj.test(String(_mod16583.WeakMap));
+}
 
-export default tmp;
+export default _moduleResult;

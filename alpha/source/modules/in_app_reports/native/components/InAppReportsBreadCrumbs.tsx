@@ -1,10 +1,10 @@
-// Module ID: 15351
-// Function ID: 15352
+// Module ID: 15354
+// Function ID: 15355
 // Name: InAppReportsBreadCrumbs
 // Dependencies: [19, 17, 21, 5299, 575, 12, 5827, 8397, 1114, 3136, 2]
 // Exports: default
 
-// Module 15351 (InAppReportsBreadCrumbs)
+// Module 15354 (InAppReportsBreadCrumbs)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5827 */;

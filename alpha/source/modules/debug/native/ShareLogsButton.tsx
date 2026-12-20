@@ -1,9 +1,9 @@
-// Module ID: 18071
-// Function ID: 18072
+// Module ID: 18074
+// Function ID: 18075
 // Name: ShareLogsButton
-// Dependencies: [19, 21, 6933, 1114, 9090, 7, 12705, 2]
+// Dependencies: [19, 21, 6933, 1114, 9090, 7, 12706, 2]
 
-// Module 18071 (ShareLogsButton)
+// Module 18074 (ShareLogsButton)
 import LogAggregator from "LogAggregator" /* 7 */;
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;

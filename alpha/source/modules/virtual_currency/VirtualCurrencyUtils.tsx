@@ -1,7 +1,7 @@
 // Module ID: 9920
 // Function ID: 9921
 // Name: VirtualCurrencyUtils
-// Dependencies: [1071, 1073, 5148, 1393, 7821, 7830, 5135, 2]
+// Dependencies: [1071, 1073, 5146, 1393, 7821, 7830, 5135, 2]
 // Exports: dismissOrbsOnboardingExperience, get1PShopApplicationIdForSKU
 
 // Module 9920 (VirtualCurrencyUtils)
@@ -11,7 +11,7 @@ import PremiumConstants from "PremiumConstants" /* 1393 */;
 import dismissible_content from "dismissible_content" /* 5135 */;
 import SocialLayerStorefrontConstants from "SocialLayerStorefrontConstants" /* 7821 */;
 import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7830 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5148 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5146 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

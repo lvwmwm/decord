@@ -1,16 +1,16 @@
-// Module ID: 13703
-// Function ID: 13704
+// Module ID: 13704
+// Function ID: 13705
 // Name: EmojiSuggestionBarSmall
-// Dependencies: [19, 11394, 21, 575, 5299, 13684, 1661, 11412, 11434, 5332, 2]
+// Dependencies: [19, 11394, 21, 575, 5299, 13685, 1661, 11412, 11434, 5332, 2]
 // Exports: EmojiSuggestionBarSmall
 
-// Module 13703 (EmojiSuggestionBarSmall)
+// Module 13704 (EmojiSuggestionBarSmall)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef1661 from "module_1661" /* 1661 */;
 import EmojiPickerListConstants from "EmojiPickerListConstants" /* 11394 */;
 import EmojiPickerListRow from "EmojiPickerListRow" /* 11412 */;
-import EmojiSuggestionBarUtils from "EmojiSuggestionBarUtils" /* 13684 */;
+import EmojiSuggestionBarUtils from "EmojiSuggestionBarUtils" /* 13685 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
@@ -31,7 +31,7 @@ function EmojiSuggestionBarSmallAnimated(displayEmojis) {
   ({ onOccupiedHeightChange, cleanUp } = displayEmojis);
   const tmp2 = dependencyMap;
   const tmp = closure_7(displayEmojis.anchorTop);
-  let obj = displayEmojis(13684);
+  let obj = displayEmojis(13685);
   const suggestionBarHeight = obj.useSuggestionBarHeight(transitionState, cleanUp, closure_6, onOccupiedHeightChange);
   let tmp4 = displayEmojis(1661);
   let items = [closure_8, , , ];

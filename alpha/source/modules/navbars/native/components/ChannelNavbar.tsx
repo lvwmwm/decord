@@ -1,10 +1,10 @@
-// Module ID: 14098
-// Function ID: 14099
+// Module ID: 14099
+// Function ID: 14100
 // Name: ChannelNavbar
-// Dependencies: [19, 17, 5882, 5154, 5151, 5163, 5688, 5241, 1391, 1071, 5157, 5148, 21, 5299, 5912, 575, 504, 1114, 6822, 5924, 10711, 14099, 14100, 1189, 14101, 14102, 6023, 14103, 11398, 6933, 5827, 5499, 8976, 12876, 7830, 5135, 11744, 14104, 2]
+// Dependencies: [19, 17, 5882, 5154, 5151, 5163, 5688, 5241, 1391, 1071, 5157, 5146, 21, 5299, 5912, 575, 504, 1114, 6822, 5924, 10711, 14100, 14101, 1189, 14102, 14103, 6023, 14104, 11398, 6933, 5827, 5499, 8976, 12877, 7830, 5135, 11744, 14105, 2]
 // Exports: ChannelButtons, ChannelTitleWithoutRoute
 
-// Module 14098 (ChannelNavbar)
+// Module 14099 (ChannelNavbar)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -29,7 +29,7 @@ import PresenceStore from "PresenceStore" /* 5688 */;
 import RelationshipStore from "RelationshipStore" /* 5241 */;
 import UserStore from "UserStore" /* 1391 */;
 import Constants from "Constants" /* 1071 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5148 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5146 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5299 */;
 import TextStyles from "TextStyles" /* 5912 */;

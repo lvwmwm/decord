@@ -1,9 +1,9 @@
-// Module ID: 20440
-// Function ID: 20441
+// Module ID: 20442
+// Function ID: 20443
 // Name: VoicePanelVisualEffectView
 // Dependencies: [19, 17, 1194, 21, 5299, 575, 5818, 504, 5306, 1382, 9245, 2]
 
-// Module 20440 (VoicePanelVisualEffectView)
+// Module 20442 (VoicePanelVisualEffectView)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import react from "react" /* 19 */;

@@ -1,15 +1,15 @@
-// Module ID: 14088
-// Function ID: 14089
+// Module ID: 14089
+// Function ID: 14090
 // Name: ForumDisplaySettingsActionSheet
-// Dependencies: [32, 19, 5151, 12768, 21, 1114, 5159, 5160, 5161, 504, 5836, 8348, 7776, 7719, 9263, 7063, 5826, 575, 7013, 7016, 2]
+// Dependencies: [32, 19, 5151, 12769, 21, 1114, 5159, 5160, 5161, 504, 5836, 8348, 7776, 7719, 9263, 7063, 5826, 575, 7013, 7016, 2]
 // Exports: default
 
-// Module 14088 (ForumDisplaySettingsActionSheet)
+// Module 14089 (ForumDisplaySettingsActionSheet)
 import Tracking from "Tracking" /* 8348 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
-import ForumChannelStore from "ForumChannelStore" /* 12768 */;
+import ForumChannelStore from "ForumChannelStore" /* 12769 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 

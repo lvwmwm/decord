@@ -1,15 +1,17 @@
 // Module ID: 16639
 // Function ID: 16640
-// Dependencies: [16587, 16606, 16596]
+// Dependencies: [16586, 16637, 16620]
 
 // Module 16639
-import _mod16587 from "module_16587" /* 16587 */;
-import _mod16596 from "module_16596" /* 16596 */;
-import module_16606 from "module_16606" /* 16606 */;
+import _mod16586 from "module_16586" /* 16586 */;
+import _mod16620 from "module_16620" /* 16620 */;
+import defineProperty2 from "defineProperty2" /* 16637 */;
 
-let closure_0 = _mod16587(Function.toString);
-if (!module_16606(_mod16596.inspectSource)) {
-  _mod16596.inspectSource = (arg0) => closure_0(arg0);
-}
 
-export default _mod16596.inspectSource;
+export default _mod16586 ? ((arg0, arg1, arg2) => {
+  const obj = defineProperty2;
+  return obj.f(arg0, arg1, _mod16620(1, arg2));
+}) : ((arg0, arg1, arg2) => {
+  arg0[arg1] = arg2;
+  return arg0;
+});

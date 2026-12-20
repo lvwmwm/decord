@@ -1,12 +1,12 @@
-// Module ID: 19673
-// Function ID: 19674
+// Module ID: 19675
+// Function ID: 19676
 // Name: useConjureMakePersonal
-// Dependencies: [5, 32, 19, 5453, 7897, 7884, 10997, 504, 19407, 11164, 1114, 4434, 11160, 2]
+// Dependencies: [5, 32, 19, 5453, 7897, 7884, 10997, 504, 19410, 11164, 1114, 4434, 11160, 2]
 // Exports: default
 
-// Module 19673 (useConjureMakePersonal)
+// Module 19675 (useConjureMakePersonal)
 import ConjureActionCreators from "ConjureActionCreators" /* 7884 */;
-import conjureChangeRows from "conjureChangeRows" /* 19407 */;
+import conjureChangeRows from "conjureChangeRows" /* 19410 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -131,7 +131,7 @@ export default function useConjureMakePersonal(id) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

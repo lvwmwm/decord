@@ -1,10 +1,10 @@
-// Module ID: 13340
-// Function ID: 13341
+// Module ID: 13341
+// Function ID: 13342
 // Name: FrecencySection
-// Dependencies: [32, 19, 17, 5150, 13341, 1071, 21, 5299, 575, 11041, 1258, 7740, 13342, 12540, 504, 11043, 5687, 1661, 5853, 1114, 9379, 13343, 13339, 2125, 9245, 13344, 5827, 10131, 13255, 6933, 13345, 8385, 6023, 13351, 2]
+// Dependencies: [32, 19, 17, 5150, 13342, 1071, 21, 5299, 575, 11041, 1258, 7740, 13343, 12542, 504, 11043, 5687, 1661, 5853, 1114, 9379, 13344, 13340, 2125, 9245, 13345, 5827, 10131, 13256, 6933, 13346, 8385, 6023, 13352, 2]
 // Exports: default
 
-// Module 13340 (FrecencySection)
+// Module 13341 (FrecencySection)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1114 */;
@@ -13,9 +13,9 @@ import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5687 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import AppLauncherUtils from "AppLauncherUtils" /* 11041 */;
 import AppLauncherTypes from "AppLauncherTypes" /* 11043 */;
-import FrecencySectionStore2 from "FrecencySectionStore" /* 13341 */;
-import react2 from "react" /* 13342 */;
-import FrecencySectionStoreActionCreators from "FrecencySectionStoreActionCreators" /* 13343 */;
+import FrecencySectionStore2 from "FrecencySectionStore" /* 13342 */;
+import react2 from "react" /* 13343 */;
+import FrecencySectionStoreActionCreators from "FrecencySectionStoreActionCreators" /* 13344 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -42,7 +42,7 @@ let size1;
 let size2;
 let tmp6;
 let unpackModuleId;
-const ChevronSmallDownIcon = tmp6(13255);
+const ChevronSmallDownIcon = tmp6(13256);
 function Placeholder() {
   let items;
   let items1;
@@ -72,7 +72,7 @@ function FrecentActivityOneClickCTA(context) {
   let onActivityItemSelected;
   let tmp6;
   let tmp7;
-  const f106559 = () => {
+  const f106586 = () => {
     const items = [EmbeddedActivitiesStore.isLaunchingActivity(), ];
     let id;
     const getLaunchState = EmbeddedActivitiesStore.getLaunchState;
@@ -92,8 +92,8 @@ function FrecentActivityOneClickCTA(context) {
   let id = react.useId();
   let items = [EmbeddedActivitiesStore];
   const obj3 = context(handleActivityItemSelected[14]);
-  [tmp6, tmp7] = obj3.useStateFromStoresArray(items, f106559);
-  _slicedToArray(obj3.useStateFromStoresArray(items, f106559), 2);
+  [tmp6, tmp7] = obj3.useStateFromStoresArray(items, f106586);
+  _slicedToArray(obj3.useStateFromStoresArray(items, f106586), 2);
   let isLaunching = null != tmp7;
   const obj4 = context(handleActivityItemSelected[30]);
   const obj5 = { context, applicationId: app.applicationId };
@@ -135,7 +135,7 @@ function FrecentApp(app) {
   if (null == app.section) {
     return null;
   } else {
-    const obj4 = app(13339);
+    const obj4 = app(13340);
     const appLauncherIconSource = obj4.getAppLauncherIconSource(app.section.application);
     let obj = {
       style: disabled ? tmp.appContainerDisabled : tmp.appContainer,
@@ -171,7 +171,7 @@ function FrecentApp(app) {
     }
     items = [tmp3, ];
     const obj3 = { submitting, style: tmp.submittingOverlay };
-    items[1] = closure_11(tmp7(13351).SubmittingOverlay, obj3);
+    items[1] = closure_11(tmp7(13352).SubmittingOverlay, obj3);
     return tmp10(PressableOpacity, obj, app.applicationId);
   }
 }

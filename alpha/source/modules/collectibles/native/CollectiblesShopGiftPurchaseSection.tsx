@@ -1,10 +1,10 @@
-// Module ID: 14167
-// Function ID: 14168
+// Module ID: 14168
+// Function ID: 14169
 // Name: CollectiblesShopGiftPurchaseSection
-// Dependencies: [5, 32, 19, 17, 8979, 6091, 1071, 1393, 21, 5299, 575, 7420, 504, 8864, 7734, 14159, 1259, 14168, 572, 5875, 5735, 14169, 2127, 1382, 10594, 10585, 5827, 1114, 5841, 2]
+// Dependencies: [5, 32, 19, 17, 8979, 6091, 1071, 1393, 21, 5299, 575, 7420, 504, 8864, 7734, 14160, 1259, 14169, 572, 5875, 5735, 14170, 2127, 1382, 10594, 10585, 5827, 1114, 5841, 2]
 // Exports: default
 
-// Module 14167 (CollectiblesShopGiftPurchaseSection)
+// Module 14168 (CollectiblesShopGiftPurchaseSection)
 import react_native from "react-native" /* 17 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
@@ -216,7 +216,7 @@ export default function CollectiblesShopGiftPurchaseSection(product) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -253,7 +253,7 @@ export default function CollectiblesShopGiftPurchaseSection(product) {
               closure_128_9();
             }
             c2 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp14) {
           c2 = 3;

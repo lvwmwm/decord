@@ -1,12 +1,12 @@
-// Module ID: 19885
-// Function ID: 19886
+// Module ID: 19887
+// Function ID: 19888
 // Name: useSearchMessageResultsAnalytics
-// Dependencies: [19, 12232, 12254, 2]
+// Dependencies: [19, 12234, 12256, 2]
 // Exports: default
 
-// Module 19885 (useSearchMessageResultsAnalytics)
-import SearchUtils from "SearchUtils" /* 12232 */;
-import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 12254 */;
+// Module 19887 (useSearchMessageResultsAnalytics)
+import SearchUtils from "SearchUtils" /* 12234 */;
+import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 12256 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

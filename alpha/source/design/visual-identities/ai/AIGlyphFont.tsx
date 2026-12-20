@@ -1,9 +1,9 @@
-// Module ID: 15801
-// Function ID: 15802
+// Module ID: 15804
+// Function ID: 15805
 // Name: AIGlyphFont
 // Dependencies: [2]
 
-// Module 15801 (AIGlyphFont)
+// Module 15804 (AIGlyphFont)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("design/visual-identities/ai/AIGlyphFont.tsx");

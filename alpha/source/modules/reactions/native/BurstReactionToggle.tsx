@@ -1,7 +1,7 @@
 // Module ID: 11820
 // Function ID: 11821
 // Name: BurstReactionToggle
-// Dependencies: [19, 17, 5300, 5148, 21, 1661, 504, 5818, 575, 5853, 5838, 5299, 11821, 1114, 10222, 2]
+// Dependencies: [19, 17, 5300, 5146, 21, 1661, 504, 5818, 575, 5853, 5838, 5299, 11821, 1114, 10222, 2]
 // Exports: default
 
 // Module 11820 (BurstReactionToggle)
@@ -10,7 +10,7 @@ import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1661 from "module_1661" /* 1661 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5148 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5146 */;
 import useToken2 from "useToken" /* 5818 */;
 import spring_spring from "spring/spring" /* 5838 */;
 import timing_timing from "timing/timing" /* 5853 */;

@@ -1,10 +1,10 @@
-// Module ID: 15142
-// Function ID: 15143
+// Module ID: 15145
+// Function ID: 15146
 // Name: ExecutedCommand
-// Dependencies: [17, 1410, 5151, 1391, 1071, 1420, 1418, 6613, 12356, 575, 8383, 6244, 8545, 8547, 11074, 1114, 11041, 2]
+// Dependencies: [17, 1410, 5151, 1391, 1071, 1420, 1418, 6613, 12358, 575, 8383, 6244, 8545, 8547, 11074, 1114, 11041, 2]
 // Exports: createExecutedCommand
 
-// Module 15142 (ExecutedCommand)
+// Module 15145 (ExecutedCommand)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -16,7 +16,7 @@ import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/En
 import createDisplayNameStylesMobile from "createDisplayNameStylesMobile" /* 8547 */;
 import AppLauncherUtils from "AppLauncherUtils" /* 11041 */;
 import ActivitiesInTextUtils from "ActivitiesInTextUtils" /* 11074 */;
-import ApplicationInteractionInfoUtils from "ApplicationInteractionInfoUtils" /* 12356 */;
+import ApplicationInteractionInfoUtils from "ApplicationInteractionInfoUtils" /* 12358 */;
 import UserRecord from "UserRecord" /* 1410 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import UserStore from "UserStore" /* 1391 */;

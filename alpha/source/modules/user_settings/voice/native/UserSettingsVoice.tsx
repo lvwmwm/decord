@@ -1,24 +1,24 @@
-// Module ID: 14690
-// Function ID: 14691
+// Module ID: 14691
+// Function ID: 14692
 // Name: UserSettingsVoice
-// Dependencies: [19, 17, 14691, 14692, 21, 5299, 7015, 14693, 14694, 5826, 14696, 14698, 5827, 1114, 14703, 14713, 14715, 14723, 7692, 2]
+// Dependencies: [19, 17, 14692, 14693, 21, 5299, 7015, 14694, 14695, 5826, 14697, 14699, 5827, 1114, 14704, 14714, 14716, 14724, 7692, 2]
 // Exports: UserSettingsTableRowGroup, default
 
-// Module 14690 (UserSettingsVoice)
+// Module 14691 (UserSettingsVoice)
 import react_native from "react-native" /* 17 */;
 import intl3 from "intl" /* 1114 */;
 import Stack_Stack from "Stack/Stack" /* 5826 */;
 import TableRowGroup2 from "TableRowGroup" /* 7015 */;
 import common_SafeAreaView from "common/SafeAreaView" /* 7692 */;
-import MobileVoiceOverlayStore from "MobileVoiceOverlayStore" /* 14691 */;
-import UserSettingsVoiceConstants from "UserSettingsVoiceConstants" /* 14692 */;
-import MobileAudioOutputExperimentDefault from "MobileAudioOutputExperiment" /* 14693 */;
-import useIsVideoBackgroundEnabledDefault from "useIsVideoBackgroundEnabled" /* 14694 */;
-import UserSettingsVoiceInputOptionsDefault from "UserSettingsVoiceInputOptions" /* 14696 */;
-import UserSettingsSoundboardVolumeDefault from "UserSettingsSoundboardVolume" /* 14703 */;
-import UserSettingsVoiceOverlayDefault from "UserSettingsVoiceOverlay" /* 14713 */;
-import UserSettingsVoiceProcessingDefault from "UserSettingsVoiceProcessing" /* 14715 */;
-import VideoBackgroundOptionsRadioGroupDefault from "VideoBackgroundOptionsRadioGroup" /* 14723 */;
+import MobileVoiceOverlayStore from "MobileVoiceOverlayStore" /* 14692 */;
+import UserSettingsVoiceConstants from "UserSettingsVoiceConstants" /* 14693 */;
+import MobileAudioOutputExperimentDefault from "MobileAudioOutputExperiment" /* 14694 */;
+import useIsVideoBackgroundEnabledDefault from "useIsVideoBackgroundEnabled" /* 14695 */;
+import UserSettingsVoiceInputOptionsDefault from "UserSettingsVoiceInputOptions" /* 14697 */;
+import UserSettingsSoundboardVolumeDefault from "UserSettingsSoundboardVolume" /* 14704 */;
+import UserSettingsVoiceOverlayDefault from "UserSettingsVoiceOverlay" /* 14714 */;
+import UserSettingsVoiceProcessingDefault from "UserSettingsVoiceProcessing" /* 14716 */;
+import VideoBackgroundOptionsRadioGroupDefault from "VideoBackgroundOptionsRadioGroup" /* 14724 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5299 */;
@@ -50,7 +50,7 @@ export default function UserSettingsVoice() {
   const tmp6 = View;
   tmp7 = metroImportDefault;
   if (nonContextualStreamOutputPresent) {
-    nonContextualStreamOutputPresent = tmp5(tmp2(14698), {});
+    nonContextualStreamOutputPresent = tmp5(tmp2(14699), {});
   }
   items[1] = nonContextualStreamOutputPresent;
   const obj3 = { style: tmp.tableRow, variant: "body-sm/medium", children: intl.format(intl3.t["V+B3FH"], obj4) };

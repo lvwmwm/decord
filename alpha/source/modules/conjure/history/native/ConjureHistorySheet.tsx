@@ -14,6 +14,7 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736
 import Stack_Stack from "Stack/Stack" /* 5826 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6769 */;
+import TableRowGroup3 from "TableRowGroup" /* 7015 */;
 import AssetRegistryDefault from "AssetRegistry" /* 7988 */;
 import IconButton2 from "IconButton" /* 8173 */;
 import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8950 */;
@@ -23,7 +24,7 @@ import conjureHistoryRequests from "conjureHistoryRequests" /* 11115 */;
 import ConjureSaveBackupSheet from "ConjureSaveBackupSheet" /* 11121 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import react_mod from "react" /* 19 */;
+import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
@@ -33,12 +34,6 @@ let c3, c7, closure_4, dependencyMap, label;
 let c9;
 let metroImportAll;
 let metroImportDefault;
-let tmp4;
-const components_Button_Button = tmp4(5841);
-const TableRow2 = tmp4(6924);
-const Card_Card = tmp4(6926);
-const TableRowGroup3 = tmp4(7015);
-const ContextMenu = tmp4(10131);
 function HistoryMessage(onRetry) {
   let Button;
   let Stack;
@@ -249,14 +244,14 @@ function VersionsPanel(onRetry) {
     return tmp3;
   }
 }
-function DatabaseSection(sharedDatabase) {
+function DatabaseSection(arg0) {
   let Button;
   let Stack;
   let TableRow;
   let _undefined;
   let accessibilityLabel;
   let busy;
-  let c5;
+  let c6;
   let database;
   let intl2;
   let intl3;
@@ -265,24 +260,24 @@ function DatabaseSection(sharedDatabase) {
   let intl7;
   let items2;
   let items3;
-  let obj12;
+  let obj13;
   let obj4;
-  let obj7;
-  let tmp13;
-  let tmp24Result;
+  let obj8;
+  let sharedDatabase;
+  let tmp14;
+  let tmp25Result;
   let tmp3;
-  ({ database, versionTitles: require, busy } = sharedDatabase);
-  ({ onRestoreBackup: dependencyMap, onRewindToTime: _asyncToGenerator, onSaveBackup: _slicedToArray } = sharedDatabase);
-  react = undefined;
-  let c8;
-  sharedDatabase = sharedDatabase.sharedDatabase;
+  ({ database, sharedDatabase } = arg0);
+  ({ versionTitles: importDefault, busy } = arg0);
+  ({ onRestoreBackup: _asyncToGenerator, onRewindToTime: _slicedToArray, onSaveBackup: react } = arg0);
+  c6 = undefined;
+  let c10;
   const tmp = closure_11(0);
   const tmp2 = _slicedToArray(react.useState(false), 2);
-  [tmp3, c5] = tmp2;
+  [tmp3, c6] = tmp2;
   const environment = database.environment;
   const backups = database.backups;
-  const tmp4 = require;
-  let obj = ConjureHistoryFormat;
+  let obj = sharedDatabase(busy[13]);
   const historyDatabaseTitleResult = obj.historyDatabaseTitle(environment, sharedDatabase);
   const state = backups.state;
   let _window = null;
@@ -290,127 +285,145 @@ function DatabaseSection(sharedDatabase) {
     _window = state.data.window;
   }
   if ("loading" === state.status) {
-    tmp24Result = _window(HistoryLoading, {});
-    tmp13 = _window;
+    tmp25Result = environment(HistoryLoading, {});
+    tmp14 = environment;
   } else if ("failed" === state.status) {
-    let obj2 = { title: intl3.string(busy(4434).Xduqn2), body: intl4.string(busy(4434)["VGh9H+"]), onRetry: backups.retry };
-    intl3 = intl8.intl;
-    intl4 = intl8.intl;
-    tmp24Result = _window(HistoryMessage, obj2);
-    tmp13 = _window;
+    let obj2 = { title: intl3.string(require("module_4434").Xduqn2), body: intl4.string(require("module_4434")["VGh9H+"]), onRetry: backups.retry };
+    intl3 = tmp4(tmp5[10]).intl;
+    intl4 = tmp4(tmp5[10]).intl;
+    tmp25Result = environment(HistoryMessage, obj2);
+    tmp14 = environment;
   } else if (0 === state.data.points.length) {
-    let obj3 = { hasIcons: false, children: _window(TableRow, obj4) };
-    const TableRowGroup = TableRowGroup3.TableRowGroup;
-    obj4 = { label: intl2.string(busy(4434).G2DTWl), disabled: true };
-    TableRow = TableRow2.TableRow;
-    intl2 = intl8.intl;
-    tmp24Result = _window(TableRowGroup, obj3);
-    tmp13 = _window;
+    let obj3 = { hasIcons: false, children: environment(TableRow, obj4) };
+    const TableRowGroup = tmp4(tmp5[14]).TableRowGroup;
+    obj4 = { label: intl2.string(require("module_4434").G2DTWl), disabled: true };
+    TableRow = tmp4(tmp5[15]).TableRow;
+    intl2 = tmp4(tmp5[10]).intl;
+    tmp25Result = environment(TableRowGroup, obj3);
+    tmp14 = environment;
   } else {
-    let tmp4Result = ConjureHistoryFormat;
+    const tmp4Result = sharedDatabase(busy[13]);
     const visibleBackupsResult = tmp4Result.visibleBackups(state.data.points, tmp3);
     const shown = visibleBackupsResult.shown;
     const collapsible = visibleBackupsResult.collapsible;
-    const obj5 = {
+    let obj5 = {
       hasIcons: false,
       children: shown.map((id) => {
           let detail;
-          let intl2;
-          let intl3;
-          let obj4;
-          let tmp4Result;
-          require = id;
-          const obj = ConjureHistoryFormat;
-          const backupRowResult = obj.backupRow(id, require);
-          const restoreToMs = backupRowResult.restoreToMs;
-          const obj2 = { label: backupRowResult.title, subLabel: detail, disabled: null == restoreToMs, trailing: tmp4Result };
-          const TableRow = TableRow2.TableRow;
+          let formatToPlainStringResult;
+          let intl4;
+          let restoreToMs;
+          let tmp6;
+          let tmp8Result;
+          sharedDatabase = id;
+          const obj = sharedDatabase(busy[13]);
+          const obj2 = { nowMs: state.nowMs, sharedDatabase };
+          const backupRowResult = obj.backupRow(id, restoreToMs, obj2);
+          restoreToMs = backupRowResult.restoreToMs;
+          if (null != backupRowResult.time) {
+            const intl2 = tmp(tmp2[10]).intl;
+            const obj3 = { title: null, time: null };
+            ({ title: obj4.title, time: obj4.time } = backupRowResult);
+            formatToPlainStringResult = intl2.formatToPlainString(require("module_4434")["3+BkxD"], obj3);
+            tmp6 = importDefault;
+          } else {
+            const intl = tmp(tmp2[10]).intl;
+            const obj5 = { title: backupRowResult.title };
+            formatToPlainStringResult = intl.formatToPlainString(require("module_4434")["hXP0m/"], obj5);
+            tmp6 = importDefault;
+          }
+          const obj6 = { label: backupRowResult.title, subLabel: detail, disabled: null == restoreToMs, trailing: tmp8Result };
+          const TableRow = tmp(tmp2[15]).TableRow;
           if (null != restoreToMs) {
             detail = backupRowResult.detail;
           } else {
             const items = [backupRowResult.detail, ];
-            const intl = tmp(tmp2[10]).intl;
-            items[1] = intl.string(busy(dependencyMap[11]).zPhIa9);
+            const intl3 = tmp(tmp2[10]).intl;
+            items[1] = intl3.string(tmp6(busy[11]).zPhIa9);
             const found = items.filter((item) => "" !== item);
             detail = found.join(" \u00B7 ");
           }
-          tmp4Result = undefined;
+          tmp8Result = undefined;
           if (null != restoreToMs) {
-            const obj3 = {
+            const obj7 = {
               variant: "secondary",
               size: "sm",
-              text: intl2.string(busy(dependencyMap[11]).K3Q49G),
-              accessibilityLabel: intl3.formatToPlainString(busy(dependencyMap[11])["hXP0m/"], obj4),
-              disabled: restoreToMs,
+              text: intl4.string(tmp6(busy[11]).K3Q49G),
+              accessibilityLabel: formatToPlainStringResult,
+              disabled: busy,
               onPress() {
-                  return dependencyMap(id, restoreToMs);
+                  return _asyncToGenerator(id, restoreToMs);
                 }
             };
             const Button = tmp(tmp2[9]).Button;
-            intl2 = tmp(tmp2[10]).intl;
-            intl3 = tmp(tmp2[10]).intl;
-            obj4 = { title: backupRowResult.title };
-            tmp4Result = tmp4(Button, obj3);
+            intl4 = tmp(tmp2[10]).intl;
+            tmp8Result = tmp8(Button, obj7);
           }
-          return _window(TableRow, obj2, id.id);
+          return environment(TableRow, obj6, id.id);
         })
     };
-    const TableRowGroup2 = TableRowGroup3.TableRowGroup;
-    let items = [_window(TableRowGroup2, obj5), ];
-    let tmp26Result = null;
-    const tmp24 = c8;
-    const tmp25 = closure_9;
+    const TableRowGroup2 = tmp4(tmp5[14]).TableRowGroup;
+    let items = [environment(TableRowGroup2, obj5), ];
+    let tmp27Result = null;
+    const tmp25 = state;
+    const tmp26 = _window;
     if (collapsible) {
-      const obj6 = { style: tmp.showAll, children: _window(Button, obj7) };
-      Button = components_Button_Button.Button;
-      let intl = intl8.intl;
-      const string = intl.string;
-      const tmp10 = busy(4434);
-      obj7 = {
+      let stringResult;
+      let obj6 = { style: tmp.showAll, children: environment(Button, obj8) };
+      const tmp8 = c6;
+      Button = tmp4(tmp5[9]).Button;
+      let intl = tmp4(tmp5[10]).intl;
+      if (tmp3) {
+        stringResult = intl.string(require("module_4434").GgleNC);
+      } else {
+        let obj7 = { count: state.data.points.length };
+        stringResult = intl.formatToPlainString(require("module_4434")["9nHcoi"], obj7);
+      }
+      obj8 = {
         variant: "tertiary",
         size: "sm",
-        text: string(tmp3 ? tmp10.GgleNC : tmp10.qCWKAE),
+        text: stringResult,
         onPress() {
               return _undefined((arg0) => !arg0);
             }
       };
-      tmp26Result = tmp26(environment, obj6);
+      tmp27Result = tmp27(tmp8, obj6);
     }
-    const obj8 = { children: items };
-    items[1] = tmp26Result;
-    tmp24Result = tmp24(tmp25, obj8);
-    tmp13 = tmp26;
+    const obj9 = { children: items };
+    items[1] = tmp27Result;
+    tmp25Result = tmp25(tmp26, obj9);
+    tmp14 = tmp27;
   }
-  const intl5 = intl8.intl;
-  const formatToPlainStringResult = intl5.formatToPlainString(busy(4434).tmSDLN, { database: historyDatabaseTitleResult });
-  c8 = formatToPlainStringResult;
-  const obj9 = {
-    label: intl6.string(busy(4434).uNd2Je),
+  const intl5 = tmp4(tmp5[10]).intl;
+  let formatToPlainStringResult = intl5.formatToPlainString(require("module_4434").tmSDLN, { database: historyDatabaseTitleResult });
+  c10 = formatToPlainStringResult;
+  const obj10 = {
+    label: intl6.string(require("module_4434").uNd2Je),
     disabled: "failed" === state.status || busy,
     action() {
-      return _slicedToArray(environment);
+      return react(environment);
     }
   };
-  intl6 = intl8.intl;
-  const items1 = [obj9, ];
-  const obj10 = {
-    label: intl7.string(busy(4434).Xi6pDt),
+  intl6 = tmp4(tmp5[10]).intl;
+  const items1 = [obj10, ];
+  const obj11 = {
+    label: intl7.string(require("module_4434").Xi6pDt),
     disabled: null == _window || busy,
     action() {
       if (null != _window) {
-        _asyncToGenerator(environment, tmp.earliestRestoreTimestampMs);
+        _slicedToArray(environment, tmp.earliestRestoreTimestampMs);
       }
     }
   };
-  intl7 = intl8.intl;
-  items1[1] = obj10;
-  const obj11 = { start: true, end: true, variant: "secondary", border: "subtle", children: c8(Stack, obj12) };
-  const Card = Card_Card.Card;
-  obj12 = { spacing: 12, children: items3 };
-  const obj13 = { style: tmp.sectionHeader, children: items2 };
-  Stack = Stack_Stack.Stack;
-  items2 = [tmp13(Text_Text.Heading, { variant: "heading-lg/semibold", children: historyDatabaseTitleResult }), ];
-  const obj14 = {
+  intl7 = tmp4(tmp5[10]).intl;
+  items1[1] = obj11;
+  const obj12 = { start: true, end: true, variant: "secondary", border: "subtle", children: state(Stack, obj13) };
+  const Card = tmp4(tmp5[18]).Card;
+  obj13 = { spacing: 12, children: items3 };
+  const obj14 = { style: tmp.sectionHeader, children: items2 };
+  Stack = tmp4(tmp5[7]).Stack;
+  items2 = [tmp14(tmp4(busy[8]).Heading, { variant: "heading-md/semibold", children: historyDatabaseTitleResult }), ];
+  const obj15 = {
     items: items1,
     title: formatToPlainStringResult,
     align: "below",
@@ -425,9 +438,9 @@ function DatabaseSection(sharedDatabase) {
       return metroImportDefault(IconButton, obj);
     }
   };
-  items2[1] = tmp13(ContextMenu.ContextMenu, obj14);
-  items3 = [c8(environment, obj13), tmp24Result];
-  return tmp13(Card, obj11);
+  items2[1] = tmp14(sharedDatabase(busy[19]).ContextMenu, obj15);
+  items3 = [state(c6, obj14), tmp25Result];
+  return tmp14(Card, obj12);
 }
 function HistoryTabs(onChange) {
   let intl;
@@ -474,7 +487,6 @@ function HistoryTabs(onChange) {
   intl = onChange(1114).intl;
   return closure_7(View, obj3);
 }
-let react = react_mod;
 const View = react_native.View;
 ({ jsx: metroImportDefault, jsxs: metroImportAll, Fragment: c9 } = Fragment);
 let closure_10 = ["versions", "database", "publishes"];
@@ -554,7 +566,7 @@ export default function ConjureHistorySheet(projectId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c5;
@@ -602,7 +614,7 @@ export default function ConjureHistorySheet(projectId) {
           }
         }
         c7 = 3;
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       } catch (tmp26) {
         closure_4 = tmp26;
         if (0 === c5) {
@@ -654,7 +666,7 @@ export default function ConjureHistorySheet(projectId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -708,7 +720,7 @@ export default function ConjureHistorySheet(projectId) {
               presentError(string(uyjFNZ));
             }
             c3 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp38) {
           c3 = 3;

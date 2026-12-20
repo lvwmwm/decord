@@ -1,9 +1,9 @@
-// Module ID: 21242
-// Function ID: 21243
+// Module ID: 21244
+// Function ID: 21245
 // Name: QuestFetchManager
-// Dependencies: [5, 9779, 1088, 7687, 9804, 1245, 9815, 21243, 2]
+// Dependencies: [5, 9779, 1088, 7687, 9804, 1245, 9815, 21245, 2]
 
-// Module 21242 (QuestFetchManager)
+// Module 21244 (QuestFetchManager)
 import DurationsDefault from "Durations" /* 1088 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import QuestsEligibility from "QuestsEligibility" /* 9804 */;
@@ -57,7 +57,7 @@ class QuestFetchManager extends AutomaticLifecycleManager {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -76,7 +76,7 @@ class QuestFetchManager extends AutomaticLifecycleManager {
                 obj._fetch("post_connect_recurring");
               }
               c0 = 3;
-              return { value: "JSON", done: "+95" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp6) {
             c0 = 3;

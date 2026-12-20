@@ -1,9 +1,9 @@
-// Module ID: 13679
-// Function ID: 13680
+// Module ID: 13680
+// Function ID: 13681
 // Name: ChatInputContextBar
-// Dependencies: [19, 17, 5300, 8349, 1391, 1071, 21, 1189, 5299, 575, 5818, 5827, 1114, 6933, 7388, 504, 5333, 6614, 9448, 8545, 13680, 5438, 1661, 5853, 1714, 12398, 1259, 12397, 1100, 6613, 13681, 8374, 10122, 10124, 2]
+// Dependencies: [19, 17, 5300, 8349, 1391, 1071, 21, 1189, 5299, 575, 5818, 5827, 1114, 6933, 7388, 504, 5333, 6614, 9448, 8545, 13681, 5438, 1661, 5853, 1714, 12400, 1259, 12399, 1100, 6613, 13682, 8374, 10122, 10124, 2]
 
-// Module 13679 (ChatInputContextBar)
+// Module 13680 (ChatInputContextBar)
 import nativeDefault from "native" /* 575 */;
 import intl9 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;

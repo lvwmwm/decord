@@ -1,7 +1,7 @@
 // Module ID: 11996
 // Function ID: 11997
 // Name: ChatViewStickyHeader
-// Dependencies: [32, 19, 11997, 21, 11998, 12003, 12007, 12008, 12026, 12035, 12060, 12063, 12089, 12093, 12096, 2]
+// Dependencies: [32, 19, 11997, 21, 11998, 12003, 12007, 12008, 12026, 12035, 12060, 12063, 12091, 12095, 12098, 2]
 
 // Module 11996 (ChatViewStickyHeader)
 import Constants from "Constants" /* 11997 */;
@@ -13,7 +13,7 @@ import StrangerDangerWarningBannerDefault from "StrangerDangerWarningBanner" /* 
 import InappropriateConversationWarningBannerDefault from "InappropriateConversationWarningBanner" /* 12035 */;
 import useUnreadSettingNoticeDefault from "useUnreadSettingNotice" /* 12060 */;
 import PinotLazy from "PinotLazy" /* 12063 */;
-import ChatBannerDefault from "ChatBanner" /* 12096 */;
+import ChatBannerDefault from "ChatBanner" /* 12098 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -89,7 +89,7 @@ const memoResult = react.memo(function StickyHeader(channel) {
     tmp13 = null;
     if (first) {
       const obj3 = { channel };
-      tmp13 = metroRequire(tmp3(12089), obj3);
+      tmp13 = metroRequire(tmp3(12091), obj3);
     }
   }
   items[1] = tmp13;
@@ -102,7 +102,7 @@ const memoResult = react.memo(function StickyHeader(channel) {
   let tmp18 = null;
   if (showUnreadsNotice) {
     const obj5 = { channel, clearUnreadsNotice };
-    tmp18 = metroRequire(tmp3(12093), obj5);
+    tmp18 = metroRequire(tmp3(12095), obj5);
   }
   const obj6 = { children: items };
   items[3] = tmp18;

@@ -1,16 +1,16 @@
-// Module ID: 16885
-// Function ID: 16886
+// Module ID: 16888
+// Function ID: 16889
 // Name: ProfileGIFSelectActionSheet
-// Dependencies: [32, 5, 19, 17, 21, 5299, 575, 16880, 6668, 15598, 8798, 8796, 8793, 8795, 7427, 5736, 7720, 7719, 1114, 8837, 11474, 2]
+// Dependencies: [32, 5, 19, 17, 21, 5299, 575, 16883, 6668, 15601, 8798, 8796, 8793, 8795, 7427, 5736, 7720, 7719, 1114, 8837, 11474, 2]
 // Exports: default
 
-// Module 16885 (ProfileGIFSelectActionSheet)
+// Module 16888 (ProfileGIFSelectActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7719 */;
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7720 */;
 import GIFPickerDefault from "GIFPicker" /* 11474 */;
-import ProfileEditSheetNitroUpdatesExperiment from "ProfileEditSheetNitroUpdatesExperiment" /* 16880 */;
+import ProfileEditSheetNitroUpdatesExperiment from "ProfileEditSheetNitroUpdatesExperiment" /* 16883 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -56,7 +56,7 @@ export default function ProfileGIFSelectActionSheet(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -198,7 +198,7 @@ export default function ProfileGIFSelectActionSheet(arg0) {
             const obj10 = src(closure_2[15]);
             obj10.hideActionSheet();
             c5 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp53) {
           c5 = 3;

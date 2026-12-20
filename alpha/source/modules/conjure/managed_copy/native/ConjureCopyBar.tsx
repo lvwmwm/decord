@@ -1,10 +1,10 @@
-// Module ID: 19690
-// Function ID: 19691
+// Module ID: 19692
+// Function ID: 19693
 // Name: ConjureCopyBar
-// Dependencies: [19, 17, 21, 5299, 575, 12700, 1114, 8170, 10999, 5827, 5841, 8173, 7008, 2]
+// Dependencies: [19, 17, 21, 5299, 575, 12701, 1114, 8170, 10999, 5827, 5841, 8173, 7008, 2]
 // Exports: default
 
-// Module 19690 (ConjureCopyBar)
+// Module 19692 (ConjureCopyBar)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
@@ -66,15 +66,15 @@ export default function ConjureCopyBar(arg0) {
       const obj2 = { style: tmp.icon, children: tmp10Result };
       if ("positive" === tone) {
         const obj3 = { size: "md", color: nativeDefault.colors.ICON_FEEDBACK_POSITIVE };
-        const RefreshIcon3 = tmp2(12700).RefreshIcon;
+        const RefreshIcon3 = tmp2(12701).RefreshIcon;
         tmp10Result = tmp10(RefreshIcon3, obj3);
       } else if ("info" === tone) {
         const obj4 = { size: "md", color: nativeDefault.colors.ICON_FEEDBACK_INFO };
-        const RefreshIcon2 = tmp2(12700).RefreshIcon;
+        const RefreshIcon2 = tmp2(12701).RefreshIcon;
         tmp10Result = tmp10(RefreshIcon2, obj4);
       } else {
         const obj5 = { size: "md", color: nativeDefault.colors.ICON_SUBTLE };
-        const RefreshIcon = tmp2(12700).RefreshIcon;
+        const RefreshIcon = tmp2(12701).RefreshIcon;
         tmp10Result = tmp10(RefreshIcon, obj5);
       }
       items1 = [React3(View, obj2), , ];

@@ -1,10 +1,10 @@
-// Module ID: 13509
-// Function ID: 13510
+// Module ID: 13510
+// Function ID: 13511
 // Name: PollAnswerInput
-// Dependencies: [32, 19, 17, 5151, 8349, 8531, 1394, 21, 5299, 575, 13510, 1114, 8527, 6933, 1189, 11816, 10065, 7057, 5736, 13511, 2127, 9606, 8320, 6044, 13515, 2]
+// Dependencies: [32, 19, 17, 5151, 8349, 8531, 1394, 21, 5299, 575, 13511, 1114, 8527, 6933, 1189, 11816, 10065, 7057, 5736, 13512, 2127, 9606, 8320, 6044, 13516, 2]
 // Exports: default
 
-// Module 13509 (PollAnswerInput)
+// Module 13510 (PollAnswerInput)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
 import EmojiConstants from "EmojiConstants" /* 1394 */;
@@ -211,7 +211,7 @@ export default function PollAnswerInput(answer) {
     openImageInputActionSheet() {
       const obj = ActionSheetActionCreatorsDefault;
       const obj2 = { channelId, index, answer, onSaveAltText: handleSaveAltText, onRemoveAnswerImage, openExpressionPicker };
-      obj.openLazy(asyncRequire(13511, dependencyMap.paths), unpackModuleId, obj2);
+      obj.openLazy(asyncRequire(13512, dependencyMap.paths), unpackModuleId, obj2);
     },
     iconSrc: index(channelId[21]),
     containerStyle: tmp.defaultImageContainer,

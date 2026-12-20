@@ -1,10 +1,10 @@
-// Module ID: 12132
-// Function ID: 12133
+// Module ID: 12134
+// Function ID: 12135
 // Name: GiftBoxAnimation
-// Dependencies: [19, 5300, 1393, 21, 504, 6080, 12133, 12134, 12135, 10665, 10674, 10671, 10668, 10677, 10680, 10683, 10686, 6710, 2]
+// Dependencies: [19, 5300, 1393, 21, 504, 6080, 12135, 12136, 12137, 10665, 10674, 10671, 10668, 10677, 10680, 10683, 10686, 6710, 2]
 // Exports: default
 
-// Module 12132 (GiftBoxAnimation)
+// Module 12134 (GiftBoxAnimation)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import PremiumConstants from "PremiumConstants" /* 1393 */;
@@ -23,7 +23,7 @@ const result = size.fileFinishedImporting("modules/premium/native/gift_code_moda
 
 export default function GiftBoxAnimation(giftStyle) {
   let useReducedMotion;
-  const f104205 = () => require("AssetRegistry");
+  const f104232 = () => require("AssetRegistry");
   giftStyle = giftStyle.giftStyle;
   get_initialized;
   [][0] = AccessibilityStore;
@@ -43,7 +43,7 @@ export default function GiftBoxAnimation(giftStyle) {
     const withResult8 = withResult7.with(PremiumGiftStyles.SEASONAL_CAKE, () => require("AssetRegistry"));
     const withResult9 = withResult8.with(PremiumGiftStyles.SEASONAL_CHEST, () => require("AssetRegistry"));
     const withResult10 = withResult9.with(PremiumGiftStyles.SEASONAL_COFFEE, () => require("AssetRegistry"));
-    withResult10.otherwise(f104205);
-    return jsx(LottieAnimationViewDefault, { source: withResult10.otherwise(f104205), autoPlay: !tmp4, style: { width: 320, height: 212 } });
+    withResult10.otherwise(f104232);
+    return jsx(LottieAnimationViewDefault, { source: withResult10.otherwise(f104232), autoPlay: !tmp4, style: { width: 320, height: 212 } });
   }
 };

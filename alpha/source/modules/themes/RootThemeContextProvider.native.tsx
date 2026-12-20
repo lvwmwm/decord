@@ -1,16 +1,16 @@
-// Module ID: 16861
-// Function ID: 16862
+// Module ID: 16864
+// Function ID: 16865
 // Name: RootThemeContextProvider
-// Dependencies: [19, 5300, 1194, 1082, 21, 504, 5440, 16862, 5332, 14814, 5831, 2]
+// Dependencies: [19, 5300, 1194, 1082, 21, 504, 5440, 16865, 5332, 14815, 5831, 2]
 // Exports: RootThemeContextProvider
 
-// Module 16861 (RootThemeContextProvider)
+// Module 16864 (RootThemeContextProvider)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1082 */;
 import native from "native" /* 5332 */;
 import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5440 */;
-import PlainTextExperiment from "PlainTextExperiment" /* 16862 */;
+import PlainTextExperiment from "PlainTextExperiment" /* 16865 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5300 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
@@ -62,6 +62,6 @@ export function RootThemeContextProvider(children) {
     }
     setThemeFlagResult2 = setThemeFlag(setThemeFlagResult1, REDUCED_CONTRAST_ENABLED);
   }
-  const RootThemeContextProvider = tmp(14814).RootThemeContextProvider;
+  const RootThemeContextProvider = tmp(14815).RootThemeContextProvider;
   return <RootThemeContextProvider theme={theme} flags={setThemeFlagResult2} saturation={saturation} contrast={contrast} enabledExperiments={enabledExperiments}>{null}</RootThemeContextProvider>;
 }

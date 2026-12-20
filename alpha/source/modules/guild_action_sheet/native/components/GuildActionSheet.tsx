@@ -1,9 +1,9 @@
-// Module ID: 15773
-// Function ID: 15774
+// Module ID: 15776
+// Function ID: 15777
 // Name: GuildActionSheet
-// Dependencies: [19, 17, 21, 5299, 575, 1636, 8799, 7720, 7063, 1382, 15768, 15774, 15697, 15779, 15782, 7725, 2]
+// Dependencies: [19, 17, 21, 5299, 575, 1636, 8799, 7720, 7063, 1382, 15771, 15777, 15700, 15782, 15785, 7725, 2]
 
-// Module 15773 (GuildActionSheet)
+// Module 15776 (GuildActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
@@ -12,11 +12,11 @@ import BottomSheetModal from "BottomSheetModal" /* 7063 */;
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7720 */;
 import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7725 */;
 import react2 from "react" /* 8799 */;
-import GuildActionSheetActions from "GuildActionSheetActions" /* 15697 */;
-import GuildActionSheetHeaderDefault from "GuildActionSheetHeader" /* 15768 */;
-import GuildActionSheetTabItemsDefault from "GuildActionSheetTabItems" /* 15774 */;
-import GuildActionSheetProgressDefault from "GuildActionSheetProgress" /* 15779 */;
-import GuildActionSheetEmojiSectionDefault from "GuildActionSheetEmojiSection" /* 15782 */;
+import GuildActionSheetActions from "GuildActionSheetActions" /* 15700 */;
+import GuildActionSheetHeaderDefault from "GuildActionSheetHeader" /* 15771 */;
+import GuildActionSheetTabItemsDefault from "GuildActionSheetTabItems" /* 15777 */;
+import GuildActionSheetProgressDefault from "GuildActionSheetProgress" /* 15782 */;
+import GuildActionSheetEmojiSectionDefault from "GuildActionSheetEmojiSection" /* 15785 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5299 */;

@@ -33,7 +33,7 @@ let obj = function _fetchConjureServerProfileWidgets() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c2;
@@ -72,7 +72,7 @@ let obj = function _fetchConjureServerProfileWidgets() {
           c2 = 0;
           if (closure_129_4.getId() !== id2) {
             c4 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           } else {
             const obj4 = closure_129_1(closure_129_2[4]);
             obj4.dispatch({ type: "CONJURE_SERVER_PROFILE_WIDGETS_FETCH_FAIL" });
@@ -90,7 +90,7 @@ let obj = function _fetchConjureServerProfileWidgets() {
           if (closure_129_4.getId() !== id2) {
             c2 = 0;
             c4 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           } else {
             const obj9 = { type: "CONJURE_SERVER_PROFILE_WIDGETS_FETCH_SUCCESS", projects: body };
             obj = closure_129_1(closure_129_2[4]);
@@ -99,7 +99,7 @@ let obj = function _fetchConjureServerProfileWidgets() {
           }
         }
         c4 = 3;
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       } catch (tmp27) {
         if (0 === c2) {
           c4 = 3;

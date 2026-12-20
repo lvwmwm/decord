@@ -1,14 +1,14 @@
-// Module ID: 18084
-// Function ID: 18085
+// Module ID: 18087
+// Function ID: 18088
 // Name: StaffBadgeIcon
-// Dependencies: [19, 21, 575, 6022, 18085, 2]
+// Dependencies: [19, 21, 575, 6022, 18088, 2]
 // Exports: StaffBadgeIcon
 
-// Module 18084 (StaffBadgeIcon)
+// Module 18087 (StaffBadgeIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6022 */;
-import AssetRegistry from "AssetRegistry" /* 18085 */;
+import AssetRegistry from "AssetRegistry" /* 18088 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

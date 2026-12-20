@@ -1,9 +1,9 @@
-// Module ID: 19017
-// Function ID: 19018
+// Module ID: 19020
+// Function ID: 19021
 // Name: GuildsBarUnreadBars
-// Dependencies: [32, 19, 17, 9169, 5669, 6164, 18945, 17545, 21, 5299, 7510, 1636, 17536, 17548, 551, 558, 504, 1661, 1714, 19018, 2]
+// Dependencies: [32, 19, 17, 9169, 5669, 6164, 18948, 17548, 21, 5299, 7510, 1636, 17539, 17551, 551, 558, 504, 1661, 1714, 19021, 2]
 
-// Module 19017 (GuildsBarUnreadBars)
+// Module 19020 (GuildsBarUnreadBars)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
@@ -14,8 +14,8 @@ import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import GuildReadStateStore from "GuildReadStateStore" /* 9169 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5669 */;
-import GuildsBarConstants from "GuildsBarConstants" /* 18945 */;
-import YouBarConstants from "YouBarConstants" /* 17545 */;
+import GuildsBarConstants from "GuildsBarConstants" /* 18948 */;
+import YouBarConstants from "YouBarConstants" /* 17548 */;
 import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
@@ -245,7 +245,7 @@ const GuildsNodeType = SortedGuildStore2.GuildsNodeType;
 const jsx = Fragment.jsx;
 let obj = { wrapper: { position: "absolute", top: 0, left: 0, bottom: 0, width: GUILD_LIST_WIDTH } };
 let closure_15 = createStyles.createStyles(obj);
-let closure_17 = { beforeItem: "t", afterItem: "formatToPlainString" };
+let closure_17 = { beforeItem: "fill", afterItem: "AnalyticEvents" };
 let closure_18 = { beforeItem: { section: 0, row: 0, mention: true }, afterItem: "isArray" };
 let closure_20 = { code: "(function GuildsBarUnreadBarsTsx1(){let[scrollPosValue]=this.__closure;return scrollPosValue.get();})" };
 let closure_21 = { code: "(function GuildsBarUnreadBarsTsx2(position,lastPosition){let[scheduleOnRN,debouncedUpdate]=this.__closure;if(position!==lastPosition){scheduleOnRN(debouncedUpdate);}})" };
@@ -354,11 +354,11 @@ const memoResult = react.memo(function GuildsBarUnreadBars(fastList) {
   const tmp16 = closure_15();
   _require = tmp16;
   const top2 = tmp(1636)().top;
-  const tmp8Result = fastList(17536);
+  const tmp8Result = fastList(17539);
   const mobileQuestDockHeight = tmp8Result.useMobileQuestDockHeight();
   let num = 8;
-  const useYouBarTotalHeight = fastList(17548).useYouBarTotalHeight;
-  fastList(17548);
+  const useYouBarTotalHeight = fastList(17551).useYouBarTotalHeight;
+  fastList(17551);
   if (mobileQuestDockHeight > 0) {
     num = 0;
   }

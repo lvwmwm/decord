@@ -1,15 +1,15 @@
-// Module ID: 12609
-// Function ID: 12610
+// Module ID: 12611
+// Function ID: 12612
 // Name: checkGameOrganizationJoinEligibility
-// Dependencies: [5, 11855, 5203, 12475, 11851, 11852, 12610, 12611, 2]
+// Dependencies: [5, 11855, 5203, 12477, 11851, 11852, 12612, 12613, 2]
 // Exports: default
 
-// Module 12609 (checkGameOrganizationJoinEligibility)
-import withGameOrganizationJoinFlowPendingDefault from "withGameOrganizationJoinFlowPending" /* 12610 */;
+// Module 12611 (checkGameOrganizationJoinEligibility)
+import withGameOrganizationJoinFlowPendingDefault from "withGameOrganizationJoinFlowPending" /* 12612 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 11855 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
-import GameOrganizationCharacterEligibilityStore from "GameOrganizationCharacterEligibilityStore" /* 12475 */;
+import GameOrganizationCharacterEligibilityStore from "GameOrganizationCharacterEligibilityStore" /* 12477 */;
 import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11851 */;
 import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11852 */;
 import size from "module_2" /* 2 */;
@@ -37,7 +37,7 @@ let obj = function _checkGameOrganizationJoinEligibility() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

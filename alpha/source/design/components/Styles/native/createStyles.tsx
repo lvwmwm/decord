@@ -1,7 +1,7 @@
 // Module ID: 5299
 // Function ID: 5300
 // Name: createStyles
-// Dependencies: [32, 17, 5300, 5323, 5332, 1382, 575, 5432, 1661, 5853, 6763, 16319, 2]
+// Dependencies: [32, 17, 5300, 5323, 5332, 1382, 575, 5432, 1661, 5853, 6763, 16322, 2]
 // Exports: createAnimatedThemedStyles, createLegacyClassComponentStyles, createNativeStyleProperties, createStyleProperties, createStyles, experimental_createToken, processColorOrThrow, useLegacyClassComponentStyles
 
 // Module 5299 (createStyles)
@@ -10,7 +10,7 @@ import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import native from "native" /* 5332 */;
 import SemanticColorContext from "SemanticColorContext" /* 5432 */;
-import MobileThemesUtils from "MobileThemesUtils" /* 16319 */;
+import MobileThemesUtils from "MobileThemesUtils" /* 16322 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import AccessibilityStore from "AccessibilityStore" /* 5300 */;
 import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5323 */;

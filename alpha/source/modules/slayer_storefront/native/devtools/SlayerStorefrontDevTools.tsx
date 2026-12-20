@@ -1,10 +1,10 @@
-// Module ID: 18239
-// Function ID: 18240
+// Module ID: 18242
+// Function ID: 18243
 // Name: SlayerStorefrontDevTools
 // Dependencies: [32, 5, 19, 17, 1391, 6696, 6106, 1071, 21, 5299, 575, 1288, 7420, 504, 10507, 1382, 10635, 10212, 5826, 7015, 7037, 6924, 2]
 // Exports: default
 
-// Module 18239 (SlayerStorefrontDevTools)
+// Module 18242 (SlayerStorefrontDevTools)
 import nativeDefault from "native" /* 575 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import GPlayActionCreators from "GPlayActionCreators" /* 10212 */;
@@ -44,7 +44,7 @@ let obj = function _describeStorefrontSkuFailure() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c7;
@@ -235,7 +235,7 @@ export default function SlayerStorefrontDevTools() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -296,7 +296,7 @@ export default function SlayerStorefrontDevTools() {
           closure_1(value);
         }
         c5 = 3;
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       } catch (tmp29) {
         c5 = 3;
         throw tmp29;

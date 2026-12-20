@@ -1,10 +1,10 @@
-// Module ID: 13683
-// Function ID: 13684
+// Module ID: 13684
+// Function ID: 13685
 // Name: EmojiSuggestionBarLarge
-// Dependencies: [19, 17, 11394, 21, 5299, 575, 8950, 13684, 1661, 11412, 11434, 5332, 2]
+// Dependencies: [19, 17, 11394, 21, 5299, 575, 8950, 13685, 1661, 11412, 11434, 5332, 2]
 // Exports: EmojiSuggestionBarLarge
 
-// Module 13683 (EmojiSuggestionBarLarge)
+// Module 13684 (EmojiSuggestionBarLarge)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -12,7 +12,7 @@ import native from "native" /* 5332 */;
 import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8950 */;
 import EmojiPickerListConstants from "EmojiPickerListConstants" /* 11394 */;
 import EmojiPickerListRow from "EmojiPickerListRow" /* 11412 */;
-import EmojiSuggestionBarUtils from "EmojiSuggestionBarUtils" /* 13684 */;
+import EmojiSuggestionBarUtils from "EmojiSuggestionBarUtils" /* 13685 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;

@@ -1,9 +1,9 @@
-// Module ID: 18435
-// Function ID: 18436
+// Module ID: 18438
+// Function ID: 18439
 // Name: CollectiblesShopViewAllCategoryItems
-// Dependencies: [5, 32, 19, 17, 5830, 8852, 6106, 1073, 1071, 21, 5299, 575, 1508, 504, 18436, 2195, 9629, 10212, 7761, 9645, 18437, 1114, 5827, 5841, 18379, 10512, 7734, 1636, 17480, 1661, 5838, 5844, 1259, 8474, 8823, 10653, 18438, 18398, 18430, 2]
+// Dependencies: [5, 32, 19, 17, 5830, 8852, 6106, 1073, 1071, 21, 5299, 575, 1508, 504, 18439, 2195, 9629, 10212, 7761, 9645, 18440, 1114, 5827, 5841, 18382, 10512, 7734, 1636, 17483, 1661, 5838, 5844, 1259, 8474, 8823, 10653, 18441, 18401, 18433, 2]
 
-// Module 18435 (CollectiblesShopViewAllCategoryItems)
+// Module 18438 (CollectiblesShopViewAllCategoryItems)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import spring_spring from "spring/spring" /* 5838 */;
@@ -191,7 +191,7 @@ function CategoryItemsBySku(categorySkuId) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else {
           let c2;
@@ -237,7 +237,7 @@ function CategoryItemsBySku(categorySkuId) {
                 c2 = 0;
               }
               c3 = 3;
-              return { value: "JSON", done: "+95" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp17) {
             if (0 === c2) {

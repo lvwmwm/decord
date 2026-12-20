@@ -1,9 +1,9 @@
-// Module ID: 14744
-// Function ID: 14745
+// Module ID: 14745
+// Function ID: 14746
 // Name: ConsoleCommands
 // Dependencies: [2]
 
-// Module 14744 (ConsoleCommands)
+// Module 14745 (ConsoleCommands)
 import size from "module_2" /* 2 */;
 
 const obj = { ALL: new Set(["connect_voice"]) };

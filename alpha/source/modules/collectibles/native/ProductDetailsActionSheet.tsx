@@ -1,7 +1,7 @@
 // Module ID: 8806
 // Function ID: 8807
 // Name: ProductDetailsActionSheet
-// Dependencies: [32, 19, 17, 8422, 1073, 1071, 1082, 21, 3, 5299, 575, 5846, 5332, 5306, 1114, 7053, 2120, 8807, 5879, 8805, 8433, 8808, 8809, 8810, 7734, 7761, 8822, 8827, 8823, 5834, 1267, 1259, 504, 8828, 8836, 8838, 8434, 8840, 8841, 8843, 8855, 7063, 8856, 8947, 8949, 15086, 15095, 1189, 15096, 15113, 7720, 9655, 10578, 9629, 10211, 11832, 5841, 15116, 8803, 2]
+// Dependencies: [32, 19, 17, 8422, 1073, 1071, 1082, 21, 3, 5299, 575, 5846, 5332, 5306, 1114, 7053, 2120, 8807, 5879, 8805, 8433, 8808, 8809, 8810, 7734, 7761, 8822, 8827, 8823, 5834, 1267, 1259, 504, 8828, 8836, 8838, 8434, 8840, 8841, 8843, 8855, 7063, 8856, 8947, 8949, 15089, 15098, 1189, 15099, 15116, 7720, 9655, 10578, 9629, 10211, 11832, 5841, 15119, 8803, 2]
 // Exports: default
 
 // Module 8806 (ProductDetailsActionSheet)
@@ -117,7 +117,7 @@ function ProductDetailsActionSheetContent(product) {
   let tmp55;
   let tmp57;
   let type;
-  const f96861 = () => {
+  const f96876 = () => {
     let tmp;
     if (closure_6) {
       const first = require.items[0];
@@ -258,8 +258,8 @@ function ProductDetailsActionSheetContent(product) {
   }, items3);
   const tmp39 = product.type === require("CollectiblesItemType").CollectiblesItemType.BUNDLE;
   closure_6 = tmp39;
-  [type, c7] = selectedProduct(obj2.useState(f96861), 2);
-  selectedProduct(obj2.useState(f96861), 2);
+  [type, c7] = selectedProduct(obj2.useState(f96876), 2);
+  selectedProduct(obj2.useState(f96876), 2);
   const tmp41 = c5((type) => {
     _undefined(type);
     _undefined2(type.type);
@@ -535,7 +535,7 @@ function ManagedProductDetailsActionSheetInner(skuId) {
     tmp10 = closure_14;
   } else {
     tmp10 = closure_14;
-    tmp11 = closure_14(tmp5(15116), {});
+    tmp11 = closure_14(tmp5(15119), {});
   }
 }
 function ProductDetailsActionSheetWithOrderCTX(skuId) {

@@ -1,18 +1,18 @@
-// Module ID: 19255
-// Function ID: 19256
+// Module ID: 19258
+// Function ID: 19259
 // Name: AnnouncementMessageRow
-// Dependencies: [19, 17, 5151, 5163, 5241, 6167, 1391, 19256, 21, 19218, 575, 504, 6702, 9071, 10762, 12388, 19257, 19249, 19259, 1114, 11, 6933, 9339, 19261, 19265, 2]
+// Dependencies: [19, 17, 5151, 5163, 5241, 6167, 1391, 19259, 21, 19221, 575, 504, 6702, 9071, 10762, 12390, 19260, 19252, 19262, 1114, 11, 6933, 9339, 19264, 19268, 2]
 // Exports: default
 
-// Module 19255 (AnnouncementMessageRow)
+// Module 19258 (AnnouncementMessageRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6702 */;
 import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9071 */;
 import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10762 */;
-import showLongPressMessageActionSheet from "showLongPressMessageActionSheet" /* 12388 */;
-import DesignConstants from "DesignConstants" /* 19256 */;
-import ICYMIShared from "ICYMIShared" /* 19257 */;
+import showLongPressMessageActionSheet from "showLongPressMessageActionSheet" /* 12390 */;
+import DesignConstants from "DesignConstants" /* 19259 */;
+import ICYMIShared from "ICYMIShared" /* 19260 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import GuildStore from "GuildStore" /* 5163 */;
@@ -20,7 +20,7 @@ import RelationshipStore from "RelationshipStore" /* 5241 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6167 */;
 import UserStore from "UserStore" /* 1391 */;
 import Fragment from "Fragment" /* 21 */;
-import createICYMIStyles from "createICYMIStyles" /* 19218 */;
+import createICYMIStyles from "createICYMIStyles" /* 19221 */;
 import size from "module_2" /* 2 */;
 
 let closure_12;

@@ -1,7 +1,7 @@
 // Module ID: 5859
 // Function ID: 5860
 // Name: Alert
-// Dependencies: [19, 17, 21, 5299, 575, 1189, 5332, 5860, 5146, 5820, 5827, 1114, 5841, 6933, 10701, 1502, 10043, 2]
+// Dependencies: [19, 17, 21, 5299, 575, 1189, 5332, 5860, 5147, 5820, 5827, 1114, 5841, 6933, 10701, 1502, 10043, 2]
 // Exports: getAlertButtonVariant
 
 // Module 5859 (Alert)
@@ -9,7 +9,7 @@ import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
-import Timers from "Timers" /* 5146 */;
+import Timers from "Timers" /* 5147 */;
 import native2 from "native" /* 5332 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import components_Button_Button from "components/Button/Button" /* 5841 */;

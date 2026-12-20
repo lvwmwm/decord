@@ -1,10 +1,10 @@
-// Module ID: 19059
-// Function ID: 19060
+// Module ID: 19062
+// Function ID: 19063
 // Name: shouldShowActivityStatus
 // Dependencies: [1082, 5689, 2]
 // Exports: default
 
-// Module 19059 (shouldShowActivityStatus)
+// Module 19062 (shouldShowActivityStatus)
 import Constants from "Constants" /* 1082 */;
 import ActivityTypes from "ActivityTypes" /* 5689 */;
 import size from "module_2" /* 2 */;

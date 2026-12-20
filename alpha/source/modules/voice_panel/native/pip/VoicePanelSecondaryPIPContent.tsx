@@ -1,15 +1,15 @@
-// Module ID: 20425
-// Function ID: 20426
+// Module ID: 20427
+// Function ID: 20428
 // Name: VoicePanelSecondaryPIPContent
-// Dependencies: [19, 5150, 5480, 5151, 5483, 5481, 11035, 21, 5299, 11953, 11964, 504, 5221, 1661, 13374, 11072, 20288, 12676, 12680, 14563, 2]
+// Dependencies: [19, 5150, 5480, 5151, 5483, 5481, 11035, 21, 5299, 11953, 11964, 504, 5221, 1661, 13375, 11072, 20290, 12677, 12681, 14564, 2]
 // Exports: default
 
-// Module 20425 (VoicePanelSecondaryPIPContent)
+// Module 20427 (VoicePanelSecondaryPIPContent)
 import Fragment from "Fragment" /* 21 */;
 import ActivityPanelConstants from "ActivityPanelConstants" /* 5483 */;
 import Constants from "Constants" /* 11035 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11953 */;
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 13374 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 13375 */;
 import react from "react" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5150 */;
 import FramesStore from "FramesStore" /* 5480 */;
@@ -26,9 +26,9 @@ let metroImportAll;
 let tmp;
 const _modDef1661 = tmp(1661);
 const isVoiceEmbeddedActivityDefault = tmp(11072);
-const FrameRenderTargetDefault = tmp(12676);
-const EmbeddedActivityViewDefault = tmp(14563);
-const getActivityContainerPIPStylesSpecDefault = tmp(20288);
+const FrameRenderTargetDefault = tmp(12677);
+const EmbeddedActivityViewDefault = tmp(14564);
+const getActivityContainerPIPStylesSpecDefault = tmp(20290);
 const ActivityPanelModes = ActivityPanelConstants.ActivityPanelModes;
 ({ asLaunched: metroImportAll, FrameLayoutModes: c9, getPipOrientationLockStateForFrame: c10 } = FramesConstants);
 const ActivityLayoutMode = Constants.ActivityLayoutMode;
@@ -192,7 +192,7 @@ export default function VoicePanelSecondaryPIPContent() {
     if (null != mainFrameId && framePanelMode === ActivityPanelModes.PIP) {
       let tmp30Result;
       if (null != mainFrameId) {
-        const obj7 = { frameId: mainFrameId, level: connectedEmbeddedActivityChannelId(12680).FrameStackLevel.AboveAppContent, presentation: obj8 };
+        const obj7 = { frameId: mainFrameId, level: connectedEmbeddedActivityChannelId(12681).FrameStackLevel.AboveAppContent, presentation: obj8 };
         obj8 = { layoutMode: constants.PIP };
         const tmpResult = FrameRenderTargetDefault;
         tmp30Result = tmp30(tmpResult, obj7);

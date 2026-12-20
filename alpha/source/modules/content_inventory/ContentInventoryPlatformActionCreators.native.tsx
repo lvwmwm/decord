@@ -1,10 +1,10 @@
-// Module ID: 12936
-// Function ID: 12937
+// Module ID: 12937
+// Function ID: 12938
 // Name: ContentInventoryPlatformActionCreators
 // Dependencies: [5879, 2]
 // Exports: showUserProfile
 
-// Module 12936 (ContentInventoryPlatformActionCreators)
+// Module 12937 (ContentInventoryPlatformActionCreators)
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5879 */;
 import size from "module_2" /* 2 */;
 

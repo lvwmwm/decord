@@ -1,10 +1,10 @@
-// Module ID: 17536
-// Function ID: 17537
+// Module ID: 17539
+// Function ID: 17540
 // Name: QuestHooks
-// Dependencies: [5, 19, 5737, 2173, 9814, 9779, 17537, 6173, 6069, 1082, 17539, 17568, 6176, 11211, 5444, 504, 6180, 17550, 7393, 9823, 9812, 9804, 9928, 9826, 7734, 13435, 9824, 14560, 7735, 11034, 2]
+// Dependencies: [5, 19, 5737, 2173, 9814, 9779, 17540, 6173, 6069, 1082, 17542, 17571, 6176, 11211, 5444, 504, 6180, 17553, 7393, 9823, 9812, 9804, 9928, 9826, 7734, 13436, 9824, 14561, 7735, 11034, 2]
 // Exports: useHasWatchVideoOnMobileTasks, useIsMobileQuestDockRendered, useIsMobileQuestDockVisibleToUser, useMobileActivityQuest, useMobileQuestDock, useMobileQuestDockHeight, useQuestDockHeroAsset, useQuestGameLogotypeAssetUrl
 
-// Module 17536 (QuestHooks)
+// Module 17539 (QuestHooks)
 import Constants from "Constants" /* 1082 */;
 import CaptchaConstants from "CaptchaConstants" /* 6069 */;
 import QuestTypes from "QuestTypes" /* 6176 */;
@@ -12,15 +12,15 @@ import AdCreativeType from "AdCreativeType" /* 6180 */;
 import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7735 */;
 import QuestTaskUtils from "QuestTaskUtils" /* 9826 */;
 import AssetUtils from "AssetUtils" /* 9928 */;
-import QuestDockHooks from "QuestDockHooks" /* 17539 */;
-import useQuestForPlacement from "useQuestForPlacement" /* 17568 */;
+import QuestDockHooks from "QuestDockHooks" /* 17542 */;
+import useQuestForPlacement from "useQuestForPlacement" /* 17571 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
 import ActionSheetStore from "ActionSheetStore" /* 5737 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;
 import BountyStore from "BountyStore" /* 9814 */;
 import QuestStore from "QuestStore" /* 9779 */;
-import PlayableStore from "PlayableStore" /* 17537 */;
+import PlayableStore from "PlayableStore" /* 17540 */;
 import QuestConstants from "QuestConstants" /* 6173 */;
 import size from "module_2" /* 2 */;
 
@@ -61,7 +61,7 @@ function useIsMobileQuestDockRenderedBase(mobileQuestDock) {
   const isQuestExpired = tmpResult7.useIsQuestExpired(questDockQuest);
   const tmpResult8 = tmp(9804);
   let isEligibleForQuests = tmpResult8.getIsEligibleForQuests();
-  const tmpResult9 = tmp(17550);
+  const tmpResult9 = tmp(17553);
   questDockAdCreativeId = tmpResult9.getQuestDockAdCreativeId(mobileQuestDock);
   const items1 = [tmp5];
   const items2 = [questDockAdCreativeId];
@@ -298,7 +298,7 @@ export function useMobileActivityQuest(quest) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -331,7 +331,7 @@ export function useMobileActivityQuest(quest) {
             return obj;
           }
           c0 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         } catch (tmp11) {
           c0 = 3;
           throw tmp11;

@@ -2,6 +2,7 @@
 // Function ID: 12084
 // Name: GuildActionSheetMemberCount
 // Dependencies: [19, 17, 21, 5299, 575, 1362, 1114, 5827, 2]
+// Exports: useMemberCountTextStyle
 
 // Module 12083 (GuildActionSheetMemberCount)
 import react_native from "react-native" /* 17 */;
@@ -95,3 +96,6 @@ size = size_mod;
 const result = size.fileFinishedImporting("modules/guild_action_sheet/native/components/GuildActionSheetMemberCount.tsx");
 
 export default memoResult;
+export function useMemberCountTextStyle() {
+  return closure_5().refreshText;
+}

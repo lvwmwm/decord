@@ -1,10 +1,10 @@
-// Module ID: 14848
-// Function ID: 14849
+// Module ID: 14849
+// Function ID: 14850
 // Name: applyOrientationLock
 // Dependencies: [10007, 9056, 2]
 // Exports: applyOrientationLock, releaseOrientationLock, restoreDefaultOrientationLock
 
-// Module 14848 (applyOrientationLock)
+// Module 14849 (applyOrientationLock)
 import DeviceOrientation from "DeviceOrientation" /* 9056 */;
 import isOrientationLockSupportedDefault from "isOrientationLockSupported" /* 10007 */;
 import size from "module_2" /* 2 */;

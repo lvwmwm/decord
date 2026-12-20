@@ -1,14 +1,14 @@
-// Module ID: 17042
-// Function ID: 17043
+// Module ID: 17045
+// Function ID: 17046
 // Name: UserSettingsEditGuildProfile
-// Dependencies: [19, 17, 8789, 1391, 21, 5299, 575, 7734, 7761, 504, 16906, 10528, 8879, 17043, 6924, 6775, 15059, 5736, 17045, 2127, 17046, 2]
+// Dependencies: [19, 17, 8789, 1391, 21, 5299, 575, 7734, 7761, 504, 16909, 10528, 8879, 17046, 6924, 6775, 15062, 5736, 17048, 2127, 17049, 2]
 // Exports: default
 
-// Module 17042 (UserSettingsEditGuildProfile)
+// Module 17045 (UserSettingsEditGuildProfile)
 import nativeDefault from "native" /* 575 */;
 import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8879 */;
 import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 10528 */;
-import maybeShowUnsavedChangesAlertDefault from "maybeShowUnsavedChangesAlert" /* 15059 */;
+import maybeShowUnsavedChangesAlertDefault from "maybeShowUnsavedChangesAlert" /* 15062 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8789 */;
@@ -67,7 +67,7 @@ export default function UserSettingsEditGuildProfile(arg0) {
   let obj = stateFromStores(504);
   const items = [UserStore];
   stateFromStores = obj.useStateFromStores(items, () => currentUser.getCurrentUser());
-  const tmp7 = guild(16906)();
+  const tmp7 = guild(16909)();
   guild = tmp7.guild;
   ({ resetPending: c2, handleSubmit: c3 } = tmp7);
   let obj2 = stateFromStores(504);
@@ -128,12 +128,12 @@ export default function UserSettingsEditGuildProfile(arg0) {
       items3 = [showGuildSelector, ];
       const _HermesInternal = HermesInternal;
       const obj7 = { currentUser: stateFromStores, header };
-      const tmp2Result2 = tmp2(17046);
+      const tmp2Result2 = tmp2(17049);
       items3[1] = tmp11(tmp2Result2, obj7, "" + stateFromStores.id + "-" + guild.id);
       return tmp15(AnalyticsLocationProvider, obj6);
     }
   }
   const obj8 = { children: items4 };
-  items4 = [header, closure_7(tmp2(17043), {})];
+  items4 = [header, closure_7(tmp2(17046), {})];
   return closure_9(closure_8, obj8);
 };

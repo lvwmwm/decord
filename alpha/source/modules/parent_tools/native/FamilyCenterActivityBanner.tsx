@@ -1,10 +1,10 @@
-// Module ID: 17260
-// Function ID: 17261
+// Module ID: 17263
+// Function ID: 17264
 // Name: FamilyCenterActivityBanner
-// Dependencies: [19, 17, 21, 17261, 17262, 17263, 17264, 5299, 8415, 12914, 17265, 575, 12913, 1114, 2870, 6023, 7024, 5827, 2]
+// Dependencies: [19, 17, 21, 17264, 17265, 17266, 17267, 5299, 8415, 12915, 17268, 575, 12914, 1114, 2870, 6023, 7024, 5827, 2]
 // Exports: default
 
-// Module 17260 (FamilyCenterActivityBanner)
+// Module 17263 (FamilyCenterActivityBanner)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
@@ -13,12 +13,12 @@ import Text_Text from "Text/Text" /* 5827 */;
 import FastImageDefault from "FastImage" /* 6023 */;
 import react_native2 from "react-native" /* 7024 */;
 import useUserLinks from "useUserLinks" /* 8415 */;
-import useAgeSpecificText3 from "useAgeSpecificText" /* 12913 */;
-import useIsParentExperienceDefault from "useIsParentExperience" /* 12914 */;
-import _modDef17261 from "module_17261" /* 17261 */;
-import _modDef17262 from "module_17262" /* 17262 */;
-import _modDef17263 from "module_17263" /* 17263 */;
+import useAgeSpecificText3 from "useAgeSpecificText" /* 12914 */;
+import useIsParentExperienceDefault from "useIsParentExperience" /* 12915 */;
 import _modDef17264 from "module_17264" /* 17264 */;
+import _modDef17265 from "module_17265" /* 17265 */;
+import _modDef17266 from "module_17266" /* 17266 */;
+import _modDef17267 from "module_17267" /* 17267 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5299 */;
@@ -27,7 +27,7 @@ import size_mod from "module_2" /* 2 */;
 let closure_4;
 let hasOwnProperty;
 let tmp2;
-const FamilyCenterBannerButton = tmp2(17265);
+const FamilyCenterBannerButton = tmp2(17268);
 function FamilyCenterActivityBannerButton() {
   let tmp2Result;
   const tmp = closure_8();
@@ -50,18 +50,18 @@ function FamilyCenterActivityBannerButton() {
 const View = react_native.View;
 ({ jsx: closure_4, jsxs: hasOwnProperty } = Fragment);
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef17261 };
+let obj2 = { uri: _modDef17264 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef17261 };
+let obj3 = { uri: _modDef17264 };
 obj[2] = obj3;
-let obj4 = { uri: _modDef17262 };
+let obj4 = { uri: _modDef17265 };
 obj[3] = obj4;
-let obj5 = { 1: null, 2: { uri: _modDef17263 }, 3: null };
-({ uri: _modDef17263 });
-obj5[2] = { uri: _modDef17263 };
-({ uri: _modDef17263 });
-obj5[3] = { uri: _modDef17264 };
-({ uri: _modDef17264 });
+let obj5 = { 1: null, 2: { uri: _modDef17266 }, 3: null };
+({ uri: _modDef17266 });
+obj5[2] = { uri: _modDef17266 };
+({ uri: _modDef17266 });
+obj5[3] = { uri: _modDef17267 };
+({ uri: _modDef17267 });
 let createStyles = createStyles_mod;
 let closure_8 = createStyles.createStyles({ container: { width: "100%" } });
 createStyles = createStyles_mod;

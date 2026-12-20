@@ -1,10 +1,10 @@
-// Module ID: 17616
-// Function ID: 17617
+// Module ID: 17619
+// Function ID: 17620
 // Name: QuestBottomSheetHeader
-// Dependencies: [32, 19, 17, 1391, 21, 5299, 575, 9812, 9826, 17536, 504, 9933, 9824, 17617, 1114, 17572, 6176, 17576, 17539, 5810, 5820, 5827, 6933, 7987, 2]
+// Dependencies: [32, 19, 17, 1391, 21, 5299, 575, 9812, 9826, 17539, 504, 9933, 9824, 17620, 1114, 17575, 6176, 17579, 17542, 5810, 5820, 5827, 6933, 7987, 2]
 // Exports: default
 
-// Module 17616 (QuestBottomSheetHeader)
+// Module 17619 (QuestBottomSheetHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import react_native2 from "react-native" /* 5820 */;
@@ -50,9 +50,9 @@ export default function QuestBottomSheetHeader(onNavigateAway) {
   onNavigateAway = onNavigateAway.onNavigateAway;
   let tmp = closure_9();
   let tmp2 = isScreenReaderEnabled;
-  let obj = isScreenReaderEnabled(17576);
+  let obj = isScreenReaderEnabled(17579);
   const questCreative = obj.useQuestCreative(quest);
-  let obj2 = isScreenReaderEnabled(17539);
+  let obj2 = isScreenReaderEnabled(17542);
   let closure_2;
   let gameTitle;
   let c4;
@@ -91,7 +91,7 @@ export default function QuestBottomSheetHeader(onNavigateAway) {
     const obj2 = { quest };
     return obj.hasStreamOnDesktopTask(obj2);
   }, items);
-  const tmp2Result13 = tmp2(17536);
+  const tmp2Result13 = tmp2(17539);
   hasWatchVideoOnMobileTasks = tmp2Result13.useHasWatchVideoOnMobileTasks(quest.config);
   const items1 = [UserStore];
   const tmp2Result14 = tmp2(504);
@@ -101,7 +101,7 @@ export default function QuestBottomSheetHeader(onNavigateAway) {
   const tmp2Result16 = tmp2(9824);
   const isSponsoredPlayQuestResult = tmp2Result16.isSponsoredPlayQuest(quest);
   c11 = isSponsoredPlayQuestResult;
-  const tmp2Result17 = tmp2(17617);
+  const tmp2Result17 = tmp2(17620);
   const questJoinServerBarCopy = tmp2Result17.useQuestJoinServerBarCopy(quest);
   title = undefined;
   if (questJoinServerBarCopy != null) {

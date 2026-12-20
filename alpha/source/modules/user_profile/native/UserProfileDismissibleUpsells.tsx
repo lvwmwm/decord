@@ -1,18 +1,18 @@
-// Module ID: 16258
-// Function ID: 16259
+// Module ID: 16261
+// Function ID: 16262
 // Name: UserProfileDismissibleUpsells
-// Dependencies: [19, 17, 5138, 1249, 502, 1391, 8863, 6109, 5148, 21, 5299, 575, 1509, 5135, 16259, 16260, 504, 8977, 2182, 11744, 1189, 5827, 1114, 6933, 7008, 5841, 8837, 13431, 2]
+// Dependencies: [19, 17, 5138, 1249, 502, 1391, 8863, 6109, 5146, 21, 5299, 575, 1509, 5135, 16262, 16263, 504, 8977, 2182, 11744, 1189, 5827, 1114, 6933, 7008, 5841, 8837, 13432, 2]
 // Exports: default
 
-// Module 16258 (UserProfileDismissibleUpsells)
+// Module 16261 (UserProfileDismissibleUpsells)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Link from "Link" /* 1509 */;
 import dismissible_content from "dismissible_content" /* 5135 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5148 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5146 */;
 import ColorConstants from "ColorConstants" /* 6109 */;
 import Constants from "Constants" /* 8863 */;
-import UserProfilePrivacyNotice from "UserProfilePrivacyNotice" /* 16259 */;
+import UserProfilePrivacyNotice from "UserProfilePrivacyNotice" /* 16262 */;
 import react_mod from "react" /* 19 */;
 import DismissibleContentFrameworkStore from "DismissibleContentFrameworkStore" /* 5138 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
@@ -115,7 +115,7 @@ function EligibleUserProfileDismissibleUpsells(navigateToShop) {
   let colors;
   let tmp2 = dependencyMap;
   let tmp = navigateToPremium;
-  let obj = navigateToPremium(16260);
+  let obj = navigateToPremium(16263);
   const dismissOnNavigation = obj.useConfig({ location: "UserProfileDismissibleUpsells" }).dismissOnNavigation;
   let obj2 = navigateToShop(504);
   let items = [shouldAutoDismissRef, didDismissRef];

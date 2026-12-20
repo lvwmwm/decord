@@ -1,16 +1,16 @@
-// Module ID: 14928
-// Function ID: 14929
+// Module ID: 14929
+// Function ID: 14930
 // Name: VoiceMemberEmbeddedActivity
-// Dependencies: [32, 19, 17, 5150, 5151, 1391, 1193, 7721, 21, 1189, 5299, 575, 7740, 1258, 504, 5221, 14559, 1502, 6827, 14562, 6933, 1114, 6023, 5827, 14609, 5842, 2]
+// Dependencies: [32, 19, 17, 5150, 5151, 1391, 1193, 7721, 21, 1189, 5299, 575, 7740, 1258, 504, 5221, 14560, 1502, 6827, 14563, 6933, 1114, 6023, 5827, 14610, 5842, 2]
 // Exports: calculateActivityRowHeight, default
 
-// Module 14928 (VoiceMemberEmbeddedActivity)
+// Module 14929 (VoiceMemberEmbeddedActivity)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import FormConstants from "FormConstants" /* 1193 */;
 import ActionSheetConstants from "ActionSheetConstants" /* 7721 */;
-import handlePressJoinActivityDefault from "handlePressJoinActivity" /* 14562 */;
+import handlePressJoinActivityDefault from "handlePressJoinActivity" /* 14563 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5150 */;

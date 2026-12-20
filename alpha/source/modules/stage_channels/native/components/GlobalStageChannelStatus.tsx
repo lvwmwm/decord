@@ -1,10 +1,10 @@
-// Module ID: 14630
-// Function ID: 14631
+// Module ID: 14631
+// Function ID: 14632
 // Name: GlobalStageChannelStatus
-// Dependencies: [5, 32, 19, 17, 5737, 5155, 1071, 21, 5299, 575, 5924, 1114, 504, 5836, 13664, 8318, 14622, 6150, 8107, 5964, 8083, 8078, 1189, 5827, 14631, 5842, 5841, 11912, 10042, 6116, 5321, 10017, 6822, 2]
+// Dependencies: [5, 32, 19, 17, 5737, 5155, 1071, 21, 5299, 575, 5924, 1114, 504, 5836, 13665, 8318, 14623, 6150, 8107, 5964, 8083, 8078, 1189, 5827, 14632, 5842, 5841, 11912, 10042, 6116, 5321, 10017, 6822, 2]
 // Exports: default
 
-// Module 14630 (GlobalStageChannelStatus)
+// Module 14631 (GlobalStageChannelStatus)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -14,7 +14,7 @@ import useChannelNameDefault from "useChannelName" /* 5924 */;
 import StageChannelActionCreators from "StageChannelActionCreators" /* 8083 */;
 import StatusBarDefault from "StatusBar" /* 10017 */;
 import useIsInvitedToSpeakDefault from "useIsInvitedToSpeak" /* 11912 */;
-import PushNotificationDefault from "PushNotification" /* 13664 */;
+import PushNotificationDefault from "PushNotification" /* 13665 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -80,7 +80,7 @@ class StageChannelRaiseHandAck {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -132,7 +132,7 @@ class StageChannelRaiseHandAck {
               }
             }
             c4 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           } catch (tmp27) {
             if (0 === c3) {
               c4 = 3;
@@ -188,7 +188,7 @@ class StageChannelRaiseHandAck {
       id2 = channel.id;
     }
     const stageIgnoredUsersCount = useStageIgnoredUsersCount(id2);
-    channel(14622);
+    channel(14623);
     if (channel != null) {
       const id = channel.id;
     }
@@ -206,7 +206,7 @@ class StageChannelRaiseHandAck {
       items3 = [closure_10(View, obj4), , ];
       if (stageBlockedUsersCount > 0) {
         const obj6 = { style: tmp.row, children: closure_10(Text, obj7) };
-        obj7 = { variant: "body-xs/medium", color: "text-overlay-light", children: tmp2(14631)(stageBlockedUsersCount, stageIgnoredUsersCount) };
+        obj7 = { variant: "body-xs/medium", color: "text-overlay-light", children: tmp2(14632)(stageBlockedUsersCount, stageIgnoredUsersCount) };
         Text = tmp6(5827).Text;
         tmp22Result = tmp22(tmp21, obj6);
       } else {

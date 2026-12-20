@@ -1,10 +1,10 @@
-// Module ID: 15064
-// Function ID: 15065
+// Module ID: 15067
+// Function ID: 15068
 // Name: useMaxDisplayNameLineHeight
 // Dependencies: [10550, 1258, 5848, 5827, 5865, 1362, 2]
 // Exports: useMaxDisplayNameLineHeight
 
-// Module 15064 (useMaxDisplayNameLineHeight)
+// Module 15067 (useMaxDisplayNameLineHeight)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1362 */;
 import Text_Text from "Text/Text" /* 5827 */;

@@ -1,10 +1,10 @@
-// Module ID: 19392
-// Function ID: 19393
+// Module ID: 19395
+// Function ID: 19396
 // Name: ConjureProjectMoreSheet
-// Dependencies: [19, 17, 19393, 5453, 21, 5299, 575, 5736, 12709, 14858, 11141, 5827, 1114, 4434, 5499, 7779, 6936, 6924, 7891, 15412, 19394, 19383, 19395, 10997, 19396, 12691, 19403, 10942, 7776, 7015, 2]
+// Dependencies: [19, 17, 19396, 5453, 21, 5299, 575, 5736, 12710, 14859, 11141, 5827, 1114, 4434, 5499, 7779, 6936, 6924, 7891, 15415, 19397, 19386, 19398, 10997, 19399, 12692, 19406, 10942, 7776, 7015, 2]
 // Exports: default
 
-// Module 19392 (ConjureProjectMoreSheet)
+// Module 19395 (ConjureProjectMoreSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef4434 from "module_4434" /* 4434 */;
@@ -13,12 +13,12 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736
 import Text_Text from "Text/Text" /* 5827 */;
 import ConjureSettingsSheet from "ConjureSettingsSheet" /* 10942 */;
 import ConjureProjectIconDefault from "ConjureProjectIcon" /* 11141 */;
-import openConjureShareSheetDefault from "openConjureShareSheet" /* 12691 */;
-import useConjureProjectPeople from "useConjureProjectPeople" /* 12709 */;
-import conjureHomeProjectState from "conjureHomeProjectState" /* 14858 */;
-import showConjureMoveProjectSheetDefault from "showConjureMoveProjectSheet" /* 19403 */;
+import openConjureShareSheetDefault from "openConjureShareSheet" /* 12692 */;
+import useConjureProjectPeople from "useConjureProjectPeople" /* 12710 */;
+import conjureHomeProjectState from "conjureHomeProjectState" /* 14859 */;
+import showConjureMoveProjectSheetDefault from "showConjureMoveProjectSheet" /* 19406 */;
 import react from "react" /* 19 */;
-import conjureDesignFeedbackStore from "conjureDesignFeedbackStore" /* 19393 */;
+import conjureDesignFeedbackStore from "conjureDesignFeedbackStore" /* 19396 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5453 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5299 */;

@@ -1,10 +1,10 @@
-// Module ID: 19936
-// Function ID: 19937
+// Module ID: 19938
+// Function ID: 19939
 // Name: FriendsNavigator
-// Dependencies: [19, 21, 10774, 5299, 575, 9176, 9166, 13875, 1114, 9836, 7436, 19937, 19943, 19946, 19947, 19948, 19959, 19960, 19961, 19963, 19966, 19967, 5440, 7393, 5256, 5332, 12323, 2]
+// Dependencies: [19, 21, 10774, 5299, 575, 9176, 9166, 13876, 1114, 9836, 7436, 19939, 19945, 19948, 19949, 19950, 19961, 19962, 19963, 19965, 19968, 19969, 5440, 7393, 5256, 5332, 12325, 2]
 // Exports: default
 
-// Module 19936 (FriendsNavigator)
+// Module 19938 (FriendsNavigator)
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1114 */;
 import DeviceUtils from "DeviceUtils" /* 5256 */;
@@ -13,7 +13,7 @@ import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5440 */;
 import useIsWindowLargeDefault from "useIsWindowLarge" /* 7393 */;
 import HeaderShared from "HeaderShared" /* 9166 */;
 import PressableNavigatorButtonWrapperDefault from "PressableNavigatorButtonWrapper" /* 9176 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13875 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13876 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import NativeStackView from "NativeStackView" /* 10774 */;
@@ -27,7 +27,7 @@ let closure_4;
 let hasOwnProperty;
 let obj2;
 let tmp;
-const AppFrameContainerDefault = tmp(12323);
+const AppFrameContainerDefault = tmp(12325);
 function RequestsSettingsModalButton(onPress) {
   let HeaderIconButton;
   let intl;

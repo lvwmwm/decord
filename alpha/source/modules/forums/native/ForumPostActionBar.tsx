@@ -1,10 +1,10 @@
-// Module ID: 12089
-// Function ID: 12090
+// Module ID: 12091
+// Function ID: 12092
 // Name: ForumPostActionBar
-// Dependencies: [19, 17, 5232, 5233, 5151, 1071, 21, 5299, 575, 504, 11863, 11803, 9182, 12090, 6933, 1114, 6947, 5827, 9346, 6032, 6130, 11, 6626, 12091, 2]
+// Dependencies: [19, 17, 5232, 5233, 5151, 1071, 21, 5299, 575, 504, 11863, 11803, 9182, 12092, 6933, 1114, 6947, 5827, 9346, 6032, 6130, 11, 6626, 12093, 2]
 // Exports: default
 
-// Module 12089 (ForumPostActionBar)
+// Module 12091 (ForumPostActionBar)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -74,7 +74,7 @@ export default function ForumPostActionBar(channel) {
   items3[1] = obj5.useGradientTop();
   let tmp9 = null != firstMessage;
   if (tmp9) {
-    const obj7 = { style: tmp.reactionRow, children: closure_8(channel(12090).ForumPostActionBarReactions, obj8) };
+    const obj7 = { style: tmp.reactionRow, children: closure_8(channel(12092).ForumPostActionBarReactions, obj8) };
     obj8 = { thread: channel, parentChannel: stateFromStores, firstMessage };
     tmp9 = closure_8(tmp8, obj7);
   }
@@ -150,7 +150,7 @@ export default function ForumPostActionBar(channel) {
       obj2 = SnowflakeUtilsDefault;
       jumpToMessage(obj);
     },
-    children: closure_8(channel(12091).ArrowLargeUpIcon, { size: "xs" })
+    children: closure_8(channel(12093).ArrowLargeUpIcon, { size: "xs" })
   };
   const PressableOpacity3 = tmp2(6933).PressableOpacity;
   intl5 = tmp2(1114).intl;

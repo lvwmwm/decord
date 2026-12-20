@@ -1,22 +1,22 @@
-// Module ID: 19881
-// Function ID: 19882
+// Module ID: 19883
+// Function ID: 19884
 // Name: MediaScreen
-// Dependencies: [19, 5999, 5151, 8379, 12239, 9188, 12241, 1071, 21, 19875, 19810, 19882, 504, 19883, 12224, 5444, 12232, 8988, 19805, 17207, 8107, 5964, 19884, 19889, 19814, 2]
+// Dependencies: [19, 5999, 5151, 8379, 12241, 9188, 12243, 1071, 21, 19877, 19812, 19884, 504, 19885, 12226, 5444, 12234, 8988, 19807, 17210, 8107, 5964, 19886, 19891, 19816, 2]
 
-// Module 19881 (MediaScreen)
+// Module 19883 (MediaScreen)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5964 */;
 import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8107 */;
-import SearchPlatformUtils from "SearchPlatformUtils" /* 12224 */;
-import SearchPlatformConstants from "SearchPlatformConstants" /* 12241 */;
-import ExplicitMediaRedactionNativeUtils from "ExplicitMediaRedactionNativeUtils" /* 17207 */;
-import BaseMessagesScreen from "BaseMessagesScreen" /* 19884 */;
+import SearchPlatformUtils from "SearchPlatformUtils" /* 12226 */;
+import SearchPlatformConstants from "SearchPlatformConstants" /* 12243 */;
+import ExplicitMediaRedactionNativeUtils from "ExplicitMediaRedactionNativeUtils" /* 17210 */;
+import BaseMessagesScreen from "BaseMessagesScreen" /* 19886 */;
 import react from "react" /* 19 */;
 import ChannelSpoilerAgreeStore from "ChannelSpoilerAgreeStore" /* 5999 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import SearchMessageStore from "SearchMessageStore" /* 8379 */;
-import SearchQueryStore from "SearchQueryStore" /* 12239 */;
+import SearchQueryStore from "SearchQueryStore" /* 12241 */;
 import SearchConstants from "SearchConstants" /* 9188 */;
 import size from "module_2" /* 2 */;
 
@@ -41,11 +41,11 @@ const memoResult = react.memo(function MediaScreen(searchContext) {
   let placeholderCount;
   let memo;
   ({ isFocused, width } = searchContext);
-  let obj = searchContext(19875);
+  let obj = searchContext(19877);
   const contentContainerStyles = obj.useContentContainerStyles();
-  const tmp2 = tab(19810)(width);
+  const tmp2 = tab(19812)(width);
   dependencyMap = tmp2;
-  let obj2 = searchContext(19882);
+  let obj2 = searchContext(19884);
   const searchMessages = obj2.useSearchMessages(searchContext, tab);
   let obj3 = searchContext(504);
   let items = [placeholderCount, memo];
@@ -76,7 +76,7 @@ const memoResult = react.memo(function MediaScreen(searchContext) {
     }
     return found;
   }, items1);
-  let obj4 = searchContext(19883);
+  let obj4 = searchContext(19885);
   let obj5 = { searchContext, tab, placeholderHeight: tmp2, numColumns };
   const searchMessagesLoadingState = obj4.useSearchMessagesLoadingState(obj5);
   placeholderCount = searchMessagesLoadingState.placeholderCount;
@@ -113,7 +113,7 @@ const memoResult = react.memo(function MediaScreen(searchContext) {
       }
     });
   }, items3);
-  const obj6 = searchContext(19805);
+  const obj6 = searchContext(19807);
   const onPressMediaItem = obj6.useOnPressMediaItem({ searchContext, allMediaResults: memo, onEndReached: callback, onEndReachedThreshold: 500 });
   const items4 = [onPressMediaItem, searchContext, searchMessages];
   const callback1 = searchMessages.useCallback((media, index) => {
@@ -180,8 +180,8 @@ const memoResult = react.memo(function MediaScreen(searchContext) {
     }
     return items;
   }, items5);
-  tab(19884);
-  return <tmp11 data={memo1} searchContext={searchContext} tab={tab} isFocused={isFocused} contentContainerStyle={contentContainerStyles.mediaContentContainer} ItemSeparatorComponent={searchContext(19814).MediaVerticalSeparator} numColumns={numColumns} isFirstPageLoading={isFirstPageLoading} isNextPageLoading={isNextPageLoading} />;
+  tab(19886);
+  return <tmp11 data={memo1} searchContext={searchContext} tab={tab} isFocused={isFocused} contentContainerStyle={contentContainerStyles.mediaContentContainer} ItemSeparatorComponent={searchContext(19816).MediaVerticalSeparator} numColumns={numColumns} isFirstPageLoading={isFirstPageLoading} isNextPageLoading={isNextPageLoading} />;
 });
 let result = size.fileFinishedImporting("modules/search/native/components/tabs/pages/messages/MediaScreen.tsx");
 

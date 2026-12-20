@@ -1,15 +1,15 @@
-// Module ID: 16267
-// Function ID: 16268
+// Module ID: 16270
+// Function ID: 16271
 // Name: CheckpointProfileEntrypoint
-// Dependencies: [21, 5736, 16268, 2127, 6612, 6924, 1114, 3650, 15002, 12945, 2]
+// Dependencies: [21, 5736, 16271, 2127, 6612, 6924, 1114, 3650, 15005, 12946, 2]
 // Exports: default
 
-// Module 16267 (CheckpointProfileEntrypoint)
+// Module 16270 (CheckpointProfileEntrypoint)
 import Fragment from "Fragment" /* 21 */;
 import asyncRequire from "asyncRequire" /* 2127 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
 import CheckpointExperiments from "CheckpointExperiments" /* 6612 */;
-import openCheckpoint from "openCheckpoint" /* 12945 */;
+import openCheckpoint from "openCheckpoint" /* 12946 */;
 import size from "module_2" /* 2 */;
 
 function CheckpointProfileEntrypointRow(source) {
@@ -35,7 +35,7 @@ function CheckpointProfileEntrypointRow(source) {
   const TableRow = source(6924).TableRow;
   intl = source(1114).intl;
   intl2 = source(1114).intl;
-  ({ IconComponent: source(15002).ExperimentalCheckpointIcon });
+  ({ IconComponent: source(15005).ExperimentalCheckpointIcon });
   const Icon = source(6924).TableRow.Icon;
   fn = undefined;
   const tmp2 = jsx;
@@ -43,7 +43,7 @@ function CheckpointProfileEntrypointRow(source) {
     fn = () => {
       const obj = ActionSheetActionCreatorsDefault;
       const obj2 = { mode: checkpointQAMode };
-      obj.openLazy(asyncRequire(16268, dependencyMap.paths), "CheckpointTestingActionSheet", obj2);
+      obj.openLazy(asyncRequire(16271, dependencyMap.paths), "CheckpointTestingActionSheet", obj2);
     };
   }
   return tmp2(TableRow, obj2);

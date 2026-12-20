@@ -1,10 +1,10 @@
-// Module ID: 19419
-// Function ID: 19420
+// Module ID: 19421
+// Function ID: 19422
 // Name: showConjurePublishSheet
-// Dependencies: [5, 5453, 7897, 560, 5736, 19420, 2127, 10955, 19434, 12683, 7924, 5445, 10926, 19435, 1114, 4434, 2]
+// Dependencies: [5, 5453, 7897, 560, 5736, 19422, 2127, 10955, 19436, 12684, 7924, 5445, 10926, 19437, 1114, 4434, 2]
 // Exports: default, hasReviewableChanges
 
-// Module 19419 (showConjurePublishSheet)
+// Module 19421 (showConjurePublishSheet)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5453 */;
 import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7897 */;
@@ -32,7 +32,7 @@ let obj = function _showConjurePublishSheet() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c7;

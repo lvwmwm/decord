@@ -1,10 +1,10 @@
-// Module ID: 21139
-// Function ID: 21140
+// Module ID: 21141
+// Function ID: 21142
 // Name: useCreateCreatorMonetizationEnableRequest
-// Dependencies: [5, 32, 19, 21090, 5981, 2]
+// Dependencies: [5, 32, 19, 21092, 5981, 2]
 // Exports: default
 
-// Module 21139 (useCreateCreatorMonetizationEnableRequest)
+// Module 21141 (useCreateCreatorMonetizationEnableRequest)
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -44,7 +44,7 @@ export default function useCreateCreatorMonetizationEnableRequest(arg0) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -101,7 +101,7 @@ export default function useCreateCreatorMonetizationEnableRequest(arg0) {
             closure_129_2(false);
           }
           c5 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         } catch (tmp38) {
           dependencyMap = tmp38;
           if (0 === c3) {

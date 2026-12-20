@@ -1,10 +1,10 @@
-// Module ID: 14166
-// Function ID: 14167
+// Module ID: 14167
+// Function ID: 14168
 // Name: OrbCheckoutAmountTag
 // Dependencies: [17, 21, 5299, 575, 8841, 5827, 1114, 2]
 // Exports: default
 
-// Module 14166 (OrbCheckoutAmountTag)
+// Module 14167 (OrbCheckoutAmountTag)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5827 */;

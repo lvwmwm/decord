@@ -1,8 +1,8 @@
-// Module ID: 13152
-// Function ID: 13153
+// Module ID: 13153
+// Function ID: 13154
 // Dependencies: [2]
 
-// Module 13152
+// Module 13153
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_wearable_09_mechWings.webp.js");

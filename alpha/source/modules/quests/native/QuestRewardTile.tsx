@@ -1,15 +1,15 @@
-// Module ID: 14834
-// Function ID: 14835
+// Module ID: 14835
+// Function ID: 14836
 // Name: QuestRewardTile
-// Dependencies: [19, 21, 9933, 9928, 14835, 2]
+// Dependencies: [19, 21, 9933, 9928, 14836, 2]
 // Exports: default
 
-// Module 14834 (QuestRewardTile)
+// Module 14835 (QuestRewardTile)
 import react2 from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import AssetUtils from "AssetUtils" /* 9928 */;
 import QuestRewardUtils from "QuestRewardUtils" /* 9933 */;
-import QuestDockRewardTileDefault from "QuestDockRewardTile" /* 14835 */;
+import QuestDockRewardTileDefault from "QuestDockRewardTile" /* 14836 */;
 import size from "module_2" /* 2 */;
 
 const useMemo = react2.useMemo;

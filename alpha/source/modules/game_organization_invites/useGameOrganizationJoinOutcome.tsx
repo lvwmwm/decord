@@ -1,10 +1,10 @@
-// Module ID: 12627
-// Function ID: 12628
+// Module ID: 12629
+// Function ID: 12630
 // Name: useGameOrganizationJoinOutcome
-// Dependencies: [32, 19, 5163, 11852, 1114, 2706, 12614, 12615, 12507, 504, 12508, 9088, 2]
+// Dependencies: [32, 19, 5163, 11852, 1114, 2706, 12616, 12617, 12509, 504, 12510, 9088, 2]
 // Exports: default
 
-// Module 12627 (useGameOrganizationJoinOutcome)
+// Module 12629 (useGameOrganizationJoinOutcome)
 import transitionToGuild from "transitionToGuild" /* 9088 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

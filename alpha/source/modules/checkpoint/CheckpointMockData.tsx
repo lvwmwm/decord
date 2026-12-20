@@ -1,10 +1,10 @@
-// Module ID: 16270
-// Function ID: 16271
+// Module ID: 16273
+// Function ID: 16274
 // Name: CheckpointMockData
-// Dependencies: [12941, 2]
+// Dependencies: [12942, 2]
 
-// Module 16270 (CheckpointMockData)
-import CheckpointAvailability from "CheckpointAvailability" /* 12941 */;
+// Module 16273 (CheckpointMockData)
+import CheckpointAvailability from "CheckpointAvailability" /* 12942 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

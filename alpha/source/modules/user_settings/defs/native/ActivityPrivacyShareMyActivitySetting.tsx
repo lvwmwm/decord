@@ -1,14 +1,14 @@
-// Module ID: 18501
-// Function ID: 18502
+// Module ID: 18504
+// Function ID: 18505
 // Name: ActivityPrivacyShareMyActivitySetting
-// Dependencies: [8558, 12146, 1114, 3170, 5127, 2]
+// Dependencies: [8558, 12148, 1114, 3170, 5127, 2]
 
-// Module 18501 (ActivityPrivacyShareMyActivitySetting)
+// Module 18504 (ActivityPrivacyShareMyActivitySetting)
 import intl2 from "intl" /* 1114 */;
 import _modDef3170 from "module_3170" /* 3170 */;
 import UserSettings from "UserSettings" /* 5127 */;
 import SettingsConstants from "SettingsConstants" /* 8558 */;
-import SettingBuilders from "SettingBuilders" /* 12146 */;
+import SettingBuilders from "SettingBuilders" /* 12148 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

@@ -1,18 +1,18 @@
-// Module ID: 18794
-// Function ID: 18795
+// Module ID: 18797
+// Function ID: 18798
 // Name: GameClaimCoachmark
-// Dependencies: [5, 19, 17, 1071, 5148, 21, 575, 18795, 5865, 5846, 5299, 18796, 15239, 1114, 6926, 6933, 7008, 5827, 5841, 12807, 9689, 9693, 2]
+// Dependencies: [5, 19, 17, 1071, 5146, 21, 575, 18798, 5865, 5846, 5299, 18799, 15242, 1114, 6926, 6933, 7008, 5827, 5841, 12808, 9689, 9693, 2]
 // Exports: getScaledGameClaimNoticeHeight
 
-// Module 18794 (GameClaimCoachmark)
+// Module 18797 (GameClaimCoachmark)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5148 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5146 */;
 import ButtonConstants from "ButtonConstants" /* 5846 */;
 import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5865 */;
-import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15239 */;
-import GameClaimCardStack from "GameClaimCardStack" /* 18795 */;
-import UnclaimedGamesActionCreators from "UnclaimedGamesActionCreators" /* 18796 */;
+import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15242 */;
+import GameClaimCardStack from "GameClaimCardStack" /* 18798 */;
+import UnclaimedGamesActionCreators from "UnclaimedGamesActionCreators" /* 18799 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
@@ -39,8 +39,8 @@ const components_Button_Button = tmp2(5841);
 const Card_Card = tmp2(6926);
 const Pressables = tmp2(6933);
 const XSmallIcon = tmp2(7008);
-const LinkExternalSmallIcon = tmp2(12807);
-const GameClaimCardStackDefault = tmp5(18795);
+const LinkExternalSmallIcon = tmp2(12808);
+const GameClaimCardStackDefault = tmp5(18798);
 const View = react_native.View;
 ({ GuildFeatures: hasOwnProperty, RelativeMarketingURLs: metroRequire } = Constants);
 const ContentDismissActionType = DismissibleContentConstants.ContentDismissActionType;
@@ -135,7 +135,7 @@ const memoResult = react.memo(function GameClaimCoachmark(arg0) {
               const obj3 = { value, done: true };
               return obj3;
             } else {
-              return { value: "JSON", done: "+95" };
+              return { value: "JSON", done: null };
             }
           } else {
             try {
@@ -165,7 +165,7 @@ const memoResult = react.memo(function GameClaimCoachmark(arg0) {
                 return obj;
               } else {
                 c0 = 3;
-                return { value: "JSON", done: "+95" };
+                return { value: "JSON", done: null };
               }
             } catch (tmp11) {
               c0 = 3;

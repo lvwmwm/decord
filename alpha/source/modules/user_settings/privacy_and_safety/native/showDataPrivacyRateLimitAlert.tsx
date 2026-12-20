@@ -1,10 +1,10 @@
-// Module ID: 17236
-// Function ID: 17237
+// Module ID: 17239
+// Function ID: 17240
 // Name: showDataPrivacyRateLimitAlert
 // Dependencies: [5734, 1114, 2]
 // Exports: showDataPrivacyRateLimitAlert
 
-// Module 17236 (showDataPrivacyRateLimitAlert)
+// Module 17239 (showDataPrivacyRateLimitAlert)
 import intl3 from "intl" /* 1114 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5734 */;
 import size from "module_2" /* 2 */;

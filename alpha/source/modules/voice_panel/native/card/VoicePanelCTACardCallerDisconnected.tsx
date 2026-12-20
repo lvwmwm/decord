@@ -1,9 +1,9 @@
-// Module ID: 20379
-// Function ID: 20380
+// Module ID: 20381
+// Function ID: 20382
 // Name: VoicePanelCTACardCallerDisconnected
 // Dependencies: [32, 19, 502, 5151, 1391, 21, 5299, 575, 11953, 504, 5923, 6778, 6023, 5827, 1114, 2]
 
-// Module 20379 (VoicePanelCTACardCallerDisconnected)
+// Module 20381 (VoicePanelCTACardCallerDisconnected)
 import nativeDefault from "native" /* 575 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 5923 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
@@ -43,7 +43,7 @@ const memoResult = react.memo(function VoicePanelCTACardCallerDisconnected() {
   let tmp9;
   let tmpResult11;
   let tmpResult9;
-  const f123101 = () => {
+  const f123130 = () => {
     const user = UserStore.getUser(id);
     const user1 = UserStore.getUser(first);
     let avatarURL;
@@ -75,9 +75,9 @@ const memoResult = react.memo(function VoicePanelCTACardCallerDisconnected() {
   let items = [UserStore];
   const items1 = [channelId, id, first];
   const obj = channelId(id[9]);
-  [tmp9, tmp10, tmp11] = obj.useStateFromStoresArray(items, f123101, items1);
+  [tmp9, tmp10, tmp11] = obj.useStateFromStoresArray(items, f123130, items1);
   const obj2 = { style: tmp3.container, children: items4 };
-  _slicedToArray(obj.useStateFromStoresArray(items, f123101, items1), 3);
+  _slicedToArray(obj.useStateFromStoresArray(items, f123130, items1), 3);
   let obj3 = { style: tmp3.avatarContainer, children: items2 };
   let tmp16Result = null != tmp9;
   const tmpResult = first(id[11]);

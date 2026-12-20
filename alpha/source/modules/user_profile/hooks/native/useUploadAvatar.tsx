@@ -1,10 +1,10 @@
-// Module ID: 16892
-// Function ID: 16893
+// Module ID: 16895
+// Function ID: 16896
 // Name: useUploadAvatar
-// Dependencies: [5, 19, 1391, 1071, 1393, 563, 10074, 5736, 6648, 2182, 15598, 8798, 8796, 8793, 8795, 2]
+// Dependencies: [5, 19, 1391, 1071, 1393, 563, 10074, 5736, 6648, 2182, 15601, 8798, 8796, 8793, 8795, 2]
 // Exports: default
 
-// Module 16892 (useUploadAvatar)
+// Module 16895 (useUploadAvatar)
 import react from "react" /* 19 */;
 import PremiumConstants from "PremiumConstants" /* 1393 */;
 import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10074 */;
@@ -70,7 +70,7 @@ export default function useUploadAvatar(guildId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -142,7 +142,7 @@ export default function useUploadAvatar(guildId) {
             }
           }
           c3 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp38) {
         c3 = 3;

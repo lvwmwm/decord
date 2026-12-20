@@ -1,10 +1,10 @@
-// Module ID: 20859
-// Function ID: 20860
+// Module ID: 20861
+// Function ID: 20862
 // Name: useLoadGuildStickerWithCreator
 // Dependencies: [5, 32, 19, 1391, 6227, 504, 11500, 2]
 // Exports: default
 
-// Module 20859 (useLoadGuildStickerWithCreator)
+// Module 20861 (useLoadGuildStickerWithCreator)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -45,7 +45,7 @@ export default function useLoadGuildStickersWithCreator(arg0) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else {
           let c3;
@@ -87,7 +87,7 @@ export default function useLoadGuildStickersWithCreator(arg0) {
                 c3 = 0;
               }
               c4 = 3;
-              return { value: "JSON", done: "+95" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp16) {
             let closure_2 = tmp16;

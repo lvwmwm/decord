@@ -1,10 +1,10 @@
-// Module ID: 15680
-// Function ID: 15681
+// Module ID: 15683
+// Function ID: 15684
 // Name: ShareScreen
-// Dependencies: [5, 32, 19, 17, 13671, 15681, 5154, 5151, 5231, 1391, 1071, 9103, 9104, 21, 5299, 575, 1114, 15682, 15684, 11791, 12, 504, 15685, 15686, 9105, 15687, 15683, 1259, 9127, 5867, 1382, 9091, 10068, 15006, 2127, 5749, 15688, 6959, 9165, 6933, 15689, 1189, 1633, 14121, 7476, 15692, 2]
+// Dependencies: [5, 32, 19, 17, 13672, 15684, 5154, 5151, 5231, 1391, 1071, 9103, 9104, 21, 5299, 575, 1114, 15685, 15687, 11791, 12, 504, 15688, 15689, 9105, 15690, 15686, 1259, 9127, 5867, 1382, 9091, 10068, 15009, 2127, 5749, 15691, 6959, 9165, 6933, 15692, 1189, 1633, 14122, 7476, 15695, 2]
 // Exports: default
 
-// Module 15680 (ShareScreen)
+// Module 15683 (ShareScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1114 */;
@@ -12,14 +12,14 @@ import native from "native" /* 1189 */;
 import Pressables from "Pressables" /* 6933 */;
 import ForwardConstants from "ForwardConstants" /* 9103 */;
 import UserRowConstants from "UserRowConstants" /* 9104 */;
-import EditableShareAttachmentsDefault from "EditableShareAttachments" /* 15682 */;
-import ShareAttachmentsDefault from "ShareAttachments" /* 15684 */;
-import ShareEmbedDefault from "ShareEmbed" /* 15688 */;
+import EditableShareAttachmentsDefault from "EditableShareAttachments" /* 15685 */;
+import ShareAttachmentsDefault from "ShareAttachments" /* 15687 */;
+import ShareEmbedDefault from "ShareEmbed" /* 15691 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import MultiAccountStore from "MultiAccountStore" /* 13671 */;
-import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15681 */;
+import MultiAccountStore from "MultiAccountStore" /* 13672 */;
+import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15684 */;
 import ChannelRecord from "ChannelRecord" /* 5154 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import PermissionStore from "PermissionStore" /* 5231 */;
@@ -260,7 +260,7 @@ function ShareScreenContent(appEntryKey) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -369,7 +369,7 @@ function ShareScreenContent(appEntryKey) {
                                   } else if (arg0 === 2) {
                                     return { value, done: true };
                                   } else {
-                                    return { value: "JSON", done: "+95" };
+                                    return { value: "JSON", done: null };
                                   }
                                 } else {
                                   try {
@@ -503,7 +503,7 @@ function ShareScreenContent(appEntryKey) {
                 closure_129_12(false);
                 closure_129_13.current = false;
                 initialSelectedDestinations = 3;
-                return { value: "JSON", done: "+95" };
+                return { value: "JSON", done: null };
               }
             }
             closure_9 = initialSelectedDestinations.lazy(() => closure_1_0(paths[34])(paths[33], paths.paths));
@@ -545,7 +545,7 @@ function ShareScreenContent(appEntryKey) {
           return obj20;
         }
         initialSelectedDestinations = 3;
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       } catch (tmp102) {
         paths = tmp102;
         if (0 === c3) {
@@ -612,7 +612,7 @@ function ShareScreenContent(appEntryKey) {
         const PressableOpacity = Pressables.PressableOpacity;
         intl = intl6.intl;
         const merged = Object.assign(arg0);
-        obj2 = { user: stateFromStores, size: native.AvatarSizes.XSMALL, guildId: "t" };
+        obj2 = { user: stateFromStores, size: native.AvatarSizes.XSMALL, guildId: "apply" };
         Avatar = native.Avatar;
         return closure_19(PressableOpacity, obj);
       };

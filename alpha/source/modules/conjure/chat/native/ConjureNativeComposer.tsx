@@ -1,10 +1,10 @@
-// Module ID: 19691
-// Function ID: 19692
+// Module ID: 19693
+// Function ID: 19694
 // Name: ConjureNativeComposer
-// Dependencies: [5, 32, 19, 17, 5300, 7946, 19497, 11751, 21, 575, 5299, 1114, 4434, 5818, 11750, 8171, 19692, 15428, 19693, 1382, 13311, 12761, 19495, 11105, 7475, 11022, 19457, 19694, 10983, 11024, 504, 19654, 11300, 13804, 10723, 11301, 12754, 11892, 5736, 11150, 13524, 19475, 17403, 12091, 13531, 10131, 10153, 13538, 5332, 19695, 5827, 2]
+// Dependencies: [5, 32, 19, 17, 5300, 7946, 19499, 11751, 21, 575, 5299, 1114, 4434, 5818, 11750, 8171, 19694, 15431, 19695, 1382, 13312, 12762, 19497, 11105, 7475, 11022, 19459, 19696, 10983, 11024, 504, 19656, 11300, 13805, 10723, 11301, 12755, 11892, 5736, 11150, 13525, 19477, 17406, 12093, 13532, 10131, 10153, 13539, 5332, 19697, 5827, 2]
 // Exports: default
 
-// Module 19691 (ConjureNativeComposer)
+// Module 19693 (ConjureNativeComposer)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
@@ -19,27 +19,27 @@ import ConjureModelSettingsSheet from "ConjureModelSettingsSheet" /* 11150 */;
 import ImageCarousel from "ImageCarousel" /* 11750 */;
 import ImageCarouselConstants from "ImageCarouselConstants" /* 11751 */;
 import ChatArrowRightIcon from "ChatArrowRightIcon" /* 11892 */;
-import ArrowLargeUpIcon from "ArrowLargeUpIcon" /* 12091 */;
-import FileUpIcon from "FileUpIcon" /* 12754 */;
-import ChatInputParser from "ChatInputParser" /* 12761 */;
-import ChatInputNativeCommandsDefault from "ChatInputNativeCommands" /* 13311 */;
-import ChatInputActionButtonDefault from "ChatInputActionButton" /* 13524 */;
-import ChatInputActionButtonTransitionItemDefault from "ChatInputActionButtonTransitionItem" /* 13531 */;
-import ImagesIcon from "ImagesIcon" /* 13804 */;
-import FiltersHorizontalIcon from "FiltersHorizontalIcon" /* 17403 */;
-import conjureMentions from "conjureMentions" /* 19457 */;
-import StopIcon from "StopIcon" /* 19475 */;
-import conjureAttachmentDrafts from "conjureAttachmentDrafts" /* 19495 */;
-import conjurePickedFiles from "conjurePickedFiles" /* 19654 */;
-import conjureComposerPills from "conjureComposerPills" /* 19692 */;
-import ConjureChatActionCreators from "ConjureChatActionCreators" /* 19693 */;
+import ArrowLargeUpIcon from "ArrowLargeUpIcon" /* 12093 */;
+import FileUpIcon from "FileUpIcon" /* 12755 */;
+import ChatInputParser from "ChatInputParser" /* 12762 */;
+import ChatInputNativeCommandsDefault from "ChatInputNativeCommands" /* 13312 */;
+import ChatInputActionButtonDefault from "ChatInputActionButton" /* 13525 */;
+import ChatInputActionButtonTransitionItemDefault from "ChatInputActionButtonTransitionItem" /* 13532 */;
+import ImagesIcon from "ImagesIcon" /* 13805 */;
+import FiltersHorizontalIcon from "FiltersHorizontalIcon" /* 17406 */;
+import conjureMentions from "conjureMentions" /* 19459 */;
+import StopIcon from "StopIcon" /* 19477 */;
+import conjureAttachmentDrafts from "conjureAttachmentDrafts" /* 19497 */;
+import conjurePickedFiles from "conjurePickedFiles" /* 19656 */;
+import conjureComposerPills from "conjureComposerPills" /* 19694 */;
+import ConjureChatActionCreators from "ConjureChatActionCreators" /* 19695 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5300 */;
 import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7946 */;
-import ConjureComposerDraftStore from "ConjureComposerDraftStore" /* 19497 */;
+import ConjureComposerDraftStore from "ConjureComposerDraftStore" /* 19499 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
@@ -702,7 +702,7 @@ export default function ConjureNativeComposer(projectId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -733,7 +733,7 @@ export default function ConjureNativeComposer(projectId) {
         } else {
           projectId(value);
           onSend = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp9) {
         onSend = 3;
@@ -774,7 +774,7 @@ export default function ConjureNativeComposer(projectId) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -823,7 +823,7 @@ export default function ConjureNativeComposer(projectId) {
               }));
             }
             c4 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp16) {
           c4 = 3;
@@ -950,7 +950,7 @@ export default function ConjureNativeComposer(projectId) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -1001,7 +1001,7 @@ export default function ConjureNativeComposer(projectId) {
               closure_1_47();
             }
             c2 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           } catch (tmp16) {
             c2 = 3;
             throw tmp16;

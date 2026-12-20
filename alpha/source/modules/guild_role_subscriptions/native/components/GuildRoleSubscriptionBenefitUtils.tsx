@@ -1,10 +1,10 @@
-// Module ID: 17728
-// Function ID: 17729
+// Module ID: 17731
+// Function ID: 17732
 // Name: GuildRoleSubscriptionBenefitUtils
 // Dependencies: [19, 21, 5245, 6822, 6872, 2]
 // Exports: getBenefitEmojiId, getChannelIconComponentOrDefault, renderChannelIcon
 
-// Module 17728 (GuildRoleSubscriptionBenefitUtils)
+// Module 17731 (GuildRoleSubscriptionBenefitUtils)
 import Fragment from "Fragment" /* 21 */;
 import UnicodeEmojisDefault from "UnicodeEmojis" /* 5245 */;
 import utils_ChannelUtils from "utils/ChannelUtils" /* 6822 */;

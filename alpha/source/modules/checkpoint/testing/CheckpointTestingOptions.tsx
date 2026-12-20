@@ -1,15 +1,15 @@
-// Module ID: 16271
-// Function ID: 16272
+// Module ID: 16274
+// Function ID: 16275
 // Name: CheckpointTestingOptions
-// Dependencies: [5, 16269, 12945, 3652, 12948, 16272, 1114, 16270, 2]
+// Dependencies: [5, 16272, 12946, 3652, 12949, 16275, 1114, 16273, 2]
 // Exports: getCheckpointTestingOptions
 
-// Module 16271 (CheckpointTestingOptions)
+// Module 16274 (CheckpointTestingOptions)
 import _modDef3652 from "module_3652" /* 3652 */;
-import openCheckpoint2 from "openCheckpoint" /* 12945 */;
-import CheckpointActionCreators from "CheckpointActionCreators" /* 12948 */;
-import CheckpointMitigationOverrideStore from "CheckpointMitigationOverrideStore" /* 16269 */;
-import CheckpointMockData from "CheckpointMockData" /* 16270 */;
+import openCheckpoint2 from "openCheckpoint" /* 12946 */;
+import CheckpointActionCreators from "CheckpointActionCreators" /* 12949 */;
+import CheckpointMitigationOverrideStore from "CheckpointMitigationOverrideStore" /* 16272 */;
+import CheckpointMockData from "CheckpointMockData" /* 16273 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -48,7 +48,7 @@ let closure_3 = _asyncToGenerator(async (arg0, value) => {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -88,7 +88,7 @@ let closure_3 = _asyncToGenerator(async (arg0, value) => {
           const result1 = showCheckpointTestingToast(string(t.fEptJP), "failure");
         }
         c2 = 3;
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } catch (tmp8) {
       c2 = 3;

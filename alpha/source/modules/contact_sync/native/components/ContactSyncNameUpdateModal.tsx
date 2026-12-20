@@ -1,17 +1,17 @@
-// Module ID: 17225
-// Function ID: 17226
+// Module ID: 17228
+// Function ID: 17229
 // Name: ContactSyncNameUpdateModal
-// Dependencies: [5, 32, 19, 17, 13955, 21, 5875, 5299, 575, 7010, 13957, 13961, 6018, 1114, 13975, 6952, 7436, 2]
+// Dependencies: [5, 32, 19, 17, 13956, 21, 5875, 5299, 575, 7010, 13958, 13962, 6018, 1114, 13976, 6952, 7436, 2]
 // Exports: default
 
-// Module 17225 (ContactSyncNameUpdateModal)
+// Module 17228 (ContactSyncNameUpdateModal)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5875 */;
 import NavigatorConstants from "NavigatorConstants" /* 7010 */;
 import Navigator from "Navigator" /* 7436 */;
-import ContactSyncConstants from "ContactSyncConstants" /* 13955 */;
+import ContactSyncConstants from "ContactSyncConstants" /* 13956 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -49,7 +49,7 @@ function ContactSyncNameInputScreen() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -95,7 +95,7 @@ function ContactSyncNameInputScreen() {
               c3 = 0;
             }
             c4 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp25) {
           if (0 === c3) {

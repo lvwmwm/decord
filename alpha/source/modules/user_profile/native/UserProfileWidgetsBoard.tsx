@@ -1,21 +1,21 @@
-// Module ID: 15218
-// Function ID: 15219
+// Module ID: 15221
+// Function ID: 15222
 // Name: UserProfileWidgetsBoard
-// Dependencies: [19, 17, 8863, 7928, 21, 5299, 575, 15219, 8977, 8173, 9648, 1114, 15223, 15231, 10914, 15232, 5820, 15234, 15268, 15269, 7926, 15270, 15238, 15272, 15240, 15273, 15276, 7929, 15277, 15341, 2]
+// Dependencies: [19, 17, 8863, 7928, 21, 5299, 575, 15222, 8977, 8173, 9648, 1114, 15226, 15234, 10914, 15235, 5820, 15237, 15271, 15272, 7926, 15273, 15241, 15275, 15243, 15276, 15279, 7929, 15280, 15344, 2]
 // Exports: default
 
-// Module 15218 (UserProfileWidgetsBoard)
+// Module 15221 (UserProfileWidgetsBoard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import react_native2 from "react-native" /* 5820 */;
 import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 7929 */;
 import Constants from "Constants" /* 8863 */;
 import WidgetUtils from "WidgetUtils" /* 10914 */;
-import UserProfileGameWidgetConstants from "UserProfileGameWidgetConstants" /* 15219 */;
-import openUserProfileAddGameActionSheetDefault from "openUserProfileAddGameActionSheet" /* 15223 */;
-import UserProfileGameDetailsRowDefault from "UserProfileGameDetailsRow" /* 15238 */;
-import UserProfileWidgetGameCoverDefault from "UserProfileWidgetGameCover" /* 15240 */;
-import UserProfileApplicationWidgetCardDefault from "UserProfileApplicationWidgetCard" /* 15277 */;
+import UserProfileGameWidgetConstants from "UserProfileGameWidgetConstants" /* 15222 */;
+import openUserProfileAddGameActionSheetDefault from "openUserProfileAddGameActionSheet" /* 15226 */;
+import UserProfileGameDetailsRowDefault from "UserProfileGameDetailsRow" /* 15241 */;
+import UserProfileWidgetGameCoverDefault from "UserProfileWidgetGameCover" /* 15243 */;
+import UserProfileApplicationWidgetCardDefault from "UserProfileApplicationWidgetCard" /* 15280 */;
 import react from "react" /* 19 */;
 import UserProfileWidgetConstants from "UserProfileWidgetConstants" /* 7928 */;
 import Fragment from "Fragment" /* 21 */;

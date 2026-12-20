@@ -1,10 +1,10 @@
-// Module ID: 13797
-// Function ID: 13798
+// Module ID: 13798
+// Function ID: 13799
 // Name: useGuildPowerupLevelPerks
 // Dependencies: [19, 1393, 8598, 1114, 2902, 1258, 2]
 // Exports: default
 
-// Module 13797 (useGuildPowerupLevelPerks)
+// Module 13798 (useGuildPowerupLevelPerks)
 import intl4 from "intl" /* 1114 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import PremiumConstants from "PremiumConstants" /* 1393 */;

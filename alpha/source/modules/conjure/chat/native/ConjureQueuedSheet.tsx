@@ -1,16 +1,16 @@
-// Module ID: 19683
-// Function ID: 19684
+// Module ID: 19685
+// Function ID: 19686
 // Name: ConjureQueuedSheet
-// Dependencies: [32, 19, 17, 1391, 21, 5299, 575, 19482, 504, 5736, 7776, 7719, 1114, 4434, 5827, 5841, 2]
+// Dependencies: [32, 19, 17, 1391, 21, 5299, 575, 19484, 504, 5736, 7776, 7719, 1114, 4434, 5827, 5841, 2]
 // Exports: default
 
-// Module 19683 (ConjureQueuedSheet)
+// Module 19685 (ConjureQueuedSheet)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
 import _modDef4434 from "module_4434" /* 4434 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
 import Text_Text from "Text/Text" /* 5827 */;
-import conjureQueuedMessage from "conjureQueuedMessage" /* 19482 */;
+import conjureQueuedMessage from "conjureQueuedMessage" /* 19484 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -179,7 +179,7 @@ export default function ConjureQueuedSheet(projectId) {
   let steerable;
   projectId = projectId.projectId;
   let tmp = closure_11();
-  let obj = projectId(19482);
+  let obj = projectId(19484);
   const conjureQueuedMessages = obj.useConjureQueuedMessages(projectId);
   let obj2 = projectId(504);
   const items = [UserStore];
@@ -191,7 +191,7 @@ export default function ConjureQueuedSheet(projectId) {
     }
     return id;
   });
-  const obj3 = projectId(19482);
+  const obj3 = projectId(19484);
   dependencyMap = obj3.useConjureQueuedSteerable(projectId);
   let closure_3 = tmp4;
   const items1 = [tmp4];

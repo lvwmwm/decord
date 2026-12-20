@@ -1,9 +1,9 @@
-// Module ID: 14325
-// Function ID: 14326
+// Module ID: 14326
+// Function ID: 14327
 // Name: OpenNitroTriggerPoint
 // Dependencies: [5726, 10388, 2]
 
-// Module 14325 (OpenNitroTriggerPoint)
+// Module 14326 (OpenNitroTriggerPoint)
 import ExperimentConstants from "ExperimentConstants" /* 5726 */;
 import Helpers from "Helpers" /* 10388 */;
 import size from "module_2" /* 2 */;

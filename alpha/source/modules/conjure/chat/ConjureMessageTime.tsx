@@ -1,10 +1,10 @@
-// Module ID: 19538
-// Function ID: 19539
+// Module ID: 19540
+// Function ID: 19541
 // Name: ConjureMessageTime
 // Dependencies: [5124, 2]
 // Exports: describeMessageTime
 
-// Module 19538 (ConjureMessageTime)
+// Module 19540 (ConjureMessageTime)
 import DateUtils from "DateUtils" /* 5124 */;
 import size from "module_2" /* 2 */;
 

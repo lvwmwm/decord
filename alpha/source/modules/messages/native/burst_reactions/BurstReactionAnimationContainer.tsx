@@ -1,13 +1,13 @@
-// Module ID: 20136
-// Function ID: 20137
+// Module ID: 20138
+// Function ID: 20139
 // Name: BurstReactionAnimationContainer
-// Dependencies: [32, 19, 17, 5148, 21, 5299, 575, 5257, 5738, 5739, 572, 1661, 5853, 1714, 11744, 5135, 1189, 11837, 5827, 1114, 5332, 2]
+// Dependencies: [32, 19, 17, 5146, 21, 5299, 575, 5257, 5738, 5739, 572, 1661, 5853, 1714, 11744, 5135, 1189, 11837, 5827, 1114, 5332, 2]
 // Exports: default
 
-// Module 20136 (BurstReactionAnimationContainer)
+// Module 20138 (BurstReactionAnimationContainer)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5148 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5146 */;
 import burst_reactions_BurstReactionEffectUtils from "burst_reactions/BurstReactionEffectUtils" /* 5257 */;
 import native from "native" /* 5332 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

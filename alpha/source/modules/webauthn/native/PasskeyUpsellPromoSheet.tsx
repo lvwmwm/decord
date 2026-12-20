@@ -1,16 +1,16 @@
-// Module ID: 18192
-// Function ID: 18193
+// Module ID: 18195
+// Function ID: 18196
 // Name: PasskeyUpsellPromoSheet
-// Dependencies: [19, 1071, 5148, 21, 6023, 18193, 10889, 1114, 1382, 18194, 6159, 5841, 18191, 7397, 8341, 2]
+// Dependencies: [19, 1071, 5146, 21, 6023, 18196, 10889, 1114, 1382, 18197, 6159, 5841, 18194, 7397, 8341, 2]
 // Exports: default
 
-// Module 18192 (PasskeyUpsellPromoSheet)
+// Module 18195 (PasskeyUpsellPromoSheet)
 import Constants from "Constants" /* 1071 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5148 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5146 */;
 import FastImageDefault from "FastImage" /* 6023 */;
 import NativeCeremoniesDefault from "NativeCeremonies" /* 7397 */;
-import PasskeyUpsellActionCreatorsDefault from "PasskeyUpsellActionCreators" /* 18191 */;
-import PasskeyUpsellManagerDefault from "PasskeyUpsellManager" /* 18194 */;
+import PasskeyUpsellActionCreatorsDefault from "PasskeyUpsellActionCreators" /* 18194 */;
+import PasskeyUpsellManagerDefault from "PasskeyUpsellManager" /* 18197 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

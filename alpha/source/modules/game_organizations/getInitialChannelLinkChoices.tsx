@@ -1,11 +1,11 @@
-// Module ID: 20990
-// Function ID: 20991
+// Module ID: 20992
+// Function ID: 20993
 // Name: getInitialChannelLinkChoices
-// Dependencies: [20983, 2]
+// Dependencies: [20985, 2]
 // Exports: default
 
-// Module 20990 (getInitialChannelLinkChoices)
-import GameOrganizationsConstants from "GameOrganizationsConstants" /* 20983 */;
+// Module 20992 (getInitialChannelLinkChoices)
+import GameOrganizationsConstants from "GameOrganizationsConstants" /* 20985 */;
 import size from "module_2" /* 2 */;
 
 let linkedLobby;

@@ -1,19 +1,19 @@
-// Module ID: 17651
-// Function ID: 17652
+// Module ID: 17654
+// Function ID: 17655
 // Name: QuestDockEnrolledHeader
-// Dependencies: [32, 19, 17, 17542, 21, 575, 5299, 17576, 9812, 14838, 6176, 17617, 5865, 17586, 5827, 2]
+// Dependencies: [32, 19, 17, 17545, 21, 575, 5299, 17579, 9812, 14839, 6176, 17620, 5865, 17589, 5827, 2]
 
-// Module 17651 (QuestDockEnrolledHeader)
+// Module 17654 (QuestDockEnrolledHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5865 */;
 import QuestTypes from "QuestTypes" /* 6176 */;
 import hooks_QuestHooks from "hooks/QuestHooks" /* 9812 */;
-import QuestCopyHooks from "QuestCopyHooks" /* 14838 */;
-import QuestDockConstants from "QuestDockConstants" /* 17542 */;
-import QuestDockCreativeContext from "QuestDockCreativeContext" /* 17576 */;
-import QuestProgressIndicatorDefault from "QuestProgressIndicator" /* 17586 */;
-import useQuestJoinServerBarCopy from "useQuestJoinServerBarCopy" /* 17617 */;
+import QuestCopyHooks from "QuestCopyHooks" /* 14839 */;
+import QuestDockConstants from "QuestDockConstants" /* 17545 */;
+import QuestDockCreativeContext from "QuestDockCreativeContext" /* 17579 */;
+import QuestProgressIndicatorDefault from "QuestProgressIndicator" /* 17589 */;
+import useQuestJoinServerBarCopy from "useQuestJoinServerBarCopy" /* 17620 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

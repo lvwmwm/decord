@@ -1,10 +1,10 @@
-// Module ID: 14986
-// Function ID: 14987
+// Module ID: 14989
+// Function ID: 14990
 // Name: SafetyToolsButton
-// Dependencies: [32, 19, 17, 21, 5299, 575, 12042, 12044, 1114, 12010, 5836, 12011, 12039, 8829, 14951, 11174, 2]
+// Dependencies: [32, 19, 17, 21, 5299, 575, 12042, 12044, 1114, 12010, 5836, 12011, 12039, 8829, 14952, 11174, 2]
 // Exports: SafetyToolsButton
 
-// Module 14986 (SafetyToolsButton)
+// Module 14989 (SafetyToolsButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

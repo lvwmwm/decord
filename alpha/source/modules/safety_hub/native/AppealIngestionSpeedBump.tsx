@@ -1,14 +1,14 @@
-// Module ID: 12883
-// Function ID: 12884
+// Module ID: 12884
+// Function ID: 12885
 // Name: AppealIngestionSpeedBump
-// Dependencies: [19, 17, 8139, 8113, 21, 5299, 504, 12877, 12884, 1114, 12882, 12885, 12890, 12891, 5827, 2]
+// Dependencies: [19, 17, 8139, 8113, 21, 5299, 504, 12878, 12885, 1114, 12883, 12886, 12891, 12892, 5827, 2]
 // Exports: default
 
-// Module 12883 (AppealIngestionSpeedBump)
+// Module 12884 (AppealIngestionSpeedBump)
 import react_native from "react-native" /* 17 */;
-import AppealIngestionActivitySummaryDefault from "AppealIngestionActivitySummary" /* 12885 */;
-import AppealIngestionPolicySummaryDefault from "AppealIngestionPolicySummary" /* 12890 */;
-import AppealIngestionExternalLinkDefault from "AppealIngestionExternalLink" /* 12891 */;
+import AppealIngestionActivitySummaryDefault from "AppealIngestionActivitySummary" /* 12886 */;
+import AppealIngestionPolicySummaryDefault from "AppealIngestionPolicySummary" /* 12891 */;
+import AppealIngestionExternalLinkDefault from "AppealIngestionExternalLink" /* 12892 */;
 import react from "react" /* 19 */;
 import SafetyHubStore from "SafetyHubStore" /* 8139 */;
 import SafetyHubConstants from "SafetyHubConstants" /* 8113 */;
@@ -71,7 +71,7 @@ export default function AppealIngestionSpeedBump(arg0) {
   const stringResult = intl.string(require("intl").t["C5q+pW"]);
   const intl2 = tmp2(1114).intl;
   const stringResult1 = intl2.string(require("intl").t.URt7VI);
-  const AppealIngestionModalScreen = tmp2(12882).AppealIngestionModalScreen;
+  const AppealIngestionModalScreen = tmp2(12883).AppealIngestionModalScreen;
   const items1 = [closure_7(require("AppealIngestionModal").AppealIngestionModalHeader, { headerText: stringResult, subHeaderText: stringResult1 }), ];
   let tmp9Result = flagged_content.length > 0;
   const obj4 = { style: tmp.container, children: items2 };

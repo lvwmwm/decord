@@ -1,10 +1,10 @@
-// Module ID: 12090
-// Function ID: 12091
+// Module ID: 12092
+// Function ID: 12093
 // Name: ForumPostReactions
 // Dependencies: [19, 17, 21, 5299, 575, 11866, 9197, 11332, 2]
 // Exports: ForumPostActionBarReactions, MaxForumPostReactions, MostCommonForumPostReaction
 
-// Module 12090 (ForumPostReactions)
+// Module 12092 (ForumPostReactions)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ForumHooks from "ForumHooks" /* 9197 */;

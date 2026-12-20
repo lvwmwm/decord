@@ -1,20 +1,20 @@
-// Module ID: 19079
-// Function ID: 19080
+// Module ID: 19082
+// Function ID: 19083
 // Name: VoicePanelDockSlot
-// Dependencies: [19, 17, 17540, 13698, 21, 11990, 1661, 8995, 11953, 19080, 19082, 19166, 5838, 11981, 12183, 5450, 11984, 504, 2]
+// Dependencies: [19, 17, 17543, 13699, 21, 11990, 1661, 8995, 11953, 19083, 19085, 19169, 5838, 11981, 12185, 5450, 11984, 504, 2]
 
-// Module 19079 (VoicePanelDockSlot)
+// Module 19082 (VoicePanelDockSlot)
 import _mod1661 from "module_1661" /* 1661 */;
 import useBaseAppContainerDimensionsDefault from "useBaseAppContainerDimensions" /* 5450 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11953 */;
 import MainTabsNavigatorPanelContextDefault from "MainTabsNavigatorPanelContext" /* 11984 */;
 import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 11990 */;
-import VoicePanelDockSlotStore from "VoicePanelDockSlotStore" /* 13698 */;
-import VoicePanelDockGlow from "VoicePanelDockGlow" /* 19080 */;
-import useVoicePanelDockMicLiveDefault from "useVoicePanelDockMicLive" /* 19166 */;
+import VoicePanelDockSlotStore from "VoicePanelDockSlotStore" /* 13699 */;
+import VoicePanelDockGlow from "VoicePanelDockGlow" /* 19083 */;
+import useVoicePanelDockMicLiveDefault from "useVoicePanelDockMicLive" /* 19169 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import QuestDockStore from "QuestDockStore" /* 17540 */;
+import QuestDockStore from "QuestDockStore" /* 17543 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -30,7 +30,7 @@ let tmp6;
 const _modDef1661 = tmp(1661);
 const spring_spring = tmp(5838);
 const useStateFromSharedValueDefault = tmp(8995);
-const VoicePanelDockDefault = tmp(19082);
+const VoicePanelDockDefault = tmp(19085);
 function VoicePanelDockSlotDock(micLive) {
   let dockMinimizeProgress;
   let dockTouched;
@@ -392,7 +392,7 @@ const memoResult = react.memo(function VoicePanelDockSlot(placement) {
   const obj = placement(11981);
   const isMobileRTCV2Enabled = obj.useIsMobileRTCV2Enabled("VoicePanelDockSlot");
   const tmp2 = useVoicePanelDockState();
-  const obj2 = placement(12183);
+  const obj2 = placement(12185);
   const drawerWidth = obj2.useDrawerWidth({ whileSliding: "wider" });
   let width = useBaseAppContainerDimensionsDefault().width;
   const isNavigatorPanelsBesideChannelList = react.useContext(MainTabsNavigatorPanelContextDefault).isNavigatorPanelsBesideChannelList;

@@ -1,10 +1,10 @@
-// Module ID: 13214
-// Function ID: 13215
+// Module ID: 13215
+// Function ID: 13216
 // Name: CheckpointTruncatedText
 // Dependencies: [32, 19, 17, 21, 6018, 5827, 2]
 // Exports: default
 
-// Module 13214 (CheckpointTruncatedText)
+// Module 13215 (CheckpointTruncatedText)
 import Text_Text from "Text/Text" /* 5827 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6018 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

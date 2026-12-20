@@ -1,17 +1,17 @@
-// Module ID: 18437
-// Function ID: 18438
+// Module ID: 18440
+// Function ID: 18441
 // Name: CollectiblesShopViewAllCategoryItemsHeader
-// Dependencies: [19, 17, 21, 5299, 1508, 14334, 9166, 9177, 1114, 6023, 2]
+// Dependencies: [19, 17, 21, 5299, 1508, 14335, 9166, 9177, 1114, 6023, 2]
 // Exports: default
 
-// Module 18437 (CollectiblesShopViewAllCategoryItemsHeader)
+// Module 18440 (CollectiblesShopViewAllCategoryItemsHeader)
 import react_native from "react-native" /* 17 */;
 import intl3 from "intl" /* 1114 */;
 import useNavigation from "useNavigation" /* 1508 */;
 import FastImageDefault from "FastImage" /* 6023 */;
 import HeaderShared from "HeaderShared" /* 9166 */;
 import AssetRegistryDefault from "AssetRegistry" /* 9177 */;
-import useYouBarSettingsSafeArea from "useYouBarSettingsSafeArea" /* 14334 */;
+import useYouBarSettingsSafeArea from "useYouBarSettingsSafeArea" /* 14335 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5299 */;

@@ -1,10 +1,10 @@
-// Module ID: 14745
-// Function ID: 14746
+// Module ID: 14746
+// Function ID: 14747
 // Name: GameConsoleDeviceListActionSheet
-// Dependencies: [5, 32, 19, 17, 5489, 1071, 21, 5299, 575, 7692, 5841, 1114, 14746, 6023, 5827, 14747, 504, 14736, 38, 14738, 5736, 1109, 1189, 12131, 7720, 7719, 7063, 2]
+// Dependencies: [5, 32, 19, 17, 5489, 1071, 21, 5299, 575, 7692, 5841, 1114, 14747, 6023, 5827, 14748, 504, 14737, 38, 14739, 5736, 1109, 1189, 12133, 7720, 7719, 7063, 2]
 // Exports: default
 
-// Module 14745 (GameConsoleDeviceListActionSheet)
+// Module 14746 (GameConsoleDeviceListActionSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1114 */;
@@ -12,9 +12,9 @@ import Text_Text from "Text/Text" /* 5827 */;
 import components_Button_Button from "components/Button/Button" /* 5841 */;
 import FastImageDefault from "FastImage" /* 6023 */;
 import common_SafeAreaView from "common/SafeAreaView" /* 7692 */;
-import GameConsoleActionCreators from "GameConsoleActionCreators" /* 14736 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14746 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 14747 */;
+import GameConsoleActionCreators from "GameConsoleActionCreators" /* 14737 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14747 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 14748 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -137,7 +137,7 @@ export default function GameConsoleListActionSheet(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -173,7 +173,7 @@ export default function GameConsoleListActionSheet(arg0) {
             const ComponentDispatch = tmp3(c2[21]).ComponentDispatch;
             ComponentDispatch.dispatch(constants.TOGGLE_CALL_CONTROL_DRAWER);
             c2 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp12) {
           c2 = 3;

@@ -1,10 +1,10 @@
-// Module ID: 21011
-// Function ID: 21012
+// Module ID: 21013
+// Function ID: 21014
 // Name: GameOrganizationSection
-// Dependencies: [19, 21, 5299, 5826, 575, 5827, 8173, 12264, 2]
+// Dependencies: [19, 21, 5299, 5826, 575, 5827, 8173, 12266, 2]
 // Exports: default
 
-// Module 21011 (GameOrganizationSection)
+// Module 21013 (GameOrganizationSection)
 import nativeDefault from "native" /* 575 */;
 import Stack_Stack from "Stack/Stack" /* 5826 */;
 import Text_Text from "Text/Text" /* 5827 */;
@@ -18,7 +18,7 @@ let closure_4;
 let tmp3;
 let tmp5;
 const IconButton2 = tmp3(8173);
-const AssetRegistryDefault = tmp5(12264);
+const AssetRegistryDefault = tmp5(12266);
 ({ jsx: c3, jsxs: closure_4 } = Fragment);
 let closure_5 = createStyles.createStyles({ headerText: { flex: 1 } });
 const result = size.fileFinishedImporting("modules/game_organizations/native/GameOrganizationSection.tsx");

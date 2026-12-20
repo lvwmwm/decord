@@ -1,13 +1,13 @@
 // Module ID: 10002
 // Function ID: 10003
 // Name: ChannelCallStore
-// Dependencies: [19, 5150, 10003, 5493, 5146, 9056, 560, 1266, 5871, 12, 10004, 10005, 10006, 504, 2153, 10007, 2]
+// Dependencies: [19, 5150, 10003, 5493, 5147, 9056, 560, 1266, 5871, 12, 10004, 10005, 10006, 504, 2153, 10007, 2]
 // Exports: clearFocusTimer, resetChannelCallStore, resetFocus, resetFocusTimer, setFocus, setVoiceChatDrawerState, toggleFocus, useChannelCallOrientationHandlers, useIsVoiceChatFocused
 
 // Module 10002 (ChannelCallStore)
 import react_native from "react-native" /* 1266 */;
 import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2153 */;
-import Timers from "Timers" /* 5146 */;
+import Timers from "Timers" /* 5147 */;
 import CallConstants from "CallConstants" /* 5493 */;
 import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5871 */;
 import DeviceOrientation from "DeviceOrientation" /* 9056 */;
@@ -27,7 +27,7 @@ let _require, dependencyMap, importDefault;
 let VoiceCallOverlayType;
 let VoiceChatDrawerState;
 let obj2;
-const f99922 = () => {
+const f99937 = () => {
   const obj = require("react-native");
   obj.batchUpdates(() => state.setState({ focus: false }));
 };
@@ -73,13 +73,13 @@ export function toggleFocus() {
 }
 export function resetFocusTimer() {
   timeout.stop();
-  timeout.start(5000, f99922);
+  timeout.start(5000, f99937);
 }
 export function resetFocus() {
   let state;
   if (obj3.getState().focus) {
     timeout.stop();
-    timeout.start(5000, f99922);
+    timeout.start(5000, f99937);
   } else {
     let obj = react_native;
     obj.batchUpdates(() => state.setState({ focus: true }));

@@ -1,12 +1,12 @@
-// Module ID: 20986
-// Function ID: 20987
+// Module ID: 20988
+// Function ID: 20989
 // Name: LinkGameOrganizationModalConstants
-// Dependencies: [20983, 5875, 2]
+// Dependencies: [20985, 5875, 2]
 // Exports: closeLinkGameOrganizationModal
 
-// Module 20986 (LinkGameOrganizationModalConstants)
+// Module 20988 (LinkGameOrganizationModalConstants)
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5875 */;
-import GameOrganizationsConstants from "GameOrganizationsConstants" /* 20983 */;
+import GameOrganizationsConstants from "GameOrganizationsConstants" /* 20985 */;
 import size from "module_2" /* 2 */;
 
 let LinkGameOrganizationStep;

@@ -1,8 +1,8 @@
-// Module ID: 14178
-// Function ID: 14179
+// Module ID: 14179
+// Function ID: 14180
 // Dependencies: [2]
 
-// Module 14178
+// Module 14179
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/premium/gifting/seasonal/gift_chest.png.js");

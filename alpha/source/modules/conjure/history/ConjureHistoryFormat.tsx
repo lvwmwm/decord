@@ -2,7 +2,7 @@
 // Function ID: 11110
 // Name: ConjureHistoryFormat
 // Dependencies: [6251, 5124, 1114, 4434, 2]
-// Exports: backupRow, formatAuthoredAt, formatHistoryDateTime, formatHistoryTime, groupHistoryByDay, historyDatabaseTitle, historyEnvironmentLabel, historyPreviewSha, historyRewindCopy, matchingPreviewBackup, parseTimestampMs, versionTitle, visibleBackups
+// Exports: backupRow, formatAuthoredAt, formatHistoryDateTime, formatHistoryTime, groupHistoryByDay, historyDatabaseTitle, historyEnvironmentLabel, historyPreviewSha, historyRewindCopy, matchingPreviewBackup, namedVersionTitle, parseTimestampMs, versionTitle, visibleBackups
 
 // Module 11109 (ConjureHistoryFormat)
 import intl8 from "intl" /* 1114 */;
@@ -11,6 +11,54 @@ import DateUtils from "DateUtils" /* 5124 */;
 import getTimestampString from "getTimestampString" /* 6251 */;
 import size from "module_2" /* 2 */;
 
+function formatHistoryBackupTime(parsed, nowMs) {
+  const dateFormat = DateUtils.dateFormat;
+  DateUtils;
+  const date = new Date(parsed);
+  const dateFormatResult = dateFormat(date, "LT");
+  const date1 = new Date(parsed);
+  date1.setHours(0, 0, 0, 0);
+  const time = date1.getTime();
+  const date2 = new Date(nowMs);
+  date2.setHours(0, 0, 0, 0);
+  const time1 = date2.getTime();
+  if (time === time1) {
+    const intl2 = tmp(1114).intl;
+    const _HermesInternal3 = HermesInternal;
+    return "" + intl2.string(_modDef4434.CADyoV) + ", " + dateFormatResult;
+  } else {
+    const _Date = Date;
+    const self = this;
+    const self2 = this;
+    const date3 = new Date(time1);
+    date3.setDate(date3.getDate() - 1);
+    if (time === date3.getTime()) {
+      const intl = tmp(1114).intl;
+      const _HermesInternal2 = HermesInternal;
+      return "" + intl.string(_modDef4434.mghe4b) + ", " + dateFormatResult;
+    } else {
+      const _Date2 = Date;
+      const self3 = this;
+      const self4 = this;
+      const _Date3 = Date;
+      const self5 = this;
+      const self6 = this;
+      const date4 = new Date(parsed);
+      const fullYear = date4.getFullYear();
+      const _Date4 = Date;
+      const self7 = this;
+      const self8 = this;
+      const date5 = new Date(nowMs);
+      const fullYear1 = date5.getFullYear();
+      const toLocaleDateString = new Date(parsed).toLocaleDateString;
+      const date6 = new Date(parsed);
+      const currentLocale = tmp(1114).intl.currentLocale;
+      const _HermesInternal = HermesInternal;
+      const date7 = { month: "short", day: "numeric", year: "numeric" };
+      return "" + toLocaleDateString(currentLocale, date7) + ", " + dateFormatResult;
+    }
+  }
+}
 function startOfDayMs(arg0) {
   const date = new Date(arg0);
   date.setHours(0, 0, 0, 0);
@@ -57,40 +105,7 @@ function formatHistoryDay(arg0, nowMs) {
     }
   }
 }
-function backupTitle(origin) {
-  origin = origin.origin;
-  if ("auto_deploy" === origin) {
-    let stringResult;
-    if ("stable" === origin.deployEnvironment) {
-      const intl6 = intl8.intl;
-      stringResult = intl6.string(_modDef4434["4TpI2y"]);
-    } else if ("preview" === origin.deployEnvironment) {
-      const intl5 = intl8.intl;
-      stringResult = intl5.string(_modDef4434.NdyxPu);
-    } else {
-      const intl4 = intl8.intl;
-      stringResult = intl4.string(_modDef4434["4JCH6A"]);
-    }
-    return stringResult;
-  } else if ("undo" === origin) {
-    const intl3 = intl8.intl;
-    return intl3.string(_modDef4434.VjJT5R);
-  } else {
-    const str4 = origin.label;
-    const trimmed = str4.trim();
-    if ("" !== trimmed) {
-      let formatToPlainStringResult;
-      if ("Manual restore point" !== trimmed) {
-        const intl = intl8.intl;
-        const obj = { label: trimmed };
-        formatToPlainStringResult = intl.formatToPlainString(_modDef4434["UKyQ+E"], obj);
-      }
-      return formatToPlainStringResult;
-    }
-    const intl2 = intl8.intl;
-    formatToPlainStringResult = intl2.string(_modDef4434.ObcM6b);
-  }
-}
+let c3 = "Manual restore point";
 const result = size.fileFinishedImporting("modules/conjure/history/ConjureHistoryFormat.tsx");
 
 export function parseTimestampMs(authoredAt) {
@@ -143,6 +158,7 @@ export function formatHistoryDateTime(arg0) {
   const date = new Date(arg0);
   return dateFormat(date, "LLL");
 }
+export { formatHistoryBackupTime };
 export { formatHistoryDay };
 export function groupHistoryByDay(items, getMs, nowMs) {
   let items2;
@@ -183,49 +199,70 @@ export function groupHistoryByDay(items, getMs, nowMs) {
 export function versionTitle(subject, arg1) {
   let intl3;
   let intl4;
-  let obj4;
+  let obj3;
   let obj5;
+  let obj6;
   let flag = arg1;
   if (arg1 === undefined) {
     flag = false;
   }
   const str = subject.replace(/^(Build|Turn):\s*/, "");
   const str2 = str.replace(/\s+/g, " ");
-  const trimmed = str2.trim();
+  let trimmed = str2.trim();
+  let tmp2 = null;
   if ("" !== trimmed) {
-    let obj;
+    tmp2 = null;
     if ("Deploy" !== trimmed) {
-      const obj7 = /^Restore version [0-9a-f]{7,40}$/;
-      if (!obj7.test(trimmed)) {
-        if ("Already at this version" !== trimmed) {
-          let combined = trimmed;
-          if (trimmed.length > 90) {
-            const substr = trimmed.slice(0, 89);
-            const _HermesInternal = HermesInternal;
-            combined = "" + substr.trimEnd() + "\u2026";
-          }
-          obj = { short: combined, full: trimmed };
-        }
+      const obj = /^Restore version [0-9a-f]{7,40}$/;
+      if (obj.test(trimmed)) {
+        const intl = intl8.intl;
+        trimmed = intl.string(_modDef4434.Vk8vB1);
       }
-      const intl = intl8.intl;
-      const stringResult = intl.string(_modDef4434.Vk8vB1);
-      obj = { short: stringResult, full: stringResult };
-      const obj2 = { short: stringResult, full: stringResult };
+      tmp2 = trimmed;
     }
-    let tmp8 = obj;
-    if (flag) {
-      const obj3 = { short: intl3.formatToPlainString(_modDef4434.Z4n6LX, obj4), full: intl4.formatToPlainString(_modDef4434.Z4n6LX, obj5) };
-      intl3 = intl8.intl;
-      obj4 = { title: obj.short };
-      intl4 = intl8.intl;
-      tmp8 = obj3;
-      obj5 = { title: obj.full };
-    }
-    return tmp8;
   }
-  const intl2 = intl8.intl;
-  const stringResult1 = intl2.string(_modDef4434.sFC5fT);
-  obj = { short: stringResult1, full: stringResult1 };
+  if (null == tmp2) {
+    const intl2 = intl8.intl;
+    const stringResult = intl2.string(_modDef4434.sFC5fT);
+    obj3 = { short: stringResult, full: stringResult };
+    const obj2 = { short: stringResult, full: stringResult };
+  } else {
+    let combined = tmp2;
+    if (tmp2.length > 90) {
+      const substr = tmp2.slice(0, 89);
+      const _HermesInternal = HermesInternal;
+      combined = "" + substr.trimEnd() + "\u2026";
+    }
+    obj3 = { short: combined, full: tmp2 };
+  }
+  let tmp12 = obj3;
+  if (flag) {
+    const obj4 = { short: intl3.formatToPlainString(_modDef4434.Z4n6LX, obj5), full: intl4.formatToPlainString(_modDef4434.Z4n6LX, obj6) };
+    intl3 = intl8.intl;
+    obj5 = { title: obj3.short };
+    intl4 = intl8.intl;
+    tmp12 = obj4;
+    obj6 = { title: obj3.full };
+  }
+  return tmp12;
+}
+export function namedVersionTitle(subject) {
+  const str = subject.replace(/^(Build|Turn):\s*/, "");
+  const str2 = str.replace(/\s+/g, " ");
+  let trimmed = str2.trim();
+  let tmp2 = null;
+  if ("" !== trimmed) {
+    tmp2 = null;
+    if ("Deploy" !== trimmed) {
+      const obj = /^Restore version [0-9a-f]{7,40}$/;
+      if (obj.test(trimmed)) {
+        const intl = intl8.intl;
+        trimmed = intl.string(_modDef4434.Vk8vB1);
+      }
+      tmp2 = trimmed;
+    }
+  }
+  return tmp2;
 }
 export function historyEnvironmentLabel(environment) {
   let S65Rv3;
@@ -278,26 +315,41 @@ export function visibleBackups(points, arg1) {
   }
   return { shown: substr, collapsible: points.length > 3 };
 }
-export function backupRow(createdAt, get) {
+export function backupRow(createdAt, restoreToMs, nowMs) {
   let found;
-  let tmp5;
+  let intl;
+  let intl2;
+  let intl3;
+  let obj;
+  let tmp35;
+  let tmp36;
   const parsed = Date.parse(createdAt.createdAt);
   let tmp2 = null;
   if (!Number.isNaN(parsed)) {
     tmp2 = parsed;
   }
-  let value;
-  if (null != createdAt.sourceSha) {
-    value = get.get(createdAt.sourceSha);
+  nowMs = undefined;
+  if (nowMs != null) {
+    nowMs = nowMs.nowMs;
   }
-  const obj = { title: backupTitle(createdAt), restoreToMs: tmp5, detail: found.join(" \u00B7 ") };
-  tmp5 = null;
-  if (!createdAt.expired) {
-    tmp5 = tmp2;
+  if (nowMs == null) {
+    const _Date = Date;
+    nowMs = Date.now();
+  }
+  let flag;
+  if (nowMs != null) {
+    flag = nowMs.sharedDatabase;
+  }
+  if (flag == null) {
+    flag = false;
+  }
+  let tmp4 = null;
+  if (null != tmp2) {
+    tmp4 = formatHistoryBackupTime(tmp2, nowMs);
   }
   let dateFormatResult = null;
   if (null != tmp2) {
-    const _Date = Date;
+    const _Date2 = Date;
     const self = this;
     const self2 = this;
     const dateFormat = DateUtils.dateFormat;
@@ -305,16 +357,62 @@ export function backupRow(createdAt, get) {
     const date = new Date(tmp2);
     dateFormatResult = dateFormat(date, "LLL");
   }
-  const items = [dateFormatResult, ];
-  let formatToPlainStringResult = null;
-  if (null != value) {
-    const intl = intl8.intl;
-    const obj2 = { title: value };
-    formatToPlainStringResult = intl.formatToPlainString(_modDef4434.V7YNvf, obj2);
+  const origin = createdAt.origin;
+  if ("auto_deploy" === origin) {
+    let stringResult;
+    if (!flag) {
+      const intl4 = intl8.intl;
+      stringResult = intl4.string(_modDef4434.kOm6hN);
+    } else if ("stable" === createdAt.deployEnvironment) {
+      const intl6 = intl8.intl;
+      stringResult = intl6.string(_modDef4434["4TpI2y"]);
+    } else if ("preview" === createdAt.deployEnvironment) {
+      const intl5 = intl8.intl;
+      stringResult = intl5.string(_modDef4434.NdyxPu);
+    }
+    let value;
+    if (null != createdAt.sourceSha) {
+      value = restoreToMs.get(createdAt.sourceSha);
+    }
+    if (null != value) {
+      let obj3;
+      if ("" !== value) {
+        const obj2 = { title: value, kind: tmp35 };
+        tmp35 = null;
+        if (flag) {
+          tmp35 = stringResult;
+        }
+        obj3 = obj2;
+      }
+      obj = obj3;
+    }
+    obj3 = { title: stringResult, kind: null };
+  } else if ("undo" === origin) {
+    const obj4 = { title: intl3.string(_modDef4434.VjJT5R), kind: null };
+    intl3 = intl8.intl;
+    obj = obj4;
+  } else {
+    const str5 = createdAt.label;
+    const trimmed = str5.trim();
+    if ("" !== trimmed) {
+      if (trimmed !== c3) {
+        obj = { title: trimmed, kind: intl.string(_modDef4434.wVzCFS) };
+        intl = intl8.intl;
+      }
+    }
+    const obj5 = { title: intl2.string(_modDef4434.NBvxo0), kind: null };
+    intl2 = intl8.intl;
+    obj = obj5;
   }
-  items[1] = formatToPlainStringResult;
+  const obj6 = { title: obj.title, time: tmp4, fullTime: dateFormatResult, restoreToMs: tmp36, detail: found.join(" \u00B7 ") };
+  tmp36 = null;
+  const kind = obj.kind;
+  if (!createdAt.expired) {
+    tmp36 = tmp2;
+  }
+  const items = [tmp4, kind];
   found = items.filter((item) => null != item);
-  return obj;
+  return obj6;
 }
 export function historyRewindCopy(arg0, arg1) {
   let KfgzUO;
@@ -357,7 +455,6 @@ export function historyRewindCopy(arg0, arg1) {
   }
   return obj4;
 }
-export { backupTitle };
 export function matchingPreviewBackup(sha, arg1) {
   let tmp = null;
   const iter = arg1[Symbol.iterator]();

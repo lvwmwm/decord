@@ -1,15 +1,15 @@
-// Module ID: 19665
-// Function ID: 19666
+// Module ID: 19667
+// Function ID: 19668
 // Name: ConjurePublishCtaCard
-// Dependencies: [19, 21, 19414, 5826, 5841, 10955, 19481, 5827, 2]
+// Dependencies: [19, 21, 19416, 5826, 5841, 10955, 19483, 5827, 2]
 // Exports: default
 
-// Module 19665 (ConjurePublishCtaCard)
+// Module 19667 (ConjurePublishCtaCard)
 import Stack_Stack from "Stack/Stack" /* 5826 */;
 import components_Button_Button from "components/Button/Button" /* 5841 */;
 import useConjurePublishActionDefault from "useConjurePublishAction" /* 10955 */;
-import useConjureStartPublishDefault from "useConjureStartPublish" /* 19414 */;
-import conjurePublishCard from "conjurePublishCard" /* 19481 */;
+import useConjureStartPublishDefault from "useConjureStartPublish" /* 19416 */;
+import conjurePublishCard from "conjurePublishCard" /* 19483 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

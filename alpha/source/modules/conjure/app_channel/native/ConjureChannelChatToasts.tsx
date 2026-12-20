@@ -1,16 +1,16 @@
-// Module ID: 19777
-// Function ID: 19778
+// Module ID: 19779
+// Function ID: 19780
 // Name: ConjureChannelChatToasts
-// Dependencies: [19, 17, 21, 5299, 575, 1114, 5499, 6926, 1189, 5827, 19778, 2]
+// Dependencies: [19, 17, 21, 5299, 575, 1114, 5499, 6926, 1189, 5827, 19780, 2]
 // Exports: default
 
-// Module 19777 (ConjureChannelChatToasts)
+// Module 19779 (ConjureChannelChatToasts)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import UserUtils from "UserUtils" /* 5499 */;
 import Text_Text from "Text/Text" /* 5827 */;
-import useConjureChatToastMessagesDefault from "useConjureChatToastMessages" /* 19778 */;
+import useConjureChatToastMessagesDefault from "useConjureChatToastMessages" /* 19780 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5299 */;
@@ -50,7 +50,7 @@ function ChatToast(message) {
   const callback = react.useCallback(() => onOpenChat(message), items);
   obj3 = { variant: "primary", shadow: "high", border: "subtle", style: tmp.card, onPress: callback, children: items1 };
   Card = tmp2(6926).Card;
-  const obj4 = { size: native.AvatarSizes.SMALL, user: message.author, guildId: "t" };
+  const obj4 = { size: native.AvatarSizes.SMALL, user: message.author, guildId: "apply" };
   const Avatar = tmp2(1189).Avatar;
   items1 = [hasOwnProperty(Avatar, obj4), ];
   const obj5 = { style: tmp.body, children: items2 };
