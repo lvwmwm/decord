@@ -1,26 +1,26 @@
-// Module ID: 19598
-// Function ID: 19599
+// Module ID: 19599
+// Function ID: 19600
 // Name: SearchTabsLayout
-// Dependencies: [19, 17, 8310, 13343, 13359, 9111, 1071, 21, 5244, 12, 13350, 19599, 13336, 19600, 13351, 13328, 19702, 13450, 7024, 1659, 13357, 13358, 13368, 13369, 1108, 19703, 19705, 19706, 13655, 504, 19707, 19708, 19709, 19710, 2]
+// Dependencies: [19, 17, 8310, 13344, 13360, 9111, 1071, 21, 5244, 12, 13351, 19600, 13337, 19601, 13352, 13329, 19703, 13451, 7024, 1659, 13358, 13359, 13369, 13370, 1108, 19704, 19706, 19707, 13656, 504, 19708, 19709, 19710, 19711, 2]
 // Exports: default
 
-// Module 19598 (SearchTabsLayout)
+// Module 19599 (SearchTabsLayout)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
-import SearchUtils from "SearchUtils" /* 13336 */;
-import TrackingDefault from "Tracking" /* 13350 */;
-import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 13351 */;
-import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13357 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13358 */;
-import SearchActionCreatorsDefault from "SearchActionCreators" /* 13368 */;
-import SearchTabsFetchManagerDefault from "SearchTabsFetchManager" /* 13369 */;
-import SearchTabsPageDefault from "SearchTabsPage" /* 19600 */;
+import SearchUtils from "SearchUtils" /* 13337 */;
+import TrackingDefault from "Tracking" /* 13351 */;
+import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 13352 */;
+import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13358 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13359 */;
+import SearchActionCreatorsDefault from "SearchActionCreators" /* 13369 */;
+import SearchTabsFetchManagerDefault from "SearchTabsFetchManager" /* 13370 */;
+import SearchTabsPageDefault from "SearchTabsPage" /* 19601 */;
 import react from "react" /* 19 */;
 import SearchMessageStore from "SearchMessageStore" /* 8310 */;
-import SearchQueryStore from "SearchQueryStore" /* 13343 */;
-import SearchTabsLayoutStore from "SearchTabsLayoutStore" /* 13359 */;
+import SearchQueryStore from "SearchQueryStore" /* 13344 */;
+import SearchTabsLayoutStore from "SearchTabsLayoutStore" /* 13360 */;
 import SearchConstants from "SearchConstants" /* 9111 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;
@@ -36,7 +36,7 @@ let closure_14;
 let map1;
 let metroImportAll;
 let tmp;
-const SearchPlatformUtilsDefault = tmp(13328);
+const SearchPlatformUtilsDefault = tmp(13329);
 const View = react_native.View;
 ({ MESSAGE_SEARCH_RESULT_TABS_SET: metroImportAll, SEARCH_MESSAGE_TAB_SENTINEL: c9, SearchTabs: c10 } = SearchConstants);
 const ComponentActions = Constants.ComponentActions;
@@ -324,13 +324,13 @@ export default function ConnectedSearchTabsLayout(searchContext) {
     set = new Set(candidateTabs);
     return set;
   }, items2);
-  const obj3 = searchContext(19707);
+  const obj3 = searchContext(19708);
   const autoSearchGuildChannelTab = obj3.useAutoSearchGuildChannelTab(searchContext, !memo.has(constants.GUILD_CHANNELS));
-  const obj4 = searchContext(19708);
+  const obj4 = searchContext(19709);
   const autoSearchMembersTab = obj4.useAutoSearchMembersTab(searchContext, !memo.has(constants.MEMBERS));
-  const obj5 = searchContext(19709);
+  const obj5 = searchContext(19710);
   const autoSearchPeopleTab = obj5.useAutoSearchPeopleTab(searchContext, !memo.has(constants.PEOPLE));
-  const obj6 = searchContext(19710);
+  const obj6 = searchContext(19711);
   const autoTrackSearchTabCountsViewedAnalytics = obj6.useAutoTrackSearchTabCountsViewedAnalytics({ searchContext, visibleTabCounts, visibleTabs });
   return closure_12(closure_20, { searchContext, visibleTabs, visibleTabCounts, width });
 };

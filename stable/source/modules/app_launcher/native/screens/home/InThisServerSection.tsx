@@ -1,15 +1,15 @@
-// Module ID: 13107
-// Function ID: 13108
+// Module ID: 13108
+// Function ID: 13109
 // Name: InThisServerSection
-// Dependencies: [19, 17, 21, 5244, 575, 13085, 1257, 5762, 1113, 6866, 13038, 9168, 12242, 13043, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 13086, 1257, 5762, 1113, 6866, 13039, 9168, 12243, 13044, 2]
 // Exports: default
 
-// Module 13107 (InThisServerSection)
+// Module 13108 (InThisServerSection)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import AppLauncherTypes from "AppLauncherTypes" /* 12242 */;
-import AppLauncherHomeTypes from "AppLauncherHomeTypes" /* 13085 */;
+import AppLauncherTypes from "AppLauncherTypes" /* 12243 */;
+import AppLauncherHomeTypes from "AppLauncherHomeTypes" /* 13086 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -30,7 +30,7 @@ function AppInThisServer(onAppSelected) {
   let tmp = closure_7();
   const application = appItem.application;
   let tmp2 = onAppSelected;
-  let obj = onAppSelected(13038);
+  let obj = onAppSelected(13039);
   const appLauncherIconSource = obj.getAppLauncherIconSource(application);
   let tmp6 = null;
   const obj2 = {
@@ -55,7 +55,7 @@ function AppInThisServer(onAppSelected) {
   const tmp5 = closure_6;
   if (null != appLauncherIconSource) {
     const obj3 = { iconSource: appLauncherIconSource, wrapperStyle: tmp.iconContainer, iconSize: 36 };
-    tmp6 = closure_5(application(13043), obj3);
+    tmp6 = closure_5(application(13044), obj3);
   }
   items = [tmp6, ];
   const obj4 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", lineClamp: 1, children: application.name };

@@ -1,14 +1,14 @@
-// Module ID: 20149
-// Function ID: 20150
+// Module ID: 20150
+// Function ID: 20151
 // Name: useVoicePanelCardUserStateIcons
-// Dependencies: [19, 6082, 5093, 5449, 5445, 5447, 11690, 9317, 563, 14535, 5472, 14472, 18538, 11651, 20118, 5953, 1113, 6974, 575, 2]
+// Dependencies: [19, 6082, 5093, 5449, 5445, 5447, 11690, 9317, 563, 14536, 5472, 14473, 18539, 11651, 20119, 5953, 1113, 6974, 575, 2]
 // Exports: default
 
-// Module 20149 (useVoicePanelCardUserStateIcons)
+// Module 20150 (useVoicePanelCardUserStateIcons)
 import CallConstants from "CallConstants" /* 5447 */;
 import VoiceStateIconUtils from "VoiceStateIconUtils" /* 9317 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11690 */;
-import VoicePanelFloatingCTAUtils from "VoicePanelFloatingCTAUtils" /* 20118 */;
+import VoicePanelFloatingCTAUtils from "VoicePanelFloatingCTAUtils" /* 20119 */;
 import react from "react" /* 19 */;
 import StageChannelRoleStore from "StageChannelRoleStore" /* 6082 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
@@ -20,8 +20,8 @@ const require = globalThis.__r;
 let _require, dependencyMap, importDefault;
 
 let tmp2;
-const MobileAudioOutputExperimentDefault = tmp2(14472);
-const useMuteAwareLocalVolumeDefault = tmp2(14535);
+const MobileAudioOutputExperimentDefault = tmp2(14473);
+const useMuteAwareLocalVolumeDefault = tmp2(14536);
 const ParticipantTypes = CallConstants.ParticipantTypes;
 const VoicePanelCardUserStateIconType = { STREAM_ICON: "STREAM_ICON", USER_VIDEO_ICON: "USER_VIDEO_ICON", MUTE_DEAFEN_ICON: "MUTE_DEAFEN_ICON", USER_DISCONNECTED_ICON: "DISCONNECTED_ICON", SPEAKER_MUTE_ICON: "SPEAKER_MUTE_ICON", STAGE_MODERATOR_ICON: "STAGE_MODERATOR_ICON" };
 const result = size.fileFinishedImporting("modules/voice_panel/native/hooks/useVoicePanelCardUserStateIcons.tsx");
@@ -97,7 +97,7 @@ export default function useVoicePanelCardUserStateIcons(arg0, id, guildId) {
   if (showTileVolumeIndicator) {
     showTileVolumeIndicator = arg0 === tmp6.STREAM;
   }
-  const tmp4Result9 = tmp4(18538);
+  const tmp4Result9 = tmp4(18539);
   isRTCDisconnectedUIVisible = tmp4Result9.useIsRTCDisconnectedUIVisible(tmp, id);
   const items3 = [videoIconState];
   const items4 = [tmp];

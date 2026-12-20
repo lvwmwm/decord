@@ -1,9 +1,9 @@
-// Module ID: 14685
-// Function ID: 14686
+// Module ID: 14686
+// Function ID: 14687
 // Name: GuildEventCard
 // Dependencies: [19, 17, 5449, 5872, 5099, 21, 5244, 575, 9264, 6092, 504, 9159, 6859, 8039, 9290, 2]
 
-// Module 14685 (GuildEventCard)
+// Module 14686 (GuildEventCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5099 */;

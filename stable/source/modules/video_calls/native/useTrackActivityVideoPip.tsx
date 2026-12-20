@@ -1,10 +1,10 @@
-// Module ID: 14391
-// Function ID: 14392
+// Module ID: 14392
+// Function ID: 14393
 // Name: useTrackActivityVideoPip
-// Dependencies: [19, 9945, 1071, 563, 5902, 13048, 1258, 2]
+// Dependencies: [19, 9945, 1071, 563, 5902, 13049, 1258, 2]
 // Exports: default
 
-// Module 14391 (useTrackActivityVideoPip)
+// Module 14392 (useTrackActivityVideoPip)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import react_mod from "react" /* 19 */;
@@ -29,7 +29,7 @@ export default function useTrackActivityPip(arg0) {
   const stateFromStores = obj.useStateFromStores(items, () => pipEnabledWhileFocusedOnActivityOrStream.isPipEnabledWhileFocusedOnActivityOrStream());
   const tmp2 = stateFromStores(5902)(stateFromStores);
   dependencyMap = tmp2;
-  const tmp3 = stateFromStores(13048)();
+  const tmp3 = stateFromStores(13049)();
   react = tmp3;
   const items1 = [stateFromStores, tmp2, arg0, tmp3];
   const effect = react.useEffect(() => {

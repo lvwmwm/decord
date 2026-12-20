@@ -1,19 +1,19 @@
-// Module ID: 12926
-// Function ID: 12927
+// Module ID: 12927
+// Function ID: 12928
 // Name: CheckpointFriendsStatsScreen
-// Dependencies: [32, 19, 17, 5245, 12639, 6173, 12650, 21, 575, 5244, 12882, 504, 12927, 12928, 12872, 5299, 6543, 12929, 1659, 1500, 12931, 12874, 1113, 3599, 12691, 12932, 3567, 12933, 2]
+// Dependencies: [32, 19, 17, 5245, 12640, 6173, 12651, 21, 575, 5244, 12883, 504, 12928, 12929, 12873, 5299, 6543, 12930, 1659, 1500, 12932, 12875, 1113, 3599, 12692, 12933, 3567, 12934, 2]
 // Exports: default
 
-// Module 12926 (CheckpointFriendsStatsScreen)
+// Module 12927 (CheckpointFriendsStatsScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import CheckpointConstants from "CheckpointConstants" /* 6173 */;
-import useIsCheckpointWide from "useIsCheckpointWide" /* 12882 */;
+import useIsCheckpointWide from "useIsCheckpointWide" /* 12883 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
-import CheckpointStore from "CheckpointStore" /* 12639 */;
-import CheckpointTransitionConstants from "CheckpointTransitionConstants" /* 12650 */;
+import CheckpointStore from "CheckpointStore" /* 12640 */;
+import CheckpointTransitionConstants from "CheckpointTransitionConstants" /* 12651 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;

@@ -1,15 +1,15 @@
-// Module ID: 17384
-// Function ID: 17385
+// Module ID: 17385
+// Function ID: 17386
 // Name: GuildRoleSubscriptionsSetting
-// Dependencies: [8486, 1071, 17385, 17386, 11884, 1113, 17387, 17389, 2]
+// Dependencies: [8486, 1071, 17386, 17387, 11884, 1113, 17388, 17390, 2]
 
-// Module 17384 (GuildRoleSubscriptionsSetting)
+// Module 17385 (GuildRoleSubscriptionsSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import SettingsConstants from "SettingsConstants" /* 8486 */;
-import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17385 */;
-import useUserRoleSubscriptionRelationshipDefault from "useUserRoleSubscriptionRelationship" /* 17386 */;
-import TicketIcon from "TicketIcon" /* 17387 */;
+import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17386 */;
+import useUserRoleSubscriptionRelationshipDefault from "useUserRoleSubscriptionRelationship" /* 17387 */;
+import TicketIcon from "TicketIcon" /* 17388 */;
 import SettingBuilders from "SettingBuilders" /* 11884 */;
 import size from "module_2" /* 2 */;
 

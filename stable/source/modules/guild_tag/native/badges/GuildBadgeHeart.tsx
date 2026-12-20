@@ -1,12 +1,12 @@
-// Module ID: 15407
-// Function ID: 15408
+// Module ID: 15408
+// Function ID: 15409
 // Name: GuildBadgeHeart
-// Dependencies: [19, 21, 15399, 8109, 2]
+// Dependencies: [19, 21, 15400, 8109, 2]
 // Exports: GuildBadgeHeart
 
-// Module 15407 (GuildBadgeHeart)
+// Module 15408 (GuildBadgeHeart)
 import inlineStyles from "inlineStyles" /* 8109 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 15399 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 15400 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

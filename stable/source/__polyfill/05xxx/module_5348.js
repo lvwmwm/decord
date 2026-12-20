@@ -14,13 +14,13 @@ let hasOwnProperty;
 let metroRequire;
 ({ useCallback: c3, useEffect: closure_4, useRef: hasOwnProperty, useState: metroRequire } = react);
 
-export function useRiveProperty(instance, device, f34999) {
+export function useRiveProperty(instance, device, f35000) {
   let closure_7;
   let first;
   let first1;
   let closure_0 = instance;
   let closure_1 = device;
-  let closure_2 = f34999;
+  let closure_2 = f35000;
   let tmp = hasOwnProperty(undefined);
   let c3 = tmp;
   const items = [instance, device];

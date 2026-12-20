@@ -1,7 +1,7 @@
 // Module ID: 10919
 // Function ID: 10920
 // Name: ChannelVoiceChat
-// Dependencies: [19, 17, 9925, 21, 5244, 575, 9051, 1634, 10920, 12, 9929, 6050, 10621, 10921, 9940, 5251, 11679, 6866, 1113, 1188, 11985, 13860, 2]
+// Dependencies: [19, 17, 9925, 21, 5244, 575, 9051, 1634, 10920, 12, 9929, 6050, 10621, 10921, 9940, 5251, 11679, 6866, 1113, 1188, 11986, 13861, 2]
 
 // Module 10919 (ChannelVoiceChat)
 import react_native from "react-native" /* 17 */;
@@ -132,10 +132,10 @@ const memoResult = react.memo(function ChannelVoice(channel) {
   const obj10 = { accessibilityRole: "button", onPress: openVoice, accessibilityLabel: intl.string(id(1113).t["13/7kX"]), style: tmp.chatHeaderBackIconContainer, children: closure_6(Icon, obj11) };
   const PressableOpacity = tmp7(6866).PressableOpacity;
   intl = tmp7(1113).intl;
-  obj11 = { source: guild_id(11985), size: id(1188).Icon.Sizes.MEDIUM };
+  obj11 = { source: guild_id(11986), size: id(1188).Icon.Sizes.MEDIUM };
   Icon = tmp7(1188).Icon;
   items7 = [closure_6(PressableOpacity, obj10), ];
-  const obj12 = { style: tmp.chatHeaderTitleContainer, children: closure_6(id(13860).ChannelTitle, { guildId: guild_id, channelId: id }) };
+  const obj12 = { style: tmp.chatHeaderTitleContainer, children: closure_6(id(13861).ChannelTitle, { guildId: guild_id, channelId: id }) };
   items7[1] = closure_6(View, obj12);
   items3[4] = closure_7(View, obj9);
   items2[1] = closure_7(ChannelContainer, obj5);

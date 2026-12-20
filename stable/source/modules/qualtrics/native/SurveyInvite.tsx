@@ -1,10 +1,10 @@
-// Module ID: 18789
-// Function ID: 18790
+// Module ID: 18790
+// Function ID: 18791
 // Name: SurveyInvite
-// Dependencies: [32, 5, 19, 17, 5672, 10958, 502, 5449, 8027, 11947, 2124, 18746, 1071, 21, 5244, 575, 5415, 10933, 5418, 17235, 6994, 17248, 504, 11913, 17243, 17247, 7345, 5253, 6857, 17862, 1113, 2199, 8106, 6941, 17928, 1244, 1271, 1258, 5809, 18790, 2125, 5811, 18793, 2356, 18795, 18796, 2]
+// Dependencies: [32, 5, 19, 17, 5672, 10958, 502, 5449, 8027, 11947, 2124, 18747, 1071, 21, 5244, 575, 5415, 10933, 5418, 17236, 6994, 17249, 504, 11913, 17244, 17248, 7345, 5253, 6857, 17863, 1113, 2199, 8106, 6941, 17929, 1244, 1271, 1258, 5809, 18791, 2125, 5811, 18794, 2356, 18796, 18797, 2]
 // Exports: default
 
-// Module 18789 (SurveyInvite)
+// Module 18790 (SurveyInvite)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
@@ -16,9 +16,9 @@ import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5253 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5415 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
 import Types from "Types" /* 5811 */;
-import SurveyActionCreators from "SurveyActionCreators" /* 17928 */;
-import SurveyInviteStore from "SurveyInviteStore" /* 18746 */;
-import CUJSurveyCardExperimentDefault from "CUJSurveyCardExperiment" /* 18796 */;
+import SurveyActionCreators from "SurveyActionCreators" /* 17929 */;
+import SurveyInviteStore from "SurveyInviteStore" /* 18747 */;
+import CUJSurveyCardExperimentDefault from "CUJSurveyCardExperiment" /* 18797 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
@@ -184,7 +184,7 @@ let obj = function _markSeen() {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c4;
@@ -226,7 +226,7 @@ let obj = function _markSeen() {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp16) {
         closure_3 = tmp16;
@@ -267,7 +267,7 @@ function NPSInvite(survey) {
     const pushLazy = ModalActionCreatorsDefault.pushLazy;
     ModalActionCreatorsDefault;
     obj = { surveyId: survey.id, surveyKey: survey.key, responseId };
-    const tmp2 = asyncRequire(18790, dependencyMap.paths);
+    const tmp2 = asyncRequire(18791, dependencyMap.paths);
     const obj2 = { trigger: Types.ModalOpenTrigger.USER_INTERACTION };
     return pushLazy(tmp2, obj, responseId, obj2);
   }} />;
@@ -280,7 +280,7 @@ function CUJInvite(survey) {
   dependencyMap = undefined;
   let tmp2 = dependencyMap;
   const tmp = survey;
-  obj = survey(18793);
+  obj = survey(18794);
   const cUJSurveyCardDelivery = obj.useCUJSurveyCardDelivery(survey);
   const template = cUJSurveyCardDelivery.template;
   ({ markSeen, close } = cUJSurveyCardDelivery);
@@ -295,7 +295,7 @@ function CUJInvite(survey) {
       const pushLazy = ModalActionCreatorsDefault.pushLazy;
       ModalActionCreatorsDefault;
       obj = { surveyId: survey.id, surveyKey: survey.key, template, modalKey };
-      const tmp2 = asyncRequire(18795, dependencyMap.paths);
+      const tmp2 = asyncRequire(18796, dependencyMap.paths);
       const obj2 = { trigger: Types.ModalOpenTrigger.USER_INTERACTION };
       return pushLazy(tmp2, obj, modalKey, obj2);
     }} />;

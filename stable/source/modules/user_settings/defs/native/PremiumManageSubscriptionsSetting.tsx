@@ -1,14 +1,14 @@
-// Module ID: 17068
-// Function ID: 17069
+// Module ID: 17069
+// Function ID: 17070
 // Name: PremiumManageSubscriptionsSetting
-// Dependencies: [19, 1071, 10258, 10287, 11884, 1113, 17069, 2180, 17067, 2]
+// Dependencies: [19, 1071, 10258, 10287, 11884, 1113, 17070, 2180, 17068, 2]
 
-// Module 17068 (PremiumManageSubscriptionsSetting)
+// Module 17069 (PremiumManageSubscriptionsSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import PremiumUtils from "PremiumUtils" /* 2180 */;
 import BlockedPaymentsCountryExperiment from "BlockedPaymentsCountryExperiment" /* 10258 */;
-import SubscriptionIcon from "SubscriptionIcon" /* 17069 */;
+import SubscriptionIcon from "SubscriptionIcon" /* 17070 */;
 import react from "react" /* 19 */;
 import SettingBuilders from "SettingBuilders" /* 11884 */;
 import size from "module_2" /* 2 */;

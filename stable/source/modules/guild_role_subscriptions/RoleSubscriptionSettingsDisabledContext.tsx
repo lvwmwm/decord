@@ -1,10 +1,10 @@
-// Module ID: 20944
-// Function ID: 20945
+// Module ID: 20945
+// Function ID: 20946
 // Name: RoleSubscriptionSettingsDisabledContext
-// Dependencies: [2, 20945]
+// Dependencies: [2, 20946]
 
-// Module 20944 (RoleSubscriptionSettingsDisabledContext)
-import CreatorMonetizationSettingsDisabledContext from "CreatorMonetizationSettingsDisabledContext" /* 20945 */;
+// Module 20945 (RoleSubscriptionSettingsDisabledContext)
+import CreatorMonetizationSettingsDisabledContext from "CreatorMonetizationSettingsDisabledContext" /* 20946 */;
 import size from "module_2" /* 2 */;
 
 const CreatorMonetizationSettingsDisabledContextDefault = CreatorMonetizationSettingsDisabledContext;

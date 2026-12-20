@@ -1,10 +1,10 @@
-// Module ID: 19082
-// Function ID: 19083
+// Module ID: 19083
+// Function ID: 19084
 // Name: ConjureChatScene
-// Dependencies: [5, 32, 19, 17, 1389, 2124, 7863, 7819, 5423, 7827, 5435, 21, 5244, 575, 1506, 19083, 1634, 19084, 1648, 1712, 504, 19085, 7814, 10825, 7668, 19086, 19087, 15200, 19089, 19090, 5438, 19091, 5953, 1113, 4381, 5424, 19092, 10862, 10867, 1659, 19093, 12955, 19095, 1500, 9286, 7892, 7848, 19096, 19102, 13911, 19132, 5671, 19133, 10823, 19217, 13920, 19225, 17256, 19187, 5952, 19184, 19192, 19183, 19229, 19230, 7830, 14721, 14728, 1507, 19231, 19232, 12544, 19235, 19236, 19245, 19246, 19247, 10821, 10140, 19248, 7913, 10621, 5762, 5776, 19249, 19250, 10869, 19158, 19273, 5416, 5415, 6891, 2]
+// Dependencies: [5, 32, 19, 17, 1389, 2124, 7863, 7819, 5423, 7827, 5435, 21, 5244, 575, 1506, 19084, 1634, 19085, 1648, 1712, 504, 19086, 7814, 10825, 7668, 19087, 19088, 15201, 19090, 19091, 5438, 19092, 5953, 1113, 4381, 5424, 19093, 10862, 10867, 1659, 19094, 12956, 19096, 1500, 9286, 7892, 7848, 19097, 19103, 13912, 19133, 5671, 19134, 10823, 19218, 13921, 19226, 17257, 19188, 5952, 19185, 19193, 19184, 19230, 19231, 7830, 14722, 14729, 1507, 19232, 19233, 12545, 19236, 19237, 19246, 19247, 19248, 10821, 10140, 19249, 7913, 10621, 5762, 5776, 19250, 19251, 10869, 19159, 19274, 5416, 5415, 6891, 2]
 // Exports: default
 
-// Module 19082 (ConjureChatScene)
+// Module 19083 (ConjureChatScene)
 import nativeDefault from "native" /* 575 */;
 import intl9 from "intl" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
@@ -19,15 +19,15 @@ import conjurePreviewSurface from "conjurePreviewSurface" /* 7830 */;
 import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7892 */;
 import ConjureRemixSheet from "ConjureRemixSheet" /* 10823 */;
 import ConjureRemix from "ConjureRemix" /* 10825 */;
-import openConjureShareSheetDefault from "openConjureShareSheet" /* 13920 */;
-import restartFrames from "restartFrames" /* 14728 */;
-import conjureStandaloneScenes from "conjureStandaloneScenes" /* 19090 */;
-import conjurePreviewTargets from "conjurePreviewTargets" /* 19093 */;
-import ConjureSettingsSheet from "ConjureSettingsSheet" /* 19133 */;
-import ConjureHistorySheet from "ConjureHistorySheet" /* 19183 */;
-import showConjureMoveProjectSheetDefault from "showConjureMoveProjectSheet" /* 19217 */;
-import ConjureConnectToolSheet from "ConjureConnectToolSheet" /* 19225 */;
-import ConjureChatMoreSheet from "ConjureChatMoreSheet" /* 19236 */;
+import openConjureShareSheetDefault from "openConjureShareSheet" /* 13921 */;
+import restartFrames from "restartFrames" /* 14729 */;
+import conjureStandaloneScenes from "conjureStandaloneScenes" /* 19091 */;
+import conjurePreviewTargets from "conjurePreviewTargets" /* 19094 */;
+import ConjureSettingsSheet from "ConjureSettingsSheet" /* 19134 */;
+import ConjureHistorySheet from "ConjureHistorySheet" /* 19184 */;
+import showConjureMoveProjectSheetDefault from "showConjureMoveProjectSheet" /* 19218 */;
+import ConjureConnectToolSheet from "ConjureConnectToolSheet" /* 19226 */;
+import ConjureChatMoreSheet from "ConjureChatMoreSheet" /* 19237 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -560,7 +560,7 @@ export default function ConjureChatScene(guildId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -596,7 +596,7 @@ export default function ConjureChatScene(guildId) {
             open("CONJURE_PREVIEW_BOT_INSTALL_FAILED", obj);
           }
           navigation = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp16) {
         navigation = 3;

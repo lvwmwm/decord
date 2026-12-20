@@ -1,10 +1,10 @@
-// Module ID: 18101
-// Function ID: 18102
+// Module ID: 18102
+// Function ID: 18103
 // Name: FeaturedBlock
-// Dependencies: [19, 17, 21, 575, 5244, 8751, 18102, 7667, 7694, 2]
+// Dependencies: [19, 17, 21, 575, 5244, 8751, 18103, 7667, 7694, 2]
 // Exports: default
 
-// Module 18101 (FeaturedBlock)
+// Module 18102 (FeaturedBlock)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

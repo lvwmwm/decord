@@ -1,10 +1,10 @@
-// Module ID: 18890
-// Function ID: 18891
+// Module ID: 18891
+// Function ID: 18892
 // Name: NotificationCenterActionButton
-// Dependencies: [19, 21, 8106, 7914, 5671, 18891, 2125, 1113, 2]
+// Dependencies: [19, 21, 8106, 7914, 5671, 18892, 2125, 1113, 2]
 // Exports: default
 
-// Module 18890 (NotificationCenterActionButton)
+// Module 18891 (NotificationCenterActionButton)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
 import AssetRegistryDefault from "AssetRegistry" /* 7914 */;

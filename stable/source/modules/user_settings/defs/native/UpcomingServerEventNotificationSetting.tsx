@@ -1,14 +1,14 @@
-// Module ID: 17718
-// Function ID: 17719
+// Module ID: 17719
+// Function ID: 17720
 // Name: UpcomingServerEventNotificationSetting
-// Dependencies: [8486, 17719, 11884, 1113, 5068, 17720, 2]
+// Dependencies: [8486, 17720, 11884, 1113, 5068, 17721, 2]
 
-// Module 17718 (UpcomingServerEventNotificationSetting)
+// Module 17719 (UpcomingServerEventNotificationSetting)
 import intl2 from "intl" /* 1113 */;
 import UserSettings from "UserSettings" /* 5068 */;
 import SettingsConstants from "SettingsConstants" /* 8486 */;
-import UpcomingServerEventExperiment from "UpcomingServerEventExperiment" /* 17719 */;
-import UpcomingServerEventNotificationUtils from "UpcomingServerEventNotificationUtils" /* 17720 */;
+import UpcomingServerEventExperiment from "UpcomingServerEventExperiment" /* 17720 */;
+import UpcomingServerEventNotificationUtils from "UpcomingServerEventNotificationUtils" /* 17721 */;
 import SettingBuilders from "SettingBuilders" /* 11884 */;
 import size from "module_2" /* 2 */;
 

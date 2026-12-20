@@ -1,9 +1,9 @@
-// Module ID: 13268
-// Function ID: 13269
+// Module ID: 13269
+// Function ID: 13270
 // Name: VoicePanelChatView
-// Dependencies: [19, 17, 11689, 1071, 21, 5244, 5805, 1108, 13266, 1113, 10654, 11690, 1659, 10621, 9105, 1500, 1634, 13269, 8017, 5411, 11912, 5304, 5742, 13270, 11679, 2]
+// Dependencies: [19, 17, 11689, 1071, 21, 5244, 5805, 1108, 13267, 1113, 10654, 11690, 1659, 10621, 9105, 1500, 1634, 13270, 8017, 5411, 11912, 5304, 5742, 13271, 11679, 2]
 
-// Module 13268 (VoicePanelChatView)
+// Module 13269 (VoicePanelChatView)
 import react_native from "react-native" /* 17 */;
 import intl2 from "intl" /* 1113 */;
 import _mod1659 from "module_1659" /* 1659 */;
@@ -13,7 +13,7 @@ import ThemedGradientDefault from "ThemedGradient" /* 10621 */;
 import AssetRegistryDefault from "AssetRegistry" /* 10654 */;
 import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11689 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11690 */;
-import ChatFloatingNavButtonDefault from "ChatFloatingNavButton" /* 13266 */;
+import ChatFloatingNavButtonDefault from "ChatFloatingNavButton" /* 13267 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;

@@ -1,10 +1,10 @@
-// Module ID: 17084
-// Function ID: 17085
+// Module ID: 17085
+// Function ID: 17086
 // Name: OrbWalletComponents
-// Dependencies: [19, 17, 1071, 1391, 6106, 21, 5244, 575, 8765, 5762, 17082, 7694, 17080, 1113, 2421, 14838, 5958, 17085, 10458, 6702, 17086, 8103, 5671, 9732, 6109, 5946, 2195, 9556, 5776, 14656, 13141, 9451, 2]
+// Dependencies: [19, 17, 1071, 1391, 6106, 21, 5244, 575, 8765, 5762, 17083, 7694, 17081, 1113, 2421, 14839, 5958, 17086, 10458, 6702, 17087, 8103, 5671, 9732, 6109, 5946, 2195, 9556, 5776, 14657, 13142, 9451, 2]
 // Exports: OrbBalanceHeader, OrbChallengesCard, OrbWalletFooter
 
-// Module 17084 (OrbWalletComponents)
+// Module 17085 (OrbWalletComponents)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
@@ -20,12 +20,12 @@ import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndic
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
 import NitroWheelIcon2 from "NitroWheelIcon" /* 8765 */;
 import QuestUtils from "QuestUtils" /* 9732 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13141 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 14656 */;
-import useIsPremiumSubscriber from "useIsPremiumSubscriber" /* 14838 */;
-import VirtualCurrencyAnalyticsUtil from "VirtualCurrencyAnalyticsUtil" /* 17080 */;
-import OrbWalletUtils from "OrbWalletUtils" /* 17082 */;
-import _modDef17085 from "module_17085" /* 17085 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13142 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 14657 */;
+import useIsPremiumSubscriber from "useIsPremiumSubscriber" /* 14839 */;
+import VirtualCurrencyAnalyticsUtil from "VirtualCurrencyAnalyticsUtil" /* 17081 */;
+import OrbWalletUtils from "OrbWalletUtils" /* 17083 */;
+import _modDef17086 from "module_17086" /* 17086 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
@@ -70,9 +70,9 @@ function OrbWalletNitroUpsellTag() {
   let intl;
   let openNitroCheckoutFromOrbWallet;
   let orbWalletAnalyticsPage;
-  let obj = orbWalletAnalyticsPage(17082);
+  let obj = orbWalletAnalyticsPage(17083);
   orbWalletAnalyticsPage = obj.useOrbWalletAnalyticsPage();
-  let obj2 = orbWalletAnalyticsPage(17082);
+  let obj2 = orbWalletAnalyticsPage(17083);
   openNitroCheckoutFromOrbWallet = obj2.useOpenNitroCheckoutFromOrbWallet(openNitroCheckoutFromOrbWallet(7694).ORB_WALLET_HEADER_NITRO_UPSELL_CTA);
   const items = [orbWalletAnalyticsPage, openNitroCheckoutFromOrbWallet];
   const obj3 = { text: intl.string(openNitroCheckoutFromOrbWallet(2421).JZycSO), onPress: callback };
@@ -142,7 +142,7 @@ export function OrbBalanceHeader(arg0) {
   const obj = { style: tmp.header, children: items };
   const obj2 = { style: tmp.headerAssetSlot, importantForAccessibility: "no-hide-descendants", children: authStore(tmp7, obj3) };
   obj3 = { source: obj4, style: tmp.headerAsset, resizeMode: "contain" };
-  obj4 = { uri: _modDef17085 };
+  obj4 = { uri: _modDef17086 };
   tmp7 = FastImageDefault;
   items = [authStore(hasOwnProperty, obj2), ];
   const obj5 = { style: tmp.headerContent, children: items1 };
@@ -267,7 +267,7 @@ export function OrbWalletFooter() {
   let orbWalletAnalyticsPage;
   const tmp = closure_13();
   const tmp2 = orbWalletAnalyticsPage;
-  let obj = orbWalletAnalyticsPage(17082);
+  let obj = orbWalletAnalyticsPage(17083);
   orbWalletAnalyticsPage = obj.useOrbWalletAnalyticsPage();
   let obj2 = orbWalletAnalyticsPage(9556);
   const totalRedeemed = obj2.useFetchVirtualCurrencyTotalRedeemed().totalRedeemed;

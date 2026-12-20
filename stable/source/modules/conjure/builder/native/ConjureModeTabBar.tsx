@@ -1,10 +1,10 @@
-// Module ID: 19249
-// Function ID: 19250
+// Module ID: 19250
+// Function ID: 19251
 // Name: ConjureModeTabBar
 // Dependencies: [19, 17, 21, 5244, 575, 5753, 1659, 5773, 1381, 8923, 1113, 5762, 2]
 // Exports: default
 
-// Module 19249 (ConjureModeTabBar)
+// Module 19250 (ConjureModeTabBar)
 import nativeDefault from "native" /* 575 */;
 import _modDef1659 from "module_1659" /* 1659 */;
 import useStateFromSharedValue from "useStateFromSharedValue" /* 8923 */;

@@ -1,10 +1,10 @@
-// Module ID: 12095
-// Function ID: 12096
+// Module ID: 12096
+// Function ID: 12097
 // Name: isMessagePinnable
 // Dependencies: [5176, 1071, 6627, 7775, 2]
 // Exports: default
 
-// Module 12095 (isMessagePinnable)
+// Module 12096 (isMessagePinnable)
 import isSystemMessageDefault from "isSystemMessage" /* 6627 */;
 import ThreadHooks from "ThreadHooks" /* 7775 */;
 import PermissionStore from "PermissionStore" /* 5176 */;

@@ -22,7 +22,7 @@ let obj2 = {
   channelType: "AnalyticEvents",
   numMediaItems: "t",
   hasMediaOptions: "code",
-  source: "INVITE_USER",
+  source: 1895895545,
   incrementableActions: fromEntries(values.map((item) => {
     const items = [item, 0];
     return items;

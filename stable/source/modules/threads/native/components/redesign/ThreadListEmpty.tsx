@@ -1,15 +1,15 @@
-// Module ID: 19695
-// Function ID: 19696
+// Module ID: 19696
+// Function ID: 19697
 // Name: ThreadListEmpty
-// Dependencies: [19, 17, 21, 5244, 575, 1188, 13232, 5762, 1113, 5776, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 1188, 13233, 5762, 1113, 5776, 2]
 
-// Module 19695 (ThreadListEmpty)
+// Module 19696 (ThreadListEmpty)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13232 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13233 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;

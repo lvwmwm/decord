@@ -1,21 +1,21 @@
-// Module ID: 20980
-// Function ID: 20981
+// Module ID: 20981
+// Function ID: 20982
 // Name: GuildRoleSubscriptionTierConfirmationModal
-// Dependencies: [5, 32, 19, 17, 20948, 21, 5244, 575, 20949, 20959, 20951, 1113, 6948, 5958, 5762, 20981, 2]
+// Dependencies: [5, 32, 19, 17, 20949, 21, 5244, 575, 20950, 20960, 20952, 1113, 6948, 5958, 5762, 20982, 2]
 // Exports: default
 
-// Module 20980 (GuildRoleSubscriptionTierConfirmationModal)
+// Module 20981 (GuildRoleSubscriptionTierConfirmationModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import FormStylesDefault from "FormStyles" /* 20949 */;
-import GuildRoleSubscriptionTierEditStepDefault from "GuildRoleSubscriptionTierEditStep" /* 20951 */;
-import EditStateContextProvider from "EditStateContextProvider" /* 20959 */;
+import FormStylesDefault from "FormStyles" /* 20950 */;
+import GuildRoleSubscriptionTierEditStepDefault from "GuildRoleSubscriptionTierEditStep" /* 20952 */;
+import EditStateContextProvider from "EditStateContextProvider" /* 20960 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import RoleTierEditStore from "RoleTierEditStore" /* 20948 */;
+import RoleTierEditStore from "RoleTierEditStore" /* 20949 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
@@ -79,7 +79,7 @@ export default function GuildRoleSubscriptionTierConfirmationModal(onDone) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c3;
@@ -119,7 +119,7 @@ export default function GuildRoleSubscriptionTierConfirmationModal(onDone) {
           c3 = 0;
           closure_128_1(false);
           c4 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp19) {
         closure_2 = tmp19;
@@ -162,6 +162,6 @@ export default function GuildRoleSubscriptionTierConfirmationModal(onDone) {
     items2[1] = React4(View, obj7);
     flag = tmp14(tmp17, obj3);
   }
-  items4 = [flag, metroImportAll(tmp6(20981).GuildRoleSubscriptionListingPreview, { guildId, listingId: editStateId })];
+  items4 = [flag, metroImportAll(tmp6(20982).GuildRoleSubscriptionListingPreview, { guildId, listingId: editStateId })];
   return React4(tmp15, obj2);
 };

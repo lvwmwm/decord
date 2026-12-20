@@ -1,10 +1,10 @@
-// Module ID: 18003
-// Function ID: 18004
+// Module ID: 18004
+// Function ID: 18005
 // Name: UserSettingsDesignSystemAlertModal
 // Dependencies: [5, 19, 17, 21, 5688, 5684, 5244, 5776, 2]
 // Exports: default
 
-// Module 18003 (UserSettingsDesignSystemAlertModal)
+// Module 18004 (UserSettingsDesignSystemAlertModal)
 import Fragment from "Fragment" /* 21 */;
 import useAlertStore from "useAlertStore" /* 5684 */;
 import AlertModal2 from "AlertModal" /* 5688 */;
@@ -30,7 +30,7 @@ function DemoModal() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -61,7 +61,7 @@ function DemoModal() {
           return obj;
         } else {
           c0 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp7) {
         c0 = 3;

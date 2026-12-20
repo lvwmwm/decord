@@ -1,9 +1,9 @@
-// Module ID: 17762
-// Function ID: 17763
+// Module ID: 17763
+// Function ID: 17764
 // Name: ViewDebugLogsSetting
-// Dependencies: [19, 17, 21, 5671, 7711, 5809, 10693, 7709, 7652, 1113, 17763, 17765, 5980, 17768, 1381, 10914, 17769, 11884, 15995, 5068, 2]
+// Dependencies: [19, 17, 21, 5671, 7711, 5809, 10693, 7709, 7652, 1113, 17764, 17766, 5980, 17769, 1381, 10914, 17770, 11884, 15996, 5068, 2]
 
-// Module 17762 (ViewDebugLogsSetting)
+// Module 17763 (ViewDebugLogsSetting)
 import react_native from "react-native" /* 17 */;
 import react from "react" /* 19 */;
 import intl5 from "intl" /* 1113 */;
@@ -17,11 +17,11 @@ import ActionSheet2 from "ActionSheet" /* 7709 */;
 import ActionSheetRow from "ActionSheetRow" /* 7711 */;
 import ModalStackNavigatorDefault from "ModalStackNavigator" /* 10693 */;
 import ChannelNotificationIcon from "ChannelNotificationIcon" /* 10914 */;
-import ChannelListMagnifyingGlassIcon from "ChannelListMagnifyingGlassIcon" /* 15995 */;
-import WrenchIcon from "WrenchIcon" /* 17763 */;
-import UserSettingsDebugLogsDefault from "UserSettingsDebugLogs" /* 17765 */;
-import UserSettingsStartupTimingsDefault from "UserSettingsStartupTimings" /* 17768 */;
-import UserSettingsPushNotificationLogsDefault from "UserSettingsPushNotificationLogs" /* 17769 */;
+import ChannelListMagnifyingGlassIcon from "ChannelListMagnifyingGlassIcon" /* 15996 */;
+import WrenchIcon from "WrenchIcon" /* 17764 */;
+import UserSettingsDebugLogsDefault from "UserSettingsDebugLogs" /* 17766 */;
+import UserSettingsStartupTimingsDefault from "UserSettingsStartupTimings" /* 17769 */;
+import UserSettingsPushNotificationLogsDefault from "UserSettingsPushNotificationLogs" /* 17770 */;
 import Fragment from "Fragment" /* 21 */;
 import SettingBuilders from "SettingBuilders" /* 11884 */;
 import size from "module_2" /* 2 */;

@@ -1,10 +1,10 @@
-// Module ID: 13975
-// Function ID: 13976
+// Module ID: 13976
+// Function ID: 13977
 // Name: GiftingBadgeLevelUpProgress
 // Dependencies: [19, 17, 8907, 21, 5244, 575, 10505, 10506, 5762, 1113, 2977, 2]
 // Exports: default
 
-// Module 13975 (GiftingBadgeLevelUpProgress)
+// Module 13976 (GiftingBadgeLevelUpProgress)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef2977 from "module_2977" /* 2977 */;

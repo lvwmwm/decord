@@ -71,7 +71,7 @@ let obj = function _allowConjureRemixPermissions() {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c4;
@@ -245,7 +245,7 @@ function waitForPreviewReady(arg0, aborted) {
               const obj3 = { value, done: true };
               return obj3;
             } else {
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: "+95" };
             }
           } else {
             let c2;
@@ -283,7 +283,7 @@ function waitForPreviewReady(arg0, aborted) {
                 }
                 c1();
                 c3 = 3;
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: "+95" };
               }
             } catch (tmp11) {
               if (0 === c2) {
@@ -320,7 +320,7 @@ obj = function _publishConjureCopy() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {

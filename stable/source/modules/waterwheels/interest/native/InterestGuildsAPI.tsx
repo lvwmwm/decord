@@ -1,10 +1,10 @@
-// Module ID: 20496
-// Function ID: 20497
+// Module ID: 20497
+// Function ID: 20498
 // Name: InterestGuildsAPI
-// Dependencies: [5, 1071, 20497, 1287, 1258, 2]
+// Dependencies: [5, 1071, 20498, 1287, 1258, 2]
 // Exports: createInterestGuildsResource
 
-// Module 20496 (InterestGuildsAPI)
+// Module 20497 (InterestGuildsAPI)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
@@ -37,7 +37,7 @@ export function createInterestGuildsResource() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {

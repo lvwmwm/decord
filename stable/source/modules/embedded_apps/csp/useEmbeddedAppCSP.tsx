@@ -1,10 +1,10 @@
-// Module ID: 14372
-// Function ID: 14373
+// Module ID: 14373
+// Function ID: 14374
 // Name: useEmbeddedAppCSP
 // Dependencies: [5, 7834, 504, 7836, 7835, 5438, 2]
 // Exports: default
 
-// Module 14372 (useEmbeddedAppCSP)
+// Module 14373 (useEmbeddedAppCSP)
 import EmbeddedAppFramePolicyExperiment from "EmbeddedAppFramePolicyExperiment" /* 7835 */;
 import EmbeddedAppCSPActionCreators from "EmbeddedAppCSPActionCreators" /* 7836 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -50,7 +50,7 @@ let closure_2 = _asyncToGenerator(async (arg0, value) => {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -79,7 +79,7 @@ let closure_2 = _asyncToGenerator(async (arg0, value) => {
         return obj;
       }
       c1 = 3;
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: "+95" };
     } catch (tmp8) {
       c1 = 3;
       throw tmp8;

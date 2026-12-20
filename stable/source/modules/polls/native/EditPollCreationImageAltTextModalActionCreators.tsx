@@ -1,10 +1,10 @@
-// Module ID: 13221
-// Function ID: 13222
+// Module ID: 13222
+// Function ID: 13223
 // Name: EditPollCreationImageAltTextModalActionCreators
-// Dependencies: [5809, 13222, 2125, 2]
+// Dependencies: [5809, 13223, 2125, 2]
 // Exports: closeEditPollCreationImageAltTextModal, openEditPollCreationImageAltTextModal
 
-// Module 13221 (EditPollCreationImageAltTextModalActionCreators)
+// Module 13222 (EditPollCreationImageAltTextModalActionCreators)
 import asyncRequire from "asyncRequire" /* 2125 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
 import size from "module_2" /* 2 */;
@@ -14,7 +14,7 @@ const result = size.fileFinishedImporting("modules/polls/native/EditPollCreation
 
 export function openEditPollCreationImageAltTextModal(merged) {
   const obj = ModalActionCreatorsDefault;
-  obj.pushLazy(asyncRequire(13222, dependencyMap.paths), merged, c3);
+  obj.pushLazy(asyncRequire(13223, dependencyMap.paths), merged, c3);
 }
 export function closeEditPollCreationImageAltTextModal() {
   const obj = ModalActionCreatorsDefault;

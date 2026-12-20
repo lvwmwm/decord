@@ -1,9 +1,9 @@
-// Module ID: 17446
-// Function ID: 17447
+// Module ID: 17447
+// Function ID: 17448
 // Name: SettingsAppearanceScreen
-// Dependencies: [19, 5268, 1194, 1193, 17447, 8486, 1071, 21, 1506, 1381, 9089, 1113, 5801, 1265, 3961, 2195, 5771, 17448, 563, 11884, 16750, 2]
+// Dependencies: [19, 5268, 1194, 1193, 17448, 8486, 1071, 21, 1506, 1381, 9089, 1113, 5801, 1265, 3961, 2195, 5771, 17449, 563, 11884, 16751, 2]
 
-// Module 17446 (SettingsAppearanceScreen)
+// Module 17447 (SettingsAppearanceScreen)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl6 from "intl" /* 1113 */;
@@ -14,7 +14,7 @@ import react from "react" /* 19 */;
 import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5268 */;
 import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1194 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
-import FontScaleStore from "FontScaleStore" /* 17447 */;
+import FontScaleStore from "FontScaleStore" /* 17448 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -68,7 +68,7 @@ const memoResult = react.memo(function SettingsAppearanceScreen() {
     if (obj.isAndroid()) {
       if (closure_0.persistedFontScale === closure_0.fontScale) {
         if (closure_0.persistedIsClassicChatFontScaleEnabled === closure_0.isClassicChatFontScaleEnabled) {
-          nativeStackNavigation.setOptions({ headerRight: "fileFinishedImporting" });
+          nativeStackNavigation.setOptions({ headerRight: "isArray" });
         }
       }
       const setOptions = nativeStackNavigation.setOptions;
@@ -147,7 +147,7 @@ const memoResult = react.memo(function SettingsAppearanceScreen() {
     items1[7] = obj11;
     return createList(obj);
   }, []);
-  nativeStackNavigation(16750);
+  nativeStackNavigation(16751);
   return <tmp8 key={"" + theme + "-" + gradientPresetId} node={node} />;
 });
 const result = size.fileFinishedImporting("modules/user_settings/appearance/native/SettingsAppearanceScreen.tsx");

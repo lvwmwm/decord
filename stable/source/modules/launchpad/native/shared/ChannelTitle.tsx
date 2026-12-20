@@ -1,9 +1,9 @@
-// Module ID: 19630
-// Function ID: 19631
+// Module ID: 19631
+// Function ID: 19632
 // Name: ChannelTitle
-// Dependencies: [19, 6101, 21, 5244, 575, 19626, 5762, 2]
+// Dependencies: [19, 6101, 21, 5244, 575, 19627, 5762, 2]
 
-// Module 19630 (ChannelTitle)
+// Module 19631 (ChannelTitle)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import ReadStateConstants from "ReadStateConstants" /* 6101 */;

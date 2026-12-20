@@ -1,10 +1,10 @@
-// Module ID: 14952
-// Function ID: 14953
+// Module ID: 14953
+// Function ID: 14954
 // Name: QuestEmbed
-// Dependencies: [1193, 9702, 6106, 1071, 5873, 14953, 14954, 1381, 1113, 9749, 14611, 6109, 5251, 9851, 1631, 6957, 9746, 9741, 9747, 8446, 2]
+// Dependencies: [1193, 9702, 6106, 1071, 5873, 14954, 14955, 1381, 1113, 9749, 14612, 6109, 5251, 9851, 1631, 6957, 9746, 9741, 9747, 8446, 2]
 // Exports: createQuestsEmbed
 
-// Module 14952 (QuestEmbed)
+// Module 14953 (QuestEmbed)
 import Constants from "Constants" /* 1071 */;
 import intl14 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
@@ -19,9 +19,9 @@ import QuestDataUtils from "QuestDataUtils" /* 9746 */;
 import utils_QuestUtils from "utils/QuestUtils" /* 9747 */;
 import QuestTaskUtils from "QuestTaskUtils" /* 9749 */;
 import AssetUtils from "AssetUtils" /* 9851 */;
-import QuestCopyHooks from "QuestCopyHooks" /* 14611 */;
-import _modDef14953 from "module_14953" /* 14953 */;
+import QuestCopyHooks from "QuestCopyHooks" /* 14612 */;
 import _modDef14954 from "module_14954" /* 14954 */;
+import _modDef14955 from "module_14955" /* 14955 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 import QuestStore from "QuestStore" /* 9702 */;
 import QuestConstants from "QuestConstants" /* 6106 */;
@@ -33,11 +33,11 @@ let metroRequire;
 const ThemeTypes = Constants.ThemeTypes;
 const InviteTypes = Constants2.InviteTypes;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef14953 };
+let obj2 = { uri: _modDef14954 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef14953 };
+let obj3 = { uri: _modDef14954 };
 obj[2] = obj3;
-let obj4 = { uri: _modDef14954 };
+let obj4 = { uri: _modDef14955 };
 obj[3] = obj4;
 let result = size.fileFinishedImporting("modules/quests/native/QuestEmbed.native.tsx");
 

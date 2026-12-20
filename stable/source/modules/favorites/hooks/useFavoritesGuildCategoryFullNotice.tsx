@@ -1,10 +1,10 @@
-// Module ID: 18409
-// Function ID: 18410
+// Module ID: 18410
+// Function ID: 18411
 // Name: useFavoritesGuildCategoryFullNotice
 // Dependencies: [5096, 5106, 1071, 504, 10803, 5118, 1113, 3961, 2]
 // Exports: default
 
-// Module 18409 (useFavoritesGuildCategoryFullNotice)
+// Module 18410 (useFavoritesGuildCategoryFullNotice)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import _modDef3961 from "module_3961" /* 3961 */;

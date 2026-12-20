@@ -1,10 +1,10 @@
-// Module ID: 16986
-// Function ID: 16987
+// Module ID: 16987
+// Function ID: 16988
 // Name: ChangeSpendingLimitModal
-// Dependencies: [5, 19, 17, 8348, 21, 5244, 575, 8104, 5762, 1113, 2881, 5809, 16987, 5953, 5952, 8048, 8050, 6702, 12366, 5776, 6030, 5761, 6970, 6092, 6885, 12163, 2]
+// Dependencies: [5, 19, 17, 8348, 21, 5244, 575, 8104, 5762, 1113, 2881, 5809, 16988, 5953, 5952, 8048, 8050, 6702, 12367, 5776, 6030, 5761, 6970, 6092, 6885, 12164, 2]
 // Exports: default
 
-// Module 16986 (ChangeSpendingLimitModal)
+// Module 16987 (ChangeSpendingLimitModal)
 import nativeDefault from "native" /* 575 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
 import NavigatorHeader from "NavigatorHeader" /* 6885 */;
@@ -79,7 +79,7 @@ function ChangeSpendingLimitScreen(teenId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         let c2;
@@ -126,7 +126,7 @@ function ChangeSpendingLimitScreen(teenId) {
               c2 = 0;
             }
             c3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp15) {
           if (0 === c2) {
@@ -218,7 +218,7 @@ function ChangeSpendingLimitScreen(teenId) {
     const obj15 = { children: closure_8(Stack, obj2) };
     items[1] = closure_8(Stack2, obj4);
     const items4 = [tmp18(ModalContent2, obj15), ];
-    const ModalFooter2 = tmp2(12366).ModalFooter;
+    const ModalFooter2 = tmp2(12367).ModalFooter;
     const ButtonGroup = tmp2(6092).ButtonGroup;
     const Button2 = tmp2(5776).Button;
     if (tmp8) {
@@ -251,7 +251,7 @@ function ChangeSpendingLimitScreen(teenId) {
     const ModalContent = tmp2(8050).ModalContent;
     items6 = [closure_7(ModalContent, obj23), ];
     const obj25 = { children: closure_7(Button, obj26) };
-    const ModalFooter = tmp2(12366).ModalFooter;
+    const ModalFooter = tmp2(12367).ModalFooter;
     obj26 = { variant: "tertiary", text: intl.string(require("intl").t["ETE/oC"]), onPress: obj(5809).pop };
     Button = tmp2(5776).Button;
     intl = tmp2(1113).intl;
@@ -300,7 +300,7 @@ export default function ChangeSpendingLimitModal(teenId) {
     return obj;
   }, items);
   let obj = { initialRouteName: "CHANGE_SPENDING_LIMIT", screens: memo, headerBackTitle: intl.string(teenId(1113).t["13/7kX"]) };
-  const Modal = teenId(12163).Modal;
+  const Modal = teenId(12164).Modal;
   intl = teenId(1113).intl;
   return closure_7(Modal, obj);
 };

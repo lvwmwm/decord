@@ -1,9 +1,9 @@
-// Module ID: 12105
-// Function ID: 12106
+// Module ID: 12106
+// Function ID: 12107
 // Name: ChannelPinsStore
 // Dependencies: [2196, 5093, 5156, 5115, 6168, 5186, 1389, 6170, 12, 6562, 504, 572, 2]
 
-// Module 12105 (ChannelPinsStore)
+// Module 12106 (ChannelPinsStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

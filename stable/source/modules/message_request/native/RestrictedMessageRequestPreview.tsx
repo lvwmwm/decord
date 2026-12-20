@@ -1,12 +1,12 @@
-// Module ID: 19898
-// Function ID: 19899
+// Module ID: 19899
+// Function ID: 19900
 // Name: RestrictedMessageRequestPreview
-// Dependencies: [32, 19, 17, 5093, 6168, 1389, 21, 5244, 575, 1634, 504, 13640, 19899, 19901, 13673, 13468, 2]
+// Dependencies: [32, 19, 17, 5093, 6168, 1389, 21, 5244, 575, 1634, 504, 13641, 19900, 19902, 13674, 13469, 2]
 // Exports: default
 
-// Module 19898 (RestrictedMessageRequestPreview)
+// Module 19899 (RestrictedMessageRequestPreview)
 import nativeDefault from "native" /* 575 */;
-import useIsEmptyMessageRequestChat from "useIsEmptyMessageRequestChat" /* 13640 */;
+import useIsEmptyMessageRequestChat from "useIsEmptyMessageRequestChat" /* 13641 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -153,17 +153,17 @@ export default function RestrictedMessageRequestPreview(channelId) {
       }
       items8[1] = scrollContentEmpty;
       const obj6 = { channel: stateFromStores, user: stateFromStores1 };
-      items9 = [closure_10(tmp2(19899), obj6), , ];
+      items9 = [closure_10(tmp2(19900), obj6), , ];
       const obj7 = { channelId };
-      items9[1] = closure_10(ref(19901), obj7);
+      items9[1] = closure_10(ref(19902), obj7);
       let tmp19Result = null;
       if (isEmpty) {
         const obj8 = { style: tmp.emptyChat };
-        tmp19Result = tmp19(tmp2(13673), obj8);
+        tmp19Result = tmp19(tmp2(13674), obj8);
       }
       items9[2] = tmp19Result;
       items10 = [closure_11(tmp16, obj5), ];
-      const obj9 = { style: items11, children: closure_10(ref(13468), obj11) };
+      const obj9 = { style: items11, children: closure_10(ref(13469), obj11) };
       items11 = [tmp.footer, ];
       items11[1] = { paddingBottom: ref(575).space.PX_8 + bottom };
       const obj10 = { paddingBottom: ref(575).space.PX_8 + bottom };

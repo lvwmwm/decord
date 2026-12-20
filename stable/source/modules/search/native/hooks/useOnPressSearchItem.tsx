@@ -1,10 +1,10 @@
-// Module ID: 19603
-// Function ID: 19604
+// Module ID: 19604
+// Function ID: 19605
 // Name: useOnPressSearchItem
-// Dependencies: [5, 19, 8440, 5093, 13343, 9111, 19604, 9110, 1071, 5100, 13328, 13358, 1382, 5952, 1113, 7980, 5950, 1506, 13450, 19605, 13331, 11991, 12000, 1108, 5933, 8915, 8017, 5802, 9129, 2125, 5904, 15151, 6738, 6784, 6685, 1099, 13350, 2]
+// Dependencies: [5, 19, 8440, 5093, 13344, 9111, 19605, 9110, 1071, 5100, 13329, 13359, 1382, 5952, 1113, 7980, 5950, 1506, 13451, 19606, 13332, 11992, 12001, 1108, 5933, 8915, 8017, 5802, 9129, 2125, 5904, 15152, 6738, 6784, 6685, 1099, 13351, 2]
 // Exports: useOnPressConversationCitation, useOnPressDMItem, useOnPressGroupDMItem, useOnPressGuildTextChannel, useOnPressGuildVoiceChannel, useOnPressMediaItem, useOnPressMessageItem, useOnPressSearchHistoryText, useOnPressSearchLink
 
-// Module 19603 (useOnPressSearchItem)
+// Module 19604 (useOnPressSearchItem)
 import intl2 from "intl" /* 1113 */;
 import URLUtilsDefault from "URLUtils" /* 1382 */;
 import ChannelConstants from "ChannelConstants" /* 5100 */;
@@ -12,15 +12,15 @@ import ToastUtils from "ToastUtils" /* 5952 */;
 import MaskedLinkUtils from "MaskedLinkUtils" /* 7980 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8017 */;
 import TrackingConstants from "TrackingConstants" /* 9110 */;
-import SearchPlatformUtils from "SearchPlatformUtils" /* 13328 */;
-import TrackingDefault from "Tracking" /* 13350 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13358 */;
-import SearchNavigatorConstants from "SearchNavigatorConstants" /* 19604 */;
+import SearchPlatformUtils from "SearchPlatformUtils" /* 13329 */;
+import TrackingDefault from "Tracking" /* 13351 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13359 */;
+import SearchNavigatorConstants from "SearchNavigatorConstants" /* 19605 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import ConversationStore from "ConversationStore" /* 8440 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
-import SearchQueryStore from "SearchQueryStore" /* 13343 */;
+import SearchQueryStore from "SearchQueryStore" /* 13344 */;
 import SearchConstants from "SearchConstants" /* 9111 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -66,7 +66,7 @@ let obj = function _handleVoiceOrStageChannelConnectPress() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -96,7 +96,7 @@ let obj = function _handleVoiceOrStageChannelConnectPress() {
         } else {
           value.openGuildVoiceModal(closure_0, "Channel List");
           c3 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp11) {
         c3 = 3;
@@ -234,7 +234,7 @@ export function useOnPressConversationCitation(searchContext) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -301,7 +301,7 @@ export function useOnPressConversationCitation(searchContext) {
               }
             });
             c4 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: "+95" };
           }
         }
       } catch (tmp9) {
@@ -529,7 +529,7 @@ export function useOnPressGuildVoiceChannel(searchContext) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -574,7 +574,7 @@ export function useOnPressGuildVoiceChannel(searchContext) {
               }
             }
             c3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: "+95" };
           }
         } else if (arg0 === 1) {
           c3 = 3;

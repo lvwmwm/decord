@@ -1,14 +1,14 @@
-// Module ID: 13540
-// Function ID: 13541
+// Module ID: 13541
+// Function ID: 13542
 // Name: useGuildPowerupRollbackModalConfig
-// Dependencies: [19, 5115, 8525, 13529, 5076, 1113, 2913, 504, 13541, 8445, 13530, 2]
+// Dependencies: [19, 5115, 8525, 13530, 5076, 1113, 2913, 504, 13542, 8445, 13531, 2]
 // Exports: default
 
-// Module 13540 (useGuildPowerupRollbackModalConfig)
+// Module 13541 (useGuildPowerupRollbackModalConfig)
 import intl3 from "intl" /* 1113 */;
 import _modDef2913 from "module_2913" /* 2913 */;
 import dismissible_content from "dismissible_content" /* 5076 */;
-import getGuildPowerupFormattedDateStringDefault from "getGuildPowerupFormattedDateString" /* 13529 */;
+import getGuildPowerupFormattedDateStringDefault from "getGuildPowerupFormattedDateString" /* 13530 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5115 */;
 import GuildPowerupsStore from "GuildPowerupsStore" /* 8525 */;

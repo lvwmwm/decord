@@ -1,10 +1,10 @@
-// Module ID: 18026
-// Function ID: 18027
+// Module ID: 18027
+// Function ID: 18028
 // Name: UserSettingsDesignSystemBackdrop
 // Dependencies: [32, 19, 17, 21, 5244, 6859, 5761, 5762, 5776, 1659, 5773, 5779, 5741, 5746, 2]
 // Exports: default
 
-// Module 18026 (UserSettingsDesignSystemBackdrop)
+// Module 18027 (UserSettingsDesignSystemBackdrop)
 import _mod1659 from "module_1659" /* 1659 */;
 import Backdrop from "Backdrop" /* 5746 */;
 import Stack_Stack from "Stack/Stack" /* 5761 */;

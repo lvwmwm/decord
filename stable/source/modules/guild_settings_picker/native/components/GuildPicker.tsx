@@ -1,10 +1,10 @@
-// Module ID: 15368
-// Function ID: 15369
+// Module ID: 15369
+// Function ID: 15370
 // Name: GuildPicker
-// Dependencies: [19, 21, 15369, 15370, 6708, 5671, 9178, 2125, 1113, 2]
+// Dependencies: [19, 21, 15370, 15371, 6708, 5671, 9178, 2125, 1113, 2]
 // Exports: default
 
-// Module 15368 (GuildPicker)
+// Module 15369 (GuildPicker)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
@@ -27,10 +27,10 @@ export default function GuildPicker(isGuildIncluded) {
   dependencyMap = undefined;
   let tmp2 = dependencyMap;
   let tmp = onChange;
-  ({ options: c2, selectedGuild } = onChange(15369)({ isGuildIncluded: isGuildIncluded.isGuildIncluded, selectedGuildId: guildId }));
+  ({ options: c2, selectedGuild } = onChange(15370)({ isGuildIncluded: isGuildIncluded.isGuildIncluded, selectedGuildId: guildId }));
   let tmp4Result;
-  onChange(15369)({ isGuildIncluded: isGuildIncluded.isGuildIncluded, selectedGuildId: guildId });
-  onChange(15370);
+  onChange(15370)({ isGuildIncluded: isGuildIncluded.isGuildIncluded, selectedGuildId: guildId });
+  onChange(15371);
   if (null != selectedGuild) {
     let obj = { guild: selectedGuild, size: guildId(6708).GuildIconSizes.XSMALL };
     const tmpResult = tmp(6708);

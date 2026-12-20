@@ -1,10 +1,10 @@
-// Module ID: 13911
-// Function ID: 13912
+// Module ID: 13912
+// Function ID: 13913
 // Name: useIsConjureProjectLive
 // Dependencies: [7827, 504, 10852, 2]
 // Exports: default
 
-// Module 13911 (useIsConjureProjectLive)
+// Module 13912 (useIsConjureProjectLive)
 import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7827 */;
 import size from "module_2" /* 2 */;
 

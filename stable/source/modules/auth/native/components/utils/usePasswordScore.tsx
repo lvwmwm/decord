@@ -1,10 +1,10 @@
-// Module ID: 18256
-// Function ID: 18257
+// Module ID: 18257
+// Function ID: 18258
 // Name: usePasswordScore
-// Dependencies: [5, 32, 19, 12, 18243, 2]
+// Dependencies: [5, 32, 19, 12, 18244, 2]
 // Exports: usePasswordScore
 
-// Module 18256 (usePasswordScore)
+// Module 18257 (usePasswordScore)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -43,7 +43,7 @@ export function usePasswordScore(arg0) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         let c4;
@@ -91,7 +91,7 @@ export function usePasswordScore(arg0) {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         } catch (tmp21) {
           let closure_3 = tmp21;
           if (0 === c4) {

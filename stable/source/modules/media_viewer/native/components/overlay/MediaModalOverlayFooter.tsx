@@ -1,10 +1,10 @@
-// Module ID: 14793
-// Function ID: 14794
+// Module ID: 14794
+// Function ID: 14795
 // Name: MediaModalOverlayFooter
-// Dependencies: [32, 19, 17, 21, 5244, 575, 1659, 11934, 5788, 1188, 14794, 7024, 1712, 7625, 7658, 14795, 14785, 2]
+// Dependencies: [32, 19, 17, 21, 5244, 575, 1659, 11934, 5788, 1188, 14795, 7024, 1712, 7625, 7658, 14796, 14786, 2]
 // Exports: MediaModalOverlayFooter
 
-// Module 14793 (MediaModalOverlayFooter)
+// Module 14794 (MediaModalOverlayFooter)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
@@ -28,7 +28,7 @@ let tmp3;
 const _mod1659 = tmp(1659);
 let View = react_native.View;
 ({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
-let obj = { drawerContainer: { overflow: "hidden", backgroundColor: "catch" }, drawerHeaderTab: obj2, drawerHeader: { backgroundColor: "fileFinishedImporting" }, messagePreviewContainer: { marginLeft: 6 }, thumbnailsContainer: { paddingTop: 8 } };
+let obj = { drawerContainer: { overflow: "hidden", backgroundColor: "backgroundColor" }, drawerHeaderTab: obj2, drawerHeader: { backgroundColor: "isArray" }, messagePreviewContainer: { marginLeft: 6 }, thumbnailsContainer: { paddingTop: 8 } };
 obj2 = { width: 40, backgroundColor: nativeDefault.unsafe_rawColors.PRIMARY_600 };
 let closure_8 = createStyles.createStyles(obj);
 let c9 = -1;

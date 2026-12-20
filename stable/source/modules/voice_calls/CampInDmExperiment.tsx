@@ -1,10 +1,10 @@
-// Module ID: 20350
-// Function ID: 20351
+// Module ID: 20351
+// Function ID: 20352
 // Name: CampInDmExperiment
 // Dependencies: [1453, 2]
 // Exports: shouldDisableCallIdleDisconnect
 
-// Module 20350 (CampInDmExperiment)
+// Module 20351 (CampInDmExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

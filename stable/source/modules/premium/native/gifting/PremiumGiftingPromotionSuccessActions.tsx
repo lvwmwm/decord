@@ -1,10 +1,10 @@
-// Module ID: 14009
-// Function ID: 14010
+// Module ID: 14010
+// Function ID: 14011
 // Name: PremiumGiftingPromotionSuccessActions
 // Dependencies: [19, 17, 21, 5244, 575, 10481, 1506, 11861, 10479, 10430, 10512, 1113, 2945, 5776, 2]
 // Exports: default
 
-// Module 14009 (PremiumGiftingPromotionSuccessActions)
+// Module 14010 (PremiumGiftingPromotionSuccessActions)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ProductPurchaseSuccessActionCreatorsDefault from "ProductPurchaseSuccessActionCreators" /* 10430 */;

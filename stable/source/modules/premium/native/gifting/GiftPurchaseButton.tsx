@@ -1,10 +1,10 @@
-// Module ID: 14267
-// Function ID: 14268
+// Module ID: 14268
+// Function ID: 14269
 // Name: GiftPurchaseButton
-// Dependencies: [5, 19, 17, 2185, 6040, 1391, 21, 5782, 5762, 504, 8621, 10262, 10131, 7667, 10496, 5670, 1113, 2180, 10478, 5777, 14268, 2]
+// Dependencies: [5, 19, 17, 2185, 6040, 1391, 21, 5782, 5762, 504, 8621, 10262, 10131, 7667, 10496, 5670, 1113, 2180, 10478, 5777, 14269, 2]
 // Exports: default
 
-// Module 14267 (GiftPurchaseButton)
+// Module 14268 (GiftPurchaseButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;

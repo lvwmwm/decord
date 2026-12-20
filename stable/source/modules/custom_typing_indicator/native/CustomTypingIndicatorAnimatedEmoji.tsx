@@ -1,10 +1,10 @@
-// Module ID: 13003
-// Function ID: 13004
+// Module ID: 13004
+// Function ID: 13005
 // Name: CustomTypingIndicatorAnimatedEmoji
-// Dependencies: [32, 19, 2124, 1071, 21, 5244, 5258, 13004, 1659, 504, 1402, 5788, 7633, 1416, 2]
+// Dependencies: [32, 19, 2124, 1071, 21, 5244, 5258, 13005, 1659, 504, 1402, 5788, 7633, 1416, 2]
 // Exports: default
 
-// Module 13003 (CustomTypingIndicatorAnimatedEmoji)
+// Module 13004 (CustomTypingIndicatorAnimatedEmoji)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import user from "user" /* 1402 */;

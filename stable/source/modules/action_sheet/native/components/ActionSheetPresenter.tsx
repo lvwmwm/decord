@@ -1,10 +1,10 @@
-// Module ID: 19933
-// Function ID: 19934
+// Module ID: 19934
+// Function ID: 19935
 // Name: components/ActionSheetPresenter
-// Dependencies: [2, 15498]
+// Dependencies: [2, 15499]
 
-// Module 19933 (components/ActionSheetPresenter)
-import ActionSheetPresenter from "ActionSheetPresenter" /* 15498 */;
+// Module 19934 (components/ActionSheetPresenter)
+import ActionSheetPresenter from "ActionSheetPresenter" /* 15499 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/action_sheet/native/components/ActionSheetPresenter.tsx");

@@ -1,9 +1,9 @@
-// Module ID: 17066
-// Function ID: 17067
+// Module ID: 17067
+// Function ID: 17068
 // Name: PremiumManagePlanSetting
-// Dependencies: [8486, 1071, 11884, 1113, 17067, 2]
+// Dependencies: [8486, 1071, 11884, 1113, 17068, 2]
 
-// Module 17066 (PremiumManagePlanSetting)
+// Module 17067 (PremiumManagePlanSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import SettingsConstants from "SettingsConstants" /* 8486 */;

@@ -1,10 +1,10 @@
-// Module ID: 20947
-// Function ID: 20948
+// Module ID: 20948
+// Function ID: 20949
 // Name: GuildRoleSubscriptionGroupDetailsModal
-// Dependencies: [32, 19, 17, 20948, 17385, 1071, 21, 5244, 575, 20949, 20944, 6948, 1113, 20950, 5762, 17397, 7455, 20951, 2]
+// Dependencies: [32, 19, 17, 20949, 17386, 1071, 21, 5244, 575, 20950, 20945, 6948, 1113, 20951, 5762, 17398, 7455, 20952, 2]
 // Exports: default
 
-// Module 20947 (GuildRoleSubscriptionGroupDetailsModal)
+// Module 20948 (GuildRoleSubscriptionGroupDetailsModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -12,15 +12,15 @@ import intl5 from "intl" /* 1113 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import TableRowGroup from "TableRowGroup" /* 6948 */;
 import TextArea2 from "TextArea" /* 7455 */;
-import FormSeparatorDefault from "FormSeparator" /* 17397 */;
-import RoleSubscriptionSettingsDisabledContext from "RoleSubscriptionSettingsDisabledContext" /* 20944 */;
-import FormStylesDefault from "FormStyles" /* 20949 */;
-import FormImagePicker from "FormImagePicker" /* 20950 */;
-import GuildRoleSubscriptionTierEditStepDefault from "GuildRoleSubscriptionTierEditStep" /* 20951 */;
+import FormSeparatorDefault from "FormSeparator" /* 17398 */;
+import RoleSubscriptionSettingsDisabledContext from "RoleSubscriptionSettingsDisabledContext" /* 20945 */;
+import FormStylesDefault from "FormStyles" /* 20950 */;
+import FormImagePicker from "FormImagePicker" /* 20951 */;
+import GuildRoleSubscriptionTierEditStepDefault from "GuildRoleSubscriptionTierEditStep" /* 20952 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import RoleTierEditStore from "RoleTierEditStore" /* 20948 */;
-import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17385 */;
+import RoleTierEditStore from "RoleTierEditStore" /* 20949 */;
+import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17386 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;

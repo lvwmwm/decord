@@ -1,10 +1,10 @@
-// Module ID: 19213
-// Function ID: 19214
+// Module ID: 19214
+// Function ID: 19215
 // Name: ConjureModelLabels
 // Dependencies: [4381, 1113, 2]
 // Exports: modelTierMessage, tierTooltip
 
-// Module 19213 (ConjureModelLabels)
+// Module 19214 (ConjureModelLabels)
 import intl2 from "intl" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import size from "module_2" /* 2 */;

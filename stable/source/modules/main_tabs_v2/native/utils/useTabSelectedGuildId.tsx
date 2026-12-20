@@ -1,10 +1,10 @@
-// Module ID: 16602
-// Function ID: 16603
+// Module ID: 16603
+// Function ID: 16604
 // Name: useTabSelectedGuildId
 // Dependencies: [5276, 6097, 563, 2]
 // Exports: default
 
-// Module 16602 (useTabSelectedGuildId)
+// Module 16603 (useTabSelectedGuildId)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
 import SortedGuildStore from "SortedGuildStore" /* 6097 */;

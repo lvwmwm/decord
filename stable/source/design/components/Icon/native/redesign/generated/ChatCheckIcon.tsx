@@ -1,14 +1,14 @@
-// Module ID: 16966
-// Function ID: 16967
+// Module ID: 16967
+// Function ID: 16968
 // Name: ChatCheckIcon
-// Dependencies: [19, 21, 575, 5957, 16967, 2]
+// Dependencies: [19, 21, 575, 5957, 16968, 2]
 // Exports: ChatCheckIcon
 
-// Module 16966 (ChatCheckIcon)
+// Module 16967 (ChatCheckIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 5957 */;
-import AssetRegistry from "AssetRegistry" /* 16967 */;
+import AssetRegistry from "AssetRegistry" /* 16968 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

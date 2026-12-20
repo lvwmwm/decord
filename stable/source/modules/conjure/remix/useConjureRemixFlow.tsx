@@ -318,7 +318,7 @@ let obj = function _preparePersonalCopyLive() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -395,7 +395,7 @@ let obj = function _preparePersonalCopyLive() {
                 const result = obj.setConjureCopyWidgetOffered(tmp.application_id, true);
               }
               c8 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: "+95" };
             }
             if (sameAccount()) {
               const obj8 = closure_133_0(closure_133_2[12]);
@@ -480,7 +480,7 @@ export default function useConjureRemixFlow(remix) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c6;
@@ -639,7 +639,7 @@ export default function useConjureRemixFlow(remix) {
                       } else if (arg0 === 2) {
                         return { value, done: true };
                       } else {
-                        return { value: "JSON", done: "JSON" };
+                        return { value: "JSON", done: "+95" };
                       }
                     } else {
                       try {
@@ -685,7 +685,7 @@ export default function useConjureRemixFlow(remix) {
                           }
                         }
                         c8 = 3;
-                        return { value: "JSON", done: "JSON" };
+                        return { value: "JSON", done: "+95" };
                       } catch (tmp24) {
                         c8 = 3;
                         throw tmp24;

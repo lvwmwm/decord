@@ -1,9 +1,9 @@
-// Module ID: 19716
-// Function ID: 19717
+// Module ID: 19717
+// Function ID: 19718
 // Name: ChannelDetailsNavigationBar
-// Dependencies: [19, 17, 5177, 5178, 5093, 6100, 9109, 10685, 1071, 9110, 21, 5244, 13375, 575, 5753, 504, 1506, 8106, 1113, 10913, 8451, 13288, 13350, 5904, 7423, 10682, 8277, 10751, 19717, 5304, 1659, 5788, 1712, 19585, 6696, 12203, 6866, 6889, 2]
+// Dependencies: [19, 17, 5177, 5178, 5093, 6100, 9109, 10685, 1071, 9110, 21, 5244, 13376, 575, 5753, 504, 1506, 8106, 1113, 10913, 8451, 13289, 13351, 5904, 7423, 10682, 8277, 10751, 19718, 5304, 1659, 5788, 1712, 19586, 6696, 12204, 6866, 6889, 2]
 
-// Module 19716 (ChannelDetailsNavigationBar)
+// Module 19717 (ChannelDetailsNavigationBar)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -15,11 +15,11 @@ import AssetRegistryDefault from "AssetRegistry" /* 7423 */;
 import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8277 */;
 import TrackingConstants from "TrackingConstants" /* 9110 */;
 import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10682 */;
-import ChannelDetailsUtils from "ChannelDetailsUtils" /* 12203 */;
-import useSearchContext from "useSearchContext" /* 13288 */;
-import TrackingDefault from "Tracking" /* 13350 */;
-import SearchButton2 from "SearchButton" /* 13375 */;
-import ChannelDetailsSearchBarDefault from "ChannelDetailsSearchBar" /* 19585 */;
+import ChannelDetailsUtils from "ChannelDetailsUtils" /* 12204 */;
+import useSearchContext from "useSearchContext" /* 13289 */;
+import TrackingDefault from "Tracking" /* 13351 */;
+import SearchButton2 from "SearchButton" /* 13376 */;
+import ChannelDetailsSearchBarDefault from "ChannelDetailsSearchBar" /* 19586 */;
 import react from "react" /* 19 */;
 import LurkingStore from "LurkingStore" /* 5177 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5178 */;

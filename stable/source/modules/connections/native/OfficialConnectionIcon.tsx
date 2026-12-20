@@ -1,18 +1,18 @@
-// Module ID: 11970
-// Function ID: 11971
+// Module ID: 11971
+// Function ID: 11972
 // Name: OfficialConnectionIcon
-// Dependencies: [19, 17, 1071, 21, 5244, 7699, 7717, 575, 1089, 1188, 11971, 11972, 2]
+// Dependencies: [19, 17, 1071, 21, 5244, 7699, 7717, 575, 1089, 1188, 11972, 11973, 2]
 // Exports: default
 
-// Module 11970 (OfficialConnectionIcon)
+// Module 11971 (OfficialConnectionIcon)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import native from "native" /* 1188 */;
 import useRoleIconProps2 from "useRoleIconProps" /* 7699 */;
 import RoleIconDefault from "RoleIcon" /* 7717 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11971 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 11972 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11972 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 11973 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;

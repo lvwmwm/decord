@@ -124,7 +124,7 @@ class MessagesConnected {
     let unloadedContentEntryMessageIds;
     let useReducedMotion;
     let version;
-    const f102790 = () => {
+    const f102800 = () => {
       const items = [LocalInteractionComponentStateStore.getInteractionComponentStates(), LocalInteractionComponentStateStore.getInteractionComponentStateVersion()];
       return items;
     };
@@ -495,8 +495,8 @@ class MessagesConnected {
     const stateFromStoresObject4 = tmp2Result123.useStateFromStoresObject(items56, () => messageInteractionStates.getMessageInteractionStates());
     const items57 = [LocalInteractionComponentStateStore];
     const tmp2Result124 = tmp2(tmp3[61]);
-    [tmp75, tmp76] = guildId(tmp2Result124.useStateFromStores(items57, f102790, [], tmp2(tmp3[76]).isVersionEqual), 2);
-    guildId(tmp2Result124.useStateFromStores(items57, f102790, [], tmp2(tmp3[76]).isVersionEqual), 2);
+    [tmp75, tmp76] = guildId(tmp2Result124.useStateFromStores(items57, f102800, [], tmp2(tmp3[76]).isVersionEqual), 2);
+    guildId(tmp2Result124.useStateFromStores(items57, f102800, [], tmp2(tmp3[76]).isVersionEqual), 2);
     const items58 = [ExperimentStore];
     const tmp2Result125 = tmp2(tmp3[61]);
     let stateFromStores25 = tmp2Result125.useStateFromStores(items58, () => hasLoadedExperiments.hasLoadedExperiments);

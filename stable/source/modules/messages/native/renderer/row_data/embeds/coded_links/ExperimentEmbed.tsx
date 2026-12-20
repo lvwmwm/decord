@@ -1,10 +1,10 @@
-// Module ID: 12406
-// Function ID: 12407
+// Module ID: 12407
+// Function ID: 12408
 // Name: ExperimentEmbed
-// Dependencies: [19, 17, 502, 5661, 5873, 21, 8446, 5865, 11903, 11904, 5266, 12407, 12408, 12409, 8448, 12410, 5867, 5671, 5664, 7653, 7652, 12411, 11902, 2]
+// Dependencies: [19, 17, 502, 5661, 5873, 21, 8446, 5865, 11903, 11904, 5266, 12408, 12409, 12410, 8448, 12411, 5867, 5671, 5664, 7653, 7652, 12412, 11902, 2]
 // Exports: createExperimentEmbed, default
 
-// Module 12406 (ExperimentEmbed)
+// Module 12407 (ExperimentEmbed)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import themes from "themes" /* 5266 */;
@@ -17,8 +17,8 @@ import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8448 */;
 import useCodedLinksExperimentEmbeds from "useCodedLinksExperimentEmbeds" /* 11902 */;
 import useLegacyExperiments from "useLegacyExperiments" /* 11903 */;
 import useApexExperiments from "useApexExperiments" /* 11904 */;
-import useExperimentAssignments from "useExperimentAssignments" /* 12409 */;
-import AssetRegistryDefault from "AssetRegistry" /* 12410 */;
+import useExperimentAssignments from "useExperimentAssignments" /* 12410 */;
+import AssetRegistryDefault from "AssetRegistry" /* 12411 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
@@ -239,9 +239,9 @@ export function createExperimentEmbed(url, arg1) {
   resolveAssetSource = Image.resolveAssetSource;
   const tmp4Result10 = themes;
   if (tmp4Result10.isThemeDark(arg1)) {
-    tmpResult = tmp(12407);
-  } else {
     tmpResult = tmp(12408);
+  } else {
+    tmpResult = tmp(12409);
   }
   return obj7;
 }

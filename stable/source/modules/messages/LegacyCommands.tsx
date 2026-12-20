@@ -1,10 +1,10 @@
-// Module ID: 12458
-// Function ID: 12459
+// Module ID: 12459
+// Function ID: 12460
 // Name: LegacyCommands
 // Dependencies: [32, 6118, 6168, 1071, 5068, 9983, 2074, 8457, 5188, 6063, 5621, 2]
 // Exports: handleLegacyCommands
 
-// Module 12458 (LegacyCommands)
+// Module 12459 (LegacyCommands)
 import UserSettings from "UserSettings" /* 5068 */;
 import ReactionUtils from "ReactionUtils" /* 5188 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5621 */;

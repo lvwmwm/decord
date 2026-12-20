@@ -1,9 +1,9 @@
-// Module ID: 15645
-// Function ID: 15646
+// Module ID: 15646
+// Function ID: 15647
 // Name: CallTransferTypes
 // Dependencies: [2]
 
-// Module 15645 (CallTransferTypes)
+// Module 15646 (CallTransferTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/call_transfer/CallTransferTypes.tsx");

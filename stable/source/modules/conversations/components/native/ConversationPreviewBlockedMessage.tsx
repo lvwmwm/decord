@@ -1,10 +1,10 @@
-// Module ID: 12010
-// Function ID: 12011
+// Module ID: 12011
+// Function ID: 12012
 // Name: ConversationPreviewBlockedMessage
 // Dependencies: [19, 21, 5761, 575, 11770, 6984, 5762, 1113, 2]
 // Exports: default
 
-// Module 12010 (ConversationPreviewBlockedMessage)
+// Module 12011 (ConversationPreviewBlockedMessage)
 import nativeDefault from "native" /* 575 */;
 import Stack_Stack from "Stack/Stack" /* 5761 */;
 import react from "react" /* 19 */;

@@ -1,10 +1,10 @@
-// Module ID: 13951
-// Function ID: 13952
+// Module ID: 13952
+// Function ID: 13953
 // Name: CollectiblesShopGiftModal
-// Dependencies: [19, 17, 8352, 1071, 1082, 21, 8736, 1381, 2193, 13952, 13950, 10573, 10563, 10577, 13953, 13956, 7369, 1113, 6885, 1188, 11569, 8912, 8792, 504, 9578, 7667, 7694, 2159, 8351, 10576, 2]
+// Dependencies: [19, 17, 8352, 1071, 1082, 21, 8736, 1381, 2193, 13953, 13951, 10573, 10563, 10577, 13954, 13957, 7369, 1113, 6885, 1188, 11569, 8912, 8792, 504, 9578, 7667, 7694, 2159, 8351, 10576, 2]
 // Exports: default
 
-// Module 13951 (CollectiblesShopGiftModal)
+// Module 13952 (CollectiblesShopGiftModal)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
@@ -14,9 +14,9 @@ import StringUtils from "StringUtils" /* 2159 */;
 import NavigatorHeader from "NavigatorHeader" /* 6885 */;
 import Navigator2 from "Navigator" /* 7369 */;
 import NoResults from "NoResults" /* 11569 */;
-import openGiftModal from "openGiftModal" /* 13950 */;
-import CollectiblesShopCheckoutDetailsDefault from "CollectiblesShopCheckoutDetails" /* 13953 */;
-import CollectiblesShopGiftPurchaseSectionDefault from "CollectiblesShopGiftPurchaseSection" /* 13956 */;
+import openGiftModal from "openGiftModal" /* 13951 */;
+import CollectiblesShopCheckoutDetailsDefault from "CollectiblesShopCheckoutDetails" /* 13954 */;
+import CollectiblesShopGiftPurchaseSectionDefault from "CollectiblesShopGiftPurchaseSection" /* 13957 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8352 */;

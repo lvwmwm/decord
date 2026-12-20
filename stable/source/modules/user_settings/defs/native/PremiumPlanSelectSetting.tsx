@@ -1,9 +1,9 @@
-// Module ID: 17071
-// Function ID: 17072
+// Module ID: 17072
+// Function ID: 17073
 // Name: PremiumPlanSelectSetting
-// Dependencies: [8486, 1071, 11884, 1113, 17072, 2]
+// Dependencies: [8486, 1071, 11884, 1113, 17073, 2]
 
-// Module 17071 (PremiumPlanSelectSetting)
+// Module 17072 (PremiumPlanSelectSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import SettingsConstants from "SettingsConstants" /* 8486 */;

@@ -1,10 +1,10 @@
-// Module ID: 13860
-// Function ID: 13861
+// Module ID: 13861
+// Function ID: 13862
 // Name: ChannelNavbar
-// Dependencies: [19, 17, 5816, 5097, 5093, 5115, 5623, 5186, 1389, 1071, 5100, 5090, 21, 5244, 5846, 575, 504, 1113, 6755, 5858, 10631, 13861, 13862, 1188, 13863, 13864, 5958, 13865, 11124, 6866, 5762, 5299, 8904, 12575, 5275, 5076, 11481, 13866, 2]
+// Dependencies: [19, 17, 5816, 5097, 5093, 5115, 5623, 5186, 1389, 1071, 5100, 5090, 21, 5244, 5846, 575, 504, 1113, 6755, 5858, 10631, 13862, 13863, 1188, 13864, 13865, 5958, 13866, 11124, 6866, 5762, 5299, 8904, 12576, 5275, 5076, 11481, 13867, 2]
 // Exports: ChannelButtons, ChannelTitleWithoutRoute
 
-// Module 13860 (ChannelNavbar)
+// Module 13861 (ChannelNavbar)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;

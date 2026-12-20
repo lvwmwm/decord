@@ -1,10 +1,10 @@
-// Module ID: 21093
-// Function ID: 21094
+// Module ID: 21094
+// Function ID: 21095
 // Name: ParentalConsentConnectionScreen
-// Dependencies: [5, 32, 19, 17, 8347, 1389, 8348, 21, 5244, 575, 21085, 21084, 12609, 5771, 20524, 16961, 8346, 504, 16959, 21094, 21080, 5953, 1113, 3247, 5671, 16960, 2125, 21088, 12366, 5761, 21095, 13893, 21096, 5762, 2881, 16962, 2]
+// Dependencies: [5, 32, 19, 17, 8347, 1389, 8348, 21, 5244, 575, 21086, 21085, 12610, 5771, 20525, 16962, 8346, 504, 16960, 21095, 21081, 5953, 1113, 3247, 5671, 16961, 2125, 21089, 12367, 5761, 21096, 13894, 21097, 5762, 2881, 16963, 2]
 // Exports: default
 
-// Module 21093 (ParentalConsentConnectionScreen)
+// Module 21094 (ParentalConsentConnectionScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
@@ -12,7 +12,7 @@ import asyncRequire from "asyncRequire" /* 2125 */;
 import _modDef3247 from "module_3247" /* 3247 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import FamilyCenterConstants from "FamilyCenterConstants" /* 8348 */;
-import shareGuardianConnectLink from "shareGuardianConnectLink" /* 16959 */;
+import shareGuardianConnectLink from "shareGuardianConnectLink" /* 16960 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -169,7 +169,7 @@ export default function ParentalConsentConnectionScreen() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c3;
@@ -219,7 +219,7 @@ export default function ParentalConsentConnectionScreen() {
           c3 = 0;
           closure_128_5(false);
           c4 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp30) {
         closure_2 = tmp30;
@@ -242,7 +242,7 @@ export default function ParentalConsentConnectionScreen() {
     const openLazy = ActionSheetActionCreatorsDefault.openLazy;
     const obj = { linkCode: str2, expiresAt: parsed, onRefresh: getLinkCode, title: intl.string(_modDef3247.dMMSA0), body: intl2.format(_modDef3247["6GaRTu"], obj2) };
     ActionSheetActionCreatorsDefault;
-    const tmp2 = asyncRequire(16960, dependencyMap.paths);
+    const tmp2 = asyncRequire(16961, dependencyMap.paths);
     intl = intl5.intl;
     intl2 = intl5.intl;
     obj2 = { link };

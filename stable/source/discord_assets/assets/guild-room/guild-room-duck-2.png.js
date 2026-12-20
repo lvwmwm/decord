@@ -1,8 +1,8 @@
-// Module ID: 12050
-// Function ID: 12051
+// Module ID: 12051
+// Function ID: 12052
 // Dependencies: [2]
 
-// Module 12050
+// Module 12051
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/guild-room/guild-room-duck-2.png.js");

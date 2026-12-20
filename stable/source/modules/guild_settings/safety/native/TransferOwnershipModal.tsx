@@ -1,18 +1,18 @@
-// Module ID: 12534
-// Function ID: 12535
+// Module ID: 12535
+// Function ID: 12536
 // Name: TransferOwnershipModal
-// Dependencies: [5, 19, 12535, 21, 12533, 1266, 1113, 6885, 12536, 6968, 9251, 5952, 7369, 2]
+// Dependencies: [5, 19, 12536, 21, 12534, 1266, 1113, 6885, 12537, 6968, 9251, 5952, 7369, 2]
 // Exports: default
 
-// Module 12534 (TransferOwnershipModal)
+// Module 12535 (TransferOwnershipModal)
 import Fragment from "Fragment" /* 21 */;
 import intl3 from "intl" /* 1113 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
 import NavigatorHeader from "NavigatorHeader" /* 6885 */;
-import TransferOwnershipModalActionCreatorsDefault from "TransferOwnershipModalActionCreators" /* 12533 */;
+import TransferOwnershipModalActionCreatorsDefault from "TransferOwnershipModalActionCreators" /* 12534 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import TransferOwnershipConstants from "TransferOwnershipConstants" /* 12535 */;
+import TransferOwnershipConstants from "TransferOwnershipConstants" /* 12536 */;
 import size from "module_2" /* 2 */;
 
 let c0;
@@ -86,7 +86,7 @@ export default function TransferOwnershipModal(guild) {
                 const obj3 = { value, done: true };
                 return obj3;
               } else {
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: "+95" };
               }
             } else {
               try {
@@ -115,7 +115,7 @@ export default function TransferOwnershipModal(guild) {
                   return obj;
                 } else {
                   c0 = 3;
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: "+95" };
                 }
               } catch (tmp7) {
                 c0 = 3;

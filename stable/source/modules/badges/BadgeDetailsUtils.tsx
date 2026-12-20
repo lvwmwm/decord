@@ -1,16 +1,16 @@
-// Module ID: 14024
-// Function ID: 14025
+// Module ID: 14025
+// Function ID: 14026
 // Name: BadgeDetailsUtils
-// Dependencies: [8907, 1391, 8792, 1113, 8908, 14016, 2159, 2]
+// Dependencies: [8907, 1391, 8792, 1113, 8908, 14017, 2159, 2]
 // Exports: getBadgeArtUrls, getBadgeCtaVariant, getBadgeDescriptionText, getBadgeProgressDisplay, getBadgeStatusText, getBadgeTitle, isLegacyDisplayBadge, isUpgradeableNitroViewer, shouldShowLegacyUnavailableNotice
 
-// Module 14024 (BadgeDetailsUtils)
+// Module 14025 (BadgeDetailsUtils)
 import intl5 from "intl" /* 1113 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import StringUtils from "StringUtils" /* 2159 */;
 import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8907 */;
 import BadgeIdResolution from "BadgeIdResolution" /* 8908 */;
-import BadgeUtils from "BadgeUtils" /* 14016 */;
+import BadgeUtils from "BadgeUtils" /* 14017 */;
 import size from "module_2" /* 2 */;
 
 let tmp;

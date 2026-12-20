@@ -1,14 +1,14 @@
-// Module ID: 13149
-// Function ID: 13150
+// Module ID: 13150
+// Function ID: 13151
 // Name: DetailsHeader
-// Dependencies: [32, 19, 17, 21, 5244, 575, 1659, 12271, 13150, 9966, 5902, 6710, 5762, 1113, 5788, 6696, 1712, 6925, 5789, 1091, 2]
+// Dependencies: [32, 19, 17, 21, 5244, 575, 1659, 12272, 13151, 9966, 5902, 6710, 5762, 1113, 5788, 6696, 1712, 6925, 5789, 1091, 2]
 
-// Module 13149 (DetailsHeader)
+// Module 13150 (DetailsHeader)
 import nativeDefault from "native" /* 575 */;
 import _mod1712 from "module_1712" /* 1712 */;
 import timing_timing from "timing/timing" /* 5788 */;
 import timingPresets from "timingPresets" /* 6696 */;
-import BioMarkupUtils from "BioMarkupUtils" /* 13150 */;
+import BioMarkupUtils from "BioMarkupUtils" /* 13151 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -91,7 +91,7 @@ const memoResult = react.memo(function DetailsHeader(viewContainerStyle) {
   let closure_18;
   viewContainerStyle = viewContainerStyle.viewContainerStyle;
   let tmp = ref2();
-  let obj = ref(12271);
+  let obj = ref(12272);
   const isPartnerApplicationResult = obj.isPartnerApplication(application);
   ref = react.useRef(null);
   let tmp7 = first1(react.useState(false), 2);
@@ -118,9 +118,9 @@ const memoResult = react.memo(function DetailsHeader(viewContainerStyle) {
   DetailsHeaderTsx1.__workletHash = 9372666213791;
   DetailsHeaderTsx1.__initData = tmp12;
   const animatedStyle = obj4.useAnimatedStyle(DetailsHeaderTsx1);
-  const tmp2Result = ref(12271);
+  const tmp2Result = ref(12272);
   const sectionName = tmp2Result.getSectionName(application);
-  const tmp2Result3 = ref(12271);
+  const tmp2Result3 = ref(12272);
   str = tmp2Result3.getSectionDescription(application);
   let tmp30Result5 = null != str;
   if (tmp30Result5) {

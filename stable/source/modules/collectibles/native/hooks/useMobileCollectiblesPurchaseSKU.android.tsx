@@ -1,10 +1,10 @@
-// Module ID: 13957
-// Function ID: 13958
+// Module ID: 13958
+// Function ID: 13959
 // Name: useMobileCollectiblesPurchaseSKU
 // Dependencies: [1389, 504, 9552, 10567, 2]
 // Exports: default
 
-// Module 13957 (useMobileCollectiblesPurchaseSKU)
+// Module 13958 (useMobileCollectiblesPurchaseSKU)
 import get_initialized from "get initialized" /* 504 */;
 import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9552 */;
 import useMobilePurchaseSKUDefault from "useMobilePurchaseSKU" /* 10567 */;

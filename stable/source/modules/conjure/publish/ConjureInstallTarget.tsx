@@ -26,7 +26,7 @@ let obj = function _claimConjureInstallGuild() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -61,7 +61,7 @@ let obj = function _claimConjureInstallGuild() {
             return { value, done: true };
           }
           c2 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         } catch (tmp8) {
           c2 = 3;
           throw tmp8;
@@ -87,7 +87,7 @@ obj = function _repairConjureGuildHints() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -118,7 +118,7 @@ obj = function _repairConjureGuildHints() {
             return { value, done: true };
           }
           c2 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         } catch (tmp7) {
           c2 = 3;
           throw tmp7;

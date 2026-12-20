@@ -1,9 +1,9 @@
-// Module ID: 20040
-// Function ID: 20041
+// Module ID: 20041
+// Function ID: 20042
 // Name: shared/DMChannel
-// Dependencies: [19, 6101, 21, 5802, 10682, 5244, 575, 19626, 18722, 17505, 11, 5783, 20032, 6866, 19625, 20033, 10962, 9112, 5858, 2]
+// Dependencies: [19, 6101, 21, 5802, 10682, 5244, 575, 19627, 18723, 17506, 11, 5783, 20033, 6866, 19626, 20034, 10962, 9112, 5858, 2]
 
-// Module 20040 (shared/DMChannel)
+// Module 20041 (shared/DMChannel)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import transitionToChannel from "transitionToChannel" /* 5802 */;
@@ -36,11 +36,11 @@ const memoResult = react.memo(function DMChannel(navigationReplace) {
     flag = false;
   }
   const tmp = closure_6();
-  const tmp4 = flag(19626)();
-  let obj = channel(18722);
+  const tmp4 = flag(19627)();
+  let obj = channel(18723);
   const baseChannelUnreadBadgeState = obj.useBaseChannelUnreadBadgeState(channel, muted);
   ({ unread, mentionCount } = baseChannelUnreadBadgeState);
-  const tmp7 = flag(17505)(channel, { unread });
+  const tmp7 = flag(17506)(channel, { unread });
   let extractTimestampResult;
   if (null != tmp7) {
     const tmp2Result = flag(11);
@@ -56,7 +56,7 @@ const memoResult = react.memo(function DMChannel(navigationReplace) {
   const tmp5Result = channel(5783);
   const fontScale = tmp5Result.useFontScale();
   const items = [tmp.pressable, { borderRadius: tmp4.container.borderRadius }];
-  const tmp2Result3 = flag(20032);
+  const tmp2Result3 = flag(20033);
   const obj3 = {
     onPress: react.useCallback(() => {
       const obj = transitionToChannel;
@@ -74,7 +74,7 @@ const memoResult = react.memo(function DMChannel(navigationReplace) {
   const merged = Object.assign(obj3);
   const obj4 = { channel, unread, resolvedUnreadSetting: UnreadSetting.ALL_MESSAGES, muted, mentionCount, unreadBadge: null, subtitle: tmp11Result, latestMessageTimestamp: extractTimestampResult, channelName: flag(5858)(channel), fontScale };
   tmp11Result = null != tmp7;
-  const tmp2Result4 = flag(19625);
+  const tmp2Result4 = flag(19626);
   if (tmp11Result) {
     const obj6 = { channel, message: tmp7, color: str, muted, layout: channel(9112).ChannelListLayoutTypes.COMPACT };
     const ChannelRowPreview = tmp5(10962).ChannelRowPreview;

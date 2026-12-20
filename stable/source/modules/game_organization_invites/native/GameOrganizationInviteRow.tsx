@@ -1,9 +1,9 @@
-// Module ID: 15453
-// Function ID: 15454
+// Module ID: 15454
+// Function ID: 15455
 // Name: GameOrganizationInviteRow
 // Dependencies: [19, 5873, 21, 6857, 1188, 9300, 5299, 10793, 2]
 
-// Module 15453 (GameOrganizationInviteRow)
+// Module 15454 (GameOrganizationInviteRow)
 import Fragment from "Fragment" /* 21 */;
 import native from "native" /* 1188 */;
 import UserUtilsDefault from "UserUtils" /* 5299 */;

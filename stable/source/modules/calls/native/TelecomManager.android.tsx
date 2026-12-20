@@ -1,9 +1,9 @@
-// Module ID: 20561
-// Function ID: 20562
+// Module ID: 20562
+// Function ID: 20563
 // Name: TelecomManager
-// Dependencies: [5, 17, 10951, 5822, 502, 8035, 5093, 2137, 10925, 5449, 5186, 5300, 1389, 1071, 5451, 3, 16517, 7620, 20562, 6074, 8019, 9129, 5602, 12314, 12315, 1631, 5858, 10950, 2]
+// Dependencies: [5, 17, 10951, 5822, 502, 8035, 5093, 2137, 10925, 5449, 5186, 5300, 1389, 1071, 5451, 3, 16518, 7620, 20563, 6074, 8019, 9129, 5602, 12315, 12316, 1631, 5858, 10950, 2]
 
-// Module 20561 (TelecomManager)
+// Module 20562 (TelecomManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1631 */;
@@ -12,10 +12,10 @@ import AudioActionCreatorsDefault from "AudioActionCreators" /* 5602 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6074 */;
 import CallActionCreatorsDefault from "CallActionCreators" /* 8019 */;
 import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9129 */;
-import useHasVideoPermission from "useHasVideoPermission" /* 12314 */;
-import useScreenshareUtils from "useScreenshareUtils" /* 12315 */;
-import react_nativeDefault from "react-native" /* 16517 */;
-import react_nativeDefault2 from "react-native" /* 20562 */;
+import useHasVideoPermission from "useHasVideoPermission" /* 12315 */;
+import useScreenshareUtils from "useScreenshareUtils" /* 12316 */;
+import react_nativeDefault from "react-native" /* 16518 */;
+import react_nativeDefault2 from "react-native" /* 20563 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_native from "react-native" /* 17 */;
 import SoundpackStore from "SoundpackStore" /* 10951 */;
@@ -158,7 +158,7 @@ class TelecomManager extends AutomaticLifecycleManager {
                 if (obj3.getOSRequirement()) {
                   if (videoPermission) {
                     obj.info("Starting screen share from Call Bar");
-                    const tmp5Result = tmp5(12315);
+                    const tmp5Result = tmp5(12316);
                     tmp5Result.startStream();
                   } else {
                     obj.warn("Cannot start screen share from Call Bar: user lacks streaming permission in this channel");
@@ -371,8 +371,8 @@ class TelecomManager extends AutomaticLifecycleManager {
       currentCall.info("Reporting incoming call to Telecom:", channelId, "callerName:", channelName);
       self.startRingtone();
       let tmp20 = null;
-      const reportIncomingCall = self(20562).reportIncomingCall;
-      self(20562);
+      const reportIncomingCall = self(20563).reportIncomingCall;
+      self(20563);
       if (null != guildId) {
         tmp20 = { guildId };
         const obj3 = { guildId };
@@ -399,7 +399,7 @@ class TelecomManager extends AutomaticLifecycleManager {
     const self = this;
     let closure_0 = channelId;
     obj.info("Cancelling incoming call:", channelId);
-    obj = self(20562);
+    obj = self(20563);
     const cancelIncomingCallResult = obj.cancelIncomingCall(channelId);
     const nextPromise = cancelIncomingCallResult.then(() => {
       self.clearCall(channelId);
@@ -452,7 +452,7 @@ class TelecomManager extends AutomaticLifecycleManager {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -539,7 +539,7 @@ class TelecomManager extends AutomaticLifecycleManager {
                 }
               }
               c4 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: "+95" };
             }
           } else if (1 === c3) {
             if (arg0 === 1) {
@@ -627,7 +627,7 @@ class TelecomManager extends AutomaticLifecycleManager {
             tmp = channel.getChannel(channelId);
             if (null == tmp) {
               c4 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: "+95" };
             } else {
               const obj18 = { channelId, guildId, channelName: obj11.computeChannelName(tmp, UserStore, RelationshipStore), state: closure_1_26.Connecting };
               guildId = RTCConnectionStore.getGuildId();
@@ -736,7 +736,7 @@ class TelecomManager extends AutomaticLifecycleManager {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         let c3;
@@ -827,7 +827,7 @@ class TelecomManager extends AutomaticLifecycleManager {
     let obj;
     const self = this;
     obj.info("Ending call:", channelId.channelId);
-    obj = self(20562);
+    obj = self(20563);
     const endCallResult = obj.endCall(channelId.channelId);
     const nextPromise = endCallResult.then((result) => {
       self.clearCall(channelId.channelId);
@@ -982,7 +982,7 @@ class TelecomManager extends AutomaticLifecycleManager {
             const result = self.clearPendingScreenShareOffSync();
             if (null != currentUserActiveStream && currentUserActiveStream.state === ApplicationStreamStates.ACTIVE) {
               obj.info("Syncing Discord -> Call Bar screen share state: true");
-              obj = self(20562);
+              obj = self(20563);
               obj.setScreenShareState(self.currentCall.channelId, true, true);
             } else {
               let channelId = self.currentCall.channelId;

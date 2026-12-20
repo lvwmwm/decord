@@ -1,9 +1,9 @@
-// Module ID: 18325
-// Function ID: 18326
+// Module ID: 18326
+// Function ID: 18327
 // Name: HomeDrawerSubtitleStore
 // Dependencies: [560, 2]
 
-// Module 18325 (HomeDrawerSubtitleStore)
+// Module 18326 (HomeDrawerSubtitleStore)
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

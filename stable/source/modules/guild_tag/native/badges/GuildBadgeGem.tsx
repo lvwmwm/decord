@@ -1,12 +1,12 @@
-// Module ID: 15413
-// Function ID: 15414
+// Module ID: 15414
+// Function ID: 15415
 // Name: GuildBadgeGem
-// Dependencies: [19, 21, 15399, 8109, 2]
+// Dependencies: [19, 21, 15400, 8109, 2]
 // Exports: GuildBadgeGem
 
-// Module 15413 (GuildBadgeGem)
+// Module 15414 (GuildBadgeGem)
 import inlineStyles from "inlineStyles" /* 8109 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 15399 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 15400 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

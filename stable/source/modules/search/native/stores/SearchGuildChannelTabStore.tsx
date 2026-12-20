@@ -1,9 +1,9 @@
-// Module ID: 13360
-// Function ID: 13361
+// Module ID: 13361
+// Function ID: 13362
 // Name: SearchGuildChannelTabStore
 // Dependencies: [5174, 5432, 6630, 6104, 12, 11, 504, 572, 2]
 
-// Module 13360 (SearchGuildChannelTabStore)
+// Module 13361 (SearchGuildChannelTabStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _mod12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;

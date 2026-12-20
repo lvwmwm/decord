@@ -1,20 +1,20 @@
-// Module ID: 13409
-// Function ID: 13410
+// Module ID: 13410
+// Function ID: 13411
 // Name: ApplicationCommandsCategories
-// Dependencies: [19, 17, 5156, 13406, 21, 5244, 575, 504, 13225, 5958, 6866, 1113, 5673, 5674, 7627, 2]
+// Dependencies: [19, 17, 5156, 13407, 21, 5244, 575, 504, 13226, 5958, 6866, 1113, 5673, 5674, 7627, 2]
 // Exports: default
 
-// Module 13409 (ApplicationCommandsCategories)
+// Module 13410 (ApplicationCommandsCategories)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import HapticUtils from "HapticUtils" /* 5673 */;
 import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5674 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import application_commands_ApplicationCommandUtils from "application_commands/ApplicationCommandUtils" /* 13225 */;
+import application_commands_ApplicationCommandUtils from "application_commands/ApplicationCommandUtils" /* 13226 */;
 import react_mod from "react" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5156 */;
-import ApplicationCommandsCategoriesConstants from "ApplicationCommandsCategoriesConstants" /* 13406 */;
+import ApplicationCommandsCategoriesConstants from "ApplicationCommandsCategoriesConstants" /* 13407 */;
 import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
-// Module ID: 15773
-// Function ID: 15774
+// Module ID: 15774
+// Function ID: 15775
 // Name: GuildInviteUtils
-// Dependencies: [5, 19, 5174, 5622, 5156, 5115, 5176, 6097, 1389, 15774, 5873, 1071, 1258, 5671, 15775, 2125, 6632, 504, 5253, 1113, 7988, 10730, 10792, 2]
+// Dependencies: [5, 19, 5174, 5622, 5156, 5115, 5176, 6097, 1389, 15775, 5873, 1071, 1258, 5671, 15776, 2125, 6632, 504, 5253, 1113, 7988, 10730, 10792, 2]
 // Exports: sendGuildInvite, showGuildInviteActionSheet, useServerInviteRows
 
-// Module 15773 (GuildInviteUtils)
+// Module 15774 (GuildInviteUtils)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
@@ -12,7 +12,7 @@ import Constants2 from "Constants" /* 5873 */;
 import fuzzysearchDefault from "fuzzysearch" /* 6632 */;
 import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 7988 */;
 import InstantInviteUtilsDefault from "InstantInviteUtils" /* 10730 */;
-import GuildInviteSendStateStore from "GuildInviteSendStateStore" /* 15774 */;
+import GuildInviteSendStateStore from "GuildInviteSendStateStore" /* 15775 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import GuildChannelStore from "GuildChannelStore" /* 5174 */;
@@ -46,7 +46,7 @@ let obj = function _sendGuildInvite() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c5;
@@ -117,7 +117,7 @@ let obj = function _sendGuildInvite() {
             c5 = 0;
           }
           c7 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp19) {
         if (0 === c5) {
@@ -143,7 +143,7 @@ export function showGuildInviteActionSheet(id2, newestAnalyticsLocation) {
   const openLazy = ActionSheetActionCreatorsDefault.openLazy;
   ActionSheetActionCreatorsDefault;
   const obj3 = { recipientId: id2, source: newestAnalyticsLocation };
-  const tmp3 = asyncRequire(15775, dependencyMap.paths);
+  const tmp3 = asyncRequire(15776, dependencyMap.paths);
   openLazy(tmp3, "invite-to-guilds-" + id2, obj3);
 }
 export function useServerInviteRows(id, query) {

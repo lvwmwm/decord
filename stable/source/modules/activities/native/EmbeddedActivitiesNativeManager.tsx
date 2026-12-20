@@ -1,9 +1,9 @@
-// Module ID: 16516
-// Function ID: 16517
+// Module ID: 16517
+// Function ID: 16518
 // Name: EmbeddedActivitiesNativeManager
-// Dependencies: [17, 5093, 5449, 5092, 1071, 1381, 16517, 16518, 1108, 5655, 5165, 1258, 572, 16408, 16409, 9970, 5827, 5670, 1113, 5953, 1257, 14346, 2]
+// Dependencies: [17, 5093, 5449, 5092, 1071, 1381, 16518, 16519, 1108, 5655, 5165, 1258, 572, 16409, 16410, 9970, 5827, 5670, 1113, 5953, 1257, 14347, 2]
 
-// Module 16516 (EmbeddedActivitiesNativeManager)
+// Module 16517 (EmbeddedActivitiesNativeManager)
 import react_native from "react-native" /* 17 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
@@ -15,14 +15,14 @@ import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 
 import ChatInputUtils from "ChatInputUtils" /* 5827 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
 import EmbeddedActivitiesActionCreators from "EmbeddedActivitiesActionCreators" /* 9970 */;
-import activityWebViewController from "activityWebViewController" /* 14346 */;
-import react_nativeDefault from "react-native" /* 16517 */;
+import activityWebViewController from "activityWebViewController" /* 14347 */;
+import react_nativeDefault from "react-native" /* 16518 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
 import Constants from "Constants" /* 1071 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import EmbeddedActivitiesManager from "EmbeddedActivitiesManager" /* 16518 */;
+import EmbeddedActivitiesManager from "EmbeddedActivitiesManager" /* 16519 */;
 import size from "module_2" /* 2 */;
 
 let basicChannel, currentEmbeddedActivity, rawThermalState;

@@ -1,10 +1,10 @@
-// Module ID: 15191
-// Function ID: 15192
+// Module ID: 15192
+// Function ID: 15193
 // Name: conjurePreviewNativeSurfaces
-// Dependencies: [5434, 1071, 15192, 10842, 10840, 7796, 2]
+// Dependencies: [5434, 1071, 15193, 10842, 10840, 7796, 2]
 // Exports: beginNativeSurfaceSessionForFrame, holdPreviewGameCaptureAnswers
 
-// Module 15191 (conjurePreviewNativeSurfaces)
+// Module 15192 (conjurePreviewNativeSurfaces)
 import Constants from "Constants" /* 1071 */;
 import RpcCommandInterception from "RpcCommandInterception" /* 7796 */;
 import FramesStore from "FramesStore" /* 5434 */;
@@ -215,15 +215,15 @@ let obj = {
   },
   [RPCCommands.REQUEST_DEVICE_PERMISSIONS]: (args) => {
     let found;
-    const f109977 = (permission) => ({ permission, state: "denied" });
+    const f109987 = (permission) => ({ permission, state: "denied" });
     if (Array.isArray(args.args.permissions)) {
       const permissions = args.args.permissions;
       found = permissions.filter((item) => typeof item === "string");
     } else {
       found = [];
     }
-    obj = { result: { permissions: found.map(f109977) }, answered: "denied; an agent may not grant device access", options: found };
-    ({ permissions: found.map(f109977) });
+    obj = { result: { permissions: found.map(f109987) }, answered: "denied; an agent may not grant device access", options: found };
+    ({ permissions: found.map(f109987) });
     return obj;
   },
   [RPCCommands.CAPTURE_SCREEN]: () => ({ result: { status: "permission_denied" }, answered: "denied; an agent may not capture the screen" }),
@@ -249,8 +249,8 @@ let obj = {
   [RPCCommands.HIDE_TOOLTIP]: () => ({ result: { hidden: true }, answered: "hidden" }),
   [RPCCommands.OPEN_MEDIA_VIEWER]: () => ({ result: { opened: true }, answered: "opened" }),
   [RPCCommands.SHOW_TOAST]: () => ({ result: { shown: true }, answered: "shown" }),
-  [RPCCommands.OPEN_INVITE_DIALOG]: () => ({ result: "code", answered: "test" }),
-  [RPCCommands.OPEN_SHARE_MOMENT_DIALOG]: () => ({ result: "code", answered: "test" })
+  [RPCCommands.OPEN_INVITE_DIALOG]: () => ({ result: "code", answered: true }),
+  [RPCCommands.OPEN_SHARE_MOMENT_DIALOG]: () => ({ result: "code", answered: true })
 };
 let closure_7 = {
   drain() {

@@ -1,10 +1,10 @@
-// Module ID: 15181
-// Function ID: 15182
+// Module ID: 15182
+// Function ID: 15183
 // Name: WebhookGuildChannelSelector
 // Dependencies: [5, 32, 19, 17, 5097, 5186, 1389, 21, 5244, 575, 5671, 9178, 2125, 1113, 5858, 7907, 5762, 1188, 8253, 2]
 // Exports: default
 
-// Module 15181 (WebhookGuildChannelSelector)
+// Module 15182 (WebhookGuildChannelSelector)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
@@ -111,7 +111,7 @@ export default function WebhookGuildChannelSelector(selectedGuildId) {
             } else if (arg0 === 2) {
               return { value, done: true };
             } else {
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: "+95" };
             }
           } else {
             try {
@@ -150,7 +150,7 @@ export default function WebhookGuildChannelSelector(selectedGuildId) {
                   closure_1_5.current = true;
                 }
                 v3 = 3;
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: "+95" };
               }
             } catch (tmp19) {
               v3 = 3;

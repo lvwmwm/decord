@@ -1,10 +1,10 @@
-// Module ID: 17111
-// Function ID: 17112
+// Module ID: 17112
+// Function ID: 17113
 // Name: useVisibilityTransition
 // Dependencies: [32, 19, 1659, 5788, 1712, 2]
 // Exports: useVisibilityTransition
 
-// Module 17111 (useVisibilityTransition)
+// Module 17112 (useVisibilityTransition)
 import _mod1659 from "module_1659" /* 1659 */;
 import _mod1712 from "module_1712" /* 1712 */;
 import timing_timing from "timing/timing" /* 5788 */;

@@ -1,9 +1,9 @@
-// Module ID: 16508
-// Function ID: 16509
+// Module ID: 16509
+// Function ID: 16510
 // Name: MobileVoiceOverlayLifecycleManager
-// Dependencies: [5093, 5174, 5115, 2137, 5176, 5449, 5186, 6081, 1389, 5445, 14470, 1071, 16509, 16510, 16511, 16512, 7920, 14703, 16513, 16514, 8273, 1113, 16515, 14491, 11077, 5858, 6104, 1258, 5621, 2127, 2]
+// Dependencies: [5093, 5174, 5115, 2137, 5176, 5449, 5186, 6081, 1389, 5445, 14471, 1071, 16510, 16511, 16512, 16513, 7920, 14704, 16514, 16515, 8273, 1113, 16516, 14492, 11077, 5858, 6104, 1258, 5621, 2127, 2]
 
-// Module 16508 (MobileVoiceOverlayLifecycleManager)
+// Module 16509 (MobileVoiceOverlayLifecycleManager)
 import intl12 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import GuildChannelStore from "GuildChannelStore" /* 5174 */;
@@ -11,8 +11,8 @@ import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5621 */;
 import useChannelName from "useChannelName" /* 5858 */;
 import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6104 */;
 import ForegroundServiceManagerDefault from "ForegroundServiceManager" /* 11077 */;
-import MobileVoiceOverlayActionCreatorsDefault from "MobileVoiceOverlayActionCreators" /* 14491 */;
-import react_nativeDefault from "react-native" /* 16515 */;
+import MobileVoiceOverlayActionCreatorsDefault from "MobileVoiceOverlayActionCreators" /* 14492 */;
+import react_nativeDefault from "react-native" /* 16516 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import GuildStore from "GuildStore" /* 5115 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
@@ -22,7 +22,7 @@ import RelationshipStore from "RelationshipStore" /* 5186 */;
 import SpeakingStore from "SpeakingStore" /* 6081 */;
 import UserStore from "UserStore" /* 1389 */;
 import VoiceStateStore from "VoiceStateStore" /* 5445 */;
-import MobileVoiceOverlayStore from "MobileVoiceOverlayStore" /* 14470 */;
+import MobileVoiceOverlayStore from "MobileVoiceOverlayStore" /* 14471 */;
 import Constants from "Constants" /* 1071 */;
 import "AssetRegistry";
 import AssetRegistry from "AssetRegistry" /* 8273 */;

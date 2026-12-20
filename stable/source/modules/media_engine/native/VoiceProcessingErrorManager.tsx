@@ -1,9 +1,9 @@
-// Module ID: 20572
-// Function ID: 20573
+// Module ID: 20573
+// Function ID: 20574
 // Name: VoiceProcessingErrorManager
 // Dependencies: [7620, 5952, 2]
 
-// Module 20572 (VoiceProcessingErrorManager)
+// Module 20573 (VoiceProcessingErrorManager)
 import ToastUtils from "ToastUtils" /* 5952 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 import size from "module_2" /* 2 */;

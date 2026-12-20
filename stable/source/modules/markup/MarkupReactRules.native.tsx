@@ -1,7 +1,7 @@
 // Module ID: 5797
 // Function ID: 5798
 // Name: MarkupReactRules
-// Dependencies: [19, 17, 5245, 5093, 5150, 1071, 5100, 1082, 21, 575, 5798, 5762, 5244, 5802, 5806, 5416, 5809, 5813, 5669, 1113, 7701, 5952, 6708, 1188, 1382, 7980, 5950, 12018, 12087, 6850, 504, 5241, 8473, 5671, 12164, 2125, 11, 8573, 12152, 5068, 5958, 11161, 11969, 15993, 15995, 5967, 11951, 15997, 12238, 10977, 5796, 1381, 6729, 6755, 10974, 10978, 2]
+// Dependencies: [19, 17, 5245, 5093, 5150, 1071, 5100, 1082, 21, 575, 5798, 5762, 5244, 5802, 5806, 5416, 5809, 5813, 5669, 1113, 7701, 5952, 6708, 1188, 1382, 7980, 5950, 12019, 12088, 6850, 504, 5241, 8473, 5671, 12165, 2125, 11, 8573, 12153, 5068, 5958, 11161, 11970, 15994, 15996, 5967, 11952, 15998, 12239, 10977, 5796, 1381, 6729, 6755, 10974, 10978, 2]
 // Exports: default, plainMentionRenderer, plainSpoilerRenderer
 
 // Module 5797 (MarkupReactRules)
@@ -30,9 +30,9 @@ import MobileCodeHighlighter from "MobileCodeHighlighter" /* 8573 */;
 import MarkupReactGameMentionRule from "MarkupReactGameMentionRule" /* 10974 */;
 import TimestampDefault from "Timestamp" /* 10978 */;
 import showEmojiActionSheetDefault from "showEmojiActionSheet" /* 11161 */;
-import openStaticChannelRouteDefault from "openStaticChannelRoute" /* 11951 */;
-import showLongPressURLActionSheetDefault from "showLongPressURLActionSheet" /* 12087 */;
-import MarkupReactCommandRuleDefault from "MarkupReactCommandRule" /* 12238 */;
+import openStaticChannelRouteDefault from "openStaticChannelRoute" /* 11952 */;
+import showLongPressURLActionSheetDefault from "showLongPressURLActionSheet" /* 12088 */;
+import MarkupReactCommandRuleDefault from "MarkupReactCommandRule" /* 12239 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
@@ -273,13 +273,13 @@ function MarkupMention(styles) {
           const obj2 = { guildId: null, roleId: null, channelId: null };
           ({ guildId: obj5.guildId, roleId: obj5.roleId, channelId: obj5.channelId } = node);
           const obj4 = ActionSheetActionCreatorsDefault;
-          obj4.openLazy(asyncRequire(12164, dependencyMap.paths), "RoleMembersActionSheet", obj2, "stack");
+          obj4.openLazy(asyncRequire(12165, dependencyMap.paths), "RoleMembersActionSheet", obj2, "stack");
         }
       }
       if ("@everyone" === node.roleName) {
         if (null != node.guildId) {
           const openLazy = ActionSheetActionCreatorsDefault.openLazy;
-          const tmp13 = asyncRequire(12164, dependencyMap.paths);
+          const tmp13 = asyncRequire(12165, dependencyMap.paths);
           const obj6 = { guildId: node.guildId, roleId: obj3.castGuildIdAsEveryoneGuildRoleId(node.guildId), channelId: node.channelId };
           obj3 = SnowflakeUtilsDefault;
           openLazy(tmp13, "RoleMembersActionSheet", obj6, "stack");
@@ -599,7 +599,7 @@ function MarkupChannelMention(state) {
   items = [outputResult, , ];
   let tmp8Result = null;
   if (null != node.inContent) {
-    const obj3 = { themedColor: node(575).colors.MENTION_FOREGROUND, style: size, source: tmp9(11969), size: tmp4(1188).Icon.Sizes.CUSTOM };
+    const obj3 = { themedColor: node(575).colors.MENTION_FOREGROUND, style: size, source: tmp9(11970), size: tmp4(1188).Icon.Sizes.CUSTOM };
     const ThemedIcon = tmp4(1188).ThemedIcon;
     const fontScale = closure_4.getFontScale();
     const tmp8 = closure_12;
@@ -697,7 +697,7 @@ function MarkupStaticRouteLink(state) {
   const node = state.node;
   ({ output, styles, variants } = state);
   let tmp = closure_16();
-  let SignPostIcon = state(15993).SignPostIcon;
+  let SignPostIcon = state(15994).SignPostIcon;
   const channelId = node.channelId;
   if (StaticChannelId.GUILD_HOME !== channelId) {
     if (StaticChannelId.SERVER_GUIDE !== channelId) {
@@ -708,7 +708,7 @@ function MarkupStaticRouteLink(state) {
           }
         }
       }
-      SignPostIcon = tmp2(15995).ChannelListMagnifyingGlassIcon;
+      SignPostIcon = tmp2(15996).ChannelListMagnifyingGlassIcon;
     }
     let str = "button";
     if (state.noStyleAndInteraction) {
@@ -782,7 +782,7 @@ function MarkupStaticRouteLink(state) {
       return tmp7Result;
     }
   }
-  SignPostIcon = tmp2(15993).SignPostIcon;
+  SignPostIcon = tmp2(15994).SignPostIcon;
 }
 function MarkupAttachmentLink(state) {
   let SMALL;
@@ -808,7 +808,7 @@ function MarkupAttachmentLink(state) {
     str2 = "body-xs/medium";
   }
   let obj = { variant: str2, style: tmp.channelMentionText, children: items };
-  const obj2 = { themedColor: node(575).colors.MENTION_FOREGROUND, source: node(15997), size: SMALL };
+  const obj2 = { themedColor: node(575).colors.MENTION_FOREGROUND, source: node(15998), size: SMALL };
   const ThemedIcon = tmp3(1188).ThemedIcon;
   const fontScale = closure_4.getFontScale();
   if (fontScale < 1) {

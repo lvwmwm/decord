@@ -1,14 +1,14 @@
-// Module ID: 17435
-// Function ID: 17436
+// Module ID: 17436
+// Function ID: 17437
 // Name: SoundboardVolumeSetting
-// Dependencies: [8486, 11884, 1113, 14483, 11863, 7694, 2]
+// Dependencies: [8486, 11884, 1113, 14484, 11863, 7694, 2]
 
-// Module 17435 (SoundboardVolumeSetting)
+// Module 17436 (SoundboardVolumeSetting)
 import intl2 from "intl" /* 1113 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
 import SettingsConstants from "SettingsConstants" /* 8486 */;
 import SoundboardActionCreators from "SoundboardActionCreators" /* 11863 */;
-import SoundboardUtils from "SoundboardUtils" /* 14483 */;
+import SoundboardUtils from "SoundboardUtils" /* 14484 */;
 import SettingBuilders from "SettingBuilders" /* 11884 */;
 import size from "module_2" /* 2 */;
 

@@ -1,14 +1,14 @@
-// Module ID: 18461
-// Function ID: 18462
+// Module ID: 18462
+// Function ID: 18463
 // Name: GuildThemeNuxPreviewGraphic
-// Dependencies: [19, 17, 21, 5244, 575, 18462, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 18463, 2]
 // Exports: default
 
-// Module 18461 (GuildThemeNuxPreviewGraphic)
+// Module 18462 (GuildThemeNuxPreviewGraphic)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import GuildThemePreviewArtDefault from "GuildThemePreviewArt" /* 18462 */;
+import GuildThemePreviewArtDefault from "GuildThemePreviewArt" /* 18463 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;

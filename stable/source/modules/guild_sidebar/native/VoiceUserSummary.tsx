@@ -1,9 +1,9 @@
-// Module ID: 18430
-// Function ID: 18431
+// Module ID: 18431
+// Function ID: 18432
 // Name: VoiceUserSummary
 // Dependencies: [19, 17, 21, 1188, 5244, 9106, 9105, 6822, 6826, 2]
 
-// Module 18430 (VoiceUserSummary)
+// Module 18431 (VoiceUserSummary)
 import react_native from "react-native" /* 17 */;
 import native from "native" /* 1188 */;
 import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9106 */;

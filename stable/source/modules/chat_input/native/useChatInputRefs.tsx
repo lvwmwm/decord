@@ -1,10 +1,10 @@
-// Module ID: 13010
-// Function ID: 13011
+// Module ID: 13011
+// Function ID: 13012
 // Name: useChatInputRefs
-// Dependencies: [19, 8308, 6159, 8282, 11848, 9986, 1389, 9944, 1071, 6731, 5249, 6719, 5827, 12, 13011, 13013, 12459, 13014, 13015, 9984, 8305, 5829, 1632, 1504, 1381, 5830, 2024, 5755, 1258, 12098, 6063, 12099, 12458, 8650, 12457, 6555, 13016, 6994, 2]
+// Dependencies: [19, 8308, 6159, 8282, 11848, 9986, 1389, 9944, 1071, 6731, 5249, 6719, 5827, 12, 13012, 13014, 12460, 13015, 13016, 9984, 8305, 5829, 1632, 1504, 1381, 5830, 2024, 5755, 1258, 12099, 6063, 12100, 12459, 8650, 12458, 6555, 13017, 6994, 2]
 // Exports: default
 
-// Module 13010 (useChatInputRefs)
+// Module 13011 (useChatInputRefs)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import MessageConstants from "MessageConstants" /* 5249 */;
@@ -14,10 +14,10 @@ import StickersUtils from "StickersUtils" /* 6555 */;
 import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6731 */;
 import DraftStore2 from "DraftStore" /* 8282 */;
 import useChatBottomManagerUIStore from "useChatBottomManagerUIStore" /* 9944 */;
-import LongPressMessageActionSheetUtils from "LongPressMessageActionSheetUtils" /* 12098 */;
-import PendingReplyActionCreators from "PendingReplyActionCreators" /* 12099 */;
-import ChatInputSendUtils from "ChatInputSendUtils" /* 12457 */;
-import ChatInputNativeCommandsDefault from "ChatInputNativeCommands" /* 13011 */;
+import LongPressMessageActionSheetUtils from "LongPressMessageActionSheetUtils" /* 12099 */;
+import PendingReplyActionCreators from "PendingReplyActionCreators" /* 12100 */;
+import ChatInputSendUtils from "ChatInputSendUtils" /* 12458 */;
+import ChatInputNativeCommandsDefault from "ChatInputNativeCommands" /* 13012 */;
 import react_mod from "react" /* 19 */;
 import ApplicationCommandStore from "ApplicationCommandStore" /* 8308 */;
 import StickersStore from "StickersStore" /* 6159 */;
@@ -408,7 +408,7 @@ export default function useChatInputRefs(chatInputProps) {
                 const tmp6 = require;
                 if (null != result1) {
                   const obj3 = { text: result1.content, threadCreationCallback };
-                  const tmp6Result = tmp6(12457);
+                  const tmp6Result = tmp6(12458);
                   const result2 = tmp6Result.chatInputCreateThread(obj3);
                   const current2 = chatInputRef.current;
                   if (current2 != null) {

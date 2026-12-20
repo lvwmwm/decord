@@ -1,10 +1,10 @@
-// Module ID: 20606
-// Function ID: 20607
+// Module ID: 20607
+// Function ID: 20608
 // Name: GuildSettingsModalModeration
-// Dependencies: [19, 5111, 5115, 5176, 9252, 1071, 21, 5244, 575, 504, 11685, 9251, 5761, 6948, 1113, 2195, 7712, 8103, 5304, 6885, 7919, 6946, 16909, 6949, 5762, 8253, 7410, 1506, 2]
+// Dependencies: [19, 5111, 5115, 5176, 9252, 1071, 21, 5244, 575, 504, 11685, 9251, 5761, 6948, 1113, 2195, 7712, 8103, 5304, 6885, 7919, 6946, 16910, 6949, 5762, 8253, 7410, 1506, 2]
 // Exports: default
 
-// Module 20606 (GuildSettingsModalModeration)
+// Module 20607 (GuildSettingsModalModeration)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
@@ -185,7 +185,7 @@ class GuildSettingsModalModeration extends PureComponent {
     const TableRadioGroup = self(6946).TableRadioGroup;
     intl = self(1113).intl;
     intl2 = self(1113).intl;
-    let obj2 = self(16909);
+    let obj2 = self(16910);
     const features = guild.features;
     verificationLevelOptions = obj2.generateVerificationLevelOptions(features.has(constants.COMMUNITY));
     return closure_12(TableRadioGroup, obj, "level-section");
@@ -233,7 +233,7 @@ class GuildSettingsModalModeration extends PureComponent {
     BI4ukC = self(1113).t.BI4ukC;
     const features = guild.features;
     obj3 = HelpdeskUtilsDefault;
-    const obj4 = self(16909);
+    const obj4 = self(16910);
     contentFilterOptions = obj4.generateContentFilterOptions(features.has(constants.COMMUNITY));
     return closure_12(TableRadioGroup, obj, "filter-section");
   }

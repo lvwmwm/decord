@@ -1,15 +1,15 @@
-// Module ID: 18839
-// Function ID: 18840
+// Module ID: 18840
+// Function ID: 18841
 // Name: CallTransferDevices
-// Dependencies: [5, 5444, 15644, 18840, 18841, 3535, 504, 1113, 2]
+// Dependencies: [5, 5444, 15645, 18841, 18842, 3535, 504, 1113, 2]
 // Exports: getLocalTransferDeviceInfo, useTransferDevice
 
-// Module 18839 (CallTransferDevices)
+// Module 18840 (CallTransferDevices)
 import _modDef3535 from "module_3535" /* 3535 */;
-import DeviceType from "DeviceType" /* 18840 */;
+import DeviceType from "DeviceType" /* 18841 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import SessionsStore from "SessionsStore" /* 5444 */;
-import CallTransferStore from "CallTransferStore" /* 15644 */;
+import CallTransferStore from "CallTransferStore" /* 15645 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -56,7 +56,7 @@ let obj = function _getLocalTransferDeviceInfo() {
         obj = { value, done: true };
         return obj;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {

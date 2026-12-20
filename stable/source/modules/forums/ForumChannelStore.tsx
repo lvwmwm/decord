@@ -1,10 +1,10 @@
-// Module ID: 12465
-// Function ID: 12466
+// Module ID: 12466
+// Function ID: 12467
 // Name: ForumChannelStore
 // Dependencies: [5093, 5103, 5102, 5104, 1265, 38, 8291, 560, 504, 2]
 // Exports: useForumChannelStore, useForumChannelStoreApi
 
-// Module 12465 (ForumChannelStore)
+// Module 12466 (ForumChannelStore)
 import _modDef38 from "module_38" /* 38 */;
 import ThreadSortOrder from "ThreadSortOrder" /* 5102 */;
 import ForumLayout from "ForumLayout" /* 5103 */;

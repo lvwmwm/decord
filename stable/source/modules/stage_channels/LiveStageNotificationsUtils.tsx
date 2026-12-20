@@ -1,10 +1,10 @@
-// Module ID: 14691
-// Function ID: 14692
+// Module ID: 14692
+// Function ID: 14693
 // Name: LiveStageNotificationsUtils
 // Dependencies: [5622, 5176, 1082, 504, 2]
 // Exports: useCanSendStageStartNotification, useDefaultSendStartStageNotificationToggle
 
-// Module 14691 (LiveStageNotificationsUtils)
+// Module 14692 (LiveStageNotificationsUtils)
 import Constants from "Constants" /* 1082 */;
 import GuildMemberCountStore from "GuildMemberCountStore" /* 5622 */;
 import PermissionStore from "PermissionStore" /* 5176 */;

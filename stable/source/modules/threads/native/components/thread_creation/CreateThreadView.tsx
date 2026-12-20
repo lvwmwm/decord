@@ -1,9 +1,9 @@
-// Module ID: 19565
-// Function ID: 19566
+// Module ID: 19566
+// Function ID: 19567
 // Name: CreateThreadView
-// Dependencies: [5, 32, 19, 17, 8282, 9986, 1071, 21, 5244, 575, 9985, 8305, 7667, 7694, 1634, 7353, 10621, 6798, 19566, 7712, 1113, 19568, 7661, 13005, 12982, 13685, 11729, 1507, 1258, 5621, 5811, 1099, 11073, 19567, 5827, 2]
+// Dependencies: [5, 32, 19, 17, 8282, 9986, 1071, 21, 5244, 575, 9985, 8305, 7667, 7694, 1634, 7353, 10621, 6798, 19567, 7712, 1113, 19569, 7661, 13006, 12983, 13686, 11729, 1507, 1258, 5621, 5811, 1099, 11073, 19568, 5827, 2]
 
-// Module 19565 (CreateThreadView)
+// Module 19566 (CreateThreadView)
 import nativeDefault from "native" /* 575 */;
 import DraftStore from "DraftStore" /* 8282 */;
 import DraftActionCreatorsDefault from "DraftActionCreators" /* 8305 */;
@@ -142,7 +142,7 @@ function CreateThreadViewInner(threadSettingsDraft) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -169,7 +169,7 @@ function CreateThreadViewInner(threadSettingsDraft) {
                   ref.current = false;
                   c5 = 0;
                   c7 = 3;
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: "+95" };
                 }
                 v1 = 2;
                 c7 = 1;
@@ -231,7 +231,7 @@ function CreateThreadViewInner(threadSettingsDraft) {
             ref.current = false;
           }
           c7 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         } catch (tmp59) {
           if (0 === c5) {
             c7 = 3;
@@ -270,7 +270,7 @@ function CreateThreadViewInner(threadSettingsDraft) {
   obj9 = { style: tmp.options, children: items7 };
   let obj10 = { style: tmp.optionsInner, children: items6 };
   const obj11 = { style: tmp.threadIconContainer, children: closure_13(tmp2(6798).ThreadIcon, { size: "lg" }) };
-  items6 = [closure_13(closure_6, obj11), closure_13(tmp12(19566), { ref: ref1, chatInputRef: ref, threadSettingsDraft, threadNameError: first, optional: tmp21 }), ];
+  items6 = [closure_13(closure_6, obj11), closure_13(tmp12(19567), { ref: ref1, chatInputRef: ref, threadSettingsDraft, threadNameError: first, optional: tmp21 }), ];
   let tmp23Result = null;
   const tmp25 = closure_7;
   if (!isForumLikeChannelResult) {
@@ -311,7 +311,7 @@ function CreateThreadViewInner(threadSettingsDraft) {
     const obj15 = { style: tmp.border };
     items8 = [tmp23(tmp24, obj15), ];
     const obj16 = { channelId: parentChannel.id, messageId: threadSettingsDraft.parentMessageId };
-    items8[1] = closure_13(threadSettingsDraft(19568).ThreadCreationStarterMessage, obj16);
+    items8[1] = closure_13(threadSettingsDraft(19569).ThreadCreationStarterMessage, obj16);
     tmp22Result = tmp22(tmp24, obj14);
   }
   items7[1] = tmp22Result;
@@ -319,16 +319,16 @@ function CreateThreadViewInner(threadSettingsDraft) {
   let tmp23Result2 = null;
   if (parentChannel.rateLimitPerUser > 0) {
     const obj17 = { children: closure_13(tmp24, obj18) };
-    obj18 = { style: tmp.typingWrapper, children: closure_13(parentChannel(13005), obj19) };
+    obj18 = { style: tmp.typingWrapper, children: closure_13(parentChannel(13006), obj19) };
     const LayerScope = tmp2(7661).LayerScope;
     obj19 = { channel: parentChannel, hasTypingText: false, slowmodeType: SlowmodeType.CreateThread };
     tmp23Result2 = tmp23(LayerScope, obj17);
   }
   items5[2] = tmp23Result2;
   const obj20 = { ref, channel: parentChannel, onJumpToPresent, screenIndex, secondaryTextFieldRef: ref1, threadCreationCallback: callback1 };
-  items5[3] = closure_13(parentChannel(12982), obj20);
+  items5[3] = closure_13(parentChannel(12983), obj20);
   const obj21 = { channelId: parentChannel.id };
-  items5[4] = closure_13(parentChannel(13685), obj21);
+  items5[4] = closure_13(parentChannel(13686), obj21);
   items3[1] = closure_14(tmp24, obj6);
   return closure_14(AnalyticsLocationProvider, obj5);
 }

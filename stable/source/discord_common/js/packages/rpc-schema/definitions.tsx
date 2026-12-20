@@ -1,9 +1,9 @@
-// Module ID: 16412
-// Function ID: 16413
+// Module ID: 16413
+// Function ID: 16414
 // Name: definitions
-// Dependencies: [1082, 12281, 7936, 14359, 1092, 5436, 2179, 5878, 2151, 16413, 16409, 16414, 5874, 5624, 10645, 16415, 2]
+// Dependencies: [1082, 12282, 7936, 14360, 1092, 5436, 2179, 5878, 2151, 16414, 16410, 16415, 5874, 5624, 10645, 16416, 2]
 
-// Module 16412 (definitions)
+// Module 16413 (definitions)
 import Constants2 from "Constants" /* 1082 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import EmbeddedActivityOrientationLockState2 from "EmbeddedActivityOrientationLockState" /* 2151 */;
@@ -14,12 +14,12 @@ import InviteTargetTypes from "InviteTargetTypes" /* 5874 */;
 import OAuth2Scopes from "OAuth2Scopes" /* 5878 */;
 import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7936 */;
 import StatusDisplayTypes from "StatusDisplayTypes" /* 10645 */;
-import ActivityPlatform from "ActivityPlatform" /* 14359 */;
-import ThermalStates from "ThermalStates" /* 16409 */;
-import SKUTypes from "SKUTypes" /* 16413 */;
-import discord_common_helpers from "discord_common/helpers" /* 16414 */;
-import contextMenuIcons from "contextMenuIcons" /* 16415 */;
-import Constants from "Constants" /* 12281 */;
+import ActivityPlatform from "ActivityPlatform" /* 14360 */;
+import ThermalStates from "ThermalStates" /* 16410 */;
+import SKUTypes from "SKUTypes" /* 16414 */;
+import discord_common_helpers from "discord_common/helpers" /* 16415 */;
+import contextMenuIcons from "contextMenuIcons" /* 16416 */;
+import Constants from "Constants" /* 12282 */;
 import size_mod from "module_2" /* 2 */;
 
 let ActivityIntent;

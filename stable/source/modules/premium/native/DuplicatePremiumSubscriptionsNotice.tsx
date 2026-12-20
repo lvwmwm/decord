@@ -1,13 +1,13 @@
-// Module ID: 14173
-// Function ID: 14174
+// Module ID: 14174
+// Function ID: 14175
 // Name: DuplicatePremiumSubscriptionsNotice
-// Dependencies: [5, 19, 10346, 1071, 21, 10262, 5950, 2180, 7667, 7694, 14174, 14175, 504, 10345, 14176, 8103, 1113, 2195, 1361, 2]
+// Dependencies: [5, 19, 10346, 1071, 21, 10262, 5950, 2180, 7667, 7694, 14175, 14176, 504, 10345, 14177, 8103, 1113, 2195, 1361, 2]
 // Exports: default
 
-// Module 14173 (DuplicatePremiumSubscriptionsNotice)
+// Module 14174 (DuplicatePremiumSubscriptionsNotice)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import DuplicatePremiumSubscriptionsUtils from "DuplicatePremiumSubscriptionsUtils" /* 14175 */;
+import DuplicatePremiumSubscriptionsUtils from "DuplicatePremiumSubscriptionsUtils" /* 14176 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import ApplePurchasesStore from "ApplePurchasesStore" /* 10346 */;
@@ -34,7 +34,7 @@ let obj = function _openAppleSubscriptionManagement() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -74,7 +74,7 @@ let obj = function _openAppleSubscriptionManagement() {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp17) {
           tmp18 = c3;

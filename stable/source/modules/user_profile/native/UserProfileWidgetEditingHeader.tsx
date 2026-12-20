@@ -1,10 +1,10 @@
-// Module ID: 16650
-// Function ID: 16651
+// Module ID: 16651
+// Function ID: 16652
 // Name: UserProfileWidgetEditingHeader
-// Dependencies: [19, 17, 502, 8791, 21, 5244, 575, 504, 15118, 5762, 1113, 5776, 9571, 8906, 5671, 15925, 2125, 8106, 13156, 16651, 2]
+// Dependencies: [19, 17, 502, 8791, 21, 5244, 575, 504, 15119, 5762, 1113, 5776, 9571, 8906, 5671, 15926, 2125, 8106, 13157, 16652, 2]
 // Exports: default
 
-// Module 16650 (UserProfileWidgetEditingHeader)
+// Module 16651 (UserProfileWidgetEditingHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
@@ -44,7 +44,7 @@ export default function UserProfileWidgetEditingHeader() {
   let obj = stateFromStores(504);
   const items = [AuthenticationStore];
   stateFromStores = obj.useStateFromStores(items, () => id.getId());
-  let obj2 = stateFromStores(15118);
+  let obj2 = stateFromStores(15119);
   const length = obj2.useBoardWidgets(stateFromStores).length;
   const ref = react.useRef(null);
   let obj3 = { style: tmp.header, children: items1 };
@@ -62,7 +62,7 @@ export default function UserProfileWidgetEditingHeader() {
       const obj2 = { userId: stateFromStores, action: constants.PRESS_ADD_WIDGET };
       const result = obj.trackUserProfileEditAction(obj2);
       const obj3 = ActionSheetActionCreatorsDefault;
-      obj3.openLazy(asyncRequire(15925, dependencyMap.paths), "UserProfileWidgetAddActionSheet");
+      obj3.openLazy(asyncRequire(15926, dependencyMap.paths), "UserProfileWidgetAddActionSheet");
     }
   };
   const Button = stateFromStores(5776).Button;
@@ -80,12 +80,12 @@ export default function UserProfileWidgetEditingHeader() {
     onPress() {
       const obj = ActionSheetActionCreatorsDefault;
       const obj2 = { returnFocusRef: ref };
-      return obj.openLazy(asyncRequire(16651, dependencyMap.paths), "UserProfileWidgetReorderActionSheet", obj2);
+      return obj.openLazy(asyncRequire(16652, dependencyMap.paths), "UserProfileWidgetReorderActionSheet", obj2);
     }
   };
   const IconButton = stateFromStores(8106).IconButton;
   obj8 = { size: "sm", color: ref(575).colors.ICON_DEFAULT };
-  ArrowsUpDownIcon = stateFromStores(13156).ArrowsUpDownIcon;
+  ArrowsUpDownIcon = stateFromStores(13157).ArrowsUpDownIcon;
   intl3 = stateFromStores(1113).intl;
   items1[2] = closure_7(IconButton, obj7);
   return closure_8(View, obj3);

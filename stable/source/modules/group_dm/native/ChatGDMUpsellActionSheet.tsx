@@ -1,10 +1,10 @@
-// Module ID: 12193
-// Function ID: 12194
+// Module ID: 12194
+// Function ID: 12195
 // Name: ChatGDMUpsellActionSheet
-// Dependencies: [19, 17, 21, 5244, 575, 1634, 5275, 5076, 5671, 7653, 12194, 5776, 1113, 6996, 5762, 12197, 5967, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 1634, 5275, 5076, 5671, 7653, 12195, 5776, 1113, 6996, 5762, 12198, 5967, 2]
 // Exports: default
 
-// Module 12193 (ChatGDMUpsellActionSheet)
+// Module 12194 (ChatGDMUpsellActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
@@ -68,7 +68,7 @@ export default function ChatGDMUpsellActionSheet(onClick) {
     onClick();
   }, items);
   let obj = { showGradient: true, scrollable: true, startExpanded: true, header: closure_5(View, obj2), footer: closure_6(View, obj3), children: closure_6(BottomSheetScrollView, obj8) };
-  obj2 = { style: tmp.titleImage, children: closure_5(onClick(12194).ChatGDMUpsellImage, { resizeMode: "contain" }) };
+  obj2 = { style: tmp.titleImage, children: closure_5(onClick(12195).ChatGDMUpsellImage, { resizeMode: "contain" }) };
   const BottomSheet = onClick(7653).BottomSheet;
   obj3 = { style: items1, children: items2 };
   items1 = [tmp.footer, ];
@@ -103,7 +103,7 @@ export default function ChatGDMUpsellActionSheet(onClick) {
   const obj12 = { style: tmp.innerContainer, children: items4 };
   items4 = [, ];
   const obj11 = { style: tmp.noticeContainer, children: items5 };
-  const obj13 = { style: tmp.item, children: closure_5(onClick(12197).TimerIcon, { size: "sm" }) };
+  const obj13 = { style: tmp.item, children: closure_5(onClick(12198).TimerIcon, { size: "sm" }) };
   items4[0] = closure_5(View, obj13);
   const obj14 = { style: tmp.text, variant: "body-sm/medium", color: "text-default", children: intl5.string(onClick(1113).t.Fq3DJb) };
   const Text3 = onClick(5762).Text;

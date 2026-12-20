@@ -1,21 +1,18 @@
 // Module ID: 20854
 // Function ID: 20855
 // Name: createCompounder
-// Dependencies: [5539, 20855, 20859]
+// Dependencies: [20855, 20862]
 
 // Module 20854 (createCompounder)
-import arrayReduce from "arrayReduce" /* 5539 */;
-import words from "words" /* 20855 */;
-import deburr from "deburr" /* 20859 */;
+import createCompounder from "createCompounder" /* 20855 */;
+import capitalize from "capitalize" /* 20862 */;
 
-let closure_2 = RegExp("['\u2019]", "g");
 
-export default function createCompounder(arg0) {
-  let closure_0 = arg0;
-  return (arg0) => {
-    const tmp = arrayReduce;
-    const tmp2 = words;
-    const str = deburr(arg0);
-    return tmp(tmp2(str.replace(closure_2, "")), closure_0, "");
-  };
-};
+export default createCompounder((arg0, str, arg2) => {
+  const formatted = str.toLowerCase();
+  let tmp2 = formatted;
+  if (arg2) {
+    tmp2 = capitalize(formatted);
+  }
+  return arg0 + tmp2;
+});

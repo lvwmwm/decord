@@ -1,10 +1,10 @@
-// Module ID: 14887
-// Function ID: 14888
+// Module ID: 14888
+// Function ID: 14889
 // Name: useAvatarDecorationSections
-// Dependencies: [32, 19, 8352, 8368, 563, 8364, 1113, 14888, 2]
+// Dependencies: [32, 19, 8352, 8368, 563, 8364, 1113, 14889, 2]
 // Exports: default
 
-// Module 14887 (useAvatarDecorationSections)
+// Module 14888 (useAvatarDecorationSections)
 import react from "react" /* 19 */;
 import intl4 from "intl" /* 1113 */;
 import CollectiblesUtils from "CollectiblesUtils" /* 8364 */;
@@ -80,7 +80,7 @@ export default function useAvatarDecorationSections() {
     items1[2] = obj4;
     return items1.filter((items) => items.items.length > 0);
   }, items2);
-  return first(14888)(tmp5, obj.PREVIEW);
+  return first(14889)(tmp5, obj.PREVIEW);
 };
 export { Section };
 export const NONE_ITEM = obj2;

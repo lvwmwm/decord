@@ -1,10 +1,10 @@
-// Module ID: 15478
-// Function ID: 15479
+// Module ID: 15479
+// Function ID: 15480
 // Name: subscriptionSettingsDeepLink
-// Dependencies: [5, 2185, 1071, 8274, 15479, 5671, 1113, 1258, 5993, 2]
+// Dependencies: [5, 2185, 1071, 8274, 15480, 5671, 1113, 1258, 5993, 2]
 // Exports: openSubscriptionSettingsFromDeepLink
 
-// Module 15478 (subscriptionSettingsDeepLink)
+// Module 15479 (subscriptionSettingsDeepLink)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5993 */;
 import openUserSettings from "openUserSettings" /* 8274 */;
@@ -80,7 +80,7 @@ let obj = function _openSubscriptionSettingsFromDeepLink() {
         let obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c3;
@@ -114,7 +114,7 @@ let obj = function _openSubscriptionSettingsFromDeepLink() {
           closure_130_11();
           closure_130_8();
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         } else if (arg0 === 1) {
           c5 = 3;
           throw value;
@@ -142,7 +142,7 @@ let obj = function _openSubscriptionSettingsFromDeepLink() {
             showSubscriptionPicker();
           }
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
         const tmp28 = hasGuild;
         if (tmp28) {

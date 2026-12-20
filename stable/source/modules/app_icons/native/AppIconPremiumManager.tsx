@@ -1,9 +1,9 @@
-// Module ID: 20337
-// Function ID: 20338
+// Module ID: 20338
+// Function ID: 20339
 // Name: AppIconPremiumManager
-// Dependencies: [5, 16368, 1389, 10100, 1071, 5269, 3, 5270, 7620, 1381, 14106, 5272, 5273, 5275, 5076, 2180, 1258, 2]
+// Dependencies: [5, 16369, 1389, 10100, 1071, 5269, 3, 5270, 7620, 1381, 14107, 5272, 5273, 5275, 5076, 2180, 1258, 2]
 
-// Module 20337 (AppIconPremiumManager)
+// Module 20338 (AppIconPremiumManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
@@ -12,7 +12,7 @@ import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5269 */;
 import AppIconTypes from "AppIconTypes" /* 5270 */;
 import AppIconConstants from "AppIconConstants" /* 10100 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import HexagonCampaignPersistedStore from "HexagonCampaignPersistedStore" /* 16368 */;
+import HexagonCampaignPersistedStore from "HexagonCampaignPersistedStore" /* 16369 */;
 import UserStore from "UserStore" /* 1389 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 import size from "module_2" /* 2 */;
@@ -69,7 +69,7 @@ class AppIconPremiumManager extends AutomaticLifecycleManager {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -147,7 +147,7 @@ class AppIconPremiumManager extends AutomaticLifecycleManager {
                     id = _undefined2.id;
                   } else {
                     c7 = 3;
-                    return { value: "JSON", done: "JSON" };
+                    return { value: "JSON", done: "+95" };
                   }
                 }
               }
@@ -191,7 +191,7 @@ class AppIconPremiumManager extends AutomaticLifecycleManager {
               }
             }
             c7 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp88) {
           c7 = 3;

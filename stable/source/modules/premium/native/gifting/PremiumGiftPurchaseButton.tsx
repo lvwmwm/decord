@@ -1,10 +1,10 @@
-// Module ID: 13988
-// Function ID: 13989
+// Module ID: 13989
+// Function ID: 13990
 // Name: PremiumGiftPurchaseButton
 // Dependencies: [19, 17, 8907, 9634, 1071, 21, 5244, 575, 7353, 1506, 10481, 10262, 504, 9638, 10509, 8792, 10292, 10479, 11861, 1113, 10510, 10512, 2945, 10051, 10514, 10505, 7694, 5762, 5776, 5827, 2]
 // Exports: default
 
-// Module 13988 (PremiumGiftPurchaseButton)
+// Module 13989 (PremiumGiftPurchaseButton)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ChatInputUtils from "ChatInputUtils" /* 5827 */;

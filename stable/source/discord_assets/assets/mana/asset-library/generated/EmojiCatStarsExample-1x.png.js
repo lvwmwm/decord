@@ -1,8 +1,8 @@
-// Module ID: 12999
-// Function ID: 13000
+// Module ID: 13000
+// Function ID: 13001
 // Dependencies: [2]
 
-// Module 12999
+// Module 13000
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/EmojiCatStarsExample-1x.png.js");

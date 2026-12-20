@@ -1,17 +1,14 @@
 // Module ID: 16326
 // Function ID: 16327
-// Dependencies: [16273, 16324, 16307]
+// Dependencies: [16274, 16275]
 
 // Module 16326
-import _mod16273 from "module_16273" /* 16273 */;
-import _mod16307 from "module_16307" /* 16307 */;
-import defineProperty2 from "defineProperty2" /* 16324 */;
+import _mod16274 from "module_16274" /* 16274 */;
+import _mod16275 from "module_16275" /* 16275 */;
 
+const f68160 = () => 42 !== Object.defineProperty(() => {
 
-export default _mod16273 ? ((arg0, arg1, arg2) => {
-  const obj = defineProperty2;
-  return obj.f(arg0, arg1, _mod16307(1, arg2));
-}) : ((arg0, arg1, arg2) => {
-  arg0[arg1] = arg2;
-  return arg0;
-});
+}, "prototype", { value: 42, writable: false }).prototype;
+_mod16274 && _mod16275(f68160);
+
+export default _mod16274 && _mod16275(f68160);

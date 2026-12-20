@@ -1,10 +1,10 @@
-// Module ID: 19245
-// Function ID: 19246
+// Module ID: 19246
+// Function ID: 19247
 // Name: ConjureChatHeader
 // Dependencies: [19, 17, 9090, 21, 5244, 575, 1634, 9105, 9091, 2]
 // Exports: default
 
-// Module 19245 (ConjureChatHeader)
+// Module 19246 (ConjureChatHeader)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import react_native from "react-native" /* 9090 */;

@@ -1,15 +1,15 @@
-// Module ID: 12481
-// Function ID: 12482
+// Module ID: 12482
+// Function ID: 12483
 // Name: ForumPostGridFooter
-// Dependencies: [19, 17, 1071, 21, 5244, 575, 12482, 12484, 12485, 11827, 2]
+// Dependencies: [19, 17, 1071, 21, 5244, 575, 12483, 12485, 12486, 11827, 2]
 // Exports: default
 
-// Module 12481 (ForumPostGridFooter)
+// Module 12482 (ForumPostGridFooter)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import useTypingUsersIds from "useTypingUsersIds" /* 12482 */;
-import ForumPostMessageCountDefault from "ForumPostMessageCount" /* 12484 */;
+import useTypingUsersIds from "useTypingUsersIds" /* 12483 */;
+import ForumPostMessageCountDefault from "ForumPostMessageCount" /* 12485 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;
@@ -22,7 +22,7 @@ let size;
 let tmp2;
 let tmp8;
 const ForumPostReactions = tmp2(11827);
-const ForumPostTypingUsersDefault = tmp8(12485);
+const ForumPostTypingUsersDefault = tmp8(12486);
 const View = react_native.View;
 const AnalyticsObjects = Constants.AnalyticsObjects;
 ({ jsx: hasOwnProperty, Fragment: metroRequire, jsxs: metroImportDefault } = Fragment);

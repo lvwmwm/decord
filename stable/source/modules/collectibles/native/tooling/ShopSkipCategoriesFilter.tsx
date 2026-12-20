@@ -1,10 +1,10 @@
-// Module ID: 17934
-// Function ID: 17935
+// Module ID: 17935
+// Function ID: 17936
 // Name: ShopSkipCategoriesFilter
 // Dependencies: [19, 17, 8352, 21, 5244, 575, 504, 5761, 5762, 8351, 2]
 // Exports: ShopSkipCategoriesFilter
 
-// Module 17934 (ShopSkipCategoriesFilter)
+// Module 17935 (ShopSkipCategoriesFilter)
 import nativeDefault from "native" /* 575 */;
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8351 */;
 import react from "react" /* 19 */;

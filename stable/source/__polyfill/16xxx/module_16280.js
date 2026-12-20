@@ -1,18 +1,11 @@
 // Module ID: 16280
 // Function ID: 16281
-// Dependencies: [16281]
+// Dependencies: [16278]
 
 // Module 16280
-import _mod16281 from "module_16281" /* 16281 */;
+import _mod16278 from "module_16278" /* 16278 */;
 
+let closure_0 = _mod16278({}.toString);
+let closure_1 = _mod16278("".slice);
 
-export default function(arg0) {
-  if (_mod16281(arg0)) {
-    const self = this;
-    const self2 = this;
-    const tmp2 = new TypeError("Can't call method on " + arg0);
-    throw tmp2;
-  } else {
-    return arg0;
-  }
-};
+export default (arg0) => closure_1(closure_0(arg0), 8, -1);

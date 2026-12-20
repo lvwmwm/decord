@@ -1,9 +1,9 @@
-// Module ID: 13704
-// Function ID: 13705
+// Module ID: 13705
+// Function ID: 13706
 // Name: GuildInviteIcon
 // Dependencies: [19, 17, 21, 5244, 575, 5304, 1113, 1416, 5958, 2159, 1188, 2]
 
-// Module 13704 (GuildInviteIcon)
+// Module 13705 (GuildInviteIcon)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

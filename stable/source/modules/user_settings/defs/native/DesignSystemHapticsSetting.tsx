@@ -1,9 +1,9 @@
-// Module ID: 18044
-// Function ID: 18045
+// Module ID: 18045
+// Function ID: 18046
 // Name: DesignSystemHapticsSetting
-// Dependencies: [8486, 1071, 11884, 18045, 2]
+// Dependencies: [8486, 1071, 11884, 18046, 2]
 
-// Module 18044 (DesignSystemHapticsSetting)
+// Module 18045 (DesignSystemHapticsSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 8486 */;
 import SettingBuilders from "SettingBuilders" /* 11884 */;

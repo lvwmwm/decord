@@ -1,10 +1,10 @@
-// Module ID: 13102
-// Function ID: 13103
+// Module ID: 13103
+// Function ID: 13104
 // Name: CommandRowButton
-// Dependencies: [5, 32, 19, 21, 12498, 12271, 12461, 8316, 6870, 5776, 1113, 5969, 575, 2]
+// Dependencies: [5, 32, 19, 21, 12499, 12272, 12462, 8316, 6870, 5776, 1113, 5969, 575, 2]
 // Exports: default, useCommandRowSend
 
-// Module 13102 (CommandRowButton)
+// Module 13103 (CommandRowButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
@@ -71,7 +71,7 @@ export function useCommandRowSend(command) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c3;
@@ -120,7 +120,7 @@ export function useCommandRowSend(command) {
           c3 = 0;
           closure_128_5(false);
           c4 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp25) {
         onExecuteCommand = tmp25;

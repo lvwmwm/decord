@@ -1,16 +1,16 @@
-// Module ID: 14669
-// Function ID: 14670
+// Module ID: 14670
+// Function ID: 14671
 // Name: GuildProfileCreateTagUpsell
-// Dependencies: [19, 17, 21, 5244, 14670, 14672, 14673, 5671, 14674, 7694, 5762, 1113, 2]
+// Dependencies: [19, 17, 21, 5244, 14671, 14673, 14674, 5671, 14675, 7694, 5762, 1113, 2]
 // Exports: default
 
-// Module 14669 (GuildProfileCreateTagUpsell)
+// Module 14670 (GuildProfileCreateTagUpsell)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
-import GuildTagAnalytics from "GuildTagAnalytics" /* 14673 */;
-import openGuildTagCreateFlowDefault from "openGuildTagCreateFlow" /* 14674 */;
+import GuildTagAnalytics from "GuildTagAnalytics" /* 14674 */;
+import openGuildTagCreateFlowDefault from "openGuildTagCreateFlow" /* 14675 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
@@ -27,8 +27,8 @@ export default function GuildProfileCreateTagUpsell(guildId) {
   let creatableGuilds;
   let tmp3 = dependencyMap;
   const tmp = closure_5();
-  let obj = guildId(14670);
-  const guildTagCreationUpsell = obj.useGuildTagCreationUpsell(GuildProfileCreateTagUpsell_str, creatableGuilds(14672));
+  let obj = guildId(14671);
+  const guildTagCreationUpsell = obj.useGuildTagCreationUpsell(GuildProfileCreateTagUpsell_str, creatableGuilds(14673));
   creatableGuilds = guildTagCreationUpsell.creatableGuilds;
   let tmp5 = null;
   if (guildTagCreationUpsell.isUpsellVisible) {

@@ -1,10 +1,10 @@
-// Module ID: 14956
-// Function ID: 14957
+// Module ID: 14957
+// Function ID: 14958
 // Name: createConjureProjectLinkEmbed
-// Dependencies: [17, 12961, 5244, 575, 10891, 5627, 11924, 8446, 1113, 4381, 12963, 11929, 11925, 2]
+// Dependencies: [17, 12962, 5244, 575, 10891, 5627, 11924, 8446, 1113, 4381, 12964, 11929, 11925, 2]
 // Exports: default
 
-// Module 14956 (createConjureProjectLinkEmbed)
+// Module 14957 (createConjureProjectLinkEmbed)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5627 */;
@@ -13,8 +13,8 @@ import conjureDefaultAppIcon2 from "conjureDefaultAppIcon" /* 10891 */;
 import conjureProjectLinkCard2 from "conjureProjectLinkCard" /* 11924 */;
 import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 11925 */;
 import conjureProjectLinkExpansion from "conjureProjectLinkExpansion" /* 11929 */;
-import CodedLinksConstants from "CodedLinksConstants" /* 12961 */;
-import CodedLinksTypes from "CodedLinksTypes" /* 12963 */;
+import CodedLinksConstants from "CodedLinksConstants" /* 12962 */;
+import CodedLinksTypes from "CodedLinksTypes" /* 12964 */;
 import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
@@ -108,9 +108,9 @@ export default function createConjureProjectLinkEmbed(applicationId, ticket, the
         };
         const merged3 = Object.assign(obj2);
         if (null != tmp21) {
-          INFO_ONLY = tmp(12963).ConjureProjectEmbedDisplayType.READY;
+          INFO_ONLY = tmp(12964).ConjureProjectEmbedDisplayType.READY;
         } else {
-          INFO_ONLY = tmp(12963).ConjureProjectEmbedDisplayType.INFO_ONLY;
+          INFO_ONLY = tmp(12964).ConjureProjectEmbedDisplayType.INFO_ONLY;
         }
         tmp25 = null;
         if ("" !== str3) {

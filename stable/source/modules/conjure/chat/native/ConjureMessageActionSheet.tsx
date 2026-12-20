@@ -1,10 +1,10 @@
-// Module ID: 19336
-// Function ID: 19337
+// Module ID: 19337
+// Function ID: 19338
 // Name: ConjureMessageActionSheet
-// Dependencies: [19, 21, 5813, 5671, 7701, 5953, 1113, 5971, 7709, 7711, 4381, 19337, 6941, 12435, 17256, 17970, 2]
+// Dependencies: [19, 21, 5813, 5671, 7701, 5953, 1113, 5971, 7709, 7711, 4381, 19338, 6941, 12436, 17257, 17971, 2]
 // Exports: openMessageAuthorProfile, showConjureMessageActions
 
-// Module 19336 (ConjureMessageActionSheet)
+// Module 19337 (ConjureMessageActionSheet)
 import intl6 from "intl" /* 1113 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5671 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;

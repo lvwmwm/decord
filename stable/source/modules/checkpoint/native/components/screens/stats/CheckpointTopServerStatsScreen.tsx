@@ -1,10 +1,10 @@
-// Module ID: 12915
-// Function ID: 12916
+// Module ID: 12916
+// Function ID: 12917
 // Name: CheckpointTopServerStatsScreen
-// Dependencies: [17, 12639, 6173, 21, 5244, 575, 12882, 504, 6544, 1113, 3599, 12872, 12912, 6708, 12914, 12911, 10799, 12874, 12904, 12903, 12905, 2]
+// Dependencies: [17, 12640, 6173, 21, 5244, 575, 12883, 504, 6544, 1113, 3599, 12873, 12913, 6708, 12915, 12912, 10799, 12875, 12905, 12904, 12906, 2]
 // Exports: default
 
-// Module 12915 (CheckpointTopServerStatsScreen)
+// Module 12916 (CheckpointTopServerStatsScreen)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -12,16 +12,16 @@ import _modDef3599 from "module_3599" /* 3599 */;
 import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6544 */;
 import GuildIcon from "GuildIcon" /* 6708 */;
 import ServerIcon from "ServerIcon" /* 10799 */;
-import CheckpointScreenDefault from "CheckpointScreen" /* 12872 */;
-import CheckpointTextDefault from "CheckpointText" /* 12874 */;
-import useIsCheckpointWide from "useIsCheckpointWide" /* 12882 */;
-import CheckpointCountUpStatNumberDefault from "CheckpointCountUpStatNumber" /* 12903 */;
-import CheckpointNumberUtils from "CheckpointNumberUtils" /* 12904 */;
-import CheckpointEmphasisDefault from "CheckpointEmphasis" /* 12905 */;
-import CheckpointGuildStatsDefault from "CheckpointGuildStats" /* 12911 */;
-import CheckpointRankTagDefault from "CheckpointRankTag" /* 12912 */;
-import CheckpointTruncatedTextDefault from "CheckpointTruncatedText" /* 12914 */;
-import CheckpointStore from "CheckpointStore" /* 12639 */;
+import CheckpointScreenDefault from "CheckpointScreen" /* 12873 */;
+import CheckpointTextDefault from "CheckpointText" /* 12875 */;
+import useIsCheckpointWide from "useIsCheckpointWide" /* 12883 */;
+import CheckpointCountUpStatNumberDefault from "CheckpointCountUpStatNumber" /* 12904 */;
+import CheckpointNumberUtils from "CheckpointNumberUtils" /* 12905 */;
+import CheckpointEmphasisDefault from "CheckpointEmphasis" /* 12906 */;
+import CheckpointGuildStatsDefault from "CheckpointGuildStats" /* 12912 */;
+import CheckpointRankTagDefault from "CheckpointRankTag" /* 12913 */;
+import CheckpointTruncatedTextDefault from "CheckpointTruncatedText" /* 12915 */;
+import CheckpointStore from "CheckpointStore" /* 12640 */;
 import CheckpointConstants from "CheckpointConstants" /* 6173 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;

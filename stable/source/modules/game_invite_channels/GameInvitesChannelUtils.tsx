@@ -1,10 +1,10 @@
-// Module ID: 12490
-// Function ID: 12491
+// Module ID: 12491
+// Function ID: 12492
 // Name: GameInvitesChannelUtils
-// Dependencies: [109, 19, 5093, 1071, 5100, 8294, 9212, 504, 11068, 11600, 38, 9379, 7668, 12491, 5624, 9375, 6166, 2]
+// Dependencies: [109, 19, 5093, 1071, 5100, 8294, 9212, 504, 11068, 11600, 38, 9379, 7668, 12492, 5624, 9375, 6166, 2]
 // Exports: canInviteToActivity, deriveThreadName, maxedAppliedForumPostTags, useFirstMessage, useGameInviteVoiceChatState, useGameInvitesActiveAndArchivedThreads, useGameInvitesChannelOfficialApplication, useIsGameInvitePostVoiceEnabled, useIsGameInvitesPost, useSubscribeToGameInvitePostAuthors
 
-// Module 12490 (GameInvitesChannelUtils)
+// Module 12491 (GameInvitesChannelUtils)
 import react from "react" /* 19 */;
 import _modDef38 from "module_38" /* 38 */;
 import ChannelConstants from "ChannelConstants" /* 5100 */;

@@ -1,10 +1,10 @@
-// Module ID: 21102
-// Function ID: 21103
+// Module ID: 21103
+// Function ID: 21104
 // Name: ErrorScreen
-// Dependencies: [5, 32, 19, 17, 21, 5244, 575, 1506, 21081, 21085, 5762, 1113, 5761, 5776, 5910, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5244, 575, 1506, 21082, 21086, 5762, 1113, 5761, 5776, 5910, 2]
 // Exports: default
 
-// Module 21102 (ErrorScreen)
+// Module 21103 (ErrorScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -52,7 +52,7 @@ export default function ErrorScreen() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         let c3;
@@ -99,7 +99,7 @@ export default function ErrorScreen() {
             c3 = 0;
             closure_129_0(false);
             c5 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp29) {
           closure_2 = tmp29;

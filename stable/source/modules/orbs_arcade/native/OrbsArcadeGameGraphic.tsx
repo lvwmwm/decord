@@ -1,10 +1,10 @@
-// Module ID: 17220
-// Function ID: 17221
+// Module ID: 17221
+// Function ID: 17222
 // Name: OrbsArcadeGameGraphic
 // Dependencies: [32, 19, 17, 5245, 21, 5244, 575, 504, 9851, 8953, 5958, 2]
 // Exports: default, hasOrbsArcadeGameGraphic
 
-// Module 17220 (OrbsArcadeGameGraphic)
+// Module 17221 (OrbsArcadeGameGraphic)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

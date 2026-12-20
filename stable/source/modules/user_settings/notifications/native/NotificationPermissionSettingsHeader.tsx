@@ -1,16 +1,16 @@
-// Module ID: 17677
-// Function ID: 17678
+// Module ID: 17678
+// Function ID: 17679
 // Name: NotificationPermissionSettingsHeader
-// Dependencies: [19, 17, 1071, 13425, 21, 5244, 575, 13426, 1258, 6859, 10912, 5762, 1113, 5776, 2]
+// Dependencies: [19, 17, 1071, 13426, 21, 5244, 575, 13427, 1258, 6859, 10912, 5762, 1113, 5776, 2]
 // Exports: default
 
-// Module 17677 (NotificationPermissionSettingsHeader)
+// Module 17678 (NotificationPermissionSettingsHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
-import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13425 */;
+import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13426 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
@@ -56,7 +56,7 @@ export default function NotificationPermissionSettingsHeader() {
   let obj4;
   let obj6;
   let tmp = closure_13();
-  let obj = canSeePushNotificationNudge(13426);
+  let obj = canSeePushNotificationNudge(13427);
   canSeePushNotificationNudge = obj.useCanSeePushNotificationNudge();
   const items = [canSeePushNotificationNudge];
   const effect = react.useEffect(() => {

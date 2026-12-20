@@ -1,9 +1,9 @@
-// Module ID: 20180
-// Function ID: 20181
+// Module ID: 20181
+// Function ID: 20182
 // Name: VoicePanelAnimatedActivityCard
-// Dependencies: [32, 19, 5092, 9945, 5093, 11691, 11689, 1071, 2150, 12281, 21, 5244, 575, 11690, 19084, 504, 20181, 9963, 7673, 13049, 7667, 7694, 11159, 16013, 1659, 1712, 9935, 7024, 2151, 1500, 9930, 20182, 14342, 20183, 20184, 20188, 5304, 2]
+// Dependencies: [32, 19, 5092, 9945, 5093, 11691, 11689, 1071, 2150, 12282, 21, 5244, 575, 11690, 19085, 504, 20182, 9963, 7673, 13050, 7667, 7694, 11159, 16014, 1659, 1712, 9935, 7024, 2151, 1500, 9930, 20183, 14343, 20184, 20185, 20189, 5304, 2]
 
-// Module 20180 (VoicePanelAnimatedActivityCard)
+// Module 20181 (VoicePanelAnimatedActivityCard)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import useWindowDimensions from "useWindowDimensions" /* 1500 */;
@@ -14,7 +14,7 @@ import native from "native" /* 5304 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
 import fetchShelf from "fetchShelf" /* 9963 */;
 import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11689 */;
-import Constants3 from "Constants" /* 12281 */;
+import Constants3 from "Constants" /* 12282 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;

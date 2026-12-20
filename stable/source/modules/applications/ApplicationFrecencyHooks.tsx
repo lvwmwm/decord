@@ -1,10 +1,10 @@
-// Module ID: 13118
-// Function ID: 13119
+// Module ID: 13119
+// Function ID: 13120
 // Name: ApplicationFrecencyHooks
 // Dependencies: [19, 9972, 1081, 5073, 504, 11, 8314, 2]
 // Exports: useSortApplicationsViaFrecency
 
-// Module 13118 (ApplicationFrecencyHooks)
+// Module 13119 (ApplicationFrecencyHooks)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import react from "react" /* 19 */;

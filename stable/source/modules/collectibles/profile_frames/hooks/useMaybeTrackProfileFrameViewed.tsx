@@ -1,10 +1,10 @@
-// Module ID: 15760
-// Function ID: 15761
+// Module ID: 15761
+// Function ID: 15762
 // Name: useMaybeTrackProfileFrameViewed
 // Dependencies: [19, 8352, 563, 8906, 2]
 // Exports: default
 
-// Module 15760 (useMaybeTrackProfileFrameViewed)
+// Module 15761 (useMaybeTrackProfileFrameViewed)
 import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8906 */;
 import react from "react" /* 19 */;
 import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8352 */;

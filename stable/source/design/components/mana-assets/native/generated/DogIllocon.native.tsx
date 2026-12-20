@@ -1,27 +1,27 @@
-// Module ID: 19394
-// Function ID: 19395
+// Module ID: 19395
+// Function ID: 19396
 // Name: DogIllocon
-// Dependencies: [19, 21, 19395, 19396, 19397, 6957, 5958, 2]
+// Dependencies: [19, 21, 19396, 19397, 19398, 6957, 5958, 2]
 // Exports: DogIllocon
 
-// Module 19394 (DogIllocon)
+// Module 19395 (DogIllocon)
 import Fragment from "Fragment" /* 21 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import react_native from "react-native" /* 6957 */;
-import _modDef19395 from "module_19395" /* 19395 */;
 import _modDef19396 from "module_19396" /* 19396 */;
 import _modDef19397 from "module_19397" /* 19397 */;
+import _modDef19398 from "module_19398" /* 19398 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef19395 };
+let obj2 = { uri: _modDef19396 };
 obj[1] = obj2;
-obj[2] = { uri: _modDef19396 };
-({ uri: _modDef19396 });
-obj[3] = { uri: _modDef19397 };
+obj[2] = { uri: _modDef19397 };
 ({ uri: _modDef19397 });
+obj[3] = { uri: _modDef19398 };
+({ uri: _modDef19398 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/DogIllocon.native.tsx");
 

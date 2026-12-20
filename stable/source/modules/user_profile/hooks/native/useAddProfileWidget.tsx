@@ -1,18 +1,18 @@
-// Module ID: 15921
-// Function ID: 15922
+// Module ID: 15922
+// Function ID: 15923
 // Name: useAddProfileWidget
-// Dependencies: [19, 502, 8791, 1071, 10444, 15001, 5953, 1113, 15003, 8906, 5671, 5415, 2]
+// Dependencies: [19, 502, 8791, 1071, 10444, 15002, 5953, 1113, 15004, 8906, 5671, 5415, 2]
 // Exports: default
 
-// Module 15921 (useAddProfileWidget)
+// Module 15922 (useAddProfileWidget)
 import Constants2 from "Constants" /* 1071 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5415 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
 import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8906 */;
 import useOpenProfileSettingsDefault from "useOpenProfileSettings" /* 10444 */;
-import WidgetUtils from "WidgetUtils" /* 15001 */;
-import UserWidgetLimits from "UserWidgetLimits" /* 15003 */;
+import WidgetUtils from "WidgetUtils" /* 15002 */;
+import UserWidgetLimits from "UserWidgetLimits" /* 15004 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Constants from "Constants" /* 8791 */;

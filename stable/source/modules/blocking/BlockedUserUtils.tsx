@@ -1,10 +1,10 @@
-// Module ID: 15684
-// Function ID: 15685
+// Module ID: 15685
+// Function ID: 15686
 // Name: BlockedUserUtils
 // Dependencies: [5186, 1257, 2]
 // Exports: filterOutBlockedOrIgnoredUserIds, filterOutBlockedOrIgnoredUsers, hasBlockedOrIgnoredUserIds
 
-// Module 15684 (BlockedUserUtils)
+// Module 15685 (BlockedUserUtils)
 import RelationshipStore from "RelationshipStore" /* 5186 */;
 import size from "module_2" /* 2 */;
 

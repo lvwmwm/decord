@@ -1,10 +1,10 @@
-// Module ID: 17193
-// Function ID: 17194
+// Module ID: 17194
+// Function ID: 17195
 // Name: OrbsArcadeTypes
 // Dependencies: [32, 2]
 // Exports: orbsArcadeApplicationGameFromServer, orbsArcadeClaimedRewardFromServer, orbsArcadeGamesFromServer
 
-// Module 17193 (OrbsArcadeTypes)
+// Module 17194 (OrbsArcadeTypes)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size_mod from "module_2" /* 2 */;
 

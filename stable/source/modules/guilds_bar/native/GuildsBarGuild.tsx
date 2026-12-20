@@ -1,17 +1,17 @@
-// Module ID: 18696
-// Function ID: 18697
+// Module ID: 18697
+// Function ID: 18698
 // Name: GuildsBarGuild
-// Dependencies: [19, 5111, 6099, 9092, 5115, 5276, 6097, 18668, 18665, 1071, 21, 5244, 575, 5753, 18677, 18324, 18327, 18697, 504, 6708, 18708, 18709, 5669, 1113, 1258, 18627, 18715, 18669, 18716, 1659, 5773, 5958, 18719, 2]
+// Dependencies: [19, 5111, 6099, 9092, 5115, 5276, 6097, 18669, 18666, 1071, 21, 5244, 575, 5753, 18678, 18325, 18328, 18698, 504, 6708, 18709, 18710, 5669, 1113, 1258, 18628, 18716, 18670, 18717, 1659, 5773, 5958, 18720, 2]
 
-// Module 18696 (GuildsBarGuild)
+// Module 18697 (GuildsBarGuild)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl10 from "intl" /* 1113 */;
 import GuildIcon from "GuildIcon" /* 6708 */;
-import GuildsBarConstants from "GuildsBarConstants" /* 18665 */;
-import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18668 */;
-import getGuildsBarGuildMenuItemsDefault from "getGuildsBarGuildMenuItems" /* 18669 */;
-import getGuildsBarGuildAccessibilityActionsDefault from "getGuildsBarGuildAccessibilityActions" /* 18716 */;
+import GuildsBarConstants from "GuildsBarConstants" /* 18666 */;
+import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18669 */;
+import getGuildsBarGuildMenuItemsDefault from "getGuildsBarGuildMenuItems" /* 18670 */;
+import getGuildsBarGuildAccessibilityActionsDefault from "getGuildsBarGuildAccessibilityActions" /* 18717 */;
 import react_mod from "react" /* 19 */;
 import GuildRecord from "GuildRecord" /* 5111 */;
 import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6099 */;

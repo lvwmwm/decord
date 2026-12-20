@@ -1,13 +1,13 @@
-// Module ID: 16475
-// Function ID: 16476
+// Module ID: 16476
+// Function ID: 16477
 // Name: voiceChannelChat
-// Dependencies: [5920, 1071, 14360, 16476, 7791, 2]
+// Dependencies: [5920, 1071, 14361, 16477, 7791, 2]
 
-// Module 16475 (voiceChannelChat)
+// Module 16476 (voiceChannelChat)
 import Constants2 from "Constants" /* 5920 */;
 import RPCErrorDefault from "RPCError" /* 7791 */;
-import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14360 */;
-import toggleVoiceChannelChat from "toggleVoiceChannelChat" /* 16476 */;
+import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14361 */;
+import toggleVoiceChannelChat from "toggleVoiceChannelChat" /* 16477 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

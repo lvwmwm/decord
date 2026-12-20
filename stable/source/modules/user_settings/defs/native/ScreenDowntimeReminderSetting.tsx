@@ -1,16 +1,16 @@
-// Module ID: 17705
-// Function ID: 17706
+// Module ID: 17706
+// Function ID: 17707
 // Name: ScreenDowntimeReminderSetting
-// Dependencies: [10925, 8486, 16995, 8346, 11884, 1113, 504, 17706, 17680, 2]
+// Dependencies: [10925, 8486, 16996, 8346, 11884, 1113, 504, 17707, 17681, 2]
 
-// Module 17705 (ScreenDowntimeReminderSetting)
+// Module 17706 (ScreenDowntimeReminderSetting)
 import get_initialized from "get initialized" /* 504 */;
 import intl2 from "intl" /* 1113 */;
 import useUserLinks from "useUserLinks" /* 8346 */;
 import SettingsConstants from "SettingsConstants" /* 8486 */;
-import useUserIsTeenAgeGroupDefault from "useUserIsTeenAgeGroup" /* 16995 */;
-import MobileNotifSettings from "MobileNotifSettings" /* 17680 */;
-import NotificationActionCreatorsDefault from "NotificationActionCreators" /* 17706 */;
+import useUserIsTeenAgeGroupDefault from "useUserIsTeenAgeGroup" /* 16996 */;
+import MobileNotifSettings from "MobileNotifSettings" /* 17681 */;
+import NotificationActionCreatorsDefault from "NotificationActionCreators" /* 17707 */;
 import NotificationSettingsStore from "NotificationSettingsStore" /* 10925 */;
 import SettingBuilders_mod from "SettingBuilders" /* 11884 */;
 import size from "module_2" /* 2 */;

@@ -1,23 +1,27 @@
 // Module ID: 16277
 // Function ID: 16278
-// Dependencies: [16278]
+// Dependencies: [16278, 16275, 16280]
 
 // Module 16277
-import module_16278_mod from "module_16278" /* 16278 */;
+import _mod16275 from "module_16275" /* 16275 */;
+import _mod16278 from "module_16278" /* 16278 */;
+import _mod16280 from "module_16280" /* 16280 */;
 
-const call = prototype.call;
-let module_16278 = module_16278_mod;
-if (module_16278) {
-  const bind = prototype.bind;
-  module_16278 = bind.bind(call, call);
-}
-if (!module_16278) {
-  module_16278 = (arg0) => {
-    let closure_0 = arg0;
-    return function() {
-      return call(...arguments);
-    };
+let fn = Object;
+let closure_3 = _mod16278("".split);
+if (_mod16275(() => {
+  const obj = Object("z");
+  return !obj.propertyIsEnumerable(0);
+})) {
+  fn = (arg0) => {
+    let tmp2;
+    if ("String" === _mod16280(arg0)) {
+      tmp2 = closure_3(arg0, "");
+    } else {
+      tmp2 = Object(arg0);
+    }
+    return tmp2;
   };
 }
 
-export default module_16278;
+export default fn;

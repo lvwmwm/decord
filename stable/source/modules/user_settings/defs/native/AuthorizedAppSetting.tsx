@@ -1,9 +1,9 @@
-// Module ID: 17038
-// Function ID: 17039
+// Module ID: 17039
+// Function ID: 17040
 // Name: AuthorizedAppSetting
-// Dependencies: [8486, 1071, 11884, 17039, 2]
+// Dependencies: [8486, 1071, 11884, 17040, 2]
 
-// Module 17038 (AuthorizedAppSetting)
+// Module 17039 (AuthorizedAppSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 8486 */;
 import SettingBuilders from "SettingBuilders" /* 11884 */;

@@ -1,10 +1,10 @@
-// Module ID: 12092
-// Function ID: 12093
+// Module ID: 12093
+// Function ID: 12094
 // Name: canForwardMessage
 // Dependencies: [5148, 5093, 5115, 5176, 1071, 1407, 504, 2]
 // Exports: useCanForwardMessage
 
-// Module 12092 (canForwardMessage)
+// Module 12093 (canForwardMessage)
 import FlagUtils from "FlagUtils" /* 1407 */;
 import GatedChannelStore from "GatedChannelStore" /* 5148 */;
 import ChannelStore from "ChannelStore" /* 5093 */;

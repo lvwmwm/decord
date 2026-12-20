@@ -1,9 +1,9 @@
-// Module ID: 17040
-// Function ID: 17041
+// Module ID: 17041
+// Function ID: 17042
 // Name: AuthorizedAppPermissionsSetting
-// Dependencies: [8486, 1071, 11884, 1113, 17041, 2]
+// Dependencies: [8486, 1071, 11884, 1113, 17042, 2]
 
-// Module 17040 (AuthorizedAppPermissionsSetting)
+// Module 17041 (AuthorizedAppPermissionsSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import SettingsConstants from "SettingsConstants" /* 8486 */;

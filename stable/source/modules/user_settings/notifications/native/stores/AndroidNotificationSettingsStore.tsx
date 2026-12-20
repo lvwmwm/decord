@@ -1,12 +1,12 @@
-// Module ID: 17674
-// Function ID: 17675
+// Module ID: 17675
+// Function ID: 17676
 // Name: AndroidNotificationSettingsStore
-// Dependencies: [5, 1260, 1381, 13421, 1265, 5159, 2]
+// Dependencies: [5, 1260, 1381, 13422, 1265, 5159, 2]
 // Exports: initializeAndroidNotificationSettingsStore, setAndroidMessageNotificationsEnabled, setAndroidNotificationLightsEnabled, setAndroidNotificationSoundsEnabled, setAndroidNotificationVibrationsEnabled, useAndroidMessageNotificationsEnabled, useAndroidNotificationLightsEnabled, useAndroidNotificationSoundsEnabled, useAndroidNotificationVibrationsEnabled
 
-// Module 17674 (AndroidNotificationSettingsStore)
+// Module 17675 (AndroidNotificationSettingsStore)
 import _slicedToArray from "_slicedToArray" /* 5159 */;
-import PushNotificationDefault from "PushNotification" /* 13421 */;
+import PushNotificationDefault from "PushNotification" /* 13422 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import module_1260 from "module_1260" /* 1260 */;
 import size from "module_2" /* 2 */;
@@ -32,7 +32,7 @@ let obj = function _initializeAndroidNotificationSettingsStore() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c2;
@@ -132,7 +132,7 @@ let obj = function _initializeAndroidNotificationSettingsStore() {
           c2 = 0;
         }
         c4 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       } catch (tmp24) {
         if (0 === c2) {
           c4 = 3;

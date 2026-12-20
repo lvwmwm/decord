@@ -1,7 +1,7 @@
 // Module ID: 9970
 // Function ID: 9971
 // Name: EmbeddedActivitiesActionCreators
-// Dependencies: [32, 5, 9971, 2171, 5433, 12026, 502, 5093, 5115, 5176, 1389, 5445, 5092, 2150, 1071, 1366, 5090, 13144, 10827, 9913, 12308, 12306, 14275, 12292, 572, 14276, 7844, 7833, 12312, 7840, 5916, 6176, 2157, 5436, 12299, 13119, 2123, 12497, 12291, 11266, 1258, 12288, 12965, 5904, 14277, 5669, 1113, 11837, 12298, 1266, 5914, 5165, 9935, 5805, 1287, 7988, 5874, 6063, 8017, 8650, 5077, 5076, 2]
+// Dependencies: [32, 5, 9971, 2171, 5433, 12027, 502, 5093, 5115, 5176, 1389, 5445, 5092, 2150, 1071, 1366, 5090, 13145, 10827, 9913, 12309, 12307, 14276, 12293, 572, 14277, 7844, 7833, 12313, 7840, 5916, 6176, 2157, 5436, 12300, 13120, 2123, 12498, 12292, 11266, 1258, 12289, 12966, 5904, 14278, 5669, 1113, 11837, 12299, 1266, 5914, 5165, 9935, 5805, 1287, 7988, 5874, 6063, 8017, 8650, 5077, 5076, 2]
 // Exports: consumeRequestToReactToSeriousThermalState, dismissNewActivityIndicator, disregardSeriousThermalState, maybeDisconnectFromCurrentActivity, refreshProxyTicket, requestRespondToSeriousThermalState, runPrimaryAppCommandOrJoinEmbeddedActivity, sendEmbeddedActivityInvite, sendEmbeddedActivityInviteUser, updateActivityPanelMode, updateActivityPopoutWindowLayout, updateFocusedActivityLayout, uploadImageAttachment, validateTestMode
 
 // Module 9970 (EmbeddedActivitiesActionCreators)
@@ -20,7 +20,7 @@ import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5433 */;
-import PopoutWindowStore from "PopoutWindowStore" /* 12026 */;
+import PopoutWindowStore from "PopoutWindowStore" /* 12027 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import GuildStore from "GuildStore" /* 5115 */;
@@ -106,7 +106,7 @@ let obj = function _runPrimaryAppCommandOrJoinEmbeddedActivity() {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         let c16;
@@ -488,7 +488,7 @@ obj = function _maybeSendPrimaryAppCommand() {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -799,7 +799,7 @@ obj = function _joinEmbeddedActivity() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -1124,7 +1124,7 @@ obj = function _uploadImageAttachment() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c6;
@@ -1248,7 +1248,7 @@ obj = function _sendEmbeddedActivityInviteUser() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -1340,7 +1340,7 @@ obj = function _sendEmbeddedActivityInviteUser() {
             const obj2 = closure_130_1(closure_130_2[57]);
             obj2.sendInvite(closure_7, code.code, c3, c4, content);
             c4 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: "+95" };
           }
         }
       } catch (tmp30) {
@@ -1364,7 +1364,7 @@ obj = function _validateTestMode() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c4;
@@ -1434,7 +1434,7 @@ obj = function _refreshProxyTicket() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {

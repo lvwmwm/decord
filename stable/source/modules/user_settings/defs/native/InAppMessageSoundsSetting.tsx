@@ -1,14 +1,14 @@
-// Module ID: 17697
-// Function ID: 17698
+// Module ID: 17698
+// Function ID: 17699
 // Name: InAppMessageSoundsSetting
-// Dependencies: [10949, 8486, 1113, 11884, 16391, 1631, 17680, 2]
+// Dependencies: [10949, 8486, 1113, 11884, 16392, 1631, 17681, 2]
 
-// Module 17697 (InAppMessageSoundsSetting)
+// Module 17698 (InAppMessageSoundsSetting)
 import intl2 from "intl" /* 1113 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1631 */;
 import SettingsConstants from "SettingsConstants" /* 8486 */;
-import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 16391 */;
-import MobileNotifSettings from "MobileNotifSettings" /* 17680 */;
+import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 16392 */;
+import MobileNotifSettings from "MobileNotifSettings" /* 17681 */;
 import InAppMessageSoundsStore from "InAppMessageSoundsStore" /* 10949 */;
 import SettingBuilders_mod from "SettingBuilders" /* 11884 */;
 import size from "module_2" /* 2 */;

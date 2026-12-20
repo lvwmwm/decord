@@ -1,14 +1,14 @@
-// Module ID: 20423
-// Function ID: 20424
+// Module ID: 20424
+// Function ID: 20425
 // Name: GuildVerificationManager
-// Dependencies: [1071, 15153, 1407, 8002, 15154, 7620, 2]
+// Dependencies: [1071, 15154, 1407, 8002, 15155, 7620, 2]
 
-// Module 20423 (GuildVerificationManager)
+// Module 20424 (GuildVerificationManager)
 import Constants from "Constants" /* 1071 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
 import GuildInviteFlags from "GuildInviteFlags" /* 8002 */;
-import HubUtilsDefault from "HubUtils" /* 15153 */;
-import GuildVerificationUtils from "GuildVerificationUtils" /* 15154 */;
+import HubUtilsDefault from "HubUtils" /* 15154 */;
+import GuildVerificationUtils from "GuildVerificationUtils" /* 15155 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 import size from "module_2" /* 2 */;
 

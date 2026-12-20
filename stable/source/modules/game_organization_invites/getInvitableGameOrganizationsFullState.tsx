@@ -1,10 +1,10 @@
-// Module ID: 12177
-// Function ID: 12178
+// Module ID: 12178
+// Function ID: 12179
 // Name: getInvitableGameOrganizationsFullState
 // Dependencies: [32, 11589, 11597, 1113, 2685, 2]
 // Exports: default, getGameOrganizationFullSubLabel, getInvitableGameOrganizationsFullSubLabel
 
-// Module 12177 (getInvitableGameOrganizationsFullState)
+// Module 12178 (getInvitableGameOrganizationsFullState)
 import intl3 from "intl" /* 1113 */;
 import _modDef2685 from "module_2685" /* 2685 */;
 import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11589 */;

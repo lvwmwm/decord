@@ -1,18 +1,18 @@
-// Module ID: 16375
-// Function ID: 16376
+// Module ID: 16376
+// Function ID: 16377
 // Name: AccessibilityManager
-// Dependencies: [5, 17, 5245, 1071, 1196, 16376, 572, 1258, 16379, 11695, 16377, 5303, 5251, 2]
+// Dependencies: [5, 17, 5245, 1071, 1196, 16377, 572, 1258, 16380, 11695, 16378, 5303, 5251, 2]
 
-// Module 16375 (AccessibilityManager)
+// Module 16376 (AccessibilityManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import ThemeConstants from "ThemeConstants" /* 1196 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import ThemeActionCreators from "ThemeActionCreators" /* 5303 */;
 import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11695 */;
-import AccessibilitySystemFeaturesDefault from "AccessibilitySystemFeatures" /* 16376 */;
-import AccessibilityPreferencesSharedValue from "AccessibilityPreferencesSharedValue" /* 16377 */;
-import react_native from "react-native" /* 16379 */;
+import AccessibilitySystemFeaturesDefault from "AccessibilitySystemFeatures" /* 16377 */;
+import AccessibilityPreferencesSharedValue from "AccessibilityPreferencesSharedValue" /* 16378 */;
+import react_native from "react-native" /* 16380 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_native2 from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
@@ -72,7 +72,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -105,7 +105,7 @@ let obj = {
             closure_0 = value;
             const result = closure_129_0.updateScreenReaderEnabled(closure_0);
             c3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp11) {
           c3 = 3;

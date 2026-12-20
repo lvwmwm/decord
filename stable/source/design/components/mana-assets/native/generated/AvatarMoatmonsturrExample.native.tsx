@@ -1,26 +1,26 @@
-// Module ID: 20912
-// Function ID: 20913
+// Module ID: 20913
+// Function ID: 20914
 // Name: AvatarMoatmonsturrExample
-// Dependencies: [19, 21, 20913, 20914, 20915, 6957, 5958, 2]
+// Dependencies: [19, 21, 20914, 20915, 20916, 6957, 5958, 2]
 // Exports: AvatarMoatmonsturrExample
 
-// Module 20912 (AvatarMoatmonsturrExample)
+// Module 20913 (AvatarMoatmonsturrExample)
 import Fragment from "Fragment" /* 21 */;
 import react_native from "react-native" /* 6957 */;
-import _modDef20913 from "module_20913" /* 20913 */;
 import _modDef20914 from "module_20914" /* 20914 */;
 import _modDef20915 from "module_20915" /* 20915 */;
+import _modDef20916 from "module_20916" /* 20916 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef20913 };
+let obj2 = { uri: _modDef20914 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef20914 };
+let obj3 = { uri: _modDef20915 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef20915 };
-({ uri: _modDef20915 });
+obj[3] = { uri: _modDef20916 };
+({ uri: _modDef20916 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/AvatarMoatmonsturrExample.native.tsx");
 

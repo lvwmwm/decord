@@ -1,10 +1,10 @@
-// Module ID: 18030
-// Function ID: 18031
+// Module ID: 18031
+// Function ID: 18032
 // Name: UserSettingsDesignSystemNavigator
-// Dependencies: [32, 19, 17, 21, 5244, 575, 8050, 5762, 8048, 6948, 6857, 6892, 12366, 15553, 6092, 5776, 7369, 6885, 5809, 18031, 7919, 5761, 6946, 6949, 2]
+// Dependencies: [32, 19, 17, 21, 5244, 575, 8050, 5762, 8048, 6948, 6857, 6892, 12367, 15554, 6092, 5776, 7369, 6885, 5809, 18032, 7919, 5761, 6946, 6949, 2]
 // Exports: default
 
-// Module 18030 (UserSettingsDesignSystemNavigator)
+// Module 18031 (UserSettingsDesignSystemNavigator)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import components_Button_Button from "components/Button/Button" /* 5776 */;
@@ -17,8 +17,8 @@ import TableRowGroup2 from "TableRowGroup" /* 6948 */;
 import Navigator from "Navigator" /* 7369 */;
 import ModalScreen2 from "ModalScreen" /* 8048 */;
 import ModalContent2 from "ModalContent" /* 8050 */;
-import ModalFooter2 from "ModalFooter" /* 12366 */;
-import ModalDisclaimer from "ModalDisclaimer" /* 15553 */;
+import ModalFooter2 from "ModalFooter" /* 12367 */;
+import ModalDisclaimer from "ModalDisclaimer" /* 15554 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

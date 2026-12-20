@@ -1,20 +1,20 @@
-// Module ID: 17214
-// Function ID: 17215
+// Module ID: 17215
+// Function ID: 17216
 // Name: OrbsArcadePlayButton
-// Dependencies: [19, 17, 9733, 17191, 21, 5244, 1113, 8769, 575, 5762, 5781, 17215, 7667, 17216, 504, 17217, 17200, 5671, 17218, 17192, 17211, 5776, 5777, 2]
+// Dependencies: [19, 17, 9733, 17192, 21, 5244, 1113, 8769, 575, 5762, 5781, 17216, 7667, 17217, 504, 17218, 17201, 5671, 17219, 17193, 17212, 5776, 5777, 2]
 // Exports: default
 
-// Module 17214 (OrbsArcadePlayButton)
+// Module 17215 (OrbsArcadePlayButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import ButtonConstants from "ButtonConstants" /* 5781 */;
 import QuestHomeNavigationStore2 from "QuestHomeNavigationStore" /* 9733 */;
-import OrbsArcadeAnalytics from "OrbsArcadeAnalytics" /* 17200 */;
-import launchOrbsArcadeGameDefault from "launchOrbsArcadeGame" /* 17218 */;
+import OrbsArcadeAnalytics from "OrbsArcadeAnalytics" /* 17201 */;
+import launchOrbsArcadeGameDefault from "launchOrbsArcadeGame" /* 17219 */;
 import react from "react" /* 19 */;
-import OrbsArcadeStore from "OrbsArcadeStore" /* 17191 */;
+import OrbsArcadeStore from "OrbsArcadeStore" /* 17192 */;
 import createStyles from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -109,7 +109,7 @@ export default function OrbsArcadePlayButton(game) {
   }
   if (null != tmp8) {
     const kind = tmp8.kind;
-    const obj4 = { grow: true, size: DEFAULT_BUTTON_SIZE, variant: "primary", text, loading: "nextRoundStarting" === tmp8.kind, disabled: true, onPress: "t" };
+    const obj4 = { grow: true, size: DEFAULT_BUTTON_SIZE, variant: "primary", text, loading: "nextRoundStarting" === tmp8.kind, disabled: true, onPress: "Array" };
     const Button = tmp6(tmp4[21]).Button;
     const tmp15 = jsx;
     if ("enrollmentClosed" === kind) {

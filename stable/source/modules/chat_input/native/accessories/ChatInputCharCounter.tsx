@@ -1,9 +1,9 @@
-// Module ID: 13451
-// Function ID: 13452
+// Module ID: 13452
+// Function ID: 13453
 // Name: ChatInputCharCounter
 // Dependencies: [32, 19, 1389, 1071, 1391, 21, 5244, 575, 504, 2180, 9984, 9995, 5953, 1113, 6866, 5762, 8765, 2]
 
-// Module 13451 (ChatInputCharCounter)
+// Module 13452 (ChatInputCharCounter)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;

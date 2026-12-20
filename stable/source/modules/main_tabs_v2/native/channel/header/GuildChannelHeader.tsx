@@ -1,9 +1,9 @@
-// Module ID: 14753
-// Function ID: 14754
+// Module ID: 14754
+// Function ID: 14755
 // Name: GuildChannelHeader
-// Dependencies: [32, 19, 17, 14754, 5816, 5097, 7801, 5093, 5622, 5115, 5186, 1389, 1071, 5090, 21, 5753, 575, 504, 11818, 6989, 11124, 1113, 5858, 14749, 11800, 5762, 9720, 5076, 2195, 6755, 11559, 11065, 7738, 7737, 14755, 14742, 2]
+// Dependencies: [32, 19, 17, 14755, 5816, 5097, 7801, 5093, 5622, 5115, 5186, 1389, 1071, 5090, 21, 5753, 575, 504, 11818, 6989, 11124, 1113, 5858, 14750, 11800, 5762, 9720, 5076, 2195, 6755, 11559, 11065, 7738, 7737, 14756, 14743, 2]
 
-// Module 14753 (GuildChannelHeader)
+// Module 14754 (GuildChannelHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
@@ -12,11 +12,11 @@ import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */
 import ChannelRecord from "ChannelRecord" /* 5097 */;
 import useChannelName from "useChannelName" /* 5858 */;
 import age_gate_AgeGateUtils from "age_gate/AgeGateUtils" /* 11124 */;
-import ChannelHeader from "ChannelHeader" /* 14742 */;
-import openConjureAppChannelSheetDefault from "openConjureAppChannelSheet" /* 14755 */;
+import ChannelHeader from "ChannelHeader" /* 14743 */;
+import openConjureAppChannelSheetDefault from "openConjureAppChannelSheet" /* 14756 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelMemberCountStore from "ChannelMemberCountStore" /* 14754 */;
+import ChannelMemberCountStore from "ChannelMemberCountStore" /* 14755 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5816 */;
 import ChannelMemberStore from "ChannelMemberStore" /* 7801 */;
 import ChannelStore from "ChannelStore" /* 5093 */;

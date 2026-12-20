@@ -1,10 +1,10 @@
-// Module ID: 19447
-// Function ID: 19448
+// Module ID: 19448
+// Function ID: 19449
 // Name: allowConjurePlanPermissions
-// Dependencies: [5, 5115, 5423, 1071, 4, 7817, 1083, 19426, 7851, 7814, 2]
+// Dependencies: [5, 5115, 5423, 1071, 4, 7817, 1083, 19427, 7851, 7814, 2]
 // Exports: default
 
-// Module 19447 (allowConjurePlanPermissions)
+// Module 19448 (allowConjurePlanPermissions)
 import logger_Logger from "logger/Logger" /* 4 */;
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -28,7 +28,7 @@ let obj = function _allowConjurePlanPermissions() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c5;
@@ -147,7 +147,7 @@ let obj = function _allowConjurePlanPermissions() {
                       let obj2 = { value, done: true };
                       return obj2;
                     } else {
-                      return { value: "JSON", done: "JSON" };
+                      return { value: "JSON", done: "+95" };
                     }
                   } else {
                     let c4;
@@ -185,7 +185,7 @@ let obj = function _allowConjurePlanPermissions() {
                             }
                           }
                           c6 = 3;
-                          return { value: "JSON", done: "JSON" };
+                          return { value: "JSON", done: "+95" };
                         }
                       } else if (1 === tmp4) {
                         let tmp12 = closure_1;

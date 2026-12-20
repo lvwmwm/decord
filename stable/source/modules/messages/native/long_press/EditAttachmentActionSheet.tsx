@@ -1,10 +1,10 @@
-// Module ID: 12112
-// Function ID: 12113
+// Module ID: 12113
+// Function ID: 12114
 // Name: EditAttachmentActionSheet
 // Dependencies: [5, 32, 19, 6168, 5249, 1071, 11530, 21, 8727, 8922, 1407, 1113, 5253, 6063, 7709, 7652, 5761, 575, 5762, 7455, 6856, 5776, 2]
 // Exports: default
 
-// Module 12112 (EditAttachmentActionSheet)
+// Module 12113 (EditAttachmentActionSheet)
 import Constants from "Constants" /* 1071 */;
 import MessageConstants from "MessageConstants" /* 5249 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5253 */;
@@ -81,7 +81,7 @@ export default function EditAttachmentActionSheet(arg0) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -144,7 +144,7 @@ export default function EditAttachmentActionSheet(arg0) {
             c2 = 0;
           }
           c3 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         } catch (tmp25) {
           if (0 === c2) {
             c3 = 3;

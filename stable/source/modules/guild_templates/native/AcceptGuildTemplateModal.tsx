@@ -1,15 +1,15 @@
-// Module ID: 12331
-// Function ID: 12332
+// Module ID: 12332
+// Function ID: 12333
 // Name: AcceptGuildTemplateModal
-// Dependencies: [5, 32, 19, 6066, 1071, 21, 5244, 6943, 504, 6634, 12332, 7625, 12333, 6581, 12343, 12330, 6885, 7369, 2]
+// Dependencies: [5, 32, 19, 6066, 1071, 21, 5244, 6943, 504, 6634, 12333, 7625, 12334, 6581, 12344, 12331, 6885, 7369, 2]
 // Exports: default
 
-// Module 12331 (AcceptGuildTemplateModal)
+// Module 12332 (AcceptGuildTemplateModal)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import NavigatorHeader from "NavigatorHeader" /* 6885 */;
 import NavigatorConstants from "NavigatorConstants" /* 6943 */;
-import AcceptGuildTemplateActionCreatorsDefault from "AcceptGuildTemplateActionCreators" /* 12343 */;
+import AcceptGuildTemplateActionCreatorsDefault from "AcceptGuildTemplateActionCreators" /* 12344 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -42,7 +42,7 @@ function ConnectedAcceptGuildTemplate(code) {
   [name, dependencyMap] = useState(obj2.getGuildNameSuggestion());
   [first1, _slicedToArray] = react.useState(null);
   [first2, react] = react.useState(null);
-  stateFromStores(12332)(stateFromStores);
+  stateFromStores(12333)(stateFromStores);
   const SafeAreaPaddingView = code(7625).SafeAreaPaddingView;
   let obj4 = {
     code,
@@ -65,7 +65,7 @@ function ConnectedAcceptGuildTemplate(code) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -102,7 +102,7 @@ function ConnectedAcceptGuildTemplate(code) {
               closure_129_5(base64);
             }
             c3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp16) {
           c3 = 3;
@@ -121,7 +121,7 @@ function ConnectedAcceptGuildTemplate(code) {
       }
     }
   };
-  stateFromStores(12333);
+  stateFromStores(12334);
   return <SafeAreaPaddingView top style={tmp.container}>{null}</SafeAreaPaddingView>;
 }
 let _slicedToArray = _slicedToArray_mod;

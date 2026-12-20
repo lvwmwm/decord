@@ -1,10 +1,10 @@
-// Module ID: 13891
-// Function ID: 13892
+// Module ID: 13892
+// Function ID: 13893
 // Name: useAutocompleter
 // Dependencies: [32, 19, 6719, 9031, 2]
 // Exports: default
 
-// Module 13891 (useAutocompleter)
+// Module 13892 (useAutocompleter)
 import _modDef9031 from "module_9031" /* 9031 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -48,13 +48,13 @@ export default function useAutocompleter(searchOptions) {
     search: react.useCallback((arg0) => {
       let query;
       let resultTypes;
-      const f143233 = (item) => resultTypes2.has(item);
+      const f143243 = (item) => resultTypes2.has(item);
       ({ query, resultTypes } = arg0);
       let tmp = null != options.resultTypes;
       if (tmp) {
         const resultTypes2 = obj.resultTypes;
-        tmp = resultTypes.length === resultTypes2.size && resultTypes.every(f143233);
-        resultTypes.length === resultTypes2.size && resultTypes.every(f143233);
+        tmp = resultTypes.length === resultTypes2.size && resultTypes.every(f143243);
+        resultTypes.length === resultTypes2.size && resultTypes.every(f143243);
       }
       if (!tmp) {
         options.setResultTypes(resultTypes);

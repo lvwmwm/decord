@@ -1,15 +1,15 @@
-// Module ID: 18704
-// Function ID: 18705
+// Module ID: 18705
+// Function ID: 18706
 // Name: MentionSubtitle
-// Dependencies: [19, 17, 21, 18705, 6755, 6805, 5762, 1113, 2]
+// Dependencies: [19, 17, 21, 18706, 6755, 6805, 5762, 1113, 2]
 // Exports: default
 
-// Module 18704 (MentionSubtitle)
+// Module 18705 (MentionSubtitle)
 import react_native from "react-native" /* 17 */;
 import intl2 from "intl" /* 1113 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import utils_ChannelUtils from "utils/ChannelUtils" /* 6755 */;
-import useSubtitleStyles from "useSubtitleStyles" /* 18705 */;
+import useSubtitleStyles from "useSubtitleStyles" /* 18706 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

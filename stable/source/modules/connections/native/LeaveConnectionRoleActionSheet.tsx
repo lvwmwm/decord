@@ -1,10 +1,10 @@
-// Module ID: 11977
-// Function ID: 11978
+// Module ID: 11978
+// Function ID: 11979
 // Name: LeaveConnectionRoleActionSheet
 // Dependencies: [19, 17, 21, 5244, 7653, 5762, 1113, 5776, 2]
 // Exports: default
 
-// Module 11977 (LeaveConnectionRoleActionSheet)
+// Module 11978 (LeaveConnectionRoleActionSheet)
 import react_native from "react-native" /* 17 */;
 import intl4 from "intl" /* 1113 */;
 import Text_Text from "Text/Text" /* 5762 */;

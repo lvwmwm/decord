@@ -1,9 +1,9 @@
-// Module ID: 11966
-// Function ID: 11967
+// Module ID: 11967
+// Function ID: 11968
 // Name: GuildRoleConnectionsConnectAccountsActionSheet
-// Dependencies: [5, 32, 19, 17, 7609, 2196, 1408, 502, 5093, 7476, 5156, 5176, 7692, 1071, 21, 5244, 575, 6050, 7478, 1416, 5251, 1188, 6755, 5858, 5762, 1113, 7691, 11967, 7670, 9301, 11968, 11969, 12, 5753, 11970, 38, 5953, 5975, 11973, 5771, 8253, 7690, 504, 7693, 6635, 1258, 5621, 5671, 8274, 11974, 7915, 572, 5809, 7898, 2125, 7896, 11979, 7653, 11980, 7715, 5776, 2]
+// Dependencies: [5, 32, 19, 17, 7609, 2196, 1408, 502, 5093, 7476, 5156, 5176, 7692, 1071, 21, 5244, 575, 6050, 7478, 1416, 5251, 1188, 6755, 5858, 5762, 1113, 7691, 11968, 7670, 9301, 11969, 11970, 12, 5753, 11971, 38, 5953, 5975, 11974, 5771, 8253, 7690, 504, 7693, 6635, 1258, 5621, 5671, 8274, 11975, 7915, 572, 5809, 7898, 2125, 7896, 11980, 7653, 11981, 7715, 5776, 2]
 
-// Module 11966 (GuildRoleConnectionsConnectAccountsActionSheet)
+// Module 11967 (GuildRoleConnectionsConnectAccountsActionSheet)
 import _modDef12 from "module_12" /* 12 */;
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -29,7 +29,7 @@ import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreat
 import ConnectionsUtils from "ConnectionsUtils" /* 7691 */;
 import getConnectionsRolesDefault from "getConnectionsRoles" /* 7693 */;
 import openUserSettings from "openUserSettings" /* 8274 */;
-import ConnectionsRoleActionCreators from "ConnectionsRoleActionCreators" /* 11979 */;
+import ConnectionsRoleActionCreators from "ConnectionsRoleActionCreators" /* 11980 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -939,7 +939,7 @@ class GuildRoleConnectionsConnectAccountsActionSheet {
     let tmp4;
     let tmp58;
     let tmp9;
-    const f103287 = () => {
+    const f103297 = () => {
       let tmp3;
       let tmp2 = null;
       if (null != initialAttemptedPlatformType) {
@@ -981,7 +981,7 @@ class GuildRoleConnectionsConnectAccountsActionSheet {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: "+95" };
           }
         } else {
           try {
@@ -1011,7 +1011,7 @@ class GuildRoleConnectionsConnectAccountsActionSheet {
               return obj;
             } else {
               c0 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: "+95" };
             }
           } catch (tmp10) {
             c0 = 3;
@@ -1046,8 +1046,8 @@ class GuildRoleConnectionsConnectAccountsActionSheet {
     const stateFromStores2 = obj3.useStateFromStores(items2, () => first2.getId());
     [first2, closure_13] = react.useState(null);
     [first3, closure_15] = react.useState(null);
-    [tmp27, c16] = react.useState(f103287);
-    _slicedToArray(react.useState(f103287), 2);
+    [tmp27, c16] = react.useState(f103297);
+    _slicedToArray(react.useState(f103297), 2);
     [arr6, c17] = react.useState(null);
     _slicedToArray(react.useState(null), 2);
     const tmp30 = role(initialAttemptedPlatformType[17])();

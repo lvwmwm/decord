@@ -1,16 +1,16 @@
-// Module ID: 14982
-// Function ID: 14983
+// Module ID: 14983
+// Function ID: 14984
 // Name: SafetySystemNotificationEmbed
-// Dependencies: [17, 1071, 8105, 6763, 8045, 8448, 14980, 14981, 2]
+// Dependencies: [17, 1071, 8105, 6763, 8045, 8448, 14981, 14982, 2]
 // Exports: createSafetySystemNotificationEmbed
 
-// Module 14982 (SafetySystemNotificationEmbed)
+// Module 14983 (SafetySystemNotificationEmbed)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import SafetyHubUtils from "SafetyHubUtils" /* 8045 */;
 import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8448 */;
-import SafetyWarningAgeUtils from "SafetyWarningAgeUtils" /* 14980 */;
-import SafetyWarningAgeTextExperiment from "SafetyWarningAgeTextExperiment" /* 14981 */;
+import SafetyWarningAgeUtils from "SafetyWarningAgeUtils" /* 14981 */;
+import SafetyWarningAgeTextExperiment from "SafetyWarningAgeTextExperiment" /* 14982 */;
 import size from "module_2" /* 2 */;
 
 const Image = react_native.Image;

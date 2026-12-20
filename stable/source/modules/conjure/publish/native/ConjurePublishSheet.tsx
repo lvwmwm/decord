@@ -1,10 +1,10 @@
-// Module ID: 19110
-// Function ID: 19111
+// Module ID: 19111
+// Function ID: 19112
 // Name: ConjurePublishSheet
-// Dependencies: [5, 32, 19, 17, 5423, 21, 5244, 575, 5671, 19109, 10869, 504, 8878, 19111, 5756, 7656, 10871, 5953, 19119, 1113, 4381, 7709, 5762, 7625, 5776, 19120, 6708, 1188, 2]
+// Dependencies: [5, 32, 19, 17, 5423, 21, 5244, 575, 5671, 19110, 10869, 504, 8878, 19112, 5756, 7656, 10871, 5953, 19120, 1113, 4381, 7709, 5762, 7625, 5776, 19121, 6708, 1188, 2]
 // Exports: default
 
-// Module 19110 (ConjurePublishSheet)
+// Module 19111 (ConjurePublishSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
@@ -13,7 +13,7 @@ import _modDef4381 from "module_4381" /* 4381 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import GuildIcon from "GuildIcon" /* 6708 */;
 import useConjurePublishActionDefault from "useConjurePublishAction" /* 10869 */;
-import showConjurePublishSheet from "showConjurePublishSheet" /* 19109 */;
+import showConjurePublishSheet from "showConjurePublishSheet" /* 19110 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -75,7 +75,7 @@ function PublishSheetBody(project) {
           } else if (arg0 === 2) {
             return { value, done: true };
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: "+95" };
           }
         } else {
           try {
@@ -168,7 +168,7 @@ function PublishSheetBody(project) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -201,7 +201,7 @@ function PublishSheetBody(project) {
               c1(c2[18])(closure_128_0.id);
             }
             c2 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp13) {
           c2 = 3;
@@ -224,7 +224,7 @@ function PublishSheetBody(project) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -259,7 +259,7 @@ function PublishSheetBody(project) {
               run(closure_128_2, obj.conjurePublishReviewRequest(closure_128_3));
             }
             c2 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp17) {
           c2 = 3;

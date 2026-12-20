@@ -1,20 +1,20 @@
-// Module ID: 19146
-// Function ID: 19147
+// Module ID: 19147
+// Function ID: 19148
 // Name: useConjureAppSettingsForm
-// Dependencies: [5, 32, 19, 17, 5174, 5115, 5186, 1389, 7876, 21, 5244, 575, 504, 19147, 19149, 19150, 1113, 4381, 15204, 19151, 15203, 19152, 5954, 6948, 19153, 6856, 6946, 6949, 19171, 19175, 7455, 6970, 19176, 5762, 5776, 19177, 7737, 6857, 6872, 5858, 5671, 10853, 19148, 19178, 2]
+// Dependencies: [5, 32, 19, 17, 5174, 5115, 5186, 1389, 7876, 21, 5244, 575, 504, 19148, 19150, 19151, 1113, 4381, 15205, 19152, 15204, 19153, 5954, 6948, 19154, 6856, 6946, 6949, 19172, 19176, 7455, 6970, 19177, 5762, 5776, 19178, 7737, 6857, 6872, 5858, 5671, 10853, 19149, 19179, 2]
 // Exports: default
 
-// Module 19146 (useConjureAppSettingsForm)
+// Module 19147 (useConjureAppSettingsForm)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5671 */;
 import ChannelPickerActionSheetDefault from "ChannelPickerActionSheet" /* 10853 */;
-import conjureSettingValues from "conjureSettingValues" /* 15204 */;
-import useConjureSettingPickerOptions from "useConjureSettingPickerOptions" /* 19147 */;
-import conjureSetupForm from "conjureSetupForm" /* 19151 */;
-import ConjureGuildPickerSheetDefault from "ConjureGuildPickerSheet" /* 19178 */;
+import conjureSettingValues from "conjureSettingValues" /* 15205 */;
+import useConjureSettingPickerOptions from "useConjureSettingPickerOptions" /* 19148 */;
+import conjureSetupForm from "conjureSetupForm" /* 19152 */;
+import ConjureGuildPickerSheetDefault from "ConjureGuildPickerSheet" /* 19179 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -79,7 +79,7 @@ function ConjureChannelSettingRow(def) {
     const obj = useConjureSettingPickerOptions;
     return obj.conjureSettingPickedIds(dependencyMap);
   }, items2);
-  guildId(19147);
+  guildId(19148);
   if (null != guildId) {
     if (null != stateFromStores) {
       let channelName;
@@ -138,7 +138,7 @@ function ConjureChannelSettingRow(def) {
         const obj4 = { variant: "body-xs/medium", color: "text-subtle", children: tmp2Result3.conjureLinkedNodes(hint, "body-xs/medium", shortLinks) };
         const Text = tmp2(5762).Text;
         let str = "body-xs/medium";
-        tmp2Result3 = tmp2(19153);
+        tmp2Result3 = tmp2(19154);
         tmp11Result = tmp11(Text, obj4);
       }
       TableRowTrailingText = tmp2(6872).TableRowTrailingText;
@@ -191,7 +191,7 @@ function ConjurePickerSettingRow(def) {
   let tmp2 = def;
   let tmp3 = dependencyMap;
   let tmp = closure_16();
-  let tmp4 = def(19147)(guildId, def);
+  let tmp4 = def(19148)(guildId, def);
   const items = [value];
   const memo = react.useMemo(() => {
     const obj = useConjureSettingPickerOptions;
@@ -199,8 +199,8 @@ function ConjurePickerSettingRow(def) {
   }, items);
   let tmp5 = guildId;
   let tmp7 = null;
-  const useConjureChannelBotAccessWarning = guildId(19147).useConjureChannelBotAccessWarning;
-  guildId(19147);
+  const useConjureChannelBotAccessWarning = guildId(19148).useConjureChannelBotAccessWarning;
+  guildId(19148);
   if ("channel" === def.type) {
     tmp7 = guildId;
   }
@@ -210,8 +210,8 @@ function ConjurePickerSettingRow(def) {
   }
   const conjureChannelBotAccessWarning = useConjureChannelBotAccessWarning(projectId, tmp7, isPreview, tmp8);
   let tmp11 = null;
-  const useConjureMemberRequests = tmp5(19148).useConjureMemberRequests;
-  tmp5(19148);
+  const useConjureMemberRequests = tmp5(19149).useConjureMemberRequests;
+  tmp5(19149);
   if ("user" === def.type) {
     tmp11 = guildId;
   }
@@ -219,7 +219,7 @@ function ConjurePickerSettingRow(def) {
   if (null != guildId) {
     if (null != tmp4) {
       let formatToPlainStringResult;
-      const tmp5Result3 = tmp5(19147);
+      const tmp5Result3 = tmp5(19148);
       const withSavedPicksResult = tmp5Result3.withSavedPicks(tmp4, value, (id) => ({ id, label: id }));
       react = withSavedPicksResult;
       closure_6 = tmp20;
@@ -290,7 +290,7 @@ function ConjurePickerSettingRow(def) {
         const obj4 = { variant: "body-xs/medium", color: "text-subtle", children: tmp5Result4.conjureLinkedNodes(hint, "body-xs/medium", shortLinks) };
         const Text = tmp5(5762).Text;
         let str = "body-xs/medium";
-        tmp5Result4 = tmp5(19153);
+        tmp5Result4 = tmp5(19154);
         tmp17Result = tmp17(Text, obj4);
       }
       const obj5 = { hasIcons: false, children: closure_12(TableRow, obj3) };
@@ -360,7 +360,7 @@ export default function useConjureAppSettingsForm(projectId) {
   let secretKeys;
   let tmp13;
   let tmp56;
-  const f118766 = (filled) => filled.filled;
+  const f118776 = (filled) => filled.filled;
   projectId = projectId.projectId;
   ({ note, notifyAgent } = projectId);
   const scopeKeys = projectId.scopeKeys;
@@ -1423,7 +1423,7 @@ export default function useConjureAppSettingsForm(projectId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c3;
@@ -1634,8 +1634,8 @@ export default function useConjureAppSettingsForm(projectId) {
     items12 = [closure_12(Text4, obj18), memo1.map(renderSecret), tmp33];
     tmp56 = null;
     if (null != conjureSetupItemsResult) {
-      tmp56 = { filled: conjureSetupItemsResult.filter(f118766).length, total: conjureSetupItemsResult.length };
-      const obj19 = { filled: conjureSetupItemsResult.filter(f118766).length, total: conjureSetupItemsResult.length };
+      tmp56 = { filled: conjureSetupItemsResult.filter(f118776).length, total: conjureSetupItemsResult.length };
+      const obj19 = { filled: conjureSetupItemsResult.filter(f118776).length, total: conjureSetupItemsResult.length };
     }
     if (null != found6) {
       if (null != draftErrorOfResult) {

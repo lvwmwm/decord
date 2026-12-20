@@ -1,14 +1,15 @@
 // Module ID: 8330
 // Function ID: 8331
 // Name: InAppReportModal
-// Dependencies: [5, 32, 19, 8331, 21, 7919, 7920, 1113, 8332, 5771, 8411, 8329, 8325, 8326, 7369, 2]
+// Dependencies: [5, 32, 19, 8324, 8331, 21, 7919, 7920, 1113, 8332, 5771, 8411, 8329, 8326, 7369, 2]
 // Exports: default
 
 // Module 8330 (InAppReportModal)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
 import Navigator2 from "Navigator" /* 7369 */;
-import showReportModal from "showReportModal" /* 8325 */;
+import VoiceCallReportStore from "VoiceCallReportStore" /* 8324 */;
+import showReportModal from "showReportModal" /* 8326 */;
 import in_app_reports_ReportUtils from "in_app_reports/ReportUtils" /* 8329 */;
 import InAppReportsConstants from "InAppReportsConstants" /* 8331 */;
 import FamilyCenterUtils from "FamilyCenterUtils" /* 8411 */;
@@ -17,8 +18,9 @@ import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
-let body, closure_2, dependencyMap, nodeMap, nodeRef;
+let c3, c4, closure_3, dependencyMap, length, nodeMap;
 
+const markVoiceCallReported = VoiceCallReportStore.markVoiceCallReported;
 const IN_APP_REPORTS_NODE = InAppReportsConstants.IN_APP_REPORTS_NODE;
 let jsx = Fragment.jsx;
 let result = size.fileFinishedImporting("modules/in_app_reports/native/components/InAppReportModal.tsx");
@@ -26,6 +28,7 @@ let result = size.fileFinishedImporting("modules/in_app_reports/native/component
 export default function InAppReportModal(isEligibleForFeedback) {
   let _undefined;
   let _undefined2;
+  let _undefined3;
   let c12;
   let c13;
   let c14;
@@ -41,13 +44,13 @@ export default function InAppReportModal(isEligibleForFeedback) {
   let menu;
   let name;
   let screens;
-  const f129426 = (fn) => fn();
+  const f129436 = (fn) => fn();
   ({ reportType: require, menu } = isEligibleForFeedback);
-  ({ afterSubmit: dependencyMap, voiceCallSession: _asyncToGenerator, initialReportId } = isEligibleForFeedback);
+  ({ afterSubmit: dependencyMap, voiceCallMediaSessionId: _asyncToGenerator, initialReportId } = isEligibleForFeedback);
   isEligibleForFeedback = isEligibleForFeedback.isEligibleForFeedback;
   c6 = undefined;
+  c7 = undefined;
   jsx = undefined;
-  c8 = undefined;
   c9 = undefined;
   c12 = undefined;
   c13 = undefined;
@@ -57,7 +60,7 @@ export default function InAppReportModal(isEligibleForFeedback) {
   c17 = undefined;
   function addOnCloseCallback(arg0) {
     let closure_0 = arg0;
-    _undefined2((arg0) => {
+    _undefined3((arg0) => {
       const items = [];
       items[HermesBuiltin.arraySpread(items, arg0, 0)] = closure_0;
       return items;
@@ -66,13 +69,13 @@ export default function InAppReportModal(isEligibleForFeedback) {
   function closeModal() {
     if (null == initialReportId) {
       const obj = in_app_reports_ReportUtils;
-      const result = obj.trackCloseReportModalAnalytics(require, c14, first);
+      const result = obj.trackCloseReportModalAnalytics(require, c14, first, _asyncToGenerator);
     }
     const obj2 = showReportModal;
     obj2.hideReportModal();
-    const item = _undefined.forEach(f129426);
-    const tmp9 = isEligibleForFeedback;
-    if (tmp9) {
+    const item = _undefined2.forEach(f129436);
+    const tmp11 = isEligibleForFeedback;
+    if (tmp11) {
       const obj3 = in_app_reports_ReportUtils;
       const result1 = obj3.showInAppReportsFeedbackModal(require, first);
     }
@@ -98,107 +101,110 @@ export default function InAppReportModal(isEligibleForFeedback) {
     let obj7;
     let tmp;
     let obj = function _onSubmit() {
-      obj = _asyncToGenerator(async (arg0) => {
-        const length = arg0;
-        let c3 = 0;
-        let c4 = 0;
-        return (async (arg0, value) => {
-          let obj3;
-          if (c4 === 2) {
-            c4 = 3;
-            throw new TypeError("Generator functions may not be called on executing generators");
-          } else if (tmp3 === 3) {
-            if (arg0 === 1) {
-              throw value;
-            } else if (arg0 === 2) {
-              return { value, done: true };
-            } else {
-              return { value: "JSON", done: "JSON" };
-            }
+      obj = _asyncToGenerator(async (arg0, value) => {
+        let closure_0;
+        let obj2;
+        length = arg0;
+        if (c4 === 2) {
+          c4 = 3;
+          throw new TypeError("Generator functions may not be called on executing generators");
+        } else if (tmp3 === 3) {
+          if (arg0 === 1) {
+            throw value;
+          } else if (arg0 === 2) {
+            const obj3 = { value, done: true };
+            return obj3;
           } else {
-            try {
-              let report_id;
-              c4 = 2;
-              if (0 === c3) {
-                if (arg0 === 1) {
-                  c4 = 3;
-                  throw value;
-                } else if (arg0 === 2) {
-                  c4 = 3;
-                  return { value, done: true };
-                } else {
-                  closure_2 = tmp;
-                  body = undefined;
-                  report_id = undefined;
-                  nodeRef = undefined;
-                  c3 = 1;
-                  c4 = 1;
-                  const obj5 = { value: obj3.submitReport(body, length, length), done: false };
-                  obj3 = closure_2_0(closure_2_2[11]);
-                  return obj5;
-                }
-              } else if (arg0 === 1) {
+            return { value: "JSON", done: "+95" };
+          }
+        } else {
+          try {
+            let closure_2;
+            let body;
+            let report_id;
+            let nodeRef;
+            c4 = 2;
+            if (0 === c3) {
+              if (arg0 === 1) {
                 c4 = 3;
                 throw value;
               } else if (arg0 === 2) {
                 c4 = 3;
-                return { value, done: true };
+                const obj4 = { value, done: true };
+                return obj4;
               } else {
-                body = value;
+                closure_2 = tmp;
+                body = undefined;
                 report_id = undefined;
+                nodeRef = undefined;
+                const tmp41 = length;
+                const tmp42 = length;
+                c3 = 1;
+                c4 = 1;
+                const obj5 = { value: obj2.submitReport(body, tmp42, tmp41), done: false };
+                obj2 = closure_2_0(closure_2_2[12]);
+                return obj5;
+              }
+            } else if (arg0 === 1) {
+              c4 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c4 = 3;
+              obj = { value, done: true };
+              return obj;
+            } else {
+              body = value;
+              report_id = undefined;
+              if (body != null) {
+                body = body.body;
                 if (body != null) {
-                  body = body.body;
-                  if (body != null) {
-                    report_id = body.report_id;
-                  }
-                }
-                if (null != report_id) {
-                  closure_1_11(report_id);
-                  obj = closure_2_0(closure_2_2[13]);
-                  const result = obj.markVoiceCallReported(c3, report_id);
-                }
-                nodeRef = length[length.length - 1];
-                closure_1_13(closure_1_6[nodeRef.nodeRef].report_type);
-                if (null != closure_2) {
-                  closure_1_18(closure_2);
+                  report_id = body.report_id;
                 }
               }
-              c4 = 3;
-              return { value: "JSON", done: "JSON" };
-            } catch (tmp32) {
-              c4 = 3;
-              throw tmp32;
+              if (null != report_id) {
+                closure_1_11(report_id);
+                _undefined(c3, report_id);
+              }
+              nodeRef = length[length.length - 1];
+              closure_1_13(closure_1_6[nodeRef.nodeRef].report_type);
+              if (null != closure_2) {
+                closure_1_18(closure_2);
+              }
             }
+            c4 = 3;
+            return { value: "JSON", done: "+95" };
+          } catch (tmp31) {
+            c4 = 3;
+            throw tmp31;
           }
-        })();
+        }
       });
       return obj(...arguments);
     };
-    if (null == name[c7]) {
+    if (null == _undefined[name]) {
       const tmp3 = initialReportId;
       if (null == initialReportId) {
         const tmp4 = require;
         obj = in_app_reports_ReportUtils;
-        let result = obj.trackCloseReportModalAnalytics(obj, c14, first);
+        const result = obj.trackCloseReportModalAnalytics(obj, c14, first, closure_3);
       }
-      const obj2 = showReportModal;
+      let obj2 = showReportModal;
       obj2.hideReportModal();
-      const item = _undefined.forEach(f129426);
-      const tmp15 = isEligibleForFeedback;
-      if (tmp15) {
+      const item = _undefined2.forEach(f129436);
+      const tmp17 = isEligibleForFeedback;
+      if (tmp17) {
         let obj3 = in_app_reports_ReportUtils;
         const result1 = obj3.showInAppReportsFeedbackModal(obj, first);
       }
       return {};
     } else {
-      const obj4 = { initialStack: items, screens: obj7 };
+      let obj4 = { initialStack: items, screens: obj7 };
       let obj5 = { name, params: obj6 };
-      obj6 = { node: tmp2, history: [] };
       items = [obj5];
       require = tmp;
       let closure_1 = obj;
       dependencyMap = c12;
-      let closure_3 = c8;
+      closure_3 = c8;
       let closure_4 = c9;
       let closure_5 = first;
       let closure_6 = closeModal;
@@ -215,13 +221,14 @@ export default function InAppReportModal(isEligibleForFeedback) {
         });
       }
       obj7 = {};
+      obj6 = { node: _undefined[name], history: [] };
       const obj8 = {
         headerRight() {
             let intl;
-            obj = { source: menu(closure_2_2[6]), onPress, accessibilityLabel: intl.string(obj(closure_2_2[7]).t.cpT0Cq) };
-            const HeaderActionButton = obj(closure_2_2[5]).HeaderActionButton;
-            intl = obj(closure_2_2[7]).intl;
-            return closure_2_7(HeaderActionButton, obj);
+            obj = { source: menu(closure_2_2[7]), onPress, accessibilityLabel: intl.string(obj(closure_2_2[8]).t.cpT0Cq) };
+            const HeaderActionButton = obj(closure_2_2[6]).HeaderActionButton;
+            intl = obj(closure_2_2[8]).intl;
+            return closure_2_8(HeaderActionButton, obj);
           },
         headerTitle() {
             return null;
@@ -246,9 +253,9 @@ export default function InAppReportModal(isEligibleForFeedback) {
               reportId,
               onNavigate
             };
-            const tmp = reportType(reportSubType[8]);
+            const tmp = reportType(reportSubType[9]);
             const merged = Object.assign(arg0);
-            return addOnCloseCallback(tmp, obj);
+            return onSubmit(tmp, obj);
           }
       };
       obj7[name] = obj8;
@@ -260,6 +267,7 @@ export default function InAppReportModal(isEligibleForFeedback) {
   if (null != initialStack) {
     tmp9 = null;
     if (null != screens) {
+      let tmp11 = require;
       const Navigator = Navigator2.Navigator;
       let intl = intl2.intl;
       tmp9 = <Navigator screens={screens} initialRouteStack={initialStack} headerBackTitle={intl.string(intl2.t["13/7kX"])} />;

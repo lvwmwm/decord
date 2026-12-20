@@ -1,16 +1,16 @@
-// Module ID: 19264
-// Function ID: 19265
+// Module ID: 19265
+// Function ID: 19266
 // Name: PortalKeyboardRenderer
-// Dependencies: [19, 1502, 21, 5304, 5829, 1632, 1381, 19265, 5830, 5416, 8460, 10933, 1504, 5833, 11151, 2]
+// Dependencies: [19, 1502, 21, 5304, 5829, 1632, 1381, 19266, 5830, 5416, 8460, 10933, 1504, 5833, 11151, 2]
 // Exports: PortalKeyboardRenderer
 
-// Module 19264 (PortalKeyboardRenderer)
+// Module 19265 (PortalKeyboardRenderer)
 import Fragment from "Fragment" /* 21 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import native from "native" /* 5304 */;
 import useKeyboardType from "useKeyboardType" /* 5829 */;
 import PortalKeyboardUIStore3 from "PortalKeyboardUIStore" /* 5830 */;
-import PortalKeyboardRendererComponentDefault from "PortalKeyboardRendererComponent" /* 19265 */;
+import PortalKeyboardRendererComponentDefault from "PortalKeyboardRendererComponent" /* 19266 */;
 import react from "react" /* 19 */;
 import subscribeToKeyboardUIStore from "subscribeToKeyboardUIStore" /* 1502 */;
 import size from "module_2" /* 2 */;

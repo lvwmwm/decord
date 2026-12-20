@@ -1,18 +1,18 @@
-// Module ID: 15459
-// Function ID: 15460
+// Module ID: 15460
+// Function ID: 15461
 // Name: GuildActionSheetHeader
-// Dependencies: [19, 17, 15460, 5115, 7777, 1071, 21, 5244, 575, 1361, 9392, 1113, 11814, 6866, 5953, 9395, 1188, 9399, 5762, 7326, 504, 5107, 15461, 15462, 1500, 6708, 1416, 5958, 1450, 9105, 5753, 9394, 11820, 2]
+// Dependencies: [19, 17, 15461, 5115, 7777, 1071, 21, 5244, 575, 1361, 9392, 1113, 11814, 6866, 5953, 9395, 1188, 9399, 5762, 7326, 504, 5107, 15462, 15463, 1500, 6708, 1416, 5958, 1450, 9105, 5753, 9394, 11820, 2]
 // Exports: default
 
-// Module 15459 (GuildActionSheetHeader)
+// Module 15460 (GuildActionSheetHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import GuildRecordUtils from "GuildRecordUtils" /* 5107 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
-import GuildPopoutActionCreators from "GuildPopoutActionCreators" /* 15461 */;
+import GuildPopoutActionCreators from "GuildPopoutActionCreators" /* 15462 */;
 import react from "react" /* 19 */;
-import GuildPopoutStore from "GuildPopoutStore" /* 15460 */;
+import GuildPopoutStore from "GuildPopoutStore" /* 15461 */;
 import GuildStore from "GuildStore" /* 5115 */;
 import GuildSubscriptionsStore from "GuildSubscriptionsStore" /* 7777 */;
 import Fragment from "Fragment" /* 21 */;

@@ -1,10 +1,10 @@
-// Module ID: 19987
-// Function ID: 19988
+// Module ID: 19988
+// Function ID: 19989
 // Name: ReferralProgramEntryPointActionSheet
-// Dependencies: [19, 17, 5090, 21, 5244, 575, 5671, 14089, 2125, 7653, 5958, 8622, 5762, 1113, 5776, 2]
+// Dependencies: [19, 17, 5090, 21, 5244, 575, 5671, 14090, 2125, 7653, 5958, 8622, 5762, 1113, 5776, 2]
 // Exports: default
 
-// Module 19987 (ReferralProgramEntryPointActionSheet)
+// Module 19988 (ReferralProgramEntryPointActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
@@ -53,7 +53,7 @@ export default function ReferralProgramEntryPointActionSheet(markAsDismissed) {
   const callback = react.useCallback(() => {
     markAsDismissed(ContentDismissActionType.PRIMARY);
     const obj = ActionSheetActionCreatorsDefault;
-    obj.openLazy(asyncRequire(14089, dependencyMap.paths), "referral-program-share-action-sheet");
+    obj.openLazy(asyncRequire(14090, dependencyMap.paths), "referral-program-share-action-sheet");
   }, items);
   const callback1 = react.useCallback(() => {
     markAsDismissed(ContentDismissActionType.USER_DISMISS);

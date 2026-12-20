@@ -1,17 +1,17 @@
-// Module ID: 15898
-// Function ID: 15899
+// Module ID: 15899
+// Function ID: 15900
 // Name: useConjureServerWidgetUpsell
-// Dependencies: [32, 5, 19, 7815, 1233, 5115, 1389, 7875, 10834, 5073, 1197, 510, 15899, 15904, 504, 5363, 7845, 14997, 7856, 15106, 7673, 10856, 15905, 15906, 1113, 4381, 5627, 11928, 2]
+// Dependencies: [32, 5, 19, 7815, 1233, 5115, 1389, 7875, 10834, 5073, 1197, 510, 15900, 15905, 504, 5363, 7845, 14998, 7856, 15107, 7673, 10856, 15906, 15907, 1113, 4381, 5627, 11928, 2]
 // Exports: dismissServerWidgetUpsell, useConjureCopyWidgetUpsellCard, useConjureCopyWidgetUpsellOffers, useConjureServerWidgetUpsellDetails, useConjureServerWidgetUpsellOffers
 
-// Module 15898 (useConjureServerWidgetUpsell)
+// Module 15899 (useConjureServerWidgetUpsell)
 import Storage4 from "Storage" /* 510 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
 import ApplicationWidgetConfigStore2 from "ApplicationWidgetConfigStore" /* 7815 */;
 import conjureCopyWidgetOffer from "conjureCopyWidgetOffer" /* 10856 */;
-import useUserProfileWidgetsDefault from "useUserProfileWidgets" /* 14997 */;
-import useConjureServerWidgetOffers from "useConjureServerWidgetOffers" /* 15899 */;
-import useIsWidgetLimitReachedDefault from "useIsWidgetLimitReached" /* 15904 */;
+import useUserProfileWidgetsDefault from "useUserProfileWidgets" /* 14998 */;
+import useConjureServerWidgetOffers from "useConjureServerWidgetOffers" /* 15900 */;
+import useIsWidgetLimitReachedDefault from "useIsWidgetLimitReached" /* 15905 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -85,7 +85,7 @@ let obj = function _migrateLegacyServerWidgetUpsellDismissals() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -149,7 +149,7 @@ let obj = function _migrateLegacyServerWidgetUpsellDismissals() {
               }
             }
             c4 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: "+95" };
           }
         } else if (arg0 === 1) {
           c4 = 3;
@@ -277,7 +277,7 @@ export function useConjureServerWidgetUpsellOffers() {
                 const obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: "+95" };
               }
             } else {
               try {
@@ -307,7 +307,7 @@ export function useConjureServerWidgetUpsellOffers() {
                 } else {
                   closure_1_6(getLegacyDismissedGuildIds(stateFromStores1));
                   c2 = 3;
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: "+95" };
                 }
               } catch (tmp13) {
                 c2 = 3;
@@ -465,7 +465,7 @@ export function useConjureCopyWidgetUpsellCard(userId, widget, showToast) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -497,7 +497,7 @@ export function useConjureCopyWidgetUpsellCard(userId, widget, showToast) {
             closure_128_2();
           }
           dismiss = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp11) {
         dismiss = 3;
@@ -545,7 +545,7 @@ export function useConjureServerWidgetUpsellDetails(userId, widget, guildId) {
   }
   const tmpResult = tmp(11928);
   const messageAuthorUser = tmpResult.useMessageAuthorUser(tmp6);
-  const tmp8 = applicationId(15106)(userId, applicationId);
+  const tmp8 = applicationId(15107)(userId, applicationId);
   _require = tmp8;
   [][0] = tmp8;
   let tmp10 = null;

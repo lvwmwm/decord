@@ -1,10 +1,10 @@
-// Module ID: 15909
-// Function ID: 15910
+// Module ID: 15910
+// Function ID: 15911
 // Name: conjureCreatorByline
 // Dependencies: [1113, 4381, 5299, 2]
 // Exports: formatConjureCreatorByline
 
-// Module 15909 (conjureCreatorByline)
+// Module 15910 (conjureCreatorByline)
 import intl2 from "intl" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import UserUtils from "UserUtils" /* 5299 */;

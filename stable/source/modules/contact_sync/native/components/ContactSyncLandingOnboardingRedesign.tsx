@@ -1,18 +1,18 @@
-// Module ID: 13732
-// Function ID: 13733
+// Module ID: 13733
+// Function ID: 13734
 // Name: ContactSyncLandingOnboardingRedesign
-// Dependencies: [5, 19, 17, 6582, 21, 5244, 575, 6943, 6589, 5958, 13733, 5762, 1113, 5776, 13734, 13725, 2]
+// Dependencies: [5, 19, 17, 6582, 21, 5244, 575, 6943, 6589, 5958, 13734, 5762, 1113, 5776, 13735, 13726, 2]
 // Exports: default
 
-// Module 13732 (ContactSyncLandingOnboardingRedesign)
+// Module 13733 (ContactSyncLandingOnboardingRedesign)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import NativePermissionConstants from "NativePermissionConstants" /* 6582 */;
 import NavigatorConstants from "NavigatorConstants" /* 6943 */;
-import RedesignContactSyncDiscoverabilityFooterDefault from "RedesignContactSyncDiscoverabilityFooter" /* 13725 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13733 */;
-import ContactSyncErrorDefault from "ContactSyncError" /* 13734 */;
+import RedesignContactSyncDiscoverabilityFooterDefault from "RedesignContactSyncDiscoverabilityFooter" /* 13726 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13734 */;
+import ContactSyncErrorDefault from "ContactSyncError" /* 13735 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -78,7 +78,7 @@ export default function ContactSyncLandingOnboardingRedesign(onNext) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -111,7 +111,7 @@ export default function ContactSyncLandingOnboardingRedesign(onNext) {
             closure_128_0();
           }
           c2 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp10) {
         c2 = 3;

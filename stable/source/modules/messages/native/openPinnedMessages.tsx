@@ -1,10 +1,10 @@
-// Module ID: 12055
-// Function ID: 12056
+// Module ID: 12056
+// Function ID: 12057
 // Name: openPinnedMessages
 // Dependencies: [10685, 5416, 2]
 // Exports: default
 
-// Module 12055 (openPinnedMessages)
+// Module 12056 (openPinnedMessages)
 import RootNavigationRef from "RootNavigationRef" /* 5416 */;
 import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10685 */;
 import size from "module_2" /* 2 */;

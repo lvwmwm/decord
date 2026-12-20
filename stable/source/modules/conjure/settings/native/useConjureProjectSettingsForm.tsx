@@ -1,10 +1,10 @@
-// Module ID: 19134
-// Function ID: 19135
+// Module ID: 19135
+// Function ID: 19136
 // Name: useConjureProjectSettingsForm
-// Dependencies: [5, 32, 19, 17, 5150, 1071, 21, 5244, 575, 504, 5424, 5671, 1113, 4381, 7709, 5762, 7652, 9186, 7421, 6948, 6856, 19135, 19114, 19124, 19126, 6857, 13927, 2125, 13927, 19140, 15533, 19141, 19143, 2]
+// Dependencies: [5, 32, 19, 17, 5150, 1071, 21, 5244, 575, 504, 5424, 5671, 1113, 4381, 7709, 5762, 7652, 9186, 7421, 6948, 6856, 19136, 19115, 19125, 19127, 6857, 13928, 2125, 13928, 19141, 15534, 19142, 19144, 2]
 // Exports: default
 
-// Module 19134 (useConjureProjectSettingsForm)
+// Module 19135 (useConjureProjectSettingsForm)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -13,7 +13,7 @@ import asyncRequire from "asyncRequire" /* 2125 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5424 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import ConjureSharingModeSheet from "ConjureSharingModeSheet" /* 13927 */;
+import ConjureSharingModeSheet from "ConjureSharingModeSheet" /* 13928 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -374,7 +374,7 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -400,7 +400,7 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
         } else if (1 === tmp4) {
           sharingOptions = 0;
           c4 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         } else if (arg0 === 1) {
           c4 = 3;
           throw value;
@@ -430,11 +430,11 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
             showActionSheet(obj);
           } else {
             c4 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: "+95" };
           }
         }
         c4 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       } catch (tmp20) {
         if (0 === sharingOptions) {
           c4 = 3;
@@ -473,7 +473,7 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
               const openLazy = ActionSheetActionCreatorsDefault.openLazy;
               ActionSheetActionCreatorsDefault;
               const obj = { options: sharingOptions, value, onChange };
-              const tmp2 = asyncRequire(13927, dependencyMap.paths);
+              const tmp2 = asyncRequire(13928, dependencyMap.paths);
               return openLazy(tmp2, ConjureSharingModeSheet.CONJURE_SHARING_MODE_SHEET_KEY, obj, "stack");
             }
       };

@@ -1,10 +1,10 @@
-// Module ID: 17929
-// Function ID: 17930
+// Module ID: 17930
+// Function ID: 17931
 // Name: DevToolsTogglesScreen
-// Dependencies: [32, 19, 17, 6888, 5765, 21, 6632, 5244, 575, 6857, 5953, 7713, 504, 6948, 17905, 7353, 15541, 5761, 17930, 7421, 2]
+// Dependencies: [32, 19, 17, 6888, 5765, 21, 6632, 5244, 575, 6857, 5953, 7713, 504, 6948, 17906, 7353, 15542, 5761, 17931, 7421, 2]
 // Exports: default
 
-// Module 17929 (DevToolsTogglesScreen)
+// Module 17930 (DevToolsTogglesScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import DevSettingsStore2 from "DevSettingsStore" /* 5765 */;
@@ -128,7 +128,7 @@ export default function DevToolsTogglesScreen() {
   let tmp2 = dependencyMap;
   const insets = useSafeAreaInsetsKeyboardAwareDefault({ includeKeyboardHeight: true }).insets;
   [query, tmp5] = react.useState("");
-  let obj = query(15541);
+  let obj = query(15542);
   const manaTextMigrationHighlightRestartNotice = obj.useManaTextMigrationHighlightRestartNotice();
   let obj2 = query(504);
   const items = [DesignTogglesStore];

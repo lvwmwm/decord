@@ -1,12 +1,12 @@
-// Module ID: 13924
-// Function ID: 13925
+// Module ID: 13925
+// Function ID: 13926
 // Name: conjureSharingMode
-// Dependencies: [5424, 13925, 2]
+// Dependencies: [5424, 13926, 2]
 // Exports: conjureSharingChange, conjureSharingMode
 
-// Module 13924 (conjureSharingMode)
+// Module 13925 (conjureSharingMode)
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5424 */;
-import conjureSharingFlags from "conjureSharingFlags" /* 13925 */;
+import conjureSharingFlags from "conjureSharingFlags" /* 13926 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/share/conjureSharingMode.tsx");

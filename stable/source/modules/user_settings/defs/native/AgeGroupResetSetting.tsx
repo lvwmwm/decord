@@ -1,16 +1,16 @@
-// Module ID: 16796
-// Function ID: 16797
+// Module ID: 16797
+// Function ID: 16798
 // Name: AgeGroupResetSetting
-// Dependencies: [8486, 21, 11884, 1113, 3603, 16797, 5684, 16793, 2]
+// Dependencies: [8486, 21, 11884, 1113, 3603, 16798, 5684, 16794, 2]
 
-// Module 16796 (AgeGroupResetSetting)
+// Module 16797 (AgeGroupResetSetting)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
 import _modDef3603 from "module_3603" /* 3603 */;
 import useAlertStore from "useAlertStore" /* 5684 */;
 import SettingsConstants from "SettingsConstants" /* 8486 */;
-import AgeGroupScreenRowProps from "AgeGroupScreenRowProps" /* 16793 */;
-import SettingsAgeGroupResetAlert from "SettingsAgeGroupResetAlert" /* 16797 */;
+import AgeGroupScreenRowProps from "AgeGroupScreenRowProps" /* 16794 */;
+import SettingsAgeGroupResetAlert from "SettingsAgeGroupResetAlert" /* 16798 */;
 import SettingBuilders from "SettingBuilders" /* 11884 */;
 import size from "module_2" /* 2 */;
 

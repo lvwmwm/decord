@@ -1,10 +1,10 @@
-// Module ID: 13823
-// Function ID: 13824
+// Module ID: 13824
+// Function ID: 13825
 // Name: HubEmailConnectionGuildSelect
-// Dependencies: [5, 32, 19, 17, 13799, 21, 5244, 575, 8253, 6708, 5107, 5762, 1113, 1634, 5776, 1188, 1506, 7919, 7422, 13815, 5915, 13809, 7627, 2]
+// Dependencies: [5, 32, 19, 17, 13800, 21, 5244, 575, 8253, 6708, 5107, 5762, 1113, 1634, 5776, 1188, 1506, 7919, 7422, 13816, 5915, 13810, 7627, 2]
 // Exports: default
 
-// Module 13823 (HubEmailConnectionGuildSelect)
+// Module 13824 (HubEmailConnectionGuildSelect)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
@@ -14,7 +14,7 @@ import Text_Text from "Text/Text" /* 5762 */;
 import components_Button_Button from "components/Button/Button" /* 5776 */;
 import GuildIconDefault from "GuildIcon" /* 6708 */;
 import _mod8253 from "module_8253" /* 8253 */;
-import HubConstants from "HubConstants" /* 13799 */;
+import HubConstants from "HubConstants" /* 13800 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -184,7 +184,7 @@ export default function HubEmailConnectionGuildSelect(onClose) {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: "+95" };
             }
           } else {
             let c3;
@@ -239,7 +239,7 @@ export default function HubEmailConnectionGuildSelect(onClose) {
                 c3 = 0;
                 constants(false);
                 c5 = 3;
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: "+95" };
               }
             } catch (tmp42) {
               closure_2 = tmp42;

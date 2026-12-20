@@ -1,27 +1,27 @@
-// Module ID: 13780
-// Function ID: 13781
+// Module ID: 13781
+// Function ID: 13782
 // Name: ChairIllocon
-// Dependencies: [19, 21, 13781, 13782, 13783, 6957, 5958, 2]
+// Dependencies: [19, 21, 13782, 13783, 13784, 6957, 5958, 2]
 // Exports: ChairIllocon
 
-// Module 13780 (ChairIllocon)
+// Module 13781 (ChairIllocon)
 import Fragment from "Fragment" /* 21 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import react_native from "react-native" /* 6957 */;
-import _modDef13781 from "module_13781" /* 13781 */;
 import _modDef13782 from "module_13782" /* 13782 */;
 import _modDef13783 from "module_13783" /* 13783 */;
+import _modDef13784 from "module_13784" /* 13784 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef13781 };
+let obj2 = { uri: _modDef13782 };
 obj[1] = obj2;
-obj[2] = { uri: _modDef13782 };
-({ uri: _modDef13782 });
-obj[3] = { uri: _modDef13783 };
+obj[2] = { uri: _modDef13783 };
 ({ uri: _modDef13783 });
+obj[3] = { uri: _modDef13784 };
+({ uri: _modDef13784 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/ChairIllocon.native.tsx");
 

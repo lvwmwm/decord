@@ -1,10 +1,10 @@
-// Module ID: 19814
-// Function ID: 19815
+// Module ID: 19815
+// Function ID: 19816
 // Name: VoiceChannelAppIcon
 // Dependencies: [19, 17, 21, 5244, 575, 9216, 10889, 2]
 // Exports: default
 
-// Module 19814 (VoiceChannelAppIcon)
+// Module 19815 (VoiceChannelAppIcon)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

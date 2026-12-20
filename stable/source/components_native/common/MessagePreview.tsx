@@ -1,10 +1,10 @@
-// Module ID: 19819
-// Function ID: 19820
+// Module ID: 19820
+// Function ID: 19821
 // Name: MessagePreview
-// Dependencies: [19, 9013, 1071, 21, 504, 1113, 19605, 12015, 2]
+// Dependencies: [19, 9013, 1071, 21, 504, 1113, 19606, 12016, 2]
 // Exports: default
 
-// Module 19819 (MessagePreview)
+// Module 19820 (MessagePreview)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
 import react from "react" /* 19 */;
@@ -38,5 +38,5 @@ export default function MessagePreview(onBeforeJumpToMessage) {
     const obj = jumpTargetId(closure_1_2[6]);
     obj.clearMessages();
   }, []);
-  return jsx(onBeforeJumpToMessage(12015).ChatPreview, { channelId, messages, jumpToChatProps: memo, analyticsLocation });
+  return jsx(onBeforeJumpToMessage(12016).ChatPreview, { channelId, messages, jumpToChatProps: memo, analyticsLocation });
 };

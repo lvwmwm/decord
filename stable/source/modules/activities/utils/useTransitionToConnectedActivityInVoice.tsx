@@ -1,10 +1,10 @@
-// Module ID: 20115
-// Function ID: 20116
+// Module ID: 20116
+// Function ID: 20117
 // Name: useTransitionToConnectedActivityInVoice
-// Dependencies: [5, 19, 5093, 5147, 1071, 5165, 11837, 12298, 9924, 1108, 2]
+// Dependencies: [5, 19, 5093, 5147, 1071, 5165, 11837, 12299, 9924, 1108, 2]
 // Exports: default
 
-// Module 20115 (useTransitionToConnectedActivityInVoice)
+// Module 20116 (useTransitionToConnectedActivityInVoice)
 import Constants from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -43,7 +43,7 @@ export default function useTransitionToConnectedActivityInVoice(onTransition) {
             } else if (arg0 === 2) {
               return { value, done: true };
             } else {
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: "+95" };
             }
           } else {
             try {
@@ -87,7 +87,7 @@ export default function useTransitionToConnectedActivityInVoice(onTransition) {
                       }
                     }
                     c4 = 3;
-                    return { value: "JSON", done: "JSON" };
+                    return { value: "JSON", done: "+95" };
                   }
                 } else if (arg0 === 1) {
                   c4 = 3;

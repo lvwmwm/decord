@@ -1,16 +1,16 @@
-// Module ID: 20952
-// Function ID: 20953
+// Module ID: 20953
+// Function ID: 20954
 // Name: GuildSettingsRoleSubscriptionContainer
-// Dependencies: [19, 17, 5115, 1071, 21, 5244, 504, 20927, 13216, 20877, 1113, 17393, 20944, 2]
+// Dependencies: [19, 17, 5115, 1071, 21, 5244, 504, 20928, 13217, 20878, 1113, 17394, 20945, 2]
 // Exports: default
 
-// Module 20952 (GuildSettingsRoleSubscriptionContainer)
+// Module 20953 (GuildSettingsRoleSubscriptionContainer)
 import Constants from "Constants" /* 1071 */;
-import ErrorBlockDefault from "ErrorBlock" /* 13216 */;
-import GroupListingsFetchContext from "GroupListingsFetchContext" /* 17393 */;
-import WarningNoticeDefault from "WarningNotice" /* 20877 */;
-import useOnboardingMonetizationEnableFlowDefault from "useOnboardingMonetizationEnableFlow" /* 20927 */;
-import RoleSubscriptionSettingsDisabledContext from "RoleSubscriptionSettingsDisabledContext" /* 20944 */;
+import ErrorBlockDefault from "ErrorBlock" /* 13217 */;
+import GroupListingsFetchContext from "GroupListingsFetchContext" /* 17394 */;
+import WarningNoticeDefault from "WarningNotice" /* 20878 */;
+import useOnboardingMonetizationEnableFlowDefault from "useOnboardingMonetizationEnableFlow" /* 20928 */;
+import RoleSubscriptionSettingsDisabledContext from "RoleSubscriptionSettingsDisabledContext" /* 20945 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import GuildStore from "GuildStore" /* 5115 */;
@@ -54,7 +54,7 @@ function ApplicationRejectedNotice(guildId) {
     tmp14 = closure_7(tmp9Result, obj2);
   } else if (null != requestRejectedNoticeText) {
     const obj3 = { notice: requestRejectedNoticeText };
-    tmp14 = closure_7(tmp9(20877), obj3);
+    tmp14 = closure_7(tmp9(20878), obj3);
   } else if (tmp13) {
     const obj4 = { notice: intl3.string(guildId(1113).t.MyJpJT) };
     const tmp9Result5 = WarningNoticeDefault;

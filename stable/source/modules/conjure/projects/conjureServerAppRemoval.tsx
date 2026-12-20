@@ -1,10 +1,10 @@
-// Module ID: 12539
-// Function ID: 12540
+// Module ID: 12540
+// Function ID: 12541
 // Name: conjureServerAppRemoval
 // Dependencies: [5, 19, 2171, 5174, 5156, 5115, 5176, 5186, 1389, 1071, 7851, 5858, 504, 12, 6635, 7737, 7668, 2]
 // Exports: conjureDeleteAppChannelItems, loadConjureServerApp, useConjureServerApp
 
-// Module 12539 (conjureServerAppRemoval)
+// Module 12540 (conjureServerAppRemoval)
 import Constants from "Constants" /* 1071 */;
 import GuildChannelStore2 from "GuildChannelStore" /* 5174 */;
 import ApplicationActionCreators from "ApplicationActionCreators" /* 7668 */;
@@ -24,7 +24,7 @@ const require = globalThis.__r;
 const GuildChannelStore = GuildChannelStore2;
 let _require, c1, c2, c4, set, user;
 
-const f104452 = () => {
+const f104462 = () => {
 
 };
 function conjureApplicationIdForBot(userId) {
@@ -42,7 +42,7 @@ function readConjureServerApp(arg0, arg1) {
   let obj4;
   let tmp22;
   let tmp31;
-  const f104450 = (item) => {
+  const f104460 = (item) => {
     obj = guild(conjureProjectId[11]);
     return obj.computeChannelName(item, user, RelationshipStore);
   };
@@ -148,7 +148,7 @@ function readConjureServerApp(arg0, arg1) {
           });
         }
         ({ id: obj2.guildId, name: obj2.guildName } = guild);
-        const obj3 = { projectId: conjureProjectId, guildId: null, guildName: null, targetAppName: application.name, targetIsPreview: endsWithResult, deletableChannelNames: found3.map(f104450), keptChannelNames: found4.map(f104450), previewApp: tmp22, rest: tmp31 };
+        const obj3 = { projectId: conjureProjectId, guildId: null, guildName: null, targetAppName: application.name, targetIsPreview: endsWithResult, deletableChannelNames: found3.map(f104460), keptChannelNames: found4.map(f104460), previewApp: tmp22, rest: tmp31 };
         found3 = items.filter(canDeleteChannel);
         found4 = items.filter((item) => !PermissionStore.can(constants.MANAGE_CHANNELS, item));
         tmp22 = null;
@@ -273,7 +273,7 @@ function fetchMissingApplication(item10010) {
   if (!tmp) {
     const obj2 = ApplicationActionCreators;
     const application = obj2.fetchApplication(item10010);
-    application.catch(f104452);
+    application.catch(f104462);
   }
 }
 function loadMissingApplication() {
@@ -292,7 +292,7 @@ obj = function _loadMissingApplication() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -330,7 +330,7 @@ obj = function _loadMissingApplication() {
           return obj;
         }
         c1 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       } catch (tmp6) {
         c1 = 3;
         throw tmp6;
@@ -371,7 +371,7 @@ export function useConjureServerApp(guildId, applicationId) {
       if (!tmp2) {
         const obj2 = ApplicationActionCreators;
         application = obj2.fetchApplication(tmp);
-        application.catch(f104452);
+        application.catch(f104462);
       }
     }
   }, items2);

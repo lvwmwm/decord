@@ -1,10 +1,10 @@
-// Module ID: 16930
-// Function ID: 16931
+// Module ID: 16931
+// Function ID: 16932
 // Name: RequestYourDataSetting
-// Dependencies: [17, 1389, 8486, 1071, 21, 1260, 7356, 1265, 504, 5159, 16931, 1113, 2175, 11884, 16933, 2]
+// Dependencies: [17, 1389, 8486, 1071, 21, 1260, 7356, 1265, 504, 5159, 16932, 1113, 2175, 11884, 16934, 2]
 // Exports: fetchHarvestStatus, useIsHarvestRequestDisabled
 
-// Module 16930 (RequestYourDataSetting)
+// Module 16931 (RequestYourDataSetting)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
@@ -25,16 +25,16 @@ const require = globalThis.__r;
 let UserSettingsSections;
 let hasOwnProperty;
 let tmp;
-const HarvesterUtils = tmp(16931);
-const f113233 = () => currentUser.getCurrentUser();
-const f113234 = (harvestRequest) => harvestRequest.harvestRequest;
-const f113235 = (isRequesting) => isRequesting.isRequesting;
+const HarvesterUtils = tmp(16932);
+const f113243 = () => currentUser.getCurrentUser();
+const f113244 = (harvestRequest) => harvestRequest.harvestRequest;
+const f113245 = (isRequesting) => isRequesting.isRequesting;
 function useIsHarvestRequestDisabled() {
   const items = [UserStore];
   const obj = get_initialized;
-  const stateFromStores = obj.useStateFromStores(items, f113233);
-  const tmp4 = closure_7(f113234, _slicedToArray.shallow);
-  let harvestDisabledResult = closure_7(f113235, _slicedToArray.shallow);
+  const stateFromStores = obj.useStateFromStores(items, f113243);
+  const tmp4 = closure_7(f113244, _slicedToArray.shallow);
+  let harvestDisabledResult = closure_7(f113245, _slicedToArray.shallow);
   let tmp6 = null == stateFromStores;
   if (!tmp6) {
     if (!harvestDisabledResult) {
@@ -92,9 +92,9 @@ let obj = {
     let currentUser;
     const items = [UserStore];
     const obj = get_initialized;
-    const stateFromStores = obj.useStateFromStores(items, f113233);
-    const tmp4 = closure_7(f113234, _slicedToArray.shallow);
-    let harvestDisabledResult = closure_7(f113235, _slicedToArray.shallow);
+    const stateFromStores = obj.useStateFromStores(items, f113243);
+    const tmp4 = closure_7(f113244, _slicedToArray.shallow);
+    let harvestDisabledResult = closure_7(f113245, _slicedToArray.shallow);
     let tmp6 = null == stateFromStores;
     if (!tmp6) {
       if (!harvestDisabledResult) {

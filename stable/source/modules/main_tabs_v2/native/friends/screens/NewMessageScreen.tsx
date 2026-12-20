@@ -1,10 +1,10 @@
-// Module ID: 19741
-// Function ID: 19742
+// Module ID: 19742
+// Function ID: 19743
 // Name: NewMessageScreen
-// Dependencies: [5, 32, 19, 17, 5097, 5093, 5186, 5429, 9028, 1071, 21, 1659, 5762, 5244, 575, 1381, 8017, 8460, 572, 504, 1258, 19742, 5788, 19743, 9089, 1113, 11679, 19264, 7667, 7694, 7353, 5771, 12184, 12180, 12179, 9108, 1099, 12185, 5952, 10898, 10897, 5962, 5961, 13364, 5776, 13363, 19676, 2]
+// Dependencies: [5, 32, 19, 17, 5097, 5093, 5186, 5429, 9028, 1071, 21, 1659, 5762, 5244, 575, 1381, 8017, 8460, 572, 504, 1258, 19743, 5788, 19744, 9089, 1113, 11679, 19265, 7667, 7694, 7353, 5771, 12185, 12181, 12180, 9108, 1099, 12186, 5952, 10898, 10897, 5962, 5961, 13365, 5776, 13364, 19677, 2]
 // Exports: default
 
-// Module 19741 (NewMessageScreen)
+// Module 19742 (NewMessageScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1099 */;
@@ -27,9 +27,9 @@ import HeaderShared from "HeaderShared" /* 9089 */;
 import GroupPlusIcon from "GroupPlusIcon" /* 10897 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 10898 */;
 import ChatViewDefault from "ChatView" /* 11679 */;
-import NoResultsDefault from "NoResults" /* 13364 */;
-import useOnMessageSendDefault from "useOnMessageSend" /* 19742 */;
-import GroupDMRecipientLimitTitleDefault from "GroupDMRecipientLimitTitle" /* 19743 */;
+import NoResultsDefault from "NoResults" /* 13365 */;
+import useOnMessageSendDefault from "useOnMessageSend" /* 19743 */;
+import GroupDMRecipientLimitTitleDefault from "GroupDMRecipientLimitTitle" /* 19744 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -57,10 +57,10 @@ let obj2;
 let obj3;
 let str;
 let tmp2;
-const getGroupDMRecipientLimitDefault = tmp2(12180);
-const GroupDMNitroCapExperimentDefault = tmp2(12184);
-const NewMessageUserListDefault = tmp2(13363);
-const GroupDMNitroUpsellBannerDefault = tmp2(19676);
+const getGroupDMRecipientLimitDefault = tmp2(12181);
+const GroupDMNitroCapExperimentDefault = tmp2(12185);
+const NewMessageUserListDefault = tmp2(13364);
+const GroupDMNitroUpsellBannerDefault = tmp2(19677);
 function isPrivateChannelMatch(arr, channel) {
   const recipients = channel.recipients;
   if (recipients.length !== arr.length) {
@@ -127,7 +127,7 @@ let obj = function _findMatchingPrivateChannelId() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c4;
@@ -293,7 +293,7 @@ function ChatPreview(channelId) {
   const obj3 = { guildId, channelId, chatInputRef: ref, HACK_fixModalInteraction: true, alwaysRespectKeyboard: true, screenIndex: "new-message", secondaryTextFieldRef: tagListInputRef };
   items2[0] = closure_17(ChatViewDefault, obj3);
   const obj4 = { portal: obj5.isAndroid() };
-  const PortalKeyboardRenderer = channelId(19264).PortalKeyboardRenderer;
+  const PortalKeyboardRenderer = channelId(19265).PortalKeyboardRenderer;
   obj5 = channelId(1381);
   items2[1] = closure_17(PortalKeyboardRenderer, obj4);
   return closure_17(View, obj);
@@ -436,7 +436,7 @@ export default function NewMessageScreen(navigation) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: "+95" };
           }
         } else {
           try {
@@ -475,7 +475,7 @@ export default function NewMessageScreen(navigation) {
               }
               tmp8(FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID);
               c3 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: "+95" };
             }
           } catch (tmp17) {
             c3 = 3;
@@ -523,9 +523,9 @@ export default function NewMessageScreen(navigation) {
         tmp82 = new tmp8(obj);
         dispatch(obj2);
         return () => {
-          const obj2 = { type: "CHANNEL_DELETE", channel: { id: first(closure_1_2[17]).FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID, guild_id: "t", parent_id: "AnalyticEvents" } };
+          const obj2 = { type: "CHANNEL_DELETE", channel: { id: first(closure_1_2[17]).FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID, guild_id: "t", parent_id: "JSON" } };
           obj = FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID(closure_1_2[18]);
-          ({ id: first(closure_1_2[17]).FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID, guild_id: "t", parent_id: "AnalyticEvents" });
+          ({ id: first(closure_1_2[17]).FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID, guild_id: "t", parent_id: "JSON" });
           obj.dispatch(obj2);
         };
       }
@@ -545,13 +545,13 @@ export default function NewMessageScreen(navigation) {
   const config = tmp2Result.useConfig({ location: "NewMessageScreen" });
   const tmp20 = getGroupDMRecipientLimitDefault();
   relationshipCount = tmp20;
-  let obj4 = navigation(12179);
+  let obj4 = navigation(12180);
   const result = obj4.shouldUseGroupDMParticipantLimitUI(config.enabled, tmp20);
   c10 = result;
-  navigation(12179);
+  navigation(12180);
   enabled = config.enabled;
   if (enabled) {
-    const tmp13Result = navigation(12179);
+    const tmp13Result = navigation(12180);
     enabled = tmp13Result.isGroupDMNitroUpsellAudience(tmp23);
   }
   const items7 = [navigation, selectedUserIds.length, FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID, tmp20, result];
@@ -599,7 +599,7 @@ export default function NewMessageScreen(navigation) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -651,7 +651,7 @@ export default function NewMessageScreen(navigation) {
               closure_1_5(items);
               closure_1_7(false);
               c4 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: "+95" };
             } else {
               c3 = 1;
               c4 = 1;

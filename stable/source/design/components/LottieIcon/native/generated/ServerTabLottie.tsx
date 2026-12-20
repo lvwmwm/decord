@@ -1,13 +1,13 @@
-// Module ID: 15501
-// Function ID: 15502
+// Module ID: 15502
+// Function ID: 15503
 // Name: ServerTabLottie
-// Dependencies: [19, 21, 10454, 15502, 2]
+// Dependencies: [19, 21, 10454, 15503, 2]
 // Exports: ServerTabLottie
 
-// Module 15501 (ServerTabLottie)
+// Module 15502 (ServerTabLottie)
 import Fragment from "Fragment" /* 21 */;
 import LottieIcon2 from "LottieIcon" /* 10454 */;
-import AssetRegistry from "AssetRegistry" /* 15502 */;
+import AssetRegistry from "AssetRegistry" /* 15503 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

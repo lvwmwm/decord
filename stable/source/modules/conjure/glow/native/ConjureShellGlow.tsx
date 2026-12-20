@@ -1,10 +1,10 @@
-// Module ID: 19304
-// Function ID: 19305
+// Module ID: 19305
+// Function ID: 19306
 // Name: ConjureShellGlow
-// Dependencies: [32, 19, 17, 5245, 1193, 21, 1381, 575, 671, 5244, 504, 5252, 1659, 5788, 5789, 19305, 6925, 2]
+// Dependencies: [32, 19, 17, 5245, 1193, 21, 1381, 575, 671, 5244, 504, 5252, 1659, 5788, 5789, 19306, 6925, 2]
 // Exports: default
 
-// Module 19304 (ConjureShellGlow)
+// Module 19305 (ConjureShellGlow)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import _mod1659 from "module_1659" /* 1659 */;

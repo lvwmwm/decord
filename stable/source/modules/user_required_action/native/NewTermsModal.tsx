@@ -1,10 +1,10 @@
-// Module ID: 20584
-// Function ID: 20585
+// Module ID: 20585
+// Function ID: 20586
 // Name: NewTermsModal
-// Dependencies: [5, 32, 19, 17, 5086, 1071, 21, 5244, 575, 7706, 1113, 5910, 1634, 6891, 5756, 7862, 5769, 1266, 5762, 5776, 12575, 9294, 2]
+// Dependencies: [5, 32, 19, 17, 5086, 1071, 21, 5244, 575, 7706, 1113, 5910, 1634, 6891, 5756, 7862, 5769, 1266, 5762, 5776, 12576, 9294, 2]
 // Exports: default
 
-// Module 20584 (NewTermsModal)
+// Module 20585 (NewTermsModal)
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1113 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
@@ -12,7 +12,7 @@ import useTrackImpressionDefault from "useTrackImpression" /* 5769 */;
 import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5910 */;
 import showSimpleActionSheet2 from "showSimpleActionSheet" /* 7706 */;
 import AssetRegistryDefault from "AssetRegistry" /* 9294 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 12575 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 12576 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -120,7 +120,7 @@ export default function NewTermsModal() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -154,7 +154,7 @@ export default function NewTermsModal() {
           tmp = value;
           closure_129_1(tmp);
           c3 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp14) {
         c3 = 3;

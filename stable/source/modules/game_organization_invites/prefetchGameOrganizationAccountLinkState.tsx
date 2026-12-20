@@ -1,10 +1,10 @@
-// Module ID: 12397
-// Function ID: 12398
+// Module ID: 12398
+// Function ID: 12399
 // Name: prefetchGameOrganizationAccountLinkState
 // Dependencies: [5, 2171, 7609, 11588, 11589, 7668, 7672, 7675, 2]
 // Exports: default
 
-// Module 12397 (prefetchGameOrganizationAccountLinkState)
+// Module 12398 (prefetchGameOrganizationAccountLinkState)
 import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 7609 */;
 import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7668 */;
 import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11589 */;
@@ -30,7 +30,7 @@ let obj = function _prefetchGameOrganizationAccountLinkState() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c4;
@@ -71,7 +71,7 @@ let obj = function _prefetchGameOrganizationAccountLinkState() {
         } else if (1 === c5) {
           c4 = 0;
           c6 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         } else if (arg0 === 1) {
           c6 = 3;
           throw value;
@@ -99,7 +99,7 @@ let obj = function _prefetchGameOrganizationAccountLinkState() {
           }
         }
         c6 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       } catch (tmp17) {
         if (0 === c4) {
           c6 = 3;

@@ -1,9 +1,9 @@
-// Module ID: 21035
-// Function ID: 21036
+// Module ID: 21036
+// Function ID: 21037
 // Name: NativeExperimentBridgeManager
-// Dependencies: [5, 17, 1248, 2196, 502, 8955, 1381, 11655, 9838, 504, 9837, 1258, 21036, 1287, 7620, 2]
+// Dependencies: [5, 17, 1248, 2196, 502, 8955, 1381, 11655, 9838, 504, 9837, 1258, 21037, 1287, 7620, 2]
 
-// Module 21035 (NativeExperimentBridgeManager)
+// Module 21036 (NativeExperimentBridgeManager)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
@@ -11,7 +11,7 @@ import HTTPUtils from "HTTPUtils" /* 1287 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 9837 */;
 import react_nativeDefault from "react-native" /* 9838 */;
-import NotificationLoadMessagesExperimentDefault from "NotificationLoadMessagesExperiment" /* 21036 */;
+import NotificationLoadMessagesExperimentDefault from "NotificationLoadMessagesExperiment" /* 21037 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
@@ -58,7 +58,7 @@ let headers = function _initializeExperiments() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -89,7 +89,7 @@ let headers = function _initializeExperiments() {
           c9 = true;
           closure_128_10();
           c2 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp9) {
         c2 = 3;

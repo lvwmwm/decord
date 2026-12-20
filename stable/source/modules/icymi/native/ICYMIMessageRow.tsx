@@ -1,19 +1,19 @@
-// Module ID: 18981
-// Function ID: 18982
+// Module ID: 18982
+// Function ID: 18983
 // Name: ICYMIMessageRow
-// Dependencies: [19, 17, 5093, 5156, 5115, 5186, 6100, 1389, 18976, 1071, 21, 575, 18938, 1381, 18939, 8921, 8991, 504, 18982, 18983, 5762, 1113, 1188, 5857, 6635, 18969, 8998, 10682, 12089, 18977, 18979, 11, 6866, 9262, 18985, 2]
+// Dependencies: [19, 17, 5093, 5156, 5115, 5186, 6100, 1389, 18977, 1071, 21, 575, 18939, 1381, 18940, 8921, 8991, 504, 18983, 18984, 5762, 1113, 1188, 5857, 6635, 18970, 8998, 10682, 12090, 18978, 18980, 11, 6866, 9262, 18986, 2]
 // Exports: default
 
-// Module 18981 (ICYMIMessageRow)
+// Module 18982 (ICYMIMessageRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6635 */;
 import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8998 */;
 import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10682 */;
-import showLongPressMessageActionSheet from "showLongPressMessageActionSheet" /* 12089 */;
-import DesignConstants from "DesignConstants" /* 18976 */;
-import ICYMIShared from "ICYMIShared" /* 18977 */;
+import showLongPressMessageActionSheet from "showLongPressMessageActionSheet" /* 12090 */;
+import DesignConstants from "DesignConstants" /* 18977 */;
+import ICYMIShared from "ICYMIShared" /* 18978 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import GuildMemberStore from "GuildMemberStore" /* 5156 */;
@@ -23,7 +23,7 @@ import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createICYMIStyles from "createICYMIStyles" /* 18938 */;
+import createICYMIStyles from "createICYMIStyles" /* 18939 */;
 import size from "module_2" /* 2 */;
 
 let content_type;
@@ -56,7 +56,7 @@ class MessageRowContent {
     const tmp = closure_18();
     let tmp2 = message;
     let tmp3 = dependencyMap;
-    const context = react.useContext(message(18939).ICYMIContext);
+    const context = react.useContext(message(18940).ICYMIContext);
     const obj = message(8921);
     const result = obj.extractMediaSourcesFromMessage(message, message, channel.guild_id, message(8991).GRAVITY_VALID_EMBED_TYPES);
     const items = [UserGuildSettingsStore];
@@ -94,7 +94,7 @@ class MessageRowContent {
     if (tmp12Result) {
       const obj5 = { message, muted: stateFromStores, lineClamp: num, messageOptions: obj6, pointerEvents: str };
       obj6 = undefined;
-      const MessageRowPreview = tmp2(18982).MessageRowPreview;
+      const MessageRowPreview = tmp2(18983).MessageRowPreview;
       const tmp12 = closure_14;
       if (0 === result.length) {
         if (message.attachments.length > 0) {
@@ -112,14 +112,14 @@ class MessageRowContent {
     items3 = [tmp12Result, , ];
     let tmp13 = result.length > 0;
     if (tmp13) {
-      const obj7 = { style: tmp.media, children: closure_14(channel(18983), obj8) };
+      const obj7 = { style: tmp.media, children: closure_14(channel(18984), obj8) };
       obj8 = { message, visible: flag2, itemType: "message" };
       tmp13 = closure_14(tmp9, obj7);
     }
     items3[1] = tmp13;
     let tmp16 = 0 === result.length && message.embeds.length > 0;
     if (tmp16) {
-      const obj9 = { style: tmp.media, children: closure_14(tmp2(18982).NonMediaEmbedsRowPreview, obj10) };
+      const obj9 = { style: tmp.media, children: closure_14(tmp2(18983).NonMediaEmbedsRowPreview, obj10) };
       obj10 = { message, muted: stateFromStores, lineClamp: 3 };
       tmp16 = closure_14(tmp9, obj9);
     }
@@ -332,7 +332,7 @@ export default function MessageRowWrapper(arg0) {
   let visible;
   let gravityMessage;
   ({ message, messageContext, visible } = arg0);
-  const obj = gravityMessage(18969);
+  const obj = gravityMessage(18970);
   gravityMessage = obj.useGravityMessage(message);
   const items = [ChannelStore];
   const obj2 = gravityMessage(504);

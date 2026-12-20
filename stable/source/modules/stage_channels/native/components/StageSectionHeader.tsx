@@ -1,10 +1,10 @@
-// Module ID: 14567
-// Function ID: 14568
+// Module ID: 14568
+// Function ID: 14569
 // Name: StageSectionHeader
 // Dependencies: [19, 17, 21, 5244, 575, 1659, 5788, 5762, 1188, 7663, 2]
 // Exports: default
 
-// Module 14567 (StageSectionHeader)
+// Module 14568 (StageSectionHeader)
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import Text_Text from "Text/Text" /* 5762 */;

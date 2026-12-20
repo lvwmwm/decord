@@ -1,10 +1,10 @@
-// Module ID: 15376
-// Function ID: 15377
+// Module ID: 15377
+// Function ID: 15378
 // Name: resolveShareSendOutcome
 // Dependencies: [9029, 2]
 // Exports: getShareUploadError, pairDestinationsWithChannels, resolveShareSendOutcome, withoutSentDestinations
 
-// Module 15376 (resolveShareSendOutcome)
+// Module 15377 (resolveShareSendOutcome)
 import formatResults from "formatResults" /* 9029 */;
 import size from "module_2" /* 2 */;
 

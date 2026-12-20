@@ -1,10 +1,10 @@
-// Module ID: 18721
-// Function ID: 18722
+// Module ID: 18722
+// Function ID: 18723
 // Name: HomeDrawerDM
-// Dependencies: [19, 17, 5097, 5186, 6100, 1389, 1082, 21, 5244, 504, 5858, 18722, 17505, 11631, 10912, 5762, 10962, 9112, 18689, 16007, 5418, 2]
+// Dependencies: [19, 17, 5097, 5186, 6100, 1389, 1082, 21, 5244, 504, 5858, 18723, 17506, 11631, 10912, 5762, 10962, 9112, 18690, 16008, 5418, 2]
 // Exports: default
 
-// Module 18721 (HomeDrawerDM)
+// Module 18722 (HomeDrawerDM)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1082 */;
 import ChannelRecord from "ChannelRecord" /* 5097 */;
@@ -12,8 +12,8 @@ import Text_Text from "Text/Text" /* 5762 */;
 import useChannelName from "useChannelName" /* 5858 */;
 import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9112 */;
 import ChannelRowPreview2 from "ChannelRowPreview" /* 10962 */;
-import HomeDrawerExperiment from "HomeDrawerExperiment" /* 16007 */;
-import useMessagePreviewsDefault from "useMessagePreviews" /* 17505 */;
+import HomeDrawerExperiment from "HomeDrawerExperiment" /* 16008 */;
+import useMessagePreviewsDefault from "useMessagePreviews" /* 17506 */;
 import react from "react" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
@@ -52,7 +52,7 @@ function HomeDrawerDMExpandedChildren(channel) {
     }
     return tmp2;
   });
-  const obj3 = channel(18722);
+  const obj3 = channel(18723);
   let tmp3 = useMessagePreviewsDefault(channel, { unread: obj3.useBaseChannelUnreadBadgeState(channel, false).unread });
   let closure_4 = tmp3;
   const items2 = [UserGuildSettingsStore];
@@ -121,7 +121,7 @@ function HomeDrawerDMExpandedChildren(channel) {
     }
     return tmp2;
   }, items5);
-  return closure_10(channel(18689).HomeDrawerSharedItem, { title, subtitle });
+  return closure_10(channel(18690).HomeDrawerSharedItem, { title, subtitle });
 }
 const View = react_native.View;
 const isMultiUserDM = ChannelRecord.isMultiUserDM;

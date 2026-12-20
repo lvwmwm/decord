@@ -1,9 +1,9 @@
-// Module ID: 19518
-// Function ID: 19519
+// Module ID: 19519
+// Function ID: 19520
 // Name: ConjureHomeFeatureList
-// Dependencies: [19, 17, 21, 5244, 575, 7683, 5789, 9451, 5762, 8787, 12143, 1113, 4381, 5753, 5980, 10895, 671, 19519, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 7683, 5789, 9451, 5762, 8787, 12144, 1113, 4381, 5753, 5980, 10895, 671, 19520, 2]
 
-// Module 19518 (ConjureHomeFeatureList)
+// Module 19519 (ConjureHomeFeatureList)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import intl3 from "intl" /* 1113 */;
@@ -12,7 +12,7 @@ import Text_Text from "Text/Text" /* 5762 */;
 import LinearGradientDefault from "LinearGradient" /* 5789 */;
 import CircleCheckIcon2 from "CircleCheckIcon" /* 7683 */;
 import ShieldIcon2 from "ShieldIcon" /* 10895 */;
-import RobotIcon2 from "RobotIcon" /* 12143 */;
+import RobotIcon2 from "RobotIcon" /* 12144 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

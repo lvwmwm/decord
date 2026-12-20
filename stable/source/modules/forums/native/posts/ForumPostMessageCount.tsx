@@ -1,10 +1,10 @@
-// Module ID: 12484
-// Function ID: 12485
+// Module ID: 12485
+// Function ID: 12486
 // Name: ForumPostMessageCount
 // Dependencies: [19, 17, 21, 5244, 575, 1381, 9120, 1113, 6796, 5762, 11605, 2]
 // Exports: default
 
-// Module 12484 (ForumPostMessageCount)
+// Module 12485 (ForumPostMessageCount)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;

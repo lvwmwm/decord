@@ -1,10 +1,10 @@
-// Module ID: 18794
-// Function ID: 18795
+// Module ID: 18795
+// Function ID: 18796
 // Name: CUJSurveyCardUtils
 // Dependencies: [32, 8031, 2]
 // Exports: getCUJSurveyCardTemplate
 
-// Module 18794 (CUJSurveyCardUtils)
+// Module 18795 (CUJSurveyCardUtils)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import QualtricsConstants from "QualtricsConstants" /* 8031 */;
 import size from "module_2" /* 2 */;

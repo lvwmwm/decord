@@ -1,10 +1,10 @@
-// Module ID: 12628
-// Function ID: 12629
+// Module ID: 12629
+// Function ID: 12630
 // Name: handleForwardBreadcrumb
 // Dependencies: [5, 5093, 5115, 1071, 9011, 6635, 6639, 1258, 7734, 2]
 // Exports: default
 
-// Module 12628 (handleForwardBreadcrumb)
+// Module 12629 (handleForwardBreadcrumb)
 import GuildDiscoveryUtils from "GuildDiscoveryUtils" /* 9011 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
@@ -34,7 +34,7 @@ let obj = function _handleForwardBreadcrumb() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c4;
@@ -86,7 +86,7 @@ let obj = function _handleForwardBreadcrumb() {
               }
             }
             c6 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: "+95" };
           }
         } else if (1 === did_lurk) {
           c4 = 0;

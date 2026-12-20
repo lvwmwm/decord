@@ -1,10 +1,10 @@
-// Module ID: 20703
-// Function ID: 20704
+// Module ID: 20704
+// Function ID: 20705
 // Name: SoundboardCreationUtils
-// Dependencies: [32, 5, 1113, 5670, 11024, 1381, 11025, 20704, 1149, 8857, 11863, 7707, 5671, 20705, 2125, 20706, 2]
+// Dependencies: [32, 5, 1113, 5670, 11024, 1381, 11025, 20705, 1149, 8857, 11863, 7707, 5671, 20706, 2125, 20707, 2]
 // Exports: createSoundboardSound, showAddSoundboardSoundOptions
 
-// Module 20703 (SoundboardCreationUtils)
+// Module 20704 (SoundboardCreationUtils)
 import intl5 from "intl" /* 1113 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5670 */;
@@ -53,7 +53,7 @@ let obj = function _pickSoundboardSoundFile() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c5;
@@ -456,7 +456,7 @@ export function showAddSoundboardSoundOptions(guildId) {
     onPress() {
       obj = ActionSheetActionCreatorsDefault;
       const obj2 = { guildId, analyticsSource: "guild_settings_record" };
-      return obj.openLazy(asyncRequire(20705, dependencyMap.paths), "SoundboardRecordSoundActionSheet", obj2);
+      return obj.openLazy(asyncRequire(20706, dependencyMap.paths), "SoundboardRecordSoundActionSheet", obj2);
     }
   };
   intl2 = require("intl").intl;
@@ -479,7 +479,7 @@ export function showAddSoundboardSoundOptions(guildId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -514,7 +514,7 @@ export function showAddSoundboardSoundOptions(guildId) {
             tmp4(c2[15])(obj);
           }
           c3 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp16) {
         c3 = 3;

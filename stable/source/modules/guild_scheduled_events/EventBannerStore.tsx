@@ -1,9 +1,9 @@
-// Module ID: 20119
-// Function ID: 20120
+// Module ID: 20120
+// Function ID: 20121
 // Name: EventBannerStore
 // Dependencies: [5099, 504, 572, 2]
 
-// Module 20119 (EventBannerStore)
+// Module 20120 (EventBannerStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5099 */;

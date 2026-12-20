@@ -1,7 +1,7 @@
 // Module ID: 7736
 // Function ID: 7737
 // Name: isAccessibleChannelOrThreadPath
-// Dependencies: [5, 5428, 5093, 5150, 5115, 1071, 5100, 7737, 7739, 7748, 7751, 7761, 7763, 7764, 7769, 7771, 7772, 7773, 10660, 1257, 10818, 8017, 15221, 2]
+// Dependencies: [5, 5428, 5093, 5150, 5115, 1071, 5100, 7737, 7739, 7748, 7751, 7761, 7763, 7764, 7769, 7771, 7772, 7773, 10660, 1257, 10818, 8017, 15222, 2]
 // Exports: default
 
 // Module 7736 (isAccessibleChannelOrThreadPath)
@@ -47,7 +47,7 @@ let obj = function _isAccessibleChannelOrThreadPath() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {

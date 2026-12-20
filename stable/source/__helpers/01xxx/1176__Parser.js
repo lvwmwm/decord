@@ -16,14 +16,14 @@ const ErrorKind = tmp(1180);
 module_1160.__exportStar(TYPE, exports);
 
 export function parse(arg0, arg1) {
-  const f83183 = (style) => {
+  const f83192 = (style) => {
     delete style[`location`];
     if (!TYPE.isSelectElement(style)) {
       if (!TYPE.isPluralElement(style)) {
         if (!TYPE.isNumberElement(style)) {
           if (TYPE.isTagElement(style)) {
             const children = style.children;
-            const item = children.forEach(f83183);
+            const item = children.forEach(f83192);
           }
         }
         delete style.style["location"];
@@ -32,7 +32,7 @@ export function parse(arg0, arg1) {
     for (const key10046 in style.options) {
       delete style.options[key10046][str];
       let value = style.options[key10046].value;
-      let item1 = value.forEach(f83183);
+      let item1 = value.forEach(f83192);
       continue;
     }
   };
@@ -57,7 +57,7 @@ export function parse(arg0, arg1) {
     }
     if (!captureLocation) {
       const val = parsed.val;
-      let item = val.forEach(f83183);
+      let item = val.forEach(f83192);
     }
     return parsed.val;
   }

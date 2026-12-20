@@ -1,13 +1,13 @@
-// Module ID: 15044
-// Function ID: 15045
+// Module ID: 15045
+// Function ID: 15046
 // Name: UserProfileGameDetailsList
-// Dependencies: [19, 17, 21, 5244, 575, 15045, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 15046, 2]
 // Exports: default
 
-// Module 15044 (UserProfileGameDetailsList)
+// Module 15045 (UserProfileGameDetailsList)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import UserProfileWidgetExpandableItems from "UserProfileWidgetExpandableItems" /* 15045 */;
+import UserProfileWidgetExpandableItems from "UserProfileWidgetExpandableItems" /* 15046 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;

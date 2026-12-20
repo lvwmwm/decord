@@ -1,14 +1,14 @@
-// Module ID: 18124
-// Function ID: 18125
+// Module ID: 18125
+// Function ID: 18126
 // Name: EncryptionSetting
-// Dependencies: [5465, 8486, 1071, 504, 18125, 1113, 11884, 18126, 2]
+// Dependencies: [5465, 8486, 1071, 504, 18126, 1113, 11884, 18127, 2]
 
-// Module 18124 (EncryptionSetting)
+// Module 18125 (EncryptionSetting)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import SettingsConstants from "SettingsConstants" /* 8486 */;
-import useSecureFramesVerifiedUsers from "useSecureFramesVerifiedUsers" /* 18125 */;
+import useSecureFramesVerifiedUsers from "useSecureFramesVerifiedUsers" /* 18126 */;
 import SecureFramesPersistedStore from "SecureFramesPersistedStore" /* 5465 */;
 import SettingBuilders from "SettingBuilders" /* 11884 */;
 import size from "module_2" /* 2 */;

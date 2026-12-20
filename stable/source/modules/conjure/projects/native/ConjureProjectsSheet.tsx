@@ -1,10 +1,10 @@
-// Module ID: 14644
-// Function ID: 14645
+// Module ID: 14645
+// Function ID: 14646
 // Name: ConjureProjectsSheet
-// Dependencies: [32, 19, 21, 5244, 575, 14645, 1634, 9728, 5771, 7814, 7709, 7652, 1113, 4381, 8106, 10900, 6996, 7421, 6948, 6857, 10886, 10864, 14648, 2]
+// Dependencies: [32, 19, 21, 5244, 575, 14646, 1634, 9728, 5771, 7814, 7709, 7652, 1113, 4381, 8106, 10900, 6996, 7421, 6948, 6857, 10886, 10864, 14649, 2]
 // Exports: default
 
-// Module 14644 (ConjureProjectsSheet)
+// Module 14645 (ConjureProjectsSheet)
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1113 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
@@ -17,8 +17,8 @@ import useConjureEntryPointPlacementDefault from "useConjureEntryPointPlacement"
 import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10864 */;
 import ConjureProjectIcon from "ConjureProjectIcon" /* 10886 */;
 import AssetRegistryDefault from "AssetRegistry" /* 10900 */;
-import confirmConjureYouBarPinDefault from "confirmConjureYouBarPin" /* 14645 */;
-import ConjureProjectGroupListDefault from "ConjureProjectGroupList" /* 14648 */;
+import confirmConjureYouBarPinDefault from "confirmConjureYouBarPin" /* 14646 */;
+import ConjureProjectGroupListDefault from "ConjureProjectGroupList" /* 14649 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

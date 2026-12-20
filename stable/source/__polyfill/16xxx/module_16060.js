@@ -1,14 +1,9 @@
 // Module ID: 16060
 // Function ID: 16061
-// Dependencies: [16043]
+// Dependencies: [16058]
 
 // Module 16060
-import _mod16043 from "module_16043" /* 16043 */;
+import _mod16058 from "module_16058" /* 16058 */;
 
 
-export default (arg0, arg1, arg2) => {
-  const obj = new _mod16043(arg0, arg2);
-  const tmp = new _mod16043(arg1, arg2);
-  const tmp2 = obj.compare(tmp) || obj.compareBuild(tmp);
-  return tmp2;
-};
+export default (arg0, arg1) => _mod16058(arg0, arg1, true);

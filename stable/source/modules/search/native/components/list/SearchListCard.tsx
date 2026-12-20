@@ -1,10 +1,10 @@
-// Module ID: 19635
-// Function ID: 19636
+// Module ID: 19636
+// Function ID: 19637
 // Name: SearchListCard
 // Dependencies: [19, 17, 21, 5244, 575, 1188, 5762, 5299, 5858, 10058, 6813, 1113, 6755, 6859, 2]
 // Exports: SearchListCardContainer, SearchListCardContent, SearchListCardFooter, SearchListCardThumbnail
 
-// Module 19635 (SearchListCard)
+// Module 19636 (SearchListCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;

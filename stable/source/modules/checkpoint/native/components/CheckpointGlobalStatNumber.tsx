@@ -1,15 +1,15 @@
-// Module ID: 12902
-// Function ID: 12903
+// Module ID: 12903
+// Function ID: 12904
 // Name: CheckpointGlobalStatNumber
-// Dependencies: [19, 17, 21, 5244, 575, 12873, 12903, 12904, 12875, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 12874, 12904, 12905, 12876, 2]
 // Exports: default
 
-// Module 12902 (CheckpointGlobalStatNumber)
+// Module 12903 (CheckpointGlobalStatNumber)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import CheckpointStatNumber from "CheckpointStatNumber" /* 12873 */;
-import CheckpointGlobeAnimationDefault from "CheckpointGlobeAnimation" /* 12875 */;
-import CheckpointCountUpStatNumberDefault from "CheckpointCountUpStatNumber" /* 12903 */;
+import CheckpointStatNumber from "CheckpointStatNumber" /* 12874 */;
+import CheckpointGlobeAnimationDefault from "CheckpointGlobeAnimation" /* 12876 */;
+import CheckpointCountUpStatNumberDefault from "CheckpointCountUpStatNumber" /* 12904 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;

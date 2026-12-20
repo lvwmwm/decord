@@ -1,9 +1,9 @@
-// Module ID: 12530
-// Function ID: 12531
+// Module ID: 12531
+// Function ID: 12532
 // Name: GuildDisableCommunication
-// Dependencies: [5, 32, 19, 17, 5158, 1071, 21, 1113, 5244, 575, 7353, 11531, 5771, 1258, 12531, 5953, 5857, 5762, 6946, 6949, 7455, 5776, 2]
+// Dependencies: [5, 32, 19, 17, 5158, 1071, 21, 1113, 5244, 575, 7353, 11531, 5771, 1258, 12532, 5953, 5857, 5762, 6946, 6949, 7455, 5776, 2]
 
-// Module 12530 (GuildDisableCommunication)
+// Module 12531 (GuildDisableCommunication)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl6 from "intl" /* 1113 */;
@@ -135,7 +135,7 @@ const memoResult = react.memo(function GuildDisableCommunication(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -179,7 +179,7 @@ const memoResult = react.memo(function GuildDisableCommunication(arg0) {
             open("GUILD_COMMUNICATION_DISABLED_SUCCESS", obj);
             closure_129_2();
             c3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp17) {
           c3 = 3;

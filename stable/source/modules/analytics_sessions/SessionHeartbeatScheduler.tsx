@@ -1,7 +1,7 @@
 // Module ID: 6072
 // Function ID: 6073
 // Name: SessionHeartbeatScheduler
-// Dependencies: [5, 5816, 502, 6073, 5449, 1071, 1088, 3, 9846, 15290, 15291, 1244, 8301, 15292, 1258, 15293, 510, 9745, 1356, 572, 504, 1271, 2]
+// Dependencies: [5, 5816, 502, 6073, 5449, 1071, 1088, 3, 9846, 15291, 15292, 1244, 8301, 15293, 1258, 15294, 510, 9745, 1356, 572, 504, 1271, 2]
 // Exports: getActiveSessionUnsafe, initSessionHeartbeatScheduler
 
 // Module 6072 (SessionHeartbeatScheduler)
@@ -12,8 +12,8 @@ import DurationsDefault from "Durations" /* 1088 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import Clickstream from "Clickstream" /* 8301 */;
 import SessionUtils from "SessionUtils" /* 9745 */;
-import MonotonicClock from "MonotonicClock" /* 15291 */;
-import SkippedClientHeartbeatUtil from "SkippedClientHeartbeatUtil" /* 15293 */;
+import MonotonicClock from "MonotonicClock" /* 15292 */;
+import SkippedClientHeartbeatUtil from "SkippedClientHeartbeatUtil" /* 15294 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5816 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -21,7 +21,7 @@ import IdleStore from "IdleStore" /* 6073 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
 import Constants from "Constants" /* 1071 */;
 import react_native from "react-native" /* 9846 */;
-import SessionRouteUtils from "SessionRouteUtils" /* 15290 */;
+import SessionRouteUtils from "SessionRouteUtils" /* 15291 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -49,7 +49,7 @@ let obj = function _trackHeartbeat() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -120,7 +120,7 @@ let obj = function _trackHeartbeat() {
             obj.captureException(Error("Null session when tracking session heartbeat. Waited " + closure_2 - closure_0 + "ms"));
           }
           c4 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp49) {
         c4 = 3;
@@ -145,7 +145,7 @@ function isActive() {
   return items.length > 0;
 }
 function scheduleHeartbeatTracking() {
-  const f127964 = () => {
+  const f127974 = () => {
     trackHeartbeat();
     obj = {
       type: "interval",
@@ -181,8 +181,8 @@ function scheduleHeartbeatTracking() {
       SentryUtilsDefault;
       addBreadcrumb(obj3);
       const _setTimeout = setTimeout;
-      user = { type: "timeout", id: setTimeout(f127964, num) };
-      const obj4 = { type: "timeout", id: setTimeout(f127964, num) };
+      user = { type: "timeout", id: setTimeout(f127974, num) };
+      const obj4 = { type: "timeout", id: setTimeout(f127974, num) };
     }
   } else {
     let flag = false;
@@ -260,7 +260,7 @@ obj = function _forceDispatchSessionIdUpdate() {
         obj = { value, done: true };
         return obj;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -299,7 +299,7 @@ obj = function _forceDispatchSessionIdUpdate() {
             }
           }
           c3 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp15) {
         c3 = 3;
@@ -414,7 +414,7 @@ obj = function _getSession() {
         const obj5 = { value, done: true };
         return obj5;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c4;

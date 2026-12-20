@@ -1,15 +1,15 @@
-// Module ID: 18782
-// Function ID: 18783
+// Module ID: 18783
+// Function ID: 18784
 // Name: YouBarNotificationsButton
-// Dependencies: [19, 17, 11613, 17244, 21, 5244, 575, 16608, 1659, 5773, 504, 5673, 11608, 11609, 1113, 9269, 18779, 8106, 1188, 5416, 2]
+// Dependencies: [19, 17, 11613, 17245, 21, 5244, 575, 16609, 1659, 5773, 504, 5673, 11608, 11609, 1113, 9269, 18780, 8106, 1188, 5416, 2]
 
-// Module 18782 (YouBarNotificationsButton)
+// Module 18783 (YouBarNotificationsButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import useNotificationsTabBadgeDefault from "useNotificationsTabBadge" /* 16608 */;
+import useNotificationsTabBadgeDefault from "useNotificationsTabBadge" /* 16609 */;
 import react from "react" /* 19 */;
 import SavedMessagesStore from "SavedMessagesStore" /* 11613 */;
-import YouBarConstants from "YouBarConstants" /* 17244 */;
+import YouBarConstants from "YouBarConstants" /* 17245 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
@@ -122,7 +122,7 @@ const memoResult = react.memo(function YouBarNotificationsButton(hasNameplate) {
     const _HermesInternal = HermesInternal;
     combined = "" + formatToPlainStringResult + ", " + intl2.formatToPlainString(tmp4(1113).t.yBmFPA, obj2);
   }
-  const YouBarButtonContainer = tmp4(18779).YouBarButtonContainer;
+  const YouBarButtonContainer = tmp4(18780).YouBarButtonContainer;
   const obj3 = {
     accessibilityLabel: combined,
     accessibilityActions: memo,
@@ -153,7 +153,7 @@ const memoResult = react.memo(function YouBarNotificationsButton(hasNameplate) {
   items4 = [, ];
   const obj4 = { children: closure_8(IconButton, obj3) };
   const obj6 = { icon: tmp17Result, hasBadge: stateFromStores > 0 && 0 === value, badgeStyle: tmp.overdueReminderDot };
-  items4[0] = closure_8(onLongPress(18779).YouBarButtonIcon, obj6);
+  items4[0] = closure_8(onLongPress(18780).YouBarButtonIcon, obj6);
   const obj7 = { style: animatedStyle, children: closure_8(onLongPress(1188).Badge, { value }) };
   View = _modDef1659.View;
   items4[1] = closure_8(View, obj7);

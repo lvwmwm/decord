@@ -1,9 +1,9 @@
-// Module ID: 18540
-// Function ID: 18541
+// Module ID: 18541
+// Function ID: 18542
 // Name: StageVoiceChannel
-// Dependencies: [19, 17, 9795, 5176, 5432, 6100, 5450, 5098, 1071, 5799, 21, 1113, 5244, 575, 504, 6079, 18541, 6090, 6084, 6784, 6685, 2024, 9129, 10682, 5858, 9929, 18418, 18530, 18423, 2]
+// Dependencies: [19, 17, 9795, 5176, 5432, 6100, 5450, 5098, 1071, 5799, 21, 1113, 5244, 575, 504, 6079, 18542, 6090, 6084, 6784, 6685, 2024, 9129, 10682, 5858, 9929, 18419, 18531, 18424, 2]
 
-// Module 18540 (StageVoiceChannel)
+// Module 18541 (StageVoiceChannel)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -16,9 +16,9 @@ import MemberVerificationModalActionCreators from "MemberVerificationModalAction
 import useShowMemberVerificationGate from "useShowMemberVerificationGate" /* 6784 */;
 import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9129 */;
 import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10682 */;
-import ChannelItemDefault from "ChannelItem" /* 18418 */;
-import ChannelInfoDefault from "ChannelInfo" /* 18530 */;
-import useStageChannelSpeakerVoiceStatesDefault from "useStageChannelSpeakerVoiceStates" /* 18541 */;
+import ChannelItemDefault from "ChannelItem" /* 18419 */;
+import ChannelInfoDefault from "ChannelInfo" /* 18531 */;
+import useStageChannelSpeakerVoiceStatesDefault from "useStageChannelSpeakerVoiceStates" /* 18542 */;
 import react from "react" /* 19 */;
 import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9795 */;
 import PermissionStore from "PermissionStore" /* 5176 */;

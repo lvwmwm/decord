@@ -1,10 +1,10 @@
-// Module ID: 17669
-// Function ID: 17670
+// Module ID: 17670
+// Function ID: 17671
 // Name: SelectWebBrowserSetting
 // Dependencies: [8486, 5982, 1113, 1091, 11884, 2]
 // Exports: useWebBrowserSettingOptions
 
-// Module 17669 (SelectWebBrowserSetting)
+// Module 17670 (SelectWebBrowserSetting)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import intl3 from "intl" /* 1113 */;
 import BrowserManager from "BrowserManager" /* 5982 */;

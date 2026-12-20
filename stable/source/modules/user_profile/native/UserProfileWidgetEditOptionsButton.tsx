@@ -1,12 +1,12 @@
-// Module ID: 15010
-// Function ID: 15011
+// Module ID: 15011
+// Function ID: 15012
 // Name: UserProfileWidgetEditOptionsButton
-// Dependencies: [19, 21, 8106, 7913, 575, 1113, 15011, 2]
+// Dependencies: [19, 21, 8106, 7913, 575, 1113, 15012, 2]
 // Exports: default
 
-// Module 15010 (UserProfileWidgetEditOptionsButton)
+// Module 15011 (UserProfileWidgetEditOptionsButton)
 import Fragment from "Fragment" /* 21 */;
-import openUserProfileWidgetEditOptionsActionSheetDefault from "openUserProfileWidgetEditOptionsActionSheet" /* 15011 */;
+import openUserProfileWidgetEditOptionsActionSheetDefault from "openUserProfileWidgetEditOptionsActionSheet" /* 15012 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

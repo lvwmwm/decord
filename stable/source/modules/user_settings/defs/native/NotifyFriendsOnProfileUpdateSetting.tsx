@@ -1,14 +1,14 @@
-// Module ID: 18194
-// Function ID: 18195
+// Module ID: 18195
+// Function ID: 18196
 // Name: NotifyFriendsOnProfileUpdateSetting
-// Dependencies: [8486, 11884, 1113, 3151, 5068, 18195, 2]
+// Dependencies: [8486, 11884, 1113, 3151, 5068, 18196, 2]
 
-// Module 18194 (NotifyFriendsOnProfileUpdateSetting)
+// Module 18195 (NotifyFriendsOnProfileUpdateSetting)
 import intl2 from "intl" /* 1113 */;
 import _modDef3151 from "module_3151" /* 3151 */;
 import UserSettings from "UserSettings" /* 5068 */;
 import SettingsConstants from "SettingsConstants" /* 8486 */;
-import NotifyFriendsOnProfileUpdateUtils from "NotifyFriendsOnProfileUpdateUtils" /* 18195 */;
+import NotifyFriendsOnProfileUpdateUtils from "NotifyFriendsOnProfileUpdateUtils" /* 18196 */;
 import SettingBuilders from "SettingBuilders" /* 11884 */;
 import size from "module_2" /* 2 */;
 

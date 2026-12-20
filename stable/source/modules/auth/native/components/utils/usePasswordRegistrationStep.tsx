@@ -1,11 +1,11 @@
-// Module ID: 18255
-// Function ID: 18256
+// Module ID: 18256
+// Function ID: 18257
 // Name: usePasswordRegistrationStep
-// Dependencies: [5, 32, 19, 18233, 7338, 18256, 1113, 18243, 2]
+// Dependencies: [5, 32, 19, 18234, 7338, 18257, 1113, 18244, 2]
 // Exports: usePasswordRegistrationStep
 
-// Module 18255 (usePasswordRegistrationStep)
-import RegistrationUIStore from "RegistrationUIStore" /* 18233 */;
+// Module 18256 (usePasswordRegistrationStep)
+import RegistrationUIStore from "RegistrationUIStore" /* 18234 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -66,7 +66,7 @@ export function usePasswordRegistrationStep() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         let c3;

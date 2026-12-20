@@ -1,9 +1,9 @@
-// Module ID: 17662
-// Function ID: 17663
+// Module ID: 17663
+// Function ID: 17664
 // Name: ShowSpoilersSetting
 // Dependencies: [19, 8486, 1071, 5068, 1113, 11884, 2]
 
-// Module 17662 (ShowSpoilersSetting)
+// Module 17663 (ShowSpoilersSetting)
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1113 */;
 import UserSettings from "UserSettings" /* 5068 */;

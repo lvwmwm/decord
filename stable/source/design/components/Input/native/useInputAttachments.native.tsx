@@ -92,14 +92,14 @@ export function useInputAttachments(merged, leadingPressableProps) {
   let tmp28;
   let tmp29;
   let trailingIcon;
-  const f92645 = () => {
+  const f92654 = () => {
     let num = 0;
     if (null != leadingIcon) {
       num = IconSize.ICON_SIZE.xs + tmp;
     }
     return num;
   };
-  const f92646 = () => {
+  const f92655 = () => {
     let num = 0;
     if (null != trailingIcon) {
       num = IconSize.ICON_SIZE.xs + tmp;
@@ -197,11 +197,11 @@ export function useInputAttachments(merged, leadingPressableProps) {
       let trailingIcon2 = inputStyles.trailingText;
     }
     let num = 2;
-    [tmp25, tmp26] = trailingIcon(react.useState(f92645), 2);
-    trailingIcon(react.useState(f92645), 2);
+    [tmp25, tmp26] = trailingIcon(react.useState(f92654), 2);
+    trailingIcon(react.useState(f92654), 2);
     let num3 = 0;
-    [tmp28, tmp29] = trailingIcon(react.useState(f92646), 2);
-    trailingIcon(react.useState(f92646), 2);
+    [tmp28, tmp29] = trailingIcon(react.useState(f92655), 2);
+    trailingIcon(react.useState(f92655), 2);
     if (null != prop && tmp6 && null != leadingText) {
       num3 = inputStyles.padding.paddingHorizontal;
     }

@@ -1,9 +1,9 @@
-// Module ID: 18016
-// Function ID: 18017
+// Module ID: 18017
+// Function ID: 18018
 // Name: DesignSystemsTextInputSetting
-// Dependencies: [8486, 1071, 11884, 18017, 2]
+// Dependencies: [8486, 1071, 11884, 18018, 2]
 
-// Module 18016 (DesignSystemsTextInputSetting)
+// Module 18017 (DesignSystemsTextInputSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 8486 */;
 import SettingBuilders from "SettingBuilders" /* 11884 */;

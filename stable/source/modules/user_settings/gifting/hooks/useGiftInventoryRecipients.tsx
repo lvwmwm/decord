@@ -1,12 +1,12 @@
-// Module ID: 14239
-// Function ID: 14240
+// Module ID: 14240
+// Function ID: 14241
 // Name: useGiftInventoryRecipients
-// Dependencies: [5, 19, 1389, 7862, 14237, 2]
+// Dependencies: [5, 19, 1389, 7862, 14238, 2]
 // Exports: default
 
-// Module 14239 (useGiftInventoryRecipients)
+// Module 14240 (useGiftInventoryRecipients)
 import UserActionCreators from "UserActionCreators" /* 7862 */;
-import GiftedSubscriptionUtils from "GiftedSubscriptionUtils" /* 14237 */;
+import GiftedSubscriptionUtils from "GiftedSubscriptionUtils" /* 14238 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -31,7 +31,7 @@ let obj = function _fetchRecipient() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c3;
@@ -68,7 +68,7 @@ let obj = function _fetchRecipient() {
             c3 = 0;
           }
           c1 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp7) {
         if (0 === c3) {

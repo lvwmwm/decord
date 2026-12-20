@@ -1,10 +1,10 @@
-// Module ID: 19351
-// Function ID: 19352
+// Module ID: 19352
+// Function ID: 19353
 // Name: useConjureVoiceChannelPin
 // Dependencies: [5, 32, 19, 5093, 5174, 5176, 5186, 1389, 5423, 7878, 1071, 504, 5858, 10848, 2]
 // Exports: useConjureVoiceChannelPinForm, useConjureVoiceChannelPinOutcome
 
-// Module 19351 (useConjureVoiceChannelPin)
+// Module 19352 (useConjureVoiceChannelPin)
 import GuildChannelStore2 from "GuildChannelStore" /* 5174 */;
 import useChannelName from "useChannelName" /* 5858 */;
 import conjureVoiceChannelPin from "conjureVoiceChannelPin" /* 10848 */;
@@ -126,7 +126,7 @@ export function useConjureVoiceChannelPinForm(projectId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -174,7 +174,7 @@ export function useConjureVoiceChannelPinForm(projectId) {
           }
         }
         c3 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       } catch (tmp26) {
         c3 = 3;
         throw tmp26;

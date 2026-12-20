@@ -1,10 +1,10 @@
-// Module ID: 13846
-// Function ID: 13847
+// Module ID: 13847
+// Function ID: 13848
 // Name: TabsGradient
 // Dependencies: [19, 1071, 21, 1659, 5789, 5244, 5773, 2]
 // Exports: default
 
-// Module 13846 (TabsGradient)
+// Module 13847 (TabsGradient)
 import Constants from "Constants" /* 1071 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import spring_spring from "spring/spring" /* 5773 */;

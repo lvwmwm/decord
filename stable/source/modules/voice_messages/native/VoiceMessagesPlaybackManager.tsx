@@ -1,10 +1,10 @@
-// Module ID: 16528
-// Function ID: 16529
+// Module ID: 16529
+// Function ID: 16530
 // Name: VoiceMessagesPlaybackManager
-// Dependencies: [17, 2197, 5245, 5268, 1248, 16529, 1193, 5147, 12985, 5763, 5244, 575, 11936, 2127, 572, 16530, 38, 11935, 1113, 5686, 1381, 2]
+// Dependencies: [17, 2197, 5245, 5268, 1248, 16530, 1193, 5147, 12986, 5763, 5244, 575, 11936, 2127, 572, 16531, 38, 11935, 1113, 5686, 1381, 2]
 // Exports: handleVoiceMessageDeleted, pauseCurrentAudioPlayer, playCurrentAudioPlayer
 
-// Module 16528 (VoiceMessagesPlaybackManager)
+// Module 16529 (VoiceMessagesPlaybackManager)
 import react_native from "react-native" /* 17 */;
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -15,9 +15,9 @@ import react_nativeDefault from "react-native" /* 5686 */;
 import TextVariants from "TextVariants" /* 5763 */;
 import VoiceMessagePlaybackSpeed from "VoiceMessagePlaybackSpeed" /* 11935 */;
 import react_nativeDefault2 from "react-native" /* 11936 */;
-import VoiceMessageConstants from "VoiceMessageConstants" /* 12985 */;
-import MediaPlaybackStore2 from "MediaPlaybackStore" /* 16529 */;
-import MediaPlaybackActionCreators from "MediaPlaybackActionCreators" /* 16530 */;
+import VoiceMessageConstants from "VoiceMessageConstants" /* 12986 */;
+import MediaPlaybackStore2 from "MediaPlaybackStore" /* 16530 */;
+import MediaPlaybackActionCreators from "MediaPlaybackActionCreators" /* 16531 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5268 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;

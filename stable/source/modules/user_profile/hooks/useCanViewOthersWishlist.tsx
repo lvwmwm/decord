@@ -1,12 +1,12 @@
-// Module ID: 15938
-// Function ID: 15939
+// Module ID: 15939
+// Function ID: 15940
 // Name: useCanViewOthersWishlist
-// Dependencies: [8798, 5186, 7852, 12930, 504, 15939, 2]
+// Dependencies: [8798, 5186, 7852, 12931, 504, 15940, 2]
 // Exports: default
 
-// Module 15938 (useCanViewOthersWishlist)
-import useCanDMDefault from "useCanDM" /* 12930 */;
-import WishlistVisibility from "WishlistVisibility" /* 15939 */;
+// Module 15939 (useCanViewOthersWishlist)
+import useCanDMDefault from "useCanDM" /* 12931 */;
+import WishlistVisibility from "WishlistVisibility" /* 15940 */;
 import WishlistStore from "WishlistStore" /* 8798 */;
 import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserProfileStore from "UserProfileStore" /* 7852 */;

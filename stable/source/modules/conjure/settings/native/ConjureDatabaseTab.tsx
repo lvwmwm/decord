@@ -1,10 +1,10 @@
-// Module ID: 19207
-// Function ID: 19208
+// Module ID: 19208
+// Function ID: 19209
 // Name: ConjureDatabaseTab
 // Dependencies: [19, 17, 21, 5244, 575, 6859, 5761, 5762, 1113, 4381, 5776, 2]
 // Exports: default
 
-// Module 19207 (ConjureDatabaseTab)
+// Module 19208 (ConjureDatabaseTab)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl14 from "intl" /* 1113 */;

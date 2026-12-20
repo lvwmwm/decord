@@ -1,16 +1,16 @@
-// Module ID: 19617
-// Function ID: 19618
+// Module ID: 19618
+// Function ID: 19619
 // Name: SearchHistoryRow
-// Dependencies: [5, 19, 17, 5093, 5432, 1389, 9111, 21, 5244, 575, 13358, 6866, 6941, 19603, 13350, 19615, 5762, 7422, 563, 19616, 7862, 8017, 19614, 19618, 19631, 1113, 2]
+// Dependencies: [5, 19, 17, 5093, 5432, 1389, 9111, 21, 5244, 575, 13359, 6866, 6941, 19604, 13351, 19616, 5762, 7422, 563, 19617, 7862, 8017, 19615, 19619, 19632, 1113, 2]
 
-// Module 19617 (SearchHistoryRow)
+// Module 19618 (SearchHistoryRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import UserActionCreators from "UserActionCreators" /* 7862 */;
 import SearchConstants from "SearchConstants" /* 9111 */;
-import TrackingDefault from "Tracking" /* 13350 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13358 */;
+import TrackingDefault from "Tracking" /* 13351 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13359 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
@@ -46,7 +46,7 @@ function SearchHistoryTextRow(searchContext) {
   const searchHistoryItem = searchContext.searchHistoryItem;
   const tmp = closure_12();
   dependencyMap = tmp;
-  let obj = searchContext(19603);
+  let obj = searchContext(19604);
   const onPressSearchHistoryText = obj.useOnPressSearchHistoryText({ searchContext });
   const items = [onPressSearchHistoryText, searchContext, , , ];
   ({ tags: arr[2], text: arr[3], type: arr[4] } = searchHistoryItem);
@@ -59,7 +59,7 @@ function SearchHistoryTextRow(searchContext) {
   let obj2 = { style: tmp.textContainer, children: items1 };
   const tags = searchHistoryItem.tags;
   let mapped;
-  const SearchListRow = searchContext(19615).SearchListRow;
+  const SearchListRow = searchContext(19616).SearchListRow;
   const tmp7 = closure_11;
   if (tags != null) {
     mapped = tags.map((children) => {
@@ -153,7 +153,7 @@ function SearchHistoryDMRow(searchContext) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -186,7 +186,7 @@ function SearchHistoryDMRow(searchContext) {
             const result = obj6.trackSearchHistoryClicked(obj7);
             tmp4(searchContext, channelId);
             c4 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp8) {
           c4 = 3;

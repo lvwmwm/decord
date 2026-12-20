@@ -1,15 +1,15 @@
-// Module ID: 20950
-// Function ID: 20951
+// Module ID: 20951
+// Function ID: 20952
 // Name: FormImagePicker
-// Dependencies: [5, 19, 17, 21, 5244, 575, 6581, 1450, 12575, 1113, 5958, 19128, 10051, 5762, 5776, 2]
+// Dependencies: [5, 19, 17, 21, 5244, 575, 6581, 1450, 12576, 1113, 5958, 19129, 10051, 5762, 5776, 2]
 // Exports: default
 
-// Module 20950 (FormImagePicker)
+// Module 20951 (FormImagePicker)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ImageLoaderUtils from "ImageLoaderUtils" /* 1450 */;
 import utils_UploadUtilsDefault from "utils/UploadUtils" /* 6581 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 12575 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 12576 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -46,7 +46,7 @@ let obj = function _pickImage() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -83,7 +83,7 @@ let obj = function _pickImage() {
               size(obj);
             }
             c4 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp16) {
           c4 = 3;
@@ -168,7 +168,7 @@ class ImagePickerIcon {
       tmp10 = tmp12;
     } else {
       tmp10 = closure_6;
-      tmp12Result = closure_6(tmp9(19128).ImagePlusIcon, {});
+      tmp12Result = closure_6(tmp9(19129).ImagePlusIcon, {});
     }
     items3 = [tmp12Result, ];
     let tmp10Result = null != image && !flag;

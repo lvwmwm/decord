@@ -1,9 +1,9 @@
-// Module ID: 17403
-// Function ID: 17404
+// Module ID: 17404
+// Function ID: 17405
 // Name: GuildRoleSubscriptionsCancelSetting
-// Dependencies: [8486, 1071, 11884, 1113, 17404, 2]
+// Dependencies: [8486, 1071, 11884, 1113, 17405, 2]
 
-// Module 17403 (GuildRoleSubscriptionsCancelSetting)
+// Module 17404 (GuildRoleSubscriptionsCancelSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import SettingsConstants from "SettingsConstants" /* 8486 */;

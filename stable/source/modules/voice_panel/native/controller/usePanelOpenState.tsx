@@ -1,10 +1,10 @@
-// Module ID: 20134
-// Function ID: 20135
+// Module ID: 20135
+// Function ID: 20136
 // Name: usePanelOpenState
-// Dependencies: [32, 19, 8005, 11691, 1071, 1659, 1712, 11717, 1108, 14596, 5281, 5294, 14589, 9914, 2]
+// Dependencies: [32, 19, 8005, 11691, 1071, 1659, 1712, 11717, 1108, 14597, 5281, 5294, 14590, 9914, 2]
 // Exports: default
 
-// Module 20134 (usePanelOpenState)
+// Module 20135 (usePanelOpenState)
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import VoicePanelConstants from "VoicePanelConstants" /* 11691 */;
 import CallTransferDockedCall from "CallTransferDockedCall" /* 11717 */;

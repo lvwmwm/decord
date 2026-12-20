@@ -1,10 +1,10 @@
-// Module ID: 14598
-// Function ID: 14599
+// Module ID: 14599
+// Function ID: 14600
 // Name: convertRouteToNavigation
 // Dependencies: [1071, 5100, 9114, 5418, 5415, 5416, 5281, 5294, 5627, 10864, 2]
 // Exports: convertRouteToNavigation
 
-// Module 14598 (convertRouteToNavigation)
+// Module 14599 (convertRouteToNavigation)
 import Constants from "Constants" /* 1071 */;
 import ChannelConstants from "ChannelConstants" /* 5100 */;
 import matchPathCompat from "matchPathCompat" /* 5281 */;

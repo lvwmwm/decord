@@ -1,10 +1,10 @@
-// Module ID: 19976
-// Function ID: 19977
+// Module ID: 19977
+// Function ID: 19978
 // Name: EclairAnnouncementPromoSheet
-// Dependencies: [19, 17, 5090, 21, 5244, 575, 5771, 19977, 19978, 10808, 19971, 6873, 5776, 1113, 2]
+// Dependencies: [19, 17, 5090, 21, 5244, 575, 5771, 19978, 19979, 10808, 19972, 6873, 5776, 1113, 2]
 // Exports: default
 
-// Module 19976 (EclairAnnouncementPromoSheet)
+// Module 19977 (EclairAnnouncementPromoSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
@@ -54,13 +54,13 @@ export default function EclairAnnouncementPromoSheet(markAsDismissed) {
   const callback1 = callback.useCallback(() => {
     callback(ContentDismissActionType.USER_DISMISS);
   }, items1);
-  const obj2 = markAsDismissed(19977);
-  const eclairAnnouncementCopy = obj2.getEclairAnnouncementCopy(markAsDismissed(19978).EclairAnnouncementVariant.SUBSCRIBER);
+  const obj2 = markAsDismissed(19978);
+  const eclairAnnouncementCopy = obj2.getEclairAnnouncementCopy(markAsDismissed(19979).EclairAnnouncementVariant.SUBSCRIBER);
   ({ title, body } = eclairAnnouncementCopy);
   const obj3 = { illustration: closure_6(View, obj4), title, description: body, onDismiss: callback1, actions: closure_5(Button, obj5) };
   obj4 = { style: tmp.illustration, children: items2 };
   const PromoSheet = markAsDismissed(10808).PromoSheet;
-  items2 = [closure_5(markAsDismissed(19971).FileUploadSpotIllustration, { accessible: false, resizeMode: "contain" }), closure_5(markAsDismissed(6873).Badge, { type: "beta", variant: "primary" })];
+  items2 = [closure_5(markAsDismissed(19972).FileUploadSpotIllustration, { accessible: false, resizeMode: "contain" }), closure_5(markAsDismissed(6873).Badge, { type: "beta", variant: "primary" })];
   obj5 = { grow: true, size: "lg", variant: "primary", text: intl.string(markAsDismissed(1113).t["NX+WJN"]), onPress: callback1 };
   Button = markAsDismissed(5776).Button;
   intl = markAsDismissed(1113).intl;

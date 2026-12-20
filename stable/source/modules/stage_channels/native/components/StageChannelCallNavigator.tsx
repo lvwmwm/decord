@@ -1,10 +1,10 @@
-// Module ID: 14395
-// Function ID: 14396
+// Module ID: 14396
+// Function ID: 14397
 // Name: StageChannelCallNavigator
-// Dependencies: [32, 19, 17, 1082, 21, 14396, 1659, 5773, 575, 14397, 14458, 14399, 9929, 9928, 9051, 11696, 5805, 14459, 14531, 5304, 9933, 14539, 14540, 14402, 14545, 14553, 14555, 14585, 14586, 5244, 14587, 14419, 2]
+// Dependencies: [32, 19, 17, 1082, 21, 14397, 1659, 5773, 575, 14398, 14459, 14400, 9929, 9928, 9051, 11696, 5805, 14460, 14532, 5304, 9933, 14540, 14541, 14403, 14546, 14554, 14556, 14586, 14587, 5244, 14588, 14420, 2]
 // Exports: default
 
-// Module 14395 (StageChannelCallNavigator)
+// Module 14396 (StageChannelCallNavigator)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import _mod1659 from "module_1659" /* 1659 */;
@@ -12,11 +12,11 @@ import spring_spring from "spring/spring" /* 5773 */;
 import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5805 */;
 import MessageManagerDefault from "MessageManager" /* 9051 */;
 import participantHasVideoDefault from "participantHasVideo" /* 11696 */;
-import ModeratorOverlayState from "ModeratorOverlayState" /* 14396 */;
-import ModeratorStartStageViewDefault from "ModeratorStartStageView" /* 14397 */;
-import StageActionBarButtons from "StageActionBarButtons" /* 14419 */;
-import JoinStageViewDefault from "JoinStageView" /* 14458 */;
-import ThemeContextProvider_RootThemeContextProvider from "ThemeContextProvider/RootThemeContextProvider" /* 14587 */;
+import ModeratorOverlayState from "ModeratorOverlayState" /* 14397 */;
+import ModeratorStartStageViewDefault from "ModeratorStartStageView" /* 14398 */;
+import StageActionBarButtons from "StageActionBarButtons" /* 14420 */;
+import JoinStageViewDefault from "JoinStageView" /* 14459 */;
+import ThemeContextProvider_RootThemeContextProvider from "ThemeContextProvider/RootThemeContextProvider" /* 14588 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

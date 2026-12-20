@@ -1,10 +1,10 @@
-// Module ID: 14693
-// Function ID: 14694
+// Module ID: 14694
+// Function ID: 14695
 // Name: GuildStageChannelSelection
 // Dependencies: [19, 5186, 1389, 21, 5244, 9180, 5858, 2024, 5671, 9178, 2125, 1113, 5762, 2]
 // Exports: default
 
-// Module 14693 (GuildStageChannelSelection)
+// Module 14694 (GuildStageChannelSelection)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
 import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2024 */;

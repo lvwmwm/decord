@@ -30,7 +30,7 @@ function getOrCreateChannelState(id) {
     const _Map = Map;
     const self = this;
     const self2 = this;
-    const obj3 = { commandId: id, optionName: obj2.getActiveOptionName(id), optionNameToAutocompleteQueries: map, optionNameToLastResults: map1, optionNameToNonce: map2, optionNameToLastQuery: map3, optionNameToContextKey: map4, optionNameToFailedQuery: map5, lastErrored: false, lastResponseNonce: "fileBytes" };
+    const obj3 = { commandId: id, optionName: obj2.getActiveOptionName(id), optionNameToAutocompleteQueries: map, optionNameToLastResults: map1, optionNameToNonce: map2, optionNameToLastQuery: map3, optionNameToContextKey: map4, optionNameToFailedQuery: map5, lastErrored: false, lastResponseNonce: "Array" };
     const _Map2 = Map;
     const self3 = this;
     const self4 = this;

@@ -1,10 +1,10 @@
-// Module ID: 14374
-// Function ID: 14375
+// Module ID: 14375
+// Function ID: 14376
 // Name: useStableSafeAreaInsets
 // Dependencies: [32, 19, 1503, 1381, 1646, 1634, 11723, 2]
 // Exports: default, getStableSafeAreaInsets
 
-// Module 14374 (useStableSafeAreaInsets)
+// Module 14375 (useStableSafeAreaInsets)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import AppEntryKeyContext from "AppEntryKeyContext" /* 1503 */;
 import react_nativeDefault from "react-native" /* 1646 */;

@@ -1,26 +1,26 @@
-// Module ID: 12899
-// Function ID: 12900
+// Module ID: 12900
+// Function ID: 12901
 // Name: CheckpointVoiceStatsScreen
-// Dependencies: [19, 17, 12639, 6173, 21, 5244, 575, 12882, 1500, 504, 6544, 1113, 3599, 12876, 12900, 12901, 12872, 12664, 12874, 12902, 12903, 12905, 2]
+// Dependencies: [19, 17, 12640, 6173, 21, 5244, 575, 12883, 1500, 504, 6544, 1113, 3599, 12877, 12901, 12902, 12873, 12665, 12875, 12903, 12904, 12906, 2]
 // Exports: default
 
-// Module 12899 (CheckpointVoiceStatsScreen)
+// Module 12900 (CheckpointVoiceStatsScreen)
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
 import _modDef3599 from "module_3599" /* 3599 */;
 import CheckpointConstants from "CheckpointConstants" /* 6173 */;
 import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6544 */;
-import CheckpointScreenDefault from "CheckpointScreen" /* 12872 */;
-import CheckpointTextDefault from "CheckpointText" /* 12874 */;
-import CheckpointApngPlayerDefault from "CheckpointApngPlayer" /* 12876 */;
-import useIsCheckpointWideDefault from "useIsCheckpointWide" /* 12882 */;
-import _modDef12900 from "module_12900" /* 12900 */;
+import CheckpointScreenDefault from "CheckpointScreen" /* 12873 */;
+import CheckpointTextDefault from "CheckpointText" /* 12875 */;
+import CheckpointApngPlayerDefault from "CheckpointApngPlayer" /* 12877 */;
+import useIsCheckpointWideDefault from "useIsCheckpointWide" /* 12883 */;
 import _modDef12901 from "module_12901" /* 12901 */;
-import CheckpointCountUpStatNumberDefault from "CheckpointCountUpStatNumber" /* 12903 */;
-import CheckpointEmphasisDefault from "CheckpointEmphasis" /* 12905 */;
+import _modDef12902 from "module_12902" /* 12902 */;
+import CheckpointCountUpStatNumberDefault from "CheckpointCountUpStatNumber" /* 12904 */;
+import CheckpointEmphasisDefault from "CheckpointEmphasis" /* 12906 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import CheckpointStore from "CheckpointStore" /* 12639 */;
+import CheckpointStore from "CheckpointStore" /* 12640 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
@@ -128,7 +128,7 @@ export default function CheckpointVoiceStatsScreen() {
       formatToPlainStringResult = intl2.formatToPlainString(tmp2(3599)["5vpcvA"], obj3);
     }
   }
-  const obj4 = { animatedUri: _modDef12900, staticUri: _modDef12901, style: items3 };
+  const obj4 = { animatedUri: _modDef12901, staticUri: _modDef12902, style: items3 };
   items3 = [tmp.image, ];
   let tmp17 = wideText;
   const tmp2Result5 = CheckpointApngPlayerDefault;
@@ -163,7 +163,7 @@ export default function CheckpointVoiceStatsScreen() {
   items7[1] = tmp26;
   items8 = [, ];
   const obj12 = { size: "xs", color: CHECKPOINT_PRIMARY };
-  items8[0] = closure_7(stateFromStores1(12664).MicrophoneIcon, obj12);
+  items8[0] = closure_7(stateFromStores1(12665).MicrophoneIcon, obj12);
   const obj13 = { isStepHeading: true, variant: "heading-sm/semibold", style: tmp.titleText, children: stringResult.toLocaleUpperCase() };
   const tmp2Result7 = CheckpointTextDefault;
   items8[1] = closure_7(tmp2Result7, obj13);
@@ -172,7 +172,7 @@ export default function CheckpointVoiceStatsScreen() {
   if (tmp15Result7) {
     const obj14 = { value: null, accessibilityLabel: null };
     ({ value: obj15.value, label: obj15.accessibilityLabel } = memo);
-    tmp15Result7 = tmp15(tmp2(12902), obj14);
+    tmp15Result7 = tmp15(tmp2(12903), obj14);
   }
   items9[1] = tmp15Result7;
   let tmp15Result8 = !tmp8;

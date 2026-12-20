@@ -1,16 +1,16 @@
-// Module ID: 15577
-// Function ID: 15578
+// Module ID: 15578
+// Function ID: 15579
 // Name: InputHost
-// Dependencies: [5, 1071, 15578, 3, 15576, 15579, 5453, 15580, 1258, 2]
+// Dependencies: [5, 1071, 15579, 3, 15577, 15580, 5453, 15581, 1258, 2]
 
-// Module 15577 (InputHost)
+// Module 15578 (InputHost)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import RTCConnection from "RTCConnection" /* 5453 */;
-import InputEvent from "InputEvent" /* 15576 */;
-import PtcAnalytics from "PtcAnalytics" /* 15578 */;
-import PassTheControllerExperimentDefault from "PassTheControllerExperiment" /* 15580 */;
+import InputEvent from "InputEvent" /* 15577 */;
+import PtcAnalytics from "PtcAnalytics" /* 15579 */;
+import PassTheControllerExperimentDefault from "PassTheControllerExperiment" /* 15581 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -82,7 +82,7 @@ class InputHost {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -119,7 +119,7 @@ class InputHost {
           } else {
             pid.hook = value;
             c2 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp9) {
           c2 = 3;

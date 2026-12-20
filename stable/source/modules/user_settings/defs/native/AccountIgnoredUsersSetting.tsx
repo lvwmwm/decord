@@ -1,9 +1,9 @@
-// Module ID: 16875
-// Function ID: 16876
+// Module ID: 16876
+// Function ID: 16877
 // Name: AccountIgnoredUsersSetting
-// Dependencies: [5186, 8486, 1071, 504, 1113, 11884, 6984, 16876, 2]
+// Dependencies: [5186, 8486, 1071, 504, 1113, 11884, 6984, 16877, 2]
 
-// Module 16875 (AccountIgnoredUsersSetting)
+// Module 16876 (AccountIgnoredUsersSetting)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;

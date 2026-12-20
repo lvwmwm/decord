@@ -1,17 +1,17 @@
-// Module ID: 12949
-// Function ID: 12950
+// Module ID: 12950
+// Function ID: 12951
 // Name: useTraitPickerOptions
-// Dependencies: [19, 1389, 12639, 6220, 6174, 504, 2114, 6541, 6542, 6218, 1113, 2]
+// Dependencies: [19, 1389, 12640, 6220, 6174, 504, 2114, 6541, 6542, 6218, 1113, 2]
 // Exports: getTraitOptionStatus, useTraitPickerOptions
 
-// Module 12949 (useTraitPickerOptions)
+// Module 12950 (useTraitPickerOptions)
 import intl2 from "intl" /* 1113 */;
 import CheckpointTraitRarity from "CheckpointTraitRarity" /* 6174 */;
 import CheckpointCharacterAssets from "CheckpointCharacterAssets" /* 6220 */;
 import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6541 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
-import CheckpointStore from "CheckpointStore" /* 12639 */;
+import CheckpointStore from "CheckpointStore" /* 12640 */;
 import size from "module_2" /* 2 */;
 
 let closure_4, closure_5, earnedCount, totalCount;

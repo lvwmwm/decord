@@ -1,14 +1,14 @@
-// Module ID: 12256
-// Function ID: 12257
+// Module ID: 12257
+// Function ID: 12258
 // Name: UserActivitySpotify
-// Dependencies: [5, 19, 17, 7779, 21, 1380, 1287, 5950, 12257, 5776, 8710, 1113, 1188, 2]
+// Dependencies: [5, 19, 17, 7779, 21, 1380, 1287, 5950, 12258, 5776, 8710, 1113, 1188, 2]
 // Exports: SpotifyPlayButton
 
-// Module 12256 (UserActivitySpotify)
+// Module 12257 (UserActivitySpotify)
 import native from "native" /* 1188 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import react_nativeAll from "react-native" /* 1380 */;
-import SpotifyUtils from "SpotifyUtils" /* 12257 */;
+import SpotifyUtils from "SpotifyUtils" /* 12258 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -39,7 +39,7 @@ let obj = function _attributeInstall() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c2;
@@ -80,7 +80,7 @@ let obj = function _attributeInstall() {
             c2 = 0;
           }
           c0 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp4) {
         if (0 === c2) {
@@ -112,7 +112,7 @@ obj = function _openUrl() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c5;
@@ -210,7 +210,7 @@ obj = function _openTrack() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -243,7 +243,7 @@ obj = function _openTrack() {
               c3 = 0;
             }
             c1 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp7) {
           if (0 === c3) {
@@ -277,7 +277,7 @@ obj = function _openArtist() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c5;
@@ -334,7 +334,7 @@ obj = function _openArtist() {
             c5 = 0;
           }
           c7 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp16) {
         if (0 === c5) {
@@ -366,7 +366,7 @@ obj = function _openAlbum() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c4;
@@ -423,7 +423,7 @@ obj = function _openAlbum() {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp14) {
         if (0 === c4) {
@@ -562,7 +562,7 @@ export function SpotifyPlayButton(activity) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         let c2;
@@ -604,7 +604,7 @@ export function SpotifyPlayButton(activity) {
               c2 = 0;
             }
             c3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp16) {
           if (0 === c2) {

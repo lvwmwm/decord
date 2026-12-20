@@ -1,9 +1,9 @@
-// Module ID: 17899
-// Function ID: 17900
+// Module ID: 17900
+// Function ID: 17901
 // Name: PremiumTrialOfferActionSheetContent
-// Dependencies: [19, 17, 1391, 21, 5244, 12435, 1113, 15176, 6799, 6572, 2180, 17900, 5762, 17904, 5776, 8765, 575, 2]
+// Dependencies: [19, 17, 1391, 21, 5244, 12436, 1113, 15177, 6799, 6572, 2180, 17901, 5762, 17905, 5776, 8765, 575, 2]
 
-// Module 17899 (PremiumTrialOfferActionSheetContent)
+// Module 17900 (PremiumTrialOfferActionSheetContent)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1113 */;
@@ -12,10 +12,10 @@ import PremiumUtils from "PremiumUtils" /* 2180 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6572 */;
 import FolderIcon from "FolderIcon" /* 6799 */;
-import UserIcon from "UserIcon" /* 12435 */;
-import ChatSmileIcon from "ChatSmileIcon" /* 15176 */;
-import NitroWumpusFlightRight3dIllustration from "NitroWumpusFlightRight3dIllustration" /* 17900 */;
-import PremiumPerksListDefault from "PremiumPerksList" /* 17904 */;
+import UserIcon from "UserIcon" /* 12436 */;
+import ChatSmileIcon from "ChatSmileIcon" /* 15177 */;
+import NitroWumpusFlightRight3dIllustration from "NitroWumpusFlightRight3dIllustration" /* 17901 */;
+import PremiumPerksListDefault from "PremiumPerksList" /* 17905 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;

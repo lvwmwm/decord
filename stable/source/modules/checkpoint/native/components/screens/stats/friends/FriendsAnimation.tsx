@@ -1,10 +1,10 @@
-// Module ID: 12931
-// Function ID: 12932
+// Module ID: 12932
+// Function ID: 12933
 // Name: FriendsAnimation
 // Dependencies: [17, 1389, 6173, 21, 1361, 5244, 1416, 504, 1500, 5299, 5380, 2]
 // Exports: default
 
-// Module 12931 (FriendsAnimation)
+// Module 12932 (FriendsAnimation)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;

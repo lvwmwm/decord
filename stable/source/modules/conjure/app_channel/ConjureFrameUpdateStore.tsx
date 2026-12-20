@@ -1,10 +1,10 @@
-// Module ID: 19570
-// Function ID: 19571
+// Module ID: 19571
+// Function ID: 19572
 // Name: ConjureFrameUpdateStore
 // Dependencies: [5434, 504, 572, 2]
 // Exports: useConjureFrameUpdateAvailable
 
-// Module 19570 (ConjureFrameUpdateStore)
+// Module 19571 (ConjureFrameUpdateStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import FramesStore from "FramesStore" /* 5434 */;

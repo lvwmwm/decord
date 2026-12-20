@@ -1,20 +1,20 @@
-// Module ID: 19934
-// Function ID: 19935
+// Module ID: 19935
+// Function ID: 19936
 // Name: Alerts
-// Dependencies: [19, 17, 5245, 15744, 16370, 11947, 21, 19935, 19936, 19940, 5244, 575, 504, 1659, 5304, 5788, 1712, 5773, 5779, 5670, 5756, 5741, 6703, 5689, 558, 19941, 2]
+// Dependencies: [19, 17, 5245, 15745, 16371, 11947, 21, 19936, 19937, 19941, 5244, 575, 504, 1659, 5304, 5788, 1712, 5773, 5779, 5670, 5756, 5741, 6703, 5689, 558, 19942, 2]
 
-// Module 19934 (Alerts)
+// Module 19935 (Alerts)
 import shallowEqualDefault from "shallowEqual" /* 558 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 5304 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5670 */;
 import OverlayViewDefault from "OverlayView" /* 5689 */;
-import ModalRegistryDefault from "ModalRegistry" /* 19935 */;
+import ModalRegistryDefault from "ModalRegistry" /* 19936 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
-import PermissionSpeakStore from "PermissionSpeakStore" /* 15744 */;
-import PermissionVADStore from "PermissionVADStore" /* 16370 */;
+import PermissionSpeakStore from "PermissionSpeakStore" /* 15745 */;
+import PermissionVADStore from "PermissionVADStore" /* 16371 */;
 import AlertStore from "AlertStore" /* 11947 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
@@ -300,7 +300,7 @@ function renderAlertItem(arg0, item, transitionState, cleanUp) {
   const obj = { item, transitionState, cleanUp };
   return unpackModuleId(AlertWrapper, obj, arg0);
 }
-let closure_23 = Object.freeze({ renderAlert: "t", renderKey: "code", props: "stringify" });
+let closure_23 = Object.freeze({ renderAlert: "tag", renderKey: "code", props: "height" });
 const memoResult = react.memo(function Alerts() {
   let alertDismissable;
   let ref;
@@ -337,7 +337,7 @@ const memoResult = react.memo(function Alerts() {
           return <component />;
         };
       } else {
-        return { renderAlert: "t", renderKey: "code", props: "stringify" };
+        return { renderAlert: "tag", renderKey: "code", props: "height" };
       }
     }
   });

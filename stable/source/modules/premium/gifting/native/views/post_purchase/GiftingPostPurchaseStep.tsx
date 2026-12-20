@@ -1,10 +1,10 @@
-// Module ID: 13993
-// Function ID: 13994
+// Module ID: 13994
+// Function ID: 13995
 // Name: GiftingPostPurchaseStep
-// Dependencies: [32, 19, 17, 1389, 21, 5244, 575, 13994, 6892, 1634, 1506, 10481, 7667, 7694, 504, 13995, 1113, 2983, 10478, 8049, 13997, 14001, 14003, 5776, 8655, 2]
+// Dependencies: [32, 19, 17, 1389, 21, 5244, 575, 13995, 6892, 1634, 1506, 10481, 7667, 7694, 504, 13996, 1113, 2983, 10478, 8049, 13998, 14002, 14004, 5776, 8655, 2]
 // Exports: default
 
-// Module 13993 (GiftingPostPurchaseStep)
+// Module 13994 (GiftingPostPurchaseStep)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import _modDef2983 from "module_2983" /* 2983 */;

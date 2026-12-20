@@ -1,13 +1,13 @@
-// Module ID: 18793
-// Function ID: 18794
+// Module ID: 18794
+// Function ID: 18795
 // Name: CUJSurveyCardHooks
-// Dependencies: [32, 5, 19, 8030, 504, 18794, 8026, 17928, 1244, 2]
+// Dependencies: [32, 5, 19, 8030, 504, 18795, 8026, 17929, 1244, 2]
 // Exports: useCUJSurveyCardController, useCUJSurveyCardDelivery
 
-// Module 18793 (CUJSurveyCardHooks)
+// Module 18794 (CUJSurveyCardHooks)
 import QualtricsActionCreators from "QualtricsActionCreators" /* 8026 */;
-import SurveyActionCreators from "SurveyActionCreators" /* 17928 */;
-import CUJSurveyCardUtils from "CUJSurveyCardUtils" /* 18794 */;
+import SurveyActionCreators from "SurveyActionCreators" /* 17929 */;
+import CUJSurveyCardUtils from "CUJSurveyCardUtils" /* 18795 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -36,7 +36,7 @@ export function useCUJSurveyCardDelivery(survey) {
           const obj4 = { value, done: true };
           return obj4;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         let c3;
@@ -77,7 +77,7 @@ export function useCUJSurveyCardDelivery(survey) {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp16) {
           closure_2 = tmp16;
@@ -161,7 +161,7 @@ export function useCUJSurveyCardController(surveyId, template) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: "+95" };
           }
         } else {
           let c2;
@@ -212,7 +212,7 @@ export function useCUJSurveyCardController(surveyId, template) {
                 c2 = 0;
               }
               c4 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: "+95" };
             }
           } catch (tmp24) {
             if (0 === c2) {

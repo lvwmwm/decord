@@ -1,16 +1,16 @@
-// Module ID: 18804
-// Function ID: 18805
+// Module ID: 18805
+// Function ID: 18806
 // Name: useVoicePanelScreenshareToggle
-// Dependencies: [19, 1071, 21, 12315, 14738, 5684, 14741, 1113, 1258, 2]
+// Dependencies: [19, 1071, 21, 12316, 14739, 5684, 14742, 1113, 1258, 2]
 // Exports: default
 
-// Module 18804 (useVoicePanelScreenshareToggle)
+// Module 18805 (useVoicePanelScreenshareToggle)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import useAlertStore from "useAlertStore" /* 5684 */;
-import VoicePanelVideoGuardErrorAlert from "VoicePanelVideoGuardErrorAlert" /* 14741 */;
+import VoicePanelVideoGuardErrorAlert from "VoicePanelVideoGuardErrorAlert" /* 14742 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

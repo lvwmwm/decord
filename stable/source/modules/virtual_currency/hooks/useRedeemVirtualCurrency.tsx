@@ -81,7 +81,7 @@ export function useRedeemVirtualCurrency(arg0) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -164,7 +164,7 @@ export function useRedeemVirtualCurrency(arg0) {
               v3(false);
             }
             v3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp52) {
           if (0 === v0) {

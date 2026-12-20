@@ -1,10 +1,10 @@
-// Module ID: 13831
-// Function ID: 13832
+// Module ID: 13832
+// Function ID: 13833
 // Name: ChannelPrompt
 // Dependencies: [5, 32, 19, 17, 5174, 5115, 21, 5244, 6943, 504, 1506, 6885, 1113, 8017, 5915, 7625, 6708, 1416, 5762, 6969, 5776, 7322, 2]
 // Exports: default
 
-// Module 13831 (ChannelPrompt)
+// Module 13832 (ChannelPrompt)
 import intl5 from "intl" /* 1113 */;
 import NavigatorHeader from "NavigatorHeader" /* 6885 */;
 import NavigatorConstants from "NavigatorConstants" /* 6943 */;
@@ -114,7 +114,7 @@ export default function ChannelPrompt(guildId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c3;
@@ -170,7 +170,7 @@ export default function ChannelPrompt(guildId) {
           }
           closure_129_6(false);
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp28) {
         hasSkip = tmp28;

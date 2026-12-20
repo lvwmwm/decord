@@ -1,10 +1,10 @@
-// Module ID: 17527
-// Function ID: 17528
+// Module ID: 17528
+// Function ID: 17529
 // Name: useHexagonCampaignFontPickerSection
-// Dependencies: [19, 5269, 1398, 17524, 5273, 16598, 6109, 2]
+// Dependencies: [19, 5269, 1398, 17525, 5273, 16599, 6109, 2]
 // Exports: useHexagonCampaignFontPickerSection
 
-// Module 17527 (useHexagonCampaignFontPickerSection)
+// Module 17528 (useHexagonCampaignFontPickerSection)
 import DisplayNameStylesConstants from "DisplayNameStylesConstants" /* 1398 */;
 import react from "react" /* 19 */;
 import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5269 */;
@@ -27,7 +27,7 @@ export function useHexagonCampaignFontPickerSection(DisplayNameStylesFontPickerS
     flag = false;
   }
   let visibleFontOrder;
-  const obj2 = visibleFontOrder(17524);
+  const obj2 = visibleFontOrder(17525);
   visibleFontOrder = obj2.useVisibleFontOrder({ includeCampaignFonts: true });
   const obj4 = visibleFontOrder(5273);
   const hexagonCampaignPerkAvailability = obj4.useHexagonCampaignPerkAvailability(constants.DISPLAY_NAME_STYLE, DisplayNameStylesFontPickerSheet);
@@ -44,11 +44,11 @@ export function useHexagonCampaignFontPickerSection(DisplayNameStylesFontPickerS
   if (hasItem) {
     hasItem = visibleFontOrder.includes(closure_3);
   }
-  const useTrackHexagonCampaignContentViewed = visibleFontOrder(16598).useTrackHexagonCampaignContentViewed;
-  visibleFontOrder(16598);
+  const useTrackHexagonCampaignContentViewed = visibleFontOrder(16599).useTrackHexagonCampaignContentViewed;
+  visibleFontOrder(16599);
   const DISPLAY_NAME_STYLES_SETTINGS = tmp(6109).QuestContent.DISPLAY_NAME_STYLES_SETTINGS;
   let tmp8 = hasItem;
-  const FONT_PICKER = tmp(16598).HexagonCampaignContentSurface.FONT_PICKER;
+  const FONT_PICKER = tmp(16599).HexagonCampaignContentSurface.FONT_PICKER;
   if (hasItem) {
     tmp8 = !isTryItOut;
   }

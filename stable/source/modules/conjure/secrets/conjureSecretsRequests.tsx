@@ -1,11 +1,11 @@
-// Module ID: 19356
-// Function ID: 19357
+// Module ID: 19357
+// Function ID: 19358
 // Name: conjureSecretsRequests
-// Dependencies: [5, 15199, 2]
+// Dependencies: [5, 15200, 2]
 // Exports: submitProjectSecrets
 
-// Module 19356 (conjureSecretsRequests)
-import conjureWorkerFetch from "conjureWorkerFetch" /* 15199 */;
+// Module 19357 (conjureSecretsRequests)
+import conjureWorkerFetch from "conjureWorkerFetch" /* 15200 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -27,7 +27,7 @@ let obj = function _submitProjectSecrets() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -63,7 +63,7 @@ let obj = function _submitProjectSecrets() {
               throw new closure_131_3("secret request expired");
             } else if (closure_0.ok) {
               c5 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: "+95" };
             } else {
               const _Error = Error;
               const _HermesInternal = HermesInternal;

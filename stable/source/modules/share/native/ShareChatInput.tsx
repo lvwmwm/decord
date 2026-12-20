@@ -1,10 +1,10 @@
-// Module ID: 14777
-// Function ID: 14778
+// Module ID: 14778
+// Function ID: 14779
 // Name: ShareChatInput
 // Dependencies: [32, 19, 17, 1071, 21, 5244, 575, 1381, 9984, 8261, 1113, 6866, 9528, 2]
 // Exports: default
 
-// Module 14777 (ShareChatInput)
+// Module 14778 (ShareChatInput)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

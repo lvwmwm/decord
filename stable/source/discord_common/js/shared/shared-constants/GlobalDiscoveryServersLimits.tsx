@@ -1,9 +1,9 @@
-// Module ID: 21045
-// Function ID: 21046
+// Module ID: 21046
+// Function ID: 21047
 // Name: GlobalDiscoveryServersLimits
 // Dependencies: [2]
 
-// Module 21045 (GlobalDiscoveryServersLimits)
+// Module 21046 (GlobalDiscoveryServersLimits)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/GlobalDiscoveryServersLimits.tsx");

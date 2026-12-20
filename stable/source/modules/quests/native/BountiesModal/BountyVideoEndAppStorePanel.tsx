@@ -1,10 +1,10 @@
-// Module ID: 17160
-// Function ID: 17161
+// Module ID: 17161
+// Function ID: 17162
 // Name: BountyVideoEndAppStorePanel
 // Dependencies: [19, 17, 1193, 7654, 21, 5244, 575, 9885, 5771, 1659, 9741, 5946, 9880, 7024, 1712, 5788, 6696, 7658, 504, 5304, 2]
 // Exports: default
 
-// Module 17160 (BountyVideoEndAppStorePanel)
+// Module 17161 (BountyVideoEndAppStorePanel)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1712 from "module_1712" /* 1712 */;

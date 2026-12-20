@@ -1,10 +1,10 @@
-// Module ID: 17162
-// Function ID: 17163
+// Module ID: 17163
+// Function ID: 17164
 // Name: BountiesModalContent
-// Dependencies: [5, 32, 19, 17, 9737, 6106, 17108, 1071, 1082, 21, 1500, 1634, 5244, 575, 504, 9556, 17117, 14604, 17123, 17126, 17121, 9741, 6113, 9752, 6111, 9906, 17104, 17129, 14614, 17163, 17161, 7625, 17154, 1659, 5788, 6696, 9879, 1108, 17118, 17160, 9746, 5304, 2]
+// Dependencies: [5, 32, 19, 17, 9737, 6106, 17109, 1071, 1082, 21, 1500, 1634, 5244, 575, 504, 9556, 17118, 14605, 17124, 17127, 17122, 9741, 6113, 9752, 6111, 9906, 17105, 17130, 14615, 17164, 17162, 7625, 17155, 1659, 5788, 6696, 9879, 1108, 17119, 17161, 9746, 5304, 2]
 // Exports: default
 
-// Module 17162 (BountiesModalContent)
+// Module 17163 (BountiesModalContent)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants2 from "Constants" /* 1082 */;
@@ -19,13 +19,13 @@ import QuestDataUtils from "QuestDataUtils" /* 9746 */;
 import AnalyticsTypes from "AnalyticsTypes" /* 9752 */;
 import AppStoreOverlayTelemetryManager from "AppStoreOverlayTelemetryManager" /* 9879 */;
 import VideoQuestUtils from "VideoQuestUtils" /* 9906 */;
-import QuestContentImpressionTracker from "QuestContentImpressionTracker" /* 14614 */;
-import BountiesModalActionCreatorsDefault from "BountiesModalActionCreators" /* 17104 */;
+import QuestContentImpressionTracker from "QuestContentImpressionTracker" /* 14615 */;
+import BountiesModalActionCreatorsDefault from "BountiesModalActionCreators" /* 17105 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import BountyStore from "BountyStore" /* 9737 */;
-import BountiesModalConstants from "BountiesModalConstants" /* 17108 */;
+import BountiesModalConstants from "BountiesModalConstants" /* 17109 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;
@@ -173,7 +173,7 @@ function BountiesModalContentInner(bounty) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c3;
@@ -227,7 +227,7 @@ function BountiesModalContentInner(bounty) {
             closure_129_6(current + closure_1_8);
           }
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp31) {
         dismissVideoEndAppStoreOverlay = tmp31;

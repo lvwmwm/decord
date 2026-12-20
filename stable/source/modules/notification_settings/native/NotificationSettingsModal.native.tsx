@@ -1,10 +1,10 @@
-// Module ID: 21007
-// Function ID: 21008
+// Module ID: 21008
+// Function ID: 21009
 // Name: NotificationSettingsModal
-// Dependencies: [109, 19, 17, 5097, 5093, 7613, 5622, 5115, 20574, 5186, 6100, 1389, 1071, 6101, 1081, 21, 5244, 575, 5304, 5621, 5671, 10992, 2125, 7621, 7616, 10991, 6946, 1113, 6949, 6948, 7712, 5762, 1188, 5950, 2195, 6857, 10996, 6869, 13839, 5179, 6755, 5858, 8253, 5761, 10997, 1506, 504, 7614, 7410, 6885, 21008, 10990, 7369, 2]
+// Dependencies: [109, 19, 17, 5097, 5093, 7613, 5622, 5115, 20575, 5186, 6100, 1389, 1071, 6101, 1081, 21, 5244, 575, 5304, 5621, 5671, 10992, 2125, 7621, 7616, 10991, 6946, 1113, 6949, 6948, 7712, 5762, 1188, 5950, 2195, 6857, 10996, 6869, 13840, 5179, 6755, 5858, 8253, 5761, 10997, 1506, 504, 7614, 7410, 6885, 21009, 10990, 7369, 2]
 // Exports: default
 
-// Module 21007 (NotificationSettingsModal)
+// Module 21008 (NotificationSettingsModal)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -33,7 +33,7 @@ import _mod8253 from "module_8253" /* 8253 */;
 import notificationSettingsFlagUtils from "notificationSettingsFlagUtils" /* 10991 */;
 import MutedUntilTextDefault from "MutedUntilText" /* 10996 */;
 import notifications_NotificationUtils from "notifications/NotificationUtils" /* 10997 */;
-import PlusMediumIcon from "PlusMediumIcon" /* 13839 */;
+import PlusMediumIcon from "PlusMediumIcon" /* 13840 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import ChannelRecord from "ChannelRecord" /* 5097 */;
@@ -41,7 +41,7 @@ import ChannelStore from "ChannelStore" /* 5093 */;
 import GuildCategoryStore from "GuildCategoryStore" /* 7613 */;
 import GuildMemberCountStore from "GuildMemberCountStore" /* 5622 */;
 import GuildStore from "GuildStore" /* 5115 */;
-import NotificationSettingsModalStore from "NotificationSettingsModalStore" /* 20574 */;
+import NotificationSettingsModalStore from "NotificationSettingsModalStore" /* 20575 */;
 import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
 import UserStore from "UserStore" /* 1389 */;

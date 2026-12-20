@@ -1,10 +1,10 @@
-// Module ID: 19633
-// Function ID: 19634
+// Module ID: 19634
+// Function ID: 19635
 // Name: SearchMediaImage
-// Dependencies: [32, 19, 17, 5093, 8310, 1071, 21, 5244, 6050, 5251, 8671, 11524, 6806, 5748, 504, 8927, 1499, 12476, 1381, 5958, 1113, 9525, 11003, 1407, 5933, 8921, 9455, 11036, 2]
+// Dependencies: [32, 19, 17, 5093, 8310, 1071, 21, 5244, 6050, 5251, 8671, 11524, 6806, 5748, 504, 8927, 1499, 12477, 1381, 5958, 1113, 9525, 11003, 1407, 5933, 8921, 9455, 11036, 2]
 // Exports: SearchAttachmentMediaImage, SearchComponentMediaImage, SearchEmbedMediaImage, SearchFileMediaImage, SearchSoundMediaImage
 
-// Module 19633 (SearchMediaImage)
+// Module 19634 (SearchMediaImage)
 import Constants from "Constants" /* 1071 */;
 import ImageWarningIcon from "ImageWarningIcon" /* 6806 */;
 import ObscureMediaModels from "ObscureMediaModels" /* 8671 */;
@@ -12,7 +12,7 @@ import MediaSourceUtil from "MediaSourceUtil" /* 8921 */;
 import CirclePlayIcon from "CirclePlayIcon" /* 9455 */;
 import AttachmentPreview from "AttachmentPreview" /* 11036 */;
 import generated_SpoilerIcon from "generated/SpoilerIcon" /* 11524 */;
-import MessageAttachmentUtils from "MessageAttachmentUtils" /* 12476 */;
+import MessageAttachmentUtils from "MessageAttachmentUtils" /* 12477 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -249,8 +249,8 @@ export function SearchEmbedMediaImage(embed) {
       if (flag2 == null) {
         flag2 = false;
       }
-      const getObscureReasonForEmbed = tmp2(12476).getObscureReasonForEmbed;
-      const tmp2Result = tmp2(12476);
+      const getObscureReasonForEmbed = tmp2(12477).getObscureReasonForEmbed;
+      const tmp2Result = tmp2(12477);
       if (!flag2) {
         flag2 = closure_4;
       }

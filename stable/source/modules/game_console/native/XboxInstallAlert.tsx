@@ -1,10 +1,10 @@
-// Module ID: 14527
-// Function ID: 14528
+// Module ID: 14528
+// Function ID: 14529
 // Name: XboxInstallAlert
 // Dependencies: [19, 7935, 21, 5244, 575, 5794, 1113, 1188, 7943, 1381, 5950, 2]
 // Exports: default
 
-// Module 14527 (XboxInstallAlert)
+// Module 14528 (XboxInstallAlert)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;

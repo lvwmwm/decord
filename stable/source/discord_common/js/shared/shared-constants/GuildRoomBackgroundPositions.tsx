@@ -1,9 +1,9 @@
-// Module ID: 12038
-// Function ID: 12039
+// Module ID: 12039
+// Function ID: 12040
 // Name: GuildRoomBackgroundPositions
 // Dependencies: [2]
 
-// Module 12038 (GuildRoomBackgroundPositions)
+// Module 12039 (GuildRoomBackgroundPositions)
 import size from "module_2" /* 2 */;
 
 const obj = { 0: null, 1: null };

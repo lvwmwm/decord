@@ -1,7 +1,7 @@
 // Module ID: 5200
 // Function ID: 5201
 // Name: EmojiUtilsPlatformed
-// Dependencies: [32, 5, 17, 5191, 5201, 1381, 12, 1416, 2029, 5202, 1497, 5241, 5243, 16011, 2]
+// Dependencies: [32, 5, 17, 5191, 5201, 1381, 12, 1416, 2029, 5202, 1497, 5241, 5243, 16012, 2]
 
 // Module 5200 (EmojiUtilsPlatformed)
 import _modDef12 from "module_12" /* 12 */;
@@ -15,7 +15,7 @@ import BurstReactionFirstSendActionSheet from "BurstReactionFirstSendActionSheet
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import module_5191 from "module_5191" /* 5191 */;
-import MemoizerUtils_mod from "MemoizerUtils" /* 16011 */;
+import MemoizerUtils_mod from "MemoizerUtils" /* 16012 */;
 import size from "module_2" /* 2 */;
 
 let closure_1, closure_2, unicodeVersion;
@@ -50,7 +50,7 @@ let LIGHT = function _getEmojiColors() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {

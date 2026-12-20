@@ -1,10 +1,10 @@
-// Module ID: 20972
-// Function ID: 20973
+// Module ID: 20973
+// Function ID: 20974
 // Name: ChannelSelectorActionSheet
-// Dependencies: [32, 19, 17, 5093, 7613, 5115, 5176, 5186, 1389, 1071, 21, 5244, 575, 5858, 17424, 5671, 6949, 6857, 1634, 504, 1113, 7653, 7652, 7421, 7627, 13839, 5809, 9200, 2125, 9203, 9208, 5762, 2]
+// Dependencies: [32, 19, 17, 5093, 7613, 5115, 5176, 5186, 1389, 1071, 21, 5244, 575, 5858, 17425, 5671, 6949, 6857, 1634, 504, 1113, 7653, 7652, 7421, 7627, 13840, 5809, 9200, 2125, 9203, 9208, 5762, 2]
 // Exports: default
 
-// Module 20972 (ChannelSelectorActionSheet)
+// Module 20973 (ChannelSelectorActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -41,7 +41,7 @@ function ChannelRow(channel) {
   const onChannelSelected = channel.onChannelSelected;
   ({ selected, guild, start, end } = channel);
   let str = onChannelSelected(5858)(channel);
-  let obj = channel(17424);
+  let obj = channel(17425);
   const items = [onChannelSelected, channel];
   const channelIconComponentOrDefault = obj.getChannelIconComponentOrDefault(channel, guild);
   const callback = react.useCallback(() => {
@@ -204,7 +204,7 @@ export default function ChannelSelectorActionSheet(guildId) {
         }
     };
     TableRow = tmp7(6857).TableRow;
-    obj9 = { IconComponent: tmp7(13839).PlusMediumIcon };
+    obj9 = { IconComponent: tmp7(13840).PlusMediumIcon };
     Icon = tmp7(6857).TableRow.Icon;
     intl3 = tmp7(1113).intl;
     tmp10Result = tmp10(tmp11, obj7);

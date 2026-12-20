@@ -1,14 +1,14 @@
-// Module ID: 18165
-// Function ID: 18166
+// Module ID: 18166
+// Function ID: 18167
 // Name: ConnectedGamesRouteSetting
-// Dependencies: [8486, 1071, 11884, 1113, 5956, 18146, 2]
+// Dependencies: [8486, 1071, 11884, 1113, 5956, 18147, 2]
 
-// Module 18165 (ConnectedGamesRouteSetting)
+// Module 18166 (ConnectedGamesRouteSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import FriendsIcon from "FriendsIcon" /* 5956 */;
 import SettingsConstants from "SettingsConstants" /* 8486 */;
-import ContentAndSocialScreen from "ContentAndSocialScreen" /* 18146 */;
+import ContentAndSocialScreen from "ContentAndSocialScreen" /* 18147 */;
 import SettingBuilders from "SettingBuilders" /* 11884 */;
 import size from "module_2" /* 2 */;
 

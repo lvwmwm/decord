@@ -1,10 +1,10 @@
-// Module ID: 20586
-// Function ID: 20587
+// Module ID: 20587
+// Function ID: 20588
 // Name: GuildSettingsModalLanding
-// Dependencies: [19, 5174, 5115, 5176, 1389, 18444, 9252, 1071, 21, 5621, 5244, 6857, 1113, 5975, 5181, 20587, 19817, 9254, 8875, 20589, 5967, 14944, 6948, 20590, 9528, 10965, 13558, 12137, 6814, 9235, 20591, 12143, 6652, 12551, 17794, 11222, 5753, 575, 1506, 504, 9251, 20593, 7749, 7773, 5952, 8253, 5761, 19850, 1416, 20594, 7410, 2]
+// Dependencies: [19, 5174, 5115, 5176, 1389, 18445, 9252, 1071, 21, 5621, 5244, 6857, 1113, 5975, 5181, 20588, 19818, 9254, 8875, 20590, 5967, 14945, 6948, 20591, 9528, 10965, 13559, 12138, 6814, 9235, 20592, 12144, 6652, 12552, 17795, 11222, 5753, 575, 1506, 504, 9251, 20594, 7749, 7773, 5952, 8253, 5761, 19851, 1416, 20595, 7410, 2]
 // Exports: default
 
-// Module 20586 (GuildSettingsModalLanding)
+// Module 20587 (GuildSettingsModalLanding)
 import intl8 from "intl" /* 1113 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5181 */;
@@ -17,19 +17,19 @@ import ShieldUserIcon from "ShieldUserIcon" /* 9235 */;
 import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9251 */;
 import ReactionIcon from "ReactionIcon" /* 9528 */;
 import StickerIcon from "StickerIcon" /* 10965 */;
-import StampIcon from "StampIcon" /* 12137 */;
-import RobotIcon from "RobotIcon" /* 12143 */;
-import HammerIcon from "HammerIcon" /* 12551 */;
-import SoundboardIcon from "SoundboardIcon" /* 13558 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14944 */;
-import SoundboardMobileCreationExperimentDefault from "SoundboardMobileCreationExperiment" /* 20590 */;
-import ModerationIcon from "ModerationIcon" /* 20591 */;
+import StampIcon from "StampIcon" /* 12138 */;
+import RobotIcon from "RobotIcon" /* 12144 */;
+import HammerIcon from "HammerIcon" /* 12552 */;
+import SoundboardIcon from "SoundboardIcon" /* 13559 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14945 */;
+import SoundboardMobileCreationExperimentDefault from "SoundboardMobileCreationExperiment" /* 20591 */;
+import ModerationIcon from "ModerationIcon" /* 20592 */;
 import react from "react" /* 19 */;
 import GuildChannelStore from "GuildChannelStore" /* 5174 */;
 import GuildStore from "GuildStore" /* 5115 */;
 import PermissionStore from "PermissionStore" /* 5176 */;
 import UserStore from "UserStore" /* 1389 */;
-import GuildSettingsModalChannelsStore from "GuildSettingsModalChannelsStore" /* 18444 */;
+import GuildSettingsModalChannelsStore from "GuildSettingsModalChannelsStore" /* 18445 */;
 import GuildSettingsStore from "GuildSettingsStore" /* 9252 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
@@ -109,7 +109,7 @@ function SettingsSection(guild) {
     };
     const TableRow2 = tmp2(6857).TableRow;
     intl2 = tmp2(1113).intl;
-    obj5 = { IconComponent: guild(20587).ChannelListIcon };
+    obj5 = { IconComponent: guild(20588).ChannelListIcon };
     Icon2 = tmp2(6857).TableRow.Icon;
     items.push(closure_15(TableRow2, obj4, "channels"));
   }
@@ -125,7 +125,7 @@ function SettingsSection(guild) {
     };
     const TableRow3 = tmp2(6857).TableRow;
     intl3 = tmp2(1113).intl;
-    obj7 = { IconComponent: guild(19817).PuzzlePieceIcon };
+    obj7 = { IconComponent: guild(19818).PuzzlePieceIcon };
     Icon3 = tmp2(6857).TableRow.Icon;
     items.push(closure_15(TableRow3, obj6, "integrations"));
   }
@@ -146,7 +146,7 @@ function SettingsSection(guild) {
     items.push(closure_15(TableRow4, obj8, "server-tag"));
   }
   if (isGuildAdmin) {
-    const tmp2Result2 = guild(20589);
+    const tmp2Result2 = guild(20590);
     isGuildAdmin = tmp2Result2.canSeeVanityUrlSettings(guild);
   }
   if (isGuildAdmin) {
@@ -468,7 +468,7 @@ function CommunitySection(pushScreen) {
     const t = pushScreen(1113).t;
     if (hasItem) {
       obj.label = string(t.nRtNqn);
-      const obj2 = { IconComponent: pushScreen(17794).TreehouseIcon };
+      const obj2 = { IconComponent: pushScreen(17795).TreehouseIcon };
       const Icon2 = tmp3(6857).TableRow.Icon;
       obj.icon = closure_15(Icon2, obj2);
       obj.onPress = function onPress() {
@@ -477,7 +477,7 @@ function CommunitySection(pushScreen) {
       tmp2Result = tmp2(TableRow, obj, "community-overview");
     } else {
       obj.label = string(t.ElKTeb);
-      const obj3 = { IconComponent: pushScreen(17794).TreehouseIcon };
+      const obj3 = { IconComponent: pushScreen(17795).TreehouseIcon };
       const Icon = tmp3(6857).TableRow.Icon;
       obj.icon = closure_15(Icon, obj3);
       obj.onPress = function onPress() {
@@ -586,7 +586,7 @@ function GuildSettingsModalLandingInner(guild) {
     }
   }, items2);
   ({ canManageGuild, isGuildAdmin, canManageRoles, canManageBans, canManageGuildExpressions, canManageChannels, canViewAuditLog, canManageWebhooks, canViewGuildAnalytics } = stateFromStoresObject);
-  const obj6 = guild(20593);
+  const obj6 = guild(20594);
   const tmp11 = obj6.useChannelsAllowedToUnlink(guild.id).length > 0;
   const obj7 = guild(7749);
   const canManageGuildRoleSubscriptions = obj7.useCanManageGuildRoleSubscriptions(guild);
@@ -632,7 +632,7 @@ function GuildSettingsModalLandingInner(guild) {
     text: guild.name,
     textAccessibilityRole: "header"
   };
-  items5[0] = closure_15(tmp3(19850), obj10);
+  items5[0] = closure_15(tmp3(19851), obj10);
   items5[1] = closure_15(SettingsSection, { guild, categories: stateFromStores, isGuildAdmin, canManageGuild, canManageChannels, canUnlinkChannelLobbies: tmp11, canManageWebhooks, pushScreen: callback });
   const obj11 = { guildId: guild.id, canManageGuildExpressions, canConfigureOfficialMessages: result, pushScreen: callback };
   items5[2] = closure_15(ExpressionSection, obj11);
@@ -643,7 +643,7 @@ function GuildSettingsModalLandingInner(guild) {
   const tmp16 = closure_17;
   if (tmp17Result) {
     const obj12 = { guild, pushScreen: callback };
-    tmp17Result = tmp17(tmp3(20594), obj12);
+    tmp17Result = tmp17(tmp3(20595), obj12);
   }
   const obj13 = { children: items6 };
   items5[6] = tmp17Result;

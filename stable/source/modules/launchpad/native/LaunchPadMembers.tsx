@@ -1,9 +1,9 @@
-// Module ID: 20044
-// Function ID: 20045
+// Module ID: 20045
+// Function ID: 20046
 // Name: LaunchPadMembers
-// Dependencies: [19, 17, 5093, 5147, 21, 5244, 563, 13195, 19674, 12165, 5762, 1113, 2]
+// Dependencies: [19, 17, 5093, 5147, 21, 5244, 563, 13196, 19675, 12166, 5762, 1113, 2]
 
-// Module 20044 (LaunchPadMembers)
+// Module 20045 (LaunchPadMembers)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
@@ -45,7 +45,7 @@ const memoResult = react.memo(function LaunchPadMembers() {
         }
       }
     }
-    return { channelId: "code", type: "BRAINTREE_POPUP_BRIDGE_CALLBACK" };
+    return { channelId: "code", type: 14228144925613914000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 };
   });
   if ("private" === stateFromStoresObject.type) {
     tmp8 = <View style={tmp.wrapper}>{null}</View>;

@@ -1,17 +1,17 @@
-// Module ID: 19631
-// Function ID: 19632
+// Module ID: 19632
+// Function ID: 19633
 // Name: GuildTextChannelRow
-// Dependencies: [19, 9111, 21, 11, 19619, 13336, 19622, 2]
+// Dependencies: [19, 9111, 21, 11, 19620, 13337, 19623, 2]
 
-// Module 19631 (GuildTextChannelRow)
+// Module 19632 (GuildTextChannelRow)
 import Fragment from "Fragment" /* 21 */;
 import SearchConstants from "SearchConstants" /* 9111 */;
-import guild_channels_ChannelSubtitle from "guild_channels/ChannelSubtitle" /* 19619 */;
+import guild_channels_ChannelSubtitle from "guild_channels/ChannelSubtitle" /* 19620 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const SearchUtils = tmp(13336);
+const SearchUtils = tmp(13337);
 let closure_4 = SearchConstants.CHANNEL_LIST_SEARCH_LAYOUT;
 const jsx = Fragment.jsx;
 const memoResult = react.memo(function GuildTextChannelRow(channel) {

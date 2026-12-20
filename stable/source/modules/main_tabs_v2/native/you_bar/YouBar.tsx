@@ -1,9 +1,9 @@
-// Module ID: 18745
-// Function ID: 18746
+// Module ID: 18746
+// Function ID: 18747
 // Name: YouBar
-// Dependencies: [5, 19, 17, 5268, 18746, 5276, 1389, 17244, 1071, 5090, 21, 5244, 575, 17235, 11718, 11714, 11727, 11913, 17243, 17248, 1659, 5773, 8996, 9004, 9728, 18747, 16779, 504, 10655, 18756, 5416, 5673, 1257, 12, 18757, 2125, 5415, 12245, 9012, 5076, 1113, 8274, 11721, 7024, 1712, 1188, 18771, 18772, 18773, 18778, 18780, 18782, 13452, 5304, 18783, 18784, 2]
+// Dependencies: [5, 19, 17, 5268, 18747, 5276, 1389, 17245, 1071, 5090, 21, 5244, 575, 17236, 11718, 11714, 11727, 11913, 17244, 17249, 1659, 5773, 8996, 9004, 9728, 18748, 16780, 504, 10655, 18757, 5416, 5673, 1257, 12, 18758, 2125, 5415, 12246, 9012, 5076, 1113, 8274, 11721, 7024, 1712, 1188, 18772, 18773, 18774, 18779, 18781, 18783, 13453, 5304, 18784, 18785, 2]
 
-// Module 18745 (YouBar)
+// Module 18746 (YouBar)
 import _mod12 from "module_12" /* 12 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -17,17 +17,17 @@ import HapticUtils from "HapticUtils" /* 5673 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
 import openUserSettings from "openUserSettings" /* 8274 */;
 import transitionToGuild from "transitionToGuild" /* 9012 */;
-import getNavigatorCurrentRouteDefault from "getNavigatorCurrentRoute" /* 12245 */;
-import SurveyInviteStore from "SurveyInviteStore" /* 18746 */;
-import YouBarFloatingShadeDefault from "YouBarFloatingShade" /* 18783 */;
-import ConnectionBannerDefault from "ConnectionBanner" /* 18784 */;
+import getNavigatorCurrentRouteDefault from "getNavigatorCurrentRoute" /* 12246 */;
+import SurveyInviteStore from "SurveyInviteStore" /* 18747 */;
+import YouBarFloatingShadeDefault from "YouBarFloatingShade" /* 18784 */;
+import ConnectionBannerDefault from "ConnectionBanner" /* 18785 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5268 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
 import UserStore from "UserStore" /* 1389 */;
-import YouBarConstants from "YouBarConstants" /* 17244 */;
+import YouBarConstants from "YouBarConstants" /* 17245 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
@@ -285,7 +285,7 @@ let closure_27 = react.memo(function YouBar() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -321,7 +321,7 @@ let closure_27 = react.memo(function YouBar() {
           const result1 = tmp.showYouAccountActionSheet();
           const result2 = closure_129_2.set(false);
           c3 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp9) {
         c3 = 3;

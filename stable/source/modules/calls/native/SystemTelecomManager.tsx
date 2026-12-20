@@ -1,9 +1,9 @@
-// Module ID: 16381
-// Function ID: 16382
+// Module ID: 16382
+// Function ID: 16383
 // Name: SystemTelecomManager
-// Dependencies: [5, 32, 17, 5816, 5097, 502, 5093, 2137, 5449, 5186, 5147, 1389, 5445, 5450, 1071, 5451, 3, 16382, 572, 16383, 1258, 5621, 7694, 6074, 11, 8019, 5602, 11078, 1271, 16384, 5858, 8017, 1381, 2127, 2]
+// Dependencies: [5, 32, 17, 5816, 5097, 502, 5093, 2137, 5449, 5186, 5147, 1389, 5445, 5450, 1071, 5451, 3, 16383, 572, 16384, 1258, 5621, 7694, 6074, 11, 8019, 5602, 11078, 1271, 16385, 5858, 8017, 1381, 2127, 2]
 
-// Module 16381 (SystemTelecomManager)
+// Module 16382 (SystemTelecomManager)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
@@ -20,8 +20,8 @@ import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8017 */;
 import CallActionCreatorsDefault from "CallActionCreators" /* 8019 */;
 import RequestGatewaySocketAll from "RequestGatewaySocket" /* 11078 */;
-import SystemTelecomPlatform from "SystemTelecomPlatform" /* 16383 */;
-import SystemTelecomUtils from "SystemTelecomUtils" /* 16384 */;
+import SystemTelecomPlatform from "SystemTelecomPlatform" /* 16384 */;
+import SystemTelecomUtils from "SystemTelecomUtils" /* 16385 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5816 */;
@@ -36,7 +36,7 @@ import VoiceStateStore from "VoiceStateStore" /* 5445 */;
 import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5450 */;
 import Constants_mod from "Constants" /* 1071 */;
 import Constants_mod2 from "Constants" /* 5451 */;
-import react_native2 from "react-native" /* 16382 */;
+import react_native2 from "react-native" /* 16383 */;
 import LifecycleManager from "LifecycleManager" /* 2127 */;
 import size from "module_2" /* 2 */;
 
@@ -578,7 +578,7 @@ class SystemTelecomManager {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -641,7 +641,7 @@ class SystemTelecomManager {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         } catch (tmp26) {
           if (0 === c3) {
             c5 = 3;

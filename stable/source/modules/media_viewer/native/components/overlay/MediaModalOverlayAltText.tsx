@@ -1,9 +1,9 @@
-// Module ID: 14791
-// Function ID: 14792
+// Module ID: 14792
+// Function ID: 14793
 // Name: MediaModalOverlayAltText
 // Dependencies: [19, 21, 5244, 575, 1634, 5068, 6866, 11932, 5762, 1113, 2]
 
-// Module 14791 (MediaModalOverlayAltText)
+// Module 14792 (MediaModalOverlayAltText)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;

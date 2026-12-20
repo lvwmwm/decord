@@ -1,10 +1,10 @@
-// Module ID: 12208
-// Function ID: 12209
+// Module ID: 12209
+// Function ID: 12210
 // Name: useGameOrganizationGame
 // Dependencies: [11842, 504, 2]
 // Exports: default
 
-// Module 12208 (useGameOrganizationGame)
+// Module 12209 (useGameOrganizationGame)
 import GameOrganizationGameStore from "GameOrganizationGameStore" /* 11842 */;
 import size from "module_2" /* 2 */;
 

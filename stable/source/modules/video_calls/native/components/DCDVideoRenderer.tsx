@@ -1,10 +1,10 @@
-// Module ID: 14300
-// Function ID: 14301
+// Module ID: 14301
+// Function ID: 14302
 // Name: DCDVideoRenderer
-// Dependencies: [5751, 14301, 2]
+// Dependencies: [5751, 14302, 2]
 
-// Module 14300 (DCDVideoRenderer)
-import VideoRendererNativeComponentDefault from "VideoRendererNativeComponent" /* 14301 */;
+// Module 14301 (DCDVideoRenderer)
+import VideoRendererNativeComponentDefault from "VideoRendererNativeComponent" /* 14302 */;
 import requireNativeComponentOrDefault from "requireNativeComponentOrDefault" /* 5751 */;
 import size from "module_2" /* 2 */;
 

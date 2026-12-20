@@ -1,10 +1,10 @@
-// Module ID: 14645
-// Function ID: 14646
+// Module ID: 14646
+// Function ID: 14647
 // Name: confirmConjureYouBarPin
-// Dependencies: [19, 21, 5688, 1113, 4381, 572, 5953, 10899, 14646, 5684, 2]
+// Dependencies: [19, 21, 5688, 1113, 4381, 572, 5953, 10899, 14647, 5684, 2]
 // Exports: default
 
-// Module 14645 (confirmConjureYouBarPin)
+// Module 14646 (confirmConjureYouBarPin)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl5 from "intl" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
@@ -66,7 +66,7 @@ function ConjureYouBarPinAlert(pin) {
       if (tmp2) {
         PinUprightSlashIcon = tmp5(10899).PinIcon;
       } else {
-        PinUprightSlashIcon = tmp5(14646).PinUprightSlashIcon;
+        PinUprightSlashIcon = tmp5(14647).PinUprightSlashIcon;
       }
       open("CONJURE_YOU_BAR_PIN", obj3);
     }

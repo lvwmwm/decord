@@ -1,14 +1,14 @@
-// Module ID: 14403
-// Function ID: 14404
+// Module ID: 14404
+// Function ID: 14405
 // Name: useGlobalStatusIndicatorState
-// Dependencies: [5093, 5449, 14404, 1071, 9949, 14405, 504, 11649, 14401, 5415, 9129, 11650, 14406, 2]
+// Dependencies: [5093, 5449, 14405, 1071, 9949, 14406, 504, 11649, 14402, 5415, 9129, 11650, 14407, 2]
 // Exports: useGlobalStatusIndicatorState
 
-// Module 14403 (useGlobalStatusIndicatorState)
+// Module 14404 (useGlobalStatusIndicatorState)
 import Constants from "Constants" /* 1071 */;
 import useIsInvitedToSpeakDefault from "useIsInvitedToSpeak" /* 11649 */;
-import ConnectivityConstants from "ConnectivityConstants" /* 14404 */;
-import useVoiceStateForRemoteSessionDefault from "useVoiceStateForRemoteSession" /* 14405 */;
+import ConnectivityConstants from "ConnectivityConstants" /* 14405 */;
+import useVoiceStateForRemoteSessionDefault from "useVoiceStateForRemoteSession" /* 14406 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
 import size from "module_2" /* 2 */;
@@ -16,7 +16,7 @@ import size from "module_2" /* 2 */;
 let importDefault;
 
 let tmp4;
-const useMyCurrentStageChannelDefault = tmp4(14406);
+const useMyCurrentStageChannelDefault = tmp4(14407);
 const RTC_PANEL_HEIGHT = ConnectivityConstants.RTC_PANEL_HEIGHT;
 const EMPTY_STRING_SNOWFLAKE_ID = Constants.EMPTY_STRING_SNOWFLAKE_ID;
 const result = size.fileFinishedImporting("modules/connectivity/native/useGlobalStatusIndicatorState.tsx");
@@ -50,7 +50,7 @@ export function useGlobalStatusIndicatorState(flag) {
     }
     return isGuildStageVoiceResult;
   }, items2);
-  const obj4 = stateFromStores(14401);
+  const obj4 = stateFromStores(14402);
   let num = obj4.useGetStageRTCPanelHeight(stateFromStores);
   stateFromStores(5415);
   let tmp12 = null != tmp5;

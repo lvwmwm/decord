@@ -1,9 +1,9 @@
-// Module ID: 18061
-// Function ID: 18062
+// Module ID: 18062
+// Function ID: 18063
 // Name: DesignSystemAILoaderSetting
-// Dependencies: [8486, 1071, 11884, 18062, 2]
+// Dependencies: [8486, 1071, 11884, 18063, 2]
 
-// Module 18061 (DesignSystemAILoaderSetting)
+// Module 18062 (DesignSystemAILoaderSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 8486 */;
 import SettingBuilders from "SettingBuilders" /* 11884 */;

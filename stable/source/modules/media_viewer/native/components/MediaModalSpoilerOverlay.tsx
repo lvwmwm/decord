@@ -1,15 +1,15 @@
-// Module ID: 14809
-// Function ID: 14810
+// Module ID: 14810
+// Function ID: 14811
 // Name: MediaModalSpoilerOverlay
-// Dependencies: [32, 19, 17, 21, 5244, 575, 1381, 5753, 14786, 1659, 5748, 6806, 5762, 1113, 2]
+// Dependencies: [32, 19, 17, 21, 5244, 575, 1381, 5753, 14787, 1659, 5748, 6806, 5762, 1113, 2]
 
-// Module 14809 (MediaModalSpoilerOverlay)
+// Module 14810 (MediaModalSpoilerOverlay)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import VisualEffectViewDefault from "VisualEffectView" /* 5748 */;
 import useToken from "useToken" /* 5753 */;
 import ImageWarningIcon from "ImageWarningIcon" /* 6806 */;
-import useMediaItemSpoilerState from "useMediaItemSpoilerState" /* 14786 */;
+import useMediaItemSpoilerState from "useMediaItemSpoilerState" /* 14787 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

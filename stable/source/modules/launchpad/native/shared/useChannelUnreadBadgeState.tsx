@@ -1,10 +1,10 @@
-// Module ID: 18722
-// Function ID: 18723
+// Module ID: 18723
+// Function ID: 18724
 // Name: useChannelUnreadBadgeState
 // Dependencies: [9800, 5432, 6100, 504, 9098, 2]
 // Exports: useBaseChannelUnreadBadgeState, useChannelUnreadBadgeState
 
-// Module 18722 (useChannelUnreadBadgeState)
+// Module 18723 (useChannelUnreadBadgeState)
 import NewChannelsStore from "NewChannelsStore" /* 9800 */;
 import ReadStateStore from "ReadStateStore" /* 5432 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;

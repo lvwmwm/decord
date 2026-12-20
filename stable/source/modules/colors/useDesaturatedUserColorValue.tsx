@@ -1,10 +1,10 @@
-// Module ID: 16627
-// Function ID: 16628
+// Module ID: 16628
+// Function ID: 16629
 // Name: useDesaturatedUserColorValue
 // Dependencies: [19, 5245, 504, 8362, 1089, 2]
 // Exports: default
 
-// Module 16627 (useDesaturatedUserColorValue)
+// Module 16628 (useDesaturatedUserColorValue)
 import react from "react" /* 19 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import _modDef8362 from "module_8362" /* 8362 */;

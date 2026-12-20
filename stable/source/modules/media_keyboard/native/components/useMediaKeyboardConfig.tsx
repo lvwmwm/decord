@@ -1,13 +1,13 @@
-// Module ID: 19268
-// Function ID: 19269
+// Module ID: 19269
+// Function ID: 19270
 // Name: useMediaKeyboardConfig
-// Dependencies: [19, 1630, 1071, 8455, 13230, 7775, 12299, 11495, 2123, 2]
+// Dependencies: [19, 1630, 1071, 8455, 13231, 7775, 12300, 11495, 2123, 2]
 // Exports: default
 
-// Module 19268 (useMediaKeyboardConfig)
+// Module 19269 (useMediaKeyboardConfig)
 import MediaKeyboardConstants from "MediaKeyboardConstants" /* 1630 */;
 import Server from "Server" /* 2123 */;
-import useUploadDisabledDefault from "useUploadDisabled" /* 13230 */;
+import useUploadDisabledDefault from "useUploadDisabled" /* 13231 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -47,7 +47,7 @@ export default function useMediaKeyboardConfig(arg0) {
   if (canStartThread) {
     canStartThread = !tmp;
   }
-  const tmp2Result3 = context(12299);
+  const tmp2Result3 = context(12300);
   const tmp8 = tmp2Result3.useIsAppLauncherEnabled(channel.id) && !tmp;
   MediaKeyboardTarget = tmp8;
   const tmp2Result4 = context(11495);

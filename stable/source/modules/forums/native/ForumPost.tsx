@@ -1,14 +1,14 @@
-// Module ID: 12464
-// Function ID: 12465
+// Module ID: 12465
+// Function ID: 12466
 // Name: ForumPost
-// Dependencies: [19, 5093, 5186, 12465, 21, 12466, 12470, 12481, 504, 38, 11600, 9120, 12487, 12488, 9007, 12496, 5103, 2]
+// Dependencies: [19, 5093, 5186, 12466, 21, 12467, 12471, 12482, 504, 38, 11600, 9120, 12488, 12489, 9007, 12497, 5103, 2]
 // Exports: ForumPostListDisabled
 
-// Module 12464 (ForumPost)
-import ForumChannelStore from "ForumChannelStore" /* 12465 */;
-import ForumPostGridHeaderDefault from "ForumPostGridHeader" /* 12466 */;
-import ForumPostGridBodyDefault from "ForumPostGridBody" /* 12470 */;
-import ForumPostGridFooterDefault from "ForumPostGridFooter" /* 12481 */;
+// Module 12465 (ForumPost)
+import ForumChannelStore from "ForumChannelStore" /* 12466 */;
+import ForumPostGridHeaderDefault from "ForumPostGridHeader" /* 12467 */;
+import ForumPostGridBodyDefault from "ForumPostGridBody" /* 12471 */;
+import ForumPostGridFooterDefault from "ForumPostGridFooter" /* 12482 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import RelationshipStore from "RelationshipStore" /* 5186 */;
@@ -158,8 +158,8 @@ export function ForumPostListDisabled(threadId) {
   const tmp = threadId;
   const tmp4 = stateFromStores;
   if (loaded) {
-    const obj4 = { style, children: closure_6(tmp4(12488), obj5) };
-    const ForumPostDisabledContainer = tmp(12487).ForumPostDisabledContainer;
+    const obj4 = { style, children: closure_6(tmp4(12489), obj5) };
+    const ForumPostDisabledContainer = tmp(12488).ForumPostDisabledContainer;
     obj5 = { thread: stateFromStores, parentChannel: stateFromStores1, firstMessage, messageContent: tmp10, media: localDeviceMedia, hasUnreads: true, isNew: false, firstMessageLoaded: loaded, isLocalDeviceMedia: true };
     tmp5 = closure_6(ForumPostDisabledContainer, obj4);
   }

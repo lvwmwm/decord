@@ -1,10 +1,10 @@
-// Module ID: 14894
-// Function ID: 14895
+// Module ID: 14895
+// Function ID: 14896
 // Name: CollectiblesEditUserProfileListItems
-// Dependencies: [19, 17, 1389, 1073, 21, 5244, 575, 6866, 5673, 5674, 1188, 14895, 5762, 1113, 7667, 8351, 5671, 14896, 8764, 504, 2180, 8730, 8364, 2]
+// Dependencies: [19, 17, 1389, 1073, 21, 5244, 575, 6866, 5673, 5674, 1188, 14896, 5762, 1113, 7667, 8351, 5671, 14897, 8764, 504, 2180, 8730, 8364, 2]
 // Exports: EditCollectiblesListItemNone, EditCollectiblesListItemProduct, EditCollectiblesListItemShop
 
-// Module 14894 (CollectiblesEditUserProfileListItems)
+// Module 14895 (CollectiblesEditUserProfileListItems)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -20,7 +20,7 @@ import Pressables from "Pressables" /* 6866 */;
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8351 */;
 import CollectiblesUtils from "CollectiblesUtils" /* 8364 */;
 import useCollectiblesDataDefault from "useCollectiblesData" /* 8730 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14895 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14896 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
@@ -139,7 +139,7 @@ export function EditCollectiblesListItemShop(analyticsSource) {
     children: items1
   };
   const merged1 = Object.assign(merged);
-  let obj2 = { source: analyticsLocations(14896), size: analyticsSource(1188).IconSizes.LARGE };
+  let obj2 = { source: analyticsLocations(14897), size: analyticsSource(1188).IconSizes.LARGE };
   const Icon = analyticsSource(1188).Icon;
   items1 = [closure_7(Icon, obj2), , ];
   let obj3 = { variant: "body-sm/medium", color: "mobile-text-heading-primary", style: tmp2.optionCellText, children: intl.string(analyticsSource(1113).t.pWG4ze) };

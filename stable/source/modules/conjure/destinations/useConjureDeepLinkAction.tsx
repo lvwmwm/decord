@@ -1,10 +1,10 @@
-// Module ID: 19159
-// Function ID: 19160
+// Module ID: 19160
+// Function ID: 19161
 // Name: useConjureDeepLinkAction
-// Dependencies: [19, 5093, 5115, 5176, 5423, 7827, 1071, 10869, 504, 10831, 7851, 19160, 1113, 4381, 19161, 2]
+// Dependencies: [19, 5093, 5115, 5176, 5423, 7827, 1071, 10869, 504, 10831, 7851, 19161, 1113, 4381, 19162, 2]
 // Exports: default
 
-// Module 19159 (useConjureDeepLinkAction)
+// Module 19160 (useConjureDeepLinkAction)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
@@ -12,7 +12,7 @@ import ConjureProjectStore2 from "ConjureProjectStore" /* 5423 */;
 import conjureAppInServer from "conjureAppInServer" /* 7851 */;
 import openConjureDestination from "openConjureDestination" /* 10831 */;
 import useConjurePublishAction from "useConjurePublishAction" /* 10869 */;
-import conjurePinnableProject from "conjurePinnableProject" /* 19160 */;
+import conjurePinnableProject from "conjurePinnableProject" /* 19161 */;
 import react_mod from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import GuildStore from "GuildStore" /* 5115 */;

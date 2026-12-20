@@ -1,10 +1,10 @@
-// Module ID: 17908
-// Function ID: 17909
+// Module ID: 17909
+// Function ID: 17910
 // Name: SimpleRequestOTPActionSheet
-// Dependencies: [5, 32, 19, 17, 1389, 6629, 1071, 1391, 21, 3, 1634, 10481, 504, 11861, 8351, 2114, 10133, 13957, 5671, 5670, 8364, 5761, 5762, 6859, 5776, 10580, 1271, 10292, 7653, 10573, 2]
+// Dependencies: [5, 32, 19, 17, 1389, 6629, 1071, 1391, 21, 3, 1634, 10481, 504, 11861, 8351, 2114, 10133, 13958, 5671, 5670, 8364, 5761, 5762, 6859, 5776, 10580, 1271, 10292, 7653, 10573, 2]
 // Exports: default
 
-// Module 17908 (SimpleRequestOTPActionSheet)
+// Module 17909 (SimpleRequestOTPActionSheet)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
@@ -41,7 +41,7 @@ function GiftPurchaseSKUView(selectedSkuId) {
   let obj7;
   let tmp16;
   let tmp17;
-  const f115294 = () => {
+  const f115304 = () => {
     let items;
     if (null == c5) {
       items = ["Loading...", "Loading..."];
@@ -190,7 +190,7 @@ function GiftPurchaseSKUView(selectedSkuId) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: "+95" };
           }
         } else {
           let c3;
@@ -244,7 +244,7 @@ function GiftPurchaseSKUView(selectedSkuId) {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: "+95" };
           } catch (tmp30) {
             if (0 === c3) {
               c5 = 3;
@@ -279,10 +279,10 @@ function GiftPurchaseSKUView(selectedSkuId) {
     giftParams: obj7
   };
   obj7 = { isGift: true, options: { recipient_id: giftRecipientId, custom_message: giftMessage, gift_style: giftStyle } };
-  closure_8 = tmp(13957)(obj6);
+  closure_8 = tmp(13958)(obj6);
   const items5 = [product];
-  [tmp16, tmp17] = tmp3(obj.useMemo(f115294, items5), 2);
-  tmp3(obj.useMemo(f115294, items5), 2);
+  [tmp16, tmp17] = tmp3(obj.useMemo(f115304, items5), 2);
+  tmp3(obj.useMemo(f115304, items5), 2);
   if (!isFetching) {
     isFetching = first;
   }

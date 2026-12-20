@@ -1,16 +1,16 @@
 // Module ID: 8323
 // Function ID: 8324
 // Name: ReportModals
-// Dependencies: [5, 5098, 5187, 1408, 1071, 8324, 8325, 8326, 8329, 5107, 5621, 2]
+// Dependencies: [5, 5098, 5187, 1408, 8324, 1071, 8325, 8326, 8329, 5107, 5621, 2]
 // Exports: showReportModalForApp, showReportModalForFirstDM, showReportModalForGuild, showReportModalForGuildDirectoryEntry, showReportModalForGuildScheduledEvent, showReportModalForInappropriateConversationSafetyAlert, showReportModalForMessage, showReportModalForStageChannel, showReportModalForUser, showReportModalForVoiceCall, showReportModalForWidget, showReportToModMessageModal, showStaffTestReportModalForGuild, showStaffTestReportModalForMessage, showStaffTestReportModalForUser, showUnauthenticatedReportModalForGuild, showUnauthenticatedReportModalForMessage, showUnauthenticatedReportModalForTida, showUnauthenticatedReportModalForUser, submitHamReportForFirstDM, submitReportForInappropriateConversationSafetyAlert
 
 // Module 8323 (ReportModals)
 import Constants from "Constants" /* 1071 */;
 import GuildRecordUtils from "GuildRecordUtils" /* 5107 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5621 */;
-import MenuTypes from "MenuTypes" /* 8324 */;
-import showReportModal2 from "showReportModal" /* 8325 */;
-import VoiceCallReportSession from "VoiceCallReportSession" /* 8326 */;
+import VoiceCallReportStore2 from "VoiceCallReportStore" /* 8324 */;
+import MenuTypes from "MenuTypes" /* 8325 */;
+import showReportModal2 from "showReportModal" /* 8326 */;
 import in_app_reports_ReportUtils from "in_app_reports/ReportUtils" /* 8329 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import StageInstanceStore from "StageInstanceStore" /* 5098 */;
@@ -18,6 +18,7 @@ import MessageRecord from "MessageRecord" /* 5187 */;
 import UserRecord from "UserRecord" /* 1408 */;
 import size from "module_2" /* 2 */;
 
+const VoiceCallReportStore = VoiceCallReportStore2;
 let closure_3, record;
 
 let obj = function _submitHamReportForFirstDM() {
@@ -36,7 +37,7 @@ let obj = function _submitHamReportForFirstDM() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -77,7 +78,7 @@ let obj = function _submitHamReportForFirstDM() {
               c4 = 0;
             }
             c5 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp7) {
           if (0 === c4) {
@@ -109,7 +110,7 @@ obj = function _submitReportForInappropriateConversationSafetyAlert() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -154,7 +155,7 @@ obj = function _submitReportForInappropriateConversationSafetyAlert() {
               c5 = 0;
             }
             c6 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp9) {
           if (0 === c5) {
@@ -169,6 +170,7 @@ obj = function _submitReportForInappropriateConversationSafetyAlert() {
   });
   return obj(...arguments);
 };
+let closure_8 = VoiceCallReportStore2.getVoiceCallMediaSessionId;
 const AnalyticEvents = Constants.AnalyticEvents;
 let result = size.fileFinishedImporting("modules/in_app_reports/ReportModals.tsx");
 
@@ -243,27 +245,22 @@ export function showStaffTestReportModalForGuild(guild_id, arg1, onSubmit) {
   obj3.showReportModal(obj4, { variant: "staff" }, obj5);
 }
 export function showReportModalForVoiceCall(id, location) {
-  obj = VoiceCallReportSession;
-  const voiceCallReportSession = obj.getVoiceCallReportSession(id.id);
-  let reportId;
-  if (voiceCallReportSession != null) {
-    reportId = voiceCallReportSession.reportId;
-  }
-  if (null == reportId) {
-    const obj3 = { channel_id: null, guild_id: null };
-    ({ id: obj2.channel_id, guild_id: obj2.guild_id } = id);
-    const VOICE_CALL = tmp(8324).ReportNames.VOICE_CALL;
-    const obj4 = { report_type: VOICE_CALL, location };
+  const tmp = closure_8(id.id);
+  if (null == VoiceCallReportStore.getReportId(tmp)) {
+    const obj2 = { channel_id: null, guild_id: null, media_session_id: tmp };
+    ({ id: obj4.channel_id, guild_id: obj4.guild_id } = id);
+    const VOICE_CALL = MenuTypes.ReportNames.VOICE_CALL;
+    const obj3 = { report_type: VOICE_CALL, location };
     const trackWithMetadata = AppAnalyticsUtilsDefault.trackWithMetadata;
     const IAR_MODAL_OPEN = AnalyticEvents.IAR_MODAL_OPEN;
     AppAnalyticsUtilsDefault;
-    const merged = Object.assign(obj3);
-    trackWithMetadata(IAR_MODAL_OPEN, obj4);
+    const merged = Object.assign(obj2);
+    trackWithMetadata(IAR_MODAL_OPEN, obj3);
   }
-  const tmpResult = showReportModal2;
-  const obj5 = { name: MenuTypes.ReportNames.VOICE_CALL, record: id };
-  const obj6 = { isEligibleForFeedback: false, location };
-  tmpResult.showReportModal(obj5, {}, obj6);
+  obj = showReportModal2;
+  const obj5 = { name: MenuTypes.ReportNames.VOICE_CALL, record: id, location };
+  const obj9 = { isEligibleForFeedback: false, location };
+  obj.showReportModal(obj5, {}, obj9);
 }
 export function showReportModalForStageChannel(channel, onSubmit) {
   const stageInstanceByChannel = StageInstanceStore.getStageInstanceByChannel(channel.id);
@@ -396,7 +393,7 @@ export function showUnauthenticatedReportModalForMessage(emailToken, onClose) {
   const IAR_MODAL_OPEN = AnalyticEvents.IAR_MODAL_OPEN;
   obj = { report_type: MESSAGE, location: "t" };
   AppAnalyticsUtilsDefault;
-  const merged = Object.assign({ message_id: "t", channel_id: "formatToPlainString" });
+  const merged = Object.assign({ message_id: "tag", channel_id: "code" });
   trackWithMetadata(IAR_MODAL_OPEN, obj);
   const obj2 = showReportModal2;
   const obj3 = { name: MenuTypes.UnauthenticatedReportNames.MESSAGE, record: tmp };

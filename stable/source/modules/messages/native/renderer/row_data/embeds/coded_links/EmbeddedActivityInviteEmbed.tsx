@@ -1,10 +1,10 @@
-// Module ID: 14940
-// Function ID: 14941
+// Module ID: 14941
+// Function ID: 14942
 // Name: EmbeddedActivityInviteEmbed
-// Dependencies: [32, 17, 5092, 7800, 2171, 502, 5093, 5860, 5186, 1389, 12961, 5874, 572, 7799, 8446, 6755, 1113, 5858, 14941, 2]
+// Dependencies: [32, 17, 5092, 7800, 2171, 502, 5093, 5860, 5186, 1389, 12962, 5874, 572, 7799, 8446, 6755, 1113, 5858, 14942, 2]
 // Exports: createEmbeddedActivityInviteEmbed
 
-// Module 14940 (EmbeddedActivityInviteEmbed)
+// Module 14941 (EmbeddedActivityInviteEmbed)
 import react_native from "react-native" /* 17 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl6 from "intl" /* 1113 */;
@@ -14,8 +14,8 @@ import utils_ChannelUtils from "utils/ChannelUtils" /* 6755 */;
 import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7799 */;
 import ApplicationAssetsStore2 from "ApplicationAssetsStore" /* 7800 */;
 import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8446 */;
-import CodedLinksConstants from "CodedLinksConstants" /* 12961 */;
-import useEmbeddedActivityParticipantAvatarUris from "useEmbeddedActivityParticipantAvatarUris" /* 14941 */;
+import CodedLinksConstants from "CodedLinksConstants" /* 12962 */;
+import useEmbeddedActivityParticipantAvatarUris from "useEmbeddedActivityParticipantAvatarUris" /* 14942 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;

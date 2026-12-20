@@ -1,10 +1,10 @@
-// Module ID: 14867
-// Function ID: 14868
+// Module ID: 14868
+// Function ID: 14869
 // Name: ProductDetailsActionSheetPurchaseSection
-// Dependencies: [32, 19, 17, 8368, 1073, 1071, 10440, 1391, 21, 5244, 575, 8106, 12616, 5671, 13950, 1113, 9555, 9573, 8872, 5782, 1506, 7667, 5809, 14868, 2125, 8351, 14875, 1074, 14876, 10430, 8769, 5762, 5777, 2118, 8735, 504, 14838, 2180, 8364, 8363, 9556, 10132, 8731, 14878, 9554, 10439, 14879, 14880, 1634, 5776, 14881, 1244, 1381, 5999, 5670, 2]
+// Dependencies: [32, 19, 17, 8368, 1073, 1071, 10440, 1391, 21, 5244, 575, 8106, 12617, 5671, 13951, 1113, 9555, 9573, 8872, 5782, 1506, 7667, 5809, 14869, 2125, 8351, 14876, 1074, 14877, 10430, 8769, 5762, 5777, 2118, 8735, 504, 14839, 2180, 8364, 8363, 9556, 10132, 8731, 14879, 9554, 10439, 14880, 14881, 1634, 5776, 14882, 1244, 1381, 5999, 5670, 2]
 // Exports: default
 
-// Module 14867 (ProductDetailsActionSheetPurchaseSection)
+// Module 14868 (ProductDetailsActionSheetPurchaseSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1113 */;
@@ -22,7 +22,7 @@ import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7667 */;
 import OrbsIcon from "OrbsIcon" /* 8769 */;
 import ProductPurchaseSuccessActionCreatorsDefault from "ProductPurchaseSuccessActionCreators" /* 10430 */;
 import MainTabsConstants from "MainTabsConstants" /* 10440 */;
-import openGiftModal from "openGiftModal" /* 13950 */;
+import openGiftModal from "openGiftModal" /* 13951 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8368 */;
@@ -197,7 +197,7 @@ function VCButton(balance) {
         }
       }
     };
-    obj2.pushLazy(asyncRequire(14868, dependencyMap.paths), obj3, ORB_CHECKOUT_MODAL);
+    obj2.pushLazy(asyncRequire(14869, dependencyMap.paths), obj3, ORB_CHECKOUT_MODAL);
   }, items);
   if (null == price) {
     return null;
