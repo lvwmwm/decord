@@ -1,10 +1,10 @@
-// Module ID: 12291
-// Function ID: 12292
+// Module ID: 12292
+// Function ID: 12293
 // Name: confirmActivityLaunchChecks
-// Dependencies: [5, 5093, 5092, 1071, 12288, 12292, 572, 5915, 5165, 12293, 9917, 12294, 7906, 12296, 2]
+// Dependencies: [5, 5093, 5092, 1071, 12289, 12293, 572, 5915, 5165, 12294, 9917, 12295, 7906, 12297, 2]
 // Exports: confirmActivityLaunchChecks
 
-// Module 12291 (confirmActivityLaunchChecks)
+// Module 12292 (confirmActivityLaunchChecks)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
@@ -35,7 +35,7 @@ let obj = function _getOrFetchApplicationForLaunch() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -96,7 +96,7 @@ let obj = function _getOrFetchApplicationForLaunch() {
             aPIError = new closure_132_0(closure_132_2[7]).APIError(closure_4);
             dispatch(obj6);
             c8 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: "+95" };
           } else if (arg0 === 1) {
             c8 = 3;
             throw value;
@@ -143,7 +143,7 @@ obj = function _confirmActivityChange() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -252,7 +252,7 @@ obj = function _confirmActivityAgeGate() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -413,7 +413,7 @@ obj = function _confirmExternalAppLaunch() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {

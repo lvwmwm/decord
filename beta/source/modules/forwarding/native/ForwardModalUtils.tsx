@@ -1,7 +1,7 @@
 // Module ID: 9023
 // Function ID: 9024
 // Name: ForwardModalUtils
-// Dependencies: [19, 21, 9024, 9025, 9026, 2125, 5809, 14778, 5684, 2]
+// Dependencies: [19, 21, 9024, 9025, 9026, 2125, 5809, 14779, 5684, 2]
 // Exports: closeForwardModal, openForwardModal, showForwardFailedAlertModal
 
 // Module 9023 (ForwardModalUtils)

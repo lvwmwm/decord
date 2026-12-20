@@ -1,10 +1,10 @@
-// Module ID: 12939
-// Function ID: 12940
+// Module ID: 12940
+// Function ID: 12941
 // Name: CheckpointCustomizationStat
-// Dependencies: [19, 17, 12639, 6173, 21, 5244, 575, 6541, 12664, 1113, 3599, 6796, 3567, 10799, 12656, 7924, 9278, 504, 12904, 6544, 12913, 12873, 12874, 2]
+// Dependencies: [19, 17, 12640, 6173, 21, 5244, 575, 6541, 12665, 1113, 3599, 6796, 3567, 10799, 12657, 7924, 9278, 504, 12905, 6544, 12914, 12874, 12875, 2]
 // Exports: default
 
-// Module 12939 (CheckpointCustomizationStat)
+// Module 12940 (CheckpointCustomizationStat)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -17,14 +17,14 @@ import ChatIcon from "ChatIcon" /* 6796 */;
 import GameControllerIcon from "GameControllerIcon" /* 7924 */;
 import CalendarIcon from "CalendarIcon" /* 9278 */;
 import ServerIcon from "ServerIcon" /* 10799 */;
-import EmojiSlightlySmilingFaceIcon from "EmojiSlightlySmilingFaceIcon" /* 12656 */;
-import MicrophoneIcon from "MicrophoneIcon" /* 12664 */;
-import CheckpointStatNumberDefault from "CheckpointStatNumber" /* 12873 */;
-import CheckpointTextDefault from "CheckpointText" /* 12874 */;
-import CheckpointNumberUtils from "CheckpointNumberUtils" /* 12904 */;
-import CheckpointTagDefault from "CheckpointTag" /* 12913 */;
+import EmojiSlightlySmilingFaceIcon from "EmojiSlightlySmilingFaceIcon" /* 12657 */;
+import MicrophoneIcon from "MicrophoneIcon" /* 12665 */;
+import CheckpointStatNumberDefault from "CheckpointStatNumber" /* 12874 */;
+import CheckpointTextDefault from "CheckpointText" /* 12875 */;
+import CheckpointNumberUtils from "CheckpointNumberUtils" /* 12905 */;
+import CheckpointTagDefault from "CheckpointTag" /* 12914 */;
 import react from "react" /* 19 */;
-import CheckpointStore from "CheckpointStore" /* 12639 */;
+import CheckpointStore from "CheckpointStore" /* 12640 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;

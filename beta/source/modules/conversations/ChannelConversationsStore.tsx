@@ -1,9 +1,9 @@
-// Module ID: 11992
-// Function ID: 11993
+// Module ID: 11993
+// Function ID: 11994
 // Name: ChannelConversationsStore
 // Dependencies: [32, 5093, 5147, 11909, 8440, 11908, 5807, 1457, 11, 1257, 572, 2]
 
-// Module 11992 (ChannelConversationsStore)
+// Module 11993 (ChannelConversationsStore)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import LRUCacheDefault from "LRUCache" /* 1457 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

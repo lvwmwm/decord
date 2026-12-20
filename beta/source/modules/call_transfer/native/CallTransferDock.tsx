@@ -1,23 +1,23 @@
-// Module ID: 18830
-// Function ID: 18831
+// Module ID: 18831
+// Function ID: 18832
 // Name: CallTransferDock
-// Dependencies: [32, 19, 17, 8005, 5449, 11715, 21, 18831, 18833, 18835, 18837, 5244, 575, 504, 11717, 11719, 18839, 1113, 3535, 5253, 18827, 18843, 8106, 18838, 5673, 2]
+// Dependencies: [32, 19, 17, 8005, 5449, 11715, 21, 18832, 18834, 18836, 18838, 5244, 575, 504, 11717, 11719, 18840, 1113, 3535, 5253, 18828, 18844, 8106, 18839, 5673, 2]
 // Exports: CallTransferAnnouncer, CallTransferButton, TransferTile, useCallTransferPanel
 
-// Module 18830 (CallTransferDock)
+// Module 18831 (CallTransferDock)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef3535 from "module_3535" /* 3535 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5253 */;
 import HapticUtils from "HapticUtils" /* 5673 */;
-import useDockBoxShadowDefault from "useDockBoxShadow" /* 18827 */;
-import ExperimentalBrowserTransferIcon from "ExperimentalBrowserTransferIcon" /* 18831 */;
-import ExperimentalScreenTransferIcon from "ExperimentalScreenTransferIcon" /* 18833 */;
-import ExperimentalLaptopTransferIcon from "ExperimentalLaptopTransferIcon" /* 18835 */;
-import ExperimentalMobilePhoneTransferIcon from "ExperimentalMobilePhoneTransferIcon" /* 18837 */;
-import AssetRegistryDefault from "AssetRegistry" /* 18838 */;
-import useGuardedVoiceJoinDefault from "useGuardedVoiceJoin" /* 18843 */;
+import useDockBoxShadowDefault from "useDockBoxShadow" /* 18828 */;
+import ExperimentalBrowserTransferIcon from "ExperimentalBrowserTransferIcon" /* 18832 */;
+import ExperimentalScreenTransferIcon from "ExperimentalScreenTransferIcon" /* 18834 */;
+import ExperimentalLaptopTransferIcon from "ExperimentalLaptopTransferIcon" /* 18836 */;
+import ExperimentalMobilePhoneTransferIcon from "ExperimentalMobilePhoneTransferIcon" /* 18838 */;
+import AssetRegistryDefault from "AssetRegistry" /* 18839 */;
+import useGuardedVoiceJoinDefault from "useGuardedVoiceJoin" /* 18844 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import VoicePanelStore from "VoicePanelStore" /* 8005 */;

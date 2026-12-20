@@ -1,14 +1,14 @@
-// Module ID: 17512
-// Function ID: 17513
+// Module ID: 17513
+// Function ID: 17514
 // Name: FavoritesGuildToggleSetting
-// Dependencies: [8486, 11884, 1113, 3961, 17513, 10802, 2]
+// Dependencies: [8486, 11884, 1113, 3961, 17514, 10802, 2]
 
-// Module 17512 (FavoritesGuildToggleSetting)
+// Module 17513 (FavoritesGuildToggleSetting)
 import intl2 from "intl" /* 1113 */;
 import _modDef3961 from "module_3961" /* 3961 */;
 import SettingsConstants from "SettingsConstants" /* 8486 */;
 import FavoritesActionCreators from "FavoritesActionCreators" /* 10802 */;
-import useIsFavoritesGuildVisibleDefault from "useIsFavoritesGuildVisible" /* 17513 */;
+import useIsFavoritesGuildVisibleDefault from "useIsFavoritesGuildVisible" /* 17514 */;
 import SettingBuilders from "SettingBuilders" /* 11884 */;
 import size from "module_2" /* 2 */;
 

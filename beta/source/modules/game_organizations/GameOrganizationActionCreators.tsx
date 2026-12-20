@@ -1,10 +1,10 @@
-// Module ID: 15446
-// Function ID: 15447
+// Module ID: 15447
+// Function ID: 15448
 // Name: GameOrganizationActionCreators
 // Dependencies: [5, 2148, 1071, 11592, 11842, 572, 1287, 11590, 5915, 2]
 // Exports: fetchGameOrganization, fetchLinkableGameOrganizations, linkGameOrganization, unlinkGameOrganization
 
-// Module 15446 (GameOrganizationActionCreators)
+// Module 15447 (GameOrganizationActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
@@ -31,7 +31,7 @@ let obj = function _fetchGameOrganization() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -104,7 +104,7 @@ let obj = function _fetchGameOrganization() {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         } catch (tmp26) {
           closure_3 = tmp26;
           if (0 === c4) {
@@ -134,7 +134,7 @@ obj = function _fetchLinkableGameOrganizations() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -225,7 +225,7 @@ obj = function _linkGameOrganization() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -295,7 +295,7 @@ obj = function _linkGameOrganization() {
               c4 = 0;
             }
             c6 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp15) {
           closure_3 = tmp15;
@@ -331,7 +331,7 @@ obj = function _unlinkGameOrganization() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c4;
@@ -393,7 +393,7 @@ obj = function _unlinkGameOrganization() {
         } else {
           c4 = 0;
           c6 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp15) {
         closure_3 = tmp15;

@@ -1,14 +1,14 @@
-// Module ID: 12563
-// Function ID: 12564
+// Module ID: 12564
+// Function ID: 12565
 // Name: GuildAutomodActionCreators
-// Dependencies: [5, 5150, 5115, 5176, 1071, 12564, 1257, 11, 1287, 5621, 8434, 12557, 572, 2]
+// Dependencies: [5, 5150, 5115, 5176, 1071, 12565, 1257, 11, 1287, 5621, 8434, 12558, 572, 2]
 // Exports: clearMentionRaidDetected, createAutomodRule, deleteAutomodRule, executeAlertAction, fetchAutomodRules, removeMentionRaidRestrictionWithFeedback, updateAutomodRule, validateAutomodRule
 
-// Module 12563 (GuildAutomodActionCreators)
+// Module 12564 (GuildAutomodActionCreators)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import DataUtils from "DataUtils" /* 12564 */;
+import DataUtils from "DataUtils" /* 12565 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import GuildRoleStore from "GuildRoleStore" /* 5150 */;
 import GuildStore from "GuildStore" /* 5115 */;
@@ -113,7 +113,7 @@ let obj = function _validateAutomodRule() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -257,7 +257,7 @@ obj = function _executeAlertAction() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -294,7 +294,7 @@ obj = function _executeAlertAction() {
           return obj;
         }
         c3 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       } catch (tmp7) {
         c3 = 3;
         throw tmp7;
@@ -343,7 +343,7 @@ export function removeMentionRaidRestrictionWithFeedback(arg0, arg1, arg2) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -380,7 +380,7 @@ export function removeMentionRaidRestrictionWithFeedback(arg0, arg1, arg2) {
           } else {
             closure_128_2();
             c2 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp8) {
           c2 = 3;

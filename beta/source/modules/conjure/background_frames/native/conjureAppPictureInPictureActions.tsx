@@ -1,17 +1,17 @@
-// Module ID: 20074
-// Function ID: 20075
+// Module ID: 20075
+// Function ID: 20076
 // Name: conjureAppPictureInPictureActions
-// Dependencies: [5434, 5423, 5435, 7830, 16487, 10863, 1113, 4381, 14760, 13870, 13871, 13873, 7707, 13903, 2]
+// Dependencies: [5434, 5423, 5435, 7830, 16488, 10863, 1113, 4381, 14761, 13871, 13872, 13874, 7707, 13904, 2]
 // Exports: openConjureAppPictureInPictureFrame, showConjureAppPictureInPictureActions
 
-// Module 20074 (conjureAppPictureInPictureActions)
+// Module 20075 (conjureAppPictureInPictureActions)
 import _modDef4381 from "module_4381" /* 4381 */;
 import FramesConstants from "FramesConstants" /* 5435 */;
 import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7707 */;
 import conjurePreviewSurface from "conjurePreviewSurface" /* 7830 */;
 import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 10863 */;
-import closeFrameDefault from "closeFrame" /* 13873 */;
-import EmbeddedAppShimExperiment from "EmbeddedAppShimExperiment" /* 13903 */;
+import closeFrameDefault from "closeFrame" /* 13874 */;
+import EmbeddedAppShimExperiment from "EmbeddedAppShimExperiment" /* 13904 */;
 import FramesStore from "FramesStore" /* 5434 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
 import size from "module_2" /* 2 */;
@@ -21,8 +21,8 @@ let _require;
 
 let tmp;
 let tmp3;
-const getConjureAppSoundButtonDefault = tmp3(13870);
-const conjureBackgroundFrames = tmp(16487);
+const getConjureAppSoundButtonDefault = tmp3(13871);
+const conjureBackgroundFrames = tmp(16488);
 function getConjureAppPictureInPictureActions(id, appName, arg2) {
   let intl;
   let intl2;
@@ -56,7 +56,7 @@ function getConjureAppPictureInPictureActions(id, appName, arg2) {
   const push = items.push;
   const obj3 = {
     label: intl2.string(tmp(1113).t.VkMnR2),
-    IconComponent: tmp(13871).DoorExitIcon,
+    IconComponent: tmp(13872).DoorExitIcon,
     isDestructive: true,
     onPress() {
       return closeFrameDefault(id.id);

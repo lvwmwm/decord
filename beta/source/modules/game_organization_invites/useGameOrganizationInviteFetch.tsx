@@ -1,14 +1,14 @@
-// Module ID: 20456
-// Function ID: 20457
+// Module ID: 20457
+// Function ID: 20458
 // Name: useGameOrganizationInviteFetch
-// Dependencies: [5, 11588, 11589, 1071, 504, 1088, 12174, 12175, 2]
+// Dependencies: [5, 11588, 11589, 1071, 504, 1088, 12175, 12176, 2]
 
-// Module 20456 (useGameOrganizationInviteFetch)
+// Module 20457 (useGameOrganizationInviteFetch)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11589 */;
-import isRetryableFetchErrorDefault from "isRetryableFetchError" /* 12174 */;
-import GameOrganizationInviteActionCreatorsDefault from "GameOrganizationInviteActionCreators" /* 12175 */;
+import isRetryableFetchErrorDefault from "isRetryableFetchError" /* 12175 */;
+import GameOrganizationInviteActionCreatorsDefault from "GameOrganizationInviteActionCreators" /* 12176 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11588 */;
 import get_initialized from "get initialized" /* 504 */;
@@ -59,7 +59,7 @@ let closure_2 = _asyncToGenerator(async (arg0, value) => {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: "+95" };
     }
   } else {
     try {
@@ -88,7 +88,7 @@ let closure_2 = _asyncToGenerator(async (arg0, value) => {
         return obj;
       }
       c1 = 3;
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: "+95" };
     } catch (tmp8) {
       c1 = 3;
       throw tmp8;

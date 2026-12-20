@@ -1,10 +1,10 @@
-// Module ID: 12200
-// Function ID: 12201
+// Module ID: 12201
+// Function ID: 12202
 // Name: channel_permissions/ChannelPermissionsUtils
-// Dependencies: [1071, 1258, 5671, 9233, 2125, 12201, 2]
+// Dependencies: [1071, 1258, 5671, 9233, 2125, 12202, 2]
 // Exports: openAddMembersActionSheet, openChannelMembersActionSheet
 
-// Module 12200 (channel_permissions/ChannelPermissionsUtils)
+// Module 12201 (channel_permissions/ChannelPermissionsUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
@@ -33,6 +33,6 @@ export function openChannelMembersActionSheet(id, guild_id) {
   const openLazy = ActionSheetActionCreatorsDefault.openLazy;
   ActionSheetActionCreatorsDefault;
   const obj2 = { channelId: id, guildId: guild_id };
-  const tmp3 = asyncRequire(12201, dependencyMap.paths);
+  const tmp3 = asyncRequire(12202, dependencyMap.paths);
   openLazy(tmp3, "channel-members-" + id, obj2);
 }

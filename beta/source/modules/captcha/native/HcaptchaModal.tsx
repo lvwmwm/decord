@@ -1,9 +1,9 @@
-// Module ID: 20314
-// Function ID: 20315
+// Module ID: 20315
+// Function ID: 20316
 // Name: HcaptchaModal
-// Dependencies: [109, 19, 17, 2196, 1389, 1071, 21, 5244, 504, 1506, 2123, 1634, 1113, 5996, 5756, 5761, 575, 5762, 1381, 20312, 6866, 10653, 2]
+// Dependencies: [109, 19, 17, 2196, 1389, 1071, 21, 5244, 504, 1506, 2123, 1634, 1113, 5996, 5756, 5761, 575, 5762, 1381, 20313, 6866, 10653, 2]
 
-// Module 20314 (HcaptchaModal)
+// Module 20315 (HcaptchaModal)
 import Constants from "Constants" /* 1071 */;
 import SharedCaptchaUtils from "SharedCaptchaUtils" /* 5996 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
@@ -90,7 +90,7 @@ class HcaptchaModal {
     items3 = [tmp13Result, , ];
     const obj7 = { style: absoluteFillObject.absoluteFillObject, children: closure_11(tmp9Result, obj8) };
     obj8 = { languageCode: LocaleStore.locale, onMessage };
-    tmp9Result = onPress(20312);
+    tmp9Result = onPress(20313);
     const merged = Object.assign(tmp);
     items3[1] = closure_11(closure_7, obj7);
     const obj9 = { style: items4, pointerEvents: "box-none", children: closure_11(PressableOpacity, obj11) };

@@ -1,16 +1,16 @@
-// Module ID: 14484
-// Function ID: 14485
+// Module ID: 14485
+// Function ID: 14486
 // Name: VoiceChannelEffectsActionCreators
-// Dependencies: [6118, 5147, 5445, 14485, 14308, 1071, 6745, 12, 14307, 1287, 14486, 7694, 6747, 2]
+// Dependencies: [6118, 5147, 5445, 14486, 14309, 1071, 6745, 12, 14308, 1287, 14487, 7694, 6747, 2]
 // Exports: sendVoiceChannelCustomCallSoundEffect, sendVoiceChannelSoundboardEcho, sendVoiceChannelSoundboardEffect
 
-// Module 14484 (VoiceChannelEffectsActionCreators)
+// Module 14485 (VoiceChannelEffectsActionCreators)
 import SoundboardConstants from "SoundboardConstants" /* 6745 */;
-import VoiceChannelEffectsConstants from "VoiceChannelEffectsConstants" /* 14308 */;
+import VoiceChannelEffectsConstants from "VoiceChannelEffectsConstants" /* 14309 */;
 import EmojiStore from "EmojiStore" /* 6118 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
 import VoiceStateStore from "VoiceStateStore" /* 5445 */;
-import VoiceChannelEffectsPersistedStore from "VoiceChannelEffectsPersistedStore" /* 14485 */;
+import VoiceChannelEffectsPersistedStore from "VoiceChannelEffectsPersistedStore" /* 14486 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -49,7 +49,7 @@ export function sendVoiceChannelCustomCallSoundEffect(id, soundById, arg2) {
 
   });
   const items = [];
-  const tmp7 = abortController(14486);
+  const tmp7 = abortController(14487);
   items[0] = abortController(7694).CHANNEL_CALL;
   tmp7(items, arg2, soundById, require("SoundboardTypes").AnalyticsSoundType.ENTRY);
 }
@@ -88,7 +88,7 @@ export function sendVoiceChannelSoundboardEffect(arg0, emojiId, arg2, arg3, arg4
   postResult.then(closure_9, () => {
 
   });
-  const tmp9 = abortController(14486);
+  const tmp9 = abortController(14487);
   if (arg3 == null) {
     items = [];
   }
@@ -114,7 +114,7 @@ export function sendVoiceChannelSoundboardEcho(arg0, soundId, arg2, arg3) {
   postResult.then(closure_9, () => {
 
   });
-  const tmp6 = abortController(14486);
+  const tmp6 = abortController(14487);
   if (arg3 == null) {
     items = [];
   }

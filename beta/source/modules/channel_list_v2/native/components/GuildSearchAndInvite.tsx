@@ -1,9 +1,9 @@
-// Module ID: 13286
-// Function ID: 13287
+// Module ID: 13287
+// Function ID: 13288
 // Name: GuildSearchAndInvite
-// Dependencies: [19, 17, 5093, 5174, 5115, 5147, 5799, 1071, 21, 5244, 575, 13287, 2125, 5684, 1506, 13288, 7345, 13289, 13328, 6868, 8106, 10898, 1113, 9279, 5776, 7423, 1659, 13375, 504, 10731, 10728, 13376, 13377, 13379, 2]
+// Dependencies: [19, 17, 5093, 5174, 5115, 5147, 5799, 1071, 21, 5244, 575, 13288, 2125, 5684, 1506, 13289, 7345, 13290, 13329, 6868, 8106, 10898, 1113, 9279, 5776, 7423, 1659, 13376, 504, 10731, 10728, 13377, 13378, 13380, 2]
 
-// Module 13286 (GuildSearchAndInvite)
+// Module 13287 (GuildSearchAndInvite)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
@@ -15,10 +15,10 @@ import AssetRegistryDefault from "AssetRegistry" /* 9279 */;
 import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10728 */;
 import utils_InstantInviteUtils from "utils/InstantInviteUtils" /* 10731 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 10898 */;
-import GuildDirectorySearchModalActionCreatorsDefault from "GuildDirectorySearchModalActionCreators" /* 13289 */;
-import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 13328 */;
-import useCanSeeEventsInChannelListDefault from "useCanSeeEventsInChannelList" /* 13377 */;
-import useEventsButtonPropsDefault from "useEventsButtonProps" /* 13379 */;
+import GuildDirectorySearchModalActionCreatorsDefault from "GuildDirectorySearchModalActionCreators" /* 13290 */;
+import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 13329 */;
+import useCanSeeEventsInChannelListDefault from "useCanSeeEventsInChannelList" /* 13378 */;
+import useEventsButtonPropsDefault from "useEventsButtonProps" /* 13380 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import GuildChannelStore from "GuildChannelStore" /* 5174 */;
@@ -179,7 +179,7 @@ const memoResult = react.memo(function ConnectedGuildSearchAndInviteInner(guild)
     const obj = instant_invite_InstantInviteUtils;
     const result = obj.handleOpenInviteActionsheet(guild, channelId, channels, unpackModuleId.GUILD_HEADER);
   });
-  const obj2 = guild(13376);
+  const obj2 = guild(13377);
   const shouldShowInvitesDisabledNotif = obj2.useShouldShowInvitesDisabledNotif(guild);
   const tmp4 = useCanSeeEventsInChannelListDefault(guild.id);
   const tmp5 = useEventsButtonPropsDefault(guild);

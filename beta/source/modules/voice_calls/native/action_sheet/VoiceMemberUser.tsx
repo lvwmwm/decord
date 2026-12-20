@@ -1,9 +1,9 @@
-// Module ID: 14702
-// Function ID: 14703
+// Module ID: 14703
+// Function ID: 14704
 // Name: VoiceMemberUser
-// Dependencies: [19, 17, 5448, 1193, 502, 8035, 5093, 5156, 2137, 5623, 1071, 21, 5244, 575, 9318, 7798, 504, 5251, 14703, 14704, 1188, 14705, 14706, 14707, 14708, 12517, 5762, 1113, 8253, 9373, 14571, 5415, 9129, 5671, 6866, 8019, 5857, 8034, 5299, 2]
+// Dependencies: [19, 17, 5448, 1193, 502, 8035, 5093, 5156, 2137, 5623, 1071, 21, 5244, 575, 9318, 7798, 504, 5251, 14704, 14705, 1188, 14706, 14707, 14708, 14709, 12518, 5762, 1113, 8253, 9373, 14572, 5415, 9129, 5671, 6866, 8019, 5857, 8034, 5299, 2]
 
-// Module 14702 (VoiceMemberUser)
+// Module 14703 (VoiceMemberUser)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import UserUtilsDefault from "UserUtils" /* 5299 */;
@@ -90,7 +90,7 @@ function StreamingUserRow(user) {
     let guildId;
     const obj5 = { style: tmp.streamPreview, children: tmp10(tmp17, obj6) };
     const tmp15 = closure_3;
-    tmp17 = channel(14571);
+    tmp17 = channel(14572);
     if (channel != null) {
       guildId = channel.getGuildId();
     }
@@ -330,7 +330,7 @@ let closure_17 = react.memo(function VoiceMemberUserRow(user) {
       const tmp26 = closure_13;
       const tmp27 = id;
       if (isSpectating) {
-        const obj11 = { size: user(1188).Icon.Sizes.REFRESH_SMALL_16, source: channel(14708), style: tmp22 };
+        const obj11 = { size: user(1188).Icon.Sizes.REFRESH_SMALL_16, source: channel(14709), style: tmp22 };
         const Icon = tmp2(1188).Icon;
         tmp23Result = tmp23(Icon, obj11);
       }
@@ -340,9 +340,9 @@ let closure_17 = react.memo(function VoiceMemberUserRow(user) {
         let tmp8Result;
         const tmp2Result = user(5251);
         if (tmp2Result.isThemeDark(stateFromStores1)) {
-          tmp8Result = tmp8(14703);
-        } else {
           tmp8Result = tmp8(14704);
+        } else {
+          tmp8Result = tmp8(14705);
         }
         const obj12 = { size: user(1188).Icon.Sizes.REFRESH_SMALL_16, source: tmp8Result, style: tmp5.voiceStatusIconMargin, color: tmp22.tintColor, disableColor: localMute };
         const Icon2 = tmp2(1188).Icon;
@@ -351,7 +351,7 @@ let closure_17 = react.memo(function VoiceMemberUserRow(user) {
       items4[1] = tmp23Result5;
       let tmp23Result6 = null;
       if (tmp16) {
-        const obj13 = { size: user(1188).Icon.Sizes.REFRESH_SMALL_16, source: channel(14705), style: tmp22 };
+        const obj13 = { size: user(1188).Icon.Sizes.REFRESH_SMALL_16, source: channel(14706), style: tmp22 };
         const Icon3 = tmp2(1188).Icon;
         tmp23Result6 = tmp23(Icon3, obj13);
       }
@@ -361,10 +361,10 @@ let closure_17 = react.memo(function VoiceMemberUserRow(user) {
         let obj15;
         const Icon4 = tmp2(1188).Icon;
         if (localVideoDisabled) {
-          obj15 = { size: user(1188).Icon.Sizes.REFRESH_SMALL_16, source: channel(14706), style: tmp5.voiceStatusIconMargin, disableColor: true };
-          const obj14 = { size: user(1188).Icon.Sizes.REFRESH_SMALL_16, source: channel(14706), style: tmp5.voiceStatusIconMargin, disableColor: true };
+          obj15 = { size: user(1188).Icon.Sizes.REFRESH_SMALL_16, source: channel(14707), style: tmp5.voiceStatusIconMargin, disableColor: true };
+          const obj14 = { size: user(1188).Icon.Sizes.REFRESH_SMALL_16, source: channel(14707), style: tmp5.voiceStatusIconMargin, disableColor: true };
         } else {
-          obj15 = { size: user(1188).Icon.Sizes.REFRESH_SMALL_16, source: channel(14707), style: tmp22 };
+          obj15 = { size: user(1188).Icon.Sizes.REFRESH_SMALL_16, source: channel(14708), style: tmp22 };
         }
         tmp23Result7 = tmp23(Icon4, obj15);
       }
@@ -401,7 +401,7 @@ let closure_17 = react.memo(function VoiceMemberUserRow(user) {
   }
   if (localVideoAutoDisabled) {
     const obj21 = { style: tmp5.autoDisabledVideo, children: items7 };
-    const obj22 = { source: channel(12517), size: user(1188).Icon.Sizes.EXTRA_SMALL, disableColor: true };
+    const obj22 = { source: channel(12518), size: user(1188).Icon.Sizes.EXTRA_SMALL, disableColor: true };
     const Icon5 = tmp2(1188).Icon;
     items7 = [closure_12(Icon5, obj22), ];
     const obj23 = { variant: "body-xs/medium", color: "text-default", style: tmp5.autoDisabledVideoLabel, children: intl3.string(user(1113).t.m2Hyj0) };

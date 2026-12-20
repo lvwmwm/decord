@@ -1,9 +1,9 @@
-// Module ID: 17730
-// Function ID: 17731
+// Module ID: 17731
+// Function ID: 17732
 // Name: AdvancedSetting
-// Dependencies: [1071, 11884, 1113, 10750, 17731, 2]
+// Dependencies: [1071, 11884, 1113, 10750, 17732, 2]
 
-// Module 17730 (AdvancedSetting)
+// Module 17731 (AdvancedSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import SettingsIcon from "SettingsIcon" /* 10750 */;

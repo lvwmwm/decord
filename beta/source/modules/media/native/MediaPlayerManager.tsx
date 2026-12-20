@@ -1,10 +1,10 @@
-// Module ID: 16522
-// Function ID: 16523
+// Module ID: 16523
+// Function ID: 16524
 // Name: MediaPlayerManager
-// Dependencies: [17, 5092, 8005, 5093, 6168, 5176, 2124, 1071, 5437, 16523, 1082, 3, 560, 1265, 2127, 5416, 572, 1381, 558, 6063, 10933, 2]
+// Dependencies: [17, 5092, 8005, 5093, 6168, 5176, 2124, 1071, 5437, 16524, 1082, 3, 560, 1265, 2127, 5416, 572, 1381, 558, 6063, 10933, 2]
 // Exports: isPlaybackComplete
 
-// Module 16522 (MediaPlayerManager)
+// Module 16523 (MediaPlayerManager)
 import LoggerDefault from "Logger" /* 3 */;
 import shallowEqualDefault from "shallowEqual" /* 558 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -21,7 +21,7 @@ import ChannelStore from "ChannelStore" /* 5093 */;
 import MessageStore from "MessageStore" /* 6168 */;
 import PermissionStore from "PermissionStore" /* 5176 */;
 import AppStateStore from "AppStateStore" /* 2124 */;
-import MediaPlaybackPanelConstants from "MediaPlaybackPanelConstants" /* 16523 */;
+import MediaPlaybackPanelConstants from "MediaPlaybackPanelConstants" /* 16524 */;
 import module_560 from "module_560" /* 560 */;
 import LifecycleManager from "LifecycleManager" /* 2127 */;
 import size from "module_2" /* 2 */;
@@ -53,13 +53,13 @@ const useMediaPlayerManagerStore = module_560.create((arg0) => {
     wasPipClosedByUser: null,
     progress: null,
     rate: "formatToPlainString",
-    showPip: "Mayotte",
+    showPip: "Suomi",
     closePip() {
       const obj = react_native;
       obj.batchUpdates(() => closure_1_0({ showPip: false }));
     },
     displayedMediaItemIdsPerChannel: {},
-    currentlyDisplayedChannelId: null
+    currentlyDisplayedChannelId: true
   };
   return obj;
 });
@@ -321,7 +321,7 @@ class MediaPlayerManager extends LifecycleManager {
       const tmp8 = source;
       if (!tmp7(activeMediaPlayerSource, tmp8)) {
         const setState = tmp.setState;
-        obj = { activeMediaPlayerSource: source, mediaSourceMessage: orFetchMediaSourceMessage, progress: "fileBytes", rate: false, isPlaying: false, wasPipClosedByUser: "ReactNative" };
+        obj = { activeMediaPlayerSource: source, mediaSourceMessage: orFetchMediaSourceMessage, progress: "fileBytes", rate: false, isPlaying: false, wasPipClosedByUser: "response" };
         orFetchMediaSourceMessage = undefined;
         if (null != source) {
           orFetchMediaSourceMessage = self.getOrFetchMediaSourceMessage(tmp4);

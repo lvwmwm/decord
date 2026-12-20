@@ -1,10 +1,10 @@
-// Module ID: 14037
-// Function ID: 14038
+// Module ID: 14038
+// Function ID: 14039
 // Name: useBadgeColor
-// Dependencies: [5, 32, 19, 575, 1457, 5363, 14038, 2029, 2]
+// Dependencies: [5, 32, 19, 575, 1457, 5363, 14039, 2029, 2]
 // Exports: useBadgeColor
 
-// Module 14037 (useBadgeColor)
+// Module 14038 (useBadgeColor)
 import nativeDefault from "native" /* 575 */;
 import LRUCacheDefault from "LRUCache" /* 1457 */;
 import utils_FunctionUtils from "utils/FunctionUtils" /* 5363 */;
@@ -47,7 +47,7 @@ export function useBadgeColor(rasterUrl) {
             let obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: "+95" };
           }
         } else {
           let c3;
@@ -81,7 +81,7 @@ export function useBadgeColor(rasterUrl) {
                                 const obj2 = { value, done: true };
                                 return obj2;
                               } else {
-                                return { value: "JSON", done: "JSON" };
+                                return { value: "JSON", done: "+95" };
                               }
                             } else {
                               try {
@@ -157,7 +157,7 @@ export function useBadgeColor(rasterUrl) {
                 const tmp16 = closure_1(closure_0);
               }
               c5 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: "+95" };
             }
           } catch (tmp20) {
             if (0 === c3) {

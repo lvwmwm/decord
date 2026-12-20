@@ -1,9 +1,9 @@
-// Module ID: 18005
-// Function ID: 18006
+// Module ID: 18006
+// Function ID: 18007
 // Name: DesignSystemsShadowsSetting
-// Dependencies: [8486, 1071, 11884, 18003, 2]
+// Dependencies: [8486, 1071, 11884, 18004, 2]
 
-// Module 18005 (DesignSystemsShadowsSetting)
+// Module 18006 (DesignSystemsShadowsSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 8486 */;
 import SettingBuilders from "SettingBuilders" /* 11884 */;

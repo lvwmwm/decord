@@ -1,17 +1,17 @@
-// Module ID: 18447
-// Function ID: 18448
+// Module ID: 18448
+// Function ID: 18449
 // Name: ChannelReorderActions
-// Dependencies: [1113, 4991, 5671, 18448, 2125, 2]
+// Dependencies: [1113, 4991, 5671, 18449, 2125, 2]
 // Exports: getReorderAccessibilityProps, getReorderOptions, openChannelReorderActionSheet
 
-// Module 18447 (ChannelReorderActions)
+// Module 18448 (ChannelReorderActions)
 import intl6 from "intl" /* 1113 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
 import _modDef4991 from "module_4991" /* 4991 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import size from "module_2" /* 2 */;
 
-const f116618 = (action) => null != action.action;
+const f116621 = (action) => null != action.action;
 const result = size.fileFinishedImporting("modules/guild_settings/native/ChannelReorderActions.tsx");
 
 export function getReorderOptions(reorderActions) {
@@ -27,7 +27,7 @@ export function getReorderOptions(reorderActions) {
   const obj3 = { name: "movetocategory", label: intl3.string(_modDef4991.FINzph), action: reorderActions.moveToCategory };
   intl3 = intl6.intl;
   items[2] = obj3;
-  return items.filter(f116618);
+  return items.filter(f116621);
 }
 export function getReorderAccessibilityProps(reorderActions) {
   let intl;
@@ -43,7 +43,7 @@ export function getReorderAccessibilityProps(reorderActions) {
   const obj3 = { name: "movetocategory", label: intl3.string(_modDef4991.FINzph), action: reorderActions.moveToCategory };
   intl3 = intl6.intl;
   items[2] = obj3;
-  let found = items.filter(f116618);
+  let found = items.filter(f116621);
   const obj4 = {
     accessibilityActions: found.map((name) => ({ name: name.name, label: name.label })),
     accessibilityHint: joined,
@@ -82,6 +82,6 @@ export function openChannelReorderActionSheet(arg0) {
   if (0 !== options.length) {
     const obj2 = { sheetKey: key, name, title, options, returnRef, onClose };
     const obj = ActionSheetActionCreatorsDefault;
-    obj.openLazy(asyncRequire(18448, dependencyMap.paths), key, obj2);
+    obj.openLazy(asyncRequire(18449, dependencyMap.paths), key, obj2);
   }
 }

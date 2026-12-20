@@ -1,15 +1,15 @@
-// Module ID: 17692
-// Function ID: 17693
+// Module ID: 17693
+// Function ID: 17694
 // Name: EmailCategoryNotificationSettings
-// Dependencies: [15728, 8486, 17690, 504, 1113, 3279, 11884, 17689, 2]
+// Dependencies: [15729, 8486, 17691, 504, 1113, 3279, 11884, 17690, 2]
 
-// Module 17692 (EmailCategoryNotificationSettings)
+// Module 17693 (EmailCategoryNotificationSettings)
 import get_initialized from "get initialized" /* 504 */;
 import intl2 from "intl" /* 1113 */;
 import _modDef3279 from "module_3279" /* 3279 */;
 import SettingsConstants from "SettingsConstants" /* 8486 */;
-import EmailSettingsStore from "EmailSettingsStore" /* 15728 */;
-import EmailSettingsConstants from "EmailSettingsConstants" /* 17690 */;
+import EmailSettingsStore from "EmailSettingsStore" /* 15729 */;
+import EmailSettingsConstants from "EmailSettingsConstants" /* 17691 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -29,7 +29,7 @@ function createEmailSettings(EMAIL_NOTIFICATIONS) {
   let constants;
   let obj2;
   let obj4;
-  const f114890 = (category) => category.category === RECOMMENDATIONS_AND_EVENTS;
+  const f114893 = (category) => category.category === RECOMMENDATIONS_AND_EVENTS;
   function useValue() {
     let emailSettings;
     let closure_0 = RECOMMENDATIONS_AND_EVENTS;
@@ -43,7 +43,7 @@ function createEmailSettings(EMAIL_NOTIFICATIONS) {
   }
   let tmp = EmailCategories;
   const COMMUNICATION = EmailCategories.COMMUNICATION;
-  const found = closure_6.find(f114890);
+  const found = closure_6.find(f114893);
   if (null == found) {
     const _Error5 = Error;
     const _HermesInternal5 = HermesInternal;
@@ -65,7 +65,7 @@ function createEmailSettings(EMAIL_NOTIFICATIONS) {
     ({ label: obj3.useTitle, subLabel: obj3.useDescription } = tmp5);
     const SOCIAL = tmp.SOCIAL;
     obj2 = COMMUNICATION(11884);
-    const found1 = arr.find(f114890);
+    const found1 = arr.find(f114893);
     if (null == found1) {
       const _Error4 = Error;
       const _HermesInternal4 = HermesInternal;
@@ -87,7 +87,7 @@ function createEmailSettings(EMAIL_NOTIFICATIONS) {
       const tmp6Result = COMMUNICATION(11884);
       obj.social = tmp6Result.createToggle(obj6);
       const UPDATES_AND_ANNOUNCEMENTS = tmp.UPDATES_AND_ANNOUNCEMENTS;
-      const found2 = arr.find(f114890);
+      const found2 = arr.find(f114893);
       if (null == found2) {
         const _Error3 = Error;
         const _HermesInternal3 = HermesInternal;
@@ -109,7 +109,7 @@ function createEmailSettings(EMAIL_NOTIFICATIONS) {
         const tmp6Result5 = COMMUNICATION(11884);
         obj.updatesAndAnnouncements = tmp6Result5.createToggle(obj8);
         const TIPS = tmp.TIPS;
-        const found3 = arr.find(f114890);
+        const found3 = arr.find(f114893);
         if (null == found3) {
           const _Error2 = Error;
           const _HermesInternal2 = HermesInternal;
@@ -131,7 +131,7 @@ function createEmailSettings(EMAIL_NOTIFICATIONS) {
           const tmp6Result6 = COMMUNICATION(11884);
           obj.tips = tmp6Result6.createToggle(obj10);
           const RECOMMENDATIONS_AND_EVENTS = tmp.RECOMMENDATIONS_AND_EVENTS;
-          const found4 = arr.find(f114890);
+          const found4 = arr.find(f114893);
           if (null == found4) {
             const _Error = Error;
             const _HermesInternal = HermesInternal;
@@ -169,7 +169,7 @@ function createEmailSettings(EMAIL_NOTIFICATIONS) {
               parent: EMAIL_NOTIFICATIONS,
               variant: "danger",
               useIsDisabled: useMarketingEmailsDisabled,
-              onPress: COMMUNICATION(17689).updateMarketingEmailSettings
+              onPress: COMMUNICATION(17690).updateMarketingEmailSettings
             };
             const createPressable = COMMUNICATION(11884).createPressable;
             COMMUNICATION(11884);

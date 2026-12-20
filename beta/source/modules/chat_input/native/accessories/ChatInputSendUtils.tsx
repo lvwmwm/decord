@@ -1,10 +1,10 @@
-// Module ID: 12457
-// Function ID: 12458
+// Module ID: 12458
+// Function ID: 12459
 // Name: ChatInputSendUtils
-// Dependencies: [5, 8282, 9986, 8289, 1389, 1071, 5249, 1391, 9988, 8305, 1244, 12458, 12459, 8650, 6063, 12099, 9990, 9984, 2180, 9995, 5669, 1113, 1258, 11086, 9007, 5671, 12462, 2125, 6577, 7694, 12497, 11266, 12498, 8316, 2]
+// Dependencies: [5, 8282, 9986, 8289, 1389, 1071, 5249, 1391, 9988, 8305, 1244, 12459, 12460, 8650, 6063, 12100, 9990, 9984, 2180, 9995, 5669, 1113, 1258, 11086, 9007, 5671, 12463, 2125, 6577, 7694, 12498, 11266, 12499, 8316, 2]
 // Exports: chatInputCreateThread, chatInputHandleSendText, chatInputSendApplicationCommand
 
-// Module 12457 (ChatInputSendUtils)
+// Module 12458 (ChatInputSendUtils)
 import intl4 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
@@ -22,7 +22,7 @@ import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreator
 import handleUploadAttachmentErrors from "handleUploadAttachmentErrors" /* 9990 */;
 import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9995 */;
 import ChatRestrictions from "ChatRestrictions" /* 11086 */;
-import ChatInputCommandOptionParser from "ChatInputCommandOptionParser" /* 12459 */;
+import ChatInputCommandOptionParser from "ChatInputCommandOptionParser" /* 12460 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import SlowmodeStore from "SlowmodeStore" /* 9986 */;
 import UploadAttachmentStore from "UploadAttachmentStore" /* 8289 */;
@@ -99,7 +99,7 @@ function chatInputSendMessage(params) {
   if (current2 != null) {
     current2.showSideActions();
   }
-  let obj3 = channel(12458);
+  let obj3 = channel(12459);
   const handleLegacyCommandsResult = obj3.handleLegacyCommands(text, { channel, isEdit: false });
   let tmp15 = tts;
   parsed = parsedMessage;
@@ -131,7 +131,7 @@ function chatInputSendMessage(params) {
   if (null != mentionTimestamps) {
     result = tmp17;
     if (mentionTimestamps.size > 0) {
-      const tmp13Result = channel(12459);
+      const tmp13Result = channel(12460);
       result = tmp13Result.serializeComposerTimestampMentions(tmp17, mentionTimestamps);
     }
   }
@@ -170,7 +170,7 @@ function chatInputSendMessage(params) {
   if (scheduledMessage != null) {
     scheduledTimestamp = scheduledMessage.scheduledTimestamp;
   }
-  const tmp13Result2 = channel(12099);
+  const tmp13Result2 = channel(12100);
   tmp13Result2.deletePendingReply(channel.id);
   if (applicationCommandManager != null) {
     const result1 = applicationCommandManager.clearTimestampMentions();
@@ -315,7 +315,7 @@ let obj = function _chatInputSendApplicationCommand() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -399,7 +399,7 @@ let obj = function _chatInputSendApplicationCommand() {
               return obj13;
             }
             c4 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp36) {
           c4 = 3;
@@ -447,7 +447,7 @@ export function chatInputHandleSendText(text) {
               body: checkResult.body,
               confirmText: intl2.string(intl4.t.KJnHq3),
               onConfirm() {
-                          obj = { text: require, parsedMessage, tts: "backgroundColor", source: "t", params };
+                          obj = { text: require, parsedMessage, tts: "backgroundColor", source: true, params };
                           chatInputSendMessage(obj);
                         },
               cancelText: intl3.string(intl4.t.fsBWmS)
@@ -470,15 +470,15 @@ export function chatInputHandleSendText(text) {
               threadId: channel.id,
               attachments: uploads,
               sendMessage() {
-                          obj = { text: require, parsedMessage, tts: "backgroundColor", source: "t", params };
+                          obj = { text: require, parsedMessage, tts: "backgroundColor", source: 1359020033, params };
                           chatInputSendMessage(obj);
                         }
             };
             const obj5 = params(5671);
-            obj5.openLazy(tmp20(2125)(12462, tmp21.paths), "add-media-to-original-forum-post", obj4);
+            obj5.openLazy(tmp20(2125)(12463, tmp21.paths), "add-media-to-original-forum-post", obj4);
           }
         }
-        const obj6 = { text, parsedMessage: tmp2, tts: "backgroundColor", source: true, params };
+        const obj6 = { text, parsedMessage: tmp2, tts: "backgroundColor", source: null, params };
         chatInputSendMessage(obj6);
       }
     }

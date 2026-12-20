@@ -1,12 +1,12 @@
-// Module ID: 14018
-// Function ID: 14019
+// Module ID: 14019
+// Function ID: 14020
 // Name: BadgeDirectorySeenStore
-// Dependencies: [14016, 504, 572, 2]
+// Dependencies: [14017, 504, 572, 2]
 
-// Module 14018 (BadgeDirectorySeenStore)
+// Module 14019 (BadgeDirectorySeenStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import BadgeUtils from "BadgeUtils" /* 14016 */;
+import BadgeUtils from "BadgeUtils" /* 14017 */;
 import size from "module_2" /* 2 */;
 
 let set;

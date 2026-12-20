@@ -1,10 +1,10 @@
-// Module ID: 17272
-// Function ID: 17273
+// Module ID: 17273
+// Function ID: 17274
 // Name: QuestJoinServerSheet
-// Dependencies: [19, 17, 21, 5244, 575, 17273, 9222, 6664, 17274, 17275, 17238, 6109, 7653, 9876, 9735, 17276, 9856, 1113, 1381, 5253, 9740, 9842, 6113, 14607, 17312, 5762, 8106, 7913, 17313, 8103, 5776, 9752, 17269, 5950, 13932, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 17274, 9222, 6664, 17275, 17276, 17239, 6109, 7653, 9876, 9735, 17277, 9856, 1113, 1381, 5253, 9740, 9842, 6113, 14608, 17313, 5762, 8106, 7913, 17314, 8103, 5776, 9752, 17270, 5950, 13933, 2]
 // Exports: default
 
-// Module 17272 (QuestJoinServerSheet)
+// Module 17273 (QuestJoinServerSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl14 from "intl" /* 1113 */;
@@ -91,7 +91,7 @@ export default function QuestJoinServerSheet(quest) {
   let notice;
   let tmp = quest;
   let tmp2 = dependencyMap;
-  let obj = quest(17273);
+  let obj = quest(17274);
   const questJoinServer = obj.useQuestJoinServer(quest);
   ({ checkState, checkStatus: c2, complete } = questJoinServer);
   let claimed = questJoinServer.claimed;
@@ -111,7 +111,7 @@ export default function QuestJoinServerSheet(quest) {
       tmp6 = guildProfile;
     }
   }
-  const QuestJoinServerBannerExperiment = tmp(17274).QuestJoinServerBannerExperiment;
+  const QuestJoinServerBannerExperiment = tmp(17275).QuestJoinServerBannerExperiment;
   let tmp8 = complete;
   const showBanner = QuestJoinServerBannerExperiment.useConfig({ location: "quest_join_server_mobile_sheet" }).showBanner;
   const tmp7 = isQuestAccessSuspended;
@@ -119,9 +119,9 @@ export default function QuestJoinServerSheet(quest) {
     tmp8 = claimed;
   }
   const tmp7Result = tmp7(tmp8);
-  const tmpResult8 = tmp(17275);
+  const tmpResult8 = tmp(17276);
   const questCreative = tmpResult8.useQuestCreative(quest);
-  const tmpResult9 = tmp(17238);
+  const tmpResult9 = tmp(17239);
   let obj2 = { surfaceId: tmp(6109).QuestContent.QUEST_BOTTOM_SHEET, sourceQuestContent };
   const actionSheetPressHandler = tmpResult9.useActionSheetPressHandler(questCreative, "stack", obj2);
   const tmpResult10 = tmp(7653);
@@ -130,7 +130,7 @@ export default function QuestJoinServerSheet(quest) {
   closure_7 = tmpResult11.useGetQuestImpressionId();
   const tmpResult12 = tmp(9735);
   isQuestAccessSuspended = tmpResult12.useIsQuestAccessSuspended();
-  const tmpResult13 = tmp(17276);
+  const tmpResult13 = tmp(17277);
   const questRewardClaimHandler = tmpResult13.useQuestRewardClaimHandler({ quest, sourceQuestContent });
   ({ claim: c9, isClaiming } = questRewardClaimHandler);
   const items = [fetchGuildProfile];
@@ -218,13 +218,13 @@ export default function QuestJoinServerSheet(quest) {
   const BottomSheet = tmp(7653).BottomSheet;
   intl9 = tmp(1113).intl;
   const obj12 = { style: tmp7Result.header, children: items2 };
-  const obj13 = { style: tmp7Result.ring, accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: ACHIEVEMENT_IN_PLATFORM(sourceQuestContent(14607), size) };
+  const obj13 = { style: tmp7Result.ring, accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: ACHIEVEMENT_IN_PLATFORM(sourceQuestContent(14608), size) };
   size = { quest, height: 56, width: 56, style: tmp7Result.rewardArt, withAnimation: false };
   items2 = [ACHIEVEMENT_IN_PLATFORM(claimed, obj13), , ];
   const obj14 = { style: tmp7Result.title, children: items3 };
   items3 = [, ];
   const obj15 = { quest, width: bottomSheetWidth - 60 - 72 - 24 - 32 };
-  items3[0] = ACHIEVEMENT_IN_PLATFORM(sourceQuestContent(17312), obj15);
+  items3[0] = ACHIEVEMENT_IN_PLATFORM(sourceQuestContent(17313), obj15);
   items3[1] = ACHIEVEMENT_IN_PLATFORM(tmp(5762).Text, { variant: "body-sm/normal", color: "text-muted", children: subtitle });
   items2[1] = fetchGuildProfile(claimed, obj14);
   const obj16 = { style: tmp7Result.menu, children: ACHIEVEMENT_IN_PLATFORM(IconButton, obj17) };
@@ -240,7 +240,7 @@ export default function QuestJoinServerSheet(quest) {
   if (tmp23Result) {
     const obj20 = { profile: tmp6, joined: tmp27, showBanner };
     tmp27 = complete;
-    const tmp24Result = sourceQuestContent(17313);
+    const tmp24Result = sourceQuestContent(17314);
     if (!complete) {
       tmp27 = claimed;
     }
@@ -292,7 +292,7 @@ export default function QuestJoinServerSheet(quest) {
       tmp24Result4 = undefined;
       const tmp30 = closure_7;
       if (isQuestAccessSuspended) {
-        tmp24Result4 = tmp24(17269);
+        tmp24Result4 = tmp24(17270);
       }
       const items6 = [ACHIEVEMENT_IN_PLATFORM(Button, obj24), ];
       const obj25 = {
@@ -319,13 +319,13 @@ export default function QuestJoinServerSheet(quest) {
       const Button2 = tmp(5776).Button;
       intl13 = tmp(1113).intl;
       obj26 = { color: sourceQuestContent(575).colors.CONTROL_SECONDARY_TEXT_DEFAULT };
-      RefreshIcon = tmp(13932).RefreshIcon;
+      RefreshIcon = tmp(13933).RefreshIcon;
       if (!tmp16) {
         tmp16 = isQuestAccessSuspended;
       }
       tmp24Result5 = undefined;
       if (isQuestAccessSuspended) {
-        tmp24Result5 = tmp24(17269);
+        tmp24Result5 = tmp24(17270);
       }
       const obj27 = { children: items6 };
       items6[1] = ACHIEVEMENT_IN_PLATFORM(Button2, obj25);
@@ -372,7 +372,7 @@ export default function QuestJoinServerSheet(quest) {
   }
   tmp24Result6 = undefined;
   if (isQuestAccessSuspended) {
-    tmp24Result6 = tmp24(17269);
+    tmp24Result6 = tmp24(17270);
   }
   tmp23Result3 = tmp23(Button3, obj28);
 };

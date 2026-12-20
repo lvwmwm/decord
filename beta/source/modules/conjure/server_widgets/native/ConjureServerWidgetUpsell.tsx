@@ -1,10 +1,10 @@
-// Module ID: 15897
-// Function ID: 15898
+// Module ID: 15898
+// Function ID: 15899
 // Name: ConjureServerWidgetUpsell
-// Dependencies: [19, 17, 1389, 21, 5244, 575, 5761, 5776, 1113, 4381, 15898, 5954, 5762, 15051, 6708, 15908, 15910, 504, 2]
+// Dependencies: [19, 17, 1389, 21, 5244, 575, 5761, 5776, 1113, 4381, 15899, 5954, 5762, 15052, 6708, 15909, 15911, 504, 2]
 // Exports: default
 
-// Module 15897 (ConjureServerWidgetUpsell)
+// Module 15898 (ConjureServerWidgetUpsell)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -14,9 +14,9 @@ import Stack_Stack from "Stack/Stack" /* 5761 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import components_Button_Button from "components/Button/Button" /* 5776 */;
 import toastUtils from "toastUtils" /* 5954 */;
-import UserProfileApplicationWidgetCardDefault from "UserProfileApplicationWidgetCard" /* 15051 */;
-import useConjureServerWidgetUpsell from "useConjureServerWidgetUpsell" /* 15898 */;
-import turnOnConjureServerWidgetDefault from "turnOnConjureServerWidget" /* 15910 */;
+import UserProfileApplicationWidgetCardDefault from "UserProfileApplicationWidgetCard" /* 15052 */;
+import useConjureServerWidgetUpsell from "useConjureServerWidgetUpsell" /* 15899 */;
+import turnOnConjureServerWidgetDefault from "turnOnConjureServerWidget" /* 15911 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
@@ -106,7 +106,7 @@ function ServerWidgetUpsellCard(guildId) {
   let onDismiss;
   const cardStyle = guildId.cardStyle;
   const tmp = closure_8();
-  let obj = widget(15898);
+  let obj = widget(15899);
   const conjureServerWidgetUpsellDetails = obj.useConjureServerWidgetUpsellDetails(userId, widget, guildId);
   if (null == conjureServerWidgetUpsellDetails) {
     return null;
@@ -138,7 +138,7 @@ function ServerWidgetUpsellCard(guildId) {
     let tmp11Result = null;
     if (null != creator) {
       const obj10 = { creator, guildId };
-      tmp11Result = tmp11(tmp10(15908), obj10);
+      tmp11Result = tmp11(tmp10(15909), obj10);
     }
     items1[2] = tmp11Result;
     items[1] = closure_6(Stack2, obj5);
@@ -150,7 +150,7 @@ function ServerWidgetUpsellCard(guildId) {
         }
     };
     items2[1] = closure_5(UpsellButtons, obj11);
-    const obj12 = { style: tmp.container, children: closure_5(onDismiss(15051), obj13) };
+    const obj12 = { style: tmp.container, children: closure_5(onDismiss(15052), obj13) };
     obj13 = { userId, widget, cardStyle, rendererProps, footer: closure_6(View, obj2) };
     closure_6(View, obj2);
     return closure_5(View, obj12);

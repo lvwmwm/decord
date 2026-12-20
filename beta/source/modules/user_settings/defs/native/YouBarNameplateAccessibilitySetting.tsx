@@ -1,13 +1,13 @@
-// Module ID: 17600
-// Function ID: 17601
+// Module ID: 17601
+// Function ID: 17602
 // Name: YouBarNameplateAccessibilitySetting
-// Dependencies: [5245, 8486, 11884, 1113, 504, 16378, 2]
+// Dependencies: [5245, 8486, 11884, 1113, 504, 16379, 2]
 
-// Module 17600 (YouBarNameplateAccessibilitySetting)
+// Module 17601 (YouBarNameplateAccessibilitySetting)
 import get_initialized from "get initialized" /* 504 */;
 import intl2 from "intl" /* 1113 */;
 import SettingsConstants from "SettingsConstants" /* 8486 */;
-import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16378 */;
+import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16379 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import SettingBuilders from "SettingBuilders" /* 11884 */;
 import size from "module_2" /* 2 */;

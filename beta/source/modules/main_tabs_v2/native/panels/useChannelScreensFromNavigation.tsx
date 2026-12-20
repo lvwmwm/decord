@@ -1,10 +1,10 @@
-// Module ID: 18297
-// Function ID: 18298
+// Module ID: 18298
+// Function ID: 18299
 // Name: useChannelScreensFromNavigation
 // Dependencies: [32, 19, 5093, 5147, 5276, 1071, 5100, 5416, 5415, 5418, 2]
 // Exports: default, isActiveTabsGuilds, resolveAllChannelScreens
 
-// Module 18297 (useChannelScreensFromNavigation)
+// Module 18298 (useChannelScreensFromNavigation)
 import Constants from "Constants" /* 1071 */;
 import ChannelConstants from "ChannelConstants" /* 5100 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5415 */;

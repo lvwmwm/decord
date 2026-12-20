@@ -1,10 +1,10 @@
-// Module ID: 12109
-// Function ID: 12110
+// Module ID: 12110
+// Function ID: 12111
 // Name: useExplicitMediaActions
 // Dependencies: [5, 32, 19, 5915, 2]
 // Exports: useExplicitMediaActions
 
-// Module 12109 (useExplicitMediaActions)
+// Module 12110 (useExplicitMediaActions)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -43,7 +43,7 @@ export function useExplicitMediaActions(onError) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -104,7 +104,7 @@ export function useExplicitMediaActions(onError) {
             closure_129_3(false);
           }
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         } catch (tmp35) {
           closure_2 = tmp35;
           if (0 === v0) {

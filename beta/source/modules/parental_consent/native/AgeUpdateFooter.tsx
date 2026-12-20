@@ -1,10 +1,10 @@
-// Module ID: 21095
-// Function ID: 21096
+// Module ID: 21096
+// Function ID: 21097
 // Name: AgeUpdateFooter
 // Dependencies: [19, 21, 5244, 5762, 1113, 3247, 8040, 5898, 2]
 // Exports: default
 
-// Module 21095 (AgeUpdateFooter)
+// Module 21096 (AgeUpdateFooter)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
 import _modDef3247 from "module_3247" /* 3247 */;

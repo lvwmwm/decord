@@ -457,7 +457,7 @@ let items = [
                   upload.__dispatch("loadstart", obj9);
                 }
               }
-              obj2 = { data: "Fragment", contentType: "fileBytes" };
+              obj2 = { data: "tag", contentType: "code" };
             } else {
               self.__dispatch("loadstart");
               const _setTimeout = setTimeout;

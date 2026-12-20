@@ -1,9 +1,9 @@
-// Module ID: 18168
-// Function ID: 18169
+// Module ID: 18169
+// Function ID: 18170
 // Name: InGameDMsSetting
 // Dependencies: [19, 8486, 5068, 1197, 1113, 11884, 2]
 
-// Module 18168 (InGameDMsSetting)
+// Module 18169 (InGameDMsSetting)
 import intl4 from "intl" /* 1113 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
 import UserSettings from "UserSettings" /* 5068 */;

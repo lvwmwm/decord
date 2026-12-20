@@ -1,10 +1,10 @@
-// Module ID: 12487
-// Function ID: 12488
+// Module ID: 12488
+// Function ID: 12489
 // Name: ForumPostContainer
 // Dependencies: [19, 17, 21, 5244, 575, 7444, 1659, 11057, 6859, 2]
 // Exports: ForumPostDisabledContainer, ForumPostPressableContainer, useForumPostContainerPressedIn
 
-// Module 12487 (ForumPostContainer)
+// Module 12488 (ForumPostContainer)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

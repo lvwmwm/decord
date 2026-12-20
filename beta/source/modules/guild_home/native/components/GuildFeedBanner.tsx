@@ -1,9 +1,9 @@
-// Module ID: 19046
-// Function ID: 19047
+// Module ID: 19047
+// Function ID: 19048
 // Name: GuildFeedBanner
-// Dependencies: [19, 17, 15460, 5115, 19047, 1071, 21, 5244, 575, 1659, 1500, 6050, 15461, 1381, 1416, 6712, 504, 19048, 5958, 5251, 19049, 19050, 5788, 6696, 6708, 5762, 1188, 6866, 5953, 1113, 11814, 9395, 2]
+// Dependencies: [19, 17, 15461, 5115, 19048, 1071, 21, 5244, 575, 1659, 1500, 6050, 15462, 1381, 1416, 6712, 504, 19049, 5958, 5251, 19050, 19051, 5788, 6696, 6708, 5762, 1188, 6866, 5953, 1113, 11814, 9395, 2]
 
-// Module 19046 (GuildFeedBanner)
+// Module 19047 (GuildFeedBanner)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -11,11 +11,11 @@ import PlatformUtils from "PlatformUtils" /* 1381 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import timing_timing from "timing/timing" /* 5788 */;
 import timingPresets from "timingPresets" /* 6696 */;
-import GuildPopoutActionCreators from "GuildPopoutActionCreators" /* 15461 */;
+import GuildPopoutActionCreators from "GuildPopoutActionCreators" /* 15462 */;
 import react from "react" /* 19 */;
-import GuildPopoutStore from "GuildPopoutStore" /* 15460 */;
+import GuildPopoutStore from "GuildPopoutStore" /* 15461 */;
 import GuildStore from "GuildStore" /* 5115 */;
-import GuildFeedConstants from "GuildFeedConstants" /* 19047 */;
+import GuildFeedConstants from "GuildFeedConstants" /* 19048 */;
 import Fragment_mod from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
@@ -126,7 +126,7 @@ function GuildFeedBanner(guild) {
   const obj3 = { style: tmp.container, children: items7 };
   let obj4 = { style: items6, children: closure_9(tmp8Result, obj5) };
   items6 = [{ height: bound, width: "100%" }, animatedStyle];
-  const tmp15 = sharedValue(19048)();
+  const tmp15 = sharedValue(19049)();
   View = tmp8(1659).View;
   obj5 = {
     style: tmp.bannerImage,
@@ -142,9 +142,9 @@ function GuildFeedBanner(guild) {
     let tmp8Result3;
     const tmp2Result4 = guild(5251);
     if (tmp2Result4.isThemeDark(tmp10)) {
-      tmp8Result3 = tmp8(19049);
-    } else {
       tmp8Result3 = tmp8(19050);
+    } else {
+      tmp8Result3 = tmp8(19051);
     }
     memo = tmp8Result3;
   }

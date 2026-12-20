@@ -1,9 +1,9 @@
-// Module ID: 16850
-// Function ID: 16851
+// Module ID: 16851
+// Function ID: 16852
 // Name: AccountWebAuthnRegisterSetting
-// Dependencies: [8486, 1071, 11884, 1113, 16851, 2]
+// Dependencies: [8486, 1071, 11884, 1113, 16852, 2]
 
-// Module 16850 (AccountWebAuthnRegisterSetting)
+// Module 16851 (AccountWebAuthnRegisterSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import SettingsConstants from "SettingsConstants" /* 8486 */;

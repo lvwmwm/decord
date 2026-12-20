@@ -1,10 +1,10 @@
-// Module ID: 17017
-// Function ID: 17018
+// Module ID: 17018
+// Function ID: 17019
 // Name: FamilyCenterParentalControlsContentAndSocial
-// Dependencies: [19, 17, 1071, 8486, 21, 11884, 1113, 2195, 16750, 2]
+// Dependencies: [19, 17, 1071, 8486, 21, 11884, 1113, 2195, 16751, 2]
 // Exports: default
 
-// Module 17017 (FamilyCenterParentalControlsContentAndSocial)
+// Module 17018 (FamilyCenterParentalControlsContentAndSocial)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;

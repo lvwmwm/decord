@@ -1,18 +1,18 @@
-// Module ID: 18210
-// Function ID: 18211
+// Module ID: 18211
+// Function ID: 18212
 // Name: EffectiveNotifSettingsActionCreators
-// Dependencies: [5, 502, 15627, 1071, 559, 15641, 572, 1287, 15630, 2]
+// Dependencies: [5, 502, 15628, 1071, 559, 15642, 572, 1287, 15631, 2]
 // Exports: cancelEffectiveNotifSettingsRetry, retryEffectiveNotifSettings
 
-// Module 18210 (EffectiveNotifSettingsActionCreators)
+// Module 18211 (EffectiveNotifSettingsActionCreators)
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import DeclarativeNotificationSettingsRedesignExperiment from "DeclarativeNotificationSettingsRedesignExperiment" /* 15641 */;
+import DeclarativeNotificationSettingsRedesignExperiment from "DeclarativeNotificationSettingsRedesignExperiment" /* 15642 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import NotifSettingsProtoStore from "NotifSettingsProtoStore" /* 15627 */;
+import NotifSettingsProtoStore from "NotifSettingsProtoStore" /* 15628 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5, closure_2, id, sum;
@@ -42,7 +42,7 @@ let obj = function _fetchEffectiveNotifSettings() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c3;
@@ -114,7 +114,7 @@ let obj = function _fetchEffectiveNotifSettings() {
                 c3 = undefined;
               }
               c5 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: "+95" };
             }
           } else if (arg0 === 1) {
             c5 = 3;
@@ -160,14 +160,14 @@ let obj = function _fetchEffectiveNotifSettings() {
                 c3 = undefined;
               }
               c5 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: "+95" };
             } else {
               c3 = 0;
               if (c3 === requestId) {
                 c3 = undefined;
               }
               c5 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: "+95" };
             }
           }
           c3 = 0;
@@ -176,7 +176,7 @@ let obj = function _fetchEffectiveNotifSettings() {
           }
         }
         c5 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       } catch (tmp82) {
         closure_2 = tmp82;
         if (0 === c3) {

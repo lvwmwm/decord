@@ -1,13 +1,13 @@
-// Module ID: 17326
-// Function ID: 17327
+// Module ID: 17327
+// Function ID: 17328
 // Name: QuestPreviewToolSetting
-// Dependencies: [1071, 11884, 1113, 9735, 14655, 17327, 2]
+// Dependencies: [1071, 11884, 1113, 9735, 14656, 17328, 2]
 
-// Module 17326 (QuestPreviewToolSetting)
+// Module 17327 (QuestPreviewToolSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import hooks_QuestHooks from "hooks/QuestHooks" /* 9735 */;
-import QuestsIcon from "QuestsIcon" /* 14655 */;
+import QuestsIcon from "QuestsIcon" /* 14656 */;
 import SettingBuilders from "SettingBuilders" /* 11884 */;
 import size from "module_2" /* 2 */;
 

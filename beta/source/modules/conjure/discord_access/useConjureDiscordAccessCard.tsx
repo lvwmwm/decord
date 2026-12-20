@@ -1,10 +1,10 @@
-// Module ID: 19477
-// Function ID: 19478
+// Module ID: 19478
+// Function ID: 19479
 // Name: useConjureDiscordAccessCard
 // Dependencies: [5, 32, 19, 7807, 5423, 1113, 4381, 504, 7814, 5251, 2]
 // Exports: default
 
-// Module 19477 (useConjureDiscordAccessCard)
+// Module 19478 (useConjureDiscordAccessCard)
 import intl4 from "intl" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import shared from "shared" /* 5251 */;
@@ -133,7 +133,7 @@ export default function useConjureDiscordAccessCard(arg0, arg1, arg2, arg3) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c2;
@@ -195,7 +195,7 @@ export default function useConjureDiscordAccessCard(arg0, arg1, arg2, arg3) {
           closure_129_2(intl3.string(tmp(c2[6]).Mt9ElY));
         }
         c4 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       } catch (tmp30) {
         if (0 === c2) {
           c4 = 3;

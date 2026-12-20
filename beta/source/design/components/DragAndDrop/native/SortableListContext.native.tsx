@@ -1,16 +1,16 @@
-// Module ID: 15029
-// Function ID: 15030
+// Module ID: 15030
+// Function ID: 15031
 // Name: SortableListContext
 // Dependencies: [19, 1082, 2]
 // Exports: useSortableListContext
 
-// Module 15029 (SortableListContext)
+// Module 15030 (SortableListContext)
 import Constants from "Constants" /* 1082 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 const NOOP = Constants.NOOP;
-const obj = { gap: 0, gestureState: "y", dragRegion: "code", dragSource: "Symbol", dropTarget: "displayName", isScrolling: "t", scrollPosition: "find", handleGestureEndCleanup: NOOP, registerItem: NOOP, unregisterItem: NOOP, moveItem: NOOP };
+const obj = { gap: 0, gestureState: "y", dragRegion: "code", dragSource: "hasIcons", dropTarget: "displayName", isScrolling: "t", scrollPosition: "find", handleGestureEndCleanup: NOOP, registerItem: NOOP, unregisterItem: NOOP, moveItem: NOOP };
 const context = react.createContext(obj);
 const result = size.fileFinishedImporting("design/components/DragAndDrop/native/SortableListContext.native.tsx");
 

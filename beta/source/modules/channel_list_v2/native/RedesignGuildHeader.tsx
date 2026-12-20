@@ -1,10 +1,10 @@
-// Module ID: 18433
-// Function ID: 18434
+// Module ID: 18434
+// Function ID: 18435
 // Name: RedesignGuildHeader
-// Dependencies: [19, 17, 5245, 5672, 5799, 1071, 21, 9106, 6050, 5251, 5783, 18434, 5118, 18406, 5800, 5753, 575, 5781, 13080, 5244, 1659, 10621, 18435, 1500, 504, 1507, 5773, 5779, 15385, 1416, 1113, 5958, 18475, 2]
+// Dependencies: [19, 17, 5245, 5672, 5799, 1071, 21, 9106, 6050, 5251, 5783, 18435, 5118, 18407, 5800, 5753, 575, 5781, 13081, 5244, 1659, 10621, 18436, 1500, 504, 1507, 5773, 5779, 15386, 1416, 1113, 5958, 18476, 2]
 // Exports: useRedesignGuildHeaderHeight
 
-// Module 18433 (RedesignGuildHeader)
+// Module 18434 (RedesignGuildHeader)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
@@ -18,11 +18,11 @@ import useFontScale from "useFontScale" /* 5783 */;
 import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5800 */;
 import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9106 */;
 import ThemedGradientDefault from "ThemedGradient" /* 10621 */;
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 13080 */;
-import openGuildActionSheetDefault from "openGuildActionSheet" /* 15385 */;
-import useIsGameCommunityServerPreviewDefault from "useIsGameCommunityServerPreview" /* 18406 */;
-import useStickyServerHeaderSubtitleDefault from "useStickyServerHeaderSubtitle" /* 18434 */;
-import ChannelListStickyHeaderDefault from "ChannelListStickyHeader" /* 18435 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 13081 */;
+import openGuildActionSheetDefault from "openGuildActionSheet" /* 15386 */;
+import useIsGameCommunityServerPreviewDefault from "useIsGameCommunityServerPreview" /* 18407 */;
+import useStickyServerHeaderSubtitleDefault from "useStickyServerHeaderSubtitle" /* 18435 */;
+import ChannelListStickyHeaderDefault from "ChannelListStickyHeader" /* 18436 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;

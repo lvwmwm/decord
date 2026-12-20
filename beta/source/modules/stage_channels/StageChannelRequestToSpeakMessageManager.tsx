@@ -1,9 +1,9 @@
-// Module ID: 20554
-// Function ID: 20555
+// Module ID: 20555
+// Function ID: 20556
 // Name: StageChannelRequestToSpeakMessageManager
-// Dependencies: [502, 5093, 6168, 5176, 5147, 1389, 1071, 7620, 5101, 20555, 1087, 6063, 2]
+// Dependencies: [502, 5093, 6168, 5176, 5147, 1389, 1071, 7620, 5101, 20556, 1087, 6063, 2]
 
-// Module 20554 (StageChannelRequestToSpeakMessageManager)
+// Module 20555 (StageChannelRequestToSpeakMessageManager)
 import Constants from "Constants" /* 1071 */;
 import MessageTypes from "MessageTypes" /* 1087 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

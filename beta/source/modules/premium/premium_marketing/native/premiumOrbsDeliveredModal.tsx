@@ -1,14 +1,14 @@
-// Module ID: 15317
-// Function ID: 15318
+// Module ID: 15318
+// Function ID: 15319
 // Name: premiumOrbsDeliveredModal
-// Dependencies: [19, 8400, 15318, 21, 5670, 15319, 2179, 11, 15321, 2]
+// Dependencies: [19, 8400, 15319, 21, 5670, 15320, 2179, 11, 15322, 2]
 // Exports: anchorOrbsPurchaseStart, openOrbsModalIfDelivered
 
-// Module 15317 (premiumOrbsDeliveredModal)
+// Module 15318 (premiumOrbsDeliveredModal)
 import Fragment from "Fragment" /* 21 */;
-import VirtualCurrencyConstants from "VirtualCurrencyConstants" /* 15318 */;
-import NitroOrbsDeliveredModalDefault from "NitroOrbsDeliveredModal" /* 15319 */;
-import PremiumOrbsDeliveredModalExperimentDefault from "PremiumOrbsDeliveredModalExperiment" /* 15321 */;
+import VirtualCurrencyConstants from "VirtualCurrencyConstants" /* 15319 */;
+import NitroOrbsDeliveredModalDefault from "NitroOrbsDeliveredModal" /* 15320 */;
+import PremiumOrbsDeliveredModalExperimentDefault from "PremiumOrbsDeliveredModalExperiment" /* 15322 */;
 import react from "react" /* 19 */;
 import EntitlementStore from "EntitlementStore" /* 8400 */;
 import size from "module_2" /* 2 */;

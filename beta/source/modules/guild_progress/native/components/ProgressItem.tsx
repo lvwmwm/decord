@@ -1,10 +1,10 @@
-// Module ID: 13507
-// Function ID: 13508
+// Module ID: 13508
+// Function ID: 13509
 // Name: ProgressItem
 // Dependencies: [19, 17, 1071, 21, 5244, 575, 5621, 6880, 1113, 8255, 5958, 5762, 2]
 // Exports: default
 
-// Module 13507 (ProgressItem)
+// Module 13508 (ProgressItem)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

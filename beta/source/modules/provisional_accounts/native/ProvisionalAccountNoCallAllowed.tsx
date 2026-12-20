@@ -1,10 +1,10 @@
-// Module ID: 14716
-// Function ID: 14717
+// Module ID: 14717
+// Function ID: 14718
 // Name: ProvisionalAccountNoCallAllowed
 // Dependencies: [19, 1071, 21, 5244, 5688, 6974, 1113, 2195, 5688, 2]
 // Exports: default
 
-// Module 14716 (ProvisionalAccountNoCallAllowed)
+// Module 14717 (ProvisionalAccountNoCallAllowed)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1113 */;

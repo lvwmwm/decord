@@ -1,9 +1,9 @@
-// Module ID: 12176
-// Function ID: 12177
+// Module ID: 12177
+// Function ID: 12178
 // Name: GameOrganizationCharacterEligibilityStore
 // Dependencies: [11591, 504, 572, 2]
 
-// Module 12176 (GameOrganizationCharacterEligibilityStore)
+// Module 12177 (GameOrganizationCharacterEligibilityStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import fromServerGameOrganization from "fromServerGameOrganization" /* 11591 */;

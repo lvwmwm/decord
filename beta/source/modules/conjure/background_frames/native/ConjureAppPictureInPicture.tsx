@@ -1,19 +1,19 @@
-// Module ID: 20073
-// Function ID: 20074
+// Module ID: 20074
+// Function ID: 20075
 // Name: ConjureAppPictureInPicture
-// Dependencies: [19, 17, 5434, 5115, 1071, 19924, 5435, 11692, 21, 5201, 5244, 575, 20072, 7795, 504, 6708, 5762, 14722, 12937, 6826, 7673, 13903, 20074, 16492, 1659, 13873, 5673, 7024, 1712, 5788, 5773, 1113, 4381, 5304, 19256, 16496, 2]
+// Dependencies: [19, 17, 5434, 5115, 1071, 19925, 5435, 11692, 21, 5201, 5244, 575, 20073, 7795, 504, 6708, 5762, 14723, 12938, 6826, 7673, 13904, 20075, 16493, 1659, 13874, 5673, 7024, 1712, 5788, 5773, 1113, 4381, 5304, 19257, 16497, 2]
 
-// Module 20073 (ConjureAppPictureInPicture)
+// Module 20074 (ConjureAppPictureInPicture)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
 import getGuildIdForEmbeddedSurfaceDefault from "getGuildIdForEmbeddedSurface" /* 7795 */;
 import MorphablePanelConstants from "MorphablePanelConstants" /* 11692 */;
-import conjureFrameSound from "conjureFrameSound" /* 14722 */;
-import ActivityPanelNativeConstants from "ActivityPanelNativeConstants" /* 19924 */;
-import conjureAppPictureInPictureLayout from "conjureAppPictureInPictureLayout" /* 20072 */;
-import conjureAppPictureInPictureActions2 from "conjureAppPictureInPictureActions" /* 20074 */;
+import conjureFrameSound from "conjureFrameSound" /* 14723 */;
+import ActivityPanelNativeConstants from "ActivityPanelNativeConstants" /* 19925 */;
+import conjureAppPictureInPictureLayout from "conjureAppPictureInPictureLayout" /* 20073 */;
+import conjureAppPictureInPictureActions2 from "conjureAppPictureInPictureActions" /* 20075 */;
 import react from "react" /* 19 */;
 import FramesStore from "FramesStore" /* 5434 */;
 import GuildStore from "GuildStore" /* 5115 */;
@@ -74,7 +74,7 @@ function SoundBadge(frame) {
   if (obj.showsFrameSoundToggle(frame)) {
     let VoiceNormalIcon;
     if (frame.data.userMuted) {
-      VoiceNormalIcon = tmp2(12937).VoiceXIcon;
+      VoiceNormalIcon = tmp2(12938).VoiceXIcon;
     } else {
       VoiceNormalIcon = tmp2(6826).VoiceNormalIcon;
     }

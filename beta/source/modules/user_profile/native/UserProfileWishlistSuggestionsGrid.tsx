@@ -1,10 +1,10 @@
-// Module ID: 15971
-// Function ID: 15972
+// Module ID: 15972
+// Function ID: 15973
 // Name: UserProfileWishlistSuggestionsGrid
-// Dependencies: [19, 17, 5245, 8798, 8791, 7719, 1071, 1073, 21, 575, 5244, 504, 15972, 8905, 15788, 7667, 6719, 1271, 15973, 8804, 5671, 8351, 7694, 5776, 13140, 1113, 15974, 1659, 5762, 8106, 6941, 15975, 2]
+// Dependencies: [19, 17, 5245, 8798, 8791, 7719, 1071, 1073, 21, 575, 5244, 504, 15973, 8905, 15789, 7667, 6719, 1271, 15974, 8804, 5671, 8351, 7694, 5776, 13141, 1113, 15975, 1659, 5762, 8106, 6941, 15976, 2]
 // Exports: default
 
-// Module 15971 (UserProfileWishlistSuggestionsGrid)
+// Module 15972 (UserProfileWishlistSuggestionsGrid)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants2 from "Constants" /* 1071 */;
@@ -15,9 +15,9 @@ import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7667 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8351 */;
 import Constants3 from "Constants" /* 8791 */;
-import useCardGridLayoutDefault from "useCardGridLayout" /* 15788 */;
-import useWishlistSuggestionsDismissibleContentDefault from "useWishlistSuggestionsDismissibleContent" /* 15972 */;
-import AddToWishlistGridDefault from "AddToWishlistGrid" /* 15975 */;
+import useCardGridLayoutDefault from "useCardGridLayout" /* 15789 */;
+import useWishlistSuggestionsDismissibleContentDefault from "useWishlistSuggestionsDismissibleContent" /* 15973 */;
+import AddToWishlistGridDefault from "AddToWishlistGrid" /* 15976 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import WishlistStore from "WishlistStore" /* 8798 */;
@@ -138,7 +138,7 @@ function WishlistSuggestionsGridContents(arg0) {
     const obj = trackUserProfileWishlistAction(dependencyMap[17]);
     return obj.v4();
   });
-  const obj4 = trackUserProfileWishlistAction(15973);
+  const obj4 = trackUserProfileWishlistAction(15974);
   const obj5 = { userId, wishlist, numWishlistItemsToRecommend: 15, maxWishlistItemsToShow: 9, source: trackUserProfileWishlistAction(8804).WishlistFetchSource.USER_PROFILE };
   const items2 = obj4.useAddToWishlistGridItems(obj5).items;
   const items3 = [trackUserProfileWishlistAction];
@@ -159,14 +159,14 @@ function WishlistSuggestionsGridContents(arg0) {
   }, items3);
   if (0 === items2.length) {
     const obj6 = { style: tmp3.shopButtonContainer, children: closure_12(Button2, obj7) };
-    obj7 = { size: "md", variant: "secondary", icon: closure_12(tmp(13140).ShopIcon, { size: "sm" }), text: intl3.string(tmp(1113).t.RSyoZu), onPress: callback };
+    obj7 = { size: "md", variant: "secondary", icon: closure_12(tmp(13141).ShopIcon, { size: "sm" }), text: intl3.string(tmp(1113).t.RSyoZu), onPress: callback };
     Button2 = tmp(5776).Button;
     intl3 = tmp(1113).intl;
     tmp13Result = closure_12(View, obj6);
   } else {
     const obj8 = { newValue: obj9, children: closure_13(View, obj10) };
     obj9 = { impressionSessionId: tmp7, surface: "user_profile_wishlist_suggestions_grid", wishlistOwnerId: userId, wishlistId, analyticsLocations };
-    const WishlistAnalyticsProvider = tmp(15974).WishlistAnalyticsProvider;
+    const WishlistAnalyticsProvider = tmp(15975).WishlistAnalyticsProvider;
     obj10 = { style: tmp3.container, entering: null, exiting: null, layout: null, children: items6 };
     ({ entering: obj16.entering, exiting: obj16.exiting, layout: obj16.layout } = memo);
     const obj11 = { style: tmp3.headerRow, children: items4 };
@@ -197,7 +197,7 @@ function WishlistSuggestionsGridContents(arg0) {
     const obj17 = { items: items2, wishlist, analyticsLocations, cardSize: cardWidth };
     items6[1] = closure_12(AddToWishlistGridDefault, obj17);
     const obj18 = { style: tmp3.shopButtonContainer, children: closure_12(Button, obj33) };
-    obj33 = { size: "md", variant: "secondary", icon: closure_12(tmp(13140).ShopIcon, { size: "sm" }), text: intl2.string(tmp(1113).t.RSyoZu), onPress: callback };
+    obj33 = { size: "md", variant: "secondary", icon: closure_12(tmp(13141).ShopIcon, { size: "sm" }), text: intl2.string(tmp(1113).t.RSyoZu), onPress: callback };
     Button = tmp(5776).Button;
     intl2 = tmp(1113).intl;
     items6[2] = closure_12(View, obj18);

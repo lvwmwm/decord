@@ -1,10 +1,10 @@
-// Module ID: 15032
-// Function ID: 15033
+// Module ID: 15033
+// Function ID: 15034
 // Name: UserProfileWidgetReorderList
-// Dependencies: [19, 17, 21, 5244, 1659, 5788, 6696, 15030, 1712, 5673, 7024, 1113, 5253, 7345, 2]
+// Dependencies: [19, 17, 21, 5244, 1659, 5788, 6696, 15031, 1712, 5673, 7024, 1113, 5253, 7345, 2]
 // Exports: default
 
-// Module 15032 (UserProfileWidgetReorderList)
+// Module 15033 (UserProfileWidgetReorderList)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import _mod1659 from "module_1659" /* 1659 */;
@@ -12,7 +12,7 @@ import _mod1712 from "module_1712" /* 1712 */;
 import HapticUtils from "HapticUtils" /* 5673 */;
 import timing_timing from "timing/timing" /* 5788 */;
 import timingPresets from "timingPresets" /* 6696 */;
-import useReorderAutoScroll from "useReorderAutoScroll" /* 15030 */;
+import useReorderAutoScroll from "useReorderAutoScroll" /* 15031 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;

@@ -1,9 +1,9 @@
-// Module ID: 19808
-// Function ID: 19809
+// Module ID: 19809
+// Function ID: 19810
 // Name: ThreadAutoArchiveBottomSheet
 // Dependencies: [19, 5100, 21, 9987, 6946, 1113, 6949, 2]
 
-// Module 19808 (ThreadAutoArchiveBottomSheet)
+// Module 19809 (ThreadAutoArchiveBottomSheet)
 import Fragment from "Fragment" /* 21 */;
 import ChannelConstants from "ChannelConstants" /* 5100 */;
 import TableRadioRow from "TableRadioRow" /* 6949 */;

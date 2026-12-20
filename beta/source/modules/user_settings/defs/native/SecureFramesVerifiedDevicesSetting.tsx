@@ -1,9 +1,9 @@
-// Module ID: 18130
-// Function ID: 18131
+// Module ID: 18131
+// Function ID: 18132
 // Name: SecureFramesVerifiedDevicesSetting
-// Dependencies: [8486, 1071, 11884, 1113, 18131, 2]
+// Dependencies: [8486, 1071, 11884, 1113, 18132, 2]
 
-// Module 18130 (SecureFramesVerifiedDevicesSetting)
+// Module 18131 (SecureFramesVerifiedDevicesSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import SettingsConstants from "SettingsConstants" /* 8486 */;

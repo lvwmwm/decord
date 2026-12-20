@@ -1,14 +1,14 @@
-// Module ID: 14925
-// Function ID: 14926
+// Module ID: 14926
+// Function ID: 14927
 // Name: CustomActivityLinkUtils
-// Dependencies: [5, 14926, 1071, 14928, 1287, 572, 13065, 5363, 2]
+// Dependencies: [5, 14927, 1071, 14929, 1287, 572, 13066, 5363, 2]
 // Exports: getCustomActivityLinkParams, getCustomActivityLinkSession, getOrFetchCustomActivityLink
 
-// Module 14925 (CustomActivityLinkUtils)
+// Module 14926 (CustomActivityLinkUtils)
 import Constants from "Constants" /* 1071 */;
 import utils_FunctionUtils from "utils/FunctionUtils" /* 5363 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import CustomActivityLinksStore from "CustomActivityLinksStore" /* 14926 */;
+import CustomActivityLinksStore from "CustomActivityLinksStore" /* 14927 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 
@@ -34,7 +34,7 @@ let obj = function _fetchCustomActivityLink() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -145,7 +145,7 @@ obj = function _getCustomActivityLinkParams() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -182,7 +182,7 @@ obj = function _getCustomActivityLinkParams() {
           } else if (1 === tmp3) {
             c6 = 0;
             c7 = 3;
-            return { value: { customId: "fileFinishedImporting" }, done: true };
+            return { value: { customId: "isArray" }, done: true };
           } else if (arg0 === 1) {
             c7 = 3;
             throw value;
@@ -193,7 +193,7 @@ obj = function _getCustomActivityLinkParams() {
           } else {
             custom_id = value;
             if (null == custom_id) {
-              obj = { customId: "fileFinishedImporting" };
+              obj = { customId: "isArray" };
             } else {
               obj = { customId: custom_id.custom_id };
             }
@@ -242,7 +242,7 @@ function loadCustomActivityLink(id, linkId) {
           } else {
             dependencyMap = closure_11;
             const signal = abortController.signal;
-            const tmp16Result = tmp16(13065);
+            const tmp16Result = tmp16(13066);
             const result1 = tmp16Result.queueMessageLinkFetch(signal(function*(arg0, value) {
               let closure_1;
               if (c3 === 2) {
@@ -255,7 +255,7 @@ function loadCustomActivityLink(id, linkId) {
                   const obj2 = { value, done: true };
                   return obj2;
                 } else {
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: "+95" };
                 }
               } else {
                 try {
@@ -300,7 +300,7 @@ function loadCustomActivityLink(id, linkId) {
                       }
                     }
                     c3 = 3;
-                    return { value: "JSON", done: "JSON" };
+                    return { value: "JSON", done: "+95" };
                   }
                 } catch (tmp21) {
                   c3 = 3;

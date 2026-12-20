@@ -1,12 +1,12 @@
-// Module ID: 16880
-// Function ID: 16881
+// Module ID: 16881
+// Function ID: 16882
 // Name: AccountDisableSetting
-// Dependencies: [8486, 16879, 11884, 1113, 2]
+// Dependencies: [8486, 16880, 11884, 1113, 2]
 
-// Module 16880 (AccountDisableSetting)
+// Module 16881 (AccountDisableSetting)
 import intl2 from "intl" /* 1113 */;
 import SettingsConstants from "SettingsConstants" /* 8486 */;
-import handleDisableAccountDefault from "handleDisableAccount" /* 16879 */;
+import handleDisableAccountDefault from "handleDisableAccount" /* 16880 */;
 import SettingBuilders from "SettingBuilders" /* 11884 */;
 import size from "module_2" /* 2 */;
 

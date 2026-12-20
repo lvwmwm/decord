@@ -22,7 +22,7 @@ let obj2 = {
   channelType: "AnalyticEvents",
   numMediaItems: "t",
   hasMediaOptions: "code",
-  source: false,
+  source: "CARD_PRIMARY_PRESSED_BG",
   incrementableActions: fromEntries(values.map((item) => {
     const items = [item, 0];
     return items;

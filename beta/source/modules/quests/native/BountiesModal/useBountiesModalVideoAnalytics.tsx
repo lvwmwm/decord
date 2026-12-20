@@ -1,18 +1,18 @@
-// Module ID: 17126
-// Function ID: 17127
+// Module ID: 17127
+// Function ID: 17128
 // Name: useBountiesModalVideoAnalytics
-// Dependencies: [5, 32, 19, 5588, 1071, 9876, 1271, 9753, 9752, 6111, 17127, 9741, 6113, 9758, 1381, 9710, 9906, 17116, 17128, 5998, 6003, 2]
+// Dependencies: [5, 32, 19, 5588, 1071, 9876, 1271, 9753, 9752, 6111, 17128, 9741, 6113, 9758, 1381, 9710, 9906, 17117, 17129, 5998, 6003, 2]
 // Exports: useBountiesModalVideoAnalytics
 
-// Module 17126 (useBountiesModalVideoAnalytics)
+// Module 17127 (useBountiesModalVideoAnalytics)
 import Constants from "Constants" /* 1071 */;
 import MonitoringAgentDefault from "MonitoringAgent" /* 5998 */;
 import MetricEvents from "MetricEvents" /* 6003 */;
 import AdCreativeType from "AdCreativeType" /* 6113 */;
 import AnalyticsActions from "AnalyticsActions" /* 9741 */;
 import VideoQuestUtils from "VideoQuestUtils" /* 9906 */;
-import AdsVideoTypes from "AdsVideoTypes" /* 17116 */;
-import AdsVideoUtils from "AdsVideoUtils" /* 17128 */;
+import AdsVideoTypes from "AdsVideoTypes" /* 17117 */;
+import AdsVideoUtils from "AdsVideoUtils" /* 17129 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -137,7 +137,7 @@ export function useBountiesModalVideoAnalytics(bountyId) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         let c4;
@@ -215,7 +215,7 @@ export function useBountiesModalVideoAnalytics(bountyId) {
               trackAdContentEvent(obj8);
               c4 = 0;
               c6 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: "+95" };
             }
           }
         } catch (tmp30) {

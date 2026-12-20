@@ -1,13 +1,13 @@
-// Module ID: 18205
-// Function ID: 18206
+// Module ID: 18206
+// Function ID: 18207
 // Name: DeclarativeSystemNotifPermissionStore
-// Dependencies: [32, 504, 18206, 18207, 572, 2]
+// Dependencies: [32, 504, 18207, 18208, 572, 2]
 
-// Module 18205 (DeclarativeSystemNotifPermissionStore)
+// Module 18206 (DeclarativeSystemNotifPermissionStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import DeclarativeSystemNotifPermissionHelpersDefault from "DeclarativeSystemNotifPermissionHelpers" /* 18206 */;
-import DeclarativeSystemNotifPermissionAnalytics from "DeclarativeSystemNotifPermissionAnalytics" /* 18207 */;
+import DeclarativeSystemNotifPermissionHelpersDefault from "DeclarativeSystemNotifPermissionHelpers" /* 18207 */;
+import DeclarativeSystemNotifPermissionAnalytics from "DeclarativeSystemNotifPermissionAnalytics" /* 18208 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

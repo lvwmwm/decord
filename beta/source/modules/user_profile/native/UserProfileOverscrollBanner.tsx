@@ -1,10 +1,10 @@
-// Module ID: 15769
-// Function ID: 15770
+// Module ID: 15770
+// Function ID: 15771
 // Name: UserProfileOverscrollBanner
 // Dependencies: [19, 17, 21, 1659, 10776, 8892, 1381, 2]
 // Exports: default
 
-// Module 15769 (UserProfileOverscrollBanner)
+// Module 15770 (UserProfileOverscrollBanner)
 import react_native from "react-native" /* 17 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import UserProfileBannerDefault from "UserProfileBanner" /* 8892 */;

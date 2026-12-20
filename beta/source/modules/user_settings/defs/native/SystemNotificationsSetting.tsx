@@ -1,16 +1,16 @@
-// Module ID: 17681
-// Function ID: 17682
+// Module ID: 17682
+// Function ID: 17683
 // Name: SystemNotificationsSetting
-// Dependencies: [5, 8486, 1071, 6582, 13425, 6596, 13433, 1258, 13421, 11884, 1113, 2]
+// Dependencies: [5, 8486, 1071, 6582, 13426, 6596, 13434, 1258, 13422, 11884, 1113, 2]
 
-// Module 17681 (SystemNotificationsSetting)
+// Module 17682 (SystemNotificationsSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import NativePermissionConstants from "NativePermissionConstants" /* 6582 */;
 import react_nativeDefault from "react-native" /* 6596 */;
 import SettingsConstants from "SettingsConstants" /* 8486 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13425 */;
+import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13426 */;
 import SettingBuilders from "SettingBuilders" /* 11884 */;
 import size from "module_2" /* 2 */;
 
@@ -32,7 +32,7 @@ let obj = function _handleEnableSystemNotification() {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -91,7 +91,7 @@ let obj = function _handleEnableSystemNotification() {
             let result = obj2.openNotificationSettings();
           }
           c3 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp26) {
         c3 = 3;

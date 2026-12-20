@@ -1,10 +1,10 @@
-// Module ID: 17026
-// Function ID: 17027
+// Module ID: 17027
+// Function ID: 17028
 // Name: ConnectedApplicationIdentity
-// Dependencies: [5, 32, 19, 17, 21, 5244, 17027, 1113, 1188, 5762, 11869, 5669, 17034, 5794, 1416, 5778, 7846, 8106, 9368, 6858, 6857, 7712, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5244, 17028, 1113, 1188, 5762, 11869, 5669, 17035, 5794, 1416, 5778, 7846, 8106, 9368, 6858, 6857, 7712, 2]
 // Exports: default
 
-// Module 17026 (ConnectedApplicationIdentity)
+// Module 17027 (ConnectedApplicationIdentity)
 import react_native from "react-native" /* 17 */;
 import intl6 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
@@ -164,7 +164,7 @@ export default function ConnectedApplicationIdentity(identity) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -208,7 +208,7 @@ export default function ConnectedApplicationIdentity(identity) {
               c3 = 0;
             }
             v3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp17) {
           if (0 === c3) {

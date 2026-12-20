@@ -1,9 +1,9 @@
-// Module ID: 19602
-// Function ID: 19603
+// Module ID: 19603
+// Function ID: 19604
 // Name: SearchHistoryStore
 // Dependencies: [9111, 5105, 12, 504, 572, 2]
 
-// Module 19602 (SearchHistoryStore)
+// Module 19603 (SearchHistoryStore)
 import _mod12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

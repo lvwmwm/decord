@@ -110,7 +110,7 @@ export function TwoWayLinkPreConnect(platformType) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c3;
@@ -159,7 +159,7 @@ export function TwoWayLinkPreConnect(platformType) {
             return obj7;
           } else {
             c5 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: "+95" };
           }
         } else if (arg0 === 1) {
           c5 = 3;
@@ -191,7 +191,7 @@ export function TwoWayLinkPreConnect(platformType) {
             closure_129_6.current = state;
           }
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp55) {
         if (0 === c3) {

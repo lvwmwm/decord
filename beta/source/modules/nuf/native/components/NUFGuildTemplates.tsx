@@ -1,10 +1,10 @@
-// Module ID: 13746
-// Function ID: 13747
+// Module ID: 13747
+// Function ID: 13748
 // Name: NUFGuildTemplates
-// Dependencies: [5, 19, 17, 5280, 1071, 13747, 7352, 21, 6635, 13503, 12244, 13748, 13830, 1258, 1266, 6885, 13722, 1099, 13750, 13779, 13322, 1113, 13793, 13794, 13831, 13809, 7369, 2]
+// Dependencies: [5, 19, 17, 5280, 1071, 13748, 7352, 21, 6635, 13504, 12245, 13749, 13831, 1258, 1266, 6885, 13723, 1099, 13751, 13780, 13323, 1113, 13794, 13795, 13832, 13810, 7369, 2]
 // Exports: default
 
-// Module 13746 (NUFGuildTemplates)
+// Module 13747 (NUFGuildTemplates)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
@@ -12,7 +12,7 @@ import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 126
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6635 */;
 import NavigatorHeader from "NavigatorHeader" /* 6885 */;
 import Navigator2 from "Navigator" /* 7369 */;
-import create_guild_CreateGuildConstants from "create_guild/CreateGuildConstants" /* 13747 */;
+import create_guild_CreateGuildConstants from "create_guild/CreateGuildConstants" /* 13748 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import DefaultRouteStore from "DefaultRouteStore" /* 5280 */;
@@ -43,7 +43,7 @@ let obj = function _onCreateGuild() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -84,7 +84,7 @@ let obj = function _onCreateGuild() {
           const obj9 = closure_130_1(closure_130_2[13]);
           obj9.track(closure_130_7.USER_FLOW_TRANSITION, obj10);
           c4 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp8) {
         c4 = 3;
@@ -111,7 +111,7 @@ obj = function _onCreateServer() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -143,7 +143,7 @@ obj = function _onCreateServer() {
             return { value, done: true };
           }
           c3 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         } catch (tmp7) {
           c3 = 3;
           throw tmp7;

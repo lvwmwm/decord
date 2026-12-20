@@ -1,27 +1,27 @@
-// Module ID: 14146
-// Function ID: 14147
+// Module ID: 14147
+// Function ID: 14148
 // Name: PremiumFeaturesBoostingImage
-// Dependencies: [19, 21, 14147, 14148, 5958, 6957, 2]
+// Dependencies: [19, 21, 14148, 14149, 5958, 6957, 2]
 // Exports: PremiumFeaturesBoostingImage
 
-// Module 14146 (PremiumFeaturesBoostingImage)
+// Module 14147 (PremiumFeaturesBoostingImage)
 import Fragment from "Fragment" /* 21 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import react_native from "react-native" /* 6957 */;
-import _modDef14147 from "module_14147" /* 14147 */;
 import _modDef14148 from "module_14148" /* 14148 */;
+import _modDef14149 from "module_14149" /* 14149 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef14147 };
+let obj2 = { uri: _modDef14148 };
 obj[1] = obj2;
-obj[2] = { uri: _modDef14147 };
-({ uri: _modDef14147 });
-obj[3] = { uri: _modDef14148 };
-let closure_5 = { width: 324, height: 187 };
+obj[2] = { uri: _modDef14148 };
 ({ uri: _modDef14148 });
+obj[3] = { uri: _modDef14149 };
+let closure_5 = { width: 324, height: 187 };
+({ uri: _modDef14149 });
 const result = size.fileFinishedImporting("modules/user_settings/premium/native/PremiumFeaturesBoostingImage.tsx");
 
 export function PremiumFeaturesBoostingImage(arg0) {

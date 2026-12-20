@@ -86,7 +86,7 @@ export function TwoWayLinkDiscordConsent(callbackCode) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -152,7 +152,7 @@ export function TwoWayLinkDiscordConsent(callbackCode) {
               v0(code);
             }
             name = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp36) {
           if (0 === v0) {

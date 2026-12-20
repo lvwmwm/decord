@@ -1,10 +1,10 @@
-// Module ID: 16727
-// Function ID: 16728
+// Module ID: 16728
+// Function ID: 16729
 // Name: useFetchNameplate
 // Dependencies: [11861, 2118, 2115, 2]
 // Exports: useFetchNameplate
 
-// Module 16727 (useFetchNameplate)
+// Module 16728 (useFetchNameplate)
 import utils from "utils" /* 2115 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2118 */;
 import useFetchCollectiblesProduct from "useFetchCollectiblesProduct" /* 11861 */;

@@ -1,16 +1,16 @@
-// Module ID: 16906
-// Function ID: 16907
+// Module ID: 16907
+// Function ID: 16908
 // Name: DirectMessageSafetyAlertsSetting
-// Dependencies: [8486, 12572, 11741, 11743, 11884, 1113, 11742, 16907, 2]
+// Dependencies: [8486, 12573, 11741, 11743, 11884, 1113, 11742, 16908, 2]
 
-// Module 16906 (DirectMessageSafetyAlertsSetting)
+// Module 16907 (DirectMessageSafetyAlertsSetting)
 import intl2 from "intl" /* 1113 */;
 import SettingsConstants from "SettingsConstants" /* 8486 */;
 import SelfModInappropriateConversationExperiment from "SelfModInappropriateConversationExperiment" /* 11741 */;
 import useSafetyAlertsSettingOrDefault from "useSafetyAlertsSettingOrDefault" /* 11742 */;
 import InappropriateConversationsDefaultOn from "InappropriateConversationsDefaultOn" /* 11743 */;
-import useUserIsConsideredAdultDefault from "useUserIsConsideredAdult" /* 12572 */;
-import updateDmSafetyAlertsSetting from "updateDmSafetyAlertsSetting" /* 16907 */;
+import useUserIsConsideredAdultDefault from "useUserIsConsideredAdult" /* 12573 */;
+import updateDmSafetyAlertsSetting from "updateDmSafetyAlertsSetting" /* 16908 */;
 import SettingBuilders from "SettingBuilders" /* 11884 */;
 import size from "module_2" /* 2 */;
 

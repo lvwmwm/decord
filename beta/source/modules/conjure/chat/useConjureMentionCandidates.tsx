@@ -1,14 +1,14 @@
-// Module ID: 19493
-// Function ID: 19494
+// Module ID: 19494
+// Function ID: 19495
 // Name: useConjureMentionCandidates
-// Dependencies: [19, 502, 5156, 5115, 1389, 5423, 1071, 504, 15164, 5424, 6634, 19333, 11, 5181, 2]
+// Dependencies: [19, 502, 5156, 5115, 1389, 5423, 1071, 504, 15165, 5424, 6634, 19334, 11, 5181, 2]
 // Exports: default
 
-// Module 19493 (useConjureMentionCandidates)
+// Module 19494 (useConjureMentionCandidates)
 import Constants from "Constants" /* 1071 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5181 */;
 import GuildUtilsDefault from "GuildUtils" /* 6634 */;
-import conjureMentions from "conjureMentions" /* 19333 */;
+import conjureMentions from "conjureMentions" /* 19334 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildMemberStore from "GuildMemberStore" /* 5156 */;

@@ -1,10 +1,10 @@
-// Module ID: 14817
-// Function ID: 14818
+// Module ID: 14818
+// Function ID: 14819
 // Name: useEntranceAnimation
 // Dependencies: [32, 19, 1188, 5788, 1712, 2]
 // Exports: useEntranceAnimation
 
-// Module 14817 (useEntranceAnimation)
+// Module 14818 (useEntranceAnimation)
 import native from "native" /* 1188 */;
 import _mod1712 from "module_1712" /* 1712 */;
 import timing_timing from "timing/timing" /* 5788 */;

@@ -21,7 +21,7 @@ let REQUESTS;
 let metroRequire;
 let tmp;
 let tmp2;
-const f95515 = (acc, id) => {
+const f95518 = (acc, id) => {
   let num;
   const obj = {};
   const merged = Object.assign(acc);
@@ -36,7 +36,7 @@ const f95515 = (acc, id) => {
   obj[id] = obj2;
   return obj;
 };
-const f95516 = (acc, invoice_items) => {
+const f95519 = (acc, invoice_items) => {
   let sku_id;
   let subscription_plan_id;
   if (null != invoice_items.invoice_items) {
@@ -52,7 +52,7 @@ const f95516 = (acc, invoice_items) => {
   }
   return acc;
 };
-const f95517 = (acc, entitlement_id) => {
+const f95520 = (acc, entitlement_id) => {
   acc[entitlement_id.entitlement_id] = entitlement_id;
   return acc;
 };
@@ -185,13 +185,13 @@ function handleInitialLoad(linkedUsers) {
   if (undefined !== totals) {
     closure_16 = totals;
   }
-  closure_35 = guilds.reduce(f95515, closure_35);
+  closure_35 = guilds.reduce(f95518, closure_35);
   processLinkedUsers(linkedUsers);
   if (null != invoices) {
-    closure_32 = invoices.reduce(f95516, {});
+    closure_32 = invoices.reduce(f95519, {});
   }
   if (null != gifts) {
-    closure_33 = gifts.reduce(f95517, {});
+    closure_33 = gifts.reduce(f95520, {});
   }
   if (spendingLimit == null) {
     spendingLimit = null;
@@ -243,12 +243,12 @@ function handleTeenActivityFetch(familyCenterTeenActivity) {
       closure_16 = totals;
     }
     let tmp = closure_35;
-    closure_35 = guilds.reduce(f95515, closure_35);
+    closure_35 = guilds.reduce(f95518, closure_35);
     if (null != invoices) {
-      closure_32 = invoices.reduce(f95516, {});
+      closure_32 = invoices.reduce(f95519, {});
     }
     if (null != gifts) {
-      closure_33 = gifts.reduce(f95517, {});
+      closure_33 = gifts.reduce(f95520, {});
     }
     c21 = false;
     let obj = SnowflakeUtilsDefault;
@@ -277,7 +277,7 @@ function handleTeenActivityMoreFetch(familyCenterTeenActivity) {
       const result = value.set(display_type.event_id, display_type);
     }
   });
-  closure_35 = guilds.reduce(f95515, closure_35);
+  closure_35 = guilds.reduce(f95518, closure_35);
 }
 function handleUserLinkStatusUpdate(linkedUsers) {
   processLinkedUsers(linkedUsers.linkedUsers);
@@ -478,7 +478,7 @@ class FamilyCenterStore extends MobileCacheSnapshotStore {
       let tmp3 = processLinkedUsers(snapshot.linkedUsers);
       const guilds = snapshot.guilds;
       let tmp4 = closure_35;
-      closure_35 = guilds.reduce(f95515, closure_35);
+      closure_35 = guilds.reduce(f95518, closure_35);
       const teenActivity = snapshot.teenActivity;
       const tmp6 = freshTeenActivityWithMap();
       let closure_0 = tmp6;

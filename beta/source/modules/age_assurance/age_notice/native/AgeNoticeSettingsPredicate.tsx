@@ -1,10 +1,10 @@
-// Module ID: 16746
-// Function ID: 16747
+// Module ID: 16747
+// Function ID: 16748
 // Name: AgeNoticeSettingsPredicate
 // Dependencies: [5907, 5908, 2]
 // Exports: useIsAgeNoticeSettingsEnabled
 
-// Module 16746 (AgeNoticeSettingsPredicate)
+// Module 16747 (AgeNoticeSettingsPredicate)
 import AgeNoticeConstants from "AgeNoticeConstants" /* 5907 */;
 import AgeNoticeExperiment from "AgeNoticeExperiment" /* 5908 */;
 import size from "module_2" /* 2 */;

@@ -1,10 +1,10 @@
-// Module ID: 14795
-// Function ID: 14796
+// Module ID: 14796
+// Function ID: 14797
 // Name: MediaMessagePreview
-// Dependencies: [32, 19, 17, 8284, 8310, 5093, 6168, 9013, 1071, 21, 8416, 8698, 5244, 8948, 10060, 1659, 1712, 575, 14796, 504, 11603, 1113, 11, 14797, 11949, 11540, 8457, 12087, 7024, 12227, 12017, 5802, 2]
+// Dependencies: [32, 19, 17, 8284, 8310, 5093, 6168, 9013, 1071, 21, 8416, 8698, 5244, 8948, 10060, 1659, 1712, 575, 14797, 504, 11603, 1113, 11, 14798, 11950, 11540, 8457, 12088, 7024, 12228, 12018, 5802, 2]
 // Exports: default
 
-// Module 14795 (MediaMessagePreview)
+// Module 14796 (MediaMessagePreview)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -14,9 +14,9 @@ import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
 import RowGeneratorDefault from "RowGenerator" /* 8416 */;
 import RowGeneratorTypes from "RowGeneratorTypes" /* 8698 */;
 import messages_MessagesUtils from "messages/MessagesUtils" /* 11540 */;
-import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 11949 */;
-import handleMessagesTapLink from "handleMessagesTapLink" /* 12017 */;
-import showMediaMessagePreviewActionSheetDefault from "showMediaMessagePreviewActionSheet" /* 14797 */;
+import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 11950 */;
+import handleMessagesTapLink from "handleMessagesTapLink" /* 12018 */;
+import showMediaMessagePreviewActionSheetDefault from "showMediaMessagePreviewActionSheet" /* 14798 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

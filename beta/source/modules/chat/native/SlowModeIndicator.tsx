@@ -1,9 +1,9 @@
-// Module ID: 13005
-// Function ID: 13006
+// Module ID: 13006
+// Function ID: 13007
 // Name: SlowModeIndicator
-// Dependencies: [32, 19, 9986, 21, 5244, 575, 504, 9048, 8757, 6866, 5762, 12197, 2]
+// Dependencies: [32, 19, 9986, 21, 5244, 575, 504, 9048, 8757, 6866, 5762, 12198, 2]
 
-// Module 13005 (SlowModeIndicator)
+// Module 13006 (SlowModeIndicator)
 import nativeDefault from "native" /* 575 */;
 import SlowmodeUtils from "SlowmodeUtils" /* 9048 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

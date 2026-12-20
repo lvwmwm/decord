@@ -1,10 +1,10 @@
-// Module ID: 18631
-// Function ID: 18632
+// Module ID: 18632
+// Function ID: 18633
 // Name: useInterestGameSearch
 // Dependencies: [5, 32, 19, 6833, 9040, 6834, 9039, 9619, 9038, 2]
 // Exports: default
 
-// Module 18631 (useInterestGameSearch)
+// Module 18632 (useInterestGameSearch)
 import GameAutocompleteUtils from "GameAutocompleteUtils" /* 6834 */;
 import GameSearchSession from "GameSearchSession" /* 9039 */;
 import GameSearchFilterGroup from "GameSearchFilterGroup" /* 9040 */;
@@ -75,7 +75,7 @@ export default function useInterestGameSearch(arr3) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: "+95" };
           }
         } else {
           let c4;
@@ -105,7 +105,7 @@ export default function useInterestGameSearch(arr3) {
                 } else if (query.signal.aborted) {
                   c4 = 0;
                   c6 = 3;
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: "+95" };
                 } else {
                   results = GameAutocompleteStore.getResults(query, DEFAULT);
                   query = results;
@@ -135,7 +135,7 @@ export default function useInterestGameSearch(arr3) {
               return obj;
             }
             c6 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: "+95" };
           } catch (tmp39) {
             closure_3 = tmp39;
             if (0 === c4) {

@@ -1,17 +1,17 @@
-// Module ID: 13588
-// Function ID: 13589
+// Module ID: 13589
+// Function ID: 13590
 // Name: GuildPowerupsNotificationContainer
-// Dependencies: [17, 21, 5244, 575, 5762, 13589, 13590, 1113, 2913, 13593, 2]
+// Dependencies: [17, 21, 5244, 575, 5762, 13590, 13591, 1113, 2913, 13594, 2]
 // Exports: default
 
-// Module 13588 (GuildPowerupsNotificationContainer)
+// Module 13589 (GuildPowerupsNotificationContainer)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import _modDef2913 from "module_2913" /* 2913 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import useGuildPowerupTier3OverrideConfigDefault from "useGuildPowerupTier3OverrideConfig" /* 13589 */;
-import useGuildPowerupExpiringNotificationsConfigDefault from "useGuildPowerupExpiringNotificationsConfig" /* 13590 */;
+import useGuildPowerupTier3OverrideConfigDefault from "useGuildPowerupTier3OverrideConfig" /* 13590 */;
+import useGuildPowerupExpiringNotificationsConfigDefault from "useGuildPowerupExpiringNotificationsConfig" /* 13591 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
@@ -61,7 +61,7 @@ export default function GuildPowerupsNotificationContainer(guildId) {
     if (shouldShow2) {
       const obj7 = { guildId, powerupNames: null, warnings: null };
       ({ expiringPowerupNames: obj4.powerupNames, warnings: obj4.warnings } = tmp5);
-      shouldShow2 = tmp9(tmp2(13593), obj7);
+      shouldShow2 = tmp9(tmp2(13594), obj7);
     }
     items[2] = shouldShow2;
     tmp7Result = tmp7(tmp8, obj);

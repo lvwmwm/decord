@@ -1,9 +1,9 @@
-// Module ID: 16557
-// Function ID: 16558
+// Module ID: 16558
+// Function ID: 16559
 // Name: components_native/ErrorBoundary
-// Dependencies: [5, 32, 19, 17, 11840, 21, 5244, 504, 12344, 5776, 1113, 5304, 1244, 572, 1188, 10744, 5762, 2]
+// Dependencies: [5, 32, 19, 17, 11840, 21, 5244, 504, 12345, 5776, 1113, 5304, 1244, 572, 1188, 10744, 5762, 2]
 
-// Module 16557 (components_native/ErrorBoundary)
+// Module 16558 (components_native/ErrorBoundary)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl4 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
@@ -45,7 +45,7 @@ function MaybeClearBuildOverride() {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         let c3;
@@ -84,7 +84,7 @@ function MaybeClearBuildOverride() {
               c3 = 0;
             }
             c4 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp13) {
           closure_2 = tmp13;

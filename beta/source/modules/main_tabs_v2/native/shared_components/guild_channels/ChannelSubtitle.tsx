@@ -1,10 +1,10 @@
-// Module ID: 19619
-// Function ID: 19620
+// Module ID: 19620
+// Function ID: 19621
 // Name: guild_channels/ChannelSubtitle
-// Dependencies: [19, 21, 10967, 5762, 18529, 10972, 10980, 2]
+// Dependencies: [19, 21, 10967, 5762, 18530, 10972, 10980, 2]
 // Exports: renderChannelSubtitle
 
-// Module 19619 (guild_channels/ChannelSubtitle)
+// Module 19620 (guild_channels/ChannelSubtitle)
 import Fragment from "Fragment" /* 21 */;
 import ChannelListLayout from "ChannelListLayout" /* 10967 */;
 import MessagePreviewMarkup from "MessagePreviewMarkup" /* 10972 */;

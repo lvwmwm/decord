@@ -1,10 +1,10 @@
-// Module ID: 14532
-// Function ID: 14533
+// Module ID: 14533
+// Function ID: 14534
 // Name: FocusedExpandedControls
-// Dependencies: [19, 17, 5822, 502, 5451, 21, 5244, 575, 1188, 5958, 14533, 14534, 8253, 504, 14535, 1113, 14478, 9305, 9312, 12315, 14536, 13456, 14537, 14538, 2]
+// Dependencies: [19, 17, 5822, 502, 5451, 21, 5244, 575, 1188, 5958, 14534, 14535, 8253, 504, 14536, 1113, 14479, 9305, 9312, 12316, 14537, 13457, 14538, 14539, 2]
 // Exports: AudioRouteButton, DeafenButton, ScreenshareButton, StreamVolumeItem
 
-// Module 14532 (FocusedExpandedControls)
+// Module 14533 (FocusedExpandedControls)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -14,12 +14,12 @@ import FastImageDefault from "FastImage" /* 5958 */;
 import _mod8253 from "module_8253" /* 8253 */;
 import CallsUtils from "CallsUtils" /* 9305 */;
 import showAudioOutputSelector from "showAudioOutputSelector" /* 9312 */;
-import useScreenshareUtilsDefault from "useScreenshareUtils" /* 12315 */;
-import VoiceActionUtils from "VoiceActionUtils" /* 13456 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14533 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 14534 */;
-import useMuteAwareLocalVolumeDefault from "useMuteAwareLocalVolume" /* 14535 */;
-import useDeafStatesDefault from "useDeafStates" /* 14536 */;
+import useScreenshareUtilsDefault from "useScreenshareUtils" /* 12316 */;
+import VoiceActionUtils from "VoiceActionUtils" /* 13457 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14534 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 14535 */;
+import useMuteAwareLocalVolumeDefault from "useMuteAwareLocalVolume" /* 14536 */;
+import useDeafStatesDefault from "useDeafStates" /* 14537 */;
 import react from "react" /* 19 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -37,7 +37,7 @@ let obj3;
 let tmp2;
 let tmp5;
 const intl3 = tmp2(1113);
-const VolumeSliderDefault = tmp5(14478);
+const VolumeSliderDefault = tmp5(14479);
 function ExpandedControlItemIcon(iconSource) {
   let items;
   iconSource = iconSource.iconSource;
@@ -196,7 +196,7 @@ export function DeafenButton(disabled) {
   const tmp3 = useDeafStatesDefault(channel);
   const obj = VoiceActionUtils;
   const deafHandler = obj.createDeafHandler(tmp3);
-  const obj2 = { disabled: flag, onPress: deafHandler.onPress, iconSource: importDefault(deafHandler.deaf ? 14537 : 14538), label: intl.string(intl3.t.wjcRFX) };
+  const obj2 = { disabled: flag, onPress: deafHandler.onPress, iconSource: importDefault(deafHandler.deaf ? 14538 : 14539), label: intl.string(intl3.t.wjcRFX) };
   intl = tmp4(1113).intl;
   return metroImportDefault(ExpandedControlItem, obj2);
 }

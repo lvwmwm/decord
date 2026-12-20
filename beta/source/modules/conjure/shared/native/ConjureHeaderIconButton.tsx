@@ -1,10 +1,10 @@
-// Module ID: 19247
-// Function ID: 19248
+// Module ID: 19248
+// Function ID: 19249
 // Name: ConjureHeaderIconButton
 // Dependencies: [19, 17, 21, 8843, 5244, 6866, 2]
 // Exports: default
 
-// Module 19247 (ConjureHeaderIconButton)
+// Module 19248 (ConjureHeaderIconButton)
 import react_native from "react-native" /* 17 */;
 import ClipView from "ClipView" /* 8843 */;
 import react from "react" /* 19 */;

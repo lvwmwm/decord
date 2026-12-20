@@ -1,13 +1,13 @@
-// Module ID: 12367
-// Function ID: 12368
+// Module ID: 12368
+// Function ID: 12369
 // Name: AcceptStep
-// Dependencies: [5, 32, 19, 17, 11589, 12361, 21, 5244, 575, 12357, 12358, 12359, 1266, 1506, 6885, 12175, 12368, 12376, 5953, 1113, 8048, 8050, 5761, 12363, 5762, 2685, 12378, 2687, 12379, 12366, 6092, 5776, 2]
+// Dependencies: [5, 32, 19, 17, 11589, 12362, 21, 5244, 575, 12358, 12359, 12360, 1266, 1506, 6885, 12176, 12369, 12377, 5953, 1113, 8048, 8050, 5761, 12364, 5762, 2685, 12379, 2687, 12380, 12367, 6092, 5776, 2]
 // Exports: AcceptStep
 
-// Module 12367 (AcceptStep)
+// Module 12368 (AcceptStep)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import GameOrganizationJoinModalConstants from "GameOrganizationJoinModalConstants" /* 12361 */;
+import GameOrganizationJoinModalConstants from "GameOrganizationJoinModalConstants" /* 12362 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -71,7 +71,7 @@ export function AcceptStep(code) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         let c4;
@@ -165,7 +165,7 @@ export function AcceptStep(code) {
             c4 = 0;
             closure_130_5(false);
             c6 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp57) {
           closure_3 = tmp57;

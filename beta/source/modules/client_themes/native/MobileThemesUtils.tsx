@@ -1,10 +1,10 @@
-// Module ID: 16008
-// Function ID: 16009
+// Module ID: 16009
+// Function ID: 16010
 // Name: MobileThemesUtils
-// Dependencies: [1193, 5268, 16009, 1240, 1242, 5269, 1243, 5272, 5273, 1113, 3183, 10622, 504, 2]
+// Dependencies: [1193, 5268, 16010, 1240, 1242, 5269, 1243, 5272, 5273, 1113, 3183, 10622, 504, 2]
 // Exports: getAllMobileThemes, getCustomBackgroundGradient, isHexagonCampaignMobileTheme, isNitroGatedMobileTheme, useAllMobileThemes, useCustomBackgroundGradient, usePerModeCustomBackgroundGradient, useSavedCustomTheme
 
-// Module 16008 (MobileThemesUtils)
+// Module 16009 (MobileThemesUtils)
 import get_initialized from "get initialized" /* 504 */;
 import intl2 from "intl" /* 1113 */;
 import ClientThemesTypes from "ClientThemesTypes" /* 1243 */;
@@ -13,7 +13,7 @@ import HexagonCampaignPerkAvailability from "HexagonCampaignPerkAvailability" /*
 import useCustomThemeDisplaySettings from "useCustomThemeDisplaySettings" /* 10622 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5268 */;
-import SavedCustomThemeStore from "SavedCustomThemeStore" /* 16009 */;
+import SavedCustomThemeStore from "SavedCustomThemeStore" /* 16010 */;
 import CustomThemeMobileStore from "CustomThemeMobileStore" /* 1240 */;
 import ClientThemesConstants from "ClientThemesConstants" /* 1242 */;
 import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5269 */;
@@ -29,7 +29,7 @@ let metroImportDefault;
 let tmp;
 let unpackModuleId;
 const HexagonCampaignUtils = tmp(5272);
-const f111673 = () => {
+const f111676 = () => {
   if (null == closure_0) {
     return null;
   } else {
@@ -50,7 +50,7 @@ const f111673 = () => {
     return tmp3;
   }
 };
-const f111674 = () => savedCustomTheme.getSavedCustomTheme();
+const f111677 = () => savedCustomTheme.getSavedCustomTheme();
 function getCustomThemesName() {
   const intl = intl2.intl;
   return intl.string(_modDef3183.yl1iMm);
@@ -111,7 +111,7 @@ export function usePerModeCustomBackgroundGradient(arg0) {
   _require = arg0;
   const items = [ThemeStore];
   const obj = require("get initialized");
-  return obj.useStateFromStores(items, f111673);
+  return obj.useStateFromStores(items, f111676);
 }
 export function getAllMobileThemes() {
   let id;
@@ -168,7 +168,7 @@ export function useAllMobileThemes(mode) {
   let tmp3 = dependencyMap;
   let obj = require("get initialized");
   const items = [SavedCustomThemeStore];
-  const stateFromStores = obj.useStateFromStores(items, f111674);
+  const stateFromStores = obj.useStateFromStores(items, f111677);
   let tmp5 = null;
   if (null != stateFromStores) {
     tmp5 = stateFromStores;
@@ -186,7 +186,7 @@ export function useAllMobileThemes(mode) {
   const tmp2Result6 = require("get initialized");
   const tmp9 = ThemeStore;
   if (null != mode) {
-    stateFromStores1 = tmp2Result6.useStateFromStores(items1, f111673);
+    stateFromStores1 = tmp2Result6.useStateFromStores(items1, f111676);
   }
   const tmp2Result7 = require("HexagonCampaignPerkAvailability");
   const hexagonCampaignPerkAvailability = tmp2Result7.useHexagonCampaignPerkAvailability(constants.CLIENT_THEME, MobileThemesUtils);
@@ -224,7 +224,7 @@ export function useAllMobileThemes(mode) {
 export function useSavedCustomTheme() {
   const items = [SavedCustomThemeStore];
   const obj = get_initialized;
-  const stateFromStores = obj.useStateFromStores(items, f111674);
+  const stateFromStores = obj.useStateFromStores(items, f111677);
   let tmp2 = null;
   if (null != stateFromStores) {
     tmp2 = stateFromStores;

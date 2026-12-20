@@ -1,10 +1,10 @@
-// Module ID: 17443
-// Function ID: 17444
+// Module ID: 17444
+// Function ID: 17445
 // Name: AppearanceSetting
-// Dependencies: [5268, 1196, 1071, 6050, 504, 1241, 9107, 1113, 3183, 11884, 17444, 17446, 2]
+// Dependencies: [5268, 1196, 1071, 6050, 504, 1241, 9107, 1113, 3183, 11884, 17445, 17447, 2]
 // Exports: useAppearanceSettingTrailing
 
-// Module 17443 (AppearanceSetting)
+// Module 17444 (AppearanceSetting)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1113 */;
@@ -12,7 +12,7 @@ import ThemeConstants from "ThemeConstants" /* 1196 */;
 import ClientThemesUtils from "ClientThemesUtils" /* 1241 */;
 import useThemeDefault from "useTheme" /* 6050 */;
 import useActiveTheme from "useActiveTheme" /* 9107 */;
-import PaintPaletteIcon from "PaintPaletteIcon" /* 17444 */;
+import PaintPaletteIcon from "PaintPaletteIcon" /* 17445 */;
 import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5268 */;
 import SettingBuilders from "SettingBuilders" /* 11884 */;
 import size from "module_2" /* 2 */;

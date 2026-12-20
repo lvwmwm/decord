@@ -1,10 +1,10 @@
-// Module ID: 15841
-// Function ID: 15842
+// Module ID: 15842
+// Function ID: 15843
 // Name: UserProfileActivityVoiceChannel
-// Dependencies: [17, 5111, 5176, 1082, 21, 5244, 1381, 7667, 8905, 5745, 15842, 5858, 504, 6822, 6826, 1113, 6708, 6866, 5953, 7720, 5762, 9262, 9129, 5671, 15843, 2125, 5813, 15554, 1188, 2]
+// Dependencies: [17, 5111, 5176, 1082, 21, 5244, 1381, 7667, 8905, 5745, 15843, 5858, 504, 6822, 6826, 1113, 6708, 6866, 5953, 7720, 5762, 9262, 9129, 5671, 15844, 2125, 5813, 15555, 1188, 2]
 // Exports: default
 
-// Module 15841 (UserProfileActivityVoiceChannel)
+// Module 15842 (UserProfileActivityVoiceChannel)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1082 */;
 import native from "native" /* 1188 */;
@@ -161,7 +161,7 @@ export default function UserProfileActivityVoiceChannel(guild) {
           return tmp(obj);
         }
       };
-      obj.openLazy(asyncRequire(15843, dependencyMap.paths), "UserProfileActivityVoiceChannelUsers", obj2, "stack");
+      obj.openLazy(asyncRequire(15844, dependencyMap.paths), "UserProfileActivityVoiceChannelUsers", obj2, "stack");
     },
     children: tmp13(AvatarPile, obj17)
   };

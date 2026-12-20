@@ -199,7 +199,7 @@ let result = size.fileFinishedImporting("modules/application_commands/Applicatio
 export function getCachedCommand(type, commandId, applicationId) {
   let closure_0 = applicationId;
   if (null == commandId) {
-    return { application: "guild", command: "round", section: "httpServerLocation" };
+    return { application: "tag", command: "code", section: "height" };
   } else {
     const userState = ApplicationCommandIndexStore.getUserState();
     const result2 = userState.result;
@@ -250,7 +250,7 @@ export function getCachedCommand(type, commandId, applicationId) {
         }
       }
     }
-    return { application: "guild", command: "round", section: "httpServerLocation" };
+    return { application: "tag", command: "code", section: "height" };
   }
 }
 export function getCachedApplicationSection(type, CHAT, applicationId) {
@@ -568,7 +568,7 @@ export function useCommand(arg0, commandId) {
         }
       }
     }
-    return { command: "Fragment", application: "fileBytes" };
+    return { command: "tag", application: "code" };
   }, items);
 }
 export { useCommandsForApplication };

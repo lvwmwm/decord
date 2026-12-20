@@ -1,10 +1,10 @@
-// Module ID: 20881
-// Function ID: 20882
+// Module ID: 20882
+// Function ID: 20883
 // Name: useCreatorMonetizationEligibilityItems
-// Dependencies: [5, 19, 1071, 20882, 20883, 1113, 2195, 5946, 20884, 2]
+// Dependencies: [5, 19, 1071, 20883, 20884, 1113, 2195, 5946, 20885, 2]
 // Exports: default
 
-// Module 20881 (useCreatorMonetizationEligibilityItems)
+// Module 20882 (useCreatorMonetizationEligibilityItems)
 import Constants from "Constants" /* 1071 */;
 import intl27 from "intl" /* 1113 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
@@ -43,7 +43,7 @@ export default function useCreatorMonetizationEligibilityItems(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -111,7 +111,7 @@ export default function useCreatorMonetizationEligibilityItems(arg0) {
           tmp12();
         }
         c2 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       } catch (tmp15) {
         c2 = 3;
         throw tmp15;
@@ -217,7 +217,7 @@ export default function useCreatorMonetizationEligibilityItems(arg0) {
         intl9 = tmp23(1113).intl;
         const intl10 = tmp23(1113).intl;
         formatToPlainString = intl10.formatToPlainString;
-        obj8 = { minimumAge: tmp25(20884)(tmp.minimumAgeInDays) };
+        obj8 = { minimumAge: tmp25(20885)(tmp.minimumAgeInDays) };
         Zwv84O = tmp23(1113).t.Zwv84O;
         push3(obj7);
       }

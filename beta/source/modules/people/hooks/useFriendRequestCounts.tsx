@@ -1,10 +1,10 @@
-// Module ID: 19736
-// Function ID: 19737
+// Module ID: 19737
+// Function ID: 19738
 // Name: useFriendRequestCounts
 // Dependencies: [32, 9821, 5186, 504, 2]
 // Exports: getIncomingFriendRequestCount, getOutgoingFriendRequestCount, useIncomingFriendRequestCount
 
-// Module 19736 (useFriendRequestCounts)
+// Module 19737 (useFriendRequestCounts)
 import get_initialized from "get initialized" /* 504 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import GameRelationshipStore from "GameRelationshipStore" /* 9821 */;

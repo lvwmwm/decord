@@ -1,10 +1,10 @@
-// Module ID: 15378
-// Function ID: 15379
+// Module ID: 15379
+// Function ID: 15380
 // Name: ShareAttachments
 // Dependencies: [19, 17, 21, 1659, 5789, 1188, 5244, 575, 5788, 5241, 1113, 11036, 6581, 2]
 // Exports: default
 
-// Module 15378 (ShareAttachments)
+// Module 15379 (ShareAttachments)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;

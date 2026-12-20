@@ -1,10 +1,10 @@
-// Module ID: 17790
-// Function ID: 17791
+// Module ID: 17791
+// Function ID: 17792
 // Name: DevToolsGeneratedTestUsersScreen
-// Dependencies: [5, 32, 19, 17, 17791, 502, 21, 12435, 10895, 12616, 17792, 12617, 17794, 12322, 17796, 15993, 17798, 17800, 17802, 17804, 11186, 17806, 17808, 17810, 17812, 10750, 5244, 575, 5761, 6970, 5776, 5671, 17814, 7653, 7652, 6948, 6857, 6880, 504, 7353, 2]
+// Dependencies: [5, 32, 19, 17, 17792, 502, 21, 12436, 10895, 12617, 17793, 12618, 17795, 12323, 17797, 15994, 17799, 17801, 17803, 17805, 11186, 17807, 17809, 17811, 17813, 10750, 5244, 575, 5761, 6970, 5776, 5671, 17815, 7653, 7652, 6948, 6857, 6880, 504, 7353, 2]
 // Exports: default
 
-// Module 17790 (DevToolsGeneratedTestUsersScreen)
+// Module 17791 (DevToolsGeneratedTestUsersScreen)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import Stack_Stack from "Stack/Stack" /* 5761 */;
@@ -14,28 +14,28 @@ import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAwar
 import SettingsIcon from "SettingsIcon" /* 10750 */;
 import ShieldIcon from "ShieldIcon" /* 10895 */;
 import FoodIcon from "FoodIcon" /* 11186 */;
-import SpeedometerIcon from "SpeedometerIcon" /* 12322 */;
-import UserIcon from "UserIcon" /* 12435 */;
-import GiftIcon from "GiftIcon" /* 12616 */;
-import PiggyBankIcon from "PiggyBankIcon" /* 12617 */;
-import SignPostIcon from "SignPostIcon" /* 15993 */;
-import AchievementsIcon from "AchievementsIcon" /* 17792 */;
-import TreehouseIcon from "TreehouseIcon" /* 17794 */;
-import CompassIcon from "CompassIcon" /* 17796 */;
-import CarIcon from "CarIcon" /* 17798 */;
-import TrainIcon from "TrainIcon" /* 17800 */;
-import TeacupIcon from "TeacupIcon" /* 17802 */;
-import InventoryIcon from "InventoryIcon" /* 17804 */;
-import BurgerIcon from "BurgerIcon" /* 17806 */;
-import MagicDoorIcon from "MagicDoorIcon" /* 17808 */;
-import PawPrintIcon from "PawPrintIcon" /* 17810 */;
-import RecordPlayerIcon from "RecordPlayerIcon" /* 17812 */;
-import GeneratedTestUserActionCreators from "GeneratedTestUserActionCreators" /* 17814 */;
+import SpeedometerIcon from "SpeedometerIcon" /* 12323 */;
+import UserIcon from "UserIcon" /* 12436 */;
+import GiftIcon from "GiftIcon" /* 12617 */;
+import PiggyBankIcon from "PiggyBankIcon" /* 12618 */;
+import SignPostIcon from "SignPostIcon" /* 15994 */;
+import AchievementsIcon from "AchievementsIcon" /* 17793 */;
+import TreehouseIcon from "TreehouseIcon" /* 17795 */;
+import CompassIcon from "CompassIcon" /* 17797 */;
+import CarIcon from "CarIcon" /* 17799 */;
+import TrainIcon from "TrainIcon" /* 17801 */;
+import TeacupIcon from "TeacupIcon" /* 17803 */;
+import InventoryIcon from "InventoryIcon" /* 17805 */;
+import BurgerIcon from "BurgerIcon" /* 17807 */;
+import MagicDoorIcon from "MagicDoorIcon" /* 17809 */;
+import PawPrintIcon from "PawPrintIcon" /* 17811 */;
+import RecordPlayerIcon from "RecordPlayerIcon" /* 17813 */;
+import GeneratedTestUserActionCreators from "GeneratedTestUserActionCreators" /* 17815 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GeneratedTestUsersStore from "GeneratedTestUsersStore" /* 17791 */;
+import GeneratedTestUsersStore from "GeneratedTestUsersStore" /* 17792 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
@@ -81,7 +81,7 @@ function PoolIdInput(onSubmit) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c3;
@@ -126,7 +126,7 @@ function PoolIdInput(onSubmit) {
           closure_128_5(false);
         }
         c4 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       } catch (tmp26) {
         closure_2 = tmp26;
         if (0 === c3) {
@@ -277,7 +277,7 @@ export default function DevToolsGeneratedTestUsersScreen() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -306,7 +306,7 @@ export default function DevToolsGeneratedTestUsersScreen() {
           return obj;
         } else {
           c2 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp8) {
         c2 = 3;

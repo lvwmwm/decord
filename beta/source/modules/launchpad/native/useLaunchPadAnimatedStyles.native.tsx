@@ -1,16 +1,16 @@
-// Module ID: 20019
-// Function ID: 20020
+// Module ID: 20020
+// Function ID: 20021
 // Name: useLaunchPadAnimatedStyles
-// Dependencies: [11880, 1381, 5244, 19084, 13020, 1634, 1659, 5773, 2]
+// Dependencies: [11880, 1381, 5244, 19085, 13021, 1634, 1659, 5773, 2]
 // Exports: default
 
-// Module 20019 (useLaunchPadAnimatedStyles)
+// Module 20020 (useLaunchPadAnimatedStyles)
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import spring_spring from "spring/spring" /* 5773 */;
 import LaunchPadConstants from "LaunchPadConstants" /* 11880 */;
-import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 13020 */;
-import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 19084 */;
+import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 13021 */;
+import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 19085 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;

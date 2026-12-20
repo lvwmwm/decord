@@ -1,10 +1,10 @@
-// Module ID: 15180
-// Function ID: 15181
+// Module ID: 15181
+// Function ID: 15182
 // Name: GuildSelector
 // Dependencies: [19, 17, 1071, 21, 5244, 575, 5671, 9178, 2125, 1113, 1083, 5762, 1188, 8253, 2]
 // Exports: default
 
-// Module 15180 (GuildSelector)
+// Module 15181 (GuildSelector)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

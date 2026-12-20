@@ -1,13 +1,13 @@
-// Module ID: 19658
-// Function ID: 19659
+// Module ID: 19659
+// Function ID: 19660
 // Name: EnglishAnalyzer
-// Dependencies: [12, 19659, 19661, 2]
+// Dependencies: [12, 19660, 19662, 2]
 // Exports: analyze, createASTHighlighter
 
-// Module 19658 (EnglishAnalyzer)
+// Module 19659 (EnglishAnalyzer)
 import _modDef12 from "module_12" /* 12 */;
-import snowballStemmer from "snowballStemmer" /* 19659 */;
-import Search from "Search" /* 19661 */;
+import snowballStemmer from "snowballStemmer" /* 19660 */;
+import Search from "Search" /* 19662 */;
 import size from "module_2" /* 2 */;
 
 function stripPossessive(item10009) {
@@ -99,7 +99,7 @@ function createHighlightMatcher(str, flag) {
   if (flag === undefined) {
     flag = false;
   }
-  let tmp3 = str.length >= Search.SEARCH_PARTIAL_NAME_MATCH_MIN_QUERY_LENGTH && str.length <= tmp(19661).SEARCH_PARTIAL_NAME_MATCH_MAX_QUERY_LENGTH;
+  let tmp3 = str.length >= Search.SEARCH_PARTIAL_NAME_MATCH_MIN_QUERY_LENGTH && str.length <= tmp(19662).SEARCH_PARTIAL_NAME_MATCH_MAX_QUERY_LENGTH;
   const obj = { words: new Set(iter.value()), supportPartialMatches: tmp3 };
   const tmp4 = _modDef12;
   const tmp4Result = tmp4(str.split(/\W+/));

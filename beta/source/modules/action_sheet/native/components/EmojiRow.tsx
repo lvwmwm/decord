@@ -1,10 +1,10 @@
-// Module ID: 12129
-// Function ID: 12130
+// Module ID: 12130
+// Function ID: 12131
 // Name: EmojiRow
-// Dependencies: [19, 17, 7654, 21, 5244, 5671, 5673, 8457, 5188, 6063, 11555, 5753, 575, 12130, 12131, 11541, 12132, 7694, 2]
+// Dependencies: [19, 17, 7654, 21, 5244, 5671, 5673, 8457, 5188, 6063, 11555, 5753, 575, 12131, 12132, 11541, 12133, 7694, 2]
 // Exports: default
 
-// Module 12129 (EmojiRow)
+// Module 12130 (EmojiRow)
 import react_native from "react-native" /* 17 */;
 import ReactionUtils from "ReactionUtils" /* 5188 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
@@ -14,9 +14,9 @@ import ActionSheetConstants from "ActionSheetConstants" /* 7654 */;
 import ReactionActionCreators from "ReactionActionCreators" /* 8457 */;
 import reactions_ReactionUtils from "reactions/ReactionUtils" /* 11541 */;
 import DoubleTapReminderToast from "DoubleTapReminderToast" /* 11555 */;
-import useEmojisForReactionRow from "useEmojisForReactionRow" /* 12130 */;
-import EmojiReactionRowButton2 from "EmojiReactionRowButton" /* 12131 */;
-import DoubleTapEmojiEditNudge2 from "DoubleTapEmojiEditNudge" /* 12132 */;
+import useEmojisForReactionRow from "useEmojisForReactionRow" /* 12131 */;
+import EmojiReactionRowButton2 from "EmojiReactionRowButton" /* 12132 */;
+import DoubleTapEmojiEditNudge2 from "DoubleTapEmojiEditNudge" /* 12133 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;

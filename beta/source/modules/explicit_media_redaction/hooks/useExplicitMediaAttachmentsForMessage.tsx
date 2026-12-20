@@ -1,10 +1,10 @@
-// Module ID: 12108
-// Function ID: 12109
+// Module ID: 12109
+// Function ID: 12110
 // Name: useExplicitMediaAttachmentsForMessage
 // Dependencies: [6168, 563, 11003, 8667, 8672, 2]
 // Exports: useRedactableMediaAttachmentsForMessage, useRedactableMediaEmbedsForMessage
 
-// Module 12108 (useExplicitMediaAttachmentsForMessage)
+// Module 12109 (useExplicitMediaAttachmentsForMessage)
 import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8667 */;
 import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8672 */;
 import MessageStore from "MessageStore" /* 6168 */;

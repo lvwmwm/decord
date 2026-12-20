@@ -1,10 +1,10 @@
-// Module ID: 12116
-// Function ID: 12117
+// Module ID: 12117
+// Function ID: 12118
 // Name: PollVotesActionSheet
-// Dependencies: [32, 5, 19, 17, 5245, 6118, 5093, 6168, 1389, 21, 5244, 575, 504, 1416, 7633, 8567, 6724, 1113, 6866, 5762, 8455, 7024, 12117, 7667, 12123, 11563, 8458, 5857, 5299, 6857, 1188, 9300, 5813, 1659, 5788, 7627, 6050, 5958, 5251, 12124, 12125, 7694, 5671, 7653, 2]
+// Dependencies: [32, 5, 19, 17, 5245, 6118, 5093, 6168, 1389, 21, 5244, 575, 504, 1416, 7633, 8567, 6724, 1113, 6866, 5762, 8455, 7024, 12118, 7667, 12124, 11563, 8458, 5857, 5299, 6857, 1188, 9300, 5813, 1659, 5788, 7627, 6050, 5958, 5251, 12125, 12126, 7694, 5671, 7653, 2]
 // Exports: default
 
-// Module 12116 (PollVotesActionSheet)
+// Module 12117 (PollVotesActionSheet)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
@@ -18,7 +18,7 @@ import MarkupUtilsDefault from "MarkupUtils" /* 6724 */;
 import EmojiDefault from "Emoji" /* 7633 */;
 import PollsUtils from "PollsUtils" /* 8455 */;
 import PollTextUtils from "PollTextUtils" /* 8567 */;
-import formatPollMessageChatData from "formatPollMessageChatData" /* 12117 */;
+import formatPollMessageChatData from "formatPollMessageChatData" /* 12118 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
@@ -195,7 +195,7 @@ function PollVotesHeader(message) {
           let obj = { value, done: true };
           return obj;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -309,11 +309,11 @@ function PollVotesHeader(message) {
               }
               ref2.current = true;
               c3 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: "+95" };
             }
           }
           c3 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         } catch (tmp29) {
           c3 = 3;
           throw tmp29;
@@ -497,9 +497,9 @@ function NoResults() {
   const tmp5 = gesture;
   const tmp6 = metroRequire;
   if (obj3.isThemeDark(tmp4)) {
-    tmp2Result = tmp2(12124);
-  } else {
     tmp2Result = tmp2(12125);
+  } else {
+    tmp2Result = tmp2(12126);
   }
   items = [map1(tmp8, obj2), , ];
   const obj4 = { style: tmp.noResultsTitle, variant: "heading-sm/semibold", color: "mobile-text-heading-primary", children: intl.string(intl3.t.vhQK3o) };

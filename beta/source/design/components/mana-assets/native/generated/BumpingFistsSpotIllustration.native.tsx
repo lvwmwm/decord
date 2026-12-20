@@ -1,26 +1,26 @@
-// Module ID: 15799
-// Function ID: 15800
+// Module ID: 15800
+// Function ID: 15801
 // Name: BumpingFistsSpotIllustration
-// Dependencies: [19, 21, 15800, 15801, 15802, 6957, 5958, 2]
+// Dependencies: [19, 21, 15801, 15802, 15803, 6957, 5958, 2]
 // Exports: BumpingFistsSpotIllustration
 
-// Module 15799 (BumpingFistsSpotIllustration)
+// Module 15800 (BumpingFistsSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
 import react_native from "react-native" /* 6957 */;
-import _modDef15800 from "module_15800" /* 15800 */;
 import _modDef15801 from "module_15801" /* 15801 */;
 import _modDef15802 from "module_15802" /* 15802 */;
+import _modDef15803 from "module_15803" /* 15803 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef15800 };
+let obj2 = { uri: _modDef15801 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef15801 };
+let obj3 = { uri: _modDef15802 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef15802 };
-({ uri: _modDef15802 });
+obj[3] = { uri: _modDef15803 };
+({ uri: _modDef15803 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/BumpingFistsSpotIllustration.native.tsx");
 

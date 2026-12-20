@@ -1,16 +1,16 @@
-// Module ID: 13573
-// Function ID: 13574
+// Module ID: 13574
+// Function ID: 13575
 // Name: GuildPowerupsDeactivateAlert
-// Dependencies: [17, 21, 5244, 575, 13574, 13575, 13576, 5688, 6974, 1113, 2913, 5688, 5762, 2]
+// Dependencies: [17, 21, 5244, 575, 13575, 13576, 13577, 5688, 6974, 1113, 2913, 5688, 5762, 2]
 // Exports: default
 
-// Module 13573 (GuildPowerupsDeactivateAlert)
+// Module 13574 (GuildPowerupsDeactivateAlert)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef2913 from "module_2913" /* 2913 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import useGuildPowerupOnDeactivateDefault from "useGuildPowerupOnDeactivate" /* 13574 */;
-import useDeactivateWarningTextDefault from "useDeactivateWarningText" /* 13575 */;
+import useGuildPowerupOnDeactivateDefault from "useGuildPowerupOnDeactivate" /* 13575 */;
+import useDeactivateWarningTextDefault from "useDeactivateWarningText" /* 13576 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;

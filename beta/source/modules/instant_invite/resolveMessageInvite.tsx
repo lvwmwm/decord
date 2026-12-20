@@ -1,15 +1,15 @@
-// Module ID: 20459
-// Function ID: 20460
+// Module ID: 20460
+// Function ID: 20461
 // Name: resolveMessageInvite
-// Dependencies: [32, 5, 5860, 1071, 3, 15150, 5861, 510, 7988, 13065, 2]
+// Dependencies: [32, 5, 5860, 1071, 3, 15151, 5861, 510, 7988, 13066, 2]
 // Exports: default, isMessageInviteBudgetSpent, watchMessageInvite
 
-// Module 20459 (resolveMessageInvite)
+// Module 20460 (resolveMessageInvite)
 import LoggerDefault from "Logger" /* 3 */;
 import Storage2 from "Storage" /* 510 */;
 import Constants from "Constants" /* 1071 */;
 import InviteCodeUtils from "InviteCodeUtils" /* 5861 */;
-import inviteLookupCooldown from "inviteLookupCooldown" /* 15150 */;
+import inviteLookupCooldown from "inviteLookupCooldown" /* 15151 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import InviteStore from "InviteStore" /* 5860 */;
@@ -309,7 +309,7 @@ function isMessageInviteLookupPending(inviteKey) {
 }
 function tryReserve(arg0, arg1, aborted) {
   let closure_0;
-  const f122557 = (fn) => {
+  const f122560 = (fn) => {
     inviteKey = fn;
     function abort() {
       set.delete(obj);
@@ -376,7 +376,7 @@ function tryReserve(arg0, arg1, aborted) {
             let closure_1 = aborted;
             const self3 = this;
             const self4 = this;
-            str4 = new Promise(f122557);
+            str4 = new Promise(f122560);
           } else {
             str4 = "reserved";
             if (length + tmp3.size >= tmp10) {
@@ -384,7 +384,7 @@ function tryReserve(arg0, arg1, aborted) {
               closure_1 = aborted;
               const self = this;
               const self2 = this;
-              str4 = new Promise(f122557);
+              str4 = new Promise(f122560);
             }
           }
           str3 = str4;
@@ -410,7 +410,7 @@ let obj = function _resolveMessageInvite() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -488,7 +488,7 @@ obj = function _resolveWithReservation() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -727,7 +727,7 @@ export function watchMessageInvite(arg0, extraOptions, arg2, arg3) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         let c2;
@@ -806,7 +806,7 @@ export function watchMessageInvite(arg0, extraOptions, arg2, arg3) {
             }
           }
           c4 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         } catch (tmp54) {
           if (0 === c2) {
             c4 = 3;
@@ -863,7 +863,7 @@ export function watchMessageInvite(arg0, extraOptions, arg2, arg3) {
   if (signal != null) {
     const listener = signal.addEventListener("abort", cancelOrphanedLookup, { once: true });
   }
-  const f122559 = () => {
+  const f122562 = () => {
     const signal = obj.signal;
     const tmp = obj;
     if (signal != null) {
@@ -889,7 +889,7 @@ export function watchMessageInvite(arg0, extraOptions, arg2, arg3) {
   retry();
   return () => {
     abortController.abort();
-    f122559();
+    f122562();
     set1.delete(retry);
     const tmp4 = 0 === set1.size && null != c3;
     if (tmp4) {

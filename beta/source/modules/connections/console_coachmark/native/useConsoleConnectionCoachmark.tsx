@@ -1,14 +1,14 @@
-// Module ID: 19770
-// Function ID: 19771
+// Module ID: 19771
+// Function ID: 19772
 // Name: useConsoleConnectionCoachmark
-// Dependencies: [32, 19, 5090, 19771, 9720, 5076, 1113, 575, 5671, 19772, 2125, 19774, 2]
+// Dependencies: [32, 19, 5090, 19772, 9720, 5076, 1113, 575, 5671, 19773, 2125, 19775, 2]
 // Exports: useConsoleConnectionCoachmark
 
-// Module 19770 (useConsoleConnectionCoachmark)
+// Module 19771 (useConsoleConnectionCoachmark)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
-import _modDef19774 from "module_19774" /* 19774 */;
+import _modDef19775 from "module_19775" /* 19775 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

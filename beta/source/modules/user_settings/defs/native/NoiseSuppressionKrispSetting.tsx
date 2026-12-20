@@ -1,14 +1,14 @@
-// Module ID: 17437
-// Function ID: 17438
+// Module ID: 17438
+// Function ID: 17439
 // Name: NoiseSuppressionKrispSetting
-// Dependencies: [2137, 8486, 14493, 14494, 1113, 504, 11884, 2]
+// Dependencies: [2137, 8486, 14494, 14495, 1113, 504, 11884, 2]
 
-// Module 17437 (NoiseSuppressionKrispSetting)
+// Module 17438 (NoiseSuppressionKrispSetting)
 import get_initialized from "get initialized" /* 504 */;
 import intl4 from "intl" /* 1113 */;
 import SettingsConstants from "SettingsConstants" /* 8486 */;
-import UserSettingsVoiceUtils from "UserSettingsVoiceUtils" /* 14493 */;
-import NoiseCancellationUtils from "NoiseCancellationUtils" /* 14494 */;
+import UserSettingsVoiceUtils from "UserSettingsVoiceUtils" /* 14494 */;
+import NoiseCancellationUtils from "NoiseCancellationUtils" /* 14495 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
 import SettingBuilders from "SettingBuilders" /* 11884 */;
 import size from "module_2" /* 2 */;

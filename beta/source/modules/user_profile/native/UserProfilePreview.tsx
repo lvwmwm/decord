@@ -1,7 +1,7 @@
 // Module ID: 8883
 // Function ID: 8884
 // Name: UserProfilePreview
-// Dependencies: [32, 19, 17, 8717, 7719, 21, 5244, 575, 504, 8810, 8884, 8886, 8887, 8795, 8723, 8888, 8726, 8722, 8891, 8853, 5304, 8854, 8859, 8892, 8834, 8901, 14821, 14823, 14836, 14846, 8832, 2]
+// Dependencies: [32, 19, 17, 8717, 7719, 21, 5244, 575, 504, 8810, 8884, 8886, 8887, 8795, 8723, 8888, 8726, 8722, 8891, 8853, 5304, 8854, 8859, 8892, 8834, 8901, 14822, 14824, 14837, 14847, 8832, 2]
 // Exports: default
 
 // Module 8883 (UserProfilePreview)
@@ -293,7 +293,7 @@ export default function UserProfilePreview(compact) {
   items7 = [, , ];
   ({ profileContentWrapper: arr9[0], profileContent: arr9[1] } = tmp9);
   let tmp42 = !tmp31Result5;
-  const tmp4Result9 = isPremiumTryItOut(14821);
+  const tmp4Result9 = isPremiumTryItOut(14822);
   if (!tmp31Result5) {
     tmp42 = { paddingTop };
     const obj15 = { paddingTop };
@@ -302,11 +302,11 @@ export default function UserProfilePreview(compact) {
   if (tmp31Result5) {
     const obj16 = { customStatusActivity, themeType: constants.PREVIEW, hasCustomProfileTheme: null != primaryColor, style: null, emojiOnlyStyle: null };
     ({ customStatusBubble: obj18.style, emojiOnlyCustomStatusBubble: obj18.emojiOnlyStyle } = tmp9);
-    tmp31Result5 = tmp31(tmp4(14823), obj16);
+    tmp31Result5 = tmp31(tmp4(14824), obj16);
   }
   items8 = [tmp31Result5, , ];
   const obj17 = { user, themeType: constants.PREVIEW, displayName, pronouns: tmp47, badges: items1, badgeContainerBackground: containerBackground, showBadgeToastOnPress: false, pendingDisplayNameStyles, primaryGuildOverride: tmp49, guildId, hideBadges: flag3, stableDisplayNameHeight: flag6 };
-  const tmp4Result10 = isPremiumTryItOut(14836);
+  const tmp4Result10 = isPremiumTryItOut(14837);
   if (displayName == null) {
     displayName = pendingGlobalName;
   }
@@ -332,7 +332,7 @@ export default function UserProfilePreview(compact) {
     items9 = [tmp9.card, tmp8.aboutMeCard, ];
     const obj20 = { backgroundColor: containerBackground };
     items9[2] = obj20;
-    tmp31Result6 = tmp31(tmp4(14846), obj19);
+    tmp31Result6 = tmp31(tmp4(14847), obj19);
   }
   items8[2] = tmp31Result6;
   items6[1] = closure_10(tmp4Result9, obj14);

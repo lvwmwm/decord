@@ -1,8 +1,8 @@
-// Module ID: 12853
-// Function ID: 12854
+// Module ID: 12854
+// Function ID: 12855
 // Dependencies: [2]
 
-// Module 12853
+// Module 12854
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_wearable_11_deviantTail.webp.js");

@@ -1,9 +1,9 @@
-// Module ID: 15736
-// Function ID: 15737
+// Module ID: 15737
+// Function ID: 15738
 // Name: ChannelSKUStore
 // Dependencies: [504, 572, 2]
 
-// Module 15736 (ChannelSKUStore)
+// Module 15737 (ChannelSKUStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

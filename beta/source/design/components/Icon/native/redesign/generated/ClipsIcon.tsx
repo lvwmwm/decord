@@ -1,14 +1,14 @@
-// Module ID: 17053
-// Function ID: 17054
+// Module ID: 17054
+// Function ID: 17055
 // Name: ClipsIcon
-// Dependencies: [19, 21, 575, 5957, 17054, 2]
+// Dependencies: [19, 21, 575, 5957, 17055, 2]
 // Exports: ClipsIcon
 
-// Module 17053 (ClipsIcon)
+// Module 17054 (ClipsIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 5957 */;
-import AssetRegistry from "AssetRegistry" /* 17054 */;
+import AssetRegistry from "AssetRegistry" /* 17055 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

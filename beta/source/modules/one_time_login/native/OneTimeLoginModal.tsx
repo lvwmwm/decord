@@ -1,10 +1,10 @@
-// Module ID: 15331
-// Function ID: 15332
+// Module ID: 15332
+// Function ID: 15333
 // Name: OneTimeLoginModal
-// Dependencies: [5, 19, 17, 502, 1389, 1071, 1242, 21, 5244, 575, 1634, 1500, 1361, 1258, 5809, 5415, 1099, 5684, 5688, 6974, 1113, 5688, 5910, 10621, 5409, 5958, 15332, 5762, 7323, 2]
+// Dependencies: [5, 19, 17, 502, 1389, 1071, 1242, 21, 5244, 575, 1634, 1500, 1361, 1258, 5809, 5415, 1099, 5684, 5688, 6974, 1113, 5688, 5910, 10621, 5409, 5958, 15333, 5762, 7323, 2]
 // Exports: default
 
-// Module 15331 (OneTimeLoginModal)
+// Module 15332 (OneTimeLoginModal)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import ClientThemesConstants from "ClientThemesConstants" /* 1242 */;
@@ -183,7 +183,7 @@ export default function OneTimeLoginModal(token) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c3;
@@ -258,7 +258,7 @@ export default function OneTimeLoginModal(token) {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp41) {
         bottom = tmp41;
@@ -282,7 +282,7 @@ export default function OneTimeLoginModal(token) {
   items6 = [closure_12(tmp11, obj2), ];
   let obj4 = { style: tmp.container, children: items9 };
   let obj5 = { style: tmp.centerContent, children: items7 };
-  let obj6 = { source: token(15332), style: tmp.logo };
+  let obj6 = { source: token(15333), style: tmp.logo };
   const tmp12 = FastImageDefault;
   items7 = [closure_12(tmp12, obj6), ];
   let obj7 = { style: tmp.loadingContainer, children: items8 };

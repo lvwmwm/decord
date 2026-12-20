@@ -1,10 +1,10 @@
-// Module ID: 19527
-// Function ID: 19528
+// Module ID: 19528
+// Function ID: 19529
 // Name: pickAndImportConjureProject
-// Dependencies: [5, 19242, 5952, 1113, 4381, 19528, 2]
+// Dependencies: [5, 19243, 5952, 1113, 4381, 19529, 2]
 // Exports: default
 
-// Module 19527 (pickAndImportConjureProject)
+// Module 19528 (pickAndImportConjureProject)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -30,7 +30,7 @@ let obj = function _pickAndImportConjureProject() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         let tmp49;

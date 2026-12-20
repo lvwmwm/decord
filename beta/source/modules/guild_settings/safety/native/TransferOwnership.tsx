@@ -1,10 +1,10 @@
-// Module ID: 12536
-// Function ID: 12537
+// Module ID: 12537
+// Function ID: 12538
 // Name: TransferOwnership
-// Dependencies: [5, 32, 19, 17, 1389, 12535, 1071, 21, 5244, 575, 5753, 1506, 504, 38, 9251, 12533, 5952, 5857, 6708, 5762, 5958, 12537, 1188, 1113, 5299, 6948, 6856, 5776, 2]
+// Dependencies: [5, 32, 19, 17, 1389, 12536, 1071, 21, 5244, 575, 5753, 1506, 504, 38, 9251, 12534, 5952, 5857, 6708, 5762, 5958, 12538, 1188, 1113, 5299, 6948, 6856, 5776, 2]
 // Exports: default
 
-// Module 12536 (TransferOwnership)
+// Module 12537 (TransferOwnership)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 1188 */;
@@ -15,7 +15,7 @@ import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1389 */;
-import TransferOwnershipConstants from "TransferOwnershipConstants" /* 12535 */;
+import TransferOwnershipConstants from "TransferOwnershipConstants" /* 12536 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
@@ -87,7 +87,7 @@ export default function TransferOwnership(guild) {
           let obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -140,7 +140,7 @@ export default function TransferOwnership(guild) {
             closure_128_2.push(constants.CONFIRM_EMAIL_CODE);
           }
           c2 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         } catch (tmp22) {
           c2 = 3;
           throw tmp22;
@@ -194,7 +194,7 @@ export default function TransferOwnership(guild) {
   let obj5 = { style: tmp5.background, keyboardShouldPersistTaps: "handled", alwaysBounceVertical: false, children: null };
   const obj6 = { style: { paddingTop: toUser(575).space.PX_16, paddingHorizontal: token }, children: null };
   const obj8 = { style: tmp5.header, children: null };
-  const obj9 = { source: toUser(12537), style: tmp5.arrow };
+  const obj9 = { source: toUser(12538), style: tmp5.arrow };
   ({ paddingTop: toUser(575).space.PX_16, paddingHorizontal: token });
   let tmp15 = toUser(5958);
   const items1 = [closure_12(tmp15, obj9), , , ];

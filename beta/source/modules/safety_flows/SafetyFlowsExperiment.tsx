@@ -1,10 +1,10 @@
-// Module ID: 20486
-// Function ID: 20487
+// Module ID: 20487
+// Function ID: 20488
 // Name: SafetyFlowsExperiment
 // Dependencies: [1454, 2]
 // Exports: isEligibleForSafetyFlowsExperiment, useIsEligibleForSafetyFlowsExperiment
 
-// Module 20486 (SafetyFlowsExperiment)
+// Module 20487 (SafetyFlowsExperiment)
 import apex_ApexExperimentDefault from "apex/ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

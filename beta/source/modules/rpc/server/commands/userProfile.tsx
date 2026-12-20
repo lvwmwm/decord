@@ -1,17 +1,17 @@
-// Module ID: 16463
-// Function ID: 16464
+// Module ID: 16464
+// Function ID: 16465
 // Name: commands/userProfile
-// Dependencies: [5, 5920, 1071, 16428, 16403, 16464, 16429, 16465, 16411, 2]
+// Dependencies: [5, 5920, 1071, 16429, 16404, 16465, 16430, 16466, 16412, 2]
 
-// Module 16463 (commands/userProfile)
+// Module 16464 (commands/userProfile)
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 5920 */;
-import validateEmbeddedAppFrameDefault from "validateEmbeddedAppFrame" /* 16403 */;
-import _asyncToGeneratorDefault from "_asyncToGenerator" /* 16428 */;
-import socketFrameVisibility from "socketFrameVisibility" /* 16429 */;
-import getFrameProfileContextDefault from "getFrameProfileContext" /* 16464 */;
+import validateEmbeddedAppFrameDefault from "validateEmbeddedAppFrame" /* 16404 */;
+import _asyncToGeneratorDefault from "_asyncToGenerator" /* 16429 */;
+import socketFrameVisibility from "socketFrameVisibility" /* 16430 */;
+import getFrameProfileContextDefault from "getFrameProfileContext" /* 16465 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16411 */;
+import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16412 */;
 import size from "module_2" /* 2 */;
 
 let c3, c4, userId;
@@ -35,7 +35,7 @@ let value = function _openUserProfileForSocket() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {

@@ -1,13 +1,13 @@
-// Module ID: 17608
-// Function ID: 17609
+// Module ID: 17609
+// Function ID: 17610
 // Name: EnableReducedMotionSetting
-// Dependencies: [5245, 8486, 504, 16378, 11884, 1113, 2]
+// Dependencies: [5245, 8486, 504, 16379, 11884, 1113, 2]
 
-// Module 17608 (EnableReducedMotionSetting)
+// Module 17609 (EnableReducedMotionSetting)
 import get_initialized from "get initialized" /* 504 */;
 import intl2 from "intl" /* 1113 */;
 import SettingsConstants from "SettingsConstants" /* 8486 */;
-import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16378 */;
+import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16379 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import SettingBuilders from "SettingBuilders" /* 11884 */;
 import size from "module_2" /* 2 */;

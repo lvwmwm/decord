@@ -1,16 +1,16 @@
-// Module ID: 17327
-// Function ID: 17328
+// Module ID: 17328
+// Function ID: 17329
 // Name: SettingsQuestPreviewScreen
-// Dependencies: [32, 19, 17, 9702, 1193, 21, 575, 5244, 1507, 504, 17328, 17330, 1113, 8878, 9286, 9738, 572, 17331, 9287, 13655, 17337, 2]
+// Dependencies: [32, 19, 17, 9702, 1193, 21, 575, 5244, 1507, 504, 17329, 17331, 1113, 8878, 9286, 9738, 572, 17332, 9287, 13656, 17338, 2]
 // Exports: default
 
-// Module 17327 (SettingsQuestPreviewScreen)
+// Module 17328 (SettingsQuestPreviewScreen)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
 import QuestActionCreators from "QuestActionCreators" /* 9738 */;
-import QuestCardPreview from "QuestCardPreview" /* 17328 */;
-import QuestEmbedPreview from "QuestEmbedPreview" /* 17330 */;
+import QuestCardPreview from "QuestCardPreview" /* 17329 */;
+import QuestEmbedPreview from "QuestEmbedPreview" /* 17331 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

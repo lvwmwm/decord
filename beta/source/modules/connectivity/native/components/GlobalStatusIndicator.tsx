@@ -1,10 +1,10 @@
-// Module ID: 14407
-// Function ID: 14408
+// Module ID: 14408
+// Function ID: 14409
 // Name: GlobalStatusIndicator
-// Dependencies: [19, 17, 5672, 5433, 10958, 5093, 5449, 21, 14405, 504, 10920, 9129, 1113, 14408, 1659, 14403, 2]
+// Dependencies: [19, 17, 5672, 5433, 10958, 5093, 5449, 21, 14406, 504, 10920, 9129, 1113, 14409, 1659, 14404, 2]
 // Exports: default, useGlobalStatusIndicatorHeightSharedValue
 
-// Module 14407 (GlobalStatusIndicator)
+// Module 14408 (GlobalStatusIndicator)
 import _mod1659 from "module_1659" /* 1659 */;
 import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9129 */;
 import react from "react" /* 19 */;

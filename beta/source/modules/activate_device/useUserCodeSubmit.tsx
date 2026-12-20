@@ -1,11 +1,11 @@
-// Module ID: 15357
-// Function ID: 15358
+// Module ID: 15358
+// Function ID: 15359
 // Name: useUserCodeSubmit
-// Dependencies: [5, 32, 19, 15356, 1113, 7907, 2]
+// Dependencies: [5, 32, 19, 15357, 1113, 7907, 2]
 // Exports: useUserCodeSubmit
 
-// Module 15357 (useUserCodeSubmit)
-import OAuthConstants2 from "OAuthConstants" /* 15356 */;
+// Module 15358 (useUserCodeSubmit)
+import OAuthConstants2 from "OAuthConstants" /* 15357 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -60,7 +60,7 @@ export function useUserCodeSubmit(arr, onUserCodeAccepted, onClose) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c3;
@@ -119,7 +119,7 @@ export function useUserCodeSubmit(arr, onUserCodeAccepted, onClose) {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp35) {
         closure_2 = tmp35;

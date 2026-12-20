@@ -150,7 +150,7 @@ export function useRiveFile(src, arg1) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         let c3;
@@ -303,7 +303,7 @@ export function useRiveFile(src, arg1) {
             riveFile = value;
           }
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         } catch (tmp46) {
           closure_2 = tmp46;
           if (0 === c3) {

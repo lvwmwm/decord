@@ -1,15 +1,15 @@
-// Module ID: 12168
-// Function ID: 12169
+// Module ID: 12169
+// Function ID: 12170
 // Name: useMemberListAction
-// Dependencies: [32, 19, 17, 11592, 5093, 5176, 5186, 1389, 10619, 1071, 11589, 21, 5244, 563, 12169, 12170, 9205, 12172, 12177, 7420, 12178, 12189, 12190, 1113, 10898, 10897, 5275, 5076, 12192, 12199, 10750, 12200, 2024, 10728, 5761, 8255, 12204, 12206, 2685, 2]
+// Dependencies: [32, 19, 17, 11592, 5093, 5176, 5186, 1389, 10619, 1071, 11589, 21, 5244, 563, 12170, 12171, 9205, 12173, 12178, 7420, 12179, 12190, 12191, 1113, 10898, 10897, 5275, 5076, 12193, 12200, 10750, 12201, 2024, 10728, 5761, 8255, 12205, 12207, 2685, 2]
 // Exports: default
 
-// Module 12168 (useMemberListAction)
+// Module 12169 (useMemberListAction)
 import react_native from "react-native" /* 17 */;
 import UsersFastListConstants from "UsersFastListConstants" /* 10619 */;
 import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11589 */;
-import isGameOrganizationInviteRecipientDefault from "isGameOrganizationInviteRecipient" /* 12169 */;
-import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 12178 */;
+import isGameOrganizationInviteRecipientDefault from "isGameOrganizationInviteRecipient" /* 12170 */;
+import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 12179 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 11592 */;
@@ -37,7 +37,7 @@ const USERS_LIST_PADDING_BETWEEN_SECTIONS = UsersFastListConstants.USERS_LIST_PA
 ({ Permissions: closure_12, AnalyticsSections: map1, InstantInviteSources: closure_14 } = Constants);
 let closure_15 = GameOrganizationInviteConstants.GameOrganizationInviteSources;
 ({ jsx: closure_16, jsxs: closure_17 } = Fragment);
-let closure_18 = { listActionRenderer: "Fragment", listActionHeight: "fileBytes" };
+let closure_18 = { listActionRenderer: "tag", listActionHeight: "code" };
 let closure_19 = [];
 let obj = { wrapper: { paddingTop: USERS_LIST_PADDING_BETWEEN_SECTIONS } };
 let closure_20 = createStyles.createStyles(obj);

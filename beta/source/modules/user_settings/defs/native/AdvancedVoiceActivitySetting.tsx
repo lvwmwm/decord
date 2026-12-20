@@ -1,9 +1,9 @@
-// Module ID: 17442
-// Function ID: 17443
+// Module ID: 17443
+// Function ID: 17444
 // Name: AdvancedVoiceActivitySetting
 // Dependencies: [2137, 8486, 504, 5602, 1113, 11884, 2]
 
-// Module 17442 (AdvancedVoiceActivitySetting)
+// Module 17443 (AdvancedVoiceActivitySetting)
 import get_initialized from "get initialized" /* 504 */;
 import intl2 from "intl" /* 1113 */;
 import AudioActionCreatorsDefault from "AudioActionCreators" /* 5602 */;

@@ -1,9 +1,9 @@
-// Module ID: 13388
-// Function ID: 13389
+// Module ID: 13389
+// Function ID: 13390
 // Name: SelectDoubleTapEmojiRow
 // Dependencies: [19, 17, 5245, 7654, 1392, 21, 5244, 1381, 575, 504, 6866, 7633, 1416, 11115, 1500, 5194, 8480, 11553, 8458, 9528, 2]
 
-// Module 13388 (SelectDoubleTapEmojiRow)
+// Module 13389 (SelectDoubleTapEmojiRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
@@ -146,8 +146,8 @@ const memoResult = react.memo(function SelectDoubleTapEmojiRow(selectedEmoji) {
   const items = [onPressEmoji];
   const stateFromStores = obj2.useStateFromStores(items, () => onPressEmoji.useReducedMotion);
   const found = frequentlyUsedReactionEmojis.filter((emoji) => {
-    const obj2 = { emoji, channel: "t", intention: constants.DEFAULT_REACT_EMOJI };
     const obj = onPressEmoji(substr[15]);
+    const obj2 = { emoji, channel: "t", intention: constants.DEFAULT_REACT_EMOJI };
     return !obj.isEmojiFilteredOrLocked(obj2);
   });
   substr = found.slice(0, rounded - 1);

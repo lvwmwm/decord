@@ -1,10 +1,10 @@
-// Module ID: 14861
-// Function ID: 14862
+// Module ID: 14862
+// Function ID: 14863
 // Name: ShopNitroUpsellPromoSheet
-// Dependencies: [19, 1071, 21, 7667, 9995, 10095, 10034, 10076, 10808, 14862, 6092, 10079, 1113, 5776, 2]
+// Dependencies: [19, 1071, 21, 7667, 9995, 10095, 10034, 10076, 10808, 14863, 6092, 10079, 1113, 5776, 2]
 // Exports: default
 
-// Module 14861 (ShopNitroUpsellPromoSheet)
+// Module 14862 (ShopNitroUpsellPromoSheet)
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1113 */;
 import components_Button_Button from "components/Button/Button" /* 5776 */;
@@ -16,7 +16,7 @@ import usePremiumFeatureUpsellGetNitroDefault from "usePremiumFeatureUpsellGetNi
 import NitroUpsellButtonDefault from "NitroUpsellButton" /* 10079 */;
 import PremiumFeatureUpsellUtils from "PremiumFeatureUpsellUtils" /* 10095 */;
 import PromoSheet2 from "PromoSheet" /* 10808 */;
-import DiscountsMegaphoneSpotIllustration from "DiscountsMegaphoneSpotIllustration" /* 14862 */;
+import DiscountsMegaphoneSpotIllustration from "DiscountsMegaphoneSpotIllustration" /* 14863 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

@@ -1,10 +1,10 @@
-// Module ID: 15844
-// Function ID: 15845
+// Module ID: 15845
+// Function ID: 15846
 // Name: UserProfileActivityButtons
-// Dependencies: [5, 19, 5092, 5093, 7476, 5622, 5115, 7803, 5176, 5186, 5147, 7802, 5445, 1071, 7779, 21, 5244, 575, 7667, 5165, 563, 15845, 5904, 15846, 9374, 5776, 1113, 6831, 5671, 5809, 12280, 10647, 1188, 8710, 12256, 5950, 15847, 8904, 5416, 8003, 9129, 7478, 1416, 7915, 8274, 8818, 12258, 1382, 7980, 2]
+// Dependencies: [5, 19, 5092, 5093, 7476, 5622, 5115, 7803, 5176, 5186, 5147, 7802, 5445, 1071, 7779, 21, 5244, 575, 7667, 5165, 563, 15846, 5904, 15847, 9374, 5776, 1113, 6831, 5671, 5809, 12281, 10647, 1188, 8710, 12257, 5950, 15848, 8904, 5416, 8003, 9129, 7478, 1416, 7915, 8274, 8818, 12259, 1382, 7980, 2]
 // Exports: ConnectPlatformButton, CustomActivityButton, JoinActivityButton, JoinGameActivityButton, PlayOnSpotifyButton, VoiceChannelButtons, WatchActivityButton
 
-// Module 15844 (UserProfileActivityButtons)
+// Module 15845 (UserProfileActivityButtons)
 import Fragment from "Fragment" /* 21 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
@@ -21,10 +21,10 @@ import authorizeConnectionDefault from "authorizeConnection" /* 7915 */;
 import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 8003 */;
 import isStreamingDefault from "isStreaming" /* 8904 */;
 import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9129 */;
-import GamesActionCreatorsDefault from "GamesActionCreators" /* 12280 */;
-import getActivityChannelIdDefault from "getActivityChannelId" /* 15845 */;
-import getActivityJoinability from "getActivityJoinability" /* 15846 */;
-import getStreamURLDefault from "getStreamURL" /* 15847 */;
+import GamesActionCreatorsDefault from "GamesActionCreators" /* 12281 */;
+import getActivityChannelIdDefault from "getActivityChannelId" /* 15846 */;
+import getActivityJoinability from "getActivityJoinability" /* 15847 */;
+import getStreamURLDefault from "getStreamURL" /* 15848 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
@@ -429,7 +429,7 @@ export function CustomActivityButton(index) {
                   const obj3 = { value, done: true };
                   return obj3;
                 } else {
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: "+95" };
                 }
               } else {
                 let tmp17;
@@ -475,13 +475,13 @@ export function CustomActivityButton(index) {
                       if (id.button_urls.length <= closure_129_2) {
                         c3 = 0;
                         c5 = 3;
-                        return { value: "JSON", done: "JSON" };
+                        return { value: "JSON", done: "+95" };
                       } else {
                         tmp = id.button_urls[closure_129_2];
                         if (typeof tmp !== "string") {
                           c3 = 0;
                           c5 = 3;
-                          return { value: "JSON", done: "JSON" };
+                          return { value: "JSON", done: "+95" };
                         } else {
                           const obj8 = tmp(tmp17[47]);
                           tmp17 = obj8.safeParseWithQuery(tmp);
@@ -512,12 +512,12 @@ export function CustomActivityButton(index) {
                           }
                           c3 = 0;
                           c5 = 3;
-                          return { value: "JSON", done: "JSON" };
+                          return { value: "JSON", done: "+95" };
                         }
                       }
                     }
                     c5 = 3;
-                    return { value: "JSON", done: "JSON" };
+                    return { value: "JSON", done: "+95" };
                   }
                 } catch (tmp17) {
                   if (0 === c3) {

@@ -1,17 +1,17 @@
-// Module ID: 17876
-// Function ID: 17877
+// Module ID: 17877
+// Function ID: 17878
 // Name: WebAuthnScreen
-// Dependencies: [32, 19, 21, 5244, 575, 5929, 1113, 1188, 1381, 1287, 7332, 17877, 16853, 7330, 17880, 2]
+// Dependencies: [32, 19, 21, 5244, 575, 5929, 1113, 1188, 1381, 1287, 7332, 17878, 16854, 7330, 17881, 2]
 // Exports: default
 
-// Module 17876 (WebAuthnScreen)
+// Module 17877 (WebAuthnScreen)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import react_nativeDefault from "react-native" /* 5929 */;
 import NativeCeremoniesDefault from "NativeCeremonies" /* 7330 */;
-import MfaOptionScreenDefault from "MfaOptionScreen" /* 17877 */;
+import MfaOptionScreenDefault from "MfaOptionScreen" /* 17878 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import createStyles from "createStyles" /* 5244 */;
@@ -23,7 +23,7 @@ let ANDROID_PASSKEY;
 let AUTHENTICATE;
 let obj2;
 let tmp17;
-const buttonDefault = tmp17(17880);
+const buttonDefault = tmp17(17881);
 function AndroidAuthRadioGroup(setAuthenticator) {
   let authenticatorSelection;
   let inProgress;
@@ -114,7 +114,7 @@ export default function WebAuthnScreen(arg0) {
     });
     catchPromise.finally(() => _undefined(false));
   }, items1);
-  obj3 = { headerText: intl.string(finish(1113).t.saHocI), subtitle: intl2.string(finish(1113).t.YpMrqM), headerImage: challenge(finish(16853).KeyImage, {}), content: shouldDisplayAndroidFidoSelector, submit: challenge(tmp17Result, obj5), screenProps: { mfaChallenge, finish }, mfaMethod: "webauthn", error: first };
+  obj3 = { headerText: intl.string(finish(1113).t.saHocI), subtitle: intl2.string(finish(1113).t.YpMrqM), headerImage: challenge(finish(16854).KeyImage, {}), content: shouldDisplayAndroidFidoSelector, submit: challenge(tmp17Result, obj5), screenProps: { mfaChallenge, finish }, mfaMethod: "webauthn", error: first };
   const tmp18 = MfaOptionScreenDefault;
   intl = tmp6(1113).intl;
   intl2 = tmp6(1113).intl;

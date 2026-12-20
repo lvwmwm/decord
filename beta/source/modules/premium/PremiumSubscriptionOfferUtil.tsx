@@ -37,7 +37,7 @@ let metroImportAll;
 let metroImportDefault;
 let metroRequire;
 let unpackModuleId;
-const f95888 = () => SubscriptionStore.getPremiumTypeSubscription();
+const f95891 = () => SubscriptionStore.getPremiumTypeSubscription();
 function getDiscountInfo(active_discount_id) {
   if (authStore !== active_discount_id) {
     if (authStore2 !== active_discount_id) {
@@ -80,7 +80,7 @@ function getDiscountInfo(active_discount_id) {
 function useHasDiscountApplied() {
   const items = [SubscriptionStore];
   const obj = get_initialized;
-  const stateFromStores = obj.useStateFromStores(items, f95888);
+  const stateFromStores = obj.useStateFromStores(items, f95891);
   let prop;
   if (stateFromStores != null) {
     const metadata = stateFromStores.metadata;
@@ -108,7 +108,7 @@ export function useIsInPremiumOfferExperience() {
   if (typeof useHasDiscountApplied === "function") {
     const items = [SubscriptionStore];
     const tmpResult = get_initialized;
-    const stateFromStores = tmpResult.useStateFromStores(items, f95888);
+    const stateFromStores = tmpResult.useStateFromStores(items, f95891);
     let prop;
     if (stateFromStores != null) {
       const metadata = stateFromStores.metadata;
@@ -226,7 +226,7 @@ export function useShouldFetchChurnOffer() {
   if (typeof useHasDiscountApplied === "function") {
     const items1 = [tmp3];
     const tmpResult = get_initialized;
-    const stateFromStores1 = tmpResult.useStateFromStores(items1, f95888);
+    const stateFromStores1 = tmpResult.useStateFromStores(items1, f95891);
     let prop;
     if (stateFromStores1 != null) {
       const metadata = stateFromStores1.metadata;

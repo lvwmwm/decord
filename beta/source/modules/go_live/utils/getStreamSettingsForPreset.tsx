@@ -1,12 +1,12 @@
-// Module ID: 12317
-// Function ID: 12318
+// Module ID: 12318
+// Function ID: 12319
 // Name: getStreamSettingsForPreset
-// Dependencies: [5546, 12318, 1381, 5596, 2]
+// Dependencies: [5546, 12319, 1381, 5596, 2]
 // Exports: canStreamWithPreset, getMaxSettingsForPreset
 
-// Module 12317 (getStreamSettingsForPreset)
+// Module 12318 (getStreamSettingsForPreset)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import canStreamWithSettingsDefault from "canStreamWithSettings" /* 12318 */;
+import canStreamWithSettingsDefault from "canStreamWithSettings" /* 12319 */;
 import StreamSettingsConstants from "StreamSettingsConstants" /* 5546 */;
 import size from "module_2" /* 2 */;
 

@@ -1,9 +1,9 @@
-// Module ID: 16371
-// Function ID: 16372
+// Module ID: 16372
+// Function ID: 16373
 // Name: AnalyticsLogStore
 // Dependencies: [502, 9743, 1256, 1271, 504, 572, 2]
 
-// Module 16371 (AnalyticsLogStore)
+// Module 16372 (AnalyticsLogStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import FingerprintUtils from "FingerprintUtils" /* 1256 */;

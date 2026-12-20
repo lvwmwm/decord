@@ -1,15 +1,15 @@
-// Module ID: 12114
-// Function ID: 12115
+// Module ID: 12115
+// Function ID: 12116
 // Name: PollsActionCreators
-// Dependencies: [5, 5177, 8439, 502, 5093, 8282, 6076, 6168, 8289, 11845, 1071, 38, 5669, 1113, 6635, 6639, 12115, 12117, 5621, 12, 504, 572, 8458, 12126, 5251, 12120, 6063, 9990, 5915, 2]
+// Dependencies: [5, 5177, 8439, 502, 5093, 8282, 6076, 6168, 8289, 11845, 1071, 38, 5669, 1113, 6635, 6639, 12116, 12118, 5621, 12, 504, 572, 8458, 12127, 5251, 12121, 6063, 9990, 5915, 2]
 
-// Module 12114 (PollsActionCreators)
+// Module 12115 (PollsActionCreators)
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5621 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6635 */;
 import JoinGuildRefusedError from "JoinGuildRefusedError" /* 6639 */;
 import DraftStore from "DraftStore" /* 8282 */;
-import PollInteractionUtilsAll from "PollInteractionUtils" /* 12115 */;
+import PollInteractionUtilsAll from "PollInteractionUtils" /* 12116 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import LurkingStore from "LurkingStore" /* 5177 */;
 import ReferencedMessageStore from "ReferencedMessageStore" /* 8439 */;
@@ -426,7 +426,7 @@ obj = function _handleClearPollVote() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -485,7 +485,7 @@ obj = function _handleClearPollVote() {
                 }
               }
               c4 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: "+95" };
             }
           } else if (arg0 === 1) {
             c4 = 3;
@@ -653,7 +653,7 @@ obj = function _createPoll() {
             let obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: "+95" };
           }
         } else {
           try {
@@ -786,7 +786,7 @@ obj = function _createPoll() {
                 duration = 0;
               }
               c6 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: "+95" };
             }
           } catch (tmp33) {
             closure_3 = tmp33;

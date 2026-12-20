@@ -17,7 +17,7 @@ import size from "module_2" /* 2 */;
 let closure_12, closure_13, closure_14, closure_9;
 
 function updateCategoriesAndProducts(map) {
-  const f95554 = (storeListingId) => {
+  const f95557 = (storeListingId) => {
     const items = [storeListingId.storeListingId, storeListingId];
     return items;
   };
@@ -42,8 +42,8 @@ function updateCategoriesAndProducts(map) {
   closure_9 = map1;
   const obj2 = CollectiblesUtils;
   const productsFromCategories1 = obj2.getProductsFromCategories(closure_14, false);
-  closure_11 = [...new Map(productsFromCategories1.map(f95554)).values()];
-  map2 = new Map(productsFromCategories1.map(f95554));
+  closure_11 = [...new Map(productsFromCategories1.map(f95557)).values()];
+  map2 = new Map(productsFromCategories1.map(f95557));
 }
 function reset() {
   closure_14 = map;

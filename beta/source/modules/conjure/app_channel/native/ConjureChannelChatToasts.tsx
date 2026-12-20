@@ -1,16 +1,16 @@
-// Module ID: 19575
-// Function ID: 19576
+// Module ID: 19576
+// Function ID: 19577
 // Name: ConjureChannelChatToasts
-// Dependencies: [19, 17, 21, 5244, 575, 1113, 5299, 6859, 1188, 5762, 19576, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 1113, 5299, 6859, 1188, 5762, 19577, 2]
 // Exports: default
 
-// Module 19575 (ConjureChannelChatToasts)
+// Module 19576 (ConjureChannelChatToasts)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import UserUtils from "UserUtils" /* 5299 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import useConjureChatToastMessagesDefault from "useConjureChatToastMessages" /* 19576 */;
+import useConjureChatToastMessagesDefault from "useConjureChatToastMessages" /* 19577 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;

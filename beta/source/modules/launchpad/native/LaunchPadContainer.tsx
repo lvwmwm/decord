@@ -1,20 +1,20 @@
-// Module ID: 20016
-// Function ID: 20017
+// Module ID: 20017
+// Function ID: 20018
 // Name: LaunchPadContainer
-// Dependencies: [19, 17, 11880, 21, 5244, 20017, 5689, 7024, 20018, 11881, 20046, 8923, 13020, 1659, 5773, 18302, 2]
+// Dependencies: [19, 17, 11880, 21, 5244, 20018, 5689, 7024, 20019, 11881, 20047, 8923, 13021, 1659, 5773, 18303, 2]
 // Exports: default
 
-// Module 20016 (LaunchPadContainer)
+// Module 20017 (LaunchPadContainer)
 import _mod1659 from "module_1659" /* 1659 */;
 import OverlayViewDefault from "OverlayView" /* 5689 */;
 import spring_spring from "spring/spring" /* 5773 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
 import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8923 */;
 import useLaunchPadTypeDefault from "useLaunchPadType" /* 11881 */;
-import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 13020 */;
-import useLaunchPadGestureDefault from "useLaunchPadGesture" /* 20017 */;
-import LaunchPadWrapperDefault from "LaunchPadWrapper" /* 20018 */;
-import useLaunchPadStateDefault from "useLaunchPadState" /* 20046 */;
+import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 13021 */;
+import useLaunchPadGestureDefault from "useLaunchPadGesture" /* 20018 */;
+import LaunchPadWrapperDefault from "LaunchPadWrapper" /* 20019 */;
+import useLaunchPadStateDefault from "useLaunchPadState" /* 20047 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import LaunchPadConstants from "LaunchPadConstants" /* 11880 */;
@@ -171,7 +171,7 @@ export default function LaunchPadContainer(children) {
   LaunchPadContainerTsx3.__initData = tmp16;
   const animatedStyle = useAnimatedStyle(LaunchPadContainerTsx3);
   let obj2 = { value: gestureRef, children: items7 };
-  const Provider = tmp2(18302).Provider;
+  const Provider = tmp2(18303).Provider;
   const obj3 = { gesture, children: metroImportDefault(tmp25, obj4) };
   obj4 = { style: tmp.wrapper, children: metroImportDefault(View, obj5) };
   const GestureDetector = tmp9(7024).GestureDetector;

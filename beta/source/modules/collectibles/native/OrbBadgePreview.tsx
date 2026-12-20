@@ -1,10 +1,10 @@
-// Module ID: 14856
-// Function ID: 14857
+// Module ID: 14857
+// Function ID: 14858
 // Name: OrbBadgePreview
 // Dependencies: [19, 17, 21, 5244, 8735, 8883, 9552, 1113, 2]
 // Exports: OrbBadgePreview
 
-// Module 14856 (OrbBadgePreview)
+// Module 14857 (OrbBadgePreview)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;

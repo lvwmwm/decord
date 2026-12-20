@@ -1,26 +1,26 @@
-// Module ID: 16998
-// Function ID: 16999
+// Module ID: 16999
+// Function ID: 17000
 // Name: WizardHatAndBookSpotIllustration
-// Dependencies: [19, 21, 16999, 17000, 17001, 6957, 5958, 2]
+// Dependencies: [19, 21, 17000, 17001, 17002, 6957, 5958, 2]
 // Exports: WizardHatAndBookSpotIllustration
 
-// Module 16998 (WizardHatAndBookSpotIllustration)
+// Module 16999 (WizardHatAndBookSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
 import react_native from "react-native" /* 6957 */;
-import _modDef16999 from "module_16999" /* 16999 */;
 import _modDef17000 from "module_17000" /* 17000 */;
 import _modDef17001 from "module_17001" /* 17001 */;
+import _modDef17002 from "module_17002" /* 17002 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef16999 };
+let obj2 = { uri: _modDef17000 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef17000 };
+let obj3 = { uri: _modDef17001 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef17001 };
-({ uri: _modDef17001 });
+obj[3] = { uri: _modDef17002 };
+({ uri: _modDef17002 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/WizardHatAndBookSpotIllustration.native.tsx");
 

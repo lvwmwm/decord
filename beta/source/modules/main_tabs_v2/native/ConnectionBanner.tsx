@@ -1,10 +1,10 @@
-// Module ID: 18784
-// Function ID: 18785
+// Module ID: 18785
+// Function ID: 18786
 // Name: ConnectionBanner
-// Dependencies: [32, 19, 17, 15657, 17244, 1071, 21, 5244, 575, 1113, 5753, 18785, 18787, 5762, 504, 671, 1659, 6925, 5789, 1258, 17243, 5773, 1712, 15658, 2]
+// Dependencies: [32, 19, 17, 15658, 17245, 1071, 21, 5244, 575, 1113, 5753, 18786, 18788, 5762, 504, 671, 1659, 6925, 5789, 1258, 17244, 5773, 1712, 15659, 2]
 // Exports: default
 
-// Module 18784 (ConnectionBanner)
+// Module 18785 (ConnectionBanner)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
@@ -16,11 +16,11 @@ import Text_Text from "Text/Text" /* 5762 */;
 import spring_spring from "spring/spring" /* 5773 */;
 import LinearGradientDefault from "LinearGradient" /* 5789 */;
 import _modDef6925 from "module_6925" /* 6925 */;
-import ConnectivityIndicatorStateStore2 from "ConnectivityIndicatorStateStore" /* 15657 */;
+import ConnectivityIndicatorStateStore2 from "ConnectivityIndicatorStateStore" /* 15658 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import YouBarConstants from "YouBarConstants" /* 17244 */;
+import YouBarConstants from "YouBarConstants" /* 17245 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
@@ -57,14 +57,14 @@ function ConnectionBannerIcon(state) {
         if (constants.BACK_ONLINE === state) {
           const obj = { style: tmp.leadingSlot, children: authStore2(ConnectionFineIcon, obj4) };
           obj4 = { size: "xs", color: nativeDefault.colors.ICON_FEEDBACK_POSITIVE };
-          ConnectionFineIcon = tmp2(18787).ConnectionFineIcon;
+          ConnectionFineIcon = tmp2(18788).ConnectionFineIcon;
           return authStore2(metroRequire, obj);
         }
       }
     }
     const obj5 = { style: tmp.leadingSlot, children: authStore2(ConnectionUnknownIcon, obj6) };
     obj6 = { size: "xs", color: nativeDefault.colors.INTERACTIVE_ICON_DEFAULT };
-    ConnectionUnknownIcon = tmp2(18785).ConnectionUnknownIcon;
+    ConnectionUnknownIcon = tmp2(18786).ConnectionUnknownIcon;
     return authStore2(metroRequire, obj5);
   }
 }
@@ -319,7 +319,7 @@ export default function ConnectionBanner() {
   let ref;
   let state;
   let stateFromStores;
-  let obj = stateFromStores(15658);
+  let obj = stateFromStores(15659);
   const config = obj.useConfig({ location: "ConnectionBanner" });
   const hidden = config.hidden;
   const timeoutMs = config.timeoutMs;

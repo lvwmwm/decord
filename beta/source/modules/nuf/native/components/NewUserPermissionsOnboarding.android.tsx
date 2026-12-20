@@ -1,10 +1,10 @@
-// Module ID: 13727
-// Function ID: 13728
+// Module ID: 13728
+// Function ID: 13729
 // Name: NewUserPermissionsOnboarding
 // Dependencies: [19, 17, 21, 5244, 6943, 575, 5762, 5776, 1113, 2]
 // Exports: default
 
-// Module 13727 (NewUserPermissionsOnboarding)
+// Module 13728 (NewUserPermissionsOnboarding)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import Text_Text from "Text/Text" /* 5762 */;

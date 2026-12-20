@@ -1,10 +1,10 @@
-// Module ID: 14436
-// Function ID: 14437
+// Module ID: 14437
+// Function ID: 14438
 // Name: StageAudienceActionSheet
-// Dependencies: [32, 19, 17, 5093, 5156, 21, 5244, 575, 14437, 7712, 1113, 7667, 504, 5851, 8009, 6857, 1188, 5813, 5761, 11770, 6984, 10144, 8106, 14433, 6941, 5762, 4511, 6078, 6090, 14438, 14440, 7709, 7652, 7627, 6948, 7694, 2]
+// Dependencies: [32, 19, 17, 5093, 5156, 21, 5244, 575, 14438, 7712, 1113, 7667, 504, 5851, 8009, 6857, 1188, 5813, 5761, 11770, 6984, 10144, 8106, 14434, 6941, 5762, 4511, 6078, 6090, 14439, 14441, 7709, 7652, 7627, 6948, 7694, 2]
 // Exports: default
 
-// Module 14436 (StageAudienceActionSheet)
+// Module 14437 (StageAudienceActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
@@ -16,8 +16,8 @@ import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7667 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
 import TableSwitchRow2 from "TableSwitchRow" /* 7712 */;
 import StageChannelActionCreators from "StageChannelActionCreators" /* 8009 */;
-import useRequestToSpeakPermission from "useRequestToSpeakPermission" /* 14437 */;
-import useStageSummaryDefault from "useStageSummary" /* 14440 */;
+import useRequestToSpeakPermission from "useRequestToSpeakPermission" /* 14438 */;
+import useStageSummaryDefault from "useStageSummary" /* 14441 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
@@ -96,7 +96,7 @@ function StageAudienceActionSheetContent(channel) {
   const canToggleRequestToSpeak = obj2.useCanToggleRequestToSpeak(channel);
   let obj3 = channel(6090);
   const sortedRequestToSpeakParticipants = obj3.useSortedRequestToSpeakParticipants(channel.id);
-  let obj4 = channel(14438);
+  let obj4 = channel(14439);
   const throttledStageAudience = obj4.useThrottledStageAudience(channel.id);
   let items = [canToggleRequestToSpeak, sortedRequestToSpeakParticipants, throttledStageAudience];
   const memo = react.useMemo(() => {

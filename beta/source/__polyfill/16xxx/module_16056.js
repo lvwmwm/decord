@@ -1,19 +1,12 @@
 // Module ID: 16056
 // Function ID: 16057
-// Dependencies: [16042]
+// Dependencies: [16044]
 
 // Module 16056
-import _mod16042 from "module_16042" /* 16042 */;
+import _mod16044 from "module_16044" /* 16044 */;
 
 
 export default (arg0, arg1) => {
-  const tmp = _mod16042(arg0, arg1);
-  let prerelease = null;
-  if (tmp) {
-    prerelease = null;
-    if (tmp.prerelease.length) {
-      prerelease = tmp.prerelease;
-    }
-  }
-  return prerelease;
+  const tmp = new _mod16044(arg0, arg1);
+  return tmp.patch;
 };

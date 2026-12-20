@@ -1,10 +1,10 @@
-// Module ID: 14902
-// Function ID: 14903
+// Module ID: 14903
+// Function ID: 14904
 // Name: transformUploaderAttachments
 // Dependencies: [8417, 5854, 8697, 1113, 6568, 2]
 // Exports: default
 
-// Module 14902 (transformUploaderAttachments)
+// Module 14903 (transformUploaderAttachments)
 import MediaFormatTesters from "MediaFormatTesters" /* 5854 */;
 import CloudUpload from "CloudUpload" /* 6568 */;
 import RowGeneratorConstants from "RowGeneratorConstants" /* 8417 */;

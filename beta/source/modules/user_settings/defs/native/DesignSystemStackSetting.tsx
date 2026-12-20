@@ -1,9 +1,9 @@
-// Module ID: 18023
-// Function ID: 18024
+// Module ID: 18024
+// Function ID: 18025
 // Name: DesignSystemStackSetting
-// Dependencies: [8486, 1071, 11884, 18024, 2]
+// Dependencies: [8486, 1071, 11884, 18025, 2]
 
-// Module 18023 (DesignSystemStackSetting)
+// Module 18024 (DesignSystemStackSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 8486 */;
 import SettingBuilders from "SettingBuilders" /* 11884 */;

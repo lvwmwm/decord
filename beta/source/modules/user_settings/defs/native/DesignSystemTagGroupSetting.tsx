@@ -1,9 +1,9 @@
-// Module ID: 18035
-// Function ID: 18036
+// Module ID: 18036
+// Function ID: 18037
 // Name: DesignSystemTagGroupSetting
-// Dependencies: [8486, 1071, 11884, 18036, 2]
+// Dependencies: [8486, 1071, 11884, 18037, 2]
 
-// Module 18035 (DesignSystemTagGroupSetting)
+// Module 18036 (DesignSystemTagGroupSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 8486 */;
 import SettingBuilders from "SettingBuilders" /* 11884 */;

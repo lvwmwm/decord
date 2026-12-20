@@ -1,10 +1,10 @@
-// Module ID: 14957
-// Function ID: 14958
+// Module ID: 14958
+// Function ID: 14959
 // Name: GameOrganizationInviteEmbed
-// Dependencies: [11588, 11592, 11842, 5115, 12961, 11589, 5873, 8446, 1113, 2685, 8420, 575, 8448, 7452, 11595, 11596, 11597, 12215, 12209, 6761, 5241, 2]
+// Dependencies: [11588, 11592, 11842, 5115, 12962, 11589, 5873, 8446, 1113, 2685, 8420, 575, 8448, 7452, 11595, 11596, 11597, 12216, 12210, 6761, 5241, 2]
 // Exports: createGameOrganizationInviteEmbed
 
-// Module 14957 (GameOrganizationInviteEmbed)
+// Module 14958 (GameOrganizationInviteEmbed)
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1113 */;
 import _modDef2685 from "module_2685" /* 2685 */;
@@ -18,8 +18,8 @@ import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8448 */;
 import getGameOrganizationInviteCtaStateDefault from "getGameOrganizationInviteCtaState" /* 11595 */;
 import canGoToGameOrganizationGuildDefault from "canGoToGameOrganizationGuild" /* 11596 */;
 import isGameOrganizationFullDefault from "isGameOrganizationFull" /* 11597 */;
-import getGameOrganizationGameDisplay from "getGameOrganizationGameDisplay" /* 12209 */;
-import CodedLinksConstants from "CodedLinksConstants" /* 12961 */;
+import getGameOrganizationGameDisplay from "getGameOrganizationGameDisplay" /* 12210 */;
+import CodedLinksConstants from "CodedLinksConstants" /* 12962 */;
 import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11588 */;
 import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 11592 */;
 import GameOrganizationGameStore from "GameOrganizationGameStore" /* 11842 */;
@@ -99,7 +99,7 @@ export function createGameOrganizationInviteEmbed(code, theme, id1) {
         obj9 = { displayNoun };
         ({ name: obj13.titleText, iconUrl } = organization);
         if (iconUrl == null) {
-          iconUrl = tmp(12215);
+          iconUrl = tmp(12216);
         }
         tmp29Result = getGameOrganizationGameDisplay;
         const tmp29Result5 = getGameOrganizationGameDisplay;

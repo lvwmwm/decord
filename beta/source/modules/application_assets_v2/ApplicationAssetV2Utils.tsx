@@ -1,10 +1,10 @@
-// Module ID: 15109
-// Function ID: 15110
+// Module ID: 15110
+// Function ID: 15111
 // Name: ApplicationAssetV2Utils
 // Dependencies: [1287, 1450, 2]
 // Exports: getApplicationAssetUrl
 
-// Module 15109 (ApplicationAssetV2Utils)
+// Module 15110 (ApplicationAssetV2Utils)
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import ImageLoaderUtils from "ImageLoaderUtils" /* 1450 */;
 import size from "module_2" /* 2 */;

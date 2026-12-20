@@ -1,9 +1,9 @@
-// Module ID: 13228
-// Function ID: 13229
+// Module ID: 13229
+// Function ID: 13230
 // Name: ChatInputImageCarousel
 // Dependencies: [19, 8308, 8282, 8289, 9944, 21, 504, 11487, 2]
 
-// Module 13228 (ChatInputImageCarousel)
+// Module 13229 (ChatInputImageCarousel)
 import Fragment from "Fragment" /* 21 */;
 import DraftStore from "DraftStore" /* 8282 */;
 import useChatBottomManagerUIStore from "useChatBottomManagerUIStore" /* 9944 */;

@@ -1,10 +1,10 @@
-// Module ID: 20765
-// Function ID: 20766
+// Module ID: 20766
+// Function ID: 20767
 // Name: GuildSettingsModalLobbiesLinked
-// Dependencies: [19, 5186, 1389, 1071, 21, 1506, 7673, 6948, 6857, 5858, 6755, 5753, 575, 20593, 12, 8253, 5761, 7410, 2]
+// Dependencies: [19, 5186, 1389, 1071, 21, 1506, 7673, 6948, 6857, 5858, 6755, 5753, 575, 20594, 12, 8253, 5761, 7410, 2]
 // Exports: default
 
-// Module 20765 (GuildSettingsModalLobbiesLinked)
+// Module 20766 (GuildSettingsModalLobbiesLinked)
 import Constants from "Constants" /* 1071 */;
 import react from "react" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5186 */;

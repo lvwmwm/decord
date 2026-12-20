@@ -1,10 +1,10 @@
-// Module ID: 20578
-// Function ID: 20579
+// Module ID: 20579
+// Function ID: 20580
 // Name: VerifyPhone
-// Dependencies: [19, 21, 9244, 20579, 20580, 20581, 5251, 5958, 2]
+// Dependencies: [19, 21, 9244, 20580, 20581, 20582, 5251, 5958, 2]
 // Exports: VerifyPhone, getVerifyPhoneSource, useVerifyPhoneSource
 
-// Module 20578 (VerifyPhone)
+// Module 20579 (VerifyPhone)
 import Fragment from "Fragment" /* 21 */;
 import shared from "shared" /* 5251 */;
 import FastImageDefault from "FastImage" /* 5958 */;

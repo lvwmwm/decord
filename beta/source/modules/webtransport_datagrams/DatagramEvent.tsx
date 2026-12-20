@@ -1,9 +1,9 @@
-// Module ID: 15572
-// Function ID: 15573
+// Module ID: 15573
+// Function ID: 15574
 // Name: DatagramEvent
 // Dependencies: [2]
 
-// Module 15572 (DatagramEvent)
+// Module 15573 (DatagramEvent)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/webtransport_datagrams/DatagramEvent.tsx");

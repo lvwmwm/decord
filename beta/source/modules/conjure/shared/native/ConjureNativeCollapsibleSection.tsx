@@ -1,10 +1,10 @@
-// Module ID: 19415
-// Function ID: 19416
+// Module ID: 19416
+// Function ID: 19417
 // Name: ConjureNativeCollapsibleSection
 // Dependencies: [32, 19, 17, 21, 575, 5779, 5244, 5762, 1659, 5773, 1712, 7720, 9168, 2]
 // Exports: ConjureNativeCollapsibleMeta, default
 
-// Module 19415 (ConjureNativeCollapsibleSection)
+// Module 19416 (ConjureNativeCollapsibleSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5762 */;
@@ -64,7 +64,7 @@ export default function ConjureNativeCollapsibleSection(showHeader) {
   let tmp26;
   let tmp27;
   let tmp28;
-  const f119552 = () => onToggleExpanded;
+  const f119555 = () => onToggleExpanded;
   let flag = showHeader.showHeader;
   ({ title, meta } = showHeader);
   if (flag === undefined) {
@@ -113,8 +113,8 @@ export default function ConjureNativeCollapsibleSection(showHeader) {
       closure_5(false);
     }
   }, []);
-  const first1 = sharedValue1(react.useState(f119552), 2)[0];
-  const tmp12 = sharedValue1(react.useState(f119552), 2);
+  const first1 = sharedValue1(react.useState(f119555), 2)[0];
+  const tmp12 = sharedValue1(react.useState(f119555), 2);
   if (first1 !== onToggleExpanded) {
     tmp14(() => onToggleExpanded);
     tmp10(false);

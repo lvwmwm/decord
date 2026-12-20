@@ -1,18 +1,18 @@
-// Module ID: 13921
-// Function ID: 13922
+// Module ID: 13922
+// Function ID: 13923
 // Name: ConjureShareSheet
-// Dependencies: [19, 17, 21, 5244, 575, 5671, 13922, 7709, 10886, 7652, 1113, 4381, 13926, 5776, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 5671, 13923, 7709, 10886, 7652, 1113, 4381, 13927, 5776, 2]
 // Exports: default
 
-// Module 13921 (ConjureShareSheet)
+// Module 13922 (ConjureShareSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import ActionSheet2 from "ActionSheet" /* 7709 */;
-import useConjureSharingModeDefault from "useConjureSharingMode" /* 13922 */;
-import ConjureShareAccessDefault from "ConjureShareAccess" /* 13926 */;
+import useConjureSharingModeDefault from "useConjureSharingMode" /* 13923 */;
+import ConjureShareAccessDefault from "ConjureShareAccess" /* 13927 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;

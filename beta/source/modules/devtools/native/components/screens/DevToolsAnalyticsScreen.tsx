@@ -1,10 +1,10 @@
-// Module ID: 17784
-// Function ID: 17785
+// Module ID: 17785
+// Function ID: 17786
 // Name: DevToolsAnalyticsScreen
-// Dependencies: [32, 19, 17, 1389, 16371, 1071, 21, 5244, 575, 5762, 6857, 11222, 2175, 9300, 6866, 7701, 5971, 504, 7627, 5761, 6948, 7712, 13156, 5978, 17779, 7421, 2]
+// Dependencies: [32, 19, 17, 1389, 16372, 1071, 21, 5244, 575, 5762, 6857, 11222, 2175, 9300, 6866, 7701, 5971, 504, 7627, 5761, 6948, 7712, 13157, 5978, 17780, 7421, 2]
 // Exports: default
 
-// Module 17784 (DevToolsAnalyticsScreen)
+// Module 17785 (DevToolsAnalyticsScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -14,7 +14,7 @@ import ClipboardUtils from "ClipboardUtils" /* 7701 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
-import AnalyticsLogStore from "AnalyticsLogStore" /* 16371 */;
+import AnalyticsLogStore from "AnalyticsLogStore" /* 16372 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
@@ -224,10 +224,10 @@ export default function DevToolsAnalyticsScreen() {
   const Stack = tmp2(5761).Stack;
   const obj3 = { title: "Actions", hasIcons: true, children: items2 };
   const TableRowGroup = tmp2(6948).TableRowGroup;
-  const obj4 = { icon: closure_8(trimmed(13156).ArrowsUpDownIcon, {}), label: "Reverse Events", value: first, onValueChange: tmp7 };
+  const obj4 = { icon: closure_8(trimmed(13157).ArrowsUpDownIcon, {}), label: "Reverse Events", value: first, onValueChange: tmp7 };
   const TableSwitchRow = tmp2(7712).TableSwitchRow;
   items2 = [closure_8(TableSwitchRow, obj4), ];
-  const obj5 = { arrow: true, variant: "danger", icon: closure_8(trimmed(5978).TrashIcon, { color: "text-feedback-critical" }), label: "Clear Analytics Log", onPress: trimmed(17779).clearAnalyticsLog };
+  const obj5 = { arrow: true, variant: "danger", icon: closure_8(trimmed(5978).TrashIcon, { color: "text-feedback-critical" }), label: "Clear Analytics Log", onPress: trimmed(17780).clearAnalyticsLog };
   const TableRow = tmp2(6857).TableRow;
   items2[1] = closure_8(TableRow, obj5);
   const items3 = [closure_9(TableRowGroup, obj3), , ];

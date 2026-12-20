@@ -1,10 +1,10 @@
-// Module ID: 14194
-// Function ID: 14195
+// Module ID: 14195
+// Function ID: 14196
 // Name: BoostingCountDownPill
-// Dependencies: [17, 21, 5244, 575, 5671, 14195, 2125, 1113, 5762, 2]
+// Dependencies: [17, 21, 5244, 575, 5671, 14196, 2125, 1113, 5762, 2]
 // Exports: default
 
-// Module 14194 (BoostingCountDownPill)
+// Module 14195 (BoostingCountDownPill)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
@@ -26,7 +26,7 @@ function handlePress() {
   const openLazy = ActionSheetActionCreatorsDefault.openLazy;
   const obj = { aboutText: intl.string(intl2.t["07lzz7"]) };
   ActionSheetActionCreatorsDefault;
-  const tmp2 = asyncRequire(14195, dependencyMap.paths);
+  const tmp2 = asyncRequire(14196, dependencyMap.paths);
   intl = intl2.intl;
   openLazy(tmp2, "NitroCreditEducationActionSheet", obj);
 }

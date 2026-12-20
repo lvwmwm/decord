@@ -1,14 +1,14 @@
-// Module ID: 18184
-// Function ID: 18185
+// Module ID: 18185
+// Function ID: 18186
 // Name: ParentalControlsUseDataForQuestsSetting
-// Dependencies: [8347, 8486, 16889, 16893, 1113, 2881, 11884, 2]
+// Dependencies: [8347, 8486, 16890, 16894, 1113, 2881, 11884, 2]
 
-// Module 18184 (ParentalControlsUseDataForQuestsSetting)
+// Module 18185 (ParentalControlsUseDataForQuestsSetting)
 import intl2 from "intl" /* 1113 */;
 import _modDef2881 from "module_2881" /* 2881 */;
 import SettingsConstants from "SettingsConstants" /* 8486 */;
-import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 16889 */;
-import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 16893 */;
+import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 16890 */;
+import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 16894 */;
 import FamilyCenterStore from "FamilyCenterStore" /* 8347 */;
 import SettingBuilders from "SettingBuilders" /* 11884 */;
 import size from "module_2" /* 2 */;

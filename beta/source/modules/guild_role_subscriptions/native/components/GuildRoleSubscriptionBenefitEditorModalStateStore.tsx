@@ -1,10 +1,10 @@
-// Module ID: 20969
-// Function ID: 20970
+// Module ID: 20970
+// Function ID: 20971
 // Name: GuildRoleSubscriptionBenefitEditorModalStateStore
 // Dependencies: [1260, 1265, 5159, 2]
 // Exports: initializeImperatively, resetImperatively, useDescriptionState, useEmojiIdState, useEmojiNameState, useNameState, useRefIdState
 
-// Module 20969 (GuildRoleSubscriptionBenefitEditorModalStateStore)
+// Module 20970 (GuildRoleSubscriptionBenefitEditorModalStateStore)
 import react_native from "react-native" /* 1265 */;
 import _slicedToArray from "_slicedToArray" /* 5159 */;
 import module_1260 from "module_1260" /* 1260 */;

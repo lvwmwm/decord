@@ -1,18 +1,16 @@
 // Module ID: 16050
 // Function ID: 16051
-// Dependencies: [16042]
+// Dependencies: [16043]
 
 // Module 16050
-import _mod16042 from "module_16042" /* 16042 */;
+import _mod16043 from "module_16043" /* 16043 */;
 
 
-export default (str, arg1) => {
-  const tmp = _mod16042;
-  str = str.trim();
-  const tmpResult = tmp(str.replace(/^[=v]+/, ""), arg1);
+export default (arg0, arg1) => {
+  const tmp = _mod16043(arg0, arg1);
   let version = null;
-  if (tmpResult) {
-    version = tmpResult.version;
+  if (tmp) {
+    version = tmp.version;
   }
   return version;
 };

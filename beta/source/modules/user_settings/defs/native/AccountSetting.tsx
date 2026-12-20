@@ -1,9 +1,9 @@
-// Module ID: 16741
-// Function ID: 16742
+// Module ID: 16742
+// Function ID: 16743
 // Name: AccountSetting
-// Dependencies: [1071, 11884, 1113, 10686, 16742, 2]
+// Dependencies: [1071, 11884, 1113, 10686, 16743, 2]
 
-// Module 16741 (AccountSetting)
+// Module 16742 (AccountSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import UserCircleIcon from "UserCircleIcon" /* 10686 */;

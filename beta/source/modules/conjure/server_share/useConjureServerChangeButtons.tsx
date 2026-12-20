@@ -1,10 +1,10 @@
-// Module ID: 19471
-// Function ID: 19472
+// Module ID: 19472
+// Function ID: 19473
 // Name: useConjureServerChangeButtons
-// Dependencies: [5115, 7807, 5423, 4381, 504, 1113, 5425, 19219, 2]
+// Dependencies: [5115, 7807, 5423, 4381, 504, 1113, 5425, 19220, 2]
 // Exports: default
 
-// Module 19471 (useConjureServerChangeButtons)
+// Module 19472 (useConjureServerChangeButtons)
 import _modDef4381 from "module_4381" /* 4381 */;
 import ConjureProjectStore2 from "ConjureProjectStore" /* 5423 */;
 import GuildStore from "GuildStore" /* 5115 */;

@@ -1,10 +1,10 @@
-// Module ID: 13218
-// Function ID: 13219
+// Module ID: 13219
+// Function ID: 13220
 // Name: PollAnswerInput
-// Dependencies: [32, 19, 17, 5093, 8282, 8459, 1392, 21, 5244, 575, 13219, 1113, 8455, 6866, 1188, 11553, 9988, 6990, 5671, 13220, 2125, 9529, 8253, 5979, 13224, 2]
+// Dependencies: [32, 19, 17, 5093, 8282, 8459, 1392, 21, 5244, 575, 13220, 1113, 8455, 6866, 1188, 11553, 9988, 6990, 5671, 13221, 2125, 9529, 8253, 5979, 13225, 2]
 // Exports: default
 
-// Module 13218 (PollAnswerInput)
+// Module 13219 (PollAnswerInput)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
 import EmojiConstants from "EmojiConstants" /* 1392 */;
@@ -211,7 +211,7 @@ export default function PollAnswerInput(answer) {
     openImageInputActionSheet() {
       const obj = ActionSheetActionCreatorsDefault;
       const obj2 = { channelId, index, answer, onSaveAltText: handleSaveAltText, onRemoveAnswerImage, openExpressionPicker };
-      obj.openLazy(asyncRequire(13220, dependencyMap.paths), unpackModuleId, obj2);
+      obj.openLazy(asyncRequire(13221, dependencyMap.paths), unpackModuleId, obj2);
     },
     iconSrc: index(channelId[21]),
     containerStyle: tmp.defaultImageContainer,
@@ -239,13 +239,13 @@ export default function PollAnswerInput(answer) {
     submitBehavior: "submit",
     style: tmp.pollAnswerTextInput,
     selectionColor: "code",
-    textContentType: true,
+    textContentType: 16192375614643217000000000000000000000000000000000000000000000000000000000000000000,
     accessibilityLabel: intl2.formatToPlainString(answer(channelId[11]).t["3+V8G9"], obj6),
     accessibilityHint: formatToPlainStringResult,
     maxLength,
-    returnKeyType: false,
-    required: false,
-    autoCorrect: false,
+    returnKeyType: 0.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001112536929397915,
+    required: 0.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000003337610788019835,
+    autoCorrect: 0.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000019656828894342456,
     "aria-invalid": error
   };
   const FormInput = tmp9(tmp10[22]).FormInput;

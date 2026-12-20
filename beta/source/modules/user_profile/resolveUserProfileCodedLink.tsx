@@ -1,10 +1,10 @@
-// Module ID: 20455
-// Function ID: 20456
+// Module ID: 20456
+// Function ID: 20457
 // Name: resolveUserProfileCodedLink
-// Dependencies: [5, 5093, 7852, 1088, 559, 572, 8807, 1287, 11901, 5363, 13065, 2]
+// Dependencies: [5, 5093, 7852, 1088, 559, 572, 8807, 1287, 11901, 5363, 13066, 2]
 // Exports: default
 
-// Module 20455 (resolveUserProfileCodedLink)
+// Module 20456 (resolveUserProfileCodedLink)
 import BackoffDefault from "Backoff" /* 559 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import maybeFetchUserProfile from "maybeFetchUserProfile" /* 8807 */;
@@ -91,7 +91,7 @@ let obj = function _runLookup() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c6;
@@ -146,7 +146,7 @@ let obj = function _runLookup() {
           c6 = 0;
         }
         c7 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       } catch (tmp13) {
         closure_5 = tmp13;
         if (0 === c6) {
@@ -248,7 +248,7 @@ export default function resolveUserProfileCodedLink(id, arg1) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: "+95" };
           }
         } else {
           let c3;
@@ -290,7 +290,7 @@ export default function resolveUserProfileCodedLink(id, arg1) {
               const pendingLookupKeys = closure_128_3.pendingLookupKeys;
               pendingLookupKeys.delete(closure_128_2);
               c4 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: "+95" };
             }
           } catch (tmp22) {
             closure_2 = tmp22;

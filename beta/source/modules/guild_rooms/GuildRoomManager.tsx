@@ -1,13 +1,13 @@
-// Module ID: 20422
-// Function ID: 20423
+// Module ID: 20423
+// Function ID: 20424
 // Name: GuildRoomManager
-// Dependencies: [502, 12030, 7620, 12053, 12028, 2]
+// Dependencies: [502, 12031, 7620, 12054, 12029, 2]
 
-// Module 20422 (GuildRoomManager)
-import GuildRoomActionCreators from "GuildRoomActionCreators" /* 12028 */;
-import GuildRoomsExperiment from "GuildRoomsExperiment" /* 12053 */;
+// Module 20423 (GuildRoomManager)
+import GuildRoomActionCreators from "GuildRoomActionCreators" /* 12029 */;
+import GuildRoomsExperiment from "GuildRoomsExperiment" /* 12054 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildRoomStore from "GuildRoomStore" /* 12030 */;
+import GuildRoomStore from "GuildRoomStore" /* 12031 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 import size from "module_2" /* 2 */;
 

@@ -1,15 +1,15 @@
-// Module ID: 15626
-// Function ID: 15627
+// Module ID: 15627
+// Function ID: 15628
 // Name: settings/NotifSettingsUtils
-// Dependencies: [1233, 502, 15627, 1235, 15628, 504, 15641, 2]
+// Dependencies: [1233, 502, 15628, 1235, 15629, 504, 15642, 2]
 // Exports: b64ToDeclarativeSettingsProto, getNotifSettingRadioValue, getNotifSettingToggleValue, useNotifSettingRadioValue, useNotifSettingToggleValue, useNotifSettingValue
 
-// Module 15626 (settings/NotifSettingsUtils)
+// Module 15627 (settings/NotifSettingsUtils)
 import user_settings_UserSettingsUtils from "user_settings/UserSettingsUtils" /* 1235 */;
-import notification_settings from "notification_settings" /* 15628 */;
+import notification_settings from "notification_settings" /* 15629 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import NotifSettingsProtoStore from "NotifSettingsProtoStore" /* 15627 */;
+import NotifSettingsProtoStore from "NotifSettingsProtoStore" /* 15628 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

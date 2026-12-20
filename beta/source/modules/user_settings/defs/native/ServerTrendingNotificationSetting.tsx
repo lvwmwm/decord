@@ -1,13 +1,13 @@
-// Module ID: 17716
-// Function ID: 17717
+// Module ID: 17717
+// Function ID: 17718
 // Name: ServerTrendingNotificationSetting
-// Dependencies: [8486, 11884, 1113, 5068, 17717, 2]
+// Dependencies: [8486, 11884, 1113, 5068, 17718, 2]
 
-// Module 17716 (ServerTrendingNotificationSetting)
+// Module 17717 (ServerTrendingNotificationSetting)
 import intl2 from "intl" /* 1113 */;
 import UserSettings from "UserSettings" /* 5068 */;
 import SettingsConstants from "SettingsConstants" /* 8486 */;
-import ServerTrendingNotificationUtils from "ServerTrendingNotificationUtils" /* 17717 */;
+import ServerTrendingNotificationUtils from "ServerTrendingNotificationUtils" /* 17718 */;
 import SettingBuilders from "SettingBuilders" /* 11884 */;
 import size from "module_2" /* 2 */;
 

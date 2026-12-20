@@ -1,9 +1,9 @@
-// Module ID: 12483
-// Function ID: 12484
+// Module ID: 12484
+// Function ID: 12485
 // Name: TypingStore
 // Dependencies: [502, 5093, 9986, 1071, 1088, 8460, 1287, 572, 504, 2]
 
-// Module 12483 (TypingStore)
+// Module 12484 (TypingStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;

@@ -1,17 +1,7 @@
 // Module ID: 16282
 // Function ID: 16283
-// Dependencies: [16283, 16297]
+// Dependencies: []
 
 // Module 16282
-import _mod16283 from "module_16283" /* 16283 */;
-import _mod16297 from "module_16297" /* 16297 */;
 
-
-export default (arg0) => {
-  const tmp = _mod16283(arg0, "string");
-  let text = tmp;
-  if (!_mod16297(tmp)) {
-    text = `${tmp}`;
-  }
-  return text;
-};
+export default (arg0) => null == arg0;

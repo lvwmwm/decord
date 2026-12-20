@@ -1,10 +1,10 @@
-// Module ID: 12452
-// Function ID: 12453
+// Module ID: 12453
+// Function ID: 12454
 // Name: FileUploadActionComponent
-// Dependencies: [5, 19, 17, 5093, 8282, 1071, 21, 5244, 5921, 6857, 12453, 1113, 6172, 7683, 11036, 8106, 6941, 8684, 38, 504, 12455, 6606, 6577, 12456, 2123, 5669, 6581, 12457, 9988, 11496, 2024, 11495, 6579, 5761, 575, 6948, 2]
+// Dependencies: [5, 19, 17, 5093, 8282, 1071, 21, 5244, 5921, 6857, 12454, 1113, 6172, 7683, 11036, 8106, 6941, 8684, 38, 504, 12456, 6606, 6577, 12457, 2123, 5669, 6581, 12458, 9988, 11496, 2024, 11495, 6579, 5761, 575, 6948, 2]
 // Exports: default
 
-// Module 12452 (FileUploadActionComponent)
+// Module 12453 (FileUploadActionComponent)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1113 */;
@@ -17,7 +17,7 @@ import DraftStore from "DraftStore" /* 8282 */;
 import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9988 */;
 import AttachmentPreview from "AttachmentPreview" /* 11036 */;
 import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11495 */;
-import FileUpIcon from "FileUpIcon" /* 12453 */;
+import FileUpIcon from "FileUpIcon" /* 12454 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
@@ -184,7 +184,7 @@ export default function FileUploadActionComponent(maxValues) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       while (true) {
@@ -223,7 +223,7 @@ export default function FileUploadActionComponent(maxValues) {
               }
             }
             c8 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: "+95" };
           }
         } else if (1 === tmp5) {
           c6 = 0;

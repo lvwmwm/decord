@@ -1,10 +1,10 @@
-// Module ID: 14045
-// Function ID: 14046
+// Module ID: 14046
+// Function ID: 14047
 // Name: BadgeTierGrid
-// Dependencies: [19, 17, 21, 5244, 575, 5762, 1113, 11177, 14016, 14015, 6820, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 5762, 1113, 11177, 14017, 14016, 6820, 2]
 // Exports: default
 
-// Module 14045 (BadgeTierGrid)
+// Module 14046 (BadgeTierGrid)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;

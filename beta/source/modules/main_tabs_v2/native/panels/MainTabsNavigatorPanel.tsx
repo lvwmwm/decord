@@ -1,9 +1,9 @@
-// Module ID: 18296
-// Function ID: 18297
+// Module ID: 18297
+// Function ID: 18298
 // Name: MainTabsNavigatorPanel
-// Dependencies: [32, 19, 17, 1071, 5100, 21, 3, 5244, 575, 18297, 5416, 1507, 5418, 11913, 11911, 11914, 18298, 5827, 18299, 5802, 1108, 18300, 8017, 18303, 1659, 6887, 9107, 11721, 18304, 18305, 7024, 18312, 18313, 19012, 19013, 19014, 19724, 18797, 2]
+// Dependencies: [32, 19, 17, 1071, 5100, 21, 3, 5244, 575, 18298, 5416, 1507, 5418, 11913, 11911, 11914, 18299, 5827, 18300, 5802, 1108, 18301, 8017, 18304, 1659, 6887, 9107, 11721, 18305, 18306, 7024, 18313, 18314, 19013, 19014, 19015, 19725, 18798, 2]
 
-// Module 18296 (MainTabsNavigatorPanel)
+// Module 18297 (MainTabsNavigatorPanel)
 import LoggerDefault from "Logger" /* 3 */;
 import nativeDefault from "native" /* 575 */;
 import ChannelConstants from "ChannelConstants" /* 5100 */;
@@ -11,9 +11,9 @@ import RootNavigationRef from "RootNavigationRef" /* 5416 */;
 import transitionToChannel from "transitionToChannel" /* 5802 */;
 import ChatInputUtils from "ChatInputUtils" /* 5827 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8017 */;
-import useChannelScreensFromNavigation from "useChannelScreensFromNavigation" /* 18297 */;
-import PanelsNavigationUtils from "PanelsNavigationUtils" /* 18298 */;
-import ChannelScreenAnimatedFrameDefault from "ChannelScreenAnimatedFrame" /* 18303 */;
+import useChannelScreensFromNavigation from "useChannelScreensFromNavigation" /* 18298 */;
+import PanelsNavigationUtils from "PanelsNavigationUtils" /* 18299 */;
+import ChannelScreenAnimatedFrameDefault from "ChannelScreenAnimatedFrame" /* 18304 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -76,7 +76,7 @@ const memoResult = react.memo(function MainTabsNavigatorPanel(showHeaderGradient
   let tmp77;
   let tmp78;
   let type1;
-  const f136489 = () => first4;
+  const f136492 = () => first4;
   let flag = showHeaderGradient.showHeaderGradient;
   if (flag === undefined) {
     flag = true;
@@ -191,9 +191,9 @@ const memoResult = react.memo(function MainTabsNavigatorPanel(showHeaderGradient
     const obj = navigation(drawerWidth[9]);
     return obj.isActiveTabsGuilds(navigation.getState());
   });
-  [tmp25, c3] = obj3.useState(f136489);
+  [tmp25, c3] = obj3.useState(f136492);
   const items3 = [navigation];
-  _slicedToArray(obj3.useState(f136489), 2);
+  _slicedToArray(obj3.useState(f136492), 2);
   const effect1 = obj3.useEffect(() => {
     let addListenerResult1;
     let state;

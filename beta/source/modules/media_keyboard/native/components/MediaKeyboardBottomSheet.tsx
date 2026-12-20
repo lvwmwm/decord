@@ -1,9 +1,9 @@
-// Module ID: 19271
-// Function ID: 19272
+// Module ID: 19272
+// Function ID: 19273
 // Name: MediaKeyboardBottomSheet
-// Dependencies: [32, 19, 17, 1630, 1071, 21, 1631, 1381, 5244, 575, 1113, 13076, 5304, 5411, 6996, 1659, 5673, 5674, 1258, 5745, 5755, 1712, 5771, 1634, 5742, 5827, 2]
+// Dependencies: [32, 19, 17, 1630, 1071, 21, 1631, 1381, 5244, 575, 1113, 13077, 5304, 5411, 6996, 1659, 5673, 5674, 1258, 5745, 5755, 1712, 5771, 1634, 5742, 5827, 2]
 
-// Module 19271 (MediaKeyboardBottomSheet)
+// Module 19272 (MediaKeyboardBottomSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -92,7 +92,7 @@ const memoResult = react.memo(function MediaKeyboardBottomSheet(onClose) {
   let tmp2 = onClose;
   const tmp3 = dependencyMap;
   let tmp = closure_13();
-  let tmp4 = onClose(13076)({ forceMaxHeight: false });
+  let tmp4 = onClose(13077)({ forceMaxHeight: false });
   let tmp6 = transitionState === bottomSheetRef(5304).TransitionStates.YEETED;
   _slicedToArray = tmp6;
   let obj = isScreenReaderEnabled;

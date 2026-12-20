@@ -1,10 +1,10 @@
-// Module ID: 14764
-// Function ID: 14765
+// Module ID: 14765
+// Function ID: 14766
 // Name: ForwardMessageFooter
-// Dependencies: [32, 19, 8282, 21, 9024, 9046, 504, 8305, 14765, 1113, 14766, 14767, 5776, 14777, 2]
+// Dependencies: [32, 19, 8282, 21, 9024, 9046, 504, 8305, 14766, 1113, 14767, 14768, 5776, 14778, 2]
 // Exports: ForwardMessageFooter
 
-// Module 14764 (ForwardMessageFooter)
+// Module 14765 (ForwardMessageFooter)
 import Fragment from "Fragment" /* 21 */;
 import DraftStore2 from "DraftStore" /* 8282 */;
 import DraftActionCreatorsDefault from "DraftActionCreators" /* 8305 */;

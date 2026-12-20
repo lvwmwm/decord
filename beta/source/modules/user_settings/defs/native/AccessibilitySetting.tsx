@@ -1,16 +1,16 @@
-// Module ID: 17514
-// Function ID: 17515
+// Module ID: 17515
+// Function ID: 17516
 // Name: AccessibilitySetting
-// Dependencies: [32, 19, 1071, 5090, 21, 5076, 9720, 6873, 11884, 1113, 17515, 17517, 2]
+// Dependencies: [32, 19, 1071, 5090, 21, 5076, 9720, 6873, 11884, 1113, 17516, 17518, 2]
 
-// Module 17514 (AccessibilitySetting)
+// Module 17515 (AccessibilitySetting)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import dismissible_content from "dismissible_content" /* 5076 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
 import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9720 */;
-import AccessibilityIcon from "AccessibilityIcon" /* 17515 */;
+import AccessibilityIcon from "AccessibilityIcon" /* 17516 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import SettingBuilders from "SettingBuilders" /* 11884 */;

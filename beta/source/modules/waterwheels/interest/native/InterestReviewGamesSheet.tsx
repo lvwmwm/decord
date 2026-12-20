@@ -1,10 +1,10 @@
-// Module ID: 18634
-// Function ID: 18635
+// Module ID: 18635
+// Function ID: 18636
 // Name: InterestReviewGamesSheet
-// Dependencies: [32, 19, 17, 21, 5244, 575, 7709, 1113, 2689, 5762, 9459, 18635, 8106, 6941, 2]
+// Dependencies: [32, 19, 17, 21, 5244, 575, 7709, 1113, 2689, 5762, 9459, 18636, 8106, 6941, 2]
 // Exports: default
 
-// Module 18634 (InterestReviewGamesSheet)
+// Module 18635 (InterestReviewGamesSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef2689 from "module_2689" /* 2689 */;

@@ -1,10 +1,10 @@
-// Module ID: 16644
-// Function ID: 16645
+// Module ID: 16645
+// Function ID: 16646
 // Name: CustomizeBadgesSheet
-// Dependencies: [19, 17, 8717, 1389, 8907, 1071, 7654, 1391, 21, 5244, 575, 5673, 10053, 16645, 10052, 1113, 6986, 6984, 5975, 6859, 14014, 5762, 14016, 9168, 7345, 1659, 5788, 6696, 15942, 1712, 10054, 7024, 5253, 1634, 504, 2180, 7667, 7694, 7656, 10252, 10129, 8906, 1258, 8912, 5953, 7653, 13080, 16646, 6702, 7652, 6996, 2]
+// Dependencies: [19, 17, 8717, 1389, 8907, 1071, 7654, 1391, 21, 5244, 575, 5673, 10053, 16646, 10052, 1113, 6986, 6984, 5975, 6859, 14015, 5762, 14017, 9168, 7345, 1659, 5788, 6696, 15943, 1712, 10054, 7024, 5253, 1634, 504, 2180, 7667, 7694, 7656, 10252, 10129, 8906, 1258, 8912, 5953, 7653, 13081, 16647, 6702, 7652, 6996, 2]
 // Exports: default
 
-// Module 16644 (CustomizeBadgesSheet)
+// Module 16645 (CustomizeBadgesSheet)
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
@@ -29,10 +29,10 @@ import ContextMenuConstants from "ContextMenuConstants" /* 10053 */;
 import ContextMenuState from "ContextMenuState" /* 10054 */;
 import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10129 */;
 import openPremiumModalDefault from "openPremiumModal" /* 10252 */;
-import BadgeCatalogIconDefault from "BadgeCatalogIcon" /* 14014 */;
-import BadgeUtils from "BadgeUtils" /* 14016 */;
-import PendingBadgeSettings from "PendingBadgeSettings" /* 15942 */;
-import BadgeGrid from "BadgeGrid" /* 16645 */;
+import BadgeCatalogIconDefault from "BadgeCatalogIcon" /* 14015 */;
+import BadgeUtils from "BadgeUtils" /* 14017 */;
+import PendingBadgeSettings from "PendingBadgeSettings" /* 15943 */;
+import BadgeGrid from "BadgeGrid" /* 16646 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8717 */;
@@ -98,7 +98,7 @@ function BadgeVisibilityMenu(badge) {
   }
   const obj2 = { items, align: str, disableGesture: true, triggerOnLongPress: true, children };
   items = [obj];
-  const result = index % tmp2(16645).BADGE_GRID_COLUMNS;
+  const result = index % tmp2(16646).BADGE_GRID_COLUMNS;
   str = "right";
   if (0 !== result) {
     let str2 = "above";

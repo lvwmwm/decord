@@ -1,10 +1,10 @@
-// Module ID: 12286
-// Function ID: 12287
+// Module ID: 12287
+// Function ID: 12288
 // Name: handleJoinEmbeddedActivity
-// Dependencies: [5, 2171, 5093, 5147, 1389, 5092, 2150, 12287, 5165, 9924, 12288, 12291, 11837, 12298, 12299, 12300, 9970, 2]
+// Dependencies: [5, 2171, 5093, 5147, 1389, 5092, 2150, 12288, 5165, 9924, 12289, 12292, 11837, 12299, 12300, 12301, 9970, 2]
 // Exports: default
 
-// Module 12286 (handleJoinEmbeddedActivity)
+// Module 12287 (handleJoinEmbeddedActivity)
 import Constants from "Constants" /* 2150 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
@@ -43,7 +43,7 @@ let obj = function _handleJoinEmbeddedActivityInternal() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {

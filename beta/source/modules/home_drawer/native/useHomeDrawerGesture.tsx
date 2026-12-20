@@ -1,10 +1,10 @@
-// Module ID: 18324
-// Function ID: 18325
+// Module ID: 18325
+// Function ID: 18326
 // Name: useHomeDrawerGesture
-// Dependencies: [32, 19, 18318, 18325, 1071, 11716, 11880, 16007, 1659, 1507, 1258, 5788, 1712, 5673, 1500, 1634, 5418, 11881, 18326, 5415, 5775, 18319, 7024, 7444, 2]
+// Dependencies: [32, 19, 18319, 18326, 1071, 11716, 11880, 16008, 1659, 1507, 1258, 5788, 1712, 5673, 1500, 1634, 5418, 11881, 18327, 5415, 5775, 18320, 7024, 7444, 2]
 // Exports: useDoesLandOnHomeDrawer, useHomeDrawerState, useHomeGesture, useIsHomeDrawerEnabled
 
-// Module 18324 (useHomeDrawerGesture)
+// Module 18325 (useHomeDrawerGesture)
 import Constants from "Constants" /* 1071 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import _mod1712 from "module_1712" /* 1712 */;
@@ -13,11 +13,11 @@ import HapticUtils from "HapticUtils" /* 5673 */;
 import timing_timing from "timing/timing" /* 5788 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
 import LaunchPadConstants from "LaunchPadConstants" /* 11880 */;
-import HomeDrawerStore2 from "HomeDrawerStore" /* 18318 */;
-import HomeDrawerAnimations from "HomeDrawerAnimations" /* 18319 */;
+import HomeDrawerStore2 from "HomeDrawerStore" /* 18319 */;
+import HomeDrawerAnimations from "HomeDrawerAnimations" /* 18320 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import HomeDrawerSubtitleStore from "HomeDrawerSubtitleStore" /* 18325 */;
+import HomeDrawerSubtitleStore from "HomeDrawerSubtitleStore" /* 18326 */;
 import GestureConstants from "GestureConstants" /* 11716 */;
 import "ReanimatedHelperTypes";
 import ReanimatedHelperTypes_mod from "ReanimatedHelperTypes" /* 7444 */;

@@ -1,15 +1,15 @@
-// Module ID: 12449
-// Function ID: 12450
+// Module ID: 12450
+// Function ID: 12451
 // Name: TextDisplayComponent
-// Dependencies: [32, 19, 5245, 5093, 5147, 8683, 21, 8684, 38, 6724, 8593, 504, 5068, 8927, 12450, 12017, 12146, 2]
+// Dependencies: [32, 19, 5245, 5093, 5147, 8683, 21, 8684, 38, 6724, 8593, 504, 5068, 8927, 12451, 12018, 12147, 2]
 // Exports: default
 
-// Module 12449 (TextDisplayComponent)
+// Module 12450 (TextDisplayComponent)
 import Fragment from "Fragment" /* 21 */;
 import MarkupUtilsDefault from "MarkupUtils" /* 6724 */;
 import renderMessageMarkup from "renderMessageMarkup" /* 8593 */;
 import InteractionComponentConstants from "InteractionComponentConstants" /* 8683 */;
-import handleMessagesTapLink from "handleMessagesTapLink" /* 12017 */;
+import handleMessagesTapLink from "handleMessagesTapLink" /* 12018 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
@@ -25,7 +25,7 @@ export default function TextDisplayComponent(type) {
   let renderOptions;
   let tmp6;
   let tmp7;
-  const f104196 = () => {
+  const f104199 = () => {
     const items = [, ];
     ({ roleStyle: arr[0], alwaysShowLinkDecorations: arr[1] } = AccessibilityStore);
     return items;
@@ -51,8 +51,8 @@ export default function TextDisplayComponent(type) {
   }, items);
   let obj2 = type(content[11]);
   const items1 = [AccessibilityStore];
-  [tmp6, tmp7] = channelId(obj2.useStateFromStoresArray(items1, f104196), 2);
-  channelId(obj2.useStateFromStoresArray(items1, f104196), 2);
+  [tmp6, tmp7] = channelId(obj2.useStateFromStoresArray(items1, f104199), 2);
+  channelId(obj2.useStateFromStoresArray(items1, f104199), 2);
   const AnimateEmoji = type(content[12]).AnimateEmoji;
   const setting = AnimateEmoji.useSetting();
   let obj3 = type(content[11]);

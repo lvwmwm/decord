@@ -1,13 +1,13 @@
-// Module ID: 19219
-// Function ID: 19220
+// Module ID: 19220
+// Function ID: 19221
 // Name: useConjureProjectServerChange
-// Dependencies: [5, 32, 19, 5115, 5423, 1071, 19220, 504, 5425, 7814, 12544, 19221, 10862, 1113, 4381, 10858, 2]
+// Dependencies: [5, 32, 19, 5115, 5423, 1071, 19221, 504, 5425, 7814, 12545, 19222, 10862, 1113, 4381, 10858, 2]
 // Exports: default, isConjureStaffOnlyServer, useConjureProjectServerCandidates
 
-// Module 19219 (useConjureProjectServerChange)
+// Module 19220 (useConjureProjectServerChange)
 import Constants from "Constants" /* 1071 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7814 */;
-import conjureChangeRows from "conjureChangeRows" /* 19221 */;
+import conjureChangeRows from "conjureChangeRows" /* 19222 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -167,7 +167,7 @@ export default function useConjureProjectServerChange(id) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         let c3;

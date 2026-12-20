@@ -1,12 +1,12 @@
-// Module ID: 20358
-// Function ID: 20359
+// Module ID: 20359
+// Function ID: 20360
 // Name: ChannelSafetyWarningsManager
-// Dependencies: [5093, 5147, 11741, 11782, 20359, 7620, 2]
+// Dependencies: [5093, 5147, 11741, 11782, 20360, 7620, 2]
 
-// Module 20358 (ChannelSafetyWarningsManager)
+// Module 20359 (ChannelSafetyWarningsManager)
 import SelfModInappropriateConversationExperiment from "SelfModInappropriateConversationExperiment" /* 11741 */;
 import InappropriateConversationUtils from "InappropriateConversationUtils" /* 11782 */;
-import showTakeoverModal2 from "showTakeoverModal" /* 20359 */;
+import showTakeoverModal2 from "showTakeoverModal" /* 20360 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;

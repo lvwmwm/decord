@@ -1,10 +1,10 @@
-// Module ID: 17150
-// Function ID: 17151
+// Module ID: 17151
+// Function ID: 17152
 // Name: BountiesModalTimer
 // Dependencies: [19, 17, 21, 5781, 1659, 8109, 5244, 575, 1381, 5788, 5762, 9302, 2]
 // Exports: default
 
-// Module 17150 (BountiesModalTimer)
+// Module 17151 (BountiesModalTimer)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;

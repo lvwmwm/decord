@@ -1,10 +1,10 @@
-// Module ID: 13478
-// Function ID: 13479
+// Module ID: 13479
+// Function ID: 13480
 // Name: useLongestChannelMessageBeforeReply
 // Dependencies: [6168, 504, 2]
 // Exports: useLongestChannelMessageBeforeReply
 
-// Module 13478 (useLongestChannelMessageBeforeReply)
+// Module 13479 (useLongestChannelMessageBeforeReply)
 import MessageStore from "MessageStore" /* 6168 */;
 import size from "module_2" /* 2 */;
 

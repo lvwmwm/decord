@@ -1,9 +1,9 @@
-// Module ID: 17027
-// Function ID: 17028
+// Module ID: 17028
+// Function ID: 17029
 // Name: ConnectedAccount
-// Dependencies: [5, 32, 19, 17, 7476, 5115, 1071, 7692, 21, 5244, 1188, 575, 5846, 7690, 504, 5776, 1113, 5762, 6708, 7478, 6854, 5304, 17028, 11869, 5669, 5794, 7915, 8103, 17029, 17032, 7712, 7691, 11981, 5950, 2195, 8106, 8824, 13932, 3731, 1416, 5251, 9368, 6858, 6857, 2]
+// Dependencies: [5, 32, 19, 17, 7476, 5115, 1071, 7692, 21, 5244, 1188, 575, 5846, 7690, 504, 5776, 1113, 5762, 6708, 7478, 6854, 5304, 17029, 11869, 5669, 5794, 7915, 8103, 17030, 17033, 7712, 7691, 11982, 5950, 2195, 8106, 8824, 13933, 3731, 1416, 5251, 9368, 6858, 6857, 2]
 
-// Module 17027 (ConnectedAccount)
+// Module 17028 (ConnectedAccount)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1113 */;
@@ -23,9 +23,9 @@ import authorizeConnectionDefault from "authorizeConnection" /* 7915 */;
 import InlineNotice2 from "InlineNotice" /* 8103 */;
 import XLargeBoldIcon from "XLargeBoldIcon" /* 9368 */;
 import InfoBoxDefault from "InfoBox" /* 11869 */;
-import shouldWarnConnectedAccountTwoWayDefault from "shouldWarnConnectedAccountTwoWay" /* 17028 */;
-import XboxTwoWayLinkUpsell from "XboxTwoWayLinkUpsell" /* 17029 */;
-import PlayStationTwoWayLinkUpsell from "PlayStationTwoWayLinkUpsell" /* 17032 */;
+import shouldWarnConnectedAccountTwoWayDefault from "shouldWarnConnectedAccountTwoWay" /* 17029 */;
+import XboxTwoWayLinkUpsell from "XboxTwoWayLinkUpsell" /* 17030 */;
+import PlayStationTwoWayLinkUpsell from "PlayStationTwoWayLinkUpsell" /* 17033 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -249,7 +249,7 @@ class ConnectedAccount extends PureComponent {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         let c3;
@@ -308,7 +308,7 @@ class ConnectedAccount extends PureComponent {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp19) {
           if (0 === c3) {
@@ -338,7 +338,7 @@ class ConnectedAccount extends PureComponent {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         let c3;
@@ -397,7 +397,7 @@ class ConnectedAccount extends PureComponent {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp19) {
           if (0 === c3) {
@@ -427,7 +427,7 @@ class ConnectedAccount extends PureComponent {
           } else if (arg0 === 2) {
             return { value, done: true };
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: "+95" };
           }
         } else {
           try {
@@ -468,7 +468,7 @@ class ConnectedAccount extends PureComponent {
                 c3 = 0;
               }
               c5 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: "+95" };
             }
           } catch (tmp10) {
             if (0 === c3) {
@@ -499,7 +499,7 @@ class ConnectedAccount extends PureComponent {
           } else if (arg0 === 2) {
             return { value, done: true };
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: "+95" };
           }
         } else {
           try {
@@ -540,7 +540,7 @@ class ConnectedAccount extends PureComponent {
                 c3 = 0;
               }
               c5 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: "+95" };
             }
           } catch (tmp10) {
             if (0 === c3) {
@@ -685,35 +685,35 @@ class ConnectedAccount extends PureComponent {
       const type = account.type;
       const tmp5 = MetadataFields;
       if (constants2.REDDIT === type) {
-        const tmp3Result = account(11981);
+        const tmp3Result = account(11982);
         redditMetadataItems = tmp3Result.generateRedditMetadataItems(metadata);
       } else if (constants2.STEAM === type) {
-        const tmp3Result7 = account(11981);
+        const tmp3Result7 = account(11982);
         redditMetadataItems = tmp3Result7.generateSteamMetadataItems(metadata);
       } else if (constants2.LETTERBOXD === type) {
-        const tmp3Result8 = account(11981);
+        const tmp3Result8 = account(11982);
         redditMetadataItems = tmp3Result8.generateLetterboxdMetadataItems(metadata);
       } else {
         if (constants2.BLUESKY !== type) {
           if (constants2.TWITTER !== type) {
             if (constants2.MASTODON !== type) {
               if (constants2.EBAY === type) {
-                const tmp3Result9 = account(11981);
+                const tmp3Result9 = account(11982);
                 redditMetadataItems = tmp3Result9.generateEbayMetadataItems(metadata);
               } else if (constants2.PAYPAL === type) {
-                const tmp3Result10 = account(11981);
+                const tmp3Result10 = account(11982);
                 redditMetadataItems = tmp3Result10.generatePaypalMetadataItems(metadata);
               } else {
                 redditMetadataItems = [];
                 if (constants2.TIKTOK === type) {
-                  const tmp3Result11 = account(11981);
+                  const tmp3Result11 = account(11982);
                   redditMetadataItems = tmp3Result11.generateTikTokMetadataItems(metadata);
                 }
               }
             }
           }
         }
-        const tmp3Result12 = account(11981);
+        const tmp3Result12 = account(11982);
         redditMetadataItems = tmp3Result12.generateTwitterMetadataItems(metadata);
       }
       if (null !== createdAtDate) {
@@ -796,7 +796,7 @@ class ConnectedAccount extends PureComponent {
         if (self.state.metadataAlreadyRefreshed) {
           tmp20Result = tmp20(tmp3(8824).CheckmarkLargeBoldIcon, { size: "sm" });
         } else {
-          tmp20Result = tmp20(tmp3(13932).RefreshIcon, { size: "sm" });
+          tmp20Result = tmp20(tmp3(13933).RefreshIcon, { size: "sm" });
         }
         const obj12 = { size: "sm", variant: "icon-only", icon: tmp20Result, accessibilityLabel: intl2.string(account(1113).t.wzzjk9), onPress: handleRefresh, disabled: self.state.metadataRefreshing || self.state.metadataAlreadyRefreshed };
         intl2 = tmp3(1113).intl;

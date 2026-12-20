@@ -1,13 +1,13 @@
-// Module ID: 18680
-// Function ID: 18681
+// Module ID: 18681
+// Function ID: 18682
 // Name: useGuildsBarBottomRightBadge
-// Dependencies: [32, 19, 21, 5244, 1188, 5753, 575, 18681, 18682, 18686, 2]
+// Dependencies: [32, 19, 21, 5244, 1188, 5753, 575, 18682, 18683, 18687, 2]
 // Exports: default
 
-// Module 18680 (useGuildsBarBottomRightBadge)
+// Module 18681 (useGuildsBarBottomRightBadge)
 import Fragment from "Fragment" /* 21 */;
 import native from "native" /* 1188 */;
-import computeGuildsBarCutoutDefault from "computeGuildsBarCutout" /* 18681 */;
+import computeGuildsBarCutoutDefault from "computeGuildsBarCutout" /* 18682 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import createStyles from "createStyles" /* 5244 */;
@@ -78,7 +78,7 @@ export default function useGuildsBarBottomRightBadge(mentionCount) {
         items2 = [tmp5];
         return obj8;
       } else {
-        return { badge: null, cutout: "t", cutouts: "defineProperty" };
+        return { badge: null, cutout: "t", cutouts: "JSON" };
       }
     }
   }, items1);

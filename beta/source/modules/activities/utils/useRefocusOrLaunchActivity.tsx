@@ -1,7 +1,7 @@
 // Module ID: 9912
 // Function ID: 9913
 // Name: useRefocusOrLaunchActivity
-// Dependencies: [5, 19, 5434, 5092, 5435, 7668, 504, 9913, 9924, 12280, 2]
+// Dependencies: [5, 19, 5434, 5092, 5435, 7668, 504, 9913, 9924, 12281, 2]
 // Exports: default
 
 // Module 9912 (useRefocusOrLaunchActivity)
@@ -45,7 +45,7 @@ export default function useRefocusOrLaunchActivity(applicationId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c3;
@@ -113,7 +113,7 @@ export default function useRefocusOrLaunchActivity(applicationId) {
           }
         }
         c4 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       } catch (tmp22) {
         runBeforeLaunchAttempt = tmp22;
         if (0 === c3) {

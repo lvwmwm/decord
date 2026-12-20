@@ -1,10 +1,10 @@
-// Module ID: 15928
-// Function ID: 15929
+// Module ID: 15929
+// Function ID: 15930
 // Name: UserProfileWidgetsBoardEditNotice
 // Dependencies: [19, 17, 5090, 21, 5244, 575, 8886, 11481, 5076, 5975, 5762, 1113, 6866, 6941, 2]
 // Exports: default
 
-// Module 15928 (UserProfileWidgetsBoardEditNotice)
+// Module 15929 (UserProfileWidgetsBoardEditNotice)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;

@@ -1,9 +1,9 @@
-// Module ID: 21039
-// Function ID: 21040
+// Module ID: 21040
+// Function ID: 21041
 // Name: UserSettingsNativeBridgeManager
 // Dependencies: [1233, 7620, 1381, 9838, 2]
 
-// Module 21039 (UserSettingsNativeBridgeManager)
+// Module 21040 (UserSettingsNativeBridgeManager)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import react_nativeDefault from "react-native" /* 9838 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;

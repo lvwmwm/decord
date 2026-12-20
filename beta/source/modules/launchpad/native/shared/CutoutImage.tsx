@@ -1,13 +1,13 @@
-// Module ID: 20028
-// Function ID: 20029
+// Module ID: 20029
+// Function ID: 20030
 // Name: CutoutImage
-// Dependencies: [32, 19, 21, 1271, 8109, 5958, 15557, 2]
+// Dependencies: [32, 19, 21, 1271, 8109, 5958, 15558, 2]
 
-// Module 20028 (CutoutImage)
+// Module 20029 (CutoutImage)
 import v1 from "v1" /* 1271 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import inlineStylesDefault from "inlineStyles" /* 8109 */;
-import getReactNativeSVGImageSourceDefault from "getReactNativeSVGImageSource" /* 15557 */;
+import getReactNativeSVGImageSourceDefault from "getReactNativeSVGImageSource" /* 15558 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

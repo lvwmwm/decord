@@ -1,10 +1,10 @@
-// Module ID: 13364
-// Function ID: 13365
+// Module ID: 13365
+// Function ID: 13366
 // Name: NoResults
 // Dependencies: [19, 17, 21, 5244, 5762, 2]
 // Exports: default
 
-// Module 13364 (NoResults)
+// Module 13365 (NoResults)
 import Text_Text from "Text/Text" /* 5762 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

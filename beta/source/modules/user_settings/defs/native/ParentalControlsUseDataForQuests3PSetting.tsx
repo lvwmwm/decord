@@ -1,14 +1,14 @@
-// Module ID: 18185
-// Function ID: 18186
+// Module ID: 18186
+// Function ID: 18187
 // Name: ParentalControlsUseDataForQuests3PSetting
-// Dependencies: [8347, 8486, 8410, 16889, 16893, 11884, 1113, 2]
+// Dependencies: [8347, 8486, 8410, 16890, 16894, 11884, 1113, 2]
 
-// Module 18185 (ParentalControlsUseDataForQuests3PSetting)
+// Module 18186 (ParentalControlsUseDataForQuests3PSetting)
 import intl2 from "intl" /* 1113 */;
 import useSelectedTeen from "useSelectedTeen" /* 8410 */;
 import SettingsConstants from "SettingsConstants" /* 8486 */;
-import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 16889 */;
-import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 16893 */;
+import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 16890 */;
+import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 16894 */;
 import FamilyCenterStore from "FamilyCenterStore" /* 8347 */;
 import SettingBuilders from "SettingBuilders" /* 11884 */;
 import size from "module_2" /* 2 */;

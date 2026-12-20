@@ -1,10 +1,10 @@
-// Module ID: 19126
-// Function ID: 19127
+// Module ID: 19127
+// Function ID: 19128
 // Name: ConjureAppIdentity
-// Dependencies: [32, 5, 19, 17, 21, 575, 5244, 6571, 6583, 19127, 1113, 4381, 1497, 19113, 10140, 10892, 10052, 16589, 6859, 19128, 5958, 5761, 6970, 5424, 5762, 7455, 2]
+// Dependencies: [32, 5, 19, 17, 21, 575, 5244, 6571, 6583, 19128, 1113, 4381, 1497, 19114, 10140, 10892, 10052, 16590, 6859, 19129, 5958, 5761, 6970, 5424, 5762, 7455, 2]
 // Exports: ConjureAppIdentitySection
 
-// Module 19126 (ConjureAppIdentity)
+// Module 19127 (ConjureAppIdentity)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
@@ -72,7 +72,7 @@ let value = function _pickConjureAppIcon() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -204,7 +204,7 @@ class ConjureAppIconTile {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         let c2;
@@ -230,7 +230,7 @@ class ConjureAppIconTile {
           } else if (1 === c3) {
             c2 = 0;
             c4 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: "+95" };
           } else if (arg0 === 1) {
             c4 = 3;
             throw value;
@@ -251,7 +251,7 @@ class ConjureAppIconTile {
               }
             }
             c4 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp18) {
           if (0 === c2) {
@@ -338,7 +338,7 @@ function IconTileCard(arg0) {
   t = tmp4(1113).t;
   if (null == iconURL) {
     const obj2 = { size: "md", color: nativeDefault.colors.ICON_MUTED };
-    const ImagePlusIcon = tmp4(19128).ImagePlusIcon;
+    const ImagePlusIcon = tmp4(19129).ImagePlusIcon;
     tmp3Result = tmp3(ImagePlusIcon, obj2);
   } else {
     const obj3 = { source: obj4, style: tmp.tileImage, resizeMode: "cover" };

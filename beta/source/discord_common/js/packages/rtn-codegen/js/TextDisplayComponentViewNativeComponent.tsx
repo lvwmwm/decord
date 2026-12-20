@@ -1,9 +1,9 @@
-// Module ID: 12450
-// Function ID: 12451
+// Module ID: 12451
+// Function ID: 12452
 // Name: TextDisplayComponentViewNativeComponent
 // Dependencies: [17, 106, 65, 2]
 
-// Module 12450 (TextDisplayComponentViewNativeComponent)
+// Module 12451 (TextDisplayComponentViewNativeComponent)
 import react_native from "react-native" /* 17 */;
 import DynamicallyInjectedByGestureHandler from "DynamicallyInjectedByGestureHandler" /* 106 */;
 import module_65 from "module_65" /* 65 */;

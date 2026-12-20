@@ -1,19 +1,19 @@
-// Module ID: 12644
-// Function ID: 12645
+// Module ID: 12645
+// Function ID: 12646
 // Name: openCheckpoint
-// Dependencies: [12645, 5415, 2029, 12646, 5671, 12647, 12648, 5809, 12649, 2125, 2]
+// Dependencies: [12646, 5415, 2029, 12647, 5671, 12648, 12649, 5809, 12650, 2125, 2]
 // Exports: openCheckpoint
 
-// Module 12644 (openCheckpoint)
+// Module 12645 (openCheckpoint)
 import react_nativeDefault from "react-native" /* 2029 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5415 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import CheckpointModalConstants from "CheckpointModalConstants" /* 12645 */;
-import _modDef12646 from "module_12646" /* 12646 */;
-import CheckpointActionCreators from "CheckpointActionCreators" /* 12647 */;
-import useCheckpointGuildsBarEntrypoint from "useCheckpointGuildsBarEntrypoint" /* 12648 */;
+import CheckpointModalConstants from "CheckpointModalConstants" /* 12646 */;
+import _modDef12647 from "module_12647" /* 12647 */;
+import CheckpointActionCreators from "CheckpointActionCreators" /* 12648 */;
+import useCheckpointGuildsBarEntrypoint from "useCheckpointGuildsBarEntrypoint" /* 12649 */;
 import size from "module_2" /* 2 */;
 
 const CHECKPOINT_MODAL_KEY = CheckpointModalConstants.CHECKPOINT_MODAL_KEY;
@@ -31,7 +31,7 @@ export function openCheckpoint(devtools, FAKE_DATA) {
   if (obj2.isModalOpen(CHECKPOINT_MODAL_KEY)) {
     resolved = Promise.resolve(false);
   } else {
-    const obj3 = { uri: _modDef12646 };
+    const obj3 = { uri: _modDef12647 };
     const preload = react_nativeDefault.preload;
     react_nativeDefault;
     preload(obj3);
@@ -43,7 +43,7 @@ export function openCheckpoint(devtools, FAKE_DATA) {
     const result = tmpResult2.dismissCheckpointIntro(devtools);
     const obj5 = { source: devtools };
     const obj7 = ModalActionCreatorsDefault;
-    obj7.pushLazy(asyncRequire(12649, tmp2.paths), obj5, tmp3);
+    obj7.pushLazy(asyncRequire(12650, tmp2.paths), obj5, tmp3);
     resolved = Promise.resolve(true);
   }
   return resolved;

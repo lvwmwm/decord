@@ -1,13 +1,13 @@
-// Module ID: 15901
-// Function ID: 15902
+// Module ID: 15902
+// Function ID: 15903
 // Name: useAddableWidgets
-// Dependencies: [19, 7815, 1389, 7855, 15093, 5068, 563, 14997, 15565, 15902, 7694, 7845, 7856, 15903, 7853, 1257, 7857, 7854, 2]
+// Dependencies: [19, 7815, 1389, 7855, 15094, 5068, 563, 14998, 15566, 15903, 7694, 7845, 7856, 15904, 7853, 1257, 7857, 7854, 2]
 // Exports: default
 
-// Module 15901 (useAddableWidgets)
+// Module 15902 (useAddableWidgets)
 import ApplicationWidgetConfigActions from "ApplicationWidgetConfigActions" /* 7845 */;
 import UserProfileWidgetConstants from "UserProfileWidgetConstants" /* 7855 */;
-import ApplicationWidgetConfigSurface from "ApplicationWidgetConfigSurface" /* 15093 */;
+import ApplicationWidgetConfigSurface from "ApplicationWidgetConfigSurface" /* 15094 */;
 import react from "react" /* 19 */;
 import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7815 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -17,7 +17,7 @@ const require = globalThis.__r;
 let importDefault, set;
 
 function hasAddableApplicationWidgetSurfaces(found) {
-  const tmp3 = null != found.surfaces[ApplicationWidgetConfigSurface.ApplicationWidgetConfigSurface.WIDGET_TOP] && null != found.surfaces[tmp(undefined, 15093).ApplicationWidgetConfigSurface.WIDGET_BOTTOM] && null != found.surfaces[tmp(undefined, 15093).ApplicationWidgetConfigSurface.ADD_WIDGET_PREVIEW];
+  const tmp3 = null != found.surfaces[ApplicationWidgetConfigSurface.ApplicationWidgetConfigSurface.WIDGET_TOP] && null != found.surfaces[tmp(undefined, 15094).ApplicationWidgetConfigSurface.WIDGET_BOTTOM] && null != found.surfaces[tmp(undefined, 15094).ApplicationWidgetConfigSurface.ADD_WIDGET_PREVIEW];
   return tmp3;
 }
 const WIDGET_SORT_ORDER = UserProfileWidgetConstants.WIDGET_SORT_ORDER;

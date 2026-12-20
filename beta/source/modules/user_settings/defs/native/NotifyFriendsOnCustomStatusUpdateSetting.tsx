@@ -1,15 +1,15 @@
-// Module ID: 18191
-// Function ID: 18192
+// Module ID: 18192
+// Function ID: 18193
 // Name: NotifyFriendsOnCustomStatusUpdateSetting
-// Dependencies: [8486, 11884, 1113, 3119, 5068, 18192, 18193, 2]
+// Dependencies: [8486, 11884, 1113, 3119, 5068, 18193, 18194, 2]
 
-// Module 18191 (NotifyFriendsOnCustomStatusUpdateSetting)
+// Module 18192 (NotifyFriendsOnCustomStatusUpdateSetting)
 import intl2 from "intl" /* 1113 */;
 import _modDef3119 from "module_3119" /* 3119 */;
 import UserSettings from "UserSettings" /* 5068 */;
 import SettingsConstants from "SettingsConstants" /* 8486 */;
-import NotifyFriendsOnCustomStatusUpdateUtils from "NotifyFriendsOnCustomStatusUpdateUtils" /* 18192 */;
-import NotifyFriendsOnCustomStatusUpdateExperiment from "NotifyFriendsOnCustomStatusUpdateExperiment" /* 18193 */;
+import NotifyFriendsOnCustomStatusUpdateUtils from "NotifyFriendsOnCustomStatusUpdateUtils" /* 18193 */;
+import NotifyFriendsOnCustomStatusUpdateExperiment from "NotifyFriendsOnCustomStatusUpdateExperiment" /* 18194 */;
 import SettingBuilders from "SettingBuilders" /* 11884 */;
 import size from "module_2" /* 2 */;
 

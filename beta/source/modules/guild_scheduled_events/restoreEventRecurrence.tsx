@@ -1,10 +1,10 @@
-// Module ID: 14696
-// Function ID: 14697
+// Module ID: 14697
+// Function ID: 14698
 // Name: restoreEventRecurrence
 // Dependencies: [9158, 2]
 // Exports: default
 
-// Module 14696 (restoreEventRecurrence)
+// Module 14697 (restoreEventRecurrence)
 import GuildScheduledEventsActionCreatorsDefault from "GuildScheduledEventsActionCreators" /* 9158 */;
 import size from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
-// Module ID: 12152
-// Function ID: 12153
+// Module ID: 12153
+// Function ID: 12154
 // Name: HighlightedCodeText
 // Dependencies: [19, 17, 21, 5244, 575, 8573, 8574, 2]
 // Exports: HighlightedCodeText
 
-// Module 12152 (HighlightedCodeText)
+// Module 12153 (HighlightedCodeText)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

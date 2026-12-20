@@ -1,10 +1,10 @@
-// Module ID: 12098
-// Function ID: 12099
+// Module ID: 12099
+// Function ID: 12100
 // Name: LongPressMessageActionSheetUtils
-// Dependencies: [5, 19, 11847, 5187, 11848, 8443, 1389, 11267, 1071, 5100, 6563, 21, 5299, 11, 12099, 11063, 7694, 1258, 6063, 5669, 1113, 12100, 12103, 12104, 5253, 6565, 12106, 8279, 5415, 1099, 6172, 7701, 5952, 5849, 8017, 10911, 5854, 1382, 9082, 8921, 7980, 7983, 8667, 5671, 12107, 2125, 11071, 8323, 3085, 11069, 5802, 5813, 12112, 5621, 11541, 12113, 1108, 9023, 2123, 11619, 11628, 11626, 12114, 12127, 2]
+// Dependencies: [5, 19, 11847, 5187, 11848, 8443, 1389, 11267, 1071, 5100, 6563, 21, 5299, 11, 12100, 11063, 7694, 1258, 6063, 5669, 1113, 12101, 12104, 12105, 5253, 6565, 12107, 8279, 5415, 1099, 6172, 7701, 5952, 5849, 8017, 10911, 5854, 1382, 9082, 8921, 7980, 7983, 8667, 5671, 12108, 2125, 11071, 8323, 3085, 11069, 5802, 5813, 12113, 5621, 11541, 12114, 1108, 9023, 2123, 11619, 11628, 11626, 12115, 12128, 2]
 // Exports: getContextBarCancelReason, handleCopyId, handleCopyMessageLink, handleCreateThread, longPressMessageOptionHandler
 
-// Module 12098 (LongPressMessageActionSheetUtils)
+// Module 12099 (LongPressMessageActionSheetUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import Fragment from "Fragment" /* 21 */;
 import router_utils from "router_utils" /* 1099 */;
@@ -24,7 +24,7 @@ import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8279 */;
 import ForumComposerModalActionCreators from "ForumComposerModalActionCreators" /* 11063 */;
 import SavedMessageHelpers from "SavedMessageHelpers" /* 11619 */;
 import SavedMessageSources from "SavedMessageSources" /* 11628 */;
-import PendingReplyActionCreators from "PendingReplyActionCreators" /* 12099 */;
+import PendingReplyActionCreators from "PendingReplyActionCreators" /* 12100 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import PendingReplyStore from "PendingReplyStore" /* 11847 */;
@@ -144,7 +144,7 @@ let obj = function _handleSendDM() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -184,7 +184,7 @@ let obj = function _handleSendDM() {
               c4 = 0;
             }
             c6 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp16) {
           closure_3 = tmp16;
@@ -409,7 +409,7 @@ export function longPressMessageOptionHandler(analyticsLocations) {
                         if ("attachment" === sourceType) {
                           let obj3 = { message, attachment: selectedMedia.source };
                           const tmp144Result29 = id(5671);
-                          tmp144Result29.openLazy(tmp(2125)(12112, dependencyMap.paths), "EditAttachmentActionSheet", obj3);
+                          tmp144Result29.openLazy(tmp(2125)(12113, dependencyMap.paths), "EditAttachmentActionSheet", obj3);
                         }
                       } else {
                         const intl35 = tmp(1113).intl;
@@ -553,7 +553,7 @@ export function longPressMessageOptionHandler(analyticsLocations) {
                                       if (uploaderFileForMessageId != null) {
                                         items = uploaderFileForMessageId.items;
                                       }
-                                      const tmp144Result40 = id(12106);
+                                      const tmp144Result40 = id(12107);
                                       tmp144Result40(channel, message, items, SendMessageOptionsStore.getOptions(message.id));
                                       const obj17 = { channel_id: id, guild_id, action_sheet_option: "retry", message_state: message.state };
                                       const tmp144Result41 = id(5621);
@@ -741,7 +741,7 @@ export function longPressMessageOptionHandler(analyticsLocations) {
                                                               const intl54 = tmp(1113).intl;
                                                               if (intl54.string(tmp(1113).t["5IEsGx"]) === label) {
                                                                 const obj22 = { message, channel, chatInputRef, actionSource: "action_sheet" };
-                                                                id(12113)(obj22);
+                                                                id(12114)(obj22);
                                                                 if ("Preview" === actionSheetSource) {
                                                                   const tmpResult53 = tmp(5802);
                                                                   tmpResult53.transitionToMessage(channel.id, message.id);
@@ -871,7 +871,7 @@ export function longPressMessageOptionHandler(analyticsLocations) {
                                                                                       const obj29 = { channelId: null, messageId: null, attachmentId: id4, embedId: id3 };
                                                                                       ({ channel_id: obj10.channelId, id: obj10.messageId } = message);
                                                                                       const tmp144Result51 = id(5671);
-                                                                                      tmp144Result51.openLazy(tmp(2125)(12107, dependencyMap.paths), closure_21, obj29);
+                                                                                      tmp144Result51.openLazy(tmp(2125)(12108, dependencyMap.paths), closure_21, obj29);
                                                                                     }
                                                                                   }
                                                                                 } else {
@@ -879,14 +879,14 @@ export function longPressMessageOptionHandler(analyticsLocations) {
                                                                                   if (intl64.string(tmp(1113).t.grdwwt) === label) {
                                                                                     const obj30 = { channelId: null, messageId: null };
                                                                                     ({ channel_id: obj7.channelId, id: obj7.messageId } = message);
-                                                                                    const tmp144Result52 = id(12114);
+                                                                                    const tmp144Result52 = id(12115);
                                                                                     tmp144Result52.endPollEarly(obj30);
                                                                                   } else {
                                                                                     const intl65 = tmp(1113).intl;
                                                                                     if (intl65.string(tmp(1113).t.Rjezbz) === label) {
                                                                                       const obj32 = { message, guildId: guild_id, onBack };
                                                                                       const tmp144Result53 = id(5671);
-                                                                                      tmp144Result53.openLazy(tmp(2125)(12127, dependencyMap.paths), "AppInteractionInfoActionSheet", obj32);
+                                                                                      tmp144Result53.openLazy(tmp(2125)(12128, dependencyMap.paths), "AppInteractionInfoActionSheet", obj32);
                                                                                     } else {
                                                                                       const intl66 = tmp(1113).intl;
                                                                                       if (intl66.string(tmp(1113).t["4sxKOb"]) !== label) {

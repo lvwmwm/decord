@@ -200,7 +200,7 @@ export const browserTracingIntegration = () => {
       startInactiveSpanResult.end(result1);
     }
   }
-  let closure_3 = { name: "Fragment", source: "fileBytes" };
+  let closure_3 = { name: "tag", source: "code" };
   const document = require("module_890").WINDOW.document;
   let obj2 = {};
   let merged = Object.assign(closure_3);
@@ -327,7 +327,7 @@ export const browserTracingIntegration = () => {
                     spanId1 = tmpResult14.generateSpanId();
                   }
                   const result1 = setPropagationContext2(obj4);
-                  const result2 = currentScope.setSDKProcessingMetadata({ normalizedRequest: "fileFinishedImporting" });
+                  const result2 = currentScope.setSDKProcessingMetadata({ normalizedRequest: "isArray" });
                   const obj5 = { op: "navigation", parentSpan: null, forceTransaction: true };
                   const merged1 = Object.assign(arg0);
                   _createRouteSpan(closure_0, obj5);
@@ -608,13 +608,13 @@ export function startBrowserTracingNavigationSpan(client, name, arg2) {
   }
   return client[_sentry_idleSpan];
 }
-export function startBrowserTracingPageLoadSpan(f125594, name, arg2) {
-  f125594.emit("startPageLoadSpan", name, arg2);
+export function startBrowserTracingPageLoadSpan(f125597, name, arg2) {
+  f125597.emit("startPageLoadSpan", name, arg2);
   obj = _mod681;
   const currentScope = obj.getCurrentScope();
   currentScope.setTransactionName(name.name);
-  if (f125594[_sentry_idleSpan]) {
-    f125594.emit("afterStartPageLoadSpan", f125594[_sentry_idleSpan]);
+  if (f125597[_sentry_idleSpan]) {
+    f125597.emit("afterStartPageLoadSpan", f125597[_sentry_idleSpan]);
   }
-  return f125594[_sentry_idleSpan];
+  return f125597[_sentry_idleSpan];
 }

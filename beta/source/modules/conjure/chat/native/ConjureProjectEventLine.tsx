@@ -1,15 +1,15 @@
-// Module ID: 19347
-// Function ID: 19348
+// Module ID: 19348
+// Function ID: 19349
 // Name: ConjureProjectEventLine
-// Dependencies: [19, 21, 19340, 19336, 19348, 19316, 19350, 5762, 19352, 2]
+// Dependencies: [19, 21, 19341, 19337, 19349, 19317, 19351, 5762, 19353, 2]
 // Exports: default
 
-// Module 19347 (ConjureProjectEventLine)
+// Module 19348 (ConjureProjectEventLine)
 import Text_Text from "Text/Text" /* 5762 */;
-import useConjureRemixSettingsRequestDefault from "useConjureRemixSettingsRequest" /* 19316 */;
-import ConjureMessageActionSheet from "ConjureMessageActionSheet" /* 19336 */;
-import ConjureSelectedMentionDefault from "ConjureSelectedMention" /* 19340 */;
-import useConjureProjectEventLineDefault from "useConjureProjectEventLine" /* 19348 */;
+import useConjureRemixSettingsRequestDefault from "useConjureRemixSettingsRequest" /* 19317 */;
+import ConjureMessageActionSheet from "ConjureMessageActionSheet" /* 19337 */;
+import ConjureSelectedMentionDefault from "ConjureSelectedMention" /* 19341 */;
+import useConjureProjectEventLineDefault from "useConjureProjectEventLine" /* 19349 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -44,7 +44,7 @@ export default function ConjureProjectEventLine(onInputFocusChange) {
   const tmp4 = useConjureRemixSettingsRequestDefault(projectId, event, askId);
   if ("voice_channel_pin" === event.type) {
     const obj2 = { projectId };
-    tmp8Result = _false(tmp(19350), obj2);
+    tmp8Result = _false(tmp(19351), obj2);
   } else {
     const obj3 = { variant: "body-md/normal", color: "text-default", children: tmp3 };
     const items = [_false(Text_Text.Text, obj3), ];
@@ -54,7 +54,7 @@ export default function ConjureProjectEventLine(onInputFocusChange) {
     const tmp9 = React3;
     if (null != tmp4) {
       const obj = { projectId, kind: "settings", request: tmp4.request, askId, onInputFocusChange };
-      tmp10Result = tmp10(tmp(19352), obj);
+      tmp10Result = tmp10(tmp(19353), obj);
     }
     const obj4 = { children: items };
     items[1] = tmp10Result;

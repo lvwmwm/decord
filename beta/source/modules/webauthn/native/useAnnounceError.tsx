@@ -1,10 +1,10 @@
-// Module ID: 16852
-// Function ID: 16853
+// Module ID: 16853
+// Function ID: 16854
 // Name: useAnnounceError
 // Dependencies: [19, 5253, 2]
 // Exports: useAnnounceError
 
-// Module 16852 (useAnnounceError)
+// Module 16853 (useAnnounceError)
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5253 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

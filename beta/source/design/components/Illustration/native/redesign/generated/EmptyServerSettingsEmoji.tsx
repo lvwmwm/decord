@@ -1,10 +1,10 @@
-// Module ID: 20685
-// Function ID: 20686
+// Module ID: 20686
+// Function ID: 20687
 // Name: EmptyServerSettingsEmoji
-// Dependencies: [19, 21, 9244, 20686, 20687, 20688, 5251, 5958, 2]
+// Dependencies: [19, 21, 9244, 20687, 20688, 20689, 5251, 5958, 2]
 // Exports: EmptyServerSettingsEmoji, getEmptyServerSettingsEmojiSource, useEmptyServerSettingsEmojiSource
 
-// Module 20685 (EmptyServerSettingsEmoji)
+// Module 20686 (EmptyServerSettingsEmoji)
 import Fragment from "Fragment" /* 21 */;
 import shared from "shared" /* 5251 */;
 import FastImageDefault from "FastImage" /* 5958 */;

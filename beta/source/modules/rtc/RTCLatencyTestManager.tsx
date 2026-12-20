@@ -1,14 +1,14 @@
-// Module ID: 20539
-// Function ID: 20540
+// Module ID: 20540
+// Function ID: 20541
 // Name: RTCLatencyTestManager
-// Dependencies: [2137, 5545, 5451, 1088, 3, 7620, 20540, 1381, 2]
+// Dependencies: [2137, 5545, 5451, 1088, 3, 7620, 20541, 1381, 2]
 
-// Module 20539 (RTCLatencyTestManager)
+// Module 20540 (RTCLatencyTestManager)
 import LoggerDefault from "Logger" /* 3 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import Constants from "Constants" /* 5451 */;
-import RTCLatencyTestActionCreators from "RTCLatencyTestActionCreators" /* 20540 */;
+import RTCLatencyTestActionCreators from "RTCLatencyTestActionCreators" /* 20541 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
 import RTCRegionStore from "RTCRegionStore" /* 5545 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;

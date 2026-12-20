@@ -1,10 +1,10 @@
-// Module ID: 21078
-// Function ID: 21079
+// Module ID: 21079
+// Function ID: 21080
 // Name: SafetyFlowsManager
-// Dependencies: [21079, 7620, 2]
+// Dependencies: [21080, 7620, 2]
 
-// Module 21078 (SafetyFlowsManager)
-import openSafetyFlow from "openSafetyFlow" /* 21079 */;
+// Module 21079 (SafetyFlowsManager)
+import openSafetyFlow from "openSafetyFlow" /* 21080 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 import size from "module_2" /* 2 */;
 

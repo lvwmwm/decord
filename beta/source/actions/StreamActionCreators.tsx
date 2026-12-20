@@ -1,10 +1,10 @@
-// Module ID: 12025
-// Function ID: 12026
+// Module ID: 12026
+// Function ID: 12027
 // Name: StreamActionCreators
-// Dependencies: [5, 5443, 12026, 12027, 5641, 5822, 502, 5093, 5115, 5147, 5445, 1071, 5819, 572, 5823, 38, 5849, 12028, 5805, 12054, 1287, 1088, 5914, 1266, 5640, 6074, 8017, 8019, 2]
+// Dependencies: [5, 5443, 12027, 12028, 5641, 5822, 502, 5093, 5115, 5147, 5445, 1071, 5819, 572, 5823, 38, 5849, 12029, 5805, 12055, 1287, 1088, 5914, 1266, 5640, 6074, 8017, 8019, 2]
 // Exports: changeStreamRegion, closeStream, fetchStreamPreview, joinPrivateChannelAndWatchStream, notifyStreamStart, setLayout, setStreamPaused, startStream, stopOwnStream, stopStream, toggleSelfStreamHidden, updateStreamSettings, watchStreamAndTransitionToStream
 
-// Module 12025 (StreamActionCreators)
+// Module 12026 (StreamActionCreators)
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
@@ -16,11 +16,11 @@ import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5914 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6074 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8017 */;
 import CallActionCreatorsDefault from "CallActionCreators" /* 8019 */;
-import transitionToStreamDefault from "transitionToStream" /* 12054 */;
+import transitionToStreamDefault from "transitionToStream" /* 12055 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import GameConsoleStore from "GameConsoleStore" /* 5443 */;
-import PopoutWindowStore from "PopoutWindowStore" /* 12026 */;
-import ApplicationStreamPreviewStore from "ApplicationStreamPreviewStore" /* 12027 */;
+import PopoutWindowStore from "PopoutWindowStore" /* 12027 */;
+import ApplicationStreamPreviewStore from "ApplicationStreamPreviewStore" /* 12028 */;
 import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5641 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -66,7 +66,7 @@ function watchStream(streamForUser, forceMultiple) {
       }
       dispatch(obj3);
       if (null != guildId) {
-        const tmp12Result = tmp12(12028);
+        const tmp12Result = tmp12(12029);
         const result = tmp12Result.maybeSetGuildRoomVideoOverlay(true, guildId, channelId);
       }
       let forceFocus;
@@ -120,7 +120,7 @@ let obj = function _fetchStreamPreview() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -193,7 +193,7 @@ let obj = function _fetchStreamPreview() {
             c6 = 0;
           }
           c8 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         } catch (tmp40) {
           closure_5 = tmp40;
           if (0 === c6) {
@@ -222,7 +222,7 @@ obj = function _notifyStreamStart() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c4;
@@ -261,7 +261,7 @@ obj = function _notifyStreamStart() {
             c4 = 0;
           }
           c1 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp5) {
         let closure_3 = tmp5;

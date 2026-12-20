@@ -1,12 +1,12 @@
-// Module ID: 14388
-// Function ID: 14389
+// Module ID: 14389
+// Function ID: 14390
 // Name: EmbeddedActivityBackgroundImageWithOverlay
-// Dependencies: [32, 19, 17, 21, 5244, 575, 13045, 5958, 2]
+// Dependencies: [32, 19, 17, 21, 5244, 575, 13046, 5958, 2]
 // Exports: default
 
-// Module 14388 (EmbeddedActivityBackgroundImageWithOverlay)
+// Module 14389 (EmbeddedActivityBackgroundImageWithOverlay)
 import nativeDefault from "native" /* 575 */;
-import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 13045 */;
+import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 13046 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

@@ -1,16 +1,16 @@
-// Module ID: 19133
-// Function ID: 19134
+// Module ID: 19134
+// Function ID: 19135
 // Name: ConjureSettingsSheet
-// Dependencies: [5, 32, 19, 17, 7863, 7873, 5423, 21, 4381, 5244, 575, 5671, 8878, 504, 19134, 19146, 19179, 19181, 19182, 19183, 2125, 19183, 5776, 1113, 7709, 7652, 19151, 7710, 5762, 7625, 5761, 19202, 19205, 19207, 19208, 19209, 6702, 9286, 13652, 9287, 2]
+// Dependencies: [5, 32, 19, 17, 7863, 7873, 5423, 21, 4381, 5244, 575, 5671, 8878, 504, 19135, 19147, 19180, 19182, 19183, 19184, 2125, 19184, 5776, 1113, 7709, 7652, 19152, 7710, 5762, 7625, 5761, 19203, 19206, 19208, 19209, 19210, 6702, 9286, 13653, 9287, 2]
 
-// Module 19133 (ConjureSettingsSheet)
+// Module 19134 (ConjureSettingsSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5671 */;
-import askConjureToConnectAppDefault from "askConjureToConnectApp" /* 19182 */;
-import ConjureHistorySheet from "ConjureHistorySheet" /* 19183 */;
+import askConjureToConnectAppDefault from "askConjureToConnectApp" /* 19183 */;
+import ConjureHistorySheet from "ConjureHistorySheet" /* 19184 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -196,7 +196,7 @@ class ConjureSettingsSheet {
       const openLazy = ActionSheetActionCreatorsDefault.openLazy;
       ActionSheetActionCreatorsDefault;
       const obj2 = { projectId, initialTab: "database" };
-      const tmp3 = asyncRequire(19183, dependencyMap.paths);
+      const tmp3 = asyncRequire(19184, dependencyMap.paths);
       openLazy(tmp3, ConjureHistorySheet.CONJURE_HISTORY_SHEET_KEY, obj2);
     }, items8);
     const tmp27 = _slicedToArray(obj.useState(null), 2);
@@ -237,7 +237,7 @@ class ConjureSettingsSheet {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -330,7 +330,7 @@ class ConjureSettingsSheet {
             }
           }
           c3 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         } catch (tmp31) {
           c3 = 3;
           throw tmp31;

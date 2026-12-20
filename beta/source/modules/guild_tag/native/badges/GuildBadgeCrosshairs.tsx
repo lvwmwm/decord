@@ -1,12 +1,12 @@
-// Module ID: 15410
-// Function ID: 15411
+// Module ID: 15411
+// Function ID: 15412
 // Name: GuildBadgeCrosshairs
-// Dependencies: [19, 21, 15399, 8109, 2]
+// Dependencies: [19, 21, 15400, 8109, 2]
 // Exports: GuildBadgeCrosshairs
 
-// Module 15410 (GuildBadgeCrosshairs)
+// Module 15411 (GuildBadgeCrosshairs)
 import inlineStyles from "inlineStyles" /* 8109 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 15399 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 15400 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

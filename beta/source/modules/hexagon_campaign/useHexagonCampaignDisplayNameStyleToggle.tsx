@@ -1,10 +1,10 @@
-// Module ID: 16715
-// Function ID: 16716
+// Module ID: 16716
+// Function ID: 16717
 // Name: useHexagonCampaignDisplayNameStyleToggle
-// Dependencies: [5, 32, 19, 1389, 5269, 8723, 6547, 5272, 5771, 8721, 16597, 2]
+// Dependencies: [5, 32, 19, 1389, 5269, 8723, 6547, 5272, 5771, 8721, 16598, 2]
 // Exports: useHexagonCampaignDisplayNameStyleToggle
 
-// Module 16715 (useHexagonCampaignDisplayNameStyleToggle)
+// Module 16716 (useHexagonCampaignDisplayNameStyleToggle)
 import useDisplayNameStylesDefault from "useDisplayNameStyles" /* 6547 */;
 import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8721 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
@@ -63,7 +63,7 @@ export function useHexagonCampaignDisplayNameStyleToggle(user, showEnrollmentErr
           const obj4 = { value, done: true };
           return obj4;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {

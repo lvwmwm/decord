@@ -1,10 +1,10 @@
-// Module ID: 17493
-// Function ID: 17494
+// Module ID: 17494
+// Function ID: 17495
 // Name: useSyncedModeThemeName
 // Dependencies: [1193, 1242, 504, 1241, 1113, 3183, 2]
 // Exports: useSyncedModeThemeName
 
-// Module 17493 (useSyncedModeThemeName)
+// Module 17494 (useSyncedModeThemeName)
 import ClientThemesUtils from "ClientThemesUtils" /* 1241 */;
 import ClientThemesConstants from "ClientThemesConstants" /* 1242 */;
 import _modDef3183 from "module_3183" /* 3183 */;

@@ -1,10 +1,10 @@
-// Module ID: 18990
-// Function ID: 18991
+// Module ID: 18991
+// Function ID: 18992
 // Name: useReplyActions
-// Dependencies: [5, 19, 5093, 8282, 1389, 1392, 5249, 504, 8702, 9988, 8017, 18991, 5299, 8650, 6063, 18989, 5671, 5953, 1113, 16966, 8998, 11553, 8458, 18991, 2125, 2]
+// Dependencies: [5, 19, 5093, 8282, 1389, 1392, 5249, 504, 8702, 9988, 8017, 18992, 5299, 8650, 6063, 18990, 5671, 5953, 1113, 16967, 8998, 11553, 8458, 18992, 2125, 2]
 // Exports: useReplyActions
 
-// Module 18990 (useReplyActions)
+// Module 18991 (useReplyActions)
 import EmojiConstants from "EmojiConstants" /* 1392 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
 import MessageConstants from "MessageConstants" /* 5249 */;
@@ -101,7 +101,7 @@ export function useReplyActions(content) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -206,7 +206,7 @@ export function useReplyActions(content) {
             open("content_inventory_message_sent", obj18);
           }
           c4 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         } catch (tmp69) {
           c4 = 3;
           throw tmp69;
@@ -255,7 +255,7 @@ export function useReplyActions(content) {
             obj2.feedItemActioned(obj3);
             const obj5 = { content, author: tmp, sendMessage, onPressEmoji: callback1 };
             const obj4 = ActionSheetActionCreatorsDefault;
-            obj4.openLazy(asyncRequire(18991, tmp10.paths), "ReactActionSheet", obj5);
+            obj4.openLazy(asyncRequire(18992, tmp10.paths), "ReactActionSheet", obj5);
           }
         }, items6),
       openEmojiPicker: callback2

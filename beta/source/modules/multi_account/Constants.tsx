@@ -1,9 +1,9 @@
-// Module ID: 13429
-// Function ID: 13430
+// Module ID: 13430
+// Function ID: 13431
 // Name: Constants
 // Dependencies: [2]
 
-// Module 13429 (Constants)
+// Module 13430 (Constants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/multi_account/Constants.tsx");

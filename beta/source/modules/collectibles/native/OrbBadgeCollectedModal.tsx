@@ -1,10 +1,10 @@
-// Module ID: 14875
-// Function ID: 14876
+// Module ID: 14876
+// Function ID: 14877
 // Name: OrbBadgeCollectedModal
-// Dependencies: [19, 17, 5245, 21, 5244, 575, 6885, 5809, 9556, 10449, 504, 5958, 14623, 8953, 14624, 7625, 9541, 5762, 1113, 5776, 8724, 9552, 7369, 2]
+// Dependencies: [19, 17, 5245, 21, 5244, 575, 6885, 5809, 9556, 10449, 504, 5958, 14624, 8953, 14625, 7625, 9541, 5762, 1113, 5776, 8724, 9552, 7369, 2]
 // Exports: default
 
-// Module 14875 (OrbBadgeCollectedModal)
+// Module 14876 (OrbBadgeCollectedModal)
 import nativeDefault from "native" /* 575 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
 import NavigatorHeader from "NavigatorHeader" /* 6885 */;
@@ -62,14 +62,14 @@ function OrbBadgeCollectedRootScreen(modalKey) {
   }, items2);
   if (stateFromStores) {
     const obj3 = { source: obj4, style: tmp.background };
-    obj4 = { uri: onPressViewBadge(14623) };
+    obj4 = { uri: onPressViewBadge(14624) };
     const tmp15 = onPressViewBadge(5958);
     tmp9Result = tmp9(tmp15, obj3);
     tmp12 = onPressViewBadge;
     tmp13 = tmp9;
   } else {
-    const obj5 = { source: obj6, poster: onPressViewBadge(14623), style: tmp.background, resizeMode: "contain", muted: true, pauseWhileAppInactive: true, paused: false };
-    obj6 = { uri: onPressViewBadge(14624) };
+    const obj5 = { source: obj6, poster: onPressViewBadge(14624), style: tmp.background, resizeMode: "contain", muted: true, pauseWhileAppInactive: true, paused: false };
+    obj6 = { uri: onPressViewBadge(14625) };
     const VideoComponent = tmp2(8953).VideoComponent;
     tmp9Result = tmp9(VideoComponent, obj5);
     tmp12 = onPressViewBadge;

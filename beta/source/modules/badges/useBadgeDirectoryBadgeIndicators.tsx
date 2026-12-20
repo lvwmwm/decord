@@ -1,13 +1,13 @@
-// Module ID: 14017
-// Function ID: 14018
+// Module ID: 14018
+// Function ID: 14019
 // Name: useBadgeDirectoryBadgeIndicators
-// Dependencies: [19, 14018, 14016, 8912, 504, 2]
+// Dependencies: [19, 14019, 14017, 8912, 504, 2]
 // Exports: dismissBadgeDirectoryBadgeIndicator, isNewIndicatorBadgeId, useBadgeDirectoryBadgeIndicators, useDismissBadgeDirectoryBadgeIndicator
 
-// Module 14017 (useBadgeDirectoryBadgeIndicators)
-import BadgeUtils from "BadgeUtils" /* 14016 */;
+// Module 14018 (useBadgeDirectoryBadgeIndicators)
+import BadgeUtils from "BadgeUtils" /* 14017 */;
 import react from "react" /* 19 */;
-import BadgeDirectorySeenStore from "BadgeDirectorySeenStore" /* 14018 */;
+import BadgeDirectorySeenStore from "BadgeDirectorySeenStore" /* 14019 */;
 import size from "module_2" /* 2 */;
 
 let badge_id;

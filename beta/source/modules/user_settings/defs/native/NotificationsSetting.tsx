@@ -1,13 +1,13 @@
-// Module ID: 17672
-// Function ID: 17673
+// Module ID: 17673
+// Function ID: 17674
 // Name: NotificationsSetting
-// Dependencies: [1071, 11884, 1113, 9269, 16391, 17673, 2]
+// Dependencies: [1071, 11884, 1113, 9269, 16392, 17674, 2]
 
-// Module 17672 (NotificationsSetting)
+// Module 17673 (NotificationsSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import BellIcon from "BellIcon" /* 9269 */;
-import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 16391 */;
+import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 16392 */;
 import SettingBuilders from "SettingBuilders" /* 11884 */;
 import size from "module_2" /* 2 */;
 

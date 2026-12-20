@@ -1,10 +1,10 @@
-// Module ID: 15377
-// Function ID: 15378
+// Module ID: 15378
+// Function ID: 15379
 // Name: ShareUtils
 // Dependencies: [5, 8282, 5249, 5953, 5975, 9988, 8305, 6570, 6568, 8650, 9974, 6063, 2]
 // Exports: sendShareMessage, showInformationToast
 
-// Module 15377 (ShareUtils)
+// Module 15378 (ShareUtils)
 import MessageConstants from "MessageConstants" /* 5249 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
 import CircleInformationIcon from "CircleInformationIcon" /* 5975 */;
@@ -31,7 +31,7 @@ let obj = function _sendShareMessage() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {

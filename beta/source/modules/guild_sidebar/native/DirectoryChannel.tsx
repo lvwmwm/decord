@@ -1,9 +1,9 @@
-// Module ID: 18507
-// Function ID: 18508
+// Module ID: 18508
+// Function ID: 18509
 // Name: DirectoryChannel
-// Dependencies: [19, 5093, 5174, 5799, 6101, 21, 5244, 575, 563, 1099, 10682, 18418, 9262, 2]
+// Dependencies: [19, 5093, 5174, 5799, 6101, 21, 5244, 575, 563, 1099, 10682, 18419, 9262, 2]
 
-// Module 18507 (DirectoryChannel)
+// Module 18508 (DirectoryChannel)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1099 */;
@@ -54,7 +54,7 @@ const memoResult = react.memo(function DirectoryChannel(guildId) {
   let tmp7 = null;
   if (null != stateFromStores) {
     const obj3 = { channel: stateFromStores };
-    id(18418);
+    id(18419);
     const obj4 = { selected };
     tmp7 = <tmp10 onPress={callback} onLongPress={tmp6} style={tmp.container} accessible accessibilityRole="button" accessibilityLabel={id(9262)(obj3)} accessibilityState={obj4} channel={stateFromStores} selected={selected} resolvedUnreadSetting={UnreadSetting.ONLY_MENTIONS} />;
   }

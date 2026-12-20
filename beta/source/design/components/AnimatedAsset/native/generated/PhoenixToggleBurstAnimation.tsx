@@ -1,11 +1,11 @@
-// Module ID: 18049
-// Function ID: 18050
+// Module ID: 18050
+// Function ID: 18051
 // Name: PhoenixToggleBurstAnimation
-// Dependencies: [19, 21, 18050, 2]
+// Dependencies: [19, 21, 18051, 2]
 
-// Module 18049 (PhoenixToggleBurstAnimation)
+// Module 18050 (PhoenixToggleBurstAnimation)
 import Fragment from "Fragment" /* 21 */;
-import AnimatedAsset2 from "AnimatedAsset" /* 18050 */;
+import AnimatedAsset2 from "AnimatedAsset" /* 18051 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 

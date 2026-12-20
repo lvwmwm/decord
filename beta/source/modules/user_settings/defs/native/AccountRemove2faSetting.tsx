@@ -1,17 +1,17 @@
-// Module ID: 16832
-// Function ID: 16833
+// Module ID: 16833
+// Function ID: 16834
 // Name: AccountRemove2faSetting
-// Dependencies: [5, 17, 8486, 21, 560, 16833, 1265, 16834, 1113, 5669, 16828, 11884, 16745, 2]
+// Dependencies: [5, 17, 8486, 21, 560, 16834, 1265, 16835, 1113, 5669, 16829, 11884, 16746, 2]
 
-// Module 16832 (AccountRemove2faSetting)
+// Module 16833 (AccountRemove2faSetting)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl4 from "intl" /* 1113 */;
 import react_native2 from "react-native" /* 1265 */;
 import SettingsConstants from "SettingsConstants" /* 8486 */;
-import SettingsAccountUtils from "SettingsAccountUtils" /* 16745 */;
-import account_MFAUtils from "account/MFAUtils" /* 16833 */;
-import MfaFactorUtils from "MfaFactorUtils" /* 16834 */;
+import SettingsAccountUtils from "SettingsAccountUtils" /* 16746 */;
+import account_MFAUtils from "account/MFAUtils" /* 16834 */;
+import MfaFactorUtils from "MfaFactorUtils" /* 16835 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import module_560 from "module_560" /* 560 */;
 import SettingBuilders from "SettingBuilders" /* 11884 */;
@@ -25,7 +25,7 @@ let obj = function _remove2FA() {
     let intl2;
     let intl3;
     let obj10;
-    const f143754 = () => closure_1_6.setState({ isCheckingLastFactor: false });
+    const f143757 = () => closure_1_6.setState({ isCheckingLastFactor: false });
     if (c5 === 2) {
       c5 = 3;
       const str = "Generator functions may not be called on executing generators";
@@ -37,7 +37,7 @@ let obj = function _remove2FA() {
         let obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c3;
@@ -70,7 +70,7 @@ let obj = function _remove2FA() {
         } else if (1 === tmp4) {
           c3 = 0;
           let obj4 = closure_129_0(closure_129_2[6]);
-          const batchUpdatesResult1 = obj4.batchUpdates(f143754);
+          const batchUpdatesResult1 = obj4.batchUpdates(f143757);
           throw closure_2;
         } else if (arg0 === 1) {
           c5 = 3;
@@ -78,7 +78,7 @@ let obj = function _remove2FA() {
         } else if (arg0 === 2) {
           c3 = 0;
           let obj2 = closure_129_0(closure_129_2[6]);
-          const batchUpdatesResult2 = obj2.batchUpdates(f143754);
+          const batchUpdatesResult2 = obj2.batchUpdates(f143757);
           c5 = 3;
           let obj7 = { value, done: true };
           return obj7;
@@ -86,7 +86,7 @@ let obj = function _remove2FA() {
           closure_0 = value;
           c3 = 0;
           let obj8 = closure_129_0(closure_129_2[6]);
-          const batchUpdatesResult3 = obj8.batchUpdates(f143754);
+          const batchUpdatesResult3 = obj8.batchUpdates(f143757);
           const t = closure_129_0(closure_129_2[8]).t;
           if (closure_0) {
             EA4ZEk = t.xlA7Tl;
@@ -108,7 +108,7 @@ let obj = function _remove2FA() {
           intl3 = closure_129_0(closure_129_2[8]).intl;
           closure_1 = closure_129_3(async (arg0, value) => {
             let obj6;
-            const f147175 = () => closure_1_6.setState({ isCheckingLastFactor: false });
+            const f147178 = () => closure_1_6.setState({ isCheckingLastFactor: false });
             if (c5 === 2) {
               c5 = 3;
               throw new TypeError("Generator functions may not be called on executing generators");
@@ -119,7 +119,7 @@ let obj = function _remove2FA() {
                 const obj3 = { value, done: true };
                 return obj3;
               } else {
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: "+95" };
               }
             } else {
               try {
@@ -145,7 +145,7 @@ let obj = function _remove2FA() {
                 } else if (1 === tmp4) {
                   c3 = 0;
                   const obj4 = tmp(closure_2[6]);
-                  obj4.batchUpdates(f147175);
+                  obj4.batchUpdates(f147178);
                   throw closure_2;
                 } else if (arg0 === 1) {
                   c5 = 3;
@@ -153,16 +153,16 @@ let obj = function _remove2FA() {
                 } else if (arg0 === 2) {
                   c3 = 0;
                   const obj2 = tmp(closure_2[6]);
-                  obj2.batchUpdates(f147175);
+                  obj2.batchUpdates(f147178);
                   c5 = 3;
                   const obj9 = { value, done: true };
                   return obj9;
                 } else {
                   c3 = 0;
                   obj = tmp(closure_2[6]);
-                  obj.batchUpdates(f147175);
+                  obj.batchUpdates(f147178);
                   c5 = 3;
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: "+95" };
                 }
               } catch (tmp27) {
                 closure_2 = tmp27;
@@ -177,7 +177,7 @@ let obj = function _remove2FA() {
           });
           show(obj);
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp35) {
         closure_2 = tmp35;

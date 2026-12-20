@@ -1,12 +1,12 @@
-// Module ID: 12401
-// Function ID: 12402
+// Module ID: 12402
+// Function ID: 12403
 // Name: openConjureMakeYourOwn
-// Dependencies: [12402, 12403, 10864, 2]
+// Dependencies: [12403, 12404, 10864, 2]
 // Exports: default
 
-// Module 12401 (openConjureMakeYourOwn)
-import conjureMakeYourOwnServerIdDefault from "conjureMakeYourOwnServerId" /* 12402 */;
-import openConjureProject from "openConjureProject" /* 12403 */;
+// Module 12402 (openConjureMakeYourOwn)
+import conjureMakeYourOwnServerIdDefault from "conjureMakeYourOwnServerId" /* 12403 */;
+import openConjureProject from "openConjureProject" /* 12404 */;
 import size from "module_2" /* 2 */;
 
 let tmp;

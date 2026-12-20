@@ -1,10 +1,10 @@
-// Module ID: 18080
-// Function ID: 18081
+// Module ID: 18081
+// Function ID: 18082
 // Name: useOpenDeepLinkedProduct
 // Dependencies: [19, 8395, 504, 9578, 8363, 5671, 8733, 2]
 // Exports: default
 
-// Module 18080 (useOpenDeepLinkedProduct)
+// Module 18081 (useOpenDeepLinkedProduct)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8363 */;
 import react_mod from "react" /* 19 */;

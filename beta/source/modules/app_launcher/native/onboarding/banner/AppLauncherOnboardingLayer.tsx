@@ -1,9 +1,9 @@
-// Module ID: 13034
-// Function ID: 13035
+// Module ID: 13035
+// Function ID: 13036
 // Name: AppLauncherOnboardingLayer
-// Dependencies: [19, 17, 9944, 21, 5244, 575, 13035, 2]
+// Dependencies: [19, 17, 9944, 21, 5244, 575, 13036, 2]
 
-// Module 13034 (AppLauncherOnboardingLayer)
+// Module 13035 (AppLauncherOnboardingLayer)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

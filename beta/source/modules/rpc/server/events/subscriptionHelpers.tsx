@@ -1,22 +1,22 @@
-// Module ID: 16462
-// Function ID: 16463
+// Module ID: 16463
+// Function ID: 16464
 // Name: subscriptionHelpers
-// Dependencies: [5092, 15193, 9702, 1071, 2150, 5435, 12281, 7784, 16408, 16409, 9966, 16410, 9749, 2]
+// Dependencies: [5092, 15194, 9702, 1071, 2150, 5435, 12282, 7784, 16409, 16410, 9966, 16411, 9749, 2]
 // Exports: getInitialSubscriptionPayload
 
-// Module 16462 (subscriptionHelpers)
+// Module 16463 (subscriptionHelpers)
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 2150 */;
 import FramesConstants from "FramesConstants" /* 5435 */;
 import getSocketFrameDefault from "getSocketFrame" /* 7784 */;
 import QuestTaskUtils from "QuestTaskUtils" /* 9749 */;
 import useIsScreenLandscape from "useIsScreenLandscape" /* 9966 */;
-import Constants3 from "Constants" /* 12281 */;
-import useThermalState from "useThermalState" /* 16408 */;
-import ThermalStates from "ThermalStates" /* 16409 */;
-import activityInstanceConnectedParticipants from "activityInstanceConnectedParticipants" /* 16410 */;
+import Constants3 from "Constants" /* 12282 */;
+import useThermalState from "useThermalState" /* 16409 */;
+import ThermalStates from "ThermalStates" /* 16410 */;
+import activityInstanceConnectedParticipants from "activityInstanceConnectedParticipants" /* 16411 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
-import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 15193 */;
+import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 15194 */;
 import QuestStore from "QuestStore" /* 9702 */;
 import size from "module_2" /* 2 */;
 

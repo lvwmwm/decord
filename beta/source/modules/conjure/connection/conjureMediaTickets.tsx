@@ -1,10 +1,10 @@
-// Module ID: 15195
-// Function ID: 15196
+// Module ID: 15196
+// Function ID: 15197
 // Name: conjureMediaTickets
 // Dependencies: [7824, 2]
 // Exports: clearMediaTickets, getMediaTicket, retireMediaTicket
 
-// Module 15195 (conjureMediaTickets)
+// Module 15196 (conjureMediaTickets)
 import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7824 */;
 import size from "module_2" /* 2 */;
 

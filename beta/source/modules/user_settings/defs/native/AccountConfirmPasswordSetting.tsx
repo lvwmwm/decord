@@ -1,9 +1,9 @@
-// Module ID: 16817
-// Function ID: 16818
+// Module ID: 16818
+// Function ID: 16819
 // Name: AccountConfirmPasswordSetting
 // Dependencies: [8486, 1071, 11884, 1113, 7363, 2]
 
-// Module 16817 (AccountConfirmPasswordSetting)
+// Module 16818 (AccountConfirmPasswordSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import UserSettingsConfirmPassword from "UserSettingsConfirmPassword" /* 7363 */;

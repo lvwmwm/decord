@@ -1,18 +1,18 @@
-// Module ID: 16945
-// Function ID: 16946
+// Module ID: 16946
+// Function ID: 16947
 // Name: FamilyCenterActivityPage
-// Dependencies: [19, 17, 21, 5244, 575, 8346, 16946, 7625, 16947, 16949, 16951, 16952, 16964, 12611, 16968, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 8346, 16947, 7625, 16948, 16950, 16952, 16953, 16965, 12612, 16969, 2]
 // Exports: default
 
-// Module 16945 (FamilyCenterActivityPage)
+// Module 16946 (FamilyCenterActivityPage)
 import nativeDefault from "native" /* 575 */;
 import common_SafeAreaView from "common/SafeAreaView" /* 7625 */;
 import useUserLinks from "useUserLinks" /* 8346 */;
-import FamilyCenterDataConfirmationDefault from "FamilyCenterDataConfirmation" /* 12611 */;
-import useShowParentAgeLockoutDefault from "useShowParentAgeLockout" /* 16946 */;
-import FamilyCenterParentVerificationNoticeDefault from "FamilyCenterParentVerificationNotice" /* 16951 */;
-import FamilyCenterActivityBannerDefault from "FamilyCenterActivityBanner" /* 16952 */;
-import FamilyCenterFeatureRowDefault from "FamilyCenterFeatureRow" /* 16964 */;
+import FamilyCenterDataConfirmationDefault from "FamilyCenterDataConfirmation" /* 12612 */;
+import useShowParentAgeLockoutDefault from "useShowParentAgeLockout" /* 16947 */;
+import FamilyCenterParentVerificationNoticeDefault from "FamilyCenterParentVerificationNotice" /* 16952 */;
+import FamilyCenterActivityBannerDefault from "FamilyCenterActivityBanner" /* 16953 */;
+import FamilyCenterFeatureRowDefault from "FamilyCenterFeatureRow" /* 16965 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -51,9 +51,9 @@ export default function FamilyCenterActivityPage() {
   SafeAreaPaddingView = common_SafeAreaView.SafeAreaPaddingView;
   const tmp6 = React3;
   if (tmp4) {
-    tmp5Result = tmp5(tmp3(16947), { showDisconnect: true });
+    tmp5Result = tmp5(tmp3(16948), { showDisconnect: true });
   } else {
-    tmp5Result = tmp5(tmp3(16949), {});
+    tmp5Result = tmp5(tmp3(16950), {});
   }
   items = [tmp5Result, ];
   let tmp10 = null;
@@ -66,7 +66,7 @@ export default function FamilyCenterActivityPage() {
       items1[3] = hasOwnProperty(_false, obj5);
       tmp5Result1 = tmp7(metroRequire, obj4);
     } else {
-      tmp5Result1 = tmp5(tmp3(16968), {});
+      tmp5Result1 = tmp5(tmp3(16969), {});
     }
     tmp10 = tmp5Result1;
   }

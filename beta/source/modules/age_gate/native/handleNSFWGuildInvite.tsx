@@ -1,10 +1,10 @@
-// Module ID: 12020
-// Function ID: 12021
+// Module ID: 12021
+// Function ID: 12022
 // Name: handleNSFWGuildInvite
-// Dependencies: [5111, 5115, 1389, 1071, 5907, 7731, 1381, 12021, 5901, 5908, 12022, 2]
+// Dependencies: [5111, 5115, 1389, 1071, 5907, 7731, 1381, 12022, 5901, 5908, 12023, 2]
 // Exports: handleNSFWGuildInvite, isNSFWInvite
 
-// Module 12020 (handleNSFWGuildInvite)
+// Module 12021 (handleNSFWGuildInvite)
 import Constants from "Constants" /* 1071 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import GuildRecord from "GuildRecord" /* 5111 */;
@@ -12,8 +12,8 @@ import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5901 */;
 import AgeNoticeConstants from "AgeNoticeConstants" /* 5907 */;
 import AgeNoticeExperiment from "AgeNoticeExperiment" /* 5908 */;
 import AgeRestrictedContentSettingsUtils from "AgeRestrictedContentSettingsUtils" /* 7731 */;
-import NsfwGateGuildAlert from "NsfwGateGuildAlert" /* 12021 */;
-import NsfwServerInviteWarningAlert from "NsfwServerInviteWarningAlert" /* 12022 */;
+import NsfwGateGuildAlert from "NsfwGateGuildAlert" /* 12022 */;
+import NsfwServerInviteWarningAlert from "NsfwServerInviteWarningAlert" /* 12023 */;
 import GuildStore from "GuildStore" /* 5115 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;

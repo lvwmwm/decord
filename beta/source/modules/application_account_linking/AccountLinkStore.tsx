@@ -1,9 +1,9 @@
-// Module ID: 19983
-// Function ID: 19984
+// Module ID: 19984
+// Function ID: 19985
 // Name: AccountLinkStore
 // Dependencies: [7609, 504, 572, 2]
 
-// Module 19983 (AccountLinkStore)
+// Module 19984 (AccountLinkStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7609 */;

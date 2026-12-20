@@ -1,10 +1,10 @@
-// Module ID: 16639
-// Function ID: 16640
+// Module ID: 16640
+// Function ID: 16641
 // Name: UserPrimaryGuildListBottomSheet
-// Dependencies: [32, 19, 17, 8444, 21, 5244, 1381, 575, 8722, 5305, 6857, 5671, 1113, 6708, 11770, 9382, 6950, 14670, 12, 5253, 14673, 14674, 7694, 7709, 7652, 5776, 7421, 7653, 5762, 7627, 8253, 2]
+// Dependencies: [32, 19, 17, 8444, 21, 5244, 1381, 575, 8722, 5305, 6857, 5671, 1113, 6708, 11770, 9382, 6950, 14671, 12, 5253, 14674, 14675, 7694, 7709, 7652, 5776, 7421, 7653, 5762, 7627, 8253, 2]
 // Exports: default
 
-// Module 16639 (UserPrimaryGuildListBottomSheet)
+// Module 16640 (UserPrimaryGuildListBottomSheet)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -15,8 +15,8 @@ import GuildIconDefault from "GuildIcon" /* 6708 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
 import _mod8253 from "module_8253" /* 8253 */;
 import GuildTagConstants from "GuildTagConstants" /* 8444 */;
-import GuildTagAnalytics from "GuildTagAnalytics" /* 14673 */;
-import openGuildTagCreateFlowDefault from "openGuildTagCreateFlow" /* 14674 */;
+import GuildTagAnalytics from "GuildTagAnalytics" /* 14674 */;
+import openGuildTagCreateFlowDefault from "openGuildTagCreateFlow" /* 14675 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -202,7 +202,7 @@ export default function UserPrimaryGuildListBottomSheet(availableGuilds) {
   first = tmp7[0];
   const tmp9 = tmp7[1];
   ref = react.useRef(null);
-  const tmp6Result = tmp6(14670);
+  const tmp6Result = tmp6(14671);
   const guildTagCreationUpsell = tmp6Result.useGuildTagCreationUpsell(UserPrimaryGuildListBottomSheet_str);
   ({ creatableGuilds: c7, isUpsellVisible } = guildTagCreationUpsell);
   let items = [availableGuilds];

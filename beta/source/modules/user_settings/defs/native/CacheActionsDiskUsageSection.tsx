@@ -1,10 +1,10 @@
-// Module ID: 17771
-// Function ID: 17772
+// Module ID: 17772
+// Function ID: 17773
 // Name: CacheActionsDiskUsageSection
-// Dependencies: [5, 32, 19, 21, 5244, 575, 17772, 5122, 5253, 1113, 5761, 5762, 5921, 1381, 6859, 17774, 2]
+// Dependencies: [5, 32, 19, 21, 5244, 575, 17773, 5122, 5253, 1113, 5761, 5762, 5921, 1381, 6859, 17775, 2]
 // Exports: default, useDiskUsageMeasurement
 
-// Module 17771 (CacheActionsDiskUsageSection)
+// Module 17772 (CacheActionsDiskUsageSection)
 import nativeDefault from "native" /* 575 */;
 import intl24 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
@@ -12,7 +12,7 @@ import Stack_Stack from "Stack/Stack" /* 5761 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import FileSizeUtils from "FileSizeUtils" /* 5921 */;
 import Card_Card from "Card/Card" /* 6859 */;
-import CacheActionsStorageDiagnosticsDefault from "CacheActionsStorageDiagnostics" /* 17774 */;
+import CacheActionsStorageDiagnosticsDefault from "CacheActionsStorageDiagnostics" /* 17775 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -260,7 +260,7 @@ export function useDiskUsageMeasurement() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         let tmp43;
@@ -373,7 +373,7 @@ export function useDiskUsageMeasurement() {
             closure_129_1.current = false;
           }
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         } catch (tmp43) {
           if (0 === c3) {
             c5 = 3;

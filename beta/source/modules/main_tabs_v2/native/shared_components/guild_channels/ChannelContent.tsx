@@ -1,16 +1,16 @@
-// Module ID: 19623
-// Function ID: 19624
+// Module ID: 19624
+// Function ID: 19625
 // Name: ChannelContent
-// Dependencies: [19, 17, 5799, 6101, 21, 5244, 1381, 10967, 6787, 19624, 6820, 8104, 18420, 5762, 2]
+// Dependencies: [19, 17, 5799, 6101, 21, 5244, 1381, 10967, 6787, 19625, 6820, 8104, 18421, 5762, 2]
 // Exports: renderChannelContent
 
-// Module 19623 (ChannelContent)
+// Module 19624 (ChannelContent)
 import react_native from "react-native" /* 17 */;
 import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5799 */;
 import ReadStateConstants from "ReadStateConstants" /* 6101 */;
 import isRoleRequiredDefault from "isRoleRequired" /* 6787 */;
 import ChannelListLayout from "ChannelListLayout" /* 10967 */;
-import guild_channels_ChannelTitleDefault from "guild_channels/ChannelTitle" /* 19624 */;
+import guild_channels_ChannelTitleDefault from "guild_channels/ChannelTitle" /* 19625 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
@@ -22,7 +22,7 @@ let metroRequire;
 let num2;
 let obj2;
 let tmp13;
-const GuildRoleSubscriptionGatedChannelIconDefault = tmp13(18420);
+const GuildRoleSubscriptionGatedChannelIconDefault = tmp13(18421);
 function ChannelContentComponent(arg0) {
   let channel;
   let connected;

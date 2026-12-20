@@ -1,10 +1,10 @@
-// Module ID: 17308
-// Function ID: 17309
+// Module ID: 17309
+// Function ID: 17310
 // Name: VideoQuestTranscriptActionSheet
 // Dependencies: [19, 17, 9704, 21, 5244, 575, 1634, 9851, 9738, 7709, 7652, 1113, 6996, 5761, 5762, 2]
 // Exports: default
 
-// Module 17308 (VideoQuestTranscriptActionSheet)
+// Module 17309 (VideoQuestTranscriptActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
@@ -42,7 +42,7 @@ export default function VideoQuestTranscriptActionSheet(quest) {
   let obj3;
   let obj4;
   let tmp8;
-  const f114317 = (children, index) => {
+  const f114320 = (children, index) => {
     const obj = { variant: "heading-sm/medium", color: "text-muted", children };
     return closure_1_7(quest(dependencyMap[14]).Text, obj, index);
   };
@@ -117,7 +117,7 @@ export default function VideoQuestTranscriptActionSheet(quest) {
     const obj5 = { style: tmp.loadingSpinner, size: "large" };
     tmp7Result = tmp7(ActivityIndicator, obj5);
   }
-  items2 = [tmp7Result, memo.length > 0 && memo.map(f114317)];
-  memo.length > 0 && memo.map(f114317);
+  items2 = [tmp7Result, memo.length > 0 && memo.map(f114320)];
+  memo.length > 0 && memo.map(f114320);
   return closure_7(ActionSheet, obj);
 };

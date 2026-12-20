@@ -1,10 +1,10 @@
-// Module ID: 18127
-// Function ID: 18128
+// Module ID: 18128
+// Function ID: 18129
 // Name: useSecureFramesUserVerifiedKeys
 // Dependencies: [9333, 504, 12, 2]
 // Exports: useSecureFramesUserVerifiedKeys
 
-// Module 18127 (useSecureFramesUserVerifiedKeys)
+// Module 18128 (useSecureFramesUserVerifiedKeys)
 import _modDef12 from "module_12" /* 12 */;
 import VerifiedKeyStore from "VerifiedKeyStore" /* 9333 */;
 import size from "module_2" /* 2 */;

@@ -1,15 +1,15 @@
-// Module ID: 19217
-// Function ID: 19218
+// Module ID: 19218
+// Function ID: 19219
 // Name: showConjureMoveProjectSheet
-// Dependencies: [5, 19, 17, 21, 5244, 575, 19218, 19224, 1113, 4381, 5671, 5953, 7709, 10885, 6869, 12435, 6708, 7652, 5762, 6948, 6857, 10884, 5776, 2]
+// Dependencies: [5, 19, 17, 21, 5244, 575, 19219, 19225, 1113, 4381, 5671, 5953, 7709, 10885, 6869, 12436, 6708, 7652, 5762, 6948, 6857, 10884, 5776, 2]
 // Exports: default
 
-// Module 19217 (showConjureMoveProjectSheet)
+// Module 19218 (showConjureMoveProjectSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5671 */;
 import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 10884 */;
-import UserIcon from "UserIcon" /* 12435 */;
+import UserIcon from "UserIcon" /* 12436 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -68,7 +68,7 @@ function ConjureMoveProjectSheet(onMakeCopy) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -108,7 +108,7 @@ function ConjureMoveProjectSheet(onMakeCopy) {
               const timerId = setTimeout(() => message.open(), 300);
             }
             c3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: "+95" };
           }
         } catch (tmp16) {
           c3 = 3;

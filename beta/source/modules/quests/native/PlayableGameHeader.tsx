@@ -1,10 +1,10 @@
-// Module ID: 19914
-// Function ID: 19915
+// Module ID: 19915
+// Function ID: 19916
 // Name: PlayableGameHeader
-// Dependencies: [19, 17, 21, 5244, 575, 19915, 9556, 17150, 10450, 8106, 6941, 1113, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 19916, 9556, 17151, 10450, 8106, 6941, 1113, 2]
 // Exports: default
 
-// Module 19914 (PlayableGameHeader)
+// Module 19915 (PlayableGameHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
@@ -12,8 +12,8 @@ import XSmallIcon2 from "XSmallIcon" /* 6941 */;
 import IconButton2 from "IconButton" /* 8106 */;
 import _mod9556 from "module_9556" /* 9556 */;
 import virtual_currency_BalanceWidgetPill from "virtual_currency/BalanceWidgetPill" /* 10450 */;
-import BountiesModalTimerDefault from "BountiesModalTimer" /* 17150 */;
-import usePlayableRewardProgressDefault from "usePlayableRewardProgress" /* 19915 */;
+import BountiesModalTimerDefault from "BountiesModalTimer" /* 17151 */;
+import usePlayableRewardProgressDefault from "usePlayableRewardProgress" /* 19916 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;

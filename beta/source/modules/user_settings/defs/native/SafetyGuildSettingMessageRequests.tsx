@@ -1,9 +1,9 @@
-// Module ID: 18158
-// Function ID: 18159
+// Module ID: 18159
+// Function ID: 18160
 // Name: SafetyGuildSettingMessageRequests
-// Dependencies: [5115, 18148, 8486, 11885, 18159, 16888, 5068, 5669, 1113, 5794, 18160, 8040, 5898, 7365, 18151, 11884, 2]
+// Dependencies: [5115, 18149, 8486, 11885, 18160, 16889, 5068, 5669, 1113, 5794, 18161, 8040, 5898, 7365, 18152, 11884, 2]
 
-// Module 18158 (SafetyGuildSettingMessageRequests)
+// Module 18159 (SafetyGuildSettingMessageRequests)
 import intl5 from "intl" /* 1113 */;
 import UserSettings from "UserSettings" /* 5068 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
@@ -12,12 +12,12 @@ import UserSettingsUtils from "UserSettingsUtils" /* 7365 */;
 import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8040 */;
 import SettingsConstants from "SettingsConstants" /* 8486 */;
 import SettingRendererConstants from "SettingRendererConstants" /* 11885 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 16888 */;
-import DefultGuildsRestrictedSetting from "DefultGuildsRestrictedSetting" /* 18151 */;
-import useShouldDisableMessageRequestSettings from "useShouldDisableMessageRequestSettings" /* 18159 */;
-import DefaultDMSettingsExperiment from "DefaultDMSettingsExperiment" /* 18160 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 16889 */;
+import DefultGuildsRestrictedSetting from "DefultGuildsRestrictedSetting" /* 18152 */;
+import useShouldDisableMessageRequestSettings from "useShouldDisableMessageRequestSettings" /* 18160 */;
+import DefaultDMSettingsExperiment from "DefaultDMSettingsExperiment" /* 18161 */;
 import GuildStore from "GuildStore" /* 5115 */;
-import UserSettingsSafetySelectedGuildStore from "UserSettingsSafetySelectedGuildStore" /* 18148 */;
+import UserSettingsSafetySelectedGuildStore from "UserSettingsSafetySelectedGuildStore" /* 18149 */;
 import SettingBuilders from "SettingBuilders" /* 11884 */;
 import size from "module_2" /* 2 */;
 

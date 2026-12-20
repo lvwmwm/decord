@@ -1,10 +1,10 @@
-// Module ID: 19205
-// Function ID: 19206
+// Module ID: 19206
+// Function ID: 19207
 // Name: ConjureLinkedAppsTab
-// Dependencies: [19, 17, 5423, 21, 5244, 575, 19206, 5761, 10886, 6831, 5762, 6948, 7712, 6857, 1113, 4381, 5688, 6859, 5776, 2]
+// Dependencies: [19, 17, 5423, 21, 5244, 575, 19207, 5761, 10886, 6831, 5762, 6948, 7712, 6857, 1113, 4381, 5688, 6859, 5776, 2]
 // Exports: default
 
-// Module 19205 (ConjureLinkedAppsTab)
+// Module 19206 (ConjureLinkedAppsTab)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl13 from "intl" /* 1113 */;
@@ -13,7 +13,7 @@ import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
 import AlertModal from "AlertModal" /* 5688 */;
 import Stack_Stack from "Stack/Stack" /* 5761 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import conjureLinkedAppData from "conjureLinkedAppData" /* 19206 */;
+import conjureLinkedAppData from "conjureLinkedAppData" /* 19207 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;

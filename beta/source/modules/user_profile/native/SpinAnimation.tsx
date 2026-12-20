@@ -1,10 +1,10 @@
-// Module ID: 16588
-// Function ID: 16589
+// Module ID: 16589
+// Function ID: 16590
 // Name: SpinAnimation
 // Dependencies: [19, 21, 1659, 5788, 2]
 // Exports: default
 
-// Module 16588 (SpinAnimation)
+// Module 16589 (SpinAnimation)
 import Fragment from "Fragment" /* 21 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import timing_timing from "timing/timing" /* 5788 */;

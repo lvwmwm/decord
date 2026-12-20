@@ -1,13 +1,13 @@
-// Module ID: 19528
-// Function ID: 19529
+// Module ID: 19529
+// Function ID: 19530
 // Name: importConjureArchiveAsNewProject
-// Dependencies: [5, 19515, 19243, 7814, 7822, 2]
+// Dependencies: [5, 19516, 19244, 7814, 7822, 2]
 // Exports: default, describeImportAsNewProjectFailure
 
-// Module 19528 (importConjureArchiveAsNewProject)
+// Module 19529 (importConjureArchiveAsNewProject)
 import ConjureCreateErrors from "ConjureCreateErrors" /* 7822 */;
-import conjureArchiveRequests from "conjureArchiveRequests" /* 19243 */;
-import createConjureProjectAndOpenDefault from "createConjureProjectAndOpen" /* 19515 */;
+import conjureArchiveRequests from "conjureArchiveRequests" /* 19244 */;
+import createConjureProjectAndOpenDefault from "createConjureProjectAndOpen" /* 19516 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -51,7 +51,7 @@ export default function importConjureArchiveAsNewProject(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c4;
@@ -98,7 +98,7 @@ export default function importConjureArchiveAsNewProject(arg0) {
             } else {
               c4 = 0;
               c6 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: "+95" };
             }
           } else if (arg0 === 1) {
             c6 = 3;

@@ -1,10 +1,10 @@
-// Module ID: 20708
-// Function ID: 20709
+// Module ID: 20709
+// Function ID: 20710
 // Name: SoundboardSoundEditModalRootScreen
-// Dependencies: [5, 32, 19, 17, 6745, 1392, 21, 5244, 575, 20709, 20710, 8895, 5771, 1149, 8857, 1506, 7345, 20703, 11863, 5916, 5952, 6885, 7919, 1113, 20711, 6970, 5762, 6866, 11553, 7633, 1416, 9528, 14479, 5776, 2]
+// Dependencies: [5, 32, 19, 17, 6745, 1392, 21, 5244, 575, 20710, 20711, 8895, 5771, 1149, 8857, 1506, 7345, 20704, 11863, 5916, 5952, 6885, 7919, 1113, 20712, 6970, 5762, 6866, 11553, 7633, 1416, 9528, 14480, 5776, 2]
 // Exports: default
 
-// Module 20708 (SoundboardSoundEditModalRootScreen)
+// Module 20709 (SoundboardSoundEditModalRootScreen)
 import nativeDefault from "native" /* 575 */;
 import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11553 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -164,7 +164,7 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: "+95" };
           }
         } else {
           while (true) {
@@ -240,7 +240,7 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
                 c6 = 0;
                 closure_1.return();
                 c8 = 3;
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: "+95" };
               }
               let _decodeURI = decodeURI;
               decodeURI(closure_0.replace(/^file:\/\//, ""));
@@ -273,7 +273,7 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
                 }
               }
               c8 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: "+95" };
             }
           }
         }
@@ -302,7 +302,7 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       let c5;
@@ -423,7 +423,7 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
           }
         }
         c7 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       } catch (tmp83) {
         closure_4 = tmp83;
         if (0 === c5) {

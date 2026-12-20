@@ -1,9 +1,9 @@
-// Module ID: 17183
-// Function ID: 17184
+// Module ID: 17184
+// Function ID: 17185
 // Name: BountiesBannerBackground
 // Dependencies: [19, 17, 5245, 21, 504, 8953, 5789, 2]
 
-// Module 17183 (BountiesBannerBackground)
+// Module 17184 (BountiesBannerBackground)
 import get_initialized from "get initialized" /* 504 */;
 import LinearGradientDefault from "LinearGradient" /* 5789 */;
 import common_Video from "common/Video" /* 8953 */;

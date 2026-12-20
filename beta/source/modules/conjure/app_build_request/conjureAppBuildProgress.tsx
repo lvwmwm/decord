@@ -1,10 +1,10 @@
-// Module ID: 19298
-// Function ID: 19299
+// Module ID: 19299
+// Function ID: 19300
 // Name: conjureAppBuildProgress
 // Dependencies: [32, 5, 19, 10860, 572, 1113, 4381, 2]
 // Exports: dismissConjureAppBuildProgress, formatConjureAppBuildProgress, getConjureAppBuildProgress, startConjureAppBuildProgress, useConjureAppBuildProgress
 
-// Module 19298 (conjureAppBuildProgress)
+// Module 19299 (conjureAppBuildProgress)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl5 from "intl" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
@@ -15,7 +15,7 @@ import size from "module_2" /* 2 */;
 
 let c10, c2, c9, set2;
 
-const f119368 = (name) => name.name;
+const f119371 = (name) => name.name;
 function notify() {
   for (const item10005 of set) {
     let item10005Result = item10005();
@@ -64,7 +64,7 @@ let obj = function _runAutoPublish() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       while (true) {
@@ -133,7 +133,7 @@ let obj = function _runAutoPublish() {
                                       const obj2 = { value, done: true };
                                       return obj2;
                                     } else {
-                                      return { value: "JSON", done: "JSON" };
+                                      return { value: "JSON", done: "+95" };
                                     }
                                   } else {
                                     try {
@@ -193,13 +193,13 @@ let obj = function _runAutoPublish() {
           c8 = 0;
           if (closure_134_6.get(closure_0.callerProjectId) !== closure_0) {
             c10 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: "+95" };
           } else {
             closure_0.publishInFlight = false;
             closure_0.phase = "publish_failed";
             let tmp78 = closure_134_9();
             c10 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: "+95" };
           }
         } else {
           let closure_3;
@@ -266,7 +266,7 @@ let obj = function _runAutoPublish() {
                   closure_0.phase = "publish_failed";
                   let tmp38 = closure_134_9();
                   c10 = 3;
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: "+95" };
                 } else if (closure_0.callerSettledAfterBuild) {
                   let tmp34 = closure_134_10(closure_0.callerProjectId);
                 } else {
@@ -287,7 +287,7 @@ let obj = function _runAutoPublish() {
           }
         }
         c10 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     }
   });
@@ -434,7 +434,7 @@ export function getConjureAppBuildProgress(arg0) {
   const value = map.get(arg0);
   let tmp2 = null;
   if (null != value) {
-    obj = { phase: null, targetNames: targets.map(f119368) };
+    obj = { phase: null, targetNames: targets.map(f119371) };
     ({ phase: obj.phase, targets } = value);
     tmp2 = obj;
   }
@@ -470,7 +470,7 @@ export function useConjureAppBuildProgress(projectId) {
     const value = map.get(projectId);
     let tmp2 = null;
     if (null != value) {
-      obj = { phase: null, targetNames: targets.map(f119368) };
+      obj = { phase: null, targetNames: targets.map(f119371) };
       ({ phase: obj.phase, targets } = value);
       tmp2 = obj;
     }
@@ -485,7 +485,7 @@ export function useConjureAppBuildProgress(projectId) {
       let tmp3 = null;
       const tmp = closure_1_1;
       if (null != value) {
-        obj = { phase: null, targetNames: targets.map(f119368) };
+        obj = { phase: null, targetNames: targets.map(f119371) };
         ({ phase: obj.phase, targets } = value);
         tmp3 = obj;
       }
@@ -495,7 +495,7 @@ export function useConjureAppBuildProgress(projectId) {
     let value = map.get(sync);
     let tmp3 = null;
     if (null != value) {
-      obj = { phase: null, targetNames: targets.map(f119368) };
+      obj = { phase: null, targetNames: targets.map(f119371) };
       ({ phase: obj.phase, targets } = value);
       tmp3 = obj;
     }

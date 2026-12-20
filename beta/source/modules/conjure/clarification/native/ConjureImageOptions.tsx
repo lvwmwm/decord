@@ -1,17 +1,17 @@
-// Module ID: 19452
-// Function ID: 19453
+// Module ID: 19453
+// Function ID: 19454
 // Name: ConjureImageOptions
-// Dependencies: [5, 32, 19, 17, 21, 5244, 575, 19167, 6806, 5762, 1113, 4381, 5958, 5305, 6859, 6876, 6950, 19450, 8106, 5978, 19453, 8878, 19165, 8915, 19454, 5776, 19128, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5244, 575, 19168, 6806, 5762, 1113, 4381, 5958, 5305, 6859, 6876, 6950, 19451, 8106, 5978, 19454, 8878, 19166, 8915, 19455, 5776, 19129, 2]
 // Exports: default
 
-// Module 19452 (ConjureImageOptions)
+// Module 19453 (ConjureImageOptions)
 import nativeDefault from "native" /* 575 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import react_native from "react-native" /* 5305 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import openMediaModal from "openMediaModal" /* 8915 */;
-import useConjureAttachmentImage from "useConjureAttachmentImage" /* 19167 */;
-import ConjureImageOptions2 from "ConjureImageOptions" /* 19450 */;
+import useConjureAttachmentImage from "useConjureAttachmentImage" /* 19168 */;
+import ConjureImageOptions2 from "ConjureImageOptions" /* 19451 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -251,7 +251,7 @@ function ImageOptionTile(option) {
       if (null != onRemove) {
         MaximizeIcon = tmp2(5978).TrashIcon;
       } else {
-        MaximizeIcon = tmp2(19453).MaximizeIcon;
+        MaximizeIcon = tmp2(19454).MaximizeIcon;
       }
       obj19 = { icon: tmp13(MaximizeIcon, { size: "xs" }), size: "sm", variant: "secondary-overlay", onPress: onRemove, accessibilityLabel: intl4.formatToPlainString(_modDef4381.JGjZMs, obj20) };
       if (null == onRemove) {
@@ -498,7 +498,7 @@ export default function ConjureImageOptions(projectId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -538,7 +538,7 @@ export default function ConjureImageOptions(projectId) {
             onUpload(obj.uploadConjurePickedFile(closure_129_0, closure_1));
           }
           c3 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp15) {
         c3 = 3;

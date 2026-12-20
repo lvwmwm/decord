@@ -1,54 +1,57 @@
 // Module ID: 11948
 // Function ID: 11949
 // Name: handleMessagesTapImage
-// Dependencies: [8439, 5186, 1389, 1071, 8924, 11946, 1094, 8921, 5950, 6181, 8915, 5858, 6755, 2]
+// Dependencies: [5186, 1389, 8924, 11946, 11949, 8921, 5950, 6181, 8915, 5858, 6755, 2]
 // Exports: handleMessagesTapImage
 
 // Module 11948 (handleMessagesTapImage)
-import Constants from "Constants" /* 1071 */;
 import LinkingDefault from "Linking" /* 5950 */;
 import MediaSourceUtil from "MediaSourceUtil" /* 8921 */;
-import ReferencedMessageStore from "ReferencedMessageStore" /* 8439 */;
 import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
-let importDefault;
+const require = globalThis.__r;
+let _require;
 
-const MessageTypes = Constants.MessageTypes;
 let result = size.fileFinishedImporting("modules/messages/native/handlers/handleMessagesTapImage.tsx");
 
 export function handleMessagesTapImage(tapImageData) {
   let allowWithinModal;
   let channelIcon;
   let channelName;
-  let closure_1;
+  let closure_0;
   let componentId;
   let componentMediaIndex;
+  let contentMessage;
   let embedId;
   let embedIndex;
   let flattenSourceResult;
   let index;
+  let layout;
   let message;
   let messageChannel;
   let portal;
   let selectedChannelId;
   let showContextName;
+  let sourceMessage;
   let sources;
-  let tmp20;
+  let tmp14;
   let type;
   tapImageData = tapImageData.tapImageData;
-  ({ index, type, portal, embedIndex, componentId, componentMediaIndex, embedId } = tapImageData);
-  ({ message, messageChannel, showContextName } = tapImageData);
-  importDefault = undefined;
-  const layout = tapImageData.layout;
-  ({ allowWithinModal, selectedChannelId } = tapImageData);
+  ({ index, type, portal, embedIndex, componentId, componentMediaIndex } = tapImageData);
+  ({ messageChannel, showContextName } = tapImageData);
+  _require = undefined;
+  ({ layout, embedId } = tapImageData);
+  ({ allowWithinModal, message, selectedChannelId } = tapImageData);
   if (null != portal) {
     const tmp2 = dependencyMap;
-    let obj = embedId(8924);
+    let obj = require("MediaModalPortal");
     obj.markPortalAlive(portal);
   }
   if (true === allowWithinModal) {
+    let found1;
+    let tmp19;
     if ("attachment" !== type) {
       if ("embed" !== type) {
         if ("embedThumbnail" !== type) {
@@ -65,182 +68,148 @@ export function handleMessagesTapImage(tapImageData) {
         }
       }
     }
-    let tmp7 = message;
-    if (message.type === MessageTypes.THREAD_STARTER_MESSAGE) {
-      tmp7 = message;
-      if (null != message.messageReference) {
-        const message2 = ReferencedMessageStore.getMessageByReference(message.messageReference).message;
-        tmp7 = message;
-        if (null != message2) {
-          tmp7 = message2;
+    const obj3 = require("getRenderedMessages");
+    const renderedMessages = obj3.getRenderedMessages(message);
+    ({ sourceMessage, contentMessage } = renderedMessages);
+    const attachments = sourceMessage.attachments;
+    const found = attachments.filter((item) => {
+      const obj = closure_0(dependencyMap[5]);
+      return !obj.isThumbnailAttachment(item);
+    });
+    if ("attachment" === type) {
+      if (index < found.length) {
+        const tmp6Result = require("MediaSourceUtil");
+        if (null == tmp6Result.extractMediaFromAttachment(found[index], sourceMessage, index, messageChannel.guild_id)) {
+          if (null != found[index].url) {
+            if ("" !== found[index].url) {
+              const obj15 = LinkingDefault;
+              obj15.openURL(found[index].url);
+            }
+          }
         }
       }
     }
-    const messageReference = tmp7.messageReference;
-    let type1;
-    if (messageReference != null) {
-      type1 = messageReference.type;
+    _require = -1;
+    if ("embed" === type) {
+      if (null != embedIndex) {
+        _require = embedIndex;
+        const tmp33 = contentMessage.embeds[index];
+        const tmp6Result10 = require("MediaSourceUtil");
+        const result = tmp6Result10.extractMediaSourcesFromEmbed(sourceMessage, contentMessage, tmp33, index, messageChannel.guild_id);
+        found1 = result;
+        tmp19 = tmp6;
+        if (_require < result.length) {
+          const tmp6Result11 = require("MediaSourceUtil");
+          tmp6Result11.setMediaSourcePortal(result[_require], portal);
+          found1 = result;
+          tmp19 = tmp6;
+        }
+      }
+      if (-1 !== _require) {
+        const obj4 = { disableDownload: tmp41, initialSources: found1, initialIndex: _require, originViewOrOriginLayout: layout, analyticsSource: "Channel", channelId: messageChannel.id, contextName: channelName, contextIcon: channelIcon };
+        channelName = undefined;
+        const openMediaModal = tmp19(8915).openMediaModal;
+        tmp19(8915);
+        if (showContextName) {
+          const tmp19Result3 = tmp19(5858);
+          channelName = tmp19Result3.computeChannelName(messageChannel, UserStore, RelationshipStore, false);
+        }
+        channelIcon = undefined;
+        if (showContextName) {
+          const tmp19Result4 = tmp19(6755);
+          channelIcon = tmp19Result4.getChannelIcon(messageChannel);
+        }
+        openMediaModal(obj4);
+      }
     }
-    let tmp12 = tmp7;
-    if (type1 !== embedId(1094).MessageReferenceTypes.FORWARD) {
-      let found2;
-      let tmp25;
-      const attachments = tmp7.attachments;
-      const found = attachments.filter((item) => {
-        const obj = embedId(dependencyMap[7]);
-        return !obj.isThumbnailAttachment(item);
-      });
-      if ("attachment" === type) {
-        if (index < found.length) {
-          const tmp10Result = embedId(8921);
-          if (null == tmp10Result.extractMediaFromAttachment(found[index], tmp7, index, messageChannel.guild_id)) {
-            if (null != found[index].url) {
-              if ("" !== found[index].url) {
-                const obj14 = LinkingDefault;
-                obj14.openURL(found[index].url);
-              }
-            }
-          }
-        }
+    if ("embedThumbnail" === type) {
+      let result1;
+      if (null != contentMessage.embeds[index]) {
+        const tmp6Result12 = require("MediaSourceUtil");
+        result1 = tmp6Result12.extractThumbnailMediaFromEmbed(tmp25, sourceMessage, contentMessage, index, messageChannel.guild_id);
       }
-      importDefault = -1;
-      if ("embed" === type) {
-        if (null != embedIndex) {
-          importDefault = embedIndex;
-          const tmp40 = tmp12.embeds[index];
-          const tmp10Result9 = embedId(8921);
-          const result = tmp10Result9.extractMediaSourcesFromEmbed(tmp7, tmp12, tmp40, index, messageChannel.guild_id);
-          found2 = result;
-          tmp25 = tmp10;
-          if (importDefault < result.length) {
-            const tmp10Result10 = embedId(8921);
-            tmp10Result10.setMediaSourcePortal(result[importDefault], portal);
-            found2 = result;
-            tmp25 = tmp10;
-          }
-        }
-        if (-1 !== importDefault) {
-          const obj3 = { disableDownload: tmp48, initialSources: found2, initialIndex: importDefault, originViewOrOriginLayout: layout, analyticsSource: "Channel", channelId: messageChannel.id, contextName: channelName, contextIcon: channelIcon };
-          channelName = undefined;
-          const openMediaModal = tmp25(8915).openMediaModal;
-          tmp25(8915);
-          if (showContextName) {
-            const tmp25Result3 = tmp25(5858);
-            channelName = tmp25Result3.computeChannelName(messageChannel, UserStore, RelationshipStore, false);
-          }
-          channelIcon = undefined;
-          if (showContextName) {
-            const tmp25Result4 = tmp25(6755);
-            channelIcon = tmp25Result4.getChannelIcon(messageChannel);
-          }
-          openMediaModal(obj3);
-        }
+      if (null != result1) {
+        const items = [result1];
+        _require = 0;
+        const tmp6Result13 = require("MediaSourceUtil");
+        tmp6Result13.setMediaSourcePortal(result1, portal);
+        found1 = items;
+        tmp19 = tmp6;
       }
-      if ("embedThumbnail" === type) {
-        let result1;
-        if (null != tmp12.embeds[index]) {
-          const tmp10Result11 = embedId(8921);
-          result1 = tmp10Result11.extractThumbnailMediaFromEmbed(tmp32, tmp7, tmp12, index, messageChannel.guild_id);
-        }
-        if (null != result1) {
-          const items = [result1];
-          importDefault = 0;
-          const tmp10Result12 = embedId(8921);
-          tmp10Result12.setMediaSourcePortal(result1, portal);
-          found2 = items;
-          tmp25 = tmp10;
-        }
-      } else if ("component" === type) {
-        if (null == componentId) {
-          return null;
-        } else {
-          if (null != embedId) {
-            let components;
-            if ("" !== embedId) {
-              const embeds = tmp12.embeds;
-              const found1 = embeds.find((id) => id.id === embedId);
-              if (found1 != null) {
-                components = found1.components;
-              }
-            }
-            if (null != components) {
-              if (0 !== components.length) {
-                const extractMediaSourcesFromComponent = embedId(8921).extractMediaSourcesFromComponent;
-                const guild_id = messageChannel.guild_id;
-                const tmp10Result13 = embedId(8921);
-                const tmp10Result14 = embedId(6181);
-                const result2 = extractMediaSourcesFromComponent(tmp7, components, guild_id, tmp10Result14.asComponentId(componentId), componentMediaIndex);
-                if (null != result2) {
-                  ({ sources, initialIndex: closure_1 } = result2);
-                  const tmp10Result15 = embedId(8921);
-                  tmp10Result15.setMediaSourcePortal(sources[importDefault], portal);
-                  found2 = sources;
-                  tmp25 = tmp10;
-                }
-              }
-            }
-          }
-          components = tmp12.components;
-        }
+    } else if ("component" === type) {
+      if (null == componentId) {
+        return null;
       } else {
-        const tmp10Result16 = embedId(8921);
-        const result3 = tmp10Result16.extractMediaSourcesFromMessage(tmp7, tmp12, messageChannel.guild_id);
-        let num2 = 0;
-        found2 = result3;
-        tmp25 = tmp10;
-        if (0 < result3.length) {
-          while (true) {
-            tmp20 = embedId;
-            let obj4 = embedId(8921);
-            flattenSourceResult = obj4.flattenSource(result3[num2]);
-            if (null != flattenSourceResult) {
-              if (flattenSourceResult.accessoryType === type) {
-                let mediaIndex = flattenSourceResult.mediaViewIndex;
-                if (mediaIndex == null) {
-                  mediaIndex = flattenSourceResult.mediaIndex;
-                }
-                if (mediaIndex === index) {
-                  break;
-                }
-              }
+        const tmp6Result14 = require("getRenderedMessages");
+        const renderedComponents = tmp6Result14.getRenderedComponents(contentMessage, embedId);
+        if (null != renderedComponents) {
+          if (0 !== renderedComponents.length) {
+            const extractMediaSourcesFromComponent = require("MediaSourceUtil").extractMediaSourcesFromComponent;
+            const guild_id = messageChannel.guild_id;
+            const tmp6Result15 = require("MediaSourceUtil");
+            const tmp6Result16 = require("InteractionComponentTypes");
+            const result2 = extractMediaSourcesFromComponent(sourceMessage, renderedComponents, guild_id, tmp6Result16.asComponentId(componentId), componentMediaIndex);
+            if (null != result2) {
+              ({ sources, initialIndex: closure_0 } = result2);
+              const tmp6Result17 = require("MediaSourceUtil");
+              tmp6Result17.setMediaSourcePortal(sources[_require], portal);
+              found1 = sources;
+              tmp19 = tmp6;
             }
-            num2 = num2 + 1;
-            found2 = result3;
-            tmp25 = tmp20;
-          }
-          if (flattenSourceResult.noCarousel) {
-            const items1 = [result3[num2]];
-            importDefault = 0;
-            const tmp20Result = tmp20(8921);
-            tmp20Result.setMediaSourcePortal(items1[0], portal);
-            found2 = items1;
-            tmp25 = tmp20;
-          } else {
-            importDefault = num2;
-            const tmp20Result2 = tmp20(8921);
-            tmp20Result2.setMediaSourcePortal(result3[num2], portal);
-            found2 = result3.filter((item, index) => {
-              const obj = MediaSourceUtil;
-              const flattenSourceResult = obj.flattenSource(item);
-              const tmp3 = !tmp2 && closure_1 >= index;
-              if (tmp3) {
-                closure_1 = closure_1 - 1;
-              }
-              return null != flattenSourceResult && !flattenSourceResult.noCarousel;
-            });
-            tmp25 = tmp20;
           }
         }
       }
     } else {
-      const first = tmp7.messageSnapshots[0];
-      let message1;
-      if (first != null) {
-        message1 = first.message;
+      const tmp6Result18 = require("MediaSourceUtil");
+      const result3 = tmp6Result18.extractMediaSourcesFromMessage(sourceMessage, contentMessage, messageChannel.guild_id);
+      let num2 = 0;
+      found1 = result3;
+      tmp19 = tmp6;
+      if (0 < result3.length) {
+        while (true) {
+          tmp14 = _require;
+          let obj5 = require("MediaSourceUtil");
+          flattenSourceResult = obj5.flattenSource(result3[num2]);
+          if (null != flattenSourceResult) {
+            if (flattenSourceResult.accessoryType === type) {
+              let mediaIndex = flattenSourceResult.mediaViewIndex;
+              if (mediaIndex == null) {
+                mediaIndex = flattenSourceResult.mediaIndex;
+              }
+              if (mediaIndex === index) {
+                break;
+              }
+            }
+          }
+          num2 = num2 + 1;
+          found1 = result3;
+          tmp19 = tmp14;
+        }
+        if (flattenSourceResult.noCarousel) {
+          const items1 = [result3[num2]];
+          _require = 0;
+          const tmp14Result = tmp14(8921);
+          tmp14Result.setMediaSourcePortal(items1[0], portal);
+          found1 = items1;
+          tmp19 = tmp14;
+        } else {
+          _require = num2;
+          const tmp14Result2 = tmp14(8921);
+          tmp14Result2.setMediaSourcePortal(result3[num2], portal);
+          found1 = result3.filter((item, index) => {
+            const obj = MediaSourceUtil;
+            const flattenSourceResult = obj.flattenSource(item);
+            const tmp3 = !tmp2 && closure_0 >= index;
+            if (tmp3) {
+              closure_0 = closure_0 - 1;
+            }
+            return null != flattenSourceResult && !flattenSourceResult.noCarousel;
+          });
+          tmp19 = tmp14;
+        }
       }
-      tmp12 = message1;
     }
   } else {
-    embedId(11946);
+    require("isAlertOrActionSheetOpen");
   }
 }

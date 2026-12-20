@@ -1,10 +1,10 @@
-// Module ID: 12567
-// Function ID: 12568
+// Module ID: 12568
+// Function ID: 12569
 // Name: AutomodQuarantineUtils
 // Dependencies: [19, 10447, 502, 5156, 5115, 5176, 5276, 1071, 5162, 1081, 563, 5182, 1113, 10448, 8274, 2]
 // Exports: useCurrentUserHasAutomodQuarantinedProfile, useGuildAutomodProfileQuarantineErrors, useOpenFixQuarantinedProfileModal
 
-// Module 12567 (AutomodQuarantineUtils)
+// Module 12568 (AutomodQuarantineUtils)
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import intl4 from "intl" /* 1113 */;
 import GuildMemberConstants from "GuildMemberConstants" /* 5162 */;
@@ -58,7 +58,7 @@ export function useGuildAutomodProfileQuarantineErrors(id) {
     if (id == null) {
       guildId = SelectedGuildStore.getGuildId();
     }
-    const obj = { nick: "Fragment", bio: "fileBytes" };
+    const obj = { nick: "tag", bio: "code" };
     const guild = GuildStore.getGuild(guildId);
     if (null != guild) {
       if (null != guildId) {

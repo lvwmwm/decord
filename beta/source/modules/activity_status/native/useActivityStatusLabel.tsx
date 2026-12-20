@@ -1,10 +1,10 @@
-// Module ID: 14748
-// Function ID: 14749
+// Module ID: 14749
+// Function ID: 14750
 // Name: useActivityStatusLabel
 // Dependencies: [5822, 5093, 5176, 5623, 5186, 5445, 504, 5624, 10635, 10633, 10634, 10641, 1113, 10644, 10649, 2]
 // Exports: default
 
-// Module 14748 (useActivityStatusLabel)
+// Module 14749 (useActivityStatusLabel)
 import useDiscoverableApplicationStream from "useDiscoverableApplicationStream" /* 10633 */;
 import useUserVoiceActivity from "useUserVoiceActivity" /* 10634 */;
 import isGameActivityDefault from "isGameActivity" /* 10641 */;

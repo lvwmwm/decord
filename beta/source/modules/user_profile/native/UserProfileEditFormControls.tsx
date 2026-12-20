@@ -1,10 +1,10 @@
-// Module ID: 16641
-// Function ID: 16642
+// Module ID: 16642
+// Function ID: 16643
 // Name: UserProfileEditFormControls
 // Dependencies: [32, 19, 17, 21, 5244, 575, 5762, 8765, 1188, 1113, 6866, 6870, 6971, 1381, 7713, 2]
 // Exports: UserProfileEditFormButton, UserProfileEditFormLabelBadges, UserProfileEditFormSwitch
 
-// Module 16641 (UserProfileEditFormControls)
+// Module 16642 (UserProfileEditFormControls)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;

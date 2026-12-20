@@ -1,24 +1,24 @@
-// Module ID: 12935
-// Function ID: 12936
+// Module ID: 12936
+// Function ID: 12937
 // Name: CheckpointRecapCard
-// Dependencies: [19, 17, 21, 575, 12658, 12660, 12692, 6198, 6540, 1659, 12653, 12661, 2]
+// Dependencies: [19, 17, 21, 575, 12659, 12661, 12693, 6198, 6540, 1659, 12654, 12662, 2]
 // Exports: default
 
-// Module 12935 (CheckpointRecapCard)
+// Module 12936 (CheckpointRecapCard)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import CheckpointCharacterAccessibilityUtils from "CheckpointCharacterAccessibilityUtils" /* 6540 */;
-import useCheckpointCharacterImagesDefault from "useCheckpointCharacterImages" /* 12658 */;
-import useCheckpointCompositeRevealStyleDefault from "useCheckpointCompositeRevealStyle" /* 12660 */;
-import CheckpointStepHeaderRefContextDefault from "CheckpointStepHeaderRefContext" /* 12692 */;
+import useCheckpointCharacterImagesDefault from "useCheckpointCharacterImages" /* 12659 */;
+import useCheckpointCompositeRevealStyleDefault from "useCheckpointCompositeRevealStyle" /* 12661 */;
+import CheckpointStepHeaderRefContextDefault from "CheckpointStepHeaderRefContext" /* 12693 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
 const _modDef1659 = tmp(1659);
-const CheckpointCardFrameDefault = tmp(12653);
-const CheckpointShareCardYearDefault = tmp(12661);
+const CheckpointCardFrameDefault = tmp(12654);
+const CheckpointShareCardYearDefault = tmp(12662);
 let View = react_native.View;
 const jsx = Fragment.jsx;
 const rect = { size: 240, top: nativeDefault.space.PX_16, left: -20 };
@@ -62,7 +62,7 @@ export default function CheckpointRecapCard(character) {
     return checkpointCharacterAccessibilityLabel;
   }, items);
   View = _modDef1659.View;
-  ({ path: character(12661).YEAR_PATH, x: 200 - character(12661).YEAR_WIDTH, color: primaryBackgroundColor });
+  ({ path: character(12662).YEAR_PATH, x: 200 - character(12662).YEAR_WIDTH, color: primaryBackgroundColor });
   CheckpointCardFrameDefault;
   CheckpointShareCardYearDefault;
   const tmp13 = <View style={tmp4}>{null}</View>;

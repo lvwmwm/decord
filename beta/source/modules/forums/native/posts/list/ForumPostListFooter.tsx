@@ -1,17 +1,17 @@
-// Module ID: 12494
-// Function ID: 12495
+// Module ID: 12495
+// Function ID: 12496
 // Name: ForumPostListFooter
-// Dependencies: [19, 17, 1071, 21, 5244, 575, 12482, 12490, 12484, 12495, 12485, 11827, 2]
+// Dependencies: [19, 17, 1071, 21, 5244, 575, 12483, 12491, 12485, 12496, 12486, 11827, 2]
 // Exports: default
 
-// Module 12494 (ForumPostListFooter)
+// Module 12495 (ForumPostListFooter)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import useTypingUsersIds from "useTypingUsersIds" /* 12482 */;
-import ForumPostMessageCountDefault from "ForumPostMessageCount" /* 12484 */;
-import ForumPostTypingUsersDefault from "ForumPostTypingUsers" /* 12485 */;
-import GameInvitesChannelUtils from "GameInvitesChannelUtils" /* 12490 */;
+import useTypingUsersIds from "useTypingUsersIds" /* 12483 */;
+import ForumPostMessageCountDefault from "ForumPostMessageCount" /* 12485 */;
+import ForumPostTypingUsersDefault from "ForumPostTypingUsers" /* 12486 */;
+import GameInvitesChannelUtils from "GameInvitesChannelUtils" /* 12491 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;
@@ -50,7 +50,7 @@ export default function ForumPostListFooter(parentChannel) {
   items = [hasOwnProperty(ForumPostMessageCountDefault, { thread, hasUnreads }), , , ];
   if (isGameInvitesPost) {
     const obj4 = { channel: thread };
-    isGameInvitesPost = tmp8(tmp9(12495), obj4);
+    isGameInvitesPost = tmp8(tmp9(12496), obj4);
   }
   items[1] = isGameInvitesPost;
   if (tmp6Result) {

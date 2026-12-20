@@ -1,9 +1,9 @@
-// Module ID: 17996
-// Function ID: 17997
+// Module ID: 17997
+// Function ID: 17998
 // Name: DesignSystemsRowButtonSetting
-// Dependencies: [8486, 1071, 11884, 17997, 2]
+// Dependencies: [8486, 1071, 11884, 17998, 2]
 
-// Module 17996 (DesignSystemsRowButtonSetting)
+// Module 17997 (DesignSystemsRowButtonSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 8486 */;
 import SettingBuilders from "SettingBuilders" /* 11884 */;

@@ -1,7 +1,7 @@
 // Module ID: 5092
 // Function ID: 5093
 // Name: EmbeddedActivitiesStore
-// Dependencies: [32, 502, 5093, 5147, 1389, 2150, 5437, 1071, 9937, 9938, 5165, 5438, 16013, 1108, 12287, 572, 11837, 12273, 1381, 2123, 504, 2]
+// Dependencies: [32, 502, 5093, 5147, 1389, 2150, 5437, 1071, 9937, 9938, 5165, 5438, 16014, 1108, 12288, 572, 11837, 12274, 1381, 2123, 504, 2]
 
 // Module 5092 (EmbeddedActivitiesStore)
 import get_initializedDefault from "get initialized" /* 504 */;
@@ -13,7 +13,7 @@ import getURLForApplicationDefault from "getURLForApplication" /* 5438 */;
 import ContentClassificationEmbeddedActivityFilterExperiment2 from "ContentClassificationEmbeddedActivityFilterExperiment" /* 9937 */;
 import ContentClassificationReference from "ContentClassificationReference" /* 9938 */;
 import isVoiceEmbeddedActivityDefault from "isVoiceEmbeddedActivity" /* 11837 */;
-import getPlatformDefault from "getPlatform" /* 12273 */;
+import getPlatformDefault from "getPlatform" /* 12274 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
@@ -28,7 +28,7 @@ let embeddedActivitiesForLocationIncludingHidden, importDefault, set3;
 let c10;
 let c9;
 let set1;
-const f89683 = (item) => {
+const f89686 = (item) => {
   closure_1_33(item);
 };
 function participantFromServer(userId) {
@@ -256,7 +256,7 @@ function updateEmbeddedActivities(content_classification) {
                   const ComponentDispatch2 = tmp70(1108).ComponentDispatch;
                   const obj8 = { location: _location, applicationId: application_id, isFirstActivityInChannel: tmp39, isStart: tmp72, participants: mapped, embeddedActivity: obj7, inviterUserId };
                   ComponentDispatch2.dispatch(constants.OPEN_EMBEDDED_ACTIVITY, obj8);
-                  application_id(12287);
+                  application_id(12288);
                   if (true === renderInFramePool) {
                     let PIP = ActivityPanelModes.DISCONNECTED;
                   } else if (tmp46) {
@@ -749,7 +749,7 @@ const obj2 = {
     let item = guilds.forEach((activity_instances) => {
       activity_instances = activity_instances.activity_instances;
       if (activity_instances != null) {
-        const item = activity_instances.forEach(f89683);
+        const item = activity_instances.forEach(f89686);
       }
     });
     id = AuthenticationStore.getId();
@@ -779,7 +779,7 @@ const obj2 = {
   GUILD_CREATE: function handleGuildCreate(guild) {
     const activity_instances = guild.guild.activity_instances;
     if (activity_instances != null) {
-      const item = activity_instances.forEach(f89683);
+      const item = activity_instances.forEach(f89686);
     }
   },
   CHANNEL_DELETE: function handleChannelDelete(channel) {

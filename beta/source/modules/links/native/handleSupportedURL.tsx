@@ -1,7 +1,7 @@
 // Module ID: 6022
 // Function ID: 6023
 // Name: handleSupportedURL
-// Dependencies: [109, 5, 5814, 5872, 6023, 10361, 502, 1071, 5100, 5819, 6582, 12414, 8348, 5988, 15322, 8486, 13715, 5809, 5416, 15323, 5813, 8274, 14035, 14011, 9518, 12330, 2024, 11850, 1258, 11852, 7735, 12088, 10555, 10427, 10428, 6629, 7694, 12606, 15329, 13748, 7898, 2125, 12415, 12413, 15331, 15333, 1631, 6589, 15342, 5950, 15344, 5115, 9012, 9158, 9283, 9612, 12054, 14513, 5415, 5879, 1099, 572, 7690, 1382, 9251, 15347, 15362, 1381, 5670, 15371, 10728, 12598, 15384, 5993, 15385, 8351, 9353, 15476, 9741, 6111, 9732, 14604, 6112, 10478, 15477, 6093, 9914, 15478, 9413, 9408, 10864, 5627, 15160, 15559, 5982, 2]
+// Dependencies: [109, 5, 5814, 5872, 6023, 10361, 502, 1071, 5100, 5819, 6582, 12415, 8348, 5988, 15323, 8486, 13716, 5809, 5416, 15324, 5813, 8274, 14036, 14012, 9518, 12331, 2024, 11850, 1258, 11852, 7735, 12089, 10555, 10427, 10428, 6629, 7694, 12607, 15330, 13749, 7898, 2125, 12416, 12414, 15332, 15334, 1631, 6589, 15343, 5950, 15345, 5115, 9012, 9158, 9283, 9612, 12055, 14514, 5415, 5879, 1099, 572, 7690, 1382, 9251, 15348, 15363, 1381, 5670, 15372, 10728, 12599, 15385, 5993, 15386, 8351, 9353, 15477, 9741, 6111, 9732, 14605, 6112, 10478, 15478, 6093, 9914, 15479, 9413, 9408, 10864, 5627, 15161, 15560, 5982, 2]
 // Exports: default
 
 // Module 6022 (handleSupportedURL)
@@ -34,15 +34,15 @@ import QuestUtils from "QuestUtils" /* 9732 */;
 import AnalyticsActions from "AnalyticsActions" /* 9741 */;
 import closeVoicePanelsDefault from "closeVoicePanels" /* 9914 */;
 import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10728 */;
-import guild_templates_GuildTemplateActionCreatorsDefault from "guild_templates/GuildTemplateActionCreators" /* 12330 */;
-import ApplicationUtils from "ApplicationUtils" /* 12413 */;
-import Constants3 from "Constants" /* 12414 */;
-import BountyActionCreators from "BountyActionCreators" /* 14604 */;
-import openConjureProjectLinkSheetDefault from "openConjureProjectLinkSheet" /* 15160 */;
-import ShareScreenConstants from "ShareScreenConstants" /* 15322 */;
-import MidjourneyOnboardingUtils from "MidjourneyOnboardingUtils" /* 15329 */;
-import GuildSettingsPickerActionCreators from "GuildSettingsPickerActionCreators" /* 15362 */;
-import AgeKeyReturnHandler from "AgeKeyReturnHandler" /* 15476 */;
+import guild_templates_GuildTemplateActionCreatorsDefault from "guild_templates/GuildTemplateActionCreators" /* 12331 */;
+import ApplicationUtils from "ApplicationUtils" /* 12414 */;
+import Constants3 from "Constants" /* 12415 */;
+import BountyActionCreators from "BountyActionCreators" /* 14605 */;
+import openConjureProjectLinkSheetDefault from "openConjureProjectLinkSheet" /* 15161 */;
+import ShareScreenConstants from "ShareScreenConstants" /* 15323 */;
+import MidjourneyOnboardingUtils from "MidjourneyOnboardingUtils" /* 15330 */;
+import GuildSettingsPickerActionCreators from "GuildSettingsPickerActionCreators" /* 15363 */;
+import AgeKeyReturnHandler from "AgeKeyReturnHandler" /* 15477 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5872 */;
@@ -61,9 +61,9 @@ let closure_17;
 let map1;
 let tmp;
 let tmp3;
-const authorizeCallbackDefault = tmp(12415);
-const FamilyCenterNativeUtils = tmp3(12606);
-const CreateGuildModalActionCreatorsDefault = tmp(13748);
+const authorizeCallbackDefault = tmp(12416);
+const FamilyCenterNativeUtils = tmp3(12607);
+const CreateGuildModalActionCreatorsDefault = tmp(13749);
 let closure_4 = ["code", "state"];
 PostConnectionCallbackStore.addPostConnectionCallback;
 let closure_9 = PremiumPlanPurchasedStore.handleMobileWebCheckoutStatus;
@@ -283,7 +283,7 @@ export default function handleSupportedURL(payload) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } else {
         try {
@@ -340,7 +340,7 @@ export default function handleSupportedURL(payload) {
             return obj6;
           }
           inviteCode = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         } catch (tmp22) {
           inviteCode = 3;
           throw tmp22;
@@ -417,7 +417,7 @@ export default function handleSupportedURL(payload) {
               });
             } else {
               const obj3 = { callback: authorizeCallbackDefault };
-              const openOAuth2Modal = tmp4(12413).openOAuth2Modal;
+              const openOAuth2Modal = tmp4(12414).openOAuth2Modal;
               ApplicationUtils;
               let merged = Object.assign(payload.props);
               openOAuth2Modal(obj3);
@@ -436,7 +436,7 @@ export default function handleSupportedURL(payload) {
           pathname(null != remoteAuthFingerprint ? (() => {
             const obj = ModalActionCreatorsDefault;
             const obj2 = { remoteAuthFingerprint };
-            obj.pushLazy(asyncRequire(15333, dependencyMap.paths), obj2, "REMOTE_AUTH_MODAL");
+            obj.pushLazy(asyncRequire(15334, dependencyMap.paths), obj2, "REMOTE_AUTH_MODAL");
           }) : (() => {
             let paths;
             let tmp = inviteCode;
@@ -497,7 +497,7 @@ export default function handleSupportedURL(payload) {
                 const obj4 = { value, done: true };
                 return obj4;
               } else {
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: "+95" };
               }
             } else {
               try {
@@ -565,7 +565,7 @@ export default function handleSupportedURL(payload) {
                     const result = obj3.openGuildEventDetails(obj10);
                   }
                   c4 = 3;
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: "+95" };
                 }
               } catch (tmp34) {
                 c4 = 3;
@@ -596,7 +596,7 @@ export default function handleSupportedURL(payload) {
                 const obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: "+95" };
               }
             } else {
               try {
@@ -642,7 +642,7 @@ export default function handleSupportedURL(payload) {
                   obj4.disconnectRemote();
                 }
                 c2 = 3;
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: "+95" };
               } catch (tmp36) {
                 c2 = 3;
                 throw tmp36;
@@ -707,7 +707,7 @@ export default function handleSupportedURL(payload) {
                 const obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: "+95" };
               }
             } else {
               try {
@@ -806,7 +806,7 @@ export default function handleSupportedURL(payload) {
                   }
                 }
                 c8 = 3;
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: "+95" };
               } catch (tmp29) {
                 c8 = 3;
                 throw tmp29;
@@ -891,7 +891,7 @@ export default function handleSupportedURL(payload) {
                       const obj2 = { value, done: true };
                       return obj2;
                     } else {
-                      return { value: "JSON", done: "JSON" };
+                      return { value: "JSON", done: "+95" };
                     }
                   } else {
                     try {
@@ -940,7 +940,7 @@ export default function handleSupportedURL(payload) {
                         }
                       }
                       inviteCode = 3;
-                      return { value: "JSON", done: "JSON" };
+                      return { value: "JSON", done: "+95" };
                     } catch (tmp15) {
                       inviteCode = 3;
                       throw tmp15;

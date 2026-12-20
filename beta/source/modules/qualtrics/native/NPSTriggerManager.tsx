@@ -1,13 +1,13 @@
-// Module ID: 20508
-// Function ID: 20509
+// Module ID: 20509
+// Function ID: 20510
 // Name: NPSTriggerManager
-// Dependencies: [20509, 5415, 11946, 6994, 2]
+// Dependencies: [20510, 5415, 11946, 6994, 2]
 
-// Module 20508 (NPSTriggerManager)
+// Module 20509 (NPSTriggerManager)
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5415 */;
 import useKeyboardIsOpen from "useKeyboardIsOpen" /* 6994 */;
 import isAlertOrActionSheetOpen from "isAlertOrActionSheetOpen" /* 11946 */;
-import qualtrics_NPSTriggerManagerDefault from "qualtrics/NPSTriggerManager" /* 20509 */;
+import qualtrics_NPSTriggerManagerDefault from "qualtrics/NPSTriggerManager" /* 20510 */;
 import size from "module_2" /* 2 */;
 
 let obj = {

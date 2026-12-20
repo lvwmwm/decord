@@ -138,7 +138,7 @@ obj = function _submitHeadlessReport() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: "+95" };
       }
     } else {
       try {
@@ -191,7 +191,7 @@ obj = function _submitHeadlessReport() {
           return obj;
         } else {
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: "+95" };
         }
       } catch (tmp9) {
         c5 = 3;
@@ -342,7 +342,7 @@ function genSubmitData(version, name, arr, email_token) {
   if (str == null) {
     str = "en";
   }
-  let obj2 = { channel_id: "color", message_id: "props", stage_instance_id: "colors", guild_id: "prototype", guild_scheduled_event_id: "colors", user_id: "channelId", email_token: "fork", application_id: "useState", entrypoint: "container", widget_id: "theme" };
+  let obj2 = { channel_id: "TypeError", message_id: "AnalyticEvents", stage_instance_id: "AnalyticEvents", guild_id: "enabled", guild_scheduled_event_id: "TypeError", user_id: "AnalyticEvents", email_token: "AnalyticEvents", application_id: "end", entrypoint: "TypeError", widget_id: "AnalyticEvents" };
   const tmp = require;
   let tmp2 = dependencyMap;
   if (name.name !== MenuTypes.ReportNames.MESSAGE) {
@@ -511,7 +511,7 @@ export function submitReport(language, name, arr) {
       }
       let tmp14 = null;
       if (name.name === tmp4(8325).ModeratorReportNames.MESSAGE) {
-        let obj2 = { channel_id: "guild", message_id: "round", guild_id: "httpServerLocation" };
+        let obj2 = { channel_id: "tag", message_id: "code", guild_id: "height" };
         obj4 = { name: name.name, channel_id, message_id: id };
         ({ channel_id, id } = name.record);
         let merged = Object.assign(obj);

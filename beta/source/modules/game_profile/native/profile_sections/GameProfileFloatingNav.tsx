@@ -1,7 +1,7 @@
 // Module ID: 9631
 // Function ID: 9632
 // Name: GameProfileFloatingNav
-// Dependencies: [32, 19, 17, 21, 575, 1659, 5244, 9632, 14637, 9168, 5762, 1634, 14660, 5753, 671, 5788, 9438, 7924, 1113, 6814, 5789, 2]
+// Dependencies: [32, 19, 17, 21, 575, 1659, 5244, 9632, 14638, 9168, 5762, 1634, 14661, 5753, 671, 5788, 9438, 7924, 1113, 6814, 5789, 2]
 // Exports: default
 
 // Module 9631 (GameProfileFloatingNav)
@@ -11,7 +11,7 @@ import _mod1659 from "module_1659" /* 1659 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import native from "native" /* 9168 */;
 import YouBannerDecorations from "YouBannerDecorations" /* 9632 */;
-import YouScreenNavIconMeasurer2 from "YouScreenNavIconMeasurer" /* 14637 */;
+import YouScreenNavIconMeasurer2 from "YouScreenNavIconMeasurer" /* 14638 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -83,7 +83,7 @@ function FloatingNav(navigation) {
   const onLayout = navigation.onLayout;
   const tmp3 = closure_14(selectTab(1634)().bottom);
   dependencyMap = tmp3;
-  let obj = selectedTab(14660);
+  let obj = selectedTab(14661);
   const isGameProfileCommunitiesMobileEnabled = obj.useIsGameProfileCommunitiesMobileEnabled({ location: "GameProfileFloatingNav" });
   let obj2 = selectedTab(5753);
   const token = obj2.useToken(selectTab(575).colors.BACKGROUND_BASE_LOWEST);
@@ -189,7 +189,7 @@ function FloatingNav(navigation) {
           return closure_1_7(NavItem, obj, tab);
         })
     };
-    const YouScreenNavIconMeasurer = tmp4(14637).YouScreenNavIconMeasurer;
+    const YouScreenNavIconMeasurer = tmp4(14638).YouScreenNavIconMeasurer;
     items7[1] = closure_7(YouScreenNavIconMeasurer, obj11);
     items5[1] = closure_8(closure_5, obj9);
     items4[1] = closure_8(closure_5, obj7);
