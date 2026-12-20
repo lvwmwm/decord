@@ -36,7 +36,7 @@ let closure_12;
 let closure_14;
 let map1;
 let unpackModuleId;
-const f125545 = (arg0) => {
+const f125565 = (arg0) => {
   addPostConnectionCallback(arg0);
 };
 function onStageConnectionError() {
@@ -48,7 +48,7 @@ function onStageConnectionError() {
   open("STAGE_DISCOVERY_CONNECTION_ERROR_GENERIC", obj);
 }
 function waitForConnection() {
-  const promise = new Promise(f125545);
+  const promise = new Promise(f125565);
   return promise;
 }
 function waitForDataOrConnection() {
@@ -973,7 +973,7 @@ function receiveNotification_(data, isAppStartupNavigation) {
   const maybeAckNotificationCenter2 = function maybeAckNotificationCenter() {
     return obj(...arguments);
   };
-  const f141350 = () => {
+  const f141376 = () => {
     obj = router_utils;
     const obj2 = { navigationReplace: true, openChannel: true, isAppStartupNavigation };
     obj.transitionTo(gesture.CHANNEL(data.guild_id, data.channel_id), obj2);
@@ -1191,10 +1191,10 @@ function receiveNotification_(data, isAppStartupNavigation) {
         case "FORUM_THREAD_CREATED":
         {
           let self = this;
-          fn = f125545;
+          fn = f125565;
           let self2 = this;
           promise = new Promise(fn);
-          fn2 = f141350;
+          fn2 = f141376;
           promise.then(fn2);
           break;
         }
@@ -1365,10 +1365,10 @@ function receiveNotification_(data, isAppStartupNavigation) {
         case "FORUM_THREAD_CREATED":
         {
           let self = this;
-          fn = f125545;
+          fn = f125565;
           let self2 = this;
           promise = new Promise(fn);
-          fn2 = f141350;
+          fn2 = f141376;
           promise.then(fn2);
           break;
         }
@@ -1539,10 +1539,10 @@ function receiveNotification_(data, isAppStartupNavigation) {
         case "FORUM_THREAD_CREATED":
         {
           let self = this;
-          fn = f125545;
+          fn = f125565;
           let self2 = this;
           promise = new Promise(fn);
-          fn2 = f141350;
+          fn2 = f141376;
           promise.then(fn2);
           break;
         }
@@ -1713,10 +1713,10 @@ function receiveNotification_(data, isAppStartupNavigation) {
         case "FORUM_THREAD_CREATED":
         {
           let self = this;
-          fn = f125545;
+          fn = f125565;
           let self2 = this;
           promise = new Promise(fn);
-          fn2 = f141350;
+          fn2 = f141376;
           promise.then(fn2);
           break;
         }
@@ -1887,10 +1887,10 @@ function receiveNotification_(data, isAppStartupNavigation) {
         case "FORUM_THREAD_CREATED":
         {
           let self = this;
-          fn = f125545;
+          fn = f125565;
           let self2 = this;
           promise = new Promise(fn);
-          fn2 = f141350;
+          fn2 = f141376;
           promise.then(fn2);
           break;
         }
@@ -2061,10 +2061,10 @@ function receiveNotification_(data, isAppStartupNavigation) {
         case "FORUM_THREAD_CREATED":
         {
           let self = this;
-          fn = f125545;
+          fn = f125565;
           let self2 = this;
           promise = new Promise(fn);
-          fn2 = f141350;
+          fn2 = f141376;
           promise.then(fn2);
           break;
         }
@@ -2235,10 +2235,10 @@ function receiveNotification_(data, isAppStartupNavigation) {
         case "FORUM_THREAD_CREATED":
         {
           let self = this;
-          fn = f125545;
+          fn = f125565;
           let self2 = this;
           promise = new Promise(fn);
-          fn2 = f141350;
+          fn2 = f141376;
           promise.then(fn2);
           break;
         }
@@ -2409,10 +2409,10 @@ function receiveNotification_(data, isAppStartupNavigation) {
         case "FORUM_THREAD_CREATED":
         {
           let self = this;
-          fn = f125545;
+          fn = f125565;
           let self2 = this;
           promise = new Promise(fn);
-          fn2 = f141350;
+          fn2 = f141376;
           promise.then(fn2);
           break;
         }
@@ -2583,10 +2583,10 @@ function receiveNotification_(data, isAppStartupNavigation) {
         case "FORUM_THREAD_CREATED":
         {
           let self = this;
-          fn = f125545;
+          fn = f125565;
           let self2 = this;
           promise = new Promise(fn);
-          fn2 = f141350;
+          fn2 = f141376;
           promise.then(fn2);
           break;
         }
@@ -2757,10 +2757,10 @@ function receiveNotification_(data, isAppStartupNavigation) {
         case "FORUM_THREAD_CREATED":
         {
           let self = this;
-          fn = f125545;
+          fn = f125565;
           let self2 = this;
           promise = new Promise(fn);
-          fn2 = f141350;
+          fn2 = f141376;
           promise.then(fn2);
           break;
         }

@@ -126,15 +126,29 @@ export function ConjureUserAvatar(size) {
     const obj2 = { onPress: callback, onLongPress: callback, accessibilityRole: "button", accessibilityLabel: intl.string(messageAuthorUser(1114).t.iXAna6), children: closure_5(messageAuthorUser(1189).Avatar, obj3) };
     const PressableOpacity = tmp3(6933).PressableOpacity;
     intl = tmp3(1114).intl;
-    obj3 = { size: NORMAL, user: messageAuthorUser, guildId: "apply" };
+    obj3 = { size: NORMAL, user: messageAuthorUser, guildId: "t" };
     tmp7 = closure_5(PressableOpacity, obj2);
   }
   return tmp7;
 }
 export function ConjureAvatar() {
-  let tmp;
-  const obj = { source: AssetRegistryDefault, style: tmp.agentAvatar };
-  tmp = closure_7();
-  const tmp2 = FastImageDefault;
-  return hasOwnProperty(tmp2, obj);
+  let items;
+  let obj = arg0;
+  if (arg0 === undefined) {
+    obj = {};
+  }
+  let MESSAGE_AVATAR_SIZE = obj.size;
+  if (MESSAGE_AVATAR_SIZE === undefined) {
+    MESSAGE_AVATAR_SIZE = ConjureNativeStatusLine.MESSAGE_AVATAR_SIZE;
+  }
+  let tmp5;
+  const tmp3 = closure_7();
+  if (MESSAGE_AVATAR_SIZE !== ConjureNativeStatusLine.MESSAGE_AVATAR_SIZE) {
+    size = { width: MESSAGE_AVATAR_SIZE, height: MESSAGE_AVATAR_SIZE, borderRadius: MESSAGE_AVATAR_SIZE / 2 };
+    tmp5 = size;
+  }
+  const obj2 = { source: AssetRegistryDefault, style: items };
+  items = [tmp3.agentAvatar, tmp5];
+  const tmp6 = FastImageDefault;
+  return hasOwnProperty(tmp6, obj2);
 }

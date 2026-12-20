@@ -129,7 +129,7 @@ export function convertRouteToNavigation(pathname) {
                 }
                 const tmp21 = null != channelId && true !== navigationReplace;
                 if (tmp21) {
-                  const obj10 = { channelId, guildId, messageId, subRouteId: tmp17, conjureListFromChannels: tmp23, replaceChannelAndFixRoot: "assign" };
+                  const obj10 = { channelId, guildId, messageId, subRouteId: tmp17, conjureListFromChannels: tmp23, replaceChannelAndFixRoot: "round" };
                   tmp23 = channelId === tmp16.CONJURE_PROJECT;
                   const navigateToChannel = NavigationRouteUtils.navigateToChannel;
                   NavigationRouteUtils;

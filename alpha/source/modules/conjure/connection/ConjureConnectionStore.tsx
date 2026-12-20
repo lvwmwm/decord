@@ -66,8 +66,9 @@ function appendLocalUserMessage(projectId, nonce) {
   let content;
   let date;
   let id1;
+  let inReplyTo;
   nonce = nonce.nonce;
-  ({ content, attachments } = nonce);
+  ({ content, inReplyTo, attachments } = nonce);
   set = map2.set;
   const currentUser = UserStore.getCurrentUser();
   let id;
@@ -78,7 +79,7 @@ function appendLocalUserMessage(projectId, nonce) {
   const result = set(nonce, id);
   const tmp5 = DispatcherDefault;
   const dispatch = tmp5.dispatch;
-  obj2 = { type: "CONJURE_CHAT_MESSAGE_APPEND", projectId, content, id: "optimistic:" + nonce, userId: id1, timestamp: date.toISOString(), attachments };
+  obj2 = { type: "CONJURE_CHAT_MESSAGE_APPEND", projectId, content, id: "optimistic:" + nonce, userId: id1, timestamp: date.toISOString(), inReplyTo, attachments };
   const currentUser1 = obj.getCurrentUser();
   id1 = undefined;
   if (currentUser1 != null) {
@@ -92,8 +93,9 @@ function appendFailedUserMessage(projectId, nonce, message) {
   let content;
   let date;
   let id1;
+  let inReplyTo;
   nonce = nonce.nonce;
-  ({ content, attachments } = nonce);
+  ({ content, inReplyTo, attachments } = nonce);
   set = map2.set;
   const currentUser = UserStore.getCurrentUser();
   let id;
@@ -104,7 +106,7 @@ function appendFailedUserMessage(projectId, nonce, message) {
   const result = set(nonce, id);
   const tmp6 = DispatcherDefault;
   const dispatch = tmp6.dispatch;
-  obj2 = { type: "CONJURE_CHAT_MESSAGE_APPEND", projectId, content, id: "optimistic:" + nonce, userId: id1, timestamp: date.toISOString(), attachments };
+  obj2 = { type: "CONJURE_CHAT_MESSAGE_APPEND", projectId, content, id: "optimistic:" + nonce, userId: id1, timestamp: date.toISOString(), inReplyTo, attachments };
   const currentUser1 = obj.getCurrentUser();
   id1 = undefined;
   if (currentUser1 != null) {
@@ -144,8 +146,8 @@ function handleEvent(projectId, pendingEvents, type) {
         if (attachments != null) {
           mapped = attachments.map((id) => id.id);
         }
-        obj = { remix: null, copy: null, queueBehindTurn: null, clarificationAnswers: null, linkEmbeds: null };
-        ({ remix: obj.remix, copy: obj.copy, queueBehindTurn: obj.queueBehindTurn, clarificationAnswers: obj.clarificationAnswers, linkEmbeds: obj.linkEmbeds } = nextResult);
+        obj = { remix: null, copy: null, queueBehindTurn: null, clarificationAnswers: null, linkEmbeds: null, inReplyTo: null };
+        ({ remix: obj.remix, copy: obj.copy, queueBehindTurn: obj.queueBehindTurn, clarificationAnswers: obj.clarificationAnswers, linkEmbeds: obj.linkEmbeds, inReplyTo: obj.inReplyTo } = nextResult);
         sendUserMessage(content, nonce, mapped, obj);
       } catch (tmp14) {
         const _Error = Error;
@@ -183,7 +185,7 @@ function handleEvent(projectId, pendingEvents, type) {
         obj2 = { optimisticId: "optimistic:" + content.nonce };
       }
       const merged = Object.assign(obj3);
-      ({ user_id: obj.userId, ts: obj.timestamp, attachments: obj.attachments } = content);
+      ({ user_id: obj.userId, ts: obj.timestamp, in_reply_to: obj.inReplyTo, attachments: obj.attachments } = content);
       tmp10(obj);
     }
     obj3 = {};
@@ -861,7 +863,7 @@ const map2 = new Map();
 obj = {};
 let merged = Object.assign(conjureActiveUsersConnection.activeUsersFrameHandlers);
 let merged1 = Object.assign(conjureBrowserSessionsConnection.browserSessionsFrameHandlers);
-const merged2 = Object.assign(conjureChatConnection.chatFrameHandlers);
+let merged2 = Object.assign(conjureChatConnection.chatFrameHandlers);
 const merged3 = Object.assign(conjureDebugConnection.debugFrameHandlers);
 const merged4 = Object.assign(ConjureHostApproval.hostAccessFrameHandlers);
 const merged5 = Object.assign(conjureLiveReloadConnection.liveReloadFrameHandlers);
@@ -1042,18 +1044,20 @@ export function sendUserMessage(projectId, trimmed, arg2) {
   let clarificationAnswers;
   let content;
   let copy;
+  let inReplyTo;
   let nonce;
   let nonce1;
   let nonce2;
   let obj5;
   let obj7;
+  let obj9;
   let queueBehindTurn;
   let remix;
   obj = arg3;
   if (arg3 === undefined) {
     obj = {};
   }
-  ({ copy, clarificationAnswers, nonce, remix, queueBehindTurn } = obj);
+  ({ copy, clarificationAnswers, inReplyTo, nonce, remix, queueBehindTurn } = obj);
   trimmed = trimmed.trim();
   let tmp2;
   if (null != arg2) {
@@ -1090,6 +1094,13 @@ export function sendUserMessage(projectId, trimmed, arg2) {
     obj7 = {};
   }
   const merged1 = Object.assign(obj7);
+  if (null != inReplyTo) {
+    obj9 = { inReplyTo };
+    const obj8 = { inReplyTo };
+  } else {
+    obj9 = {};
+  }
+  const merged2 = Object.assign(obj9);
   const value = map.get(projectId);
   if (null != value) {
     const pendingSends = value.pendingSends;
@@ -1112,16 +1123,16 @@ export function sendUserMessage(projectId, trimmed, arg2) {
       if (attachments != null) {
         mapped = attachments.map((id) => id.id);
       }
-      const obj8 = { remix: null, copy: null, queueBehindTurn: null, clarificationAnswers: null, linkEmbeds: null };
-      ({ remix: obj9.remix, copy: obj9.copy, queueBehindTurn: obj9.queueBehindTurn, clarificationAnswers: obj9.clarificationAnswers, linkEmbeds: obj9.linkEmbeds } = obj3);
-      sendUserMessage(content, nonce2, mapped, obj8);
+      const obj10 = { remix: null, copy: null, queueBehindTurn: null, clarificationAnswers: null, linkEmbeds: null, inReplyTo: null };
+      ({ remix: obj11.remix, copy: obj11.copy, queueBehindTurn: obj11.queueBehindTurn, clarificationAnswers: obj11.clarificationAnswers, linkEmbeds: obj11.linkEmbeds, inReplyTo: obj11.inReplyTo } = obj3);
+      sendUserMessage(content, nonce2, mapped, obj10);
       return true;
     }
-  } catch (tmp22) {
+  } catch (tmp23) {
     const _Error2 = Error;
     let str3 = "send failed";
-    if (tmp22 instanceof Error) {
-      str3 = tmp22.message;
+    if (tmp23 instanceof Error) {
+      str3 = tmp23.message;
     }
     if (null == nonce) {
       const tmp3Result2 = conjureChatConnection;
@@ -1130,7 +1141,7 @@ export function sendUserMessage(projectId, trimmed, arg2) {
     return false;
   }
 }
-export function showUserMessage(projectId, str, arg2) {
+export function showUserMessage(projectId, str, arg2, inReplyTo) {
   let date;
   let id1;
   obj = createNonce;
@@ -1152,7 +1163,7 @@ export function showUserMessage(projectId, str, arg2) {
   const result = set(nonce, id);
   const tmp9 = DispatcherDefault;
   const dispatch = tmp9.dispatch;
-  const obj3 = { type: "CONJURE_CHAT_MESSAGE_APPEND", projectId, content: trimmed, id: "optimistic:" + nonce, userId: id1, timestamp: date.toISOString(), attachments: tmp4 };
+  const obj3 = { type: "CONJURE_CHAT_MESSAGE_APPEND", projectId, content: trimmed, id: "optimistic:" + nonce, userId: id1, timestamp: date.toISOString(), inReplyTo, attachments: tmp4 };
   const currentUser1 = obj2.getCurrentUser();
   id1 = undefined;
   if (currentUser1 != null) {

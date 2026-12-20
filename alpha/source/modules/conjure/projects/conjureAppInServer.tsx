@@ -21,7 +21,7 @@ import size from "module_2" /* 2 */;
 const GuildChannelStore = GuildChannelStore2;
 let c3, c5;
 
-const f95199 = (channel) => channel.channel;
+const f95206 = (channel) => channel.channel;
 function conjureProductionBotUserId(project) {
   const application = ApplicationStore.getApplication(project.application_id);
   let id;
@@ -168,7 +168,7 @@ let obj = function _fetchConjureAppInGuild() {
   return obj(...arguments);
 };
 function canEditConjureProjectRole(project, guild) {
-  const f143282 = (tags) => {
+  const f143308 = (tags) => {
     tags = tags.tags;
     let bot_id;
     if (tags != null) {
@@ -194,7 +194,7 @@ function canEditConjureProjectRole(project, guild) {
       }
       let found;
       if (null != id) {
-        found = sortedRoles.find(f143282);
+        found = sortedRoles.find(f143308);
       }
       if (found == null) {
         const preview_application_id = project.preview_application_id;
@@ -216,7 +216,7 @@ function canEditConjureProjectRole(project, guild) {
         id1 = tmp8;
         let found1;
         if (null != tmp8) {
-          found1 = sortedRoles.find(f143282);
+          found1 = sortedRoles.find(f143308);
         }
         found = found1;
       }
@@ -301,7 +301,7 @@ export function conjureAllowableBotPermissions(project, guild, integrationStatus
 export function findConjureAppChannels(id, application_id) {
   let closure_0 = application_id;
   const arr = GuildChannelStore.getChannels(id)[closure_7];
-  const mapped = arr.map(f95199);
+  const mapped = arr.map(f95206);
   return mapped.filter((item) => {
     obj = ConjureUtils;
     return obj.conjureChannelAppId(item) === application_id;
@@ -339,7 +339,7 @@ export function readConjureAppServerPresence(project) {
         if (true !== tmp6) {
           const application_id = project.application_id;
           const arr2 = GuildChannelStore.getChannels(project.guild_id)[closure_7];
-          const mapped = arr2.map(f95199);
+          const mapped = arr2.map(f95206);
           str2 = "in_server";
           if (mapped.filter((item) => {
             obj = ConjureUtils;

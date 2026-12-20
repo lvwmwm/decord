@@ -114,7 +114,7 @@ export default function LongPressMessageActionSheet(analyticsLocation) {
   let tmp13;
   let tmp14;
   let user;
-  const f105029 = () => {
+  const f105036 = () => {
     const items = [SavedMessagesStore.isMessageReminder(channel.id, message.id), SavedMessagesStore.isMessageBookmarked(channel.id, message.id)];
     return items;
   };
@@ -163,8 +163,8 @@ export default function LongPressMessageActionSheet(analyticsLocation) {
   const guild = GuildStore.getGuild(channel.guild_id);
   let obj5 = require("get initialized");
   const items2 = [closure_8];
-  [tmp13, tmp14] = channel(obj5.useStateFromStoresArray(items2, f105029), 2);
-  const tmp12 = channel(obj5.useStateFromStoresArray(items2, f105029), 2);
+  [tmp13, tmp14] = channel(obj5.useStateFromStoresArray(items2, f105036), 2);
+  const tmp12 = channel(obj5.useStateFromStoresArray(items2, f105036), 2);
   const obj6 = require("ThreadHooks");
   const isNonModInLockedThread = obj6.useIsNonModInLockedThread(channel);
   let id1;

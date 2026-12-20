@@ -41,7 +41,7 @@ function MeasuredParagraph(leadingContent) {
   const tmp7 = closure_8();
   const tmp8 = fontScale(first);
   const memo = variant.useMemo(() => {
-    const f132825 = (node, index) => {
+    const f132845 = (node, index) => {
       let tmp15;
       let tmp16;
       const items = [node.node, ];
@@ -84,8 +84,8 @@ function MeasuredParagraph(leadingContent) {
       items[1] = tmp4;
       return items;
     };
-    let obj = { variant, maxFontSizeMultiplier, widths: new Map(mentions.map(f132825)) };
-    new Map(mentions.map(f132825));
+    let obj = { variant, maxFontSizeMultiplier, widths: new Map(mentions.map(f132845)) };
+    new Map(mentions.map(f132845));
     return obj;
   }, items);
   let tmp10 = closure_6;

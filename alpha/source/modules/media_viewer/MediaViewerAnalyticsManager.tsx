@@ -22,8 +22,8 @@ let obj2 = {
   channelId: "AnalyticEvents",
   channelType: "AnalyticEvents",
   numMediaItems: "t",
-  hasMediaOptions: "clearTimeout",
-  source: false,
+  hasMediaOptions: "code",
+  source: null,
   incrementableActions: fromEntries(values.map((item) => {
     const items = [item, 0];
     return items;

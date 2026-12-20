@@ -1,10 +1,10 @@
-// Module ID: 19694
-// Function ID: 19695
+// Module ID: 19693
+// Function ID: 19694
 // Name: conjureComposerPills
 // Dependencies: [32, 17, 1391, 11023, 11027, 5499, 19459, 1114, 4434, 12762, 2]
 // Exports: conjureFilePillIcon, conjurePillNodes, conjurePillText, conjureUserPillLabel, decodeConjurePills, encodeConjurePills
 
-// Module 19694 (conjureComposerPills)
+// Module 19693 (conjureComposerPills)
 import react_native from "react-native" /* 17 */;
 import intl2 from "intl" /* 1114 */;
 import _modDef4434 from "module_4434" /* 4434 */;

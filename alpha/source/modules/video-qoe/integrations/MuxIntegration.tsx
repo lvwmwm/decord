@@ -39,7 +39,7 @@ class MuxIntegration {
     return obj;
   }
   static getAppVersion() {
-    return "36020900000000";
+    return "36021000000000";
   }
   static getBuildChannel() {
     try {

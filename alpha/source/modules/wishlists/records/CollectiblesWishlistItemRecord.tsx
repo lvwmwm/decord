@@ -94,18 +94,18 @@ class CollectiblesWishlistItemRecord extends BaseWishlistItemRecord {
     } else {
       const self = this;
       const obj = { sku_id: id.id, sku_product_line: SKUProductLines.COLLECTIBLES, sku_name: id.name, sku: id, skipValidation: true };
-      const tmp7 = new CollectiblesWishlistItemRecord(obj);
+      const tmp5 = new CollectiblesWishlistItemRecord(obj);
       let item;
       if ("single" === tmp.type) {
         item = tmp.item;
       }
-      tmp7.collectiblesItem = item;
+      tmp5.collectiblesItem = item;
       let items;
       if ("bundle" === tmp.type) {
         items = tmp.items;
       }
-      tmp7.bundleItems = items;
-      return tmp7;
+      tmp5.bundleItems = items;
+      return tmp5;
     }
   }
 }

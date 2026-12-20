@@ -74,7 +74,7 @@ function UserIcon() {
   const obj3 = { style: tmp.avatarInnerBorder };
   const stateFromStores = obj.useStateFromStores(items, () => currentUser.getCurrentUser());
   items1 = [map1(View, obj3), ];
-  const obj4 = { size: native.AvatarSizes.NORMAL, user: stateFromStores, guildId: "apply" };
+  const obj4 = { size: native.AvatarSizes.NORMAL, user: stateFromStores, guildId: "t" };
   const Avatar = native.Avatar;
   items1[1] = map1(Avatar, obj4);
   return gesture(View, obj2);

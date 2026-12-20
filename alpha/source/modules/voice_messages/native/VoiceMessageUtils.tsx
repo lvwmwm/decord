@@ -36,7 +36,7 @@ let metroImportAll;
 let metroImportDefault;
 let metroRequire;
 let unpackModuleId;
-const f107111 = (item) => Math.min(item, closure_1_13);
+const f107118 = (item) => Math.min(item, closure_1_13);
 let obj = function _startAudioRecording() {
   let constants;
   obj = _asyncToGenerator(async (arg0, value) => {
@@ -160,7 +160,7 @@ function stopAndGetAudioRecording() {
   if (mapped.length > closure_16) {
     arr3 = downsampleWaveformDefault(mapped, tmp5);
   }
-  const mapped1 = arr3.map(f107111);
+  const mapped1 = arr3.map(f107118);
   const fromByteArray = byteLengthDefault.fromByteArray;
   byteLengthDefault;
   const uint8Array = new Uint8Array(mapped1);
@@ -329,7 +329,7 @@ export function generateBase64EncodedWaveform(arg0) {
   if (arg0.length > authStore3) {
     arr = downsampleWaveformDefault(arg0, tmp);
   }
-  const mapped = arr.map(f107111);
+  const mapped = arr.map(f107118);
   const fromByteArray = byteLengthDefault.fromByteArray;
   byteLengthDefault;
   const uint8Array = new Uint8Array(mapped);

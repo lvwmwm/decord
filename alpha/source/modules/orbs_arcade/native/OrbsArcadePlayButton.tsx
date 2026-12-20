@@ -109,7 +109,7 @@ export default function OrbsArcadePlayButton(game) {
   }
   if (null != tmp8) {
     const kind = tmp8.kind;
-    const obj4 = { grow: true, size: DEFAULT_BUTTON_SIZE, variant: "primary", text, loading: "nextRoundStarting" === tmp8.kind, disabled: true, onPress: "Array" };
+    const obj4 = { grow: true, size: DEFAULT_BUTTON_SIZE, variant: "primary", text, loading: "nextRoundStarting" === tmp8.kind, disabled: true, onPress: "t" };
     const Button = tmp6(tmp4[21]).Button;
     const tmp15 = jsx;
     if ("enrollmentClosed" === kind) {

@@ -61,19 +61,19 @@ let obj = {
     return str;
   },
   summary: function modelSummary(arr) {
-    const f145989 = (acc, item) => acc + f139460(item);
+    const f146015 = (acc, item) => acc + f139486(item);
     const mapped = arr.map(traceModelUsage);
-    const f139455 = (calls) => calls.calls;
-    const reduced = mapped.reduce(f145989, 0);
-    const f139456 = (input) => input.input;
-    const f139457 = (output) => output.output;
-    const reduced1 = mapped.reduce(f145989, 0);
-    const f139458 = (cacheRead) => cacheRead.cacheRead;
-    const reduced2 = mapped.reduce(f145989, 0);
-    const f139459 = (cacheWrite) => cacheWrite.cacheWrite;
-    const reduced3 = mapped.reduce(f145989, 0);
-    const f139460 = (costUsd) => costUsd.costUsd;
-    const reduced4 = mapped.reduce(f145989, 0);
+    const f139481 = (calls) => calls.calls;
+    const reduced = mapped.reduce(f146015, 0);
+    const f139482 = (input) => input.input;
+    const f139483 = (output) => output.output;
+    const reduced1 = mapped.reduce(f146015, 0);
+    const f139484 = (cacheRead) => cacheRead.cacheRead;
+    const reduced2 = mapped.reduce(f146015, 0);
+    const f139485 = (cacheWrite) => cacheWrite.cacheWrite;
+    const reduced3 = mapped.reduce(f146015, 0);
+    const f139486 = (costUsd) => costUsd.costUsd;
+    const reduced4 = mapped.reduce(f146015, 0);
     let joined = null;
     if (0 !== reduced) {
       const items = [, , , , , ];

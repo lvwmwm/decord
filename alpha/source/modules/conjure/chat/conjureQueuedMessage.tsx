@@ -15,7 +15,7 @@ import size from "module_2" /* 2 */;
 const require = globalThis.__r;
 let _require;
 
-const f120567 = (role) => "user" === role.role && "queued" === role.disposition;
+const f120577 = (role) => "user" === role.role && "queued" === role.disposition;
 const result = size.fileFinishedImporting("modules/conjure/chat/conjureQueuedMessage.tsx");
 
 export function queuedMessageActionHandler(projectId, message, stateFromStores) {
@@ -38,7 +38,7 @@ export function queuedUserMessages(arr) {
   if (arg1 === undefined) {
     items = [];
   }
-  const found = arr.filter(f120567);
+  const found = arr.filter(f120577);
   let tmp3 = found;
   if (0 !== items.length) {
     const items1 = [];
@@ -65,7 +65,7 @@ export function useConjureQueuedMessages(projectId) {
     if (stateFromStores1 === undefined) {
       items = [];
     }
-    const found = arr.filter(f120567);
+    const found = arr.filter(f120577);
     let tmp3 = found;
     if (0 !== items.length) {
       const items1 = [];
@@ -82,10 +82,10 @@ export function useConjureQueuedSteerable(projectId) {
   const obj = require("get initialized");
   return obj.useStateFromStores(items, () => !ConjureChatStore.isSaving(projectId), items1);
 }
-export function queuedPreview(conjureQueuedMessages) {
-  if (null != conjureQueuedMessages[conjureQueuedMessages.length - 1]) {
+export function queuedPreview(arg0) {
+  if (null != arg0[arg0.length - 1]) {
     let content;
-    if ("" !== conjureQueuedMessages[conjureQueuedMessages.length - 1].content) {
+    if ("" !== arg0[arg0.length - 1].content) {
       content = tmp.content;
     } else {
       const intl = intl2.intl;

@@ -187,7 +187,7 @@ function UserResult(user) {
   const items5 = [, , ];
   tmp2Result6 = renderChannelWrapperDefault;
   items5[0] = closure_13(UnreadBadgeDefault, obj6);
-  let obj7 = { user, guildId: "Date", isMobileOnline, isVROnline, status: tmp19, streaming: tmp2(8976)(activities), style: tmp4.icon.margin, size: tmp4.icon.avatarSize, animate: tmp21, typing: flag2, autoStatusCutout: null };
+  let obj7 = { user, guildId: "Date", isMobileOnline, isVROnline, status: tmp19, streaming: tmp2(8976)(activities), style: tmp4.icon.margin, size: tmp4.icon.avatarSize, animate: tmp21, typing: flag2, autoStatusCutout: "None Yearly" };
   const Avatar = tmp6(1189).Avatar;
   tmp19 = null;
   tmp17 = closure_14;

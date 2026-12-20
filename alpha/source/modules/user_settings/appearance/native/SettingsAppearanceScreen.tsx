@@ -68,7 +68,7 @@ const memoResult = react.memo(function SettingsAppearanceScreen() {
     if (obj.isAndroid()) {
       if (closure_0.persistedFontScale === closure_0.fontScale) {
         if (closure_0.persistedIsClassicChatFontScaleEnabled === closure_0.isClassicChatFontScaleEnabled) {
-          nativeStackNavigation.setOptions({ headerRight: "isArray" });
+          nativeStackNavigation.setOptions({ headerRight: "fileFinishedImporting" });
         }
       }
       const setOptions = nativeStackNavigation.setOptions;

@@ -397,7 +397,7 @@ class GatewaySocket extends GatewaySocketOpCodes {
         };
         ({ compressionHandler: compressionHandler2, _handleClose } = self);
         let closure_1 = _handleClose.bind(self);
-        const f112049 = (byteLength, compressed_byte_size) => {
+        const f112056 = (byteLength, compressed_byte_size) => {
           let compressionHandler;
           let d;
           let num3;
@@ -472,7 +472,7 @@ class GatewaySocket extends GatewaySocketOpCodes {
         let closure_3 = 0;
         compressionHandler2.dataReady((arg0) => {
           try {
-            f112049(arg0, closure_3);
+            f112056(arg0, closure_3);
             closure_3 = 0;
           } catch (tmp5) {
             closure_3 = 0;

@@ -13,7 +13,7 @@ import LANGCHAIN_INTEGRATION_NAME from "LANGCHAIN_INTEGRATION_NAME" /* 844 */;
 
 let generationInfo, text;
 
-const f83057 = (_getType) => {
+const f83064 = (_getType) => {
   let content;
   let tmp30;
   _getType = _getType._getType;
@@ -343,7 +343,7 @@ export function extractChatModelRequestAttributes(id, arr, arg2, invocationParam
     if (Array.isArray(arr)) {
       if (arr.length > 0) {
         const flatResult = arr.flat();
-        const mapped = flatResult.map(f83057);
+        const mapped = flatResult.map(f83064);
         let obj2 = extractSystemInstructions;
         const result = obj2.extractSystemInstructions(mapped);
         ({ systemInstructions, filteredMessages } = result);
@@ -748,5 +748,5 @@ export function getInvocationParams(invocation_params) {
   }
 }
 export function normalizeLangChainMessages(items) {
-  return items.map(f83057);
+  return items.map(f83064);
 }

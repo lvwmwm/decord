@@ -60,7 +60,7 @@ function EditableShareAttachmentTile(attachment) {
   items2[2] = onUpdate;
   const callback = appEntryKey.useCallback((uri) => {
     let name;
-    size = { uri: uri.uri, name, mimeType: null, width: null, height: null, originalSize: "assign" };
+    size = { uri: uri.uri, name, mimeType: null, width: null, height: null, originalSize: "round" };
     name = uri.filename;
     const id = attachment.id;
     const tmp = onUpdate;

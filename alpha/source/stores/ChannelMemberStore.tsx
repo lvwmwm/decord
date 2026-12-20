@@ -219,7 +219,7 @@ class MemberList {
             if (null != guild) {
               role = GuildRoleStore.getRole(guild.id, id);
             }
-            obj2 = { type: obj.GROUP, key: id, id, title: str, count, index: "assign" };
+            obj2 = { type: obj.GROUP, key: id, id, title: str, count, index: "round" };
             str = "";
             if (null != role) {
               str = role.name;
@@ -304,7 +304,7 @@ class MemberList {
             if (null != guild) {
               role = GuildRoleStore.getRole(guild.id, id);
             }
-            obj2 = { type: obj.GROUP, key: id, id, title: str, count, index: "assign" };
+            obj2 = { type: obj.GROUP, key: id, id, title: str, count, index: "round" };
             str = "";
             if (null != role) {
               str = role.name;

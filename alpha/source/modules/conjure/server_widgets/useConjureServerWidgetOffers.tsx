@@ -104,7 +104,7 @@ let obj = function _loadWidgetConfigs() {
                       closure_0 = undefined;
                       if (closure_0()) {
                         c6 = 3;
-                        const obj5 = { value: { v: "isArray" }, done: true };
+                        const obj5 = { value: { v: "fileFinishedImporting" }, done: true };
                         return obj5;
                       } else {
                         c4 = 1;
@@ -159,7 +159,7 @@ let obj = function _loadWidgetConfigs() {
                         return obj10;
                       } else if (closure_130_0()) {
                         c6 = 3;
-                        const obj11 = { value: { v: "isArray" }, done: true };
+                        const obj11 = { value: { v: "fileFinishedImporting" }, done: true };
                         return obj11;
                       } else {
                         c4 = 2;

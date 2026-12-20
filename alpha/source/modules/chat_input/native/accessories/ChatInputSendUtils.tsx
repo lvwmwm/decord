@@ -431,7 +431,7 @@ export function chatInputHandleSendText(text) {
               body: checkResult.body,
               confirmText: intl2.string(intl4.t.KJnHq3),
               onConfirm() {
-                          obj = { text: require, parsedMessage, tts: "apply", source: "is", params };
+                          obj = { text: require, parsedMessage, tts: "backgroundColor", source: null, params };
                           chatInputSendMessage(obj);
                         },
               cancelText: intl3.string(intl4.t.fsBWmS)
@@ -454,7 +454,7 @@ export function chatInputHandleSendText(text) {
               threadId: channel.id,
               attachments: uploads,
               sendMessage() {
-                          obj = { text: require, parsedMessage, tts: "apply", source: "<string:16777726>", params };
+                          obj = { text: require, parsedMessage, tts: "backgroundColor", source: "window", params };
                           chatInputSendMessage(obj);
                         }
             };
@@ -462,7 +462,7 @@ export function chatInputHandleSendText(text) {
             obj5.openLazy(tmp20(2127)(12766, tmp21.paths), "add-media-to-original-forum-post", obj4);
           }
         }
-        const obj6 = { text, parsedMessage: tmp2, tts: "apply", source: "<string:16777550>", params };
+        const obj6 = { text, parsedMessage: tmp2, tts: "backgroundColor", source: "NumberFormat", params };
         chatInputSendMessage(obj6);
       }
     }

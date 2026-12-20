@@ -1,10 +1,10 @@
-// Module ID: 19692
-// Function ID: 19693
+// Module ID: 19691
+// Function ID: 19692
 // Name: ConjureCopyBar
 // Dependencies: [19, 17, 21, 5299, 575, 12701, 1114, 8170, 10999, 5827, 5841, 8173, 7008, 2]
 // Exports: default
 
-// Module 19692 (ConjureCopyBar)
+// Module 19691 (ConjureCopyBar)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;

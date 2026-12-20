@@ -612,7 +612,7 @@ function ShareScreenContent(appEntryKey) {
         const PressableOpacity = Pressables.PressableOpacity;
         intl = intl6.intl;
         const merged = Object.assign(arg0);
-        obj2 = { user: stateFromStores, size: native.AvatarSizes.XSMALL, guildId: "apply" };
+        obj2 = { user: stateFromStores, size: native.AvatarSizes.XSMALL, guildId: "t" };
         Avatar = native.Avatar;
         return closure_19(PressableOpacity, obj);
       };

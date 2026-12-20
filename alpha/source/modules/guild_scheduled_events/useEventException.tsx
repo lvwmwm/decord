@@ -11,7 +11,7 @@ import size from "module_2" /* 2 */;
 const require = globalThis.__r;
 let _require;
 
-const f98002 = (event_exception_id) => event_exception_id.event_exception_id === constants;
+const f98009 = (event_exception_id) => event_exception_id.event_exception_id === constants;
 const result = size.fileFinishedImporting("modules/guild_scheduled_events/useEventException.tsx");
 
 export default function useEventException(arg0, arg1) {
@@ -33,7 +33,7 @@ export default function useEventException(arg0, arg1) {
   _require = arg0;
   let found;
   if (stateFromStoresArray != null) {
-    found = stateFromStoresArray.find(f98002);
+    found = stateFromStoresArray.find(f98009);
   }
   return found;
 };
@@ -50,7 +50,7 @@ export function getEventException(recurrenceId, eventId) {
   let closure_0 = recurrenceId;
   let found;
   if (prop != null) {
-    found = prop.find(f98002);
+    found = prop.find(f98009);
   }
   return found;
 }

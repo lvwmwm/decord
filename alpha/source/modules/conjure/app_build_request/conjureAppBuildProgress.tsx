@@ -15,7 +15,7 @@ import size from "module_2" /* 2 */;
 
 let c10, c2, c9, set2;
 
-const f120652 = (name) => name.name;
+const f120662 = (name) => name.name;
 function notify() {
   for (const item10005 of set) {
     let item10005Result = item10005();
@@ -434,7 +434,7 @@ export function getConjureAppBuildProgress(arg0) {
   const value = map.get(arg0);
   let tmp2 = null;
   if (null != value) {
-    obj = { phase: null, targetNames: targets.map(f120652) };
+    obj = { phase: null, targetNames: targets.map(f120662) };
     ({ phase: obj.phase, targets } = value);
     tmp2 = obj;
   }
@@ -470,7 +470,7 @@ export function useConjureAppBuildProgress(projectId) {
     const value = map.get(projectId);
     let tmp2 = null;
     if (null != value) {
-      obj = { phase: null, targetNames: targets.map(f120652) };
+      obj = { phase: null, targetNames: targets.map(f120662) };
       ({ phase: obj.phase, targets } = value);
       tmp2 = obj;
     }
@@ -485,7 +485,7 @@ export function useConjureAppBuildProgress(projectId) {
       let tmp3 = null;
       const tmp = closure_1_1;
       if (null != value) {
-        obj = { phase: null, targetNames: targets.map(f120652) };
+        obj = { phase: null, targetNames: targets.map(f120662) };
         ({ phase: obj.phase, targets } = value);
         tmp3 = obj;
       }
@@ -495,7 +495,7 @@ export function useConjureAppBuildProgress(projectId) {
     let value = map.get(sync);
     let tmp3 = null;
     if (null != value) {
-      obj = { phase: null, targetNames: targets.map(f120652) };
+      obj = { phase: null, targetNames: targets.map(f120662) };
       ({ phase: obj.phase, targets } = value);
       tmp3 = obj;
     }

@@ -238,14 +238,14 @@ export default function PollAnswerInput(answer) {
     },
     submitBehavior: "submit",
     style: tmp.pollAnswerTextInput,
-    selectionColor: "clearTimeout",
-    textContentType: true,
+    selectionColor: "code",
+    textContentType: -1370422493,
     accessibilityLabel: intl2.formatToPlainString(answer(channelId[11]).t["3+V8G9"], obj6),
     accessibilityHint: formatToPlainStringResult,
     maxLength,
-    returnKeyType: true,
-    required: true,
-    autoCorrect: true,
+    returnKeyType: -1066270719,
+    required: 1811939328,
+    autoCorrect: 16777216,
     "aria-invalid": error
   };
   const FormInput = tmp9(tmp10[22]).FormInput;

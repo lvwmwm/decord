@@ -234,11 +234,11 @@ let closure_19 = react.memo(function PIPContentContainer(channel) {
   let constants;
   let tmp2;
   let tmp3;
-  const f122473 = () => constants.TOP_RIGHT;
+  const f122493 = () => constants.TOP_RIGHT;
   channel = channel.channel;
-  [tmp2, tmp3] = react.useState(f122473);
+  [tmp2, tmp3] = react.useState(f122493);
   const obj = { channel, preferredPosition: tmp2, onMove: tmp3, children: closure_15(closure_18, { channel }) };
-  _slicedToArray(react.useState(f122473), 2);
+  _slicedToArray(react.useState(f122493), 2);
   const tmp4 = PictureInPictureDefault;
   return closure_15(tmp4, obj);
 });

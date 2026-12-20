@@ -12,7 +12,7 @@ import size from "module_2" /* 2 */;
 
 let tmp;
 const EclairAnnouncementVariant = tmp(20183);
-const f122636 = () => {
+const f122656 = () => {
   const obj = EclairAnnouncementVariant;
   return obj.getEclairAnnouncementVariant(currentUser.getCurrentUser());
 };
@@ -21,7 +21,7 @@ const result = size.fileFinishedImporting("modules/premium/file_upload/useEclair
 export function useEclairAnnouncementEligible(MainViewTooltipActionSheets) {
   const items = [UserStore];
   const obj = get_initialized;
-  const stateFromStores = obj.useStateFromStores(items, f122636);
+  const stateFromStores = obj.useStateFromStores(items, f122656);
   const EclairExperiment = EclairExperiment2.EclairExperiment;
   let tmp4 = null;
   const obj2 = { location: MainViewTooltipActionSheets };
@@ -35,7 +35,7 @@ export function useEclairUpsellEligible(MainViewTooltipActionSheets) {
   let currentUser;
   let obj = get_initialized;
   const items = [UserStore];
-  const stateFromStores = obj.useStateFromStores(items, f122636);
+  const stateFromStores = obj.useStateFromStores(items, f122656);
   const EclairExperiment = EclairExperiment2.EclairExperiment;
   let tmp4 = null;
   const obj2 = { location: MainViewTooltipActionSheets };

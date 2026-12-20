@@ -14,7 +14,7 @@ import size from "module_2" /* 2 */;
 const require = globalThis.__r;
 let _require;
 
-const f103873 = () => {
+const f103880 = () => {
   const CallTransferExperiment = CallTransferExperiment2.CallTransferExperiment;
   let tmp5 = null;
   const obj = { location: CallTransferDock };
@@ -75,11 +75,11 @@ export function useDockedSessionId(channelId) {
   _require = channelId;
   items = [channelId];
   const obj = require("get initialized");
-  return obj.useStateFromStores(items, f103873, items);
+  return obj.useStateFromStores(items, f103880, items);
 }
 export function useIsHeldElsewhere(channelId) {
   _require = channelId;
   let obj = require("get initialized");
   items = [channelId];
-  return null != obj.useStateFromStores(items, f103873, items);
+  return null != obj.useStateFromStores(items, f103880, items);
 }

@@ -47,7 +47,7 @@ let closure_10 = { [State.State.UNDETERMINED]: undefined, [State.State.BEGAN]: "
 
 export default function createHandler(name) {
   let customNativeProps;
-  const f129604 = (current) => current && null === current.current;
+  const f129624 = (current) => current && null === current.current;
   name = name.name;
   let allowedProps = name.allowedProps;
   if (allowedProps === undefined) {
@@ -228,7 +228,7 @@ export default function createHandler(name) {
       const props = this.props;
       this.isMountedRef.current = true;
       if (Array.isArray(props.simultaneousHandlers)) {
-        someResult = simultaneousHandlers.some(f129604);
+        someResult = simultaneousHandlers.some(f129624);
       } else {
         someResult = simultaneousHandlers && null === simultaneousHandlers.current;
       }
@@ -237,7 +237,7 @@ export default function createHandler(name) {
         const waitFor = props.waitFor;
         const _Array = Array;
         if (Array.isArray(waitFor)) {
-          someResult1 = waitFor.some(f129604);
+          someResult1 = waitFor.some(f129624);
         } else {
           someResult1 = waitFor && null === waitFor.current;
         }
@@ -315,7 +315,7 @@ export default function createHandler(name) {
           const props = self.props;
           const _Array = Array;
           if (Array.isArray(props.simultaneousHandlers)) {
-            someResult = simultaneousHandlers.some(f129604);
+            someResult = simultaneousHandlers.some(f129624);
           } else {
             someResult = simultaneousHandlers && null === simultaneousHandlers.current;
           }
@@ -324,7 +324,7 @@ export default function createHandler(name) {
             const waitFor = props.waitFor;
             const _Array2 = Array;
             if (Array.isArray(waitFor)) {
-              someResult1 = waitFor.some(f129604);
+              someResult1 = waitFor.some(f129624);
             } else {
               someResult1 = waitFor && null === waitFor.current;
             }

@@ -26,10 +26,10 @@ let c13, c7, c8, closure_1, closure_2, closure_4, closure_6, constants, set, set
 let c10;
 let closure_12;
 let unpackModuleId;
-const f111488 = (type) => type.type === constants.STEAM && !type.revoked;
+const f111495 = (type) => type.type === constants.STEAM && !type.revoked;
 function getSteamConnection() {
   const accounts = ConnectedAccountsStore.getAccounts();
-  return accounts.find(f111488);
+  return accounts.find(f111495);
 }
 const AppState = react_native.AppState;
 ({ PlatformTypes: c10, RelationshipTypes: unpackModuleId, WebBrowserType: closure_12 } = Constants);
@@ -128,7 +128,7 @@ export default function useSteamContactSync(current) {
                           closure_130_3.add(userId);
                         } else {
                           c5 = 3;
-                          const obj9 = { value: { v: "isArray" }, done: true };
+                          const obj9 = { value: { v: "fileFinishedImporting" }, done: true };
                           return obj9;
                         }
                       } else if (c5 === 1) {
@@ -158,7 +158,7 @@ export default function useSteamContactSync(current) {
                       } else {
                         c3 = 0;
                         c5 = 3;
-                        obj = { value: { v: "isArray" }, done: true };
+                        obj = { value: { v: "fileFinishedImporting" }, done: true };
                         return obj;
                       }
                       yield "JSON";
@@ -184,7 +184,7 @@ export default function useSteamContactSync(current) {
                         });
                         return 0;
                       }
-                      return { v: "isArray" };
+                      return { v: "fileFinishedImporting" };
                     };
                     closure_2 = tmp89;
                     closure_1 = tmp89[Symbol.iterator]();
@@ -2083,7 +2083,7 @@ export default function useSteamContactSync(current) {
                       callback12();
                     } else {
                       const accounts = ConnectedAccountsStore.getAccounts();
-                      if (null != accounts.find(f111488)) {
+                      if (null != accounts.find(f111495)) {
                         callback21();
                       } else {
                         callback12();

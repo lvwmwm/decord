@@ -106,7 +106,7 @@ class ConjureWebSocket {
         const socket = self.socket;
         const send = socket.send;
         const _JSON = JSON;
-        const obj2 = { type: "user_message", content, nonce, attachment_ids, remix: tmp, copy: tmp2, queue_behind_turn: tmp3, clarification_answers: tmp4, link_embeds: tmp5, theme: str };
+        const obj2 = { type: "user_message", content, nonce, attachment_ids, remix: tmp, copy: tmp2, queue_behind_turn: tmp3, clarification_answers: tmp4, link_embeds: tmp5, in_reply_to: tmp6, theme: str };
         str = "light";
         const obj3 = shared;
         if (obj3.isThemeDark(ThemeStore.theme)) {

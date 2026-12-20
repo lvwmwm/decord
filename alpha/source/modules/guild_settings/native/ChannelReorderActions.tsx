@@ -11,7 +11,7 @@ import _modDef5044 from "module_5044" /* 5044 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
 import size from "module_2" /* 2 */;
 
-const f118285 = (action) => null != action.action;
+const f118292 = (action) => null != action.action;
 const result = size.fileFinishedImporting("modules/guild_settings/native/ChannelReorderActions.tsx");
 
 export function getReorderOptions(reorderActions) {
@@ -27,7 +27,7 @@ export function getReorderOptions(reorderActions) {
   const obj3 = { name: "movetocategory", label: intl3.string(_modDef5044.FINzph), action: reorderActions.moveToCategory };
   intl3 = intl6.intl;
   items[2] = obj3;
-  return items.filter(f118285);
+  return items.filter(f118292);
 }
 export function getReorderAccessibilityProps(reorderActions) {
   let intl;
@@ -43,7 +43,7 @@ export function getReorderAccessibilityProps(reorderActions) {
   const obj3 = { name: "movetocategory", label: intl3.string(_modDef5044.FINzph), action: reorderActions.moveToCategory };
   intl3 = intl6.intl;
   items[2] = obj3;
-  let found = items.filter(f118285);
+  let found = items.filter(f118292);
   const obj4 = {
     accessibilityActions: found.map((name) => ({ name: name.name, label: name.label })),
     accessibilityHint: joined,

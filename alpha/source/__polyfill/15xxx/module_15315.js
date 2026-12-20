@@ -99,7 +99,7 @@ function canonicalKey(obj, has) {
   }
 }
 function containsRef(contains) {
-  const f111067 = (item) => {
+  const f111074 = (item) => {
     let someResult1;
     let tmp;
     [tmp, obj] = item;
@@ -118,7 +118,7 @@ function containsRef(contains) {
           if (!someResult) {
             const _Object2 = Object;
             const entries = Object.entries(obj);
-            someResult = entries.some(f111067);
+            someResult = entries.some(f111074);
           }
         }
         tmp9 = someResult;
@@ -157,7 +157,7 @@ function containsRef(contains) {
       if (!someResult) {
         let _Object = Object;
         let entries = Object.entries(contains);
-        someResult = entries.some(f111067);
+        someResult = entries.some(f111074);
       }
     }
     tmp = someResult;

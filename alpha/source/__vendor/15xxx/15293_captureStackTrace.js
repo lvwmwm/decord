@@ -52,11 +52,11 @@ function mirrorProps(arg0, arg1) {
       let tmp = closure_0;
       if (iter.get) {
         closure_0 = iter;
-        const f144985 = () => closure_2_1[closure_0];
+        const f145011 = () => closure_2_1[closure_0];
         const _Object2 = Object;
         const obj2 = {
           get() {
-                const tmp = f144985();
+                const tmp = f145011();
                 Object.defineProperty(this, closure_0, { value: tmp, writable: true, enumerable: true, configurable: true });
                 return tmp;
               },
@@ -114,7 +114,7 @@ function mirrorShape(arg0, _zod, arg2, arg3) {
       const tmp = closure_0;
       if (iter.get) {
         closure_0 = iter;
-        const f135694 = () => {
+        const f135714 = () => {
           let tmp3Result = tmp2;
           if (closure_2_2) {
             tmp3Result = tmp3(tmp2, tmp);
@@ -124,7 +124,7 @@ function mirrorShape(arg0, _zod, arg2, arg3) {
         const _Object2 = Object;
         const obj2 = {
           get() {
-                const tmp = f144985();
+                const tmp = f145011();
                 Object.defineProperty(this, closure_0, { value: tmp, writable: true, enumerable: true, configurable: true });
                 return tmp;
               },

@@ -33,7 +33,7 @@ export default function ConnectButton(props) {
   let connectText;
   let stringResult;
   let tmp7;
-  const f123318 = () => _undefined(true);
+  const f123338 = () => _undefined(true);
   let channelId;
   dependencyMap = undefined;
   _slicedToArray = undefined;
@@ -55,9 +55,9 @@ export default function ConnectButton(props) {
       _slicedToArray = stringResult;
       const tmp2Result = channelId(19125);
       const items2 = [stringResult, tmp.connectText];
-      tmp2Result(channelId, react.useCallback(f123318, []));
+      tmp2Result(channelId, react.useCallback(f123338, []));
       channelId(20446);
-      return <tmp2Result2 onPress={tmp2Result(channelId, react.useCallback(f123318, []))} props={props} accessibilityLabel={stringResult} style={tmp.connectButton}>{react.useMemo(() => jsx(Text_Text.Text, { variant: "body-sm/semibold", color: "text-overlay-light", style: connectText.connectText, children }), items2)}</tmp2Result2>;
+      return <tmp2Result2 onPress={tmp2Result(channelId, react.useCallback(f123338, []))} props={props} accessibilityLabel={stringResult} style={tmp.connectButton}>{react.useMemo(() => jsx(Text_Text.Text, { variant: "body-sm/semibold", color: "text-overlay-light", style: connectText.connectText, children }), items2)}</tmp2Result2>;
     }
     const intl = tmp4(1114).intl;
     let isGuildStageVoiceResult;

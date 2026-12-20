@@ -62,7 +62,7 @@ export default function useWaterwheelsDiscoverAnalytics(arg0, arg1) {
   [tmp4, c2] = tmp3;
   let items = [navigation, first];
   const effect = react.useEffect(() => {
-    const f145728 = (initialized) => {
+    const f145754 = (initialized) => {
       let tmp = initialized;
       if (!initialized.initialized) {
         tmp = { visible, initialized: true };
@@ -77,7 +77,7 @@ export default function useWaterwheelsDiscoverAnalytics(arg0, arg1) {
       if (first != null) {
         obj.setVisible(tmp);
       }
-      update(f145728);
+      update(f145754);
     }
     let c0 = navigation.isFocused();
     navigation = "active" === closure_1_5.currentState;
@@ -89,7 +89,7 @@ export default function useWaterwheelsDiscoverAnalytics(arg0, arg1) {
       if (first != null) {
         obj.setVisible(tmp);
       }
-      update(f145728);
+      update(f145754);
     });
     let closure_4 = navigation.addListener("blur", () => {
       c0 = false;
@@ -97,7 +97,7 @@ export default function useWaterwheelsDiscoverAnalytics(arg0, arg1) {
       if (first != null) {
         obj.setVisible(false);
       }
-      update(f145728);
+      update(f145754);
     });
     let closure_5 = closure_1_5.addEventListener("change", (event) => {
       let tmp = "active" === event;
@@ -112,7 +112,7 @@ export default function useWaterwheelsDiscoverAnalytics(arg0, arg1) {
       if (first != null) {
         obj.setVisible(tmp2);
       }
-      update(f145728);
+      update(f145754);
     });
     let obj = closure_1_7;
     closure_1_7.addChangeListener(update);
@@ -126,7 +126,7 @@ export default function useWaterwheelsDiscoverAnalytics(arg0, arg1) {
     if (c0 != null) {
       obj2.setVisible(tmp2);
     }
-    update(f145728);
+    update(f145754);
     return () => {
       closure_3();
       closure_4();
@@ -194,7 +194,7 @@ export function useWaterwheelsDiscoverVisibility(arg0) {
   [first, dependencyMap] = react.useState({ visible: false, initialized: false });
   const items = [navigation, arg0];
   const effect = react.useEffect(() => {
-    const f145728 = (initialized) => {
+    const f145754 = (initialized) => {
       let tmp = initialized;
       if (!initialized.initialized) {
         tmp = { visible, initialized: true };
@@ -209,7 +209,7 @@ export function useWaterwheelsDiscoverVisibility(arg0) {
       if (first != null) {
         obj.setVisible(tmp);
       }
-      update(f145728);
+      update(f145754);
     }
     let c0 = navigation.isFocused();
     navigation = "active" === closure_1_5.currentState;
@@ -221,7 +221,7 @@ export function useWaterwheelsDiscoverVisibility(arg0) {
       if (first != null) {
         obj.setVisible(tmp);
       }
-      update(f145728);
+      update(f145754);
     });
     let closure_4 = navigation.addListener("blur", () => {
       c0 = false;
@@ -229,7 +229,7 @@ export function useWaterwheelsDiscoverVisibility(arg0) {
       if (first != null) {
         obj.setVisible(false);
       }
-      update(f145728);
+      update(f145754);
     });
     let closure_5 = closure_1_5.addEventListener("change", (event) => {
       let tmp = "active" === event;
@@ -244,7 +244,7 @@ export function useWaterwheelsDiscoverVisibility(arg0) {
       if (first != null) {
         obj.setVisible(tmp2);
       }
-      update(f145728);
+      update(f145754);
     });
     let obj = closure_1_7;
     closure_1_7.addChangeListener(update);
@@ -258,7 +258,7 @@ export function useWaterwheelsDiscoverVisibility(arg0) {
     if (c0 != null) {
       obj2.setVisible(tmp2);
     }
-    update(f145728);
+    update(f145754);
     return () => {
       closure_3();
       closure_4();

@@ -19,7 +19,7 @@ import size from "module_2" /* 2 */;
 let _undefined, dependencyMap, set, token;
 
 let obj2;
-const f121388 = (text) => text.text;
+const f121408 = (text) => text.text;
 function SearchFilterPrefixRow(text) {
   text = text.text;
   const require = text;
@@ -50,7 +50,7 @@ function SearchFilterPrefixRow(text) {
   return <TableRow icon={memo} onPress={callback} label={null} subLabel={memo1} />;
 }
 function getSuggestionsKey(arr) {
-  const mapped = arr.map(f121388);
+  const mapped = arr.map(f121408);
   return mapped.join(" ");
 }
 function AnimatedEnterExitContainer(state) {
@@ -222,10 +222,10 @@ const memoResult = react.memo(function SearchFilterSuggestions(searchContext) {
               }
             });
             closure_7((arr) => {
-              const mapped = arr.map(f121388);
+              const mapped = arr.map(f121408);
               let tmp2 = closure_1;
               const joined = mapped.join(" ");
-              const mapped1 = closure_1.map(f121388);
+              const mapped1 = closure_1.map(f121408);
               if (joined === mapped1.join(" ")) {
                 tmp2 = arr;
               }

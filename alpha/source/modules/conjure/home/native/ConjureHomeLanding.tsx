@@ -1,7 +1,7 @@
 // Module ID: 19698
 // Function ID: 19699
 // Name: ConjureHomeLanding
-// Dependencies: [32, 19, 17, 21, 575, 5299, 19699, 1508, 1636, 19368, 1661, 19714, 19409, 1509, 19374, 11156, 5736, 11152, 11157, 19715, 19720, 6940, 1114, 4434, 5827, 19721, 19693, 19716, 19723, 13525, 17406, 2]
+// Dependencies: [32, 19, 17, 21, 575, 5299, 19699, 1508, 1636, 19368, 1661, 19714, 19409, 1509, 19374, 11156, 5736, 11152, 11157, 19715, 19720, 6940, 1114, 4434, 5827, 19721, 19692, 19716, 19723, 13525, 17406, 2]
 // Exports: default
 
 // Module 19698 (ConjureHomeLanding)
@@ -222,7 +222,7 @@ export default function ConjureHomeLanding(focusRequest) {
   }
   items5[2] = tmp30Result;
   const obj16 = { projectId: tmp3(19716).CONJURE_HOME_DRAFT_KEY, canSend: true, running: false, onSendFiles: handleSend, sending, focusRequest, ref, placeholder: intl5.string(first(4434).Hy0OLY), stackedAccessory: closure_8(tmp31, obj17) };
-  const tmp6Result = first(19693);
+  const tmp6Result = first(19692);
   intl5 = tmp3(1114).intl;
   obj17 = { style: tmp2.composerAccessory, children: items9 };
   items9 = [closure_7(first(19723), { target: CONJURE_TARGET_USER, guilds: conjureEligibleGuilds, onChange: tmp15 }), ];

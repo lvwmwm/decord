@@ -876,7 +876,7 @@ function applyProjectRead(projectId, project, applied, arg3) {
       obj = { bot_permissions_changed: null, integration_installed: null, preview_ready: null, has_activity: null, owner_authorization_revoked: null, test_app_authorization_missing: true === project.test_app_authorization_missing, preview_app_channels: null, approvable_bot_permissions: null, pending_bot_permissions: null, approved_bot_permissions: null, removed_bot_permissions: null, cover_image: null, preview_cover_image: null };
       ({ bot_permissions_changed: obj.bot_permissions_changed, integration_installed: obj.integration_installed, preview_ready: obj.preview_ready, has_activity: obj.has_activity, owner_authorization_revoked: obj.owner_authorization_revoked } = project);
       ({ preview_app_channels: obj.preview_app_channels, approvable_bot_permissions: obj.approvable_bot_permissions, pending_bot_permissions: obj.pending_bot_permissions, approved_bot_permissions: obj.approved_bot_permissions, removed_bot_permissions: obj.removed_bot_permissions, cover_image: obj.cover_image, preview_cover_image: obj.preview_cover_image } = project);
-      const obj3 = { type: "CONJURE_PROJECT_INTEGRATION_STATUS_UPDATE", projectId, integrationStatus: obj, staleBotPermissions: "clearTimeout" };
+      const obj3 = { type: "CONJURE_PROJECT_INTEGRATION_STATUS_UPDATE", projectId, integrationStatus: obj, staleBotPermissions: "code" };
       const tmp9Result = DispatcherDefault;
       tmp9Result.dispatch(obj3);
     }
@@ -2051,7 +2051,7 @@ export function applyRemixPreview(id, remix_preview) {
   obj.dispatch(obj2);
   const obj3 = { preview_ready: true, has_activity: remix_preview.has_activity, preview_app_channels: remix_preview.preview_app_channels, integration_installed: false, bot_permissions_changed: false, owner_authorization_revoked: false };
   const obj4 = DispatcherDefault;
-  const obj5 = { type: "CONJURE_PROJECT_INTEGRATION_STATUS_UPDATE", projectId: id, integrationStatus: obj3, staleBotPermissions: "clearTimeout" };
+  const obj5 = { type: "CONJURE_PROJECT_INTEGRATION_STATUS_UPDATE", projectId: id, integrationStatus: obj3, staleBotPermissions: "code" };
   obj4.dispatch(obj5);
   const obj6 = { type: "CONJURE_PROJECT_PUBLISH_STATUS_UPDATE", projectId: id, publishState: "not_live", surface: str, previewAppChannels: remix_preview.preview_app_channels };
   str = null;

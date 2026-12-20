@@ -122,10 +122,10 @@ function Rt() {
   }
   return false;
 }
-const f1157192 = () => {
+const f1157262 = () => {
 
 };
-const f1157202 = () => {
+const f1157272 = () => {
 
 };
 const get = (arg0) => fn.call(fn, arg0);
@@ -407,7 +407,7 @@ c0 = () => {
 
 };
 let closure_1;
-const f115719 = f1157192;
+const f115726 = f1157262;
 const f71892 = (arg0, arg1) => {
   arg1.exports = function Ca(arg0, fn) {
     let tmp = arg0;
@@ -601,7 +601,7 @@ const f71897 = (arg0, arg1) => {
 const f71898 = (arg0, arg1) => {
   let tmp;
   function br(nodeType) {
-    const f137384 = (item) => {
+    const f137404 = (item) => {
       let name;
       let value;
       ({ name, value } = item);
@@ -742,7 +742,7 @@ const f71898 = (arg0, arg1) => {
       let str18 = "";
       if (items1.length) {
         const items2 = [];
-        let item = items1.forEach(f137384);
+        let item = items1.forEach(f137404);
         let str19 = "";
         if (items2.length) {
           str19 = ` ${arr3.join(" ")}`;
@@ -759,7 +759,7 @@ const f71898 = (arg0, arg1) => {
       let str22 = "";
       if (items3.length) {
         const items4 = [];
-        const item1 = items3.forEach(f137384);
+        const item1 = items3.forEach(f137404);
         let str23 = "";
         if (items4.length) {
           str23 = ` ${arr5.join(" ")}`;
@@ -1682,19 +1682,19 @@ const f71899 = (arg0, arg1) => {
                   closure_0 = arg0.split(" ");
                   items = [];
                   closure_1 = items;
-                  tmp = closure_0(this, function() { /* body not rendered: F137385 */ });
+                  tmp = closure_0(this, function() { /* body not rendered: F137405 */ });
                   return items;
                 }
                 getElementsByTagName(arg0) {
                   closure_0 = arg0.toLowerCase();
                   items = [];
                   closure_1 = items;
-                  tmp = closure_0(this.childNodes, function() { /* body not rendered: F137386 */ });
+                  tmp = closure_0(this.childNodes, function() { /* body not rendered: F137406 */ });
                   return items;
                 }
                 contains(arg0) {
                   closure_0 = arg0;
-                  tmp = closure_0(this, function() { /* body not rendered: F137387 */ }) || false;
+                  tmp = closure_0(this, function() { /* body not rendered: F137407 */ }) || false;
                   return tmp;
                 }
               }
@@ -1893,19 +1893,19 @@ const f71899 = (arg0, arg1) => {
                     closure_0 = arg0.split(" ");
                     items = [];
                     closure_1 = items;
-                    tmp = closure_0(this, function() { /* body not rendered: F137385 */ });
+                    tmp = closure_0(this, function() { /* body not rendered: F137405 */ });
                     return items;
                   }
                   getElementsByTagName(arg0) {
                     closure_0 = arg0.toLowerCase();
                     items = [];
                     closure_1 = items;
-                    tmp = closure_0(this.childNodes, function() { /* body not rendered: F137386 */ });
+                    tmp = closure_0(this.childNodes, function() { /* body not rendered: F137406 */ });
                     return items;
                   }
                   contains(arg0) {
                     closure_0 = arg0;
-                    tmp = closure_0(this, function() { /* body not rendered: F137387 */ }) || false;
+                    tmp = closure_0(this, function() { /* body not rendered: F137407 */ }) || false;
                     return tmp;
                   }
                 }
@@ -2119,19 +2119,19 @@ const f71899 = (arg0, arg1) => {
                   closure_0 = arg0.split(" ");
                   items = [];
                   closure_1 = items;
-                  tmp = closure_0(this, function() { /* body not rendered: F137385 */ });
+                  tmp = closure_0(this, function() { /* body not rendered: F137405 */ });
                   return items;
                 }
                 getElementsByTagName(arg0) {
                   closure_0 = arg0.toLowerCase();
                   items = [];
                   closure_1 = items;
-                  tmp = closure_0(this.childNodes, function() { /* body not rendered: F137386 */ });
+                  tmp = closure_0(this.childNodes, function() { /* body not rendered: F137406 */ });
                   return items;
                 }
                 contains(arg0) {
                   closure_0 = arg0;
-                  tmp = closure_0(this, function() { /* body not rendered: F137387 */ }) || false;
+                  tmp = closure_0(this, function() { /* body not rendered: F137407 */ }) || false;
                   return tmp;
                 }
               }
@@ -2332,19 +2332,19 @@ const f71899 = (arg0, arg1) => {
                 closure_0 = arg0.split(" ");
                 items = [];
                 closure_1 = items;
-                tmp = closure_0(this, function() { /* body not rendered: F137385 */ });
+                tmp = closure_0(this, function() { /* body not rendered: F137405 */ });
                 return items;
               }
               getElementsByTagName(arg0) {
                 closure_0 = arg0.toLowerCase();
                 items = [];
                 closure_1 = items;
-                tmp = closure_0(this.childNodes, function() { /* body not rendered: F137386 */ });
+                tmp = closure_0(this.childNodes, function() { /* body not rendered: F137406 */ });
                 return items;
               }
               contains(arg0) {
                 closure_0 = arg0;
-                tmp = closure_0(this, function() { /* body not rendered: F137387 */ }) || false;
+                tmp = closure_0(this, function() { /* body not rendered: F137407 */ }) || false;
                 return tmp;
               }
             }
@@ -2545,19 +2545,19 @@ const f71899 = (arg0, arg1) => {
               closure_0 = arg0.split(" ");
               items = [];
               closure_1 = items;
-              tmp = closure_0(this, function() { /* body not rendered: F137385 */ });
+              tmp = closure_0(this, function() { /* body not rendered: F137405 */ });
               return items;
             }
             getElementsByTagName(arg0) {
               closure_0 = arg0.toLowerCase();
               items = [];
               closure_1 = items;
-              tmp = closure_0(this.childNodes, function() { /* body not rendered: F137386 */ });
+              tmp = closure_0(this.childNodes, function() { /* body not rendered: F137406 */ });
               return items;
             }
             contains(arg0) {
               closure_0 = arg0;
-              tmp = closure_0(this, function() { /* body not rendered: F137387 */ }) || false;
+              tmp = closure_0(this, function() { /* body not rendered: F137407 */ }) || false;
               return tmp;
             }
           }
@@ -2758,19 +2758,19 @@ const f71899 = (arg0, arg1) => {
             closure_0 = arg0.split(" ");
             items = [];
             closure_1 = items;
-            tmp = closure_0(this, function() { /* body not rendered: F137385 */ });
+            tmp = closure_0(this, function() { /* body not rendered: F137405 */ });
             return items;
           }
           getElementsByTagName(arg0) {
             closure_0 = arg0.toLowerCase();
             items = [];
             closure_1 = items;
-            tmp = closure_0(this.childNodes, function() { /* body not rendered: F137386 */ });
+            tmp = closure_0(this.childNodes, function() { /* body not rendered: F137406 */ });
             return items;
           }
           contains(arg0) {
             closure_0 = arg0;
-            tmp = closure_0(this, function() { /* body not rendered: F137387 */ }) || false;
+            tmp = closure_0(this, function() { /* body not rendered: F137407 */ }) || false;
             return tmp;
           }
         }
@@ -2971,19 +2971,19 @@ const f71899 = (arg0, arg1) => {
           closure_0 = arg0.split(" ");
           items = [];
           closure_1 = items;
-          tmp = closure_0(this, function() { /* body not rendered: F137385 */ });
+          tmp = closure_0(this, function() { /* body not rendered: F137405 */ });
           return items;
         }
         getElementsByTagName(arg0) {
           closure_0 = arg0.toLowerCase();
           items = [];
           closure_1 = items;
-          tmp = closure_0(this.childNodes, function() { /* body not rendered: F137386 */ });
+          tmp = closure_0(this.childNodes, function() { /* body not rendered: F137406 */ });
           return items;
         }
         contains(arg0) {
           closure_0 = arg0;
-          tmp = closure_0(this, function() { /* body not rendered: F137387 */ }) || false;
+          tmp = closure_0(this, function() { /* body not rendered: F137407 */ }) || false;
           return tmp;
         }
       }
@@ -3184,19 +3184,19 @@ const f71899 = (arg0, arg1) => {
         closure_0 = arg0.split(" ");
         items = [];
         closure_1 = items;
-        tmp = closure_0(this, function() { /* body not rendered: F137385 */ });
+        tmp = closure_0(this, function() { /* body not rendered: F137405 */ });
         return items;
       }
       getElementsByTagName(arg0) {
         closure_0 = arg0.toLowerCase();
         items = [];
         closure_1 = items;
-        tmp = closure_0(this.childNodes, function() { /* body not rendered: F137386 */ });
+        tmp = closure_0(this.childNodes, function() { /* body not rendered: F137406 */ });
         return items;
       }
       contains(arg0) {
         closure_0 = arg0;
-        tmp = closure_0(this, function() { /* body not rendered: F137387 */ }) || false;
+        tmp = closure_0(this, function() { /* body not rendered: F137407 */ }) || false;
         return tmp;
       }
     }
@@ -3321,7 +3321,7 @@ const f71900 = (arg0, arg1) => {
         }
         toString() {
           childNodes = this.childNodes;
-          mapped = childNodes.map(function() { /* body not rendered: F137388 */ });
+          mapped = childNodes.map(function() { /* body not rendered: F137408 */ });
           return mapped.join("");
         }
       }
@@ -3364,7 +3364,7 @@ const f71900 = (arg0, arg1) => {
           }
           toString() {
             childNodes = this.childNodes;
-            mapped = childNodes.map(function() { /* body not rendered: F137388 */ });
+            mapped = childNodes.map(function() { /* body not rendered: F137408 */ });
             return mapped.join("");
           }
         }
@@ -3419,7 +3419,7 @@ const f71900 = (arg0, arg1) => {
         }
         toString() {
           childNodes = this.childNodes;
-          mapped = childNodes.map(function() { /* body not rendered: F137388 */ });
+          mapped = childNodes.map(function() { /* body not rendered: F137408 */ });
           return mapped.join("");
         }
       }
@@ -3464,7 +3464,7 @@ const f71900 = (arg0, arg1) => {
       }
       toString() {
         childNodes = this.childNodes;
-        mapped = childNodes.map(function() { /* body not rendered: F137388 */ });
+        mapped = childNodes.map(function() { /* body not rendered: F137408 */ });
         return mapped.join("");
       }
     }
@@ -4720,7 +4720,7 @@ const f71903 = function(arg0, arg1) {
   }
 };
 let c1;
-const f115720 = f1157202;
+const f115727 = f1157272;
 let obj = {};
 let obj2 = { default: () => ne };
 for (const key10058 in obj2) {
@@ -5261,7 +5261,7 @@ let fn2 = function r() {
     if (tmp2) {
       if ("_listeners" in self) {
         const _Object = Object;
-        Object.defineProperty(self, "_listeners", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+        Object.defineProperty(self, "_listeners", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
       } else {
         self._listeners = undefined;
       }
@@ -5359,7 +5359,7 @@ let items2 = [
   {
     key: "emit",
     value(arg0, arg1) {
-      const f145442 = (call) => {
+      const f145468 = (call) => {
         const obj = { type };
         call.call(self, obj, type);
       };
@@ -5372,14 +5372,14 @@ let items2 = [
         const arr3 = self._listeners[arg0] || [];
         const arr4 = self._listeners["after" + arg0] || [];
         const substr = arr.slice();
-        const item = substr.forEach(f145442);
+        const item = substr.forEach(f145468);
         const substr1 = arr2.slice();
-        const item1 = substr1.forEach(f145442);
+        const item1 = substr1.forEach(f145468);
         const substr2 = arr3.slice();
-        const item2 = substr2.forEach(f145442);
+        const item2 = substr2.forEach(f145468);
         closure_0 = tmp;
         const substr3 = arr4.slice();
-        const item3 = substr3.forEach(f145442);
+        const item3 = substr3.forEach(f145468);
       }
     }
   }
@@ -5399,19 +5399,19 @@ let fn3 = function r(pm) {
     if (tmp2) {
       if ("_playbackHeartbeatInterval" in self) {
         const _Object = Object;
-        Object.defineProperty(self, "_playbackHeartbeatInterval", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+        Object.defineProperty(self, "_playbackHeartbeatInterval", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
       } else {
         self._playbackHeartbeatInterval = undefined;
       }
       if ("_playheadShouldBeProgressing" in self) {
         const _Object2 = Object;
-        Object.defineProperty(self, "_playheadShouldBeProgressing", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+        Object.defineProperty(self, "_playheadShouldBeProgressing", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
       } else {
         self._playheadShouldBeProgressing = undefined;
       }
       if ("pm" in self) {
         const _Object3 = Object;
-        Object.defineProperty(self, "pm", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+        Object.defineProperty(self, "pm", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
       } else {
         self.pm = undefined;
       }
@@ -5538,7 +5538,7 @@ let fn4 = function r(on) {
     if (tmp2) {
       if ("viewErrored" in self) {
         const _Object = Object;
-        Object.defineProperty(self, "viewErrored", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+        Object.defineProperty(self, "viewErrored", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
       } else {
         self.viewErrored = undefined;
       }
@@ -5646,13 +5646,13 @@ let fn5 = function r(pm) {
     if (tmp2) {
       if ("_watchTimeTrackerLastCheckedTime" in self) {
         const _Object = Object;
-        Object.defineProperty(self, "_watchTimeTrackerLastCheckedTime", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+        Object.defineProperty(self, "_watchTimeTrackerLastCheckedTime", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
       } else {
         self._watchTimeTrackerLastCheckedTime = undefined;
       }
       if ("pm" in self) {
         const _Object2 = Object;
-        Object.defineProperty(self, "pm", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+        Object.defineProperty(self, "pm", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
       } else {
         self.pm = undefined;
       }
@@ -5720,31 +5720,31 @@ let fn6 = function r(pm) {
     if (tmp2) {
       if ("_playbackTimeTrackerLastPlayheadPosition" in self) {
         const _Object = Object;
-        Object.defineProperty(self, "_playbackTimeTrackerLastPlayheadPosition", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+        Object.defineProperty(self, "_playbackTimeTrackerLastPlayheadPosition", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
       } else {
         self._playbackTimeTrackerLastPlayheadPosition = undefined;
       }
       if ("_lastTime" in self) {
         const _Object2 = Object;
-        Object.defineProperty(self, "_lastTime", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+        Object.defineProperty(self, "_lastTime", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
       } else {
         self._lastTime = undefined;
       }
       if ("_isAdPlaying" in self) {
         const _Object3 = Object;
-        Object.defineProperty(self, "_isAdPlaying", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+        Object.defineProperty(self, "_isAdPlaying", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
       } else {
         self._isAdPlaying = undefined;
       }
       if ("_callbackUpdatePlaybackTime" in self) {
         const _Object4 = Object;
-        Object.defineProperty(self, "_callbackUpdatePlaybackTime", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+        Object.defineProperty(self, "_callbackUpdatePlaybackTime", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
       } else {
         self._callbackUpdatePlaybackTime = undefined;
       }
       if ("pm" in self) {
         const _Object5 = Object;
-        Object.defineProperty(self, "pm", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+        Object.defineProperty(self, "pm", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
       } else {
         self.pm = undefined;
       }
@@ -5889,7 +5889,7 @@ let fn7 = function r(pm) {
     if (tmp2) {
       if ("pm" in self) {
         const _Object = Object;
-        Object.defineProperty(self, "pm", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+        Object.defineProperty(self, "pm", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
       } else {
         self.pm = undefined;
       }
@@ -6058,31 +6058,31 @@ const fn9 = function r(pm) {
     if (tmp2) {
       if ("_lastCheckedTime" in self) {
         const _Object = Object;
-        Object.defineProperty(self, "_lastCheckedTime", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+        Object.defineProperty(self, "_lastCheckedTime", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
       } else {
         self._lastCheckedTime = undefined;
       }
       if ("_lastPlayheadTime" in self) {
         const _Object2 = Object;
-        Object.defineProperty(self, "_lastPlayheadTime", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+        Object.defineProperty(self, "_lastPlayheadTime", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
       } else {
         self._lastPlayheadTime = undefined;
       }
       if ("_lastPlayheadTimeUpdatedTime" in self) {
         const _Object3 = Object;
-        Object.defineProperty(self, "_lastPlayheadTimeUpdatedTime", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+        Object.defineProperty(self, "_lastPlayheadTimeUpdatedTime", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
       } else {
         self._lastPlayheadTimeUpdatedTime = undefined;
       }
       if ("_rebuffering" in self) {
         const _Object4 = Object;
-        Object.defineProperty(self, "_rebuffering", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+        Object.defineProperty(self, "_rebuffering", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
       } else {
         self._rebuffering = undefined;
       }
       if ("pm" in self) {
         const _Object5 = Object;
-        Object.defineProperty(self, "pm", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+        Object.defineProperty(self, "pm", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
       } else {
         self.pm = undefined;
       }
@@ -6223,7 +6223,7 @@ const fn10 = function r(pm) {
     if (tmp2) {
       if ("pm" in self) {
         const _Object = Object;
-        Object.defineProperty(self, "pm", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+        Object.defineProperty(self, "pm", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
       } else {
         self.pm = undefined;
       }
@@ -6318,31 +6318,31 @@ const fn11 = function r(on) {
     if (tmp2) {
       if ("_lastPlayerHeight" in self) {
         const _Object = Object;
-        Object.defineProperty(self, "_lastPlayerHeight", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+        Object.defineProperty(self, "_lastPlayerHeight", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
       } else {
         self._lastPlayerHeight = undefined;
       }
       if ("_lastPlayerWidth" in self) {
         const _Object2 = Object;
-        Object.defineProperty(self, "_lastPlayerWidth", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+        Object.defineProperty(self, "_lastPlayerWidth", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
       } else {
         self._lastPlayerWidth = undefined;
       }
       if ("_lastPlayheadPosition" in self) {
         const _Object3 = Object;
-        Object.defineProperty(self, "_lastPlayheadPosition", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+        Object.defineProperty(self, "_lastPlayheadPosition", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
       } else {
         self._lastPlayheadPosition = undefined;
       }
       if ("_lastSourceHeight" in self) {
         const _Object4 = Object;
-        Object.defineProperty(self, "_lastSourceHeight", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+        Object.defineProperty(self, "_lastSourceHeight", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
       } else {
         self._lastSourceHeight = undefined;
       }
       if ("_lastSourceWidth" in self) {
         const _Object5 = Object;
-        Object.defineProperty(self, "_lastSourceWidth", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+        Object.defineProperty(self, "_lastSourceWidth", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
       } else {
         self._lastSourceWidth = undefined;
       }
@@ -6453,7 +6453,7 @@ const fn12 = function r(on) {
     if (tmp2) {
       if ("isSeeking" in self) {
         const _Object = Object;
-        Object.defineProperty(self, "isSeeking", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+        Object.defineProperty(self, "isSeeking", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
       } else {
         self.isSeeking = undefined;
       }
@@ -6565,7 +6565,7 @@ function Xt(arg0, arg1) {
 let closure_71 = ["adbreakstart", "adrequest", "adresponse", "adplay", "adplaying", "adpause", "adended", "adbreakend", "aderror", "adclicked", "adskipped"];
 const fn13 = function r(pm) {
   let tmp2;
-  const f115824 = (viewer_time, viewer_time2) => viewer_time.viewer_time - viewer_time2.viewer_time;
+  const f115831 = (viewer_time, viewer_time2) => viewer_time.viewer_time - viewer_time2.viewer_time;
   let closure_0 = pm;
   const self = this;
   const tmp = fn13;
@@ -6578,55 +6578,55 @@ const fn13 = function r(pm) {
     if (tmp2) {
       if ("_adHasPlayed" in self) {
         const _Object = Object;
-        Object.defineProperty(self, "_adHasPlayed", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+        Object.defineProperty(self, "_adHasPlayed", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
       } else {
         self._adHasPlayed = undefined;
       }
       if ("_adRequests" in self) {
         const _Object2 = Object;
-        Object.defineProperty(self, "_adRequests", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+        Object.defineProperty(self, "_adRequests", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
       } else {
         self._adRequests = undefined;
       }
       if ("_adResponses" in self) {
         const _Object3 = Object;
-        Object.defineProperty(self, "_adResponses", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+        Object.defineProperty(self, "_adResponses", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
       } else {
         self._adResponses = undefined;
       }
       if ("_currentAdRequestNumber" in self) {
         const _Object4 = Object;
-        Object.defineProperty(self, "_currentAdRequestNumber", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+        Object.defineProperty(self, "_currentAdRequestNumber", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
       } else {
         self._currentAdRequestNumber = undefined;
       }
       if ("_currentAdResponseNumber" in self) {
         const _Object5 = Object;
-        Object.defineProperty(self, "_currentAdResponseNumber", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+        Object.defineProperty(self, "_currentAdResponseNumber", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
       } else {
         self._currentAdResponseNumber = undefined;
       }
       if ("_prerollPlayTime" in self) {
         const _Object6 = Object;
-        Object.defineProperty(self, "_prerollPlayTime", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+        Object.defineProperty(self, "_prerollPlayTime", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
       } else {
         self._prerollPlayTime = undefined;
       }
       if ("_wouldBeNewAdPlay" in self) {
         const _Object7 = Object;
-        Object.defineProperty(self, "_wouldBeNewAdPlay", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+        Object.defineProperty(self, "_wouldBeNewAdPlay", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
       } else {
         self._wouldBeNewAdPlay = undefined;
       }
       if ("isAdBreak" in self) {
         const _Object8 = Object;
-        Object.defineProperty(self, "isAdBreak", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+        Object.defineProperty(self, "isAdBreak", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
       } else {
         self.isAdBreak = undefined;
       }
       if ("pm" in self) {
         const _Object9 = Object;
-        Object.defineProperty(self, "pm", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+        Object.defineProperty(self, "pm", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
       } else {
         self.pm = undefined;
       }
@@ -6660,7 +6660,7 @@ const fn13 = function r(pm) {
         const _adRequests = self._adRequests;
         if (typeof closure_2_70 === "function") {
           _adRequests.push(tmp2);
-          const sorted = _adRequests.sort(f115824);
+          const sorted = _adRequests.sort(f115831);
           const data = closure_0.data;
           data.view_ad_request_count = data.view_ad_request_count || 0;
           data.view_ad_request_count = data.view_ad_request_count + 1;
@@ -6684,7 +6684,7 @@ const fn13 = function r(pm) {
         const obj2 = self;
         if (typeof closure_2_70 === "function") {
           _adResponses.push(merged);
-          const sorted = _adResponses.sort(f115824);
+          const sorted = _adResponses.sort(f115831);
           const findAdRequestResult = obj2.findAdRequest(merged.ad_request_id);
           if (findAdRequestResult) {
             const data = closure_0.data;
@@ -6931,7 +6931,7 @@ const fn14 = function r(one) {
     if (tmp2) {
       if ("lastWallClockTime" in self) {
         let _Object = Object;
-        Object.defineProperty(self, "lastWallClockTime", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+        Object.defineProperty(self, "lastWallClockTime", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
       } else {
         self.lastWallClockTime = undefined;
       }
@@ -7133,7 +7133,7 @@ function r() {
   }
   return obj;
 }
-const f115834 = () => {
+const f115841 = () => {
 
 };
 const fn16 = function i(arg0, arg1, arg2) {
@@ -7416,7 +7416,7 @@ const fn17 = (arg0, arg1) => {
     const _window = window;
     tmp = typeof window !== "undefined" ? window : {};
   }
-  if (typeof f115720 === "function") {
+  if (typeof f115727 === "function") {
     let _document1;
     const tmp3 = obj;
     if (!tmp3) {
@@ -7768,73 +7768,73 @@ const fn18 = function r(mux, envKey) {
         let str14;
         if ("mux" in self) {
           const _Object = Object;
-          Object.defineProperty(self, "mux", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+          Object.defineProperty(self, "mux", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
         } else {
           self.mux = undefined;
         }
         if ("envKey" in self) {
           const _Object2 = Object;
-          Object.defineProperty(self, "envKey", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+          Object.defineProperty(self, "envKey", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
         } else {
           self.envKey = undefined;
         }
         if ("options" in self) {
           const _Object3 = Object;
-          Object.defineProperty(self, "options", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+          Object.defineProperty(self, "options", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
         } else {
           self.options = undefined;
         }
         if ("eventQueue" in self) {
           const _Object4 = Object;
-          Object.defineProperty(self, "eventQueue", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+          Object.defineProperty(self, "eventQueue", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
         } else {
           self.eventQueue = undefined;
         }
         if ("sampleRate" in self) {
           const _Object5 = Object;
-          Object.defineProperty(self, "sampleRate", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+          Object.defineProperty(self, "sampleRate", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
         } else {
           self.sampleRate = undefined;
         }
         if ("disableCookies" in self) {
           const _Object6 = Object;
-          Object.defineProperty(self, "disableCookies", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+          Object.defineProperty(self, "disableCookies", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
         } else {
           self.disableCookies = undefined;
         }
         if ("respectDoNotTrack" in self) {
           const _Object7 = Object;
-          Object.defineProperty(self, "respectDoNotTrack", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+          Object.defineProperty(self, "respectDoNotTrack", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
         } else {
           self.respectDoNotTrack = undefined;
         }
         if ("previousBeaconData" in self) {
           const _Object8 = Object;
-          Object.defineProperty(self, "previousBeaconData", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+          Object.defineProperty(self, "previousBeaconData", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
         } else {
           self.previousBeaconData = undefined;
         }
         if ("lastEventTime" in self) {
           const _Object9 = Object;
-          Object.defineProperty(self, "lastEventTime", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+          Object.defineProperty(self, "lastEventTime", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
         } else {
           self.lastEventTime = undefined;
         }
         if ("rateLimited" in self) {
           const _Object10 = Object;
-          Object.defineProperty(self, "rateLimited", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+          Object.defineProperty(self, "rateLimited", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
         } else {
           self.rateLimited = undefined;
         }
         if ("pageLevelData" in self) {
           const _Object11 = Object;
-          Object.defineProperty(self, "pageLevelData", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+          Object.defineProperty(self, "pageLevelData", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
         } else {
           self.pageLevelData = undefined;
         }
         if ("viewerData" in self) {
           const _Object12 = Object;
-          Object.defineProperty(self, "viewerData", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+          Object.defineProperty(self, "viewerData", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
         } else {
           self.viewerData = undefined;
         }
@@ -8504,7 +8504,7 @@ const fn20 = function r(on) {
     if (tmp2) {
       if ("_lastEventTime" in self) {
         let _Object = Object;
-        Object.defineProperty(self, "_lastEventTime", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+        Object.defineProperty(self, "_lastEventTime", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
       } else {
         self._lastEventTime = undefined;
       }
@@ -8778,7 +8778,7 @@ const fn22 = function r(on) {
 };
 let closure_99 = ["viewstart", "ended", "loadstart", "pause", "play", "playing", "ratechange", "waiting", "adplay", "adpause", "adended", "aderror", "adplaying", "adrequest", "adresponse", "adbreakstart", "adbreakend", "adfirstquartile", "admidpoint", "adthirdquartile", "rebufferstart", "rebufferend", "seeked", "error", "hb", "requestcompleted", "requestfailed", "requestcanceled", "renditionchange", "cdnchange", "playbackmodechange"];
 const set = new Set(["requestcompleted", "requestfailed", "requestcanceled"]);
-let f115712;
+let f115719;
 class t {
   constructor(mux, id, beaconDomain) {
     let tmp2;
@@ -8802,7 +8802,7 @@ class t {
         } else {
           if ("pageLoadEndTime" in callResult) {
             const _Object = Object;
-            Object.defineProperty(callResult, "pageLoadEndTime", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+            Object.defineProperty(callResult, "pageLoadEndTime", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
           } else {
             callResult.pageLoadEndTime = undefined;
           }
@@ -8815,7 +8815,7 @@ class t {
           } else {
             if ("pageLoadInitTime" in callResult) {
               const _Object2 = Object;
-              Object.defineProperty(callResult, "pageLoadInitTime", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+              Object.defineProperty(callResult, "pageLoadInitTime", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
             } else {
               callResult.pageLoadInitTime = undefined;
             }
@@ -8828,7 +8828,7 @@ class t {
             } else {
               if ("_destroyed" in callResult) {
                 const _Object3 = Object;
-                Object.defineProperty(callResult, "_destroyed", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+                Object.defineProperty(callResult, "_destroyed", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
               } else {
                 callResult._destroyed = undefined;
               }
@@ -8841,7 +8841,7 @@ class t {
               } else {
                 if ("_heartBeatTimeout" in callResult) {
                   const _Object4 = Object;
-                  Object.defineProperty(callResult, "_heartBeatTimeout", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+                  Object.defineProperty(callResult, "_heartBeatTimeout", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
                 } else {
                   callResult._heartBeatTimeout = undefined;
                 }
@@ -8854,7 +8854,7 @@ class t {
                 } else {
                   if ("adTracker" in callResult) {
                     const _Object5 = Object;
-                    Object.defineProperty(callResult, "adTracker", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+                    Object.defineProperty(callResult, "adTracker", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
                   } else {
                     callResult.adTracker = undefined;
                   }
@@ -8867,7 +8867,7 @@ class t {
                   } else {
                     if ("dashjs" in callResult) {
                       const _Object6 = Object;
-                      Object.defineProperty(callResult, "dashjs", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+                      Object.defineProperty(callResult, "dashjs", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
                     } else {
                       callResult.dashjs = undefined;
                     }
@@ -8880,7 +8880,7 @@ class t {
                     } else {
                       if ("data" in callResult) {
                         const _Object7 = Object;
-                        Object.defineProperty(callResult, "data", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+                        Object.defineProperty(callResult, "data", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
                       } else {
                         callResult.data = undefined;
                       }
@@ -8893,7 +8893,7 @@ class t {
                       } else {
                         if ("disablePlayheadRebufferTracking" in callResult) {
                           const _Object8 = Object;
-                          Object.defineProperty(callResult, "disablePlayheadRebufferTracking", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+                          Object.defineProperty(callResult, "disablePlayheadRebufferTracking", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
                         } else {
                           callResult.disablePlayheadRebufferTracking = undefined;
                         }
@@ -8906,7 +8906,7 @@ class t {
                         } else {
                           if ("disableRebufferTracking" in callResult) {
                             const _Object9 = Object;
-                            Object.defineProperty(callResult, "disableRebufferTracking", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+                            Object.defineProperty(callResult, "disableRebufferTracking", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
                           } else {
                             callResult.disableRebufferTracking = undefined;
                           }
@@ -8919,7 +8919,7 @@ class t {
                           } else {
                             if ("errorTracker" in callResult) {
                               const _Object10 = Object;
-                              Object.defineProperty(callResult, "errorTracker", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+                              Object.defineProperty(callResult, "errorTracker", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
                             } else {
                               callResult.errorTracker = undefined;
                             }
@@ -8932,7 +8932,7 @@ class t {
                             } else {
                               if ("errorTranslator" in callResult) {
                                 const _Object11 = Object;
-                                Object.defineProperty(callResult, "errorTranslator", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+                                Object.defineProperty(callResult, "errorTranslator", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
                               } else {
                                 callResult.errorTranslator = undefined;
                               }
@@ -8945,7 +8945,7 @@ class t {
                               } else {
                                 if ("emitTranslator" in callResult) {
                                   const _Object12 = Object;
-                                  Object.defineProperty(callResult, "emitTranslator", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+                                  Object.defineProperty(callResult, "emitTranslator", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
                                 } else {
                                   callResult.emitTranslator = undefined;
                                 }
@@ -8958,7 +8958,7 @@ class t {
                                 } else {
                                   if ("getAdData" in callResult) {
                                     const _Object13 = Object;
-                                    Object.defineProperty(callResult, "getAdData", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+                                    Object.defineProperty(callResult, "getAdData", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
                                   } else {
                                     callResult.getAdData = undefined;
                                   }
@@ -8971,7 +8971,7 @@ class t {
                                   } else {
                                     if ("getPlayheadTime" in callResult) {
                                       const _Object14 = Object;
-                                      Object.defineProperty(callResult, "getPlayheadTime", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+                                      Object.defineProperty(callResult, "getPlayheadTime", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
                                     } else {
                                       callResult.getPlayheadTime = undefined;
                                     }
@@ -8984,7 +8984,7 @@ class t {
                                     } else {
                                       if ("getStateData" in callResult) {
                                         const _Object15 = Object;
-                                        Object.defineProperty(callResult, "getStateData", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+                                        Object.defineProperty(callResult, "getStateData", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
                                       } else {
                                         callResult.getStateData = undefined;
                                       }
@@ -8997,7 +8997,7 @@ class t {
                                       } else {
                                         if ("stateDataTranslator" in callResult) {
                                           const _Object16 = Object;
-                                          Object.defineProperty(callResult, "stateDataTranslator", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+                                          Object.defineProperty(callResult, "stateDataTranslator", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
                                         } else {
                                           callResult.stateDataTranslator = undefined;
                                         }
@@ -9010,7 +9010,7 @@ class t {
                                         } else {
                                           if ("hlsjs" in callResult) {
                                             const _Object17 = Object;
-                                            Object.defineProperty(callResult, "hlsjs", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+                                            Object.defineProperty(callResult, "hlsjs", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
                                           } else {
                                             callResult.hlsjs = undefined;
                                           }
@@ -9023,7 +9023,7 @@ class t {
                                           } else {
                                             if ("id" in callResult) {
                                               const _Object18 = Object;
-                                              Object.defineProperty(callResult, "id", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+                                              Object.defineProperty(callResult, "id", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
                                             } else {
                                               callResult.id = undefined;
                                             }
@@ -9036,7 +9036,7 @@ class t {
                                             } else {
                                               if ("longResumeTracker" in callResult) {
                                                 const _Object19 = Object;
-                                                Object.defineProperty(callResult, "longResumeTracker", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+                                                Object.defineProperty(callResult, "longResumeTracker", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
                                               } else {
                                                 callResult.longResumeTracker = undefined;
                                               }
@@ -9049,7 +9049,7 @@ class t {
                                               } else {
                                                 if ("minimumRebufferDuration" in callResult) {
                                                   const _Object20 = Object;
-                                                  Object.defineProperty(callResult, "minimumRebufferDuration", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+                                                  Object.defineProperty(callResult, "minimumRebufferDuration", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
                                                 } else {
                                                   callResult.minimumRebufferDuration = undefined;
                                                 }
@@ -9062,7 +9062,7 @@ class t {
                                                 } else {
                                                   if ("mux" in callResult) {
                                                     const _Object21 = Object;
-                                                    Object.defineProperty(callResult, "mux", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+                                                    Object.defineProperty(callResult, "mux", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
                                                   } else {
                                                     callResult.mux = undefined;
                                                   }
@@ -9075,7 +9075,7 @@ class t {
                                                   } else {
                                                     if ("playbackEventDispatcher" in callResult) {
                                                       const _Object22 = Object;
-                                                      Object.defineProperty(callResult, "playbackEventDispatcher", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+                                                      Object.defineProperty(callResult, "playbackEventDispatcher", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
                                                     } else {
                                                       callResult.playbackEventDispatcher = undefined;
                                                     }
@@ -9088,7 +9088,7 @@ class t {
                                                     } else {
                                                       if ("playbackHeartbeat" in callResult) {
                                                         const _Object23 = Object;
-                                                        Object.defineProperty(callResult, "playbackHeartbeat", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+                                                        Object.defineProperty(callResult, "playbackHeartbeat", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
                                                       } else {
                                                         callResult.playbackHeartbeat = undefined;
                                                       }
@@ -9101,7 +9101,7 @@ class t {
                                                       } else {
                                                         if ("playbackHeartbeatTime" in callResult) {
                                                           const _Object24 = Object;
-                                                          Object.defineProperty(callResult, "playbackHeartbeatTime", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+                                                          Object.defineProperty(callResult, "playbackHeartbeatTime", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
                                                         } else {
                                                           callResult.playbackHeartbeatTime = undefined;
                                                         }
@@ -9114,7 +9114,7 @@ class t {
                                                         } else {
                                                           if ("playheadTime" in callResult) {
                                                             const _Object25 = Object;
-                                                            Object.defineProperty(callResult, "playheadTime", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+                                                            Object.defineProperty(callResult, "playheadTime", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
                                                           } else {
                                                             callResult.playheadTime = undefined;
                                                           }
@@ -9127,7 +9127,7 @@ class t {
                                                           } else {
                                                             if ("seekingTracker" in callResult) {
                                                               const _Object26 = Object;
-                                                              Object.defineProperty(callResult, "seekingTracker", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+                                                              Object.defineProperty(callResult, "seekingTracker", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
                                                             } else {
                                                               callResult.seekingTracker = undefined;
                                                             }
@@ -9140,7 +9140,7 @@ class t {
                                                             } else {
                                                               if ("sustainedRebufferThreshold" in callResult) {
                                                                 const _Object27 = Object;
-                                                                Object.defineProperty(callResult, "sustainedRebufferThreshold", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+                                                                Object.defineProperty(callResult, "sustainedRebufferThreshold", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
                                                               } else {
                                                                 callResult.sustainedRebufferThreshold = undefined;
                                                               }
@@ -9153,7 +9153,7 @@ class t {
                                                               } else {
                                                                 if ("watchTimeTracker" in callResult) {
                                                                   const _Object28 = Object;
-                                                                  Object.defineProperty(callResult, "watchTimeTracker", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+                                                                  Object.defineProperty(callResult, "watchTimeTracker", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
                                                                 } else {
                                                                   callResult.watchTimeTracker = undefined;
                                                                 }
@@ -9166,7 +9166,7 @@ class t {
                                                                 } else {
                                                                   if ("currentFragmentPDT" in callResult) {
                                                                     const _Object29 = Object;
-                                                                    Object.defineProperty(callResult, "currentFragmentPDT", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+                                                                    Object.defineProperty(callResult, "currentFragmentPDT", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
                                                                   } else {
                                                                     callResult.currentFragmentPDT = undefined;
                                                                   }
@@ -9179,7 +9179,7 @@ class t {
                                                                   } else {
                                                                     if ("currentFragmentStart" in callResult) {
                                                                       const _Object30 = Object;
-                                                                      Object.defineProperty(callResult, "currentFragmentStart", { value: "d", enumerable: "onAttached", configurable: "onPressHeaderBarButtonItem", writable: "b" });
+                                                                      Object.defineProperty(callResult, "currentFragmentStart", { value: "d", enumerable: "arrow_lower_left", configurable: 2, writable: "rollout_plan" });
                                                                     } else {
                                                                       callResult.currentFragmentStart = undefined;
                                                                     }
@@ -9606,11 +9606,11 @@ const obj11 = { constructor: { value: t, writable: true, configurable: true } };
 t.prototype = Object.create(fn2.prototype, obj11);
 let tmp25 = fn(t, fn2);
 closure_1 = Rt();
-f115712 = function() {
+f115719 = function() {
   let constructResult;
   let tmp9;
   const self = this;
-  const obj = fn(f115712);
+  const obj = fn(f115719);
   const tmp = t;
   if (tmp) {
     const _Reflect = Reflect;
@@ -11009,7 +11009,7 @@ const items11 = [
                     }
                   });
                 }
-                let closure_10 = { video: "AnalyticEvents", audio: "clearTimeout", totalBitrate: "name" };
+                let closure_10 = { video: "fileBytes", audio: "AnalyticEvents", totalBitrate: "AnalyticEvents" };
                 fn4 = function x(newQuality, arg1, arg2) {
                   let closure_0 = newQuality;
                   if (typeof newQuality.newQuality === "number") {

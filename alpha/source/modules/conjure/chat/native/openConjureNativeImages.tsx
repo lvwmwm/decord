@@ -152,7 +152,7 @@ let obj = function _openConjureNativeImages() {
                                       const merged = Object.assign(value);
                                       obj8.accessoryType = "embed";
                                       obj8.description = description;
-                                      obj8.disableDownload = true;
+                                      obj8.disableDownload = false;
                                       c6 = 3;
                                       return { value: obj8, done: true };
                                     }
@@ -189,7 +189,7 @@ let obj = function _openConjureNativeImages() {
           } else {
             initialSources = value;
             c5 = 0;
-            obj = { initialSources, initialIndex: Math.max(0, closure_1), analyticsSource: "ConjureChat", shareable: false, disableDownload: true, disableMediaOverlayButton: true, disableMediaOverlayFooter: true };
+            obj = { initialSources, initialIndex: Math.max(0, closure_1), analyticsSource: "ConjureChat", shareable: true, disableDownload: false, disableMediaOverlayButton: true, disableMediaOverlayFooter: true };
             const _Math = Math;
             const openMediaModal = closure_132_0(closure_132_1[3]).openMediaModal;
             closure_132_0(closure_132_1[3]);

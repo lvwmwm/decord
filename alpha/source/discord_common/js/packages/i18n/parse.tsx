@@ -13,7 +13,7 @@ import _slicedToArray from "_slicedToArray" /* 32 */;
 import Constants from "Constants" /* 2075 */;
 import size from "module_2" /* 2 */;
 
-let f127809, f127810;
+let f127829, f127830;
 
 let c9;
 let metroImportAll;
@@ -42,7 +42,7 @@ class FormattedMessage {
       [first, tmp4] = self.getContext(_2d);
       const intlMessage2 = self.intlMessage;
       const formatResult = intlMessage2.format(first);
-      if (typeof f127809 === "function") {
+      if (typeof f127829 === "function") {
         const hasItem = formatResult.includes("\n\n");
         let text = formatResult;
         const tmp7 = !hasItem;
@@ -65,7 +65,7 @@ class FormattedMessage {
     let first;
     let tmp3;
     [first, tmp3] = this.getContext(_2d);
-    if (typeof f127810 === "function") {
+    if (typeof f127830 === "function") {
       const obj = { inline: false, context: first, unsafeContext: tmp3 };
       return closure_132_0(tmp4 + "\n\n", obj);
     } else {
@@ -116,7 +116,7 @@ export function setUpdateRules(fn) {
   _modDef2076;
   const obj2 = _modDef2076;
   let closure_1 = reactFor(obj2.ruleOutput(rules, "react"));
-  f127809 = (arr, context, unsafeContext) => {
+  f127829 = (arr, context, unsafeContext) => {
     const hasItem = arr.includes("\n\n");
     let text = arr;
     const tmp2 = !hasItem;
@@ -131,7 +131,7 @@ export function setUpdateRules(fn) {
   const rules2 = markdownRules.rules;
   const obj3 = _modDef2076;
   let closure_0 = obj3.parserFor(rules2);
-  f127810 = (arg0, context, unsafeContext) => {
+  f127830 = (arg0, context, unsafeContext) => {
     const obj = { inline: false, context, unsafeContext };
     return closure_0(arg0 + "\n\n", obj);
   };
@@ -141,7 +141,7 @@ export function getMessage(str, arg1) {
     return "";
   } else {
     let tmp5;
-    if (null == f127809) {
+    if (null == f127829) {
       const _default = updateRules.default;
       const rules = markdownRules.rules;
       let obj = _modDef2076;
@@ -150,7 +150,7 @@ export function getMessage(str, arg1) {
       _modDef2076;
       const obj2 = _modDef2076;
       let closure_1 = reactFor(obj2.ruleOutput(rules, "react"));
-      f127809 = (arr, context, unsafeContext) => {
+      f127829 = (arr, context, unsafeContext) => {
         const hasItem = arr.includes("\n\n");
         let text = arr;
         const tmp2 = !hasItem;
@@ -165,7 +165,7 @@ export function getMessage(str, arg1) {
       const rules2 = markdownRules.rules;
       const obj3 = _modDef2076;
       let closure_0 = obj3.parserFor(rules2);
-      f127810 = (arg0, context, unsafeContext) => {
+      f127830 = (arg0, context, unsafeContext) => {
         const obj = { inline: false, context, unsafeContext };
         return closure_0(arg0 + "\n\n", obj);
       };

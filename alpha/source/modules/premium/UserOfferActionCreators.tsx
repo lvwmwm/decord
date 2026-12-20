@@ -88,7 +88,7 @@ let obj = function _fetchUserOffer() {
               }
               obj5 = closure_2;
               if (closure_2 === undefined) {
-                obj5 = { offerId: "isArray" };
+                obj5 = { offerId: "fileFinishedImporting" };
               }
               offerId = undefined;
               payment_gateway = undefined;

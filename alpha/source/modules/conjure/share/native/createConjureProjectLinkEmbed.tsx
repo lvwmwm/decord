@@ -189,7 +189,7 @@ export default function createConjureProjectLinkEmbed(applicationId, ticket, the
         stringResult3 = null;
         if (true === canMakeYourOwn) {
           const intl4 = tmp(1114).intl;
-          stringResult3 = intl4.string(tmp13(4434).ORN9V2);
+          stringResult3 = intl4.string(tmp13(4434)["wjP/aC"]);
         }
         return obj4;
       }

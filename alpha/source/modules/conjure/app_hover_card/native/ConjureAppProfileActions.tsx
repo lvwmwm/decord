@@ -40,6 +40,7 @@ export default function ConjureAppProfileActions(arg0) {
   let Button4;
   let editProject;
   let intl;
+  let intl2;
   let intl3;
   let intl4;
   let items;
@@ -50,9 +51,9 @@ export default function ConjureAppProfileActions(arg0) {
   let obj5;
   let obj7;
   let remixProject;
-  ({ guildId: require, linkRemix, onClose: importDefault } = arg0);
+  ({ guildId: require, onClose: importDefault } = arg0);
   let ownerProject;
-  ({ remixProject, editProject } = arg0);
+  ({ remixProject, editProject, linkRemix } = arg0);
   const tmp = closure_7();
   const tmp4 = require("useConjureAppProfileActions")(remixProject, editProject, linkRemix);
   ownerProject = tmp4.ownerProject;
@@ -98,7 +99,6 @@ export default function ConjureAppProfileActions(arg0) {
       items[1] = copyTicket(copyProject, obj6);
       obj8 = obj3;
     } else {
-      let ORN9V2;
       obj8 = { style: tmp.actions, children: items1 };
       let tmp11 = null;
       if (null != copyProject) {
@@ -119,24 +119,18 @@ export default function ConjureAppProfileActions(arg0) {
       }
       items1 = [tmp11, ];
       const obj11 = { style: tmp.action, children: copyTicket(Button2, obj12) };
-      Button2 = tmp5(tmp3[8]).Button;
-      const intl2 = tmp5(tmp3[9]).intl;
-      const string = intl2.string;
-      if (null != linkRemix) {
-        ORN9V2 = tmp2(tmp3[12])["wjP/aC"];
-      } else {
-        ORN9V2 = tmp2(tmp3[12]).ORN9V2;
-      }
       obj12 = {
         variant: "secondary",
         size: "md",
         grow: true,
-        text: string(ORN9V2),
+        text: intl2.string(require("module_4434")["wjP/aC"]),
         onPress() {
               importDefault();
               openConjureMakeYourOwnDefault(require);
             }
       };
+      Button2 = tmp5(tmp3[8]).Button;
+      intl2 = tmp5(tmp3[9]).intl;
       items1[1] = copyTicket(copyProject, obj11);
     }
     tmp8Result = tmp8(tmp9, obj8);

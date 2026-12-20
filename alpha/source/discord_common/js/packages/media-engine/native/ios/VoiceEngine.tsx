@@ -12,7 +12,7 @@ import size from "module_2" /* 2 */;
 
 let stateUpdate;
 
-const f86465 = (arg0) => {
+const f86472 = (arg0) => {
   let applyResult;
   if (c1 != null) {
     const items = [];
@@ -287,7 +287,7 @@ const f29079 = (input) => {
 };
 const VoiceEngine2 = VoiceEngineModule.VoiceEngine;
 let VoiceEngineEmitter = VoiceEngineModule.VoiceEngineEmitter;
-VoiceEngineEmitter.addListener("no-input-callback", f86465);
+VoiceEngineEmitter.addListener("no-input-callback", f86472);
 VoiceEngine2.setNoInputCallback = setNoInputCallback;
 const f29080 = (arg0) => {
   const items = [, ];
@@ -296,7 +296,7 @@ const f29080 = (arg0) => {
 };
 const VoiceEngine3 = VoiceEngineModule.VoiceEngine;
 const VoiceEngineEmitter2 = VoiceEngineModule.VoiceEngineEmitter;
-VoiceEngineEmitter2.addListener("on-voice", f86465);
+VoiceEngineEmitter2.addListener("on-voice", f86472);
 VoiceEngine3.setOnVoiceCallback = setNoInputCallback;
 const f29081 = (muted) => {
   const items = [muted.muted];
@@ -304,7 +304,7 @@ const f29081 = (muted) => {
 };
 const VoiceEngine4 = VoiceEngineModule.VoiceEngine;
 const VoiceEngineEmitter3 = VoiceEngineModule.VoiceEngineEmitter;
-VoiceEngineEmitter3.addListener("native-mute-state-changed", f86465);
+VoiceEngineEmitter3.addListener("native-mute-state-changed", f86472);
 VoiceEngine4.setOnNativeMuteChangedCallback = setNoInputCallback;
 const f29082 = (arg0) => {
   const items = [, , ];
@@ -313,7 +313,7 @@ const f29082 = (arg0) => {
 };
 const VoiceEngine5 = VoiceEngineModule.VoiceEngine;
 const VoiceEngineEmitter4 = VoiceEngineModule.VoiceEngineEmitter;
-VoiceEngineEmitter4.addListener("device-changed", f86465);
+VoiceEngineEmitter4.addListener("device-changed", f86472);
 VoiceEngine5.setDeviceChangeCallback = setNoInputCallback;
 const f29083 = (arg0) => {
   const items = [, ];
@@ -322,7 +322,7 @@ const f29083 = (arg0) => {
 };
 const VoiceEngine6 = VoiceEngineModule.VoiceEngine;
 const VoiceEngineEmitter5 = VoiceEngineModule.VoiceEngineEmitter;
-VoiceEngineEmitter5.addListener("volume-changed", f86465);
+VoiceEngineEmitter5.addListener("volume-changed", f86472);
 VoiceEngine6.setVolumeChangeCallback = setNoInputCallback;
 const f29084 = (arg0) => {
   const items = [, ];
@@ -331,17 +331,17 @@ const f29084 = (arg0) => {
 };
 const VoiceEngine7 = VoiceEngineModule.VoiceEngine;
 const VoiceEngineEmitter6 = VoiceEngineModule.VoiceEngineEmitter;
-VoiceEngineEmitter6.addListener("active-sinks-change", f86465);
+VoiceEngineEmitter6.addListener("active-sinks-change", f86472);
 VoiceEngine7.setActiveSinksChangeCallback = setNoInputCallback;
 const f29085 = () => [];
 const VoiceEngine8 = VoiceEngineModule.VoiceEngine;
 const VoiceEngineEmitter7 = VoiceEngineModule.VoiceEngineEmitter;
-VoiceEngineEmitter7.addListener("on-broadcast-requested", f86465);
+VoiceEngineEmitter7.addListener("on-broadcast-requested", f86472);
 VoiceEngine8.setBroadcastRequestCallback = setNoInputCallback;
 const f29086 = () => [];
 const VoiceEngine9 = VoiceEngineModule.VoiceEngine;
 const VoiceEngineEmitter8 = VoiceEngineModule.VoiceEngineEmitter;
-VoiceEngineEmitter8.addListener("on-broadcast-finished", f86465);
+VoiceEngineEmitter8.addListener("on-broadcast-finished", f86472);
 VoiceEngine9.setBroadcastFinishedCallback = setNoInputCallback;
 const f29087 = (appBundleIdentifier) => {
   const items = [appBundleIdentifier.appBundleIdentifier];
@@ -349,12 +349,12 @@ const f29087 = (appBundleIdentifier) => {
 };
 const VoiceEngine10 = VoiceEngineModule.VoiceEngine;
 const VoiceEngineEmitter9 = VoiceEngineModule.VoiceEngineEmitter;
-VoiceEngineEmitter9.addListener("on-broadcast-annotated", f86465);
+VoiceEngineEmitter9.addListener("on-broadcast-annotated", f86472);
 VoiceEngine10.setBroadcastAnnotatedCallback = setNoInputCallback;
 const f29088 = () => [];
 const VoiceEngine11 = VoiceEngineModule.VoiceEngine;
 const VoiceEngineEmitter10 = VoiceEngineModule.VoiceEngineEmitter;
-VoiceEngineEmitter10.addListener("on-broadcast-blocked", f86465);
+VoiceEngineEmitter10.addListener("on-broadcast-blocked", f86472);
 VoiceEngine11.setBroadcastBlockedCallback = setNoInputCallback;
 const f29089 = (isVisible) => {
   const items = [isVisible.isVisible];
@@ -362,7 +362,7 @@ const f29089 = (isVisible) => {
 };
 const VoiceEngine12 = VoiceEngineModule.VoiceEngine;
 const VoiceEngineEmitter11 = VoiceEngineModule.VoiceEngineEmitter;
-VoiceEngineEmitter11.addListener("on-broadcast-visibility-changed", f86465);
+VoiceEngineEmitter11.addListener("on-broadcast-visibility-changed", f86472);
 VoiceEngine12.setBroadcastVisibilityChangedCallback = setNoInputCallback;
 const f29090 = (mode) => {
   const items = [mode.mode];
@@ -370,7 +370,7 @@ const f29090 = (mode) => {
 };
 const VoiceEngine13 = VoiceEngineModule.VoiceEngine;
 const VoiceEngineEmitter12 = VoiceEngineModule.VoiceEngineEmitter;
-VoiceEngineEmitter12.addListener("system-microphone-mode-change", f86465);
+VoiceEngineEmitter12.addListener("system-microphone-mode-change", f86472);
 VoiceEngine13.setSystemMicrophoneModeChangeCallback = setNoInputCallback;
 const f29091 = (error) => {
   const items = [error.error];
@@ -378,14 +378,14 @@ const f29091 = (error) => {
 };
 const VoiceEngine14 = VoiceEngineModule.VoiceEngine;
 const VoiceEngineEmitter13 = VoiceEngineModule.VoiceEngineEmitter;
-VoiceEngineEmitter13.addListener("voice-processing-error-callback", f86465);
+VoiceEngineEmitter13.addListener("voice-processing-error-callback", f86472);
 VoiceEngine14.setVoiceProcessingErrorCallback = setNoInputCallback;
 const f29092 = (imgdata) => {
   const items = [imgdata.imgdata];
   return items;
 };
 const VoiceEngineEmitter14 = VoiceEngineModule.VoiceEngineEmitter;
-VoiceEngineEmitter14.addListener("on-broadcast-thumbnail", f86465);
+VoiceEngineEmitter14.addListener("on-broadcast-thumbnail", f86472);
 const setAudioInputInitializationCallback = setNoInputCallback;
 VoiceEngineModule.VoiceEngine.setBroadcastThumbnailCallback = (arg0, arg1, arg2, arg3) => {
   if (typeof setAudioInputInitializationCallback === "function") {
@@ -403,7 +403,7 @@ const f29094 = (arg0) => {
 let c1 = null;
 const VoiceEngine15 = VoiceEngineModule.VoiceEngine;
 const VoiceEngineEmitter15 = VoiceEngineModule.VoiceEngineEmitter;
-VoiceEngineEmitter15.addListener("audio-input-initialized", f86465);
+VoiceEngineEmitter15.addListener("audio-input-initialized", f86472);
 VoiceEngine15.setAudioInputInitializationCallback = setNoInputCallback;
 const VoiceEngine16 = VoiceEngineModule.VoiceEngine;
 VoiceEngine16.initializeEngine();

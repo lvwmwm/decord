@@ -87,7 +87,7 @@ export const HAPPENING_NOW_OFFLINE_PENALTY = -1000;
 export function filterHappeningNowCards(arr) {
   return arr.filter((voiceState) => {
     let blockedOrIgnored;
-    const f145679 = (discoverable) => false === discoverable.discoverable;
+    const f145705 = (discoverable) => false === discoverable.discoverable;
     let flag = false;
     if ("voiceState" in voiceState) {
       flag = false;
@@ -97,8 +97,8 @@ export function filterHappeningNowCards(arr) {
         if (null != channelId) {
           const _Object = Object;
           const values = Object.values(VoiceStateStore.getVoiceStatesForChannel(channelId));
-          flag = values.length > 0 && values.every(f145679);
-          const everyResult = values.length > 0 && values.every(f145679);
+          flag = values.length > 0 && values.every(f145705);
+          const everyResult = values.length > 0 && values.every(f145705);
         }
       }
     }

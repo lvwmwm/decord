@@ -36,7 +36,7 @@ function UserRow(userActivity) {
     const obj2 = { label: obj3.getName(user), subLabel: topUserOrGuildDescription, icon: React3(Avatar, obj4) };
     const TableRow = TableRow2.TableRow;
     obj3 = UserUtilsDefault;
-    obj4 = { size: native.AvatarSizes.SMALL, user, guildId: "apply" };
+    obj4 = { size: native.AvatarSizes.SMALL, user, guildId: "t" };
     Avatar = native.Avatar;
     return React3(TableRow, obj2);
   }

@@ -41,7 +41,7 @@ function GiftPurchaseSKUView(selectedSkuId) {
   let obj7;
   let tmp16;
   let tmp17;
-  const f116902 = () => {
+  const f116909 = () => {
     let items;
     if (null == c5) {
       items = ["Loading...", "Loading..."];
@@ -281,8 +281,8 @@ function GiftPurchaseSKUView(selectedSkuId) {
   obj7 = { isGift: true, options: { recipient_id: giftRecipientId, custom_message: giftMessage, gift_style: giftStyle } };
   closure_8 = tmp(14169)(obj6);
   const items5 = [product];
-  [tmp16, tmp17] = tmp3(obj.useMemo(f116902, items5), 2);
-  tmp3(obj.useMemo(f116902, items5), 2);
+  [tmp16, tmp17] = tmp3(obj.useMemo(f116909, items5), 2);
+  tmp3(obj.useMemo(f116909, items5), 2);
   if (!isFetching) {
     isFetching = first;
   }

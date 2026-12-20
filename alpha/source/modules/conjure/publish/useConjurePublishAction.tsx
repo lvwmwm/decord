@@ -35,7 +35,7 @@ let _require, set;
 
 let closure_14;
 let map1;
-const f101353 = () => {
+const f101360 = () => {
 
 };
 function approvalPending(id) {
@@ -576,7 +576,7 @@ obj = function _startPublish() {
                       closure_1_0(closure_1_2[28]);
                       const tmp2Result5 = closure_1_0(closure_1_2[16]);
                       const profile = fetchProfile(tmp2Result5.conjureProductionBotUserId(closure_4), { withMutualGuilds: true });
-                      profile.catch(f101353);
+                      profile.catch(f101360);
                     }
                     const tmp2Result6 = closure_1_0(closure_1_2[26]);
                     result = tmp2Result6.refreshPublishedProject(tmp6, { isPreview: false });
@@ -1043,15 +1043,15 @@ obj = function _continuePublish() {
             if (!projectPublishing.isProjectPublishing(closure_0)) {
               if ("consent_then_publish" === tmp53.intent) {
                 const requestConsent = platform.requestConsent;
-                let f144082 = requestConsent;
+                let f144108 = requestConsent;
                 if (requestConsent == null) {
-                  f144082 = (arg0) => closure_2_22(arg0, closure_1_4);
+                  f144108 = (arg0) => closure_2_22(arg0, closure_1_4);
                 }
                 setPreparingPublish(closure_0, true);
                 c8 = 2;
                 c9 = 3;
                 c10 = 1;
-                const obj4 = { value: f144082(closure_0), done: false };
+                const obj4 = { value: f144108(closure_0), done: false };
                 return obj4;
               } else {
                 closure_7 = closure_134_21(closure_0, c4);
@@ -1482,7 +1482,7 @@ export default function useConjurePublishAction(arg0, arg1) {
       UserActionCreators;
       const obj2 = conjureAppInServer;
       const profile = fetchProfile(obj2.conjureProductionBotUserId(tmp), { withMutualGuilds: true });
-      profile.catch(f101353);
+      profile.catch(f101360);
     }
   }, items3);
   application_id = undefined;

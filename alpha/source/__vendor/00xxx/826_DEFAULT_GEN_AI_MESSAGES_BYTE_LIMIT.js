@@ -222,7 +222,7 @@ export function truncateGenAiMessages(filteredMessages) {
       }
     }
   }
-  const f83005 = (content) => {
+  const f83012 = (content) => {
     let parts;
     let tmp2;
     const tmp = content && typeof content === "object";
@@ -236,7 +236,7 @@ export function truncateGenAiMessages(filteredMessages) {
         isArray = Array.isArray(content.content);
       }
       if (isArray) {
-        const obj2 = { content: content.map(f83005) };
+        const obj2 = { content: content.map(f83012) };
         const merged = Object.assign(content);
         content = content.content;
         tmp9 = obj2;
@@ -267,7 +267,7 @@ export function truncateGenAiMessages(filteredMessages) {
         if (tmp9 == null) {
           tmp19 = content;
         }
-        const obj3 = { parts: parts.map(f83005) };
+        const obj3 = { parts: parts.map(f83012) };
         const merged2 = Object.assign(tmp19);
         parts = content.parts;
         tmp18 = obj3;
@@ -294,7 +294,7 @@ export function truncateGenAiMessages(filteredMessages) {
     tmp2 = filteredMessages;
     if (0 !== filteredMessages.length) {
       let items = [filteredMessages[filteredMessages.length - 1]];
-      let mapped = items.map(f83005);
+      let mapped = items.map(f83012);
       const first = mapped[0];
       if (typeof jsonBytes === "function") {
         const _JSON = JSON;

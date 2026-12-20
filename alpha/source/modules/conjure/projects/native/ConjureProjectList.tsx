@@ -1,7 +1,7 @@
 // Module ID: 19724
 // Function ID: 19725
 // Name: ConjureProjectList
-// Dependencies: [5, 32, 19, 17, 5163, 21, 575, 5299, 1661, 5853, 6763, 7488, 1114, 4434, 14208, 13256, 5827, 19725, 19726, 6959, 9183, 5818, 5438, 1636, 1382, 19727, 19409, 19368, 1508, 504, 19728, 5838, 5844, 14871, 19374, 11156, 19715, 19704, 19712, 19729, 5736, 11152, 11157, 10903, 19395, 8173, 7489, 12755, 5841, 7884, 6769, 10701, 19731, 19732, 13552, 5811, 19693, 19716, 13525, 17406, 2]
+// Dependencies: [5, 32, 19, 17, 5163, 21, 575, 5299, 1661, 5853, 6763, 7488, 1114, 4434, 14208, 13256, 5827, 19725, 19726, 6959, 9183, 5818, 5438, 1636, 1382, 19727, 19409, 19368, 1508, 504, 19728, 5838, 5844, 14871, 19374, 11156, 19715, 19704, 19712, 19729, 5736, 11152, 11157, 10903, 19395, 8173, 7489, 12755, 5841, 7884, 6769, 10701, 19731, 19732, 13552, 5811, 19692, 19716, 13525, 17406, 2]
 // Exports: default
 
 // Module 19724 (ConjureProjectList)
@@ -63,7 +63,7 @@ const useConjureLandingModelCatalogDefault = tmp9(11156);
 const ConjureLandingModelChoices = tmp(11157);
 const ChatInputActionButtonDefault = tmp9(13525);
 const useAnimatedKeyboardHeightDefault = tmp9(19368);
-const ConjureNativeComposerDefault = tmp9(19693);
+const ConjureNativeComposerDefault = tmp9(19692);
 const useConjureNativeHomeCreateDefault = tmp9(19715);
 const useConjureServerProjectsDefault = tmp9(19728);
 const ConjureProjectListGradientDefault = tmp9(19731);

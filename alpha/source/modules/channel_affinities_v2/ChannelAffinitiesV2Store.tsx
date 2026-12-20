@@ -9,7 +9,7 @@ import DispatcherDefault from "Dispatcher" /* 572 */;
 import ChannelAffinitiesV2Constants from "ChannelAffinitiesV2Constants" /* 18943 */;
 import size from "module_2" /* 2 */;
 
-const f118769 = (channelId) => {
+const f118776 = (channelId) => {
   const items = [channelId.channelId, channelId];
   return items;
 };
@@ -29,7 +29,7 @@ class ChannelAffinitiesV2Store extends PersistedStore {
       channelAffinities = obj.channelAffinities;
       const self = this;
       const self2 = this;
-      new Map(channelAffinities.map(f118769));
+      new Map(channelAffinities.map(f118776));
     }
   }
   shouldFetch() {
@@ -87,7 +87,7 @@ const obj2 = {
     c2 = false;
     obj.channelAffinities = affineChannels;
     const channelAffinities = obj.channelAffinities;
-    map = new Map(channelAffinities.map(f118769));
+    map = new Map(channelAffinities.map(f118776));
   },
   LOAD_CHANNEL_AFFINITIES_V2_FAILURE: function handleLoadChannelAffinitiesFailure() {
     c2 = false;

@@ -12,7 +12,7 @@ import size from "module_2" /* 2 */;
 const require = globalThis.__r;
 let _require, dependencyMap;
 
-const f115357 = () => purchases.purchases;
+const f115364 = () => purchases.purchases;
 let useMemo = react.useMemo;
 let closure_4 = { NOT_PURCHASED: 0, [0]: "NOT_PURCHASED", PARTIAL_OWNED_BUNDLE: 1, [1]: "PARTIAL_OWNED_BUNDLE", PURCHASED: 2, [2]: "PURCHASED" };
 const result = size.fileFinishedImporting("modules/collectibles/hooks/usePurchasedProductsSort.tsx");
@@ -23,7 +23,7 @@ export function usePurchasedProductsSort(memo) {
   _require = memo;
   const obj = require("useStateFromStores");
   let items = [CollectiblesPurchaseStore];
-  const stateFromStores = obj.useStateFromStores(items, f115357);
+  const stateFromStores = obj.useStateFromStores(items, f115364);
   const items1 = [stateFromStores];
   const tmp2 = useMemo(() => {
     const items = [...stateFromStores];
@@ -97,7 +97,7 @@ export function usePurchasedSkuIdsSort(arg0, arg1) {
   dependencyMap = arg1;
   let obj = require("useStateFromStores");
   let items = [CollectiblesPurchaseStore];
-  const stateFromStores = obj.useStateFromStores(items, f115357);
+  const stateFromStores = obj.useStateFromStores(items, f115364);
   const items1 = [stateFromStores];
   const tmp2 = useMemo(() => {
     const items = [...stateFromStores];

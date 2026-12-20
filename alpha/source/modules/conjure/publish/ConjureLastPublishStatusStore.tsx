@@ -109,7 +109,7 @@ let obj2 = {
     const statuses1 = closure_3.statuses;
     const obj3 = { statuses: items.slice(-20) };
     items = [];
-    items[HermesBuiltin.arraySpread(items, statuses1.filter((projectId) => projectId.projectId !== f95263), 0)] = { projectId, status };
+    items[HermesBuiltin.arraySpread(items, statuses1.filter((projectId) => projectId.projectId !== f95270), 0)] = { projectId, status };
     closure_3 = obj3;
   },
   CONJURE_PROJECT_DELETE_SUCCESS: function handleProjectDeleteSuccess(projectId) {
