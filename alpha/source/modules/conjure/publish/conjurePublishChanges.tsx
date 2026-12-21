@@ -1,16 +1,16 @@
-// Module ID: 19436
-// Function ID: 19437
+// Module ID: 19442
+// Function ID: 19443
 // Name: conjurePublishChanges
-// Dependencies: [5, 19, 2173, 5151, 5206, 5163, 5231, 5241, 1391, 5453, 19417, 7897, 1071, 5454, 12684, 1114, 4434, 19418, 19419, 7887, 10939, 7884, 7924, 5924, 504, 12, 7899, 2]
+// Dependencies: [5, 19, 2173, 5151, 5206, 5163, 5231, 5241, 1391, 5453, 19423, 7897, 1071, 5454, 12731, 1114, 4434, 19424, 19425, 7887, 10939, 7884, 7924, 5924, 504, 12, 7899, 2]
 // Exports: conjurePublishChangesListed, conjurePublishIdentityKnown, readConjureRemovedAppChannels, useConjurePublishChanges
 
-// Module 19436 (conjurePublishChanges)
+// Module 19442 (conjurePublishChanges)
 import Constants from "Constants" /* 1071 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5454 */;
 import conjureAppInServer from "conjureAppInServer" /* 7924 */;
 import ConjurePublishTypes from "ConjurePublishTypes" /* 10939 */;
-import conjurePendingViewPlacement from "conjurePendingViewPlacement" /* 19418 */;
-import conjureViewPlacement from "conjureViewPlacement" /* 19419 */;
+import conjurePendingViewPlacement from "conjurePendingViewPlacement" /* 19424 */;
+import conjureViewPlacement from "conjureViewPlacement" /* 19425 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;
@@ -21,7 +21,7 @@ import PermissionStore from "PermissionStore" /* 5231 */;
 import RelationshipStore from "RelationshipStore" /* 5241 */;
 import UserStore from "UserStore" /* 1391 */;
 import ConjureProjectStore_mod from "ConjureProjectStore" /* 5453 */;
-import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 19417 */;
+import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 19423 */;
 import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7897 */;
 import size from "module_2" /* 2 */;
 
@@ -958,7 +958,7 @@ export function useConjurePublishChanges(id) {
   const stateFromStoresObject = obj.useStateFromStoresObject(items, () => {
     obj = readConjurePublishChangesInput(id);
     if (obj == null) {
-      obj = { project: null, status: null, liveApplication: null, previewApplication: null, pendingBotPermissions: null, liveCoverImage: "t", previewCoverImage: "AnalyticEvents", removedBotPermissions: true };
+      obj = { project: null, status: null, liveApplication: null, previewApplication: null, pendingBotPermissions: null, liveCoverImage: "t", previewCoverImage: "backgroundColor", removedBotPermissions: null };
     }
     return obj;
   }, items1);

@@ -1,10 +1,10 @@
-// Module ID: 19773
-// Function ID: 19774
+// Module ID: 19779
+// Function ID: 19780
 // Name: AppChannel
-// Dependencies: [19, 17, 19774, 1071, 21, 575, 5299, 19366, 2029, 11977, 7420, 19440, 19775, 16801, 19439, 12675, 7804, 5867, 12677, 12681, 19778, 7966, 19779, 19782, 1114, 7735, 6023, 1418, 11144, 5841, 5482, 19783, 9191, 11215, 19784, 11943, 2]
+// Dependencies: [19, 17, 19780, 1071, 21, 575, 5299, 19371, 2029, 12020, 7420, 19446, 19781, 16806, 19445, 12720, 7804, 5867, 12724, 12728, 19784, 7966, 19785, 19788, 1114, 7735, 6023, 1418, 11187, 5841, 5482, 19789, 9191, 11258, 19790, 11986, 2]
 // Exports: default
 
-// Module 19773 (AppChannel)
+// Module 19779 (AppChannel)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -16,15 +16,15 @@ import FastImageDefault from "FastImage" /* 6023 */;
 import ApplicationActionCreators from "ApplicationActionCreators" /* 7735 */;
 import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7966 */;
 import openChannelSecondaryViewChat from "openChannelSecondaryViewChat" /* 9191 */;
-import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 11144 */;
-import conjureDMAppChannel from "conjureDMAppChannel" /* 11215 */;
-import useChannelContentGate from "useChannelContentGate" /* 11943 */;
-import InsetFrame from "InsetFrame" /* 19366 */;
-import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19440 */;
-import ConjureFrameUpdateStore from "ConjureFrameUpdateStore" /* 19774 */;
-import FrameSurfaceState from "FrameSurfaceState" /* 19782 */;
-import useAppChannelClosedDefault from "useAppChannelClosed" /* 19783 */;
-import useChannelAppFrameTeardownDefault from "useChannelAppFrameTeardown" /* 19784 */;
+import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 11187 */;
+import conjureDMAppChannel from "conjureDMAppChannel" /* 11258 */;
+import useChannelContentGate from "useChannelContentGate" /* 11986 */;
+import InsetFrame from "InsetFrame" /* 19371 */;
+import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19446 */;
+import ConjureFrameUpdateStore from "ConjureFrameUpdateStore" /* 19780 */;
+import FrameSurfaceState from "FrameSurfaceState" /* 19788 */;
+import useAppChannelClosedDefault from "useAppChannelClosed" /* 19789 */;
+import useChannelAppFrameTeardownDefault from "useChannelAppFrameTeardown" /* 19790 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5299 */;
@@ -294,7 +294,7 @@ export default function ConnectedAppChannel(channel) {
     result = tmpResult2.renderChannelContentGate(channelContentGate);
   } else if (null == application_id) {
     const obj2 = { heading: intl.string(intl6.t.tU5fiM), description: intl2.string(intl6.t.E94mJf) };
-    const FrameSurfaceExplanation = tmp(19782).FrameSurfaceExplanation;
+    const FrameSurfaceExplanation = tmp(19788).FrameSurfaceExplanation;
     intl = tmp(1114).intl;
     intl2 = tmp(1114).intl;
     result = metroImportDefault(FrameSurfaceExplanation, obj2);

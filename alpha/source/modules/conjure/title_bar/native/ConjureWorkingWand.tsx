@@ -1,10 +1,10 @@
-// Module ID: 14866
-// Function ID: 14867
+// Module ID: 14911
+// Function ID: 14912
 // Name: ConjureWorkingWand
-// Dependencies: [19, 17, 5300, 21, 1661, 671, 575, 8176, 5299, 504, 5853, 14867, 2]
+// Dependencies: [19, 17, 5300, 21, 1661, 671, 575, 8176, 5299, 504, 5853, 14912, 2]
 // Exports: default
 
-// Module 14866 (ConjureWorkingWand)
+// Module 14911 (ConjureWorkingWand)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import _mod1661 from "module_1661" /* 1661 */;

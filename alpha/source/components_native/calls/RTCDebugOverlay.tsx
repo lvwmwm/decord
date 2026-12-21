@@ -1,10 +1,10 @@
-// Module ID: 14777
-// Function ID: 14778
+// Module ID: 14822
+// Function ID: 14823
 // Name: RTCDebugOverlay
-// Dependencies: [19, 17, 5151, 5163, 5495, 5522, 5884, 1391, 5503, 21, 5299, 5296, 575, 1189, 504, 5924, 14778, 5523, 7692, 5841, 1114, 2]
+// Dependencies: [19, 17, 5151, 5163, 5495, 5522, 5884, 1391, 5503, 21, 5299, 5296, 575, 1189, 504, 5924, 14823, 5523, 7692, 5841, 1114, 2]
 // Exports: default
 
-// Module 14777 (RTCDebugOverlay)
+// Module 14822 (RTCDebugOverlay)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
@@ -13,7 +13,7 @@ import Constants from "Constants" /* 5503 */;
 import RTCDebugActionCreatorsAll from "RTCDebugActionCreators" /* 5523 */;
 import components_Button_Button from "components/Button/Button" /* 5841 */;
 import common_SafeAreaView from "common/SafeAreaView" /* 7692 */;
-import RTCConnectionUtilsDefault from "RTCConnectionUtils" /* 14778 */;
+import RTCConnectionUtilsDefault from "RTCConnectionUtils" /* 14823 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ChannelStore from "ChannelStore" /* 5151 */;

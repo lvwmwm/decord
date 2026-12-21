@@ -1,9 +1,9 @@
-// Module ID: 12836
-// Function ID: 12837
+// Module ID: 12881
+// Function ID: 12882
 // Name: TransferOwnershipModalActionCreators
-// Dependencies: [5875, 12837, 2127, 2]
+// Dependencies: [5875, 12882, 2127, 2]
 
-// Module 12836 (TransferOwnershipModalActionCreators)
+// Module 12881 (TransferOwnershipModalActionCreators)
 import asyncRequire from "asyncRequire" /* 2127 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5875 */;
 import size from "module_2" /* 2 */;
@@ -13,7 +13,7 @@ let obj = {
   open(guild, toUser) {
     const obj = ModalActionCreatorsDefault;
     const obj2 = { guild, toUser };
-    obj.pushLazy(asyncRequire(12837, dependencyMap.paths), obj2, TRANSFER_OWNERSHIP_MODAL_KEY);
+    obj.pushLazy(asyncRequire(12882, dependencyMap.paths), obj2, TRANSFER_OWNERSHIP_MODAL_KEY);
   },
   close() {
     const obj = ModalActionCreatorsDefault;

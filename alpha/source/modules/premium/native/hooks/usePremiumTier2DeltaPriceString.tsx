@@ -1,10 +1,10 @@
-// Module ID: 14453
-// Function ID: 14454
+// Module ID: 14498
+// Function ID: 14499
 // Name: usePremiumTier2DeltaPriceString
 // Dependencies: [19, 6091, 6106, 1393, 10228, 8693, 1382, 6095, 5115, 504, 2]
 // Exports: usePremiumTier2DeltaPriceString
 
-// Module 14453 (usePremiumTier2DeltaPriceString)
+// Module 14498 (usePremiumTier2DeltaPriceString)
 import PremiumConstants from "PremiumConstants" /* 1393 */;
 import NativeCheckoutStore from "NativeCheckoutStore" /* 6091 */;
 import ProductIds from "ProductIds" /* 8693 */;

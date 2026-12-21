@@ -1,7 +1,7 @@
 // Module ID: 9989
 // Function ID: 9990
 // Name: useRefocusOrLaunchActivity
-// Dependencies: [5, 19, 5480, 5150, 5481, 7735, 504, 9990, 10001, 11034, 2]
+// Dependencies: [5, 19, 5480, 5150, 5481, 7735, 504, 9990, 10001, 11077, 2]
 // Exports: default
 
 // Module 9989 (useRefocusOrLaunchActivity)

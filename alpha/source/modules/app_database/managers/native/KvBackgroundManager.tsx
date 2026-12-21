@@ -1,15 +1,15 @@
-// Module ID: 20598
-// Function ID: 20599
+// Module ID: 20604
+// Function ID: 20605
 // Name: KvBackgroundManager
-// Dependencies: [32, 5, 13672, 9839, 9840, 1088, 3, 7687, 20599, 11352, 1382, 5178, 5179, 5195, 2]
+// Dependencies: [32, 5, 13717, 9839, 9840, 1088, 3, 7687, 20605, 11395, 1382, 5178, 5179, 5195, 2]
 
-// Module 20598 (KvBackgroundManager)
+// Module 20604 (KvBackgroundManager)
 import LoggerDefault from "Logger" /* 3 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import reportMalformedStorageValuesDefault from "reportMalformedStorageValues" /* 20599 */;
+import reportMalformedStorageValuesDefault from "reportMalformedStorageValues" /* 20605 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import MultiAccountStore from "MultiAccountStore" /* 13672 */;
+import MultiAccountStore from "MultiAccountStore" /* 13717 */;
 import SaveableChannelsStore_mod from "SaveableChannelsStore" /* 9839 */;
 import FileSystemStore from "FileSystemStore" /* 9840 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;

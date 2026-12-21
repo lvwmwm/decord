@@ -1,17 +1,17 @@
-// Module ID: 12721
-// Function ID: 12722
+// Module ID: 12766
+// Function ID: 12767
 // Name: authorizeCallback
-// Dependencies: [12676, 5875, 7984, 2127, 1383, 12722, 6047, 1091, 6015, 2]
+// Dependencies: [12721, 5875, 7984, 2127, 1383, 12767, 6047, 1091, 6015, 2]
 // Exports: default
 
-// Module 12721 (authorizeCallback)
+// Module 12766 (authorizeCallback)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import URLUtilsDefault from "URLUtils" /* 1383 */;
 import asyncRequire from "asyncRequire" /* 2127 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5875 */;
 import LinkingDefault from "Linking" /* 6015 */;
 import BrowserManager from "BrowserManager" /* 6047 */;
-import Constants from "Constants" /* 12676 */;
+import Constants from "Constants" /* 12721 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -43,7 +43,7 @@ export default function authorizeCallback(arg0) {
           if (null != pathname.match(re5)) {
             const obj3 = { application: tmp, guild: tmp2 };
             const tmp8Result4 = ModalActionCreatorsDefault;
-            tmp8Result4.pushLazy(asyncRequire(12722, dependencyMap.paths), obj3, _false);
+            tmp8Result4.pushLazy(asyncRequire(12767, dependencyMap.paths), obj3, _false);
           } else if (null != pathname.match(re6)) {
             if (!canceled) {
               const pushLazy = ModalActionCreatorsDefault.pushLazy;

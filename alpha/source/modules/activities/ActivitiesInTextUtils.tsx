@@ -1,10 +1,10 @@
-// Module ID: 11074
-// Function ID: 11075
+// Module ID: 11117
+// Function ID: 11118
 // Name: ActivitiesInTextUtils
 // Dependencies: [5151, 5231, 1082, 1092, 504, 2]
 // Exports: getIsAppLauncherEnabled, isActivitiesInTextEnabled, useIsActivitiesInTextEnabled, useIsAppLauncherEnabled
 
-// Module 11074 (ActivitiesInTextUtils)
+// Module 11117 (ActivitiesInTextUtils)
 import Constants from "Constants" /* 1082 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import ChannelStore from "ChannelStore" /* 5151 */;

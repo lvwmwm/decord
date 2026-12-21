@@ -1,16 +1,16 @@
-// Module ID: 15139
-// Function ID: 15140
+// Module ID: 15184
+// Function ID: 15185
 // Name: VoiceChannelBadge
-// Dependencies: [17, 5151, 5231, 5491, 1071, 15140, 6822, 5953, 5970, 2]
+// Dependencies: [17, 5151, 5231, 5491, 1071, 15185, 6822, 5953, 5970, 2]
 // Exports: createVoiceChannelBadge
 
-// Module 15139 (VoiceChannelBadge)
+// Module 15184 (VoiceChannelBadge)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import shouldAgeVerifyForAgeGate from "shouldAgeVerifyForAgeGate" /* 5953 */;
 import AgeGateUtils from "AgeGateUtils" /* 5970 */;
 import utils_ChannelUtils from "utils/ChannelUtils" /* 6822 */;
-import VoiceChannelBadgeExperiment from "VoiceChannelBadgeExperiment" /* 15140 */;
+import VoiceChannelBadgeExperiment from "VoiceChannelBadgeExperiment" /* 15185 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import PermissionStore from "PermissionStore" /* 5231 */;
 import VoiceStateStore from "VoiceStateStore" /* 5491 */;

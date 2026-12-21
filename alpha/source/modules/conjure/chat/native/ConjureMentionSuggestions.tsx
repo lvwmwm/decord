@@ -1,10 +1,10 @@
-// Module ID: 19696
-// Function ID: 19697
+// Module ID: 19702
+// Function ID: 19703
 // Name: ConjureMentionSuggestions
-// Dependencies: [19, 21, 5299, 575, 7015, 1114, 4434, 6924, 1189, 5499, 11025, 2]
+// Dependencies: [19, 21, 5299, 575, 7015, 1114, 4434, 6924, 1189, 5499, 11068, 2]
 // Exports: default
 
-// Module 19696 (ConjureMentionSuggestions)
+// Module 19702 (ConjureMentionSuggestions)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import _modDef4434 from "module_4434" /* 4434 */;
@@ -60,7 +60,7 @@ export default function ConjureMentionSuggestions(arg0) {
                 }
               };
               const TableRow = require("TableRow").TableRow;
-              obj2 = { user: user.user, size: require("native").AvatarSizes.XSMALL, guildId: "t" };
+              obj2 = { user: user.user, size: require("native").AvatarSizes.XSMALL, guildId: "backgroundColor" };
               Avatar = require("native").Avatar;
               obj3 = require("UserUtils");
               return closure_1_3(TableRow, obj, user.user.id);

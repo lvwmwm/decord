@@ -1,10 +1,10 @@
-// Module ID: 17490
-// Function ID: 17491
+// Module ID: 17495
+// Function ID: 17496
 // Name: useIsCarouselInView
 // Dependencies: [32, 19, 1502, 2]
 // Exports: default
 
-// Module 17490 (useIsCarouselInView)
+// Module 17495 (useIsCarouselInView)
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

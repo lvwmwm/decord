@@ -1,10 +1,10 @@
-// Module ID: 12698
-// Function ID: 12699
+// Module ID: 12745
+// Function ID: 12746
 // Name: buildConjureProjectLink
 // Dependencies: [2]
 // Exports: default
 
-// Module 12698 (buildConjureProjectLink)
+// Module 12745 (buildConjureProjectLink)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/share/buildConjureProjectLink.tsx");

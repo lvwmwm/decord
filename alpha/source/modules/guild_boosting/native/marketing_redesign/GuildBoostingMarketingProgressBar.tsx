@@ -1,16 +1,16 @@
-// Module ID: 15456
-// Function ID: 15457
+// Module ID: 15461
+// Function ID: 15462
 // Name: GuildBoostingMarketingProgressBar
-// Dependencies: [32, 19, 17, 5300, 1071, 21, 5299, 15457, 575, 6116, 563, 1661, 1714, 8587, 5838, 5854, 5306, 2]
+// Dependencies: [32, 19, 17, 5300, 1071, 21, 5299, 15462, 575, 6116, 563, 1661, 1714, 8587, 5838, 5854, 5306, 2]
 // Exports: default
 
-// Module 15456 (GuildBoostingMarketingProgressBar)
+// Module 15461 (GuildBoostingMarketingProgressBar)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import spring_spring from "spring/spring" /* 5838 */;
 import GuildBoostingUtils from "GuildBoostingUtils" /* 8587 */;
-import GuildBoostingMarketingProgressBarMarker from "GuildBoostingMarketingProgressBarMarker" /* 15457 */;
+import GuildBoostingMarketingProgressBarMarker from "GuildBoostingMarketingProgressBarMarker" /* 15462 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5300 */;

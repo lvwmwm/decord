@@ -1,9 +1,9 @@
-// Module ID: 11750
-// Function ID: 11751
+// Module ID: 11793
+// Function ID: 11794
 // Name: ImageCarousel
-// Dependencies: [19, 17, 8349, 8356, 11751, 21, 5299, 575, 1661, 5853, 1189, 5838, 504, 11752, 11757, 38, 6637, 1114, 11796, 10857, 5827, 8040, 7053, 6933, 11312, 7388, 1502, 10065, 11758, 6636, 2]
+// Dependencies: [19, 17, 8349, 8356, 11794, 21, 5299, 575, 1661, 5853, 1189, 5838, 504, 11795, 11800, 38, 6637, 1114, 11839, 10857, 5827, 8040, 7053, 6933, 11355, 7388, 1502, 10065, 11801, 6636, 2]
 
-// Module 11750 (ImageCarousel)
+// Module 11793 (ImageCarousel)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
@@ -20,15 +20,15 @@ import AssetRegistryDefault from "AssetRegistry" /* 7388 */;
 import PlayIcon from "PlayIcon" /* 8040 */;
 import DraftStore from "DraftStore" /* 8349 */;
 import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10065 */;
-import AttachmentPreviewDefault from "AttachmentPreview" /* 11312 */;
-import showUploadPreviewActionSheetDefault from "showUploadPreviewActionSheet" /* 11752 */;
-import trackMediaDraftActionsOpened from "trackMediaDraftActionsOpened" /* 11757 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11758 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 11796 */;
+import AttachmentPreviewDefault from "AttachmentPreview" /* 11355 */;
+import showUploadPreviewActionSheetDefault from "showUploadPreviewActionSheet" /* 11795 */;
+import trackMediaDraftActionsOpened from "trackMediaDraftActionsOpened" /* 11800 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11801 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 11839 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UploadAttachmentStore from "UploadAttachmentStore" /* 8356 */;
-import ImageCarouselConstants from "ImageCarouselConstants" /* 11751 */;
+import ImageCarouselConstants from "ImageCarouselConstants" /* 11794 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;

@@ -1,7 +1,7 @@
 // Module ID: 10635
 // Function ID: 10636
 // Name: SocialLayerStorefrontNativeActionCreators
-// Dependencies: [5, 7925, 8870, 502, 6696, 1071, 21, 5735, 1114, 4304, 8877, 2195, 10507, 10508, 5875, 10636, 2127, 10640, 10655, 14161, 2]
+// Dependencies: [5, 7925, 8870, 502, 6696, 1071, 21, 5735, 1114, 4304, 8877, 2195, 10507, 10508, 5875, 10636, 2127, 10640, 10655, 14206, 2]
 // Exports: closeSocialLayerStorefrontGiftModal, closeSocialLayerStorefrontProductDetailsModal, openSocialLayerStorefrontGiftModal, openSocialLayerStorefrontProductDetailsModal, openSocialLayerStorefrontProductGiftPurchaseSuccessModal, openSocialLayerStorefrontProductSelfPurchaseSuccessModal, openSocialLayerStorefrontUnsupportedOnMobileAlert, toggleSocialLayerStorefrontWishlist
 
 // Module 10635 (SocialLayerStorefrontNativeActionCreators)
@@ -212,7 +212,7 @@ export function openSocialLayerStorefrontProductSelfPurchaseSuccessModal(arg0) {
   obj = actions_AlertActionCreatorsDefault;
   const obj2 = {
     importer() {
-      const promise = asyncRequire(14161, dependencyMap.paths);
+      const promise = asyncRequire(14206, dependencyMap.paths);
       return promise.then((SocialLayerStorefrontProductSelfPurchaseSuccessModal) => {
         closure_0 = SocialLayerStorefrontProductSelfPurchaseSuccessModal.SocialLayerStorefrontProductSelfPurchaseSuccessModal;
         return (arg0) => {
@@ -231,7 +231,7 @@ export function openSocialLayerStorefrontProductGiftPurchaseSuccessModal(arg0) {
   obj = actions_AlertActionCreatorsDefault;
   const obj2 = {
     importer() {
-      const promise = asyncRequire(14161, dependencyMap.paths);
+      const promise = asyncRequire(14206, dependencyMap.paths);
       return promise.then((SocialLayerStorefrontProductGiftPurchaseSuccessModal) => {
         closure_0 = SocialLayerStorefrontProductGiftPurchaseSuccessModal.SocialLayerStorefrontProductGiftPurchaseSuccessModal;
         return (arg0) => {

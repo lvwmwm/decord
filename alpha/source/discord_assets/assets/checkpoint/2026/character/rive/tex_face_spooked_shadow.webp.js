@@ -1,8 +1,8 @@
-// Module ID: 13045
-// Function ID: 13046
+// Module ID: 13090
+// Function ID: 13091
 // Dependencies: [2]
 
-// Module 13045
+// Module 13090
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_face_spooked_shadow.webp.js");

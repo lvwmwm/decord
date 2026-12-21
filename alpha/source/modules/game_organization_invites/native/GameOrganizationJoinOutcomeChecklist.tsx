@@ -1,15 +1,15 @@
-// Module ID: 12634
-// Function ID: 12635
+// Module ID: 12677
+// Function ID: 12678
 // Name: GameOrganizationJoinOutcomeChecklist
-// Dependencies: [19, 17, 21, 5299, 575, 12629, 7750, 6045, 7041, 5826, 5827, 2]
+// Dependencies: [19, 17, 21, 5299, 575, 12672, 7750, 6045, 7041, 5826, 5827, 2]
 // Exports: default
 
-// Module 12634 (GameOrganizationJoinOutcomeChecklist)
+// Module 12677 (GameOrganizationJoinOutcomeChecklist)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Stack_Stack from "Stack/Stack" /* 5826 */;
 import Text_Text from "Text/Text" /* 5827 */;
-import useGameOrganizationJoinOutcome from "useGameOrganizationJoinOutcome" /* 12629 */;
+import useGameOrganizationJoinOutcome from "useGameOrganizationJoinOutcome" /* 12672 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5299 */;

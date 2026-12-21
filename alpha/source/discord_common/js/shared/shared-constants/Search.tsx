@@ -1,9 +1,9 @@
-// Module ID: 19865
-// Function ID: 19866
+// Module ID: 19871
+// Function ID: 19872
 // Name: Search
 // Dependencies: [2]
 
-// Module 19865 (Search)
+// Module 19871 (Search)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/Search.tsx");

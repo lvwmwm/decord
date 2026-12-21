@@ -1,10 +1,10 @@
-// Module ID: 17812
-// Function ID: 17813
+// Module ID: 17817
+// Function ID: 17818
 // Name: useMessagePreviews
-// Dependencies: [1234, 5478, 5127, 504, 9196, 9189, 17813, 2]
+// Dependencies: [1234, 5478, 5127, 504, 9196, 9189, 17818, 2]
 // Exports: default, useMessagePreviewSetting
 
-// Module 17812 (useMessagePreviews)
+// Module 17817 (useMessagePreviews)
 import useIsNsfwGatedDefault from "useIsNsfwGated" /* 9196 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import ReadStateStore from "ReadStateStore" /* 5478 */;
@@ -14,7 +14,7 @@ const require = globalThis.__r;
 let _require;
 
 let tmp5;
-const useLatestChannelMessageDefault = tmp5(17813);
+const useLatestChannelMessageDefault = tmp5(17818);
 const result = size.fileFinishedImporting("modules/main_tabs_v2/useMessagePreviews.tsx");
 
 export default function useMessagePreview(guild_id, arg1) {

@@ -1,10 +1,10 @@
-// Module ID: 14864
-// Function ID: 14865
+// Module ID: 14909
+// Function ID: 14910
 // Name: getIconSize
 // Dependencies: [2]
 // Exports: getIconSize
 
-// Module 14864 (getIconSize)
+// Module 14909 (getIconSize)
 import size_mod from "module_2" /* 2 */;
 
 const ICON_SIZE = { xxs: 12, xs: 16, sm: 18, md: 24, lg: 32, custom: "fileBytes", refresh_sm: true };

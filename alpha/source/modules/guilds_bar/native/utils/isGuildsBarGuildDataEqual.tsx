@@ -1,10 +1,10 @@
-// Module ID: 18992
-// Function ID: 18993
+// Module ID: 18997
+// Function ID: 18998
 // Name: isGuildsBarGuildDataEqual
 // Dependencies: [2]
 // Exports: default
 
-// Module 18992 (isGuildsBarGuildDataEqual)
+// Module 18997 (isGuildsBarGuildDataEqual)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guilds_bar/native/utils/isGuildsBarGuildDataEqual.tsx");

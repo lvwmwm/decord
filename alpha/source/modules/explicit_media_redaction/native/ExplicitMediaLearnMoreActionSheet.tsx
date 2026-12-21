@@ -1,10 +1,10 @@
-// Module ID: 12873
-// Function ID: 12874
+// Module ID: 12918
+// Function ID: 12919
 // Name: ExplicitMediaLearnMoreActionSheet
-// Dependencies: [19, 17, 6630, 1071, 21, 5299, 575, 12874, 5954, 8745, 8341, 5736, 6015, 2197, 8107, 1114, 3750, 5964, 12408, 2127, 7720, 8118, 5827, 5841, 2]
+// Dependencies: [19, 17, 6630, 1071, 21, 5299, 575, 12919, 5954, 8745, 8341, 5736, 6015, 2197, 8107, 1114, 3750, 5964, 12451, 2127, 7720, 8118, 5827, 5841, 2]
 // Exports: default
 
-// Module 12873 (ExplicitMediaLearnMoreActionSheet)
+// Module 12918 (ExplicitMediaLearnMoreActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl11 from "intl" /* 1114 */;

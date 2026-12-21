@@ -1,14 +1,14 @@
-// Module ID: 18111
-// Function ID: 18112
+// Module ID: 18116
+// Function ID: 18117
 // Name: InventoryIcon
-// Dependencies: [19, 21, 575, 6022, 18112, 2]
+// Dependencies: [19, 21, 575, 6022, 18117, 2]
 // Exports: InventoryIcon
 
-// Module 18111 (InventoryIcon)
+// Module 18116 (InventoryIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6022 */;
-import AssetRegistry from "AssetRegistry" /* 18112 */;
+import AssetRegistry from "AssetRegistry" /* 18117 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

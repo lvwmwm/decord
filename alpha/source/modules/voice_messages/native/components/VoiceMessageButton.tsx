@@ -1,9 +1,9 @@
-// Module ID: 13545
-// Function ID: 13546
+// Module ID: 13590
+// Function ID: 13591
 // Name: VoiceMessageButton
-// Dependencies: [5, 32, 19, 17, 5737, 12111, 5151, 8349, 13284, 13285, 1071, 5304, 6649, 21, 5444, 9206, 13546, 1661, 11981, 12183, 1502, 12870, 6635, 6637, 6130, 10068, 12400, 1109, 6018, 1114, 11211, 5445, 6656, 6017, 1714, 9319, 7091, 13548, 13525, 11260, 12966, 2]
+// Dependencies: [5, 32, 19, 17, 5737, 12154, 5151, 8349, 13329, 13330, 1071, 5304, 6649, 21, 5444, 9206, 13591, 1661, 12024, 12226, 1502, 12915, 6635, 6637, 6130, 10068, 12443, 1109, 6018, 1114, 11254, 5445, 6656, 6017, 1714, 9319, 7091, 13593, 13570, 11303, 13011, 2]
 
-// Module 13545 (VoiceMessageButton)
+// Module 13590 (VoiceMessageButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
@@ -12,17 +12,17 @@ import MessageConstants from "MessageConstants" /* 5304 */;
 import RootNavigationRef from "RootNavigationRef" /* 5445 */;
 import NativePermissionConstants from "NativePermissionConstants" /* 6649 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7091 */;
-import isChannelFocused from "isChannelFocused" /* 11211 */;
-import VoiceMessageUtils from "VoiceMessageUtils" /* 13546 */;
+import isChannelFocused from "isChannelFocused" /* 11254 */;
+import VoiceMessageUtils from "VoiceMessageUtils" /* 13591 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import ActionSheetStore from "ActionSheetStore" /* 5737 */;
-import PendingReplyStore from "PendingReplyStore" /* 12111 */;
+import PendingReplyStore from "PendingReplyStore" /* 12154 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import DraftStore from "DraftStore" /* 8349 */;
-import VoiceMessagesUIStore from "VoiceMessagesUIStore" /* 13284 */;
-import VoiceMessageConstants from "VoiceMessageConstants" /* 13285 */;
+import VoiceMessagesUIStore from "VoiceMessagesUIStore" /* 13329 */;
+import VoiceMessageConstants from "VoiceMessageConstants" /* 13330 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -82,7 +82,7 @@ const memoResult = react.memo(function VoiceMessageButton(disabled) {
   let c14;
   let tmp = disabled;
   let tmp2 = dependencyMap;
-  let obj = disabled(11981);
+  let obj = disabled(12024);
   const isMobileRTCV2Enabled = obj.useIsMobileRTCV2Enabled("VoiceMessageButton");
   let tmp4 = state((voiceMessageAnimationState) => voiceMessageAnimationState.voiceMessageAnimationState);
   dependencyMap = tmp4;
@@ -111,7 +111,7 @@ const memoResult = react.memo(function VoiceMessageButton(disabled) {
   let closure_8 = react.useRef(AppState.currentState);
   let closure_9 = react.useRef(null);
   const tmp12 = channelId;
-  const tmp13 = channelId(12183)();
+  const tmp13 = channelId(12226)();
   const width = channelId(1502)().width;
   const tmp14 = sharedValue;
   const useCallback = react.useCallback;
@@ -814,15 +814,15 @@ const memoResult = react.memo(function VoiceMessageButton(disabled) {
     VoiceMessageButtonTsx4.__initData = tmp21;
     return onFinalize(VoiceMessageButtonTsx4);
   }, items12);
-  const tooltipTargetRef = tmp12(13548)().tooltipTargetRef;
+  const tooltipTargetRef = tmp12(13593)().tooltipTargetRef;
   let obj6 = { gesture: memo, children: tmp35(tmp12Result2, obj7) };
   const GestureDetector = tmp(7091).GestureDetector;
   obj7 = { ref: tooltipTargetRef, IconComponent: MicrophoneIcon, active: false, accessibilityLabel: intl2.string(tmp(1114).t.lwy6aX), accessibilityActions, onAccessibilityAction, disabled };
-  tmp12Result2 = tmp12(13525);
+  tmp12Result2 = tmp12(13570);
   if (isMobileRTCV2Enabled) {
-    MicrophoneIcon = tmp(11260).WaveformIcon;
+    MicrophoneIcon = tmp(11303).WaveformIcon;
   } else {
-    MicrophoneIcon = tmp(12966).MicrophoneIcon;
+    MicrophoneIcon = tmp(13011).MicrophoneIcon;
   }
   intl2 = tmp(1114).intl;
   return jsx(GestureDetector, obj6);

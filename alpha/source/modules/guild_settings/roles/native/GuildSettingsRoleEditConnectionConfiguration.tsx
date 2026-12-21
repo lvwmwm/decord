@@ -1,10 +1,10 @@
-// Module ID: 20974
-// Function ID: 20975
+// Module ID: 20980
+// Function ID: 20981
 // Name: GuildSettingsRoleEditConnectionConfiguration
-// Dependencies: [32, 19, 17, 1071, 7759, 21, 5299, 575, 6116, 12295, 1189, 1418, 5306, 6924, 1114, 6933, 7008, 7779, 20975, 1382, 5827, 7545, 7015, 2]
+// Dependencies: [32, 19, 17, 1071, 7759, 21, 5299, 575, 6116, 12338, 1189, 1418, 5306, 6924, 1114, 6933, 7008, 7779, 20981, 1382, 5827, 7545, 7015, 2]
 // Exports: default
 
-// Module 20974 (GuildSettingsRoleEditConnectionConfiguration)
+// Module 20980 (GuildSettingsRoleEditConnectionConfiguration)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants2 from "Constants" /* 1071 */;
@@ -17,8 +17,8 @@ import useThemeDefault from "useTheme" /* 6116 */;
 import XSmallIcon from "XSmallIcon" /* 7008 */;
 import TableRowGroup3 from "TableRowGroup" /* 7015 */;
 import PlatformsDefault from "Platforms" /* 7545 */;
-import useGetOrFetchApplicationBatched2 from "useGetOrFetchApplicationBatched" /* 12295 */;
-import RoleConnectionRequirementUtils from "RoleConnectionRequirementUtils" /* 20975 */;
+import useGetOrFetchApplicationBatched2 from "useGetOrFetchApplicationBatched" /* 12338 */;
+import RoleConnectionRequirementUtils from "RoleConnectionRequirementUtils" /* 20981 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 7759 */;
@@ -77,7 +77,7 @@ function Header(arg0) {
     application2 = integration.application;
   }
   if (null != application2) {
-    const obj = { size: native.AvatarSizes.XSMALL, user: bot, guildId: "t" };
+    const obj = { size: native.AvatarSizes.XSMALL, user: bot, guildId: "backgroundColor" };
     const Avatar2 = tmp3(1189).Avatar;
     bot = undefined;
     const tmp16 = authStore2;
@@ -99,7 +99,7 @@ function Header(arg0) {
       }
       let tmp13;
       if (null != bot1) {
-        const obj2 = { size: native.AvatarSizes.XSMALL, user: getOrFetchApplicationBatched.bot, guildId: "t" };
+        const obj2 = { size: native.AvatarSizes.XSMALL, user: getOrFetchApplicationBatched.bot, guildId: "backgroundColor" };
         const Avatar = tmp3(1189).Avatar;
         tmp13 = authStore2(Avatar, obj2);
       }
@@ -244,7 +244,7 @@ function NumericalConfigRule(existingPendingConfiguration) {
   }
   let tmp2 = metadataField;
   let tmp3 = dependencyMap;
-  let obj = metadataField(20975);
+  let obj = metadataField(20981);
   const realizedOperatorForResult = obj.realizedOperatorFor(operator);
   c7 = realizedOperatorForResult;
   value = undefined;
@@ -253,7 +253,7 @@ function NumericalConfigRule(existingPendingConfiguration) {
       value = iter.value;
     }
   }
-  const tmp2Result = tmp2(20975);
+  const tmp2Result = tmp2(20981);
   const str = tmp2Result.displayedValueFor(value, realizedOperatorForResult);
   str1 = str.toString();
   [value, tmp10] = react.useState(str1);

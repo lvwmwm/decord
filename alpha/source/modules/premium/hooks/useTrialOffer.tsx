@@ -58,7 +58,7 @@ export function useTrialOffer(arg0) {
   }
   const items2 = [null != arg0 && tmp6[0] === arg0, stateFromStores];
   const effect = obj3.useEffect(function() {
-    const f142705 = () => {
+    const f142757 = () => {
       if (stateFromStores.hasExpired) {
         closure_2(stateFromStores.trialId);
       } else if (null != stateFromStores) {
@@ -72,7 +72,7 @@ export function useTrialOffer(arg0) {
         const obj = timeout;
         if (timeout != null) {
           const _Math = Math;
-          obj.start(Math.min(num, MAX_TIMEOUT_MS), f142705);
+          obj.start(Math.min(num, MAX_TIMEOUT_MS), f142757);
         }
       }
     };
@@ -92,7 +92,7 @@ export function useTrialOffer(arg0) {
               num = time - Date.now();
             }
             let _Math = Math;
-            timeout.start(Math.min(num, MAX_TIMEOUT_MS), f142705);
+            timeout.start(Math.min(num, MAX_TIMEOUT_MS), f142757);
           }
           return () => timeout.stop();
         }

@@ -1,17 +1,17 @@
-// Module ID: 11426
-// Function ID: 11427
+// Module ID: 11469
+// Function ID: 11470
 // Name: EmojiPickerListComponent
-// Dependencies: [19, 6185, 6188, 11394, 1230, 21, 5299, 1661, 11427, 7063, 1633, 1714, 5245, 7508, 11416, 2]
+// Dependencies: [19, 6185, 6188, 11437, 1230, 21, 5299, 1661, 11470, 7063, 1633, 1714, 5245, 7508, 11459, 2]
 // Exports: default
 
-// Module 11426 (EmojiPickerListComponent)
+// Module 11469 (EmojiPickerListComponent)
 import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1230 */;
 import UnicodeEmojisDefault from "UnicodeEmojis" /* 5245 */;
 import EmojiPickerConstants from "EmojiPickerConstants" /* 6188 */;
 import PortalToNativeViewDefault from "PortalToNativeView" /* 7508 */;
-import EmojiPickerListConstants from "EmojiPickerListConstants" /* 11394 */;
-import EmojiPickerPremiumSearchUpsell from "EmojiPickerPremiumSearchUpsell" /* 11416 */;
-import EmojiPickerNativeComponent2 from "EmojiPickerNativeComponent" /* 11427 */;
+import EmojiPickerListConstants from "EmojiPickerListConstants" /* 11437 */;
+import EmojiPickerPremiumSearchUpsell from "EmojiPickerPremiumSearchUpsell" /* 11459 */;
+import EmojiPickerNativeComponent2 from "EmojiPickerNativeComponent" /* 11470 */;
 import react from "react" /* 19 */;
 import EmojiStore from "EmojiStore" /* 6185 */;
 import Fragment from "Fragment" /* 21 */;

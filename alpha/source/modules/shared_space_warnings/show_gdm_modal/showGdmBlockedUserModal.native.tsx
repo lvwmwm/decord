@@ -1,10 +1,10 @@
-// Module ID: 20715
-// Function ID: 20716
+// Module ID: 20721
+// Function ID: 20722
 // Name: showGdmBlockedUserModal
-// Dependencies: [5736, 20716, 2127, 2]
+// Dependencies: [5736, 20722, 2127, 2]
 // Exports: showGdmBlockedUserModal
 
-// Module 20715 (showGdmBlockedUserModal)
+// Module 20721 (showGdmBlockedUserModal)
 import asyncRequire from "asyncRequire" /* 2127 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
 import size from "module_2" /* 2 */;
@@ -17,5 +17,5 @@ export function showGdmBlockedUserModal(arg0) {
   let ignoredUserIds;
   ({ channelId, blockedUserIds, ignoredUserIds } = arg0);
   const obj = ActionSheetActionCreatorsDefault;
-  obj.openLazy(asyncRequire(20716, dependencyMap.paths), "gdm_blocked_user_action_sheet", { channelId, blockedUserIds, ignoredUserIds });
+  obj.openLazy(asyncRequire(20722, dependencyMap.paths), "gdm_blocked_user_action_sheet", { channelId, blockedUserIds, ignoredUserIds });
 }

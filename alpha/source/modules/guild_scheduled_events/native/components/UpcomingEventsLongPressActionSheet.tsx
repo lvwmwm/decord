@@ -1,10 +1,10 @@
-// Module ID: 13624
-// Function ID: 13625
+// Module ID: 13669
+// Function ID: 13670
 // Name: UpcomingEventsLongPressActionSheet
-// Dependencies: [19, 17, 5163, 6167, 6168, 21, 5299, 504, 7776, 7719, 6775, 1114, 8320, 1189, 13625, 7679, 5736, 13626, 13627, 7688, 7683, 2]
+// Dependencies: [19, 17, 5163, 6167, 6168, 21, 5299, 504, 7776, 7719, 6775, 1114, 8320, 1189, 13670, 7679, 5736, 13671, 13672, 7688, 7683, 2]
 // Exports: default
 
-// Module 13624 (UpcomingEventsLongPressActionSheet)
+// Module 13669 (UpcomingEventsLongPressActionSheet)
 import react_native from "react-native" /* 17 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
 import ReadStateConstants from "ReadStateConstants" /* 6168 */;
@@ -67,7 +67,7 @@ export default function UpcomingEventsLongPressActionSheet(guildId) {
     }
   };
   const FormRow = guildId(8320).FormRow;
-  obj7 = { source: stateFromStores1(13625) };
+  obj7 = { source: stateFromStores1(13670) };
   Icon = guildId(1189).Icon;
   obj8 = { text: intl2.string(guildId(1114).t.e6RscS) };
   FormLabel = guildId(8320).FormLabel;
@@ -85,7 +85,7 @@ export default function UpcomingEventsLongPressActionSheet(guildId) {
       const result = updateGuildNotificationSettings(guildId, obj, NotificationLabel.mutedEvents(!stateFromStores1));
     }
   };
-  obj10 = { source: stateFromStores1(stateFromStores1 ? 13626 : 13627) };
+  obj10 = { source: stateFromStores1(stateFromStores1 ? 13671 : 13672) };
   Icon2 = guildId(1189).Icon;
   FormLabel2 = tmp2(8320).FormLabel;
   const intl3 = tmp2(1114).intl;

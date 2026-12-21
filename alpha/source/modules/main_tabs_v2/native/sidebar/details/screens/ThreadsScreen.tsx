@@ -1,17 +1,17 @@
-// Module ID: 19895
-// Function ID: 19896
+// Module ID: 19901
+// Function ID: 19902
 // Name: ThreadsScreen
-// Dependencies: [19, 17, 5151, 1071, 1113, 21, 5299, 575, 7845, 7420, 11784, 5867, 19896, 563, 1509, 2]
+// Dependencies: [19, 17, 5151, 1071, 1113, 21, 5299, 575, 7845, 7420, 11827, 5867, 19902, 563, 1509, 2]
 
-// Module 19895 (ThreadsScreen)
+// Module 19901 (ThreadsScreen)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ThreadConstants from "ThreadConstants" /* 1113 */;
 import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7420 */;
-import navigateToThreadCreation from "navigateToThreadCreation" /* 11784 */;
-import ThreadListDefault from "ThreadList" /* 19896 */;
+import navigateToThreadCreation from "navigateToThreadCreation" /* 11827 */;
+import ThreadListDefault from "ThreadList" /* 19902 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import createStyles from "createStyles" /* 5299 */;

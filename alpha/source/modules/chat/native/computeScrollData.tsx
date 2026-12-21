@@ -1,12 +1,12 @@
-// Module ID: 11845
-// Function ID: 11846
+// Module ID: 11888
+// Function ID: 11889
 // Name: computeScrollData
-// Dependencies: [5300, 8489, 11846, 6626, 2]
+// Dependencies: [5300, 8489, 11889, 6626, 2]
 // Exports: default, findMessageRowIndex
 
-// Module 11845 (computeScrollData)
+// Module 11888 (computeScrollData)
 import flow_Client from "flow/Client" /* 6626 */;
-import NativeChatUtils from "NativeChatUtils" /* 11846 */;
+import NativeChatUtils from "NativeChatUtils" /* 11889 */;
 import AccessibilityStore from "AccessibilityStore" /* 5300 */;
 import RowGeneratorConstants from "RowGeneratorConstants" /* 8489 */;
 import size from "module_2" /* 2 */;
@@ -37,7 +37,7 @@ export default function computeScrollData(shouldInitialScroll) {
         tmp3 = findIndexResult;
       }
       if (null != tmp3) {
-        const obj2 = { type: NativeChatUtils.ChatScrollType.SCROLL, index: tmp3, animate: animated, highlight: false, position: tmp16(11846).ChatScrollPosition.TOP };
+        const obj2 = { type: NativeChatUtils.ChatScrollType.SCROLL, index: tmp3, animate: animated, highlight: false, position: tmp16(11889).ChatScrollPosition.TOP };
         tmp16 = require;
         if (animated) {
           animated = !AccessibilityStore.useReducedMotion;
@@ -60,7 +60,7 @@ export default function computeScrollData(shouldInitialScroll) {
       const obj = { type: NativeChatUtils.ChatScrollType.SCROLL, index: scrollToRowIndexOverride, animate: !AccessibilityStore.useReducedMotion && jumpType !== flow_Client.JumpType.INSTANT, highlight: scrollToMessageId === jumpTargetId, position: scrollPosition };
       !AccessibilityStore.useReducedMotion && jumpType !== flow_Client.JumpType.INSTANT;
       if (scrollPosition == null) {
-        scrollPosition = tmp7(11846).ChatScrollPosition.TOP;
+        scrollPosition = tmp7(11889).ChatScrollPosition.TOP;
       }
       tmp4 = obj;
     }

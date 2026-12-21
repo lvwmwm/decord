@@ -1,17 +1,17 @@
-// Module ID: 19508
-// Function ID: 19509
+// Module ID: 19514
+// Function ID: 19515
 // Name: ConjureRepliedMessage
 // Dependencies: [7880, 7878, 2]
 // Exports: canReplyToConjureMessage, conjureMessageReplyId, conjureReplyPreviewFallback, repliedMessagesById
 
-// Module 19508 (ConjureRepliedMessage)
+// Module 19514 (ConjureRepliedMessage)
 import conjureChatTurns from "conjureChatTurns" /* 7878 */;
 import conjureChatHistory from "conjureChatHistory" /* 7880 */;
 import size from "module_2" /* 2 */;
 
 let map;
 
-const f120666 = (name) => name.name;
+const f120711 = (name) => name.name;
 function hasDurableReplyId(id) {
   const isMatch = re2.test(id);
   const tmp2 = !isMatch && !id.startsWith("optimistic:");
@@ -41,7 +41,7 @@ function repliedMessageFromChatMessage(content, arg1) {
     if (null != content.attachments) {
       if (content.attachments.length > 0) {
         const attachments = content.attachments;
-        const mapped = attachments.map(f120666);
+        const mapped = attachments.map(f120711);
         trimmed = mapped.join(", ");
       }
     }
@@ -119,7 +119,7 @@ export function conjureReplyPreviewFallback(proposal) {
   if (null != proposal.attachments) {
     if (proposal.attachments.length > 0) {
       const attachments = proposal.attachments;
-      const mapped = attachments.map(f120666);
+      const mapped = attachments.map(f120711);
       trimmed = mapped.join(", ");
     }
   }

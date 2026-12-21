@@ -1,20 +1,20 @@
-// Module ID: 15189
-// Function ID: 15190
+// Module ID: 15234
+// Function ID: 15235
 // Name: createConjureProjectLinkEmbed
-// Dependencies: [17, 13262, 5299, 575, 11146, 5692, 12196, 8518, 1114, 4434, 13264, 12202, 12198, 2]
+// Dependencies: [17, 13307, 5299, 575, 11189, 5692, 12239, 8518, 1114, 4434, 13309, 12245, 12241, 2]
 // Exports: default
 
-// Module 15189 (createConjureProjectLinkEmbed)
+// Module 15234 (createConjureProjectLinkEmbed)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5692 */;
 import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8518 */;
-import conjureDefaultAppIcon2 from "conjureDefaultAppIcon" /* 11146 */;
-import conjureProjectLinkCard2 from "conjureProjectLinkCard" /* 12196 */;
-import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 12198 */;
-import conjureProjectLinkExpansion from "conjureProjectLinkExpansion" /* 12202 */;
-import CodedLinksConstants from "CodedLinksConstants" /* 13262 */;
-import CodedLinksTypes from "CodedLinksTypes" /* 13264 */;
+import conjureDefaultAppIcon2 from "conjureDefaultAppIcon" /* 11189 */;
+import conjureProjectLinkCard2 from "conjureProjectLinkCard" /* 12239 */;
+import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 12241 */;
+import conjureProjectLinkExpansion from "conjureProjectLinkExpansion" /* 12245 */;
+import CodedLinksConstants from "CodedLinksConstants" /* 13307 */;
+import CodedLinksTypes from "CodedLinksTypes" /* 13309 */;
 import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
@@ -108,9 +108,9 @@ export default function createConjureProjectLinkEmbed(applicationId, ticket, the
         };
         const merged3 = Object.assign(obj2);
         if (null != tmp21) {
-          INFO_ONLY = tmp(13264).ConjureProjectEmbedDisplayType.READY;
+          INFO_ONLY = tmp(13309).ConjureProjectEmbedDisplayType.READY;
         } else {
-          INFO_ONLY = tmp(13264).ConjureProjectEmbedDisplayType.INFO_ONLY;
+          INFO_ONLY = tmp(13309).ConjureProjectEmbedDisplayType.INFO_ONLY;
         }
         tmp25 = null;
         if ("" !== str3) {

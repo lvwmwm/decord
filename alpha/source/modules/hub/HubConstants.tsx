@@ -1,9 +1,9 @@
-// Module ID: 14038
-// Function ID: 14039
+// Module ID: 14083
+// Function ID: 14084
 // Name: HubConstants
 // Dependencies: [2]
 
-// Module 14038 (HubConstants)
+// Module 14083 (HubConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/hub/HubConstants.tsx");

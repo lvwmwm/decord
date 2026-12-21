@@ -1,10 +1,10 @@
-// Module ID: 16933
-// Function ID: 16934
+// Module ID: 16938
+// Function ID: 16939
 // Name: UserProfileEditableTileDisplayNameStyleButton
-// Dependencies: [19, 17, 1071, 21, 5299, 575, 1508, 16934, 8795, 1259, 16926, 1114, 16927, 10550, 10551, 2]
+// Dependencies: [19, 17, 1071, 21, 5299, 575, 1508, 16939, 8795, 1259, 16931, 1114, 16932, 10550, 10551, 2]
 // Exports: default
 
-// Module 16933 (UserProfileEditableTileDisplayNameStyleButton)
+// Module 16938 (UserProfileEditableTileDisplayNameStyleButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -37,7 +37,7 @@ export default function _default(disabled) {
   const tmp = closure_8();
   let obj = guildId(1508);
   const nativeStackNavigation = obj.useNativeStackNavigation();
-  let obj2 = guildId(16934);
+  let obj2 = guildId(16939);
   const displayNameAfterSave = obj2.useDisplayNameAfterSave(user, guildId);
   const obj3 = guildId(8795);
   const guildMemberOrUserPendingDisplayNameStyles = obj3.useGuildMemberOrUserPendingDisplayNameStyles(user, guildId);
@@ -51,9 +51,9 @@ export default function _default(disabled) {
     const obj2 = { guildId };
     nativeStackNavigation.navigate(metroRequire.DISPLAY_NAME_STYLES, obj2);
   }, items);
-  nativeStackNavigation(16926);
+  nativeStackNavigation(16931);
   const intl = guildId(1114).intl;
-  const obj6 = guildId(16927);
+  const obj6 = guildId(16932);
   ({ userId: user.id, userName: displayNameAfterSave, pendingDisplayNameStyles: profilePreviewValue, ignoreDisabledStylesSetting: true, effectDisplayType: tmp2(10551).EffectDisplayType.STATIC, variant: "heading-xl/semibold", defaultColor: "text-muted", lineClamp: 1 });
   nativeStackNavigation(10550);
   tmp2 = guildId;

@@ -1,17 +1,17 @@
-// Module ID: 20549
-// Function ID: 20550
+// Module ID: 20555
+// Function ID: 20556
 // Name: AudioSettingsManager
-// Dependencies: [32, 5489, 5494, 502, 2139, 5503, 5663, 11, 1198, 510, 5132, 5662, 12, 16411, 14737, 7687, 2]
+// Dependencies: [32, 5489, 5494, 502, 2139, 5503, 5663, 11, 1198, 510, 5132, 5662, 12, 16416, 14782, 7687, 2]
 
-// Module 20549 (AudioSettingsManager)
+// Module 20555 (AudioSettingsManager)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import Storage2 from "Storage" /* 510 */;
 import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5132 */;
 import Constants from "Constants" /* 5503 */;
 import AudioSettingsUtils from "AudioSettingsUtils" /* 5662 */;
 import AudioSettingsDefaultVolumes from "AudioSettingsDefaultVolumes" /* 5663 */;
-import GameConsoleActionCreators from "GameConsoleActionCreators" /* 14737 */;
-import AudioSettingsPending from "AudioSettingsPending" /* 16411 */;
+import GameConsoleActionCreators from "GameConsoleActionCreators" /* 14782 */;
+import AudioSettingsPending from "AudioSettingsPending" /* 16416 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import GameConsoleStore from "GameConsoleStore" /* 5489 */;
 import SoundboardStore from "SoundboardStore" /* 5494 */;
@@ -21,7 +21,7 @@ import module_12_mod from "module_12" /* 12 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;
 import size from "module_2" /* 2 */;
 
-const f123598 = async (arg0) => {
+const f123643 = async (arg0) => {
   let closure_0 = arg0;
   let closure_1 = false;
   let obj = closure_0(closure_2[13]);
@@ -210,7 +210,7 @@ function handleSetLocalMute(arg0) {
     const result = obj.updatePendingSettings(context, userId, obj2);
     closure_12.cancel();
     const PreloadedUserSettingsActionCreators = UserSettingsProtoActionCreators.PreloadedUserSettingsActionCreators;
-    PreloadedUserSettingsActionCreators.updateAsync("audioContextSettings", f123598, UserSettingsProtoActionCreators.UserSettingsDelay.INFREQUENT_USER_ACTION);
+    PreloadedUserSettingsActionCreators.updateAsync("audioContextSettings", f123643, UserSettingsProtoActionCreators.UserSettingsDelay.INFREQUENT_USER_ACTION);
   }
 }
 function handleSetLocalSoundboardMute(userId) {
@@ -223,7 +223,7 @@ function handleSetLocalSoundboardMute(userId) {
     const result1 = obj.updatePendingSettings(context, userId, obj2);
     closure_12.cancel();
     const PreloadedUserSettingsActionCreators = UserSettingsProtoActionCreators.PreloadedUserSettingsActionCreators;
-    PreloadedUserSettingsActionCreators.updateAsync("audioContextSettings", f123598, UserSettingsProtoActionCreators.UserSettingsDelay.INFREQUENT_USER_ACTION);
+    PreloadedUserSettingsActionCreators.updateAsync("audioContextSettings", f123643, UserSettingsProtoActionCreators.UserSettingsDelay.INFREQUENT_USER_ACTION);
   }
 }
 function handleResetMediaEngineSettings(arg0) {
@@ -254,7 +254,7 @@ let module_12 = module_12_mod;
 let closure_12 = module_12.debounce(() => {
   let constants;
   const PreloadedUserSettingsActionCreators = UserSettingsProtoActionCreators.PreloadedUserSettingsActionCreators;
-  PreloadedUserSettingsActionCreators.updateAsync("audioContextSettings", f123598, UserSettingsProtoActionCreators.UserSettingsDelay.INFREQUENT_USER_ACTION);
+  PreloadedUserSettingsActionCreators.updateAsync("audioContextSettings", f123643, UserSettingsProtoActionCreators.UserSettingsDelay.INFREQUENT_USER_ACTION);
 }, 2000);
 module_12 = module_12_mod;
 let closure_13 = module_12.debounce(GameConsoleActionCreators.remoteAudioSettingsUpdate, 500, { maxWait: 500 });

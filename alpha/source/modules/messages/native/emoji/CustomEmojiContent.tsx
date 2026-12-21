@@ -1,10 +1,10 @@
-// Module ID: 11445
-// Function ID: 11446
+// Module ID: 11488
+// Function ID: 11489
 // Name: CustomEmojiContent
-// Dependencies: [19, 17, 6776, 5254, 5669, 1391, 1071, 21, 5299, 575, 2182, 1259, 10332, 5736, 11438, 504, 7734, 5253, 5248, 5224, 11390, 5127, 11446, 8341, 11439, 11443, 6018, 1114, 9966, 9968, 11447, 2127, 7987, 1189, 5841, 6023, 5827, 11448, 8320, 11449, 11450, 2]
+// Dependencies: [19, 17, 6776, 5254, 5669, 1391, 1071, 21, 5299, 575, 2182, 1259, 10332, 5736, 11481, 504, 7734, 5253, 5248, 5224, 11433, 5127, 11489, 8341, 11482, 11486, 6018, 1114, 9966, 9968, 11490, 2127, 7987, 1189, 5841, 6023, 5827, 11491, 8320, 11492, 11493, 2]
 // Exports: default
 
-// Module 11445 (CustomEmojiContent)
+// Module 11488 (CustomEmojiContent)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -18,8 +18,8 @@ import openUserSettings from "openUserSettings" /* 8341 */;
 import StarOutlineIcon from "StarOutlineIcon" /* 9966 */;
 import StarIcon from "StarIcon" /* 9968 */;
 import openPremiumModalDefault from "openPremiumModal" /* 10332 */;
-import EmojiActionCreators from "EmojiActionCreators" /* 11443 */;
-import guild_GuildUtils from "guild/GuildUtils" /* 11448 */;
+import EmojiActionCreators from "EmojiActionCreators" /* 11486 */;
+import guild_GuildUtils from "guild/GuildUtils" /* 11491 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import SubscriptionRoleStore from "SubscriptionRoleStore" /* 5254 */;
@@ -254,7 +254,7 @@ export default function CustomEmojiContent(emojiNode) {
       handleOpenEmojiOptionsMenu = function handleOpenEmojiOptionsMenu() {
         const obj = ActionSheetActionCreatorsDefault;
         const obj2 = { emojiSrc: emojiNode.src };
-        obj.openLazy(asyncRequire(11447, dependencyMap.paths), "EmojiOptionsActionSheet", obj2, "stack");
+        obj.openLazy(asyncRequire(11490, dependencyMap.paths), "EmojiOptionsActionSheet", obj2, "stack");
       };
       intl4 = tmp2(tmp3[27]).intl;
       obj18 = { color: expressionSourceGuild(tmp3[9]).colors.INTERACTIVE_TEXT_DEFAULT };

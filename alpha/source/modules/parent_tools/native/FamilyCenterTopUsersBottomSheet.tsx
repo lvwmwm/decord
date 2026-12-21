@@ -1,10 +1,10 @@
-// Module ID: 17284
-// Function ID: 17285
+// Module ID: 17289
+// Function ID: 17290
 // Name: FamilyCenterTopUsersBottomSheet
 // Dependencies: [19, 1391, 21, 5299, 8483, 6924, 5499, 1189, 7776, 5827, 1114, 2870, 7015, 2]
 // Exports: default
 
-// Module 17284 (FamilyCenterTopUsersBottomSheet)
+// Module 17289 (FamilyCenterTopUsersBottomSheet)
 import intl2 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
 import _modDef2870 from "module_2870" /* 2870 */;
@@ -36,7 +36,7 @@ function UserRow(userActivity) {
     const obj2 = { label: obj3.getName(user), subLabel: topUserOrGuildDescription, icon: React3(Avatar, obj4) };
     const TableRow = TableRow2.TableRow;
     obj3 = UserUtilsDefault;
-    obj4 = { size: native.AvatarSizes.SMALL, user, guildId: "t" };
+    obj4 = { size: native.AvatarSizes.SMALL, user, guildId: "backgroundColor" };
     Avatar = native.Avatar;
     return React3(TableRow, obj2);
   }

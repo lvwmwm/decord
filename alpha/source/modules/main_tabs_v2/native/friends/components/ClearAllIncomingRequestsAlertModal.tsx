@@ -1,10 +1,10 @@
-// Module ID: 19966
-// Function ID: 19967
+// Module ID: 19972
+// Function ID: 19973
 // Name: ClearAllIncomingRequestsAlertModal
 // Dependencies: [5, 19, 21, 8094, 5753, 1114, 5753, 2]
 // Exports: default
 
-// Module 19966 (ClearAllIncomingRequestsAlertModal)
+// Module 19972 (ClearAllIncomingRequestsAlertModal)
 import intl5 from "intl" /* 1114 */;
 import AlertModal2 from "AlertModal" /* 5753 */;
 import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8094 */;

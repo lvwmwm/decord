@@ -1,9 +1,9 @@
-// Module ID: 19059
-// Function ID: 19060
+// Module ID: 19064
+// Function ID: 19065
 // Name: YouBarAvatarDefault
-// Dependencies: [19, 17, 17548, 1071, 21, 5299, 575, 5818, 1189, 8915, 9605, 2]
+// Dependencies: [19, 17, 17553, 1071, 21, 5299, 575, 5818, 1189, 8915, 9605, 2]
 
-// Module 19059 (YouBarAvatarDefault)
+// Module 19064 (YouBarAvatarDefault)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -12,7 +12,7 @@ import useToken from "useToken" /* 5818 */;
 import ClipView from "ClipView" /* 8915 */;
 import ReactionIcon2 from "ReactionIcon" /* 9605 */;
 import react from "react" /* 19 */;
-import YouBarConstants from "YouBarConstants" /* 17548 */;
+import YouBarConstants from "YouBarConstants" /* 17553 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;

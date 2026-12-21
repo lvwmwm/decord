@@ -1,10 +1,10 @@
-// Module ID: 20759
-// Function ID: 20760
+// Module ID: 20765
+// Function ID: 20766
 // Name: useChannelsAllowedToUnlink
 // Dependencies: [5230, 5231, 10792, 504, 2]
 // Exports: getChannelsAllowedToUnlink, useChannelsAllowedToUnlink
 
-// Module 20759 (useChannelsAllowedToUnlink)
+// Module 20765 (useChannelsAllowedToUnlink)
 import GuildChannelStore2 from "GuildChannelStore" /* 5230 */;
 import PermissionStore from "PermissionStore" /* 5231 */;
 import size from "module_2" /* 2 */;
@@ -13,7 +13,7 @@ const require = globalThis.__r;
 const GuildChannelStore = GuildChannelStore2;
 let _require;
 
-const f124126 = (channel) => channel.channel;
+const f124171 = (channel) => channel.channel;
 let closure_3 = GuildChannelStore2.GUILD_SELECTABLE_CHANNELS_KEY;
 const result = size.fileFinishedImporting("modules/lobbies/hooks/useChannelsAllowedToUnlink.tsx");
 
@@ -36,7 +36,7 @@ export function getChannelsAllowedToUnlink(arg0) {
       const obj = id(closure_2_1[2]);
       return obj.canUnlinkLobbyChannel(channel.channel, closure_0);
     });
-    items = found.map(f124126);
+    items = found.map(f124171);
   }
   return items;
 }
@@ -58,7 +58,7 @@ export function useChannelsAllowedToUnlink(id) {
             const obj = id(closure_2_1[2]);
             return obj.canUnlinkLobbyChannel(channel.channel, closure_0);
           });
-          items = found.map(f124126);
+          items = found.map(f124171);
         }
         return items;
       }

@@ -1,10 +1,10 @@
-// Module ID: 14872
-// Function ID: 14873
+// Module ID: 14917
+// Function ID: 14918
 // Name: ConjureProjectsSheet
-// Dependencies: [32, 19, 21, 5299, 575, 14873, 1636, 9805, 5836, 7884, 7776, 7719, 1114, 4434, 8173, 11178, 7063, 7488, 7015, 6924, 11141, 11107, 14876, 2]
+// Dependencies: [32, 19, 21, 5299, 575, 14918, 1636, 9805, 5836, 7884, 7776, 7719, 1114, 4434, 8173, 11221, 7063, 7488, 7015, 6924, 11184, 11150, 14921, 2]
 // Exports: default
 
-// Module 14872 (ConjureProjectsSheet)
+// Module 14917 (ConjureProjectsSheet)
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1114 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
@@ -14,11 +14,11 @@ import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7719 */;
 import ActionSheet2 from "ActionSheet" /* 7776 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7884 */;
 import useConjureEntryPointPlacementDefault from "useConjureEntryPointPlacement" /* 9805 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11107 */;
-import ConjureProjectIcon from "ConjureProjectIcon" /* 11141 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11178 */;
-import confirmConjureYouBarPinDefault from "confirmConjureYouBarPin" /* 14873 */;
-import ConjureProjectGroupListDefault from "ConjureProjectGroupList" /* 14876 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11150 */;
+import ConjureProjectIcon from "ConjureProjectIcon" /* 11184 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11221 */;
+import confirmConjureYouBarPinDefault from "confirmConjureYouBarPin" /* 14918 */;
+import ConjureProjectGroupListDefault from "ConjureProjectGroupList" /* 14921 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

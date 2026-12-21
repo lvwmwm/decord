@@ -1,10 +1,10 @@
-// Module ID: 16929
-// Function ID: 16930
+// Module ID: 16934
+// Function ID: 16935
 // Name: UserProfileEditableTileAvatarButton
-// Dependencies: [19, 8789, 5212, 21, 504, 16927, 7734, 7761, 16930, 16931, 2]
+// Dependencies: [19, 8789, 5212, 21, 504, 16932, 7734, 7761, 16935, 16936, 2]
 // Exports: default
 
-// Module 16929 (UserProfileEditableTileAvatarButton)
+// Module 16934 (UserProfileEditableTileAvatarButton)
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;
 import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8789 */;
@@ -43,8 +43,8 @@ export default function UserProfileEditableTileAvatarButton(disabled) {
     return obj;
   }, items1);
   ({ pendingAvatar, currentProfileAvatarHash } = stateFromStoresObject);
-  const obj2 = user(16927);
+  const obj2 = user(16932);
   const accessibilityValue = obj2.getAvatarAccessibleValue(avatarChange, currentProfileAvatarHash);
-  const onPress = guildId(16930)({ user, guildId, analyticsLocations, isTryItOut: false });
-  return jsx(guildId(16931), { user, guildId, avatarChange, accessibilityValue, onPress, disabled });
+  const onPress = guildId(16935)({ user, guildId, analyticsLocations, isTryItOut: false });
+  return jsx(guildId(16936), { user, guildId, avatarChange, accessibilityValue, onPress, disabled });
 };

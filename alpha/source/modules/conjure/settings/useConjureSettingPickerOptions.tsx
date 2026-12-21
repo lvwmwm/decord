@@ -1,10 +1,10 @@
-// Module ID: 11002
-// Function ID: 11003
+// Module ID: 11045
+// Function ID: 11046
 // Name: useConjureSettingPickerOptions
-// Dependencies: [19, 2173, 5151, 5230, 5212, 5206, 5163, 5231, 5241, 5500, 1391, 5453, 1071, 1083, 504, 7804, 5236, 1114, 4434, 6702, 10978, 5924, 5923, 2]
+// Dependencies: [19, 2173, 5151, 5230, 5212, 5206, 5163, 5231, 5241, 5500, 1391, 5453, 1071, 1083, 504, 7804, 5236, 1114, 4434, 6702, 11021, 5924, 5923, 2]
 // Exports: conjureChannelBotAccessWarningText, conjureSettingPickedIds, default, useConjureChannelBotAccessWarning, useConjureSettingsGuildId, withPickCap, withSavedPicks
 
-// Module 11002 (useConjureSettingPickerOptions)
+// Module 11045 (useConjureSettingPickerOptions)
 import intl3 from "intl" /* 1114 */;
 import _modDef4434 from "module_4434" /* 4434 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5236 */;

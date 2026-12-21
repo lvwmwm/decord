@@ -1,10 +1,10 @@
-// Module ID: 16261
-// Function ID: 16262
+// Module ID: 16266
+// Function ID: 16267
 // Name: UserProfileDismissibleUpsells
-// Dependencies: [19, 17, 5138, 1249, 502, 1391, 8863, 6109, 5146, 21, 5299, 575, 1509, 5135, 16262, 16263, 504, 8977, 2182, 11744, 1189, 5827, 1114, 6933, 7008, 5841, 8837, 13432, 2]
+// Dependencies: [19, 17, 5138, 1249, 502, 1391, 8863, 6109, 5146, 21, 5299, 575, 1509, 5135, 16267, 16268, 504, 8977, 2182, 11787, 1189, 5827, 1114, 6933, 7008, 5841, 8837, 13477, 2]
 // Exports: default
 
-// Module 16261 (UserProfileDismissibleUpsells)
+// Module 16266 (UserProfileDismissibleUpsells)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Link from "Link" /* 1509 */;
@@ -12,7 +12,7 @@ import dismissible_content from "dismissible_content" /* 5135 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5146 */;
 import ColorConstants from "ColorConstants" /* 6109 */;
 import Constants from "Constants" /* 8863 */;
-import UserProfilePrivacyNotice from "UserProfilePrivacyNotice" /* 16262 */;
+import UserProfilePrivacyNotice from "UserProfilePrivacyNotice" /* 16267 */;
 import react_mod from "react" /* 19 */;
 import DismissibleContentFrameworkStore from "DismissibleContentFrameworkStore" /* 5138 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
@@ -115,7 +115,7 @@ function EligibleUserProfileDismissibleUpsells(navigateToShop) {
   let colors;
   let tmp2 = dependencyMap;
   let tmp = navigateToPremium;
-  let obj = navigateToPremium(16263);
+  let obj = navigateToPremium(16268);
   const dismissOnNavigation = obj.useConfig({ location: "UserProfileDismissibleUpsells" }).dismissOnNavigation;
   let obj2 = navigateToShop(504);
   let items = [shouldAutoDismissRef, didDismissRef];
@@ -239,7 +239,7 @@ function EligibleUserProfileDismissibleUpsells(navigateToShop) {
         }
     };
     items6 = [];
-    const tmpResult = tmp(11744);
+    const tmpResult = tmp(11787);
     items6[0] = navigateToShop(5135).DismissibleContent.USER_PROFILE_PREMIUM_AND_SHOP_ENTRY_POINTS;
     tmp8 = onPress(tmpResult, obj4);
   }

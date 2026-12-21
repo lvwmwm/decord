@@ -1,10 +1,10 @@
-// Module ID: 14839
-// Function ID: 14840
+// Module ID: 14884
+// Function ID: 14885
 // Name: QuestCopyHooks
-// Dependencies: [5, 32, 19, 2198, 1391, 6173, 1071, 1393, 1114, 9933, 9826, 9824, 2197, 14840, 2116, 504, 9812, 14841, 9481, 9490, 6176, 9938, 2033, 14561, 9984, 9955, 9829, 9828, 2]
+// Dependencies: [5, 32, 19, 2198, 1391, 6173, 1071, 1393, 1114, 9933, 9826, 9824, 2197, 14885, 2116, 504, 9812, 14886, 9481, 9490, 6176, 9938, 2033, 14606, 9984, 9955, 9829, 9828, 2]
 // Exports: getQuestsInstructionsToWinReward, getRewardCodeRedemptionInstructions, useModalCtaConfig, usePrimaryCtaCopy, useQuestBarSubtitle, useQuestBarTitle, useQuestDescription
 
-// Module 14839 (QuestCopyHooks)
+// Module 14884 (QuestCopyHooks)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import PremiumConstants from "PremiumConstants" /* 1393 */;
@@ -18,8 +18,8 @@ import QuestTaskUtils from "QuestTaskUtils" /* 9826 */;
 import QuestType from "QuestType" /* 9828 */;
 import QuestRewardUtils from "QuestRewardUtils" /* 9933 */;
 import QuestCopyUtils from "QuestCopyUtils" /* 9938 */;
-import isActivitySupportedOnClientPlatformDefault from "isActivitySupportedOnClientPlatform" /* 14561 */;
-import useInGameQuestConnectState from "useInGameQuestConnectState" /* 14841 */;
+import isActivitySupportedOnClientPlatformDefault from "isActivitySupportedOnClientPlatform" /* 14606 */;
+import useInGameQuestConnectState from "useInGameQuestConnectState" /* 14886 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -38,7 +38,7 @@ let tmp2;
 const intl14 = tmp(1114);
 const GameProfileAnalyticUtils = tmp2(9490);
 const utils_QuestUtils = tmp(9824);
-const SponsoredQuestUtils = tmp(14840);
+const SponsoredQuestUtils = tmp(14885);
 function _getQuestsInstructionsToWinReward(arg0) {
   let applications;
   let currentUser;

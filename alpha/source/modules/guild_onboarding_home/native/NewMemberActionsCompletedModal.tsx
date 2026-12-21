@@ -1,10 +1,10 @@
-// Module ID: 20623
-// Function ID: 20624
+// Module ID: 20629
+// Function ID: 20630
 // Name: NewMemberActionsCompletedModal
 // Dependencies: [19, 17, 21, 5299, 575, 1661, 5853, 5875, 7836, 5827, 1114, 2]
 // Exports: default
 
-// Module 20623 (NewMemberActionsCompletedModal)
+// Module 20629 (NewMemberActionsCompletedModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef1661 from "module_1661" /* 1661 */;

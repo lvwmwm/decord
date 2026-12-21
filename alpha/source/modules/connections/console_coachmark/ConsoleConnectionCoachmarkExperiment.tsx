@@ -1,10 +1,10 @@
-// Module ID: 19975
-// Function ID: 19976
+// Module ID: 19981
+// Function ID: 19982
 // Name: ConsoleConnectionCoachmarkExperiment
 // Dependencies: [7543, 5978, 1071, 1455, 504, 2]
 // Exports: useIsConsoleConnectionCoachmarkEligible
 
-// Module 19975 (ConsoleConnectionCoachmarkExperiment)
+// Module 19981 (ConsoleConnectionCoachmarkExperiment)
 import get_initialized from "get initialized" /* 504 */;
 import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7543 */;
 import ConsentStore from "ConsentStore" /* 5978 */;

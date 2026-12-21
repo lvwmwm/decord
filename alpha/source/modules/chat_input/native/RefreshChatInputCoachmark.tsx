@@ -1,14 +1,14 @@
-// Module ID: 13308
-// Function ID: 13309
+// Module ID: 13353
+// Function ID: 13354
 // Name: RefreshChatInputCoachmark
-// Dependencies: [32, 19, 5146, 9797, 5135, 5313, 1114, 13309, 5424, 11822, 2]
+// Dependencies: [32, 19, 5146, 9797, 5135, 5313, 1114, 13354, 5424, 11865, 2]
 // Exports: default, useRefreshChatInputCoachmark
 
-// Module 13308 (RefreshChatInputCoachmark)
+// Module 13353 (RefreshChatInputCoachmark)
 import intl3 from "intl" /* 1114 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5146 */;
-import useCoachmark from "useCoachmark" /* 11822 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13309 */;
+import useCoachmark from "useCoachmark" /* 11865 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13354 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

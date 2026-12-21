@@ -1,10 +1,10 @@
-// Module ID: 16915
-// Function ID: 16916
+// Module ID: 16920
+// Function ID: 16921
 // Name: BackIconWithBadge
-// Dependencies: [19, 17, 9169, 21, 5299, 575, 504, 16916, 1189, 8915, 1362, 6956, 7008, 10733, 2]
+// Dependencies: [19, 17, 9169, 21, 5299, 575, 504, 16921, 1189, 8915, 1362, 6956, 7008, 10733, 2]
 // Exports: CloseIconWithBadgeOnSide, LeftBackIconWithBadge, SettingsLeftIconWithBadge
 
-// Module 16915 (BackIconWithBadge)
+// Module 16920 (BackIconWithBadge)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 6956 */;

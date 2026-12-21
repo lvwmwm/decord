@@ -1,9 +1,9 @@
-// Module ID: 18869
-// Function ID: 18870
+// Module ID: 18874
+// Function ID: 18875
 // Name: ChannelsEmpty
-// Dependencies: [19, 17, 5231, 1071, 21, 5299, 5827, 575, 563, 9328, 9285, 17551, 8322, 1189, 18870, 1114, 6023, 18871, 5842, 2]
+// Dependencies: [19, 17, 5231, 1071, 21, 5299, 5827, 575, 563, 9328, 9285, 17556, 8322, 1189, 18875, 1114, 6023, 18876, 5842, 2]
 
-// Module 18869 (ChannelsEmpty)
+// Module 18874 (ChannelsEmpty)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -11,8 +11,8 @@ import Text_Text from "Text/Text" /* 5827 */;
 import FastImageDefault from "FastImage" /* 6023 */;
 import CreateChannelModalActionCreatorsDefault from "CreateChannelModalActionCreators" /* 9285 */;
 import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9328 */;
-import AssetRegistryDefault from "AssetRegistry" /* 18870 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 18871 */;
+import AssetRegistryDefault from "AssetRegistry" /* 18875 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 18876 */;
 import react from "react" /* 19 */;
 import PermissionStore from "PermissionStore" /* 5231 */;
 import Fragment from "Fragment" /* 21 */;
@@ -72,7 +72,7 @@ const memoResult = react.memo(function ChannelsEmpty(guild) {
   }, items3);
   const obj3 = { style: items4, children: items5 };
   items4 = [tmp.wrapper, ];
-  const obj2 = guild(17551);
+  const obj2 = guild(17556);
   items4[1] = { paddingBottom: obj2.useYouBarTotalHeight(16) };
   ({ paddingBottom: obj2.useYouBarTotalHeight(16) });
   if (canCustomizeGuild) {

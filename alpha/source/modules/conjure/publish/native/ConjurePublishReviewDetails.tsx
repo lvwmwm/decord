@@ -1,10 +1,10 @@
-// Module ID: 19430
-// Function ID: 19431
+// Module ID: 19436
+// Function ID: 19437
 // Name: ConjurePublishReviewDetails
-// Dependencies: [19, 17, 21, 9667, 6893, 5299, 575, 6018, 10980, 19431, 19432, 1114, 4434, 11173, 12684, 19433, 6897, 12685, 19434, 12806, 10982, 7037, 5454, 7522, 6023, 5827, 19435, 6940, 2]
+// Dependencies: [19, 17, 21, 9667, 6893, 5299, 575, 6018, 11023, 19437, 19438, 1114, 4434, 11216, 12731, 19439, 6897, 12732, 19440, 12851, 11025, 7037, 5454, 7522, 6023, 5827, 19441, 6940, 2]
 // Exports: default
 
-// Module 19430 (ConjurePublishReviewDetails)
+// Module 19436 (ConjurePublishReviewDetails)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1114 */;
@@ -13,14 +13,14 @@ import Text_Text from "Text/Text" /* 5827 */;
 import VoiceNormalIcon from "VoiceNormalIcon" /* 6893 */;
 import AppsLockIcon2 from "AppsLockIcon" /* 6897 */;
 import ScreenIcon from "ScreenIcon" /* 9667 */;
-import ConjureManagedCopyStatusDefault from "ConjureManagedCopyStatus" /* 10980 */;
-import ShieldIcon from "ShieldIcon" /* 11173 */;
-import conjurePublishReview from "conjurePublishReview" /* 12684 */;
-import conjurePublishIncludeIcons from "conjurePublishIncludeIcons" /* 12685 */;
-import ConjureAddToServerProfileDefault from "ConjureAddToServerProfile" /* 19431 */;
-import ConjureAddToServerIncludesDefault from "ConjureAddToServerIncludes" /* 19432 */;
-import ConjurePublishRemixRowDefault from "ConjurePublishRemixRow" /* 19433 */;
-import ConjurePrivateAppChannelCheckboxDefault from "ConjurePrivateAppChannelCheckbox" /* 19434 */;
+import ConjureManagedCopyStatusDefault from "ConjureManagedCopyStatus" /* 11023 */;
+import ShieldIcon from "ShieldIcon" /* 11216 */;
+import conjurePublishReview from "conjurePublishReview" /* 12731 */;
+import conjurePublishIncludeIcons from "conjurePublishIncludeIcons" /* 12732 */;
+import ConjureAddToServerProfileDefault from "ConjureAddToServerProfile" /* 19437 */;
+import ConjureAddToServerIncludesDefault from "ConjureAddToServerIncludes" /* 19438 */;
+import ConjurePublishRemixRowDefault from "ConjurePublishRemixRow" /* 19439 */;
+import ConjurePrivateAppChannelCheckboxDefault from "ConjurePrivateAppChannelCheckbox" /* 19440 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5299 */;

@@ -1,10 +1,10 @@
-// Module ID: 11270
-// Function ID: 11271
+// Module ID: 11313
+// Function ID: 11314
 // Name: ChannelMuteUtils
 // Dependencies: [2177, 2]
 // Exports: getMuteSettings
 
-// Module 11270 (ChannelMuteUtils)
+// Module 11313 (ChannelMuteUtils)
 import _modDef2177 from "module_2177" /* 2177 */;
 import size from "module_2" /* 2 */;
 

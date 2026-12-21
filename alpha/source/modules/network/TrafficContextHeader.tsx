@@ -1,11 +1,11 @@
-// Module ID: 20503
-// Function ID: 20504
+// Module ID: 20509
+// Function ID: 20510
 // Name: TrafficContextHeader
-// Dependencies: [20504, 2]
+// Dependencies: [20510, 2]
 // Exports: getTrafficContextHeaderValue
 
-// Module 20503 (TrafficContextHeader)
-import TrafficContextExperiments from "TrafficContextExperiments" /* 20504 */;
+// Module 20509 (TrafficContextHeader)
+import TrafficContextExperiments from "TrafficContextExperiments" /* 20510 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/network/TrafficContextHeader.tsx");

@@ -1,10 +1,10 @@
-// Module ID: 18755
-// Function ID: 18756
+// Module ID: 18760
+// Function ID: 18761
 // Name: GuildSettingsModalChannels
-// Dependencies: [19, 17, 5151, 5163, 5231, 5241, 1391, 18753, 1071, 21, 5299, 5912, 575, 5502, 5332, 18756, 1114, 5306, 1089, 8320, 1189, 18758, 504, 6822, 5924, 6933, 1636, 5841, 7773, 9285, 9648, 5820, 5308, 5810, 14139, 5044, 7993, 5236, 18759, 7477, 8344, 18760, 18754, 12601, 17793, 14138, 10883, 12503, 6702, 6018, 1382, 5734, 1508, 38, 5848, 2]
+// Dependencies: [19, 17, 5151, 5163, 5231, 5241, 1391, 18758, 1071, 21, 5299, 5912, 575, 5502, 5332, 18761, 1114, 5306, 1089, 8320, 1189, 18763, 504, 6822, 5924, 6933, 1636, 5841, 7773, 9285, 9648, 5820, 5308, 5810, 14184, 5044, 7993, 5236, 18764, 7477, 8344, 18765, 18759, 12644, 17798, 14183, 10883, 12546, 6702, 6018, 1382, 5734, 1508, 38, 5848, 2]
 // Exports: default
 
-// Module 18755 (GuildSettingsModalChannels)
+// Module 18760 (GuildSettingsModalChannels)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
@@ -29,14 +29,14 @@ import Pressables from "Pressables" /* 6933 */;
 import showSimpleActionSheet2 from "showSimpleActionSheet" /* 7773 */;
 import HeaderActionButton2 from "HeaderActionButton" /* 7993 */;
 import ChannelSettingsActionCreators from "ChannelSettingsActionCreators" /* 8344 */;
-import AppChannelPermissionUtils from "AppChannelPermissionUtils" /* 12503 */;
-import AssetRegistryDefault from "AssetRegistry" /* 12601 */;
-import canManageChannelListDefault from "canManageChannelList" /* 14138 */;
-import ChannelSortingUtils from "ChannelSortingUtils" /* 14139 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 17793 */;
-import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 18754 */;
-import ChannelReorderActions from "ChannelReorderActions" /* 18756 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 18760 */;
+import AppChannelPermissionUtils from "AppChannelPermissionUtils" /* 12546 */;
+import AssetRegistryDefault from "AssetRegistry" /* 12644 */;
+import canManageChannelListDefault from "canManageChannelList" /* 14183 */;
+import ChannelSortingUtils from "ChannelSortingUtils" /* 14184 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 17798 */;
+import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 18759 */;
+import ChannelReorderActions from "ChannelReorderActions" /* 18761 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 18765 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
@@ -44,7 +44,7 @@ import GuildStore from "GuildStore" /* 5163 */;
 import PermissionStore from "PermissionStore" /* 5231 */;
 import RelationshipStore from "RelationshipStore" /* 5241 */;
 import UserStore from "UserStore" /* 1391 */;
-import GuildSettingsModalChannelsStore from "GuildSettingsModalChannelsStore" /* 18753 */;
+import GuildSettingsModalChannelsStore from "GuildSettingsModalChannelsStore" /* 18758 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5299 */;
@@ -399,7 +399,7 @@ class Category extends PureComponent {
     } else {
       tmp3Result = null;
       if (null != sortHandlers) {
-        const obj7 = { source: tmp12(18758), style: actionIconStyle };
+        const obj7 = { source: tmp12(18763), style: actionIconStyle };
         const Icon = tmp6(1189).Icon;
         tmp3Result = tmp3(Icon, obj7);
       }
@@ -555,13 +555,13 @@ class GuildSettingsModalChannels extends PureComponent3 {
         let _setTimeout = setTimeout;
         tmp.focusTimer = setTimeout(() => {
           let retry;
-          const f148126 = () => {
+          const f148178 = () => {
             if (typeof retry === "function") {
               const diff = tmp - 1;
               if (retry.pendingFocusId === retry) {
                 if (0 < diff) {
                   const _setTimeout = setTimeout;
-                  retry.focusTimer = setTimeout(f148126, 100);
+                  retry.focusTimer = setTimeout(f148178, 100);
                 }
                 retry.revealPendingRow();
               }
@@ -579,7 +579,7 @@ class GuildSettingsModalChannels extends PureComponent3 {
             let c0 = 10;
             if (pendingFocusId.pendingFocusId === retry) {
               let _setTimeout = setTimeout;
-              pendingFocusId.focusTimer = setTimeout(f148126, 100);
+              pendingFocusId.focusTimer = setTimeout(f148178, 100);
               obj2.revealPendingRow();
             }
           }
@@ -948,7 +948,7 @@ class GuildSettingsModalChannels extends PureComponent3 {
           }
           let tmp5 = null == parent_id || null != tmp2;
           if (tmp5) {
-            const tmp8Result = tmp8(14138);
+            const tmp8Result = tmp8(14183);
             tmp5 = tmp8Result.canViewChannelList(tmp2) && canManageChannelListDefault(tmp2, guild);
             const canViewChannelListResult = tmp8Result.canViewChannelList(tmp2) && canManageChannelListDefault(tmp2, guild);
           }

@@ -1,10 +1,10 @@
-// Module ID: 16997
-// Function ID: 16998
+// Module ID: 17002
+// Function ID: 17003
 // Name: UserProfileDisplayNameStyleTileButton
-// Dependencies: [19, 17, 5300, 8789, 21, 5299, 575, 504, 8795, 5127, 6933, 1114, 16927, 10550, 10551, 6937, 2]
+// Dependencies: [19, 17, 5300, 8789, 21, 5299, 575, 504, 8795, 5127, 6933, 1114, 16932, 10550, 10551, 6937, 2]
 // Exports: default
 
-// Module 16997 (UserProfileDisplayNameStyleTileButton)
+// Module 17002 (UserProfileDisplayNameStyleTileButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 8795 */;
@@ -60,7 +60,7 @@ export default function UserProfileDisplayNameStyleTileButton(user) {
   const PressableHighlight = user(6933).PressableHighlight;
   intl = user(1114).intl;
   obj4 = { text: obj5.getDisplayNameStyleAccessibleValue(displayNameStyles) };
-  obj5 = user(16927);
+  obj5 = user(16932);
   intl2 = user(1114).intl;
   const obj6 = { style: tmp.previewContainer, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: null };
   const obj7 = { userId: user.id, userName: displayName, pendingDisplayNameStyles: displayNameStyles, ignoreDisabledStylesSetting: true, effectDisplayType: null, variant: "heading-xl/semibold", defaultColor: "text-muted", lineClamp: 1 };

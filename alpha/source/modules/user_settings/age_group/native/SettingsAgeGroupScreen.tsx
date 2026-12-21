@@ -1,10 +1,10 @@
-// Module ID: 17099
-// Function ID: 17100
+// Module ID: 17104
+// Function ID: 17105
 // Name: SettingsAgeGroupScreen
-// Dependencies: [19, 17, 8558, 1071, 21, 5299, 575, 8107, 2197, 5827, 1114, 3654, 17057, 12148, 17100, 17061, 2]
+// Dependencies: [19, 17, 8558, 1071, 21, 5299, 575, 8107, 2197, 5827, 1114, 3654, 17062, 12191, 17105, 17066, 2]
 // Exports: default
 
-// Module 17099 (SettingsAgeGroupScreen)
+// Module 17104 (SettingsAgeGroupScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -14,8 +14,8 @@ import _modDef3654 from "module_3654" /* 3654 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8107 */;
 import SettingsConstants from "SettingsConstants" /* 8558 */;
-import SettingBuilders from "SettingBuilders" /* 12148 */;
-import SettingLayoutDefault from "SettingLayout" /* 17061 */;
+import SettingBuilders from "SettingBuilders" /* 12191 */;
+import SettingLayoutDefault from "SettingLayout" /* 17066 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5299 */;
@@ -25,7 +25,7 @@ let metroImportAll;
 let metroImportDefault;
 let obj2;
 let tmp;
-const AgeNoticeAgeGroupHeader2 = tmp(17100);
+const AgeNoticeAgeGroupHeader2 = tmp(17105);
 function SettingsAgeGroupHeader() {
   let constants;
   let intl;
@@ -60,7 +60,7 @@ const result = size.fileFinishedImporting("modules/user_settings/age_group/nativ
 
 export default function SettingsAgeGroupScreen() {
   let isAgeNoticeSettingsEnabled;
-  let obj = isAgeNoticeSettingsEnabled(17057);
+  let obj = isAgeNoticeSettingsEnabled(17062);
   isAgeNoticeSettingsEnabled = obj.useIsAgeNoticeSettingsEnabled();
   let items = [isAgeNoticeSettingsEnabled];
   const node = react.useMemo(() => {

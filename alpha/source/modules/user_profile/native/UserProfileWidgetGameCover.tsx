@@ -1,15 +1,15 @@
-// Module ID: 15243
-// Function ID: 15244
+// Module ID: 15288
+// Function ID: 15289
 // Name: UserProfileWidgetGameCover
-// Dependencies: [19, 17, 21, 5299, 575, 15242, 1114, 15244, 15245, 15246, 2]
+// Dependencies: [19, 17, 21, 5299, 575, 15287, 1114, 15289, 15290, 15291, 2]
 
-// Module 15243 (UserProfileWidgetGameCover)
+// Module 15288 (UserProfileWidgetGameCover)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
-import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15242 */;
-import GameCoverImageDefault from "GameCoverImage" /* 15244 */;
-import UserProfileWidgetRemoveGameButtonDefault from "UserProfileWidgetRemoveGameButton" /* 15245 */;
-import useWidgetGamePressDefault from "useWidgetGamePress" /* 15246 */;
+import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15287 */;
+import GameCoverImageDefault from "GameCoverImage" /* 15289 */;
+import UserProfileWidgetRemoveGameButtonDefault from "UserProfileWidgetRemoveGameButton" /* 15290 */;
+import useWidgetGamePressDefault from "useWidgetGamePress" /* 15291 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

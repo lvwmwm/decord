@@ -1,17 +1,17 @@
-// Module ID: 16917
-// Function ID: 16918
+// Module ID: 16922
+// Function ID: 16923
 // Name: ProfileCustomizationProfileSelector
-// Dependencies: [19, 17, 16918, 21, 5299, 575, 7015, 6924, 1114, 6775, 10649, 13256, 5752, 5736, 16919, 2127, 2]
+// Dependencies: [19, 17, 16923, 21, 5299, 575, 7015, 6924, 1114, 6775, 10649, 13301, 5752, 5736, 16924, 2127, 2]
 // Exports: default
 
-// Module 16917 (ProfileCustomizationProfileSelector)
+// Module 16922 (ProfileCustomizationProfileSelector)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
 import react_nativeDefault from "react-native" /* 5752 */;
 import GuildIconDefault from "GuildIcon" /* 6775 */;
-import ProfileSelectorActionSheetConstants from "ProfileSelectorActionSheetConstants" /* 16918 */;
+import ProfileSelectorActionSheetConstants from "ProfileSelectorActionSheetConstants" /* 16923 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
@@ -90,7 +90,7 @@ export default function ProfileCustomizationProfileSelector(guild) {
     tmp8 = importDefault;
   }
   obj5 = { size: "sm", color: tmp8(575).colors.ICON_SUBTLE };
-  ChevronSmallDownIcon = tmp3(13256).ChevronSmallDownIcon;
+  ChevronSmallDownIcon = tmp3(13301).ChevronSmallDownIcon;
   const intl2 = tmp3(1114).intl;
   formatToPlainString = intl2.formatToPlainString;
   name1 = undefined;

@@ -1,23 +1,23 @@
-// Module ID: 20410
-// Function ID: 20411
+// Module ID: 20416
+// Function ID: 20417
 // Name: VoicePanelDismissableContent
-// Dependencies: [32, 19, 5479, 11954, 5493, 21, 20411, 2127, 11953, 1661, 1714, 5135, 11744, 11745, 2]
+// Dependencies: [32, 19, 5479, 11997, 5493, 21, 20417, 2127, 11996, 1661, 1714, 5135, 11787, 11788, 2]
 
-// Module 20410 (VoicePanelDismissableContent)
+// Module 20416 (VoicePanelDismissableContent)
 import Fragment from "Fragment" /* 21 */;
 import asyncRequire from "asyncRequire" /* 2127 */;
 import CallConstants from "CallConstants" /* 5493 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11953 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11954 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11996 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11997 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5479 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const SelectedDismissibleContentDefault = tmp(11744);
+const SelectedDismissibleContentDefault = tmp(11787);
 function VoiceControlsNuxActionSheetImporter() {
-  return asyncRequire(20411, dependencyMap.paths);
+  return asyncRequire(20417, dependencyMap.paths);
 }
 const VoicePanelModes = VoicePanelConstants.VoicePanelModes;
 const isActivityParticipant = CallConstants.isActivityParticipant;

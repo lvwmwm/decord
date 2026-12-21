@@ -1,7 +1,7 @@
 // Module ID: 8061
 // Function ID: 8062
 // Name: getOnClick
-// Dependencies: [32, 5, 2173, 5938, 7820, 502, 5212, 5163, 5926, 6235, 5203, 5669, 6164, 1071, 1073, 7821, 572, 5927, 8062, 9235, 2127, 6702, 7801, 9360, 15387, 5925, 5929, 5948, 6011, 1259, 13265, 11040, 15158, 11034, 13268, 15388, 5949, 10635, 9804, 1383, 9809, 6178, 5692, 15389, 5950, 6054, 8421, 5687, 5872, 8771, 12450, 2]
+// Dependencies: [32, 5, 2173, 5938, 7820, 502, 5212, 5163, 5926, 6235, 5203, 5669, 6164, 1071, 1073, 7821, 572, 5927, 8062, 9235, 2127, 6702, 7801, 9360, 15392, 5925, 5929, 5948, 6011, 1259, 13310, 11083, 15203, 11077, 13313, 15393, 5949, 10635, 9804, 1383, 9809, 6178, 5692, 15394, 5950, 6054, 8421, 5687, 5872, 8771, 12493, 2]
 // Exports: default
 
 // Module 8061 (getOnClick)
@@ -19,10 +19,10 @@ import safeTransitionTo from "safeTransitionTo" /* 7801 */;
 import SocialLayerStorefrontConstants from "SocialLayerStorefrontConstants" /* 7821 */;
 import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 8062 */;
 import QuestUtils from "QuestUtils" /* 9809 */;
-import GamesActionCreatorsDefault from "GamesActionCreators" /* 11034 */;
-import SuspiciousDownloadModalActionCreatorsDefault from "SuspiciousDownloadModalActionCreators" /* 12450 */;
-import activityBookmarkUtils from "activityBookmarkUtils" /* 13268 */;
-import openConjureProjectLinkSheet from "openConjureProjectLinkSheet" /* 15389 */;
+import GamesActionCreatorsDefault from "GamesActionCreators" /* 11077 */;
+import SuspiciousDownloadModalActionCreatorsDefault from "SuspiciousDownloadModalActionCreators" /* 12493 */;
+import activityBookmarkUtils from "activityBookmarkUtils" /* 13313 */;
+import openConjureProjectLinkSheet from "openConjureProjectLinkSheet" /* 15394 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;
@@ -325,7 +325,7 @@ export default function getOnClick(url) {
           const tmp3Result = _slicedToArray2;
           result = tmp3Result.parseStorefrontSkuCodedLink(code);
           if (result == null) {
-            result = { applicationId: "hasDiversityParent", skuId: "find" };
+            result = { applicationId: "fill", skuId: "AnalyticEvents" };
           }
         }
         ({ applicationId, skuId } = result);
@@ -340,7 +340,7 @@ export default function getOnClick(url) {
         openURLDefault(url);
         return true;
       }
-      result = { applicationId: code, skuId: "t" };
+      result = { applicationId: code, skuId: "isArray" };
     };
   }
   if (null != findCodedLinkResult) {
@@ -417,7 +417,7 @@ export default function getOnClick(url) {
         }
         [closure_129_0, closure_129_1] = _undefined.code.split("-");
         _slicedToArray(_undefined.code.split("-"), 2);
-        const promise = asyncRequire(15388, dependencyMap.paths);
+        const promise = asyncRequire(15393, dependencyMap.paths);
         promise.then((openGuildProductLink) => {
           openGuildProductLink.openGuildProductLink(closure_1_0, closure_1_1);
         });

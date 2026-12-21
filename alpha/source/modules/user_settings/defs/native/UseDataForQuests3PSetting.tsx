@@ -1,16 +1,16 @@
-// Module ID: 18453
-// Function ID: 18454
+// Module ID: 18458
+// Function ID: 18459
 // Name: UseDataForQuests3PSetting
-// Dependencies: [8558, 5127, 18451, 17200, 12148, 1114, 18452, 2]
+// Dependencies: [8558, 5127, 18456, 17205, 12191, 1114, 18457, 2]
 
-// Module 18453 (UseDataForQuests3PSetting)
+// Module 18458 (UseDataForQuests3PSetting)
 import intl2 from "intl" /* 1114 */;
 import UserSettings from "UserSettings" /* 5127 */;
 import SettingsConstants from "SettingsConstants" /* 8558 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 17200 */;
-import useAdPersonalizationTogglesDisabled from "useAdPersonalizationTogglesDisabled" /* 18451 */;
-import AdTopicOptOutClientExperiment from "AdTopicOptOutClientExperiment" /* 18452 */;
-import SettingBuilders_mod from "SettingBuilders" /* 12148 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 17205 */;
+import useAdPersonalizationTogglesDisabled from "useAdPersonalizationTogglesDisabled" /* 18456 */;
+import AdTopicOptOutClientExperiment from "AdTopicOptOutClientExperiment" /* 18457 */;
+import SettingBuilders_mod from "SettingBuilders" /* 12191 */;
 import size from "module_2" /* 2 */;
 
 function useDataToSupportQuests3PSettingValue() {

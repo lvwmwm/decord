@@ -1,10 +1,10 @@
-// Module ID: 19281
-// Function ID: 19282
+// Module ID: 19286
+// Function ID: 19287
 // Name: ICYMIBottomLoading
 // Dependencies: [19, 17, 21, 5299, 575, 2]
 // Exports: ICYMIBottomLoading
 
-// Module 19281 (ICYMIBottomLoading)
+// Module 19286 (ICYMIBottomLoading)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;

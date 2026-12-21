@@ -1,10 +1,10 @@
-// Module ID: 15232
-// Function ID: 15233
+// Module ID: 15277
+// Function ID: 15278
 // Name: SuggestedGameHooks
-// Dependencies: [32, 19, 2148, 10913, 15233, 9456, 504, 10917, 2]
+// Dependencies: [32, 19, 2148, 10913, 15278, 9456, 504, 10917, 2]
 // Exports: useFetchSuggestedGames, useSuggestedGames
 
-// Module 15232 (SuggestedGameHooks)
+// Module 15277 (SuggestedGameHooks)
 import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 10917 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

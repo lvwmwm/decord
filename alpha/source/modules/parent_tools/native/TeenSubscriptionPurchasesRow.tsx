@@ -1,10 +1,10 @@
-// Module ID: 17298
-// Function ID: 17299
+// Module ID: 17303
+// Function ID: 17304
 // Name: TeenSubscriptionPurchasesRow
 // Dependencies: [19, 8416, 21, 504, 7779, 1114, 2870, 5827, 2]
 // Exports: default, useShowTeenSubscriptionPurchasesRow
 
-// Module 17298 (TeenSubscriptionPurchasesRow)
+// Module 17303 (TeenSubscriptionPurchasesRow)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import _modDef2870 from "module_2870" /* 2870 */;

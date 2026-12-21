@@ -1,10 +1,10 @@
-// Module ID: 19783
-// Function ID: 19784
+// Module ID: 19789
+// Function ID: 19790
 // Name: useAppChannelClosed
-// Dependencies: [32, 19, 5481, 14949, 2]
+// Dependencies: [32, 19, 5481, 14994, 2]
 // Exports: default, isAppChannelRememberedClosed
 
-// Module 19783 (useAppChannelClosed)
+// Module 19789 (useAppChannelClosed)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import FramesConstants from "FramesConstants" /* 5481 */;
@@ -27,7 +27,7 @@ export default function useAppChannelClosed(shouldStartClosed) {
   let first;
   shouldStartClosed = shouldStartClosed.shouldStartClosed;
   let tmp = closure_5(applicationId, surface);
-  const tmp2 = first(14949)(applicationId, surface);
+  const tmp2 = first(14994)(applicationId, surface);
   let obj = react;
   const tmp3 = _slicedToArray(react.useState(null), 2);
   first = tmp3[0];

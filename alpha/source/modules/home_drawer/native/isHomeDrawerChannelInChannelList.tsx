@@ -1,10 +1,10 @@
-// Module ID: 18983
-// Function ID: 18984
+// Module ID: 18988
+// Function ID: 18989
 // Name: isHomeDrawerChannelInChannelList
 // Dependencies: [6167, 504, 9175, 2]
 // Exports: useIsHomeDrawerChannelInChannelList
 
-// Module 18983 (isHomeDrawerChannelInChannelList)
+// Module 18988 (isHomeDrawerChannelInChannelList)
 import get_initialized from "get initialized" /* 504 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6167 */;
 import size from "module_2" /* 2 */;

@@ -1,10 +1,10 @@
-// Module ID: 14705
-// Function ID: 14706
+// Module ID: 14750
+// Function ID: 14751
 // Name: SoundboardUtils
-// Dependencies: [5, 1234, 5154, 502, 2139, 5231, 1391, 5491, 5494, 6812, 1071, 1230, 5127, 6815, 2182, 13701, 12127, 14706, 572, 14710, 14711, 14712, 563, 5499, 5135, 5132, 6814, 1259, 5687, 14713, 2]
+// Dependencies: [5, 1234, 5154, 502, 2139, 5231, 1391, 5491, 5494, 6812, 1071, 1230, 5127, 6815, 2182, 13746, 12170, 14751, 572, 14755, 14756, 14757, 563, 5499, 5135, 5132, 6814, 1259, 5687, 14758, 2]
 // Exports: getAmplitudinalSoundboardVolume, hasSetAnyCustomJoinSound, isLockedNitroPremiumSound, maybePlayCustomJoinSound, playEcho, playSound, removeCustomJoinSound, trackCustomCallSoundExternallyDeleted, trackSoundFavorited, updateCustomJoinSound, useSoundBoardDismissContentTypes
 
-// Module 14705 (SoundboardUtils)
+// Module 14750 (SoundboardUtils)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1230 */;
@@ -17,10 +17,10 @@ import UserUtils from "UserUtils" /* 5499 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5687 */;
 import SoundboardTypes from "SoundboardTypes" /* 6814 */;
 import NitroPremiumSoundUtils from "NitroPremiumSoundUtils" /* 6815 */;
-import SoundboardActionCreators from "SoundboardActionCreators" /* 12127 */;
-import useMuteStates from "useMuteStates" /* 13701 */;
-import VoiceChannelEffectsActionCreators from "VoiceChannelEffectsActionCreators" /* 14706 */;
-import getCurrentVoiceChannelDefault from "getCurrentVoiceChannel" /* 14710 */;
+import SoundboardActionCreators from "SoundboardActionCreators" /* 12170 */;
+import useMuteStates from "useMuteStates" /* 13746 */;
+import VoiceChannelEffectsActionCreators from "VoiceChannelEffectsActionCreators" /* 14751 */;
+import getCurrentVoiceChannelDefault from "getCurrentVoiceChannel" /* 14755 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -41,8 +41,8 @@ let closure_14;
 let closure_15;
 let map1;
 let tmp;
-const getSoundboardSectionKindDefault = tmp(14713);
-const f109590 = (joinSound) => null != joinSound.joinSound;
+const getSoundboardSectionKindDefault = tmp(14758);
+const f110091 = (joinSound) => null != joinSound.joinSound;
 function hasPermissionToPlaySound(guildId, guild_id) {
   guild_id = undefined;
   if (guild_id != null) {
@@ -310,7 +310,7 @@ export function hasSetAnyCustomJoinSound() {
     obj = {};
   }
   const values = Object.values(obj);
-  return values.some(f109590);
+  return values.some(f110091);
 }
 export function maybePlayCustomJoinSound() {
   return obj(...arguments);
@@ -336,7 +336,7 @@ export function useSoundBoardDismissContentTypes(isSoundboardButtonDisabled) {
     }
     const _Object = Object;
     const values = Object.values(obj2);
-    if (!values.some(f109590)) {
+    if (!values.some(f110091)) {
       const tmpResult = UserUtils;
       const result = tmpResult.ageEligibleForPremiumUpsell(stateFromStores);
       const obj5 = PremiumUtilsDefault;

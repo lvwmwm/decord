@@ -1,10 +1,10 @@
-// Module ID: 12539
-// Function ID: 12540
+// Module ID: 12582
+// Function ID: 12583
 // Name: MarkupReactCommandRule
-// Dependencies: [19, 5151, 1507, 6797, 6798, 21, 8385, 5445, 5736, 1634, 5735, 1114, 1189, 12540, 6017, 7768, 5127, 11748, 7773, 12542, 5827, 5893, 12544, 6917, 2]
+// Dependencies: [19, 5151, 1507, 6797, 6798, 21, 8385, 5445, 5736, 1634, 5735, 1114, 1189, 12583, 6017, 7768, 5127, 11791, 7773, 12585, 5827, 5893, 12587, 6917, 2]
 // Exports: default
 
-// Module 12539 (MarkupReactCommandRule)
+// Module 12582 (MarkupReactCommandRule)
 import Fragment from "Fragment" /* 21 */;
 import KeyboardTypes from "KeyboardTypes" /* 1634 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
@@ -13,7 +13,7 @@ import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6797 */
 import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6798 */;
 import ClipboardUtils from "ClipboardUtils" /* 7768 */;
 import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8385 */;
-import navigateToLastChannelDefault from "navigateToLastChannel" /* 12544 */;
+import navigateToLastChannelDefault from "navigateToLastChannel" /* 12587 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1507 */;
@@ -175,7 +175,7 @@ export default function MarkupReactCommandRule(node) {
   let style;
   node = node.node;
   ({ output, state, style } = node);
-  let closure_1 = null != react.useContext(node(12542).AppLauncherContext);
+  let closure_1 = null != react.useContext(node(12585).AppLauncherContext);
   dependencyMap = closure_6();
   const Text = node(5827).Text;
   let obj2 = node(6917);

@@ -1,10 +1,10 @@
-// Module ID: 11263
-// Function ID: 11264
+// Module ID: 11306
+// Function ID: 11307
 // Name: useGetInitialMessagePreview
 // Dependencies: [19, 5242, 6695, 2]
 // Exports: useGetInitialMessagePreview
 
-// Module 11263 (useGetInitialMessagePreview)
+// Module 11306 (useGetInitialMessagePreview)
 import MessageRecord2 from "MessageRecord" /* 5242 */;
 import isForwardMessageDefault from "isForwardMessage" /* 6695 */;
 import react from "react" /* 19 */;

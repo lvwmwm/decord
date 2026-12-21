@@ -1,16 +1,16 @@
 // Module ID: 16591
 // Function ID: 16592
-// Dependencies: [16587]
+// Dependencies: [16592]
 
 // Module 16591
-import _mod16587 from "module_16587" /* 16587 */;
+import _mod16592 from "module_16592" /* 16592 */;
 
 
-export default !_mod16587(() => {
-  const fn = () => {
-
+export default !_mod16592(() => {
+  const obj = {
+    get() {
+      return 7;
+    }
   };
-  const bindResult = fn.bind();
-  const hasOwnPropertyResult = typeof bindResult !== "function" || bindResult.hasOwnProperty("prototype");
-  return hasOwnPropertyResult;
+  return 7 !== Object.defineProperty({}, 1, obj)[1];
 });

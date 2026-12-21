@@ -1,17 +1,17 @@
-// Module ID: 19655
-// Function ID: 19656
+// Module ID: 19661
+// Function ID: 19662
 // Name: ConjureImageOptions
-// Dependencies: [5, 32, 19, 17, 21, 5299, 575, 11028, 6873, 5827, 1114, 4434, 6023, 5333, 6926, 6943, 7017, 19653, 8173, 6043, 11129, 8950, 11024, 8987, 19656, 5841, 10987, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5299, 575, 11071, 6873, 5827, 1114, 4434, 6023, 5333, 6926, 6943, 7017, 19659, 8173, 6043, 11172, 8950, 11067, 8987, 19662, 5841, 11030, 2]
 // Exports: default
 
-// Module 19655 (ConjureImageOptions)
+// Module 19661 (ConjureImageOptions)
 import nativeDefault from "native" /* 575 */;
 import _modDef4434 from "module_4434" /* 4434 */;
 import react_native from "react-native" /* 5333 */;
 import FastImageDefault from "FastImage" /* 6023 */;
 import openMediaModal from "openMediaModal" /* 8987 */;
-import useConjureAttachmentImage from "useConjureAttachmentImage" /* 11028 */;
-import ConjureImageOptions2 from "ConjureImageOptions" /* 19653 */;
+import useConjureAttachmentImage from "useConjureAttachmentImage" /* 11071 */;
+import ConjureImageOptions2 from "ConjureImageOptions" /* 19659 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -251,7 +251,7 @@ function ImageOptionTile(option) {
       if (null != onRemove) {
         MaximizeIcon = tmp2(6043).TrashIcon;
       } else {
-        MaximizeIcon = tmp2(11129).MaximizeIcon;
+        MaximizeIcon = tmp2(11172).MaximizeIcon;
       }
       obj19 = { icon: tmp13(MaximizeIcon, { size: "xs" }), size: "sm", variant: "secondary-overlay", onPress: onRemove, accessibilityLabel: intl4.formatToPlainString(_modDef4434.JGjZMs, obj20) };
       if (null == onRemove) {

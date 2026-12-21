@@ -1,10 +1,10 @@
-// Module ID: 18411
-// Function ID: 18412
+// Module ID: 18416
+// Function ID: 18417
 // Name: useCollectiblesShopHeader
-// Dependencies: [19, 17, 1391, 1073, 1071, 6173, 8863, 21, 5299, 575, 13432, 5827, 1114, 504, 18412, 9634, 9804, 17384, 8421, 7761, 7703, 1259, 5736, 9809, 6176, 5875, 5879, 18413, 10529, 8173, 7489, 8859, 10131, 18429, 1508, 2]
+// Dependencies: [19, 17, 1391, 1073, 1071, 6173, 8863, 21, 5299, 575, 13477, 5827, 1114, 504, 18417, 9634, 9804, 17389, 8421, 7761, 7703, 1259, 5736, 9809, 6176, 5875, 5879, 18418, 10529, 8173, 7489, 8859, 10131, 18434, 1508, 2]
 // Exports: default
 
-// Module 18411 (useCollectiblesShopHeader)
+// Module 18416 (useCollectiblesShopHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
@@ -15,8 +15,8 @@ import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 58
 import QuestConstants from "QuestConstants" /* 6173 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7761 */;
 import Constants2 from "Constants" /* 8863 */;
-import ShopIcon from "ShopIcon" /* 13432 */;
-import CollectiblesShopSearchActionCreatorsDefault from "CollectiblesShopSearchActionCreators" /* 18413 */;
+import ShopIcon from "ShopIcon" /* 13477 */;
+import CollectiblesShopSearchActionCreatorsDefault from "CollectiblesShopSearchActionCreators" /* 18418 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1391 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;

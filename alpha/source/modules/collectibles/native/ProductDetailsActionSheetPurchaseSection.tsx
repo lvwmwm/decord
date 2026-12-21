@@ -1,10 +1,10 @@
-// Module ID: 15099
-// Function ID: 15100
+// Module ID: 15144
+// Function ID: 15145
 // Name: ProductDetailsActionSheetPurchaseSection
-// Dependencies: [32, 19, 17, 5300, 8438, 1073, 1071, 10520, 1393, 21, 5299, 575, 15100, 504, 8173, 12918, 5736, 14162, 1114, 6023, 9632, 9650, 8944, 5847, 1508, 7734, 5875, 15101, 2127, 8421, 15108, 1074, 15109, 10510, 8841, 5827, 5842, 2120, 8807, 15069, 2182, 8434, 8433, 9633, 10211, 8803, 15111, 9631, 10519, 15112, 15113, 1636, 5841, 15114, 1245, 1382, 6064, 5735, 2]
+// Dependencies: [32, 19, 17, 5300, 8438, 1073, 1071, 10520, 1393, 21, 5299, 575, 15145, 504, 8173, 12963, 5736, 14207, 1114, 6023, 9632, 9650, 8944, 5847, 1508, 7734, 5875, 15146, 2127, 8421, 15153, 1074, 15154, 10510, 8841, 5827, 5842, 2120, 8807, 15114, 2182, 8434, 8433, 9633, 10211, 8803, 15156, 9631, 10519, 15157, 15158, 1636, 5841, 15159, 1245, 1382, 6064, 5735, 2]
 // Exports: default
 
-// Module 15099 (ProductDetailsActionSheetPurchaseSection)
+// Module 15144 (ProductDetailsActionSheetPurchaseSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1114 */;
@@ -22,7 +22,7 @@ import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7734 */;
 import OrbsIcon from "OrbsIcon" /* 8841 */;
 import ProductPurchaseSuccessActionCreatorsDefault from "ProductPurchaseSuccessActionCreators" /* 10510 */;
 import MainTabsConstants from "MainTabsConstants" /* 10520 */;
-import openGiftModal from "openGiftModal" /* 14162 */;
+import openGiftModal from "openGiftModal" /* 14207 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5300 */;
@@ -220,7 +220,7 @@ function VCButton(balance) {
         }
       }
     };
-    obj2.pushLazy(asyncRequire(15101, dependencyMap.paths), obj3, ORB_CHECKOUT_MODAL);
+    obj2.pushLazy(asyncRequire(15146, dependencyMap.paths), obj3, ORB_CHECKOUT_MODAL);
   }, items);
   if (null == price) {
     return null;

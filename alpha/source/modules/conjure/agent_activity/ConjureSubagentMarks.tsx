@@ -1,10 +1,10 @@
-// Module ID: 19613
-// Function ID: 19614
+// Module ID: 19619
+// Function ID: 19620
 // Name: ConjureSubagentMarks
 // Dependencies: [4434, 1114, 2]
 // Exports: assignSubagentMarkKeys, isConjureSubagentMarkKey, subagentMarkName
 
-// Module 19613 (ConjureSubagentMarks)
+// Module 19619 (ConjureSubagentMarks)
 import intl2 from "intl" /* 1114 */;
 import _modDef4434 from "module_4434" /* 4434 */;
 import size from "module_2" /* 2 */;

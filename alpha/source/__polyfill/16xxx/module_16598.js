@@ -6,16 +6,13 @@
 import _mod16599 from "module_16599" /* 16599 */;
 
 
-export default (arg0, arg1) => {
-  let tmp3 = _mod16599[arg0];
-  if (!tmp3) {
-    let obj = arg1;
-    const tmpResult = _mod16599;
-    if (!arg1) {
-      obj = {};
-    }
-    tmpResult[arg0] = obj;
-    tmp3 = obj;
+export default function(arg0) {
+  if (_mod16599(arg0)) {
+    const self = this;
+    const self2 = this;
+    const tmp2 = new TypeError("Can't call method on " + arg0);
+    throw tmp2;
+  } else {
+    return arg0;
   }
-  return tmp3;
 };

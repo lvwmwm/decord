@@ -1,7 +1,7 @@
 // Module ID: 5505
 // Function ID: 5506
 // Name: RTCConnection
-// Dependencies: [5, 5506, 5516, 5517, 5518, 5519, 502, 5151, 5163, 2139, 5495, 5522, 5597, 1391, 5491, 1071, 5598, 5599, 5503, 5600, 559, 5507, 5527, 5601, 5602, 1245, 3, 5603, 5604, 5605, 1272, 5607, 5616, 5610, 5617, 1484, 1382, 5113, 1383, 572, 2138, 1409, 5619, 14, 5620, 5621, 5622, 5623, 5624, 5625, 5626, 5627, 5628, 1259, 5305, 5629, 5571, 5630, 5632, 5645, 5641, 5646, 5647, 2182, 5648, 5650, 5651, 5652, 5524, 5653, 5709, 5710, 5713, 5714, 5715, 5717, 5666, 5679, 5720, 5722, 5733, 5734, 1114, 551, 5661, 16312, 1254, 2]
+// Dependencies: [5, 5506, 5516, 5517, 5518, 5519, 502, 5151, 5163, 2139, 5495, 5522, 5597, 1391, 5491, 1071, 5598, 5599, 5503, 5600, 559, 5507, 5527, 5601, 5602, 1245, 3, 5603, 5604, 5605, 1272, 5607, 5616, 5610, 5617, 1484, 1382, 5113, 1383, 572, 2138, 1409, 5619, 14, 5620, 5621, 5622, 5623, 5624, 5625, 5626, 5627, 5628, 1259, 5305, 5629, 5571, 5630, 5632, 5645, 5641, 5646, 5647, 2182, 5648, 5650, 5651, 5652, 5524, 5653, 5709, 5710, 5713, 5714, 5715, 5717, 5666, 5679, 5720, 5722, 5733, 5734, 1114, 551, 5661, 16317, 1254, 2]
 
 // Module 5505 (RTCConnection)
 import LoggerDefault from "Logger" /* 3 */;
@@ -48,7 +48,7 @@ import ThermalUtilsDefault from "ThermalUtils" /* 5720 */;
 import BandwidthEstimationExperimentDefault from "BandwidthEstimationExperiment" /* 5722 */;
 import DaveMessageValidator from "DaveMessageValidator" /* 5733 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5734 */;
-import E2eLatencyMeasurementExperiment2 from "E2eLatencyMeasurementExperiment" /* 16312 */;
+import E2eLatencyMeasurementExperiment2 from "E2eLatencyMeasurementExperiment" /* 16317 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import DeviceFrecencyStore from "DeviceFrecencyStore" /* 5506 */;
 import MediaEngineStatsStore from "MediaEngineStatsStore" /* 5516 */;

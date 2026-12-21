@@ -1,9 +1,9 @@
-// Module ID: 14890
-// Function ID: 14891
+// Module ID: 14935
+// Function ID: 14936
 // Name: ClanGameplayActivity
 // Dependencies: [2]
 
-// Module 14890 (ClanGameplayActivity)
+// Module 14935 (ClanGameplayActivity)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ClanGameplayActivity.tsx");

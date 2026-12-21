@@ -1,8 +1,8 @@
-// Module ID: 14334
-// Function ID: 14335
+// Module ID: 14379
+// Function ID: 14380
 // Dependencies: [2]
 
-// Module 14334
+// Module 14379
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/LaptopSpotIllustration-3x.png.js");

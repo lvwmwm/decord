@@ -1,7 +1,7 @@
 // Module ID: 10942
 // Function ID: 10943
 // Name: ConjureSettingsSheet
-// Dependencies: [5, 32, 19, 17, 7936, 7946, 5453, 21, 4434, 5299, 575, 5736, 8950, 504, 10943, 10944, 11001, 11101, 11103, 11104, 11106, 11107, 11108, 2127, 11108, 5841, 1114, 7776, 7719, 11006, 7777, 5827, 7692, 5826, 11134, 11139, 11147, 11149, 11150, 6769, 9363, 11111, 9364, 2]
+// Dependencies: [5, 32, 19, 17, 7936, 7946, 5453, 21, 4434, 5299, 575, 5736, 8950, 504, 10943, 10944, 11044, 11144, 11146, 11147, 11149, 11150, 11151, 2127, 11151, 5841, 1114, 7776, 7719, 11049, 7777, 5827, 7692, 5826, 11177, 11182, 11190, 11192, 11193, 6769, 9363, 11154, 9364, 2]
 // Exports: openConjureProjectSettings
 
 // Module 10942 (ConjureSettingsSheet)
@@ -10,9 +10,9 @@ import nativeDefault from "native" /* 575 */;
 import asyncRequire from "asyncRequire" /* 2127 */;
 import _modDef4434 from "module_4434" /* 4434 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5736 */;
-import askConjureToConnectAppDefault from "askConjureToConnectApp" /* 11104 */;
-import openConjureProject from "openConjureProject" /* 11106 */;
-import ConjureHistorySheet from "ConjureHistorySheet" /* 11108 */;
+import askConjureToConnectAppDefault from "askConjureToConnectApp" /* 11147 */;
+import openConjureProject from "openConjureProject" /* 11149 */;
+import ConjureHistorySheet from "ConjureHistorySheet" /* 11151 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -32,7 +32,7 @@ let c9;
 let closure_12;
 let map1;
 let tmp;
-const openConjureHomeScreenDefault = tmp(11107);
+const openConjureHomeScreenDefault = tmp(11150);
 function openLinkedAppSettings(projectId) {
   let obj3;
   obj = ActionSheetActionCreatorsDefault;
@@ -229,7 +229,7 @@ class ConjureSettingsSheet {
       const openLazy = ActionSheetActionCreatorsDefault.openLazy;
       ActionSheetActionCreatorsDefault;
       const obj2 = { projectId, initialTab: "database" };
-      const tmp3 = asyncRequire(11108, dependencyMap.paths);
+      const tmp3 = asyncRequire(11151, dependencyMap.paths);
       openLazy(tmp3, ConjureHistorySheet.CONJURE_HISTORY_SHEET_KEY, obj2);
     }, items8);
     const tmp30 = stateFromStores1(obj.useState(null), 2);

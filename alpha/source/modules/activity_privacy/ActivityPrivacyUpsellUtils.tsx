@@ -1,10 +1,10 @@
-// Module ID: 17234
-// Function ID: 17235
+// Module ID: 17239
+// Function ID: 17240
 // Name: ActivityPrivacyUpsellUtils
 // Dependencies: [6234, 5668, 5163, 6164, 1198, 7432, 1114, 5127, 2]
 // Exports: applyBulkGuildRestrictionChange, computeProfileToActivityUpsell, getActivityRestrictionSettingName, getPermissiveness, getProfileToActivityUpsellStrings, getUpsellStrings, profileVisibilityToActivityRestriction, sortGuildIdsByFrecency
 
-// Module 17234 (ActivityPrivacyUpsellUtils)
+// Module 17239 (ActivityPrivacyUpsellUtils)
 import intl5 from "intl" /* 1114 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
 import UserSettings from "UserSettings" /* 5127 */;

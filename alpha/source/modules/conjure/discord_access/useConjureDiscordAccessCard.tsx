@@ -1,10 +1,10 @@
-// Module ID: 19679
-// Function ID: 19680
+// Module ID: 19685
+// Function ID: 19686
 // Name: useConjureDiscordAccessCard
 // Dependencies: [5, 32, 19, 7877, 5453, 1114, 4434, 504, 7884, 5306, 2]
 // Exports: default
 
-// Module 19679 (useConjureDiscordAccessCard)
+// Module 19685 (useConjureDiscordAccessCard)
 import intl4 from "intl" /* 1114 */;
 import _modDef4434 from "module_4434" /* 4434 */;
 import shared from "shared" /* 5306 */;

@@ -1,9 +1,9 @@
-// Module ID: 16342
-// Function ID: 16343
+// Module ID: 16347
+// Function ID: 16348
 // Name: AutoclippingDefaultOverrideExperiment
 // Dependencies: [1455, 2]
 
-// Module 16342 (AutoclippingDefaultOverrideExperiment)
+// Module 16347 (AutoclippingDefaultOverrideExperiment)
 import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 

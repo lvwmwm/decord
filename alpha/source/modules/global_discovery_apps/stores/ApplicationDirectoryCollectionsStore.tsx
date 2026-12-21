@@ -1,9 +1,9 @@
-// Module ID: 13364
-// Function ID: 13365
+// Module ID: 13409
+// Function ID: 13410
 // Name: ApplicationDirectoryCollectionsStore
 // Dependencies: [12, 504, 572, 2]
 
-// Module 13364 (ApplicationDirectoryCollectionsStore)
+// Module 13409 (ApplicationDirectoryCollectionsStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

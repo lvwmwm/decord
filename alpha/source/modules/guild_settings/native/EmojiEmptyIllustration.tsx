@@ -1,10 +1,10 @@
-// Module ID: 20851
-// Function ID: 20852
+// Module ID: 20857
+// Function ID: 20858
 // Name: EmojiEmptyIllustration
-// Dependencies: [19, 1071, 21, 7024, 20852, 20853, 20854, 20855, 20856, 20857, 5332, 6023, 9321, 2]
+// Dependencies: [19, 1071, 21, 7024, 20858, 20859, 20860, 20861, 20862, 20863, 5332, 6023, 9321, 2]
 // Exports: EmojiEmptyIllustration
 
-// Module 20851 (EmojiEmptyIllustration)
+// Module 20857 (EmojiEmptyIllustration)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 5332 */;
@@ -12,12 +12,12 @@ import FastImageDefault from "FastImage" /* 6023 */;
 import react_native from "react-native" /* 7024 */;
 import _mod9321 from "module_9321" /* 9321 */;
 import react from "react" /* 19 */;
-import "module_20852";
-import "module_20853";
-import "module_20854";
-import "module_20855";
-import "module_20856";
-import metadata from "module_20857" /* 20857 */;
+import "module_20858";
+import "module_20859";
+import "module_20860";
+import "module_20861";
+import "module_20862";
+import metadata from "module_20863" /* 20863 */;
 import size from "module_2" /* 2 */;
 
 const dark = () => {

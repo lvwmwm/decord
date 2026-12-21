@@ -1,10 +1,10 @@
-// Module ID: 18242
-// Function ID: 18243
+// Module ID: 18247
+// Function ID: 18248
 // Name: SlayerStorefrontDevTools
 // Dependencies: [32, 5, 19, 17, 1391, 6696, 6106, 1071, 21, 5299, 575, 1288, 7420, 504, 10507, 1382, 10635, 10212, 5826, 7015, 7037, 6924, 2]
 // Exports: default
 
-// Module 18242 (SlayerStorefrontDevTools)
+// Module 18247 (SlayerStorefrontDevTools)
 import nativeDefault from "native" /* 575 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import GPlayActionCreators from "GPlayActionCreators" /* 10212 */;

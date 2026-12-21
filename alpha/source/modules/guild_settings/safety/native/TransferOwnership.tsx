@@ -1,10 +1,10 @@
-// Module ID: 12839
-// Function ID: 12840
+// Module ID: 12884
+// Function ID: 12885
 // Name: TransferOwnership
-// Dependencies: [5, 32, 19, 17, 1391, 12838, 1071, 21, 5299, 575, 5818, 1508, 504, 38, 9328, 12836, 6017, 5923, 6775, 5827, 6023, 12840, 1189, 1114, 5499, 7015, 6923, 5841, 2]
+// Dependencies: [5, 32, 19, 17, 1391, 12883, 1071, 21, 5299, 575, 5818, 1508, 504, 38, 9328, 12881, 6017, 5923, 6775, 5827, 6023, 12885, 1189, 1114, 5499, 7015, 6923, 5841, 2]
 // Exports: default
 
-// Module 12839 (TransferOwnership)
+// Module 12884 (TransferOwnership)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 1189 */;
@@ -15,7 +15,7 @@ import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1391 */;
-import TransferOwnershipConstants from "TransferOwnershipConstants" /* 12838 */;
+import TransferOwnershipConstants from "TransferOwnershipConstants" /* 12883 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
@@ -194,7 +194,7 @@ export default function TransferOwnership(guild) {
   let obj5 = { style: tmp5.background, keyboardShouldPersistTaps: "handled", alwaysBounceVertical: false, children: null };
   const obj6 = { style: { paddingTop: toUser(575).space.PX_16, paddingHorizontal: token }, children: null };
   const obj8 = { style: tmp5.header, children: null };
-  const obj9 = { source: toUser(12840), style: tmp5.arrow };
+  const obj9 = { source: toUser(12885), style: tmp5.arrow };
   ({ paddingTop: toUser(575).space.PX_16, paddingHorizontal: token });
   let tmp15 = toUser(6023);
   const items1 = [closure_12(tmp15, obj9), , , ];

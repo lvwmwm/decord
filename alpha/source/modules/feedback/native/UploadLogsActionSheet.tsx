@@ -1,10 +1,10 @@
-// Module ID: 20607
-// Function ID: 20608
+// Module ID: 20613
+// Function ID: 20614
 // Name: UploadLogsActionSheet
-// Dependencies: [19, 17, 1071, 21, 5299, 575, 7720, 7719, 1114, 5827, 5841, 11290, 1259, 5736, 2]
+// Dependencies: [19, 17, 1071, 21, 5299, 575, 7720, 7719, 1114, 5827, 5841, 11333, 1259, 5736, 2]
 // Exports: default
 
-// Module 20607 (UploadLogsActionSheet)
+// Module 20613 (UploadLogsActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
@@ -13,7 +13,7 @@ import Text_Text from "Text/Text" /* 5827 */;
 import components_Button_Button from "components/Button/Button" /* 5841 */;
 import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7719 */;
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7720 */;
-import DebugUploadManager from "DebugUploadManager" /* 11290 */;
+import DebugUploadManager from "DebugUploadManager" /* 11333 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;

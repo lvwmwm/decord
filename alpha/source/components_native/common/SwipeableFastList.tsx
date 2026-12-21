@@ -1,12 +1,12 @@
-// Module ID: 11838
-// Function ID: 11839
+// Module ID: 11881
+// Function ID: 11882
 // Name: SwipeableFastList
-// Dependencies: [19, 21, 11839, 7510, 2]
+// Dependencies: [19, 21, 11882, 7510, 2]
 
-// Module 11838 (SwipeableFastList)
+// Module 11881 (SwipeableFastList)
 import Fragment from "Fragment" /* 21 */;
 import FastListDefault from "FastList" /* 7510 */;
-import SwipeDirectionDefault from "SwipeDirection" /* 11839 */;
+import SwipeDirectionDefault from "SwipeDirection" /* 11882 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

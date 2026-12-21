@@ -1,7 +1,7 @@
 // Module ID: 5478
 // Function ID: 5479
 // Name: ReadStateStore
-// Dependencies: [5, 32, 5150, 5479, 5204, 5725, 5938, 5476, 5477, 9172, 6232, 5233, 1234, 5154, 502, 8378, 5151, 6623, 6166, 5163, 6140, 6235, 5231, 5241, 5203, 6167, 1391, 6747, 1071, 5483, 5157, 5156, 6168, 1113, 3, 11, 1088, 572, 6618, 1483, 1288, 5147, 16316, 16317, 9944, 11211, 5997, 5240, 16318, 9175, 9169, 16319, 2127, 1409, 2177, 12, 1258, 5445, 16320, 11210, 5239, 5162, 504, 2126, 8058, 2]
+// Dependencies: [5, 32, 5150, 5479, 5204, 5725, 5938, 5476, 5477, 9172, 6232, 5233, 1234, 5154, 502, 8378, 5151, 6623, 6166, 5163, 6140, 6235, 5231, 5241, 5203, 6167, 1391, 6747, 1071, 5483, 5157, 5156, 6168, 1113, 3, 11, 1088, 572, 6618, 1483, 1288, 5147, 16321, 16322, 9944, 11254, 5997, 5240, 16323, 9175, 9169, 16324, 2127, 1409, 2177, 12, 1258, 5445, 16325, 11253, 5239, 5162, 504, 2126, 8058, 2]
 // Exports: isNonMutedPrivateMessage
 
 // Module 5478 (ReadStateStore)
@@ -27,12 +27,12 @@ import isMessageMentioned from "isMessageMentioned" /* 6618 */;
 import isChangelogChannelDefault from "isChangelogChannel" /* 8058 */;
 import GuildReadStateStore from "GuildReadStateStore" /* 9169 */;
 import DiscordAppStateDefault from "DiscordAppState" /* 9944 */;
-import ThreadNotificationSettings from "ThreadNotificationSettings" /* 11210 */;
-import isChannelFocused from "isChannelFocused" /* 11211 */;
-import OverlaySupported from "OverlaySupported" /* 16316 */;
-import OverlayVisibility from "OverlayVisibility" /* 16317 */;
-import MessageRequestUtils from "MessageRequestUtils" /* 16318 */;
-import visibleInlineChannels from "visibleInlineChannels" /* 16320 */;
+import ThreadNotificationSettings from "ThreadNotificationSettings" /* 11253 */;
+import isChannelFocused from "isChannelFocused" /* 11254 */;
+import OverlaySupported from "OverlaySupported" /* 16321 */;
+import OverlayVisibility from "OverlayVisibility" /* 16322 */;
+import MessageRequestUtils from "MessageRequestUtils" /* 16323 */;
+import visibleInlineChannels from "visibleInlineChannels" /* 16325 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5150 */;
@@ -99,11 +99,11 @@ let closure_55;
 let closure_56;
 let tmp;
 const isOptInEnabled = tmp(9175);
-const f91011 = () => {
+const f91038 = () => {
   obj = DispatcherDefault;
   obj.dispatch({ type: "DECAY_READ_STATES" });
 };
-const f91014 = (type) => {
+const f91041 = (type) => {
   let last_pin_timestamp;
   if (closure_1_18(type.type)) {
     const value = closure_1_84.get(type.id);
@@ -143,7 +143,7 @@ function setDecayedReadStateTimer() {
   const timestamp1 = Date.now();
   closure_75 = timestamp1 - 3 * DurationsDefault.Millis.DAY;
   clearTimeout(timeout);
-  timeout = setTimeout(f91011, DurationsDefault.Millis.HOUR);
+  timeout = setTimeout(f91038, DurationsDefault.Millis.HOUR);
 }
 function parseTimestamp(arg0) {
   if (null == arg0) {
@@ -759,7 +759,7 @@ function handleMessageDelete(channelId) {
 }
 function handleLoadArchivedThreadsSuccess(threads) {
   threads = threads.threads;
-  const item = threads.forEach(f91014);
+  const item = threads.forEach(f91041);
 }
 function handleSearchMessagesSuccess(data) {
   data = data.data;
@@ -770,9 +770,9 @@ function handleSearchMessagesSuccess(data) {
     item = messages.forEach((arr) => {
       const mapped = arr.map((thread) => thread.thread);
       const found = mapped.filter(closure_1_0(closure_1_2[56]).isNotNullish);
-      const item = found.forEach(f91014);
+      const item = found.forEach(f91041);
     });
-    const item1 = threads.forEach(f91014);
+    const item1 = threads.forEach(f91041);
   });
 }
 function handleChannelDelete(channel) {
@@ -1843,7 +1843,7 @@ class ReadState {
           const tmp5 = dependencyMap;
           const tmp7 = closure_2;
           if (tmp7) {
-            const promise = asyncRequire(16319, tmp5.paths);
+            const promise = asyncRequire(16324, tmp5.paths);
             promise.then((result) => {
               obj = closure_1_1;
               channelId = channelId.channelId;
@@ -2920,7 +2920,7 @@ obj = {
     const timestamp1 = Date.now();
     closure_75 = timestamp1 - 3 * DurationsDefault.Millis.DAY;
     clearTimeout(timeout);
-    timeout = setTimeout(f91011, DurationsDefault.Millis.HOUR);
+    timeout = setTimeout(f91038, DurationsDefault.Millis.HOUR);
     token = null;
     const tmp5 = channelId !== selectedChannelId && null != channelId;
     if (tmp5) {
@@ -2950,7 +2950,7 @@ obj = {
     const timestamp1 = Date.now();
     closure_75 = timestamp1 - 3 * DurationsDefault.Millis.DAY;
     clearTimeout(timeout);
-    timeout = setTimeout(f91011, DurationsDefault.Millis.HOUR);
+    timeout = setTimeout(f91038, DurationsDefault.Millis.HOUR);
     const item = readStates.forEach(function(type) {
       let CHANNEL = type.type;
       if (CHANNEL == null) {
@@ -3059,7 +3059,7 @@ obj = {
     }
     const mapped = messages.map((thread) => thread.thread);
     const found = mapped.filter(GlobalUtils.isNotNullish);
-    const item = found.forEach(f91014);
+    const item = found.forEach(f91041);
   },
   MESSAGE_CREATE: function handleIncomingMessage(arg0) {
     let channelId2;
@@ -3341,7 +3341,7 @@ obj = {
   },
   CHANNEL_LOCAL_ACK: function handleChannelLocalAck(channelId) {
     const value = ReadState.get(channelId.channelId);
-    return value.ack({ messageId: "JSON", local: "JSON", immediate: "formatToPlainString", force: "rate_limited", isExplicitUserAction: null, trackAnalytics: "windowSize" });
+    return value.ack({ messageId: "JSON", local: "JSON", immediate: "formatToPlainString", force: "stack", isExplicitUserAction: null, trackAnalytics: 0 });
   },
   CHANNEL_PINS_ACK: function handleChannelPinsAck(timestamp) {
     timestamp = timestamp.timestamp;
@@ -3741,7 +3741,7 @@ obj = {
     const item = found.forEach((messageId) => {
       messageId = messageId.messageId;
       const value = ReadState.get(messageId.channelId, messageId.readStateType);
-      value.ack({ messageId, local: true, immediate: "JSON", force: "formatToPlainString", isExplicitUserAction: "meta", trackAnalytics: "pipe" });
+      value.ack({ messageId, local: true, immediate: "JSON", force: "formatToPlainString", isExplicitUserAction: "{0} \u0E2B\u0E23\u0E37\u0E2D {1}", trackAnalytics: "{0}, {1}" });
     });
     if (context === closure_42) {
       const push = navigation.push;

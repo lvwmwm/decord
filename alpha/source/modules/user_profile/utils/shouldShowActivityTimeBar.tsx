@@ -1,10 +1,10 @@
-// Module ID: 16134
-// Function ID: 16135
+// Module ID: 16139
+// Function ID: 16140
 // Name: shouldShowActivityTimeBar
 // Dependencies: [5689, 2]
 // Exports: default
 
-// Module 16134 (shouldShowActivityTimeBar)
+// Module 16139 (shouldShowActivityTimeBar)
 import ActivityTypes from "ActivityTypes" /* 5689 */;
 import size from "module_2" /* 2 */;
 

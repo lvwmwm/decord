@@ -1,17 +1,17 @@
-// Module ID: 19065
-// Function ID: 19066
+// Module ID: 19070
+// Function ID: 19071
 // Name: YouBarICYMIButton
-// Dependencies: [19, 17548, 21, 5299, 575, 19066, 19064, 16138, 5445, 1114, 2]
+// Dependencies: [19, 17553, 21, 5299, 575, 19071, 19069, 16143, 5445, 1114, 2]
 
-// Module 19065 (YouBarICYMIButton)
+// Module 19070 (YouBarICYMIButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import RootNavigationRef from "RootNavigationRef" /* 5445 */;
-import FlashIcon2 from "FlashIcon" /* 16138 */;
-import YouBarConstants from "YouBarConstants" /* 17548 */;
-import YouBarButtonDefault from "YouBarButton" /* 19064 */;
-import useICYMITabBadgeDefault from "useICYMITabBadge" /* 19066 */;
+import FlashIcon2 from "FlashIcon" /* 16143 */;
+import YouBarConstants from "YouBarConstants" /* 17553 */;
+import YouBarButtonDefault from "YouBarButton" /* 19069 */;
+import useICYMITabBadgeDefault from "useICYMITabBadge" /* 19071 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;

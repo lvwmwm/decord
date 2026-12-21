@@ -1,15 +1,15 @@
-// Module ID: 14207
-// Function ID: 14208
+// Module ID: 14252
+// Function ID: 14253
 // Name: GiftingPostPurchaseSection
-// Dependencies: [19, 17, 21, 5299, 575, 13869, 10586, 6045, 5827, 14036, 14208, 13256, 1661, 2]
+// Dependencies: [19, 17, 21, 5299, 575, 13914, 10586, 6045, 5827, 14081, 14253, 13301, 1661, 2]
 // Exports: default
 
-// Module 14207 (GiftingPostPurchaseSection)
+// Module 14252 (GiftingPostPurchaseSection)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import ClockIcon2 from "ClockIcon" /* 6045 */;
-import ProgressCircleDefault from "ProgressCircle" /* 13869 */;
-import useEaseInEaseOutLayoutAnimationsDefault from "useEaseInEaseOutLayoutAnimations" /* 14036 */;
+import ProgressCircleDefault from "ProgressCircle" /* 13914 */;
+import useEaseInEaseOutLayoutAnimationsDefault from "useEaseInEaseOutLayoutAnimations" /* 14081 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -135,9 +135,9 @@ export default function GiftingPostPurchaseSection(id) {
   if (tmp14Result6) {
     let ChevronSmallDownIcon;
     if (isExpanded) {
-      ChevronSmallDownIcon = tmp15(14208).ChevronSmallUpIcon;
+      ChevronSmallDownIcon = tmp15(14253).ChevronSmallUpIcon;
     } else {
-      ChevronSmallDownIcon = tmp15(13256).ChevronSmallDownIcon;
+      ChevronSmallDownIcon = tmp15(13301).ChevronSmallDownIcon;
     }
     const obj5 = { color: nativeDefault.colors.ICON_SUBTLE };
     tmp14Result6 = tmp14(ChevronSmallDownIcon, obj5);

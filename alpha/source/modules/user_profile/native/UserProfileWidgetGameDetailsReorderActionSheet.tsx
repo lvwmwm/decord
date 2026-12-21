@@ -1,19 +1,19 @@
-// Module ID: 15240
-// Function ID: 15241
+// Module ID: 15285
+// Function ID: 15286
 // Name: UserProfileWidgetGameDetailsReorderActionSheet
-// Dependencies: [32, 19, 17, 502, 21, 15234, 15241, 15242, 15254, 1114, 1661, 10914, 15257, 15258, 15259, 575, 15262, 15263, 504, 15228, 7927, 15268, 2]
+// Dependencies: [32, 19, 17, 502, 21, 15279, 15286, 15287, 15299, 1114, 1661, 10914, 15302, 15303, 15304, 575, 15307, 15308, 504, 15273, 7927, 15313, 2]
 // Exports: default
 
-// Module 15240 (UserProfileWidgetGameDetailsReorderActionSheet)
+// Module 15285 (UserProfileWidgetGameDetailsReorderActionSheet)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
 import WidgetUtils from "WidgetUtils" /* 10914 */;
-import useGameCoverLayoutDefault from "useGameCoverLayout" /* 15234 */;
-import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15242 */;
-import UserProfileWidgetDraggableCard from "UserProfileWidgetDraggableCard" /* 15254 */;
-import ReorderUtils from "ReorderUtils" /* 15257 */;
-import getSortableReorderIndices from "getSortableReorderIndices" /* 15262 */;
+import useGameCoverLayoutDefault from "useGameCoverLayout" /* 15279 */;
+import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15287 */;
+import UserProfileWidgetDraggableCard from "UserProfileWidgetDraggableCard" /* 15299 */;
+import ReorderUtils from "ReorderUtils" /* 15302 */;
+import getSortableReorderIndices from "getSortableReorderIndices" /* 15307 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -24,7 +24,7 @@ const UserProfileWidgetDraggableCardDefault = UserProfileWidgetDraggableCard;
 let importDefault, map;
 
 let tmp;
-const UserProfileGameDetailsRowDefault = tmp(15241);
+const UserProfileGameDetailsRowDefault = tmp(15286);
 function getGameMovedAnnouncement(from, to) {
   const intl = intl2.intl;
   const obj = { from, to };

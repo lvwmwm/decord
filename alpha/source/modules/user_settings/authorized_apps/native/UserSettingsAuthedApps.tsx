@@ -1,10 +1,10 @@
-// Module ID: 17342
-// Function ID: 17343
+// Module ID: 17347
+// Function ID: 17348
 // Name: UserSettingsAuthedApps
-// Dependencies: [19, 17, 7676, 1071, 21, 5299, 575, 7977, 9302, 15409, 6040, 504, 1509, 7742, 5827, 1114, 1508, 6924, 9293, 7428, 7432, 2]
+// Dependencies: [19, 17, 7676, 1071, 21, 5299, 575, 7977, 9302, 15414, 6040, 504, 1509, 7742, 5827, 1114, 1508, 6924, 9293, 7428, 7432, 2]
 // Exports: AuthorizedAppRow, AuthorizedAppsEmpty, AuthorizedAppsHeader, DisclosureIcon, useAuthorizedApps
 
-// Module 17342 (UserSettingsAuthedApps)
+// Module 17347 (UserSettingsAuthedApps)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import Text_Text from "Text/Text" /* 5827 */;
@@ -16,7 +16,7 @@ import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /
 import applications from "applications" /* 7977 */;
 import TableRowApplicationIconDefault from "TableRowApplicationIcon" /* 9293 */;
 import GlobeEarthIcon from "GlobeEarthIcon" /* 9302 */;
-import EmbedIcon from "EmbedIcon" /* 15409 */;
+import EmbedIcon from "EmbedIcon" /* 15414 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;

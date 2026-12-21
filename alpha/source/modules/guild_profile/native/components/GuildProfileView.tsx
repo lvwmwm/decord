@@ -1,7 +1,7 @@
 // Module ID: 9464
 // Function ID: 9465
 // Name: GuildProfileView
-// Dependencies: [19, 17, 5163, 1071, 21, 5321, 5332, 5299, 575, 504, 5172, 1502, 1418, 9465, 6023, 6116, 5818, 9466, 5854, 9467, 5827, 9480, 14895, 2]
+// Dependencies: [19, 17, 5163, 1071, 21, 5321, 5332, 5299, 575, 504, 5172, 1502, 1418, 9465, 6023, 6116, 5818, 9466, 5854, 9467, 5827, 9480, 14940, 2]
 // Exports: default, getBackgroundForProfile
 
 // Module 9464 (GuildProfileView)
@@ -21,7 +21,7 @@ import getDevicePixelRatioDefault from "getDevicePixelRatio" /* 9465 */;
 import guild_profile_GuildProfileUtils from "guild_profile/GuildProfileUtils" /* 9466 */;
 import GuildProfileHeaderDefault from "GuildProfileHeader" /* 9467 */;
 import GuildProfileGamesDefault from "GuildProfileGames" /* 9480 */;
-import GuildProfileTraitsDefault from "GuildProfileTraits" /* 14895 */;
+import GuildProfileTraitsDefault from "GuildProfileTraits" /* 14940 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5163 */;
 import Fragment from "Fragment" /* 21 */;

@@ -1,17 +1,17 @@
-// Module ID: 14317
-// Function ID: 14318
+// Module ID: 14362
+// Function ID: 14363
 // Name: referralBannerContent
-// Dependencies: [14300, 1071, 14301, 14302, 6126, 1114, 2197, 2]
+// Dependencies: [14345, 1071, 14346, 14347, 6126, 1114, 2197, 2]
 // Exports: getAllReferralsSent, getReferralBannerBodyText, getReferralBannerHeadingText, getReferralStatus, getShouldShowSpendOrbsCta
 
-// Module 14317 (referralBannerContent)
+// Module 14362 (referralBannerContent)
 import Constants2 from "Constants" /* 1071 */;
 import intl12 from "intl" /* 1114 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2197 */;
 import ReferralTrialActionCreators from "ReferralTrialActionCreators" /* 6126 */;
-import useReferralProgramBannerDetails from "useReferralProgramBannerDetails" /* 14301 */;
-import PremiumReferralIncentivesExperiment from "PremiumReferralIncentivesExperiment" /* 14302 */;
-import Constants from "Constants" /* 14300 */;
+import useReferralProgramBannerDetails from "useReferralProgramBannerDetails" /* 14346 */;
+import PremiumReferralIncentivesExperiment from "PremiumReferralIncentivesExperiment" /* 14347 */;
+import Constants from "Constants" /* 14345 */;
 import size from "module_2" /* 2 */;
 
 let _require, closure_0, closure_1, closure_2, dependencyMap, importDefault;

@@ -1,10 +1,10 @@
-// Module ID: 19657
-// Function ID: 19658
+// Module ID: 19663
+// Function ID: 19664
 // Name: ConjureClarificationEntityPicker
-// Dependencies: [19, 5230, 5163, 5231, 21, 19409, 7015, 6924, 19486, 6775, 5736, 11170, 19503, 19658, 11002, 19659, 504, 7804, 10940, 1114, 4434, 11097, 2]
+// Dependencies: [19, 5230, 5163, 5231, 21, 19414, 7015, 6924, 19492, 6775, 5736, 11213, 19509, 19664, 11045, 19665, 504, 7804, 10940, 1114, 4434, 11140, 2]
 // Exports: default
 
-// Module 19657 (ConjureClarificationEntityPicker)
+// Module 19663 (ConjureClarificationEntityPicker)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
 import _modDef4434 from "module_4434" /* 4434 */;
@@ -13,10 +13,10 @@ import TableRow2 from "TableRow" /* 6924 */;
 import TableRowGroup2 from "TableRowGroup" /* 7015 */;
 import ConjureUtils from "ConjureUtils" /* 7804 */;
 import ChannelPickerActionSheetDefault from "ChannelPickerActionSheet" /* 10940 */;
-import ConjureGuildPickerSheetDefault from "ConjureGuildPickerSheet" /* 11097 */;
-import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 11170 */;
-import ConjureClarification from "ConjureClarification" /* 19486 */;
-import useConjureProjectPickerOptionsDefault from "useConjureProjectPickerOptions" /* 19503 */;
+import ConjureGuildPickerSheetDefault from "ConjureGuildPickerSheet" /* 11140 */;
+import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 11213 */;
+import ConjureClarification from "ConjureClarification" /* 19492 */;
+import useConjureProjectPickerOptionsDefault from "useConjureProjectPickerOptions" /* 19509 */;
 import react from "react" /* 19 */;
 import GuildChannelStore from "GuildChannelStore" /* 5230 */;
 import GuildStore from "GuildStore" /* 5163 */;
@@ -91,7 +91,7 @@ function ProjectPicker(arg0) {
       name = first.name;
     }
     if (name == null) {
-      const tmp4Result = tmp4(19486);
+      const tmp4Result = tmp4(19492);
       name = tmp4Result.clarificationPickerPlaceholder("project", false);
     }
     let obj = { hasIcons: false, children: null };

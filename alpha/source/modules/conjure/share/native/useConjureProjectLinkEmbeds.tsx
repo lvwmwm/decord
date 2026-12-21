@@ -1,12 +1,12 @@
-// Module ID: 12194
-// Function ID: 12195
+// Module ID: 12237
+// Function ID: 12238
 // Name: useConjureProjectLinkEmbeds
-// Dependencies: [32, 19, 2173, 5151, 5212, 5163, 5231, 1391, 5453, 12195, 5929, 5950, 504, 5692, 1455, 12196, 12199, 12201, 12202, 2]
+// Dependencies: [32, 19, 2173, 5151, 5212, 5163, 5231, 1391, 5453, 12238, 5929, 5950, 504, 5692, 1455, 12239, 12242, 12244, 12245, 2]
 // Exports: default
 
-// Module 12194 (useConjureProjectLinkEmbeds)
-import conjureProjectLinkCard2 from "conjureProjectLinkCard" /* 12196 */;
-import loadConjureSharedProjectDefault from "loadConjureSharedProject" /* 12199 */;
+// Module 12237 (useConjureProjectLinkEmbeds)
+import conjureProjectLinkCard2 from "conjureProjectLinkCard" /* 12239 */;
+import loadConjureSharedProjectDefault from "loadConjureSharedProject" /* 12242 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;
@@ -16,7 +16,7 @@ import GuildStore from "GuildStore" /* 5163 */;
 import PermissionStore from "PermissionStore" /* 5231 */;
 import UserStore from "UserStore" /* 1391 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5453 */;
-import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12195 */;
+import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12238 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -157,7 +157,7 @@ export default function useConjureProjectLinkEmbeds(channelId) {
             tmp14 = null == tmp12.creatorName;
           }
           if (tmp14) {
-            let tmp9Result = tmp9(12201);
+            let tmp9Result = tmp9(12244);
             let messageAuthor = tmp9Result.requestMessageAuthor(tmp12.ownerId);
           }
           continue;

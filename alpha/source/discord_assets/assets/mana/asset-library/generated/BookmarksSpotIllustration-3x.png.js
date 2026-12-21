@@ -1,8 +1,8 @@
-// Module ID: 11905
-// Function ID: 11906
+// Module ID: 11948
+// Function ID: 11949
 // Dependencies: [2]
 
-// Module 11905
+// Module 11948
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/BookmarksSpotIllustration-3x.png.js");

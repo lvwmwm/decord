@@ -1,9 +1,9 @@
-// Module ID: 13475
-// Function ID: 13476
+// Module ID: 13520
+// Function ID: 13521
 // Name: ChatInputExpressionButton
-// Dependencies: [19, 21, 5299, 575, 5818, 6933, 1114, 1189, 11798, 9606, 2]
+// Dependencies: [19, 21, 5299, 575, 5818, 6933, 1114, 1189, 11841, 9606, 2]
 
-// Module 13475 (ChatInputExpressionButton)
+// Module 13520 (ChatInputExpressionButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
@@ -51,7 +51,7 @@ const memoResult = react.memo(function ExpressionButton(active) {
     tmp12 = bound;
   }
   const intl = tmp(1114).intl;
-  ({ size: token1, style: tmp7.expressionButtonIconTint, source: tmp3(showKeyboardIcon ? 11798 : 9606) });
+  ({ size: token1, style: tmp7.expressionButtonIconTint, source: tmp3(showKeyboardIcon ? 11841 : 9606) });
   const Icon = tmp(1189).Icon;
   return <PressableOpacity ref={react.useRef(null)} style={items1} hitSlop={tmp12} accessibilityRole="button" accessibilityLabel={intl.string(intl2.t.iZ7Mz9)} accessibilityState={{ expanded: flag }} onPress={callback}>{null}</PressableOpacity>;
 });

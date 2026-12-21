@@ -1,10 +1,10 @@
-// Module ID: 15370
-// Function ID: 15371
+// Module ID: 15375
+// Function ID: 15376
 // Name: InAppReportsBottomButton
 // Dependencies: [19, 17, 1082, 21, 5299, 575, 1114, 3136, 5827, 5841, 1189, 2]
 // Exports: default
 
-// Module 15370 (InAppReportsBottomButton)
+// Module 15375 (InAppReportsBottomButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
@@ -42,7 +42,7 @@ export default function InAppReportsBottomButton(button) {
   button = button.button;
   ({ onPress: closure_129_1, isModeratorReport, description } = button);
   ({ disabled, hasError } = button);
-  let tmp = closure_6();
+  const tmp = closure_6();
   if (null == button) {
     return null;
   } else {

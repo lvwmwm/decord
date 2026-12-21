@@ -1,14 +1,14 @@
-// Module ID: 17153
-// Function ID: 17154
+// Module ID: 17158
+// Function ID: 17159
 // Name: PasskeysSpotIllustration
-// Dependencies: [19, 21, 17154, 17155, 17156, 7024, 6023, 2]
+// Dependencies: [19, 21, 17159, 17160, 17161, 7024, 6023, 2]
 
-// Module 17153 (PasskeysSpotIllustration)
+// Module 17158 (PasskeysSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
 import react_native from "react-native" /* 7024 */;
-import _modDef17154 from "module_17154" /* 17154 */;
-import _modDef17155 from "module_17155" /* 17155 */;
-import _modDef17156 from "module_17156" /* 17156 */;
+import _modDef17159 from "module_17159" /* 17159 */;
+import _modDef17160 from "module_17160" /* 17160 */;
+import _modDef17161 from "module_17161" /* 17161 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -41,13 +41,13 @@ class PasskeysSpotIllustration {
 }
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef17154 };
+let obj2 = { uri: _modDef17159 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef17155 };
+let obj3 = { uri: _modDef17160 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef17156 };
+obj[3] = { uri: _modDef17161 };
 PasskeysSpotIllustration.asset = { kind: "illustration", width: 288, height: 192 };
-({ uri: _modDef17156 });
+({ uri: _modDef17161 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/PasskeysSpotIllustration.native.tsx");
 

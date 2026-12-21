@@ -1,8 +1,8 @@
-// Module ID: 14030
-// Function ID: 14031
+// Module ID: 14075
+// Function ID: 14076
 // Dependencies: [2]
 
-// Module 14030
+// Module 14075
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/HelloWumpusSpotIllustration-2x.png.js");

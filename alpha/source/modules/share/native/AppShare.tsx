@@ -1,10 +1,10 @@
-// Module ID: 21364
-// Function ID: 21365
+// Module ID: 21370
+// Function ID: 21371
 // Name: AppShare
-// Dependencies: [32, 19, 17, 6138, 16682, 502, 1071, 13673, 21, 504, 5976, 1382, 6663, 16688, 13676, 9836, 1633, 9091, 1259, 5836, 5735, 16850, 21365, 15680, 7476, 20134, 20215, 5753, 2]
+// Dependencies: [32, 19, 17, 6138, 16687, 502, 1071, 13718, 21, 504, 5976, 1382, 6663, 16693, 13721, 9836, 1633, 9091, 1259, 5836, 5735, 16855, 21371, 15685, 7476, 20140, 20221, 5753, 2]
 // Exports: default
 
-// Module 21364 (AppShare)
+// Module 21370 (AppShare)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -13,14 +13,14 @@ import useMountEffectDefault from "useMountEffect" /* 5836 */;
 import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5976 */;
 import react_nativeDefault from "react-native" /* 9091 */;
 import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9836 */;
-import Constants2 from "Constants" /* 13673 */;
-import AccessibilityManagerDefault from "AccessibilityManager" /* 16688 */;
-import AppContainerDefault from "AppContainer" /* 16850 */;
-import AppToastContainerDefault from "AppToastContainer" /* 20215 */;
+import Constants2 from "Constants" /* 13718 */;
+import AccessibilityManagerDefault from "AccessibilityManager" /* 16693 */;
+import AppContainerDefault from "AppContainer" /* 16855 */;
+import AppToastContainerDefault from "AppToastContainer" /* 20221 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AnalyticsTrackingStore from "stores/AnalyticsTrackingStore" /* 6138 */;
-import ShareStore from "ShareStore" /* 16682 */;
+import ShareStore from "ShareStore" /* 16687 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -161,11 +161,11 @@ export default function AppShare(targetUserId) {
   const tmp22 = AppContainerDefault;
   if (null != tmp14) {
     const obj5 = { reason: tmp14, onClose: exitApp };
-    tmp24Result = closure_9(tmp19(21365), obj5);
+    tmp24Result = closure_9(tmp19(21371), obj5);
     tmp26 = closure_9;
   } else if (first) {
     const obj6 = { appEntryKey: share, sharedContent: targetUserId, onClose: exitApp };
-    tmp24Result = tmp24(tmp19(15680), obj6);
+    tmp24Result = tmp24(tmp19(15685), obj6);
     tmp26 = tmp24;
   } else {
     tmp24Result = tmp24(tmp10(7476).SceneLoadingIndicator, {});

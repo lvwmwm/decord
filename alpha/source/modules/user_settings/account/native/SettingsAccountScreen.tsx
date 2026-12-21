@@ -1,9 +1,9 @@
-// Module ID: 17053
-// Function ID: 17054
+// Module ID: 17058
+// Function ID: 17059
 // Name: SettingsAccountScreen
-// Dependencies: [32, 19, 17, 17054, 8558, 1071, 21, 5299, 575, 1508, 6926, 6023, 17055, 5827, 1114, 5841, 504, 17056, 7399, 5990, 7015, 17057, 12148, 17058, 17061, 5836, 12879, 2]
+// Dependencies: [32, 19, 17, 17059, 8558, 1071, 21, 5299, 575, 1508, 6926, 6023, 17060, 5827, 1114, 5841, 504, 17061, 7399, 5990, 7015, 17062, 12191, 17063, 17066, 5836, 12924, 2]
 
-// Module 17053 (SettingsAccountScreen)
+// Module 17058 (SettingsAccountScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -14,13 +14,13 @@ import FastImageDefault from "FastImage" /* 6023 */;
 import TableRowGroup from "TableRowGroup" /* 7015 */;
 import MFAUtils from "MFAUtils" /* 7399 */;
 import SettingsConstants from "SettingsConstants" /* 8558 */;
-import SafetyHubActionCreatorsAll from "SafetyHubActionCreators" /* 12879 */;
-import AgeNoticeSettingsPredicate from "AgeNoticeSettingsPredicate" /* 17057 */;
-import SettingsAccountHeaderDefault from "SettingsAccountHeader" /* 17058 */;
-import SettingLayoutDefault from "SettingLayout" /* 17061 */;
+import SafetyHubActionCreatorsAll from "SafetyHubActionCreators" /* 12924 */;
+import AgeNoticeSettingsPredicate from "AgeNoticeSettingsPredicate" /* 17062 */;
+import SettingsAccountHeaderDefault from "SettingsAccountHeader" /* 17063 */;
+import SettingLayoutDefault from "SettingLayout" /* 17066 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import WebAuthnStore from "WebAuthnStore" /* 17054 */;
+import WebAuthnStore from "WebAuthnStore" /* 17059 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
@@ -95,7 +95,7 @@ function AccountTwoFALabel() {
   }), 2);
   first = tmp3[0];
   let closure_1 = tmp5;
-  const obj2 = first(17056);
+  const obj2 = first(17061);
   const isUserVerified = obj2.useIsUserVerified();
   const items1 = [tmp3[1], first, isUserVerified];
   const memo = react.useMemo(() => {

@@ -1,10 +1,10 @@
-// Module ID: 19087
-// Function ID: 19088
+// Module ID: 19092
+// Function ID: 19093
 // Name: useCanInviteMembers
 // Dependencies: [5151, 5231, 1082, 563, 2]
 // Exports: useCanInviteMembers
 
-// Module 19087 (useCanInviteMembers)
+// Module 19092 (useCanInviteMembers)
 import Constants from "Constants" /* 1082 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import PermissionStore from "PermissionStore" /* 5231 */;

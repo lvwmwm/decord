@@ -1,10 +1,10 @@
-// Module ID: 14585
-// Function ID: 14586
+// Module ID: 14630
+// Function ID: 14631
 // Name: RPCHelpers
-// Dependencies: [5, 2173, 2150, 5154, 5163, 2139, 6235, 5688, 1391, 5491, 5985, 1071, 1383, 5874, 1088, 12, 7860, 6130, 14586, 5923, 7859, 1385, 5944, 1288, 7861, 5484, 14588, 2]
+// Dependencies: [5, 2173, 2150, 5154, 5163, 2139, 6235, 5688, 1391, 5491, 5985, 1071, 1383, 5874, 1088, 12, 7860, 6130, 14631, 5923, 7859, 1385, 5944, 1288, 7861, 5484, 14633, 2]
 // Exports: containsSameValues, getDeprecatedVoiceSettingsWithShortcut, getVoiceConnectionState, getVoiceSettingsWithShortcut, hasMessageReadPermission, isMatchingOrigin, processSocketThrottlers, transformApplicationRelationship, transformBaseRelationship, transformBigFlag, transformChannel, transformGuildMember, transformRole, transformVoiceState, validateActivityInvite, validateApplication, validateOriginAndUpdateSocket, validatePostMessageTransport, validateSocketApplication
 
-// Module 14585 (RPCHelpers)
+// Module 14630 (RPCHelpers)
 import _modDef12 from "module_12" /* 12 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
@@ -17,8 +17,8 @@ import MessageActionCreatorsDefault from "MessageActionCreators" /* 6130 */;
 import transformUserDefault from "transformUser" /* 7859 */;
 import transformAvatarDecorationDefault from "transformAvatarDecoration" /* 7860 */;
 import RPCErrorDefault from "RPCError" /* 7861 */;
-import transformMessage from "transformMessage" /* 14586 */;
-import LeakyBucketDefault from "LeakyBucket" /* 14588 */;
+import transformMessage from "transformMessage" /* 14631 */;
+import LeakyBucketDefault from "LeakyBucket" /* 14633 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;
 import ApplicationRecord from "ApplicationRecord" /* 2150 */;
@@ -617,18 +617,18 @@ export function getDeprecatedVoiceSettingsWithShortcut(fn) {
   let sorted;
   let sorted1;
   let tmp2;
-  const f135302 = (index, index2) => index.index - index2.index;
-  const f135303 = (id) => ({ id: id.id, name: id.name });
+  const f135504 = (index, index2) => index.index - index2.index;
+  const f135505 = (id) => ({ id: id.id, name: id.name });
   const settings = MediaEngineStore.getSettings();
   obj = { input: obj3, output: obj5, mode: { type: settings.mode, auto_threshold: settings.modeOptions.autoThreshold, threshold: settings.modeOptions.threshold, shortcut: tmp2, delay: settings.modeOptions.delay }, automatic_gain_control: null, echo_cancellation: null, noise_suppression: null, qos: null, silence_warning: null, deaf: null, mute: null };
-  obj3 = { available_devices: sorted.map(f135303), device_id: null, volume: null };
+  obj3 = { available_devices: sorted.map(f135505), device_id: null, volume: null };
   tmp2 = fn(settings);
   const values = Object.values(MediaEngineStore.getInputDevices());
-  sorted = values.sort(f135302);
+  sorted = values.sort(f135504);
   ({ inputDeviceId: obj2.device_id, inputVolume: obj2.volume } = settings);
-  obj5 = { available_devices: sorted1.map(f135303), device_id: null, volume: null };
+  obj5 = { available_devices: sorted1.map(f135505), device_id: null, volume: null };
   const values2 = Object.values(MediaEngineStore.getOutputDevices());
-  sorted1 = values2.sort(f135302);
+  sorted1 = values2.sort(f135504);
   ({ outputDeviceId: obj4.device_id, outputVolume: obj4.volume } = settings);
   ({ automaticGainControl: obj.automatic_gain_control, echoCancellation: obj.echo_cancellation, noiseSuppression: obj.noise_suppression, qos: obj.qos, silenceWarning: obj.silence_warning, deaf: obj.deaf, mute: obj.mute } = settings);
   return obj;

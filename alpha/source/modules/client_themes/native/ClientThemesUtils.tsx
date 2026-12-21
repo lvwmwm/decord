@@ -1,7 +1,7 @@
 // Module ID: 5438
 // Function ID: 5439
 // Name: client_themes/ClientThemesUtils
-// Dependencies: [32, 19, 1194, 5323, 1241, 575, 671, 5439, 5296, 5297, 1244, 5306, 5440, 6116, 16322, 2]
+// Dependencies: [32, 19, 1194, 5323, 1241, 575, 671, 5439, 5296, 5297, 1244, 5306, 5440, 6116, 16327, 2]
 // Exports: colorToHex, getClientThemesGradientColorByPercentage, getClientThemesGradientHexColors, getEmbedBackground, getEmbedScrollGradientBackground, getGradientAngle, getGradientHexColors, getGradientThemeMetadata, getGradientValue, getPresetOverlayOpacity, isCustomThemeActive, useGradientValue
 
 // Module 5438 (client_themes/ClientThemesUtils)
@@ -13,7 +13,7 @@ import shared from "shared" /* 5306 */;
 import OverlayOpacityMultiplier from "OverlayOpacityMultiplier" /* 5439 */;
 import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5440 */;
 import useThemeDefault from "useTheme" /* 6116 */;
-import MobileThemesUtils from "MobileThemesUtils" /* 16322 */;
+import MobileThemesUtils from "MobileThemesUtils" /* 16327 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
@@ -25,15 +25,15 @@ let dependencyMap, importDefault;
 
 let tmp;
 const ColorUtils = tmp(5296);
-const f90925 = (stop) => stop.stop;
-const f90926 = (item) => nativeDefault.unsafe_rawColors[item.token];
+const f90952 = (stop) => stop.stop;
+const f90953 = (item) => nativeDefault.unsafe_rawColors[item.token];
 function getGradientColorByPercentage(type, MID) {
   let colors;
   let colors2;
   if (type.type === ClientThemesTypes.ClientThemeType.BACKGROUND_GRADIENT_PRESET) {
     ({ colors, colors: colors2 } = type);
-    const mapped = colors.map(f90926);
-    const mapped1 = colors2.map(f90925);
+    const mapped = colors.map(f90953);
+    const mapped1 = colors2.map(f90952);
     const obj6 = _modDef671;
     const scaleResult = obj6.scale(mapped);
     const obj8 = scaleResult.domain(mapped1)(MID);
@@ -227,8 +227,8 @@ export function getClientThemesGradientColorByPercentage(arg0, arg1) {
   let colors;
   let colors2;
   ({ colors, colors: colors2 } = arg0);
-  const mapped = colors.map(f90926);
-  const mapped1 = colors2.map(f90925);
+  const mapped = colors.map(f90953);
+  const mapped1 = colors2.map(f90952);
   const obj = _modDef671;
   const scaleResult = obj.scale(mapped);
   obj3 = scaleResult.domain(mapped1)(arg1);
@@ -237,13 +237,13 @@ export function getClientThemesGradientColorByPercentage(arg0, arg1) {
 }
 export function getClientThemesGradientHexColors(colors) {
   colors = colors.colors;
-  return colors.map(f90926);
+  return colors.map(f90953);
 }
 export function getGradientHexColors(gradientPreset) {
   let colors;
   if (gradientPreset.type === ClientThemesTypes.ClientThemeType.BACKGROUND_GRADIENT_PRESET) {
     const colors1 = gradientPreset.colors;
-    colors = colors1.map(f90926);
+    colors = colors1.map(f90953);
   } else {
     colors = gradientPreset.customThemeSettings.colors;
   }
@@ -274,7 +274,7 @@ export function getGradientThemeMetadata(gradientThemeFromFlags, gradient) {
       const tmp2 = c8;
       if (gradient.type === ClientThemesTypes.ClientThemeType.BACKGROUND_GRADIENT_PRESET) {
         const colors = gradient.colors;
-        mapped = colors.map(f90926);
+        mapped = colors.map(f90953);
       } else {
         mapped = gradient.customThemeSettings.colors;
       }

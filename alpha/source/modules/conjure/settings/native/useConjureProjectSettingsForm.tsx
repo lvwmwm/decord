@@ -1,7 +1,7 @@
 // Module ID: 10944
 // Function ID: 10945
 // Name: useConjureProjectSettingsForm
-// Dependencies: [5, 19, 17, 5206, 1071, 21, 5299, 575, 10945, 10975, 504, 1114, 4434, 5736, 10976, 2127, 10976, 10977, 5827, 10980, 10982, 7015, 6924, 10989, 6923, 5454, 10990, 10995, 10998, 2]
+// Dependencies: [5, 19, 17, 5206, 1071, 21, 5299, 575, 10945, 11018, 504, 1114, 4434, 5736, 11019, 2127, 11019, 11020, 5827, 11023, 11025, 7015, 6924, 11032, 6923, 5454, 11033, 11038, 11041, 2]
 // Exports: default
 
 // Module 10944 (useConjureProjectSettingsForm)
@@ -13,7 +13,7 @@ import asyncRequire from "asyncRequire" /* 2127 */;
 import _modDef4434 from "module_4434" /* 4434 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5454 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import ConjureSharingModeSheet from "ConjureSharingModeSheet" /* 10976 */;
+import ConjureSharingModeSheet from "ConjureSharingModeSheet" /* 11019 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import GuildRoleStore from "GuildRoleStore" /* 5206 */;
@@ -183,7 +183,7 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
         return handleSharingModeChange(arg0);
       }
     };
-    const tmp2 = asyncRequire(10976, dependencyMap.paths);
+    const tmp2 = asyncRequire(11019, dependencyMap.paths);
     openLazy(tmp2, ConjureSharingModeSheet.CONJURE_SHARING_MODE_SHEET_KEY, obj, "stack");
   }, items3);
   const items4 = [ensureAppInGuild, arg1, handleRoleSelectionChange, selectedRoleIds];

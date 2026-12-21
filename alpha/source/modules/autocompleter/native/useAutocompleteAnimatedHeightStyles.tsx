@@ -1,10 +1,10 @@
-// Module ID: 13648
-// Function ID: 13649
+// Module ID: 13693
+// Function ID: 13694
 // Name: useAutocompleteAnimatedHeightStyles
 // Dependencies: [5894, 1661, 5853, 6763, 2]
 // Exports: default
 
-// Module 13648 (useAutocompleteAnimatedHeightStyles)
+// Module 13693 (useAutocompleteAnimatedHeightStyles)
 import _mod1661 from "module_1661" /* 1661 */;
 import timing_timing from "timing/timing" /* 5853 */;
 import ScreenIndexFrozen from "ScreenIndexFrozen" /* 5894 */;

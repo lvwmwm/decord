@@ -1,8 +1,8 @@
-// Module ID: 15086
-// Function ID: 15087
+// Module ID: 15131
+// Function ID: 15132
 // Dependencies: [2]
 
-// Module 15086
+// Module 15131
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/orbs/fn_pdp_preview_header.png.js");

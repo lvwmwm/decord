@@ -1,15 +1,15 @@
-// Module ID: 21163
-// Function ID: 21164
+// Module ID: 21169
+// Function ID: 21170
 // Name: FormImagePicker
-// Dependencies: [5, 19, 17, 21, 5299, 575, 6648, 1452, 12877, 1114, 6023, 10987, 10130, 5827, 5841, 2]
+// Dependencies: [5, 19, 17, 21, 5299, 575, 6648, 1452, 12922, 1114, 6023, 11030, 10130, 5827, 5841, 2]
 // Exports: default
 
-// Module 21163 (FormImagePicker)
+// Module 21169 (FormImagePicker)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ImageLoaderUtils from "ImageLoaderUtils" /* 1452 */;
 import utils_UploadUtilsDefault from "utils/UploadUtils" /* 6648 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 12877 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 12922 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -168,7 +168,7 @@ class ImagePickerIcon {
       tmp10 = tmp12;
     } else {
       tmp10 = closure_6;
-      tmp12Result = closure_6(tmp9(10987).ImagePlusIcon, {});
+      tmp12Result = closure_6(tmp9(11030).ImagePlusIcon, {});
     }
     items3 = [tmp12Result, ];
     let tmp10Result = null != image && !flag;

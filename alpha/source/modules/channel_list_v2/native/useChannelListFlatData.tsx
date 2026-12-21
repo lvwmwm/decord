@@ -1,10 +1,10 @@
-// Module ID: 18873
-// Function ID: 18874
+// Module ID: 18878
+// Function ID: 18879
 // Name: useChannelListFlatData
 // Dependencies: [19, 7510, 2]
 // Exports: default
 
-// Module 18873 (useChannelListFlatData)
+// Module 18878 (useChannelListFlatData)
 import FastList from "FastList" /* 7510 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

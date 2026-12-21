@@ -1,10 +1,10 @@
-// Module ID: 11082
-// Function ID: 11083
+// Module ID: 11125
+// Function ID: 11126
 // Name: UserActivityActionCreators
-// Dependencies: [5, 5688, 1071, 572, 11083, 2127, 1288, 2]
+// Dependencies: [5, 5688, 1071, 572, 11126, 2127, 1288, 2]
 // Exports: getMetadata, play, sync
 
-// Module 11082 (UserActivityActionCreators)
+// Module 11125 (UserActivityActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -67,7 +67,7 @@ export function sync(activity, userId) {
 }
 export function play(activity, userId) {
   _require = activity;
-  const promise = require("asyncRequire")(11083, dependencyMap.paths);
+  const promise = require("asyncRequire")(11126, dependencyMap.paths);
   const nextPromise = promise.then((getSpotifyMetadataFromActivity) => getSpotifyMetadataFromActivity.getSpotifyMetadataFromActivity(activity, userId));
   const nextPromise1 = nextPromise.then((metadata) => {
     obj = DispatcherDefault;

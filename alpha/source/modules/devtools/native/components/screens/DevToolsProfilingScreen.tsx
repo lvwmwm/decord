@@ -1,18 +1,18 @@
-// Module ID: 18171
-// Function ID: 18172
+// Module ID: 18176
+// Function ID: 18177
 // Name: DevToolsProfilingScreen
-// Dependencies: [32, 19, 17, 1071, 21, 5299, 575, 11296, 5826, 7015, 6924, 5827, 18172, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5299, 575, 11339, 5826, 7015, 6924, 5827, 18177, 2]
 // Exports: default
 
-// Module 18171 (DevToolsProfilingScreen)
+// Module 18176 (DevToolsProfilingScreen)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import Stack_Stack from "Stack/Stack" /* 5826 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import TableRow2 from "TableRow" /* 6924 */;
 import TableRowGroup3 from "TableRowGroup" /* 7015 */;
-import ComponentProfiler from "ComponentProfiler" /* 11296 */;
-import DevToolsProfilingUseStateFromStores from "DevToolsProfilingUseStateFromStores" /* 18172 */;
+import ComponentProfiler from "ComponentProfiler" /* 11339 */;
+import DevToolsProfilingUseStateFromStores from "DevToolsProfilingUseStateFromStores" /* 18177 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

@@ -1,10 +1,10 @@
-// Module ID: 19775
-// Function ID: 19776
+// Module ID: 19781
+// Function ID: 19782
 // Name: useFrameLifecycle
-// Dependencies: [32, 5, 19, 5481, 9990, 19776, 19777, 7735, 2159, 5484, 2]
+// Dependencies: [32, 5, 19, 5481, 9990, 19782, 19783, 7735, 2159, 5484, 2]
 // Exports: default
 
-// Module 19775 (useFrameLifecycle)
+// Module 19781 (useFrameLifecycle)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -67,8 +67,8 @@ export default function useFrameLifecycle(applicationId) {
       obj10 = { state: obj.Loading, frame: tmp3 };
       const obj7 = { state: obj.Loading, frame: tmp3 };
     } else if (isLoading) {
-      obj10 = { state: obj.Loading, frame: "t" };
-      const obj8 = { state: obj.Loading, frame: "t" };
+      obj10 = { state: obj.Loading, frame: "isArray" };
+      const obj8 = { state: obj.Loading, frame: "isArray" };
     } else {
       if (null != data) {
         if (tmp7) {

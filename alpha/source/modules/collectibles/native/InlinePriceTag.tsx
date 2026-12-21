@@ -1,10 +1,10 @@
-// Module ID: 15091
-// Function ID: 15092
+// Module ID: 15136
+// Function ID: 15137
 // Name: InlinePriceTag
-// Dependencies: [19, 17, 6106, 1071, 21, 5299, 5827, 2120, 8433, 8434, 8841, 1114, 8807, 2182, 9650, 9629, 9632, 504, 9643, 1382, 8947, 8837, 15092, 575, 2]
+// Dependencies: [19, 17, 6106, 1071, 21, 5299, 5827, 2120, 8433, 8434, 8841, 1114, 8807, 2182, 9650, 9629, 9632, 504, 9643, 1382, 8947, 8837, 15137, 575, 2]
 // Exports: default
 
-// Module 15091 (InlinePriceTag)
+// Module 15136 (InlinePriceTag)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -32,7 +32,7 @@ let metroImportAll;
 let metroImportDefault;
 let metroRequire;
 let tmp6;
-const ExpressiveNitroUpsellDefault = tmp6(15092);
+const ExpressiveNitroUpsellDefault = tmp6(15137);
 function PriceTag(color) {
   let icon;
   let items;

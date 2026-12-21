@@ -1,10 +1,10 @@
-// Module ID: 15272
-// Function ID: 15273
+// Module ID: 15317
+// Function ID: 15318
 // Name: UserProfileGameWidgetEmptyStatePrompt
 // Dependencies: [19, 21, 10914, 5827, 1114, 2]
 // Exports: default
 
-// Module 15272 (UserProfileGameWidgetEmptyStatePrompt)
+// Module 15317 (UserProfileGameWidgetEmptyStatePrompt)
 import Fragment from "Fragment" /* 21 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import WidgetUtils from "WidgetUtils" /* 10914 */;

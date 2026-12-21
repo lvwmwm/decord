@@ -1,27 +1,27 @@
-// Module ID: 12495
-// Function ID: 12496
+// Module ID: 12538
+// Function ID: 12539
 // Name: ChatGDMUpsellImage
-// Dependencies: [19, 21, 12496, 12497, 6023, 7024, 2]
+// Dependencies: [19, 21, 12539, 12540, 6023, 7024, 2]
 // Exports: ChatGDMUpsellImage
 
-// Module 12495 (ChatGDMUpsellImage)
+// Module 12538 (ChatGDMUpsellImage)
 import Fragment from "Fragment" /* 21 */;
 import FastImageDefault from "FastImage" /* 6023 */;
 import react_native from "react-native" /* 7024 */;
-import _modDef12496 from "module_12496" /* 12496 */;
-import _modDef12497 from "module_12497" /* 12497 */;
+import _modDef12539 from "module_12539" /* 12539 */;
+import _modDef12540 from "module_12540" /* 12540 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef12496 };
+let obj2 = { uri: _modDef12539 };
 obj[1] = obj2;
-obj[2] = { uri: _modDef12496 };
-({ uri: _modDef12496 });
-obj[3] = { uri: _modDef12497 };
+obj[2] = { uri: _modDef12539 };
+({ uri: _modDef12539 });
+obj[3] = { uri: _modDef12540 };
 let closure_5 = { width: 275, height: 150 };
-({ uri: _modDef12497 });
+({ uri: _modDef12540 });
 const result = size.fileFinishedImporting("modules/group_dm/native/ChatGDMUpsellImage.tsx");
 
 export function ChatGDMUpsellImage(arg0) {

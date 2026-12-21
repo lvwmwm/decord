@@ -1,8 +1,8 @@
-// Module ID: 19988
-// Function ID: 19989
+// Module ID: 19994
+// Function ID: 19995
 // Dependencies: [2]
 
-// Module 19988
+// Module 19994
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/DisplayNameLockeAbstractUI-1x.png.js");

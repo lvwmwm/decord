@@ -1,10 +1,10 @@
-// Module ID: 18078
-// Function ID: 18079
+// Module ID: 18083
+// Function ID: 18084
 // Name: CacheActionsDiskUsageSection
-// Dependencies: [5, 32, 19, 21, 5299, 575, 18079, 5178, 5308, 1114, 5826, 5827, 5986, 1382, 6926, 18081, 2]
+// Dependencies: [5, 32, 19, 21, 5299, 575, 18084, 5178, 5308, 1114, 5826, 5827, 5986, 1382, 6926, 18086, 2]
 // Exports: default, useDiskUsageMeasurement
 
-// Module 18078 (CacheActionsDiskUsageSection)
+// Module 18083 (CacheActionsDiskUsageSection)
 import nativeDefault from "native" /* 575 */;
 import intl24 from "intl" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
@@ -12,7 +12,7 @@ import Stack_Stack from "Stack/Stack" /* 5826 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import FileSizeUtils from "FileSizeUtils" /* 5986 */;
 import Card_Card from "Card/Card" /* 6926 */;
-import CacheActionsStorageDiagnosticsDefault from "CacheActionsStorageDiagnostics" /* 18081 */;
+import CacheActionsStorageDiagnosticsDefault from "CacheActionsStorageDiagnostics" /* 18086 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

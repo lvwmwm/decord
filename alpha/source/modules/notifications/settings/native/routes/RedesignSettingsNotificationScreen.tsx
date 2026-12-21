@@ -1,18 +1,18 @@
-// Module ID: 18520
-// Function ID: 18521
+// Module ID: 18525
+// Function ID: 18526
 // Name: RedesignSettingsNotificationScreen
-// Dependencies: [19, 17981, 8558, 21, 18521, 1114, 3330, 12148, 5836, 18522, 2]
+// Dependencies: [19, 17986, 8558, 21, 18526, 1114, 3330, 12191, 5836, 18527, 2]
 
-// Module 18520 (RedesignSettingsNotificationScreen)
+// Module 18525 (RedesignSettingsNotificationScreen)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
 import _modDef3330 from "module_3330" /* 3330 */;
 import useMountEffectDefault from "useMountEffect" /* 5836 */;
 import SettingsConstants from "SettingsConstants" /* 8558 */;
-import SettingBuilders from "SettingBuilders" /* 12148 */;
-import AndroidNotificationSettingsStore from "AndroidNotificationSettingsStore" /* 17981 */;
-import MobileNotifSettingsRouteBuilders from "MobileNotifSettingsRouteBuilders" /* 18521 */;
-import SystemNotifPermissionLayoutDefault from "SystemNotifPermissionLayout" /* 18522 */;
+import SettingBuilders from "SettingBuilders" /* 12191 */;
+import AndroidNotificationSettingsStore from "AndroidNotificationSettingsStore" /* 17986 */;
+import MobileNotifSettingsRouteBuilders from "MobileNotifSettingsRouteBuilders" /* 18526 */;
+import SystemNotifPermissionLayoutDefault from "SystemNotifPermissionLayout" /* 18527 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

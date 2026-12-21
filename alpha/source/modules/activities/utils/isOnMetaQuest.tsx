@@ -1,10 +1,10 @@
-// Module ID: 16144
-// Function ID: 16145
+// Module ID: 16149
+// Function ID: 16150
 // Name: isOnMetaQuest
 // Dependencies: [8010, 2]
 // Exports: default
 
-// Module 16144 (isOnMetaQuest)
+// Module 16149 (isOnMetaQuest)
 import ActivityGamePlatforms from "ActivityGamePlatforms" /* 8010 */;
 import size from "module_2" /* 2 */;
 

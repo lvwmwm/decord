@@ -1,7 +1,7 @@
 // Module ID: 8062
 // Function ID: 8063
 // Name: InstantInviteActionCreators
-// Dependencies: [109, 5, 5880, 5938, 5154, 502, 5151, 5230, 5212, 5163, 8063, 5926, 5231, 5241, 5669, 1391, 1071, 1096, 5157, 5885, 6144, 5940, 1409, 8076, 7834, 1112, 1100, 6141, 2127, 5654, 8077, 5524, 12352, 15375, 8385, 6851, 6752, 11074, 7532, 9360, 572, 15376, 5970, 15378, 6702, 1259, 1288, 5981, 1088, 5674, 1267, 5162, 5927, 6704, 15380, 5975, 7795, 6061, 14041, 5123, 15381, 15382, 12115, 5609, 5718, 15383, 15384, 1257, 15386, 2]
+// Dependencies: [109, 5, 5880, 5938, 5154, 502, 5151, 5230, 5212, 5163, 8063, 5926, 5231, 5241, 5669, 1391, 1071, 1096, 5157, 5885, 6144, 5940, 1409, 8076, 7834, 1112, 1100, 6141, 2127, 5654, 8077, 5524, 12395, 15380, 8385, 6851, 6752, 11117, 7532, 9360, 572, 15381, 5970, 15383, 6702, 1259, 1288, 5981, 1088, 5674, 1267, 5162, 5927, 6704, 15385, 5975, 7795, 6061, 14086, 5123, 15386, 15387, 12158, 5609, 5718, 15388, 15389, 1257, 15391, 2]
 // Exports: trackInviteEmbedActioned, trackInviteServerClicked, transitionToGuildFromEventInvite
 
 // Module 8062 (InstantInviteActionCreators)
@@ -25,10 +25,10 @@ import GuildActionCreatorsDefault from "GuildActionCreators" /* 6702 */;
 import openQuarantineModeInfoModalDefault from "openQuarantineModeInfoModal" /* 6704 */;
 import showNSFWGuildJoinGate2 from "showNSFWGuildJoinGate" /* 7795 */;
 import GuildInviteFlags from "GuildInviteFlags" /* 8076 */;
-import CodedLinkActionCreatorsDefault from "CodedLinkActionCreators" /* 12115 */;
-import InviteErrorUtils from "InviteErrorUtils" /* 14041 */;
-import generateDynamicLinkDefault from "generateDynamicLink" /* 15384 */;
-import ProtocolUtilsDefault from "ProtocolUtils" /* 15386 */;
+import CodedLinkActionCreatorsDefault from "CodedLinkActionCreators" /* 12158 */;
+import InviteErrorUtils from "InviteErrorUtils" /* 14086 */;
+import generateDynamicLinkDefault from "generateDynamicLink" /* 15389 */;
+import ProtocolUtilsDefault from "ProtocolUtils" /* 15391 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ChannelRecord from "ChannelRecord" /* 5154 */;
@@ -68,8 +68,8 @@ let tmp;
 let tmp21;
 let unpackModuleId;
 const errors_V6OrEarlierAPIErrorDefault = tmp21(5123);
-const resolveInviteDefault = tmp(15376);
-const f95475 = () => {
+const resolveInviteDefault = tmp(15381);
+const f95502 = () => {
   let c4;
   let guildScheduledEvent;
   let intent;
@@ -515,7 +515,7 @@ function generateAcceptInviteOptions(target_type) {
 function transitionToInviteChannelSync(arg0, arg1) {
   let closure_0 = arg0;
   const items = [];
-  const result = ChannelStore.addConditionalChangeListener(f95475);
+  const result = ChannelStore.addConditionalChangeListener(f95502);
 }
 let body = function _transitionToGuildFromEventInvite() {
   let obj = _asyncToGenerator(async (arg0, value) => {
@@ -604,7 +604,7 @@ body = {
   resolveInvite(code, arg1, arg2) {
     let closure_1;
     let closure_3;
-    const f95477 = () => {
+    const f95504 = () => {
       let nextPromise;
       const tmp = code;
       const tmp2 = closure_1;
@@ -612,7 +612,7 @@ body = {
       const tmp3 = closure_2;
       if (obj.isDispatching()) {
         const resolved = Promise.resolve();
-        nextPromise = resolved.then(f95477);
+        nextPromise = resolved.then(f95504);
       } else {
         let obj2 = { type: "INVITE_RESOLVE", code: tmp };
         const tmp4Result = DispatcherDefault;
@@ -653,7 +653,7 @@ body = {
     if (obj.isDispatching()) {
       const tmp5 = globalThis;
       let resolved = Promise.resolve();
-      return resolved.then(f95477);
+      return resolved.then(f95504);
     } else {
       let obj2 = { type: "INVITE_RESOLVE", code };
       const tmpResult = DispatcherDefault;
@@ -1373,7 +1373,7 @@ body = {
           if (items === undefined) {
             items = [];
           }
-          let result = ChannelStore.addConditionalChangeListener(f95475);
+          let result = ChannelStore.addConditionalChangeListener(f95502);
         }
         if (null != importDefault) {
           tmp7(channel);
@@ -1406,7 +1406,7 @@ body = {
           }
           if (null != dMFromUserId) {
             let closure_2 = [];
-            const result = ChannelStore.addConditionalChangeListener(f95475);
+            const result = ChannelStore.addConditionalChangeListener(f95502);
           }
         }
       }
@@ -1418,7 +1418,7 @@ body = {
         hasItem = features.includes(constants3.HUB);
       }
       if (hasItem) {
-        const obj6 = obj(15381);
+        const obj6 = obj(15386);
         obj6.onOpenHubInvite(flags);
       }
     }
@@ -1435,9 +1435,9 @@ body = {
     if (null != guild) {
       if (!hasFlagResult) {
         if (flags.new_member) {
-          const tmp6Result3 = dMFromUserId(15382);
+          const tmp6Result3 = dMFromUserId(15387);
           if (tmp6Result3.inviteGuildHasPendingMemberDisabledVerification(guild)) {
-            const tmp6Result4 = dMFromUserId(15382);
+            const tmp6Result4 = dMFromUserId(15387);
             const result1 = tmp6Result4.openVerificationModalOrTransitionToApplication(guild.id);
           }
         }
@@ -1460,7 +1460,7 @@ body = {
       const id = channel.id;
       let closure_1 = tmp18;
       closure_2 = [];
-      const result2 = ChannelStore.addConditionalChangeListener(f95475);
+      const result2 = ChannelStore.addConditionalChangeListener(f95502);
     }
   },
   openNativeAppModal(inviteKey) {
@@ -1588,7 +1588,7 @@ body = {
       const obj4 = require("DynamicLinkTemplates");
       inviteDynamicLinkTemplate = obj4.getDefaultDynamicLinkTemplate();
     }
-    const tmp18Result = tmp18(15384);
+    const tmp18Result = tmp18(15389);
     const attemptId = tmp18Result.generateAttemptId();
     inviteType = undefined;
     const tmp7Result5 = generateDynamicLinkDefault;

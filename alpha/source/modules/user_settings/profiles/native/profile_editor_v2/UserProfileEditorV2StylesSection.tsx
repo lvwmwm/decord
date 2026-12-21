@@ -1,23 +1,23 @@
-// Module ID: 16920
-// Function ID: 16921
+// Module ID: 16925
+// Function ID: 16926
 // Name: UserProfileEditorV2StylesSection
-// Dependencies: [19, 17, 1391, 7786, 21, 5299, 575, 504, 2182, 16921, 1114, 16922, 16929, 16932, 16933, 16935, 16938, 16939, 2]
+// Dependencies: [19, 17, 1391, 7786, 21, 5299, 575, 504, 2182, 16926, 1114, 16927, 16934, 16937, 16938, 16940, 16943, 16944, 2]
 // Exports: default
 
-// Module 16920 (UserProfileEditorV2StylesSection)
+// Module 16925 (UserProfileEditorV2StylesSection)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1114 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2182 */;
 import Constants from "Constants" /* 7786 */;
-import UserProfileEditableTileNameplateButtonDefault from "UserProfileEditableTileNameplateButton" /* 16922 */;
-import UserProfileEditableTileAvatarButtonDefault from "UserProfileEditableTileAvatarButton" /* 16929 */;
-import UserProfileEditableTileAvatarDecorationButtonDefault from "UserProfileEditableTileAvatarDecorationButton" /* 16932 */;
-import UserProfileEditableTileDisplayNameStyleButtonDefault from "UserProfileEditableTileDisplayNameStyleButton" /* 16933 */;
-import UserProfileEditableTileBannerImageButtonDefault from "UserProfileEditableTileBannerImageButton" /* 16935 */;
-import UserProfileEditableTileBannerColorButtonDefault from "UserProfileEditableTileBannerColorButton" /* 16938 */;
-import UserProfileEditableTileProfileEffectButtonDefault from "UserProfileEditableTileProfileEffectButton" /* 16939 */;
+import UserProfileEditableTileNameplateButtonDefault from "UserProfileEditableTileNameplateButton" /* 16927 */;
+import UserProfileEditableTileAvatarButtonDefault from "UserProfileEditableTileAvatarButton" /* 16934 */;
+import UserProfileEditableTileAvatarDecorationButtonDefault from "UserProfileEditableTileAvatarDecorationButton" /* 16937 */;
+import UserProfileEditableTileDisplayNameStyleButtonDefault from "UserProfileEditableTileDisplayNameStyleButton" /* 16938 */;
+import UserProfileEditableTileBannerImageButtonDefault from "UserProfileEditableTileBannerImageButton" /* 16940 */;
+import UserProfileEditableTileBannerColorButtonDefault from "UserProfileEditableTileBannerColorButton" /* 16943 */;
+import UserProfileEditableTileProfileEffectButtonDefault from "UserProfileEditableTileProfileEffectButton" /* 16944 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1391 */;
 import Fragment from "Fragment" /* 21 */;
@@ -64,12 +64,12 @@ export default function UserProfileEditorV2StylesSection(arg0) {
     let obj13;
     const obj3 = { style: tmp.container, children: items1 };
     const obj4 = { heading: intl.string(intl7.t.x5CoXR), children: hasOwnProperty(UserProfileEditableTileNameplateButtonDefault, obj5) };
-    const EditableTileGroup = tmp2(16921).EditableTileGroup;
+    const EditableTileGroup = tmp2(16926).EditableTileGroup;
     intl = tmp2(1114).intl;
     obj5 = { user: stateFromStores, guildId, disabled: editingDisabled };
     items1 = [hasOwnProperty(EditableTileGroup, obj4), , , , ];
     const obj6 = { heading: intl2.string(intl7.t["50Nwpc"]), children: items2 };
-    const EditableTileGroup2 = tmp2(16921).EditableTileGroup;
+    const EditableTileGroup2 = tmp2(16926).EditableTileGroup;
     intl2 = tmp2(1114).intl;
     const obj7 = { user: stateFromStores, guildId, disabled: editingDisabled };
     items2 = [hasOwnProperty(UserProfileEditableTileAvatarButtonDefault, obj7), ];
@@ -81,13 +81,13 @@ export default function UserProfileEditorV2StylesSection(arg0) {
     const tmp9 = View;
     if (tmp10Result) {
       const obj9 = { heading: intl3.string(intl7.t.NEzEws), showNitroIcon: true, children: hasOwnProperty(UserProfileEditableTileDisplayNameStyleButtonDefault, obj10) };
-      const EditableTileGroup3 = tmp2(16921).EditableTileGroup;
+      const EditableTileGroup3 = tmp2(16926).EditableTileGroup;
       intl3 = tmp2(1114).intl;
       obj10 = { user: stateFromStores, guildId, disabled: editingDisabled };
       tmp10Result = tmp10(EditableTileGroup3, obj9);
     }
     items1[2] = tmp10Result;
-    const EditableTileGroup4 = tmp2(16921).EditableTileGroup;
+    const EditableTileGroup4 = tmp2(16926).EditableTileGroup;
     if (result) {
       const obj11 = { heading: intl5.string(intl7.t.Zenogr), showNitroIcon: true, children: hasOwnProperty(UserProfileEditableTileBannerImageButtonDefault, obj12) };
       intl5 = tmp2(1114).intl;
@@ -100,7 +100,7 @@ export default function UserProfileEditorV2StylesSection(arg0) {
     }
     items1[3] = hasOwnProperty(EditableTileGroup4, obj13);
     const obj15 = { heading: intl6.string(intl7.t["Vfbar/"]), children: hasOwnProperty(UserProfileEditableTileProfileEffectButtonDefault, obj16) };
-    const EditableTileGroup5 = tmp2(16921).EditableTileGroup;
+    const EditableTileGroup5 = tmp2(16926).EditableTileGroup;
     intl6 = tmp2(1114).intl;
     obj16 = { user: stateFromStores, guildId, disabled: editingDisabled };
     items1[4] = hasOwnProperty(EditableTileGroup5, obj15);

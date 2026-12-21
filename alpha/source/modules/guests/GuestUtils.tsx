@@ -1,9 +1,9 @@
-// Module ID: 15164
-// Function ID: 15165
+// Module ID: 15209
+// Function ID: 15210
 // Name: GuestUtils
 // Dependencies: [5218, 1409, 8076, 2]
 
-// Module 15164 (GuestUtils)
+// Module 15209 (GuestUtils)
 import FlagUtils from "FlagUtils" /* 1409 */;
 import GuildMemberConstants from "GuildMemberConstants" /* 5218 */;
 import size from "module_2" /* 2 */;

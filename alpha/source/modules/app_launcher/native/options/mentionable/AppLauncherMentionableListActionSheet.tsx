@@ -1,10 +1,10 @@
-// Module ID: 13481
-// Function ID: 13482
+// Module ID: 13526
+// Function ID: 13527
 // Name: AppLauncherMentionableListActionSheet
-// Dependencies: [32, 19, 5212, 1071, 21, 504, 12737, 11740, 8383, 6171, 5736, 13467, 13468, 10704, 5827, 5499, 13482, 6698, 13480, 10766, 6924, 2]
+// Dependencies: [32, 19, 5212, 1071, 21, 504, 12782, 11783, 8383, 6171, 5736, 13512, 13513, 10704, 5827, 5499, 13527, 6698, 13525, 10766, 6924, 2]
 // Exports: default
 
-// Module 13481 (AppLauncherMentionableListActionSheet)
+// Module 13526 (AppLauncherMentionableListActionSheet)
 import Constants from "Constants" /* 1071 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
 import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6171 */;

@@ -1,18 +1,18 @@
-// Module ID: 21186
-// Function ID: 21187
+// Module ID: 21192
+// Function ID: 21193
 // Name: GuildRoleSubscriptionBenefitModalHeader
-// Dependencies: [32, 19, 17, 21, 5299, 575, 17713, 7692, 12877, 5827, 1114, 6952, 2]
+// Dependencies: [32, 19, 17, 21, 5299, 575, 17718, 7692, 12922, 5827, 1114, 6952, 2]
 // Exports: default
 
-// Module 21186 (GuildRoleSubscriptionBenefitModalHeader)
+// Module 21192 (GuildRoleSubscriptionBenefitModalHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import NavigatorHeader from "NavigatorHeader" /* 6952 */;
 import common_SafeAreaView from "common/SafeAreaView" /* 7692 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 12877 */;
-import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17713 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 12922 */;
+import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17718 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

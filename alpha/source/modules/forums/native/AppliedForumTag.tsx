@@ -1,17 +1,17 @@
-// Module ID: 11746
-// Function ID: 11747
+// Module ID: 11789
+// Function ID: 11790
 // Name: AppliedForumTag
-// Dependencies: [19, 17, 6185, 1394, 21, 5299, 575, 504, 11747, 1114, 7700, 1418, 5827, 2]
+// Dependencies: [19, 17, 6185, 1394, 21, 5299, 575, 504, 11790, 1114, 7700, 1418, 5827, 2]
 // Exports: AppliedForumTagPill
 
-// Module 11746 (AppliedForumTag)
+// Module 11789 (AppliedForumTag)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import EmojiConstants from "EmojiConstants" /* 1394 */;
 import EmojiDefault from "Emoji" /* 7700 */;
-import ForumTagContextMenuDefault from "ForumTagContextMenu" /* 11747 */;
+import ForumTagContextMenuDefault from "ForumTagContextMenu" /* 11790 */;
 import react from "react" /* 19 */;
 import EmojiStore from "EmojiStore" /* 6185 */;
 import Fragment from "Fragment" /* 21 */;

@@ -1,14 +1,14 @@
-// Module ID: 20812
-// Function ID: 20813
+// Module ID: 20818
+// Function ID: 20819
 // Name: GuildSettingsAuditLogStore
-// Dependencies: [20813, 5154, 5207, 5212, 5206, 5163, 1071, 1083, 12, 504, 572, 2]
+// Dependencies: [20819, 5154, 5207, 5212, 5206, 5163, 1071, 1083, 12, 504, 572, 2]
 
-// Module 20812 (GuildSettingsAuditLogStore)
+// Module 20818 (GuildSettingsAuditLogStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ChannelRecord from "ChannelRecord" /* 5154 */;
 import GuildRoleRecord from "GuildRoleRecord" /* 5207 */;
-import AuditLogRecord2 from "AuditLogRecord" /* 20813 */;
+import AuditLogRecord2 from "AuditLogRecord" /* 20819 */;
 import GuildMemberStore from "GuildMemberStore" /* 5212 */;
 import GuildRoleStore from "GuildRoleStore" /* 5206 */;
 import GuildStore from "GuildStore" /* 5163 */;
@@ -26,7 +26,7 @@ let closure_12;
 let closure_14;
 let map1;
 let unpackModuleId;
-const f124280 = function(id) {
+const f124325 = function(id) {
   function shouldMergeEntries(items, action2, c1) {
     let isEqualResult = null != items && items.action === action2.action && items.targetId === action2.targetId && items.userId === action2.userId;
     if (isEqualResult) {
@@ -201,7 +201,7 @@ const f124280 = function(id) {
     items.unshift(tmp45);
   }
 };
-const f124282 = (userId) => userId.userId;
+const f124327 = (userId) => userId.userId;
 const AuditLogChange = AuditLogRecord2.AuditLogChange;
 let closure_4 = ChannelRecord.isGuildSelectableChannelType;
 const hasAnyPermission = GuildRoleRecord.hasAnyPermission;
@@ -358,7 +358,7 @@ let obj = {
     const items = [];
     let c1 = 0;
     const reversed = logs.reverse();
-    const item = reversed.forEach(f124280);
+    const item = reversed.forEach(f124325);
     ({ integrations: closure_18, webhooks: closure_20, guildScheduledEvents: closure_21, automodRules } = logs);
     if (automodRules == null) {
       automodRules = [];
@@ -395,7 +395,7 @@ let obj = {
       let items = [];
       let c1 = 0;
       const reversed = logs.reverse();
-      const item = reversed.forEach(f124280);
+      const item = reversed.forEach(f124325);
       let items1 = [];
       let num = 0;
       let tmp7 = items1;
@@ -445,7 +445,7 @@ let obj = {
           }
         });
       });
-      const iter = found.map(f124282);
+      const iter = found.map(f124327);
       closure_19 = iter.value();
     }
   },
@@ -483,7 +483,7 @@ let obj = {
           }
         });
       });
-      const iter = found.map(f124282);
+      const iter = found.map(f124327);
       closure_19 = iter.value();
     }
     return false;

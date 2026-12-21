@@ -1,10 +1,10 @@
-// Module ID: 15879
-// Function ID: 15880
+// Module ID: 15884
+// Function ID: 15885
 // Name: createDatagramWorker
 // Dependencies: [2]
 // Exports: createDatagramWorker
 
-// Module 15879 (createDatagramWorker)
+// Module 15884 (createDatagramWorker)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/webtransport_datagrams/createDatagramWorker.native.tsx");

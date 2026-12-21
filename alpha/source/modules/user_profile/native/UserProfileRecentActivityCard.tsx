@@ -1,10 +1,10 @@
-// Module ID: 16249
-// Function ID: 16250
+// Module ID: 16254
+// Function ID: 16255
 // Name: UserProfileRecentActivityCard
-// Dependencies: [19, 17, 21, 16135, 8778, 16140, 5299, 575, 8887, 5332, 8290, 5306, 6023, 1418, 2161, 5827, 8781, 16124, 7734, 7761, 16147, 16148, 9481, 9490, 6933, 1114, 2]
+// Dependencies: [19, 17, 21, 16140, 8778, 16145, 5299, 575, 8887, 5332, 8290, 5306, 6023, 1418, 2161, 5827, 8781, 16129, 7734, 7761, 16152, 16153, 9481, 9490, 6933, 1114, 2]
 // Exports: default
 
-// Module 16249 (UserProfileRecentActivityCard)
+// Module 16254 (UserProfileRecentActivityCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AvatarUtils from "AvatarUtils" /* 1418 */;
@@ -17,11 +17,11 @@ import AnalyticsLocationDefault from "AnalyticsLocation" /* 7761 */;
 import utils from "utils" /* 8778 */;
 import ContentInventoryTypes from "ContentInventoryTypes" /* 8887 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9490 */;
-import ContentInventoryActivityImageUtils from "ContentInventoryActivityImageUtils" /* 16124 */;
-import BadgesAll from "Badges" /* 16135 */;
-import TrendingType from "TrendingType" /* 16140 */;
-import useTrackUserProfileActivityActionDefault from "useTrackUserProfileActivityAction" /* 16147 */;
-import useTrackUserProfileActivityViewDefault from "useTrackUserProfileActivityView" /* 16148 */;
+import ContentInventoryActivityImageUtils from "ContentInventoryActivityImageUtils" /* 16129 */;
+import BadgesAll from "Badges" /* 16140 */;
+import TrendingType from "TrendingType" /* 16145 */;
+import useTrackUserProfileActivityActionDefault from "useTrackUserProfileActivityAction" /* 16152 */;
+import useTrackUserProfileActivityViewDefault from "useTrackUserProfileActivityView" /* 16153 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5299 */;
@@ -319,7 +319,7 @@ export default function UserProfileRecentActivityCard(style) {
           obj8 = { title: entry.extra.activity_name };
           const obj7 = { title: entry.extra.activity_name };
         } else {
-          obj8 = { title: "fileFinishedImporting" };
+          obj8 = { title: "isArray" };
         }
       }
     }

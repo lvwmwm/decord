@@ -1,8 +1,8 @@
-// Module ID: 13073
-// Function ID: 13074
+// Module ID: 13118
+// Function ID: 13119
 // Dependencies: [2]
 
-// Module 13073
+// Module 13118
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_outfit_03_streamer_smiley.webp.js");

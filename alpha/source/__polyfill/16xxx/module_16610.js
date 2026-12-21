@@ -1,21 +1,20 @@
 // Module ID: 16610
 // Function ID: 16611
-// Dependencies: [16601, 16611, 16609, 16612]
+// Dependencies: [16595]
 
 // Module 16610
-import _mod16601 from "module_16601" /* 16601 */;
-import _mod16609 from "module_16609" /* 16609 */;
-import _mod16611 from "module_16611" /* 16611 */;
+import _mod16595 from "module_16595" /* 16595 */;
 
-let tmp;
-const _mod16612 = tmp(16612);
+let _window = 0;
+let closure_1 = Math.random();
+let closure_2 = _mod16595((1).toString);
 
-export default _mod16601 ? ((arg0) => typeof arg0 === "symbol") : ((arg0) => {
-  const tmp3 = _mod16611("Symbol");
-  let tmpResultResult = _mod16609(tmp3);
-  if (tmpResultResult) {
-    const tmpResult = _mod16612;
-    tmpResultResult = tmpResult(tmp3.prototype, Object(arg0));
+export default (arg0) => {
+  let _window;
+  let str = "";
+  if (undefined !== arg0) {
+    str = arg0;
   }
-  return tmpResultResult;
-});
+  _window = _window + 1;
+  return `Symbol(${str}` + ")_" + closure_2(_window + closure_1, 36);
+};

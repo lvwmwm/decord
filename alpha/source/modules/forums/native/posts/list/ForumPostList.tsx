@@ -1,16 +1,16 @@
-// Module ID: 12792
-// Function ID: 12793
+// Module ID: 12837
+// Function ID: 12838
 // Name: ForumPostList
-// Dependencies: [32, 19, 17, 5157, 21, 5299, 11344, 12771, 12781, 12793, 12798, 2]
+// Dependencies: [32, 19, 17, 5157, 21, 5299, 11387, 12816, 12826, 12838, 12843, 2]
 // Exports: default
 
-// Module 12792 (ForumPostList)
+// Module 12837 (ForumPostList)
 import react_native from "react-native" /* 17 */;
 import ChannelConstants from "ChannelConstants" /* 5157 */;
-import ForumTagHooks from "ForumTagHooks" /* 11344 */;
-import ForumPostPinIconDefault from "ForumPostPinIcon" /* 12771 */;
-import ForumPostListBodyDefault from "ForumPostListBody" /* 12793 */;
-import ForumPostListFooterDefault from "ForumPostListFooter" /* 12798 */;
+import ForumTagHooks from "ForumTagHooks" /* 11387 */;
+import ForumPostPinIconDefault from "ForumPostPinIcon" /* 12816 */;
+import ForumPostListBodyDefault from "ForumPostListBody" /* 12838 */;
+import ForumPostListFooterDefault from "ForumPostListFooter" /* 12843 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -21,7 +21,7 @@ let metroImportAll;
 let metroImportDefault;
 let metroRequire;
 let tmp2;
-const ForumPostAppliedTags = tmp2(12781);
+const ForumPostAppliedTags = tmp2(12826);
 const View = react_native.View;
 const ChannelFlags = ChannelConstants.ChannelFlags;
 ({ jsx: metroRequire, jsxs: metroImportDefault, Fragment: metroImportAll } = Fragment);

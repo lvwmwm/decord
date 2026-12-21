@@ -1,14 +1,14 @@
-// Module ID: 12151
-// Function ID: 12152
+// Module ID: 12194
+// Function ID: 12195
 // Name: PresenceSubscriptionsStore
-// Dependencies: [32, 5688, 2152, 11080, 5147, 504, 572, 2]
+// Dependencies: [32, 5688, 2152, 11123, 5147, 504, 572, 2]
 
-// Module 12151 (PresenceSubscriptionsStore)
+// Module 12194 (PresenceSubscriptionsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 2152 */;
 import Timers from "Timers" /* 5147 */;
-import ActivitiesActionCreatorsDefault from "ActivitiesActionCreators" /* 11080 */;
+import ActivitiesActionCreatorsDefault from "ActivitiesActionCreators" /* 11123 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import PresenceStore from "PresenceStore" /* 5688 */;
 import size from "module_2" /* 2 */;

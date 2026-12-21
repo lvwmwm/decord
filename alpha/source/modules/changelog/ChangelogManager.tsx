@@ -1,9 +1,9 @@
-// Module ID: 20556
-// Function ID: 20557
+// Module ID: 20562
+// Function ID: 20563
 // Name: ChangelogManager
-// Dependencies: [5, 32, 2198, 8092, 7687, 1258, 8653, 20557, 572, 11, 20559, 2]
+// Dependencies: [5, 32, 2198, 8092, 7687, 1258, 8653, 20563, 572, 11, 20565, 2]
 
-// Module 20556 (ChangelogManager)
+// Module 20562 (ChangelogManager)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import LocaleStore from "LocaleStore" /* 2198 */;

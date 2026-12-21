@@ -1,16 +1,16 @@
-// Module ID: 15324
-// Function ID: 15325
+// Module ID: 15327
+// Function ID: 15328
 // Name: UserProfileApplicationWidgetFieldUtils
-// Dependencies: [19, 17, 21, 5299, 575, 5848, 1382, 5827, 1114, 15325, 15326, 6023, 2]
+// Dependencies: [19, 17, 21, 5299, 575, 5848, 1382, 5827, 1114, 15328, 15329, 6023, 2]
 // Exports: FieldText, formatDurationNarrow, useEmojiOverflowStyle
 
-// Module 15324 (UserProfileApplicationWidgetFieldUtils)
+// Module 15327 (UserProfileApplicationWidgetFieldUtils)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import useFontScale from "useFontScale" /* 5848 */;
 import FastImageDefault from "FastImage" /* 6023 */;
-import ApplicationWidgetMarkupUtils from "ApplicationWidgetMarkupUtils" /* 15326 */;
+import ApplicationWidgetMarkupUtils from "ApplicationWidgetMarkupUtils" /* 15329 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -24,23 +24,23 @@ let metroRequire;
 let obj2;
 let tmp;
 const Text_Text = tmp(5827);
-function getPlainText(content) {
+function getPlainText(surrogate) {
   let str;
-  if (Array.isArray(content)) {
-    const mapped = content.map(getPlainText);
+  if (Array.isArray(surrogate)) {
+    const mapped = surrogate.map(getPlainText);
     str = mapped.join("");
   } else {
-    if (typeof content.surrogate === "string") {
-      if ("" !== content.surrogate) {
-        str = content.surrogate;
+    if (typeof surrogate.surrogate === "string") {
+      if ("" !== surrogate.surrogate) {
+        str = surrogate.surrogate;
       }
     }
-    if (typeof content.content === "string") {
-      str = content.content;
+    if (typeof surrogate.content === "string") {
+      str = surrogate.content;
     } else {
       str = "";
-      if (null != content.content) {
-        str = getPlainText(content.content);
+      if (null != surrogate.content) {
+        str = getPlainText(surrogate.content);
       }
     }
   }
@@ -133,7 +133,7 @@ export function FieldText(arg0) {
     let tmp16Result;
     if ("skeleton" === field.status) {
       const obj3 = { variant, widthChars: skeletonWidthChars };
-      tmp16Result = hasOwnProperty(tmp2(15325).TextSkeleton, obj3);
+      tmp16Result = hasOwnProperty(tmp2(15328).TextSkeleton, obj3);
     } else {
       const obj4 = { style: tmp.fieldTextRow, children: items };
       const obj5 = { variant, color, lineClamp: 2, style: text, children: result1 };

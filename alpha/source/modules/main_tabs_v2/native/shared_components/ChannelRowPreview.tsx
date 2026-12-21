@@ -1,9 +1,9 @@
-// Module ID: 11240
-// Function ID: 11241
+// Module ID: 11283
+// Function ID: 11284
 // Name: ChannelRowPreview
-// Dependencies: [19, 17, 5241, 21, 6879, 11241, 10723, 10143, 6032, 11243, 9192, 9194, 5848, 11219, 11245, 5865, 11250, 11258, 6116, 5299, 575, 5818, 5127, 8488, 10139, 8770, 8492, 504, 2]
+// Dependencies: [19, 17, 5241, 21, 6879, 11284, 10723, 10143, 6032, 11286, 9192, 9194, 5848, 11262, 11288, 5865, 11293, 11301, 6116, 5299, 575, 5818, 5127, 8488, 10139, 8770, 8492, 504, 2]
 
-// Module 11240 (ChannelRowPreview)
+// Module 11283 (ChannelRowPreview)
 import react_native from "react-native" /* 17 */;
 import UserSettings from "UserSettings" /* 5127 */;
 import createStyles from "createStyles" /* 5299 */;
@@ -16,9 +16,9 @@ import PhoneCallIcon2 from "PhoneCallIcon" /* 9192 */;
 import PhoneHangUpIcon2 from "PhoneHangUpIcon" /* 9194 */;
 import AttachmentIcon2 from "AttachmentIcon" /* 10143 */;
 import MusicIcon2 from "MusicIcon" /* 10723 */;
-import VideoIcon2 from "VideoIcon" /* 11241 */;
-import StickerIcon2 from "StickerIcon" /* 11243 */;
-import MessagePreviewMarkup from "MessagePreviewMarkup" /* 11250 */;
+import VideoIcon2 from "VideoIcon" /* 11284 */;
+import StickerIcon2 from "StickerIcon" /* 11286 */;
+import MessagePreviewMarkup from "MessagePreviewMarkup" /* 11293 */;
 import react_mod from "react" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5241 */;
 import Fragment from "Fragment" /* 21 */;

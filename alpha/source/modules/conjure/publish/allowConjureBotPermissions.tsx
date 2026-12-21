@@ -1,10 +1,10 @@
-// Module ID: 19526
-// Function ID: 19527
+// Module ID: 19532
+// Function ID: 19533
 // Name: allowConjureBotPermissions
 // Dependencies: [5, 7936, 7887, 7884, 1114, 4434, 2]
 // Exports: default
 
-// Module 19526 (allowConjureBotPermissions)
+// Module 19532 (allowConjureBotPermissions)
 import ConjureActionCreators from "ConjureActionCreators" /* 7884 */;
 import conjureBotPermissions from "conjureBotPermissions" /* 7887 */;
 import ConjureConnectionStore from "ConjureConnectionStore" /* 7936 */;

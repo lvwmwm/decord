@@ -1,10 +1,10 @@
-// Module ID: 11052
-// Function ID: 11053
+// Module ID: 11095
+// Function ID: 11096
 // Name: ApplicationCommandQueryApi
-// Dependencies: [32, 19, 5163, 10048, 6797, 1071, 8383, 10054, 504, 10056, 1258, 2125, 10053, 11053, 8385, 2]
+// Dependencies: [32, 19, 5163, 10048, 6797, 1071, 8383, 10054, 504, 10056, 1258, 2125, 10053, 11096, 8385, 2]
 // Exports: executeQuery, getCachedApplicationSection, getCachedCommand, getCachedResults, getChangeKeys, useAccessibleCommandsForApplication, useCachedResults, useCommand, useDiscovery, useQuery
 
-// Module 11052 (ApplicationCommandQueryApi)
+// Module 11095 (ApplicationCommandQueryApi)
 import Constants from "Constants" /* 1071 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import Server from "Server" /* 2125 */;
@@ -13,7 +13,7 @@ import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8383 */;
 import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8385 */;
 import ApplicationCommandQueryTypes from "ApplicationCommandQueryTypes" /* 10054 */;
 import ApplicationCommandBuiltIns from "ApplicationCommandBuiltIns" /* 10056 */;
-import CommandPermissionUtils from "CommandPermissionUtils" /* 11053 */;
+import CommandPermissionUtils from "CommandPermissionUtils" /* 11096 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5163 */;
@@ -199,7 +199,7 @@ let result = size.fileFinishedImporting("modules/application_commands/Applicatio
 export function getCachedCommand(type, commandId, applicationId) {
   let closure_0 = applicationId;
   if (null == commandId) {
-    return { application: "fileBytes", command: "AnalyticEvents", section: "AnalyticEvents" };
+    return { application: "memo", command: "code", section: "start" };
   } else {
     const userState = ApplicationCommandIndexStore.getUserState();
     const result2 = userState.result;
@@ -250,7 +250,7 @@ export function getCachedCommand(type, commandId, applicationId) {
         }
       }
     }
-    return { application: "fileBytes", command: "AnalyticEvents", section: "AnalyticEvents" };
+    return { application: "memo", command: "code", section: "start" };
   }
 }
 export function getCachedApplicationSection(type, CHAT, applicationId) {
@@ -568,7 +568,7 @@ export function useCommand(arg0, commandId) {
         }
       }
     }
-    return { command: "hasDiversityParent", application: "find" };
+    return { command: "fill", application: "AnalyticEvents" };
   }, items);
 }
 export { useCommandsForApplication };

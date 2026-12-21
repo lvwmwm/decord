@@ -1,13 +1,13 @@
-// Module ID: 12660
-// Function ID: 12661
+// Module ID: 12703
+// Function ID: 12704
 // Name: useGuildProfileCTA
-// Dependencies: [19, 502, 5212, 5163, 5926, 1391, 1071, 504, 1409, 8076, 12661, 8794, 6730, 2]
+// Dependencies: [19, 502, 5212, 5163, 5926, 1391, 1071, 504, 1409, 8076, 12704, 8794, 6730, 2]
 // Exports: default, getGuildProfileCTAType
 
-// Module 12660 (useGuildProfileCTA)
+// Module 12703 (useGuildProfileCTA)
 import FlagUtils from "FlagUtils" /* 1409 */;
 import GuildTagUtils from "GuildTagUtils" /* 8794 */;
-import usePendingFolderGuildIds from "usePendingFolderGuildIds" /* 12661 */;
+import usePendingFolderGuildIds from "usePendingFolderGuildIds" /* 12704 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildMemberStore from "GuildMemberStore" /* 5212 */;

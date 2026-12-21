@@ -1,10 +1,10 @@
-// Module ID: 16223
-// Function ID: 16224
+// Module ID: 16228
+// Function ID: 16229
 // Name: AvailableWidgetFooter
-// Dependencies: [19, 17, 5300, 5230, 5212, 7786, 21, 5299, 575, 504, 8545, 5827, 5879, 1114, 4434, 5499, 6023, 1418, 9088, 5736, 5841, 2]
+// Dependencies: [19, 17, 5300, 5230, 5212, 7786, 21, 5299, 575, 504, 8545, 5827, 5879, 1114, 4434, 5499, 6023, 1418, 9088, 5736, 5841, 9648, 2]
 // Exports: ServerWidgetAttribution, default
 
-// Module 16223 (AvailableWidgetFooter)
+// Module 16228 (AvailableWidgetFooter)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
@@ -15,6 +15,7 @@ import components_Button_Button from "components/Button/Button" /* 5841 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5879 */;
 import Constants from "Constants" /* 7786 */;
 import transitionToGuild from "transitionToGuild" /* 9088 */;
+import PlusSmallIcon from "PlusSmallIcon" /* 9648 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5300 */;
 import GuildChannelStore from "GuildChannelStore" /* 5230 */;
@@ -123,10 +124,10 @@ const CARD_PADDING = Constants.CARD_PADDING;
 ({ jsx: metroImportDefault, jsxs: metroImportAll } = Fragment);
 let createStyles = createStyles_mod;
 let obj = { footer: obj2, server: obj3, copy: obj4, attribution: obj5, avatar: size, lines: { flex: 1 } };
-obj2 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, marginHorizontal: -CARD_PADDING, marginBottom: -CARD_PADDING, marginTop: CARD_PADDING, paddingHorizontal: CARD_PADDING, borderTopWidth: 1, borderTopColor: nativeDefault.colors.BORDER_MUTED };
+obj2 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, marginHorizontal: -CARD_PADDING, marginBottom: -CARD_PADDING, marginTop: CARD_PADDING, paddingHorizontal: CARD_PADDING, paddingVertical: nativeDefault.space.PX_12, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE, borderTopWidth: 1, borderStyle: "dashed", borderTopColor: nativeDefault.colors.BORDER_SUBTLE };
 createStyles = createStyles.createStyles;
-obj3 = { minHeight: nativeDefault.space.PX_64 };
-obj4 = { paddingVertical: nativeDefault.space.PX_8 };
+obj3 = { minHeight: nativeDefault.space.PX_48 };
+obj4 = { minHeight: nativeDefault.space.PX_48 };
 obj5 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12 };
 size = { width: nativeDefault.space.PX_32, height: nativeDefault.space.PX_32, borderRadius: nativeDefault.radii.round, flexShrink: 0 };
 let closure_9 = createStyles(obj);
@@ -157,7 +158,7 @@ export default function AvailableWidgetFooter(arg0) {
   items1 = [, ];
   const obj2 = { style: tmp.lines, children };
   items1[0] = metroImportDefault(View, obj2);
-  const obj3 = { variant: "primary", size: "sm", text: intl.string(_modDef4434.j6ztO0), loading: adding, disabled, onPress: onAdd };
+  const obj3 = { variant: "primary", size: "sm", icon: metroImportDefault(PlusSmallIcon.PlusSmallIcon, { size: "xs" }), text: intl.string(_modDef4434.j6ztO0), loading: adding, disabled, onPress: onAdd };
   const Button = components_Button_Button.Button;
   intl = intl2.intl;
   items1[1] = metroImportDefault(Button, obj3);

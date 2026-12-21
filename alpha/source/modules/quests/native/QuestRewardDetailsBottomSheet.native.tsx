@@ -1,7 +1,7 @@
 // Module ID: 9811
 // Function ID: 9812
 // Name: QuestRewardDetailsBottomSheet
-// Dependencies: [19, 17, 1391, 21, 5299, 575, 9809, 5736, 9812, 9933, 9784, 1114, 504, 7720, 5826, 14835, 5827, 2]
+// Dependencies: [19, 17, 1391, 21, 5299, 575, 9809, 5736, 9812, 9933, 9784, 1114, 504, 7720, 5826, 14880, 5827, 2]
 // Exports: default
 
 // Module 9811 (QuestRewardDetailsBottomSheet)
@@ -64,7 +64,7 @@ function QuestRewardDetailsBottomSheet(quest) {
   const Stack = quest(5826).Stack;
   const obj4 = { align: "center", direction: "horizontal", spacing: memo(575).space.PX_16, children: items3 };
   const Stack2 = quest(5826).Stack;
-  items3 = [closure_6(memo(14835), { quest, height: 56, width: 56, withAnimation: true }), ];
+  items3 = [closure_6(memo(14880), { quest, height: 56, width: 56, withAnimation: true }), ];
   const obj5 = { direction: "vertical", spacing: memo(575).space.PX_4, style: tmp.rewardDetailsCopy, children: items4 };
   const Stack3 = quest(5826).Stack;
   const obj6 = { variant: "body-sm/medium", color: "text-subtle", children: intl.string(quest(1114).t["jyYgZ+"]) };

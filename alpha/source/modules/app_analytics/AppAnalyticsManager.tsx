@@ -1,16 +1,16 @@
-// Module ID: 20540
-// Function ID: 20541
+// Module ID: 20546
+// Function ID: 20547
 // Name: AppAnalyticsManager
-// Dependencies: [2147, 2139, 5495, 7872, 6148, 5496, 1071, 1088, 7687, 5147, 5687, 5689, 19937, 6006, 2]
+// Dependencies: [2147, 2139, 5495, 7872, 6148, 5496, 1071, 1088, 7687, 5147, 5687, 5689, 19943, 6006, 2]
 
-// Module 20540 (AppAnalyticsManager)
+// Module 20546 (AppAnalyticsManager)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import Timers from "Timers" /* 5147 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5687 */;
 import ActivityTypes from "ActivityTypes" /* 5689 */;
 import RobloxSubgameUtils from "RobloxSubgameUtils" /* 6006 */;
-import getGamePlatformDefault from "getGamePlatform" /* 19937 */;
+import getGamePlatformDefault from "getGamePlatform" /* 19943 */;
 import RunningGameStore from "RunningGameStore" /* 2147 */;
 import MediaEngineStore from "MediaEngineStore" /* 2139 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5495 */;

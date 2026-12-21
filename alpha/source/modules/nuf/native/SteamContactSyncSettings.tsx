@@ -1,10 +1,10 @@
-// Module ID: 15568
-// Function ID: 15569
+// Module ID: 15573
+// Function ID: 15574
 // Name: SteamContactSyncSettings
-// Dependencies: [5, 502, 7543, 1071, 3, 7757, 15567, 572, 2]
+// Dependencies: [5, 502, 7543, 1071, 3, 7757, 15572, 572, 2]
 // Exports: queueSteamContactSyncSave, saveSteamContactSyncSettings
 
-// Module 15568 (SteamContactSyncSettings)
+// Module 15573 (SteamContactSyncSettings)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7757 */;

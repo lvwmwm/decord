@@ -1,10 +1,10 @@
-// Module ID: 14199
-// Function ID: 14200
+// Module ID: 14244
+// Function ID: 14245
 // Name: PremiumGiftDuration
 // Dependencies: [19, 17, 1393, 21, 5299, 575, 10561, 6924, 8322, 10588, 5333, 5827, 1114, 2]
 // Exports: default
 
-// Module 14199 (PremiumGiftDuration)
+// Module 14244 (PremiumGiftDuration)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;

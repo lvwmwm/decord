@@ -1,10 +1,10 @@
-// Module ID: 19431
-// Function ID: 19432
+// Module ID: 19437
+// Function ID: 19438
 // Name: ConjureAddToServerProfile
-// Dependencies: [19, 17, 21, 5299, 575, 5827, 6018, 10982, 1114, 4434, 6023, 10131, 6926, 10999, 10987, 9316, 5454, 2]
+// Dependencies: [19, 17, 21, 5299, 575, 5827, 6018, 11025, 1114, 4434, 6023, 10131, 6926, 11042, 11030, 9316, 5454, 2]
 // Exports: default
 
-// Module 19431 (ConjureAddToServerProfile)
+// Module 19437 (ConjureAddToServerProfile)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
@@ -14,7 +14,7 @@ import Text_Text from "Text/Text" /* 5827 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6018 */;
 import FastImageDefault from "FastImage" /* 6023 */;
 import Card_Card from "Card/Card" /* 6926 */;
-import ConjureNativeCardSurface from "ConjureNativeCardSurface" /* 10999 */;
+import ConjureNativeCardSurface from "ConjureNativeCardSurface" /* 11042 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5299 */;
@@ -94,7 +94,7 @@ function ProfileImage(cover) {
             tmpResult = tmp(FastImageDefault, obj3);
           } else {
             const obj5 = { size: "md", color: nativeDefault.colors.ICON_MUTED };
-            const ImagePlusIcon = tmp4(10987).ImagePlusIcon;
+            const ImagePlusIcon = tmp4(11030).ImagePlusIcon;
             tmpResult = tmp(ImagePlusIcon, obj5);
           }
           items = [tmpResult, ];

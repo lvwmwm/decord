@@ -1,10 +1,10 @@
-// Module ID: 17626
-// Function ID: 17627
+// Module ID: 17631
+// Function ID: 17632
 // Name: QuestOrbMultiplierPerkPill
-// Dependencies: [19, 17, 1071, 21, 5299, 575, 6116, 5321, 5818, 5296, 9812, 9936, 1114, 8837, 5827, 6933, 17627, 5854, 2]
+// Dependencies: [19, 17, 1071, 21, 5299, 575, 6116, 5321, 5818, 5296, 9812, 9936, 1114, 8837, 5827, 6933, 17632, 5854, 2]
 // Exports: QuestOrbMultiplierPerkPill
 
-// Module 17626 (QuestOrbMultiplierPerkPill)
+// Module 17631 (QuestOrbMultiplierPerkPill)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ColorUtils from "ColorUtils" /* 5296 */;
@@ -14,7 +14,7 @@ import Text_Text from "Text/Text" /* 5827 */;
 import useTheme from "useTheme" /* 6116 */;
 import hooks_QuestHooks from "hooks/QuestHooks" /* 9812 */;
 import QuestOrbMultiplierUtils from "QuestOrbMultiplierUtils" /* 9936 */;
-import openQuestOrbMultiplierPerkInfoActionSheetDefault from "openQuestOrbMultiplierPerkInfoActionSheet" /* 17627 */;
+import openQuestOrbMultiplierPerkInfoActionSheetDefault from "openQuestOrbMultiplierPerkInfoActionSheet" /* 17632 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

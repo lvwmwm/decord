@@ -1,7 +1,7 @@
 // Module ID: 10048
 // Function ID: 10049
 // Name: ApplicationCommandIndexStore
-// Dependencies: [32, 5, 19, 10049, 2198, 502, 5151, 5212, 5163, 1391, 10050, 6797, 1071, 3, 10051, 10052, 8383, 8384, 6702, 38, 504, 10053, 1259, 2125, 10054, 572, 10055, 10056, 5132, 11053, 8385, 6699, 2]
+// Dependencies: [32, 5, 19, 10049, 2198, 502, 5151, 5212, 5163, 1391, 10050, 6797, 1071, 3, 10051, 10052, 8383, 8384, 6702, 38, 504, 10053, 1259, 2125, 10054, 572, 10055, 10056, 5132, 11096, 8385, 6699, 2]
 // Exports: appLauncherOnlyCompareNames, getOrFetchApplicationCommandIndexForTarget, getSection, isStale, useContextIndexState, useDiscoveryState, useGuildIndexState, useUserIndexState
 
 // Module 10048 (ApplicationCommandIndexStore)
@@ -19,7 +19,7 @@ import ApplicationCommandIndexActionCreators from "ApplicationCommandIndexAction
 import CommandPermissionContext from "CommandPermissionContext" /* 10053 */;
 import ApplicationCommandQueryTypes from "ApplicationCommandQueryTypes" /* 10054 */;
 import ApplicationCommandBuiltIns from "ApplicationCommandBuiltIns" /* 10056 */;
-import CommandPermissionUtils from "CommandPermissionUtils" /* 11053 */;
+import CommandPermissionUtils from "CommandPermissionUtils" /* 11096 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -42,7 +42,7 @@ let closure_15;
 let closure_16;
 let closure_17;
 let closure_18;
-const f100052 = () => {
+const f100079 = () => {
   let contextState;
   if ("channel" === closure_0.type) {
     contextState = authStore.getContextState(tmp);
@@ -51,7 +51,7 @@ const f100052 = () => {
   }
   return contextState;
 };
-const f100054 = () => authStore.getUserState();
+const f100081 = () => authStore.getUserState();
 function getIndexKey(type) {
   type = type.type;
   if ("guild" === type) {
@@ -507,7 +507,7 @@ function useQueryState(type, commandTypes, allowFetch) {
   [first, _slicedToArray] = stateFromStoresObject1.useState(true);
   let obj2 = require("get initialized");
   const items = [applicationCommandIndexStore];
-  const stateFromStoresObject = obj2.useStateFromStoresObject(items, f100052);
+  const stateFromStoresObject = obj2.useStateFromStoresObject(items, f100079);
   const items1 = [stateFromStoresObject, allowFetch, type, tmp3, first];
   const effect = stateFromStoresObject1.useEffect(() => {
     const tmp = first;
@@ -617,7 +617,7 @@ function useQueryState(type, commandTypes, allowFetch) {
   [first1, closure_3] = stateFromStoresObject1.useState(true);
   let obj3 = require("get initialized");
   const items2 = [applicationCommandIndexStore];
-  stateFromStoresObject1 = obj3.useStateFromStoresObject(items2, f100054);
+  stateFromStoresObject1 = obj3.useStateFromStoresObject(items2, f100081);
   const items3 = [stateFromStoresObject1, allowFetch2, tmp3, first1];
   const effect1 = stateFromStoresObject1.useEffect(() => {
     const tmp = first1;
@@ -2019,7 +2019,7 @@ export function useContextIndexState(arg0, arg1, arg2) {
   [first, _slicedToArray] = react.useState(true);
   const items = [applicationCommandIndexStore];
   obj = require("get initialized");
-  const stateFromStoresObject = obj.useStateFromStoresObject(items, f100052);
+  const stateFromStoresObject = obj.useStateFromStoresObject(items, f100079);
   const items1 = [stateFromStoresObject, arg2, arg0, arg1, first];
   const effect = react.useEffect(() => {
     const tmp = first;
@@ -2193,7 +2193,7 @@ export function useUserIndexState(arg0, arg1) {
   dependencyMap = tmp[1];
   const items = [applicationCommandIndexStore];
   obj = require("get initialized");
-  stateFromStoresObject = obj.useStateFromStoresObject(items, f100054);
+  stateFromStoresObject = obj.useStateFromStoresObject(items, f100081);
   const items1 = [stateFromStoresObject, arg1, arg0, first];
   const effect = react.useEffect(() => {
     const tmp = first1;

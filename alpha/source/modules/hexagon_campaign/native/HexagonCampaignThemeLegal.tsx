@@ -1,10 +1,10 @@
-// Module ID: 17768
-// Function ID: 17769
+// Module ID: 17773
+// Function ID: 17774
 // Name: HexagonCampaignThemeLegal
-// Dependencies: [19, 17, 5324, 21, 5299, 575, 5827, 1114, 4818, 17023, 17769, 2]
+// Dependencies: [19, 17, 5324, 21, 5299, 575, 5827, 1114, 4818, 17028, 17774, 2]
 // Exports: default
 
-// Module 17768 (HexagonCampaignThemeLegal)
+// Module 17773 (HexagonCampaignThemeLegal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef4818 from "module_4818" /* 4818 */;
@@ -23,7 +23,7 @@ let metroImportDefault;
 let metroRequire;
 let obj2;
 let tmp2;
-const openHexagonCampaignLearnMore = tmp2(17023);
+const openHexagonCampaignLearnMore = tmp2(17028);
 const View = react_native.View;
 ({ HEXAGON_CAMPAIGN_NON_PREMIUM_CUTOFF_AT_MS: closure_4, HEXAGON_CAMPAIGN_PREMIUM_CUTOFF_AT_MS: hasOwnProperty } = HexagonCampaignConstants);
 ({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
@@ -82,7 +82,7 @@ export default function HexagonCampaignThemeLegal(animatedStyles) {
   if (flag) {
     const obj3 = { style: tmp.legalWithLogo, children: items1 };
     const obj4 = { style: tmp.logo, resizeMode: "contain", accessible: false };
-    items1 = [tmp3(tmp4(17769).HexagonCampaignLegalLogoImage, obj4), tmp3Result];
+    items1 = [tmp3(tmp4(17774).HexagonCampaignLegalLogoImage, obj4), tmp3Result];
     tmp8 = closure_7(View, obj3);
   }
   return tmp8;

@@ -1,10 +1,10 @@
-// Module ID: 17591
-// Function ID: 17592
+// Module ID: 17596
+// Function ID: 17597
 // Name: useVideoQuestPlayerAnalytics
-// Dependencies: [5, 19, 17, 5640, 1071, 9953, 9830, 9829, 6178, 17432, 9818, 9835, 1382, 9823, 9787, 9983, 17592, 17421, 9782, 6176, 17433, 6063, 6068, 6180, 2]
+// Dependencies: [5, 19, 17, 5640, 1071, 9953, 9830, 9829, 6178, 17437, 9818, 9835, 1382, 9823, 9787, 9983, 17597, 17426, 9782, 6176, 17438, 6063, 6068, 6180, 2]
 // Exports: default
 
-// Module 17591 (useVideoQuestPlayerAnalytics)
+// Module 17596 (useVideoQuestPlayerAnalytics)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import MonitoringAgentDefault from "MonitoringAgent" /* 6063 */;
@@ -17,8 +17,8 @@ import AnalyticsActions from "AnalyticsActions" /* 9818 */;
 import AnalyticsTypes from "AnalyticsTypes" /* 9829 */;
 import AdDataUtils from "AdDataUtils" /* 9830 */;
 import VideoQuestUtils from "VideoQuestUtils" /* 9983 */;
-import AdsVideoTypes from "AdsVideoTypes" /* 17421 */;
-import AdsVideoUtils from "AdsVideoUtils" /* 17433 */;
+import AdsVideoTypes from "AdsVideoTypes" /* 17426 */;
+import AdsVideoUtils from "AdsVideoUtils" /* 17438 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import NetworkStore from "NetworkStore" /* 5640 */;

@@ -1,9 +1,9 @@
-// Module ID: 15029
-// Function ID: 15030
+// Module ID: 15074
+// Function ID: 15075
 // Name: MediaModalYoutube
-// Dependencies: [32, 19, 2126, 1071, 21, 9024, 5968, 8989, 8993, 15030, 1382, 2]
+// Dependencies: [32, 19, 2126, 1071, 21, 9024, 5968, 8989, 8993, 15075, 1382, 2]
 
-// Module 15029 (MediaModalYoutube)
+// Module 15074 (MediaModalYoutube)
 import Fragment from "Fragment" /* 21 */;
 import MediaViewerAnalyticsManager from "MediaViewerAnalyticsManager" /* 8989 */;
 import MediaModalWebViewBase from "MediaModalWebViewBase" /* 9024 */;
@@ -169,7 +169,7 @@ const memoResult = react.memo(function MediaModalYoutube(visible) {
   } else {
     if (playerState === tmp(9024).PlayerState.ERRORED) {
       if ("embed_not_allowed" === first1) {
-        return jsx(tmp7(15030), { videoId: youtubeVideoIdFromURI.videoId });
+        return jsx(tmp7(15075), { videoId: youtubeVideoIdFromURI.videoId });
       }
     }
     const tmpResult2 = tmp(1382);

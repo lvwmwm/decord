@@ -26,7 +26,7 @@ class DatabaseDaos extends Store {
       }
       let tmp5 = null;
       if (null != databaseResult) {
-        tmp5 = f90553(databaseResult);
+        tmp5 = f90580(databaseResult);
       }
       return tmp5;
     };
@@ -41,93 +41,93 @@ class DatabaseDaos extends Store {
       }
       return database(id);
     };
-    const f90536 = (database) => {
-      const guildEntityDao = new f90536(closure_1_2[1]).GuildEntityDao("guild_channels", f90536(closure_1_2[1]).TableId.KvCache, database);
+    const f90563 = (database) => {
+      const guildEntityDao = new f90563(closure_1_2[1]).GuildEntityDao("guild_channels", f90563(closure_1_2[1]).TableId.KvCache, database);
       return guildEntityDao;
     };
     applyArgumentsResult.channels = channels;
-    const f90537 = (database) => {
-      const guildDao = new f90537(closure_1_2[1]).GuildDao("guild_channels_temp", f90537(closure_1_2[1]).TableId.KvCache, database);
+    const f90564 = (database) => {
+      const guildDao = new f90564(closure_1_2[1]).GuildDao("guild_channels_temp", f90564(closure_1_2[1]).TableId.KvCache, database);
       return guildDao;
     };
     applyArgumentsResult.channelsTemp = channels;
-    const f90538 = (database) => {
-      const dao = new f90538(closure_1_2[1]).Dao("basic_channels", f90538(closure_1_2[1]).TableId.KvCache, database);
+    const f90565 = (database) => {
+      const dao = new f90565(closure_1_2[1]).Dao("basic_channels", f90565(closure_1_2[1]).TableId.KvCache, database);
       return dao;
     };
     applyArgumentsResult.basicChannels = channels;
-    const f90539 = (database) => {
-      const dao = new f90539(closure_1_2[1]).Dao("basic_channels_synced", f90539(closure_1_2[1]).TableId.KvCache, database);
+    const f90566 = (database) => {
+      const dao = new f90566(closure_1_2[1]).Dao("basic_channels_synced", f90566(closure_1_2[1]).TableId.KvCache, database);
       return dao;
     };
     applyArgumentsResult.syncedBasicChannels = channels;
-    const f90540 = (database) => {
-      const dao = new f90540(closure_1_2[1]).Dao("cache", f90540(closure_1_2[1]).TableId.KvCache, database);
+    const f90567 = (database) => {
+      const dao = new f90567(closure_1_2[1]).Dao("cache", f90567(closure_1_2[1]).TableId.KvCache, database);
       return dao;
     };
     applyArgumentsResult.cache = channels;
-    const f90541 = (database) => {
-      const dao = new f90541(closure_1_2[1]).Dao("force_resync_version", f90541(closure_1_2[1]).TableId.KvCache, database);
+    const f90568 = (database) => {
+      const dao = new f90568(closure_1_2[1]).Dao("force_resync_version", f90568(closure_1_2[1]).TableId.KvCache, database);
       return dao;
     };
     applyArgumentsResult.forceResyncVersion = channels;
-    const f90542 = (database) => {
-      const guildEntityDao = new f90542(closure_1_2[1]).GuildEntityDao("guild_emojis", f90542(closure_1_2[1]).TableId.KvCache, database);
+    const f90569 = (database) => {
+      const guildEntityDao = new f90569(closure_1_2[1]).GuildEntityDao("guild_emojis", f90569(closure_1_2[1]).TableId.KvCache, database);
       return guildEntityDao;
     };
     applyArgumentsResult.emojis = channels;
-    const f90543 = (database) => {
-      const entityDao = new f90543(closure_1_2[1]).EntityDao("guilds", f90543(closure_1_2[1]).TableId.KvCache, database);
+    const f90570 = (database) => {
+      const entityDao = new f90570(closure_1_2[1]).EntityDao("guilds", f90570(closure_1_2[1]).TableId.KvCache, database);
       return entityDao;
     };
     applyArgumentsResult.guilds = channels;
-    const f90544 = (database) => {
-      const entityDao = new f90544(closure_1_2[1]).EntityDao("guilds_requiring_deleted_ids_sync", f90544(closure_1_2[1]).TableId.KvCache, database);
+    const f90571 = (database) => {
+      const entityDao = new f90571(closure_1_2[1]).EntityDao("guilds_requiring_deleted_ids_sync", f90571(closure_1_2[1]).TableId.KvCache, database);
       return entityDao;
     };
     applyArgumentsResult.guildsRequiringDeletedIdsSync = channels;
-    const f90545 = (database) => {
-      const entityDao = new f90545(closure_1_2[1]).EntityDao("guilds_requiring_channel_sync", f90545(closure_1_2[1]).TableId.KvCache, database);
+    const f90572 = (database) => {
+      const entityDao = new f90572(closure_1_2[1]).EntityDao("guilds_requiring_channel_sync", f90572(closure_1_2[1]).TableId.KvCache, database);
       return entityDao;
     };
     applyArgumentsResult.guildsRequiringChannelSync = channels;
-    const f90546 = (database) => {
-      const messageDao = new f90546(closure_1_2[1]).MessageDao("messages", f90546(closure_1_2[1]).TableId.Messages, database);
+    const f90573 = (database) => {
+      const messageDao = new f90573(closure_1_2[1]).MessageDao("messages", f90573(closure_1_2[1]).TableId.Messages, database);
       return messageDao;
     };
     applyArgumentsResult.messages = channels;
-    const f90547 = (database) => {
-      const guildEntityDao = new f90547(closure_1_2[1]).GuildEntityDao("guild_stickers", f90547(closure_1_2[1]).TableId.KvCache, database);
+    const f90574 = (database) => {
+      const guildEntityDao = new f90574(closure_1_2[1]).GuildEntityDao("guild_stickers", f90574(closure_1_2[1]).TableId.KvCache, database);
       return guildEntityDao;
     };
     applyArgumentsResult.stickers = channels;
-    const f90548 = (database) => {
-      const entityDao = new f90548(closure_1_2[1]).EntityDao("guild_versions", f90548(closure_1_2[1]).TableId.KvCache, database);
+    const f90575 = (database) => {
+      const entityDao = new f90575(closure_1_2[1]).EntityDao("guild_versions", f90575(closure_1_2[1]).TableId.KvCache, database);
       return entityDao;
     };
     applyArgumentsResult.guildVersions = channels;
-    const f90549 = (database) => {
-      const entityDao = new f90549(closure_1_2[1]).EntityDao("non_guild_versions", f90549(closure_1_2[1]).TableId.KvCache, database);
+    const f90576 = (database) => {
+      const entityDao = new f90576(closure_1_2[1]).EntityDao("non_guild_versions", f90576(closure_1_2[1]).TableId.KvCache, database);
       return entityDao;
     };
     applyArgumentsResult.nonGuildVersions = channels;
-    const f90550 = (database) => {
-      const entityDao = new f90550(closure_1_2[1]).EntityDao("user_settings", f90550(closure_1_2[1]).TableId.KvCache, database);
+    const f90577 = (database) => {
+      const entityDao = new f90577(closure_1_2[1]).EntityDao("user_settings", f90577(closure_1_2[1]).TableId.KvCache, database);
       return entityDao;
     };
     applyArgumentsResult.userSettings = channels;
-    const f90551 = (database) => {
-      const dao = new f90551(closure_1_2[1]).Dao("read_states", f90551(closure_1_2[1]).TableId.KvCache, database);
+    const f90578 = (database) => {
+      const dao = new f90578(closure_1_2[1]).Dao("read_states", f90578(closure_1_2[1]).TableId.KvCache, database);
       return dao;
     };
     applyArgumentsResult.readStates = channels;
-    const f90552 = (database) => {
-      const dao = new f90552(closure_1_2[1]).Dao("user_guild_settings", f90552(closure_1_2[1]).TableId.KvCache, database);
+    const f90579 = (database) => {
+      const dao = new f90579(closure_1_2[1]).Dao("user_guild_settings", f90579(closure_1_2[1]).TableId.KvCache, database);
       return dao;
     };
     applyArgumentsResult.userGuildSettings = channels;
-    const f90553 = (database) => {
-      const entityDao = new f90553(closure_1_2[1]).EntityDao("user_search_items", f90553(closure_1_2[1]).TableId.KvCache, database);
+    const f90580 = (database) => {
+      const entityDao = new f90580(closure_1_2[1]).EntityDao("user_search_items", f90580(closure_1_2[1]).TableId.KvCache, database);
       return entityDao;
     };
     applyArgumentsResult.userSearchItems = channels;

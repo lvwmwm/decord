@@ -1,10 +1,10 @@
-// Module ID: 12433
-// Function ID: 12434
+// Module ID: 12476
+// Function ID: 12477
 // Name: DoubleTapEmojiEditNudge
-// Dependencies: [5, 19, 17, 5300, 1503, 1071, 1394, 21, 5299, 575, 5127, 8552, 1505, 504, 1418, 11816, 1259, 11819, 5827, 1114, 7700, 6933, 2]
+// Dependencies: [5, 19, 17, 5300, 1503, 1071, 1394, 21, 5299, 575, 5127, 8552, 1505, 504, 1418, 11859, 1259, 11862, 5827, 1114, 7700, 6933, 2]
 // Exports: DoubleTapEmojiEditNudge
 
-// Module 12433 (DoubleTapEmojiEditNudge)
+// Module 12476 (DoubleTapEmojiEditNudge)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

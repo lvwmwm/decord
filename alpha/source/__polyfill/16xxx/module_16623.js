@@ -1,27 +1,20 @@
 // Module ID: 16623
 // Function ID: 16624
-// Dependencies: [16624, 16637, 16585, 16606]
+// Dependencies: [16591, 16592, 16624]
 
 // Module 16623
-import _mod16606 from "module_16606" /* 16606 */;
+import _mod16592 from "module_16592" /* 16592 */;
 import _mod16624 from "module_16624" /* 16624 */;
-import defineProperty2 from "defineProperty2" /* 16637 */;
+import getOwnPropertyDescriptor from "module_16591" /* 16591 */;
 
-
-export default (arg0, arg1, arg2) => {
-  let num;
-  const arr = _mod16624(arg1);
-  const f = defineProperty2.f;
-  for (let num = 0; num < arr.length; num = num + 1) {
-    let tmp2 = arr[num];
-    let tmp3 = require;
-    let tmp5 = _mod16606(arg0, tmp2);
-    if (!tmp5) {
-      let tmp7 = arg2 && tmp3(16606)(arg2, tmp2);
-      tmp5 = tmp7;
+const f69182 = () => {
+  const obj = {
+    get() {
+      return 7;
     }
-    if (!tmp5) {
-      let fResult = f(arg0, tmp2, tmp(arg1, tmp2));
-    }
-  }
+  };
+  return 7 !== Object.defineProperty(_mod16624("div"), "a", obj).a;
 };
+!getOwnPropertyDescriptor && !_mod16592(f69182);
+
+export default !getOwnPropertyDescriptor && !_mod16592(f69182);

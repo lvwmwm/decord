@@ -1,10 +1,10 @@
-// Module ID: 19939
-// Function ID: 19940
+// Module ID: 19945
+// Function ID: 19946
 // Name: FriendsScreen
-// Dependencies: [19, 17, 9899, 5241, 21, 5299, 575, 1508, 7734, 7761, 1636, 504, 19940, 2026, 5879, 19941, 19944, 19209, 6034, 1114, 6924, 12263, 17567, 5841, 10691, 12536, 2]
+// Dependencies: [19, 17, 9899, 5241, 21, 5299, 575, 1508, 7734, 7761, 1636, 504, 19946, 2026, 5879, 19947, 19950, 19214, 6034, 1114, 6924, 12306, 17572, 5841, 10691, 12579, 2]
 // Exports: default
 
-// Module 19939 (FriendsScreen)
+// Module 19945 (FriendsScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1114 */;
@@ -13,9 +13,9 @@ import components_Button_Button from "components/Button/Button" /* 5841 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5879 */;
 import SendMessageIcon from "SendMessageIcon" /* 6034 */;
 import TableRow2 from "TableRow" /* 6924 */;
-import NoResultsDefault from "NoResults" /* 12263 */;
-import WumpusCouchSpotIllustration from "WumpusCouchSpotIllustration" /* 17567 */;
-import AssetRegistryDefault from "AssetRegistry" /* 19209 */;
+import NoResultsDefault from "NoResults" /* 12306 */;
+import WumpusCouchSpotIllustration from "WumpusCouchSpotIllustration" /* 17572 */;
+import AssetRegistryDefault from "AssetRegistry" /* 19214 */;
 import react from "react" /* 19 */;
 import GameRelationshipStore from "GameRelationshipStore" /* 9899 */;
 import RelationshipStore from "RelationshipStore" /* 5241 */;

@@ -1,24 +1,24 @@
-// Module ID: 20675
-// Function ID: 20676
+// Module ID: 20681
+// Function ID: 20682
 // Name: NotificationsManager
-// Dependencies: [5, 5233, 502, 5151, 6167, 13664, 1071, 6649, 13669, 5736, 20676, 2127, 1267, 2177, 6663, 13671, 11207, 1259, 1382, 7687, 17982, 1091, 2]
+// Dependencies: [5, 5233, 502, 5151, 6167, 13709, 1071, 6649, 13714, 5736, 20682, 2127, 1267, 2177, 6663, 13716, 11250, 1259, 1382, 7687, 17987, 1091, 2]
 
-// Module 20675 (NotificationsManager)
+// Module 20681 (NotificationsManager)
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import asyncRequire from "asyncRequire" /* 2127 */;
 import _modDef2177 from "module_2177" /* 2177 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
 import NativePermissionConstants from "NativePermissionConstants" /* 6649 */;
 import react_nativeDefault from "react-native" /* 6663 */;
-import PushNotificationPermissionStore2 from "PushNotificationPermissionStore" /* 13664 */;
-import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13671 */;
+import PushNotificationPermissionStore2 from "PushNotificationPermissionStore" /* 13709 */;
+import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13716 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5233 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6167 */;
 import Constants from "Constants" /* 1071 */;
-import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13669 */;
+import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13714 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;
 import size from "module_2" /* 2 */;
 
@@ -180,7 +180,7 @@ function showPrompt(arg0, arg1, arg2) {
     const openLazy = ActionSheetActionCreatorsDefault.openLazy;
     const obj2 = { impressionName: discord_common_AnalyticsUtils.ImpressionNames.PUSH_NOTIFICATION_REACTIVATION_PROMPT, impressionProperties: { action_location: location }, location };
     ActionSheetActionCreatorsDefault;
-    const tmp3 = asyncRequire(20676, dependencyMap.paths);
+    const tmp3 = asyncRequire(20682, dependencyMap.paths);
     openLazy(tmp3, gesture, obj2);
   }, arg2);
 }

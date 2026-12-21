@@ -1,10 +1,10 @@
-// Module ID: 11886
-// Function ID: 11887
+// Module ID: 11929
+// Function ID: 11930
 // Name: SavedMessageUtils
 // Dependencies: [5, 19, 5154, 502, 5151, 1071, 1114, 2177, 504, 8091, 7801, 5444, 2]
 // Exports: savedMessageJumpToMessage, useDueInString, useSavedMessageChannel
 
-// Module 11886 (SavedMessageUtils)
+// Module 11929 (SavedMessageUtils)
 import intl2 from "intl" /* 1114 */;
 import _modDef2177 from "module_2177" /* 2177 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8091 */;

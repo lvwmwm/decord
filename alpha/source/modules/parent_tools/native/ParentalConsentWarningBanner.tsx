@@ -1,10 +1,10 @@
-// Module ID: 20250
-// Function ID: 20251
+// Module ID: 20256
+// Function ID: 20257
 // Name: ParentalConsentWarningBanner
-// Dependencies: [19, 17, 8417, 1071, 21, 575, 5299, 1636, 17249, 17248, 20251, 14625, 5818, 8432, 1259, 8419, 8341, 5827, 5854, 1114, 2870, 2]
+// Dependencies: [19, 17, 8417, 1071, 21, 575, 5299, 1636, 17254, 17253, 20257, 14670, 5818, 8432, 1259, 8419, 8341, 5827, 5854, 1114, 2870, 2]
 // Exports: default
 
-// Module 20250 (ParentalConsentWarningBanner)
+// Module 20256 (ParentalConsentWarningBanner)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import Text_Text from "Text/Text" /* 5827 */;

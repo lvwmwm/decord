@@ -1,7 +1,7 @@
 // Module ID: 6130
 // Function ID: 6131
 // Name: MessageActionCreators
-// Dependencies: [32, 5, 6131, 5882, 6132, 6133, 6136, 15515, 12111, 8511, 6226, 5888, 502, 5151, 12112, 5163, 5926, 6235, 5231, 5688, 5478, 10063, 1391, 1071, 11856, 6134, 5304, 17, 3, 5925, 15156, 5929, 15517, 15518, 5687, 9823, 6178, 9818, 1259, 5927, 5937, 9450, 6055, 572, 15523, 1114, 2197, 6638, 11055, 6080, 10907, 8745, 1288, 6237, 8532, 9, 9849, 6624, 11, 5178, 5198, 9838, 15524, 11352, 10807, 15525, 2182, 8724, 1409, 7843, 8527, 15526, 6632, 12559, 15530, 10070, 10127, 10160, 15531, 6723, 1088, 8495, 2125, 8346, 6239, 5306, 5666, 5679, 10581, 5734, 2]
+// Dependencies: [32, 5, 6131, 5882, 6132, 6133, 6136, 15520, 12154, 8511, 6226, 5888, 502, 5151, 12155, 5163, 5926, 6235, 5231, 5688, 5478, 10063, 1391, 1071, 11899, 6134, 5304, 17, 3, 5925, 15201, 5929, 15522, 15523, 5687, 9823, 6178, 9818, 1259, 5927, 5937, 9450, 6055, 572, 15528, 1114, 2197, 6638, 11098, 6080, 10907, 8745, 1288, 6237, 8532, 9, 9849, 6624, 11, 5178, 5198, 9838, 15529, 11395, 10807, 15530, 2182, 8724, 1409, 7843, 8527, 15531, 6632, 12602, 15535, 10070, 10127, 10160, 15536, 6723, 1088, 8495, 2125, 8346, 6239, 5306, 5666, 5679, 10581, 5734, 2]
 
 // Module 6130 (MessageActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
@@ -27,23 +27,23 @@ import SlowmodeStore from "SlowmodeStore" /* 10063 */;
 import PremiumGiftingIntentActionCreators from "PremiumGiftingIntentActionCreators" /* 10581 */;
 import getInviteURLDefault from "getInviteURL" /* 10807 */;
 import createNonce from "createNonce" /* 10907 */;
-import createMessage from "createMessage" /* 11055 */;
-import MessageEmbedConstants from "MessageEmbedConstants" /* 11856 */;
-import appMessageEmbedTracking from "appMessageEmbedTracking" /* 15518 */;
-import SentMessageIntentsHandlerDefault from "SentMessageIntentsHandler" /* 15525 */;
+import createMessage from "createMessage" /* 11098 */;
+import MessageEmbedConstants from "MessageEmbedConstants" /* 11899 */;
+import appMessageEmbedTracking from "appMessageEmbedTracking" /* 15523 */;
+import SentMessageIntentsHandlerDefault from "SentMessageIntentsHandler" /* 15530 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5882 */;
 import GuildJoinRequestStore from "GuildJoinRequestStore" /* 6132 */;
 import GuildTemplateStore from "GuildTemplateStore" /* 6133 */;
 import MessageRoundtripTrackerStore from "MessageRoundtripTrackerStore" /* 6136 */;
-import PoggermodeSettingsStore from "PoggermodeSettingsStore" /* 15515 */;
-import PendingReplyStore from "PendingReplyStore" /* 12111 */;
+import PoggermodeSettingsStore from "PoggermodeSettingsStore" /* 15520 */;
+import PendingReplyStore from "PendingReplyStore" /* 12154 */;
 import StickersStore from "StickersStore" /* 6226 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5888 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
-import EditMessageStore from "EditMessageStore" /* 12112 */;
+import EditMessageStore from "EditMessageStore" /* 12155 */;
 import GuildStore from "GuildStore" /* 5163 */;
 import InviteStore from "InviteStore" /* 5926 */;
 import MessageStore from "MessageStore" /* 6235 */;
@@ -447,7 +447,7 @@ let obj17 = {
   sendExplicitMediaClydeError(c0, attachments, EXPLICIT_MEDIA_ADD_MEDIA_TO_FORUM_POST_BLOCKED) {
     let message;
     let messageName;
-    const f92580 = () => {
+    const f92607 = () => {
       let intl;
       const obj = { message: intl.string(require("intl").t.i4AbAS), messageName: "BOT_GUILD_EXPLICIT_CONTENT" };
       intl = require("intl").intl;
@@ -471,8 +471,8 @@ let obj17 = {
         intl = require("intl").intl;
         return obj;
       });
-      ({ message, messageName } = withResult1.otherwise(f92580));
-      withResult1.otherwise(f92580);
+      ({ message, messageName } = withResult1.otherwise(f92607));
+      withResult1.otherwise(f92607);
       const obj8 = createNonce;
       const nonce = obj8.createNonce();
       obj17.sendBotMessage(c0, message, messageName, nonce);
@@ -2774,9 +2774,9 @@ let obj17 = {
         const obj = id(c3[43]);
         const obj2 = { type: "MESSAGE_DELETE", id, channelId, local };
         const dispatchResult = obj.dispatch(obj2);
-        dispatchResult.then(f147276);
+        dispatchResult.then(f147328);
       }
-      const f147276 = () => {
+      const f147328 = () => {
         const AccessibilityAnnouncer = channelId(closure_1_3[85]).AccessibilityAnnouncer;
         const announce = AccessibilityAnnouncer.announce;
         const intl = channelId(closure_1_3[45]).intl;
@@ -2837,7 +2837,7 @@ let obj17 = {
               const obj = id(c3[43]);
               const obj2 = { type: "MESSAGE_DELETE", id, channelId, local };
               const dispatchResult = obj.dispatch(obj2);
-              dispatchResult.then(f147276);
+              dispatchResult.then(f147328);
             });
           }
           c3 = 3;

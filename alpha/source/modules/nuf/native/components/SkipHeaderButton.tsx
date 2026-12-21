@@ -1,10 +1,10 @@
-// Module ID: 13975
-// Function ID: 13976
+// Module ID: 14020
+// Function ID: 14021
 // Name: SkipHeaderButton
 // Dependencies: [19, 21, 5299, 575, 1114, 9166, 2]
 // Exports: default
 
-// Module 13975 (SkipHeaderButton)
+// Module 14020 (SkipHeaderButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;

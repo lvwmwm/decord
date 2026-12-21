@@ -1,10 +1,10 @@
-// Module ID: 18304
-// Function ID: 18305
+// Module ID: 18309
+// Function ID: 18310
 // Name: UserSettingsDesignSystemAlertModal
 // Dependencies: [5, 19, 17, 21, 5753, 5749, 5299, 5841, 2]
 // Exports: default
 
-// Module 18304 (UserSettingsDesignSystemAlertModal)
+// Module 18309 (UserSettingsDesignSystemAlertModal)
 import Fragment from "Fragment" /* 21 */;
 import useAlertStore from "useAlertStore" /* 5749 */;
 import AlertModal2 from "AlertModal" /* 5753 */;

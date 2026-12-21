@@ -1,8 +1,8 @@
-// Module ID: 21111
-// Function ID: 21112
+// Module ID: 21117
+// Function ID: 21118
 // Dependencies: [2]
 
-// Module 21111
+// Module 21117
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/CoinsAndBagSpotIllustration-3x.png.js");

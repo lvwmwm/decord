@@ -1,10 +1,10 @@
-// Module ID: 11771
-// Function ID: 11772
+// Module ID: 11814
+// Function ID: 11815
 // Name: MediaKeyboardItem
-// Dependencies: [19, 17, 8356, 11772, 21, 1661, 5299, 575, 5296, 1189, 11511, 5827, 504, 6646, 11773, 1114, 6680, 6648, 11774, 11775, 5853, 1502, 11776, 6879, 10143, 2]
+// Dependencies: [19, 17, 8356, 11815, 21, 1661, 5299, 575, 5296, 1189, 11554, 5827, 504, 6646, 11816, 1114, 6680, 6648, 11817, 11818, 5853, 1502, 11819, 6879, 10143, 2]
 // Exports: isAttachFilesNode, isMediaCameraNode, isSpecialMediaGridNode, isViewAllPhotosNode
 
-// Module 11771 (MediaKeyboardItem)
+// Module 11814 (MediaKeyboardItem)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -14,12 +14,12 @@ import Text_Text from "Text/Text" /* 5827 */;
 import timing_timing from "timing/timing" /* 5853 */;
 import ImageIcon from "ImageIcon" /* 6879 */;
 import AttachmentIcon from "AttachmentIcon" /* 10143 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11511 */;
-import CameraIcon from "CameraIcon" /* 11776 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11554 */;
+import CameraIcon from "CameraIcon" /* 11819 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UploadAttachmentStore from "UploadAttachmentStore" /* 8356 */;
-import DeviceConstants from "DeviceConstants" /* 11772 */;
+import DeviceConstants from "DeviceConstants" /* 11815 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5299 */;
 import ColorUtils_mod from "ColorUtils" /* 5296 */;

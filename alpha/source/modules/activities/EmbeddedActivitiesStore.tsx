@@ -1,7 +1,7 @@
 // Module ID: 5150
 // Function ID: 5151
 // Name: EmbeddedActivitiesStore
-// Dependencies: [32, 502, 5151, 5203, 1391, 2152, 5483, 1071, 10014, 10015, 5221, 5484, 16327, 1109, 11061, 572, 11072, 11044, 1382, 2125, 504, 2]
+// Dependencies: [32, 502, 5151, 5203, 1391, 2152, 5483, 1071, 10014, 10015, 5221, 5484, 16332, 1109, 11104, 572, 11115, 11087, 1382, 2125, 504, 2]
 
 // Module 5150 (EmbeddedActivitiesStore)
 import get_initializedDefault from "get initialized" /* 504 */;
@@ -12,8 +12,8 @@ import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 522
 import getURLForApplicationDefault from "getURLForApplication" /* 5484 */;
 import ContentClassificationEmbeddedActivityFilterExperiment2 from "ContentClassificationEmbeddedActivityFilterExperiment" /* 10014 */;
 import ContentClassificationReference from "ContentClassificationReference" /* 10015 */;
-import getPlatformDefault from "getPlatform" /* 11044 */;
-import isVoiceEmbeddedActivityDefault from "isVoiceEmbeddedActivity" /* 11072 */;
+import getPlatformDefault from "getPlatform" /* 11087 */;
+import isVoiceEmbeddedActivityDefault from "isVoiceEmbeddedActivity" /* 11115 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
@@ -28,7 +28,7 @@ let embeddedActivitiesForLocationIncludingHidden, importDefault, set3;
 let c10;
 let c9;
 let set1;
-const f90458 = (item) => {
+const f90485 = (item) => {
   closure_1_33(item);
 };
 function participantFromServer(userId) {
@@ -256,7 +256,7 @@ function updateEmbeddedActivities(content_classification) {
                   const ComponentDispatch2 = tmp70(1109).ComponentDispatch;
                   const obj8 = { location: _location, applicationId: application_id, isFirstActivityInChannel: tmp39, isStart: tmp72, participants: mapped, embeddedActivity: obj7, inviterUserId };
                   ComponentDispatch2.dispatch(constants.OPEN_EMBEDDED_ACTIVITY, obj8);
-                  application_id(11061);
+                  application_id(11104);
                   if (true === renderInFramePool) {
                     let PIP = ActivityPanelModes.DISCONNECTED;
                   } else if (tmp46) {
@@ -749,7 +749,7 @@ const obj2 = {
     let item = guilds.forEach((activity_instances) => {
       activity_instances = activity_instances.activity_instances;
       if (activity_instances != null) {
-        const item = activity_instances.forEach(f90458);
+        const item = activity_instances.forEach(f90485);
       }
     });
     id = AuthenticationStore.getId();
@@ -779,7 +779,7 @@ const obj2 = {
   GUILD_CREATE: function handleGuildCreate(guild) {
     const activity_instances = guild.guild.activity_instances;
     if (activity_instances != null) {
-      const item = activity_instances.forEach(f90458);
+      const item = activity_instances.forEach(f90485);
     }
   },
   CHANNEL_DELETE: function handleChannelDelete(channel) {

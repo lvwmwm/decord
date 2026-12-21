@@ -1,10 +1,10 @@
-// Module ID: 12657
-// Function ID: 12658
+// Module ID: 12700
+// Function ID: 12701
 // Name: GameOrganizationLinkUnavailableActionSheet
 // Dependencies: [21, 10889, 7719, 1114, 2706, 2]
 // Exports: default
 
-// Module 12657 (GameOrganizationLinkUnavailableActionSheet)
+// Module 12700 (GameOrganizationLinkUnavailableActionSheet)
 import Fragment from "Fragment" /* 21 */;
 import intl3 from "intl" /* 1114 */;
 import _modDef2706 from "module_2706" /* 2706 */;

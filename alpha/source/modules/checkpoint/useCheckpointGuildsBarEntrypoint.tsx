@@ -1,10 +1,10 @@
-// Module ID: 12950
-// Function ID: 12951
+// Module ID: 12995
+// Function ID: 12996
 // Name: useCheckpointGuildsBarEntrypoint
 // Dependencies: [32, 5146, 7830, 5135, 6612, 9797, 2]
 // Exports: dismissCheckpointIntro, useCheckpointGuildsBarEntrypoint
 
-// Module 12950 (useCheckpointGuildsBarEntrypoint)
+// Module 12995 (useCheckpointGuildsBarEntrypoint)
 import dismissible_content from "dismissible_content" /* 5135 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5146 */;
 import CheckpointExperiments from "CheckpointExperiments" /* 6612 */;

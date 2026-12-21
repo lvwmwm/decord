@@ -1,10 +1,10 @@
-// Module ID: 20959
-// Function ID: 20960
+// Module ID: 20965
+// Function ID: 20966
 // Name: GuildSettingsRoleEdit
-// Dependencies: [109, 5, 19, 17, 5207, 502, 5212, 5206, 5163, 9329, 20943, 20938, 1071, 20945, 21, 5299, 575, 5332, 6952, 7993, 1114, 5687, 20947, 12, 1259, 9282, 20960, 6018, 6702, 12307, 5734, 1189, 7015, 6924, 8170, 20961, 20970, 20972, 20973, 5826, 8320, 1508, 504, 5236, 7477, 2]
+// Dependencies: [109, 5, 19, 17, 5207, 502, 5212, 5206, 5163, 9329, 20949, 20944, 1071, 20951, 21, 5299, 575, 5332, 6952, 7993, 1114, 5687, 20953, 12, 1259, 9282, 20966, 6018, 6702, 12350, 5734, 1189, 7015, 6924, 8170, 20967, 20976, 20978, 20979, 5826, 8320, 1508, 504, 5236, 7477, 2]
 // Exports: default
 
-// Module 20959 (GuildSettingsRoleEdit)
+// Module 20965 (GuildSettingsRoleEdit)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -24,16 +24,16 @@ import TableRowGroup2 from "TableRowGroup" /* 7015 */;
 import HeaderActionButton2 from "HeaderActionButton" /* 7993 */;
 import InlineNotice2 from "InlineNotice" /* 8170 */;
 import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9282 */;
-import ConnectionsRoleActionCreators from "ConnectionsRoleActionCreators" /* 12307 */;
-import GuildSettingsConstants from "GuildSettingsConstants" /* 20938 */;
-import GuildSettingsRolesStore2 from "GuildSettingsRolesStore" /* 20943 */;
-import EnhancedRoleColorConstants from "EnhancedRoleColorConstants" /* 20945 */;
-import GuildSettingsRolesUtils from "GuildSettingsRolesUtils" /* 20947 */;
-import GuildSettingsRolesActionCreators from "GuildSettingsRolesActionCreators" /* 20960 */;
-import GuildSettingsRoleEditDisplayDefault from "GuildSettingsRoleEditDisplay" /* 20961 */;
-import GuildSettingsRoleEditPermissionsDefault from "GuildSettingsRoleEditPermissions" /* 20970 */;
-import GuildSettingsRoleMembersDefault from "GuildSettingsRoleMembers" /* 20972 */;
-import GuildSettingsRoleEditConnectionsControlsDefault from "GuildSettingsRoleEditConnectionsControls" /* 20973 */;
+import ConnectionsRoleActionCreators from "ConnectionsRoleActionCreators" /* 12350 */;
+import GuildSettingsConstants from "GuildSettingsConstants" /* 20944 */;
+import GuildSettingsRolesStore2 from "GuildSettingsRolesStore" /* 20949 */;
+import EnhancedRoleColorConstants from "EnhancedRoleColorConstants" /* 20951 */;
+import GuildSettingsRolesUtils from "GuildSettingsRolesUtils" /* 20953 */;
+import GuildSettingsRolesActionCreators from "GuildSettingsRolesActionCreators" /* 20966 */;
+import GuildSettingsRoleEditDisplayDefault from "GuildSettingsRoleEditDisplay" /* 20967 */;
+import GuildSettingsRoleEditPermissionsDefault from "GuildSettingsRoleEditPermissions" /* 20976 */;
+import GuildSettingsRoleMembersDefault from "GuildSettingsRoleMembers" /* 20978 */;
+import GuildSettingsRoleEditConnectionsControlsDefault from "GuildSettingsRoleEditConnectionsControls" /* 20979 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;

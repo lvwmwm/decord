@@ -1,10 +1,10 @@
-// Module ID: 15624
-// Function ID: 15625
+// Module ID: 15629
+// Function ID: 15630
 // Name: InterestGuildJoinButton
-// Dependencies: [5, 32, 19, 17, 5153, 21, 5299, 575, 504, 6725, 5672, 8967, 15625, 1114, 2710, 5841, 2]
+// Dependencies: [5, 32, 19, 17, 5153, 21, 5299, 575, 504, 6725, 5672, 8967, 15630, 1114, 2710, 5841, 2]
 // Exports: default
 
-// Module 15624 (InterestGuildJoinButton)
+// Module 15629 (InterestGuildJoinButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

@@ -1,18 +1,18 @@
-// Module ID: 15777
-// Function ID: 15778
+// Module ID: 15782
+// Function ID: 15783
 // Name: GuildActionSheetTabItems
-// Dependencies: [19, 5151, 5230, 5203, 1071, 21, 15755, 8593, 504, 10811, 10808, 6159, 8173, 1114, 10224, 575, 5687, 15778, 15779, 5736, 6160, 11176, 8523, 7688, 10831, 9328, 15780, 2]
+// Dependencies: [19, 5151, 5230, 5203, 1071, 21, 15760, 8593, 504, 10811, 10808, 6159, 8173, 1114, 10224, 575, 5687, 15783, 15784, 5736, 6160, 11219, 8523, 7688, 10831, 9328, 15785, 2]
 // Exports: default
 
-// Module 15777 (GuildActionSheetTabItems)
+// Module 15782 (GuildActionSheetTabItems)
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5687 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
 import BoostingActionCreatorsAll from "BoostingActionCreators" /* 6160 */;
 import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7688 */;
 import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9328 */;
 import utils_InstantInviteUtils from "utils/InstantInviteUtils" /* 10811 */;
-import GuildActionSheetAnalyticsUtils from "GuildActionSheetAnalyticsUtils" /* 15778 */;
-import GuildActionSheetTypes from "GuildActionSheetTypes" /* 15779 */;
+import GuildActionSheetAnalyticsUtils from "GuildActionSheetAnalyticsUtils" /* 15783 */;
+import GuildActionSheetTypes from "GuildActionSheetTypes" /* 15784 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import GuildChannelStore from "GuildChannelStore" /* 5230 */;
@@ -46,7 +46,7 @@ export default function GuildActionSheetTabItems(guild) {
   let obj7;
   guild = guild.guild;
   const tmp = guild;
-  let obj = guild(15755);
+  let obj = guild(15760);
   let canAccessSettings = obj.useGuildActionSheetPermissions(guild).canAccessSettings;
   let tmp3 = canAccessSettings;
   const total = canAccessSettings(8593)(guild.id).total;
@@ -107,7 +107,7 @@ export default function GuildActionSheetTabItems(guild) {
     const obj8 = {
       variant: "secondary",
       label: intl3.string(tmp(1114).t.VINpSK),
-      icon: tmp3(11176),
+      icon: tmp3(11219),
       grow: true,
       onPress() {
           const obj = GuildActionSheetAnalyticsUtils;
@@ -162,6 +162,6 @@ export default function GuildActionSheetTabItems(guild) {
     canAccessSettings = tmp7(IconButton4, obj10);
   }
   items2[3] = canAccessSettings;
-  items2[4] = closure_12(tmp3(15780), { guild });
+  items2[4] = closure_12(tmp3(15785), { guild });
   return tmp6(ButtonGroup, obj4);
 };

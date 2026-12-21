@@ -1,10 +1,10 @@
-// Module ID: 11950
-// Function ID: 11951
+// Module ID: 11993
+// Function ID: 11994
 // Name: GatedContent
 // Dependencies: [19, 21, 5299, 575, 5964, 5841, 5826, 5827, 6159, 2]
 // Exports: default
 
-// Module 11950 (GatedContent)
+// Module 11993 (GatedContent)
 import nativeDefault from "native" /* 575 */;
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5964 */;
 import react from "react" /* 19 */;

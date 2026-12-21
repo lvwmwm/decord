@@ -1,13 +1,13 @@
-// Module ID: 20300
-// Function ID: 20301
+// Module ID: 20306
+// Function ID: 20307
 // Name: MinimizeActivityButton
-// Dependencies: [19, 17, 5483, 21, 5299, 5841, 13257, 1114, 8173, 2]
+// Dependencies: [19, 17, 5483, 21, 5299, 5841, 13302, 1114, 8173, 2]
 
-// Module 20300 (MinimizeActivityButton)
+// Module 20306 (MinimizeActivityButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import ActivityPanelConstants from "ActivityPanelConstants" /* 5483 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13257 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13302 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;

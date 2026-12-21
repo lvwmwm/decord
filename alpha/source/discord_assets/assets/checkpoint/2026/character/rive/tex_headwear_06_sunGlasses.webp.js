@@ -1,8 +1,8 @@
-// Module ID: 13051
-// Function ID: 13052
+// Module ID: 13096
+// Function ID: 13097
 // Dependencies: [2]
 
-// Module 13051
+// Module 13096
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_headwear_06_sunGlasses.webp.js");

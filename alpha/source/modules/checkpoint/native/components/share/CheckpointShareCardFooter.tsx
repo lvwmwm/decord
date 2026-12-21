@@ -1,14 +1,14 @@
-// Module ID: 12968
-// Function ID: 12969
+// Module ID: 13013
+// Function ID: 13014
 // Name: CheckpointShareCardFooter
-// Dependencies: [19, 17, 21, 5299, 575, 12964, 8176, 5827, 2]
+// Dependencies: [19, 17, 21, 5299, 575, 13009, 8176, 5827, 2]
 // Exports: default
 
-// Module 12968 (CheckpointShareCardFooter)
+// Module 13013 (CheckpointShareCardFooter)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import inlineStylesDefault from "inlineStyles" /* 8176 */;
-import CheckpointShareCardContext from "CheckpointShareCardContext" /* 12964 */;
+import CheckpointShareCardContext from "CheckpointShareCardContext" /* 13009 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

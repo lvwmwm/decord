@@ -1,9 +1,9 @@
-// Module ID: 15966
-// Function ID: 15967
+// Module ID: 15971
+// Function ID: 15972
 // Name: ContentInventoryActivityStore
 // Dependencies: [5151, 5688, 5491, 9060, 8774, 8778, 9082, 5689, 8887, 8886, 12, 504, 572, 2]
 
-// Module 15966 (ContentInventoryActivityStore)
+// Module 15971 (ContentInventoryActivityStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

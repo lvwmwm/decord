@@ -1,10 +1,10 @@
-// Module ID: 20605
-// Function ID: 20606
+// Module ID: 20611
+// Function ID: 20612
 // Name: FeedbackActionSheetV2
-// Dependencies: [32, 19, 17, 12365, 21, 5299, 575, 5736, 12, 5968, 5836, 5875, 12387, 2127, 1114, 5827, 12369, 6923, 7015, 6924, 5841, 1636, 7720, 7719, 7777, 7063, 2]
+// Dependencies: [32, 19, 17, 12408, 21, 5299, 575, 5736, 12, 5968, 5836, 5875, 12430, 2127, 1114, 5827, 12412, 6923, 7015, 6924, 5841, 1636, 7720, 7719, 7777, 7063, 2]
 // Exports: default
 
-// Module 20605 (FeedbackActionSheetV2)
+// Module 20611 (FeedbackActionSheetV2)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -13,7 +13,7 @@ import asyncRequire from "asyncRequire" /* 2127 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5875 */;
 import usePreviousDefault from "usePrevious" /* 5968 */;
-import Constants from "Constants" /* 12365 */;
+import Constants from "Constants" /* 12408 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -30,7 +30,7 @@ let obj3;
 let tmp3;
 const useSafeAreaInsetsDefault = tmp3(1636);
 const useMountEffectDefault = tmp3(5836);
-const RatingSelectorDefault = tmp3(12369);
+const RatingSelectorDefault = tmp3(12412);
 function closeActionSheet() {
   const obj = ActionSheetActionCreatorsDefault;
   obj.hideActionSheet();
@@ -81,7 +81,7 @@ export default function FeedbackActionSheetV2(optionsTree) {
   let tmp33Result;
   let tmp40Result;
   let tmp41;
-  const f123708 = (problemOptions) => {
+  const f123753 = (problemOptions) => {
     let concat;
     let freeformConfig;
     const obj = { problemOptions: concat(freeformConfig) };
@@ -125,14 +125,14 @@ export default function FeedbackActionSheetV2(optionsTree) {
   let closure_5 = tmp5;
   const useState = ref.useState;
   let obj2 = _modDef12;
-  [first, closure_7] = useState(obj2.shuffle(optionsTree.map(f123708)));
+  [first, closure_7] = useState(obj2.shuffle(optionsTree.map(f123753)));
   const items = [optionsTree, tmp5];
   const effect = ref.useEffect(() => {
     let obj = _modDef12;
     const arr = optionsTree;
     if (!obj.isEqual(closure_5, optionsTree)) {
       const tmpResult = _modDef12;
-      closure_7(tmpResult.shuffle(arr.map(f123708)));
+      closure_7(tmpResult.shuffle(arr.map(f123753)));
     }
   }, items);
   [first1, closure_9] = ref.useState(false);
@@ -169,7 +169,7 @@ export default function FeedbackActionSheetV2(optionsTree) {
       const obj2 = { rating: first2, category: value, reason: first5, dontShowAgain: first1 };
       value = undefined;
       ModalActionCreatorsDefault;
-      const tmp13 = asyncRequire(12387, dependencyMap.paths);
+      const tmp13 = asyncRequire(12430, dependencyMap.paths);
       if (first4 != null) {
         value = iter.value;
       }

@@ -1,18 +1,18 @@
-// Module ID: 19837
-// Function ID: 19838
+// Module ID: 19843
+// Function ID: 19844
 // Name: SearchMediaImage
-// Dependencies: [32, 19, 17, 5151, 8379, 1071, 21, 5299, 6116, 5306, 8743, 11787, 6873, 5813, 504, 8999, 1501, 12780, 1382, 6023, 1114, 9602, 11279, 1409, 5998, 8993, 9532, 11312, 2]
+// Dependencies: [32, 19, 17, 5151, 8379, 1071, 21, 5299, 6116, 5306, 8743, 11830, 6873, 5813, 504, 8999, 1501, 12825, 1382, 6023, 1114, 9602, 11322, 1409, 5998, 8993, 9532, 11355, 2]
 // Exports: SearchAttachmentMediaImage, SearchComponentMediaImage, SearchEmbedMediaImage, SearchFileMediaImage, SearchSoundMediaImage
 
-// Module 19837 (SearchMediaImage)
+// Module 19843 (SearchMediaImage)
 import Constants from "Constants" /* 1071 */;
 import ImageWarningIcon from "ImageWarningIcon" /* 6873 */;
 import ObscureMediaModels from "ObscureMediaModels" /* 8743 */;
 import MediaSourceUtil from "MediaSourceUtil" /* 8993 */;
 import CirclePlayIcon from "CirclePlayIcon" /* 9532 */;
-import AttachmentPreview from "AttachmentPreview" /* 11312 */;
-import generated_SpoilerIcon from "generated/SpoilerIcon" /* 11787 */;
-import MessageAttachmentUtils from "MessageAttachmentUtils" /* 12780 */;
+import AttachmentPreview from "AttachmentPreview" /* 11355 */;
+import generated_SpoilerIcon from "generated/SpoilerIcon" /* 11830 */;
+import MessageAttachmentUtils from "MessageAttachmentUtils" /* 12825 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -194,7 +194,7 @@ export function SearchAttachmentMediaImage(attachment) {
   const authorId = attachment.authorId;
   const merged = Object.assign(attachment, Object.assign({ attachment: 0, channelId: 0, authorId: 0 }));
   dependencyMap = undefined;
-  let obj = attachment(11279);
+  let obj = attachment(11322);
   const enabledHarmTypesBitmaskForChannelAndAuthorId = obj.useEnabledHarmTypesBitmaskForChannelAndAuthorId(channelId, authorId);
   let num = attachment.flags;
   const hasFlag = attachment(1409).hasFlag;
@@ -227,7 +227,7 @@ export function SearchEmbedMediaImage(embed) {
   const authorId = embed.authorId;
   const merged = Object.assign(embed, Object.assign({ embed: 0, sources: 0, messageId: 0, channelId: 0, authorId: 0 }));
   let tmp2 = embed;
-  let obj = embed(11279);
+  let obj = embed(11322);
   let closure_3 = obj.useEnabledHarmTypesBitmaskForChannelAndAuthorId(channelId, authorId);
   const obj2 = embed(5998);
   let closure_4 = obj2.useIsChannelSpoilerGated(ChannelStore.getChannel(channelId));
@@ -249,8 +249,8 @@ export function SearchEmbedMediaImage(embed) {
       if (flag2 == null) {
         flag2 = false;
       }
-      const getObscureReasonForEmbed = tmp2(12780).getObscureReasonForEmbed;
-      const tmp2Result = tmp2(12780);
+      const getObscureReasonForEmbed = tmp2(12825).getObscureReasonForEmbed;
+      const tmp2Result = tmp2(12825);
       if (!flag2) {
         flag2 = closure_4;
       }

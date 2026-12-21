@@ -1,10 +1,10 @@
-// Module ID: 19437
-// Function ID: 19438
+// Module ID: 19443
+// Function ID: 19444
 // Name: ConjurePublishChangesSheet
-// Dependencies: [5, 19, 17, 21, 12685, 8947, 6040, 6879, 17955, 11173, 1114, 4434, 5299, 575, 5827, 7884, 5736, 19421, 8950, 5818, 10955, 19436, 5854, 671, 7692, 5841, 7776, 7719, 2]
+// Dependencies: [5, 19, 17, 21, 12732, 8947, 6040, 6879, 17960, 11216, 1114, 4434, 5299, 575, 5827, 7884, 5736, 19427, 8950, 5818, 10955, 19442, 5854, 671, 7692, 5841, 7776, 7719, 2]
 // Exports: default
 
-// Module 19437 (ConjurePublishChangesSheet)
+// Module 19443 (ConjurePublishChangesSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1114 */;
@@ -14,10 +14,10 @@ import Text_Text from "Text/Text" /* 5827 */;
 import CircleInformationIcon from "CircleInformationIcon" /* 6040 */;
 import ImageIcon from "ImageIcon" /* 6879 */;
 import TagIcon from "TagIcon" /* 8947 */;
-import ShieldIcon from "ShieldIcon" /* 11173 */;
-import conjurePublishIncludeIcons from "conjurePublishIncludeIcons" /* 12685 */;
-import ImageTextIcon from "ImageTextIcon" /* 17955 */;
-import showConjurePublishSheet from "showConjurePublishSheet" /* 19421 */;
+import ShieldIcon from "ShieldIcon" /* 11216 */;
+import conjurePublishIncludeIcons from "conjurePublishIncludeIcons" /* 12732 */;
+import ImageTextIcon from "ImageTextIcon" /* 17960 */;
+import showConjurePublishSheet from "showConjurePublishSheet" /* 19427 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -159,7 +159,7 @@ export default function ConjurePublishChangesSheet(projectId) {
       let pendingBotPermissions;
       let setState;
       function allowBotPermissions(id, pendingBotPermissions) {
-        const f148823 = (arg0, arg1) => {
+        const f148875 = (arg0, arg1) => {
           const timeout = setTimeout(() => {
             const error = new Error("Timed out allowing bot permissions");
             return closure_0(error);
@@ -168,8 +168,8 @@ export default function ConjurePublishChangesSheet(projectId) {
         items = [, ];
         obj = viewMounts(closure_1_2[15]);
         items[0] = obj.approveConjureBotPermissions(id, pendingBotPermissions);
-        items[1] = new Promise(f148823);
-        new Promise(f148823);
+        items[1] = new Promise(f148875);
+        new Promise(f148875);
         const raceResult = race(items);
         return raceResult.finally(() => clearTimeout(closure_0));
       }

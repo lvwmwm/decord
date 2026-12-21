@@ -1,10 +1,10 @@
-// Module ID: 13504
-// Function ID: 13505
+// Module ID: 13549
+// Function ID: 13550
 // Name: PollAttachmentUtils
 // Dependencies: [5, 8531, 2]
 // Exports: downloadPollGif, getFileNameFromGifUrl, getFilePathForGif
 
-// Module 13504 (PollAttachmentUtils)
+// Module 13549 (PollAttachmentUtils)
 import PollsConstants from "PollsConstants" /* 8531 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;

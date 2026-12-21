@@ -1,10 +1,10 @@
-// Module ID: 15245
-// Function ID: 15246
+// Module ID: 15290
+// Function ID: 15291
 // Name: UserProfileWidgetRemoveGameButton
 // Dependencies: [19, 502, 8863, 21, 8173, 6043, 575, 1114, 10914, 5308, 8978, 2]
 // Exports: default
 
-// Module 15245 (UserProfileWidgetRemoveGameButton)
+// Module 15290 (UserProfileWidgetRemoveGameButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;

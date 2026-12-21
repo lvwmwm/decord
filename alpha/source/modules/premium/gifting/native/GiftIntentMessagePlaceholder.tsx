@@ -1,10 +1,10 @@
-// Module ID: 12728
-// Function ID: 12729
+// Module ID: 12773
+// Function ID: 12774
 // Name: GiftIntentMessagePlaceholder
 // Dependencies: [1114, 2]
 // Exports: getGiftIntentCustomMessagePlaceholder
 
-// Module 12728 (GiftIntentMessagePlaceholder)
+// Module 12773 (GiftIntentMessagePlaceholder)
 import intl2 from "intl" /* 1114 */;
 import size from "module_2" /* 2 */;
 

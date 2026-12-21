@@ -1,9 +1,9 @@
-// Module ID: 16432
-// Function ID: 16433
+// Module ID: 16437
+// Function ID: 16438
 // Name: GradientBorder
 // Dependencies: [19, 17, 1071, 21, 6080, 575, 5854, 2]
 
-// Module 16432 (GradientBorder)
+// Module 16437 (GradientBorder)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

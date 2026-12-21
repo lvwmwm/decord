@@ -1,7 +1,7 @@
 // Module ID: 10020
 // Function ID: 10021
 // Name: CameraPreview
-// Dependencies: [32, 19, 17, 5150, 5479, 10021, 5888, 502, 10022, 10002, 10003, 1071, 5493, 21, 7091, 1714, 1189, 504, 10023, 10010, 10032, 10011, 10043, 1636, 10029, 9056, 5968, 10024, 7010, 1661, 5853, 10044, 1114, 10045, 14500, 14501, 10026, 10005, 10012, 14612, 14613, 2]
+// Dependencies: [32, 19, 17, 5150, 5479, 10021, 5888, 502, 10022, 10002, 10003, 1071, 5493, 21, 7091, 1714, 1189, 504, 10023, 10010, 10032, 10011, 10043, 1636, 10029, 9056, 5968, 10024, 7010, 1661, 5853, 10044, 1114, 10045, 14545, 14546, 10026, 10005, 10012, 14657, 14658, 2]
 // Exports: default
 
 // Module 10020 (CameraPreview)
@@ -223,7 +223,7 @@ function CameraPreview(arg0) {
   obj15 = {
     ref,
     disabled: !isViewingActivity,
-    trigger: closure_21(tmp4(14501), { channel, selfParticipant, pipParticipant: nonSelfPipParticipant }),
+    trigger: closure_21(tmp4(14546), { channel, selfParticipant, pipParticipant: nonSelfPipParticipant }),
     rows: items8,
     onOpen() {
       _undefined3(stateFromStores ? constants3.HANDLE_THERMAL_EVENT : constants3.HIDE_PIP);
@@ -234,7 +234,7 @@ function CameraPreview(arg0) {
   };
   tmp4Result = tmp4(10024);
   const tmp44 = closure_6;
-  tmp4Result2 = tmp4(14500);
+  tmp4Result2 = tmp4(14545);
   if (isViewingActivity) {
     isViewingActivity = stateFromStores;
   }
@@ -345,7 +345,7 @@ export default function CameraPreviewContainer(channel) {
   if (!tmp9) {
     tmp12 = stateFromStores1;
   }
-  const tmp4Result = tmp4(14612);
+  const tmp4Result = tmp4(14657);
   const isStreamFocused = tmp4Result.useIsStreamFocused(channel.id);
   const obj4 = { channelId: channel.id };
   const tmp4Result7 = tmp4(10029);
@@ -497,7 +497,7 @@ export default function CameraPreviewContainer(channel) {
   if (flag2) {
     flag2 = flag;
   }
-  tmp(14613)(channel);
+  tmp(14658)(channel);
   if (tmp9) {
     if (!stateFromStores6) {
       tmp25 = null;

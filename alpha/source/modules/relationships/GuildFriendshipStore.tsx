@@ -1,9 +1,9 @@
-// Module ID: 16027
-// Function ID: 16028
+// Module ID: 16032
+// Function ID: 16033
 // Name: GuildFriendshipStore
 // Dependencies: [504, 6702, 572, 2]
 
-// Module 16027 (GuildFriendshipStore)
+// Module 16032 (GuildFriendshipStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6702 */;

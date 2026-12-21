@@ -1,8 +1,8 @@
-// Module ID: 16976
-// Function ID: 16977
+// Module ID: 16981
+// Function ID: 16982
 // Dependencies: [2]
 
-// Module 16976
+// Module 16981
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/user_profile/try_it_out/preset-cyberpunk.png.js");

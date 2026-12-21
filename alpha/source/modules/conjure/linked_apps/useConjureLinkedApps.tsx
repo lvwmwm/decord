@@ -1,10 +1,10 @@
-// Module ID: 11101
-// Function ID: 11102
+// Module ID: 11144
+// Function ID: 11145
 // Name: useConjureLinkedApps
-// Dependencies: [5, 32, 19, 5453, 504, 7884, 11102, 1114, 4434, 2]
+// Dependencies: [5, 32, 19, 5453, 504, 7884, 11145, 1114, 4434, 2]
 // Exports: default
 
-// Module 11101 (useConjureLinkedApps)
+// Module 11144 (useConjureLinkedApps)
 import ConjureActionCreators from "ConjureActionCreators" /* 7884 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
@@ -97,10 +97,10 @@ export default function useConjureLinkedApps(projectId, arg1) {
   const items4 = [ConjureProjectStore];
   const items5 = [projectId];
   const stateFromStoresArray = obj3.useStateFromStoresArray(items4, () => {
-    const f132691 = (id) => id.id;
+    const f132888 = (id) => id.id;
     const items = [...ConjureProjectStore.getOwnedProjects(), ...ConjureProjectStore.getSharedWithMeProjects(), ...ConjureProjectStore.getRailProjects()];
-    const items1 = [...new Set(items.map(f132691))];
-    new Set(items.map(f132691));
+    const items1 = [...new Set(items.map(f132888))];
+    new Set(items.map(f132888));
     const found = items1.filter((item) => item !== current);
     return found.sort();
   }, items5);

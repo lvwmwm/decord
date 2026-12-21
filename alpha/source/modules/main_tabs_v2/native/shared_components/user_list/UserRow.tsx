@@ -237,7 +237,7 @@ const UserRowModes = UserRowConstants.UserRowModes;
 ({ jsx: closure_16, jsxs: closure_17, Fragment: closure_18 } = Fragment);
 obj = undefined;
 if (PlatformUtils.isIOS()) {
-  obj = { lineHeight: "fileFinishedImporting" };
+  obj = { lineHeight: "isArray" };
 }
 let closure_20 = { CALL: "call", MESSAGE: "message", ACCEPT: "accept", DECLINE: "decline", CANCEL: "cancel", ACCEPT_SUGGESTION: "accept-suggestion", IGNORE_SUGGESTION: "ignore-suggestion", TOGGLE: "toggle" };
 let createStyles = createStyles_mod;
@@ -415,7 +415,7 @@ const memoResult = react.memo(function UserRow(type) {
     let zFfSFQ2;
     const items = [];
     if (NONE !== UserRowModes.ACTIONS) {
-      let obj2 = { accessibilityActions: items, actions: "t" };
+      let obj2 = { accessibilityActions: items, actions: "isArray" };
       return obj2;
     } else {
       let tmp9;

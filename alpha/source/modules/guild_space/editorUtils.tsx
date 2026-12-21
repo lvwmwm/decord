@@ -1,13 +1,13 @@
-// Module ID: 20765
-// Function ID: 20766
+// Module ID: 20771
+// Function ID: 20772
 // Name: editorUtils
-// Dependencies: [32, 20766, 10741, 1288, 5980, 2]
+// Dependencies: [32, 20772, 10741, 1288, 5980, 2]
 // Exports: createDefaultDraftWidgets, filterCatalogWidgetsAtMaxInstances, getWidgetSaveError, isDraftWidgetId, toWidgetConfigUpdateRequest
 
-// Module 20765 (editorUtils)
+// Module 20771 (editorUtils)
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import GuildSpaceTypes from "GuildSpaceTypes" /* 10741 */;
-import guildSpaceWidgetLayout from "guildSpaceWidgetLayout" /* 20766 */;
+import guildSpaceWidgetLayout from "guildSpaceWidgetLayout" /* 20772 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

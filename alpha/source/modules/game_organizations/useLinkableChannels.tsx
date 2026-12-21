@@ -1,10 +1,10 @@
-// Module ID: 20991
-// Function ID: 20992
+// Module ID: 20997
+// Function ID: 20998
 // Name: useLinkableChannels
 // Dependencies: [5230, 5231, 1071, 504, 2]
 // Exports: default
 
-// Module 20991 (useLinkableChannels)
+// Module 20997 (useLinkableChannels)
 import GuildChannelStore from "GuildChannelStore" /* 5230 */;
 import PermissionStore from "PermissionStore" /* 5231 */;
 import Constants from "Constants" /* 1071 */;

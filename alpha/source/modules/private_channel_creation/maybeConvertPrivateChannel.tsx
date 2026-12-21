@@ -1,10 +1,10 @@
-// Module ID: 15524
-// Function ID: 15525
+// Module ID: 15529
+// Function ID: 15530
 // Name: maybeConvertPrivateChannel
 // Dependencies: [5151, 8532, 8091, 2]
 // Exports: default
 
-// Module 15524 (maybeConvertPrivateChannel)
+// Module 15529 (maybeConvertPrivateChannel)
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8091 */;
 import FakePlaceholderPrivateChannel from "FakePlaceholderPrivateChannel" /* 8532 */;
 import ChannelStore from "ChannelStore" /* 5151 */;

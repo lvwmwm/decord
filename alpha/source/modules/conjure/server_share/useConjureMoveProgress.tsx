@@ -1,13 +1,13 @@
-// Module ID: 19412
-// Function ID: 19413
+// Module ID: 19417
+// Function ID: 19418
 // Name: useConjureMoveProgress
-// Dependencies: [5, 32, 19, 5300, 5163, 1114, 4434, 19407, 11166, 2]
+// Dependencies: [5, 32, 19, 5300, 5163, 1114, 4434, 19412, 11209, 2]
 // Exports: default
 
-// Module 19412 (useConjureMoveProgress)
+// Module 19417 (useConjureMoveProgress)
 import intl11 from "intl" /* 1114 */;
 import _modDef4434 from "module_4434" /* 4434 */;
-import ConjureProgressSteps from "ConjureProgressSteps" /* 11166 */;
+import ConjureProgressSteps from "ConjureProgressSteps" /* 11209 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;

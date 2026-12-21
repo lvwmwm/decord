@@ -1,9 +1,9 @@
-// Module ID: 19060
-// Function ID: 19061
+// Module ID: 19065
+// Function ID: 19066
 // Name: YouBarAvatar
-// Dependencies: [5, 32, 19, 17, 5300, 7872, 1391, 17548, 1071, 21, 5299, 575, 504, 1189, 5332, 1661, 10016, 8915, 5838, 1714, 5818, 8914, 8786, 18975, 7761, 5738, 8341, 2127, 7091, 2]
+// Dependencies: [5, 32, 19, 17, 5300, 7872, 1391, 17553, 1071, 21, 5299, 575, 504, 1189, 5332, 1661, 10016, 8915, 5838, 1714, 5818, 8914, 8786, 18980, 7761, 5738, 8341, 2127, 7091, 2]
 
-// Module 19060 (YouBarAvatar)
+// Module 19065 (YouBarAvatar)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 1189 */;
@@ -18,7 +18,7 @@ import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5300 */;
 import SelfPresenceStore from "SelfPresenceStore" /* 7872 */;
 import UserStore from "UserStore" /* 1391 */;
-import YouBarConstants from "YouBarConstants" /* 17548 */;
+import YouBarConstants from "YouBarConstants" /* 17553 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;

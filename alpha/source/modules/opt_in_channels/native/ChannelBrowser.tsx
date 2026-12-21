@@ -1,17 +1,17 @@
-// Module ID: 12288
-// Function ID: 12289
+// Module ID: 12331
+// Function ID: 12332
 // Name: ChannelBrowser
-// Dependencies: [32, 19, 17, 9878, 7680, 5230, 5163, 6167, 1071, 5146, 21, 1382, 6791, 11255, 6917, 5299, 575, 5827, 7420, 12289, 504, 12291, 7830, 5135, 12287, 7488, 7694, 6926, 6933, 1114, 7047, 6023, 12293, 5924, 5333, 7015, 6943, 5818, 6822, 6923, 6936, 1189, 2]
+// Dependencies: [32, 19, 17, 9878, 7680, 5230, 5163, 6167, 1071, 5146, 21, 1382, 6791, 11298, 6917, 5299, 575, 5827, 7420, 12332, 504, 12334, 7830, 5135, 12330, 7488, 7694, 6926, 6933, 1114, 7047, 6023, 12336, 5924, 5333, 7015, 6943, 5818, 6822, 6923, 6936, 1189, 2]
 // Exports: default
 
-// Module 12288 (ChannelBrowser)
+// Module 12331 (ChannelBrowser)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5146 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import MarkupRulesUtils from "MarkupRulesUtils" /* 6917 */;
-import MarkupInlineChannelMentionRules from "MarkupInlineChannelMentionRules" /* 11255 */;
+import MarkupInlineChannelMentionRules from "MarkupInlineChannelMentionRules" /* 11298 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import NewChannelsStore from "NewChannelsStore" /* 9878 */;

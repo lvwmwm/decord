@@ -1,16 +1,16 @@
-// Module ID: 12883
-// Function ID: 12884
+// Module ID: 12928
+// Function ID: 12929
 // Name: AppealIngestionModal
-// Dependencies: [5, 32, 19, 17, 8139, 8113, 21, 5299, 575, 5827, 504, 12878, 1508, 8114, 12882, 12879, 8112, 7692, 1114, 5841, 6952, 12884, 1267, 12893, 12895, 12897, 12899, 6786, 7436, 2]
+// Dependencies: [5, 32, 19, 17, 8139, 8113, 21, 5299, 575, 5827, 504, 12923, 1508, 8114, 12927, 12924, 8112, 7692, 1114, 5841, 6952, 12929, 1267, 12938, 12940, 12942, 12944, 6786, 7436, 2]
 // Exports: AppealIngestionModalHeader, AppealIngestionModalScreen, default
 
-// Module 12883 (AppealIngestionModal)
+// Module 12928 (AppealIngestionModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import NavigatorHeader from "NavigatorHeader" /* 6952 */;
-import AppealIngestionModalActionCreatorsDefault from "AppealIngestionModalActionCreators" /* 12882 */;
+import AppealIngestionModalActionCreatorsDefault from "AppealIngestionModalActionCreators" /* 12927 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -47,7 +47,7 @@ export default function AppealIngestionModal(classificationId) {
   let c0;
   let classification;
   let intl;
-  const f106092 = () => {
+  const f106593 = () => {
     let obj11;
     let obj3;
     let obj5;
@@ -152,8 +152,8 @@ export default function AppealIngestionModal(classificationId) {
   if (!flag2) {
     flag2 = false;
   }
-  let obj2 = { initialRouteName: constants.SPEED_BUMP, screens: flag(6786)(f106092), headerBackTitle: intl.string(require("intl").t["13/7kX"]), headerTitleAlign: "center" };
-  flag(6786)(f106092);
+  let obj2 = { initialRouteName: constants.SPEED_BUMP, screens: flag(6786)(f106593), headerBackTitle: intl.string(require("intl").t["13/7kX"]), headerTitleAlign: "center" };
+  flag(6786)(f106593);
   const Navigator = tmp(7436).Navigator;
   intl = tmp(1114).intl;
   return closure_11(Navigator, obj2);

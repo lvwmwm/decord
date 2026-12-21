@@ -1,9 +1,9 @@
-// Module ID: 15438
-// Function ID: 15439
+// Module ID: 15443
+// Function ID: 15444
 // Name: GuildMemberSubscriptions
 // Dependencies: [1088, 5147, 11, 3, 12, 2]
 
-// Module 15438 (GuildMemberSubscriptions)
+// Module 15443 (GuildMemberSubscriptions)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;

@@ -1,18 +1,18 @@
-// Module ID: 16791
-// Function ID: 16792
+// Module ID: 16796
+// Function ID: 16797
 // Name: commands/activities
-// Dependencies: [5, 5985, 1071, 6649, 16725, 5944, 16752, 7861, 10808, 16743, 7855, 5488, 7900, 6650, 6656, 10047, 5981, 2]
+// Dependencies: [5, 5985, 1071, 6649, 16730, 5944, 16757, 7861, 10808, 16748, 7855, 5488, 7900, 6650, 6656, 10047, 5981, 2]
 
-// Module 16791 (commands/activities)
+// Module 16796 (commands/activities)
 import OAuth2Scopes from "OAuth2Scopes" /* 5944 */;
 import NativePermissionConstants from "NativePermissionConstants" /* 6649 */;
 import RPCErrorDefault from "RPCError" /* 7861 */;
 import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10808 */;
-import validateOpenInviteDialog from "validateOpenInviteDialog" /* 16752 */;
+import validateOpenInviteDialog from "validateOpenInviteDialog" /* 16757 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants_mod from "Constants" /* 5985 */;
 import Constants_mod2 from "Constants" /* 1071 */;
-import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16725 */;
+import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16730 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3, c4;

@@ -1,8 +1,8 @@
-// Module ID: 11937
-// Function ID: 11938
+// Module ID: 11980
+// Function ID: 11981
 // Dependencies: [2]
 
-// Module 11937
+// Module 11980
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/channel_following/channel_following_success_2_dark-3x.png.js");

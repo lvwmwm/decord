@@ -1,14 +1,14 @@
-// Module ID: 15158
-// Function ID: 15159
+// Module ID: 15203
+// Function ID: 15204
 // Name: CustomActivityLinkUtils
-// Dependencies: [5, 15159, 1071, 15161, 1288, 572, 12167, 5391, 2]
+// Dependencies: [5, 15204, 1071, 15206, 1288, 572, 12210, 5391, 2]
 // Exports: getCustomActivityLinkParams, getCustomActivityLinkSession, getOrFetchCustomActivityLink
 
-// Module 15158 (CustomActivityLinkUtils)
+// Module 15203 (CustomActivityLinkUtils)
 import Constants from "Constants" /* 1071 */;
 import utils_FunctionUtils from "utils/FunctionUtils" /* 5391 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import CustomActivityLinksStore from "CustomActivityLinksStore" /* 15159 */;
+import CustomActivityLinksStore from "CustomActivityLinksStore" /* 15204 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 
@@ -182,7 +182,7 @@ obj = function _getCustomActivityLinkParams() {
           } else if (1 === tmp3) {
             c6 = 0;
             c7 = 3;
-            return { value: { customId: "fileFinishedImporting" }, done: true };
+            return { value: { customId: "isArray" }, done: true };
           } else if (arg0 === 1) {
             c7 = 3;
             throw value;
@@ -193,7 +193,7 @@ obj = function _getCustomActivityLinkParams() {
           } else {
             custom_id = value;
             if (null == custom_id) {
-              obj = { customId: "fileFinishedImporting" };
+              obj = { customId: "isArray" };
             } else {
               obj = { customId: custom_id.custom_id };
             }
@@ -242,7 +242,7 @@ function loadCustomActivityLink(id, linkId) {
           } else {
             dependencyMap = closure_11;
             const signal = abortController.signal;
-            const tmp16Result = tmp16(12167);
+            const tmp16Result = tmp16(12210);
             const result1 = tmp16Result.queueMessageLinkFetch(signal(function*(arg0, value) {
               let closure_1;
               if (c3 === 2) {

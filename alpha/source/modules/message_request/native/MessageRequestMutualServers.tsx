@@ -1,10 +1,10 @@
-// Module ID: 20086
-// Function ID: 20087
+// Module ID: 20092
+// Function ID: 20093
 // Name: MessageRequestMutualServers
-// Dependencies: [19, 17, 21, 5299, 6775, 20087, 1114, 13896, 5827, 6933, 2]
+// Dependencies: [19, 17, 21, 5299, 6775, 20093, 1114, 13941, 5827, 6933, 2]
 // Exports: default
 
-// Module 20086 (MessageRequestMutualServers)
+// Module 20092 (MessageRequestMutualServers)
 import react_native from "react-native" /* 17 */;
 import GuildIconDefault from "GuildIcon" /* 6775 */;
 import react from "react" /* 19 */;
@@ -39,7 +39,7 @@ export default function MessageRequestMutualServers(textVariant) {
   }
   const suffix = textVariant.suffix;
   const tmp3 = closure_6();
-  let obj = iconSize(20087);
+  let obj = iconSize(20093);
   const mutualGuildsForMessageRequests = obj.useMutualGuildsForMessageRequests(userId);
   const substr = mutualGuildsForMessageRequests.slice(0, 3);
   if (mutualGuildsForMessageRequests.length > 0) {
@@ -64,7 +64,7 @@ export default function MessageRequestMutualServers(textVariant) {
           return React3(GuildIconDefault, obj, guild.id);
         })
     };
-    const GuildIconPile = tmp4(13896).GuildIconPile;
+    const GuildIconPile = tmp4(13941).GuildIconPile;
     tmp9 = closure_4(GuildIconPile, obj4);
   }
   items1 = [tmp9, ];

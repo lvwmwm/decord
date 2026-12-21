@@ -1,9 +1,9 @@
-// Module ID: 14460
-// Function ID: 14461
+// Module ID: 14505
+// Function ID: 14506
 // Name: GiftSubscriptionConstants
 // Dependencies: [2]
 
-// Module 14460 (GiftSubscriptionConstants)
+// Module 14505 (GiftSubscriptionConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/gifting/GiftSubscriptionConstants.tsx");

@@ -1,16 +1,16 @@
-// Module ID: 14788
-// Function ID: 14789
+// Module ID: 14833
+// Function ID: 14834
 // Name: SpeakerTileStatuses
-// Dependencies: [19, 17, 2139, 5491, 6149, 21, 5299, 575, 504, 9395, 14732, 14554, 14555, 1189, 14789, 14790, 7052, 2]
+// Dependencies: [19, 17, 2139, 5491, 6149, 21, 5299, 575, 504, 9395, 14777, 14599, 14600, 1189, 14834, 14835, 7052, 2]
 // Exports: BlockedStatus, IgnoredStatus
 
-// Module 14788 (SpeakerTileStatuses)
+// Module 14833 (SpeakerTileStatuses)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import AssetRegistryDefault from "AssetRegistry" /* 7052 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 14790 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 14835 */;
 import react from "react" /* 19 */;
 import MediaEngineStore from "MediaEngineStore" /* 2139 */;
 import VoiceStateStore from "VoiceStateStore" /* 5491 */;
@@ -64,15 +64,15 @@ const memoResult = react.memo(function VoiceStatus(userId) {
     flag2 = false;
   }
   if (stateFromStores) {
-    tmp7 = channelId(14732);
+    tmp7 = channelId(14777);
     flag3 = true;
   } else if (flag2) {
-    tmp7 = channelId(14554);
+    tmp7 = channelId(14599);
     flag3 = false;
   } else {
     flag3 = false;
     if (flag) {
-      tmp7 = channelId(14555);
+      tmp7 = channelId(14600);
       flag3 = false;
     }
   }
@@ -95,7 +95,7 @@ const memoResult1 = react.memo(function ModeratorStatus(userId) {
   const tmp = closure_8();
   const obj = userId(504);
   if (obj.useStateFromStores(items, () => StageChannelRoleStore.isModerator(userId, channelId), items1)) {
-    tmp4 = channelId(14789);
+    tmp4 = channelId(14834);
   }
   let tmp6 = null;
   if (null != tmp4) {

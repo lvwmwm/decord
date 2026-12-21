@@ -1,16 +1,16 @@
-// Module ID: 18499
-// Function ID: 18500
+// Module ID: 18504
+// Function ID: 18505
 // Name: ParentalControlsGoreMediaFiltersNonFriendsDMsSetting
-// Dependencies: [8416, 8558, 17200, 8745, 17204, 17210, 1114, 1198, 12148, 2]
+// Dependencies: [8416, 8558, 17205, 8745, 17209, 17215, 1114, 1198, 12191, 2]
 // Exports: onGoreContentNonFriendsDmOnPress, useGoreContentNonFriendsDmSettingValue
 
-// Module 18499 (ParentalControlsGoreMediaFiltersNonFriendsDMsSetting)
+// Module 18504 (ParentalControlsGoreMediaFiltersNonFriendsDMsSetting)
 import intl3 from "intl" /* 1114 */;
 import SettingsConstants from "SettingsConstants" /* 8558 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 17200 */;
-import FamilyCenterControlledSettingsUtils from "FamilyCenterControlledSettingsUtils" /* 17204 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 17205 */;
+import FamilyCenterControlledSettingsUtils from "FamilyCenterControlledSettingsUtils" /* 17209 */;
 import FamilyCenterStore from "FamilyCenterStore" /* 8416 */;
-import SettingBuilders from "SettingBuilders" /* 12148 */;
+import SettingBuilders from "SettingBuilders" /* 12191 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
@@ -35,7 +35,7 @@ function onGoreContentNonFriendsDmOnPress() {
   let items;
   const selectedTeenId = FamilyCenterStore.getSelectedTeenId();
   if (null != selectedTeenId) {
-    let obj = selectedTeenId(17204);
+    let obj = selectedTeenId(17209);
     const goreContentNonFriendDm = obj.getGoreContentSettingOrDefault(selectedTeenId).goreContentNonFriendDm;
     let obj2 = {
       title: intl.string(selectedTeenId(1114).t["16/3Bi"]),
@@ -48,8 +48,8 @@ function onGoreContentNonFriendsDmOnPress() {
       currentValue: goreContentNonFriendDm,
       excluded: items
     };
-    const handleSensitiveMediaFilterPress = selectedTeenId(17210).handleSensitiveMediaFilterPress;
-    selectedTeenId(17210);
+    const handleSensitiveMediaFilterPress = selectedTeenId(17215).handleSensitiveMediaFilterPress;
+    selectedTeenId(17215);
     intl = selectedTeenId(1114).intl;
     intl2 = selectedTeenId(1114).intl;
     items = [selectedTeenId(1198).ExplicitContentRedaction.SHOW];

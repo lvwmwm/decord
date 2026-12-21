@@ -1,14 +1,14 @@
-// Module ID: 16965
-// Function ID: 16966
+// Module ID: 16970
+// Function ID: 16971
 // Name: UserProfileStickyTabs
-// Dependencies: [32, 19, 17, 21, 5299, 575, 5332, 8867, 15052, 1661, 8950, 5893, 16291, 9363, 11111, 2]
+// Dependencies: [32, 19, 17, 21, 5299, 575, 5332, 8867, 15097, 1661, 8950, 5893, 16296, 9363, 11154, 2]
 
-// Module 16965 (UserProfileStickyTabs)
+// Module 16970 (UserProfileStickyTabs)
 import nativeDefault from "native" /* 575 */;
 import _modDef1661 from "module_1661" /* 1661 */;
 import ChatInputUtils from "ChatInputUtils" /* 5893 */;
 import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8950 */;
-import UserProfileTabPagesDefault from "UserProfileTabPages" /* 16291 */;
+import UserProfileTabPagesDefault from "UserProfileTabPages" /* 16296 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -68,7 +68,7 @@ const memoResult = react.memo(function UserProfileStickyTabs(onPageChange) {
   ({ primaryColor, secondaryColor, theme } = themeContext);
   const obj2 = onPageChange(8867);
   const gradientFallbackBackground = obj2.useUserProfileColors({ theme, primaryColor, secondaryColor }).gradientFallbackBackground;
-  onPageChange(15052);
+  onPageChange(15097);
   let tmp8 = gradientFallbackBackground;
   const tmp6 = _slicedToArray;
   if (null != primaryColor) {
@@ -127,7 +127,7 @@ const memoResult = react.memo(function UserProfileStickyTabs(onPageChange) {
     obj.dismissKeyboard();
     onPageChange(arg0);
   }, items6);
-  const tmp2Result6 = onPageChange(16291);
+  const tmp2Result6 = onPageChange(16296);
   const measuredTabItems = tmp2Result6.useMeasuredTabItems(items);
   ({ items: items2, pageHeights } = measuredTabItems);
   const tmp2Result7 = onPageChange(9363);
@@ -173,7 +173,7 @@ const memoResult = react.memo(function UserProfileStickyTabs(onPageChange) {
   items13 = [closure_7(_modDef1661.View, obj5), ];
   const obj6 = { state: segmentedControlState, variant: str };
   str = undefined;
-  const Tabs = tmp2(11111).Tabs;
+  const Tabs = tmp2(11154).Tabs;
   const tmp27 = closure_6;
   if (hasCustomProfileTheme) {
     str = "overlay";

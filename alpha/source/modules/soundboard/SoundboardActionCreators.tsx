@@ -1,10 +1,10 @@
-// Module ID: 12127
-// Function ID: 12128
+// Module ID: 12170
+// Function ID: 12171
 // Name: SoundboardActionCreators
-// Dependencies: [5, 5494, 6812, 1071, 1081, 1288, 6814, 572, 8475, 5981, 12128, 1259, 5132, 12, 5734, 1114, 9087, 2]
+// Dependencies: [5, 5494, 6812, 1071, 1081, 1288, 6814, 572, 8475, 5981, 12171, 1259, 5132, 12, 5734, 1114, 9087, 2]
 // Exports: addFavoriteSound, deleteSound, fetchSoundGuildData, markNitroSoundsSeen, maybeFetchSoundboardSounds, playSoundLocally, removeFavoriteSound, reportSoundFinishedPlaying, reportSoundStartedPlaying, stopSoundLocally, updateSound, updateUserSoundboardVolume, uploadSound
 
-// Module 12127 (SoundboardActionCreators)
+// Module 12170 (SoundboardActionCreators)
 import _modDef12 from "module_12" /* 12 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl3 from "intl" /* 1114 */;
@@ -24,7 +24,7 @@ let c9;
 let metroImportAll;
 let metroImportDefault;
 let metroRequire;
-const f104213 = (arg0) => {
+const f104706 = (arg0) => {
   closure_0 = arg0;
   function onSoundboardActionCompleted() {
     const item = closure_0.forEach((item) => {
@@ -146,7 +146,7 @@ function _maybeFetchDefaultSounds() {
     let closure_0 = ["SOUNDBOARD_FETCH_DEFAULT_SOUNDS_SUCCESS", "SOUNDBOARD_FETCH_DEFAULT_SOUNDS_FAILURE"];
     const self = this;
     const self2 = this;
-    const promise = new Promise(f104213);
+    const promise = new Promise(f104706);
     _fetchDefaultSoundsFromApi();
     return promise;
   } else {
@@ -162,7 +162,7 @@ function _maybeFetchGuildSoundboardSounds() {
     _require = ["SOUNDBOARD_SOUNDS_RECEIVED"];
     const self = this;
     const self2 = this;
-    const promise = new Promise(f104213);
+    const promise = new Promise(f104706);
     const obj2 = DispatcherDefault;
     obj2.dispatch({ type: "GUILD_SOUNDBOARD_FETCH" });
     const obj4 = { type: "REQUEST_SOUNDBOARD_SOUNDS", guildIds: guildIdsToFetchSoundsFor };

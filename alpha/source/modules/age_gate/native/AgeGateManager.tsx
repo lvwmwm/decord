@@ -1,9 +1,9 @@
-// Module ID: 20530
-// Function ID: 20531
+// Module ID: 20536
+// Function ID: 20537
 // Name: AgeGateManager
-// Dependencies: [5, 5151, 5203, 5669, 1096, 1071, 7687, 5970, 5875, 20531, 2127, 20535, 1091, 2]
+// Dependencies: [5, 5151, 5203, 5669, 1096, 1071, 7687, 5970, 5875, 20537, 2127, 20541, 1091, 2]
 
-// Module 20530 (AgeGateManager)
+// Module 20536 (AgeGateManager)
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5875 */;
 import AgeGateUtils from "AgeGateUtils" /* 5970 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;

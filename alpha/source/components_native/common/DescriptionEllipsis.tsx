@@ -1,10 +1,10 @@
-// Module ID: 13659
-// Function ID: 13660
+// Module ID: 13704
+// Function ID: 13705
 // Name: DescriptionEllipsis
 // Dependencies: [19, 17, 21, 5299, 575, 2]
 // Exports: default
 
-// Module 13659 (DescriptionEllipsis)
+// Module 13704 (DescriptionEllipsis)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;

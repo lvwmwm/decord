@@ -1,13 +1,13 @@
-// Module ID: 11016
-// Function ID: 11017
+// Module ID: 11059
+// Function ID: 11060
 // Name: ConjureDeepLink
-// Dependencies: [19, 21, 11017, 11018, 5827, 2]
+// Dependencies: [19, 21, 11060, 11061, 5827, 2]
 // Exports: default
 
-// Module 11016 (ConjureDeepLink)
+// Module 11059 (ConjureDeepLink)
 import Fragment from "Fragment" /* 21 */;
-import conjureFileMentions from "conjureFileMentions" /* 11017 */;
-import useConjureDeepLinkActionDefault from "useConjureDeepLinkAction" /* 11018 */;
+import conjureFileMentions from "conjureFileMentions" /* 11060 */;
+import useConjureDeepLinkActionDefault from "useConjureDeepLinkAction" /* 11061 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

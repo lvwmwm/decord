@@ -1,10 +1,10 @@
-// Module ID: 11409
-// Function ID: 11410
+// Module ID: 11452
+// Function ID: 11453
 // Name: PremiumUpsellGradientBackground
 // Dependencies: [19, 17, 6109, 21, 5299, 5854, 1091, 2]
 // Exports: PremiumUpsellGradientBackground
 
-// Module 11409 (PremiumUpsellGradientBackground)
+// Module 11452 (PremiumUpsellGradientBackground)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;

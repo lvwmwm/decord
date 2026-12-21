@@ -1,10 +1,10 @@
-// Module ID: 19328
-// Function ID: 19329
+// Module ID: 19333
+// Function ID: 19334
 // Name: OnboardingHomeScrollView
 // Dependencies: [19, 17, 21, 5299, 575, 1636, 2]
 // Exports: default
 
-// Module 19328 (OnboardingHomeScrollView)
+// Module 19333 (OnboardingHomeScrollView)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

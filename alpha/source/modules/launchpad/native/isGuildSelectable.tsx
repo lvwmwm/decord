@@ -1,10 +1,10 @@
-// Module ID: 20233
-// Function ID: 20234
+// Module ID: 20239
+// Function ID: 20240
 // Name: isGuildSelectable
 // Dependencies: [5155, 5888, 9169, 6167, 2]
 // Exports: default
 
-// Module 20233 (isGuildSelectable)
+// Module 20239 (isGuildSelectable)
 import StageInstanceStore from "StageInstanceStore" /* 5155 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5888 */;
 import GuildReadStateStore from "GuildReadStateStore" /* 9169 */;

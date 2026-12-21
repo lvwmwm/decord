@@ -1,10 +1,10 @@
-// Module ID: 15079
-// Function ID: 15080
+// Module ID: 15124
+// Function ID: 15125
 // Name: BioText
-// Dependencies: [19, 17, 1071, 5202, 21, 5299, 6015, 1259, 5827, 13442, 1382, 5201, 1114, 2]
+// Dependencies: [19, 17, 1071, 5202, 21, 5299, 6015, 1259, 5827, 13487, 1382, 5201, 1114, 2]
 // Exports: default
 
-// Module 15079 (BioText)
+// Module 15124 (BioText)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -12,7 +12,7 @@ import PlatformUtils from "PlatformUtils" /* 1382 */;
 import ChangelogConstants from "ChangelogConstants" /* 5202 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import LinkingDefault from "Linking" /* 6015 */;
-import BioMarkupUtils from "BioMarkupUtils" /* 13442 */;
+import BioMarkupUtils from "BioMarkupUtils" /* 13487 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5299 */;

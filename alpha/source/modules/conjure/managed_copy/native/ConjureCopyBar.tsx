@@ -1,15 +1,15 @@
-// Module ID: 19691
-// Function ID: 19692
+// Module ID: 19697
+// Function ID: 19698
 // Name: ConjureCopyBar
-// Dependencies: [19, 17, 21, 5299, 575, 12701, 1114, 8170, 10999, 5827, 5841, 8173, 7008, 2]
+// Dependencies: [19, 17, 21, 5299, 575, 12722, 1114, 8170, 11042, 5827, 5841, 8173, 7008, 2]
 // Exports: default
 
-// Module 19691 (ConjureCopyBar)
+// Module 19697 (ConjureCopyBar)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import XSmallIcon from "XSmallIcon" /* 7008 */;
-import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 10999 */;
+import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 11042 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5299 */;
@@ -66,15 +66,15 @@ export default function ConjureCopyBar(arg0) {
       const obj2 = { style: tmp.icon, children: tmp10Result };
       if ("positive" === tone) {
         const obj3 = { size: "md", color: nativeDefault.colors.ICON_FEEDBACK_POSITIVE };
-        const RefreshIcon3 = tmp2(12701).RefreshIcon;
+        const RefreshIcon3 = tmp2(12722).RefreshIcon;
         tmp10Result = tmp10(RefreshIcon3, obj3);
       } else if ("info" === tone) {
         const obj4 = { size: "md", color: nativeDefault.colors.ICON_FEEDBACK_INFO };
-        const RefreshIcon2 = tmp2(12701).RefreshIcon;
+        const RefreshIcon2 = tmp2(12722).RefreshIcon;
         tmp10Result = tmp10(RefreshIcon2, obj4);
       } else {
         const obj5 = { size: "md", color: nativeDefault.colors.ICON_SUBTLE };
-        const RefreshIcon = tmp2(12701).RefreshIcon;
+        const RefreshIcon = tmp2(12722).RefreshIcon;
         tmp10Result = tmp10(RefreshIcon, obj5);
       }
       items1 = [React3(View, obj2), , ];

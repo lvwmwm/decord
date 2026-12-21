@@ -1,10 +1,10 @@
-// Module ID: 16017
-// Function ID: 16018
+// Module ID: 16022
+// Function ID: 16023
 // Name: MentionBadgeKind
 // Dependencies: [2]
 // Exports: combineMentionBadgeKinds
 
-// Module 16017 (MentionBadgeKind)
+// Module 16022 (MentionBadgeKind)
 import size from "module_2" /* 2 */;
 
 function getMentionBadgeKind(arg0) {

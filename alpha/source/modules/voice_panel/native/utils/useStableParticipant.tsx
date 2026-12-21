@@ -1,15 +1,15 @@
-// Module ID: 20350
-// Function ID: 20351
+// Module ID: 20356
+// Function ID: 20357
 // Name: useStableParticipant
-// Dependencies: [5479, 502, 2139, 1391, 5493, 558, 504, 5923, 10016, 11959, 2]
+// Dependencies: [5479, 502, 2139, 1391, 5493, 558, 504, 5923, 10016, 12002, 2]
 // Exports: default, isStableActivityParticipant, isStableParticipantWithUser, isStableStreamParticipant, isStableUserParticipant, stableParticipantHasVideo
 
-// Module 20350 (useStableParticipant)
+// Module 20356 (useStableParticipant)
 import shallowEqualDefault from "shallowEqual" /* 558 */;
 import CallConstants from "CallConstants" /* 5493 */;
 import NicknameUtils from "NicknameUtils" /* 5923 */;
 import useAvatarDecoration from "useAvatarDecoration" /* 10016 */;
-import participantHasVideoDefault from "participantHasVideo" /* 11959 */;
+import participantHasVideoDefault from "participantHasVideo" /* 12002 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5479 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2139 */;
@@ -57,7 +57,7 @@ export default function useStableParticipant(id, arg1, arg2) {
         const user = UserStore.getUser(tmp);
         if (null != user) {
           const id3 = user.id;
-          const obj3 = { type: ParticipantTypes.USER, id, user, selfVideo: false, canRenderVideo: false, userNick: obj5.getName(closure_2, tmp3, user), userAvatarDecoration: obj6.getAvatarDecoration(user, closure_2), streamId: "String", ringing: null, hasVideo: "APPLE_PURCHASES_FETCH_START", isSelf: id3 === id1 };
+          const obj3 = { type: ParticipantTypes.USER, id, user, selfVideo: false, canRenderVideo: false, userNick: obj5.getName(closure_2, tmp3, user), userAvatarDecoration: obj6.getAvatarDecoration(user, closure_2), streamId: "String", ringing: null, hasVideo: "UPLOAD_ATTACHMENT_CLEAR_ALL_FILES", isSelf: id3 === id1 };
           id1 = AuthenticationStore.getId();
           obj5 = NicknameUtils;
           obj6 = useAvatarDecoration;

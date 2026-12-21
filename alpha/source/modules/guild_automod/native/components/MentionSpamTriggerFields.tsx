@@ -1,15 +1,15 @@
-// Module ID: 20794
-// Function ID: 20795
+// Module ID: 20800
+// Function ID: 20801
 // Name: MentionSpamTriggerFields
-// Dependencies: [32, 19, 17, 12860, 21, 5299, 19642, 1114, 7015, 5827, 6924, 7044, 20777, 6923, 2]
+// Dependencies: [32, 19, 17, 12905, 21, 5299, 19648, 1114, 7015, 5827, 6924, 7044, 20783, 6923, 2]
 // Exports: default
 
-// Module 20794 (MentionSpamTriggerFields)
+// Module 20800 (MentionSpamTriggerFields)
 import react_native from "react-native" /* 17 */;
-import AutomodRuleUtils from "AutomodRuleUtils" /* 20777 */;
+import AutomodRuleUtils from "AutomodRuleUtils" /* 20783 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import Constants from "Constants" /* 12860 */;
+import Constants from "Constants" /* 12905 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
@@ -49,7 +49,7 @@ export default function MentionSpamTriggerFields(rule) {
   const triggerMetadata = rule.triggerMetadata;
   ({ mentionTotalLimit, mentionRaidProtectionEnabled } = triggerMetadata);
   const tmp = closure_9();
-  let obj = rule(19642);
+  let obj = rule(19648);
   let hasMentionRaidLimitAccess = obj.useHasMentionRaidLimitAccess(rule.guildId);
   const intl = rule(1114).intl;
   const stringResult = intl.string(rule(1114).t["s/26oQ"]);

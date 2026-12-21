@@ -1,12 +1,12 @@
-// Module ID: 12610
-// Function ID: 12611
+// Module ID: 12653
+// Function ID: 12654
 // Name: openGameOrganizationJoinModal
-// Dependencies: [5, 11852, 12611, 12614, 5875, 12619, 2127, 2]
+// Dependencies: [5, 11895, 12654, 12657, 5875, 12662, 2127, 2]
 // Exports: default
 
-// Module 12610 (openGameOrganizationJoinModal)
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11852 */;
-import checkGameOrganizationJoinEligibilityDefault from "checkGameOrganizationJoinEligibility" /* 12611 */;
+// Module 12653 (openGameOrganizationJoinModal)
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11895 */;
+import checkGameOrganizationJoinEligibilityDefault from "checkGameOrganizationJoinEligibility" /* 12654 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

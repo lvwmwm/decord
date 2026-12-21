@@ -1,10 +1,10 @@
-// Module ID: 17299
-// Function ID: 17300
+// Module ID: 17304
+// Function ID: 17305
 // Name: useScheduleTimeControlsRowProps
 // Dependencies: [21, 5827, 1114, 2870, 2]
 // Exports: default
 
-// Module 17299 (useScheduleTimeControlsRowProps)
+// Module 17304 (useScheduleTimeControlsRowProps)
 import Fragment from "Fragment" /* 21 */;
 import intl4 from "intl" /* 1114 */;
 import _modDef2870 from "module_2870" /* 2870 */;
@@ -21,7 +21,7 @@ export default function useScheduleTimeControlsRowProps(arr) {
   let obj5;
   let tmp10;
   if (0 === arr.length) {
-    const obj2 = { subLabel: null, trailing: "t" };
+    const obj2 = { subLabel: null, trailing: "isArray" };
     ({ variant: "body-xs/medium", color: "text-muted", children: intl.string(_modDef2870.fOBIZH) });
     const Text = Text_Text.Text;
     intl = intl4.intl;

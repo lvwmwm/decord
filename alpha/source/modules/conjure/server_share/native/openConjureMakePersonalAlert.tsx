@@ -1,10 +1,10 @@
-// Module ID: 19674
-// Function ID: 19675
+// Module ID: 19680
+// Function ID: 19681
 // Name: openConjureMakePersonalAlert
-// Dependencies: [5, 19, 21, 19675, 5736, 6018, 5753, 1114, 4434, 5826, 19676, 5827, 5749, 2]
+// Dependencies: [5, 19, 21, 19681, 5736, 6018, 5753, 1114, 4434, 5826, 19682, 5827, 5749, 2]
 // Exports: default
 
-// Module 19674 (openConjureMakePersonalAlert)
+// Module 19680 (openConjureMakePersonalAlert)
 import useAlertStore from "useAlertStore" /* 5749 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -100,7 +100,7 @@ function ConjureMakePersonalAlert(project) {
     return obj(...arguments);
   };
   const tmp = obj;
-  const tmp3 = obj(19675)(project.project);
+  const tmp3 = obj(19681)(project.project);
   _require = tmp3;
   ({ keptChannels, error } = tmp3);
   const tmp4 = closure_4;
@@ -109,7 +109,7 @@ function ConjureMakePersonalAlert(project) {
   const AlertModal = require("AlertModal").AlertModal;
   intl = require("intl").intl;
   Stack = require("Stack/Stack").Stack;
-  items = [closure_4(obj(19676), { rows }), , ];
+  items = [closure_4(obj(19682), { rows }), , ];
   let tmp4Result = null;
   if (null != keptChannels) {
     let obj2 = { variant: "body-sm/normal", color: "text-muted", children: keptChannels };

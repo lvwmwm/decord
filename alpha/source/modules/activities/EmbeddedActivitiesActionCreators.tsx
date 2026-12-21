@@ -1,7 +1,7 @@
 // Module ID: 10047
 // Function ID: 10048
 // Name: EmbeddedActivitiesActionCreators
-// Dependencies: [32, 5, 10048, 2173, 5479, 12353, 502, 5151, 5163, 5231, 1391, 5491, 5150, 2152, 1071, 1367, 5146, 13436, 10907, 9990, 11086, 11084, 14497, 11066, 572, 14498, 7916, 7906, 12571, 7914, 5981, 6243, 2159, 5482, 11074, 13414, 2125, 12801, 11065, 11045, 1259, 11062, 13266, 5970, 14499, 5734, 1114, 11072, 11073, 1267, 5674, 5221, 10012, 5871, 1288, 8062, 5940, 6130, 8091, 8722, 5136, 5135, 2]
+// Dependencies: [32, 5, 10048, 2173, 5479, 12396, 502, 5151, 5163, 5231, 1391, 5491, 5150, 2152, 1071, 1367, 5146, 13481, 10907, 9990, 11129, 11127, 14542, 11109, 572, 14543, 7916, 7906, 12614, 7914, 5981, 6243, 2159, 5482, 11117, 13459, 2125, 12846, 11108, 11088, 1259, 11105, 13311, 5970, 14544, 5734, 1114, 11115, 11116, 1267, 5674, 5221, 10012, 5871, 1288, 8062, 5940, 6130, 8091, 8722, 5136, 5135, 2]
 // Exports: consumeRequestToReactToSeriousThermalState, dismissNewActivityIndicator, disregardSeriousThermalState, maybeDisconnectFromCurrentActivity, refreshProxyTicket, requestRespondToSeriousThermalState, runPrimaryAppCommandOrJoinEmbeddedActivity, sendEmbeddedActivityInvite, sendEmbeddedActivityInviteUser, updateActivityPanelMode, updateActivityPopoutWindowLayout, updateFocusedActivityLayout, uploadImageAttachment, validateTestMode
 
 // Module 10047 (EmbeddedActivitiesActionCreators)
@@ -20,7 +20,7 @@ import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5479 */;
-import PopoutWindowStore from "PopoutWindowStore" /* 12353 */;
+import PopoutWindowStore from "PopoutWindowStore" /* 12396 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import GuildStore from "GuildStore" /* 5163 */;

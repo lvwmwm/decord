@@ -1,10 +1,10 @@
-// Module ID: 15116
-// Function ID: 15117
+// Module ID: 15161
+// Function ID: 15162
 // Name: HeadlessCollectiblesPurchaseFlow
-// Dependencies: [19, 1071, 1082, 21, 8808, 8944, 14164, 1382, 2195, 10653, 10643, 5736, 8805, 15117, 2]
+// Dependencies: [19, 1071, 1082, 21, 8808, 8944, 14209, 1382, 2195, 10653, 10643, 5736, 8805, 15162, 2]
 // Exports: default
 
-// Module 15116 (HeadlessCollectiblesPurchaseFlow)
+// Module 15161 (HeadlessCollectiblesPurchaseFlow)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
@@ -14,7 +14,7 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736
 import openProductDetailsActionSheet from "openProductDetailsActionSheet" /* 8805 */;
 import ACOMExperiments from "ACOMExperiments" /* 8808 */;
 import useProductPurchaseState from "useProductPurchaseState" /* 8944 */;
-import useCollectiblesExternalGatewayFacetDefault from "useCollectiblesExternalGatewayFacet" /* 14164 */;
+import useCollectiblesExternalGatewayFacetDefault from "useCollectiblesExternalGatewayFacet" /* 14209 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

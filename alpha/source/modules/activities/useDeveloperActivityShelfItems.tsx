@@ -1,10 +1,10 @@
-// Module ID: 13331
-// Function ID: 13332
+// Module ID: 13376
+// Function ID: 13377
 // Name: useDeveloperActivityShelfItems
 // Dependencies: [19, 5486, 2152, 504, 2]
 // Exports: useDeveloperActivityShelfItems
 
-// Module 13331 (useDeveloperActivityShelfItems)
+// Module 13376 (useDeveloperActivityShelfItems)
 import Constants from "Constants" /* 2152 */;
 import react from "react" /* 19 */;
 import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5486 */;

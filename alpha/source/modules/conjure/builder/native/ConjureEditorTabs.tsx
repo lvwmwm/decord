@@ -1,14 +1,14 @@
-// Module ID: 19460
-// Function ID: 19461
+// Module ID: 19466
+// Function ID: 19467
 // Name: ConjureEditorTabs
-// Dependencies: [19, 17, 21, 5299, 575, 19377, 1114, 4434, 19461, 14987, 5827, 2]
+// Dependencies: [19, 17, 21, 5299, 575, 19382, 1114, 4434, 19467, 15032, 5827, 2]
 // Exports: default
 
-// Module 19460 (ConjureEditorTabs)
+// Module 19466 (ConjureEditorTabs)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import _modDef4434 from "module_4434" /* 4434 */;
-import conjurePreviewTargets from "conjurePreviewTargets" /* 19377 */;
+import conjurePreviewTargets from "conjurePreviewTargets" /* 19382 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

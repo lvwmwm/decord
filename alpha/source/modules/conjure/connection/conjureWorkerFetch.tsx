@@ -1,10 +1,10 @@
-// Module ID: 11008
-// Function ID: 11009
+// Module ID: 11051
+// Function ID: 11052
 // Name: conjureWorkerFetch
-// Dependencies: [5, 11009, 2]
+// Dependencies: [5, 11052, 2]
 // Exports: fetchConjureWorker
 
-// Module 11008 (conjureWorkerFetch)
+// Module 11051 (conjureWorkerFetch)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

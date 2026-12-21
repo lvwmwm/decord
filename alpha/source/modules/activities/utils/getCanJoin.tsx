@@ -1,18 +1,18 @@
-// Module ID: 12557
-// Function ID: 12558
+// Module ID: 12600
+// Function ID: 12601
 // Name: getCanJoin
-// Dependencies: [1071, 12558, 12560, 12561, 12562, 12563, 12564, 12565, 9452, 1382, 2]
+// Dependencies: [1071, 12601, 12603, 12604, 12605, 12606, 12607, 12608, 9452, 1382, 2]
 // Exports: getCanJoin, getCanSync
 
-// Module 12557 (getCanJoin)
+// Module 12600 (getCanJoin)
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import isInviteActiveDefault from "isInviteActive" /* 12558 */;
-import _slicedToArray from "_slicedToArray" /* 12560 */;
-import hasPartySize from "hasPartySize" /* 12561 */;
-import isPartyFull from "isPartyFull" /* 12562 */;
-import getIsInParty from "getIsInParty" /* 12563 */;
-import getIsAskToJoin from "getIsAskToJoin" /* 12564 */;
-import getRemoteJoinableActivityPlatform from "getRemoteJoinableActivityPlatform" /* 12565 */;
+import isInviteActiveDefault from "isInviteActive" /* 12601 */;
+import _slicedToArray from "_slicedToArray" /* 12603 */;
+import hasPartySize from "hasPartySize" /* 12604 */;
+import isPartyFull from "isPartyFull" /* 12605 */;
+import getIsInParty from "getIsInParty" /* 12606 */;
+import getIsAskToJoin from "getIsAskToJoin" /* 12607 */;
+import getRemoteJoinableActivityPlatform from "getRemoteJoinableActivityPlatform" /* 12608 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -95,7 +95,7 @@ export function getCanSync(activity, tmp7Result, arg2, id) {
         let isPlatformEmbedded = PlatformUtils.isPlatformEmbedded;
         const tmp9 = require;
         if (isPlatformEmbedded) {
-          const tmp9Result = tmp9(12563);
+          const tmp9Result = tmp9(12606);
           isPlatformEmbedded = !tmp9Result.getIsInParty(tmp7Result, activity);
         }
         tmp8 = isPlatformEmbedded;

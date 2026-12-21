@@ -1,9 +1,9 @@
-// Module ID: 14523
-// Function ID: 14524
+// Module ID: 14568
+// Function ID: 14569
 // Name: VideoRendererNativeComponent
 // Dependencies: [17, 106, 65, 2]
 
-// Module 14523 (VideoRendererNativeComponent)
+// Module 14568 (VideoRendererNativeComponent)
 import react_native from "react-native" /* 17 */;
 import DynamicallyInjectedByGestureHandler from "DynamicallyInjectedByGestureHandler" /* 106 */;
 import module_65 from "module_65" /* 65 */;

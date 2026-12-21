@@ -1,9 +1,9 @@
-// Module ID: 13765
-// Function ID: 13766
+// Module ID: 13810
+// Function ID: 13811
 // Name: GuildPowerupMocks
 // Dependencies: [8598, 2]
 
-// Module 13765 (GuildPowerupMocks)
+// Module 13810 (GuildPowerupMocks)
 import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8598 */;
 import size from "module_2" /* 2 */;
 

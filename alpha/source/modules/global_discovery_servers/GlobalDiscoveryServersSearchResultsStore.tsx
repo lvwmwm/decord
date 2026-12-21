@@ -1,9 +1,9 @@
-// Module ID: 15994
-// Function ID: 15995
+// Module ID: 15999
+// Function ID: 16000
 // Name: GlobalDiscoveryServersSearchResultsStore
 // Dependencies: [9330, 5980, 504, 572, 2]
 
-// Module 15994 (GlobalDiscoveryServersSearchResultsStore)
+// Module 15999 (GlobalDiscoveryServersSearchResultsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5980 */;

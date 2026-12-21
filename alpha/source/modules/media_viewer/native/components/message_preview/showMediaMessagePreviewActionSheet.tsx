@@ -1,10 +1,10 @@
-// Module ID: 15027
-// Function ID: 15028
+// Module ID: 15072
+// Function ID: 15073
 // Name: showMediaMessagePreviewActionSheet
-// Dependencies: [5151, 1391, 5736, 15028, 2127, 2]
+// Dependencies: [5151, 1391, 5736, 15073, 2127, 2]
 // Exports: default
 
-// Module 15027 (showMediaMessagePreviewActionSheet)
+// Module 15072 (showMediaMessagePreviewActionSheet)
 import asyncRequire from "asyncRequire" /* 2127 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
@@ -23,7 +23,7 @@ export default function showMediaMessagePreviewActionSheet(message) {
       if (null != user) {
         const obj2 = { channel, message, user, closeMediaModal };
         const obj = ActionSheetActionCreatorsDefault;
-        obj.openLazy(asyncRequire(15028, dependencyMap.paths), "MediaMessagePreviewActionSheet", obj2);
+        obj.openLazy(asyncRequire(15073, dependencyMap.paths), "MediaMessagePreviewActionSheet", obj2);
       }
     }
   }

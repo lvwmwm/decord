@@ -1,12 +1,12 @@
-// Module ID: 18334
-// Function ID: 18335
+// Module ID: 18339
+// Function ID: 18340
 // Name: DesignSystemPileSetting
-// Dependencies: [8558, 1071, 12148, 18335, 2]
+// Dependencies: [8558, 1071, 12191, 18340, 2]
 
-// Module 18334 (DesignSystemPileSetting)
+// Module 18339 (DesignSystemPileSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 8558 */;
-import SettingBuilders from "SettingBuilders" /* 12148 */;
+import SettingBuilders from "SettingBuilders" /* 12191 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,10 +1,10 @@
-// Module ID: 16773
-// Function ID: 16774
+// Module ID: 16778
+// Function ID: 16779
 // Name: StoreListingRecord
-// Dependencies: [1411, 1410, 16774, 2]
+// Dependencies: [1411, 1410, 16779, 2]
 
-// Module 16773 (StoreListingRecord)
-import GameStoreAsset from "GameStoreAsset" /* 16774 */;
+// Module 16778 (StoreListingRecord)
+import GameStoreAsset from "GameStoreAsset" /* 16779 */;
 import Record from "Record" /* 1411 */;
 import UserRecord from "UserRecord" /* 1410 */;
 import size from "module_2" /* 2 */;

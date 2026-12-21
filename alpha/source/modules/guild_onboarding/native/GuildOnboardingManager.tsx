@@ -1,9 +1,9 @@
-// Module ID: 20624
-// Function ID: 20625
+// Module ID: 20630
+// Function ID: 20631
 // Name: GuildOnboardingManager
 // Dependencies: [5212, 5163, 5669, 1071, 5218, 7687, 7532, 1409, 2]
 
-// Module 20624 (GuildOnboardingManager)
+// Module 20630 (GuildOnboardingManager)
 import Constants from "Constants" /* 1071 */;
 import FlagUtils from "FlagUtils" /* 1409 */;
 import GuildMemberConstants from "GuildMemberConstants" /* 5218 */;

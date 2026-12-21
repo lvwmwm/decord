@@ -1,10 +1,10 @@
-// Module ID: 13683
-// Function ID: 13684
+// Module ID: 13728
+// Function ID: 13729
 // Name: react
 // Dependencies: [19, 2]
 // Exports: getChildMapping, mergeChildMappings
 
-// Module 13683 (react)
+// Module 13728 (react)
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,17 +1,17 @@
-// Module ID: 14472
-// Function ID: 14473
+// Module ID: 14517
+// Function ID: 14518
 // Name: GiftCodeRow
-// Dependencies: [19, 17, 1071, 21, 5299, 575, 5332, 12114, 6055, 9090, 7057, 5827, 5841, 1114, 14473, 2177, 1189, 2]
+// Dependencies: [19, 17, 1071, 21, 5299, 575, 5332, 12157, 6055, 9090, 7057, 5827, 5841, 1114, 14518, 2177, 1189, 2]
 
-// Module 14472 (GiftCodeRow)
+// Module 14517 (GiftCodeRow)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 1189 */;
 import native2 from "native" /* 5332 */;
 import GiftCodeUtils from "GiftCodeUtils" /* 6055 */;
 import showShareActionSheet2 from "showShareActionSheet" /* 9090 */;
-import GiftCodeActionCreatorsDefault from "GiftCodeActionCreators" /* 12114 */;
-import copyGiftCodeDefault from "copyGiftCode" /* 14473 */;
+import GiftCodeActionCreatorsDefault from "GiftCodeActionCreators" /* 12157 */;
+import copyGiftCodeDefault from "copyGiftCode" /* 14518 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

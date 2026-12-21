@@ -1,10 +1,10 @@
-// Module ID: 10971
-// Function ID: 10972
+// Module ID: 11014
+// Function ID: 11015
 // Name: useConjurePublishProgressLabel
-// Dependencies: [32, 19, 7897, 4434, 504, 1114, 10972, 2]
+// Dependencies: [32, 19, 7897, 4434, 504, 1114, 11015, 2]
 // Exports: default
 
-// Module 10971 (useConjurePublishProgressLabel)
+// Module 11014 (useConjurePublishProgressLabel)
 import _modDef4434 from "module_4434" /* 4434 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -52,7 +52,7 @@ export default function useConjurePublishProgressLabel(arg0) {
     const obj2 = { action: intl2.string(obj[stateFromStores.stage]), detail: tmpResult.formatElapsed(first - stateFromStores.stageStartedAt) };
     const prop = stateFromStores(4434)["ndkR+x"];
     intl2 = tmp(1114).intl;
-    tmpResult = tmp(10972);
+    tmpResult = tmp(11015);
     formatToPlainStringResult = formatToPlainString(prop, obj2);
   }
   return formatToPlainStringResult;

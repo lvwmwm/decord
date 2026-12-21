@@ -1,10 +1,10 @@
-// Module ID: 15170
-// Function ID: 15171
+// Module ID: 15215
+// Function ID: 15216
 // Name: GuildScheduledEventEmbed
-// Dependencies: [5, 32, 17, 5938, 5169, 5151, 5163, 5241, 1391, 13262, 5156, 5939, 6791, 8518, 8520, 9342, 9226, 9223, 9352, 1114, 8523, 10834, 8492, 575, 15171, 9237, 5924, 9338, 9351, 15172, 9235, 5172, 9238, 9239, 2]
+// Dependencies: [5, 32, 17, 5938, 5169, 5151, 5163, 5241, 1391, 13307, 5156, 5939, 6791, 8518, 8520, 9342, 9226, 9223, 9352, 1114, 8523, 10834, 8492, 575, 15216, 9237, 5924, 9338, 9351, 15217, 9235, 5172, 9238, 9239, 2]
 // Exports: createGuildScheduledEventInviteEmbed, createGuildScheduledEventLinkEmbed
 
-// Module 15170 (GuildScheduledEventEmbed)
+// Module 15215 (GuildScheduledEventEmbed)
 import react_native from "react-native" /* 17 */;
 import intl5 from "intl" /* 1114 */;
 import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5156 */;
@@ -23,8 +23,8 @@ import GuildEventUtils from "GuildEventUtils" /* 9338 */;
 import useCanInviteForGuildEvent from "useCanInviteForGuildEvent" /* 9342 */;
 import GuildScheduledEventManagerDefault from "GuildScheduledEventManager" /* 9351 */;
 import GuildScheduledEventHeaderUtils from "GuildScheduledEventHeaderUtils" /* 9352 */;
-import CodedLinksConstants from "CodedLinksConstants" /* 13262 */;
-import AssetRegistryDefault from "AssetRegistry" /* 15172 */;
+import CodedLinksConstants from "CodedLinksConstants" /* 13307 */;
+import AssetRegistryDefault from "AssetRegistry" /* 15217 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import GuildScheduledEventStore_mod from "GuildScheduledEventStore" /* 5938 */;
@@ -135,7 +135,7 @@ function createGuildScheduledEventEmbed(type) {
     } else if (result1) {
       acceptLabelActiveBackgroundColor = colors.backgroundColor;
       const tmp7Result14 = renderer_EmbedUtils;
-      assetUriForEmbed3 = tmp7Result14.getAssetUriForEmbed(tmp(15171));
+      assetUriForEmbed3 = tmp7Result14.getAssetUriForEmbed(tmp(15216));
       acceptLabelGreenColor = colors.acceptLabelDisabledTextColor;
       tmp22 = assetUriForEmbed2;
       stringResult2 = stringResult;

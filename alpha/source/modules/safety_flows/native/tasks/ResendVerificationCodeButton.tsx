@@ -1,10 +1,10 @@
-// Module ID: 21303
-// Function ID: 21304
+// Module ID: 21309
+// Function ID: 21310
 // Name: ResendVerificationCodeButton
-// Dependencies: [5, 32, 19, 17, 21, 21294, 6017, 6018, 1114, 3298, 5827, 2]
+// Dependencies: [5, 32, 19, 17, 21, 21300, 6017, 6018, 1114, 3298, 5827, 2]
 // Exports: default
 
-// Module 21303 (ResendVerificationCodeButton)
+// Module 21309 (ResendVerificationCodeButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;

@@ -1,14 +1,14 @@
-// Module ID: 12330
-// Function ID: 12331
+// Module ID: 12373
+// Function ID: 12374
 // Name: ThumbsUpIcon
-// Dependencies: [19, 21, 575, 6022, 12331, 2]
+// Dependencies: [19, 21, 575, 6022, 12374, 2]
 // Exports: ThumbsUpIcon
 
-// Module 12330 (ThumbsUpIcon)
+// Module 12373 (ThumbsUpIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6022 */;
-import AssetRegistry from "AssetRegistry" /* 12331 */;
+import AssetRegistry from "AssetRegistry" /* 12374 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

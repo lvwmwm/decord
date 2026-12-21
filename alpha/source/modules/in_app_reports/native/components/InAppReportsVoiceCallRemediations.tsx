@@ -1,11 +1,11 @@
-// Module ID: 15355
-// Function ID: 15356
+// Module ID: 15360
+// Function ID: 15361
 // Name: InAppReportsVoiceCallRemediations
-// Dependencies: [19, 5163, 21, 504, 15356, 15357, 15358, 2]
+// Dependencies: [19, 5163, 21, 504, 15361, 15362, 15363, 2]
 // Exports: default
 
-// Module 15355 (InAppReportsVoiceCallRemediations)
-import InAppReportsRemediationsElementDefault from "InAppReportsRemediationsElement" /* 15356 */;
+// Module 15360 (InAppReportsVoiceCallRemediations)
+import InAppReportsRemediationsElementDefault from "InAppReportsRemediationsElement" /* 15361 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5163 */;
 import Fragment from "Fragment" /* 21 */;
@@ -34,7 +34,7 @@ export default function VoiceCallRemediations(channel) {
     const tmp6 = InAppReportsRemediationsElementDefault;
     if (leaveCall) {
       const obj2 = { channel, reportId };
-      leaveCall = closure_4(tmp5(15357), obj2);
+      leaveCall = closure_4(tmp5(15362), obj2);
     }
     const items1 = [leaveCall, ];
     if (leaveGuild) {
@@ -42,7 +42,7 @@ export default function VoiceCallRemediations(channel) {
     }
     if (leaveGuild) {
       const obj3 = { guild: stateFromStores, reportId, addCallback: runImmediately };
-      leaveGuild = closure_4(tmp5(15358), obj3);
+      leaveGuild = closure_4(tmp5(15363), obj3);
     }
     const obj4 = { children: items1 };
     items1[1] = leaveGuild;

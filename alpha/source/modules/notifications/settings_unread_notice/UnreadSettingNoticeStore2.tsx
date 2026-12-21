@@ -1,9 +1,9 @@
-// Module ID: 12061
-// Function ID: 12062
+// Module ID: 12104
+// Function ID: 12105
 // Name: UnreadSettingNoticeStore2
-// Dependencies: [502, 5151, 5163, 5203, 6167, 1071, 6168, 1081, 1088, 11, 1409, 504, 12062, 572, 2]
+// Dependencies: [502, 5151, 5163, 5203, 6167, 1071, 6168, 1081, 1088, 11, 1409, 504, 12105, 572, 2]
 
-// Module 12061 (UnreadSettingNoticeStore2)
+// Module 12104 (UnreadSettingNoticeStore2)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -12,7 +12,7 @@ import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import FlagUtils from "FlagUtils" /* 1409 */;
 import ReadStateConstants from "ReadStateConstants" /* 6168 */;
-import notficationSettingsChannelFlagUtils from "notficationSettingsChannelFlagUtils" /* 12062 */;
+import notficationSettingsChannelFlagUtils from "notficationSettingsChannelFlagUtils" /* 12105 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import GuildStore from "GuildStore" /* 5163 */;
@@ -22,7 +22,7 @@ import size from "module_2" /* 2 */;
 
 let guild;
 
-const f104023 = () => {
+const f104516 = () => {
   let flag = false;
   if (null != closure_16) {
     flag = false;
@@ -57,7 +57,7 @@ function startInterval() {
   }
   if (UserGuildSettingsStore.useNewNotifications) {
     const _setInterval = setInterval;
-    interval = setInterval(f104023, 15 * DurationsDefault.Millis.SECOND);
+    interval = setInterval(f104516, 15 * DurationsDefault.Millis.SECOND);
   }
   return false;
 }
@@ -276,7 +276,7 @@ const obj5 = {
     }
     if (UserGuildSettingsStore.useNewNotifications) {
       const _setInterval = setInterval;
-      interval = setInterval(f104023, 15 * DurationsDefault.Millis.SECOND);
+      interval = setInterval(f104516, 15 * DurationsDefault.Millis.SECOND);
     }
     let closure_0 = Date.now() - WEEK;
     const arr = SnowflakeUtilsDefault;

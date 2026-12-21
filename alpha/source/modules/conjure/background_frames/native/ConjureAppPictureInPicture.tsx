@@ -1,9 +1,9 @@
-// Module ID: 20276
-// Function ID: 20277
+// Module ID: 20282
+// Function ID: 20283
 // Name: ConjureAppPictureInPicture
-// Dependencies: [19, 17, 5480, 5163, 1071, 20131, 5481, 11955, 21, 5256, 575, 5299, 20275, 7865, 504, 6775, 5827, 9319, 1661, 5853, 6763, 7091, 14950, 14109, 1114, 12102, 7740, 14143, 20277, 16806, 16801, 14112, 1714, 5738, 5838, 4434, 5332, 12677, 12681, 2]
+// Dependencies: [19, 17, 5480, 5163, 1071, 20137, 5481, 11998, 21, 5256, 575, 5299, 20281, 7865, 504, 6775, 5827, 9319, 1661, 5853, 6763, 7091, 14995, 14154, 1114, 12145, 7740, 14188, 20283, 16811, 16806, 14157, 1714, 5738, 5838, 4434, 5332, 12724, 12728, 2]
 
-// Module 20276 (ConjureAppPictureInPicture)
+// Module 20282 (ConjureAppPictureInPicture)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -11,13 +11,13 @@ import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7091 */;
 import getGuildIdForEmbeddedSurfaceDefault from "getGuildIdForEmbeddedSurface" /* 7865 */;
-import MorphablePanelConstants from "MorphablePanelConstants" /* 11955 */;
-import XSmallBoldIcon2 from "XSmallBoldIcon" /* 12102 */;
-import conjureFrameSound from "conjureFrameSound" /* 14950 */;
-import conjureBackgroundFrames from "conjureBackgroundFrames" /* 16801 */;
-import ActivityPanelNativeConstants from "ActivityPanelNativeConstants" /* 20131 */;
-import conjureAppPictureInPictureLayout from "conjureAppPictureInPictureLayout" /* 20275 */;
-import conjureAppPictureInPictureActions2 from "conjureAppPictureInPictureActions" /* 20277 */;
+import MorphablePanelConstants from "MorphablePanelConstants" /* 11998 */;
+import XSmallBoldIcon2 from "XSmallBoldIcon" /* 12145 */;
+import conjureFrameSound from "conjureFrameSound" /* 14995 */;
+import conjureBackgroundFrames from "conjureBackgroundFrames" /* 16806 */;
+import ActivityPanelNativeConstants from "ActivityPanelNativeConstants" /* 20137 */;
+import conjureAppPictureInPictureLayout from "conjureAppPictureInPictureLayout" /* 20281 */;
+import conjureAppPictureInPictureActions2 from "conjureAppPictureInPictureActions" /* 20283 */;
 import react from "react" /* 19 */;
 import FramesStore from "FramesStore" /* 5480 */;
 import GuildStore from "GuildStore" /* 5163 */;
@@ -49,7 +49,7 @@ let tmp2;
 let unpackModuleId;
 const _mod1714 = tmp(1714);
 const GuildIconDefault = tmp2(6775);
-const getConjureAppSoundButton = tmp2(14109);
+const getConjureAppSoundButton = tmp2(14154);
 function StaticCard(arg0) {
   let appName;
   let closure_0;

@@ -1,10 +1,10 @@
-// Module ID: 16087
-// Function ID: 16088
+// Module ID: 16092
+// Function ID: 16093
 // Name: UserProfileOverflowMenu
-// Dependencies: [32, 19, 17, 5479, 11855, 5151, 5241, 5203, 7786, 1071, 5493, 11852, 21, 504, 12470, 16088, 13231, 12471, 12473, 12478, 16094, 16095, 8977, 7734, 7761, 8882, 16076, 14218, 16096, 16097, 16098, 8101, 5879, 16104, 1114, 5736, 16105, 8091, 5875, 16109, 2127, 16110, 2706, 12507, 8093, 5127, 7768, 5499, 6017, 2159, 5482, 11041, 13425, 16112, 1661, 10131, 16102, 8173, 7987, 575, 16113, 2]
+// Dependencies: [32, 19, 17, 5479, 11898, 5151, 5241, 5203, 7786, 1071, 5493, 11895, 21, 504, 12513, 16093, 13276, 12514, 12516, 12521, 16099, 16100, 8977, 7734, 7761, 8882, 16081, 14263, 16101, 16102, 16103, 8101, 5879, 16109, 1114, 5736, 16110, 8091, 5875, 16114, 2127, 16115, 2706, 12550, 8093, 5127, 7768, 5499, 6017, 2159, 5482, 11084, 13470, 16117, 1661, 10131, 16107, 8173, 7987, 575, 16118, 2]
 // Exports: default
 
-// Module 16087 (UserProfileOverflowMenu)
+// Module 16092 (UserProfileOverflowMenu)
 import react_native from "react-native" /* 17 */;
 import asyncRequire from "asyncRequire" /* 2127 */;
 import CallConstants from "CallConstants" /* 5493 */;
@@ -17,19 +17,19 @@ import ClipboardUtils from "ClipboardUtils" /* 7768 */;
 import Constants2 from "Constants" /* 7786 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8091 */;
 import CallActionCreatorsDefault from "CallActionCreators" /* 8093 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11852 */;
-import isGameOrganizationInviteRecipientDefault from "isGameOrganizationInviteRecipient" /* 12470 */;
-import openGameOrganizationInvitePickerDefault from "openGameOrganizationInvitePicker" /* 12507 */;
-import getApplicationInstallURL2 from "getApplicationInstallURL" /* 13425 */;
-import GuildInviteUtils from "GuildInviteUtils" /* 16088 */;
-import openShopThisLookActionSheet from "openShopThisLookActionSheet" /* 16098 */;
-import ShopThisLookAnalyticsUtils from "ShopThisLookAnalyticsUtils" /* 16102 */;
-import openShareUserProfileModal from "openShareUserProfileModal" /* 16105 */;
-import openUserContextMenuCommandsDefault from "openUserContextMenuCommands" /* 16112 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11895 */;
+import isGameOrganizationInviteRecipientDefault from "isGameOrganizationInviteRecipient" /* 12513 */;
+import openGameOrganizationInvitePickerDefault from "openGameOrganizationInvitePicker" /* 12550 */;
+import getApplicationInstallURL2 from "getApplicationInstallURL" /* 13470 */;
+import GuildInviteUtils from "GuildInviteUtils" /* 16093 */;
+import openShopThisLookActionSheet from "openShopThisLookActionSheet" /* 16103 */;
+import ShopThisLookAnalyticsUtils from "ShopThisLookAnalyticsUtils" /* 16107 */;
+import openShareUserProfileModal from "openShareUserProfileModal" /* 16110 */;
+import openUserContextMenuCommandsDefault from "openUserContextMenuCommands" /* 16117 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5479 */;
-import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 11855 */;
+import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 11898 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import RelationshipStore from "RelationshipStore" /* 5241 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
@@ -344,7 +344,7 @@ export default function UserProfileOverflowMenu(user) {
               trackUserProfileAction(obj);
               const obj2 = ModalActionCreatorsDefault;
               const obj3 = { userId: id2, showUserProfile: callback1 };
-              obj2.pushLazy(asyncRequire(16109, dependencyMap.paths), obj3);
+              obj2.pushLazy(asyncRequire(16114, dependencyMap.paths), obj3);
               const obj4 = ActionSheetActionCreatorsDefault;
               obj4.hideActionSheet();
             }

@@ -1,9 +1,9 @@
-// Module ID: 14624
-// Function ID: 14625
+// Module ID: 14669
+// Function ID: 14670
 // Name: FocusedControls
-// Dependencies: [19, 17, 1071, 21, 5299, 1189, 1661, 11912, 5853, 7692, 1502, 8176, 14625, 14629, 10010, 5810, 7734, 7761, 13350, 14633, 1259, 2]
+// Dependencies: [19, 17, 1071, 21, 5299, 1189, 1661, 11955, 5853, 7692, 1502, 8176, 14670, 14674, 10010, 5810, 7734, 7761, 13395, 14678, 1259, 2]
 
-// Module 14624 (FocusedControls)
+// Module 14669 (FocusedControls)
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 1189 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -13,9 +13,9 @@ import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5810 */;
 import timing_timing from "timing/timing" /* 5853 */;
 import inlineStyles from "inlineStyles" /* 8176 */;
 import RevealProvider from "RevealProvider" /* 10010 */;
-import useIsInvitedToSpeakDefault from "useIsInvitedToSpeak" /* 11912 */;
-import useGlobalStatusIndicatorState from "useGlobalStatusIndicatorState" /* 14625 */;
-import GlobalStatusIndicator from "GlobalStatusIndicator" /* 14629 */;
+import useIsInvitedToSpeakDefault from "useIsInvitedToSpeak" /* 11955 */;
+import useGlobalStatusIndicatorState from "useGlobalStatusIndicatorState" /* 14670 */;
+import GlobalStatusIndicator from "GlobalStatusIndicator" /* 14674 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -174,7 +174,7 @@ const memoResult = react.memo(function FocusedControlsRevamped(disableGradient) 
   const globalStatusIndicatorState = obj.useGlobalStatusIndicatorState();
   const obj2 = GlobalStatusIndicator;
   const globalStatusIndicatorHeightSharedValue = obj2.useGlobalStatusIndicatorHeightSharedValue(globalStatusIndicatorState);
-  const tmp6 = analyticsLocations(11912)();
+  const tmp6 = analyticsLocations(11955)();
   let reveal = react.useContext(RevealProvider.RevealContext).reveal;
   const obj3 = useIsScreenReaderEnabled;
   const isScreenReaderEnabled = obj3.useIsScreenReaderEnabled();
@@ -246,7 +246,7 @@ const memoResult = react.memo(function FocusedControlsRevamped(disableGradient) 
   const animatedStyle = useAnimatedStyle(FocusedControlsTsx5);
   const tmp5Result = analyticsLocations(7734);
   analyticsLocations = tmp5Result(tmp5(7761).FOCUSED_VOICE_CONTROLS).analyticsLocations;
-  dependencyMap = tmp5(13350)();
+  dependencyMap = tmp5(13395)();
   const View = tmp5(1661).View;
   const tmp23 = closure_8;
   if (containerStyle == null) {
@@ -294,7 +294,7 @@ const memoResult = react.memo(function FocusedControlsRevamped(disableGradient) 
         reveal,
         children
       };
-      tmp28Result = tmp28(tmp5(14633), obj5);
+      tmp28Result = tmp28(tmp5(14678), obj5);
     }
   }
   items7[2] = tmp28Result;

@@ -1,13 +1,13 @@
-// Module ID: 17967
-// Function ID: 17968
+// Module ID: 17972
+// Function ID: 17973
 // Name: ChatEmojiEmoticonsSetting
-// Dependencies: [8558, 12148, 1114, 5127, 2]
+// Dependencies: [8558, 12191, 1114, 5127, 2]
 
-// Module 17967 (ChatEmojiEmoticonsSetting)
+// Module 17972 (ChatEmojiEmoticonsSetting)
 import intl2 from "intl" /* 1114 */;
 import UserSettings from "UserSettings" /* 5127 */;
 import SettingsConstants from "SettingsConstants" /* 8558 */;
-import SettingBuilders from "SettingBuilders" /* 12148 */;
+import SettingBuilders from "SettingBuilders" /* 12191 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

@@ -1,10 +1,10 @@
-// Module ID: 11060
-// Function ID: 11061
+// Module ID: 11103
+// Function ID: 11104
 // Name: handleJoinEmbeddedActivity
-// Dependencies: [5, 2173, 5151, 5203, 1391, 5150, 2152, 11061, 5221, 10001, 11062, 11065, 11072, 11073, 11074, 11075, 10047, 2]
+// Dependencies: [5, 2173, 5151, 5203, 1391, 5150, 2152, 11104, 5221, 10001, 11105, 11108, 11115, 11116, 11117, 11118, 10047, 2]
 // Exports: default
 
-// Module 11060 (handleJoinEmbeddedActivity)
+// Module 11103 (handleJoinEmbeddedActivity)
 import Constants from "Constants" /* 2152 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;

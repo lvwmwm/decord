@@ -1,10 +1,10 @@
-// Module ID: 19476
-// Function ID: 19477
+// Module ID: 19482
+// Function ID: 19483
 // Name: ConjureStatusLabels
 // Dependencies: [4434, 1114, 7939, 2]
 // Exports: connectionLabel, isPublishLineSwitch, isRecallingLine, recallingLine, retrySecondsLeft, retrySpokenLine, runesUsedLabels, thinkingLine
 
-// Module 19476 (ConjureStatusLabels)
+// Module 19482 (ConjureStatusLabels)
 import intl9 from "intl" /* 1114 */;
 import _modDef4434 from "module_4434" /* 4434 */;
 import ConjureUsageTypes from "ConjureUsageTypes" /* 7939 */;

@@ -23,12 +23,12 @@ let ChannelTypes;
 let c3;
 let c9;
 let closure_4;
-const f94764 = (guildId) => {
+const f94791 = (guildId) => {
   const obj = ConjureGuildExperiment;
   const obj2 = { guildId: guildId.id, location: _location };
   return obj.isConjureGuildEnabled(obj2);
 };
-const f94765 = (id, id2) => {
+const f94792 = (id, id2) => {
   let num = -1;
   if (id.id >= id2.id) {
     let num2 = 0;
@@ -161,8 +161,8 @@ export function isConjureGuildEligible(guildId, location) {
 }
 export function eligibleConjureGuilds(arr, arg1) {
   let closure_0 = arg1;
-  const found = arr.filter(f94764);
-  return found.sort(f94765);
+  const found = arr.filter(f94791);
+  return found.sort(f94792);
 }
 export function hasEligibleConjureGuild(guildsArray, useIsOwnedConjureApplication) {
   const _location = useIsOwnedConjureApplication;
@@ -190,9 +190,9 @@ export function resolveConjureWorkspaceGuildId(ConjureChatStore) {
   }
   const guildsArray = GuildStore.getGuildsArray();
   _require = ConjureChatStore;
-  const found = guildsArray.filter(f94764);
+  const found = guildsArray.filter(f94791);
   id = undefined;
-  const first = found.sort(f94765)[0];
+  const first = found.sort(f94792)[0];
   if (first != null) {
     id = first.id;
   }

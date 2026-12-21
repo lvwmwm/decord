@@ -1,10 +1,10 @@
-// Module ID: 18339
-// Function ID: 18340
+// Module ID: 18344
+// Function ID: 18345
 // Name: UserSettingsDesignSystemBadge
-// Dependencies: [32, 19, 17, 21, 5299, 575, 6887, 8947, 14238, 14240, 14242, 14244, 9968, 5826, 5827, 6940, 7013, 7016, 7037, 7779, 6926, 1189, 2]
+// Dependencies: [32, 19, 17, 21, 5299, 575, 6887, 8947, 14283, 14285, 14287, 14289, 9968, 5826, 5827, 6940, 7013, 7016, 7037, 7779, 6926, 1189, 2]
 // Exports: default
 
-// Module 18339 (UserSettingsDesignSystemBadge)
+// Module 18344 (UserSettingsDesignSystemBadge)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import Stack_Stack from "Stack/Stack" /* 5826 */;
@@ -13,7 +13,7 @@ import Card_Card from "Card/Card" /* 6926 */;
 import Badge_Badge from "Badge/Badge" /* 6940 */;
 import TableSwitchRow from "TableSwitchRow" /* 7779 */;
 import StarIcon3 from "StarIcon" /* 9968 */;
-import ExperimentalEpicIcon from "ExperimentalEpicIcon" /* 14242 */;
+import ExperimentalEpicIcon from "ExperimentalEpicIcon" /* 14287 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -75,13 +75,13 @@ function Playground() {
     } else if ("inverted" === first) {
       StarIcon = tmp14(8947).TagIcon;
     } else if ("rarity-common" === first) {
-      StarIcon = tmp14(14238).ExperimentalCommonIcon;
+      StarIcon = tmp14(14283).ExperimentalCommonIcon;
     } else if ("rarity-rare" === first) {
-      StarIcon = tmp14(14240).ExperimentalRareIcon;
+      StarIcon = tmp14(14285).ExperimentalRareIcon;
     } else if ("rarity-epic" === first) {
-      StarIcon = tmp14(14242).ExperimentalEpicIcon;
+      StarIcon = tmp14(14287).ExperimentalEpicIcon;
     } else if ("rarity-mythic" === first) {
-      StarIcon = tmp14(14244).ExperimentalMythicIcon;
+      StarIcon = tmp14(14289).ExperimentalMythicIcon;
     } else {
       StarIcon = tmp14(9968).StarIcon;
     }
@@ -158,13 +158,13 @@ function VariantMatrix() {
       } else if ("inverted" === variant) {
         StarIcon = tmp2(8947).TagIcon;
       } else if ("rarity-common" === variant) {
-        StarIcon = tmp2(14238).ExperimentalCommonIcon;
+        StarIcon = tmp2(14283).ExperimentalCommonIcon;
       } else if ("rarity-rare" === variant) {
-        StarIcon = tmp2(14240).ExperimentalRareIcon;
+        StarIcon = tmp2(14285).ExperimentalRareIcon;
       } else if ("rarity-epic" === variant) {
-        StarIcon = tmp2(14242).ExperimentalEpicIcon;
+        StarIcon = tmp2(14287).ExperimentalEpicIcon;
       } else if ("rarity-mythic" === variant) {
-        StarIcon = tmp2(14244).ExperimentalMythicIcon;
+        StarIcon = tmp2(14289).ExperimentalMythicIcon;
       } else {
         StarIcon = tmp2(9968).StarIcon;
       }
@@ -176,13 +176,13 @@ function VariantMatrix() {
       } else if ("inverted" === variant) {
         StarIcon2 = tmp2(8947).TagIcon;
       } else if ("rarity-common" === variant) {
-        StarIcon2 = tmp2(14238).ExperimentalCommonIcon;
+        StarIcon2 = tmp2(14283).ExperimentalCommonIcon;
       } else if ("rarity-rare" === variant) {
-        StarIcon2 = tmp2(14240).ExperimentalRareIcon;
+        StarIcon2 = tmp2(14285).ExperimentalRareIcon;
       } else if ("rarity-epic" === variant) {
-        StarIcon2 = tmp2(14242).ExperimentalEpicIcon;
+        StarIcon2 = tmp2(14287).ExperimentalEpicIcon;
       } else if ("rarity-mythic" === variant) {
-        StarIcon2 = tmp2(14244).ExperimentalMythicIcon;
+        StarIcon2 = tmp2(14289).ExperimentalMythicIcon;
       } else {
         StarIcon2 = tmp2(9968).StarIcon;
       }

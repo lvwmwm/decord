@@ -1,10 +1,10 @@
-// Module ID: 17049
-// Function ID: 17050
+// Module ID: 17054
+// Function ID: 17055
 // Name: GuildProfileEditForm
-// Dependencies: [109, 19, 17, 8979, 5212, 7925, 1071, 1393, 21, 2182, 7734, 7761, 16889, 5736, 16882, 2127, 8795, 8793, 16888, 16888, 10074, 1114, 15535, 16891, 7420, 16992, 16957, 575, 5827, 8958, 8791, 7061, 11794, 16909, 504, 8882, 8959, 8963, 8984, 8798, 15755, 17050, 8956, 8867, 5332, 17051, 15051, 15053, 15066, 16947, 5499, 17013, 17029, 17031, 17032, 17033, 17037, 10332, 10208, 2]
+// Dependencies: [109, 19, 17, 8979, 5212, 7925, 1071, 1393, 21, 2182, 7734, 7761, 16894, 5736, 16887, 2127, 8795, 8793, 16893, 16893, 10074, 1114, 15540, 16896, 7420, 16997, 16962, 575, 5827, 8958, 8791, 7061, 11837, 16914, 504, 8882, 8959, 8963, 8984, 8798, 15760, 17055, 8956, 8867, 5332, 17056, 15096, 15098, 15111, 16952, 5499, 17018, 17034, 17036, 17037, 17038, 17042, 10332, 10208, 2]
 // Exports: default
 
-// Module 17049 (GuildProfileEditForm)
+// Module 17054 (GuildProfileEditForm)
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1114 */;
 import PremiumConstants from "PremiumConstants" /* 1393 */;
@@ -19,11 +19,11 @@ import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8984 
 import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10074 */;
 import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10208 */;
 import openPremiumModalDefault from "openPremiumModal" /* 10332 */;
-import UserProfilePremiumTryItOutMobileRefreshExperiment from "UserProfilePremiumTryItOutMobileRefreshExperiment" /* 15535 */;
-import UserProfileEditBannerButtonDefault from "UserProfileEditBannerButton" /* 16889 */;
-import UserProfileEditFormSharedStylesDefault from "UserProfileEditFormSharedStyles" /* 16891 */;
-import UserProfileUpsellCardDefault from "UserProfileUpsellCard" /* 16957 */;
-import UserProfileFloatingUpsellDefault from "UserProfileFloatingUpsell" /* 16992 */;
+import UserProfilePremiumTryItOutMobileRefreshExperiment from "UserProfilePremiumTryItOutMobileRefreshExperiment" /* 15540 */;
+import UserProfileEditBannerButtonDefault from "UserProfileEditBannerButton" /* 16894 */;
+import UserProfileEditFormSharedStylesDefault from "UserProfileEditFormSharedStyles" /* 16896 */;
+import UserProfileUpsellCardDefault from "UserProfileUpsellCard" /* 16962 */;
+import UserProfileFloatingUpsellDefault from "UserProfileFloatingUpsell" /* 16997 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -103,7 +103,7 @@ function EditGuildProfileBanner(user) {
         };
         ActionSheetActionCreatorsDefault;
         banner = undefined;
-        const tmp14 = asyncRequire(16882, dependencyMap.paths);
+        const tmp14 = asyncRequire(16887, dependencyMap.paths);
         showRemoveBanner = ProfileCustomizationUtils.showRemoveBanner;
         ProfileCustomizationUtils;
         tmp20 = pendingBanner;

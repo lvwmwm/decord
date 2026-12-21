@@ -1,9 +1,9 @@
-// Module ID: 21246
-// Function ID: 21247
+// Module ID: 21252
+// Function ID: 21253
 // Name: QuestMobileEmbedVisibilityManager
-// Dependencies: [32, 5737, 5479, 9186, 8079, 5154, 5151, 5203, 12220, 2126, 9779, 14843, 1071, 9787, 7687, 1459, 5929, 6176, 6180, 14844, 11211, 5444, 1091, 1092, 5749, 9829, 5445, 2]
+// Dependencies: [32, 5737, 5479, 9186, 8079, 5154, 5151, 5203, 12263, 2126, 9779, 14888, 1071, 9787, 7687, 1459, 5929, 6176, 6180, 14889, 11254, 5444, 1091, 1092, 5749, 9829, 5445, 2]
 
-// Module 21246 (QuestMobileEmbedVisibilityManager)
+// Module 21252 (QuestMobileEmbedVisibilityManager)
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
@@ -16,9 +16,9 @@ import QuestTypes from "QuestTypes" /* 6176 */;
 import AdCreativeType from "AdCreativeType" /* 6180 */;
 import getQuestLogger from "getQuestLogger" /* 9787 */;
 import AnalyticsTypes from "AnalyticsTypes" /* 9829 */;
-import isChannelFocused from "isChannelFocused" /* 11211 */;
-import ContentImpressionTrackerConstants from "ContentImpressionTrackerConstants" /* 14843 */;
-import ContentImpressionTracker from "ContentImpressionTracker" /* 14844 */;
+import isChannelFocused from "isChannelFocused" /* 11254 */;
+import ContentImpressionTrackerConstants from "ContentImpressionTrackerConstants" /* 14888 */;
+import ContentImpressionTracker from "ContentImpressionTracker" /* 14889 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import ActionSheetStore from "ActionSheetStore" /* 5737 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5479 */;
@@ -26,7 +26,7 @@ import ChannelDetailsStore from "ChannelDetailsStore" /* 9186 */;
 import VoicePanelStore from "VoicePanelStore" /* 8079 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
-import AlertStore from "AlertStore" /* 12220 */;
+import AlertStore from "AlertStore" /* 12263 */;
 import AppStateStore from "AppStateStore" /* 2126 */;
 import QuestStore from "QuestStore" /* 9779 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;

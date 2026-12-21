@@ -1,10 +1,10 @@
-// Module ID: 20028
-// Function ID: 20029
+// Module ID: 20034
+// Function ID: 20035
 // Name: ViewModerators
-// Dependencies: [5, 19, 5212, 5206, 5163, 1071, 8086, 21, 1259, 5736, 20029, 2127, 1508, 504, 6145, 9282, 5158, 2125, 5735, 1114, 8091, 9283, 6017, 1189, 9311, 5826, 7015, 6924, 12267, 2]
+// Dependencies: [5, 19, 5212, 5206, 5163, 1071, 8086, 21, 1259, 5736, 20035, 2127, 1508, 504, 6145, 9282, 5158, 2125, 5735, 1114, 8091, 9283, 6017, 1189, 9311, 5826, 7015, 6924, 12310, 2]
 // Exports: default, openAddModeratorsActionSheet
 
-// Module 20028 (ViewModerators)
+// Module 20034 (ViewModerators)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import asyncRequire from "asyncRequire" /* 2127 */;
@@ -211,7 +211,7 @@ export default function ViewModerators(channel) {
                     const _HermesInternal = HermesInternal;
                     ActionSheetActionCreatorsDefault;
                     const obj2 = { channel, canSkip: false };
-                    const tmp8 = asyncRequire(20029, dependencyMap.paths);
+                    const tmp8 = asyncRequire(20035, dependencyMap.paths);
                     openLazy(tmp8, "channel-add-moderators-" + channel.id, obj2);
                   }
                 },
@@ -260,6 +260,6 @@ export function openAddModeratorsActionSheet(channel) {
   const openLazy = ActionSheetActionCreatorsDefault.openLazy;
   ActionSheetActionCreatorsDefault;
   const obj2 = { channel, canSkip: flag };
-  const tmp3 = asyncRequire(20029, dependencyMap.paths);
+  const tmp3 = asyncRequire(20035, dependencyMap.paths);
   openLazy(tmp3, "channel-add-moderators-" + channel.id, obj2);
 }

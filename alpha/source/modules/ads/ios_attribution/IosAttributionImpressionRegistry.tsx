@@ -15,7 +15,7 @@ import size from "module_2" /* 2 */;
 let impressionToken;
 
 let obj3;
-const f99921 = () => {
+const f99948 = () => {
 
 };
 function isCurrentImpression(arg0, arg1) {
@@ -31,7 +31,7 @@ function endImpressionToken(arg0) {
   if (null != arg0) {
     obj = IosAttributionNativeModule;
     const endImpressionResult = obj.endImpression(arg0);
-    endImpressionResult.catch(f99921);
+    endImpressionResult.catch(f99948);
   }
 }
 let obj = function _startNativeImpression() {
@@ -412,7 +412,7 @@ export function endImpression(arg0) {
     if (null != token) {
       const obj2 = IosAttributionNativeModule;
       const endImpressionResult = obj2.endImpression(token);
-      endImpressionResult.catch(f99921);
+      endImpressionResult.catch(f99948);
     }
   }
 }

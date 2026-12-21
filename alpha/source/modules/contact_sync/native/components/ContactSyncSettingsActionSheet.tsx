@@ -1,15 +1,15 @@
-// Module ID: 13965
-// Function ID: 13966
+// Module ID: 14010
+// Function ID: 14011
 // Name: ContactSyncSettingsActionSheet
-// Dependencies: [19, 17, 13955, 1071, 21, 5299, 575, 8320, 1114, 5827, 13958, 7776, 2]
+// Dependencies: [19, 17, 14000, 1071, 21, 5299, 575, 8320, 1114, 5827, 14003, 7776, 2]
 // Exports: default
 
-// Module 13965 (ContactSyncSettingsActionSheet)
+// Module 14010 (ContactSyncSettingsActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import react from "react" /* 19 */;
-import ContactSyncModalStore from "ContactSyncModalStore" /* 13955 */;
+import ContactSyncModalStore from "ContactSyncModalStore" /* 14000 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;

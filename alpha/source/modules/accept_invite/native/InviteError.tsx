@@ -1,10 +1,10 @@
-// Module ID: 14040
-// Function ID: 14041
+// Module ID: 14085
+// Function ID: 14086
 // Name: InviteError
-// Dependencies: [19, 17, 1071, 21, 5299, 575, 1114, 14041, 5308, 5826, 5827, 5841, 5306, 6116, 14042, 14043, 6023, 1418, 1189, 14044, 6775, 2197, 2]
+// Dependencies: [19, 17, 1071, 21, 5299, 575, 1114, 14086, 5308, 5826, 5827, 5841, 5306, 6116, 14087, 14088, 6023, 1418, 1189, 14089, 6775, 2197, 2]
 // Exports: RetryableInviteError, default
 
-// Module 14040 (InviteError)
+// Module 14085 (InviteError)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
@@ -18,8 +18,8 @@ import components_Button_Button from "components/Button/Button" /* 5841 */;
 import FastImageDefault from "FastImage" /* 6023 */;
 import useThemeDefault from "useTheme" /* 6116 */;
 import GuildIcon from "GuildIcon" /* 6775 */;
-import InviteErrorUtils from "InviteErrorUtils" /* 14041 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14044 */;
+import InviteErrorUtils from "InviteErrorUtils" /* 14086 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14089 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
@@ -49,7 +49,7 @@ function InviteErrorBase(invite) {
   const tmp = closure_11();
   const obj = shared;
   let code;
-  const tmp4Result = importDefault(obj.isThemeDark(useThemeDefault()) ? 14042 : 14043);
+  const tmp4Result = importDefault(obj.isThemeDark(useThemeDefault()) ? 14087 : 14088);
   const getDescriptiveInviteError = InviteErrorUtils.getDescriptiveInviteError;
   InviteErrorUtils;
   if (inviteError != null) {

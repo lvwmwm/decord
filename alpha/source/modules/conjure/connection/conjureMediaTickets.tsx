@@ -1,10 +1,10 @@
-// Module ID: 11009
-// Function ID: 11010
+// Module ID: 11052
+// Function ID: 11053
 // Name: conjureMediaTickets
 // Dependencies: [7894, 2]
 // Exports: clearMediaTickets, getMediaTicket, retireMediaTicket
 
-// Module 11009 (conjureMediaTickets)
+// Module 11052 (conjureMediaTickets)
 import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7894 */;
 import size from "module_2" /* 2 */;
 

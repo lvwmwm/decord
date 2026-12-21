@@ -1,9 +1,9 @@
-// Module ID: 16828
-// Function ID: 16829
+// Module ID: 16833
+// Function ID: 16834
 // Name: EmbeddedActivitiesManager
-// Dependencies: [5, 2173, 5479, 5154, 502, 5151, 5495, 5203, 1391, 16736, 5150, 1071, 16735, 1288, 5221, 11063, 5720, 1259, 9990, 13436, 11084, 14497, 5871, 1272, 2161, 10053, 2129, 1109, 572, 11072, 5484, 9995, 10000, 7735, 10038, 1114, 14561, 10040, 14563, 11034, 6244, 7761, 2]
+// Dependencies: [5, 2173, 5479, 5154, 502, 5151, 5495, 5203, 1391, 16741, 5150, 1071, 16740, 1288, 5221, 11106, 5720, 1259, 9990, 13481, 11127, 14542, 5871, 1272, 2161, 10053, 2129, 1109, 572, 11115, 5484, 9995, 10000, 7735, 10038, 1114, 14606, 10040, 14608, 11077, 6244, 7761, 2]
 
-// Module 16828 (EmbeddedActivitiesManager)
+// Module 16833 (EmbeddedActivitiesManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -18,11 +18,11 @@ import InteractionTypes from "InteractionTypes" /* 6244 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7761 */;
 import FramesActionCreatorsDefault from "FramesActionCreators" /* 9990 */;
 import CommandPermissionContext from "CommandPermissionContext" /* 10053 */;
-import getShelfItemDataDefault from "getShelfItemData" /* 11063 */;
-import tryLaunchAsFrame from "tryLaunchAsFrame" /* 11084 */;
-import canLaunchContextlessFrame from "canLaunchContextlessFrame" /* 13436 */;
-import pendingFrameLaunch from "pendingFrameLaunch" /* 14497 */;
-import ActivitySessionAnalytics from "ActivitySessionAnalytics" /* 16735 */;
+import getShelfItemDataDefault from "getShelfItemData" /* 11106 */;
+import tryLaunchAsFrame from "tryLaunchAsFrame" /* 11127 */;
+import canLaunchContextlessFrame from "canLaunchContextlessFrame" /* 13481 */;
+import pendingFrameLaunch from "pendingFrameLaunch" /* 14542 */;
+import ActivitySessionAnalytics from "ActivitySessionAnalytics" /* 16740 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5479 */;
@@ -31,7 +31,7 @@ import ChannelStore from "ChannelStore" /* 5151 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5495 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
 import UserStore from "UserStore" /* 1391 */;
-import ActivityShelfStore from "ActivityShelfStore" /* 16736 */;
+import ActivityShelfStore from "ActivityShelfStore" /* 16741 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5150 */;
 import Constants from "Constants" /* 1071 */;
 import LifecycleManager from "LifecycleManager" /* 2129 */;

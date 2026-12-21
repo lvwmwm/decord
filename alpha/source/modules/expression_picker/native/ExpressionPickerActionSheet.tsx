@@ -1,10 +1,10 @@
-// Module ID: 11376
-// Function ID: 11377
+// Module ID: 11419
+// Function ID: 11420
 // Name: ExpressionPickerActionSheet
-// Dependencies: [19, 5151, 7721, 11377, 21, 1661, 5895, 1634, 504, 11378, 5736, 1502, 1636, 7010, 1382, 11379, 7720, 11380, 2]
+// Dependencies: [19, 5151, 7721, 11420, 21, 1661, 5895, 1634, 504, 11421, 5736, 1502, 1636, 7010, 1382, 11422, 7720, 11423, 2]
 // Exports: default
 
-// Module 11376 (ExpressionPickerActionSheet)
+// Module 11419 (ExpressionPickerActionSheet)
 import get_initialized from "get initialized" /* 504 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
@@ -15,9 +15,9 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736
 import useKeyboardType from "useKeyboardType" /* 5895 */;
 import NavigatorConstants from "NavigatorConstants" /* 7010 */;
 import ActionSheetConstants from "ActionSheetConstants" /* 7721 */;
-import StickerPickerConstants from "StickerPickerConstants" /* 11377 */;
-import react_native from "react-native" /* 11378 */;
-import ExpressionPickerDefault from "ExpressionPicker" /* 11380 */;
+import StickerPickerConstants from "StickerPickerConstants" /* 11420 */;
+import react_native from "react-native" /* 11421 */;
+import ExpressionPickerDefault from "ExpressionPicker" /* 11423 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import Fragment from "Fragment" /* 21 */;
@@ -58,7 +58,7 @@ export default function ExpressionPickerActionSheet(arg0) {
     const tmp15 = closure_8;
     if (isIOSResult) {
       const obj4 = { animatedSheetIndex: sharedValue, followSystemKeyboard: true, constrainToActionSheet: true };
-      isIOSResult = closure_7(tmp6(11379), obj4);
+      isIOSResult = closure_7(tmp6(11422), obj4);
     }
     const obj5 = { children: items1 };
     items1 = [isIOSResult, ];

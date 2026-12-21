@@ -1,10 +1,10 @@
-// Module ID: 15124
-// Function ID: 15125
+// Module ID: 15169
+// Function ID: 15170
 // Name: useShouldPinCollectiblesEditPreview
 // Dependencies: [1502, 1636, 7010, 2]
 // Exports: useShouldPinCollectiblesEditPreview
 
-// Module 15124 (useShouldPinCollectiblesEditPreview)
+// Module 15169 (useShouldPinCollectiblesEditPreview)
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
 import NavigatorConstants from "NavigatorConstants" /* 7010 */;

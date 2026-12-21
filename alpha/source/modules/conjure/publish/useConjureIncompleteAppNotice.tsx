@@ -1,10 +1,10 @@
-// Module ID: 19480
-// Function ID: 19481
+// Module ID: 19486
+// Function ID: 19487
 // Name: useConjureIncompleteAppNotice
 // Dependencies: [32, 19, 5163, 10955, 504, 1114, 4434, 2]
 // Exports: default
 
-// Module 19480 (useConjureIncompleteAppNotice)
+// Module 19486 (useConjureIncompleteAppNotice)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5163 */;

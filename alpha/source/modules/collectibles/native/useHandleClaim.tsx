@@ -1,10 +1,10 @@
-// Module ID: 15112
-// Function ID: 15113
+// Module ID: 15157
+// Function ID: 15158
 // Name: useHandleClaim
 // Dependencies: [5, 19, 8421, 5736, 10510, 6018, 1114, 2]
 // Exports: useHandleClaim
 
-// Module 15112 (useHandleClaim)
+// Module 15157 (useHandleClaim)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

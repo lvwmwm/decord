@@ -1,12 +1,12 @@
-// Module ID: 20573
-// Function ID: 20574
+// Module ID: 20579
+// Function ID: 20580
 // Name: ConversationCacheManager
-// Dependencies: [12320, 20574, 8512, 12180, 7687, 2]
+// Dependencies: [12363, 20580, 8512, 12223, 7687, 2]
 
-// Module 20573 (ConversationCacheManager)
-import SelectedConversationStoreDefault from "SelectedConversationStore" /* 12180 */;
-import ChannelConversationsStore from "ChannelConversationsStore" /* 12320 */;
-import ConversationPreviewStore from "ConversationPreviewStore" /* 20574 */;
+// Module 20579 (ConversationCacheManager)
+import SelectedConversationStoreDefault from "SelectedConversationStore" /* 12223 */;
+import ChannelConversationsStore from "ChannelConversationsStore" /* 12363 */;
+import ConversationPreviewStore from "ConversationPreviewStore" /* 20580 */;
 import ConversationStore from "ConversationStore" /* 8512 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;
 import size from "module_2" /* 2 */;

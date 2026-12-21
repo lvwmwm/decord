@@ -1,10 +1,10 @@
-// Module ID: 14859
-// Function ID: 14860
+// Module ID: 14904
+// Function ID: 14905
 // Name: conjureHomeProjectState
 // Dependencies: [1234, 5478, 7877, 5453, 7897, 6251, 4434, 7890, 7891, 504, 10939, 2]
 // Exports: conjureHomeProjectShowsDraft, conjureHomeProjectState, conjureProjectActivityTimeLabel, conjureProjectStatus, hasConjureUnpublishedChanges, useConjureHomeProjectState, useConjureProjectItemState
 
-// Module 14859 (conjureHomeProjectState)
+// Module 14904 (conjureHomeProjectState)
 import _modDef4434 from "module_4434" /* 4434 */;
 import getTimestampString from "getTimestampString" /* 6251 */;
 import conjureUnread from "conjureUnread" /* 7890 */;

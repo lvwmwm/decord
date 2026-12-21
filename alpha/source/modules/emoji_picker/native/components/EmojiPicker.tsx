@@ -1,9 +1,9 @@
-// Module ID: 11389
-// Function ID: 11390
+// Module ID: 11432
+// Function ID: 11433
 // Name: EmojiPicker
-// Dependencies: [19, 17, 1071, 1394, 21, 5299, 575, 1259, 1661, 11390, 7734, 7761, 11392, 11388, 7488, 1114, 11393, 11434, 5854, 5296, 11453, 2]
+// Dependencies: [19, 17, 1071, 1394, 21, 5299, 575, 1259, 1661, 11433, 7734, 7761, 11435, 11431, 7488, 1114, 11436, 11477, 5854, 5296, 11496, 2]
 
-// Module 11389 (EmojiPicker)
+// Module 11432 (EmojiPicker)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import EmojiConstants from "EmojiConstants" /* 1394 */;

@@ -1,15 +1,15 @@
-// Module ID: 13633
-// Function ID: 13634
+// Module ID: 13678
+// Function ID: 13679
 // Name: DiceRollBar
-// Dependencies: [19, 17, 5300, 13283, 21, 5299, 575, 504, 1661, 5853, 1189, 13634, 8838, 5827, 2]
+// Dependencies: [19, 17, 5300, 13328, 21, 5299, 575, 504, 1661, 5853, 1189, 13679, 8838, 5827, 2]
 // Exports: default
 
-// Module 13633 (DiceRollBar)
+// Module 13678 (DiceRollBar)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1661 from "module_1661" /* 1661 */;
 import timing_timing from "timing/timing" /* 5853 */;
-import DiceRollStore from "DiceRollStore" /* 13283 */;
+import DiceRollStore from "DiceRollStore" /* 13328 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5300 */;
 import Fragment from "Fragment" /* 21 */;

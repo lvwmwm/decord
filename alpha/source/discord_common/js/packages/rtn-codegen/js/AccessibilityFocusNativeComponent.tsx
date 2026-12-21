@@ -1,9 +1,9 @@
-// Module ID: 16457
-// Function ID: 16458
+// Module ID: 16462
+// Function ID: 16463
 // Name: AccessibilityFocusNativeComponent
 // Dependencies: [17, 106, 65, 2]
 
-// Module 16457 (AccessibilityFocusNativeComponent)
+// Module 16462 (AccessibilityFocusNativeComponent)
 import react_native from "react-native" /* 17 */;
 import DynamicallyInjectedByGestureHandler from "DynamicallyInjectedByGestureHandler" /* 106 */;
 import module_65 from "module_65" /* 65 */;

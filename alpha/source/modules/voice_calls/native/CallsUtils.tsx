@@ -1,7 +1,7 @@
 // Module ID: 9382
 // Function ID: 9383
 // Name: CallsUtils
-// Dependencies: [32, 5, 19, 17, 5888, 5151, 2139, 5203, 5491, 5519, 9383, 6649, 9385, 5735, 1114, 6656, 5654, 5713, 2026, 9206, 6141, 12, 9386, 9387, 9388, 1382, 504, 9389, 9384, 14689, 5520, 2]
+// Dependencies: [32, 5, 19, 17, 5888, 5151, 2139, 5203, 5491, 5519, 9383, 6649, 9385, 5735, 1114, 6656, 5654, 5713, 2026, 9206, 6141, 12, 9386, 9387, 9388, 1382, 504, 9389, 9384, 14734, 5520, 2]
 // Exports: getAudioDeviceToDisplayText, handleDisconnect, handleToggleSelfDeaf, handleToggleSelfMute, handleToggleVideo, showCameraDisabledAlert, showMinOSScreenshareRequirementAlert, showScreenshareDisabledAlert, showServerDeafenAlert, showServerMuteAlert, showSuppressedAlert, showTabletRequirementAlert, useImmediateMaskedSpeakerStates
 
 // Module 9382 (CallsUtils)
@@ -18,7 +18,7 @@ import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9206 */;
 import AssetRegistryDefault from "AssetRegistry" /* 9386 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 9387 */;
 import AssetRegistryDefault3 from "AssetRegistry" /* 9388 */;
-import useIsVideoModeDefault from "useIsVideoMode" /* 14689 */;
+import useIsVideoModeDefault from "useIsVideoMode" /* 14734 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;

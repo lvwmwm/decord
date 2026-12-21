@@ -1,9 +1,9 @@
-// Module ID: 18194
-// Function ID: 18195
+// Module ID: 18199
+// Function ID: 18200
 // Name: PasskeyUpsellActionCreators
-// Dependencies: [7830, 5135, 5136, 5736, 18195, 2127, 2]
+// Dependencies: [7830, 5135, 5136, 5736, 18200, 2127, 2]
 
-// Module 18194 (PasskeyUpsellActionCreators)
+// Module 18199 (PasskeyUpsellActionCreators)
 import asyncRequire from "asyncRequire" /* 2127 */;
 import dismissible_content from "dismissible_content" /* 5135 */;
 import DismissibleContentUtils from "DismissibleContentUtils" /* 5136 */;
@@ -24,7 +24,7 @@ let obj = {
   },
   openPasskeyUpsellPromoSheet() {
     const obj = ActionSheetActionCreatorsDefault;
-    obj.openLazy(asyncRequire(18195, dependencyMap.paths), PASSKEY_UPSELL_KEY);
+    obj.openLazy(asyncRequire(18200, dependencyMap.paths), PASSKEY_UPSELL_KEY);
   },
   closePasskeyUpsellPromoSheet() {
     const obj = ActionSheetActionCreatorsDefault;

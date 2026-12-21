@@ -1,15 +1,15 @@
-// Module ID: 19533
-// Function ID: 19534
+// Module ID: 19539
+// Function ID: 19540
 // Name: ConjureIdeasIntroTip
-// Dependencies: [19, 21, 19515, 19534, 11456, 1114, 4434, 5841, 2]
+// Dependencies: [19, 21, 19521, 19540, 11499, 1114, 4434, 5841, 2]
 
-// Module 19533 (ConjureIdeasIntroTip)
+// Module 19539 (ConjureIdeasIntroTip)
 import intl4 from "intl" /* 1114 */;
 import _modDef4434 from "module_4434" /* 4434 */;
 import components_Button_Button from "components/Button/Button" /* 5841 */;
-import LightbulbIcon from "LightbulbIcon" /* 11456 */;
-import conjureIdeasIntroTip from "conjureIdeasIntroTip" /* 19515 */;
-import ConjureTipCallout from "ConjureTipCallout" /* 19534 */;
+import LightbulbIcon from "LightbulbIcon" /* 11499 */;
+import conjureIdeasIntroTip from "conjureIdeasIntroTip" /* 19521 */;
+import ConjureTipCallout from "ConjureTipCallout" /* 19540 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

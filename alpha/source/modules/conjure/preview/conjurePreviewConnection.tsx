@@ -1,7 +1,7 @@
 // Module ID: 7965
 // Function ID: 7966
 // Name: conjurePreviewConnection
-// Dependencies: [5, 1391, 5453, 7966, 7968, 15422, 15415, 572, 10936, 7896, 7953, 7884, 7918, 7893, 11009, 11008, 15423, 2]
+// Dependencies: [5, 1391, 5453, 7966, 7968, 15427, 15420, 572, 10936, 7896, 7953, 7884, 7918, 7893, 11052, 11051, 15428, 2]
 // Exports: getOverlayBackgroundUrl, getPreviewScreenshotUrl, requestConjureCoverCapture, resetOverlayBackground, sendOverlayBackgroundBlur, uploadOverlayBackground
 
 // Module 7965 (conjurePreviewConnection)
@@ -13,8 +13,8 @@ import conjureChatConnection from "conjureChatConnection" /* 7953 */;
 import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7966 */;
 import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 7968 */;
 import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 10936 */;
-import conjurePreviewControlLease from "conjurePreviewControlLease" /* 15415 */;
-import conjurePreviewClaims from "conjurePreviewClaims" /* 15422 */;
+import conjurePreviewControlLease from "conjurePreviewControlLease" /* 15420 */;
+import conjurePreviewClaims from "conjurePreviewClaims" /* 15427 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserStore from "UserStore" /* 1391 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5453 */;

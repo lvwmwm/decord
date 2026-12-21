@@ -1,10 +1,10 @@
-// Module ID: 17468
-// Function ID: 17469
+// Module ID: 17473
+// Function ID: 17474
 // Name: BountiesModalEndCard
-// Dependencies: [17, 21, 5299, 1661, 5853, 6763, 5854, 17457, 2]
+// Dependencies: [17, 21, 5299, 1661, 5853, 6763, 5854, 17462, 2]
 // Exports: default
 
-// Module 17468 (BountiesModalEndCard)
+// Module 17473 (BountiesModalEndCard)
 import _mod1661 from "module_1661" /* 1661 */;
 import timing_timing from "timing/timing" /* 5853 */;
 import LinearGradientDefault from "LinearGradient" /* 5854 */;

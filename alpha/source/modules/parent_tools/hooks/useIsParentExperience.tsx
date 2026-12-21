@@ -1,10 +1,10 @@
-// Module ID: 12915
-// Function ID: 12916
+// Module ID: 12960
+// Function ID: 12961
 // Name: useIsParentExperience
 // Dependencies: [8479, 8415, 2]
 // Exports: default
 
-// Module 12915 (useIsParentExperience)
+// Module 12960 (useIsParentExperience)
 import useUserLinks from "useUserLinks" /* 8415 */;
 import useIsInAdultAgeGroupDefault from "useIsInAdultAgeGroup" /* 8479 */;
 import size from "module_2" /* 2 */;

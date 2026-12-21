@@ -1,10 +1,10 @@
-// Module ID: 19462
-// Function ID: 19463
+// Module ID: 19468
+// Function ID: 19469
 // Name: ConjureEditorChatSheet
-// Dependencies: [32, 19, 17, 21, 5299, 575, 7061, 5893, 9183, 1636, 1502, 5818, 1661, 5838, 7091, 1714, 5844, 10701, 5827, 1114, 4434, 19463, 19465, 7725, 2]
+// Dependencies: [32, 19, 17, 21, 5299, 575, 7061, 5893, 9183, 1636, 1502, 5818, 1661, 5838, 7091, 1714, 5844, 10701, 5827, 1114, 4434, 19469, 19471, 7725, 2]
 // Exports: default
 
-// Module 19462 (ConjureEditorChatSheet)
+// Module 19468 (ConjureEditorChatSheet)
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
@@ -38,8 +38,8 @@ const _modDef1661 = tmp2(1661);
 const _modDef4434 = tmp2(4434);
 const ChatInputUtils = tmp(5893);
 const ThemedGradientDefault = tmp2(10701);
-const ConjureActiveUsersFacepileDefault = tmp2(19463);
-const ConjureInviteButtonDefault = tmp2(19465);
+const ConjureActiveUsersFacepileDefault = tmp2(19469);
+const ConjureInviteButtonDefault = tmp2(19471);
 function dismissKeyboardIfOpen() {
   const obj = useKeyboardIsOpen;
   if (obj.getKeyboardIsOpen()) {

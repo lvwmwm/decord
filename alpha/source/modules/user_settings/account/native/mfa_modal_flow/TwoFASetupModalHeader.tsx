@@ -1,9 +1,9 @@
-// Module ID: 17133
-// Function ID: 17134
+// Module ID: 17138
+// Function ID: 17139
 // Name: TwoFASetupModalHeader
 // Dependencies: [19, 17, 21, 5299, 575, 2]
 
-// Module 17133 (TwoFASetupModalHeader)
+// Module 17138 (TwoFASetupModalHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;

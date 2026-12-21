@@ -1,15 +1,15 @@
-// Module ID: 21311
-// Function ID: 21312
+// Module ID: 21317
+// Function ID: 21318
 // Name: PlaneIllocon
-// Dependencies: [19, 21, 21312, 13754, 21313, 7024, 6023, 2]
+// Dependencies: [19, 21, 21318, 13799, 21319, 7024, 6023, 2]
 
-// Module 21311 (PlaneIllocon)
+// Module 21317 (PlaneIllocon)
 import Fragment from "Fragment" /* 21 */;
 import FastImageDefault from "FastImage" /* 6023 */;
 import react_native from "react-native" /* 7024 */;
-import _modDef13754 from "module_13754" /* 13754 */;
-import _modDef21312 from "module_21312" /* 21312 */;
-import _modDef21313 from "module_21313" /* 21313 */;
+import _modDef13799 from "module_13799" /* 13799 */;
+import _modDef21318 from "module_21318" /* 21318 */;
+import _modDef21319 from "module_21319" /* 21319 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -38,13 +38,13 @@ class PlaneIllocon {
 }
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef21312 };
+let obj2 = { uri: _modDef21318 };
 obj[1] = obj2;
-obj[2] = { uri: _modDef13754 };
-({ uri: _modDef13754 });
-obj[3] = { uri: _modDef21313 };
+obj[2] = { uri: _modDef13799 };
+({ uri: _modDef13799 });
+obj[3] = { uri: _modDef21319 };
 PlaneIllocon.asset = { kind: "illocon", width: 64, height: 64 };
-({ uri: _modDef21313 });
+({ uri: _modDef21319 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/PlaneIllocon.native.tsx");
 

@@ -1,17 +1,17 @@
-// Module ID: 16213
-// Function ID: 16214
+// Module ID: 16218
+// Function ID: 16219
 // Name: useConjureServerWidgetUpsell
-// Dependencies: [32, 5, 19, 7885, 1234, 5163, 1391, 7949, 10920, 5132, 1198, 510, 16214, 16219, 504, 5391, 7917, 15228, 7929, 15333, 7740, 10921, 16220, 16221, 1114, 4434, 5692, 12201, 2]
+// Dependencies: [32, 5, 19, 7885, 1234, 5163, 1391, 7949, 10920, 5132, 1198, 510, 16219, 16224, 504, 5391, 7917, 15273, 7929, 15338, 7740, 10921, 16225, 16226, 1114, 4434, 5692, 12244, 2]
 // Exports: dismissServerWidgetUpsell, useConjureCopyWidgetUpsellCard, useConjureCopyWidgetUpsellOffers, useConjureServerWidgetUpsellDetails, useConjureServerWidgetUpsellOffers
 
-// Module 16213 (useConjureServerWidgetUpsell)
+// Module 16218 (useConjureServerWidgetUpsell)
 import Storage4 from "Storage" /* 510 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
 import ApplicationWidgetConfigStore2 from "ApplicationWidgetConfigStore" /* 7885 */;
 import conjureCopyWidgetOffer from "conjureCopyWidgetOffer" /* 10921 */;
-import useUserProfileWidgetsDefault from "useUserProfileWidgets" /* 15228 */;
-import useConjureServerWidgetOffers from "useConjureServerWidgetOffers" /* 16214 */;
-import useIsWidgetLimitReachedDefault from "useIsWidgetLimitReached" /* 16219 */;
+import useUserProfileWidgetsDefault from "useUserProfileWidgets" /* 15273 */;
+import useConjureServerWidgetOffers from "useConjureServerWidgetOffers" /* 16219 */;
+import useIsWidgetLimitReachedDefault from "useIsWidgetLimitReached" /* 16224 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -543,9 +543,9 @@ export function useConjureServerWidgetUpsellDetails(userId, widget, guildId) {
   if (obj4.useIsConjureGuildEnabled(obj5)) {
     tmp6 = stateFromStores1;
   }
-  const tmpResult = tmp(12201);
+  const tmpResult = tmp(12244);
   const messageAuthorUser = tmpResult.useMessageAuthorUser(tmp6);
-  const tmp8 = applicationId(15333)(userId, applicationId);
+  const tmp8 = applicationId(15338)(userId, applicationId);
   _require = tmp8;
   [][0] = tmp8;
   let tmp10 = null;

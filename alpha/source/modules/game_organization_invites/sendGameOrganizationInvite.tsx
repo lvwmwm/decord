@@ -1,15 +1,15 @@
-// Module ID: 12524
-// Function ID: 12525
+// Module ID: 12567
+// Function ID: 12568
 // Name: sendGameOrganizationInvite
-// Dependencies: [5, 10872, 5939, 5306, 1114, 12525, 2]
+// Dependencies: [5, 10872, 5939, 5306, 1114, 12568, 2]
 // Exports: default
 
-// Module 12524 (sendGameOrganizationInvite)
+// Module 12567 (sendGameOrganizationInvite)
 import intl4 from "intl" /* 1114 */;
 import shared from "shared" /* 5306 */;
 import Constants from "Constants" /* 5939 */;
 import InstantInviteSendStateStore from "InstantInviteSendStateStore" /* 10872 */;
-import GameOrganizationInviteSendActionCreatorsDefault from "GameOrganizationInviteSendActionCreators" /* 12525 */;
+import GameOrganizationInviteSendActionCreatorsDefault from "GameOrganizationInviteSendActionCreators" /* 12568 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

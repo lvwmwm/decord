@@ -1,10 +1,10 @@
-// Module ID: 19948
-// Function ID: 19949
+// Module ID: 19954
+// Function ID: 19955
 // Name: NewGroupDMScreen
-// Dependencies: [32, 5, 19, 17, 5151, 16060, 5495, 1391, 9104, 1071, 21, 5299, 575, 8091, 9206, 8093, 11079, 5736, 504, 12481, 12485, 12480, 1259, 6018, 1114, 19947, 9166, 12486, 6017, 9183, 10832, 8062, 10807, 1189, 10691, 19880, 2]
+// Dependencies: [32, 5, 19, 17, 5151, 16065, 5495, 1391, 9104, 1071, 21, 5299, 575, 8091, 9206, 8093, 11122, 5736, 504, 12524, 12528, 12523, 1259, 6018, 1114, 19953, 9166, 12529, 6017, 9183, 10832, 8062, 10807, 1189, 10691, 19886, 2]
 // Exports: default
 
-// Module 19948 (NewGroupDMScreen)
+// Module 19954 (NewGroupDMScreen)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -12,14 +12,14 @@ import ToastUtils from "ToastUtils" /* 6017 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8091 */;
 import UserRowConstants from "UserRowConstants" /* 9104 */;
 import HeaderShared from "HeaderShared" /* 9166 */;
-import openGroupDMNitroCapLimitSheetDefault from "openGroupDMNitroCapLimitSheet" /* 12486 */;
-import GroupDMRecipientLimitTitleDefault from "GroupDMRecipientLimitTitle" /* 19947 */;
+import openGroupDMNitroCapLimitSheetDefault from "openGroupDMNitroCapLimitSheet" /* 12529 */;
+import GroupDMRecipientLimitTitleDefault from "GroupDMRecipientLimitTitle" /* 19953 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
-import PrivateChannelRecipientsInviteStore from "PrivateChannelRecipientsInviteStore" /* 16060 */;
+import PrivateChannelRecipientsInviteStore from "PrivateChannelRecipientsInviteStore" /* 16065 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5495 */;
 import UserStore from "UserStore" /* 1391 */;
 import Constants from "Constants" /* 1071 */;

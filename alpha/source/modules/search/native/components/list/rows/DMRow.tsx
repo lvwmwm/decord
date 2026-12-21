@@ -1,9 +1,9 @@
-// Module ID: 19818
-// Function ID: 19819
+// Module ID: 19824
+// Function ID: 19825
 // Name: DMRow
-// Dependencies: [5, 32, 19, 17, 5300, 5688, 5241, 1071, 21, 5299, 575, 5827, 5499, 10711, 504, 9378, 1189, 9313, 14398, 19819, 2]
+// Dependencies: [5, 32, 19, 17, 5300, 5688, 5241, 1071, 21, 5299, 575, 5827, 5499, 10711, 504, 9378, 1189, 9313, 14443, 19825, 2]
 
-// Module 19818 (DMRow)
+// Module 19824 (DMRow)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import UserUtils from "UserUtils" /* 5499 */;
@@ -11,7 +11,7 @@ import Text_Text from "Text/Text" /* 5827 */;
 import AssetRegistryDefault from "AssetRegistry" /* 9313 */;
 import BotTagDefault from "BotTag" /* 9378 */;
 import ActivityStatusDefault from "ActivityStatus" /* 10711 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 14398 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 14443 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

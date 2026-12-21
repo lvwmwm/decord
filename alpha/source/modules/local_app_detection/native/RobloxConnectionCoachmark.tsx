@@ -1,10 +1,10 @@
-// Module ID: 20155
-// Function ID: 20156
+// Module ID: 20161
+// Function ID: 20162
 // Name: RobloxConnectionCoachmark
-// Dependencies: [32, 19, 17, 7543, 1391, 16011, 1071, 5146, 21, 5299, 575, 5332, 1636, 5736, 7720, 7719, 7777, 5826, 7987, 5827, 1114, 5841, 14990, 7989, 8341, 5321, 7545, 1418, 1189, 504, 16012, 7757, 7830, 5135, 2]
+// Dependencies: [32, 19, 17, 7543, 1391, 16016, 1071, 5146, 21, 5299, 575, 5332, 1636, 5736, 7720, 7719, 7777, 5826, 7987, 5827, 1114, 5841, 15035, 7989, 8341, 5321, 7545, 1418, 1189, 504, 16017, 7757, 7830, 5135, 2]
 // Exports: default, useShouldShowRobloxConnectionCoachmark
 
-// Module 20155 (RobloxConnectionCoachmark)
+// Module 20161 (RobloxConnectionCoachmark)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -23,7 +23,7 @@ import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7543 */;
 import UserStore from "UserStore" /* 1391 */;
-import LocalAppDetectionStore from "LocalAppDetectionStore" /* 16011 */;
+import LocalAppDetectionStore from "LocalAppDetectionStore" /* 16016 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5299 */;
@@ -74,7 +74,7 @@ function UserIcon() {
   const obj3 = { style: tmp.avatarInnerBorder };
   const stateFromStores = obj.useStateFromStores(items, () => currentUser.getCurrentUser());
   items1 = [map1(View, obj3), ];
-  const obj4 = { size: native.AvatarSizes.NORMAL, user: stateFromStores, guildId: "t" };
+  const obj4 = { size: native.AvatarSizes.NORMAL, user: stateFromStores, guildId: "backgroundColor" };
   const Avatar = native.Avatar;
   items1[1] = map1(Avatar, obj4);
   return gesture(View, obj2);
@@ -176,7 +176,7 @@ export default function RobloxConnectionActionSheet(markAsDismissed) {
   const Button = markAsDismissed(5841).Button;
   intl3 = markAsDismissed(1114).intl;
   obj12 = { size: "sm", color: nativeDefault.colors.WHITE };
-  WindowLaunchIcon = markAsDismissed(14990).WindowLaunchIcon;
+  WindowLaunchIcon = markAsDismissed(15035).WindowLaunchIcon;
   items3 = [closure_13(Button, obj11), ];
   const obj13 = { text: intl4.string(markAsDismissed(1114).t.DiGJy3), variant: "secondary", size: "lg", onPress: handleCancel };
   const Button2 = markAsDismissed(5841).Button;

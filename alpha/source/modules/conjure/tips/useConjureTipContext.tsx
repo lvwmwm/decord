@@ -1,16 +1,16 @@
-// Module ID: 19520
-// Function ID: 19521
+// Module ID: 19526
+// Function ID: 19527
 // Name: useConjureTipContext
-// Dependencies: [32, 19, 1391, 5453, 7897, 7886, 7950, 10955, 504, 19521, 10963, 10962, 10958, 10939, 7887, 19495, 19522, 7960, 19519, 19517, 2]
+// Dependencies: [32, 19, 1391, 5453, 7897, 7886, 7950, 10955, 504, 19527, 10963, 10962, 10958, 10939, 7887, 19501, 19528, 7960, 19525, 19523, 2]
 // Exports: default
 
-// Module 19520 (useConjureTipContext)
+// Module 19526 (useConjureTipContext)
 import conjureBotPermissions from "conjureBotPermissions" /* 7887 */;
 import ConjurePublishTypes from "ConjurePublishTypes" /* 10939 */;
 import useConjurePublishActionDefault from "useConjurePublishAction" /* 10955 */;
-import conjureTipDismissals from "conjureTipDismissals" /* 19517 */;
-import conjureTipImpressions from "conjureTipImpressions" /* 19519 */;
-import conjureTipTurn from "conjureTipTurn" /* 19521 */;
+import conjureTipDismissals from "conjureTipDismissals" /* 19523 */;
+import conjureTipImpressions from "conjureTipImpressions" /* 19525 */;
+import conjureTipTurn from "conjureTipTurn" /* 19527 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1391 */;
@@ -24,7 +24,7 @@ const require = globalThis.__r;
 let _require, currentUser, dependencyMap, importDefault;
 
 let tmp;
-const useConjureRemixSettingsRequestDefault = tmp(19522);
+const useConjureRemixSettingsRequestDefault = tmp(19528);
 let result = size.fileFinishedImporting("modules/conjure/tips/useConjureTipContext.tsx");
 
 export default function useConjureTipContext(projectId, arr, draftHasText, onAskForIdeas, memo) {
@@ -34,7 +34,7 @@ export default function useConjureTipContext(projectId, arr, draftHasText, onAsk
   let num5;
   let tmp17;
   let tmp18;
-  const f120699 = () => {
+  const f120744 = () => {
     const project = ConjureProjectStore.getProject(projectId);
     let install_scope;
     const obj = ConjureProjectStore;
@@ -79,7 +79,7 @@ export default function useConjureTipContext(projectId, arr, draftHasText, onAsk
   const atResult = arr.at(-1);
   let entryActivityAtResult = null;
   if (null != atResult) {
-    let tmp4Result = tmp4(19521);
+    let tmp4Result = tmp4(19527);
     entryActivityAtResult = tmp4Result.entryActivityAt(atResult);
   }
   const tmp4Result17 = tmp4(10963);
@@ -139,20 +139,20 @@ export default function useConjureTipContext(projectId, arr, draftHasText, onAsk
   const items6 = [projectId];
   const tmp4Result24 = tmp4(504);
   const items7 = [arr];
-  [tmp17, tmp18] = num2(tmp4Result24.useStateFromStoresArray(items5, f120699, items6), 2);
-  num2(tmp4Result24.useStateFromStoresArray(items5, f120699, items6), 2);
+  [tmp17, tmp18] = num2(tmp4Result24.useStateFromStoresArray(items5, f120744, items6), 2);
+  num2(tmp4Result24.useStateFromStoresArray(items5, f120744, items6), 2);
   memo = react.useMemo(() => {
     const obj = conjureTipTurn;
     return obj.countSettledTurns(arr);
   }, items7);
-  const tmp4Result25 = tmp4(19521);
+  const tmp4Result25 = tmp4(19527);
   const newestSettledTurnResult = tmp4Result25.newestSettledTurn(arr);
-  const tmp4Result26 = tmp4(19495);
+  const tmp4Result26 = tmp4(19501);
   const tmp21 = null != tmp4Result26.pendingPlanRenderId(arr);
   let tmp22 = null;
   if (null != newestSettledTurnResult) {
     tmp22 = null;
-    const tmp4Result27 = tmp4(19521);
+    const tmp4Result27 = tmp4(19527);
     if (!tmp4Result27.hasOpenAsk(newestSettledTurnResult)) {
       tmp22 = newestSettledTurnResult;
     }
@@ -160,7 +160,7 @@ export default function useConjureTipContext(projectId, arr, draftHasText, onAsk
   let tmp23 = null;
   if (null != newestSettledTurnResult) {
     tmp23 = null;
-    const tmp4Result28 = tmp4(19521);
+    const tmp4Result28 = tmp4(19527);
     if (!tmp4Result28.hasBlockingAsk(newestSettledTurnResult)) {
       tmp23 = null;
       if (!tmp21) {
@@ -204,12 +204,12 @@ export default function useConjureTipContext(projectId, arr, draftHasText, onAsk
   }, items9);
   const tmp4Result30 = tmp4(7960);
   const conjureHostApprovals = tmp4Result30.useConjureHostApprovals(projectId);
-  const tmp4Result31 = tmp4(19521);
+  const tmp4Result31 = tmp4(19527);
   let hasRunningTurnResult = tmp4Result31.hasRunningTurn(arr);
   if (!hasRunningTurnResult) {
     let hasOpenAskResult = null != newestSettledTurnResult;
     if (hasOpenAskResult) {
-      const tmp4Result32 = tmp4(19521);
+      const tmp4Result32 = tmp4(19527);
       hasOpenAskResult = tmp4Result32.hasOpenAsk(newestSettledTurnResult);
     }
     hasRunningTurnResult = hasOpenAskResult;

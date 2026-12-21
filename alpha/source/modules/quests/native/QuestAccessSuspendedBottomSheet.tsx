@@ -1,20 +1,20 @@
-// Module ID: 17574
-// Function ID: 17575
+// Module ID: 17579
+// Function ID: 17580
 // Name: QuestAccessSuspendedBottomSheet
-// Dependencies: [19, 21, 5736, 17573, 12900, 10889, 1114, 5841, 2]
+// Dependencies: [19, 21, 5736, 17578, 12945, 10889, 1114, 5841, 2]
 // Exports: default
 
-// Module 17574 (QuestAccessSuspendedBottomSheet)
+// Module 17579 (QuestAccessSuspendedBottomSheet)
 import Fragment from "Fragment" /* 21 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import openQuestAccessSuspendedBottomSheet from "openQuestAccessSuspendedBottomSheet" /* 17573 */;
+import openQuestAccessSuspendedBottomSheet from "openQuestAccessSuspendedBottomSheet" /* 17578 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
 
 let tmp2;
-const openAccountStanding = tmp2(12900);
+const openAccountStanding = tmp2(12945);
 const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("modules/quests/native/QuestAccessSuspendedBottomSheet.tsx");
 

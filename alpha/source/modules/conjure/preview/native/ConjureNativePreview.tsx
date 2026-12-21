@@ -1,10 +1,10 @@
-// Module ID: 19438
-// Function ID: 19439
+// Module ID: 19444
+// Function ID: 19445
 // Name: ConjureNativePreview
-// Dependencies: [5, 32, 19, 17, 5480, 502, 5151, 5478, 2126, 19396, 5453, 7897, 1071, 5481, 21, 5299, 575, 1636, 5818, 1382, 6926, 5827, 19439, 15415, 504, 7900, 14949, 7968, 7735, 2159, 7884, 7923, 9990, 7420, 19440, 12675, 1114, 4434, 5841, 14956, 19441, 12677, 12681, 19443, 19446, 8958, 6116, 8867, 7929, 15333, 15280, 19447, 7966, 8091, 7679, 11942, 19449, 5454, 2]
+// Dependencies: [5, 32, 19, 17, 5480, 502, 5151, 5478, 2126, 19401, 5453, 7897, 1071, 5481, 21, 5299, 575, 1636, 5818, 1382, 6926, 5827, 19445, 15420, 504, 7900, 14994, 7968, 7735, 2159, 7884, 7923, 9990, 7420, 19446, 12720, 1114, 4434, 5841, 15001, 19447, 12724, 12728, 19449, 19452, 8958, 6116, 8867, 7929, 15338, 15325, 19453, 7966, 8091, 7679, 11985, 19455, 5454, 2]
 // Exports: default
 
-// Module 19438 (ConjureNativePreview)
+// Module 19444 (ConjureNativePreview)
 import nativeDefault from "native" /* 575 */;
 import intl9 from "intl" /* 1114 */;
 import _modDef4434 from "module_4434" /* 4434 */;
@@ -22,12 +22,12 @@ import ConjurePlatformUtils from "ConjurePlatformUtils" /* 7968 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8091 */;
 import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 8958 */;
 import FramesActionCreatorsDefault from "FramesActionCreators" /* 9990 */;
-import restartFrames from "restartFrames" /* 14956 */;
-import UserProfileApplicationWidgetCardDefault from "UserProfileApplicationWidgetCard" /* 15280 */;
-import useEdgeOnlySwipeExitDefault from "useEdgeOnlySwipeExit" /* 19439 */;
-import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19440 */;
-import useConjureAuthorizePreviewWidgetDefault from "useConjureAuthorizePreviewWidget" /* 19446 */;
-import ConjureProfileWidgetActionButtonDefault from "ConjureProfileWidgetActionButton" /* 19447 */;
+import restartFrames from "restartFrames" /* 15001 */;
+import UserProfileApplicationWidgetCardDefault from "UserProfileApplicationWidgetCard" /* 15325 */;
+import useEdgeOnlySwipeExitDefault from "useEdgeOnlySwipeExit" /* 19445 */;
+import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19446 */;
+import useConjureAuthorizePreviewWidgetDefault from "useConjureAuthorizePreviewWidget" /* 19452 */;
+import ConjureProfileWidgetActionButtonDefault from "ConjureProfileWidgetActionButton" /* 19453 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -37,7 +37,7 @@ import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import ReadStateStore from "ReadStateStore" /* 5478 */;
 import AppStateStore from "AppStateStore" /* 2126 */;
-import conjureDesignFeedbackStore from "conjureDesignFeedbackStore" /* 19396 */;
+import conjureDesignFeedbackStore from "conjureDesignFeedbackStore" /* 19401 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5453 */;
 import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7897 */;
 import Constants from "Constants" /* 1071 */;
@@ -686,14 +686,14 @@ function PreviewBot(projectId) {
     const obj8 = { marginBottom: -num };
     items8[1] = obj8;
     const obj9 = { guildId, channelId: stateFromStores.id, chatInputRef: tmp22, screenIndex: "conjure-preview", alwaysRespectKeyboard: true, disableGradient: true };
-    items9 = [closure_24(tmp2(11942), obj9, stateFromStores.id), ];
+    items9 = [closure_24(tmp2(11985), obj9, stateFromStores.id), ];
     let tmp32Result = null;
     const tmp30 = closure_25;
     const tmp31 = stateFromStores1;
     const tmp32 = closure_24;
     const tmp4Result6 = tmp4(1382);
     if (tmp4Result6.isAndroid()) {
-      tmp32Result = tmp32(tmp4(19449).PortalKeyboardRenderer, { portal: true });
+      tmp32Result = tmp32(tmp4(19455).PortalKeyboardRenderer, { portal: true });
     }
     items9[1] = tmp32Result;
     tmp30Result = tmp30(tmp31, obj7);

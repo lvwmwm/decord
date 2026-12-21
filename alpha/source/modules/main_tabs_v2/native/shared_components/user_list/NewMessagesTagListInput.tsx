@@ -1,9 +1,9 @@
-// Module ID: 12264
-// Function ID: 12265
+// Module ID: 12307
+// Function ID: 12308
 // Name: NewMessagesTagListInput
-// Dependencies: [19, 17, 1391, 21, 5299, 575, 1382, 1258, 10695, 9315, 6933, 1114, 12265, 12267, 5827, 5308, 2]
+// Dependencies: [19, 17, 1391, 21, 5299, 575, 1382, 1258, 10695, 9315, 6933, 1114, 12308, 12310, 5827, 5308, 2]
 
-// Module 12264 (NewMessagesTagListInput)
+// Module 12307 (NewMessagesTagListInput)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

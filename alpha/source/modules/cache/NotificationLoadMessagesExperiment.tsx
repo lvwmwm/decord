@@ -1,9 +1,9 @@
-// Module ID: 21249
-// Function ID: 21250
+// Module ID: 21255
+// Function ID: 21256
 // Name: NotificationLoadMessagesExperiment
 // Dependencies: [1455, 2]
 
-// Module 21249 (NotificationLoadMessagesExperiment)
+// Module 21255 (NotificationLoadMessagesExperiment)
 import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 

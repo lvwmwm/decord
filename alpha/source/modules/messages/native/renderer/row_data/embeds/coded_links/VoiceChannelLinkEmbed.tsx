@@ -1,10 +1,10 @@
-// Module ID: 15180
-// Function ID: 15181
+// Module ID: 15225
+// Function ID: 15226
 // Name: VoiceChannelLinkEmbed
 // Dependencies: [32, 17, 5169, 5151, 5163, 5231, 5241, 1391, 1071, 5939, 8518, 1418, 1382, 1114, 6822, 5924, 2]
 // Exports: createVoiceChannelLinkEmbed
 
-// Module 15180 (VoiceChannelLinkEmbed)
+// Module 15225 (VoiceChannelLinkEmbed)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;

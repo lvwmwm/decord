@@ -1,9 +1,9 @@
-// Module ID: 11362
-// Function ID: 11363
+// Module ID: 11405
+// Function ID: 11406
 // Name: MentionGuardUtils
 // Dependencies: [32, 7871, 5231, 1071, 38, 8722, 2]
 
-// Module 11362 (MentionGuardUtils)
+// Module 11405 (MentionGuardUtils)
 import _modDef38 from "module_38" /* 38 */;
 import MessageParserDefault from "MessageParser" /* 8722 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

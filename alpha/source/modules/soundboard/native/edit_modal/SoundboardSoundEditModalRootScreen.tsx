@@ -1,12 +1,12 @@
-// Module ID: 20877
-// Function ID: 20878
+// Module ID: 20883
+// Function ID: 20884
 // Name: SoundboardSoundEditModalRootScreen
-// Dependencies: [5, 32, 19, 17, 6812, 1394, 21, 5299, 575, 20878, 20879, 8967, 5836, 1150, 8929, 1508, 7412, 20872, 12127, 5981, 6017, 6952, 7993, 1114, 20880, 7037, 5827, 6933, 11816, 7700, 1418, 9605, 14701, 5841, 2]
+// Dependencies: [5, 32, 19, 17, 6812, 1394, 21, 5299, 575, 20884, 20885, 8967, 5836, 1150, 8929, 1508, 7412, 20878, 12170, 5981, 6017, 6952, 7993, 1114, 20886, 7037, 5827, 6933, 11859, 7700, 1418, 9605, 14746, 5841, 2]
 // Exports: default
 
-// Module 20877 (SoundboardSoundEditModalRootScreen)
+// Module 20883 (SoundboardSoundEditModalRootScreen)
 import nativeDefault from "native" /* 575 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11816 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11859 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;

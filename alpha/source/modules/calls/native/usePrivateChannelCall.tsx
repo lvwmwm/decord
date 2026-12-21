@@ -1,10 +1,10 @@
-// Module ID: 16303
-// Function ID: 16304
+// Module ID: 16308
+// Function ID: 16309
 // Name: usePrivateChannelCall
 // Dependencies: [5, 19, 5151, 504, 1114, 10705, 8091, 2]
 // Exports: default
 
-// Module 16303 (usePrivateChannelCall)
+// Module 16308 (usePrivateChannelCall)
 import intl3 from "intl" /* 1114 */;
 import getPrivateChannelCallDefault from "getPrivateChannelCall" /* 10705 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;

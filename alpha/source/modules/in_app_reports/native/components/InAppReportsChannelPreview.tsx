@@ -1,10 +1,10 @@
-// Module ID: 15347
-// Function ID: 15348
+// Module ID: 15352
+// Function ID: 15353
 // Name: InAppReportsChannelPreview
 // Dependencies: [19, 17, 5163, 21, 5299, 575, 5924, 504, 5296, 5827, 1114, 6775, 6893, 2]
 // Exports: default
 
-// Module 15347 (InAppReportsChannelPreview)
+// Module 15352 (InAppReportsChannelPreview)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;

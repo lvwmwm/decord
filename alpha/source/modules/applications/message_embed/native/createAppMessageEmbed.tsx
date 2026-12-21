@@ -1,10 +1,10 @@
-// Module ID: 13261
-// Function ID: 13262
+// Module ID: 13306
+// Function ID: 13307
 // Name: createAppMessageEmbed
-// Dependencies: [32, 1391, 7870, 2173, 1507, 13262, 7735, 13263, 8518, 1114, 13264, 11041, 7869, 11040, 13265, 13267, 1418, 1383, 13268, 11034, 7761, 8385, 5893, 1634, 12720, 7768, 6017, 1258, 2]
+// Dependencies: [32, 1391, 7870, 2173, 1507, 13307, 7735, 13308, 8518, 1114, 13309, 11084, 7869, 11083, 13310, 13312, 1418, 1383, 13313, 11077, 7761, 8385, 5893, 1634, 12765, 7768, 6017, 1258, 2]
 // Exports: createAppMessageEmbed, getAppLinkGateResult, handleTapAppMessageEmbed
 
-// Module 13261 (createAppMessageEmbed)
+// Module 13306 (createAppMessageEmbed)
 import intl7 from "intl" /* 1114 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import URLUtilsDefault from "URLUtils" /* 1383 */;
@@ -20,16 +20,16 @@ import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7869 */;
 import ApplicationAssetsStore2 from "ApplicationAssetsStore" /* 7870 */;
 import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8385 */;
 import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8518 */;
-import GamesActionCreatorsDefault from "GamesActionCreators" /* 11034 */;
-import getFrameSurfaces from "getFrameSurfaces" /* 11040 */;
-import AppLauncherUtils from "AppLauncherUtils" /* 11041 */;
-import ApplicationUtils from "ApplicationUtils" /* 12720 */;
-import CodedLinksConstants from "CodedLinksConstants" /* 13262 */;
-import ContentClassificationVisibility from "ContentClassificationVisibility" /* 13263 */;
-import CodedLinksTypes from "CodedLinksTypes" /* 13264 */;
-import getPlayInContext from "getPlayInContext" /* 13265 */;
-import nativeAppMessageEmbedUtil from "nativeAppMessageEmbedUtil" /* 13267 */;
-import activityBookmarkUtils from "activityBookmarkUtils" /* 13268 */;
+import GamesActionCreatorsDefault from "GamesActionCreators" /* 11077 */;
+import getFrameSurfaces from "getFrameSurfaces" /* 11083 */;
+import AppLauncherUtils from "AppLauncherUtils" /* 11084 */;
+import ApplicationUtils from "ApplicationUtils" /* 12765 */;
+import CodedLinksConstants from "CodedLinksConstants" /* 13307 */;
+import ContentClassificationVisibility from "ContentClassificationVisibility" /* 13308 */;
+import CodedLinksTypes from "CodedLinksTypes" /* 13309 */;
+import getPlayInContext from "getPlayInContext" /* 13310 */;
+import nativeAppMessageEmbedUtil from "nativeAppMessageEmbedUtil" /* 13312 */;
+import activityBookmarkUtils from "activityBookmarkUtils" /* 13313 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import UserStore from "UserStore" /* 1391 */;
 import ApplicationStore from "ApplicationStore" /* 2173 */;

@@ -1,9 +1,9 @@
-// Module ID: 20706
-// Function ID: 20707
+// Module ID: 20712
+// Function ID: 20713
 // Name: RTCReconnectTimeoutManager
 // Dependencies: [5495, 7687, 6141, 2]
 
-// Module 20706 (RTCReconnectTimeoutManager)
+// Module 20712 (RTCReconnectTimeoutManager)
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6141 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5495 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;

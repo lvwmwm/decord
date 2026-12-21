@@ -1,10 +1,10 @@
-// Module ID: 12550
-// Function ID: 12551
+// Module ID: 12593
+// Function ID: 12594
 // Name: SummaryActionSheet
-// Dependencies: [19, 17, 5151, 6235, 11969, 1071, 21, 5736, 12550, 2127, 5299, 575, 7845, 12364, 6017, 1114, 5915, 9090, 8346, 8374, 5444, 11, 1100, 7720, 7692, 12551, 5827, 12553, 10834, 12554, 8523, 2]
+// Dependencies: [19, 17, 5151, 6235, 12012, 1071, 21, 5736, 12593, 2127, 5299, 575, 7845, 12407, 6017, 1114, 5915, 9090, 8346, 8374, 5444, 11, 1100, 7720, 7692, 12594, 5827, 12596, 10834, 12597, 8523, 2]
 // Exports: default, openSummaryDividerActionSheet
 
-// Module 12550 (SummaryActionSheet)
+// Module 12593 (SummaryActionSheet)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -21,7 +21,7 @@ import showShareActionSheet from "showShareActionSheet" /* 9090 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import MessageStore from "MessageStore" /* 6235 */;
-import SummaryStore from "SummaryStore" /* 11969 */;
+import SummaryStore from "SummaryStore" /* 12012 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5299 */;
@@ -97,7 +97,7 @@ export default function SummaryActionSheet(summary) {
       const openLazy = tmp(5736).openLazy;
       let guild_id1;
       ActionSheetActionCreatorsDefault;
-      const tmp8 = asyncRequire(12364, tmp2.paths);
+      const tmp8 = asyncRequire(12407, tmp2.paths);
       if (channel != null) {
         guild_id1 = tmp4.guild_id;
       }
@@ -222,7 +222,7 @@ export function openSummaryDividerActionSheet(channelId, summaryId) {
     const _HermesInternal = HermesInternal;
     ActionSheetActionCreatorsDefault;
     const obj = { summary: findSummaryResult };
-    const tmp6 = asyncRequire(12550, dependencyMap.paths);
+    const tmp6 = asyncRequire(12593, dependencyMap.paths);
     openLazy(tmp6, "SummaryDivider" + summaryId, obj);
   }
 }

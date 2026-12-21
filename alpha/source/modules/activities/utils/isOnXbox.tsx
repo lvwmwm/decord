@@ -1,10 +1,10 @@
-// Module ID: 16057
-// Function ID: 16058
+// Module ID: 16062
+// Function ID: 16063
 // Name: isOnXbox
 // Dependencies: [2152, 8010, 2]
 // Exports: default
 
-// Module 16057 (isOnXbox)
+// Module 16062 (isOnXbox)
 import Constants from "Constants" /* 2152 */;
 import ActivityGamePlatforms from "ActivityGamePlatforms" /* 8010 */;
 import size from "module_2" /* 2 */;

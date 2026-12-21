@@ -1,15 +1,15 @@
-// Module ID: 11007
-// Function ID: 11008
+// Module ID: 11050
+// Function ID: 11051
 // Name: conjureSettingsConnection
-// Dependencies: [5, 7950, 572, 7966, 11008, 559, 11010, 11004, 2]
+// Dependencies: [5, 7950, 572, 7966, 11051, 559, 11053, 11047, 2]
 // Exports: requestProjectRebuild, retryFailedOverlayProjectSettings, submitProjectSettings
 
-// Module 11007 (conjureSettingsConnection)
+// Module 11050 (conjureSettingsConnection)
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7966 */;
-import conjureWorkerFetch from "conjureWorkerFetch" /* 11008 */;
-import conjureSettingsSaveError2 from "conjureSettingsSaveError" /* 11010 */;
+import conjureWorkerFetch from "conjureWorkerFetch" /* 11051 */;
+import conjureSettingsSaveError2 from "conjureSettingsSaveError" /* 11053 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ConjureSettingsStore from "ConjureSettingsStore" /* 7950 */;
 import size from "module_2" /* 2 */;

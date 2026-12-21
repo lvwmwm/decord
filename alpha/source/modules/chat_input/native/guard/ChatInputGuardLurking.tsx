@@ -1,9 +1,9 @@
-// Module ID: 13727
-// Function ID: 13728
+// Module ID: 13772
+// Function ID: 13773
 // Name: ChatInputGuardLurking
-// Dependencies: [19, 5232, 5151, 13286, 1071, 21, 504, 1100, 5687, 11921, 10818, 1198, 9087, 6702, 6706, 13720, 1114, 2]
+// Dependencies: [19, 5232, 5151, 13331, 1071, 21, 504, 1100, 5687, 11964, 10818, 1198, 9087, 6702, 6706, 13765, 1114, 2]
 
-// Module 13727 (ChatInputGuardLurking)
+// Module 13772 (ChatInputGuardLurking)
 import Fragment from "Fragment" /* 21 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5687 */;
@@ -11,8 +11,8 @@ import GuildActionCreatorsDefault from "GuildActionCreators" /* 6702 */;
 import JoinGuildRefusedError from "JoinGuildRefusedError" /* 6706 */;
 import GuildDiscoveryUtilsAll from "GuildDiscoveryUtils" /* 9087 */;
 import HubProgressActionCreators from "HubProgressActionCreators" /* 10818 */;
-import showChannelFollowingActionSheet from "showChannelFollowingActionSheet" /* 11921 */;
-import ChatInputConstants from "ChatInputConstants" /* 13286 */;
+import showChannelFollowingActionSheet from "showChannelFollowingActionSheet" /* 11964 */;
+import ChatInputConstants from "ChatInputConstants" /* 13331 */;
 import react from "react" /* 19 */;
 import LurkingStore from "LurkingStore" /* 5232 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
@@ -99,7 +99,7 @@ const memoResult = react.memo(function ChatInputGuardLurking(channel) {
     type = lurkingSource.type;
   }
   if (type === constants2.DIRECTORY_ENTRY) {
-    guildId(13720);
+    guildId(13765);
     const intl9 = tmp2(1114).intl;
     const intl10 = tmp2(1114).intl;
     const intl11 = tmp2(1114).intl;
@@ -107,7 +107,7 @@ const memoResult = react.memo(function ChatInputGuardLurking(channel) {
   } else {
     let obj9;
     const tmp15 = jsx;
-    const tmp17 = guildId(13720);
+    const tmp17 = guildId(13765);
     if (null != channel.pendingGameProfileReturn) {
       let obj3 = { type: "button-action", message: intl6.string(tmp2(1114).t.G42YmG), buttonSecondaryText: intl7.string(tmp2(1114).t.DjifDP), buttonSecondaryOnPress: null, buttonSecondaryLoading: null, buttonPrimaryText: intl8.string(tmp2(1114).t.RLch70), buttonPrimaryOnPress: callback2 };
       intl6 = tmp2(1114).intl;

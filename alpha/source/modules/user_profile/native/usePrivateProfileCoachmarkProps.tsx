@@ -1,17 +1,17 @@
-// Module ID: 19036
-// Function ID: 19037
+// Module ID: 19041
+// Function ID: 19042
 // Name: usePrivateProfileCoachmarkProps
-// Dependencies: [19, 17, 1071, 5146, 21, 5299, 19037, 1198, 1114, 8414, 5127, 5135, 8341, 2]
+// Dependencies: [19, 17, 1071, 5146, 21, 5299, 19042, 1198, 1114, 8414, 5127, 5135, 8341, 2]
 // Exports: usePrivateProfileCoachmarkProps
 
-// Module 19036 (usePrivateProfileCoachmarkProps)
+// Module 19041 (usePrivateProfileCoachmarkProps)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1114 */;
 import dismissible_content from "dismissible_content" /* 5135 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5146 */;
-import PrivateProfileAbstractUI from "PrivateProfileAbstractUI" /* 19037 */;
+import PrivateProfileAbstractUI from "PrivateProfileAbstractUI" /* 19042 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;

@@ -1,9 +1,9 @@
-// Module ID: 13285
-// Function ID: 13286
+// Module ID: 13330
+// Function ID: 13331
 // Name: VoiceMessageConstants
 // Dependencies: [2]
 
-// Module 13285 (VoiceMessageConstants)
+// Module 13330 (VoiceMessageConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/voice_messages/VoiceMessageConstants.tsx");

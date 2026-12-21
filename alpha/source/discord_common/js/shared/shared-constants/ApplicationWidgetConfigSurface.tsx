@@ -1,9 +1,9 @@
-// Module ID: 10970
-// Function ID: 10971
+// Module ID: 10969
+// Function ID: 10970
 // Name: ApplicationWidgetConfigSurface
 // Dependencies: [2]
 
-// Module 10970 (ApplicationWidgetConfigSurface)
+// Module 10969 (ApplicationWidgetConfigSurface)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ApplicationWidgetConfigSurface.tsx");

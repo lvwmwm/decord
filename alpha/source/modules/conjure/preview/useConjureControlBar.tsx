@@ -1,10 +1,10 @@
-// Module ID: 19442
-// Function ID: 19443
+// Module ID: 19448
+// Function ID: 19449
 // Name: useConjureControlBar
 // Dependencies: [32, 19, 7877, 7936, 504, 2]
 // Exports: useConjureControlPhase, useConjureControlStop
 
-// Module 19442 (useConjureControlBar)
+// Module 19448 (useConjureControlBar)
 import ConjureConnectionStore from "ConjureConnectionStore" /* 7936 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

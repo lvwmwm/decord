@@ -1,15 +1,15 @@
-// Module ID: 21012
-// Function ID: 21013
+// Module ID: 21018
+// Function ID: 21019
 // Name: GameOrganizationCard
-// Dependencies: [19, 21, 575, 5299, 12510, 6926, 5826, 12513, 5827, 6023, 7748, 6881, 1114, 2706, 2]
+// Dependencies: [19, 21, 575, 5299, 12553, 6926, 5826, 12556, 5827, 6023, 7748, 6881, 1114, 2706, 2]
 // Exports: default
 
-// Module 21012 (GameOrganizationCard)
+// Module 21018 (GameOrganizationCard)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import FastImageDefault from "FastImage" /* 6023 */;
-import getGameOrganizationGameDisplay from "getGameOrganizationGameDisplay" /* 12510 */;
-import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12513 */;
+import getGameOrganizationGameDisplay from "getGameOrganizationGameDisplay" /* 12553 */;
+import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12556 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5299 */;

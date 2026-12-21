@@ -1,10 +1,10 @@
-// Module ID: 19170
-// Function ID: 19171
+// Module ID: 19175
+// Function ID: 19176
 // Name: Notifications
-// Dependencies: [19, 17, 10520, 5146, 21, 5299, 575, 5445, 7393, 19171, 7692, 6933, 1114, 16915, 5827, 19172, 11872, 19173, 12326, 7734, 7761, 9836, 6958, 7728, 19177, 19178, 14083, 12536, 5440, 1636, 18625, 10701, 5332, 2]
+// Dependencies: [19, 17, 10520, 5146, 21, 5299, 575, 5445, 7393, 19176, 7692, 6933, 1114, 16920, 5827, 19177, 11915, 19178, 12369, 7734, 7761, 9836, 6958, 7728, 19182, 19183, 14128, 12579, 5440, 1636, 18630, 10701, 5332, 2]
 // Exports: ThemedNotificationsModal
 
-// Module 19170 (Notifications)
+// Module 19175 (Notifications)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
@@ -19,15 +19,15 @@ import useAnalyticsLocations from "useAnalyticsLocations" /* 7734 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7761 */;
 import MainTabsConstants from "MainTabsConstants" /* 10520 */;
 import ThemedGradientDefault from "ThemedGradient" /* 10701 */;
-import useAppFrameDefault from "useAppFrame" /* 12326 */;
-import TTIFirstContentfulPaint from "TTIFirstContentfulPaint" /* 12536 */;
-import VoicePanelDockScrimDefault from "VoicePanelDockScrim" /* 14083 */;
-import TabsPerformanceTracker from "TabsPerformanceTracker" /* 18625 */;
-import useForLaterCoachmarkDefault from "useForLaterCoachmark" /* 19171 */;
-import ForLaterOpenActionButtonDefault from "ForLaterOpenActionButton" /* 19172 */;
-import NotificationCenterActionButtonDefault from "NotificationCenterActionButton" /* 19173 */;
-import NotificationCenterPermissionNudgeDefault from "NotificationCenterPermissionNudge" /* 19177 */;
-import NotificationCenterForYou from "NotificationCenterForYou" /* 19178 */;
+import useAppFrameDefault from "useAppFrame" /* 12369 */;
+import TTIFirstContentfulPaint from "TTIFirstContentfulPaint" /* 12579 */;
+import VoicePanelDockScrimDefault from "VoicePanelDockScrim" /* 14128 */;
+import TabsPerformanceTracker from "TabsPerformanceTracker" /* 18630 */;
+import useForLaterCoachmarkDefault from "useForLaterCoachmark" /* 19176 */;
+import ForLaterOpenActionButtonDefault from "ForLaterOpenActionButton" /* 19177 */;
+import NotificationCenterActionButtonDefault from "NotificationCenterActionButton" /* 19178 */;
+import NotificationCenterPermissionNudgeDefault from "NotificationCenterPermissionNudge" /* 19182 */;
+import NotificationCenterForYou from "NotificationCenterForYou" /* 19183 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5299 */;

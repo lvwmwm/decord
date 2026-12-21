@@ -1,15 +1,15 @@
-// Module ID: 18913
-// Function ID: 18914
+// Module ID: 18918
+// Function ID: 18919
 // Name: useWaterwheelsDiscoverFeed
-// Dependencies: [32, 19, 1249, 9059, 502, 1391, 9072, 9071, 504, 9073, 9068, 18914, 18917, 18918, 2]
+// Dependencies: [32, 19, 1249, 9059, 502, 1391, 9072, 9071, 504, 9073, 9068, 18919, 18922, 18923, 2]
 // Exports: default, useWaterwheelsDiscoverInitialRequest
 
-// Module 18913 (useWaterwheelsDiscoverFeed)
+// Module 18918 (useWaterwheelsDiscoverFeed)
 import DiscoverRequestState from "DiscoverRequestState" /* 9068 */;
 import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9071 */;
-import useWaterwheelsCardEligibilityDefault from "useWaterwheelsCardEligibility" /* 18914 */;
-import WaterwheelsDiscoverFeedState from "WaterwheelsDiscoverFeedState" /* 18917 */;
-import useWaterwheelsDiscoverGameMetadataDefault from "useWaterwheelsDiscoverGameMetadata" /* 18918 */;
+import useWaterwheelsCardEligibilityDefault from "useWaterwheelsCardEligibility" /* 18919 */;
+import WaterwheelsDiscoverFeedState from "WaterwheelsDiscoverFeedState" /* 18922 */;
+import useWaterwheelsDiscoverGameMetadataDefault from "useWaterwheelsDiscoverGameMetadata" /* 18923 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
@@ -119,7 +119,7 @@ export default function useWaterwheelsDiscoverFeed(arg0) {
     }
   }
   if (tmp7) {
-    const tmpResult = tmp(18917);
+    const tmpResult = tmp(18922);
     str2 = tmpResult.getWaterwheelsDiscoverFeedStatus(tmp15, arr3.length);
   } else {
     str2 = "loading";

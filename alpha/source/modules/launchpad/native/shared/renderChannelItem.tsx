@@ -1,10 +1,10 @@
-// Module ID: 19829
-// Function ID: 19830
+// Module ID: 19835
+// Function ID: 19836
 // Name: renderChannelItem
-// Dependencies: [19, 17, 5163, 5241, 1391, 6168, 21, 9339, 1114, 5299, 575, 19830, 504, 6775, 13492, 9174, 19831, 10137, 19833, 5924, 2]
+// Dependencies: [19, 17, 5163, 5241, 1391, 6168, 21, 9339, 1114, 5299, 575, 19836, 504, 6775, 13537, 9174, 19837, 10137, 19839, 5924, 2]
 // Exports: default, getChannelAccessibilityProps
 
-// Module 19829 (renderChannelItem)
+// Module 19835 (renderChannelItem)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
@@ -13,9 +13,9 @@ import ReadStateConstants from "ReadStateConstants" /* 6168 */;
 import GuildIconDefault from "GuildIcon" /* 6775 */;
 import NotificationCenterUtils from "NotificationCenterUtils" /* 9174 */;
 import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9339 */;
-import getLayoutStylesDefault from "getLayoutStyles" /* 19830 */;
-import renderChannelWrapperDefault from "renderChannelWrapper" /* 19831 */;
-import renderChannelContentDefault from "renderChannelContent" /* 19833 */;
+import getLayoutStylesDefault from "getLayoutStyles" /* 19836 */;
+import renderChannelWrapperDefault from "renderChannelWrapper" /* 19837 */;
+import renderChannelContentDefault from "renderChannelContent" /* 19839 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5163 */;
 import RelationshipStore from "RelationshipStore" /* 5241 */;
@@ -39,7 +39,7 @@ function LaunchpadChannelIcon(channel) {
   const obj = channel(504);
   const stateFromStores = obj.useStateFromStores(items, () => GuildStore.getGuild(channel.guild_id));
   obj4 = { guild: stateFromStores, size: tmp2.icon.guildBadgeIconSize };
-  items1 = [closure_8(View, obj3), closure_8(channel(13492).ChannelIcon, { channel, size: "sm", wrapperSize: 32 })];
+  items1 = [closure_8(View, obj3), closure_8(channel(13537).ChannelIcon, { channel, size: "sm", wrapperSize: 32 })];
   return closure_10(closure_9, obj2);
 }
 const View = react_native.View;

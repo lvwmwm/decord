@@ -1,10 +1,10 @@
-// Module ID: 11209
-// Function ID: 11210
+// Module ID: 11252
+// Function ID: 11253
 // Name: ChannelVisibilityUtils
 // Dependencies: [8378, 5203, 5669, 2]
 // Exports: isChannelCurrentlyVisible
 
-// Module 11209 (ChannelVisibilityUtils)
+// Module 11252 (ChannelVisibilityUtils)
 import ChannelSectionStore from "ChannelSectionStore" /* 8378 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5669 */;

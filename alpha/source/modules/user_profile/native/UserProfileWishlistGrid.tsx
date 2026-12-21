@@ -1,10 +1,10 @@
-// Module ID: 16276
-// Function ID: 16277
+// Module ID: 16281
+// Function ID: 16282
 // Name: UserProfileWishlistGrid
-// Dependencies: [5, 32, 19, 17, 8422, 14190, 8870, 8873, 8871, 1391, 6696, 7925, 8863, 1071, 1073, 1393, 21, 3, 5299, 575, 5332, 5306, 5827, 1114, 16103, 8977, 7734, 10576, 10211, 504, 16254, 8803, 16187, 8894, 16277, 16278, 16279, 16280, 16283, 5445, 6018, 5736, 12488, 2182, 8693, 5735, 10558, 7761, 1362, 10507, 7823, 10635, 5879, 2195, 8421, 14162, 9689, 5115, 8805, 16284, 2127, 6040, 5841, 14078, 8173, 10130, 14188, 7933, 2]
+// Dependencies: [5, 32, 19, 17, 8422, 14235, 8870, 8873, 8871, 1391, 6696, 7925, 8863, 1071, 1073, 1393, 21, 3, 5299, 575, 5332, 5306, 5827, 1114, 16108, 8977, 7734, 10576, 10211, 504, 16259, 8803, 16192, 8894, 16282, 16283, 16284, 16285, 16288, 5445, 6018, 5736, 12531, 2182, 8693, 5735, 10558, 7761, 1362, 10507, 7823, 10635, 5879, 2195, 8421, 14207, 9689, 5115, 8805, 16289, 2127, 6040, 5841, 14123, 8173, 10130, 14233, 7933, 2]
 // Exports: default
 
-// Module 16276 (UserProfileWishlistGrid)
+// Module 16281 (UserProfileWishlistGrid)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -23,7 +23,7 @@ import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8422 */;
-import SentGiftsStore from "SentGiftsStore" /* 14190 */;
+import SentGiftsStore from "SentGiftsStore" /* 14235 */;
 import WishlistStore from "WishlistStore" /* 8870 */;
 import UserStore from "UserStore" /* 1391 */;
 import SKUStore from "SKUStore" /* 6696 */;
@@ -131,7 +131,7 @@ export default function UserProfileWishlistGrid(wishlistId) {
   let stringResult;
   let tmp38;
   let tmp5;
-  const f113177 = () => {
+  const f113222 = () => {
     set = new Set();
     return set;
   };
@@ -317,10 +317,10 @@ export default function UserProfileWishlistGrid(wishlistId) {
     userId1 = stateFromStores.userId;
   }
   closure_16 = tmp2Result7({ ownerId: userId1, wishlistId, isVisible });
-  [c17, c18] = analyticsLocations(obj12.useState(f113177), 2);
+  [c17, c18] = analyticsLocations(obj12.useState(f113222), 2);
   let obj4 = { wishlistId, onAction: trackUserProfileWishlistAction, productLines: tmp38, isVisible };
   tmp38 = null;
-  analyticsLocations(obj12.useState(f113177), 2);
+  analyticsLocations(obj12.useState(f113222), 2);
   const tmp2Result8 = tmp2(tmp3[38]);
   if (null != stateFromStores) {
     tmp38 = memo(stateFromStores);
@@ -679,7 +679,7 @@ export default function UserProfileWishlistGrid(wishlistId) {
     tmp(obj);
     const obj2 = ActionSheetActionCreatorsDefault;
     const obj3 = { wishlistId: tmp2, analyticsContext: context, analyticsLocations };
-    obj2.openLazy(asyncRequire(16284, dependencyMap.paths), "EditWishlistActionSheet", obj3, "stack");
+    obj2.openLazy(asyncRequire(16289, dependencyMap.paths), "EditWishlistActionSheet", obj3, "stack");
   }, items15);
   const callback1 = obj12.useCallback(() => {
     let items;

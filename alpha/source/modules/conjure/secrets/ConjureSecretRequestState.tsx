@@ -1,10 +1,10 @@
-// Module ID: 19489
-// Function ID: 19490
+// Module ID: 19495
+// Function ID: 19496
 // Name: ConjureSecretRequestState
 // Dependencies: [32, 19, 1114, 4434, 7878, 2]
 // Exports: secretRequestStatuses, useSecretRequestStatusChanged
 
-// Module 19489 (ConjureSecretRequestState)
+// Module 19495 (ConjureSecretRequestState)
 import intl3 from "intl" /* 1114 */;
 import _modDef4434 from "module_4434" /* 4434 */;
 import conjureChatTurns from "conjureChatTurns" /* 7878 */;

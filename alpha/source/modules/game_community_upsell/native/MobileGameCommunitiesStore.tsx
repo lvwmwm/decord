@@ -1,9 +1,9 @@
-// Module ID: 18130
-// Function ID: 18131
+// Module ID: 18135
+// Function ID: 18136
 // Name: MobileGameCommunitiesStore
 // Dependencies: [9087, 504, 572, 2]
 
-// Module 18130 (MobileGameCommunitiesStore)
+// Module 18135 (MobileGameCommunitiesStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GuildDiscoveryUtils from "GuildDiscoveryUtils" /* 9087 */;

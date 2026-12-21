@@ -1,17 +1,17 @@
-// Module ID: 12611
-// Function ID: 12612
+// Module ID: 12654
+// Function ID: 12655
 // Name: checkGameOrganizationJoinEligibility
-// Dependencies: [5, 11855, 5203, 12477, 11851, 11852, 12612, 12613, 2]
+// Dependencies: [5, 11898, 5203, 12520, 11894, 11895, 12655, 12656, 2]
 // Exports: default
 
-// Module 12611 (checkGameOrganizationJoinEligibility)
-import withGameOrganizationJoinFlowPendingDefault from "withGameOrganizationJoinFlowPending" /* 12612 */;
+// Module 12654 (checkGameOrganizationJoinEligibility)
+import withGameOrganizationJoinFlowPendingDefault from "withGameOrganizationJoinFlowPending" /* 12655 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 11855 */;
+import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 11898 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
-import GameOrganizationCharacterEligibilityStore from "GameOrganizationCharacterEligibilityStore" /* 12477 */;
-import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11851 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11852 */;
+import GameOrganizationCharacterEligibilityStore from "GameOrganizationCharacterEligibilityStore" /* 12520 */;
+import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11894 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11895 */;
 import size from "module_2" /* 2 */;
 
 let c3, c4, invite;

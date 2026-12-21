@@ -1,18 +1,18 @@
-// Module ID: 11042
-// Function ID: 11043
+// Module ID: 11085
+// Function ID: 11086
 // Name: AppLauncherStore
-// Dependencies: [11043, 504, 572, 2]
+// Dependencies: [11086, 504, 572, 2]
 
-// Module 11042 (AppLauncherStore)
+// Module 11085 (AppLauncherStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import AppLauncherTypes from "AppLauncherTypes" /* 11043 */;
+import AppLauncherTypes from "AppLauncherTypes" /* 11086 */;
 import size from "module_2" /* 2 */;
 
 function handleDismissWithDismissed() {
   let DISMISSED = AppLauncherTypes.AppLauncherCloseReason.DISMISSED;
   if (DISMISSED === undefined) {
-    DISMISSED = tmp(11043).AppLauncherCloseReason.DISMISSED;
+    DISMISSED = tmp(11086).AppLauncherCloseReason.DISMISSED;
   }
   obj.show = false;
   obj.entrypoint = AppLauncherTypes.AppLauncherEntrypoint.NONE;
@@ -23,7 +23,7 @@ function handleDismissWithDismissed() {
 function handleSetActiveCommand() {
   let DISMISSED = AppLauncherTypes.AppLauncherCloseReason.COMMAND;
   if (DISMISSED === undefined) {
-    DISMISSED = tmp(11043).AppLauncherCloseReason.DISMISSED;
+    DISMISSED = tmp(11086).AppLauncherCloseReason.DISMISSED;
   }
   obj.show = false;
   obj.entrypoint = AppLauncherTypes.AppLauncherEntrypoint.NONE;

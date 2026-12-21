@@ -1,14 +1,14 @@
-// Module ID: 13908
-// Function ID: 13909
+// Module ID: 13953
+// Function ID: 13954
 // Name: ProvisionalAccountExplainer
-// Dependencies: [19, 17, 21, 5299, 575, 13909, 13910, 6926, 5827, 1114, 7041, 7785, 2]
+// Dependencies: [19, 17, 21, 5299, 575, 13954, 13955, 6926, 5827, 1114, 7041, 7785, 2]
 // Exports: ChatProvisionalAccountExplainerCard, UserProfileProvisionalAccountExplainerCard
 
-// Module 13908 (ProvisionalAccountExplainer)
+// Module 13953 (ProvisionalAccountExplainer)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import UserProfileCardDefault from "UserProfileCard" /* 7785 */;
-import ApplicationIconAndNameDefault from "ApplicationIconAndName" /* 13909 */;
+import ApplicationIconAndNameDefault from "ApplicationIconAndName" /* 13954 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5299 */;
@@ -44,7 +44,7 @@ export function ChatProvisionalAccountExplainerCard(iconSize) {
     const obj = { application, textVariant, iconSize };
     return hasOwnProperty(ApplicationIconAndNameDefault, obj, application.id);
   }, items);
-  const obj = iconSize(13910);
+  const obj = iconSize(13955);
   const provisionalAccountExplanationText = obj.useProvisionalAccountExplanationText({ userId, renderApplicationName: callback });
   const obj2 = { style: items1, children: items3 };
   items1 = [tmp.chatContainer, style];
@@ -70,7 +70,7 @@ export function UserProfileProvisionalAccountExplainerCard(iconSize) {
     const obj = { application, textVariant, iconSize };
     return hasOwnProperty(ApplicationIconAndNameDefault, obj, application.id);
   }, items);
-  let obj = iconSize(13910);
+  let obj = iconSize(13955);
   const provisionalAccountExplanationText = obj.useProvisionalAccountExplanationText({ userId, renderApplicationName: callback });
   const obj2 = { style, title: intl.string(iconSize(1114).t.Iyka0U), titleIcon: closure_5(iconSize(7041).CircleErrorIcon, { size: "xs", color: "text-default" }), children: closure_5(iconSize(5827).Text, { variant: "body-md/normal", color: "text-default", children: provisionalAccountExplanationText }) };
   const tmp3 = UserProfileCardDefault;

@@ -1,9 +1,9 @@
-// Module ID: 12749
-// Function ID: 12750
+// Module ID: 12794
+// Function ID: 12795
 // Name: InteractionModalStore
 // Dependencies: [6244, 38, 8760, 1088, 6130, 504, 572, 2]
 
-// Module 12749 (InteractionModalStore)
+// Module 12794 (InteractionModalStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6130 */;
@@ -60,7 +60,7 @@ const obj2 = {
     let data;
     let obj;
     let preflight;
-    const f133830 = () => {
+    const f134032 = () => {
       let tmp2 = nonce === closure_1_0;
       const tmp = closure_1_0;
       if (tmp2) {
@@ -97,13 +97,13 @@ const obj2 = {
       };
       if (null != preflight) {
         const _setTimeout2 = setTimeout;
-        let timerId = setTimeout(f133830, 2 * tmp3(1088).Millis.MINUTE);
+        let timerId = setTimeout(f134032, 2 * tmp3(1088).Millis.MINUTE);
         const nextPromise = preflight.then(() => {
           let tmp;
           if (typeof startTimeout === "function") {
             let tmp2 = globalThis;
             const _setTimeout = setTimeout;
-            const timerId = setTimeout(f133830, tmp);
+            const timerId = setTimeout(f134032, tmp);
           } else {
             throw new TypeError("Trying to call a non-function");
           }
@@ -114,7 +114,7 @@ const obj2 = {
         });
       } else {
         let _setTimeout = setTimeout;
-        const timerId1 = setTimeout(f133830, 10 * tmp3(1088).Millis.SECOND);
+        const timerId1 = setTimeout(f134032, 10 * tmp3(1088).Millis.SECOND);
       }
       return true;
     } else {

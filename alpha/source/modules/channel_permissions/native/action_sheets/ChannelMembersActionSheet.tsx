@@ -1,10 +1,10 @@
-// Module ID: 12502
-// Function ID: 12503
+// Module ID: 12545
+// Function ID: 12546
 // Name: ChannelMembersActionSheet
-// Dependencies: [19, 17, 5151, 5212, 5206, 5163, 5231, 1071, 21, 5299, 575, 1636, 504, 1508, 5924, 12503, 9282, 1114, 7720, 7719, 6933, 5736, 8344, 12504, 10830, 8322, 12501, 11175, 8170, 7063, 9311, 5827, 2]
+// Dependencies: [19, 17, 5151, 5212, 5206, 5163, 5231, 1071, 21, 5299, 575, 1636, 504, 1508, 5924, 12546, 9282, 1114, 7720, 7719, 6933, 5736, 8344, 12547, 10830, 8322, 12544, 11218, 8170, 7063, 9311, 5827, 2]
 // Exports: default
 
-// Module 12502 (ChannelMembersActionSheet)
+// Module 12545 (ChannelMembersActionSheet)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -18,10 +18,10 @@ import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators"
 import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9282 */;
 import ChannelOverwritesItemDefault from "ChannelOverwritesItem" /* 9311 */;
 import SettingsIcon from "SettingsIcon" /* 10830 */;
-import GroupPlusIcon from "GroupPlusIcon" /* 11175 */;
-import channel_permissions_ChannelPermissionsUtils from "channel_permissions/ChannelPermissionsUtils" /* 12501 */;
-import AppChannelPermissionUtils from "AppChannelPermissionUtils" /* 12503 */;
-import ChannelDetailsUtils from "ChannelDetailsUtils" /* 12504 */;
+import GroupPlusIcon from "GroupPlusIcon" /* 11218 */;
+import channel_permissions_ChannelPermissionsUtils from "channel_permissions/ChannelPermissionsUtils" /* 12544 */;
+import AppChannelPermissionUtils from "AppChannelPermissionUtils" /* 12546 */;
+import ChannelDetailsUtils from "ChannelDetailsUtils" /* 12547 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import GuildMemberStore from "GuildMemberStore" /* 5212 */;

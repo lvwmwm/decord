@@ -1,10 +1,10 @@
-// Module ID: 11087
-// Function ID: 11088
+// Module ID: 11130
+// Function ID: 11131
 // Name: focusVoiceChannelActivity
 // Dependencies: [5479, 1071, 5871, 2]
 // Exports: default
 
-// Module 11087 (focusVoiceChannelActivity)
+// Module 11130 (focusVoiceChannelActivity)
 import Constants from "Constants" /* 1071 */;
 import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5871 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5479 */;

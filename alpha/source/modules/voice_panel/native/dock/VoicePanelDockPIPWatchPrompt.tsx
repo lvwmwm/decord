@@ -1,10 +1,10 @@
-// Module ID: 20413
-// Function ID: 20414
+// Module ID: 20419
+// Function ID: 20420
 // Name: VoicePanelDockPIPWatchPrompt
-// Dependencies: [19, 17, 5888, 1391, 1071, 21, 5299, 575, 11953, 7734, 7761, 12352, 1259, 20414, 504, 5923, 5332, 1661, 5853, 1714, 6778, 6940, 1114, 5827, 3554, 5841, 8173, 7008, 2]
+// Dependencies: [19, 17, 5888, 1391, 1071, 21, 5299, 575, 11996, 7734, 7761, 12395, 1259, 20420, 504, 5923, 5332, 1661, 5853, 1714, 6778, 6940, 1114, 5827, 3554, 5841, 8173, 7008, 2]
 // Exports: useVoicePanelDockWatchPromptActions
 
-// Module 20413 (VoicePanelDockPIPWatchPrompt)
+// Module 20419 (VoicePanelDockPIPWatchPrompt)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -13,7 +13,7 @@ import native from "native" /* 5332 */;
 import timing_timing from "timing/timing" /* 5853 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7734 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7761 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11953 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11996 */;
 import react from "react" /* 19 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5888 */;
 import UserStore from "UserStore" /* 1391 */;
@@ -61,7 +61,7 @@ function WatchPrompt(ownerId) {
   let tmp = closure_10();
   const tmp2 = cleanUp;
   let tmp3 = dependencyMap;
-  const context = sharedValue.useContext(cleanUp(11953));
+  const context = sharedValue.useContext(cleanUp(11996));
   const tmp5 = ownerId;
   ({ channelId, guildId } = context);
   let obj = ownerId(504);
@@ -70,7 +70,7 @@ function WatchPrompt(ownerId) {
   const stateFromStores = obj.useStateFromStores(items, () => UserStore.getUser(ownerId), items1);
   let obj2 = cleanUp(5923);
   const name = obj2.useName(guildId, channelId, stateFromStores);
-  const context1 = sharedValue.useContext(cleanUp(11953));
+  const context1 = sharedValue.useContext(cleanUp(11996));
   const channelId2 = context1.channelId;
   const guildId2 = context1.guildId;
   const tmp9 = cleanUp(7734);

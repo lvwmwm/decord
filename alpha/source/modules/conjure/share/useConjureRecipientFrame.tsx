@@ -1,10 +1,10 @@
-// Module ID: 12672
-// Function ID: 12673
+// Module ID: 12718
+// Function ID: 12719
 // Name: useConjureRecipientFrame
-// Dependencies: [5, 32, 19, 5480, 5481, 12673, 5482, 504, 9992, 1288, 7923, 2]
+// Dependencies: [5, 32, 19, 5480, 5481, 12706, 5482, 504, 9992, 1288, 7923, 2]
 // Exports: default
 
-// Module 12672 (useConjureRecipientFrame)
+// Module 12718 (useConjureRecipientFrame)
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5482 */;
 import leaveFrame from "leaveFrame" /* 7923 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -278,6 +278,7 @@ export default function useConjureRecipientFrame(channelId) {
   let obj3 = {
     frameId: tmp16,
     demo: tmp17,
+    attempt,
     retry() {
       let num = 0;
       if (null != stateFromStores) {
@@ -287,6 +288,10 @@ export default function useConjureRecipientFrame(channelId) {
         }
       }
       const obj = { attempt: attempt + 1, startAt: num };
+      closure_10(obj);
+    },
+    reset() {
+      const obj = { attempt: attempt + 1, startAt: 0 };
       closure_10(obj);
     },
     state: str2

@@ -1,10 +1,10 @@
-// Module ID: 17520
-// Function ID: 17521
+// Module ID: 17525
+// Function ID: 17526
 // Name: OrbsArcadeWindowUtils
 // Dependencies: [1114, 2]
 // Exports: formatOrbsArcadeTimeUntil
 
-// Module 17520 (OrbsArcadeWindowUtils)
+// Module 17525 (OrbsArcadeWindowUtils)
 import intl4 from "intl" /* 1114 */;
 import size from "module_2" /* 2 */;
 

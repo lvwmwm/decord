@@ -1,10 +1,10 @@
-// Module ID: 11107
-// Function ID: 11108
+// Module ID: 11150
+// Function ID: 11151
 // Name: openConjureHomeScreen
 // Dependencies: [5880, 5445, 9807, 2026, 5736, 5692, 2]
 // Exports: openConjureHomeScreenWhenReady
 
-// Module 11107 (openConjureHomeScreen)
+// Module 11150 (openConjureHomeScreen)
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2026 */;
 import RootNavigationRef from "RootNavigationRef" /* 5445 */;
 import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5692 */;
@@ -69,7 +69,7 @@ export default openConjureHomeScreen;
 export const CONJURE_HOME_LINK_WAIT_MS = 10000;
 export function openConjureHomeScreenWhenReady(projectId) {
   let closure_2;
-  const f132719 = () => {
+  const f132916 = () => {
     openConjureHomeScreen(projectId, { entryPoint: "deep_link" });
   };
   let closure_0 = projectId;
@@ -81,7 +81,7 @@ export function openConjureHomeScreenWhenReady(projectId) {
       const _clearTimeout = clearTimeout;
       clearTimeout(closure_2);
       const obj = RootNavigationRef;
-      const result = obj.runWhenRootNavigationReady(f132719);
+      const result = obj.runWhenRootNavigationReady(f132916);
     }
   }, 10000);
   let tmp = addPostConnectionCallback(() => {
@@ -94,7 +94,7 @@ export function openConjureHomeScreenWhenReady(projectId) {
       const result = obj.hasConjureGuildWithoutExposure(openConjureHomeScreen_str);
       if (result) {
         const obj2 = RootNavigationRef;
-        const result1 = obj2.runWhenRootNavigationReady(f132719);
+        const result1 = obj2.runWhenRootNavigationReady(f132916);
       }
     }
   });

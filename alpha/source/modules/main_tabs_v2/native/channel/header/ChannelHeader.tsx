@@ -1,22 +1,22 @@
-// Module ID: 14970
-// Function ID: 14971
+// Module ID: 15015
+// Function ID: 15016
 // Name: ChannelHeader
-// Dependencies: [19, 5151, 1071, 5157, 21, 1382, 5893, 12146, 1109, 5445, 563, 5970, 14971, 14972, 14975, 14980, 1114, 14981, 2]
+// Dependencies: [19, 5151, 1071, 5157, 21, 1382, 5893, 12189, 1109, 5445, 563, 5970, 15016, 15017, 15020, 15025, 1114, 15026, 2]
 // Exports: default, navigateToChannelDetails
 
-// Module 14970 (ChannelHeader)
+// Module 15015 (ChannelHeader)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import ChannelConstants from "ChannelConstants" /* 5157 */;
 import RootNavigationRef from "RootNavigationRef" /* 5445 */;
 import ChatInputUtils from "ChatInputUtils" /* 5893 */;
-import SwipeToMemberListUtils from "SwipeToMemberListUtils" /* 12146 */;
-import GuildRoleSubscriptionsChannelHeaderDefault from "GuildRoleSubscriptionsChannelHeader" /* 14971 */;
-import HomeChannelHeaderDefault from "HomeChannelHeader" /* 14972 */;
-import PrivateChannelHeaderDefault from "PrivateChannelHeader" /* 14975 */;
-import ForumChannelHeaderDefault from "ForumChannelHeader" /* 14980 */;
-import GuildChannelHeaderDefault from "GuildChannelHeader" /* 14981 */;
+import SwipeToMemberListUtils from "SwipeToMemberListUtils" /* 12189 */;
+import GuildRoleSubscriptionsChannelHeaderDefault from "GuildRoleSubscriptionsChannelHeader" /* 15016 */;
+import HomeChannelHeaderDefault from "HomeChannelHeader" /* 15017 */;
+import PrivateChannelHeaderDefault from "PrivateChannelHeader" /* 15020 */;
+import ForumChannelHeaderDefault from "ForumChannelHeader" /* 15025 */;
+import GuildChannelHeaderDefault from "GuildChannelHeader" /* 15026 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import size from "module_2" /* 2 */;

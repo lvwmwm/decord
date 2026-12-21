@@ -1,10 +1,10 @@
-// Module ID: 15682
-// Function ID: 15683
+// Module ID: 15687
+// Function ID: 15688
 // Name: ShareNavigator
-// Dependencies: [19, 21, 7436, 15683, 1114, 11792, 2]
+// Dependencies: [19, 21, 7436, 15688, 1114, 11835, 2]
 // Exports: default
 
-// Module 15682 (ShareNavigator)
+// Module 15687 (ShareNavigator)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
 import react from "react" /* 19 */;

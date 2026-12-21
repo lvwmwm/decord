@@ -1,10 +1,10 @@
-// Module ID: 12352
-// Function ID: 12353
+// Module ID: 12395
+// Function ID: 12396
 // Name: StreamActionCreators
-// Dependencies: [5, 5489, 12353, 12354, 5706, 5888, 502, 5151, 5163, 5203, 5491, 1071, 5885, 572, 5889, 38, 5915, 5871, 12355, 1288, 1088, 5674, 1267, 5705, 6141, 8091, 8093, 2]
+// Dependencies: [5, 5489, 12396, 12397, 5706, 5888, 502, 5151, 5163, 5203, 5491, 1071, 5885, 572, 5889, 38, 5915, 5871, 12398, 1288, 1088, 5674, 1267, 5705, 6141, 8091, 8093, 2]
 // Exports: changeStreamRegion, closeStream, fetchStreamPreview, joinPrivateChannelAndWatchStream, notifyStreamStart, setLayout, setStreamPaused, startStream, stopOwnStream, stopStream, toggleSelfStreamHidden, updateStreamSettings, watchStreamAndTransitionToStream
 
-// Module 12352 (StreamActionCreators)
+// Module 12395 (StreamActionCreators)
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
@@ -16,11 +16,11 @@ import ChannelUtils from "ChannelUtils" /* 5915 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6141 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8091 */;
 import CallActionCreatorsDefault from "CallActionCreators" /* 8093 */;
-import transitionToStreamDefault from "transitionToStream" /* 12355 */;
+import transitionToStreamDefault from "transitionToStream" /* 12398 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import GameConsoleStore from "GameConsoleStore" /* 5489 */;
-import PopoutWindowStore from "PopoutWindowStore" /* 12353 */;
-import ApplicationStreamPreviewStore from "ApplicationStreamPreviewStore" /* 12354 */;
+import PopoutWindowStore from "PopoutWindowStore" /* 12396 */;
+import ApplicationStreamPreviewStore from "ApplicationStreamPreviewStore" /* 12397 */;
 import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5706 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5888 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

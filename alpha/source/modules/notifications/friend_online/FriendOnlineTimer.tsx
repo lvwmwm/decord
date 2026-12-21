@@ -1,9 +1,9 @@
-// Module ID: 21238
-// Function ID: 21239
+// Module ID: 21244
+// Function ID: 21245
 // Name: FriendOnlineTimer
-// Dependencies: [5, 502, 7872, 21239, 1071, 1082, 1088, 1288, 1245, 572, 7687, 5127, 2]
+// Dependencies: [5, 502, 7872, 21245, 1071, 1082, 1088, 1288, 1245, 572, 7687, 5127, 2]
 
-// Module 21238 (FriendOnlineTimer)
+// Module 21244 (FriendOnlineTimer)
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
 import DurationsDefault from "Durations" /* 1088 */;
@@ -12,7 +12,7 @@ import UserSettings from "UserSettings" /* 5127 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import SelfPresenceStore from "SelfPresenceStore" /* 7872 */;
-import FriendOnlineTimerStore from "FriendOnlineTimerStore" /* 21239 */;
+import FriendOnlineTimerStore from "FriendOnlineTimerStore" /* 21245 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;
 import size from "module_2" /* 2 */;
 

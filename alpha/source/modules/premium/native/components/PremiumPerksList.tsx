@@ -1,10 +1,10 @@
-// Module ID: 18211
-// Function ID: 18212
+// Module ID: 18216
+// Function ID: 18217
 // Name: PremiumPerksList
 // Dependencies: [19, 17, 21, 5299, 575, 5827, 2]
 // Exports: default
 
-// Module 18211 (PremiumPerksList)
+// Module 18216 (PremiumPerksList)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5827 */;

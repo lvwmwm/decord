@@ -1,18 +1,18 @@
-// Module ID: 14706
-// Function ID: 14707
+// Module ID: 14751
+// Function ID: 14752
 // Name: VoiceChannelEffectsActionCreators
-// Dependencies: [6185, 5203, 5491, 14707, 14530, 1071, 6812, 12, 14529, 1288, 14708, 7761, 6814, 5666, 5679, 2]
+// Dependencies: [6185, 5203, 5491, 14752, 14575, 1071, 6812, 12, 14574, 1288, 14753, 7761, 6814, 5666, 5679, 2]
 // Exports: sendVoiceChannelCustomCallSoundEffect, sendVoiceChannelSoundboardEcho, sendVoiceChannelSoundboardEffect
 
-// Module 14706 (VoiceChannelEffectsActionCreators)
+// Module 14751 (VoiceChannelEffectsActionCreators)
 import QualtricsActionCreators from "QualtricsActionCreators" /* 5666 */;
 import SurveyActionTypes from "SurveyActionTypes" /* 5679 */;
 import SoundboardConstants from "SoundboardConstants" /* 6812 */;
-import VoiceChannelEffectsConstants from "VoiceChannelEffectsConstants" /* 14530 */;
+import VoiceChannelEffectsConstants from "VoiceChannelEffectsConstants" /* 14575 */;
 import EmojiStore from "EmojiStore" /* 6185 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
 import VoiceStateStore from "VoiceStateStore" /* 5491 */;
-import VoiceChannelEffectsPersistedStore from "VoiceChannelEffectsPersistedStore" /* 14707 */;
+import VoiceChannelEffectsPersistedStore from "VoiceChannelEffectsPersistedStore" /* 14752 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -51,7 +51,7 @@ export function sendVoiceChannelCustomCallSoundEffect(id, soundById, arg2) {
 
   });
   const items = [];
-  const tmp7 = abortController(14708);
+  const tmp7 = abortController(14753);
   items[0] = abortController(7761).CHANNEL_CALL;
   tmp7(items, arg2, soundById, require("SoundboardTypes").AnalyticsSoundType.ENTRY);
 }
@@ -96,7 +96,7 @@ export function sendVoiceChannelSoundboardEffect(arg0, emojiId, arg2, arg3, arg4
   }, () => {
 
   });
-  const tmp9 = abortController(14708);
+  const tmp9 = abortController(14753);
   if (arg3 == null) {
     items = [];
   }
@@ -122,7 +122,7 @@ export function sendVoiceChannelSoundboardEcho(arg0, soundId, arg2, arg3) {
   postResult.then(closure_9, () => {
 
   });
-  const tmp6 = abortController(14708);
+  const tmp6 = abortController(14753);
   if (arg3 == null) {
     items = [];
   }

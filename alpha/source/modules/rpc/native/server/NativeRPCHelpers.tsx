@@ -1,13 +1,13 @@
-// Module ID: 14584
-// Function ID: 14585
+// Module ID: 14629
+// Function ID: 14630
 // Name: NativeRPCHelpers
-// Dependencies: [5, 5985, 1071, 14585, 7861, 2]
+// Dependencies: [5, 5985, 1071, 14630, 7861, 2]
 // Exports: getDeprecatedVoiceSettings, getVoiceSettings, validateSocketClient
 
-// Module 14584 (NativeRPCHelpers)
+// Module 14629 (NativeRPCHelpers)
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 5985 */;
-import RPCHelpers from "RPCHelpers" /* 14585 */;
+import RPCHelpers from "RPCHelpers" /* 14630 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

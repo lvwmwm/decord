@@ -1,10 +1,10 @@
-// Module ID: 19268
-// Function ID: 19269
+// Module ID: 19273
+// Function ID: 19274
 // Name: ICYMICardInteractionRow
-// Dependencies: [32, 19, 17, 8355, 5151, 6143, 5231, 1071, 1394, 21, 5243, 8529, 5299, 575, 1382, 5296, 504, 8091, 6130, 11816, 6933, 1114, 9605, 5827, 11828, 1089, 5127, 1418, 11803, 6023, 10731, 11868, 9162, 12434, 19260, 6863, 8530, 8555, 12393, 9071, 9099, 12400, 5818, 5854, 671, 7787, 2]
+// Dependencies: [32, 19, 17, 8355, 5151, 6143, 5231, 1071, 1394, 21, 5243, 8529, 5299, 575, 1382, 5296, 504, 8091, 6130, 11859, 6933, 1114, 9605, 5827, 11871, 1089, 5127, 1418, 11846, 6023, 10731, 11911, 9162, 12477, 19265, 6863, 8530, 8555, 12436, 9071, 9099, 12443, 5818, 5854, 671, 7787, 2]
 // Exports: default, onAddReaction, useThread
 
-// Module 19268 (ICYMICardInteractionRow)
+// Module 19273 (ICYMICardInteractionRow)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
@@ -18,11 +18,11 @@ import canAddNewReactionsDefault from "canAddNewReactions" /* 8555 */;
 import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9071 */;
 import ForwardModalUtils from "ForwardModalUtils" /* 9099 */;
 import ForwardingIconDefault from "ForwardingIcon" /* 9162 */;
-import messages_MessagesUtils from "messages/MessagesUtils" /* 11803 */;
-import openEmojiPickerActionSheet2 from "openEmojiPickerActionSheet" /* 11816 */;
-import PendingReplyActionCreators from "PendingReplyActionCreators" /* 12400 */;
-import ArrowAngleLeftUpIcon from "ArrowAngleLeftUpIcon" /* 12434 */;
-import ICYMIShared from "ICYMIShared" /* 19260 */;
+import messages_MessagesUtils from "messages/MessagesUtils" /* 11846 */;
+import openEmojiPickerActionSheet2 from "openEmojiPickerActionSheet" /* 11859 */;
+import PendingReplyActionCreators from "PendingReplyActionCreators" /* 12443 */;
+import ArrowAngleLeftUpIcon from "ArrowAngleLeftUpIcon" /* 12477 */;
+import ICYMIShared from "ICYMIShared" /* 19265 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

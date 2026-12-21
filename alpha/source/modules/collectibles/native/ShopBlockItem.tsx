@@ -1,10 +1,10 @@
-// Module ID: 18385
-// Function ID: 18386
+// Module ID: 18390
+// Function ID: 18391
 // Name: ShopBlockItem
-// Dependencies: [19, 17, 8422, 21, 5299, 575, 504, 8452, 8823, 18386, 18402, 18404, 18410, 2]
+// Dependencies: [19, 17, 8422, 21, 5299, 575, 504, 8452, 8823, 18391, 18407, 18409, 18415, 2]
 // Exports: default
 
-// Module 18385 (ShopBlockItem)
+// Module 18390 (ShopBlockItem)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

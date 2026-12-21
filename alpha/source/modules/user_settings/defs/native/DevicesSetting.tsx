@@ -1,13 +1,13 @@
-// Module ID: 17349
-// Function ID: 17350
+// Module ID: 17354
+// Function ID: 17355
 // Name: DevicesSetting
-// Dependencies: [1071, 12148, 1114, 17350, 17352, 2]
+// Dependencies: [1071, 12191, 1114, 17355, 17357, 2]
 
-// Module 17349 (DevicesSetting)
+// Module 17354 (DevicesSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
-import LaptopPhoneIcon from "LaptopPhoneIcon" /* 17350 */;
-import SettingBuilders from "SettingBuilders" /* 12148 */;
+import LaptopPhoneIcon from "LaptopPhoneIcon" /* 17355 */;
+import SettingBuilders from "SettingBuilders" /* 12191 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

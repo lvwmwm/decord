@@ -1,15 +1,15 @@
-// Module ID: 15526
-// Function ID: 15527
+// Module ID: 15531
+// Function ID: 15532
 // Name: PoggermodeActionCreators
-// Dependencies: [502, 15515, 15527, 572, 15529, 2]
+// Dependencies: [502, 15520, 15532, 572, 15534, 2]
 // Exports: clearMessageCombo, updateCombo, updateComboOnMessageSend, updatePoggermodeSettings
 
-// Module 15526 (PoggermodeActionCreators)
+// Module 15531 (PoggermodeActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import trackPoggermodeSettingsUpdatedDefault from "trackPoggermodeSettingsUpdated" /* 15529 */;
+import trackPoggermodeSettingsUpdatedDefault from "trackPoggermodeSettingsUpdated" /* 15534 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import PoggermodeSettingsStore from "PoggermodeSettingsStore" /* 15515 */;
-import PoggermodeStore from "PoggermodeStore" /* 15527 */;
+import PoggermodeSettingsStore from "PoggermodeSettingsStore" /* 15520 */;
+import PoggermodeStore from "PoggermodeStore" /* 15532 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/poggermode/PoggermodeActionCreators.tsx");

@@ -1,18 +1,18 @@
-// Module ID: 12773
-// Function ID: 12774
+// Module ID: 12818
+// Function ID: 12819
 // Name: ForumPostUsername
-// Dependencies: [19, 17, 5300, 12769, 21, 5299, 9197, 5160, 12183, 12774, 504, 8545, 1189, 5827, 2]
+// Dependencies: [19, 17, 5300, 12814, 21, 5299, 9197, 5160, 12226, 12819, 504, 8545, 1189, 5827, 2]
 // Exports: ForumPostAuthor, ForumPostMessageAuthor
 
-// Module 12773 (ForumPostUsername)
+// Module 12818 (ForumPostUsername)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import native from "native" /* 1189 */;
 import ForumLayout from "ForumLayout" /* 5160 */;
 import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8545 */;
 import ForumHooks from "ForumHooks" /* 9197 */;
-import useChatWidthDefault from "useChatWidth" /* 12183 */;
-import ForumChannelStore from "ForumChannelStore" /* 12769 */;
+import useChatWidthDefault from "useChatWidth" /* 12226 */;
+import ForumChannelStore from "ForumChannelStore" /* 12814 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5300 */;
 import Fragment from "Fragment" /* 21 */;
@@ -47,7 +47,7 @@ function ForumPostUsername(arg0) {
     num = 72;
   }
   const tmp4 = useChatWidthDefault();
-  const diff = tmp4 - tmp2(12774).GRID_HORIZONTAL_PADDING - num;
+  const diff = tmp4 - tmp2(12819).GRID_HORIZONTAL_PADDING - num;
   const items = [AccessibilityStore];
   const tmp2Result = get_initialized;
   const stateFromStores = tmp2Result.useStateFromStores(items, () => roleStyle.roleStyle);

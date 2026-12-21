@@ -1,10 +1,10 @@
-// Module ID: 12387
-// Function ID: 12388
+// Module ID: 12430
+// Function ID: 12431
 // Name: FeedbackModal
 // Dependencies: [32, 19, 17, 21, 5299, 8320, 1114, 5827, 2197, 5841, 5875, 7436, 6952, 2]
 // Exports: default
 
-// Module 12387 (FeedbackModal)
+// Module 12430 (FeedbackModal)
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5875 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

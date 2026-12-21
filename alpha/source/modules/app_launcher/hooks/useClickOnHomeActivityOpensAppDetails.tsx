@@ -1,10 +1,10 @@
-// Module ID: 13381
-// Function ID: 13382
+// Module ID: 13426
+// Function ID: 13427
 // Name: useClickOnHomeActivityOpensAppDetails
 // Dependencies: [5127, 2]
 // Exports: useClickOnHomeActivityOpensAppDetails
 
-// Module 13381 (useClickOnHomeActivityOpensAppDetails)
+// Module 13426 (useClickOnHomeActivityOpensAppDetails)
 import UserSettings from "UserSettings" /* 5127 */;
 import size from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
-// Module ID: 19971
-// Function ID: 19972
+// Module ID: 19977
+// Function ID: 19978
 // Name: YouScreen
-// Dependencies: [32, 19, 17, 7925, 2198, 17063, 9169, 1391, 19043, 1071, 1073, 5146, 7786, 21, 1661, 10857, 5299, 1362, 575, 671, 5445, 563, 1114, 6933, 16915, 16095, 16087, 8950, 16077, 5834, 1267, 8882, 1636, 8956, 6116, 16083, 5448, 1502, 5127, 1509, 19972, 1418, 8965, 7393, 9709, 8977, 10043, 8960, 16075, 7761, 8925, 5256, 5135, 9797, 6023, 19973, 7728, 19981, 19982, 5332, 19983, 8926, 8931, 16080, 1089, 11774, 8904, 19985, 12536, 8879, 8869, 8341, 8421, 15054, 9836, 2]
+// Dependencies: [32, 19, 17, 7925, 2198, 17068, 9169, 1391, 19048, 1071, 1073, 5146, 7786, 21, 1661, 10857, 5299, 1362, 575, 671, 5445, 563, 1114, 6933, 16920, 16100, 16092, 8950, 16082, 5834, 1267, 8882, 1636, 8956, 6116, 16088, 5448, 1502, 5127, 1509, 19978, 1418, 8965, 7393, 9709, 8977, 10043, 8960, 16080, 7761, 8925, 5256, 5135, 9797, 6023, 19979, 7728, 19987, 19988, 5332, 19989, 8926, 8931, 16085, 1089, 11817, 8904, 19991, 12579, 8879, 8869, 8341, 8421, 15099, 9836, 2]
 // Exports: default
 
-// Module 19971 (YouScreen)
+// Module 19977 (YouScreen)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
@@ -17,18 +17,18 @@ import RootNavigationRef from "RootNavigationRef" /* 5445 */;
 import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8879 */;
 import YouBannerDecorations from "YouBannerDecorations" /* 9709 */;
 import VisualEffectViewThemedDefault from "VisualEffectViewThemed" /* 10857 */;
-import UserProfileOverflowMenuDefault from "UserProfileOverflowMenu" /* 16087 */;
-import ProfileEmbedShareButtonMobileExperiment from "ProfileEmbedShareButtonMobileExperiment" /* 16095 */;
-import BackIconWithBadge from "BackIconWithBadge" /* 16915 */;
+import UserProfileOverflowMenuDefault from "UserProfileOverflowMenu" /* 16092 */;
+import ProfileEmbedShareButtonMobileExperiment from "ProfileEmbedShareButtonMobileExperiment" /* 16100 */;
+import BackIconWithBadge from "BackIconWithBadge" /* 16920 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserProfileStore from "UserProfileStore" /* 7925 */;
 import LocaleStore from "LocaleStore" /* 2198 */;
-import UserSettingSearchStore from "UserSettingSearchStore" /* 17063 */;
+import UserSettingSearchStore from "UserSettingSearchStore" /* 17068 */;
 import GuildReadStateStore from "GuildReadStateStore" /* 9169 */;
 import UserStore from "UserStore" /* 1391 */;
-import YouConstants from "YouConstants" /* 19043 */;
+import YouConstants from "YouConstants" /* 19048 */;
 import Constants from "Constants" /* 7786 */;
 import Fragment from "Fragment" /* 21 */;
 import module_1661_mod from "module_1661" /* 1661 */;

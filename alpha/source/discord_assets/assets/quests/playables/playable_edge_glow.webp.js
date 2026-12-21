@@ -1,8 +1,8 @@
-// Module ID: 20126
-// Function ID: 20127
+// Module ID: 20132
+// Function ID: 20133
 // Dependencies: [2]
 
-// Module 20126
+// Module 20132
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/quests/playables/playable_edge_glow.webp.js");

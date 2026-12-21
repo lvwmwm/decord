@@ -1,10 +1,10 @@
-// Module ID: 20107
-// Function ID: 20108
+// Module ID: 20113
+// Function ID: 20114
 // Name: RestrictedMessagePreviewActions
-// Dependencies: [19, 17, 5241, 1071, 12027, 21, 5299, 575, 13870, 504, 8094, 10706, 13900, 5499, 5736, 12028, 2127, 8392, 8091, 5841, 1114, 5827, 2]
+// Dependencies: [19, 17, 5241, 1071, 12070, 21, 5299, 575, 13915, 504, 8094, 10706, 13945, 5499, 5736, 12071, 2127, 8392, 8091, 5841, 1114, 5827, 2]
 // Exports: default
 
-// Module 20107 (RestrictedMessagePreviewActions)
+// Module 20113 (RestrictedMessagePreviewActions)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import asyncRequire from "asyncRequire" /* 2127 */;
@@ -13,8 +13,8 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736
 import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8094 */;
 import ReportModals from "ReportModals" /* 8392 */;
 import PeopleUtilsDefault from "PeopleUtils" /* 10706 */;
-import RestrictionConfirmationConstants from "RestrictionConfirmationConstants" /* 12027 */;
-import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13900 */;
+import RestrictionConfirmationConstants from "RestrictionConfirmationConstants" /* 12070 */;
+import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13945 */;
 import react from "react" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5241 */;
 import Constants from "Constants" /* 1071 */;
@@ -111,7 +111,7 @@ export default function RestrictedMessagePreviewActions(channel) {
   const callback4 = react.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
     const obj2 = { userId: user.id, channelId: channel.id };
-    obj.openLazy(asyncRequire(12028, dependencyMap.paths), closure_8, obj2);
+    obj.openLazy(asyncRequire(12071, dependencyMap.paths), closure_8, obj2);
   }, items6);
   const items8 = [message, channel.id];
   const callback5 = react.useCallback(() => {

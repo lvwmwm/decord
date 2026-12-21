@@ -1,10 +1,10 @@
-// Module ID: 20908
-// Function ID: 20909
+// Module ID: 20914
+// Function ID: 20915
 // Name: IntegrationPermissionActionCreators
 // Dependencies: [5, 1071, 572, 1288, 8375, 12, 8384, 8385, 8383, 2]
 // Exports: clearIntegrationPermissions, editPermissions, getApplicationCommandPermissions, getApplicationCommands, initIntegrationPermissions, resetPermissions, saveApplicationPermissions, saveCommandPermissions
 
-// Module 20908 (IntegrationPermissionActionCreators)
+// Module 20914 (IntegrationPermissionActionCreators)
 import _modDef12 from "module_12" /* 12 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;

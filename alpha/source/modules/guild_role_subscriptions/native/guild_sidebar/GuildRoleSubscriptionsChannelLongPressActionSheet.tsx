@@ -1,10 +1,10 @@
-// Module ID: 18813
-// Function ID: 18814
+// Module ID: 18818
+// Function ID: 18819
 // Name: GuildRoleSubscriptionsChannelLongPressActionSheet
-// Dependencies: [19, 17, 5157, 21, 5299, 575, 7776, 7719, 1189, 14104, 1114, 8320, 18712, 11179, 2]
+// Dependencies: [19, 17, 5157, 21, 5299, 575, 7776, 7719, 1189, 14149, 1114, 8320, 18717, 11222, 2]
 // Exports: default
 
-// Module 18813 (GuildRoleSubscriptionsChannelLongPressActionSheet)
+// Module 18818 (GuildRoleSubscriptionsChannelLongPressActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
@@ -13,9 +13,9 @@ import ChannelConstants from "ChannelConstants" /* 5157 */;
 import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7719 */;
 import ActionSheet2 from "ActionSheet" /* 7776 */;
 import _mod8320 from "module_8320" /* 8320 */;
-import ChannelActionSheetUtils from "ChannelActionSheetUtils" /* 11179 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14104 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 18712 */;
+import ChannelActionSheetUtils from "ChannelActionSheetUtils" /* 11222 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14149 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 18717 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5299 */;

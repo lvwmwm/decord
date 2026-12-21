@@ -1,12 +1,12 @@
-// Module ID: 19033
-// Function ID: 19034
+// Module ID: 19038
+// Function ID: 19039
 // Name: useCheckpointRelaunchCoachmark
-// Dependencies: [5, 19, 5146, 1114, 3650, 5135, 12946, 19034, 2]
+// Dependencies: [5, 19, 5146, 1114, 3650, 5135, 12991, 19039, 2]
 // Exports: useCheckpointRelaunchCoachmarkProps
 
-// Module 19033 (useCheckpointRelaunchCoachmark)
+// Module 19038 (useCheckpointRelaunchCoachmark)
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5146 */;
-import useIsCheckpointRelaunchCoachmarkEligible from "useIsCheckpointRelaunchCoachmarkEligible" /* 19034 */;
+import useIsCheckpointRelaunchCoachmarkEligible from "useIsCheckpointRelaunchCoachmarkEligible" /* 19039 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

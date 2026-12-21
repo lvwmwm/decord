@@ -1,10 +1,10 @@
-// Module ID: 18035
-// Function ID: 18036
+// Module ID: 18040
+// Function ID: 18041
 // Name: AppIconRow
-// Dependencies: [32, 19, 21, 1114, 5299, 575, 5325, 12, 5333, 6924, 17852, 7017, 2]
+// Dependencies: [32, 19, 21, 1114, 5299, 575, 5325, 12, 5333, 6924, 17857, 7017, 2]
 // Exports: default
 
-// Module 18035 (AppIconRow)
+// Module 18040 (AppIconRow)
 import _modDef12 from "module_12" /* 12 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

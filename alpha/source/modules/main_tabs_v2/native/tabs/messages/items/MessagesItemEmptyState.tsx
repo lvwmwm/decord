@@ -1,9 +1,9 @@
-// Module ID: 18708
-// Function ID: 18709
+// Module ID: 18713
+// Function ID: 18714
 // Name: MessagesItemEmptyState
 // Dependencies: [19, 17, 21, 5299, 575, 5445, 5827, 1114, 5841, 2]
 
-// Module 18708 (MessagesItemEmptyState)
+// Module 18713 (MessagesItemEmptyState)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;

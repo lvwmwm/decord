@@ -1,10 +1,10 @@
-// Module ID: 11194
-// Function ID: 11195
+// Module ID: 11237
+// Function ID: 11238
 // Name: showThreadBrowserModal
 // Dependencies: [10765, 8386, 5445, 2]
 // Exports: default
 
-// Module 11194 (showThreadBrowserModal)
+// Module 11237 (showThreadBrowserModal)
 import RootNavigationRef from "RootNavigationRef" /* 5445 */;
 import ThreadUtils from "ThreadUtils" /* 8386 */;
 import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10765 */;

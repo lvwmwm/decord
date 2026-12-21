@@ -1,9 +1,9 @@
-// Module ID: 13264
-// Function ID: 13265
+// Module ID: 13309
+// Function ID: 13310
 // Name: CodedLinksTypes
 // Dependencies: [2]
 
-// Module 13264 (CodedLinksTypes)
+// Module 13309 (CodedLinksTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/native/renderer/row_data/embeds/coded_links/CodedLinksTypes.tsx");

@@ -56,7 +56,7 @@ export function autoScroll(scrollNow, c4, diff1, diff, diff12, arg5, arg6) {
     let max2;
     let num2;
     let sum;
-    const f142898 = () => {
+    const f142950 = () => {
       if (timestamp.isCancelled()) {
         closure_0(false);
       } else {
@@ -75,7 +75,7 @@ export function autoScroll(scrollNow, c4, diff1, diff, diff12, arg5, arg6) {
         }
         if (typeof animationLoop === "function") {
           const _requestAnimationFrame = requestAnimationFrame;
-          const animationFrame = requestAnimationFrame(f142898);
+          const animationFrame = requestAnimationFrame(f142950);
         } else {
           throw new TypeError("Trying to call a non-function");
         }
@@ -114,7 +114,7 @@ export function autoScroll(scrollNow, c4, diff1, diff, diff12, arg5, arg6) {
     function animationLoop() {
 
     }
-    let animationFrame = requestAnimationFrame(f142898);
+    let animationFrame = requestAnimationFrame(f142950);
   });
   return promise;
 }

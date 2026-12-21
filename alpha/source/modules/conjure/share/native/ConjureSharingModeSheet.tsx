@@ -1,10 +1,10 @@
-// Module ID: 10976
-// Function ID: 10977
+// Module ID: 11019
+// Function ID: 11020
 // Name: ConjureSharingModeSheet
 // Dependencies: [19, 21, 6887, 6032, 9302, 5736, 7776, 7719, 1114, 4434, 7013, 7016, 6936, 2]
 // Exports: default
 
-// Module 10976 (ConjureSharingModeSheet)
+// Module 11019 (ConjureSharingModeSheet)
 import Fragment from "Fragment" /* 21 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
 import LinkIcon from "LinkIcon" /* 6032 */;

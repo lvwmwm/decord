@@ -1,10 +1,10 @@
-// Module ID: 16238
-// Function ID: 16239
+// Module ID: 16243
+// Function ID: 16244
 // Name: ConjureCustomWidgetSheet
-// Dependencies: [5, 32, 19, 17, 7936, 21, 5299, 575, 7804, 1114, 4434, 7884, 16236, 11107, 7892, 7776, 7719, 7522, 5841, 2]
+// Dependencies: [5, 32, 19, 17, 7936, 21, 5299, 575, 7804, 1114, 4434, 7884, 16241, 11150, 7892, 7776, 7719, 7522, 5841, 2]
 // Exports: default
 
-// Module 16238 (ConjureCustomWidgetSheet)
+// Module 16243 (ConjureCustomWidgetSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef4434 from "module_4434" /* 4434 */;
@@ -183,7 +183,7 @@ export default function ConjureCustomWidgetSheet() {
   BottomSheetTitleHeader = value(7719).BottomSheetTitleHeader;
   intl = value(1114).intl;
   obj3 = { style: tmp.body, children: items1 };
-  let obj4 = { label: intl2.string(_modDef4434["09BSx3"]), placeholder: intl3.string(_modDef4434.K7zdCZ), description: intl4.string(_modDef4434.SKwzvJ), errorMessage: tmp5, value, onChange: callback, maxLength: tmp12(16236).CONJURE_CUSTOM_WIDGET_PROMPT_MAX_LENGTH, disabled: tmp7 };
+  let obj4 = { label: intl2.string(_modDef4434["09BSx3"]), placeholder: intl3.string(_modDef4434.K7zdCZ), description: intl4.string(_modDef4434.SKwzvJ), errorMessage: tmp5, value, onChange: callback, maxLength: tmp12(16241).CONJURE_CUSTOM_WIDGET_PROMPT_MAX_LENGTH, disabled: tmp7 };
   const TextArea = value(7522).TextArea;
   intl2 = value(1114).intl;
   intl3 = value(1114).intl;

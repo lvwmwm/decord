@@ -1,12 +1,12 @@
-// Module ID: 15745
-// Function ID: 15746
+// Module ID: 15750
+// Function ID: 15751
 // Name: GuildBadgePottedPlant
-// Dependencies: [19, 21, 15711, 8176, 2]
+// Dependencies: [19, 21, 15716, 8176, 2]
 // Exports: GuildBadgePottedPlant
 
-// Module 15745 (GuildBadgePottedPlant)
+// Module 15750 (GuildBadgePottedPlant)
 import inlineStyles from "inlineStyles" /* 8176 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 15711 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 15716 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

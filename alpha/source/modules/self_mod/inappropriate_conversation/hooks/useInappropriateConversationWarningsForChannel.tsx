@@ -1,10 +1,10 @@
-// Module ID: 12002
-// Function ID: 12003
+// Module ID: 12045
+// Function ID: 12046
 // Name: useInappropriateConversationWarningsForChannel
 // Dependencies: [10764, 504, 2]
 // Exports: useInappropriateConversationWarningsForChannel
 
-// Module 12002 (useInappropriateConversationWarningsForChannel)
+// Module 12045 (useInappropriateConversationWarningsForChannel)
 import ChannelSafetyWarningsStore2 from "ChannelSafetyWarningsStore" /* 10764 */;
 import size from "module_2" /* 2 */;
 

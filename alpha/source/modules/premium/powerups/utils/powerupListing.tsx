@@ -1,10 +1,10 @@
-// Module ID: 13786
-// Function ID: 13787
+// Module ID: 13831
+// Function ID: 13832
 // Name: powerupListing
 // Dependencies: [32, 19, 8597, 8598, 8517, 504, 2]
 // Exports: useBuildGuildPowerupsSections
 
-// Module 13786 (powerupListing)
+// Module 13831 (powerupListing)
 import Powerups from "Powerups" /* 8517 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

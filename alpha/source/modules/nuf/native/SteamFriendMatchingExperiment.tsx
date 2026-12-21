@@ -1,10 +1,10 @@
-// Module ID: 15579
-// Function ID: 15580
+// Module ID: 15584
+// Function ID: 15585
 // Name: SteamFriendMatchingExperiment
 // Dependencies: [1455, 5954, 2]
 // Exports: isSteamFriendMatchingEnabled
 
-// Module 15579 (SteamFriendMatchingExperiment)
+// Module 15584 (SteamFriendMatchingExperiment)
 import AgeVerificationUtils from "AgeVerificationUtils" /* 5954 */;
 import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;

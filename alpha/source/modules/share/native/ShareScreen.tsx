@@ -1,10 +1,10 @@
-// Module ID: 15683
-// Function ID: 15684
+// Module ID: 15688
+// Function ID: 15689
 // Name: ShareScreen
-// Dependencies: [5, 32, 19, 17, 13672, 15684, 5154, 5151, 5231, 1391, 1071, 9103, 9104, 21, 5299, 575, 1114, 15685, 15687, 11791, 12, 504, 15688, 15689, 9105, 15690, 15686, 1259, 9127, 5867, 1382, 9091, 10068, 15009, 2127, 5749, 15691, 6959, 9165, 6933, 15692, 1189, 1633, 14122, 7476, 15695, 2]
+// Dependencies: [5, 32, 19, 17, 13717, 15689, 5154, 5151, 5231, 1391, 1071, 9103, 9104, 21, 5299, 575, 1114, 15690, 15692, 11834, 12, 504, 15693, 15694, 9105, 15695, 15691, 1259, 9127, 5867, 1382, 9091, 10068, 15054, 2127, 5749, 15696, 6959, 9165, 6933, 15697, 1189, 1633, 14167, 7476, 15700, 2]
 // Exports: default
 
-// Module 15683 (ShareScreen)
+// Module 15688 (ShareScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1114 */;
@@ -12,14 +12,14 @@ import native from "native" /* 1189 */;
 import Pressables from "Pressables" /* 6933 */;
 import ForwardConstants from "ForwardConstants" /* 9103 */;
 import UserRowConstants from "UserRowConstants" /* 9104 */;
-import EditableShareAttachmentsDefault from "EditableShareAttachments" /* 15685 */;
-import ShareAttachmentsDefault from "ShareAttachments" /* 15687 */;
-import ShareEmbedDefault from "ShareEmbed" /* 15691 */;
+import EditableShareAttachmentsDefault from "EditableShareAttachments" /* 15690 */;
+import ShareAttachmentsDefault from "ShareAttachments" /* 15692 */;
+import ShareEmbedDefault from "ShareEmbed" /* 15696 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import MultiAccountStore from "MultiAccountStore" /* 13672 */;
-import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15684 */;
+import MultiAccountStore from "MultiAccountStore" /* 13717 */;
+import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15689 */;
 import ChannelRecord from "ChannelRecord" /* 5154 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import PermissionStore from "PermissionStore" /* 5231 */;
@@ -612,7 +612,7 @@ function ShareScreenContent(appEntryKey) {
         const PressableOpacity = Pressables.PressableOpacity;
         intl = intl6.intl;
         const merged = Object.assign(arg0);
-        obj2 = { user: stateFromStores, size: native.AvatarSizes.XSMALL, guildId: "t" };
+        obj2 = { user: stateFromStores, size: native.AvatarSizes.XSMALL, guildId: "backgroundColor" };
         Avatar = native.Avatar;
         return closure_19(PressableOpacity, obj);
       };

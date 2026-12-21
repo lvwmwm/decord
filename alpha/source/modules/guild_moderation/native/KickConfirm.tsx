@@ -1,9 +1,9 @@
-// Module ID: 12841
-// Function ID: 12842
+// Module ID: 12886
+// Function ID: 12887
 // Name: KickConfirm
-// Dependencies: [32, 19, 17, 5163, 1391, 21, 5299, 575, 7420, 11794, 504, 12842, 6702, 6023, 12843, 5827, 1114, 5499, 12844, 4434, 12845, 12846, 7522, 5841, 2]
+// Dependencies: [32, 19, 17, 5163, 1391, 21, 5299, 575, 7420, 11837, 504, 12887, 6702, 6023, 12888, 5827, 1114, 5499, 12889, 4434, 12890, 12891, 7522, 5841, 2]
 
-// Module 12841 (KickConfirm)
+// Module 12886 (KickConfirm)
 import nativeDefault from "native" /* 575 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6702 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
@@ -75,7 +75,7 @@ const memoResult = react.memo(function KickConfirm(guildId) {
   let tmp4Result9;
   let tmp7Result4;
   let v1Ie87p;
-  const f105973 = () => ({ kicking: false, kickError: false });
+  const f106474 = () => ({ kicking: false, kickError: false });
   guildId = guildId.guildId;
   const userId = guildId.userId;
   const onKick = guildId.onKick;
@@ -107,10 +107,10 @@ const memoResult = react.memo(function KickConfirm(guildId) {
   }
   const conjureServerApp = useConjureServerApp(guildId, result);
   ref = obj.useRef("");
-  [tmp16, c6] = stateFromStores(stateFromStores1.useState(f105973), 2);
+  [tmp16, c6] = stateFromStores(stateFromStores1.useState(f106474), 2);
   const items3 = [stateFromStores, onKick, stateFromStores1];
   let tmp19Result6 = null;
-  stateFromStores(stateFromStores1.useState(f105973), 2);
+  stateFromStores(stateFromStores1.useState(f106474), 2);
   if (null != stateFromStores1) {
     tmp19Result6 = null;
     if (null != stateFromStores) {

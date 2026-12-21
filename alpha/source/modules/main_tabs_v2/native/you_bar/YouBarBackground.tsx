@@ -1,9 +1,9 @@
-// Module ID: 19056
-// Function ID: 19057
+// Module ID: 19061
+// Function ID: 19062
 // Name: YouBarBackground
-// Dependencies: [19, 17, 17548, 21, 5299, 575, 6992, 5854, 671, 5818, 17647, 1661, 5838, 2]
+// Dependencies: [19, 17, 17553, 21, 5299, 575, 6992, 5854, 671, 5818, 17652, 1661, 5838, 2]
 
-// Module 19056 (YouBarBackground)
+// Module 19061 (YouBarBackground)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
@@ -12,9 +12,9 @@ import useToken2 from "useToken" /* 5818 */;
 import spring_spring from "spring/spring" /* 5838 */;
 import LinearGradientDefault from "LinearGradient" /* 5854 */;
 import _modDef6992 from "module_6992" /* 6992 */;
-import useQuestDockAnimatedBorderRadiusDefault from "useQuestDockAnimatedBorderRadius" /* 17647 */;
+import useQuestDockAnimatedBorderRadiusDefault from "useQuestDockAnimatedBorderRadius" /* 17652 */;
 import react from "react" /* 19 */;
-import YouBarConstants from "YouBarConstants" /* 17548 */;
+import YouBarConstants from "YouBarConstants" /* 17553 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;

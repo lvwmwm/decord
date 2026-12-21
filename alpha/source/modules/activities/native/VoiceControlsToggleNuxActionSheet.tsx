@@ -1,10 +1,10 @@
-// Module ID: 20411
-// Function ID: 20412
+// Module ID: 20417
+// Function ID: 20418
 // Name: VoiceControlsToggleNuxActionSheet
 // Dependencies: [32, 19, 17, 5300, 5146, 21, 5299, 575, 10043, 504, 7720, 9026, 5827, 1114, 5841, 2]
 // Exports: default
 
-// Module 20411 (VoiceControlsToggleNuxActionSheet)
+// Module 20417 (VoiceControlsToggleNuxActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5146 */;

@@ -1,10 +1,10 @@
-// Module ID: 12604
-// Function ID: 12605
+// Module ID: 12647
+// Function ID: 12648
 // Name: ApplyBuildOverrideUtils
-// Dependencies: [5, 502, 11299, 1288, 1379, 8099, 2]
+// Dependencies: [5, 502, 11342, 1288, 1379, 8099, 2]
 // Exports: applyPublicBuildOverride, applyStaffBuildOverride, clearBuildOverride, getPublicBuildOverrideLink
 
-// Module 12604 (ApplyBuildOverrideUtils)
+// Module 12647 (ApplyBuildOverrideUtils)
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import BuildOverrideUtils from "BuildOverrideUtils" /* 1379 */;
 import getRequestFailureMessageDefault from "getRequestFailureMessage" /* 8099 */;

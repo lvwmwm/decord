@@ -1,18 +1,18 @@
-// Module ID: 17227
-// Function ID: 17228
+// Module ID: 17232
+// Function ID: 17233
 // Name: ContactSyncSettings
-// Dependencies: [5, 19, 1391, 13957, 1071, 21, 13958, 6018, 1114, 13962, 1259, 13954, 504, 5127, 1409, 8320, 5875, 17228, 2127, 2]
+// Dependencies: [5, 19, 1391, 14002, 1071, 21, 14003, 6018, 1114, 14007, 1259, 13999, 504, 5127, 1409, 8320, 5875, 17233, 2127, 2]
 // Exports: default, handleSyncContacts
 
-// Module 17227 (ContactSyncSettings)
+// Module 17232 (ContactSyncSettings)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 13954 */;
-import ContactSyncUtils from "ContactSyncUtils" /* 13958 */;
-import ContactSyncActionCreatorsDefault from "ContactSyncActionCreators" /* 13962 */;
+import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 13999 */;
+import ContactSyncUtils from "ContactSyncUtils" /* 14003 */;
+import ContactSyncActionCreatorsDefault from "ContactSyncActionCreators" /* 14007 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1391 */;
-import ContactSyncPersistedStore from "ContactSyncPersistedStore" /* 13957 */;
+import ContactSyncPersistedStore from "ContactSyncPersistedStore" /* 14002 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -265,7 +265,7 @@ export default function ContactSyncSettings() {
   let obj9;
   const tmp = contactSyncAccount;
   const tmp2 = dependencyMap;
-  obj = contactSyncAccount(13958);
+  obj = contactSyncAccount(14003);
   contactSyncAccount = obj.useContactSyncAccount();
   let obj2 = contactSyncAccount(504);
   const items = [UserStore];
@@ -278,7 +278,7 @@ export default function ContactSyncSettings() {
   if (stateFromStores != null) {
     isStaffResult = stateFromStores.isStaff();
   }
-  const tmpResult = tmp(13958);
+  const tmpResult = tmp(14003);
   const isContactSyncEnabledResult = tmpResult.isContactSyncEnabled(contactSyncAccount);
   const FriendDiscoverySettings = tmp(5127).FriendDiscoverySettings;
   const setting = FriendDiscoverySettings.useSetting();
@@ -293,7 +293,7 @@ export default function ContactSyncSettings() {
   let tmp10Result = null;
   if (isStaffResult) {
     const obj4 = { children: items1 };
-    const obj5 = { label: "STAFF ONLY - Find your friends deletion", value: true, onValueChange: tmp(13958).adminDeleteContactSync };
+    const obj5 = { label: "STAFF ONLY - Find your friends deletion", value: true, onValueChange: tmp(14003).adminDeleteContactSync };
     const FormSwitchRow = tmp(8320).FormSwitchRow;
     items1 = [closure_10(FormSwitchRow, obj5), closure_10(tmp(8320).FormDivider, {})];
     tmp10Result = tmp10(tmp11, obj4);
@@ -344,7 +344,7 @@ export default function ContactSyncSettings() {
   const FormHint = tmp(8320).FormHint;
   const intl4 = tmp(1114).intl;
   format = intl4.format;
-  obj12 = { onClick: tmp(13958).handleOpenLearnMoreLink };
+  obj12 = { onClick: tmp(14003).handleOpenLearnMoreLink };
   BoR0dO = tmp(1114).t.BoR0dO;
   items4[1] = closure_10(FormHint, obj11);
   const obj13 = { children: intl5.string(tmp(1114).t.cW1nr9) };

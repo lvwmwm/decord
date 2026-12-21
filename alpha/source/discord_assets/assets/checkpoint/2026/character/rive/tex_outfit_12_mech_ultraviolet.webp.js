@@ -1,8 +1,8 @@
-// Module ID: 13119
-// Function ID: 13120
+// Module ID: 13164
+// Function ID: 13165
 // Dependencies: [2]
 
-// Module 13119
+// Module 13164
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_outfit_12_mech_ultraviolet.webp.js");

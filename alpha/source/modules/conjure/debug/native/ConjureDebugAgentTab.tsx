@@ -1,18 +1,18 @@
-// Module ID: 19759
-// Function ID: 19760
+// Module ID: 19765
+// Function ID: 19766
 // Name: ConjureDebugAgentTab
-// Dependencies: [19, 17, 21, 5299, 575, 19755, 1114, 4434, 19753, 7939, 19760, 5841, 5827, 19752, 19761, 19758, 2]
+// Dependencies: [19, 17, 21, 5299, 575, 19761, 1114, 4434, 19759, 7939, 19766, 5841, 5827, 19758, 19767, 19764, 2]
 // Exports: default
 
-// Module 19759 (ConjureDebugAgentTab)
+// Module 19765 (ConjureDebugAgentTab)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl41 from "intl" /* 1114 */;
 import _modDef4434 from "module_4434" /* 4434 */;
 import ConjureUsageTypes from "ConjureUsageTypes" /* 7939 */;
-import ConjureDebugFormat from "ConjureDebugFormat" /* 19753 */;
-import ConjureDebugPrimitives from "ConjureDebugPrimitives" /* 19755 */;
-import useConjureDebugAgentStateDefault from "useConjureDebugAgentState" /* 19760 */;
+import ConjureDebugFormat from "ConjureDebugFormat" /* 19759 */;
+import ConjureDebugPrimitives from "ConjureDebugPrimitives" /* 19761 */;
+import useConjureDebugAgentStateDefault from "useConjureDebugAgentState" /* 19766 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5299 */;
@@ -26,9 +26,9 @@ let obj3;
 let tmp9;
 const Text_Text = tmp9(5827);
 const components_Button_Button = tmp9(5841);
-const ConjureDebugLabels = tmp9(19752);
-const ConjureDebugAnalytics = tmp9(19758);
-const ConjureDebugGitSection = tmp9(19761);
+const ConjureDebugLabels = tmp9(19758);
+const ConjureDebugAnalytics = tmp9(19764);
+const ConjureDebugGitSection = tmp9(19767);
 function roleRow(intl34, codegen) {
   let formatCount;
   let formatToPlainString;

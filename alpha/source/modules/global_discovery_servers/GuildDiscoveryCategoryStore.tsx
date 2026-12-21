@@ -1,10 +1,10 @@
-// Module ID: 19239
-// Function ID: 19240
+// Module ID: 19244
+// Function ID: 19245
 // Name: GuildDiscoveryCategoryStore
 // Dependencies: [9330, 12, 504, 1258, 1114, 572, 2]
 // Exports: areDiscoveryCategoriesEqual
 
-// Module 19239 (GuildDiscoveryCategoryStore)
+// Module 19244 (GuildDiscoveryCategoryStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

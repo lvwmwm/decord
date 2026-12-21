@@ -1,9 +1,9 @@
-// Module ID: 17007
-// Function ID: 17008
+// Module ID: 17012
+// Function ID: 17013
 // Name: ProfileCustomizationSettingScreen
-// Dependencies: [109, 19, 17, 10527, 8789, 10913, 1081, 1071, 8863, 21, 5299, 575, 1114, 17008, 17045, 16898, 15268, 5818, 5332, 8950, 16903, 7431, 9363, 16904, 16909, 504, 16912, 5687, 10528, 16913, 14815, 16917, 11111, 13894, 2]
+// Dependencies: [109, 19, 17, 10527, 8789, 10913, 1081, 1071, 8863, 21, 5299, 575, 1114, 17013, 17050, 16903, 15313, 5818, 5332, 8950, 16908, 7431, 9363, 16909, 16914, 504, 16917, 5687, 10528, 16918, 14860, 16922, 11154, 13939, 2]
 
-// Module 17007 (ProfileCustomizationSettingScreen)
+// Module 17012 (ProfileCustomizationSettingScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
@@ -11,8 +11,8 @@ import intl2 from "intl" /* 1114 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5687 */;
 import Constants2 from "Constants" /* 8863 */;
 import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 10528 */;
-import UserSettingsEditUserProfileDefault from "UserSettingsEditUserProfile" /* 17008 */;
-import UserSettingsEditGuildProfileDefault from "UserSettingsEditGuildProfile" /* 17045 */;
+import UserSettingsEditUserProfileDefault from "UserSettingsEditUserProfile" /* 17013 */;
+import UserSettingsEditGuildProfileDefault from "UserSettingsEditGuildProfile" /* 17050 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10527 */;

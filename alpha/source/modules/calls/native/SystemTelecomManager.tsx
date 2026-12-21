@@ -1,9 +1,9 @@
-// Module ID: 16694
-// Function ID: 16695
+// Module ID: 16699
+// Function ID: 16700
 // Name: SystemTelecomManager
-// Dependencies: [5, 32, 17, 5882, 5154, 502, 5151, 2139, 5495, 5241, 5203, 1391, 5491, 5496, 1071, 5503, 3, 16695, 572, 16696, 1259, 5687, 7761, 6141, 11, 8093, 5654, 11354, 1272, 16697, 5924, 8091, 1382, 2129, 2]
+// Dependencies: [5, 32, 17, 5882, 5154, 502, 5151, 2139, 5495, 5241, 5203, 1391, 5491, 5496, 1071, 5503, 3, 16700, 572, 16701, 1259, 5687, 7761, 6141, 11, 8093, 5654, 11397, 1272, 16702, 5924, 8091, 1382, 2129, 2]
 
-// Module 16694 (SystemTelecomManager)
+// Module 16699 (SystemTelecomManager)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
@@ -19,9 +19,9 @@ import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators"
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7761 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8091 */;
 import CallActionCreatorsDefault from "CallActionCreators" /* 8093 */;
-import RequestGatewaySocketAll from "RequestGatewaySocket" /* 11354 */;
-import SystemTelecomPlatform from "SystemTelecomPlatform" /* 16696 */;
-import SystemTelecomUtils from "SystemTelecomUtils" /* 16697 */;
+import RequestGatewaySocketAll from "RequestGatewaySocket" /* 11397 */;
+import SystemTelecomPlatform from "SystemTelecomPlatform" /* 16701 */;
+import SystemTelecomUtils from "SystemTelecomUtils" /* 16702 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5882 */;
@@ -36,7 +36,7 @@ import VoiceStateStore from "VoiceStateStore" /* 5491 */;
 import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5496 */;
 import Constants_mod from "Constants" /* 1071 */;
 import Constants_mod2 from "Constants" /* 5503 */;
-import react_native2 from "react-native" /* 16695 */;
+import react_native2 from "react-native" /* 16700 */;
 import LifecycleManager from "LifecycleManager" /* 2129 */;
 import size from "module_2" /* 2 */;
 

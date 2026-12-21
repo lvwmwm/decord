@@ -1,10 +1,10 @@
-// Module ID: 14612
-// Function ID: 14613
+// Module ID: 14657
+// Function ID: 14658
 // Name: useIsStreamFocused
 // Dependencies: [5479, 5493, 504, 2]
 // Exports: useIsStreamFocused
 
-// Module 14612 (useIsStreamFocused)
+// Module 14657 (useIsStreamFocused)
 import CallConstants from "CallConstants" /* 5493 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5479 */;
 import size from "module_2" /* 2 */;

@@ -1,9 +1,9 @@
-// Module ID: 14470
-// Function ID: 14471
+// Module ID: 14515
+// Function ID: 14516
 // Name: GiftSubscriptionInventoryCard
-// Dependencies: [32, 19, 17, 12113, 1391, 8470, 6696, 1393, 21, 5299, 575, 1114, 14459, 2504, 2934, 504, 5499, 6926, 12114, 6023, 14471, 5827, 7730, 6769, 14472, 2]
+// Dependencies: [32, 19, 17, 12156, 1391, 8470, 6696, 1393, 21, 5299, 575, 1114, 14504, 2504, 2934, 504, 5499, 6926, 12157, 6023, 14516, 5827, 7730, 6769, 14517, 2]
 
-// Module 14470 (GiftSubscriptionInventoryCard)
+// Module 14515 (GiftSubscriptionInventoryCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import PremiumConstants from "PremiumConstants" /* 1393 */;
@@ -11,11 +11,11 @@ import _modDef2504 from "module_2504" /* 2504 */;
 import _modDef2934 from "module_2934" /* 2934 */;
 import FastImageDefault from "FastImage" /* 6023 */;
 import AssetRegistryDefault from "AssetRegistry" /* 7730 */;
-import GiftCodeActionCreatorsDefault from "GiftCodeActionCreators" /* 12114 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 14471 */;
+import GiftCodeActionCreatorsDefault from "GiftCodeActionCreators" /* 12157 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 14516 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import GiftCodeStore from "GiftCodeStore" /* 12113 */;
+import GiftCodeStore from "GiftCodeStore" /* 12156 */;
 import UserStore from "UserStore" /* 1391 */;
 import EntitlementStore from "EntitlementStore" /* 8470 */;
 import SKUStore from "SKUStore" /* 6696 */;
@@ -80,7 +80,7 @@ const memoResult = react.memo(function GiftSubscriptionInventoryCard(subscriptio
   let closure_7;
   const tmp = closure_13();
   let tmp2 = recipientUserId;
-  let obj = recipientUserId(14459);
+  let obj = recipientUserId(14504);
   const giftedSubscriptionRowState = obj.getGiftedSubscriptionRowState(subscription);
   recipientUserId = null;
   if ("pending" !== giftedSubscriptionRowState.kind) {
@@ -197,7 +197,7 @@ const memoResult = react.memo(function GiftSubscriptionInventoryCard(subscriptio
   const Text = tmp2(5827).Text;
   const intl4 = tmp2(1114).intl;
   const stringResult = intl4.string(tmp2(1114).t.lG6a5x);
-  const tmp2Result10 = tmp2(14459);
+  const tmp2Result10 = tmp2(14504);
   const giftSubscriptionInterval = tmp2Result10.getGiftSubscriptionInterval(subscription.planId);
   let formatToPlainString2Result = stringResult;
   if (null != giftSubscriptionInterval) {
@@ -258,7 +258,7 @@ const memoResult = react.memo(function GiftSubscriptionInventoryCard(subscriptio
           tmp20Result6 = null;
           if (null != stateFromStores2) {
             const obj15 = { giftCode, sku: stateFromStores2, isFirst: true, canRevoke: false, showCopy: true };
-            tmp20Result6 = tmp20(tmp23(14472), obj15);
+            tmp20Result6 = tmp20(tmp23(14517), obj15);
           }
         }
       }

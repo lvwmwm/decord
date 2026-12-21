@@ -1,21 +1,21 @@
-// Module ID: 19172
-// Function ID: 19173
+// Module ID: 19177
+// Function ID: 19178
 // Name: ForLaterOpenActionButton
-// Dependencies: [19, 17, 11876, 21, 8915, 14864, 5299, 575, 6116, 5818, 5847, 11872, 6045, 11884, 504, 11871, 1114, 8173, 2]
+// Dependencies: [19, 17, 11919, 21, 8915, 14909, 5299, 575, 6116, 5818, 5847, 11915, 6045, 11927, 504, 11914, 1114, 8173, 2]
 // Exports: default
 
-// Module 19172 (ForLaterOpenActionButton)
+// Module 19177 (ForLaterOpenActionButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useToken from "useToken" /* 5818 */;
 import ButtonHooks from "ButtonHooks" /* 5847 */;
 import useThemeDefault from "useTheme" /* 6116 */;
 import ClipView from "ClipView" /* 8915 */;
-import showForLaterModal from "showForLaterModal" /* 11871 */;
-import SavedMessagesTypes from "SavedMessagesTypes" /* 11872 */;
-import getIconSize from "getIconSize" /* 14864 */;
+import showForLaterModal from "showForLaterModal" /* 11914 */;
+import SavedMessagesTypes from "SavedMessagesTypes" /* 11915 */;
+import getIconSize from "getIconSize" /* 14909 */;
 import react from "react" /* 19 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 11876 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 11919 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
@@ -47,7 +47,7 @@ function BadgedIcon(arg0) {
   if (type === SavedMessagesTypes.SavedMessageSortTypes.REMINDER) {
     BookmarkIcon = tmp4(6045).ClockIcon;
   } else {
-    BookmarkIcon = tmp4(11884).BookmarkIcon;
+    BookmarkIcon = tmp4(11927).BookmarkIcon;
   }
   const obj3 = { style: items, children: tmp8Result };
   items = [tmp6.container, iconSizeStyles];
@@ -86,7 +86,7 @@ export default function ForLaterActionButton(type) {
   type = type.type;
   const onOpen = type.onOpen;
   const ref = type.ref;
-  const tmp3 = type === type(11872).SavedMessageSortTypes.REMINDER;
+  const tmp3 = type === type(11915).SavedMessageSortTypes.REMINDER;
   dependencyMap = tmp3;
   let obj = type(504);
   const items = [SavedMessagesStore];

@@ -1,16 +1,16 @@
-// Module ID: 20265
-// Function ID: 20266
+// Module ID: 20271
+// Function ID: 20272
 // Name: ExternalPipViewVideo
-// Dependencies: [32, 19, 17, 5151, 1391, 21, 5299, 575, 6040, 5827, 1114, 504, 10016, 20266, 5854, 1189, 5627, 5611, 5818, 20267, 14522, 20268, 2]
+// Dependencies: [32, 19, 17, 5151, 1391, 21, 5299, 575, 6040, 5827, 1114, 504, 10016, 20272, 5854, 1189, 5627, 5611, 5818, 20273, 14567, 20274, 2]
 
-// Module 20265 (ExternalPipViewVideo)
+// Module 20271 (ExternalPipViewVideo)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import ExternalPipDefault from "ExternalPip" /* 5611 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import CircleInformationIcon from "CircleInformationIcon" /* 6040 */;
-import VideoActionCreators from "VideoActionCreators" /* 20267 */;
-import useExternalPipParticipantDefault from "useExternalPipParticipant" /* 20268 */;
+import VideoActionCreators from "VideoActionCreators" /* 20273 */;
+import useExternalPipParticipantDefault from "useExternalPipParticipant" /* 20274 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -77,7 +77,7 @@ function ExternalPipViewVideoUser(userId) {
   const avatarDecoration = obj4.useAvatarDecoration(stateFromStores, stateFromStores1);
   const obj2 = { userId, guildId: stateFromStores1, avatarURI: avatarURL, location: "ExternalPipViewVideo-native" };
   avatarURL = undefined;
-  const tmp7 = channelId(20266);
+  const tmp7 = channelId(20272);
   const tmp6 = channelId;
   if (stateFromStores != null) {
     avatarURL = stateFromStores.getAvatarURL(stateFromStores1, 80, false);
@@ -180,7 +180,7 @@ function ExternalPipViewVideoStream(streamId) {
       obj.updateVideoSize(tmp, size, 1);
     }
   }, items4);
-  const children = [closure_11(first(14522), { useSurfaceDirectRenderer: surfaceDirectRendererExperiment, style: memo, streamId, onReady: callback, onLayout: callback1 }), ];
+  const children = [closure_11(first(14567), { useSurfaceDirectRenderer: surfaceDirectRendererExperiment, style: memo, streamId, onReady: callback, onLayout: callback1 }), ];
   let tmp16Result = null;
   const tmp14 = closure_12;
   const tmp15 = closure_13;

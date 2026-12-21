@@ -1,9 +1,9 @@
-// Module ID: 18417
-// Function ID: 18418
+// Module ID: 18422
+// Function ID: 18423
 // Name: usePageState
 // Dependencies: [560, 2]
 
-// Module 18417 (usePageState)
+// Module 18422 (usePageState)
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

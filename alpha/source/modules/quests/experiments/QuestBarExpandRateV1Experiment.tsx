@@ -1,10 +1,10 @@
-// Module ID: 17653
-// Function ID: 17654
+// Module ID: 17658
+// Function ID: 17659
 // Name: QuestBarExpandRateV1Experiment
 // Dependencies: [1455, 2]
 // Exports: useQuestBarExpandRateV1Config
 
-// Module 17653 (QuestBarExpandRateV1Experiment)
+// Module 17658 (QuestBarExpandRateV1Experiment)
 import ApexExperiment from "ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 

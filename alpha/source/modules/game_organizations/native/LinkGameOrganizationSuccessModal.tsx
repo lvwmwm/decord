@@ -1,10 +1,10 @@
-// Module ID: 21008
-// Function ID: 21009
+// Module ID: 21014
+// Function ID: 21015
 // Name: LinkGameOrganizationSuccessModal
-// Dependencies: [19, 5163, 20985, 21, 5875, 504, 8115, 8117, 5826, 575, 12659, 7744, 6775, 20990, 1114, 2708, 12625, 5841, 7436, 6952, 12464, 2]
+// Dependencies: [19, 5163, 20991, 21, 5875, 504, 8115, 8117, 5826, 575, 12702, 7744, 6775, 20996, 1114, 2708, 12668, 5841, 7436, 6952, 12507, 2]
 // Exports: default
 
-// Module 21008 (LinkGameOrganizationSuccessModal)
+// Module 21014 (LinkGameOrganizationSuccessModal)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef2708 from "module_2708" /* 2708 */;
@@ -15,9 +15,9 @@ import NavigatorHeader from "NavigatorHeader" /* 6952 */;
 import GameIcon from "GameIcon" /* 7744 */;
 import ModalScreen2 from "ModalScreen" /* 8115 */;
 import ModalContent2 from "ModalContent" /* 8117 */;
-import GameOrganizationLinkGraphicDefault from "GameOrganizationLinkGraphic" /* 12659 */;
-import GameOrganizationsConstants from "GameOrganizationsConstants" /* 20985 */;
-import LinkGameOrganizationStepHeaderDefault from "LinkGameOrganizationStepHeader" /* 20990 */;
+import GameOrganizationLinkGraphicDefault from "GameOrganizationLinkGraphic" /* 12702 */;
+import GameOrganizationsConstants from "GameOrganizationsConstants" /* 20991 */;
+import LinkGameOrganizationStepHeaderDefault from "LinkGameOrganizationStepHeader" /* 20996 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5163 */;
 import Fragment from "Fragment" /* 21 */;
@@ -81,7 +81,7 @@ function LinkGameOrganizationSuccessScreen(arg0) {
   items1[1] = closure_5(tmp6Result6, obj8);
   items2 = [closure_5(ModalContent, obj7), ];
   const obj10 = { children: closure_5(Button, obj11) };
-  const ModalFooter = tmp(12625).ModalFooter;
+  const ModalFooter = tmp(12668).ModalFooter;
   obj11 = { text: intl3.string(_modDef2708.jlrwIu), size: "lg", onPress: closeLinkGameOrganizationSuccessModal };
   Button = tmp(5841).Button;
   intl3 = tmp(1114).intl;

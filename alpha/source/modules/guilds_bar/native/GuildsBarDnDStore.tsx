@@ -1,10 +1,10 @@
-// Module ID: 18951
-// Function ID: 18952
+// Module ID: 18956
+// Function ID: 18957
 // Name: GuildsBarDnDStore
 // Dependencies: [6164, 1261, 1661, 1266, 1245, 5215, 2]
 // Exports: useFolderBGHeightOffset, useItemDragState
 
-// Module 18951 (GuildsBarDnDStore)
+// Module 18956 (GuildsBarDnDStore)
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import react_native from "react-native" /* 1266 */;
 import _slicedToArray from "_slicedToArray" /* 5215 */;
@@ -37,7 +37,7 @@ const withEqualityFn = module_1261.createWithEqualityFn((arg0, arg1) => {
     dragDropInProgress: obj4.makeMutable(false),
     listInsets: obj5.makeMutable({ start: 0, end: 0 }),
     scrollPosition: obj6.makeMutable(0),
-    windowSize: "context-not-initialized",
+    windowSize: "CARD_SECONDARY_BACKGROUND_DEFAULT",
     setStateShallow(obj) {
       closure_0 = obj;
       const tmp = closure_1();
@@ -108,7 +108,7 @@ const withEqualityFn = module_1261.createWithEqualityFn((arg0, arg1) => {
       obj.addBreadcrumb(obj2);
       if (null != dropSpecs) {
         const obj4 = react_native;
-        obj4.batchUpdates(() => closure_1_0({ dropSpecs: "fileFinishedImporting" }));
+        obj4.batchUpdates(() => closure_1_0({ dropSpecs: "isArray" }));
         const _clearTimeout = clearTimeout;
         clearTimeout(c5);
         if (null == dragSpecs) {

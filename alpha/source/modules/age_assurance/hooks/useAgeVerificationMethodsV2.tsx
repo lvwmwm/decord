@@ -24,7 +24,7 @@ export function useAgeVerificationMethodsV2() {
   let tmp2;
   let tmp4;
   let tmp6;
-  const f95694 = () => closure_5.methodsV2OutageBannerMessage;
+  const f95721 = () => closure_5.methodsV2OutageBannerMessage;
   const tmp = _slicedToArray(react.useState(() => {
     let methodsV2 = closure_5.methodsV2;
     if (methodsV2 == null) {
@@ -35,8 +35,8 @@ export function useAgeVerificationMethodsV2() {
   [tmp2, require] = tmp;
   const tmp3 = _slicedToArray(react.useState(() => closure_5.methodsV2FooterMessage), 2);
   [tmp4, dependencyMap] = tmp3;
-  [tmp6, _asyncToGenerator] = _slicedToArray(react.useState(f95694), 2);
-  const tmp5 = _slicedToArray(react.useState(f95694), 2);
+  [tmp6, _asyncToGenerator] = _slicedToArray(react.useState(f95721), 2);
+  const tmp5 = _slicedToArray(react.useState(f95721), 2);
   [first, _slicedToArray] = react.useState(() => null == closure_5.methodsV2);
   [first1, react] = react.useState(false);
   let closure_5 = react.useRef(true);

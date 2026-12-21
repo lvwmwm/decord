@@ -1,14 +1,14 @@
-// Module ID: 18031
-// Function ID: 18032
+// Module ID: 18036
+// Function ID: 18037
 // Name: AppIconsSetting
-// Dependencies: [1071, 12148, 1114, 18032, 14323, 18033, 2]
+// Dependencies: [1071, 12191, 1114, 18037, 14368, 18038, 2]
 
-// Module 18031 (AppIconsSetting)
+// Module 18036 (AppIconsSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
-import AppIconUtils from "AppIconUtils" /* 14323 */;
-import SettingsItemAppIconDefault from "SettingsItemAppIcon" /* 18032 */;
-import SettingBuilders from "SettingBuilders" /* 12148 */;
+import AppIconUtils from "AppIconUtils" /* 14368 */;
+import SettingsItemAppIconDefault from "SettingsItemAppIcon" /* 18037 */;
+import SettingBuilders from "SettingBuilders" /* 12191 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

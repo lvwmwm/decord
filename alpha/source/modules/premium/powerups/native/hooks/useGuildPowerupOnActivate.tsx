@@ -1,10 +1,10 @@
-// Module ID: 13809
-// Function ID: 13810
+// Module ID: 13854
+// Function ID: 13855
 // Name: useGuildPowerupOnActivate
-// Dependencies: [19, 5163, 8588, 8598, 13810, 504, 13811, 7734, 13812, 8587, 5736, 13787, 6160, 13813, 5875, 10333, 2]
+// Dependencies: [19, 5163, 8588, 8598, 13855, 504, 13856, 7734, 13857, 8587, 5736, 13832, 6160, 13858, 5875, 10333, 2]
 // Exports: default
 
-// Module 13809 (useGuildPowerupOnActivate)
+// Module 13854 (useGuildPowerupOnActivate)
 import GuildBoostingUtils from "GuildBoostingUtils" /* 8587 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5163 */;

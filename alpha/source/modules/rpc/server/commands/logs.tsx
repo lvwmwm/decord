@@ -1,13 +1,13 @@
-// Module ID: 16762
-// Function ID: 16763
+// Module ID: 16767
+// Function ID: 16768
 // Name: logs
-// Dependencies: [1071, 3, 16725, 14585, 2]
+// Dependencies: [1071, 3, 16730, 14630, 2]
 
-// Module 16762 (logs)
+// Module 16767 (logs)
 import LoggerDefault from "Logger" /* 3 */;
-import RPCHelpers from "RPCHelpers" /* 14585 */;
+import RPCHelpers from "RPCHelpers" /* 14630 */;
 import Constants from "Constants" /* 1071 */;
-import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16725 */;
+import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16730 */;
 import size from "module_2" /* 2 */;
 
 let RPCCommands;

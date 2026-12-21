@@ -1,10 +1,10 @@
-// Module ID: 11390
-// Function ID: 11391
+// Module ID: 11433
+// Function ID: 11434
 // Name: EmojiPickerUtils
-// Dependencies: [19, 6185, 5163, 6164, 1391, 6188, 1071, 1394, 1230, 1393, 1272, 11391, 5687, 11385, 11382, 11386, 11387, 504, 2116, 5249, 1114, 5245, 1259, 12, 1088, 5132, 2]
+// Dependencies: [19, 6185, 5163, 6164, 1391, 6188, 1071, 1394, 1230, 1393, 1272, 11434, 5687, 11428, 11425, 11429, 11430, 504, 2116, 5249, 1114, 5245, 1259, 12, 1088, 5132, 2]
 // Exports: getAriaIdForEmojiCategory, getEmojiSubCategory, getSearchPlaceholder, getStringForEmojiCategory, getUnicodeEmojiCategories, initializeSearch, trackEmojiFavorited, trackEmojiFocus, trackEmojiSearchEmpty, trackEmojiSearchResultsViewed, trackEmojiSearchSelect, trackEmojiSearchStart, trackEmojiSelect, trackPremiumSettingsPaneOpened, useEmojiCategories, useEmojiInPriorityOrder, useEmojiSearchResults, useFavoriteEmojis, useFrequentlyUsedEmojis, useFrequentlyUsedReactionEmojis, useIsFavoriteEmoji
 
-// Module 11390 (EmojiPickerUtils)
+// Module 11433 (EmojiPickerUtils)
 import DurationsDefault from "Durations" /* 1088 */;
 import intl13 from "intl" /* 1114 */;
 import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1230 */;
@@ -14,8 +14,8 @@ import PremiumConstants from "PremiumConstants" /* 1393 */;
 import UnicodeEmojisDefault from "UnicodeEmojis" /* 5245 */;
 import EmojiUtilsDefault from "EmojiUtils" /* 5249 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5687 */;
-import ExpressionPickerSession from "ExpressionPickerSession" /* 11385 */;
-import ExpressionPickerGridStores from "ExpressionPickerGridStores" /* 11391 */;
+import ExpressionPickerSession from "ExpressionPickerSession" /* 11428 */;
+import ExpressionPickerGridStores from "ExpressionPickerGridStores" /* 11434 */;
 import react from "react" /* 19 */;
 import EmojiStore from "EmojiStore" /* 6185 */;
 import GuildStore from "GuildStore" /* 5163 */;
@@ -458,7 +458,7 @@ export function trackEmojiSearchSelect(arg0) {
     loadId = emojiSuggestions.loadId;
   }
   if (loadId == null) {
-    const EmojiPickerStore = tmp(11391).EmojiPickerStore;
+    const EmojiPickerStore = tmp(11434).EmojiPickerStore;
     loadId = EmojiPickerStore.getAnalyticsId();
   }
   if (null != loadId) {

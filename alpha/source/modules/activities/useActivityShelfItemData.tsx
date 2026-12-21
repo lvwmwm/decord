@@ -1,11 +1,11 @@
-// Module ID: 20385
-// Function ID: 20386
+// Module ID: 20391
+// Function ID: 20392
 // Name: useActivityShelfItemData
-// Dependencies: [19, 13328, 2]
+// Dependencies: [19, 13373, 2]
 // Exports: useActivityShelfItemData
 
-// Module 20385 (useActivityShelfItemData)
-import useActivityShelfItemsDefault from "useActivityShelfItems" /* 13328 */;
+// Module 20391 (useActivityShelfItemData)
+import useActivityShelfItemsDefault from "useActivityShelfItems" /* 13373 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

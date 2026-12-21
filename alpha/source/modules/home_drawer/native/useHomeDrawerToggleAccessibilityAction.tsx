@@ -1,10 +1,10 @@
-// Module ID: 18962
-// Function ID: 18963
+// Module ID: 18967
+// Function ID: 18968
 // Name: useHomeDrawerToggleAccessibilityAction
 // Dependencies: [19, 1114, 5444, 5308, 2]
 // Exports: default
 
-// Module 18962 (useHomeDrawerToggleAccessibilityAction)
+// Module 18967 (useHomeDrawerToggleAccessibilityAction)
 import intl2 from "intl" /* 1114 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

@@ -1,10 +1,10 @@
-// Module ID: 17830
-// Function ID: 17831
+// Module ID: 17835
+// Function ID: 17836
 // Name: useDisplayNameStylesHandleApply
-// Dependencies: [5, 32, 19, 1391, 1071, 5324, 1399, 16905, 5327, 7423, 16906, 6176, 8796, 8793, 1259, 1401, 1402, 2]
+// Dependencies: [5, 32, 19, 1391, 1071, 5324, 1399, 16910, 5327, 7423, 16911, 6176, 8796, 8793, 1259, 1401, 1402, 2]
 // Exports: useDisplayNameStylesHandleApply
 
-// Module 17830 (useDisplayNameStylesHandleApply)
+// Module 17835 (useDisplayNameStylesHandleApply)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

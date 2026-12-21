@@ -1,10 +1,10 @@
-// Module ID: 14955
-// Function ID: 14956
+// Module ID: 15000
+// Function ID: 15001
 // Name: useConjureDevicePermissions
 // Dependencies: [5453, 7897, 10928, 504, 10929, 2]
 // Exports: default
 
-// Module 14955 (useConjureDevicePermissions)
+// Module 15000 (useConjureDevicePermissions)
 import conjureDevicePermissions from "conjureDevicePermissions" /* 10929 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5453 */;
 import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7897 */;

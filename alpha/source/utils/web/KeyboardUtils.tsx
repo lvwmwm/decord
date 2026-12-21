@@ -1,13 +1,13 @@
-// Module ID: 16405
-// Function ID: 16406
+// Module ID: 16410
+// Function ID: 16411
 // Name: KeyboardUtils
-// Dependencies: [32, 9865, 1382, 12, 16406, 16407, 16408, 1258, 2]
+// Dependencies: [32, 9865, 1382, 12, 16411, 16412, 16413, 1258, 2]
 // Exports: areKeyCombosEqual, codeToKey, getEnv, getRawCodeFromKey, isKeyboardActivatedMouseEvent, normalizeModifierDeviceTypes, toBrowserEvents, toCombo, toKeyNames, toString
 
-// Module 16405 (KeyboardUtils)
+// Module 16410 (KeyboardUtils)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import keyCodeDefault from "keyCode" /* 16406 */;
-import KeyboardLayoutMapUtils from "KeyboardLayoutMapUtils" /* 16407 */;
+import keyCodeDefault from "keyCode" /* 16411 */;
+import KeyboardLayoutMapUtils from "KeyboardLayoutMapUtils" /* 16412 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import KeyboardConstants from "KeyboardConstants" /* 9865 */;
 import PlatformUtils_mod from "PlatformUtils" /* 1382 */;
@@ -43,7 +43,7 @@ function _codeToKey(items1) {
   }
   return tmp14;
 }
-const f113316 = (item) => {
+const f113361 = (item) => {
   let combined;
   let items1;
   let tmp;
@@ -353,7 +353,7 @@ function codeToKey(items1) {
   }
 }
 function toKeyNames(arr) {
-  const mapped = arr.map(f113316);
+  const mapped = arr.map(f113361);
   return mapped.filter(GlobalUtils.isNotNullish);
 }
 const frozen2 = Object.freeze(invertResult2);
@@ -478,7 +478,7 @@ export function toCombo(shortcut) {
   }
   let str = shortcut.replace(/numpad plus/i, "");
   const str2 = str.replace(/NUMPAD \+/i, "numpad plus");
-  const str3 = str2.replace(/mod/i, KEYBOARD_KEY(16408).modKey);
+  const str3 = str2.replace(/mod/i, KEYBOARD_KEY(16413).modKey);
   const parts = str3.split("+");
   const mapped = parts.map((item) => {
     const str = item.trim();
@@ -556,7 +556,7 @@ export function toString(arr) {
   if (arg1 === undefined) {
     flag = false;
   }
-  const mapped = arr.map(f113316);
+  const mapped = arr.map(f113361);
   const found = mapped.filter(GlobalUtils.isNotNullish);
   if (flag) {
     const tmp2 = global;

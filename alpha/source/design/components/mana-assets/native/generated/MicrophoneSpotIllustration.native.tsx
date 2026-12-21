@@ -1,14 +1,14 @@
-// Module ID: 14636
-// Function ID: 14637
+// Module ID: 14681
+// Function ID: 14682
 // Name: MicrophoneSpotIllustration
-// Dependencies: [19, 21, 14637, 14638, 14639, 7024, 6023, 2]
+// Dependencies: [19, 21, 14682, 14683, 14684, 7024, 6023, 2]
 
-// Module 14636 (MicrophoneSpotIllustration)
+// Module 14681 (MicrophoneSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
 import react_native from "react-native" /* 7024 */;
-import _modDef14637 from "module_14637" /* 14637 */;
-import _modDef14638 from "module_14638" /* 14638 */;
-import _modDef14639 from "module_14639" /* 14639 */;
+import _modDef14682 from "module_14682" /* 14682 */;
+import _modDef14683 from "module_14683" /* 14683 */;
+import _modDef14684 from "module_14684" /* 14684 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -41,13 +41,13 @@ class MicrophoneSpotIllustration {
 }
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef14637 };
+let obj2 = { uri: _modDef14682 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef14638 };
+let obj3 = { uri: _modDef14683 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef14639 };
+obj[3] = { uri: _modDef14684 };
 MicrophoneSpotIllustration.asset = { kind: "illustration", width: 288, height: 192 };
-({ uri: _modDef14639 });
+({ uri: _modDef14684 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/MicrophoneSpotIllustration.native.tsx");
 

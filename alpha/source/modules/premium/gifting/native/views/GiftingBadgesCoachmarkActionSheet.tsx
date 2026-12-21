@@ -1,10 +1,10 @@
-// Module ID: 20166
-// Function ID: 20167
+// Module ID: 20172
+// Function ID: 20173
 // Name: GiftingBadgesCoachmarkActionSheet
-// Dependencies: [19, 17, 8979, 5146, 21, 5299, 575, 10585, 5736, 5445, 7720, 10586, 5827, 1114, 2966, 5841, 10558, 7761, 6023, 20167, 12918, 504, 8864, 2]
+// Dependencies: [19, 17, 8979, 5146, 21, 5299, 575, 10585, 5736, 5445, 7720, 10586, 5827, 1114, 2966, 5841, 10558, 7761, 6023, 20173, 12963, 504, 8864, 2]
 // Exports: default
 
-// Module 20166 (GiftingBadgesCoachmarkActionSheet)
+// Module 20172 (GiftingBadgesCoachmarkActionSheet)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -17,7 +17,7 @@ import AnalyticsLocationDefault from "AnalyticsLocation" /* 7761 */;
 import BadgeId from "BadgeId" /* 8864 */;
 import utils_openGiftModal from "utils/openGiftModal" /* 10558 */;
 import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10586 */;
-import _modDef20167 from "module_20167" /* 20167 */;
+import _modDef20173 from "module_20173" /* 20173 */;
 import react from "react" /* 19 */;
 import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8979 */;
 import Fragment from "Fragment" /* 21 */;
@@ -140,7 +140,7 @@ function NewBadgeCoachmark(markAsDismissed) {
   const obj3 = { style: tmp.graphicContainer, children: closure_7(tmp4, obj4) };
   const BottomSheet = markAsDismissed(7720).BottomSheet;
   obj4 = { source: obj5, style: tmp.newBadgeImage };
-  obj5 = { uri: _modDef20167 };
+  obj5 = { uri: _modDef20173 };
   tmp4 = FastImageDefault;
   items2 = [closure_7(View, obj3), , ];
   const obj6 = { style: tmp.textContainer, children: items3 };
@@ -158,7 +158,7 @@ function NewBadgeCoachmark(markAsDismissed) {
   Button = markAsDismissed(5841).Button;
   intl3 = markAsDismissed(1114).intl;
   obj11 = { size: "sm", color: nativeDefault.colors.CONTROL_PRIMARY_TEXT_DEFAULT };
-  GiftIcon = markAsDismissed(12918).GiftIcon;
+  GiftIcon = markAsDismissed(12963).GiftIcon;
   items2[2] = closure_7(View, obj9);
   return closure_7(BottomSheet, obj);
 }

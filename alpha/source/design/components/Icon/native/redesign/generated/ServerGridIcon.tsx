@@ -1,14 +1,14 @@
-// Module ID: 15462
-// Function ID: 15463
+// Module ID: 15467
+// Function ID: 15468
 // Name: ServerGridIcon
-// Dependencies: [19, 21, 575, 6022, 15463, 2]
+// Dependencies: [19, 21, 575, 6022, 15468, 2]
 // Exports: ServerGridIcon
 
-// Module 15462 (ServerGridIcon)
+// Module 15467 (ServerGridIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6022 */;
-import AssetRegistry from "AssetRegistry" /* 15463 */;
+import AssetRegistry from "AssetRegistry" /* 15468 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

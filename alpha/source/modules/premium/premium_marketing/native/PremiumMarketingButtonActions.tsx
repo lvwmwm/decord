@@ -1,7 +1,7 @@
 // Module ID: 10505
 // Function ID: 10506
 // Name: PremiumMarketingButtonActions
-// Dependencies: [9711, 1393, 1071, 9720, 10506, 6089, 8693, 10509, 10558, 7761, 8421, 8341, 14223, 10526, 14258, 2]
+// Dependencies: [9711, 1393, 1071, 9720, 10506, 6089, 8693, 10509, 10558, 7761, 8421, 8341, 14268, 10526, 14303, 2]
 // Exports: getButtonActionHandler
 
 // Module 10505 (PremiumMarketingButtonActions)
@@ -16,8 +16,8 @@ import navigateToSocialLayerStorefrontDefault from "navigateToSocialLayerStorefr
 import showMarketingMomentRewardScreen from "showMarketingMomentRewardScreen" /* 10509 */;
 import openProfileSettings from "openProfileSettings" /* 10526 */;
 import utils_openGiftModal from "utils/openGiftModal" /* 10558 */;
-import openBadgeDirectoryScreen from "openBadgeDirectoryScreen" /* 14223 */;
-import openPhoenixSettings from "openPhoenixSettings" /* 14258 */;
+import openBadgeDirectoryScreen from "openBadgeDirectoryScreen" /* 14268 */;
+import openPhoenixSettings from "openPhoenixSettings" /* 14303 */;
 import PromotionsStore from "PromotionsStore" /* 9711 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

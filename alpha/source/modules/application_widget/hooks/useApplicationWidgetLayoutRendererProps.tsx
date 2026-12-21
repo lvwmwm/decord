@@ -1,17 +1,17 @@
-// Module ID: 15333
-// Function ID: 15334
+// Module ID: 15338
+// Function ID: 15339
 // Name: useApplicationWidgetLayoutRendererProps
-// Dependencies: [32, 19, 15334, 7919, 2198, 7918, 504, 15335, 15282, 1258, 15336, 2]
+// Dependencies: [32, 19, 15339, 7919, 2198, 7918, 504, 15340, 10970, 1258, 15341, 2]
 // Exports: default
 
-// Module 15333 (useApplicationWidgetLayoutRendererProps)
+// Module 15338 (useApplicationWidgetLayoutRendererProps)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import UserApplicationIdentityStore2 from "UserApplicationIdentityStore" /* 7919 */;
-import _mod15282 from "module_15282" /* 15282 */;
-import ApplicationAssetV2Utils from "ApplicationAssetV2Utils" /* 15336 */;
+import _mod10970 from "module_10970" /* 10970 */;
+import ApplicationAssetV2Utils from "ApplicationAssetV2Utils" /* 15341 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ApplicationAssetsV2Store from "ApplicationAssetsV2Store" /* 15334 */;
+import ApplicationAssetsV2Store from "ApplicationAssetsV2Store" /* 15339 */;
 import LocaleStore from "LocaleStore" /* 2198 */;
 import size from "module_2" /* 2 */;
 
@@ -56,8 +56,8 @@ export default function useApplicationWidgetLayoutRendererProps(arg0, arg1) {
   const items3 = [profile];
   const memo1 = useMemo(() => {
     let profile;
-    const resolvedValuesFromUserApplicationIdentityProfile = _mod15282.resolvedValuesFromUserApplicationIdentityProfile;
-    _mod15282;
+    const resolvedValuesFromUserApplicationIdentityProfile = _mod10970.resolvedValuesFromUserApplicationIdentityProfile;
+    _mod10970;
     if (stateFromStores != null) {
       profile = stateFromStores.profile;
     }

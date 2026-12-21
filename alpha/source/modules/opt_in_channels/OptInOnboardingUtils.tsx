@@ -1,10 +1,10 @@
-// Module ID: 12287
-// Function ID: 12288
+// Module ID: 12330
+// Function ID: 12331
 // Name: OptInOnboardingUtils
 // Dependencies: [1234, 5230, 5212, 6167, 5218, 9175, 1409, 7682, 7541, 1198, 2]
 // Exports: hasClearedGuildOnboardingNotice, hasNotSetUpChannelOptIn, toggleShowAllChannels
 
-// Module 12287 (OptInOnboardingUtils)
+// Module 12330 (OptInOnboardingUtils)
 import GuildMemberConstants from "GuildMemberConstants" /* 5218 */;
 import GuildOnboardingActionCreatorsDefault from "GuildOnboardingActionCreators" /* 7541 */;
 import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7682 */;

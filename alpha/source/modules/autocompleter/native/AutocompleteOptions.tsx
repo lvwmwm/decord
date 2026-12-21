@@ -1,16 +1,16 @@
-// Module ID: 11538
-// Function ID: 11539
+// Module ID: 11581
+// Function ID: 11582
 // Name: AutocompleteOptions
-// Dependencies: [8376, 8377, 6900, 6226, 5151, 5212, 5163, 1071, 6797, 6798, 11539, 1394, 12, 11045, 6171, 5127, 9112, 9116, 9696, 11540, 11500, 11501, 1418, 1114, 2]
+// Dependencies: [8376, 8377, 6900, 6226, 5151, 5212, 5163, 1071, 6797, 6798, 11582, 1394, 12, 11088, 6171, 5127, 9112, 9116, 9696, 11583, 11543, 11544, 1418, 1114, 2]
 // Exports: getAutocompleteOptions
 
-// Module 11538 (AutocompleteOptions)
+// Module 11581 (AutocompleteOptions)
 import intl3 from "intl" /* 1114 */;
 import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6171 */;
 import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6797 */;
-import executeCommandDefault from "executeCommand" /* 11045 */;
-import StickersActionCreators from "StickersActionCreators" /* 11500 */;
-import channel_text_area_ChannelAutocompleteConstants from "channel_text_area/ChannelAutocompleteConstants" /* 11539 */;
+import executeCommandDefault from "executeCommand" /* 11088 */;
+import StickersActionCreators from "StickersActionCreators" /* 11543 */;
+import channel_text_area_ChannelAutocompleteConstants from "channel_text_area/ChannelAutocompleteConstants" /* 11582 */;
 import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8376 */;
 import ApplicationCommandStore from "ApplicationCommandStore" /* 8377 */;
 import GameAutocompleteStore from "GameAutocompleteStore" /* 6900 */;

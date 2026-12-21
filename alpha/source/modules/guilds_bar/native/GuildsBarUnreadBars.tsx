@@ -1,9 +1,9 @@
-// Module ID: 19020
-// Function ID: 19021
+// Module ID: 19025
+// Function ID: 19026
 // Name: GuildsBarUnreadBars
-// Dependencies: [32, 19, 17, 9169, 5669, 6164, 18948, 17548, 21, 5299, 7510, 1636, 17539, 17551, 551, 558, 504, 1661, 1714, 19021, 2]
+// Dependencies: [32, 19, 17, 9169, 5669, 6164, 18953, 17553, 21, 5299, 7510, 1636, 17544, 17556, 551, 558, 504, 1661, 1714, 19026, 2]
 
-// Module 19020 (GuildsBarUnreadBars)
+// Module 19025 (GuildsBarUnreadBars)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
@@ -14,8 +14,8 @@ import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import GuildReadStateStore from "GuildReadStateStore" /* 9169 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5669 */;
-import GuildsBarConstants from "GuildsBarConstants" /* 18948 */;
-import YouBarConstants from "YouBarConstants" /* 17548 */;
+import GuildsBarConstants from "GuildsBarConstants" /* 18953 */;
+import YouBarConstants from "YouBarConstants" /* 17553 */;
 import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
 
@@ -227,7 +227,7 @@ function findFirstOrLastMentionedItem(scrollPosValue, arg1, selectedGuildId, arg
               }
               return tmp37;
             }
-            let obj6 = { beforeItem: obj7, afterItem: "t" };
+            let obj6 = { beforeItem: obj7, afterItem: "isArray" };
             obj7 = { section: sum, row: tmp32.item, mention: true };
             return obj6;
           }
@@ -245,8 +245,8 @@ const GuildsNodeType = SortedGuildStore2.GuildsNodeType;
 const jsx = Fragment.jsx;
 let obj = { wrapper: { position: "absolute", top: 0, left: 0, bottom: 0, width: GUILD_LIST_WIDTH } };
 let closure_15 = createStyles.createStyles(obj);
-let closure_17 = { beforeItem: "hasDiversityParent", afterItem: "find" };
-let closure_18 = { beforeItem: { section: 0, row: 0, mention: true }, afterItem: "t" };
+let closure_17 = { beforeItem: "fill", afterItem: "AnalyticEvents" };
+let closure_18 = { beforeItem: { section: 0, row: 0, mention: true }, afterItem: "isArray" };
 let closure_20 = { code: "(function GuildsBarUnreadBarsTsx1(){let[scrollPosValue]=this.__closure;return scrollPosValue.get();})" };
 let closure_21 = { code: "(function GuildsBarUnreadBarsTsx2(position,lastPosition){let[scheduleOnRN,debouncedUpdate]=this.__closure;if(position!==lastPosition){scheduleOnRN(debouncedUpdate);}})" };
 const memoResult = react.memo(function GuildsBarUnreadBars(fastList) {
@@ -354,11 +354,11 @@ const memoResult = react.memo(function GuildsBarUnreadBars(fastList) {
   const tmp16 = closure_15();
   _require = tmp16;
   const top2 = tmp(1636)().top;
-  const tmp8Result = fastList(17539);
+  const tmp8Result = fastList(17544);
   const mobileQuestDockHeight = tmp8Result.useMobileQuestDockHeight();
   let num = 8;
-  const useYouBarTotalHeight = fastList(17551).useYouBarTotalHeight;
-  fastList(17551);
+  const useYouBarTotalHeight = fastList(17556).useYouBarTotalHeight;
+  fastList(17556);
   if (mobileQuestDockHeight > 0) {
     num = 0;
   }

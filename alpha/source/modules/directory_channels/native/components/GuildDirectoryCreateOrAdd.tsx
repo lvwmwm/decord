@@ -1,10 +1,10 @@
-// Module ID: 13591
-// Function ID: 13592
+// Module ID: 13636
+// Function ID: 13637
 // Name: GuildDirectoryCreateOrAdd
-// Dependencies: [32, 19, 17, 13592, 13590, 21, 5299, 575, 504, 6924, 6775, 13593, 9363, 1114, 5827, 9364, 1636, 5841, 1508, 6777, 13598, 13589, 7694, 2]
+// Dependencies: [32, 19, 17, 13637, 13635, 21, 5299, 575, 504, 6924, 6775, 13638, 9363, 1114, 5827, 9364, 1636, 5841, 1508, 6777, 13643, 13634, 7694, 2]
 // Exports: default
 
-// Module 13591 (GuildDirectoryCreateOrAdd)
+// Module 13636 (GuildDirectoryCreateOrAdd)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
@@ -14,11 +14,11 @@ import GuildIconDefault from "GuildIcon" /* 6775 */;
 import TableRow2 from "TableRow" /* 6924 */;
 import SegmentedControlState from "SegmentedControlState" /* 9363 */;
 import SegmentedControl from "SegmentedControl" /* 9364 */;
-import directory_channels_GuildDirectoryConstants from "directory_channels/GuildDirectoryConstants" /* 13590 */;
+import directory_channels_GuildDirectoryConstants from "directory_channels/GuildDirectoryConstants" /* 13635 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildDirectoryStore from "GuildDirectoryStore" /* 13592 */;
+import GuildDirectoryStore from "GuildDirectoryStore" /* 13637 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;
@@ -107,7 +107,7 @@ let closure_12 = react.memo(function GuildDirectoryEntryEditRow(guild) {
   const tmp = closure_11();
   const obj = guild(504);
   const stateFromStores = obj.useStateFromStores(items, () => GuildDirectoryStore.getDirectoryEntry(directoryChannelId, guild.id));
-  const obj2 = { label: guild.name, icon: closure_9(directoryChannelId(6775), obj3), trailing: closure_9(directoryChannelId(13593), { entry: stateFromStores }), start, end };
+  const obj2 = { label: guild.name, icon: closure_9(directoryChannelId(6775), obj3), trailing: closure_9(directoryChannelId(13638), { entry: stateFromStores }), start, end };
   const TableRow = guild(6924).TableRow;
   obj3 = { style: tmp.guildIcon, guild };
   return closure_9(TableRow, obj2);

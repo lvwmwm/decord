@@ -1,9 +1,9 @@
-// Module ID: 13537
-// Function ID: 13538
+// Module ID: 13582
+// Function ID: 13583
 // Name: GiftIconTrinketsAnimation
-// Dependencies: [19, 17, 5300, 21, 5299, 5818, 575, 504, 2161, 13538, 6023, 2]
+// Dependencies: [19, 17, 5300, 21, 5299, 5818, 575, 504, 2161, 13583, 6023, 2]
 
-// Module 13537 (GiftIconTrinketsAnimation)
+// Module 13582 (GiftIconTrinketsAnimation)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;

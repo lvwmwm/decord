@@ -1,27 +1,14 @@
 // Module ID: 16611
 // Function ID: 16612
-// Dependencies: [16609, 16583]
+// Dependencies: [16595, 16612]
 
 // Module 16611
-import _mod16583 from "module_16583" /* 16583 */;
-import _mod16609 from "module_16609" /* 16609 */;
+import _mod16595 from "module_16595" /* 16595 */;
+import _mod16612 from "module_16612" /* 16612 */;
 
+let closure_2 = _mod16595({}.hasOwnProperty);
+const tmp = Object.hasOwn || (function hasOwn(arg0, arg1) {
+  return closure_2(_mod16612(arg0), arg1);
+});
 
-export default function(arg0, arg1) {
-  let tmp3;
-  if (arguments.length < 2) {
-    const tmp7 = _mod16583[arg0];
-    let tmp8;
-    if (_mod16609(tmp7)) {
-      tmp8 = tmp7;
-    }
-    tmp3 = tmp8;
-  } else {
-    tmp3 = _mod16583[arg0];
-    const tmp = require;
-    if (tmp3) {
-      tmp3 = tmp(16583)[arg0][arg1];
-    }
-  }
-  return tmp3;
-};
+export default tmp;

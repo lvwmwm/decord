@@ -1,14 +1,14 @@
-// Module ID: 18944
-// Function ID: 18945
+// Module ID: 18949
+// Function ID: 18950
 // Name: ChannelAffinitiesV2ActionCreators
-// Dependencies: [5978, 18942, 1071, 572, 1288, 2]
+// Dependencies: [5978, 18947, 1071, 572, 1288, 2]
 // Exports: fetchChannelAffinitiesV2
 
-// Module 18944 (ChannelAffinitiesV2ActionCreators)
+// Module 18949 (ChannelAffinitiesV2ActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import ConsentStore from "ConsentStore" /* 5978 */;
-import ChannelAffinitiesV2Store from "ChannelAffinitiesV2Store" /* 18942 */;
+import ChannelAffinitiesV2Store from "ChannelAffinitiesV2Store" /* 18947 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

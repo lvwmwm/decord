@@ -1,10 +1,10 @@
-// Module ID: 16886
-// Function ID: 16887
+// Module ID: 16891
+// Function ID: 16892
 // Name: ProfileEditNitroUpsellRow
-// Dependencies: [19, 1071, 1393, 21, 7734, 10074, 1259, 10110, 10113, 6924, 16885, 2]
+// Dependencies: [19, 1071, 1393, 21, 7734, 10074, 1259, 10110, 10113, 6924, 16890, 2]
 // Exports: default
 
-// Module 16886 (ProfileEditNitroUpsellRow)
+// Module 16891 (ProfileEditNitroUpsellRow)
 import Fragment from "Fragment" /* 21 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import PremiumConstants from "PremiumConstants" /* 1393 */;

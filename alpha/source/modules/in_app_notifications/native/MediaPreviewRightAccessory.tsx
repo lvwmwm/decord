@@ -1,10 +1,10 @@
-// Module ID: 11278
-// Function ID: 11279
+// Module ID: 11321
+// Function ID: 11322
 // Name: MediaPreviewRightAccessory
-// Dependencies: [19, 17, 5300, 11221, 21, 5299, 575, 8040, 5827, 5818, 1382, 5813, 6873, 7053, 563, 8745, 11279, 11259, 8769, 8993, 1501, 6023, 8739, 8744, 9026, 11280, 1189, 8915, 2]
+// Dependencies: [19, 17, 5300, 11264, 21, 5299, 575, 8040, 5827, 5818, 1382, 5813, 6873, 7053, 563, 8745, 11322, 11302, 8769, 8993, 1501, 6023, 8739, 8744, 9026, 11323, 1189, 8915, 2]
 // Exports: MediaPreviewRightAccessory
 
-// Module 11278 (MediaPreviewRightAccessory)
+// Module 11321 (MediaPreviewRightAccessory)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
@@ -22,10 +22,10 @@ import ExplicitMediaUtils from "ExplicitMediaUtils" /* 8769 */;
 import ClipView from "ClipView" /* 8915 */;
 import MediaSourceUtil from "MediaSourceUtil" /* 8993 */;
 import common_VideoDefault from "common/Video" /* 9026 */;
-import InAppNotificationConstants from "InAppNotificationConstants" /* 11221 */;
-import usePreviewableMedia from "usePreviewableMedia" /* 11259 */;
-import useContentHarmTypes from "useContentHarmTypes" /* 11279 */;
-import StickerDefault from "Sticker" /* 11280 */;
+import InAppNotificationConstants from "InAppNotificationConstants" /* 11264 */;
+import usePreviewableMedia from "usePreviewableMedia" /* 11302 */;
+import useContentHarmTypes from "useContentHarmTypes" /* 11322 */;
+import StickerDefault from "Sticker" /* 11323 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5300 */;

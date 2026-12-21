@@ -1,10 +1,10 @@
-// Module ID: 14330
-// Function ID: 14331
+// Module ID: 14375
+// Function ID: 14376
 // Name: GiftCardMobileConsumptionActionSheet
-// Dependencies: [19, 17, 5146, 21, 5299, 575, 1636, 5736, 7720, 5826, 14331, 5827, 1114, 2538, 5841, 2]
+// Dependencies: [19, 17, 5146, 21, 5299, 575, 1636, 5736, 7720, 5826, 14376, 5827, 1114, 2538, 5841, 2]
 // Exports: default
 
-// Module 14330 (GiftCardMobileConsumptionActionSheet)
+// Module 14375 (GiftCardMobileConsumptionActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
@@ -89,7 +89,7 @@ export default function GiftCardMobileConsumptionActionSheet(markAsDismissed) {
   obj3 = { spacing: nativeDefault.space.PX_16, children: items3 };
   Stack = markAsDismissed(5826).Stack;
   items3 = [, , ];
-  const obj4 = { style: tmp.illustration, children: closure_6(markAsDismissed(14331).LaptopSpotIllustration, { scale: 1, width: 150, height: 123 }) };
+  const obj4 = { style: tmp.illustration, children: closure_6(markAsDismissed(14376).LaptopSpotIllustration, { scale: 1, width: 150, height: 123 }) };
   items3[0] = closure_6(View, obj4);
   const obj5 = { variant: "body-md/medium", color: "text-default", style: tmp.body, children: intl.string(_modDef2538.V3DI1E) };
   const Text = markAsDismissed(5827).Text;

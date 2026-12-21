@@ -1,10 +1,10 @@
-// Module ID: 12812
-// Function ID: 12813
+// Module ID: 12857
+// Function ID: 12858
 // Name: CustomColorPickerActionSheet
-// Dependencies: [32, 19, 17, 21, 5299, 575, 12813, 1089, 1661, 12814, 5296, 671, 5736, 7720, 7719, 1114, 5841, 7037, 12, 12815, 1714, 2]
+// Dependencies: [32, 19, 17, 21, 5299, 575, 12858, 1089, 1661, 12859, 5296, 671, 5736, 7720, 7719, 1114, 5841, 7037, 12, 12860, 1714, 2]
 // Exports: default
 
-// Module 12812 (CustomColorPickerActionSheet)
+// Module 12857 (CustomColorPickerActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
@@ -12,7 +12,7 @@ import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import _mod1714 from "module_1714" /* 1714 */;
 import ColorUtils from "ColorUtils" /* 5296 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import ColorPickerUtils from "ColorPickerUtils" /* 12814 */;
+import ColorPickerUtils from "ColorPickerUtils" /* 12859 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -239,6 +239,6 @@ export default function CustomColorPickerActionSheet(arg0) {
       obj.scheduleOnRN(updateInputHexValueFromHsv, obj2);
     }
   };
-  items3[2] = sharedValue2(tmp16(12815), obj13);
+  items3[2] = sharedValue2(tmp16(12860), obj13);
   return sharedValue2(BottomSheet, obj5);
 };

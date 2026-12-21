@@ -1,12 +1,12 @@
-// Module ID: 15036
-// Function ID: 15037
+// Module ID: 15081
+// Function ID: 15082
 // Name: MediaModalVideo
-// Dependencies: [19, 21, 9001, 15037, 15038, 9026, 15039, 2]
+// Dependencies: [19, 21, 9001, 15082, 15083, 9026, 15084, 2]
 
-// Module 15036 (MediaModalVideo)
+// Module 15081 (MediaModalVideo)
 import MediaViewerVideoPerfExperiment from "MediaViewerVideoPerfExperiment" /* 9001 */;
-import useMediaLoadingDefault from "useMediaLoading" /* 15037 */;
-import MediaModalSpoilerOverlayDefault from "MediaModalSpoilerOverlay" /* 15039 */;
+import useMediaLoadingDefault from "useMediaLoading" /* 15082 */;
+import MediaModalSpoilerOverlayDefault from "MediaModalSpoilerOverlay" /* 15084 */;
 import react from "react" /* 19 */;
 import Fragment_mod from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -47,7 +47,7 @@ const memoResult = react.memo(function MediaModalVideo(source) {
   const tmp6 = react;
   if (hasError) {
     const obj2 = { style, status: "error" };
-    tmp8Result = React3(tmp4(15038), obj2);
+    tmp8Result = React3(tmp4(15083), obj2);
   } else {
     const Fragment = tmp6.Fragment;
     const obj3 = { controls, muted, onError: handleError, onLoad: handleLoad, onLoadStart: handleLoadStart, paused, source: tmp7, style, useTextureView: !isMediaViewerVideoPerfEnabled };
@@ -56,7 +56,7 @@ const memoResult = react.memo(function MediaModalVideo(source) {
     const tmp8 = hasOwnProperty;
     if (isLoadingVisible) {
       const obj4 = { style, status: "loading" };
-      tmp9Result = tmp9(tmp4(15038), obj4);
+      tmp9Result = tmp9(tmp4(15083), obj4);
     }
     const obj5 = { children: items1 };
     items1[1] = tmp9Result;

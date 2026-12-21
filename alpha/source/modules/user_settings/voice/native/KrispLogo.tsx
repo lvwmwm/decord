@@ -1,10 +1,10 @@
-// Module ID: 14721
-// Function ID: 14722
+// Module ID: 14766
+// Function ID: 14767
 // Name: KrispLogo
-// Dependencies: [19, 17, 1194, 1071, 21, 2197, 1259, 1114, 6015, 504, 5306, 14722, 14723, 6023, 5827, 2]
+// Dependencies: [19, 17, 1194, 1071, 21, 2197, 1259, 1114, 6015, 504, 5306, 14767, 14768, 6023, 5827, 2]
 // Exports: default
 
-// Module 14721 (KrispLogo)
+// Module 14766 (KrispLogo)
 import get_initialized from "get initialized" /* 504 */;
 import intl4 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -62,10 +62,10 @@ export default function KrispLogo() {
   const stateFromStores = obj.useStateFromStores(items, () => theme.theme);
   const obj2 = shared;
   if (obj2.isThemeLight(stateFromStores)) {
-    tmp4Result = tmp4(14722);
+    tmp4Result = tmp4(14767);
     tmp6 = tmp4;
   } else {
-    tmp4Result = tmp4(14723);
+    tmp4Result = tmp4(14768);
     tmp6 = tmp4;
   }
   const obj3 = { style: closure_12.detailsView, children: items1 };

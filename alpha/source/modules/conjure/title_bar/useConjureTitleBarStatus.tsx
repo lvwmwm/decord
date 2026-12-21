@@ -1,11 +1,11 @@
-// Module ID: 14858
-// Function ID: 14859
+// Module ID: 14903
+// Function ID: 14904
 // Name: useConjureTitleBarStatus
-// Dependencies: [14859, 7890, 14860, 504, 2]
+// Dependencies: [14904, 7890, 14905, 504, 2]
 // Exports: default
 
-// Module 14858 (useConjureTitleBarStatus)
-import useConjureHomeOwnProjectsDefault from "useConjureHomeOwnProjects" /* 14860 */;
+// Module 14903 (useConjureTitleBarStatus)
+import useConjureHomeOwnProjectsDefault from "useConjureHomeOwnProjects" /* 14905 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

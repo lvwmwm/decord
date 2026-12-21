@@ -1,17 +1,17 @@
-// Module ID: 15610
-// Function ID: 15611
+// Module ID: 15615
+// Function ID: 15616
 // Name: useSteamContactSync
-// Dependencies: [5, 32, 19, 17, 502, 7543, 5241, 1071, 3, 504, 15609, 559, 15567, 15568, 7757, 1288, 6047, 1383, 7758, 8094, 2]
+// Dependencies: [5, 32, 19, 17, 502, 7543, 5241, 1071, 3, 504, 15614, 559, 15572, 15573, 7757, 1288, 6047, 1383, 7758, 8094, 2]
 // Exports: default
 
-// Module 15610 (useSteamContactSync)
+// Module 15615 (useSteamContactSync)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
 import BackoffDefault from "Backoff" /* 559 */;
 import BrowserManager from "BrowserManager" /* 6047 */;
-import SteamContactSyncConnection from "SteamContactSyncConnection" /* 15567 */;
-import SteamContactSyncSettings from "SteamContactSyncSettings" /* 15568 */;
-import SteamContactSyncUtils from "SteamContactSyncUtils" /* 15609 */;
+import SteamContactSyncConnection from "SteamContactSyncConnection" /* 15572 */;
+import SteamContactSyncSettings from "SteamContactSyncSettings" /* 15573 */;
+import SteamContactSyncUtils from "SteamContactSyncUtils" /* 15614 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -26,10 +26,10 @@ let c13, c7, c8, closure_1, closure_2, closure_4, closure_6, constants, set, set
 let c10;
 let closure_12;
 let unpackModuleId;
-const f111495 = (type) => type.type === constants.STEAM && !type.revoked;
+const f111540 = (type) => type.type === constants.STEAM && !type.revoked;
 function getSteamConnection() {
   const accounts = ConnectedAccountsStore.getAccounts();
-  return accounts.find(f111495);
+  return accounts.find(f111540);
 }
 const AppState = react_native.AppState;
 ({ PlatformTypes: c10, RelationshipTypes: unpackModuleId, WebBrowserType: closure_12 } = Constants);
@@ -128,7 +128,7 @@ export default function useSteamContactSync(current) {
                           closure_130_3.add(userId);
                         } else {
                           c5 = 3;
-                          const obj9 = { value: { v: "fileFinishedImporting" }, done: true };
+                          const obj9 = { value: { v: "isArray" }, done: true };
                           return obj9;
                         }
                       } else if (c5 === 1) {
@@ -158,7 +158,7 @@ export default function useSteamContactSync(current) {
                       } else {
                         c3 = 0;
                         c5 = 3;
-                        obj = { value: { v: "fileFinishedImporting" }, done: true };
+                        obj = { value: { v: "isArray" }, done: true };
                         return obj;
                       }
                       yield "JSON";
@@ -184,7 +184,7 @@ export default function useSteamContactSync(current) {
                         });
                         return 0;
                       }
-                      return { v: "fileFinishedImporting" };
+                      return { v: "isArray" };
                     };
                     closure_2 = tmp89;
                     closure_1 = tmp89[Symbol.iterator]();
@@ -2083,7 +2083,7 @@ export default function useSteamContactSync(current) {
                       callback12();
                     } else {
                       const accounts = ConnectedAccountsStore.getAccounts();
-                      if (null != accounts.find(f111495)) {
+                      if (null != accounts.find(f111540)) {
                         callback21();
                       } else {
                         callback12();

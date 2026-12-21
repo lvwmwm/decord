@@ -1,13 +1,13 @@
-// Module ID: 10995
-// Function ID: 10996
+// Module ID: 11038
+// Function ID: 11039
 // Name: ConjureProjectServer
-// Dependencies: [19, 5163, 5453, 21, 504, 5455, 7015, 1114, 4434, 6924, 10996, 2]
+// Dependencies: [19, 5163, 5453, 21, 504, 5455, 7015, 1114, 4434, 6924, 11039, 2]
 // Exports: default
 
-// Module 10995 (ConjureProjectServer)
+// Module 11038 (ConjureProjectServer)
 import Fragment from "Fragment" /* 21 */;
 import ConjureProjectStore2 from "ConjureProjectStore" /* 5453 */;
-import openConjureUnpublishUserAppAlertDefault from "openConjureUnpublishUserAppAlert" /* 10996 */;
+import openConjureUnpublishUserAppAlertDefault from "openConjureUnpublishUserAppAlert" /* 11039 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5163 */;
 import size from "module_2" /* 2 */;

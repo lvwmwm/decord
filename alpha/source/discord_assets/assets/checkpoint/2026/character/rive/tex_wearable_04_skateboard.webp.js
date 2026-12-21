@@ -1,8 +1,8 @@
-// Module ID: 13148
-// Function ID: 13149
+// Module ID: 13193
+// Function ID: 13194
 // Dependencies: [2]
 
-// Module 13148
+// Module 13193
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_wearable_04_skateboard.webp.js");

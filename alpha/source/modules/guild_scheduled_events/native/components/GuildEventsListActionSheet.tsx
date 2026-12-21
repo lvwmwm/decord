@@ -1,7 +1,7 @@
 // Module ID: 9358
 // Function ID: 9359
 // Name: GuildEventsListActionSheet
-// Dependencies: [19, 17, 5478, 5156, 1071, 6168, 21, 5299, 9359, 7719, 1114, 9263, 9230, 9220, 9351, 9360, 5836, 1259, 7679, 7720, 14911, 6777, 2]
+// Dependencies: [19, 17, 5478, 5156, 1071, 6168, 21, 5299, 9359, 7719, 1114, 9263, 9230, 9220, 9351, 9360, 5836, 1259, 7679, 7720, 14956, 6777, 2]
 // Exports: default
 
 // Module 9358 (GuildEventsListActionSheet)
@@ -130,6 +130,6 @@ export default function GuildEventsListActionSheet(guild) {
   const intl = guild(1114).intl;
   let obj2 = { eventCount: events.length, guild };
   ({ inActionSheet: true, events, onPressEvent: callback1, onCloseAction: callback, guild, lastAckedId: events(6777)(ref) });
-  events(14911);
+  events(14956);
   return <BottomSheet showGradient scrollable={events.length > 0} startExpanded dismissAccessibilityLabel={intl.string(guild(1114).t.VSlyAn)} header={null}>{null}</BottomSheet>;
 };

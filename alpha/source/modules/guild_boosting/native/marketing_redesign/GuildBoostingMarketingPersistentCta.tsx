@@ -1,10 +1,10 @@
-// Module ID: 15448
-// Function ID: 15449
+// Module ID: 15453
+// Function ID: 15454
 // Name: GuildBoostingMarketingPersistentCta
-// Dependencies: [19, 17, 5300, 1071, 21, 5299, 575, 563, 1661, 5838, 5854, 6775, 5827, 13863, 2]
+// Dependencies: [19, 17, 5300, 1071, 21, 5299, 575, 563, 1661, 5838, 5854, 6775, 5827, 13908, 2]
 // Exports: default
 
-// Module 15448 (GuildBoostingMarketingPersistentCta)
+// Module 15453 (GuildBoostingMarketingPersistentCta)
 import react_native from "react-native" /* 17 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
@@ -14,7 +14,7 @@ import Text_Text from "Text/Text" /* 5827 */;
 import spring_spring from "spring/spring" /* 5838 */;
 import LinearGradientDefault from "LinearGradient" /* 5854 */;
 import GuildIcon from "GuildIcon" /* 6775 */;
-import GuildBoostingSubscribeButtonDefault from "GuildBoostingSubscribeButton" /* 13863 */;
+import GuildBoostingSubscribeButtonDefault from "GuildBoostingSubscribeButton" /* 13908 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5300 */;
 import Fragment from "Fragment" /* 21 */;

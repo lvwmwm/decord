@@ -1,8 +1,8 @@
-// Module ID: 14367
-// Function ID: 14368
+// Module ID: 14412
+// Function ID: 14413
 // Dependencies: [2]
 
-// Module 14367
+// Module 14412
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/illustrations/img_tier_0_marketing_boosting-3x.png.js");

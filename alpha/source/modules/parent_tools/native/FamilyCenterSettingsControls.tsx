@@ -1,10 +1,10 @@
-// Module ID: 17293
-// Function ID: 17294
+// Module ID: 17298
+// Function ID: 17299
 // Name: FamilyCenterSettingsControls
-// Dependencies: [19, 17, 8417, 1071, 21, 5299, 575, 5827, 1114, 2870, 5875, 17294, 2127, 17297, 8480, 6924, 5826, 8415, 17280, 1508, 17298, 17299, 7015, 5841, 10381, 8466, 6017, 17201, 17300, 8419, 17301, 2]
+// Dependencies: [19, 17, 8417, 1071, 21, 5299, 575, 5827, 1114, 2870, 5875, 17299, 2127, 17302, 8480, 6924, 5826, 8415, 17285, 1508, 17303, 17304, 7015, 5841, 10381, 8466, 6017, 17206, 17305, 8419, 17306, 2]
 // Exports: default
 
-// Module 17293 (FamilyCenterSettingsControls)
+// Module 17298 (FamilyCenterSettingsControls)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -17,7 +17,7 @@ import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 84
 import LayerActionCreators from "LayerActionCreators" /* 8466 */;
 import useSubscriptionParentalConsentEnabledDefault from "useSubscriptionParentalConsentEnabled" /* 8480 */;
 import openLinkedUsersChannelDefault from "openLinkedUsersChannel" /* 10381 */;
-import useUserIsTeenAgeGroupDefault from "useUserIsTeenAgeGroup" /* 17301 */;
+import useUserIsTeenAgeGroupDefault from "useUserIsTeenAgeGroup" /* 17306 */;
 import react from "react" /* 19 */;
 import FamilyCenterConstants from "FamilyCenterConstants" /* 8417 */;
 import Fragment from "Fragment" /* 21 */;
@@ -61,7 +61,7 @@ function SpendingLimitRow(teenId) {
     flag = true;
   }
   const tmp = closure_10();
-  let obj = teenId(17297);
+  let obj = teenId(17302);
   const spendingLimitDisplayState = obj.useSpendingLimitDisplayState(cap);
   const tmp6 = useSubscriptionParentalConsentEnabledDefault();
   const kind = spendingLimitDisplayState.kind;
@@ -156,7 +156,7 @@ function SpendingLimitRow(teenId) {
     fn = () => {
       const obj = ModalActionCreatorsDefault;
       const obj2 = { teenId };
-      obj.pushLazy(asyncRequire(17294, dependencyMap.paths), obj2, hasOwnProperty, { animation: "slide_from_right" });
+      obj.pushLazy(asyncRequire(17299, dependencyMap.paths), obj2, hasOwnProperty, { animation: "slide_from_right" });
     };
   }
   return closure_8(TableRow, obj18);
@@ -281,9 +281,9 @@ function FamilyCenterSettingsParentalControls() {
   const tmp = closure_10();
   let tmp2 = selectedTeenUser;
   let tmp3 = dependencyMap;
-  let obj = selectedTeenUser(17280);
+  let obj = selectedTeenUser(17285);
   selectedTeenUser = obj.useSelectedTeenUser();
-  const obj2 = selectedTeenUser(17280);
+  const obj2 = selectedTeenUser(17285);
   const shouldLoadSettingsForSelectedTeenUser = obj2.useShouldLoadSettingsForSelectedTeenUser();
   const obj3 = selectedTeenUser(1508);
   dependencyMap = obj3.useNavigation();
@@ -297,7 +297,7 @@ function FamilyCenterSettingsParentalControls() {
   if (rules == null) {
     rules = [];
   }
-  const ParentalControlledSpendingLimit = tmp2(17201).ParentalControlledSpendingLimit;
+  const ParentalControlledSpendingLimit = tmp2(17206).ParentalControlledSpendingLimit;
   let id;
   const useControlledSetting = ParentalControlledSpendingLimit.useControlledSetting;
   if (selectedTeenUser != null) {
@@ -305,15 +305,15 @@ function FamilyCenterSettingsParentalControls() {
   }
   const controlledSetting = useControlledSetting(id);
   let id1;
-  const useShowSubscriptionPurchasesRow = tmp2(17300).useShowSubscriptionPurchasesRow;
-  tmp2(17300);
+  const useShowSubscriptionPurchasesRow = tmp2(17305).useShowSubscriptionPurchasesRow;
+  tmp2(17305);
   if (selectedTeenUser != null) {
     id1 = selectedTeenUser.id;
   }
   const showSubscriptionPurchasesRow = useShowSubscriptionPurchasesRow(id1);
   let id2;
-  const useHasLoadedSettingsForTeen = tmp2(17280).useHasLoadedSettingsForTeen;
-  tmp2(17280);
+  const useHasLoadedSettingsForTeen = tmp2(17285).useHasLoadedSettingsForTeen;
+  tmp2(17285);
   if (selectedTeenUser != null) {
     id2 = selectedTeenUser.id;
   }
@@ -335,9 +335,9 @@ function FamilyCenterSettingsParentalControls() {
       const teenSettingsAndConsents = obj.fetchTeenSettingsAndConsents(tmp.id);
     }
   }, items);
-  ({ subLabel, trailing } = shouldLoadSettingsForSelectedTeenUser(17299)(rules));
+  ({ subLabel, trailing } = shouldLoadSettingsForSelectedTeenUser(17304)(rules));
   const obj4 = { style: tmp.parentalControlsContainer, children: items1 };
-  shouldLoadSettingsForSelectedTeenUser(17299)(rules);
+  shouldLoadSettingsForSelectedTeenUser(17304)(rules);
   const Stack = tmp2(5826).Stack;
   const obj5 = { variant: "body-sm/semibold", children: intl.string(shouldLoadSettingsForSelectedTeenUser(2870).ahKIJO) };
   const Text = tmp2(5827).Text;
@@ -389,7 +389,7 @@ function FamilyCenterSettingsParentalControls() {
   let tmp20Result3 = null != id5 && showSubscriptionPurchasesRow;
   if (tmp20Result3) {
     const obj11 = { teenId: selectedTeenUser.id };
-    tmp20Result3 = tmp20(tmp17(17300), obj11);
+    tmp20Result3 = tmp20(tmp17(17305), obj11);
   }
   items2[3] = tmp20Result3;
   let id6;

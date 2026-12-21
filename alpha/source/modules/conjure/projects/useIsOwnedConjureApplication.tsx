@@ -1,10 +1,10 @@
-// Module ID: 13873
-// Function ID: 13874
+// Module ID: 13918
+// Function ID: 13919
 // Name: useIsOwnedConjureApplication
 // Dependencies: [19, 5163, 5453, 559, 504, 7804, 7884, 2]
 // Exports: default
 
-// Module 13873 (useIsOwnedConjureApplication)
+// Module 13918 (useIsOwnedConjureApplication)
 import BackoffDefault from "Backoff" /* 559 */;
 import ConjureProjectStore2 from "ConjureProjectStore" /* 5453 */;
 import ConjureUtils from "ConjureUtils" /* 7804 */;

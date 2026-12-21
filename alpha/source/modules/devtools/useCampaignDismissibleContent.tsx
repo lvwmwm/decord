@@ -1,10 +1,10 @@
-// Module ID: 18230
-// Function ID: 18231
+// Module ID: 18235
+// Function ID: 18236
 // Name: useCampaignDismissibleContent
 // Dependencies: [32, 5, 19, 1234, 1391, 5142, 5132, 10899, 504, 9762, 2]
 // Exports: default
 
-// Module 18230 (useCampaignDismissibleContent)
+// Module 18235 (useCampaignDismissibleContent)
 import DismissibleContentTypes from "DismissibleContentTypes" /* 5142 */;
 import CampaignDevToolsUtils from "CampaignDevToolsUtils" /* 9762 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
@@ -174,7 +174,7 @@ export default function useCampaignDismissibleContent(arg0, arg1) {
                         return obj3;
                       } else if (c0 !== ref.current) {
                         c1 = 3;
-                        const obj4 = { value: { v: "fileFinishedImporting" }, done: true };
+                        const obj4 = { value: { v: "isArray" }, done: true };
                         return obj4;
                       } else if (closure_1_5.some((content) => content.content === closure_0)) {
                         c2 = 1;

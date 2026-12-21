@@ -1,7 +1,7 @@
 // Module ID: 5203
 // Function ID: 5204
 // Name: SelectedChannelStore
-// Dependencies: [5204, 5154, 502, 5151, 5230, 5163, 2139, 5231, 5669, 1071, 5157, 510, 12, 1258, 1083, 5444, 1100, 15440, 504, 572, 2]
+// Dependencies: [5204, 5154, 502, 5151, 5230, 5163, 2139, 5231, 5669, 1071, 5157, 510, 12, 1258, 1083, 5444, 1100, 15445, 504, 572, 2]
 // Exports: findFirstVoiceChannelId, handleConnectionOpen
 
 // Module 5203 (SelectedChannelStore)
@@ -14,7 +14,7 @@ import router_utils from "router_utils" /* 1100 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import ChannelConstants from "ChannelConstants" /* 5157 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5444 */;
-import isAccessibleNonStaticChannelPathDefault from "isAccessibleNonStaticChannelPath" /* 15440 */;
+import isAccessibleNonStaticChannelPathDefault from "isAccessibleNonStaticChannelPath" /* 15445 */;
 import GatedChannelStore from "GatedChannelStore" /* 5204 */;
 import ChannelRecord from "ChannelRecord" /* 5154 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

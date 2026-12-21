@@ -1,7 +1,7 @@
 // Module ID: 7801
 // Function ID: 7802
 // Name: safeTransitionTo
-// Dependencies: [5, 5163, 1071, 5872, 7802, 1100, 7803, 5735, 1114, 11345, 3136, 14034, 6086, 2]
+// Dependencies: [5, 5163, 1071, 5872, 7802, 1100, 7803, 5735, 1114, 11388, 3136, 14079, 6086, 2]
 // Exports: safeTransitionToForDirectNavigation
 
 // Module 7801 (safeTransitionTo)
@@ -169,7 +169,7 @@ let obj = function _safeTransitionTo() {
         const maybePerformRoleSubscriptionUpsellRedirect = closure_132_1(closure_132_2[11]).maybePerformRoleSubscriptionUpsellRedirect;
         const tmp68 = closure_132_1(closure_132_2[11]);
         if (c2 == null) {
-          closure_2 = { guildId: "fileFinishedImporting" };
+          closure_2 = { guildId: "isArray" };
         }
         c5 = 2;
         c6 = 1;

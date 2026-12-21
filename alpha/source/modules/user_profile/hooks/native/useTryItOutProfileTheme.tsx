@@ -1,10 +1,10 @@
-// Module ID: 16995
-// Function ID: 16996
+// Module ID: 17000
+// Function ID: 17001
 // Name: useTryItOutProfileTheme
 // Dependencies: [8789, 8882, 504, 8956, 8798, 8775, 575, 2]
 // Exports: default
 
-// Module 16995 (useTryItOutProfileTheme)
+// Module 17000 (useTryItOutProfileTheme)
 import get_initialized from "get initialized" /* 504 */;
 import RecentAvatarUtils from "RecentAvatarUtils" /* 8798 */;
 import useDisplayProfileDefault from "useDisplayProfile" /* 8882 */;

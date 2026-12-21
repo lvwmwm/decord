@@ -1,17 +1,17 @@
-// Module ID: 19567
-// Function ID: 19568
+// Module ID: 19573
+// Function ID: 19574
 // Name: ConjureActivityBox
-// Dependencies: [32, 19, 17, 1071, 21, 5299, 19537, 575, 19568, 19475, 10972, 1114, 4434, 19530, 19614, 5827, 10983, 8171, 19615, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5299, 19543, 575, 19574, 19481, 11015, 1114, 4434, 19536, 19620, 5827, 11026, 8171, 19621, 2]
 // Exports: default, stretchOf
 
-// Module 19567 (ConjureActivityBox)
+// Module 19573 (ConjureActivityBox)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import Text_Text from "Text/Text" /* 5827 */;
-import ConjureNativeStatusLineDefault from "ConjureNativeStatusLine" /* 19530 */;
-import conjureNativeChatLayout from "conjureNativeChatLayout" /* 19537 */;
-import ConjureSubagentMark from "ConjureSubagentMark" /* 19568 */;
+import ConjureNativeStatusLineDefault from "ConjureNativeStatusLine" /* 19536 */;
+import conjureNativeChatLayout from "conjureNativeChatLayout" /* 19543 */;
+import ConjureSubagentMark from "ConjureSubagentMark" /* 19574 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -30,7 +30,7 @@ let obj5;
 let tmp2;
 let tmp5;
 const WarningIcon2 = tmp2(8171);
-const ConjureNativeStepImagesDefault = tmp5(19615);
+const ConjureNativeStepImagesDefault = tmp5(19621);
 function TurnStatusLine(epoch) {
   let _undefined;
   let c3;
@@ -252,7 +252,7 @@ function TimelineRow(inGutter) {
   let obj = { line: obj2.describeNode(node), live: flag2, settled: tmp9, failed: "failed" === node.status, presentation: str2, crestColor, inGutter: flag, epoch, trailing: tmp4Result };
   let tmp8 = node;
   let tmp7 = ConjureNativeStatusLineDefault;
-  obj2 = node(19475);
+  obj2 = node(19481);
   str2 = "detail";
   tmp9 = !flag2 && "failed" !== node.status;
   if (flag2) {
@@ -262,7 +262,7 @@ function TimelineRow(inGutter) {
   if (null != node.durationMs) {
     let obj3 = { variant: "body-xs/normal", color: "text-subtle", children: tmp8Result.describeDuration(node.durationMs) };
     let Text = tmp8(5827).Text;
-    tmp8Result = tmp8(10972);
+    tmp8Result = tmp8(11015);
     tmp4Result = tmp4(Text, obj3);
   }
   const children = [tmp4(tmp7, obj), , ];

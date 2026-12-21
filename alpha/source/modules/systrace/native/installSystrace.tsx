@@ -1,13 +1,13 @@
-// Module ID: 16677
-// Function ID: 16678
+// Module ID: 16682
+// Function ID: 16683
 // Name: installSystrace
-// Dependencies: [17, 1382, 16678, 2]
+// Dependencies: [17, 1382, 16683, 2]
 // Exports: installSystrace
 
-// Module 16677 (installSystrace)
+// Module 16682 (installSystrace)
 import react_native from "react-native" /* 17 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import react_native2 from "react-native" /* 16678 */;
+import react_native2 from "react-native" /* 16683 */;
 import size from "module_2" /* 2 */;
 
 const Systrace = react_native.Systrace;

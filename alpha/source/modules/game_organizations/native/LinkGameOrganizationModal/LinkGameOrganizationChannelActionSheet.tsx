@@ -1,15 +1,15 @@
-// Module ID: 21000
-// Function ID: 21001
+// Module ID: 21006
+// Function ID: 21007
 // Name: LinkGameOrganizationChannelActionSheet
-// Dependencies: [19, 5241, 1391, 20985, 21, 1636, 504, 5924, 7776, 7719, 7063, 7013, 5736, 7016, 21001, 1114, 2708, 6936, 6872, 2]
+// Dependencies: [19, 5241, 1391, 20991, 21, 1636, 504, 5924, 7776, 7719, 7063, 7013, 5736, 7016, 21007, 1114, 2708, 6936, 6872, 2]
 // Exports: default
 
-// Module 21000 (LinkGameOrganizationChannelActionSheet)
+// Module 21006 (LinkGameOrganizationChannelActionSheet)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
 import TextIcon from "TextIcon" /* 6872 */;
 import TableRowIcon2 from "TableRowIcon" /* 6936 */;
 import TableRadioRow2 from "TableRadioRow" /* 7016 */;
-import GameOrganizationsConstants from "GameOrganizationsConstants" /* 20985 */;
+import GameOrganizationsConstants from "GameOrganizationsConstants" /* 20991 */;
 import react from "react" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5241 */;
 import UserStore from "UserStore" /* 1391 */;
@@ -66,7 +66,7 @@ export default function LinkGameOrganizationChannelActionSheet(selectedValue) {
     children: items2
   };
   TableRadioGroup = channels(7013).TableRadioGroup;
-  const obj5 = { value: channels(21001).NEW_CHANNEL_OPTION_VALUE, label: intl.string(selectedValue(2708)["1GilEt"]), subLabel: stringResult, disabled: !canCreateNewChannel };
+  const obj5 = { value: channels(21007).NEW_CHANNEL_OPTION_VALUE, label: intl.string(selectedValue(2708)["1GilEt"]), subLabel: stringResult, disabled: !canCreateNewChannel };
   let TableRadioRow = channels(7016).TableRadioRow;
   intl = channels(1114).intl;
   stringResult = undefined;

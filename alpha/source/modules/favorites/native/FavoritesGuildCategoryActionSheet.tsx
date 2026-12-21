@@ -1,13 +1,13 @@
-// Module ID: 18722
-// Function ID: 18723
+// Module ID: 18727
+// Function ID: 18728
 // Name: FavoritesGuildCategoryActionSheet
-// Dependencies: [19, 5497, 21, 5924, 14117, 5127, 7776, 7719, 7778, 10153, 1114, 10830, 18723, 11748, 7768, 6017, 504, 2]
+// Dependencies: [19, 5497, 21, 5924, 14162, 5127, 7776, 7719, 7778, 10153, 1114, 10830, 18728, 11791, 7768, 6017, 504, 2]
 // Exports: default
 
-// Module 18722 (FavoritesGuildCategoryActionSheet)
+// Module 18727 (FavoritesGuildCategoryActionSheet)
 import ToastUtils from "ToastUtils" /* 6017 */;
 import ClipboardUtils from "ClipboardUtils" /* 7768 */;
-import openFavoritesGuildCategorySettingsModalDefault from "openFavoritesGuildCategorySettingsModal" /* 18723 */;
+import openFavoritesGuildCategorySettingsModalDefault from "openFavoritesGuildCategorySettingsModal" /* 18728 */;
 import react from "react" /* 19 */;
 import FavoriteStore from "FavoriteStore" /* 5497 */;
 import Fragment from "Fragment" /* 21 */;
@@ -37,7 +37,7 @@ function FavoritesGuildCategoryActionSheetConnected(category) {
   category = category.category;
   const onClose = category.onClose;
   const tmp2 = onClose(5924)(category, true);
-  const tmp3 = onClose(14117)(category);
+  const tmp3 = onClose(14162)(category);
   dependencyMap = tmp3;
   const DeveloperMode = category(5127).DeveloperMode;
   const setting = DeveloperMode.useSetting();
@@ -94,7 +94,7 @@ function FavoritesGuildCategoryActionSheetConnected(category) {
     };
     ActionSheetRow3 = tmp4(7778).ActionSheetRow;
     intl2 = tmp4(1114).intl;
-    obj10 = { IconComponent: category(11748).IdIcon };
+    obj10 = { IconComponent: category(11791).IdIcon };
     Icon3 = tmp4(7778).ActionSheetRow.Icon;
     tmp7Result2 = tmp7(Group3, obj8);
   }

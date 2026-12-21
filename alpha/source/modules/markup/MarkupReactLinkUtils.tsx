@@ -1,10 +1,10 @@
-// Module ID: 12345
-// Function ID: 12346
+// Module ID: 12388
+// Function ID: 12389
 // Name: MarkupReactLinkUtils
 // Dependencies: [8054, 6918, 2]
 // Exports: isLinkTrusted
 
-// Module 12345 (MarkupReactLinkUtils)
+// Module 12388 (MarkupReactLinkUtils)
 import MaskedLinkUtils from "MaskedLinkUtils" /* 8054 */;
 import size from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
-// Module ID: 11343
-// Function ID: 11344
+// Module ID: 11386
+// Function ID: 11387
 // Name: ForumComposer
-// Dependencies: [5, 32, 19, 17, 5300, 1194, 8349, 5212, 5231, 5203, 10063, 8356, 1391, 1071, 5157, 5146, 1230, 1113, 1082, 21, 5299, 575, 7734, 504, 5306, 5895, 10061, 5924, 9197, 8722, 11344, 5499, 7420, 1661, 8374, 5867, 6130, 12, 9200, 8344, 11349, 11360, 5735, 1114, 11361, 11363, 1382, 11364, 11365, 11368, 5135, 11369, 2127, 11370, 11371, 8320, 1189, 9289, 1634, 1506, 7389, 5879, 11374, 5827, 11375, 11536, 11744, 11745, 8947, 11746, 11750, 7993, 11797, 6879, 11758, 8348, 5736, 11799, 9605, 5841, 6863, 2]
+// Dependencies: [5, 32, 19, 17, 5300, 1194, 8349, 5212, 5231, 5203, 10063, 8356, 1391, 1071, 5157, 5146, 1230, 1113, 1082, 21, 5299, 575, 7734, 504, 5306, 5895, 10061, 5924, 9197, 8722, 11387, 5499, 7420, 1661, 8374, 5867, 6130, 12, 9200, 8344, 11392, 11403, 5735, 1114, 11404, 11406, 1382, 11407, 11408, 11411, 5135, 11412, 2127, 11413, 11414, 8320, 1189, 9289, 1634, 1506, 7389, 5879, 11417, 5827, 11418, 11579, 11787, 11788, 8947, 11789, 11793, 7993, 11840, 6879, 11801, 8348, 5736, 11842, 9605, 5841, 6863, 2]
 // Exports: default
 
-// Module 11343 (ForumComposer)
+// Module 11386 (ForumComposer)
 import nativeDefault from "native" /* 575 */;
 import ThreadConstants from "ThreadConstants" /* 1113 */;
 import intl6 from "intl" /* 1114 */;
@@ -28,10 +28,10 @@ import MessageParser from "MessageParser" /* 8722 */;
 import TagIcon from "TagIcon" /* 8947 */;
 import sanitizeThreadNameDefault from "sanitizeThreadName" /* 9289 */;
 import SlowmodeStore2 from "SlowmodeStore" /* 10063 */;
-import useFocusHandlers from "useFocusHandlers" /* 11363 */;
-import ForumGuidelinesActionSheet from "ForumGuidelinesActionSheet" /* 11371 */;
-import openExpressionPickerActionSheet from "openExpressionPickerActionSheet" /* 11375 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11758 */;
+import useFocusHandlers from "useFocusHandlers" /* 11406 */;
+import ForumGuidelinesActionSheet from "ForumGuidelinesActionSheet" /* 11414 */;
+import openExpressionPickerActionSheet from "openExpressionPickerActionSheet" /* 11418 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11801 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -76,8 +76,8 @@ let size;
 let size1;
 let tmp;
 let tmp5;
-const DismissibleActionSheet = tmp(11745);
-const ImageCarouselDefault = tmp5(11750);
+const DismissibleActionSheet = tmp(11788);
+const ImageCarouselDefault = tmp5(11793);
 function Tags(tags) {
   let items;
   tags = tags.tags;
@@ -200,7 +200,7 @@ function ActionBar(channel) {
     ({ actionButton: arr7[0], mediaButton: arr7[1] } = tmp);
     const tmp16 = closure_29;
     if (tmp8) {
-      ImageIcon = tmp2(11797).KeyboardIcon;
+      ImageIcon = tmp2(11840).KeyboardIcon;
     } else {
       ImageIcon = tmp2(6879).ImageIcon;
     }
@@ -234,7 +234,7 @@ function ActionBar(channel) {
               }
             }
           };
-          const tmp3 = asyncRequire(11799, dependencyMap.paths);
+          const tmp3 = asyncRequire(11842, dependencyMap.paths);
           intl = intl6.intl;
           openLazy(tmp3, "ForumPostTagsActionSheet", obj);
         },
@@ -247,7 +247,7 @@ function ActionBar(channel) {
     tmp10 = closure_29(HeaderActionButton2, obj7);
   }
   items5[1] = tmp10;
-  let tmp18 = lastInput === tmp2(11363).PostComposerInputs.CONTENT;
+  let tmp18 = lastInput === tmp2(11406).PostComposerInputs.CONTENT;
   if (tmp18) {
     const obj8 = { accessibilityLabel: intl3.string(tmp2(1114).t.iZ7Mz9), style: tmp.actionButton, IconComponent: tmp2(9605).ReactionIcon, onPress: onShowExpressionPicker, foregroundRipple: true };
     const HeaderActionButton3 = tmp2(7993).HeaderActionButton;

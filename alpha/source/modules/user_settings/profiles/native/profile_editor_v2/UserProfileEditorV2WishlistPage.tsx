@@ -1,10 +1,10 @@
-// Module ID: 16964
-// Function ID: 16965
+// Module ID: 16969
+// Function ID: 16970
 // Name: UserProfileEditorV2WishlistPage
-// Dependencies: [5, 19, 17, 7925, 8871, 1391, 1071, 1073, 8863, 21, 5299, 575, 7734, 8950, 16103, 504, 8869, 16187, 8978, 8421, 7761, 5736, 16284, 2127, 8877, 5306, 1114, 6018, 5827, 5841, 14078, 8173, 13448, 16276, 14188, 8859, 2]
+// Dependencies: [5, 19, 17, 7925, 8871, 1391, 1071, 1073, 8863, 21, 5299, 575, 7734, 8950, 16108, 504, 8869, 16192, 8978, 8421, 7761, 5736, 16289, 2127, 8877, 5306, 1114, 6018, 5827, 5841, 14123, 8173, 13493, 16281, 14233, 8859, 2]
 // Exports: default
 
-// Module 16964 (UserProfileEditorV2WishlistPage)
+// Module 16969 (UserProfileEditorV2WishlistPage)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -64,7 +64,7 @@ function WishlistContent(userId) {
   let tmp4 = editingDisabled(8950)();
   ({ width, ref, onLayout } = tmp4);
   let tmp6;
-  const tmp5 = editingDisabled(16103);
+  const tmp5 = editingDisabled(16108);
   const tmp2 = editingDisabled;
   if (null != width) {
     let obj = { containerWidth: width, sidePadding: 0 };
@@ -131,7 +131,7 @@ function WishlistContent(userId) {
       const result = trackUserProfileWishlistAction(obj2);
       const obj3 = { wishlistId: stateFromStores, analyticsLocations: tmp11, isUserProfileEditingRefresh: true };
       const obj = ActionSheetActionCreatorsDefault;
-      obj.openLazy(tmp7(2127)(16284, tmp8.paths), "EditWishlistActionSheet", obj3);
+      obj.openLazy(tmp7(2127)(16289, tmp8.paths), "EditWishlistActionSheet", obj3);
     }
   }, items4);
   const useCallback = react.useCallback;
@@ -220,7 +220,7 @@ function WishlistContent(userId) {
   obj6 = { count: memo.length };
   items6 = [closure_12(Text, obj5), ];
   const obj7 = { style: tmp.headerButtons, children: items7 };
-  const obj8 = { size: "sm", variant: "secondary", icon: closure_12(userId(14078).PlusMediumIcon, { size: "xs" }), text: intl2.string(userId(1114).t.SDUwM0), onPress: callback, disabled: editingDisabled };
+  const obj8 = { size: "sm", variant: "secondary", icon: closure_12(userId(14123).PlusMediumIcon, { size: "xs" }), text: intl2.string(userId(1114).t.SDUwM0), onPress: callback, disabled: editingDisabled };
   const Button = userId(5841).Button;
   intl2 = userId(1114).intl;
   items7 = [closure_12(Button, obj8), ];
@@ -229,7 +229,7 @@ function WishlistContent(userId) {
     const obj9 = { size: "sm", variant: "secondary", icon: closure_12(ArrowsUpDownIcon, obj10), onPress: callback1, disabled: editingDisabled, accessibilityLabel: intl3.string(tmp8(1114).t["OEgx/4"]) };
     let IconButton = tmp8(8173).IconButton;
     obj10 = { size: "sm", color: tmp2(575).colors.CONTROL_SECONDARY_TEXT_DEFAULT };
-    ArrowsUpDownIcon = tmp8(13448).ArrowsUpDownIcon;
+    ArrowsUpDownIcon = tmp8(13493).ArrowsUpDownIcon;
     intl3 = tmp8(1114).intl;
     tmp15Result = tmp15(IconButton, obj9);
   }
@@ -239,7 +239,7 @@ function WishlistContent(userId) {
   if (null == stateFromStores) {
     let tmp15Result2;
     if (0 === memo.length) {
-      tmp15Result2 = tmp15(tmp8(16276).WishlistEmptyState, {});
+      tmp15Result2 = tmp15(tmp8(16281).WishlistEmptyState, {});
     } else {
       const items9 = [tmp.items, ];
       let tmp18;

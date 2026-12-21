@@ -1,10 +1,10 @@
-// Module ID: 20567
-// Function ID: 20568
+// Module ID: 20573
+// Function ID: 20574
 // Name: PastVcActivityMessagesExperiment
 // Dependencies: [5726, 5723, 2]
 // Exports: isPastVcActivityMessagesEnabled, useIsPastVcActivityMessagesEnabled
 
-// Module 20567 (PastVcActivityMessagesExperiment)
+// Module 20573 (PastVcActivityMessagesExperiment)
 import ExperimentConstants from "ExperimentConstants" /* 5726 */;
 import createExperiment from "module_5723" /* 5723 */;
 import size from "module_2" /* 2 */;

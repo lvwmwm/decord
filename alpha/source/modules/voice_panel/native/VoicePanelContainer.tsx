@@ -1,15 +1,15 @@
-// Module ID: 20316
-// Function ID: 20317
+// Module ID: 20322
+// Function ID: 20323
 // Name: VoicePanelContainer
-// Dependencies: [19, 5151, 8079, 21, 504, 20317, 20339, 19112, 5215, 5332, 2]
+// Dependencies: [19, 5151, 8079, 21, 504, 20323, 20345, 19117, 5215, 5332, 2]
 
-// Module 20316 (VoicePanelContainer)
+// Module 20322 (VoicePanelContainer)
 import Fragment from "Fragment" /* 21 */;
 import _slicedToArray from "_slicedToArray" /* 5215 */;
 import native from "native" /* 5332 */;
-import CallTransferDock from "CallTransferDock" /* 19112 */;
-import VoicePanelControllerDefault from "VoicePanelController" /* 20317 */;
-import VoicePanelUIDefault from "VoicePanelUI" /* 20339 */;
+import CallTransferDock from "CallTransferDock" /* 19117 */;
+import VoicePanelControllerDefault from "VoicePanelController" /* 20323 */;
+import VoicePanelUIDefault from "VoicePanelUI" /* 20345 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import VoicePanelStore from "VoicePanelStore" /* 8079 */;

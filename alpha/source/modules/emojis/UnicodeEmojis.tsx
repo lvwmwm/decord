@@ -1,13 +1,13 @@
 // Module ID: 5245
 // Function ID: 5246
 // Name: UnicodeEmojis
-// Dependencies: [5246, 5247, 5248, 5249, 12, 16326, 2]
+// Dependencies: [5246, 5247, 5248, 5249, 12, 16331, 2]
 // Exports: asUnicodeEmoji
 
 // Module 5245 (UnicodeEmojis)
 import _modDef12 from "module_12" /* 12 */;
 import EmojiTypes from "EmojiTypes" /* 5248 */;
-import _mod16326 from "module_16326" /* 16326 */;
+import _mod16331 from "module_16331" /* 16331 */;
 import module_5246 from "module_5246" /* 5246 */;
 import size from "module_2" /* 2 */;
 
@@ -482,8 +482,8 @@ let obj = {
       str = "";
     }
     hasOwnProperty = Object.prototype.hasOwnProperty;
-    if (hasOwnProperty.call(_mod16326, arg0)) {
-      str = _mod16326[arg0];
+    if (hasOwnProperty.call(_mod16331, arg0)) {
+      str = _mod16331[arg0];
     }
     let combined = str;
     if (flag) {

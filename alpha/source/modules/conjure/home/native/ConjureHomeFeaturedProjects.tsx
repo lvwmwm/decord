@@ -1,9 +1,9 @@
-// Module ID: 19732
-// Function ID: 19733
+// Module ID: 19738
+// Function ID: 19739
 // Name: ConjureHomeFeaturedProjects
-// Dependencies: [19, 17, 21, 575, 8176, 5299, 19700, 6992, 15607, 19704, 5827, 6926, 1114, 4434, 12, 2]
+// Dependencies: [19, 17, 21, 575, 8176, 5299, 19706, 6992, 15612, 19710, 5827, 6926, 1114, 4434, 12, 2]
 
-// Module 19732 (ConjureHomeFeaturedProjects)
+// Module 19738 (ConjureHomeFeaturedProjects)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -11,9 +11,9 @@ import Text_Text from "Text/Text" /* 5827 */;
 import Card_Card from "Card/Card" /* 6926 */;
 import _modDef6992 from "module_6992" /* 6992 */;
 import inlineStyles2 from "inlineStyles" /* 8176 */;
-import LocalSvgDefault from "LocalSvg" /* 15607 */;
-import conjureHomeCategoryIconsDefault from "conjureHomeCategoryIcons" /* 19700 */;
-import conjureHomeInspirationArt from "conjureHomeInspirationArt" /* 19704 */;
+import LocalSvgDefault from "LocalSvg" /* 15612 */;
+import conjureHomeCategoryIconsDefault from "conjureHomeCategoryIcons" /* 19706 */;
+import conjureHomeInspirationArt from "conjureHomeInspirationArt" /* 19710 */;
 import react from "react" /* 19 */;
 import Fragment_mod from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5299 */;

@@ -1,11 +1,11 @@
 // Module ID: 11731
 // Function ID: 11732
-// Dependencies: [41, 42, 93, 95, 98, 11548, 11717, 11551, 11555]
+// Dependencies: [41, 42, 93, 95, 98, 11591, 11720, 11594, 11722]
 
 // Module 11731
-import repeatedTimeunitPattern from "repeatedTimeunitPattern" /* 11548 */;
-import AbstractParserWithWordBoundaryChecking from "AbstractParserWithWordBoundaryChecking" /* 11555 */;
-import _mod11717 from "module_11717" /* 11717 */;
+import repeatedTimeunitPattern from "repeatedTimeunitPattern" /* 11591 */;
+import REGEX_PARTS from "REGEX_PARTS" /* 11720 */;
+import AbstractParserWithLeftBoundaryChecking from "AbstractParserWithLeftBoundaryChecking" /* 11722 */;
 import _classCallCheck from "_classCallCheck" /* 41 */;
 import _createClass from "_createClass" /* 42 */;
 import c3 from "_possibleConstructorReturn" /* 93 */;
@@ -27,13 +27,12 @@ function _isNativeReflectConstruct() {
   } catch (err) {
   }
 }
-const regExp = new RegExp("(questo|ultimo|scorso|prossimo|dopo\\s*questo|questa|ultima|scorsa|prossima\\s*questa)\\s*(" + repeatedTimeunitPattern.matchAnyPattern(_mod11717.TIME_UNIT_DICTIONARY) + ")(?=\\s*)(?=\\W|$)", "i");
-class ITRelativeDateFormatParser {
+class RURelativeDateFormatParser {
   constructor() {
     let constructResult;
     const self = this;
-    _classCallCheck(this, ITRelativeDateFormatParser);
-    const obj = _getPrototypeOf(ITRelativeDateFormatParser);
+    _classCallCheck(this, RURelativeDateFormatParser);
+    const obj = _getPrototypeOf(RURelativeDateFormatParser);
     const tmp2 = _getPrototypeOf;
     const tmp3 = c3;
     if (_isNativeReflectConstruct()) {
@@ -45,11 +44,11 @@ class ITRelativeDateFormatParser {
     return tmp3(self, constructResult);
   }
 }
-_inherits(ITRelativeDateFormatParser, AbstractParserWithWordBoundaryChecking.AbstractParserWithWordBoundaryChecking);
+_inherits(RURelativeDateFormatParser, AbstractParserWithLeftBoundaryChecking.AbstractParserWithLeftRightBoundaryChecking);
 const entry = {
-  key: "innerPattern",
-  value: function innerPattern() {
-    return regExp;
+  key: "innerPatternString",
+  value: function innerPatternString(arg0) {
+    return "(\u0432 \u043F\u0440\u043E\u0448\u043B\u043E\u043C|\u043D\u0430 \u043F\u0440\u043E\u0448\u043B\u043E\u0439|\u043D\u0430 \u0441\u043B\u0435\u0434\u0443\u044E\u0449\u0435\u0439|\u0432 \u0441\u043B\u0435\u0434\u0443\u044E\u0449\u0435\u043C|\u043D\u0430 \u044D\u0442\u043E\u0439|\u0432 \u044D\u0442\u043E\u043C)\\s*(" + repeatedTimeunitPattern.matchAnyPattern(REGEX_PARTS.TIME_UNIT_DICTIONARY) + ")";
   }
 };
 const items = [
@@ -60,31 +59,31 @@ const items = [
       const str = arg1[1];
       const formatted = str.toLowerCase();
       const str2 = arg1[2];
-      const str3 = str2.toLowerCase();
-      const tmp3 = _mod11717.TIME_UNIT_DICTIONARY[str3];
-      if ("prossimo" != formatted) {
-        if (!formatted.startsWith("dopo")) {
-          if ("prima" != formatted) {
-            if ("precedente" != formatted) {
+      const formatted1 = str2.toLowerCase();
+      const str3 = REGEX_PARTS.TIME_UNIT_DICTIONARY[formatted1];
+      if ("\u043D\u0430 \u0441\u043B\u0435\u0434\u0443\u044E\u0449\u0435\u0439" != formatted) {
+        if ("\u0432 \u0441\u043B\u0435\u0434\u0443\u044E\u0449\u0435\u043C" != formatted) {
+          if ("\u0432 \u043F\u0440\u043E\u0448\u043B\u043E\u043C" != formatted) {
+            if ("\u043D\u0430 \u043F\u0440\u043E\u0448\u043B\u043E\u0439" != formatted) {
               const parsingComponents = createParsingComponents.createParsingComponents();
               const _Date = Date;
               const instant = createParsingComponents.reference.instant;
               const self = this;
               const self2 = this;
               const date = new Date(instant.getTime());
-              if (str3.match(/settimana/i)) {
+              if (str3.match(/week/i)) {
                 const setDate = date.setDate;
                 const date1 = date.getDate();
                 setDate(date1 - date.getDay());
                 parsingComponents.imply("day", date.getDate());
                 parsingComponents.imply("month", date.getMonth() + 1);
                 parsingComponents.imply("year", date.getFullYear());
-              } else if (str3.match(/mese/i)) {
+              } else if (str3.match(/month/i)) {
                 date.setDate(1);
                 parsingComponents.imply("day", date.getDate());
                 parsingComponents.assign("year", date.getFullYear());
                 parsingComponents.assign("month", date.getMonth() + 1);
-              } else if (str3.match(/anno/i)) {
+              } else if (str3.match(/year/i)) {
                 date.setDate(1);
                 date.setMonth(0);
                 parsingComponents.imply("day", date.getDate());
@@ -94,16 +93,16 @@ const items = [
               return parsingComponents;
             }
           }
-          const obj4 = {};
-          obj4[tmp3] = -1;
-          const ParsingComponents = tmp(11551).ParsingComponents;
-          return ParsingComponents.createRelativeFromReference(createParsingComponents.reference, obj4);
+          const obj = {};
+          obj[str3] = -1;
+          const ParsingComponents = tmp3(11594).ParsingComponents;
+          return ParsingComponents.createRelativeFromReference(createParsingComponents.reference, obj);
         }
       }
-      const ParsingComponents2 = tmp(11551).ParsingComponents;
-      return ParsingComponents2.createRelativeFromReference(createParsingComponents.reference, { [tmp3]: 1 });
+      const ParsingComponents2 = tmp3(11594).ParsingComponents;
+      return ParsingComponents2.createRelativeFromReference(createParsingComponents.reference, { [str3]: 1 });
     }
   }
 ];
 
-export default _createClass(ITRelativeDateFormatParser, items);
+export default _createClass(RURelativeDateFormatParser, items);

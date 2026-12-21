@@ -1,17 +1,17 @@
-// Module ID: 17076
-// Function ID: 17077
+// Module ID: 17081
+// Function ID: 17082
 // Name: SettingSegmentedControlRenderer
-// Dependencies: [32, 19, 17, 17063, 12149, 21, 5299, 575, 8950, 17066, 16876, 38, 17065, 9363, 9364, 13894, 2]
+// Dependencies: [32, 19, 17, 17068, 12192, 21, 5299, 575, 8950, 17071, 16881, 38, 17070, 9363, 9364, 13939, 2]
 // Exports: default
 
-// Module 17076 (SettingSegmentedControlRenderer)
+// Module 17081 (SettingSegmentedControlRenderer)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import SettingRendererConstants from "SettingRendererConstants" /* 12149 */;
-import SettingTreeManagerDefault from "SettingTreeManager" /* 17066 */;
+import SettingRendererConstants from "SettingRendererConstants" /* 12192 */;
+import SettingTreeManagerDefault from "SettingTreeManager" /* 17071 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UserSettingSearchStore from "UserSettingSearchStore" /* 17063 */;
+import UserSettingSearchStore from "UserSettingSearchStore" /* 17068 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;

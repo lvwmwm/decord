@@ -1,9 +1,9 @@
-// Module ID: 19304
-// Function ID: 19305
+// Module ID: 19309
+// Function ID: 19310
 // Name: StandaloneChannelScreen
-// Dependencies: [19, 17, 5151, 9167, 1071, 5157, 21, 5299, 575, 1636, 9182, 504, 5502, 10880, 1114, 5444, 10131, 9168, 7728, 12063, 14970, 9185, 19305, 1509, 12146, 6805, 7834, 6116, 5448, 12089, 11215, 9191, 1189, 10701, 19310, 14083, 19327, 19346, 19364, 19769, 19773, 11942, 19785, 19786, 13279, 2]
+// Dependencies: [19, 17, 5151, 9167, 1071, 5157, 21, 5299, 575, 1636, 9182, 504, 5502, 10880, 1114, 5444, 10131, 9168, 7728, 12106, 15015, 9185, 19310, 1509, 12189, 6805, 7834, 6116, 5448, 12132, 11258, 9191, 1189, 10701, 19315, 14128, 19332, 19351, 19369, 19775, 19779, 11985, 19791, 19792, 13324, 2]
 
-// Module 19304 (StandaloneChannelScreen)
+// Module 19309 (StandaloneChannelScreen)
 import nativeDefault from "native" /* 575 */;
 import ChannelConstants from "ChannelConstants" /* 5157 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5444 */;

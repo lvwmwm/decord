@@ -1,10 +1,10 @@
-// Module ID: 11128
-// Function ID: 11129
+// Module ID: 11171
+// Function ID: 11172
 // Name: ConjureNativeMarkdownTable
-// Dependencies: [32, 19, 17, 21, 5299, 575, 11127, 5827, 11013, 7776, 7719, 1114, 4434, 5736, 8173, 11129, 2]
+// Dependencies: [32, 19, 17, 21, 5299, 575, 11170, 5827, 11056, 7776, 7719, 1114, 4434, 5736, 8173, 11172, 2]
 // Exports: default
 
-// Module 11128 (ConjureNativeMarkdownTable)
+// Module 11171 (ConjureNativeMarkdownTable)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import _modDef4434 from "module_4434" /* 4434 */;
@@ -12,7 +12,7 @@ import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5736 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7719 */;
 import ActionSheet2 from "ActionSheet" /* 7776 */;
-import conjureMarkdownTables from "conjureMarkdownTables" /* 11127 */;
+import conjureMarkdownTables from "conjureMarkdownTables" /* 11170 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -32,7 +32,7 @@ let obj4;
 let obj5;
 let rect;
 let tmp5;
-const conjureMarkup = tmp5(11013);
+const conjureMarkup = tmp5(11056);
 function NativeTableGrid(table) {
   let headers;
   let items1;
@@ -209,7 +209,7 @@ export default function ConjureNativeMarkdownTable(table) {
     tmp11Result = null;
     if (tmp5 > tmp3 + 2) {
       const obj3 = { style: tmp.expandAction, children: closure_7(IconButton, obj4) };
-      obj4 = { icon: closure_7(table(11129).MaximizeIcon, { size: "xs" }), size: "sm", variant: "secondary-overlay", onPress: callback2, accessibilityLabel: intl.string(_modDef4434.y0gNwM) };
+      obj4 = { icon: closure_7(table(11172).MaximizeIcon, { size: "xs" }), size: "sm", variant: "secondary-overlay", onPress: callback2, accessibilityLabel: intl.string(_modDef4434.y0gNwM) };
       IconButton = table(8173).IconButton;
       intl = table(1114).intl;
       tmp11Result = tmp11(tmp10, obj3);

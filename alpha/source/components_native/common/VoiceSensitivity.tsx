@@ -1,10 +1,10 @@
-// Module ID: 14698
-// Function ID: 14699
+// Module ID: 14743
+// Function ID: 14744
 // Name: VoiceSensitivity
 // Dependencies: [5, 32, 19, 17, 2139, 6148, 2126, 1071, 6649, 21, 5299, 575, 5296, 1502, 504, 6656, 5524, 5308, 1114, 1189, 8320, 9005, 1382, 2]
 // Exports: default
 
-// Module 14698 (VoiceSensitivity)
+// Module 14743 (VoiceSensitivity)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

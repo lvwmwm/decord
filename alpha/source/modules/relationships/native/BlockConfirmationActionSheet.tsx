@@ -1,9 +1,9 @@
-// Module ID: 12028
-// Function ID: 12029
+// Module ID: 12071
+// Function ID: 12072
 // Name: BlockConfirmationActionSheet
-// Dependencies: [5, 32, 19, 17, 5151, 5241, 1391, 8095, 12027, 1071, 8084, 21, 5299, 575, 12029, 1114, 6042, 7015, 6924, 1189, 1636, 7734, 7761, 10786, 504, 7935, 7720, 1259, 7063, 12030, 5827, 5923, 7052, 5736, 12031, 2127, 1267, 5841, 8094, 5810, 8090, 8089, 2197, 6015, 2]
+// Dependencies: [5, 32, 19, 17, 5151, 5241, 1391, 8095, 12070, 1071, 8084, 21, 5299, 575, 12072, 1114, 6042, 7015, 6924, 1189, 1636, 7734, 7761, 10786, 504, 7935, 7720, 1259, 7063, 12073, 5827, 5923, 7052, 5736, 12074, 2127, 1267, 5841, 8094, 5810, 8090, 8089, 2197, 6015, 2]
 
-// Module 12028 (BlockConfirmationActionSheet)
+// Module 12071 (BlockConfirmationActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl9 from "intl" /* 1114 */;
@@ -20,14 +20,14 @@ import UserActionCreators from "UserActionCreators" /* 7935 */;
 import Constants2 from "Constants" /* 8084 */;
 import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8094 */;
 import RelationshipConstants from "RelationshipConstants" /* 8095 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 12029 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 12072 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import RelationshipStore from "RelationshipStore" /* 5241 */;
 import UserStore from "UserStore" /* 1391 */;
-import RestrictionConfirmationConstants from "RestrictionConfirmationConstants" /* 12027 */;
+import RestrictionConfirmationConstants from "RestrictionConfirmationConstants" /* 12070 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5299 */;
@@ -241,7 +241,7 @@ const memoResult = react.memo(function BlockConfirmationActionSheet(userId) {
     const Avatar = tmp7(1189).Avatar;
     items8 = [tmp13(Avatar, obj9), ];
     const obj10 = { style: tmp.avatarIconContainer, children: closure_18(Icon, obj11) };
-    obj11 = { size: userId(1189).Icon.Sizes.MEDIUM, source: tmp2(12030) };
+    obj11 = { size: userId(1189).Icon.Sizes.MEDIUM, source: tmp2(12073) };
     Icon = tmp7(1189).Icon;
     items8[1] = closure_18(closure_6, obj10);
     items9 = [closure_19(closure_6, obj8), , ];
@@ -277,7 +277,7 @@ const memoResult = react.memo(function BlockConfirmationActionSheet(userId) {
               obj.track(constants3.USER_REMEDIATION_ACTION, obj2);
               const openLazy = ActionSheetActionCreatorsDefault.openLazy;
               ActionSheetActionCreatorsDefault;
-              const tmp3 = asyncRequire(12031, dependencyMap.paths);
+              const tmp3 = asyncRequire(12074, dependencyMap.paths);
               const obj3 = { userId, channelId, onBlock: dependencyMap, onSuccess: _slicedToArray, onIgnore: _asyncToGenerator, impressionName: discord_common_AnalyticsUtils.ImpressionNames.IGNORE_USER_CONFIRMATION };
               openLazy(tmp3, authStore2, obj3, "replaceTopSheet");
             },

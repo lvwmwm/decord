@@ -1,18 +1,18 @@
-// Module ID: 12487
-// Function ID: 12488
+// Module ID: 12530
+// Function ID: 12531
 // Name: GroupDMNitroCapLimitSheet
-// Dependencies: [19, 17, 5300, 12482, 1071, 21, 5299, 575, 504, 12480, 1259, 5736, 12488, 10155, 12489, 7720, 5827, 1114, 5841, 8837, 2]
+// Dependencies: [19, 17, 5300, 12525, 1071, 21, 5299, 575, 504, 12523, 1259, 5736, 12531, 10155, 12532, 7720, 5827, 1114, 5841, 8837, 2]
 // Exports: default
 
-// Module 12487 (GroupDMNitroCapLimitSheet)
+// Module 12530 (GroupDMNitroCapLimitSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
 import usePremiumFeatureUpsellGetNitroDefault from "usePremiumFeatureUpsellGetNitro" /* 10155 */;
-import GroupDMConstants from "GroupDMConstants" /* 12482 */;
-import PremiumMarketingUtil from "PremiumMarketingUtil" /* 12488 */;
-import useGroupDMNitroUpsellActionDefault from "useGroupDMNitroUpsellAction" /* 12489 */;
+import GroupDMConstants from "GroupDMConstants" /* 12525 */;
+import PremiumMarketingUtil from "PremiumMarketingUtil" /* 12531 */;
+import useGroupDMNitroUpsellActionDefault from "useGroupDMNitroUpsellAction" /* 12532 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5300 */;
 import Constants from "Constants" /* 1071 */;
@@ -68,7 +68,7 @@ export default function GroupDMNitroCapLimitSheet(location) {
   let obj = _location(504);
   const items = [AccessibilityStore];
   const stateFromStores = obj.useStateFromStores(items, () => useReducedMotion.useReducedMotion);
-  let obj2 = _location(12480);
+  let obj2 = _location(12523);
   const groupDMNitroAudience = obj2.useGroupDMNitroAudience();
   importDefault = tmp6;
   let obj3 = react;
@@ -88,7 +88,7 @@ export default function GroupDMNitroCapLimitSheet(location) {
   if (loading) {
     loading = tmp9.loading;
   }
-  let obj4 = { audience: groupDMNitroAudience, location: _location, acquisitionStrategy: tmp2(12480).GroupDMNitroAcquisitionStrategy.CHECKOUT, onCheckout: onPress };
+  let obj4 = { audience: groupDMNitroAudience, location: _location, acquisitionStrategy: tmp2(12523).GroupDMNitroAcquisitionStrategy.CHECKOUT, onCheckout: onPress };
   const tmp8Result = useGroupDMNitroUpsellActionDefault;
   const tmp8ResultResult = tmp8Result(obj4);
   dependencyMap = tmp8ResultResult;
@@ -118,7 +118,7 @@ export default function GroupDMNitroCapLimitSheet(location) {
   const Button = tmp2(5841).Button;
   const intl3 = tmp2(1114).intl;
   string = intl3.string;
-  tmp2Result = _location(12480);
+  tmp2Result = _location(12523);
   obj12 = { style: tmp.nitroWheelIcon, color: nativeDefault.unsafe_rawColors.WHITE, size: "custom" };
   NitroWheelIcon = tmp2(8837).NitroWheelIcon;
   tmp16 = null;

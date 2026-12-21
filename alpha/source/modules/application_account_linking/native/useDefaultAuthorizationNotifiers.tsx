@@ -1,10 +1,10 @@
-// Module ID: 18881
-// Function ID: 18882
+// Module ID: 18886
+// Function ID: 18887
 // Name: useDefaultAuthorizationNotifiers
 // Dependencies: [19, 2126, 1071, 504, 6047, 5968, 6018, 1114, 3880, 2]
 // Exports: useDefaultAuthorizationNotifiers
 
-// Module 18881 (useDefaultAuthorizationNotifiers)
+// Module 18886 (useDefaultAuthorizationNotifiers)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import _modDef3880 from "module_3880" /* 3880 */;

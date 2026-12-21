@@ -1,10 +1,10 @@
-// Module ID: 15092
-// Function ID: 15093
+// Module ID: 15137
+// Function ID: 15138
 // Name: ExpressiveNitroUpsell
-// Dependencies: [19, 17, 1073, 21, 5299, 575, 671, 5818, 5736, 15093, 2127, 7761, 1114, 5827, 5854, 1382, 8837, 7787, 2]
+// Dependencies: [19, 17, 1073, 21, 5299, 575, 671, 5818, 5736, 15138, 2127, 7761, 1114, 5827, 5854, 1382, 8837, 7787, 2]
 // Exports: default
 
-// Module 15092 (ExpressiveNitroUpsell)
+// Module 15137 (ExpressiveNitroUpsell)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
@@ -82,7 +82,7 @@ export default function _default(onTrackPress) {
     ActionSheetActionCreatorsDefault;
     const obj = { analyticsLocations: items, title: intl.string(intl3.t.XcOMLu), description: intl2.string(intl3.t.JhE8nA) };
     items = [];
-    const tmp5 = asyncRequire(15093, dependencyMap.paths);
+    const tmp5 = asyncRequire(15138, dependencyMap.paths);
     items[0] = AnalyticsLocationDefault.COLLECTIBLES_SHOP_DETAILS_MODAL;
     intl = intl3.intl;
     intl2 = intl3.intl;

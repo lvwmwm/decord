@@ -1,13 +1,13 @@
-// Module ID: 14885
-// Function ID: 14886
+// Module ID: 14930
+// Function ID: 14931
 // Name: CollectiblesShopEntryButton
-// Dependencies: [32, 19, 8437, 5146, 21, 9797, 5135, 14863, 13432, 1114, 14886, 563, 14887, 8445, 11744, 2]
+// Dependencies: [32, 19, 8437, 5146, 21, 9797, 5135, 14908, 13477, 1114, 14931, 563, 14932, 8445, 11787, 2]
 // Exports: default
 
-// Module 14885 (CollectiblesShopEntryButton)
+// Module 14930 (CollectiblesShopEntryButton)
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5146 */;
-import YouScreenNavIconDefault from "YouScreenNavIcon" /* 14863 */;
-import MobileShopButtonCoachmarkDefault from "MobileShopButtonCoachmark" /* 14886 */;
+import YouScreenNavIconDefault from "YouScreenNavIcon" /* 14908 */;
+import MobileShopButtonCoachmarkDefault from "MobileShopButtonCoachmark" /* 14931 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import CollectiblesMarketingsStore from "CollectiblesMarketingsStore" /* 8437 */;
@@ -36,7 +36,7 @@ function CoachmarkVariant(shopButtonRef) {
   const obj2 = { children: items };
   const obj3 = {
     ref: shopButtonRef,
-    IconComponent: navigateToShop(13432).ShopIcon,
+    IconComponent: navigateToShop(13477).ShopIcon,
     accessibilityLabel: intl.string(navigateToShop(1114).t.pWG4ze),
     onPress() {
       const tmp = closure_2;
@@ -97,7 +97,7 @@ export default function CollectiblesShopEntryButton(navigateToShop) {
     }
     if (tmp4) {
       let type1;
-      const SelectedVersionedDismissibleContent = tmp(11744).SelectedVersionedDismissibleContent;
+      const SelectedVersionedDismissibleContent = tmp(11787).SelectedVersionedDismissibleContent;
       if (stateFromStores != null) {
         type1 = stateFromStores.type;
       }
@@ -116,7 +116,7 @@ export default function CollectiblesShopEntryButton(navigateToShop) {
       tmp15Result = tmp15(SelectedVersionedDismissibleContent, obj3);
     } else {
       let type2;
-      const tmp7 = shopButtonRef(11744);
+      const tmp7 = shopButtonRef(11787);
       if (stateFromStores != null) {
         type2 = stateFromStores.type;
       }

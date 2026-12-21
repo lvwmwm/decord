@@ -1,8 +1,8 @@
-// Module ID: 18935
-// Function ID: 18936
+// Module ID: 18940
+// Function ID: 18941
 // Dependencies: [2]
 
-// Module 18935
+// Module 18940
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/CheersSpotIllustration-3x.png.js");

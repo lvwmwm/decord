@@ -1,11 +1,11 @@
-// Module ID: 12167
-// Function ID: 12168
+// Module ID: 12210
+// Function ID: 12211
 // Name: codedLinkQueue
-// Dependencies: [12168, 3, 2]
+// Dependencies: [12211, 3, 2]
 // Exports: queueMessageInviteFetch, queueMessageLinkFetch, queueProfileFrameFetch
 
-// Module 12167 (codedLinkQueue)
-import module_12168 from "module_12168" /* 12168 */;
+// Module 12210 (codedLinkQueue)
+import module_12211 from "module_12211" /* 12211 */;
 import Logger from "Logger" /* 3 */;
 import size from "module_2" /* 2 */;
 
@@ -101,7 +101,7 @@ Object.defineProperty(RemovableQueue.prototype, "size", {
   },
   set: undefined
 });
-class MessageLinkQueue extends module_12168 {
+class MessageLinkQueue extends module_12211 {
   constructor() {
     const obj = { concurrency: 5, intervalCap: 10, interval: 2000, queueClass: RemovableQueue };
     const tmp2 = new tmp(obj, new.target);

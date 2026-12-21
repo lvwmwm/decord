@@ -1,8 +1,8 @@
-// Module ID: 14181
-// Function ID: 14182
+// Module ID: 14226
+// Function ID: 14227
 // Dependencies: [2]
 
-// Module 14181
+// Module 14226
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/premium/gifting/seasonal/gift_box.png.js");

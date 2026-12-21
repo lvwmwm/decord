@@ -1,8 +1,8 @@
-// Module ID: 15506
-// Function ID: 15507
+// Module ID: 15511
+// Function ID: 15512
 // Dependencies: [2]
 
-// Module 15506
+// Module 15511
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/HoldingGemSpotIllustration-3x.png.js");

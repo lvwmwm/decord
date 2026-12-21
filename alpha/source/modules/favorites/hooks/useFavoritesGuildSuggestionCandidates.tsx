@@ -1,16 +1,16 @@
-// Module ID: 18941
-// Function ID: 18942
+// Module ID: 18946
+// Function ID: 18947
 // Name: useFavoritesGuildSuggestionCandidates
-// Dependencies: [19, 18942, 8710, 5151, 18809, 9121, 18944, 504, 10693, 14120, 14123, 9119, 9107, 2]
+// Dependencies: [19, 18947, 8710, 5151, 18814, 9121, 18949, 504, 10693, 14165, 14168, 9119, 9107, 2]
 // Exports: default
 
-// Module 18941 (useFavoritesGuildSuggestionCandidates)
+// Module 18946 (useFavoritesGuildSuggestionCandidates)
 import _mod9107 from "module_9107" /* 9107 */;
 import createAutocompleterResultForChannelIdDefault from "createAutocompleterResultForChannelId" /* 9119 */;
 import ShareConstants from "ShareConstants" /* 9121 */;
-import FavoritesGuildSuggestionsStore from "FavoritesGuildSuggestionsStore" /* 18809 */;
+import FavoritesGuildSuggestionsStore from "FavoritesGuildSuggestionsStore" /* 18814 */;
 import react from "react" /* 19 */;
-import ChannelAffinitiesV2Store from "ChannelAffinitiesV2Store" /* 18942 */;
+import ChannelAffinitiesV2Store from "ChannelAffinitiesV2Store" /* 18947 */;
 import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8710 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import size from "module_2" /* 2 */;

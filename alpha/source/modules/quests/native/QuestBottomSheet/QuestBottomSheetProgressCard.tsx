@@ -1,10 +1,10 @@
-// Module ID: 17621
-// Function ID: 17622
+// Module ID: 17626
+// Function ID: 17627
 // Name: QuestBottomSheetProgressCard
-// Dependencies: [19, 17, 1391, 21, 5299, 575, 9812, 9955, 504, 9933, 9824, 1114, 5827, 6181, 6926, 17589, 9928, 17581, 9809, 17573, 6933, 9026, 5854, 6023, 17622, 8040, 2]
+// Dependencies: [19, 17, 1391, 21, 5299, 575, 9812, 9955, 504, 9933, 9824, 1114, 5827, 6181, 6926, 17594, 9928, 17586, 9809, 17578, 6933, 9026, 5854, 6023, 17627, 8040, 2]
 // Exports: QuestBottomSheetProgressCardInGameTask, QuestBottomSheetProgressCardPlayStreamTask, QuestBottomSheetProgressCardWatchTask
 
-// Module 17621 (QuestBottomSheetProgressCard)
+// Module 17626 (QuestBottomSheetProgressCard)
 import nativeDefault from "native" /* 575 */;
 import intl8 from "intl" /* 1114 */;
 import LinearGradientDefault from "LinearGradient" /* 5854 */;
@@ -13,9 +13,9 @@ import FirstPartyQuestTaskTypes from "FirstPartyQuestTaskTypes" /* 6181 */;
 import Card_Card from "Card/Card" /* 6926 */;
 import hooks_QuestHooks from "hooks/QuestHooks" /* 9812 */;
 import AssetUtils from "AssetUtils" /* 9928 */;
-import openQuestAccessSuspendedBottomSheetDefault from "openQuestAccessSuspendedBottomSheet" /* 17573 */;
-import QuestProgressIndicatorDefault from "QuestProgressIndicator" /* 17589 */;
-import QuestDockBlurredContentBackgroundDefault from "QuestDockBlurredContentBackground" /* 17622 */;
+import openQuestAccessSuspendedBottomSheetDefault from "openQuestAccessSuspendedBottomSheet" /* 17578 */;
+import QuestProgressIndicatorDefault from "QuestProgressIndicator" /* 17594 */;
+import QuestDockBlurredContentBackgroundDefault from "QuestDockBlurredContentBackground" /* 17627 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1391 */;
@@ -173,7 +173,7 @@ export function QuestBottomSheetProgressCardPlayStreamTask(quest) {
   let obj4 = { style: tmp.content, children: items2 };
   const Card = tmp2(6926).Card;
   let obj5 = { quest, size: "lg", progress: questTaskDetails.percentComplete, loading: !tmp7, hasConfetti: true };
-  const tmp19 = isQuestProgressing(17589);
+  const tmp19 = isQuestProgressing(17594);
   if (!tmp7) {
     tmp7 = isQuestProgressing;
   }
@@ -232,7 +232,7 @@ export function QuestBottomSheetProgressCardWatchTask(quest) {
     return obj.getQuestAsset(quest, AssetUtils.QuestAssetType.QUEST_BAR_HERO_IMAGE);
   }, items2);
   let isHeroVideoSupportedResult = null != memo;
-  const obj2 = quest(17581);
+  const obj2 = quest(17586);
   const obj3 = { questId: quest.id, sourceQuestContent };
   const watchTaskPressHandler = obj2.useWatchTaskPressHandler(obj3);
   if (isHeroVideoSupportedResult) {

@@ -1,10 +1,10 @@
-// Module ID: 15634
-// Function ID: 15635
+// Module ID: 15639
+// Function ID: 15640
 // Name: useCoverColor
 // Dependencies: [5, 32, 19, 5306, 1459, 671, 1499, 2]
 // Exports: coverArtColor, default
 
-// Module 15634 (useCoverColor)
+// Module 15639 (useCoverColor)
 import _modDef671 from "module_671" /* 671 */;
 import LRUCacheDefault from "LRUCache" /* 1459 */;
 import shared from "shared" /* 5306 */;

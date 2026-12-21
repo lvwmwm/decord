@@ -1,21 +1,21 @@
-// Module ID: 11875
-// Function ID: 11876
+// Module ID: 11918
+// Function ID: 11919
 // Name: ForLaterScreen
-// Dependencies: [32, 19, 17, 11876, 21, 5299, 575, 1661, 5838, 5844, 11877, 11872, 504, 7734, 7761, 5834, 1267, 1088, 11881, 11897, 7694, 2]
+// Dependencies: [32, 19, 17, 11919, 21, 5299, 575, 1661, 5838, 5844, 11920, 11915, 504, 7734, 7761, 5834, 1267, 1088, 11924, 11940, 7694, 2]
 
-// Module 11875 (ForLaterScreen)
+// Module 11918 (ForLaterScreen)
 import nativeDefault from "native" /* 575 */;
 import _modDef1661 from "module_1661" /* 1661 */;
 import useTrackImpressionDefault from "useTrackImpression" /* 5834 */;
 import spring_spring from "spring/spring" /* 5838 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7734 */;
-import useSavedMessagesForPageDefault from "useSavedMessagesForPage" /* 11877 */;
-import ForLaterMessageCardDefault from "ForLaterMessageCard" /* 11881 */;
-import ForLaterIntroDefault from "ForLaterIntro" /* 11897 */;
+import useSavedMessagesForPageDefault from "useSavedMessagesForPage" /* 11920 */;
+import ForLaterMessageCardDefault from "ForLaterMessageCard" /* 11924 */;
+import ForLaterIntroDefault from "ForLaterIntro" /* 11940 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 11876 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 11919 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
@@ -54,7 +54,7 @@ function ForLaterPage(type) {
   const tmp4 = useSavedMessagesForPageDefault(type);
   ({ savedMessages, fetchState } = tmp4);
   const loadMore = tmp4.loadMore;
-  const LOADING = throttledNow(11872).BookmarksFetchState.LOADING;
+  const LOADING = throttledNow(11915).BookmarksFetchState.LOADING;
   let obj = throttledNow(504);
   const items = [SavedMessagesStore];
   const stateFromStoresObject = obj.useStateFromStoresObject(items, () => {
@@ -62,7 +62,7 @@ function ForLaterPage(type) {
     return obj;
   });
   ({ overdueReminderCount, bookmarkCount } = stateFromStoresObject);
-  if (type !== throttledNow(11872).SavedMessageSortTypes.BOOKMARK) {
+  if (type !== throttledNow(11915).SavedMessageSortTypes.BOOKMARK) {
     bookmarkCount = savedMessages.length;
   }
   const tmp2Result = useAnalyticsLocationsDefault;
@@ -88,7 +88,7 @@ function ForLaterPage(type) {
   if (0 === savedMessages.length) {
     if (fetchState !== LOADING) {
       let tmp20;
-      if (fetchState !== throttledNow(11872).BookmarksFetchState.LOADED_HAS_MORE) {
+      if (fetchState !== throttledNow(11915).BookmarksFetchState.LOADED_HAS_MORE) {
         const obj3 = { value: analyticsLocations, children: closure_8(ForLaterIntroDefault, obj4) };
         const AnalyticsLocationProvider = tmp5(7734).AnalyticsLocationProvider;
         obj4 = { type };

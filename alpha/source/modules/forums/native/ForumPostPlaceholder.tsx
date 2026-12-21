@@ -1,9 +1,9 @@
-// Module ID: 12800
-// Function ID: 12801
+// Module ID: 12845
+// Function ID: 12846
 // Name: ForumPostPlaceholder
 // Dependencies: [32, 19, 5300, 21, 5299, 575, 504, 1661, 5853, 6926, 2]
 
-// Module 12800 (ForumPostPlaceholder)
+// Module 12845 (ForumPostPlaceholder)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;

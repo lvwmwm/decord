@@ -1,10 +1,10 @@
-// Module ID: 20914
-// Function ID: 20915
+// Module ID: 20920
+// Function ID: 20921
 // Name: useCommandPermissionIdentifier
 // Dependencies: [5151, 5212, 5206, 5241, 5500, 1391, 8383, 504, 5924, 2]
 // Exports: useCommandPermissionChannel, useCommandPermissionRole, useCommandPermissionUser
 
-// Module 20914 (useCommandPermissionIdentifier)
+// Module 20920 (useCommandPermissionIdentifier)
 import useChannelName from "useChannelName" /* 5924 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import GuildMemberStore from "GuildMemberStore" /* 5212 */;
@@ -33,7 +33,7 @@ export function useCommandPermissionChannel(id, id2, getChannelIconComponentWith
     let channelName1;
     const tmp = closure_3;
     if (tmp) {
-      return { icon: "fileBytes", name: "AnalyticEvents", categoryName: "AnalyticEvents" };
+      return { icon: "memo", name: "code", categoryName: "start" };
     } else {
       const channel = ChannelStore.getChannel(closure_1);
       let parent_id;

@@ -1,14 +1,14 @@
-// Module ID: 19133
-// Function ID: 19134
+// Module ID: 19138
+// Function ID: 19139
 // Name: ArrowLargeRightIcon
-// Dependencies: [19, 21, 575, 6022, 19134, 2]
+// Dependencies: [19, 21, 575, 6022, 19139, 2]
 // Exports: ArrowLargeRightIcon
 
-// Module 19133 (ArrowLargeRightIcon)
+// Module 19138 (ArrowLargeRightIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6022 */;
-import AssetRegistry from "AssetRegistry" /* 19134 */;
+import AssetRegistry from "AssetRegistry" /* 19139 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

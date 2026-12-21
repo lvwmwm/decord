@@ -1,9 +1,9 @@
-// Module ID: 20037
-// Function ID: 20038
+// Module ID: 20043
+// Function ID: 20044
 // Name: ChannelSettingsPermissionsOverrideCheckbox
-// Dependencies: [19, 17, 21, 575, 5299, 5236, 1114, 12033, 8896, 20038, 5333, 2]
+// Dependencies: [19, 17, 21, 575, 5299, 5236, 1114, 12076, 8896, 20044, 5333, 2]
 
-// Module 20037 (ChannelSettingsPermissionsOverrideCheckbox)
+// Module 20043 (ChannelSettingsPermissionsOverrideCheckbox)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import PermissionUtils from "PermissionUtils" /* 5236 */;

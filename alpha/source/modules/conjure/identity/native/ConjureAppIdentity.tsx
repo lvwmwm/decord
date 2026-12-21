@@ -1,10 +1,10 @@
-// Module ID: 10982
-// Function ID: 10983
+// Module ID: 11025
+// Function ID: 11026
 // Name: ConjureAppIdentity
-// Dependencies: [32, 5, 19, 17, 21, 5299, 575, 6638, 6650, 10983, 1114, 4434, 1499, 10949, 10220, 10984, 6043, 10131, 10986, 6926, 10987, 6023, 5827, 7037, 5454, 7522, 2]
+// Dependencies: [32, 5, 19, 17, 21, 5299, 575, 6638, 6650, 11026, 1114, 4434, 1499, 10949, 10220, 11027, 6043, 10131, 11029, 6926, 11030, 6023, 5827, 7037, 5454, 7522, 2]
 // Exports: ConjureAppIdentitySection, useConjureAppImagePicker
 
-// Module 10982 (ConjureAppIdentity)
+// Module 11025 (ConjureAppIdentity)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1114 */;
@@ -195,7 +195,7 @@ class ConjureAppIconTile {
     ({ onChange, onRemove } = iconURL);
     const onError = iconURL.onError;
     const onConjure = iconURL.onConjure;
-    const tmp = closure_10();
+    let tmp = closure_10();
     let tmp2 = null == iconURL;
     let closure_6 = tmp2;
     let intl = iconURL(num[10]).intl;
@@ -387,7 +387,7 @@ function IconTileCard(arg0) {
   t = tmp4(1114).t;
   if (null == iconURL) {
     const obj2 = { size: "md", color: nativeDefault.colors.ICON_MUTED };
-    const ImagePlusIcon = tmp4(10987).ImagePlusIcon;
+    const ImagePlusIcon = tmp4(11030).ImagePlusIcon;
     tmp3Result = tmp3(ImagePlusIcon, obj2);
   } else {
     const obj3 = { source: obj4, style: tmp.tileImage, resizeMode: "cover" };

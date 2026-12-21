@@ -1,15 +1,15 @@
-// Module ID: 12791
-// Function ID: 12792
+// Module ID: 12836
+// Function ID: 12837
 // Name: ForumPostContainer
-// Dependencies: [19, 17, 21, 5299, 575, 7511, 1661, 11333, 6926, 2]
+// Dependencies: [19, 17, 21, 5299, 575, 7511, 1661, 11376, 6926, 2]
 // Exports: ForumPostDisabledContainer, ForumPostPressableContainer, useForumPostContainerPressedIn
 
-// Module 12791 (ForumPostContainer)
+// Module 12836 (ForumPostContainer)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1661 from "module_1661" /* 1661 */;
-import useNativeForumPostHandlersDefault from "useNativeForumPostHandlers" /* 11333 */;
+import useNativeForumPostHandlersDefault from "useNativeForumPostHandlers" /* 11376 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5299 */;
 import ReanimatedHelperTypes from "ReanimatedHelperTypes" /* 7511 */;

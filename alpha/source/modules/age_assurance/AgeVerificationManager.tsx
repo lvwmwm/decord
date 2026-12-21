@@ -1,9 +1,9 @@
-// Module ID: 20539
-// Function ID: 20540
+// Module ID: 20545
+// Function ID: 20546
 // Name: AgeVerificationManager
-// Dependencies: [5, 8378, 5151, 6235, 5203, 1391, 1071, 3, 1093, 12904, 8315, 6130, 11863, 5132, 7687, 5954, 5967, 8410, 6624, 2]
+// Dependencies: [5, 8378, 5151, 6235, 5203, 1391, 1071, 3, 1093, 12949, 8315, 6130, 11906, 5132, 7687, 5954, 5967, 8410, 6624, 2]
 
-// Module 20539 (AgeVerificationManager)
+// Module 20545 (AgeVerificationManager)
 import LoggerDefault from "Logger" /* 3 */;
 import MessageEmbedTypes from "MessageEmbedTypes" /* 1093 */;
 import UserStore2 from "UserStore" /* 1391 */;
@@ -14,7 +14,7 @@ import MessageActionCreatorsDefault from "MessageActionCreators" /* 6130 */;
 import ChannelMessagesDefault from "ChannelMessages" /* 6624 */;
 import ManualReviewActionCreators from "ManualReviewActionCreators" /* 8315 */;
 import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8410 */;
-import AgeVerificationSystemNotificationUtils from "AgeVerificationSystemNotificationUtils" /* 12904 */;
+import AgeVerificationSystemNotificationUtils from "AgeVerificationSystemNotificationUtils" /* 12949 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ChannelSectionStore from "ChannelSectionStore" /* 8378 */;
 import ChannelStore from "ChannelStore" /* 5151 */;

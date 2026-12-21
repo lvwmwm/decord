@@ -1,10 +1,10 @@
-// Module ID: 11140
-// Function ID: 11141
+// Module ID: 11183
+// Function ID: 11184
 // Name: conjureLinkedAppData
 // Dependencies: [4434, 1114, 2]
 // Exports: linkedAppCallerSides, linkedAppDataSummary, linkedAppHeaderAria, linkedAppPurpose, linkedAppSettings, linkedAppTargetSides
 
-// Module 11140 (conjureLinkedAppData)
+// Module 11183 (conjureLinkedAppData)
 import intl6 from "intl" /* 1114 */;
 import _modDef4434 from "module_4434" /* 4434 */;
 import size from "module_2" /* 2 */;

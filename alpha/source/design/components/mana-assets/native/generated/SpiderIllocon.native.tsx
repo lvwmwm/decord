@@ -1,15 +1,15 @@
-// Module ID: 19601
-// Function ID: 19602
+// Module ID: 19607
+// Function ID: 19608
 // Name: SpiderIllocon
-// Dependencies: [19, 21, 19602, 19603, 19604, 7024, 6023, 2]
+// Dependencies: [19, 21, 19608, 19609, 19610, 7024, 6023, 2]
 
-// Module 19601 (SpiderIllocon)
+// Module 19607 (SpiderIllocon)
 import Fragment from "Fragment" /* 21 */;
 import FastImageDefault from "FastImage" /* 6023 */;
 import react_native from "react-native" /* 7024 */;
-import _modDef19602 from "module_19602" /* 19602 */;
-import _modDef19603 from "module_19603" /* 19603 */;
-import _modDef19604 from "module_19604" /* 19604 */;
+import _modDef19608 from "module_19608" /* 19608 */;
+import _modDef19609 from "module_19609" /* 19609 */;
+import _modDef19610 from "module_19610" /* 19610 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -38,13 +38,13 @@ class SpiderIllocon {
 }
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef19602 };
+let obj2 = { uri: _modDef19608 };
 obj[1] = obj2;
-obj[2] = { uri: _modDef19603 };
-({ uri: _modDef19603 });
-obj[3] = { uri: _modDef19604 };
+obj[2] = { uri: _modDef19609 };
+({ uri: _modDef19609 });
+obj[3] = { uri: _modDef19610 };
 SpiderIllocon.asset = { kind: "illocon", width: 64, height: 64 };
-({ uri: _modDef19604 });
+({ uri: _modDef19610 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/SpiderIllocon.native.tsx");
 

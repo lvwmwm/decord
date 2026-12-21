@@ -1,20 +1,20 @@
-// Module ID: 15693
-// Function ID: 15694
+// Module ID: 15698
+// Function ID: 15699
 // Name: ShareAccountSwitcher
-// Dependencies: [19, 17, 13672, 502, 15542, 13673, 21, 5299, 575, 15688, 504, 5736, 15686, 1114, 13676, 7776, 7719, 15694, 2]
+// Dependencies: [19, 17, 13717, 502, 15547, 13718, 21, 5299, 575, 15693, 504, 5736, 15691, 1114, 13721, 7776, 7719, 15699, 2]
 // Exports: default
 
-// Module 15693 (ShareAccountSwitcher)
+// Module 15698 (ShareAccountSwitcher)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import MultiAccountStore from "MultiAccountStore" /* 13672 */;
-import Constants from "Constants" /* 13673 */;
-import MultiAccountActionCreators from "MultiAccountActionCreators" /* 13676 */;
-import ShareScreenConstants from "ShareScreenConstants" /* 15542 */;
-import ShareUtils from "ShareUtils" /* 15686 */;
+import MultiAccountStore from "MultiAccountStore" /* 13717 */;
+import Constants from "Constants" /* 13718 */;
+import MultiAccountActionCreators from "MultiAccountActionCreators" /* 13721 */;
+import ShareScreenConstants from "ShareScreenConstants" /* 15547 */;
+import ShareUtils from "ShareUtils" /* 15691 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import createStyles from "createStyles" /* 5299 */;
@@ -37,7 +37,7 @@ export default function ShareAccountSwitcher() {
   let intl;
   let stateFromStores;
   let tmp = closure_10();
-  let obj = stateFromStores(15688);
+  let obj = stateFromStores(15693);
   const multiAccountUsers = obj.useMultiAccountUsers().multiAccountUsers;
   let obj2 = stateFromStores(504);
   const items = [AuthenticationStore];

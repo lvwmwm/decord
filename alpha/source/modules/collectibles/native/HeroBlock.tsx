@@ -1,17 +1,17 @@
-// Module ID: 18386
-// Function ID: 18387
+// Module ID: 18391
+// Function ID: 18392
 // Name: HeroBlock
-// Dependencies: [19, 17, 8422, 1073, 21, 5299, 575, 9653, 9612, 17397, 18387, 18390, 18393, 504, 9804, 18394, 18395, 17483, 7734, 7761, 8823, 18396, 18398, 7728, 18399, 1114, 7694, 2]
+// Dependencies: [19, 17, 8422, 1073, 21, 5299, 575, 9653, 9612, 17402, 18392, 18395, 18398, 504, 9804, 18399, 18400, 17488, 7734, 7761, 8823, 18401, 18403, 7728, 18404, 1114, 7694, 2]
 // Exports: default
 
-// Module 18386 (HeroBlock)
+// Module 18391 (HeroBlock)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8823 */;
 import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 9612 */;
 import SkeletonCardDefault from "SkeletonCard" /* 9653 */;
-import OrbsArcadeExperiment2 from "OrbsArcadeExperiment" /* 17397 */;
+import OrbsArcadeExperiment2 from "OrbsArcadeExperiment" /* 17402 */;
 import react_mod from "react" /* 19 */;
 import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8422 */;
 import Fragment from "Fragment" /* 21 */;
@@ -23,7 +23,7 @@ let metroImportAll;
 let metroImportDefault;
 let obj2;
 let tmp2;
-const FeaturedFirstCardCoachmarkAnchorDefault = tmp2(18396);
+const FeaturedFirstCardCoachmarkAnchorDefault = tmp2(18401);
 function SkeletonLoading(accessibilityLabel) {
   let arr;
   let obj = {
@@ -48,10 +48,10 @@ function OrbsExclusiveHeroHeader(heroBlock) {
   const OrbsArcadeExperiment = OrbsArcadeExperiment2.OrbsArcadeExperiment;
   if (OrbsArcadeExperiment.useConfig({ location: "HeroBlock" }).enabled) {
     const obj2 = { productsTitle: heroBlock.mobileProductsTitle };
-    tmp2Result = tmp2(tmp3(18390), obj2);
+    tmp2Result = tmp2(tmp3(18395), obj2);
   } else {
     const obj = { heroBlock, category };
-    tmp2Result = tmp2(tmp3(18387), obj);
+    tmp2Result = tmp2(tmp3(18392), obj);
   }
   return tmp2Result;
 }

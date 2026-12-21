@@ -1,10 +1,10 @@
-// Module ID: 20120
-// Function ID: 20121
+// Module ID: 20126
+// Function ID: 20127
 // Name: PlayableGameScreen
-// Dependencies: [32, 19, 17, 5480, 17540, 1071, 5481, 21, 5299, 575, 1636, 17454, 20121, 20123, 1509, 20124, 504, 5749, 7923, 5753, 1114, 10017, 13929, 12677, 12681, 20125, 20127, 20128, 5332, 2]
+// Dependencies: [32, 19, 17, 5480, 17545, 1071, 5481, 21, 5299, 575, 1636, 17459, 20127, 20129, 1509, 20130, 504, 5749, 7923, 5753, 1114, 10017, 13974, 12724, 12728, 20131, 20133, 20134, 5332, 2]
 // Exports: default
 
-// Module 20120 (PlayableGameScreen)
+// Module 20126 (PlayableGameScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -13,13 +13,13 @@ import Link from "Link" /* 1509 */;
 import native from "native" /* 5332 */;
 import useAlertStore from "useAlertStore" /* 5749 */;
 import AlertModal from "AlertModal" /* 5753 */;
-import PlayableGameHeader from "PlayableGameHeader" /* 20121 */;
-import PlayableFrameBanner from "PlayableFrameBanner" /* 20123 */;
-import waitForPlayableOpenTransitionDefault from "waitForPlayableOpenTransition" /* 20124 */;
+import PlayableGameHeader from "PlayableGameHeader" /* 20127 */;
+import PlayableFrameBanner from "PlayableFrameBanner" /* 20129 */;
+import waitForPlayableOpenTransitionDefault from "waitForPlayableOpenTransition" /* 20130 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import FramesStore from "FramesStore" /* 5480 */;
-import PlayableStore from "PlayableStore" /* 17540 */;
+import PlayableStore from "PlayableStore" /* 17545 */;
 import FramesConstants from "FramesConstants" /* 5481 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5299 */;

@@ -1,9 +1,9 @@
-// Module ID: 19877
-// Function ID: 19878
+// Module ID: 19883
+// Function ID: 19884
 // Name: useContentContainerStyles
 // Dependencies: [9188, 5299, 2]
 
-// Module 19877 (useContentContainerStyles)
+// Module 19883 (useContentContainerStyles)
 import SearchConstants from "SearchConstants" /* 9188 */;
 import createStyles from "createStyles" /* 5299 */;
 import size from "module_2" /* 2 */;

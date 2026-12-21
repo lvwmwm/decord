@@ -1,10 +1,10 @@
-// Module ID: 18030
-// Function ID: 18031
+// Module ID: 18035
+// Function ID: 18036
 // Name: SummaryReminderNotificationUtils
 // Dependencies: [5244, 1071, 5127, 1259, 2]
 // Exports: onSummaryReminderNotificationSettingsChanged
 
-// Module 18030 (SummaryReminderNotificationUtils)
+// Module 18035 (SummaryReminderNotificationUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import UserSettings from "UserSettings" /* 5127 */;

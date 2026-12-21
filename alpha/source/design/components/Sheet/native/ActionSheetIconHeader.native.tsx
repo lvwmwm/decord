@@ -1,10 +1,10 @@
-// Module ID: 11865
-// Function ID: 11866
+// Module ID: 11908
+// Function ID: 11909
 // Name: ActionSheetIconHeader
 // Dependencies: [19, 17, 21, 5299, 5827, 2]
 // Exports: ActionSheetIconHeader
 
-// Module 11865 (ActionSheetIconHeader)
+// Module 11908 (ActionSheetIconHeader)
 import react_native from "react-native" /* 17 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import react from "react" /* 19 */;

@@ -1,15 +1,15 @@
-// Module ID: 12740
-// Function ID: 12741
+// Module ID: 12785
+// Function ID: 12786
 // Name: OverflowMenuComponentActionSheet
-// Dependencies: [19, 21, 6239, 8756, 5736, 12741, 7776, 7015, 12742, 2125, 2]
+// Dependencies: [19, 21, 6239, 8756, 5736, 12786, 7776, 7015, 12787, 2125, 2]
 // Exports: default
 
-// Module 12740 (OverflowMenuComponentActionSheet)
+// Module 12785 (OverflowMenuComponentActionSheet)
 import Fragment from "Fragment" /* 21 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
 import TableRowGroup2 from "TableRowGroup" /* 7015 */;
 import ComponentStateContext from "ComponentStateContext" /* 8756 */;
-import renderComponents from "renderComponents" /* 12742 */;
+import renderComponents from "renderComponents" /* 12787 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -39,7 +39,7 @@ function OverflowMenuSheetContent(component) {
     const items = [component];
     return items;
   }, items1);
-  let obj2 = component(12741);
+  let obj2 = component(12786);
   const isComponentTreeLoading = obj2.useIsComponentTreeLoading(memo, callback);
   const groups1 = component.groups;
   const ActionSheet = component(7776).ActionSheet;

@@ -1,9 +1,9 @@
-// Module ID: 16775
-// Function ID: 16776
+// Module ID: 16780
+// Function ID: 16781
 // Name: subscriptions
-// Dependencies: [5, 1071, 12, 7861, 7863, 1259, 16776, 2]
+// Dependencies: [5, 1071, 12, 7861, 7863, 1259, 16781, 2]
 
-// Module 16775 (subscriptions)
+// Module 16780 (subscriptions)
 import _modDef12 from "module_12" /* 12 */;
 import RPCErrorDefault from "RPCError" /* 7861 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;

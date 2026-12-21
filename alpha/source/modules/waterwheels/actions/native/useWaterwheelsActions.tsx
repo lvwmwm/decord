@@ -1,10 +1,10 @@
-// Module ID: 18910
-// Function ID: 18911
+// Module ID: 18915
+// Function ID: 18916
 // Name: useWaterwheelsActions
-// Dependencies: [5, 19, 2148, 5670, 502, 5163, 13664, 1071, 6649, 6018, 9075, 1114, 2710, 8054, 18911, 572, 9482, 9457, 9485, 9490, 7989, 6706, 6664, 13677, 5672, 9076, 1288, 9087, 6707, 18901, 6702, 6851, 18912, 9071, 5738, 2]
+// Dependencies: [5, 19, 2148, 5670, 502, 5163, 13709, 1071, 6649, 6018, 9075, 1114, 2710, 8054, 18916, 572, 9482, 9457, 9485, 9490, 7989, 6706, 6664, 13722, 5672, 9076, 1288, 9087, 6707, 18906, 6702, 6851, 18917, 9071, 5738, 2]
 // Exports: useWaterwheelsActions
 
-// Module 18910 (useWaterwheelsActions)
+// Module 18915 (useWaterwheelsActions)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import MemberVerificationTypes from "MemberVerificationTypes" /* 5672 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6018 */;
@@ -15,16 +15,16 @@ import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 9075 */;
 import DiscoverRequestDeadline from "DiscoverRequestDeadline" /* 9076 */;
 import GuildDiscoveryUtils from "GuildDiscoveryUtils" /* 9087 */;
 import GameActionCreators from "GameActionCreators" /* 9457 */;
-import NotificationUtilsDefault from "NotificationUtils" /* 13677 */;
-import DiscoverJoiningState from "DiscoverJoiningState" /* 18901 */;
-import WaterwheelsDiscoverJoinAttribution from "WaterwheelsDiscoverJoinAttribution" /* 18911 */;
+import NotificationUtilsDefault from "NotificationUtils" /* 13722 */;
+import DiscoverJoiningState from "DiscoverJoiningState" /* 18906 */;
+import WaterwheelsDiscoverJoinAttribution from "WaterwheelsDiscoverJoinAttribution" /* 18916 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import GameStore from "GameStore" /* 2148 */;
 import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5670 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildStore from "GuildStore" /* 5163 */;
-import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13664 */;
+import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13709 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

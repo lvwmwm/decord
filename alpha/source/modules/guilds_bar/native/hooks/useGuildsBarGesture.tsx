@@ -1,10 +1,10 @@
-// Module ID: 18950
-// Function ID: 18951
+// Module ID: 18955
+// Function ID: 18956
 // Name: useGuildsBarGesture
-// Dependencies: [5, 19, 17, 5163, 6164, 18951, 18948, 1661, 551, 5738, 5306, 12, 1245, 1114, 7510, 18634, 5818, 575, 5215, 13375, 1266, 6702, 5695, 10133, 1382, 1636, 5810, 18952, 18953, 10133, 17549, 7091, 1714, 2]
+// Dependencies: [5, 19, 17, 5163, 6164, 18956, 18953, 1661, 551, 5738, 5306, 12, 1245, 1114, 7510, 18639, 5818, 575, 5215, 13420, 1266, 6702, 5695, 10133, 1382, 1636, 5810, 18957, 18958, 10133, 17554, 7091, 1714, 2]
 // Exports: default
 
-// Module 18950 (useGuildsBarGesture)
+// Module 18955 (useGuildsBarGesture)
 import react_native from "react-native" /* 17 */;
 import intl15 from "intl" /* 1114 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
@@ -20,8 +20,8 @@ import ContextMenuState from "ContextMenuState" /* 10133 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5163 */;
-import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18951 */;
-import GuildsBarConstants from "GuildsBarConstants" /* 18948 */;
+import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18956 */;
+import GuildsBarConstants from "GuildsBarConstants" /* 18953 */;
 import "module_1661";
 import module_1661_mod from "module_1661" /* 1661 */;
 import debounce from "debounce" /* 551 */;
@@ -702,7 +702,7 @@ export default function useGuildsBarGesture() {
         const close = menu.requestClose(-1 === activeIndex.get());
       }
     }
-    setStateShallow({ dragSpecs: "hasDiversityParent", overSpecs: "find" });
+    setStateShallow({ dragSpecs: "fill", overSpecs: "AnalyticEvents" });
     const value = gestureState.get();
     if (null != value.mode) {
       const obj10 = { mode: null };

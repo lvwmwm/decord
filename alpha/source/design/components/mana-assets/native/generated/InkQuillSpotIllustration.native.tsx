@@ -1,14 +1,14 @@
-// Module ID: 14055
-// Function ID: 14056
+// Module ID: 14100
+// Function ID: 14101
 // Name: InkQuillSpotIllustration
-// Dependencies: [19, 21, 14056, 14057, 14058, 7024, 6023, 2]
+// Dependencies: [19, 21, 14101, 14102, 14103, 7024, 6023, 2]
 
-// Module 14055 (InkQuillSpotIllustration)
+// Module 14100 (InkQuillSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
 import react_native from "react-native" /* 7024 */;
-import _modDef14056 from "module_14056" /* 14056 */;
-import _modDef14057 from "module_14057" /* 14057 */;
-import _modDef14058 from "module_14058" /* 14058 */;
+import _modDef14101 from "module_14101" /* 14101 */;
+import _modDef14102 from "module_14102" /* 14102 */;
+import _modDef14103 from "module_14103" /* 14103 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -41,13 +41,13 @@ class InkQuillSpotIllustration {
 }
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef14056 };
+let obj2 = { uri: _modDef14101 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef14057 };
+let obj3 = { uri: _modDef14102 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef14058 };
+obj[3] = { uri: _modDef14103 };
 InkQuillSpotIllustration.asset = { kind: "illustration", width: 288, height: 162 };
-({ uri: _modDef14058 });
+({ uri: _modDef14103 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/InkQuillSpotIllustration.native.tsx");
 

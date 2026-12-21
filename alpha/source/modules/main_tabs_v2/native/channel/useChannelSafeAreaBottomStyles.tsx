@@ -1,10 +1,10 @@
-// Module ID: 11991
-// Function ID: 11992
+// Module ID: 12034
+// Function ID: 12035
 // Name: useChannelSafeAreaBottomStyles
-// Dependencies: [19, 5882, 5232, 5151, 2139, 5495, 1071, 5157, 5299, 575, 11992, 6805, 5895, 563, 1634, 1382, 5818, 9182, 2]
+// Dependencies: [19, 5882, 5232, 5151, 2139, 5495, 1071, 5157, 5299, 575, 12035, 6805, 5895, 563, 1634, 1382, 5818, 9182, 2]
 // Exports: default
 
-// Module 11991 (useChannelSafeAreaBottomStyles)
+// Module 12034 (useChannelSafeAreaBottomStyles)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ChannelConstants from "ChannelConstants" /* 5157 */;

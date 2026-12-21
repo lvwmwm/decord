@@ -1,10 +1,10 @@
-// Module ID: 13477
-// Function ID: 13478
+// Module ID: 13522
+// Function ID: 13523
 // Name: AppLauncherSelectOptionFormRow
-// Dependencies: [19, 21, 5299, 575, 13470, 8320, 5827, 6937, 2]
+// Dependencies: [19, 21, 5299, 575, 13515, 8320, 5827, 6937, 2]
 // Exports: default
 
-// Module 13477 (AppLauncherSelectOptionFormRow)
+// Module 13522 (AppLauncherSelectOptionFormRow)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5827 */;

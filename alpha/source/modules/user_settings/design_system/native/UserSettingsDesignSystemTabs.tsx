@@ -1,10 +1,10 @@
-// Module ID: 18310
-// Function ID: 18311
+// Module ID: 18315
+// Function ID: 18316
 // Name: UserSettingsDesignSystemTabs
-// Dependencies: [32, 19, 17, 21, 5299, 575, 5827, 5818, 5296, 8950, 9363, 5826, 11111, 14085, 13894, 5841, 7779, 2]
+// Dependencies: [32, 19, 17, 21, 5299, 575, 5827, 5818, 5296, 8950, 9363, 5826, 11154, 14130, 13939, 5841, 7779, 2]
 // Exports: default
 
-// Module 18310 (UserSettingsDesignSystemTabs)
+// Module 18315 (UserSettingsDesignSystemTabs)
 import nativeDefault from "native" /* 575 */;
 import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8950 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
@@ -101,17 +101,17 @@ export default function UserSettingsDesignSystemTabs() {
   items1[1] = obj3.hexWithOpacity(token, 0);
   const obj4 = { style: tmp15.container, ref, onLayout, children: closure_7(Stack, obj7) };
   Stack = first(5826).Stack;
-  const items2 = [closure_8(first(11111).Tabs, { state: segmentedControlState, grow: first1 }), ];
+  const items2 = [closure_8(first(11154).Tabs, { state: segmentedControlState, grow: first1 }), ];
   let tmp21Result = first2;
   const tmp22 = closure_6;
   if (tmp21Result) {
     const obj5 = { state: segmentedControlState, colors: items1 };
-    tmp21Result = tmp21(tmp(14085), obj5);
+    tmp21Result = tmp21(tmp(14130), obj5);
   }
   obj7 = { spacing: 24, children: items3 };
   items2[1] = tmp21Result;
   const obj6 = { children: closure_8(closure_5, obj4) };
-  items3 = [closure_7(closure_5, { children: items2 }), closure_8(first(13894).SegmentedControlPages, { state: segmentedControlState }), , ];
+  items3 = [closure_7(closure_5, { children: items2 }), closure_8(first(13939).SegmentedControlPages, { state: segmentedControlState }), , ];
   const obj8 = { spacing: 8, direction: "horizontal", children: items4 };
   const Stack2 = tmp18(5826).Stack;
   items4 = [, ];

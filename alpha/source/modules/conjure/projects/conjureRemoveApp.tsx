@@ -1,10 +1,10 @@
-// Module ID: 10997
-// Function ID: 10998
+// Module ID: 11040
+// Function ID: 11041
 // Name: conjureRemoveApp
 // Dependencies: [19, 2173, 7925, 5230, 5212, 5163, 5231, 5241, 1391, 7897, 5453, 1071, 7924, 5924, 504, 12, 6702, 1114, 4434, 5454, 10939, 2]
 // Exports: conjureDeleteProjectBody, conjureDeleteProjectItems, conjureRemoveAppKeptChannels, conjureTitleWithAppTag, conjureUnpublishAppBody, isPublishedConjureUserApp, useConjureRemoveTarget, useIsOwnedConjureServerApp, useIsPublishedConjureUserApp
 
-// Module 10997 (conjureRemoveApp)
+// Module 11040 (conjureRemoveApp)
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
 import _modDef4434 from "module_4434" /* 4434 */;

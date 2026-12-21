@@ -1,10 +1,10 @@
-// Module ID: 20489
-// Function ID: 20490
+// Module ID: 20495
+// Function ID: 20496
 // Name: MediaPlaybackPanelUI
-// Dependencies: [32, 19, 14616, 16833, 11955, 11954, 21, 5299, 575, 1636, 1502, 20488, 1661, 10031, 11958, 20289, 5853, 6763, 5838, 20291, 7728, 7091, 20490, 2]
+// Dependencies: [32, 19, 14661, 16838, 11998, 11997, 21, 5299, 575, 1636, 1502, 20494, 1661, 10031, 12001, 20295, 5853, 6763, 5838, 20297, 7728, 7091, 20496, 2]
 // Exports: default
 
-// Module 20489 (MediaPlaybackPanelUI)
+// Module 20495 (MediaPlaybackPanelUI)
 import react2 from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -14,14 +14,14 @@ import spring_spring from "spring/spring" /* 5838 */;
 import timing_timing from "timing/timing" /* 5853 */;
 import timingPresets from "timingPresets" /* 6763 */;
 import cheapWorkletShallowEqual from "cheapWorkletShallowEqual" /* 10031 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11954 */;
-import MorphablePanelConstants from "MorphablePanelConstants" /* 11955 */;
-import MorphablePanelUtils from "MorphablePanelUtils" /* 20289 */;
-import useMorphablePanelGesture from "useMorphablePanelGesture" /* 20291 */;
-import MediaPlaybackPanelStateContextDefault from "MediaPlaybackPanelStateContext" /* 20488 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11997 */;
+import MorphablePanelConstants from "MorphablePanelConstants" /* 11998 */;
+import MorphablePanelUtils from "MorphablePanelUtils" /* 20295 */;
+import useMorphablePanelGesture from "useMorphablePanelGesture" /* 20297 */;
+import MediaPlaybackPanelStateContextDefault from "MediaPlaybackPanelStateContext" /* 20494 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import SafeAreaDisabledStore from "SafeAreaDisabledStore" /* 14616 */;
-import MediaPlaybackPanelConstants from "MediaPlaybackPanelConstants" /* 16833 */;
+import SafeAreaDisabledStore from "SafeAreaDisabledStore" /* 14661 */;
+import MediaPlaybackPanelConstants from "MediaPlaybackPanelConstants" /* 16838 */;
 import createStyles_mod from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -36,8 +36,8 @@ let rect;
 let tmp3;
 const useSafeAreaInsetsDefault = tmp3(1636);
 const _modDef1661 = tmp3(1661);
-const updateSharedValueIfChangedDefault = tmp3(11958);
-const useMorphablePanelGestureDefault = tmp3(20291);
+const updateSharedValueIfChangedDefault = tmp3(12001);
+const useMorphablePanelGestureDefault = tmp3(20297);
 const useContext = react2.useContext;
 ({ MEDIA_PLAYBACK_PANEL_LAYOUT_PHYSICS: metroImportDefault, MediaPlaybackPanelModes: metroImportAll } = MediaPlaybackPanelConstants);
 const IS_IOS = MorphablePanelConstants.IS_IOS;

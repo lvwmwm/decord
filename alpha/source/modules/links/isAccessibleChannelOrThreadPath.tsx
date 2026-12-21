@@ -1,7 +1,7 @@
 // Module ID: 7803
 // Function ID: 7804
 // Name: isAccessibleChannelOrThreadPath
-// Dependencies: [5, 5474, 5151, 5206, 5163, 1071, 5157, 7804, 7806, 7815, 7818, 7828, 7833, 7834, 7839, 7841, 7842, 7843, 10740, 1258, 10898, 8091, 15440, 2]
+// Dependencies: [5, 5474, 5151, 5206, 5163, 1071, 5157, 7804, 7806, 7815, 7818, 7828, 7833, 7834, 7839, 7841, 7842, 7843, 10740, 1258, 10898, 8091, 15445, 2]
 // Exports: default
 
 // Module 7803 (isAccessibleChannelOrThreadPath)

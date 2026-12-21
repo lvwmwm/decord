@@ -1,14 +1,13 @@
 // Module ID: 11728
 // Function ID: 11729
-// Dependencies: [41, 42, 93, 95, 98, 11572, 11554, 11555]
+// Dependencies: [41, 42, 93, 95, 98, 11615, 11722]
 
 // Module 11728
-import assignSimilarDate from "assignSimilarDate" /* 11554 */;
-import AbstractParserWithWordBoundaryChecking from "AbstractParserWithWordBoundaryChecking" /* 11555 */;
-import now2 from "now" /* 11572 */;
+import now2 from "now" /* 11615 */;
+import AbstractParserWithLeftBoundaryChecking from "AbstractParserWithLeftBoundaryChecking" /* 11722 */;
 import _classCallCheck from "_classCallCheck" /* 41 */;
 import _createClass from "_createClass" /* 42 */;
-import c3 from "_possibleConstructorReturn" /* 93 */;
+import map from "_possibleConstructorReturn" /* 93 */;
 import _getPrototypeOf from "_getPrototypeOf" /* 95 */;
 import _inherits from "_inherits" /* 98 */;
 
@@ -82,10 +81,10 @@ if (!tmp4) {
     arg0.default = arg1;
   });
 }
-let closure_8 = tmp4;
+let closure_6 = tmp4;
 let fn = self && self.__importStar;
 if (!fn) {
-  fn = function c(arg0) {
+  fn = function o(arg0) {
     fn = Object.getOwnPropertyNames || ((obj) => {
       const items = [];
       for (const key10005 in obj) {
@@ -120,20 +119,19 @@ if (!fn) {
         }
       }
     }
-    closure_8(obj, __esModule);
+    closure_6(obj, __esModule);
     return obj;
   };
 }
 const now = fn(now2);
-const re10 = /(ora|oggi|stasera|questa sera|domani|dmn|ieri\s*sera)(?=\W|$)/i;
-class ITCasualDateParser {
+class RUCasualDateParser {
   constructor() {
     let constructResult;
     const self = this;
-    _classCallCheck(this, ITCasualDateParser);
-    const obj = _getPrototypeOf(ITCasualDateParser);
+    _classCallCheck(this, RUCasualDateParser);
+    const obj = _getPrototypeOf(RUCasualDateParser);
     const tmp2 = _getPrototypeOf;
-    const tmp3 = c3;
+    const tmp3 = map;
     if (_isNativeReflectConstruct()) {
       const _Reflect = Reflect;
       constructResult = Reflect.construct(obj, arguments, tmp2(self).constructor);
@@ -143,56 +141,39 @@ class ITCasualDateParser {
     return tmp3(self, constructResult);
   }
 }
-_inherits(ITCasualDateParser, AbstractParserWithWordBoundaryChecking.AbstractParserWithWordBoundaryChecking);
+_inherits(RUCasualDateParser, AbstractParserWithLeftBoundaryChecking.AbstractParserWithLeftRightBoundaryChecking);
 const entry = {
-  key: "innerPattern",
-  value: function innerPattern(arg0) {
-    return re10;
+  key: "innerPatternString",
+  value: function innerPatternString(arg0) {
+    return "(?:\u0441|\u0441\u043E)?\\s*(\u0441\u0435\u0433\u043E\u0434\u043D\u044F|\u0432\u0447\u0435\u0440\u0430|\u0437\u0430\u0432\u0442\u0440\u0430|\u043F\u043E\u0441\u043B\u0435\u0437\u0430\u0432\u0442\u0440\u0430|\u043F\u043E\u0441\u043B\u0435\u043F\u043E\u0441\u043B\u0435\u0437\u0430\u0432\u0442\u0440\u0430|\u043F\u043E\u0437\u0430\u043F\u043E\u0437\u0430\u0432\u0447\u0435\u0440\u0430|\u043F\u043E\u0437\u0430\u0432\u0447\u0435\u0440\u0430)";
   }
 };
 let items = [
   entry,
   {
     key: "innerExtract",
-    value: function innerExtract(refDate, arg1) {
-      refDate = refDate.refDate;
-      const str = arg1[0];
-      const str2 = str.toLowerCase();
-      const parsingComponents = refDate.createParsingComponents();
-      if ("ora" === str2) {
-        return now.now(refDate.reference);
-      } else if ("oggi" === str2) {
-        return now.today(refDate.reference);
-      } else if ("ieri" === str2) {
-        return now.yesterday(refDate.reference);
+    value: function innerExtract(reference, arg1) {
+      const str = arg1[1];
+      const formatted = str.toLowerCase();
+      if ("\u0441\u0435\u0433\u043E\u0434\u043D\u044F" === formatted) {
+        return now.today(reference.reference);
+      } else if ("\u0432\u0447\u0435\u0440\u0430" === formatted) {
+        return now.yesterday(reference.reference);
+      } else if ("\u0437\u0430\u0432\u0442\u0440\u0430" === formatted) {
+        return now.tomorrow(reference.reference);
+      } else if ("\u043F\u043E\u0441\u043B\u0435\u0437\u0430\u0432\u0442\u0440\u0430" === formatted) {
+        return now.theDayAfter(reference.reference, 2);
+      } else if ("\u043F\u043E\u0441\u043B\u0435\u043F\u043E\u0441\u043B\u0435\u0437\u0430\u0432\u0442\u0440\u0430" === formatted) {
+        return now.theDayAfter(reference.reference, 3);
+      } else if ("\u043F\u043E\u0437\u0430\u0432\u0447\u0435\u0440\u0430" === formatted) {
+        return now.theDayBefore(reference.reference, 2);
+      } else if ("\u043F\u043E\u0437\u0430\u043F\u043E\u0437\u0430\u0432\u0447\u0435\u0440\u0430" === formatted) {
+        return now.theDayBefore(reference.reference, 3);
       } else {
-        if ("domani" !== str2) {
-          if ("dmn" !== str2) {
-            if ("stasera" !== str2) {
-              if ("questa sera" !== str2) {
-                if (str2.match(/ieri\s*sera/)) {
-                  let tmp = refDate;
-                  if (refDate.getHours() > 6) {
-                    const _Date = Date;
-                    const self = this;
-                    self2 = this;
-                    const date = new Date(refDate.getTime());
-                    date.setDate(date.getDate() - 1);
-                    tmp = date;
-                  }
-                  assignSimilarDate.assignSimilarDate(parsingComponents, tmp);
-                  parsingComponents.imply("hour", 0);
-                }
-                return parsingComponents;
-              }
-            }
-            return now.tonight(refDate.reference);
-          }
-        }
-        return now.tomorrow(refDate.reference);
+        return tmp2;
       }
     }
   }
 ];
 
-export default _createClass(ITCasualDateParser, items);
+export default _createClass(RUCasualDateParser, items);

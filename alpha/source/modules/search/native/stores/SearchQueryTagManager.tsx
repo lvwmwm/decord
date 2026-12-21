@@ -1,9 +1,9 @@
-// Module ID: 12242
-// Function ID: 12243
+// Module ID: 12285
+// Function ID: 12286
 // Name: SearchQueryTagManager
 // Dependencies: [9188, 9187, 2]
 
-// Module 12242 (SearchQueryTagManager)
+// Module 12285 (SearchQueryTagManager)
 import TrackingConstants from "TrackingConstants" /* 9187 */;
 import SearchConstants from "SearchConstants" /* 9188 */;
 import size from "module_2" /* 2 */;

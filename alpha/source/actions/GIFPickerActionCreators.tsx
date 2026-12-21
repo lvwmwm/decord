@@ -1,10 +1,10 @@
-// Module ID: 11476
-// Function ID: 11477
+// Module ID: 11519
+// Function ID: 11520
 // Name: GIFPickerActionCreators
-// Dependencies: [2198, 11475, 1071, 1081, 5687, 11385, 11477, 11478, 1288, 572, 12, 1272, 1383, 9158, 5132, 1235, 11479, 5734, 1114, 1259, 2]
+// Dependencies: [2198, 11518, 1071, 1081, 5687, 11428, 11520, 11521, 1288, 572, 12, 1272, 1383, 9158, 5132, 1235, 11522, 5734, 1114, 1259, 2]
 // Exports: addFavoriteGIF, fetchSuggestions, fetchTrending, fetchTrendingGIFs, fetchTrendingSearchTerms, gifUrlKey, initializeSearch, removeFavoriteGIF, resetSearch, search, trackSearchOpened, trackSearchStart, trackSelectGIF
 
-// Module 11476 (GIFPickerActionCreators)
+// Module 11519 (GIFPickerActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl3 from "intl" /* 1114 */;
 import frecency_user_settings from "frecency_user_settings" /* 1235 */;
@@ -14,11 +14,11 @@ import URLUtilsDefault from "URLUtils" /* 1383 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5687 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5734 */;
 import AttachmentUrlUtilsAll from "AttachmentUrlUtils" /* 9158 */;
-import ExpressionPickerSession from "ExpressionPickerSession" /* 11385 */;
-import GIFPickerUtils from "GIFPickerUtils" /* 11478 */;
-import FavoriteGIFCategoryUtils from "FavoriteGIFCategoryUtils" /* 11479 */;
+import ExpressionPickerSession from "ExpressionPickerSession" /* 11428 */;
+import GIFPickerUtils from "GIFPickerUtils" /* 11521 */;
+import FavoriteGIFCategoryUtils from "FavoriteGIFCategoryUtils" /* 11522 */;
 import LocaleStore_mod from "LocaleStore" /* 2198 */;
-import GIFPickerViewStore from "GIFPickerViewStore" /* 11475 */;
+import GIFPickerViewStore from "GIFPickerViewStore" /* 11518 */;
 import Constants from "Constants" /* 1071 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import module_12 from "module_12" /* 12 */;
@@ -36,7 +36,7 @@ let tmp;
 let tmp3;
 let unpackModuleId;
 const HTTPUtils = tmp(1288);
-const GifProvider = tmp3(11477);
+const GifProvider = tmp3(11520);
 function trackSearchResultViewed(totalResults, type) {
   let _location;
   let obj4;

@@ -1,16 +1,16 @@
-// Module ID: 19697
-// Function ID: 19698
+// Module ID: 19703
+// Function ID: 19704
 // Name: ConjureNativeQueuedBar
-// Dependencies: [32, 19, 17, 1391, 21, 5299, 575, 504, 19484, 1114, 4434, 6933, 5827, 12434, 11026, 14208, 13256, 7008, 2]
+// Dependencies: [32, 19, 17, 1391, 21, 5299, 575, 504, 19490, 1114, 4434, 6933, 5827, 12477, 11069, 14253, 13301, 7008, 2]
 // Exports: default
 
-// Module 19697 (ConjureNativeQueuedBar)
+// Module 19703 (ConjureNativeQueuedBar)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl8 from "intl" /* 1114 */;
 import _modDef4434 from "module_4434" /* 4434 */;
 import Text_Text from "Text/Text" /* 5827 */;
-import conjureQueuedMessage from "conjureQueuedMessage" /* 19484 */;
+import conjureQueuedMessage from "conjureQueuedMessage" /* 19490 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -95,7 +95,7 @@ function ConjureNativeQueuedMultiBar(arg0) {
     let tmp16Result = null;
     if (null != first.in_reply_to) {
       const obj6 = { size: "xxs", color: nativeDefault.colors.ICON_MUTED };
-      const ArrowAngleLeftUpIcon = tmp5(12434).ArrowAngleLeftUpIcon;
+      const ArrowAngleLeftUpIcon = tmp5(12477).ArrowAngleLeftUpIcon;
       tmp16Result = tmp16(ArrowAngleLeftUpIcon, obj6);
     }
     items[2] = tmp16Result;
@@ -110,7 +110,7 @@ function ConjureNativeQueuedMultiBar(arg0) {
     if (num > 0) {
       const obj8 = { style: tmp.attachmentBadge, children: items1 };
       const obj9 = { size: "xxs", color: nativeDefault.colors.ICON_MUTED };
-      const FileIcon = tmp5(11026).FileIcon;
+      const FileIcon = tmp5(11069).FileIcon;
       items1 = [closure_8(FileIcon, obj9), ];
       const obj10 = { variant: "body-xs/medium", color: "text-muted", children: num };
       items1[1] = closure_8(Text_Text.Text, obj10);
@@ -119,7 +119,7 @@ function ConjureNativeQueuedMultiBar(arg0) {
     items[4] = tmp18Result;
     items2 = [closure_9(closure_6, obj4), ];
     const obj11 = { size: "xxs", color: nativeDefault.colors.ICON_MUTED };
-    const ChevronSmallUpIcon = tmp5(14208).ChevronSmallUpIcon;
+    const ChevronSmallUpIcon = tmp5(14253).ChevronSmallUpIcon;
     items2[1] = closure_8(ChevronSmallUpIcon, obj11);
     return closure_8(closure_6, obj2);
   } else {
@@ -144,7 +144,7 @@ function ConjureNativeQueuedMultiBar(arg0) {
     items3[2] = closure_8(Text_Text.Text, obj16);
     items4 = [closure_9(closure_6, obj14), ];
     const obj17 = { size: "xxs", color: nativeDefault.colors.ICON_MUTED };
-    const ChevronSmallDownIcon = tmp5(13256).ChevronSmallDownIcon;
+    const ChevronSmallDownIcon = tmp5(13301).ChevronSmallDownIcon;
     items4[1] = closure_8(ChevronSmallDownIcon, obj17);
     items5 = [closure_9(PressableOpacity, obj13), ];
     const obj18 = {
@@ -276,7 +276,7 @@ function ConjureNativeQueuedRow(steerable) {
     }
     const obj6 = { style: metaIconExpanded, children: metroImportAll(ArrowAngleLeftUpIcon, obj7) };
     obj7 = { size: "xxs", color: nativeDefault.colors.ICON_MUTED };
-    ArrowAngleLeftUpIcon = tmp11(12434).ArrowAngleLeftUpIcon;
+    ArrowAngleLeftUpIcon = tmp11(12477).ArrowAngleLeftUpIcon;
     tmp24Result = tmp24(tmp17, obj6);
   }
   items3[1] = tmp24Result;
@@ -302,7 +302,7 @@ function ConjureNativeQueuedRow(steerable) {
   if (num > 0) {
     const obj13 = { style: tmp.attachmentBadge, children: items5 };
     const obj14 = { size: "xxs", color: nativeDefault.colors.ICON_MUTED };
-    const FileIcon = tmp11(11026).FileIcon;
+    const FileIcon = tmp11(11069).FileIcon;
     items5 = [tmp28(FileIcon, obj14), ];
     const obj15 = { variant: "body-xs/medium", color: "text-muted", children: num };
     items5[1] = tmp28(Text_Text.Text, obj15);

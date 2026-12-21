@@ -1,9 +1,9 @@
-// Module ID: 14254
-// Function ID: 14255
+// Module ID: 14299
+// Function ID: 14300
 // Name: BadgeUnit
 // Dependencies: [2]
 
-// Module 14254 (BadgeUnit)
+// Module 14299 (BadgeUnit)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/BadgeUnit.tsx");

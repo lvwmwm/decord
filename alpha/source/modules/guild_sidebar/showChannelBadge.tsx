@@ -1,10 +1,10 @@
-// Module ID: 18840
-// Function ID: 18841
+// Module ID: 18845
+// Function ID: 18846
 // Name: showChannelBadge
 // Dependencies: [2]
 // Exports: default
 
-// Module 18840 (showChannelBadge)
+// Module 18845 (showChannelBadge)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_sidebar/showChannelBadge.tsx");

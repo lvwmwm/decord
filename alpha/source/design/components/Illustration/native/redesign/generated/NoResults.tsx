@@ -1,10 +1,10 @@
-// Module ID: 11832
-// Function ID: 11833
+// Module ID: 11875
+// Function ID: 11876
 // Name: NoResults
-// Dependencies: [19, 21, 9321, 11833, 11834, 11835, 5306, 6023, 2]
+// Dependencies: [19, 21, 9321, 11876, 11877, 11878, 5306, 6023, 2]
 // Exports: NoResults, getNoResultsSource, useNoResultsSource
 
-// Module 11832 (NoResults)
+// Module 11875 (NoResults)
 import Fragment from "Fragment" /* 21 */;
 import shared from "shared" /* 5306 */;
 import FastImageDefault from "FastImage" /* 6023 */;

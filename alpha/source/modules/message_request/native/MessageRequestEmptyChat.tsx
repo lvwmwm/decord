@@ -1,10 +1,10 @@
-// Module ID: 13912
-// Function ID: 13913
+// Module ID: 13957
+// Function ID: 13958
 // Name: MessageRequestEmptyChat
 // Dependencies: [19, 17, 1082, 21, 5299, 1382, 5827, 1114, 2]
 // Exports: default
 
-// Module 13912 (MessageRequestEmptyChat)
+// Module 13957 (MessageRequestEmptyChat)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1082 */;

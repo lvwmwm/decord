@@ -1,8 +1,8 @@
-// Module ID: 19344
-// Function ID: 19345
+// Module ID: 19349
+// Function ID: 19350
 // Dependencies: [2]
 
-// Module 19344
+// Module 19349
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/guild_onboarding_home/server_guide_empty-3x.png.js");

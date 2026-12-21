@@ -1,9 +1,9 @@
-// Module ID: 11197
-// Function ID: 11198
+// Module ID: 11240
+// Function ID: 11241
 // Name: ChannelVoiceChat
-// Dependencies: [19, 17, 10002, 21, 5299, 575, 9127, 1636, 11198, 12, 10006, 6116, 10701, 11199, 10017, 5306, 11942, 6933, 1114, 1189, 12313, 14099, 2]
+// Dependencies: [19, 17, 10002, 21, 5299, 575, 9127, 1636, 11241, 12, 10006, 6116, 10701, 11242, 10017, 5306, 11985, 6933, 1114, 1189, 12356, 14144, 2]
 
-// Module 11197 (ChannelVoiceChat)
+// Module 11240 (ChannelVoiceChat)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import MessageManagerDefault from "MessageManager" /* 9127 */;
@@ -63,7 +63,7 @@ const memoResult = react.memo(function ChannelVoice(channel) {
   const tmp6 = guild_id(1636)();
   const top = tmp6.top;
   ({ left, right } = tmp6);
-  let obj2 = id(11198);
+  let obj2 = id(11241);
   const voiceChatNavigationContext = obj2.useVoiceChatNavigationContext();
   let openVoice;
   if (voiceChatNavigationContext != null) {
@@ -91,7 +91,7 @@ const memoResult = react.memo(function ChannelVoice(channel) {
   items2 = [closure_6(guild_id(10701), { absolute: true, tall: true }), ];
   let tmp16Result = null;
   const obj5 = { guildId: guild_id, channelId: id, children: items3 };
-  const ChannelContainer = tmp7(11199).ChannelContainer;
+  const ChannelContainer = tmp7(11242).ChannelContainer;
   if (!flag) {
     const tmp19 = !tmp2;
     const obj6 = { hidden: tmp19, animated: true, barStyle: str2 };
@@ -120,7 +120,7 @@ const memoResult = react.memo(function ChannelVoice(channel) {
   }
   items5[1] = { display: str4 };
   items3[2] = closure_6(View, { style: items5 });
-  items3[3] = closure_6(guild_id(11942), { guildId: guild_id, channelId: id, chatInputRef: ref, screenIndex: "voice-panel" });
+  items3[3] = closure_6(guild_id(11985), { guildId: guild_id, channelId: id, chatInputRef: ref, screenIndex: "voice-panel" });
   const items6 = [tmp.chatHeader, ];
   const obj8 = { top, display: str5 };
   str5 = undefined;
@@ -132,10 +132,10 @@ const memoResult = react.memo(function ChannelVoice(channel) {
   const obj10 = { accessibilityRole: "button", onPress: openVoice, accessibilityLabel: intl.string(id(1114).t["13/7kX"]), style: tmp.chatHeaderBackIconContainer, children: closure_6(Icon, obj11) };
   const PressableOpacity = tmp7(6933).PressableOpacity;
   intl = tmp7(1114).intl;
-  obj11 = { source: guild_id(12313), size: id(1189).Icon.Sizes.MEDIUM };
+  obj11 = { source: guild_id(12356), size: id(1189).Icon.Sizes.MEDIUM };
   Icon = tmp7(1189).Icon;
   items7 = [closure_6(PressableOpacity, obj10), ];
-  const obj12 = { style: tmp.chatHeaderTitleContainer, children: closure_6(id(14099).ChannelTitle, { guildId: guild_id, channelId: id }) };
+  const obj12 = { style: tmp.chatHeaderTitleContainer, children: closure_6(id(14144).ChannelTitle, { guildId: guild_id, channelId: id }) };
   items7[1] = closure_6(View, obj12);
   items3[4] = closure_7(View, obj9);
   items2[1] = closure_7(ChannelContainer, obj5);

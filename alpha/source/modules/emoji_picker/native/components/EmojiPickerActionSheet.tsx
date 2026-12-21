@@ -1,10 +1,10 @@
-// Module ID: 11817
-// Function ID: 11818
+// Module ID: 11860
+// Function ID: 11861
 // Name: EmojiPickerActionSheet
-// Dependencies: [32, 19, 17, 1391, 11394, 1071, 1394, 21, 5299, 575, 8530, 1661, 11390, 7420, 1636, 1382, 7734, 7761, 11392, 5736, 11816, 11818, 5827, 1114, 7488, 11820, 2182, 11805, 2127, 5738, 5739, 11379, 7720, 5900, 11393, 11434, 11453, 2]
+// Dependencies: [32, 19, 17, 1391, 11437, 1071, 1394, 21, 5299, 575, 8530, 1661, 11433, 7420, 1636, 1382, 7734, 7761, 11435, 5736, 11859, 11861, 5827, 1114, 7488, 11863, 2182, 11848, 2127, 5738, 5739, 11422, 7720, 5900, 11436, 11477, 11496, 2]
 // Exports: default
 
-// Module 11817 (EmojiPickerActionSheet)
+// Module 11860 (EmojiPickerActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -13,10 +13,10 @@ import EmojiConstants from "EmojiConstants" /* 1394 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import SearchBar2 from "SearchBar" /* 7488 */;
-import EmojiPickerUtils from "EmojiPickerUtils" /* 11390 */;
-import EmojiPickerListConstants from "EmojiPickerListConstants" /* 11394 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11816 */;
-import BurstReactionToggleDefault from "BurstReactionToggle" /* 11820 */;
+import EmojiPickerUtils from "EmojiPickerUtils" /* 11433 */;
+import EmojiPickerListConstants from "EmojiPickerListConstants" /* 11437 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11859 */;
+import BurstReactionToggleDefault from "BurstReactionToggle" /* 11863 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import UserStore from "UserStore" /* 1391 */;
@@ -33,7 +33,7 @@ let obj6;
 let obj7;
 let tmp5;
 let unpackModuleId;
-const DoubleTapReminderToast = tmp5(11818);
+const DoubleTapReminderToast = tmp5(11861);
 let react = react_mod;
 const View = react_native.View;
 const EmojiPickerSource = EmojiPickerListConstants.EmojiPickerSource;

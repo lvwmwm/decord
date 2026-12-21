@@ -1,10 +1,10 @@
-// Module ID: 17851
-// Function ID: 17852
+// Module ID: 17856
+// Function ID: 17857
 // Name: DisplayNameStylesEditPreview
-// Dependencies: [19, 17, 5300, 8789, 21, 5299, 575, 8795, 2117, 504, 8798, 8955, 1114, 3426, 10549, 17852, 15067, 10016, 8788, 5124, 1189, 8965, 10550, 10551, 5827, 2]
+// Dependencies: [19, 17, 5300, 8789, 21, 5299, 575, 8795, 2117, 504, 8798, 8955, 1114, 3426, 10549, 17857, 15112, 10016, 8788, 5124, 1189, 8965, 10550, 10551, 5827, 2]
 // Exports: default
 
-// Module 17851 (DisplayNameStylesEditPreview)
+// Module 17856 (DisplayNameStylesEditPreview)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -17,7 +17,7 @@ import profile_customization_ProfileCustomizationUtils from "profile_customizati
 import useAvatarDecoration from "useAvatarDecoration" /* 10016 */;
 import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10550 */;
 import types from "types" /* 10551 */;
-import useMaxDisplayNameLineHeight from "useMaxDisplayNameLineHeight" /* 15067 */;
+import useMaxDisplayNameLineHeight from "useMaxDisplayNameLineHeight" /* 15112 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5300 */;
 import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8789 */;

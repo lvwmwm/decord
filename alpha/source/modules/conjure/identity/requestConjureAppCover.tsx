@@ -1,10 +1,10 @@
-// Module ID: 19429
-// Function ID: 19430
+// Module ID: 19435
+// Function ID: 19436
 // Name: requestConjureAppCover
 // Dependencies: [7936, 1114, 4434, 2]
 // Exports: default
 
-// Module 19429 (requestConjureAppCover)
+// Module 19435 (requestConjureAppCover)
 import intl2 from "intl" /* 1114 */;
 import _modDef4434 from "module_4434" /* 4434 */;
 import ConjureConnectionStore from "ConjureConnectionStore" /* 7936 */;

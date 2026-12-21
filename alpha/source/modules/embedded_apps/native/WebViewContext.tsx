@@ -1,10 +1,10 @@
-// Module ID: 14595
-// Function ID: 14596
+// Module ID: 14640
+// Function ID: 14641
 // Name: WebViewContext
 // Dependencies: [32, 19, 17, 21, 5299, 2]
 // Exports: WebViewContextProvider
 
-// Module 14595 (WebViewContext)
+// Module 14640 (WebViewContext)
 import react_native from "react-native" /* 17 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

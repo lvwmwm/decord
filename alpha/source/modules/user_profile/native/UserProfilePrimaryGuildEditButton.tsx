@@ -1,10 +1,10 @@
-// Module ID: 16948
-// Function ID: 16949
+// Module ID: 16953
+// Function ID: 16954
 // Name: UserProfilePrimaryGuildEditButton
-// Dependencies: [19, 17, 5163, 8516, 21, 5299, 575, 504, 16949, 14898, 8794, 8793, 5736, 16950, 2127, 1114, 16951, 9459, 5827, 1382, 16952, 6775, 2]
+// Dependencies: [19, 17, 5163, 8516, 21, 5299, 575, 504, 16954, 14943, 8794, 8793, 5736, 16955, 2127, 1114, 16956, 9459, 5827, 1382, 16957, 6775, 2]
 // Exports: default
 
-// Module 16948 (UserProfilePrimaryGuildEditButton)
+// Module 16953 (UserProfilePrimaryGuildEditButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import asyncRequire from "asyncRequire" /* 2127 */;
@@ -141,7 +141,7 @@ export default function UserProfilePrimaryGuildEditButton(tagStyle) {
     function handleOpenSelectPrimaryGuild() {
       const obj = ActionSheetActionCreatorsDefault;
       const obj2 = { availableGuilds: userAvailableGuildsWithTags, selectedGuildId: pendingPrimaryGuildId, onSelectGuild: handleSelectPrimaryGuild, isUserProfileEditingRefresh };
-      obj.openLazy(asyncRequire(16950, dependencyMap.paths), "UserPrimaryGuildListBottomSheet", obj2);
+      obj.openLazy(asyncRequire(16955, dependencyMap.paths), "UserPrimaryGuildListBottomSheet", obj2);
     }
     if (isUserProfileEditingRefresh) {
       let str3;

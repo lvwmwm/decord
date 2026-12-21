@@ -1,9 +1,9 @@
-// Module ID: 16421
-// Function ID: 16422
+// Module ID: 16426
+// Function ID: 16427
 // Name: AppCrashedReasons
 // Dependencies: [2]
 
-// Module 16421 (AppCrashedReasons)
+// Module 16426 (AppCrashedReasons)
 import size from "module_2" /* 2 */;
 
 const obj = { ALL: new Set(["socket_crashed", "unhandled_js_error", "unhandled_native_error"]) };

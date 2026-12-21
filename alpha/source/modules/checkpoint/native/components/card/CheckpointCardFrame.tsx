@@ -1,15 +1,15 @@
-// Module ID: 12955
-// Function ID: 12956
+// Module ID: 13000
+// Function ID: 13001
 // Name: CheckpointCardFrame
-// Dependencies: [19, 17, 21, 5299, 6265, 8176, 12956, 10649, 575, 12957, 2]
+// Dependencies: [19, 17, 21, 5299, 6265, 8176, 13001, 10649, 575, 13002, 2]
 // Exports: default
 
-// Module 12955 (CheckpointCardFrame)
+// Module 13000 (CheckpointCardFrame)
 import nativeDefault from "native" /* 575 */;
 import CheckpointCardColors from "CheckpointCardColors" /* 6265 */;
 import inlineStyles from "inlineStyles" /* 8176 */;
-import _modDef12956 from "module_12956" /* 12956 */;
-import CheckpointCharacterCompositeDefault from "CheckpointCharacterComposite" /* 12957 */;
+import _modDef13001 from "module_13001" /* 13001 */;
+import CheckpointCharacterCompositeDefault from "CheckpointCharacterComposite" /* 13002 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -151,7 +151,7 @@ export default function CheckpointCardFrame(canvasHeight) {
     const _HermesInternal4 = HermesInternal;
     obj9 = { rotation: 180, origin: "" + x + width / 2 + ", " + c10 + c12 / 2, children: metroRequire(Image2, size3) };
     G2 = tmp3(8176).G;
-    size3 = { href: _modDef12956, x, y: c10 - 0.4348 * c12, width, height: 1.4348 * c12, preserveAspectRatio: "none" };
+    size3 = { href: _modDef13001, x, y: c10 - 0.4348 * c12, width, height: 1.4348 * c12, preserveAspectRatio: "none" };
     Image2 = tmp3(8176).Image;
     items8[1] = metroRequire(G, obj8);
     items9 = [metroImportDefault(tmp13Result, size1), ];
@@ -172,7 +172,7 @@ export default function CheckpointCardFrame(canvasHeight) {
     const _HermesInternal7 = HermesInternal;
     obj13 = { rotation: 180, origin: "" + styles.x + styles.width / 2 + ", " + styles.y + styles.height / 2, children: metroRequire(Image3, obj14) };
     G4 = tmp3(8176).G;
-    obj14 = { href: _modDef12956, opacity: 0.5, preserveAspectRatio: "xMidYMid slice" };
+    obj14 = { href: _modDef13001, opacity: 0.5, preserveAspectRatio: "xMidYMid slice" };
     Image3 = tmp3(8176).Image;
     const merged = Object.assign(styles);
     items11[1] = metroRequire(G3, obj12);
@@ -189,7 +189,7 @@ export default function CheckpointCardFrame(canvasHeight) {
     ClipPath = tmp3(8176).ClipPath;
     size7 = { width: canvasWidth, height: num };
     items13 = [metroRequire(Defs, obj15), ];
-    const size8 = { href: _modDef12956, width: canvasWidth, height: num, preserveAspectRatio: "xMidYMid slice", clipPath: "url(#" + id + ")" };
+    const size8 = { href: _modDef13001, width: canvasWidth, height: num, preserveAspectRatio: "xMidYMid slice", clipPath: "url(#" + id + ")" };
     const Image = tmp3(8176).Image;
     const _HermesInternal = HermesInternal;
     items13[1] = metroRequire(Image, size8);

@@ -1,21 +1,21 @@
-// Module ID: 19143
-// Function ID: 19144
+// Module ID: 19148
+// Function ID: 19149
 // Name: TopSoundboardSoundsActionCreators
-// Dependencies: [1391, 5494, 16315, 1071, 5471, 572, 1288, 2]
+// Dependencies: [1391, 5494, 16320, 1071, 5471, 572, 1288, 2]
 // Exports: fetchTopSoundboardSounds, maybeFetchTopSoundboardSoundsByGuild
 
-// Module 19143 (TopSoundboardSoundsActionCreators)
+// Module 19148 (TopSoundboardSoundsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import UserStore from "UserStore" /* 1391 */;
 import SoundboardStore from "SoundboardStore" /* 5494 */;
-import TopSoundboardSoundStore from "TopSoundboardSoundStore" /* 16315 */;
+import TopSoundboardSoundStore from "TopSoundboardSoundStore" /* 16320 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require;
 
-const f119307 = (body) => {
+const f119352 = (body) => {
   let mapped;
   const items = body.body.items;
   const obj = { type: "TOP_SOUNDBOARD_SOUNDS_FETCH_SUCCESS", guildId, topSoundsMetadata: mapped.sort((rank, rank2) => rank.rank - rank2.rank) };
@@ -24,7 +24,7 @@ const f119307 = (body) => {
   mapped = items.map((soundId) => ({ soundId: soundId.sound_id, rank: soundId.sound_rank }));
   return dispatch(obj);
 };
-const f119308 = () => {
+const f119353 = () => {
   const obj = DispatcherDefault;
   const obj2 = { type: "TOP_SOUNDBOARD_SOUNDS_FETCH_FAILURE", guildId };
   return obj.dispatch(obj2);
@@ -55,7 +55,7 @@ export function maybeFetchTopSoundboardSoundsByGuild(id) {
           const get = HTTP.get;
           const obj4 = { url: Endpoints.TOP_SOUNDBOARD_SOUNDS_FOR_GUILD(id), oldFormErrors: true, rejectWithError: true };
           const value = get(obj4);
-          value.then(f119307, f119308);
+          value.then(f119352, f119353);
         }
       }
     }
@@ -73,6 +73,6 @@ export function fetchTopSoundboardSounds(guildId) {
     const get = HTTP.get;
     const obj4 = { url: Endpoints.TOP_SOUNDBOARD_SOUNDS_FOR_GUILD(guildId), oldFormErrors: true, rejectWithError: true };
     const value = get(obj4);
-    value.then(f119307, f119308);
+    value.then(f119352, f119353);
   }
 }

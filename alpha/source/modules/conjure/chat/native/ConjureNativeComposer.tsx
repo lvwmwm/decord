@@ -1,10 +1,10 @@
-// Module ID: 19692
-// Function ID: 19693
+// Module ID: 19698
+// Function ID: 19699
 // Name: ConjureNativeComposer
-// Dependencies: [5, 32, 19, 17, 5300, 7946, 19499, 11751, 21, 575, 5299, 1114, 4434, 5818, 11750, 8171, 19693, 15431, 19694, 1382, 13312, 12762, 19497, 11105, 7475, 11022, 19459, 19695, 10983, 11024, 504, 19656, 11300, 13805, 10723, 11301, 12755, 11892, 5736, 11150, 13525, 19477, 17406, 12093, 13532, 10131, 10153, 13539, 5332, 12201, 5499, 19445, 19696, 5827, 19697, 7047, 2]
+// Dependencies: [5, 32, 19, 17, 5300, 7946, 19505, 11794, 21, 575, 5299, 1114, 4434, 5818, 11793, 8171, 19699, 15436, 19700, 1382, 13357, 12807, 19503, 11148, 7475, 11065, 19465, 19701, 11026, 11067, 504, 19662, 11343, 13850, 10723, 11344, 12800, 11935, 5736, 11193, 13570, 19483, 17411, 12136, 13577, 10131, 10153, 13584, 5332, 12244, 5499, 19451, 19702, 5827, 19703, 7047, 2]
 // Exports: default
 
-// Module 19692 (ConjureNativeComposer)
+// Module 19698 (ConjureNativeComposer)
 import nativeDefault from "native" /* 575 */;
 import intl8 from "intl" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
@@ -14,34 +14,34 @@ import useToken from "useToken" /* 5818 */;
 import Text_Text from "Text/Text" /* 5827 */;
 import PlusLargeIcon from "PlusLargeIcon" /* 10153 */;
 import MusicIcon from "MusicIcon" /* 10723 */;
-import conjureStoredAttachments2 from "conjureStoredAttachments" /* 11022 */;
-import conjureComposerPrefill2 from "conjureComposerPrefill" /* 11105 */;
-import ConjureModelSettingsSheet from "ConjureModelSettingsSheet" /* 11150 */;
-import ImageCarousel from "ImageCarousel" /* 11750 */;
-import ImageCarouselConstants from "ImageCarouselConstants" /* 11751 */;
-import ChatArrowRightIcon from "ChatArrowRightIcon" /* 11892 */;
-import ArrowLargeUpIcon from "ArrowLargeUpIcon" /* 12093 */;
-import FileUpIcon from "FileUpIcon" /* 12755 */;
-import ChatInputParser from "ChatInputParser" /* 12762 */;
-import ChatInputNativeCommandsDefault from "ChatInputNativeCommands" /* 13312 */;
-import ChatInputActionButtonDefault from "ChatInputActionButton" /* 13525 */;
-import ChatInputActionButtonTransitionItemDefault from "ChatInputActionButtonTransitionItem" /* 13532 */;
-import ImagesIcon from "ImagesIcon" /* 13805 */;
-import FiltersHorizontalIcon from "FiltersHorizontalIcon" /* 17406 */;
-import ConjureDesignFeedback from "ConjureDesignFeedback" /* 19445 */;
-import conjureMentions from "conjureMentions" /* 19459 */;
-import StopIcon from "StopIcon" /* 19477 */;
-import conjureAttachmentDrafts from "conjureAttachmentDrafts" /* 19497 */;
-import conjurePickedFiles from "conjurePickedFiles" /* 19656 */;
-import conjureComposerPills from "conjureComposerPills" /* 19693 */;
-import ConjureChatActionCreators from "ConjureChatActionCreators" /* 19694 */;
+import conjureStoredAttachments2 from "conjureStoredAttachments" /* 11065 */;
+import conjureComposerPrefill2 from "conjureComposerPrefill" /* 11148 */;
+import ConjureModelSettingsSheet from "ConjureModelSettingsSheet" /* 11193 */;
+import ImageCarousel from "ImageCarousel" /* 11793 */;
+import ImageCarouselConstants from "ImageCarouselConstants" /* 11794 */;
+import ChatArrowRightIcon from "ChatArrowRightIcon" /* 11935 */;
+import ArrowLargeUpIcon from "ArrowLargeUpIcon" /* 12136 */;
+import FileUpIcon from "FileUpIcon" /* 12800 */;
+import ChatInputParser from "ChatInputParser" /* 12807 */;
+import ChatInputNativeCommandsDefault from "ChatInputNativeCommands" /* 13357 */;
+import ChatInputActionButtonDefault from "ChatInputActionButton" /* 13570 */;
+import ChatInputActionButtonTransitionItemDefault from "ChatInputActionButtonTransitionItem" /* 13577 */;
+import ImagesIcon from "ImagesIcon" /* 13850 */;
+import FiltersHorizontalIcon from "FiltersHorizontalIcon" /* 17411 */;
+import ConjureDesignFeedback from "ConjureDesignFeedback" /* 19451 */;
+import conjureMentions from "conjureMentions" /* 19465 */;
+import StopIcon from "StopIcon" /* 19483 */;
+import conjureAttachmentDrafts from "conjureAttachmentDrafts" /* 19503 */;
+import conjurePickedFiles from "conjurePickedFiles" /* 19662 */;
+import conjureComposerPills from "conjureComposerPills" /* 19699 */;
+import ConjureChatActionCreators from "ConjureChatActionCreators" /* 19700 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5300 */;
 import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7946 */;
-import ConjureComposerDraftStore from "ConjureComposerDraftStore" /* 19499 */;
+import ConjureComposerDraftStore from "ConjureComposerDraftStore" /* 19505 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;

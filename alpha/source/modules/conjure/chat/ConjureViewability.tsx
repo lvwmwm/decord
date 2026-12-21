@@ -1,9 +1,9 @@
-// Module ID: 19506
-// Function ID: 19507
+// Module ID: 19512
+// Function ID: 19513
 // Name: ConjureViewability
 // Dependencies: [2]
 
-// Module 19506 (ConjureViewability)
+// Module 19512 (ConjureViewability)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/chat/ConjureViewability.tsx");

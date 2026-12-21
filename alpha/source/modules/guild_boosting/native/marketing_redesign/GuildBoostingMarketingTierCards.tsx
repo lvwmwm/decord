@@ -1,10 +1,10 @@
-// Module ID: 15461
-// Function ID: 15462
+// Module ID: 15466
+// Function ID: 15467
 // Name: GuildBoostingMarketingTierCards
-// Dependencies: [32, 19, 17, 1071, 1393, 21, 9605, 1114, 11243, 13804, 6893, 6889, 11493, 15462, 10220, 6032, 15464, 1661, 5854, 5299, 575, 15456, 6170, 5853, 5827, 6116, 5306, 6933, 8587, 15465, 15467, 5296, 1189, 15469, 15470, 13839, 2]
+// Dependencies: [32, 19, 17, 1071, 1393, 21, 9605, 1114, 11286, 13849, 6893, 6889, 11536, 15467, 10220, 6032, 15469, 1661, 5854, 5299, 575, 15461, 6170, 5853, 5827, 6116, 5306, 6933, 8587, 15470, 15472, 5296, 1189, 15474, 15475, 13884, 2]
 // Exports: default
 
-// Module 15461 (GuildBoostingMarketingTierCards)
+// Module 15466 (GuildBoostingMarketingTierCards)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
@@ -21,14 +21,14 @@ import VoiceNormalIcon from "VoiceNormalIcon" /* 6893 */;
 import GuildBoostingUtils from "GuildBoostingUtils" /* 8587 */;
 import ReactionIcon from "ReactionIcon" /* 9605 */;
 import UploadIcon from "UploadIcon" /* 10220 */;
-import StickerIcon from "StickerIcon" /* 11243 */;
-import GifIcon from "GifIcon" /* 11493 */;
-import ScreenArrowIcon from "ScreenArrowIcon" /* 13804 */;
-import GuildBoostingMarketingProgressBar from "GuildBoostingMarketingProgressBar" /* 15456 */;
-import ServerGridIcon from "ServerGridIcon" /* 15462 */;
-import ServerBoostStreamQualityMarketingExperiment from "ServerBoostStreamQualityMarketingExperiment" /* 15464 */;
-import AssetRegistryDefault from "AssetRegistry" /* 15469 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 15470 */;
+import StickerIcon from "StickerIcon" /* 11286 */;
+import GifIcon from "GifIcon" /* 11536 */;
+import ScreenArrowIcon from "ScreenArrowIcon" /* 13849 */;
+import GuildBoostingMarketingProgressBar from "GuildBoostingMarketingProgressBar" /* 15461 */;
+import ServerGridIcon from "ServerGridIcon" /* 15467 */;
+import ServerBoostStreamQualityMarketingExperiment from "ServerBoostStreamQualityMarketingExperiment" /* 15469 */;
+import AssetRegistryDefault from "AssetRegistry" /* 15474 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 15475 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
@@ -313,9 +313,9 @@ function GuildBoostingMarketingTierCard(ref) {
   items5 = [React4(Text_Text.Text, { color: "text-overlay-light", variant: "body-md/semibold", children: stringResult }), ];
   const tmp15 = LinearGradient;
   if (isExpanded) {
-    ChevronLargeDownIcon = tmp8(15465).ChevronLargeUpIcon;
+    ChevronLargeDownIcon = tmp8(15470).ChevronLargeUpIcon;
   } else {
-    ChevronLargeDownIcon = tmp8(15467).ChevronLargeDownIcon;
+    ChevronLargeDownIcon = tmp8(15472).ChevronLargeDownIcon;
   }
   const obj13 = { color: nativeDefault.colors.WHITE, style: tmp2.cardFooterIcon };
   items5[1] = React4(ChevronLargeDownIcon, obj13);
@@ -678,7 +678,7 @@ export default function GuildBoostingMarketingTierCards(guild) {
   let arr2;
   let isExpanded;
   let num;
-  const f111327 = (tier) => tier.tier === closure_0;
+  const f111372 = (tier) => tier.tier === closure_0;
   function handleCardPress() {
     if (onExpandedChange != null) {
       tmp();
@@ -701,7 +701,7 @@ export default function GuildBoostingMarketingTierCards(guild) {
         const _Math = Math;
         const scrollToIndex = current.scrollToIndex;
         premiumTier = Math.min(TIER_3.TIER_3, premiumTier.premiumTier + 1);
-        const findIndexResult = items1.findIndex(f111327);
+        const findIndexResult = items1.findIndex(f111372);
         let num3 = 0;
         if (-1 !== findIndexResult) {
           num3 = findIndexResult;
@@ -730,7 +730,7 @@ export default function GuildBoostingMarketingTierCards(guild) {
   };
   const MarketingCardsScroller = guild(onExpandedChange[35]).MarketingCardsScroller;
   let closure_0 = Math.min(BoostedGuildTiers.TIER_3, guild.premiumTier + 1);
-  let findIndexResult = items1.findIndex(f111327);
+  let findIndexResult = items1.findIndex(f111372);
   num = 0;
   arr2 = items1;
   const tmp5 = closure_9;

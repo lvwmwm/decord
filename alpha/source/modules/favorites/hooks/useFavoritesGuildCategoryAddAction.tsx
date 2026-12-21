@@ -1,13 +1,13 @@
-// Module ID: 14117
-// Function ID: 14118
+// Module ID: 14162
+// Function ID: 14163
 // Name: useFavoritesGuildCategoryAddAction
-// Dependencies: [19, 1071, 14118, 5502, 1114, 4012, 2]
+// Dependencies: [19, 1071, 14163, 5502, 1114, 4012, 2]
 // Exports: default
 
-// Module 14117 (useFavoritesGuildCategoryAddAction)
+// Module 14162 (useFavoritesGuildCategoryAddAction)
 import Constants from "Constants" /* 1071 */;
 import _modDef4012 from "module_4012" /* 4012 */;
-import openFavoritesGuildAddChannelModalDefault from "openFavoritesGuildAddChannelModal" /* 14118 */;
+import openFavoritesGuildAddChannelModalDefault from "openFavoritesGuildAddChannelModal" /* 14163 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

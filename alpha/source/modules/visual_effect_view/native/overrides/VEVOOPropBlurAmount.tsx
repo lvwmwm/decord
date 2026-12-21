@@ -1,9 +1,9 @@
-// Module ID: 18540
-// Function ID: 18541
+// Module ID: 18545
+// Function ID: 18546
 // Name: VEVOOPropBlurAmount
-// Dependencies: [32, 19, 5814, 21, 5299, 8320, 7780, 18541, 2]
+// Dependencies: [32, 19, 5814, 21, 5299, 8320, 7780, 18546, 2]
 
-// Module 18540 (VEVOOPropBlurAmount)
+// Module 18545 (VEVOOPropBlurAmount)
 import Fragment from "Fragment" /* 21 */;
 import _mod8320 from "module_8320" /* 8320 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

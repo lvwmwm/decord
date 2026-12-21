@@ -1,13 +1,13 @@
-// Module ID: 19404
-// Function ID: 19405
+// Module ID: 19409
+// Function ID: 19410
 // Name: conjureArchiveRequests
-// Dependencies: [5, 11008, 11160, 1114, 4434, 2]
+// Dependencies: [5, 11051, 11203, 1114, 4434, 2]
 // Exports: describeImportFailure, exportProjectArchive, importProjectArchive
 
-// Module 19404 (conjureArchiveRequests)
+// Module 19409 (conjureArchiveRequests)
 import intl4 from "intl" /* 1114 */;
 import _modDef4434 from "module_4434" /* 4434 */;
-import conjureWorkerFetch from "conjureWorkerFetch" /* 11008 */;
+import conjureWorkerFetch from "conjureWorkerFetch" /* 11051 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
-// Module ID: 13497
-// Function ID: 13498
+// Module ID: 13542
+// Function ID: 13543
 // Name: PollCreation
-// Dependencies: [19, 17, 8531, 21, 5299, 575, 1382, 5753, 1114, 7037, 1189, 13498, 5827, 13499, 5736, 13500, 2127, 6924, 5893, 5834, 1267, 7420, 13496, 6018, 11761, 5308, 13501, 13506, 6958, 8527, 5749, 13507, 7993, 7009, 10146, 10122, 10124, 13508, 8320, 13510, 6923, 2]
+// Dependencies: [19, 17, 8531, 21, 5299, 575, 1382, 5753, 1114, 7037, 1189, 13543, 5827, 13544, 5736, 13545, 2127, 6924, 5893, 5834, 1267, 7420, 13541, 6018, 11804, 5308, 13546, 13551, 6958, 8527, 5749, 13552, 7993, 7009, 10146, 10122, 10124, 13553, 8320, 13555, 6923, 2]
 // Exports: default
 
-// Module 13497 (PollCreation)
+// Module 13542 (PollCreation)
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -19,10 +19,10 @@ import ToastActionCreatorsDefault from "ToastActionCreators" /* 6018 */;
 import TextInput_TextInput from "TextInput/TextInput" /* 7037 */;
 import PollsUtils from "PollsUtils" /* 8527 */;
 import ScheduledMessagesUtils from "ScheduledMessagesUtils" /* 10122 */;
-import PollsIcon from "PollsIcon" /* 11761 */;
-import PollCreationModalActionCreators from "PollCreationModalActionCreators" /* 13496 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13498 */;
-import PollAnswerInputDefault from "PollAnswerInput" /* 13510 */;
+import PollsIcon from "PollsIcon" /* 11804 */;
+import PollCreationModalActionCreators from "PollCreationModalActionCreators" /* 13541 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13543 */;
+import PollAnswerInputDefault from "PollAnswerInput" /* 13555 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import PollsConstants from "PollsConstants" /* 8531 */;
@@ -126,7 +126,7 @@ function PollDurationSelectionRow(selectedDuration) {
   let intl3;
   selectedDuration = selectedDuration.selectedDuration;
   const onChange = selectedDuration.onChange;
-  const tmp = onChange(13499)()[selectedDuration];
+  const tmp = onChange(13544)()[selectedDuration];
   let obj = {
     label: intl.string(selectedDuration(1114).t.bGHzxb),
     accessibilityLabel: "" + intl2.string(selectedDuration(1114).t.bGHzxb) + " " + tmp,
@@ -136,7 +136,7 @@ function PollDurationSelectionRow(selectedDuration) {
       obj.dismissKeyboard();
       const obj2 = ActionSheetActionCreatorsDefault;
       const obj3 = { selectedDuration, onChange };
-      obj2.openLazy(asyncRequire(13500, dependencyMap.paths), metroImportAll, obj3);
+      obj2.openLazy(asyncRequire(13545, dependencyMap.paths), metroImportAll, obj3);
     },
     trailing: closure_9(selectedDuration(5827).Text, { variant: "body-md/normal", color: "text-muted", children: tmp }),
     arrow: true
@@ -277,7 +277,7 @@ export default function PollCreation(channel) {
     const obj = { number: indexToRemove + 1 };
     announce(intl.formatToPlainString(channel(closure_2[8]).t.BByGU4, obj));
   }, []);
-  const tmp10 = onCancel(13501)(channel, callback, callback1);
+  const tmp10 = onCancel(13546)(channel, callback, callback1);
   answers = tmp10.answers;
   ({ question: c4, allowMultiSelect } = tmp10);
   ({ setAllowMultiSelect: c6, canAddMoreAnswers, canRemoveMoreAnswers: c7, handleAnswerTextChange: c8, handleEmojiSelect: c9, handleAddAnswer } = tmp10);
@@ -286,7 +286,7 @@ export default function PollCreation(channel) {
   ({ createPollError, submitting, shouldFocusOnInvalidField } = tmp10);
   const setShouldFocusOnInvalidField = tmp10.setShouldFocusOnInvalidField;
   ({ handleQuestionChange, handleSubmitPoll, duration, setDuration } = tmp10);
-  let obj2 = channel(13506);
+  let obj2 = channel(13551);
   let closure_18 = obj2.useTrackPollCreationEvents(answers, allowMultiSelect).trackPollCreationCancelled;
   const obj3 = channel(6958);
   obj3.useNavigatorBackPressHandler(() => {
@@ -312,7 +312,7 @@ export default function PollCreation(channel) {
       handleAddAnswer();
     }
   };
-  const obj5 = onCancel(13507)(obj4);
+  const obj5 = onCancel(13552)(obj4);
   const items1 = [fieldErrors, obj5, setShouldFocusOnInvalidField, shouldFocusOnInvalidField];
   const effect1 = answers.useEffect(() => {
     const keys = Object.keys(fieldErrors);
@@ -398,7 +398,7 @@ export default function PollCreation(channel) {
   const tmp18 = c6;
   if (tmp13Result) {
     let anyErrorMessage;
-    let tmpResult = tmp(13508);
+    let tmpResult = tmp(13553);
     if (createPollError != null) {
       anyErrorMessage = createPollError.getAnyErrorMessage();
     }

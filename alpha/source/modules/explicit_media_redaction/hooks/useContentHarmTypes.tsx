@@ -1,10 +1,10 @@
-// Module ID: 11279
-// Function ID: 11280
+// Module ID: 11322
+// Function ID: 11323
 // Name: useContentHarmTypes
 // Dependencies: [19, 1234, 5151, 5241, 1391, 8739, 504, 8411, 8742, 2]
 // Exports: useEnabledHarmTypesBitmaskForMessage
 
-// Module 11279 (useContentHarmTypes)
+// Module 11322 (useContentHarmTypes)
 import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8739 */;
 import react from "react" /* 19 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;

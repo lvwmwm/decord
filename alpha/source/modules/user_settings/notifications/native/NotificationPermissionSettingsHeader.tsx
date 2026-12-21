@@ -1,16 +1,16 @@
-// Module ID: 17984
-// Function ID: 17985
+// Module ID: 17989
+// Function ID: 17990
 // Name: NotificationPermissionSettingsHeader
-// Dependencies: [19, 17, 1071, 13669, 21, 5299, 575, 13670, 1259, 6926, 11190, 5827, 1114, 5841, 2]
+// Dependencies: [19, 17, 1071, 13714, 21, 5299, 575, 13715, 1259, 6926, 11233, 5827, 1114, 5841, 2]
 // Exports: default
 
-// Module 17984 (NotificationPermissionSettingsHeader)
+// Module 17989 (NotificationPermissionSettingsHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
-import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13669 */;
+import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13714 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
@@ -56,7 +56,7 @@ export default function NotificationPermissionSettingsHeader() {
   let obj4;
   let obj6;
   let tmp = closure_13();
-  let obj = canSeePushNotificationNudge(13670);
+  let obj = canSeePushNotificationNudge(13715);
   canSeePushNotificationNudge = obj.useCanSeePushNotificationNudge();
   const items = [canSeePushNotificationNudge];
   const effect = react.useEffect(() => {
@@ -75,7 +75,7 @@ export default function NotificationPermissionSettingsHeader() {
     const obj5 = { style: tmp.iconCircle, children: closure_11(BellSlashIcon, obj6) };
     Card = tmp2(6926).Card;
     obj6 = { size: "md", color: nativeDefault.colors.ICON_STRONG };
-    BellSlashIcon = tmp2(11190).BellSlashIcon;
+    BellSlashIcon = tmp2(11233).BellSlashIcon;
     items1 = [closure_11(View, obj5), , , ];
     const obj7 = { variant: "heading-lg/semibold", color: "text-default", children: intl.string(canSeePushNotificationNudge(1114).t.MUwOvc) };
     const Text = tmp2(5827).Text;

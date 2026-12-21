@@ -1,15 +1,15 @@
-// Module ID: 14224
-// Function ID: 14225
+// Module ID: 14269
+// Function ID: 14270
 // Name: BadgeDirectoryScreen
-// Dependencies: [19, 1391, 21, 5299, 7010, 575, 504, 1114, 6952, 14223, 14225, 7436, 12464, 2]
+// Dependencies: [19, 1391, 21, 5299, 7010, 575, 504, 1114, 6952, 14268, 14270, 7436, 12507, 2]
 // Exports: default
 
-// Module 14224 (BadgeDirectoryScreen)
+// Module 14269 (BadgeDirectoryScreen)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import NavigatorHeader from "NavigatorHeader" /* 6952 */;
 import NavigatorConstants from "NavigatorConstants" /* 7010 */;
-import openBadgeDirectoryScreen from "openBadgeDirectoryScreen" /* 14223 */;
+import openBadgeDirectoryScreen from "openBadgeDirectoryScreen" /* 14268 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1391 */;
 import createStyles_mod from "createStyles" /* 5299 */;
@@ -89,14 +89,14 @@ export default function BadgeDirectoryScreen(targetUserId) {
         obj3 = NavigatorHeader;
         return obj;
       }, items2);
-      const tmp2Result = targetUserId(14223);
+      const tmp2Result = targetUserId(14268);
       if (tmp2Result.isBadgeDirectoryIOSPageSheet()) {
         const obj4 = { screens: memo, initialRouteName, headerStatusBarHeight: 0, headerStyle: null, viewStyle: null };
         ({ sheetHeader: obj6.headerStyle, view: obj6.viewStyle } = tmp);
         tmp9Result = tmp9(tmp2(7436).Navigator, obj4);
       } else {
         const obj5 = { screens: memo, initialRouteName, viewStyle: tmp.view };
-        tmp9Result = tmp9(tmp2(12464).Modal, obj5);
+        tmp9Result = tmp9(tmp2(12507).Modal, obj5);
       }
       return tmp9Result;
     }

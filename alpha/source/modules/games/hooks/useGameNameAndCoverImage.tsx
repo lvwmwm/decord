@@ -1,10 +1,10 @@
-// Module ID: 15242
-// Function ID: 15243
+// Module ID: 15287
+// Function ID: 15288
 // Name: useGameNameAndCoverImage
 // Dependencies: [9456, 1114, 2]
 // Exports: default
 
-// Module 15242 (useGameNameAndCoverImage)
+// Module 15287 (useGameNameAndCoverImage)
 import useGame from "useGame" /* 9456 */;
 import size from "module_2" /* 2 */;
 

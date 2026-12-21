@@ -1,9 +1,9 @@
-// Module ID: 20369
-// Function ID: 20370
+// Module ID: 20375
+// Function ID: 20376
 // Name: VoicePanelCard
-// Dependencies: [32, 19, 17, 5494, 5888, 5495, 6148, 16171, 11954, 11952, 20270, 11957, 1071, 5493, 11955, 21, 1661, 5827, 5854, 1189, 5299, 575, 504, 12352, 5889, 6778, 1114, 5841, 11953, 1714, 14507, 5524, 16163, 14509, 14506, 20370, 14516, 20371, 20266, 5853, 5838, 8942, 20372, 6023, 5818, 20374, 13375, 5332, 10031, 7734, 11964, 20350, 20269, 20375, 20376, 5879, 20377, 7091, 5613, 20378, 11956, 20379, 20380, 20381, 20382, 20383, 20384, 20394, 2]
+// Dependencies: [32, 19, 17, 5494, 5888, 5495, 6148, 16176, 11997, 11995, 20276, 12000, 1071, 5493, 11998, 21, 1661, 5827, 5854, 1189, 5299, 575, 504, 12395, 5889, 6778, 1114, 5841, 11996, 1714, 14552, 5524, 16168, 14554, 14551, 20376, 14561, 20377, 20272, 5853, 5838, 8942, 20378, 6023, 5818, 20380, 13420, 5332, 10031, 7734, 12007, 20356, 20275, 20381, 20382, 5879, 20383, 7091, 5613, 20384, 11999, 20385, 20386, 20387, 20388, 20389, 20390, 20400, 2]
 
-// Module 20369 (VoicePanelCard)
+// Module 20375 (VoicePanelCard)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -18,14 +18,14 @@ import LinearGradientDefault from "LinearGradient" /* 5854 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5879 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 5889 */;
 import NativeViewDefault from "NativeView" /* 6778 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11952 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11953 */;
-import MorphablePanelConstants from "MorphablePanelConstants" /* 11955 */;
-import VoicePanelCardConstants from "VoicePanelCardConstants" /* 11957 */;
-import StreamActionCreators from "StreamActionCreators" /* 12352 */;
-import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 20270 */;
-import VoicePanelUserActionCreators from "VoicePanelUserActionCreators" /* 20372 */;
-import computeCardBorderRadiusDefault from "computeCardBorderRadius" /* 20374 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11995 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11996 */;
+import MorphablePanelConstants from "MorphablePanelConstants" /* 11998 */;
+import VoicePanelCardConstants from "VoicePanelCardConstants" /* 12000 */;
+import StreamActionCreators from "StreamActionCreators" /* 12395 */;
+import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 20276 */;
+import VoicePanelUserActionCreators from "VoicePanelUserActionCreators" /* 20378 */;
+import computeCardBorderRadiusDefault from "computeCardBorderRadius" /* 20380 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -33,8 +33,8 @@ import SoundboardStore from "SoundboardStore" /* 5494 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5888 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5495 */;
 import SpeakingStore from "SpeakingStore" /* 6148 */;
-import StreamVolumeMovedStore from "StreamVolumeMovedStore" /* 16171 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11954 */;
+import StreamVolumeMovedStore from "StreamVolumeMovedStore" /* 16176 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11997 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5299 */;
 import size_mod from "module_2" /* 2 */;
@@ -65,7 +65,7 @@ let tmp;
 let tmp15;
 let tmp16;
 let unpackModuleId;
-const roundToNearestPixelDefault = tmp(13375);
+const roundToNearestPixelDefault = tmp(13420);
 function SelfStreamCard(stream) {
   let constants;
   let intl3;
@@ -1726,7 +1726,7 @@ let closure_48 = { code: "(function VoicePanelCardTsx10(){let[focused]=this.__cl
 let closure_49 = { code: "(function VoicePanelCardTsx11(focusedId,previous){let[scheduleOnRN,handleFocusedParticipantChange]=this.__closure;if(focusedId===previous)return;scheduleOnRN(handleFocusedParticipantChange,focusedId);})" };
 let closure_50 = { code: "(function VoicePanelCardTsx12(){let[mode,focused,sharedTransitionState]=this.__closure;return{mode:mode.get(),focused:focused.get(),transitionState:sharedTransitionState.get()};})" };
 let closure_51 = { code: "(function VoicePanelCardTsx13(props,previous){let[cheapWorkletShallowEqual,workletVoicePanelModesPip,workletTransitionStatesYeeted,sharedVisible,isScrollVisible,scheduleOnRN,cleanUp,id]=this.__closure;if(cheapWorkletShallowEqual(props,previous!==null&&previous!==void 0?previous:undefined))return;const{mode:mode,focused:focused,transitionState:transitionState}=props;const isPIPMode=mode===workletVoicePanelModesPip;const manuallyFocusedId=focused===null||focused===void 0?void 0:focused.id;if(previous==null&&transitionState!==workletTransitionStatesYeeted){sharedVisible.set(1);}else if(transitionState===workletTransitionStatesYeeted){if(sharedVisible.get()===1&&isScrollVisible.get()){sharedVisible.set(0);}else{scheduleOnRN(cleanUp);}}else if((previous===null||previous===void 0?void 0:previous.transitionState)===workletTransitionStatesYeeted){sharedVisible.set(1);}else if(!isPIPMode){if(manuallyFocusedId==null){sharedVisible.set(1);}else{if(manuallyFocusedId!==id){sharedVisible.set(0);}else{sharedVisible.set(1);}}}})" };
-let closure_52 = { isSelf: false, hasVideo: false, user: { id: "fileFinishedImporting" } };
+let closure_52 = { isSelf: false, hasVideo: false, user: { id: "isArray" } };
 let items = [{ code: "(function layoutTransitionFunction_VoicePanelCardTsx14(values,physics,disableAnimation=false){let[withSpring]=this.__closure;const shouldAnimate=!disableAnimation?'respect-motion-settings':'animate-never';return{animations:{originX:withSpring(values.targetOriginX,physics,shouldAnimate),originY:withSpring(values.targetOriginY,physics,shouldAnimate),width:withSpring(values.targetWidth,physics,shouldAnimate),height:withSpring(values.targetHeight,physics,shouldAnimate)},initialValues:{originX:values.currentOriginX,originY:values.currentOriginY,width:values.currentWidth,height:values.currentHeight}};})" }, spring_spring.withSpring];
 let c0;
 [tmp15, tmp16] = items;
@@ -1796,16 +1796,16 @@ const memoResult = react.memo(function VoicePanelCard(cleanUp) {
   let tmp = sharedValue2;
   let tmp2 = dependencyMap;
   cleanUp = cleanUp.cleanUp;
-  const context = react.useContext(sharedValue2(11953));
+  const context = react.useContext(sharedValue2(11996));
   ({ channelId, guildId, isCall, isDockEnabled, mountedCards } = context);
   const thawing = context.pipHandoff.cardThaw.thawing;
   const tmp4 = id2;
   ({ layoutManager, scrollPosition, windowDimensions } = context);
   const obj2 = id2(1661);
   const sharedValue = obj2.useSharedValue(0);
-  const tmp6 = sharedValue2(20350)(id, channelId, guildId);
+  const tmp6 = sharedValue2(20356)(id, channelId, guildId);
   let tmp7 = tmp6;
-  const obj3 = id2(20350);
+  const obj3 = id2(20356);
   if (!obj3.isStableParticipantWithUser(tmp6)) {
     tmp7 = closure_52;
   }
@@ -1814,7 +1814,7 @@ const memoResult = react.memo(function VoicePanelCard(cleanUp) {
   const items = [RTCConnectionStore];
   const tmp4Result = tmp4(504);
   const stateFromStores = tmp4Result.useStateFromStores(items, () => connected.isConnected());
-  const tmp4Result8 = tmp4(20350);
+  const tmp4Result8 = tmp4(20356);
   const tmp9 = tmp4Result8.isStableUserParticipant(tmp6) && tmp6.ringing;
   let str = "";
   if (null != tmp6) {
@@ -1824,7 +1824,7 @@ const memoResult = react.memo(function VoicePanelCard(cleanUp) {
     }
   }
   let type1;
-  const tmpResult = tmp(14507);
+  const tmpResult = tmp(14552);
   if (tmp6 != null) {
     type1 = tmp6.type;
   }
@@ -1834,7 +1834,7 @@ const memoResult = react.memo(function VoicePanelCard(cleanUp) {
     DEFAULT = tmp4(5524).MediaEngineContextTypes.DEFAULT;
   }
   const tmpResultResult = tmpResult(DEFAULT, str);
-  const tmp14 = tmp(20378)(str);
+  const tmp14 = tmp(20384)(str);
   const useSharedValue = tmp4(1661).useSharedValue;
   tmp4(1661);
   if (transitionState === tmp4(5332).TransitionStates.MOUNTED) {
@@ -1879,7 +1879,7 @@ const memoResult = react.memo(function VoicePanelCard(cleanUp) {
       const result1 = SoundboardStore.removeReactChangeListener(handleChange);
     };
   }, items1);
-  const tmp4Result11 = tmp4(11956);
+  const tmp4Result11 = tmp4(11999);
   const cardLayoutCoordsSubscription = tmp4Result11.useCardLayoutCoordsSubscription(id, layoutManager);
   const items2 = [closure_62, EDGE_GUTTER, cardLayoutCoordsSubscription, scrollPosition, windowDimensions];
   let c0;
@@ -1945,13 +1945,13 @@ const memoResult = react.memo(function VoicePanelCard(cleanUp) {
   if (item.type === closure_17.CTA) {
     const id3 = item.id;
     if (closure_13.NO_VIDEO_PARTICIPANTS === id3) {
-      tmp40 = isSelf(tmp(20380), {});
+      tmp40 = isSelf(tmp(20386), {});
       tmp41 = isSelf;
     } else if (closure_13.CALLER_DISCONNECTED === id3) {
-      tmp40 = isSelf(tmp(20381), {});
+      tmp40 = isSelf(tmp(20387), {});
       tmp41 = isSelf;
     } else if (closure_13.NO_STAGE_SPEAKERS === id3) {
-      tmp40 = isSelf(tmp(20382), {});
+      tmp40 = isSelf(tmp(20388), {});
       tmp41 = isSelf;
     }
     const obj4 = { cleanUp, coords: cardLayoutCoordsSubscription, id, isRTCConnected: stateFromStores, isScrollVisible: derivedValue, layoutPhysics: memo, transitionState, sharedVisible: sharedValue1, longPressProgress: sharedValue, children: items7 };
@@ -1962,15 +1962,15 @@ const memoResult = react.memo(function VoicePanelCard(cleanUp) {
     if (tmp41Result) {
       const obj5 = { isRinging: tmp9, participant: tmp6, label: userNick, layout: callback };
       userNick = undefined;
-      const tmpResult3 = tmp(20394);
-      const tmp4Result13 = tmp4(20350);
+      const tmpResult3 = tmp(20400);
+      const tmp4Result13 = tmp4(20356);
       if (tmp4Result13.isStableParticipantWithUser(tmp6)) {
         userNick = tmp6.userNick;
       }
       tmp41Result = tmp41(tmpResult3, obj5);
     }
     items7[1] = tmp41Result;
-    const tmp4Result14 = tmp4(20350);
+    const tmp4Result14 = tmp4(20356);
     let result = tmp4Result14.isStableParticipantWithUser(tmp6);
     if (result) {
       const obj6 = { speakingOrPlayingSoundboard: sharedValue2, id, userId: tmp6.user.id, isSelf, layout: callback };
@@ -1993,7 +1993,7 @@ const memoResult = react.memo(function VoicePanelCard(cleanUp) {
               let tmp46Result;
               if (null == tmp14) {
                 const obj7 = { avError: tmpResultResult, userId: user.id, style: StyleSheet.absoluteFill };
-                tmp46Result = isSelf(tmp(20383), obj7);
+                tmp46Result = isSelf(tmp(20389), obj7);
                 tmp46 = isSelf;
               }
               tmp43 = tmp46;
@@ -2001,11 +2001,11 @@ const memoResult = react.memo(function VoicePanelCard(cleanUp) {
             }
             tmp46 = isSelf;
             const obj9 = { id: tmp42, userId: user.id, streamId, isScrollVisible: derivedValue, videoSpinnerContext: isSelf ? VideoSpinnerContext.SELF_VIDEO : VideoSpinnerContext.REMOTE_VIDEO, sharedCoords: cardLayoutCoordsSubscription, isCamera: true, focusOnReady: isCall, layout: callback };
-            const tmpResult4 = tmp(20370);
+            const tmpResult4 = tmp(20376);
             if (streamId == null) {
               streamId = null;
             }
-            VideoSpinnerContext = tmp4(14516).VideoSpinnerContext;
+            VideoSpinnerContext = tmp4(14561).VideoSpinnerContext;
             if (isCall) {
               isCall = !isSelf;
             }
@@ -2027,11 +2027,11 @@ const memoResult = react.memo(function VoicePanelCard(cleanUp) {
       tmp41 = isSelf;
     } else if (ParticipantTypes.ACTIVITY === type2) {
       const obj12 = { sharedVisible: sharedValue1, applicationId: tmp6.applicationId, layout: callback };
-      tmp40 = isSelf(tmp(20384), obj12, tmp6.id);
+      tmp40 = isSelf(tmp(20390), obj12, tmp6.id);
       tmp41 = isSelf;
     }
   }
-  const obj13 = { isRinging: tmp9, avatarURI: "Array", avatarDecoration: "backgroundColor", layout: callback, layoutPhysics: memo, channelId };
+  const obj13 = { isRinging: tmp9, avatarURI: "Array", avatarDecoration: "code", layout: callback, layoutPhysics: memo, channelId };
   tmp40 = isSelf(closure_42, obj13);
   tmp41 = isSelf;
 });

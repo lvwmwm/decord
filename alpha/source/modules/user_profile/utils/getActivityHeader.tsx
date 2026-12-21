@@ -1,16 +1,16 @@
-// Module ID: 16141
-// Function ID: 16142
+// Module ID: 16146
+// Function ID: 16147
 // Name: getActivityHeader
-// Dependencies: [1071, 16142, 16143, 5689, 1114, 16145, 16146, 10728, 2]
+// Dependencies: [1071, 16147, 16148, 5689, 1114, 16150, 16151, 10728, 2]
 // Exports: default
 
-// Module 16141 (getActivityHeader)
+// Module 16146 (getActivityHeader)
 import Constants from "Constants" /* 1071 */;
 import ActivityTypes from "ActivityTypes" /* 5689 */;
-import parseProviderRouteHeadlessSessionIdDefault from "parseProviderRouteHeadlessSessionId" /* 16142 */;
-import getActivityPlatformDefault from "getActivityPlatform" /* 16143 */;
-import isOnMetaHorizonDefault from "isOnMetaHorizon" /* 16145 */;
-import getActivityPlatformDisplayNameDefault from "getActivityPlatformDisplayName" /* 16146 */;
+import parseProviderRouteHeadlessSessionIdDefault from "parseProviderRouteHeadlessSessionId" /* 16147 */;
+import getActivityPlatformDefault from "getActivityPlatform" /* 16148 */;
+import isOnMetaHorizonDefault from "isOnMetaHorizon" /* 16150 */;
+import getActivityPlatformDisplayNameDefault from "getActivityPlatformDisplayName" /* 16151 */;
 import size from "module_2" /* 2 */;
 
 let tmp5;

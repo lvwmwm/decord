@@ -1,17 +1,17 @@
-// Module ID: 13533
-// Function ID: 13534
+// Module ID: 13578
+// Function ID: 13579
 // Name: useChatInputFloatingBounce
-// Dependencies: [32, 19, 13286, 1661, 5853, 1714, 5838, 2]
+// Dependencies: [32, 19, 13331, 1661, 5853, 1714, 5838, 2]
 // Exports: default
 
-// Module 13533 (useChatInputFloatingBounce)
+// Module 13578 (useChatInputFloatingBounce)
 import _mod1661 from "module_1661" /* 1661 */;
 import _mod1714 from "module_1714" /* 1714 */;
 import spring_spring from "spring/spring" /* 5838 */;
 import timing_timing from "timing/timing" /* 5853 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChatInputConstants from "ChatInputConstants" /* 13286 */;
+import ChatInputConstants from "ChatInputConstants" /* 13331 */;
 import size from "module_2" /* 2 */;
 
 let set, set2, set3, set4;

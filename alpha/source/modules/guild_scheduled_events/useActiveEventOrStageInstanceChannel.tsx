@@ -1,12 +1,12 @@
-// Module ID: 18794
-// Function ID: 18795
+// Module ID: 18799
+// Function ID: 18800
 // Name: useActiveEventOrStageInstanceChannel
-// Dependencies: [5151, 9220, 18793, 2]
+// Dependencies: [5151, 9220, 18798, 2]
 // Exports: useActiveEventOrStageInstanceChannel
 
-// Module 18794 (useActiveEventOrStageInstanceChannel)
+// Module 18799 (useActiveEventOrStageInstanceChannel)
 import useGuildScheduledEvents from "useGuildScheduledEvents" /* 9220 */;
-import useLiveStageChannelsDefault from "useLiveStageChannels" /* 18793 */;
+import useLiveStageChannelsDefault from "useLiveStageChannels" /* 18798 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import size from "module_2" /* 2 */;
 

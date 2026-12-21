@@ -1,15 +1,15 @@
-// Module ID: 18880
-// Function ID: 18881
+// Module ID: 18885
+// Function ID: 18886
 // Name: useChannelNoticeRows
-// Dependencies: [32, 19, 13748, 5230, 5163, 1391, 9880, 1071, 5146, 563, 7735, 7737, 18881, 9797, 5135, 7830, 18791, 18882, 2]
+// Dependencies: [32, 19, 13793, 5230, 5163, 1391, 9880, 1071, 5146, 563, 7735, 7737, 18886, 9797, 5135, 7830, 18796, 18887, 2]
 // Exports: default
 
-// Module 18880 (useChannelNoticeRows)
+// Module 18885 (useChannelNoticeRows)
 import Constants from "Constants" /* 1071 */;
 import GuildSidebarConstants from "GuildSidebarConstants" /* 9880 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildProgressStore from "GuildProgressStore" /* 13748 */;
+import GuildProgressStore from "GuildProgressStore" /* 13793 */;
 import GuildChannelStore from "GuildChannelStore" /* 5230 */;
 import GuildStore from "GuildStore" /* 5163 */;
 import UserStore from "UserStore" /* 1391 */;

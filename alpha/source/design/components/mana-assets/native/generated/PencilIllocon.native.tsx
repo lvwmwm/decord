@@ -1,15 +1,15 @@
-// Module ID: 13991
-// Function ID: 13992
+// Module ID: 14036
+// Function ID: 14037
 // Name: PencilIllocon
-// Dependencies: [19, 21, 13992, 13867, 13993, 7024, 6023, 2]
+// Dependencies: [19, 21, 14037, 13912, 14038, 7024, 6023, 2]
 
-// Module 13991 (PencilIllocon)
+// Module 14036 (PencilIllocon)
 import Fragment from "Fragment" /* 21 */;
 import FastImageDefault from "FastImage" /* 6023 */;
 import react_native from "react-native" /* 7024 */;
-import _modDef13867 from "module_13867" /* 13867 */;
-import _modDef13992 from "module_13992" /* 13992 */;
-import _modDef13993 from "module_13993" /* 13993 */;
+import _modDef13912 from "module_13912" /* 13912 */;
+import _modDef14037 from "module_14037" /* 14037 */;
+import _modDef14038 from "module_14038" /* 14038 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -38,13 +38,13 @@ class PencilIllocon {
 }
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef13992 };
+let obj2 = { uri: _modDef14037 };
 obj[1] = obj2;
-obj[2] = { uri: _modDef13867 };
-({ uri: _modDef13867 });
-obj[3] = { uri: _modDef13993 };
+obj[2] = { uri: _modDef13912 };
+({ uri: _modDef13912 });
+obj[3] = { uri: _modDef14038 };
 PencilIllocon.asset = { kind: "illocon", width: 64, height: 64 };
-({ uri: _modDef13993 });
+({ uri: _modDef14038 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/PencilIllocon.native.tsx");
 

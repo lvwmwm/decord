@@ -1,17 +1,17 @@
-// Module ID: 15023
-// Function ID: 15024
+// Module ID: 15068
+// Function ID: 15069
 // Name: MediaModalOverlayFooter
-// Dependencies: [32, 19, 17, 21, 5299, 575, 9018, 1661, 12207, 5853, 1189, 15024, 7091, 1714, 7692, 7725, 15025, 15015, 2]
+// Dependencies: [32, 19, 17, 21, 5299, 575, 9018, 1661, 12250, 5853, 1189, 15069, 7091, 1714, 7692, 7725, 15070, 15060, 2]
 // Exports: MediaModalOverlayFooter
 
-// Module 15023 (MediaModalOverlayFooter)
+// Module 15068 (MediaModalOverlayFooter)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import _mod1714 from "module_1714" /* 1714 */;
 import timing_timing from "timing/timing" /* 5853 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7091 */;
-import useMessagePreviewHeight from "useMessagePreviewHeight" /* 12207 */;
+import useMessagePreviewHeight from "useMessagePreviewHeight" /* 12250 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -28,7 +28,7 @@ let tmp3;
 const _mod1661 = tmp(1661);
 let View = react_native.View;
 ({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
-let obj = { drawerContainer: { overflow: "hidden", backgroundColor: "__initData" }, drawerHeaderTab: obj2, drawerHeader: { backgroundColor: "fileFinishedImporting" }, messagePreviewContainer: { marginLeft: 6 }, thumbnailsContainer: { paddingTop: 8 } };
+let obj = { drawerContainer: { overflow: "hidden", backgroundColor: "backgroundColor" }, drawerHeaderTab: obj2, drawerHeader: { backgroundColor: "isArray" }, messagePreviewContainer: { marginLeft: 6 }, thumbnailsContainer: { paddingTop: 8 } };
 obj2 = { width: 40, backgroundColor: nativeDefault.unsafe_rawColors.PRIMARY_600 };
 let closure_8 = createStyles.createStyles(obj);
 let c9 = -1;

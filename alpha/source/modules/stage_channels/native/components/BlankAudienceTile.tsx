@@ -1,13 +1,13 @@
-// Module ID: 14810
-// Function ID: 14811
+// Module ID: 14855
+// Function ID: 14856
 // Name: BlankAudienceTile
-// Dependencies: [19, 17, 21, 1502, 14811, 2]
+// Dependencies: [19, 17, 21, 1502, 14856, 2]
 
-// Module 14810 (BlankAudienceTile)
+// Module 14855 (BlankAudienceTile)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
-import AudienceTile from "AudienceTile" /* 14811 */;
+import AudienceTile from "AudienceTile" /* 14856 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

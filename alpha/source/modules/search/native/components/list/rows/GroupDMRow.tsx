@@ -1,10 +1,10 @@
-// Module ID: 19820
-// Function ID: 19821
+// Module ID: 19826
+// Function ID: 19827
 // Name: GroupDMRow
-// Dependencies: [19, 21, 5924, 10137, 1189, 10760, 5827, 19819, 2]
+// Dependencies: [19, 21, 5924, 10137, 1189, 10760, 5827, 19825, 2]
 // Exports: default
 
-// Module 19820 (GroupDMRow)
+// Module 19826 (GroupDMRow)
 import Fragment from "Fragment" /* 21 */;
 import native from "native" /* 1189 */;
 import useChannelNameDefault from "useChannelName" /* 5924 */;
@@ -38,7 +38,7 @@ export default function GroupDMRow(channel) {
     tmp3Result = tmp3(tmp5(5827).Text, obj3);
   }
   let str2 = str;
-  const SearchListRow = tmp5(19819).SearchListRow;
+  const SearchListRow = tmp5(19825).SearchListRow;
   if (str == null) {
     str2 = "";
   }

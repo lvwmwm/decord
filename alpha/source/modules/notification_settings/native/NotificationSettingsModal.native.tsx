@@ -1,10 +1,10 @@
-// Module ID: 21220
-// Function ID: 21221
+// Module ID: 21226
+// Function ID: 21227
 // Name: NotificationSettingsModal
-// Dependencies: [109, 19, 17, 5154, 5151, 7680, 5668, 5163, 20739, 5241, 6167, 1391, 1071, 6168, 1081, 21, 5299, 575, 5332, 5687, 5736, 11268, 2127, 7688, 7683, 11267, 7013, 1114, 7016, 7015, 7779, 5827, 1189, 6015, 2197, 6924, 11272, 6936, 14078, 5234, 6822, 5924, 8320, 5826, 11273, 1508, 504, 7681, 7477, 6952, 21221, 11266, 7436, 2]
+// Dependencies: [109, 19, 17, 5154, 5151, 7680, 5668, 5163, 20745, 5241, 6167, 1391, 1071, 6168, 1081, 21, 5299, 575, 5332, 5687, 5736, 11311, 2127, 7688, 7683, 11310, 7013, 1114, 7016, 7015, 7779, 5827, 1189, 6015, 2197, 6924, 11315, 6936, 14123, 5234, 6822, 5924, 8320, 5826, 11316, 1508, 504, 7681, 7477, 6952, 21227, 11309, 7436, 2]
 // Exports: default
 
-// Module 21220 (NotificationSettingsModal)
+// Module 21226 (NotificationSettingsModal)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -30,10 +30,10 @@ import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7683 */;
 import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7688 */;
 import TableSwitchRow6 from "TableSwitchRow" /* 7779 */;
 import _mod8320 from "module_8320" /* 8320 */;
-import notificationSettingsFlagUtils from "notificationSettingsFlagUtils" /* 11267 */;
-import MutedUntilTextDefault from "MutedUntilText" /* 11272 */;
-import notifications_NotificationUtils from "notifications/NotificationUtils" /* 11273 */;
-import PlusMediumIcon from "PlusMediumIcon" /* 14078 */;
+import notificationSettingsFlagUtils from "notificationSettingsFlagUtils" /* 11310 */;
+import MutedUntilTextDefault from "MutedUntilText" /* 11315 */;
+import notifications_NotificationUtils from "notifications/NotificationUtils" /* 11316 */;
+import PlusMediumIcon from "PlusMediumIcon" /* 14123 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import ChannelRecord from "ChannelRecord" /* 5154 */;
@@ -41,7 +41,7 @@ import ChannelStore from "ChannelStore" /* 5151 */;
 import GuildCategoryStore from "GuildCategoryStore" /* 7680 */;
 import GuildMemberCountStore from "GuildMemberCountStore" /* 5668 */;
 import GuildStore from "GuildStore" /* 5163 */;
-import NotificationSettingsModalStore from "NotificationSettingsModalStore" /* 20739 */;
+import NotificationSettingsModalStore from "NotificationSettingsModalStore" /* 20745 */;
 import RelationshipStore from "RelationshipStore" /* 5241 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6167 */;
 import UserStore from "UserStore" /* 1391 */;
@@ -92,7 +92,7 @@ function ConnectedNotificationSettings(guildId) {
     const tmp = closure_1_8(type) || type === constants.GUILD_CATEGORY;
     return tmp;
   }), items1);
-  const obj3 = guildId(11273);
+  const obj3 = guildId(11316);
   shouldUseNewNotificationSystem = obj3.useShouldUseNewNotificationSystem("NotificationSettingsModalNative");
   const items2 = [UserGuildSettingsStore];
   const items3 = [shouldUseNewNotificationSystem, memo, tmp3.channelOverrides];
@@ -165,7 +165,7 @@ class NotificationSettings extends PureComponent {
         const _HermesInternal = HermesInternal;
         ActionSheetActionCreatorsDefault;
         const obj = { guildId };
-        const tmp8 = asyncRequire(11268, dependencyMap.paths);
+        const tmp8 = asyncRequire(11311, dependencyMap.paths);
         openLazy(tmp8, "muteSettings" + guildId, obj);
       }
     };
@@ -458,7 +458,7 @@ class NotificationSettings extends PureComponent {
     let tmp11Result = null;
     const tmp11 = mostRecentSelectedTextChannelIds;
     if (muted) {
-      const obj5 = { muteConfig, type: tmp7(11272).MuteSettingType.SERVER };
+      const obj5 = { muteConfig, type: tmp7(11315).MuteSettingType.SERVER };
       const tmp14 = MutedUntilTextDefault;
       tmp11Result = tmp11(tmp14, obj5, "muted-until");
     }

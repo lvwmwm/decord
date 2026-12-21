@@ -1,10 +1,10 @@
-// Module ID: 17642
-// Function ID: 17643
+// Module ID: 17647
+// Function ID: 17648
 // Name: SameAsDeviceThemeUtils
 // Dependencies: [5323, 1194, 1197, 5695, 1242, 5306, 5327, 5331, 2]
 // Exports: disableSameAsDeviceTheme, enableSameAsDeviceTheme
 
-// Module 17642 (SameAsDeviceThemeUtils)
+// Module 17647 (SameAsDeviceThemeUtils)
 import ClientThemesUtils from "ClientThemesUtils" /* 1242 */;
 import shared from "shared" /* 5306 */;
 import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5327 */;

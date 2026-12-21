@@ -1,27 +1,17 @@
 // Module ID: 16589
 // Function ID: 16590
-// Dependencies: [16590, 16587, 16592]
+// Dependencies: [16588]
 
 // Module 16589
-import _mod16587 from "module_16587" /* 16587 */;
-import _mod16590 from "module_16590" /* 16590 */;
-import _mod16592 from "module_16592" /* 16592 */;
+import _mod16588 from "module_16588" /* 16588 */;
 
-let fn = Object;
-let closure_3 = _mod16590("".split);
-if (_mod16587(() => {
-  const obj = Object("z");
-  return !obj.propertyIsEnumerable(0);
-})) {
-  fn = (arg0) => {
-    let tmp2;
-    if ("String" === _mod16592(arg0)) {
-      tmp2 = closure_3(arg0, "");
-    } else {
-      tmp2 = Object(arg0);
-    }
-    return tmp2;
-  };
-}
 
-export default fn;
+export default (arg0, value) => {
+  try {
+    const obj = { value, configurable: true, writable: true };
+    defineProperty(_mod16588, arg0, obj);
+  } catch (err) {
+    _mod16588[arg0] = value;
+  }
+  return value;
+};

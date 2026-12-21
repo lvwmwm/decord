@@ -1,10 +1,10 @@
-// Module ID: 13791
-// Function ID: 13792
+// Module ID: 13836
+// Function ID: 13837
 // Name: useCalculatePowerupCardStatus
 // Dependencies: [19, 8598, 1114, 2902, 2]
 // Exports: useCalculatePowerupCardStatus
 
-// Module 13791 (useCalculatePowerupCardStatus)
+// Module 13836 (useCalculatePowerupCardStatus)
 import intl4 from "intl" /* 1114 */;
 import _modDef2902 from "module_2902" /* 2902 */;
 import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8598 */;

@@ -1,10 +1,10 @@
-// Module ID: 13879
-// Function ID: 13880
+// Module ID: 13924
+// Function ID: 13925
 // Name: shouldWarnAuthorizedAppTwoWay
 // Dependencies: [8012, 2]
 // Exports: default, useShouldWarnAuthorizedAppTwoWay
 
-// Module 13879 (shouldWarnAuthorizedAppTwoWay)
+// Module 13924 (shouldWarnAuthorizedAppTwoWay)
 import ConsoleOAuthApplications from "ConsoleOAuthApplications" /* 8012 */;
 import size from "module_2" /* 2 */;
 

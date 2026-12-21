@@ -1,9 +1,9 @@
-// Module ID: 17685
-// Function ID: 17686
+// Module ID: 17690
+// Function ID: 17691
 // Name: QuestDockPlayableBody
-// Dependencies: [5, 19, 6173, 21, 17645, 17579, 17542, 17549, 9953, 7734, 9817, 9919, 6180, 9829, 6176, 17686, 9955, 17669, 9940, 17682, 1114, 8173, 15369, 2]
+// Dependencies: [5, 19, 6173, 21, 17650, 17584, 17547, 17554, 9953, 7734, 9817, 9919, 6180, 9829, 6176, 17691, 9955, 17674, 9940, 17687, 1114, 8173, 15374, 2]
 
-// Module 17685 (QuestDockPlayableBody)
+// Module 17690 (QuestDockPlayableBody)
 import Fragment from "Fragment" /* 21 */;
 import QuestConstants from "QuestConstants" /* 6173 */;
 import QuestTypes from "QuestTypes" /* 6176 */;

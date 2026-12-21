@@ -1,14 +1,14 @@
-// Module ID: 18265
-// Function ID: 18266
+// Module ID: 18270
+// Function ID: 18271
 // Name: switchToPhoenix
-// Dependencies: [5, 17, 3, 14261, 6018, 1114, 14263, 1382, 5734, 4914, 2]
+// Dependencies: [5, 17, 3, 14306, 6018, 1114, 14308, 1382, 5734, 4914, 2]
 // Exports: cancelSwitchToPhoenix, default
 
-// Module 18265 (switchToPhoenix)
+// Module 18270 (switchToPhoenix)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
-import PhoenixLaunchState from "PhoenixLaunchState" /* 14261 */;
-import LaunchClient from "LaunchClient" /* 14263 */;
+import PhoenixLaunchState from "PhoenixLaunchState" /* 14306 */;
+import LaunchClient from "LaunchClient" /* 14308 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

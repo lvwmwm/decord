@@ -1,17 +1,17 @@
-// Module ID: 20829
-// Function ID: 20830
+// Module ID: 20835
+// Function ID: 20836
 // Name: GuildSettingsModalIntegrations
-// Dependencies: [32, 19, 10048, 20830, 5231, 9329, 1071, 20831, 21, 5299, 575, 1508, 504, 6116, 20832, 20833, 1259, 20834, 20046, 16769, 20759, 8320, 5826, 7015, 6924, 1114, 19918, 20042, 12701, 7545, 6023, 1418, 5306, 7488, 6926, 20835, 5827, 20839, 20840, 20842, 7477, 2]
+// Dependencies: [32, 19, 10048, 20836, 5231, 9329, 1071, 20837, 21, 5299, 575, 1508, 504, 6116, 20838, 20839, 1259, 20840, 20052, 16774, 20765, 8320, 5826, 7015, 6924, 1114, 19924, 20048, 12722, 7545, 6023, 1418, 5306, 7488, 6926, 20841, 5827, 20845, 20846, 20848, 7477, 2]
 // Exports: default
 
-// Module 20829 (GuildSettingsModalIntegrations)
+// Module 20835 (GuildSettingsModalIntegrations)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10048 */;
-import ApplicationSubscriptionsActionCreatorsAll from "ApplicationSubscriptionsActionCreators" /* 16769 */;
-import WebhooksActionCreatorsDefault from "WebhooksActionCreators" /* 20046 */;
-import ApplicationSubscriptionsStore2 from "ApplicationSubscriptionsStore" /* 20830 */;
-import IntegrationSettingsConstants from "IntegrationSettingsConstants" /* 20831 */;
+import ApplicationSubscriptionsActionCreatorsAll from "ApplicationSubscriptionsActionCreators" /* 16774 */;
+import WebhooksActionCreatorsDefault from "WebhooksActionCreators" /* 20052 */;
+import ApplicationSubscriptionsStore2 from "ApplicationSubscriptionsStore" /* 20836 */;
+import IntegrationSettingsConstants from "IntegrationSettingsConstants" /* 20837 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import PermissionStore from "PermissionStore" /* 5231 */;

@@ -1,10 +1,10 @@
-// Module ID: 20533
-// Function ID: 20534
+// Module ID: 20539
+// Function ID: 20540
 // Name: ageGateNavigationCallbacks
 // Dependencies: [5669, 1096, 1071, 5975, 6702, 5875, 1259, 2]
 // Exports: generateOnBack, onGateClose, renderHeaderTitle
 
-// Module 20533 (ageGateNavigationCallbacks)
+// Module 20539 (ageGateNavigationCallbacks)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5875 */;

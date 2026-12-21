@@ -1,10 +1,10 @@
-// Module ID: 17202
-// Function ID: 17203
+// Module ID: 17207
+// Function ID: 17208
 // Name: ParentalControlledUserSettingsDefinitions
 // Dependencies: [8420, 8419, 504, 2]
 // Exports: defineParentalControlledSetting, wrapParentalControlledSettingWithExperimentDefaults
 
-// Module 17202 (ParentalControlledUserSettingsDefinitions)
+// Module 17207 (ParentalControlledUserSettingsDefinitions)
 import FamilyCenterControlledSettingsStore from "FamilyCenterControlledSettingsStore" /* 8420 */;
 import size from "module_2" /* 2 */;
 

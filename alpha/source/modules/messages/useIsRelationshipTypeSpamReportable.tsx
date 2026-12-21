@@ -1,10 +1,10 @@
-// Module ID: 13871
-// Function ID: 13872
+// Module ID: 13916
+// Function ID: 13917
 // Name: useIsRelationshipTypeSpamReportable
 // Dependencies: [5241, 1071, 504, 2]
 // Exports: useIsRelationshipTypeSpamReportable
 
-// Module 13871 (useIsRelationshipTypeSpamReportable)
+// Module 13916 (useIsRelationshipTypeSpamReportable)
 import Constants from "Constants" /* 1071 */;
 import RelationshipStore from "RelationshipStore" /* 5241 */;
 import size from "module_2" /* 2 */;

@@ -1,7 +1,7 @@
 // Module ID: 9812
 // Function ID: 9813
 // Name: hooks/QuestHooks
-// Dependencies: [5, 32, 19, 9813, 2198, 5151, 7543, 1391, 9814, 9780, 9779, 6173, 1071, 1393, 504, 9804, 9815, 9786, 1088, 9824, 9826, 9828, 9933, 12, 1254, 9950, 9951, 9823, 9936, 9953, 2197, 9955, 6181, 9983, 9829, 7740, 9986, 6180, 9988, 1114, 2033, 6080, 6176, 1382, 9818, 6116, 5306, 9928, 2182, 9989, 9938, 1259, 1258, 14829, 14830, 14831, 14832, 14833, 9796, 5127, 5679, 5666, 2]
+// Dependencies: [5, 32, 19, 9813, 2198, 5151, 7543, 1391, 9814, 9780, 9779, 6173, 1071, 1393, 504, 9804, 9815, 9786, 1088, 9824, 9826, 9828, 9933, 12, 1254, 9950, 9951, 9823, 9936, 9953, 2197, 9955, 6181, 9983, 9829, 7740, 9986, 6180, 9988, 1114, 2033, 6080, 6176, 1382, 9818, 6116, 5306, 9928, 2182, 9989, 9938, 1259, 1258, 14874, 14875, 14876, 14877, 14878, 9796, 5127, 5679, 5666, 2]
 // Exports: useClaimedCollectibleRewardMessage, useClaimedQuests, useConnectedAccounts, useConnectedConsoleLinkOnClick, useCosponsoredLogotypeAsset, useFetchQuestHomeBounties, useFilteredQuests, useGetOrFetchApplicationForConsoleQuests, useIsPreviewerOnAnyQuest, useIsQuestAccessSuspended, useIsQuestEligibleForMembersListPopout, useIsQuestExpired, useIsQuestProgressingOnConsole, useIsQuestProgressingOnDesktop, useIsQuestProgressingVideoQuest, useLaunchInGameActivityQuest, useManuallyStartConsoleQuest, useNonNullableQuest, useOnOpenGameClick, useProgressState, useQuest, useQuestBarImpressionSurvey, useQuestBarOrDockModeChangeTracking, useQuestCompletionDetails, useQuestForMemberListSocialEntryPoint, useQuestFormattedDate, useQuestHomeBounties, useQuestHomeFilterOptions, useQuestHomeHeroShelf, useQuestHomeSortOptions, useQuestHomeSortingFilteringAnalytics, useQuestHowToHelpArticle, useQuestOrbRewardMultiplier, useQuestPreviewActions, useQuestSeries, useQuestWarningTips, useQuestsWithPreviewAccess, useRewardModalQuest, useSelectedTaskPlatform, useShouldShowBonusOrbsUX, useShouldShowPreviewToolTab, useShouldShowQuestPreviewOverrides, useShouldShowQuestsActivityPanelItem, useThirdPartyTaskDetails, useWaitingForConsoleConnection
 
 // Module 9812 (hooks/QuestHooks)
@@ -35,7 +35,7 @@ import QuestPlatformUtils from "QuestPlatformUtils" /* 9955 */;
 import QuestMatchingUtils from "QuestMatchingUtils" /* 9986 */;
 import QuestConsoleStartError from "QuestConsoleStartError" /* 9988 */;
 import useRefocusOrLaunchActivityDefault from "useRefocusOrLaunchActivity" /* 9989 */;
-import QuestHomeBountiesSharedAdRefreshExperiment2 from "QuestHomeBountiesSharedAdRefreshExperiment" /* 14831 */;
+import QuestHomeBountiesSharedAdRefreshExperiment2 from "QuestHomeBountiesSharedAdRefreshExperiment" /* 14876 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -69,35 +69,35 @@ let closure_26;
 let closure_27;
 let tmp;
 const QuestDataUtils = tmp(9823);
-const f99417 = () => {
+const f99444 = () => {
   const isQuestExpiredResult = null != c0 && QuestStore.isQuestExpired(tmp.id);
   return isQuestExpiredResult;
 };
-const f99419 = () => {
+const f99446 = () => {
   const obj = quest(first[20]);
   return obj.isQuestProgressingOnConsole(quest);
 };
-const f99420 = () => optimisticProgress.getOptimisticProgress(closure_0.id, closure_0(dependencyMap[32]).FirstPartyQuestTaskTypes.WATCH_VIDEO);
-const f99421 = () => {
+const f99447 = () => optimisticProgress.getOptimisticProgress(closure_0.id, closure_0(dependencyMap[32]).FirstPartyQuestTaskTypes.WATCH_VIDEO);
+const f99448 = () => {
   const obj = quest(dependencyMap[33]);
   return obj.isVideoQuestProgressing(quest);
 };
-const f99422 = () => {
+const f99449 = () => {
   const obj = quest(closure_2[20]);
   return obj.getThirdPartyTaskDetails(quest);
 };
-const f99424 = () => {
+const f99451 = () => {
   const obj = { fetching: ConnectedAccountsStore.isFetching(), accounts: ConnectedAccountsStore.getAccounts() };
   return obj;
 };
-const f99431 = () => quests.quests;
-const f99432 = () => {
+const f99458 = () => quests.quests;
+const f99459 = () => {
   quests = quests.quests;
   const items = [...quests.values()];
   return items;
 };
-const f99433 = (preview) => preview.preview;
-const f99434 = () => quests.quests;
+const f99460 = (preview) => preview.preview;
+const f99461 = () => quests.quests;
 function useQuests(arg0) {
   let closure_2;
   let obj = arg0;
@@ -641,7 +641,7 @@ function useAllQuests(quests, sortMethod) {
   const stateFromStores = obj.useStateFromStores(items, () => null);
   const items1 = [QuestStore];
   obj2 = require("get initialized");
-  const stateFromStores1 = obj2.useStateFromStores(items1, f99434);
+  const stateFromStores1 = obj2.useStateFromStores(items1, f99461);
   let questIds;
   if (stateFromStores != null) {
     questIds = stateFromStores.questIds;
@@ -738,12 +738,12 @@ function useIsQuestProgressing(quest) {
   let stateFromStores = obj.useStateFromStores(items, () => QuestStore.isProgressingOnDesktop(id.id));
   const items1 = [quest];
   _require = quest;
-  const memo = react.useMemo(f99419, items1);
+  const memo = react.useMemo(f99446, items1);
   const items2 = [QuestStore];
   const items3 = [quest, ];
   obj2 = require("get initialized");
-  items3[1] = obj2.useStateFromStores(items2, f99420);
-  const memo1 = react.useMemo(f99421, items3);
+  items3[1] = obj2.useStateFromStores(items2, f99447);
+  const memo1 = react.useMemo(f99448, items3);
   if (!stateFromStores) {
     stateFromStores = memo;
   }
@@ -786,7 +786,7 @@ function useTaskPlatformScreen(quest, questTaskDetails) {
   const items5 = [quest];
   const stateFromStores = obj4.useStateFromStores(items4, () => QuestStore.isProgressingOnDesktop(id.id));
   const items6 = [questTaskDetails];
-  const memo1 = memo2.useMemo(f99419, items5);
+  const memo1 = memo2.useMemo(f99446, items5);
   memo2 = memo2.useMemo(() => {
     const str = merged5;
     const match = str.match(questTaskDetails);
@@ -1116,7 +1116,7 @@ export function useShouldShowBonusOrbsUX(quest, questOrbMultiplierEligibility) {
   const items = [QuestStore];
   const items1 = [quest];
   const obj = require("get initialized");
-  const stateFromStores = obj.useStateFromStores(items, f99417, items1);
+  const stateFromStores = obj.useStateFromStores(items, f99444, items1);
   obj2 = require("QuestRewardUtils");
   const result = obj2.hasVirtualCurrencyReward(quest.config);
   const obj3 = require("QuestRewardUtils");
@@ -1163,7 +1163,7 @@ export function useIsQuestExpired(questDockQuest) {
   const items = [QuestStore];
   const items1 = [questDockQuest];
   const obj = require("get initialized");
-  return obj.useStateFromStores(items, f99417, items1);
+  return obj.useStateFromStores(items, f99444, items1);
 }
 export function useIsQuestAccessSuspended() {
   const items = [QuestStore];
@@ -1284,7 +1284,7 @@ export function useIsQuestProgressingOnDesktop(arg0) {
 export function useIsQuestProgressingOnConsole(arg0) {
   let closure_0 = arg0;
   const items = [arg0];
-  return react.useMemo(f99419, items);
+  return react.useMemo(f99446, items);
 }
 export function useIsQuestProgressingVideoQuest(arg0) {
   let closure_0;
@@ -1292,15 +1292,15 @@ export function useIsQuestProgressingVideoQuest(arg0) {
   const items = [QuestStore];
   const items1 = [arg0, ];
   const obj = require("get initialized");
-  items1[1] = obj.useStateFromStores(items, f99420);
-  return react.useMemo(f99421, items1);
+  items1[1] = obj.useStateFromStores(items, f99447);
+  return react.useMemo(f99448, items1);
 }
 export { useIsQuestProgressing };
 export { useQuestTaskDetails };
 export function useThirdPartyTaskDetails(quest) {
   let closure_0 = quest;
   const items = [quest];
-  return react.useMemo(f99422, items);
+  return react.useMemo(f99449, items);
 }
 export function useConnectedConsoleLinkOnClick(quest) {
   let accounts;
@@ -1315,7 +1315,7 @@ export function useConnectedConsoleLinkOnClick(quest) {
   let tmp = quest;
   let obj = quest(504);
   const items = [ConnectedAccountsStore];
-  const stateFromStoresObject = obj.useStateFromStoresObject(items, f99424);
+  const stateFromStoresObject = obj.useStateFromStoresObject(items, f99451);
   ({ fetching, accounts } = stateFromStoresObject);
   const items1 = [accounts];
   const memo = react.useMemo(() => {
@@ -1400,7 +1400,7 @@ export function useQuestForMemberListSocialEntryPoint(arg0) {
   const items4 = [memo1];
   let tmp4 = null;
   const obj3 = require("get initialized");
-  if (!obj3.useStateFromStores(items3, f99417, items4)) {
+  if (!obj3.useStateFromStores(items3, f99444, items4)) {
     tmp4 = memo1;
   }
   return tmp4;
@@ -1443,7 +1443,7 @@ export function useConnectedAccounts() {
   let accounts;
   const items = [ConnectedAccountsStore];
   const obj = accounts(504);
-  const stateFromStoresObject = obj.useStateFromStoresObject(items, f99424);
+  const stateFromStoresObject = obj.useStateFromStoresObject(items, f99451);
   accounts = stateFromStoresObject.accounts;
   const items1 = [accounts];
   const fetching = stateFromStoresObject.fetching;
@@ -1585,7 +1585,7 @@ export function useWaitingForConsoleConnection(quest) {
   accounts = undefined;
   const items = [ConnectedAccountsStore];
   const obj = accounts(504);
-  const stateFromStoresObject = obj.useStateFromStoresObject(items, f99424);
+  const stateFromStoresObject = obj.useStateFromStoresObject(items, f99451);
   ({ fetching, accounts } = stateFromStoresObject);
   const items1 = [accounts];
   const memo = react.useMemo(() => {
@@ -1608,7 +1608,7 @@ export function useQuestHowToHelpArticle() {
   let fetching;
   let obj = accounts(504);
   const items = [ConnectedAccountsStore];
-  const stateFromStoresObject = obj.useStateFromStoresObject(items, f99424);
+  const stateFromStoresObject = obj.useStateFromStoresObject(items, f99451);
   ({ fetching, accounts } = stateFromStoresObject);
   const items1 = [accounts];
   const memo = react.useMemo(() => {
@@ -1791,7 +1791,7 @@ export function useQuestCompletionDetails(quest) {
     let percentComplete = first.percentComplete;
     _require = quest;
     const items3 = [quest];
-    const memo = react.useMemo(f99422, items3);
+    const memo = react.useMemo(f99449, items3);
     if (null != memo) {
       percentComplete = memo.percentComplete;
     }
@@ -1896,7 +1896,7 @@ export function useQuestWarningTips(userStatus) {
     userStatus = userStatus.userStatus;
     let enrolledAt;
     obj2 = require("get initialized");
-    const stateFromStores = obj2.useStateFromStores(items3, f99417, items4);
+    const stateFromStores = obj2.useStateFromStores(items3, f99444, items4);
     if (userStatus != null) {
       enrolledAt = userStatus.enrolledAt;
     }
@@ -1953,7 +1953,7 @@ export function useQuestWarningTips(userStatus) {
 export function useQuest(arg0) {
   const items = [QuestStore];
   const obj = get_initialized;
-  const stateFromStores = obj.useStateFromStores(items, f99431);
+  const stateFromStores = obj.useStateFromStores(items, f99458);
   let value = stateFromStores.get(arg0);
   if (value == null) {
     value = null;
@@ -1967,7 +1967,7 @@ export function useRewardModalQuest(id, id2) {
   const tmp2 = dependencyMap;
   const items = [QuestStore];
   const obj = id1(504);
-  const stateFromStores = obj.useStateFromStores(items, f99431);
+  const stateFromStores = obj.useStateFromStores(items, f99458);
   let value = stateFromStores.get(id);
   const tmp = id1;
   if (value == null) {
@@ -2185,14 +2185,14 @@ export function useLaunchInGameActivityQuest(quest) {
 export function useIsPreviewerOnAnyQuest() {
   const items = [QuestStore];
   const obj = get_initialized;
-  const stateFromStoresArray = obj.useStateFromStoresArray(items, f99432);
-  return stateFromStoresArray.some(f99433);
+  const stateFromStoresArray = obj.useStateFromStoresArray(items, f99459);
+  return stateFromStoresArray.some(f99460);
 }
 export function useShouldShowPreviewToolTab() {
   let items = [QuestStore];
   const obj = get_initialized;
-  const stateFromStoresArray = obj.useStateFromStoresArray(items, f99432);
-  return stateFromStoresArray.some(f99433);
+  const stateFromStoresArray = obj.useStateFromStoresArray(items, f99459);
+  return stateFromStoresArray.some(f99460);
 }
 export function useShouldShowQuestsActivityPanelItem(userStatus) {
   let c0;
@@ -2214,7 +2214,7 @@ export function useShouldShowQuestsActivityPanelItem(userStatus) {
   const items1 = [tmp5];
   let claimedAt;
   obj2 = require("get initialized");
-  const stateFromStores = obj2.useStateFromStores(items, f99417, items1);
+  const stateFromStores = obj2.useStateFromStores(items, f99444, items1);
   const tmp6 = _require;
   const tmp8 = QuestStore;
   if (userStatus != null) {
@@ -2318,7 +2318,7 @@ export function useQuestHomeHeroShelf(questIds) {
   let stateFromStores;
   let obj = stateFromStores(504);
   const items = [QuestStore];
-  stateFromStores = obj.useStateFromStores(items, f99434);
+  stateFromStores = obj.useStateFromStores(items, f99461);
   questIds = undefined;
   if (questIds != null) {
     questIds = questIds.questIds;

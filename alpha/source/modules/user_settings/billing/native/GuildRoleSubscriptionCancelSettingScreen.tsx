@@ -1,13 +1,13 @@
-// Module ID: 17711
-// Function ID: 17712
+// Module ID: 17716
+// Function ID: 17717
 // Name: GuildRoleSubscriptionCancelSettingScreen
-// Dependencies: [19, 21, 7431, 17712, 2]
+// Dependencies: [19, 21, 7431, 17717, 2]
 // Exports: default
 
-// Module 17711 (GuildRoleSubscriptionCancelSettingScreen)
+// Module 17716 (GuildRoleSubscriptionCancelSettingScreen)
 import Fragment from "Fragment" /* 21 */;
 import useSettingNavigationRoute from "useSettingNavigationRoute" /* 7431 */;
-import UserSettingsGuildRoleSubscriptionsCancelDefault from "UserSettingsGuildRoleSubscriptionsCancel" /* 17712 */;
+import UserSettingsGuildRoleSubscriptionsCancelDefault from "UserSettingsGuildRoleSubscriptionsCancel" /* 17717 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

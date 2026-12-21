@@ -1,10 +1,10 @@
-// Module ID: 16459
-// Function ID: 16460
+// Module ID: 16464
+// Function ID: 16465
 // Name: LiveTag
 // Dependencies: [19, 17, 21, 5299, 575, 1382, 5827, 1114, 2]
 // Exports: default
 
-// Module 16459 (LiveTag)
+// Module 16464 (LiveTag)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

@@ -1,14 +1,14 @@
-// Module ID: 20579
-// Function ID: 20580
+// Module ID: 20585
+// Function ID: 20586
 // Name: DiceRollLifecycleManager
-// Dependencies: [5151, 5203, 13283, 10057, 5304, 7687, 1114, 6130, 8722, 2]
+// Dependencies: [5151, 5203, 13328, 10057, 5304, 7687, 1114, 6130, 8722, 2]
 
-// Module 20579 (DiceRollLifecycleManager)
+// Module 20585 (DiceRollLifecycleManager)
 import intl3 from "intl" /* 1114 */;
 import MessageConstants from "MessageConstants" /* 5304 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6130 */;
 import MessageParserDefault from "MessageParser" /* 8722 */;
-import DiceRollStore2 from "DiceRollStore" /* 13283 */;
+import DiceRollStore2 from "DiceRollStore" /* 13328 */;
 import ChannelStore from "ChannelStore" /* 5151 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
 import DiceRollConstants from "DiceRollConstants" /* 10057 */;

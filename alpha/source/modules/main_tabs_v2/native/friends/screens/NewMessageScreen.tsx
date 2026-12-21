@@ -1,10 +1,10 @@
-// Module ID: 19945
-// Function ID: 19946
+// Module ID: 19951
+// Function ID: 19952
 // Name: NewMessageScreen
-// Dependencies: [5, 32, 19, 17, 5154, 5151, 5241, 5475, 9104, 1071, 21, 1661, 5827, 5299, 575, 1382, 8091, 8532, 572, 504, 1259, 19946, 5853, 19947, 9166, 1114, 11942, 19449, 7734, 7761, 7420, 5836, 12485, 12481, 12480, 9185, 1100, 12486, 6017, 11176, 11175, 6027, 6026, 12263, 5841, 12262, 19880, 2]
+// Dependencies: [5, 32, 19, 17, 5154, 5151, 5241, 5475, 9104, 1071, 21, 1661, 5827, 5299, 575, 1382, 8091, 8532, 572, 504, 1259, 19952, 5853, 19953, 9166, 1114, 11985, 19455, 7734, 7761, 7420, 5836, 12528, 12524, 12523, 9185, 1100, 12529, 6017, 11219, 11218, 6027, 6026, 12306, 5841, 12305, 19886, 2]
 // Exports: default
 
-// Module 19945 (NewMessageScreen)
+// Module 19951 (NewMessageScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1100 */;
@@ -24,12 +24,12 @@ import AnalyticsLocationDefault from "AnalyticsLocation" /* 7761 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8091 */;
 import UserRowConstants from "UserRowConstants" /* 9104 */;
 import HeaderShared from "HeaderShared" /* 9166 */;
-import GroupPlusIcon from "GroupPlusIcon" /* 11175 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 11176 */;
-import ChatViewDefault from "ChatView" /* 11942 */;
-import NoResultsDefault from "NoResults" /* 12263 */;
-import useOnMessageSendDefault from "useOnMessageSend" /* 19946 */;
-import GroupDMRecipientLimitTitleDefault from "GroupDMRecipientLimitTitle" /* 19947 */;
+import GroupPlusIcon from "GroupPlusIcon" /* 11218 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 11219 */;
+import ChatViewDefault from "ChatView" /* 11985 */;
+import NoResultsDefault from "NoResults" /* 12306 */;
+import useOnMessageSendDefault from "useOnMessageSend" /* 19952 */;
+import GroupDMRecipientLimitTitleDefault from "GroupDMRecipientLimitTitle" /* 19953 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -57,10 +57,10 @@ let obj2;
 let obj3;
 let str;
 let tmp2;
-const NewMessageUserListDefault = tmp2(12262);
-const getGroupDMRecipientLimitDefault = tmp2(12481);
-const GroupDMNitroCapExperimentDefault = tmp2(12485);
-const GroupDMNitroUpsellBannerDefault = tmp2(19880);
+const NewMessageUserListDefault = tmp2(12305);
+const getGroupDMRecipientLimitDefault = tmp2(12524);
+const GroupDMNitroCapExperimentDefault = tmp2(12528);
+const GroupDMNitroUpsellBannerDefault = tmp2(19886);
 function isPrivateChannelMatch(arr, channel) {
   const recipients = channel.recipients;
   if (recipients.length !== arr.length) {
@@ -293,7 +293,7 @@ function ChatPreview(channelId) {
   const obj3 = { guildId, channelId, chatInputRef: ref, HACK_fixModalInteraction: true, alwaysRespectKeyboard: true, screenIndex: "new-message", secondaryTextFieldRef: tagListInputRef };
   items2[0] = closure_17(ChatViewDefault, obj3);
   const obj4 = { portal: obj5.isAndroid() };
-  const PortalKeyboardRenderer = channelId(19449).PortalKeyboardRenderer;
+  const PortalKeyboardRenderer = channelId(19455).PortalKeyboardRenderer;
   obj5 = channelId(1382);
   items2[1] = closure_17(PortalKeyboardRenderer, obj4);
   return closure_17(View, obj);
@@ -545,13 +545,13 @@ export default function NewMessageScreen(navigation) {
   const config = tmp2Result.useConfig({ location: "NewMessageScreen" });
   const tmp20 = getGroupDMRecipientLimitDefault();
   relationshipCount = tmp20;
-  let obj4 = navigation(12480);
+  let obj4 = navigation(12523);
   const result = obj4.shouldUseGroupDMParticipantLimitUI(config.enabled, tmp20);
   c10 = result;
-  navigation(12480);
+  navigation(12523);
   enabled = config.enabled;
   if (enabled) {
-    const tmp13Result = navigation(12480);
+    const tmp13Result = navigation(12523);
     enabled = tmp13Result.isGroupDMNitroUpsellAudience(tmp23);
   }
   const items7 = [navigation, selectedUserIds.length, FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID, tmp20, result];

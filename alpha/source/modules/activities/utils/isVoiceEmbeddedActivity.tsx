@@ -1,10 +1,10 @@
-// Module ID: 11072
-// Function ID: 11073
+// Module ID: 11115
+// Function ID: 11116
 // Name: isVoiceEmbeddedActivity
 // Dependencies: [502, 5151, 5203, 5491, 1092, 2]
 // Exports: default
 
-// Module 11072 (isVoiceEmbeddedActivity)
+// Module 11115 (isVoiceEmbeddedActivity)
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5151 */;

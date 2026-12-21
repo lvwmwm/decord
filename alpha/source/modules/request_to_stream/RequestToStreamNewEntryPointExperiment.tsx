@@ -1,9 +1,9 @@
-// Module ID: 16123
-// Function ID: 16124
+// Module ID: 16128
+// Function ID: 16129
 // Name: RequestToStreamNewEntryPointExperiment
 // Dependencies: [1456, 2]
 
-// Module 16123 (RequestToStreamNewEntryPointExperiment)
+// Module 16128 (RequestToStreamNewEntryPointExperiment)
 import apex_ApexExperimentDefault from "apex/ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
